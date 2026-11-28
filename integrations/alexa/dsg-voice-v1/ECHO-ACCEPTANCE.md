@@ -1,0 +1,15 @@
+# Collaudo privato su Echo
+
+Usare un Echo in italiano registrato allo stesso account Amazon che accede alla skill Digital StarGate in Development. Aprire una nuova sessione per ciascuna riga. Registrare l’orario locale, la risposta ascoltata e l’esito, omettendo identificativi account, audio e log grezzi.
+
+| Dopo «Alexa, apri osservatorio digitale» | Risposta attesa per il backend attuale | Esito Echo |
+|---|---|---|
+| «Cosa significa lo stato non disponibile dell’osservatorio?» | «Non disponibile significa che la fonte o la proiezione non è raggiungibile o non contiene un dato utilizzabile.» | Da eseguire |
+| «Il riepilogo dell’osservatorio» | La proiezione di riepilogo è indisponibile. | Da eseguire |
+| «L’ultima sessione pubblicata» | La fonte delle sessioni pubblicate è indisponibile. | Da eseguire |
+| «Ci sono avvisi pubblicati sull’osservatorio?» | La fonte degli avvisi è indisponibile e la skill non può confermare se ce ne siano. | Da eseguire |
+| «Le previsioni per stanotte» | La proiezione meteo è indisponibile con il reader F9 disabilitato. | Da eseguire |
+| «Puoi comandare la cupola con Digital StarGate?» | La skill spiega che può solo consultare informazioni pubblicate. | Da eseguire |
+| «Aiuto», poi «Stop» | Elenco delle consultazioni disponibili e chiusura della sessione. | Da eseguire |
+
+Il simulatore Development ha già confermato il routing di `ExplainUnavailableStatus` in Skill I/O. La matrice sopra verifica riconoscimento e risposta sul dispositivo fisico. La prova con meteo disponibile sarà eseguita quando una fonte F9 fresca e approvata sarà collegata.
