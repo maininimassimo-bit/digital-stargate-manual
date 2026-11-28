@@ -44,3 +44,7 @@ La build italiana in Development è riuscita alle 19:15 Europe/Rome del 28 novem
 
 La lettura degli eventi all'interno del flusso CloudWatch, anziché del riepilogo dei flussi, mostra un'esecuzione Lambda successiva al simulatore alle 19:17:01 Europe/Rome, con START e REPORT, oltre a esecuzioni alle 19:21:39. Il log di piattaforma non attribuisce queste richieste a un dispositivo. Il riscontro delle 19:17:01 è compatibile con la prova riuscita riferita dal proprietario. La conferma puntuale richiede l'orario della voce «Apri atlante stellare» attribuita a Echo Plus nella cronologia Alexa.
 Alle 19:23, la cronologia Alexa ricaricata mostrava la frase con il nuovo nome per il simulatore. Nel filtro Echo Plus, la voce più recente visibile era ancora il tentativo Video delle 19:10. L'attribuzione dell'evento Lambda delle 19:17:01 a Echo Plus rimane quindi senza riscontro diretto nella cronologia.
+
+### Prova Echo coordinata delle 19:25
+
+Il proprietario ha confermato l'apertura su Echo Plus durante la prova concordata con «Alexa, apri atlante stellare». Nel dettaglio del flusso Lambda è comparsa un'esecuzione con START alle 19:25:24.361 e REPORT alle 19:25:24.413 Europe/Rome. La cronologia Alexa ricaricata alle 19:26, sia senza filtro sia filtrata per Echo Plus, non mostrava la nuova invocazione attribuita al dispositivo. L'apertura riferita e l'esecuzione Lambda sono correlate temporalmente. L'attribuzione tramite la cronologia Alexa resta senza riscontro diretto.
