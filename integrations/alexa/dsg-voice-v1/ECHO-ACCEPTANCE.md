@@ -17,3 +17,5 @@ Il simulatore Development ha già confermato il routing di `ExplainUnavailableSt
 ## Primo tentativo su dispositivo
 
 Il 28 novembre 2026 il proprietario ha riferito che Echo ha risposto che la skill non era disponibile sul dispositivo. L'apertura resta da verificare. Controlli per la riprova: skill visibile e abilitata nella scheda Dev dell'app Alexa, stesso account della Developer Console e lingua Italiano (Italia) sul dispositivo. [Guida Amazon al collaudo su dispositivo](https://www.developer.amazon.com/en-US/docs/alexa/test/test-your-skill-overview.html)
+
+Il proprietario ha confermato l'attivazione. L'Echo ha ripetuto il messaggio di indisponibilità alla riprova. Il prossimo riscontro è l'invocazione nell'app Alexa con lo stesso account, seguita dalla verifica del modello e della lingua dell'Echo.
