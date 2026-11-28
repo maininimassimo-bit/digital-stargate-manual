@@ -1,6 +1,6 @@
 # Atlante stellare · collaudo del catalogo italiano
 
-Il 28 novembre 2026 la cronologia di Alexa Simulator ha mostrato queste sei coppie di domanda e risposta con lingua Italian (IT) e test in Development. La prova riguarda la skill privata e usa il reader F9 in sola lettura. Il campione sotto verifica il riconoscimento delle domande e il testo restituito per ciascuna. L’aggiornamento Lambda del bundle dsg-voice-432.zip è stato verificato con il valore AWS CodeSha256 `0AnUSpqW5iV5d3ekZfM2VE3SLEy89KEYz5ACDdTFzSk=`.
+Il 28 novembre 2026 la cronologia di Alexa Simulator ha mostrato queste tredici coppie di domanda e risposta con lingua Italian (IT) e test in Development. La prova riguarda la skill privata e usa il reader F9 in sola lettura. Il campione sotto verifica il riconoscimento delle domande e il testo restituito per ciascuna. L’aggiornamento Lambda del bundle dsg-voice-432.zip è stato verificato con il valore AWS CodeSha256 `0AnUSpqW5iV5d3ekZfM2VE3SLEy89KEYz5ACDdTFzSk=`.
 
 | Argomento del catalogo | Domanda inviata | Risposta osservata |
 |---|---|---|
@@ -10,7 +10,14 @@ Il 28 novembre 2026 la cronologia di Alexa Simulator ha mostrato queste sei copp
 | Oggetti del cielo | dal manuale come ritrovo andromeda nel catalogo | Cerca Messier 31, abbreviato M 31. È la galassia di Andromeda. |
 | Oggetti del cielo | dal manuale la grande nebulosa di orione ha un numero | Sì. Nel catalogo compare come Messier 42, una nebulosa a emissione. |
 | Portale scientifico | dal portale come cerco una parola in tutto il portale | Non ho capito. Puoi chiedermi aiuto. |
+| Sessioni e dati | dal manuale cosa significa observing nel manuale | Non ho riconosciuto con certezza la domanda. Puoi ripeterla indicando lo strumento o l’argomento? |
+| Sessioni e dati | dal manuale che cosa indica recovery | È il nome della fase in cui il sistema tenta un ripristino. Il termine da solo non ne indica l’esito. |
+| Manuale e glossario | dal manuale perché cambiare una cosa alla volta | Se cambia un solo elemento, è più facile collegare il risultato a quella modifica e ricostruire la configurazione precedente. |
+| Manuale e glossario | dal manuale perché si cerca l’ultimo evento riuscito | Aiuta a circoscrivere il momento in cui compare il sintomo. Si può così ricostruire che cosa funzionava subito prima. |
+| Portale scientifico | dal manuale da dove comincio per esplorare digital stargate | Dalla Mappa del portale. La sezione Osservatorio e sessioni raccoglie stato, catalogo, report e galleria. Per capire gli strumenti di analisi, scegli Analytics. |
+| Previsioni | dal manuale quanto vento è previsto | Non ho riconosciuto con certezza la domanda. Puoi ripeterla indicando lo strumento o l’argomento? |
+| Previsioni | dal manuale quanto possono raggiungere le raffiche | Località Manciano (GR), Italia. Previsione da 28 novembre alle ore 22:00 CET a 29 novembre alle ore 08:00 CET ora locale. Raffica massima nei campioni disponibili, 69,5 chilometri orari, alle 00:00 CET. Fonte MeteoHub; autorità ItaliaMeteo e ARPAE, modello ICON due I, licenza CC BY quattro. Run inizializzato il 28 novembre alle ore 13:00 CET, dati recuperati il 28 novembre alle ore 15:49 CET. |
 
-Tre domande hanno ricevuto una risposta pertinente e tre una richiesta di riformulazione. La domanda sulla posizione dell’osservatorio appartiene alla visita. La domanda sulla cupola costituisce quindi una terza prova per quel tema. Per completare il campione di due domande per tema restano da documentare una seconda domanda sul portale e due ciascuna per previsioni, sessioni e dati, manuale e glossario.
+Le dodici prove previste coprono due domande per ciascuno dei sei argomenti. Otto hanno ricevuto una risposta pertinente e quattro una richiesta di riformulazione. La variante aggiuntiva sulla cupola ha ricevuto una richiesta di riformulazione, per un totale di otto risposte pertinenti e cinque richieste di riformulazione su tredici prove. Il dato sulle raffiche si riferisce all’intervallo e al run citati nella risposta.
 
 Le pagine di riferimento per questo campione sono la [struttura della cupola](https://maininimassimo-bit.github.io/digital-stargate-manual/chapters/03-struttura-cupola/), i capitoli su [C8 XLT](https://maininimassimo-bit.github.io/digital-stargate-manual/chapters/08-c8-xlt/) e [Quattro 200P](https://maininimassimo-bit.github.io/digital-stargate-manual/chapters/09-quattro-200p/) e la [mappa del portale](https://maininimassimo-bit.github.io/digital-stargate-manual/portal-map/).
