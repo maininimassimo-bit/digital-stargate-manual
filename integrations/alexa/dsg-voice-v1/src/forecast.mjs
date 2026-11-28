@@ -1,3 +1,5 @@
+import { describeWeatherQuestion } from "./weather-faq.mjs";
+
 const HOUR = 60 * 60 * 1000;
 const PROJECTION_TYPE = "BKL031_F9_REPEATABLE_CURRENT_NIGHT";
 const WEATHER_POLICY = "DSG-F9-PLANNER-WEATHER-GATE@1.3";
@@ -9,15 +11,21 @@ function parseInstant(value) {
   return Number.isFinite(timestamp) ? timestamp : null;
 }
 
+const localFormats = [false, true].map(includeDate => new Intl.DateTimeFormat("it-IT", {
+  timeZone: ZONE, ...(includeDate ? { day: "numeric", month: "long" } : {}),
+  hour: "2-digit", minute: "2-digit", hourCycle: "h23", timeZoneName: "short"
+}));
+const numberFormats = new Map();
+
 function localTime(timestamp, includeDate = false) {
-  const options = includeDate
-    ? { timeZone: ZONE, day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", hourCycle: "h23", timeZoneName: "short" }
-    : { timeZone: ZONE, hour: "2-digit", minute: "2-digit", hourCycle: "h23", timeZoneName: "short" };
-  return new Intl.DateTimeFormat("it-IT", options).format(new Date(timestamp));
+  return localFormats[Number(includeDate)].format(timestamp);
 }
 
 function numberSpeech(value, maximumFractionDigits = 1) {
-  return new Intl.NumberFormat("it-IT", { maximumFractionDigits }).format(value);
+  if (!numberFormats.has(maximumFractionDigits)) {
+    numberFormats.set(maximumFractionDigits, new Intl.NumberFormat("it-IT", { maximumFractionDigits }));
+  }
+  return numberFormats.get(maximumFractionDigits).format(value);
 }
 
 function sourceLabel() {
@@ -159,7 +167,8 @@ export function describeForecast(projection, options = {}) {
     ? "La previsione copre solo una parte dell’intervallo, da " + coverageStart + " a " + coverageEnd + " ora locale. Campioni orari mancanti: " + missingSamples.join("; ") + ". "
     : "Previsione da " + coverageStart + " a " + coverageEnd + " ora locale. ";
   const locality = projection.site?.publicLabel ? "Località " + projection.site.publicLabel + ". " : "";
-  const samples = rows.map(renderSample).join(" ");
+  const samples = describeWeatherQuestion(options.question, rows, expected.length, localTime, numberSpeech)
+    ?? rows.map(renderSample).join(" ");
   const source = provenance(projection);
   return { state: partial ? "PARTIAL" : "CURRENT", coverage: { expectedHours: expected.length, availableHours: rows.length }, speech: locality + prefix + samples + " " + source };
 }

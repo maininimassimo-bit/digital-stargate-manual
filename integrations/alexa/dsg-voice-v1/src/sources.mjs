@@ -4,6 +4,8 @@ const BASE = "https://maininimassimo-bit.github.io/digital-stargate-manual/data/
 const PATHS = Object.freeze({
   f9_forecast: "observation-planner-f9-current-night.json"
 });
+// Construct headers during Lambda initialization, before the per-read deadline.
+const JSON_HEADERS = new Headers({ accept: "application/json" });
 const MAX_BYTES = 2_500_000;
 
 async function readBodyLimited(response) {
@@ -34,12 +36,14 @@ async function readApprovedJson(key) {
   const path = PATHS[key];
   if (!path) return { state: "UNAVAILABLE" };
   try {
-    const response = await fetch(BASE + path, { method: "GET", redirect: "error", headers: { accept: "application/json" }, signal: AbortSignal.timeout(1500) });
+    const response = await fetch(BASE + path, { method: "GET", redirect: "error", headers: JSON_HEADERS, signal: AbortSignal.timeout(2200) });
     if (!response.ok || !/^application\/json(?:\s*;|$)/i.test(response.headers.get("content-type") ?? "") || Number(response.headers.get("content-length") ?? 0) > MAX_BYTES) return { state: "UNAVAILABLE" };
     const text = await readBodyLimited(response);
     if (text === null) return { state: "UNAVAILABLE" };
     return { state: "CURRENT", value: JSON.parse(text) };
-  } catch {
+  } catch (error) {
+    const reason = error?.name === "TimeoutError" ? "deadline" : error instanceof SyntaxError ? "invalid_json" : "transport";
+    console.warn(JSON.stringify({ event: "dsg_voice_f9_read_failed", reason }));
     return { state: "UNAVAILABLE" };
   }
 }

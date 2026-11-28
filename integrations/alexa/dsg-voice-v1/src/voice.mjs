@@ -1,3 +1,5 @@
+import { answerCatalogEntry, answerPortalQuestion } from "./faq.mjs";
+
 const HELP = "Puoi chiedermi della cupola, dei telescopi, delle fotografie, dell’autoguida, del computer, del cielo a tutto campo, della stazione meteo o dell’archivio. Puoi chiedermi lo stato pubblicato dell’osservatorio, l’ultima sessione pubblicata, gli avvisi recenti, il significato di uno stato o le previsioni per stanotte e per le prossime ore. Posso solo consultare dati pubblicati. Non comando dispositivi e non fornisco valutazioni di sicurezza.";
 const STATUS = Object.freeze({
   unknown: "Sconosciuto significa che la fonte non ha fornito un valore utilizzabile. Non vuol dire che il sistema sia in buono stato.",
@@ -39,6 +41,16 @@ async function getSession(sources) {
 
 export async function handleIntent(intentName, slots = {}, sources = {}) {
   switch (intentName) {
+    case "AskPortalQuestion":
+      return response(await answerPortalQuestion(slots.Question, sources), false);
+    case "LocateObservatory":
+      return response(await answerCatalogEntry("instruments-01", sources), false);
+    case "ExplainPortalSearch":
+      return response(await answerCatalogEntry("portal-03", sources), false);
+    case "ExplainObserving":
+      return response(await answerCatalogEntry("sessions-01", sources), false);
+    case "GetWindForecast":
+      return response(await answerCatalogEntry("weather-05", sources), false);
     case "VisitDome":
       return response("A Manciano la copertura mobile protegge gli strumenti quando sono a riposo. Scorre sulle guide per lasciare al telescopio la vista del cielo. I sensori segnalano quando la copertura raggiunge le estremità della corsa.", false);
     case "ExplainTelescopes":
