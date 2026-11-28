@@ -26,3 +26,18 @@ La review della PR #655 ha verificato che l’artefatto F9 serve al collaudo. L�
 Il bundle preparato dal commit 116332aee1cfe04703aa47bd3ab97c13aa71d9d2 contiene i quattro moduli runtime e package.json. La verifica di integrità ZIP è riuscita. SHA-256 del bundle locale C29C8B32D5ECD67C6B04966402D62188D384F2F27E1AF6C304DF58FB5EDC6772. Il reader F9 resta disabilitato durante la verifica dell'artefatto.
 
 Il 28 novembre 2026 la console Lambda ha mostrato il codice aggiornato con SHA-256 corrispondente al bundle Development. Nel simulatore italiano Development, dopo l’apertura della skill, la frase «cosa significa lo stato non disponibile dell’osservatorio» ha prodotto in Skill I/O la risposta PlainText prevista. Skill I/O ha confermato nel JSON Input il tipo IntentRequest e il campo request.intent.name uguale a ExplainUnavailableStatus. Il reader F9 è disabilitato.
+
+## Visita vocale al portale
+
+Il saluto propone cupola, telescopi e fotografia. Le schede italiane descrivono il progetto documentato. Le risposte sono statiche e lasciano aperta la conversazione. La domanda sulle misure locali è distinta dalle previsioni F9.
+
+| Intent | Esempio | Fonte pubblica |
+|---|---|---|
+| VisitDome | fammi visitare la cupola | [Portale DSG](https://maininimassimo-bit.github.io/digital-stargate-manual/chapters/03-struttura-cupola/) |
+| ExplainTelescopes | quali telescopi ci sono | [Portale DSG](https://maininimassimo-bit.github.io/digital-stargate-manual/chapters/01-introduzione/) |
+| ExplainImaging | come fotografate una galassia | [Portale DSG](https://maininimassimo-bit.github.io/digital-stargate-manual/chapters/17-acquisizione-automatica/) |
+| ExplainTracking | come si insegue una stella | [Portale DSG](https://maininimassimo-bit.github.io/digital-stargate-manual/chapters/12-phd2/) |
+| ExplainComputer | chi coordina gli strumenti | [Portale DSG](https://maininimassimo-bit.github.io/digital-stargate-manual/chapters/06-eagle/) |
+| ExplainAllsky | come vedete tutto il cielo | [Portale DSG](https://maininimassimo-bit.github.io/digital-stargate-manual/chapters/27-sistema-allsky/) |
+| ExplainWeatherStation | come misurate il meteo | [Portale DSG](https://maininimassimo-bit.github.io/digital-stargate-manual/chapters/26-monitoraggio-meteo-sicurezza-ambientale/) |
+| ExplainArchive | che fine fanno le immagini | [Portale DSG](https://maininimassimo-bit.github.io/digital-stargate-manual/chapters/28-gestione-dati-archiviazione/) |

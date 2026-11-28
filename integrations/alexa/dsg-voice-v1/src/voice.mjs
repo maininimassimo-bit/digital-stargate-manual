@@ -1,4 +1,4 @@
-const HELP = "Puoi chiedermi lo stato pubblicato dell’osservatorio, l’ultima sessione pubblicata, gli avvisi recenti, il significato di uno stato o le previsioni per stanotte e per le prossime ore. Posso solo consultare dati pubblicati. Non comando dispositivi e non fornisco valutazioni di sicurezza.";
+const HELP = "Puoi chiedermi della cupola, dei telescopi, delle fotografie, dell’autoguida, del computer, del cielo a tutto campo, della stazione meteo o dell’archivio. Puoi chiedermi lo stato pubblicato dell’osservatorio, l’ultima sessione pubblicata, gli avvisi recenti, il significato di uno stato o le previsioni per stanotte e per le prossime ore. Posso solo consultare dati pubblicati. Non comando dispositivi e non fornisco valutazioni di sicurezza.";
 const STATUS = Object.freeze({
   unknown: "Sconosciuto significa che la fonte non ha fornito un valore utilizzabile. Non vuol dire che il sistema sia in buono stato.",
   stale: "Dato non aggiornato significa che il limite di freschezza della fonte è stato superato. Non posso presentarlo come corrente.",
@@ -39,6 +39,22 @@ async function getSession(sources) {
 
 export async function handleIntent(intentName, slots = {}, sources = {}) {
   switch (intentName) {
+    case "VisitDome":
+      return response("A Manciano la copertura mobile protegge gli strumenti quando sono a riposo. Scorre sulle guide per lasciare al telescopio la vista del cielo. I sensori segnalano quando la copertura raggiunge le estremità della corsa.", false);
+    case "ExplainTelescopes":
+      return response("Il portale descrive due telescopi. Il Celestron C8 usa specchi e una lastra correttrice. Lo Sky-Watcher Quattro 200 P è un riflettore Newton pensato per la fotografia del cielo profondo.", false);
+    case "ExplainImaging":
+      return response("Il telescopio raccoglie la luce della galassia e la concentra sul sensore della camera. Mentre la montatura insegue il cielo, la camera registra una serie di esposizioni. Combinandole si rendono più visibili i dettagli deboli.", false);
+    case "ExplainTracking":
+      return response("La montatura Celestron CGX-L compensa il moto apparente del cielo. Durante le pose lunghe il programma di autoguida segue una stella e misura i piccoli spostamenti per correggere l’inseguimento.", false);
+    case "ExplainComputer":
+      return response("Eagle tre è il computer dell’osservatorio. Il programma Nina coordina la sequenza fotografica, dalle impostazioni della camera alla raccolta delle esposizioni.", false);
+    case "ExplainAllsky":
+      return response("Una camera con obiettivo fisheye da uno virgola otto millimetri riprende un campo molto ampio. Un Raspberry Pi gestisce il sistema Allsky, dedicato alla vista d’insieme del cielo.", false);
+    case "ExplainWeatherStation":
+      return response("CloudWatcher rileva le condizioni locali presso l’osservatorio. Per conoscere l’evoluzione prevista puoi chiedermi le previsioni per stanotte.", false);
+    case "ExplainArchive":
+      return response("Le esposizioni vengono organizzate per sessione e conservate insieme alle informazioni di acquisizione. Questo permette di ritrovare i dati originali e riprendere l’elaborazione.", false);
     case "GetObservatorySummary": {
       return response("La proiezione di riepilogo dell’osservatorio non è disponibile.");
     }
@@ -82,7 +98,7 @@ export async function handleIntent(intentName, slots = {}, sources = {}) {
 }
 
 export function launchResponse() {
-  return response("Benvenuto in Digital StarGate. Puoi consultare informazioni pubblicate dell’osservatorio. Che cosa vuoi sapere?", false);
+  return response("Benvenuto in Digital StarGate. A Manciano la cupola protegge i telescopi per la fotografia del cielo. Vuoi visitare la cupola, conoscere i telescopi o scoprire come nasce una foto?", false);
 }
 
 export function helpResponse() {
