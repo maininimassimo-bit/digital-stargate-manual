@@ -19,3 +19,7 @@ Il simulatore Development ha già confermato il routing di `ExplainUnavailableSt
 Il 28 novembre 2026 il proprietario ha riferito che Echo ha risposto che la skill non era disponibile sul dispositivo. L'apertura resta da verificare. Controlli per la riprova: skill visibile e abilitata nella scheda Dev dell'app Alexa, stesso account della Developer Console e lingua Italiano (Italia) sul dispositivo. [Guida Amazon al collaudo su dispositivo](https://www.developer.amazon.com/en-US/docs/alexa/test/test-your-skill-overview.html)
 
 Il proprietario ha confermato l'attivazione. L'Echo ha ripetuto il messaggio di indisponibilità alla riprova. Il prossimo riscontro è l'invocazione nell'app Alexa con lo stesso account, seguita dalla verifica del modello e della lingua dell'Echo.
+
+### Riscontro diretto su Android
+
+Sul Moto G84 la scheda Digital StarGate mostrava il pulsante Disattiva skill. La richiesta «Apri osservatorio digitale» nell'interfaccia Accesso Anticipato ad Alexa ha ricevuto «questa funzionalità non è disponibile su questo dispositivo». La scheda mostrava ancora «Alexa apri ciao mondo» tra gli esempi. È un riscontro sull'invocazione da dispositivo e il messaggio da solo non stabilisce se la richiesta abbia raggiunto la Lambda o se l'accesso anticipato sia la causa. Il simulatore Development aveva già raggiunto la Lambda con l'invocazione configurata.
