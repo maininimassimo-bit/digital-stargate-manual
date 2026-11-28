@@ -23,3 +23,7 @@ Il proprietario ha confermato l'attivazione. L'Echo ha ripetuto il messaggio di 
 ### Riscontro diretto su Android
 
 Sul Moto G84 la scheda Digital StarGate mostrava il pulsante Disattiva skill. La richiesta «Apri osservatorio digitale» nell'interfaccia Accesso Anticipato ad Alexa ha ricevuto «questa funzionalità non è disponibile su questo dispositivo». La scheda mostrava ancora «Alexa apri ciao mondo» tra gli esempi. È un riscontro sull'invocazione da dispositivo e il messaggio da solo non stabilisce se la richiesta abbia raggiunto la Lambda o se l'accesso anticipato sia la causa. Il simulatore Development aveva già raggiunto la Lambda con l'invocazione configurata.
+
+### Correlazione CloudWatch
+
+Il 28 novembre 2026, dopo il tentativo Android delle 18:43 Europe/Rome, CloudWatch riportava come ultimo evento Lambda le 15:42:40 locali. Un'apertura di controllo nel simulatore it-IT Development ha restituito il benvenuto e ha fatto comparire un nuovo evento alle 18:58:23 locali. Non risultano eventi nell'intervallo, quindi il tentativo Android osservato non ha eseguito la Lambda. La causa specifica del rifiuto a monte resta da distinguere tra lingua, associazione account o profilo, e selezione della skill da parte di Alexa. Per Echo serve correlare una prova con orario esplicito.
