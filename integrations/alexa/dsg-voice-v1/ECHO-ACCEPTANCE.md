@@ -2,7 +2,7 @@
 
 Usare un Echo in italiano registrato allo stesso account Amazon che accede alla skill Digital StarGate in Development. Aprire una nuova sessione per ciascuna riga. Registrare l’orario locale, la risposta ascoltata e l’esito, omettendo identificativi account, audio e log grezzi.
 
-| Dopo «Alexa, apri osservatorio digitale» | Risposta attesa per il backend attuale | Esito Echo |
+| Dopo «Alexa, apri atlante stellare» | Risposta attesa per il backend attuale | Esito Echo |
 |---|---|---|
 | «Cosa significa lo stato non disponibile dell’osservatorio?» | «Non disponibile significa che la fonte o la proiezione non è raggiungibile o non contiene un dato utilizzabile.» | Da eseguire |
 | «Il riepilogo dell’osservatorio» | La proiezione di riepilogo è indisponibile. | Da eseguire |
@@ -37,3 +37,7 @@ La cronologia Alexa attribuisce al simulatore l'apertura riuscita e all'app sia 
 ### Tentativo attribuito a Echo Plus
 
 Alle 19:10 Europe/Rome del 28 novembre, la cronologia attribuisce a Echo Plus «Apri Osservatorio Digitale» e classifica la richiesta come **Video**. Il dettaglio riporta «Purtroppo osservatorio digitale non è disponibile su questo dispositivo». Il riconoscimento della frase è confermato. La classificazione indica una selezione Alexa diversa dalla custom skill in questo tentativo. Dopo aver ricaricato il gruppo CloudWatch in eu-west-1, l'ultimo evento dei 12 flussi ordinati per ora decrescente risultava ancora quello del simulatore alle 18:58:23 locali. Il tentativo Echo delle 19:10 non compare nei log Lambda. Questo riscontro non stabilisce perché Alexa preferisca il percorso Video, né attribuisce la stessa categoria alla richiesta scritta dall'app.
+
+### Riprova con atlante stellare
+
+La build italiana in Development è riuscita alle 19:15 Europe/Rome del 28 novembre. «Apri atlante stellare» ha aperto Digital StarGate nel simulatore. Il proprietario ha poi confermato che «Alexa, apri atlante stellare» funziona direttamente su Echo Plus. La prima lettura di CloudWatch dopo il riscontro mostrava ancora come ultimo evento quello del controllo in simulatore attorno alle 19:16. La correlazione Lambda della singola prova Echo e le prove della matrice restano aperte. Il lettore F9 rimane disabilitato.
