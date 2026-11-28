@@ -50,11 +50,11 @@ export async function handleIntent(intentName, slots = {}, sources = {}) {
     case "ExplainImaging":
       return response("Il telescopio raccoglie la luce della galassia e la concentra sul sensore della camera. Mentre la montatura insegue il cielo, la camera registra una serie di esposizioni. Combinandole si rendono più visibili i dettagli deboli.", false);
     case "ExplainTracking":
-      return response("La montatura Celestron CGX-L compensa il moto apparente del cielo. Durante le pose lunghe il programma di autoguida segue una stella e misura i piccoli spostamenti per correggere l’inseguimento.", false);
+      return response("La montatura Celestron CGX-L compensa il moto apparente del cielo. Durante le pose lunghe PHD2, il programma di autoguida, segue una stella e misura i piccoli spostamenti per correggere l’inseguimento.", false);
     case "ExplainComputer":
       return response("Eagle tre è il computer dell’osservatorio. Il programma Nina coordina la sequenza fotografica, dalle impostazioni della camera alla raccolta delle esposizioni.", false);
     case "ExplainAllsky":
-      return response("Una camera con obiettivo fisheye da uno virgola otto millimetri riprende un campo molto ampio. Un Raspberry Pi gestisce il sistema Allsky, dedicato alla vista d’insieme del cielo.", false);
+      return response("La camera ZWO ASI290MC con obiettivo fisheye da uno virgola otto millimetri riprende un campo molto ampio. Un Raspberry Pi gestisce il sistema Allsky, dedicato alla vista d’insieme del cielo.", false);
     case "ExplainWeatherStation":
       return response("CloudWatcher rileva le condizioni locali presso l’osservatorio. Per conoscere l’evoluzione prevista puoi chiedermi le previsioni per stanotte.", false);
     case "ExplainArchive":
