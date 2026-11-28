@@ -42,7 +42,11 @@ export async function handleIntent(intentName, slots = {}, sources = {}) {
     case "VisitDome":
       return response("A Manciano la copertura mobile protegge gli strumenti quando sono a riposo. Scorre sulle guide per lasciare al telescopio la vista del cielo. I sensori segnalano quando la copertura raggiunge le estremità della corsa.", false);
     case "ExplainTelescopes":
-      return response("Il portale descrive due telescopi. Il Celestron C8 usa specchi e una lastra correttrice. Lo Sky-Watcher Quattro 200 P è un riflettore Newton pensato per la fotografia del cielo profondo.", false);
+      return response("Il portale descrive due telescopi. Il Celestron C8 usa specchi e una lastra correttrice. Lo Sky-Watcher Quattro 200 P è un riflettore Newton pensato per la fotografia del cielo profondo. Vuoi approfondire il Celestron o il Quattro?", false);
+    case "ExplainCelestron":
+      return response("Il Celestron C otto è uno Schmidt Cassegrain con apertura di 203 millimetri. La sua focale nominale di circa due metri offre un campo stretto. Il riduttore descritto nel portale allarga il campo inquadrato.", false);
+    case "ExplainQuattro":
+      return response("Lo Sky-Watcher Quattro è un Newton con specchio principale da venti centimetri e focale nominale di ottocento millimetri. A parità di camera inquadra una porzione di cielo più ampia del Celestron.", false);
     case "ExplainImaging":
       return response("Il telescopio raccoglie la luce della galassia e la concentra sul sensore della camera. Mentre la montatura insegue il cielo, la camera registra una serie di esposizioni. Combinandole si rendono più visibili i dettagli deboli.", false);
     case "ExplainTracking":

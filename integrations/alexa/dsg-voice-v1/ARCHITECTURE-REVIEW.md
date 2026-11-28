@@ -41,3 +41,5 @@ Il saluto propone cupola, telescopi e fotografia. Le schede italiane descrivono 
 | ExplainAllsky | come vedete tutto il cielo | [Portale DSG](https://maininimassimo-bit.github.io/digital-stargate-manual/chapters/27-sistema-allsky/) |
 | ExplainWeatherStation | come misurate il meteo | [Portale DSG](https://maininimassimo-bit.github.io/digital-stargate-manual/chapters/26-monitoraggio-meteo-sicurezza-ambientale/) |
 | ExplainArchive | che fine fanno le immagini | [Portale DSG](https://maininimassimo-bit.github.io/digital-stargate-manual/chapters/28-gestione-dati-archiviazione/) |
+
+Alla domanda sui telescopi segue una scelta vocale fra il Celestron e il Quattro. Gli intent ExplainCelestron ed ExplainQuattro accettano anche «il primo telescopio» e «il secondo telescopio» nello stesso ordine della presentazione. Le caratteristiche nominali provengono dai capitoli [8](https://maininimassimo-bit.github.io/digital-stargate-manual/chapters/08-c8-xlt/) e [9](https://maininimassimo-bit.github.io/digital-stargate-manual/chapters/09-quattro-200p/).
