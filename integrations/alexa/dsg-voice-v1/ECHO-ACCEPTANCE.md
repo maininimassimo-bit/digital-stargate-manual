@@ -41,3 +41,5 @@ Alle 19:10 Europe/Rome del 28 novembre, la cronologia attribuisce a Echo Plus «
 ### Riprova con atlante stellare
 
 La build italiana in Development è riuscita alle 19:15 Europe/Rome del 28 novembre. «Apri atlante stellare» ha aperto Digital StarGate nel simulatore. Il proprietario ha poi confermato che «Alexa, apri atlante stellare» funziona direttamente su Echo Plus. La prima lettura di CloudWatch dopo il riscontro mostrava ancora come ultimo evento quello del controllo in simulatore attorno alle 19:16. La correlazione Lambda della singola prova Echo e le prove della matrice restano aperte. Il lettore F9 rimane disabilitato.
+
+La lettura degli eventi all'interno del flusso CloudWatch, anziché del riepilogo dei flussi, mostra un'esecuzione Lambda successiva al simulatore alle 19:17:01 Europe/Rome, con START e REPORT, oltre a esecuzioni alle 19:21:39. Il log di piattaforma non attribuisce queste richieste a un dispositivo. Il riscontro delle 19:17:01 è compatibile con la prova riuscita riferita dal proprietario. La conferma puntuale richiede l'orario della voce «Apri atlante stellare» attribuita a Echo Plus nella cronologia Alexa.
