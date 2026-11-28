@@ -13,3 +13,7 @@ Usare un Echo in italiano registrato allo stesso account Amazon che accede alla 
 | «Aiuto», poi «Stop» | Elenco delle consultazioni disponibili e chiusura della sessione. | Da eseguire |
 
 Il simulatore Development ha già confermato il routing di `ExplainUnavailableStatus` in Skill I/O. La matrice sopra verifica riconoscimento e risposta sul dispositivo fisico. La prova con meteo disponibile sarà eseguita quando una fonte F9 fresca e approvata sarà collegata.
+
+## Primo tentativo su dispositivo
+
+Il 28 novembre 2026 il proprietario ha riferito che Echo ha risposto che la skill non era disponibile sul dispositivo. L'apertura resta da verificare. Controlli per la riprova: skill visibile e abilitata nella scheda Dev dell'app Alexa, stesso account della Developer Console e lingua Italiano (Italia) sul dispositivo. [Guida Amazon al collaudo su dispositivo](https://www.developer.amazon.com/en-US/docs/alexa/test/test-your-skill-overview.html)
