@@ -1,0 +1,9 @@
+# IC 1805 — Verifica delle giunzioni su altri puntamenti IGAPS
+
+Ho riusato la risposta nominale della riga e i coefficienti stellari stimati nel campo 0834o. I tre nuovi confronti di giunzione sono 0842/0842o nel 2013, 0857/0857o e 0872/0872o nel 2003. Le regioni comuni contengono rispettivamente 19, 18 e 18 celle con almeno 40 campioni. Tutte e sei le suddivisioni per confronto sono valutabili. Ho confrontato nessuna compensazione, offset, piano e una regola che ammette il piano solo se tutte le celle di verifica ricadono nel rettangolo della stima. Negli altri casi la regola usa l’offset. [Iniezione precedente su 0834](../bkl046-ic1805-igaps-physical-injection-v2/README.md) · [Risposta nominale della riga](../bkl046-ic1805-igaps-line-leakage-v1/README.md)
+
+Sulle iniezioni, la sola sottrazione del continuo lascia tutti i 432 casi fuori dalla tolleranza congiunta del 5%. Con la correzione nominale della riga passano 430/432. Entrambi i casi esclusi sono profili stretti nel campo 0857 con il piano applicato fuori dall’area di stima, nella prova con variazione ipotetica della risposta stretta. Recuperano il 93,64% e il 94,71% della somma. La regola che limita l’estrapolazione passa in tutti e 36 i casi di quel test, come l’offset e l’assenza di correzione di giunzione.
+
+Sulla giunzione osservata, la media degli errori mediani nelle sei suddivisioni è minima con l’offset nel 0842 e senza compensazione nel 0857 e nel 0872. Il piano senza vincoli ha un errore medio superiore all’offset in tutti e tre. La regola geometrica riduce i rischi riscontrati nelle iniezioni senza garantire un miglioramento della giunzione osservata.
+
+I puntamenti possono sovrapporsi nello stesso complesso e le suddivisioni riusano celle. Le iniezioni usano una risposta simulata. La verifica scientifica richiede una risposta misurata, campi esterni e riproduzione nativa. PixInsight è rimasto chiuso.
