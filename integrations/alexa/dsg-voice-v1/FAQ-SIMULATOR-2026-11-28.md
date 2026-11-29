@@ -26,4 +26,16 @@ Le pagine di riferimento per questo campione sono la [struttura della cupola](ht
 
 Il commit `dfc1180` corregge l’instradamento delle cinque formulazioni che il simulatore aveva chiesto di riformulare. AWS ha confermato l’hash del bundle Lambda `dsg-voice-432-fix5.zip`. Lo SHA-256 ricalcolato sullo ZIP è `009e41b66ebe3c1fab939cb054bbbee008d4e77861b26b7b84edd241be310ea7`.
 
-Nel package locale il comando `node --test test/*.test.mjs` ha superato 27 prove su 27. Il modello italiano importato contiene 27 intent. La console Alexa ha salvato il modello senza errori e ha avviato la build in Development. La console ha poi confermato la build riuscita del modello it-IT con 27 intent. Il campo «Last successful build» riporta «11/29/2026 7:22 AM» nella forma visualizzata dalla console. Restano da verificare nel simulatore le risposte post-build alle cinque formulazioni. Il verbale del 28 novembre conserva gli esiti precedenti alla correzione. La skill resta privata e la lettura meteo usa la proiezione F9 in sola lettura.
+Nel package locale il comando `node --test test/*.test.mjs` ha superato 27 prove su 27. Il modello italiano importato contiene 27 intent. La console Alexa ha salvato il modello senza errori e ha avviato la build in Development. La console ha poi confermato la build riuscita del modello it-IT con 27 intent. Il campo «Last successful build» riporta «11/29/2026 7:22 AM» nella forma visualizzata dalla console. Le cinque prove successive alla build sono riportate qui sotto. Il verbale del 28 novembre conserva gli esiti precedenti alla correzione. La skill resta privata e la lettura meteo usa la proiezione F9 in sola lettura.
+
+### Risposte del simulatore italiano dopo la build
+
+| Domanda inviata | Risposta osservata |
+|---|---|
+| dal manuale a cosa serve la cupola | A Manciano la copertura mobile protegge gli strumenti quando sono a riposo. Scorre sulle guide per lasciare al telescopio la vista del cielo. I sensori segnalano quando la copertura raggiunge le estremità della corsa. |
+| dove si trova digital stargate | A Manciano, in provincia di Grosseto, presso l’agriturismo La Svolta. |
+| dal portale come cerco una parola in tutto il portale | Usa la ricerca del portale. La mappa serve invece a sfogliare per argomento. |
+| dal manuale cosa significa observing nel manuale | È il termine previsto dal manuale per una sequenza osservativa in corso. |
+| dal manuale quanto vento è previsto | Il dato meteo non è aggiornato e non posso presentarlo come corrente. Fonte MeteoHub; autorità ItaliaMeteo e ARPAE, modello ICON due I, licenza CC BY quattro. Il run era inizializzato il 28 novembre alle ore 13:00 CET. I dati erano stati recuperati il 28 novembre alle ore 15:49 CET. |
+
+Tutte e cinque le formulazioni hanno ricevuto una risposta pertinente nel simulatore it-IT in Development. La prova sul vento ha verificato il comportamento con proiezione F9 scaduta. Alexa ha comunicato fonte, ora del run e ora di recupero e ha omesso il valore corrente del vento.
