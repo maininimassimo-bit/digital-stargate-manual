@@ -1,0 +1,29 @@
+{
+  "axis": "FILTER_COLOR/2",
+  "chip": 1,
+  "comparison": "Same three colors and radii on UVIS1; report GD153 within-visit dithers separately",
+  "limitations": "Correlated color comparisons; observing setups and detector positions are not matched across stars",
+  "parents": {
+    "gd": [
+      "BKL046-WFC3-GD153-incertezza-dither-v1",
+      "riscontro.json",
+      "bbccd93334fa2b7f082ff0b134e3bd2f7fd8c4498fc12517f9bdfc630911b24a"
+    ],
+    "grw": [
+      "BKL046-WFC3-GRW70-aperture-growth-v1",
+      "riscontro.json",
+      "5d42f0e20af4d6b6304d2a8e1cfb514682a1b2b2f7d462e8b87f3c5f97a87323"
+    ],
+    "observations": [
+      "BKL046-WFC3-GD153-correzione-epoca-v1",
+      "osservazioni.json",
+      "5e114979c2ce2a6a248fd89fadae8a8146842e5d8a1e274a920142ec264c092f"
+    ]
+  },
+  "physicalVisitAggregation": "Equal-weight mean of 2 dither triplets per visit; independent exposure ERR/sky terms only",
+  "radiiPx": [
+    5,
+    10
+  ],
+  "schema": "BKL046_GD153_UVIS1_APERTURE_GROWTH_V1"
+}
