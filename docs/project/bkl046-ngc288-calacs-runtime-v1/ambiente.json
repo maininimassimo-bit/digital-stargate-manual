@@ -1,0 +1,62 @@
+{
+  "host": "DSG-SHARED",
+  "emulator": "QEMU 11.0.0, TCG, 2 vCPU, 3072 MiB",
+  "distribution": "Debian 12 genericcloud amd64",
+  "windowsInstalledFeaturesChanged": false,
+  "disk": "Guest overlay and dedicated results image on O:",
+  "inputConnection": "Read-only ISO over virtio; outbound user-mode network without host forwarding",
+  "condaTarget": "linux-64/hstcal-3.2.0-h37ee53d_2.conda",
+  "condaPublisherPackageSha256": "2857329715bba08ddbcf8ff4102798a320af29f69abf6452c596dd4b68092717",
+  "inputs": [
+    {
+      "file": "debian-12-genericcloud-amd64.qcow2",
+      "bytes": 350289920,
+      "sha256": "b94ebc662796cbd4fd1f5053ce63b59ebc56e034f8f550689713c0cae493310e"
+    },
+    {
+      "file": "qemu-w64-setup-20260422.exe",
+      "bytes": 185604552,
+      "sha256": "da95183368398b651acdb9236f033a76175c9d1298dd90e6c7836f528a63b27d"
+    },
+    {
+      "file": "qemu\\qemu-system-x86_64.exe",
+      "bytes": 25287296,
+      "sha256": "a930e028f93d0fa47e4d58bdad2432f7466dc2b6af0ae376f77ef7a298ffdd02"
+    },
+    {
+      "file": "kernel\\boot\\vmlinuz-6.1.0-56-cloud-amd64",
+      "bytes": 14186432,
+      "sha256": "51349501a3d1ff83836437d2b365fd2d57f2feb8642d315e5181dec23d4c3275"
+    },
+    {
+      "file": "kernel\\boot\\initrd.img-6.1.0-56-cloud-amd64",
+      "bytes": 14586155,
+      "sha256": "115c80d537864fbf0c26cea4e56cfc944927b8dca67451883a7e2a0c8342e34f"
+    },
+    {
+      "file": "ngc288-seed.iso",
+      "bytes": 2080067584,
+      "sha256": "0f1d3a775982ec70b1d9f50393b440f1a099f4f4b228f09edd240e5f1e8276ce"
+    },
+    {
+      "file": "micromamba-2.10.0-0.tar.bz2",
+      "bytes": 7317886,
+      "sha256": "9a97976244929bbae28fb1fae504e74a3e7e6d1932870e3a03321f01b7fbd07b"
+    },
+    {
+      "file": "run-calacs.sh",
+      "bytes": 1780,
+      "sha256": "33a88ea06844a30a45ef6b02bfb2d861b56d40483cc2b7370e715c5c7c2aee13"
+    },
+    {
+      "file": "seed.py",
+      "bytes": 2174,
+      "sha256": "0bdd5b2d81f113e739bd9a1196f97d2fcca3d4355f65c5f20e3f27b88e0a0134"
+    },
+    {
+      "file": "verifica-calacs.py",
+      "bytes": 4737,
+      "sha256": "351d8c5158ddbd79999b03eeb37221b9fc3b9531e9e0a4f29d3526c6ba48f9e9"
+    }
+  ]
+}
