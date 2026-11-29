@@ -755,3 +755,55 @@ Dopo backup preventivo, corretti robots per i soli dati pubblici necessari al re
 Il rilevatore temporale resta privato e quello ordinario attivo. Un servizio separato permette la revisione autenticata dei soli candidati successivi al **24/11 alle 19:19:36 Europe/Rome**. Pubblicazione solo con decisione manuale, conferma CSRF e hash dell’anteprima coerente; storico privato precedente escluso. Dieci test sintetici e controllo browser positivi, nessun candidato reale pubblicato. Acquisizione, parametri fotografici, maschere e calibrazione invariati. [Procedura e limiti](../operations/allsky-meteor-shadow.md#revisione-manuale-dei-nuovi-candidati-24-novembre-2026).
 
 [Nuovo snapshot e copia pubblica sanificata](../operations/allsky-configuration-backup.md#seo-e-revisione-manuale-meteore-24-novembre-2026). Il privato rimane su Raspberry e PC fuori da Git; candidati e registri privati esclusi dagli archivi pubblici e dal backup di sola configurazione.
+
+
+## 27.45 Protezione luci, maschere e mappa aggiornata — 29 novembre 2026
+
+Dopo il montaggio della protezione per le luci, le maschere precedenti non coincidevano più con il campo effettivamente visibile: comprendevano parte della nuova bordatura nera ed escludevano ancora alcune zone secondo la vecchia sagoma degli apparati. Con autorizzazione Owner sono state aggiornate le maschere di stelle e meteore e verificata separatamente la calibrazione stellare.
+
+### Maschere del campo utile
+
+Le nuove PNG mantengono **1936 × 1096 pixel** e seguono il bordo della protezione, compresa la sporgenza sinistra. Sono state ricavate dal fotogramma delle 17:53:02 locali, con segmentazione del campo e controllo visivo del contorno. Il margine interno è di **14 pixel per le meteore** e **20 per le stelle**; la maschera meteore mantiene un bordo sfumato. Non sono maschere aggiornate automaticamente dal meteo.
+
+| Maschera | Pixel con valore superiore a 127 |
+| --- | ---: |
+| Meteore precedente | 1.133.624 |
+| Meteore corrente | 892.548 |
+| Stelle corrente | 873.777 |
+
+Il cambiamento del campo analizzato rende i conteggi di stelle e candidati precedenti e successivi non direttamente confrontabili. Non sono state cambiate le soglie scientifiche o i parametri fotografici.
+
+Il rilevatore temporale carica una copia fissata della maschera e ne verifica l’hash. Sono stati aggiornati insieme PNG di produzione, copia privata e hash nel profilo; poi è stato riavviato **soltanto `dsg-meteor-shadow`**. Il primo fotogramma ha inizializzato il confronto, il successivo è stato elaborato senza errori. Allsky ha mantenuto il proprio processo e l’acquisizione è rimasta attiva; nessuna candidata è stata pubblicata o modificata da questo intervento.
+
+### Calibrazione della mappa
+
+Il bordo della protezione limita il campo visibile ma non rappresenta necessariamente l’orizzonte ottico: la scala della mappa è stata verificata sulle stelle, senza adattarla arbitrariamente al nuovo cerchio.
+
+| Parametro | Valore corrente |
+| --- | ---: |
+| Centro X / Y su immagine 1936 × 1096 | 1048,7327 / 512,4011 |
+| Raggio dell’orizzonte nel modello | 764,7490 px |
+| Azimut del modello | 324,0325° |
+| Inclinazione / direzione inclinazione | 1,0482° / 150,0184° |
+
+La stima usa 35 stelle; sulle 18 associazioni di verifica entro 4 pixel, su 20 riservate, l’errore RMS passa da **4,68 a 1,32 pixel**. Le due associazioni esterne a quel limite non sono usate per il valore RMS. Su un secondo fotogramma delle 17:55:33 locali, senza riadattare i parametri, **58 delle 66 posizioni previste nel settore di verifica** trovano una stella entro 5 pixel: RMS **1,69 pixel**, mediana **0,91 pixel** sulle corrispondenze. Sono verifiche sui riferimenti disponibili, non una certificazione astrometrica dell’intero campo.
+
+La pagina pubblica serve gli stessi parametri verificati. NTP risulta sincronizzato al controllo; il collegamento della mappa all’istante del fotogramma è conservato.
+
+### Ritaglio della sola mappa
+
+La proprietà `overlayVisibleField` descrive il contorno con **63 vertici** nelle coordinate di riferimento 1936 × 1096. Il controller applica un `clip-path` al solo canvas `starmap_inner`, seguendo il campo utile e la rientranza sinistra. Il calcolo considera dimensioni effettive, posizione della foto e ridimensionamento del canvas; viene richiamato al layout e alla ricreazione della mappa.
+
+È un ritaglio di visibilità: non modifica fotografia, proiezione, centro, scala, rotazione o sincronizzazione. Il pulsante di aiuto e gli altri elementi esterni al canvas non ricevono il ritaglio. Verificata la geometria a quattro scale di visualizzazione (0,3; 0,6; 1; 1,5); non è stato eseguito un collaudo automatico visivo nel browser.
+
+### Leggibilità delle etichette
+
+Stato finale accettato dall’Owner: nomi a **17 px**, testo bianco **senza contorno nero**, punti cardinali azzurri a **20 px** e nomi dei pianeti color oro. Il contorno nero inizialmente provato è stato rimosso su richiesta; non descrive lo stato corrente.
+
+Il renderer personalizza soltanto il disegno delle etichette e ripristina lo stato grafico dopo ogni scritta. Opacità del canvas e trasparenza delle linee restano invariate. Controllati sintassi JavaScript/PHP, preservazione dello stato di disegno e contenuti HTTP serviti. I riferimenti cache correnti sono `dsg-visible-field-20261129` per il controller e `dsg-readable-text-no-outline-20261129` per VirtualSky. Per vedere le modifiche su una pagina già aperta usare Ctrl+F5.
+
+### Backup e ripristino
+
+I backup mirati prima/dopo e lo [snapshot completo delle 18:14:30](../operations/allsky-configuration-backup.md) sono verificati e conservati privatamente su Raspberry e J:. Solo l’export sanificato è aggiunto al repository; fotografie di verifica, candidate, anteprime e registri individuali restano esclusi.
+
+Per annullare le maschere ripristinare in modo coordinato la PNG meteore di produzione, la copia fissata e il relativo hash privato, oltre alla PNG stelle; riavviare soltanto il rilevatore temporale per ricaricarla. Il ripristino della sola PNG di produzione lascerebbe il temporale in pausa per hash diverso. Per annullare la presentazione web confrontare e ripristinare soltanto configurazione, controller, renderer e riferimenti cache pertinenti. Non ripristinare indiscriminatamente impostazioni fotografiche, database o credenziali. Nessun ripristino completo dello snapshot è stato collaudato.
