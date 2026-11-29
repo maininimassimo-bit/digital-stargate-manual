@@ -1,0 +1,117 @@
+{
+  "axis": "NOISE_FLUX/3",
+  "baseDeliverySha256": "65511eaafd15af1ea7c7f07cdd90d7947d622b6d6f88b31f022e9ac2399c4c0d",
+  "baseVersion": "1.171",
+  "evidence": {
+    "completedNativeRuns": 0,
+    "detailsSha256": "2b5ac8b70ad4fc1be218bf428bccb79e0584810c4806b11976abf63c4ef2c328",
+    "protocolSha256": "15c520c895a9938de0f5614c839406d02e3c639b6ab7eb7c0884687a63365c69",
+    "scienceClosures": 0,
+    "summarySha256": "b11dbce60069b7d5835e67e3c153dc03f4b6bd08816cb7d26cc9d2a7bf129321"
+  },
+  "finalKnowledgeAccepted": false,
+  "fourLocalTiles7x7": [
+    {
+      "aperture": 7,
+      "budget": 4,
+      "eligibleBeforeGuards": 25,
+      "field": "0857-2003",
+      "scored": 25,
+      "scores": {
+        "localAll": {
+          "medianAbsoluteRelativeError": 0.08943104534139468,
+          "medianPredictionRatio": 0.9897502569466976,
+          "winsAgainstTransfer": 21
+        },
+        "localPerAperture": {
+          "medianAbsoluteRelativeError": 0.09640728439518814,
+          "medianPredictionRatio": 1.0022145510093334,
+          "winsAgainstTransfer": 20
+        },
+        "scaleAtOne": {
+          "medianAbsoluteRelativeError": 0.07678394704919633,
+          "medianPredictionRatio": 1.0052431359718121,
+          "winsAgainstTransfer": 21
+        },
+        "transferred": {
+          "medianAbsoluteRelativeError": 0.21327977211325533,
+          "medianPredictionRatio": 0.7867202278867447,
+          "winsAgainstTransfer": 0
+        }
+      }
+    },
+    {
+      "aperture": 7,
+      "budget": 4,
+      "eligibleBeforeGuards": 30,
+      "field": "0872-2003",
+      "scored": 30,
+      "scores": {
+        "localAll": {
+          "medianAbsoluteRelativeError": 0.13555375028911787,
+          "medianPredictionRatio": 1.014304679874003,
+          "winsAgainstTransfer": 28
+        },
+        "localPerAperture": {
+          "medianAbsoluteRelativeError": 0.1530200953497227,
+          "medianPredictionRatio": 1.0414746184665997,
+          "winsAgainstTransfer": 28
+        },
+        "scaleAtOne": {
+          "medianAbsoluteRelativeError": 0.1664706519088854,
+          "medianPredictionRatio": 1.024714809722131,
+          "winsAgainstTransfer": 29
+        },
+        "transferred": {
+          "medianAbsoluteRelativeError": 0.7861297056465805,
+          "medianPredictionRatio": 1.7861297056465806,
+          "winsAgainstTransfer": 0
+        }
+      }
+    },
+    {
+      "aperture": 7,
+      "budget": 4,
+      "eligibleBeforeGuards": 211,
+      "field": "0842-2013",
+      "scored": 211,
+      "scores": {
+        "localAll": {
+          "medianAbsoluteRelativeError": 0.1378853009447043,
+          "medianPredictionRatio": 1.0032128257287594,
+          "winsAgainstTransfer": 80
+        },
+        "localPerAperture": {
+          "medianAbsoluteRelativeError": 0.14728271060646442,
+          "medianPredictionRatio": 1.0160248395372768,
+          "winsAgainstTransfer": 67
+        },
+        "scaleAtOne": {
+          "medianAbsoluteRelativeError": 0.13788107611014566,
+          "medianPredictionRatio": 1.0111203888566773,
+          "winsAgainstTransfer": 77
+        },
+        "transferred": {
+          "medianAbsoluteRelativeError": 0.13792411784095915,
+          "medianPredictionRatio": 1.013744581488718,
+          "winsAgainstTransfer": 0
+        }
+      }
+    }
+  ],
+  "limitation": "Retrospective three-field result, without Gaia masking or application-image acceptance.",
+  "nativeTransition": {
+    "qualification": "WINFORMS_AND_R4_REPLICA_ONLY",
+    "required": [
+      "Authenticate independent ARB and RQ decisions for the exact subject.",
+      "Obtain operating authorization and canonical R4 admission.",
+      "Observe PixInsight on the same original process and verify native results."
+    ],
+    "scienceClosure": false,
+    "scope": "IGAPS complete launcher",
+    "subjectSha256": "8aaa0f1a7ab615c64fcf8ef78b68fbb8c424ac52ca02705d99ac64407d165520"
+  },
+  "parentSha256": "55e6fec7e5c5509d5bdf9fc404b6472c59e4278620644b228d4c0fb42aca67ee",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V105",
+  "scientificClosures": 0
+}
