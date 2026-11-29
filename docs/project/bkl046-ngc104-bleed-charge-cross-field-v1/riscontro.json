@@ -1,0 +1,378 @@
+{
+  "field": "NGC104",
+  "pairedFLTAndFLC": [
+    {
+      "commonAperturePixels": 429,
+      "coverage": 0.9727891156462585,
+      "index": 0,
+      "records": [
+        {
+          "errorsPct": {
+            "flc": [
+              1.7876487664288339,
+              2.558766567860885
+            ],
+            "flt": [
+              2.666945537273999,
+              3.44153856352627
+            ]
+          },
+          "flcMinusFltErrorPctPoints": [
+            -0.8792967708451653,
+            -0.8827719956653852
+          ],
+          "rates": {
+            "flc": [
+              11036.353757385099,
+              10842.527449189947,
+              10761.004765090058
+            ],
+            "flt": [
+              10921.382570172496,
+              10637.681400784839,
+              10558.024099250397
+            ]
+          },
+          "sky": [
+            16,
+            22
+          ],
+          "skyPixels": 645
+        },
+        {
+          "errorsPct": {
+            "flc": [
+              1.8063306950602314,
+              2.494518106582405
+            ],
+            "flt": [
+              2.6554114699489344,
+              3.455538575520011
+            ]
+          },
+          "flcMinusFltErrorPctPoints": [
+            -0.849080774888703,
+            -0.9610204689376061
+          ],
+          "rates": {
+            "flc": [
+              11064.001162598082,
+              10867.694658142631,
+              10794.724797957297
+            ],
+            "flt": [
+              10952.564933123267,
+              10669.252381623828,
+              10586.73618051697
+            ]
+          },
+          "sky": [
+            20,
+            28
+          ],
+          "skyPixels": 1109
+        }
+      ],
+      "status": "MEASURED"
+    },
+    {
+      "index": 1,
+      "status": "PREVIOUS_SUPPORT_SCREEN_FAILED"
+    }
+  ],
+  "passesAcrossInstruments": false,
+  "program": 17656,
+  "protocolSha256": "5da895819ba353daa2f829843f1ff6d9f12e44b3a452c081f1cb80a0ccc9137c",
+  "results": {
+    "flc": {
+      "astrometricLinks": [
+        {
+          "distancePx": 0.10940381114995214,
+          "gaiaDR3": "4689641598997168000",
+          "matches": 1,
+          "nearestBrightNeighbourPx": 52.185181062511845
+        },
+        {
+          "distancePx": 0.11005612543169961,
+          "gaiaDR3": "4689641598997168000",
+          "matches": 1,
+          "nearestBrightNeighbourPx": 52.192623405527904
+        },
+        {
+          "distancePx": 0.47843546545099574,
+          "gaiaDR3": "4689641598997168000",
+          "matches": 1,
+          "nearestBrightNeighbourPx": 51.774956892215066
+        },
+        {
+          "distancePx": 0.2657366772990972,
+          "gaiaDR3": "4689641598997168000",
+          "matches": 1,
+          "nearestBrightNeighbourPx": 51.94609154168355
+        }
+      ],
+      "longMeasurements": [
+        {
+          "badCore": 0,
+          "badTrail": 0,
+          "centerXY": [
+            2294,
+            456
+          ],
+          "componentsAtCore": 1,
+          "cr4096InAperture": 0,
+          "cr4096InCore": 0,
+          "cr4096InTrail": 0,
+          "file": "jfdp02vfq_flc.fits",
+          "measurements": [
+            {
+              "bothWithinFivePct": true,
+              "errorsPct": [
+                1.8173604875962128,
+                2.580904591596664
+              ],
+              "expected": [
+                10857.55514036545,
+                10776.738713133778
+              ],
+              "rate": 11054.876057405423,
+              "sky": [
+                16,
+                22
+              ]
+            },
+            {
+              "bothWithinFivePct": true,
+              "errorsPct": [
+                1.8538601956332137,
+                2.516294949829164
+              ],
+              "expected": [
+                10882.126604624755,
+                10811.809013982294
+              ],
+              "rate": 11083.866018186305,
+              "sky": [
+                20,
+                28
+              ]
+            }
+          ],
+          "nearestBrightNeighborPx": 52.185181062511845,
+          "nominalPixels": 441,
+          "projectedXY": [
+            2294.0,
+            456.0
+          ],
+          "status": "MEASURED",
+          "support": 0.9886621315192744,
+          "trailMaxRadius": 3.1622776601683795,
+          "trailPixels": 11,
+          "trailSpanY": 6,
+          "usedPixels": 436,
+          "withinFivePctBothBackgrounds": true
+        },
+        {
+          "badCore": 0,
+          "badTrail": 0,
+          "centerXY": [
+            2294,
+            456
+          ],
+          "componentsAtCore": 1,
+          "cr4096InAperture": 12,
+          "cr4096InCore": 0,
+          "cr4096InTrail": 0,
+          "file": "jfdp02vdq_flc.fits",
+          "nearestBrightNeighborPx": 52.192623405527904,
+          "nominalPixels": 441,
+          "projectedXY": [
+            2294.0,
+            456.0
+          ],
+          "status": "INSUFFICIENT_SUPPORT",
+          "support": 0.963718820861678,
+          "trailMaxRadius": 3.1622776601683795,
+          "trailPixels": 11,
+          "trailSpanY": 6,
+          "usedPixels": 425
+        }
+      ],
+      "shortReference": {
+        "coreComplete": true,
+        "sky": [
+          {
+            "annulus": [
+              16,
+              22
+            ],
+            "rate": [
+              10857.55514036545,
+              10776.738713133778
+            ],
+            "repeatDifferencePct": -0.747114075263428
+          },
+          {
+            "annulus": [
+              20,
+              28
+            ],
+            "rate": [
+              10882.126604624755,
+              10811.809013982294
+            ],
+            "repeatDifferencePct": -0.6482695613989784
+          }
+        ],
+        "status": "MEASURED",
+        "support": 0.9841269841269841
+      }
+    },
+    "flt": {
+      "astrometricLinks": [
+        {
+          "distancePx": 0.10940381114995214,
+          "gaiaDR3": "4689641598997168000",
+          "matches": 1,
+          "nearestBrightNeighbourPx": 52.185181062511845
+        },
+        {
+          "distancePx": 0.11005612543169961,
+          "gaiaDR3": "4689641598997168000",
+          "matches": 1,
+          "nearestBrightNeighbourPx": 52.192623405527904
+        },
+        {
+          "distancePx": 0.47843546545099574,
+          "gaiaDR3": "4689641598997168000",
+          "matches": 1,
+          "nearestBrightNeighbourPx": 51.774956892215066
+        },
+        {
+          "distancePx": 0.2657366772990972,
+          "gaiaDR3": "4689641598997168000",
+          "matches": 1,
+          "nearestBrightNeighbourPx": 51.94609154168355
+        }
+      ],
+      "longMeasurements": [
+        {
+          "badCore": 0,
+          "badTrail": 0,
+          "centerXY": [
+            2294,
+            456
+          ],
+          "componentsAtCore": 1,
+          "cr4096InAperture": 0,
+          "cr4096InCore": 0,
+          "cr4096InTrail": 0,
+          "file": "jfdp02vfq_flt.fits",
+          "measurements": [
+            {
+              "bothWithinFivePct": true,
+              "errorsPct": [
+                2.727346240704022,
+                3.4818367044656413
+              ],
+              "expected": [
+                10662.21668212352,
+                10584.4780077299
+              ],
+              "rate": 10953.012247979133,
+              "sky": [
+                16,
+                22
+              ]
+            },
+            {
+              "bothWithinFivePct": true,
+              "errorsPct": [
+                2.7321393302842014,
+                3.509198349947374
+              ],
+              "expected": [
+                10693.465292027222,
+                10613.187850127499
+              ],
+              "rate": 10985.625663040988,
+              "sky": [
+                20,
+                28
+              ]
+            }
+          ],
+          "nearestBrightNeighborPx": 52.185181062511845,
+          "nominalPixels": 441,
+          "projectedXY": [
+            2294.0,
+            456.0
+          ],
+          "status": "MEASURED",
+          "support": 0.9954648526077098,
+          "trailMaxRadius": 3.1622776601683795,
+          "trailPixels": 11,
+          "trailSpanY": 6,
+          "usedPixels": 439,
+          "withinFivePctBothBackgrounds": true
+        },
+        {
+          "badCore": 0,
+          "badTrail": 0,
+          "centerXY": [
+            2294,
+            456
+          ],
+          "componentsAtCore": 1,
+          "cr4096InAperture": 12,
+          "cr4096InCore": 0,
+          "cr4096InTrail": 0,
+          "file": "jfdp02vdq_flt.fits",
+          "nearestBrightNeighborPx": 52.192623405527904,
+          "nominalPixels": 441,
+          "projectedXY": [
+            2294.0,
+            456.0
+          ],
+          "status": "INSUFFICIENT_SUPPORT",
+          "support": 0.9546485260770975,
+          "trailMaxRadius": 3.1622776601683795,
+          "trailPixels": 11,
+          "trailSpanY": 6,
+          "usedPixels": 421
+        }
+      ],
+      "shortReference": {
+        "coreComplete": true,
+        "sky": [
+          {
+            "annulus": [
+              16,
+              22
+            ],
+            "rate": [
+              10662.21668212352,
+              10584.4780077299
+            ],
+            "repeatDifferencePct": -0.7317719346788119
+          },
+          {
+            "annulus": [
+              20,
+              28
+            ],
+            "rate": [
+              10693.465292027222,
+              10613.187850127499
+            ],
+            "repeatDifferencePct": -0.7535434248084343
+          }
+        ],
+        "status": "MEASURED",
+        "support": 0.9931972789115646
+      }
+    }
+  },
+  "scienceSample": 1,
+  "scientificClosures": 0
+}
