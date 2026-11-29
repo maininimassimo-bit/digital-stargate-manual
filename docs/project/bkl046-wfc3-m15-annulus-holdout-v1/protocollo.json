@@ -1,0 +1,34 @@
+{
+  "anchor": "ibv402d2q_flc.fits",
+  "centers": "Frozen WFC3 field detection and strict photometry. Require one distinct local peak across all nine exposures.",
+  "comparison": "Two comparisons relative to the earliest exposure per band. Diagnostic cap for repeat absence only.",
+  "edgeMargin": 40,
+  "footprintGridPx": 8,
+  "observationGroups": {
+    "F438W": [
+      "ibv402cyq_flc.fits",
+      "ibv402czq_flc.fits",
+      "ibv402d0q_flc.fits"
+    ],
+    "F606W": [
+      "ibv402d2q_flc.fits",
+      "ibv402d3q_flc.fits",
+      "ibv402d4q_flc.fits"
+    ],
+    "F814W": [
+      "ibv402d6q_flc.fits",
+      "ibv402d7q_flc.fits",
+      "ibv402d8q_flc.fits"
+    ]
+  },
+  "pins": {
+    "acquisition": "7142df1f7fced0eba1c3cc359ff9f344b036c342855fa93a1ae8db9baae9b970",
+    "cohortCode": "28edbe42674e436266e3927324fdebcd4e069491e255d10fea3a2587d63d709c",
+    "cohortProtocol": "3e7df34612344d0c3b851191724b6d258c1c99c319b635c1c5e50af9477175e9",
+    "priorAnnulus": "6616dec484bc5665c2dddafde23e96ed179d67a005b45e7d8a5f4c0566ba7b7b",
+    "skyHelper": "9ac931e6b84045db62f9f9d320161e49e06544f7a8c3e2d9e351208eed476c98",
+    "skyRule": "0ac7c1984b73874028672a7b83d99e8a0b58960fa53cdb54b411615099d3074a"
+  },
+  "schema": "BKL046_WFC3_M15_ANNULUS_HOLDOUT_V1",
+  "timeLimitDays": 0.16
+}
