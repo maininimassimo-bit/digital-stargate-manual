@@ -1,0 +1,23 @@
+{
+  "schema": "BKL046_UVIS_APERTURE_WCS_COVARIANCE_V1",
+  "fields": {
+    "Omega": {
+      "inputsSha256": "3e163b5dc6aee0e49e95eabcc38def44c52d0553fe56d34223b5b9eb15a0143c",
+      "masksReceiptSha256": "38147058cf8486bbef4664f440ebdab0f793fceb0a6d9646ca22c6faeb124719"
+    },
+    "NGC2808": {
+      "inputsSha256": "86807cfb20762c833c6e4f3003ddf3d0f2a8d57d06dc99227803eda1528b768f",
+      "masksReceiptSha256": "4a555ffee0282bdec4cb781941117d5d2f48139afa86d6c1eb8f5db9827df239"
+    }
+  },
+  "grid": "6 by 6 fixed interior pixel grid per detector and each direction. Keep every field, pose, detector and aperture, including missing coverage.",
+  "radii": [
+    3,
+    5,
+    9
+  ],
+  "support": "Use common 80 percent aperture and annulus support. Annulus extends from r+3 to r+6. Accept recomputed mask 1, archived DQ excluding 4096 in 0 or 64 and finite positive ERR. Require all four peer interpolation samples, in exactly one peer extension.",
+  "estimand": "Difference between primary aperture and exposure-scaled bilinearly mapped peer aperture, with compensated flat background. Treat input ERR as conditional independent standard deviations. Propagate through the exact signed aperture operator, comparing shared-input covariance with diagonal output variance.",
+  "control": "Integer identity yields equal full and diagonal variance; Monte Carlo with 16384 fixed-seed independent input draws verifies exact propagation at first eligible aperture per radius and field. Accept within four percent relative variance.",
+  "limitation": "Real WCS, DQ and ERR with modeled independent inputs; not empirical noise, a measured detector covariance, AstroDrizzle or PixInsight. Cross-field trial counts are correlated; zero closures."
+}
