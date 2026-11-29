@@ -1,0 +1,46 @@
+{
+  "apertureRadiusPixels": 12,
+  "axes": [
+    "DIFFUSE_BACKGROUND/1",
+    "DIFFUSE_BACKGROUND/3"
+  ],
+  "confidenceMinimum": 80,
+  "diffuseGaiaExclusionArcsec": 10,
+  "diffuseMedianBoxPixels": 11,
+  "diffuseMinCommonSamplesPerCell": 40,
+  "diffuseUse": "For each repeat compare Halpha alone and subtract the same frozen scalar across both visits. Compare cell medians on identical common sites after centering each visit. Color model remains stellar.",
+  "fieldPairs": [
+    [
+      "0834_nov2003",
+      "0834_nov2013"
+    ],
+    [
+      "0840_aug2013",
+      "0840_oct2014"
+    ],
+    [
+      "0842o_nov2003",
+      "0842o_nov2013"
+    ]
+  ],
+  "fitPartition": "Only Gaia IDs with odd first SHA256 byte. Both frozen fits used only even IDs.",
+  "fitUse": "Apply each frozen coefficient and color model to all 6 visits. No fit to test fields or test IDs.",
+  "frozenFitSha256": "abc3f03b4db0c72b418758ced3acc93a7a1a693df5f9ecffad64bd952948e2e2",
+  "gaiaCatalogSha256": "d2976d0ce4e7801258ba4d5b878f964e08a09e08ca307883dc10391a46b9f8ad",
+  "gaiaReceiptSha256": "e205be51911ba9d4ea5a8132c0ec2dc2133f5049049e02da0f0531be75912071",
+  "geometrySha256": "c927342ac9b9a1755034adb45cd060a4345861bd3683ed6d1ab14f2fd9bfe61a",
+  "isolationRadiusArcsec": 10,
+  "magnitudeInterval": [
+    13,
+    18
+  ],
+  "minimumApertureSignalToSkyNoise": 20,
+  "saturationFraction": 0.8,
+  "scaleReferenceZP": 25,
+  "schema": "BKL046_IC1805_IGAPS_FIELD_TRANSFER_V1",
+  "scope": "External validation of stellar transfer and sensitivity of relative diffuse structure. The pointing of 0834 is offset from the training field 0834o. Fields can overlap geometrically. No scope extension to certified diffuse flux.",
+  "skyAnnulusPixels": [
+    18,
+    25
+  ]
+}
