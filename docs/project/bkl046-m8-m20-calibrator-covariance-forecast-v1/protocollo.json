@@ -1,0 +1,10 @@
+{
+ "schema":"BKL046_CALIBRATION_TRAIN_ONLY_APERTURE_COVARIANCE_V1",
+ "sourceCode":"07b25ba8c5e21161540857700c6a8e371dfcea78327f6c27493d1f1ac6a4d461",
+ "sourceReport":"cad901998a6ade041a413437b968da050baf1a4e1c7c6b37cd4fcd3a0de103e8",
+ "previousTrialsSha256":"693c0041ea5ba44c659e0b59bd6c8910984ed7fa280a2666b55afb14f5fa3caf",
+ "phasexy":[[0,0],[0.25,0.25],[0.5,0.5],[0.25,0.75]],
+ "design":"Use the same pinned disjoint held-out pair and tile design and four fixed interpolation phases. Average all 72 input covariance matrices from training pair/tile intersections per Bayer parity and calibrator type. Freeze covariance before forecasting. No brightness, variance, or spatial statistics from held-out data enter the predictor.",
+ "arms":"Output diagonal using trained input variances; exact propagation of the diagonal trained input covariance; exact propagation of the full trained covariance. Empirical held-out aperture dispersion is used only for evaluation. Verify unchanged matched truth variances against the previous study.",
+ "limitations":"No independent sensor or new illumination level. All trials use the calibration sequence at one exposure time. No physical gain calibration, astronomy scene transfer, native PixInsight or closure."
+}
