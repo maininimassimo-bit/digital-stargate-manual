@@ -1,0 +1,10 @@
+{
+ "schema":"BKL046_CALIBRATION_EMPIRICAL_RESAMPLE_COVARIANCE_V1",
+ "sourceCode":"07b25ba8c5e21161540857700c6a8e371dfcea78327f6c27493d1f1ac6a4d461",
+ "sourceReport":"cad901998a6ade041a413437b968da050baf1a4e1c7c6b37cd4fcd3a0de103e8",
+ "sourceGeometry":"Reproduce the pinned physical flat and short-dark temporal variance report exactly. Use the same disjoint training and validation pairs and detector tiles. Keep common Bayer parity support. Reblock each tile into disjoint 8x8 input windows. Keep only windows valid in both exposures for both calibrator types.",
+ "phasexy":[[0,0],[0.25,0.25],[0.5,0.5],[0.25,0.75]],
+ "estimand":"Empirical standard deviation across equal-size output apertures in the resampled pair difference. Use the existing compensated 7x7 border kernel with 3x3 and 5x5 inner square.",
+ "predictions":"Compare the diagonal of empirical output covariance, independent measured input variances propagated exactly, and input correlation trained only on disjoint pairs AND detector tiles with per-input-site measured variance conditioning. Predict on held-out pair and tile simultaneously. Report median and P90 relative error for each condition, both original and fractional.",
+ "limits":"Fixed interpolation phases and canonical Bayer calibration windows. Conditioning on estimated held-out variance is allowed in all comparisons and is not an independent acquisition prediction. No calibration gain, no empirical covariance transfer to UVIS, no PixInsight or scientific closure."
+}
