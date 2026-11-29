@@ -1,0 +1,919 @@
+{
+  "aperturePx": 12,
+  "astrometricProtocolSha256": "c53cd4956022b66fa6a0eb30c2a75aed149447b81bca2ffa7e6f52a4a73758a6",
+  "astrometry": {
+    "j9l947jfq": {
+      "1": {
+        "affineDeltaCoefficients": [
+          [
+            -0.08475823721106891,
+            -0.006620435329825006
+          ],
+          [
+            -0.0012701889057171178,
+            0.11423973377758903
+          ],
+          [
+            -0.28442115501115356,
+            -0.32458574511037186
+          ]
+        ],
+        "holdout": 102,
+        "holdoutP90Px": 0.9811081004072769,
+        "status": "HOLDOUT_OUTSIDE_THRESHOLD",
+        "train": 94
+      },
+      "2": {
+        "affineDeltaCoefficients": [
+          [
+            -0.11969031170172258,
+            0.32287398140953366
+          ],
+          [
+            0.16477089247948482,
+            -0.1257843365210508
+          ],
+          [
+            -0.5108000514023275,
+            -0.26130673500227725
+          ]
+        ],
+        "holdout": 103,
+        "holdoutP90Px": 1.0004690795849973,
+        "status": "HOLDOUT_OUTSIDE_THRESHOLD",
+        "train": 88
+      }
+    },
+    "j9l947jgq": {
+      "1": {
+        "affineDeltaCoefficients": [
+          [
+            -0.5735185273612631,
+            0.022705886332382012
+          ],
+          [
+            0.47498676806739965,
+            -0.014483094096270369
+          ],
+          [
+            -0.4260237492841886,
+            -0.08033287813981368
+          ]
+        ],
+        "holdout": 90,
+        "holdoutP90Px": 1.0335085946478733,
+        "status": "HOLDOUT_OUTSIDE_THRESHOLD",
+        "train": 87
+      },
+      "2": {
+        "affineDeltaCoefficients": [
+          [
+            -0.5686506636333463,
+            -0.17812615495743936
+          ],
+          [
+            0.3970860894310563,
+            0.01956987911905693
+          ],
+          [
+            0.03272151077588792,
+            -0.06984349521353854
+          ]
+        ],
+        "holdout": 111,
+        "holdoutP90Px": 1.1267849625461137,
+        "status": "HOLDOUT_OUTSIDE_THRESHOLD",
+        "train": 101
+      }
+    },
+    "j9oy11k6q": {
+      "1": {
+        "affineDeltaCoefficients": [
+          [
+            -0.06543673670204489,
+            0.09897910629778754
+          ],
+          [
+            0.09051530354255692,
+            0.041263150396442336
+          ],
+          [
+            0.020830336295779833,
+            -0.06995029887426887
+          ]
+        ],
+        "holdout": 119,
+        "holdoutP90Px": 0.30916480023716375,
+        "status": "PASS",
+        "train": 97
+      },
+      "2": {
+        "affineDeltaCoefficients": [
+          [
+            0.07589441328347671,
+            0.0452623874015984
+          ],
+          [
+            0.03425879699026953,
+            0.0845765899152574
+          ],
+          [
+            -0.19409106640680418,
+            0.022531200869697277
+          ]
+        ],
+        "holdout": 209,
+        "holdoutP90Px": 0.7370107119362302,
+        "status": "PASS",
+        "train": 211
+      }
+    },
+    "j9oy11k7q": {
+      "1": {
+        "affineDeltaCoefficients": [
+          [
+            -0.1465435792148153,
+            0.0006307447420413273
+          ],
+          [
+            0.24304829772179487,
+            0.0479192002418421
+          ],
+          [
+            -0.06261673664184421,
+            0.11894462989343915
+          ]
+        ],
+        "holdout": 105,
+        "holdoutP90Px": 0.35404158390032986,
+        "status": "PASS",
+        "train": 86
+      },
+      "2": {
+        "affineDeltaCoefficients": [
+          [
+            -0.02559657084697328,
+            -0.1361480141612009
+          ],
+          [
+            0.2076218101542319,
+            0.11091100153888558
+          ],
+          [
+            -0.2449094883106081,
+            0.18673100434594594
+          ]
+        ],
+        "holdout": 184,
+        "holdoutP90Px": 0.7760590598316961,
+        "status": "HOLDOUT_OUTSIDE_THRESHOLD",
+        "train": 188
+      }
+    }
+  },
+  "candidateMagnitudeG": [
+    11,
+    18
+  ],
+  "catalogueRowsWithMotion": 17146,
+  "commonCoverage": {},
+  "effectiveProtocol": {
+    "anchorGmag": [
+      14.5,
+      19.5
+    ],
+    "catalogueSha256": "71c94864f8a8c6a4c6c2ed9ec176fec3d7e5f995d0ad3ad541174fae9fd19d2b",
+    "centreMaxResidualPx": 1.5,
+    "gaiaSourceMax": 50000,
+    "maximumAnchorSearchPx": 4,
+    "maximumHoldoutP90Px": 0.75,
+    "maximumRuWe": 1.4,
+    "minHoldout": 16,
+    "minTraining": 24,
+    "minimumAnchorSNR": 15,
+    "minimumNeighborSeparationPx": 8,
+    "schema": "BKL046_NGC104_TWO_NORMAL_VISITS_GAIA_V1",
+    "selection": "Existing APS Gaia DR3 catalog, epochs propagated, held-out tiles in both visits, same FLC representation",
+    "tilePx": 384
+  },
+  "exposureSeconds": {
+    "j9l947jfq": 23,
+    "j9l947jgq": 370,
+    "j9oy11k6q": 10,
+    "j9oy11k7q": 360
+  },
+  "guideGaiaQuerySha256": "85efb1e7323abc89ba7ef7ba9629db08102524b56192bbcbe026535f00e79d8b",
+  "inputFootprintsSha256": "0dc99da76fb42e6a123495de359e240373eda966a269443db86f4e22bf6735c9",
+  "minimumCommonSupport": 0.97,
+  "scientificClosures": 0,
+  "statuses": {
+    "NO_COMPARABLE_SHORT_FOOTPRINT": 55,
+    "OTHER_FULL_WELL_IN_APERTURE": 1,
+    "TRAIL_NOT_CONTAINED": 14
+  },
+  "trials": [
+    {
+      "centerXY": [
+        3814,
+        736
+      ],
+      "g": 16.580502,
+      "gaiaDR3": "5248757211773034240",
+      "long": "j9oy11k7q",
+      "status": "OTHER_FULL_WELL_IN_APERTURE"
+    },
+    {
+      "centerXY": [
+        4042,
+        805
+      ],
+      "g": 17.013294,
+      "gaiaDR3": "5248757216080653568",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        3567,
+        599
+      ],
+      "g": 17.588549,
+      "gaiaDR3": "5248757246132772736",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        2929,
+        1193
+      ],
+      "g": 13.422749,
+      "gaiaDR3": "5248757280492491520",
+      "long": "j9oy11k7q",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3081,
+        1281
+      ],
+      "g": 17.694462,
+      "gaiaDR3": "5248757280497303168",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        3567,
+        803
+      ],
+      "g": 17.914602,
+      "gaiaDR3": "5248757284787568640",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        3492,
+        1682
+      ],
+      "g": 17.538818,
+      "gaiaDR3": "5248757284800123392",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        3736,
+        1550
+      ],
+      "g": 15.766165,
+      "gaiaDR3": "5248757284800123520",
+      "long": "j9oy11k7q",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3031,
+        1547
+      ],
+      "g": 17.149143,
+      "gaiaDR3": "5248757284800126848",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        3376,
+        1337
+      ],
+      "g": 15.572075,
+      "gaiaDR3": "5248757284800127104",
+      "long": "j9oy11k7q",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3941,
+        969
+      ],
+      "g": 17.959824,
+      "gaiaDR3": "5248757284800128640",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        2971,
+        1415
+      ],
+      "g": 15.07186,
+      "gaiaDR3": "5248757284800129664",
+      "long": "j9oy11k7q",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3865,
+        884
+      ],
+      "g": 17.453127,
+      "gaiaDR3": "5248757284800130432",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        3699,
+        945
+      ],
+      "g": 15.193922,
+      "gaiaDR3": "5248757284800130688",
+      "long": "j9oy11k7q",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3418,
+        799
+      ],
+      "g": 16.03958,
+      "gaiaDR3": "5248757284800134400",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        2476,
+        862
+      ],
+      "g": 17.958447,
+      "gaiaDR3": "5248757314852492800",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        2906,
+        1088
+      ],
+      "g": 17.875618,
+      "gaiaDR3": "5248757314862231424",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        2998,
+        972
+      ],
+      "g": 16.561447,
+      "gaiaDR3": "5248757319147316224",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        2607,
+        954
+      ],
+      "g": 16.838022,
+      "gaiaDR3": "5248757319151966080",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        2586,
+        1006
+      ],
+      "g": 17.232626,
+      "gaiaDR3": "5248757319151966464",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        3129,
+        951
+      ],
+      "g": 16.0317,
+      "gaiaDR3": "5248757319159872640",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        2941,
+        950
+      ],
+      "g": 14.263791,
+      "gaiaDR3": "5248757319159874816",
+      "long": "j9oy11k7q",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        3094,
+        636
+      ],
+      "g": 17.2353,
+      "gaiaDR3": "5248757319159878528",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        2664,
+        648
+      ],
+      "g": 17.9222,
+      "gaiaDR3": "5248757319159880960",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        2601,
+        645
+      ],
+      "g": 17.936075,
+      "gaiaDR3": "5248757319159881472",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        2280,
+        767
+      ],
+      "g": 17.094254,
+      "gaiaDR3": "5248757319159882880",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        3032,
+        377
+      ],
+      "g": 16.990007,
+      "gaiaDR3": "5248757319159883008",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        2785,
+        335
+      ],
+      "g": 14.74907,
+      "gaiaDR3": "5248757319159885440",
+      "long": "j9oy11k7q",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        1984,
+        705
+      ],
+      "g": 14.881901,
+      "gaiaDR3": "5248757319159885568",
+      "long": "j9oy11k7q",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        2889,
+        182
+      ],
+      "g": 16.102919,
+      "gaiaDR3": "5248757319159887616",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        2232,
+        515
+      ],
+      "g": 15.347315,
+      "gaiaDR3": "5248757319159888128",
+      "long": "j9oy11k7q",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        1995,
+        1885
+      ],
+      "g": 17.515928,
+      "gaiaDR3": "5248758036406764032",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        3229,
+        1895
+      ],
+      "g": 17.76311,
+      "gaiaDR3": "5248758040714366976",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        3299,
+        1818
+      ],
+      "g": 16.438038,
+      "gaiaDR3": "5248758040714367232",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        2287,
+        1648
+      ],
+      "g": 17.449097,
+      "gaiaDR3": "5248758040714374912",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        2661,
+        1463
+      ],
+      "g": 16.047983,
+      "gaiaDR3": "5248758040715503872",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        1905,
+        1785
+      ],
+      "g": 17.302143,
+      "gaiaDR3": "5248758070766501632",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        1904,
+        1557
+      ],
+      "g": 17.45185,
+      "gaiaDR3": "5248758070766501760",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        1509,
+        1767
+      ],
+      "g": 17.39239,
+      "gaiaDR3": "5248758075061559168",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        1199,
+        1846
+      ],
+      "g": 17.69243,
+      "gaiaDR3": "5248758139490798208",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        1220,
+        1664
+      ],
+      "g": 14.710447,
+      "gaiaDR3": "5248758143793598592",
+      "long": "j9oy11k7q",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        982,
+        1702
+      ],
+      "g": 16.540825,
+      "gaiaDR3": "5248758143793599616",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        1932,
+        258
+      ],
+      "g": 17.957008,
+      "gaiaDR3": "5248758792325791616",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        1818,
+        460
+      ],
+      "g": 17.745052,
+      "gaiaDR3": "5248758792325831552",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        1757,
+        332
+      ],
+      "g": 17.679943,
+      "gaiaDR3": "5248758792325832832",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        2400,
+        64
+      ],
+      "g": 17.191555,
+      "gaiaDR3": "5248758796616156032",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        1828,
+        98
+      ],
+      "g": 17.818499,
+      "gaiaDR3": "5248758796616187392",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        2069,
+        297
+      ],
+      "g": 15.640453,
+      "gaiaDR3": "5248758796628642688",
+      "long": "j9oy11k7q",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        980,
+        892
+      ],
+      "g": 17.923092,
+      "gaiaDR3": "5248759548240073088",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        410,
+        861
+      ],
+      "g": 16.086458,
+      "gaiaDR3": "5248759548240073216",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        465,
+        683
+      ],
+      "g": 16.937223,
+      "gaiaDR3": "5248759548240073984",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        1317,
+        374
+      ],
+      "g": 17.072058,
+      "gaiaDR3": "5248759548240076544",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        1305,
+        1030
+      ],
+      "g": 13.493777,
+      "gaiaDR3": "5248759552542880768",
+      "long": "j9oy11k7q",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        1051,
+        929
+      ],
+      "g": 16.067097,
+      "gaiaDR3": "5248759552542885376",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        837,
+        1032
+      ],
+      "g": 17.256617,
+      "gaiaDR3": "5248759552542886016",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        583,
+        905
+      ],
+      "g": 17.035675,
+      "gaiaDR3": "5248759552542891008",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        1224,
+        304
+      ],
+      "g": 15.334825,
+      "gaiaDR3": "5248759552542896512",
+      "long": "j9oy11k7q",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        1021,
+        381
+      ],
+      "g": 16.128458,
+      "gaiaDR3": "5248759552542897152",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        108,
+        592
+      ],
+      "g": 17.51152,
+      "gaiaDR3": "5248759582599812864",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        516,
+        201
+      ],
+      "g": 17.280441,
+      "gaiaDR3": "5248759582599816320",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        418,
+        127
+      ],
+      "g": 17.6207,
+      "gaiaDR3": "5248759582599817472",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        49,
+        572
+      ],
+      "g": 17.638939,
+      "gaiaDR3": "5248759586890241792",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        324,
+        221
+      ],
+      "g": 17.964893,
+      "gaiaDR3": "5248759586890278272",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        741,
+        213
+      ],
+      "g": 17.084297,
+      "gaiaDR3": "5248759586902645632",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        779,
+        39
+      ],
+      "g": 16.070984,
+      "gaiaDR3": "5248759586902649344",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        153,
+        1274
+      ],
+      "g": 16.02995,
+      "gaiaDR3": "5248759616954969088",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        328,
+        1522
+      ],
+      "g": 15.86297,
+      "gaiaDR3": "5248759621262357888",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        134,
+        1513
+      ],
+      "g": 15.358961,
+      "gaiaDR3": "5248759621262360448",
+      "long": "j9oy11k7q",
+      "status": "TRAIL_NOT_CONTAINED"
+    },
+    {
+      "centerXY": [
+        407,
+        1212
+      ],
+      "g": 17.641933,
+      "gaiaDR3": "5248759621262362496",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    },
+    {
+      "centerXY": [
+        437,
+        1234
+      ],
+      "g": 17.57161,
+      "gaiaDR3": "5248759621262362624",
+      "long": "j9oy11k7q",
+      "status": "NO_COMPARABLE_SHORT_FOOTPRINT"
+    }
+  ],
+  "uniquePassingSources": 0,
+  "verifierDependencySha256": "35f97e9f554c6f0b4911392008cd15b869f379e326070117b71a609038597632",
+  "withinFivePct": 0
+}
