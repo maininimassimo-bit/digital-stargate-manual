@@ -1,0 +1,536 @@
+{
+  "baseDeliverySha256": "65511eaafd15af1ea7c7f07cdd90d7947d622b6d6f88b31f022e9ac2399c4c0d",
+  "baseLocatorSha256": "a4a9a6e50e67dde0a38251685e08a3bdd04aaa6ad5a07e45eac82cb222adb7dc",
+  "baseVersion": "1.171",
+  "finalKnowledgeAccepted": false,
+  "findings": {
+    "centeringGrid": {
+      "F438W-F606W": {
+        "nominalMmag": 19.402325147058107,
+        "sensitivity": {
+          "0.25": {
+            "commonCases": 9,
+            "commonSignedRangeMmag": [
+              6.630911403643637,
+              19.402325147058107
+            ],
+            "independentAboveThreeOriginalSigma": 1010,
+            "independentCases": 6561,
+            "independentMinAbsOverOriginalSigma": 0.9907203783811982,
+            "independentSignedRangeMmag": [
+              5.5068049225274365,
+              21.278518738366145
+            ],
+            "validOffsetsPerFrame": [
+              9,
+              9,
+              9,
+              9
+            ]
+          },
+          "0.5": {
+            "commonCases": 24,
+            "commonSignedRangeMmag": [
+              6.630911403643637,
+              19.402325147058107
+            ],
+            "independentAboveThreeOriginalSigma": 44780,
+            "independentCases": 375000,
+            "independentMinAbsOverOriginalSigma": 0.37040746707372985,
+            "independentSignedRangeMmag": [
+              2.058867171335905,
+              27.12637255597575
+            ],
+            "validOffsetsPerFrame": [
+              24,
+              25,
+              25,
+              25
+            ]
+          }
+        }
+      },
+      "F438W-F814W": {
+        "nominalMmag": 20.511631005298256,
+        "sensitivity": {
+          "0.25": {
+            "commonCases": 9,
+            "commonSignedRangeMmag": [
+              14.064700903335307,
+              20.69125616868132
+            ],
+            "independentAboveThreeOriginalSigma": 6472,
+            "independentCases": 6561,
+            "independentMinAbsOverOriginalSigma": 2.288241972793424,
+            "independentSignedRangeMmag": [
+              8.784790355037273,
+              23.4325877799466
+            ],
+            "validOffsetsPerFrame": [
+              9,
+              9,
+              9,
+              9
+            ]
+          },
+          "0.5": {
+            "commonCases": 24,
+            "commonSignedRangeMmag": [
+              13.612306281392662,
+              20.69125616868132
+            ],
+            "independentAboveThreeOriginalSigma": 347396,
+            "independentCases": 360000,
+            "independentMinAbsOverOriginalSigma": 1.6352211279455457,
+            "independentSignedRangeMmag": [
+              6.277777859127681,
+              28.98810535980472
+            ],
+            "validOffsetsPerFrame": [
+              24,
+              24,
+              25,
+              25
+            ]
+          }
+        }
+      },
+      "F606W-F814W": {
+        "nominalMmag": 1.1093058582401483,
+        "sensitivity": {
+          "0.25": {
+            "commonCases": 9,
+            "commonSignedRangeMmag": [
+              -0.5851636691953246,
+              8.315394907538774
+            ],
+            "independentAboveThreeOriginalSigma": 0,
+            "independentCases": 6561,
+            "independentMinAbsOverOriginalSigma": 0.000135095463447675,
+            "independentSignedRangeMmag": [
+              -5.351154011560908,
+              10.783208485651201
+            ],
+            "validOffsetsPerFrame": [
+              9,
+              9,
+              9,
+              9
+            ]
+          },
+          "0.5": {
+            "commonCases": 24,
+            "commonSignedRangeMmag": [
+              -0.5851636691953246,
+              10.811923611831006
+            ],
+            "independentAboveThreeOriginalSigma": 9,
+            "independentCases": 375000,
+            "independentMinAbsOverOriginalSigma": 9.400936955976373e-07,
+            "independentSignedRangeMmag": [
+              -10.10546436515206,
+              16.186107856772807
+            ],
+            "validOffsetsPerFrame": [
+              25,
+              24,
+              25,
+              25
+            ]
+          }
+        }
+      }
+    },
+    "cohort": {
+      "flcFiles": 84,
+      "initiallyQualifiedVisits": [],
+      "visits": 14
+    },
+    "fractionalArea": {
+      "F438W-F606W": {
+        "contrast": {
+          "16": {
+            "commonRangeMmag": [
+              11.074525222824747,
+              13.265311191626651
+            ],
+            "independentRangeMmag": [
+              3.6182270275573245,
+              21.185136792591877
+            ],
+            "nominalMmag": null
+          },
+          "32": {
+            "commonRangeMmag": [
+              11.072186397541472,
+              13.279952045640087
+            ],
+            "independentRangeMmag": [
+              3.6412785217564902,
+              21.192625599028887
+            ],
+            "nominalMmag": null
+          },
+          "64": {
+            "commonRangeMmag": [
+              11.075483351500083,
+              13.293165455192423
+            ],
+            "independentRangeMmag": [
+              3.6508118563404963,
+              21.188743617382613
+            ],
+            "nominalMmag": null
+          },
+          "8": {
+            "commonRangeMmag": [
+              11.14762478514946,
+              13.354470262740975
+            ],
+            "independentRangeMmag": [
+              3.6293194452886013,
+              21.412208219919478
+            ],
+            "nominalMmag": null
+          },
+          "integer": {
+            "commonRangeMmag": [
+              6.630911403643637,
+              16.55987731121006
+            ],
+            "independentRangeMmag": [
+              2.065091609776374,
+              25.78102371960756
+            ],
+            "nominalMmag": null
+          }
+        },
+        "maxFrameChange32To64Mmag": 0.009899826214194718,
+        "sharedCases": 10,
+        "validOffsetsByFrame": [
+          10,
+          22,
+          23,
+          25
+        ]
+      },
+      "F438W-F814W": {
+        "contrast": {
+          "16": {
+            "commonRangeMmag": [
+              16.04631999572736,
+              19.132548130722327
+            ],
+            "independentRangeMmag": [
+              8.218915691684487,
+              26.796242665140397
+            ],
+            "nominalMmag": null
+          },
+          "32": {
+            "commonRangeMmag": [
+              16.04949567668544,
+              19.13563900137021
+            ],
+            "independentRangeMmag": [
+              8.256339520358338,
+              26.748405721075187
+            ],
+            "nominalMmag": null
+          },
+          "64": {
+            "commonRangeMmag": [
+              16.04312514914261,
+              19.13580771783576
+            ],
+            "independentRangeMmag": [
+              8.253867030884336,
+              26.76106749568075
+            ],
+            "nominalMmag": null
+          },
+          "8": {
+            "commonRangeMmag": [
+              16.100633021403127,
+              19.26917763923315
+            ],
+            "independentRangeMmag": [
+              8.315708299887405,
+              26.990403763394255
+            ],
+            "nominalMmag": null
+          },
+          "integer": {
+            "commonRangeMmag": [
+              13.79460192912444,
+              20.12737122334333
+            ],
+            "independentRangeMmag": [
+              7.254732661515192,
+              28.364520209436535
+            ],
+            "nominalMmag": null
+          }
+        },
+        "maxFrameChange32To64Mmag": 0.020770171412451077,
+        "sharedCases": 10,
+        "validOffsetsByFrame": [
+          10,
+          10,
+          23,
+          23
+        ]
+      },
+      "F606W-F814W": {
+        "contrast": {
+          "16": {
+            "commonRangeMmag": [
+              4.629034890110361,
+              5.867236939095676
+            ],
+            "independentRangeMmag": [
+              -6.039880335560838,
+              16.25167487223652
+            ],
+            "nominalMmag": null
+          },
+          "32": {
+            "commonRangeMmag": [
+              4.624649502979679,
+              5.855686955730121
+            ],
+            "independentRangeMmag": [
+              -6.035318825492297,
+              16.206159946140446
+            ],
+            "nominalMmag": null
+          },
+          "64": {
+            "commonRangeMmag": [
+              4.633884500241962,
+              5.842642262643338
+            ],
+            "independentRangeMmag": [
+              -6.038054846356843,
+              16.21343389919882
+            ],
+            "nominalMmag": null
+          },
+          "8": {
+            "commonRangeMmag": [
+              4.539411111471821,
+              5.914707376492174
+            ],
+            "independentRangeMmag": [
+              -5.9752696172162985,
+              16.23985401528988
+            ],
+            "nominalMmag": null
+          },
+          "integer": {
+            "commonRangeMmag": [
+              2.1965355900068175,
+              10.811923611831006
+            ],
+            "independentRangeMmag": [
+              -8.08314206287747,
+              15.856279604445263
+            ],
+            "nominalMmag": null
+          }
+        },
+        "maxFrameChange32To64Mmag": 0.020770171412451077,
+        "sharedCases": 10,
+        "validOffsetsByFrame": [
+          22,
+          10,
+          25,
+          23
+        ]
+      }
+    },
+    "fractionalSupport": {
+      "FRACTIONAL_DQ_SUPPORT": 35,
+      "INTEGER_APERTURE_SUPPORT": 2,
+      "VALID": 113
+    },
+    "gaia": {
+      "completeGroups": 0,
+      "crossBandCompleteGroups": [
+        {
+          "chip": 1,
+          "crossBandGrowthMmag": {
+            "F438W-F606W": 15.975949369695755,
+            "F438W-F814W": 25.70250309306995,
+            "F606W-F814W": 9.726553723374195
+          },
+          "dither": [
+            0.0,
+            0.0
+          ],
+          "visit": "iaau61"
+        },
+        {
+          "chip": 1,
+          "crossBandGrowthMmag": {
+            "F438W-F606W": -3.426375777362793,
+            "F438W-F814W": 5.190872087771254,
+            "F606W-F814W": 8.617247865134047
+          },
+          "dither": [
+            0.099186,
+            0.10577
+          ],
+          "visit": "iaau61"
+        }
+      ],
+      "ditherGroups": 22,
+      "frames": 78,
+      "headerCounts": {
+        "APERTURE_SUPPORT": 31,
+        "CORE_DQ": 3,
+        "MEASURED_BOTH_RADII": 12,
+        "PEAK_OFFSET": 32
+      },
+      "headerDonors": 0,
+      "propagatedCounts": {
+        "APERTURE_SUPPORT": 24,
+        "CORE_DQ": 4,
+        "MEASURED_BOTH_RADII": 16,
+        "PEAK_OFFSET": 34
+      },
+      "propagatedDonors": 12,
+      "propagatedGroupDonorCounts": {
+        "0": 18,
+        "3": 4
+      },
+      "seedShiftPx": {
+        "max": 42.94006449579361,
+        "median": 42.17159502964092,
+        "min": 41.6654973208664
+      },
+      "transferUVIS1": [
+        {
+          "afterMmag": {
+            "F438W-F606W": 7.660576861350833,
+            "F438W-F814W": 12.48220712067777,
+            "F606W-F814W": 4.821630259326938
+          },
+          "beforeMmag": {
+            "F438W-F606W": 6.274786796166481,
+            "F438W-F814W": 15.446687590420602,
+            "F606W-F814W": 9.171900794254121
+          },
+          "ditherDifferenceRangeMmag": {
+            "F438W-F606W": 19.402325147058548,
+            "F438W-F814W": 20.511631005298696,
+            "F606W-F814W": 1.1093058582401483
+          },
+          "dithers": 2,
+          "visit": "iaau61"
+        }
+      ]
+    },
+    "nominalNoise": {
+      "F438W-F606W": {
+        "absoluteOverSigma": {
+          "errOnly": 5.905253816856557,
+          "medianMad": 5.453249831623329,
+          "medianSector": 3.490640976318818
+        },
+        "ditherDifferenceMmag": 19.402325147058107,
+        "ditherGrowthMmag": [
+          15.975949369695314,
+          -3.426375777362793
+        ],
+        "sigmaMmag": {
+          "errOnly": 3.285603929787766,
+          "medianMad": 3.5579380637476503,
+          "medianSector": 5.558384628693476
+        }
+      },
+      "F438W-F814W": {
+        "absoluteOverSigma": {
+          "errOnly": 5.537285915538945,
+          "medianMad": 5.107160945297198,
+          "medianSector": 5.342822435126318
+        },
+        "ditherDifferenceMmag": 20.511631005298256,
+        "ditherGrowthMmag": [
+          25.702503093069737,
+          5.190872087771481
+        ],
+        "sigmaMmag": {
+          "errOnly": 3.7042752204175926,
+          "medianMad": 4.0162491891284295,
+          "medianSector": 3.8391002610239857
+        }
+      },
+      "F606W-F814W": {
+        "absoluteOverSigma": {
+          "errOnly": 0.3876663556700764,
+          "medianMad": 0.3612649595712825,
+          "medianSector": 0.21187739709193137
+        },
+        "ditherDifferenceMmag": 1.1093058582401483,
+        "ditherGrowthMmag": [
+          9.726553723374423,
+          8.617247865134274
+        ],
+        "sigmaMmag": {
+          "errOnly": 2.8614963409004814,
+          "medianMad": 3.070615704209384,
+          "medianSector": 5.2356026337195
+        }
+      }
+    }
+  },
+  "parentSha256": "6c7c7fac6fa55d59bd8dd7897f851b3e657530f92b7e031c5cc6f7728706afa5",
+  "remaining": "Additional independent visits, centering and detector uncertainty, native authorization and admission, and verified corpus transfer.",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V99",
+  "scientificClosures": 0,
+  "sourcePins": {
+    "centerGrid": {
+      "archiveSha256": "baa39e02c442d5c04883ddec61726268c59b5129395e86892f3a6cd10d85d0c7",
+      "commit": "db78547ec236c06c8eb5855b9ad14bd6d90f1af0",
+      "gitBlob": "a3c4a66f20e4e63a705b74ea452063a683f14c88",
+      "path": "docs/project/bkl046-wfc3-grw70-11426-centering-sensitivity-v1/riscontro.json",
+      "sha256": "b8861049b9ed2250244fe0049a4eeb2de96e42a29f117c3a52d8f43001e79a78"
+    },
+    "ditherNoise": {
+      "archiveSha256": "d1f30d0af3e189022f3a5f33a24f738f360961390d261caea533cd9cc28a3b0c",
+      "commit": "76a851161accb5124b80dcd41ba8745d14e6341d",
+      "gitBlob": "462c7478500cef69f0d25187c4a7f28c226c0950",
+      "path": "docs/project/bkl046-wfc3-grw70-11426-dither-noise-v1/riscontro.json",
+      "sha256": "306037c4620d42564a971b24b5a199144231a68c246a574c2568c1658f1982ca"
+    },
+    "fractionalArea": {
+      "archiveSha256": "1f915847ae9a61c5308b8dc5fa762187ba9d09b542f5d6149c89cdb96135e3df",
+      "commit": "2a07c04007e1b7be244182416fa10afabb62d9cb",
+      "gitBlob": "ff9325a1d79c63d2782480306d967c4accd7432e",
+      "path": "docs/project/bkl046-wfc3-grw70-11426-fractional-aperture-v1/riscontro.json",
+      "sha256": "bb707a493bd6b7a8472fbdf04d390f4635666674959c50696576244d71725039"
+    },
+    "gaiaCenter": {
+      "archiveSha256": "4f88d10af9f6eaa22bf6ed4abec8fc18bf73f88eb18aeddf2f9cd567749e05ff",
+      "commit": "edd835a2b7dd63e5db82b8ed7434ee2c84f07c8a",
+      "gitBlob": "50c75256abf57e31a980447690c69b483d33c8bf",
+      "path": "docs/project/bkl046-wfc3-grw70-11426-propagated-seed-v1/riscontro.json",
+      "sha256": "8ef37ac0c9cd136ae2b1fdb4a04efb46c183fdb5fe9cffddb85ea1271489ec49"
+    },
+    "headerCenter": {
+      "archiveSha256": "48196e946bb183c662809ba61b41868457701c71e8d9fe288c73546e8951993c",
+      "commit": "bc6b63b3cd9f2363ea79d40223eaaa7aa9d21449",
+      "gitBlob": "88b9bb1dbe47c9353af2bc9cb726fd483d9b78ff",
+      "path": "docs/project/bkl046-wfc3-grw70-11426-crossband-centering-v1/riscontro.json",
+      "sha256": "d1af7eabd01ae174dca9606f6e9e78a97f2e86f034932f9df7eb01b19c667452"
+    },
+    "screen": {
+      "archiveSha256": "11a76f759037f121db4d677b34143754746f0925cf09b9a787766be8a17f7170",
+      "commit": "99f931d3de7e79aea264035ce171cedf84b52f55",
+      "gitBlob": "ed147e1ece3fc7ee9e612083e3192454a126fdf3",
+      "path": "docs/project/bkl046-wfc3-grw70-11426-screening-v1/riconciliazione.json",
+      "sha256": "f3d9c4ddaf581330e9d6fcdadca756c6f625ca1706c1778280f05d4ec14ceca2"
+    }
+  }
+}
