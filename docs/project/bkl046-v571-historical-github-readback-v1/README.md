@@ -1,0 +1,9 @@
+# BKL‑046 · Verificatore di consegna storica v571/v1.146
+
+Il verificatore rilegge una consegna esistente su GitHub. Controlla l'identità e la visibilità del repository, l'accesso osservato, gli identificativi di release e asset e l'impronta dell'archivio scaricato. Il verificatore storico fissato rilegge il JSON da 1.153.824.341 byte e confronta 20 oggetti del publisher, sei dipendenze e cinque file di controllo. Il PDF o il riepilogo descrittivo della consegna non sono ingressi accettati. La ricevuta viene emessa dopo aver ricontrollato l'accesso e i metadati dell'asset.
+
+La prova offline usa la capsula storica archiviata su H: e un trasporto simulato. Il caso valido verifica gli oggetti e i controlli. I nove casi negativi verificano repository pubblico, destinatari difformi, asset mancante o duplicato, identificativo o digest errato, byte alterati e modifiche di metadati o destinatari durante la lettura. Le prove simulate non attestano una consegna remota.
+
+Il candidato privato esaminato aveva zero release al momento dell'ispezione. Rimane da acquisire la decisione di distribuzione della capsula mista per i byte esatti dell'archivio, comprensiva del JSON e dei contenuti incorporati, dell'uso previsto e dell'audience. La precedente ricognizione del corpus copre 141 sezioni e 708 rapporti, con perimetro di distribuzione ancora aperto. Il verificatore esegue richieste di sola lettura. Nessun asset è stato caricato. [Condizioni dell'archivio ESA](https://www.cosmos.esa.int/web/esdc/terms-and-conditions)
+
+Gli argomenti di verifica sono repository, ID repository, ID release, ID asset, impronta dell'audience, verificatore storico e percorso nuovo della ricevuta. Il comando di ispezione riporta il conteggio delle release e degli asset corrispondenti senza scaricare la capsula. Il comando di verifica è destinato a una consegna esistente. Il programma conserva separati l'incremento v571 e la baseline scientifica finale.

@@ -1,0 +1,59 @@
+{
+  "historicalV571Readback": false,
+  "publishedMixedCapsule": false,
+  "schema": "BKL046_V571_LOCAL_READBACK_TEST_V1",
+  "scienceClosures": 0,
+  "tests": {
+    "audienceChange": {
+      "downloads": 1,
+      "state": "REJECTED_AS_EXPECTED"
+    },
+    "badAssetId": {
+      "downloads": 0,
+      "state": "REJECTED_AS_EXPECTED"
+    },
+    "badHeaderHash": {
+      "downloads": 0,
+      "state": "REJECTED_AS_EXPECTED"
+    },
+    "duplicate": {
+      "downloads": 0,
+      "state": "REJECTED_AS_EXPECTED"
+    },
+    "metadataChange": {
+      "downloads": 1,
+      "state": "REJECTED_AS_EXPECTED"
+    },
+    "missing": {
+      "downloads": 0,
+      "state": "REJECTED_AS_EXPECTED"
+    },
+    "pass": {
+      "downloads": 1,
+      "integrity": {
+        "capsuleBytes": 35754463,
+        "capsuleSha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd",
+        "controlFiles": 5,
+        "dependencies": 6,
+        "historicalVerifierSha256": "996be9a9c2eb340e47a7b02642990054b608cdfb2aaed5d041ce2e4d734f492b",
+        "knowledgeBytes": 1153824341,
+        "knowledgeSha256": "7b11789d0616b54cb002c506f0bd2c4e4cfb123a0569f8c409a09da67b2e567e",
+        "publisherObjects": 20
+      },
+      "state": "SIMULATED_TRANSPORT_VERIFIED"
+    },
+    "public": {
+      "downloads": 0,
+      "state": "REJECTED_AS_EXPECTED"
+    },
+    "tamperedBytes": {
+      "downloads": 1,
+      "state": "REJECTED_AS_EXPECTED"
+    },
+    "wrongPinnedAudience": {
+      "downloads": 0,
+      "state": "REJECTED_AS_EXPECTED"
+    }
+  },
+  "transport": "local mock with real historical capsule"
+}
