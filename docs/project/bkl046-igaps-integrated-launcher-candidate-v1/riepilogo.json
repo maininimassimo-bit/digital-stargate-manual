@@ -1,0 +1,62 @@
+{
+  "cases": {
+    "archive": {
+      "canonicalRegistryUsed": false,
+      "case": "archive",
+      "events": [
+        "ORIGINAL_START",
+        "REGISTRY_CHECK",
+        "OBSERVE_ORIGINAL",
+        "POSTEXIT",
+        "ARCHIVE",
+        "RETAINED"
+      ],
+      "fixtureNativeExitAndArchive": true,
+      "nativeExecution": false,
+      "realReplicaCoordinator": true,
+      "releaseRecorded": false
+    },
+    "authority": {
+      "canonicalRegistryUsed": false,
+      "case": "authority",
+      "events": [],
+      "fixtureNativeExitAndArchive": true,
+      "nativeExecution": false,
+      "realReplicaCoordinator": false,
+      "releaseRecorded": false
+    },
+    "positive": {
+      "canonicalRegistryUsed": false,
+      "case": "positive",
+      "events": [
+        "ORIGINAL_START",
+        "REGISTRY_CHECK",
+        "OBSERVE_ORIGINAL",
+        "POSTEXIT",
+        "ARCHIVE",
+        "FINISH_ORIGINAL"
+      ],
+      "fixtureNativeExitAndArchive": true,
+      "nativeExecution": false,
+      "realReplicaCoordinator": true,
+      "releaseRecorded": true
+    },
+    "terminal": {
+      "canonicalRegistryUsed": false,
+      "case": "terminal",
+      "events": [
+        "ORIGINAL_START",
+        "REGISTRY_CHECK",
+        "OBSERVE_ORIGINAL",
+        "POSTEXIT",
+        "RETAINED"
+      ],
+      "fixtureNativeExitAndArchive": true,
+      "nativeExecution": false,
+      "realReplicaCoordinator": true,
+      "releaseRecorded": false
+    }
+  },
+  "nativeAdmissionRequested": false,
+  "scientificClosures": 0
+}
