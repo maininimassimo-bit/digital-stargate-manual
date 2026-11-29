@@ -1,0 +1,6 @@
+SELECT source_id,ra,dec,ref_epoch,pmra,pmdec,parallax,ra_error,dec_error,pmra_error,pmdec_error,ruwe,phot_g_mean_mag,astrometric_params_solved
+FROM gaiadr3.gaia_source
+WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',308.881277493,60.135687410,0.03105))
+AND astrometric_params_solved IN (31,95) AND ruwe <= 1.4 AND phot_g_mean_mag <= 21
+AND pmra IS NOT NULL AND pmdec IS NOT NULL
+ORDER BY source_id
