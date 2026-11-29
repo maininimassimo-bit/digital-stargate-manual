@@ -1,0 +1,191 @@
+{
+  "aperturePx": 12,
+  "astrometricProtocolSha256": "c53cd4956022b66fa6a0eb30c2a75aed149447b81bca2ffa7e6f52a4a73758a6",
+  "astrometry": {
+    "jb6v12mgq": {
+      "1": {
+        "holdout": 6,
+        "status": "INSUFFICIENT_ANCHORS",
+        "train": 19
+      },
+      "2": {
+        "holdout": 12,
+        "status": "INSUFFICIENT_ANCHORS",
+        "train": 15
+      }
+    },
+    "jb6v12mjq": {
+      "1": {
+        "holdout": 0,
+        "status": "INSUFFICIENT_ANCHORS",
+        "train": 4
+      },
+      "2": {
+        "holdout": 0,
+        "status": "INSUFFICIENT_ANCHORS",
+        "train": 1
+      }
+    },
+    "jb6v18rcq": {
+      "1": {
+        "affineDeltaCoefficients": [
+          [
+            0.03255271115952746,
+            0.006774849813354312
+          ],
+          [
+            -0.10186109373365419,
+            0.13544740731961202
+          ],
+          [
+            0.019184214877611808,
+            0.010283379513865994
+          ]
+        ],
+        "holdout": 33,
+        "holdoutP90Px": 0.2474909774113876,
+        "status": "PASS",
+        "train": 41
+      },
+      "2": {
+        "holdout": 37,
+        "status": "INSUFFICIENT_ANCHORS",
+        "train": 23
+      }
+    },
+    "jb6v18req": {
+      "1": {
+        "holdout": 3,
+        "status": "INSUFFICIENT_ANCHORS",
+        "train": 9
+      },
+      "2": {
+        "holdout": 1,
+        "status": "INSUFFICIENT_ANCHORS",
+        "train": 4
+      }
+    },
+    "jb6v24u5q": {
+      "1": {
+        "affineDeltaCoefficients": [
+          [
+            0.024576411767581827,
+            0.14508758704420882
+          ],
+          [
+            0.04739316389763888,
+            -0.01767416333073544
+          ],
+          [
+            -0.2748047583223491,
+            0.1517196633728621
+          ]
+        ],
+        "holdout": 47,
+        "holdoutP90Px": 0.26720521851545304,
+        "status": "PASS",
+        "train": 40
+      },
+      "2": {
+        "affineDeltaCoefficients": [
+          [
+            -0.05398771371431878,
+            0.019098243911563045
+          ],
+          [
+            0.00567531315384836,
+            0.12201723844069454
+          ],
+          [
+            0.0052459330968910025,
+            0.08635099058035725
+          ]
+        ],
+        "holdout": 28,
+        "holdoutP90Px": 0.27916186830585077,
+        "status": "PASS",
+        "train": 24
+      }
+    },
+    "jb6v24u7q": {
+      "1": {
+        "holdout": 8,
+        "status": "INSUFFICIENT_ANCHORS",
+        "train": 8
+      },
+      "2": {
+        "holdout": 6,
+        "status": "INSUFFICIENT_ANCHORS",
+        "train": 4
+      }
+    }
+  },
+  "candidateMagnitudeG": [
+    11,
+    18
+  ],
+  "catalogueRowsWithMotion": 16844,
+  "commonCoverage": {},
+  "effectiveProtocol": {
+    "anchorGmag": [
+      14.5,
+      19.5
+    ],
+    "catalogueSha256": "377a40a1b63213cc0fd260c2f6375ae5d0fac0235d7133f0635c461a112634cb",
+    "centreMaxResidualPx": 1.5,
+    "gaiaSourceMax": 50000,
+    "maximumAnchorSearchPx": 4,
+    "maximumHoldoutP90Px": 0.75,
+    "maximumRuWe": 1.4,
+    "minHoldout": 16,
+    "minTraining": 24,
+    "minimumAnchorSNR": 15,
+    "minimumNeighborSeparationPx": 8,
+    "schema": "BKL046_NGC104_TWO_NORMAL_VISITS_GAIA_V1",
+    "selection": "Existing APS Gaia DR3 catalog, epochs propagated, held-out tiles in both visits, same FLC representation",
+    "tilePx": 384
+  },
+  "exposureSeconds": {
+    "jb6v12mgq": 100.0,
+    "jb6v12mjq": 1252.0,
+    "jb6v18rcq": 100.0,
+    "jb6v18req": 1118.0,
+    "jb6v24u5q": 100.0,
+    "jb6v24u7q": 1118.0
+  },
+  "guideGaiaQuerySha256": "24c4b5703d18c4f71f04beb849ab2dbf193888471f73da9770c0f188772661e8",
+  "inputFootprintsSha256": "d36fcd2835234008619f2680bcf9fbc3faf60b34a16f8cc71d522e5ca730c70c",
+  "minimumCommonSupport": 0.97,
+  "scientificClosures": 0,
+  "statuses": {},
+  "threeVisitCandidates": [
+    {
+      "minimumCoverage": 0.773356401384083,
+      "roots": [
+        "jb6v12mgq",
+        "jb6v18rcq",
+        "jb6v24u7q"
+      ]
+    },
+    {
+      "minimumCoverage": 0.773356401384083,
+      "roots": [
+        "jb6v12mgq",
+        "jb6v24u5q",
+        "jb6v18req"
+      ]
+    },
+    {
+      "minimumCoverage": 0.773356401384083,
+      "roots": [
+        "jb6v18rcq",
+        "jb6v24u5q",
+        "jb6v12mjq"
+      ]
+    }
+  ],
+  "trials": [],
+  "uniquePassingSources": 0,
+  "verifierDependencySha256": "35f97e9f554c6f0b4911392008cd15b869f379e326070117b71a609038597632",
+  "withinFivePct": 0
+}
