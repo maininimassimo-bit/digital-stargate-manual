@@ -1,0 +1,55 @@
+{
+  "axis": "NOISE_FLUX/3",
+  "comparisons": "Train all three predictors on 0834 of matching survey year only. Nights differ for some fields. Compare target-local band holdout with the same 512 pixel bands and adjacent band exclusion.",
+  "confidenceInventoryDigest": "94999d60422202ab0be2c9399744254c82171afbe84a65726a6177a0da66bf48",
+  "fields": [
+    [
+      "0834-2003",
+      373926,
+      373929,
+      0,
+      1
+    ],
+    [
+      "0834-2013",
+      1027135,
+      1027138,
+      0,
+      1
+    ],
+    [
+      "0857-2003",
+      374622,
+      374625,
+      2,
+      2
+    ],
+    [
+      "0872-2003",
+      375000,
+      375003,
+      2,
+      2
+    ],
+    [
+      "0842-2013",
+      1027162,
+      1027165,
+      2,
+      0
+    ]
+  ],
+  "frameInventoryDigests": [
+    "d2d13578812ca6d6d629b2380dfd24a770e934d5169d08cf8fea841fe796f865",
+    "9f2f44db691c31316754735e2036c85250802210b9dd819a4c51afd68fa63b54",
+    "e7beee0580fefd2e2c2099cf53c2959c062b71f2eb8efc53c7c05f8f81fccf1d"
+  ],
+  "masking": "Uniform no-catalog selection in every field. Applies fixed detector QC, plane removal, and 15 robust sigma rejection to both images. Residual sources can remain.",
+  "pinnedModules": [
+    "144fd2e87075904dd07cbaa2fbd4c301d2b0c2b575d995204343c26cc7503172",
+    "5d33a02922c273c07931acc0d82e950787cf24c9dd7c90a89744c6ce51982045"
+  ],
+  "schema": "BKL046_IGAPS_FIELD_TRANSFER_V1",
+  "scoring": "Median absolute relative error, median ratio, within factor two. Target-local and transferred results scored on identical target tiles.",
+  "spatialGuard": "Reject target centers inside either source pointing CCD receipt rectangle padded by 0.05 degrees on each axis."
+}
