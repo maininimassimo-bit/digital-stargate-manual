@@ -1,0 +1,71 @@
+{
+  "baseDeliverySha256": "65511eaafd15af1ea7c7f07cdd90d7947d622b6d6f88b31f022e9ac2399c4c0d",
+  "baseLocatorSha256": "a4a9a6e50e67dde0a38251685e08a3bdd04aaa6ad5a07e45eac82cb222adb7dc",
+  "baseVersion": "1.171",
+  "finalKnowledgeAccepted": false,
+  "findings": {
+    "g191B2B": {
+      "diagnosticFLT": 6,
+      "eligibleVisits": [],
+      "flcs": 68,
+      "products": {
+        "FLCAssociations": 0,
+        "FLCEntries": 0,
+        "FLTAssociations": 150,
+        "FLTDistinct": 300,
+        "FLTEntries": 300
+      },
+      "spatialBlocks": 50,
+      "visits": 21
+    },
+    "gd71": {
+      "eligibleVisits": [],
+      "flcs": 138,
+      "reasons": {
+        "1/APERTURE_SUPPORT": 1,
+        "1/CORE_DQ": 29,
+        "1/PEAK_OFFSET": 22,
+        "2/CORE_DQ": 31,
+        "2/PEAK_OFFSET": 21,
+        "unknown/CATALOG_TIME_MISMATCH": 4,
+        "unknown/EXPOSURE_METADATA": 6,
+        "unknown/NO_PUBLIC_FLC": 9
+      },
+      "visits": 26
+    }
+  },
+  "parentSha256": "e7bb2f77fd231b32a2749f605afabf3bb5528ebc28429e3e6ba6a04c3ebb4c0c",
+  "remaining": "Independent FLC triplets with valid apertures, scientific validation, native authorization and admission, and verified corpus transfer.",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V98",
+  "scientificClosures": 0,
+  "sourcePins": {
+    "g191FLTSample": {
+      "archiveSha256": "5824d6a999b5b14594ea8ce3db361be480e9c51727ed72a6aae618b941b7788b",
+      "commit": "51ae6ae0cd6f35032884ce2d841d38554cdaebe1",
+      "gitBlob": "6cf75079d6327d6f84dfe5eb8121cf1f5cf7ea70",
+      "path": "docs/project/bkl046-wfc3-g191b2b-spatial-program-screening-v1/metadati-flt.json",
+      "sha256": "845261b6de61dd4f53ad18901b47e587158ee671770a6500a77898e262988ef4"
+    },
+    "g191Spatial": {
+      "archiveSha256": "5824d6a999b5b14594ea8ce3db361be480e9c51727ed72a6aae618b941b7788b",
+      "commit": "51ae6ae0cd6f35032884ce2d841d38554cdaebe1",
+      "gitBlob": "e19e474aad8678ae983a48d95ab3500ae06ed536",
+      "path": "docs/project/bkl046-wfc3-g191b2b-spatial-program-screening-v1/riconciliazione.json",
+      "sha256": "13cdc459ed339cda6f3edaf44b6611e2e127d090b5dafecb94d8d634d41e6a04"
+    },
+    "g191Standard": {
+      "archiveSha256": "8ff1c889e5211c92e7a0f00f60f2c8b0fd7bcc195463321a4047f8b41b3f652c",
+      "commit": "58ba9e2175b8aa4e030e51513ea26ce1144c0a9b",
+      "gitBlob": "9d65aed1bed61d598d4e6b0302765b6a7f5da20d",
+      "path": "docs/project/bkl046-wfc3-g191b2b-standard-visit-screening-v1/riconciliazione.json",
+      "sha256": "3f7f69a3ee36545cb25a7cff9490cab81c591fa1d8fdab832c5e0ad3cea7289e"
+    },
+    "gd71": {
+      "archiveSha256": "e6fb588ce2e7d7aa82a3b914f002260d7b9267f13913f5a55fcff7f3efb096b2",
+      "commit": "74231d5db4c02266d9b105e73989199284c8faa4",
+      "gitBlob": "171c234230660254eac0ea211f3fb13b72d55906",
+      "path": "docs/project/bkl046-wfc3-gd71-catalog-screening-v1/riconciliazione.json",
+      "sha256": "e886c3fc2cdb7c148066daa009455967f81dfa01c062b6a112d8294718a52aa3"
+    }
+  }
+}
