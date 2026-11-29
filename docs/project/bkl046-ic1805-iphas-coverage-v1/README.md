@@ -1,0 +1,9 @@
+# IC 1805 — Copertura IPHAS DR2
+
+Per DIFFUSE_BACKGROUND/1 e /3, ho verificato la copertura sulle stesse 192 celle dello studio precedente. I cutout FITS provengono dal servizio HiPS2FITS del CDS, nelle bande H-alfa, r e i di IPHAS DR2. Ho mantenuto la geometria vincolata da Gaia e campionato 81 punti per cella, inclusi i bordi. In ogni punto ho richiesto valori finiti e diversi da zero nelle bande considerate. Il prodotto r restituisce zeri senza una dichiarazione FITS BLANK, perciò li ho trattati come ambigui. [Servizio CDS](https://alasky.cds.unistra.fr/hips-image-services/hips2fits) · [IPHAS DR2](https://doi.org/10.1093/MNRAS/STU1651)
+
+H-alfa e r sono entrambe presenti al centro di 186 celle. In 180 celle sono presenti in almeno il 90% dei punti e in 170 sono presenti in tutti i punti. Richiedendo anche i, i tre conteggi e i conteggi per suddivisione restano uguali. Con il minimo di 12 celle di stima e 12 di verifica, passano tutte le suddivisioni. Sul lato sinistro rimangono 19 celle di verifica, sul destro 17, in alto e in basso 32 ciascuno. Il file celle.json conserva i conteggi per posizione.
+
+Il conteggio verifica l’accessibilità di immagini riproiettate. Per ricavare una maschera del segnale diffuso servono ancora la verifica dei fotogrammi e delle mappe di confidenza, la sottrazione del continuo, la gestione di stelle e giunzioni e la verifica del sostegno spaziale dopo questi filtri. Il rapporto usa la scala spaziale del cutout, circa 8,44 arcsec per pixel presso il centro, e non presume che i pixel abbiano calibrazione fotometrica uniforme tra bande. [Descrizione delle immagini IGAPS](https://doi.org/10.1051/0004-6361/202140950)
+
+L’indice FITS indicato dal sito storico IPHAS è stato respinto perché il corpo verificato era HTML. La ricognizione qui documentata usa soltanto i FITS del CDS. La prova resta offline rispetto a PixInsight e non chiude criteri scientifici.
