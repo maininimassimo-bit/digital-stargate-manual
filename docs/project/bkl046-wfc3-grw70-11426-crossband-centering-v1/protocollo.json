@@ -1,0 +1,22 @@
+{
+  "axis": "FILTER_COLOR/2",
+  "donorCode": "e3e51a7dbabb8ca2ca83252d1a823e3b962f7f3d9983481d357e094984f9f188",
+  "grouping": "Exactly one exposure per band at identical chip, visit and dither within the original time limit.",
+  "parameters": {
+    "donorHalfBoxPx": 20,
+    "exclusionAroundPeakPx": 4,
+    "maximumDonorAgreementPx": 1.5,
+    "minimumDonorPeakElectrons": 1000,
+    "minimumProminenceRatio": 3
+  },
+  "pins": {
+    "acquisizione.json": "9ef2ef24e5724285a51a176e36c572b3eaa11171f0d94d900e4cf4829e907c3c",
+    "misura.py": "7d3e848773b62a9f67fe5b04882276488212c4487f5548c1e39cc625010d1731",
+    "protocollo.json": "a5a55823e81051807d6a72ca341c1044ab0b5b7590a8b69205b75880548a0387",
+    "riscontro-11907.json": "5d42f0e20af4d6b6304d2a8e1cfb514682a1b2b2f7d462e8b87f3c5f97a87323",
+    "riscontro.json": "64108b539b24c65c03c1a03a34499efe68c4abef531c3ee779ed811989b113df"
+  },
+  "schema": "BKL046_GRW70_11426_CROSSBAND_CENTER_V1",
+  "seed": "WCS from target header, as in the 11426 parent screening. Cross-band replacement is diagnostic.",
+  "transfer": "Freeze median color growth from two prior UVIS1 visits; equal-weight qualified dithers per held-out visit."
+}
