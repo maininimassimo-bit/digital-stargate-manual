@@ -1,0 +1,127 @@
+{
+  "baseDeliverySha256": "65511eaafd15af1ea7c7f07cdd90d7947d622b6d6f88b31f022e9ac2399c4c0d",
+  "baseLocatorSha256": "a4a9a6e50e67dde0a38251685e08a3bdd04aaa6ad5a07e45eac82cb222adb7dc",
+  "baseVersion": "1.171",
+  "finalKnowledgeAccepted": false,
+  "findings": {
+    "annulus": {
+      "classifiedPixels": 162,
+      "contrasts": {
+        "largeOriginal": 13,
+        "largeReducedBelowThreshold": 3
+      },
+      "scientificUse": false
+    },
+    "externalCohorts": {
+      "strictSample": 0,
+      "visits": 5
+    },
+    "gd153ColorNoiseEstimateMmag": {
+      "errOnly": [
+        5.984221849347791,
+        7.265879151845595
+      ],
+      "medianMad": [
+        6.076550124245644,
+        7.276560144496714
+      ],
+      "medianSector": [
+        5.986457235546214,
+        7.266626518366596
+      ]
+    },
+    "grw70Pairs": {
+      "above3EstimatedNoise": 18,
+      "detectorPosition": {
+        "above3ByDistance": {
+          "atMost50px": 4,
+          "over50px": 14
+        },
+        "above3SameFlat": 18,
+        "comparisons": 96,
+        "distanceCounts": {
+          "atMost2px": 6,
+          "atMost50px": 12,
+          "over50px": 78
+        },
+        "flatReferenceCounts": {
+          "identical": 96
+        },
+        "sameNominalDither": 96
+      },
+      "total": 96
+    },
+    "grwEpochMaximumDeltaMmag": 1.20173245773276,
+    "qeOpticalWeightingMaximumDeltaMmag": 0.17285604670560417,
+    "uvis1MinimaForF438WMinusF814W": {
+      "GD153": [
+        "official"
+      ],
+      "GRW70": [
+        "both002"
+      ]
+    }
+  },
+  "parentSha256": "61c70f658e99b807467df968fb6a443455f362d4e96298a11fe229d8eb685988",
+  "remaining": "Independent sources, uncertainty beyond ERR and sky, native protocol approvals and admission, and full corpus transfer.",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V96",
+  "scientificClosures": 0,
+  "sourcePins": {
+    "annulus": {
+      "archiveSha256": "434cc289fa3dcbd08d22f53d10611c948b5b6d8f1c5d5f4bb126f1a83ee3e782",
+      "commit": "1fe42e50fe03e6e01ada3aacc1a9463f3b2133c5",
+      "gitBlob": "3d36fb2ae4ef6b56208d8e392f917e7ad6516ca8",
+      "path": "docs/project/bkl046-wfc3-gaia-annulus-sky-repeat-v1/riscontro.json",
+      "sha256": "f2b984458c5562b867c45ca05ff0ea3cc9f557329587566fd074a7c57ee47fa4"
+    },
+    "associationCohort": {
+      "archiveSha256": "f682b536fe58542eab25546dbf9b9e0790f3a87207c46a2d0db0112b60fa2a0b",
+      "commit": "6bcf042c6acc78f9246979b08f9b5973455560f5",
+      "gitBlob": "fdc86ba955479f284a970b0193122844cfc1ff72",
+      "path": "docs/project/bkl046-wfc3-sdss134305-and-cohort-reconciliation-v1/riconciliazione.json",
+      "sha256": "e7c928b135d2c1075f12f524b97a66608c04fa29d9bb81946bf07ffd78100996"
+    },
+    "detectorLocation": {
+      "archiveSha256": "6afc85ece35320e2a74ea800658c82b0ef89a1f98558d077a7b1a59de944d86b",
+      "commit": "e8b57ca28a568208b3a955ca5fe0edea04976a75",
+      "gitBlob": "198ab01ea277ecf0a6e94477a6d2541ccb6f2d96",
+      "path": "docs/project/bkl046-wfc3-grw70-detector-position-flat-v1/riscontro.json",
+      "sha256": "960836f0a8db3902bccfce9ff167b1fb0ab406a886555c3c69816ac951afdb44"
+    },
+    "epochGRW70": {
+      "archiveSha256": "da641b00e2b36485b33dc2723143da45e3b21c858d3be98e500bb0f6edc13dec",
+      "commit": "1fb5c32a54325dba75b0c504d8d22fd6ff30f9be",
+      "gitBlob": "0cb417e439e375fdcd10c4bbb96c454079f167e1",
+      "path": "docs/project/bkl046-wfc3-grw70-epoch-throughput-v1/riscontro.json",
+      "sha256": "5d7dacaf43fedd3211f73e33cf285b2d0e07a54d74bbf4a0818eb160ce2bc51e"
+    },
+    "noiseGD153": {
+      "archiveSha256": "4db2a5b56753b36fa285d04b8b85e13f4cbf7ba3e6b2201a6bbb96d47f0c76c2",
+      "commit": "03d35b1271f3a391fb0e0645b945d34826cbfddd",
+      "gitBlob": "49cb3a93ad74f06ed509e3449960975ef3dd3051",
+      "path": "docs/project/bkl046-wfc3-gd153-dither-noise-v1/riscontro.json",
+      "sha256": "bbccd93334fa2b7f082ff0b134e3bd2f7fd8c4498fc12517f9bdfc630911b24a"
+    },
+    "noiseGRW70": {
+      "archiveSha256": "84489e51bf6ba7e177a0e267e04612a64fc6067e377efa173c4c6d691fe80f78",
+      "commit": "18acbef73c6012f2a38c8ff9c87c56c3401c4551",
+      "gitBlob": "cf24b2eaa6eb0df0716266015abc4ce01bf7a080",
+      "path": "docs/project/bkl046-wfc3-grw70-visit-noise-v1/riscontro.json",
+      "sha256": "182de4df0097ce682072072aa40be4b31c1a63c0e3e93026f870e5dbc0028104"
+    },
+    "systemWeight": {
+      "archiveSha256": "7cfaa61b839966541484864c9ad83dca9eb9f66530d01e84a23a1937459182af",
+      "commit": "2058dae28d852f010b684aa71a88b7c367f2a876",
+      "gitBlob": "6891c9890514c261db978193b097ebd67b08ee34",
+      "path": "docs/project/bkl046-wfc3-system-response-perturbations-v1/riscontro.json",
+      "sha256": "d4fe3f5d35af458ddf05a2a45a128764093bc584cb4ba2986356843190acae3a"
+    },
+    "twoStandards": {
+      "archiveSha256": "59e3f52187812bf68b09686f599211aee638a84cf881d1367afb8171c73a1a9b",
+      "commit": "f6d43437c7653030240be6772c6a9bc436c5c932",
+      "gitBlob": "08b8d3553c5a9dd8fcad0f7f32e533f16573933e",
+      "path": "docs/project/bkl046-wfc3-gd153-epoch-compare-uvis1-v1/confronto-UVIS1.json",
+      "sha256": "fc1a06217426fdd88b66d362fd281cfe0b8a96874e2b007af81bb733ee602587"
+    }
+  }
+}
