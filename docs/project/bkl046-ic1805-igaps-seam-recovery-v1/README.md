@@ -1,0 +1,9 @@
+# IC 1805 — Giunzioni tra il puntamento IGAPS 0834 e il suo offset
+
+Ho confrontato 28 fotogrammi H-alfa e r dei puntamenti sovrapposti 0834 e 0834o in due epoche. La regione comune contiene 16 celle nel 2003 e 17 nel 2013 dopo i controlli del rivelatore e la maschera Gaia. Ho stimato offset e piano sulle celle di addestramento, lasciando in verifica parità e bordi. Cinque suddivisioni sono valutabili nel 2003 e sei nel 2013. Le suddivisioni riusano celle e non sono osservazioni indipendenti. [Copertura IGAPS](../bkl046-ic1805-igaps-detector-confidence-v1/README.md) · [Trasferimento del continuo](../bkl046-ic1805-igaps-heldout-field-transfer-v1/README.md)
+
+Sul residuo H-alfa dopo sottrazione del continuo, la media degli errori mediani di giunzione fra suddivisioni passa da 1,671 senza compensazione a 0,233 con offset e 0,145 con piano nel 2003. Nel 2013 i rispettivi valori sono 0,894, 0,186 e 0,232. Le unità sono conteggi normalizzati. I due modelli si alternano secondo epoca e suddivisione.
+
+Ho aggiunto lo stesso profilo positivo a entrambi i puntamenti, con due larghezze e una griglia di sensibilità per il contributo in banda r. Per il caso senza contributo in r, il segnale si conserva campione per campione e il fit di giunzione resta invariato entro 7×10⁻¹⁵. La differenza tra le due mediane di cella, calcolate prima e dopo l’iniezione, supera invece il 5% in almeno una delle due metriche in 99 dei 132 casi. Questo test distingue il recupero sui campioni dal recupero misurato con mediane di cella. Il rapporto espone sia il rapporto delle somme sia il residuo L2, che comprende variazioni di forma e ampiezza.
+
+L’iniezione è definita sui campioni, con un profilo liscio alla scala della finestra. Restano da verificare le giunzioni su altri campi, la risposta fotometrica di H-alfa nella banda r e il recupero di flusso in una prova nativa. Nessuna chiusura scientifica.
