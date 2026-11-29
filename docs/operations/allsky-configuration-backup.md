@@ -5,7 +5,7 @@ description: Snapshot privato della configurazione Allsky e copia pubblica sanif
 
 # Allsky: backup della configurazione
 
-Snapshot corrente acquisito il **24/11/2026 alle 19:36 Europe/Rome**, dopo le correzioni SEO e l’integrazione della revisione manuale dei nuovi candidati temporali, senza fermare acquisizione o rilevatori. Conserva personalizzazioni, calibrazione, collegamenti Pocket e correzione di avvio del worker privato. Baseline **Allsky v2026.10.01_01**, Git `f1406ea78ba969313abd1ddd14a4272967081a06`, con le personalizzazioni descritte nel [Capitolo 27](../chapters/27-sistema-allsky.md) e nella [guida ai pannelli](allsky-live-panels.md).
+Snapshot corrente acquisito il **29/11/2026 alle 18:14:30 Europe/Rome**, dopo l’aggiornamento delle maschere per la protezione luci, la verifica della calibrazione, il ritaglio della sola mappa e la scelta finale di etichette senza contorno nero. Acquisizione non fermata durante lo snapshot. Baseline **Allsky v2026.10.01_01**, Git `f1406ea78ba969313abd1ddd14a4272967081a06`, con personalizzazioni nel [§27.45](../chapters/27-sistema-allsky.md#2745-protezione-luci-maschere-e-mappa-aggiornata-29-novembre-2026). I precedenti interventi SEO, Pocket e revisione manuale restano inclusi.
 
 ## Due copie con finalità diverse
 
@@ -14,18 +14,20 @@ Snapshot corrente acquisito il **24/11/2026 alle 19:36 Europe/Rome**, dopo le co
 | Privata completa per il perimetro descritto sotto | Archivio privato Raspberry e copia locale consegnata all'owner | Ripristino mirato di configurazione e personalizzazioni, comprese informazioni riservate |
 | Pubblica sanificata | Questo repository e portale | Documentazione versionata; richiede reinserimento dei valori privati e dipendenze prima dell'uso |
 
-La copia privata **non è pubblicata su GitHub**. Include autenticazione, database e configurazione HTTPS: va conservata con accesso limitato. È un archivio compresso non cifrato; i permessi di accesso non equivalgono alla cifratura. Sul Raspberry la directory è privata; la copia consegnata su Windows ha accesso limitato all'utente corrente, SYSTEM e amministratori. Per trasferimenti o conservazione su supporti condivisi usare uno spazio privato cifrato.
+La copia privata **non è pubblicata su GitHub**. Include autenticazione, database e configurazione HTTPS: va conservata con accesso limitato. È un archivio compresso non cifrato; i permessi di accesso non equivalgono alla cifratura. Sul Raspberry la directory è privata; la copia corrente su J: è fuori dai checkout Git e eredita un’ACL privata riservata all’account proprietario. Per trasferimenti o conservazione su supporti condivisi usare uno spazio privato cifrato.
 
 ## Download pubblico e integrità
 
-- [Snapshot pubblico sanificato, TAR.GZ](../assets/backups/allsky-public-20261124-193619.tar.gz).
-- [Checksum SHA-256 dell'archivio](../assets/backups/allsky-public-20261124-193619.tar.gz.sha256).
+- [Snapshot pubblico sanificato, TAR.GZ](../assets/backups/allsky-public-20261129-181430.tar.gz).
+- [Checksum SHA-256 dell'archivio](../assets/backups/allsky-public-20261129-181430.tar.gz.sha256).
 
-SHA-256 pubblico: `3bb38df504e70b6b3354d997cf1080f9d9292c176753d2ad3ed75f39dd77d587` (5.503.153 byte).
+SHA-256 pubblico: `042935573374265f86c40eae523ae31c6369d91b0179935e9b88b7c4a516c5ae` (5.514.056 byte).
 
 L'archivio pubblico corrente contiene **163 file verificati**, oltre al proprio `SHA256SUMS`. Quello privato contiene **378 file verificati**, oltre al proprio manifest. I checksum verificano identità e integrità dei byte; non attestano un ripristino riuscito e non costituiscono una firma del produttore.
 
 ## Snapshot precedenti conservati
+
+La copia del **24/11/2026 alle 19:36:19**, dopo SEO e revisione manuale, resta immutata: [archivio pubblico](../assets/backups/allsky-public-20261124-193619.tar.gz), [checksum](../assets/backups/allsky-public-20261124-193619.tar.gz.sha256). Contiene 378 file privati e 163 pubblici oltre ai manifest; precede le nuove maschere e la mappa del 29 novembre.
 
 La copia delle **15:49:34 del 16 novembre**, dopo la presentazione SEO iniziale, resta immutata: [archivio pubblico](../assets/backups/allsky-public-20261116-154934.tar.gz), [checksum](../assets/backups/allsky-public-20261116-154934.tar.gz.sha256).
 
@@ -59,7 +61,7 @@ La copia del 10/10/2026 alle 01:48 resta immutata: [archivio pubblico precedente
 
 - `allsky/config`: impostazioni, pipeline moduli, overlay, logo, maschere, moduli personalizzati, calibrazione e dati di configurazione presenti. Esclusi cache `tmp`, log, bytecode Python e file di lock.
 - Moduli `scripts/modules/allsky_pistatus.py` e `allsky_shared.py` inclusi nella sola copia privata: seguono ora la release v2026.10.01_01; la prova locale non risolutiva del 27 ottobre resta annullata.
-- Ricetta geometrica delle maschere in `config/myFiles/masks/analysis-masks-20261112.json`, senza fotografie di prova; i progetti del Mask Editor nativo non sono stati generati.
+- PNG correnti delle maschere del 29 novembre e copia fissata per il temporale. La ricetta del 12 novembre ancora presente è storica e non descrive il nuovo bordo; procedura di generazione e immagini di verifica del nuovo intervento sono conservate separatamente nel fascicolo privato. I progetti del Mask Editor nativo non sono stati generati.
 - Collegamento fisico fra i due file settings della camera preservato nella copia privata quando presente nell’installazione; verificato anche nel TAR.
 - Database SQLite acquisiti attraverso l'API di backup SQLite, invece di affidarsi alla sola copia del file in uso.
 - File del sito selezionati: Home, configurazione del sito, controller, CSS originali modificati e pannelli aggiunti, footer, immagini grafiche, favicon, sitemap, robots.txt e pagina meteore. Incluse le personalizzazioni amministrative `html/includes/meteors.php` e `html/js/jquery-allskysensor/jquery-allskysensor.js`.
@@ -86,7 +88,9 @@ La licenza MIT Allsky è mantenuta nel file `ALLSKY-LICENSE`; i file derivati co
 
 ## Verifiche effettuate e limiti
 
-Lo snapshot v2026.10.01_01 conserva codice/profilo/unit dell’affiancamento privato (§27.37) e aggiunge il richiamo Pocket descritto nel §27.40. Mantiene le maschere del §27.36 e i quattro flag Auto-Gain/Auto White Balance disabilitati, la soglia startrail 0,30, `mouse=false`, catalogo completo di 110 anteprime e retry singolo del caricamento live del 27 ottobre. La prova locale PiStatus del 27 ottobre non è inclusa; i moduli nativi nel privato sono quelli della release aggiornata. Sono inclusi anche pannello vento, JavaScript e collector con fallback diagnostico CloudWatcher in km/h, come descritto nella [guida pannelli](allsky-live-panels.md). Il controller include l’integrazione della release e il riferimento di cache finale `dsg-upgrade-20261112-v2`; i metadati del sito sono a ConfigVersion 6. La geometria overlay corrente è quella ricalibrata il 31 ottobre (§27.33), con evidenza completa inclusa nel privato. Gli snapshot precedenti alla ricalibrazione del 31 ottobre descrivono l’orientamento anteriore allo spostamento; non usarli come calibrazione corrente. Le opzioni fotografiche e la decisione di mantenere la modalità USB corrente restano quelle documentate nei §§27.30–27.31 del Capitolo 27. I due database hanno superato `quick_check`; l’hardlink settings è conservato nell’archivio privato. Sono stati verificati checksum dei due archivi, hash di tutti i file nei manifest, percorsi interni senza attraversamenti `..`, JSON del pacchetto pubblico, parsing degli script Python, sintassi JavaScript e PHP della Home/footer sanificati. La revisione del pacchetto pubblico ha controllato assenza di database, chiavi/certificati, indirizzi privati ed email e sostituzione dei campi riservati. Il servizio di acquisizione e il timer dei pannelli risultavano attivi dopo la copia.
+Lo snapshot corrente conserva le nuove maschere e la calibrazione del [§27.45](../chapters/27-sistema-allsky.md#2745-protezione-luci-maschere-e-mappa-aggiornata-29-novembre-2026), il ritaglio della sola mappa e i testi senza contorno. Le opzioni fotografiche, i quattro flag Auto-Gain/Auto White Balance disabilitati, la soglia startrail 0,30, `mouse=false`, le 110 anteprime Messier, Pocket, SEO, CloudWatcher e revisione manuale restano inclusi. ConfigVersion resta 6. La geometria del 31 ottobre e i riferimenti cache precedenti descrivono gli snapshot storici: non vanno scambiati con quelli correnti. Le opzioni USB restano quelle precedentemente approvate.
+
+Verificati checksum dei due archivi e hash di **378 file privati e 163 pubblici**, percorsi sicuri nel TAR, sintassi JSON/Python nell’export, assenza dei tipi di file riservati e integrità dei database privati tramite `quick_check`. Nel pubblico le sole JPEG ammesse sono le miniature del catalogo Messier, non immagini live o candidate. La maschera meteore pubblica coincide con la copia fissata inclusa per il temporale; il profilo pubblico sanificato richiede ripristino manuale dei valori riservati prima dell’uso. Nessun ripristino completo o collaudo automatico visivo del browser è dedotto da questi controlli.
 
 Lo snapshot dei file è stato acquisito con applicazione in funzione: non è una transazione atomica dell'intera installazione. Per i database è stata usata una copia consistente SQLite, ma non è attestata una transazione comune fra database differenti e file JSON. **Non è stato eseguito un ripristino**, né su Raspberry di prova né sull'impianto. Il collaudo di recupero su supporto separato resta da effettuare prima di considerare il pacchetto una soluzione di disaster recovery validata.
 
@@ -202,3 +206,13 @@ python3 restore.py
 Lo script ripristina l’intero piano di quel lotto: 300 immagini e 300 miniature. Non ripristina automaticamente il primo lotto di 103 immagini. Restano validi i controlli del paragrafo precedente: nessuna sovrascrittura di file diversi, coordinamento contro scritture concorrenti sugli stessi nomi, conservazione della quarantena e verifica finale di hash, coppie immagine/miniatura, HTTP e servizi. Un ripristino parziale richiede un piano derivato separatamente verificato.
 
 **Nessun ripristino è stato eseguito.** L’operazione rende nuovamente pubbliche le copie interessate e richiede autorizzazione; la selezione non certifica la natura delle tracce. Il backup di configurazione e la copia pubblica sanificata restano separati dai backup media e non vengono sostituiti da questi archivi.
+
+## Snapshot dopo maschere e mappa del 29 novembre 2026
+
+Lo snapshot delle **18:14:30 Europe/Rome** conserva lo stato finale approvato: nuove maschere stelle/meteore, copia e hash del temporale coordinati, calibrazione stellare aggiornata, `overlayVisibleField` con 63 vertici e testi a 17 px senza contorno nero, cardinali azzurri a 20 px e nomi pianeti oro. La trasparenza delle linee resta invariata.
+
+L’archivio privato misura **12.186.867 byte** e resta sul Raspberry e nell’archivio privato su J:. L’export pubblico misura **5.514.056 byte**, con i download e checksum riportati sopra. Sono conservati separatamente anche i backup mirati prima/dopo maschere, ritaglio e stile delle etichette. Le fotografie e le evidenze individuali non sono incluse nell’export pubblico.
+
+Il solo rilevatore temporale è stato riavviato durante l’aggiornamento coordinato della maschera; l’acquisizione Allsky è rimasta attiva. I successivi interventi web non hanno riavviato servizi. Verificata la ripresa del confronto temporale dopo il fotogramma di inizializzazione e NTP sincronizzato al controllo.
+
+Per il rollback mirato delle maschere, produzione, copia privata e hash devono corrispondere prima del riavvio del solo temporale. Per il web, confrontare configurazione, controller, renderer e cache della pagina. Non usare un ripristino integrale per annullare una sola modifica grafica; il rollback non deve pubblicare o ripristinare candidati. Gli archivi media e le quarantene rimangono separati dal backup di configurazione. Nessun ripristino completo è stato eseguito.
