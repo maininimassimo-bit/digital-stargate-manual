@@ -73,3 +73,9 @@ Il controllo IC 1805 / M20 usa MGC in modalità modello, filtro R e scala di 102
 Un esito positivo richiede la rilettura del modello firmato. Solo dopo un modello IC 1805 verificato si interpreta l'esito di M20. Un limite geometrico ha un esito distinto. Per concludere che manca la copertura serve una causa esplicita attribuita all'invocazione M20. Un errore generico lascia la causa indeterminata.
 
 Il [file di conoscenza del preflight](BKL-046-MARS-CONOSCENZA-PREFLIGHT-v2.json) collega descrittore, configuratore, calibrazione e controlli sugli output. La tabella MARS e la rilettura delle proprietà vanno ancora qualificate nella build della VM. Alla verifica, la cartella di acquisizione prevista conteneva zero file Gaia DR3/SP XPSD. La prova nativa richiede il pacchetto revisionato e l'ammissione del coordinatore.
+
+## Separazione spaziale e campionamento IC 1805
+
+Con 38 aperture comuni, tutti i profili con blocchi o margini maggiori perdono copertura, lasciando valutabili 10–25 aperture. Una griglia annidata da 65 × 65 riproduce le 38 misure e trova 136 aperture comuni per il mosaico IGAPS, quattro pose Pan-STARRS1 e tre notti CFHT. La variante usa le maschere e la distanza dalle stelle per selezionare le aperture. Conserva le stesse osservazioni e richiede la copertura del mosaico IGAPS.
+
+Cinque dei sei profili più distanziati raggiungono la soglia diagnostica dell'80%. Gli offset del mosaico riducono l'RMSE CFHT in tutti e 15 i confronti, del 23–86%, e migliorano 15 dei 20 confronti Pan-STARRS1. I cinque peggioramenti riguardano PS1-3 o PS1-4. Tre persistono anche escludendo dal riepilogo il blocco con il contributo maggiore al peggioramento, senza riadattare il modello. I confronti sono correlati e la causa strumentale rimane da accertare. Il riferimento sul cielo resta da qualificare.
