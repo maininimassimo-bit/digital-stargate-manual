@@ -39,3 +39,7 @@ Nel package locale il comando `node --test test/*.test.mjs` ha superato 27 prove
 | dal manuale quanto vento è previsto | Il dato meteo non è aggiornato e non posso presentarlo come corrente. Fonte MeteoHub; autorità ItaliaMeteo e ARPAE, modello ICON due I, licenza CC BY quattro. Il run era inizializzato il 28 novembre alle ore 13:00 CET. I dati erano stati recuperati il 28 novembre alle ore 15:49 CET. |
 
 Tutte e cinque le formulazioni hanno ricevuto una risposta pertinente nel simulatore it-IT in Development. La prova sul vento ha verificato il comportamento con proiezione F9 scaduta. Alexa ha comunicato fonte, ora del run e ora di recupero e ha omesso il valore corrente del vento.
+
+### Verifica della freschezza F9 del 30 novembre 2026
+
+Alle 17:54 CET la proiezione pubblicata riportava ancora il run del 28 novembre alle 13:00 CET e il recupero dati alle 15:49 CET dello stesso giorno. La finestra terminava il 29 novembre alle 08:00 CET. Il run schedulato del 30 novembre ha prodotto un artefatto, ma la pubblicazione è fallita durante il rebase per modifiche non inserite nell’indice Git. La risposta sui dati scaduti del 29 novembre resta l’ultimo esito verificato nel simulatore. La prova del vento con una proiezione fresca è in attesa di pubblicazione. Skill privata in Development, F9 in sola lettura. [Run GitHub Actions](https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/46395124171)
