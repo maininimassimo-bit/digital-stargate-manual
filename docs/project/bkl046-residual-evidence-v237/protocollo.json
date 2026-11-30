@@ -1,0 +1,20 @@
+{
+  "schema":"BKL046_P330E_EXTERNAL_WING_PSF_CHOICE_V1",
+  "axes":["PSF_PIXEL/1","PSF_PIXEL/2","PSF_PIXEL/3"],
+  "choiceReport":"d17785e99199b4a3e6d9a0d8f2293706efd90b52bbf7029bdcb35634411f8ba9",
+  "exposureReport":"71a6732a965b092c4bb87343311b45ab4b89ec334c21d44183ca6dddb87194f4",
+  "exposurePlan":"c1c700b6e668a5fd6b4174a7b1016644a593880c87786cd33baa949ebdce17db",
+  "analyticPlan":"9e0a721b4cfadb0e8b3ea50424d0b8ab5b15a2a1f967b81e5469cc12b0897f74",
+  "libraryPlan":"f9826fce8969046af6a00c0670ed53c3ae1abf224604f743b6a09bee6e7ea03d",
+  "libraryHelper":"cb3b19fa1301894117f337c18edc8e134198199e4aac40529d1220287a2ed64a",
+  "estimator":"bc239a5d80342fc4ca216224cac021e672b7257c91d81231b4c9ad5f26bedc2d",
+  "testChip":1,
+  "testBands":["F438W","F814W"],
+  "thresholds":{"minCoreValid":24,"minWingValid":125,"minSkyValidFraction":0.7,"minVisitsPerBand":2},
+  "skyRadii":[16,22],
+  "fitRadius":4,
+  "evaluateRadius":10,
+  "selection":"Apply the frozen v236 joint family to the other star P330E. Only chip 1 and F438W/F814W have a trained joint choice. All matching masked-core images, and all exclusions, are retained. An earlier identity failure remains excluded.",
+  "measurement":"Apply identical DQ=0, finite SCI, positive finite ERR and positive PAM masks to both fits. Estimate background from the independent outer annulus. Retain the exact GRW70 quarter-pixel center grid and analytic widths, fit to core only. Choose even focus planes through the same core-only criterion. Freeze coordinates using the earlier WCS seed and never choose using wing errors.",
+  "limits":"Masked support remains an explicit stress stratum of P330E; the old complete-aperture photometry rejection stays in force. No absolute flux or astrometric truth, no new acquisition, no native calibration."
+}
