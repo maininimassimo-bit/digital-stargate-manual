@@ -7,3 +7,5 @@ Entro tre pixel, rispettano congiuntamente la tolleranza del 5% su entrambi i fl
 Entro tre pixel, trasferire insieme profilo e kernel ellittico da un altro puntamento lascia 185 casi entro soglia. Mantenere i profili locali e trasferire solo il kernel porta il conteggio a 1.376. Entrambi restano sotto i risultati dei kernel locali. Il riepilogo contiene gli errori per visita e l'impronta del rapporto caso per caso, conservato nelle due copie di archivio.
 
 I profili empirici ereditano il rumore e la sottrazione del fondo delle pose originali. La sovrapposizione non aggiunge saturazione, rumore fotonico specifico o ricerca delle posizioni. Restano da verificare le sovrapposizioni osservate con flussi indipendenti, la risposta a sorgenti estese mescolate con sorgenti puntiformi e la riproduzione nativa. Nessuna chiusura scientifica.
+
+Il [confronto su coppie osservate](coppie-osservate.md) riporta i controlli Gaia, Pan-STARRS e CFHT.
