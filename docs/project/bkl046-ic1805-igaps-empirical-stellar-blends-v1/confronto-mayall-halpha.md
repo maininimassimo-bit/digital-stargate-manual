@@ -34,3 +34,26 @@ ha SHA-256 `8681bb5949967b0b14db5c3d483c09ac6f6f4642889a2af51a2d2f91bc804159`.
 Prove native e chiusure scientifiche per questo incremento: zero.
 
 [Manuale del mosaico NOIRLab](https://noirlab.edu/science/sites/default/files/media/archives/documents/scidoc1203.pdf)
+
+## Controllo della sovrapposizione con profili stellari osservati
+
+Ho sovrapposto ritagli di stelle Gaia isolate della stessa posa Mayall,
+selezionate tra quelle escluse dalla stima della traslazione. Il flusso
+iniettato è convenzionale e fissato dopo la normalizzazione dei ritagli.
+
+- Coppia 3, separazione simulata di circa 2,1″. Sulle 11 coppie di
+  stelle, in entrambi gli ordini, le mediane dell'errore relativo
+  sono da −2,6% a −9,5% secondo il profilo.
+- Coppia 1, separazione simulata di circa 1,1″. Sulle 10 coppie,
+  le mediane sono da +22,3% a +24,4%, con forte dispersione e
+  alcuni errori superiori al 300%.
+
+L'accordo Mayall–IGAPS dell'1,1% per la coppia 3 è inferiore alla
+distorsione misurata in questi scenari. La differenza della coppia 1
+è compatibile con sensibilità alla sovrapposizione. I test usano
+spostamenti interi e lo stesso campo, con due ordini per ogni coppia.
+Gli scarti descrivono gli scenari del test e non sono intervalli di
+confidenza né correzioni per le misure osservate.
+
+Fascicolo `BKL046-IGAPS-Mayall-iniezioni-profili-v1.zip`, SHA-256
+`b6b5e7837f07d090596d841cdc08d161b6e9949e357c9cc8b884c691281263a4`.
