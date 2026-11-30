@@ -1,0 +1,31 @@
+{
+  "schema": "BKL046_IA_PROVENANCE_CONNECTED_UNIT_DIAGNOSTIC_V1",
+  "axes": [
+    "VERSION_BACKEND/3"
+  ],
+  "assumptions": "Historical held-out occurrences. Estimators share rows. Same exposure, same visit or repeated Gaia source links the observations transitively. A component is a lower-level grouping constraint and does not establish independence between different components. Previously scrutinized records cannot form a new blinded cohort.",
+  "inputs": {
+    "GO-11444-2009-07-15": {
+      "folder": "BKL046-WFC3-LMC-WCS-repliche-v1",
+      "sha": "2198d919935a866f9e94358e9b005328034c760fe0ca08e964a43475f0bb54b8",
+      "route": "embedded",
+      "recordCount": 992
+    },
+    "GO-17905-2026-09-12": {
+      "folder": "BKL046-WFC3-LMC-2026-trailer-attivi-v1",
+      "sha": "1baf74854eaaa1acf34a9fb162de88dc43fe9445c30254b096b69207fbdf84de",
+      "route": "trailer",
+      "recordCount": 227
+    }
+  },
+  "priorIA": [
+    {
+      "folder": "BKL046-IA-indipendenza-partizioni-v1",
+      "sha": "a7d3f8e52d9934038d996b710b2a9fa5f4cdb8c0c0132c72663bf341b28eacef"
+    },
+    {
+      "folder": "BKL046-IA-verifica-quota-fissata-v1",
+      "sha": "385717d6ea3ab2469dd7b907b29e7120eede8455aa8ea45435a29e22ce977ac5"
+    }
+  ]
+}
