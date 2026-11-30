@@ -1,0 +1,16 @@
+{
+  "schema": "BKL046_WHAM_VELOCITY_WINDOWS_V1",
+  "kinematicSha256": "c0395f4a100b513e42250e50abe2a178d4984b15da1d4d781104e167b37ac8fc",
+  "ic1805ArchiveSha256": "9f4878e9c2e7773f6452b19dc1d1ef27bb0996d3968642a3deb400d3cc905468",
+  "ic1396ArchiveSha256": "b81979dab08bc56d485e3464247c47fa0ce23223e7af5936742ee48d6bdf5d98",
+  "windowsKmS": [
+    60,
+    80,
+    95
+  ],
+  "maxGapKmS": 4,
+  "minCoverageFraction": 0.999,
+  "baselineComparisonToleranceR": 0.25,
+  "mdwBeam": "0.50",
+  "method": "Exact bins by block and pointing; require matches of release INTEN and ERROR. Integrate the measured H-alpha spectral density by piecewise linear trapezoid with clipped endpoints; count valid positive-variance covered interval. Compare ranks on common supported pointings and frozen disjoint subgroup. No extrapolation, covariance estimate, or MDW throughput correction."
+}
