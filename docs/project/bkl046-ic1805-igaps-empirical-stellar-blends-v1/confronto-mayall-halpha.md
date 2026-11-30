@@ -57,3 +57,27 @@ confidenza né correzioni per le misure osservate.
 
 Fascicolo `BKL046-IGAPS-Mayall-iniezioni-profili-v1.zip`, SHA-256
 `b6b5e7837f07d090596d841cdc08d161b6e9949e357c9cc8b884c691281263a4`.
+
+## Profilo stellare empirico
+
+Il profilo mediano è stato ricavato da 17 stelle isolate sul CCD 8 e
+28 sul CCD 5. I ritagli usati per verificare il recupero dei rapporti
+di flusso provengono da stelle tenute fuori dal calcolo del profilo.
+
+| Coppia | Rapporto Hα nella posa da 50 s | Intervallo nei nove scenari di allineamento | Errore mediano nelle iniezioni, empirico / gaussiano |
+| --- | ---: | ---: | ---: |
+| 1 | 0,541 | 0,468–0,546 | +4,1% / +22,3% |
+| 3 | 0,349 | 0,341–0,349 | −1,4% / −2,6% |
+
+Per la coppia 1, anche col profilo empirico un'iniezione supera il
++220% di errore. Lo scarto tra i fit della coppia osservata rientra
+nel problema della separazione dei profili. Per la coppia 3 le stime
+sono più stabili, ma derivano sempre da una sola posa Mayall. Gli
+intervalli rappresentano la sensibilità all'allineamento. La
+calibrazione dell'incertezza e la verifica dell'emissione restano
+aperte.
+
+[File di conoscenza con valori e impronte](conoscenza-mayall-psf-empirico-v1.json).
+I fascicoli H/K per le iniezioni e la posa osservata hanno SHA-256
+`8e574462cce0b6881ae5333f8507db1470e624427f3ca25b849639345be7adad` e
+`8811cbe2ab20b29e73ba1c35eec0f896a7795d8c404e4dba94488be468811c17`.
