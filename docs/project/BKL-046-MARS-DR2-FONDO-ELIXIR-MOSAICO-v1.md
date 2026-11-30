@@ -43,3 +43,25 @@ Per ciascuna delle quattro iniezioni, assorbire nel modello il 5% del segnale pr
 | Decomposizione del residuo | `e26d9a44bbb10c869e73990c8d273b9df606222d2fc8ed3d84533af576db7125` |
 
 Questo aggiornamento contiene testo, risultati aggregati e impronte. Dati e script di riproduzione restano in archivio. La consegna integrale v571 e la conoscenza v1.146 conservano il proprio perimetro di distribuzione.
+
+## Rilettura FITS e collaudo delle metriche
+
+La verifica richiede l'impronta di ingresso, maschera e prodotto, la
+scala ADU fissata e l'associazione univoca fra campo e metodo. Nei
+collaudi respinge campo o scala difformi, bytes con impronta diversa,
+geometria alterata, valori non finiti nella maschera e FITS privi di
+checksum. Il confronto astrometrico campiona una griglia di 5×5 punti.
+
+Sul riferimento sintetico IC 1805 tutti e quattro i casi di segnale
+rispettano i limiti numerici candidati. Il controllo negativo elimina
+il gradiente e cancella il profilo debole `broad-05`. Lo scoring respinge
+questo esito anche con residuo di gradiente pari a zero. Il collaudo
+del clipping rileva esattamente due campioni forzati per caso, uno
+sotto il minimo e uno sopra il massimo, lasciando invariata la mediana.
+Sul prodotto nativo il clipping richiede anche il modello e la sua
+rilettura.
+
+Il [file di conoscenza](BKL-046-MARS-CONOSCENZA-SCORING-FITS-v1.json)
+riporta le impronte dei fascicoli H/K. Restano aperti la verifica
+Gaia DR3/SP e SPFC in PixInsight, la prova nativa con IC 1805 e M20
+e il confronto con un riferimento indipendente sul cielo reale.
