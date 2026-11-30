@@ -39,7 +39,6 @@ Per ciascuna delle quattro iniezioni, assorbire nel modello il 5% del segnale pr
 | Mosaico diagnostico | `ea7bc022c188407bfcd0860a2a872a11efd5fdf95b314834140bbaf268e227c7` |
 | Iniezioni nel mosaico | `725bc7e0f873f1c4aff635f8dae79d3c034b9e2103498a407bace3b516b4d3ed` |
 | Confronto del mosaico sul cielo | `0ae39ff71b7fc2dad4ca48b6200477639069a382fd450934cfd5e7721c2251c4` |
-
 | Mosaico diagnostico, seconda versione | `ef90a11766d42cadeb912c20554b50dd203c7e6687b765e0a711fc4380787bf4` |
 | Decomposizione del residuo | `e26d9a44bbb10c869e73990c8d273b9df606222d2fc8ed3d84533af576db7125` |
 
