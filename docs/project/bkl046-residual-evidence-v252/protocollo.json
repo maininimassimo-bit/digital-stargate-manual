@@ -1,0 +1,78 @@
+{
+  "anchorField": "1804",
+  "annularBeamRadiiDeg": [
+    0.5,
+    0.45
+  ],
+  "blockDegrees": 0.45,
+  "bufferDeg": 0.05,
+  "candidateRadiusDeg": 3,
+  "centerICRS": [
+    324.75,
+    57.5
+  ],
+  "gridArcsec": 60,
+  "halfWidthDeg": 4.5,
+  "indexSha256": "ad7346ee5ddb0ee1d342bf633ff861551d5b34be28d5a7a5ca646c1aa73ae33c",
+  "minSamplesPerBlock": 30,
+  "minTrainBlocksPerPair": 3,
+  "minimumComparisonPointings": 6,
+  "minimumDirectCoverage": 0.6,
+  "minimumGeometricCoverage": 0.98,
+  "minimumNonoverlapDeg": 1,
+  "reductionRequired": 0.2,
+  "schema": "BKL046_IC1396_MDW_REPLICATION_V1",
+  "skyCenterICRS": [
+    324.75,
+    57.5
+  ],
+  "spacingArcsec": 20,
+  "tiles": [
+    {
+      "centerDegrees": [
+        325.71450000000004,
+        58.05
+      ],
+      "field": "1804",
+      "urls": {
+        "Calibrated": "https://mdw.astro.columbia.edu/downloads2/1804/calibrated_hlsp_MDW_DMO-OBT_stack4k_1804-Mean-HAlpha_DR1-V2_img.fits",
+        "Star-Removed": "https://mdw.astro.columbia.edu/downloads3/1804/calibrated_hlsp_MDW_DMO-OBT_stack4k_1804-Mean-HAlpha_DR1-V2_img_infilled.fits"
+      }
+    },
+    {
+      "centerDegrees": [
+        319.9995,
+        58.05
+      ],
+      "field": "1803",
+      "urls": {
+        "Calibrated": "https://mdw.astro.columbia.edu/downloads2/1803/calibrated_hlsp_MDW_DMO-OBT_stack4k_1803-Mean-HAlpha_DR1-V2_img.fits",
+        "Star-Removed": "https://mdw.astro.columbia.edu/downloads3/1803/calibrated_hlsp_MDW_DMO-OBT_stack4k_1803-Mean-HAlpha_DR1-V2_img_infilled.fits"
+      }
+    },
+    {
+      "centerDegrees": [
+        322.941,
+        54.825
+      ],
+      "field": "1740",
+      "urls": {
+        "Calibrated": "https://mdw.astro.columbia.edu/downloads2/1740/calibrated_hlsp_MDW_DMO-OBT_stack4k_1740-Mean-HAlpha_DR1-V2_img.fits",
+        "Star-Removed": "https://mdw.astro.columbia.edu/downloads3/1740/calibrated_hlsp_MDW_DMO-OBT_stack4k_1740-Mean-HAlpha_DR1-V2_img_infilled.fits"
+      }
+    },
+    {
+      "centerDegrees": [
+        328.2345,
+        54.825
+      ],
+      "field": "1741",
+      "urls": {
+        "Calibrated": "https://mdw.astro.columbia.edu/downloads2/1741/calibrated_hlsp_MDW_DMO-OBT_stack4k_1741-Mean-HAlpha_DR1-V2_img.fits",
+        "Star-Removed": "https://mdw.astro.columbia.edu/downloads3/1741/calibrated_hlsp_MDW_DMO-OBT_stack4k_1741-Mean-HAlpha_DR1-V2_img_infilled.fits"
+      }
+    }
+  ],
+  "transferredMethod": "Fixed IC1805 seam and WHAM criteria; reestimate offsets only from new overlapping MDW sky, no WHAM value used in estimation.",
+  "whamSha256": "67abb036dd18ac1898c46369739b284aa5a5993fae490586e6d7613fa3f18287"
+}
