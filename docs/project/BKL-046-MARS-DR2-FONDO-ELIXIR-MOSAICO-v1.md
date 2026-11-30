@@ -65,3 +65,11 @@ Il [file di conoscenza](BKL-046-MARS-CONOSCENZA-SCORING-FITS-v1.json)
 riporta le impronte dei fascicoli H/K. Restano aperti la verifica
 Gaia DR3/SP e SPFC in PixInsight, la prova nativa con IC 1805 e M20
 e il confronto con un riferimento indipendente sul cielo reale.
+
+## Configurazione della verifica di copertura
+
+Il controllo IC 1805 / M20 usa MGC in modalità modello, filtro R e scala di 1024 pixel. La scala automatica, i mosaici di riferimento e la correzione ai bordi sono disattivati. I limiti di campo restano attivi. Il configuratore rileva le proprietà mancanti e confronta i valori riletti con quelli richiesti. Dodici casi offline verificano il contratto con un'istanza simulata.
+
+Un esito positivo richiede la rilettura del modello firmato. Solo dopo un modello IC 1805 verificato si interpreta l'esito di M20. Un limite geometrico ha un esito distinto. Per concludere che manca la copertura serve una causa esplicita attribuita all'invocazione M20. Un errore generico lascia la causa indeterminata.
+
+Il [file di conoscenza del preflight](BKL-046-MARS-CONOSCENZA-PREFLIGHT-v2.json) collega descrittore, configuratore, calibrazione e controlli sugli output. La tabella MARS e la rilettura delle proprietà vanno ancora qualificate nella build della VM. Alla verifica, la cartella di acquisizione prevista conteneva zero file Gaia DR3/SP XPSD. La prova nativa richiede il pacchetto revisionato e l'ammissione del coordinatore.

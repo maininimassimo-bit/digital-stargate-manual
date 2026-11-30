@@ -1,0 +1,37 @@
+{
+  "schema": "BKL046_MARS_PREFLIGHT_KNOWLEDGE_V2",
+  "archiveSha256": {
+    "BKL046-MARS-fascicolo-preflight-v2.zip": "1e04fd6d0335a88dff90f01120a7bb4f2ab97cf1c96467176648b8118688fe96",
+    "BKL046-MARS-parametri-MGC-v2.zip": "7c26eeb18f3c6bd36bc2adf758711ec06ec24ca9c097a86299c1ad8f87f48086",
+    "BKL046-MARS-DR2-SPFC-contratto-v1.zip": "9b9262d232417bfe9bae6db738515e7068b725061fa7e1dff23a318eb1d00aa7",
+    "BKL046-MARS-SPFC-r-XSPD-v1.zip": "ba77b2b619c82f68eec44ee6da050fa4dd25f5e0d4dd48b3e365900a401b6704",
+    "BKL046-MARS-rilettura-prodotti-v1.zip": "48aca97774bfe15fba5d2e83397f861bb1136bba1879f76c3faeded6c266daa6",
+    "BKL046-MARS-scoring-fits-v1.zip": "0b36cfc4900ea07a3f26de74bb72d42451702e9139951450e43ab58fbf81f18c"
+  },
+  "descriptorSha256": "835ad487d05627e60c4ef13cb3c5201a149aa6f5674bdcf860ffc4355a9bd394",
+  "installedEngineSha256": "be6aef58f85ce86cd174bf6354529fc43a63acb598aae543f5cff7541284182a",
+  "step1": {
+    "positive": "IC 1805",
+    "negative": "M20",
+    "command": "model",
+    "filter": "R",
+    "gradientScalePixels": 1024,
+    "autoScaleFactors": false,
+    "enforceFieldLimits": true,
+    "allowMARSMosaics": false,
+    "edgeCorrection": false
+  },
+  "verifiedOfflineChecks": 12,
+  "requiredNativeEvidence": [
+    "Gaia DR3/SP and MARS identities visible to the launcher",
+    "SPFC calibration readback for both inputs",
+    "MGC property and catalog-table readback",
+    "Signed IC 1805 model readback",
+    "M20 diagnostic bound to exact invocation"
+  ],
+  "gaiaXpsdAvailableAtCheck": 0,
+  "admissionRequested": false,
+  "nativeExecutions": 0,
+  "scientificClosures": 0,
+  "baselineReady": false
+}
