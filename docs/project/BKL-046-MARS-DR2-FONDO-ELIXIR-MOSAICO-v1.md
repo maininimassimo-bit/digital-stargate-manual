@@ -1,0 +1,37 @@
+# BKL-046 · IC 1805 · Riferimento osservativo per MARS DR2
+
+Questo aggiornamento estende il [confronto Pan-STARRS1–IGAPS](BKL-046-MARS-DR2-FONDO-PS1-IGAPS-v1.md). Le misure sono offline. La prova PixInsight e la qualifica scientifica del riferimento restano aperte.
+
+## Ricostruzione CFHT e confronto tra strumenti
+
+Per tre notti MegaPrime del 2017 è stata ripetuta la calibrazione con grezzi, bias, flat e maschere nominati nei FITS Elixir. Su 28,26 milioni di pixel validi, il 99º percentile del residuo assoluto per amplificatore è 1,56–1,91 ADU. Gli scarti di ±1/256 ADU sui pixel esclusi sono riprodotti dall'arrotondamento float32 di BSCALE e BZERO. La maschera è il criterio di esclusione. [Elixir](https://www.cfht.hawaii.edu/Instruments/Imaging/Megacam/dataprocessing.html)
+
+Una posa alternativa del 15 dicembre porta da 24 a 38 le aperture comuni a 5 arcsec sulle tre notti CFHT, due visite IGAPS e quattro pose Pan-STARRS1. Tutte le 38 aperture sono valutate sui blocchi riservati. La posa alternativa migliora la previsione rispetto al piano del bersaglio del 53–65% con IGAPS e del 25–46% con Pan-STARRS1. Le due pose del 15 dicembre appartengono alla stessa notte.
+
+Il modello MP9602 include ottica e sensibilità media del mosaico. L'atmosfera CFHT è esclusa. A parità di risposta al continuo piatto, il rapporto CFHT/IGAPS è 1,053 e quello CFHT/Pan-STARRS1 è 0,866 per una riga Hα isolata. Aggiungere la banda stretta Hα di IGAPS al modello con bande larghe migliora la previsione di CFHT in tutti i 24 confronti a 2,5 e 5 arcsec. La banda stretta include anche continuo e altre righe. Nessuna correzione di banda è stata applicata ai pixel. [MegaCam](https://www.cfht.hawaii.edu/Instruments/Imaging/Megacam/specsinformation.html) · [INT/WFC](https://www.ing.iac.es/astronomy/instruments/wfc/performance.html) · [Pan-STARRS1](https://doi.org/10.1088/0004-637X/750/2/99)
+
+## Mosaico diagnostico IGAPS
+
+Lo spostamento del campo da 0,50° di 0,125° verso est porta la copertura campionata dall'89,7% al 99,99%. Nel mosaico da 1024 × 1024 pixel restano 493 pixel senza dati, di cui 10 entro la posa pilota. La correzione con soli offset per CCD riduce l'RMSE delle giunzioni sui blocchi riservati del 39–45%.
+
+Le quattro iniezioni artificiali, dopo il riadattamento degli offset, producono un errore massimo dello 0,039% sulla forma e dello 0,0021% sul flusso in apertura. Sul cielo reale, nelle 38 aperture a 5 arcsec, la versione con offset migliora la previsione rispetto alla versione senza offset del 42–65% per CFHT e del 15–45% per Pan-STARRS1. Si misura la struttura relativa in un campo, senza calibrazione assoluta o corrispondenza delle PSF. Per tre FITS aggiuntivi e una mappa di confidenza acquisiti via HTTP, le impronte fissano i byte e l'origine del trasporto resta da autenticare.
+
+## Prerequisiti della prova MARS
+
+Il campo da 0,50° soddisfa il criterio geometrico ricavato dallo script AstrometricRegistration fornito con PixInsight. Il comportamento del binario MGC sul catalogo interno resta da verificare. Prima dell'avvio servono Gaia DR3/SP nella sessione del launcher, la lettura da SPFC delle curve candidate distinte per IC 1805 e M20, la scelta documentata per i pixel senza dati e per i limiti di campo, il descrittore revisionato e l'ammissione del coordinatore comune.
+
+Il protocollo conserva la tolleranza del 5% per forma e flusso delle quattro iniezioni. Il limite del 20% per la norma residua del gradiente è una proposta da revisionare. Resta necessaria la qualifica di un riferimento osservativo indipendente prima di qualsiasi chiusura scientifica.
+
+## Impronte delle evidenze interne
+
+| Evidenza | SHA-256 |
+| --- | --- |
+| Replay Elixir, tre notti | `06f7dfaf78b4e777ab67f1fe4d123a9e87806a14e6f3e8fd175f19c36404ca57` |
+| Posa alternativa e maschere | `d1e89f26beffe31d5042a1a2e734532548dc2e5c908ef9341950f6a958b46770` |
+| Risposte di banda | `920bd228b484f1ba134283ef760945c8596bd5a5735178b1095546d9c6f9670e` |
+| Controllo Hα | `83338681e07f8e6f6bd913e16f3991aae0b51e58fe71f235844fe905d7fe8b61` |
+| Mosaico diagnostico | `ea7bc022c188407bfcd0860a2a872a11efd5fdf95b314834140bbaf268e227c7` |
+| Iniezioni nel mosaico | `725bc7e0f873f1c4aff635f8dae79d3c034b9e2103498a407bace3b516b4d3ed` |
+| Confronto del mosaico sul cielo | `0ae39ff71b7fc2dad4ca48b6200477639069a382fd450934cfd5e7721c2251c4` |
+
+Questo aggiornamento contiene testo, risultati aggregati e impronte. Dati e script di riproduzione restano in archivio. La consegna integrale v571 e la conoscenza v1.146 conservano il proprio perimetro di distribuzione.
