@@ -10,6 +10,10 @@ Pan-STARRS mostra due picchi locali in quattro coppie. Nelle maschere integrali 
 
 Tre esposizioni CFH12K in Hα da 1.875 s coprono due coppie. Per la coppia 2, il rapporto cambia del 36% circa tra le due pose con pixel sopra la soglia conservativa. Nella terza posa nessun profilo restituisce due flussi positivi. Per la coppia 3, l'unica posa con fit positivo dà un rapporto seconda/prima da 47 a 258 a seconda della PSF. Nella tabella fotometrica CFHT nessuna delle coppie ha entrambe le componenti misurate in Hα. Queste pose non forniscono un riferimento Hα ripetibile. [Sung et al.](https://doi.org/10.3847/1538-4365/aa6d76)
 
+## Sensibilità al riferimento Pan-STARRS
+
+La fotometria PSF di catalogo in r è disponibile per entrambe le componenti di due coppie. Usando quel riferimento, IGAPS restituisce rapporti inferiori dello 0,7–5,9% per la coppia 2 e dell'1,2–9,9% per la coppia 3. Il confronto più ampio sopra usa il fit sui ritagli. Entrambi i riferimenti appartengono a Pan-STARRS e condividono la stessa risposta di banda. Il confronto dipende dal metodo di misura, oltre che dai possibili effetti del filtro e della PSF. [Fotometria Pan-STARRS](https://outerspace.stsci.edu/spaces/PANSTARRS/pages/298812410/PS1%2BMeanObject%2Btable%2Bfields) · [Evidenza nel file di conoscenza](conoscenza-confronto-fotometrico-v1.json)
+
 ## Impedimenti alla validazione
 
 Restano da qualificare la PSF locale, il trasferimento fra le bande r, la covarianza e un riferimento Hα separabile. Il risultato indica i limiti dei campioni osservati. La prova PixInsight richiede un piano revisionato e l'ammissione del coordinatore comune. Nessun avvio PixInsight e nessuna chiusura scientifica.
