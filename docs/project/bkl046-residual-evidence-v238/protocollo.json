@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_P330E_PEER_FRAME_CENTER_TRANSFER_V1",
+  "baselineReport": "6ea5b4c64e56b07db7a4ff9ac48e3ca0c6fa1ae3ddf024a574637f1c3834b328",
+  "baselineCode": "5bf634ceb7bac2d2e30472365d996922f8f35b6466fc1aad2c33f09d44b40272",
+  "baselinePlan": "7244cc583fa793870f8c0218830e31ba2c078bcab31d4598ee5bf961b392d71c",
+  "peerEstimator": "On the other exposure of the same visit, band and chip, take the positive SCI minus annulus-median centroid in radius 4 with DQ=0. Require 24 clean core pixels and 70 percent valid annulus. Transform its detector position through the two SCI WCS solutions. The target SCI values are never used for the reference position.",
+  "maximumTransferDisplacementPx": 2.0,
+  "evaluation": "Use the same core and wing support, original background estimator, weights, PAM correction and fit banks as v237. Apply the transferred center identically to both models without searching. Use only the core to fit amplitude, width or focus. Count per-visit changes in the two frozen wing endpoints.",
+  "limits": "The centroid uses masked peer exposures and potentially shared WCS systematics. The transferred position is independent of the target pixel values but lacks absolute astrometric truth. This is a sensitivity check. Maintain prior scientific exclusions."
+}
