@@ -1,0 +1,14 @@
+{
+  "schema": "BKL046_47TUC_PAIRED_CENTROID_REPEATABILITY_V1",
+  "axes": [
+    "PSF_PIXEL/1",
+    "PSF_PIXEL/2",
+    "PSF_PIXEL/3"
+  ],
+  "previousReport": "c8f32deea312cd3f1ef9f80d69e856c3225d266349512bb52e9870325eab39c8",
+  "previousSummary": "3a642e1442e7d46a1ba0c219e6041461d9d750bb9e12d6818398d066bff1dec5",
+  "frozenSelection": "Exact intersection of 424 held-out Gaia IDs per chip from v126, with no additional fit or quality cut. Separately check transfer of catalog predictions to diagnose epoch and transformation effects.",
+  "transport": "Transform each long-exposure center through its own celestial WCS into the short-exposure WCS for its own chip. Preserve per-source vector center difference and both Gaia-relative vectors in the short detector frame.",
+  "endpoint": "Median and type-7 P90 of vector norms and counts within a quarter pixel. Cartesian correlations are computed across pairs of held-out stars; no statistical independence or noise decomposition is asserted.",
+  "noNewFit": true
+}
