@@ -12,7 +12,7 @@ Il modello MP9602 include ottica e sensibilità media del mosaico. L'atmosfera C
 
 ## Mosaico diagnostico IGAPS
 
-Lo spostamento del campo da 0,50° di 0,125° verso est porta la copertura campionata dall'89,7% al 99,99%. Nel mosaico da 1024 × 1024 pixel restano 493 pixel senza dati, di cui 10 entro la posa pilota. La correzione con soli offset per CCD riduce l'RMSE delle giunzioni sui blocchi riservati del 39–45%.
+Lo spostamento del campo da 0,50° di 0,125° verso est porta la copertura campionata dall'89,7% al 99,953% nella prima versione. Nel mosaico da 1024 × 1024 pixel restavano 493 pixel senza dati. Il recupero di altri 212 pixel porta la seconda versione al 99,973% di copertura, con 281 pixel senza dati, di cui 10 entro la posa pilota. La correzione con soli offset per CCD riduce l'RMSE delle giunzioni sui blocchi riservati del 39–45%.
 
 Le quattro iniezioni artificiali, dopo il riadattamento degli offset, producono un errore massimo dello 0,039% sulla forma e dello 0,0021% sul flusso in apertura. Sul cielo reale, nelle 38 aperture a 5 arcsec, la versione con offset migliora la previsione rispetto alla versione senza offset del 42–65% per CFHT e del 15–45% per Pan-STARRS1. Si misura la struttura relativa in un campo, senza calibrazione assoluta o corrispondenza delle PSF. Per tre FITS aggiuntivi e una mappa di confidenza acquisiti via HTTP, le impronte fissano i byte e l'origine del trasporto resta da autenticare.
 
@@ -21,6 +21,12 @@ Le quattro iniezioni artificiali, dopo il riadattamento degli offset, producono 
 Il campo da 0,50° soddisfa il criterio geometrico ricavato dallo script AstrometricRegistration fornito con PixInsight. Il comportamento del binario MGC sul catalogo interno resta da verificare. Prima dell'avvio servono Gaia DR3/SP nella sessione del launcher, la lettura da SPFC delle curve candidate distinte per IC 1805 e M20, la scelta documentata per i pixel senza dati e per i limiti di campo, il descrittore revisionato e l'ammissione del coordinatore comune.
 
 Il protocollo conserva la tolleranza del 5% per forma e flusso delle quattro iniezioni. Il limite del 20% per la norma residua del gradiente è una proposta da revisionare. Resta necessaria la qualifica di un riferimento osservativo indipendente prima di qualsiasi chiusura scientifica.
+
+## Residuo spaziale e spostamento uniforme
+
+Il replay sul set FITS congelato usa un modello artificiale uguale al gradiente introdotto. Il residuo spaziale centrato è nullo. La mediana superiore del modello introduce uno spostamento uniforme di 0,575 ADU e lascia nella norma grezza il 14,61% della norma iniziale. Sottraendo il 75% del gradiente, il residuo spaziale è il 25,00% e quello grezzo il 27,30%. Nessun pixel della maschera congelata ha subito clipping in questi controlli.
+
+Per ciascuna delle quattro iniezioni, assorbire nel modello il 5% del segnale produce un errore di forma centrato del 5%. La prova nativa dovrà conservare residuo grezzo, residuo spaziale centrato, spostamento uniforme, clipping ed errore di flusso in apertura. La tolleranza di progetto e gli esiti nativi restano da verificare.
 
 ## Impronte delle evidenze interne
 
@@ -33,5 +39,8 @@ Il protocollo conserva la tolleranza del 5% per forma e flusso delle quattro ini
 | Mosaico diagnostico | `ea7bc022c188407bfcd0860a2a872a11efd5fdf95b314834140bbaf268e227c7` |
 | Iniezioni nel mosaico | `725bc7e0f873f1c4aff635f8dae79d3c034b9e2103498a407bace3b516b4d3ed` |
 | Confronto del mosaico sul cielo | `0ae39ff71b7fc2dad4ca48b6200477639069a382fd450934cfd5e7721c2251c4` |
+
+| Mosaico diagnostico, seconda versione | `ef90a11766d42cadeb912c20554b50dd203c7e6687b765e0a711fc4380787bf4` |
+| Decomposizione del residuo | `e26d9a44bbb10c869e73990c8d273b9df606222d2fc8ed3d84533af576db7125` |
 
 Questo aggiornamento contiene testo, risultati aggregati e impronte. Dati e script di riproduzione restano in archivio. La consegna integrale v571 e la conoscenza v1.146 conservano il proprio perimetro di distribuzione.
