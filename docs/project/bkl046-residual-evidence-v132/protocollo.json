@@ -1,0 +1,25 @@
+{
+  "schema": "BKL046_47TUC_GAIA_FORMAL_COVARIANCE_PIXELS_V1",
+  "axes": [
+    "PSF_PIXEL/1",
+    "PSF_PIXEL/2",
+    "PSF_PIXEL/3"
+  ],
+  "catalog": "f3a171499c89732dee94a6c68c9b9ae5ed4685c3602404708fb071523949ede5",
+  "originalCatalog": "79ee28f87a5583c5cb4a51600f710804b87cdf9dbfbb7f6bbffdcc299da73787",
+  "centers": "c8f32deea312cd3f1ef9f80d69e856c3225d266349512bb52e9870325eab39c8",
+  "paired": "236ada3d198fc7fad565f60ef49239673ade0222db7ff8e5d5ffbc64371c8d1d",
+  "parameters": [
+    "ra",
+    "dec",
+    "parallax",
+    "pmra",
+    "pmdec"
+  ],
+  "steps": [
+    5,
+    10
+  ],
+  "rule": "Anchor the comparison to exact v126 held-out detector centres and v127 pairs. Reconstruct the five-parameter covariance with all ten correlations and propagate via a checked numerical Jacobian for angular proper motion, geocentric parallax and the FLC WCS. The signed parallax covariance is evaluated without clipping. The center projection comparison replays historical clipping for byte-pinned coordinates. For same-source pairs, the same intrinsic astrometric vector is shared across exposures, so propagate (J2-J1) in the same short-exposure pixel frame. Report only the formal catalogue term; detector, registration and catalogue systematics remain outside the model. Chain the angular and local WCS Jacobians. Differential term uses both angular Jacobians in one fixed detector linearization, avoiding an artificial change from sampling local distortion at two nearly identical coordinates.",
+  "querySha256": "d2280e5729e6534f5409eb19d7afea452f3ab5256c4789531336e7fecee441cc"
+}
