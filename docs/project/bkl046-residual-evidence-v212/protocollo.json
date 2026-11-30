@@ -1,0 +1,79 @@
+{
+  "schema": "BKL046_DRIZZLE_NATIVE_STAGING_PROTOCOL_V1",
+  "axes": [
+    "CFA_DITHER_DRIZZLE/3",
+    "VERSION_BACKEND/2"
+  ],
+  "modules": {
+    "binding": {
+      "sha256": "b5fc89794259642aedd137ebc9c09285cfc26ac6a423228dd10d6742aa2113a9",
+      "path": "O:\\BKL046-Drizzle-R4-FD3-v1\\binding.py"
+    },
+    "collector": {
+      "sha256": "4ced281ebc10ee4dcec43e42b0d98ae8ed2846c92d10eb3d4fa42db1c2f4603c",
+      "path": "O:\\BKL046-Drizzle-R4-FD3-v1\\collect_binding.py"
+    },
+    "render": {
+      "sha256": "f5c2e7f4757f9eae6b436b809ad5237b096c2cdd380bb8b6ef929ef914d9ca19",
+      "path": "O:\\BKL046-Drizzle-PJSR-candidato-v1\\render.py"
+    },
+    "prepare": {
+      "sha256": "5addeb501300ca221fd7696ad80da30a8652f285743927cec7a097f17ac5585e",
+      "path": "prepara.py"
+    },
+    "measure": {
+      "sha256": "de9f973f1a2c2e973c2dc66aa08abea19f6c06361a61e39b373d58e2f964c47f",
+      "path": "misura.py"
+    }
+  },
+  "sources": {
+    "capture": {
+      "path": "O:/BKL046-Drizzle-centering-capture-v1/capture.js",
+      "sha256": "cde2ac2241951556dbca32dc893895dbf072332aac0565bc5297481fd7da06c6"
+    },
+    "runtime": {
+      "path": "O:/BKL046-Drizzle-PJSR-adapter-v1/pjsr_runtime.js",
+      "sha256": "e53adf560f773b0b1d281dd620594207e6a4f6486ada92106d6f0ac20db4450b"
+    },
+    "client": {
+      "path": "O:/BKL046-Drizzle-PJSR-bootstrap-v1/client.js",
+      "sha256": "bb2d7f523acc87f74d1bd8eba1c2111477161f4b62a9864a2c7b67bb64b7edbc"
+    },
+    "smoke": {
+      "path": "O:\\BKL046-Drizzle-PJSR-ricevuta-v1\\smoke.js",
+      "sha256": "6ab7094d3ed6af3445e3c12780661f302a6cec901eefba64e1232f6df15c39c8"
+    },
+    "publisher": {
+      "sha256": "5be0fe043cd030add9d29d266411d9df8fa2c7a415b99436e60fe616942773b6",
+      "path": "O:\\BKL046-Drizzle-sessione-nativa-v1\\publish.js"
+    },
+    "host": {
+      "path": "O:\\BKL046-Drizzle-PJSR-candidato-v1\\host.js",
+      "sha256": "ee192b72ce6e6eda80575da30d0680f4a7e9643d8842862f3299ed96190d0bf5"
+    },
+    "announce": {
+      "sha256": "2e82b820c9a33c05fec21c86d481fbe3ca3b58941ddc0a711ef2896f2c0ad22b",
+      "path": "O:\\BKL046-Drizzle-helper-rendezvous-v1\\announce.cjs"
+    },
+    "handoff": {
+      "sha256": "f6005e79424bf4dee607ce6bec9161c05b6221674d8a5a846ddc70616582cf1d",
+      "path": "O:\\BKL046-Drizzle-endpoint-canonico-v1\\handoff.cjs"
+    },
+    "channel": {
+      "sha256": "b06b93c6109ec4b373405df4218ffdf5dbd9e2f2cb56cb230d01170bfbed166f",
+      "path": "O:\\BKL046-IGAPS-pipe-originale-v1\\lease_channel.cjs"
+    },
+    "transport": {
+      "sha256": "b0d82af27740ef90cb59b3b7b6302750be7d361c0177a59b87659e4648c8d2cc",
+      "path": "O:\\BKL046-Drizzle-trasporto-esclusivo-v1\\transport.cjs"
+    },
+    "endpoint": {
+      "sha256": "b3ce177ebfdcd7e3c781b0763c791dfba6f60cf8c9f9f183122bf8c76afca5b4",
+      "path": "O:\\BKL046-Drizzle-endpoint-stdio-v1\\endpoint.cjs"
+    },
+    "authority": {
+      "sha256": "9bc2810ebcd8053270d0461d7d4485dd8a3ef8e742da046be4207d63ca8d9ac6",
+      "path": "O:\\BKL046-Drizzle-endpoint-canonico-v1\\authority.py"
+    }
+  }
+}
