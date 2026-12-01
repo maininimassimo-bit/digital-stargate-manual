@@ -265,6 +265,56 @@
       }
     }
   },
+  "additionalSourcePinsV105": {
+    "affineSky": {
+      "archive": "BKL046-DECam-PSF-fondo-affine-v1.zip",
+      "archiveSha256": "985a04a387fc05f6b4c4bd32d23a1c56450fcf1a3d1d29e6adf9edac6e68b5f4",
+      "member": "riscontro.json",
+      "sha256": "090ba645352a7a1b7e2f1868666dd7735719e845d7be3c45601360fa25f07da3"
+    },
+    "gaiaLauncher": {
+      "archive": "BKL046-MARS-DECam-Gaia-launcher-v2.zip",
+      "archiveSha256": "c4a7b8c7355ee2ae6eebdd01e202ddd3f14e7d58437dcda0bd21adbf44ad1d78",
+      "member": "riscontro.json",
+      "sha256": "f21bfe546cd6c0fd41f79f21e2853d9b7e99513722575c38ca73a1b6d6d53fec"
+    },
+    "gaiaSignedReadback": {
+      "archive": "BKL046-MARS-DECam-Gaia-firma-profilo-v1.zip",
+      "archiveSha256": "f3f7428d2bece72c8f63c87551e2b53b994e922d593924981342126344a17d9f",
+      "member": "riscontro.json",
+      "sha256": "674b380adb7d6555b06cceb2a1a3a3fd37e9368e1ac2ee1f1854209e15b94b71"
+    },
+    "m20Fifty": {
+      "archive": "BKL046-DECam-M20-visite-50s-v1.zip",
+      "archiveSha256": "7924be72ffca61738a15375a58931ffc9307ddaa67477a4ff7700d71f16a4542",
+      "member": "riscontro.json",
+      "sha256": "a4a5a586a330530c61fd26e0a0cf415eb56079c7d1f1f236895a32966d113e13"
+    },
+    "m20Thirty": {
+      "archive": "BKL046-DECam-M20-visite-brevi-v1.zip",
+      "archiveSha256": "5fdc0c40ef0e5a503ce7a222e366c0a5b56359a5435d869122f9dc44d7c1ee25",
+      "member": "riscontro.json",
+      "sha256": "49636a7993b7f180031cb406bd151ab371d800e61d8df7c36694786157981dc5"
+    },
+    "outerWings": {
+      "archive": "BKL046-DECam-PSF-6arcsec-v1.zip",
+      "archiveSha256": "0b3a79a792d75248ee96ec5f79b99e1adae67ee2559ea73ece22a83778d021b0",
+      "member": "riscontro.json",
+      "sha256": "0bd1748ef65a0da6aacaa7d8709690365e8dd0ecaa876eb5830045bcb81fe24d"
+    },
+    "shortColour": {
+      "archive": "BKL046-DECam-pose-brevi-cromatico-v1.zip",
+      "archiveSha256": "94aa0dadbc80f1ad99c14d6db564846a1f55a365d6555d34d8a0248fee259e82",
+      "member": "riscontro.json",
+      "sha256": "3fdc490d760227e3c579735b0d9c587b9a819e704abee72e32483ea80910e92e"
+    },
+    "stream34Readiness": {
+      "archive": "BKL046-Stream34-ripresa-preflight-v1.zip",
+      "archiveSha256": "20f3183f9522cee4bdbc9d03ab748abc1a8694449a6b352f96a9989469c228c3",
+      "member": "riscontro.json",
+      "sha256": "4b0f1b01b51452892dd5e94083e89738e6a621efe784781268b22869f3ef7d62"
+    }
+  },
   "additionalSourcePinsV96": {
     "annulus": {
       "archiveSha256": "434cc289fa3dcbd08d22f53d10611c948b5b6d8f1c5d5f4bb126f1a83ee3e782",
@@ -935,12 +985,16 @@
         "heldoutSeams",
         "physicalInjection"
       ],
+      "additionalEvidenceV105": [
+        "affineSky"
+      ],
       "additionalEvidenceV95": [],
       "additionalEvidenceV96": [],
       "additionalEvidenceV97": [],
       "additionalEvidenceV98": [],
       "additionalEvidenceV99": [],
       "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "currentNextActionV105": "Keep the local affine experiment as a sensitivity check only. Complete the original independent diffuse-structure controls and uncertainty domain.",
       "id": "DIFFUSE_BACKGROUND/3",
       "newEvidence": [
         "ic1805Masks",
@@ -1337,13 +1391,6 @@
         "epoch",
         "field"
       ],
-      "additionalEvidenceV105": {
-        "completedNativeRuns": 0,
-        "detailsSha256": "2b5ac8b70ad4fc1be218bf428bccb79e0584810c4806b11976abf63c4ef2c328",
-        "protocolSha256": "15c520c895a9938de0f5614c839406d02e3c639b6ab7eb7c0884687a63365c69",
-        "scienceClosures": 0,
-        "summarySha256": "b11dbce60069b7d5835e67e3c153dc03f4b6bd08816cb7d26cc9d2a7bf129321"
-      },
       "additionalEvidenceV95": [],
       "additionalEvidenceV96": [],
       "additionalEvidenceV97": [],
@@ -1389,7 +1436,6 @@
         "romanLin0Signal"
       ],
       "nextActionInherited": "H126: genuine complete independent stream34 review75322cd7 is APPROVED_COMPLETE_IMPLEMENTATION_NOT_EXECUTION, no blockers; STREAM-COMPLETE-01 resolved. Normalized review48312124 and actual incoming-origin/peer bytes installed; exact isolated read-only Scope checks34 sources,8 inputs, installed/runtime/registry/publisher/common approvals without Host/custodian/gate/native creation. Preserve rejected32 and historical unapproved34 snapshots with current correction links. Proceed only when fresh real8GiB physical/12GiB commit reserves, sole common gate admission and all ownership/input/UI/archive controls pass under the exact approved one-shot operatorV3/EntryV2/HostV2. No automatic retry, reserve relaxation or foreign-process stop. Current memory observation may block admission and is not a reservation or continuous bound. Native File/hash/close, original-native sampling, private-engine lifetime and failed File retention remain distinct actual-witness requirements; hash success alone cannot close them.456 scientific cases remain, all25 axes/final knowledge/full remote archive reconstruction open.",
-      "nextScientificStepV105": "Freeze a prospective field-level validation with common source masking and untouched target fields.",
       "open": true,
       "previousCards": [
         "SPATIAL_FIRST_FIVE",
@@ -1547,12 +1593,20 @@
         "circularPsf",
         "ellipticalPsf"
       ],
+      "additionalEvidenceV105": [
+        "shortColour",
+        "m20Thirty",
+        "m20Fifty",
+        "outerWings",
+        "affineSky"
+      ],
       "additionalEvidenceV95": [],
       "additionalEvidenceV96": [],
       "additionalEvidenceV97": [],
       "additionalEvidenceV98": [],
       "additionalEvidenceV99": [],
       "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "currentNextActionV105": "Obtain independent stellar controls across the whole field and repeat the chromatic comparison with uncertainty at fixed apertures. Preserve every DQ exclusion and distinguish repeated pairs from independent controls.",
       "id": "PSF_PIXEL/3",
       "newEvidence": [
         "m8OrientationDisjoint",
@@ -1996,7 +2050,7 @@
     "scientificFamiliesOpen": 7
   },
   "finalKnowledgeAccepted": false,
-  "knowledgeSha256": "6b053faa970ee56313b939985e67c4343266e02f6f893e468a532e18ab9c0fdd",
+  "knowledgeSha256": "744cec6090c94d1ef0fcd3bbbfba72ee6cf7f601c4e2be27fbe23ef4b2bfe847",
   "ownerCriteria": [
     {
       "addedEvidence": [],

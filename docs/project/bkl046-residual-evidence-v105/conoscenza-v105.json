@@ -1,117 +1,173 @@
 {
-  "axis": "NOISE_FLUX/3",
   "baseDeliverySha256": "65511eaafd15af1ea7c7f07cdd90d7947d622b6d6f88b31f022e9ac2399c4c0d",
   "baseVersion": "1.171",
-  "evidence": {
-    "completedNativeRuns": 0,
-    "detailsSha256": "2b5ac8b70ad4fc1be218bf428bccb79e0584810c4806b11976abf63c4ef2c328",
-    "protocolSha256": "15c520c895a9938de0f5614c839406d02e3c639b6ab7eb7c0884687a63365c69",
-    "scienceClosures": 0,
-    "summarySha256": "b11dbce60069b7d5835e67e3c153dc03f4b6bd08816cb7d26cc9d2a7bf129321"
-  },
   "finalKnowledgeAccepted": false,
-  "fourLocalTiles7x7": [
-    {
-      "aperture": 7,
-      "budget": 4,
-      "eligibleBeforeGuards": 25,
-      "field": "0857-2003",
-      "scored": 25,
-      "scores": {
-        "localAll": {
-          "medianAbsoluteRelativeError": 0.08943104534139468,
-          "medianPredictionRatio": 0.9897502569466976,
-          "winsAgainstTransfer": 21
+  "findings": {
+    "affineSky": {
+      "M20": {
+        "affineBetter": 0,
+        "allBackgroundContrasts": 3,
+        "finiteSkyDiagnostics": 6,
+        "medianRelativePredictionError": 1.0932802315932184,
+        "nominalContrasts": 3,
+        "pairOccurrences": 3,
+        "stableSign": 0
+      },
+      "Orion": {
+        "affineBetter": 3,
+        "allBackgroundContrasts": 3,
+        "finiteSkyDiagnostics": 7,
+        "medianRelativePredictionError": 1.0015874717599402,
+        "nominalContrasts": 3,
+        "pairOccurrences": 4,
+        "stableSign": 2
+      }
+    },
+    "m20Fifty": {
+      "2014A-0327": {
+        "core": {
+          "comparisonsWithControls": 3,
+          "occurrences": 3,
+          "uniqueBlue": 1,
+          "uniquePairs": 1,
+          "uniqueRed": 1
         },
-        "localPerAperture": {
-          "medianAbsoluteRelativeError": 0.09640728439518814,
-          "medianPredictionRatio": 1.0022145510093334,
-          "winsAgainstTransfer": 20
+        "wing": {
+          "comparisonsWithControls": 3,
+          "occurrences": 3,
+          "uniqueBlue": 1,
+          "uniquePairs": 1,
+          "uniqueRed": 1
+        }
+      },
+      "2014A-0412": {
+        "core": {
+          "comparisonsWithControls": 0,
+          "occurrences": 0,
+          "uniqueBlue": 0,
+          "uniquePairs": 0,
+          "uniqueRed": 0
         },
-        "scaleAtOne": {
-          "medianAbsoluteRelativeError": 0.07678394704919633,
-          "medianPredictionRatio": 1.0052431359718121,
-          "winsAgainstTransfer": 21
-        },
-        "transferred": {
-          "medianAbsoluteRelativeError": 0.21327977211325533,
-          "medianPredictionRatio": 0.7867202278867447,
-          "winsAgainstTransfer": 0
+        "wing": {
+          "comparisonsWithControls": 0,
+          "occurrences": 0,
+          "uniqueBlue": 0,
+          "uniquePairs": 0,
+          "uniqueRed": 0
         }
       }
     },
-    {
-      "aperture": 7,
-      "budget": 4,
-      "eligibleBeforeGuards": 30,
-      "field": "0872-2003",
-      "scored": 30,
-      "scores": {
-        "localAll": {
-          "medianAbsoluteRelativeError": 0.13555375028911787,
-          "medianPredictionRatio": 1.014304679874003,
-          "winsAgainstTransfer": 28
-        },
-        "localPerAperture": {
-          "medianAbsoluteRelativeError": 0.1530200953497227,
-          "medianPredictionRatio": 1.0414746184665997,
-          "winsAgainstTransfer": 28
-        },
-        "scaleAtOne": {
-          "medianAbsoluteRelativeError": 0.1664706519088854,
-          "medianPredictionRatio": 1.024714809722131,
-          "winsAgainstTransfer": 29
-        },
-        "transferred": {
-          "medianAbsoluteRelativeError": 0.7861297056465805,
-          "medianPredictionRatio": 1.7861297056465806,
-          "winsAgainstTransfer": 0
-        }
+    "m20Thirty": {
+      "core": {
+        "occurrences": 1,
+        "pairsOfVisitsWithControls": 1,
+        "uniqueBlue": 1,
+        "uniquePairs": 1,
+        "uniqueRed": 1
+      },
+      "wing": {
+        "occurrences": 0,
+        "pairsOfVisitsWithControls": 0,
+        "uniqueBlue": 0,
+        "uniquePairs": 0,
+        "uniqueRed": 0
       }
     },
-    {
-      "aperture": 7,
-      "budget": 4,
-      "eligibleBeforeGuards": 211,
-      "field": "0842-2013",
-      "scored": 211,
-      "scores": {
-        "localAll": {
-          "medianAbsoluteRelativeError": 0.1378853009447043,
-          "medianPredictionRatio": 1.0032128257287594,
-          "winsAgainstTransfer": 80
-        },
-        "localPerAperture": {
-          "medianAbsoluteRelativeError": 0.14728271060646442,
-          "medianPredictionRatio": 1.0160248395372768,
-          "winsAgainstTransfer": 67
-        },
-        "scaleAtOne": {
-          "medianAbsoluteRelativeError": 0.13788107611014566,
-          "medianPredictionRatio": 1.0111203888566773,
-          "winsAgainstTransfer": 77
-        },
-        "transferred": {
-          "medianAbsoluteRelativeError": 0.13792411784095915,
-          "medianPredictionRatio": 1.013744581488718,
-          "winsAgainstTransfer": 0
-        }
+    "outerWings": {
+      "M20": {
+        "allBackgroundContrasts": 3,
+        "nominalContrasts": 3,
+        "pairOccurrences": 3,
+        "stableSign": 0,
+        "uniquePairs": 1
+      },
+      "Orion": {
+        "allBackgroundContrasts": 3,
+        "nominalContrasts": 3,
+        "pairOccurrences": 4,
+        "stableSign": 0,
+        "uniquePairs": 2
+      }
+    },
+    "shortColour": {
+      "M20": {
+        "core": 0,
+        "wings": 0
+      },
+      "Orion": {
+        "core": 2,
+        "wings": 2
       }
     }
-  ],
-  "limitation": "Retrospective three-field result, without Gaia masking or application-image acceptance.",
+  },
+  "localDecamAddendum": {
+    "path": "BKL-046-MARS-DECAM-CONOSCENZA-v6-addendum.json",
+    "sha256": "bab05e5acd9f9bd320ec8e97699e2503fe8ab3f4925708d4fdb5404638496919"
+  },
   "nativeTransition": {
-    "qualification": "WINFORMS_AND_R4_REPLICA_ONLY",
-    "required": [
-      "Authenticate independent ARB and RQ decisions for the exact subject.",
-      "Obtain operating authorization and canonical R4 admission.",
-      "Observe PixInsight on the same original process and verify native results."
-    ],
-    "scienceClosure": false,
-    "scope": "IGAPS complete launcher",
-    "subjectSha256": "8aaa0f1a7ab615c64fcf8ef78b68fbb8c424ac52ca02705d99ac64407d165520"
+    "gaia": {
+      "evidence": "Launcher trust-pin safeguard and signed console readback tested with fixtures.",
+      "pending": "Production trust and reviews, two separately admitted console qualifications, signed native selector, then slot 221 qualification on the reviewed subject."
+    },
+    "nativeCatalogQualified": false,
+    "scienceClosures": 0,
+    "stream34": {
+      "evidence": "Exact host and installed coordinator reread, negative entry tests.",
+      "pending": "Authenticated trust pin, independent exact-subject ARB and linked RQ, deployment and enrollment, fresh preflight and canonical admission.",
+      "subjectSha256": "0b029846da0412875e26595e2ead8361bc35fcef2c882ec2be95303b9582bdd1"
+    }
   },
   "parentSha256": "55e6fec7e5c5509d5bdf9fc404b6472c59e4278620644b228d4c0fb42aca67ee",
   "schema": "BKL046_KNOWLEDGE_ADDENDUM_V105",
-  "scientificClosures": 0
+  "scientificClosures": 0,
+  "sourcePins": {
+    "affineSky": {
+      "archive": "BKL046-DECam-PSF-fondo-affine-v1.zip",
+      "archiveSha256": "985a04a387fc05f6b4c4bd32d23a1c56450fcf1a3d1d29e6adf9edac6e68b5f4",
+      "member": "riscontro.json",
+      "sha256": "090ba645352a7a1b7e2f1868666dd7735719e845d7be3c45601360fa25f07da3"
+    },
+    "gaiaLauncher": {
+      "archive": "BKL046-MARS-DECam-Gaia-launcher-v2.zip",
+      "archiveSha256": "c4a7b8c7355ee2ae6eebdd01e202ddd3f14e7d58437dcda0bd21adbf44ad1d78",
+      "member": "riscontro.json",
+      "sha256": "f21bfe546cd6c0fd41f79f21e2853d9b7e99513722575c38ca73a1b6d6d53fec"
+    },
+    "gaiaSignedReadback": {
+      "archive": "BKL046-MARS-DECam-Gaia-firma-profilo-v1.zip",
+      "archiveSha256": "f3f7428d2bece72c8f63c87551e2b53b994e922d593924981342126344a17d9f",
+      "member": "riscontro.json",
+      "sha256": "674b380adb7d6555b06cceb2a1a3a3fd37e9368e1ac2ee1f1854209e15b94b71"
+    },
+    "m20Fifty": {
+      "archive": "BKL046-DECam-M20-visite-50s-v1.zip",
+      "archiveSha256": "7924be72ffca61738a15375a58931ffc9307ddaa67477a4ff7700d71f16a4542",
+      "member": "riscontro.json",
+      "sha256": "a4a5a586a330530c61fd26e0a0cf415eb56079c7d1f1f236895a32966d113e13"
+    },
+    "m20Thirty": {
+      "archive": "BKL046-DECam-M20-visite-brevi-v1.zip",
+      "archiveSha256": "5fdc0c40ef0e5a503ce7a222e366c0a5b56359a5435d869122f9dc44d7c1ee25",
+      "member": "riscontro.json",
+      "sha256": "49636a7993b7f180031cb406bd151ab371d800e61d8df7c36694786157981dc5"
+    },
+    "outerWings": {
+      "archive": "BKL046-DECam-PSF-6arcsec-v1.zip",
+      "archiveSha256": "0b3a79a792d75248ee96ec5f79b99e1adae67ee2559ea73ece22a83778d021b0",
+      "member": "riscontro.json",
+      "sha256": "0bd1748ef65a0da6aacaa7d8709690365e8dd0ecaa876eb5830045bcb81fe24d"
+    },
+    "shortColour": {
+      "archive": "BKL046-DECam-pose-brevi-cromatico-v1.zip",
+      "archiveSha256": "94aa0dadbc80f1ad99c14d6db564846a1f55a365d6555d34d8a0248fee259e82",
+      "member": "riscontro.json",
+      "sha256": "3fdc490d760227e3c579735b0d9c587b9a819e704abee72e32483ea80910e92e"
+    },
+    "stream34Readiness": {
+      "archive": "BKL046-Stream34-ripresa-preflight-v1.zip",
+      "archiveSha256": "20f3183f9522cee4bdbc9d03ab748abc1a8694449a6b352f96a9989469c228c3",
+      "member": "riscontro.json",
+      "sha256": "4b0f1b01b51452892dd5e94083e89738e6a621efe784781268b22869f3ef7d62"
+    }
+  }
 }

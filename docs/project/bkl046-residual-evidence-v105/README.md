@@ -1,13 +1,12 @@
-# BKL-046 — Calibrazione locale della varianza IGAPS
+# BKL-046 · Rendiconto e file di conoscenza v105
 
-Il protocollo NOISE_FLUX/3 confronta il trasferimento tra campi con due adattamenti locali. Per ciascun riquadro di verifica usa 12 selezioni riproducibili, con 4, 8 e 12 riquadri di calibrazione. Esclude le fasce vicine del rivelatore e impone una distanza angolare di 0,06° dalla verifica. Le selezioni e i budget condividono in parte i riquadri. I risultati sono riportati per campo.
+Il rendiconto collega gli otto archivi verificati alle evidenze DECam, alla lettura firmata della qualifica console Gaia e al preflight Stream34 v11. La replica è eseguita dai file v104 acquisiti su GitHub e dagli stessi archivi fisici.
 
-| Campo | Riquadri di verifica | Errore mediano a 7×7 con trasferimento | Riscalatura da 1×1 con 4 riquadri | Stima locale 7×7 con 4 riquadri |
-|---|---:|---:|---:|---:|
-| 0857 | 25 | 21,3% | 7,7% | 9,6% |
-| 0872 | 30 | 78,6% | 16,6% | 15,3% |
-| 0842 | 211 | 13,8% | 13,8% | 14,7% |
+| Asse | Evidenza | Residuo |
+| --- | --- | --- |
+| PSF_PIXEL/3 | Pose M20 e Orion, confronti blu–rosso ripetuti, ali tra 4 e 6 arcsec e criteri DQ | Controlli indipendenti distribuiti sul campo e contrasto cromatico ripetibile con incertezza |
+| DIFFUSE_BACKGROUND/3 | Controllo di sensibilità con fondo affine e quadranti lasciati fuori dal fit | Strutture diffuse e incertezza nel dominio originale |
+| Stream34 v11 | Fascicolo e preflight in sola lettura con casi negativi | Pin di fiducia autenticato, ARB sul soggetto esatto, RQ collegato ad ARB, deployment, enrollment, preflight aggiornato e ammissione |
+| Gaia, slot 221 | Verifica del launcher e del lettore firmato con dati sintetici | Fiducia di produzione, due qualifiche console ammesse separatamente e prova Gaia sul nuovo soggetto revisionato |
 
-La riscalatura con quattro riquadri riduce il forte errore di trasferimento nei primi due campi. Nel terzo il trasferimento era già vicino alla stima locale. La prova è retrospettiva, usa campi già esaminati e mantiene la selezione comune senza maschera Gaia. La verifica prospettica richiede campi mai usati e una maschera riproducibile.
-
-Il file di conoscenza v105 lega lo studio al rendiconto e alla candidata separata IGAPS v4. I risultati non comportano chiusure scientifiche. La ripetizione della misura ha riprodotto riepilogo e dettagli byte per byte.
+Il rendiconto conserva la copertura di 4.920 requisiti e 14.521 criteri di tracciamento. Restano aperti 25 assi in sette famiglie e 19 criteri Owner. Le chiusure scientifiche restano a zero. Il file di conoscenza definitivo e il trasferimento GitHub integrale restano da accettare.
