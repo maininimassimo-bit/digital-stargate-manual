@@ -14,3 +14,19 @@ Le repliche della rilettura e dei metadati sono byte-identiche. La prova indipen
 | Rilettura retrospettiva e replica | 696acfe2726f497e0f753199970b93a4f2d7a82ebfc0fbb85afe3791ee4fd352 |
 | Piano HDU del campo prospettico | e1be38f7204851f23519919e50231fbe8ab85ebfcd55c8a050f5d17155f51500 |
 | Archivio su H | c204d30e4f803f02e4ad992c1c492969678b1a707bc0de59cf31179b1f5cf7d8 |
+
+## Verifica prospettica su NGC 6744
+
+Sono stati acquisiti e riletti sei FITS SCI/DQ parziali, per 64.503.360 byte, sulle tre pose da 52 s già fissate. Il catalogo Gaia DR3 (ESA/Gaia/DPAC, via Heidelberg) contiene 7.116 sorgenti nel perimetro dei CCD e comprende 1.484 candidate blu e 76 candidate rosse prima dei criteri geometrici e di isolamento. Sono state congelate sette coppie disgiunte su N4, N12 e S12 prima di leggere i valori dei pixel.
+
+Applicando la regola fissata, tutti i 21 tentativi coppia–posa portano ad astensione. In 17 tentativi almeno una stella è sotto la soglia di flusso. Quattro tentativi sono incompleti. Nessuna delle sette coppie produce un segno qualificato per tutte e tre le pose. Il risultato misura la copertura della regola in questo campo e lascia aperto il contrasto cromatico.
+
+Nel CCD S12 del 7 agosto un blocco SCI compresso è illeggibile. La lettura localizzata ha recuperato uno dei due ritagli necessari per la coppia S12. L'altro resta illeggibile e la richiesta per la sola estensione ha restituito HTTP 500. Il tentativo interessato rimane nel denominatore come incompleto. I file FITS originali sono conservati con le impronte del manifest. Le repliche fotometriche sono identiche byte per byte. PixInsight è rimasto chiuso.
+
+| Riscontro | SHA-256 |
+| --- | --- |
+| Manifest di acquisizione FITS | c20eae80b0874a422401bd5723842e0884848b5db5913041045dbcd1addd6e8a |
+| Catalogo Gaia e impronte | 3a51d2dd42a5f9e4a6c7c37a24a03850a5ce2e5d2d6f63befe06ce952f39ca48 |
+| Coppie fissate | 07ef6bb553d8f026ad2ca7a17e0d415df6b058080c989b953c2d546c8929920a |
+| Rapporto e replica | 10d3fc04f84f505d52d75e2a7429facff2f852bcbc0aff75a42351be736c801c |
+| Archivio della prova su H | a0a7c523ce393a5148e4351046b446f51c9d5b4d4082498f3759e402b5bc840c |
