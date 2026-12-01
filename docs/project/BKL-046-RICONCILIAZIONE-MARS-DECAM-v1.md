@@ -78,3 +78,14 @@ In Orion il contrasto mediano rosso meno blu della FWHM è +0,0133 e +0,0129 arc
 | BKL-046-MARS-DECAM-CONOSCENZA-v3-addendum.json | 55256d45e82817d89498a2e149952ce326901e5c442c77af394dd3f2c957f3c9 |
 
 Le repliche fotometriche e del confronto coincidono byte per byte. L'addendum collega entrambe le verifiche sulle pose brevi alla conoscenza v1.171 consolidata. Chiusure scientifiche a zero.
+
+### Preflight della prova nativa Gaia su DSG-Shared
+
+Il launcher candidato v2 vincola l'impronta del documento di fiducia al codice incluso nel soggetto di revisione. Nel collaudo il launcher consegnato rifiuta l'ancora assente prima dell'avvio del custode. Una fixture in memoria verifica l'accettazione dei byte attesi e il rifiuto della sostituzione con impronta coerente. Le due esecuzioni hanno prodotto lo stesso esito. L'importazione del padre Python e la verifica dei sei file canonici di R4 sono riuscite su DSG-Shared.
+
+| Artefatto verificato sullo storage H | SHA-256 |
+| --- | --- |
+| BKL046-MARS-DECam-Gaia-launcher-v2.zip | c4a7b8c7355ee2ae6eebdd01e202ddd3f14e7d58437dcda0bd21adbf44ad1d78 |
+| riscontro.json | f21bfe546cd6c0fd41f79f21e2853d9b7e99513722575c38ca73a1b6d6d53fec |
+
+Per congelare il soggetto operativo servono le chiavi pubbliche di produzione attestate e un riscontro nativo della classe Win32. Le due catture storiche attestano il titolo e l'identificativo di accessibilità, con classe Win32 assente. Le revisioni indipendenti e le autorizzazioni operative dovranno riferirsi al soggetto di produzione. Il collaudo non ha richiesto ammissione e PixInsight è rimasto chiuso.
