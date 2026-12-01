@@ -41,3 +41,7 @@ Gaia DR3 ha restituito tutte le 217 stelle del campione delle ali. Per 190 stell
 Nel confronto esplorativo tra i colori disponibili, a parità di CCD e con differenza in G ≤ 0,30 mag, Orion fornisce 40 coppie su 11 CCD e M20 ne fornisce due su due CCD. Il contrasto nominale della stella più rossa rispetto alla meno rossa è rispettivamente +0,165 e +0,075 punti percentuali con uguale peso per CCD. Nessuna coppia conserva il segno con tutte le stime del fondo. La qualifica cromatica resta aperta.
 
 Archivio H `BKL046-MARS-DECam-PSF-cromatica-v1.zip`, SHA-256 `9eb829e8e4b4b2cec3a9a034a9b97b2c2efd78be8137e8636d0017adbfdeba27`.
+
+La verifica mirata ha trovato 166 stelle blu Gaia DR3 in Orion e 1.240 in M20 nella copertura catalogata. Dopo l’isolamento di 18 arcsec e il controllo della geometria rimangono 8 e 9 occorrenze proiettate sulle due pose di Orion e 14 e 15 in M20. Tutte le 46 occorrenze hanno il pixel centrale DQ=3, che indica saturazione nelle versioni CP delle pose InstCal. Si confermano zero coppie blu utilizzabili nel campione fissato. Le pose brevi già acquisite richiedono ancora qualifica. [Gaia DR3 presso AIP](https://gaia.aip.de/metadata/gaiadr3/gaia_source_lite/) · [NOIRLab Data Handbook, tabella 4‑6](https://noirlab.edu/science/sites/default/files/media/archives/documents/scidoc1203.pdf#page=97)
+
+Archivio H `BKL046-MARS-DECam-PSF-copertura-blu-v1.zip`, SHA-256 `a9a4f494dbe814ccb09e4f3b7668a67d1f57692516242f3c1202388888098671`. La replica dei dati fissati coincide byte per byte.
