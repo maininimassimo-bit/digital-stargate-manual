@@ -34,3 +34,17 @@ La licenza della revisione GaiaXPy è stata riletta byte per byte. Il software �
 | Riepilogo dei riferimenti | 152ddfe5d7b3035ef5deac17fd92e2901b275d16b6000adfc28c5379552b7dbc |
 
 Le due scansioni coincidono byte per byte. Le capsule e i rapporti di dettaglio sono custoditi localmente.
+
+### Rilettura delle unità con riferimenti Gaia
+
+Le 111 occorrenze sono state ricondotte a 21 unità del manifest di distribuzione v1.171, che contiene 2.953 unità. Sono stati riletti e verificati 8.564.222 byte in 18 rapporti incorporati e tre sezioni. Venti unità avevano già una segnalazione e una va aggiunta alla revisione di provenienza.
+
+Nelle 21 unità, il confronto con i file sorgente conosciuti ha trovato zero corrispondenze esatte nelle rappresentazioni UTF-8, Base64 e array di byte esaminate. La verifica lascia aperte le rappresentazioni diverse, i contenuti derivati e l'autorizzazione alla distribuzione. Il numero di unità con approvazione alla distribuzione e il numero di chiusure scientifiche restano entrambi a zero.
+
+| Riscontro | SHA-256 |
+| --- | --- |
+| BKL046-v1171-gaia-unita-v1.zip | 0897fa794e93f3e6df5ed036b941ef5904a9156d51459227eed7e992c5ca289b |
+| Riepilogo delle unità | 8d6857913d86f8510e8a32218875dd7e3654378c12f2970a15fc6336201ba162 |
+| Manifest delle unità | bf8c953f16e73edeba21e72b3c8ce076cf126a92d18f40b5e5854a86751a73c1 |
+
+La replica offline ha prodotto gli stessi byte. L'archivio di verifica e le evidenze per singola unità sono custoditi localmente.
