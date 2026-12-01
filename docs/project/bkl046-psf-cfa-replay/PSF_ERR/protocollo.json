@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_WFC3_F606W_WING_NOISE_PROPAGATION_V1",
+  "tucArchive": "59399f15ea3c85462d20cb4a539f6b3b93599fbfb6a675a1f8ea5f0b0f069a9c",
+  "lmcArchive": "eb6ea6b4c6c3618bfadd075063d569146d5db30b97b3eb257b35dc03d9bfa718",
+  "seed": 460606,
+  "drawsPerSky": 512,
+  "cohort": "16 SCORED in the 47 Tuc short exposure and all six SCORED in the LMC exposure series. Membership, masks, centroids, library field nodes and fit/evaluation apertures stay fixed to their source reports.",
+  "noise": "For each source inject independent zero mean normal draws with standard deviation equal to ERR times PAM. Pair the same draws across both models and all sky cases. Keep fit weights fixed. Refit amplitude and reselect the grid model on the core in every draw.",
+  "sky": "Separate five settings for the overall annular median and four actual quadrant medians. Treat them as scenarios, not a probability distribution.",
+  "statistics": "Record median, 2.5% and 97.5% quantiles of focus-minus-circular pixelL2 and absolute integrated relative error. Record all sign combinations and empirical fractions. Use 95% of draws as a descriptive stability reference, not as confidence level for a population or a formal statistical test.",
+  "limits": "ERR diagonal scenario conditional on measured inputs. Omits spatial covariance, calibration systematics, fitted sky/centroid dependence, selection uncertainty, visit-level variation and native environment."
+}
