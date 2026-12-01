@@ -105,3 +105,16 @@ Il lettore storico riusa il verificatore dell'autorità del launcher e collega i
 Due repliche con chiavi Ed25519 temporanee hanno verificato il caso valido e respinto dieci casi alterati. Il lettore integrato rifiuta l'ancora di produzione assente su DSG-Shared. Restano da verificare la lettura delle ACL con l'ancora installata e le catture reali dei due piani. Il selettore risultante è destinato alla revisione tecnica per lo slot Gaia 221. Il registro R4 non contiene acquisizioni per la qualifica console e PixInsight è rimasto chiuso.
 
 Archivio H `BKL046-MARS-DECam-Gaia-firma-profilo-v1.zip`, SHA-256 `f3f7428d2bece72c8f63c87551e2b53b994e922d593924981342126344a17d9f`.
+
+#### Estensione M20 a sei pose da 30 s
+
+Quattro immagini calibrate aggiuntive del programma 2013A-0351 completano la sequenza DECam 177757–177762, banda r. Le quattro nuove coppie SCI/DQ InstCal v1 corrispondono per 61 CCD nei metadati. Il confronto principale tra 177757 e 177758 è stato fissato prima della misura per la prossimità temporale e il puntamento di catalogo separato di circa 0,24 arcsec. Le altre 14 coppie di visite sono esplorative. [Archivio NOIRLab](https://astroarchive.noirlab.edu/)
+
+Nel confronto principale si ottiene una coppia blu–rossa sul CCD S26, con differenza di 0,2223 mag in G. La differenza rosso meno blu della FWHM passa da +0,0102 a −0,0150 arcsec. La stella rossa viene esclusa dalla misura delle ali in entrambe le pose per il criterio congiunto di crescita del flusso e rapporto segnale/rumore. Sulle 15 coppie di visite si conta un solo abbinamento per il nucleo e nessuno per le ali. La qualifica cromatica resta aperta per PSF_PIXEL/3.
+
+| Artefatto verificato sullo storage H | SHA-256 |
+| --- | --- |
+| BKL046-DECam-M20-visite-brevi-v1.zip | 5fdc0c40ef0e5a503ce7a222e366c0a5b56359a5435d869122f9dc44d7c1ee25 |
+| riscontro.json | 49636a7993b7f180031cb406bd151ab371d800e61d8df7c36694786157981dc5 |
+
+Le repliche dei due campioni e del confronto coincidono byte per byte. L'archivio contiene 47 elementi riletti per impronta. Chiusure scientifiche a zero e PixInsight chiuso durante la misura.
