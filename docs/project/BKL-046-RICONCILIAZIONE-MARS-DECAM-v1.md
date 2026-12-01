@@ -64,3 +64,17 @@ Il pixel centrale ha DQ diverso da 3 in tutte le 48 occorrenze proiettate. Riman
 | M20-misure-v1.json | 5a7c278f63ef3f223bd471366904c5a0410611b2e92203e5a5f8e207161d1327 |
 
 Le repliche dei due rapporti coincidono byte per byte. L'archivio sullo storage H contiene gli estratti FITS, le risposte d'archivio e il codice di riproduzione, con 90 elementi riletti e verificati per impronta. PixInsight è rimasto chiuso.
+
+#### Confronto simultaneo blu–rosso da 30 s
+
+Su ciascun CCD sono state abbinate stelle Gaia DR3 con BP−RP ≤ 1,2 e BP−RP ≥ 1,7, entro 0,30 mag in G e con le stesse sorgenti osservate in entrambe le pose. Il filtro conserva due coppie in Orion, sui CCD S11 e S15. In M20 manca una stella blu misurata sullo stesso CCD in entrambe le visite. [Gaia DR3 presso AIP](https://gaia.aip.de/metadata/gaiadr3/gaia_source_lite/)
+
+In Orion il contrasto mediano rosso meno blu della FWHM è +0,0133 e +0,0129 arcsec nelle due visite. Per le ali il contrasto mediano è −0,0631 e +0,0121 punti percentuali, con variazione mediana fra le visite di +0,0752 punti percentuali. Nessuna delle coppie conserva il segno con tutte le stime del fondo dai quadranti, nelle singole visite o nella variazione fra visite. Il confronto è descrittivo, con due coppie e copertura parziale. Rimangono aperte la qualifica cromatica, la risposta oltre 4 arcsec e l'estensione all'intero campo di PSF_PIXEL/3.
+
+| Artefatto verificato sullo storage H | SHA-256 |
+| --- | --- |
+| BKL046-DECam-pose-brevi-cromatico-v1.zip | 94aa0dadbc80f1ad99c14d6db564846a1f55a365d6555d34d8a0248fee259e82 |
+| riscontro.json | 3fdc490d760227e3c579735b0d9c587b9a819e704abee72e32483ea80910e92e |
+| BKL-046-MARS-DECAM-CONOSCENZA-v3-addendum.json | 55256d45e82817d89498a2e149952ce326901e5c442c77af394dd3f2c957f3c9 |
+
+Le repliche fotometriche e del confronto coincidono byte per byte. L'addendum collega entrambe le verifiche sulle pose brevi alla conoscenza v1.171 consolidata. Chiusure scientifiche a zero.
