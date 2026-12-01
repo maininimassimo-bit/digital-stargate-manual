@@ -19,3 +19,25 @@ Ho acquisito 12 FITS parziali, per 127.690.560 byte complessivi, e riletto le in
 | Manifest di acquisizione FITS | 95ac803ca984ea42d420e1dadf9475bc6199c393c9c20e026ef64e295cfbe9c9 |
 
 Lo stato documenta gli ingressi fisici per il controllo. La fotometria, la validazione scientifica e l'ammissione PixInsight restano aperte.
+
+## Verifica fotometrica offline
+
+Ho fissato le coppie Gaia prima di misurare i pixel, applicando la proiezione all'epoca di ogni posa, l'isolamento di 18 arcsec e l'abbinamento entro 0,30 magnitudini G sullo stesso CCD in tutte e tre le visite. Risultano 11 coppie disgiunte su tre CCD in NGC 1365 e quattro coppie disgiunte su tre CCD in M83. I dati Gaia DR3 (ESA/Gaia/DPAC) provengono dal servizio TAP di Heidelberg. [Gaia DR3 a Heidelberg](https://gaia.ari.uni-heidelberg.de/)
+
+| Campo e modello | Contrasti misurabili | Occorrenze con segno stabile | Coppie con lo stesso segno stabile in tutte e tre le pose |
+| --- | ---: | ---: | ---: |
+| NGC 1365, fondo costante | 26/33 | 3 | 1 |
+| NGC 1365, fondo affine | 26/33 | 14 | 1 |
+| NGC 1365, fondo radiale | 20/33 | 1 | 0 |
+| M83, ciascuno dei tre modelli | 0/12 | 0 | 0 |
+
+In NGC 1365 la stessa coppia sul CCD S4 conserva un contrasto positivo con fondo costante e affine nelle tre pose. Nessuna coppia conserva un segno stabile nelle tre pose con fondo radiale. In M83 tutte le 24 misure stellari candidate sono state respinte dal criterio S/N del nucleo già fissato, prima della misura delle ali. L'esito riguarda i campioni selezionati. Restano aperti il contrasto cromatico generalizzabile e la validazione della PSF sull'intero campo.
+
+Il primo adattamento del codice si fermava su un profilo interno respinto pur con una larghezza misurata. La versione riprodotta registra il motivo del rifiuto e applica gli stessi criteri e le stesse coppie già fissate. I due rapporti fotometrici sono identici byte per byte. PixInsight è rimasto chiuso.
+
+| Riscontro | SHA-256 |
+| --- | --- |
+| Cataloghi Gaia e impronte delle interrogazioni | ac8f3ece191c1c6b4b7a7b3f5a44b74297cd1b80a816325cde1de52fa30d8245 |
+| Coppie fissate prima della fotometria | 6fbe70add204ae59227ff40582a84be48b3d583bed6be35339dcbeba5e7e2853 |
+| Rapporto fotometrico e replica | 0eb01d4828ae9b255c8c3e96c18e4b1cceb431cddbfaa30dea16ae877c96c176 |
+| Archivio fotometrico su H | 50101ffe1a3f7d9a93effcacb55617ea9f79bc9d15c6830525b67283bf439828 |
