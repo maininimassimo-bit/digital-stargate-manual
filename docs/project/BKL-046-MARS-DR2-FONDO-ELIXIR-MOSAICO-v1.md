@@ -87,3 +87,11 @@ Il controllo usa il campo reale IC 1805 con perturbazioni sintetiche note. L'oss
 Il riferimento numerico che sottrae A e poi divide per M supera tutti e 24 i casi. Al livello del 10%, il trattamento per sola sottrazione ripristina il fondo e lascia tutti gli otto segnali oltre la tolleranza diagnostica del 5%. La rilettura FITS del caso broad-05 con gradiente presente misura un residuo del fondo inferiore a 0,001 ADU RMS, con un errore del 6,19% in flusso e del 7,14% in forma. Per questo il protocollo conserva separatamente le tre misure. Restano da fissare il limite del fondo applicabile al caso nativo e la provenienza dei prodotti di PixInsight.
 
 Nel confronto sul cielo, sostituire le misure con quelle della skycell alternativa nelle 11 aperture comuni lascia tutti e cinque i peggioramenti PS1, con una variazione massima di 2,2 punti percentuali. Con una posa PS1 esclusa a turno, gli offset migliorano 16 confronti su 20. Con una notte CFHT esclusa a turno, gli offset migliorano 15 confronti su 15. Le prove riusano le stesse osservazioni e il riferimento resta da qualificare.
+
+## Controllo degli offset MDW con VTSS
+
+Il campo Cas06 copre almeno il 90% di 14 dei 28 fasci WHAM di IC 1805. Fra le 27 coppie dei gruppi di validazione, la concordanza di segno con H-alfa VTSS corretto per il continuo è 24 su 27, sia prima sia dopo gli offset MDW. Le coppie condividono fasci e il confronto non usa le intensità WHAM. Restano aperte l'ampiezza degli offset, la risposta misurata del fascio e la calibrazione assoluta. [Dati e documentazione VTSS](https://www1.phys.vt.edu/~halpha/)
+
+## Preflight della prova di formato FITS
+
+Su DSG-Shared, la candidata v3 del launcher di qualifica ha verificato 13.393 file del runtime, inclusi 578 con più collegamenti NTFS nella directory protetta del runtime Python. I collaudi con un testimone Qt hanno usato un registro R4 isolato. I risultati della qualifica nativa dovranno ancora essere raccolti in due avvii distinti, ciascuno ammesso dal coordinatore. Il launcher della successiva prova FITS richiede entrambi i risultati e le relative ricevute canoniche. ARB e RQ per la candidata restano da acquisire. Zero avvii PixInsight e zero chiusure scientifiche in questi collaudi.
