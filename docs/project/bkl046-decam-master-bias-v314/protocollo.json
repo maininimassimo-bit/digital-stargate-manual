@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_M83_S12_MASTER_BIAS_GEOMETRY_V1",
+  "historicalBiasFilename": "DEC14A_20140714_862256b-Z-20140715T185917_ci",
+  "selection": "The master zero for the BIASFIL recorded in the three exact InstCal S12 headers. The two raw zero controls are first and last of the 2014-07-15 19h archive rows returned by the calibration-date query, before looking at pixels.",
+  "method": "Read exact CCD number, detector ID, DETSEC and dimensions; subtract each raw BIASSEC row median separately by amplifier as in v312. Search all integer placements and flips using v310's two-band high-pass scores. Compare center placement to the v310 flat geometry only after scoring.",
+  "criterion": "Both zero exposures and both row bands choose the same unique placement. Correlation >=0.15 and lead over second >=0.04 in every comparison. Treat inconsistent or missing evidence as unqualified.",
+  "limits": "Raw zero controls may have contributed to master construction. Source provenance and geometry are separate checks. No bias is applied to InstCal or to the archived science data."
+}
