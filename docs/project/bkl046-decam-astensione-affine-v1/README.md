@@ -30,3 +30,15 @@ Nel CCD S12 del 7 agosto un blocco SCI compresso è illeggibile. La lettura loca
 | Coppie fissate | 07ef6bb553d8f026ad2ca7a17e0d415df6b058080c989b953c2d546c8929920a |
 | Rapporto e replica | 10d3fc04f84f505d52d75e2a7429facff2f852bcbc0aff75a42351be736c801c |
 | Archivio della prova su H | a0a7c523ce393a5148e4351046b446f51c9d5b4d4082498f3759e402b5bc840c |
+
+## Verifica del FITS integrale S12
+
+L'archivio ha restituito un oggetto integrale di 317.376.000 byte. L'MD5 calcolato (`58b55f8fa086645f4e24245fa34293d9`) è difforme dall'MD5 catalogato (`679fe9b7bc9431f394cbdeb33fb03ff6`). I primi 201.211.276 byte coincidono con quelli di un trasferimento precedente interrotto. L'oggetto integrale è stato conservato separatamente su H: con SHA-256 `05061a18d7e70cd857d40eed6648409d0a853eb8a6907daee7f9ee9c3e8508f0`. La verifica d'identità impedisce di usarlo per sostituire il FITS fissato. Il tentativo S12 del 7 agosto resta incompleto nel rapporto prospettico.
+
+Nei 17 tentativi con intervallo completo, il flusso della stella più debole variava da 125.582 a 323.168 unità, con mediana 232.337. Tutti restano sotto la soglia fissata di 400.000. Questi valori descrivono il limite di copertura osservato e mantengono le astensioni.
+
+| Riscontro | SHA-256 |
+| --- | --- |
+| Ricevuta d'identità S12 | d3b7b92e035a79fc577f888b821683875e74870781ba53f5a35b30284d90258b |
+| Diagnosi del flusso | 037cbe460625da197ae0b456162c6f249e25e3e44a7d6f337377fcb057a8dd86 |
+| Archivio delle verifiche su H | 56096d7a191e35128aee61d1d62c340fb2f1fd2a4206455416bba78320329fea |
