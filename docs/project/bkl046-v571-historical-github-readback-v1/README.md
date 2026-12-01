@@ -52,3 +52,17 @@ La replica offline ha prodotto gli stessi byte. L'archivio di verifica e le evid
 Il supplemento di revisione v2 è stato archiviato con SHA-256 `94822b069b7ffec4e51740697619519ca5b400a58fa3531a8552db17351269ea`. Corregge la serializzazione JSON della v1 e mantiene le impronte del manifest e della mappa di revisione originali.
 
 La rilettura della singola unità aggiunta ha identificato un inventario di 163 coppie percorso–SHA-256 per file sorgente e configurazioni del client. Dodici coppie coincidono per percorso e impronta con il repertorio GaiaXPy già verificato. L'inventario contiene le impronte, e il suo schema campionato per tutte le righe contiene solo percorso e SHA-256. Questa rilettura riguarda il rapporto incorporato. Il rapporto originale recuperato dallo storage H ha l'impronta registrata nella capsula e coincide con il rapporto incorporato dopo il parsing. Per tutte le 163 voci, il SHA-256 è stato ricalcolato sia dai membri dell'archivio della revisione sorgente fissata sia dai membri dell'archivio del client isolato. Tutte le 326 letture coincidono con le impronte del rapporto. Sono state rilette anche la copia archiviata del rapporto e la ricevuta `pip`. Il riscontro locale di verifica ha SHA-256 `a52a9c5fda540636a352e8d652478cbbedbdc562508a78009d45b1f9044ddc8f`. L'autorizzazione alla distribuzione integrale resta aperta. Il riscontro locale di classificazione ha SHA-256 `8f305e33a19f79e030679eb71600e75b5ad196f4851eecf9b411f775f9561a59`.
+
+### Provenienza PJSR nella v1.171
+
+Il testo storico della licenza PJSR coincide byte per byte con LICENSE alla revisione `0d6a9111b99e1aa9e2433d6b5614295eec152878` (versione 2.0.1). Il testo ufficiale 3.0 è stato riletto separatamente alla revisione `1c3c98ec43e7eb9e04ec29f1674f6a89b5397742`. Le due revisioni hanno impronte diverse e rimangono associate ai rispettivi byte. [Licenza 2.0.1 alla revisione fissata](https://gitlab.com/pixinsight/PJSR/-/blob/0d6a9111b99e1aa9e2433d6b5614295eec152878/LICENSE) · [Licenza 3.0 alla revisione fissata](https://gitlab.com/pixinsight/PJSR/-/blob/1c3c98ec43e7eb9e04ec29f1674f6a89b5397742/LICENSE)
+
+La scansione ha riletto tutti i 3.030.957.683 byte del JSON. Ha trovato 155 menzioni letterali dei nomi `CryptographicHash.jsh` e `DataType.jsh`, distribuite in otto unità. Nel perimetro delle due licenze e delle due copie installate dei file, la scansione non ha trovato i quattro contenuti integrali nelle rappresentazioni provate. Le menzioni richiedono comunque una verifica di contesto. Tre unità senza segnalazioni precedenti sono state aggiunte al supplemento di revisione. Sono distinte dall'unità GaiaXPy già segnalata.
+
+Il confronto è limitato ai file fissati e alle rappresentazioni esatte cercate. Restano aperti i frammenti, i derivati e l'associazione di tutto il materiale alla propria versione e licenza. Nessuna decisione di distribuzione è stata emessa. Le due scansioni coincidono byte per byte.
+
+| Riscontro | SHA-256 |
+| --- | --- |
+| Rapporto di scansione | 7f56b0ce2256809f95ecb774c9dccc55b7769a75a4b8b45fb001bda96e054914 |
+| Supplemento di revisione PJSR | dbbb0c0282b1014b6b2eaa80eb1786aa5fec36858e598b9fef0490852f443010 |
+| Archivio delle verifiche su H | 9cb89e3bfe7248abaa65fd55f886ce298e30ff84878417d69f76dc8111dc59bf |
