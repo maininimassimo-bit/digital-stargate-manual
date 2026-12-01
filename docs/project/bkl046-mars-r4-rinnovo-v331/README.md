@@ -1,0 +1,9 @@
+# BKL-046 · Rinnovo della riconciliazione MARS dopo scadenza (v331)
+
+La candidata v5 vincola la riconciliazione alla prenotazione 25a0aece-51b0-4f6f-a1af-a5f70d541408, all'istantanea sotto blocco e ai verbali ARB/RQ. Il prototipo verifica anche il nome effettivo della VM, le impronte del coordinatore e il riscontro archiviato. L'installatore è stato provato in modalità Inspect con chiavi di laboratorio. Ha verificato gli 11 file previsti e respinto un'impronta di fiducia differente da quella fornita.
+
+Tre prove su copie NTFS hanno forzato la scadenza dopo la decisione, dopo il record di tentativo e durante la pubblicazione del record. In tutti i casi la prenotazione è rimasta attiva fino a un rinnovo firmato. Il rinnovo è un file separato. La procedura ne verifica la firma con la chiave dell'emittente già in custodia e ricontrolla la scadenza sotto blocco. La decisione originale e le sue impronte sono conservate. Il nuovo record concatena l'autorizzazione verificata prima dello spostamento. L'archivio conserva l'identità NTFS dell'originale e la ripetizione restituisce lo stesso esito. Nessuna quietanza ordinaria è generata.
+
+L'emittente di laboratorio ha pubblicato e riletto gli 11 file dell'attivazione, mantenuto separato il rinnovo e respinto chiavi e verbali difformi. Restano da verificare la custodia reale e i verbali indipendenti. Nessuna nuova ammissione R4, installazione protetta o scrittura canonica è stata eseguita.
+
+L'inventario di O: ha verificato che le tre maggiori cartelle della consegna storica condividono 80 file tramite hard link NTFS. Il loro totale nominale supera 77 GiB, mentre i file distinti ammontano a circa 25,7 GiB. La maggior parte di questi dati ha ulteriori collegamenti fuori dalle tre cartelle. L'analisi non ha rimosso file o modificato lo storage.
