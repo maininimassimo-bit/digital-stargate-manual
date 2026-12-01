@@ -1,0 +1,41 @@
+{
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V302",
+  "predecessor": {
+    "commit": "5a25e0181eed115722e5ff4add63c13cf722b6e2",
+    "path": "docs/project/bkl046-decam-iniezioni-flusso-comune-v301/conoscenza-v301.json",
+    "sha256": "4032154386170196b660a88b52750a269863e51b592c26b7f2bf530d10dbb7ad"
+  },
+  "decam": {
+    "verificationSha256": "1c257df9e7ac6ab66d501a6225e90f7d751fa9b5c7faa1b1f8094044aa66964a",
+    "archiveMembersVerified": 4,
+    "byteExactReplica": true,
+    "heldOutBy": "OFFSET",
+    "ccd": "S12",
+    "archiveSha256": "1cb5b303fec85c0136cf315d5346ef5a41536a88902b593306afb47112a17cb0",
+    "outcomesAt1500": {
+      "M83": {
+        "abstainedOverLimit": 40,
+        "abstainedWithinLimit": 6,
+        "falseSafe": 2
+      },
+      "NGC1365": {
+        "abstainedOverLimit": 19,
+        "abstainedWithinLimit": 13,
+        "falseSafe": 12,
+        "heldOutUnavailable": 3,
+        "injectionUnavailable": 1
+      }
+    },
+    "decision": "DO_NOT_QUALIFY_AS_PRODUCTION_ABSTENTION",
+    "stage": "DECam_R_HELD_OUT_BLANK_APERTURE",
+    "testedLimitFraction": 0.05
+  },
+  "mars": {
+    "nativeTrialInThisIncrement": false,
+    "r4Admission": false
+  },
+  "production": {
+    "scientificClosures": 0,
+    "incompleteFamilies": 7
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_DECAM_S12_BLANK_APERTURE_TRANSFER_V1",
+  "recoverySha256": "2d141a720bcc408f432b0d4f44516e756e67a7a92a8461dc70c935bce5bdf664",
+  "selection": "All v301 common-flux injections, using the constant primary-annulus background. Measure signed aperture flux at each of the same offsets in the original SCI/DQ pixels without artificial injection.",
+  "decomposition": "For each valid injection compare signed fractional recovery error to blank aperture flux divided by injected flux. Report unexplained median and nearest-rank p90 absolute fractional error by field, FWHM and flux.",
+  "heldOutCheck": "For the injection at one offset, use only the median absolute blank flux at the other three offsets of the same source and visit, divided by injected flux. Require three valid blanks. Abstain if predicted fractional error exceeds 5%. An accepted measurement is false-safe when observed absolute fractional error exceeds 5%. No tuning by field, flux or FWHM.",
+  "limits": "Held out by offset, not by field or visit. Offsets can share spatial structure. Simulated source strength is known, unlike a real source. The threshold is a diagnostic target, not a production requirement."
+}
