@@ -1,5 +1,7 @@
 # BKL-046 · Controllo MARS DECam r con due campi
 
+**Aggiornamento sul controllo positivo.** Il CCD Orion resta un controllo di copertura geometrica. Con le tessere intere il rapporto stimato è circa 189 rispetto al massimo 63,16 del criterio documentato. L'idoneità di questo ingresso a MGC con limite attivo richiede verifica nativa. [Rilettura del limite di campo](BKL-046-MARS-DECAM-LIMITI-CAMPO-v1.md)
+
 Orion e M20 sono due pose DECam InstCal da 150 s sul CCD N5, nello stesso filtro r e con proiezione TPV. Nel campionamento geometrico, 1.089 punti su 1.089 di Orion ricadono nelle tessere MARS e nessuno dei 1.089 punti di M20 vi ricade. Orion identifica il campo della posa selezionata. Il centro nominale di M42 cade fuori dal CCD. Il controllo storico con IC 1805 rimane documentato nel [preflight v2](BKL-046-MARS-CONOSCENZA-PREFLIGHT-v2.json).
 
 Il classificatore richiede una calibrazione SPFC riuscita per campo e verifica le immagini calibrate usate nelle due invocazioni MGC. Orion deve produrre un modello positivo, rileggibile prima della calibrazione e dell'invocazione di M20. Solo una diagnosi terminale esplicita, univoca e già revisionata permette di classificare M20 come fuori copertura. Una risposta inattesa, assente o ambigua rimane distinta. Le due serie di regressione offline coprono 17 casi storici e 22 del nuovo controllo.
