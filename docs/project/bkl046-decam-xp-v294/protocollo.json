@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_DECAM_XP_EXTERNAL_PILOT_V1",
+  "gaiaSha256": "a525061d5c1edbc364d70d5e74e5a4baacbdfc77a4554202095042b4f5793e29",
+  "apertureSha256": "ac1600bc424e82650673dea5005c9831e799d4a2feaa51f57b1290754fde17b8",
+  "passbandArchiveSha256": "54c0cedd0df77ec656771564df9205ac242d8ebcc6f0ec54ca527c5070e8c74d",
+  "endpoint": "https://gaia.aip.de/tap/sync",
+  "table": "gaiadr3.xp_sampled_mean_spectrum",
+  "cohort": "All 31 strict Gaia matches. Retain all returned finite spectra with positive synthetic flux.",
+  "primary": "DES DR1 DECam r focal-plane-average response with reference atmosphere. Photon-weighted relative synthetic magnitude. Compare r=5 pixel DECam aperture to the synthetic magnitude. Per visit leave one source out of median offset.",
+  "sensitivity": "Repeat after dividing response by reference atmosphere. Report separate fields and visits with available counts. Fewer than five sources per field yields coverage only.",
+  "limits": "Exploratory comparison on the prior pilot sample. No integrated XP covariance, absolute zero point, detector-specific passband, atmosphere per exposure, or independent image sample."
+}
