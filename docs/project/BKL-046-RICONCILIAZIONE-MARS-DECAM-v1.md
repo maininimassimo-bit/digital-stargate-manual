@@ -45,3 +45,22 @@ Archivio H `BKL046-MARS-DECam-PSF-cromatica-v1.zip`, SHA-256 `9eb829e8e4b4b2cec3
 La verifica mirata ha trovato 166 stelle blu Gaia DR3 in Orion e 1.240 in M20 nella copertura catalogata. Dopo l’isolamento di 18 arcsec e il controllo della geometria rimangono 8 e 9 occorrenze proiettate sulle due pose di Orion e 14 e 15 in M20. Tutte le 46 occorrenze hanno il pixel centrale DQ=3, che indica saturazione nelle versioni CP delle pose InstCal. Si confermano zero coppie blu utilizzabili nel campione fissato. Le pose brevi già acquisite richiedono ancora qualifica. [Gaia DR3 presso AIP](https://gaia.aip.de/metadata/gaiadr3/gaia_source_lite/) · [NOIRLab Data Handbook, tabella 4‑6](https://noirlab.edu/science/sites/default/files/media/archives/documents/scidoc1203.pdf#page=97)
 
 Archivio H `BKL046-MARS-DECam-PSF-copertura-blu-v1.zip`, SHA-256 `a9a4f494dbe814ccb09e4f3b7668a67d1f57692516242f3c1202388888098671`. La replica dei dati fissati coincide byte per byte.
+
+### Controllo blu nelle pose calibrate da 30 s
+
+Le intestazioni FITS collegano SCI e DQ delle esposizioni Orion 1149003/1149013 (CP V5.5) e M20 177761/177762 (CP V3.3.0). La posa M20 177762 corrisponde a `dec050439.fits.fz` per identificativo di esposizione e OBSID. Sono state misurate le coppie SCI/DQ InstCal v1. [Archivio NOIRLab](https://astroarchive.noirlab.edu/)
+
+| Campo | Stelle blu isolate | Proiettate per posa | Coppie nucleo / stesso CCD | Coppie ali |
+| --- | ---: | ---: | ---: | ---: |
+| Orion | 11 | 10 / 10 | 5 / 5 | 4 |
+| M20 | 19 | 13 / 15 | 1 / 0 | 0 |
+
+Il pixel centrale ha DQ diverso da 3 in tutte le 48 occorrenze proiettate. Rimangono esclusioni per difetti DQ nel nucleo, soglie di saturazione, supporto del fondo e rapporto segnale/rumore. In Orion la FWHM mediana aumenta di 0,403 arcsec nella seconda posa sulle cinque coppie dello stesso CCD. Nelle quattro coppie con misura delle ali, l'incremento nominale mediano della frazione tra 2,5 e 4 arcsec è di 3,760 punti percentuali. Tutte e quattro conservano il segno con le stime del fondo dai quadranti. Le pose brevi appartengono a visite diverse da quelle da 150 s. Per qualificare il confronto cromatico servono controlli rossi contemporanei abbinati per CCD e magnitudine. Le chiusure scientifiche restano a zero.
+
+| Artefatto | SHA-256 |
+| --- | --- |
+| BKL046-DECam-pose-brevi-calibrate-v1.zip | 1eadd78bec833f6fe078ca5764c15993d955a2bcb8332fc691dd3f8afc0bb2c9 |
+| Orion-misure-v1.json | 4ff28f35603176f455e9929a8a79aa685d231410ad48645892f0e751223b7989 |
+| M20-misure-v1.json | 5a7c278f63ef3f223bd471366904c5a0410611b2e92203e5a5f8e207161d1327 |
+
+Le repliche dei due rapporti coincidono byte per byte. L'archivio sullo storage H contiene gli estratti FITS, le risposte d'archivio e il codice di riproduzione, con 90 elementi riletti e verificati per impronta. PixInsight è rimasto chiuso.
