@@ -21,3 +21,16 @@ La rilettura della v1.146 e della v1.171, ignorando solo gli spazi di sintassi f
 | JSON interno v1.171 | 65511eaafd15af1ea7c7f07cdd90d7947d622b6d6f88b31f022e9ac2399c4c0d |
 
 Il riepilogo consente di riprendere la verifica di provenienza dei contenuti annidati per intervalli esatti. La decisione di distribuzione e la rilettura integrale da GitHub restano aperte. Le capsule e i manifest di dettaglio sono custoditi localmente.
+
+### Riferimenti Gaia nella v1.171
+
+Sette campi principali che contengono Gaia nel nome sono stati riletti dagli intervalli fissati. La scansione dell'intero JSON di 3.030.957.683 byte ritrova tutte le 13 impronte dei file GaiaXPy già identificati nella capsula storica, con 98 occorrenze in quattro campi. Per i prodotti ESA DR3 ritrova tre delle quattro impronte conosciute, con 13 occorrenze in tre campi. Le corrispondenze attestano riferimenti testuali e lasciano aperta la verifica dei contenuti incorporati.
+
+La licenza della revisione GaiaXPy è stata riletta byte per byte. Il software è documentato separatamente dai dati ESA, per i quali si mantiene la precedente evidenza di licenza e attribuzione. La verifica del perimetro misto della v1.171 e l'autorizzazione alla consegna integrale restano aperte. [Licenza della revisione GaiaXPy](https://github.com/gaia-dpci/GaiaXPy/blob/349e9a435d81de50b4c09bc4afb14548acc2c9ac/LICENSE) · [Testo CC BY-NC 3.0 IGO](https://creativecommons.org/licenses/by-nc/3.0/igo/)
+
+| Riscontro | SHA-256 |
+| --- | --- |
+| BKL046-v1171-fonti-Gaia-v1.zip | 34bb203437222c98acb7c564141c6cf9057bb14cc537e884326aa963d638f30e |
+| Riepilogo dei riferimenti | 152ddfe5d7b3035ef5deac17fd92e2901b275d16b6000adfc28c5379552b7dbc |
+
+Le due scansioni coincidono byte per byte. Le capsule e i rapporti di dettaglio sono custoditi localmente.
