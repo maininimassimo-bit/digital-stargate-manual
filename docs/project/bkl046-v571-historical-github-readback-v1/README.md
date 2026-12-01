@@ -48,3 +48,5 @@ Nelle 21 unità, il confronto con i file sorgente conosciuti ha trovato zero cor
 | Manifest delle unità | bf8c953f16e73edeba21e72b3c8ce076cf126a92d18f40b5e5854a86751a73c1 |
 
 La replica offline ha prodotto gli stessi byte. L'archivio di verifica e le evidenze per singola unità sono custoditi localmente.
+
+Il supplemento di revisione è stato archiviato con SHA-256 `020c04459002a51dabdc0ae8ff1cdaaf2fce47792aa1e731ea80842729c4b6be`. Registra la singola unità da riesaminare e i 12 riferimenti GaiaXPy associati, mantenendo le impronte del manifest e della mappa di revisione originali.
