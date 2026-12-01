@@ -7,3 +7,17 @@ La prova offline usa la capsula storica archiviata su H: e un trasporto simulato
 Il candidato privato esaminato aveva zero release al momento dell'ispezione. Rimane da acquisire la decisione di distribuzione della capsula mista per i byte esatti dell'archivio, comprensiva del JSON e dei contenuti incorporati, dell'uso previsto e dell'audience. La precedente ricognizione del corpus copre 141 sezioni e 708 rapporti, con perimetro di distribuzione ancora aperto. Il verificatore esegue richieste di sola lettura. Nessun asset è stato caricato. [Condizioni dell'archivio ESA](https://www.cosmos.esa.int/web/esdc/terms-and-conditions)
 
 Gli argomenti di verifica sono repository, ID repository, ID release, ID asset, impronta dell'audience, verificatore storico e percorso nuovo della ricevuta. Il comando di ispezione riporta il conteggio delle release e degli asset corrispondenti senza scaricare la capsula. Il comando di verifica è destinato a una consegna esistente. Il programma conserva separati l'incremento v571 e la baseline scientifica finale.
+
+## Perimetro della capsula intermedia v1.171
+
+La rilettura dallo storage H verifica una capsula da 103.445.718 byte e il JSON interno da 3.030.957.683 byte. I 242 campi principali e la terminazione del file occupano 243 intervalli contigui, con estremi e SHA-256 per ciascuno. Le due letture della v1.171 concordano a livello di intervallo.
+
+La rilettura della v1.146 e della v1.171, ignorando solo gli spazi di sintassi fuori dalle stringhe, individua 116 campi con sequenza identica, 25 campi comuni con sequenza diversa e 101 campi presenti solo nella v1.171. Nessun campo principale storico è assente nella v1.171. Le differenze possono includere il diverso ordine o la diversa rappresentazione dei dati JSON.
+
+| Riscontro | SHA-256 |
+| --- | --- |
+| BKL046-v1171-perimetro-consegna-v1.zip | 167769d7c2c7b2f1950a71cc42d548ca079e3c4741f6b7a83edd6d1d1735d025 |
+| Riepilogo del perimetro | 969142e4c8da3746dd9c92b2576c4b9b429e75ee8a240e96a9b59ce476589c40 |
+| JSON interno v1.171 | 65511eaafd15af1ea7c7f07cdd90d7947d622b6d6f88b31f022e9ac2399c4c0d |
+
+Il riepilogo consente di riprendere la verifica di provenienza dei contenuti annidati per intervalli esatti. La decisione di distribuzione e la rilettura integrale da GitHub restano aperte. Le capsule e i manifest di dettaglio sono custoditi localmente.
