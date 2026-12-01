@@ -12,6 +12,6 @@ Sono state fissate tre date per ciascuno dei campi NGC 1291 e NGC 253, nel progr
 
 ## MARS
 
-Il pacchetto locale MARS DR2 è stato riletto e inventariato con SHA-256. La qualifica del selettore console richiede ancora l'ancora di fiducia e le due catture osservate sotto R4. Il launcher Gaia richiede poi una propria iscrizione e la qualifica dello slot 221. Nessuna prova nativa MARS è stata ammessa in questo incremento.
+Il pacchetto locale MARS DR2 è stato riletto e inventariato con SHA-256. I due piani congelati della qualifica console puntano a una versione del runtime Codex che non risulta più installata nella VM. Sia Python sia Node devono essere rifissati, insieme ai manifest dei rispettivi piani. La qualifica del selettore console richiede ancora l'ancora di fiducia e le due catture osservate sotto R4. Il launcher Gaia richiede poi una propria iscrizione e la qualifica dello slot 221. Nessuna prova nativa MARS è stata ammessa in questo incremento.
 
 L'addendum di conoscenza v275 riferisce il [precedente v274](https://github.com/maininimassimo-bit/digital-stargate-manual/blob/5351c7f328d1e8eee4d8378713916abe0629873e/docs/project/bkl046-residual-evidence-v274/conoscenza-v274.json) all'esatto commit. Restano aperti 25 assi in sette famiglie e 19 criteri Owner. Le chiusure scientifiche restano a zero.
