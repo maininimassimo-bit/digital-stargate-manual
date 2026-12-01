@@ -66,3 +66,12 @@ Il confronto è limitato ai file fissati e alle rappresentazioni esatte cercate.
 | Rapporto di scansione | 7f56b0ce2256809f95ecb774c9dccc55b7769a75a4b8b45fb001bda96e054914 |
 | Supplemento di revisione PJSR | dbbb0c0282b1014b6b2eaa80eb1786aa5fec36858e598b9fef0490852f443010 |
 | Archivio delle verifiche su H | 9cb89e3bfe7248abaa65fd55f886ce298e30ff84878417d69f76dc8111dc59bf |
+
+La rilettura strutturata di otto unità ha verificato 72.908.222 byte e riclassificato tutte le 155 menzioni. Di queste, 149 sono valori in liste `includes` e sei compaiono in altri campi testuali. Non sono emerse direttive `#include` nel formato cercato né corrispondenze con le 40 sequenze di tre righe significative fissate dai due file installati. La ricerca ha coperto sia le singole stringhe sia le sequenze distribuite tra elementi di una lista. La replica è identica byte per byte.
+
+Il risultato circoscrive la verifica a queste menzioni e alle sequenze provate. Le tre unità aggiunte restano in revisione e l'autorizzazione alla distribuzione integrale resta aperta.
+
+| Riscontro | SHA-256 |
+| --- | --- |
+| Rapporto di contesto e replica | 1ab8a99398a7358fbd1ef5548d27b1dfd0a65bfaa55fee9baef60a1269415cc1 |
+| Archivio della rilettura su H | b425307617ffaa0b84db80c4307ff9598cb4b8eaef3bf8c57fdc383ddcdcf30a |
