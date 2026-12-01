@@ -41,3 +41,19 @@ Il primo adattamento del codice si fermava su un profilo interno respinto pur co
 | Coppie fissate prima della fotometria | 6fbe70add204ae59227ff40582a84be48b3d583bed6be35339dcbeba5e7e2853 |
 | Rapporto fotometrico e replica | 0eb01d4828ae9b255c8c3e96c18e4b1cceb431cddbfaa30dea16ae877c96c176 |
 | Archivio fotometrico su H | 50101ffe1a3f7d9a93effcacb55617ea9f79bc9d15c6830525b67283bf439828 |
+
+## Confronto a fasce uguali
+
+Il controllo ricalcola il fondo affine e quello radiale sulle stesse tre fasce dell'anello, lasciando fuori a turno una fascia. Usa le coppie già fissate, le stesse maschere, gli stessi centri di apertura e lo stesso criterio S/N. Le misure fotometriche precedenti sono state ricalcolate e confrontate per ogni stella prima di aggiungere il nuovo risultato.
+
+In NGC 1365, il fondo affine mantiene 26 contrasti misurabili e dà 16 occorrenze con segno stabile. Con fondo radiale risultano 20 contrasti misurabili e una sola occorrenza con segno stabile. Su 20 occorrenze nominalmente misurabili con entrambi i modelli, otto hanno un intervallo completo con entrambi. Solo una di queste conserva lo stesso segno stabile nei due modelli.
+
+La coppia S4 che dava un contrasto positivo stabile nelle tre pose con fondo affine e quadranti mantiene il segno positivo nelle prime due pose con fondo affine e fasce. Nella terza, l'intervallo comprende zero. Nessuna coppia conserva un segno stabile in tutte e tre le pose con la partizione a fasce, sia con il modello affine sia con quello radiale. In M83 restano zero contrasti misurabili.
+
+Il confronto indica che anche la partizione del fondo incide sulla stabilità del segno. Gli intervalli descrivono la sensibilità in questo campione. Le due repliche sono byte-identiche e non ci sono nuove chiusure scientifiche.
+
+| Riscontro | SHA-256 |
+| --- | --- |
+| Codice di confronto | 909dd11c66640427c0048f89a365d79d07f475fa0a7adbba74fc79bf26fcb63a |
+| Rapporto e replica | 283ee2a8a038b940128c6f5c74352edf8f6c7687b95c42a2da8ea24413673b86 |
+| Archivio del confronto su H | 614ab6079209d2cbbaa239be7bd0512f087ed116d9cdf12642ac56dbcb708195 |
