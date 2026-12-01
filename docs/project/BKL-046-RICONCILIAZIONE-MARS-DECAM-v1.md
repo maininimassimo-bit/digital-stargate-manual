@@ -118,3 +118,17 @@ Nel confronto principale si ottiene una coppia blu–rossa sul CCD S26, con diff
 | riscontro.json | 49636a7993b7f180031cb406bd151ab371d800e61d8df7c36694786157981dc5 |
 
 Le repliche dei due campioni e del confronto coincidono byte per byte. L'archivio contiene 47 elementi riletti per impronta. Chiusure scientifiche a zero e PixInsight chiuso durante la misura.
+
+#### Diagnostica dello scarto e controllo M20 da 50 s
+
+Per la stella rossa nella coppia S26 da 30 s, il rapporto segnale/rumore a 4 arcsec è 148,56 e 146,04 nelle due pose, sopra la soglia 100. Il flusso corretto per il fondo diminuisce da 2,5 a 4 arcsec in entrambe. Il criterio di crescita esclude le due misure. Per le tre pose candidate da 75 s il catalogo restituisce maschere DQ ricampionate e la ricerca della maschera InstCal corrispondente resta senza esito. [Archivio NOIRLab](https://astroarchive.noirlab.edu/)
+
+Cinque coppie SCI/DQ InstCal da 50 s sono state verificate dalle intestazioni FITS. Le tre pose 320384, 320505 e 320506 del programma 2014A-0327 contengono la stessa coppia blu–rossa sul CCD N2, abbinata entro 0,0703 mag in G. Il contrasto nelle ali rosso meno blu è nominalmente −0,0985, −0,2275 e −0,1451 punti percentuali nelle tre pose. Il segno è stabile rispetto alla stima del fondo solo nella terza posa. Nessuna differenza fra due pose conserva il segno con tutte le stime del fondo. Le altre due pose, del programma 2014A-0412, danno zero abbinamenti. I programmi e le durate restano separati. La qualifica cromatica di PSF_PIXEL/3 resta aperta.
+
+| Artefatto verificato sullo storage H | SHA-256 |
+| --- | --- |
+| BKL046-DECam-M20-visite-50s-v1.zip | 7924be72ffca61738a15375a58931ffc9307ddaa67477a4ff7700d71f16a4542 |
+| riscontro.json | a4a5a586a330530c61fd26e0a0cf415eb56079c7d1f1f236895a32966d113e13 |
+| BKL-046-MARS-DECAM-CONOSCENZA-v4-addendum.json | 7b30c6536d08b43952d0fbd90395ca9ad5322f112f784f98be2e940140b207c1 |
+
+Le repliche di fotometria, diagnostica e confronto coincidono byte per byte. L'archivio contiene 96 elementi riletti per impronta. PixInsight è rimasto chiuso e le chiusure scientifiche restano a zero.
