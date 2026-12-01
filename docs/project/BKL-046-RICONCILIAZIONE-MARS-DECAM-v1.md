@@ -132,3 +132,17 @@ Cinque coppie SCI/DQ InstCal da 50 s sono state verificate dalle intestazioni FI
 | BKL-046-MARS-DECAM-CONOSCENZA-v4-addendum.json | 7b30c6536d08b43952d0fbd90395ca9ad5322f112f784f98be2e940140b207c1 |
 
 Le repliche di fotometria, diagnostica e confronto coincidono byte per byte. L'archivio contiene 96 elementi riletti per impronta. PixInsight è rimasto chiuso e le chiusure scientifiche restano a zero.
+
+#### Ali della PSF tra 4 e 6 arcsec
+
+Il controllo estende le stesse coppie blu–rosse di Orion e M20 già misurate entro 4 arcsec. Riutilizza il centro del modello del nucleo e usa un anello di fondo di 7,5–9 arcsec. L'ampiezza confrontata è la frazione di flusso tra 4 e 6 arcsec normalizzata al flusso entro 6 arcsec.
+
+Orion presenta tre contrasti validi su quattro osservazioni delle due coppie. La stella blu S11 nella posa 1149013 viene esclusa per 31 pixel non validi nella nuova apertura. M20 presenta tre misure della stessa coppia sul CCD N2, con contrasti nominali rosso meno blu di +0,2524, +0,2930 e +0,3072 punti percentuali. In tutti e sei i contrasti validi l'intervallo ottenuto variando il fondo per quadrante comprende zero. Il cambio di segno nominale rispetto alle aperture interne di M20 non identifica un effetto radiale, dato il diverso anello di fondo. PSF_PIXEL/3 resta aperto.
+
+| Artefatto verificato sullo storage H | SHA-256 |
+| --- | --- |
+| BKL046-DECam-PSF-6arcsec-v1.zip | 0b3a79a792d75248ee96ec5f79b99e1adae67ee2559ea73ece22a83778d021b0 |
+| riscontro.json | 0bd1748ef65a0da6aacaa7d8709690365e8dd0ecaa876eb5830045bcb81fe24d |
+| BKL-046-MARS-DECAM-CONOSCENZA-v5-addendum.json | 6fbfddcc24c02b8fa61acbae139ab1fb951397516f134911d87272d088107f8a |
+
+La replica coincide byte per byte e il controllo sintetico verifica il profilo gaussiano di riferimento e il rifiuto dei pixel DQ. PixInsight è rimasto chiuso e le chiusure scientifiche restano a zero.
