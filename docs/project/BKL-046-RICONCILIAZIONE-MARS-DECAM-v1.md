@@ -33,3 +33,11 @@ In Orion il delta nominale è negativo in 203 coppie su 204. L’uso dei quattro
 | --- | --- |
 | BKL046-MARS-DECam-PSF-ali-v1.zip | 7827825ee5fa93d8ce2c6b3fb1108b0bd28f447709d5e3d41e619d20edf41474 |
 | riscontro.json | f89a75325aa6e52a92f074a46ab24337040762f92d279a04725bd148389d3090 |
+
+### Controllo cromatico
+
+Gaia DR3 ha restituito tutte le 217 stelle del campione delle ali. Per 190 stelle il rapporto segnale/rumore è almeno 20 in BP e RP. Il confronto fissato tra BP−RP ≤ 1,2 e BP−RP ≥ 1,7 resta senza coppie per assenza di stelle nel primo intervallo. [Catalogo Gaia DR3](https://gea.esac.esa.int/archive/documentation/GDR3/Gaia_archive/chap_datamodel/sec_dm_main_source_catalogue/ssec_dm_gaia_source.html)
+
+Nel confronto esplorativo tra i colori disponibili, a parità di CCD e con differenza in G ≤ 0,30 mag, Orion fornisce 40 coppie su 11 CCD e M20 ne fornisce due su due CCD. Il contrasto nominale della stella più rossa rispetto alla meno rossa è rispettivamente +0,165 e +0,075 punti percentuali con uguale peso per CCD. Nessuna coppia conserva il segno con tutte le stime del fondo. La qualifica cromatica resta aperta.
+
+Archivio H `BKL046-MARS-DECam-PSF-cromatica-v1.zip`, SHA-256 `9eb829e8e4b4b2cec3a9a034a9b97b2c2efd78be8137e8636d0017adbfdeba27`.
