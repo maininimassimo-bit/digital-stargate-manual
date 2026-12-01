@@ -1,0 +1,160 @@
+{
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V303",
+  "predecessor": {
+    "sha256": "11d616d737b9fcb2e8d245aedf01ed261edd0d66e465f397b85762c776e80d2e",
+    "commit": "430ffed699c265627fe440779b64eb2b653e2bd2",
+    "path": "docs/project/bkl046-decam-astensione-v302/conoscenza-v302.json"
+  },
+  "decam": {
+    "archiveSha256": "d74eb24bc4f118bb4f6bc20689017aefe68db1aed72b088e45987041e9370fd6",
+    "accepted": 190,
+    "falseSafe": 0,
+    "stage": "DECam_R_HELD_OUT_FIELD_SCREEN",
+    "valid": 950,
+    "verificationSha256": "b9a43b4477f8a500ab23b4be0de2a772741bc872f4c102b5b6895a6e9c558629",
+    "archiveMembersVerified": 4,
+    "observedBoundViolations": 5,
+    "fieldHeldOut": {
+      "M83": {
+        "BDetectorUnits": 805.2299505230912,
+        "byLevel": {
+          "10000": {
+            "abstained": 96,
+            "trainingBoundViolations": 0,
+            "truthWithinLimit": 96,
+            "valid": 96
+          },
+          "1250": {
+            "abstained": 96,
+            "trainingBoundViolations": 0,
+            "truthOverLimit": 86,
+            "truthWithinLimit": 10,
+            "valid": 96
+          },
+          "1500": {
+            "abstained": 96,
+            "trainingBoundViolations": 0,
+            "truthOverLimit": 84,
+            "truthWithinLimit": 12,
+            "valid": 96
+          },
+          "1800": {
+            "abstained": 96,
+            "trainingBoundViolations": 0,
+            "truthOverLimit": 78,
+            "truthWithinLimit": 18,
+            "valid": 96
+          },
+          "250000": {
+            "accepted": 96,
+            "acceptedWithinLimit": 96,
+            "trainingBoundViolations": 5,
+            "truthWithinLimit": 96,
+            "valid": 96
+          }
+        },
+        "counts": {
+          "abstained": 384,
+          "accepted": 96,
+          "acceptedWithinLimit": 96,
+          "trainingBoundViolations": 5,
+          "truthOverLimit": 248,
+          "truthWithinLimit": 232,
+          "valid": 480
+        },
+        "lowestTestedLevelAllValidAccepted": 250000,
+        "thresholdDetectorUnits": 16909.828960984916,
+        "trainingMaximumRecord": {
+          "field": "NGC1365",
+          "flux": 250000,
+          "measured": 249194.7700494769,
+          "offset": "0,24",
+          "source": "4860261240709878272",
+          "status": "OK",
+          "visit": "c4d_230105_021035",
+          "width": 5
+        },
+        "trainingValid": 470
+      },
+      "NGC1365": {
+        "BDetectorUnits": 877.0574293615355,
+        "byLevel": {
+          "10000": {
+            "abstained": 94,
+            "invalid": 2,
+            "trainingBoundViolations": 0,
+            "truthWithinLimit": 94,
+            "valid": 94
+          },
+          "1250": {
+            "abstained": 94,
+            "invalid": 2,
+            "trainingBoundViolations": 0,
+            "truthOverLimit": 66,
+            "truthWithinLimit": 28,
+            "valid": 94
+          },
+          "1500": {
+            "abstained": 94,
+            "invalid": 2,
+            "trainingBoundViolations": 0,
+            "truthOverLimit": 66,
+            "truthWithinLimit": 28,
+            "valid": 94
+          },
+          "1800": {
+            "abstained": 94,
+            "invalid": 2,
+            "trainingBoundViolations": 0,
+            "truthOverLimit": 64,
+            "truthWithinLimit": 30,
+            "valid": 94
+          },
+          "250000": {
+            "accepted": 94,
+            "acceptedWithinLimit": 94,
+            "invalid": 2,
+            "trainingBoundViolations": 0,
+            "truthWithinLimit": 94,
+            "valid": 94
+          }
+        },
+        "counts": {
+          "abstained": 376,
+          "accepted": 94,
+          "acceptedWithinLimit": 94,
+          "invalid": 10,
+          "trainingBoundViolations": 0,
+          "truthOverLimit": 196,
+          "truthWithinLimit": 274,
+          "valid": 470
+        },
+        "lowestTestedLevelAllValidAccepted": 250000,
+        "thresholdDetectorUnits": 18418.206016592245,
+        "trainingMaximumRecord": {
+          "field": "M83",
+          "flux": 250000,
+          "measured": 249122.94257063846,
+          "offset": "24,0",
+          "source": "6176207089552680064",
+          "status": "OK",
+          "visit": "c4d_140715_225255",
+          "width": 5
+        },
+        "trainingValid": 480
+      }
+    },
+    "byteExactReplica": true,
+    "decision": "DO_NOT_QUALIFY_AS_PRODUCTION_BOUND",
+    "ccd": "S12",
+    "testedLimitFraction": 0.05
+  },
+  "mars": {
+    "nativeTrialInThisIncrement": false,
+    "r4Admission": false
+  },
+  "production": {
+    "incompleteFamilies": 7,
+    "scientificClosures": 0
+  }
+}
