@@ -17,3 +17,19 @@ Due esecuzioni hanno prodotto gli stessi byte. La rilettura dell'archivio H ha v
 | rendiconto.json | 5e7d1c43ac49f57eb2c862d0860078fbd284f2818c51d201ce34d538285e6de0 |
 | conoscenza-addendum.json | a8b22c39f8c5be3028cd58f611db50a434721265858c14974737dc00b50fb5bd |
 | fonti.json | 9836bfc0189f5a0fc3450fa837ddee4e908c4896a4a7ad0543e088f3710e9d93 |
+
+## Ali della PSF stellare
+
+Il controllo di apertura usa gli stessi identificativi Gaia, CCD e valori del nucleo già verificati. La misura è la frazione di flusso tra 2,5 e 4 arcsec rispetto al flusso entro 4 arcsec. La replica è identica byte per byte. [Metodo della curva di crescita](https://docs.astropy.org/projects/photutils/en/stable/user_guide/curves_of_growth.html)
+
+| Campo | Coppie valide / CCD | Delta mediano della frazione | Segno negativo con tutte le stime del fondo |
+| --- | ---: | ---: | ---: |
+| Orion | 204 / 12 | −1,323 punti percentuali | 59/204 |
+| M20 | 13 / 8 | −0,069 punti percentuali | 0/13 |
+
+In Orion il delta nominale è negativo in 203 coppie su 204. L’uso dei quattro quadranti dell’anello per stimare il fondo rende il segno stabile in 59 coppie. La sensibilità al fondo limita l’uso della misura come vincolo sulle ali. Restano aperti il confronto cromatico e la risposta oltre 4 arcsec. Le chiusure scientifiche restano a zero.
+
+| Artefatto | SHA-256 |
+| --- | --- |
+| BKL046-MARS-DECam-PSF-ali-v1.zip | 7827825ee5fa93d8ce2c6b3fb1108b0bd28f447709d5e3d41e619d20edf41474 |
+| riscontro.json | f89a75325aa6e52a92f074a46ab24337040762f92d279a04725bd148389d3090 |
