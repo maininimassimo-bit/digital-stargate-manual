@@ -1,0 +1,53 @@
+{
+  "canonicalWrites": 0,
+  "cases": [
+    {
+      "case": "before-decision",
+      "forcedExit": 73,
+      "idempotence": true,
+      "resume": true,
+      "storedActiveIdentityUnchanged": true
+    },
+    {
+      "case": "after-decision",
+      "forcedExit": 73,
+      "idempotence": true,
+      "resume": true,
+      "storedActiveIdentityUnchanged": true
+    },
+    {
+      "case": "after-archive",
+      "forcedExit": 73,
+      "idempotence": true,
+      "resume": true,
+      "storedActiveIdentityUnchanged": true
+    },
+    {
+      "activeHeld": true,
+      "case": "partial-pending",
+      "partialPreserved": true
+    },
+    {
+      "activeHeld": true,
+      "alteredReceiptPreserved": true,
+      "case": "altered-receipt"
+    },
+    {
+      "case": "exclusive-lock",
+      "contentionDenied": true,
+      "resumedAfterRelease": true
+    },
+    {
+      "case": "altered-inspection",
+      "refusedBeforeWrite": true
+    },
+    {
+      "case": "canonical-callable",
+      "refusedBeforeAccess": true
+    }
+  ],
+  "fixture": "test-5e91526f1d5645568cfd1574223c8fb9",
+  "labScriptSha256": "60e82d48f869f2af9c823297923a2f84e372132a33e579c6598ff487961fc889",
+  "ordinaryRelease": false,
+  "schema": "BKL046_MARS_RECONCILIATION_NTFS_LAB_V2"
+}
