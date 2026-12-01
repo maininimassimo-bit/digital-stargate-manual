@@ -89,3 +89,11 @@ Il launcher candidato v2 vincola l'impronta del documento di fiducia al codice i
 | riscontro.json | f21bfe546cd6c0fd41f79f21e2853d9b7e99513722575c38ca73a1b6d6d53fec |
 
 Per congelare il soggetto operativo servono le chiavi pubbliche di produzione attestate e un riscontro nativo della classe Win32. Le due catture storiche attestano il titolo e l'identificativo di accessibilità, con classe Win32 assente. Le revisioni indipendenti e le autorizzazioni operative dovranno riferirsi al soggetto di produzione. Il collaudo non ha richiesto ammissione e PixInsight è rimasto chiuso.
+
+#### Rilettura delle qualifiche console per il selettore Gaia
+
+I due piani della qualifica console su DSG-Shared corrispondono alle impronte predisposte, incluse le sorgenti e i binari installati. Il supervisore legge titolo e classe Win32 dalla finestra del processo originale. Il nuovo lettore collega marcatore, sorgente, cattura, intento di chiusura e prova di uscita alle ricevute canoniche e richiede due prenotazioni distinte con lo stesso selettore. Due repliche sintetiche hanno confermato il formato e il rifiuto di otto mutazioni o riutilizzi.
+
+Il controllo di struttura produce materiale per la revisione. Serve la verifica indipendente della firma che vincola la cattura all'autorizzazione di chiusura prima di usare il selettore per l'iscrizione di produzione. La qualifica console usa una configurazione distinta dallo slot Gaia 221. Sul registro canonico non risultano acquisizioni per i due piani e l'ancora di produzione non è installata. PixInsight è rimasto chiuso.
+
+Archivio H `BKL046-MARS-DECam-Gaia-ponte-profilo-v1.zip`, SHA-256 `821819c9a4e186beb50d7bdc0a88115b30fd2c65da389e845c064cdc8045271c`.
