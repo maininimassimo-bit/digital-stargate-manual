@@ -49,4 +49,6 @@ Nelle 21 unità, il confronto con i file sorgente conosciuti ha trovato zero cor
 
 La replica offline ha prodotto gli stessi byte. L'archivio di verifica e le evidenze per singola unità sono custoditi localmente.
 
-Il supplemento di revisione è stato archiviato con SHA-256 `020c04459002a51dabdc0ae8ff1cdaaf2fce47792aa1e731ea80842729c4b6be`. Registra la singola unità da riesaminare e i 12 riferimenti GaiaXPy associati, mantenendo le impronte del manifest e della mappa di revisione originali.
+Il supplemento di revisione v2 è stato archiviato con SHA-256 `94822b069b7ffec4e51740697619519ca5b400a58fa3531a8552db17351269ea`. Corregge la serializzazione JSON della v1 e mantiene le impronte del manifest e della mappa di revisione originali.
+
+La rilettura della singola unità aggiunta ha identificato un inventario di 163 coppie percorso–SHA-256 per file sorgente e configurazioni del client. Dodici coppie coincidono per percorso e impronta con il repertorio GaiaXPy già verificato. L'inventario contiene le impronte, e il suo schema campionato per tutte le righe contiene solo percorso e SHA-256. Questa rilettura riguarda il rapporto incorporato. La verifica dei byte dei 163 file e l'autorizzazione alla distribuzione integrale restano aperte. Il riscontro locale di classificazione ha SHA-256 `8f305e33a19f79e030679eb71600e75b5ad196f4851eecf9b411f775f9561a59`.
