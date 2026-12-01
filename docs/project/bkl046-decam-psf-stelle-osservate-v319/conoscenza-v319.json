@@ -1,0 +1,62 @@
+{
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V319",
+  "predecessor": {
+    "path": "docs/project/bkl046-decam-psf-gauss-moffat-v318/conoscenza-v318.json",
+    "commit": "e1371914e072d59c6bfdb7fe90214e1f8d95212e",
+    "sha256": "bdf771118789c3ea8729042bafb822f670cf8c06d7c0757baa0c8d10082a7fef"
+  },
+  "decam": {
+    "measuredStamps": 24,
+    "causalAttribution": false,
+    "archiveSha256": "81cc4e6552fdfb13b7576350eeeda571bad37b77e74e085d3931da6e6047e442",
+    "byteExactReplica": true,
+    "archiveMembersVerified": 4,
+    "partialAxes": [
+      "PSF_PIXEL/1",
+      "PSF_PIXEL/2",
+      "PSF_PIXEL/3"
+    ],
+    "verifiedArchiveCopies": 2,
+    "stage": "DECam_S12_REAL_STAR_PROFILE_HOLDOUT",
+    "verificationSha256": "c4ce8f361d87054ce76c943e767ee96c815f99d8e3bbf4669fe8278ba78a235a",
+    "instrumentPsfQualified": false,
+    "outcomes": {
+      "NGC1365": {
+        "relativeSseFull": {
+          "count": 12,
+          "medianGaussian": 0.011867842946319741,
+          "medianMoffat": 0.006821228016590249,
+          "moffatWins": 12
+        },
+        "relativeSseOuter": {
+          "count": 12,
+          "medianGaussian": 0.09915769811407313,
+          "medianMoffat": 0.028861588952492342,
+          "moffatWins": 12
+        }
+      },
+      "M83": {
+        "relativeSseFull": {
+          "count": 12,
+          "medianGaussian": 0.4682711343029968,
+          "medianMoffat": 0.47224148713358644,
+          "moffatWins": 7
+        },
+        "relativeSseOuter": {
+          "count": 12,
+          "medianGaussian": 0.7838739745847956,
+          "medianMoffat": 0.7797822417620262,
+          "moffatWins": 10
+        }
+      }
+    }
+  },
+  "mars": {
+    "nativeTrialInThisIncrement": false,
+    "r4Admission": false
+  },
+  "production": {
+    "incompleteFamilies": 7,
+    "scientificClosures": 0
+  }
+}
