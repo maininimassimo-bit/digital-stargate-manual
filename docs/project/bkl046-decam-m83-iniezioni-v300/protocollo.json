@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_DECAM_S12_REAL_BACKGROUND_INJECTION_V1",
+  "spatialReportSha256": "c74d2216f11b66dbec94ad3a4da18cf029ceb0146056e5747d2167086e001fa6",
+  "positions": "For each complete S12 source in v299, place independent artificial sources at offsets (+24,0), (-24,0), (0,+24), (0,-24) detector pixels from the v298 dated Gaia center. Preserve the fractional pixel phase. Do not select offsets by observed brightness.",
+  "profiles": "Circular Gaussian sampled at pixel centers with FWHM 3 and 5 pixels, normalized to the exact noiseless weighted r5 aperture integral. Set the input aperture flux to the median original r5 flux across three visits for the source. Inject without new noise and estimate flux on copies in memory.",
+  "models": "Frozen v299 sigma-clipped constant, affine and quadratic primary annulus models. Reject a stamp when aperture/annulus has DQ or nonfinite values, or any injected aperture pixel is at or above the detector saturation cutoff. Retain all other stamps including negative recoveries.",
+  "endpoints": "On the common model-fit sample per field and FWHM, summarize median and nearest-rank p90 absolute fractional recovery error and nonpositive recoveries. For each profile and offset use complete positive recoveries only to quantify visit double differences of artificial source pairs. Report availability and targets from v299.",
+  "limits": "Unscreened local detector offsets may contain real structure and unrecognized sources. Gaussians and fixed input flux are diagnostic. This design does not isolate a cause per real source."
+}
