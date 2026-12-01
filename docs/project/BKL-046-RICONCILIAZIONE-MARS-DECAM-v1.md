@@ -146,3 +146,17 @@ Orion presenta tre contrasti validi su quattro osservazioni delle due coppie. La
 | BKL-046-MARS-DECAM-CONOSCENZA-v5-addendum.json | 6fbfddcc24c02b8fa61acbae139ab1fb951397516f134911d87272d088107f8a |
 
 La replica coincide byte per byte e il controllo sintetico verifica il profilo gaussiano di riferimento e il rifiuto dei pixel DQ. PixInsight è rimasto chiuso e le chiusure scientifiche restano a zero.
+
+#### Verifica del fondo affine tra 4 e 6 arcsec
+
+Il fondo affine è stimato nell'anello 7,5–9 arcsec e confrontato con una mediana costante sui pixel di ogni quadrante lasciato fuori dal fit. Il controllo sintetico recupera le ali di una gaussiana su un fondo inclinato con maschera asimmetrica e contaminanti nell'anello. Per le misure reali il fondo affine riduce l'errore assoluto mediano in 3 misure stellari su 7 in Orion e in 0 su 6 in M20. Il rapporto mediano fra gli errori affine e costante è rispettivamente 1,0016 e 1,0933.
+
+Sotto il modello affine due contrasti Orion conservano il segno al variare dei quadranti, uno negativo e uno positivo. In entrambi i casi l'errore predittivo non migliora per tutte e due le stelle. In M20 i tre intervalli comprendono zero. Gli intervalli descrivono la sensibilità al fondo e la misura riusa la stessa coppia M20. Il fondo affine rimane un controllo di sensibilità per PSF_PIXEL/3 e DIFFUSE_BACKGROUND/3. Le chiusure scientifiche restano a zero.
+
+| Artefatto verificato sullo storage H | SHA-256 |
+| --- | --- |
+| BKL046-DECam-PSF-fondo-affine-v1.zip | 985a04a387fc05f6b4c4bd32d23a1c56450fcf1a3d1d29e6adf9edac6e68b5f4 |
+| riscontro.json | 090ba645352a7a1b7e2f1868666dd7735719e845d7be3c45601360fa25f07da3 |
+| BKL-046-MARS-DECAM-CONOSCENZA-v6-addendum.json | bab05e5acd9f9bd320ec8e97699e2503fe8ab3f4925708d4fdb5404638496919 |
+
+La replica coincide byte per byte. PixInsight è rimasto chiuso.
