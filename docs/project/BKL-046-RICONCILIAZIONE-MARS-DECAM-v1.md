@@ -97,3 +97,11 @@ I due piani della qualifica console su DSG-Shared corrispondono alle impronte pr
 Il controllo di struttura produce materiale per la revisione. Serve la verifica indipendente della firma che vincola la cattura all'autorizzazione di chiusura prima di usare il selettore per l'iscrizione di produzione. La qualifica console usa una configurazione distinta dallo slot Gaia 221. Sul registro canonico non risultano acquisizioni per i due piani e l'ancora di produzione non è installata. PixInsight è rimasto chiuso.
 
 Archivio H `BKL046-MARS-DECam-Gaia-ponte-profilo-v1.zip`, SHA-256 `821819c9a4e186beb50d7bdc0a88115b30fd2c65da389e845c064cdc8045271c`.
+
+#### Verifica firmata delle catture console
+
+Il lettore storico riusa il verificatore dell'autorità del launcher e collega il soggetto revisionato, le firme ARB e RQ, l'iscrizione della distribuzione, il permesso operatore, il record di consumo e la firma della richiesta di chiusura. La richiesta lega l'impronta della prova che contiene classe Win32, cattura e identità della finestra. La rilettura confronta la prova di uscita e il permesso di rilascio con il registro canonico. Le date R4 consentono di verificare la compatibilità delle finestre temporali. Il momento esatto della chiusura rimane privo di attestazione.
+
+Due repliche con chiavi Ed25519 temporanee hanno verificato il caso valido e respinto dieci casi alterati. Il lettore integrato rifiuta l'ancora di produzione assente su DSG-Shared. Restano da verificare la lettura delle ACL con l'ancora installata e le catture reali dei due piani. Il selettore risultante è destinato alla revisione tecnica per lo slot Gaia 221. Il registro R4 non contiene acquisizioni per la qualifica console e PixInsight è rimasto chiuso.
+
+Archivio H `BKL046-MARS-DECam-Gaia-firma-profilo-v1.zip`, SHA-256 `f3f7428d2bece72c8f63c87551e2b53b994e922d593924981342126344a17d9f`.
