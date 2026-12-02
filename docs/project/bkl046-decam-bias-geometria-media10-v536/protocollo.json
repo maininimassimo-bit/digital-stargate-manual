@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_DECAM_S12_ARCHIVED_BIAS_MEAN10_ALIGNMENT_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "selection": "For each master, take 10 increasing indices evenly distributed from first to last among the previously verified catalogue matches in master HISTORY order. Indices are floor(i*(n-1)/9) for i=0..9. No substitute chosen from pixels.",
+  "method": "Require valid FITS CHECKSUM and DATASUM for every acquired HDU. Form one mean of the ten raw bias exposures per master using row-overscan-corrected active areas. Use the same signed Laplacian features, eight regions, four orientations and integer offsets as v535.",
+  "criterion": "The master has a registered geometry for the tested regions only if all eight choose dx=4, dy=4 without axis flips, achieve correlation at least 0.30 and margin at least 0.10. Preserve the previous single-frame and two-frame failures.",
+  "limits": "Raw exposures are listed contributors to each master. The test verifies spatial correspondence, not independent bias accuracy or the size of the additive contribution to calibrated images."
+}
