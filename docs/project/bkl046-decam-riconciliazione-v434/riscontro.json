@@ -1,0 +1,2233 @@
+{
+  "archivesVerified": 22,
+  "axes": [
+    {
+      "decamContribution": null,
+      "existingNextProof": "Freeze acquisition-level Bayer physical identity and compare same-pattern controls on independent cameras.",
+      "followupEvidenceVersions": [],
+      "id": "CFA_DITHER_DRIZZLE/1",
+      "scientificClosed": false,
+      "title": "Four Bayer patterns"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Join true dithers, registration residuals and native controls at the same scale on Bayer acquisitions.",
+      "followupEvidenceVersions": [],
+      "id": "CFA_DITHER_DRIZZLE/2",
+      "scientificClosed": false,
+      "title": "Subpixel dither diversity versus repeated identical offsets"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Complete the released 1719 paired cases and verify support geometry, weight and missing-pixel propagation before extending the domain.",
+      "followupEvidenceVersions": [],
+      "id": "CFA_DITHER_DRIZZLE/3",
+      "scientificClosed": false,
+      "title": "Coverage holes and varying weights"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Use a matched angular-scale native protocol with explicit comparison of the four patterns and registration conditions.",
+      "followupEvidenceVersions": [],
+      "id": "CFA_DITHER_DRIZZLE/4",
+      "scientificClosed": false,
+      "title": "Debayer/registration/drizzle alternatives at matched angular scale"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Measure diffuse contrast and absolute background separately on independent fields, retaining over-tolerance and undefined outcomes.",
+      "followupEvidenceVersions": [
+        306
+      ],
+      "followupRemaining": "Verify independent diffuse-support geometry with a frozen truth, uncertainty, and native replay.",
+      "id": "DIFFUSE_BACKGROUND/1",
+      "scientificClosed": false,
+      "title": "Analytic low-contrast filaments and broad diffuse components"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Use separately introduced additive and multiplicative terms with pre-defined support, boundary and detector calibration controls.",
+      "followupEvidenceVersions": [
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317
+      ],
+      "followupRemaining": "Separate additive background and physical gain on independent native data with detector calibration traceable across fields, and retain the held-out gain failure.",
+      "id": "DIFFUSE_BACKGROUND/2",
+      "scientificClosed": false,
+      "title": "Additive gradients and multiplicative sensitivity variation separately"
+    },
+    {
+      "decamContribution": {
+        "needed": "An independent field-edge protocol, known diffuse truth on fixed masks, and reproducible native measurements.",
+        "references": [
+          {
+            "archiveSha256": "6adcc750b5618a1dd839996bfa58634ecb687cae1d22a802ff2174b0b7cb10b0",
+            "commit": "e4f6aed0c6e839c9e58ca780a540dff12828cf67",
+            "knowledgePath": "docs/project/bkl046-decam-xp-contrasti-ccd-v297/conoscenza-v297.json",
+            "verificationSha256": "233d8b9b1fa58b329451ec447c80e985c3df2f9ddb1f9e94cb95db8202407511"
+          },
+          {
+            "archiveSha256": "cb47cb8dd27f909b0b39ae3de2b8f3ec0bc7de562c316925503ff899bb3a6527",
+            "commit": "508b3acc06e68246d74baaf7e12bc4beacdd8e3c",
+            "knowledgePath": "docs/project/bkl046-decam-m83-centratura-v298/conoscenza-v298.json",
+            "verificationSha256": "c20373458c4ea511a599bc37aa34e39f42f2e71111052a4b7ff25eb6ad701b01"
+          },
+          {
+            "archiveSha256": "b4443364b4e9cd6641884c6813bddbe7999bc35fd36631f26e7f69dd5d148b3e",
+            "commit": "1ceb57edd0c5e38dfca6056a71c503ede2801c41",
+            "knowledgePath": "docs/project/bkl046-decam-m83-fondo-spaziale-v299/conoscenza-v299.json",
+            "verificationSha256": "c74d2216f11b66dbec94ad3a4da18cf029ceb0146056e5747d2167086e001fa6"
+          },
+          {
+            "archiveSha256": "8b89691490f6dbee5cb921fc5971a4c846a3ff5ca30014f2f176a239a7deb2f3",
+            "commit": "7b3ae04c1b04bbf16676660327ee7ec1c7265c21",
+            "knowledgePath": "docs/project/bkl046-decam-m83-iniezioni-v300/conoscenza-v300.json",
+            "verificationSha256": "5e3bbfa49990c698604476e29849261931030cd27006bb7f37671480b1975864"
+          },
+          {
+            "archiveSha256": "7f7c318e7eb5ce187bd2ce9ab9263551cb04ca3d23589162f6b96d54e6644c2c",
+            "commit": "5a25e0181eed115722e5ff4add63c13cf722b6e2",
+            "knowledgePath": "docs/project/bkl046-decam-iniezioni-flusso-comune-v301/conoscenza-v301.json",
+            "verificationSha256": "2d141a720bcc408f432b0d4f44516e756e67a7a92a8461dc70c935bce5bdf664"
+          },
+          {
+            "archiveSha256": "1cb5b303fec85c0136cf315d5346ef5a41536a88902b593306afb47112a17cb0",
+            "commit": "430ffed699c265627fe440779b64eb2b653e2bd2",
+            "knowledgePath": "docs/project/bkl046-decam-astensione-v302/conoscenza-v302.json",
+            "verificationSha256": "1c257df9e7ac6ab66d501a6225e90f7d751fa9b5c7faa1b1f8094044aa66964a"
+          },
+          {
+            "archiveSha256": "d74eb24bc4f118bb4f6bc20689017aefe68db1aed72b088e45987041e9370fd6",
+            "commit": "0353385a268facc8905a8608ab27f31144a33b56",
+            "knowledgePath": "docs/project/bkl046-decam-trasferimento-soglia-v303/conoscenza-v303.json",
+            "verificationSha256": "b9a43b4477f8a500ab23b4be0de2a772741bc872f4c102b5b6895a6e9c558629"
+          }
+        ],
+        "verified": "Sensitivity of S12 aperture contrasts to background and centering, fixed real-pixel injections, failed weak-source abstention and an empirical limit that did not transfer.",
+        "versions": [
+          297,
+          298,
+          299,
+          300,
+          301,
+          302,
+          303
+        ]
+      },
+      "existingNextProof": "Measure background contamination and edge bias on fixed masks and controlled held-out fields.",
+      "followupEvidenceVersions": [
+        306,
+        307,
+        317
+      ],
+      "followupRemaining": "Replay edge and contaminated-sample cases natively on independent fields with a frozen reference and abstention bounds.",
+      "id": "DIFFUSE_BACKGROUND/3",
+      "scientificClosed": false,
+      "title": "Contaminated background samples and field edges"
+    },
+    {
+      "decamContribution": {
+        "needed": "Native channel mapping, admissible detector-specific measured passbands, common support and references spanning the required filters.",
+        "references": [
+          {
+            "archiveSha256": "7911c15c51daa1240288bc04bb02acb6bdf9eb10e5265f0016c3577427192fa0",
+            "commit": "c8a26d936b5ad46d61824b172d179b0416cadcc1",
+            "knowledgePath": "docs/project/bkl046-decam-gaia-v292/conoscenza-v292.json",
+            "verificationSha256": "a525061d5c1edbc364d70d5e74e5a4baacbdfc77a4554202095042b4f5793e29"
+          },
+          {
+            "archiveSha256": "17813da21379819b142616f73ad867cebd4a419134b5a1a37e202cdc078fdacf",
+            "commit": "51b59831787dfaa6c41743d22fdb48054a62fa43",
+            "knowledgePath": "docs/project/bkl046-decam-xp-v294/conoscenza-v294.json",
+            "verificationSha256": "1aabce42b4d3641fe608afb18a4ba7020e07c2b937ad58803d70b7ff61b1ac37"
+          },
+          {
+            "archiveSha256": "92bf8367152972ec057b6c3e156fb7caac7def5172ed7cf5e6e8ba6c39e7256c",
+            "commit": "afdec444cffb52075fdf28280fe676350b1b9811",
+            "knowledgePath": "docs/project/bkl046-decam-xp-sintesi-v295/conoscenza-v295.json",
+            "verificationSha256": "4ede3d037c491062c46ebc54e57cc02a21ca8126faa984514b0cf0ebdb2b43e5"
+          },
+          {
+            "archiveSha256": "d15a2d8c5451456555812ae875d23a7464fc427f6764d6117cc0bba34e2f7aac",
+            "commit": "d1d6c80e026f2d601441280a99d729e211d2c7b5",
+            "knowledgePath": "docs/project/bkl046-decam-xp-indipendenti-v296/conoscenza-v296.json",
+            "verificationSha256": "880115d10ce9dd797ce39f54ff648a5319b8cc960bada8310ae6c780d15e38c8"
+          }
+        ],
+        "verified": "Gaia association, continuous XP coverage and external DECam r relative comparison with the mean focal-plane passband.",
+        "versions": [
+          292,
+          294,
+          295,
+          296
+        ]
+      },
+      "existingNextProof": "Align native channel mappings to independently identified targets, measured passbands and common support.",
+      "followupEvidenceVersions": [],
+      "followupV434": {
+        "observation": "The g and r offsets differ. Matched reductions retain provenance distinctions; a local g offset helped with the held detector and same calibrated exposure.",
+        "remaining": "Native channel mapping, admissible detector-specific measured passbands, narrowband evidence, and absolute references on common support.",
+        "versions": [
+          392,
+          396,
+          397,
+          398,
+          400,
+          402,
+          405,
+          410,
+          411
+        ]
+      },
+      "id": "FILTER_COLOR/1",
+      "scientificClosed": false,
+      "title": "Broadband response and narrowband channel mappings"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Obtain admissible measured response bounds and paired unsaturated data at independent detector positions.",
+      "followupEvidenceVersions": [
+        340
+      ],
+      "followupRemaining": "Test nominal and perturbed measured detector/filter response curves over the required range, including night-specific transmission and sources beyond the XP overlap.",
+      "followupV434": {
+        "observation": "The lone matched Gaia XP spectrum did not explain the band contrast. DES and XP coverage did not provide an independent validation of the paired fields.",
+        "remaining": "Test independently measured passband/QE bounds and separate atmospheric transmission from header conventions.",
+        "versions": [
+          393,
+          394,
+          396
+        ]
+      },
+      "id": "FILTER_COLOR/2",
+      "scientificClosed": false,
+      "title": "Nominal versus perturbed filter/QE curves"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Fit band-specific PSF and background on independent controls and budget residual registration and response errors.",
+      "followupEvidenceVersions": [
+        323,
+        324,
+        325
+      ],
+      "followupRemaining": "Replicate multiband PSF/aperture results natively on matched angular support and frozen independent bands.",
+      "followupV434": {
+        "observation": "The contrast persisted over aperture radii. One fourth-field pair was disjoint; the next passed common geometry and was evaluated with the fixed aperture.",
+        "remaining": "Use matched angular support, band-specific PSF and background controls, and a native replay with independent calibrated data.",
+        "versions": [
+          395,
+          404,
+          407,
+          408,
+          409
+        ]
+      },
+      "id": "FILTER_COLOR/3",
+      "scientificClosed": false,
+      "title": "PSF mismatch between bands"
+    },
+    {
+      "decamContribution": {
+        "needed": "Independent matched multiband cases that separate chromatic source effects from background and instrumental differences.",
+        "references": [
+          {
+            "archiveSha256": "17813da21379819b142616f73ad867cebd4a419134b5a1a37e202cdc078fdacf",
+            "commit": "51b59831787dfaa6c41743d22fdb48054a62fa43",
+            "knowledgePath": "docs/project/bkl046-decam-xp-v294/conoscenza-v294.json",
+            "verificationSha256": "1aabce42b4d3641fe608afb18a4ba7020e07c2b937ad58803d70b7ff61b1ac37"
+          },
+          {
+            "archiveSha256": "92bf8367152972ec057b6c3e156fb7caac7def5172ed7cf5e6e8ba6c39e7256c",
+            "commit": "afdec444cffb52075fdf28280fe676350b1b9811",
+            "knowledgePath": "docs/project/bkl046-decam-xp-sintesi-v295/conoscenza-v295.json",
+            "verificationSha256": "4ede3d037c491062c46ebc54e57cc02a21ca8126faa984514b0cf0ebdb2b43e5"
+          },
+          {
+            "archiveSha256": "d15a2d8c5451456555812ae875d23a7464fc427f6764d6117cc0bba34e2f7aac",
+            "commit": "d1d6c80e026f2d601441280a99d729e211d2c7b5",
+            "knowledgePath": "docs/project/bkl046-decam-xp-indipendenti-v296/conoscenza-v296.json",
+            "verificationSha256": "880115d10ce9dd797ce39f54ff648a5319b8cc960bada8310ae6c780d15e38c8"
+          },
+          {
+            "archiveSha256": "6adcc750b5618a1dd839996bfa58634ecb687cae1d22a802ff2174b0b7cb10b0",
+            "commit": "e4f6aed0c6e839c9e58ca780a540dff12828cf67",
+            "knowledgePath": "docs/project/bkl046-decam-xp-contrasti-ccd-v297/conoscenza-v297.json",
+            "verificationSha256": "233d8b9b1fa58b329451ec447c80e985c3df2f9ddb1f9e94cb95db8202407511"
+          },
+          {
+            "archiveSha256": "b4443364b4e9cd6641884c6813bddbe7999bc35fd36631f26e7f69dd5d148b3e",
+            "commit": "1ceb57edd0c5e38dfca6056a71c503ede2801c41",
+            "knowledgePath": "docs/project/bkl046-decam-m83-fondo-spaziale-v299/conoscenza-v299.json",
+            "verificationSha256": "c74d2216f11b66dbec94ad3a4da18cf029ceb0146056e5747d2167086e001fa6"
+          },
+          {
+            "archiveSha256": "7f7c318e7eb5ce187bd2ce9ab9263551cb04ca3d23589162f6b96d54e6644c2c",
+            "commit": "5a25e0181eed115722e5ff4add63c13cf722b6e2",
+            "knowledgePath": "docs/project/bkl046-decam-iniezioni-flusso-comune-v301/conoscenza-v301.json",
+            "verificationSha256": "2d141a720bcc408f432b0d4f44516e756e67a7a92a8461dc70c935bce5bdf664"
+          }
+        ],
+        "verified": "Single-band comparisons with real stellar spectra and field-dependent sensitivity. Same-CCD visit differencing excludes Gaia XP and per-CCD scalar gain as sufficient explanations of M83 drift.",
+        "versions": [
+          294,
+          295,
+          296,
+          297,
+          299,
+          301
+        ]
+      },
+      "existingNextProof": "Resolve repeated source identity, common calibration and spectral conventions before treating cohorts as independent.",
+      "followupEvidenceVersions": [
+        326,
+        327,
+        328,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340
+      ],
+      "followupRemaining": "Use independent fields and separated instrument/calibration factors, additional qualified exposures, and a native replay. Preserve the failed cross-field offset transfer.",
+      "followupV434": {
+        "observation": "Cross-field transfer failed on qualified NGC5128. Same-exposure g-only correction helped all held CCDs on the available four fields and in both brightness halves. Conditional r still worsened one held fold.",
+        "remaining": "Freeze a test on untouched fields and independent catalogue, control source spectra and background, and validate on the admitted native workflow.",
+        "versions": [
+          392,
+          393,
+          394,
+          399,
+          400,
+          401,
+          402,
+          403,
+          405,
+          406,
+          409,
+          410,
+          411,
+          412,
+          433
+        ]
+      },
+      "id": "FILTER_COLOR/4",
+      "scientificClosed": false,
+      "title": "Background and stellar spectral variation"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Fit measured gain and read-noise regimes on monitored inputs, then compare native responses under the frozen noise model.",
+      "followupEvidenceVersions": [],
+      "id": "NOISE_FLUX/1",
+      "scientificClosed": false,
+      "title": "Poisson-dominated, read-noise-dominated and mixed regimes"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Use measured exposure and detector sensitivity fields, with uncertainty independent of the synthetic strata.",
+      "followupEvidenceVersions": [],
+      "id": "NOISE_FLUX/2",
+      "scientificClosed": false,
+      "title": "Spatially varying exposure/noise"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Use released paired measurements to separate build effects, then test the conditional covariance model on independent realizations.",
+      "followupEvidenceVersions": [],
+      "id": "NOISE_FLUX/3",
+      "scientificClosed": false,
+      "title": "Independent and resampled correlated noise"
+    },
+    {
+      "decamContribution": {
+        "needed": "Independent well-sampled and undersampled Gaussian and Moffat profiles with calibrated reference uncertainty and a native replay.",
+        "references": [
+          {
+            "archiveSha256": "e7e23eac17b4bebf7970ad36e521ea5a7efc20c62165c87af4e085be5a977fc6",
+            "commit": "8ea7d12cb57cc8afb476009cf3f34eeda7f9ccda",
+            "knowledgePath": "docs/project/bkl046-decam-ripetibilita-v293/conoscenza-v293.json",
+            "verificationSha256": "6eee555bd25b438667b14f2b54fd00d6cec8e9acc00a78e71950c347bdef95ba"
+          },
+          {
+            "archiveSha256": "cb47cb8dd27f909b0b39ae3de2b8f3ec0bc7de562c316925503ff899bb3a6527",
+            "commit": "508b3acc06e68246d74baaf7e12bc4beacdd8e3c",
+            "knowledgePath": "docs/project/bkl046-decam-m83-centratura-v298/conoscenza-v298.json",
+            "verificationSha256": "c20373458c4ea511a599bc37aa34e39f42f2e71111052a4b7ff25eb6ad701b01"
+          },
+          {
+            "archiveSha256": "8b89691490f6dbee5cb921fc5971a4c846a3ff5ca30014f2f176a239a7deb2f3",
+            "commit": "7b3ae04c1b04bbf16676660327ee7ec1c7265c21",
+            "knowledgePath": "docs/project/bkl046-decam-m83-iniezioni-v300/conoscenza-v300.json",
+            "verificationSha256": "5e3bbfa49990c698604476e29849261931030cd27006bb7f37671480b1975864"
+          },
+          {
+            "archiveSha256": "7f7c318e7eb5ce187bd2ce9ab9263551cb04ca3d23589162f6b96d54e6644c2c",
+            "commit": "5a25e0181eed115722e5ff4add63c13cf722b6e2",
+            "knowledgePath": "docs/project/bkl046-decam-iniezioni-flusso-comune-v301/conoscenza-v301.json",
+            "verificationSha256": "2d141a720bcc408f432b0d4f44516e756e67a7a92a8461dc70c935bce5bdf664"
+          }
+        ],
+        "verified": "Aperture and centering sensitivity plus two fixed Gaussian widths in real nearby pixels.",
+        "versions": [
+          293,
+          298,
+          300,
+          301
+        ]
+      },
+      "existingNextProof": "Compare sampled and undersampled profiles on independent fields with uncertainty in the reference apertures.",
+      "followupEvidenceVersions": [
+        318,
+        319,
+        320,
+        321,
+        322
+      ],
+      "followupRemaining": "Replicate the Gaussian and Moffat comparisons natively with measurement uncertainty and pixel integration across sampling regimes.",
+      "id": "PSF_PIXEL/1",
+      "scientificClosed": false,
+      "title": "Well sampled through undersampled Gaussian and Moffat profiles"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Validate held-out orientation and phase effects without counting correlated structural variants as independent.",
+      "followupEvidenceVersions": [
+        318,
+        319,
+        320,
+        321,
+        322
+      ],
+      "followupRemaining": "Qualify ellipticity, orientation and phase jointly under a holdout independent of translation and exposure.",
+      "id": "PSF_PIXEL/2",
+      "scientificClosed": false,
+      "title": "Ellipticity, orientation and subpixel phase"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Measure independent spatial and chromatic PSF fields with matched sampling and known reference uncertainty.",
+      "followupEvidenceVersions": [
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325
+      ],
+      "followupRemaining": "Validate chromatic and spatial PSF natively on separate fields and compare common angular support, with uncertainty.",
+      "id": "PSF_PIXEL/3",
+      "scientificClosed": false,
+      "title": "Spatially variable PSF and chromatic widths"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Discriminate common bias from compatible centers on independent blends referenced to known truth.",
+      "followupEvidenceVersions": [],
+      "id": "PSF_PIXEL/4",
+      "scientificClosed": false,
+      "title": "Isolated versus confused point sources"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Measure physical onset and post-limit response across monitored dose levels with paired darks.",
+      "followupEvidenceVersions": [],
+      "id": "SATURATION_BLEND/1",
+      "scientificClosed": false,
+      "title": "Unsaturated, detector-saturated and near-limit cores"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Qualify recovery on held-out close pairs and extended-plus-point overlaps with known separations.",
+      "followupEvidenceVersions": [],
+      "id": "SATURATION_BLEND/2",
+      "scientificClosed": false,
+      "title": "Close pairs and extended-plus-point overlap"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Recover paired full RAW exposures at common operating points and validate channel-dependent clipping provenance.",
+      "followupEvidenceVersions": [],
+      "id": "SATURATION_BLEND/3",
+      "scientificClosed": false,
+      "title": "Channel-dependent saturation"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Freeze adaptive mask and boundary controls, then measure false or merged structures on independent fields.",
+      "followupEvidenceVersions": [],
+      "id": "SATURATION_BLEND/4",
+      "scientificClosed": false,
+      "title": "Mask transition and recomposition cases"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Compare the same immutable input under the approved software and knowledge versions with a frozen decision trace.",
+      "followupEvidenceVersions": [],
+      "id": "VERSION_BACKEND/1",
+      "scientificClosed": false,
+      "title": "Knowledge versions on one exact input"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Qualify a single adapter delta for the exact reviewed VM runtime and isolate it from model, input and environment changes.",
+      "followupEvidenceVersions": [],
+      "id": "VERSION_BACKEND/2",
+      "scientificClosed": false,
+      "title": "Model or adapter changes as separate experiments"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Freeze independent units, blinded references, multiplicity and stopping before assessing stochastic outcomes.",
+      "followupEvidenceVersions": [],
+      "id": "VERSION_BACKEND/3",
+      "scientificClosed": false,
+      "title": "Repeated stochastic decision outcomes"
+    }
+  ],
+  "ownerCriteria": [
+    {
+      "criterion": "Intero dominio Digital StarGate / PixInsight + IA documentato dal repository e dai requisiti autorevoli, senza riduzione al solo lavoro gi\u00e0 eseguito.",
+      "decamContribution": null,
+      "existingRemaining": "Completare le aree prive di risultati semantici e verificare la copertura del dominio riaperto.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_01",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Conoscenza semantica dei processi e delle relative applicazioni, parametri, prerequisiti, ordine dei workflow, diramazioni, maschere, checkpoint e regole decisionali per l'IA.",
+      "decamContribution": null,
+      "existingRemaining": "Verificare per processo ingressi, parametri, ordine, diramazioni, maschere e decisioni con riferimenti comportamentali.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_02",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Copertura esplicita dei4920requisiti, sette famiglie scientifiche e25assi: risultati, criteri, stato effettivo e limiti con evidenze corrispondenti alla portata delle affermazioni.",
+      "decamContribution": "Links four axes to scoped evidence. The entire requirement corpus has not been newly reviewed.",
+      "existingRemaining": "Agganciare a tutti i criteri sia l'evidenza pertinente sia i limiti. Sette famiglie e 25 assi restano aperti.",
+      "followupPartial": "Links the 29 verified increments to their criterion axes in the existing inventory.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_03",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Versioni di software/moduli/modelli e dominio applicabile delle verifiche; separazione tra dati reali, simulazioni, controlli, compatibilit\u00e0 tecnica e validazione scientifica.",
+      "decamContribution": "Separates measured FITS, injected Gaussians and offline-only inference.",
+      "existingRemaining": "Verificare i vincoli di versione e il dominio di applicazione per tutte le famiglie, comprese le prove native richieste.",
+      "followupPartial": "Distinguishes offline empirical and synthetic results, archived detector products and unrun native checks.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_04",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Risultati verificati, fallimenti, correzioni, prove respinte e limiti scientifici; nessuna trasformazione automatica di lettura, inventario o processo riuscito in validazione.",
+      "decamContribution": "Preserves field disagreement, failed screening and rejected inference.",
+      "existingRemaining": "Consolidare esiti positivi, negativi e correzioni per criterio. Le verifiche parziali restano tali.",
+      "followupPartial": "Carries negative gain and cross-field transfer outcomes into the coverage record.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_05",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Provenienza, impronte e riferimenti alle evidenze immutabili, distinguendo contenuto della conoscenza da dati binari e archivi di supporto.",
+      "decamContribution": "Pins the immutable per-version evidence chain and verified archival reports.",
+      "existingRemaining": "Verificare la risoluzione delle dipendenze e delle impronte anche dalla destinazione di consegna.",
+      "followupPartial": "Correlates exact GitHub knowledge bytes and H archive SHA-256 per increment.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_06",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Gli incrementi intermedi non sostituiscono il file finale.",
+      "decamContribution": null,
+      "existingRemaining": "Costruire la baseline finale soltanto quando supera i criteri. L'indice rimane intermedio.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_07",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Un inventario di file o una raccolta di rimandi agli archivi non costituisce da sola la conoscenza completa richiesta.",
+      "decamContribution": null,
+      "existingRemaining": "Verificare che la conoscenza consolidata contenga la logica utilizzabile oltre ai riferimenti.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_08",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Non attestare completamento finale in presenza di requisiti mancanti, non verificati o ancora incompleti.",
+      "decamContribution": null,
+      "existingRemaining": "Accettare la baseline finale solo a valle del riscontro dei criteri ancora aperti.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_09",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Conservare le versioni precedenti e tutti i vincoli su portale, master, installazione, migrazione e M27.",
+      "decamContribution": null,
+      "existingRemaining": "Verificare i vincoli e la conservazione su tutta la baseline finale e sullo storico consegnato.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_10",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "File di conoscenza finale e tutte le versioni storiche.",
+      "decamContribution": null,
+      "existingRemaining": "Trasferire la baseline finale e verificare il recupero delle versioni storiche dalla destinazione autorizzata.",
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_01",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Documentazione, requisiti, protocolli, script e logica di funzionamento della conoscenza e delle decisioni PixInsight/IA.",
+      "decamContribution": "Verifies public protocols, code and reports for this increment range.",
+      "existingRemaining": "Rileggere da GitHub i contenuti effettivi della documentazione, dei protocolli e degli script con la loro logica.",
+      "followupPartial": "Verifies the 29 published scope records at their exact commits.",
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_02",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Test, evidenze, risultati, ricevute, verifiche, fallimenti, prove respinte e correzioni, senza cancellazioni dello storico.",
+      "decamContribution": "Verifies published negative outcomes and analysis decisions for the selected range.",
+      "existingRemaining": "Dimostrare disponibilit\u00e0 remota degli esiti originali, compresi rifiuti, fallimenti e correzioni.",
+      "followupPartial": "Links the published negative outcomes and controls in those scope records.",
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_03",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Archivi, consegne e tutti gli artefatti del lavoro Codex, con inventario completo e riferimenti alle rispettive dipendenze.",
+      "decamContribution": null,
+      "existingRemaining": "Completare il riscontro degli artefatti e delle dipendenze per la consegna effettiva.",
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_04",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Inventario completo con percorso storico, identificatore remoto, dimensione, SHA256, ruolo, versione e dipendenze di ogni artefatto.",
+      "decamContribution": null,
+      "existingRemaining": "Verificare oggetto remoto, dimensione, SHA-256, versione, ruolo e dipendenze per gli artefatti consegnati.",
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_05",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Contenuti effettivamente disponibili su GitHub: un manifest che rimanda soltanto ai file locali non soddisfa il passaggio completo.",
+      "decamContribution": null,
+      "existingRemaining": "Ottenere una decisione sulla destinazione e sul perimetro dei contenuti misti. Verificare i byte remoti.",
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_06",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Verifica delle copie remote mediante riscaricamento o altra verifica equivalente documentata delle impronte e delle dimensioni; per archivi eventualmente suddivisi verificare anche la ricostruzione esatta.",
+      "decamContribution": "Verifies published file readback for the selected range. Archives were verified on local storage.",
+      "existingRemaining": "Riscaricare da remoto e verificare dimensioni e impronte, inclusa la ricostruzione degli archivi divisi.",
+      "followupPartial": "Compares repository knowledge bytes with local snapshots and verifies the H copies separately.",
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_07",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Verifica di recupero dello storico e di almeno i percorsi di riproduzione richiesti dai protocolli, mantenendo esplicite le dipendenze esterne.",
+      "decamContribution": null,
+      "existingRemaining": "Riprodurre da una copia nuova i protocolli richiesti e recuperare storico e dipendenze.",
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_08",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Documentazione tecnica della struttura della conoscenza, dei criteri decisionali, delle regole di aggiornamento e della tracciabilit\u00e0 requisito\u2192protocollo\u2192test\u2192risultato\u2192decisione.",
+      "decamContribution": "Adds exact axis-to-evidence links with remaining conditions.",
+      "existingRemaining": "Verificare il collegamento requisito, protocollo, prova, esito e decisione nell'intera baseline.",
+      "followupPartial": "Links the 29 published increments back to axis-level remaining requirements.",
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_09",
+      "status": "NOT_YET_SATISFIED"
+    }
+  ],
+  "priorSha256": "b48649f6f5bdab13303e1798d7d307b4f390438fe87665e228887ff5013512bb",
+  "readbacks": [
+    {
+      "archiveBytes": 15174,
+      "archiveName": "BKL046-DECam-SkyMapper-doppia-banda-v392.zip",
+      "archiveSha256": "6e26e2a5eb3d1dae52f90532938bcb53a602b688a5833268733b9eb51a101523",
+      "commit": "fe8c811b2810bfbfad685a33c02c0c0e99f85d80",
+      "files": [
+        {
+          "bytes": 1491,
+          "path": "docs/project/bkl046-decam-skymapper-doppia-banda-v392/protocollo.json",
+          "sha256": "e1581f72a379bf5d5777ff8d6b04082cd7b96873e561e8f243c34481f1ddffaf"
+        },
+        {
+          "bytes": 7505,
+          "path": "docs/project/bkl046-decam-skymapper-doppia-banda-v392/verifica.py",
+          "sha256": "cea9bee546974143df2078d0f04ea2641680c2fcb9de9e2fca7d4926f71fb34b"
+        },
+        {
+          "bytes": 1088,
+          "path": "docs/project/bkl046-decam-skymapper-doppia-banda-v392/NGC1291.adql",
+          "sha256": "21bb0671c2a88dfd6a48fc7d5170ea3be267cd81f6bff48f569a7cf0faeae19a"
+        },
+        {
+          "bytes": 8582,
+          "path": "docs/project/bkl046-decam-skymapper-doppia-banda-v392/NGC1291.vot",
+          "sha256": "c6e42c632c17333dec95ccd34aa0e9797bfa0ec33510cefd98e7e7dc7e5f5b19"
+        },
+        {
+          "bytes": 1088,
+          "path": "docs/project/bkl046-decam-skymapper-doppia-banda-v392/NGC253.adql",
+          "sha256": "50c17bf58af94f960114b1c9276da8028ca89d633c71d1ddc3449fcf237da302"
+        },
+        {
+          "bytes": 8545,
+          "path": "docs/project/bkl046-decam-skymapper-doppia-banda-v392/NGC253.vot",
+          "sha256": "e049ffeb31e12fdc81ac3191e3dcd2023cc4c52698676c5b7b3fa2351d0c8eee"
+        },
+        {
+          "bytes": 6997,
+          "path": "docs/project/bkl046-decam-skymapper-doppia-banda-v392/riscontro.json",
+          "sha256": "a91b0c60b1cb9d7e951a30613103be25aaf607c9d4b52a547a5f1ccc15426704"
+        },
+        {
+          "bytes": 6997,
+          "path": "docs/project/bkl046-decam-skymapper-doppia-banda-v392/replica.json",
+          "sha256": "a91b0c60b1cb9d7e951a30613103be25aaf607c9d4b52a547a5f1ccc15426704"
+        },
+        {
+          "bytes": 1202,
+          "path": "docs/project/bkl046-decam-skymapper-doppia-banda-v392/README.md",
+          "sha256": "3ef8446f9591806c81a35cfd2d0c2b4d9c8c496a26694bc1412ea58a3c5b5be0"
+        },
+        {
+          "bytes": 1011,
+          "path": "docs/project/bkl046-decam-skymapper-doppia-banda-v392/conoscenza-v392.json",
+          "sha256": "eb9748f1024603b62dae16cb9a86d298b7efc5e9610f25e8a0f532e753529a7f"
+        }
+      ],
+      "version": 392
+    },
+    {
+      "archiveBytes": 9608,
+      "archiveName": "BKL046-DECam-SkyMapper-XP-color-v393.zip",
+      "archiveSha256": "ffe7b6ee7e986062587abedd6424d18d72950ebd78017d9b1b6f83c396b97855",
+      "commit": "377b7cd51d8c0c7efbfaebe6f4874d201a47fb7d",
+      "files": [
+        {
+          "bytes": 1462,
+          "path": "docs/project/bkl046-decam-skymapper-xp-color-v393/protocollo.json",
+          "sha256": "9eee890927110001de8f4e2a564c84e8bd3b06193d30e38bafaf0bd95abc1bae"
+        },
+        {
+          "bytes": 5126,
+          "path": "docs/project/bkl046-decam-skymapper-xp-color-v393/verifica.py",
+          "sha256": "570ab84f700cf66eda7b691b4a80db017c1358163cab74034bc921eac862b462"
+        },
+        {
+          "bytes": 10813,
+          "path": "docs/project/bkl046-decam-skymapper-xp-color-v393/skymapper-r.vot",
+          "sha256": "10e5fa0b4ae2c63a3d208ba15c51f8a23ae64efde7f675892f844f3734c99b87"
+        },
+        {
+          "bytes": 4834,
+          "path": "docs/project/bkl046-decam-skymapper-xp-color-v393/riscontro.json",
+          "sha256": "9bdf6dcfc21860eeb205df005ca6ccea1e7a1c993a25f5ad37cee2be10b2efc8"
+        },
+        {
+          "bytes": 4834,
+          "path": "docs/project/bkl046-decam-skymapper-xp-color-v393/replica.json",
+          "sha256": "9bdf6dcfc21860eeb205df005ca6ccea1e7a1c993a25f5ad37cee2be10b2efc8"
+        },
+        {
+          "bytes": 1327,
+          "path": "docs/project/bkl046-decam-skymapper-xp-color-v393/README.md",
+          "sha256": "9f9bcad716043a409848f8b27613abc044522ccf792abef9ee24b0ef55707761"
+        },
+        {
+          "bytes": 753,
+          "path": "docs/project/bkl046-decam-skymapper-xp-color-v393/conoscenza-v393.json",
+          "sha256": "c742f977c8fc8db4bdb7aa443113bdfa4d53c4ddce53113130b85aa18042e0a3"
+        }
+      ],
+      "version": 393
+    },
+    {
+      "archiveBytes": 39549,
+      "archiveName": "BKL046-DECam-DES-controllo-v394.zip",
+      "archiveSha256": "a4105b48be07cf8e63c98d10a220a06cbaf992ee3b89cc6b7478ca12b50ed03e",
+      "commit": "b7381a3047389753b3b453e4c05e34ff3dbc6438",
+      "files": [
+        {
+          "bytes": 963,
+          "path": "docs/project/bkl046-decam-des-controllo-v394/protocollo.json",
+          "sha256": "9aa44cf7abcb9573022e43c082959b87551af32a4e24259e8d71b235350402d0"
+        },
+        {
+          "bytes": 1127,
+          "path": "docs/project/bkl046-decam-des-controllo-v394/protocollo-cds.json",
+          "sha256": "4af2a0b851718adc7916e926bcddd3d2f5bf5f7268eac5983fc58c20bd100f1b"
+        },
+        {
+          "bytes": 1134,
+          "path": "docs/project/bkl046-decam-des-controllo-v394/protocollo-coni.json",
+          "sha256": "c80b78c97766f6c08e8c9345012b12078e6d95fe4fd72e6dbd4bbf3729a035c2"
+        },
+        {
+          "bytes": 6123,
+          "path": "docs/project/bkl046-decam-des-controllo-v394/verifica.py",
+          "sha256": "4ebfa4fd3d15b6d9361ca2904594a6aa5f9f4c7181850bb0137d48af475d7fb6"
+        },
+        {
+          "bytes": 6321,
+          "path": "docs/project/bkl046-decam-des-controllo-v394/verifica-cds.py",
+          "sha256": "4ed6eb2dd62421e98492e58a83ccef30349e9f99d073ec0ea329cdd3c96cdaf1"
+        },
+        {
+          "bytes": 6097,
+          "path": "docs/project/bkl046-decam-des-controllo-v394/verifica-coni.py",
+          "sha256": "bcba1b2972d36139859fedb5e56fe6db225c21b9f67d6fc4d81345b55a0b3462"
+        },
+        {
+          "bytes": 1075,
+          "path": "docs/project/bkl046-decam-des-controllo-v394/riscontro.json",
+          "sha256": "776725ac69241d87a1369b5b03bc8e1fabca42e1a24c6cef4e46a54d4f373325"
+        },
+        {
+          "bytes": 1067,
+          "path": "docs/project/bkl046-decam-des-controllo-v394/riscontro-cds.json",
+          "sha256": "377a30477e03b536f2af3ba07f0b209887026ddf1a5e49666e15ad0f962f0f05"
+        },
+        {
+          "bytes": 3369,
+          "path": "docs/project/bkl046-decam-des-controllo-v394/riscontro-coni.json",
+          "sha256": "ca21f28e653063142ea424fa6b903f1b3016db5a40900aa709242cd0695cb644"
+        },
+        {
+          "bytes": 3369,
+          "path": "docs/project/bkl046-decam-des-controllo-v394/replica-coni.json",
+          "sha256": "ca21f28e653063142ea424fa6b903f1b3016db5a40900aa709242cd0695cb644"
+        },
+        {
+          "bytes": 1329,
+          "path": "docs/project/bkl046-decam-des-controllo-v394/README.md",
+          "sha256": "54121ab1d7a8a698a3a53cfa7662276df62977b864b519598b86e4406e7a17c3"
+        },
+        {
+          "bytes": 1221,
+          "path": "docs/project/bkl046-decam-des-controllo-v394/conoscenza-v394.json",
+          "sha256": "9cb42ee37ab92aa79e60936aa897d2f28f27c0b23bcd09971db6f23228495fdb"
+        }
+      ],
+      "version": 394
+    },
+    {
+      "archiveBytes": 17319,
+      "archiveName": "BKL046-DECam-apertura-estesa-v395.zip",
+      "archiveSha256": "c09e2edc32d9d13de2896e6b83851515b7bb0fd9ade8c4532c86c0ce95c5f535",
+      "commit": "09a7e75ce555bb353b2da801ce26b20852660175",
+      "files": [
+        {
+          "bytes": 1345,
+          "path": "docs/project/bkl046-decam-apertura-estesa-v395/protocollo.json",
+          "sha256": "0c2b3328ca19e7668e76fb17b48b41b55f335eb7f1521fa2e869f2805608e732"
+        },
+        {
+          "bytes": 7006,
+          "path": "docs/project/bkl046-decam-apertura-estesa-v395/verifica.py",
+          "sha256": "01fcc69571d49ef76db3f22ce10b1fb9188f7205ef7e2943c415d4519fba321f"
+        },
+        {
+          "bytes": 37435,
+          "path": "docs/project/bkl046-decam-apertura-estesa-v395/riscontro-definitivo.json",
+          "sha256": "df7e1e3d846c20e975a6e7291c772497513a2fc8cdbf40789f9fd1e7c427d1f7"
+        },
+        {
+          "bytes": 37435,
+          "path": "docs/project/bkl046-decam-apertura-estesa-v395/replica-definitiva.json",
+          "sha256": "df7e1e3d846c20e975a6e7291c772497513a2fc8cdbf40789f9fd1e7c427d1f7"
+        },
+        {
+          "bytes": 1145,
+          "path": "docs/project/bkl046-decam-apertura-estesa-v395/README.md",
+          "sha256": "2dbe3707d863745aa858a5e95d6382d470252dd638d8ff1066c048b98d9088dc"
+        },
+        {
+          "bytes": 669,
+          "path": "docs/project/bkl046-decam-apertura-estesa-v395/conoscenza-v395.json",
+          "sha256": "d3c7a9cf9a065a61d109638309a1a3423b634a1e4cfb85a6d1f6a7a7c4be6cb2"
+        }
+      ],
+      "version": 395
+    },
+    {
+      "archiveBytes": 7011,
+      "archiveName": "BKL046-DECam-normalizzazione-v396.zip",
+      "archiveSha256": "497567b39579a6bb8a64d6cdf3b27890878b81eb1ae681f76e9820f116a1db97",
+      "commit": "7b480fe140879bb289825a3b9f8b2e22e760756c",
+      "files": [
+        {
+          "bytes": 1202,
+          "path": "docs/project/bkl046-decam-normalizzazione-v396/protocollo.json",
+          "sha256": "740c21d93fad4c226cae9571d38901c2af88437de08847af232dea00ecae9563"
+        },
+        {
+          "bytes": 3895,
+          "path": "docs/project/bkl046-decam-normalizzazione-v396/verifica.py",
+          "sha256": "582c53349b2929e3bf56b7ecbaffde9769ddae2726d2154ae871f8ee999d9c17"
+        },
+        {
+          "bytes": 5977,
+          "path": "docs/project/bkl046-decam-normalizzazione-v396/riscontro.json",
+          "sha256": "4947fd444bc9bcb85b83a3eb24b8cd1f3b92bf929f316f1709664773f8368da7"
+        },
+        {
+          "bytes": 5977,
+          "path": "docs/project/bkl046-decam-normalizzazione-v396/replica.json",
+          "sha256": "4947fd444bc9bcb85b83a3eb24b8cd1f3b92bf929f316f1709664773f8368da7"
+        },
+        {
+          "bytes": 1209,
+          "path": "docs/project/bkl046-decam-normalizzazione-v396/README.md",
+          "sha256": "6bd84ec5d7de0f9b78063339efc87d7ffc14c470386624156201ba9d332867e7"
+        },
+        {
+          "bytes": 653,
+          "path": "docs/project/bkl046-decam-normalizzazione-v396/conoscenza-v396.json",
+          "sha256": "927b4ce0dd4ff25ab8cf99d178f9062b1c317293425ab6cfb5f2045d2763860f"
+        }
+      ],
+      "version": 396
+    },
+    {
+      "archiveBytes": 20843319,
+      "archiveName": "BKL046-DECam-riduzioni-stessa-posa-v397.zip",
+      "archiveSha256": "0abc7dbcb3b5dbe0548084dde0701716e94342249a3db412821f49f797f0f6fd",
+      "commit": "c598bdf3547ddaada8858acd0e3c0a65a4daad52",
+      "files": [
+        {
+          "bytes": 883,
+          "path": "docs/project/bkl046-decam-riduzioni-stessa-posa-v397/protocollo.json",
+          "sha256": "9195d816060e5c9b258547009ae28d0f49860af5ac7e3a0d4ffcc6e8fd51ac3f"
+        },
+        {
+          "bytes": 6571,
+          "path": "docs/project/bkl046-decam-riduzioni-stessa-posa-v397/verifica.py",
+          "sha256": "751521db47fd8c9a420e5ca230d7edd64b81619c02cbb094b469c133389b1013"
+        },
+        {
+          "bytes": 9249,
+          "path": "docs/project/bkl046-decam-riduzioni-stessa-posa-v397/riscontro-definitivo.json",
+          "sha256": "cef6bca0a797e0c32e82e6517f449f6edb52032193a098fec7e2fe2cc82f1df3"
+        },
+        {
+          "bytes": 9249,
+          "path": "docs/project/bkl046-decam-riduzioni-stessa-posa-v397/replica-definitiva.json",
+          "sha256": "cef6bca0a797e0c32e82e6517f449f6edb52032193a098fec7e2fe2cc82f1df3"
+        },
+        {
+          "bytes": 1016,
+          "path": "docs/project/bkl046-decam-riduzioni-stessa-posa-v397/README.md",
+          "sha256": "ba60b78e483870fe859dddcc0f487c86525b5a237c9da0d8984a749a63ed130e"
+        },
+        {
+          "bytes": 672,
+          "path": "docs/project/bkl046-decam-riduzioni-stessa-posa-v397/conoscenza-v397.json",
+          "sha256": "e5817bc566b322777b61ec47b5620a3f62c83878ea5f283130b23c02d5e75e9a"
+        }
+      ],
+      "version": 397
+    },
+    {
+      "archiveBytes": 102688,
+      "archiveName": "BKL046-DECam-riduzioni-flussi-v398.zip",
+      "archiveSha256": "994085d6455b603a6adefb48554789b559038ea20c356c5cc5373342893e80e6",
+      "commit": "4aa0d7cf6f1819ffc2096d6b94c3e255bbf0525b",
+      "files": [
+        {
+          "bytes": 1537,
+          "path": "docs/project/bkl046-decam-riduzioni-flussi-v398/protocollo.json",
+          "sha256": "ea497f1c330aedf8618c603e2d3cc0a5b0356de1f0253ac3234ad5c651185496"
+        },
+        {
+          "bytes": 7966,
+          "path": "docs/project/bkl046-decam-riduzioni-flussi-v398/verifica.py",
+          "sha256": "2c73de698ad8fb76e713e8d639f35808cc899ae801425416f3e564782fa29374"
+        },
+        {
+          "bytes": 9598,
+          "path": "docs/project/bkl046-decam-riduzioni-flussi-v398/riscontro.json",
+          "sha256": "78c9d078c919febba0782ef1eaac7d47154b26c1b3e51ee69d4d7dc7c4a0705d"
+        },
+        {
+          "bytes": 9598,
+          "path": "docs/project/bkl046-decam-riduzioni-flussi-v398/replica.json",
+          "sha256": "78c9d078c919febba0782ef1eaac7d47154b26c1b3e51ee69d4d7dc7c4a0705d"
+        },
+        {
+          "bytes": 1135,
+          "path": "docs/project/bkl046-decam-riduzioni-flussi-v398/README.md",
+          "sha256": "c0066afd342cd355a7842c337809e85caac2b83be1214baa4ed835bfedbe82d6"
+        },
+        {
+          "bytes": 646,
+          "path": "docs/project/bkl046-decam-riduzioni-flussi-v398/conoscenza-v398.json",
+          "sha256": "3278ba94de9c65f3b876f11cd142e3389e02dd8b98d8ff12ad3208565f2147cf"
+        }
+      ],
+      "version": 398
+    },
+    {
+      "archiveBytes": 13045,
+      "archiveName": "BKL046-DECam-SkyMapper-tenuta-v399.zip",
+      "archiveSha256": "5a73e31d081b664cc22069e81cb66a2a6e9b080f703e49f1fa74189484d18d32",
+      "commit": "fff9ae769a255b6fed179446638be0e2733d85a5",
+      "files": [
+        {
+          "bytes": 1659,
+          "path": "docs/project/bkl046-decam-skymapper-tenuta-v399/protocollo.json",
+          "sha256": "58816fa30b396b444478d7d3eade90f1a704508f828e004fb17595f92e998ce9"
+        },
+        {
+          "bytes": 7706,
+          "path": "docs/project/bkl046-decam-skymapper-tenuta-v399/verifica.py",
+          "sha256": "b4d9ad07328eedf9c0f9afefb46e949be523aef206b4aaa80210b5c26ef0d0fa"
+        },
+        {
+          "bytes": 1088,
+          "path": "docs/project/bkl046-decam-skymapper-tenuta-v399/NGC1291.adql",
+          "sha256": "1ba13148ee7370123a52bc65cd2147ebf14853ccd0a47b5b6d6b422cf442bf14"
+        },
+        {
+          "bytes": 8597,
+          "path": "docs/project/bkl046-decam-skymapper-tenuta-v399/NGC1291.vot",
+          "sha256": "c47ba7824dcf4a4bab9a04dadd1fdc99c547af11db45f75236328442a858c589"
+        },
+        {
+          "bytes": 476,
+          "path": "docs/project/bkl046-decam-skymapper-tenuta-v399/NGC253.adql",
+          "sha256": "1c7cd87659e0d4e23d9ef991ba93a77f342572c62536605891b207ad0bb672e1"
+        },
+        {
+          "bytes": 6337,
+          "path": "docs/project/bkl046-decam-skymapper-tenuta-v399/NGC253.vot",
+          "sha256": "9885231b483093019a2b8f63b962761f87c34b698f9839a0cd0c816c393e6b5d"
+        },
+        {
+          "bytes": 3190,
+          "path": "docs/project/bkl046-decam-skymapper-tenuta-v399/riscontro.json",
+          "sha256": "57a03ae7e46d9c7ded98620bbf966fe93102779217682d361a13e6fe6c3fb812"
+        },
+        {
+          "bytes": 3190,
+          "path": "docs/project/bkl046-decam-skymapper-tenuta-v399/replica.json",
+          "sha256": "57a03ae7e46d9c7ded98620bbf966fe93102779217682d361a13e6fe6c3fb812"
+        },
+        {
+          "bytes": 1001,
+          "path": "docs/project/bkl046-decam-skymapper-tenuta-v399/README.md",
+          "sha256": "da07d315b19815f4f91d83d55cf73074f50c8bf43051362de27d7df3d63adf45"
+        },
+        {
+          "bytes": 993,
+          "path": "docs/project/bkl046-decam-skymapper-tenuta-v399/conoscenza-v399.json",
+          "sha256": "8ab583a9808fbfc1a820cd15a19fc8ed98ec31e2922798270b9568c3ba6ab6f8"
+        }
+      ],
+      "version": 399
+    },
+    {
+      "archiveBytes": 18797,
+      "archiveName": "BKL046-DECam-SkyMapper-coorte-estesa-v400.zip",
+      "archiveSha256": "6b8703aa071957f947b36a2ac42069a7682309353c996d18252668d745bcb09f",
+      "commit": "a152ea22140d6083e132e32ea17e696986ff41fa",
+      "files": [
+        {
+          "bytes": 1599,
+          "path": "docs/project/bkl046-decam-skymapper-coorte-estesa-v400/protocollo.json",
+          "sha256": "ed372d4757634c9826a3dda888d382a80ee9313fbd1aee89dba14b415e56be9b"
+        },
+        {
+          "bytes": 9262,
+          "path": "docs/project/bkl046-decam-skymapper-coorte-estesa-v400/verifica.py",
+          "sha256": "742d16a12febfd8bb5b08a56f088c826c40f689c3881b6a88197080a6fe9c897"
+        },
+        {
+          "bytes": 660,
+          "path": "docs/project/bkl046-decam-skymapper-coorte-estesa-v400/NGC1291.adql",
+          "sha256": "6499b33063bec37df5392cfa27cb9f9baa1791e2f75cd087bf30a76c7d5838c8"
+        },
+        {
+          "bytes": 8079,
+          "path": "docs/project/bkl046-decam-skymapper-coorte-estesa-v400/NGC1291.vot",
+          "sha256": "45ad0c9001e2b3f89c761fcd7c489d61ebfefeb68d28fc1c9606cf8f183d7559"
+        },
+        {
+          "bytes": 660,
+          "path": "docs/project/bkl046-decam-skymapper-coorte-estesa-v400/NGC253.adql",
+          "sha256": "b07f5cd3b106b19fd2d19ce0ea080c2c4fee6c29a5345cd352877b511c755d10"
+        },
+        {
+          "bytes": 11650,
+          "path": "docs/project/bkl046-decam-skymapper-coorte-estesa-v400/NGC253.vot",
+          "sha256": "21a81232c4ef925e7b2e7a026b02607e344384f5fb0bc871f1f65100713df1a7"
+        },
+        {
+          "bytes": 12994,
+          "path": "docs/project/bkl046-decam-skymapper-coorte-estesa-v400/riscontro.json",
+          "sha256": "b2b4012b1805cb4f798e13837ce0b34c6de1f8cd296131b3edd21c42ae675bd0"
+        },
+        {
+          "bytes": 12994,
+          "path": "docs/project/bkl046-decam-skymapper-coorte-estesa-v400/replica.json",
+          "sha256": "b2b4012b1805cb4f798e13837ce0b34c6de1f8cd296131b3edd21c42ae675bd0"
+        },
+        {
+          "bytes": 1321,
+          "path": "docs/project/bkl046-decam-skymapper-coorte-estesa-v400/README.md",
+          "sha256": "0c381f78af852232fb18439c0a6a346f9a9709b52fab23db5c8d4a7963b978f3"
+        },
+        {
+          "bytes": 1035,
+          "path": "docs/project/bkl046-decam-skymapper-coorte-estesa-v400/conoscenza-v400.json",
+          "sha256": "10e23bd2f9d006c2070fba92aa7843bec147a488e324fe4928d5985b10983c75"
+        }
+      ],
+      "version": 400
+    },
+    {
+      "archiveBytes": 7836,
+      "archiveName": "BKL046-DECam-SkyMapper-trasferimento-v401.zip",
+      "archiveSha256": "49f6bf55a3b5fbfe9a183dea232386868d4dd014863461f9c0f3807b992d7cc1",
+      "commit": "7e2ce31b70cf18a3dc9248662c63257fc0ca7568",
+      "files": [
+        {
+          "bytes": 1396,
+          "path": "docs/project/bkl046-decam-skymapper-trasferimento-v401/protocollo.json",
+          "sha256": "dc25abe925b26c04dbd14554dbf489975e686ed0856673b97695ea990fdc8fb5"
+        },
+        {
+          "bytes": 4426,
+          "path": "docs/project/bkl046-decam-skymapper-trasferimento-v401/verifica.py",
+          "sha256": "54b68ec6c1f0990f2a9f2decd51b44a5175a5426e90df2263a720d8c0fcbeb15"
+        },
+        {
+          "bytes": 10238,
+          "path": "docs/project/bkl046-decam-skymapper-trasferimento-v401/riscontro.json",
+          "sha256": "5844a868cd67c0f918c96df7187a11ee8151f77f42a13375986744ada2d806be"
+        },
+        {
+          "bytes": 10238,
+          "path": "docs/project/bkl046-decam-skymapper-trasferimento-v401/replica.json",
+          "sha256": "5844a868cd67c0f918c96df7187a11ee8151f77f42a13375986744ada2d806be"
+        },
+        {
+          "bytes": 1930,
+          "path": "docs/project/bkl046-decam-skymapper-trasferimento-v401/README.md",
+          "sha256": "1b6cd7b4aba3ba4ddc49c840fa09795e36a7ed36d8e1a33996614875ee658655"
+        },
+        {
+          "bytes": 676,
+          "path": "docs/project/bkl046-decam-skymapper-trasferimento-v401/conoscenza-v401.json",
+          "sha256": "0043417fb608301d7cef600b7a129f4c33b233a6e7c5650fe8f6d1ffa8f5efb5"
+        }
+      ],
+      "version": 401
+    },
+    {
+      "archiveBytes": 7312,
+      "archiveName": "BKL046-DECam-SkyMapper-trasferimento-header-v402.zip",
+      "archiveSha256": "81949e8c587289449ab2f71987f2d0381120ddb58b2b68681def85731dd8c33e",
+      "commit": "f94ef935617768b1248e83745efbaa255e109f73",
+      "files": [
+        {
+          "bytes": 1177,
+          "path": "docs/project/bkl046-decam-skymapper-trasferimento-header-v402/protocollo.json",
+          "sha256": "9432d8cdfa9e4ded107d0be8f99feb1a1850f6f952addfbf2ab225ef28f0d90a"
+        },
+        {
+          "bytes": 4253,
+          "path": "docs/project/bkl046-decam-skymapper-trasferimento-header-v402/verifica.py",
+          "sha256": "7891073443d6d252366f714e94d27a75d11fa28dfe63f6b10df247638cccefe1"
+        },
+        {
+          "bytes": 8549,
+          "path": "docs/project/bkl046-decam-skymapper-trasferimento-header-v402/riscontro.json",
+          "sha256": "f0630c13c7754332234594566fd141c9f96fbbc1965a968b7ac84f528bfd5abe"
+        },
+        {
+          "bytes": 8549,
+          "path": "docs/project/bkl046-decam-skymapper-trasferimento-header-v402/replica.json",
+          "sha256": "f0630c13c7754332234594566fd141c9f96fbbc1965a968b7ac84f528bfd5abe"
+        },
+        {
+          "bytes": 1914,
+          "path": "docs/project/bkl046-decam-skymapper-trasferimento-header-v402/README.md",
+          "sha256": "460df3bae9ff2fd1f28fd8824a318f2daf165a39ad0fdc018e35c078267c0f0f"
+        },
+        {
+          "bytes": 660,
+          "path": "docs/project/bkl046-decam-skymapper-trasferimento-header-v402/conoscenza-v402.json",
+          "sha256": "30c0168f9f89c619e40a742d88b95350b2abf3f0fbd6671f66b9c2e9a6c0805a"
+        }
+      ],
+      "version": 402
+    },
+    {
+      "archiveBytes": 49772,
+      "archiveName": "BKL046-DECam-coppie-campi-esterni-v403.zip",
+      "archiveSha256": "7333983227cc51f0d6ae82b5ac501d62fd51a371f4f84826f643eacb101651b4",
+      "commit": "b696b6852a91613a977261d436068967a588c598",
+      "files": [
+        {
+          "bytes": 21888,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_140715_225255.reply.json",
+          "sha256": "2f466cad502fbe9949426e68782b19021f1c9c88cf78a6cfe80747b6b4ad04fe"
+        },
+        {
+          "bytes": 738,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_140715_225255.request.json",
+          "sha256": "d2e2fa11c711e53e663182e7b0640ef4532def6f7a8afb753b8d8983eb9a5e6a"
+        },
+        {
+          "bytes": 21886,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_140715_225601.reply.json",
+          "sha256": "e2e4b0bfd1b141e253d9356bb7f4fff8b429d77380cc2134962a347ad2a1d457"
+        },
+        {
+          "bytes": 736,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_140715_225601.request.json",
+          "sha256": "24c2bdf27be6217e3e57355b732e31397165bb94c8a2f54db81166e235d81704"
+        },
+        {
+          "bytes": 21888,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_140715_225826.reply.json",
+          "sha256": "89664bbb1c4a400133d1dc089f6b7f1823251101436c5a210d273e5db93a1305"
+        },
+        {
+          "bytes": 738,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_140715_225826.request.json",
+          "sha256": "787040833a19a86d9b1c5fee5fb43e8d8b645a9d99278be6fd65eee9d831d12d"
+        },
+        {
+          "bytes": 39340,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_230105_021035.reply.json",
+          "sha256": "945f50709ce0696625487536f44e48ab55b4b89fc00d11d6a615e0bbe35b8594"
+        },
+        {
+          "bytes": 730,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_230105_021035.request.json",
+          "sha256": "d38c786766a579e3c69e76c6392133447b8a77256fa5fee8e5a3364fda69231e"
+        },
+        {
+          "bytes": 24452,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_230105_021159-dqmask.reply.json",
+          "sha256": "8d58f2e80fbf0b73a8cec54750f96c8c6d573649a8d042c3b474e38567cc8432"
+        },
+        {
+          "bytes": 337,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_230105_021159-dqmask.request.json",
+          "sha256": "698b8e98aab5666e0a4186bab3e474579ddb21b107914debca70041d074a7d19"
+        },
+        {
+          "bytes": 39055,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_230105_021159-image.reply.json",
+          "sha256": "2a5ebcb99200167455b59172b5ec475d164150d207040d440c337ea5ecca20b9"
+        },
+        {
+          "bytes": 477,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_230105_021159-image.request.json",
+          "sha256": "927d5757f79cf22f8f7041cbdac17c1dbef5bcadb1df46f9ba804800b461208b"
+        },
+        {
+          "bytes": 39246,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_230108_013439.reply.json",
+          "sha256": "e7ed3d3b8828373c6bb83ab27fac79ee0a51b3646ab7f86a8c0a2dd612a6eccc"
+        },
+        {
+          "bytes": 738,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_230108_013439.request.json",
+          "sha256": "bc26ff6b870b9244ced32453f9db7b91533d18eb0c1a66503730594d1430b626"
+        },
+        {
+          "bytes": 24452,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_230108_013604-dqmask.reply.json",
+          "sha256": "bcd5228d54a2dab7d714962c30958c486aab58ac795c0803533f4a95f4c1d93c"
+        },
+        {
+          "bytes": 337,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_230108_013604-dqmask.request.json",
+          "sha256": "a6c4a1baa137de321084b0c90faa85ae7a82332d516218a2b561445c4a528959"
+        },
+        {
+          "bytes": 38994,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_230108_013604-image.reply.json",
+          "sha256": "2e6fdc1783e828d3bc6b80a654764f4b230d444a5ae3a766524afe5885e6530e"
+        },
+        {
+          "bytes": 477,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_230108_013604-image.request.json",
+          "sha256": "cabf5f8b40b47350eb935abd338f4d1d6a53fd12d4c3bec227b6c43241496794"
+        },
+        {
+          "bytes": 39348,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_230129_034118.reply.json",
+          "sha256": "ea00484d3d77287ed19d0a502c92e0d8c7388ff4ecf60069954f54c4f8a490e9"
+        },
+        {
+          "bytes": 738,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_230129_034118.request.json",
+          "sha256": "31ba46adc246b0679d110a929bd102b3842a48949fb7da16096dd07bbe0e5a89"
+        },
+        {
+          "bytes": 24452,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_230129_034243-dqmask.reply.json",
+          "sha256": "92304a673453df9ba04304ea9f233f39737c0a76ed10217d4d376fa0dc5c92ae"
+        },
+        {
+          "bytes": 337,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_230129_034243-dqmask.request.json",
+          "sha256": "15503ef979938ad3559019495638e5fd5ebcb9740c719d43e6f3de7823751a6b"
+        },
+        {
+          "bytes": 39116,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_230129_034243-image.reply.json",
+          "sha256": "007af7d0370353644f68a1dec3bd99d9325e1860d083f0f109bed8659b50746c"
+        },
+        {
+          "bytes": 477,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/c4d_230129_034243-image.request.json",
+          "sha256": "3f8a6c3243b834b200bbbe170a3b27b054f93a80702e59dbfd16354badddf5ff"
+        },
+        {
+          "bytes": 5811,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/cerca.py",
+          "sha256": "0bb699052d4cdf2f0236ea56dd81f4f203717f691dfc9fb2ed3ceadd682fac26"
+        },
+        {
+          "bytes": 1007,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/protocollo.json",
+          "sha256": "a6ac4294a6dcadb29feae497b5456fc5c37bdeca29146718ff2e8aa587ae1c54"
+        },
+        {
+          "bytes": 1521,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/README.md",
+          "sha256": "38775b3c8bcb54d663aa20055bfada557c159c36f1f9b1f1428e53593f25ab42"
+        },
+        {
+          "bytes": 29967,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/replica-hdu.json",
+          "sha256": "b481c73f055dec1c2b8a50901e871722faf322ad4c36579672db0ce55016e7c0"
+        },
+        {
+          "bytes": 43384,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/replica.json",
+          "sha256": "f0a020f2c13d1a461ad9f8bc2c6648b9982d32218aa68b96350cbce1184df09f"
+        },
+        {
+          "bytes": 29967,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/riscontro-hdu.json",
+          "sha256": "b481c73f055dec1c2b8a50901e871722faf322ad4c36579672db0ce55016e7c0"
+        },
+        {
+          "bytes": 43384,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/riscontro.json",
+          "sha256": "f0a020f2c13d1a461ad9f8bc2c6648b9982d32218aa68b96350cbce1184df09f"
+        },
+        {
+          "bytes": 3797,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/verifica-hdu.py",
+          "sha256": "373fff3daaa865516e40f9059d3b994c09ffa173fa3533541dea1fbfe7e389be"
+        },
+        {
+          "bytes": 3574,
+          "path": "docs/project/bkl046-decam-coppie-campi-esterni-v403/conoscenza-v403.json",
+          "sha256": "cb5cf73883879225549135790cbd35826d52f88a7d21ebf732331b1da5eda428"
+        }
+      ],
+      "version": 403
+    },
+    {
+      "archiveBytes": 9925,
+      "archiveName": "BKL046-DECam-NGC1365-FITS-v404-evidenze.zip",
+      "archiveSha256": "92eab166f6c2354a08129f64f646c7833d27419a3545bb30613c1e853d54dd3f",
+      "commit": "6b4ec19a3c447e1e00640a497261d0049d3cf930",
+      "files": [
+        {
+          "bytes": 980,
+          "path": "docs/project/bkl046-decam-ngc1365-fits-v404/protocollo.json",
+          "sha256": "dec515c61b4bcd81d53748890b58078d740f874126fb833d3459dc7c3a8b7c74"
+        },
+        {
+          "bytes": 8175,
+          "path": "docs/project/bkl046-decam-ngc1365-fits-v404/acquisisci.py",
+          "sha256": "143458be18e54d76f8c6a085190264a6fdc54e46dcd7bff22e0119b13c7e717e"
+        },
+        {
+          "bytes": 27752,
+          "path": "docs/project/bkl046-decam-ngc1365-fits-v404/riscontro.json",
+          "sha256": "44d0da8952a8927930c9e8133bfcf2528b09667c09fd68d1d740db23533d22ea"
+        },
+        {
+          "bytes": 27752,
+          "path": "docs/project/bkl046-decam-ngc1365-fits-v404/replica.json",
+          "sha256": "44d0da8952a8927930c9e8133bfcf2528b09667c09fd68d1d740db23533d22ea"
+        },
+        {
+          "bytes": 1433,
+          "path": "docs/project/bkl046-decam-ngc1365-fits-v404/README.md",
+          "sha256": "c60ad15dfda6797338457b300bc4a1bbbacadba98991ff3874843010386adb28"
+        },
+        {
+          "bytes": 663,
+          "path": "docs/project/bkl046-decam-ngc1365-fits-v404/conoscenza-v404.json",
+          "sha256": "330c70edb8ef3f75a7db803374815dfa686beb24f033004a0c7f1e1748a38814"
+        }
+      ],
+      "version": 404
+    },
+    {
+      "archiveBytes": 54402,
+      "archiveName": "BKL046-DECam-NGC1365-SkyMapper-v405.zip",
+      "archiveSha256": "1a414a7e203423998c61ba23147d888effa580880e6290780843ad1a4085b3e5",
+      "commit": "3c7b2b05ecb23f06c3b06dbe1258d171fad96fa6",
+      "files": [
+        {
+          "bytes": 660,
+          "path": "docs/project/bkl046-decam-ngc1365-skymapper-v405/N12.adql",
+          "sha256": "1c28eb02c1731b6eb2754c36c71aff721026a180669fa73bc87c1be61fe6f435"
+        },
+        {
+          "bytes": 13556,
+          "path": "docs/project/bkl046-decam-ngc1365-skymapper-v405/N12.vot",
+          "sha256": "a6509a56b40c70cfcb68e23318287e40f9b094820d5437fa5c2ff2c24dffa4e0"
+        },
+        {
+          "bytes": 660,
+          "path": "docs/project/bkl046-decam-ngc1365-skymapper-v405/N4.adql",
+          "sha256": "b04810a9ab7a8e157713d64b54cec74643bddfd22d29194236b76cfb6a33c44a"
+        },
+        {
+          "bytes": 18237,
+          "path": "docs/project/bkl046-decam-ngc1365-skymapper-v405/N4.vot",
+          "sha256": "f69c33ceb35f4569b6803ed33b5c4e762c8651aac5fbee343bb6346664ee35a0"
+        },
+        {
+          "bytes": 1719,
+          "path": "docs/project/bkl046-decam-ngc1365-skymapper-v405/protocollo.json",
+          "sha256": "d7fb253763a6dbfd2bf51676f1c88511516c9c8f35b43e6e5f4a41a349ae21dd"
+        },
+        {
+          "bytes": 1814,
+          "path": "docs/project/bkl046-decam-ngc1365-skymapper-v405/README.md",
+          "sha256": "dae8b2f4ab1bcfdbbf1a92db23c5aff1cf9b8a1b357ece4b3d4d7a664c14b916"
+        },
+        {
+          "bytes": 377560,
+          "path": "docs/project/bkl046-decam-ngc1365-skymapper-v405/replica.json",
+          "sha256": "fe0fd32d6179cf63b66da0dc819f3b6ac32871a2bf89b3e89e82725a03326bd4"
+        },
+        {
+          "bytes": 377560,
+          "path": "docs/project/bkl046-decam-ngc1365-skymapper-v405/riscontro.json",
+          "sha256": "fe0fd32d6179cf63b66da0dc819f3b6ac32871a2bf89b3e89e82725a03326bd4"
+        },
+        {
+          "bytes": 660,
+          "path": "docs/project/bkl046-decam-ngc1365-skymapper-v405/S12.adql",
+          "sha256": "b33ebc92c4317700ef80ee1f1b7e36aa2a76f1ad09aa8a4fc494c9c3fa42cbcb"
+        },
+        {
+          "bytes": 19321,
+          "path": "docs/project/bkl046-decam-ngc1365-skymapper-v405/S12.vot",
+          "sha256": "3913eac227b2b1c85289cc803eaedc7548204b9e53f80ca6d531835d009ef2db"
+        },
+        {
+          "bytes": 660,
+          "path": "docs/project/bkl046-decam-ngc1365-skymapper-v405/S4.adql",
+          "sha256": "ac5ce19cbbf555f6bfc9da895c4b1815160218055e8087397f818ec7da150211"
+        },
+        {
+          "bytes": 15497,
+          "path": "docs/project/bkl046-decam-ngc1365-skymapper-v405/S4.vot",
+          "sha256": "e8d1b351803aa65dae94246fc3cd02977a2f87d5a7b6babc12eba42f649cf2ae"
+        },
+        {
+          "bytes": 12683,
+          "path": "docs/project/bkl046-decam-ngc1365-skymapper-v405/verifica.py",
+          "sha256": "78ec899d9374229d27d1751005b90c1f98fdbfe06a370800306a82118a60d77d"
+        },
+        {
+          "bytes": 1336,
+          "path": "docs/project/bkl046-decam-ngc1365-skymapper-v405/conoscenza-v405.json",
+          "sha256": "95410eb2695c22f95de02a0f64d79844d9425f7c170a7991877a22e2f378978d"
+        }
+      ],
+      "version": 405
+    },
+    {
+      "archiveBytes": 16470,
+      "archiveName": "BKL046-DECam-NGC1365-residui-CCD-v406.zip",
+      "archiveSha256": "4977f805bd915e712c924cf7f861d995b6cf71b193c48b95cdb09ddd418a2063",
+      "commit": "ee46e8a626ac9e1cdc399f8b17ebfa27ebffde44",
+      "files": [
+        {
+          "bytes": 801,
+          "path": "docs/project/bkl046-decam-ngc1365-residui-ccd-v406/protocollo.json",
+          "sha256": "d78da98227ec8770aebdd75b3403542b265c91a521b01924e736fd84f1037232"
+        },
+        {
+          "bytes": 4258,
+          "path": "docs/project/bkl046-decam-ngc1365-residui-ccd-v406/verifica.py",
+          "sha256": "019db9141f7c47c7f6f3f34399bc8b35516dd337702807f1a1c89feb57ca9665"
+        },
+        {
+          "bytes": 58033,
+          "path": "docs/project/bkl046-decam-ngc1365-residui-ccd-v406/riscontro.json",
+          "sha256": "d760fb31f2397486f5a5c9cfe6694e7ea72667dc808beb5aecdd1681f9a2d56f"
+        },
+        {
+          "bytes": 58033,
+          "path": "docs/project/bkl046-decam-ngc1365-residui-ccd-v406/replica.json",
+          "sha256": "d760fb31f2397486f5a5c9cfe6694e7ea72667dc808beb5aecdd1681f9a2d56f"
+        },
+        {
+          "bytes": 1535,
+          "path": "docs/project/bkl046-decam-ngc1365-residui-ccd-v406/README.md",
+          "sha256": "36e68b086ef7fa9d033808baea857ef14b3b4979dc147ed11bca77b7be3ec89c"
+        },
+        {
+          "bytes": 654,
+          "path": "docs/project/bkl046-decam-ngc1365-residui-ccd-v406/conoscenza-v406.json",
+          "sha256": "27b13d99c1734e1a268d3467b54ce7f9caf69c879d9ec49a1febf6756b2785cd"
+        }
+      ],
+      "version": 406
+    },
+    {
+      "archiveBytes": 54775,
+      "archiveName": "BKL046-DECam-quarto-campo-v407.zip",
+      "archiveSha256": "e05872c6e27d31e8dca2128a505d769428147dc92750eb0e803671dc1d059971",
+      "commit": "b3f0a421229b13e56cd12bd48bd84adb2a8f08a3",
+      "files": [
+        {
+          "bytes": 7195,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_141118_042736.reply.json",
+          "sha256": "c1a5021519f5ccf11bd41388b6ce9fb5b81f7762eae5e57769a531aa641116ba"
+        },
+        {
+          "bytes": 734,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_141118_042736.request.json",
+          "sha256": "d8b6c64ffd3e2f9fb5828c7f1820eb11a3a3d7b39c5c64cb3abbad7d6e34b7ed"
+        },
+        {
+          "bytes": 7215,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_150817_081812.reply.json",
+          "sha256": "dc398f1cc25410b4eef0fbb74993cf2283e3961533fa961b307987a66d853c01"
+        },
+        {
+          "bytes": 736,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_150817_081812.request.json",
+          "sha256": "2b4041c21709f0934dad02cc09887418d0f2ae511911b04a05eadfb7fe49a50b"
+        },
+        {
+          "bytes": 18923,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_150824_065930.reply.json",
+          "sha256": "63471fb50e91c88897392a3b120317a58b23fa09f447fb782b49e759e9ce6a10"
+        },
+        {
+          "bytes": 736,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_150824_065930.request.json",
+          "sha256": "261a74dc310f32fa3f013b900d7f188b106f3bc3d3fa7fc1932668b2edd73e52"
+        },
+        {
+          "bytes": 18765,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_161003_041252.reply.json",
+          "sha256": "900a08498249a4152bc1c27c32a477102e7fd6a68527ff1f5cbce2be77af7cf9"
+        },
+        {
+          "bytes": 734,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_161003_041252.request.json",
+          "sha256": "3a63c439bb46cd70e4cac233ebb31f068a0f77753683869a0508eb1d833d13ae"
+        },
+        {
+          "bytes": 24208,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_094142-dqmask.reply.json",
+          "sha256": "610b0edc50a11dccfaf94c761ea23c0b7fa4f35184a99e225a9a487abdc19de8"
+        },
+        {
+          "bytes": 337,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_094142-dqmask.request.json",
+          "sha256": "0795cfaafe78ae0f498bb37f9a41a02f96197b35333c5c5780c03d4d039a48d3"
+        },
+        {
+          "bytes": 38933,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_094142-image.reply.json",
+          "sha256": "7b82d8a5b3a5ef1899d4a4597cfce925adacf616645259f3c206497bcc464db9"
+        },
+        {
+          "bytes": 477,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_094142-image.request.json",
+          "sha256": "6d766c8e7036316c124a7bc4eecbf11d7ad17ef5c544f0b733884c4295e9a296"
+        },
+        {
+          "bytes": 24208,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_094410-dqmask.reply.json",
+          "sha256": "0a8461422c407beda803d598647e7fa3fa252bfa9e85aff5a4660c7bc10ba1a7"
+        },
+        {
+          "bytes": 337,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_094410-dqmask.request.json",
+          "sha256": "e748b3de4b864ce0b620be389b90aed1442c25b068287a0041a8e5ea000b23f1"
+        },
+        {
+          "bytes": 38933,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_094410-image.reply.json",
+          "sha256": "4d3943d0761773140fb0a544dd58fa856963cbc09c3ca6996602f4025cb6a3c4"
+        },
+        {
+          "bytes": 477,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_094410-image.request.json",
+          "sha256": "18fea2dda1ccec2f03541f5d96325851d3c737ff9a557e8281ae8c94469dd418"
+        },
+        {
+          "bytes": 39216,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_094410.reply.json",
+          "sha256": "3a7d3a9707b1aae414d38ca6825501f7695a3a47a5bb426d48fc8ab2da65c192"
+        },
+        {
+          "bytes": 738,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_094410.request.json",
+          "sha256": "0a75928122d50bc6a8b08f7c983a7ebe205afdfe9c65ddd42fcd242c6583ac38"
+        },
+        {
+          "bytes": 27610,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_094639.reply.json",
+          "sha256": "ec2ba7c3a916375a287f073c441b8666d475e9cb2526d01f9f6e86310974dc79"
+        },
+        {
+          "bytes": 738,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_094639.request.json",
+          "sha256": "f9892a848ae1cc837506281bcae1e4363b0d60faa3109feeb76c08e6ee41e71a"
+        },
+        {
+          "bytes": 36307,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_095406.reply.json",
+          "sha256": "0394dc87f087a235e33df8cb9bc39b5c0010b3b0edfd800314eb5a1b15105c7c"
+        },
+        {
+          "bytes": 738,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_095406.request.json",
+          "sha256": "b11236e7b41cae27de97a73fd9acbe19c44e12341cd23d857a2344f6cbf9d0ca"
+        },
+        {
+          "bytes": 18865,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_095635.reply.json",
+          "sha256": "6adf1c6ca786755746d5f78ff6999a19df9ad6be39e292f3f2200650f4da09f1"
+        },
+        {
+          "bytes": 738,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_095635.request.json",
+          "sha256": "d0ffa384e962680ca2df812ea00f7b0794594fab4b1924a0792944722ed4a858"
+        },
+        {
+          "bytes": 24635,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_100401.reply.json",
+          "sha256": "0cb8e04b75d5b0a3e93d6b80d844c3ec8c02e7772b1772fcc7bbfe3e2a6f3ed0"
+        },
+        {
+          "bytes": 738,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_100401.request.json",
+          "sha256": "fd2e2b4b8dc40327a01f91c87d397beb29ed25c4a00e07c9bca22e208223d8cb"
+        },
+        {
+          "bytes": 15944,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_100629.reply.json",
+          "sha256": "bacb988a4d2b78ccaf6fc93315480a63375f34106f2a8658f69fa604d5f6c75b"
+        },
+        {
+          "bytes": 738,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_180407_100629.request.json",
+          "sha256": "be302a3842542e9da2c819535ded7f74059d70f4f31a05477f1597a2f3101470"
+        },
+        {
+          "bytes": 4266,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_230417_062351.reply.json",
+          "sha256": "8cd4a69923689dae9c1167f42c6d04a5982ccd2977f03aa021b6d8e248119635"
+        },
+        {
+          "bytes": 738,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/c4d_230417_062351.request.json",
+          "sha256": "63aa6b7111370569458447369edaaadb49070c2dc418fc4acc4c10d3642513fe"
+        },
+        {
+          "bytes": 3065,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/cerca.py",
+          "sha256": "1bdc70fd738eb6e3959cb0a92f81d1d90e4d8e99c42a399fc4df395019465414"
+        },
+        {
+          "bytes": 1468,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/protocollo-prova-g.json",
+          "sha256": "969eba03e8a65ca1d3d12175b0a78ac6b79fa880b8631ad5b88089930c850701"
+        },
+        {
+          "bytes": 1036,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/protocollo.json",
+          "sha256": "d2317492046ade013af0e0ae67ceb6a6de4e2347cbc340e23fe834d84dcd970d"
+        },
+        {
+          "bytes": 1422,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/README.md",
+          "sha256": "e838216baff998deedacb1237f36842ae9979d34b44f7d295dab5125aa3f8b40"
+        },
+        {
+          "bytes": 11407,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/replica-hdu.json",
+          "sha256": "ef1aa0fbceebbdd09c9c2961926d6b7ae032438c0469bdf65f97ee7c679cba3c"
+        },
+        {
+          "bytes": 75735,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/replica.json",
+          "sha256": "c85cc6d98520170ea76eebdafe22eedb86cf08a15f6287d4239700b0d3f610ec"
+        },
+        {
+          "bytes": 11407,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/riscontro-hdu.json",
+          "sha256": "ef1aa0fbceebbdd09c9c2961926d6b7ae032438c0469bdf65f97ee7c679cba3c"
+        },
+        {
+          "bytes": 75735,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/riscontro.json",
+          "sha256": "c85cc6d98520170ea76eebdafe22eedb86cf08a15f6287d4239700b0d3f610ec"
+        },
+        {
+          "bytes": 3200,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/verifica-hdu.py",
+          "sha256": "c4218d5d6032cf24150d8f3535e751570a79639b497ac226800b9b77052020d8"
+        },
+        {
+          "bytes": 4278,
+          "path": "docs/project/bkl046-decam-quarto-campo-v407/conoscenza-v407.json",
+          "sha256": "287c31a865dabc8e6cf7410b2c1ee8caeb0f685995134cd7202bde09172971a0"
+        }
+      ],
+      "version": 407
+    },
+    {
+      "archiveBytes": 8202,
+      "archiveName": "BKL046-DECam-NGC5128-SkyMapper-v408.zip",
+      "archiveSha256": "d84d36a86e53c381a528aee6df58a8ee3bc70d0fa695b4e139ec39660378620b",
+      "commit": "fff0dbcadffdfbd9fd472f2ddd8a78190e858b0b",
+      "files": [
+        {
+          "bytes": 11577,
+          "path": "docs/project/bkl046-decam-ngc5128-skymapper-v408/verifica.py",
+          "sha256": "835829c37c921e83439ecee7d529658648d60b055440604b32539def3496a287"
+        },
+        {
+          "bytes": 4400,
+          "path": "docs/project/bkl046-decam-ngc5128-skymapper-v408/riscontro.json",
+          "sha256": "74eca07834c1f6aec52d110cb70eee8d2a6f11911f7bb90c54a81e5f0c93fc60"
+        },
+        {
+          "bytes": 4400,
+          "path": "docs/project/bkl046-decam-ngc5128-skymapper-v408/replica.json",
+          "sha256": "74eca07834c1f6aec52d110cb70eee8d2a6f11911f7bb90c54a81e5f0c93fc60"
+        },
+        {
+          "bytes": 1132,
+          "path": "docs/project/bkl046-decam-ngc5128-skymapper-v408/README.md",
+          "sha256": "baa7f2526f9f14dcc09f5df91ae1ee6d2c3c7b1750c029158c5f26ed0886942e"
+        },
+        {
+          "bytes": 565,
+          "path": "docs/project/bkl046-decam-ngc5128-skymapper-v408/conoscenza-v408.json",
+          "sha256": "a79550cda18c636ddad9d915eed21a553272868712331cff8ff0e80740d0dfe0"
+        }
+      ],
+      "version": 408
+    },
+    {
+      "archiveBytes": 103751,
+      "archiveName": "BKL046-DECam-NGC5128-geometria-v409.zip",
+      "archiveSha256": "1d47db6c9e42b1d779b2e383e56044d057d2d41e9ffa9258dd5ddba8110cef2e",
+      "commit": "ee5b0eb730a8e64761a2928c254aa95f5e3d1693",
+      "files": [
+        {
+          "bytes": 24208,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/c4d_180407_093645-dqmask.reply.json",
+          "sha256": "8658b76e6f044ee6a3333766623c65c1fb4479c2408bcd79cab42866114dea94"
+        },
+        {
+          "bytes": 337,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/c4d_180407_093645-dqmask.request.json",
+          "sha256": "fe560045a5bb9584b6d18ca83a4b786d7cec61fe018952f75d4ec8991554df71"
+        },
+        {
+          "bytes": 38872,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/c4d_180407_093645-image.reply.json",
+          "sha256": "ee58c0d939da933b14c1da9a83aeff66975e384dad72721a591f7a9d38f820b3"
+        },
+        {
+          "bytes": 477,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/c4d_180407_093645-image.request.json",
+          "sha256": "8a1ddae3074b0d31d872f1242a57f8bb3d475a2d77a9a9824a8e4c047d900822"
+        },
+        {
+          "bytes": 24208,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/c4d_180407_094639-dqmask.reply.json",
+          "sha256": "2cab5a59bbeebfef9ca397578fdb64a3d79f7fb6da1c756859a0ba6926273456"
+        },
+        {
+          "bytes": 337,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/c4d_180407_094639-dqmask.request.json",
+          "sha256": "e2808e38c27af10461cb1e7184d69e002b4500d3233d26ed54218bbd5a26e843"
+        },
+        {
+          "bytes": 38933,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/c4d_180407_094639-image.reply.json",
+          "sha256": "ec66180507c2042cfd090a97887b637c8913853df9c50bc613f37782ef6814e6"
+        },
+        {
+          "bytes": 477,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/c4d_180407_094639-image.request.json",
+          "sha256": "f631be16ef55cdf86c7add9b6d849006c3f2bc1dee820fe43c745e67873a44e4"
+        },
+        {
+          "bytes": 662,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/N12.adql",
+          "sha256": "ed434c341391d6f9cf142a819d91b945f0b978e92adc3f9e9b6afca27d4e554b"
+        },
+        {
+          "bytes": 50683,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/N12.vot",
+          "sha256": "07a6ec60f9e91c3018e9844c039dd81bc4c97abaefe8c9fc8d22423a6857ede8"
+        },
+        {
+          "bytes": 662,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/N4.adql",
+          "sha256": "091cf006ba4d3f5583929a4c46ca0b27783b2b765b5211bf7b255435fda6fe99"
+        },
+        {
+          "bytes": 50587,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/N4.vot",
+          "sha256": "3ef6e478c9f9ca94c3be16c6df6185147d271412d14e06f47606207905954f9f"
+        },
+        {
+          "bytes": 1563,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/protocollo.json",
+          "sha256": "6d8c08739db6bba68bd66a632d29bbaa503db5f6e37edd4283942ce0ae1eb31f"
+        },
+        {
+          "bytes": 1503,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/README.md",
+          "sha256": "a64419f77f67bf4946d2ceeebf2f2a64aa8cc5d481c121663b41c78f632b3b97"
+        },
+        {
+          "bytes": 12484,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/replica-hdu.json",
+          "sha256": "a43a6a351e09f509e24354bd7f31b96b617df0f369f12c1082986bdf4ca41fcb"
+        },
+        {
+          "bytes": 107606,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/replica.json",
+          "sha256": "ae14e9e7f8de652f3019c9013b90a93a55cd0506c382e1d574cc8402929a8acd"
+        },
+        {
+          "bytes": 12484,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/riscontro-hdu.json",
+          "sha256": "a43a6a351e09f509e24354bd7f31b96b617df0f369f12c1082986bdf4ca41fcb"
+        },
+        {
+          "bytes": 107606,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/riscontro.json",
+          "sha256": "ae14e9e7f8de652f3019c9013b90a93a55cd0506c382e1d574cc8402929a8acd"
+        },
+        {
+          "bytes": 662,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/S12.adql",
+          "sha256": "48953c3ed59f5fc1a5b7a6ecf87dd717b078f98cc64753284e17dfbb60ec3f58"
+        },
+        {
+          "bytes": 50615,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/S12.vot",
+          "sha256": "9edb6a59b883ec1e0c427c63af99f7ce405f33129a3366a7eada9142ec8f1415"
+        },
+        {
+          "bytes": 662,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/S4.adql",
+          "sha256": "1e3e4ebd5bffedb0c4e8a502b93ac1a75a95a28a59b79629511e9090d72c8f83"
+        },
+        {
+          "bytes": 50613,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/S4.vot",
+          "sha256": "34d5b9aa8f19a70d3052086cc9919c649c17120700e1d3d45204b9b7244e5644"
+        },
+        {
+          "bytes": 4376,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/verifica-hdu.py",
+          "sha256": "179adb25dcc71b1b2a69035611ba31dbeb3b1e3721e081fa1e67152476d9da07"
+        },
+        {
+          "bytes": 11859,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/verifica.py",
+          "sha256": "f9080f7839019c3d42cadf5f813c3cbc32bf8a9aa59e1b9e01549b6e339553fd"
+        },
+        {
+          "bytes": 2523,
+          "path": "docs/project/bkl046-decam-ngc5128-geometria-v409/conoscenza-v409.json",
+          "sha256": "e239151696e8451fec4dee2176d538fe75c6832585a4644f3c1090f705fe1702"
+        }
+      ],
+      "version": 409
+    },
+    {
+      "archiveBytes": 9584,
+      "archiveName": "BKL046-DECam-SkyMapper-CCD-escluso-v410.zip",
+      "archiveSha256": "1f197c22abbcd536258ed3219b5ba13f80d8b7685d9c5b1d7bbc90cfd6ed4dd8",
+      "commit": "dfe08b4af1e22d63f4cee5353c12137af959cd48",
+      "files": [
+        {
+          "bytes": 1442,
+          "path": "docs/project/bkl046-decam-skymapper-ccd-escluso-v410/protocollo.json",
+          "sha256": "21ad173e0f237ecea987edd31b002899df668984b42efb88a2bf417aec085dba"
+        },
+        {
+          "bytes": 5204,
+          "path": "docs/project/bkl046-decam-skymapper-ccd-escluso-v410/verifica.py",
+          "sha256": "fd9895bf628e524bcc690eaf3f567baf95bd10410e4ea7328dbad9b61408855d"
+        },
+        {
+          "bytes": 19133,
+          "path": "docs/project/bkl046-decam-skymapper-ccd-escluso-v410/riscontro.json",
+          "sha256": "7ea8d13548b189392920cc1dcc438f57bd9ecc65a3e2353bf78ffed866c0ae38"
+        },
+        {
+          "bytes": 19133,
+          "path": "docs/project/bkl046-decam-skymapper-ccd-escluso-v410/replica.json",
+          "sha256": "7ea8d13548b189392920cc1dcc438f57bd9ecc65a3e2353bf78ffed866c0ae38"
+        },
+        {
+          "bytes": 1389,
+          "path": "docs/project/bkl046-decam-skymapper-ccd-escluso-v410/README.md",
+          "sha256": "5ba03c10cc3695e00d640ffa5a6805a3c4e3795cf0b2e02be4d2b619d51c49d4"
+        },
+        {
+          "bytes": 669,
+          "path": "docs/project/bkl046-decam-skymapper-ccd-escluso-v410/conoscenza-v410.json",
+          "sha256": "88ba5bd27bdd1b1a90c32467479a89c2bc2d1939ebfb0a6b993639a6a79173a9"
+        }
+      ],
+      "version": 410
+    },
+    {
+      "archiveBytes": 82057,
+      "archiveName": "BKL046-DECam-SkyMapper-prospettica-v411.zip",
+      "archiveSha256": "151447a214266bcb78b744b764659feb3f8fda5f5b93e79fcb0ee68e2463673b",
+      "commit": "34af04390967a965e5297975b9a785a534632876",
+      "files": [
+        {
+          "bytes": 24422,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/c4d_150824_065930-dqmask.reply.json",
+          "sha256": "4a88d69caf7982f3f3c38935f2c45e83645421be04b238fd06aca3ad094dec04"
+        },
+        {
+          "bytes": 337,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/c4d_150824_065930-dqmask.request.json",
+          "sha256": "7d8aa47c1a3810d682557237efc2aefbf0550daef881928f0c8fc331ec75c345"
+        },
+        {
+          "bytes": 38322,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/c4d_150824_065930-image.reply.json",
+          "sha256": "986f03d138498e7d5ed9257f554e7e20fcb2223241e4f25d2f5b8bede1b116aa"
+        },
+        {
+          "bytes": 477,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/c4d_150824_065930-image.request.json",
+          "sha256": "f10acd02f9d99a5ee9dbf2fef60c6b5d72296a838d3e549e621b5cdbcc1b9d1c"
+        },
+        {
+          "bytes": 24422,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/c4d_150824_070325-dqmask.reply.json",
+          "sha256": "e6fef1ebc9c0da3fb36ecc581be6a93cd75b62333aefabba808898507218dc92"
+        },
+        {
+          "bytes": 337,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/c4d_150824_070325-dqmask.request.json",
+          "sha256": "ce8938c3173cef4f5ad23c72f9685f5dbcd1e4e6a465452149092ed9987263c2"
+        },
+        {
+          "bytes": 38142,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/c4d_150824_070325-image.reply.json",
+          "sha256": "3904e75d978bd2de40a6e1b816e36e3419021a01e0c8464ab8c1748271dd2eda"
+        },
+        {
+          "bytes": 477,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/c4d_150824_070325-image.request.json",
+          "sha256": "e3a9b4a5e3eba4207e43013ece4985303e0542f1a47de508cfb7f0efda6cd607"
+        },
+        {
+          "bytes": 660,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/N12.adql",
+          "sha256": "d796aff8358cc1b96d967a871f458c31e53ce555d3af4c3b740da00373db3723"
+        },
+        {
+          "bytes": 17625,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/N12.vot",
+          "sha256": "9682766334f3c98a9a07a76fb03905a5154dcde3a04318745e19d0d5c88e3257"
+        },
+        {
+          "bytes": 660,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/N4.adql",
+          "sha256": "c782c8daf58feea3351e7e0fca05f4cfc4c2d9db33778e0dd0acd336ce772d7f"
+        },
+        {
+          "bytes": 14616,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/N4.vot",
+          "sha256": "339658617a6995cd15dcddaf7431a5ef1359268b104e8ffd711e9edca8fd6c7c"
+        },
+        {
+          "bytes": 11596,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/replica-hdu.json",
+          "sha256": "a3dd4a6b40703ac5acc4ba19e945e74de4f60bb66646e9b3663b45b73bf52240"
+        },
+        {
+          "bytes": 32589,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/replica.json",
+          "sha256": "18391429c5fb3047c03a0378e26638d36db523f457e1313e58bdbdff73dbcf37"
+        },
+        {
+          "bytes": 11596,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/riscontro-hdu.json",
+          "sha256": "a3dd4a6b40703ac5acc4ba19e945e74de4f60bb66646e9b3663b45b73bf52240"
+        },
+        {
+          "bytes": 32589,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/riscontro.json",
+          "sha256": "18391429c5fb3047c03a0378e26638d36db523f457e1313e58bdbdff73dbcf37"
+        },
+        {
+          "bytes": 660,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/S12.adql",
+          "sha256": "c5c2ad7a0652b22381b58e02a6b6ab3191f92b021af4375110806c7dea9ea05a"
+        },
+        {
+          "bytes": 12481,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/S12.vot",
+          "sha256": "73d3945d5750182843cbfaa909757d65deb11979d0dd52f2947206a226ea58bc"
+        },
+        {
+          "bytes": 660,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/S4.adql",
+          "sha256": "0e58c7bc912e837c3d5f4cf18328d2c678bf433ebb8dc6f5d4615f320e6090ea"
+        },
+        {
+          "bytes": 18992,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC300/S4.vot",
+          "sha256": "238a380cefddcd425c8fad4b07bbde9b663a973740e7ae1c127640d5fc983aae"
+        },
+        {
+          "bytes": 23822,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/c4d_161003_041252-dqmask.reply.json",
+          "sha256": "a84de5c83e2fb46aeb4a5a56c03c4cfbd1006ae2a1667a2f740d43dfd919120c"
+        },
+        {
+          "bytes": 337,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/c4d_161003_041252-dqmask.request.json",
+          "sha256": "d4bbd0f78ab93019e0808775b46e868cf4ebe99fc269ce0ec96cadeb8c8fec5f"
+        },
+        {
+          "bytes": 38262,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/c4d_161003_041252-image.reply.json",
+          "sha256": "00cecbf4bc8183160bdc92be2ef53f03dea0d7b396597f3f4519dc13e4076a75"
+        },
+        {
+          "bytes": 477,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/c4d_161003_041252-image.request.json",
+          "sha256": "745600762e681819522a356810baa97017f95bfdda7caf654d3f66173a8df825"
+        },
+        {
+          "bytes": 23822,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/c4d_161003_041648-dqmask.reply.json",
+          "sha256": "d3d54b18b44d0fb09b2aa2dfd600724895b3a5e1ce2c1c954f99aa59e0198182"
+        },
+        {
+          "bytes": 337,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/c4d_161003_041648-dqmask.request.json",
+          "sha256": "e0404fd76928e30a3dbb04a4c1de580336f3acd00d12f20de8cf05386466d90d"
+        },
+        {
+          "bytes": 38262,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/c4d_161003_041648-image.reply.json",
+          "sha256": "0d97514fc7cedcfc26242eef8c9b30fdab65729cca954159389e3689a139edc5"
+        },
+        {
+          "bytes": 477,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/c4d_161003_041648-image.request.json",
+          "sha256": "2254e972248889506b791f02a2c8ff4792837a1fd4875d8e8fdffde0b42c8d64"
+        },
+        {
+          "bytes": 658,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/N12.adql",
+          "sha256": "e45fc561ec6bd1a0e2de5527891482c86df047e5416b807964bf3f96ec2ff4d0"
+        },
+        {
+          "bytes": 11864,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/N12.vot",
+          "sha256": "7390904989b53146545b10b4d282318b6333dae95a32d9a699bc67504a45f6b9"
+        },
+        {
+          "bytes": 658,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/N4.adql",
+          "sha256": "b00c3fdaf7157aec94f5f8cc54c8eb4380894ee69d5989be5f6b8192b8de9964"
+        },
+        {
+          "bytes": 7780,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/N4.vot",
+          "sha256": "c38de78f216052eafae071b1367bc1eebcaa956a40695eb54dabbbf00feae561"
+        },
+        {
+          "bytes": 11568,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/replica-hdu.json",
+          "sha256": "99436b9fc6e66de774bca8e7625cd9114212258f8d89372c3db449f8b176b5cc"
+        },
+        {
+          "bytes": 21921,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/replica.json",
+          "sha256": "81079d05e8066b4b8225b46ed09a9464835f9a37d81094ad2f0aaf18e84334f6"
+        },
+        {
+          "bytes": 11568,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/riscontro-hdu.json",
+          "sha256": "99436b9fc6e66de774bca8e7625cd9114212258f8d89372c3db449f8b176b5cc"
+        },
+        {
+          "bytes": 21921,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/riscontro.json",
+          "sha256": "81079d05e8066b4b8225b46ed09a9464835f9a37d81094ad2f0aaf18e84334f6"
+        },
+        {
+          "bytes": 658,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/S12.adql",
+          "sha256": "9d06ccb915060d00a78072b296710ed8f791c98dad9cfaa671e2de7a6ab7c88a"
+        },
+        {
+          "bytes": 17577,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/S12.vot",
+          "sha256": "7e6da19d02143739ca0c6f124c089364246f847e2c0e1d0fada937df62f2b030"
+        },
+        {
+          "bytes": 658,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/S4.adql",
+          "sha256": "922d5670a1012911cdb427fc2f93a253a25abe02980d3567c596c61b994a74d6"
+        },
+        {
+          "bytes": 8054,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/NGC55/S4.vot",
+          "sha256": "0d73ddff12ec0fed409b773705b8e6e53501d650af6309dab23c2a2ab1e7bbd1"
+        },
+        {
+          "bytes": 1491,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/protocollo.json",
+          "sha256": "2e98b6e9adbdd92e88fc74f48a222531b5d1837012b6fdaf9ee451492b095b03"
+        },
+        {
+          "bytes": 1845,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/README.md",
+          "sha256": "1d2a94fa7a500d25cb8017104bdc8b637bfcc361b8f3e2f81118e0d47f5ad10d"
+        },
+        {
+          "bytes": 4949,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/verifica.py",
+          "sha256": "30b6492d1a5600f3b1a0cad32e6ad2babe4b07d568182dcf03f9ae2c90901460"
+        },
+        {
+          "bytes": 4634,
+          "path": "docs/project/bkl046-decam-skymapper-prospettica-v411/conoscenza-v411.json",
+          "sha256": "dac43138d915a4ac281efb176728fd314e4fbeaa2ff12995d834a30251328972"
+        }
+      ],
+      "version": 411
+    },
+    {
+      "archiveBytes": 15968,
+      "archiveName": "BKL046-DECam-SkyMapper-decisione-r-v412.zip",
+      "archiveSha256": "7c6e1d90a4660bb03025e0bca9083dd4612281ae3cb5d3c1eba19944c7d2028f",
+      "commit": "dca7b4be267d4652c59701496f044cc87c0bd3ad",
+      "files": [
+        {
+          "bytes": 1510,
+          "path": "docs/project/bkl046-decam-skymapper-decisione-r-v412/protocollo.json",
+          "sha256": "519cafe450f42eb15b2b55f5f48297c6cfb461cb4e7ad4c63573471a67dd803d"
+        },
+        {
+          "bytes": 5268,
+          "path": "docs/project/bkl046-decam-skymapper-decisione-r-v412/verifica.py",
+          "sha256": "70e213799e94987477fd344f33d7961e4f5353fd1e15bc65e00dc63a5d8be988"
+        },
+        {
+          "bytes": 56552,
+          "path": "docs/project/bkl046-decam-skymapper-decisione-r-v412/riscontro.json",
+          "sha256": "1989f8cb06d13efe1c732324e2c8739a90f643f58e029c93bd171637ad94efd8"
+        },
+        {
+          "bytes": 56552,
+          "path": "docs/project/bkl046-decam-skymapper-decisione-r-v412/replica.json",
+          "sha256": "1989f8cb06d13efe1c732324e2c8739a90f643f58e029c93bd171637ad94efd8"
+        },
+        {
+          "bytes": 1629,
+          "path": "docs/project/bkl046-decam-skymapper-decisione-r-v412/README.md",
+          "sha256": "99d71f3cd9e958d4e32925e477c5fa9460769fa0b19314f84628d73f6f20c8a5"
+        },
+        {
+          "bytes": 667,
+          "path": "docs/project/bkl046-decam-skymapper-decisione-r-v412/conoscenza-v412.json",
+          "sha256": "50e826e4d4cf6869eec71e8119e6af92dd7bdd8cceadf4405f7d91caa61fa42c"
+        }
+      ],
+      "version": 412
+    },
+    {
+      "archiveBytes": 20640,
+      "archiveName": "BKL046-DECam-SkyMapper-luminosita-v433.zip",
+      "archiveSha256": "14af827010894c623312f5cf9518eac7979bdadbae203907861e0263faacb499",
+      "commit": "272519bb4613564811ba9de33112652973b9d0b0",
+      "files": [
+        {
+          "bytes": 3182,
+          "path": "docs/project/bkl046-decam-skymapper-luminosita-v433/protocollo.json",
+          "sha256": "461986045c29f832dcc5e299aa51e255234b257f613922b9305defd22f500354"
+        },
+        {
+          "bytes": 5787,
+          "path": "docs/project/bkl046-decam-skymapper-luminosita-v433/verifica.py",
+          "sha256": "a916d7e8edb6f0aaf05c876d3db61b4c555d444b6a1db774561137971c79296c"
+        },
+        {
+          "bytes": 56446,
+          "path": "docs/project/bkl046-decam-skymapper-luminosita-v433/riscontro.json",
+          "sha256": "14bff2dcaa99c83d04498957d52781bcf0bd0f0fa2d694ad977612227b800582"
+        },
+        {
+          "bytes": 56446,
+          "path": "docs/project/bkl046-decam-skymapper-luminosita-v433/replica.json",
+          "sha256": "14bff2dcaa99c83d04498957d52781bcf0bd0f0fa2d694ad977612227b800582"
+        },
+        {
+          "bytes": 1288,
+          "path": "docs/project/bkl046-decam-skymapper-luminosita-v433/README.md",
+          "sha256": "dfeae61cdbee39526ba347c399f640d358502837d69daa9595d92c99dc2ce427"
+        },
+        {
+          "bytes": 449,
+          "path": "docs/project/bkl046-decam-skymapper-luminosita-v433/conoscenza-v433.json",
+          "sha256": "54357c2002c9a8ba24138e7e43a2c41b3465eb7b0a289866164a3ce93eb5e7f3"
+        }
+      ],
+      "version": 433
+    }
+  ],
+  "remoteFilesVerified": 276,
+  "schema": "BKL046_DECAM_RECONCILIATION_V434",
+  "scientificClosures": 0,
+  "scope": {
+    "axes": 25,
+    "families": 7,
+    "literalCriteria": 14521,
+    "ownerCriteria": 19,
+    "requirements": 4920
+  }
+}
