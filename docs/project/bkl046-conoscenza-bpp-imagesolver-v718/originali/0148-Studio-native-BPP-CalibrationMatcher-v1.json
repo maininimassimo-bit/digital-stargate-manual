@@ -1,0 +1,606 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL_SOURCE_READ_SCOPED_NATIVE_MATCHING_WITH_METADATA_DOUBLES",
+  "activatedInPortal": false,
+  "analysis": {
+    "checks": [
+      {
+        "id": "bias_highest_selection",
+        "pass": true
+      },
+      {
+        "id": "bias_keyword_before_binning_selection",
+        "pass": true
+      },
+      {
+        "id": "bias_keyword_before_master_requirement_selection",
+        "pass": true
+      },
+      {
+        "id": "bias_unknown_binning_selection",
+        "pass": true
+      },
+      {
+        "id": "keyword_count_above_assumption_selection",
+        "pass": true
+      },
+      {
+        "id": "dark_closest_before_keyword_count_selection",
+        "pass": true
+      },
+      {
+        "id": "dark_equal_distance_keyword_count_selection",
+        "pass": true
+      },
+      {
+        "id": "dark_count_above_assumption_selection",
+        "pass": true
+      },
+      {
+        "id": "dark_unknown_exposure_selection",
+        "pass": true
+      },
+      {
+        "id": "dark_unknown_binning_selection",
+        "pass": true
+      },
+      {
+        "id": "flat_dark_tolerance_boundary_selection",
+        "pass": true
+      },
+      {
+        "id": "flat_dark_below_tolerance_selection",
+        "pass": true
+      },
+      {
+        "id": "flat_filter_cfa_match_selection",
+        "pass": true
+      },
+      {
+        "id": "flat_overscan_cropped_selection",
+        "pass": true
+      },
+      {
+        "id": "flat_overscan_uncropped_selection",
+        "pass": true
+      },
+      {
+        "id": "master_not_calibrated_selection",
+        "pass": true
+      },
+      {
+        "id": "raw_dark_not_calibrated_selection",
+        "pass": true
+      },
+      {
+        "id": "override_bypasses_lookup_selection",
+        "pass": true
+      },
+      {
+        "id": "force_no_dark_overrides_manual_selection",
+        "pass": true
+      },
+      {
+        "id": "bias_removed_with_unoptimized_dark_selection",
+        "pass": true
+      },
+      {
+        "id": "bias_kept_with_optimized_dark_selection",
+        "pass": true
+      },
+      {
+        "id": "matching_size_missing_property_selection",
+        "pass": true
+      },
+      {
+        "id": "negative_keyword_score_rejected_selection",
+        "pass": true
+      },
+      {
+        "id": "reverse_calibrated_by_selection",
+        "pass": true
+      },
+      {
+        "id": "overscan_copy_from_master_only_selection",
+        "pass": true
+      },
+      {
+        "id": "keyword_delegate_arguments",
+        "pass": true
+      }
+    ],
+    "checkCount": 26,
+    "outcomes": [
+      {
+        "id": "bias_highest",
+        "status": "OBSERVED",
+        "selected": "B2",
+        "matchCalls": [
+          {
+            "id": "B1",
+            "arguments": [
+              true,
+              false
+            ]
+          },
+          {
+            "id": "B2",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "bias_keyword_before_binning",
+        "status": "OBSERVED",
+        "selected": null,
+        "matchCalls": [
+          {
+            "id": "VALID_BIN",
+            "arguments": [
+              true,
+              false
+            ]
+          },
+          {
+            "id": "HIGH_WRONG_BIN",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "bias_keyword_before_master_requirement",
+        "status": "OBSERVED",
+        "selected": null,
+        "matchCalls": [
+          {
+            "id": "MASTER",
+            "arguments": [
+              true,
+              false
+            ]
+          },
+          {
+            "id": "HIGH_RAW",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "bias_unknown_binning",
+        "status": "OBSERVED",
+        "selected": null,
+        "matchCalls": [
+          {
+            "id": "B1",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "keyword_count_above_assumption",
+        "status": "OBSERVED",
+        "selected": [
+          "NINE"
+        ],
+        "counts": [
+          "9",
+          "10"
+        ],
+        "matchCalls": [
+          {
+            "id": "NINE",
+            "arguments": [
+              true,
+              false
+            ]
+          },
+          {
+            "id": "TEN",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "dark_closest_before_keyword_count",
+        "status": "OBSERVED",
+        "selected": "LOW_EXACT",
+        "matchCalls": [
+          {
+            "id": "HIGH_FAR",
+            "arguments": [
+              true,
+              false
+            ]
+          },
+          {
+            "id": "LOW_EXACT",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "dark_equal_distance_keyword_count",
+        "status": "OBSERVED",
+        "selected": "HIGH",
+        "matchCalls": [
+          {
+            "id": "LOW",
+            "arguments": [
+              true,
+              false
+            ]
+          },
+          {
+            "id": "HIGH",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "dark_count_above_assumption",
+        "status": "OBSERVED",
+        "selected": "NINE",
+        "matchCalls": [
+          {
+            "id": "NINE",
+            "arguments": [
+              true,
+              false
+            ]
+          },
+          {
+            "id": "TEN",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "dark_unknown_exposure",
+        "status": "OBSERVED",
+        "selected": "LONG",
+        "matchCalls": [
+          {
+            "id": "SHORT",
+            "arguments": [
+              true,
+              false
+            ]
+          },
+          {
+            "id": "LONG",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "dark_unknown_binning",
+        "status": "OBSERVED",
+        "selected": "D1",
+        "matchCalls": [
+          {
+            "id": "D1",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "flat_dark_tolerance_boundary",
+        "status": "OBSERVED",
+        "selected": null,
+        "matchCalls": [
+          {
+            "id": "BOUNDARY",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "flat_dark_below_tolerance",
+        "status": "OBSERVED",
+        "selected": "BELOW",
+        "matchCalls": [
+          {
+            "id": "BELOW",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "flat_filter_cfa_match",
+        "status": "OBSERVED",
+        "selected": "MATCH",
+        "matchCalls": [
+          {
+            "id": "WRONG",
+            "arguments": [
+              true,
+              false
+            ]
+          },
+          {
+            "id": "MATCH",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "flat_overscan_cropped",
+        "status": "OBSERVED",
+        "enabled": "CROPPED",
+        "disabled": null,
+        "matchCalls": [
+          {
+            "id": "CROPPED",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "flat_overscan_uncropped",
+        "status": "OBSERVED",
+        "selected": null,
+        "matchCalls": [],
+        "copies": []
+      },
+      {
+        "id": "master_not_calibrated",
+        "status": "OBSERVED",
+        "selection": {
+          "bias": null,
+          "dark": null,
+          "flat": null
+        },
+        "matchCalls": [],
+        "copies": []
+      },
+      {
+        "id": "raw_dark_not_calibrated",
+        "status": "OBSERVED",
+        "selection": {
+          "bias": null,
+          "dark": null,
+          "flat": null
+        },
+        "matchCalls": [],
+        "copies": []
+      },
+      {
+        "id": "override_bypasses_lookup",
+        "status": "OBSERVED",
+        "selection": {
+          "bias": null,
+          "dark": "OVERRIDE",
+          "flat": null
+        },
+        "matchCalls": [
+          {
+            "id": "B",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "force_no_dark_overrides_manual",
+        "status": "OBSERVED",
+        "selection": {
+          "bias": "B",
+          "dark": null,
+          "flat": null
+        },
+        "matchCalls": [
+          {
+            "id": "B",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "bias_removed_with_unoptimized_dark",
+        "status": "OBSERVED",
+        "selection": {
+          "bias": null,
+          "dark": "D",
+          "flat": null
+        },
+        "matchCalls": [
+          {
+            "id": "B",
+            "arguments": [
+              true,
+              false
+            ]
+          },
+          {
+            "id": "D",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "bias_kept_with_optimized_dark",
+        "status": "OBSERVED",
+        "selection": {
+          "bias": "B",
+          "dark": "D",
+          "flat": null
+        },
+        "matchCalls": [
+          {
+            "id": "B",
+            "arguments": [
+              true,
+              false
+            ]
+          },
+          {
+            "id": "D",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "matching_size_missing_property",
+        "status": "OBSERVED",
+        "selected": [
+          "MISSING",
+          "MATCH"
+        ],
+        "matchCalls": [],
+        "copies": []
+      },
+      {
+        "id": "negative_keyword_score_rejected",
+        "status": "OBSERVED",
+        "selected": [
+          "MATCH"
+        ],
+        "matchCalls": [
+          {
+            "id": "NEGATIVE",
+            "arguments": [
+              true,
+              false
+            ]
+          },
+          {
+            "id": "MATCH",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "reverse_calibrated_by",
+        "status": "OBSERVED",
+        "selected": [
+          "L"
+        ],
+        "matchCalls": [
+          {
+            "id": "B",
+            "arguments": [
+              true,
+              false
+            ]
+          }
+        ],
+        "copies": []
+      },
+      {
+        "id": "overscan_copy_from_master_only",
+        "status": "OBSERVED",
+        "copyCount": 1,
+        "matchCalls": [],
+        "copies": [
+          {
+            "tag": "MASTER"
+          }
+        ]
+      }
+    ],
+    "nativeMatchingCases": 25,
+    "sourceAndConstantHashesVerified": true,
+    "realImageCalibrationExecutions": 0,
+    "newIndependentNoiseFields": 0,
+    "limits": [
+      "Classe CalibrationMatcher installata invariata,eseguita nel PJSRV8;simboli,gruppi,conteggi keyword e copiaoverscan sono controllati.",
+      "Non verificati i veri FrameGroup/keyword matcher,la GUI,lettura dei metadati reali o effetti sui pixel.",
+      "Conteggi9/10 oltre l’assunzione del sorgente:nessuna prova che tali valori siano ammessi dalla GUI.",
+      "Caso size assente e override incompatibile sondano assunzioni di input;non attestano configurazioni reali ammissibili.",
+      "Tempo/binning ignoti e rimozione del bias sono politiche software,non prova di adeguatezza fisica dei master."
+    ]
+  },
+  "findings": [
+    "Venticinque casi verificano selezione di bias,dark,flat,override,overscan e ricerca inversa con la classe installata e gruppi simulati.",
+    "La priorità dei keyword del bias viene applicata prima di binning/requisito master: nei casi preparati il risultato è nullo pur esistendo un candidato inferiore idoneo a quel filtro.",
+    "Nei casi9/10 viene preferito9 a10 per ordinamento testuale. Il sorgente assume conteggi non superiori a9;limite reale della GUI non verificato.",
+    "Per dark dei light prevale la distanza di esposizione;binning e tempo ignoti attivano i fallback documentati. La tolleranza flat-dark0.5 usa confronto strettamente inferiore.",
+    "Override dark viene restituito senza la ricerca locale di compatibilità;forceNoDark lo sopprime. Con dark non ottimizzato il bias è rimosso;con ottimizzazione è mantenuto.",
+    "Ventisei controlli superati e analisi riprodotta identica dall’archivio conUTF8esplicito. Nessuna immagine calibrata e nessun nuovo campo di rumore."
+  ],
+  "limitations": [
+    "Classe CalibrationMatcher installata invariata,eseguita nel PJSRV8;simboli,gruppi,conteggi keyword e copiaoverscan sono controllati.",
+    "Non verificati i veri FrameGroup/keyword matcher,la GUI,lettura dei metadati reali o effetti sui pixel.",
+    "Conteggi9/10 oltre l’assunzione del sorgente:nessuna prova che tali valori siano ammessi dalla GUI.",
+    "Caso size assente e override incompatibile sondano assunzioni di input;non attestano configurazioni reali ammissibili.",
+    "Tempo/binning ignoti e rimozione del bias sono politiche software,non prova di adeguatezza fisica dei master.",
+    "Primo replay fallito per codifica stdout,conservato;stessi dati e archivio riprodotti poi conUTF8esplicito."
+  ],
+  "verification": "Verifica-BPP-CalibrationMatcher-v1.json",
+  "evidenceArchive": "Prove-BPP-CalibrationMatcher-v1.zip"
+}
