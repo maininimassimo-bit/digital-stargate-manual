@@ -1,0 +1,20 @@
+{
+  "schema": "BKL046_MARS_PJSR_SERVICE_SOURCE_PLAN_V1",
+  "controlPath": "C:/Program Files/DSG-MARS-PJSR-1719-Control",
+  "oldWorkerPin": "0f271ace4be6ad6dc0309931f7c811317f71c2d0e1d350d74489d373d3ac7fc1",
+  "workerPin": "693aa74a6032ea2389b58be96128f6b8ef60552982dc20e62db2f909074b8cd9",
+  "files": [
+    ["BKL046-MARS-PJSR-commissioning-v375/payload/service/host_servizio.py", "service/host_servizio.py", "428da7aa972aa7ee5412e87b0fd447f6b4f94a4e109bc81c9e1018e11ee361a1"],
+    ["BKL046-MARS-PJSR-commissioning-v375/payload/service/service_scm.py", "service/service_scm.py", "853655965770c2c0ff58975bb31226d3b1488f8a89c1649ae793ff4a5b823332"],
+    ["BKL046-MARS-PJSR-workload-v372/workload.py", "service/workload.py", "3388b6e5c36f0110d3cda029a09fd31575a65652b7564dfbcf0d6c584eb84f5b"],
+    ["BKL046-MARS-PJSR-claim-broker-v383/broker_worker.cjs", "service/broker_worker.cjs", "693aa74a6032ea2389b58be96128f6b8ef60552982dc20e62db2f909074b8cd9"],
+    ["BKL046-MARS-PJSR-claim-broker-v383/broker.cjs", "BKL046-MARS-PJSR-claim-broker-v383/broker.cjs", "e99dd7c30076982df7cb943aff2ea29e2edf74b349735cf921b83854e2fed1bb"],
+    ["BKL046-MARS-PJSR-autorita-terminale-v378/autorita.cjs", "BKL046-MARS-PJSR-autorita-terminale-v378/autorita.cjs", "433977a098e0e73ac41360d2e5a51652396c3c20698c2faba59d585208676502"],
+    ["BKL046-MARS-PJSR-broker-ipc-v369/broker_pipe.py", "BKL046-MARS-PJSR-broker-ipc-v369/broker_pipe.py", "a2474e4ced630946526a1c76e7edcd53aefc70c61999337606ffd721c4ace18a"],
+    ["BKL046-MARS-PJSR-chiave-servizio-v370/chiave.cjs", "BKL046-MARS-PJSR-chiave-servizio-v370/chiave.cjs", "04d33f601d24e17d3e490d7502c03acb5e30d6489b31f581ba0439c5342802c5"],
+    ["BKL046-MARS-PJSR-chiave-servizio-v370/custodia_dpapi.py", "BKL046-MARS-PJSR-chiave-servizio-v370/custodia_dpapi.py", "eaab417a9b3a6d2bd3164d6d7e3236c9ca25deeb197ed5cba0c7fa265b77d49f"],
+    ["BKL046-MARS-PJSR-custodia-v367/claim_ledger.py", "BKL046-MARS-PJSR-custodia-v367/claim_ledger.py", "e63e335d1cc9eb81472ff29bed74ad21530330af1d7eef80648bf51c6aaffe77"]
+  ],
+  "runtimeManifest": "d5081a2b1cc466dac0b5333b7f9923d945f3e42947f97964ef30164e2ace9146",
+  "scope": "Create a source overlay in the experiment directory. Reuse the pinned service host which binds workerPolicySha256. Replace only the outdated worker pin in workload.py. No installation, privilege changes, signing material or canonical admission."
+}
