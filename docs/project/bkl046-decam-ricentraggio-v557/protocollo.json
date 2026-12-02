@@ -1,0 +1,15 @@
+{
+  "schema": "BKL046_DECAM_S12_SOURCE_RECENTER_V1",
+  "baselineCodeSha256": "0c23fffd546e8f1880c63f2162deb0d511da62e7f510825eeb1b7861868d893f",
+  "baselinePlanSha256": "433765142571de778d9571d3cee1f4e853867d237e7af95778585a3c001f82f6",
+  "baselineResultSha256": "dce1adf27b2369a84f556d2de109c8d0add8ab2ae731dfeb6deaed745e630371",
+  "centroidCoreRadius": 5,
+  "centroidBackgroundAnnulus": [
+    7,
+    10
+  ],
+  "minimumAnnulusCoverage": 0.9,
+  "maximumCenterShift": 2.5,
+  "expectedMinimumCommonPerFold": 20,
+  "scope": "Retain v556 sources and splits. Verify forced baseline on full cohort, then compare forced and separately recentered measurements on the intersection. Report first moments and the differential 8/12 aperture growth as a profile diagnostic."
+}
