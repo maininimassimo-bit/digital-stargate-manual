@@ -1,0 +1,264 @@
+{
+  "schema": "BKL046-LN-XNML-archive-replay-v648",
+  "consumer": {
+    "archiveSha256": "817a1fa1f9a04d4e58ddc9ee7783ffd6f3280d312e5e498b9a95ec4fbeb28843",
+    "membersVerified": 61,
+    "build": 1706,
+    "xisfRead": 16,
+    "integrationOutputsBitExact": 4,
+    "models": {
+      "identity": {
+        "model": {
+          "Scale": {
+            "value": 1.0,
+            "gridCells": 1024,
+            "sampleSha256": "e9bac255f4adc7cb4ada9298e193a5ff66b434d15afabd458505325f29c398c7"
+          },
+          "ZeroOffset": {
+            "value": 0.0,
+            "gridCells": 1024,
+            "sampleSha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7"
+          }
+        },
+        "reconstructedToSaved": {
+          "maxAbs": 5.551115123125783e-17,
+          "rmse": 1.9516392008391092e-17
+        },
+        "rawUnchangedFromBaseline": true
+      },
+      "additive": {
+        "model": {
+          "Scale": {
+            "value": 1.0000008344650269,
+            "gridCells": 1024,
+            "sampleSha256": "5a8e0533b3e9e6cfe8d47e5dff3f529160f08dc3964ce2d46c2d603bc1b20dc9"
+          },
+          "ZeroOffset": {
+            "value": -0.03000016324222088,
+            "gridCells": 1024,
+            "sampleSha256": "8d53522d1998d06fb005e2a349b1671af906a85a34cbd9c2edb9b6b0cf7bcbb5"
+          }
+        },
+        "reconstructedToSaved": {
+          "maxAbs": 1.1102230246251565e-16,
+          "rmse": 1.839952100020049e-17
+        },
+        "rawUnchangedFromBaseline": true
+      },
+      "multiplicative": {
+        "model": {
+          "Scale": {
+            "value": 1.4285714626312256,
+            "gridCells": 1024,
+            "sampleSha256": "c9e650f5ebf9ffaf6592ee9a2b158c0f9dc07aa5c253d2107840f4856a32c4b3"
+          },
+          "ZeroOffset": {
+            "value": -3.925391567349834e-09,
+            "gridCells": 1024,
+            "sampleSha256": "e4110345cded456b9adb1078233592532eee33f1408da503c779873e00bf1c82"
+          }
+        },
+        "reconstructedToSaved": {
+          "maxAbs": 1.1102230246251565e-16,
+          "rmse": 2.0837635231537517e-17
+        },
+        "rawUnchangedFromBaseline": true
+      },
+      "combined": {
+        "model": {
+          "Scale": {
+            "value": 1.4285717010498047,
+            "gridCells": 1024,
+            "sampleSha256": "45577747f01b8e32a5b0efbca2e213d3cf66f28a5854abaceba8d5fa65b928f2"
+          },
+          "ZeroOffset": {
+            "value": -0.04285718873143196,
+            "gridCells": 1024,
+            "sampleSha256": "503a82f27e8cc2fb385585245642fe441ff88103b2da1fb22f48d0061f9c22ef"
+          }
+        },
+        "reconstructedToSaved": {
+          "maxAbs": 5.551115123125783e-17,
+          "rmse": 1.1240593802553788e-17
+        },
+        "rawUnchangedFromBaseline": true
+      }
+    },
+    "outputToExpectedMean": {
+      "raw_no_norm": {
+        "maxAbs": 7.0838616916812924e-09,
+        "rmse": 1.17471326199678e-09
+      },
+      "raw_with_xnml": {
+        "maxAbs": 1.1010361511409883e-08,
+        "rmse": 1.4838383607110637e-09
+      },
+      "normalized_no_norm": {
+        "maxAbs": 7.228659726354891e-09,
+        "rmse": 2.1083542470057854e-09
+      },
+      "raw_missing_combined_xnml": {
+        "maxAbs": 1.1353331608177086e-08,
+        "rmse": 1.745099987210085e-09
+      }
+    },
+    "xnmlIntegrationVsUnnormalized": {
+      "maxAbs": 0.030000030994415283,
+      "rmse": 0.00398331676906678
+    },
+    "xnmlIntegrationVsPrenormalized": {
+      "maxAbs": 1.1175870895385742e-08,
+      "rmse": 2.2651494604093844e-09
+    },
+    "xnmlOutputToReconstructedFourInputMean": {
+      "maxAbs": 1.1010361566921034e-08,
+      "rmse": 1.483838362172358e-09
+    },
+    "missingCombinedOutputToReconstructedThreeInputMean": {
+      "maxAbs": 1.1353331608177086e-08,
+      "rmse": 1.7450999855988204e-09
+    },
+    "recoveredRawApiImageCountAvailable": false,
+    "consumerInputsWithMissingCombinedXnml": 3
+  },
+  "affine": {
+    "archiveSha256": "365b1ed44c74901be3fd18796e7bebae339141cec6939c7d5240739c39d9028c",
+    "membersVerified": 76,
+    "build": 1706,
+    "xisfRead": 17,
+    "outputsBitExact": 16,
+    "failedReturnsPreservingInputBitExact": 2,
+    "cases": [
+      {
+        "case": "identity_scale_psf",
+        "returned": true,
+        "toReference": {
+          "maxAbs": 5.551115123125783e-17,
+          "rmse": 1.9516392008391092e-17
+        }
+      },
+      {
+        "case": "identity_scale_multiscale",
+        "returned": true,
+        "toReference": {
+          "maxAbs": 5.551115123125783e-17,
+          "rmse": 1.9516392008391092e-17
+        }
+      },
+      {
+        "case": "identity_noscale_psf",
+        "returned": true,
+        "toReference": {
+          "maxAbs": 5.551115123125783e-17,
+          "rmse": 1.9516392008391092e-17
+        }
+      },
+      {
+        "case": "identity_noscale_multiscale",
+        "returned": true,
+        "toReference": {
+          "maxAbs": 5.551115123125783e-17,
+          "rmse": 1.9516392008391092e-17
+        }
+      },
+      {
+        "case": "additive_scale_psf",
+        "returned": false,
+        "toReference": {
+          "maxAbs": 0.030000000000000027,
+          "rmse": 0.03
+        }
+      },
+      {
+        "case": "additive_scale_multiscale",
+        "returned": true,
+        "toReference": {
+          "maxAbs": 1.1213123796149915e-07,
+          "rmse": 3.737725797640218e-08
+        }
+      },
+      {
+        "case": "additive_noscale_psf",
+        "returned": true,
+        "toReference": {
+          "maxAbs": 3.84449959645039e-08,
+          "rmse": 3.844499589824793e-08
+        }
+      },
+      {
+        "case": "additive_noscale_multiscale",
+        "returned": true,
+        "toReference": {
+          "maxAbs": 3.84449959645039e-08,
+          "rmse": 3.844499589824793e-08
+        }
+      },
+      {
+        "case": "multiplicative_scale_psf",
+        "returned": true,
+        "toReference": {
+          "maxAbs": 1.1793204801602286e-08,
+          "rmse": 1.4741126968404815e-09
+        }
+      },
+      {
+        "case": "multiplicative_scale_multiscale",
+        "returned": true,
+        "toReference": {
+          "maxAbs": 3.227165812358379e-09,
+          "rmse": 1.04560926931743e-09
+        }
+      },
+      {
+        "case": "multiplicative_noscale_psf",
+        "returned": true,
+        "toReference": {
+          "maxAbs": 0.054000001549720816,
+          "rmse": 0.004126784859512351
+        }
+      },
+      {
+        "case": "multiplicative_noscale_multiscale",
+        "returned": true,
+        "toReference": {
+          "maxAbs": 0.054000001549720816,
+          "rmse": 0.004126784859512351
+        }
+      },
+      {
+        "case": "combined_scale_psf",
+        "returned": false,
+        "toReference": {
+          "maxAbs": 0.06,
+          "rmse": 0.007966652738865904
+        }
+      },
+      {
+        "case": "combined_scale_multiscale",
+        "returned": true,
+        "toReference": {
+          "maxAbs": 1.9520521199467566e-08,
+          "rmse": 1.4487607526591505e-08
+        }
+      },
+      {
+        "case": "combined_noscale_psf",
+        "returned": true,
+        "toReference": {
+          "maxAbs": 0.05400001019239431,
+          "rmse": 0.004126786681066529
+        }
+      },
+      {
+        "case": "combined_noscale_multiscale",
+        "returned": true,
+        "toReference": {
+          "maxAbs": 0.05400001019239431,
+          "rmse": 0.004126786681066529
+        }
+      }
+    ]
+  },
+  "nativeTrialsStarted": 0,
+  "operationalValidation": false
+}
