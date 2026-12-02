@@ -1,0 +1,104 @@
+{
+  "fields": [
+    {
+      "calibrators": {
+        "4851204632150809088": {
+          "distanceArcsec": 0.06308491587264319,
+          "objectId": "504748469",
+          "smG": 16.35689926147461,
+          "smR": 16.081300735473633
+        },
+        "4851205319345577856": {
+          "distanceArcsec": 0.20847625370183004,
+          "objectId": "504748518",
+          "smG": 16.91670036315918,
+          "smR": 16.543399810791016
+        }
+      },
+      "candidateCount": 9,
+      "exposures": {
+        "514178": {
+          "calibrationSources": {
+            "4851204632150809088": {
+              "g": -1.2804958135251177,
+              "r": -0.03254546296356864
+            },
+            "4851205319345577856": {
+              "g": -1.2329221986191143,
+              "r": -0.058336114843992704
+            }
+          },
+          "heldOut": 3,
+          "status": "INSUFFICIENT_CALIBRATORS",
+          "train": 2
+        },
+        "704234": {
+          "calibrationSources": {
+            "4851204632150809088": {
+              "g": -1.2336873872687697,
+              "r": 0.06806841154091714
+            },
+            "4851205319345577856": {
+              "g": -1.1838604211423345,
+              "r": 0.05003939642454469
+            }
+          },
+          "heldOut": 3,
+          "status": "INSUFFICIENT_CALIBRATORS",
+          "train": 2
+        },
+        "791385": {
+          "calibrationSources": {
+            "4851204632150809088": {
+              "g": -1.2846631123180217,
+              "r": -0.005431499071406165
+            },
+            "4851205319345577856": {
+              "g": -1.2240264233636413,
+              "r": -0.026267059412134586
+            }
+          },
+          "heldOut": 3,
+          "status": "INSUFFICIENT_CALIBRATORS",
+          "train": 2
+        }
+      },
+      "field": "NGC1291",
+      "querySha256": "1ba13148ee7370123a52bc65cd2147ebf14853ccd0a47b5b6d6b422cf442bf14",
+      "rejects": {
+        "4851193632738663808": "quality-r",
+        "4851193671394291072": "quality-r",
+        "4851204559135114240": "quality-g",
+        "4851204632150809344": "quality-g",
+        "4851205108890927872": "quality-g",
+        "4851205899165261056": "quality-g",
+        "4851206139683435776": "quality-g"
+      },
+      "replySha256": "c47ba7824dcf4a4bab9a04dadd1fdc99c547af11db45f75236328442a858c589"
+    },
+    {
+      "calibrators": {},
+      "candidateCount": 3,
+      "exposures": {
+        "570482": {
+          "calibrationSources": {},
+          "heldOut": 4,
+          "status": "INSUFFICIENT_CALIBRATORS",
+          "train": 0
+        }
+      },
+      "field": "NGC253",
+      "querySha256": "1c7cd87659e0d4e23d9ef991ba93a77f342572c62536605891b207ad0bb672e1",
+      "rejects": {
+        "2343878311874756096": "quality-g",
+        "2343878316169433344": "quality-g",
+        "2343879136508484864": "quality-g"
+      },
+      "replySha256": "9885231b483093019a2b8f63b962761f87c34b698f9839a0cd0c816c393e6b5d"
+    }
+  ],
+  "nativeStarted": false,
+  "planSha256": "58816fa30b396b444478d7d3eade90f1a704508f828e004fb17595f92e998ce9",
+  "schema": "BKL046_DECAM_FROZEN_HELD_OUT_SKYMAPPER_CALIBRATION_RESULT_V1",
+  "scientificClosures": 0
+}
