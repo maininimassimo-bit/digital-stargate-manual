@@ -1,0 +1,112 @@
+{
+  "status": "PAIRED_CONTROL_RESPONSE_DEVELOPMENT_ONLY",
+  "parent": {
+    "file": "Studio-ABE-multiplicative-native-v1.json",
+    "sha256": "fd64dada2d18e67fec426723f80c2f41ed6a1f70d94e10b2c3183188071734cb"
+  },
+  "interpretation": "Prior signalFluxFraction measures total residual above known baseline and includes baseline model error. This paired metric subtracts the separately fitted no-source control after truth-assisted scale reconstruction. It measures finite-injection response, not a linear transfer function or directly observable real-image photometry.",
+  "results": [
+    {
+      "id": "compact_d2_m1",
+      "region": "whole",
+      "pairedSignalResponseFraction": 0.9921581445258894,
+      "pairedResponseRMSE": 1.2260252108358705e-05
+    },
+    {
+      "id": "compact_d2_m1",
+      "region": "central64",
+      "pairedSignalResponseFraction": 0.9921665296165281,
+      "pairedResponseRMSE": 2.4520356902269402e-05
+    },
+    {
+      "id": "diffuse_d2_m1",
+      "region": "whole",
+      "pairedSignalResponseFraction": 0.26035355033653856,
+      "pairedResponseRMSE": 0.005916153589567856
+    },
+    {
+      "id": "diffuse_d2_m1",
+      "region": "central64",
+      "pairedSignalResponseFraction": 0.37793426665956176,
+      "pairedResponseRMSE": 0.008777704454251195
+    },
+    {
+      "id": "compact_d2_m2",
+      "region": "whole",
+      "pairedSignalResponseFraction": 1.001014132207391,
+      "pairedResponseRMSE": 2.296402710786206e-06
+    },
+    {
+      "id": "compact_d2_m2",
+      "region": "central64",
+      "pairedSignalResponseFraction": 1.0010071536522092,
+      "pairedResponseRMSE": 4.59218247391583e-06
+    },
+    {
+      "id": "diffuse_d2_m2",
+      "region": "whole",
+      "pairedSignalResponseFraction": 0.28788874211026955,
+      "pairedResponseRMSE": 0.006100488732573522
+    },
+    {
+      "id": "diffuse_d2_m2",
+      "region": "central64",
+      "pairedSignalResponseFraction": 0.3726482376953965,
+      "pairedResponseRMSE": 0.008862844535881162
+    },
+    {
+      "id": "compact_d4_m1",
+      "region": "whole",
+      "pairedSignalResponseFraction": 0.9920337889656476,
+      "pairedResponseRMSE": 1.2309257787382854e-05
+    },
+    {
+      "id": "compact_d4_m1",
+      "region": "central64",
+      "pairedSignalResponseFraction": 0.9921130744412585,
+      "pairedResponseRMSE": 2.4617803937508404e-05
+    },
+    {
+      "id": "diffuse_d4_m1",
+      "region": "whole",
+      "pairedSignalResponseFraction": 0.07212129299005843,
+      "pairedResponseRMSE": 0.007201115700796689
+    },
+    {
+      "id": "diffuse_d4_m1",
+      "region": "central64",
+      "pairedSignalResponseFraction": 0.164951130259797,
+      "pairedResponseRMSE": 0.011893199141434841
+    },
+    {
+      "id": "compact_d4_m2",
+      "region": "whole",
+      "pairedSignalResponseFraction": 1.0003766195986328,
+      "pairedResponseRMSE": 1.160358773798775e-06
+    },
+    {
+      "id": "compact_d4_m2",
+      "region": "central64",
+      "pairedSignalResponseFraction": 1.0004823203671003,
+      "pairedResponseRMSE": 2.3033016173898955e-06
+    },
+    {
+      "id": "diffuse_d4_m2",
+      "region": "whole",
+      "pairedSignalResponseFraction": 0.052685828095139754,
+      "pairedResponseRMSE": 0.007309981718584728
+    },
+    {
+      "id": "diffuse_d4_m2",
+      "region": "central64",
+      "pairedSignalResponseFraction": 0.1588755208882409,
+      "pairedResponseRMSE": 0.011992622216982003
+    }
+  ],
+  "limitations": [
+    "Different model fits per scene: paired response includes sample-selection/model changes.",
+    "No stochastic repeats, confidence intervals or heldout validation.",
+    "Oracle physical contrast does not certify actual estimated correction."
+  ],
+  "completeStudy": false
+}

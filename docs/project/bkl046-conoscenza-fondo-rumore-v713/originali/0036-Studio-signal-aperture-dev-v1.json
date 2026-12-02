@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-13",
+  "status": "SIGNAL_NOISE_FIXED_APERTURE_DEVELOPMENT",
+  "verification": {
+    "file": "Verifica-signal-aperture-dev-v1.json",
+    "sha256": "94c791a82e5fa9dec322283b0e813f82d9ad0b006ef77de4221334bcc8132b59"
+  },
+  "findings": [
+    "Four pixel-integrated Gaussian configurations,sigma0.6/1.8px andtotal100/1000electrons,4096Poisson+readnoise draws each; paired raw/2x2mean compared in3x3and7x7fixedapertures.",
+    "Expected flux from native-grid-independent shifted rectangle erf integrals agrees with weighted generator calculation.",
+    "For sigma0.6,1000electrons,3x3aperture: expectedrelativebias approximately-18.31percent, expectedMSEratio30.65 versus untreated;7x7nearlyremovesbias andMSEratio0.955. This conditional counterexample shows pixelvariance alone is not a decision objective.",
+    "Other cases yield different bias/variance tradeoffs. Fixed-apertureMSE is one declared estimand, not universal scientific quality."
+  ],
+  "scope": "Analytic/NumPy development, no native process yet. Exactknownbackground subtraction; signalshotnoise included. Same original aperturecoordinates; operator halfpixelshift and broadening both contribute tobias.",
+  "remaining": [
+    "Native transfer, centered/operator-aware comparison to separate shift from smoothing, realisticbackground estimation, correlatedcalibrationnoise, scientificcalibration andheldoutverification."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-signal-aperture-dev-v1.zip"
+}

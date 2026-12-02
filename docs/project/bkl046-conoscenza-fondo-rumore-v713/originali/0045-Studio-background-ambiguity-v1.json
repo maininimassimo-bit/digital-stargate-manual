@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-13",
+  "status": "CONDITIONAL_IDENTIFIABILITY_LIMIT_WITH_REPLAYABLE_PAIR",
+  "verification": {
+    "file": "Verifica-background-ambiguity-v1.json",
+    "sha256": "741a1710fe9757544030f9afbae082e1b7f4cb4365f7a6322616cb9ce72ee1ae"
+  },
+  "design": "Reuse exact128x128 diffuse_flat observations from ABE model-only study. WorldA: constant background.2 plus real broad Gaussian source. WorldB: same smooth Gaussian is additive background and real source iszero. Detector/exposure and all available input metadata assumed identical. Background family explicitly permits this smooth component.",
+  "argument": [
+    "Observed intensities are exactly identical while desired recovered astronomical signals differ. A deterministic decision based only on this observation must be the same in both worlds; a randomized decision has the same conditional distribution.",
+    "For identical fixed electron conversion and read-noise law, equal total per-pixel electron expectations yield equal independent Poisson-plus-read observation distributions. This distribution statement is algebraic; no stochastic draws or hypothesis test are claimed.",
+    "Triangle inequality implies the worst of the two RMSEs is at least half the RMSE separation of truths. The midpoint attains that minimax bound for this two-point squared-error problem. Absolute integrated-flux error obeys the analogous half-separation bound.",
+    "Retained ABE residuals illustrate the errors under each world. Their output cannot establish which physical interpretation is correct."
+  ],
+  "workflowImplication": "A master-only coordinator must state background assumptions and uncertainty, obtain constraining acquisition/multiband/field evidence when available, or retain competing workflow branches. Priors and a knowledge file can guide selection but cannot uniquely identify these two worlds from identical measurements.",
+  "limitations": [
+    "Conditional on an unconstrained smooth-background family; known blank-sky regions, external maps, flat calibration or justified physical priors can exclude one world. Availability alone does not establish accuracy of such information.",
+    "The alternative world is a mathematical diagnostic, not a claim about an actual target. No master or astronomy image changed.",
+    "Native residual a-model is analyzed before any output rescaling; no direct native corrected-flux claim.",
+    "No calibrated abstention rule, practical acceptance threshold, model training or portal implementation."
+  ],
+  "parent": {
+    "file": "Studio-ABE-diffuse-native-v1.json",
+    "sha256": "2dada840b0e2b5153a143fcf00211e1ba13407effc17a665e558c70b8ca35503"
+  },
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-background-ambiguity-v1.zip"
+}

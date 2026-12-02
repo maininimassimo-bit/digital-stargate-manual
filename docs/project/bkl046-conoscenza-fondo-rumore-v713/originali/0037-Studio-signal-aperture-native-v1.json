@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_SIGNAL_NOISE_LINEAR_OPERATOR_AND_REOPEN",
+  "verification": {
+    "file": "Verifica-signal-aperture-native-v1.json",
+    "sha256": "d09fa73806e6ba3fc416fc1033c838a0d4165196d88d4b4f827898bb0a798be2"
+  },
+  "findings": [
+    "Four native1088x1088Float64mosaics with4096independent17x17tiles perconfiguration; all16x16validpixels compared against priorNumPyoperator.",
+    "Native3x3/7x7aperture results reproduce retained paired comparisons; lower variance can coexist with higherfixed-apertureMSE depending on sourceflux,width andaperture.",
+    "All outputs finite, XISF saved and reopened exactly; initial/currentHistory andprocessparameters archived."
+  ],
+  "scope": "Exact same source+shot/readnoise development realizations, no new stochastic observations. PixelMath2x2mean, rescale/truncate disabled. Lasttile rows/columns excluded to prevent cross-tile contamination.",
+  "priorEvidence": {
+    "file": "Studio-signal-aperture-dev-v1.json",
+    "sha256": "a549011e1b4e6cc1c98cf9e15d96818814cd1d7454c1ccba8f562bd49db368f4"
+  },
+  "remaining": [
+    "Centered/operator-aware comparison to separate shift from smoothing; scientific thresholds andheldoutvalidation; representativeactualprocess/workflow comparisons."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-signal-aperture-native-v1.zip"
+}
