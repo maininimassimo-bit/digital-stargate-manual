@@ -1,0 +1,32 @@
+{
+  "status": "FROZEN_BEFORE_XP_NUMERIC_COVARIANCE_ANALYSIS",
+  "input": {
+    "file": "Studio-acquisizione-XP-candidata-NGSL-v1.json",
+    "sha256": "0e2562494007979b80d5fbf2ff3a84a0ebb4bacf4abe255cbd169d157d36c5b8"
+  },
+  "sourceSchema": {
+    "url": "https://gea.esac.esa.int/archive/documentation/GDR3/Gaia_archive/chap_datamodel/sec_dm_spectroscopic_tables/ssec_dm_xp_continuous_mean_spectrum.html",
+    "sha256": "3f58d1cf132787978ac66f987b1ecb161c22b3a60e00defb804b15b7bed34797"
+  },
+  "sourceID": "4458990005388621952",
+  "sampledChecks": [
+    "343 rows, wavelengths336+2*i nm, signed flux preserved, finite values, nonnegative quoted errors.",
+    "Declared energy-flux units retained; no photon rescaling."
+  ],
+  "covarianceOrdering": "Symmetric correlation matrix, unit diagonal, upper off-diagonal column-major: packed index=j*(j-1)//2+i for i<j.",
+  "numericChecks": [
+    "55 coefficients/errors and1485 correlations per band if n_parameters55; otherwise use recorded dimensions.",
+    "Finite errors>=0 and correlations in[-1,1], no clipping.",
+    "Independent nested-loop and packed-index matrix construction equality.",
+    "Covariance diag(errors)*correlation*diag(errors); symmetry and diagonal verified."
+  ],
+  "diagnostics": [
+    "All correlation eigenvalues reported, no spectral accuracy/uncertainty admission from PSD.",
+    "Generic coefficient linear combinations ones, alternating signs, linear ramp: full versus diagonal variances. They are not physical passband weights."
+  ],
+  "newNativeCalls": 0,
+  "scientificAdmission": false,
+  "wavelengthFrameEstablished": false,
+  "fullMarginalSpectralUncertaintyValidated": false,
+  "completeStudy": false
+}
