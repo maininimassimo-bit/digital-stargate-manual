@@ -1,0 +1,13 @@
+{
+  "schema": "BKL046_DECAM_WCS_SCREENED_G_ONLY_PLAN_V1",
+  "searchResultSha256": "c85cc6d98520170ea76eebdafe22eedb86cf08a15f6287d4239700b0d3f610ec",
+  "hduParserSha256": "ff150e55365866c63fe3c3bccaa87616d07bdb442dfa30a8e8c8e5cfe0bb1b86",
+  "originalGOnlyPlanSha256": "969eba03e8a65ca1d3d12175b0a78ac6b79fa880b8631ad5b88089930c850701",
+  "donorCalibrationSha256": "b2b4012b1805cb4f798e13837ce0b34c6de1f8cd296131b3edd21c42ae675bd0",
+  "donorHeadersSha256": "4947fd444bc9bcb85b83a3eb24b8cd1f3b92bf929f316f1709664773f8368da7",
+  "detectors": ["N4", "N12", "S4", "S12"],
+  "field": "NGC5128",
+  "preselection": "Keep the original external field and programme. On the pinned v407 archive rows require equal exposure, same UT date and time separation at most 600 s. Rank by spherical pointing separation, then time separation and visit names. Require pointing separation at most 0.1 degrees to start FITS acquisition.",
+  "geometricGate": "All four fixed CCDs must have matching SCI/DQ detector identity and dimensions in both bands. In the actual FITS, require the intersected inner WCS bounding box area at least 50 percent of the smaller bounding box on every CCD. This bounding box is a catalogue prefilter. Test every selected star in both true WCS projections before measurement.",
+  "criterion": "Keep the v407 g-only transfer rule and v405 catalogue/aperture cuts. Use at least three new measured stars. For both donors independently require lower g and g-r RMS and unchanged r, with no fitting to target photometry or clipping. Abstain if gates are unmet."
+}
