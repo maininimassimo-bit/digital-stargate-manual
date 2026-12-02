@@ -1,0 +1,187 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_SOURCE_GUIDED_NATIVE_RECONSTRUCTION",
+  "findings": [
+    "PSFEstimator source constructs adaptive sampling bounds from detected size/position and Float32 region medians. PSFFit samples the final rectangle including the upper edge. Both cases yield27x27=729pixels;this is neither stored detector rect nor srect.",
+    "PSFFit source defines mad as a10%two-tail Winsorized mean of absolute pixel/model residuals. Independent sorted/clipped and direct weighted-sum implementations agree;72 values per tail for729samples. This is not median absolute deviation or simple mean.",
+    "On four existing Gaussian/Moffat10 fits,source-guided reconstructed mad differs by less than3e-19 and reconstructed flux by less than1e-16 normalized units.36 checks pass with technical2e-14 tolerance and exact archive replay.",
+    "Flux sums only positive source-pixel minus fitted-background values. Signed sums0.10205..0.10654 differ from native0.13075..0.13285;omitted negative magnitudes0.02630..0.02870 from301..321pixels explain the difference. No assumption of unbiased aperture photometry.",
+    "Prior plain-mean failures remain immutable. The previously unresolved MAD/support question is now reconstructed only for these four interior fits;no new native calls or fields."
+  ],
+  "limitations": [
+    "Two reused fields,Gaussian and Moffat10 only;interior adaptive regions. Edge clipping,circular/near-circular fits,other profiles,formats and failure branches untested.",
+    "Technical2e-14 tolerance is numerical agreement,not a scientific accuracy threshold.",
+    "Positive-only fitted-background flux is not automatically an unbiased aperture photometric estimator. Its noise bias and operational uncertainty remain uncalibrated.",
+    "Initial32 plain-mean hypotheses remain preserved in parent study;this source-guided followup does not erase them.",
+    "Reference-source equivalence to every installed-binary branch is not proven. The adaptive-support and positive-flux contracts require further regimes before general admission."
+  ],
+  "metrics": [
+    {
+      "case": "flux10000_r0",
+      "mode": "Auto",
+      "adaptiveTrace": [
+        {
+          "rectangle": [
+            20,
+            19,
+            44,
+            43
+          ],
+          "float32Median": 0.008863650262355804
+        },
+        {
+          "rectangle": [
+            19,
+            18,
+            45,
+            44
+          ],
+          "float32Median": 0.008863169699907303
+        }
+      ],
+      "sampleBoundsInclusive": [
+        19,
+        18,
+        45,
+        44
+      ],
+      "pixelCount": 729,
+      "winsorTailCount": 72,
+      "nativeMad": 9.229389330674287e-05,
+      "reconstructedMad": 9.229389330674287e-05,
+      "plainMeanAbsoluteResidual": 9.640601171382431e-05,
+      "nativeFlux": 0.13271495776611325,
+      "positiveOnlyFlux": 0.13271495776611317,
+      "signedBackgroundSubtractedSum": 0.10550894556924403,
+      "omittedNegativeMagnitude": 0.027206012196869148,
+      "negativeResidualPixels": 308
+    },
+    {
+      "case": "flux10000_r0",
+      "mode": "Gaussian",
+      "adaptiveTrace": [
+        {
+          "rectangle": [
+            20,
+            19,
+            44,
+            43
+          ],
+          "float32Median": 0.008863650262355804
+        },
+        {
+          "rectangle": [
+            19,
+            18,
+            45,
+            44
+          ],
+          "float32Median": 0.008863169699907303
+        }
+      ],
+      "sampleBoundsInclusive": [
+        19,
+        18,
+        45,
+        44
+      ],
+      "pixelCount": 729,
+      "winsorTailCount": 72,
+      "nativeMad": 9.242248873400111e-05,
+      "reconstructedMad": 9.242248873400089e-05,
+      "plainMeanAbsoluteResidual": 9.643475158980155e-05,
+      "nativeFlux": 0.13074974300360404,
+      "positiveOnlyFlux": 0.13074974300360404,
+      "signedBackgroundSubtractedSum": 0.10205022521753487,
+      "omittedNegativeMagnitude": 0.02869951778606916,
+      "negativeResidualPixels": 321
+    },
+    {
+      "case": "flux10000_r7",
+      "mode": "Auto",
+      "adaptiveTrace": [
+        {
+          "rectangle": [
+            20,
+            19,
+            44,
+            43
+          ],
+          "float32Median": 0.008872395381331444
+        },
+        {
+          "rectangle": [
+            19,
+            18,
+            45,
+            44
+          ],
+          "float32Median": 0.00886484980583191
+        }
+      ],
+      "sampleBoundsInclusive": [
+        19,
+        18,
+        45,
+        44
+      ],
+      "pixelCount": 729,
+      "winsorTailCount": 72,
+      "nativeMad": 8.793852381174329e-05,
+      "reconstructedMad": 8.793852381174329e-05,
+      "plainMeanAbsoluteResidual": 9.355390644959818e-05,
+      "nativeFlux": 0.1328470657928532,
+      "positiveOnlyFlux": 0.13284706579285313,
+      "signedBackgroundSubtractedSum": 0.1065421221199896,
+      "omittedNegativeMagnitude": 0.026304943672863512,
+      "negativeResidualPixels": 301
+    },
+    {
+      "case": "flux10000_r7",
+      "mode": "Gaussian",
+      "adaptiveTrace": [
+        {
+          "rectangle": [
+            20,
+            19,
+            44,
+            43
+          ],
+          "float32Median": 0.008872395381331444
+        },
+        {
+          "rectangle": [
+            19,
+            18,
+            45,
+            44
+          ],
+          "float32Median": 0.00886484980583191
+        }
+      ],
+      "sampleBoundsInclusive": [
+        19,
+        18,
+        45,
+        44
+      ],
+      "pixelCount": 729,
+      "winsorTailCount": 72,
+      "nativeMad": 8.855598811909488e-05,
+      "reconstructedMad": 8.855598811909494e-05,
+      "plainMeanAbsoluteResidual": 9.354456352711657e-05,
+      "nativeFlux": 0.13078987506282533,
+      "positiveOnlyFlux": 0.13078987506282536,
+      "signedBackgroundSubtractedSum": 0.10297520493459152,
+      "omittedNegativeMagnitude": 0.027814670128233854,
+      "negativeResidualPixels": 314
+    }
+  ],
+  "verification": {
+    "file": "Verifica-PSF-winsor-v1.json",
+    "sha256": "4989dbb29c449448ca9fc4546744af9ec45d723c4baedaf6a6716a4762125c07"
+  },
+  "archive": "Prove-PSF-winsor-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}
