@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-13",
+  "status": "CONTROLLED_NUMERIC_CONTRACT_NOT_GENERAL_PHOTOMETRIC_VALIDATION",
+  "verification": {
+    "file": "Verifica-drizzle-constant-control-v1.json",
+    "sha256": "0b3b45ff3988514f07cc0a6f422cd14446a780d83db4d7ea2cfd65697b20b385"
+  },
+  "design": "Eight 32x32 constant 0.125 mono sources: repeated or four half-pixel shifts; scale 2/3, drop 1/0.5/0.25, exact square kernel, unit global normalization. XDRZ constructed explicitly from a native template, not fitted by StarAlignment. Inherited template CreationTime is not the creation time of these controls.",
+  "findings": [
+    "All 12 weight maps match independent rectangle-overlap geometry to maximum absolute error below 6e-8; coverage masks agree exactly.",
+    "On covered pixels, output equals input constant times dropShrink squared exactly in these cases, independent of scale 2 versus 3. This is an observed numeric scaling contract, not a universal photometric correction recipe.",
+    "At scale 3 and drop 0.25, repeated images leave 8192 of 9216 pixels uncovered; four half-pixel shifts leave 191 uncovered, exactly final row and final column. Zero intensity coincides with zero weight.",
+    "All 24 native image/weight products saved, finite and reopened exactly."
+  ],
+  "limitations": [
+    "No variable signal, PSF, noise, CFA, distortions, rejection, nonunit normalization or other kernels tested here.",
+    "Repeated constant data do not constitute independent stochastic trials; no calibration or held-out verification performed.",
+    "Coverage improvement is not proof of recovered angular resolution. A missing pixel must not be interpreted as measured zero sky brightness."
+  ],
+  "archive": "Prove-drizzle-constant-control-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}
