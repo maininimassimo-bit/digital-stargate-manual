@@ -1,0 +1,165 @@
+{
+  "date": "2026-10-13",
+  "status": "INTERVAL_COVERAGE_DEVELOPMENT_AND_PRECISION_PLANNING",
+  "verification": {
+    "file": "Verifica-drizzle-interval-development-v1.json",
+    "sha256": "21d6f4050b34265f904d7740d72c36807cf55c863567943d927993d781a5732a"
+  },
+  "findings": [
+    "Fixed nominal95% Gaussian intervals using the known analytic covariance contain truth in123/128 R,119/128 G,123/128 B datasets for each tested drop.",
+    "Ignoring covariance reduces containment to83/128 R,85/128 G,94/128 B, approximately64.8%,66.4%,73.4%. Same draws used for paired comparisons.",
+    "Wilson95% intervals quantify substantial finite-sample uncertainty: e.g119/128 gives about87.2%-96.3%;128 datasets do not establish percent-level precision.",
+    "For a target maximum Wilson half-width0.01, conservative algebra gives9600 independent datasets for one nominal95% interval, or17395 for a prespecified six-interval Bonferroni family. These are width calculations, not power calculations or chosen scientific gates."
+  ],
+  "metrics": [
+    {
+      "id": "noise_s2_d1",
+      "channel": "R",
+      "replicates": 128,
+      "nominalLevel": 0.95,
+      "knownVarianceIntervalCoverage": 0.9609375,
+      "knownVarianceCovered": 123,
+      "knownVarianceCoverageWilson95": [
+        0.9118129792331631,
+        0.9832013892021962
+      ],
+      "diagonalOnlyIntervalCoverage": 0.6484375,
+      "diagonalOnlyCovered": 83,
+      "diagonalOnlyCoverageWilson95": [
+        0.5624978389203745,
+        0.7257271271859276
+      ],
+      "pairedCoveredByFullOnly": 40,
+      "diagonalCoverageGaussianApproximation": 0.6882679346006544,
+      "scope": "Oracle known mean/variance, fixed symmetric Gaussian intervals; not uncertainty estimated from a science image. Wilson bounds are marginal descriptive intervals on development draws."
+    },
+    {
+      "id": "noise_s2_d1",
+      "channel": "G",
+      "replicates": 128,
+      "nominalLevel": 0.95,
+      "knownVarianceIntervalCoverage": 0.9296875,
+      "knownVarianceCovered": 119,
+      "knownVarianceCoverageWilson95": [
+        0.8717651965063937,
+        0.96257023169606
+      ],
+      "diagonalOnlyIntervalCoverage": 0.6640625,
+      "diagonalOnlyCovered": 85,
+      "diagonalOnlyCoverageWilson95": [
+        0.5785182090110383,
+        0.7400462272117168
+      ],
+      "pairedCoveredByFullOnly": 34,
+      "diagonalCoverageGaussianApproximation": 0.6882679346006544,
+      "scope": "Oracle known mean/variance, fixed symmetric Gaussian intervals; not uncertainty estimated from a science image. Wilson bounds are marginal descriptive intervals on development draws."
+    },
+    {
+      "id": "noise_s2_d1",
+      "channel": "B",
+      "replicates": 128,
+      "nominalLevel": 0.95,
+      "knownVarianceIntervalCoverage": 0.9609375,
+      "knownVarianceCovered": 123,
+      "knownVarianceCoverageWilson95": [
+        0.9118129792331631,
+        0.9832013892021962
+      ],
+      "diagonalOnlyIntervalCoverage": 0.734375,
+      "diagonalOnlyCovered": 94,
+      "diagonalOnlyCoverageWilson95": [
+        0.6518470619103658,
+        0.8032449898364271
+      ],
+      "pairedCoveredByFullOnly": 29,
+      "diagonalCoverageGaussianApproximation": 0.6882679346006544,
+      "scope": "Oracle known mean/variance, fixed symmetric Gaussian intervals; not uncertainty estimated from a science image. Wilson bounds are marginal descriptive intervals on development draws."
+    },
+    {
+      "id": "noise_s2_d05",
+      "channel": "R",
+      "replicates": 128,
+      "nominalLevel": 0.95,
+      "knownVarianceIntervalCoverage": 0.9609375,
+      "knownVarianceCovered": 123,
+      "knownVarianceCoverageWilson95": [
+        0.9118129792331631,
+        0.9832013892021962
+      ],
+      "diagonalOnlyIntervalCoverage": 0.6484375,
+      "diagonalOnlyCovered": 83,
+      "diagonalOnlyCoverageWilson95": [
+        0.5624978389203745,
+        0.7257271271859276
+      ],
+      "pairedCoveredByFullOnly": 40,
+      "diagonalCoverageGaussianApproximation": 0.6882679346006544,
+      "scope": "Oracle known mean/variance, fixed symmetric Gaussian intervals; not uncertainty estimated from a science image. Wilson bounds are marginal descriptive intervals on development draws."
+    },
+    {
+      "id": "noise_s2_d05",
+      "channel": "G",
+      "replicates": 128,
+      "nominalLevel": 0.95,
+      "knownVarianceIntervalCoverage": 0.9296875,
+      "knownVarianceCovered": 119,
+      "knownVarianceCoverageWilson95": [
+        0.8717651965063937,
+        0.96257023169606
+      ],
+      "diagonalOnlyIntervalCoverage": 0.6640625,
+      "diagonalOnlyCovered": 85,
+      "diagonalOnlyCoverageWilson95": [
+        0.5785182090110383,
+        0.7400462272117168
+      ],
+      "pairedCoveredByFullOnly": 34,
+      "diagonalCoverageGaussianApproximation": 0.6882679346006544,
+      "scope": "Oracle known mean/variance, fixed symmetric Gaussian intervals; not uncertainty estimated from a science image. Wilson bounds are marginal descriptive intervals on development draws."
+    },
+    {
+      "id": "noise_s2_d05",
+      "channel": "B",
+      "replicates": 128,
+      "nominalLevel": 0.95,
+      "knownVarianceIntervalCoverage": 0.9609375,
+      "knownVarianceCovered": 123,
+      "knownVarianceCoverageWilson95": [
+        0.9118129792331631,
+        0.9832013892021962
+      ],
+      "diagonalOnlyIntervalCoverage": 0.734375,
+      "diagonalOnlyCovered": 94,
+      "diagonalOnlyCoverageWilson95": [
+        0.6518470619103658,
+        0.8032449898364271
+      ],
+      "pairedCoveredByFullOnly": 29,
+      "diagonalCoverageGaussianApproximation": 0.6882679346006544,
+      "scope": "Oracle known mean/variance, fixed symmetric Gaussian intervals; not uncertainty estimated from a science image. Wilson bounds are marginal descriptive intervals on development draws."
+    }
+  ],
+  "samplePrecisionPlanning": {
+    "targetWilsonHalfWidth": 0.01,
+    "marginal95ConservativeN": 9600,
+    "sixComparisonsBonferroni95ConservativeN": 17395,
+    "bonferroniZ": 2.638257273476751,
+    "actualIndependentDatasets": 128,
+    "unit": "Independent complete16-frame dataset, not output pixel or native replay.",
+    "scope": "Precision planning only; neither practical acceptance tolerance nor campaign gate has been selected."
+  },
+  "limits": [
+    "Existing development draws reused; zero new draws and no calibration/verification namespace consumed.",
+    "Six reported results are dependent across drop choices; do not pool them as768 independent trials.",
+    "Normal intervals need independent verification in low-count, estimated-variance, weighted, rejected and uncertain-background regimes.",
+    "Wilson intervals use score/normal approximation; their nominal confidence is not an exact finite-sample simultaneous guarantee. Bonferroni allocation does not remove approximation error.",
+    "Precision examples do not authorize pooling dependent drop results or treating individual pixels as trials.",
+    "Known analytic variance is available from the synthetic design, not estimated from an astronomical master. No operational uncertainty estimator validated."
+  ],
+  "newDraws": 0,
+  "calibrationExecuted": false,
+  "verificationPartitionUsed": false,
+  "archive": "Prove-drizzle-interval-development-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}
