@@ -1,0 +1,1843 @@
+{
+  "allSixPhotometricCriterionMet": false,
+  "amendmentSha256": "0521ee14c65ef3d02f371c6a4881bd86f06d592003ce394f3caa4f5427776ca8",
+  "calibratedNights": [
+    "2021-11-14",
+    "2021-11-22",
+    "2023-04-08",
+    "2024-03-31",
+    "2024-04-27"
+  ],
+  "catalogue": {
+    "N12": {
+      "box": [
+        [
+          94.31682861584333,
+          -22.00968487102454
+        ],
+        [
+          94.6284787216896,
+          -21.86743244437103
+        ]
+      ],
+      "qualified": 157,
+      "querySha256": "3237218168fe7507f41454be07158cc4628eca70f219f0af11e3085fce582b0b",
+      "replySha256": "d5eb73339d7715abde2e41f7d595e667b6a405ab7ff9b5bbb7c826e9c9da2f83",
+      "rows": 160
+    },
+    "N4": {
+      "box": [
+        [
+          93.81363386799438,
+          -21.84544699245625
+        ],
+        [
+          94.12540497230741,
+          -21.70429058454247
+        ]
+      ],
+      "qualified": 156,
+      "querySha256": "fa3736568229aa7270a6615faa9cbb035aa2b73de4a6aeb18597954462bc874e",
+      "replySha256": "d376c84db01911ed38fd8753eaccbf97a7df0fd1feedee45200fd772c45fd917",
+      "rows": 160
+    },
+    "S12": {
+      "box": [
+        [
+          94.31548533408314,
+          -21.51542413209223
+        ],
+        [
+          94.62635643539494,
+          -21.37373993797425
+        ]
+      ],
+      "qualified": 154,
+      "querySha256": "b172208ccb397eadddec903f9d1cce2ef8e8e017456c525485b33c95dd983cd7",
+      "replySha256": "b1a5aa247540edce42988fe45666498a019496f57a9bafcffbf7c6ee4beca8da",
+      "rows": 160
+    },
+    "S4": {
+      "box": [
+        [
+          93.81405583156732,
+          -21.680583953774295
+        ],
+        [
+          94.12552709369587,
+          -21.539382497537332
+        ]
+      ],
+      "qualified": 160,
+      "querySha256": "29b17cce65bb80eafd6eca4186422bcf26cea7e2a3614fbf5fe350702f0be49b",
+      "replySha256": "a34121df67ec8c31fe895e3b671d014d70edab6cd5666bef52b5a29681421514",
+      "rows": 160
+    }
+  },
+  "catalogueIdsInPriorExcluded": 0,
+  "commonByDetector": {
+    "N12": 144,
+    "N4": 150,
+    "S12": 150,
+    "S4": 146
+  },
+  "missingZeroPoints": {
+    "2021-11-14": [],
+    "2021-11-22": [],
+    "2022-01-22": [
+      "N4-g",
+      "N4-r",
+      "N12-g",
+      "N12-r",
+      "S4-g",
+      "S4-r",
+      "S12-g",
+      "S12-r"
+    ],
+    "2023-04-08": [],
+    "2024-03-31": [],
+    "2024-04-27": []
+  },
+  "nativeStarted": false,
+  "nightly": {
+    "2021-11-14": {
+      "N12": {
+        "heldDetector": "N12",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.08353566990607297,
+              "pairedColor": 0.11911800094861785,
+              "r": 0.05603653043481254
+            },
+            "degradedBands": [],
+            "passes": true
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.08353566990607297,
+              "pairedColor": 0.11765469882837584,
+              "r": 0.05608107629107513
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.17025771702220555,
+          "pairedColor": 0.18731635564048896,
+          "r": 0.05608107629107513
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 144,
+        "trainedOffsets": {
+          "g": 0.11969832385248402,
+          "r": 0.005476546166486074
+        },
+        "trainingStarsByCcd": {
+          "N4": 150,
+          "S12": 150,
+          "S4": 146
+        }
+      },
+      "N4": {
+        "heldDetector": "N4",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.07045664179386432,
+              "pairedColor": 0.11420478220889123,
+              "r": 0.050523401839030445
+            },
+            "degradedBands": [
+              "r"
+            ],
+            "passes": false
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.07045664179386432,
+              "pairedColor": 0.1127002991926477,
+              "r": 0.049317156902883935
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.15282373421700743,
+          "pairedColor": 0.18007112691599214,
+          "r": 0.049317156902883935
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 150,
+        "trainedOffsets": {
+          "g": 0.1202325655079779,
+          "r": 0.006750680256741859
+        },
+        "trainingStarsByCcd": {
+          "N12": 144,
+          "S12": 150,
+          "S4": 146
+        }
+      },
+      "S12": {
+        "heldDetector": "S12",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.08452037246147684,
+              "pairedColor": 0.11154339021069236,
+              "r": 0.04874017714819115
+            },
+            "degradedBands": [
+              "r"
+            ],
+            "passes": false
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.08452037246147684,
+              "pairedColor": 0.10982294909038588,
+              "r": 0.04841836433942545
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.16899726604633933,
+          "pairedColor": 0.18244318248199135,
+          "r": 0.04841836433942545
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 150,
+        "trainedOffsets": {
+          "g": 0.12168293891455484,
+          "r": 0.006435751145643209
+        },
+        "trainingStarsByCcd": {
+          "N12": 144,
+          "N4": 150,
+          "S4": 146
+        }
+      },
+      "S4": {
+        "heldDetector": "S4",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.07780516201763972,
+              "pairedColor": 0.11553394760531953,
+              "r": 0.05125513607084532
+            },
+            "degradedBands": [
+              "r"
+            ],
+            "passes": false
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.07780516201763972,
+              "pairedColor": 0.11253461792355521,
+              "r": 0.04868140749857901
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.16131908749312351,
+          "pairedColor": 0.18565174066025558,
+          "r": 0.04868140749857901
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 146,
+        "trainedOffsets": {
+          "g": 0.12192715183559955,
+          "r": 0.010196717578637049
+        },
+        "trainingStarsByCcd": {
+          "N12": 144,
+          "N4": 150,
+          "S12": 150
+        }
+      }
+    },
+    "2021-11-22": {
+      "N12": {
+        "heldDetector": "N12",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.0839876491828033,
+              "pairedColor": 0.11812910145457844,
+              "r": 0.05761774867517336
+            },
+            "degradedBands": [],
+            "passes": true
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.0839876491828033,
+              "pairedColor": 0.1146723416029867,
+              "r": 0.06351387859910179
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.19534309695764243,
+          "pairedColor": 0.19023871362865796,
+          "r": 0.06351387859910179
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 144,
+        "trainedOffsets": {
+          "g": 0.15082286120420818,
+          "r": 0.027411644596680773
+        },
+        "trainingStarsByCcd": {
+          "N4": 150,
+          "S12": 150,
+          "S4": 146
+        }
+      },
+      "N4": {
+        "heldDetector": "N4",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.07110463098502202,
+              "pairedColor": 0.11455754737239415,
+              "r": 0.054309955713813425
+            },
+            "degradedBands": [
+              "r"
+            ],
+            "passes": false
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.07110463098502202,
+              "pairedColor": 0.1115032531920443,
+              "r": 0.05321774076294932
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.17782567346160363,
+          "pairedColor": 0.18706719611536213,
+          "r": 0.05321774076294932
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 150,
+        "trainedOffsets": {
+          "g": 0.1537123673064471,
+          "r": 0.029973071151708552
+        },
+        "trainingStarsByCcd": {
+          "N12": 144,
+          "S12": 150,
+          "S4": 146
+        }
+      },
+      "S12": {
+        "heldDetector": "S12",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.08300255140959946,
+              "pairedColor": 0.10816634068627372,
+              "r": 0.052467168395476674
+            },
+            "degradedBands": [],
+            "passes": true
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.08300255140959946,
+              "pairedColor": 0.10651822737379632,
+              "r": 0.059289019852291076
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.18936596100698938,
+          "pairedColor": 0.17880825902343564,
+          "r": 0.059289019852291076
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 150,
+        "trainedOffsets": {
+          "g": 0.15109134928109036,
+          "r": 0.02746086426819616
+        },
+        "trainingStarsByCcd": {
+          "N12": 144,
+          "N4": 150,
+          "S4": 146
+        }
+      },
+      "S4": {
+        "heldDetector": "S4",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.07956925327279304,
+              "pairedColor": 0.11614600989106698,
+              "r": 0.050113947485064696
+            },
+            "degradedBands": [
+              "r"
+            ],
+            "passes": false
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.07956925327279304,
+              "pairedColor": 0.10752805353860947,
+              "r": 0.049927088450164116
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.19378492313517123,
+          "pairedColor": 0.19536103790204665,
+          "r": 0.049927088450164116
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 146,
+        "trainedOffsets": {
+          "g": 0.14903496385377046,
+          "r": 0.031575874533546155
+        },
+        "trainingStarsByCcd": {
+          "N12": 144,
+          "N4": 150,
+          "S12": 150
+        }
+      }
+    },
+    "2023-04-08": {
+      "N12": {
+        "heldDetector": "N12",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.08593284703158773,
+              "pairedColor": 0.11904494861935935,
+              "r": 0.05639370482386848
+            },
+            "degradedBands": [],
+            "passes": true
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.08593284703158773,
+              "pairedColor": 0.11734885122069251,
+              "r": 0.0567739235265329
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.18368943339962096,
+          "pairedColor": 0.19597874781937516,
+          "r": 0.0567739235265329
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 144,
+        "trainedOffsets": {
+          "g": 0.1310616210445268,
+          "r": 0.0063384345579953205
+        },
+        "trainingStarsByCcd": {
+          "N4": 150,
+          "S12": 150,
+          "S4": 146
+        }
+      },
+      "N4": {
+        "heldDetector": "N4",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.06742514678642204,
+              "pairedColor": 0.11000895359212726,
+              "r": 0.0495633464777711
+            },
+            "degradedBands": [
+              "r"
+            ],
+            "passes": false
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.06742514678642204,
+              "pairedColor": 0.10821762065517085,
+              "r": 0.04746461778835409
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.1604408103112231,
+          "pairedColor": 0.1849133144809217,
+          "r": 0.04746461778835409
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 150,
+        "trainedOffsets": {
+          "g": 0.13679574472874378,
+          "r": 0.010321906331380859
+        },
+        "trainingStarsByCcd": {
+          "N12": 144,
+          "S12": 150,
+          "S4": 146
+        }
+      },
+      "S12": {
+        "heldDetector": "S12",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.08108872717689783,
+              "pairedColor": 0.10692630038885344,
+              "r": 0.049648128584399084
+            },
+            "degradedBands": [],
+            "passes": true
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.08108872717689783,
+              "pairedColor": 0.10537715308490202,
+              "r": 0.04980437899848062
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.1770814884506913,
+          "pairedColor": 0.18620672051296264,
+          "r": 0.04980437899848062
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 150,
+        "trainedOffsets": {
+          "g": 0.13399777590504058,
+          "r": 0.0067602514074742714
+        },
+        "trainingStarsByCcd": {
+          "N12": 144,
+          "N4": 150,
+          "S4": 146
+        }
+      },
+      "S4": {
+        "heldDetector": "S4",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.08250613431759678,
+              "pairedColor": 0.11683625836335212,
+              "r": 0.052673711415092306
+            },
+            "degradedBands": [
+              "r"
+            ],
+            "passes": false
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.08250613431759678,
+              "pairedColor": 0.11337127343275248,
+              "r": 0.050157554097500535
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.17763035199280056,
+          "pairedColor": 0.19850471539266507,
+          "r": 0.050157554097500535
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 146,
+        "trainedOffsets": {
+          "g": 0.13413749065007963,
+          "r": 0.01070582854379154
+        },
+        "trainingStarsByCcd": {
+          "N12": 144,
+          "N4": 150,
+          "S12": 150
+        }
+      }
+    },
+    "2024-03-31": {
+      "N12": {
+        "heldDetector": "N12",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.0837180991469798,
+              "pairedColor": 0.11416243027112553,
+              "r": 0.05631238604764552
+            },
+            "degradedBands": [],
+            "passes": true
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.0837180991469798,
+              "pairedColor": 0.11261349409357439,
+              "r": 0.057242002809893174
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.16260629613161354,
+          "pairedColor": 0.17230493278648837,
+          "r": 0.057242002809893174
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 144,
+        "trainedOffsets": {
+          "g": 0.11187225252628608,
+          "r": 0.007388779779994081
+        },
+        "trainingStarsByCcd": {
+          "N4": 150,
+          "S12": 150,
+          "S4": 146
+        }
+      },
+      "N4": {
+        "heldDetector": "N4",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.06915774523912298,
+              "pairedColor": 0.11128182379020424,
+              "r": 0.04894186592910073
+            },
+            "degradedBands": [
+              "r"
+            ],
+            "passes": false
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.06915774523912298,
+              "pairedColor": 0.10915610452819077,
+              "r": 0.04695446482906514
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.1446907432114892,
+          "pairedColor": 0.1701416076001276,
+          "r": 0.04695446482906514
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 150,
+        "trainedOffsets": {
+          "g": 0.11452682380689971,
+          "r": 0.01048637778369077
+        },
+        "trainingStarsByCcd": {
+          "N12": 144,
+          "S12": 150,
+          "S4": 146
+        }
+      },
+      "S12": {
+        "heldDetector": "S12",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.08103951648564543,
+              "pairedColor": 0.10637882564281684,
+              "r": 0.04911137952891406
+            },
+            "degradedBands": [],
+            "passes": true
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.08103951648564543,
+              "pairedColor": 0.1041304691081303,
+              "r": 0.04942525056791725
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.16162149281851995,
+          "pairedColor": 0.17038488818875672,
+          "r": 0.04942525056791725
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 150,
+        "trainedOffsets": {
+          "g": 0.11303341091173458,
+          "r": 0.008409317104703717
+        },
+        "trainingStarsByCcd": {
+          "N12": 144,
+          "N4": 150,
+          "S4": 146
+        }
+      },
+      "S4": {
+        "heldDetector": "S4",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.07341664690406792,
+              "pairedColor": 0.11314641571386418,
+              "r": 0.051632979286945234
+            },
+            "degradedBands": [
+              "r"
+            ],
+            "passes": false
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.07341664690406792,
+              "pairedColor": 0.1091553141568611,
+              "r": 0.047527643792202375
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.15038306138800656,
+          "pairedColor": 0.17638637131105409,
+          "r": 0.047527643792202375
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 146,
+        "trainedOffsets": {
+          "g": 0.11445665609797473,
+          "r": 0.013323365310821345
+        },
+        "trainingStarsByCcd": {
+          "N12": 144,
+          "N4": 150,
+          "S12": 150
+        }
+      }
+    },
+    "2024-04-27": {
+      "N12": {
+        "heldDetector": "N12",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.08729845735292026,
+              "pairedColor": 0.1199530540775114,
+              "r": 0.05879428609933285
+            },
+            "degradedBands": [
+              "r"
+            ],
+            "passes": false
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.08729845735292026,
+              "pairedColor": 0.11766650016180684,
+              "r": 0.05858563760409451
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.169118753861152,
+          "pairedColor": 0.18545444213165355,
+          "r": 0.05858563760409451
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 144,
+        "trainedOffsets": {
+          "g": 0.11327260960622887,
+          "r": 0.007211558517161265
+        },
+        "trainingStarsByCcd": {
+          "N4": 150,
+          "S12": 150,
+          "S4": 146
+        }
+      },
+      "N4": {
+        "heldDetector": "N4",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.07241238052565054,
+              "pairedColor": 0.11723895352557778,
+              "r": 0.05226338636484202
+            },
+            "degradedBands": [
+              "r"
+            ],
+            "passes": false
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.07241238052565054,
+              "pairedColor": 0.11337728126680137,
+              "r": 0.04845889286664055
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.1547406302483788,
+          "pairedColor": 0.18525393819441657,
+          "r": 0.04845889286664055
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 150,
+        "trainedOffsets": {
+          "g": 0.11559084359284455,
+          "r": 0.010982855948192594
+        },
+        "trainingStarsByCcd": {
+          "N12": 144,
+          "S12": 150,
+          "S4": 146
+        }
+      },
+      "S12": {
+        "heldDetector": "S12",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.07647787652829612,
+              "pairedColor": 0.10115939783970589,
+              "r": 0.05280758579537288
+            },
+            "degradedBands": [],
+            "passes": true
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.07647787652829612,
+              "pairedColor": 0.10126331042793481,
+              "r": 0.0541454598924831
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.15283614876166318,
+          "pairedColor": 0.15182959698837734,
+          "r": 0.0541454598924831
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 150,
+        "trainedOffsets": {
+          "g": 0.11785645895699481,
+          "r": 0.003973897122058645
+        },
+        "trainingStarsByCcd": {
+          "N12": 144,
+          "N4": 150,
+          "S4": 146
+        }
+      },
+      "S4": {
+        "heldDetector": "S4",
+        "models": {
+          "bothBands": {
+            "adjustedRms": {
+              "g": 0.07318380363437375,
+              "pairedColor": 0.11270825055511571,
+              "r": 0.05153809688669762
+            },
+            "degradedBands": [
+              "r"
+            ],
+            "passes": false
+          },
+          "gOnly": {
+            "adjustedRms": {
+              "g": 0.07318380363437375,
+              "pairedColor": 0.10988105834566507,
+              "r": 0.04913694624004357
+            },
+            "degradedBands": [],
+            "passes": true
+          }
+        },
+        "rawRms": {
+          "g": 0.15416662574584883,
+          "pairedColor": 0.17946997301468093,
+          "r": 0.04913694624004357
+        },
+        "status": "DESCRIPTIVE",
+        "testStars": 146,
+        "trainedOffsets": {
+          "g": 0.11743945030179503,
+          "r": 0.009853031317536676
+        },
+        "trainingStarsByCcd": {
+          "N12": 144,
+          "N4": 150,
+          "S12": 150
+        }
+      }
+    }
+  },
+  "nightlyPassedGOnly": 20,
+  "nights": {
+    "2021-11-14": "2021A-0275",
+    "2021-11-22": "2021A-0275",
+    "2022-01-22": "2021A-0275",
+    "2023-04-08": "2023A-237157",
+    "2024-03-31": "2023A-237157",
+    "2024-04-27": "2023A-237157"
+  },
+  "priorIdsCompared": 976,
+  "protocolSha256": "97e83727972fff76332fe31de3e2f95ec52c3ef5c3b32f8e92090ccbaa58ef7c",
+  "schema": "BKL046_DECAM_NGC2207_COMMON_STARS_RESULT_V1",
+  "scientificClosures": 0,
+  "stages": {
+    "2021-11-14": {
+      "N12": {
+        "paired": 156,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 157,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.302,
+              "MAGZPT": 25.055,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 157
+          },
+          "r": {
+            "aperturesPassed": 156,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.572,
+              "MAGZPT": 25.325,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 157
+          }
+        }
+      },
+      "N4": {
+        "paired": 155,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 155,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.302,
+              "MAGZPT": 25.055,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 156
+          },
+          "r": {
+            "aperturesPassed": 155,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.572,
+              "MAGZPT": 25.325,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 156
+          }
+        }
+      },
+      "S12": {
+        "paired": 153,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 153,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.302,
+              "MAGZPT": 25.055,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 154
+          },
+          "r": {
+            "aperturesPassed": 154,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.572,
+              "MAGZPT": 25.325,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 154
+          }
+        }
+      },
+      "S4": {
+        "paired": 156,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 157,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.302,
+              "MAGZPT": 25.055,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 160
+          },
+          "r": {
+            "aperturesPassed": 157,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.572,
+              "MAGZPT": 25.325,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 160
+          }
+        }
+      }
+    },
+    "2021-11-22": {
+      "N12": {
+        "paired": 155,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 155,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.186,
+              "MAGZPT": 24.939,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 157
+          },
+          "r": {
+            "aperturesPassed": 155,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.497,
+              "MAGZPT": 25.25,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 157
+          }
+        }
+      },
+      "N4": {
+        "paired": 153,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 154,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.186,
+              "MAGZPT": 24.939,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 156
+          },
+          "r": {
+            "aperturesPassed": 153,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.497,
+              "MAGZPT": 25.25,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 156
+          }
+        }
+      },
+      "S12": {
+        "paired": 154,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 154,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.186,
+              "MAGZPT": 24.939,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 154
+          },
+          "r": {
+            "aperturesPassed": 154,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.497,
+              "MAGZPT": 25.25,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 154
+          }
+        }
+      },
+      "S4": {
+        "paired": 158,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 158,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.186,
+              "MAGZPT": 24.939,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 160
+          },
+          "r": {
+            "aperturesPassed": 159,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.497,
+              "MAGZPT": 25.25,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 160
+          }
+        }
+      }
+    },
+    "2022-01-22": {
+      "N12": {
+        "paired": 151,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 153,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": null,
+              "MAGZPT": null,
+              "PHOTFLAG": 0,
+              "PHOTREF": null
+            },
+            "insideWcs": 155
+          },
+          "r": {
+            "aperturesPassed": 152,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": null,
+              "MAGZPT": null,
+              "PHOTFLAG": 0,
+              "PHOTREF": null
+            },
+            "insideWcs": 154
+          }
+        }
+      },
+      "N4": {
+        "paired": 155,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 155,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": null,
+              "MAGZPT": null,
+              "PHOTFLAG": 0,
+              "PHOTREF": null
+            },
+            "insideWcs": 156
+          },
+          "r": {
+            "aperturesPassed": 155,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": null,
+              "MAGZPT": null,
+              "PHOTFLAG": 0,
+              "PHOTREF": null
+            },
+            "insideWcs": 156
+          }
+        }
+      },
+      "S12": {
+        "paired": 154,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 154,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": null,
+              "MAGZPT": null,
+              "PHOTFLAG": 0,
+              "PHOTREF": null
+            },
+            "insideWcs": 154
+          },
+          "r": {
+            "aperturesPassed": 154,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": null,
+              "MAGZPT": null,
+              "PHOTFLAG": 0,
+              "PHOTREF": null
+            },
+            "insideWcs": 154
+          }
+        }
+      },
+      "S4": {
+        "paired": 156,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 159,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": null,
+              "MAGZPT": null,
+              "PHOTFLAG": 0,
+              "PHOTREF": null
+            },
+            "insideWcs": 160
+          },
+          "r": {
+            "aperturesPassed": 156,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": null,
+              "MAGZPT": null,
+              "PHOTFLAG": 0,
+              "PHOTREF": null
+            },
+            "insideWcs": 160
+          }
+        }
+      }
+    },
+    "2023-04-08": {
+      "N12": {
+        "paired": 152,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 155,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.113,
+              "MAGZPT": 24.866,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 157
+          },
+          "r": {
+            "aperturesPassed": 152,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.433,
+              "MAGZPT": 25.186,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 157
+          }
+        }
+      },
+      "N4": {
+        "paired": 154,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 154,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.113,
+              "MAGZPT": 24.866,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 156
+          },
+          "r": {
+            "aperturesPassed": 155,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.433,
+              "MAGZPT": 25.186,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 156
+          }
+        }
+      },
+      "S12": {
+        "paired": 154,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 154,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.113,
+              "MAGZPT": 24.866,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 154
+          },
+          "r": {
+            "aperturesPassed": 154,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.433,
+              "MAGZPT": 25.186,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 154
+          }
+        }
+      },
+      "S4": {
+        "paired": 155,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 158,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.113,
+              "MAGZPT": 24.866,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 160
+          },
+          "r": {
+            "aperturesPassed": 156,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.433,
+              "MAGZPT": 25.186,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 160
+          }
+        }
+      }
+    },
+    "2024-03-31": {
+      "N12": {
+        "paired": 155,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 155,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.126,
+              "MAGZPT": 24.879,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 156
+          },
+          "r": {
+            "aperturesPassed": 157,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.457,
+              "MAGZPT": 25.21,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 157
+          }
+        }
+      },
+      "N4": {
+        "paired": 155,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 155,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.126,
+              "MAGZPT": 24.879,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 156
+          },
+          "r": {
+            "aperturesPassed": 156,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.457,
+              "MAGZPT": 25.21,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 156
+          }
+        }
+      },
+      "S12": {
+        "paired": 152,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 154,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.126,
+              "MAGZPT": 24.879,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 154
+          },
+          "r": {
+            "aperturesPassed": 152,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.457,
+              "MAGZPT": 25.21,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 153
+          }
+        }
+      },
+      "S4": {
+        "paired": 157,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 159,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.126,
+              "MAGZPT": 24.879,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 160
+          },
+          "r": {
+            "aperturesPassed": 157,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.457,
+              "MAGZPT": 25.21,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 160
+          }
+        }
+      }
+    },
+    "2024-04-27": {
+      "N12": {
+        "paired": 153,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 155,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.14,
+              "MAGZPT": 24.893,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 157
+          },
+          "r": {
+            "aperturesPassed": 154,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.23,
+              "MAGZPT": 24.983,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 157
+          }
+        }
+      },
+      "N4": {
+        "paired": 154,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 154,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.14,
+              "MAGZPT": 24.893,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 156
+          },
+          "r": {
+            "aperturesPassed": 154,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.23,
+              "MAGZPT": 24.983,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 156
+          }
+        }
+      },
+      "S12": {
+        "paired": 153,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 153,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.14,
+              "MAGZPT": 24.893,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 154
+          },
+          "r": {
+            "aperturesPassed": 154,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.23,
+              "MAGZPT": 24.983,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 154
+          }
+        }
+      },
+      "S4": {
+        "paired": 157,
+        "perBand": {
+          "g": {
+            "aperturesPassed": 159,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.14,
+              "MAGZPT": 24.893,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 160
+          },
+          "r": {
+            "aperturesPassed": 158,
+            "headers": {
+              "BUNIT": null,
+              "EXPTIME": 50.0,
+              "MAGZERO": 29.23,
+              "MAGZPT": 24.983,
+              "PHOTFLAG": 0,
+              "PHOTREF": "PS1"
+            },
+            "insideWcs": 160
+          }
+        }
+      }
+    }
+  },
+  "temporal": {
+    "2021A-0275": {
+      "N12": {
+        "adjustedCenteredRms": {
+          "g": 0.008321957082747343,
+          "pairedColor": 0.016288793070925636,
+          "r": 0.01316048979538074
+        },
+        "bothImproved": false,
+        "nights": 2,
+        "rawCenteredRms": {
+          "g": 0.015596366776891845,
+          "pairedColor": 0.008543761385265284,
+          "r": 0.01316048979538074
+        },
+        "stars": 144,
+        "status": "DESCRIPTIVE"
+      },
+      "N4": {
+        "adjustedCenteredRms": {
+          "g": 0.009178635765820694,
+          "pairedColor": 0.015020880160927532,
+          "r": 0.01095568951866458
+        },
+        "bothImproved": false,
+        "nights": 2,
+        "rawCenteredRms": {
+          "g": 0.01582862018667023,
+          "pairedColor": 0.009001690236192482,
+          "r": 0.01095568951866458
+        },
+        "stars": 150,
+        "status": "DESCRIPTIVE"
+      },
+      "S12": {
+        "adjustedCenteredRms": {
+          "g": 0.010201824524686104,
+          "pairedColor": 0.018936535832342144,
+          "r": 0.014796645023317003
+        },
+        "bothImproved": false,
+        "nights": 2,
+        "rawCenteredRms": {
+          "g": 0.01482490545487878,
+          "pairedColor": 0.008937682506606847,
+          "r": 0.014796645023317003
+        },
+        "stars": 150,
+        "status": "DESCRIPTIVE"
+      },
+      "S4": {
+        "adjustedCenteredRms": {
+          "g": 0.010515497930377099,
+          "pairedColor": 0.012127250364898952,
+          "r": 0.01274795509635989
+        },
+        "bothImproved": false,
+        "nights": 2,
+        "rawCenteredRms": {
+          "g": 0.020501116770307953,
+          "pairedColor": 0.012040347943421577,
+          "r": 0.01274795509635989
+        },
+        "stars": 146,
+        "status": "DESCRIPTIVE"
+      }
+    },
+    "2023A-237157": {
+      "N12": {
+        "adjustedCenteredRms": {
+          "g": 0.010258002787713515,
+          "pairedColor": 0.011385981875500403,
+          "r": 0.008650525646863057
+        },
+        "bothImproved": true,
+        "nights": 3,
+        "rawCenteredRms": {
+          "g": 0.014030710580289726,
+          "pairedColor": 0.014962490817655093,
+          "r": 0.008650525646863057
+        },
+        "stars": 144,
+        "status": "DESCRIPTIVE"
+      },
+      "N4": {
+        "adjustedCenteredRms": {
+          "g": 0.010984307494787607,
+          "pairedColor": 0.012948909717376535,
+          "r": 0.007701326656602051
+        },
+        "bothImproved": false,
+        "nights": 3,
+        "rawCenteredRms": {
+          "g": 0.011890036100743868,
+          "pairedColor": 0.012664745625760457,
+          "r": 0.007701326656602051
+        },
+        "stars": 150,
+        "status": "DESCRIPTIVE"
+      },
+      "S12": {
+        "adjustedCenteredRms": {
+          "g": 0.010648014560222031,
+          "pairedColor": 0.016215210603001778,
+          "r": 0.00930734918136887
+        },
+        "bothImproved": true,
+        "nights": 3,
+        "rawCenteredRms": {
+          "g": 0.013905916081680559,
+          "pairedColor": 0.019760858415368857,
+          "r": 0.00930734918136887
+        },
+        "stars": 150,
+        "status": "DESCRIPTIVE"
+      },
+      "S4": {
+        "adjustedCenteredRms": {
+          "g": 0.012789630059413208,
+          "pairedColor": 0.011644689773241195,
+          "r": 0.00958399621465705
+        },
+        "bothImproved": true,
+        "nights": 3,
+        "rawCenteredRms": {
+          "g": 0.017069450905289007,
+          "pairedColor": 0.015875844591080192,
+          "r": 0.00958399621465705
+        },
+        "stars": 146,
+        "status": "DESCRIPTIVE"
+      }
+    },
+    "calibratedSubset": {
+      "N12": {
+        "adjustedCenteredRms": {
+          "g": 0.011652597665836354,
+          "pairedColor": 0.01579954553036192,
+          "r": 0.012904549256642882
+        },
+        "bothImproved": false,
+        "nights": 5,
+        "rawCenteredRms": {
+          "g": 0.017134681221773126,
+          "pairedColor": 0.013958239855946755,
+          "r": 0.012904549256642882
+        },
+        "stars": 144,
+        "status": "DESCRIPTIVE"
+      },
+      "N4": {
+        "adjustedCenteredRms": {
+          "g": 0.01366252330756044,
+          "pairedColor": 0.0162182992918259,
+          "r": 0.012445208137957024
+        },
+        "bothImproved": false,
+        "nights": 5,
+        "rawCenteredRms": {
+          "g": 0.017375272122146117,
+          "pairedColor": 0.012753740573565578,
+          "r": 0.012445208137957024
+        },
+        "stars": 150,
+        "status": "DESCRIPTIVE"
+      },
+      "S12": {
+        "adjustedCenteredRms": {
+          "g": 0.01184223565750249,
+          "pairedColor": 0.018317856801388536,
+          "r": 0.012457456889021494
+        },
+        "bothImproved": false,
+        "nights": 5,
+        "rawCenteredRms": {
+          "g": 0.016963496788269417,
+          "pairedColor": 0.018039322634477876,
+          "r": 0.012457456889021494
+        },
+        "stars": 150,
+        "status": "DESCRIPTIVE"
+      },
+      "S4": {
+        "adjustedCenteredRms": {
+          "g": 0.014045902066351552,
+          "pairedColor": 0.014616789937673841,
+          "r": 0.012922491436890855
+        },
+        "bothImproved": true,
+        "nights": 5,
+        "rawCenteredRms": {
+          "g": 0.02170970335046299,
+          "pairedColor": 0.016776525218941418,
+          "r": 0.012922491436890855
+        },
+        "stars": 146,
+        "status": "DESCRIPTIVE"
+      }
+    }
+  },
+  "fullReportSha256": "69a82aaae6d5efb3a8a31a4fd63d278e7ce478f73c59ec5c87cf2024d465dc09",
+  "replayIdentical": true
+}
