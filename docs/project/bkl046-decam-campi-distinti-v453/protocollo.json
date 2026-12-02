@@ -1,0 +1,18 @@
+{
+  "schema": "BKL046_DECAM_MATCHED_SYSTEM_DISTINCT_FIELDS_PROTOCOL_V1",
+  "v436Code": "c429b5cc6096b54322055a4985b47a84ff0e872239e08617298890e116a643fb",
+  "v436Plan": "8b3be21381b4d03806803f9f709320a88df520d8e204e59c502aa5353252f830",
+  "v436Result": "79347f11952c9e13dc89ee74eeebbabe525f08d26c158ed05d276c186efa8ec9",
+  "v452Code": "e8dde35b3096e800dabb6bebf40f92ed37f1e83ceadb2a6a5f766597b2b2e3bd",
+  "v452Plan": "da5f522dab00bc7129c3b912bc65c7038710c5aa6fd7e046073323e4e5634e18",
+  "fields": [
+    "NGC1365",
+    "NGC5128",
+    "NGC55",
+    "NGC300"
+  ],
+  "minXpPerCcd": 3,
+  "trialUnits": "One pair of g/r exposures and one omitted CCD per fold; if any CCD has fewer than three matched XP sources, entire visit is insufficient under the v452 four-CCD rule.",
+  "snapshotRule": "Only Gaia XP entries already captured in v436. Verify old metrics on every evaluable endpoint; enforce no source overlap with NGC2207.",
+  "testRule": "Transfer SkyMapper by the same star-specific synthetic difference; re-estimate same-night median offsets on the three other CCDs. Evaluate v452 success criterion on holdout. Track per field, without treating repeated visits or CCDs as independent samples. No tuning."
+}
