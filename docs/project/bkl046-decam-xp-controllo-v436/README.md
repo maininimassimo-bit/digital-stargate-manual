@@ -1,0 +1,7 @@
+# BKL-046 — Controllo fotometrico Gaia XP nelle bande DECam
+
+Sono stati acquisiti e qualificati tutti i 185 spettri continui Gaia DR3 delle stelle GSPC già selezionate in v435. Si sono usati i 55 coefficienti per braccio e le covarianze pubblicate. La sintesi riusa la risposta media del piano focale DECam e la variante senza l'atmosfera di riferimento già fissate in v327. Gli scarti g stimati da SkyMapper su tre CCD sono rimasti fissi. Gli spettri Gaia servono solo per valutare il quarto CCD. [Spettri Gaia DR3 XP](https://gaia.aip.de/metadata/gaiadr3/xp_continuous_mean_spectrum/) · [Servizio TAP ARI](https://gaia.ari.uni-heidelberg.de/help.html)
+
+L'RMS diminuisce in g e g−r in tutti i 22 CCD-visita valutabili per entrambe le risposte. Due CCD di NGC55 non hanno stelle nel sottoinsieme. Con la risposta di riferimento, dopo la correzione, l'RMS g varia da 0,1941 a 0,3391 mag e quello g−r da 0,1732 a 0,4531 mag. Il massimo limite superiore della deviazione standard di g−r dovuta ai coefficienti XP è circa 0,030 mag. Il valore esclude errori DECam, curve di risposta, atmosfera e calibrazione. La banda r resta invariata.
+
+È un controllo sullo stesso insieme di campi con riferimento spettrale in bande DECam sintetiche. Restano da verificare la trasmissione per rivelatore e notte, le covarianze delle misure DECam, l'accuratezza assoluta e il trasferimento a campi nuovi. La replica sugli stessi byte è identica. I dati spettrali originali restano nell'archivio H:. Nessuna prova nativa o chiusura scientifica.
