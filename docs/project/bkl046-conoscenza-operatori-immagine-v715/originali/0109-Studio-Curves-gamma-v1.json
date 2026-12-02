@@ -1,0 +1,834 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_TRANSFER_DEPENDENCE_WITH_RETAINED_NEAR_ZERO_RESIDUAL",
+  "verification": {
+    "file": "Verifica-Curves-gamma-v3.json",
+    "sha256": "cbd038e6f06757695324b589e948fd831f37fb1cbe4ef08a98c647d3d3e2faa5"
+  },
+  "findings": [
+    "Twelve new CurvesTransformation cases:the six earlier H/S palette configurations repeated with local powergamma2.2 and sRGB transfer.12 RGBWorkingSpace setups separate. All input pixel arrays match gamma1 parents exactly; changing metadata did not re-encode samples.",
+    "48 checks47 pass; s_boost_power reference encoded-residual exceeds1e-10,max1.532964e-7 over1183 channel samples. All discrepant samples lie below1e-6; maximum decoded-linear residual2.78e-15. Consistent with near-zero cancellation amplified by power encoding,not proven instruction-level cause. Original failure remains.",
+    "Power and sRGB outputs differ by up to0.0486284 for H_and_S despite identical pixels and primaries; gamma1 versus power differs up to0.505033. Identity stays exact. This compares interpretations of the same samples,not equivalent color encodings or a ranking of scientifically appropriate gamma.",
+    "S_half HSV hue change reaches11.2960 degrees for power and9.45619 for sRGB on chromatic support. H1 still renders selected reds nearly neutral in both transfer functions. Out-of-gamut H_invert changes normalizedL* up to0.0785018.",
+    "Within strictly in-gamut reference samples,power L* residual up to6.02e-9 versus sRGB about4.45e-16; actual power gamma and inverse use Float32 precision and are archived. Do not declare bit-exact lightness preservation.",
+    "Initial analyzers retained: v1 assumed explicit RGBWS XML and stopped on omitted default sRGB; v2 compared XML decimal coefficients to native values at an overstrict Binary64 precision. v3 compares at documented Float32 coefficient precision and separately verifies reconstructed matrices against native readback.",
+    "Read-only metadata probe opened36 existing inputs/outputs,all file SHA256 unchanged. It confirms default sRGB interpretation where XML RGBWS element is absent. Extracted archive reproduces full analysis and residual diagnostic exactly."
+  ],
+  "metrics": [
+    {
+      "case": "identity_power",
+      "mode": "power",
+      "actualGamma": 2.200000047683716,
+      "actualGammaInverseFloat32": 0.45454543828964233,
+      "workspace": {
+        "gamma": 2.200000047683716,
+        "srgbGamma": false,
+        "x": [
+          0.6484310030937195,
+          0.321152001619339,
+          0.1558859944343567
+        ],
+        "y": [
+          0.33085599541664124,
+          0.5978710055351257,
+          0.06604400277137756
+        ],
+        "Y": [
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795
+        ],
+        "rgbToCIEXYZMatrix": [
+          0.4360509216785431,
+          0.3850831091403961,
+          0.14308589696884155,
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795,
+          0.01392888929694891,
+          0.09709695726633072,
+          0.714181125164032
+        ],
+        "cieXNormalizationFactor": 0.9642199277877808,
+        "cieZNormalizationFactor": 0.8252069717273116,
+        "explicitXISFWorkingSpaceElement": true
+      },
+      "oracleMaxError": 0.0,
+      "maxPixelDifferenceFromLinearWorkspace": 0.0,
+      "maxLightnessChange": 0.0,
+      "gamutDiagnostics": [
+        {
+          "margin": 0,
+          "outsidePixelCount": 0,
+          "maxLightnessChangeInside": 0.0
+        },
+        {
+          "margin": 1e-12,
+          "outsidePixelCount": 0,
+          "maxLightnessChangeInside": 0.0
+        },
+        {
+          "margin": 1e-07,
+          "outsidePixelCount": 0,
+          "maxLightnessChangeInside": 0.0
+        }
+      ],
+      "chromaticSupportCutoff": 1e-06,
+      "hueSupportCount": 3072,
+      "maxInputHueChangeDegrees": 0.0,
+      "maxSaturationDifferenceFromMappedS": 0.0,
+      "hueOneChromaticInputCount": 0,
+      "hueOneOutputMaxSaturation": null
+    },
+    {
+      "case": "s_zero_power",
+      "mode": "power",
+      "actualGamma": 2.200000047683716,
+      "actualGammaInverseFloat32": 0.45454543828964233,
+      "workspace": {
+        "gamma": 2.200000047683716,
+        "srgbGamma": false,
+        "x": [
+          0.6484310030937195,
+          0.321152001619339,
+          0.1558859944343567
+        ],
+        "y": [
+          0.33085599541664124,
+          0.5978710055351257,
+          0.06604400277137756
+        ],
+        "Y": [
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795
+        ],
+        "rgbToCIEXYZMatrix": [
+          0.4360509216785431,
+          0.3850831091403961,
+          0.14308589696884155,
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795,
+          0.01392888929694891,
+          0.09709695726633072,
+          0.714181125164032
+        ],
+        "cieXNormalizationFactor": 0.9642199277877808,
+        "cieZNormalizationFactor": 0.8252069717273116,
+        "explicitXISFWorkingSpaceElement": true
+      },
+      "oracleMaxError": 1.2430952534697726e-13,
+      "maxPixelDifferenceFromLinearWorkspace": 0.28254676056095174,
+      "maxLightnessChange": 6.012073727745815e-09,
+      "gamutDiagnostics": [
+        {
+          "margin": 0,
+          "outsidePixelCount": 1,
+          "maxLightnessChangeInside": 6.012073727745815e-09
+        },
+        {
+          "margin": 1e-12,
+          "outsidePixelCount": 1,
+          "maxLightnessChangeInside": 6.012073727745815e-09
+        },
+        {
+          "margin": 1e-07,
+          "outsidePixelCount": 0,
+          "maxLightnessChangeInside": 6.012073727745815e-09
+        }
+      ],
+      "chromaticSupportCutoff": 1e-06,
+      "hueSupportCount": 0,
+      "maxInputHueChangeDegrees": null,
+      "maxSaturationDifferenceFromMappedS": 5.2575669073995254e-08,
+      "hueOneChromaticInputCount": 0,
+      "hueOneOutputMaxSaturation": null
+    },
+    {
+      "case": "s_half_power",
+      "mode": "power",
+      "actualGamma": 2.200000047683716,
+      "actualGammaInverseFloat32": 0.45454543828964233,
+      "workspace": {
+        "gamma": 2.200000047683716,
+        "srgbGamma": false,
+        "x": [
+          0.6484310030937195,
+          0.321152001619339,
+          0.1558859944343567
+        ],
+        "y": [
+          0.33085599541664124,
+          0.5978710055351257,
+          0.06604400277137756
+        ],
+        "Y": [
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795
+        ],
+        "rgbToCIEXYZMatrix": [
+          0.4360509216785431,
+          0.3850831091403961,
+          0.14308589696884155,
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795,
+          0.01392888929694891,
+          0.09709695726633072,
+          0.714181125164032
+        ],
+        "cieXNormalizationFactor": 0.9642199277877808,
+        "cieZNormalizationFactor": 0.8252069717273116,
+        "explicitXISFWorkingSpaceElement": true
+      },
+      "oracleMaxError": 2.511210098372907e-13,
+      "maxPixelDifferenceFromLinearWorkspace": 0.47483254524085017,
+      "maxLightnessChange": 6.012073283656605e-09,
+      "gamutDiagnostics": [
+        {
+          "margin": 0,
+          "outsidePixelCount": 1,
+          "maxLightnessChangeInside": 6.012073283656605e-09
+        },
+        {
+          "margin": 1e-12,
+          "outsidePixelCount": 1,
+          "maxLightnessChangeInside": 6.012073283656605e-09
+        },
+        {
+          "margin": 1e-07,
+          "outsidePixelCount": 0,
+          "maxLightnessChangeInside": 6.012073283656605e-09
+        }
+      ],
+      "chromaticSupportCutoff": 1e-06,
+      "hueSupportCount": 3072,
+      "maxInputHueChangeDegrees": 11.296018357617168,
+      "maxSaturationDifferenceFromMappedS": 0.2775923843389494,
+      "hueOneChromaticInputCount": 0,
+      "hueOneOutputMaxSaturation": null
+    },
+    {
+      "case": "s_boost_power",
+      "mode": "power",
+      "actualGamma": 2.200000047683716,
+      "actualGammaInverseFloat32": 0.45454543828964233,
+      "workspace": {
+        "gamma": 2.200000047683716,
+        "srgbGamma": false,
+        "x": [
+          0.6484310030937195,
+          0.321152001619339,
+          0.1558859944343567
+        ],
+        "y": [
+          0.33085599541664124,
+          0.5978710055351257,
+          0.06604400277137756
+        ],
+        "Y": [
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795
+        ],
+        "rgbToCIEXYZMatrix": [
+          0.4360509216785431,
+          0.3850831091403961,
+          0.14308589696884155,
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795,
+          0.01392888929694891,
+          0.09709695726633072,
+          0.714181125164032
+        ],
+        "cieXNormalizationFactor": 0.9642199277877808,
+        "cieZNormalizationFactor": 0.8252069717273116,
+        "explicitXISFWorkingSpaceElement": true
+      },
+      "oracleMaxError": 1.5329640194663666e-07,
+      "maxPixelDifferenceFromLinearWorkspace": 0.3416100456488731,
+      "maxLightnessChange": 6.012073283656605e-09,
+      "gamutDiagnostics": [
+        {
+          "margin": 0,
+          "outsidePixelCount": 610,
+          "maxLightnessChangeInside": 6.012073283656605e-09
+        },
+        {
+          "margin": 1e-12,
+          "outsidePixelCount": 1,
+          "maxLightnessChangeInside": 6.012073283656605e-09
+        },
+        {
+          "margin": 1e-07,
+          "outsidePixelCount": 0,
+          "maxLightnessChangeInside": 6.012073283656605e-09
+        }
+      ],
+      "chromaticSupportCutoff": 1e-06,
+      "hueSupportCount": 3072,
+      "maxInputHueChangeDegrees": 13.547885748085179,
+      "maxSaturationDifferenceFromMappedS": 0.4040047857655351,
+      "hueOneChromaticInputCount": 0,
+      "hueOneOutputMaxSaturation": null
+    },
+    {
+      "case": "h_invert_power",
+      "mode": "power",
+      "actualGamma": 2.200000047683716,
+      "actualGammaInverseFloat32": 0.45454543828964233,
+      "workspace": {
+        "gamma": 2.200000047683716,
+        "srgbGamma": false,
+        "x": [
+          0.6484310030937195,
+          0.321152001619339,
+          0.1558859944343567
+        ],
+        "y": [
+          0.33085599541664124,
+          0.5978710055351257,
+          0.06604400277137756
+        ],
+        "Y": [
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795
+        ],
+        "rgbToCIEXYZMatrix": [
+          0.4360509216785431,
+          0.3850831091403961,
+          0.14308589696884155,
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795,
+          0.01392888929694891,
+          0.09709695726633072,
+          0.714181125164032
+        ],
+        "cieXNormalizationFactor": 0.9642199277877808,
+        "cieZNormalizationFactor": 0.8252069717273116,
+        "explicitXISFWorkingSpaceElement": true
+      },
+      "oracleMaxError": 4.800900887773352e-13,
+      "maxPixelDifferenceFromLinearWorkspace": 0.5050329880459554,
+      "maxLightnessChange": 0.07850181177791804,
+      "gamutDiagnostics": [
+        {
+          "margin": 0,
+          "outsidePixelCount": 1269,
+          "maxLightnessChangeInside": 6.012073283656605e-09
+        },
+        {
+          "margin": 1e-12,
+          "outsidePixelCount": 1269,
+          "maxLightnessChangeInside": 6.012073283656605e-09
+        },
+        {
+          "margin": 1e-07,
+          "outsidePixelCount": 1223,
+          "maxLightnessChangeInside": 2.0009786333430313e-07
+        }
+      ],
+      "chromaticSupportCutoff": 1e-06,
+      "hueSupportCount": 2816,
+      "maxInputHueChangeDegrees": 174.40030579159546,
+      "maxSaturationDifferenceFromMappedS": 0.9999999922188297,
+      "hueOneChromaticInputCount": 256,
+      "hueOneOutputMaxSaturation": 1.1965540647739196e-08
+    },
+    {
+      "case": "h_and_s_power",
+      "mode": "power",
+      "actualGamma": 2.200000047683716,
+      "actualGammaInverseFloat32": 0.45454543828964233,
+      "workspace": {
+        "gamma": 2.200000047683716,
+        "srgbGamma": false,
+        "x": [
+          0.6484310030937195,
+          0.321152001619339,
+          0.1558859944343567
+        ],
+        "y": [
+          0.33085599541664124,
+          0.5978710055351257,
+          0.06604400277137756
+        ],
+        "Y": [
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795
+        ],
+        "rgbToCIEXYZMatrix": [
+          0.4360509216785431,
+          0.3850831091403961,
+          0.14308589696884155,
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795,
+          0.01392888929694891,
+          0.09709695726633072,
+          0.714181125164032
+        ],
+        "cieXNormalizationFactor": 0.9642199277877808,
+        "cieZNormalizationFactor": 0.8252069717273116,
+        "explicitXISFWorkingSpaceElement": true
+      },
+      "oracleMaxError": 1.410341027990869e-13,
+      "maxPixelDifferenceFromLinearWorkspace": 0.28254676056095174,
+      "maxLightnessChange": 0.02953371702827612,
+      "gamutDiagnostics": [
+        {
+          "margin": 0,
+          "outsidePixelCount": 765,
+          "maxLightnessChangeInside": 6.012073283656605e-09
+        },
+        {
+          "margin": 1e-12,
+          "outsidePixelCount": 765,
+          "maxLightnessChangeInside": 6.012073283656605e-09
+        },
+        {
+          "margin": 1e-07,
+          "outsidePixelCount": 589,
+          "maxLightnessChangeInside": 2.0084038790391112e-07
+        }
+      ],
+      "chromaticSupportCutoff": 1e-06,
+      "hueSupportCount": 2816,
+      "maxInputHueChangeDegrees": 178.83511239378805,
+      "maxSaturationDifferenceFromMappedS": 0.6666666666666667,
+      "hueOneChromaticInputCount": 256,
+      "hueOneOutputMaxSaturation": 1.1965540647739196e-08
+    },
+    {
+      "case": "identity_srgb",
+      "mode": "srgb",
+      "actualGamma": 2.200000047683716,
+      "actualGammaInverseFloat32": null,
+      "workspace": {
+        "gamma": 2.200000047683716,
+        "srgbGamma": true,
+        "x": [
+          0.6484310030937195,
+          0.321152001619339,
+          0.1558859944343567
+        ],
+        "y": [
+          0.33085599541664124,
+          0.5978710055351257,
+          0.06604400277137756
+        ],
+        "Y": [
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795
+        ],
+        "rgbToCIEXYZMatrix": [
+          0.4360509216785431,
+          0.3850831091403961,
+          0.14308589696884155,
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795,
+          0.01392888929694891,
+          0.09709695726633072,
+          0.714181125164032
+        ],
+        "cieXNormalizationFactor": 0.9642199277877808,
+        "cieZNormalizationFactor": 0.8252069717273116,
+        "explicitXISFWorkingSpaceElement": false
+      },
+      "oracleMaxError": 0.0,
+      "maxPixelDifferenceFromLinearWorkspace": 0.0,
+      "maxLightnessChange": 0.0,
+      "gamutDiagnostics": [
+        {
+          "margin": 0,
+          "outsidePixelCount": 0,
+          "maxLightnessChangeInside": 0.0
+        },
+        {
+          "margin": 1e-12,
+          "outsidePixelCount": 0,
+          "maxLightnessChangeInside": 0.0
+        },
+        {
+          "margin": 1e-07,
+          "outsidePixelCount": 0,
+          "maxLightnessChangeInside": 0.0
+        }
+      ],
+      "chromaticSupportCutoff": 1e-06,
+      "hueSupportCount": 3072,
+      "maxInputHueChangeDegrees": 0.0,
+      "maxSaturationDifferenceFromMappedS": 0.0,
+      "hueOneChromaticInputCount": 0,
+      "hueOneOutputMaxSaturation": null
+    },
+    {
+      "case": "s_zero_srgb",
+      "mode": "srgb",
+      "actualGamma": 2.200000047683716,
+      "actualGammaInverseFloat32": null,
+      "workspace": {
+        "gamma": 2.200000047683716,
+        "srgbGamma": true,
+        "x": [
+          0.6484310030937195,
+          0.321152001619339,
+          0.1558859944343567
+        ],
+        "y": [
+          0.33085599541664124,
+          0.5978710055351257,
+          0.06604400277137756
+        ],
+        "Y": [
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795
+        ],
+        "rgbToCIEXYZMatrix": [
+          0.4360509216785431,
+          0.3850831091403961,
+          0.14308589696884155,
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795,
+          0.01392888929694891,
+          0.09709695726633072,
+          0.714181125164032
+        ],
+        "cieXNormalizationFactor": 0.9642199277877808,
+        "cieZNormalizationFactor": 0.8252069717273116,
+        "explicitXISFWorkingSpaceElement": false
+      },
+      "oracleMaxError": 1.4432899320127035e-15,
+      "maxPixelDifferenceFromLinearWorkspace": 0.2865352450981389,
+      "maxLightnessChange": 1.0764631408477499e-09,
+      "gamutDiagnostics": [
+        {
+          "margin": 0,
+          "outsidePixelCount": 1,
+          "maxLightnessChangeInside": 4.440892098500626e-16
+        },
+        {
+          "margin": 1e-12,
+          "outsidePixelCount": 1,
+          "maxLightnessChangeInside": 4.440892098500626e-16
+        },
+        {
+          "margin": 1e-07,
+          "outsidePixelCount": 0,
+          "maxLightnessChangeInside": 1.0764631408477499e-09
+        }
+      ],
+      "chromaticSupportCutoff": 1e-06,
+      "hueSupportCount": 0,
+      "maxInputHueChangeDegrees": null,
+      "maxSaturationDifferenceFromMappedS": 1.0905832754068476e-07,
+      "hueOneChromaticInputCount": 0,
+      "hueOneOutputMaxSaturation": null
+    },
+    {
+      "case": "s_half_srgb",
+      "mode": "srgb",
+      "actualGamma": 2.200000047683716,
+      "actualGammaInverseFloat32": null,
+      "workspace": {
+        "gamma": 2.200000047683716,
+        "srgbGamma": true,
+        "x": [
+          0.6484310030937195,
+          0.321152001619339,
+          0.1558859944343567
+        ],
+        "y": [
+          0.33085599541664124,
+          0.5978710055351257,
+          0.06604400277137756
+        ],
+        "Y": [
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795
+        ],
+        "rgbToCIEXYZMatrix": [
+          0.4360509216785431,
+          0.3850831091403961,
+          0.14308589696884155,
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795,
+          0.01392888929694891,
+          0.09709695726633072,
+          0.714181125164032
+        ],
+        "cieXNormalizationFactor": 0.9642199277877808,
+        "cieZNormalizationFactor": 0.8252069717273116,
+        "explicitXISFWorkingSpaceElement": false
+      },
+      "oracleMaxError": 2.8033131371785203e-15,
+      "maxPixelDifferenceFromLinearWorkspace": 0.48403635097093367,
+      "maxLightnessChange": 1.0764631408477499e-09,
+      "gamutDiagnostics": [
+        {
+          "margin": 0,
+          "outsidePixelCount": 1,
+          "maxLightnessChangeInside": 4.440892098500626e-16
+        },
+        {
+          "margin": 1e-12,
+          "outsidePixelCount": 1,
+          "maxLightnessChangeInside": 4.440892098500626e-16
+        },
+        {
+          "margin": 1e-07,
+          "outsidePixelCount": 0,
+          "maxLightnessChangeInside": 1.0764631408477499e-09
+        }
+      ],
+      "chromaticSupportCutoff": 1e-06,
+      "hueSupportCount": 3072,
+      "maxInputHueChangeDegrees": 9.456185547560793,
+      "maxSaturationDifferenceFromMappedS": 0.36538336408166017,
+      "hueOneChromaticInputCount": 0,
+      "hueOneOutputMaxSaturation": null
+    },
+    {
+      "case": "s_boost_srgb",
+      "mode": "srgb",
+      "actualGamma": 2.200000047683716,
+      "actualGammaInverseFloat32": null,
+      "workspace": {
+        "gamma": 2.200000047683716,
+        "srgbGamma": true,
+        "x": [
+          0.6484310030937195,
+          0.321152001619339,
+          0.1558859944343567
+        ],
+        "y": [
+          0.33085599541664124,
+          0.5978710055351257,
+          0.06604400277137756
+        ],
+        "Y": [
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795
+        ],
+        "rgbToCIEXYZMatrix": [
+          0.4360509216785431,
+          0.3850831091403961,
+          0.14308589696884155,
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795,
+          0.01392888929694891,
+          0.09709695726633072,
+          0.714181125164032
+        ],
+        "cieXNormalizationFactor": 0.9642199277877808,
+        "cieZNormalizationFactor": 0.8252069717273116,
+        "explicitXISFWorkingSpaceElement": false
+      },
+      "oracleMaxError": 1.1191934795815536e-14,
+      "maxPixelDifferenceFromLinearWorkspace": 0.3333165102741046,
+      "maxLightnessChange": 1.0764631408477499e-09,
+      "gamutDiagnostics": [
+        {
+          "margin": 0,
+          "outsidePixelCount": 606,
+          "maxLightnessChangeInside": 4.440892098500626e-16
+        },
+        {
+          "margin": 1e-12,
+          "outsidePixelCount": 1,
+          "maxLightnessChangeInside": 4.440892098500626e-16
+        },
+        {
+          "margin": 1e-07,
+          "outsidePixelCount": 0,
+          "maxLightnessChangeInside": 1.0764631408477499e-09
+        }
+      ],
+      "chromaticSupportCutoff": 1e-06,
+      "hueSupportCount": 3072,
+      "maxInputHueChangeDegrees": 8.827202493892528,
+      "maxSaturationDifferenceFromMappedS": 0.2584319682711709,
+      "hueOneChromaticInputCount": 0,
+      "hueOneOutputMaxSaturation": null
+    },
+    {
+      "case": "h_invert_srgb",
+      "mode": "srgb",
+      "actualGamma": 2.200000047683716,
+      "actualGammaInverseFloat32": null,
+      "workspace": {
+        "gamma": 2.200000047683716,
+        "srgbGamma": true,
+        "x": [
+          0.6484310030937195,
+          0.321152001619339,
+          0.1558859944343567
+        ],
+        "y": [
+          0.33085599541664124,
+          0.5978710055351257,
+          0.06604400277137756
+        ],
+        "Y": [
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795
+        ],
+        "rgbToCIEXYZMatrix": [
+          0.4360509216785431,
+          0.3850831091403961,
+          0.14308589696884155,
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795,
+          0.01392888929694891,
+          0.09709695726633072,
+          0.714181125164032
+        ],
+        "cieXNormalizationFactor": 0.9642199277877808,
+        "cieZNormalizationFactor": 0.8252069717273116,
+        "explicitXISFWorkingSpaceElement": false
+      },
+      "oracleMaxError": 1.5543122344752192e-15,
+      "maxPixelDifferenceFromLinearWorkspace": 0.49019514392729013,
+      "maxLightnessChange": 0.07850181400563727,
+      "gamutDiagnostics": [
+        {
+          "margin": 0,
+          "outsidePixelCount": 915,
+          "maxLightnessChangeInside": 4.440892098500626e-16
+        },
+        {
+          "margin": 1e-12,
+          "outsidePixelCount": 915,
+          "maxLightnessChangeInside": 4.440892098500626e-16
+        },
+        {
+          "margin": 1e-07,
+          "outsidePixelCount": 914,
+          "maxLightnessChangeInside": 1.0764631408477499e-09
+        }
+      ],
+      "chromaticSupportCutoff": 1e-06,
+      "hueSupportCount": 2816,
+      "maxInputHueChangeDegrees": 179.99999927812735,
+      "maxSaturationDifferenceFromMappedS": 0.9999999920941803,
+      "hueOneChromaticInputCount": 256,
+      "hueOneOutputMaxSaturation": 1.2153543200491622e-08
+    },
+    {
+      "case": "h_and_s_srgb",
+      "mode": "srgb",
+      "actualGamma": 2.200000047683716,
+      "actualGammaInverseFloat32": null,
+      "workspace": {
+        "gamma": 2.200000047683716,
+        "srgbGamma": true,
+        "x": [
+          0.6484310030937195,
+          0.321152001619339,
+          0.1558859944343567
+        ],
+        "y": [
+          0.33085599541664124,
+          0.5978710055351257,
+          0.06604400277137756
+        ],
+        "Y": [
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795
+        ],
+        "rgbToCIEXYZMatrix": [
+          0.4360509216785431,
+          0.3850831091403961,
+          0.14308589696884155,
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795,
+          0.01392888929694891,
+          0.09709695726633072,
+          0.714181125164032
+        ],
+        "cieXNormalizationFactor": 0.9642199277877808,
+        "cieZNormalizationFactor": 0.8252069717273116,
+        "explicitXISFWorkingSpaceElement": false
+      },
+      "oracleMaxError": 2.0122792321330962e-15,
+      "maxPixelDifferenceFromLinearWorkspace": 0.2865352450981389,
+      "maxLightnessChange": 0.02994783222839925,
+      "gamutDiagnostics": [
+        {
+          "margin": 0,
+          "outsidePixelCount": 393,
+          "maxLightnessChangeInside": 4.440892098500626e-16
+        },
+        {
+          "margin": 1e-12,
+          "outsidePixelCount": 393,
+          "maxLightnessChangeInside": 4.440892098500626e-16
+        },
+        {
+          "margin": 1e-07,
+          "outsidePixelCount": 392,
+          "maxLightnessChangeInside": 1.0764631408477499e-09
+        }
+      ],
+      "chromaticSupportCutoff": 1e-06,
+      "hueSupportCount": 2816,
+      "maxInputHueChangeDegrees": 179.9999994671977,
+      "maxSaturationDifferenceFromMappedS": 0.625,
+      "hueOneChromaticInputCount": 256,
+      "hueOneOutputMaxSaturation": 1.2153543200491622e-08
+    }
+  ],
+  "powerVsSRGB": [
+    {
+      "case": "identity",
+      "maxPowerSRGBPixelDifference": 0.0
+    },
+    {
+      "case": "s_zero",
+      "maxPowerSRGBPixelDifference": 0.030070324000379005
+    },
+    {
+      "case": "s_half",
+      "maxPowerSRGBPixelDifference": 0.031659616892373246
+    },
+    {
+      "case": "s_boost",
+      "maxPowerSRGBPixelDifference": 0.034301817122193705
+    },
+    {
+      "case": "h_invert",
+      "maxPowerSRGBPixelDifference": 0.04430390209349987
+    },
+    {
+      "case": "h_and_s",
+      "maxPowerSRGBPixelDifference": 0.04862836098804376
+    }
+  ],
+  "limitations": [
+    "Selected normalized palette,one primary/weight set,Float64,three transfer interpretations including existing gamma1. Other primaries,encoding conversions,integer types,masks and Lab/Lch compositions remain untested.",
+    "Metadata changes without re-encoding are diagnostic interventions,not a recommended processing workflow. Master encoding and local RGBWS provenance are prerequisites for automated decisions.",
+    "Near-neutral hue threshold1e-6 and gamut margins are numerical diagnostics,not calibrated scientific acceptance. Original encoded residual failure is not relabeled as passing.",
+    "No new noise fields,physical photometry,real-catalog or visual acceptance; scientific campaign incomplete."
+  ],
+  "archive": "Prove-Curves-gamma-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

@@ -1,0 +1,605 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_LAB_COMPONENT_INTERACTION_AND_SEPARATE_SEQUENCE",
+  "verification": {
+    "file": "Verifica-Curves-Lab-v1.json",
+    "sha256": "28a8d8d4cf2f7ad811805dd2e100ce2f870d1cad9f3fc8a07b3d8daa44ae32f3"
+  },
+  "findings": [
+    "Nine single-invocation gamma1 RGB+alpha palette cases:L,a,b,c,Lab,Lc,ac,bc,Labc. Three follow-up sequences split ac,bc,Labc into first Lab stage and separate c stage.15 Curves calls plus12 separate local RGBWS setups.53 checks52 pass,one original ac component-effect failure retained.",
+    "Selected joint ac output is bit-identical to a alone,despite nonidentity c. The all-selected-components reference differs by up to0.63069645. Joint bc differs from b alone by0.41449188. Public source initializes c in the Labc path conditionally on b being nonidentity;the conditional model matches all9 native outputs within4.22e-15.",
+    "Separate a-then-c follows the all-selected-components reference within3.11e-15 and differs from joint ac by0.63069645. Each saved intermediate exactly matches corresponding standalone a,b,Lab output. Separate bc/Labc agree with joint versions within1.12e-16 in these fixtures.",
+    "The split sequence is a scoped behavioral workaround. It is not a general recommendation to split all curves,does not modify installed code,and does not establish scientific suitability for a master.",
+    "Even chrominance-only a/b cases change final normalized L* by up to0.0341195/0.0181961 on this palette. Do not equate component targeting with guaranteed preservation of all other final color components.",
+    "Alpha remains unchanged. Extracted-archive replay exactly reproduces complete analysis,including original selected-component failure and successful separate sequence."
+  ],
+  "metrics": {
+    "joint": [
+      {
+        "case": "l",
+        "parameters": {
+          "L": [
+            [
+              0,
+              0
+            ],
+            [
+              0.5,
+              0.6
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "a": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "b": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "c": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        "sourceBranchMaxError": 2.9976021664879227e-15,
+        "allSelectedComponentsMaxError": 2.9976021664879227e-15,
+        "maxRGBChange": 0.2571341027273877,
+        "maxInputLightnessChange": 0.09999764057180949,
+        "outputRange": [
+          7.128661411874283e-18,
+          1.0
+        ],
+        "workspace": {
+          "gamma": "1",
+          "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+          "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+          "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+        }
+      },
+      {
+        "case": "a",
+        "parameters": {
+          "L": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "a": [
+            [
+              0,
+              0.1
+            ],
+            [
+              1,
+              0.9
+            ]
+          ],
+          "b": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "c": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        "sourceBranchMaxError": 3.4416913763379853e-15,
+        "allSelectedComponentsMaxError": 3.4416913763379853e-15,
+        "maxRGBChange": 0.16548613293423287,
+        "maxInputLightnessChange": 0.03411951178598194,
+        "outputRange": [
+          0.0,
+          1.0
+        ],
+        "workspace": {
+          "gamma": "1",
+          "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+          "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+          "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+        }
+      },
+      {
+        "case": "b",
+        "parameters": {
+          "L": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "a": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "b": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              0.85
+            ]
+          ],
+          "c": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        "sourceBranchMaxError": 3.4416913763379853e-15,
+        "allSelectedComponentsMaxError": 3.4416913763379853e-15,
+        "maxRGBChange": 0.4427880338180826,
+        "maxInputLightnessChange": 0.018196083831842902,
+        "outputRange": [
+          0.0,
+          1.0
+        ],
+        "workspace": {
+          "gamma": "1",
+          "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+          "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+          "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+        }
+      },
+      {
+        "case": "c",
+        "parameters": {
+          "L": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "a": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "b": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "c": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0.5
+            ]
+          ]
+        },
+        "sourceBranchMaxError": 2.1094237467877974e-15,
+        "allSelectedComponentsMaxError": 2.1094237467877974e-15,
+        "maxRGBChange": 0.6537577978336647,
+        "maxInputLightnessChange": 1.0764631408477499e-09,
+        "outputRange": [
+          7.128661411874283e-18,
+          1.0
+        ],
+        "workspace": {
+          "gamma": "1",
+          "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+          "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+          "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+        }
+      },
+      {
+        "case": "lab",
+        "parameters": {
+          "L": [
+            [
+              0,
+              0
+            ],
+            [
+              0.5,
+              0.6
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "a": [
+            [
+              0,
+              0.1
+            ],
+            [
+              1,
+              0.9
+            ]
+          ],
+          "b": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              0.85
+            ]
+          ],
+          "c": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        "sourceBranchMaxError": 4.218847493575595e-15,
+        "allSelectedComponentsMaxError": 4.218847493575595e-15,
+        "maxRGBChange": 0.33096110055154937,
+        "maxInputLightnessChange": 0.09999764057180949,
+        "outputRange": [
+          7.128661411874283e-18,
+          1.0
+        ],
+        "workspace": {
+          "gamma": "1",
+          "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+          "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+          "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+        }
+      },
+      {
+        "case": "lc",
+        "parameters": {
+          "L": [
+            [
+              0,
+              0
+            ],
+            [
+              0.5,
+              0.6
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "a": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "b": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "c": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0.5
+            ]
+          ]
+        },
+        "sourceBranchMaxError": 2.886579864025407e-15,
+        "allSelectedComponentsMaxError": 2.886579864025407e-15,
+        "maxRGBChange": 0.5708368005142335,
+        "maxInputLightnessChange": 0.09999764057180949,
+        "outputRange": [
+          7.128661411874283e-18,
+          1.0
+        ],
+        "workspace": {
+          "gamma": "1",
+          "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+          "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+          "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+        }
+      },
+      {
+        "case": "ac",
+        "parameters": {
+          "L": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "a": [
+            [
+              0,
+              0.1
+            ],
+            [
+              1,
+              0.9
+            ]
+          ],
+          "b": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "c": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0.5
+            ]
+          ]
+        },
+        "sourceBranchMaxError": 3.4416913763379853e-15,
+        "allSelectedComponentsMaxError": 0.6306964484008379,
+        "maxRGBChange": 0.16548613293423287,
+        "maxInputLightnessChange": 0.03411951178598194,
+        "outputRange": [
+          0.0,
+          1.0
+        ],
+        "workspace": {
+          "gamma": "1",
+          "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+          "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+          "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+        }
+      },
+      {
+        "case": "bc",
+        "parameters": {
+          "L": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "a": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "b": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              0.85
+            ]
+          ],
+          "c": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0.5
+            ]
+          ]
+        },
+        "sourceBranchMaxError": 2.7755575615628914e-15,
+        "allSelectedComponentsMaxError": 2.7755575615628914e-15,
+        "maxRGBChange": 0.7615298079948487,
+        "maxInputLightnessChange": 0.018196083831842902,
+        "outputRange": [
+          7.128661411874283e-18,
+          1.0
+        ],
+        "workspace": {
+          "gamma": "1",
+          "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+          "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+          "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+        }
+      },
+      {
+        "case": "labc",
+        "parameters": {
+          "L": [
+            [
+              0,
+              0
+            ],
+            [
+              0.5,
+              0.6
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "a": [
+            [
+              0,
+              0.1
+            ],
+            [
+              1,
+              0.9
+            ]
+          ],
+          "b": [
+            [
+              0,
+              0.15
+            ],
+            [
+              1,
+              0.85
+            ]
+          ],
+          "c": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0.5
+            ]
+          ]
+        },
+        "sourceBranchMaxError": 3.774758283725532e-15,
+        "allSelectedComponentsMaxError": 3.774758283725532e-15,
+        "maxRGBChange": 0.7076374676027317,
+        "maxInputLightnessChange": 0.09999764057180949,
+        "outputRange": [
+          7.128661411874283e-18,
+          1.0
+        ],
+        "workspace": {
+          "gamma": "1",
+          "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+          "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+          "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+        }
+      }
+    ],
+    "separate": [
+      {
+        "case": "ac",
+        "nativeCurvesCalls": 2,
+        "referenceMaxError": 3.1086244689504383e-15,
+        "differenceFromJointInvocation": 0.6306964484008382,
+        "firstStageMatches": "a",
+        "intermediateShaScope": "Persisted Float64 pixels compared,not whole-container hash equality."
+      },
+      {
+        "case": "bc",
+        "nativeCurvesCalls": 2,
+        "referenceMaxError": 2.7755575615628914e-15,
+        "differenceFromJointInvocation": 1.1102230246251565e-16,
+        "firstStageMatches": "b",
+        "intermediateShaScope": "Persisted Float64 pixels compared,not whole-container hash equality."
+      },
+      {
+        "case": "labc",
+        "nativeCurvesCalls": 2,
+        "referenceMaxError": 3.774758283725532e-15,
+        "differenceFromJointInvocation": 1.1102230246251565e-16,
+        "firstStageMatches": "lab",
+        "intermediateShaScope": "Persisted Float64 pixels compared,not whole-container hash equality."
+      }
+    ],
+    "paired": {
+      "aPlusCVsA": 0.0,
+      "bPlusCVsB": 0.41449188049332764
+    }
+  },
+  "limitations": [
+    "One gamma1 RGB working space,palette and selected piecewise-linear curves,Float64. Other b identity/nonidentity thresholds,integer/Float32 and real-time preview paths,other spaces/gamma,masks and broad Lab/Lch domains remain untested.",
+    "Separating calls can interact with quantization,masks and other state;only recorded cases support the workaround. No automatic portal admission.",
+    "Source-informed formulas support selected behavior,not full public-source/binary equivalence. No new noise fields,photometric or astronomical visual acceptance;scientific campaign incomplete."
+  ],
+  "archive": "Prove-Curves-Lab-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}
