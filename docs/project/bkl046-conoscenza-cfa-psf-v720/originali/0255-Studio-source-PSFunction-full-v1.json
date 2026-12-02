@@ -1,0 +1,42 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL_INSTALLED_DOCUMENT_TEXT_READ_NOT_NATIVE_ENUM_VALIDATION",
+  "sourceRelativePath": "doc/pjsr/objects/PSFunction/PSFunction.html",
+  "sourceSha256": "35cb1368584f3fc97be937669ce3bf3cd4e779813809430be343548b883c2677",
+  "sourceLines": 413,
+  "registryObservedBeforeWrite": {
+    "knowledge": "Conoscenza-PixInsight-v1.119.json",
+    "manifest": "Manifest-ripresa-v475.json"
+  },
+  "readScope": "Entire extracted document text including allconstants/descriptions and completeplottingexample;HTML layout/nativeGUI notreviewed.",
+  "constants": {
+    "Auto": 999,
+    "Default": 0,
+    "Gaussian": 0,
+    "Invalid": -1,
+    "Lorentzian": 8,
+    "Moffat": 1,
+    "Moffat15": 7,
+    "Moffat25": 6,
+    "Moffat4": 5,
+    "Moffat6": 4,
+    "Moffat8": 3,
+    "MoffatA": 2,
+    "VariableShape": 9
+  },
+  "findings": [
+    "MoffatA denotes fixedbeta10,not automatic/freebeta. Moffat denotes fittedbeta.",
+    "Auto documents minimumMAD among Gaussian andfixedMoffatbeta2.5/4/6/10;not continuousfreebeta search.",
+    "Moffat15 andMoffat25 provide matchingfixedbeta controls for two existinganalyticprofilefamilies;beta4.5 hasno documented fixedconstant.",
+    "Document example normalizesradialmodels tocommonFWHM andamplitude;not unitintegratedflux,detectorpixelintegration or workflowperformance."
+  ],
+  "limitations": [
+    "Nativeenumeration values/support notnewlyqueried inthisreading.",
+    "ExamplePlotManager script read butnotexecuted.",
+    "Fittingtarget/domain,betaidentifiability,noise andscientificworkflowadmission remainunproved."
+  ],
+  "newNativeExecutions": 0,
+  "newIndependentNoiseFields": 0,
+  "completeStudy": false,
+  "activatedInPortal": false
+}
