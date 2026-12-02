@@ -1,0 +1,7 @@
+# BKL-046 — Scala fotometrica InstCal e sky-subtracted su NGC2207
+
+Sono stati acquisiti quattro prodotti sky-subtracted, g e r del 22 gennaio 2022 e delle pose di controllo del 22 novembre 2021. Identità e intestazioni di calibrazione coincidono con v446. Il confronto con InstCal usa le aperture F5 delle stesse 590 stelle per esposizione, la stessa maschera DQ e lo stesso stimatore del fondo. La proiezione WCS concorda ben entro 0,01 pixel. [Indicazioni NOIRLab per la fotometria sky-subtracted](https://datalab.noirlab.edu/help/index.php?qa=1767&qa_1=decam-photometry-for-skysub-image-products)
+
+Tutte le stelle sono utilizzabili in entrambe le rappresentazioni in ogni esposizione. Tutti i 16 confronti CCD-banda passano le soglie congelate. Nella notte del 22 gennaio la massima differenza mediana assoluta è 0,000301 mag e il massimo P90 delle differenze assolute è 0,003906 mag. Nel controllo di novembre il massimo P90 è 0,005761 mag. L'intestazione primaria BUNIT è assente nei due tipi di prodotto. L'evidenza sulla scala deriva dalle misure comparate delle aperture.
+
+I riscontri qualificano la concordanza di scala per queste aperture, questi CCD e queste pose. I punti zero dei prodotti derivati non sono ancora stati applicati alle misure InstCal. Una successiva analisi deve dichiarare la provenienza PS1 dei valori e tenere distinta la scala locale dalla calibrazione assoluta. I FITS e i dati d'archivio sono conservati su H:. Replica identica.
