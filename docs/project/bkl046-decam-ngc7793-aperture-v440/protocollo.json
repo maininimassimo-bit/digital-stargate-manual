@@ -1,0 +1,27 @@
+{
+  "schema": "BKL046_DECAM_NGC7793_APERTURE_V1",
+  "v438Result": "a5d7530b5b216300840b49e2d035e711a6b8bd36c9d466967067c55a67944880",
+  "v438Plan": "81c53ef7731997052adb228f79d682907518f4dd9f1f73cd7ad76da666b5ec80",
+  "v437Acquisition": "6a609719a557da483ca848cb3a49e300a487b55e2361a8c8dd071ebdf18acd2a",
+  "radiusEstimator": "01fcc69571d49ef76db3f22ce10b1fb9188f7205ef7e2943c415d4519fba321f",
+  "radii": [
+    5,
+    8,
+    10,
+    12
+  ],
+  "annuli": [
+    [
+      15,
+      19
+    ],
+    [
+      17,
+      21
+    ]
+  ],
+  "subpixel": 8,
+  "endpoint": "Recompute all v438 F5 residuals first, on the pinned Gaia/SkyMapper coordinates and frozen FITS. Require equality within 1e-10 mag. Keep the same DQ and saturation cuts at larger radii and both backgrounds. Report per-band and paired support; abstain below three stars in a held CCD.",
+  "scoring": "For each radius and annulus, evaluate only paired stars and compare that identical subset at the original 5 pixel aperture. Keep the original three-CCD g offset fixed; calculate RMS in g and g-r both before and after the g correction. In r require exact equality before and after the g correction. Quantify radius-only colour changes at fixed background. Retain all failures and counts.",
+  "limits": "One exposure pair, no new fields, no infinite-aperture extrapolation, no independent absolute calibration. Descriptive sensitivity test."
+}
