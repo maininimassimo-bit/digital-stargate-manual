@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_DECAM_G_ONLY_PROSPECTIVE_PLAN_V1",
+  "searchResultSha256": "c85cc6d98520170ea76eebdafe22eedb86cf08a15f6287d4239700b0d3f610ec",
+  "hduParserSha256": "ff150e55365866c63fe3c3bccaa87616d07bdb442dfa30a8e8c8e5cfe0bb1b86",
+  "diagnosticsSha256": "d760fb31f2397486f5a5c9cfe6694e7ea72667dc808beb5aecdd1681f9a2d56f",
+  "donorCalibrationSha256": "b2b4012b1805cb4f798e13837ce0b34c6de1f8cd296131b3edd21c42ae675bd0",
+  "donorHeadersSha256": "4947fd444bc9bcb85b83a3eb24b8cd1f3b92bf929f316f1709664773f8368da7",
+  "detectors": ["N4", "N12", "S4", "S12"],
+  "method": "Take the top field and its frozen pair. Before pixel access require matching indexed SCI/DQ detector dimensions and identity in both bands and finite required SCI WCS keys. Then apply the unchanged v405 catalogue, fixed aperture and overlap cuts with at least three new measured stars. Use the v405 rate-transfer formula for g from each donor field separately. The correction for r is zero. No target fitting and no clipping.",
+  "criterion": "For each donor, the same stars must show strictly smaller RMS in g and paired g minus r and mathematically identical r versus raw. Require both donors to meet the criterion, and report individual results. If the detector or coverage requirements are not met, record abstention.",
+  "limits": "One night of NGC5128 can supply independent field evidence. It does not establish night-level repeatability, a causal explanation, or scientific closure."
+}
