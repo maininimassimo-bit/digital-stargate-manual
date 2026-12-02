@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL185LINE_SOURCE_TEXT_READ_NATIVE_PRECISION_AND_PARSER_DOMAIN_PENDING",
+  "source": {
+    "relativePath": "include/pjsr/astrometry/DMath.js",
+    "sha256": "a6a52f98e26ac58738dde0550762cc06ff3e6a5a7b5dc616831b0e183658642f",
+    "lineCount": 185,
+    "fullFileRead": true
+  },
+  "reviewedLines": [
+    [
+      1,
+      185
+    ]
+  ],
+  "findings": [
+    "DMath trigonometric wrappers convertdegrees/radians viaFMath. Distance usesatan2 withsine/cosine terms;DistanceFast usesacos ofdotproduct;smallseparation androundoff behavior requireindependentnative tests.",
+    "DMSangle parsing regex isnotanchored anddecimaldot unescaped;parseInt/parseFloat andrangecomparisons do notexplicitly rejectNaN/incomplete/trailing strings. Strictacceptedcoordinate grammar mustbeverified,notinferred frompattern.",
+    "noSecs branch setssec0 andparseIntminutes evenregex maymatchfractionalminute text;possibletruncation requiresnative inputdomain test.",
+    "ToString separatorparameter assigneddefault butformat usesliteralspaces;hours flag suppressesplus/increasesprecision,doesnotdivide angleby15. Callersmustprovideproperunit domain.",
+    "FromAngle rounds/carries seconds above59.999;precision/display boundaries andnegativezero need tests."
+  ],
+  "limits": [
+    "No newnativecases;sourceobservations/hypotheses notcompleteprecision/parser/astronomyvalidation.",
+    "FMath coreimplementation andcallerformat/unit contracts stillrequiresreview.",
+    "Projections850lines counted/hashidentified only;notfullread bythisDMathincrement."
+  ],
+  "newIndependentNoiseFields": 0,
+  "activatedInPortal": false,
+  "completeStudy": false
+}
