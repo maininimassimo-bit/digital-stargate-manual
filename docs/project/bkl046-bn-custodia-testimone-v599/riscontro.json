@@ -1,0 +1,53 @@
+{
+  "schema": "BKL046-BN-nested-custody-witness-v1",
+  "cases": [
+    {
+      "scenario": "nested",
+      "operation": "85c8eb2391db44c69db1451ea28a0b56",
+      "reservation": "a926e048-79d2-4622-b742-a57c65985e28",
+      "originalParent": {
+        "pid": 13232,
+        "creationFiletime": "134406940690245346",
+        "exitFiletime": "134406940692056532",
+        "exitCode": 0,
+        "callerPid": 9348
+      },
+      "witness": {
+        "pid": 12248,
+        "creationFiletime": "134406940691512668",
+        "exitFiletime": "134406940691962889",
+        "exitCode": 0
+      },
+      "r4ObserverExitMatches": true
+    },
+    {
+      "scenario": "nested",
+      "operation": "518fcd4af95243129bfe9f27ce58d364",
+      "reservation": "97b53951-4ec8-4122-9be3-ba23226ccf3e",
+      "originalParent": {
+        "pid": 11244,
+        "creationFiletime": "134406940692097148",
+        "exitFiletime": "134406940693796327",
+        "exitCode": 37,
+        "callerPid": 9348
+      },
+      "witness": {
+        "pid": 10420,
+        "creationFiletime": "134406940693305132",
+        "exitFiletime": "134406940693707374",
+        "exitCode": 259
+      },
+      "r4ObserverExitMatches": true
+    },
+    {
+      "scenario": "wrongReservation",
+      "childReceiptIssued": false,
+      "parentExitCode": 1
+    }
+  ],
+  "fixture": true,
+  "productionRegistryAccessed": false,
+  "admissionRequested": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}
