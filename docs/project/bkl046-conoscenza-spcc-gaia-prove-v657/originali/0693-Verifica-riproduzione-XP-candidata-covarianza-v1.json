@@ -1,0 +1,33 @@
+{
+  "status": "PASS_PORTABLE_ARCHIVE_ONLY_XML_AND_COVARIANCE_REPLAY_FAILURE_PRESERVED",
+  "archiveSha256": "d89d50b0d88aa256930a4970ae6876bf6a9a8c82fb7bb8425efb5046231c6b34",
+  "files": 17,
+  "sourceID": "4458990005388621952",
+  "sampledRowsVerified": 343,
+  "bands": [
+    {
+      "band": "bp",
+      "covarianceEntriesVerified": 3025,
+      "failedOrderDifferentSymmetryEntriesReproduced": 994,
+      "maximumOrderSymmetryDifference": 9.094947017729282e-13
+    },
+    {
+      "band": "rp",
+      "covarianceEntriesVerified": 3025,
+      "failedOrderDifferentSymmetryEntriesReproduced": 1024,
+      "maximumOrderSymmetryDifference": 1.1368683772161603e-13
+    }
+  ],
+  "genericVariancesIndependentlyVerified": 6,
+  "originalPathsAccessed": false,
+  "nativeAttempts": 0,
+  "scientificAdmission": false,
+  "physicalFluxCovarianceValidated": false,
+  "completeStudy": false,
+  "limits": [
+    "This is one curated-association candidate, not independent astrophysical truth or a heldout population.",
+    "Coefficient covariance has not been mapped through calibrated basis/passband matrices to physical flux covariance.",
+    "Sampled flux_error does not supply off-diagonal wavelength covariance; neither it nor a zero metadata value proves complete uncertainty.",
+    "Generic coefficient weights are diagnostic combinations, not actual filter measurements."
+  ]
+}

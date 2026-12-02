@@ -1,0 +1,39 @@
+{
+  "status": "PASS_THREE_OFFLINE_CHECKS",
+  "archiveSha256": "1a97e03816b7bbb5b45657372e6038f465baca444910efa3650dc2f020ce9850",
+  "checks": [
+    {
+      "status": "OFFLINE_REPLAY_PASS",
+      "samples": 343,
+      "matrixShapes": [
+        343,
+        343
+      ],
+      "bandsIntegrated": 6,
+      "scientificAdmission": false
+    },
+    {
+      "status": "PASS_INDEPENDENT_ALGEBRA_NOT_SCIENTIFIC_VALIDATION",
+      "sourceId": "4458990005388621952",
+      "samplesVerified": 343,
+      "marginalVariancesVerified": 343,
+      "bandIntegralsAndCoefficientSpaceVariancesVerified": 6,
+      "methods": [
+        "Independent lower-triangle parser, scalar math.fsum coefficient propagation.",
+        "Closed local-coordinate polynomial integration, coefficient-space quadratic variances."
+      ],
+      "covarianceScalingAndMergeRestrictionsPreserved": true,
+      "scientificAdmission": false,
+      "verifierSha256": "a8d1e98acff8bf325101a0d74d1fc1a8332d1adc6802a41d03040010337fd298"
+    },
+    {
+      "status": "OFFLINE_REPLAY_PASS",
+      "sourceFilesVerified": 3,
+      "bands": 2,
+      "samplesPerBand": 3,
+      "resultsExactlyReproduced": true,
+      "scientificAdmission": false
+    }
+  ],
+  "scientificAdmission": false
+}

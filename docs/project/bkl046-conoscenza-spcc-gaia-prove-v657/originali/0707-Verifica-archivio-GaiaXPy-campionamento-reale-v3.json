@@ -1,0 +1,111 @@
+{
+  "status": "PASS_SIX_OFFLINE_CHECKS",
+  "archiveSha256": "d691d00904e54372212f66bc2434d557e51d653986f35620cb182eb18dbbba3c",
+  "memberCount": 46,
+  "checks": [
+    {
+      "status": "OFFLINE_REPLAY_PASS",
+      "samples": 343,
+      "matrixShapes": [
+        343,
+        343
+      ],
+      "bandsIntegrated": 6,
+      "scientificAdmission": false
+    },
+    {
+      "status": "PASS_INDEPENDENT_ALGEBRA_NOT_SCIENTIFIC_VALIDATION",
+      "sourceId": "4458990005388621952",
+      "samplesVerified": 343,
+      "marginalVariancesVerified": 343,
+      "bandIntegralsAndCoefficientSpaceVariancesVerified": 6,
+      "methods": [
+        "Independent lower-triangle parser, scalar math.fsum coefficient propagation.",
+        "Closed local-coordinate polynomial integration, coefficient-space quadratic variances."
+      ],
+      "covarianceScalingAndMergeRestrictionsPreserved": true,
+      "scientificAdmission": false,
+      "verifierSha256": "a8d1e98acff8bf325101a0d74d1fc1a8332d1adc6802a41d03040010337fd298"
+    },
+    {
+      "status": "OFFLINE_REPLAY_PASS",
+      "sourceFilesVerified": 3,
+      "bands": 2,
+      "samplesPerBand": 3,
+      "resultsExactlyReproduced": true,
+      "scientificAdmission": false
+    },
+    {
+      "status": "FORMAL_COVARIANCE_RANK_DIAGNOSTIC_NOT_PHYSICAL_VALIDATION",
+      "samples": 343,
+      "algebraicRankUpperBound": 110,
+      "relativeEigenvalueTolerance": 1e-12,
+      "positiveEigenvaluesAboveTolerance": 92,
+      "nearZeroEigenvalues": 251,
+      "negativeEigenvaluesBelowTolerance": 0,
+      "minimumEigenvalueRelativeToScale": -8.6379725229868e-17,
+      "maximumOriginalAsymmetryRelativeToEntryScale": 1.8539329951041652e-16,
+      "fullInverseAdmitted": false,
+      "systematicCovarianceAbsent": true,
+      "scientificAdmission": false,
+      "nativeCallsAdded": 0
+    },
+    {
+      "status": "PINNED_DICTIONARY_OUTPUT_PATH_DIAGNOSTIC_NOT_FULL_PACKAGE_OR_PHYSICAL_VALIDATION",
+      "cases": [
+        {
+          "case": "artificial3",
+          "samples": 3,
+          "outputKeys": [
+            "source_id",
+            "flux",
+            "flux_error",
+            "correlation"
+          ],
+          "packedCorrelationLength": 3,
+          "unpackedCorrelationExactlySymmetric": true,
+          "reconstructedVarianceDiagonalMatchesOutputErrors": true,
+          "maximumAbsoluteOffDiagonalCorrelation": 1.2465083200316256,
+          "offDiagonalCorrelationsOutsideUnitRange": 1,
+          "negativeCorrelationEigenvaluesBelowTolerance": 1,
+          "minimumCorrelationEigenvalueRelativeToScale": -0.08118360796922243,
+          "reconstructedCovarianceMaxDifferenceRelativeToPhysicalMaxEntry": 0.7359596086476649
+        },
+        {
+          "case": "candidate343",
+          "samples": 343,
+          "outputKeys": [
+            "source_id",
+            "flux",
+            "flux_error",
+            "correlation"
+          ],
+          "packedCorrelationLength": 58653,
+          "unpackedCorrelationExactlySymmetric": true,
+          "reconstructedVarianceDiagonalMatchesOutputErrors": true,
+          "maximumAbsoluteOffDiagonalCorrelation": 0.9817806129466649,
+          "offDiagonalCorrelationsOutsideUnitRange": 0,
+          "negativeCorrelationEigenvaluesBelowTolerance": 1,
+          "minimumCorrelationEigenvalueRelativeToScale": -0.003010269801257802,
+          "reconstructedCovarianceMaxDifferenceRelativeToPhysicalMaxEntry": 0.0074075491771357855
+        }
+      ],
+      "correction": "Earlier wording exported covariance is qualified: preceding diagnostics observed the stored internal covariance. The reviewed dictionary method returns a lower triangle of correlations; unpacking it is symmetric by construction, which alone does not establish PSD or agreement with formal linear propagation.",
+      "limits": [
+        "No pandas DataFrame, formatter, file writer or full GaiaXPy package executed.",
+        "No assertion about actual ESA sampled-product correlation output.",
+        "Conditional formal covariance assumes independent BP/RP and omits systematics.",
+        "Earlier raw stored covariance findings remain historical; do not call them observed whole-file export results."
+      ],
+      "scientificAdmission": false,
+      "nativeCallsAdded": 0
+    },
+    {
+      "status": "PASS_OFFLINE_STORED_WITNESSES",
+      "certificates": 2,
+      "scientificAdmission": false
+    }
+  ],
+  "testedEnvironment": "Current Windows and bundled NumPy; no cross-platform execution claimed.",
+  "scientificAdmission": false
+}
