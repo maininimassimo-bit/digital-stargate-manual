@@ -1,0 +1,40 @@
+{
+  "schema": "BKL046_GAIAXPY_NGSL_COHORT_V1",
+  "pins": {
+    "ngsl-v2.zip": "cd516e610666148956534ce321acfeb1f2e4d77932103152373956ef814aac47",
+    "table1.tsv": "633a2cc2bde2a433b54d9e2686b1cf05e4828e2354ba0687f79dc22db60622c9",
+    "table7.tsv": "a22b0b59510c227ac15d9fa1bf5ea8b43f2c8919660343640ae791e6f88b926a",
+    "gedr3-hipparcos.csv.gz": "23a74b073ad78c6294d8248fc04be95be2cf7ac646162493eb7322c698eb3a9c"
+  },
+  "correctionSpss115": "5757389920689415040",
+  "excludeAnchors": [
+    "3944400490365194368",
+    "3348071631670500736"
+  ],
+  "maxSlitOffsetPixels": 0.6,
+  "coverageNm": [
+    400,
+    950
+  ],
+  "colorEdges": [
+    -1.5,
+    -0.4,
+    0.15,
+    1.3,
+    3.5
+  ],
+  "maxPerColorBin": 3,
+  "scope": "Use MAST NGSL V2 spectra and documented Hipparcos–EDR3 cross-identifiers. Conservatively exclude all IDs in the published SPSS and PVL lists. The observational reference and its reduction still require cohort qualification; absence from the lists cannot exclude all indirect Gaia calibration dependencies.",
+  "crossmatchMd5": "c6a807c7d1b918e30deedc74b008fb73",
+  "hstColorWindowsNm": [
+    [
+      430,
+      500
+    ],
+    [
+      700,
+      800
+    ]
+  ],
+  "selectionFallback": "Official ESA bulk EDR3 HIP2 match; DR3 identity and XP availability pending."
+}
