@@ -1,0 +1,71 @@
+{
+  "build": 1706,
+  "models": 8,
+  "errors": [
+    {
+      "caseID": "w005_weighted",
+      "skyRMSE": 0.005896883946287653
+    },
+    {
+      "caseID": "w005_ignored",
+      "skyRMSE": 0.002500969850855952
+    },
+    {
+      "caseID": "w025_weighted",
+      "skyRMSE": 0.0050147762988844765
+    },
+    {
+      "caseID": "w025_ignored",
+      "skyRMSE": 0.002500969850855952
+    },
+    {
+      "caseID": "w05_weighted",
+      "skyRMSE": 0.002500969850855952
+    },
+    {
+      "caseID": "w05_ignored",
+      "skyRMSE": 0.002500969850855952
+    },
+    {
+      "caseID": "w1_weighted",
+      "skyRMSE": 0.001647162791498147
+    },
+    {
+      "caseID": "w1_ignored",
+      "skyRMSE": 0.002500969850855952
+    }
+  ],
+  "comparisons": [
+    {
+      "weightLabel": "w005",
+      "ignoredVsIgnoredWeightOne": 0.0,
+      "weightedVsWeightedWeightOne": 0.011375223978026844,
+      "weightedVsIgnored": 0.00845611136510488
+    },
+    {
+      "weightLabel": "w025",
+      "ignoredVsIgnoredWeightOne": 0.0,
+      "weightedVsWeightedWeightOne": 0.009319161503948459,
+      "weightedVsIgnored": 0.006400048891026494
+    },
+    {
+      "weightLabel": "w05",
+      "ignoredVsIgnoredWeightOne": 0.0,
+      "weightedVsWeightedWeightOne": 0.0029191126129219647,
+      "weightedVsIgnored": 0.0
+    },
+    {
+      "weightLabel": "w1",
+      "ignoredVsIgnoredWeightOne": 0.0,
+      "weightedVsWeightedWeightOne": 0.0,
+      "weightedVsIgnored": 0.0029191126129219647
+    }
+  ],
+  "limits": [
+    "One quadratic explicit-data fixture and fixed smoothing .25",
+    "No inference about internal weight normalization or scientific inverse variance",
+    "No sample extraction or master workflow admission"
+  ],
+  "completeStudy": false,
+  "newIndependentNoiseFields": 0
+}
