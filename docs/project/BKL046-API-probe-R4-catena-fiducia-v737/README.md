@@ -1,0 +1,7 @@
+# BKL-046 — Impronte della catena di fiducia del coordinatore R4
+
+Il controllo su DSG-Shared ha risalito la catena dal CURRENT.json installato all'archivio sottoposto ad ARB e RQ. L'impronta 05e568e9… identifica lo ZIP revisionato. L'impronta d09aab4e… identifica coordinator.py. I due eseguibili comuni installati coincidono byte per byte con quelli dello ZIP. Sono stati verificati i sei membri indicizzati, il manifest installato e il legame dei due esiti distinti con lo stesso archivio.
+
+Sono state confrontate tutte e sei le impronte del pacchetto comune nel binding Stream34 v8 e nel descrittore API-probe BKL-051 d0de045e. Entrambi vincolano il coordinatore installato. Lo scope indica i due artefatti esaminati. Il riscontro non attesta l'integrazione di altre revisioni Stream34 o di BKL-049.
+
+La candidata v736 modifica l'impronta del coordinatore e i due artefatti esaminati la respingerebbero. CURRENT.json dichiara che il contratto corrente non fornisce retry automatici. L'evidenza v736 resta offline. Un eventuale rilascio richiede di definire esplicitamente il confine tra il nuovo campionamento dell'inventario e una nuova richiesta di ammissione, sottoporre il contratto alla revisione e riallineare manifest, ricevute e binding. La riconciliazione della prenotazione operativa resta indipendente da questa candidata.
