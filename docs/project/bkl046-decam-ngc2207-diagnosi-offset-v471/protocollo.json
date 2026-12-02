@@ -1,0 +1,13 @@
+{
+  "schema": "BKL046_DECAM_NGC2207_OFFSET_DIAGNOSIS_V1",
+  "source": "O:/BKL046-DECam-NGC2207-prospettica-v457",
+  "pins": {
+    "misura.py": "066b28111f9a4db133fca015cde38afe40d344903be2e823d724da7b388b5102",
+    "misura.json": "6dae9cfa387f1ce4fe6fd48463ff9209d80a0a6b9f50d4927992f6f5f6c78fac",
+    "protocollo.json": "bb5dfd157d6d3622e2475d66d358da9e04bcd735a65f953f68995bf7e0a0f3fe",
+    "riferimenti-misura.json": "7eb810e3e995b77479859ef4be62a9b14c10f4444368a4c7df1a6a581fe1a229"
+  },
+  "method": "In each outer detector fold, choose among raw, rOnly, gOnly and both by average squared RMS over the three donor detector folds and all three metrics, using only the transported SkyMapper reference at selection time. In each inner fold estimate median shifts from the two remaining detectors. Refit on all three outer donors and score only the designated outer detector against DELVE. Keep all v457 nights, detectors, quality cuts and five tracing variants. Decompose raw DELVE residuals into bias and population scatter. Compare raw, rOnly, gOnly, both and chosen method on each held detector.",
+  "tieOrder": ["raw", "rOnly", "gOnly", "both"],
+  "status": "exploratory on already scored exposures; future holdout required"
+}
