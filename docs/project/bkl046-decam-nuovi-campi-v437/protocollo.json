@@ -1,0 +1,47 @@
+{
+  "schema": "BKL046_DECAM_PROSPECTIVE_METADATA_V1",
+  "endpoint": "https://astroarchive.noirlab.edu/api/adv_search/find/?rectype=file&limit=2500",
+  "coordinatesSource": "https://asd.gsfc.nasa.gov/archive/galex/surveys/NGS.html",
+  "fields": {
+    "NGC1097": [
+      41.579167,
+      -30.274722
+    ],
+    "NGC1316": [
+      50.67375,
+      -37.208333
+    ],
+    "NGC1512": [
+      60.97625,
+      -43.349167
+    ],
+    "NGC1566": [
+      65.0025,
+      -54.938056
+    ],
+    "NGC1672": [
+      71.428333,
+      -59.247778
+    ],
+    "NGC7793": [
+      359.457083,
+      -32.591667
+    ]
+  },
+  "releaseCutoff": "2026-12-01",
+  "halfWidthDeg": 0.45,
+  "exposureSeconds": [
+    45,
+    180
+  ],
+  "maxSeparationSeconds": 600,
+  "maxCentreSeparationDeg": 0.12,
+  "excludedProgrammes": [
+    "2012B-0001",
+    "2014A-0390",
+    "2018A-0909",
+    "2023A-248307"
+  ],
+  "preselection": "Keep public exact image and DQ pairs. Require same UTC night, programme and exposure in both bands. Retain every qualifying pair and select the best pair per field, programme and night by time separation, then angular separation, then immutable identifiers. Across groups pick the first pair and the earliest-ranked pair from a distinct field and programme, if available.",
+  "followup": "Freeze candidate identities before visiting any pixel endpoint. Require all four original WCS and SCI/DQ gates and a confirmed nonintersection of Gaia source IDs with the training study. Apply the existing local g-only model with the detector held out as in v410. No use of image residuals for candidate ranking."
+}
