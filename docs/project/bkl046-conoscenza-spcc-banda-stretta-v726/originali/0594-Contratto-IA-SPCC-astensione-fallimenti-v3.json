@@ -1,0 +1,77 @@
+{
+  "version": 3,
+  "status": "EVIDENCE_SUPPORTED_CANDIDATE_GATE_NOT_ACTIVATED",
+  "sourceReports": [
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Studio-SPCC-rumore-Gaussiano-v2.json",
+      "sha256": "2ce0799d38274aefd13ea27534e231dec07a92b3a8c3b4c59e2d0382ba9be770"
+    },
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Studio-SPCC-rumore-fallimenti-rollback-v1.json",
+      "sha256": "94ce95f6117da23a15877639c17616cf8d1276a6d7002e8db9ede0760f08957c"
+    },
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Studio-SPCC-fondo-MAD-zero-v1.json",
+      "sha256": "4cf508f7cc4c6ca6f685a974a73fe968d8012f1b961b65b1e798dce30f014eab"
+    },
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Studio-SPCC-proprieta-calcolo-applicazione-v1.json",
+      "sha256": "ffd9dc224b3ca660c32cd9e0e315caf44a79c3fdb3830b2ab733a69bd76f3cb4"
+    },
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Verifica-riproduzione-SPCC-fondo-MAD-zero-v1.json",
+      "sha256": "ccc745dcdcef346a58a7c330f1270338b6e70339fa36fffa6bf5dfdb7069287b"
+    }
+  ],
+  "rules": [
+    {
+      "id": "SPCC_FALSE_RETURN_ABSTAIN",
+      "trigger": "SPCC executeOn false, process exception, incomplete owned receipt or missing pixel/History verification",
+      "action": "Do not admit output as calibrated and do not continue workflow on success assumption; preserve input and evidence, report failure and require a separately validated alternative.",
+      "evidenceScope": "Eight false returns with insufficientsamples andexactoutputrollback oncurrent installedbuild.",
+      "activated": false
+    },
+    {
+      "id": "SPCC_SAMPLE_COUNT_NOT_FULL_ACCURACY",
+      "trigger": "SPCC native true with very few exported CSVrows",
+      "action": "Record exportedcounts, unknown finalrobustweights/membership, calibrationgain error evidence and applicable-domain uncertainty; native truealone doesnot authorize real-image workflow.",
+      "evidenceScope": "Eight low-noise true calls exporting5or6rows andknown-gainrelativeerrorsbelow.01 onone same-catalogsyntheticfield.",
+      "activated": false
+    },
+    {
+      "id": "SPCC_CALCULATE_ONLY_INHERITS_PARENT_PIXEL_STATE",
+      "trigger": "The recorded SPCC operation has applyCalibration=false.",
+      "action": "Record the computed factors and exported properties, but do not label this operation as an applied calibration. Preserve the parent image calibration state. A ColorCalibration signature alone does not prove application. An unchanged output with applyCalibration=true is not automatically invalid: an identity correction can be valid.",
+      "evidenceScope": "One native calculate-only call returned true, retained every input pixel and emitted WhiteBalanceFactors plus ColorCalibration signature. Independent archive replay verified the outcome.",
+      "activated": false
+    },
+    {
+      "id": "SPCC_BG_NEUTRALIZATION_REQUIRES_VALID_REFERENCE_EVIDENCE",
+      "trigger": "Neutralization is requested but background reference support is degenerate or its scientific suitability is unverified.",
+      "action": "Do not label the background as scientifically neutralized from a true return or enabled flag alone. Preserve the white-balanced result separately, inspect a scientifically justified reference region and use a validated alternative or abstain. Do not subtract unknown diffuse emission to force neutrality.",
+      "evidenceScope": "One constant-background zero-MAD fixture returned true with printed background reference [0,0,0], output exactly equal to the BN-disabled baseline and unequal channel medians. Internal fallback cause and real-image validity remain unproved.",
+      "activated": false
+    }
+  ],
+  "forbiddenInferences": [
+    "Do not turn sigma .001 into real-master universalfailure threshold.",
+    "Do not assume >=5CSVrows sufficient, or CSVcount equals effective regressionmembership/weights.",
+    "Do not interpret unchangedfailed output or terminalexit0 as calibratedsuccess.",
+    "No inferred probabilities, modelweights orbestworkflow training from16same-sceneimages.",
+    "A process signature does not prove that the last operation applied a pixel correction.",
+    "A successful return with background neutralization enabled does not prove a scientifically valid background reference or neutral result.",
+    "Reported process signature version 1.9.7 must not be substituted for application version 1.9.5/build1706 or a verified loaded binary/model version."
+  ],
+  "realMasterPolicyValidationPending": true,
+  "activatedInPortal": false,
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "parentContract": {
+    "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Contratto-IA-SPCC-astensione-fallimenti-v2.json",
+    "sha256": "406d483ec6829ae87bfd75df401de2d7020c566ad874cab5190247148cd92b3e"
+  },
+  "nativeProcessFailureEvidenceVerified": true,
+  "platformAbstentionImplementationTested": false,
+  "platformAcceptanceTestPending": true,
+  "semanticQualification": "The native SPCC failure evidence is verified. Implementation and acceptance testing of an abstention rule on the platform have not been performed. Version 1 nativeAcceptanceTestPending=false referred too broadly to native evidence and must not be interpreted as completed platform acceptance."
+}

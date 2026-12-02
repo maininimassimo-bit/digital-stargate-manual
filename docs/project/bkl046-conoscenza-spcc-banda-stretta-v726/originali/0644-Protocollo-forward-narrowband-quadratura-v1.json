@@ -1,0 +1,48 @@
+{
+  "status": "FROZEN_BEFORE_NUMERIC_EXPERIMENT",
+  "purpose": "Verify a declared numerical piecewise-linear photon-spectrum and rectangular-passband forward model before any native use. Not an SPCC internal passband model.",
+  "input": {
+    "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-gaia-spcc-sample-20261014-v1\\receipt.json",
+    "sha256": "6e97535b88cb3fd40469680c0ac415c382d6982531d9c9ffe81c31ed9ec6e37e"
+  },
+  "spectrumGridNm": {
+    "start": 336,
+    "step": 2,
+    "samples": 343
+  },
+  "responseModel": "Unit rectangular transmission, ideal unit QE, piecewise-linear interpolation of signed catalog samples, photon-space integration. No clipping.",
+  "bands": [
+    {
+      "centerNm": 656.3,
+      "widthNm": 3
+    },
+    {
+      "centerNm": 500.7,
+      "widthNm": 3
+    },
+    {
+      "centerNm": 500.7,
+      "widthNm": 3
+    }
+  ],
+  "oracle": "Exact integration of every linear segment split at catalog knots and passband edges. Analytic constant and linear artificial spectra checked independently.",
+  "analyticToleranceRelative": 1e-10,
+  "comparators": "Composite trapezoid at 10,20,40,80 subintervals; errors reported without posthoc scientific threshold.",
+  "preregisteredChecks": [
+    "Analytic constant and linear spectra pass tolerance.",
+    "All source samples finite and signed values retained.",
+    "Same G/B bands yield exactly equal integrated arrays; ratio defined only for nonzero denominators.",
+    "No scientific acceptance derived from quadrature convergence."
+  ],
+  "nativeAttempts": 0,
+  "newIndependentNoiseImages": 0,
+  "scientificAdmission": false,
+  "externalDependencies": [
+    "Existing native Gaia query receipt; no catalog IDs captured."
+  ],
+  "limits": [
+    "Rectangular response is an explicit test assumption, not measured instrument response or verified SPCC response.",
+    "Interpolation does not restore spectral resolution or validate 3 nm physical photometry.",
+    "Gaia wavelength convention, native narrowband integration and stellar optimization remain unresolved."
+  ]
+}

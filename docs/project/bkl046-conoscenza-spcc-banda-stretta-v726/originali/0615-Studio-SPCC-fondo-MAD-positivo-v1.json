@@ -1,0 +1,106 @@
+{
+  "status": "SCOPED_NATIVE_POSITIVE_MAD_BACKGROUND_CONTRAST_NOT_GENERAL_ADMISSION",
+  "protocol": {
+    "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Protocollo-SPCC-fondo-MAD-positivo-v1.json",
+    "sha256": "2d20314665030a52e8c327eb8addcbcdd42718052662bd0e5c9ffea9623f85c3"
+  },
+  "nativeReturned": true,
+  "exactInputOutputReopens": true,
+  "inputPixelsIdenticalPairedBaseline": true,
+  "CSVBytesIdenticalPairedBaseline": true,
+  "CSVRows": 5,
+  "backgroundConsoleEvidence": [
+    "[2026-10-14 11:57:50] Evaluating background reference: done",
+    "[2026-10-14 11:57:50] B_R : 0.01999546",
+    "[2026-10-14 11:57:50] B_G : 0.01273645",
+    "[2026-10-14 11:57:50] B_B : 0.01562232",
+    "[2026-10-14 11:57:50] Applying background neutralization: done"
+  ],
+  "channelStatistics": [
+    {
+      "channel": 0,
+      "inputMedian": 0.02000422216951847,
+      "inputRawMAD": 0.00020386278629302979,
+      "whiteBaselineMedian": 0.02000422216951847,
+      "outputMedian": 0.01049811951816082,
+      "outputMin": 0.0,
+      "outputMax": 0.9999999403953552,
+      "outputZeroCount": 1,
+      "outputOutside01": 0,
+      "affineVsWhiteBaselineSlope": 7.390896586361386,
+      "affineVsWhiteBaselineOffset": -0.1373510175434884,
+      "affineMaxResidual": 8.734212042504907e-08,
+      "changedFromWhiteBaseline": 1048576
+    },
+    {
+      "channel": 1,
+      "inputMedian": 0.02000505104660988,
+      "inputRawMAD": 0.0002045789733529091,
+      "whiteBaselineMedian": 0.012742187827825546,
+      "outputMedian": 0.010475797578692436,
+      "outputMin": 0.0030728948768228292,
+      "outputMax": 0.8283857703208923,
+      "outputZeroCount": 0,
+      "outputOutside01": 0,
+      "affineVsWhiteBaselineSlope": 7.390896750874249,
+      "affineVsWhiteBaselineOffset": -0.08370039738772334,
+      "affineMaxResidual": 3.482656008024776e-08,
+      "changedFromWhiteBaseline": 1048576
+    },
+    {
+      "channel": 2,
+      "inputMedian": 0.02000381238758564,
+      "inputRawMAD": 0.00020366627722978592,
+      "whiteBaselineMedian": 0.01562916487455368,
+      "outputMedian": 0.01048398856073618,
+      "outputMin": 0.002660818863660097,
+      "outputMax": 0.5302841663360596,
+      "outputZeroCount": 0,
+      "outputOutside01": 0,
+      "affineVsWhiteBaselineSlope": 7.390896737001714,
+      "affineVsWhiteBaselineOffset": -0.1050295553069572,
+      "affineMaxResidual": 2.893031747497332e-08,
+      "changedFromWhiteBaseline": 1048576
+    }
+  ],
+  "calibrationPropertiesAfter": {
+    "PCL:SPCC:BackgroundReference": {
+      "attributes": {
+        "id": "PCL:SPCC:BackgroundReference",
+        "type": "F64Vector",
+        "length": "3",
+        "location": "inline:base64"
+      },
+      "text": "AAAA0LB5lD8AAABAkRWKPwAAAACY/o8/"
+    },
+    "PCL:SPCC:WhiteBalanceFactors": {
+      "attributes": {
+        "id": "PCL:SPCC:WhiteBalanceFactors",
+        "type": "F64Vector",
+        "length": "3",
+        "location": "inline:base64"
+      },
+      "text": "AAAAAAAA8D9x1wfo4WHkP8n7rWd8AOk/"
+    },
+    "PCL:Signature:ColorCalibration": {
+      "attributes": {
+        "id": "PCL:Signature:ColorCalibration",
+        "type": "String"
+      },
+      "text": "process=SpectrophotometricColorCalibration,version=1.9.7,timestamp=2026-10-14T11:57:50.352Z"
+    }
+  },
+  "outputBackgroundMedianChannelSpan": 2.232193946838379e-05,
+  "nativeAttempts": 1,
+  "nativeTrueReturns": 1,
+  "newIndependentNoiseImages": 0,
+  "reusedDevelopmentImage": true,
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "limits": [
+    "One existing development noise realization reused;notindependent scene/data orheldout acceptance.",
+    "Medianbackground agreement/affinefit areposthoc numericdiagnostics,notphysical-sky/diffuse-signal preservation oruncertainty calibration.",
+    "Input rawMAD isnot proof ofnativeinternalreference/sigma/support count; no implementationcause inferred.",
+    "DifferentfromzeroMAD test innoise realization;not aone-variablecauseproof aboutnativefallback."
+  ]
+}
