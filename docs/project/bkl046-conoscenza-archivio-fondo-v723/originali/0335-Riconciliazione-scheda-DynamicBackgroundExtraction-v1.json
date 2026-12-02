@@ -1,0 +1,194 @@
+{
+  "date": "2026-10-14",
+  "parentKnowledgeSha256": "4d3bace62f4e2d924c7da5513ef3fbd12c8d6f07174ab274d30c53d7f723dda2",
+  "cardID": "embedded_help:DynamicBackgroundExtraction",
+  "priorCard": {
+    "id": "embedded_help:DynamicBackgroundExtraction",
+    "name": "DynamicBackgroundExtraction",
+    "kind": "embedded_module_help",
+    "source": {
+      "relativePath": "bin/BackgroundModelization-pxm.dll",
+      "sha256": "e03b3cc3f994c8d04e7c5014fb4ffa80c043befbbab038a27236afe1d750682f",
+      "embeddedHelpStringCount": 63,
+      "nativeMetadataFile": "Riferimento-processi-installati-v1.json",
+      "nativeMetadataSha256": "4503667d5c137778aedc4406e9c61b6de99182f63fc8c5985e1d8404e15bbe85"
+    },
+    "studyStatus": "SELECTED_EMBEDDED_UI_HELP_TEXT_REVIEWED_NOT_ALGORITHM_AUDIT",
+    "reviewedSections": [
+      "Embedded DBE help: weights, smoothing, sample rejection and ignore weights"
+    ],
+    "unresolvedIssues": [
+      "Embedded strings may include related tools and old branches: no automatic parameter binding or scientific admission."
+    ],
+    "nativeValidation": "METADATA_CAPTURE_ONLY_NO_IMAGE_EXECUTION",
+    "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+    "applicationAnalysis": {
+      "purpose": "Modellare fondo da campioni controllati e spline.",
+      "preconditions": [
+        "Distribuzione campioni con validit\u00e0 scientifica valutata."
+      ],
+      "parameters": [
+        "Sample positions/radius, weights, smoothing, tolerance, shadows relaxation."
+      ],
+      "risks": [
+        "Pesi del modello non sono probabilit\u00e0 scientifiche calibrate. Smoothing zero interpola campioni anche contaminati; ignore weights pu\u00f2 amplificare errori."
+      ],
+      "testsPlanned": [
+        "Campioni contaminati e copertura insufficiente; bias del diffuso e differenze spline/normalizzazione."
+      ],
+      "basis": "Selected local module UI-help strings plus captured process metadata; image behavior not verified."
+    }
+  },
+  "newCard": {
+    "id": "embedded_help:DynamicBackgroundExtraction",
+    "name": "DynamicBackgroundExtraction",
+    "kind": "embedded_module_help",
+    "source": {
+      "relativePath": "bin/BackgroundModelization-pxm.dll",
+      "sha256": "e03b3cc3f994c8d04e7c5014fb4ffa80c043befbbab038a27236afe1d750682f",
+      "embeddedHelpStringCount": 63,
+      "nativeMetadataFile": "Riferimento-processi-installati-v1.json",
+      "nativeMetadataSha256": "4503667d5c137778aedc4406e9c61b6de99182f63fc8c5985e1d8404e15bbe85"
+    },
+    "studyStatus": "SCOPED_NATIVE_CONTRACTS_WITH_RESTRICTIONS_NOT_COMPLETE",
+    "reviewedSections": [
+      "Embedded DBE help: weights, smoothing, sample rejection and ignore weights"
+    ],
+    "unresolvedIssues": [
+      "Embedded strings may include related tools and old branches: no automatic parameter binding or scientific admission.",
+      "Native image sample extraction, tolerance, rejection and sample-table binding remain untested.",
+      "Explicit data interpolation is not validation of estimated real-image background.",
+      "One deterministic grid and limited constant/linear/quadratic families; no independent noisy fields.",
+      "Backend weight normalization, general coordinate formats and uncertainty interpretation unresolved.",
+      "No real master workflow or operational scientific admission."
+    ],
+    "nativeValidation": "38_EXPLICIT_DATA_ATTEMPTS_35_MODELS_3_REJECTIONS_NOT_SAMPLE_EXTRACTION_VALIDATION",
+    "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+    "applicationAnalysis": {
+      "purpose": "Modellare fondo da campioni controllati e spline.",
+      "preconditions": [
+        "Distribuzione campioni con validit\u00e0 scientifica valutata."
+      ],
+      "parameters": [
+        "Sample positions/radius, weights, smoothing, tolerance, shadows relaxation."
+      ],
+      "risks": [
+        "Pesi del modello non sono probabilit\u00e0 scientifiche calibrate. Smoothing zero interpola campioni anche contaminati; ignore weights pu\u00f2 amplificare errori.",
+        "Native image sample extraction, tolerance, rejection and sample-table binding remain untested.",
+        "Explicit data interpolation is not validation of estimated real-image background.",
+        "One deterministic grid and limited constant/linear/quadratic families; no independent noisy fields.",
+        "Backend weight normalization, general coordinate formats and uncertainty interpretation unresolved.",
+        "No real master workflow or operational scientific admission."
+      ],
+      "testsPlanned": [
+        "Campioni contaminati e copertura insufficiente; bias del diffuso e differenze spline/normalizzazione."
+      ],
+      "basis": "Installed documentation plus controlled native numeric cases; no full scientific admission."
+    },
+    "reconciliationHistory": [
+      {
+        "date": "2026-10-14",
+        "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.127.json",
+        "parentSha256": "4d3bace62f4e2d924c7da5513ef3fbd12c8d6f07174ab274d30c53d7f723dda2",
+        "card": {
+          "id": "embedded_help:DynamicBackgroundExtraction",
+          "name": "DynamicBackgroundExtraction",
+          "kind": "embedded_module_help",
+          "source": {
+            "relativePath": "bin/BackgroundModelization-pxm.dll",
+            "sha256": "e03b3cc3f994c8d04e7c5014fb4ffa80c043befbbab038a27236afe1d750682f",
+            "embeddedHelpStringCount": 63,
+            "nativeMetadataFile": "Riferimento-processi-installati-v1.json",
+            "nativeMetadataSha256": "4503667d5c137778aedc4406e9c61b6de99182f63fc8c5985e1d8404e15bbe85"
+          },
+          "studyStatus": "SELECTED_EMBEDDED_UI_HELP_TEXT_REVIEWED_NOT_ALGORITHM_AUDIT",
+          "reviewedSections": [
+            "Embedded DBE help: weights, smoothing, sample rejection and ignore weights"
+          ],
+          "unresolvedIssues": [
+            "Embedded strings may include related tools and old branches: no automatic parameter binding or scientific admission."
+          ],
+          "nativeValidation": "METADATA_CAPTURE_ONLY_NO_IMAGE_EXECUTION",
+          "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+          "applicationAnalysis": {
+            "purpose": "Modellare fondo da campioni controllati e spline.",
+            "preconditions": [
+              "Distribuzione campioni con validit\u00e0 scientifica valutata."
+            ],
+            "parameters": [
+              "Sample positions/radius, weights, smoothing, tolerance, shadows relaxation."
+            ],
+            "risks": [
+              "Pesi del modello non sono probabilit\u00e0 scientifiche calibrate. Smoothing zero interpola campioni anche contaminati; ignore weights pu\u00f2 amplificare errori."
+            ],
+            "testsPlanned": [
+              "Campioni contaminati e copertura insufficiente; bias del diffuso e differenze spline/normalizzazione."
+            ],
+            "basis": "Selected local module UI-help strings plus captured process metadata; image behavior not verified."
+          }
+        }
+      }
+    ],
+    "currentEvidenceReconciliation": {
+      "date": "2026-10-14",
+      "evidence": [
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-DBE-dati-modello-v1.json",
+          "sha256": "a20a52fe61b42c66253a4859f905fda09eb398fd7d4d8be0587b6fe363ec6a54"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-DBE-dati-modello-v1.json",
+          "sha256": "3b9bba7fb1c6704c20cd53e7d813769d1f18909051d311efb5a26da8b2019e85"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-DBE-pesi-contaminazione-v1.json",
+          "sha256": "199d5e88cf63dee327a166aae0db177a549419e04b8bb809e341886a81e639e6"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-DBE-pesi-contaminazione-v1.json",
+          "sha256": "d726fb59cee9932d5252b8da97841df034bc19ea56d50da6410e0cce10aa8441"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-DBE-curvatura-v1.json",
+          "sha256": "883c51356771462bd1385f9ac52297f3bdafed5660f28300c16385d0e955bd7d"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-DBE-curvatura-v1.json",
+          "sha256": "b5f9c458619bc25a78c5672587273043253256ba6965b0d8212dc03ba41c3b33"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-DBE-pesi-uniformi-v1.json",
+          "sha256": "d695aca4a7e4c183e61c97d1e0396c95fa8c390996932a1ed9fb20004380364a"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-DBE-pesi-uniformi-v1.json",
+          "sha256": "8f2737fdffaf98719b4820c8b07c0ccf2d17246d83ba7b484bc50db4a6a8f546"
+        }
+      ],
+      "findings": [
+        "38 explicit-data attempts:35 generated models,2 coordinate assignment rejections,1 empty-data execution rejection.",
+        "Constant and linear 64-square models compatible with x/64,y/64 coordinates within 7e-16; alternative coordinate hypotheses differ.",
+        "Zero smoothing interpolates contaminated point fully despite low weight; positive smoothing reduces contamination and increases clean curved background error.",
+        "At smoothing .25, uniform absolute weight scale affects model; ignoreWeights gives exact scale invariance and equals supplied weight .5 only in this fixture."
+      ],
+      "limitations": [
+        "Native image sample extraction, tolerance, rejection and sample-table binding remain untested.",
+        "Explicit data interpolation is not validation of estimated real-image background.",
+        "One deterministic grid and limited constant/linear/quadratic families; no independent noisy fields.",
+        "Backend weight normalization, general coordinate formats and uncertainty interpretation unresolved.",
+        "No real master workflow or operational scientific admission."
+      ],
+      "newIndependentNoiseFields": 0,
+      "completeStudy": false,
+      "nativeAttempts": 38,
+      "generatedModels": 35,
+      "parameterAssignmentRejections": 2,
+      "executionRejections": 1,
+      "modelReopenPixelProofs": 35,
+      "targetReopenPixelProofs": 36,
+      "nativeSampleExtractionValidated": false
+    }
+  },
+  "sourceIdentityPreserved": true,
+  "completeStudy": false
+}

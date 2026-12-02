@@ -1,0 +1,148 @@
+{
+  "status": "SCOPED_CARD_RECONCILIATION_PENDING_PUBLICATION",
+  "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.126.json",
+  "parentKnowledgeSha256": "776d4e2db6c8721f2f51b67cb952924ed74e11971a5e13fe82a452fe43ade618",
+  "cardID": "process_documentation:BackgroundNeutralization",
+  "priorCard": {
+    "id": "process_documentation:BackgroundNeutralization",
+    "name": "BackgroundNeutralization",
+    "kind": "process_documentation",
+    "source": {
+      "relativePath": "doc/tools/BackgroundNeutralization/BackgroundNeutralization.html",
+      "sha256": "796ea1ca37807a3f960c098019a0c8a28b28decbc523a5b3a5ea1d10f4b60005"
+    },
+    "studyStatus": "TEXT_APPLICATION_REVIEWED_VISUAL_EXAMPLES_AND_NATIVE_TESTS_PENDING",
+    "applicationAnalysis": {
+      "purpose": "Uniformare il riferimento cromatico del fondo tramite trasformazioni per canale.",
+      "preconditions": [
+        "Riferimento realmente rappresentativo del fondo; ROI e limiti espliciti."
+      ],
+      "parameters": [
+        "Riferimento, limiti di inclusione, ROI, target background/rescale/rescale as needed/truncate."
+      ],
+      "risks": [
+        "Nebulosit\u00e0 nel riferimento pu\u00f2 alterare il colore. Truncate e target possono tagliare dati; rescale modifica tutti i campioni. Il prerequisito descritto nel manuale non autorizza neutralizzazione universale per ogni metodo di calibrazione."
+      ],
+      "testsPlanned": [
+        "Fondo noto con offset RGB; emissione diffusa contaminante; modalit\u00e0 con/senza rescale; mappa dei nuovi campioni ai limiti."
+      ],
+      "basis": "Installed documentation text read; scientific cautions and test proposals are study interpretations, not measured results."
+    },
+    "nativeValidation": "NOT_ESTABLISHED",
+    "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY"
+  },
+  "newCard": {
+    "id": "process_documentation:BackgroundNeutralization",
+    "name": "BackgroundNeutralization",
+    "kind": "process_documentation",
+    "source": {
+      "relativePath": "doc/tools/BackgroundNeutralization/BackgroundNeutralization.html",
+      "sha256": "796ea1ca37807a3f960c098019a0c8a28b28decbc523a5b3a5ea1d10f4b60005"
+    },
+    "studyStatus": "SCOPED_NATIVE_REFERENCE_MODE_CONTRACTS_WITH_RESTRICTIONS_NOT_COMPLETE",
+    "applicationAnalysis": {
+      "purpose": "Uniformare il riferimento cromatico del fondo tramite trasformazioni per canale.",
+      "preconditions": [
+        "Riferimento realmente rappresentativo del fondo; ROI e limiti espliciti.",
+        "Reference validity and usable samples must be established independently ofsuccessfulprocess return."
+      ],
+      "parameters": [
+        "Riferimento, limiti di inclusione, ROI, target background/rescale/rescale as needed/truncate."
+      ],
+      "risks": [
+        "Nebulosit\u00e0 nel riferimento pu\u00f2 alterare il colore. Truncate e target possono tagliare dati; rescale modifica tutti i campioni. Il prerequisito descritto nel manuale non autorizza neutralizzazione universale per ogni metodo di calibrazione.",
+        "Emptybounds-eligible reference can stillreturntrue andmodifytarget ontestedmodes.",
+        "ContaminatedROI plusclipping canerase oralter channelpatchcontrast;rescale changesglobalcontrastscale.",
+        "Wholeview results do notidentify backendstatistics;do not assume naivearithmeticmean oruniversallysafewholeviewreference."
+      ],
+      "testsPlanned": [
+        "Fondo noto con offset RGB; emissione diffusa contaminante; modalit\u00e0 con/senza rescale; mappa dei nuovi campioni ai limiti."
+      ],
+      "basis": "Full installed text andselectednativeRGBreference/modecontracts reconciled. Emptyreference success,clipping/rescale andunweightedmean hypothesis retained withlimits;no scientificcolor workflowadmission."
+    },
+    "nativeValidation": "TWENTY_DETERMINISTIC_RGB_CALLS_ONLY_NOT_COLOR_SCIENTIFIC_ADMISSION",
+    "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+    "reconciliationHistory": [
+      {
+        "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.126.json",
+        "parentSha256": "776d4e2db6c8721f2f51b67cb952924ed74e11971a5e13fe82a452fe43ade618",
+        "card": {
+          "id": "process_documentation:BackgroundNeutralization",
+          "name": "BackgroundNeutralization",
+          "kind": "process_documentation",
+          "source": {
+            "relativePath": "doc/tools/BackgroundNeutralization/BackgroundNeutralization.html",
+            "sha256": "796ea1ca37807a3f960c098019a0c8a28b28decbc523a5b3a5ea1d10f4b60005"
+          },
+          "studyStatus": "TEXT_APPLICATION_REVIEWED_VISUAL_EXAMPLES_AND_NATIVE_TESTS_PENDING",
+          "applicationAnalysis": {
+            "purpose": "Uniformare il riferimento cromatico del fondo tramite trasformazioni per canale.",
+            "preconditions": [
+              "Riferimento realmente rappresentativo del fondo; ROI e limiti espliciti."
+            ],
+            "parameters": [
+              "Riferimento, limiti di inclusione, ROI, target background/rescale/rescale as needed/truncate."
+            ],
+            "risks": [
+              "Nebulosit\u00e0 nel riferimento pu\u00f2 alterare il colore. Truncate e target possono tagliare dati; rescale modifica tutti i campioni. Il prerequisito descritto nel manuale non autorizza neutralizzazione universale per ogni metodo di calibrazione."
+            ],
+            "testsPlanned": [
+              "Fondo noto con offset RGB; emissione diffusa contaminante; modalit\u00e0 con/senza rescale; mappa dei nuovi campioni ai limiti."
+            ],
+            "basis": "Installed documentation text read; scientific cautions and test proposals are study interpretations, not measured results."
+          },
+          "nativeValidation": "NOT_ESTABLISHED",
+          "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY"
+        }
+      }
+    ],
+    "currentEvidenceReconciliation": {
+      "date": "2026-10-14",
+      "evidence": [
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-BackgroundNeutralization-RGB-v1.json",
+          "sha256": "466212587d3f9d7743b761e5f88568731ce44d73e3391dacf7614fc2c9dad3ac"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-BackgroundNeutralization-RGB-v1.json",
+          "sha256": "fe31c2081672d83ad935986b3891cefa6fe0d7611f0cdd0cc64034e57ed6733b"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-BackgroundNeutralization-RGB-v1.json",
+          "sha256": "6c6ddd8fa94ce547c3d17775fcd11a90ad236f9d3ea6fd90f6a5a5f430fa7b6b"
+        }
+      ],
+      "findings": [
+        "Four emptyeligible-reference cases stillreturntrue;TargetBackground andRescale modifyinput,RescaleAsNeeded andTruncate leave thisfixture unchanged. Compatible withzero-background fallback,but internalcause unproved.",
+        "CleanROI,wholeview andseparatecleanreference yield exactsame outputs foreachmode onthisfixture. Direct all-bound-eligible arithmeticmean model doesnotexplain wholeview TargetBackground;median/robustsampling/ROI implementation notisolated.",
+        "ContaminatedROI plusTruncate almosterases patchcontrast;TargetBackground clipschannels asymmetrically. Rescale modes alterglobal contrast scale;reference/mode provenance required."
+      ],
+      "limitations": [
+        "One deterministic mathematical RGBfixture;zero independentnoise fields.",
+        "Processnumeric/reference/mode contracts only;no colorresponse calibration,realcamera,scientificworkflowadmission orimage-qualitypreference.",
+        "Document claim aboutneutralization asprecondition doesnotestablishuniversal necessity forallcolorcalibrationmethods.",
+        "Emptyeligible reference outcome notassumed;successalone doesnotprovevalidskymeasurement.",
+        "Wholeview equality doesnotprove wholeviewreference suitability or identify internalestimator.",
+        "One fixturecontainsdarkpixels;RescaleAsNeeded positive-only boundary cases untested.",
+        "Success,gray appearance andsaved/reopen integrity do notestablish validreference orscientificcolor calibration."
+      ],
+      "nativeCases": 20,
+      "savedReopenedPixelProofs": 20,
+      "newIndependentNoiseFields": 0,
+      "completeStudy": false
+    },
+    "unresolvedIssues": [
+      "One deterministic mathematical RGBfixture;zero independentnoise fields.",
+      "Processnumeric/reference/mode contracts only;no colorresponse calibration,realcamera,scientificworkflowadmission orimage-qualitypreference.",
+      "Document claim aboutneutralization asprecondition doesnotestablishuniversal necessity forallcolorcalibrationmethods.",
+      "Emptyeligible reference outcome notassumed;successalone doesnotprovevalidskymeasurement.",
+      "Wholeview equality doesnotprove wholeviewreference suitability or identify internalestimator.",
+      "One fixturecontainsdarkpixels;RescaleAsNeeded positive-only boundary cases untested.",
+      "Success,gray appearance andsaved/reopen integrity do notestablish validreference orscientificcolor calibration."
+    ]
+  },
+  "sourceIdentityPreserved": true,
+  "fullClosureEstablished": false,
+  "newIndependentNoiseFields": 0,
+  "completeStudy": false
+}
