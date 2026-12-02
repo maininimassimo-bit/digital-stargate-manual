@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-13",
+  "status": "DEVELOPMENT_ONLY_NOT_CALIBRATED",
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "nativeBuild": 1706,
+  "nativeExecutableSha256": "1a3317eda896317cebe840ca77b9fdbc382b55a587923a988906fdef29c75709",
+  "partition": "development",
+  "scenes": 10,
+  "generatorChecks": 31,
+  "technicalChecks": 108,
+  "verification": {
+    "file": "Verifica-native-profili-stellari-dev-v1.json",
+    "sha256": "2c1aae849d4c743d18c0ec752e9992415e436129bc9c643dd4fadf2b7a94f6bd"
+  },
+  "documentation": {
+    "path": "C:\\Program Files\\PixInsight\\doc\\pjsr\\objects\\PSFunction\\PSFunction.html",
+    "sha256": "35cb1368584f3fc97be937669ce3bf3cd4e779813809430be343548b883c2677",
+    "reviewedLines": [
+      284,
+      303
+    ],
+    "scope": "Auto and Default constant definitions only",
+    "autoCandidates": [
+      "Gaussian",
+      "Moffat2.5",
+      "Moffat4",
+      "Moffat6",
+      "Moffat10"
+    ],
+    "selection": "Documented minimum PSF.mad among acceptable fits; actual candidate MAD values were not captured in this run."
+  },
+  "findings": [
+    "One narrow rotated Gaussian was not detected under recorded fixed detector settings.",
+    "Gaussian pairs at separations1.5 and3pixels yielded one detection for two components; separation6 yielded two. These are three noiseless cases, not a resolution threshold.",
+    "Auto improved isolated centroid error for Moffat beta1.5 cases but worsened it for the beta2.5 rotated and beta4.5 circular cases. No universal superiority follows.",
+    "True beta1.5 and4.5 are not among the documented Auto candidate exponents; fitted beta is not a recovery of physical truth.",
+    "Finite-field Moffat wings are retained without artificial total-flux renormalization."
+  ],
+  "generatorVerification": {
+    "method": "Pixel-integrated rotated Gaussian and Moffat with Gauss-Legendre8/16/32, independent beta1.5 solid-angle oracle over all pixels, quarter-turn Gaussian erf oracle, and selected Simpson pixel integrals.",
+    "maximumOrder16vs32ElectronDifference": 5.002220859751105e-12,
+    "limits": "Convergence is not an absolute error proof; exact independent oracle applies only to beta1.5 Moffat and quarter-turn Gaussian, Simpson comparison covers one pixel per isolated profile."
+  },
+  "limitations": [
+    "Ten noiseless development scenes; no scientific calibration or independent verification partition.",
+    "Same detected star list and image are passed to both modes; bridge does not snapshot list mutation between calls or counterbalance call order.",
+    "PSF.signal is retained as API output, not equated to total physical flux. FWHM is not equated to continuous optical truth.",
+    "No candidate MAD captured; Auto implementation selection contract has documentary evidence only in this increment.",
+    "No general source population, false-negative rate, real astronomical data or workflow efficacy established.",
+    "Native executable pinned; complete module/library binary closure is not archived.",
+    "No training, provider calls, portal activation, master modifications or M27 processing."
+  ],
+  "archive": "Prove-profili-stellari-dev-v1.zip"
+}
