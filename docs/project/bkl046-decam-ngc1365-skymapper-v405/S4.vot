@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VOTABLE version="1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xmlns:stc="http://www.ivoa.net/xml/STC/v1.30" >
+<RESOURCE name="CASDA TAP Result" type='results'>
+<INFO name="QUERY_STATUS" value="OK">Successful query</INFO>
+<INFO name="Instrument" value="Instrument">Instrument from which data originated</INFO>
+<INFO name="Server" value="https://api.skymapper.nci.org.au/public/tap/">URL of the endpoint used</INFO>
+<INFO name="Service Short Name" value="Skymapper TAP Public Access">Short name for the TAP service</INFO>
+<INFO name="Service Title" value="Skymapper TAP service (Public Access)">TAP service title</INFO>
+<INFO name="Service Publisher" value="National Computational Infrastructure">Publisher for the TAP service</INFO>
+<INFO name="Further Information" value="http://skymapper.anu.edu.au">Link to further information on the service</INFO>
+<INFO name="Contact Person" value="skymapper@anu.edu.au">Skymapper Team</INFO>
+<INFO name="Copyright" value="Copyright (c) 2019, NCI, Australian National University">Copyright notice</INFO>
+<INFO name="Query" value="SELECT TOP 160 object_id,raj2000,dej2000,gaia_dr3_id1,gaia_dr3_dist1,self_dist1,g_psf,e_g_psf,g_flags,g_nimaflags,g_ngood,r_psf,e_r_psf,r_flags,r_nimaflags,r_ngood,flags_psf,class_star FROM dr4.master WHERE raj2000 BETWEEN 53.21138991 AND 53.57442492 AND dej2000 BETWEEN -36.07245518 AND -35.92951566 AND g_psf&gt;15.8 AND g_psf&lt;22 AND r_psf&gt;15.8 AND r_psf&lt;22 AND e_g_psf&gt;0 AND e_g_psf&lt;=0.05 AND e_r_psf&gt;0 AND e_r_psf&lt;=0.05 AND g_flags BETWEEN 0 AND 3 AND r_flags BETWEEN 0 AND 3 AND g_nimaflags=0 AND r_nimaflags=0 AND g_ngood&gt;=2 AND r_ngood&gt;=2 AND class_star&gt;=0.9 AND gaia_dr3_id1&gt;0 AND gaia_dr3_dist1 BETWEEN 0 AND 1 AND self_dist1&gt;=8 ORDER BY g_psf,object_id">Query submitted by the user</INFO>
+<INFO name="Execution Time" value="1130ms">Time taken to execute query</INFO>
+<INFO name="Datetime Requested" value="2026-12-02 03:12:15 UTC">Date and time that the request was received</INFO>
+<INFO name="Table Name" value="dr4.master">Name of the table queried</INFO>
+<INFO name="Table Description" value="SkyMapper Data Release 4 - MAIN TABLE: Primary table of mean astrometric, photometric and shape measurements per object, with cross-match information to external tables.">Description of the table queried</INFO>
+<INFO name="Table Long Description" value="SkyMapper Data Release 4 - MAIN TABLE: Primary table of mean astrometric, photometric and shape measurements per object, with cross-match information to external tables.">Long description of the table queried</INFO>
+<TABLE name="results">
+<FIELD name="object_id" ID="object_id" datatype="long" ucd="meta.id;meta.main" >
+ <DESCRIPTION>Global unique object ID in the master table.</DESCRIPTION>
+</FIELD>
+<FIELD name="raj2000" ID="raj2000" datatype="double" unit="deg" ucd="pos.eq.ra;meta.main;stat.mean" >
+ <DESCRIPTION>Mean ICRS Right Ascension of the object</DESCRIPTION>
+</FIELD>
+<FIELD name="dej2000" ID="dej2000" datatype="double" unit="deg" ucd="pos.eq.dec;meta.main;stat.mean" >
+ <DESCRIPTION>Mean ICRS Declination of the object</DESCRIPTION>
+</FIELD>
+<FIELD name="gaia_dr3_id1" ID="gaia_dr3_id1" datatype="long" ucd="meta.id.cross" >
+ <DESCRIPTION>Unique identifier (source_id) of closest Gaia DR3 source</DESCRIPTION>
+</FIELD>
+<FIELD name="gaia_dr3_dist1" ID="gaia_dr3_dist1" datatype="float" unit="arcsec" ucd="pos.angDistance" >
+ <DESCRIPTION>Distance on sky to closest Gaia DR3 source</DESCRIPTION>
+</FIELD>
+<FIELD name="self_dist1" ID="self_dist1" datatype="float" unit="arcsec" ucd="pos.angDistance" >
+ <DESCRIPTION>Distance on sky to closest SMSS DR4 source</DESCRIPTION>
+</FIELD>
+<FIELD name="g_psf" ID="g_psf" datatype="float" unit="mag" ucd="phot.mag;stat.mean" >
+ <DESCRIPTION>Weighted mean g-band PSF magnitude</DESCRIPTION>
+</FIELD>
+<FIELD name="e_g_psf" ID="e_g_psf" datatype="float" unit="mag" ucd="stat.error;phot.mag" >
+ <DESCRIPTION>Error in weighted mean g-band PSF magnitude</DESCRIPTION>
+</FIELD>
+<FIELD name="g_flags" ID="g_flags" datatype="short" ucd="meta.code" >
+ <DESCRIPTION>Bitwise OR of Source Extractor flags from g-band measurements in photometry table</DESCRIPTION>
+</FIELD>
+<FIELD name="g_nimaflags" ID="g_nimaflags" datatype="int" ucd="meta.code" >
+ <DESCRIPTION>Number of flagged pixels from bad or saturated or crosstalk-affected pixels masks from g-band measurements in photometry table</DESCRIPTION>
+</FIELD>
+<FIELD name="g_ngood" ID="g_ngood" datatype="short" ucd="meta.number" >
+ <DESCRIPTION>Number of g-band observations used</DESCRIPTION>
+</FIELD>
+<FIELD name="r_psf" ID="r_psf" datatype="float" unit="mag" ucd="phot.mag;stat.mean" >
+ <DESCRIPTION>Weighted mean r-band PSF magnitude</DESCRIPTION>
+</FIELD>
+<FIELD name="e_r_psf" ID="e_r_psf" datatype="float" unit="mag" ucd="stat.error;phot.mag" >
+ <DESCRIPTION>Error in weighted mean r-band PSF magnitude</DESCRIPTION>
+</FIELD>
+<FIELD name="r_flags" ID="r_flags" datatype="short" ucd="meta.code" >
+ <DESCRIPTION>Bitwise OR of Source Extractor flags from r-band measurements in photometry table</DESCRIPTION>
+</FIELD>
+<FIELD name="r_nimaflags" ID="r_nimaflags" datatype="int" ucd="meta.code" >
+ <DESCRIPTION>Number of flagged pixels from bad or saturated or crosstalk-affected pixels masks from r-band measurements in photometry table</DESCRIPTION>
+</FIELD>
+<FIELD name="r_ngood" ID="r_ngood" datatype="short" ucd="meta.number" >
+ <DESCRIPTION>Number of r-band observations used</DESCRIPTION>
+</FIELD>
+<FIELD name="flags_psf" ID="flags_psf" datatype="int" ucd="meta.code" >
+ <DESCRIPTION>Bitmask indicating whether photometry is likely biased by neighbours at &gt;1%; bits 0-5 correspond to filters z-u</DESCRIPTION>
+</FIELD>
+<FIELD name="class_star" ID="class_star" datatype="float" ucd="src.class.starGalaxy;stat.max" >
+ <DESCRIPTION>Maximum stellarity index from photometry table (between 0=no star and 1=star)</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+           <TR><TD>17342165</TD><TD>53.567434</TD><TD>-36.059282</TD><TD>4859925614785046528</TD><TD>0.05</TD><TD>15.0</TD><TD>16.5734</TD><TD>0.0062</TD><TD>0</TD><TD>0</TD><TD>10</TD><TD>16.2485</TD><TD>0.0064</TD><TD>0</TD><TD>0</TD><TD>10</TD><TD>0</TD><TD>0.984</TD></TR>
+           <TR><TD>17342141</TD><TD>53.493142</TD><TD>-36.038538</TD><TD>4859926508138246016</TD><TD>0.06</TD><TD>15.0</TD><TD>16.7362</TD><TD>0.0073</TD><TD>0</TD><TD>0</TD><TD>8</TD><TD>16.4576</TD><TD>0.0077</TD><TD>0</TD><TD>0</TD><TD>8</TD><TD>0</TD><TD>0.992</TD></TR>
+           <TR><TD>17342042</TD><TD>53.41618</TD><TD>-36.024236</TD><TD>4859938430967461248</TD><TD>0.04</TD><TD>15.0</TD><TD>16.7878</TD><TD>0.0067</TD><TD>0</TD><TD>0</TD><TD>10</TD><TD>16.3793</TD><TD>0.0079</TD><TD>0</TD><TD>0</TD><TD>10</TD><TD>0</TD><TD>0.984</TD></TR>
+           <TR><TD>17338825</TD><TD>53.314499</TD><TD>-36.063115</TD><TD>4859932761610653696</TD><TD>0.05</TD><TD>15.0</TD><TD>16.805</TD><TD>0.0068</TD><TD>0</TD><TD>0</TD><TD>10</TD><TD>16.5446</TD><TD>0.0104</TD><TD>0</TD><TD>0</TD><TD>10</TD><TD>0</TD><TD>0.983</TD></TR>
+           <TR><TD>17338766</TD><TD>53.270863</TD><TD>-36.041769</TD><TD>4859935957066323840</TD><TD>0.03</TD><TD>15.0</TD><TD>17.3451</TD><TD>0.0081</TD><TD>0</TD><TD>0</TD><TD>10</TD><TD>16.4637</TD><TD>0.0075</TD><TD>0</TD><TD>0</TD><TD>10</TD><TD>0</TD><TD>0.984</TD></TR>
+           <TR><TD>17342200</TD><TD>53.490651</TD><TD>-35.940323</TD><TD>4859939152521962496</TD><TD>0.27</TD><TD>15.0</TD><TD>17.5598</TD><TD>0.0097</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>16.5903</TD><TD>0.017</TD><TD>0</TD><TD>0</TD><TD>7</TD><TD>0</TD><TD>0.983</TD></TR>
+           <TR><TD>17342224</TD><TD>53.562335</TD><TD>-35.948719</TD><TD>4859928672801757440</TD><TD>0.02</TD><TD>15.0</TD><TD>17.5781</TD><TD>0.0113</TD><TD>0</TD><TD>0</TD><TD>7</TD><TD>17.0197</TD><TD>0.0101</TD><TD>0</TD><TD>0</TD><TD>9</TD><TD>0</TD><TD>0.983</TD></TR>
+           <TR><TD>17342008</TD><TD>53.22977</TD><TD>-35.97638</TD><TD>4859937090937649920</TD><TD>0.06</TD><TD>15.0</TD><TD>17.6422</TD><TD>0.0091</TD><TD>0</TD><TD>0</TD><TD>6</TD><TD>16.7226</TD><TD>0.0118</TD><TD>0</TD><TD>0</TD><TD>9</TD><TD>0</TD><TD>0.993</TD></TR>
+           <TR><TD>17338755</TD><TD>53.223205</TD><TD>-36.052719</TD><TD>4859934513957273216</TD><TD>0.05</TD><TD>12.62</TD><TD>18.0676</TD><TD>0.01</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>17.6157</TD><TD>0.0148</TD><TD>0</TD><TD>0</TD><TD>9</TD><TD>0</TD><TD>0.982</TD></TR>
+           <TR><TD>17342157</TD><TD>53.530907</TD><TD>-36.022573</TD><TD>4859926714296674560</TD><TD>0.06</TD><TD>15.0</TD><TD>18.2407</TD><TD>0.0095</TD><TD>0</TD><TD>0</TD><TD>5</TD><TD>17.8405</TD><TD>0.0132</TD><TD>0</TD><TD>0</TD><TD>6</TD><TD>0</TD><TD>0.982</TD></TR>
+           <TR><TD>17342055</TD><TD>53.383495</TD><TD>-35.971006</TD><TD>4859939564838810752</TD><TD>0.03</TD><TD>15.0</TD><TD>18.2457</TD><TD>0.017</TD><TD>0</TD><TD>0</TD><TD>2</TD><TD>17.5801</TD><TD>0.0131</TD><TD>0</TD><TD>0</TD><TD>5</TD><TD>0</TD><TD>0.982</TD></TR>
+           <TR><TD>17338769</TD><TD>53.240507</TD><TD>-35.988056</TD><TD>4859936335023405696</TD><TD>0.03</TD><TD>14.98</TD><TD>18.3541</TD><TD>0.0104</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>18.0486</TD><TD>0.0092</TD><TD>0</TD><TD>0</TD><TD>5</TD><TD>0</TD><TD>0.982</TD></TR>
+           <TR><TD>17342131</TD><TD>53.443997</TD><TD>-36.018726</TD><TD>4859938259168768640</TD><TD>0.07</TD><TD>15.0</TD><TD>18.3686</TD><TD>0.0098</TD><TD>0</TD><TD>0</TD><TD>5</TD><TD>17.4804</TD><TD>0.0109</TD><TD>0</TD><TD>0</TD><TD>9</TD><TD>0</TD><TD>0.982</TD></TR>
+           <TR><TD>17342204</TD><TD>53.540297</TD><TD>-35.958052</TD><TD>4859928604082282240</TD><TD>0.05</TD><TD>15.0</TD><TD>18.4824</TD><TD>0.0095</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>17.8698</TD><TD>0.0094</TD><TD>0</TD><TD>0</TD><TD>5</TD><TD>0</TD><TD>0.982</TD></TR>
+           <TR><TD>17342133</TD><TD>53.427498</TD><TD>-35.999532</TD><TD>4859938461031249408</TD><TD>0.07</TD><TD>15.0</TD><TD>18.5849</TD><TD>0.0119</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>18.3956</TD><TD>0.0183</TD><TD>0</TD><TD>0</TD><TD>5</TD><TD>0</TD><TD>0.979</TD></TR>
+           <TR><TD>17342129</TD><TD>53.426136</TD><TD>-36.015961</TD><TD>4859938461031242880</TD><TD>0.07</TD><TD>15.0</TD><TD>18.6047</TD><TD>0.0106</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>18.0904</TD><TD>0.0114</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>0</TD><TD>0.98</TD></TR>
+           <TR><TD>17342144</TD><TD>53.540185</TD><TD>-36.033953</TD><TD>4859926641281239040</TD><TD>0.02</TD><TD>15.0</TD><TD>18.6892</TD><TD>0.0219</TD><TD>0</TD><TD>0</TD><TD>3</TD><TD>17.9867</TD><TD>0.0147</TD><TD>0</TD><TD>0</TD><TD>5</TD><TD>0</TD><TD>0.981</TD></TR>
+           <TR><TD>17338756</TD><TD>53.225708</TD><TD>-36.049856</TD><TD>4859934513957273088</TD><TD>0.04</TD><TD>12.62</TD><TD>18.6995</TD><TD>0.0129</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>17.8226</TD><TD>0.0121</TD><TD>0</TD><TD>0</TD><TD>6</TD><TD>0</TD><TD>0.982</TD></TR>
+           <TR><TD>17338832</TD><TD>53.304198</TD><TD>-36.007535</TD><TD>4859936128864975104</TD><TD>0.02</TD><TD>15.0</TD><TD>18.7155</TD><TD>0.0144</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>17.8144</TD><TD>0.0112</TD><TD>0</TD><TD>0</TD><TD>7</TD><TD>0</TD><TD>0.981</TD></TR>
+           <TR><TD>17342185</TD><TD>53.562987</TD><TD>-36.004665</TD><TD>4859926778720202880</TD><TD>0.09</TD><TD>15.0</TD><TD>18.7247</TD><TD>0.0127</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>18.3381</TD><TD>0.0099</TD><TD>0</TD><TD>0</TD><TD>5</TD><TD>0</TD><TD>0.979</TD></TR>
+           <TR><TD>17342156</TD><TD>53.508013</TD><TD>-36.001025</TD><TD>4859926984878633728</TD><TD>0.01</TD><TD>15.0</TD><TD>18.7949</TD><TD>0.0131</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>18.4754</TD><TD>0.0142</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>0</TD><TD>0.976</TD></TR>
+           <TR><TD>17342036</TD><TD>53.314272</TD><TD>-35.974001</TD><TD>4859936605605384320</TD><TD>0.1</TD><TD>15.0</TD><TD>18.8612</TD><TD>0.0199</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>18.0839</TD><TD>0.0122</TD><TD>0</TD><TD>0</TD><TD>6</TD><TD>0</TD><TD>0.979</TD></TR>
+           <TR><TD>17342012</TD><TD>53.255698</TD><TD>-35.961882</TD><TD>4859937228376603136</TD><TD>0.06</TD><TD>15.0</TD><TD>18.9964</TD><TD>0.0153</TD><TD>0</TD><TD>0</TD><TD>5</TD><TD>18.137</TD><TD>0.0147</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>0</TD><TD>0.983</TD></TR>
+           <TR><TD>17342142</TD><TD>53.498129</TD><TD>-36.034063</TD><TD>4859926503842285312</TD><TD>0.03</TD><TD>15.0</TD><TD>19.3605</TD><TD>0.0303</TD><TD>0</TD><TD>0</TD><TD>3</TD><TD>19.1498</TD><TD>0.0177</TD><TD>0</TD><TD>0</TD><TD>3</TD><TD>0</TD><TD>0.954</TD></TR>
+           <TR><TD>17342201</TD><TD>53.502179</TD><TD>-35.945925</TD><TD>4859938942067601664</TD><TD>0.08</TD><TD>15.0</TD><TD>19.4245</TD><TD>0.0187</TD><TD>0</TD><TD>0</TD><TD>3</TD><TD>18.9561</TD><TD>0.0273</TD><TD>0</TD><TD>0</TD><TD>3</TD><TD>0</TD><TD>0.961</TD></TR>
+           <TR><TD>17342154</TD><TD>53.500556</TD><TD>-35.999888</TD><TD>4859926984878634368</TD><TD>0.11</TD><TD>15.0</TD><TD>19.4657</TD><TD>0.0218</TD><TD>0</TD><TD>0</TD><TD>3</TD><TD>18.9329</TD><TD>0.0273</TD><TD>0</TD><TD>0</TD><TD>3</TD><TD>0</TD><TD>0.967</TD></TR>
+           <TR><TD>1024503501</TD><TD>53.511089</TD><TD>-35.950169</TD><TD>4859938942067600512</TD><TD>0.11</TD><TD>9.11</TD><TD>19.4934</TD><TD>0.0146</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>19.2809</TD><TD>0.0229</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>0</TD><TD>0.959</TD></TR>
+           <TR><TD>17338775</TD><TD>53.278975</TD><TD>-36.061863</TD><TD>4859932929113347072</TD><TD>0.07</TD><TD>15.0</TD><TD>19.4999</TD><TD>0.0179</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>18.6694</TD><TD>0.0137</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>0</TD><TD>0.974</TD></TR>
+           <TR><TD>17342136</TD><TD>53.506122</TD><TD>-36.066202</TD><TD>4859926194604625280</TD><TD>0.08</TD><TD>15.0</TD><TD>19.7391</TD><TD>0.0279</TD><TD>0</TD><TD>0</TD><TD>3</TD><TD>18.877</TD><TD>0.0222</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>0</TD><TD>0.972</TD></TR>
+           <TR><TD>17338833</TD><TD>53.311348</TD><TD>-36.011626</TD><TD>4859933547588657152</TD><TD>0.07</TD><TD>15.0</TD><TD>19.7616</TD><TD>0.0255</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>18.9845</TD><TD>0.0178</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>0</TD><TD>0.97</TD></TR>
+           <TR><TD>17342130</TD><TD>53.419209</TD><TD>-36.007224</TD><TD>4859938461031246208</TD><TD>0.05</TD><TD>15.0</TD><TD>19.8797</TD><TD>0.0289</TD><TD>0</TD><TD>0</TD><TD>3</TD><TD>18.9602</TD><TD>0.0144</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>0</TD><TD>0.975</TD></TR>
+           <TR><TD>17342035</TD><TD>53.281259</TD><TD>-35.948158</TD><TD>4859936880483298560</TD><TD>0.02</TD><TD>15.0</TD><TD>20.1489</TD><TD>0.047</TD><TD>0</TD><TD>0</TD><TD>3</TD><TD>19.1439</TD><TD>0.0154</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>0</TD><TD>0.98</TD></TR>
+           <TR><TD>17342126</TD><TD>53.448453</TD><TD>-36.027441</TD><TD>4859938190449767040</TD><TD>0.08</TD><TD>15.0</TD><TD>20.1673</TD><TD>0.0441</TD><TD>0</TD><TD>0</TD><TD>2</TD><TD>19.5444</TD><TD>0.0256</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>0</TD><TD>0.931</TD></TR>
+           <TR><TD>17338776</TD><TD>53.283159</TD><TD>-36.058888</TD><TD>4859932929113348608</TD><TD>0.03</TD><TD>15.0</TD><TD>20.4759</TD><TD>0.0421</TD><TD>0</TD><TD>0</TD><TD>2</TD><TD>19.5381</TD><TD>0.0207</TD><TD>0</TD><TD>0</TD><TD>3</TD><TD>0</TD><TD>0.964</TD></TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>
