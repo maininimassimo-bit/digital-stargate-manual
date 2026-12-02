@@ -1,0 +1,41 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_DEVELOPMENT_EVIDENCE",
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "verification": {
+    "file": "Verifica-selezione-PSF-dev-v1.json",
+    "sha256": "b2e6f1fe88d400d814f4268a178da1b08b07b8ab54c0910761fd06b54fba41f7"
+  },
+  "distinctInputs": 10,
+  "newIndependentInputs": 0,
+  "fitCalls": 140,
+  "technicalChecks": 194,
+  "exactOrderIndependentComparisons": 70,
+  "totalOrderComparisons": 70,
+  "isolatedSourcesWithFullCandidateFits": 6,
+  "autoExactlyMatchesMinimumMadCandidate": 6,
+  "autoNotMinimumPositionErrorCases": [
+    "moffat_25_rotated",
+    "moffat_45_circular"
+  ],
+  "interpretation": "For the recorded isolated detected development sources, compare residual objective and positional truth separately. Lower fit residual is not a guarantee of lower centroid error. Equality under forward/reverse calls only covers these inputs and settings.",
+  "failedAttempt": {
+    "folder": "pi-psf-selection-20261013-v1",
+    "terminal": {
+      "exitCode": 0,
+      "receiptExists": true
+    },
+    "caseExceptions": 10,
+    "cause": "Harness used Array.toSource unavailable in V8; repaired using explicit StarData documented property snapshot. No scientific conclusions from failed attempt."
+  },
+  "limits": [
+    "Ten reused noiseless development images, not independent validation or a general workflow ranking.",
+    "StarData snapshot covers documented fields only; does not prove hidden internal state unchanged.",
+    "PSF.mad is native robust mean absolute difference, not independently reconstructed in this increment.",
+    "Detected-source/candidate ranking restricted to six isolated cases with one valid fit per mode; absent/blended cases remain raw outcomes.",
+    "No tie/failure-selection branch deliberately exercised.",
+    "No noise calibration, real images, model training, portal activation or complete binary dependency archive."
+  ],
+  "archive": "Prove-selezione-PSF-dev-v1.zip"
+}

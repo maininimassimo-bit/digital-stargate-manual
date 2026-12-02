@@ -1,0 +1,22 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_LOCAL_CATALOG_FULL_RENDER_AND_REOPEN",
+  "verification": {
+    "file": "Verifica-CSG-catalog-render-v1.json",
+    "sha256": "354a4ccf04386c58d41621ed84610d2c188398f6441563387417b0dc7705fbca"
+  },
+  "findings": [
+    "Valid one-star catalog and reused catalog changed to header-only file produce identical4096pixel arrays, despite secondLoad returningfalse. Oldsource is silently rendered.",
+    "Missing magnitude produces1nonfinite pixel in64x64Float32 output. Render returns, nativeastrometricflag istrue, XISFsaves and reopens with1nonfinitepixel. File existence/reopen/WCSflag are insufficient acceptance criteria.",
+    "Fresh header-only catalog raises Catalogerror after allocation; harness ends partial process, savespartialXISF/History andclosesownedwindow. Failure is expected evidence, not successfulrender."
+  ],
+  "scope": "Full native engine render, native CustomCatalog file loading and native generatedWCS; constructor/main bypassed, fixed synthetic single-source input, no noise or network. Separate diagnostic runs, not independent scientific campaign scenes.",
+  "limits": [
+    "NativeWCS is not independent absolute astrometric truth.",
+    "No representative scene population, calibratedqualitygate, or externalcatalogaccuracy established.",
+    "Cause of nonfinite inferred from missing magnitude arithmetic; exact affected sample recorded, no universal count claimed."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-CSG-catalog-render-v1.zip"
+}

@@ -1,0 +1,62 @@
+{
+  "date": "2026-10-13",
+  "scriptVersion": "2.2.3",
+  "status": "FULL_MAIN_AND_ENGINE_SOURCE_READ_CONTROLLED_TESTS_NOT_NATIVE_VALIDATION",
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "sources": [
+    {
+      "path": "src/scripts/CatalogStarGenerator/CatalogStarGenerator.js",
+      "sha256": "18e8216e62c3b89c70c3673bca9e305241f05df51217f4cfda4d0879cc671395",
+      "lines": 99,
+      "coverage": "FULL_SOURCE_READ"
+    },
+    {
+      "path": "src/scripts/CatalogStarGenerator/CatalogStarGeneratorEngine.js",
+      "sha256": "143b932f07a036220724a663f12c7908d0d2d28dad1e0fbfd77690653541ab13",
+      "lines": 620,
+      "coverage": "FULL_SOURCE_READ"
+    }
+  ],
+  "unread": "CatalogStarGeneratorDialog and unreviewed transitive dependencies remain; prior astrometry dependency evidence does not cover all generator paths.",
+  "verification": {
+    "file": "Verifica-CatalogStarGenerator-controllata-v1.json",
+    "sha256": "9f3e1ede0af6c2bcc82d91960e445001aa8cbf4a30573ea780f22aa00c27683a"
+  },
+  "findings": [
+    {
+      "scope": "CONTROLLED_EXACT_ENGINE",
+      "finding": "18Gaussian paint cases compare midpoint supersampling1/3/9 with independent erf-integrated pixels. Errors retained by phase and sigma, including finite aperture, no arbitrary scientific pass gate."
+    },
+    {
+      "scope": "CONTROLLED_EXACT_ENGINE",
+      "finding": "Two equatorial sources separated0.72arcsec acrossRA0/360 remain undeduplicated, whereas an ordinary0.72arcsec pair is removed under3arcsec tolerance. Same-layer duplicate pair is retained; algorithm only compares distinct layers."
+    },
+    {
+      "scope": "SOURCE_ONLY",
+      "finding": "Rendering noise adds backgroundLevel*(FMath.random()-0.5) then truncates; it is not a source-dependent Poisson/read-noise camera forward model. Random seed is not exposed in this engine."
+    },
+    {
+      "scope": "SOURCE_ONLY",
+      "finding": "Saturation calibration uses100x100midpoint samples of the central pixel; production paint defaults to3x3supersampling. Equal nominal amplitude calibration does not imply phase-independent saturation or total flux."
+    },
+    {
+      "scope": "SOURCE_ONLY",
+      "finding": "Magnitude sets peak amplitude relative to minMagnitude; PSF integral depends on width/beta. Aperture depends on backgroundLevel and generateNoise, and has minimum5 before doubling into loop extent. Treat quantities as renderer conventions, not automatically calibrated astrophysical flux."
+    },
+    {
+      "scope": "SOURCE_ONLY",
+      "finding": "render allocates output and begins processing before catalog load; no try/finally surrounds rendering. Main saves settings/parameters before render. Exception cleanup and real persistence effects require native/control-flow checks."
+    },
+    {
+      "scope": "SOURCE_ONLY",
+      "finding": "loadStars includes positions at width/height boundary, mutates catalog.magMax and reportObjectsInside, then invokes catalog.Load. Study never invokes catalog network operations."
+    }
+  ],
+  "remaining": [
+    "NativeImageIterator/FMath equivalence, saturation/clipping, metadata/History, failure cleanup and completeGUI/dependency review.",
+    "Extended/noisy/crowded/real-catalog validation with independent truth, calibrated acceptance and realistic camera model.",
+    "Seam comparison is an equatorial controlled counterexample; no global deduplication correctness claim."
+  ],
+  "archive": "Prove-CatalogStarGenerator-engine-v1.zip"
+}

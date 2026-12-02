@@ -1,0 +1,42 @@
+{
+  "date": "2026-10-13",
+  "status": "TWO_FULL_SOURCE_FILES_READ_SCOPED_NATIVE_CONTROLS",
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "sources": [
+    {
+      "path": "include/pjsr/astrometry/ProjectionConfigurationDialog.js",
+      "sha256": "f06dd93b0e367d5b624e86bd1e130d1984321cb73fe3783f9f74eeebc078b353",
+      "coverage": "FULL_SOURCE_READ",
+      "lines": 129
+    },
+    {
+      "path": "include/pjsr/astrometry/UtilityControls.js",
+      "sha256": "0fba71e154c1cae3204859887fc4b4db5b86ab8f5cfb397f4019851ad201bbd8",
+      "coverage": "FULL_SOURCE_READ",
+      "lines": 461
+    }
+  ],
+  "verification": {
+    "file": "Verifica-projection-controls-native-v1.json",
+    "sha256": "972cd25fe118e7ca6c63ff49ddb5ddd002af2b0c007a1376fd7c5c679832453d"
+  },
+  "findings": [
+    "CoordinatesEditor constructor truthiness test resets both values when either coordinate is zero. Native(0,30)and(180,0)both return(0,0); nonzero control(180,30)preserved.",
+    "SetCoords uses null checks instead of truthiness; all four recordedpairs includingzero are retained.",
+    "ProjectionConfigurationDialog retains input reference but stages editor state. Cancelcallback preserves originalobject; OKcallback commits initialized(0,0), changing original(0,30).",
+    "GetCoords with omitted validate argument does not validate, because undefined is neither null nor truthy. Injected internalRA25h/Dec91 is committed asRA375/Dec91 by OKcallback. This does not demonstrate that nativewidgets admit suchinput.",
+    "Projection argument is not used in this dialogbody. Coordinatevalidation and projectiongeometry correctness are separate concerns."
+  ],
+  "scope": "Hidden real native controls, direct callbacks/properties; no execute eventloop or visible userinteraction. No original settings, images or installedcode modified.",
+  "sourceOnlyOtherControls": [
+    "TransparentColorControl keeps alpha when selecting paletteRGB; customdialog updates storedcolor,combo andalpha before callback.",
+    "FontControl caches filtered fontfamilies and preserves unavailable configuredface in combo. Several size/style controls use suppliedparent rather than FontControl as parent; actualcallbackcontext needs separate testing."
+  ],
+  "remaining": [
+    "SimpleColorDialog dependency and color/font native behavior remain unaudited; include hashes do not prove reading.",
+    "Actual GUIevent ordering, invalidinput admission, fractionalcoordinates and downstreamWCS accuracy not validated.",
+    "SearchCoordinatesDialog and completecatalog dependencies remain open."
+  ],
+  "archive": "Prove-projection-controls-native-v1.zip"
+}

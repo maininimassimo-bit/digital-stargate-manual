@@ -1,0 +1,33 @@
+{
+  "date": "2026-10-13",
+  "installedBuild": 1706,
+  "activatedInPortal": false,
+  "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+  "evidenceArchive": "Prove-FFTRegistration-detailed-v1.zip",
+  "verification": "Verifica-FFTRegistration-20261013-v1.json",
+  "status": "CONFIGURATION_AND_CONTROLLED_PERSISTENCE_CONTRACTS_VERIFIED",
+  "sources": [
+    {
+      "relativePath": "src/scripts/FFTRegistration/FFTRegistrationConfig.js",
+      "sha256": "35db6c6c2f52b40ae4e377b119097ec3f891df1d1ec96109302fe714e68c2dce",
+      "lineCount": 162
+    },
+    {
+      "relativePath": "include/pjsr/utility/PersistentObject.js",
+      "sha256": "23fbb88a7b7a700f1ec31e6f0a2e055b5acee02c086642edffb37910a3a60203",
+      "lineCount": 260
+    }
+  ],
+  "run": "pi-fft-wrapper-config-v2-20261013",
+  "findings": [
+    "Finite bounds clamp as coded. NaN survives model, scales, quality and interpolation validation.",
+    "Duplicate paths, whitespace-only path, numeric path conversion and non-boolean enabled inputs survive as documented in receipt; null target throws.",
+    "String false remains a string for integrate/compression; no boolean normalization is performed by Validate.",
+    "On mocked Settings/Parameters, saving an empty StringList leaves prior nonempty value, pipe-containing entries split, DeleteSettings removes config rather than StudyOnly/config, and JSON containing O double-apostrophe Brien fails parameter roundtrip."
+  ],
+  "limits": [
+    "Settings and Parameters are controlled test doubles: no actual preferences or process-icon state was written.",
+    "PersistentObject read/write API compatibility and full GUI lifecycle are not established by these doubles.",
+    "First extraction incorrectly removed a private method declaration with preprocessor lines; fatal receipt preserved and extraction corrected by matching directive keywords only."
+  ]
+}

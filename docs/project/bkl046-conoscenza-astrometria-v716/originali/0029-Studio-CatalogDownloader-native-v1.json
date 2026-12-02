@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_DIALOG_LOCAL_CATALOG_INTERCEPTION",
+  "verification": {
+    "file": "Verifica-CatalogDownloader-native-v1.json",
+    "sha256": "5f54ddee4dfad2483ed42784fecf5a85f7843126f007ca9ebca591008cbc77e3"
+  },
+  "priorStudy": {
+    "file": "Studio-CatalogDownloader-export-v1.json",
+    "sha256": "31bb40e9c0f3bb7f455237a38bc9df76ba387bc0519cff0ec865da4417329aa3"
+  },
+  "findings": [
+    "Native CatalogDownloaderDialog initialized from metadata(0,30)or(180,0)passes(0,0)to local DoLoad; ordinary(180,30)preserved. Demonstrates downstream propagation of CoordinatesEditor zero constructor issue.",
+    "Native editable radius text not-a-number passes validation and reaches local DoLoad asNaN;1junk becomes1.",
+    "Injected internalRA25h/Dec91 reaches DoLoad as375deg/91deg because GetCoords called without validation. This is not proof nativewidgets allow direct user entry of those values.",
+    "Successful local DoLoad sees maxRecords2000000; before local SaveCatalog hook it is restored to123. Failure-path restoration remains source-only."
+  ],
+  "scope": "Exact installed dialog and real hidden widgets; CatalogRegistry.newCatalog replaced in isolated process with local catalog; SaveCatalog replaced with local false-return hook. No requests, save dialogs or output catalogs. Direct OKcallback, not actual GUIeventloop.",
+  "limits": [
+    "Actual remote data, download errors, MessageBox paths, native fileexport and real GUIevents untested.",
+    "Catalog registry and dependencies included for runtime but inclusion/hash is not full source review.",
+    "No scientific accuracy or workflow acceptance established."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-CatalogDownloader-native-v1.zip"
+}

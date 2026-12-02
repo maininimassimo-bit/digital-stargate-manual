@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_HIDDEN_CONTROLS_DIRECT_CALLBACKS",
+  "source": {
+    "path": "include/pjsr/astrometry/SearchCoordinatesDialog.js",
+    "sha256": "ed4fd119828941ff8dad1c819d0f8103196b8ad7c801936d4794fca5603e19dc"
+  },
+  "verification": {
+    "file": "Verifica-SearchCoordinatesDialog-native-v1.json",
+    "sha256": "8e7f39816cc1e9dc3d24feb8344973fbd0e0ff092a2fd2f9e3531a2bbbe234d8"
+  },
+  "priorStudy": {
+    "file": "Studio-SearchCoordinatesDialog-v1.json",
+    "sha256": "d62cb342a7d890081a601afa72948d75e8111cbe1e068b842eff3b7303f7b076"
+  },
+  "findings": [
+    "Native controls retain the previous selected object after identifier text is changed and its update callback invoked; both displays become empty but GetResult returns old coordinates and deletes aliases.",
+    "The source-only tree parent suspicion is REFUTED for completed native construction: parent is the Sesame tab and the selection callback returns successfully. Do not promote the initial constructor argument to a bug claim.",
+    "Manual-only dialog stores page index zero as type; reopening its returned object in manual-only mode loses name and coordinates. Both-tabs control stores type one and preserves the values.",
+    "Native GetResult throws for null returned by a local Search double. This confirms null handling, not actual service availability or network behavior."
+  ],
+  "limits": [
+    "Hidden native controls and explicitly invoked callbacks; user-driven GUI events and timing not exercised.",
+    "Search replaced by a blocking or local-null method where needed; no external requests and no live service validation.",
+    "No astrometric accuracy, full workflow or scientific calibration claim.",
+    "Include closure archived for provenance; unreviewed dependencies remain unreviewed."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-SearchCoordinatesDialog-native-v1.zip"
+}

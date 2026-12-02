@@ -1,0 +1,535 @@
+{
+  "date": "2026-10-13",
+  "status": "FOUR_CARD_RECONCILIATION_READY_FOR_KNOWLEDGE_INTEGRATION",
+  "parentKnowledge": {
+    "filename": "Conoscenza-PixInsight-v1.16.json",
+    "sha256": "31f42af160b3031f47c5bd7ad696ea0b98b9f76954c08b1793d38c7a616c48d0"
+  },
+  "hashEncoding": "UTF8 JSON sort_keys=True ensure_ascii=False separators comma/colon",
+  "patches": [
+    {
+      "id": "script_documentation:FFTRegistration",
+      "beforeCanonicalJsonSha256": "a2b34a0716567a39f535c9cddc549afe5d615b72cf17f5107536982114b2d01a",
+      "afterCanonicalJsonSha256": "dd27e070d8018d3672d0d514893bab6746b7758c14305dfdd01a43b5e25828bb",
+      "after": {
+        "id": "script_documentation:FFTRegistration",
+        "name": "FFTRegistration",
+        "kind": "script_documentation",
+        "source": {
+          "relativePath": "doc/scripts/FFTRegistration/FFTRegistration.html",
+          "sha256": "55c40fcd404d7b22a15487b4af9807028ed684622dd41b23c973088923f0c69d",
+          "encodingStatus": "UTF8_VALID"
+        },
+        "studyStatus": "DOCUMENTATION_AND_LATER_SCOPED_EVIDENCE_RECONCILED_NOT_COMPLETE",
+        "reviewedSections": [
+          "__Description_:_Transformation_models__",
+          "__Description_:_Selection_of_the_transformation__",
+          "__Output_:_Integration__",
+          "__Limitations__"
+        ],
+        "unresolvedIssues": [
+          "Resta da validare scientificamente su campioni rumorosi, PSF e fasi subpixel, overlap ridotto, distorsioni locali e scene indipendenti.",
+          "Restano incompleti GUI, dipendenze binarie, conservazione fotometrica/PSF e metadati astrometrici in tutte le ramificazioni.",
+          "Non attribuire la lettura dei112asset PJSR a tutte le figure del distinto manuale dello script."
+        ],
+        "applicationAnalysis": {
+          "purpose": "Stimare trasformazioni globali dalla correlazione delle strutture con metodi Fourier.",
+          "preconditions": [
+            "Strutture comuni risolte, sovrapposizione sufficiente e scale nel dominio di ricerca; modello globale adeguato."
+          ],
+          "parameters": [
+            "Translation/rigid/similarity/affine/projective; refinement full resolution e ipotesi rotazione/scala."
+          ],
+          "risks": [
+            "Ambiguità 180 gradi e pattern periodici possono scegliere corrispondenze errate. L’identità ha preferenza nel punteggio: score non è probabilità di correttezza.",
+            "Affine/projective richiedono strutture distribuite e refinement; nessuno dei modelli corregge distorsione locale. Interpolazione modifica campioni, PSF e rumore.",
+            "Integrazione opzionale è media semplice delle immagini valide che coprono ogni pixel, senza normalizzazione/reiezione: non sostituisce automaticamente un’integrazione scientifica controllata.",
+            "Resta da validare scientificamente su campioni rumorosi, PSF e fasi subpixel, overlap ridotto, distorsioni locali e scene indipendenti.",
+            "Restano incompleti GUI, dipendenze binarie, conservazione fotometrica/PSF e metadati astrometrici in tutte le ramificazioni.",
+            "Non attribuire la lettura dei112asset PJSR a tutte le figure del distinto manuale dello script."
+          ],
+          "testsPlanned": [
+            "Trasformazioni note, rotazioni gemelle180, pattern periodici, scarso overlap e strutture deboli; errore geometrico indipendente dallo score.",
+            "Confrontare modelli globali su deformazioni locali; canali diversi, bordi e copertura nella media; flusso e PSF dopo interpolazione."
+          ],
+          "basis": "Original documentation/interface interpretation retained, qualified by the explicit laterEvidenceReconciliation below. testsPlanned remains historical planning, not a list of wholly unexecuted or fully completed tests."
+        },
+        "nativeValidation": "SCOPED_NATIVE_EVIDENCE_RECORDED_NOT_SCIENTIFIC_ACCEPTANCE",
+        "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+        "historicalStudyState": {
+          "studyStatus": "APPLICATION_TEXT_REVIEWED_AT_RECORDED_SECTIONS_NATIVE_VISUAL_REVIEW_PENDING",
+          "nativeValidation": "NOT_ESTABLISHED",
+          "unresolvedIssues": [
+            "Formule in immagini, estrazione strutture, phase correlation e refinement completo da approfondire.",
+            "Fonte corretta dalla scheda PJSR omonima al manuale dello script letto; v0.7/v0.8 conservate come documenti storici con attribuzione errata."
+          ],
+          "applicationAnalysis": {
+            "purpose": "Stimare trasformazioni globali dalla correlazione delle strutture con metodi Fourier.",
+            "preconditions": [
+              "Strutture comuni risolte, sovrapposizione sufficiente e scale nel dominio di ricerca; modello globale adeguato."
+            ],
+            "parameters": [
+              "Translation/rigid/similarity/affine/projective; refinement full resolution e ipotesi rotazione/scala."
+            ],
+            "risks": [
+              "Ambiguità 180 gradi e pattern periodici possono scegliere corrispondenze errate. L’identità ha preferenza nel punteggio: score non è probabilità di correttezza.",
+              "Affine/projective richiedono strutture distribuite e refinement; nessuno dei modelli corregge distorsione locale. Interpolazione modifica campioni, PSF e rumore.",
+              "Integrazione opzionale è media semplice delle immagini valide che coprono ogni pixel, senza normalizzazione/reiezione: non sostituisce automaticamente un’integrazione scientifica controllata."
+            ],
+            "testsPlanned": [
+              "Trasformazioni note, rotazioni gemelle180, pattern periodici, scarso overlap e strutture deboli; errore geometrico indipendente dallo score.",
+              "Confrontare modelli globali su deformazioni locali; canali diversi, bordi e copertura nella media; flusso e PSF dopo interpolazione."
+            ],
+            "basis": "Recorded documentation sections read; interpretations and proposed experiments are not observed results."
+          }
+        },
+        "laterEvidenceReconciliation": {
+          "date": "2026-10-13",
+          "status": "FOUR_CARD_SCOPED_RECONCILIATION",
+          "evidence": [
+            {
+              "filename": "Ripresa-20261012/Studio-source-FFTRegistration-dependencies-v1.json",
+              "sha256": "4f5e49b8a0b10cf5c35cd3cfef4fcba37608f81f11fe95ac2333760097fe0b10"
+            },
+            {
+              "filename": "Ripresa-20261012/Studio-native-FFTRegistration-core-v1.json",
+              "sha256": "7271af3afd6a75d12db8a16300a6ef83ab10287f343d79d1672f498befe19d95"
+            },
+            {
+              "filename": "Ripresa-20261012/Studio-documentazione-FFTRegistration-equazioni-v1.json",
+              "sha256": "06db2b5c769ca3b0295a6123dbb52e603a0014326e90c9bb6e2105fda9c72aee"
+            }
+          ],
+          "findings": [
+            "Il sorgente dei quattro file dello script e PersistentObject risulta letto nel rapporto dipendenze; questa lettura non dimostra equivalenza con il motore binario.",
+            "Sei geometrie sintetiche confrontate con verita nota su25punti: il caso proiettivo ha residuo interno0.0889166466px, RMS rispetto alla verita0.205299027px e massimo0.529842705px. Il residuo interno non e un limite indipendente di accuratezza.",
+            "Il documento PJSR FFTRegistration e112asset matematici sono stati studiati; i controlli algebrici non sono prove di tutti i percorsi nativi. Il documento PJSR e distinto dal manuale dello script indicato nella fonte della scheda.",
+            "Il sorgente integra inFloat64 dopo conversioneFloat32 e produceFloat32; una scrittura fallita dopo accumulo non annulla il contributo. La media non include reiezione o normalizzazione fotometrica."
+          ],
+          "remaining": [
+            "Resta da validare scientificamente su campioni rumorosi, PSF e fasi subpixel, overlap ridotto, distorsioni locali e scene indipendenti.",
+            "Restano incompleti GUI, dipendenze binarie, conservazione fotometrica/PSF e metadati astrometrici in tutte le ramificazioni.",
+            "Non attribuire la lettura dei112asset PJSR a tutte le figure del distinto manuale dello script."
+          ],
+          "completeStudy": false,
+          "newNativeExecutions": 0
+        }
+      }
+    },
+    {
+      "id": "script_documentation:AlignByCoordinates",
+      "beforeCanonicalJsonSha256": "c49f9df79767325aa12a97148571d6a8586daebeb2c51249a818452478c93104",
+      "afterCanonicalJsonSha256": "469c2e1a1a8ce848b9ba086de78a1f2f377e62fbf4ece01e46479a01bc823601",
+      "after": {
+        "id": "script_documentation:AlignByCoordinates",
+        "name": "AlignByCoordinates",
+        "kind": "script_documentation",
+        "source": {
+          "relativePath": "doc/scripts/AlignByCoordinates/AlignByCoordinates.html",
+          "sha256": "2f0b53401a268369d87df13884d0288af14bacd23ea69bc80d5353298375cd3e",
+          "encodingStatus": "UTF8_VALID"
+        },
+        "studyStatus": "DOCUMENTATION_AND_LATER_SCOPED_EVIDENCE_RECONCILED_NOT_COMPLETE",
+        "reviewedSections": [
+          "__Description__",
+          "__Usage__"
+        ],
+        "unresolvedIssues": [
+          "Restano non validate deformazioni/proiezioni generali, flusso,PSF,rumore correlato, conservazione completa di metadati e comportamento GUI.",
+          "I test di identita o i roundtrip non dimostrano accuratezza astrometrica assoluta o confronto con StarAlignment."
+        ],
+        "applicationAnalysis": {
+          "purpose": "Registrare usando due soluzioni astrometriche o riproiettare alla geometria senza distorsione.",
+          "preconditions": [
+            "Soluzioni di riferimento e target verificate; epoche/sistemi coerenti; output espliciti."
+          ],
+          "parameters": [
+            "Reference/undistort, interpolation/clamping, suffix/output e policy errori."
+          ],
+          "risks": [
+            "Non cerca corrispondenze nei pixel: errori WCS si propagano senza correzione interna. Undistort può cambiare dimensioni e centro. Float32 di output non dimostra dominio lineare; interpolazione modifica rumore/PSF.",
+            "Restano non validate deformazioni/proiezioni generali, flusso,PSF,rumore correlato, conservazione completa di metadati e comportamento GUI.",
+            "I test di identita o i roundtrip non dimostrano accuratezza astrometrica assoluta o confronto con StarAlignment."
+          ],
+          "testsPlanned": [
+            "Proiezioni diverse e assenza di stelle comuni, WCS perturbato, distorsioni ai bordi; differenze con registrazione per stelle; roundtrip, geometria e originali invariati."
+          ],
+          "basis": "Original documentation/interface interpretation retained, qualified by the explicit laterEvidenceReconciliation below. testsPlanned remains historical planning, not a list of wholly unexecuted or fully completed tests."
+        },
+        "nativeValidation": "SCOPED_NATIVE_EVIDENCE_RECORDED_NOT_SCIENTIFIC_ACCEPTANCE",
+        "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+        "historicalStudyState": {
+          "studyStatus": "APPLICATION_TEXT_REVIEWED_AT_RECORDED_SECTIONS_NATIVE_VISUAL_REVIEW_PENDING",
+          "nativeValidation": "NOT_ESTABLISHED",
+          "unresolvedIssues": [],
+          "applicationAnalysis": {
+            "purpose": "Registrare usando due soluzioni astrometriche o riproiettare alla geometria senza distorsione.",
+            "preconditions": [
+              "Soluzioni di riferimento e target verificate; epoche/sistemi coerenti; output espliciti."
+            ],
+            "parameters": [
+              "Reference/undistort, interpolation/clamping, suffix/output e policy errori."
+            ],
+            "risks": [
+              "Non cerca corrispondenze nei pixel: errori WCS si propagano senza correzione interna. Undistort può cambiare dimensioni e centro. Float32 di output non dimostra dominio lineare; interpolazione modifica rumore/PSF."
+            ],
+            "testsPlanned": [
+              "Proiezioni diverse e assenza di stelle comuni, WCS perturbato, distorsioni ai bordi; differenze con registrazione per stelle; roundtrip, geometria e originali invariati."
+            ],
+            "basis": "Recorded documentation sections read; interpretations and proposed experiments are not observed results."
+          }
+        },
+        "laterEvidenceReconciliation": {
+          "date": "2026-10-13",
+          "status": "FOUR_CARD_SCOPED_RECONCILIATION",
+          "evidence": [
+            {
+              "filename": "Ripresa-20261012/Studio-script-AlignByCoordinates-v1.json",
+              "sha256": "7d9408e95b508a89096dce815704775790b0432489482b0dd97a8baca40c729d"
+            },
+            {
+              "filename": "Ripresa-20261012/Studio-dependencies-AlignByCoordinates-v1.json",
+              "sha256": "a1cfb2e399adc80893a0833d8d5986a3210d312a1bae78a5b39fd6f096d992b5"
+            },
+            {
+              "filename": "Ripresa-20261012/Studio-astrometric-grid-boundary-v1.json",
+              "sha256": "badc8b8a14f0bb69a5011c0bead4946a56b2efff277fbc1777ec81a2027a30cc"
+            }
+          ],
+          "findings": [
+            "Rapporti successivi documentano lettura completa di main/engine/dialog e della chiusura di dipendenze JavaScript; non e una validazione esaustiva dei rami.",
+            "La prova nativa di identita64x64RGBA converteFloat64 inFloat32; la regione interna coincide con arrotondamento indipendente. Il problema al bordo e circoscritto alla scena registrata e approfondito nel rapporto grid-boundary.",
+            "Prove con doppi Node mostrano che saveAs=false viene ignorato e una eccezione di apertura prima del try non segue Continue. Non sono prove di guasti reali del filesystem nativo.",
+            "Metadati custom, mutazione dellinterpolatore della sorgente e dipendenze astrometriche richiedono controlli espliciti; campioni invariati non significano stato complessivo invariato."
+          ],
+          "remaining": [
+            "Restano non validate deformazioni/proiezioni generali, flusso,PSF,rumore correlato, conservazione completa di metadati e comportamento GUI.",
+            "I test di identita o i roundtrip non dimostrano accuratezza astrometrica assoluta o confronto con StarAlignment."
+          ],
+          "completeStudy": false,
+          "newNativeExecutions": 0
+        }
+      }
+    },
+    {
+      "id": "script_documentation:AstrometricSolutionVerifier",
+      "beforeCanonicalJsonSha256": "ff31125dfc1dbee66b013e3db963968e90ea5420a9f51ce4b65c50fae028562f",
+      "afterCanonicalJsonSha256": "9bd8bb69f851cc004f887408a3157baaa7594c3e4b7647dbbc3d232c77509a2f",
+      "after": {
+        "id": "script_documentation:AstrometricSolutionVerifier",
+        "name": "AstrometricSolutionVerifier",
+        "kind": "script_documentation",
+        "source": {
+          "relativePath": "doc/scripts/AstrometricSolutionVerifier/AstrometricSolutionVerifier.html",
+          "sha256": "dabd6a39301f3d9d42946cf758a52ee1230f176357b62cfeb8165cfda8ee967c",
+          "encodingStatus": "UTF8_VALID"
+        },
+        "studyStatus": "DOCUMENTATION_AND_LATER_SCOPED_EVIDENCE_RECONCILED_NOT_COMPLETE",
+        "reviewedSections": [
+          "__Description_:_The_verification_procedure__",
+          "__Interpreting_the_results__",
+          "__Limitations__"
+        ],
+        "unresolvedIssues": [
+          "Accuratezza assoluta non dimostrata: catalogo sintetico iniziale generato dalla stessaWCS. Servono riferimenti indipendenti e popolazioni rappresentative.",
+          "Restano rumore, affollamento, saturazione, colori, epoche/parallassi e incertezza; non usare il soloRMS dei match trattenuti per decidere un workflow.",
+          "Controlli Node non eseguono GUI, reset o persistenza reale;SVG non renderizzato indipendentemente."
+        ],
+        "applicationAnalysis": {
+          "purpose": "Confrontare centroidi misurati e posizioni Gaia proiettate dalla soluzione astrometrica.",
+          "preconditions": [
+            "Soluzione, tempo osservativo e sistema di riferimento verificati; Gaia locale configurato; stelle isolate e campioni sufficienti per regione."
+          ],
+          "parameters": [
+            "Detection/PSF, magnitude limit, matching tolerance, rejection sigma e griglia."
+          ],
+          "risks": [
+            "Residuo comprende errore della soluzione, del centroide e del catalogo. Matching tolerance censura errori grandi; sole stelle isolate non rappresentano i blend. Mappe auto-scalate possono sembrare uguali per errori diversi.",
+            "Accuratezza assoluta non dimostrata: catalogo sintetico iniziale generato dalla stessaWCS. Servono riferimenti indipendenti e popolazioni rappresentative.",
+            "Restano rumore, affollamento, saturazione, colori, epoche/parallassi e incertezza; non usare il soloRMS dei match trattenuti per decidere un workflow.",
+            "Controlli Node non eseguono GUI, reset o persistenza reale;SVG non renderizzato indipendentemente."
+          ],
+          "testsPlanned": [
+            "WCS noto con perturbazioni, proper motion/epoca variate; blend e falsi match; statistiche prima/dopo rejection; roundtrip diretto/inverso e griglie con pochi campioni."
+          ],
+          "basis": "Original documentation/interface interpretation retained, qualified by the explicit laterEvidenceReconciliation below. testsPlanned remains historical planning, not a list of wholly unexecuted or fully completed tests."
+        },
+        "nativeValidation": "SCOPED_NATIVE_EVIDENCE_RECORDED_NOT_SCIENTIFIC_ACCEPTANCE",
+        "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+        "historicalStudyState": {
+          "studyStatus": "APPLICATION_TEXT_REVIEWED_AT_RECORDED_SECTIONS_NATIVE_VISUAL_REVIEW_PENDING",
+          "nativeValidation": "NOT_ESTABLISHED",
+          "unresolvedIssues": [
+            "Equazioni/figure e parametri restanti da approfondire; accuratezza non certificata dal solo numero dei match."
+          ],
+          "applicationAnalysis": {
+            "purpose": "Confrontare centroidi misurati e posizioni Gaia proiettate dalla soluzione astrometrica.",
+            "preconditions": [
+              "Soluzione, tempo osservativo e sistema di riferimento verificati; Gaia locale configurato; stelle isolate e campioni sufficienti per regione."
+            ],
+            "parameters": [
+              "Detection/PSF, magnitude limit, matching tolerance, rejection sigma e griglia."
+            ],
+            "risks": [
+              "Residuo comprende errore della soluzione, del centroide e del catalogo. Matching tolerance censura errori grandi; sole stelle isolate non rappresentano i blend. Mappe auto-scalate possono sembrare uguali per errori diversi."
+            ],
+            "testsPlanned": [
+              "WCS noto con perturbazioni, proper motion/epoca variate; blend e falsi match; statistiche prima/dopo rejection; roundtrip diretto/inverso e griglie con pochi campioni."
+            ],
+            "basis": "Read installed documentation at the recorded sections. Test proposals and scientific cautions are interpretations, not results."
+          }
+        },
+        "laterEvidenceReconciliation": {
+          "date": "2026-10-13",
+          "status": "FOUR_CARD_SCOPED_RECONCILIATION",
+          "evidence": [
+            {
+              "filename": "Ripresa-20261012/Studio-script-AstrometricSolutionVerifier-v1.json",
+              "sha256": "e2c8bd271c3a04f6a8f5ce0fe58c01e96d8625a7d0447bc861efed3ad070bdd0"
+            },
+            {
+              "filename": "Ripresa-20261012/Studio-dependencies-ASV-catalog-plot-v1.json",
+              "sha256": "871d516611613f4f966b201032e3040930f3610c3681fa9cd7d83ceb4067ad83"
+            },
+            {
+              "filename": "Ripresa-20261012/Studio-ASV-controllo-provenienza-Gaia-v1.json",
+              "sha256": "71eb40ca9680769894e1452004d7368fd2cd24ab38b1763711b182a50ace589c"
+            }
+          ],
+          "findings": [
+            "Main/engine/dialog e AstrometricResiduals risultano letti;14esiti nativi sintetici e48controlli documentati nel rapporto iniziale, con sostituzioni controllate dichiarate.",
+            "Sedici stelle Gaussiane isolate senza rumore: offset1px recuperato; offset4px con tolleranza3px produce nessun match, non residuo4px. Un solo match finale puo essere accettato dopo i requisiti iniziali sulle rilevazioni.",
+            "Clipping a un passaggio anche conMADzero; mappe normalizzate/interpolate non sostituiscono residui e maschere di conteggio. Estremo superiore dellistogramma escluso nella fixture.",
+            "Il rapporto successivo documenta renderingPNG rivisto eSVG controllato strutturalmente, interrogazione Gaia locale e13casi di controllo Node. Questi qualificano i vecchi pending senza dimostrare GUI nativa o accuratezza del catalogo."
+          ],
+          "remaining": [
+            "Accuratezza assoluta non dimostrata: catalogo sintetico iniziale generato dalla stessaWCS. Servono riferimenti indipendenti e popolazioni rappresentative.",
+            "Restano rumore, affollamento, saturazione, colori, epoche/parallassi e incertezza; non usare il soloRMS dei match trattenuti per decidere un workflow.",
+            "Controlli Node non eseguono GUI, reset o persistenza reale;SVG non renderizzato indipendentemente."
+          ],
+          "completeStudy": false,
+          "newNativeExecutions": 0
+        }
+      }
+    },
+    {
+      "id": "interface_policy:Gaia",
+      "beforeCanonicalJsonSha256": "31984fda47a6ebc30a1ae0c9540f27f435034f712810dacb43303a820675b903",
+      "afterCanonicalJsonSha256": "7d4f603c4e9ccecdc1dcb8fbe4b8577027dafe82a719b9ddbb1ab1146a9c8659",
+      "after": {
+        "id": "interface_policy:Gaia",
+        "name": "Gaia",
+        "kind": "interface_application_policy",
+        "source": {
+          "filename": "Riferimento-processi-installati-v1.json",
+          "sha256": "4503667d5c137778aedc4406e9c61b6de99182f63fc8c5985e1d8404e15bbe85",
+          "objectId": "Gaia",
+          "publicPCLSources": [
+            "src/modules/processes/Gaia/GaiaProcess.cpp"
+          ]
+        },
+        "studyStatus": "DOCUMENTATION_AND_LATER_SCOPED_EVIDENCE_RECONCILED_NOT_COMPLETE",
+        "reviewedSections": [
+          "Captured property/constant interface; available PCL process-definition catalog; purpose and restrictions are explicit scientific interpretations."
+        ],
+        "unresolvedIssues": [
+          "Revisione completa del modulo, epoche/proper motion/parallassi, spettri, passband e accuratezza esterna restano aperti.",
+          "La query locale riuscita non certificaSPCC o calibrazione fotometrica; stato e contenuto dei database vanno verificati per ogni replay."
+        ],
+        "nativeValidation": "SCOPED_NATIVE_EVIDENCE_RECORDED_NOT_SCIENTIFIC_ACCEPTANCE",
+        "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+        "applicationAnalysis": {
+          "purpose": "Interrogare cataloghi astrometrici/spettrofotometrici.",
+          "preconditions": [
+            "Stato/input e uso coerenti con famiglia MEASUREMENT; originale e genitore preservati."
+          ],
+          "parameters": [
+            "centerDec",
+            "centerRA",
+            "command",
+            "countIO",
+            "dataRelease",
+            "databaseFilePaths",
+            "databaseHasMeanSpectrumData",
+            "databaseMagnitudeHigh",
+            "databaseMagnitudeLow",
+            "databaseSpectrumBits",
+            "databaseSpectrumCount",
+            "databaseSpectrumStart",
+            "databaseSpectrumStep",
+            "excessCount",
+            "excessLimit",
+            "exclusionFlags",
+            "generateBinaryOutput",
+            "generateTextOutput",
+            "inclusionFlags",
+            "isValid",
+            "magnitudeHigh",
+            "magnitudeLow",
+            "normalizeSpectrum",
+            "outputDataRelease",
+            "outputFilePath",
+            "photonFluxUnits",
+            "radius",
+            "rejectCount",
+            "requiredFlags",
+            "sortBy",
+            "sourceLimit",
+            "sources",
+            "textFormat",
+            "textHeaders",
+            "timeDecode",
+            "timeIO",
+            "timeTotal",
+            "timeUncompress",
+            "verbosity"
+          ],
+          "risks": [
+            "Epoca/proper motion, quality flags, banda e spettro valido; presenza nel catalogo non prova detection.",
+            "Revisione completa del modulo, epoche/proper motion/parallassi, spettri, passband e accuratezza esterna restano aperti.",
+            "La query locale riuscita non certificaSPCC o calibrazione fotometrica; stato e contenuto dei database vanno verificati per ogni replay."
+          ],
+          "testsPlanned": [
+            "Fixture con proprietà note; controllo senza trattamento; verificare campioni/metadata cambiati e invarianti specifici del processo."
+          ],
+          "basis": "Original documentation/interface interpretation retained, qualified by the explicit laterEvidenceReconciliation below. testsPlanned remains historical planning, not a list of wholly unexecuted or fully completed tests."
+        },
+        "implementationStudy": {
+          "process": "Gaia",
+          "source": {
+            "relativePath": "src/modules/processes/Gaia/GaiaInstance.cpp",
+            "sha256": "542dcba27a6acb0b35caa70f66f8257139ad134413c3bd567ac720b5163b3043",
+            "commit": "5a3902196a7d7a701385a7113cbdce2976ae1a85"
+          },
+          "evidenceLevel": "SELECTED_IMPLEMENTATION_PATHS_REVIEWED_NOT_FULL_MODULE_AUDIT",
+          "findings": [
+            "Contesto globale, comandi search/get-info/configure, con informazioni sulla disponibilità degli spettri medi. La disponibilità della release e dei dati spettrali deve essere verificata.",
+            "Risultati di ricerca e proprietà spettrali non certificano da soli la calibrazione SPCC: epoca, passband e selezione delle sorgenti restano essenziali."
+          ],
+          "syntheticTestsPlanned": [
+            "Query note e release, epoche diverse, disponibilità spettri, errori database."
+          ],
+          "nativeValidation": "SCOPED_LOCAL_QUERY_EXECUTED_SEE_LATER_EVIDENCE_NOT_FULL_MODULE_VALIDATION",
+          "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+          "historicalNativeValidation": "NOT_EXECUTED"
+        },
+        "historicalStudyState": {
+          "studyStatus": "INTERFACE_POLICY_AND_SELECTED_IMPLEMENTATION_PATHS_REVIEWED_FULL_DEPENDENCIES_AND_NATIVE_TESTS_PENDING",
+          "nativeValidation": "METADATA_CAPTURE_ONLY_NO_IMAGE_EXECUTION",
+          "unresolvedIssues": [
+            "Not a complete process manual or implementation review. Verify detailed semantics, defaults, dependencies and limitations before adapter admission."
+          ],
+          "applicationAnalysis": {
+            "purpose": "Interrogare cataloghi astrometrici/spettrofotometrici.",
+            "preconditions": [
+              "Stato/input e uso coerenti con famiglia MEASUREMENT; originale e genitore preservati."
+            ],
+            "parameters": [
+              "centerDec",
+              "centerRA",
+              "command",
+              "countIO",
+              "dataRelease",
+              "databaseFilePaths",
+              "databaseHasMeanSpectrumData",
+              "databaseMagnitudeHigh",
+              "databaseMagnitudeLow",
+              "databaseSpectrumBits",
+              "databaseSpectrumCount",
+              "databaseSpectrumStart",
+              "databaseSpectrumStep",
+              "excessCount",
+              "excessLimit",
+              "exclusionFlags",
+              "generateBinaryOutput",
+              "generateTextOutput",
+              "inclusionFlags",
+              "isValid",
+              "magnitudeHigh",
+              "magnitudeLow",
+              "normalizeSpectrum",
+              "outputDataRelease",
+              "outputFilePath",
+              "photonFluxUnits",
+              "radius",
+              "rejectCount",
+              "requiredFlags",
+              "sortBy",
+              "sourceLimit",
+              "sources",
+              "textFormat",
+              "textHeaders",
+              "timeDecode",
+              "timeIO",
+              "timeTotal",
+              "timeUncompress",
+              "verbosity"
+            ],
+            "risks": [
+              "Epoca/proper motion, quality flags, banda e spettro valido; presenza nel catalogo non prova detection."
+            ],
+            "testsPlanned": [
+              "Fixture con proprietà note; controllo senza trattamento; verificare campioni/metadata cambiati e invarianti specifici del processo."
+            ],
+            "basis": "Available named interface plus scientific/engineering interpretation, not empirical proof."
+          },
+          "implementationStudy": {
+            "process": "Gaia",
+            "source": {
+              "relativePath": "src/modules/processes/Gaia/GaiaInstance.cpp",
+              "sha256": "542dcba27a6acb0b35caa70f66f8257139ad134413c3bd567ac720b5163b3043",
+              "commit": "5a3902196a7d7a701385a7113cbdce2976ae1a85"
+            },
+            "evidenceLevel": "SELECTED_IMPLEMENTATION_PATHS_REVIEWED_NOT_FULL_MODULE_AUDIT",
+            "findings": [
+              "Contesto globale, comandi search/get-info/configure, con informazioni sulla disponibilità degli spettri medi. La disponibilità della release e dei dati spettrali deve essere verificata.",
+              "Risultati di ricerca e proprietà spettrali non certificano da soli la calibrazione SPCC: epoca, passband e selezione delle sorgenti restano essenziali."
+            ],
+            "syntheticTestsPlanned": [
+              "Query note e release, epoche diverse, disponibilità spettri, errori database."
+            ],
+            "nativeValidation": "NOT_EXECUTED",
+            "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY"
+          }
+        },
+        "laterEvidenceReconciliation": {
+          "date": "2026-10-13",
+          "status": "FOUR_CARD_SCOPED_RECONCILIATION",
+          "evidence": [
+            {
+              "filename": "Ripresa-20261012/Studio-dependencies-ASV-catalog-plot-v1.json",
+              "sha256": "871d516611613f4f966b201032e3040930f3610c3681fa9cd7d83ceb4067ad83"
+            },
+            {
+              "filename": "Ripresa-20261012/Studio-ASV-controllo-provenienza-Gaia-v1.json",
+              "sha256": "71eb40ca9680769894e1452004d7368fd2cd24ab38b1763711b182a50ace589c"
+            },
+            {
+              "filename": "Ripresa-20261012/Identita-database-Gaia-v1.json",
+              "sha256": "df6f5b9dfa33f45d67b7cd54e88049adf72cfdeb9de21082c3b104a773af41fc"
+            }
+          ],
+          "findings": [
+            "Get-info e query effettiva al catalogo locale eseguiti; query di2sorgenti ripetuta dopo hashing con risultati uguali. Ripetizione non equivale a nuovo campo scientifico indipendente.",
+            "Identificati20fileXPSD esterni conSHA256 completo per67834893663byte; i dati non sono inclusi negli archivi e restano dipendenza esterna per il replay.",
+            "Lettura del wrapper evidenzia gestione di parallasse negativa, proper motion e coordinateosservatore zero; questi risultati non sono una validazione astronomica della propagazione o degli spettri."
+          ],
+          "remaining": [
+            "Revisione completa del modulo, epoche/proper motion/parallassi, spettri, passband e accuratezza esterna restano aperti.",
+            "La query locale riuscita non certificaSPCC o calibrazione fotometrica; stato e contenuto dei database vanno verificati per ogni replay."
+          ],
+          "completeStudy": false,
+          "newNativeExecutions": 0
+        }
+      }
+    }
+  ],
+  "reviewedCardCount": 4,
+  "otherCardsUnchanged": 177,
+  "completeSemanticReconciliation": false,
+  "newNativeExecutions": 0,
+  "limitations": [
+    "Reconciles selected historical status claims against already committed reports, not a new scientific test.",
+    "No full181-card audit; no runtime activation or scientific acceptance."
+  ]
+}
