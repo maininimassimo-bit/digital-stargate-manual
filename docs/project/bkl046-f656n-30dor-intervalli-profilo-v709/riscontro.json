@@ -1,0 +1,77 @@
+{
+  "schema": "BKL046_F656N_PSF_INTERVAL_TRANSFER_V709",
+  "pins": {
+    "protocollo.md": "f3d2ee5d02800167eeb15744a456f7315f8bddc4b72a21bbb7e155d78c00efce",
+    "profili.py": "5add902b24675ee4077a90ba379e4436c70b2df4be1fc136f5f0a01f490e9659",
+    "reservedManifest": "84881cbc0167e8b2daf0e0843bd4d43a2c984c4e8a7ff2d6d81c91de799e4ec0",
+    "reservedProtocol": "9569f46c4f6ca9939f87819694738f62985ebf90f45f564265162cfd8c48ea2a"
+  },
+  "calibrationUniqueStars": 133,
+  "calibrationRank": 128,
+  "calibrationPairs": [
+    {
+      "exposures": [
+        "ib6wd1rrq",
+        "ib6wr8jhq"
+      ],
+      "counts": {
+        "profile": 63,
+        "zeroPoint": 101,
+        "residuals": 87
+      }
+    },
+    {
+      "exposures": [
+        "ib6wd4kvq",
+        "ib6wd6e9q"
+      ],
+      "counts": {
+        "profile": 62,
+        "zeroPoint": 109,
+        "residuals": 89
+      }
+    }
+  ],
+  "parameters": {
+    "gauss": {
+      "scale": 20.14912890031713,
+      "floor": 0.23968132168124218
+    },
+    "moffat": {
+      "scale": 21.75218861531963,
+      "floor": 0.2381715552397545
+    }
+  },
+  "verification": [
+    {
+      "exposures": [
+        "ib6wd2btq",
+        "ib6wd3fdq"
+      ],
+      "counts": {
+        "profile": 62,
+        "zeroPoint": 118,
+        "residuals": 92
+      },
+      "excluded": 74,
+      "retained": 18,
+      "status": "insufficient_disjoint_sources"
+    },
+    {
+      "exposures": [
+        "ib6wd5gdq",
+        "ib6wd7hdq"
+      ],
+      "counts": {
+        "profile": 60,
+        "zeroPoint": 104,
+        "residuals": 101
+      },
+      "excluded": 87,
+      "retained": 14,
+      "status": "insufficient_disjoint_sources"
+    }
+  ],
+  "sharedVerificationStars": 13,
+  "scientificClosures": 0
+}
