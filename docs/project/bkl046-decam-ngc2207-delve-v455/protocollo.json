@@ -1,0 +1,26 @@
+{
+  "schema": "BKL046_NGC2207_DELVE_REFERENCE_PROTOCOL_V1",
+  "endpoint": "https://datalab.noirlab.edu/query/query",
+  "publication": "https://arxiv.org/abs/2203.16565",
+  "releaseBefore": "2022-10-01",
+  "p454Code": "f93dddab98d689124dcf126187d4a597960967cd4f4e106814d6dc85a1851972",
+  "p452Code": "e8dde35b3096e800dabb6bebf40f92ed37f1e83ceadb2a6a5f766597b2b2e3bd",
+  "p452Plan": "da5f522dab00bc7129c3b912bc65c7038710c5aa6fd7e046073323e4e5634e18",
+  "p442Result": "a1e1f01b10d2c678a67b8179b019442f8899ca3884d207c077685f096cad4bfb",
+  "cuts": {
+    "separationArcsec": 1,
+    "mag": [
+      10,
+      25
+    ],
+    "maxMagError": 0.05,
+    "pointClasses": [
+      0,
+      1
+    ],
+    "maxFlags": 3,
+    "minStarsPerCcd": 3
+  },
+  "selection": "All 303 previously qualified Gaia XP stars; no residual cut. All and only the three programme nights after DELVE DR2 publication. Require valid stellar quality in both bands. Rows from DELVE are scoring only.",
+  "caveat": "DELVE outside DES footprint uses ATLAS Refcat2, linked to PS1 north of -30 degrees. This may share photometric calibration with PS1-based target reductions. Target exposures are distinct by publication date; the telescope is shared."
+}
