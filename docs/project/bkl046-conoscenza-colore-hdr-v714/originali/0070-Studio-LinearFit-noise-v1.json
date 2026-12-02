@@ -1,0 +1,539 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NOISE_DIRECTION_SENSITIVITY_NOT_GENERAL_CALIBRATION",
+  "verification": {
+    "file": "Verifica-LinearFit-noise-v1.json",
+    "sha256": "0dcd40add1f0d392e85e02a8ad8af2961d9a784a9492b2399af2484c71276822"
+  },
+  "findings": [
+    "Eight independent pairs of Gaussian noise fields sigma0.02, each reused across reference-only, target-only and both-noisy treatments; eight repeated clean controls.32 native calls are not32 independent experiments.16 new independent4096-pixel noise fields, no held-out verification.",
+    "All32 calls execute; all4096 samples per case lie strictly inside selection thresholds and native logs accept4096. All outputs finite, unclipped, affine in target, saved and reopened exactly; references unchanged.",
+    "Known physical inverse slope2 is recovered by clean controls. Mean applied slope with reference noise is1.998671, observed replicate range1.978980..2.008648. Target noise gives mean1.662942, range1.648987..1.682309; both-noisy mean1.658507, range1.637268..1.686532.",
+    "Regression of output on known underlying truth has mean slope0.831536 for target noise and0.829324 for both noise. Near-zero average offset does not establish preservation of signal contrast.",
+    "Direction-dependent noisy fitting is measured here without clipping or threshold rejection. No claim that the native internal estimator equals ordinary least squares."
+  ],
+  "metrics": [
+    {
+      "id": "clean_0",
+      "mode": "clean",
+      "replicate": 0,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 2.000000033508536,
+      "recoveredAppliedIntercept": -0.10000000149011606,
+      "maxAppliedAffineResidual": 8.326672684688674e-17,
+      "truthRMS": 4.608375555729427e-09,
+      "truthMeanBias": 4.3738776674309536e-09,
+      "truthRegressionSlope": 1.000000016754268,
+      "referenceResidualRMS": 4.608375555729427e-09
+    },
+    {
+      "id": "reference_noise_0",
+      "mode": "reference_noise",
+      "replicate": 0,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.9789798575877486,
+      "recoveredAppliedIntercept": -0.09647563844919199,
+      "maxAppliedAffineResidual": 5.551115123125783e-17,
+      "truthRMS": 0.0009233812549423814,
+      "truthMeanBias": -0.00015416337133600057,
+      "truthRegressionSlope": 0.9894899287938742,
+      "referenceResidualRMS": 0.020070109740710055
+    },
+    {
+      "id": "target_noise_0",
+      "mode": "target_noise",
+      "replicate": 0,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.6724799518735596,
+      "recoveredAppliedIntercept": -0.04249295033514505,
+      "maxAppliedAffineResidual": 1.1102230246251565e-16,
+      "truthRMS": 0.03669631498690191,
+      "truthMeanBias": 0.00012204973828598909,
+      "truthRegressionSlope": 0.8276617451086018,
+      "referenceResidualRMS": 0.03669631498690191
+    },
+    {
+      "id": "both_noise_0",
+      "mode": "both_noise",
+      "replicate": 0,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.662279836945471,
+      "recoveredAppliedIntercept": -0.04154107905924326,
+      "maxAppliedAffineResidual": 1.1102230246251565e-16,
+      "truthRMS": 0.03669728728423185,
+      "truthMeanBias": -0.0007106783330797838,
+      "truthRegressionSlope": 0.8226140045289716,
+      "referenceResidualRMS": 0.041712278126104084
+    },
+    {
+      "id": "clean_1",
+      "mode": "clean",
+      "replicate": 1,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 2.000000033508536,
+      "recoveredAppliedIntercept": -0.10000000149011606,
+      "maxAppliedAffineResidual": 8.326672684688674e-17,
+      "truthRMS": 4.608375555729427e-09,
+      "truthMeanBias": 4.3738776674309536e-09,
+      "truthRegressionSlope": 1.000000016754268,
+      "referenceResidualRMS": 4.608375555729427e-09
+    },
+    {
+      "id": "reference_noise_1",
+      "mode": "reference_noise",
+      "replicate": 1,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.9980713134628247,
+      "recoveredAppliedIntercept": -0.0997951366007328,
+      "maxAppliedAffineResidual": 5.551115123125783e-17,
+      "truthRMS": 0.00015676703387986157,
+      "truthMeanBias": -0.00013265674473851672,
+      "truthRegressionSlope": 0.9990356567314121,
+      "referenceResidualRMS": 0.019902697830404447
+    },
+    {
+      "id": "target_noise_1",
+      "mode": "target_noise",
+      "replicate": 1,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.6554689409254773,
+      "recoveredAppliedIntercept": -0.039492376148700686,
+      "maxAppliedAffineResidual": 1.1102230246251565e-16,
+      "truthRMS": 0.03694289760403145,
+      "truthMeanBias": -0.0002720730844935809,
+      "truthRegressionSlope": 0.8240679751349699,
+      "referenceResidualRMS": 0.03694289760403145
+    },
+    {
+      "id": "both_noise_1",
+      "mode": "both_noise",
+      "replicate": 1,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.6613070357710351,
+      "recoveredAppliedIntercept": -0.04194538854062557,
+      "maxAppliedAffineResidual": 1.1102230246251565e-16,
+      "truthRMS": 0.036986523932050284,
+      "truthMeanBias": -0.0017051354678088606,
+      "truthRegressionSlope": 0.8269740924767639,
+      "referenceResidualRMS": 0.04150060565887063
+    },
+    {
+      "id": "clean_2",
+      "mode": "clean",
+      "replicate": 2,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 2.000000033508536,
+      "recoveredAppliedIntercept": -0.10000000149011606,
+      "maxAppliedAffineResidual": 8.326672684688674e-17,
+      "truthRMS": 4.608375555729427e-09,
+      "truthMeanBias": 4.3738776674309536e-09,
+      "truthRegressionSlope": 1.000000016754268,
+      "referenceResidualRMS": 4.608375555729427e-09
+    },
+    {
+      "id": "reference_noise_2",
+      "mode": "reference_noise",
+      "replicate": 2,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 2.0025267478519586,
+      "recoveredAppliedIntercept": -0.10057189315557477,
+      "maxAppliedAffineResidual": 5.551115123125783e-17,
+      "truthRMS": 0.00016971144661999946,
+      "truthMeanBias": -0.00012971228148204544,
+      "truthRegressionSlope": 1.0012633739259793,
+      "referenceResidualRMS": 0.020363800900487356
+    },
+    {
+      "id": "target_noise_2",
+      "mode": "target_noise",
+      "replicate": 2,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.6681926947690713,
+      "recoveredAppliedIntercept": -0.04062412306666374,
+      "maxAppliedAffineResidual": 2.7755575615628914e-17,
+      "truthRMS": 0.03613280699320592,
+      "truthMeanBias": 0.00027255386829540794,
+      "truthRegressionSlope": 0.8353860937133168,
+      "referenceResidualRMS": 0.03613280699320592
+    },
+    {
+      "id": "both_noise_2",
+      "mode": "both_noise",
+      "replicate": 2,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.6513283257470484,
+      "recoveredAppliedIntercept": -0.038166403770446666,
+      "maxAppliedAffineResidual": 9.020562075079397e-17,
+      "truthRMS": 0.03612168663178929,
+      "truthMeanBias": -0.00021050755134510745,
+      "truthRegressionSlope": 0.826940870685771,
+      "referenceResidualRMS": 0.04163750944373333
+    },
+    {
+      "id": "clean_3",
+      "mode": "clean",
+      "replicate": 3,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 2.000000033508536,
+      "recoveredAppliedIntercept": -0.10000000149011606,
+      "maxAppliedAffineResidual": 8.326672684688674e-17,
+      "truthRMS": 4.608375555729427e-09,
+      "truthMeanBias": 4.3738776674309536e-09,
+      "truthRegressionSlope": 1.000000016754268,
+      "referenceResidualRMS": 4.608375555729427e-09
+    },
+    {
+      "id": "reference_noise_3",
+      "mode": "reference_noise",
+      "replicate": 3,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.9918297533825042,
+      "recoveredAppliedIntercept": -0.0981944240629673,
+      "maxAppliedAffineResidual": 2.7755575615628914e-17,
+      "truthRMS": 0.000516173972014548,
+      "truthMeanBias": 0.0003757827789709363,
+      "truthRegressionSlope": 0.995914876691252,
+      "referenceResidualRMS": 0.019879587118172646
+    },
+    {
+      "id": "target_noise_3",
+      "mode": "target_noise",
+      "replicate": 3,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.648987271572396,
+      "recoveredAppliedIntercept": -0.038633579388260786,
+      "maxAppliedAffineResidual": 5.551115123125783e-17,
+      "truthRMS": 0.03664036757231677,
+      "truthMeanBias": -0.00022858426062333522,
+      "truthRegressionSlope": 0.8250054390624472,
+      "referenceResidualRMS": 0.03664036757231677
+    },
+    {
+      "id": "both_noise_3",
+      "mode": "both_noise",
+      "replicate": 3,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.664674331637564,
+      "recoveredAppliedIntercept": -0.04118121601641184,
+      "maxAppliedAffineResidual": 5.551115123125783e-17,
+      "truthRMS": 0.03665497155164538,
+      "truthMeanBias": -3.258146859396976e-05,
+      "truthRegressionSlope": 0.8328538379553759,
+      "referenceResidualRMS": 0.04186970260240941
+    },
+    {
+      "id": "clean_4",
+      "mode": "clean",
+      "replicate": 4,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 2.000000033508536,
+      "recoveredAppliedIntercept": -0.10000000149011606,
+      "maxAppliedAffineResidual": 8.326672684688674e-17,
+      "truthRMS": 4.608375555729427e-09,
+      "truthMeanBias": 4.3738776674309536e-09,
+      "truthRegressionSlope": 1.000000016754268,
+      "referenceResidualRMS": 4.608375555729427e-09
+    },
+    {
+      "id": "reference_noise_4",
+      "mode": "reference_noise",
+      "replicate": 4,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 2.007805832395741,
+      "recoveredAppliedIntercept": -0.10165230929851529,
+      "maxAppliedAffineResidual": 5.551115123125783e-17,
+      "truthRMS": 0.0004430153927774227,
+      "truthMeanBias": -0.0002862886292606375,
+      "truthRegressionSlope": 1.0039029161978703,
+      "referenceResidualRMS": 0.020012062081095516
+    },
+    {
+      "id": "target_noise_4",
+      "mode": "target_noise",
+      "replicate": 4,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.682309158424547,
+      "recoveredAppliedIntercept": -0.044150706380605725,
+      "maxAppliedAffineResidual": 1.1102230246251565e-16,
+      "truthRMS": 0.036039289149516214,
+      "truthMeanBias": -0.00043986479830968473,
+      "truthRegressionSlope": 0.8389074146392838,
+      "referenceResidualRMS": 0.036039289149516214
+    },
+    {
+      "id": "both_noise_4",
+      "mode": "both_noise",
+      "replicate": 4,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.6865316090860931,
+      "recoveredAppliedIntercept": -0.0441553201526404,
+      "maxAppliedAffineResidual": 1.1102230246251565e-16,
+      "truthRMS": 0.036044608832735595,
+      "truthMeanBias": 0.0002927102698470592,
+      "truthRegressionSlope": 0.8410129997810994,
+      "referenceResidualRMS": 0.04160392717669505
+    },
+    {
+      "id": "clean_5",
+      "mode": "clean",
+      "replicate": 5,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 2.000000033508536,
+      "recoveredAppliedIntercept": -0.10000000149011606,
+      "maxAppliedAffineResidual": 8.326672684688674e-17,
+      "truthRMS": 4.608375555729427e-09,
+      "truthMeanBias": 4.3738776674309536e-09,
+      "truthRegressionSlope": 1.000000016754268,
+      "referenceResidualRMS": 4.608375555729427e-09
+    },
+    {
+      "id": "reference_noise_5",
+      "mode": "reference_noise",
+      "replicate": 5,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 2.0029891152972374,
+      "recoveredAppliedIntercept": -0.10033176466822613,
+      "maxAppliedAffineResidual": 8.326672684688674e-17,
+      "truthRMS": 0.00023101583255808074,
+      "truthMeanBias": 0.0001913305087903845,
+      "truthRegressionSlope": 1.0014945576486187,
+      "referenceResidualRMS": 0.01971260057922015
+    },
+    {
+      "id": "target_noise_5",
+      "mode": "target_noise",
+      "replicate": 5,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.6559970981806793,
+      "recoveredAppliedIntercept": -0.040147643536329325,
+      "maxAppliedAffineResidual": 1.1102230246251565e-16,
+      "truthRMS": 0.03613461993036858,
+      "truthMeanBias": -0.000385218188270313,
+      "truthRegressionSlope": 0.8358044144666584,
+      "referenceResidualRMS": 0.03613461993036858
+    },
+    {
+      "id": "both_noise_5",
+      "mode": "both_noise",
+      "replicate": 5,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.655858006692041,
+      "recoveredAppliedIntercept": -0.04041871801018718,
+      "maxAppliedAffineResidual": 1.6653345369377348e-16,
+      "truthRMS": 0.036138806306708376,
+      "truthMeanBias": -0.0006806305593004724,
+      "truthRegressionSlope": 0.8357342130874733,
+      "referenceResidualRMS": 0.040953124330045644
+    },
+    {
+      "id": "clean_6",
+      "mode": "clean",
+      "replicate": 6,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 2.000000033508536,
+      "recoveredAppliedIntercept": -0.10000000149011606,
+      "maxAppliedAffineResidual": 8.326672684688674e-17,
+      "truthRMS": 4.608375555729427e-09,
+      "truthMeanBias": 4.3738776674309536e-09,
+      "truthRegressionSlope": 1.000000016754268,
+      "referenceResidualRMS": 4.608375555729427e-09
+    },
+    {
+      "id": "reference_noise_6",
+      "mode": "reference_noise",
+      "replicate": 6,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 2.008648022578579,
+      "recoveredAppliedIntercept": -0.1019207090139389,
+      "maxAppliedAffineResidual": 5.551115123125783e-17,
+      "truthRMS": 0.0005533479499956566,
+      "truthMeanBias": -0.00040730506268758337,
+      "truthRegressionSlope": 1.0043240112892895,
+      "referenceResidualRMS": 0.020063282881184884
+    },
+    {
+      "id": "target_noise_6",
+      "mode": "target_noise",
+      "replicate": 6,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.653235590008426,
+      "recoveredAppliedIntercept": -0.03957657329738137,
+      "maxAppliedAffineResidual": 5.551115123125783e-17,
+      "truthRMS": 0.036059464431198375,
+      "truthMeanBias": -0.0003911061449684814,
+      "truthRegressionSlope": 0.8340380348375689,
+      "referenceResidualRMS": 0.036059464431198375
+    },
+    {
+      "id": "both_noise_6",
+      "mode": "both_noise",
+      "replicate": 6,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.6488129348350213,
+      "recoveredAppliedIntercept": -0.038623698055744116,
+      "maxAppliedAffineResidual": 1.1102230246251565e-16,
+      "truthRMS": 0.03605452568952884,
+      "truthMeanBias": -0.00021184575296583313,
+      "truthRegressionSlope": 0.8318068569873681,
+      "referenceResidualRMS": 0.041375402378303984
+    },
+    {
+      "id": "clean_7",
+      "mode": "clean",
+      "replicate": 7,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 2.000000033508536,
+      "recoveredAppliedIntercept": -0.10000000149011606,
+      "maxAppliedAffineResidual": 8.326672684688674e-17,
+      "truthRMS": 4.608375555729427e-09,
+      "truthMeanBias": 4.3738776674309536e-09,
+      "truthRegressionSlope": 1.000000016754268,
+      "referenceResidualRMS": 4.608375555729427e-09
+    },
+    {
+      "id": "reference_noise_7",
+      "mode": "reference_noise",
+      "replicate": 7,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.9985197979296199,
+      "recoveredAppliedIntercept": -0.09913201257586474,
+      "maxAppliedAffineResidual": 5.551115123125783e-17,
+      "truthRMS": 0.000612317516954252,
+      "truthMeanBias": 0.0006089520618187201,
+      "truthRegressionSlope": 0.9992598989648099,
+      "referenceResidualRMS": 0.020052327171071978
+    },
+    {
+      "id": "target_noise_7",
+      "mode": "target_noise",
+      "replicate": 7,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.6668656714823527,
+      "recoveredAppliedIntercept": -0.04195264540612703,
+      "maxAppliedAffineResidual": 5.551115123125783e-17,
+      "truthRMS": 0.036393517523372304,
+      "truthMeanBias": 2.831832491702373e-05,
+      "truthRegressionSlope": 0.8314150866006116,
+      "referenceResidualRMS": 0.036393517523372304
+    },
+    {
+      "id": "both_noise_7",
+      "mode": "both_noise",
+      "replicate": 7,
+      "selectedSamples": 4096,
+      "recoveredAppliedSlope": 1.6372676664013934,
+      "recoveredAppliedIntercept": -0.03561515361070633,
+      "maxAppliedAffineResidual": 1.1102230246251565e-16,
+      "truthRMS": 0.03641093111838915,
+      "truthMeanBias": 0.001181196749321842,
+      "truthRegressionSlope": 0.8166519125916907,
+      "referenceResidualRMS": 0.041473833477210065
+    }
+  ],
+  "summaries": {
+    "clean": {
+      "recoveredAppliedSlope": {
+        "mean": 2.000000033508536,
+        "min": 2.000000033508536,
+        "max": 2.000000033508536
+      },
+      "truthRMS": {
+        "mean": 4.608375555729427e-09,
+        "min": 4.608375555729427e-09,
+        "max": 4.608375555729427e-09
+      },
+      "truthMeanBias": {
+        "mean": 4.3738776674309536e-09,
+        "min": 4.3738776674309536e-09,
+        "max": 4.3738776674309536e-09
+      },
+      "truthRegressionSlope": {
+        "mean": 1.000000016754268,
+        "min": 1.000000016754268,
+        "max": 1.000000016754268
+      }
+    },
+    "reference_noise": {
+      "recoveredAppliedSlope": {
+        "mean": 1.9986713050607767,
+        "min": 1.9789798575877486,
+        "max": 2.008648022578579
+      },
+      "truthRMS": {
+        "mean": 0.0004507162999677753,
+        "min": 0.00015676703387986157,
+        "max": 0.0009233812549423814
+      },
+      "truthMeanBias": {
+        "mean": 8.242407509407163e-06,
+        "min": -0.00040730506268758337,
+        "max": 0.0006089520618187201
+      },
+      "truthRegressionSlope": {
+        "mean": 0.9993356525303883,
+        "min": 0.9894899287938742,
+        "max": 1.0043240112892895
+      }
+    },
+    "target_noise": {
+      "recoveredAppliedSlope": {
+        "mean": 1.6629420471545635,
+        "min": 1.648987271572396,
+        "max": 1.682309158424547
+      },
+      "truthRMS": {
+        "mean": 0.03637990977386394,
+        "min": 0.036039289149516214,
+        "max": 0.03694289760403145
+      },
+      "truthMeanBias": {
+        "mean": -0.0001617405681458718,
+        "min": -0.00043986479830968473,
+        "max": 0.00027255386829540794
+      },
+      "truthRegressionSlope": {
+        "mean": 0.8315357754454322,
+        "min": 0.8240679751349699,
+        "max": 0.8389074146392838
+      }
+    },
+    "both_noise": {
+      "recoveredAppliedSlope": {
+        "mean": 1.6585074683894585,
+        "min": 1.6372676664013934,
+        "max": 1.6865316090860931
+      },
+      "truthRMS": {
+        "mean": 0.03638866766838485,
+        "min": 0.036044608832735595,
+        "max": 0.036986523932050284
+      },
+      "truthMeanBias": {
+        "mean": -0.0002596840142406407,
+        "min": -0.0017051354678088606,
+        "max": 0.001181196749321842
+      },
+      "truthRegressionSlope": {
+        "mean": 0.8293235985118143,
+        "min": 0.8166519125916907,
+        "max": 0.8410129997810994
+      }
+    }
+  },
+  "accounting": {
+    "newIndependentNoiseFields": 16,
+    "totalDocumentedDevelopmentSensorFields": 37392,
+    "independentReplicates": 8,
+    "pairedNativeCalls": 32,
+    "calibrationAggregateApertureTrials": 296073,
+    "verificationAggregateApertureTrials": 296073
+  },
+  "limitations": [
+    "One signal distribution, noise amplitude, image size, installed backend and only eight development replicates. Observed ranges are not confidence intervals or universal bias bounds.",
+    "Gaussian noise in normalized units is a controlled model, not a complete astronomical detector or master model. Noise-only reference and target have different signal-to-noise ratios.",
+    "No operational errors-in-variables correction, uncertainty calibration, model training or real-master workflow admission established."
+  ],
+  "archive": "Prove-LinearFit-noise-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

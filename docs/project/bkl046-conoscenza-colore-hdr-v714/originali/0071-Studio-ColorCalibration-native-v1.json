@@ -1,0 +1,96 @@
+{
+  "date": "2026-10-13",
+  "status": "SELECTED_NATIVE_COLOR_SCALING_CONTRACTS_NOT_PHYSICAL_CALIBRATION",
+  "verification": {
+    "file": "Verifica-ColorCalibration-native-v1.json",
+    "sha256": "344f2960515181c36caae39bd92948fd3055da71305fa018477cddb6d6fc8a6e"
+  },
+  "findings": [
+    "Four RGB Float64 cases: manual unity, manual0.5/0.75/1 with neutral background, same factors with colored background, and automatic range selection with constant white reference signal0.2/0.3/0.4 above colored background. All execute, references unchanged, outputs finite and reopen exactly.",
+    "Output matches per-channel (input-background)*factor+background within1.73e-8 in all tested cases. Manual unity preserves pixels; background offset is restored rather than simply multiplied or removed.",
+    "Automatic factors are2,4/3,1 for the specified constant white signal after background subtraction; native log reports corresponding factors. This establishes only the selected controlled reference contract.",
+    "A colored background remains colored under this mapping. ColorCalibration is not demonstrated to perform background neutralization, absolute flux calibration or spectral-response correction."
+  ],
+  "metrics": [
+    {
+      "id": "manual_unity",
+      "factors": [
+        1,
+        1,
+        1
+      ],
+      "background": [
+        0.02,
+        0.02,
+        0.02
+      ],
+      "maxOracleError": 0.0,
+      "pureMultiplicationMaxDiscrepancy": 0.0,
+      "subtractionWithoutRestorationMaxDiscrepancy": 0.020000000000000018,
+      "outputMin": 0.12000000000000001,
+      "outputMax": 0.32
+    },
+    {
+      "id": "manual_neutral",
+      "factors": [
+        0.5,
+        0.75,
+        1.0
+      ],
+      "background": [
+        0.02,
+        0.02,
+        0.02
+      ],
+      "maxOracleError": 2.2351742678949904e-10,
+      "pureMultiplicationMaxDiscrepancy": 0.009999999776482596,
+      "subtractionWithoutRestorationMaxDiscrepancy": 0.020000000000000018,
+      "outputMin": 0.06999999977648258,
+      "outputMax": 0.32
+    },
+    {
+      "id": "manual_colored",
+      "factors": [
+        0.5,
+        0.75,
+        1.0
+      ],
+      "background": [
+        0.02,
+        0.04,
+        0.06
+      ],
+      "maxOracleError": 2.2351745454507466e-10,
+      "pureMultiplicationMaxDiscrepancy": 0.00999999977648261,
+      "subtractionWithoutRestorationMaxDiscrepancy": 0.06,
+      "outputMin": 0.06999999977648258,
+      "outputMax": 0.36
+    },
+    {
+      "id": "automatic_range",
+      "factors": [
+        2.0,
+        1.3333333333333335,
+        1.0
+      ],
+      "background": [
+        0.02,
+        0.04,
+        0.06
+      ],
+      "maxOracleError": 1.721084119665761e-08,
+      "pureMultiplicationMaxDiscrepancy": 0.01999999396502969,
+      "subtractionWithoutRestorationMaxDiscrepancy": 0.06,
+      "outputMin": 0.16,
+      "outputMax": 0.6200000172108412
+    }
+  ],
+  "limitations": [
+    "Constant external white/background references and in-range deterministic targets only; no reference contamination, ROI or threshold boundary validation.",
+    "Structure detection, masks, noisy estimation, out-of-range handling, integer samples and full-image versus preview behavior remain open.",
+    "Synthetic numerical agreement does not establish valid white/background selection or calibrated physical color for astronomical masters."
+  ],
+  "archive": "Prove-ColorCalibration-native-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

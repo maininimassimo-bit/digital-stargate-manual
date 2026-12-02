@@ -1,0 +1,80 @@
+{
+  "date": "2026-10-13",
+  "status": "SELECTED_NATIVE_PRESENTATION_BEHAVIOR_NOT_SCIENTIFIC_ADMISSION",
+  "verification": {
+    "file": "Verifica-HDRMT-native-v1.json",
+    "sha256": "682dfe902277690432d6cb2615838e14621b2f326719793f31872898c16292a1"
+  },
+  "findings": [
+    "Initial four cases failed during parameter setup before native execution: prototype constant access was invalid. Preserved attempt; corrected harness uses documented enum value0 for NoMidtonesBalance.",
+    "Four corrected mono Float64 cases compare wavelet/median,3 layers,1 iteration, no midtones compensation, no lightness mask or deringing. All execute, finite products save/reopen exactly.",
+    "Constant input0.2 maps to zero in both tested modes. On point-sampled broad-plus-narrow profile, sample-sum ratios are0.0608034 wavelet and0.0273926 median; both retain input maximum but alter other samples strongly.",
+    "Peak preservation in these cases does not imply integrated-signal preservation. These are nonlinear presentation results, not physical flux calibration. No stochastic fields generated."
+  ],
+  "metrics": [
+    {
+      "id": "constant_wavelet",
+      "inputRange": [
+        0.2,
+        0.2
+      ],
+      "outputRange": [
+        0.0,
+        0.0
+      ],
+      "sampleSumRatio": 0.0,
+      "maxPixelChange": 0.2,
+      "zeroOutputSamples": 16384
+    },
+    {
+      "id": "constant_median",
+      "inputRange": [
+        0.2,
+        0.2
+      ],
+      "outputRange": [
+        0.0,
+        0.0
+      ],
+      "sampleSumRatio": 0.0,
+      "maxPixelChange": 0.2,
+      "zeroOutputSamples": 16384
+    },
+    {
+      "id": "profile_wavelet",
+      "inputRange": [
+        0.020000009888071206,
+        0.760245662988589
+      ],
+      "outputRange": [
+        0.0,
+        0.760245662988589
+      ],
+      "sampleSumRatio": 0.06080341315912751,
+      "maxPixelChange": 0.48189184051832146,
+      "zeroOutputSamples": 8
+    },
+    {
+      "id": "profile_median",
+      "inputRange": [
+        0.020000009888071206,
+        0.760245662988589
+      ],
+      "outputRange": [
+        0.0,
+        0.760245662988589
+      ],
+      "sampleSumRatio": 0.027392648217059782,
+      "maxPixelChange": 0.5518528836104397,
+      "zeroOutputSamples": 8
+    }
+  ],
+  "limitations": [
+    "Only two deterministic mono fields and one parameter setting per transform. No RGB/hue, automatic midtones, masks, deringing, preview, saturation/blends, noise or astronomical quality validation.",
+    "No independent mathematical oracle for full HDRMT algorithm established; numeric metrics describe observed outputs.",
+    "Point-sampled Gaussian profiles are not pixel-integrated scientific PSF truth. Constant-field behavior must not be generalized to all modes."
+  ],
+  "archive": "Prove-HDRMT-native-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}
