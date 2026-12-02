@@ -1,0 +1,34 @@
+{
+  "schema": "BKL046-BN-bound-native-custody-fixture-v637",
+  "cases": [
+    {
+      "mode": "success",
+      "receipt": true,
+      "verifiedXisfCount": 24,
+      "sha256": "e76c9c555424466831abf1249461ef86344fb1e11774e13e6fa6496714a18cba",
+      "r4Records": {
+        "active": "10b93b6612231e856f204bc6296ebb2caf38d612ab2ca69c063f933f7f55bc81",
+        "acquired": "10b93b6612231e856f204bc6296ebb2caf38d612ab2ca69c063f933f7f55bc81",
+        "original": "360771718e39f5070655371f888116b3ea5593e9157d136196d59f1acb00a47a"
+      }
+    },
+    {
+      "mode": "unlocked",
+      "receipt": false,
+      "error": "R4_GUARDIAN_LOCK_NOT_HELD"
+    },
+    {
+      "mode": "changed-original",
+      "receipt": false,
+      "error": "R4_ACTIVE_OR_ORIGINAL_CHANGED"
+    },
+    {
+      "mode": "changed-child",
+      "receipt": false,
+      "error": "BN_ORIGINAL_CHILD_EXIT_MISMATCH"
+    }
+  ],
+  "canonicalActiveSha256BeforeAfter": "8928901db1f608b24d46a610f5707625073d586c0977b2129ccfc5321fe64a5a",
+  "admissionRequested": false,
+  "pixInsightStarted": false
+}
