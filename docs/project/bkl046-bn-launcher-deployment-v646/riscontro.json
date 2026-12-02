@@ -1,0 +1,104 @@
+{
+  "schema": "BKL046-BN-launcher-deployment-test-v646",
+  "results": [
+    {
+      "mode": "success",
+      "refused": false,
+      "queries": 1,
+      "replayRefused": true
+    },
+    {
+      "mode": "wrong-anchor",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "wrong-descriptor-scope",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "wrong-trust-bytes",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "wrong-arb-bytes",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "wrong-trust-scope",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "wrong-operator-key",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "expired-deployment",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "changed-launcher",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "changed-observer",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "changed-session",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "request-outlives-deployment",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "deployment-expired-after-bind",
+      "refused": true,
+      "queries": 0
+    }
+  ],
+  "actualRuntimePinsRead": true,
+  "temporaryKeys": true,
+  "actualPeerPresent": false,
+  "validationInstalled": false,
+  "canonicalPreflight": {
+    "host": "DSG-SHARED",
+    "session": 2,
+    "r4FilesVerified": 6,
+    "freeBytes": 3892011884544,
+    "outputRootExists": true,
+    "hostLockBusy": false,
+    "activeReservation": {
+      "milestone": "BKL-046",
+      "operation": "BKL046_MARS_UI_QUALIFICATION_DSG_SHARED_1719_001",
+      "reservation": "4cbfc473-7bd6-4314-a58c-92728127a9e8"
+    },
+    "componentPinsVerified": 11,
+    "reasons": [
+      "R4_RESERVATION_RETAINED",
+      "BN_INSTALLED_DEPLOYMENT_ANCHOR_ABSENT"
+    ],
+    "anchorPresent": false,
+    "deploymentVerified": false,
+    "canAttemptDeploymentValidation": false,
+    "canRequestAdmission": false,
+    "admissionRequested": false,
+    "pixInsightStarted": false
+  },
+  "canonicalStateSha256BeforeAfter": "8928901db1f608b24d46a610f5707625073d586c0977b2129ccfc5321fe64a5a",
+  "launcherRuntimeSha256": "7ae9c45e20b40c115df8f3df841ebddd92be7b5baeb63831dcb54ef92b029427",
+  "missingAnchorRefusedBeforeAdmission": true,
+  "admissionRequested": false,
+  "pixInsightStarted": false
+}
