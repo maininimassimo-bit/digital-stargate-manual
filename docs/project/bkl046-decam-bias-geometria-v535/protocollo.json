@@ -1,0 +1,6 @@
+{
+  "schema": "BKL046_DECAM_S12_ARCHIVED_BIAS_ALIGNMENT_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "method": "Use the v528 geometry estimator on archived master bias and first/last catalogued members of each master. Signed bias is valid, so retain negative finite values. Apply separate overscan subtraction per amplifier and score all 324 offsets and axis flips on the same four interior and four peripheral regions as v528.",
+  "criterion": "In each region require the geometry dx=4, dy=4 without flips, correlation at least 0.30 and margin at least 0.10. Preserve nonpassing regions. The sampled raw exposures are source inputs, not independent radiometric validation."
+}
