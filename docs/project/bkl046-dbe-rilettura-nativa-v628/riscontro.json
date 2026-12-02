@@ -1,0 +1,70 @@
+{
+  "schema": "BKL046-DBE-historical-native-pixel-replay-v628",
+  "groups": [
+    {
+      "group": "constant",
+      "archiveSha256": "0f1f46d25f79ab0fcd03d6d141d09256eb6a7fe3fc72fda4405c20cf91a0627e",
+      "archiveFiles": 82,
+      "nativeBuild": 1706,
+      "models": 12,
+      "targets": 12,
+      "ignoredToWeightedContaminatedRmse": {
+        "0": 1.0,
+        "025": 8.57077141337274,
+        "1": 18.84181295773884
+      }
+    },
+    {
+      "group": "curved",
+      "archiveSha256": "c1412963bdd4949c056dc6bd484431b57471a6f1a50dcaff7e7601ffcb931d83",
+      "archiveFiles": 82,
+      "nativeBuild": 1706,
+      "models": 12,
+      "targets": 12,
+      "ignoredToWeightedContaminatedRmse": {
+        "0": 1.0,
+        "025": 5.083114879112286,
+        "1": 4.780780833299646
+      }
+    },
+    {
+      "group": "uniform",
+      "archiveSha256": "d0fd71073ad5abb6874eaaabb846bb32f6065a132dbb761e8281917764a47e6a",
+      "archiveFiles": 58,
+      "nativeBuild": 1706,
+      "models": 8,
+      "targets": 8,
+      "uniformWeights": [
+        {
+          "weightLabel": "w005",
+          "ignoredVsIgnoredWeightOne": 0.0,
+          "weightedVsWeightedWeightOne": 0.011375223978026844,
+          "weightedVsIgnored": 0.00845611136510488
+        },
+        {
+          "weightLabel": "w025",
+          "ignoredVsIgnoredWeightOne": 0.0,
+          "weightedVsWeightedWeightOne": 0.009319161503948459,
+          "weightedVsIgnored": 0.006400048891026494
+        },
+        {
+          "weightLabel": "w05",
+          "ignoredVsIgnoredWeightOne": 0.0,
+          "weightedVsWeightedWeightOne": 0.0029191126129219647,
+          "weightedVsIgnored": 0.0
+        },
+        {
+          "weightLabel": "w1",
+          "ignoredVsIgnoredWeightOne": 0.0,
+          "weightedVsWeightedWeightOne": 0.0,
+          "weightedVsIgnored": 0.0029191126129219647
+        }
+      ]
+    }
+  ],
+  "archiveFiles": 222,
+  "imagesDecoded": 64,
+  "newNativeRuns": 0,
+  "independentSkyFieldsAdded": 0,
+  "scientificClosures": 0
+}
