@@ -1,0 +1,32 @@
+{
+  "schema": "BKL046_MARS_PJSR_SIGNED_RECEIPT_LOCAL_IPC_FIXTURE_V1",
+  "cases": [
+    {
+      "mode": "valid",
+      "accepted": true,
+      "ledgerConsumed": true
+    },
+    {
+      "mode": "wrongServerPid",
+      "accepted": false,
+      "ledgerConsumed": false
+    },
+    {
+      "mode": "wrongClientPid",
+      "accepted": false,
+      "ledgerConsumed": false
+    },
+    {
+      "mode": "alteredReceipt",
+      "accepted": false,
+      "ledgerConsumed": true
+    }
+  ],
+  "actualLocalNamedPipe": true,
+  "distinctProcessIdentifiers": true,
+  "restrictedRemoteFlag": true,
+  "remoteConnectionTested": false,
+  "brokerServiceIdentitySimulated": true,
+  "canonicalUnchanged": true,
+  "pixInsightStarted": false
+}
