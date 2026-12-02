@@ -1,0 +1,90 @@
+{
+  "date": "2026-10-13",
+  "status": "FROZEN_SEPARATE_VERIFICATION_BEFORE_NEW_RANDOM_GENERATION",
+  "registryObserved": {
+    "knowledge": "Conoscenza-PixInsight-v1.122.json",
+    "manifest": "Manifest-ripresa-v481.json",
+    "sha256": "171d62eb241137d48cfd6ed51edb580841641dea78774096e133a7192d8343ee"
+  },
+  "parentInformationCounterexampleSha256": "5a9c1d87d0def42badaeeec1c5294aa34f6443b7b2c84d7bdd9c0a4e927949e5",
+  "geometry": [
+    8,
+    8
+  ],
+  "datasetsPerRegime": 512,
+  "independentFramesPerDataset": 8,
+  "knownBackgroundElectrons": 100,
+  "signalElectronsPerPixel": 2,
+  "aperture": "All64pixels;truth128signal-electrons per frame",
+  "regimes": [
+    {
+      "id": "GAUSSIAN_WHITE",
+      "mean": 102,
+      "whiteVariance": 100
+    },
+    {
+      "id": "GAUSSIAN_COMMON_PLUS_WHITE",
+      "mean": 102,
+      "whiteVariance": 50,
+      "commonModeVariance": 50
+    },
+    {
+      "id": "GAUSSIAN_CHECKERBOARD_PLUS_WHITE",
+      "mean": 102,
+      "whiteVariance": 50,
+      "checkerboardModeVariance": 50
+    },
+    {
+      "id": "POISSON_WHITE",
+      "poissonMean": 102
+    },
+    {
+      "id": "POISSON_READ_WHITE",
+      "poissonMean": 102,
+      "readVariance": 25
+    }
+  ],
+  "randomGenerator": "NumPy PCG64DXSM;SeedSequence independent streams indexed by regime,dataset,frame",
+  "baseSeed": 641301802,
+  "estimators": [
+    "Unbiased variance of frame aperture sums divided by8",
+    "Sum of unbiased per-pixel frame variances divided by8 (diagonal comparator)"
+  ],
+  "intervals": "Two-sided Student-t nominal95percent,df7; numerical quantile independently checked before interval evaluation. Exact normal-theory applicability limited to Gaussian frame totals;Poisson/mixed cases evaluated empirically.",
+  "endpoints": [
+    "Mean flux bias and variance across independent datasets",
+    "Estimated variance to empirical across-dataset variance ratio",
+    "95percent interval coverage and Wilson95percent bounds per regime",
+    "Paired diagonal versus aperture estimator failures retained"
+  ],
+  "noAdaptiveCriteria": "Report all five regimes and all outcomes;no drop ofbadcoveragecases or posthocnoiseparameter change. No familyclosure fromone geometry/frame count.",
+  "checks": [
+    "Freeze before any random generation.",
+    "Retain all generated arrays and stream identifiers.",
+    "Fresh replay of generator and independently recomputed aperture metrics.",
+    "Do not treat pixels or multiple estimators as independent fields.",
+    "All5regimes,dimensions,frame counts,estimators and numerical criteria unchanged;new seed separate from development."
+  ],
+  "limits": [
+    "Known flat background and constant signal over8x8aperture;no PSF/sourcefit/backgroundestimate error.",
+    "Frames independent identically distributed within each regime;cross-frame correlation notcovered.",
+    "Arithmetic-mean scalar aperture prototype,notnativePixInsightintegration or operational master-only uncertainty.",
+    "No real camera calibration,drizzle/registration/clipping operator equivalence or workflow admission.",
+    "Independent verification within the same5fixed synthetic domains;doesnot extend torealcameras,newscene families ornativeintegration."
+  ],
+  "plannedIndependentFields": 20480,
+  "generatedIndependentFields": 0,
+  "nativeExecutions": 0,
+  "modelTrainingPerformed": false,
+  "activatedInPortal": false,
+  "completeStudy": false,
+  "fieldRole": "VERIFICATION_SEPARATE_SEED_CAMPAIGN",
+  "parentDevelopmentProtocol": {
+    "file": "Protocollo-incertezza-apertura-da-frame-v1.json",
+    "sha256": "4677b4fa3b3727e53110103bc9ab25026c6cb369dc7471b303600580b350c9fa"
+  },
+  "parentDevelopmentReport": {
+    "file": "Studio-incertezza-apertura-da-frame-v1.json",
+    "sha256": "5b4e7068740b2c83dffa9912f631d121f4043eea4db87c45464a237d7744bc57"
+  }
+}
