@@ -1,0 +1,13 @@
+{
+  "schema": "BKL046_MARS_ZTF_FIVE_BANDS_PROTOCOL_V1",
+  "fields": [
+    "Orion",
+    "M20"
+  ],
+  "gridSide": 129,
+  "marginPixel": 16,
+  "engineSha256": "be6aef58f85ce86cd174bf6354529fc43a63acb598aae543f5cff7541284182a",
+  "criteria": "Per-tile full sampled coverage and margin >=16 pixels. Report each band separately. Compare the geometric mean scale (sqrt absolute determinant) and each projected pixel-axis scale times the short dimension. Wrapper reference-to-target interval [6/1.05,60/0.95].",
+  "redControl": "Reproduce two eligible red Orion tiles and no red M20 coverage already reported on 33x33 grids.",
+  "inference": "Offline screening of solved FITS metadata and MARS tile WCS. No MGC execution or scientific acceptance."
+}
