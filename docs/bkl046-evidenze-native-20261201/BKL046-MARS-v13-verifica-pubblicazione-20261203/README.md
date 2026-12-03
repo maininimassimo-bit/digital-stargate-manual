@@ -1,0 +1,7 @@
+# BKL-046 · Verifica della pubblicazione MARS v13
+
+Verificatore in sola lettura per l'uso prima dell'installazione del controllo v13. Richiede come ingressi distinti l'impronta SHA-256 di publication.json e quella di trust.json ottenuta dal canale di fiducia. Controlla i dieci file indicizzati, le quattro firme Ed25519, i ruoli distinti, la sequenza, i manifest, la durata, il nonce, il collegamento al coordinatore R4 e l'ancora di esecuzione. La verifica del registro e l'ammissione rimangono compiti del coordinatore nella VM.
+
+Il collaudo usa i file della candidata v13 e quattro chiavi effimere in memoria. Passano entrambe le sequenze con quattro firme valide. Per ciascuna sono respinti la fiducia difforme, l'iscrizione scaduta, il manifest dell'altra sequenza, le due firme attribuite alla chiave sbagliata e l'ancora con uscita alterata. Nessuna iscrizione di produzione è stata emessa. L'uso reale richiede una radice di fiducia autenticata e la verifica deve precedere l'installazione dello stesso indice per impronta.
+
+Eseguire collauda.cjs con Node indicando la directory BKL046-MARS-roundtrip-qualifica-runtime-v10 della candidata. Il verificatore accetta la directory pubblicata, lo SHA-256 dell'indice, lo SHA-256 fidato di trust.json e il percorso di piani/consegna-revisione.json.
