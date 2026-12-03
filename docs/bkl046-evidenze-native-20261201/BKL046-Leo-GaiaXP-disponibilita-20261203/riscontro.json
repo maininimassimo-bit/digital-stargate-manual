@@ -1,0 +1,175 @@
+{
+  "schema": "BKL046_LEO_ESA_XP_AVAILABILITY_AND_BROADBAND_TRANSFER_V1",
+  "localPins": {
+    "flags.adql": "9cb4b63ec9a9e3c0f12251267f63fc377651d277551428e10cc08aedf6eb42ab",
+    "esa.vot": "66a2a20bedf2c0a8716a47905c3f1094a72c36d87b0505eb8b6cfe4b044051fd",
+    "bp-rp.adql": "0be707cf376294f94a867519453a40c341479b463c9427ca2cf613ee2fd55b56",
+    "bp-rp.vot": "6af52da0844852cfc09d49e1f4eb3d7c5246ebc7df2536e6c18e43871672b235"
+  },
+  "archivedPins": {
+    "leoPlate": [
+      "BKL046-Leo-Gaia-20261203/riscontro.json",
+      "91015d01fe823bce12ecbbbf678248abec44eef0394e547625197e8a6f3db195"
+    ],
+    "leoColor": [
+      "BKL046-Leo-trasferimento-cromatico-20261203/riscontro.json",
+      "a53aa444bc56b0ca8e843e9edf0642d38cf73c0d7f0e33bf2d453002d5340738"
+    ],
+    "gavo": [
+      "BKL046-Leo-trasferimento-cromatico-20261203/gavo-xp.vot",
+      "f08b1aa0d1b72a494240f70b68586508e2712b777df00e74fcd1189adc94d18f"
+    ],
+    "m51Split": [
+      "BKL046-M51-colore-GaiaXP-20261203/riscontro.json",
+      "21b425374b071bb126738ceb2bf9401820431274e1660c59c1c3ce64c15aa9f1"
+    ],
+    "m51Direct": [
+      "BKL046-M51-fotometria-RAW-20261203/riscontro.json",
+      "e912eb54b5e480d997e31d505dc701230f9d34728619f14f97f8411d291c6cfa"
+    ],
+    "m51Bilinear": [
+      "BKL046-M51-bilineare-20261203/riscontro.json",
+      "cf29fae3c795d6b13680db3cbb9245e0d11ca8d3080a46f220765a7ab7be72b5"
+    ]
+  },
+  "leoGaiaSources": 53,
+  "esaHasContinuous": 19,
+  "esaHasSampled": 19,
+  "gavoReturned": 19,
+  "esaContinuousWithoutGavo": [],
+  "esaSampledWithoutGavo": [],
+  "gavoWithoutEsaContinuous": [],
+  "leoBroadbandAllThreePoses": 50,
+  "fitsM51FirstFrameOnly": {
+    "direct": {
+      "slope": 0.8213705658582418,
+      "zeroMag": -1.0949558829611474,
+      "m51TrainingBpRpRange": [
+        0.62774658203125,
+        1.6568479537963867
+      ],
+      "M51": {
+        "stars": 29,
+        "outOfM51TrainingBpRpRange": 4,
+        "heldOutP90Mag": [
+          0.11106011428156286,
+          0.11600317527852637,
+          0.13246103035022425
+        ],
+        "heldOutMedianBiasMag": [
+          -0.03664801399740247,
+          -0.02158753311855799,
+          -0.0053645811318113745
+        ]
+      },
+      "LeoAll": {
+        "stars": 50,
+        "outOfM51TrainingBpRpRange": 4,
+        "heldOutP90Mag": [
+          0.1046950677331936,
+          0.132442081575948,
+          0.14538903926735042
+        ],
+        "heldOutMedianBiasMag": [
+          0.03532951094644696,
+          0.021211961149983916,
+          0.023732026546101154
+        ]
+      },
+      "LeoWithGavoXP": {
+        "stars": 19,
+        "outOfM51TrainingBpRpRange": 2,
+        "heldOutP90Mag": [
+          0.09846484028172962,
+          0.11217948773004194,
+          0.1860137724577333
+        ],
+        "heldOutMedianBiasMag": [
+          0.039632484976943994,
+          0.03223306120750197,
+          0.04659836801051685
+        ]
+      },
+      "LeoWithoutGavoXP": {
+        "stars": 31,
+        "outOfM51TrainingBpRpRange": 2,
+        "heldOutP90Mag": [
+          0.10272884203711125,
+          0.13185790969199163,
+          0.10406650227996248
+        ],
+        "heldOutMedianBiasMag": [
+          0.031410510192514396,
+          0.00937956018712327,
+          0.013991290342620477
+        ]
+      }
+    },
+    "bilinear": {
+      "slope": 0.7979095083338932,
+      "zeroMag": -1.0776131252745893,
+      "m51TrainingBpRpRange": [
+        0.62774658203125,
+        1.6568479537963867
+      ],
+      "M51": {
+        "stars": 29,
+        "outOfM51TrainingBpRpRange": 4,
+        "heldOutP90Mag": [
+          0.08689833423448343,
+          0.07992682811982847,
+          0.10556265402951663
+        ],
+        "heldOutMedianBiasMag": [
+          -0.023046714107816002,
+          -0.012071465892303124,
+          0.004307613493223061
+        ]
+      },
+      "LeoAll": {
+        "stars": 50,
+        "outOfM51TrainingBpRpRange": 4,
+        "heldOutP90Mag": [
+          0.10126205508182921,
+          0.1330160236898172,
+          0.10502064693315309
+        ],
+        "heldOutMedianBiasMag": [
+          0.03447396125417891,
+          0.023600842301483294,
+          0.0294061268674439
+        ]
+      },
+      "LeoWithGavoXP": {
+        "stars": 19,
+        "outOfM51TrainingBpRpRange": 2,
+        "heldOutP90Mag": [
+          0.12077954351573322,
+          0.10780486407260918,
+          0.13438698185596928
+        ],
+        "heldOutMedianBiasMag": [
+          0.04610976686909717,
+          0.033214044731552206,
+          0.049138821276563174
+        ]
+      },
+      "LeoWithoutGavoXP": {
+        "stars": 31,
+        "outOfM51TrainingBpRpRange": 2,
+        "heldOutP90Mag": [
+          0.08721335052476953,
+          0.1322853092933194,
+          0.08653588566381976
+        ],
+        "heldOutMedianBiasMag": [
+          0.021435570877676446,
+          0.022063304072689333,
+          0.021758893959237247
+        ]
+      }
+    }
+  },
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}
