@@ -1,6 +1,6 @@
 # BKL-046 · Coppie GO-9433 nelle pose lunghe con saturazione osservata
 
-Si applica il filtro v761 invariato a sei esposizioni HST ACS/WFC da 340 s, usando SCI, DQ ed ERR osservate. Le 11 coppie e il componente primario sono fissati nelle due pose da 10 s prima della misura. Le posizioni vengono proiettate mediante WCS e le traslazioni verificate del rapporto precedente. Si conta una rilevazione del compagno se un picco selezionato cade entro un pixel dalla posizione registrata. [Coppie nelle pose corte](../bkl046-go9433-observed-close-pairs/README.md)
+Si applica il filtro v761 invariato a sei esposizioni HST ACS/WFC da 340 s, usando SCI, DQ ed ERR osservate. Le 11 coppie e il componente primario sono fissati nelle due pose da 10 s prima della misura. Le posizioni vengono proiettate mediante WCS e le traslazioni verificate del rapporto precedente. Si conta una rilevazione del compagno se un picco selezionato cade entro un pixel dalla posizione registrata. [Coppie nelle pose corte](../../bkl046-evidenze-native/go9433-observed-close-pairs/README.md)
 
 | Stato nelle pose lunghe | Casi | Compagni rilevati | Altri picchi selezionati |
 | --- | ---: | ---: | ---: |
