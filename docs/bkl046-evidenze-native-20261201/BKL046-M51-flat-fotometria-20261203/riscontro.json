@@ -1,0 +1,80 @@
+{
+  "schema": "BKL046_M51_SMOOTH_FLAT_APERTURE_COLOR_V1",
+  "inputPins": {
+    "acquisition": "19c617a96c12f065bad512b04c8a7c3da2a1d07d6c9c24403735cbce10a1e4cc",
+    "rawProgram": "c5b556069050659f027a4ee5e17d353a9deabf2b13d3f5497c444e2cdc2f6fc8",
+    "rawReport": "e912eb54b5e480d997e31d505dc701230f9d34728619f14f97f8411d291c6cfa",
+    "split": "21b425374b071bb126738ceb2bf9401820431274e1660c59c1c3ce64c15aa9f1",
+    "wheel": "fb91f8fb21b56037ecc3c062ce2de4d97fdc7d4ecb1d2738280461d74c593562"
+  },
+  "methodOrder": [
+    "direct",
+    "stackedSmoothFlat",
+    "flat1",
+    "flat2",
+    "flat3"
+  ],
+  "flatTileSizeParityPixels": 64,
+  "biasPhasePedestalsDnRedThenBlue": [
+    2048.0,
+    2047.0
+  ],
+  "fitStars": 29,
+  "testStars": 29,
+  "pairs": [
+    {
+      "frames": [
+        1,
+        2
+      ],
+      "heldOutP90MagByModel": [
+        0.15628720129879048,
+        0.15391094224059468,
+        0.15231948801732487,
+        0.15592216438670062,
+        0.15058945339122756
+      ],
+      "bootstrapP05P95StackedFlatMinusDirect": [
+        -0.003716257344835161,
+        0.005260018392088506
+      ]
+    },
+    {
+      "frames": [
+        1,
+        3
+      ],
+      "heldOutP90MagByModel": [
+        0.10648081949087762,
+        0.10328461873532373,
+        0.10151383362508189,
+        0.10292413071440583,
+        0.10434808142122289
+      ],
+      "bootstrapP05P95StackedFlatMinusDirect": [
+        -0.006336138535942781,
+        0.003882471461350595
+      ]
+    },
+    {
+      "frames": [
+        2,
+        3
+      ],
+      "heldOutP90MagByModel": [
+        0.16732539639491803,
+        0.1639591265173016,
+        0.16444139282064893,
+        0.16393003376408197,
+        0.16337248465896373
+      ],
+      "bootstrapP05P95StackedFlatMinusDirect": [
+        -0.008209533700738209,
+        0.006134599303633401
+      ]
+    }
+  ],
+  "directReplayAndUnityFlatControlsPassed": true,
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}
