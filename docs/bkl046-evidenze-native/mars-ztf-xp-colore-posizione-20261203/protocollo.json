@@ -1,0 +1,23 @@
+{
+  "schema": "BKL046_ZTF_XP_COLOR_POSITION_HOLDOUT_V1",
+  "inputScope": "255 Orion and 311 M20 exact archived stars",
+  "holdout": [
+    "four entire quadrants",
+    "four x strips",
+    "four y strips"
+  ],
+  "models": [
+    "intercept",
+    "intercept + effective wavelength",
+    "intercept + x and y sector coordinates",
+    "all additive terms"
+  ],
+  "fit": "Ordinary least squares in log DN/s per synthetic XP photon flux inside training only. Fixed wavelength scale 650 nm and centred sector coordinates. No sample clipping, no cross-field fit.",
+  "scores": [
+    "P90 absolute held-out percent residual",
+    "median residual by held block",
+    "training colour slope in percent per 10 nm",
+    "counts and colour range outside the training domain"
+  ],
+  "inference": "Predictive sensitivity within each observed frame only. No causal inference or modified native acceptance criteria."
+}
