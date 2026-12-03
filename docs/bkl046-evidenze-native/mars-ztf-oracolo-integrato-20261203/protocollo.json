@@ -1,0 +1,52 @@
+{
+  "schema": "BKL046_ZTF_MARS_REVIEW_PROTOCOL_V1",
+  "fields": [
+    "Orion",
+    "M20"
+  ],
+  "intendedScope": "Future reviewed pair, same image at processing stage before and after MGC. Preserve the idempotent identity proof and use certified same-stage DN mapping. This fixture uses original archived SCI and synthetic checked FITS exports.",
+  "order": [
+    "read-only file binding and byte proof",
+    "identity FITS exact encoding and sampled WCS",
+    "pixel registration diagnostic",
+    "paired gain, conventional aperture and phased background summaries",
+    "classify only after R4 run custody and agreed tolerances"
+  ],
+  "labels": {
+    "fixture": "No native provenance, admission, or scientific closure",
+    "nativeRequired": [
+      "SPFC reference-stage custody",
+      "MARS atlas and SPFC response binding",
+      "R4 native receipt and review",
+      "measured gain, mask and pixel registration acceptance criteria"
+    ]
+  },
+  "fixtureCases": [
+    {
+      "name": "positive",
+      "gain": 0.02,
+      "offsetDn": 64,
+      "dx": 0
+    },
+    {
+      "name": "sameWcsShift",
+      "gain": 0,
+      "offsetDn": 64,
+      "dx": 0.1
+    }
+  ],
+  "grid": {
+    "stride": 64,
+    "offsets": [
+      0,
+      16,
+      32,
+      48
+    ]
+  },
+  "fixtureChecks": {
+    "gainMedianAbsErrorPp": 0.01,
+    "positiveShiftMedianAbsPx": 0.003,
+    "shiftMedianAbsErrorPx": 0.005
+  }
+}
