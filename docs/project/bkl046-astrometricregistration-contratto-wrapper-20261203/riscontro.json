@@ -1,0 +1,50 @@
+{
+  "schema": "BKL046_ASTROMETRIC_REGISTRATION_WRAPPER_CONTRACT_V1",
+  "graphSha256": "1a4c193dd557cf7052d3a8fcf79df8c3ffc3801bd0328dbef85e987ea91eefc7",
+  "sourceSha256": "be6aef58f85ce86cd174bf6354529fc43a63acb598aae543f5cff7541284182a",
+  "cases": [
+    {
+      "test": "missingReferenceStopsBeforeRead",
+      "passed": true
+    },
+    {
+      "test": "missingTargetsStopsBeforeRead",
+      "passed": true
+    },
+    {
+      "test": "invalidReferenceClosesSourceAndStopsRun",
+      "passed": true
+    },
+    {
+      "test": "referenceAmongTargetsUsesIdentity",
+      "passed": true
+    },
+    {
+      "test": "nonIdentityUsesBothWcsOnReferenceGeometry",
+      "passed": true
+    },
+    {
+      "test": "missingTargetWcsRecordedAndLaterTargetRuns",
+      "passed": true
+    },
+    {
+      "test": "abortPropagatesAndClosesBothImages",
+      "passed": true
+    },
+    {
+      "test": "missingLinearSolutionAndLinearOnlyWarningIndex",
+      "passed": true
+    }
+  ],
+  "runtime": "Node fixture",
+  "genuineMethods": [
+    "RunMatching",
+    "MetadataOf",
+    "Decorate"
+  ],
+  "nativeWcsExecuted": false,
+  "resamplingExecuted": false,
+  "astronomicalImagesRead": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}
