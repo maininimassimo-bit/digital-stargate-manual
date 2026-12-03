@@ -1,0 +1,73 @@
+{
+  "schema": "BKL046_DIFFUSE_BACKGROUND_AXIS_UPDATE_V1",
+  "priorMatrixSha256": "c53040aa257f3ff0021b586623329af281c99f78c5a2e7e987a73e3bc14c106d",
+  "evidenceCommit": "06f0d1e9c4cf6ebb9df34d1626c9328195ef721c",
+  "checkedEvidence": [
+    {
+      "id": "IC1805-fondo-mediana-tre-pose",
+      "path": "docs/bkl046-evidenze-native/ic1805-fondo-mediana-tre-pose-20261203/riscontro.json",
+      "sha256": "e21c793291c41ce0dc13803215dd0cb089d9b97ba533bf97527b5dc5429c4a23",
+      "schema": "BKL046_IC1805_CAUSAL_MEDIAN3_BACKGROUND_V1"
+    },
+    {
+      "id": "IC1805-fondo-previsione-causale",
+      "path": "docs/bkl046-evidenze-native/ic1805-fondo-previsione-causale-20261203/riscontro.json",
+      "sha256": "3067b28233c9aff766354af810814ca842cf9980f7a246b452b87b15ebf3c8c8",
+      "schema": "BKL046_IC1805_CAUSAL_BACKGROUND_FORECAST_V1"
+    },
+    {
+      "id": "IC1805-geometria-maschera",
+      "path": "docs/bkl046-evidenze-native/ic1805-geometria-maschera-20261203/riscontro.json",
+      "sha256": "9c0846c27d9b6592828fd00d40e0114c6ceeeba667aa5e71a36be2f66be1f254",
+      "schema": "BKL046_IC1805_DIFFUSE_MASK_GEOMETRY_GROUPED_V1"
+    },
+    {
+      "id": "IC1805-maschera-guida-cieca",
+      "path": "docs/bkl046-evidenze-native/ic1805-maschera-guida-cieca-20261203/riscontro.json",
+      "sha256": "91b7ab3d62560ec0f2f640db981b057edb74d2d4fa0153fd0493a2df47f41bfa",
+      "schema": "BKL046_IC1805_DISJOINT_GUIDE_MASK_OFFLINE_V1"
+    },
+    {
+      "id": "IC1805-maschera-MDW-veto-IGAPS",
+      "path": "docs/bkl046-evidenze-native/ic1805-maschera-mdw-veto-igaps-20261203/riscontro.json",
+      "sha256": "591e9a593657b518df490c0d3477c4e1f1d6dc8602970bd496bd38ba6a1dfeb5",
+      "schema": "BKL046_IC1805_MDW_IGAPS_VETO_SIGNAL_RESPONSE_V1"
+    },
+    {
+      "id": "IC1805-maschere-IGAPS-MDW",
+      "path": "docs/bkl046-evidenze-native/ic1805-maschere-igaps-mdw-20261203/riscontro.json",
+      "sha256": "f5bf1cb6f713fc27e9fe1406d24a98e5c5b38d41c730f2a7f615eaef1d8ac50c",
+      "schema": "BKL046_IC1805_IGAPS_MDW_JOINT_COVERAGE_V1"
+    }
+  ],
+  "axisAssessments": [
+    {
+      "id": "DIFFUSE_BACKGROUND/1",
+      "status": "OPEN",
+      "priorClosureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "priorNextAction": "Preserve17nativecontrols and all false/undefined/over5percent outcomes. Use four evidenceboundprecautions, not universal degree/mask choice: absenceofgradient does not protectdiffusesignal; flux andL2 can disagree; nativeYnormalization andX-M differ; causalmodelresponse requiresactualbaseline. Complete original acceptedmembership, stochastic/physical/morphology/uncertainty domain without tuning on these alreadyseenprofiles.",
+      "newEvidenceScope": "MASK_AND_BACKGROUND_ESTIMATION_DIAGNOSTICS_ON_EXISTING_IC1805_PAIRS",
+      "stillRequired": "INDEPENDENT_FIELDS_WITH_FROZEN_SCOPE_PHOTOMETRIC_TRUTH_UNCERTAINTY_AND_ADMITTED_NATIVE_REPLICATION"
+    },
+    {
+      "id": "DIFFUSE_BACKGROUND/2",
+      "status": "OPEN",
+      "priorClosureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "priorNextAction": "Preserve completed constant16andspatial16mono identitySquare controls and all80weightedgroups without repeats. Distinguish supplied normalization/masks from their real-data estimation; retain fixed support, original raw-versus-corrected controls, boundary semantics, deterministic rounding and aperture failures. Next reconcile CFA/Variable15/nonidentity/spatial-model uncertainty and empirical noise in original domains. No full workflow or physical calibration admission.",
+      "newEvidenceScope": "INDIRECT_MODEL_ESTIMATION_DIAGNOSTICS_ONLY",
+      "stillRequired": "ORIGINAL_CFA_VARIABLE15_NONIDENTITY_SPATIAL_MODEL_AND_EMPIRICAL_NOISE_DOMAIN"
+    },
+    {
+      "id": "DIFFUSE_BACKGROUND/3",
+      "status": "OPEN",
+      "priorClosureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "priorNextAction": "Preserve17nativecontrols and all false/undefined/over5percent outcomes. Use four evidenceboundprecautions, not universal degree/mask choice: absenceofgradient does not protectdiffusesignal; flux andL2 can disagree; nativeYnormalization andX-M differ; causalmodelresponse requiresactualbaseline. Complete original acceptedmembership, stochastic/physical/morphology/uncertainty domain without tuning on these alreadyseenprofiles.",
+      "newEvidenceScope": "MASK_AND_BACKGROUND_ESTIMATION_DIAGNOSTICS_ON_EXISTING_IC1805_PAIRS",
+      "stillRequired": "INDEPENDENT_FIELDS_WITH_FROZEN_SCOPE_PHOTOMETRIC_TRUTH_UNCERTAINTY_AND_ADMITTED_NATIVE_REPLICATION"
+    }
+  ],
+  "familyCountOpen": 7,
+  "axisCountOpen": 25,
+  "ownerCriteriaCountOpen": 19,
+  "closures": 0
+}
