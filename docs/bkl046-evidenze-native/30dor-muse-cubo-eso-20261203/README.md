@@ -1,0 +1,5 @@
+# BKL-046 · Fit delle righe nel cubo ESO di 30 Dor A
+
+Il cubo MUSE del programma 60.A-9351(A) è stato riletto su H fisico dopo il download. I piani DATA e STAT hanno geometria e campionamento spettrale coincidenti, con asse AWAV e riferimento BARYCENT dichiarati. STAT riporta le unità della varianza come quadrato delle unità di DATA. [Archivio ESO, prodotto ADP.2016-07-14T14:17:17.826](https://archive.eso.org/dataset/ADP.2016-07-14T14:17:17.826)
+
+Un fit gaussiano pesato per riga su sei zone disgiunte di 5 per 5 pixel nella WCS HST ha misurato Hα e [N II] 6583 in cinque zone. Un fit Hα è fallito ed è conservato. Il rapporto mediano è 0,0232, mentre le velocità Hα misurate vanno da circa 237 a 262 km/s. Le incertezze sono condizionate al modello gaussiano e alla somma delle varianze dei pixel. Il calcolo non include covarianza spaziale e non confronta ancora i profili con la risposta strumentale delle due immagini. [Dati e osservazioni MUSE](https://doi.org/10.1051/0004-6361/201732084) · [Confronto delle passabande](../30dor-passabande-n662-f656n-20261203/README.md)
