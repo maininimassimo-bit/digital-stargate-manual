@@ -1,0 +1,49 @@
+{
+  "schema": "BKL046_GO9433_ACS_FLT_REPEAT_DIFFERENCE_V1",
+  "templateSha256": "c8b6e1eb503f64f80cfe44921da747c36053b36fd1adebfb4dd6c5ba814ea61f",
+  "pairedStudySha256": "6c90d307b1144400be81eac7c38926a0d41d6cf8ff7b2609db43acdfb9748113",
+  "manifestSha256": "8897587526d724727d63845d8d83214304420c274e99a07bea9f43be7dd981f7",
+  "pairs": {
+    "95": [
+      "j6mf95l8q",
+      "j6mf95laq"
+    ],
+    "01": [
+      "j6mf01bbq",
+      "j6mf01bdq"
+    ]
+  },
+  "lags": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "tilePixels": 64,
+  "clipMad": [
+    4,
+    6
+  ],
+  "seed": 4662155977,
+  "design": "Use the same quiet short-exposure windows fixed previously for each visit and chip. Detrend each 340 s exposure and its same-detector-pixel difference, use quadrature ERR for the difference and compare with independent Gaussian noise. Use the same joint masks for all measurements. Record WCS offset without resampling."
+}
