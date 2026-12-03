@@ -1,0 +1,9 @@
+# BKL-051 F06 | Supervisione grafica con il runtime corrente
+
+Nella sessione 2 di DSG‑Shared, il launcher di collaudo ha legato finestra, processo, console e acquisizione del testimone Qt alla stessa richiesta e prenotazione di prova. Le cinque acquisizioni sono PNG da 667×386 pixel. Il caso nominale ha osservato la chiusura del testimone e prodotto una sola ricevuta di rilascio. Scadenza, deriva dei record e payload alterato hanno bloccato l’azione. Nell’ultima variante è stata emessa una richiesta di chiusura, ma la rilettura della console mutata l’ha bloccata prima della chiusura. Tutti e quattro i casi negativi hanno conservato le prenotazioni di prova.
+
+La prima replica è fallita perché la gerarchia di directory aggiungeva un livello al percorso relativo di un helper. Sono stati terminati soltanto i due processi Python di quella replica dopo verifica di identità. Il replay corretto riusa il codice del coordinatore installato con un registro isolato e uno scanner sostitutivo confinato al collaudo. Il processo PixInsight e il record R4 canonico coincidevano prima e dopo.
+
+Un’ispezione distinta e in sola lettura della finestra PixInsight già aperta nella sessione 2 ha ritrovato un solo controllo con l’AutomationId atteso, di tipo Edit, visibile e con TextPattern e ValuePattern in sola lettura. Il criterio alternativo per nome di classe non ha coinciso. L’impronta dell’eseguibile coincide con quella attesa dal lettore. L’ispezione ha letto solo i metadati UIA e non ha richiesto il testo della console, inviato input o provato il binding a una prenotazione BKL-051 reale.
+
+Questi esiti coprono il testimone grafico e la compatibilità del selettore. La prova F06 con il driver e il binding reali richiede ancora l’ammissione R4 e le ricevute operative. Il registro e le immagini dei testimoni sono archiviati nello storage fisico K:.
