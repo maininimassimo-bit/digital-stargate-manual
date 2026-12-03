@@ -1,0 +1,9 @@
+# BKL-046 · Riscontro spettroscopico vicino al campo ACS di N11B
+
+La query ESO ObsCore sui prodotti ridotti non ha trovato spettri o cubi con impronta intersecante il cerchio scientifico da 5″ e con l'intervallo di lunghezze d'onda richiesto. Nel rettangolo circostante risultano 115 spettri. Le impronte dei prodotti ESO 1D sono posizioni puntuali: l'esito riguarda i metadati della query. [Accesso programmatico ESO](https://www.eso.org/cms/eso-data/programmatic-access.html) · [Esempi ObsCore ESO](https://archive.eso.org/tap_obs/examples/).
+
+Il prodotto GIRAFFE più vicino nel rettangolo, t30, è a 11,03″ dal centro del campo ACS e ha un'apertura di circa 1,20″. Il FITS separa Hα e le due righe [N II] e riporta una scala di lunghezze d'onda in aria eliocentrica. In tre finestre di integrazione il centroide Hα corrisponde a circa 299 km/s. Il rapporto strumentale [N II] 6583/Hα è 0,0364–0,0366 in conteggi integrati. Lo spettro è marcato UNCALIBRATED e l'apertura non coincide con quella scientifica. [Prodotto ESO t30](https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2019-01-31T23:53:46.422).
+
+La fenditura UVES descritta dallo studio N11B è centrata a 20,97″ dal centro del campo ACS. La semidiagonale dell'estrazione da 3,0″ per 9,5″ è 4,98″. Anche in questo caso l'estrazione è esterna al cerchio scientifico da 5″. I due riferimenti documentano il campo circostante. La calibrazione assoluta e il confronto spettroscopico sulla stessa apertura restano aperti. [Domínguez-Guzmán et al., tabella 1](https://academic.oup.com/mnras/article/517/3/4497/6763461).
+
+Archivio fisico con le risposte CSV, il DataLink e il FITS. verifica.py rilegge l'impronta del prodotto ESO, controlla il suo sistema spettrale e misura le righe con fondo locale.
