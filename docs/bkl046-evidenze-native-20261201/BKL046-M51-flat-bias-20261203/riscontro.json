@@ -1,0 +1,134 @@
+{
+  "schema": "BKL046_M51_FLAT_PAIR_CONDITIONAL_GAIN_V1",
+  "inputPins": {
+    "acquisition": "19c617a96c12f065bad512b04c8a7c3da2a1d07d6c9c24403735cbce10a1e4cc",
+    "exif": "b8d75d6cad057ebe33539f52df3a408184706f9a5d45ec55c491133df87d3ee2",
+    "wheel": "fb91f8fb21b56037ecc3c062ce2de4d97fdc7d4ecb1d2738280461d74c593562"
+  },
+  "metadata": {
+    "flat-1.CR2": {
+      "model": "Canon EOS 6D",
+      "secondsNumerator": 6,
+      "secondsDenominator": 10,
+      "iso": 800,
+      "dateTimeOriginal": "2022:03:11 10:54:39"
+    },
+    "flat-2.CR2": {
+      "model": "Canon EOS 6D",
+      "secondsNumerator": 4,
+      "secondsDenominator": 10,
+      "iso": 800,
+      "dateTimeOriginal": "2022:03:11 10:54:42"
+    },
+    "flat-3.CR2": {
+      "model": "Canon EOS 6D",
+      "secondsNumerator": 5,
+      "secondsDenominator": 10,
+      "iso": 800,
+      "dateTimeOriginal": "2022:03:11 10:54:45"
+    },
+    "bias-1.CR2": {
+      "model": "Canon EOS 6D",
+      "secondsNumerator": 2,
+      "secondsDenominator": 10,
+      "iso": 800,
+      "dateTimeOriginal": "2022:03:11 07:15:01"
+    },
+    "bias-2.CR2": {
+      "model": "Canon EOS 6D",
+      "secondsNumerator": 2,
+      "secondsDenominator": 10,
+      "iso": 800,
+      "dateTimeOriginal": "2022:03:11 07:15:02"
+    }
+  },
+  "pairs": {
+    "flat-1.CR2/flat-2.CR2": {
+      "red": {
+        "tiles": 260,
+        "conditionalGainElectronsPerDnP10P50P90": [
+          0.75023290118673,
+          0.778294572080136,
+          0.8040263479578618
+        ],
+        "medianShortExposureDifferenceSigmaDn": 6.290139082723052,
+        "medianBiasSubtractedFlatDn": [
+          613.5,
+          449.0
+        ]
+      },
+      "blue": {
+        "tiles": 260,
+        "conditionalGainElectronsPerDnP10P50P90": [
+          0.7511649305042408,
+          0.7775730560502101,
+          0.8050556258531969
+        ],
+        "medianShortExposureDifferenceSigmaDn": 6.290139082723052,
+        "medianBiasSubtractedFlatDn": [
+          1075.5,
+          787.5
+        ]
+      }
+    },
+    "flat-1.CR2/flat-3.CR2": {
+      "red": {
+        "tiles": 260,
+        "conditionalGainElectronsPerDnP10P50P90": [
+          0.7470394836631771,
+          0.7749765957122621,
+          0.8008779724190038
+        ],
+        "medianShortExposureDifferenceSigmaDn": 6.290139082723052,
+        "medianBiasSubtractedFlatDn": [
+          613.5,
+          549.5
+        ]
+      },
+      "blue": {
+        "tiles": 260,
+        "conditionalGainElectronsPerDnP10P50P90": [
+          0.7479545705061835,
+          0.7713106374064622,
+          0.7961505539843332
+        ],
+        "medianShortExposureDifferenceSigmaDn": 6.290139082723052,
+        "medianBiasSubtractedFlatDn": [
+          1075.5,
+          963.5
+        ]
+      }
+    },
+    "flat-2.CR2/flat-3.CR2": {
+      "red": {
+        "tiles": 260,
+        "conditionalGainElectronsPerDnP10P50P90": [
+          0.753488495051977,
+          0.7761974549968802,
+          0.8007948677885119
+        ],
+        "medianShortExposureDifferenceSigmaDn": 6.290139082723052,
+        "medianBiasSubtractedFlatDn": [
+          449.0,
+          549.5
+        ]
+      },
+      "blue": {
+        "tiles": 260,
+        "conditionalGainElectronsPerDnP10P50P90": [
+          0.7496973390892098,
+          0.7760485542749145,
+          0.8002153427149961
+        ],
+        "medianShortExposureDifferenceSigmaDn": 6.290139082723052,
+        "medianBiasSubtractedFlatDn": [
+          787.5,
+          963.5
+        ]
+      }
+    }
+  },
+  "shortExposureIsTrueZeroExposureBias": false,
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}
