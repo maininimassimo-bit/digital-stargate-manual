@@ -1,0 +1,17 @@
+{
+  "schema": "BKL046_M42_GAIA_CFA_RELATIVE_PHOTOMETRY_PROTOCOL_V1",
+  "manifestSha256": "64a6940383b2b337ac5f21b5c67cce9f67211304f1850f4e334cd8b8a7363568",
+  "gaiaMatchesSha256": "98b46ea6fd386c24cb28933e5433b0f16989c167185407865b8804e45de052d3",
+  "radiiSensorPixels": [5, 7, 9],
+  "skyAnnulusSensorPixels": [13, 19],
+  "knownNeighborMinSensorPixels": 28,
+  "minPhaseApertureSNRProxy": 20,
+  "minimumTrainingSources": 12,
+  "minimumTestSources": 12,
+  "trainingSplit": "SHA256 of the Gaia source ID, even low bit of first byte",
+  "normalization": "For each aperture and dark variant, median of training-source combined green flux over the ratio to each source's median over the 16 poses",
+  "censoring": "All variants use a fixed census satisfying isolation, saturation and SNR proxy in every pose, both green phases and all apertures",
+  "dark": "Pixelwise median of six originals matching 30s and ISO1600 from darks group. Temperature equivalence is unverified.",
+  "estimand": "Test-star repeatability and sensitivity to dark correction and aperture radius on unflattened green Bayer measurements",
+  "notQualified": ["flat-field", "absolute photometry", "source completeness", "native PixInsight"]
+}
