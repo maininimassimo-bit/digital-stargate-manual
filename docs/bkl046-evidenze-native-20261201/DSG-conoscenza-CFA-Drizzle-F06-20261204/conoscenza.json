@@ -1,0 +1,152 @@
+{
+  "schema": "DSG_KNOWLEDGE_CFA_DRIZZLE_AND_F06_UPDATE_V5",
+  "evidenceReadBackTip": "17afc1f8b30e8d921e167e8d3178ecb4da90782f",
+  "evidence": [
+    {
+      "milestone": "DSG",
+      "scope": "PREVIOUS_KNOWLEDGE",
+      "commit": "8a45d631d7fed794801522280382aff6ec900923",
+      "path": "docs/evidenze/dsg-conoscenza-f656n-recupero-mars-m51-20261204/conoscenza.json",
+      "bytes": 9455,
+      "sha256": "9d353875b63f28e78efe26b2880a556f7a65111e498a53953ccffff5902dead8"
+    },
+    {
+      "milestone": "BKL-046",
+      "scope": "F656N_DIRECT_DATA_CENSUS",
+      "commit": "cfbfe1a28ffefe6c0adfc995e9043d504da722a1",
+      "path": "docs/evidenze/bkl046-f656n-censimento-pose-dirette-20261204/riepilogo.json",
+      "bytes": 2060,
+      "sha256": "3791159c2aa300ef6076056cb8fb05464380c3d8802dd065738192e29925860b"
+    },
+    {
+      "milestone": "BKL-046",
+      "scope": "F656N_NGC6440_PAIRABILITY",
+      "commit": "a5eb5aba69789fbe1871f42042db6c65743d6b85",
+      "path": "docs/evidenze/bkl046-f656n-ngc6440-supporto-gaia-coppie-20261204/riepilogo.json",
+      "bytes": 500,
+      "sha256": "8e8b526e329cf5640c8d5b8ae3ec507e8866de688071385c082988b75cae9700"
+    },
+    {
+      "milestone": "BKL-046",
+      "scope": "N11B_FIXED_APERTURE",
+      "commit": "ed632ee1b5217e5a02812e184081011867030d56",
+      "path": "docs/bkl046-evidenze-native-20261201/BKL046-N11B-ACS-drizzle-flusso-apertura-fissa-20261204/riscontro.json",
+      "bytes": 110178,
+      "sha256": "e6c2b9b29051dcac85f1977bba434b5d58a8ec6560c8756ce74cc857d826b45e"
+    },
+    {
+      "milestone": "BKL-046",
+      "scope": "ACS_AREA_MAPS",
+      "commit": "64cede18824dab0a3288e585b73628e9958df904",
+      "path": "docs/bkl046-evidenze-native-20261201/BKL046-ACS-PAM-N11B-47Tuc-20261204/confronto.json",
+      "bytes": 55844,
+      "sha256": "3a5d23019a7369c72e66bd9b33767d6491af5dbdb8252dd9dcb4df0710c9d780"
+    },
+    {
+      "milestone": "BKL-046",
+      "scope": "N11B_PAIRED_ERR_COVARIANCE",
+      "commit": "3656e4c7be33ceba0be2a4603f39150d4df2b3ee",
+      "path": "docs/bkl046-evidenze-native-20261201/BKL046-N11B-ACS-Drizzle-covarianza-apertura-20261204/incertezza.json",
+      "bytes": 94587,
+      "sha256": "c71716da1c3bcb35df22ea63769f09aaaa6ef78a05c2aaaefc13a00f615973f2"
+    },
+    {
+      "milestone": "BKL-046",
+      "scope": "ORION_INDEPENDENT_APERTURE",
+      "commit": "4175dfa927544e92d815938d8693315460bba555",
+      "path": "docs/bkl046-evidenze-native-20261201/BKL046-Orion-F658N-Drizzle-apertura-indipendente-20261204/riscontro.json",
+      "bytes": 102628,
+      "sha256": "a27d6cd514df7d2719c82c51b538bb957d839467a1deaffa1340fca6d9fc5ccf"
+    },
+    {
+      "milestone": "BKL-051",
+      "scope": "F06_TRUST_ATTESTATION_FIXTURE",
+      "commit": "17afc1f8b30e8d921e167e8d3178ecb4da90782f",
+      "path": "docs/bkl046-evidenze-native-20261201/BKL051-M51-F06-attestazione-trust-20261204/riscontro.json",
+      "bytes": 2010,
+      "sha256": "18c8a1d31185208ae216e278b1664381d3cbcd53c9e032c9012ff8c1d19dde80"
+    },
+    {
+      "milestone": "BKL-051",
+      "scope": "F06_REFROZEN_PACKAGE_FIXTURE",
+      "commit": "17afc1f8b30e8d921e167e8d3178ecb4da90782f",
+      "path": "docs/bkl046-evidenze-native-20261201/BKL051-M51-F06-attestazione-trust-20261204/riscontro-rifissaggio.json",
+      "bytes": 659,
+      "sha256": "8cbb7222a7f227a1888a749198ccaab673ec7d24ea58f1099c5c48d6aae27f93"
+    }
+  ],
+  "matrix": {
+    "sourceSha256": "58a1543c6d17c6c56340ba5e3219e666e1818f0ec7c08c2895475ce0f9d6861d",
+    "counts": {
+      "criteria": 14521,
+      "ownerCriteriaOpen": 19,
+      "requirements": 4920,
+      "scientificAxesOpen": 25,
+      "scientificClosures": 0,
+      "scientificFamiliesOpen": 7
+    },
+    "updatedOpenAxes": [
+      {
+        "id": "CFA_DITHER_DRIZZLE/2",
+        "status": "OPEN",
+        "evidence": [
+          "N11B_FIXED_APERTURE",
+          "ACS_AREA_MAPS",
+          "N11B_PAIRED_ERR_COVARIANCE",
+          "ORION_INDEPENDENT_APERTURE"
+        ],
+        "remaining": [
+          "Registration uncertainty from repeat exposures distinct from resampling",
+          "Native matched-scale reproduction after admission"
+        ]
+      },
+      {
+        "id": "CFA_DITHER_DRIZZLE/4",
+        "status": "OPEN",
+        "evidence": [
+          "N11B_PAIRED_ERR_COVARIANCE",
+          "ORION_INDEPENDENT_APERTURE"
+        ],
+        "remaining": [
+          "Noise and weight models on independent sources",
+          "Native comparable-scale results for the tested and counterexample cases"
+        ]
+      }
+    ]
+  },
+  "pairedScaleContrastSha256": "4beda36178468aa887226695c3dac708ce08b822a57724b080324f3849497424",
+  "r4": {
+    "host": "DSG-SHARED",
+    "reservation": "fe07f35f-ab77-430a-87b7-a529f2187768",
+    "activeSha256": "dd924326222921e870ff0d2dfeb41d82f353358127f3f5000ea76c7ed24107a9",
+    "acquiredSha256": "dd924326222921e870ff0d2dfeb41d82f353358127f3f5000ea76c7ed24107a9",
+    "originalSha256": "628532c6a7483fdfb55b38693c9e7f45abee9bf153ff23a75f9068f45f143ad4",
+    "releaseReceiptPresent": false,
+    "pixInsightPids": [
+      12004
+    ],
+    "marsIssuer": "Stopped",
+    "canonicalRegistryWritten": false
+  },
+  "productionF06": {
+    "reference": "05664aa9514d4debb235d72284e00693",
+    "productionQualified": false,
+    "tests": [
+      "F06_TRUST_ATTESTATION_FIXTURE",
+      "F06_REFROZEN_PACKAGE_FIXTURE"
+    ],
+    "remaining": [
+      "Authenticated production trust and attestation",
+      "Freeze new subject",
+      "ARB then RQ",
+      "Owner grant and qualified supervisor",
+      "R4 admission"
+    ]
+  },
+  "delivery": {
+    "scope": "Historical v1.146 remains a distinct deliverable",
+    "verifiedInGit": 675,
+    "remainingOriginalsArchivedOnH": 33,
+    "completeRemoteReconstruction": false
+  }
+}
