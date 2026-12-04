@@ -1,0 +1,1773 @@
+{
+  "calibrationManifestSha256": "3025f88bfc3a35f1007b79944d546cc7638c9a3ef65358cc48f27d5da8ed294e",
+  "calibrationsWithoutVerifiedLocalNameMatch": [
+    [
+      "EXTINCT_TABLE",
+      "MU_GEXT_140101A_extinct_table.fits"
+    ],
+    [
+      "FILTER_LIST",
+      "MU_GFIL_140101A_filter_list.fits"
+    ],
+    [
+      "LSF_PROFILE",
+      "MU_GLSP_140901A_lsf_profile_slow_wfm-e.fits"
+    ],
+    [
+      "LSF_PROFILE",
+      "MU_GLSP_141201A_lsf_profile_slow_wfm-e.fits"
+    ],
+    [
+      "MASTER_BIAS",
+      "MU_MBIA_140818A_WFM-NOAO-N_SCI1.0.fits"
+    ],
+    [
+      "MASTER_FLAT",
+      "MU_MFLA_140818A_WFM-NOAO-E_Clear_SCI1.0.fits"
+    ],
+    [
+      "SKY_LINES",
+      "MU_GSKL_140101A_sky_lines.fits"
+    ],
+    [
+      "STD_RESPONSE",
+      "MU_MSDR_140818A_WFM-NOAO-E_Clear_SCI1.0.fits"
+    ],
+    [
+      "STD_TELLURIC",
+      "MU_MSDT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits"
+    ],
+    [
+      "TWILIGHT_CUBE",
+      "MU_MTWC_140821A_WFM-NOAO-E_Clear_SCI1.0.fits"
+    ]
+  ],
+  "historicalPixelWeightsVerified": false,
+  "inputInventory": [
+    {
+      "block": "MUSE.2014-08-19T08:39:12.569.rblog",
+      "inputs": [
+        {
+          "category": "SKY",
+          "original": "MUSE.2014-08-19T08:39:12.569.fits",
+          "role": "RAW"
+        },
+        {
+          "category": "EXTINCT_TABLE",
+          "original": "MU_GEXT_140101A_extinct_table.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "SKY_LINES",
+          "original": "MU_GSKL_140101A_sky_lines.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "GEOMETRY_TABLE",
+          "matchedFile": "M.MUSE.2023-07-03T10:44:52.846.fits",
+          "matchedSha256": "87c6ed737421285c28f41573af5cc9344e9d797b8eb75b337ae6c2185300ff6c",
+          "original": "MU_GEOT_140729A_geometry_table_wfm.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "MASTER_BIAS",
+          "original": "MU_MBIA_140818A_WFM-NOAO-N_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "MASTER_FLAT",
+          "original": "MU_MFLA_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "TRACE_TABLE",
+          "matchedFile": "M.MUSE.2016-05-23T12:15:08.236.fits",
+          "matchedSha256": "6af015d0f238c83cccb0ac8856580d0904f912d369d42b742f570137406d919f",
+          "original": "MU_PFTT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "WAVECAL_TABLE",
+          "matchedFile": "M.MUSE.2016-05-23T12:15:28.743.fits",
+          "matchedSha256": "6974a376ee0688bcf9a6b180020906e07434b0912faddf8ee266860e2541fd1c",
+          "original": "MU_PWCT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "TWILIGHT_CUBE",
+          "original": "MU_MTWC_140821A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_RESPONSE",
+          "original": "MU_MSDR_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_TELLURIC",
+          "original": "MU_MSDT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "ILLUM",
+          "original": "MUSE.2014-08-19T08:37:32.156.fits",
+          "role": "RAW"
+        },
+        {
+          "category": "LSF_PROFILE",
+          "original": "MU_GLSP_141201A_lsf_profile_slow_wfm-e.fits",
+          "role": "CALIB"
+        }
+      ]
+    },
+    {
+      "block": "MUSE.2014-08-19T08:39:12.569_sky.rblog",
+      "inputs": [
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-01.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-02.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-03.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-04.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-05.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-06.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-07.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-08.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-09.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-10.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-11.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-12.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-13.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-14.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-15.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-16.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-17.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-18.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-19.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-20.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-21.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-22.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-23.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_SKY",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_0001-24.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "EXTINCT_TABLE",
+          "original": "MU_GEXT_140101A_extinct_table.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "SKY_LINES",
+          "original": "MU_GSKL_140101A_sky_lines.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_RESPONSE",
+          "original": "MU_MSDR_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_TELLURIC",
+          "original": "MU_MSDT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "LSF_PROFILE",
+          "original": "MU_GLSP_141201A_lsf_profile_slow_wfm-e.fits",
+          "role": "CALIB"
+        }
+      ]
+    },
+    {
+      "block": "MUSE.2014-08-19T09:10:05.503.rblog",
+      "inputs": [
+        {
+          "category": "OBJECT",
+          "original": "MUSE.2014-08-19T09:10:05.503.fits",
+          "role": "RAW"
+        },
+        {
+          "category": "EXTINCT_TABLE",
+          "original": "MU_GEXT_140101A_extinct_table.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "FILTER_LIST",
+          "original": "MU_GFIL_140101A_filter_list.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "GEOMETRY_TABLE",
+          "matchedFile": "M.MUSE.2023-07-03T10:44:52.846.fits",
+          "matchedSha256": "87c6ed737421285c28f41573af5cc9344e9d797b8eb75b337ae6c2185300ff6c",
+          "original": "MU_GEOT_140729A_geometry_table_wfm.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "MASTER_BIAS",
+          "original": "MU_MBIA_140818A_WFM-NOAO-N_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "MASTER_FLAT",
+          "original": "MU_MFLA_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "TRACE_TABLE",
+          "matchedFile": "M.MUSE.2016-05-23T12:15:08.236.fits",
+          "matchedSha256": "6af015d0f238c83cccb0ac8856580d0904f912d369d42b742f570137406d919f",
+          "original": "MU_PFTT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "WAVECAL_TABLE",
+          "matchedFile": "M.MUSE.2016-05-23T12:15:28.743.fits",
+          "matchedSha256": "6974a376ee0688bcf9a6b180020906e07434b0912faddf8ee266860e2541fd1c",
+          "original": "MU_PWCT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "LSF_PROFILE",
+          "original": "MU_GLSP_140901A_lsf_profile_slow_wfm-e.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "TWILIGHT_CUBE",
+          "original": "MU_MTWC_140821A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_RESPONSE",
+          "original": "MU_MSDR_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_TELLURIC",
+          "original": "MU_MSDT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "ASTROMETRY_WCS",
+          "matchedFile": "M.MUSE.2023-07-03T10:44:22.236.fits",
+          "matchedSha256": "06ee9929cbbbb6449730e86edea43253dbdb27488637dff46c3d47c5f543f405",
+          "original": "MU_GASW_140731A_astrom_wcs_wfm.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "SKY_LINES",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_sky_0001.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "SKY_CONTINUUM",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_sky_0002.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "ILLUM",
+          "original": "MUSE.2014-08-19T08:37:32.156.fits",
+          "role": "RAW"
+        }
+      ]
+    },
+    {
+      "block": "MUSE.2014-08-19T09:21:26.136.rblog",
+      "inputs": [
+        {
+          "category": "OBJECT",
+          "original": "MUSE.2014-08-19T09:21:26.136.fits",
+          "role": "RAW"
+        },
+        {
+          "category": "EXTINCT_TABLE",
+          "original": "MU_GEXT_140101A_extinct_table.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "FILTER_LIST",
+          "original": "MU_GFIL_140101A_filter_list.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "GEOMETRY_TABLE",
+          "matchedFile": "M.MUSE.2023-07-03T10:44:52.846.fits",
+          "matchedSha256": "87c6ed737421285c28f41573af5cc9344e9d797b8eb75b337ae6c2185300ff6c",
+          "original": "MU_GEOT_140729A_geometry_table_wfm.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "MASTER_BIAS",
+          "original": "MU_MBIA_140818A_WFM-NOAO-N_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "MASTER_FLAT",
+          "original": "MU_MFLA_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "TRACE_TABLE",
+          "matchedFile": "M.MUSE.2016-05-23T12:15:08.236.fits",
+          "matchedSha256": "6af015d0f238c83cccb0ac8856580d0904f912d369d42b742f570137406d919f",
+          "original": "MU_PFTT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "WAVECAL_TABLE",
+          "matchedFile": "M.MUSE.2016-05-23T12:15:28.743.fits",
+          "matchedSha256": "6974a376ee0688bcf9a6b180020906e07434b0912faddf8ee266860e2541fd1c",
+          "original": "MU_PWCT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "LSF_PROFILE",
+          "original": "MU_GLSP_140901A_lsf_profile_slow_wfm-e.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "TWILIGHT_CUBE",
+          "original": "MU_MTWC_140821A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_RESPONSE",
+          "original": "MU_MSDR_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_TELLURIC",
+          "original": "MU_MSDT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "ASTROMETRY_WCS",
+          "matchedFile": "M.MUSE.2023-07-03T10:44:22.236.fits",
+          "matchedSha256": "06ee9929cbbbb6449730e86edea43253dbdb27488637dff46c3d47c5f543f405",
+          "original": "MU_GASW_140731A_astrom_wcs_wfm.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "SKY_LINES",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_sky_0001.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "SKY_CONTINUUM",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_sky_0002.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "ILLUM",
+          "original": "MUSE.2014-08-19T08:37:32.156.fits",
+          "role": "RAW"
+        }
+      ]
+    },
+    {
+      "block": "MUSE.2014-08-19T09:32:45.366.rblog",
+      "inputs": [
+        {
+          "category": "OBJECT",
+          "original": "MUSE.2014-08-19T09:32:45.366.fits",
+          "role": "RAW"
+        },
+        {
+          "category": "EXTINCT_TABLE",
+          "original": "MU_GEXT_140101A_extinct_table.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "FILTER_LIST",
+          "original": "MU_GFIL_140101A_filter_list.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "GEOMETRY_TABLE",
+          "matchedFile": "M.MUSE.2023-07-03T10:44:52.846.fits",
+          "matchedSha256": "87c6ed737421285c28f41573af5cc9344e9d797b8eb75b337ae6c2185300ff6c",
+          "original": "MU_GEOT_140729A_geometry_table_wfm.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "MASTER_BIAS",
+          "original": "MU_MBIA_140818A_WFM-NOAO-N_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "MASTER_FLAT",
+          "original": "MU_MFLA_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "TRACE_TABLE",
+          "matchedFile": "M.MUSE.2016-05-23T12:15:08.236.fits",
+          "matchedSha256": "6af015d0f238c83cccb0ac8856580d0904f912d369d42b742f570137406d919f",
+          "original": "MU_PFTT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "WAVECAL_TABLE",
+          "matchedFile": "M.MUSE.2016-05-23T12:15:28.743.fits",
+          "matchedSha256": "6974a376ee0688bcf9a6b180020906e07434b0912faddf8ee266860e2541fd1c",
+          "original": "MU_PWCT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "LSF_PROFILE",
+          "original": "MU_GLSP_140901A_lsf_profile_slow_wfm-e.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "TWILIGHT_CUBE",
+          "original": "MU_MTWC_140821A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_RESPONSE",
+          "original": "MU_MSDR_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_TELLURIC",
+          "original": "MU_MSDT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "ASTROMETRY_WCS",
+          "matchedFile": "M.MUSE.2023-07-03T10:44:22.236.fits",
+          "matchedSha256": "06ee9929cbbbb6449730e86edea43253dbdb27488637dff46c3d47c5f543f405",
+          "original": "MU_GASW_140731A_astrom_wcs_wfm.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "SKY_LINES",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_sky_0001.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "SKY_CONTINUUM",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_sky_0002.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "ILLUM",
+          "original": "MUSE.2014-08-19T08:37:32.156.fits",
+          "role": "RAW"
+        }
+      ]
+    },
+    {
+      "block": "MUSE.2014-08-19T09:44:05.439.rblog",
+      "inputs": [
+        {
+          "category": "OBJECT",
+          "original": "MUSE.2014-08-19T09:44:05.439.fits",
+          "role": "RAW"
+        },
+        {
+          "category": "EXTINCT_TABLE",
+          "original": "MU_GEXT_140101A_extinct_table.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "FILTER_LIST",
+          "original": "MU_GFIL_140101A_filter_list.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "GEOMETRY_TABLE",
+          "matchedFile": "M.MUSE.2023-07-03T10:44:52.846.fits",
+          "matchedSha256": "87c6ed737421285c28f41573af5cc9344e9d797b8eb75b337ae6c2185300ff6c",
+          "original": "MU_GEOT_140729A_geometry_table_wfm.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "MASTER_BIAS",
+          "original": "MU_MBIA_140818A_WFM-NOAO-N_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "MASTER_FLAT",
+          "original": "MU_MFLA_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "TRACE_TABLE",
+          "matchedFile": "M.MUSE.2016-05-23T12:15:08.236.fits",
+          "matchedSha256": "6af015d0f238c83cccb0ac8856580d0904f912d369d42b742f570137406d919f",
+          "original": "MU_PFTT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "WAVECAL_TABLE",
+          "matchedFile": "M.MUSE.2016-05-23T12:15:28.743.fits",
+          "matchedSha256": "6974a376ee0688bcf9a6b180020906e07434b0912faddf8ee266860e2541fd1c",
+          "original": "MU_PWCT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "LSF_PROFILE",
+          "original": "MU_GLSP_140901A_lsf_profile_slow_wfm-e.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "TWILIGHT_CUBE",
+          "original": "MU_MTWC_140821A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_RESPONSE",
+          "original": "MU_MSDR_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_TELLURIC",
+          "original": "MU_MSDT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "ASTROMETRY_WCS",
+          "matchedFile": "M.MUSE.2023-07-03T10:44:22.236.fits",
+          "matchedSha256": "06ee9929cbbbb6449730e86edea43253dbdb27488637dff46c3d47c5f543f405",
+          "original": "MU_GASW_140731A_astrom_wcs_wfm.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "SKY_LINES",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_sky_0001.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "SKY_CONTINUUM",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_sky_0002.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "ILLUM",
+          "original": "MUSE.2014-08-19T08:37:32.156.fits",
+          "role": "RAW"
+        }
+      ]
+    },
+    {
+      "block": "MUSE.2014-08-19T09:10:05.503_pst.rblog",
+      "inputs": [
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-01.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-02.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-03.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-04.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-05.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-06.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-07.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-08.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-09.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-10.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-11.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-12.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-13.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-14.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-15.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-16.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-17.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-18.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-19.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-20.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-21.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-22.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-23.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_0001-24.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "EXTINCT_TABLE",
+          "original": "MU_GEXT_140101A_extinct_table.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "FILTER_LIST",
+          "original": "MU_GFIL_140101A_filter_list.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "LSF_PROFILE",
+          "original": "MU_GLSP_140901A_lsf_profile_slow_wfm-e.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_RESPONSE",
+          "original": "MU_MSDR_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_TELLURIC",
+          "original": "MU_MSDT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "ASTROMETRY_WCS",
+          "matchedFile": "M.MUSE.2023-07-03T10:44:22.236.fits",
+          "matchedSha256": "06ee9929cbbbb6449730e86edea43253dbdb27488637dff46c3d47c5f543f405",
+          "original": "MU_GASW_140731A_astrom_wcs_wfm.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "SKY_LINES",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_sky_0001.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "SKY_CONTINUUM",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_sky_0002.fits",
+          "role": "CALIB"
+        }
+      ]
+    },
+    {
+      "block": "MUSE.2014-08-19T09:21:26.136_pst.rblog",
+      "inputs": [
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-01.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-02.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-03.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-04.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-05.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-06.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-07.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-08.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-09.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-10.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-11.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-12.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-13.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-14.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-15.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-16.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-17.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-18.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-19.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-20.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-21.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-22.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-23.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_0001-24.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "EXTINCT_TABLE",
+          "original": "MU_GEXT_140101A_extinct_table.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "FILTER_LIST",
+          "original": "MU_GFIL_140101A_filter_list.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "LSF_PROFILE",
+          "original": "MU_GLSP_140901A_lsf_profile_slow_wfm-e.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_RESPONSE",
+          "original": "MU_MSDR_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_TELLURIC",
+          "original": "MU_MSDT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "ASTROMETRY_WCS",
+          "matchedFile": "M.MUSE.2023-07-03T10:44:22.236.fits",
+          "matchedSha256": "06ee9929cbbbb6449730e86edea43253dbdb27488637dff46c3d47c5f543f405",
+          "original": "MU_GASW_140731A_astrom_wcs_wfm.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "SKY_LINES",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_sky_0001.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "SKY_CONTINUUM",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_sky_0002.fits",
+          "role": "CALIB"
+        }
+      ]
+    },
+    {
+      "block": "MUSE.2014-08-19T09:32:45.366_pst.rblog",
+      "inputs": [
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-01.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-02.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-03.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-04.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-05.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-06.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-07.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-08.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-09.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-10.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-11.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-12.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-13.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-14.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-15.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-16.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-17.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-18.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-19.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-20.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-21.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-22.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-23.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_0001-24.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "EXTINCT_TABLE",
+          "original": "MU_GEXT_140101A_extinct_table.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "FILTER_LIST",
+          "original": "MU_GFIL_140101A_filter_list.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "LSF_PROFILE",
+          "original": "MU_GLSP_140901A_lsf_profile_slow_wfm-e.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_RESPONSE",
+          "original": "MU_MSDR_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_TELLURIC",
+          "original": "MU_MSDT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "ASTROMETRY_WCS",
+          "matchedFile": "M.MUSE.2023-07-03T10:44:22.236.fits",
+          "matchedSha256": "06ee9929cbbbb6449730e86edea43253dbdb27488637dff46c3d47c5f543f405",
+          "original": "MU_GASW_140731A_astrom_wcs_wfm.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "SKY_LINES",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_sky_0001.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "SKY_CONTINUUM",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_sky_0002.fits",
+          "role": "CALIB"
+        }
+      ]
+    },
+    {
+      "block": "MUSE.2014-08-19T09:44:05.439_pst.rblog",
+      "inputs": [
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-01.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-02.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-03.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-04.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-05.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-06.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-07.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-08.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-09.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-10.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-11.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-12.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-13.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-14.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-15.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-16.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-17.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-18.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-19.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-20.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-21.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-22.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-23.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_OBJECT",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_0001-24.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "EXTINCT_TABLE",
+          "original": "MU_GEXT_140101A_extinct_table.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "FILTER_LIST",
+          "original": "MU_GFIL_140101A_filter_list.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "LSF_PROFILE",
+          "original": "MU_GLSP_140901A_lsf_profile_slow_wfm-e.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_RESPONSE",
+          "original": "MU_MSDR_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "STD_TELLURIC",
+          "original": "MU_MSDT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "ASTROMETRY_WCS",
+          "matchedFile": "M.MUSE.2023-07-03T10:44:22.236.fits",
+          "matchedSha256": "06ee9929cbbbb6449730e86edea43253dbdb27488637dff46c3d47c5f543f405",
+          "original": "MU_GASW_140731A_astrom_wcs_wfm.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "SKY_LINES",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_sky_0001.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "SKY_CONTINUUM",
+          "original": "r.MUSE.2014-08-19T08:39:12.569_sky_0002.fits",
+          "role": "CALIB"
+        }
+      ]
+    },
+    {
+      "block": "MUSE.2014-08-19T09:10:05.503_tpl.rblog",
+      "inputs": [
+        {
+          "category": "PIXTABLE_REDUCED",
+          "original": "r.MUSE.2014-08-19T09:10:05.503_pst_0002.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_REDUCED",
+          "original": "r.MUSE.2014-08-19T09:21:26.136_pst_0002.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_REDUCED",
+          "original": "r.MUSE.2014-08-19T09:32:45.366_pst_0002.fits",
+          "role": "CALIB"
+        },
+        {
+          "category": "PIXTABLE_REDUCED",
+          "original": "r.MUSE.2014-08-19T09:44:05.439_pst_0002.fits",
+          "role": "CALIB"
+        }
+      ]
+    }
+  ],
+  "linkedPixelTables": [],
+  "logSha256": "c2caec4efa2dd221b70891f1b3b0bd3e234b4c96b74d2f5f64e62d29a75a1b39",
+  "nativeExecutions": 0,
+  "originalCombinedProduct": "PIXTABLE_COMBINED.fits",
+  "originalInputTables": [
+    {
+      "category": "PIXTABLE_REDUCED",
+      "original": "r.MUSE.2014-08-19T09:10:05.503_pst_0002.fits",
+      "role": "CALIB"
+    },
+    {
+      "category": "PIXTABLE_REDUCED",
+      "original": "r.MUSE.2014-08-19T09:21:26.136_pst_0002.fits",
+      "role": "CALIB"
+    },
+    {
+      "category": "PIXTABLE_REDUCED",
+      "original": "r.MUSE.2014-08-19T09:32:45.366_pst_0002.fits",
+      "role": "CALIB"
+    },
+    {
+      "category": "PIXTABLE_REDUCED",
+      "original": "r.MUSE.2014-08-19T09:44:05.439_pst_0002.fits",
+      "role": "CALIB"
+    }
+  ],
+  "parentDcArcHeaderBindingVerified": true,
+  "parentPrimaryHeaderSha256": "46ac6c7d70d5d045fb633ded4f8e88e74387b2977af02309233dae10ce8e9ed7",
+  "parentSingleCubesInDataLink": [],
+  "queriedDataLinks": [
+    {
+      "exactRows": [
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-14T14:17:17.826",
+          "content_type": "application/fits",
+          "description": "Requested file",
+          "eso_category": "SCIENCE.CUBE.IFS",
+          "eso_origfile": "MU_SCBC_200321613_2014-08-19T09:10:05.503_WFM-NOAO-E_OBJ.fits",
+          "semantics": "#this"
+        },
+        {
+          "access_url": "",
+          "content_type": "application/fits",
+          "description": "Cutout of #this (SODA-sync)",
+          "eso_category": "",
+          "eso_origfile": "",
+          "semantics": "#cutout"
+        },
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-14T14:17:17.827",
+          "content_type": "application/fits",
+          "description": "Ancillary file associated to the requested file",
+          "eso_category": "ANCILLARY.IMAGE.WHITELIGHT",
+          "eso_origfile": "MU_SIMC_200321613_2014-08-19T09:10:05.503_WFM-NOAO-E_OBJ.fits",
+          "semantics": "#auxiliary"
+        },
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-14T14:17:17.828",
+          "content_type": "",
+          "description": "Ancillary file associated to the requested file",
+          "eso_category": "ANCILLARY.README",
+          "eso_origfile": "r.MUSE.2014-08-19T09:10:05.503_tpl.log",
+          "semantics": "#auxiliary"
+        },
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-14T14:17:17.829",
+          "content_type": "image/png",
+          "description": "Ancillary file associated to the requested file",
+          "eso_category": "ANCILLARY.PREVIEW",
+          "eso_origfile": "r.MUSE.2014-08-19T09:10:05.503_tpl.png",
+          "semantics": "#auxiliary"
+        },
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-14T14:17:17.830",
+          "content_type": "image/png",
+          "description": "Ancillary file associated to the requested file",
+          "eso_category": "ANCILLARY.PREVIEW",
+          "eso_origfile": "r.MUSE.2014-08-19T09:10:05.503_pst.png",
+          "semantics": "#auxiliary"
+        },
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-14T14:17:17.831",
+          "content_type": "image/png",
+          "description": "Ancillary file associated to the requested file",
+          "eso_category": "ANCILLARY.PREVIEW",
+          "eso_origfile": "r.MUSE.2014-08-19T09:21:26.136_pst.png",
+          "semantics": "#auxiliary"
+        },
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-14T14:17:17.832",
+          "content_type": "image/png",
+          "description": "Ancillary file associated to the requested file",
+          "eso_category": "ANCILLARY.PREVIEW",
+          "eso_origfile": "r.MUSE.2014-08-19T09:32:45.366_pst.png",
+          "semantics": "#auxiliary"
+        },
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-14T14:17:17.833",
+          "content_type": "image/png",
+          "description": "Ancillary file associated to the requested file",
+          "eso_category": "ANCILLARY.PREVIEW",
+          "eso_origfile": "r.MUSE.2014-08-19T09:44:05.439_pst.png",
+          "semantics": "#auxiliary"
+        },
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/MUSE.2014-08-19T09:10:05.503",
+          "content_type": "application/x-fits-hcompress",
+          "description": "File used to generate the requested file (processing provenance)",
+          "eso_category": "",
+          "eso_origfile": "",
+          "semantics": "#progenitor"
+        },
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/MUSE.2014-08-19T09:21:26.136",
+          "content_type": "application/x-fits-hcompress",
+          "description": "File used to generate the requested file (processing provenance)",
+          "eso_category": "",
+          "eso_origfile": "",
+          "semantics": "#progenitor"
+        },
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/MUSE.2014-08-19T09:32:45.366",
+          "content_type": "application/x-fits-hcompress",
+          "description": "File used to generate the requested file (processing provenance)",
+          "eso_category": "",
+          "eso_origfile": "",
+          "semantics": "#progenitor"
+        },
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/MUSE.2014-08-19T09:44:05.439",
+          "content_type": "application/x-fits-hcompress",
+          "description": "File used to generate the requested file (processing provenance)",
+          "eso_category": "",
+          "eso_origfile": "",
+          "semantics": "#progenitor"
+        },
+        {
+          "access_url": "https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2016-07-14T14:17:17.826&eso_download=data_documentation",
+          "content_type": "application/pdf",
+          "description": "Release description of the collection the requested file belongs to",
+          "eso_category": "",
+          "eso_origfile": "",
+          "semantics": "http://archive.eso.org/rdf/datalink/eso#data_documentation"
+        }
+      ],
+      "id": "ADP.2016-07-14T14:17:17.826",
+      "relationships": {
+        "#auxiliary": 7,
+        "#cutout": 1,
+        "#progenitor": 4,
+        "#this": 1,
+        "http://archive.eso.org/rdf/datalink/eso#data_documentation": 1
+      },
+      "sha256": "e8444d7515d87d28f3a6d21bddb81699a6c6eb56a3005c1d38bea7ab7a92822b",
+      "url": "https://archive.eso.org/datalink/links?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-14T14%3A17%3A17.826"
+    },
+    {
+      "exactRows": [
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/S.MUSE.2016-07-13T13:44:52.373",
+          "content_type": "application/fits",
+          "description": "Requested file",
+          "eso_category": "",
+          "eso_origfile": "S.MUSE.2016-07-13T13:44:52.373.fits",
+          "semantics": "#this"
+        }
+      ],
+      "id": "S.MUSE.2016-07-13T13:44:52.373",
+      "relationships": {
+        "#this": 1
+      },
+      "sha256": "442e0dc9abb72d5156db072edf1676cdc552cb0a79c677e5ec73d09563ed684e",
+      "url": "https://archive.eso.org/datalink/links?ID=ivo%3A%2F%2Feso.org%2FID%3FS.MUSE.2016-07-13T13%3A44%3A52.373"
+    },
+    {
+      "exactRows": [
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/S.MUSE.2016-07-13T13:46:47.630",
+          "content_type": "application/fits",
+          "description": "Requested file",
+          "eso_category": "",
+          "eso_origfile": "S.MUSE.2016-07-13T13:46:47.630.fits",
+          "semantics": "#this"
+        }
+      ],
+      "id": "S.MUSE.2016-07-13T13:46:47.630",
+      "relationships": {
+        "#this": 1
+      },
+      "sha256": "73e6bdf499c44eba8e0fc6514b106294080f2bf8251a96e55f21adc7ba967e6a",
+      "url": "https://archive.eso.org/datalink/links?ID=ivo%3A%2F%2Feso.org%2FID%3FS.MUSE.2016-07-13T13%3A46%3A47.630"
+    },
+    {
+      "exactRows": [
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/S.MUSE.2016-07-13T13:49:19.553",
+          "content_type": "application/fits",
+          "description": "Requested file",
+          "eso_category": "",
+          "eso_origfile": "S.MUSE.2016-07-13T13:49:19.553.fits",
+          "semantics": "#this"
+        }
+      ],
+      "id": "S.MUSE.2016-07-13T13:49:19.553",
+      "relationships": {
+        "#this": 1
+      },
+      "sha256": "3b3e305f4f8e14eca35fd7d7695d4e7f55ce0123e724a9192b215c77191fccbc",
+      "url": "https://archive.eso.org/datalink/links?ID=ivo%3A%2F%2Feso.org%2FID%3FS.MUSE.2016-07-13T13%3A49%3A19.553"
+    },
+    {
+      "exactRows": [
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/S.MUSE.2016-07-13T13:50:35.526",
+          "content_type": "application/fits",
+          "description": "Requested file",
+          "eso_category": "",
+          "eso_origfile": "S.MUSE.2016-07-13T13:50:35.526.fits",
+          "semantics": "#this"
+        }
+      ],
+      "id": "S.MUSE.2016-07-13T13:50:35.526",
+      "relationships": {
+        "#this": 1
+      },
+      "sha256": "6b49c993c02eff14587e8a50ba164e6a393decd9b5fd162be2afced0e0adcfe5",
+      "url": "https://archive.eso.org/datalink/links?ID=ivo%3A%2F%2Feso.org%2FID%3FS.MUSE.2016-07-13T13%3A50%3A35.526"
+    },
+    {
+      "exactRows": [
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/MUSE.2014-08-19T09:10:05.503",
+          "content_type": "application/x-fits-hcompress",
+          "description": "Requested file",
+          "eso_category": "",
+          "eso_origfile": "MUSE.2014-08-19T09:10:05.503.fits.fz",
+          "semantics": "#this"
+        },
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-14T14:17:17.826",
+          "content_type": "application/fits",
+          "description": "Science product derived from the requested file",
+          "eso_category": "SCIENCE.CUBE.IFS",
+          "eso_origfile": "MU_SCBC_200321613_2014-08-19T09:10:05.503_WFM-NOAO-E_OBJ.fits",
+          "semantics": "#derivation"
+        },
+        {
+          "access_url": "https://archive.eso.org/calselector/v1/associations?dp_id=MUSE.2014-08-19T09:10:05.503&mode=Raw2Raw&responseformat=votable",
+          "content_type": "application/x-votable+xml",
+          "description": "List of access points of all the raw calibrations associated to the provided input raw file, and siblings (if any)",
+          "eso_category": "",
+          "eso_origfile": "",
+          "semantics": "http://archive.eso.org/rdf/datalink/eso#calSelector_raw2raw"
+        },
+        {
+          "access_url": "https://archive.eso.org/calselector/v1/associations?dp_id=MUSE.2014-08-19T09:10:05.503&mode=Raw2Master&responseformat=votable",
+          "content_type": "application/x-votable+xml",
+          "description": "List of access points of all the master calibrations associated to the provided input raw file, and siblings (if any)",
+          "eso_category": "",
+          "eso_origfile": "",
+          "semantics": "http://archive.eso.org/rdf/datalink/eso#calSelector_raw2master"
+        },
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/MUSE.2014-08-19T09:10:05.503.NL",
+          "content_type": "text/plain",
+          "description": "The Night Log report contains comments on any issues that could have happened during the observation (e.g. instrument problems), as well as the information about the ambient conditions (airmass, seeing, transparency, etc.). The content_length provides only an order of magnitude of the file size.",
+          "eso_category": "Night Log",
+          "eso_origfile": "MUSE.2014-08-19T09:10:05.503.NL.txt",
+          "semantics": "http://archive.eso.org/rdf/datalink/eso#night_log"
+        }
+      ],
+      "id": "MUSE.2014-08-19T09:10:05.503",
+      "relationships": {
+        "#derivation": 1,
+        "#this": 1,
+        "http://archive.eso.org/rdf/datalink/eso#calSelector_raw2master": 1,
+        "http://archive.eso.org/rdf/datalink/eso#calSelector_raw2raw": 1,
+        "http://archive.eso.org/rdf/datalink/eso#night_log": 1
+      },
+      "sha256": "bfa8866a74bba0513abc747e6c74df4a054451316275018c501faa9f1db10d23",
+      "url": "https://archive.eso.org/datalink/links?ID=ivo%3A%2F%2Feso.org%2FID%3FMUSE.2014-08-19T09%3A10%3A05.503"
+    },
+    {
+      "exactRows": [
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/MUSE.2014-08-19T09:21:26.136",
+          "content_type": "application/x-fits-hcompress",
+          "description": "Requested file",
+          "eso_category": "",
+          "eso_origfile": "MUSE.2014-08-19T09:21:26.136.fits.fz",
+          "semantics": "#this"
+        },
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-14T14:17:17.826",
+          "content_type": "application/fits",
+          "description": "Science product derived from the requested file",
+          "eso_category": "SCIENCE.CUBE.IFS",
+          "eso_origfile": "MU_SCBC_200321613_2014-08-19T09:10:05.503_WFM-NOAO-E_OBJ.fits",
+          "semantics": "#derivation"
+        },
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/MUSE.2014-08-19T09:21:26.136.NL",
+          "content_type": "text/plain",
+          "description": "The Night Log report contains comments on any issues that could have happened during the observation (e.g. instrument problems), as well as the information about the ambient conditions (airmass, seeing, transparency, etc.). The content_length provides only an order of magnitude of the file size.",
+          "eso_category": "Night Log",
+          "eso_origfile": "MUSE.2014-08-19T09:21:26.136.NL.txt",
+          "semantics": "http://archive.eso.org/rdf/datalink/eso#night_log"
+        }
+      ],
+      "id": "MUSE.2014-08-19T09:21:26.136",
+      "relationships": {
+        "#derivation": 1,
+        "#this": 1,
+        "http://archive.eso.org/rdf/datalink/eso#night_log": 1
+      },
+      "sha256": "38784609a782bbe47979621dec7541aaaab826a3e833eea9546ce34e22a3d124",
+      "url": "https://archive.eso.org/datalink/links?ID=ivo%3A%2F%2Feso.org%2FID%3FMUSE.2014-08-19T09%3A21%3A26.136"
+    },
+    {
+      "exactRows": [
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/MUSE.2014-08-19T09:32:45.366",
+          "content_type": "application/x-fits-hcompress",
+          "description": "Requested file",
+          "eso_category": "",
+          "eso_origfile": "MUSE.2014-08-19T09:32:45.366.fits.fz",
+          "semantics": "#this"
+        },
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-14T14:17:17.826",
+          "content_type": "application/fits",
+          "description": "Science product derived from the requested file",
+          "eso_category": "SCIENCE.CUBE.IFS",
+          "eso_origfile": "MU_SCBC_200321613_2014-08-19T09:10:05.503_WFM-NOAO-E_OBJ.fits",
+          "semantics": "#derivation"
+        },
+        {
+          "access_url": "https://archive.eso.org/calselector/v1/associations?dp_id=MUSE.2014-08-19T09:32:45.366&mode=Raw2Raw&responseformat=votable",
+          "content_type": "application/x-votable+xml",
+          "description": "List of access points of all the raw calibrations associated to the provided input raw file, and siblings (if any)",
+          "eso_category": "",
+          "eso_origfile": "",
+          "semantics": "http://archive.eso.org/rdf/datalink/eso#calSelector_raw2raw"
+        },
+        {
+          "access_url": "https://archive.eso.org/calselector/v1/associations?dp_id=MUSE.2014-08-19T09:32:45.366&mode=Raw2Master&responseformat=votable",
+          "content_type": "application/x-votable+xml",
+          "description": "List of access points of all the master calibrations associated to the provided input raw file, and siblings (if any)",
+          "eso_category": "",
+          "eso_origfile": "",
+          "semantics": "http://archive.eso.org/rdf/datalink/eso#calSelector_raw2master"
+        },
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/MUSE.2014-08-19T09:32:45.366.NL",
+          "content_type": "text/plain",
+          "description": "The Night Log report contains comments on any issues that could have happened during the observation (e.g. instrument problems), as well as the information about the ambient conditions (airmass, seeing, transparency, etc.). The content_length provides only an order of magnitude of the file size.",
+          "eso_category": "Night Log",
+          "eso_origfile": "MUSE.2014-08-19T09:32:45.366.NL.txt",
+          "semantics": "http://archive.eso.org/rdf/datalink/eso#night_log"
+        }
+      ],
+      "id": "MUSE.2014-08-19T09:32:45.366",
+      "relationships": {
+        "#derivation": 1,
+        "#this": 1,
+        "http://archive.eso.org/rdf/datalink/eso#calSelector_raw2master": 1,
+        "http://archive.eso.org/rdf/datalink/eso#calSelector_raw2raw": 1,
+        "http://archive.eso.org/rdf/datalink/eso#night_log": 1
+      },
+      "sha256": "67228402b11dab2755a17a0aedc60e23584d257d6a09931d852c31537ecffe19",
+      "url": "https://archive.eso.org/datalink/links?ID=ivo%3A%2F%2Feso.org%2FID%3FMUSE.2014-08-19T09%3A32%3A45.366"
+    },
+    {
+      "exactRows": [
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/MUSE.2014-08-19T09:44:05.439",
+          "content_type": "application/x-fits-hcompress",
+          "description": "Requested file",
+          "eso_category": "",
+          "eso_origfile": "MUSE.2014-08-19T09:44:05.439.fits.fz",
+          "semantics": "#this"
+        },
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-14T14:17:17.826",
+          "content_type": "application/fits",
+          "description": "Science product derived from the requested file",
+          "eso_category": "SCIENCE.CUBE.IFS",
+          "eso_origfile": "MU_SCBC_200321613_2014-08-19T09:10:05.503_WFM-NOAO-E_OBJ.fits",
+          "semantics": "#derivation"
+        },
+        {
+          "access_url": "https://archive.eso.org/calselector/v1/associations?dp_id=MUSE.2014-08-19T09:44:05.439&mode=Raw2Raw&responseformat=votable",
+          "content_type": "application/x-votable+xml",
+          "description": "List of access points of all the raw calibrations associated to the provided input raw file, and siblings (if any)",
+          "eso_category": "",
+          "eso_origfile": "",
+          "semantics": "http://archive.eso.org/rdf/datalink/eso#calSelector_raw2raw"
+        },
+        {
+          "access_url": "https://archive.eso.org/calselector/v1/associations?dp_id=MUSE.2014-08-19T09:44:05.439&mode=Raw2Master&responseformat=votable",
+          "content_type": "application/x-votable+xml",
+          "description": "List of access points of all the master calibrations associated to the provided input raw file, and siblings (if any)",
+          "eso_category": "",
+          "eso_origfile": "",
+          "semantics": "http://archive.eso.org/rdf/datalink/eso#calSelector_raw2master"
+        },
+        {
+          "access_url": "https://dataportal.eso.org/dataPortal/file/MUSE.2014-08-19T09:44:05.439.NL",
+          "content_type": "text/plain",
+          "description": "The Night Log report contains comments on any issues that could have happened during the observation (e.g. instrument problems), as well as the information about the ambient conditions (airmass, seeing, transparency, etc.). The content_length provides only an order of magnitude of the file size.",
+          "eso_category": "Night Log",
+          "eso_origfile": "MUSE.2014-08-19T09:44:05.439.NL.txt",
+          "semantics": "http://archive.eso.org/rdf/datalink/eso#night_log"
+        }
+      ],
+      "id": "MUSE.2014-08-19T09:44:05.439",
+      "relationships": {
+        "#derivation": 1,
+        "#this": 1,
+        "http://archive.eso.org/rdf/datalink/eso#calSelector_raw2master": 1,
+        "http://archive.eso.org/rdf/datalink/eso#calSelector_raw2raw": 1,
+        "http://archive.eso.org/rdf/datalink/eso#night_log": 1
+      },
+      "sha256": "50e0a567231048d233ad08c6a11e3d94f21371cf0abd158390a2b8e346053279",
+      "url": "https://archive.eso.org/datalink/links?ID=ivo%3A%2F%2Feso.org%2FID%3FMUSE.2014-08-19T09%3A44%3A05.439"
+    }
+  ],
+  "rawManifestSha256": "3c2f34e1c4465b6d75f3b1ebde34932946fffc910320ba882c8488ee72b19406",
+  "recipeVersion": "1.6.1",
+  "recordedExposureWeightKind": "EXPTIME",
+  "schema": "BKL046_30DOR_A826_ARCHIVE_PIXEL_TABLE_PROVENANCE_V1",
+  "scientificClosures": 0,
+  "singleCubeFitsOriginalBindingVerified": true,
+  "singleCubeManifestSha256": "8e0b180a690bb6c23cffc615c025a68b041ef84d0b18bb4050a072de77e04290"
+}
