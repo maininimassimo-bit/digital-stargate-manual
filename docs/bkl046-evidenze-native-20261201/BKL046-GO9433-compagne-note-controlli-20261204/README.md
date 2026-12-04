@@ -1,0 +1,9 @@
+# BKL-046 · Sorgenti catalogate nei 74 controlli GO-9433
+
+L'esame limitato alle due finestre originarie copre due dei 74 nuclei. Per estendere il confronto si convertono i due allineamenti già verificati in coordinate globali Deep47Tuc e si usa la loro media. Su 1.112 riferimenti GO-9433 estranei al campione e lontani almeno 25 pixel dai nuclei esaminati, 1.090 hanno un'associazione univoca entro due pixel a una sorgente di catalogo con F606W inferiore a 21. Si usa il confronto esteso solo dove, entro 400 pixel dal nucleo, almeno cinque riferimenti risultano associati, rappresentano almeno il 75% dei riferimenti candidati e hanno P90 entro 1,5 pixel. Tutti i 74 nuclei soddisfano la verifica locale e ciascuno ha una sola associazione di catalogo entro 0,15 arcsec.
+
+Nella finestra preliminare fra 0,15 e 0,80 arcsec, fra 3 e 12 pixel GO-9433 e con F606W inferiore a 28, risultano nove sorgenti catalogate attorno a otto nuclei. Il rilevatore congelato ha selezionato un picco coerente con una sola delle nove sorgenti, quella già riscontrata in tre pose attorno al nucleo 567. Le altre otto non hanno una rivelazione selezionata entro un pixel della posizione attesa. Il limite circolare di 12 pixel è una finestra di ricerca. L'effettivo accesso al perimetro del rilevatore e i flag vanno verificati posa per posa prima di trattare gli otto casi come mancate rivelazioni.
+
+Il confronto è condizionato dalla selezione nelle due pose da 10 secondi, dalla copertura e dalla completezza del catalogo, dal contrasto e dal supporto effettivo delle pose lunghe. La sensibilità generale e il tasso di falsi sdoppiamenti restano aperti. Nessuna prova nativa PixInsight è stata eseguita.
+
+Il rapporto esteso è stato replicato byte per byte con SHA-256 C067956503529DA8E5255E7F7E8D2A344A1DE175E24D09A6090C653F8B9451DB. [Catalogo e immagini Deep47Tuc](https://archive.stsci.edu/prepds/deep47tuc/)
