@@ -1,0 +1,126 @@
+{
+  "allInputsVerified": false,
+  "allScibasicStagesCompleted": false,
+  "expectedProducts": [
+    "IMAGE_FOV.fits",
+    "SKY_CONTINUUM.fits",
+    "SKY_LINES.fits",
+    "SKY_MASK.fits",
+    "SKY_SPECTRUM.fits"
+  ],
+  "graphSha256": "6e3847226f5bb89b5351bb99f482f379910c647ac28c22a27ae4c7841afe9255",
+  "inputOrder": [
+    {
+      "archivePath": "BKL046-30Dor-A826-scibasic-24IFU-20261205/IFU-01/PIXTABLE_SKY_0001-01.fits",
+      "bytes": 388877760,
+      "index": 1,
+      "name": "PIXTABLE_SKY_0001-01.fits",
+      "role": "PIXTABLE_SKY",
+      "sha256": "6f80cf8c28e6cb1a909fd3b94fe59b8606bb14157bd8fb9b2d1e279048854afb",
+      "status": "RECIPE_PRODUCT"
+    },
+    {
+      "archivePath": "BKL046-30Dor-A826-scibasic-24IFU-20261205/IFU-02/PIXTABLE_SKY_0001-02.fits",
+      "bytes": 388696320,
+      "index": 2,
+      "name": "PIXTABLE_SKY_0001-02.fits",
+      "role": "PIXTABLE_SKY",
+      "sha256": "e9edc45f2b87f18e480315783a296454c50310ba01fcb62086a32f6522754ce7",
+      "status": "RECIPE_PRODUCT"
+    },
+    {
+      "archivePath": "BKL046-30Dor-A826-scibasic-24IFU-20261205/IFU-23/PIXTABLE_SKY_0001-23.fits",
+      "bytes": 390228480,
+      "index": 23,
+      "name": "PIXTABLE_SKY_0001-23.fits",
+      "role": "PIXTABLE_SKY",
+      "sha256": "9ac60da6c46c1411ecbf1cfcab12dd2572ec6ae98daba3aa7db13c6801bdd099",
+      "status": "RECIPE_PRODUCT"
+    },
+    {
+      "archivePath": "BKL046-30Dor-A826-scibasic-24IFU-20261205/IFU-24/PIXTABLE_SKY_0001-24.fits",
+      "bytes": 389401920,
+      "index": 24,
+      "name": "PIXTABLE_SKY_0001-24.fits",
+      "role": "PIXTABLE_SKY",
+      "sha256": "acde76a92cac61a0f1ca56b275a53089ac3cf98d39714611e527fc3b641fdf7a",
+      "status": "RECIPE_PRODUCT"
+    },
+    {
+      "archivePath": "BKL046-30Dor-A826-tabelle-effettive-ESO-20261204/M.MUSE.2023-07-03T08-25-22.116.fits",
+      "bytes": 8640,
+      "index": 25,
+      "name": "MU_GEXT_140101A_extinct_table.fits",
+      "role": "EXTINCT_TABLE",
+      "sha256": "a0847a1ebd61db1ab9c68b1ce2bd6cc8e5a294764b974dae065ae9c98a9fe0d3",
+      "status": "ARCHIVED"
+    },
+    {
+      "archivePath": "BKL046-30Dor-A826-tabelle-effettive-ESO-20261204/M.MUSE.2023-07-03T08-28-46.633.fits",
+      "bytes": 1045440,
+      "index": 26,
+      "name": "MU_GSKL_140101A_sky_lines.fits",
+      "role": "SKY_LINES",
+      "sha256": "ef92a7c8373689c29ec77e88d28d5a7c5e8d3dac3702a4414786f3521f9f5f9b",
+      "status": "ARCHIVED"
+    },
+    {
+      "archivePath": "BKL046-30Dor-A826-tabelle-effettive-ESO-20261204/M.MUSE.2016-05-23T12-13-32.820.fits",
+      "bytes": 184320,
+      "index": 27,
+      "name": "MU_MSDR_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+      "role": "STD_RESPONSE",
+      "sha256": "a3b5db31f34dcb66ded836d6983aec91668a79aa202d4e0f99b4ae0ea2eb55c4",
+      "status": "ARCHIVED"
+    },
+    {
+      "archivePath": "BKL046-30Dor-A826-tabelle-effettive-ESO-20261204/M.MUSE.2016-05-23T12-14-04.343.fits",
+      "bytes": 106560,
+      "index": 28,
+      "name": "MU_MSDT_140818A_WFM-NOAO-E_Clear_SCI1.0.fits",
+      "role": "STD_TELLURIC",
+      "sha256": "319d1a020f0ab1f1526f01d9312c7eb71f5529aecae4626d0929b942badb694b",
+      "status": "ARCHIVED"
+    },
+    {
+      "archivePath": "BKL046-30Dor-A826-master-integrali-20261204/LSF-WFM-E-kit-1.0.fits",
+      "bytes": 840960,
+      "index": 29,
+      "name": "MU_GLSP_141201A_lsf_profile_slow_wfm-e.fits",
+      "role": "LSF_PROFILE",
+      "sha256": "de485d67f8b4ea4c7aca650854b3f819513b049ed93f166f8db1a3e364e57b11",
+      "status": "HISTORICAL_CANDIDATE"
+    }
+  ],
+  "lsfIdentityHistorical": false,
+  "missingIfus": [
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22"
+  ],
+  "recipe": "muse_create_sky",
+  "recipeArgs": [],
+  "recipeExecuted": false,
+  "schema": "BKL046_A826_SKY_SOF_READINESS_V1",
+  "stage": "MUSE.2014-08-19T08:39:12.569_sky",
+  "verifiedIfus": 4,
+  "verifiedPixelRows": 55588178,
+  "verifiedPixelTableBytes": 1557204480
+}
