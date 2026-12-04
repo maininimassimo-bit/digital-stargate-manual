@@ -1,0 +1,9 @@
+# Preparazione della candidata PJSR N11B
+
+Il preparatore crea una cartella di lavoro locale con gli asset verificati, il piano, il corpo PJSR e il manifesto che lega le rispettive impronte. La preparazione della candidata nativa non emette il ticket operativo. Il launcher dovrà emetterlo dal contesto R4 autenticato e dopo aver fissato l’handle originale di PixInsight.
+
+Il corpo PJSR esige il ticket prima delle integrazioni. Rilegge manifesto R4, piano, script e asset, confronta i byte dei record attivo, acquisito e originale e controlla che manchi il rilascio. Ripete le verifiche di R4 e degli asset prima di scrivere la ricevuta congiunta. Conserva il FILETIME originale come decimale esatto, evitando l’arrotondamento dei numeri JavaScript. L’adattatore esterno deve ancora attestare il processo e custodire i file. Il ticket associa le evidenze e non sostituisce l’ammissione del coordinatore.
+
+Due collaudi offline hanno prodotto rapporti identici. La replica ha completato otto integrazioni simulate e respinto otto casi, inclusi ticket assente, prenotazione MARS trattenuta, script o asset alterati, variazione di una singola unità del FILETIME e modifica del registro di prova durante l’ultima integrazione. È stato inoltre verificato il montaggio della candidata nativa in una cartella temporanea senza ticket, ricevuta o dati simulati.
+
+Per il collaudo eseguire prepara.py con eseguibile Node, runtime NumPy, manifesto R4 installato, directory temporanea e nuovo file di rapporto. Il launcher operativo e il collegamento al supervisore grafico devono essere completati e revisionati prima di qualsiasi avvio.
