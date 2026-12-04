@@ -15,6 +15,4 @@ L'accesso Gemini ha restituito HTTP 403 anche sul controllo positivo. Non consen
 
 [Posizioni di riferimento](../bkl046-ngc1850-wifes-posizione-617-corretta-20261204/README.md)
 
-Le due repliche del rapporto coincidono, con SHA-256 
-13aac595029b302476ba649283069a5c185f47f6b355a0107b3eacbdae613b5b
-.
+Le due repliche del rapporto coincidono, con SHA-256 13aac595029b302476ba649283069a5c185f47f6b355a0107b3eacbdae613b5b.
