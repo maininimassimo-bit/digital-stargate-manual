@@ -1,0 +1,7 @@
+# Cattura PJSR Drizzle N11B in replica
+
+Il corpo PJSR legge le finestre di integrazione e peso tramite la replica Node di ImageWindow e DrizzleIntegration. Il valutatore esistente riceve 32 osservazioni e confronta 11.292 posizioni con l'oracolo STScI congelato. I campioni di ingresso delle finestre simulate provengono dallo stesso oracolo. Il collaudo verifica quindi il percorso di acquisizione, l'indicizzazione e il formato della ricevuta.
+
+Il montaggio autentica le impronte del pacchetto e dei suoi membri e riscrive esclusivamente SourceImage degli XDRZ di replica. La ricevuta del valutatore cita l'impronta dello XDRZ originale. Il simulatore verifica anche l'impronta distinta della copia con percorso assoluto e quella dell'immagine XISF effettivamente associata. L'origine fisica asimmetrica [32,33] su 66 × 66 viene fissata per questa replica. La griglia logica è 55 × 55 con centro [27,27]. Per un'esecuzione nativa servono un testimone acquisito sulla stessa build e sessione, la misura dell'origine effettiva, la verifica della convenzione DQ del rivelatore e il relativo binding approvato da R4.
+
+Eseguire collauda.py con cinque argomenti posizionali, nell'ordine: eseguibile Node, percorso di valuta.py, ZIP N11B-Drizzle-ingressi-PixInsight.zip, directory temporanea scrivibile, nuovo percorso del rapporto JSON. Il collaudo usa una directory temporanea univoca, verifica gli asset prima e dopo la lettura delle finestre simulate e rifiuta di sovrascrivere il rapporto.
