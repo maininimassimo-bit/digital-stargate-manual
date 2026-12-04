@@ -1,0 +1,9 @@
+# BKL-046 · F656N su Omega Centauri in quattro epoche
+
+Il censimento MAST archiviato, con data limite del 4 dicembre 2026, contiene nove esposizioni FLC pubbliche da 350–500 secondi per Omega Centauri. Comprendono quattro date e quattro programmi HST, inclusa la visita del 2010 del programma 11922. Sono state misurate tutte le 25 coppie fra date diverse. Per ogni esposizione gli header verificano filtro, programma, tempo effettivo e correzione CTE completata. [Catalogo HST MAST](https://archive.stsci.edu/hst/help/quickcol.html)
+
+La selezione Gaia riutilizza il cono già archiviato con 23.683 sorgenti. I criteri congelati ne ammettono 1.576, senza identificativi in comune con il campione di calibrazione di 30 Doradus. Gli header delle estensioni SCI vengono proiettati per entrambi i chip UVIS. Le posizioni sono corrette per moto proprio. La verifica interrompe il conteggio se una sorgente risulta interna a entrambi i chip della stessa posa e mantiene separati i trasferimenti entro chip e fra chip. [Struttura dei dati WFC3](https://hst-docs.stsci.edu/wfc3dhb/chapter-2-wfc3-data-structure/2-2-wfc3-file-structure)
+
+Il miglior minimo fra i tre gruppi è 1 usando UVIS2 e 5 usando entrambi i chip. La coppia iBBZ01WXQ e iCQX07CHQ ha 3/1/1 su UVIS2. Nel confronto a due chip la coppia iBBZ01WLQ e iFMI02MBQ ha 5/5/5, tutte sorgenti appaiate sullo stesso chip. Anche ammettendo a fini esplorativi gli incroci tra chip, nessuna delle 25 coppie arriva alla soglia preliminare di 20 per gruppo. Si tratta di conteggi geometrici delle sorgenti nel cono disponibile. Restano da qualificare DQ, flussi, intervalli e trasferimenti tra chip.
+
+Gli estratti FITS, la risposta prodotti, le repliche e le impronte restano su H:. Entrambe le repliche dagli ingressi archiviati hanno riprodotto i rapporti byte per byte. Zero esecuzioni native e zero criteri scientifici chiusi.
