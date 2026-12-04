@@ -1,0 +1,67 @@
+{
+  "schema": "BKL046_MARS_V12_DURABLE_CLOSE_INTENT_REPLICA_V1",
+  "cases": {
+    "normal": {
+      "attempt": true,
+      "closeCallback": true,
+      "exitWitness": true,
+      "subsequentCallbackPermitted": false,
+      "signedReconcileCheck": true
+    },
+    "before-attempt": {
+      "attempt": false,
+      "closeCallback": false,
+      "exitWitness": false,
+      "subsequentCallbackPermitted": true,
+      "signedReconcileCheck": true
+    },
+    "after-attempt": {
+      "attempt": true,
+      "closeCallback": false,
+      "exitWitness": false,
+      "subsequentCallbackPermitted": false,
+      "signedReconcileCheck": false
+    },
+    "after-close": {
+      "attempt": true,
+      "closeCallback": true,
+      "exitWitness": false,
+      "subsequentCallbackPermitted": false,
+      "signedReconcileCheck": false
+    },
+    "after-exit": {
+      "attempt": true,
+      "closeCallback": true,
+      "exitWitness": true,
+      "subsequentCallbackPermitted": false,
+      "signedReconcileCheck": true
+    },
+    "second-guard-fails": {
+      "attempt": true,
+      "closeCallback": false,
+      "exitWitness": false,
+      "subsequentCallbackPermitted": false,
+      "signedReconcileCheck": false
+    },
+    "expire-after-attempt": {
+      "attempt": true,
+      "closeCallback": false,
+      "exitWitness": false,
+      "subsequentCallbackPermitted": false,
+      "signedReconcileCheck": false
+    },
+    "nonzero-exit": {
+      "attempt": true,
+      "closeCallback": true,
+      "exitWitness": false,
+      "subsequentCallbackPermitted": false,
+      "signedReconcileCheck": false
+    }
+  },
+  "concurrentExactlyOneCloseCallback": true,
+  "archiveScope": "LOCAL_NTFS_REPLICA_ONLY",
+  "receiptSource": "IN_MEMORY_SIGNED_FIXTURE_AND_SIMULATED_PRIMITIVE",
+  "canonicalRegistryWritten": false,
+  "nativeAdmissionRequested": false,
+  "pixInsightInputSent": false
+}
