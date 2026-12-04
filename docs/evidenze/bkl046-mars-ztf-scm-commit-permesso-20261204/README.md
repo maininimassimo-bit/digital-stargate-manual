@@ -1,0 +1,7 @@
+# BKL-046 MARS · Conferma finale del permesso Orion/M20
+
+Nella versione precedente il testimone poteva consumare il permesso firmato prima che il server completasse il controllo di ammissione dopo la ricezione dell'ACK. La candidata aggiunge una conferma finale sulla stessa pipe locale. Il server ricontrolla processo e ammissione dopo l'ACK, poi invia una conferma vincolata alle impronte della richiesta e della risposta. Il testimone verifica la firma prima dell'ACK e attende la conferma finale prima di consumare il permesso.
+
+Due processi Windows distinti hanno esercitato il flusso su DSG-Shared con pipe Win32 e chiavi temporanee protette da DPAPI CurrentUser. Il caso nominale e la connessione anticipata hanno completato entrambi i permessi. Otto scenari hanno lasciato il testimone senza permesso consumato, compresi perdita dell'ammissione dopo l'ACK, conferma assente e conferma alterata. Nel caso alterato il server aveva già inviato la conferma e il client l'ha respinta. Il banco ha quindi osservato che stato del server e consumo del client possono divergere e che il client si arresta in quella condizione.
+
+Una seconda esecuzione da sorgenti riassemblati ha riprodotto i dieci file e gli stessi risultati. Il banco usa ammissione simulata. Restano da integrare il lettore R4 effettivo e il token SCM nel launcher scientifico e da revisionare il soggetto risultante. Nessuna modifica al servizio installato, richiesta R4 canonica o esecuzione PixInsight.
