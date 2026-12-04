@@ -225,3 +225,35 @@ Il report privato è stato aggiornato alle sole 19 immagini rimaste e il registr
 Il controllo quotidiano delle **08:00 Europe/Rome** produce sempre un report privato con caselle, contatore, filtri, ingrandimento e salvataggio dell’elenco su J:, in una sottocartella giornaliera senza sovrascrivere le selezioni precedenti. Un report vuoto distingue l’assenza di nuovi risultati dall’impossibilità di effettuare il controllo. Le immagini già quarantinate e lo storico temporale escluso non sono inclusi; i risultati ordinari e temporali restano distinti. Le caselle esportano proposte e non eseguono spostamenti o pubblicazioni. Ogni successiva operazione richiede richiesta esplicita e nuove verifiche.
 
 Immagini, anteprime, selezioni, nomi e hash individuali rimangono privati. Nel repository sono pubblicati soltanto questi dati aggregati e la [procedura di ripristino](allsky-configuration-backup.md#ripristino-della-selezione-manuale-del-27-novembre-2026).
+
+
+## Report giornaliero privato da flaggare — procedura del 4 dicembre 2026
+
+Il controllo programmato delle **08:00 Europe/Rome**, ogni giorno, produce un nuovo report HTML privato con le immagini della **notte appena trascorsa**, dalla sera precedente al mattino corrente. Il fuso locale segue il cambio di ora legale. Il report non va sostituito con le sole candidate residue di una notte precedente.
+
+### Preparazione e contenuti
+
+1. Verificare in sola lettura stato ed errori dei servizi e identificare la notte di acquisizione. Confrontare immagini disponibili e registro del rilevatore temporale, segnalando eventuali differenze senza certificare una copertura completa non verificata.
+2. Consultare i registri privati delle quarantene: escludere le copie ordinarie già quarantinate e le corrispondenti schede temporali già archiviate separatamente. Le esclusioni storiche restano valide anche quando una copia in quarantena è stata successivamente eliminata. Una quarantena ordinaria non esclude automaticamente una segnalazione temporale dello stesso fotogramma.
+3. Per il temporale usare soltanto lista e anteprima autorizzate, rispettando il limite persistente della revisione manuale; lo storico privato precedente resta escluso anche dai confronti. Nessuna approvazione o esclusione dalla pubblicazione viene inviata dal controllo.
+4. Esaminare le nuove immagini ammesse e, se disponibili, gli scatti immediatamente precedente e successivo. Distinguere ordinario e temporale; mantenere schede separate quando condividono un fotogramma, indicando che non sono osservazioni indipendenti.
+5. Assegnare soltanto valutazioni provvisorie: **probabile artefatto**, **dubbio**, **traccia da approfondire**. Immagini non decodificabili, contesto mancante e confronti incerti restano dubbi. Nessuna meteora viene certificata e le selezioni di quarantena non diventano automaticamente etichette di addestramento.
+
+### Uso del report
+
+Il report comprende una casella inizialmente vuota per ogni scheda, anteprime ingrandibili, contesto prima/dopo quando disponibile, filtri e contatore delle selezioni. Riporta esplicitamente la notte, i conteggi per rilevatore, i fotogrammi distinti, gli eventuali duplicati e i limiti del controllo.
+
+- Aprire il collegamento al nuovo report comunicato nel resoconto quotidiano.
+- Flaggare le immagini da proporre per una successiva quarantena privata.
+- Salvare esplicitamente l’elenco JSON su **J:** e fornirlo all’assistente insieme alla richiesta di intervento.
+- Il JSON associa le selezioni all’impronta dell’inventario e agli hash pertinenti; per le anteprime temporali conserva anche la versione esaminata. Non contiene un comando operativo da eseguire automaticamente.
+
+**Flaggare o salvare non sposta, cancella, rifiuta o pubblica immagini.** Un successivo intervento richiede richiesta esplicita dell’Owner, nuova validazione di selezioni, hash e destinazioni, backup e conservazione degli originali. La quarantena delle copie di revisione temporali non sottrae i sorgenti ai servizi attivi e non modifica la coda di revisione. Per le copie pubbliche ordinarie si applica la [procedura di ripristino della galleria](allsky-configuration-backup.md#ripristino-della-bonifica-della-galleria), verificando prima quale backup e manifesto appartengano all’intervento.
+
+### Archiviazione, esiti vuoti e riservatezza
+
+Ogni esecuzione usa una nuova sottocartella giornaliera nell’archivio privato su J:, fuori da Git, senza sovrascrivere report o selezioni precedenti. Il resoconto fornisce il collegamento assoluto al report. Se non ci sono candidate nuove ammesse, genera comunque un report vuoto che dichiari l’esito. Se J:, VPN o sorgente non sono disponibili, segnala **controllo non completato**, senza riutilizzare vecchie immagini come se fossero della notte corrente e senza inventare risultati.
+
+Immagini, anteprime, ritagli, identificativi, orari puntuali, hash individuali, JSON di selezione e registri restano privati: non vengono inseriti nel repository, nel portale, in allegati PR o inviati a servizi esterni. La documentazione pubblica descrive soltanto la procedura ed eventuali dati aggregati autorizzati.
+
+Il controllo resta in sola lettura: non cambia codice, configurazione, soglie, maschere, calibrazione, acquisizione o servizi e non riavvia nulla. Il rilevatore ordinario mantiene il proprio comportamento esistente. Questo aggiornamento documentale e della pianificazione non richiede un nuovo backup della configurazione Allsky, che non è stata modificata.

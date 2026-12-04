@@ -807,3 +807,12 @@ Il renderer personalizza soltanto il disegno delle etichette e ripristina lo sta
 I backup mirati prima/dopo e lo [snapshot completo delle 18:14:30](../operations/allsky-configuration-backup.md) sono verificati e conservati privatamente su Raspberry e J:. Solo l’export sanificato è aggiunto al repository; fotografie di verifica, candidate, anteprime e registri individuali restano esclusi.
 
 Per annullare le maschere ripristinare in modo coordinato la PNG meteore di produzione, la copia fissata e il relativo hash privato, oltre alla PNG stelle; riavviare soltanto il rilevatore temporale per ricaricarla. Il ripristino della sola PNG di produzione lascerebbe il temporale in pausa per hash diverso. Per annullare la presentazione web confrontare e ripristinare soltanto configurazione, controller, renderer e riferimenti cache pertinenti. Non ripristinare indiscriminatamente impostazioni fotografiche, database o credenziali. Nessun ripristino completo dello snapshot è stato collaudato.
+
+
+## 27.46 Report giornaliero privato delle meteore — 4 dicembre 2026
+
+Ogni mattina alle **08:00 Europe/Rome** il controllo produce un nuovo report privato delle immagini della notte appena trascorsa, con caselle da flaggare, filtri, ingrandimento, contesto prima/dopo quando disponibile e salvataggio esplicito della selezione JSON su J:. Sono esclusi i risultati già in quarantena e lo storico temporale non ammesso; ordinario e temporale restano distinti e gli eventuali fotogrammi comuni sono dichiarati.
+
+La selezione propone una successiva revisione: non esegue quarantene, cancellazioni o pubblicazioni. Ogni spostamento richiede richiesta Owner e nuove verifiche, preservando gli originali. Il report viene prodotto anche vuoto; l’indisponibilità della sorgente viene dichiarata come controllo non completato. Non si riutilizzano i residui di vecchie notti al posto della notte corrente.
+
+La [procedura operativa completa](../operations/allsky-meteor-shadow.md#report-giornaliero-privato-da-flaggare-procedura-del-4-dicembre-2026) descrive contenuti, esclusioni, selezione, conservazione e limiti. Immagini e dettagli individuali restano nell’archivio privato, fuori da Git. Nessuna modifica alla configurazione Allsky o all’acquisizione.
