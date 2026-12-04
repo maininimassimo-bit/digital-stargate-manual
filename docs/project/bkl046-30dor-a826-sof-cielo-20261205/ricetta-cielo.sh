@@ -56,13 +56,21 @@ grep -E '^(pswpin|pswpout|oom_kill) ' /proc/vmstat > counters-after.txt
 printf '%s\n' "$rc" > exit-code.txt
 tail -n 40 execution.log
 test "$rc" -eq 0
+if grep -Fq 'Master sky fit failed with error code' execution.log; then
+    echo NOT_CONVERGED > fit-status.txt
+elif grep -Fq 'Master sky fit finished successfully.' execution.log; then
+    echo CONVERGED_IN_RECIPE_LOG > fit-status.txt
+else
+    echo NO_UNAMBIGUOUS_RESULT > fit-status.txt
+fi
+printf 'DSG_SKY_FIT_STATE=%s\n' "$(cat fit-status.txt)"
 set -- SKY_IMAGE.fits SKY_MASK.fits SKY_SPECTRUM.fits SKY_LINES.fits SKY_CONTINUUM.fits
 for product do
     test -s "$product"
 done
 sha256sum "$@" > products.sha256
 tar --format=ustar -cf result.tar "$@" products.sha256 execution.log \
-    counters-before.txt counters-after.txt memory-samples.txt exit-code.txt
+    counters-before.txt counters-after.txt memory-samples.txt exit-code.txt fit-status.txt
 test "$(stat -c '%s' result.tar)" -lt 16777216
 sha256sum result.tar
 echo DSG_SKY_TAR_BEGIN > /dev/ttyS0
