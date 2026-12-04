@@ -1,0 +1,9 @@
+# Testimone frazionario N11B per fase e orientamento XDRZ
+
+Il pacchetto contiene due XISF monocromatici sintetici 33 × 33, due XDRZ e il protocollo con le impronte. Il secondo XDRZ codifica una traslazione asimmetrica di (2,3125, −1,1875) pixel del rivelatore. La rettangolare centrale fissata dal protocollo richiede 255 campioni d’intensità e 255 pesi a ciascuna scala. Il modello usa intersezioni esatte tra il quadrato del drop con pixfrac 0,7 e il pixel di uscita. Un calcolo scalare indipendente verifica alcuni campioni e l’ordine degli assi.
+
+Il valutatore confronta l’intera finestra campionata con 98 ipotesi a scala 1 e 392 a scala 2. Le ipotesi variano traslazione intera entro ±3 pixel per asse, verso della trasformazione e, a scala 2, fase di 0 o −0,25 pixel del rivelatore per asse. Lo scarto ai campioni e ai pesi normalizzati deve essere entro 2 × 10⁻⁶ per un solo modello. Il verso della matrice deve concordare tra le due scale. Una corrispondenza assente o ambigua richiede di indagare la convenzione, senza scegliere il modello più vicino.
+
+I test simulati accettano otto combinazioni di fase e orientamento e respingono nove casi alterati o fuori modello. Due assemblaggi hanno prodotto lo stesso ZIP e lo stesso rapporto. Questo testimone misura la geometria. La verifica DQ con i controlli mascherato, non mascherato e bit riservato resta un passaggio distinto della prova. Un futuro launcher deve rileggere gli asset, acquisire le finestre effettive sulla build 1719 e legare entrambe le ricevute all’ammissione R4.
+
+Per ricostruire il materiale, eseguire testimone.py con gli argomenti assemble, percorso del runtime NumPy e directory di uscita esistente. Per confrontare un pacchetto numerico conforme al protocollo, usare assess seguito dal percorso del JSON e dal percorso del runtime NumPy. Il valutatore numerico non attribuisce da solo provenienza nativa.
