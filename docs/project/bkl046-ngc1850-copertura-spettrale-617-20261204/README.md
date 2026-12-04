@@ -1,3 +1,5 @@
+> **Correzione delle coordinate di 617.** Questo rapporto storico usa una posizione a 30,57″ dalla sorgente catalogata. Per la copertura e le distanze corrette, usare la [verifica aggiornata](../bkl046-ngc1850-wifes-posizione-617-corretta-20261204/README.md).
+
 # BKL-046 · Verifica della copertura spettrale indipendente della sorgente 617
 
 L'indice di Kamann et al. indica il FITS ngc1850id000000617.fits. Undici percorsi HTTPS alternativi fra CDS e mirror, inclusi tre percorsi ReadMe, hanno restituito HTTP 404. Il catalogo registra comunque l'associazione fra l'identificativo 617 e il nome del file. [Catalogo VizieR](https://vizier.cfa.harvard.edu/viz-bin/VizieR-3?-source=J%2FMNRAS%2F518%2F1505) · [Avviso di servizio](https://vizier.cfa.harvard.edu/)

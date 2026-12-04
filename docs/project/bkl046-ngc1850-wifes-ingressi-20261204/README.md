@@ -1,3 +1,5 @@
+> **Correzione delle coordinate di 617.** Questo rapporto storico usa una posizione a 30,57″ dalla sorgente catalogata. Per la copertura e le distanze corrette, usare la [verifica aggiornata](../bkl046-ngc1850-wifes-posizione-617-corretta-20261204/README.md).
+
 # BKL-046 · NGC 1850 · Copertura WiFeS per la sorgente 617
 
 WiFeS offre osservazioni indipendenti da VLT/MUSE di NGC 1850. Il grating R7000 copre 5280–7020 Å, quindi entrambe le bande F656N e F673N. La pagina Data Central descrive il rilascio pubblico di spettri integrati. Il collegamento pubblico ai file ha restituito HTTP 404 nel controllo e non è stato reperito un cubo ridotto che permetta di estrarre 617. [WAGGS Data Central](https://docs.datacentral.org.au/waggs/) · [Campagna WiFeS e MUSE](https://researchonline.ljmu.ac.uk/id/eprint/21390/8/A%20closer%20look%20at%20the%20binary%20content%20of%20NGC%201850.pdf)
