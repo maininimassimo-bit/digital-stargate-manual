@@ -1,0 +1,7 @@
+# BKL-051 F06 M51 – verifica offline del modulo installato
+
+L'operazione 05664aa9514d4debb235d72284e00693 vincola CAL-SERIES-04 ai dieci flat CAL-010–CAL-019 in cinque coppie. La proiezione Python nel nuovo indice verificato (125 moduli) fissa la proposta canonica completa con SHA‑256. Il modulo non accetta un altro gruppo, un ordine differente, una diversa operazione o una mappatura di custodia alterata.
+
+Il loader originale ha letto la proiezione dall'albero di prova in O:. L'indice storico è stato respinto per impronta. Anche quando il test gli ha assegnato un'impronta coerente e la radice della replica, è stato respinto per la differenza nei byte del sorgente. Il test ha tenuto aperti dieci handle e ha letto e confrontato ciascun file completo due volte, per 118.958.080 byte di input. Gli stessi dati hanno prodotto cinque coppie e sette documenti di runtime. L'overlay di revisione contiene il modulo, il nuovo indice e il binding PJSR già collaudato offline.
+
+Il pacchetto di revisione va ancora integrato in un launcher con ingresso, bootstrap e autorità rilegati. L'indice di prova è stato adattato alla radice isolata e i pin di sessione nativa erano sintetici. Il collaudo non ha richiesto ammissioni, avviato PixInsight o chiuso criteri scientifici.
