@@ -1,0 +1,7 @@
+# BKL-046 · Montaggio della candidata Drizzle Orione F658N
+
+Su O nella VM il montaggio verifica 20 asset dai pacchetti fissati e rende locali i percorsi SourceImage dei file XDRZ. Il verificatore rimuove virtualmente solo la riscrittura del percorso prima di confrontare le altre proprietà XML con i byte d'origine. Il piano materializza otto integrazioni di testimonianza per geometria e DQ e otto integrazioni scientifiche per le due fasi di Orione. Il launcher dovrà ricavare gli indirizzi delle otto integrazioni scientifiche dal testimone della sessione ammessa, prima di eseguirle. [Proiezione subordinata al testimone](../bkl046-orion-f658n-legame-testimone-r4-20261204/README.md)
+
+Due repliche indipendenti restituiscono lo stesso piano, con manifesti che legano percorsi e impronte a cartelle distinte. La verifica respinge un sidecar alterato, un manifesto di un altro montaggio e la comparsa prematura di un ticket. Un secondo lettore ha ricalcolato le impronte dei 20 asset del montaggio destinato alla VM. SHA-256 del piano 8f32224ec90077f08ef280115c25c2219fdcaea77494d86b2139ce35158028fb. [Collaudo](collaudo.json)
+
+La candidata contiene solo asset, piano e manifesto. Per il prossimo passo il launcher deve legare il manifesto al ticket operativo R4, misurare il testimone nello stesso processo e fornire al valutatore la cattura custodita. La prenotazione MARS è risultata ancora trattenuta durante la rilettura.
