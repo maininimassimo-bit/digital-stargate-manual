@@ -1,0 +1,97 @@
+{
+  "schema": "BKL051_F06_QHY695A_DRIVER_STATIC_VERIFICATION_V1",
+  "utc": "2026-12-04T19:44:32.5797416Z",
+  "fixtureScope": "Static extraction and signature verification only",
+  "extractor": {
+    "version": "1.9",
+    "zipSha256": "6989342c9b026a00a72a38f23b62a8e6a22cc5de69805cf47d68ac2fec993065",
+    "signerFingerprint": "ADE9653703D4ADE0E997758128555A66D7E1DEC9"
+  },
+  "allInOne": {
+    "name": "QHYCCD_Win_AllInOne.24.12.27.10.exe",
+    "bytes": 143638309,
+    "sha256": "5f733f7f0b0102962c94fcc7a8f636b1098f477d8bf842ff92c0c124e2a6f87b",
+    "authenticode": "NotSigned",
+    "publisher": null
+  },
+  "systemDriverInstaller": {
+    "name": "QHYCamerasDriver-V24.12.20.1536-For-Windows10-NewIO.exe",
+    "bytes": 8543288,
+    "sha256": "20493f11d3fb7b5fc7a5922dcf909a85505ce4fdbfbc43053c0b062d88763428",
+    "authenticode": "NotSigned",
+    "publisher": null
+  },
+  "catalog": {
+    "name": "qhy695ax64.cat",
+    "bytes": 8991,
+    "sha256": "d677f66d532256a9ec9ce3c9ec85f3ad201f5c5ed190405f3f489ed5f342a5df",
+    "authenticode": "Valid",
+    "publisher": "CN=\"Light Speed Vision (Beijing) Co.,Ltd.\", O=\"Light Speed Vision (Beijing) Co.,Ltd.\", L=Beijing, S=Beijing, C=CN"
+  },
+  "x64Binaries": [
+    {
+      "name": "QHY695A_FW.sys",
+      "bytes": 43608,
+      "sha256": "f6db209daa0e91cb2b4822ba2fb1b7394a416722830797857f7b1c522226b3d9",
+      "authenticode": "Valid",
+      "publisher": "CN=\"Light Speed Vision (Beijing) Co.,Ltd.\", O=\"Light Speed Vision (Beijing) Co.,Ltd.\", L=Beijing, S=Beijing, C=CN"
+    },
+    {
+      "name": "QHY695A_IO.sys",
+      "bytes": 65240,
+      "sha256": "100adea7e26bda29fec1bd95f8e95554d74cdf2ed8fc1c49d75289836a0c9723",
+      "authenticode": "Valid",
+      "publisher": "CN=\"Light Speed Vision (Beijing) Co.,Ltd.\", O=\"Light Speed Vision (Beijing) Co.,Ltd.\", L=Beijing, S=Beijing, C=CN"
+    }
+  ],
+  "originalInf": {
+    "code": "0xE0000242",
+    "catalog": "QHY695Ax64.cat",
+    "signer": "Light Speed Vision (Beijing) Co.,Ltd.",
+    "signerScore": 251658240,
+    "sha256": "6265be23e13250a75ae86b504ff8a81e960915896dfef04241aa65432d1a27c6"
+  },
+  "originalInfInterpretation": "ERROR_AUTHENTICODE_TRUST_NOT_ESTABLISHED",
+  "alteredInf": {
+    "code": "0x800B0100",
+    "catalog": "QHY695Ax64.cat",
+    "signer": "",
+    "signerScore": 2147483648,
+    "sha256": "9001894e8b68392d65651726da7b1668e460443f7f04cffac85358b26f59033f"
+  },
+  "alteredInfInterpretation": "TRUST_E_NOSIGNATURE",
+  "deviceIds": [
+    "USB\\VID_1618&PID_6952",
+    "USB\\VID_1618&PID_6953"
+  ],
+  "matchingPresentDevices": 0,
+  "microsoftCatalog": [
+    {
+      "search": "QHY695A",
+      "status": 200,
+      "explicitNoResults": true,
+      "positiveControlPresent": false
+    },
+    {
+      "search": "USB\\VID_1618&PID_6952",
+      "status": 200,
+      "explicitNoResults": true,
+      "positiveControlPresent": false
+    },
+    {
+      "search": "USB\\VID_1618&PID_6953",
+      "status": 200,
+      "explicitNoResults": true,
+      "positiveControlPresent": false
+    },
+    {
+      "search": "KB5030219",
+      "status": 200,
+      "explicitNoResults": false,
+      "positiveControlPresent": true
+    }
+  ],
+  "windowsDriverInstalled": false,
+  "admissionRequested": false,
+  "pixInsightStarted": false
+}
