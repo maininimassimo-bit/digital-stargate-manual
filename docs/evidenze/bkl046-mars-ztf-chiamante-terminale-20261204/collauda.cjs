@@ -1,0 +1,153 @@
+"use strict";
+
+const assert=require("node:assert/strict");
+const crypto=require("node:crypto");
+const fs=require("node:fs");
+const context=require("node:vm").createContext({});
+const packaged=fs.readFileSync(require.resolve("./candidata-pjsr.js"),"utf8");
+require("node:vm").runInContext(packaged,context);
+const lib=context.MarsZtfComponents;
+const bindZtfPjsrAttempt=context.bindZtfPjsrAttempt;
+const sha=raw=>crypto.createHash("sha256").update(raw).digest("hex");
+const canon=value=>JSON.stringify(Object.fromEntries(Object.keys(value).sort().map(key=>[key,value[key]])));
+const subject=JSON.parse(fs.readFileSync(process.argv[2],"utf8"));
+const pin=Object.fromEntries(Object.entries(subject.fields).map(([field,row])=>[field,row.output.sha256]));
+const exactBundle="0cce69bd54cca1c27548999f1e7faa5df144c24246f6cfcf9687f519ddded9ad";
+assert.equal(sha(fs.readFileSync(require.resolve("./bundle-pjsr.js"))),exactBundle);
+
+function simulate(mode) {
+    const scope={subjectSha256:"4ed8b8d81306b071e700f0930575e7e0de1830f3b28c3963a3c4a3817c5a2994",
+        operation:"BKL046_MARS_ZTF_ORION_M20_PAIR_SPFC_MGC",request:"fixture",
+        reservation:"5e655438-47bd-4c89-b728-a9009e805bbb",session:1};
+    const plan={scope,nonce:"b".repeat(32),launchDescriptorSha256:sha("fixture"),endpoint:"fixture-endpoint",
+        gaiaCones:{},gaiaDatabasePaths:[],fields:{}};
+    for(const field of ["Orion","M20"])
+        plan.fields[field]={invocation:field+"-invocation",spfc:{field,inputFitsSha256:pin[field],
+            reference:{input:{sha256:pin[field]}},grayFilterName:"BKL046 ZTF r SVO Relative v1",deviceQECurveName:"Ideal QE curve"}};
+    const counters={opened:0,closed:0,calls:[],pipeSends:0};
+    const wire=[];
+    const make=(key,data=key)=>({objectId:key,sha256:sha(data),byteLength:data.length});
+    const result=data=>({...scope,...data});
+    const original = {...scope}; delete original.subjectSha256;
+    Object.assign(original,{descriptorSha256:plan.launchDescriptorSha256,nonce:plan.nonce,field:"Orion",invocation:plan.fields.Orion.invocation});
+    let channel=null, m20Start=null, proofHash=null, grantHash=null, treatmentPin=null;
+    const host={
+        ...lib,
+        captureGaia(){counters.calls.push("Gaia");return {cones:new Array(17)};},
+        captureSpfc(item){counters.calls.push("SPFC:"+item.field);return item;},
+        invokeModel(item){counters.calls.push("MGC:"+item.field);return {field:item.field};},
+        applyOrion(item){counters.calls.push("apply:"+item.field);return {artifact:make("treated")};},
+        openLocalPipe(endpoint) {
+            assert.equal(endpoint,plan.endpoint);
+            ++counters.opened;
+            channel={
+                send(raw) {
+                    const value=JSON.parse(raw);
+                    wire.push(raw);
+                    if (value.schema==="BKL046_ZTF_ORION_TREATMENT_CLAIM_V1") treatmentPin=value.treatmentSha256;
+                    ++counters.pipeSends;
+                },
+                receiveAcceptance() {
+                    if (wire.length===1) {
+                        const claim=JSON.parse(wire[0]);
+                        const raw=canon({...original,schema:"BKL046_ZTF_ORION_TREATMENT_PROOF_V1",
+                            claimSha256:sha(wire[0]),treatmentSha256:claim.treatmentSha256,
+                            treatmentBytes:claim.treatmentBytes,comparedPixels:9461760,wcsSamples:1089});
+                        proofHash=sha(raw);
+                        return raw;
+                    }
+                    const m20={...original,field:"M20",invocation:plan.fields.M20.invocation,sequence:2,
+                        orionProofSha256:proofHash,treatmentSha256:treatmentPin};
+                    if (wire.length===2) {
+                        const ack=JSON.parse(wire[1]); assert.equal(ack.proofSha256,proofHash);
+                        const raw=canon({...m20,schema:"BKL046_ZTF_M20_CONTINUATION_GRANT_V1"});
+                        grantHash=sha(raw);
+                        return raw;
+                    }
+                    if(wire.length===4) {
+                        const claim=JSON.parse(wire[3]);
+                        assert.equal(claim.schema,"BKL046_ZTF_M20_TERMINAL_CLAIM_V1");
+                        assert.equal(claim.continuationStartSha256,m20Start);
+                        assert.equal(claim.invocation,plan.fields.M20.invocation);
+                        const {operation,request,reservation,session,invocation,field,nonce,descriptorSha256,
+                            continuationStartSha256}=claim;
+                        return canon({operation,request,reservation,session,invocation,field,nonce,descriptorSha256,
+                            continuationStartSha256,schema:"BKL046_ZTF_M20_TERMINAL_RECEIPT_V1",
+                            claimSha256:mode==="badTerminalAck"?"0".repeat(64):sha(wire[3]),
+                            outcome:mode==="missingDiagnostic"?"INCONCLUSIVE_MISSING_DIAGNOSTIC":
+                                "NO_COVERAGE_EVIDENCE_READY_FOR_REVIEW"});
+                    }
+                    const ack=JSON.parse(wire[2]); assert.equal(ack.grantSha256,grantHash);
+                    const start=canon({...m20,grantSha256:grantHash,schema:"BKL046_ZTF_M20_CONTINUATION_START_V1"});
+                    m20Start=sha(start);
+                    return mode==="changedStart" ? start.replace(treatmentPin,"0".repeat(64)) : start;
+                },
+                close(){++counters.closed;if(mode==="closeAlsoFails")throw Error("CLOSE_EXCEPTION");}
+            };
+            return channel;
+        }
+    };
+    const parent={
+        assertCurrentAdmission(){return mode!=="held";},
+        assertPinnedInputs(){return mode!=="inputChanged";},
+        assertM20Continuation(binding,token){return mode!=="lostM20" && token.startSha256===m20Start;},
+        gaiaClass(){return null;},
+        attestGaia(_,observed){return result({catalogProfileVerified:true,queryCones:observed.cones.length,capture:make("gaia")});},
+        spfcHooks(){return {};},
+        attestSpfc(_,field,capture){
+            return result({field,stage:"POST_SPFC_BEFORE_MGC",activeFilter:capture.grayFilterName,activeQe:capture.deviceQECurveName,
+                verifiedDnMapping:true,effectiveResponseVerified:true,baseline:make(field+"base")});
+        },
+        attestIdentityExport(_,arg){return result({field:arg.field,stage:"POST_SPFC_BEFORE_MGC",source:arg.pin,
+            artifact:make(arg.field+"identity"),matchesEncoding:true});},
+        modelDescriptor(_,arg){return {field:arg.field,atlasSha256:arg.atlasSha256,step:{grayMARSFilter:arg.channel}};},
+        assertModelReference(){return mode!=="wrongModelReference";},
+        mgcHooks(){return {};},
+        attestModelAttempt(_,arg,raw){return result({field:raw.field,atlasSha256:arg.atlasSha256,channel:arg.channel,
+            source:arg.baseline,attempted:true,validModel:raw.field==="Orion",model:make("model"),treatmentPublished:false});},
+        orionWorkingCopy(){return {objects:{},hooks:{}};},
+        attestTreatment(_,arg,product){return result({field:arg.field,source:arg.baseline,artifact:product.artifact});},
+        assertOrionReadyForPublication(){return mode!=="orionUnheld";},
+        hashAscii:sha,
+        attestOrion(){return result({field:"Orion",sameOriginalCustody:true});},
+        collectM20(_,arg,token){
+            assert.equal(token.startSha256,m20Start);
+            if(mode==="closeAlsoFails") throw Error("ORIGINAL_TERMINAL_FAILURE");
+            const console=make("console"),after=make("m20-after",arg.baseline.objectId);
+            const bytes=({sha256,byteLength})=>({sha256,byteLength});
+            return {console,after,claim:{attempted:true,modelValid:mode==="falseAttempt",
+                treatmentPublished:false,unexpectedModelFile:false,startOrdinal:8,endOrdinal:9,
+                artifacts:{before:bytes(mode==="badCustody"?make("not-original"):arg.baseline),
+                    after:bytes(after),console:bytes(console)}}};
+        }
+    };
+    return {counters,execute:bindZtfPjsrAttempt(plan,host,parent)};
+}
+
+const ok=simulate("ok");
+assert.equal(ok.execute().m20,"NO_COVERAGE_EVIDENCE_COLLECTED_REVIEW_PENDING");
+assert.deepEqual(ok.counters.calls,["Gaia","SPFC:Orion","MGC:Orion","apply:Orion","SPFC:M20","MGC:M20"]);
+assert.deepEqual([ok.counters.opened,ok.counters.closed,ok.counters.pipeSends],[1,1,4]);
+assert.throws(ok.execute,/ZTF_PJSR_ATTEMPT_REPLAY/);
+const inconclusive=simulate("missingDiagnostic");
+assert.equal(inconclusive.execute().m20,"INCONCLUSIVE_OR_UNEXPECTED_RETAIN_EVIDENCE");
+assert.deepEqual([inconclusive.counters.opened,inconclusive.counters.closed,inconclusive.counters.pipeSends],[1,1,4]);
+const failures=[
+    ["held","ADMISSION_LOST",0],["inputChanged","INPUTS_UNVERIFIED",0],
+    ["wrongModelReference","MODEL_REFERENCE_DIFFERS",2],["orionUnheld","ORION_NOT_IN_CUSTODY",4],
+    ["changedStart","M20_START_DIFFERS",4],["lostM20","M20_CONTINUATION_LOST",4],
+    ["closeAlsoFails","ORIGINAL_TERMINAL_FAILURE",6],
+    ["badTerminalAck","M20_TERMINAL_JS_RECEIPT_DIFFERS",6],
+    ["badCustody","M20_CAPTURE_DIFFERS",6],["falseAttempt","M20_CAPTURE_DIFFERS",6]
+];
+for(const [mode,error,count] of failures){
+    const fixture=simulate(mode);
+    assert.throws(fixture.execute,new RegExp(error));
+    assert.equal(fixture.counters.calls.length,count);
+    assert.equal(fixture.counters.opened,fixture.counters.closed);
+    assert.throws(fixture.execute,/ZTF_PJSR_ATTEMPT_REPLAY/);
+}
+console.log(JSON.stringify({schema:"BKL046_MARS_ZTF_PJSR_DRIVER_FIXTURE_V1",
+    driverSha256:sha(fs.readFileSync(require.resolve("./chiamante.js"))), bundleSha256:exactBundle, combinedSha256:sha(packaged),
+    successfulSequence:ok.counters.calls,negativeCases:failures.map(row=>row[0]),
+    terminalClaimSentOnOriginalChannel:true,noDiagnosticRemainedInconclusive:true,realComponentSequenceAndProtocol:true,nativeHostSimulated:true,nativeExecutions:0,admissionRequested:false},null,2));
