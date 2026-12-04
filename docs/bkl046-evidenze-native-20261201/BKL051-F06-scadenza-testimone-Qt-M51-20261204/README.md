@@ -1,0 +1,7 @@
+# BKL-051 F06 M51 · Operazione e scadenza con testimone Qt
+
+Il collaudo grafico ha rilevato che il pacchetto M51 conteneva ancora l’identificativo dell’operazione storica in cinque componenti eseguibili. Il ricongelamento allinea launcher, passaggio di autorità, osservatore Python, controllo finestra e lettura console nell’operazione M51. Aggiorna i pin dei due script PowerShell e dei manifest. Il pacchetto finale mantiene le protezioni di ambito. L’autorità rimane il segnaposto non valido di revisione.
+
+La prova ha usato il registro R4 di laboratorio, un processo padre originale e un figlio Qt reale in sessione 2. Nel caso tempestivo è stata acquisita una finestra di 667 × 386 pixel, chiusa una sola volta e osservata l’uscita prima del rilascio. Nel caso tardivo, un offset applicato all’orologio monotono del solo gate ha simulato il ritardo dopo la cattura e la firma di prova. Il testimone era ancora vivo prima della pulizia, senza azioni di chiusura né rilascio. I tre record di R4 canonico coincidevano prima e dopo.
+
+Le 16 regressioni archiviate sono passate anche sulla candidata ricongelata. Lo ZIP della candidata e quello delle catture restano sul K fisico, riletti per impronta. Su GitHub sono pubblicati i riscontri e il codice. Il lettore e la finestra usano il banco Qt, con firme effimere. La verifica su PixInsight, il trust di produzione e l’ammissione R4 richiedono ancora le rispettive evidenze operative.
