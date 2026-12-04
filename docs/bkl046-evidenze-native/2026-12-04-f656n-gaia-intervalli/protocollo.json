@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_F656N_GAIA_CLEAN_INTERVAL_CROSSFIT_V1",
+  "calibration": "The two v702 pairs, block 2 of the real-DQ Gaia-cutout extractor. Clean-clean observations only. Group by Gaia ID, taking the worst residual score over calibration pairs. Pair and profile zero points use the extractor's independently chosen block 0.",
+  "test": "The two disjoint v708 exposure pairs. Replay the earlier real-DQ results exactly before scoring. Report observational results for clean-clean only.",
+  "fold": "SHA256 of the UTF-8 Gaia ID, first eight octets interpreted unsigned big endian, modulo five. Exclude the full fold of each test star from interval calibration. For stars absent from all calibration rows, also report a strict direct comparison to the full calibration.",
+  "methods": "Nominal 1.96 ERR propagations; scalar or log-floor calibrated at the finite-sample 0.95 rank. Compare empirical covered count, median and P90 half-width, and mean interval score per pair. Require at least 20 unique verified IDs per pair for interpretation, preserving low-count rows as diagnostics.",
+  "scope": "Diagnostic transfer of clean-star observational ratios. Cross-fitting is not a finite-sample coverage certificate because visits, neighborhoods, profiles and folds can be statistically dependent. No masked interval qualification or external NGC 6440 transfer."
+}
