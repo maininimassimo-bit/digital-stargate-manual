@@ -1,0 +1,1 @@
+SELECT TOP 100 obs_collection,instrument_name,obs_id,dataproduct_type,em_min,em_max,t_min,s_region,s_ra,s_dec FROM ivoa.ObsCore WHERE dataproduct_type IN ('spectrum','cube') AND s_ra BETWEEN 77.100 AND 77.235 AND s_dec BETWEEN -68.782 AND -68.732 AND em_min < 6.55E-7 AND em_max > 6.75E-7
