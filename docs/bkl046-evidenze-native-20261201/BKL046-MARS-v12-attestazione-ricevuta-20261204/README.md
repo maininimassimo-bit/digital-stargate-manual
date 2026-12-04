@@ -1,0 +1,7 @@
+# BKL-046 MARS v12 · Verifica della ricevuta SCM e della chiave pubblica
+
+Il verificatore lega la ricevuta di bootstrap alla candidata v12, alla revisione della configurazione, alla nuova istanza del servizio osservata indipendentemente in sessione 0 e ai tre originali R4. Il riscontro dell'osservatore deve arrivare con un'impronta da un canale autenticato. Vengono controllati boot, PID, numero di sequenza, istante di creazione, stato finale ed esiti SCM. Il controllo dei diritti richiede tutti i 60 rifiuti previsti per l'accesso in scrittura.
+
+I numeri a 64 bit del filesystem e gli istanti FILETIME sono verificati senza arrotondamento. La prova respinge una variazione di una singola unità oltre 2^53. La chiave pubblica Ed25519 deve corrispondere all'impronta prodotta dal bootstrap. Una firma su una sfida con scadenza, nonce e impronte del riscontro e della candidata verifica il possesso della chiave. Il chiamante operativo deve procurare la sfida autentica e conservarne lo stato di consumo.
+
+Due repliche collaudano 13 rifiuti della ricevuta e sei della prova di possesso, usando un osservatore simulato e una chiave effimera. Restano da osservare il commissioning effettivo, l'origine protetta dei byte, il token reale del servizio e la firma proveniente dal canale operativo. La verifica non conferisce mandati di recupero. Il collaudo non avvia il servizio o PixInsight e non scrive nel registro R4.
