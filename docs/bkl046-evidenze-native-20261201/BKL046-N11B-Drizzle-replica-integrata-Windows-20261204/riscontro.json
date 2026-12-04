@@ -1,0 +1,27 @@
+{
+  "schema": "BKL046_N11B_CUSTODY_TO_ARCHIVE_REPLICA_V1",
+  "cases": [
+    {
+      "case": "success",
+      "captureMembers": 6,
+      "closeSent": true,
+      "exitObserved": true,
+      "terminalLinkedToCapture": true
+    },
+    {
+      "case": "altered_log",
+      "refusal": "N11B_PJSR_LOG_DIGEST",
+      "closeSent": false
+    },
+    {
+      "case": "close_refused",
+      "refusal": "N11B_SEQUENCE_CLOSE_AUTHORITY",
+      "closeSent": false
+    }
+  ],
+  "realWinFormsAndWindowsHandles": true,
+  "numericAndAdmissionInputsSimulated": true,
+  "canonicalAdmission": false,
+  "nativePixInsightExecuted": false,
+  "scientificClosures": 0
+}
