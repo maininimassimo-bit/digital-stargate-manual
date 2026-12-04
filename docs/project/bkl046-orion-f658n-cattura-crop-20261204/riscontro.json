@@ -1,0 +1,92 @@
+{
+  "admissionRequested": false,
+  "comparison": {
+    "authorizesR4Action": false,
+    "contrasts": [
+      {
+        "observedPp": 1.04510237301718,
+        "phase": 0.0,
+        "referencePp": 1.04510237301718
+      },
+      {
+        "observedPp": -1.024644108059483,
+        "phase": 0.5,
+        "referencePp": -1.0246441080594648
+      }
+    ],
+    "dqSentinelsChecked": 8,
+    "maxDqSentinelDeviation": 0.0,
+    "mode": "REPLICA",
+    "nativeProvenanceEstablishedByThisTool": false,
+    "schema": "BKL046_ORION_F658N_CAPTURE_COMPARISON_V1",
+    "scientificClosures": 0
+  },
+  "logicalReferenceSize": [
+    55,
+    55
+  ],
+  "nativeExecutions": 0,
+  "physicalFixtureSize": [
+    33,
+    33
+  ],
+  "scenarios": [
+    {
+      "integrations": 0,
+      "remainingWindows": 0,
+      "scenario": "noReplicaFlag"
+    },
+    {
+      "integrations": 1,
+      "remainingWindows": 0,
+      "scenario": "outsideSample"
+    },
+    {
+      "integrations": 1,
+      "remainingWindows": 0,
+      "scenario": "wrongOrigin"
+    },
+    {
+      "integrations": 1,
+      "remainingWindows": 0,
+      "scenario": "wrongSize"
+    },
+    {
+      "integrations": 0,
+      "remainingWindows": 1,
+      "scenario": "foreignWindow"
+    },
+    {
+      "integrations": 0,
+      "remainingWindows": 0,
+      "scenario": "sourceEdited"
+    },
+    {
+      "integrations": 0,
+      "remainingWindows": 0,
+      "scenario": "sidecarEdited"
+    },
+    {
+      "integrations": 8,
+      "remainingWindows": 0,
+      "scenario": "sidecarEditedDuring"
+    },
+    {
+      "integrations": 0,
+      "remainingWindows": 0,
+      "scenario": "receiptCollision"
+    },
+    {
+      "integrations": 8,
+      "remainingWindows": 0,
+      "scenario": "success"
+    }
+  ],
+  "schema": "BKL046_ORION_F658N_CAPTURE_CROP_REPLICA_V1",
+  "sourceArchiveSha256": "cc8e8f5e3bdec4552ec7d4b29db5e3d49cce83787f319b1c9504932971c7351e",
+  "sourceDependencies": {
+    "cattura.js": "ee16807dc9d37661c14865cd568cefe0df729b3cf1a2bc2e096b7f9aea75debf",
+    "collauda.py": "acd22b0b8a5f4ca4415fad3455f9caee1874e531d987f5a4eba78a03f5169092"
+  },
+  "templateSha256": "53f9e22e35525a5e3a434cd43d8dbe6e928e77b7a6a2a0e826b3f868e54b8bf4"
+}

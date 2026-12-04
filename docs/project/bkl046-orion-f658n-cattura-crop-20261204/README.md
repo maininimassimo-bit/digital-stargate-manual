@@ -1,0 +1,7 @@
+# BKL-046 · Lettura delle uscite Drizzle di Orione a scala 1
+
+La griglia logica del riferimento ha 55 × 55 posizioni. Con scala 1 il ritaglio simulato della finestra PixInsight ha 33 × 33 campioni. La procedura converte e verifica solo gli indirizzi richiesti dal riferimento, invece di esigere che l'intera griglia logica entri nel ritaglio. La prova usa un centro fisico asimmetrico [16,15] per rivelare gli errori di orientamento. Il centro effettivo dovrà essere misurato dal testimone nativo. [Valutatore dei campioni](../bkl046-orion-f658n-valutatore-cattura-20261204/README.md)
+
+La prova riusa il corpo di cattura N11B e il collegamento al file sorgente. Verifica gli XISF e i file XDRZ montati prima e dopo le integrazioni simulate. Produce otto osservazioni accettate dal valutatore di Orione con entrambi i contrasti e tutti i controlli DQ attesi. Nove casi vengono respinti. Fra questi, indirizzi logici fuori dal ritaglio fisico, origine errata, finestra estranea, sorgente o sidecar alterati e sidecar modificato durante l'ultima integrazione. La collisione di ricevuta conserva il file già presente.
+
+Due esecuzioni su DSG-Shared hanno dato lo stesso esito. Le finestre e i valori sono fixture. Il corpo assemblato richiede il contesto esplicito di replica. Per operare in PixInsight occorre collegare il raccoglitore al ticket R4 e al testimone della stessa sessione e usare il centro misurato. [Rapporto](riscontro.json)
