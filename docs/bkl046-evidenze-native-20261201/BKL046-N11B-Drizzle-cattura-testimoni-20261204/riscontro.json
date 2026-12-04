@@ -1,0 +1,89 @@
+{
+  "admissionRequested": false,
+  "captureSha256": "ab9e6fdffcb8a3442ce18134a1db8a86e919812e43fe40e6089d44c80d02cc35",
+  "classification": {
+    "addressing": "detector",
+    "authorizesAdmission": false,
+    "dqCaptureSha256": "00a6637065a8007553b003c2ca087eb8cd2c6ddd08d2d82ba4c806707d5f70a7",
+    "establishesNativeProvenance": false,
+    "geometry": [
+      {
+        "matrixDirection": 1,
+        "phaseDetectorPixels": [
+          0.0,
+          0.0
+        ],
+        "referenceCenterOutputIndex": [
+          14.0,
+          17.0
+        ],
+        "scale": 1,
+        "translationOutputPixels": [
+          -2,
+          1
+        ]
+      },
+      {
+        "matrixDirection": 1,
+        "phaseDetectorPixels": [
+          -0.25,
+          -0.25
+        ],
+        "referenceCenterOutputIndex": [
+          35.5,
+          31.5
+        ],
+        "scale": 2,
+        "translationOutputPixels": [
+          3,
+          -1
+        ]
+      }
+    ],
+    "geometryCaptureSha256": "1ebab6d6d418dd69d0bd8c4b36e5d98928b7459087dd59d024009a421018cb95",
+    "minimumModelSeparation": 0.4999999999999948,
+    "schema": "BKL046_N11B_GEOMETRY_DQ_NUMERIC_V1",
+    "supportsDetectorCoordinateModel": true
+  },
+  "nativeExecutions": 0,
+  "packetRefusals": {
+    "changedBinding": "COMBINED_BINDING",
+    "externalPin": "COMBINED_RECEIPT_PIN",
+    "missingVariant": "DQ_CAPTURE_COUNT",
+    "nativeLabel": "COMBINED_RECEIPT_SCOPE",
+    "swappedDqFrames": "DQ_CAPTURE_GEOMETRY"
+  },
+  "scenarios": [
+    {
+      "calls": 0,
+      "scenario": "noReplicaFlag"
+    },
+    {
+      "calls": 0,
+      "scenario": "oldBuild"
+    },
+    {
+      "calls": 8,
+      "scenario": "lastWindowMissing"
+    },
+    {
+      "calls": 8,
+      "scenario": "lastIntegrationFailed"
+    },
+    {
+      "calls": 0,
+      "scenario": "existingReceipt"
+    },
+    {
+      "refused": true,
+      "scenario": "alteredDqSidecar"
+    },
+    {
+      "calls": 8,
+      "scenario": "success"
+    }
+  ],
+  "schema": "BKL046_N11B_COMBINED_WITNESS_REHEARSAL_V1",
+  "simulatedIntegrations": 8,
+  "stagedAssetCount": 10
+}
