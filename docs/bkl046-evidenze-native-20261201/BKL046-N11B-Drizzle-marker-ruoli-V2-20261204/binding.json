@@ -1,0 +1,68 @@
+{
+  "authorizesClose": false,
+  "nativeExecutions": 0,
+  "oldRealDuplicateCaptures": [
+    {
+      "batch": "a",
+      "physicalRows": 3,
+      "previousAccepted": true
+    },
+    {
+      "batch": "b",
+      "physicalRows": 3,
+      "previousAccepted": true
+    }
+  ],
+  "passed": true,
+  "refusals": [
+    {
+      "case": "duplicatedTranscript",
+      "refused": "N11B_VISUAL_TRANSCRIPT_ROLE_BINDING"
+    },
+    {
+      "case": "duplicatedPhysical",
+      "refused": "N11B_VISUAL_PHYSICAL_COUNT"
+    },
+    {
+      "case": "omittedDuplicateByOcr",
+      "refused": "N11B_VISUAL_PHYSICAL_COUNT"
+    },
+    {
+      "case": "missing",
+      "refused": "N11B_VISUAL_PHYSICAL_COUNT"
+    },
+    {
+      "case": "reversed",
+      "refused": "N11B_VISUAL_ROLE_ORDER"
+    },
+    {
+      "case": "wrongDigits",
+      "refused": "N11B_VISUAL_ROLE_ORDER"
+    },
+    {
+      "case": "unreadable",
+      "refused": "N11B_VISUAL_UNREADABLE_ROW"
+    },
+    {
+      "case": "foreignWindow",
+      "refused": "N11B_VISUAL_CAPTURE_BINDING"
+    },
+    {
+      "case": "foreignFrame",
+      "refused": "N11B_VISUAL_CAPTURE_BINDING"
+    },
+    {
+      "case": "swappedTranscriptRoles",
+      "refused": "N11B_VISUAL_TRANSCRIPT_ROLE_BINDING"
+    },
+    {
+      "case": "afterCaptureChange",
+      "refused": "N11B_CONSOLE_CHANGED_BEFORE_CLOSE"
+    },
+    {
+      "case": "receiptChanged",
+      "refused": "N11B_CONSOLE_RECEIPT_PIN"
+    }
+  ],
+  "schema": "BKL046_N11B_VISUAL_ROWS_V2_REVIEW_FIXTURES"
+}
