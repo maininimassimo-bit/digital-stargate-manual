@@ -1,0 +1,1304 @@
+{
+  "schema": "BKL046_ORION_ACS_LEAVE_ONE_OUT_REGISTRATION_V1",
+  "evidencePins": {
+    "source": "b6d860893b40798b3c7df6f3f221aaab77a42a112c4902e94f5bc538eb94bcda",
+    "priorResult": "a27d6cd514df7d2719c82c51b538bb957d839467a1deaffa1340fca6d9fc5ccf",
+    "ingress": "6075638070aa9459e4ad8d7e12c59a6c071d78cd49c693638631b28cca774602"
+  },
+  "reference": "external WCS plus measured earlier and later centroids",
+  "regression": "componentwise median using the other sources in the same pair",
+  "aperture": "direct later detector with same background and PAM, moving center only",
+  "drizzleExecutions": 0,
+  "nativeExecutions": 0,
+  "scientificClosures": 0,
+  "pairs": {
+    "short": {
+      "roots": [
+        "j8mf01esq",
+        "j8mf01euq"
+      ],
+      "translationEstimateArcsec": [
+        -0.002049952293424376,
+        -0.00040925110032806835
+      ],
+      "summary": {
+        "count": 17,
+        "nominalOffsetArcsec": [
+          0.0005822022130822006,
+          0.0036752312310570807,
+          0.005504550030123108,
+          0.010010096447254386
+        ],
+        "leaveOneOutOffsetArcsec": [
+          0.0011065600999720182,
+          0.0027196414205974875,
+          0.006398950823662835,
+          0.008562990413904027
+        ],
+        "leaveOneOutReduced": 11,
+        "reportedQuantiles": [
+          0,
+          0.5,
+          0.9,
+          1
+        ],
+        "aperture": {
+          "0.1": {
+            "completeThreeCenters": 17,
+            "omissions": {},
+            "observedNominalAbsPercent": [
+              0.022208638863441266,
+              0.2657769181398595,
+              0.8853035953882405,
+              2.2451370770499413
+            ],
+            "observedRegisteredAbsPercent": [
+              0.009739265006591946,
+              0.18046446091255497,
+              1.156171756014657,
+              1.8864166110543201
+            ],
+            "maxQuadratureDifferencePp": 0.06480638097793312,
+            "reducedAbsoluteEffect": 10
+          },
+          "0.25": {
+            "completeThreeCenters": 17,
+            "omissions": {},
+            "observedNominalAbsPercent": [
+              0.005981959655054769,
+              0.11986721480023999,
+              1.1174542615987118,
+              1.6176788797524377
+            ],
+            "observedRegisteredAbsPercent": [
+              0.002102072806164923,
+              0.0979938007765746,
+              0.9826071155644158,
+              2.3698934981116637
+            ],
+            "maxQuadratureDifferencePp": 0.007754369509993531,
+            "reducedAbsoluteEffect": 10
+          }
+        }
+      },
+      "rows": [
+        {
+          "anchorExtension": 1,
+          "anchorX": 1085,
+          "anchorY": 222,
+          "chipEarlier": 2,
+          "chipLater": 2,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.79365641617865,
+            -5.4334295026805055
+          ],
+          "positionLaterNativeDeg": [
+            83.79365609894765,
+            -5.433430176473292
+          ],
+          "positionEarlierIcrsDeg": [
+            83.79365035093366,
+            -5.4334242805776265
+          ],
+          "positionLaterIcrsDeg": [
+            83.79365003370269,
+            -5.433424954370431
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.028738671791868377,
+          "measuredEastNorthArcsec": [
+            -0.001136900415552738,
+            -0.002425654032772606
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            -0.0022345035259053094,
+            -0.00016895385497996406
+          ],
+          "nominalErrorArcsec": 0.0026788691417968095,
+          "leaveOneOutErrorArcsec": 0.0025094678086133486,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": 0.0771031445107262,
+              "registeredChangePercent": 0.14018838458711436,
+              "quadratureDifferencePp": 0.024710376123771027
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": 0.11986721480023999,
+              "registeredChangePercent": 0.09281577911175454,
+              "quadratureDifferencePp": 0.0009225391163214525
+            }
+          ]
+        },
+        {
+          "anchorExtension": 1,
+          "anchorX": 184,
+          "anchorY": 1221,
+          "chipEarlier": 2,
+          "chipLater": 2,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.8074107129328,
+            -5.422170011687136
+          ],
+          "positionLaterNativeDeg": [
+            83.8074079821367,
+            -5.422169427754986
+          ],
+          "positionEarlierIcrsDeg": [
+            83.80740464695202,
+            -5.422164788837692
+          ],
+          "positionLaterIcrsDeg": [
+            83.80740191615591,
+            -5.422164204905691
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.02874273142732724,
+          "measuredEastNorthArcsec": [
+            -0.0097868774823334,
+            0.0021021557173401336
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            -0.001619066378242069,
+            -0.00046916004866366515
+          ],
+          "nominalErrorArcsec": 0.010010096447254386,
+          "leaveOneOutErrorArcsec": 0.008562990413904027,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": -2.2451370770499413,
+              "registeredChangePercent": -1.8864166110543201,
+              "quadratureDifferencePp": 0.031037260943955758
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": -1.52664736420689,
+              "registeredChangePercent": -1.267996230796986,
+              "quadratureDifferencePp": 0.007754369509993531
+            }
+          ]
+        },
+        {
+          "anchorExtension": 1,
+          "anchorX": 1885,
+          "anchorY": 1644,
+          "chipEarlier": 2,
+          "chipLater": 2,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.78552059008287,
+            -5.411545307110806
+          ],
+          "positionLaterNativeDeg": [
+            83.78552161492654,
+            -5.4115452714899375
+          ],
+          "positionEarlierIcrsDeg": [
+            83.78551452370932,
+            -5.411540085449672
+          ],
+          "positionLaterIcrsDeg": [
+            83.78551554855298,
+            -5.411540049828747
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.028741287159811592,
+          "measuredEastNorthArcsec": [
+            0.003672993331974113,
+            0.00012823512427043927
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            -0.0022345035259053094,
+            -0.00046916004866366515
+          ],
+          "nominalErrorArcsec": 0.0036752312310570807,
+          "leaveOneOutErrorArcsec": 0.005937625844839596,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.10680745927111879,
+              "registeredChangePercent": -0.24438584234635075,
+              "quadratureDifferencePp": 0.012031633886622206
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": 0.01402227437754533,
+              "registeredChangePercent": 0.04509592878016999,
+              "quadratureDifferencePp": 0.0018958612045372192
+            }
+          ]
+        },
+        {
+          "anchorExtension": 1,
+          "anchorX": 2778,
+          "anchorY": 1925,
+          "chipEarlier": 2,
+          "chipLater": 2,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.77387661025284,
+            -5.405141234052285
+          ],
+          "positionLaterNativeDeg": [
+            83.7738757535941,
+            -5.405141919902412
+          ],
+          "positionEarlierIcrsDeg": [
+            83.77387054362882,
+            -5.405136013023557
+          ],
+          "positionLaterIcrsDeg": [
+            83.77386968697013,
+            -5.405136698873731
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.028740651349179983,
+          "measuredEastNorthArcsec": [
+            -0.0030702585818199513,
+            -0.0024690604641809865
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            -0.001619066378242069,
+            -0.00016895385497996406
+          ],
+          "nominalErrorArcsec": 0.003939891827068943,
+          "leaveOneOutErrorArcsec": 0.0027196414205974875,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.022208638863441266,
+              "registeredChangePercent": 0.03019558181280857,
+              "quadratureDifferencePp": 0.012590879375373731
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": 0.04765499664374229,
+              "registeredChangePercent": 0.04061349509383305,
+              "quadratureDifferencePp": 0.0010453927508535799
+            }
+          ]
+        },
+        {
+          "anchorExtension": 1,
+          "anchorX": 4007,
+          "anchorY": 1838,
+          "chipEarlier": 2,
+          "chipLater": 2,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.75670830085478,
+            -5.402824419247949
+          ],
+          "positionLaterNativeDeg": [
+            83.75670742591672,
+            -5.402823849655906
+          ],
+          "positionEarlierIcrsDeg": [
+            83.75670223425172,
+            -5.4028191991520575
+          ],
+          "positionLaterIcrsDeg": [
+            83.75670135931364,
+            -5.402818629560062
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.028738461344840528,
+          "measuredEastNorthArcsec": [
+            -0.0031357835246121394,
+            0.002050531351252737
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            -0.001619066378242069,
+            -0.00046916004866366515
+          ],
+          "nominalErrorArcsec": 0.0037467075594683616,
+          "leaveOneOutErrorArcsec": 0.002940965152147008,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.2657769181398595,
+              "registeredChangePercent": -0.18046446091255497,
+              "quadratureDifferencePp": 0.028824813586680875
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.01952655964554406,
+              "registeredChangePercent": -0.01587007510501781,
+              "quadratureDifferencePp": 0.0013871553728672659
+            }
+          ]
+        },
+        {
+          "anchorExtension": 2,
+          "anchorX": 2265,
+          "anchorY": 298,
+          "chipEarlier": 1,
+          "chipLater": 1,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.78179050667349,
+            -5.400162629005502
+          ],
+          "positionLaterNativeDeg": [
+            83.78178949141174,
+            -5.400162375594057
+          ],
+          "positionEarlierIcrsDeg": [
+            83.78178443970843,
+            -5.400157407546931
+          ],
+          "positionLaterIcrsDeg": [
+            83.78178342444669,
+            -5.400157154135542
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.02874272316522511,
+          "measuredEastNorthArcsec": [
+            -0.003638720514393098,
+            0.0009122812014834379
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            -0.001619066378242069,
+            -0.00046916004866366515
+          ],
+          "nominalErrorArcsec": 0.0037513389753367895,
+          "leaveOneOutErrorArcsec": 0.0024469129594504565,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.33628403313294974,
+              "registeredChangePercent": -0.25311594153750727,
+              "quadratureDifferencePp": 0.028998001137214846
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.18274320478675055,
+              "registeredChangePercent": -0.12159444697590338,
+              "quadratureDifferencePp": 0.00026153205578971495
+            }
+          ]
+        },
+        {
+          "anchorExtension": 2,
+          "anchorX": 2887,
+          "anchorY": 477,
+          "chipEarlier": 1,
+          "chipLater": 1,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.77366543589253,
+            -5.395923774421278
+          ],
+          "positionLaterNativeDeg": [
+            83.77366540344565,
+            -5.3959236159574475
+          ],
+          "positionEarlierIcrsDeg": [
+            83.77365936876515,
+            -5.39591855340402
+          ],
+          "positionLaterIcrsDeg": [
+            83.77365933631826,
+            -5.395918394940192
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.028742239323210725,
+          "measuredEastNorthArcsec": [
+            -0.00011629111444043712,
+            0.0005704697954338381
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            -0.0022345035259053094,
+            -0.00046916004866366515
+          ],
+          "nominalErrorArcsec": 0.0005822022130822006,
+          "leaveOneOutErrorArcsec": 0.0023595876802776946,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.055739417135924896,
+              "registeredChangePercent": -0.16869892890267746,
+              "quadratureDifferencePp": 0.005686026476803274
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": 0.02490116994455782,
+              "registeredChangePercent": 0.16837341008262285,
+              "quadratureDifferencePp": 0.0016565707303906052
+            }
+          ]
+        },
+        {
+          "anchorExtension": 2,
+          "anchorX": 3204,
+          "anchorY": 181,
+          "chipEarlier": 1,
+          "chipLater": 1,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.76874930814847,
+            -5.399041372228904
+          ],
+          "positionLaterNativeDeg": [
+            83.76874914015761,
+            -5.399041158350139
+          ],
+          "positionEarlierIcrsDeg": [
+            83.76874324123429,
+            -5.399036151478717
+          ],
+          "positionLaterIcrsDeg": [
+            83.76874307324343,
+            -5.399035937599962
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.02874094793367793,
+          "measuredEastNorthArcsec": [
+            -0.000602084069732984,
+            0.0007699635543332109
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            -0.0022345035259053094,
+            -0.00046916004866366515
+          ],
+          "nominalErrorArcsec": 0.0009774196075386726,
+          "leaveOneOutErrorArcsec": 0.002049444117219654,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.07905708350804952,
+              "registeredChangePercent": -0.13129996151090007,
+              "quadratureDifferencePp": 0.01944954644469421
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.005981959655054769,
+              "registeredChangePercent": -0.008226032541569506,
+              "quadratureDifferencePp": 0.0010653901694190893
+            }
+          ]
+        },
+        {
+          "anchorExtension": 2,
+          "anchorX": 42,
+          "anchorY": 954,
+          "chipEarlier": 1,
+          "chipLater": 1,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.81229036055899,
+            -5.397925543384348
+          ],
+          "positionLaterNativeDeg": [
+            83.81229131673801,
+            -5.397926776300748
+          ],
+          "positionEarlierIcrsDeg": [
+            83.81228429320868,
+            -5.397920320270115
+          ],
+          "positionLaterIcrsDeg": [
+            83.81228524938776,
+            -5.397921553186465
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.0287477266723593,
+          "measuredEastNorthArcsec": [
+            0.003426979392309593,
+            -0.004438499044719944
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            -0.0022345035259053094,
+            -0.00016895385497996406
+          ],
+          "nominalErrorArcsec": 0.005607536184730085,
+          "leaveOneOutErrorArcsec": 0.007090938291897691,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": -1.0126838709266117,
+              "registeredChangePercent": -1.4492502503774207,
+              "quadratureDifferencePp": 0.034184888687671666
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": -1.6176788797524377,
+              "registeredChangePercent": -2.3698934981116637,
+              "quadratureDifferencePp": 0.002064168814985834
+            }
+          ]
+        },
+        {
+          "anchorExtension": 2,
+          "anchorX": 428,
+          "anchorY": 884,
+          "chipEarlier": 1,
+          "chipLater": 1,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.80718923063812,
+            -5.3976957289294605
+          ],
+          "positionLaterNativeDeg": [
+            83.80718889911796,
+            -5.397695875893071
+          ],
+          "positionEarlierIcrsDeg": [
+            83.80718316331917,
+            -5.397690506092036
+          ],
+          "positionLaterIcrsDeg": [
+            83.80718283179903,
+            -5.3976906530556645
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.028746996104598955,
+          "measuredEastNorthArcsec": [
+            -0.0011881804630597618,
+            -0.000529068996999262
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            -0.0022345035259053094,
+            -0.00016895385497996406
+          ],
+          "nominalErrorArcsec": 0.0013006485588097046,
+          "leaveOneOutErrorArcsec": 0.0011065600999720182,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.05929341948573974,
+              "registeredChangePercent": -0.009739265006591946,
+              "quadratureDifferencePp": 0.03173050275800948
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": 0.20987327206376527,
+              "registeredChangePercent": -0.2175090158966997,
+              "quadratureDifferencePp": 0.001792603912242896
+            }
+          ]
+        },
+        {
+          "anchorExtension": 2,
+          "anchorX": 553,
+          "anchorY": 829,
+          "chipEarlier": 1,
+          "chipLater": 1,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.80547614689817,
+            -5.398060377661384
+          ],
+          "positionLaterNativeDeg": [
+            83.80547619896963,
+            -5.39806147633482
+          ],
+          "positionEarlierIcrsDeg": [
+            83.80547007961393,
+            -5.3980551549169284
+          ],
+          "positionLaterIcrsDeg": [
+            83.80547013168545,
+            -5.398056253590361
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.028746673179505564,
+          "measuredEastNorthArcsec": [
+            0.00018662589748576666,
+            -0.003955224364522816
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            -0.0022345035259053094,
+            -0.00016895385497996406
+          ],
+          "nominalErrorArcsec": 0.003959624859390918,
+          "leaveOneOutErrorArcsec": 0.0044941865133335205,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.7506073952880055,
+              "registeredChangePercent": -0.6908106114925205,
+              "quadratureDifferencePp": 0.00479341688167656
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.5323014385408942,
+              "registeredChangePercent": -0.3028485892443755,
+              "quadratureDifferencePp": 0.001468242096558381
+            }
+          ]
+        },
+        {
+          "anchorExtension": 2,
+          "anchorX": 2240,
+          "anchorY": 615,
+          "chipEarlier": 1,
+          "chipLater": 1,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.7827047797545,
+            -5.395942505894798
+          ],
+          "positionLaterNativeDeg": [
+            83.7827042077887,
+            -5.395942970460798
+          ],
+          "positionEarlierIcrsDeg": [
+            83.78269871255036,
+            -5.395937284386575
+          ],
+          "positionLaterIcrsDeg": [
+            83.78269814058457,
+            -5.3959377489526075
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.028743602882972927,
+          "measuredEastNorthArcsec": [
+            -0.002049952293424376,
+            -0.0016724376045118869
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            -0.0018036176107230025,
+            -0.00016895385497996406
+          ],
+          "nominalErrorArcsec": 0.002645628878333351,
+          "leaveOneOutErrorArcsec": 0.0015235301599147676,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.1709106463697596,
+              "registeredChangePercent": -0.0450900930777709,
+              "quadratureDifferencePp": 0.022442837227398815
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": 0.18296144887215426,
+              "registeredChangePercent": 0.013011644679661316,
+              "quadratureDifferencePp": 0.004877649835277609
+            }
+          ]
+        },
+        {
+          "anchorExtension": 2,
+          "anchorX": 1349,
+          "anchorY": 1203,
+          "chipEarlier": 1,
+          "chipLater": 1,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.79562377330497,
+            -5.390695546693556
+          ],
+          "positionLaterNativeDeg": [
+            83.79562270583999,
+            -5.390696619347022
+          ],
+          "positionEarlierIcrsDeg": [
+            83.79561770570221,
+            -5.390690324483875
+          ],
+          "positionLaterIcrsDeg": [
+            83.7956166382373,
+            -5.390691397137397
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.028746477306621287,
+          "measuredEastNorthArcsec": [
+            -0.003825877766157836,
+            -0.0038615524812785763
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            -0.001619066378242069,
+            -0.00016895385497996406
+          ],
+          "nominalErrorArcsec": 0.0054358925937184575,
+          "leaveOneOutErrorArcsec": 0.0043017788546766,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.8003834116959929,
+              "registeredChangePercent": -0.6814210061242831,
+              "quadratureDifferencePp": 0.01833500305817859
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.8446588598599258,
+              "registeredChangePercent": -0.7923477054093686,
+              "quadratureDifferencePp": 0.006555815139019927
+            }
+          ]
+        },
+        {
+          "anchorExtension": 2,
+          "anchorX": 621,
+          "anchorY": 1921,
+          "chipEarlier": 1,
+          "chipLater": 1,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.80626201668585,
+            -5.383433342998943
+          ],
+          "positionLaterNativeDeg": [
+            83.80626284731457,
+            -5.383433456679804
+          ],
+          "positionEarlierIcrsDeg": [
+            83.80625594859397,
+            -5.383428120211838
+          ],
+          "positionLaterIcrsDeg": [
+            83.8062567792227,
+            -5.383428233892654
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.028749359601801902,
+          "measuredEastNorthArcsec": [
+            0.0029770737556793574,
+            -0.00040925110032806835
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            -0.0022345035259053094,
+            -0.00022886280331556086
+          ],
+          "nominalErrorArcsec": 0.003005071469924899,
+          "leaveOneOutErrorArcsec": 0.0052146984081286405,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.500143970720901,
+              "registeredChangePercent": -0.9607860931061474,
+              "quadratureDifferencePp": 0.03060314423835031
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.2609012521981424,
+              "registeredChangePercent": -0.565110643069322,
+              "quadratureDifferencePp": 0.006739445834669233
+            }
+          ]
+        },
+        {
+          "anchorExtension": 2,
+          "anchorX": 1234,
+          "anchorY": 1879,
+          "chipEarlier": 1,
+          "chipLater": 1,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.79821220493899,
+            -5.382109458240317
+          ],
+          "positionLaterNativeDeg": [
+            83.79821153000375,
+            -5.38210975230131
+          ],
+          "positionEarlierIcrsDeg": [
+            83.79820613684377,
+            -5.382104235890123
+          ],
+          "positionLaterIcrsDeg": [
+            83.79820546190855,
+            -5.382104529951151
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.0287483758959962,
+          "measuredEastNorthArcsec": [
+            -0.0024190547583862435,
+            -0.0010586195780036731
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            -0.001619066378242069,
+            -0.00016895385497996406
+          ],
+          "nominalErrorArcsec": 0.0026405494346484057,
+          "leaveOneOutErrorArcsec": 0.0011964474541918365,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.31769589511503327,
+              "registeredChangePercent": -0.10257554052589546,
+              "quadratureDifferencePp": 0.06480638097793312
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.0131867518373463,
+              "registeredChangePercent": -0.06936566472829364,
+              "quadratureDifferencePp": 0.006852351582997684
+            }
+          ]
+        },
+        {
+          "anchorExtension": 2,
+          "anchorX": 3836,
+          "anchorY": 1665,
+          "chipEarlier": 1,
+          "chipLater": 1,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.76288673429423,
+            -5.377176214653817
+          ],
+          "positionLaterNativeDeg": [
+            83.7628859163059,
+            -5.377176194836207
+          ],
+          "positionEarlierIcrsDeg": [
+            83.76288066623185,
+            -5.377170994222166
+          ],
+          "positionLaterIcrsDeg": [
+            83.76287984824353,
+            -5.377170974404602
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.02874390393239338,
+          "measuredEastNorthArcsec": [
+            -0.0029317991742718883,
+            7.134339036814025e-05
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            -0.001619066378242069,
+            -0.00046916004866366515
+          ],
+          "nominalErrorArcsec": 0.0029326671015955878,
+          "leaveOneOutErrorArcsec": 0.001419651867393906,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.17165158504173217,
+              "registeredChangePercent": -0.09946776608719121,
+              "quadratureDifferencePp": 0.020325614109384382
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.008151182256144196,
+              "registeredChangePercent": -0.002102072806164923,
+              "quadratureDifferencePp": 0.0007412551524921263
+            }
+          ]
+        },
+        {
+          "anchorExtension": 2,
+          "anchorX": 3554,
+          "anchorY": 2009,
+          "chipEarlier": 1,
+          "chipLater": 1,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.76737610496984,
+            -5.373440656239837
+          ],
+          "positionLaterNativeDeg": [
+            83.76737528978752,
+            -5.373439633960954
+          ],
+          "positionEarlierIcrsDeg": [
+            83.7673700366642,
+            -5.373435435564256
+          ],
+          "positionLaterIcrsDeg": [
+            83.76736922148183,
+            -5.373434413285417
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.028745238757880966,
+          "measuredEastNorthArcsec": [
+            -0.002921760000230892,
+            0.0036802039760799564
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            -0.001619066378242069,
+            -0.00046916004866366515
+          ],
+          "nominalErrorArcsec": 0.004698998039440646,
+          "leaveOneOutErrorArcsec": 0.0043490496035520935,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.653201012835658,
+              "registeredChangePercent": -0.6298939193129072,
+              "quadratureDifferencePp": 0.01045402196883094
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": 0.09801012899544048,
+              "registeredChangePercent": 0.0979938007765746,
+              "quadratureDifferencePp": 0.0026906783735292095
+            }
+          ]
+        }
+      ]
+    },
+    "long": {
+      "roots": [
+        "j8oc01svq",
+        "j8oc01sxq"
+      ],
+      "translationEstimateArcsec": [
+        0.007185823103227485,
+        0.004271699581072903
+      ],
+      "summary": {
+        "count": 5,
+        "nominalOffsetArcsec": [
+          0.007111334981626765,
+          0.009381218087550477,
+          0.011676679509675332,
+          0.012385372009312192
+        ],
+        "leaveOneOutOffsetArcsec": [
+          0.0018628360664851849,
+          0.0021757121547372506,
+          0.005441628306173796,
+          0.005512984237121881
+        ],
+        "leaveOneOutReduced": 5,
+        "reportedQuantiles": [
+          0,
+          0.5,
+          0.9,
+          1
+        ],
+        "aperture": {
+          "0.1": {
+            "completeThreeCenters": 5,
+            "omissions": {},
+            "observedNominalAbsPercent": [
+              0.07303361965300681,
+              1.5226453223952885,
+              2.006299738805064,
+              2.1578165298031915
+            ],
+            "observedRegisteredAbsPercent": [
+              0.07011615154807194,
+              0.1770163305042316,
+              0.4306054068157561,
+              0.5676387979780095
+            ],
+            "maxQuadratureDifferencePp": 0.031536368713924734,
+            "reducedAbsoluteEffect": 5
+          },
+          "0.25": {
+            "completeThreeCenters": 5,
+            "omissions": {},
+            "observedNominalAbsPercent": [
+              0.08361172747189949,
+              0.637346076349643,
+              1.7736380609456837,
+              2.1169339745679694
+            ],
+            "observedRegisteredAbsPercent": [
+              0.04655977907326303,
+              0.17356245995363562,
+              0.4958077960053209,
+              0.5825286804075014
+            ],
+            "maxQuadratureDifferencePp": 0.008591318495176914,
+            "reducedAbsoluteEffect": 5
+          }
+        }
+      },
+      "rows": [
+        {
+          "anchorExtension": 2,
+          "anchorX": 1344,
+          "anchorY": 166,
+          "chipEarlier": 2,
+          "chipLater": 2,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.79393958034936,
+            -5.404633233096623
+          ],
+          "positionLaterNativeDeg": [
+            83.79394188271145,
+            -5.4046320465134015
+          ],
+          "positionEarlierIcrsDeg": [
+            83.79393351352452,
+            -5.404628010978373
+          ],
+          "positionLaterIcrsDeg": [
+            83.79393581588653,
+            -5.404626824395026
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.028743774858580134,
+          "measuredEastNorthArcsec": [
+            0.008251655792811322,
+            0.004271699581072903
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            0.006506611463959739,
+            0.005053348436850964
+          ],
+          "nominalErrorArcsec": 0.009291783574186481,
+          "leaveOneOutErrorArcsec": 0.0019121074215468772,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": -1.779024552307873,
+              "registeredChangePercent": -0.1770163305042316,
+              "quadratureDifferencePp": 0.031536368713924734
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": 0.637346076349643,
+              "registeredChangePercent": 0.04655977907326303,
+              "quadratureDifferencePp": 0.0018353301771245611
+            }
+          ]
+        },
+        {
+          "anchorExtension": 2,
+          "anchorX": 2240,
+          "anchorY": 615,
+          "chipEarlier": 2,
+          "chipLater": 2,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.78270192545462,
+            -5.395942905825633
+          ],
+          "positionLaterNativeDeg": [
+            83.78270355138189,
+            -5.3959417736470305
+          ],
+          "positionEarlierIcrsDeg": [
+            83.7826958582505,
+            -5.395937684317565
+          ],
+          "positionLaterIcrsDeg": [
+            83.78269748417769,
+            -5.395936552138874
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.028743602370980916,
+          "measuredEastNorthArcsec": [
+            0.005827399824691993,
+            0.004075842962336458
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            0.007718739448019403,
+            0.005151276746219187
+          ],
+          "nominalErrorArcsec": 0.007111334981626765,
+          "leaveOneOutErrorArcsec": 0.0021757121547372506,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": 0.07303361965300681,
+              "registeredChangePercent": -0.07011615154807194,
+              "quadratureDifferencePp": 0.004700448335115404
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.5815578206760263,
+              "registeredChangePercent": 0.17356245995363562,
+              "quadratureDifferencePp": 0.0067430371720966775
+            }
+          ]
+        },
+        {
+          "anchorExtension": 2,
+          "anchorX": 3580,
+          "anchorY": 585,
+          "chipEarlier": 2,
+          "chipLater": 2,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.76434605728073,
+            -5.392448757983398
+          ],
+          "positionLaterNativeDeg": [
+            83.76434932672522,
+            -5.392447643820299
+          ],
+          "positionEarlierIcrsDeg": [
+            83.76433999004306,
+            -5.3924435374724515
+          ],
+          "positionLaterIcrsDeg": [
+            83.76434325948746,
+            -5.392442423309176
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.02874144073475843,
+          "measuredEastNorthArcsec": [
+            0.011717910397552158,
+            0.004010987120147886
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            0.006506611463959739,
+            0.005151276746219187
+          ],
+          "nominalErrorArcsec": 0.012385372009312192,
+          "leaveOneOutErrorArcsec": 0.00533459440975167,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": -1.5226453223952885,
+              "registeredChangePercent": -0.1760582473191108,
+              "quadratureDifferencePp": 0.017607472484593156
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": -0.08361172747189949,
+              "registeredChangePercent": 0.05001374478315057,
+              "quadratureDifferencePp": 0.0003716144749588146
+            }
+          ]
+        },
+        {
+          "anchorExtension": 2,
+          "anchorX": 1349,
+          "anchorY": 1203,
+          "chipEarlier": 2,
+          "chipLater": 2,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.79562083427636,
+            -5.39069774131919
+          ],
+          "positionLaterNativeDeg": [
+            83.79562283920566,
+            -5.39069606608199
+          ],
+          "positionEarlierIcrsDeg": [
+            83.79561476667376,
+            -5.390692519109668
+          ],
+          "positionLaterIcrsDeg": [
+            83.79561677160295,
+            -5.390690843872358
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.028746476491435958,
+          "measuredEastNorthArcsec": [
+            0.007185823103227485,
+            0.006030853911365472
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            0.007039527808751658,
+            0.00417377127170468
+          ],
+          "nominalErrorArcsec": 0.009381218087550477,
+          "leaveOneOutErrorArcsec": 0.0018628360664851849,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": 0.36501944795843677,
+              "registeredChangePercent": 0.22505532007237594,
+              "quadratureDifferencePp": 0.018839640580181616
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": 1.258694190512255,
+              "registeredChangePercent": 0.3657264694020501,
+              "quadratureDifferencePp": 0.008591318495176914
+            }
+          ]
+        },
+        {
+          "anchorExtension": 2,
+          "anchorX": 621,
+          "anchorY": 1921,
+          "chipEarlier": 1,
+          "chipLater": 1,
+          "frameEarlier": "fk5",
+          "frameLater": "fk5",
+          "positionEarlierNativeDeg": [
+            83.80626227808622,
+            -5.383433483902745
+          ],
+          "positionLaterNativeDeg": [
+            83.80626377465165,
+            -5.383430939872971
+          ],
+          "positionEarlierIcrsDeg": [
+            83.80625620999434,
+            -5.383428261115625
+          ],
+          "positionLaterIcrsDeg": [
+            83.80625770655963,
+            -5.383425717085771
+          ],
+          "earlierErrorIfNativeCoordinatesTreatedAsIcrsArcsec": 0.028749359635430363,
+          "measuredEastNorthArcsec": [
+            0.005363871459843112,
+            0.009158507173924505
+          ],
+          "leaveOneOutCorrectionArcsec": [
+            0.007718739448019403,
+            0.00417377127170468
+          ],
+          "nominalErrorArcsec": 0.010613640760220044,
+          "leaveOneOutErrorArcsec": 0.005512984237121881,
+          "aperture": [
+            {
+              "radiusArcsec": 0.1,
+              "support": "COMPLETE",
+              "nominalChangePercent": -2.1578165298031915,
+              "registeredChangePercent": -0.5676387979780095,
+              "quadratureDifferencePp": 0.024839999140446878
+            },
+            {
+              "radiusArcsec": 0.25,
+              "support": "COMPLETE",
+              "nominalChangePercent": -2.1169339745679694,
+              "registeredChangePercent": -0.5825286804075014,
+              "quadratureDifferencePp": 0.0026414761627235883
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

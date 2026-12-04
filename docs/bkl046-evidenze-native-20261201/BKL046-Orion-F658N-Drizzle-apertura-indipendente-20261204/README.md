@@ -18,3 +18,7 @@ Il risultato estende il confronto già eseguito su N11B a una seconda popolazion
 Le quattro esposizioni e il manifesto sono archiviati su H. acquisisci.py richiede il riscontro storico delle intestazioni MAST, verifica ETag e prefisso prima di registrare gli hash integrali, e scrive gli ingressi nella directory di destinazione. verifica.py richiede radice archivio, cartella ingressi, nuova cartella di uscita, runtime Astropy/NumPy, runtime Drizzle, runtime SciPy e SHA-256 del manifesto. sintesi.py ricava i conteggi dal riscontro. Due esecuzioni riproducono entrambi i JSON byte per byte.
 
 [Programma HST di Orione](https://archive.stsci.edu/prepds/orion/) · [Confronto con PAM su N11B](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/64cede18824dab0a3288e585b73628e9958df904)
+
+## Rettifica delle coordinate
+
+Nel JSON storico, skyIcrs riporta i valori del WCS FK5. La fotometria usava il sistema del WCS correttamente. Per riusare i centri come ICRS, usare le coordinate convertite nel [nuovo riscontro di registrazione](../BKL046-Orion-F658N-registrazione-LOO-20261204/README.md).
