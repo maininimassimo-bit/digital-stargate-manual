@@ -11,3 +11,9 @@ Le tabelle generate e il modello del cielo richiedono le rispettive ricevute dei
 Il verificatore legge l'impronta e l'header FITS della tabella, poi confronta ARCFILE, DATE-OBS, EXTNAME e gli intervalli IFU con la posa attesa. Il campione reale della prima posa A826 ha confermato CHAN24. Le prove respingono il campione quando cambiano posa attesa, IFU atteso o impronta, e respingono il modello pilota reale non convergente a due IFU.
 
 Il riscontro distingue le quattro pose. Una singola posa può essere dichiarata pronta per il confronto controllato dopo la verifica delle sue 24 tabelle e dei due prodotti di un fit del cielo convergente a 24 IFU. Il rapporto del cielo deve essere legato all'impronta del manifesto completo e allo stesso grafo. Questo controllo non esegue la ricetta e non stabilisce l'equivalenza scientifica.
+
+## Spazio di lavoro per una posa
+
+Il log storico registra 9.358,79 MB di tabelle in ingresso per ciascuna posa e 37.424,86 MB per l'insieme delle quattro tabelle ridotte usate a valle. Sommando gli ingressi di una posa, il payload di un cubo DATA/STAT/DQ alla forma registrata e la media delle quattro tabelle ridotte si ottengono circa 21,6 GiB per posa. La media serve a pianificare lo spazio. Restano esclusi OBJECT_RESAMPLED, IMAGE_FOV, le copie di trasferimento e gli overhead. C: aveva 21,48 GiB liberi al controllo.
+
+Per la prima prova si dimensiona un disco di lavoro su H con capacità virtuale iniziale di 40 GiB e si misurerà il picco di spazio. La prova QEMU ha scritto due pattern distinti a 8 MiB e 39 GiB, ha eseguito il flush e li ha riletti in un nuovo processo. QEMU ha riportato zero errori di struttura e l'immagine sparsa occupava 512 KiB come lunghezza del file. Il test copre scrittura, riapertura e indirizzamento su H. Restano da misurare la saturazione e le prestazioni durante la ricetta completa.
