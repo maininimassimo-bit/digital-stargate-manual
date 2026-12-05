@@ -41,6 +41,8 @@ dpkg-query -W esorex cpl-plugin-muse
 echo DSG_SKY_INPUT_VERIFIED
 result=/mnt/dsg-sky/result
 cd "$result"
+dpkg-query -W esorex cpl-plugin-muse > packages.txt
+sha256sum /usr/lib/x86_64-linux-gnu/cpl/plugins/muse-2.8.7/muse_create_sky.so > plugin.sha256
 grep -E '^(pswpin|pswpout|oom_kill) ' /proc/vmstat > counters-before.txt
 echo DSG_SKY_BEGIN
 esorex --time --suppress-prefix --output-dir="$result" muse_create_sky /mnt/dsg-seed/stage.sof > execution.log 2>&1 &
@@ -58,7 +60,8 @@ tail -n 40 execution.log
 test "$rc" -eq 0
 if grep -Fq 'Master sky fit failed with error code' execution.log; then
     echo NOT_CONVERGED > fit-status.txt
-elif grep -Fq 'Master sky fit finished successfully.' execution.log; then
+elif test "$(grep -Fc 'Starting master sky fit' execution.log)" -eq 1 &&
+     test "$(grep -Fc 'Master sky fit finished successfully.' execution.log)" -eq 1; then
     echo CONVERGED_IN_RECIPE_LOG > fit-status.txt
 else
     echo NO_UNAMBIGUOUS_RESULT > fit-status.txt
@@ -70,7 +73,7 @@ for product do
 done
 sha256sum "$@" > products.sha256
 tar --format=ustar -cf result.tar "$@" products.sha256 execution.log \
-    counters-before.txt counters-after.txt memory-samples.txt exit-code.txt fit-status.txt
+    counters-before.txt counters-after.txt memory-samples.txt exit-code.txt fit-status.txt packages.txt plugin.sha256
 test "$(stat -c '%s' result.tar)" -lt 16777216
 sha256sum result.tar
 echo DSG_SKY_TAR_BEGIN > /dev/ttyS0
