@@ -1,0 +1,69 @@
+{
+  "schema": "BKL051_F06_EMBEDDED_PYTHON_PREFLIGHT_FIXTURE_V1",
+  "nodeSha256": "b29e0c4f4f9ebcd1aabc5824a0ac8993b407733c3531d6f486bcc0f39051c484",
+  "pythonSha256": "c42d93504af87179011bdf7cbd81a1fd1e834ce8df36e49e34f12148e32c368d",
+  "sourceSha256": "88d40a163b7751141eff48f2c3dc8bccbe275ea2a7818b5519b1e3884e5b6c4e",
+  "embeddedSha256": "aa336ca2e50871da159105dd0fb11ef648d19a9c66304a81a547591b43293380",
+  "results": [
+    {
+      "name": "consistent process and desktop",
+      "exit": 0,
+      "pixInsightCount": 0
+    },
+    {
+      "name": "coordinator hash differs",
+      "exit": 1,
+      "rejection": "R4_SOURCE_CHANGED"
+    },
+    {
+      "name": "launcher PID differs",
+      "exit": 1,
+      "rejection": "PARENT_CHANGED"
+    },
+    {
+      "name": "inventory parent differs",
+      "exit": 1,
+      "rejection": "PARENT_CHANGED"
+    },
+    {
+      "name": "service absent",
+      "exit": 1,
+      "rejection": "SESSION_ZERO_MISSING"
+    },
+    {
+      "name": "service in wrong session",
+      "exit": 1,
+      "rejection": "SESSION_ZERO_MISSING"
+    },
+    {
+      "name": "child in session zero",
+      "exit": 1,
+      "rejection": "DESKTOP_SESSION_CHANGED"
+    },
+    {
+      "name": "parent in another desktop",
+      "exit": 1,
+      "rejection": "DESKTOP_SESSION_CHANGED"
+    },
+    {
+      "name": "parent missing from WTS snapshot",
+      "exit": 1,
+      "rejection": "KeyError"
+    },
+    {
+      "name": "PixInsight already exists",
+      "exit": 0,
+      "pixInsightCount": 1
+    },
+    {
+      "name": "coordinator rejects conflicting inventories",
+      "exit": 1,
+      "rejection": "PROCESS_INVENTORIES_DIFFER"
+    }
+  ],
+  "actualNodeToPythonProcessBinding": true,
+  "inventoryAndCoordinatorSimulated": true,
+  "productionPreflightPassed": false,
+  "canonicalAdmissionRequested": false,
+  "pixInsightStarted": false
+}
