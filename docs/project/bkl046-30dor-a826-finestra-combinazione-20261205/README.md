@@ -38,3 +38,8 @@ Il pacchetto Debian amd64 archiviato su H contiene muse_exp_combine.so con SHA-2
 Il programma controlla l'impronta di muse_exp_combine, le versioni Debian e la ricevuta della consegna riletta. Avvia la combinazione completa e poi le quattro esclusioni, una alla volta. Verifica nel log l'ordine d'ingresso, il peso per EXPTIME, drizzle e reiezione cosmica, e registra le impronte dei tre prodotti di ciascun passaggio. La ricevuta del lotto viene scritta dopo tutti e cinque i passaggi.
 
 Il collaudo con processi simulati ha verificato l'ordine completo. Nei casi di uscita diversa da zero, ordine delle pose difforme e prodotto mancante, l'esecuzione simulata si è arrestata prima del caso successivo. Il collaudo non ha eseguito il modulo MUSE nel guest né confrontato l'output scientifico.
+## Rilettura delle uscite e confronto
+
+Il lettore richiede tutti e cinque i marcatori di completamento nell'ordine previsto, il trasferimento integrale e le ricevute legate alla consegna e all'impronta del modulo. Controlla l'inventario dei 27 membri, gli hash dei tre FITS di ogni caso e le intestazioni FITS. Avvia il confronto dei cinque cubi sulla stessa finestra ESO prima di promuovere la directory di archivio.
+
+Il collaudo ha usato il ritaglio ESO come cubo in un TAR di prova, con altri prodotti e marcatori simulati. Ha confrontato i cinque casi con differenza zero sui 25 spaxel del bersaglio. Un'impronta del trasferimento difforme e l'assenza del marcatore di un caso sono state respinte prima della pubblicazione su disco. La prova non include prodotti rigenerati dal guest.
