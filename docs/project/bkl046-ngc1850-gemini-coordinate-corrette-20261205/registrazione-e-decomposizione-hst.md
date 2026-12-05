@@ -1,0 +1,10 @@
+# NGC 1850 · Identificazione spaziale delle tracce Gemini
+
+Le sei pose dithered GMOS-S sono state registrate sul catalogo fotometrico HST di Kamann et al. entro 75″ da Gaia 4661271076597871488, sorgente 617 del catalogo. Il modello proietta le stelle sulla fenditura da 2″ e include una PSF gaussiana. I profili GMOS usano un intervallo comune tra 6120 e 6500 Å, con overscan sottratto e fondo a variazione lenta rimosso. Per stimare posizione e larghezza sono stati esclusi i 7″ centrali attorno alla posizione nominale del bersaglio. [Catalogo CDS](https://vizier.cfa.harvard.edu/viz-bin/VizieR-3?-source=J%2FMNRAS%2F518%2F1505) · [Kamann et al.](https://academic.oup.com/mnras/article/518/1/1505/6795941)
+
+La soluzione con tutte le pose e F656N stima +0,52″ trasversalmente e +1,85″ lungo la fenditura. Le stime da semitracce opposte, da una sola delle due configurazioni per volta e da F814W ricadono negli intervalli +0,49–0,57″ e +1,83–1,89″. La FWHM stimata varia da 0,96 a 1,08″. Il profilo previsto è stato confrontato nella regione centrale esclusa dall'adattamento, conservando il fattore di scala stimato all'esterno.
+
+- Nelle pose 0088 e 0089, il modello attribuisce alla sorgente 617 circa l'86–90% del segnale stellare dell'apertura di prova. Togliendo la 617, l'errore quadratico sul profilo locale cresce di un fattore 4,0–8,6, a seconda della posa e della banda HST usata per predire il continuo.
+- Nelle pose adiacenti 0090 e 0091, il modello attribuisce alla sorgente HST 61 circa il 95–97% del segnale dell'apertura. Togliendo la 61, l'errore cresce di un fattore 4,4–20,1. Questo spiega perché la traccia adiacente risulta più brillante.
+
+Le percentuali sono contributi previsti dal modello fotometrico e geometrico, con PSF gaussiana e senza spettrofotometria. I risultati supportano l'estrazione della 617 sulle pose 0088 e 0089 e l'uso delle due pose dominate dalla 61 come controllo di contaminazione. Restano da misurare la miscela in funzione della lunghezza d'onda, il fondo nebulare, la risposta spettrofotometrica e l'incertezza su F656N. F673N rimane incompleta per copertura spettrale.
