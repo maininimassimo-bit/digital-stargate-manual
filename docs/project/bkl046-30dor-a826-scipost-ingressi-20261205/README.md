@@ -64,3 +64,8 @@ La prova sintetica ha riletto quattro FITS e ha respinto una terminazione incomp
 Il nome ufficiale MUSE.2014-08-19T09:21:26.136.fits e il DATE-OBS 2014-08-19T09:21:26.135 differiscono di 1 ms nell'originale ESO. I 20 FITS IFU già archiviati della posa riportano la stessa coppia e l'IFU corretto. La verifica del lotto usa ora l'header originale con impronta verificata per ciascuna posa e confronta separatamente ARCFILE e DATE-OBS.
 
 Il collaudo ha riletto i 20 header, ha verificato anche l'intero SHA-256 del FITS IFU 01 e ha respinto una copia di prova con DATE-OBS ricavato dal nome. Il modello del cielo e l'esecuzione di muse_scipost restano a valle.
+## Verifica e consegna per singola posa
+
+La selezione di una posa conserva l'ordine del lotto ma rilegge soltanto le sue tabelle. Gli stadi non esaminati restano esplicitamente fuori dalla verifica e non risultano pronti. La prova reale ha riletto tutto il contenuto dei 24 FITS IFU della prima posa, confermando ciascuna impronta. La post-elaborazione resta in attesa del modello del cielo convergente e verificato.
+
+La consegna dei 32 ingressi viene scritta prima in una directory temporanea, poi pubblicata nel percorso finale dopo la verifica di tutte le impronte e la scrittura della ricevuta. Nel collaudo, un'alterazione sull'ultimo ingresso ha provocato un rifiuto senza lasciare un pacchetto incompleto. Il retry sullo stesso percorso ha accettato e riletto tutti i 32 membri di prova.

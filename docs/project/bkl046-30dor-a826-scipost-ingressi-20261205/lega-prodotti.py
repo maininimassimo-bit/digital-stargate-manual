@@ -88,7 +88,7 @@ def bind_sky(directory, manifest, inventory):
     return sky
 
 
-def bind_pixels(inventory, branches, dates, archive):
+def bind_pixels(inventory, branches, dates, archive, selected_pose):
     if inventory["graphSha256"] != branches["graphSha256"]:
         raise ValueError("Science branches use a different reduction graph")
     poses = branches["orderedBranches"]
@@ -106,6 +106,10 @@ def bind_pixels(inventory, branches, dates, archive):
             item["producer"] != exposure for item in entries
         ):
             raise ValueError(f"{exposure}: expected all 24 products of this pose")
+        if selected_pose is not None and index != selected_pose:
+            result.append({"stage": stage["id"], "products": {}, "missingIfus": [],
+                           "inputScanPerformed": False})
+            continue
         verified, missing = {}, []
         for number, name in enumerate(products, 1):
             ifu = f"{number:02}"
@@ -116,7 +120,8 @@ def bind_pixels(inventory, branches, dates, archive):
                 continue
             record = json.loads(receipt.read_bytes())
             verified[name] = pixel(directory / name, exposure, ifu, record["products"][name], dates[exposure])
-        result.append({"stage": stage["id"], "products": verified, "missingIfus": missing})
+        result.append({"stage": stage["id"], "products": verified, "missingIfus": missing,
+                       "inputScanPerformed": True})
     return result
 
 
@@ -134,6 +139,7 @@ full = sub.add_parser("lot")
 full.add_argument("inventory", type=Path)
 full.add_argument("branches", type=Path)
 full.add_argument("archive", type=Path)
+full.add_argument("--pose", type=int, choices=range(1,5))
 full.add_argument("--sky", type=Path)
 full.add_argument("--sky-manifest", type=Path)
 args = parser.parse_args()
@@ -154,16 +160,17 @@ else:
     inventory = json.loads(args.inventory.read_bytes())
     sky = bind_sky(args.sky, args.sky_manifest, inventory) if args.sky else None
     branches, dates = read_poses(args.branches)
-    stages = bind_pixels(inventory, branches, dates, args.archive)
+    stages = bind_pixels(inventory, branches, dates, args.archive, args.pose)
     for stage in stages:
-        stage["readyForControlledScipost"] = sky is not None and not stage["missingIfus"]
+        stage["readyForControlledScipost"] = (
+            sky is not None and stage["inputScanPerformed"] and not stage["missingIfus"]
+        )
     result = {
         "inventorySha256": digest(args.inventory),
         "stages": stages,
         "sky": sky,
-        "readyForControlledScipost": sky is not None and not any(
-            stage["missingIfus"] for stage in stages
-        ),
+        "readyForControlledScipost": all(stage["readyForControlledScipost"] for stage in stages),
+        "verifiedPoseSelection": ([args.pose] if args.pose is not None else list(range(1,5))),
         "scipostExecuted": False,
         "scientificEquivalenceVerified": False,
     }

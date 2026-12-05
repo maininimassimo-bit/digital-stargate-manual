@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import re
 import tarfile
+import tempfile
 
 
 def digest(path):
@@ -101,8 +102,8 @@ def main():
     args = parser.parse_args()
     root = args.root.resolve(strict=True)
     target = args.destination.resolve()
-    if not target.is_relative_to(root):
-        raise ValueError("Package destination must be inside project storage")
+    if target==root or not target.is_relative_to(root) or target.exists():
+        raise ValueError("Use a new package destination inside project storage")
     inventory = json.loads(args.inventory.read_bytes())
     proof_bytes = args.verified.read_bytes()
     bound = json.loads(proof_bytes)
@@ -110,25 +111,28 @@ def main():
         raise ValueError("Input inventory differs from the verified artifact")
     stage, entries = build_records(root, inventory, bound, args.pose,
                                    args.science.resolve(strict=True), args.sky.resolve(strict=True))
-    target.mkdir()
-    transfer = archive_payload(root, entries, target / "ingressi.tar")
-    files = {
-        "stage.sof": "".join(f"/mnt/dsg-scipost/input/{r['name']} {r['role']}\n" for r in entries),
-        "SHA256SUMS": "".join(f"{r['sha256']}  {r['name']}\n" for r in entries),
-    }
-    for name, data in files.items():
-        with (target / name).open("xb") as stream:
-            stream.write(data.encode())
-    report = {
-        "stage": stage["id"], "recipeArguments": stage["arguments"],
-        "transfer": transfer, "inputOrder": [r["name"] for r in entries],
-        "authoritySha256": sha256(proof_bytes).hexdigest(),
-        "sidecarDigests": {name: sha256(value.encode()).hexdigest() for name, value in files.items()},
-        "guestReadbackVerified": False, "recipeExecuted": False,
-    }
-    with (target / "consegna.json").open("x", encoding="utf-8", newline="\n") as out:
-        json.dump(report, out, sort_keys=True, indent=2)
-        out.write("\n")
+    with tempfile.TemporaryDirectory(prefix=target.name+"-staging-", dir=target.parent) as temp:
+        pending = Path(temp)/"delivery"
+        pending.mkdir()
+        transfer = archive_payload(root, entries, pending / "ingressi.tar")
+        files = {
+            "stage.sof": "".join(f"/mnt/dsg-scipost/input/{r['name']} {r['role']}\n" for r in entries),
+            "SHA256SUMS": "".join(f"{r['sha256']}  {r['name']}\n" for r in entries),
+        }
+        for name, data in files.items():
+            with (pending / name).open("xb") as stream:
+                stream.write(data.encode())
+        report = {
+            "stage": stage["id"], "recipeArguments": stage["arguments"],
+            "transfer": transfer, "inputOrder": [r["name"] for r in entries],
+            "authoritySha256": sha256(proof_bytes).hexdigest(),
+            "sidecarDigests": {name: sha256(value.encode()).hexdigest() for name, value in files.items()},
+            "guestReadbackVerified": False, "recipeExecuted": False,
+        }
+        with (pending / "consegna.json").open("x", encoding="utf-8", newline="\n") as out:
+            json.dump(report, out, sort_keys=True, indent=2)
+            out.write("\n")
+        pending.rename(target)
 
 
 if __name__ == "__main__":
