@@ -1,0 +1,18 @@
+{
+  "inputSha256": "8c169c67b5220423de33c46475568d6942e3cc2d9a0e56669bf9fd7ecd11637f",
+  "tolerance": 1e-12,
+  "upperRank": 110,
+  "sampleCount": 343,
+  "runs": [
+    1,
+    1,
+    2,
+    2
+  ],
+  "checks": [
+    "Compare symmetric eigensolver rank and near-zero counts to historical reference.",
+    "Verify numerical rank independently with SVD and the same relative threshold.",
+    "Record the band around the threshold and preserve exact floating point discrepancies."
+  ],
+  "scientificAdmission": false
+}
