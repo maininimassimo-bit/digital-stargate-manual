@@ -1,0 +1,7 @@
+# Finestre FITS immagine per la combinazione A826
+
+La combinazione storica legge quattro tabelle di pixel prima di ricostruire il cubo. Il ritaglio prepara una finestra spettrale prima di caricare tali tabelle nella ricetta. Seleziona le righe con lunghezza d'onda finita, conserva il loro ordine e le colonne originali, aggiorna i soli limiti X/Y/lambda dell'intestazione primaria e lascia invariati WCS ed EXPTIME. I prodotti selezionati vengono scritti su disco per colonna e riletti prima della pubblicazione locale del FITS. Una discrepanza dell'impronta in ingresso interrompe l'operazione.
+
+Il collaudo usa i valori misurati del set AIP sulla griglia celeste sintetica già impiegata nel test del bordo drizzle. Da 22.708 righe seleziona 14.563 righe nella finestra di 6560,61377–6578,11377 Å, con margine di 3,125 Å attorno ai dieci piani centrali. Blocchi da 997 e 16.384 righe restituiscono gli stessi indici e valori. Le sette colonne coincidono byte per byte con l'estrazione indipendente del collaudo precedente. Un'impronta di ingresso difforme viene respinta prima della scrittura.
+
+Il test misura la conservazione dei dati e dei metadati con la finestra. Restano da verificare sulle quattro pose A826 le trasformazioni WCS, l'EXPTIME effettivo, la reiezione cosmica, i bordi del ricampionamento e il confronto con il cubo ESO. Il rapporto non dichiara equivalenza scientifica.
