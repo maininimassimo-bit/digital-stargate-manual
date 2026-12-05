@@ -11,7 +11,7 @@ Il test conserva i FITS IRSA verificati, gli ingressi stellari, i centroidi e la
 | M20 2018-06-08 | 18 | 11 | 4 | 4 |
 | M20 2018-06-14 | 18 | 9 | 3 | 3 |
 
-Nella terza notte Orion, con il kernel più compatto e guardia 1, il P90 del residuo di flusso a raggio 7 px scende da 1,44% a 1,33% e da 1,13% a 1,01% nelle due metà. A 3 px aumenta da 3,08% a 3,10% e da 3,47% a 3,61%. Su tutto Orion non c'è un miglioramento uniforme. A guardia 2 i due kernel conservano esattamente le stesse sorgenti con lo stesso fondo prima del filtro. Il P90 dopo il filtro differisce di al più 0,03 punti percentuali fra i due kernel a parità di supporto. M20 resta privo di due metà disgiunte con almeno cinque stelle per metà.
+Nella terza notte Orion, con il kernel più compatto e guardia 1, il P90 del residuo di flusso a raggio 7 px scende da 1,44% a 1,33% e da 1,13% a 1,01% nelle due metà. A 3 px aumenta da 3,08% a 3,10% e da 3,47% a 3,61%. Su tutto Orion non c'è un miglioramento uniforme. A guardia 2 i due kernel conservano esattamente le stesse sorgenti con lo stesso fondo prima del filtro. Il P90 dopo il filtro differisce di meno di 0,04 punti percentuali fra i due kernel a parità di supporto. M20 resta privo di due metà disgiunte con almeno cinque stelle per metà.
 
 Il test misura la sensibilità a supporto e varianza. Non dimostra che le PSF empiriche coincidano e non qualifica i kernel per elaborazione nativa PixInsight o MARS.
 
