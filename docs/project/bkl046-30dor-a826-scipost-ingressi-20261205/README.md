@@ -37,3 +37,9 @@ Il ricevitore ricontrolla l'impronta del plugin Debian, il SOF ordinato e il man
 Il collaudo eseguito sull'host ha usato il plugin del pacchetto ufficiale, un FITS reale dal lotto corrente e 31 file di prova. Ha riletto 32 membri e respinto le alterazioni del plugin, del SOF e del contenuto FITS. La verifica all'interno del guest resta da eseguire con gli ingressi della posa completa.
 
 Il lotto corrente ha inoltre consegnato IFU 03 e 04 della prima posa, con 13.966.844 e 13.889.743 righe rispettivamente. Le riletture di intestazioni e impronte associano i quattro prodotti disponibili alla stessa posa.
+
+## Esecuzione della posa e trasporto dei risultati
+
+Lo script Linux verifica i dispositivi dedicati e gli ingressi prima di avviare muse_scipost con le opzioni storiche. Tiene traccia di memoria, swap e spazio durante la ricetta. Richiede i quattro prodotti attesi, registra le impronte e scrive i risultati su un disco d'uscita dedicato. Il TAR usa PAX per rappresentare file oltre il limite USTAR, utile per la tabella ridotta di circa 9,36 GB stimata dal log storico.
+
+Il collaudo ha verificato la sintassi Bash e una scrittura con rilettura di 8 KiB. Ha respinto stream vuoti, disallineati e oltre capacità, e ha verificato l'intestazione PAX per una tabella della dimensione attesa. La ricetta completa, il picco di spazio e il trasferimento di un prodotto reale oltre 8 GiB restano da misurare.
