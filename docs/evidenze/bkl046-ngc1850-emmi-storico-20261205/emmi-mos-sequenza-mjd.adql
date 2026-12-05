@@ -1,0 +1,1 @@
+SELECT dp_id,dp_cat,dp_type,dp_tech,object,ra,dec,ins_mode,obs_mode,mjd_obs FROM dbo.raw WHERE instrument='EMMI' AND mjd_obs BETWEEN 48991.25 AND 48991.37 ORDER BY mjd_obs,dp_id
