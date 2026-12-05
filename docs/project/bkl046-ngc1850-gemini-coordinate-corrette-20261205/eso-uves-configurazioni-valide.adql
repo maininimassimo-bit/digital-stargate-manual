@@ -1,0 +1,5 @@
+SELECT TOP 400 r.dp_id,r.prog_id,r.target,r.date_obs,r.ra,r.dec,r.dp_tech,
+         g.ins_slit1_name,g.slit_len,g.slit_wid,g.grat_wlen,g.lambda_min,g.lambda_max,g.ins_mode
+         FROM dbo.raw AS r JOIN ist.uves AS g ON r.dp_id=g.dp_id
+         WHERE r.instrument='UVES' AND r.dp_cat='SCIENCE' AND ((r.ra BETWEEN 76.89 AND 77.45 AND r.dec BETWEEN -68.866 AND -68.665) OR (r.ra_pnt BETWEEN 76.89 AND 77.45 AND r.dec_pnt BETWEEN -68.866 AND -68.665))
+         
