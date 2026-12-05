@@ -1,0 +1,2528 @@
+{
+  "schema": "BKL046_SMP27_EMPIRICAL_STELLAR_PSF_V1",
+  "planSha256": "7f99b7a22bedeb04a2742e349416d000d45723890617320f489e5afba3d4f198",
+  "catalogSha256": "7bcebbbd2f094a35d7d0159d0204a2bcc3c1b1e9adb5fc5ecd1e872f1309738c",
+  "catalogQuery": "https://datalab.noirlab.edu/query/query?ofmt=csv&async=false&sql=SELECT%20source_id%2Cra%2Cdec%2Cphot_g_mean_mag%2Cruwe%2Cduplicated_source%2Cpmra%2Cpmdec%20FROM%20gaia_dr3.gaia_source%20WHERE%20q3c_radial_query%28ra%2Cdec%2C76.978750000%2C-66.962805556%2C0.017%29%20ORDER%20BY%20source_id",
+  "fits": {
+    "T16": {
+      "file": "SMP27-LMC_c35_T16.N662.t030.dr01.fits",
+      "sha256": "850a1a2341f4d6dad54e2e959454fe25f75c10a13ca70a46596cc47201e57ec0",
+      "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c35_T16.N662.t030.dr01.fits&extn=0&POS=76.978750000,-66.962805556&SIZE=0.017,0.017"
+    },
+    "T05": {
+      "file": "SMP27-LMC_c37_T05.N662.t030.dr01.fits",
+      "sha256": "254bb5e82e9626302accd510f88d1ed9ecd399ffdfdf4f4ff6ba91dab9a74e9e",
+      "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c37_T05.N662.t030.dr01.fits&extn=0&POS=76.978750000,-66.962805556&SIZE=0.017,0.017"
+    }
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "astropy": "7.2.0",
+    "scipy": "1.16.3"
+  },
+  "catalogStars": 299,
+  "excluded": [
+    {
+      "gaiaId": "4661902947856450688",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902947896427392",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION"
+      ]
+    },
+    {
+      "gaiaId": "4661902952179523328",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902982214442752",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902982229099776",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661902982229121024",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902982229147008",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902982229175552",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902982229252864",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902982229253760",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902982255747072",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661902982255752448",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902982256094592",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902982256096128",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION"
+      ]
+    },
+    {
+      "gaiaId": "4661902982256097920",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902982256098560",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902982256102144",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902982256104192",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902982256113408",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661902982256117632",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661902986525010432",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902986525012352",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661902986525029376",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902986525709312",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902986525724928",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION"
+      ]
+    },
+    {
+      "gaiaId": "4661902986539232128",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902986539234816",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902986539238784",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902986539242496",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902986539244160",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902986539540864",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902986543004672",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661902986543004800",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016574197376",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016574198272",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016575931008",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903016575936640",
+      "reasons": [
+        "NEIGHBOR",
+        "SMP27"
+      ]
+    },
+    {
+      "gaiaId": "4661903016588883968",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903016588895104",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION"
+      ]
+    },
+    {
+      "gaiaId": "4661903016588903296",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903016588921984",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION"
+      ]
+    },
+    {
+      "gaiaId": "4661903016588922496",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016588939648",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903016588945792",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016588949632",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903016588963968",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016589004544",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016589029504",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903016589054848",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903016589055488",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016589090688",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903016589108096",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903016589122048",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903016589135104",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903016589142528",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615402880",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "DUPLICATE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615489920",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615491072",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR",
+        "SMP27"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615493248",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615493376",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615495680",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615496064",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615501824",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615502592",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615852032",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615857024",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615858048",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615859968",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615866240",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615874304",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615875968",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615878016",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615879168",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615879424",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903016615884544",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903020884756608",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903020885444224",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903020885446400",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903020898970112",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903020898977024",
+      "reasons": [
+        "SMP27"
+      ]
+    },
+    {
+      "gaiaId": "4661903020898977536",
+      "reasons": [
+        "RUWE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903020898979072",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR",
+        "SMP27"
+      ]
+    },
+    {
+      "gaiaId": "4661903020898984064",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903020898988672",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903020898991744",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903020898994560",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903020898995968",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903020899043584",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903020902743808",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903050975643008",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119653431168",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119653433728",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119653439872",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119655155200",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903119668208384",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119668270336",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903119668279296",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903119668285440",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119668310144",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "DUPLICATE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119668311936",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903119668318080",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119668321024",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119668349184",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903119668383872",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903119668392832",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119668405888",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE"
+      ]
+    },
+    {
+      "gaiaId": "4661903119694616704",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119694705152",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119694709504",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119694710912",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903119694718464",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119694718976",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119695077760",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903119695081472",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119695087104",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119695088640",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION"
+      ]
+    },
+    {
+      "gaiaId": "4661903119695090688",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119695092608",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119695099008",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119695102208",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119695103232",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119695103360",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119695106560",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903119695117184",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903123963970176",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903123963976320",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903123963996672",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "DUPLICATE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903123964444416",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903123964658816",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903123964679680",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION"
+      ]
+    },
+    {
+      "gaiaId": "4661903123978191744",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "DUPLICATE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903123978193408",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903123978194688",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903123978201856",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903123978205056",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903123978208256",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903123978215424",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903123978450688",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903123981958784",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903123981959808",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903123981959936",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903123981963392",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903123981963648",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903123981964800",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION"
+      ]
+    },
+    {
+      "gaiaId": "4661903123981964928",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903123981965824",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903123981973504",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903154027984256",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903154028068096",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903154028099712",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903154054356480",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903154054452480",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903154054823168",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903154054826624",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903154054844416",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903154054848384",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903158337942784",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903158337943296",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188372884096",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188374615680",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188374619904",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188387386496",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188387438464",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188387446784",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "DUPLICATE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188387450240",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188387468928",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188387476224",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903188387485696",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903188387531648",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903188398524416",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414061312",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414061440",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414088832",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "DUPLICATE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414089344",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414091392",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414168960",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414171136",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414174336",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414175872",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414481024",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414481152",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414485248",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414487680",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414498176",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414500608",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414501120",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414502784",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414503296",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414503808",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414505216",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414505344",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414507648",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414509696",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414517248",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903188414518784",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION"
+      ]
+    },
+    {
+      "gaiaId": "4661903192683410944",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903192683411072",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903192684136960",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903192684157184",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION"
+      ]
+    },
+    {
+      "gaiaId": "4661903192684158848",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903192684297600",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION"
+      ]
+    },
+    {
+      "gaiaId": "4661903192697646592",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903192697649792",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903192697649920",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903192697653504",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903192697658624",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903192697890944",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222732637568",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222732643712",
+      "reasons": [
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222732645504",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222732656896",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222747142912",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222747155200",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222747222784",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222747255296",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222747259392",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903222747268736",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222747271040",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222747298560",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222747298688",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222773909888",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903222773910272",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903222773911936",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222773912320",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222773913088",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222773913728",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222773914496",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222773914624",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222773915136",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222773916672",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222773917696",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "DUPLICATE",
+        "PROPER_MOTION"
+      ]
+    },
+    {
+      "gaiaId": "4661903222774219904",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903222774230400",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903222774238080",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222774242432",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222774243072",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION"
+      ]
+    },
+    {
+      "gaiaId": "4661903222774244224",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222774246144",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903222774249472",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222774251008",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903222774255744",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222774258816",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222774263296",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION"
+      ]
+    },
+    {
+      "gaiaId": "4661903222774265728",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222774265856",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903222774269440",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903227043145600",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903227043168000",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "DUPLICATE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903227043329408",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903227043484416",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903227043488128",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903227043873024",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903227043873152",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903227043897728",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903227044042752",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903227057390848",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903227057392000",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903227057392384",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903227057393280",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903227057393920",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903227057395328",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903227057396864",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903227057556992",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903227057708416",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903227057709056",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903227061163648",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903227061166336",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903227061174272",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE"
+      ]
+    },
+    {
+      "gaiaId": "4661903325811884032",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903325826450304",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903325826549504",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903325853468160",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903325853472640",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903325853474304",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903325853485568",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION"
+      ]
+    },
+    {
+      "gaiaId": "4661903325853486080",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903330122404096",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "DUPLICATE"
+      ]
+    },
+    {
+      "gaiaId": "4661903330122404480",
+      "reasons": [
+        "DUPLICATE"
+      ]
+    },
+    {
+      "gaiaId": "4661903330123084672",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903330123113600",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "RUWE",
+        "PROPER_MOTION"
+      ]
+    },
+    {
+      "gaiaId": "4661903330136614400",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903330136924032",
+      "reasons": [
+        "GAIA_MAGNITUDE",
+        "NEIGHBOR"
+      ]
+    },
+    {
+      "gaiaId": "4661903330140384128",
+      "reasons": [
+        "GAIA_MAGNITUDE"
+      ]
+    },
+    {
+      "gaiaId": "4661903330140386176",
+      "reasons": [
+        "NEIGHBOR"
+      ]
+    }
+  ],
+  "fitted": [
+    {
+      "gaiaId": "4661902982229204736",
+      "gaiaG": 18.513288,
+      "nearestGaiaNeighborArcsec": 7.892511306192654,
+      "fits": {
+        "T16": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        },
+        "T05": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        }
+      }
+    },
+    {
+      "gaiaId": "4661903016574190336",
+      "gaiaG": 18.374983,
+      "nearestGaiaNeighborArcsec": 5.583223464854673,
+      "fits": {
+        "T16": {
+          "8": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              0.07386517290282546,
+              -0.02864140189631525
+            ],
+            "widthMinorArcsec": 0.8666428517947317,
+            "widthMajorArcsec": 0.9685166170810547,
+            "widthCircularizedArcsec": 0.9161648339887923,
+            "axisAngleImageDegrees": 42.02144124080139,
+            "peakToResidualMAD": 51.74289683438869
+          },
+          "11": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              0.07351294439913916,
+              -0.028245802059416247
+            ],
+            "widthMinorArcsec": 0.880777162979867,
+            "widthMajorArcsec": 0.9839149767863745,
+            "widthCircularizedArcsec": 0.9309188159379445,
+            "axisAngleImageDegrees": 42.26733397570268,
+            "peakToResidualMAD": 66.35530240050447
+          }
+        },
+        "T05": {
+          "8": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              -0.05055268701445078,
+              0.05969215233261088
+            ],
+            "widthMinorArcsec": 0.8703718438669441,
+            "widthMajorArcsec": 0.9165260415292616,
+            "widthCircularizedArcsec": 0.8931508611191589,
+            "axisAngleImageDegrees": 69.38341986388474,
+            "peakToResidualMAD": 70.85062757136602
+          },
+          "11": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              -0.04974253329493427,
+              0.05948065337621614
+            ],
+            "widthMinorArcsec": 0.8803841516150472,
+            "widthMajorArcsec": 0.9266047742371591,
+            "widthCircularizedArcsec": 0.903198847457875,
+            "axisAngleImageDegrees": 69.54378417952937,
+            "peakToResidualMAD": 73.21565632330488
+          }
+        }
+      }
+    },
+    {
+      "gaiaId": "4661903016575928576",
+      "gaiaG": 18.988047,
+      "nearestGaiaNeighborArcsec": 4.11879635928968,
+      "fits": {
+        "T16": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        },
+        "T05": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        }
+      }
+    },
+    {
+      "gaiaId": "4661903016575929856",
+      "gaiaG": 18.980366,
+      "nearestGaiaNeighborArcsec": 5.128406967550569,
+      "fits": {
+        "T16": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        },
+        "T05": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        }
+      }
+    },
+    {
+      "gaiaId": "4661903016589095296",
+      "gaiaG": 18.749268,
+      "nearestGaiaNeighborArcsec": 4.81548421079585,
+      "fits": {
+        "T16": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        },
+        "T05": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        }
+      }
+    },
+    {
+      "gaiaId": "4661903020898990336",
+      "gaiaG": 15.255794,
+      "nearestGaiaNeighborArcsec": 4.268406737594769,
+      "fits": {
+        "T16": {
+          "8": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              0.05154249963279841,
+              0.026408300268613273
+            ],
+            "widthMinorArcsec": 0.8905308931689186,
+            "widthMajorArcsec": 0.9954146054751584,
+            "widthCircularizedArcsec": 0.9415133868868671,
+            "axisAngleImageDegrees": 50.582749961546675,
+            "peakToResidualMAD": 161.08868966898552
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        },
+        "T05": {
+          "8": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              0.03215433366123515,
+              0.07687554882992054
+            ],
+            "widthMinorArcsec": 0.8723257469001715,
+            "widthMajorArcsec": 0.9218050436233449,
+            "widthCircularizedArcsec": 0.896724190136008,
+            "axisAngleImageDegrees": 65.12557951408988,
+            "peakToResidualMAD": 193.4549402132543
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        }
+      }
+    },
+    {
+      "gaiaId": "4661903119655163008",
+      "gaiaG": 18.758633,
+      "nearestGaiaNeighborArcsec": 5.307510102296781,
+      "fits": {
+        "T16": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        },
+        "T05": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        }
+      }
+    },
+    {
+      "gaiaId": "4661903123963989120",
+      "gaiaG": 17.101538,
+      "nearestGaiaNeighborArcsec": 4.525156825727282,
+      "fits": {
+        "T16": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        },
+        "T05": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        }
+      }
+    },
+    {
+      "gaiaId": "4661903123981965184",
+      "gaiaG": 18.91449,
+      "nearestGaiaNeighborArcsec": 6.125286015951663,
+      "fits": {
+        "T16": {
+          "8": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              0.025431540398009017,
+              -0.011433370367907541
+            ],
+            "widthMinorArcsec": 0.9895115888217585,
+            "widthMajorArcsec": 1.074408379905275,
+            "widthCircularizedArcsec": 1.0310865836793146,
+            "axisAngleImageDegrees": 41.21032403366397,
+            "peakToResidualMAD": 25.492669017443816
+          },
+          "11": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              0.027428572170515104,
+              -0.008557472724892655
+            ],
+            "widthMinorArcsec": 1.0099737905116268,
+            "widthMajorArcsec": 1.0974406984897098,
+            "widthCircularizedArcsec": 1.052799288618386,
+            "axisAngleImageDegrees": 40.655740084507286,
+            "peakToResidualMAD": 30.194249330713856
+          }
+        },
+        "T05": {
+          "8": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              0.025606033198843577,
+              0.07963778884260088
+            ],
+            "widthMinorArcsec": 0.8695767563527607,
+            "widthMajorArcsec": 0.8962272396540093,
+            "widthCircularizedArcsec": 0.8828014363452983,
+            "axisAngleImageDegrees": 139.4778707642152,
+            "peakToResidualMAD": 48.95422950599323
+          },
+          "11": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              0.026616819035727983,
+              0.07990153879665317
+            ],
+            "widthMinorArcsec": 0.8795142945873197,
+            "widthMajorArcsec": 0.9060278133879817,
+            "widthCircularizedArcsec": 0.8926726237363967,
+            "axisAngleImageDegrees": 139.24724552645984,
+            "peakToResidualMAD": 57.997254553960076
+          }
+        }
+      }
+    },
+    {
+      "gaiaId": "4661903192697651328",
+      "gaiaG": 17.598173,
+      "nearestGaiaNeighborArcsec": 4.385134600593089,
+      "fits": {
+        "T16": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        },
+        "T05": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        }
+      }
+    },
+    {
+      "gaiaId": "4661903192697734912",
+      "gaiaG": 16.43104,
+      "nearestGaiaNeighborArcsec": 4.2052924161458245,
+      "fits": {
+        "T16": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        },
+        "T05": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        }
+      }
+    },
+    {
+      "gaiaId": "4661903222732652672",
+      "gaiaG": 18.257372,
+      "nearestGaiaNeighborArcsec": 4.519894816243727,
+      "fits": {
+        "T16": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        },
+        "T05": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        }
+      }
+    },
+    {
+      "gaiaId": "4661903222732654464",
+      "gaiaG": 18.209902,
+      "nearestGaiaNeighborArcsec": 4.105273045831627,
+      "fits": {
+        "T16": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        },
+        "T05": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        }
+      }
+    },
+    {
+      "gaiaId": "4661903222747173248",
+      "gaiaG": 18.83146,
+      "nearestGaiaNeighborArcsec": 4.143349188959106,
+      "fits": {
+        "T16": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        },
+        "T05": {
+          "8": {
+            "result": "EDGE"
+          },
+          "11": {
+            "result": "EDGE"
+          }
+        }
+      }
+    },
+    {
+      "gaiaId": "4661903227057400064",
+      "gaiaG": 16.899006,
+      "nearestGaiaNeighborArcsec": 4.061116922364651,
+      "fits": {
+        "T16": {
+          "8": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              0.011121677980047467,
+              0.017614211179326596
+            ],
+            "widthMinorArcsec": 0.9651588674316867,
+            "widthMajorArcsec": 1.0545752583355485,
+            "widthCircularizedArcsec": 1.0088769310260872,
+            "axisAngleImageDegrees": 36.48060630741682,
+            "peakToResidualMAD": 77.49406798729338
+          },
+          "11": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              0.011293477977420476,
+              0.01846316458567619
+            ],
+            "widthMinorArcsec": 0.9781840708807795,
+            "widthMajorArcsec": 1.0685181842961062,
+            "widthCircularizedArcsec": 1.0223538855625796,
+            "axisAngleImageDegrees": 36.5774519761467,
+            "peakToResidualMAD": 99.23661239614013
+          }
+        },
+        "T05": {
+          "8": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              -0.02939966308943395,
+              0.06607258291162671
+            ],
+            "widthMinorArcsec": 0.8706397608534753,
+            "widthMajorArcsec": 0.9287483217105368,
+            "widthCircularizedArcsec": 0.8992247865284454,
+            "axisAngleImageDegrees": 71.67273825295482,
+            "peakToResidualMAD": 126.2202427465615
+          },
+          "11": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              -0.02887391097415419,
+              0.06616408600847351
+            ],
+            "widthMinorArcsec": 0.8774060237459566,
+            "widthMajorArcsec": 0.935919612737366,
+            "widthCircularizedArcsec": 0.9061906565164684,
+            "axisAngleImageDegrees": 71.78175211817717,
+            "peakToResidualMAD": 169.80531069730142
+          }
+        }
+      }
+    }
+  ],
+  "pairedBothWindows": [
+    {
+      "gaiaId": "4661903016574190336",
+      "differenceT16MinusT05Arcsec": {
+        "8": 0.02301397286963347,
+        "11": 0.027719968480069412
+      }
+    },
+    {
+      "gaiaId": "4661903123981965184",
+      "differenceT16MinusT05Arcsec": {
+        "8": 0.14828514733401632,
+        "11": 0.16012666488198923
+      }
+    },
+    {
+      "gaiaId": "4661903227057400064",
+      "differenceT16MinusT05Arcsec": {
+        "8": 0.10965214449764182,
+        "11": 0.1161632290461112
+      }
+    }
+  ],
+  "limitations": [
+    "PSF core diagnostic",
+    "same stars and same survey, exposure independence unverified",
+    "does not establish the PSF of diffuse Halpha or a universal kernel"
+  ],
+  "scientificClosure": false
+}
