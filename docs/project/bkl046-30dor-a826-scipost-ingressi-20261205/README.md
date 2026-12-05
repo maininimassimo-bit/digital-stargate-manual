@@ -17,3 +17,9 @@ Il riscontro distingue le quattro pose. Una singola posa può essere dichiarata 
 Il log storico registra 9.358,79 MB di tabelle in ingresso per ciascuna posa e 37.424,86 MB per l'insieme delle quattro tabelle ridotte usate a valle. Sommando gli ingressi di una posa, il payload di un cubo DATA/STAT/DQ alla forma registrata e la media delle quattro tabelle ridotte si ottengono circa 21,6 GiB per posa. La media serve a pianificare lo spazio. Restano esclusi OBJECT_RESAMPLED, IMAGE_FOV, le copie di trasferimento e gli overhead. C: aveva 21,48 GiB liberi al controllo.
 
 Per la prima prova si dimensiona un disco di lavoro su H con capacità virtuale iniziale di 40 GiB e si misurerà il picco di spazio. La prova QEMU ha scritto due pattern distinti a 8 MiB e 39 GiB, ha eseguito il flush e li ha riletti in un nuovo processo. QEMU ha riportato zero errori di struttura e l'immagine sparsa occupava 512 KiB come lunghezza del file. Il test copre scrittura, riapertura e indirizzamento su H. Restano da misurare la saturazione e le prestazioni durante la ricetta completa.
+
+## Trasferimento e primi prodotti della prima posa
+
+Il confezionatore crea un archivio TAR con i 32 ingressi della posa conclusa e due file di accompagnamento, SOF ordinato e impronte SHA-256. Verifica gli ingressi mentre li legge. Il riscontro di consegna è scritto dopo l'archivio e identifica il manifesto a cui si riferisce. Il collaudo ha trasferito e riletto una tabella FITS A826 reale da 389.401.920 byte. Un payload alterato è stato respinto e la posa incompleta è stata rifiutata prima della creazione della cartella di consegna.
+
+Il lotto reale ha consegnato i primi due IFU della posa MUSE.2014-08-19T09:10:05.503. I due FITS archiviati contengono 13.881.775 e 13.875.353 righe. Le intestazioni e le impronte rileggono rispettivamente CHAN01 e CHAN02 della stessa posa. Il primo pacchetto completo resta in attesa delle altre 22 tabelle e del modello convergente del cielo.
