@@ -1,0 +1,1162 @@
+{
+  "schema": "BKL046_V602_INSTALLED_SCRIPT_LITERAL_INCLUDE_V1",
+  "installedBinarySha256": "76d2339130b58be3d112b66cafc578d9f859d80c96842b2ba2dfbbdcdc8b2943",
+  "v600IndexedScripts": 368,
+  "entries": [
+    {
+      "path": "src/scripts/AstrometricRegistration/AstrometricRegistration.js",
+      "version": "1.1.0",
+      "reachableFiles": 17,
+      "newScriptTreeFiles": 4,
+      "v600IndexedScriptsInClosure": 0,
+      "includesLibraryFiles": 13
+    },
+    {
+      "path": "src/scripts/BlindSolver/BlindSolver.js",
+      "version": "1.0.1",
+      "reachableFiles": 12,
+      "newScriptTreeFiles": 3,
+      "v600IndexedScriptsInClosure": 0,
+      "includesLibraryFiles": 9
+    },
+    {
+      "path": "src/scripts/FeatureRegistration/FeatureRegistration.js",
+      "version": "1.1.0",
+      "reachableFiles": 13,
+      "newScriptTreeFiles": 4,
+      "v600IndexedScriptsInClosure": 0,
+      "includesLibraryFiles": 9
+    },
+    {
+      "path": "src/scripts/FilterGenerator/FilterGenerator.js",
+      "version": "1.2.0",
+      "reachableFiles": 15,
+      "newScriptTreeFiles": 7,
+      "v600IndexedScriptsInClosure": 0,
+      "includesLibraryFiles": 8
+    },
+    {
+      "path": "src/scripts/PhotometricAnalysis/PhotometricAnalysis.js",
+      "version": "2.0.0",
+      "reachableFiles": 18,
+      "newScriptTreeFiles": 6,
+      "v600IndexedScriptsInClosure": 1,
+      "includesLibraryFiles": 11
+    },
+    {
+      "path": "src/scripts/SkyChartGenerator/SkyChartGenerator.js",
+      "version": "1.0.1",
+      "reachableFiles": 31,
+      "newScriptTreeFiles": 8,
+      "v600IndexedScriptsInClosure": 5,
+      "includesLibraryFiles": 18
+    },
+    {
+      "path": "src/scripts/WBPPLogAnalysis/WBPPLogAnalysis.js",
+      "version": "1.0.1",
+      "reachableFiles": 15,
+      "newScriptTreeFiles": 8,
+      "v600IndexedScriptsInClosure": 0,
+      "includesLibraryFiles": 7
+    }
+  ],
+  "uniqueFiles": 69,
+  "types": {
+    "notIndexedScriptTreeMember": 40,
+    "installedIncludeTree": 24,
+    "alreadyIndexedScript": 5
+  },
+  "unresolvedLiteralIncludes": [],
+  "nonliteralIncludeCount": 0,
+  "nodes": {
+    "include/pjsr/DataType.jsh": {
+      "sha256": "b18ba868eb69b40081049d8f1deb5e6ee10f932eefdb64921a4c7356b5f5a619",
+      "bytes": 3210,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/SeekMode.jsh": {
+      "sha256": "84484bfa53661d96ec790ff71f54c90ec4a0c25df8a6f48000b3a7817f5344fb",
+      "bytes": 1482,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/astrometry/AstrometricMetadata.js": {
+      "sha256": "122d6c4643427518b6c54935e6efed140e38295d16a1a529f309ce6b9d66bce7",
+      "bytes": 84887,
+      "includes": [
+        {
+          "line": 39,
+          "target": "include/pjsr/astrometry/DMath.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 40,
+          "target": "include/pjsr/astrometry/Projections.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 42,
+          "target": "include/pjsr/utility/PersistentObject.js",
+          "exists": true,
+          "kind": "includeRoot"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/astrometry/AstronomicalCatalogs.js": {
+      "sha256": "7d80a050f466d6a198bcdab3dfb444e74aab8300fcf0dea9575bf57bbc7ae03f",
+      "bytes": 247181,
+      "includes": [
+        {
+          "line": 24,
+          "target": "include/pjsr/astrometry/AstrometricMetadata.js",
+          "exists": true,
+          "kind": "includeRoot"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/astrometry/CatalogDownloaderDialog.js": {
+      "sha256": "3e94176bd6cd05afd0c4dec6d59e259eddf4a2d672a2abc39c6d7c489d8b347d",
+      "bytes": 17812,
+      "includes": [
+        {
+          "line": 24,
+          "target": "include/pjsr/astrometry/AstronomicalCatalogs.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 25,
+          "target": "include/pjsr/astrometry/SearchCoordinatesDialog.js",
+          "exists": true,
+          "kind": "includeRoot"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/astrometry/DMath.js": {
+      "sha256": "a1f06d7c20f9b00f040a3327dac3ef469deacbd89975c8f3e1567c561cd9335b",
+      "bytes": 5777,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/astrometry/ImageReprojection.js": {
+      "sha256": "db78b1f8079f751a3ef6dea15917502b46f3d66b2ddc9ffcf81f254485e6bacc",
+      "bytes": 5124,
+      "includes": [
+        {
+          "line": 24,
+          "target": "include/pjsr/astrometry/AstrometricMetadata.js",
+          "exists": true,
+          "kind": "includeRoot"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/astrometry/ObjectNameIndex.js": {
+      "sha256": "b88a72335653637581c88adf38d2b1df603b5b24982384b0956a4980d252b64f",
+      "bytes": 33352,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/astrometry/ProjectionConfigurationDialog.js": {
+      "sha256": "b461ea774346babf6e2f4f1ea4933786ea864e366d38330fba65010b18feddc7",
+      "bytes": 4942,
+      "includes": [
+        {
+          "line": 24,
+          "target": "include/pjsr/astrometry/Projections.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 25,
+          "target": "include/pjsr/astrometry/UtilityControls.js",
+          "exists": true,
+          "kind": "includeRoot"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/astrometry/Projections.js": {
+      "sha256": "e8dbe2dccbd8e51f6e9177780fa74d67dba82fede1c85ea3ed4b45ce8f34e798",
+      "bytes": 24159,
+      "includes": [
+        {
+          "line": 24,
+          "target": "include/pjsr/astrometry/DMath.js",
+          "exists": true,
+          "kind": "includeRoot"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/astrometry/SearchCoordinatesDialog.js": {
+      "sha256": "7b8b0a9ab40bcc94a9a5bc5104f214b7f158d04c00dc2645c91bc2375b9e9ef4",
+      "bytes": 35148,
+      "includes": [
+        {
+          "line": 28,
+          "target": "include/pjsr/astrometry/DMath.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 29,
+          "target": "include/pjsr/astrometry/UtilityControls.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 30,
+          "target": "include/pjsr/astrometry/ObjectNameIndex.js",
+          "exists": true,
+          "kind": "includeRoot"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/astrometry/UtilityControls.js": {
+      "sha256": "21516e29c5f2e4b3d2f3e932d8543c8a171cddd81e746129aaf63a8d8dd31be8",
+      "bytes": 18586,
+      "includes": [
+        {
+          "line": 24,
+          "target": "include/pjsr/controls/SimpleColorDialog.js",
+          "exists": true,
+          "kind": "includeRoot"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/controls/DateTimeEditor.js": {
+      "sha256": "3a74565a7a95744bd79ed0ffa065a205928d854a23ea24697d877266aa4425cc",
+      "bytes": 10768,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/controls/GeodeticCoordinatesEditor.js": {
+      "sha256": "5bb1f5db4d036112bd52bddc86268a53cc9003d701f7ea3ab31d2dd68dfeda61",
+      "bytes": 11901,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/controls/ImageView.js": {
+      "sha256": "d82e7a50ed1de0d8cee3670977497d38df98514079c1944ba8dac9481b309a52",
+      "bytes": 43503,
+      "includes": [
+        {
+          "line": 24,
+          "target": "include/pjsr/astrometry/AstrometricMetadata.js",
+          "exists": true,
+          "kind": "includeRoot"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/controls/SimpleColorDialog.js": {
+      "sha256": "3d8b730bfebb4850c719ee3a80681886e6f1aca5749d7ddd7019833c17a7bd4a",
+      "bytes": 7666,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/controls/Splitter.js": {
+      "sha256": "ac058ea46f037644351506fdb2f0703fac42ef614b220055f65c31dde3923e32",
+      "bytes": 12498,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/photometry/XPHOT.js": {
+      "sha256": "544bf82be2581cb3e09f7ec2292eeb269030d2690b2d1a3973b4a4088f0bd94c",
+      "bytes": 19542,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/utility/FontEmbedding.js": {
+      "sha256": "abacf0ec88fab7ee88a6828cd9ff3271edbbcd3b45f58ff6986e66afdde5f10c",
+      "bytes": 29139,
+      "includes": [
+        {
+          "line": 24,
+          "target": "include/pjsr/DataType.jsh",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 25,
+          "target": "include/pjsr/SeekMode.jsh",
+          "exists": true,
+          "kind": "includeRoot"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/utility/ImageRegistration.js": {
+      "sha256": "401d321e5e59eae15503f6b4b0dcc8a4bc4b194a67fcc1eabe60498ba806af3b",
+      "bytes": 788475,
+      "includes": [
+        {
+          "line": 80,
+          "target": "include/pjsr/controls/ImageView.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 81,
+          "target": "include/pjsr/controls/Splitter.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 82,
+          "target": "include/pjsr/utility/Parallel.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 83,
+          "target": "include/pjsr/utility/PersistentObject.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 84,
+          "target": "include/pjsr/utility/ScriptErrors.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 85,
+          "target": "include/pjsr/astrometry/AstrometricMetadata.js",
+          "exists": true,
+          "kind": "includeRoot"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/utility/Parallel.js": {
+      "sha256": "84a902c8061852328fb42ede8115f6247fa0420e14c753a704c9de8857acc22e",
+      "bytes": 16653,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/utility/PersistentObject.js": {
+      "sha256": "ed35a881fe93174e84f042bc4eb356f840ac55110cf1039c159a2291844fdd9d",
+      "bytes": 8838,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/utility/SVGCleaner.js": {
+      "sha256": "4759824a5cbc243e0ae5e59d3b35cf049790ca81b4cecd5354a9cb2c4fc51809",
+      "bytes": 19780,
+      "includes": [
+        {
+          "line": 24,
+          "target": "include/pjsr/utility/FontEmbedding.js",
+          "exists": true,
+          "kind": "includeRoot"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "include/pjsr/utility/ScriptErrors.js": {
+      "sha256": "645e7d0ae6616edcc3657c620d21efa91dd7b97ae0bbf606e186d0dbd8affebb",
+      "bytes": 7311,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/AnnotateImage/AnnotateImageDialog.js": {
+      "sha256": "9a4e7bb05e7583468951f48996daa4036cb34dc90ba56b6b4156ee4de3615b0c",
+      "bytes": 148276,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/AnnotateImage/AnnotationEngine.js": {
+      "sha256": "4b836a594d781abaa8f9402aeddfa62c3e704413e8a3859495ed7b8719652a1e",
+      "bytes": 98442,
+      "includes": [
+        {
+          "line": 18,
+          "target": "include/pjsr/utility/SVGCleaner.js",
+          "exists": true,
+          "kind": "includeRoot"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/AnnotateImage/Entity.js": {
+      "sha256": "8eed37dcb0e70d635b11b6396f237951b7172e7e297d47f9a5e57c0c3362f178",
+      "bytes": 24992,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/AnnotateImage/GraphicProperties.js": {
+      "sha256": "95520695c076e3c71526c2d73f43bb8e8e98290f6aabf4778173f93e6a8ea39a",
+      "bytes": 13981,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/AnnotateImage/Layer.js": {
+      "sha256": "4d0f011cdb84228f6f572f7dfc49b03af44c12ef604a3c607718aec0ca976d3e",
+      "bytes": 110254,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/AnnotateImage/LayerOptimizer.js": {
+      "sha256": "c7f66612bd0d694a959b4709948cf22d0b5d808aae7a6582dc914c3ec4e3c157",
+      "bytes": 16569,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/AstrometricRegistration/AstrometricRegistration.js": {
+      "sha256": "02128a8ec755cbac515ef09e7b19c5badd368cf102d12357a38953335587dbcf",
+      "bytes": 4032,
+      "includes": [
+        {
+          "line": 63,
+          "target": "include/pjsr/utility/ImageRegistration.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 64,
+          "target": "include/pjsr/astrometry/AstrometricMetadata.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 65,
+          "target": "include/pjsr/astrometry/ImageReprojection.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 66,
+          "target": "include/pjsr/astrometry/ProjectionConfigurationDialog.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 67,
+          "target": "src/scripts/AstrometricRegistration/AstrometricRegistrationEngine.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 68,
+          "target": "src/scripts/AstrometricRegistration/AstrometricRegistrationConfig.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 69,
+          "target": "src/scripts/AstrometricRegistration/AstrometricRegistrationDialog.js",
+          "exists": true,
+          "kind": "local"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/AstrometricRegistration/AstrometricRegistrationConfig.js": {
+      "sha256": "acb9d74ae710c7242de855b1a282f7ff409103444606cb271a660241c8d33b2c",
+      "bytes": 13631,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/AstrometricRegistration/AstrometricRegistrationDialog.js": {
+      "sha256": "08dacac8ac40b41baf2c6bf6b976f134016bed2bdde4c7d4ba1911b277f9ee0e",
+      "bytes": 72649,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/AstrometricRegistration/AstrometricRegistrationEngine.js": {
+      "sha256": "be6aef58f85ce86cd174bf6354529fc43a63acb598aae543f5cff7541284182a",
+      "bytes": 175825,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/BlindSolver/BlindSolver.js": {
+      "sha256": "cf117244161f18cfb2694486238bbddcd793d630d5114436f11fc645c0a1bd4e",
+      "bytes": 6047,
+      "includes": [
+        {
+          "line": 40,
+          "target": "include/pjsr/astrometry/AstrometricMetadata.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 41,
+          "target": "include/pjsr/astrometry/UtilityControls.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 42,
+          "target": "include/pjsr/utility/ScriptErrors.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 44,
+          "target": "src/scripts/BlindSolver/BlindSolverEngine.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 45,
+          "target": "src/scripts/BlindSolver/BlindSolverDialog.js",
+          "exists": true,
+          "kind": "local"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/BlindSolver/BlindSolverDialog.js": {
+      "sha256": "98becd4254f8e51fbecceba5f7deeb0838ca800139cae1abe34ff0470bdfb7b7",
+      "bytes": 36377,
+      "includes": [
+        {
+          "line": 17,
+          "target": "include/pjsr/astrometry/SearchCoordinatesDialog.js",
+          "exists": true,
+          "kind": "includeRoot"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/BlindSolver/BlindSolverEngine.js": {
+      "sha256": "ce315e997ff707d5af66b6b6eb2ff367f636d5c2719020d4663735fed40ec4ac",
+      "bytes": 72050,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/FeatureRegistration/FeatureRegistration.js": {
+      "sha256": "e915be8c5bde32dbd533900e784ff4a35b2f3794b645c5fb20f7919eaefe8aed",
+      "bytes": 4606,
+      "includes": [
+        {
+          "line": 83,
+          "target": "include/pjsr/utility/ImageRegistration.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 84,
+          "target": "src/scripts/FeatureRegistration/FeatureRegistrationEngine.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 85,
+          "target": "src/scripts/FeatureRegistration/FeatureRegistrationConfig.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 86,
+          "target": "src/scripts/FeatureRegistration/FeatureRegistrationDialog.js",
+          "exists": true,
+          "kind": "local"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/FeatureRegistration/FeatureRegistrationConfig.js": {
+      "sha256": "2aa36c9db898e602f17ca57a0f97f146fe3c6d6c7420396d908ac8b37e82ff86",
+      "bytes": 5763,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/FeatureRegistration/FeatureRegistrationDialog.js": {
+      "sha256": "45f47b0aa0cf6b1fa0f1b3f56259480372bb89ef7b6a375514a78e07d10ef2be",
+      "bytes": 17042,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/FeatureRegistration/FeatureRegistrationEngine.js": {
+      "sha256": "064b7edfdac9bd6b19656da4371a720f4dcfb35a814efa36ab0be7f82ffe8f75",
+      "bytes": 9449,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/FilterGenerator/FGDatabase.js": {
+      "sha256": "617e197311969ed778bf8cebbe31fa5e0648d0a1302f28e4da0980ddafda8b1b",
+      "bytes": 15930,
+      "includes": [
+        {
+          "line": 21,
+          "target": "src/scripts/FilterGenerator/FGEngine.js",
+          "exists": true,
+          "kind": "local"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/FilterGenerator/FGDialog.js": {
+      "sha256": "900a5557cd470d3921898687a1846e7650d7ea0412269e406eec82e3b37168e3",
+      "bytes": 125383,
+      "includes": [
+        {
+          "line": 21,
+          "target": "include/pjsr/controls/SimpleColorDialog.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 22,
+          "target": "include/pjsr/controls/Splitter.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 23,
+          "target": "include/pjsr/utility/ScriptErrors.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 25,
+          "target": "src/scripts/FilterGenerator/FGDatabase.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 26,
+          "target": "src/scripts/FilterGenerator/FGEngine.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 27,
+          "target": "src/scripts/FilterGenerator/FGFilterManager.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 28,
+          "target": "src/scripts/FilterGenerator/FGImageView.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 29,
+          "target": "src/scripts/FilterGenerator/FGSession.js",
+          "exists": true,
+          "kind": "local"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/FilterGenerator/FGEngine.js": {
+      "sha256": "d36c9366c9fa8c6edd4c6d848a3b6059c1ae47195969d0a7078f27432629366e",
+      "bytes": 26285,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/FilterGenerator/FGFilterManager.js": {
+      "sha256": "2fc356304262bb900907195731e6205811a78240140a8b8910be03d30a1e582d",
+      "bytes": 12048,
+      "includes": [
+        {
+          "line": 21,
+          "target": "src/scripts/FilterGenerator/FGDatabase.js",
+          "exists": true,
+          "kind": "local"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/FilterGenerator/FGImageView.js": {
+      "sha256": "bb5cb85611bc8be6b90cad4a88a794a39b0e3b55cd904ec6eb0e7239d045545f",
+      "bytes": 15536,
+      "includes": [
+        {
+          "line": 21,
+          "target": "include/pjsr/controls/ImageView.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 23,
+          "target": "src/scripts/FilterGenerator/FGEngine.js",
+          "exists": true,
+          "kind": "local"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/FilterGenerator/FGSession.js": {
+      "sha256": "d9f1aff69a0f43d3c1cafe19255ae5144b693cc8e75329f0c60e23eb675dc4f1",
+      "bytes": 9489,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/FilterGenerator/FilterGenerator.js": {
+      "sha256": "3ac8db7645824e7eb55d027f6c1051f0fa70e077bec2d91e3ff366dec93ba748",
+      "bytes": 3634,
+      "includes": [
+        {
+          "line": 56,
+          "target": "include/pjsr/utility/ScriptErrors.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 62,
+          "target": "src/scripts/FilterGenerator/FGDatabase.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 63,
+          "target": "src/scripts/FilterGenerator/FGDialog.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 64,
+          "target": "src/scripts/FilterGenerator/FGEngine.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 65,
+          "target": "src/scripts/FilterGenerator/FGFilterManager.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 66,
+          "target": "src/scripts/FilterGenerator/FGImageView.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 67,
+          "target": "src/scripts/FilterGenerator/FGSession.js",
+          "exists": true,
+          "kind": "local"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/PhotometricAnalysis/PhotometricAnalysis.js": {
+      "sha256": "cc1ab4d8cb29b5373ea7e659cd12ea4d1858b46c36e270d8a373a73d46b5f282",
+      "bytes": 4335,
+      "includes": [
+        {
+          "line": 50,
+          "target": "include/pjsr/astrometry/AstronomicalCatalogs.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 51,
+          "target": "include/pjsr/photometry/XPHOT.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 53,
+          "target": "src/scripts/PhotometricAnalysis/PhotometricAnalysisConfig.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 54,
+          "target": "src/scripts/PhotometricAnalysis/PhotometricAnalysisData.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 55,
+          "target": "src/scripts/PhotometricAnalysis/PhotometricAnalysisEngine.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 56,
+          "target": "src/scripts/PhotometricAnalysis/PhotometricAnalysisCharts.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 57,
+          "target": "src/scripts/PhotometricAnalysis/PhotometricAnalysisDialog.js",
+          "exists": true,
+          "kind": "local"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/PhotometricAnalysis/PhotometricAnalysisCharts.js": {
+      "sha256": "d237a896b42654fb4e97a313c9d8e4a7c826c741f0b8b3da05d9c026529feae7",
+      "bytes": 98455,
+      "includes": [
+        {
+          "line": 23,
+          "target": "src/scripts/AnnotateImage/Entity.js",
+          "exists": true,
+          "kind": "local"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/PhotometricAnalysis/PhotometricAnalysisConfig.js": {
+      "sha256": "ab64f16e3372f4f2d08d2a4a9b80f5e501e02f7227da4812546f9ba57c5d50a1",
+      "bytes": 36868,
+      "includes": [
+        {
+          "line": 18,
+          "target": "include/pjsr/utility/PersistentObject.js",
+          "exists": true,
+          "kind": "includeRoot"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/PhotometricAnalysis/PhotometricAnalysisData.js": {
+      "sha256": "b9b710d28267d9a60258406c44893faacc81c557a7f149b0b5642c7d1e9dec47",
+      "bytes": 59356,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/PhotometricAnalysis/PhotometricAnalysisDialog.js": {
+      "sha256": "c5d18300afc64ab8d08d14e3dc386a7643c3bb25480aeb18d19d51fd04784ac8",
+      "bytes": 241342,
+      "includes": [
+        {
+          "line": 18,
+          "target": "include/pjsr/controls/ImageView.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 19,
+          "target": "include/pjsr/controls/Splitter.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 20,
+          "target": "include/pjsr/controls/SimpleColorDialog.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 21,
+          "target": "include/pjsr/astrometry/AstrometricMetadata.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 22,
+          "target": "include/pjsr/astrometry/UtilityControls.js",
+          "exists": true,
+          "kind": "includeRoot"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/PhotometricAnalysis/PhotometricAnalysisEngine.js": {
+      "sha256": "948f93e09d8a3f227c6e1dc86ee375834762a7e9229fed8b058fd093421edca7",
+      "bytes": 207496,
+      "includes": [
+        {
+          "line": 18,
+          "target": "include/pjsr/utility/Parallel.js",
+          "exists": true,
+          "kind": "includeRoot"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/SkyChartGenerator/ChartDialog.js": {
+      "sha256": "6e38f1f934a21cf55ab1b322f46cf16655a63caa51701c0a4a8eef061652d691",
+      "bytes": 92495,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/SkyChartGenerator/ChartEngine.js": {
+      "sha256": "8d1fd7afabccc8a93755e27450bc1df559d247ad6ed71817ed5229d4eac2beab",
+      "bytes": 79673,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/SkyChartGenerator/ChartGraphics.js": {
+      "sha256": "30b8d3d7963b78a8ccd46cc6a8c4298eb559f7e571927e898982e3c25b6c007a",
+      "bytes": 37348,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/SkyChartGenerator/ChartLayers.js": {
+      "sha256": "3a2ba7387f96bbb6cb17e7e8143ded1cf81cf38981f408f6005dd829d36c3d6d",
+      "bytes": 94654,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/SkyChartGenerator/ChartObjectStyles.js": {
+      "sha256": "2d8b838422262d0e9c9f00903f95cea46ff877b67bc9f6d3a0818fa3f0853c9e",
+      "bytes": 11502,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/SkyChartGenerator/ChartStarNames.js": {
+      "sha256": "caa0a91c6a97dc7373debb184be412cb7b8202d1dd2f1721b2965aca76b8efca",
+      "bytes": 19993,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/SkyChartGenerator/SkyChartGenerator.js": {
+      "sha256": "529db8144fb3ed27398abdcd3bedf1bf8dcb77661e5450ce1aac047757a70724",
+      "bytes": 5678,
+      "includes": [
+        {
+          "line": 46,
+          "target": "include/pjsr/astrometry/AstrometricMetadata.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 47,
+          "target": "include/pjsr/astrometry/AstronomicalCatalogs.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 48,
+          "target": "include/pjsr/astrometry/CatalogDownloaderDialog.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 49,
+          "target": "include/pjsr/astrometry/SearchCoordinatesDialog.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 50,
+          "target": "include/pjsr/astrometry/UtilityControls.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 52,
+          "target": "include/pjsr/controls/GeodeticCoordinatesEditor.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 53,
+          "target": "include/pjsr/controls/ImageView.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 54,
+          "target": "include/pjsr/controls/DateTimeEditor.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 56,
+          "target": "include/pjsr/utility/ScriptErrors.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 62,
+          "target": "src/scripts/AnnotateImage/AnnotateImageDialog.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 63,
+          "target": "src/scripts/AnnotateImage/AnnotationEngine.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 64,
+          "target": "src/scripts/AnnotateImage/Entity.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 65,
+          "target": "src/scripts/AnnotateImage/GraphicProperties.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 66,
+          "target": "src/scripts/AnnotateImage/Layer.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 67,
+          "target": "src/scripts/AnnotateImage/LayerOptimizer.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 69,
+          "target": "src/scripts/SkyChartGenerator/ChartGraphics.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 70,
+          "target": "src/scripts/SkyChartGenerator/ChartStarNames.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 71,
+          "target": "src/scripts/SkyChartGenerator/ChartEngine.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 72,
+          "target": "src/scripts/SkyChartGenerator/ChartLayers.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 73,
+          "target": "src/scripts/SkyChartGenerator/ChartObjectStyles.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 74,
+          "target": "src/scripts/SkyChartGenerator/ChartDialog.js",
+          "exists": true,
+          "kind": "local"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/WBPPLogAnalysis/WBPPLogAnalysis.js": {
+      "sha256": "dfc4fa33bb8b977a4bfe37f4c64b65f8dbabb0709f0bc1b64396a26844a54c34",
+      "bytes": 10132,
+      "includes": [
+        {
+          "line": 42,
+          "target": "include/pjsr/utility/ScriptErrors.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 43,
+          "target": "include/pjsr/controls/Splitter.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 44,
+          "target": "include/pjsr/controls/ImageView.js",
+          "exists": true,
+          "kind": "includeRoot"
+        },
+        {
+          "line": 46,
+          "target": "src/scripts/WBPPLogAnalysis/WBPPLogAnalysisModel.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 47,
+          "target": "src/scripts/WBPPLogAnalysis/WBPPLogAnalysisParser.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 48,
+          "target": "src/scripts/WBPPLogAnalysis/WBPPLogAnalysisAnalyzer.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 49,
+          "target": "src/scripts/WBPPLogAnalysis/WBPPLogAnalysisReport.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 50,
+          "target": "src/scripts/WBPPLogAnalysis/WBPPLogAnalysisLogView.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 51,
+          "target": "src/scripts/WBPPLogAnalysis/WBPPLogAnalysisPreview.js",
+          "exists": true,
+          "kind": "local"
+        },
+        {
+          "line": 52,
+          "target": "src/scripts/WBPPLogAnalysis/WBPPLogAnalysisDialog.js",
+          "exists": true,
+          "kind": "local"
+        }
+      ],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/WBPPLogAnalysis/WBPPLogAnalysisAnalyzer.js": {
+      "sha256": "3857d51e390d9ad7ce9a6de0669a937967aca2a201d93d77a31e6ba8d3674ce8",
+      "bytes": 12190,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/WBPPLogAnalysis/WBPPLogAnalysisDialog.js": {
+      "sha256": "5a315c4307054d30c7a8414b12de70479a9160332c82ffc444d728726c0276d3",
+      "bytes": 55851,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/WBPPLogAnalysis/WBPPLogAnalysisLogView.js": {
+      "sha256": "9a1753e6c38f5829fc463c0f9d4c0bfd751a643ea618fd9385f0f67fe785e54d",
+      "bytes": 12410,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/WBPPLogAnalysis/WBPPLogAnalysisModel.js": {
+      "sha256": "8ee036e5126ed0d4417d1ea7afe2a1679d2c7087c5cd6e7eadd6034486790b5a",
+      "bytes": 17495,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/WBPPLogAnalysis/WBPPLogAnalysisParser.js": {
+      "sha256": "709fbdc05ddfa46c7553786923a0827c6c3abdc2445bb4debb184f8f6ac8e6e9",
+      "bytes": 83762,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/WBPPLogAnalysis/WBPPLogAnalysisPreview.js": {
+      "sha256": "d846cb81eff780dd718c9490f3a6b2cee4c17983ef565dd8c3452d31c58f73f3",
+      "bytes": 8310,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    },
+    "src/scripts/WBPPLogAnalysis/WBPPLogAnalysisReport.js": {
+      "sha256": "8089596531ddf0a98890250168b074855dd419ca8c87958ef105136f27088485",
+      "bytes": 21944,
+      "includes": [],
+      "nonliteralIncludeLines": []
+    }
+  },
+  "sourceExecuted": false,
+  "productionRequirementIndexChanged": false,
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

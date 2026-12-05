@@ -1,0 +1,56 @@
+{
+  "schema": "BKL046_A826_LSF_SOURCE_VERSION_COMPARISON_V1",
+  "archiveSha256": {
+    "1.6": "6c4715cd3e3a1a9986a319a256ccbbdb0d992931c8ada342c1de40635bed44d6",
+    "1.6.2": "a4e3ad0074d4487e65631b539ae64efc950aab7a881b79f0ee8e97e6e7802a4a",
+    "2.8.7": "c74a958eb3c02b3e209dcecff63700db557d2f3fd186a64d9b3df4aa5054c658"
+  },
+  "sourceFileSha256": {
+    "1.6": {
+      "muse/muse_lsf_params.c": "c4a9409737f32b3ab68463822ca95ceacf0a37028e7302ed3769153af92b910f",
+      "recipes/muse_create_sky.c": "f9acd1758861bc2eb814872dcb2d0794ba04ec1d54b3dbd72177253f9d0f730c",
+      "recipes/muse_scipost.c": "286c32106080e2d0d6773e938fa3991b9b838201de6202ddd429e168386103bd"
+    },
+    "1.6.2": {
+      "muse/muse_lsf_params.c": "c4a9409737f32b3ab68463822ca95ceacf0a37028e7302ed3769153af92b910f",
+      "recipes/muse_create_sky.c": "f9acd1758861bc2eb814872dcb2d0794ba04ec1d54b3dbd72177253f9d0f730c",
+      "recipes/muse_scipost.c": "286c32106080e2d0d6773e938fa3991b9b838201de6202ddd429e168386103bd"
+    },
+    "2.8.7": {
+      "muse/muse_lsf_params.c": "651ac97d6ea0daff10b04c8d7be291a39a070c6979d432dcd193ff6332852e98",
+      "recipes/muse_create_sky.c": "9b4d245dd123d3d5f5cdeb6d8e7bfecefa884f6d376d134efaf5afb980c0679e",
+      "recipes/muse_scipost.c": "26fae5927e7a793d23d63c8bb25b6de2540bea3eeb5f182fa1af4e74fae65bea"
+    }
+  },
+  "filesExactlySharedBy16And162": [
+    "muse/muse_lsf_params.c",
+    "recipes/muse_create_sky.c",
+    "recipes/muse_scipost.c"
+  ],
+  "functionsExactlySharedAcrossThreeVersions": {
+    "muse_lsf_params_load": {
+      "bytes": 2954,
+      "sha256": "55b44a44f0791bb59b422e58f062cb14b329567973dc81fa379ef140d19a1a00"
+    },
+    "muse_lsf_G": {
+      "bytes": 1004,
+      "sha256": "7543b62e36637e8c570cef3914f6726a5d1364babb61fca83f50ca15e5d6cde3"
+    },
+    "muse_lsf_params_apply": {
+      "bytes": 2560,
+      "sha256": "9bf995c63dcc8bc39852bbd99cddaabd334853c3d7bb324a4f3471a903127100"
+    },
+    "muse_lsf_params_spectrum": {
+      "bytes": 1271,
+      "sha256": "6692b88cb15c62ffca206a103a65aa90cb2a0f99d1d09276021832d56900f1ee"
+    },
+    "muse_lsf_fwhm_lambda": {
+      "bytes": 1715,
+      "sha256": "0a35d814559fb10b5145f75c7bd65889cf0e314f408c8adcaff5800f32d8df07"
+    }
+  },
+  "fullRecipesIdenticalBetween16And287": false,
+  "historical161ExactSourceRetrieved": false,
+  "compiledBehaviorVerified": false,
+  "scientificClosuresAdded": 0
+}

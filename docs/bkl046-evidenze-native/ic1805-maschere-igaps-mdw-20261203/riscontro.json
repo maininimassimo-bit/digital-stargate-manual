@@ -1,0 +1,158 @@
+{
+  "fields": {
+    "0842_nov2013": {
+      "highInAllThreeOnJointTopQuartiles": 4,
+      "igapsViewAgreementOnJointTopQuartiles": 1.0,
+      "jointCells": 17,
+      "maskSelectionCountPerViewOnJointCells": 5,
+      "mdwVsIgapsFirstViewOnJointTopQuartiles": 0.6666666666666666,
+      "mdwVsIgapsSecondViewOnJointTopQuartiles": 0.6666666666666666
+    },
+    "0857_nov2003": {
+      "highInAllThreeOnJointTopQuartiles": 4,
+      "igapsViewAgreementOnJointTopQuartiles": 0.6666666666666666,
+      "jointCells": 18,
+      "maskSelectionCountPerViewOnJointCells": 5,
+      "mdwVsIgapsFirstViewOnJointTopQuartiles": 0.6666666666666666,
+      "mdwVsIgapsSecondViewOnJointTopQuartiles": 1.0
+    },
+    "0872_nov2003": {
+      "highInAllThreeOnJointTopQuartiles": 4,
+      "igapsViewAgreementOnJointTopQuartiles": 1.0,
+      "jointCells": 17,
+      "maskSelectionCountPerViewOnJointCells": 5,
+      "mdwVsIgapsFirstViewOnJointTopQuartiles": 0.6666666666666666,
+      "mdwVsIgapsSecondViewOnJointTopQuartiles": 0.6666666666666666
+    }
+  },
+  "inputHashes": {
+    "igaps": "de5a74882f3bb59fc4edc06305e54b8dc495b51d99180c980fd680aee7e2b099",
+    "mdw": "d07e137b4bce3258511d3348a3445954cbe44a82f574fc6aa10c9b6c10bf5e14"
+  },
+  "nativeExecutions": 0,
+  "noCalibrationAcrossInstruments": true,
+  "schema": "BKL046_IC1805_IGAPS_MDW_JOINT_COVERAGE_V1",
+  "scientificClosures": 0,
+  "strategies": {
+    "bothInstrumentsMeasured": {
+      "cells": 52,
+      "folds": {
+        "bottom": [
+          7,
+          45
+        ],
+        "left": [
+          0,
+          52
+        ],
+        "parity0": [
+          25,
+          27
+        ],
+        "parity1": [
+          27,
+          25
+        ],
+        "right": [
+          8,
+          44
+        ],
+        "top": [
+          4,
+          48
+        ]
+      },
+      "minCellsAcrossFolds": 0
+    },
+    "bothMeasuredExcludeIfMdwOrBothIgapsViewsBright": {
+      "cells": 29,
+      "folds": {
+        "bottom": [
+          6,
+          23
+        ],
+        "left": [
+          0,
+          29
+        ],
+        "parity0": [
+          13,
+          16
+        ],
+        "parity1": [
+          16,
+          13
+        ],
+        "right": [
+          6,
+          23
+        ],
+        "top": [
+          3,
+          26
+        ]
+      },
+      "minCellsAcrossFolds": 0
+    },
+    "bothMeasuredExcludeIfMdwOrEitherIgapsViewBright": {
+      "cells": 29,
+      "folds": {
+        "bottom": [
+          6,
+          23
+        ],
+        "left": [
+          0,
+          29
+        ],
+        "parity0": [
+          13,
+          16
+        ],
+        "parity1": [
+          16,
+          13
+        ],
+        "right": [
+          6,
+          23
+        ],
+        "top": [
+          3,
+          26
+        ]
+      },
+      "minCellsAcrossFolds": 0
+    },
+    "mdwMeasuredWithAdditionalIgapsVetoWhereAvailable": {
+      "cells": 128,
+      "folds": {
+        "bottom": [
+          23,
+          105
+        ],
+        "left": [
+          24,
+          104
+        ],
+        "parity0": [
+          62,
+          66
+        ],
+        "parity1": [
+          66,
+          62
+        ],
+        "right": [
+          13,
+          115
+        ],
+        "top": [
+          21,
+          107
+        ]
+      },
+      "minCellsAcrossFolds": 13
+    }
+  }
+}

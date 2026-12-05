@@ -1,0 +1,48 @@
+{
+  "status": "FROZEN_DETERMINISTIC_INFORMATION_COUNTEREXAMPLE",
+  "date": "2026-10-13",
+  "geometry": [
+    32,
+    32
+  ],
+  "framesPerEnsemble": 8,
+  "masterLevel": 0.25,
+  "deltaAmplitude": 0.0009765625,
+  "frameSigns": [
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1
+  ],
+  "spatialPatterns": [
+    "constant",
+    "checkerboard"
+  ],
+  "combiner": "Unweighted arithmetic mean; not a native PixInsight integration claim",
+  "aperture": {
+    "x0": 12,
+    "y0": 12,
+    "width": 8,
+    "height": 8
+  },
+  "claimsToCheck": [
+    "Both distinct frame ensembles yield byte-identical arithmetic-mean master arrays.",
+    "Both yield identical unbiased per-pixel sample variance and variance-of-mean maps.",
+    "Frame-aperture sum sample variance divided by8 differs despite identical master/diagonal variance map.",
+    "Diagonal variance sum underestimates correlated constant-pattern aperture variance by64 and overestimates checkerboard zero empirical aperture variance."
+  ],
+  "tolerance": 0,
+  "limits": [
+    "Deterministic paired perturbations are an information counterexample, not independent random noise realizations.",
+    "Empirical sample covariance is not an estimate validated against population uncertainty here.",
+    "Arithmetic mean only; no claim about clipping, weighted or native integration operators.",
+    "No native PixInsight execution, model training or scientific family closure."
+  ],
+  "newIndependentNoiseFields": 0,
+  "activatedInPortal": false,
+  "completeStudy": false
+}

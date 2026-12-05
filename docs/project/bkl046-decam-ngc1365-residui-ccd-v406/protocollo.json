@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_NGC1365_CCD_RESIDUALS_PLAN_V1",
+  "photometrySha256": "fe0fd32d6179cf63b66da0dc819f3b6ac32871a2bf89b3e89e82725a03326bd4",
+  "cohort": "All 122 stars from v405, with the original CCD and all three visits. No target fit, exclusions or clipping.",
+  "models": ["raw", "NGC1291 rate", "NGC253 rate"],
+  "method": "In each visit and band decompose mean squared residual into squared global mean, star-weighted between-CCD mean variance and star-weighted within-CCD variance. Report CCD means, centered RMS, and the same-star intervisit RMS differences. Reconstruct the frozen v405 RMS for every evaluated case.",
+  "interpretation": "Descriptive diagnostics of additive shifts and residual structure; no new model promotion or statistical independence of stars repeated by visit."
+}

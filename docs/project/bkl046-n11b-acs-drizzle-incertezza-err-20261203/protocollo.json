@@ -1,0 +1,27 @@
+{
+  "schema": "BKL046_N11B_EXPOSURE_ERR_PROPAGATION_V1",
+  "fields": [
+    "4662155977299073920",
+    "4662155977262805504"
+  ],
+  "filters": [
+    "f660n"
+  ],
+  "configuration": {
+    "scaleArcsec": 0.05,
+    "phasePixels": 0.5,
+    "pixfrac": [
+      0.7,
+      1
+    ],
+    "alignment": [
+      "gaia",
+      "centered"
+    ]
+  },
+  "scope": "Four F660N rotation-free drizzle configurations that showed weight-dependent sign changes for the target, plus same geometries for the source with complete DQ coverage.",
+  "draws": 256,
+  "seed": 4662155977,
+  "design": "Condition on the nominal centre, original DQ-zero input support, common output context of all four exposures, measured per-input ERR and exact original drizzle geometry. Propagate independent Gaussian detector input noise through Square drizzle. Compare with output-pixel independent diagonal model at the same aperture, and observed source fraction difference between the two exposures of each visit.",
+  "limits": "Uncertainty is the linearized conditional ERR contribution only. Ignore uncertainty in centring, PSF, ERR calibration, signal or sky model, physical detector covariance, and background variation. Do not interpret discrepancy ratios as z-scores or formal significance."
+}

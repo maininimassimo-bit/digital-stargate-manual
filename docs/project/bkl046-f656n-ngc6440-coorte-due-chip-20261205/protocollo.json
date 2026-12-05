@@ -1,0 +1,14 @@
+{
+  "schema": "BKL046_NGC6440_TWO_UVIS_NECESSARY_SUPPORT_V1",
+  "cohort": "30 archived FLC exposures of HST program 13410, 420 pairs across different dates",
+  "frozenCohortSha256": "e1fc4791a614721231b4cabddac265b00dc5a22e989b72becc4e8e55ec0c3d84",
+  "frozenUVIS2ResultSha256": "fe5f4c6eebd3df62e889c00c949b158daebfd53c725fce1064e5cf5914dda767",
+  "gaiaSha256": "67a730380310ec8d789cea1548e79a796e31c6061f17fe2502f8dbe89823c509",
+  "sourceCropSha256": "e7850ca28a838d15cc6f992a12a75a961e628b970549762214a74d6ed657adeb",
+  "minimumPerGroup": 20,
+  "pairingRule": "Keep the same UVIS chip between the two visits; no cross-chip match or source counted twice.",
+  "split": "Use the existing 96-pixel detector block function on the second member of each frozen pair.",
+  "support": "Reproduce all UVIS2 support rows using the finite SCI and positive finite ERR conditions and frozen DQ rules before fitting the background. Repeat on UVIS1. Report pooled counts as a support bound pending cross-chip calibration.",
+  "stoppingRule": "Evaluate all frozen pairs without choosing exposures or modifying thresholds from observed counts.",
+  "photometricEndpoints": false
+}

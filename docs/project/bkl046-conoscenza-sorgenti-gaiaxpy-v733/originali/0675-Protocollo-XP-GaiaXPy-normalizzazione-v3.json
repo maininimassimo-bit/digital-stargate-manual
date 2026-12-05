@@ -1,0 +1,40 @@
+{
+  "status": "FROZEN_SOURCE_PINNED_NORMALIZATION_FOLLOWUP_BEFORE_EXECUTION",
+  "commit": "349e9a435d81de50b4c09bc4afb14548acc2c9ac",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/gaia-dpci/GaiaXPy/349e9a435d81de50b4c09bc4afb14548acc2c9ac/src/gaiaxpy/spectrum/utils.py",
+      "name": "Source-GaiaXPy-spectrum-utils-pinned-v1.py",
+      "sha256": "a96ed7d48ddde761c27b3eb78d4da40586f1e41329a4c8331025cbc2e9d95e36",
+      "bytes": 3569
+    },
+    {
+      "url": "https://raw.githubusercontent.com/gaia-dpci/GaiaXPy/349e9a435d81de50b4c09bc4afb14548acc2c9ac/src/gaiaxpy/core/generic_functions.py",
+      "name": "Source-GaiaXPy-generic-functions-pinned-v1.py",
+      "sha256": "0a7ceeec2a9d583df997beb618c680f9e01495adcf76637e623830c9fb04bc14",
+      "bytes": 22444
+    },
+    {
+      "url": "https://raw.githubusercontent.com/gaia-dpci/GaiaXPy/349e9a435d81de50b4c09bc4afb14548acc2c9ac/LICENSE",
+      "name": "Source-GaiaXPy-LICENSE-v1.txt",
+      "sha256": "33cb0b94c146fadf81b83beb1e67d7aa7944bc77ecdd5aa911ee1d94e1817e77",
+      "bytes": 1511
+    }
+  ],
+  "parentReportSha256": "40ebbc37dabd8f1958ab33548c86596b49084411a9028cdc9c4412d8620fda47",
+  "targetFunction": "_correlation_to_covariance_dr3int5",
+  "rowDispatch": "get_covariance_matrix uses this branch for coefficient_correlations/coefficient_errors/standard_deviation when no supplied covariance matrix is present.",
+  "formula": "diag(formal_errors/standard_deviation) @ correlation @ diag(formal_errors/standard_deviation)",
+  "oldReportQualification": "v2 is the unnormalized formal-error matrix, not equivalent to this pinned GaiaXPy branch. Preserve all old results and failure.",
+  "plannedCases": [
+    "The same acquired BP and RP candidate arrays, full55 parameters.",
+    "Compare explicit pairwise formula to reviewed AST-extracted source function.",
+    "Generic variances retain old weights; no physical filter interpretation.",
+    "No covariance symmetry data repair or source value changes."
+  ],
+  "relativeNumericTolerance": 1e-12,
+  "scientificAdmission": false,
+  "nativePixInsightEquivalenceEstablished": false,
+  "physicalFluxCovarianceValidated": false,
+  "completeStudy": false
+}

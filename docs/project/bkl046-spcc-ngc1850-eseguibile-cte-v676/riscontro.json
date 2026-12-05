@@ -1,0 +1,140 @@
+{
+  "schema": "BKL046-NGC1850-hst1pass-execution-v676",
+  "cases": [
+    {
+      "case": "F502N",
+      "image": "ibch01tvq_flt.fits",
+      "model": "STDPSF_WFC3UV_F475Wx.fits",
+      "exitCode": 0,
+      "userSubarrayRejected": true,
+      "catalogRows": 0,
+      "fpExceptionsReported": false
+    },
+    {
+      "case": "F656N",
+      "image": "ibch01ttq_flt.fits",
+      "model": "STDPSF_WFC3UV_F621M.fits",
+      "exitCode": 0,
+      "userSubarrayRejected": true,
+      "catalogRows": 0,
+      "fpExceptionsReported": false
+    },
+    {
+      "case": "F673N",
+      "image": "ibch01u9q_flt.fits",
+      "model": "STDPSF_WFC3UV_F775W.fits",
+      "exitCode": 0,
+      "userSubarrayRejected": true,
+      "catalogRows": 0,
+      "fpExceptionsReported": false
+    },
+    {
+      "case": "FLT",
+      "image": "icza01bbq_flt.fits",
+      "model": "STDPSF_WFC3UV_F621M.fits",
+      "exitCode": 0,
+      "userSubarrayRejected": false,
+      "catalogRows": 6560,
+      "fpExceptionsReported": true
+    },
+    {
+      "case": "FLC",
+      "image": "icza01bbq_flc.fits",
+      "model": "STDPSF_WFC3UV_F621M.fits",
+      "exitCode": 0,
+      "userSubarrayRejected": false,
+      "catalogRows": 6455,
+      "fpExceptionsReported": true
+    }
+  ],
+  "fullFrameReferenceMatches": [
+    {
+      "sourceId": "4661271072268077952",
+      "fitsXY": [
+        1266.6821801974577,
+        1510.8192796012938
+      ],
+      "results": {
+        "FLT": {
+          "matchesWithinPixel": 1,
+          "separationPx": 0.05782761828686004,
+          "m": -11.832,
+          "M": -11.859,
+          "q": 0.057,
+          "sky": 8.94,
+          "tableSky": 29.06,
+          "tableCorrectionMag": 0.026999999999999247
+        },
+        "FLC": {
+          "matchesWithinPixel": 1,
+          "separationPx": 0.03914265542456928,
+          "m": -11.851,
+          "M": -11.851,
+          "q": 0.066,
+          "sky": 8.62,
+          "tableSky": 28.74,
+          "tableCorrectionMag": 0.0
+        }
+      }
+    },
+    {
+      "sourceId": "4661271076597871488",
+      "fitsXY": [
+        1346.7611199620005,
+        1532.7915377079607
+      ],
+      "results": {
+        "FLT": {
+          "matchesWithinPixel": 1,
+          "separationPx": 0.1340008880181492,
+          "m": -9.753,
+          "M": -9.813,
+          "q": 0.06,
+          "sky": 6.21,
+          "tableSky": 26.46,
+          "tableCorrectionMag": 0.0600000000000005
+        },
+        "FLC": {
+          "matchesWithinPixel": 1,
+          "separationPx": 0.07523670445389029,
+          "m": -9.805,
+          "M": -9.805,
+          "q": 0.072,
+          "sky": 6.13,
+          "tableSky": 26.38,
+          "tableCorrectionMag": 0.0
+        }
+      }
+    },
+    {
+      "sourceId": "4661271076629345152",
+      "fitsXY": [
+        1254.3908530155607,
+        774.3219852609119
+      ],
+      "results": {
+        "FLT": {
+          "matchesWithinPixel": 1,
+          "separationPx": 0.05592124536195108,
+          "m": -13.743,
+          "M": -13.751,
+          "q": 0.035,
+          "sky": 21.36,
+          "tableSky": 41.24,
+          "tableCorrectionMag": 0.007999999999999119
+        },
+        "FLC": {
+          "matchesWithinPixel": 1,
+          "separationPx": 0.05031677844020988,
+          "m": -13.748,
+          "M": -13.748,
+          "q": 0.036,
+          "sky": 21.43,
+          "tableSky": 41.3,
+          "tableCorrectionMag": 0.0
+        }
+      }
+    }
+  ],
+  "scientificClosures": 0
+}

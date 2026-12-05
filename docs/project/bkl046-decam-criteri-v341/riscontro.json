@@ -1,0 +1,995 @@
+{
+  "axes": [
+    {
+      "decamContribution": null,
+      "existingNextProof": "Freeze acquisition-level Bayer physical identity and compare same-pattern controls on independent cameras.",
+      "followupEvidenceVersions": [],
+      "id": "CFA_DITHER_DRIZZLE/1",
+      "scientificClosed": false,
+      "title": "Four Bayer patterns"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Join true dithers, registration residuals and native controls at the same scale on Bayer acquisitions.",
+      "followupEvidenceVersions": [],
+      "id": "CFA_DITHER_DRIZZLE/2",
+      "scientificClosed": false,
+      "title": "Subpixel dither diversity versus repeated identical offsets"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Complete the released 1719 paired cases and verify support geometry, weight and missing-pixel propagation before extending the domain.",
+      "followupEvidenceVersions": [],
+      "id": "CFA_DITHER_DRIZZLE/3",
+      "scientificClosed": false,
+      "title": "Coverage holes and varying weights"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Use a matched angular-scale native protocol with explicit comparison of the four patterns and registration conditions.",
+      "followupEvidenceVersions": [],
+      "id": "CFA_DITHER_DRIZZLE/4",
+      "scientificClosed": false,
+      "title": "Debayer/registration/drizzle alternatives at matched angular scale"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Measure diffuse contrast and absolute background separately on independent fields, retaining over-tolerance and undefined outcomes.",
+      "followupEvidenceVersions": [
+        306
+      ],
+      "followupRemaining": "Verify independent diffuse-support geometry with a frozen truth, uncertainty, and native replay.",
+      "id": "DIFFUSE_BACKGROUND/1",
+      "scientificClosed": false,
+      "title": "Analytic low-contrast filaments and broad diffuse components"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Use separately introduced additive and multiplicative terms with pre-defined support, boundary and detector calibration controls.",
+      "followupEvidenceVersions": [
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317
+      ],
+      "followupRemaining": "Separate additive background and physical gain on independent native data with detector calibration traceable across fields, and retain the held-out gain failure.",
+      "id": "DIFFUSE_BACKGROUND/2",
+      "scientificClosed": false,
+      "title": "Additive gradients and multiplicative sensitivity variation separately"
+    },
+    {
+      "decamContribution": {
+        "needed": "An independent field-edge protocol, known diffuse truth on fixed masks, and reproducible native measurements.",
+        "references": [
+          {
+            "archiveSha256": "6adcc750b5618a1dd839996bfa58634ecb687cae1d22a802ff2174b0b7cb10b0",
+            "commit": "e4f6aed0c6e839c9e58ca780a540dff12828cf67",
+            "knowledgePath": "docs/project/bkl046-decam-xp-contrasti-ccd-v297/conoscenza-v297.json",
+            "verificationSha256": "233d8b9b1fa58b329451ec447c80e985c3df2f9ddb1f9e94cb95db8202407511"
+          },
+          {
+            "archiveSha256": "cb47cb8dd27f909b0b39ae3de2b8f3ec0bc7de562c316925503ff899bb3a6527",
+            "commit": "508b3acc06e68246d74baaf7e12bc4beacdd8e3c",
+            "knowledgePath": "docs/project/bkl046-decam-m83-centratura-v298/conoscenza-v298.json",
+            "verificationSha256": "c20373458c4ea511a599bc37aa34e39f42f2e71111052a4b7ff25eb6ad701b01"
+          },
+          {
+            "archiveSha256": "b4443364b4e9cd6641884c6813bddbe7999bc35fd36631f26e7f69dd5d148b3e",
+            "commit": "1ceb57edd0c5e38dfca6056a71c503ede2801c41",
+            "knowledgePath": "docs/project/bkl046-decam-m83-fondo-spaziale-v299/conoscenza-v299.json",
+            "verificationSha256": "c74d2216f11b66dbec94ad3a4da18cf029ceb0146056e5747d2167086e001fa6"
+          },
+          {
+            "archiveSha256": "8b89691490f6dbee5cb921fc5971a4c846a3ff5ca30014f2f176a239a7deb2f3",
+            "commit": "7b3ae04c1b04bbf16676660327ee7ec1c7265c21",
+            "knowledgePath": "docs/project/bkl046-decam-m83-iniezioni-v300/conoscenza-v300.json",
+            "verificationSha256": "5e3bbfa49990c698604476e29849261931030cd27006bb7f37671480b1975864"
+          },
+          {
+            "archiveSha256": "7f7c318e7eb5ce187bd2ce9ab9263551cb04ca3d23589162f6b96d54e6644c2c",
+            "commit": "5a25e0181eed115722e5ff4add63c13cf722b6e2",
+            "knowledgePath": "docs/project/bkl046-decam-iniezioni-flusso-comune-v301/conoscenza-v301.json",
+            "verificationSha256": "2d141a720bcc408f432b0d4f44516e756e67a7a92a8461dc70c935bce5bdf664"
+          },
+          {
+            "archiveSha256": "1cb5b303fec85c0136cf315d5346ef5a41536a88902b593306afb47112a17cb0",
+            "commit": "430ffed699c265627fe440779b64eb2b653e2bd2",
+            "knowledgePath": "docs/project/bkl046-decam-astensione-v302/conoscenza-v302.json",
+            "verificationSha256": "1c257df9e7ac6ab66d501a6225e90f7d751fa9b5c7faa1b1f8094044aa66964a"
+          },
+          {
+            "archiveSha256": "d74eb24bc4f118bb4f6bc20689017aefe68db1aed72b088e45987041e9370fd6",
+            "commit": "0353385a268facc8905a8608ab27f31144a33b56",
+            "knowledgePath": "docs/project/bkl046-decam-trasferimento-soglia-v303/conoscenza-v303.json",
+            "verificationSha256": "b9a43b4477f8a500ab23b4be0de2a772741bc872f4c102b5b6895a6e9c558629"
+          }
+        ],
+        "verified": "Sensitivity of S12 aperture contrasts to background and centering, fixed real-pixel injections, failed weak-source abstention and an empirical limit that did not transfer.",
+        "versions": [
+          297,
+          298,
+          299,
+          300,
+          301,
+          302,
+          303
+        ]
+      },
+      "existingNextProof": "Measure background contamination and edge bias on fixed masks and controlled held-out fields.",
+      "followupEvidenceVersions": [
+        306,
+        307,
+        317
+      ],
+      "followupRemaining": "Replay edge and contaminated-sample cases natively on independent fields with a frozen reference and abstention bounds.",
+      "id": "DIFFUSE_BACKGROUND/3",
+      "scientificClosed": false,
+      "title": "Contaminated background samples and field edges"
+    },
+    {
+      "decamContribution": {
+        "needed": "Native channel mapping, admissible detector-specific measured passbands, common support and references spanning the required filters.",
+        "references": [
+          {
+            "archiveSha256": "7911c15c51daa1240288bc04bb02acb6bdf9eb10e5265f0016c3577427192fa0",
+            "commit": "c8a26d936b5ad46d61824b172d179b0416cadcc1",
+            "knowledgePath": "docs/project/bkl046-decam-gaia-v292/conoscenza-v292.json",
+            "verificationSha256": "a525061d5c1edbc364d70d5e74e5a4baacbdfc77a4554202095042b4f5793e29"
+          },
+          {
+            "archiveSha256": "17813da21379819b142616f73ad867cebd4a419134b5a1a37e202cdc078fdacf",
+            "commit": "51b59831787dfaa6c41743d22fdb48054a62fa43",
+            "knowledgePath": "docs/project/bkl046-decam-xp-v294/conoscenza-v294.json",
+            "verificationSha256": "1aabce42b4d3641fe608afb18a4ba7020e07c2b937ad58803d70b7ff61b1ac37"
+          },
+          {
+            "archiveSha256": "92bf8367152972ec057b6c3e156fb7caac7def5172ed7cf5e6e8ba6c39e7256c",
+            "commit": "afdec444cffb52075fdf28280fe676350b1b9811",
+            "knowledgePath": "docs/project/bkl046-decam-xp-sintesi-v295/conoscenza-v295.json",
+            "verificationSha256": "4ede3d037c491062c46ebc54e57cc02a21ca8126faa984514b0cf0ebdb2b43e5"
+          },
+          {
+            "archiveSha256": "d15a2d8c5451456555812ae875d23a7464fc427f6764d6117cc0bba34e2f7aac",
+            "commit": "d1d6c80e026f2d601441280a99d729e211d2c7b5",
+            "knowledgePath": "docs/project/bkl046-decam-xp-indipendenti-v296/conoscenza-v296.json",
+            "verificationSha256": "880115d10ce9dd797ce39f54ff648a5319b8cc960bada8310ae6c780d15e38c8"
+          }
+        ],
+        "verified": "Gaia association, continuous XP coverage and external DECam r relative comparison with the mean focal-plane passband.",
+        "versions": [
+          292,
+          294,
+          295,
+          296
+        ]
+      },
+      "existingNextProof": "Align native channel mappings to independently identified targets, measured passbands and common support.",
+      "followupEvidenceVersions": [],
+      "id": "FILTER_COLOR/1",
+      "scientificClosed": false,
+      "title": "Broadband response and narrowband channel mappings"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Obtain admissible measured response bounds and paired unsaturated data at independent detector positions.",
+      "followupEvidenceVersions": [
+        340
+      ],
+      "followupRemaining": "Test nominal and perturbed measured detector/filter response curves over the required range, including night-specific transmission and sources beyond the XP overlap.",
+      "id": "FILTER_COLOR/2",
+      "scientificClosed": false,
+      "title": "Nominal versus perturbed filter/QE curves"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Fit band-specific PSF and background on independent controls and budget residual registration and response errors.",
+      "followupEvidenceVersions": [
+        323,
+        324,
+        325
+      ],
+      "followupRemaining": "Replicate multiband PSF/aperture results natively on matched angular support and frozen independent bands.",
+      "id": "FILTER_COLOR/3",
+      "scientificClosed": false,
+      "title": "PSF mismatch between bands"
+    },
+    {
+      "decamContribution": {
+        "needed": "Independent matched multiband cases that separate chromatic source effects from background and instrumental differences.",
+        "references": [
+          {
+            "archiveSha256": "17813da21379819b142616f73ad867cebd4a419134b5a1a37e202cdc078fdacf",
+            "commit": "51b59831787dfaa6c41743d22fdb48054a62fa43",
+            "knowledgePath": "docs/project/bkl046-decam-xp-v294/conoscenza-v294.json",
+            "verificationSha256": "1aabce42b4d3641fe608afb18a4ba7020e07c2b937ad58803d70b7ff61b1ac37"
+          },
+          {
+            "archiveSha256": "92bf8367152972ec057b6c3e156fb7caac7def5172ed7cf5e6e8ba6c39e7256c",
+            "commit": "afdec444cffb52075fdf28280fe676350b1b9811",
+            "knowledgePath": "docs/project/bkl046-decam-xp-sintesi-v295/conoscenza-v295.json",
+            "verificationSha256": "4ede3d037c491062c46ebc54e57cc02a21ca8126faa984514b0cf0ebdb2b43e5"
+          },
+          {
+            "archiveSha256": "d15a2d8c5451456555812ae875d23a7464fc427f6764d6117cc0bba34e2f7aac",
+            "commit": "d1d6c80e026f2d601441280a99d729e211d2c7b5",
+            "knowledgePath": "docs/project/bkl046-decam-xp-indipendenti-v296/conoscenza-v296.json",
+            "verificationSha256": "880115d10ce9dd797ce39f54ff648a5319b8cc960bada8310ae6c780d15e38c8"
+          },
+          {
+            "archiveSha256": "6adcc750b5618a1dd839996bfa58634ecb687cae1d22a802ff2174b0b7cb10b0",
+            "commit": "e4f6aed0c6e839c9e58ca780a540dff12828cf67",
+            "knowledgePath": "docs/project/bkl046-decam-xp-contrasti-ccd-v297/conoscenza-v297.json",
+            "verificationSha256": "233d8b9b1fa58b329451ec447c80e985c3df2f9ddb1f9e94cb95db8202407511"
+          },
+          {
+            "archiveSha256": "b4443364b4e9cd6641884c6813bddbe7999bc35fd36631f26e7f69dd5d148b3e",
+            "commit": "1ceb57edd0c5e38dfca6056a71c503ede2801c41",
+            "knowledgePath": "docs/project/bkl046-decam-m83-fondo-spaziale-v299/conoscenza-v299.json",
+            "verificationSha256": "c74d2216f11b66dbec94ad3a4da18cf029ceb0146056e5747d2167086e001fa6"
+          },
+          {
+            "archiveSha256": "7f7c318e7eb5ce187bd2ce9ab9263551cb04ca3d23589162f6b96d54e6644c2c",
+            "commit": "5a25e0181eed115722e5ff4add63c13cf722b6e2",
+            "knowledgePath": "docs/project/bkl046-decam-iniezioni-flusso-comune-v301/conoscenza-v301.json",
+            "verificationSha256": "2d141a720bcc408f432b0d4f44516e756e67a7a92a8461dc70c935bce5bdf664"
+          }
+        ],
+        "verified": "Single-band comparisons with real stellar spectra and field-dependent sensitivity. Same-CCD visit differencing excludes Gaia XP and per-CCD scalar gain as sufficient explanations of M83 drift.",
+        "versions": [
+          294,
+          295,
+          296,
+          297,
+          299,
+          301
+        ]
+      },
+      "existingNextProof": "Resolve repeated source identity, common calibration and spectral conventions before treating cohorts as independent.",
+      "followupEvidenceVersions": [
+        326,
+        327,
+        328,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340
+      ],
+      "followupRemaining": "Use independent fields and separated instrument/calibration factors, additional qualified exposures, and a native replay. Preserve the failed cross-field offset transfer.",
+      "id": "FILTER_COLOR/4",
+      "scientificClosed": false,
+      "title": "Background and stellar spectral variation"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Fit measured gain and read-noise regimes on monitored inputs, then compare native responses under the frozen noise model.",
+      "followupEvidenceVersions": [],
+      "id": "NOISE_FLUX/1",
+      "scientificClosed": false,
+      "title": "Poisson-dominated, read-noise-dominated and mixed regimes"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Use measured exposure and detector sensitivity fields, with uncertainty independent of the synthetic strata.",
+      "followupEvidenceVersions": [],
+      "id": "NOISE_FLUX/2",
+      "scientificClosed": false,
+      "title": "Spatially varying exposure/noise"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Use released paired measurements to separate build effects, then test the conditional covariance model on independent realizations.",
+      "followupEvidenceVersions": [],
+      "id": "NOISE_FLUX/3",
+      "scientificClosed": false,
+      "title": "Independent and resampled correlated noise"
+    },
+    {
+      "decamContribution": {
+        "needed": "Independent well-sampled and undersampled Gaussian and Moffat profiles with calibrated reference uncertainty and a native replay.",
+        "references": [
+          {
+            "archiveSha256": "e7e23eac17b4bebf7970ad36e521ea5a7efc20c62165c87af4e085be5a977fc6",
+            "commit": "8ea7d12cb57cc8afb476009cf3f34eeda7f9ccda",
+            "knowledgePath": "docs/project/bkl046-decam-ripetibilita-v293/conoscenza-v293.json",
+            "verificationSha256": "6eee555bd25b438667b14f2b54fd00d6cec8e9acc00a78e71950c347bdef95ba"
+          },
+          {
+            "archiveSha256": "cb47cb8dd27f909b0b39ae3de2b8f3ec0bc7de562c316925503ff899bb3a6527",
+            "commit": "508b3acc06e68246d74baaf7e12bc4beacdd8e3c",
+            "knowledgePath": "docs/project/bkl046-decam-m83-centratura-v298/conoscenza-v298.json",
+            "verificationSha256": "c20373458c4ea511a599bc37aa34e39f42f2e71111052a4b7ff25eb6ad701b01"
+          },
+          {
+            "archiveSha256": "8b89691490f6dbee5cb921fc5971a4c846a3ff5ca30014f2f176a239a7deb2f3",
+            "commit": "7b3ae04c1b04bbf16676660327ee7ec1c7265c21",
+            "knowledgePath": "docs/project/bkl046-decam-m83-iniezioni-v300/conoscenza-v300.json",
+            "verificationSha256": "5e3bbfa49990c698604476e29849261931030cd27006bb7f37671480b1975864"
+          },
+          {
+            "archiveSha256": "7f7c318e7eb5ce187bd2ce9ab9263551cb04ca3d23589162f6b96d54e6644c2c",
+            "commit": "5a25e0181eed115722e5ff4add63c13cf722b6e2",
+            "knowledgePath": "docs/project/bkl046-decam-iniezioni-flusso-comune-v301/conoscenza-v301.json",
+            "verificationSha256": "2d141a720bcc408f432b0d4f44516e756e67a7a92a8461dc70c935bce5bdf664"
+          }
+        ],
+        "verified": "Aperture and centering sensitivity plus two fixed Gaussian widths in real nearby pixels.",
+        "versions": [
+          293,
+          298,
+          300,
+          301
+        ]
+      },
+      "existingNextProof": "Compare sampled and undersampled profiles on independent fields with uncertainty in the reference apertures.",
+      "followupEvidenceVersions": [
+        318,
+        319,
+        320,
+        321,
+        322
+      ],
+      "followupRemaining": "Replicate the Gaussian and Moffat comparisons natively with measurement uncertainty and pixel integration across sampling regimes.",
+      "id": "PSF_PIXEL/1",
+      "scientificClosed": false,
+      "title": "Well sampled through undersampled Gaussian and Moffat profiles"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Validate held-out orientation and phase effects without counting correlated structural variants as independent.",
+      "followupEvidenceVersions": [
+        318,
+        319,
+        320,
+        321,
+        322
+      ],
+      "followupRemaining": "Qualify ellipticity, orientation and phase jointly under a holdout independent of translation and exposure.",
+      "id": "PSF_PIXEL/2",
+      "scientificClosed": false,
+      "title": "Ellipticity, orientation and subpixel phase"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Measure independent spatial and chromatic PSF fields with matched sampling and known reference uncertainty.",
+      "followupEvidenceVersions": [
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325
+      ],
+      "followupRemaining": "Validate chromatic and spatial PSF natively on separate fields and compare common angular support, with uncertainty.",
+      "id": "PSF_PIXEL/3",
+      "scientificClosed": false,
+      "title": "Spatially variable PSF and chromatic widths"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Discriminate common bias from compatible centers on independent blends referenced to known truth.",
+      "followupEvidenceVersions": [],
+      "id": "PSF_PIXEL/4",
+      "scientificClosed": false,
+      "title": "Isolated versus confused point sources"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Measure physical onset and post-limit response across monitored dose levels with paired darks.",
+      "followupEvidenceVersions": [],
+      "id": "SATURATION_BLEND/1",
+      "scientificClosed": false,
+      "title": "Unsaturated, detector-saturated and near-limit cores"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Qualify recovery on held-out close pairs and extended-plus-point overlaps with known separations.",
+      "followupEvidenceVersions": [],
+      "id": "SATURATION_BLEND/2",
+      "scientificClosed": false,
+      "title": "Close pairs and extended-plus-point overlap"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Recover paired full RAW exposures at common operating points and validate channel-dependent clipping provenance.",
+      "followupEvidenceVersions": [],
+      "id": "SATURATION_BLEND/3",
+      "scientificClosed": false,
+      "title": "Channel-dependent saturation"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Freeze adaptive mask and boundary controls, then measure false or merged structures on independent fields.",
+      "followupEvidenceVersions": [],
+      "id": "SATURATION_BLEND/4",
+      "scientificClosed": false,
+      "title": "Mask transition and recomposition cases"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Compare the same immutable input under the approved software and knowledge versions with a frozen decision trace.",
+      "followupEvidenceVersions": [],
+      "id": "VERSION_BACKEND/1",
+      "scientificClosed": false,
+      "title": "Knowledge versions on one exact input"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Qualify a single adapter delta for the exact reviewed VM runtime and isolate it from model, input and environment changes.",
+      "followupEvidenceVersions": [],
+      "id": "VERSION_BACKEND/2",
+      "scientificClosed": false,
+      "title": "Model or adapter changes as separate experiments"
+    },
+    {
+      "decamContribution": null,
+      "existingNextProof": "Freeze independent units, blinded references, multiplicity and stopping before assessing stochastic outcomes.",
+      "followupEvidenceVersions": [],
+      "id": "VERSION_BACKEND/3",
+      "scientificClosed": false,
+      "title": "Repeated stochastic decision outcomes"
+    }
+  ],
+  "historicalFullTransferVerified": false,
+  "ownerCriteria": [
+    {
+      "criterion": "Intero dominio Digital StarGate / PixInsight + IA documentato dal repository e dai requisiti autorevoli, senza riduzione al solo lavoro gi\u00e0 eseguito.",
+      "decamContribution": null,
+      "existingRemaining": "Completare le aree prive di risultati semantici e verificare la copertura del dominio riaperto.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_01",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Conoscenza semantica dei processi e delle relative applicazioni, parametri, prerequisiti, ordine dei workflow, diramazioni, maschere, checkpoint e regole decisionali per l'IA.",
+      "decamContribution": null,
+      "existingRemaining": "Verificare per processo ingressi, parametri, ordine, diramazioni, maschere e decisioni con riferimenti comportamentali.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_02",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Copertura esplicita dei4920requisiti, sette famiglie scientifiche e25assi: risultati, criteri, stato effettivo e limiti con evidenze corrispondenti alla portata delle affermazioni.",
+      "decamContribution": "Links four axes to scoped evidence. The entire requirement corpus has not been newly reviewed.",
+      "existingRemaining": "Agganciare a tutti i criteri sia l'evidenza pertinente sia i limiti. Sette famiglie e 25 assi restano aperti.",
+      "followupPartial": "Links the 29 verified increments to their criterion axes in the existing inventory.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_03",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Versioni di software/moduli/modelli e dominio applicabile delle verifiche; separazione tra dati reali, simulazioni, controlli, compatibilit\u00e0 tecnica e validazione scientifica.",
+      "decamContribution": "Separates measured FITS, injected Gaussians and offline-only inference.",
+      "existingRemaining": "Verificare i vincoli di versione e il dominio di applicazione per tutte le famiglie, comprese le prove native richieste.",
+      "followupPartial": "Distinguishes offline empirical and synthetic results, archived detector products and unrun native checks.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_04",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Risultati verificati, fallimenti, correzioni, prove respinte e limiti scientifici; nessuna trasformazione automatica di lettura, inventario o processo riuscito in validazione.",
+      "decamContribution": "Preserves field disagreement, failed screening and rejected inference.",
+      "existingRemaining": "Consolidare esiti positivi, negativi e correzioni per criterio. Le verifiche parziali restano tali.",
+      "followupPartial": "Carries negative gain and cross-field transfer outcomes into the coverage record.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_05",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Provenienza, impronte e riferimenti alle evidenze immutabili, distinguendo contenuto della conoscenza da dati binari e archivi di supporto.",
+      "decamContribution": "Pins the immutable per-version evidence chain and verified archival reports.",
+      "existingRemaining": "Verificare la risoluzione delle dipendenze e delle impronte anche dalla destinazione di consegna.",
+      "followupPartial": "Correlates exact GitHub knowledge bytes and H archive SHA-256 per increment.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_06",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Gli incrementi intermedi non sostituiscono il file finale.",
+      "decamContribution": null,
+      "existingRemaining": "Costruire la baseline finale soltanto quando supera i criteri. L'indice rimane intermedio.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_07",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Un inventario di file o una raccolta di rimandi agli archivi non costituisce da sola la conoscenza completa richiesta.",
+      "decamContribution": null,
+      "existingRemaining": "Verificare che la conoscenza consolidata contenga la logica utilizzabile oltre ai riferimenti.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_08",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Non attestare completamento finale in presenza di requisiti mancanti, non verificati o ancora incompleti.",
+      "decamContribution": null,
+      "existingRemaining": "Accettare la baseline finale solo a valle del riscontro dei criteri ancora aperti.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_09",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Conservare le versioni precedenti e tutti i vincoli su portale, master, installazione, migrazione e M27.",
+      "decamContribution": null,
+      "existingRemaining": "Verificare i vincoli e la conservazione su tutta la baseline finale e sullo storico consegnato.",
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_10",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "File di conoscenza finale e tutte le versioni storiche.",
+      "decamContribution": null,
+      "existingRemaining": "Trasferire la baseline finale e verificare il recupero delle versioni storiche dalla destinazione autorizzata.",
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_01",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Documentazione, requisiti, protocolli, script e logica di funzionamento della conoscenza e delle decisioni PixInsight/IA.",
+      "decamContribution": "Verifies public protocols, code and reports for this increment range.",
+      "existingRemaining": "Rileggere da GitHub i contenuti effettivi della documentazione, dei protocolli e degli script con la loro logica.",
+      "followupPartial": "Verifies the 29 published scope records at their exact commits.",
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_02",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Test, evidenze, risultati, ricevute, verifiche, fallimenti, prove respinte e correzioni, senza cancellazioni dello storico.",
+      "decamContribution": "Verifies published negative outcomes and analysis decisions for the selected range.",
+      "existingRemaining": "Dimostrare disponibilit\u00e0 remota degli esiti originali, compresi rifiuti, fallimenti e correzioni.",
+      "followupPartial": "Links the published negative outcomes and controls in those scope records.",
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_03",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Archivi, consegne e tutti gli artefatti del lavoro Codex, con inventario completo e riferimenti alle rispettive dipendenze.",
+      "decamContribution": null,
+      "existingRemaining": "Completare il riscontro degli artefatti e delle dipendenze per la consegna effettiva.",
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_04",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Inventario completo con percorso storico, identificatore remoto, dimensione, SHA256, ruolo, versione e dipendenze di ogni artefatto.",
+      "decamContribution": null,
+      "existingRemaining": "Verificare oggetto remoto, dimensione, SHA-256, versione, ruolo e dipendenze per gli artefatti consegnati.",
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_05",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Contenuti effettivamente disponibili su GitHub: un manifest che rimanda soltanto ai file locali non soddisfa il passaggio completo.",
+      "decamContribution": null,
+      "existingRemaining": "Ottenere una decisione sulla destinazione e sul perimetro dei contenuti misti. Verificare i byte remoti.",
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_06",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Verifica delle copie remote mediante riscaricamento o altra verifica equivalente documentata delle impronte e delle dimensioni; per archivi eventualmente suddivisi verificare anche la ricostruzione esatta.",
+      "decamContribution": "Verifies published file readback for the selected range. Archives were verified on local storage.",
+      "existingRemaining": "Riscaricare da remoto e verificare dimensioni e impronte, inclusa la ricostruzione degli archivi divisi.",
+      "followupPartial": "Compares repository knowledge bytes with local snapshots and verifies the H copies separately.",
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_07",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Verifica di recupero dello storico e di almeno i percorsi di riproduzione richiesti dai protocolli, mantenendo esplicite le dipendenze esterne.",
+      "decamContribution": null,
+      "existingRemaining": "Riprodurre da una copia nuova i protocolli richiesti e recuperare storico e dipendenze.",
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_08",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "criterion": "Documentazione tecnica della struttura della conoscenza, dei criteri decisionali, delle regole di aggiornamento e della tracciabilit\u00e0 requisito\u2192protocollo\u2192test\u2192risultato\u2192decisione.",
+      "decamContribution": "Adds exact axis-to-evidence links with remaining conditions.",
+      "existingRemaining": "Verificare il collegamento requisito, protocollo, prova, esito e decisione nell'intera baseline.",
+      "followupPartial": "Links the 29 published increments back to axis-level remaining requirements.",
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_09",
+      "status": "NOT_YET_SATISFIED"
+    }
+  ],
+  "predecessorReconciliationSha256": "7b41e643ad0e9800eda1f6e7ee94ff61cf5321a4acfd1aef76f88dcd184301e5",
+  "schema": "BKL046_DECAM_CRITERIA_RECONCILIATION_V341",
+  "scientificClosures": 0,
+  "scopeCarriedForward": {
+    "axes": 25,
+    "families": 7,
+    "literalCriteria": 14521,
+    "ownerCriteria": 19,
+    "requirements": 4920
+  },
+  "verifiedVersions": {
+    "306": {
+      "archiveH": {
+        "file": "BKL046-DECam-diffuso-bordi-v306.zip",
+        "sha256": "827954b761efce9cd2ae85d5a0b37d6061ecd98cf4fcaab60466f68205e65716"
+      },
+      "commit": "5c98adb945680b694f814dd2950a1635e9ffeca0",
+      "knowledgeSha256": "6863439fcff9bbf2a7dffa206054779758faf0b7cbe60bdf2bdc274853b61725",
+      "partialAxes": [
+        "DIFFUSE_BACKGROUND/1",
+        "DIFFUSE_BACKGROUND/3"
+      ],
+      "path": "docs/project/bkl046-decam-diffuso-bordi-v306/conoscenza-v306.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "307": {
+      "archiveH": {
+        "file": "BKL046-DECam-additivo-moltiplicativo-v307.zip",
+        "sha256": "016f91ee2b972bd7d21cacadbcc63fb905a4f74626f7aeafa46735223a1e5cd3"
+      },
+      "commit": "fda092b4187b9773536d8f2353ebbe6bb0fec815",
+      "knowledgeSha256": "f9838b7dd0c80e1f53c659d5ad8407087c0692f09bd63d7ae3a45e30b8920946",
+      "partialAxes": [
+        "DIFFUSE_BACKGROUND/2",
+        "DIFFUSE_BACKGROUND/3"
+      ],
+      "path": "docs/project/bkl046-decam-additivo-moltiplicativo-v307/conoscenza-v307.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "308": {
+      "archiveH": {
+        "file": "BKL046-DECam-flat-provenienza-v308.zip",
+        "sha256": "58bffc46c692558eab3f08c3897819e3bf55f3892f498c0dcad7fed594d05bf1"
+      },
+      "commit": "d2baf76e7ea25eff6a1ee73ae0c0f78535da0d7f",
+      "knowledgeSha256": "e68054479dd0b1e8c67a83b682d9f274d551a2143df72f666ef1d8630afee1fa",
+      "partialAxes": [
+        "DIFFUSE_BACKGROUND/2"
+      ],
+      "path": "docs/project/bkl046-decam-flat-provenienza-v308/conoscenza-v308.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "309": {
+      "archiveH": {
+        "file": "BKL046-DECam-flat-geometria-v309.zip",
+        "sha256": "bb25d0af0c5e9ae7113eb377ec1b31c2f1503bf1afc2404799696f24e73f64a4"
+      },
+      "commit": "974f2badd6eafaeac25c1b94ef9e0c94989bb98e",
+      "knowledgeSha256": "7d722211ace95a1a32f5967c3730646b975bf066bef85ea09ac8d10491597911",
+      "partialAxes": [
+        "DIFFUSE_BACKGROUND/2"
+      ],
+      "path": "docs/project/bkl046-decam-flat-geometria-v309/conoscenza-v309.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "310": {
+      "archiveH": {
+        "file": "BKL046-DECam-flat-raw-v310.zip",
+        "sha256": "6aecfadddb09cf8668b942d10e677a3077b815285680f7598799667d733b4296"
+      },
+      "commit": "f9844482a30f027358a8c5077852b6ab0078efa9",
+      "knowledgeSha256": "4e9aa9b2af0aed257ffae174d7c16837c66a5d6e36901f586e3bf0693921b341",
+      "partialAxes": [
+        "DIFFUSE_BACKGROUND/2"
+      ],
+      "path": "docs/project/bkl046-decam-flat-raw-v310/conoscenza-v310.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "311": {
+      "archiveH": {
+        "file": "BKL046-DECam-raw-instcal-v311.zip",
+        "sha256": "4acba782104cc6b0800d7a6427471597d4e41fe18f9b7bdaca0b2a1e9a499186"
+      },
+      "commit": "005cec77b4bece64d98b5b9a57d0c79b28c332de",
+      "knowledgeSha256": "5284da8ca0c73895763112d731068d435fca36db042d972efe68fc2f5c99d9cd",
+      "partialAxes": [
+        "DIFFUSE_BACKGROUND/2"
+      ],
+      "path": "docs/project/bkl046-decam-raw-instcal-v311/conoscenza-v311.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "312": {
+      "archiveH": {
+        "file": "BKL046-DECam-fotometria-raw-v312.zip",
+        "sha256": "a3722f194a1671f8426346cbdb0f7a96fc6781f4f1837cc3979a0d52739fd8a9"
+      },
+      "commit": "838dd2e84cacac5a6bc0e613863729640a394dea",
+      "knowledgeSha256": "2b82d7466d6f74c81ce3a698a3dc2242f94e2f3ca98c3e8f38ec5cd65496ba56",
+      "partialAxes": [
+        "DIFFUSE_BACKGROUND/2"
+      ],
+      "path": "docs/project/bkl046-decam-fotometria-raw-v312/conoscenza-v312.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "313": {
+      "archiveH": {
+        "file": "BKL046-DECam-overscan-v313.zip",
+        "sha256": "657c4ab3a5d4c54e772d8c637fc63b125cbbab6adf73fa1a52661cdf167fa78f"
+      },
+      "commit": "4fec2d374af263ccc0550ef1202143b7caee3b31",
+      "knowledgeSha256": "45e32198a26aa1233d390f7ef7c609849f3424574d55fb4df2ca6ab5bb1dcbec",
+      "partialAxes": [
+        "DIFFUSE_BACKGROUND/2"
+      ],
+      "path": "docs/project/bkl046-decam-overscan-v313/conoscenza-v313.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "314": {
+      "archiveH": {
+        "file": "BKL046-DECam-master-bias-v314.zip",
+        "sha256": "37354504e1044e5c9e5e376d8216a2f63a599a90d95e39a9207f90d4012d4465"
+      },
+      "commit": "c68e1f9498d81fa37626b395d2d14f274dd1002e",
+      "knowledgeSha256": "d29bfd4def0393ef6bfa65a79e805a016dfa1d9bddc8d3637389884c4ae0acc7",
+      "partialAxes": [
+        "DIFFUSE_BACKGROUND/2"
+      ],
+      "path": "docs/project/bkl046-decam-master-bias-v314/conoscenza-v314.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "315": {
+      "archiveH": {
+        "file": "BKL046-DECam-bias-fotometria-v315.zip",
+        "sha256": "b64cc2c6d9311f5472c3c96eeefbc5c86358877061fc925d0bc70f8540392209"
+      },
+      "commit": "60d125b8802b362ae5d46402b5b4a36ee7a70460",
+      "knowledgeSha256": "f468c79c4670cbdde64221374000662c3c9adbb9ae52f1b022816a412af80f16",
+      "partialAxes": [
+        "DIFFUSE_BACKGROUND/2"
+      ],
+      "path": "docs/project/bkl046-decam-bias-fotometria-v315/conoscenza-v315.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "316": {
+      "archiveH": {
+        "file": "BKL046-DECam-raw-instcal-residui-v316.zip",
+        "sha256": "595f003f5f3b3cc0e672103ca2935151b8cd80012927dee4e990b5c9ae2c0d2e"
+      },
+      "commit": "5c77156c938a00d1bef437d4b289b057e4b0f0a5",
+      "knowledgeSha256": "cdd9e3dfcad94b13390bb62e4104daaf82d3c2694d965cede04d5866b97d07c3",
+      "partialAxes": [
+        "DIFFUSE_BACKGROUND/2"
+      ],
+      "path": "docs/project/bkl046-decam-raw-instcal-residui-v316/conoscenza-v316.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "317": {
+      "archiveH": {
+        "file": "BKL046-DECam-residuo-apertura-v317.zip",
+        "sha256": "9b4e4928eade59fa47335b997ac5c944dae7acb78020da4bfceab126e982c99e"
+      },
+      "commit": "03155365d19da9efa0fd5ee4e59811fc6d870968",
+      "knowledgeSha256": "2a1c29de67cc5bec995d313b6ca3d61761c86a2fb0b97331a350036767036649",
+      "partialAxes": [
+        "DIFFUSE_BACKGROUND/2",
+        "DIFFUSE_BACKGROUND/3"
+      ],
+      "path": "docs/project/bkl046-decam-residuo-apertura-v317/conoscenza-v317.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "318": {
+      "archiveH": {
+        "file": "BKL046-DECam-PSF-gauss-moffat-v318.zip",
+        "sha256": "fba06dc364d7f12eb9bc9173de1503e71e35da94921f37bc0c3b9bbb3bb8a4a6"
+      },
+      "commit": "e1371914e072d59c6bfdb7fe90214e1f8d95212e",
+      "knowledgeSha256": "bdf771118789c3ea8729042bafb822f670cf8c06d7c0757baa0c8d10082a7fef",
+      "partialAxes": [
+        "PSF_PIXEL/1",
+        "PSF_PIXEL/2"
+      ],
+      "path": "docs/project/bkl046-decam-psf-gauss-moffat-v318/conoscenza-v318.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "319": {
+      "archiveH": {
+        "file": "BKL046-DECam-PSF-stelle-osservate-v319.zip",
+        "sha256": "81cc4e6552fdfb13b7576350eeeda571bad37b77e74e085d3931da6e6047e442"
+      },
+      "commit": "4f295bb0b1d445803ed995f1c430aa77082b7e13",
+      "knowledgeSha256": "423f2df99c138669263ef274348554b857ca6df4e11880eb5985014c692c10c3",
+      "partialAxes": [
+        "PSF_PIXEL/1",
+        "PSF_PIXEL/2",
+        "PSF_PIXEL/3"
+      ],
+      "path": "docs/project/bkl046-decam-psf-stelle-osservate-v319/conoscenza-v319.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "320": {
+      "archiveH": {
+        "file": "BKL046-DECam-PSF-griglia-estesa-v320.zip",
+        "sha256": "2741e232bda10032de410e39c0d72926e4b255115ff631e6953c86dba3339617"
+      },
+      "commit": "d6e024483b8fd7a05e8953bafd90f1ed6da3fa28",
+      "knowledgeSha256": "b78dc6a18810d7886392fef8a6fe08393971e504cb2a762c099407451f5f5f7b",
+      "partialAxes": [
+        "PSF_PIXEL/1",
+        "PSF_PIXEL/2",
+        "PSF_PIXEL/3"
+      ],
+      "path": "docs/project/bkl046-decam-psf-griglia-estesa-v320/conoscenza-v320.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "321": {
+      "archiveH": {
+        "file": "BKL046-DECam-PSF-campi-indipendenti-v321.zip",
+        "sha256": "c7e023750bc1db98765fbe1b9bc6b3f110e2c21abac6d309974b78a4420f320d"
+      },
+      "commit": "5e5b18360e3c9297ba635dd0c3b97c8d0f37ca4d",
+      "knowledgeSha256": "fa7b24d5b7156acf29bffd1f555f4685ca7147659f0163245600c6883a9fcd4a",
+      "partialAxes": [
+        "PSF_PIXEL/1",
+        "PSF_PIXEL/2",
+        "PSF_PIXEL/3"
+      ],
+      "path": "docs/project/bkl046-decam-psf-campi-indipendenti-v321/conoscenza-v321.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "322": {
+      "archiveH": {
+        "file": "BKL046-DECam-PSF-meta-contigue-v322.zip",
+        "sha256": "fe60a426488406b4bff3a462064616d85994ee0802cff1063ebe09092a4902b0"
+      },
+      "commit": "fc783ff76c7ec9c05168f982fb0b7c0e4960aedc",
+      "knowledgeSha256": "4c59f36da1ff1aa01d25c6a5b2ffbf33478e9d32e70b7911d31843232973b32a",
+      "partialAxes": [
+        "PSF_PIXEL/1",
+        "PSF_PIXEL/2",
+        "PSF_PIXEL/3"
+      ],
+      "path": "docs/project/bkl046-decam-psf-meta-contigue-v322/conoscenza-v322.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "323": {
+      "archiveH": {
+        "file": "BKL046-DECam-coppie-multibanda-v323.zip",
+        "sha256": "69ce79e65e3950e85b42bf5715c0e099bff6f044f7e1b53a768a05bdfe96bc75"
+      },
+      "commit": "b43f049cc88a1571587da2ce9ef5104fa88087ca",
+      "knowledgeSha256": "4e836a475e1acb246a311c0b20584b70e3ae3576ff9af8a4e90b81ce65c3659f",
+      "partialAxes": [
+        "PSF_PIXEL/3",
+        "FILTER_COLOR/3"
+      ],
+      "path": "docs/project/bkl046-decam-coppie-multibanda-v323/conoscenza-v323.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "324": {
+      "archiveH": {
+        "file": "BKL046-DECam-coppie-g-r-FITS-v324.zip",
+        "sha256": "590912341a2c1183701cfaded4f805581099383a288044a662ac8319a1f9168f"
+      },
+      "commit": "d47c37354f74ff53ceaf27595bda06ee6fa68886",
+      "knowledgeSha256": "2c47c0a1c1d250ade19eef4448ade3a18eb08407ad35841527682d734502eece",
+      "partialAxes": [
+        "PSF_PIXEL/3",
+        "FILTER_COLOR/3"
+      ],
+      "path": "docs/project/bkl046-decam-coppie-g-r-fits-v324/conoscenza-v324.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "325": {
+      "archiveH": {
+        "file": "BKL046-DECam-cromatico-g-r-v325.zip",
+        "sha256": "66bafda711268225bc50227fd0e73ec4bb4a79db2c2c943665ab2f42032dec98"
+      },
+      "commit": "876e0a4b04fecd9dfea225aab895906ecdea08da",
+      "knowledgeSha256": "b72a7bc986c6557f0fc4c99714a4a59bcbcf67e284ed41c5cd110ab71e34f8e8",
+      "partialAxes": [
+        "PSF_PIXEL/3",
+        "FILTER_COLOR/3"
+      ],
+      "path": "docs/project/bkl046-decam-cromatico-g-r-v325/conoscenza-v325.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "326": {
+      "archiveH": {
+        "file": "BKL046-DECam-trasferimento-g-r-v326.zip",
+        "sha256": "c83330593b653d1a391ebe03767e578252262d4cd280c4ea051769050802d749"
+      },
+      "commit": "ef16b43f58265dc0012815c945c061bd727e0b2e",
+      "knowledgeSha256": "1169d5243b4eb2f4ad9da2b377fba8f0ef5adc099b19dc09fecddd4f8ddfcfa3",
+      "partialAxes": [
+        "FILTER_COLOR/4"
+      ],
+      "path": "docs/project/bkl046-decam-trasferimento-g-r-v326/conoscenza-v326.json",
+      "predecessorDigestDiscrepancy": {
+        "recordedSha256": "1169d5243b4eb2f4ad9da2b377fba8f0ef5adc099b19dc09fecd4f4f8ddcfa3",
+        "successor": 327,
+        "verifiedAtCommit": "1169d5243b4eb2f4ad9da2b377fba8f0ef5adc099b19dc09fecddd4f8ddfcfa3"
+      }
+    },
+    "327": {
+      "archiveH": {
+        "file": "BKL046-DECam-XP-g-r-v327.zip",
+        "sha256": "bb216b8053d5b2c8496551247e44d6ab4303c26d724e550c51e03fcc21108046"
+      },
+      "commit": "dd4e98a71f510d449ea28f181e359bfd14d6ba65",
+      "knowledgeSha256": "584fedf2ed8ba94f4ba1818c354d29ffd4f42f9dbdc6d4029dbb63df0baf58c5",
+      "partialAxes": [
+        "FILTER_COLOR/4"
+      ],
+      "path": "docs/project/bkl046-decam-xp-g-r-v327/conoscenza-v327.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "328": {
+      "archiveH": {
+        "file": "BKL046-DECam-DELVE-g-r-v328/BKL046-DECam-DELVE-g-r-v328.zip",
+        "sha256": "70e7a886ce177040f23b449433255796fa052bd312ac8ba0c7570bef20d13fd5"
+      },
+      "commit": "06bffb48a01a5e612b2435ba625ace32f322d64c",
+      "knowledgeSha256": "58eae8f1f5f289638a17d0473468f7af08366001fcbfe59173c1b557fcb287c9",
+      "partialAxes": [
+        "FILTER_COLOR/4"
+      ],
+      "path": "docs/project/bkl046-decam-delve-g-r-v328/conoscenza-v328.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "335": {
+      "archiveH": {
+        "file": "BKL046-DECam-offset-g-r-v335.zip",
+        "sha256": "96861e8529a14ebb3c8f7fb8e6e45e52d3dc0b25402ef5f6435545ad85b43b9a"
+      },
+      "commit": "a21bd6a5db378c0db678a358f85548c13acef793",
+      "knowledgeSha256": "3be768b09850b1dc8c26f9e21ff75cbb33c0a662e87fb84af8863a8d4b0435b0",
+      "partialAxes": [
+        "FILTER_COLOR/4"
+      ],
+      "path": "docs/project/bkl046-decam-offset-v335/conoscenza-v335.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "336": {
+      "archiveH": {
+        "file": "BKL046-DECam-controllo-campo-v336.zip",
+        "sha256": "465211d683af0d6fea4dbd89879896fbc6f7e505d4529c594c8a9f09e8e342f9"
+      },
+      "commit": "61991284a82827a135f1e797c50db76652357814",
+      "knowledgeSha256": "ba8abea67445ae475b2f62c64a1ae6fe0756a29db677a248bfab10ffa1ab75b8",
+      "partialAxes": [
+        "FILTER_COLOR/4"
+      ],
+      "path": "docs/project/bkl046-decam-controllo-campo-v336/conoscenza-v336.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "337": {
+      "archiveH": {
+        "file": "BKL046-DECam-catalog-poses-v337.zip",
+        "sha256": "5732399286429416d1e3c634c3fd06a6f403a0be76f5d02f28ad9de94585f6d9"
+      },
+      "commit": "bd95c0c83a93f1e60ee96588d6acd66ea08d4702",
+      "knowledgeSha256": "a8d464acec0874d6d9f3a215c95883f39151002d71c8595648f95dfcb3ced2f8",
+      "partialAxes": [
+        "FILTER_COLOR/4"
+      ],
+      "path": "docs/project/bkl046-decam-provenienza-catalogo-v337/conoscenza-v337.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "338": {
+      "archiveH": {
+        "file": "BKL046-DECam-crociato-v338.zip",
+        "sha256": "b719f5f4b67d3cefc76606b38798de41183b204031993218265a5a2a403ded91"
+      },
+      "commit": "65570c54abbbbcf902860bf295b8aa2559ee4f4e",
+      "knowledgeSha256": "8237fb5066fb2299cfd91abe0c041d4034e3b61d1102ba1b5eaedc2a185228a7",
+      "partialAxes": [
+        "FILTER_COLOR/4"
+      ],
+      "path": "docs/project/bkl046-decam-controlli-incrociati-v338/conoscenza-v338.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "339": {
+      "archiveH": {
+        "file": "BKL046-DECam-SkyMapper-v339.zip",
+        "sha256": "2425d844575287f493093505c958e80562cf85990b78fcdc46c1f9abda534084"
+      },
+      "commit": "be877828086237d5e2f76c9244581f4b03eb2ce6",
+      "knowledgeSha256": "a943a5d83d4f2a445ef33c95172df4036016c59e94732b7df9cd408e1d6898af",
+      "partialAxes": [
+        "FILTER_COLOR/4"
+      ],
+      "path": "docs/project/bkl046-decam-skymapper-v339/conoscenza-v339.json",
+      "predecessorDigestDiscrepancy": null
+    },
+    "340": {
+      "archiveH": {
+        "file": "BKL046-DECam-SkyMapper-bande-v340.zip",
+        "sha256": "e087e211a4a7cdc756a8b0d3ef7380338028ab4a4ca6942dc5aa3743e4e8e107"
+      },
+      "commit": "e1e1d6cad7101daa806cdeb6ecfc0e2c2735305a",
+      "knowledgeSha256": "e90aba00e6834e94ec210fe79e18349c4155935a409b617b9974bc93d917cd89",
+      "partialAxes": [
+        "FILTER_COLOR/2",
+        "FILTER_COLOR/4"
+      ],
+      "path": "docs/project/bkl046-decam-skymapper-bande-v340/conoscenza-v340.json",
+      "predecessorDigestDiscrepancy": null
+    }
+  }
+}

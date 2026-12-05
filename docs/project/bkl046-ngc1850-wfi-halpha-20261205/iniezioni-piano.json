@@ -1,0 +1,31 @@
+{
+  "schema": "BKL046_WFI_TRACE_INJECTION_PLAN_V1",
+  "baselineSha256": "53718b551126dd7ad92c06e788f1fe37a681853fa77015c454f5b111e65e60a3",
+  "response": "Use exact local trace aperture w=12, h=3 and its existing 18 offset apertures",
+  "levelAdu": [
+    0,
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    16384,
+    32768,
+    65536,
+    131072
+  ],
+  "nominalDispersionFwhmPixels": 6.3,
+  "crossDispersionFwhmPixels": [
+    3.5,
+    6.3,
+    9.0
+  ],
+  "centroidUncertaintyAlongDispersionPixels": [
+    -3,
+    0,
+    3
+  ],
+  "threshold": "maximum of the 18 existing control nets, and their median plus five scaled MAD",
+  "controlThreshold": "Leave the injected position out of its control threshold",
+  "flags": "Record recovered count and injected saturation. Injection is additive detector-response diagnosis with no read/photon-noise increment."
+}

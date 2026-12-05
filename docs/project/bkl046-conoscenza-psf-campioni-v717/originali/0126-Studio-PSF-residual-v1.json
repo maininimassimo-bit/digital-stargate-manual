@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_GEOMETRY_AND_UNRESOLVED_RESIDUAL_DIAGNOSTIC",
+  "findings": [
+    "Four new fits on two reused high-flux development fields preserve every previously recorded fit parameter exactly;raw input matches immutable parent.20 integrity/geometry checks pass and archive analysis replays exactly.",
+    "Installed PJSR PSF.html describes b0 as sampling-region upper-left corner;reference PSFFit.h describes initial source barycenter. In all4 measured fits b0 equals detector StarData.pos plus0.5 on both axes and differs from both rect/srect corners.",
+    "A,B,b0,flux,signalCount and detector geometry captured alongside earlier fit fields. Do not infer a fitting rectangle from b0. Coordinate conventions require explicit reconciliation.",
+    "Thirty-two exploratory plain-mean residual calculations cover rect/srect,upper-edge inclusion and both angle signs. None reproduces native mad;nearest discrepancies are approximately1.06e-5 to1.14e-5 normalized units. These mismatches are retained,not repaired by tolerance tuning.",
+    "Native robust MAD aggregation and internal fitting support remain unresolved. No new independent fields,scientific acceptance or DynamicPSF process validation."
+  ],
+  "limitations": [
+    "Two reused detected fields,Gaussian and Auto only. Native MAD robust aggregation and actual internal sample region not reconstructed.",
+    "Plain mean hypotheses explore two detector rectangles,upper-edge conventions and angle signs;failure to match does not establish the internal robust estimator.",
+    "b0 observed as detector position plus0.5 in both axes,not rectangle corner;scope is this API/build/cases."
+  ],
+  "verification": {
+    "file": "Verifica-PSF-residual-v1.json",
+    "sha256": "aeb1b0440a26298eca0fb8ac38b4c08efc42c46bedc8f7baa56ffdda7b3cf7b8"
+  },
+  "archive": "Prove-PSF-residual-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

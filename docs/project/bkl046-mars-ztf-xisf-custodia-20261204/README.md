@@ -1,0 +1,7 @@
+# BKL-046 MARS · Rilettura XISF e custodia Win32 per Orion
+
+Il verificatore riusa il lettore XISF archiviato, dopo verifica delle impronte, e lo adatta alla geometria ZTF. Rilegge il FITS codificato Orion e tre XISF sintetici per riferimento, modello firmato nei valori e trattamento. Ricostruisce la correzione attesa sui pixel del FITS e verifica tutti i 9.461.760 campioni, inclusi gli zeri fuori supporto. Confronta il riferimento e il trattamento con il WCS FITS in 1.089 punti ciascuno.
+
+La prova usa file temporanei su NTFS e gli handle Win32 reali del custode. Una scrittura concorrente viene rifiutata durante la custodia. Lo stesso file è apribile in scrittura prima e dopo. Il custode respinge la rilettura fuori sequenza e il rilascio mentre il processo testimone è ancora attivo. I controlli indipendenti respingono anche un singolo pixel trattato alterato, uno spostamento WCS e un tentativo di usare il campo M20. Due repliche hanno prodotto lo stesso riscontro.
+
+Le immagini XISF e il modello sono di prova. Il formato candidato è XISF con allegato non compresso. Restano da attestare il salvataggio corrispondente della build PixInsight, il collegamento al PID originale ammesso, e il passaggio dalla custodia del file al rilascio R4. Nessuna prova del motore PixInsight o chiusura scientifica. [Contratto di applicazione Orion](../bkl046-mars-ztf-applicazione-orion-20261204/README.md)

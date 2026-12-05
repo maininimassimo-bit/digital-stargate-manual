@@ -1,0 +1,32 @@
+{
+  "status": "SCOPED_PUBLIC_SOURCE_REVIEW_NOT_NATIVE_BRANCH_VALIDATION",
+  "source": {
+    "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\gaia-primary-source-review-v1\\GaiaDatabaseFile.h",
+    "sha256": "491d95a6393273f83da4d32b4539a77926461bbc29157d8490eb3e4ab94ad550"
+  },
+  "reviewedLines": [
+    558,
+    703
+  ],
+  "findings": [
+    {
+      "item": "energySpectrumNormalized",
+      "semantics": "Encoded spectral integer divided by quantization range; affine minimum subtraction implicit in encoding, not original energy divided by maximum.",
+      "nativeValidation": false
+    },
+    {
+      "item": "photonSpectrumNormalized",
+      "semantics": "Converted photon spectrum divided by its maximum component.",
+      "nativeValidation": false
+    },
+    {
+      "item": "rejectCount",
+      "semantics": "Decoded record count minus positional/magnitude/flag matches; source-limit exclusions counted separately as excessCount.",
+      "nativeValidation": false
+    }
+  ],
+  "nextAction": "Freeze paired normalized energy/photon query on the same sources and compare to predictions without assuming both normalized spectra represent identical shape.",
+  "binarySourceIdentityProven": false,
+  "completeStudy": false,
+  "scientificAdmission": false
+}

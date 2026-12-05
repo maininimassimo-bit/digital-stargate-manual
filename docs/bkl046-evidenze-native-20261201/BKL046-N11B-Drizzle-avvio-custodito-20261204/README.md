@@ -1,0 +1,9 @@
+# BKL-046 N11B · Attesa sorvegliata del ticket PJSR
+
+Il corpo candidato dichiara il motore v8 e riceve il riferimento alla prenotazione prima di entrare in attesa. Il preparatore lega al piano le impronte del record attivo e del padre originale. All’ingresso e durante l’attesa il corpo rilegge i record della stessa prenotazione. Il timeout di 15 secondi usa ElapsedTime. Un ticket assente, tardivo o associato a un’altra prenotazione impedisce le integrazioni. È prevista una sola attesa per invocazione.
+
+La console emette DSG_N11B_WAIT con la prenotazione e l’impronta dell’entry. Dopo l’ottava acquisizione e dopo aver riletto la ricevuta, emette DSG_N11B_DONE con la sua impronta. Il supervisore dovrà verificare entrambi i marker sulla console del processo originale, insieme alla custodia della ricevuta. I marker di per sé non attestano un processo o un’ammissione.
+
+Due esecuzioni offline hanno restituito il medesimo rapporto. Il ticket immediato e quello pubblicato dopo 400 ms virtuali producono le stesse integrazioni. Dieci casi difformi vengono respinti, inclusi ticket arrivato al limite, registro alterato durante l’attesa e perdita della prenotazione prima della pubblicazione. Il collaudo usa Node con un orologio simulato e finestre replicate. La candidata renderizzata con il percorso canonico viene verificata senza avvio e senza ticket operativo.
+
+Per riprodurre, usare prepara.py con Node, runtime NumPy, MANIFEST-R4.json verificato, directory temporanea e nuovo file di rapporto. Assemblatore.py ricostruisce i tre sorgenti dalla versione precedente vincolata per impronta. Il supervisore grafico, la generazione del ticket dopo il binding e la revisione del launcher restano passaggi distinti.

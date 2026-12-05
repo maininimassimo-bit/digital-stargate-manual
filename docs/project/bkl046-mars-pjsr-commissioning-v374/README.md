@@ -1,0 +1,5 @@
+# BKL-046 · Sonda di collaudo del servizio in sessione 0 v374
+
+Il pacchetto contiene 799 file fissati dal manifest. L'installatore ha una modalità Inspect in sola lettura. La registrazione candidata usa l'account virtuale dedicato e l'avvio su richiesta. Il codice della sonda è separato dal broker, esegue un controllo Ed25519 e DPAPI con chiave temporanea e legge soltanto lo stato R4. Il riscontro si scrive nell'apposita sottocartella della sonda. [Registrazione di un servizio con account virtuale](https://learn.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-createservicew)
+
+Due ispezioni hanno verificato il pacchetto. Il token ordinario è stato respinto dalla modalità Register prima della creazione della directory o del servizio. Le funzioni di firma e lettura R4 sono state eseguite dal payload di staging con il token interattivo. La registrazione elevata, l'avvio su richiesta e il riscontro in sessione 0 restano da eseguire dopo revisione. Il pacchetto non apre una pipe di emissione né richiede ammissioni. PixInsight è rimasto chiuso e il registro canonico R4 è rimasto invariato.

@@ -1,0 +1,14 @@
+{
+  "schema": "BKL046_DECAM_NGC7793_XP_REFERENCE_V1",
+  "endpoint": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+  "catalogue": "gaiadr3.xp_continuous_mean_spectrum",
+  "v438Result": "a5d7530b5b216300840b49e2d035e711a6b8bd36c9d466967067c55a67944880",
+  "v438Plan": "81c53ef7731997052adb228f79d682907518f4dd9f1f73cd7ad76da666b5ec80",
+  "v436Plan": "8b3be21381b4d03806803f9f709320a88df520d8e204e59c502aa5353252f830",
+  "synthesis": "c429b5cc6096b54322055a4985b47a84ff0e872239e08617298890e116a643fb",
+  "v435Reference": "306366b8fb5293cff96964ef7256d8b8aa94c9cfc134e4ae73198692d08e8535",
+  "expectedIds": 69,
+  "selection": "Query every star already admitted by the prospective v438 protocol. Require the v436 XP coefficient and covariance gates. Record missing and rejected spectra. Use no Gaia photometry to retune the g offsets.",
+  "scoring": "Apply the original v438 offsets and compare with matched DECam synthetic AB magnitudes using unchanged v327 mean reference and instrument-only passbands. Score on each held CCD with at least three eligible distinct sources, reporting g, r and g-r raw and corrected RMS. Keep underpowered CCDs explicitly.",
+  "limits": "One exposure pair in a previously unused programme, with potentially shared Gaia header calibration, same SkyMapper selection and unknown exposure-specific transmission. This is a relative comparison."
+}

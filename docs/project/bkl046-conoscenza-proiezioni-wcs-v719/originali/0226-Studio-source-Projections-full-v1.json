@@ -1,0 +1,38 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL850LINE_SOURCE_TEXT_READ_NATIVE_DOMAIN_AND_SCIENCE_PENDING",
+  "source": {
+    "relativePath": "include/pjsr/astrometry/Projections.js",
+    "sha256": "a995f094abcd800f38276747c7da7fd3f00ba2dcdd8838844e58539d38e0bc31",
+    "lineCount": 850,
+    "fullFileRead": true
+  },
+  "reviewedLines": [
+    [
+      1,
+      285
+    ],
+    [
+      286,
+      570
+    ],
+    [
+      571,
+      850
+    ]
+  ],
+  "findings": [
+    "Factorysupports7projectiontypes/numeric/stringcodes andexplicitoptionalorigin. NonTANinitialization requiresWCSKeywords suppliedbycaller metadata module;Projections includesDMath only.",
+    "TAN Direct rejects cosDistance<1e-5;Inverse notexplicit0..360canonicalization. Longitudeequivalence mustusecircular metric,notrawdifference.",
+    "SIN inverse excludesr2>=1 boundary;ZEA/STG/MER/CAR/AIT have distinctdomains/singularities andbroken-line heuristics;finite checks precedeProject output inbaseDirect.",
+    "SphericalRotation contains1e-5degree tolerances/clamps,alternatepolar formulas andnormalization loops;roundtrip notindependent physicaltruth.",
+    "CheckBrokenLine usesDistanceFast<150 inbase/SIN,plane thresholds inTAN/AIT/CAR/MER;tinyangleFastfailure doesnotautomatically implybreaklineerror at150threshold."
+  ],
+  "limitations": [
+    "FMath/nativebackend implementation andallinput/WCS/domainbranches notvalidated by reading.",
+    "Sourcefullread doesnotclose numerical/scientific projectionaccuracy orallsky/polar/format compatibility."
+  ],
+  "newIndependentNoiseFields": 0,
+  "activatedInPortal": false,
+  "completeStudy": false
+}

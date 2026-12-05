@@ -1,0 +1,5 @@
+# BKL-046 — Protocollo e riscontro di persistenza astrometrica
+
+Il rapporto storico vincola l'impronta del protocollo congelato e la stessa immagine lineare XISF. Il ricalcolo dei criteri sui dati registrati conferma entrambi i casi. I due confronti per caso registrano 262.144 campioni float32 identici. Le differenze geometriche riportate sulla griglia di 81 punti sono nulle, sotto la soglia di 0,000001 arcosecondi. Nel caso con proprietà seminate, il vecchio marcatore standard scompare e quello estraneo resta. Il marcatore PCL è presente dopo SaveProperties e assente alla riapertura finale. [Ricalcolo](riscontro.json)
+
+Nelle copie consultabili è stato sostituito soltanto il campo input.path con il nome del file. Il riscontro lega le copie alle impronte degli originali custoditi su H:. Il controllo è retrospettivo e ricalcola i criteri dai dati registrati. Il campo storico è ideale e senza rumore. Il risultato non misura l'accuratezza celeste assoluta né copre altri formati o distorsioni.

@@ -1,0 +1,7 @@
+# BKL-046 — Pubblicazione esclusiva della custodia sigillata v423
+
+Il componente di prova verifica che i byte del bundle corrispondano alle impronte della ricevuta e della chiave pubblica. Prepara bundle e metadati insieme sotto una directory distinta, con DACL esplicite, esclusione dei nomi già esistenti, scritture sincronizzate e verifica dopo la copia. Pubblica la directory con Directory.Move nello stesso volume. Rilegge nomi, ACL e impronte. Una pubblicazione identica può essere riletta senza riscrivere. Una destinazione preesistente con ricevuta diversa viene respinta.
+
+Il collaudo NTFS su Windows PowerShell 5.1 ha lasciato una directory preparata incompleta e ha verificato che il nuovo tentativo non la adotti. Sono stati respinti l'hash del bundle difforme e il riuso della destinazione con un'altra ricevuta. Le fixture usano un bundle sintetico e ACL del token ordinario, in una directory isolata su O:. Le due repliche sono identiche. Il test copre la pubblicazione senza sovrascrittura e la rilettura ACL. Non simula un'interruzione elettrica.
+
+Il passaggio amministrativo reale dovrà ricevere un riscontro SCM protetto e l'esito v420, applicare le DACL amministrative e qualificare i diritti effettivi con v422. Questa versione espone solo il collaudo. Nessun servizio usato, bundle di produzione pubblicato o prerequisito R4 modificato. Nessuna ammissione o esecuzione PixInsight.

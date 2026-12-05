@@ -1,0 +1,1 @@
+SELECT SUBSTRING(fileref,1,9) AS prefix, COUNT(*) AS listed_ccd_rows FROM ivoa_des_dr2_se.exposure WHERE fileref LIKE 'D00466805%' OR fileref LIKE 'D00466807%' OR fileref LIKE 'D00580307%' OR fileref LIKE 'D00580309%' OR fileref LIKE 'D00733633%' OR fileref LIKE 'D00733637%' OR fileref LIKE 'D00667580%' GROUP BY 1 ORDER BY 1

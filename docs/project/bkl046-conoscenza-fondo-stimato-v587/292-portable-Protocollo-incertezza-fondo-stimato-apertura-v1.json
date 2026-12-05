@@ -1,0 +1,103 @@
+{
+  "activatedInPortal": false,
+  "algebraicCheckTolerance": {
+    "absolute": 1e-08,
+    "relative": 1e-10,
+    "scope": "Floating accumulation agreement,not scientificadmission"
+  },
+  "aperture": {
+    "height": 4,
+    "width": 4,
+    "x0": 6,
+    "y0": 6
+  },
+  "asymmetricSky": "x0..3,y6..9:16pixels",
+  "backgroundBaseElectrons": 100,
+  "backgroundEstimator": "Mean of selectedsky pixels separately ineachframe",
+  "baseSeed": 461402701,
+  "completeStudy": false,
+  "datasetsPerRegime": 256,
+  "date": "2026-10-14",
+  "endpoints": [
+    "Coverage againstscientifictarget160 separately fromcoverage againstknownoperator expectation",
+    "Flux bias relativetarget andrelativeoperator expectation",
+    "Frame aperture/sky covariance and algebraic jointvariance identity",
+    "Paired comparatorvariance and intervalcoverage",
+    "Wilson95percent bounds marginal perregime,not simultaneous"
+  ],
+  "estimators": [
+    "Unbiased sample variance of joint frame fluxes divided by8",
+    "Separate sample variance of aperture sums plus16squared times sample variance of skymeans,divided by8;crosscovariance omitted comparator"
+  ],
+  "fieldRole": "DEVELOPMENT_NEW_ESTIMATED_BACKGROUND_DOMAIN",
+  "fluxOperator": "Sum aperture -16times estimatedskymean",
+  "generatedIndependentFields": 0,
+  "geometry": [
+    16,
+    16
+  ],
+  "independentFramesPerDataset": 8,
+  "intervals": {
+    "criticalT7": 2.3646242515927725,
+    "scope": "95percent Student-t joint-frame mean interval;exact normal theory onlyfor Gaussian frame totals. Poisson/read empirical. Crosscovariance-omitted comparator lacks general t7pivot.",
+    "sourceReportPath": "Studio-incertezza-apertura-da-frame-v1.json",
+    "sourceReportSha256": "5b4e7068740b2c83dffa9912f631d121f4043eea4db87c45464a237d7744bc57"
+  },
+  "knownTargetFluxElectrons": 160,
+  "limits": [
+    "Fixed masks andlinear skymean estimator;no adaptive backgroundalgorithm,mask estimationerror ornativeprocessintegration.",
+    "Tophat target andspecificflat/lineargradient/contamination geometries;no full diffuse orPSFscene admission.",
+    "Independent identicallydistributed frames;cross-frame temporalcorrelation notcovered.",
+    "Intervals estimate fluxoperator expectation;systematic sky contamination/gradientbias mayprevent scientifictargetcoverage.",
+    "No modeltraining,portalactivation oroperationaluncertaintyvalidation."
+  ],
+  "plannedIndependentFields": 12288,
+  "randomGenerator": "PCG64DXSM;SeedSequence spawn_key(regime,dataset,frame)",
+  "regimes": [
+    {
+      "expectedFluxOperatorMean": 160,
+      "id": "FLAT_WHITE",
+      "sky": "symmetric",
+      "whiteVariance": 100
+    },
+    {
+      "commonModeVariance": 50,
+      "expectedFluxOperatorMean": 160,
+      "id": "FLAT_COMMON_PLUS_WHITE",
+      "sky": "symmetric",
+      "whiteVariance": 50
+    },
+    {
+      "expectedFluxOperatorMean": 160,
+      "id": "POISSON_READ",
+      "readVariance": 25,
+      "sky": "symmetric"
+    },
+    {
+      "expectedFluxOperatorMean": 160,
+      "gradientElectronsPerPixelX": 0.5,
+      "id": "GRADIENT_SYMMETRIC",
+      "sky": "symmetric",
+      "whiteVariance": 100
+    },
+    {
+      "expectedFluxOperatorMean": 208,
+      "gradientElectronsPerPixelX": 0.5,
+      "id": "GRADIENT_ASYMMETRIC",
+      "sky": "asymmetric",
+      "whiteVariance": 100
+    },
+    {
+      "contaminatedSkyPixels": 8,
+      "contaminatingSignalElectrons": 20,
+      "contaminationSelection": "First8symmetric-skypixels in rowmajor order",
+      "expectedFluxOperatorMean": 106.66666666666666,
+      "id": "SKY_CONTAMINATED",
+      "sky": "symmetric",
+      "whiteVariance": 100
+    }
+  ],
+  "status": "FROZEN_BEFORE_RANDOM_GENERATION",
+  "symmetricSky": "8x8 box x4..11,y4..11 excluding4x4target aperture:48pixels",
+  "targetShape": "Tophat10electrons in16aperturepixels;linear operator fixture,not a physicalPSF"
+}

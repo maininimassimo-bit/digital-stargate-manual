@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_DECAM_S12_COMMON_FLUX_INJECTION_V1",
+  "runnerSha256": "48415a18c170dd9b4bd1f4b95db7d21091601d84c866554f5ab49097bd62d3ee",
+  "baselineSha256": "5e3bbfa49990c698604476e29849261931030cd27006bb7f37671480b1975864",
+  "fluxGridDetectorUnits": [1250, 1500, 1800, 10000, 250000],
+  "selection": "Same four S12 sources, three visits and four fixed offsets per field and FWHM as v300. Use each common artificial aperture flux at every position in both fields.",
+  "endpoints": "Median and nearest-rank p90 absolute fractional recovery error, nonpositive counts and fixed-cohort same-CCD visit double differences. Report both FWHM values and all three frozen background models.",
+  "controls": "Rerun v300 per-source native-flux injections at the same positions and require every recovery and rejection to equal the pinned v300 report before comparing the common grid.",
+  "limits": "Common detector units, not an absolute flux scale. Instrumental visits, backgrounds and source neighborhoods are different. No simulated shot noise, no sky extrapolation or statistical independence."
+}

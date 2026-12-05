@@ -1,0 +1,18 @@
+{
+  "schema": "BKL046-F656N-30Dor-reserved-exposures-v708",
+  "program": 11360,
+  "date": "2009-10-25",
+  "pairs": [
+    [
+      "ib6wd2btq",
+      "ib6wd3fdq"
+    ],
+    [
+      "ib6wd5gdq",
+      "ib6wd7hdq"
+    ]
+  ],
+  "selection": "Chronological consecutive pairs of the four same-day exposures reserved in v702. v707 Gaia selection, PAM, 3 px aperture, DQ and spatial split unchanged.",
+  "training": "Exposure-specific Gaussian and Moffat beta 2.5 on split 1 with signal-to-noise at least 20 in both exposures. Zero point per method on split 0. Score common successful sources of split 2; at least 20 sources per required split.",
+  "metrics": "Median and P90 absolute log flux ratio, diagonal coverage at 1.96 sigma, median interval half-width. Report both pairs and shared test stars; directional replication requires lower P90 in both pairs, not a coverage or external-field success."
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "BKL046_NGC6440_UVIS1_VISIT_AND_GAIA_SEPARATED_PILOT_V1",
+  "supportCodeSha256": "baa830f432e9dc6b305900a3889d3a58aa88f31dd246ea0daccc771aa4932fcb",
+  "supportResultSha256": "9a580592be3fc9580f5ae7da3a3aae150fc92d29ba92260f2ad9b99e7cea46c2",
+  "scoringCodeSha256": "264e6777c3e10a35441a55f9f8d474d6652bfd100a2665cb0e9ca744428f8c89",
+  "selectionRule": "Use the unique assignment with two calibration pairs, one test pair, distinct observation dates and visits, and at least 20 exclusive verification sources on both sides under both profile models.",
+  "calibrationPairs": [["icaj11omq","icaj12j0q"],["icaj13u4q","icaj14bwq"]],
+  "testPair": ["icaj04uuq","icaj05cqq"],
+  "scoringRule": "Reuse the frozen 95 percent grouped rank and both calibrated widths. Group repeated calibration rows by Gaia ID and take the worst residual per ID. Exclude every verification source used in any clean role on the opposite side. Compare all widths and both pre-existing PSF models.",
+  "scope": "A same-field retrospective pilot with disjoint visit sets and verification Gaia exclusions. This cohort already had nominal results. No confirmed coverage claim or production model selection."
+}

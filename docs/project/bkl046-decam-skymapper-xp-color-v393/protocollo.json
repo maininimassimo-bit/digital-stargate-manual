@@ -1,0 +1,11 @@
+{
+  "schema": "BKL046_DECAM_XP_PAIRED_COLOR_CONTROL_V1",
+  "skyMapperG": "d0a542657876c7e5ffb0904a5ff163746dc424abe40f0f8dcdc870db8ab2acdc",
+  "skyMapperR": "10e5fa0b4ae2c63a3d208ba15c51f8a23ae64efde7f675892f844f3734c99b87",
+  "v327Code": "af7c3381572df0270b45acd1f8a3d2056c03d9dcc43b6c7071816626c583fc5b",
+  "v327Plan": "ac44bb98e6066d4e8597268d0e49116053578b699a6060b4563039d44ff4f2c7",
+  "v327Result": "1fd2ea9673603f6bad6778b801ee5e41a0ead11fa354ecae003792a622bbd7c4",
+  "v392Result": "a91b0c60b1cb9d7e951a30613103be25aaf607c9d4b52a547a5f1ccc15426704",
+  "primary": "Use the six frozen Gaia XP spectra, the DECam g/r passbands and the paired legacy normalized SVO SkyMapper g/r responses attributed to Bessell 2011. Reproduce v327 DECam synthesis. For each of its published DECam response variants, compute DECam-minus-SkyMapper synthetic g and r and their difference in g-r. For the matched v392 stars, report the difference before and after the synthetic term without new cuts or zero point fit. Use the sum of the two conservative coefficient standard deviations as an upper bound without assuming independence.",
+  "limits": "The original SVO passbands are not asserted to be the recalibrated DR4 throughput. No atmospheric corrections for individual visits, no external magnitude uncertainties in the covariance bound, and no spectra in NGC253 within the frozen XP sample. This is a fixed-profile sensitivity check, not a conclusion for other fields."
+}

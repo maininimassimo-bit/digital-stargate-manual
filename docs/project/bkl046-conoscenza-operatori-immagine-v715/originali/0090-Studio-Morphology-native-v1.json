@@ -1,0 +1,102 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_MORPHOLOGY_OPERATOR_CONTRACTS",
+  "verification": {
+    "file": "Verifica-Morphology-native-v1.json",
+    "sha256": "b3b7f5ca0282ca1489f51beeca279c15df6ac2797a1b04fe68e95d4a5168e866"
+  },
+  "findings": [
+    "Ten native mono Float64 cases use a full3-square structure, thresholds0, interlacing1, fixture with varying background, square, isolated peak and hole. Products finite and reopen exactly.",
+    "Independent NumPy min/max/median/midpoint operators agree exactly on central24-square pixels. Four-pixel border excluded rather than assuming native boundary semantics.",
+    "Native Opening enum2 matches dilation then erosion; Closing enum3 matches erosion then dilation. The opposite composition differs by0.79 in this discriminating fixture. Preserve explicit sequence, not inferred mathematical name semantics.",
+    "Selection at0.5 matches median for this odd nine-sample structure. Other selection points are untested.",
+    "Two iterations at amount0.5 match blending each iteration exactly. Blending only after two full-strength operations differs by0.1875 erosion and0.2025 dilation. Amount0 gives identity.",
+    "Sample sums change substantially; these operators are not established as flux-preserving deconvolution.20 selected integrity/oracle checks pass; no noise draws."
+  ],
+  "metrics": [
+    {
+      "case": "erosion",
+      "maxAbsErrorInterior": 0.0,
+      "sumInputInterior": 287.53999999999996,
+      "sumOutputInterior": 141.05,
+      "excludedBorder": 4
+    },
+    {
+      "case": "dilation",
+      "maxAbsErrorInterior": 0.0,
+      "sumInputInterior": 287.53999999999996,
+      "sumOutputInterior": 412.22999999999996,
+      "excludedBorder": 4
+    },
+    {
+      "case": "opening",
+      "maxAbsErrorInterior": 0.0,
+      "sumInputInterior": 287.53999999999996,
+      "sumOutputInterior": 387.0899999999999,
+      "excludedBorder": 4,
+      "errorErosionThenDilation": 0.7899999999999999,
+      "errorDilationThenErosion": 0.0
+    },
+    {
+      "case": "closing",
+      "maxAbsErrorInterior": 0.0,
+      "sumInputInterior": 287.53999999999996,
+      "sumOutputInterior": 195.07000000000002,
+      "excludedBorder": 4,
+      "errorErosionThenDilation": 0.0,
+      "errorDilationThenErosion": 0.7899999999999999
+    },
+    {
+      "case": "median",
+      "maxAbsErrorInterior": 0.0,
+      "sumInputInterior": 287.53999999999996,
+      "sumOutputInterior": 294.08,
+      "excludedBorder": 4
+    },
+    {
+      "case": "selection",
+      "maxAbsErrorInterior": 0.0,
+      "sumInputInterior": 287.53999999999996,
+      "sumOutputInterior": 294.08,
+      "excludedBorder": 4
+    },
+    {
+      "case": "midpoint",
+      "maxAbsErrorInterior": 0.0,
+      "sumInputInterior": 287.53999999999996,
+      "sumOutputInterior": 276.64,
+      "excludedBorder": 4
+    },
+    {
+      "case": "erosion_half2",
+      "maxAbsErrorInterior": 0.0,
+      "sumInputInterior": 287.53999999999996,
+      "sumOutputInterior": 167.73250000000002,
+      "excludedBorder": 4,
+      "errorBlendOnlyAtEnd": 0.18750000000000003
+    },
+    {
+      "case": "dilation_half2",
+      "maxAbsErrorInterior": 0.0,
+      "sumInputInterior": 287.53999999999996,
+      "sumOutputInterior": 382.705,
+      "excludedBorder": 4,
+      "errorBlendOnlyAtEnd": 0.2025
+    },
+    {
+      "case": "identity",
+      "maxAbsErrorInterior": 0.0,
+      "sumInputInterior": 287.53999999999996,
+      "sumOutputInterior": 287.53999999999996,
+      "excludedBorder": 4
+    }
+  ],
+  "limitations": [
+    "One32-square synthetic mono fixture, one symmetric full structure, limited iteration/amount values.",
+    "Boundary handling, asymmetric/multiway structures, interlacing, thresholds, arbitrary quantiles, RGB and invalid parameter paths remain untested.",
+    "No real-star PSF/flux/morphology acceptance or universal quality ranking. Source reference version does not alone prove installed behavior; native evidence is scoped to recorded cases."
+  ],
+  "archive": "Prove-Morphology-native-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

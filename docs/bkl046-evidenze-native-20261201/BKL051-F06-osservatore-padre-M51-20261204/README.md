@@ -1,0 +1,7 @@
+# BKL-051 F06 M51 · Osservazione del processo padre originale
+
+Il collaudo rilegge i 158 file della candidata ricongelata e verifica l’archivio sul K fisico. Esegue il passaggio Node sul vero FD4 del processo Python appena legato dal custode di replica. Il processo Python carica il proprio osservatore dall’indice fissato dei sorgenti e interroga gli handle Windows del padre originale, del custode e del processo chiamante. Il controllo della configurazione installata usa i pin di CURRENT e MANIFEST R4.
+
+Il caso conforme osserva l’operazione M51 e rilascia sulla replica soltanto dopo l’uscita del padre originale. Gli altri casi respingono il passaggio Node con identificativo storico, un record R4 storico, un FILETIME diverso di una singola unità e l’impronta dell’originale difforme. In ogni caso negativo il registro di replica conserva la prenotazione.
+
+Le due esecuzioni hanno prodotto rapporti byte per byte identici. Le letture dei tre record canonici e della presenza del rilascio sono rimaste uguali. Le fixture usano materiale deliberatamente invalido per il trust, un registro isolato e una funzione di inventario di prova. Il risultato attesta il binding Node/Python e l’osservazione degli handle. L’ammissione canonica e l’esecuzione PixInsight restano separate.

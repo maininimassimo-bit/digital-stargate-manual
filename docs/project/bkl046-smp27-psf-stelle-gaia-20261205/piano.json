@@ -1,0 +1,36 @@
+{
+  "schema": "BKL046_SMP27_EMPIRICAL_STELLAR_PSF_PLAN_V1",
+  "catalogEndpoint": "https://datalab.noirlab.edu/tap/sync",
+  "adql": "SELECT source_id,ra,dec,phot_g_mean_mag,ruwe,duplicated_source,pmra,pmdec FROM gaia_dr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',76.978750000,-66.962805556,0.017)) ORDER BY source_id",
+  "catalogLimit": 4000,
+  "candidate": {
+    "gMinimum": 14,
+    "gMaximum": 19,
+    "ruweMax": 1.4,
+    "excludeDuplicates": true,
+    "minimumNeighborSeparationArcsec": 4,
+    "neighborMagnitudeLimit": 21,
+    "maxProperMotionMasYr": 10,
+    "minimumDistanceSmp27Arcsec": 6
+  },
+  "data": "paired original same-filter N662 30 s T16/T05 cutouts",
+  "fit": {
+    "model": "2D rotated Gaussian plus local constant",
+    "halfSizesPixels": [
+      8,
+      11
+    ],
+    "maxOffsetPixels": 1.5,
+    "minSigmaPixels": 0.6,
+    "maxSigmaPixels": 4,
+    "minPeakToResidualMAD": 12,
+    "rejectRepeatedPeakPixels": true,
+    "saturationCalibration": "not inferred from a cutout"
+  },
+  "comparison": "same Gaia source in both tiles, both windows retained, all failures retained",
+  "limitations": [
+    "PSF core diagnostic",
+    "same stars and same survey, exposure independence unverified",
+    "does not establish the PSF of diffuse Halpha or a universal kernel"
+  ]
+}

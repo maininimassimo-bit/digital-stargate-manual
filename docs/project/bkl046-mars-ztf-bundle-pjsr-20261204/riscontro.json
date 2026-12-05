@@ -1,0 +1,115 @@
+{
+  "schema": "BKL046_MARS_ZTF_PJSR_BUNDLE_FIXTURE_V1",
+  "bundle": {
+    "bridgeSha256": "c535c606c0ca86b9695e3b93a32a18d0abb4767ad0774aa94bffd182afe874ac",
+    "bundleSha256": "0cce69bd54cca1c27548999f1e7faa5df144c24246f6cfcf9687f519ddded9ad",
+    "componentArchiveSha256": "ed342c4d110aa1e8ec0af1a2f0642abe152c380405da45ffb947360cc7d69de5",
+    "componentManifestSha256": "db254a53e83793a0aac1f2840edf28439169be109cd59ad7403eeb3012fbdd03",
+    "modules": [
+      {
+        "file": "sonda-gaia.js",
+        "sha256": "afb5ba0fe7b87744f95c220f3f710eef83bf4f5ab76212896d5cf5e625f20d5b",
+        "slot": "gaia"
+      },
+      {
+        "file": "orienta.js",
+        "sha256": "72b9c302a097c3de6c32418c8fe28b3ac9e69b507a21605f39900d1fc86815c9",
+        "slot": "orientation"
+      },
+      {
+        "file": "spfc.js",
+        "sha256": "9833a8806ef65f286285be9fffc2545a50989a66c9f6a16fe600a311c1b6dc62",
+        "slot": "spfcSettings"
+      },
+      {
+        "file": "rileggi-spfc.js",
+        "sha256": "7173679dde8f9a81276b559d2a48baef6cc7261ce77302ad01256b7cdd3e210f",
+        "slot": "spfcReadback"
+      },
+      {
+        "file": "calibra-ztf-orientato.js",
+        "sha256": "8c5389dab5ce58e40bb648e1f09f9222c401f85d93d4e78064ff8de3ad3a7448",
+        "slot": "spfc"
+      },
+      {
+        "file": "configura-mgc.js",
+        "sha256": "2a5968ef55f32f620df4c9b47d91d3fa2038ea5edbf810c8f9ae2377a4d6bcc1",
+        "slot": "modelSettings"
+      },
+      {
+        "file": "rileggi-modello.js",
+        "sha256": "724dd32c54b193b5bdeab9f52d47b528149a60b9e0c3da845b3cbd55ee4adaa4",
+        "slot": "modelReadback"
+      },
+      {
+        "file": "invoca-ztf.js",
+        "sha256": "1476a3887d3f49a877cb1a96d003e8a65f0d09f06d972c0618a252a6d1226145",
+        "slot": "mgc"
+      },
+      {
+        "file": "applica.js",
+        "sha256": "60ad2c7c13e8de6b26c45bad58a30ac569f735d234803867cbcad9acf8c44623",
+        "slot": "treatment"
+      },
+      {
+        "file": "ricevuta.js",
+        "sha256": "8f47e982e66a806c92daaf4e8a9032000655ce210780c0587eda34a86f9d5219",
+        "slot": "orionReceipt"
+      },
+      {
+        "file": "continua.js",
+        "sha256": "dcc599209944db16ace4dfb363e2965edf7cdcda642dc7af55a523c18b888f25",
+        "slot": "m20Consent"
+      },
+      {
+        "file": "stadi.js",
+        "sha256": "b00dc27388b56c75b95c41d860caf5c4ba976558ed5c9cb3047aaeb9905a3fbb",
+        "slot": "stages"
+      }
+    ],
+    "nativeEntryConfigured": false,
+    "publicFunctions": [
+      "applyOrion",
+      "bindM20Continuation",
+      "bindOrientation",
+      "bindOrionPublication",
+      "buildStages",
+      "captureGaia",
+      "captureSpfc",
+      "invokeModel",
+      "openLocalPipe"
+    ]
+  },
+  "checks": [
+    {
+      "nativeApiAccessAtLoad": false,
+      "wrongPipeRejected": true,
+      "functions": 9
+    },
+    {
+      "field": "Orion",
+      "risultato": {
+        "cases": 16,
+        "pjsrSimulated": true,
+        "nativeExecutions": 0,
+        "scientificClosures": 0
+      }
+    },
+    {
+      "field": "M20",
+      "risultato": {
+        "cases": 16,
+        "pjsrSimulated": true,
+        "nativeExecutions": 0,
+        "scientificClosures": 0
+      }
+    },
+    {
+      "captureCases": 11,
+      "pjsrSimulated": true,
+      "nativeExecutions": 0,
+      "scientificClosures": 0
+    }
+  ],
+  "nativeExecutions": 0
+}

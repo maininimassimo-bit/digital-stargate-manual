@@ -1,0 +1,46 @@
+{
+  "schema": "BKL046_DECAM_SPFC_ACTUAL_DECODER_CALLBACK_FIXTURE_V1",
+  "scenarios": {
+    "orionUnchanged": {
+      "outcome": "PROOF_PUBLISHED",
+      "proofObservedByQt": true,
+      "seconds": 0.42199999999138527,
+      "proof": {
+        "field": "Orion",
+        "inputFitsSha256": "bc354fee58fc6a7841f01ef3cba34c4452d41678d3262acdf47e856e923548d1",
+        "pixelValuesEqual": true,
+        "sampleType": "float32",
+        "samplesCompared": 8376324,
+        "wcsKeywordMaximumArcsec": 0.0,
+        "wcsKeywordSamples": 1089,
+        "xisfSha256": "62260fb1f081517d9738fd5a598c89a1794126423ba36c69911582daf19e2f50"
+      }
+    },
+    "orionClippedWithValidNewHash": {
+      "outcome": "XISF_PIXELS_CHANGED",
+      "proofObservedByQt": false,
+      "seconds": 0.40600000000267755
+    },
+    "wrongFieldWithValidHash": {
+      "outcome": "XISF_OBSERVATION_METADATA",
+      "proofObservedByQt": false,
+      "seconds": 0.375
+    }
+  },
+  "m20OfflineControl": {
+    "field": "M20",
+    "inputFitsSha256": "298d256b6a64455461c318a2a77b184a68db9b660f1eb5565270667326da475f",
+    "xisfSha256": "1caade66196c9a30b1a2dbbc44443028f9d89d17898396cfa7cba914295e53be",
+    "samplesCompared": 8376324,
+    "wcsKeywordSamples": 1089,
+    "wcsKeywordMaximumArcsec": 0.0,
+    "pixelValuesEqual": true,
+    "sampleType": "float32"
+  },
+  "syntheticXisf": true,
+  "realNtfsCustody": true,
+  "realQtWin32Transport": true,
+  "admissionFixture": true,
+  "usesProductionGate": false,
+  "nativePixInsight": false
+}

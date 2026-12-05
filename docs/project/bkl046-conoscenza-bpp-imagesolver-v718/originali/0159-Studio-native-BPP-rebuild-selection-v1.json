@@ -1,0 +1,136 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_ORIGINAL_RECONSTRUCTION_PERIPHERALS_AND_AUTOMATIC_SELECTION_NOT_SCIENTIFIC_VALIDATION",
+  "nativeBuild": 1706,
+  "receipt": {
+    "status": "COMPLETED_DIAGNOSTICS",
+    "build": 1706,
+    "scope": "Actual state classes, selected original reconstruction peripherals and automatic FrameSelection operation/base classes; controlled defaults/Overscan/path extraction/sorted-group helper/logger; zero images",
+    "cases": [
+      {
+        "before": {
+          "cachedID": "1_1__100_mono__1_none_64x64",
+          "currentID": "1_1__100.005_mono__1_none_64x64",
+          "highSigma": 9
+        },
+        "after": {
+          "cachedID": "1_1__100.005_mono__1_none_64x64",
+          "currentID": "1_1__100.005_mono__1_none_64x64",
+          "highSigma": 3,
+          "first": "master"
+        },
+        "caseID": "exact_peripherals_dark_rebuild",
+        "status": "OBSERVED"
+      },
+      {
+        "postCount": 4,
+        "parentHidden": true,
+        "parentActive": false,
+        "channels": [
+          "_R",
+          "_G",
+          "_B"
+        ],
+        "sharedItems": true,
+        "channelActiveBefore": 0,
+        "channelActiveAfter": 1,
+        "caseID": "actual_separated_rgb_groups",
+        "status": "OBSERVED"
+      },
+      {
+        "postCount": 5,
+        "channel": "combined RGB",
+        "files": 0,
+        "active": true,
+        "caseID": "actual_rgb_recombination_group",
+        "status": "OBSERVED"
+      },
+      {
+        "pre": {
+          "width": 64,
+          "height": 64
+        },
+        "post": {
+          "width": 34,
+          "height": 30
+        },
+        "caseID": "actual_overscan_logical_geometry",
+        "status": "OBSERVED"
+      },
+      {
+        "flag": 0,
+        "type": "number",
+        "caseID": "fast_shared_item_order_forward",
+        "status": "OBSERVED"
+      },
+      {
+        "flag": 1,
+        "type": "number",
+        "caseID": "fast_shared_item_order_reverse",
+        "status": "OBSERVED"
+      },
+      {
+        "returnCode": 2,
+        "done": 2,
+        "message": "2 frame(s) rejected out of 4",
+        "remaining": [
+          "missing",
+          "small"
+        ],
+        "failed": [
+          "boundary",
+          "large"
+        ],
+        "caseID": "automatic_selection_quality_gate",
+        "status": "OBSERVED"
+      },
+      {
+        "returnCode": 2,
+        "done": 2,
+        "message": "no filter configuration",
+        "warnings": true,
+        "failed": false,
+        "rejected": true,
+        "normalized": 1,
+        "caseID": "automatic_selection_no_configuration",
+        "status": "OBSERVED"
+      },
+      {
+        "returnCode": 2,
+        "done": 2,
+        "warnings": true,
+        "message": "no filters enabled",
+        "caseID": "automatic_selection_no_enabled_filters",
+        "status": "OBSERVED"
+      },
+      {
+        "returnCode": 4,
+        "canceled": 4,
+        "message": "no groups available",
+        "caseID": "automatic_selection_no_active_groups",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "findings": [
+    "Original reconstructPostProcessGroups,updateFastIntegrationData andremovePurgedElements replace three previously controlled peripheral callbacks.",
+    "Cached CC property not restored after nominal-exposure-changing dark rebuild also with these original peripherals;sorted-group helper,defaults and metadata path extraction still controlled.",
+    "Original CFA separated reconstruction creates hidden inactive parent and three linked RGB groups sharing FileItems;channel becomes active only after associated current processing state exists.",
+    "Original recombination branch creates fifth combined RGB group with initially no FileItems;this is a structural state,not RGB pixel processing.",
+    "Original overscan grouping uses supplied imageRect dimensions34x30 versus PRE64x64;no actual crop performed.",
+    "Original updateFastIntegrationData on shared FileItem with group enabled flags true/false yields numeric0 in forward order and numeric1 in reverse;selected method result depends on group iteration order.",
+    "Original automatic FrameSelectionOperation with original base classes rejects threshold-equal and higher-FWHM descriptors,marks them failed and excludes them subsequently;missing FWHM remains active in tested config.",
+    "No filter config and all-disabled filters return DONE with warning before converting rejection states to failed;no active groups returns CANCELED.",
+    "Normalization runs before no-config return:PSFSignalWeight2 becomes normalized1 while existing rejected marker can remain unconverted in tested direct invocation."
+  ],
+  "limitations": [
+    "Actual core state/manager classes and selected StackEngine methods loaded unchanged;FrameSelectionOperation selected original class and original BPPOperationBlock/OperationBlock parents.",
+    "Defaults,engine,Overscan,path extraction,sorted-group helper and logger controlled;full StackEngine/Operations and interactive GUI not executed.",
+    "Shared-item order probe directly configures group settings;normal GUI/configuration reachability and scheduling effects remain unverified.",
+    "No real FITS/metadata import,image calibration,crop,debayer,integration or scientific quality measured.",
+    "Ten logical cases,twenty native case attempts;four initial fixture exceptions retained,corrected run has zero exceptions.",
+    "No new independent sensor fields;native outcomes are software contracts,not scientific efficacy."
+  ],
+  "activatedInPortal": false,
+  "completeStudy": false
+}

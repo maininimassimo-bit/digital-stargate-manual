@@ -1,0 +1,7 @@
+# BKL-046 · G191B2B · Replica con finestra e custode R4
+
+Il testimone WinForms avvia il ponte Node e attende il ticket firmato. Il custode R4 usa un registro isolato in DSG-Shared, vincola il processo originale, quindi consente il ticket. Il supervisore verifica il claim, acquisisce la finestra, ne richiede la chiusura e osserva codice zero sullo stesso handle. Il verificatore firma l'evidenza post-uscita e rilegge la ricevuta per la stessa prenotazione. Un controllo separato rilegge firma, identità, archivio e ricevuta. I quattro risultati numerici provengono dal collaudo congelato e sono depositati dal testimone.
+
+Senza record originale, il ponte scade senza ticket. Il supervisore non richiede cattura o chiusura e il custode conserva la prenotazione di prova. Il primo tentativo con la configurazione precedente ha rifiutato il sigillo di schema diverso. Il generatore ora vincola anche il lettore della finestra allo schema G191B2B e ne conserva i controlli.
+
+Per riprodurre, passare a genera.py lo ZIP CAL9560-replica-review, i fascicoli renderer e post-uscita G191B2B e uno staging vuoto. Avviare replay.py con staging, nuova directory di output, collaudo.json del valutatore della fixture, coordinator.py esatto, node.exe e consumer.cjs generato. Firma effimera e finestra testimone. Nessuna prova PixInsight e nessuna chiusura scientifica. [Contratto post-uscita](../g191b2b-postuscita-20261203/README.md)

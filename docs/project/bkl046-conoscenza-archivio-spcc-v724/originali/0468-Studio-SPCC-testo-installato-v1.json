@@ -1,0 +1,74 @@
+{
+  "status": "VISIBLE_APPLICATION_TEXT_READ_NOT_NATIVE_OR_SCIENTIFIC_VALIDATION",
+  "source": {
+    "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\spcc-installed-source-review-v1\\SPCC-installed-v1.html",
+    "sha256": "89e311329ca397dd7c1202022fe49103dfb36ecb411ed5f33d6bb69f0a50af63"
+  },
+  "visibleTextSha256": "faad63ab9a4ea1e33585d7d1f3bdfa9e60877830c59d1de23867f94ebb10b869",
+  "visibleTextCharactersRead": 72963,
+  "readRanges": [
+    [
+      0,
+      23500
+    ],
+    [
+      23500,
+      48000
+    ],
+    [
+      48000,
+      72963
+    ]
+  ],
+  "truncatedPassageRecovered": [
+    58874,
+    64989
+  ],
+  "documentPublished": "2022-11-21",
+  "documentLastUpdated": "2022-12-13",
+  "documentationCompilerTimestamp": "2026-09-27T21:38:44Z",
+  "compilerTimestampDoesNotProveAlgorithmVersion": true,
+  "reviewedSections": [
+    "1Introduction",
+    "2WhiteReference",
+    "3GaiaDR3SPandXPSD",
+    "4Algorithmtext",
+    "5SPCCversusPCCexamples",
+    "6Parameters/filterdatabase/CSVtext",
+    "7BroadbandMonoOSC",
+    "8NarrowbandHOOandSHOpresentation",
+    "9ColorMeaning",
+    "10Conclusions",
+    "11AcknowledgmentsandReferences"
+  ],
+  "scopedFindings": [
+    "Validastrometry/registeredlinearRGB andappropriateDR3SPdataset precedeSPCC;small/completecatalogsets notmixable",
+    "Photon-flux spectra combinedwithfilter/QEresponses;OSCresponsealreadyincludesQE,soadditionalQEcan doublecountresponse",
+    "Referencewhite choice changescolor meaning;notan absolutephysics-free colortruth",
+    "PSF-guided sampled-pixel flux differsfromfittedamplitude;manualAutoPSF description requirecurrentbinary/sourceverification",
+    "Catalog andimage fluxratios fitbyrobust regression;referencepoint support anddispersion mustbechecked",
+    "Backgroundsky ROI validity separatefromarithmeticallyusablepixels;MADconsistencyconstant doesnotestablishwholecalibrationuncertainty",
+    "Narrowband PhotonFlux checkpoint separatefromsubsequentHOO/SHOpresentation gains/ColorCalibration/SCNR/curves",
+    "ManualCSV specifiesatleast5distinctascendingwavelengths andmatchedtransmissions0..1;table prose says twooptionalfields butliststhree(channel/default/reference)"
+  ],
+  "restrictions": [
+    "Noimageexecution,constructorcapture orcatalogquery inthisreview",
+    "SVGformulas,PSFdiagrams,responsecurves andsampleimage comparisons notyetvisuallyreviewed",
+    "Document2022 claimsandcatalogsizes notverifiedascurrentinstalledparameters",
+    "Repeatedmedianbreakdown50percent doesnot guaranteezero finite-sample bias/accuracymodel acrossoutlierregimes",
+    "Manual400/300percent uncertaintyreduction wording notadoptedasa calibratedcoverage/statisticalguarantee",
+    "Alwaysdrizzle/closestfilter/simplifiedQE recommendations requiredomain-specificnative evidence,notuniversalpolicy",
+    "No filter/database import/reset,preferenceschanges,catalogdownload,portal orM27processing"
+  ],
+  "nextRequiredEvidence": [
+    "Visual formulaaudit pluscurrentnativeconstructor/default/enumcapture",
+    "Read-onlycatalogavailability/version provenance;no automaticconfiguration/download",
+    "Pinned response data,heldout spectra/filterperturbations andnativecalibration/measurement tests",
+    "Noise/covariance,starpopulation,background/PSFmismatch andassigned-color policy comparisons"
+  ],
+  "textReviewComplete": true,
+  "formulasAndIllustrationsReviewed": false,
+  "nativeExecutionPerformed": false,
+  "scientificAdmission": false,
+  "completeStudy": false
+}

@@ -1,0 +1,806 @@
+{
+  "status": "SERIALIZED_PARAMETER_COVERAGE_AUDIT_NOT_SCIENTIFIC_COMPLETION",
+  "defaultSource": {
+    "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-metadata-20261014-v1\\default-instance.js",
+    "sha256": "1c17ba57fea2e49034d84c818f929825a0725776fbed048e409523838fb14675"
+  },
+  "configurationFiles": 33,
+  "serializedConfigurableFields": 61,
+  "nativeViewConfigurationFiles": 24,
+  "nativeProducerConfigurationFiles": 9,
+  "parameters": [
+    {
+      "parameter": "scale",
+      "serializedDefault": "1024",
+      "observedSerializedValues": [
+        "64"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "noScale",
+      "serializedDefault": "false",
+      "observedSerializedValues": [
+        "false",
+        "true"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "SCOPED_EXPERIMENTAL_CONTRAST_NOT_FULL_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "globalLocationNormalization",
+      "serializedDefault": "false",
+      "observedSerializedValues": [
+        "false"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "truncate",
+      "serializedDefault": "true",
+      "observedSerializedValues": [
+        "false"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "backgroundSamplingDelta",
+      "serializedDefault": "32",
+      "observedSerializedValues": [
+        "32"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "rejection",
+      "serializedDefault": "true",
+      "observedSerializedValues": [
+        "true"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "referenceRejection",
+      "serializedDefault": "false",
+      "observedSerializedValues": [
+        "false"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "lowClippingLevel",
+      "serializedDefault": "0.000045",
+      "observedSerializedValues": [
+        "0.000045"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "highClippingLevel",
+      "serializedDefault": "0.85",
+      "observedSerializedValues": [
+        "0.85"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "referenceRejectionThreshold",
+      "serializedDefault": "3.00",
+      "observedSerializedValues": [
+        "3.00"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "targetRejectionThreshold",
+      "serializedDefault": "3.20",
+      "observedSerializedValues": [
+        "3.20"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "hotPixelFilterRadius",
+      "serializedDefault": "2",
+      "observedSerializedValues": [
+        "2"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "noiseReductionFilterRadius",
+      "serializedDefault": "0",
+      "observedSerializedValues": [
+        "0"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "modelScalingFactor",
+      "serializedDefault": "8.00",
+      "observedSerializedValues": [
+        "8.00"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "scaleEvaluationMethod",
+      "serializedDefault": "LocalNormalization.ScaleEvaluationMethod_PSFSignal",
+      "observedSerializedValues": [
+        "LocalNormalization.ScaleEvaluationMethod_MultiscaleAnalysis",
+        "LocalNormalization.ScaleEvaluationMethod_PSFSignal"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "SCOPED_EXPERIMENTAL_CONTRAST_NOT_FULL_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "localScaleCorrections",
+      "serializedDefault": "false",
+      "observedSerializedValues": [
+        "false",
+        "true"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "SCOPED_EXPERIMENTAL_CONTRAST_NOT_FULL_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "psfStructureLayers",
+      "serializedDefault": "5",
+      "observedSerializedValues": [
+        "5"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "saturationThreshold",
+      "serializedDefault": "0.75",
+      "observedSerializedValues": [
+        "0.75"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "saturationRelative",
+      "serializedDefault": "true",
+      "observedSerializedValues": [
+        "false",
+        "true"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "SCOPED_EXPERIMENTAL_CONTRAST_NOT_FULL_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "rejectionLimit",
+      "serializedDefault": "0.30",
+      "observedSerializedValues": [
+        "0.30"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "psfNoiseLayers",
+      "serializedDefault": "1",
+      "observedSerializedValues": [
+        "1"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "psfHotPixelFilterRadius",
+      "serializedDefault": "1",
+      "observedSerializedValues": [
+        "1"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "psfNoiseReductionFilterRadius",
+      "serializedDefault": "0",
+      "observedSerializedValues": [
+        "0"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "psfMinStructureSize",
+      "serializedDefault": "0",
+      "observedSerializedValues": [
+        "0"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "psfMinSNR",
+      "serializedDefault": "40.00",
+      "observedSerializedValues": [
+        "40.00"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "psfAllowClusteredSources",
+      "serializedDefault": "true",
+      "observedSerializedValues": [
+        "true"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "psfType",
+      "serializedDefault": "LocalNormalization.PSFType_Auto",
+      "observedSerializedValues": [
+        "LocalNormalization.PSFType_Auto"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "psfGrowth",
+      "serializedDefault": "1.00",
+      "observedSerializedValues": [
+        "1.00"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "psfMaxStars",
+      "serializedDefault": "24576",
+      "observedSerializedValues": [
+        "24576"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "referencePathOrViewId",
+      "serializedDefault": "\"\"",
+      "observedSerializedValues": [
+        "\"DSG_LN_REF\"",
+        "\"DSG_LN_RGB_REFERENCE\"",
+        "\"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-consumer-20261014-v1/identity.xisf\"",
+        "\"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-spatial-20261014-v1/identity.xisf\"",
+        "\"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-spatial-psf-20261014-v1/identity.xisf\"",
+        "\"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-xnml-20261014-v1/reference.xisf\""
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "referenceIsView",
+      "serializedDefault": "true",
+      "observedSerializedValues": [
+        "false",
+        "true"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "SCOPED_EXPERIMENTAL_CONTRAST_NOT_FULL_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "targetItems",
+      "serializedDefault": "[ // enabled, image\n]",
+      "observedSerializedValues": [
+        "[ // enabled, image\n   [true, \"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-consumer-20261014-v1/identity.xisf\"],\n   [true, \"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-consumer-20261014-v1/additive.xisf\"],\n   [true, \"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-consumer-20261014-v1/multiplicative.xisf\"],\n   [true, \"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-consumer-20261014-v1/combined.xisf\"]\n]",
+        "[ // enabled, image\n   [true, \"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-spatial-20261014-v1/identity.xisf\"],\n   [true, \"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-spatial-20261014-v1/additive_gradient.xisf\"],\n   [true, \"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-spatial-20261014-v1/multiplicative.xisf\"],\n   [true, \"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-spatial-20261014-v1/combined_spatial.xisf\"]\n]",
+        "[ // enabled, image\n   [true, \"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-spatial-psf-20261014-v1/identity.xisf\"],\n   [true, \"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-spatial-psf-20261014-v1/additive_gradient.xisf\"],\n   [true, \"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-spatial-psf-20261014-v1/multiplicative.xisf\"],\n   [true, \"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-spatial-psf-20261014-v1/combined_spatial.xisf\"]\n]",
+        "[ // enabled, image\n   [true, \"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-xnml-20261014-v1/reference.xisf\"],\n   [true, \"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-xnml-20261014-v1/target.xisf\"]\n]",
+        "[ // enabled, image\n   [true, \"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-xnml-20261014-v1/target.xisf\"]\n]",
+        "[ // enabled, image\n]"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "inputHints",
+      "serializedDefault": "\"\"",
+      "observedSerializedValues": [
+        "\"\""
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "outputHints",
+      "serializedDefault": "\"\"",
+      "observedSerializedValues": [
+        "\"\""
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "generateNormalizedImages",
+      "serializedDefault": "LocalNormalization.GenerateNormalizedImages_ViewExecutionOnly",
+      "observedSerializedValues": [
+        "LocalNormalization.GenerateNormalizedImages_Always",
+        "LocalNormalization.GenerateNormalizedImages_Never",
+        "LocalNormalization.GenerateNormalizedImages_ViewExecutionOnly"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "SCOPED_EXPERIMENTAL_CONTRAST_NOT_FULL_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "generateNormalizationData",
+      "serializedDefault": "true",
+      "observedSerializedValues": [
+        "false",
+        "true"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "SCOPED_EXPERIMENTAL_CONTRAST_NOT_FULL_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "generateInvalidData",
+      "serializedDefault": "false",
+      "observedSerializedValues": [
+        "false"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "generateHistoryProperties",
+      "serializedDefault": "true",
+      "observedSerializedValues": [
+        "true"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "showBackgroundModels",
+      "serializedDefault": "false",
+      "observedSerializedValues": [
+        "false"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "showLocalScaleModels",
+      "serializedDefault": "false",
+      "observedSerializedValues": [
+        "false"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "showRejectionMaps",
+      "serializedDefault": "false",
+      "observedSerializedValues": [
+        "false"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "showStructureMaps",
+      "serializedDefault": "false",
+      "observedSerializedValues": [
+        "false"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "plotNormalizationFunctions",
+      "serializedDefault": "LocalNormalization.PlotNormalizationFunctions_DontPlot",
+      "observedSerializedValues": [
+        "LocalNormalization.PlotNormalizationFunctions_DontPlot"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "noGUIMessages",
+      "serializedDefault": "true",
+      "observedSerializedValues": [
+        "true"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "autoMemoryLimit",
+      "serializedDefault": "0.85",
+      "observedSerializedValues": [
+        "0.85"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "outputDirectory",
+      "serializedDefault": "\"\"",
+      "observedSerializedValues": [
+        "\"\"",
+        "\"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-affine-20261014-v1\"",
+        "\"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-consumer-20261014-v1/normalization\"",
+        "\"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-saturation-20261014-v1\"",
+        "\"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-spatial-20261014-v1/local_scale_off/normalization\"",
+        "\"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-spatial-20261014-v1/local_scale_on/normalization\"",
+        "\"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-spatial-psf-20261014-v1/local_scale_off/normalization\"",
+        "\"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-spatial-psf-20261014-v1/local_scale_on/normalization\"",
+        "\"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-xnml-20261014-v1/target_only_data\"",
+        "\"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-xnml-20261014-v1/target_only_images\"",
+        "\"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-xnml-20261014-v1/with_reference_data\"",
+        "\"F:/Codex/Produzione/2026-10-13/Digital-StarGate-PixInsight/work/pi-local-normalization-xnml-20261014-v1/with_reference_images\""
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "outputExtension",
+      "serializedDefault": "\".xisf\"",
+      "observedSerializedValues": [
+        "\".xisf\""
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "outputPrefix",
+      "serializedDefault": "\"\"",
+      "observedSerializedValues": [
+        "\"\""
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "outputPostfix",
+      "serializedDefault": "\"_n\"",
+      "observedSerializedValues": [
+        "\"_LN\"",
+        "\"_n\""
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "overwriteExistingFiles",
+      "serializedDefault": "false",
+      "observedSerializedValues": [
+        "false"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "onError",
+      "serializedDefault": "LocalNormalization.OnError_Continue",
+      "observedSerializedValues": [
+        "LocalNormalization.OnError_Abort",
+        "LocalNormalization.OnError_Continue"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "useFileThreads",
+      "serializedDefault": "true",
+      "observedSerializedValues": [
+        "false",
+        "true"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "fileThreadOverload",
+      "serializedDefault": "1.00",
+      "observedSerializedValues": [
+        "1.00"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "maxFileReadThreads",
+      "serializedDefault": "0",
+      "observedSerializedValues": [
+        "0"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "maxFileWriteThreads",
+      "serializedDefault": "0",
+      "observedSerializedValues": [
+        "0"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "graphSize",
+      "serializedDefault": "1024",
+      "observedSerializedValues": [
+        "1024"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "graphTextSize",
+      "serializedDefault": "12",
+      "observedSerializedValues": [
+        "12"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "graphTitleSize",
+      "serializedDefault": "18",
+      "observedSerializedValues": [
+        "18"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "graphTransparent",
+      "serializedDefault": "false",
+      "observedSerializedValues": [
+        "false"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "graphOutputDirectory",
+      "serializedDefault": "\"\"",
+      "observedSerializedValues": [
+        "\"\""
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    },
+    {
+      "parameter": "outputData",
+      "serializedDefault": "[ // outputFilePathXNML, outputFilePath, scaleFactorRK, scaleFactorG, scaleFactorB, valid\n]",
+      "observedSerializedValues": [
+        "[ // outputFilePathXNML, outputFilePath, scaleFactorRK, scaleFactorG, scaleFactorB, valid\n]"
+      ],
+      "configurationOccurrences": 33,
+      "assessment": "OBSERVED_CONFIGURATION_VALUES_NOT_SEMANTIC_BRANCH_VALIDATION",
+      "fullParameterClosureEstablished": false
+    }
+  ],
+  "configurationProvenance": [
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-affine-20261014-v1\\additive_noscale_multiscale-parameters.js",
+      "sha256": "c3ff66b542903c7c632e01b8d2273a975dc9bba83cf6efb955fad98f145b8ad6"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-affine-20261014-v1\\additive_noscale_psf-parameters.js",
+      "sha256": "340b566ebc9561ad3c6d16e0e6a1d379336572d3307d5ee78152544ecb8de5cb"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-affine-20261014-v1\\additive_scale_multiscale-parameters.js",
+      "sha256": "7a44635afbe2d1a157c41b6a7f64660b42b7b0de5c15824e39d323583606ca50"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-affine-20261014-v1\\additive_scale_psf-parameters.js",
+      "sha256": "5e1b09861d144a64792ffc63d3c638d00e41b35d1a0be2df15e475fcc3a9ace2"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-affine-20261014-v1\\combined_noscale_multiscale-parameters.js",
+      "sha256": "c3ff66b542903c7c632e01b8d2273a975dc9bba83cf6efb955fad98f145b8ad6"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-affine-20261014-v1\\combined_noscale_psf-parameters.js",
+      "sha256": "340b566ebc9561ad3c6d16e0e6a1d379336572d3307d5ee78152544ecb8de5cb"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-affine-20261014-v1\\combined_scale_multiscale-parameters.js",
+      "sha256": "7a44635afbe2d1a157c41b6a7f64660b42b7b0de5c15824e39d323583606ca50"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-affine-20261014-v1\\combined_scale_psf-parameters.js",
+      "sha256": "5e1b09861d144a64792ffc63d3c638d00e41b35d1a0be2df15e475fcc3a9ace2"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-affine-20261014-v1\\identity_noscale_multiscale-parameters.js",
+      "sha256": "c3ff66b542903c7c632e01b8d2273a975dc9bba83cf6efb955fad98f145b8ad6"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-affine-20261014-v1\\identity_noscale_psf-parameters.js",
+      "sha256": "340b566ebc9561ad3c6d16e0e6a1d379336572d3307d5ee78152544ecb8de5cb"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-affine-20261014-v1\\identity_scale_multiscale-parameters.js",
+      "sha256": "7a44635afbe2d1a157c41b6a7f64660b42b7b0de5c15824e39d323583606ca50"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-affine-20261014-v1\\identity_scale_psf-parameters.js",
+      "sha256": "5e1b09861d144a64792ffc63d3c638d00e41b35d1a0be2df15e475fcc3a9ace2"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-affine-20261014-v1\\multiplicative_noscale_multiscale-parameters.js",
+      "sha256": "c3ff66b542903c7c632e01b8d2273a975dc9bba83cf6efb955fad98f145b8ad6"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-affine-20261014-v1\\multiplicative_noscale_psf-parameters.js",
+      "sha256": "340b566ebc9561ad3c6d16e0e6a1d379336572d3307d5ee78152544ecb8de5cb"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-affine-20261014-v1\\multiplicative_scale_multiscale-parameters.js",
+      "sha256": "7a44635afbe2d1a157c41b6a7f64660b42b7b0de5c15824e39d323583606ca50"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-affine-20261014-v1\\multiplicative_scale_psf-parameters.js",
+      "sha256": "5e1b09861d144a64792ffc63d3c638d00e41b35d1a0be2df15e475fcc3a9ace2"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-saturation-20261014-v1\\additive_psf_absolute-parameters.js",
+      "sha256": "d6d54b11067b477a00b263da132b8ceb093076f2ceff661e34576b2c646491f1"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-saturation-20261014-v1\\additive_psf_relative-parameters.js",
+      "sha256": "90e0c8616ac5c3a8afac216624ea96e5a20cd4f3dd73990b288eb5d3b61d5516"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-saturation-20261014-v1\\combined_psf_absolute-parameters.js",
+      "sha256": "d6d54b11067b477a00b263da132b8ceb093076f2ceff661e34576b2c646491f1"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-saturation-20261014-v1\\combined_psf_relative-parameters.js",
+      "sha256": "90e0c8616ac5c3a8afac216624ea96e5a20cd4f3dd73990b288eb5d3b61d5516"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-xnml-20261014-v1\\target_only_data-parameters.js",
+      "sha256": "b181c5c3a8f4f984e79bf1b1b5729a641945d87acc3274564caa2210db22afd6"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-xnml-20261014-v1\\target_only_images-parameters.js",
+      "sha256": "0ef588b9cee33e7ddf0a4f9211803f0adec70431749d9e295cc112bff3c4b518"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-xnml-20261014-v1\\with_reference_data-parameters.js",
+      "sha256": "be99993e96f1b1f4b2ac27c7165374cdd0b299f27387537dd05edfb646567076"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-xnml-20261014-v1\\with_reference_images-parameters.js",
+      "sha256": "71a7eefc2f72cd43b6ba6f8ad9b201950c686b51b619a09b5e17a0e4ce807a23"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-consumer-20261014-v1\\producer-parameters.js",
+      "sha256": "2382dcd9aa795f984cf08ce8927b4916b9e20c93f20b8c075be4248ec50e1ab4"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-spatial-20261014-v1\\local_scale_off-producer-parameters.js",
+      "sha256": "079ebd51cc3f5dae6d4e50d3bd25addc4501a249985cd5f60b697f837a8a60a4"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-spatial-20261014-v1\\local_scale_on-producer-parameters.js",
+      "sha256": "4164a56fe4e483b7cb14bc5b34a638b8a06836f7adaa42f9cb8803534ace0492"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-spatial-psf-20261014-v1\\local_scale_off-producer-parameters.js",
+      "sha256": "5dd2180b852f4a628c86720e6e2d041a1c998474231bb1372d5a8b6fb2717a78"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-spatial-psf-20261014-v1\\local_scale_on-producer-parameters.js",
+      "sha256": "b6df30118e467ea50446d00b6ebf6e5e3ec90f13d899ce40e476eadbf0f23c1c"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-rgb-20261014-v1\\multiscale_location_only-parameters.js",
+      "sha256": "e9b8ea6c98df5d97883ba5ddb64efa3410d85ba1b30ebcd3217b201001adab12"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-rgb-20261014-v1\\multiscale_scale_location-parameters.js",
+      "sha256": "45b7fbd0876c381fb11dbb66b168c85391c1c92edacabb1dd83e3743bd160a93"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-rgb-20261014-v1\\psf_location_only-parameters.js",
+      "sha256": "cbca6584af76dc5bf3e9989ed3f469a5338781c5397574a413fc1b9a33a756db"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-local-normalization-rgb-20261014-v1\\psf_scale_location-parameters.js",
+      "sha256": "16bad8bef121d0fb51af28278f7529c1a887c16fc32935569b21654585bfa83a"
+    }
+  ],
+  "remainingPriorities": [
+    "scale and modelScalingFactor domains with held-out spatial structure",
+    "rejection/outlier thresholds and clipping before claims of source conservation",
+    "experimental local-scale performance under independent noise/PSF populations",
+    "PSF model, sampling and source-selection branch coverage",
+    "RGB channel uncertainty, alpha and correlated noise",
+    "native XNML spatial interpolation and consumer weighting/rejection/drizzle interactions"
+  ],
+  "limits": [
+    "61 serialized configurable fields is not a count of all exposed API properties; readonly outputData excluded",
+    "Multiple serialized values, dynamic filenames orsuccessful calls do not prove parameter semantics",
+    "33 configuration files are not33 independent fields;one producer original receipt incomplete andits completed work recovered",
+    "Defaults recorded from constructor are inventory, not validation"
+  ],
+  "newIndependentNoiseFields": 0,
+  "scientificAdmission": false,
+  "completeStudy": false
+}

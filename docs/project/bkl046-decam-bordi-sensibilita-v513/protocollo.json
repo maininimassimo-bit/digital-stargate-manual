@@ -1,0 +1,13 @@
+{
+  "schema": "BKL046_DECAM_S12_EDGE_INJECTION_SENSITIVITY_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "estimatorSha256": "2b4bc499dc8d4a0e8e3148469b4757aacc6db0444780a2497a2bcc6c2672176a",
+  "unperturbedResultSha256": "aab68dd30cd5df7ff58c117ab2614ac95b3c76aa12dccdab2dfb83853eaa6e5a",
+  "acquisitionSha256": "ccb15336291af258db43822da9e29f1c74b138fd6c91b32c3457bcec1cac9ae1",
+  "gainFractions": [0.0006, 0.0012, 0.005],
+  "shapes": ["coherent", "alternating16"],
+  "signs": [-1, 1],
+  "edgePixels": 64,
+  "method": "Apply target-only in-memory multiplication by 1 plus a signed gain in the first 64 image pixels from an array edge. Use a constant pattern and a 16-pixel checkerboard separately. Reuse the exact v512 estimator and frozen DQ masks on both directed pairs and both fitted halves. Compare P95 for the identical held blocks with the unmodified target; fit and center residual must remain unchanged.",
+  "limits": "Synthetic sensitivity check on the same two directed pairs. Amplitudes approximate the observed scale of v509 and a larger control. Neither pattern is identified as the physical flat; this is not a detection limit or a native validation."
+}

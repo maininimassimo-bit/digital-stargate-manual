@@ -1,0 +1,30 @@
+{
+  "schema": "BKL046_NGC1850_EMMI_GAIA_AFFINE_PLAN_V1",
+  "targetGaia": "4661271076597871488",
+  "targetICRS": [
+    77.168554053,
+    -68.765457977
+  ],
+  "pointReference": [
+    77.2748,
+    -68.77338
+  ],
+  "coneDegrees": 0.16,
+  "query": "https://datalab.noirlab.edu/query/query?ofmt=csv&async=false&sql=SELECT%20source_id%2Cra%2Cdec%2Cphot_g_mean_mag%2Cruwe%2Cduplicated_source%2Cpmra%2Cpmdec%20FROM%20gaia_dr3.gaia_source%20WHERE%20q3c_radial_query%28ra%2Cdec%2C77.2748%2C-68.77338%2C0.16%29%20AND%20phot_g_mean_mag%20%3C%2018.5%20ORDER%20BY%20phot_g_mean_mag%2Csource_id",
+  "historicalScaleArcsecPerUnbinnedPixel": [
+    0.31,
+    0.47
+  ],
+  "nominalScaleSources": [
+    "https://www.eso.org/sci/libraries/historicaldocuments/Users_Manuals/Users_Manual_1993_A1b.pdf#page=122",
+    "https://www.eso.org/sci/libraries/historicaldocuments/Operating_Manuals/Operating_Manual_No.15_Sept_1992_A1b.pdf#page=14"
+  ],
+  "requiresAtLeastIndependentValidationStars": 8,
+  "maxValidationResidualArcsec": 1.5,
+  "medianValidationResidualMaxArcsec": 0.7,
+  "jacobianRelativeScaleLimits": [
+    0.95,
+    1.05
+  ],
+  "slitRegistrationRequiredSeparately": true
+}

@@ -1,0 +1,75 @@
+{
+  "status": "PINNED_SOURCE_SYNTHETIC_CONTRACT_CHECK_NOT_SCIENTIFIC_VALIDATION",
+  "bands": [
+    {
+      "band": "bp",
+      "standardDeviation": 1.0600582,
+      "normalisationCancelsInMarginalVariance": true,
+      "exportedWithinBandCovarianceDiagonalToErrorSquaredRatio": [
+        0.8898987163781399,
+        0.8898987163781398,
+        0.8898987163781398
+      ]
+    },
+    {
+      "band": "rp",
+      "standardDeviation": 1.2928017,
+      "normalisationCancelsInMarginalVariance": true,
+      "exportedWithinBandCovarianceDiagonalToErrorSquaredRatio": [
+        0.5983236519054721,
+        0.5983236519054722,
+        0.5983236519054721
+      ]
+    }
+  ],
+  "sourceMergeCovariance": [
+    [
+      3.960049287882722,
+      5.307801039996168,
+      1.7538362046479152
+    ],
+    [
+      8.40064388260964,
+      11.469228222212262,
+      4.322888385017036
+    ],
+    [
+      4.262614851451289,
+      6.70862469554274,
+      4.7491939869996855
+    ]
+  ],
+  "sourceMarginalErrorsSquared": [
+    4.449999999999999,
+    7.499199999999999,
+    7.937500000000001
+  ],
+  "conditionalLinearPropagationCovariance": [
+    [
+      4.45,
+      3.7760000000000007,
+      0.0
+    ],
+    [
+      3.7760000000000007,
+      7.4992,
+      4.334999999999999
+    ],
+    [
+      0.0,
+      4.335,
+      7.9375
+    ]
+  ],
+  "sourceCovarianceMaximumAsymmetry": 3.0928428426134715,
+  "sourceCovarianceDiagonalErrorSquaredMaxDifference": 3.970028222212263,
+  "interpretation": [
+    "Standard deviation is reapplied by _sample_error; coefficient normalization alone does not imply reduced final marginal variance.",
+    "Pinned with_correlation=True merge uses one-dimensional weights broadcast onto columns, not a weight on both covariance axes.",
+    "For this artificial control exported covariance is asymmetric and its diagonal differs from squared exported errors.",
+    "This is a version-specific source-path finding, not a statement about ESA sampled products, all GaiaXPy releases or native PixInsight."
+  ],
+  "realCatalogPropagationTested": false,
+  "scientificAdmission": false,
+  "nativeCallsAdded": 0
+}

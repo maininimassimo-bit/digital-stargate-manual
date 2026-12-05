@@ -1,0 +1,23 @@
+{
+  "schema": "BKL046_DELVE_REFERENCE_PROVENANCE_PROTOCOL_V1",
+  "catalogue": "O:/BKL046-DECam-NGC2207-DELVE-v455",
+  "catalogueResultSha256": "20d8a79e5a90fea7c59e356d402cd0bdbfac515ce4df42c113bc7a46675cc28d",
+  "exposureManifests": {
+    "v442": {
+      "file": "O:/BKL046-DECam-NGC2207-FITS-v442/riscontro.json",
+      "sha256": "a1e1f01b10d2c678a67b8179b019442f8899ca3884d207c077685f096cad4bfb"
+    },
+    "v457": {
+      "file": "O:/BKL046-DECam-NGC2207-prospettica-v457/riscontro.json",
+      "sha256": "3279a1056c97b31a1fbf19d3be58bed22c68a9baf846f9f1ac4fc6ade2099b02"
+    },
+    "v473": {
+      "file": "U:/coordinatore-r4-bkl046/BKL046-DECam-NGC2207-notte-holdout-v473/acquisizione.json",
+      "sha256": "274c2dbeae49cafb5ad1ab328de755fd92297955109fc33710eb8c5b956f7021"
+    }
+  },
+  "releasePaper": "https://arxiv.org/abs/2203.16565v1",
+  "paperDateUtc": "2022-03-30",
+  "endpoint": "https://datalab.noirlab.edu/query/query",
+  "method": "Reapply v455 catalogue quality cuts and require exact counts. Join those exact qualified DELVE objects by quick_object_id, check published best exposures and epoch counts per band, compare exact exposure IDs for all 12 target nights. For one-epoch values only, treat a different best exposure as evidence of different single-epoch identity. For multi-epoch weighted photometry, no best-exposure overlap does not establish full membership disjointness. Use the paper date only as an independent chronology bound on the frozen release."
+}

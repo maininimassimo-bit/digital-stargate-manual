@@ -1,0 +1,2248 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_SEVEN_PROJECTION_DOMAIN_ROUNDTRIP_AND_INDEPENDENT_TAN_ANALYSIS",
+  "sourceSha256": "a995f094abcd800f38276747c7da7fd3f00ba2dcdd8838844e58539d38e0bc31",
+  "protocolSha256": "797860c1f928680d7c0c6a76764b6f9a09dc379775cbda4a9d18b7ac71d14601",
+  "nativeCases": 105,
+  "frozenBounds": {
+    "roundtripAngularDegrees": 1e-07,
+    "TANIndependentPlaneDegrees": 1e-07
+  },
+  "metrics": {
+    "TAN": {
+      "cases": 15,
+      "finiteRoundtrips": 12,
+      "nullOrUnavailableRoundtrips": 3,
+      "maxRoundtripErrorDegrees": 1.0177774980683254e-13,
+      "finiteRoundtripFailures": [],
+      "noncanonicalRA": [
+        "1_TAN_wide"
+      ]
+    },
+    "STG": {
+      "cases": 15,
+      "finiteRoundtrips": 15,
+      "nullOrUnavailableRoundtrips": 0,
+      "maxRoundtripErrorDegrees": 5.3198580265398917e-14,
+      "finiteRoundtripFailures": [],
+      "noncanonicalRA": []
+    },
+    "CAR": {
+      "cases": 15,
+      "finiteRoundtrips": 15,
+      "nullOrUnavailableRoundtrips": 0,
+      "maxRoundtripErrorDegrees": 2.3909950113418737e-14,
+      "finiteRoundtripFailures": [],
+      "noncanonicalRA": []
+    },
+    "MER": {
+      "cases": 15,
+      "finiteRoundtrips": 15,
+      "nullOrUnavailableRoundtrips": 0,
+      "maxRoundtripErrorDegrees": 2.4741506893462713e-14,
+      "finiteRoundtripFailures": [],
+      "noncanonicalRA": []
+    },
+    "AIT": {
+      "cases": 15,
+      "finiteRoundtrips": 15,
+      "nullOrUnavailableRoundtrips": 0,
+      "maxRoundtripErrorDegrees": 5.1850418986823797e-14,
+      "finiteRoundtripFailures": [],
+      "noncanonicalRA": []
+    },
+    "ZEA": {
+      "cases": 15,
+      "finiteRoundtrips": 15,
+      "nullOrUnavailableRoundtrips": 0,
+      "maxRoundtripErrorDegrees": 5.158806207872841e-14,
+      "finiteRoundtripFailures": [],
+      "noncanonicalRA": []
+    },
+    "SIN": {
+      "cases": 15,
+      "finiteRoundtrips": 12,
+      "nullOrUnavailableRoundtrips": 3,
+      "maxRoundtripErrorDegrees": 3.3191612639390843e-13,
+      "finiteRoundtripFailures": [],
+      "noncanonicalRA": []
+    }
+  },
+  "maxIndependentTANPlaneErrorDegrees": 3.180554681779973e-15,
+  "results": [
+    {
+      "caseID": "0_TAN_center",
+      "code": "TAN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 173.1,
+        "y": 20,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": 0.0,
+      "TANWithinFrozenBound": true,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_TAN_ra_offset",
+      "code": "TAN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0.0009396926208740874,
+        "y": 2.8046926323587743e-09,
+        "finite": true
+      },
+      "back": {
+        "x": 173.101,
+        "y": 20,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": 3.180554681779973e-15,
+      "TANWithinFrozenBound": true,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_TAN_dec_offset",
+      "code": "TAN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": 0.0010000000001019937,
+        "finite": true
+      },
+      "back": {
+        "x": 173.1,
+        "y": 20.001,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": 0.0,
+      "TANWithinFrozenBound": true,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_TAN_antipode",
+      "code": "TAN",
+      "status": "OBSERVED",
+      "plane": null,
+      "back": null,
+      "roundtripErrorDegrees": null,
+      "roundtripWithinFrozenBound": null,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "0_TAN_wide",
+      "code": "TAN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 345.7944709852093,
+        "y": -20.85395829184125,
+        "finite": true
+      },
+      "back": {
+        "x": 253.1,
+        "y": -1.987846675914698e-15,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 1.987846675914698e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": 0.0,
+      "TANWithinFrozenBound": true,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "0_STG_center",
+      "code": "STG",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 173.1,
+        "y": 20,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_STG_ra_offset",
+      "code": "STG",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0.000939692620806734,
+        "y": 2.8046867447181387e-09,
+        "finite": true
+      },
+      "back": {
+        "x": 173.101,
+        "y": 20.000000000000004,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 3.1805546814635168e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_STG_dec_offset",
+      "code": "STG",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -1.2246467991842881e-19,
+        "y": 0.0010000000000301597,
+        "finite": true
+      },
+      "back": {
+        "x": 173.1,
+        "y": 20.001000000000005,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 6.3611093629270335e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_STG_antipode",
+      "code": "STG",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -1756647971731318800,
+        "y": 645297507271403400,
+        "finite": true
+      },
+      "back": {
+        "x": 353.1,
+        "y": -20.000000000000007,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 6.3611093629270335e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_STG_wide",
+      "code": "STG",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 97.01942300846524,
+        "y": -5.850987134503912,
+        "finite": true
+      },
+      "back": {
+        "x": 253.10000000000002,
+        "y": -1.5505204072134644e-14,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 5.3198580265398917e-14,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_CAR_center",
+      "code": "CAR",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -1.7316400163385646e-14,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 173.10000000000002,
+        "y": 20,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 2.3909950113418737e-14,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_CAR_ra_offset",
+      "code": "CAR",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0.0009396926207725169,
+        "y": 2.804689451426884e-09,
+        "finite": true
+      },
+      "back": {
+        "x": 173.101,
+        "y": 20,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_CAR_dec_offset",
+      "code": "CAR",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -1.731629016131781e-14,
+        "y": 0.0010000000000004545,
+        "finite": true
+      },
+      "back": {
+        "x": 173.10000000000002,
+        "y": 20.001,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 2.390979822232185e-14,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_CAR_antipode",
+      "code": "CAR",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -180,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 353.1,
+        "y": -20,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_CAR_wide",
+      "code": "CAR",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 80.5919565131653,
+        "y": -3.4048673211610474,
+        "finite": true
+      },
+      "back": {
+        "x": 253.1,
+        "y": -1.1927080055488188e-15,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 1.1927080055488188e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_MER_center",
+      "code": "MER",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -1.7316400163385646e-14,
+        "y": -6.3611093629270335e-15,
+        "finite": true
+      },
+      "back": {
+        "x": 173.10000000000002,
+        "y": 20,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 2.3909950113418737e-14,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_MER_ra_offset",
+      "code": "MER",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0.0009396926207725169,
+        "y": 2.8046894513582376e-09,
+        "finite": true
+      },
+      "back": {
+        "x": 173.101,
+        "y": 19.999999999999993,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 6.3611093629270335e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_MER_dec_offset",
+      "code": "MER",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -1.731629016131781e-14,
+        "y": 0.0010000000000554088,
+        "finite": true
+      },
+      "back": {
+        "x": 173.10000000000002,
+        "y": 20.001000000000005,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 2.4741506893462713e-14,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_MER_antipode",
+      "code": "MER",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -180,
+        "y": -6.3611093629270335e-15,
+        "finite": true
+      },
+      "back": {
+        "x": 353.1,
+        "y": -20,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_MER_wide",
+      "code": "MER",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 80.5919565131653,
+        "y": -3.4068731215580454,
+        "finite": true
+      },
+      "back": {
+        "x": 253.1,
+        "y": -3.1805546814635168e-15,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 3.1805546814635168e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_AIT_center",
+      "code": "AIT",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -1.7316400163385646e-14,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 173.10000000000002,
+        "y": 20,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 2.3909950113418737e-14,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_AIT_ra_offset",
+      "code": "AIT",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0.000939692620769884,
+        "y": 2.8046894514504595e-09,
+        "finite": true
+      },
+      "back": {
+        "x": 173.101,
+        "y": 20,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_AIT_dec_offset",
+      "code": "AIT",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -1.7316290159339744e-14,
+        "y": 0.0009999999999877622,
+        "finite": true
+      },
+      "back": {
+        "x": 173.10000000000002,
+        "y": 20.001,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 2.390979822232185e-14,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_AIT_antipode",
+      "code": "AIT",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -162.0569369082791,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 353.09999999999997,
+        "y": -20,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 4.7819900226837475e-14,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "0_AIT_wide",
+      "code": "AIT",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 78.832001316644,
+        "y": -3.6260565345900417,
+        "finite": true
+      },
+      "back": {
+        "x": 253.10000000000002,
+        "y": -9.93923337957349e-15,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 5.1850418986823797e-14,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "0_ZEA_center",
+      "code": "ZEA",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 173.1,
+        "y": 20,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_ZEA_ra_offset",
+      "code": "ZEA",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0.0009396926207751388,
+        "y": 2.8046867446238368e-09,
+        "finite": true
+      },
+      "back": {
+        "x": 173.101,
+        "y": 20.000000000000004,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 3.1805546814635168e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_ZEA_dec_offset",
+      "code": "ZEA",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -1.224646799137657e-19,
+        "y": 0.0009999999999920825,
+        "finite": true
+      },
+      "back": {
+        "x": 173.1,
+        "y": 20.001000000000005,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 6.3611093629270335e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "0_ZEA_antipode",
+      "code": "ZEA",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -107.5636657904725,
+        "y": 39.513076338884495,
+        "finite": true
+      },
+      "back": {
+        "x": 353.1,
+        "y": -20.000000000000007,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 6.3611093629270335e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_ZEA_wide",
+      "code": "ZEA",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 73.98886912177478,
+        "y": -4.4620747877486915,
+        "finite": true
+      },
+      "back": {
+        "x": 253.09999999999997,
+        "y": -5.9635400277440935e-15,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 5.9635400277440935e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_SIN_center",
+      "code": "SIN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": -3.508354649267438e-15,
+        "finite": true
+      },
+      "back": {
+        "x": 173.1,
+        "y": 20,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_SIN_ra_offset",
+      "code": "SIN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0.0009396926207478794,
+        "y": 2.804686744542476e-09,
+        "finite": true
+      },
+      "back": {
+        "x": 173.101,
+        "y": 20.000000000000004,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 3.1805546814635168e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_SIN_dec_offset",
+      "code": "SIN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -1.2246467990862826e-19,
+        "y": 0.0009999999999501321,
+        "finite": true
+      },
+      "back": {
+        "x": 173.1,
+        "y": 20.001000000000005,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 6.3611093629270335e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "0_SIN_antipode",
+      "code": "SIN",
+      "status": "OBSERVED",
+      "plane": null,
+      "back": null,
+      "roundtripErrorDegrees": null,
+      "roundtripWithinFrozenBound": null,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "0_SIN_wide",
+      "code": "SIN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 56.425327879361504,
+        "y": -3.40286364570013,
+        "finite": true
+      },
+      "back": {
+        "x": 253.1,
+        "y": -1.033680271475643e-14,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 1.033680271475643e-14,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_TAN_center",
+      "code": "TAN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 359.99,
+        "y": 0,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": 0.0,
+      "TANWithinFrozenBound": true,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_TAN_ra_offset",
+      "code": "TAN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0.0010000000000862104,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 359.991,
+        "y": -6.12323399533203e-20,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 6.12323399533203e-20,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": 0.0,
+      "TANWithinFrozenBound": true,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_TAN_dec_offset",
+      "code": "TAN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": 0.0010000000001015392,
+        "finite": true
+      },
+      "back": {
+        "x": 359.99,
+        "y": 0.001,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": 0.0,
+      "TANWithinFrozenBound": true,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_TAN_antipode",
+      "code": "TAN",
+      "status": "OBSERVED",
+      "plane": null,
+      "back": null,
+      "roundtripErrorDegrees": null,
+      "roundtripWithinFrozenBound": null,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "1_TAN_wide",
+      "code": "TAN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 324.9405126933693,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 439.99,
+        "y": -3.455054858914999e-15,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 1.4452482195065848e-14,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": 0.0,
+      "TANWithinFrozenBound": true,
+      "noncanonicalReturnedRA": true,
+      "brokenLine": false
+    },
+    {
+      "caseID": "1_STG_center",
+      "code": "STG",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 359.99,
+        "y": 0,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_STG_ra_offset",
+      "code": "STG",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0.001000000000001738,
+        "y": -3.508588034766475e-15,
+        "finite": true
+      },
+      "back": {
+        "x": 359.991,
+        "y": -1.1092108314647954e-19,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 1.1092108314647954e-19,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_STG_dec_offset",
+      "code": "STG",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -1.2246467991842881e-19,
+        "y": 0.0010000000000301597,
+        "finite": true
+      },
+      "back": {
+        "x": 359.99,
+        "y": 0.0010000000000047748,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 4.774714535234171e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_STG_antipode",
+      "code": "STG",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -1673850882122644700,
+        "y": 836925441061321300,
+        "finite": true
+      },
+      "back": {
+        "x": 179.99,
+        "y": -1.9393707522795537e-15,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 1.9393707522795537e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_STG_wide",
+      "code": "STG",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 96.1537349148843,
+        "y": -2.7238136265720482e-14,
+        "finite": true
+      },
+      "back": {
+        "x": 79.99000000000007,
+        "y": -8.464665386368591e-15,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 5.158806207872841e-14,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_CAR_center",
+      "code": "CAR",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 359.99,
+        "y": 0,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_CAR_ra_offset",
+      "code": "CAR",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0.0009999999999763531,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 359.991,
+        "y": 0,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_CAR_dec_offset",
+      "code": "CAR",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": 0.001,
+        "finite": true
+      },
+      "back": {
+        "x": 359.99,
+        "y": 0.001,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_CAR_antipode",
+      "code": "CAR",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -180,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 179.99,
+        "y": 0,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "1_CAR_wide",
+      "code": "CAR",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 80,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 79.99000000000001,
+        "y": 0,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_MER_center",
+      "code": "MER",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": -6.3611093629270335e-15,
+        "finite": true
+      },
+      "back": {
+        "x": 359.99,
+        "y": 0,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_MER_ra_offset",
+      "code": "MER",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0.0009999999999763531,
+        "y": -6.3611093629270335e-15,
+        "finite": true
+      },
+      "back": {
+        "x": 359.991,
+        "y": 0,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_MER_dec_offset",
+      "code": "MER",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": 0.0010000000000554088,
+        "finite": true
+      },
+      "back": {
+        "x": 359.99,
+        "y": 0.0010000000000047748,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 4.774714535234171e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_MER_antipode",
+      "code": "MER",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -180,
+        "y": -6.3611093629270335e-15,
+        "finite": true
+      },
+      "back": {
+        "x": 179.99,
+        "y": 0,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "1_MER_wide",
+      "code": "MER",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 80,
+        "y": -6.3611093629270335e-15,
+        "finite": true
+      },
+      "back": {
+        "x": 79.99000000000001,
+        "y": 0,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_AIT_center",
+      "code": "AIT",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 359.99,
+        "y": 0,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_AIT_ra_offset",
+      "code": "AIT",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0.0009999999999731801,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 359.991,
+        "y": 0,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_AIT_dec_offset",
+      "code": "AIT",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": 0.0009999999999873077,
+        "finite": true
+      },
+      "back": {
+        "x": 359.99,
+        "y": 0.001,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_AIT_antipode",
+      "code": "AIT",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -162.0569369082791,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 179.98999999999995,
+        "y": 0,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 5.088887490341627e-14,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "1_AIT_wide",
+      "code": "AIT",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 78.38524288408131,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 79.99000000000001,
+        "y": 0,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "1_ZEA_center",
+      "code": "ZEA",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 359.99,
+        "y": 0,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_ZEA_ra_offset",
+      "code": "ZEA",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0.0009999999999636608,
+        "y": -3.508588034632878e-15,
+        "finite": true
+      },
+      "back": {
+        "x": 359.991,
+        "y": -1.1092108314647954e-19,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 1.1092108314647954e-19,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_ZEA_dec_offset",
+      "code": "ZEA",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -1.224646799137657e-19,
+        "y": 0.0009999999999920825,
+        "finite": true
+      },
+      "back": {
+        "x": 359.99,
+        "y": 0.0010000000000047748,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 4.774714535234171e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "1_ZEA_antipode",
+      "code": "ZEA",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -102.49380625207353,
+        "y": 51.246903126036706,
+        "finite": true
+      },
+      "back": {
+        "x": 179.99,
+        "y": -1.9393707522795537e-15,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 1.9393707522795537e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_ZEA_wide",
+      "code": "ZEA",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 73.65803431668238,
+        "y": -2.0865622927272685e-14,
+        "finite": true
+      },
+      "back": {
+        "x": 79.99000000000007,
+        "y": -8.464665386368593e-15,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 5.158806207872841e-14,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_SIN_center",
+      "code": "SIN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": -3.508354649267438e-15,
+        "finite": true
+      },
+      "back": {
+        "x": 359.99,
+        "y": 0,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_SIN_ra_offset",
+      "code": "SIN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0.0009999999999246877,
+        "y": -3.5085880344961372e-15,
+        "finite": true
+      },
+      "back": {
+        "x": 359.991,
+        "y": -1.1092108314647954e-19,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 1.1092108314647954e-19,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_SIN_dec_offset",
+      "code": "SIN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -1.2246467990862826e-19,
+        "y": 0.0009999999999501321,
+        "finite": true
+      },
+      "back": {
+        "x": 359.99,
+        "y": 0.0010000000000047748,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 4.774714535234171e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "1_SIN_antipode",
+      "code": "SIN",
+      "status": "OBSERVED",
+      "plane": null,
+      "back": null,
+      "roundtripErrorDegrees": null,
+      "roundtripWithinFrozenBound": null,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "1_SIN_wide",
+      "code": "SIN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 56.42532787936151,
+        "y": -1.5983994495653183e-14,
+        "finite": true
+      },
+      "back": {
+        "x": 79.99000000000001,
+        "y": -8.464665386368591e-15,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 8.464665386368591e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_TAN_center",
+      "code": "TAN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 5,
+        "y": 89.0000000000001,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 1.0177774980683254e-13,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": 0.0,
+      "TANWithinFrozenBound": true,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_TAN_ra_offset",
+      "code": "TAN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 1.745240643640837e-05,
+        "y": 1.5227780190044693e-10,
+        "finite": true
+      },
+      "back": {
+        "x": 5.001,
+        "y": 89.0000000000001,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 1.0177774980683254e-13,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": 2.5849394142282115e-26,
+      "TANWithinFrozenBound": true,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_TAN_dec_offset",
+      "code": "TAN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": 0.0010000000001115354,
+        "finite": true
+      },
+      "back": {
+        "x": 5,
+        "y": 89.00099999999992,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 8.905553108097847e-14,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": 0.0,
+      "TANWithinFrozenBound": true,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_TAN_antipode",
+      "code": "TAN",
+      "status": "OBSERVED",
+      "plane": null,
+      "back": null,
+      "roundtripErrorDegrees": null,
+      "roundtripWithinFrozenBound": null,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "2_TAN_wide",
+      "code": "TAN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 18618.66521737644,
+        "y": -3282.473009908922,
+        "finite": true
+      },
+      "back": {
+        "x": 85,
+        "y": -5.565970692561154e-15,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 5.565970692561154e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": 0.0,
+      "TANWithinFrozenBound": true,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "2_STG_center",
+      "code": "STG",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 5,
+        "y": 89,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_STG_ra_offset",
+      "code": "STG",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 1.7452406438469308e-05,
+        "y": 1.5227428414191527e-10,
+        "finite": true
+      },
+      "back": {
+        "x": 5.0010000000003565,
+        "y": 89,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 6.216933295653513e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_STG_dec_offset",
+      "code": "STG",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -1.2246467991842881e-19,
+        "y": 0.0010000000000301597,
+        "finite": true
+      },
+      "back": {
+        "x": 5,
+        "y": 89.001,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_STG_antipode",
+      "code": "STG",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 64010466253201100,
+        "y": 1870327145097480200,
+        "finite": true
+      },
+      "back": {
+        "x": 185,
+        "y": -89,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_STG_wide",
+      "code": "STG",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 112.5096863140418,
+        "y": -19.835471789593836,
+        "finite": true
+      },
+      "back": {
+        "x": 84.99999999999997,
+        "y": -1.1032549051326574e-14,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 3.9729218244840583e-14,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_CAR_center",
+      "code": "CAR",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 1.2245846253029776e-16,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 5,
+        "y": 89,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_CAR_ra_offset",
+      "code": "CAR",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 1.7452406436696817e-05,
+        "y": 1.522778019004399e-10,
+        "finite": true
+      },
+      "back": {
+        "x": 5.001000000000005,
+        "y": 89,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 8.326249949535954e-17,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_CAR_dec_offset",
+      "code": "CAR",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 1.2233601650233327e-16,
+        "y": 0.0010000000000047748,
+        "finite": true
+      },
+      "back": {
+        "x": 5,
+        "y": 89.001,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_CAR_antipode",
+      "code": "CAR",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -180,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 185.0000000000004,
+        "y": -89,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 7.105066623604014e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "2_CAR_wide",
+      "code": "CAR",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 89.82368252777195,
+        "y": -9.998461299516476,
+        "finite": true
+      },
+      "back": {
+        "x": 85,
+        "y": 3.0066180973209805e-15,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 3.0066180973209805e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_MER_center",
+      "code": "MER",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 1.2245846253029776e-16,
+        "y": -6.3611093629270335e-15,
+        "finite": true
+      },
+      "back": {
+        "x": 5,
+        "y": 89,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_MER_ra_offset",
+      "code": "MER",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 1.7452406436696817e-05,
+        "y": 1.522849581482708e-10,
+        "finite": true
+      },
+      "back": {
+        "x": 5.001000000000005,
+        "y": 89,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 8.326249949535954e-17,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_MER_dec_offset",
+      "code": "MER",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 1.2233601650233327e-16,
+        "y": 0.0010000000000554088,
+        "finite": true
+      },
+      "back": {
+        "x": 5,
+        "y": 89.001,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_MER_antipode",
+      "code": "MER",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -180,
+        "y": -6.3611093629270335e-15,
+        "finite": true
+      },
+      "back": {
+        "x": 185.0000000000004,
+        "y": -89,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 7.105066623604014e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "2_MER_wide",
+      "code": "MER",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 89.82368252777195,
+        "y": -10.049597222910558,
+        "finite": true
+      },
+      "back": {
+        "x": 85,
+        "y": 3.255098931810318e-15,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 3.255098931810318e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_AIT_center",
+      "code": "AIT",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 1.2245846253029776e-16,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 5,
+        "y": 89,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_AIT_ra_offset",
+      "code": "AIT",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 1.74524064366968e-05,
+        "y": 1.5227780190044034e-10,
+        "finite": true
+      },
+      "back": {
+        "x": 5.001000000000005,
+        "y": 89,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 8.326249949535954e-17,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_AIT_dec_offset",
+      "code": "AIT",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 1.2233601648835862e-16,
+        "y": 0.0009999999999920823,
+        "finite": true
+      },
+      "back": {
+        "x": 5,
+        "y": 89.001,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_AIT_antipode",
+      "code": "AIT",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -162.0569369082791,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 184.9999999999975,
+        "y": -89,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 4.351853306957459e-14,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "2_AIT_wide",
+      "code": "AIT",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 86.48482253203912,
+        "y": -10.798034882522298,
+        "finite": true
+      },
+      "back": {
+        "x": 85,
+        "y": 3.0066180973209805e-15,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 3.0066180973209805e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "2_ZEA_center",
+      "code": "ZEA",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": 0,
+        "finite": true
+      },
+      "back": {
+        "x": 5,
+        "y": 89,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_ZEA_ra_offset",
+      "code": "ZEA",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 1.7452406438469108e-05,
+        "y": 1.5227428414191353e-10,
+        "finite": true
+      },
+      "back": {
+        "x": 5.0010000000003565,
+        "y": 89,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 6.216933295653513e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_ZEA_dec_offset",
+      "code": "ZEA",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -1.224646799137657e-19,
+        "y": 0.0009999999999920825,
+        "finite": true
+      },
+      "back": {
+        "x": 5,
+        "y": 89.001,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "2_ZEA_antipode",
+      "code": "ZEA",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 3.91951063044562,
+        "y": 114.52450758010183,
+        "finite": true
+      },
+      "back": {
+        "x": 185,
+        "y": -89,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "2_ZEA_wide",
+      "code": "ZEA",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 79.67682184847686,
+        "y": -14.047033671826272,
+        "finite": true
+      },
+      "back": {
+        "x": 84.99999999999997,
+        "y": 3.1805546814635168e-15,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 3.829895000986354e-14,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_SIN_center",
+      "code": "SIN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 0,
+        "y": -3.508354649267438e-15,
+        "finite": true
+      },
+      "back": {
+        "x": 5,
+        "y": 89,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_SIN_ra_offset",
+      "code": "SIN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 1.7452406442618695e-05,
+        "y": 1.5227428417811915e-10,
+        "finite": true
+      },
+      "back": {
+        "x": 5.0010000000003565,
+        "y": 89,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 6.216933295653513e-15,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_SIN_dec_offset",
+      "code": "SIN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": -1.2246467990862826e-19,
+        "y": 0.0009999999999501321,
+        "finite": true
+      },
+      "back": {
+        "x": 5,
+        "y": 89.001,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 0.0,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    },
+    {
+      "caseID": "2_SIN_antipode",
+      "code": "SIN",
+      "status": "OBSERVED",
+      "plane": null,
+      "back": null,
+      "roundtripErrorDegrees": null,
+      "roundtripWithinFrozenBound": null,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": false
+    },
+    {
+      "caseID": "2_SIN_wide",
+      "code": "SIN",
+      "status": "OBSERVED",
+      "plane": {
+        "x": 56.425327879361504,
+        "y": -9.947792372699672,
+        "finite": true
+      },
+      "back": {
+        "x": 84.99999999999999,
+        "y": -3.316722178763674e-13,
+        "finite": true
+      },
+      "roundtripErrorDegrees": 3.3191612639390843e-13,
+      "roundtripWithinFrozenBound": true,
+      "TANIndependentPlaneErrorDegrees": null,
+      "TANWithinFrozenBound": null,
+      "noncanonicalReturnedRA": false,
+      "brokenLine": true
+    }
+  ],
+  "findings": [
+    "99finite roundtrips meetfixed1e-7degree bound;6antipodalTAN/SIN casesnull. Null/domainoutcomes retained,not countedaspassingroundtrip.",
+    "OnlyTAN comparedwithindependentanalyticplane;otherprojections selfconsistency notindependentaccuracy.",
+    "TAN inverse incenter359.99/widecase returnsRAoutside0..360 butcircularlyequivalent. Canonicalinterval/longitude equivalence mustbeexplicit inadapter.",
+    "Brokenline outcomes andsource-specific projectiondomains preserved;allbranch/polar/boundary accuracy unproved."
+  ],
+  "limitations": [
+    "105cases on3fixedcenters/5skypositions perprojection,notcompleteallsky oruncertainty.",
+    "OnlyTAN hasindependent analyticplane truth;otherroundtrips selfconsistency notaccuracy.",
+    "No existingimages,preferences,catalog/network orindependentnoise fields.",
+    "Factory originMode1,customWCS/poles/tolerances,infinite/malformedinput domains not covered.",
+    "No images/native persistence/catalogobserver effects;threefixedcenters notallsky campaign."
+  ],
+  "newIndependentNoiseFields": 0,
+  "activatedInPortal": false,
+  "modelWeightsUpdated": false,
+  "completeStudy": false
+}

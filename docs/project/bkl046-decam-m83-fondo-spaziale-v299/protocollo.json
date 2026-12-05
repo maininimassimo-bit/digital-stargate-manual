@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_DECAM_S12_SPATIAL_BACKGROUND_V1",
+  "centerReportSha256": "c20373458c4ea511a599bc37aa34e39f42f2e71111052a4b7ff25eb6ad701b01",
+  "selection": "Same four S12 sources per field and three visits as v298. Same Gaia WCS centers and frozen r5 fractional weights.",
+  "models": ["constant clipped median", "clipped affine fit", "clipped quadratic fit"],
+  "fit": "Primary 7 <= radius < 10 pixel annulus, require finite SCI and DQ zero, hold out alternate checkerboard halves. Fit each half independently and report median absolute prediction error on the pooled held-out annulus pixels. Fit all annulus pixels separately for aperture subtraction. Clip training residuals at 3.5 MAD sigma for up to three updates. Require at least 40 training pixels after clipping and full column rank.",
+  "endpoint": "For each model compare fixed-cohort maximum and median absolute same-CCD visit double differences across all source pairs and visit pairs. Report availability and prediction metrics per stamp, without selecting models based on measured contrasts.",
+  "limits": "Held-out annulus errors test interpolation in the annulus. Background under a star is extrapolated. Spatially correlated pixels and repeat observations are not independent."
+}

@@ -1,0 +1,98 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_PIPELINE_NUMERIC_DIAGNOSTIC_NOT_PHOTOMETRIC_VALIDATION",
+  "verification": {
+    "file": "Verifica-drizzle-pipeline-native-v1.json",
+    "sha256": "9775df53a26baaa7f1082cc2249fb14ca5622604a173c074a16b5513e171c594"
+  },
+  "parent": {
+    "file": "Studio-drizzle-alignment-fixture-v1.json",
+    "sha256": "3c62b93b04610cf2657aeed01755ff0c636a030f1bc489ab14998e3ed29ae59f"
+  },
+  "findings": [
+    "ImageIntegration updatesownedcopiesofXDRZ withnormalization/weight/rejectionmetadata, preservingpriorgeometry andallparentfiles. Integratedimage saved/reopened.",
+    "NoNormalization inII doesnotmean unitScaleFactors intheproducedXDRZ inthiscase; factors1,6.28547,1.25196,8.30377 areconsumedbyDI. Imageweightingdisabled doesnotdisablethese globalnormalizationfactors.",
+    "FourDIcases(squarekernel,exactuseLUTfalse,scale1/2,drop1/.5) returnfiniteimagesandpositiveweightmaps,savedandreopenedexactly.",
+    "Offsourceoutputlevelchanges approximatelywithdroparea intheseobservations. Do notcompareunadjustedfluxes acrossdrops beforeindependentnormalizationscaletest.",
+    "Twoearlierharnessattempts endedwithreceiptRUNNINGdespiteprocesscode0 andsavedproducts. DIcountertypesareBigInt; JSONserializer corrected todecimalstrings, thenfourcasescompleted. Thisisaharnessserializationdefect, not evidence ofDIalgorithmfailure."
+  ],
+  "metrics": [
+    {
+      "id": "drizzle_s1_d1",
+      "scale": 1,
+      "dropShrink": 1,
+      "imageRange": [
+        0.009983104653656483,
+        0.3773680627346039
+      ],
+      "weightRange": [
+        0.49629420042037964,
+        1.0
+      ],
+      "zeroWeightPixels": 0,
+      "offSourceInteriorMedian": 0.009999987669289112,
+      "offSourceMedianDividedByInputBaseline": 0.9999987669289112,
+      "scope": "Observednumericratio, not calibratedphotometry. Nativeglobalnormalization factors nonunit; registrationestimated."
+    },
+    {
+      "id": "drizzle_s1_d05",
+      "scale": 1,
+      "dropShrink": 0.5,
+      "imageRange": [
+        0.002495930064469576,
+        0.0939103290438652
+      ],
+      "weightRange": [
+        0.43072885274887085,
+        1.0
+      ],
+      "zeroWeightPixels": 0,
+      "offSourceInteriorMedian": 0.0024999964516609907,
+      "offSourceMedianDividedByInputBaseline": 0.24999964516609907,
+      "scope": "Observednumericratio, not calibratedphotometry. Nativeglobalnormalization factors nonunit; registrationestimated."
+    },
+    {
+      "id": "drizzle_s2_d1",
+      "scale": 2,
+      "dropShrink": 1,
+      "imageRange": [
+        0.009957779198884964,
+        0.4100504517555237
+      ],
+      "weightRange": [
+        0.24984166026115417,
+        1.0
+      ],
+      "zeroWeightPixels": 0,
+      "offSourceInteriorMedian": 0.009999982081353664,
+      "offSourceMedianDividedByInputBaseline": 0.9999982081353664,
+      "scope": "Observednumericratio, not calibratedphotometry. Nativeglobalnormalization factors nonunit; registrationestimated."
+    },
+    {
+      "id": "drizzle_s2_d05",
+      "scale": 2,
+      "dropShrink": 0.5,
+      "imageRange": [
+        0.002487222431227565,
+        0.10903128981590271
+      ],
+      "weightRange": [
+        0.1667727828025818,
+        1.0
+      ],
+      "zeroWeightPixels": 0,
+      "offSourceInteriorMedian": 0.002499994356185198,
+      "offSourceMedianDividedByInputBaseline": 0.24999943561851978,
+      "scope": "Observednumericratio, not calibratedphotometry. Nativeglobalnormalization factors nonunit; registrationestimated."
+    }
+  ],
+  "limitations": [
+    "Point-sampledgeometryfixture,measuredhomographies andnonunitnormalization; not scientificallyvalidatedfluxtruth.",
+    "No controlledzeroweightcase,CFA,noise,PSFpixelintegration,calibrationorheldoutverification.",
+    "Referencealignedimages nowreopened; pixelaccuracyofregistrationnotestablished.",
+    "Knowntruthgeometry/unitnormalization branches stillneeded toseparateinputregistration,normalization anddrizzle effects."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-drizzle-pipeline-native-v1.zip"
+}

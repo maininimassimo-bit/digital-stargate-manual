@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_DECAM_NGC2207_PROGRAMME_HOLDOUT_V1",
+  "priorPlan": "363bf8742aa7a92e0107320d9ebcdcb340eb1325eba0607ecdc868f761843569",
+  "priorCode": "3a2783fa918bafe86933272ab2136f55397b66b62192382055ca60215212d08c",
+  "priorResult": "2f412a3db48cd3c09a801ef14366e4ce8de55257330de07a1125d6f6044d832b",
+  "selection": "All 590 paired stars and six 50 s nights from v444. Form a per-star, per-band reference from just the median instrumental magnitude in the other programme. Keep the two transfer directions separate.",
+  "fitting": "For each target night compute candidate shifts from only three non-held CCDs against those fixed reference magnitudes. Use g-only, shared gray and two independent bands exactly as v444. No held-CCD flux contributes to target-night fitting.",
+  "endpoints": "Compute RMS against fixed references in g, r and g-r per target night and over all target nights, and centered temporal RMS. Strict improvement over raw in every band is the two-band criterion. Record all individual failures.",
+  "limits": "Target-night calibration uses the other CCDs of that same exposure and the same stars are repeatedly observed. Each reference is from the same field in a different programme. This is relative photometry, not absolute calibration or a forecast for an unobserved night."
+}

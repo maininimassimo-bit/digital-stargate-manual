@@ -1,0 +1,85 @@
+{
+  "schema": "BKL051_API_PROBE_R4_FAILED_CHILD_REGRESSION_V1",
+  "finding": "ARB-APIOP-R4-001",
+  "installedOwnerSha256": "582b2ee102342daff70b32f2dcc082be2fbe8f71324d8fe3f3cd5cff0c1f66f1",
+  "originalArbSha256": "332ba387aeebdfe229723a79776fded7692638b5d6a36e2a3b4a37295496a4d0",
+  "cases": [
+    {
+      "role": "guardian",
+      "case": "missing-executable",
+      "retainedOriginal": true,
+      "primaryPreserved": true,
+      "asyncError": "ENOENT",
+      "nonzeroCloseObserved": true,
+      "holdFence": true
+    },
+    {
+      "role": "guardian",
+      "case": "throwing-pid",
+      "retainedOriginal": true,
+      "primaryPreserved": true,
+      "asyncErrorCaptured": true,
+      "nonzeroCloseObserved": true,
+      "holdFence": true
+    },
+    {
+      "role": "guardian",
+      "case": "throwing-stdout",
+      "retainedOriginal": true,
+      "primaryPreserved": true,
+      "asyncErrorCaptured": true,
+      "nonzeroCloseObserved": true,
+      "holdFence": true
+    },
+    {
+      "role": "guardian",
+      "case": "throwing-streamHandle",
+      "retainedOriginal": true,
+      "primaryPreserved": true,
+      "asyncErrorCaptured": true,
+      "nonzeroCloseObserved": true,
+      "holdFence": true
+    },
+    {
+      "role": "parent",
+      "case": "missing-executable",
+      "retainedOriginal": true,
+      "primaryPreserved": true,
+      "asyncError": "ENOENT",
+      "nonzeroCloseObserved": true,
+      "holdFence": true
+    },
+    {
+      "role": "parent",
+      "case": "throwing-pid",
+      "retainedOriginal": true,
+      "primaryPreserved": true,
+      "asyncErrorCaptured": true,
+      "nonzeroCloseObserved": true,
+      "holdFence": true
+    },
+    {
+      "role": "parent",
+      "case": "throwing-stdout",
+      "retainedOriginal": true,
+      "primaryPreserved": true,
+      "asyncErrorCaptured": true,
+      "nonzeroCloseObserved": true,
+      "holdFence": true
+    },
+    {
+      "role": "parent",
+      "case": "throwing-streamHandle",
+      "retainedOriginal": true,
+      "primaryPreserved": true,
+      "asyncErrorCaptured": true,
+      "nonzeroCloseObserved": true,
+      "holdFence": true
+    }
+  ],
+  "failedSpawnAttempts": 2,
+  "successfulChildStarts": 0,
+  "coordinatorInvocations": 0,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

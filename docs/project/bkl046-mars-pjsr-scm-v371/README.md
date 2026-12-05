@@ -1,0 +1,5 @@
+# BKL-046 · Ingresso del broker come servizio Windows v371
+
+L'ingresso candidato richiede il nome di sistema DSG-Shared, la sessione 0 e l'identità del servizio dedicato. Il percorso dell'interprete e le impronte della configurazione e del carico sono controllati prima di preparare il lavoro. Il dispatcher registra il gestore SCM e collabora con il segnale di arresto. [Dispatcher del servizio](https://learn.microsoft.com/en-us/windows/desktop/api/Winsvc/nf-winsvc-startservicectrldispatcherw) · [Stati SCM](https://learn.microsoft.com/en-us/windows/win32/services/service-status-transitions)
+
+Due prove hanno confermato il rifiuto dell'ingresso in sessione interattiva e il rifiuto del vero SCM in quel contesto. La sequenza di stati e gli errori d'inizializzazione sono stati verificati con un carico simulato. Il servizio non è ancora installato. Il carico di emissione, il runtime accessibile al SID reale, la custodia e la configurazione SCM restano da integrare e qualificare. Il registro R4 canonico è rimasto invariato e PixInsight è rimasto chiuso.

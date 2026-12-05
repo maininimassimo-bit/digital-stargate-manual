@@ -1,0 +1,106 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_COINCIDENT_CLIPPING_CONSTANT_OUTPUT",
+  "verification": {
+    "file": "Verifica-Histogram-equal-v1.json",
+    "sha256": "fa4e510216d25067b16568fc4611c0413aa00d15c15fdd4fa53851cbe68df446"
+  },
+  "findings": [
+    "Six additional native cases combine coincident clip0.2/0.8 with midtones0.25/0.5/0.75;12 execution/raw-finite/constant-model checks pass.",
+    "Every output is constant, matching MTF applied to the coincident clipping value. At0.2 outputs0.4285714/0.2/0.0769231;at0.8 outputs0.9230769/0.8/0.5714286.",
+    "The constant need not equal0.5 or the clip point when midtones is nonneutral. All input intensity distinctions are lost despite finite output and successful execution."
+  ],
+  "metrics": [
+    {
+      "case": "c02_m025",
+      "parameters": [
+        0.2,
+        0.25,
+        0.2,
+        0,
+        1
+      ],
+      "constantOutput": 0.42857142857142866,
+      "predictedMTFOfClippingPoint": 0.42857142857142866,
+      "inputDistinctValues": 4093,
+      "outputDistinctValues": 1
+    },
+    {
+      "case": "c02_m05",
+      "parameters": [
+        0.2,
+        0.5,
+        0.2,
+        0,
+        1
+      ],
+      "constantOutput": 0.2,
+      "predictedMTFOfClippingPoint": 0.2,
+      "inputDistinctValues": 4093,
+      "outputDistinctValues": 1
+    },
+    {
+      "case": "c02_m075",
+      "parameters": [
+        0.2,
+        0.75,
+        0.2,
+        0,
+        1
+      ],
+      "constantOutput": 0.07692307692307693,
+      "predictedMTFOfClippingPoint": 0.07692307692307693,
+      "inputDistinctValues": 4093,
+      "outputDistinctValues": 1
+    },
+    {
+      "case": "c08_m025",
+      "parameters": [
+        0.8,
+        0.25,
+        0.8,
+        0,
+        1
+      ],
+      "constantOutput": 0.9230769230769231,
+      "predictedMTFOfClippingPoint": 0.9230769230769231,
+      "inputDistinctValues": 4093,
+      "outputDistinctValues": 1
+    },
+    {
+      "case": "c08_m05",
+      "parameters": [
+        0.8,
+        0.5,
+        0.8,
+        0,
+        1
+      ],
+      "constantOutput": 0.8,
+      "predictedMTFOfClippingPoint": 0.8,
+      "inputDistinctValues": 4093,
+      "outputDistinctValues": 1
+    },
+    {
+      "case": "c08_m075",
+      "parameters": [
+        0.8,
+        0.75,
+        0.8,
+        0,
+        1
+      ],
+      "constantOutput": 0.5714285714285715,
+      "predictedMTFOfClippingPoint": 0.5714285714285715,
+      "inputDistinctValues": 4093,
+      "outputDistinctValues": 1
+    }
+  ],
+  "limitations": [
+    "Two clipping values,three midtones,default range,monoFloat64. Endpoints,range expansion,RGB and integer formats not established.",
+    "Descriptive constant model verified only on these parameter combinations; not a general scientific acceptance rule."
+  ],
+  "archive": "Prove-Histogram-equal-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

@@ -1,0 +1,7 @@
+# BKL-046 MARS · Ricevuta terminale M20 sulla pipe locale
+
+Il padre lega la dichiarazione terminale M20 all'impronta del messaggio di consenso, alla stessa richiesta, alla prenotazione e al processo originale attribuito dal kernel. Prima di rispondere controlla i tre artefatti tramite il custode e ottiene la classificazione dal proprio verificatore diagnostico. Il client verifica che la ricevuta corrisponda ai byte della sua dichiarazione.
+
+Due repliche hanno dato lo stesso esito. Su otto scenari, due hanno prodotto una ricevuta verificabile. Il caso privo di revisione diagnostica resta inconclusivo. Gli altri sei respingono consenso o richiesta estranei, diagnosi dichiarata dal client, perdita di ammissione, impronta alterata e diagnosi non attestata. È stato respinto anche il riuso dello scambio, e il client ha respinto una ricevuta con impronta alterata.
+
+La pipe Windows e l'identità di processo sono reali. Consenso, custodia e diagnosi sono simulati in questo collaudo del trasporto. Il modulo deve ancora essere collegato al chiamante PJSR, al custode effettivo e al launcher firmato. Nessuna richiesta al coordinatore canonico, nessuna esecuzione PixInsight e nessuna chiusura scientifica.

@@ -1,0 +1,7 @@
+# BKL-046 · Originali su SPCC, rumore e PSF v725
+
+Il lotto ripristina i byte di 29 rapporti della conoscenza storica v1.146. I riferimenti assoluti nei valori JSON decodificati rimandano all'albero storico di Digital StarGate PixInsight. Gli SHA-256 sono verificati contro capsula e inventario v590. Sono incluse misure del progetto e impronte degli ingressi, senza allegare gli archivi citati. [Impronte](impronte.json)
+
+I rapporti conservano i confronti Auto e Gaussian, gli esiti al variare del supporto della PSF, le associazioni fra righe esportate e sorgenti generate, l'intervento controllato sulla luminosità e le prove con rumore. Un conteggio o un'associazione nell'esportazione non stabilisce il peso della regressione robusta. I casi di fallimento e la rilettura dei pixel dopo il rollback restano espliciti. I limiti dei piccoli campioni di verifica e la dipendenza dal catalogo usato per costruire gli ingressi impediscono di estendere gli esiti alla calibrazione astronomica generale.
+
+Il lotto include le ricevute delle versioni v1.134–v1.137 e un contratto di astensione candidato. La sua presenza nella conoscenza non attiva alcuna decisione del portale. Per riprodurre le copie eseguire estrai.py con la capsula, l'inventario v590 e una directory vuota. Nessuna prova nativa nuova e nessuna chiusura scientifica. [Lotto v724](../bkl046-conoscenza-archivio-spcc-v724/README.md)

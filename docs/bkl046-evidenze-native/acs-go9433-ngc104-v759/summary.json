@@ -1,0 +1,94 @@
+{
+  "pamSha256ByChip": {
+    "1": "025d0f14433531e68eb855f478d3728b6ed4a345dbfd2afb71277140baa31f9c",
+    "2": "e372a9f1e4409531422b3679b58073967584244de46fcfc27b1a190bf6b005a3"
+  },
+  "registration": {
+    "visit01": {
+      "1": {
+        "heldOut": 188,
+        "heldOutP90Px": 0.08582877991474976,
+        "trainingInliers": 371,
+        "translationPx": [
+          -0.045993045915906805,
+          -0.051749088273709276
+        ]
+      },
+      "2": {
+        "heldOut": 293,
+        "heldOutP90Px": 0.08608020764910389,
+        "trainingInliers": 572,
+        "translationPx": [
+          -0.04365280097476898,
+          0.0046839019374260715
+        ]
+      }
+    },
+    "visit95": {
+      "1": {
+        "heldOut": 189,
+        "heldOutP90Px": 0.09963321040470437,
+        "trainingInliers": 372,
+        "translationPx": [
+          -0.009454100854497938,
+          -0.053783312907739855
+        ]
+      },
+      "2": {
+        "heldOut": 290,
+        "heldOutP90Px": 0.08781179840371446,
+        "trainingInliers": 555,
+        "translationPx": [
+          -0.0377317716406651,
+          -0.005514215880339179
+        ]
+      }
+    }
+  },
+  "scientificClosures": 0,
+  "scope": "Two same-visit short/long pairs on NGC104. Fixed circular aperture plus contiguous full-well trail and one-pixel collar. Aperture sums are diagnostic. STScI time-averaged PAM applied by physical CCDCHIP to sky-subtracted native pixels. No deblending or source-level uncertainty model applied.",
+  "summary": {
+    "SATURATED_CORE": {
+      "count": 64,
+      "interVisitP90AbsoluteRatioDifference": 0.02278987542789338,
+      "visit01Median": 1.004268239983387,
+      "visit01P90AbsoluteDeviationFromOne": 0.01723837739621159,
+      "visit95Median": 1.007021703757095,
+      "visit95P90AbsoluteDeviationFromOne": 0.017837860754069946
+    },
+    "UNSATURATED_CONTROL": {
+      "count": 547,
+      "interVisitP90AbsoluteRatioDifference": 0.08176977863456543,
+      "visit01Median": 1.0092811397391945,
+      "visit01P90AbsoluteDeviationFromOne": 0.06881313053934486,
+      "visit95Median": 1.0110890921377906,
+      "visit95P90AbsoluteDeviationFromOne": 0.06880711531544909
+    },
+    "visit01": {
+      "BACKGROUND_OR_NONFINITE": 3,
+      "DQ_MIXED": 541,
+      "EDGE": 56,
+      "OFF_CORE_SATURATION": 1,
+      "SATURATED_CORE": 124,
+      "TRAIL_TOUCHES_WINDOW": 2,
+      "UNSATURATED_CONTROL": 955
+    },
+    "visit95": {
+      "DQ_MIXED": 592,
+      "EDGE": 59,
+      "OFF_CORE_SATURATION": 1,
+      "SATURATED_CORE": 115,
+      "TRAIL_TOUCHES_WINDOW": 2,
+      "UNSATURATED_CONTROL": 913
+    }
+  },
+  "ledgerSha256": "fe6abafeb6388c1b079770c66b28b4ea8d1c59d3450e6f667ff325910f5c4512",
+  "comparison": {
+    "baselineSha256": "e41bec31da3977f91d0225836945fa2746ddcb198d4ab4e1816bcc38fe3e3e70",
+    "acceptedMeasurements": 2107,
+    "maxAbsoluteRatioChange": 1.6015278378356257E-05,
+    "maxAbsoluteSaturatedRatioChange": 2.65507901642259E-06,
+    "statusesIdentical": true
+  },
+  "calibrationSource": "https://www.stsci.edu/hst/instrumentation/acs/data-analysis/pixel-area-maps"
+}

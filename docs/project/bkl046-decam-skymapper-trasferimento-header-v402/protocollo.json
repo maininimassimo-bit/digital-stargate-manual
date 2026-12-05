@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_DECAM_SKYMAPPER_HEADER_TRANSFER_PLAN_V1",
+  "headersSha256": "4947fd444bc9bcb85b83a3eb24b8cd1f3b92bf929f316f1709664773f8368da7",
+  "targetsSha256": "a91b0c60b1cb9d7e951a30613103be25aaf607c9d4b52a547a5f1ccc15426704",
+  "transferSha256": "5844a868cd67c0f918c96df7187a11ee8151f77f42a13375986744ada2d806be",
+  "method": "Keep v401 donor sets and test stars fixed. For each band set predicted target offset to the v401 donor median offset plus target MAGZERO minus donor median MAGZERO. For paired color subtract the predictions. Exclude target star data from prediction. Check exact g and r exposure identities. Require all exposures at 90 s.",
+  "criterion": "For each fold and band report raw RMS, v401 unadjusted transfer RMS, and header-adjusted transfer RMS. Strict improvement means smaller RMS. Report all results, including degradations.",
+  "limitations": "Post hoc model choice prompted by v396 and v401. MAGZERO transport tests an algebraic hypothesis. Scope is the same two fields and SkyMapper standards. Repeated stars and shared donors do not constitute independent folds. Results do not validate header calibration or establish its cause."
+}

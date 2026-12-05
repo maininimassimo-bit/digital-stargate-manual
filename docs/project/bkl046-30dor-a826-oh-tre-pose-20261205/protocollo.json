@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_A826_OH_THREE_POSE_DETECTOR_ENVELOPE_V1",
+  "ifuRange": [1, 24],
+  "orderedPoses": [1, 2, 3],
+  "readerSha256": "7a773ce03acF5f636f2539be8ad3c3bfeA8eDC2703f36018f25aaf532542e0cb",
+  "support": "Unique detector sample identity common to the sky and all three science exposures, in the same wavelength band and with valid data, variance and DQ. Use the existing 8-sample floor per band.",
+  "endpoints": "Central contrast and controls at -8 and +8 Angstrom; all sky-relative and pose-pair differences, and leave-one-IFU-out sensitivity.",
+  "scope": "Detector samples from muse_scibasic before flux calibration, sky subtraction and drizzle. Preserve the earlier two-pose result and all failed checks."
+}

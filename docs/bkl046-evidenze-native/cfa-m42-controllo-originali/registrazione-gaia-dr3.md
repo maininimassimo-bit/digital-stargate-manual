@@ -1,0 +1,11 @@
+# M42 · Controllo dell’identità delle sorgenti con Gaia DR3
+
+L'archivio originale M42 contiene una WCS TAN nel FITS elaborato OrionNebula2.fit. La WCS inizializza la proiezione delle posizioni di Gaia DR3 sulle 16 pose CR2. La query GAVO ha restituito 3.205 identificativi distinti con G < 14 entro 2,1° dal centro. Per il confronto sono state usate le sorgenti con G < 12,5 nel campo utile e, dove disponibili, i moti propri per propagare all'epoca delle pose. [Dataset M42](https://amor.cms.hu-berlin.de/~rodrigus/datasets.html) · [Catalogo Gaia DR3 light del GAVO](https://dc.g-vo.org/gaia/q3/dr3lite/info)
+
+L'orientamento è stato scelto fra quattro ipotesi sulle celle di addestramento. L'orientamento vincente ha trovato 209 ancore nella prima posa, contro 14 per la seconda ipotesi. La correzione affine è stata adattata separatamente a ogni posa senza usare le altre 12 celle. In quelle 12 celle, ogni posa ha trovato da 197 a 204 corrispondenze univoche, con 187 identificativi comuni a tutte le pose. Il P90 dei residui delle corrispondenze accettate varia da 0,51 a 1,04 pixel del sensore. I quattro controlli con coordinate traslate hanno prodotto al massimo 10 riscontri per posa e traslazione. Il P90 riguarda le corrispondenze entro il raggio di accettazione di 4,8 pixel, mentre le mancate associazioni restano nel rapporto completo.
+
+Nel test precedente, 278 delle 471 associazioni candidate nelle celle di controllo hanno potuto ricevere un identificativo Gaia a entrambe le estremità entro 1,25 pixel della griglia verde. Di queste, 66 associavano due identificativi diversi e 212 lo stesso identificativo. Il risultato rimane identico con raggio 2,0. A 0,75 pixel si confermano 65 coppie discordanti e 209 concordanti. L'audit identifica dunque una componente di associazioni errate nel test precedente. Le altre 193 coppie non possono essere classificate con il raggio di 1,25 pixel.
+
+Il gruppo di 187 identificativi costituisce un ingresso riproducibile per un controllo successivo. Restano da verificare la calibrazione del dataset e il comportamento nativo di PixInsight. Gli originali CR2 e i cataloghi dettagliati sono archiviati su H.
+
+[Riscontro aggregato](riscontro-incrocio-identita-gaia.json) · [Verificatore Gaia](verifica-gaia-dr3-avanzata.py) · [Incrocio degli identificativi](confronta-identita-gaia.py)

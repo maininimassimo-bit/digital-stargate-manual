@@ -1,0 +1,2404 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_PIXEL_INTEGRATED_ORIENTATION_PHASE_DEVELOPMENT",
+  "verification": {
+    "file": "Verifica-Debayer-orientation-native-v1.json",
+    "sha256": "0afa08fa21ef563fe4e3fa5fb355210c00fa1283fa8ae1f811bbcbdb3966dde0"
+  },
+  "design": "Achromatic plane sinusoid .25+.1*cos(2*pi*(fx*x+fy*y)+phase). Frequencycomponents1/16or5/16, directionsH/V/D, phases0/pi/2, patternsRGGB/GRBG, methodsSuperPixel/Bilinear/VNG:72calls. Exactunitarea integration; noPSF/noise.",
+  "measurementDomain": "Fullsizeunitarea andSuperPixel2x2area means compared on samephysicalROI[2,62)^2. Diagonalfrequencyvector length issqrt2timesaxial atsamecomponent; these cases do not isolate isotropy atfixed radialfrequency.",
+  "findings": [
+    "Complexexponential definitearea integrals independentlyverify sinc-times-cos generator in2D. Bilinearstencil/SuperPixelsampling reproduce nativeoutputs withinFloat32rounding.",
+    "Perorientation/phase/channelRMSE, falsechroma andamplitude metrics differ; no universalmethodranking inferred.",
+    "ForRGGBVNG atcomponent5/16, greenamplitude ratio isabout1 axially butabout.385 diagonally; bothorientation andradialfrequency differ, so this is not pureanisotropy evidence.",
+    "All72outputs finite,savedandreopenedexactly; originalsyntheticinputpixelsunchanged."
+  ],
+  "metrics": [
+    {
+      "id": "RGGB_SuperPixel_f1_horizontal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.014025845840511229,
+        7.479406853306468e-09,
+        0.014025845840511305
+      ],
+      "falseChromaRMinusB_RMS": 0.028051691681021024,
+      "falseChromaRMinusG_RMS": 0.014025845840515262,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.0195911753448141,
+        1.000000012706665,
+        1.019591175344816
+      ],
+      "outputRange": [
+        0.15255045890808105,
+        0.34744954109191895
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_SuperPixel_f1_horizontal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.01337953585102413,
+        7.495548151018452e-09,
+        0.013379535186187798
+      ],
+      "falseChromaRMinusB_RMS": 0.026759071037210206,
+      "falseChromaRMinusG_RMS": 0.01337953651586481,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.0195911833385425,
+        1.0000000008841508,
+        1.0195911849191033
+      ],
+      "outputRange": [
+        0.15255045890808105,
+        0.34744954109191895
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_SuperPixel_f1_vertical_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.0625
+      ],
+      "direction": "vertical",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.014025845840511229,
+        7.479406853306468e-09,
+        0.014025845840511305
+      ],
+      "falseChromaRMinusB_RMS": 0.028051691681021024,
+      "falseChromaRMinusG_RMS": 0.014025845840515262,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.0195911753448186,
+        1.0000000127066622,
+        1.0195911753448175
+      ],
+      "outputRange": [
+        0.15255045890808105,
+        0.34744954109191895
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_SuperPixel_f1_vertical_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.0625
+      ],
+      "direction": "vertical",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.01337953585102413,
+        7.495548151018452e-09,
+        0.013379535186187796
+      ],
+      "falseChromaRMinusB_RMS": 0.026759071037210206,
+      "falseChromaRMinusG_RMS": 0.01337953651586481,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.019591183338537,
+        1.0000000008841492,
+        1.0195911849191028
+      ],
+      "outputRange": [
+        0.15255045890808105,
+        0.34744954109191895
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_SuperPixel_f1_diagonal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0.0625
+      ],
+      "direction": "diagonal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.02681637589028031,
+        0.0026598092502293654,
+        0.026816375890280464
+      ],
+      "falseChromaRMinusB_RMS": 0.05336828420781156,
+      "falseChromaRMinusG_RMS": 0.027209222011137266,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.0395661231917432,
+        1.0395661622625954,
+        1.0395661231917466
+      ],
+      "outputRange": [
+        0.1512785106897354,
+        0.3487214744091034
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_SuperPixel_f1_diagonal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0.0625
+      ],
+      "direction": "diagonal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.026874864198093765,
+        0.0026539051527622085,
+        0.026874864262737618
+      ],
+      "falseChromaRMinusB_RMS": 0.05348701241183641,
+      "falseChromaRMinusG_RMS": 0.02726514173737161,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.0395661228425261,
+        1.0395661626632984,
+        1.0395661227468687
+      ],
+      "outputRange": [
+        0.1512785106897354,
+        0.3487214744091034
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_SuperPixel_f5_horizontal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.04860627352825374,
+        5.982816275664408e-09,
+        0.048606273528253946
+      ],
+      "falseChromaRMinusB_RMS": 0.0972125470565075,
+      "falseChromaRMinusG_RMS": 0.048606273528254515,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.7999524635213322,
+        1.00000004638163,
+        1.7999524635213349
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": true
+    },
+    {
+      "id": "RGGB_SuperPixel_f5_horizontal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.05095424231345034,
+        5.623354134339248e-09,
+        0.05095424257614507
+      ],
+      "falseChromaRMinusB_RMS": 0.10190848488959525,
+      "falseChromaRMinusG_RMS": 0.05095424205075641,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.7999524623389447,
+        1.0000000450794755,
+        1.799952454391919
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": true
+    },
+    {
+      "id": "RGGB_SuperPixel_f5_vertical_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.3125
+      ],
+      "direction": "vertical",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.04860627352825373,
+        5.9828162756644075e-09,
+        0.04860627352825395
+      ],
+      "falseChromaRMinusB_RMS": 0.0972125470565075,
+      "falseChromaRMinusG_RMS": 0.048606273528254515,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.7999524635213304,
+        1.0000000463816308,
+        1.7999524635213275
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": true
+    },
+    {
+      "id": "RGGB_SuperPixel_f5_vertical_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.3125
+      ],
+      "direction": "vertical",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.05095424231345033,
+        5.623354134339248e-09,
+        0.05095424257614507
+      ],
+      "falseChromaRMinusB_RMS": 0.10190848488959525,
+      "falseChromaRMinusG_RMS": 0.05095424205075641,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.7999524623389414,
+        1.000000045079473,
+        1.7999524543919203
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": true
+    },
+    {
+      "id": "RGGB_SuperPixel_f5_diagonal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0.3125
+      ],
+      "direction": "diagonal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.058507767037751034,
+        0.03510369271272378,
+        0.05850776703775118
+      ],
+      "falseChromaRMinusB_RMS": 0.09361388277555123,
+      "falseChromaRMinusG_RMS": 0.08437989292211429,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        3.239829007326428,
+        3.239829066550211,
+        3.2398290073264238
+      ],
+      "outputRange": [
+        0.17827129364013672,
+        0.3217287063598633
+      ],
+      "superpixelFrequencyAliases": true
+    },
+    {
+      "id": "RGGB_SuperPixel_f5_diagonal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0.3125
+      ],
+      "direction": "diagonal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.05854445465386427,
+        0.035025770995832484,
+        0.058544454657199936
+      ],
+      "falseChromaRMinusB_RMS": 0.0938221452921379,
+      "falseChromaRMinusG_RMS": 0.0843081661116691,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        3.2398290069945657,
+        3.2398290669108074,
+        3.2398290079667924
+      ],
+      "outputRange": [
+        0.17827129364013672,
+        0.3217287063598633
+      ],
+      "superpixelFrequencyAliases": true
+    },
+    {
+      "id": "RGGB_Bilinear_f1_horizontal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.0036983493980882673,
+        0.0018491734392408043,
+        0.0036983493980882426
+      ],
+      "falseChromaRMinusB_RMS": 0.00523025707883503,
+      "falseChromaRMinusG_RMS": 0.003202865266684267,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9619399983339084,
+        0.9809699047901623,
+        0.9619399983339073
+      ],
+      "outputRange": [
+        0.15255045890808105,
+        0.34744954109191895
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_Bilinear_f1_horizontal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.0038630862711230463,
+        0.0019315414494088573,
+        0.003863086636116312
+      ],
+      "falseChromaRMinusB_RMS": 0.005463231069211164,
+      "falseChromaRMinusG_RMS": 0.0033455319996534,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9619400913913979,
+        0.9809699100823837,
+        0.9619400887309111
+      ],
+      "outputRange": [
+        0.15255045890808105,
+        0.34744954109191895
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_Bilinear_f1_vertical_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.0625
+      ],
+      "direction": "vertical",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.0036983493980882673,
+        0.001849173439240804,
+        0.0036983493980882426
+      ],
+      "falseChromaRMinusB_RMS": 0.00523025707883503,
+      "falseChromaRMinusG_RMS": 0.003202865266684267,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9619399983339109,
+        0.9809699047901659,
+        0.9619399983339052
+      ],
+      "outputRange": [
+        0.15255045890808105,
+        0.34744954109191895
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_Bilinear_f1_vertical_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.0625
+      ],
+      "direction": "vertical",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.0038630862711230463,
+        0.0019315414494088575,
+        0.003863086636116312
+      ],
+      "falseChromaRMinusB_RMS": 0.005463231069211164,
+      "falseChromaRMinusG_RMS": 0.0033455319996534,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9619400913913982,
+        0.9809699100823864,
+        0.9619400887309094
+      ],
+      "outputRange": [
+        0.15255045890808105,
+        0.34744954109191895
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_Bilinear_f1_diagonal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0.0625
+      ],
+      "direction": "diagonal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.006349595465396006,
+        0.0037603104466345997,
+        0.006349595465396012
+      ],
+      "falseChromaRMinusB_RMS": 0.007234390164685712,
+      "falseChromaRMinusG_RMS": 0.005220512747312433,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9253276282120237,
+        0.9619521369058763,
+        0.9253276282120336
+      ],
+      "outputRange": [
+        0.1512785106897354,
+        0.3487214744091034
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_Bilinear_f1_diagonal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0.0625
+      ],
+      "direction": "diagonal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.006338178541145285,
+        0.003754406346427289,
+        0.006338178537532157
+      ],
+      "falseChromaRMinusB_RMS": 0.0072230313239919465,
+      "falseChromaRMinusG_RMS": 0.005210555502704222,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9253285693736135,
+        0.9619274042256767,
+        0.9253285694379147
+      ],
+      "outputRange": [
+        0.1512785106897354,
+        0.3487214744091034
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_Bilinear_f5_horizontal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.058021129329501056,
+        0.02901056415285129,
+        0.05802112932950106
+      ],
+      "falseChromaRMinusB_RMS": 0.08205426847329772,
+      "falseChromaRMinusG_RMS": 0.050247772244230215,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.310072037758984,
+        0.6543291523415189,
+        0.3100720377589797
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_Bilinear_f5_horizontal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.059077436911893544,
+        0.02953871797600223,
+        0.05907743732121344
+      ],
+      "falseChromaRMinusB_RMS": 0.08354811326677734,
+      "falseChromaRMinusG_RMS": 0.05116256157374673,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.31013721954118273,
+        0.6543291506245122,
+        0.3101372138537668
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_Bilinear_f5_vertical_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.3125
+      ],
+      "direction": "vertical",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.058021129329501056,
+        0.02901056415285129,
+        0.05802112932950106
+      ],
+      "falseChromaRMinusB_RMS": 0.08205426847329772,
+      "falseChromaRMinusG_RMS": 0.050247772244230215,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.3100720377589807,
+        0.6543291523415226,
+        0.31007203775898207
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_Bilinear_f5_vertical_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.3125
+      ],
+      "direction": "vertical",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.05907743691189355,
+        0.029538717976002233,
+        0.059077437321213434
+      ],
+      "falseChromaRMinusB_RMS": 0.08354811326677734,
+      "falseChromaRMinusG_RMS": 0.05116256157374673,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.31013721954118323,
+        0.6543291506245145,
+        0.31013721385376863
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_Bilinear_f5_diagonal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0.3125
+      ],
+      "direction": "diagonal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.05415120823944244,
+        0.0495500691906186,
+        0.05415120823944244
+      ],
+      "falseChromaRMinusB_RMS": 0.030588079035354956,
+      "falseChromaRMinusG_RMS": 0.062224768211812796,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.09436433158128539,
+        0.309969083831843,
+        0.0943643315812854
+      ],
+      "outputRange": [
+        0.17827129364013672,
+        0.3217287063598633
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_Bilinear_f5_diagonal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0.3125
+      ],
+      "direction": "diagonal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.054063820190498844,
+        0.0496279908844668,
+        0.05406382018870505
+      ],
+      "falseChromaRMinusB_RMS": 0.030636181388107298,
+      "falseChromaRMinusG_RMS": 0.062172522089450566,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.09617738368112004,
+        0.30734655458531895,
+        0.09617738376823513
+      ],
+      "outputRange": [
+        0.17827129364013672,
+        0.3217287063598633
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_VNG_f1_horizontal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.0028600173573763046,
+        0.0008957979420319777,
+        0.0028600173573762964
+      ],
+      "falseChromaRMinusB_RMS": 0.004044675669783127,
+      "falseChromaRMinusG_RMS": 0.00297657291888693,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9778427851113048,
+        1.0082360979409455,
+        0.9778427851113078
+      ],
+      "outputRange": [
+        0.15069599449634552,
+        0.3493040204048157
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_VNG_f1_horizontal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.002939371232644544,
+        0.0009576488315957141,
+        0.0029393717123390945
+      ],
+      "falseChromaRMinusB_RMS": 0.004156899795056242,
+      "falseChromaRMinusG_RMS": 0.003068774566321436,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9786263687668006,
+        1.008643514410561,
+        0.9786263660989588
+      ],
+      "outputRange": [
+        0.15069599449634552,
+        0.3493040204048157
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_VNG_f1_vertical_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.0625
+      ],
+      "direction": "vertical",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.002860017357376305,
+        0.0008957979420319776,
+        0.0028600173573762964
+      ],
+      "falseChromaRMinusB_RMS": 0.004044675669783127,
+      "falseChromaRMinusG_RMS": 0.00297657291888693,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9778427851113107,
+        1.0082360979409415,
+        0.9778427851113134
+      ],
+      "outputRange": [
+        0.15069599449634552,
+        0.3493040204048157
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_VNG_f1_vertical_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.0625
+      ],
+      "direction": "vertical",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.002939371232644544,
+        0.0009576488315957141,
+        0.0029393717123390945
+      ],
+      "falseChromaRMinusB_RMS": 0.004156899795056242,
+      "falseChromaRMinusG_RMS": 0.003068774566321436,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9786263687668072,
+        1.0086435144105617,
+        0.9786263660989568
+      ],
+      "outputRange": [
+        0.15069599449634552,
+        0.3493040204048157
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_VNG_f1_diagonal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0.0625
+      ],
+      "direction": "diagonal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.0014915333145334821,
+        0.0014433982583829858,
+        0.0014915333145334821
+      ],
+      "falseChromaRMinusB_RMS": 0.0,
+      "falseChromaRMinusG_RMS": 0.002075588521441172,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9852050820209545,
+        0.9957878742188071,
+        0.9852050820209499
+      ],
+      "outputRange": [
+        0.1512785106897354,
+        0.3487214744091034
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_VNG_f1_diagonal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0.0625
+      ],
+      "direction": "diagonal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.0014895119754198462,
+        0.0014465464084456145,
+        0.0014895119754198462
+      ],
+      "falseChromaRMinusB_RMS": 0.0,
+      "falseChromaRMinusG_RMS": 0.0020763284953361255,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.98520136824938,
+        0.9957411154689124,
+        0.9852013682493895
+      ],
+      "outputRange": [
+        0.1512785106897354,
+        0.3487214744091034
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_VNG_f5_horizontal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.058021129329501056,
+        4.325139988037417e-09,
+        0.05802112932950106
+      ],
+      "falseChromaRMinusB_RMS": 0.08205426847329772,
+      "falseChromaRMinusG_RMS": 0.05802112966277035,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.310072037758984,
+        1.000000008658147,
+        0.3100720377589797
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_VNG_f5_horizontal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.059077436911893544,
+        4.094975163113271e-09,
+        0.05907743732121344
+      ],
+      "falseChromaRMinusB_RMS": 0.08354811326677734,
+      "falseChromaRMinusG_RMS": 0.059077437193600084,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.31013721954118273,
+        1.0000000077171178,
+        0.3101372138537668
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_VNG_f5_vertical_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.3125
+      ],
+      "direction": "vertical",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.058021129329501056,
+        4.325139988037417e-09,
+        0.05802112932950106
+      ],
+      "falseChromaRMinusB_RMS": 0.08205426847329772,
+      "falseChromaRMinusG_RMS": 0.05802112966277035,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.3100720377589807,
+        1.0000000086581458,
+        0.31007203775898207
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_VNG_f5_vertical_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.3125
+      ],
+      "direction": "vertical",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.05907743691189355,
+        4.094975163113271e-09,
+        0.059077437321213434
+      ],
+      "falseChromaRMinusB_RMS": 0.08354811326677734,
+      "falseChromaRMinusG_RMS": 0.059077437193600084,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.31013721954118323,
+        1.0000000077171172,
+        0.31013721385376863
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_VNG_f5_diagonal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0.3125
+      ],
+      "direction": "diagonal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.05052739137897513,
+        0.044598946770779316,
+        0.05053129996112683
+      ],
+      "falseChromaRMinusB_RMS": 0.013317406469831343,
+      "falseChromaRMinusG_RMS": 0.06497535549529869,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.24819104648112505,
+        0.3863063402218167,
+        0.24793405559042
+      ],
+      "outputRange": [
+        0.17827129364013672,
+        0.3217287063598633
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "RGGB_VNG_f5_diagonal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0.3125
+      ],
+      "direction": "diagonal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.05042695763643747,
+        0.04466226387536826,
+        0.050423040966108064
+      ],
+      "falseChromaRMinusB_RMS": 0.013347033662110326,
+      "falseChromaRMinusG_RMS": 0.06491879276777265,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.2502448825393918,
+        0.3840843135505438,
+        0.25050218481529035
+      ],
+      "outputRange": [
+        0.17827129364013672,
+        0.3217287063598633
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_SuperPixel_f1_horizontal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.014025845840511305,
+        7.479406853306468e-09,
+        0.014025845840511229
+      ],
+      "falseChromaRMinusB_RMS": 0.028051691681021024,
+      "falseChromaRMinusG_RMS": 0.014025845840515262,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.0195911753448226,
+        1.000000012706665,
+        1.0195911753448175
+      ],
+      "outputRange": [
+        0.15255045890808105,
+        0.34744954109191895
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_SuperPixel_f1_horizontal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.013379535186187798,
+        7.495548151018452e-09,
+        0.01337953585102413
+      ],
+      "falseChromaRMinusB_RMS": 0.026759071037210206,
+      "falseChromaRMinusG_RMS": 0.013379534521355693,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.0195911849191084,
+        1.0000000008841508,
+        1.019591183338541
+      ],
+      "outputRange": [
+        0.15255045890808105,
+        0.34744954109191895
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_SuperPixel_f1_vertical_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.0625
+      ],
+      "direction": "vertical",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.014025845840511229,
+        7.479406853306468e-09,
+        0.014025845840511305
+      ],
+      "falseChromaRMinusB_RMS": 0.028051691681021024,
+      "falseChromaRMinusG_RMS": 0.014025845840515262,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.0195911753448186,
+        1.0000000127066622,
+        1.0195911753448175
+      ],
+      "outputRange": [
+        0.15255045890808105,
+        0.34744954109191895
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_SuperPixel_f1_vertical_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.0625
+      ],
+      "direction": "vertical",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.01337953585102413,
+        7.495548151018452e-09,
+        0.013379535186187796
+      ],
+      "falseChromaRMinusB_RMS": 0.026759071037210206,
+      "falseChromaRMinusG_RMS": 0.01337953651586481,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.019591183338537,
+        1.0000000008841492,
+        1.0195911849191028
+      ],
+      "outputRange": [
+        0.15255045890808105,
+        0.34744954109191895
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_SuperPixel_f1_diagonal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0.0625
+      ],
+      "direction": "diagonal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.0026598092502293654,
+        0.0026598093768051816,
+        0.0026598092502293654
+      ],
+      "falseChromaRMinusB_RMS": 0.0,
+      "falseChromaRMinusG_RMS": 0.0053196186270332265,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.0395661622625954,
+        0.9604338360035956,
+        1.039566162262598
+      ],
+      "outputRange": [
+        0.1512785106897354,
+        0.3487214744091034
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_SuperPixel_f1_diagonal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0.0625
+      ],
+      "direction": "diagonal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.0026539051527622085,
+        0.0026539052573230563,
+        0.0026539051527622085
+      ],
+      "falseChromaRMinusB_RMS": 0.0,
+      "falseChromaRMinusG_RMS": 0.005307810410083951,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.0395661626632984,
+        0.9604338357778036,
+        1.0395661626632986
+      ],
+      "outputRange": [
+        0.1512785106897354,
+        0.3487214744091034
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_SuperPixel_f5_horizontal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.048606273528253946,
+        5.982816275664408e-09,
+        0.04860627352825374
+      ],
+      "falseChromaRMinusB_RMS": 0.0972125470565075,
+      "falseChromaRMinusG_RMS": 0.048606273528254515,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.7999524635213344,
+        1.00000004638163,
+        1.7999524635213335
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": true
+    },
+    {
+      "id": "GRBG_SuperPixel_f5_horizontal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.05095424257614507,
+        5.623354134339248e-09,
+        0.05095424231345034
+      ],
+      "falseChromaRMinusB_RMS": 0.10190848488959525,
+      "falseChromaRMinusG_RMS": 0.05095424283884011,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.799952454391919,
+        1.0000000450794755,
+        1.7999524623389467
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": true
+    },
+    {
+      "id": "GRBG_SuperPixel_f5_vertical_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.3125
+      ],
+      "direction": "vertical",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.04860627352825373,
+        5.9828162756644075e-09,
+        0.04860627352825395
+      ],
+      "falseChromaRMinusB_RMS": 0.0972125470565075,
+      "falseChromaRMinusG_RMS": 0.048606273528254515,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.7999524635213304,
+        1.0000000463816308,
+        1.7999524635213275
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": true
+    },
+    {
+      "id": "GRBG_SuperPixel_f5_vertical_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.3125
+      ],
+      "direction": "vertical",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.05095424231345033,
+        5.623354134339248e-09,
+        0.05095424257614507
+      ],
+      "falseChromaRMinusB_RMS": 0.10190848488959525,
+      "falseChromaRMinusG_RMS": 0.05095424205075641,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        1.7999524623389414,
+        1.000000045079473,
+        1.7999524543919203
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": true
+    },
+    {
+      "id": "GRBG_SuperPixel_f5_diagonal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0.3125
+      ],
+      "direction": "diagonal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.03510369271272378,
+        0.03510369172711107,
+        0.03510369271272378
+      ],
+      "falseChromaRMinusB_RMS": 0.0,
+      "falseChromaRMinusG_RMS": 0.07020738443983451,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        3.239829066550211,
+        1.2398290039896795,
+        3.239829066550202
+      ],
+      "outputRange": [
+        0.17827129364013672,
+        0.3217287063598633
+      ],
+      "superpixelFrequencyAliases": true
+    },
+    {
+      "id": "GRBG_SuperPixel_f5_diagonal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0.3125
+      ],
+      "direction": "diagonal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 2,
+      "channelRMSE": [
+        0.035025770995832484,
+        0.035025770009170225,
+        0.035025770995832484
+      ],
+      "falseChromaRMinusB_RMS": 0.0,
+      "falseChromaRMinusG_RMS": 0.07005154100500237,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        3.2398290669108074,
+        1.2398290038156525,
+        3.239829066910807
+      ],
+      "outputRange": [
+        0.17827129364013672,
+        0.3217287063598633
+      ],
+      "superpixelFrequencyAliases": true
+    },
+    {
+      "id": "GRBG_Bilinear_f1_horizontal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.0036983493980882426,
+        0.001849173439240804,
+        0.0036983493980882673
+      ],
+      "falseChromaRMinusB_RMS": 0.00523025707883503,
+      "falseChromaRMinusG_RMS": 0.003202865266684267,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9619399983339035,
+        0.9809699047901724,
+        0.9619399983339089
+      ],
+      "outputRange": [
+        0.15255045890808105,
+        0.34744954109191895
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_Bilinear_f1_horizontal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.003863086636116312,
+        0.0019315414494088573,
+        0.0038630862711230463
+      ],
+      "falseChromaRMinusB_RMS": 0.005463231069211164,
+      "falseChromaRMinusG_RMS": 0.0033455322335966555,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9619400887309093,
+        0.9809699100823893,
+        0.9619400913913974
+      ],
+      "outputRange": [
+        0.15255045890808105,
+        0.34744954109191895
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_Bilinear_f1_vertical_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.0625
+      ],
+      "direction": "vertical",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.0036983493980882673,
+        0.001849173439240804,
+        0.0036983493980882426
+      ],
+      "falseChromaRMinusB_RMS": 0.00523025707883503,
+      "falseChromaRMinusG_RMS": 0.003202865266684267,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9619399983339109,
+        0.9809699047901733,
+        0.9619399983339052
+      ],
+      "outputRange": [
+        0.15255045890808105,
+        0.34744954109191895
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_Bilinear_f1_vertical_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.0625
+      ],
+      "direction": "vertical",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.0038630862711230463,
+        0.0019315414494088575,
+        0.003863086636116312
+      ],
+      "falseChromaRMinusB_RMS": 0.005463231069211164,
+      "falseChromaRMinusG_RMS": 0.0033455319996534,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9619400913913982,
+        0.9809699100823842,
+        0.9619400887309094
+      ],
+      "outputRange": [
+        0.15255045890808105,
+        0.34744954109191895
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_Bilinear_f1_diagonal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0.0625
+      ],
+      "direction": "diagonal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.006350207139575809,
+        0.0037615368730894608,
+        0.006350207139575809
+      ],
+      "falseChromaRMinusB_RMS": 0.007236740584393381,
+      "falseChromaRMinusG_RMS": 0.005220443739840498,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9253286308788168,
+        0.9619274235787317,
+        0.9253286308788212
+      ],
+      "outputRange": [
+        0.1512785106897354,
+        0.3487214744091034
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_Bilinear_f1_diagonal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0.0625
+      ],
+      "direction": "diagonal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.006337558103513327,
+        0.0037531871801213404,
+        0.006337558103513327
+      ],
+      "falseChromaRMinusB_RMS": 0.007220676827417307,
+      "falseChromaRMinusG_RMS": 0.00521061552597413,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9253276894920801,
+        0.9619521560778859,
+        0.9253276894920744
+      ],
+      "outputRange": [
+        0.1512785106897354,
+        0.3487214744091034
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_Bilinear_f5_horizontal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.05802112932950106,
+        0.02901056415285129,
+        0.058021129329501056
+      ],
+      "falseChromaRMinusB_RMS": 0.08205426847329772,
+      "falseChromaRMinusG_RMS": 0.05024777224423022,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.310072037758984,
+        0.6543291523415199,
+        0.31007203775898234
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_Bilinear_f5_horizontal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.05907743732121344,
+        0.02953871797600223,
+        0.059077436911893544
+      ],
+      "falseChromaRMinusB_RMS": 0.08354811326677734,
+      "falseChromaRMinusG_RMS": 0.05116256166418285,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.31013721385376813,
+        0.6543291506245138,
+        0.31013721954118206
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_Bilinear_f5_vertical_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.3125
+      ],
+      "direction": "vertical",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.058021129329501056,
+        0.02901056415285129,
+        0.05802112932950106
+      ],
+      "falseChromaRMinusB_RMS": 0.08205426847329772,
+      "falseChromaRMinusG_RMS": 0.050247772244230215,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.3100720377589807,
+        0.6543291523415201,
+        0.31007203775898207
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_Bilinear_f5_vertical_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.3125
+      ],
+      "direction": "vertical",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.05907743691189355,
+        0.029538717976002233,
+        0.059077437321213434
+      ],
+      "falseChromaRMinusB_RMS": 0.08354811326677734,
+      "falseChromaRMinusG_RMS": 0.05116256157374673,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.31013721954118323,
+        0.6543291506245189,
+        0.31013721385376863
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_Bilinear_f5_diagonal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0.3125
+      ],
+      "direction": "diagonal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.05408143936788524,
+        0.049644114770845946,
+        0.05408143936788524
+      ],
+      "falseChromaRMinusB_RMS": 0.0306461356399283,
+      "falseChromaRMinusG_RMS": 0.062192768402193045,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.09617613749764635,
+        0.30734750887808,
+        0.09617613749764552
+      ],
+      "outputRange": [
+        0.17827129364013672,
+        0.3217287063598633
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_Bilinear_f5_diagonal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0.3125
+      ],
+      "direction": "diagonal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.054133610218724704,
+        0.04953391682362056,
+        0.054133610218724704
+      ],
+      "falseChromaRMinusB_RMS": 0.03057810861846455,
+      "falseChromaRMinusG_RMS": 0.062204531051953275,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.09436307362948904,
+        0.30997003820455366,
+        0.09436307362948847
+      ],
+      "outputRange": [
+        0.17827129364013672,
+        0.3217287063598633
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_VNG_f1_horizontal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.0028600173573762964,
+        0.0008957979420319776,
+        0.002860017357376305
+      ],
+      "falseChromaRMinusB_RMS": 0.004044675669783127,
+      "falseChromaRMinusG_RMS": 0.00297657291888693,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9778427851113118,
+        1.008236097940945,
+        0.9778427851113094
+      ],
+      "outputRange": [
+        0.15069599449634552,
+        0.3493040204048157
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_VNG_f1_horizontal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.0029393717123390945,
+        0.0009576488315957141,
+        0.002939371232644544
+      ],
+      "falseChromaRMinusB_RMS": 0.004156899795056242,
+      "falseChromaRMinusG_RMS": 0.0030687749063764654,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9786263660989551,
+        1.008643514410559,
+        0.9786263687668018
+      ],
+      "outputRange": [
+        0.15069599449634552,
+        0.3493040204048157
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_VNG_f1_vertical_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.0625
+      ],
+      "direction": "vertical",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.002860017357376305,
+        0.0008957979420319776,
+        0.0028600173573762964
+      ],
+      "falseChromaRMinusB_RMS": 0.004044675669783127,
+      "falseChromaRMinusG_RMS": 0.00297657291888693,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9778427851113143,
+        1.0082360979409415,
+        0.9778427851113132
+      ],
+      "outputRange": [
+        0.15069599449634552,
+        0.3493040204048157
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_VNG_f1_vertical_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.0625
+      ],
+      "direction": "vertical",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.002939371232644544,
+        0.0009576488315957141,
+        0.0029393717123390945
+      ],
+      "falseChromaRMinusB_RMS": 0.004156899795056242,
+      "falseChromaRMinusG_RMS": 0.003068774566321436,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9786263687668071,
+        1.0086435144105526,
+        0.9786263660989568
+      ],
+      "outputRange": [
+        0.15069599449634552,
+        0.3493040204048157
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_VNG_f1_diagonal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0.0625
+      ],
+      "direction": "diagonal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.002577049105760506,
+        0.0025780664269556054,
+        0.002577049105760506
+      ],
+      "falseChromaRMinusB_RMS": 0.0028914809226989746,
+      "falseChromaRMinusG_RMS": 0.002481479971746372,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.9944812070688182,
+        1.0230196522791435,
+        0.9944812070688178
+      ],
+      "outputRange": [
+        0.14915496110916138,
+        0.3508450388908386
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_VNG_f1_diagonal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.0625,
+        0.0625
+      ],
+      "direction": "diagonal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.002575700198879661,
+        0.002577094464019776,
+        0.0025757001988796616
+      ],
+      "falseChromaRMinusB_RMS": 0.0028914809226989746,
+      "falseChromaRMinusG_RMS": 0.0024790687036559448,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.994507764173387,
+        1.0230592190122052,
+        0.9945077641733894
+      ],
+      "outputRange": [
+        0.14915496110916138,
+        0.3508450388908386
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_VNG_f5_horizontal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.05802112932950106,
+        4.325139988037417e-09,
+        0.058021129329501056
+      ],
+      "falseChromaRMinusB_RMS": 0.08205426847329772,
+      "falseChromaRMinusG_RMS": 0.05802112966277035,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.310072037758984,
+        1.000000008658147,
+        0.31007203775898234
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_VNG_f5_horizontal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0
+      ],
+      "direction": "horizontal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.05907743732121344,
+        4.094975163113271e-09,
+        0.059077436911893544
+      ],
+      "falseChromaRMinusB_RMS": 0.08354811326677734,
+      "falseChromaRMinusG_RMS": 0.059077437698959956,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.31013721385376813,
+        1.0000000077171178,
+        0.31013721954118206
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_VNG_f5_vertical_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.3125
+      ],
+      "direction": "vertical",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.058021129329501056,
+        4.325139988037417e-09,
+        0.05802112932950106
+      ],
+      "falseChromaRMinusB_RMS": 0.08205426847329772,
+      "falseChromaRMinusG_RMS": 0.05802112966277035,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.3100720377589807,
+        1.0000000086581458,
+        0.31007203775898207
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_VNG_f5_vertical_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0,
+        0.3125
+      ],
+      "direction": "vertical",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.05907743691189355,
+        4.094975163113271e-09,
+        0.059077437321213434
+      ],
+      "falseChromaRMinusB_RMS": 0.08354811326677734,
+      "falseChromaRMinusG_RMS": 0.059077437193600084,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.31013721954118323,
+        1.0000000077171172,
+        0.31013721385376863
+      ],
+      "outputRange": [
+        0.1669345498085022,
+        0.3330654501914978
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_VNG_f5_diagonal_p0",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0.3125
+      ],
+      "direction": "diagonal",
+      "phase": 0,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.05160866643827797,
+        0.04447281799504068,
+        0.05160866643827797
+      ],
+      "falseChromaRMinusB_RMS": 0.02040809392929077,
+      "falseChromaRMinusG_RMS": 0.06391451854984273,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.2094094351762451,
+        0.38431253923053027,
+        0.20940943517624502
+      ],
+      "outputRange": [
+        0.17827129364013672,
+        0.3217287063598633
+      ],
+      "superpixelFrequencyAliases": false
+    },
+    {
+      "id": "GRBG_VNG_f5_diagonal_p1",
+      "frequencyComponentsCyclesPerInputPixel": [
+        0.3125,
+        0.3125
+      ],
+      "direction": "diagonal",
+      "phase": 1.5707963267948966,
+      "physicalROIBounds": [
+        2,
+        62,
+        2,
+        62
+      ],
+      "outputPixelWidthInInputUnits": 1,
+      "channelRMSE": [
+        0.051683484537819895,
+        0.04434977256978984,
+        0.05168348453781989
+      ],
+      "falseChromaRMinusB_RMS": 0.02040809392929077,
+      "falseChromaRMinusG_RMS": 0.06388947166952264,
+      "fittedAmplitudeRatioToSameAreaTruth": [
+        0.20672156816080584,
+        0.3869850755777005,
+        0.20672156816080603
+      ],
+      "outputRange": [
+        0.17827129364013672,
+        0.3217287063598633
+      ],
+      "superpixelFrequencyAliases": false
+    }
+  ],
+  "limits": [
+    "Twelveanalyticintensityfields under twopatterns/three methods; calls are notindependentstatisticalreplicates.",
+    "Two phases andtwo CFApatterns do not cover allsubpixelgeometry.",
+    "No calibrateduncertainty,realcameraPSF/noise,spectralresponses,registration/dither/drizzle orheldoutvalidation.",
+    "SuperPixelfrequencyabovecoarseNyquist aliases; fitting generatingfrequency cannot certifyresolutionrecovery.",
+    "NonlinearVNGoutputmetrics are scene-specific, not a generaltransferfunction."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-Debayer-orientation-native-v1.zip"
+}

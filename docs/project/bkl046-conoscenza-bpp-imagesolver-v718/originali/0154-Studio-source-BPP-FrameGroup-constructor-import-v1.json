@@ -1,0 +1,77 @@
+{
+  "date": "2026-10-13",
+  "status": "SOURCE_CLOSURE_FOR_SCOPED_NATIVE_CONSTRUCTOR_AND_IMPORT_METHOD_TESTS",
+  "fullSourceRead": [
+    "BPP-FrameGroup.js",
+    "BPP-Keywords.js",
+    "BPP-CalibrationMatcher.js"
+  ],
+  "selectedSourceRead": {
+    "BPP-Helper.js": [
+      [
+        1013,
+        1030
+      ],
+      [
+        1095,
+        1140
+      ]
+    ],
+    "BPP-FileItem.js": [
+      [
+        108,
+        163
+      ]
+    ],
+    "BPP-Global.js": [
+      [
+        79,
+        79
+      ],
+      [
+        89,
+        89
+      ],
+      [
+        191,
+        203
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-CalibrationMatcher.js",
+      "sha256": "23bb209e17f0b4f7da0cbfa1376c3ecf776c083203d7dc907b4aedd9154a2c6e"
+    },
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-FileItem.js",
+      "sha256": "c85ce36cfe51b2b6f8ee5d7882e7d53a792a622acf019fb54aaa29a33d681099"
+    },
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-FrameGroup.js",
+      "sha256": "6cffb0393606608e8eac19dbb026d3acd25752b28810feac413d990d4ed509f6"
+    },
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-Global.js",
+      "sha256": "0872b4108032866d2bee5d64aa148c47845b7cc92956ff6c68a1df0ff86848f6"
+    },
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-Helper.js",
+      "sha256": "f777ca36422a49adc67222c28495067bd338e6ac82394688c3975803c9f9b1d4"
+    },
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-Keywords.js",
+      "sha256": "d5c2b060dacee8e26033a99493e06701a5e30525b391bce35358b877dc9d5d9c"
+    }
+  ],
+  "findings": [
+    "Actual FrameGroup constructor will be called with controlled engine/default values and FileItem-shaped fixtures.",
+    "Actual selected sanitizer methods and updateKeywords method will be called;path-extraction helper remains controlled.",
+    "Keyword value charset excludes underscore but retains colon;collision from prior underscore fixture requires reachability qualification."
+  ],
+  "limitations": [
+    "Full source snapshots do not imply full reading of Helper,FileItem or Global.",
+    "No GUI,file metadata decoding,real frames or scientific performance validated by this source preparation."
+  ],
+  "activatedInPortal": false
+}

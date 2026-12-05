@@ -1,0 +1,294 @@
+{
+  "fullSizeSyntheticImages": true,
+  "nativeAdmissionRequested": false,
+  "physicalCameraAcquired": false,
+  "refusals": [
+    {
+      "case": "changed full original digest",
+      "error": "F06_INPUT_PIN"
+    },
+    {
+      "case": "changed exposure header digest",
+      "error": "F06_PATCH_HEADER_BINDING"
+    },
+    {
+      "case": "witness cannot raise the saturation threshold",
+      "error": "F06_PATCH_LIMIT_POLICY"
+    },
+    {
+      "case": "overlapping independently illuminated regions",
+      "error": "F06_PATCH_REGION_OVERLAP"
+    },
+    {
+      "case": "saturated patch",
+      "error": "F06_PATCH_RAIL"
+    },
+    {
+      "case": "background difference beyond approved budget",
+      "error": "F06_PATCH_NEGATIVE_SIGNAL"
+    },
+    {
+      "case": "other optical filter",
+      "error": "F06_PATCH_CAMERA_SETTINGS"
+    },
+    {
+      "case": "short and long reference rates disagree",
+      "error": "F06_PATCH_NONLINEAR_REFERENCE"
+    },
+    {
+      "case": "dark exposure mismatch",
+      "error": "F06_PATCH_DARK_DURATION"
+    }
+  ],
+  "result": {
+    "edge": {
+      "admissionRequested": false,
+      "cameraFrameSha256": "de8129e29cc4b2eb9bf9e0162490aac8c0eafd25ea4340f10e93945f50af47c2",
+      "edgeBracketsTick": {
+        "end": [
+          1028,
+          1032
+        ],
+        "start": [
+          248,
+          252
+        ]
+      },
+      "frequencyHz": 1000000,
+      "hardwareAcquiredHere": false,
+      "observationSha256": "4c8dc3525e2c89a439a2e30138891cbb135955dd6c6893c44132e3ca6122cc02",
+      "photodiodeLogSha256": "353f25f4346a3fb57b92d4bfc517be3c884c7cc5fffeabca5a36ca91c691759a",
+      "physicalSourcesAuthenticatedHere": false,
+      "policySha256": "44066046a436c4eaaac966ae49bfa449f6e63da25143be1a882c45b5ffb9d08f",
+      "pulseCount": 8,
+      "schema": "BKL051_F06_OPTICAL_EDGE_INTERVAL_V1",
+      "singleContiguousGateAssumed": true,
+      "source": "declared_optical_pulse_photometry"
+    },
+    "fullReadXisfFrames": 6,
+    "nativeAdmissionRequested": false,
+    "photometry": {
+      "frames": {
+        "long": {
+          "fileSha256": "1d8596a8a60273eab6034d29051ec4c17f2706ac35d25adf7d8dd568fc158349",
+          "headerSha256": "59912577b94294462c70c28ff205094fabda4f5a81fbffc0240d0f935802a4f6",
+          "relative": "long.xisf"
+        },
+        "longDark": {
+          "fileSha256": "a14a35c0c60cd27b912ca00ce3ca921c97ad95afa605b654d234fb7dd680abb9",
+          "headerSha256": "f53445fced566f637add1c42341d7b3ba5ec1e8d31c8490a487f7622be42dba5",
+          "relative": "longDark.xisf"
+        },
+        "pulse": {
+          "fileSha256": "de8129e29cc4b2eb9bf9e0162490aac8c0eafd25ea4340f10e93945f50af47c2",
+          "headerSha256": "8588354cac14adeea3c0ce44df41f8d13c36f5f73b135e43842e4a2612ce8571",
+          "relative": "pulse.xisf"
+        },
+        "pulseDark": {
+          "fileSha256": "6db1aad7614744e30104970caffa78f1b9edf8d5f84d98ffe31e498f72f4b783",
+          "headerSha256": "ac7d3d5b6e39546729364afcfc8ab0d92d980a2db742141f89b74ac9b5e0ba7a",
+          "relative": "pulseDark.xisf"
+        },
+        "short": {
+          "fileSha256": "d359b070d21c270c1ea61bcfd39bdf24b3bbe363b59feff388c1333356e2e05f",
+          "headerSha256": "fe8fb10e874c26fe484c146131a12f7b8e2725bad9fc7a9286c6cde9a3802e64",
+          "relative": "short.xisf"
+        },
+        "shortDark": {
+          "fileSha256": "8e1e81206968e89193f35f626a998c49f2e10ef37c27592bb212268126fec2e8",
+          "headerSha256": "c7dcae54e46f1798919a009e8bbcf53768cb22206fe3c4da5988561bba2037a1",
+          "relative": "shortDark.xisf"
+        }
+      },
+      "manifestSha256": "0ab3ba33bbd20d21b86e52ebc9a9364d2e9ae142433e8b619b1b32d9bf65f3f8",
+      "photodiodeAndCalibrationAuthenticatedHere": false,
+      "pulses": [
+        {
+          "backgroundSubtractedSignal": [
+            0,
+            128
+          ],
+          "endTick": [
+            184,
+            186
+          ],
+          "id": "pulse-0",
+          "patchId": "patch-0",
+          "photometryStatus": "linear_unsaturated_calibrated",
+          "responseModel": "bounded_constant_rate_independent_patch",
+          "signalPerTick": [
+            1203,
+            1229
+          ],
+          "startTick": [
+            99,
+            101
+          ]
+        },
+        {
+          "backgroundSubtractedSignal": [
+            63872,
+            64128
+          ],
+          "endTick": [
+            299,
+            301
+          ],
+          "id": "pulse-1",
+          "patchId": "patch-1",
+          "photometryStatus": "linear_unsaturated_calibrated",
+          "responseModel": "bounded_constant_rate_independent_patch",
+          "signalPerTick": [
+            1266,
+            1294
+          ],
+          "startTick": [
+            214,
+            216
+          ]
+        },
+        {
+          "backgroundSubtractedSignal": [
+            114112,
+            114368
+          ],
+          "endTick": [
+            499,
+            501
+          ],
+          "id": "pulse-2",
+          "patchId": "patch-2",
+          "photometryStatus": "linear_unsaturated_calibrated",
+          "responseModel": "bounded_constant_rate_independent_patch",
+          "signalPerTick": [
+            1329,
+            1359
+          ],
+          "startTick": [
+            414,
+            416
+          ]
+        },
+        {
+          "backgroundSubtractedSignal": [
+            119552,
+            119808
+          ],
+          "endTick": [
+            659,
+            661
+          ],
+          "id": "pulse-3",
+          "patchId": "patch-3",
+          "photometryStatus": "linear_unsaturated_calibrated",
+          "responseModel": "bounded_constant_rate_independent_patch",
+          "signalPerTick": [
+            1393,
+            1423
+          ],
+          "startTick": [
+            574,
+            576
+          ]
+        },
+        {
+          "backgroundSubtractedSignal": [
+            124992,
+            125248
+          ],
+          "endTick": [
+            884,
+            886
+          ],
+          "id": "pulse-4",
+          "patchId": "patch-4",
+          "photometryStatus": "linear_unsaturated_calibrated",
+          "responseModel": "bounded_constant_rate_independent_patch",
+          "signalPerTick": [
+            1456,
+            1488
+          ],
+          "startTick": [
+            799,
+            801
+          ]
+        },
+        {
+          "backgroundSubtractedSignal": [
+            61312,
+            61568
+          ],
+          "endTick": [
+            1074,
+            1076
+          ],
+          "id": "pulse-5",
+          "patchId": "patch-5",
+          "photometryStatus": "linear_unsaturated_calibrated",
+          "responseModel": "bounded_constant_rate_independent_patch",
+          "signalPerTick": [
+            1520,
+            1553
+          ],
+          "startTick": [
+            989,
+            991
+          ]
+        },
+        {
+          "backgroundSubtractedSignal": [
+            0,
+            128
+          ],
+          "endTick": [
+            1254,
+            1256
+          ],
+          "id": "pulse-6",
+          "patchId": "patch-6",
+          "photometryStatus": "linear_unsaturated_calibrated",
+          "responseModel": "bounded_constant_rate_independent_patch",
+          "signalPerTick": [
+            1583,
+            1617
+          ],
+          "startTick": [
+            1169,
+            1171
+          ]
+        },
+        {
+          "backgroundSubtractedSignal": [
+            0,
+            128
+          ],
+          "endTick": [
+            1384,
+            1386
+          ],
+          "id": "pulse-7",
+          "patchId": "patch-7",
+          "photometryStatus": "linear_unsaturated_calibrated",
+          "responseModel": "bounded_constant_rate_independent_patch",
+          "signalPerTick": [
+            1646,
+            1682
+          ],
+          "startTick": [
+            1299,
+            1301
+          ]
+        }
+      ],
+      "schema": "BKL051_F06_OPTICAL_PATCH_FLUX_MEASUREMENT_V1"
+    },
+    "schema": "BKL051_F06_OPTICAL_ORIGINALS_EDGE_LAB_V1",
+    "scientificClosures": 0
+  },
+  "schema": "BKL051_F06_OPTICAL_ORIGINALS_EDGE_LAB_TEST_V1",
+  "scientificClosures": 0,
+  "trueGateTicks": [
+    250,
+    1030
+  ]
+}

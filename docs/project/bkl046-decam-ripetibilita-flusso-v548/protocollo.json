@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_DECAM_SATURATED_SOURCE_REFERENCE_V1",
+  "axis": "SATURATION_BLEND/3",
+  "longVisit": "c4d_210309_091435",
+  "anchorShortArchiveMd5": "53008351b0d57ffe56e34f77b0b6ec37",
+  "registration": "Map 8-connected saturated components with 3 or more pixels and span at most 32 pixels in both axes from long DQ to the three fixed short WCS. Require full membership inside the verified regions and retain distinct components even with missing references.",
+  "apertures": "Use a peak within three pixels of the WCS prediction, then circular radii 8 and 12 pixels requiring all DQ zero and finite image values. Subtract the median over a 16-24 pixel annulus requiring 90 percent valid support. No blend or Gaia source classification is assumed.",
+  "controls": "From the anchor short image use positive local maxima above its 99.9th percentile, mutually separated by at least 48 pixels, excluding centres within 48 pixels of candidate positions. Keep up to 160 ordered by brightness with matched valid apertures. Split controls by anchor 256-pixel checkerboard. Fit median log flux ratio on one half, evaluate the other; require at least 15 controls on each half and held P95 relative residual at most 5 percent in both radii.",
+  "criterion": "Count saturated components whose apertures are usable in all three short images. Compare short fluxes after relative scaling. Without both control halves meeting the threshold, report preliminary comparisons and no qualified reference. No recovered long-exposure flux, absolute calibration, or multiband colour claim."
+}

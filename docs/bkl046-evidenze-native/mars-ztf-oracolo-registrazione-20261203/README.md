@@ -1,0 +1,9 @@
+# BKL-046 · ZTF, controllo subpixel del confronto appaiato
+
+Su 255 sorgenti Orion e 311 M20, il collaudo usa gli stessi pixel ammessi per tre modelli. Il primo stima guadagno e fondo quadratico. Il secondo aggiunge le due derivate prime spaziali. Il terzo aggiunge anche le tre derivate seconde. Le simulazioni interpolano i pixel reali con due kernel indipendenti dal modello di stima, bilineare e cubico Keys. Il fondo iniettato ha ampiezza 64 DN e periodo 64 pixel. Il WCS dichiarato è identico per costruzione.
+
+Con l'interpolazione bilineare, il peggior 95º percentile dell'errore sul guadagno passa da 2,23 a 0,084 punti percentuali in Orion e da 3,19 a 0,236 in M20 usando le derivate fino al secondo ordine. Le sole derivate prime lasciano quasi intatto l'errore bilineare. Per il kernel cubico, i valori peggiori del modello completo sono 0,138 e 0,318 punti. Il 95º percentile dell'errore vettoriale di traslazione rimane sotto 0,008 pixel per il modello completo nei casi simulati.
+
+Con guadagno vero zero e traslazione orizzontale iniettata di 0,02 pixel, la mediana stimata è compresa fra 0,02007 e 0,02030 pixel nei due campi e kernel. Nel controllo con fondo e nessuno spostamento rimane sotto 0,00015 pixel. Il confronto individua cambiamenti dei campioni che passerebbero un controllo basato sul solo WCS dichiarato. Il risultato suggerisce una misura indipendente della registrazione per la prova MARS. Le cifre descrivono queste iniezioni e non fissano una soglia di accettazione o un criterio di validazione scientifica.
+
+Riproduzione con verifica.py, dipendenze Python, FITS archiviati, acquisizione.json, posizioni congelate, misura.py originale, verificatore del precedente controllo fondo–guadagno, protocollo.json e un nuovo output. La replica ha prodotto lo stesso SHA-256. Nessuna esecuzione nativa. [Controllo fondo e guadagno](../mars-ztf-oracolo-fondo-guadagno-20261203/README.md)

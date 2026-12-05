@@ -1,0 +1,838 @@
+{
+  "schema": "BKL046_ORION_DECAM_REFERENCED_MASTER_PROVENANCE_V1",
+  "references": {
+    "2018": {
+      "exposure": 728257,
+      "sha256": "af989450b559c9bde11703dd3529351d326d8a685026c2dbac0bd5b44e167fcd",
+      "primary": {
+        "SKYORDER": 8,
+        "SKYSUB": 1024.369,
+        "SKYSTAT": true,
+        "LINCFIL": "linearity_table_v0.4.fits",
+        "PLVER": "V4.1"
+      },
+      "ccd": {
+        "N5": {
+          "CCDNUM": 36,
+          "BIASFIL": "DEC18A_20180305_9108e59-58182Z_36.fits",
+          "FLATFIL": "DEC18A_20180305_9108e59-58182rF_36.fits",
+          "STARFIL": "DECam_Master_20130829v3-rI_ci_r_36.fits",
+          "ILLUMCOR": "DES18A_20180217_90e6a83-rI_ci[N5]"
+        },
+        "N17": {
+          "CCDNUM": 48,
+          "BIASFIL": "DEC18A_20180305_9108e59-58182Z_48.fits",
+          "FLATFIL": "DEC18A_20180305_9108e59-58182rF_48.fits",
+          "STARFIL": "DECam_Master_20130829v3-rI_ci_r_48.fits",
+          "ILLUMCOR": "DES18A_20180217_90e6a83-rI_ci[N17]"
+        }
+      }
+    },
+    "2019": {
+      "exposure": 819786,
+      "sha256": "908a366e9ffd928e6dd047d9ca551356c4d0d1b09e6feb291a19e9d025b4e05d",
+      "primary": {
+        "SKYORDER": 8,
+        "SKYSUB": 1059.645,
+        "SKYSTAT": true,
+        "LINCFIL": "linearity_table_v0.4.fits",
+        "PLVER": "V4.1"
+      },
+      "ccd": {
+        "N5": {
+          "CCDNUM": 36,
+          "BIASFIL": "DEC18B_20190130_93c4df2-58518Z_36.fits",
+          "FLATFIL": "DEC18B_20190130_93c4df2-58518rF_36.fits",
+          "STARFIL": "DECam_Master_20130829v3-rI_ci_r_36.fits",
+          "ILLUMCOR": "DEC18B_20190127_93bae21-rI_ci[N5]"
+        },
+        "N17": {
+          "CCDNUM": 48,
+          "BIASFIL": "DEC18B_20190130_93c4df2-58518Z_48.fits",
+          "FLATFIL": "DEC18B_20190130_93c4df2-58518rF_48.fits",
+          "STARFIL": "DECam_Master_20130829v3-rI_ci_r_48.fits",
+          "ILLUMCOR": "DEC18B_20190127_93bae21-rI_ci[N17]"
+        }
+      }
+    }
+  },
+  "targets": {
+    "2018-BIASFIL": "DEC18A_20180305_9108e59-58182Z",
+    "2018-FLATFIL": "DEC18A_20180305_9108e59-58182rF",
+    "2018-STARFIL": "DECam_Master_20130829v3-rI_ci",
+    "2018-ILLUMCOR": "DES18A_20180217_90e6a83-rI_ci",
+    "2019-BIASFIL": "DEC18B_20190130_93c4df2-58518Z",
+    "2019-FLATFIL": "DEC18B_20190130_93c4df2-58518rF",
+    "2019-STARFIL": "DECam_Master_20130829v3-rI_ci",
+    "2019-ILLUMCOR": "DEC18B_20190127_93bae21-rI_ci"
+  },
+  "searchWindows": [
+    {
+      "label": "2018-night",
+      "query": {
+        "outfields": [
+          "md5sum",
+          "archive_filename",
+          "original_filename",
+          "dateobs_center",
+          "obs_type",
+          "proc_type",
+          "prod_type",
+          "ifilter",
+          "release_date"
+        ],
+        "search": [
+          [
+            "instrument",
+            "decam"
+          ],
+          [
+            "proc_type",
+            "mastercal"
+          ],
+          [
+            "prod_type",
+            "image"
+          ],
+          [
+            "dateobs_center",
+            "2018-03-04",
+            "2018-03-08"
+          ]
+        ]
+      },
+      "file": "2018-night-catalogo.json",
+      "sha256": "e45ea9682f4e28e0940d857ee1d552703fd293b7b81b98bb2538954c39daec0e",
+      "catalogueRows": 25,
+      "retainedRows": 19
+    },
+    {
+      "label": "2019-night",
+      "query": {
+        "outfields": [
+          "md5sum",
+          "archive_filename",
+          "original_filename",
+          "dateobs_center",
+          "obs_type",
+          "proc_type",
+          "prod_type",
+          "ifilter",
+          "release_date"
+        ],
+        "search": [
+          [
+            "instrument",
+            "decam"
+          ],
+          [
+            "proc_type",
+            "mastercal"
+          ],
+          [
+            "prod_type",
+            "image"
+          ],
+          [
+            "dateobs_center",
+            "2019-01-29",
+            "2019-02-02"
+          ]
+        ]
+      },
+      "file": "2019-night-catalogo.json",
+      "sha256": "330d7724daf86397dc31d3ad1de2daeb767a519329659f36e68dd08e28a043b0",
+      "catalogueRows": 45,
+      "retainedRows": 10
+    },
+    {
+      "label": "2019-main",
+      "query": {
+        "outfields": [
+          "md5sum",
+          "archive_filename",
+          "original_filename",
+          "dateobs_center",
+          "obs_type",
+          "proc_type",
+          "prod_type",
+          "ifilter",
+          "release_date"
+        ],
+        "search": [
+          [
+            "instrument",
+            "decam"
+          ],
+          [
+            "proc_type",
+            "mastercal"
+          ],
+          [
+            "prod_type",
+            "image"
+          ],
+          [
+            "dateobs_center",
+            "2019-02-02",
+            "2019-02-07"
+          ]
+        ]
+      },
+      "file": "2019-main-catalogo.json",
+      "sha256": "6ac1fcc369ad84075d02bbdfd67315cdd3529844645d4f1a1d3aa5dfe884b695",
+      "catalogueRows": 48,
+      "retainedRows": 12
+    },
+    {
+      "label": "2018-illum",
+      "query": {
+        "outfields": [
+          "md5sum",
+          "archive_filename",
+          "original_filename",
+          "dateobs_center",
+          "obs_type",
+          "proc_type",
+          "prod_type",
+          "ifilter",
+          "release_date"
+        ],
+        "search": [
+          [
+            "instrument",
+            "decam"
+          ],
+          [
+            "proc_type",
+            "mastercal"
+          ],
+          [
+            "prod_type",
+            "image"
+          ],
+          [
+            "dateobs_center",
+            "2018-02-16",
+            "2018-02-21"
+          ]
+        ]
+      },
+      "file": "2018-illum-catalogo.json",
+      "sha256": "186695f2a1c7ff2ed6075eea2e9e50f27884862c8e570fd2f05980b104975207",
+      "catalogueRows": 29,
+      "retainedRows": 1
+    },
+    {
+      "label": "2019-illum",
+      "query": {
+        "outfields": [
+          "md5sum",
+          "archive_filename",
+          "original_filename",
+          "dateobs_center",
+          "obs_type",
+          "proc_type",
+          "prod_type",
+          "ifilter",
+          "release_date"
+        ],
+        "search": [
+          [
+            "instrument",
+            "decam"
+          ],
+          [
+            "proc_type",
+            "mastercal"
+          ],
+          [
+            "prod_type",
+            "image"
+          ],
+          [
+            "dateobs_center",
+            "2019-01-26",
+            "2019-01-31"
+          ]
+        ]
+      },
+      "file": "2019-illum-catalogo.json",
+      "sha256": "f5092c3e72e46b6517836bd161996a17eb315d7a420e9ba675b19ad2657357a6",
+      "catalogueRows": 24,
+      "retainedRows": 1
+    },
+    {
+      "label": "star-flat",
+      "query": {
+        "outfields": [
+          "md5sum",
+          "archive_filename",
+          "original_filename",
+          "dateobs_center",
+          "obs_type",
+          "proc_type",
+          "prod_type",
+          "ifilter",
+          "release_date"
+        ],
+        "search": [
+          [
+            "instrument",
+            "decam"
+          ],
+          [
+            "proc_type",
+            "mastercal"
+          ],
+          [
+            "prod_type",
+            "image"
+          ],
+          [
+            "dateobs_center",
+            "2013-08-28",
+            "2013-09-02"
+          ]
+        ]
+      },
+      "file": "star-flat-catalogo.json",
+      "sha256": "84d29fb1bef9b7b256466e3be453400f1e36399cda70721aa3176b3d09665b5f",
+      "catalogueRows": 56,
+      "retainedRows": 3
+    }
+  ],
+  "checked": [
+    {
+      "archiveMd5": "e5fa36547bd1fda2b1ed10a52d1b50dd",
+      "file": "e5fa36547bd1fda2b1ed10a52d1b50dd-primary.fits",
+      "sha256": "cab1b0252d9ce617bbce6af9a8415bb924e1be39429dbaeacb6e777bce7be086",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/e5fa36547bd1fda2b1ed10a52d1b50dd/?hdus=0",
+      "primaryFilename": "CAL2_180305_a3ba8ef-58182Z_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_180305_192022_zci_v2.fits.fz",
+      "originalFilename": "DECam_00727252.fits.fz"
+    },
+    {
+      "archiveMd5": "cfc2a2edbf8352de2270d9bffa3adc12",
+      "file": "cfc2a2edbf8352de2270d9bffa3adc12-primary.fits",
+      "sha256": "660208cf32b00cae48de1bc782459090f3c7c34d32ef3f6931a16ed10a0304df",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/cfc2a2edbf8352de2270d9bffa3adc12/?hdus=0",
+      "primaryFilename": "CAL2_180307_a3ba972-58184Z_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_180307_190223_zci_v2.fits.fz",
+      "originalFilename": "DECam_00727788.fits.fz"
+    },
+    {
+      "archiveMd5": "c98510a20030bd09157b9a3bbf09387f",
+      "file": "c98510a20030bd09157b9a3bbf09387f-primary.fits",
+      "sha256": "57538063c0ef931bd5b792cb3341837541f5b9fcb2caecc9a2fc0aabcdf8446f",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/c98510a20030bd09157b9a3bbf09387f/?hdus=0",
+      "primaryFilename": "DEC18A_20180305_9108e59-58182Z_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_180305_192022_zci_v1.fits.fz",
+      "originalFilename": "DECam_00727252.fits.fz"
+    },
+    {
+      "archiveMd5": "94c95651b61d074cb8bd65813cc22a9f",
+      "file": "94c95651b61d074cb8bd65813cc22a9f-primary.fits",
+      "sha256": "061891f3d3fc862e9eb13c26936a240c4e38dc84339ead7efed09064c9caf4f4",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/94c95651b61d074cb8bd65813cc22a9f/?hdus=0",
+      "primaryFilename": "DEC18A_20180305_9108e59-58182zF_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_180305_200516_zci_v1.fits.fz",
+      "originalFilename": "DECam_00727308.fits.fz"
+    },
+    {
+      "archiveMd5": "1d67d9811ca89b4b47c26adde67972bd",
+      "file": "1d67d9811ca89b4b47c26adde67972bd-primary.fits",
+      "sha256": "16c9fec67c0287e76fc8a74c2bcb167979ee22ceacdf199991d0077956b929d3",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/1d67d9811ca89b4b47c26adde67972bd/?hdus=0",
+      "primaryFilename": "DEC18A_20180305_9108e59-58184rF_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_180307_193030_zci_v1.fits.fz",
+      "originalFilename": "DECam_00727822.fits.fz"
+    },
+    {
+      "archiveMd5": "16281ee3c2c5502759289433890a6bbf",
+      "file": "16281ee3c2c5502759289433890a6bbf-primary.fits",
+      "sha256": "95535eab00c2a629cf9080e7a89080959542a041ff2d860161d22f97ac82b46b",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/16281ee3c2c5502759289433890a6bbf/?hdus=0",
+      "primaryFilename": "DEC18A_20180305_9108e59-58182iF_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_180305_195520_zci_v1.fits.fz",
+      "originalFilename": "DECam_00727297.fits.fz"
+    },
+    {
+      "archiveMd5": "2b6641546e2933341fe0fdde8b4252e6",
+      "file": "2b6641546e2933341fe0fdde8b4252e6-primary.fits",
+      "sha256": "ce96fdf8f3cce5ffdd6696e6f4d298de124c43a5c6936e860ab68563c75c743c",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/2b6641546e2933341fe0fdde8b4252e6/?hdus=0",
+      "primaryFilename": "DEC18A_20180305_9108e59-58184gF_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_180307_191845_zci_v1.fits.fz",
+      "originalFilename": "DECam_00727811.fits.fz"
+    },
+    {
+      "archiveMd5": "4821ab2d9f1f6ca356028ccc9385180f",
+      "file": "4821ab2d9f1f6ca356028ccc9385180f-primary.fits",
+      "sha256": "487a77f583dba1c029b3e96b63a238872487b1f75365d0329d38fbd935887dfa",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/4821ab2d9f1f6ca356028ccc9385180f/?hdus=0",
+      "primaryFilename": "DEC18A_20180305_9108e59-58183Z_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_180306_194309_zci_v1.fits.fz",
+      "originalFilename": "DECam_00727515.fits.fz"
+    },
+    {
+      "archiveMd5": "14989dbb03f2a572a305944f3985969a",
+      "file": "14989dbb03f2a572a305944f3985969a-primary.fits",
+      "sha256": "65dd9009e45a347f7ab852ad1c0d81b128747c2ee69038244410681606e4cc74",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/14989dbb03f2a572a305944f3985969a/?hdus=0",
+      "primaryFilename": "DEC18A_20180305_9108e59-58182uF_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_180305_192806_zci_v1.fits.fz",
+      "originalFilename": "DECam_00727265.fits.fz"
+    },
+    {
+      "archiveMd5": "a784cd9c928c630d9a8dc8c4985f7035",
+      "file": "a784cd9c928c630d9a8dc8c4985f7035-primary.fits",
+      "sha256": "d5acc41778a1124aeb7ce89d8aace2819e0eefe876f71b5456cd20ef6689b12b",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/a784cd9c928c630d9a8dc8c4985f7035/?hdus=0",
+      "primaryFilename": "DEC18A_20180305_9108e59-58183uF_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_180306_203218_zci_v1.fits.fz",
+      "originalFilename": "DECam_00727545.fits.fz"
+    },
+    {
+      "archiveMd5": "c01a52bd8c2ae21962d2e368b04a0c94",
+      "file": "c01a52bd8c2ae21962d2e368b04a0c94-primary.fits",
+      "sha256": "d23118851775c67c9dc48e10568a2f229b928570e82ef62f19183b730f2fc7c7",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/c01a52bd8c2ae21962d2e368b04a0c94/?hdus=0",
+      "primaryFilename": "DEC18A_20180305_9108e59-58184uF_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_180307_190943_zci_v1.fits.fz",
+      "originalFilename": "DECam_00727801.fits.fz"
+    },
+    {
+      "archiveMd5": "7b72c19d698431205cd26ac0b29d25fa",
+      "file": "7b72c19d698431205cd26ac0b29d25fa-primary.fits",
+      "sha256": "009680c26bab2053f94e11efce936b1457db583528d8122b97d10f39be624fe6",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/7b72c19d698431205cd26ac0b29d25fa/?hdus=0",
+      "primaryFilename": "DEC18A_20180305_9108e59-58184zF_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_180307_194653_zci_v1.fits.fz",
+      "originalFilename": "DECam_00727844.fits.fz"
+    },
+    {
+      "archiveMd5": "7c153b14a91c0e083f8a7dbeefcacbce",
+      "file": "7c153b14a91c0e083f8a7dbeefcacbce-primary.fits",
+      "sha256": "aa64d6077c8957290203ddf9562fed03158f410579b93489dc7f42cbaf650af2",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/7c153b14a91c0e083f8a7dbeefcacbce/?hdus=0",
+      "primaryFilename": "DEC18A_20180305_9108e59-58182YF_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_180305_201736_zci_v1.fits.fz",
+      "originalFilename": "DECam_00727329.fits.fz"
+    },
+    {
+      "archiveMd5": "38a5a1b61f406319e232acec4746920b",
+      "file": "38a5a1b61f406319e232acec4746920b-primary.fits",
+      "sha256": "5b604c45539aaead5a947f903c7e8e82e412ec0ddb15fbde7ced2182f16aefaf",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/38a5a1b61f406319e232acec4746920b/?hdus=0",
+      "primaryFilename": "DEC18A_20180305_9108e59-58183gF_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_180306_204120_zci_v1.fits.fz",
+      "originalFilename": "DECam_00727555.fits.fz"
+    },
+    {
+      "archiveMd5": "e02bd29420a353651e8d4079c82eb6e8",
+      "file": "e02bd29420a353651e8d4079c82eb6e8-primary.fits",
+      "sha256": "b03be6e3c8c095c93f442d017da4c8cc14f03c071cc24dee85b7cf3deb0fac5d",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/e02bd29420a353651e8d4079c82eb6e8/?hdus=0",
+      "primaryFilename": "DEC18A_20180305_9108e59-58184Z_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_180307_190223_zci_v1.fits.fz",
+      "originalFilename": "DECam_00727788.fits.fz"
+    },
+    {
+      "archiveMd5": "55f13d7f3b5a0966749029cd795a98d1",
+      "file": "55f13d7f3b5a0966749029cd795a98d1-primary.fits",
+      "sha256": "52edd578fe8577c30266c34419525d89458a47b753edcd5a0c6f186f5e004a37",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/55f13d7f3b5a0966749029cd795a98d1/?hdus=0",
+      "primaryFilename": "DEC18A_20180305_9108e59-58184YF_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_180307_195913_zci_v1.fits.fz",
+      "originalFilename": "DECam_00727865.fits.fz"
+    },
+    {
+      "archiveMd5": "bfc7a0a10711212a50627d17c9d9fd0a",
+      "file": "bfc7a0a10711212a50627d17c9d9fd0a-primary.fits",
+      "sha256": "5e0821c77ae94f22d02d667f318db8f72bf85cd24da113b6dad80ded5d5ac945",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/bfc7a0a10711212a50627d17c9d9fd0a/?hdus=0",
+      "primaryFilename": "DEC18A_20180305_9108e59-58184iF_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_180307_193658_zci_v1.fits.fz",
+      "originalFilename": "DECam_00727833.fits.fz"
+    },
+    {
+      "archiveMd5": "8af14441bf1c96405b78a298a11ce45a",
+      "file": "8af14441bf1c96405b78a298a11ce45a-primary.fits",
+      "sha256": "56b2cbd86719159d1702e40064071605c63ac522298cedf8789f7ef9c6fe3ca8",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/8af14441bf1c96405b78a298a11ce45a/?hdus=0",
+      "primaryFilename": "DEC18A_20180305_9108e59-58182rF_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_180305_194852_zci_v1.fits.fz",
+      "originalFilename": "DECam_00727286.fits.fz"
+    },
+    {
+      "archiveMd5": "a257ec9e961d582556bf8091a1af8383",
+      "file": "a257ec9e961d582556bf8091a1af8383-primary.fits",
+      "sha256": "7185a03eed7fd9c7c00e4a5190452e697bb4c1ab1c4c11c9d891c448ec4674e3",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/a257ec9e961d582556bf8091a1af8383/?hdus=0",
+      "primaryFilename": "DEC18A_20180305_9108e59-58182gF_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_180305_193707_zci_v1.fits.fz",
+      "originalFilename": "DECam_00727275.fits.fz"
+    },
+    {
+      "archiveMd5": "2f68a1c90693c1691edd1632f9996040",
+      "file": "2f68a1c90693c1691edd1632f9996040-primary.fits",
+      "sha256": "d67c7c3a344ed17b5c15477711b258cbc8212413fccb0d265278a02d9a01498f",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/2f68a1c90693c1691edd1632f9996040/?hdus=0",
+      "primaryFilename": "DEC18B_20190115_93bf6b8-58514rF_ci",
+      "observationType": "dome flat",
+      "archiveFilename": "c4d_190131_194405_fci_r_v1.fits.fz",
+      "originalFilename": "DECam_00818378.fits.fz"
+    },
+    {
+      "archiveMd5": "092e62c3347a79f53b57cbbb66dd2fda",
+      "file": "092e62c3347a79f53b57cbbb66dd2fda-primary.fits",
+      "sha256": "ef8362add3408f374e93c46a9886205d041d92c86ec678351611eb91c16ef47f",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/092e62c3347a79f53b57cbbb66dd2fda/?hdus=0",
+      "primaryFilename": "TOO18B_20190130_93ba424-58513rF_ci",
+      "observationType": "dome flat",
+      "archiveFilename": "c4d_190130_201141_fci_r_v1.fits.fz",
+      "originalFilename": "DECam_00817958.fits.fz"
+    },
+    {
+      "archiveMd5": "84e50f30d1761f1229046991a0dc9c43",
+      "file": "84e50f30d1761f1229046991a0dc9c43-primary.fits",
+      "sha256": "0810b20ca5b6a8f28cc1431aa677e62d0bf166286fdb46e702fc7bd70e41e32c",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/84e50f30d1761f1229046991a0dc9c43/?hdus=0",
+      "primaryFilename": "CAL2_190129_a3ef8fc-58512rF_ci",
+      "observationType": "dome flat",
+      "archiveFilename": "c4d_190129_200012_fci_r_v2.fits.fz",
+      "originalFilename": "DECam_00817447.fits.fz"
+    },
+    {
+      "archiveMd5": "7b0729e00828bb4f43b912c678c71567",
+      "file": "7b0729e00828bb4f43b912c678c71567-primary.fits",
+      "sha256": "ccd523fe92eb3dd91c7344f264b0c2a8487c8dd52d00ed8a79006178021fb08c",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/7b0729e00828bb4f43b912c678c71567/?hdus=0",
+      "primaryFilename": "CAL2_190129_a3ef8fc-58512Z_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_190129_191804_zci_v2.fits.fz",
+      "originalFilename": "DECam_00817381.fits.fz"
+    },
+    {
+      "archiveMd5": "19378fff10a28524b1247aabe63e2022",
+      "file": "19378fff10a28524b1247aabe63e2022-primary.fits",
+      "sha256": "3ff403e8f98944fb87ed9d33c33cd2a0ad5c173f116f2e6a5e603f5f17b7139d",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/19378fff10a28524b1247aabe63e2022/?hdus=0",
+      "primaryFilename": "DEC18B_20190122_93b8249-58512Z_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_190129_191804_zci_v1.fits.fz",
+      "originalFilename": "DECam_00817381.fits.fz"
+    },
+    {
+      "archiveMd5": "36968de41a3fd3deb12c54c227301f42",
+      "file": "36968de41a3fd3deb12c54c227301f42-primary.fits",
+      "sha256": "cdf43cac3da8faa868599321d504f1c6e590b4726df1b6bbe0fcd307e629f276",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/36968de41a3fd3deb12c54c227301f42/?hdus=0",
+      "primaryFilename": "TOO18B_20190130_93ba424-58513Z_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_190130_192949_zci_v1.fits.fz",
+      "originalFilename": "DECam_00817892.fits.fz"
+    },
+    {
+      "archiveMd5": "152ec5237ba650295a1a49323384714c",
+      "file": "152ec5237ba650295a1a49323384714c-primary.fits",
+      "sha256": "d065c6d048d7a6bb875dfe210a0eb162ee2bd4fd83ea916532c574de30b7b448",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/152ec5237ba650295a1a49323384714c/?hdus=0",
+      "primaryFilename": "DEC18B_20190115_93bf6b8-58514Z_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_190131_190133_zci_v1.fits.fz",
+      "originalFilename": "DECam_00818312.fits.fz"
+    },
+    {
+      "archiveMd5": "2d4f76ae3500d493cc8936e045c6fb2f",
+      "file": "2d4f76ae3500d493cc8936e045c6fb2f-primary.fits",
+      "sha256": "391c36f2c9d427b66c0c90f7f4a8bd523cc37c69c6582f12fa31e3ac7f291169",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/2d4f76ae3500d493cc8936e045c6fb2f/?hdus=0",
+      "primaryFilename": "DEC18B_20190130_93c4df2-58515Z_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_190201_191820_zci_v1.fits.fz",
+      "originalFilename": "DECam_00818735.fits.fz"
+    },
+    {
+      "archiveMd5": "817774e6a3ffb899557bb2137ed4f059",
+      "file": "817774e6a3ffb899557bb2137ed4f059-primary.fits",
+      "sha256": "f37c2616dc0e099a327db8192798fc2cf9aaaa8bd35837a7a2ce5dcb88137717",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/817774e6a3ffb899557bb2137ed4f059/?hdus=0",
+      "primaryFilename": "DEC18B_20190130_93c4df2-58515rF_ci",
+      "observationType": "dome flat",
+      "archiveFilename": "c4d_190201_200046_fci_r_v1.fits.fz",
+      "originalFilename": "DECam_00818801.fits.fz"
+    },
+    {
+      "archiveMd5": "edee041e62310bf1e4527888c726b093",
+      "file": "edee041e62310bf1e4527888c726b093-primary.fits",
+      "sha256": "419a44c4a78106b99a431c7fd48784451109f7b36d171c703a80f582eb686501",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/edee041e62310bf1e4527888c726b093/?hdus=0",
+      "primaryFilename": "DEC18B_20190122_93b8249-58512rF_ci",
+      "observationType": "dome flat",
+      "archiveFilename": "c4d_190129_200012_fci_r_v1.fits.fz",
+      "originalFilename": "DECam_00817447.fits.fz"
+    },
+    {
+      "archiveMd5": "0a63a8b44bec02992effc87773515e9c",
+      "file": "0a63a8b44bec02992effc87773515e9c-primary.fits",
+      "sha256": "492ae1331404352919a6ba1ef9c486b0a0af09240014e4263155892822fc1fe6",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/0a63a8b44bec02992effc87773515e9c/?hdus=0",
+      "primaryFilename": "DEC18B_20190130_93c4df2-58518Z_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_190204_192621_zci_v1.fits.fz",
+      "originalFilename": "DECam_00819630.fits.fz"
+    },
+    {
+      "archiveMd5": "c36e23fe0a8ba1821548b36955cf97df",
+      "file": "c36e23fe0a8ba1821548b36955cf97df-primary.fits",
+      "sha256": "98db0c2a32203d89b6316e56816b49df72b8580a6831f8df10c46b9180c7c612",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/c36e23fe0a8ba1821548b36955cf97df/?hdus=0",
+      "primaryFilename": "CAL2_190202_a3ef90d-58516Z_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_190202_203142_zci_v2.fits.fz",
+      "originalFilename": "DECam_00819131.fits.fz"
+    },
+    {
+      "archiveMd5": "28a97b481b57fee60289631e126a52fc",
+      "file": "28a97b481b57fee60289631e126a52fc-primary.fits",
+      "sha256": "1c1e260ab9fbede0d518f27055976121d01f673a96c5f3761cedfe339bd29150",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/28a97b481b57fee60289631e126a52fc/?hdus=0",
+      "primaryFilename": "CAL2_190206_a3ef995-58520Z_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_190206_194004_zci_v2.fits.fz",
+      "originalFilename": "DECam_00820269.fits.fz"
+    },
+    {
+      "archiveMd5": "79413ea6a1ee6146a0fb70c863505c1c",
+      "file": "79413ea6a1ee6146a0fb70c863505c1c-primary.fits",
+      "sha256": "73458d167936ee2678439ed6121c064c882c92d98f60459a4cbc36552ceaf2a6",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/79413ea6a1ee6146a0fb70c863505c1c/?hdus=0",
+      "primaryFilename": "CAL2_190206_a3ef995-58520rF_ci",
+      "observationType": "dome flat",
+      "archiveFilename": "c4d_190206_202156_fci_r_v2.fits.fz",
+      "originalFilename": "DECam_00820335.fits.fz"
+    },
+    {
+      "archiveMd5": "0f64872a847c0a5fb8628965306b6e23",
+      "file": "0f64872a847c0a5fb8628965306b6e23-primary.fits",
+      "sha256": "013a32b6501b644e2990cd2aca536159bb66bbced0ed5356794daaa23bdc4834",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/0f64872a847c0a5fb8628965306b6e23/?hdus=0",
+      "primaryFilename": "DEC18B_20190130_93c4df2-58518rF_ci",
+      "observationType": "dome flat",
+      "archiveFilename": "c4d_190204_200802_fci_r_v1.fits.fz",
+      "originalFilename": "DECam_00819696.fits.fz"
+    },
+    {
+      "archiveMd5": "e9d6e3e869fa263d53481052b8915912",
+      "file": "e9d6e3e869fa263d53481052b8915912-primary.fits",
+      "sha256": "54f0501a3fcb7f16cb18c2bf698762e32f54ac667d09ef91dc6fd429c928bede",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/e9d6e3e869fa263d53481052b8915912/?hdus=0",
+      "primaryFilename": "DEC19A_20190201_93ca417-58520rF_ci",
+      "observationType": "dome flat",
+      "archiveFilename": "c4d_190206_202156_fci_r_v1.fits.fz",
+      "originalFilename": "DECam_00820335.fits.fz"
+    },
+    {
+      "archiveMd5": "da09983d52e967cf2a45a0483790a514",
+      "file": "da09983d52e967cf2a45a0483790a514-primary.fits",
+      "sha256": "720143ceca9ce6bb70e6d312956b5d9f956b74eb9642a494bfba0537004ce68a",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/da09983d52e967cf2a45a0483790a514/?hdus=0",
+      "primaryFilename": "DEC18B_20190130_93c4df2-58517Z_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_190203_172554_zci_v1.fits.fz",
+      "originalFilename": "DECam_00819307.fits.fz"
+    },
+    {
+      "archiveMd5": "68ca5f2a26383f2ced99cc0a44f3ce9a",
+      "file": "68ca5f2a26383f2ced99cc0a44f3ce9a-primary.fits",
+      "sha256": "99375d3e1967fbdc4331a9b6a9ebbc8ec9d68d719e74a63470ef1b0d94219988",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/68ca5f2a26383f2ced99cc0a44f3ce9a/?hdus=0",
+      "primaryFilename": "DEC18B_20190130_93c4df2-58517rF_ci",
+      "observationType": "dome flat",
+      "archiveFilename": "c4d_190203_180755_fci_r_v1.fits.fz",
+      "originalFilename": "DECam_00819373.fits.fz"
+    },
+    {
+      "archiveMd5": "9d913b7f183b4ecf08a3ca108fedd02f",
+      "file": "9d913b7f183b4ecf08a3ca108fedd02f-primary.fits",
+      "sha256": "6adfa25a7be29c1094106e56bf5db9462306252a4205f46765d9d01bdda5c4a2",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/9d913b7f183b4ecf08a3ca108fedd02f/?hdus=0",
+      "primaryFilename": "DEC18B_20190130_93c4df2-58516rF_ci",
+      "observationType": "dome flat",
+      "archiveFilename": "c4d_190202_194727_fci_r_v1.fits.fz",
+      "originalFilename": "DECam_00819086.fits.fz"
+    },
+    {
+      "archiveMd5": "e1687bcb5b04aa238f3920e086c7b810",
+      "file": "e1687bcb5b04aa238f3920e086c7b810-primary.fits",
+      "sha256": "6a8e066b2910da0025e3bcf21dc5c3a39f426cdd3a6f38508628485338d1db91",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/e1687bcb5b04aa238f3920e086c7b810/?hdus=0",
+      "primaryFilename": "DEC18B_20190130_93c4df2-58519Z_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_190205_210333_zci_v1.fits.fz",
+      "originalFilename": "DECam_00820048.fits.fz"
+    },
+    {
+      "archiveMd5": "57dcd4c30412698120f8e803c039ced9",
+      "file": "57dcd4c30412698120f8e803c039ced9-primary.fits",
+      "sha256": "79d63d4b9fd080ea73778e2b34b68989967fb444c03e257fc2071cdf7755e343",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/57dcd4c30412698120f8e803c039ced9/?hdus=0",
+      "primaryFilename": "DEC18B_20190130_93c4df2-58516Z_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_190202_203142_zci_v1.fits.fz",
+      "originalFilename": "DECam_00819131.fits.fz"
+    },
+    {
+      "archiveMd5": "fc78a420ecd5f031cf349a485cb5f55a",
+      "file": "fc78a420ecd5f031cf349a485cb5f55a-primary.fits",
+      "sha256": "68e01f67cf7dfb717a8bebbb9fdb0109e57b112b11d96a98508313964da9e0e6",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/fc78a420ecd5f031cf349a485cb5f55a/?hdus=0",
+      "primaryFilename": "DEC19A_20190201_93ca417-58520Z_ci",
+      "observationType": "zero",
+      "archiveFilename": "c4d_190206_194004_zci_v1.fits.fz",
+      "originalFilename": "DECam_00820269.fits.fz"
+    },
+    {
+      "archiveMd5": "f18e7d702a4f8752f7cf552eb8daf094",
+      "file": "f18e7d702a4f8752f7cf552eb8daf094-primary.fits",
+      "sha256": "bb837fb1586560766fa4502998b7ee8994a9e10f6294992b1ed769037d7001c3",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/f18e7d702a4f8752f7cf552eb8daf094/?hdus=0",
+      "primaryFilename": "DES18A_20180217_90e6a83-r-20180218T004115_ci",
+      "observationType": "illumcor",
+      "archiveFilename": "c4d_180218_004115_ici_r_v1.fits.fz",
+      "originalFilename": "DECam_00722576.fits.fz"
+    },
+    {
+      "archiveMd5": "80122f4515fede7f187a894dcede3cc6",
+      "file": "80122f4515fede7f187a894dcede3cc6-primary.fits",
+      "sha256": "226aa50b1ad4fde917ff350ac67501d4b82ec022198c59298fee1991f1dd3cc4",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/80122f4515fede7f187a894dcede3cc6/?hdus=0",
+      "primaryFilename": "DEC18B_20190130_93c6f29-r-20190131T003924_ci",
+      "observationType": "illumcor",
+      "archiveFilename": "c4d_190131_003924_ici_r_v1.fits.fz",
+      "originalFilename": "DECam_00818018.fits.fz"
+    },
+    {
+      "archiveMd5": "76000b04c0edff07053f36685c02f100",
+      "file": "76000b04c0edff07053f36685c02f100-primary.fits",
+      "sha256": "b6da3fd59931640ebac0e9760a66e21d98cef69ccf46b8c4ab376e4826d960a6",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/76000b04c0edff07053f36685c02f100/?hdus=0",
+      "primaryFilename": "DECALS_201309_8b104ca-r-20130902T052018_ci",
+      "observationType": "illumcor",
+      "archiveFilename": "c4d_130902_052018_ici_r_a1.fits.fz",
+      "originalFilename": "DECam_00229663.fits.fz"
+    },
+    {
+      "archiveMd5": "ef56658221c10bba946b45f87b6a3282",
+      "file": "ef56658221c10bba946b45f87b6a3282-primary.fits",
+      "sha256": "7f565133ad7839a0252bb7dff794c3652def96d6eb2aa7cf13b32343b559c465",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/ef56658221c10bba946b45f87b6a3282/?hdus=0",
+      "primaryFilename": "DEC13B_20130830_87efe1f-r-20130831T000916_ci",
+      "observationType": "illumcor",
+      "archiveFilename": "c4d_130831_000916_ici_r_v1.fits.fz",
+      "originalFilename": "DECam_00229046.fits.fz"
+    },
+    {
+      "archiveMd5": "2ee004ce1e0964b08ed02a3b8af5d171",
+      "file": "2ee004ce1e0964b08ed02a3b8af5d171-primary.fits",
+      "sha256": "d87416d59c898f925d081a36c6ea7c8cb90480c05a39475638490044bcf7b9ab",
+      "source": "https://astroarchive.noirlab.edu/api/retrieve/2ee004ce1e0964b08ed02a3b8af5d171/?hdus=0",
+      "primaryFilename": "STARFLAT_20130829_94a2c53-rP_ci",
+      "observationType": "phot flat",
+      "archiveFilename": "c4d_130830_005510_pci_r_v1.fits.fz",
+      "originalFilename": "c4d_130830_005510_pci_r_v1.fits.fz"
+    }
+  ],
+  "exact": {
+    "2018-BIASFIL": [
+      {
+        "archiveMd5": "c98510a20030bd09157b9a3bbf09387f",
+        "file": "c98510a20030bd09157b9a3bbf09387f-primary.fits",
+        "sha256": "57538063c0ef931bd5b792cb3341837541f5b9fcb2caecc9a2fc0aabcdf8446f",
+        "source": "https://astroarchive.noirlab.edu/api/retrieve/c98510a20030bd09157b9a3bbf09387f/?hdus=0",
+        "primaryFilename": "DEC18A_20180305_9108e59-58182Z_ci",
+        "observationType": "zero",
+        "archiveFilename": "c4d_180305_192022_zci_v1.fits.fz",
+        "originalFilename": "DECam_00727252.fits.fz"
+      }
+    ],
+    "2018-FLATFIL": [
+      {
+        "archiveMd5": "8af14441bf1c96405b78a298a11ce45a",
+        "file": "8af14441bf1c96405b78a298a11ce45a-primary.fits",
+        "sha256": "56b2cbd86719159d1702e40064071605c63ac522298cedf8789f7ef9c6fe3ca8",
+        "source": "https://astroarchive.noirlab.edu/api/retrieve/8af14441bf1c96405b78a298a11ce45a/?hdus=0",
+        "primaryFilename": "DEC18A_20180305_9108e59-58182rF_ci",
+        "observationType": "zero",
+        "archiveFilename": "c4d_180305_194852_zci_v1.fits.fz",
+        "originalFilename": "DECam_00727286.fits.fz"
+      }
+    ],
+    "2018-STARFIL": [],
+    "2018-ILLUMCOR": [],
+    "2019-BIASFIL": [
+      {
+        "archiveMd5": "0a63a8b44bec02992effc87773515e9c",
+        "file": "0a63a8b44bec02992effc87773515e9c-primary.fits",
+        "sha256": "492ae1331404352919a6ba1ef9c486b0a0af09240014e4263155892822fc1fe6",
+        "source": "https://astroarchive.noirlab.edu/api/retrieve/0a63a8b44bec02992effc87773515e9c/?hdus=0",
+        "primaryFilename": "DEC18B_20190130_93c4df2-58518Z_ci",
+        "observationType": "zero",
+        "archiveFilename": "c4d_190204_192621_zci_v1.fits.fz",
+        "originalFilename": "DECam_00819630.fits.fz"
+      }
+    ],
+    "2019-FLATFIL": [
+      {
+        "archiveMd5": "0f64872a847c0a5fb8628965306b6e23",
+        "file": "0f64872a847c0a5fb8628965306b6e23-primary.fits",
+        "sha256": "013a32b6501b644e2990cd2aca536159bb66bbced0ed5356794daaa23bdc4834",
+        "source": "https://astroarchive.noirlab.edu/api/retrieve/0f64872a847c0a5fb8628965306b6e23/?hdus=0",
+        "primaryFilename": "DEC18B_20190130_93c4df2-58518rF_ci",
+        "observationType": "dome flat",
+        "archiveFilename": "c4d_190204_200802_fci_r_v1.fits.fz",
+        "originalFilename": "DECam_00819696.fits.fz"
+      }
+    ],
+    "2019-STARFIL": [],
+    "2019-ILLUMCOR": []
+  },
+  "illuminationPrefixOnly": {
+    "2018-ILLUMCOR": [
+      {
+        "archiveMd5": "f18e7d702a4f8752f7cf552eb8daf094",
+        "file": "f18e7d702a4f8752f7cf552eb8daf094-primary.fits",
+        "sha256": "bb837fb1586560766fa4502998b7ee8994a9e10f6294992b1ed769037d7001c3",
+        "source": "https://astroarchive.noirlab.edu/api/retrieve/f18e7d702a4f8752f7cf552eb8daf094/?hdus=0",
+        "primaryFilename": "DES18A_20180217_90e6a83-r-20180218T004115_ci",
+        "observationType": "illumcor",
+        "archiveFilename": "c4d_180218_004115_ici_r_v1.fits.fz",
+        "originalFilename": "DECam_00722576.fits.fz"
+      }
+    ],
+    "2019-ILLUMCOR": []
+  },
+  "scientificClosures": 0,
+  "pixInsightStarted": false
+}

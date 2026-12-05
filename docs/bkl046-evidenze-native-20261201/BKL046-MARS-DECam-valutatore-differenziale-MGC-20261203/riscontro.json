@@ -1,0 +1,137 @@
+{
+  "schema": "BKL046_DECAM_MGC_DIFFERENTIAL_XISF_EVALUATOR_FIXTURE_V1",
+  "fixedInputsManifestSha256": "052d7a2a54a21192ad39914932580b22ee7863e4544b58707e3ee12a4fee548f",
+  "results": {
+    "expected": {
+      "models": {
+        "original": {
+          "sha256": "163f94968cabb74925d6096307d651fdae7712cbd1e444cf3841603997c7225c",
+          "samples": 8376324,
+          "wcsMaximumOffsetArcsec": 0.0
+        },
+        "gradientOnly": {
+          "sha256": "ed1c248b6c1b2eca7e08c4fb6b2f8e1f8b7717e06272a87b773db54c98846ff4",
+          "samples": 8376324,
+          "wcsMaximumOffsetArcsec": 0.0
+        },
+        "gradientAndSources": {
+          "sha256": "ed1c248b6c1b2eca7e08c4fb6b2f8e1f8b7717e06272a87b773db54c98846ff4",
+          "samples": 8376324,
+          "wcsMaximumOffsetArcsec": 0.0
+        }
+      },
+      "background": {
+        "offsetError": 79.9999999986554,
+        "projectionGain": 0.9999999999941757,
+        "relativeSpatialRmsError": 1.1790329642236731e-08
+      },
+      "sources": [
+        {
+          "sigmaPixels": 4,
+          "injectedAmplitude": 500.00000286827714,
+          "recoveredAmplitude": 500.00000286827714,
+          "recoveryRatio": 1.0
+        },
+        {
+          "sigmaPixels": 192,
+          "injectedAmplitude": 299.9999999972219,
+          "recoveredAmplitude": 299.9999999972219,
+          "recoveryRatio": 1.0
+        }
+      ]
+    },
+    "leaked": {
+      "models": {
+        "original": {
+          "sha256": "163f94968cabb74925d6096307d651fdae7712cbd1e444cf3841603997c7225c",
+          "samples": 8376324,
+          "wcsMaximumOffsetArcsec": 0.0
+        },
+        "gradientOnly": {
+          "sha256": "ed1c248b6c1b2eca7e08c4fb6b2f8e1f8b7717e06272a87b773db54c98846ff4",
+          "samples": 8376324,
+          "wcsMaximumOffsetArcsec": 0.0
+        },
+        "gradientAndSources": {
+          "sha256": "a1df0b793de3f45f3b4c33003a3ef4d848ce6705a0bd0fcea235260395a9ebf2",
+          "samples": 8376324,
+          "wcsMaximumOffsetArcsec": 0.0
+        }
+      },
+      "background": {
+        "offsetError": 79.9999999986554,
+        "projectionGain": 0.9999999999941757,
+        "relativeSpatialRmsError": 1.1790329642236731e-08
+      },
+      "sources": [
+        {
+          "sigmaPixels": 4,
+          "injectedAmplitude": 500.00000286827714,
+          "recoveredAmplitude": 325.000001109611,
+          "recoveryRatio": 0.6499999984904618
+        },
+        {
+          "sigmaPixels": 192,
+          "injectedAmplitude": 299.9999999972219,
+          "recoveredAmplitude": 194.99999998087887,
+          "recoveryRatio": 0.6499999999422821
+        }
+      ]
+    },
+    "flat": {
+      "models": {
+        "original": {
+          "sha256": "163f94968cabb74925d6096307d651fdae7712cbd1e444cf3841603997c7225c",
+          "samples": 8376324,
+          "wcsMaximumOffsetArcsec": 0.0
+        },
+        "gradientOnly": {
+          "sha256": "163f94968cabb74925d6096307d651fdae7712cbd1e444cf3841603997c7225c",
+          "samples": 8376324,
+          "wcsMaximumOffsetArcsec": 0.0
+        },
+        "gradientAndSources": {
+          "sha256": "163f94968cabb74925d6096307d651fdae7712cbd1e444cf3841603997c7225c",
+          "samples": 8376324,
+          "wcsMaximumOffsetArcsec": 0.0
+        }
+      },
+      "background": {
+        "offsetError": -50.036665850178245,
+        "projectionGain": 0.0,
+        "relativeSpatialRmsError": 1.0
+      },
+      "sources": [
+        {
+          "sigmaPixels": 4,
+          "injectedAmplitude": 500.00000286827714,
+          "recoveredAmplitude": 500.00000286827714,
+          "recoveryRatio": 1.0
+        },
+        {
+          "sigmaPixels": 192,
+          "injectedAmplitude": 299.9999999972219,
+          "recoveredAmplitude": 299.9999999972219,
+          "recoveryRatio": 1.0
+        }
+      ]
+    }
+  },
+  "refusals": [
+    {
+      "case": "wrongModelPin",
+      "error": "DIFFERENTIAL_MODEL_PIN:gradientOnly"
+    },
+    {
+      "case": "shiftedWcsWithValidPin",
+      "error": "DIFFERENTIAL_MODEL_WCS_DRIFT"
+    },
+    {
+      "case": "missingArm",
+      "error": "DIFFERENTIAL_ARM_SET"
+    }
+  ],
+  "modelProvenance": "synthetic uncompressed XISF",
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

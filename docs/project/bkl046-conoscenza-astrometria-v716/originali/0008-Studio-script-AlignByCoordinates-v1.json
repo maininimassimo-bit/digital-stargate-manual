@@ -1,0 +1,82 @@
+{
+  "date": "2026-10-13",
+  "installedBuild": 1706,
+  "status": "FULL_MAIN_ENGINE_DIALOG_SOURCE_READ_SELECTED_CONTROLLED_AND_NATIVE_CONTRACTS",
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+  "sources": [
+    {
+      "path": "src/scripts/AlignByCoordinates/AlignByCoordinates.js",
+      "sha256": "4502eca70a685881ae322a4e38188fd618965e8a75e03771840e2f2b5e54dff8"
+    },
+    {
+      "path": "src/scripts/AlignByCoordinates/AlignByCoordinatesEngine.js",
+      "sha256": "f267b00b69c7f6d9d468051e59b12e2b523ae331780e67d90434c1ad5150ee6b"
+    },
+    {
+      "path": "src/scripts/AlignByCoordinates/AlignByCoordinatesDialog.js",
+      "sha256": "ae7ebbb099bd987bb98e1a5cd5a86176da90b9bd6c5a0f3989a6dc0de1cd5416"
+    },
+    {
+      "path": "include/pjsr/astrometry/ImageReprojection.js",
+      "sha256": "98d2a7f3316d16e64f92eeedabd637d7bfcf5e338559a464c7224c97f2beda6e"
+    }
+  ],
+  "dependencyCoverage": {
+    "ImageReprojection.js": "FULL_SOURCE_READ",
+    "AstrometricMetadata.js": "PARTIAL: lines1-140,531-1221,1601-1666,1881-1971 read; full file and transitive closure not fully reviewed",
+    "PersistentObject.js": "Full reading and scoped previous FFTRegistration persistence evidence; no new real-settings writes",
+    "ViewSelectionDialog.js": "NOT_REVIEWED_IN_THIS_INCREMENT"
+  },
+  "verification": "Verifica-AlignByCoordinates-v1.json",
+  "archive": "Prove-AlignByCoordinates-v1.zip",
+  "findings": [
+    {
+      "scope": "CONTROLLED_ENGINE",
+      "finding": "saveAs false is ignored and completion is logged; thrown open occurs before try and bypasses Continue; an empty open result is caught and processing continues."
+    },
+    {
+      "scope": "CONTROLLED_ENGINE",
+      "finding": "Reference ExtractMetadata throw omits explicit close; only first of multiple opened reference images is closed. Batch warp failure closes owned source; Abort also executes finally. OS handle lifetime not measured."
+    },
+    {
+      "scope": "CONTROLLED_ENGINE",
+      "finding": "Live batch window may have its astrometric solution regenerated; it is not closed. Active branch does not regenerate. Empty suffix with overwrite computes the input path; no actual collision write executed."
+    },
+    {
+      "scope": "SOURCE_DIALOG",
+      "finding": "GUI trims text and checks reference/active-window/nonempty targets; add-files/views permits duplicates. Reset removes SETTINGS_MODULE. View-target path bypasses these GUI checks. Main enables console abort and saves parameters without restoring prior state."
+    },
+    {
+      "scope": "CONTROLLED_BOUNDS",
+      "finding": "Original reprojectedBounds uses at most101x101 samples; constructed smooth coordinate map has a point at1099 outside computed x1=1000. All-invalid maps retain extreme sentinels. This is not a physical calibrated WCS counterexample."
+    },
+    {
+      "scope": "NATIVE_IDENTITY_ONLY",
+      "finding": "64x64 Float64 RGBA ramp becomes Float32 RGBA. Source samples unchanged; source interpolation changes0 to1. Inner56x56 exactly matches independent Float32 rounding.58 zero samples per channel lie on x=0 or y=0. Three WCS round-trip errors below3e-11 pixel. Exact boundary failure mechanism not established."
+    },
+    {
+      "scope": "NATIVE_METADATA",
+      "finding": "Tested custom FITS marker survives; custom source property does not. Output and reopened XISF have native astrometric solution. Other metadata, ICC and History inheritance not audited."
+    },
+    {
+      "scope": "NATIVE_METADATA",
+      "finding": "ResizeLinearMetadata produces68x67 for specified fractional rectangle and correct offset/inverse within3.6e-15, but resolution stays null; LinearMetadata computes.001. Projection object shared. Full undistortion not tested."
+    },
+    {
+      "scope": "NATIVE_METADATA_DEPENDENCY",
+      "finding": "SaveProperties removes standard AstrometricSolution:StudySentinel but leaves PCL:AstrometricSolution:StudySentinel. Source removal predicate repeats standard prefix; actual stale physical legacy solution conflicts not demonstrated."
+    },
+    {
+      "scope": "SOURCE_DEPENDENCY",
+      "finding": "SaveKeywords invokes UpdateWCSKeywords without generate=true; standard WCS keywords removed while solution is stored in properties. Not evidence that WCS is absent from saved XISF."
+    }
+  ],
+  "limits": [
+    "No stellar catalog fit, geometric distortion calibration, photometric flux/PSF conservation campaign, noise covariance, multiple projections or seven-family science validation.",
+    "Native fixture is one positive smooth ramp and identity; border outcome must not be generalized to all transformations/kernels.",
+    "Node doubles test exact installed engine JavaScript but do not establish native file failure behavior or GUI behavior.",
+    "Read/inventoried source and dependency hashes do not imply full dependency review or correctness."
+  ]
+}

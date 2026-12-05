@@ -1,0 +1,7 @@
+# BKL-046 MARS · Verifica delle ricevute storiche del servizio
+
+Su DSG-Shared, un inventario amministrativo in sola lettura ha letto i due record protetti nella directory di transizione. I byte coincidono con il dispatch e la ricevuta terminale storici v493. Il controllo precedente usava gli schemi della sonda iniziale, mentre i due file appartengono agli schemi della ripresa successiva. Entrambi sono associati alla prenotazione 4cbfc473-7bd6-4314-a58c-92728127a9e8, già archiviata con disposizione amministrativa.
+
+L'intento e il risultato della sonda sono presenti nella directory conservata dopo il deployment. Il risultato coincide per byte con l'archivio v493 su H:. Il verificatore v495 ricalcola il disegno revisionato, verifica i collegamenti dalla ricezione al rapporto e osserva che la sonda operò nella sessione 0. Le due verifiche hanno prodotto rapporti identici. Le prove negative respingono il boot difforme, la sostituzione con la prenotazione corrente e tre manomissioni dei record.
+
+La prenotazione v12 fe07f35f-ab77-430a-87b7-a529f2187768 resta trattenuta e il servizio è fermo. La ricevuta storica chiarisce la provenienza dei due record. Per il recupero attuale servono ancora un'attestazione dell'emittente riferita all'operazione corrente, le revisioni e i mandati previsti. Il controllo ha lasciato intatti registro, servizio e finestra PixInsight.

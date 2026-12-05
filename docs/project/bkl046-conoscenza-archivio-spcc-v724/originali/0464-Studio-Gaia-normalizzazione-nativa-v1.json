@@ -1,0 +1,65 @@
+{
+  "status": "PASS_NATIVE_GAIA_NORMALIZATION_SCOPED_REPLAY",
+  "inputs": [
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-gaia-normalized-pair-20261014-v1\\receipt.json",
+      "sha256": "3fb2c63de2d18fb5d6487630df2ba38ae737521c5426d76989404b425ab89850"
+    },
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-gaia-dr3sp-energy-query-20261014-v1\\receipt.json",
+      "sha256": "724a8ce973e5d63914349fd2098be4fa2a1acf38ba55de302ae73d2fa7b7362c"
+    },
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-gaia-dr3sp-spectral-query-20261014-v1\\receipt.json",
+      "sha256": "670f878b847dcd7561c5a9b41215a20e02f608a3291fed2e6c9e6f5bf812e8e0"
+    },
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Protocollo-Gaia-normalizzazione-v1.json",
+      "sha256": "51cd6b7af34247bf144b76df5082f659ad88f189671704462d8f940caaa17d67"
+    }
+  ],
+  "metrics": [
+    {
+      "photonFluxUnits": false,
+      "sourceIndex": 0,
+      "samples": 343,
+      "maxAbsolutePredictionError": 9.891699015440736e-08,
+      "outputMin": 0.0,
+      "outputMax": 1.0
+    },
+    {
+      "photonFluxUnits": false,
+      "sourceIndex": 1,
+      "samples": 343,
+      "maxAbsolutePredictionError": 7.411020697123405e-08,
+      "outputMin": 0.0,
+      "outputMax": 1.0
+    },
+    {
+      "photonFluxUnits": true,
+      "sourceIndex": 0,
+      "samples": 343,
+      "maxAbsolutePredictionError": 2.974559776269814e-08,
+      "outputMin": 0.02272217720746994,
+      "outputMax": 1.0
+    },
+    {
+      "photonFluxUnits": true,
+      "sourceIndex": 1,
+      "samples": 343,
+      "maxAbsolutePredictionError": 2.9530374812125615e-08,
+      "outputMin": 0.21661685407161713,
+      "outputMax": 1.0
+    }
+  ],
+  "nativeQueries": 2,
+  "sourceCount": 2,
+  "absoluteFluxValidated": false,
+  "binarySourceIdentityProven": false,
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "limits": [
+    "Two matched catalog sources only.",
+    "Tests normalization semantics, not absolute irradiance or catalog scientific accuracy."
+  ]
+}

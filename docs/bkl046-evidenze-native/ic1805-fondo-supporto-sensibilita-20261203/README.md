@@ -1,0 +1,7 @@
+# BKL-046 · IC1805, sensibilità al supporto delle maschere del fondo
+
+Il replay riproduce byte per byte il protocollo congelato a 12 celle minime di addestramento e verifica per ripartizione. La variante diagnostica usa una soglia di 6 celle con le stesse pose, profili, maschere e ripartizioni. I risultati già valutabili coincidono. Soltanto il profilo largo nell'angolo al 5% del picco diventa valutabile. Ha 111 celle utilizzabili complessive e soltanto 6 e 8 celle nei due bordi meno coperti. [Supporto congelato](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/659)
+
+Sulle 72 coppie per quella geometria, offset e piano restano entro la tolleranza del 5% su flusso e forma in entrambe le direzioni. I massimi errori assoluti sul flusso sono 0,61% e 2,79%, rispettivamente. Il profilo largo centrale e il profilo largo sul bordo restano senza supporto sufficiente. La maschera conosce il profilo iniettato e le coppie riusano pose. Il risultato è circoscritto alla geometria diagnostica, senza qualificare la soglia per l'uso operativo.
+
+Per riprodurre usare verifica.py con il dossier originale, la directory della prova posizione, la directory DLL Visual C++ inclusa nel runtime e una nuova directory di lavoro e di output. La directory DLL usata nel replay è dependencies/native/poppler/Library/bin del runtime installato. Due esecuzioni hanno prodotto rapporti identici. Il rapporto dettagliato resta su H: con SHA-256 7c1cae3a90da7396574cb04fa48f8bb773558edd3989951a4ff0c898de65924d. Nessuna prova PixInsight.

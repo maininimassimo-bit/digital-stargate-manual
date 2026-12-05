@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-13",
+  "status": "WCSKEYWORDS_COMPLETE_CLASS_AND_METADATA_CONSTRUCTOR_SELECTED_SOURCE_READ_NATIVE_AND_FULL_METADATA_PENDING",
+  "source": {
+    "relativePath": "include/pjsr/astrometry/AstrometricMetadata.js",
+    "sha256": "f17828e28adae24179a942a33c3b539aee9e3143f4f921e6ac1ee62287324c06",
+    "lineCount": 2228,
+    "fullFileRead": false
+  },
+  "reviewedLines": [
+    [
+      1,
+      695
+    ]
+  ],
+  "completeSelectedClassLines": [
+    46,
+    533
+  ],
+  "findings": [
+    "Source defines WCS_MIN_CATALOG_STARS4,max100000,DDMThinPlateSpline default andmaxSplinePoints4000;prior wrapperfixture externalconstant100/7 wasdeclaredcontrolled,not theseinstalledvalues.",
+    "WCSKeywords.Read prefersstandardXISF astrometric solution properties overlegacy;FITS fallback onlypopulates missingvalues forselectedkeywords.",
+    "Source coordinate scalar RA/DEC degrees;complexRA hh:mm:ss converted15x. Start/end dates convertedJulian.",
+    "Withstartandend/exposure,WCSKeywords derivesobservation midpoint;withnoend/exposure usesstart,withnostart nulls end/observation. Endbeforestart isreordered.",
+    "ExtractDate usescomponentregex andcalendarTimeToJD;timezone suffix/domain semantics remain native testcase requirements.",
+    "AstrometricMetadata constructorcreatespersistent parameters;ExtractMetadata readsWCS andsetsstart/end/observation,geometry andtopocentric flags whenbothsitecoordsnonnull,includingnumericzero. This differs fromselectedcatalognewPosition truthiness gate andneeds native connection verification."
+  ],
+  "limitations": [
+    "Only1..695 of2228 read;fullAstrometricMetadata/projection/spline/dependency closure notvalidated.",
+    "No actualWCSKeyword class native tests orpositiveImageSolver solution performed bythis reading.",
+    "Midpoint/sourceprecedence areimplementationobservations,not physicaltimestamptruth orastrometricaccuracy."
+  ],
+  "knowledgeConsolidationPending": true,
+  "activatedInPortal": false
+}

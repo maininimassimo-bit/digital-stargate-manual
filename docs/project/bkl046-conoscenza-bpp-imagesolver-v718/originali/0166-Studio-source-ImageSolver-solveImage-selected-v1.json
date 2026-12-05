@@ -1,0 +1,33 @@
+{
+  "date": "2026-10-13",
+  "status": "SELECTED_COMPLETE_SOLVEIMAGE_METHOD_READ_NATIVE_EARLY_GATE_AND_FULL_ASTROMETRY_PENDING",
+  "source": {
+    "relativePath": "src/scripts/ImageSolver/ImageSolverEngine.js",
+    "sha256": "9ec0c2e0a25f7a04dcaddd347eff58b9fc711d3df5d6b012406ccba9e283b7e0",
+    "lineCount": 1692,
+    "fullFileRead": false
+  },
+  "reviewedLines": [
+    [
+      1319,
+      1692
+    ]
+  ],
+  "methodLines": [
+    1331,
+    1676
+  ],
+  "findings": [
+    "Method has void success andpropagates failures;finally closes auxiliary grayscale window andclears starTree. This supports wrapper source contract butdoesnot prove fullruntime behavior.",
+    "Native StarDetector call occurs before any catalog selection;fewer than6 detected stars throws immediately. Later PSF/conflict gate also requires6.",
+    "Automatic magnitude branch can query localGaia/XPSD after detection/PSF gates;future tests mustkeep catalog boundaries explicit.",
+    "Successful path mutates target window keywords/properties andregenerates astrometric solution;distortion model/control-image branches maywrite files/open dialog. Mustuse owned synthetic inputs.",
+    "PSF.signal isused as detected-star flux field;physical interpretation andastrometric effects require connection to prior PSF restrictions."
+  ],
+  "limitations": [
+    "Only recorded method/end sections read;engine constructor,initialAlignment,matchStars,optimizeSolution anddependencies notread orvalidated here.",
+    "No actual ImageSolver library execution orscientific astrometric accuracy established by reading."
+  ],
+  "knowledgeConsolidationPending": true,
+  "activatedInPortal": false
+}

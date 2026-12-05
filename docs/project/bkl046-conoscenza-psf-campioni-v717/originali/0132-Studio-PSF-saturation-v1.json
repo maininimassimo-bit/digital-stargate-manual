@@ -1,0 +1,101 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_IDEAL_DETECTOR_SATURATION_DIAGNOSTIC",
+  "findings": [
+    "One pixel-integrated elliptical Gaussian source,10000electrons,three ideal full-well limits1000/500/250electrons. Charge cap precedes gain/bias/storage. Independent quadrature verifies expectation;no noise or real detector calibration.",
+    "Full-well500 clips3pixels and loses315.0974source electrons(3.151%). Both Auto/Gaussian return valid Gaussian fits with native flux9973.5086electrons despite retained source9684.9026. Near-original reported flux is not evidence of recovered charge. Fitted widths increase versus unsaturated control.",
+    "Full-well250 clips21pixels and loses3616.371electrons(36.164%). Detector returns no source;two empty fit-list invocations retained as missing measurements,not successful fits.",
+    "All stored maxima are below0.015 and no pixel reaches1,including saturated acquisitions. Storage-scale clipping tests cannot establish absence of detector saturation.",
+    "Six fit invocations(4withsource,2empty),19technical checks and exact archive replay. No new independent noise fields,scientific acceptance or recovery operation."
+  ],
+  "metrics": [
+    {
+      "case": "well1000",
+      "fullWellElectrons": 1000,
+      "acquisitionClippedPixels": 0,
+      "lostSourceElectrons": 0.0,
+      "retainedSourceElectrons": 10000.0,
+      "storedMaximum": 0.01426392419734535,
+      "storedPixelsAtOrAboveOne": 0,
+      "detected": 1,
+      "fits": [
+        {
+          "mode": "Auto",
+          "valid": true,
+          "function": "Gaussian",
+          "fwhmX": 5.692552567103672,
+          "fwhmY": 2.9077945808154273,
+          "nativeFluxElectrons": 10001.398293107677,
+          "nativeSignalElectrons": 9754.008750434914,
+          "nativeMad": 5.46517443995694e-08
+        },
+        {
+          "mode": "Gaussian",
+          "valid": true,
+          "function": "Gaussian",
+          "fwhmX": 5.692552567103672,
+          "fwhmY": 2.9077945808154273,
+          "nativeFluxElectrons": 10001.398293107677,
+          "nativeSignalElectrons": 9754.008750434914,
+          "nativeMad": 5.46517443995694e-08
+        }
+      ]
+    },
+    {
+      "case": "well500",
+      "fullWellElectrons": 500,
+      "acquisitionClippedPixels": 3,
+      "lostSourceElectrons": 315.09742623084617,
+      "retainedSourceElectrons": 9684.902573769155,
+      "storedMaximum": 0.012898959843340708,
+      "storedPixelsAtOrAboveOne": 0,
+      "detected": 1,
+      "fits": [
+        {
+          "mode": "Auto",
+          "valid": true,
+          "function": "Gaussian",
+          "fwhmX": 5.98425040470442,
+          "fwhmY": 3.0869960031641535,
+          "nativeFluxElectrons": 9973.508643913354,
+          "nativeSignalElectrons": 9558.370840877762,
+          "nativeMad": 1.3726952224635568e-05
+        },
+        {
+          "mode": "Gaussian",
+          "valid": true,
+          "function": "Gaussian",
+          "fwhmX": 5.98425040470442,
+          "fwhmY": 3.0869960031641535,
+          "nativeFluxElectrons": 9973.508643913354,
+          "nativeSignalElectrons": 9558.370840877762,
+          "nativeMad": 1.3726952224635568e-05
+        }
+      ]
+    },
+    {
+      "case": "well250",
+      "fullWellElectrons": 250,
+      "acquisitionClippedPixels": 21,
+      "lostSourceElectrons": 3616.3709801965606,
+      "retainedSourceElectrons": 6383.62901980344,
+      "storedMaximum": 0.010355789527224638,
+      "storedPixelsAtOrAboveOne": 0,
+      "detected": 0,
+      "fits": []
+    }
+  ],
+  "limitations": [
+    "Ideal noiseless hard full-well charge cap,one elliptical Gaussian;not a calibrated physical detector model or recovery experiment.",
+    "Six invocations include calls on empty source lists;validity flags are not scientific acceptance.",
+    "Near-correct native flux after clipping can arise from estimator/background behavior;it does not demonstrate reconstruction of missing charge.",
+    "No generic clipping threshold inferred from normalized pixel values;acquisition calibration/provenance required."
+  ],
+  "verification": {
+    "file": "Verifica-PSF-saturation-v1.json",
+    "sha256": "621c7f5acc87f6601479087c6dcf2a2f27e8de7068727c53648910714d556dd4"
+  },
+  "archive": "Prove-PSF-saturation-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

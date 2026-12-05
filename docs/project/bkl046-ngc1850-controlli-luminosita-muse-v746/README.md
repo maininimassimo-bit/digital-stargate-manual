@@ -1,0 +1,7 @@
+# BKL-046 — NGC 1850, fattibilità dei controlli MUSE a luminosità simile
+
+La ricerca estende la selezione v688 a tutte le 4.700 righe del catalogo Gaia archiviato. Mantiene la fascia di distanza 2,4–36″, l'isolamento minimo di 1,35″ da vicine fino a due magnitudini più deboli e l'esclusione delle stelle usate per il fit astrometrico. Nei tre ritagli di continuo v686 applica le traslazioni già verificate e richiede 25 pixel finiti centrali e un picco entro 0,20″. Il colore non entra nella selezione. [Protocollo](protocollo.json)
+
+Entro una magnitudine dalla sorgente 617 ci sono 211 candidati nel raggio fissato. Di questi, 86 superano isolamento ed esclusione dal fit. Nessuno ha copertura e associazione in tutte le visite. Entro mezza magnitudine, 104 candidati passano il filtro iniziale. Tra quelli isolati ed estranei al fit, cinque superano il controllo in una visita e uno in due. Nessuno dei candidati isolati ha una finestra di cinque per cinque pixel completamente finita in tutte e tre le visite. [Copertura per sorgente e visita](riscontro.json)
+
+La ricerca misura il supporto dei ritagli continui a 517–519 nm. Il risultato non riguarda altri campi, altri prodotti ESO o spettri a banda intera. Le stelle più luminose di v745 restano un confronto descrittivo. La calibrazione della variabilità a luminosità comparabile richiede nuova copertura osservativa. Due esecuzioni hanno prodotto lo stesso JSON. Nessuna prova PixInsight è stata avviata. [Confronto v745](../bkl046-ngc1850-controlli-colore-muse-v745/README.md)

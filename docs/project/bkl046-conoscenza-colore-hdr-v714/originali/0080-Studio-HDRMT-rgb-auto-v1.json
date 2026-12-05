@@ -1,0 +1,333 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_AUTOMATIC_MIDTONES_RGB_INTERACTION",
+  "verification": {
+    "file": "Verifica-HDRMT-rgb-auto-v1.json",
+    "sha256": "37ccd2e4e3025dcd0986a6e15e58f17c4e14e3523acf2358dd265bda89e606f3"
+  },
+  "findings": [
+    "Five RGB Float64 cases repeat prior1:0.7:0.4 profile with automatic midtones. Inputs match parent exactly and parent files match archived hashes. All calls execute; finite products save/reopen exactly.",
+    "Intensity mode recovers all three input channel medians to about1.5e-15, yet channel sample-sum ratios are1.10668/1.22253/1.51215 and maximum selected ratio error0.58217.",
+    "Intensity geometric HSI hue remains within2.55e-14 degrees on measured pixels. Hue preservation does not imply saturation or RGB signal-ratio preservation.",
+    "Direct and lightness modes do not recover each RGB median exactly in this fixture. Geometric hue and ratio changes remain mode-dependent.",
+    "PreserveHue off/on outputs remain bitwise equal in intensity/lightness for this case. Direct-mode toggle, varied colors and broader interactions still require tests."
+  ],
+  "analysis": {
+    "checkCount": 20,
+    "checks": [
+      {
+        "id": "direct_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "direct_fixture_color_and_profile",
+        "pass": true
+      },
+      {
+        "id": "direct_finite_output",
+        "pass": true
+      },
+      {
+        "id": "intensity_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "intensity_fixture_color_and_profile",
+        "pass": true
+      },
+      {
+        "id": "intensity_finite_output",
+        "pass": true
+      },
+      {
+        "id": "intensity_hue_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "intensity_hue_fixture_color_and_profile",
+        "pass": true
+      },
+      {
+        "id": "intensity_hue_finite_output",
+        "pass": true
+      },
+      {
+        "id": "lightness_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "lightness_fixture_color_and_profile",
+        "pass": true
+      },
+      {
+        "id": "lightness_finite_output",
+        "pass": true
+      },
+      {
+        "id": "lightness_hue_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "lightness_hue_fixture_color_and_profile",
+        "pass": true
+      },
+      {
+        "id": "lightness_hue_finite_output",
+        "pass": true
+      },
+      {
+        "id": "direct_input_matches_no_midtones",
+        "pass": true
+      },
+      {
+        "id": "intensity_input_matches_no_midtones",
+        "pass": true
+      },
+      {
+        "id": "intensity_hue_input_matches_no_midtones",
+        "pass": true
+      },
+      {
+        "id": "lightness_input_matches_no_midtones",
+        "pass": true
+      },
+      {
+        "id": "lightness_hue_input_matches_no_midtones",
+        "pass": true
+      }
+    ],
+    "metrics": [
+      {
+        "id": "direct",
+        "measuredPixels": 16368,
+        "excludedDarkPixels": 16,
+        "greenRedRatioRange": [
+          0.7025153505795221,
+          1904.4395591481748
+        ],
+        "blueRedRatioRange": [
+          0.38931383081688853,
+          2094.207731644413
+        ],
+        "maxAbsRatioErrorFromInput": 2093.807731644413,
+        "maxCircularHueErrorDegrees": 154.7746507814782,
+        "hsiSaturationRange": [
+          0.07392377622418977,
+          0.9992499338611917
+        ],
+        "outputRange": [
+          0.0,
+          0.9964163867511329
+        ],
+        "sampleSumRatioPerChannel": [
+          1.1575442360594093,
+          1.3639910853821382,
+          1.5267170753239554
+        ]
+      },
+      {
+        "id": "intensity",
+        "measuredPixels": 16380,
+        "excludedDarkPixels": 4,
+        "greenRedRatioRange": [
+          0.6999999999999997,
+          0.9910844705551216
+        ],
+        "blueRedRatioRange": [
+          0.3999999999999998,
+          0.9821689411102432
+        ],
+        "maxAbsRatioErrorFromInput": 0.5821689411102432,
+        "maxCircularHueErrorDegrees": 2.5444437451708134e-14,
+        "hsiSaturationRange": [
+          0.008995731150831854,
+          0.4285714285714288
+        ],
+        "outputRange": [
+          2.0500932835676415e-16,
+          0.9907148891138188
+        ],
+        "sampleSumRatioPerChannel": [
+          1.1066830967791539,
+          1.222530471039654,
+          1.512148906690904
+        ]
+      },
+      {
+        "id": "intensity_hue",
+        "measuredPixels": 16380,
+        "excludedDarkPixels": 4,
+        "greenRedRatioRange": [
+          0.6999999999999997,
+          0.9910844705551216
+        ],
+        "blueRedRatioRange": [
+          0.3999999999999998,
+          0.9821689411102432
+        ],
+        "maxAbsRatioErrorFromInput": 0.5821689411102432,
+        "maxCircularHueErrorDegrees": 2.5444437451708134e-14,
+        "hsiSaturationRange": [
+          0.008995731150831854,
+          0.4285714285714288
+        ],
+        "outputRange": [
+          2.0500932835676415e-16,
+          0.9907148891138188
+        ],
+        "sampleSumRatioPerChannel": [
+          1.1066830967791539,
+          1.222530471039654,
+          1.512148906690904
+        ]
+      },
+      {
+        "id": "lightness",
+        "measuredPixels": 16384,
+        "excludedDarkPixels": 0,
+        "greenRedRatioRange": [
+          0.0,
+          0.9199939581049416
+        ],
+        "blueRedRatioRange": [
+          0.0,
+          0.671760535226485
+        ],
+        "maxAbsRatioErrorFromInput": 0.7,
+        "maxCircularHueErrorDegrees": 29.999999999999993,
+        "hsiSaturationRange": [
+          0.2224257309614911,
+          1.0
+        ],
+        "outputRange": [
+          0.0,
+          0.9999999999999999
+        ],
+        "sampleSumRatioPerChannel": [
+          1.1533455244040514,
+          1.1665694264377025,
+          1.3203031331936905
+        ]
+      },
+      {
+        "id": "lightness_hue",
+        "measuredPixels": 16384,
+        "excludedDarkPixels": 0,
+        "greenRedRatioRange": [
+          0.0,
+          0.9199939581049416
+        ],
+        "blueRedRatioRange": [
+          0.0,
+          0.671760535226485
+        ],
+        "maxAbsRatioErrorFromInput": 0.7,
+        "maxCircularHueErrorDegrees": 29.999999999999993,
+        "hsiSaturationRange": [
+          0.2224257309614911,
+          1.0
+        ],
+        "outputRange": [
+          0.0,
+          0.9999999999999999
+        ],
+        "sampleSumRatioPerChannel": [
+          1.1533455244040514,
+          1.1665694264377025,
+          1.3203031331936905
+        ]
+      }
+    ],
+    "scope": "Single-color paired automatic/no-midtones comparison; hue changes are geometric HSI observations, not physical color fidelity.",
+    "comparisons": [
+      {
+        "id": "direct",
+        "inputMedianPerChannel": [
+          0.021834793836199816,
+          0.01528435568533987,
+          0.008733917534479926
+        ],
+        "outputMedianPerChannel": [
+          0.026412575874868106,
+          0.018973181874540647,
+          0.011355786919098776
+        ],
+        "maxPixelChangeFromNoMidtones": 0.8070092567945703
+      },
+      {
+        "id": "intensity",
+        "inputMedianPerChannel": [
+          0.021834793836199816,
+          0.01528435568533987,
+          0.008733917534479926
+        ],
+        "outputMedianPerChannel": [
+          0.021834793836198373,
+          0.01528435568533886,
+          0.00873391753447935
+        ],
+        "maxPixelChangeFromNoMidtones": 0.7754662908565598
+      },
+      {
+        "id": "intensity_hue",
+        "inputMedianPerChannel": [
+          0.021834793836199816,
+          0.01528435568533987,
+          0.008733917534479926
+        ],
+        "outputMedianPerChannel": [
+          0.021834793836198373,
+          0.01528435568533886,
+          0.00873391753447935
+        ],
+        "maxPixelChangeFromNoMidtones": 0.7754662908565598
+      },
+      {
+        "id": "lightness",
+        "inputMedianPerChannel": [
+          0.021834793836199816,
+          0.01528435568533987,
+          0.008733917534479926
+        ],
+        "outputMedianPerChannel": [
+          0.022279686969241243,
+          0.015283857924831485,
+          0.009101548688660057
+        ],
+        "maxPixelChangeFromNoMidtones": 0.7306618029945572
+      },
+      {
+        "id": "lightness_hue",
+        "inputMedianPerChannel": [
+          0.021834793836199816,
+          0.01528435568533987,
+          0.008733917534479926
+        ],
+        "outputMedianPerChannel": [
+          0.022279686969241243,
+          0.015283857924831485,
+          0.009101548688660057
+        ],
+        "maxPixelChangeFromNoMidtones": 0.7306618029945572
+      }
+    ],
+    "hueToggleComparisons": {
+      "intensity": {
+        "exactlyEqual": true,
+        "maxPixelDifference": 0.0
+      },
+      "lightness": {
+        "exactlyEqual": true,
+        "maxPixelDifference": 0.0
+      }
+    }
+  },
+  "limitations": [
+    "One proportional color, default working-space environment and fixed wavelet settings only. No generalized hue-option effectiveness conclusion.",
+    "Ratio extrema exclude R<=1e-5 but can still emphasize dark-output differences; not a perceptual or scientific color error score.",
+    "No astronomical quality, physical flux, trained policy or operational acceptance established."
+  ],
+  "archive": "Prove-HDRMT-rgb-auto-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

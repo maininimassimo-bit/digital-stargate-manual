@@ -1,0 +1,7 @@
+# BKL-046 · Metadati PSF dei ritagli DeMCELS a 30 Doradus
+
+La query SIA sull’area di studio restituisce 15 prodotti. Fra questi, i sei prodotti usati nei confronti T08 e T09 sono immagini combinate e riportano zero nei campi seeing, fwhm ed elliptic. I sei FITS verificati per SHA-256 contengono solo l’HDU primario e gli header indicano combinazione mediana. Nei ritagli mancano mappe PSF, piani di peso e valori SEEING o FWHM. Gli zeri SIA non forniscono parametri utilizzabili per un kernel.
+
+Gli autori descrivono SEEING come misura della singola esposizione trattata con la DECam Community Pipeline. Nella sezione IV.2 riportano che la sottrazione del continuo è stata eseguita senza convoluzione preliminare a PSF comune nella pipeline descritta. Per questo confronto il seeing aggregato del rilascio può orientare una prova di sensibilità, ma non sostituisce la ricostruzione delle esposizioni e dei contributi locali o la misura su sorgenti compatte a emissione. [Articolo DeMCELS](https://arxiv.org/html/2409.04846v1) · [Rilascio NOIRLab](https://datalab.noirlab.edu/data/demcels) · [Controllo sulle stelle](../30dor-psf-continuo-sottratto-20261203/README.md)
+
+Lo script riceve la directory delle dipendenze Python, la radice dei dossier su H e un nuovo output. Riusando il file risposta-sia.xml custodito insieme al rapporto, la query può essere riprodotta sugli stessi byte. Il rapporto ne conserva l’impronta. Nessuna prova nativa o qualifica di PSF comune è attestata.

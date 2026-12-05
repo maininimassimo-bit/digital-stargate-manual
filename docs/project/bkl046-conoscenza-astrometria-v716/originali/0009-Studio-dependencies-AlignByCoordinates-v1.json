@@ -1,0 +1,49 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL_JAVASCRIPT_DEPENDENCY_CLOSURE_READ_SELECTED_NATIVE_CONTRACTS",
+  "sources": [
+    {
+      "path": "include/pjsr/astrometry/AstrometricMetadata.js",
+      "sha256": "f17828e28adae24179a942a33c3b539aee9e3143f4f921e6ac1ee62287324c06",
+      "readStatus": "FULL_SOURCE_READ"
+    },
+    {
+      "path": "include/pjsr/astrometry/DMath.js",
+      "sha256": "a6a52f98e26ac58738dde0550762cc06ff3e6a5a7b5dc616831b0e183658642f",
+      "readStatus": "FULL_SOURCE_READ"
+    },
+    {
+      "path": "include/pjsr/astrometry/Projections.js",
+      "sha256": "a995f094abcd800f38276747c7da7fd3f00ba2dcdd8838844e58539d38e0bc31",
+      "readStatus": "FULL_SOURCE_READ"
+    },
+    {
+      "path": "include/pjsr/controls/ViewSelectionDialog.js",
+      "sha256": "ae89ba74009528bcf5edf0a345445ef89b4334c9e0ff4d2965b947b6f2765ecc",
+      "readStatus": "FULL_SOURCE_READ"
+    }
+  ],
+  "previousEvidence": "Studio-script-AlignByCoordinates-v1.json",
+  "verification": "Verifica-AstrometricMetadata-projections-v1.json",
+  "archive": "Prove-AstrometricMetadata-projections-v1.zip",
+  "activatedInPortal": false,
+  "completeStudy": false,
+  "findings": [
+    "WCSKeywords uses per-field standard then legacy then FITS fallback. Mixed standard sky/legacy image geometry is possible; same-instance Read does not reset previous fields and fromFITS may become false on stale CD values.",
+    "DATE-BEG precedes DATE-OBS; EXPTIME supplies a midpoint while endTime remains null. Explicit reversed endpoints are swapped. ExtractDate accepts surrounding text and ignores a timezone suffix in tested strings; this is parser behavior, not a time-standard compliance claim.",
+    "Clone copies nested objects by reference. Convert_I_RD scales caller Point in place when unscaled is false, including on repeated calls. Boundary inclusion directly compares RA differences without modular wrapping and uses resolution even when null.",
+    "Legacy spline loader rejects9 weights for9 points and accepts36, storing first9. Source passes no weight parameter into ReferSpline, whose dense/recursive initializers pass null weights. Native spline consequences and standard-to-legacy conflicts require separate validation.",
+    "ReferNPolyn normalizes by m22 and drops perspective. Tested affine matrix and polynomial agree exactly; projective result differs11.4904081 at discriminating point. No global closeness criterion is implemented by this operation.",
+    "Seven projection families have315 local round trips below5.7e-14 degrees; only TAN forward values independently checked using Cartesian tangent basis. DMath.Distance agrees with Cartesian angular-distance oracle in5 cases; DistanceFast gives0 for1e-8-degree separation.",
+    "Raw Hammer-Aitoff Unproject outside domain returns Point(NaN,NaN), whereas ProjectionBase.Inverse guards nonfinite native coordinates. Orthographic exact limb is excluded by r2<1; near-limb finite case accepted. TAN opposite hemisphere rejected.",
+    "DMS parser is unanchored, accepts malformed fields producingNaN in tested case, truncates fractional minutes with noSecs, and ToString ignores requested separator. These are scoped input/format contracts.",
+    "ViewSelectionDialog full source read: enumerates open windows and optional previews, snapshots identifiers, single selection or checked multi-selection; cancel clears results, empty selection refusesOK. GUI not executed.",
+    "AstrometricMetadata full2228-line read includes standard/legacy control points, dense/DDM/recursive splines, bounds, apparent-coordinate conversion and reference-system normalization. Reading those paths does not validate their science or exhaustive branches."
+  ],
+  "remaining": [
+    "Native spline fits/rejection/smoothing and distortion save-load round trips; standard generation parameter precedence.",
+    "Independent projection oracles for remaining6 families and singularities/global domains; angular/time validation against external authoritative standards.",
+    "Of-date coordinate accuracy, stated0.01arcsec comment, ephemerides/time scales not independently verified.",
+    "Whole AlignByCoordinates GUI/undistortion workflow, flux/PSF/noise and seven-family scientific campaign remain incomplete."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_DECAM_FROZEN_HELD_OUT_SKYMAPPER_CALIBRATION_V1",
+  "gaia": "a525061d5c1edbc364d70d5e74e5a4baacbdfc77a4554202095042b4f5793e29",
+  "v336": "ae36caad803eead9c01802e475e470616e69e74faba22ff57310d361105693e7",
+  "photometry": "6b0fefb8b9cbb4eadeb69cb7245115239f1cfd850a406453c62f4475fba27f76",
+  "headers": "1fd2ea9673603f6bad6778b801ee5e41a0ead11fa354ecae003792a622bbd7c4",
+  "endpoint": "https://api.skymapper.nci.org.au/public/tap/sync/",
+  "docs": "https://skymapper.anu.edu.au/data-release/dr4/",
+  "quality": "Retain the v339 2.5 arcsec unique candidate and strict exact Gaia identity within 1 arcsec, and require the same g and r cuts: flags 0 through 3, nimaflags 0, ngood at least 2, the band-specific bit clear in flags_psf (g=8, r=4), class_star at least 0.9 and finite photometry with magnitude in (10,25) and error (0,0.05].",
+  "analysis": "Training sources are the common v325 paired sample per field minus all v336 Gaia stars. Test sources are exactly the v392 crossmatches from each field, independently fixed before querying the training sample. Use the same quality cuts for training. Fit only a per-band additive zero point on each exposure using a median and at least three new valid stars. Evaluate g, r, and paired-color residuals on the frozen held-out sources, including per-band RMS. If fewer than three new eligible references, abstain for that exposure. Report any provisional result as in-exposure and reference-specific, not a transfer to new exposures or causal diagnosis. No external API costs or PixInsight execution.",
+  "v392": "a91b0c60b1cb9d7e951a30613103be25aaf607c9d4b52a547a5f1ccc15426704"
+}

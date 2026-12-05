@@ -1,0 +1,64 @@
+{
+  "schema": "BKL051_ASCOM_CLR2_SOURCE_RECONCILIATION_V1",
+  "upstreamCommit": "c5da65c2b857cc921ab9136a15d6b4a84eb75e61",
+  "installerGitHubAssetId": 357830432,
+  "installerSha256": "307b8e32699bc75f12bcaa52f79ea2edcd245ee40066f0271ae47ace8411fea0",
+  "sourcePins": [
+    {
+      "path": "Installer/EnableDotNet35.cmd",
+      "gitBlob": "8e29c16a841757d334e03d93d6324caf8e961d55",
+      "sha256": "22dffa1d0afdf75462ff72e5ed8378fcf4057b1b7d56c0d1df30ba893fc8c5b8"
+    },
+    {
+      "path": "Installer/PlatformInstaller.mia",
+      "gitBlob": "d58f932f037950d4247aee31b7ee9029a16be20b",
+      "sha256": "0b3ae01ae8f937244527c257d1834077168fef4fe3955ae1423d57154ea677fe"
+    },
+    {
+      "path": "ASCOM.DeviceInterface/ASCOM.DeviceInterface.csproj",
+      "gitBlob": "170cf066d83077c4d42125c5c1bab1a2c42498a3",
+      "sha256": "ea3bba9beebe1211af926c0c812e802ed32fe99659996b05d0f771edf8f54348"
+    },
+    {
+      "path": "ASCOM.DeviceInterface/Properties/AssemblyInfo.cs",
+      "gitBlob": "65f787e43755e65f2c32bd94b192834a6e4333f2",
+      "sha256": "ad17b80580ae0937a0d7b0273b98e784485aef76cec1a75e9feafbb01dfd408c"
+    },
+    {
+      "path": "ASCOM.Utilities/ASCOM.Utilities/ASCOM.Utilities.csproj",
+      "gitBlob": "863104bc39a90af7663526a3b13505ff12f96129",
+      "sha256": "341dba469bf539f24716fb3f8f13df08848ec1316300751e2bbb8b93c3076a10"
+    },
+    {
+      "path": "ASCOM.Utilities/ASCOM.Utilities/Properties/AssemblyInfo.cs",
+      "gitBlob": "4cc6ab87fe99e92d0403df39245f00f81813a0fa",
+      "sha256": "6052f05172d054b4f4602680d3abc464d7fd57b9a09efc5410597902d40c2eca"
+    },
+    {
+      "path": "ASCOM.Exceptions/ASCOM.Exceptions.csproj",
+      "gitBlob": "884ba67f5162e35185f2f94865c579b3bb9250b6",
+      "sha256": "38ecb5a18e21c21d21cb3fcfaefac2f8cafc456572840e64cf022ed435d00e46"
+    },
+    {
+      "path": "ASCOM.Exceptions/Properties/AssemblyInfo.cs",
+      "gitBlob": "5a04e176ee7841b5d93aa18e291df18343702c4f",
+      "sha256": "1366b66a995f28b138a4f497cd4f1ec8efba3e5d65d15aa8733c4ac4746aa276"
+    }
+  ],
+  "ascomSetupSourceEnablesNetFx3WithoutRestart": "DISM /Online /Enable-Feature /FeatureName:NetFx3 /All /NoRestart",
+  "installerSourceRegistersX64Clr2DeviceInterface": true,
+  "qhyAssemblyReportSha256": "27e561168e8ee8aa517e09b3b5f4f74976381acebc4b0ba1508c820c0b673c40",
+  "qhyConnectorVariants": 3,
+  "qhySelectedReferences": {
+    "mscorlib": "2.0.0.0",
+    "System.Windows.Forms": "2.0.0.0",
+    "ASCOM.DeviceInterfaces": "6.0.0.0",
+    "ASCOM.Utilities": "6.0.0.0",
+    "ASCOM.Exceptions": "6.0.0.0"
+  },
+  "ascomTargetBuildsIncludeNet35": true,
+  "installedAssemblyIdentityVerified": false,
+  "actualComActivationVerified": false,
+  "cameraAcquisitionPerformed": false,
+  "admissionRequested": false
+}

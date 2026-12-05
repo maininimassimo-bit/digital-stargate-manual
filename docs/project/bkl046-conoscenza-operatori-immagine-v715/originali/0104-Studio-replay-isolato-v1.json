@@ -1,0 +1,250 @@
+{
+  "date": "2026-10-13",
+  "status": "SELECTED_ARCHIVE_ANALYSIS_REPRODUCIBILITY_VERIFIED",
+  "verification": {
+    "file": "Verifica-replay-isolato-v1.json",
+    "sha256": "519c0a174ba8d47be68174518d0993ba56a62fda8f473a7218f15dec941947ed"
+  },
+  "findings": [
+    "14 archives covering recent Morphology,IntegerResample and Histogram studies extracted into new separate directories; every archived member hash verified before and after analysis.",
+    "Each analyzer executed with Python environment variables ignored and bytecode writing disabled, using only extracted data arguments. All14 analyses match published results exactly.",
+    "Both known IntegerResample nonfinite-product failures reproduce unchanged. Reproducibility does not turn failed scientific requirements into passes.",
+    "No new native process calls, random fields, training or portal activation. This is analysis replay, not a fresh native reproduction."
+  ],
+  "records": [
+    {
+      "archive": "Prove-Morphology-native-v1.zip",
+      "archiveSha256": "e15fc56216b57a75160bd70c9f40d79092306765e52b08c51108d50c0e3fbda0",
+      "analyzer": "harness/analyze_morphology_native_v1.py",
+      "relativeArguments": [
+        "native"
+      ],
+      "exitCode": 0,
+      "exactPublishedAnalysisMatch": true,
+      "extractedEvidenceUnchanged": true,
+      "failedProductChecksReproduced": [],
+      "checkCount": 20,
+      "verification": "Verifica-Morphology-native-v1.json",
+      "verificationSha256": "b3b7f5ca0282ca1489f51beeca279c15df6ac2797a1b04fe68e95d4a5168e866"
+    },
+    {
+      "archive": "Prove-Morphology-psf-v1.zip",
+      "archiveSha256": "e2d809096798a03a1d389851b0f3a41150e30b0915ad13c477a05cd7cb1d6efb",
+      "analyzer": "harness/analyze_morphology_psf_v1.py",
+      "relativeArguments": [
+        "native",
+        "harness/morphology_psf_design_v1.json"
+      ],
+      "exitCode": 0,
+      "exactPublishedAnalysisMatch": true,
+      "extractedEvidenceUnchanged": true,
+      "failedProductChecksReproduced": [],
+      "checkCount": 48,
+      "verification": "Verifica-Morphology-psf-v1.json",
+      "verificationSha256": "08db5e4f763f0ab5663c01f2cd7b4b7a59717c6ea563d8f4df20bfd61db119da"
+    },
+    {
+      "archive": "Prove-Morphology-noise-v1.zip",
+      "archiveSha256": "fd95256fc95cfdfaf4eded8dd101db06dadba78d1e9aa581893783cfcfd4dd92",
+      "analyzer": "harness/analyze_morphology_noise_v1.py",
+      "relativeArguments": [
+        "native",
+        "harness/morphology_noise_design_v1.json"
+      ],
+      "exitCode": 0,
+      "exactPublishedAnalysisMatch": true,
+      "extractedEvidenceUnchanged": true,
+      "failedProductChecksReproduced": [],
+      "checkCount": 144,
+      "verification": "Verifica-Morphology-noise-v1.json",
+      "verificationSha256": "a962a3ede2b8a176cbb05dc8a587614fab83ca2d32983af67683e8b718a11b66"
+    },
+    {
+      "archive": "Prove-Morphology-boundary-v1.zip",
+      "archiveSha256": "5f30075a75e3f2eacc70c4952991735966481420ddb3a4b87e21a1bae6cc0d49",
+      "analyzer": "harness/analyze_morphology_boundary_v1.py",
+      "relativeArguments": [
+        "native",
+        "parent-native"
+      ],
+      "exitCode": 0,
+      "exactPublishedAnalysisMatch": true,
+      "extractedEvidenceUnchanged": true,
+      "failedProductChecksReproduced": [],
+      "checkCount": 54,
+      "verification": "Verifica-Morphology-boundary-v1.json",
+      "verificationSha256": "4b33d3af9efc3b0a4dc136d2117fdf43baa26491eda647fc83b8c4dad0cbe17a"
+    },
+    {
+      "archive": "Prove-IntegerResample-native-v1.zip",
+      "archiveSha256": "92705129b666295f462ba33d4cb592ea9958751d3ab08e0e26ca83f7eaaa38cc",
+      "analyzer": "harness/analyze_integerresample_native_v1.py",
+      "relativeArguments": [
+        "native"
+      ],
+      "exitCode": 0,
+      "exactPublishedAnalysisMatch": true,
+      "extractedEvidenceUnchanged": true,
+      "failedProductChecksReproduced": [],
+      "checkCount": 30,
+      "verification": "Verifica-IntegerResample-native-v2.json",
+      "verificationSha256": "dd5f530a64672daadfbb25e5e719596d63776169cdee636ab1d0ba352e9ef3cd"
+    },
+    {
+      "archive": "Prove-IntegerResample-noise-v1.zip",
+      "archiveSha256": "ccbb5777e34e8a2acdd622a7bb941159c29e0e1e9489008b90bae1836c158d40",
+      "analyzer": "harness/analyze_integerresample_noise_v1.py",
+      "relativeArguments": [
+        "native",
+        "harness/integerresample_noise_design_v1.json",
+        "parent-native"
+      ],
+      "exitCode": 0,
+      "exactPublishedAnalysisMatch": true,
+      "extractedEvidenceUnchanged": true,
+      "failedProductChecksReproduced": [],
+      "checkCount": 176,
+      "verification": "Verifica-IntegerResample-noise-v1.json",
+      "verificationSha256": "0856628153feef3e88d02b9938e57f29963eef14387930aab9ebdd7b6c07de5b"
+    },
+    {
+      "archive": "Prove-IntegerResample-metadata-v1.zip",
+      "archiveSha256": "bc37a96d0b01c99a994e5ed952fa3273383ef7baf708449ad4516123a3c02356",
+      "analyzer": "harness/analyze_integerresample_metadata_v1.py",
+      "relativeArguments": [
+        "native",
+        "rejection-native"
+      ],
+      "exitCode": 0,
+      "exactPublishedAnalysisMatch": true,
+      "extractedEvidenceUnchanged": true,
+      "failedProductChecksReproduced": [],
+      "checkCount": 25,
+      "verification": "Verifica-IntegerResample-metadata-v1.json",
+      "verificationSha256": "e38f06cd61eaefbc16c3a6ab4e172621259d25c5e536753821a3210fff4d9102"
+    },
+    {
+      "archive": "Prove-IntegerResample-gamma-v1.zip",
+      "archiveSha256": "456d22c54f41aba9cec3a93a0824fcd43075db1fd037ae80a238070f333bb3c3",
+      "analyzer": "harness/analyze_integerresample_gamma_v1.py",
+      "relativeArguments": [
+        "native",
+        "parent-native"
+      ],
+      "exitCode": 0,
+      "exactPublishedAnalysisMatch": true,
+      "extractedEvidenceUnchanged": true,
+      "failedProductChecksReproduced": [],
+      "checkCount": 30,
+      "verification": "Verifica-IntegerResample-gamma-v1.json",
+      "verificationSha256": "7ba37e2124247ee7f3e9a2346563ace8a3a87e8ec2a4014128d675aa6f71adf6"
+    },
+    {
+      "archive": "Prove-IntegerResample-range-v1.zip",
+      "archiveSha256": "34a67d263512bf8014d01c1b6de4b926d1567585ad5c13f950a1d491809b51b1",
+      "analyzer": "harness/analyze_integerresample_range_v1.py",
+      "relativeArguments": [
+        "native"
+      ],
+      "exitCode": 0,
+      "exactPublishedAnalysisMatch": true,
+      "extractedEvidenceUnchanged": true,
+      "failedProductChecksReproduced": [
+        "negative_g22_finite_product_required",
+        "both_g22_finite_product_required"
+      ],
+      "checkCount": 36,
+      "verification": "Verifica-IntegerResample-range-v1.json",
+      "verificationSha256": "e70478c98cec7398853a93b62a10bc40700e38802d1c179ac207e51598b7ada3"
+    },
+    {
+      "archive": "Prove-IntegerResample-srgb-v1.zip",
+      "archiveSha256": "6ab95f2252ee98b84227be979eb88b079d27e695954102629e11d267a4711c5b",
+      "analyzer": "harness/analyze_integerresample_srgb_v1.py",
+      "relativeArguments": [
+        "native"
+      ],
+      "exitCode": 0,
+      "exactPublishedAnalysisMatch": true,
+      "extractedEvidenceUnchanged": true,
+      "failedProductChecksReproduced": [],
+      "checkCount": 20,
+      "verification": "Verifica-IntegerResample-srgb-v1.json",
+      "verificationSha256": "0ee86c0e4c8b6837b699c97991c83240e7deaec931ae640ab6987c026b0124b8"
+    },
+    {
+      "archive": "Prove-Histogram-native-v1.zip",
+      "archiveSha256": "775a1a19fae20b4067236654f7289a545621fc45a77b24163cb67a3eb8e8b08d",
+      "analyzer": "harness/analyze_histogram_native_v1.py",
+      "relativeArguments": [
+        "native"
+      ],
+      "exitCode": 0,
+      "exactPublishedAnalysisMatch": true,
+      "extractedEvidenceUnchanged": true,
+      "failedProductChecksReproduced": [],
+      "checkCount": 24,
+      "verification": "Verifica-Histogram-native-v1.json",
+      "verificationSha256": "2d140d061be84ef4bb7e78736b7c836af404ac3a7c5abf0b52f9efbb26cba983"
+    },
+    {
+      "archive": "Prove-Histogram-rgba-v1.zip",
+      "archiveSha256": "362a333022a80d3186a00c07f114b7c544713e6f544ab3ae4a8ba431f9852ddd",
+      "analyzer": "harness/analyze_histogram_rgba_v1.py",
+      "relativeArguments": [
+        "native"
+      ],
+      "exitCode": 0,
+      "exactPublishedAnalysisMatch": true,
+      "extractedEvidenceUnchanged": true,
+      "failedProductChecksReproduced": [],
+      "checkCount": 15,
+      "verification": "Verifica-Histogram-rgba-v1.json",
+      "verificationSha256": "d474a27bfa37b9915e635fbbb3c053b7e4966bc96471802b467c1c4c22820adc"
+    },
+    {
+      "archive": "Prove-Histogram-limits-v1.zip",
+      "archiveSha256": "1bbcf7bed104c90d80b4a50cea8bffcaab4117c5c6ef799d0418b8a4fbd6907d",
+      "analyzer": "harness/analyze_histogram_limits_v1.py",
+      "relativeArguments": [
+        "native"
+      ],
+      "exitCode": 0,
+      "exactPublishedAnalysisMatch": true,
+      "extractedEvidenceUnchanged": true,
+      "failedProductChecksReproduced": [],
+      "checkCount": 21,
+      "verification": "Verifica-Histogram-limits-v1.json",
+      "verificationSha256": "526feba9de1a062a60a3a8d30897f7f1c43ef4c4fee62a73de9c59630c32dee2"
+    },
+    {
+      "archive": "Prove-Histogram-equal-v1.zip",
+      "archiveSha256": "3e2e930aef82a0c00e9d4f965b37fe0be16b9d7e444faebe6d3c1274ca9e61d7",
+      "analyzer": "harness/analyze_histogram_equal_v1.py",
+      "relativeArguments": [
+        "native"
+      ],
+      "exitCode": 0,
+      "exactPublishedAnalysisMatch": true,
+      "extractedEvidenceUnchanged": true,
+      "failedProductChecksReproduced": [],
+      "checkCount": 12,
+      "verification": "Verifica-Histogram-equal-v1.json",
+      "verificationSha256": "fa4e510216d25067b16568fc4611c0413aa00d15c15fdd4fa53851cbe68df446"
+    }
+  ],
+  "runtime": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.3.5"
+  },
+  "limitations": [
+    "Replays analysis of archived native products, not fresh native PixInsight executions.",
+    "Isolated extraction directory and ignored Python environment, not an OS-enforced filesystem sandbox. Reviewed analyzers receive only extracted paths; bundled Python/NumPy remain external dependencies.",
+    "Does not establish scientific validity; two known nonfinite-product failures must remain reproduced.",
+    "Selected14 archives only; older studies not audited in this batch.",
+    "Runtime Python/NumPy remain external prerequisites. Bundle contains source ZIPs, expected reports/verifiers and replay runner; no PixInsight installation is included."
+  ],
+  "archive": "Prove-replay-isolato-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

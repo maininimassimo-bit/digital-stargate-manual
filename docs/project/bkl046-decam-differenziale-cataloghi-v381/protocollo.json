@@ -1,0 +1,14 @@
+{
+  "schema": "BKL046_DECAM_PAIRED_REFERENCE_DIFFERENTIAL_V1",
+  "sources": {
+    "fixedDECamResiduals": {
+      "file": "BKL046-DECam-controllo-campo-v336/riscontro.json",
+      "sha256": "ae36caad803eead9c01802e475e470616e69e74faba22ff57310d361105693e7"
+    },
+    "referenceMatches": {
+      "file": "BKL046-DECam-SkyMapper-v339/riscontro.json",
+      "sha256": "2d5f59b666a7bcc201294e77db72469b8fd091b4f3bb384f7c417aa2e9cd644c"
+    }
+  },
+  "method": "Keep the exact four accepted Gaia sources per field. Reconstruct DECam minus SkyMapper per source from the same frozen DECam minus DELVE measurement and the paired DELVE minus SkyMapper catalog term. Recover the prior medians. Compare NGC 253 minus NGC 1291 for each of the three NGC 1291 visits. For each comparison enumerate all nonempty source subsets independently by field, using identical respective subsets in both references. Record the signed gap and the minimax lower bound for any single additive zero point applied to both field medians. This is an exhaustive sensitivity analysis of the available sample, with no uncertainty interval, refit, new cuts, band-system conversion or inference to an independent sample."
+}

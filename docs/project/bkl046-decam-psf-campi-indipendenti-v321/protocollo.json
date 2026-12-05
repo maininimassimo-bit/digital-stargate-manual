@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_DECAM_REAL_STAR_PROFILE_INDEPENDENT_FIELDS_V1",
+  "gaiaSha256": "a525061d5c1edbc364d70d5e74e5a4baacbdfc77a4554202095042b4f5793e29",
+  "apertureSha256": "ac1600bc424e82650673dea5005c9831e799d4a2feaa51f57b1290754fde17b8",
+  "modelRunnerSha256": "5d7c48b05ce0fc0c85d22de605d7f94776111da1bd895bda7a4b90a19d070db7",
+  "gridProtocolSha256": "a1c2861d086d8e803db71dd5c3ce7da95e0f3d1da2c6314b6b20f143ac877bb8",
+  "selection": "Every strict Gaia counterpart recorded in v292 for NGC1291 and NGC253 (31 targets), each in all three v291 aperture visits, including unmeasurable cases. No post-selection by PSF parameters or test errors.",
+  "method": "Project v292 frozen sky coordinates using the v291 WCS and FITS access. Use v319 circular models, background, checkerboard folds, quality checks and normalized SSE, with the exact expanded search grid of v320 for both profiles. Different fields, detectors and exposures than the v320 fit.",
+  "endpoint": "Moffat versus Gaussian on held-out pixels separately per field and visit, with all invalid stamps retained. Report grid boundary hits and counts, without changing threshold or claiming rotated or chromatic PSF qualification."
+}

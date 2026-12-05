@@ -1,0 +1,202 @@
+{
+  "status": "SCOPED_NATIVE_EXACT_BINARY_THRESHOLD_BEHAVIOR_DIFFERENCE",
+  "build": 1706,
+  "nativeCases": 6,
+  "successfulCalls": 6,
+  "exactSavedReopens": 6,
+  "outcomes": [
+    {
+      "caseID": "wide_gray",
+      "parameters": {
+        "backgroundReferenceViewId": "DSG_BNS_REF_wide_gray",
+        "backgroundLow": 0,
+        "backgroundHigh": 1,
+        "mode": 0,
+        "targetBackground": 0.05000000074505806,
+        "useROI": false,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "effectiveAdditiveBackground": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "documentedBoundsEligiblePerChannel": [
+        64,
+        64,
+        64
+      ],
+      "maximumOffsetExpectedDifference": 0.0,
+      "exactReopen": true
+    },
+    {
+      "caseID": "upper_above",
+      "parameters": {
+        "backgroundReferenceViewId": "DSG_BNS_REF_upper_above",
+        "backgroundLow": 0,
+        "backgroundHigh": 0.2509765625,
+        "mode": 0,
+        "targetBackground": 0.05000000074505806,
+        "useROI": false,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "effectiveAdditiveBackground": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "documentedBoundsEligiblePerChannel": [
+        64,
+        64,
+        64
+      ],
+      "maximumOffsetExpectedDifference": 0.0,
+      "exactReopen": true
+    },
+    {
+      "caseID": "upper_equal",
+      "parameters": {
+        "backgroundReferenceViewId": "DSG_BNS_REF_upper_equal",
+        "backgroundLow": 0,
+        "backgroundHigh": 0.25,
+        "mode": 0,
+        "targetBackground": 0.05000000074505806,
+        "useROI": false,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "effectiveAdditiveBackground": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "documentedBoundsEligiblePerChannel": [
+        64,
+        64,
+        64
+      ],
+      "maximumOffsetExpectedDifference": 0.0,
+      "exactReopen": true
+    },
+    {
+      "caseID": "upper_below",
+      "parameters": {
+        "backgroundReferenceViewId": "DSG_BNS_REF_upper_below",
+        "backgroundLow": 0,
+        "backgroundHigh": 0.2490234375,
+        "mode": 0,
+        "targetBackground": 0.05000000074505806,
+        "useROI": false,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "effectiveAdditiveBackground": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "documentedBoundsEligiblePerChannel": [
+        0,
+        0,
+        0
+      ],
+      "maximumOffsetExpectedDifference": 0.0,
+      "exactReopen": true
+    },
+    {
+      "caseID": "lower_below",
+      "parameters": {
+        "backgroundReferenceViewId": "DSG_BNS_REF_lower_below",
+        "backgroundLow": 0.2490234375,
+        "backgroundHigh": 0.5,
+        "mode": 0,
+        "targetBackground": 0.05000000074505806,
+        "useROI": false,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "effectiveAdditiveBackground": [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "documentedBoundsEligiblePerChannel": [
+        64,
+        64,
+        64
+      ],
+      "maximumOffsetExpectedDifference": 0.0,
+      "exactReopen": true
+    },
+    {
+      "caseID": "lower_equal",
+      "parameters": {
+        "backgroundReferenceViewId": "DSG_BNS_REF_lower_equal",
+        "backgroundLow": 0.25,
+        "backgroundHigh": 0.5,
+        "mode": 0,
+        "targetBackground": 0.05000000074505806,
+        "useROI": false,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "effectiveAdditiveBackground": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "documentedBoundsEligiblePerChannel": [
+        0,
+        0,
+        0
+      ],
+      "maximumOffsetExpectedDifference": 0.0,
+      "exactReopen": true
+    }
+  ],
+  "findings": [
+    "Samegray quarter reference ismeasured asquarter withwidebounds andupper-above/lower-below controls;grayreference alone doesnotexplain earlierzero-compatible response.",
+    "Upper equality,upper-below andlower equality yieldzerobackground-compatible additiveoffset despite successfulprocessreturn;both bounds behaveexclusively inthese numericcontrols.",
+    "Installeddocument upperbound description rejectsvalues abovebound,which wouldinclude equality. This exactbinary equality fixture instead giveszeroreference-compatible behavior;no pixelmembership/backend audit oruniversalformatclaim."
+  ],
+  "documentUpperEqualityMismatchInThisFixture": true,
+  "pixelMembershipDirectlyObserved": false,
+  "protocolSha256": "2e2bec1f10b3031b9f5c72f6515da932b2e51ce24e393ff223d365a5f09f13d3",
+  "receiptSha256": "7d6b1e06ba7223d4945c5e67b81736250a2dd90e0e15d5700a6e4fd5fa788a56",
+  "limits": [
+    "Posthoc mechanismfollowup,notindependent sciencevalidation.",
+    "Exactbinaryquarter reference/bounds,no generalized formats/thresholdranges claim.",
+    "No pixelmembership orbackendsource audit;observedoffset compatibility only."
+  ],
+  "newIndependentNoiseFields": 0,
+  "modelTrainingPerformed": false,
+  "activatedInPortal": false,
+  "completeStudy": false,
+  "canonicalIntegration": "PENDING"
+}

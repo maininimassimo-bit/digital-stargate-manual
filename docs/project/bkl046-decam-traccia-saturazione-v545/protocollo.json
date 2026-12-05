@@ -1,0 +1,7 @@
+{
+  "schema": "BKL046_DECAM_S12_SATURATION_LINEAGE_V1",
+  "axis": "SATURATION_BLEND/3",
+  "reference": "NOIRLab Data Handbook, DECam Table 4-6, post-October 2014 non-stacked CP mask uses code 3 for saturation.",
+  "method": "Read exact same-exposure raw, InstCal SCI and DQ triples from the three v519 pairs. On S12 apply the registered one-pixel symmetric crop. Compare code 3 with literal per-amplifier raw thresholds before and after overscan and literal processed per-amplifier thresholds. Keep center and edge 16-64 pixels without corners separate and preserve no-event strata.",
+  "limits": "Raw and processed keyword comparisons are diagnostic. Do not equate any single threshold with true full-well saturation or infer recovered source color or flux from mask agreement."
+}

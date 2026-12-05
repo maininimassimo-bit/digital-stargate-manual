@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_DECAM_S12_INDEPENDENT_EDGE_SIGNAL_V1",
+  "domain": "The existing independent DECam r fields M83 and NGC1365, all three archived visits per field, CCD S12. On each left and right detector-array boundary use 96x96 tiles at detector y=25%,50%,75%, flipping right tiles to keep x increasing inward.",
+  "profiles": "Two additive synthetic positive profiles in paired before/after images: y-aligned Gaussian filament with transverse sigma 3 px and longitudinal sigma 18 px, and broad elliptic Gaussian sigma 18 x 24 px. Center x=12 (edge) or x=48 (same tile interior), y=47.5. Peak 2 detector units. Preserve exact visible in-array truth only.",
+  "models": "Constant offset or affine plane fit to 8x8 cell medians on pixels with finite SCI and DQ zero. Blind mask uses DQ only. Oracle excludes pixels with input >1% of its peak. Use the same mask on base and injected image. Cells require at least 32 pixels, fits require at least 12 cells and full rank.",
+  "endpoints": "Subtract the before/after fitted-background difference from the injected signal. On common valid pixels report signed recovered/input flux inside truth >=10% of stated peak and relative L2 over the tile. Preserve insufficient support and missing outcomes. Diagnostic joint target <=5% absolute flux error and <=5% shape error.",
+  "limits": "DECam detector-array boundaries are not guaranteed optical illumination boundaries. The paired synthetic truth removes the true scene for evaluating incremental recovery. An oracle mask is diagnostic and not observable for a real source. Tiles and visits are correlated. No native run."
+}

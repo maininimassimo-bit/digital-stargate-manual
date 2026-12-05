@@ -1,0 +1,73 @@
+{
+  "schema": "BKL051_API_PROBE_R4_START_CHAIN_NEGATIVE_FIXTURE_V1",
+  "ownerPin": "582b2ee102342daff70b32f2dcc082be2fbe8f71324d8fe3f3cd5cff0c1f66f1",
+  "binderPin": "d98d655ee940f163a03e45b417eff6449da60da7cc58027d41f3add8832a5d56",
+  "adapterPin": "2fe08ef35c126f97b9fce3e382070acf21070ebe8c76fcf5519dc393024464a2",
+  "cases": [
+    {
+      "scenario": "invalid-guardian",
+      "reason": "API_PROBE_COMMON_ORIGINAL_CHILD",
+      "originalErrorRetained": true,
+      "guardCloseObserved": true,
+      "parentCloseObserved": false,
+      "retryAndReleaseRefused": true,
+      "modeledGuardians": 1,
+      "modeledParents": 0,
+      "guardRequests": 0,
+      "stateReads": 0
+    },
+    {
+      "scenario": "busy",
+      "reason": "LEASE_NOT_READY",
+      "originalErrorRetained": true,
+      "guardCloseObserved": true,
+      "parentCloseObserved": false,
+      "retryAndReleaseRefused": true,
+      "modeledGuardians": 1,
+      "modeledParents": 0,
+      "guardRequests": 0,
+      "stateReads": 0
+    },
+    {
+      "scenario": "invalid-parent",
+      "reason": "API_PROBE_COMMON_ORIGINAL_CHILD",
+      "originalErrorRetained": true,
+      "guardCloseObserved": true,
+      "parentCloseObserved": true,
+      "retryAndReleaseRefused": true,
+      "modeledGuardians": 1,
+      "modeledParents": 1,
+      "guardRequests": 0,
+      "stateReads": 0
+    },
+    {
+      "scenario": "parent-channel-construction",
+      "reason": "MODELED_CHANNEL_CONSTRUCTION_FAILURE",
+      "originalErrorRetained": true,
+      "guardCloseObserved": true,
+      "parentCloseObserved": true,
+      "retryAndReleaseRefused": true,
+      "modeledGuardians": 1,
+      "modeledParents": 1,
+      "guardRequests": 0,
+      "stateReads": 0
+    },
+    {
+      "scenario": "invalid-fd3",
+      "reason": "ORIGINAL_IDENTITY_FRAME_INVALID",
+      "originalErrorRetained": true,
+      "guardCloseObserved": true,
+      "parentCloseObserved": true,
+      "retryAndReleaseRefused": true,
+      "modeledGuardians": 1,
+      "modeledParents": 1,
+      "guardRequests": 0,
+      "stateReads": 0
+    }
+  ],
+  "actualProcessStarts": 0,
+  "canonicalR4StateReads": 0,
+  "coordinatorAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

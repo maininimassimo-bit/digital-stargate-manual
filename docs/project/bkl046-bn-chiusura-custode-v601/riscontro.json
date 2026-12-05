@@ -1,0 +1,69 @@
+{
+  "schema": "BKL046-BN-node-r4-scratch-v601",
+  "cases": [
+    {
+      "mode": "success",
+      "operation": "3a982555312e4c5db2319374da828e4a",
+      "reservation": "08914ea2-eee4-4fb2-a33f-aad754e779c3",
+      "retained": false,
+      "released": true,
+      "guardianExitCode": 0,
+      "parentExitCode": 0,
+      "custodyCallbackValidatedWitness": true,
+      "witness": {
+        "pid": 1924,
+        "creationFiletime": "134406942957137471",
+        "exitFiletime": "134406942957588511",
+        "exitCode": 0
+      }
+    },
+    {
+      "mode": "parent-failure",
+      "operation": "1b187de09a8a46b4a4c724b115f339c9",
+      "reservation": "020ca4f7-e166-4f3b-8319-e541988e9592",
+      "retained": true,
+      "released": false,
+      "guardianExitCode": 1,
+      "parentExitCode": 7,
+      "custodyCallbackValidatedWitness": false,
+      "witness": null
+    },
+    {
+      "mode": "partial",
+      "operation": "7507e15e59714dcaab1e069a0f536dad",
+      "reservation": "9614e545-8baf-4cdd-9cf4-e4f7e53147cb",
+      "retained": true,
+      "released": false,
+      "guardianExitCode": 1,
+      "parentExitCode": 0,
+      "custodyCallbackValidatedWitness": true,
+      "witness": {
+        "pid": 9224,
+        "creationFiletime": "134406942975128046",
+        "exitFiletime": "134406942975520689",
+        "exitCode": 0
+      }
+    },
+    {
+      "mode": "bound-read-failure",
+      "operation": "c8c8671d4028427da8371c412ddf16ae",
+      "reservation": "7676f84a-cf55-448e-9216-e8163d07f1e5",
+      "retained": true,
+      "released": false,
+      "guardianExitCode": 1,
+      "parentExitCode": 2,
+      "custodyCallbackValidatedWitness": false,
+      "witness": null
+    }
+  ],
+  "realNodeAndPython": true,
+  "adapterSha256": "6e3be4adc6ffd10ef50d864dd7828d528ea9ada625f1d226595cb9196c864a78",
+  "barrierSha256": "8da78c9e77312ec281bf9f1a3a6a49d3a0eb567a9cc3401771ef90a972106436",
+  "harnessForcedGuardianEof": false,
+  "installedCoordinatorSourceUnmodified": true,
+  "fixtureCountSuppliedByHarness": true,
+  "productionRegistryAccessed": false,
+  "productionAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

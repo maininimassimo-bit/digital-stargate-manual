@@ -1,0 +1,874 @@
+
+<VOTABLE version="1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/VOTable-1.3.xsd">
+<RESOURCE name="CEFCA Catalogue Portal" type="results">
+<INFO name="QUERY_STATUS" value="OK">Successful Search</INFO>
+
+<TABLE ID="siap_reduced_search_result" name="siap_reduced_search_results"><DESCRIPTION>SIAP REDUCED search: RA=180.568420 DEC=28.162641 SIZE=0.01 - 2026-12-03 19:16:32.561031</DESCRIPTION>
+<FIELD ID="Name" name="Name" datatype="char" ucd="VOX:Image_Title" arraysize="*">
+<DESCRIPTION><![CDATA[Name of the image with a short description of the service.]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="Telescope_Instrument" name="Telescope_Instrument" datatype="char" ucd="INST_ID" arraysize="*">
+<DESCRIPTION><![CDATA[Telescope name, Instrument name.]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="RA" name="RA" datatype="double" ucd="POS_EQ_RA_MAIN">
+<DESCRIPTION><![CDATA[Right ascension of barycenter (native).]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="DEC" name="DEC" datatype="double" ucd="POS_EQ_DEC_MAIN">
+<DESCRIPTION><![CDATA[Right ascension of barycenter (native).]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="Dim" name="Dim" datatype="int" ucd="VOX:Image_Naxes">
+<DESCRIPTION><![CDATA[Number of image axes.]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="Size" name="Size" datatype="int" ucd="VOX:Image_Naxis" arraysize="*">
+<DESCRIPTION><![CDATA[Length in pixels of each image axis.]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="Scale" name="Scale" datatype="double" ucd="VOX:Image_Scale" arraysize="*">
+<DESCRIPTION><![CDATA[Scale in degrees per pixel of each image axis.]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="Format" name="Format" datatype="char" ucd="VOX:Image_Format" arraysize="*">
+<DESCRIPTION><![CDATA[MIME-type of the image.]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="RefFrame" name="RefFrame" datatype="char" ucd="VOX:STC_CoordRefFrame" arraysize="*">
+<DESCRIPTION><![CDATA[Coordinate system reference frame.]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="BandPass" name="BandPass" datatype="char" ucd="VOX:BandPass_ID" arraysize="*">
+<DESCRIPTION><![CDATA[Filter name.]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="Url" name="Url" datatype="char" ucd="VOX:Image_AccessReference" arraysize="*">
+<DESCRIPTION><![CDATA[URL to be used to retrieve the image.]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="Image_MJDateObs" name="Image_MJDateObs" datatype="double" ucd="VOX:Image_MJDateObs">
+<DESCRIPTION><![CDATA[Modified Julian date of the observation. In coadd images the MJD returned is the mean datetime between when the first exposure was started and the last exposure was started. In reduced individual images the MJD returned is the one when the exposure was started.]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="WCS_CoordProjection" name="WCS_CoordProjection" datatype="char" ucd="VOX:WCS_CoordProjection" arraysize="3">
+<DESCRIPTION><![CDATA[Celestial projection]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="WCS_CoordRefPixel" name="WCS_CoordRefPixel" datatype="double" ucd="VOX:WCS_CoordRefPixel" arraysize="*">
+<DESCRIPTION><![CDATA[Image pixel coordinates of the WCS reference pixel.]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="WCS_CoordRefValue" name="WCS_CoordRefValue" datatype="double" ucd="VOX:WCS_CoordRefValue" arraysize="*">
+<DESCRIPTION><![CDATA[World coordinates of the WCS reference pixel.]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="WCS_CDMatrix" name="WCS_CDMatrix" datatype="double" ucd="VOX:WCS_CDMatrix" arraysize="*">
+<DESCRIPTION><![CDATA[WCS CD matrix: [1,1], [1,2], [2,1], [2,2].]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="BandPass_Unit" name="BandPass_Unit" datatype="char" ucd="VOX:BandPass_Unit" arraysize="*">
+<DESCRIPTION><![CDATA[Units used to represent filter values.]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="BandPass_RefValue" name="BandPass_RefValue" datatype="double" ucd="VOX:BandPass_RefValue">
+<DESCRIPTION><![CDATA[Central wavelength of the filter.]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="BandPass_HiLimit" name="BandPass_HiLimit" datatype="double" ucd="VOX:BandPass_HiLimit">
+<DESCRIPTION><![CDATA[High wavelength of the filter.]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="BandPass_LoLimit" name="BandPass_LoLimit" datatype="double" ucd="VOX:BandPass_LoLimit">
+<DESCRIPTION><![CDATA[Low wavelength of the filter.]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="Image_PixFlags" name="Image_PixFlags" datatype="char" ucd="VOX:Image_PixFlags" arraysize="*">
+<DESCRIPTION><![CDATA[Type of processing done by the image service to produce anoutput image pixel: C - The image pixels were copied from a source image without change. V - The image pixels contain some unspecified visualization of the data, hence aresuitable for display but not for numerical analysis.]]></DESCRIPTION>
+</FIELD>
+<FIELD ID="Image_FileSize" name="Image_FileSize" datatype="int" ucd="VOX:Image_FileSize">
+<DESCRIPTION><![CDATA[Normal mean size of this type of image in bytes.]]></DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+
+<TR><TD>j02-20191230T043455-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6555289956</TD>
+<TD>27.64652482174</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>iSDSS</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827710</TD>
+<TD>58847.1909</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6555289956 27.64652482174</TD>
+<TD>0.00015440819 1.0046716e-06 -1.0097963e-06 0.0001544055</TD>
+<TD>meters</TD>
+<TD>7.725e-06</TD>
+<TD>8.35e-06</TD>
+<TD>7.1e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T043555-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6528715536</TD>
+<TD>27.64925989533</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>iSDSS</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827712</TD>
+<TD>58847.1916</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6528715536 27.64925989533</TD>
+<TD>0.00015440646 1.0045452e-06 -1.0101184e-06 0.00015440444</TD>
+<TD>meters</TD>
+<TD>7.725e-06</TD>
+<TD>8.35e-06</TD>
+<TD>7.1e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T043655-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6583209642</TD>
+<TD>27.64391613359</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>iSDSS</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827714</TD>
+<TD>58847.1923</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6583209642 27.64391613359</TD>
+<TD>0.00015440684 1.0047622e-06 -1.0105921e-06 0.00015440752</TD>
+<TD>meters</TD>
+<TD>7.725e-06</TD>
+<TD>8.35e-06</TD>
+<TD>7.1e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T043805-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6558943833</TD>
+<TD>27.64676256065</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>uJAVA</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827715</TD>
+<TD>58847.1931</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6558943833 27.64676256065</TD>
+<TD>0.00015441077 1.0037422e-06 -1.0083334e-06 0.00015440883</TD>
+<TD>meters</TD>
+<TD>3.485e-06</TD>
+<TD>3.714e-06</TD>
+<TD>3.2560000000000003e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T043909-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6531165785</TD>
+<TD>27.64944470384</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>uJAVA</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827719</TD>
+<TD>58847.1939</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6531165785 27.64944470384</TD>
+<TD>0.00015441421 1.0019346e-06 -1.013831e-06 0.0001544128</TD>
+<TD>meters</TD>
+<TD>3.485e-06</TD>
+<TD>3.714e-06</TD>
+<TD>3.2560000000000003e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T044013-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6584660601</TD>
+<TD>27.64410699645</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>uJAVA</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827716</TD>
+<TD>58847.1946</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6584660601 27.64410699645</TD>
+<TD>0.00015441497 1.0041921e-06 -1.0122795e-06 0.00015441648</TD>
+<TD>meters</TD>
+<TD>3.485e-06</TD>
+<TD>3.714e-06</TD>
+<TD>3.2560000000000003e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T044127-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6561688189</TD>
+<TD>27.64675423487</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0430</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827713</TD>
+<TD>58847.1955</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6561688189 27.64675423487</TD>
+<TD>0.00015440772 1.0047278e-06 -1.0095132e-06 0.00015440733</TD>
+<TD>meters</TD>
+<TD>4.3e-06</TD>
+<TD>4.385e-06</TD>
+<TD>4.215e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T044232-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6530031643</TD>
+<TD>27.64943157194</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0430</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827720</TD>
+<TD>58847.1962</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6530031643 27.64943157194</TD>
+<TD>0.00015440874 1.0027113e-06 -1.0106507e-06 0.00015440932</TD>
+<TD>meters</TD>
+<TD>4.3e-06</TD>
+<TD>4.385e-06</TD>
+<TD>4.215e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T044337-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6589292876</TD>
+<TD>27.64409684472</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0430</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827717</TD>
+<TD>58847.197</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6589292876 27.64409684472</TD>
+<TD>0.00015440951 1.0048805e-06 -1.0110175e-06 0.00015440713</TD>
+<TD>meters</TD>
+<TD>4.3e-06</TD>
+<TD>4.385e-06</TD>
+<TD>4.215e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T044443-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6555414733</TD>
+<TD>27.64682853868</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0861</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827718</TD>
+<TD>58847.1977</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6555414733 27.64682853868</TD>
+<TD>0.0001544057 1.0048844e-06 -1.0104404e-06 0.00015440558</TD>
+<TD>meters</TD>
+<TD>8.61e-06</TD>
+<TD>8.79e-06</TD>
+<TD>8.43e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T044548-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6528244439</TD>
+<TD>27.64954025463</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0861</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827722</TD>
+<TD>58847.1985</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6528244439 27.64954025463</TD>
+<TD>0.00015440595 1.0050205e-06 -1.0103481e-06 0.00015440471</TD>
+<TD>meters</TD>
+<TD>8.61e-06</TD>
+<TD>8.79e-06</TD>
+<TD>8.43e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T044653-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6582156609</TD>
+<TD>27.64417138984</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0861</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827721</TD>
+<TD>58847.1992</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6582156609 27.64417138984</TD>
+<TD>0.00015440665 1.0047803e-06 -1.0113837e-06 0.00015440628</TD>
+<TD>meters</TD>
+<TD>8.61e-06</TD>
+<TD>8.79e-06</TD>
+<TD>8.43e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T044807-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6556917631</TD>
+<TD>27.64703085647</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0515</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827723</TD>
+<TD>58847.2001</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6556917631 27.64703085647</TD>
+<TD>0.00015440691 1.0038667e-06 -1.01158e-06 0.00015440593</TD>
+<TD>meters</TD>
+<TD>5.150000000000001e-06</TD>
+<TD>5.235000000000001e-06</TD>
+<TD>5.065000000000001e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T044908-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6530270222</TD>
+<TD>27.64972557722</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0515</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827724</TD>
+<TD>58847.2008</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6530270222 27.64972557722</TD>
+<TD>0.00015441091 1.0059576e-06 -1.008847e-06 0.00015440973</TD>
+<TD>meters</TD>
+<TD>5.150000000000001e-06</TD>
+<TD>5.235000000000001e-06</TD>
+<TD>5.065000000000001e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T045011-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6584714622</TD>
+<TD>27.64435798201</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0515</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827725</TD>
+<TD>58847.2015</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6584714622 27.64435798201</TD>
+<TD>0.00015440982 1.0045429e-06 -1.0110444e-06 0.00015440915</TD>
+<TD>meters</TD>
+<TD>5.150000000000001e-06</TD>
+<TD>5.235000000000001e-06</TD>
+<TD>5.065000000000001e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T045113-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6557858462</TD>
+<TD>27.6470118037</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0410</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827727</TD>
+<TD>58847.2022</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6557858462 27.6470118037</TD>
+<TD>0.00015441013 1.0043502e-06 -1.0123715e-06 0.0001544094</TD>
+<TD>meters</TD>
+<TD>4.1000000000000006e-06</TD>
+<TD>4.185000000000001e-06</TD>
+<TD>4.0150000000000005e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T045219-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6530790839</TD>
+<TD>27.6497198801</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0410</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827728</TD>
+<TD>58847.203</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6530790839 27.6497198801</TD>
+<TD>0.00015440998 1.0021897e-06 -1.0137408e-06 0.0001544064</TD>
+<TD>meters</TD>
+<TD>4.1000000000000006e-06</TD>
+<TD>4.185000000000001e-06</TD>
+<TD>4.0150000000000005e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T045325-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6584787601</TD>
+<TD>27.64434624029</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0410</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827731</TD>
+<TD>58847.2038</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6584787601 27.64434624029</TD>
+<TD>0.00015441093 1.0049151e-06 -1.0112243e-06 0.00015440777</TD>
+<TD>meters</TD>
+<TD>4.1000000000000006e-06</TD>
+<TD>4.185000000000001e-06</TD>
+<TD>4.0150000000000005e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T045436-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6561158662</TD>
+<TD>27.64698597861</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>rSDSS</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827726</TD>
+<TD>58847.2046</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6561158662 27.64698597861</TD>
+<TD>0.00015440202 1.0057494e-06 -1.010111e-06 0.00015440457</TD>
+<TD>meters</TD>
+<TD>6.25e-06</TD>
+<TD>6.875e-06</TD>
+<TD>5.625e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T045522-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6528615446</TD>
+<TD>27.64968301848</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>rSDSS</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827730</TD>
+<TD>58847.2051</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6528615446 27.64968301848</TD>
+<TD>0.00015440637 1.0049876e-06 -1.0087847e-06 0.000154405</TD>
+<TD>meters</TD>
+<TD>6.25e-06</TD>
+<TD>6.875e-06</TD>
+<TD>5.625e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T045608-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6587565482</TD>
+<TD>27.6443120837</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>rSDSS</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827732</TD>
+<TD>58847.2056</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6587565482 27.6443120837</TD>
+<TD>0.000154405 1.0063875e-06 -1.0099548e-06 0.0001544051</TD>
+<TD>meters</TD>
+<TD>6.25e-06</TD>
+<TD>6.875e-06</TD>
+<TD>5.625e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T045659-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6557213037</TD>
+<TD>27.64703546287</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0378</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827734</TD>
+<TD>58847.2062</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6557213037 27.64703546287</TD>
+<TD>0.00015440836 1.0035671e-06 -1.0118067e-06 0.00015440742</TD>
+<TD>meters</TD>
+<TD>3.785e-06</TD>
+<TD>3.854e-06</TD>
+<TD>3.716e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T045827-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6530075274</TD>
+<TD>27.64973983696</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0378</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827733</TD>
+<TD>58847.2073</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6530075274 27.64973983696</TD>
+<TD>0.00015440924 1.0037263e-06 -1.0114782e-06 0.00015440816</TD>
+<TD>meters</TD>
+<TD>3.785e-06</TD>
+<TD>3.854e-06</TD>
+<TD>3.716e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T045955-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6582072448</TD>
+<TD>27.64437853644</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0378</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827729</TD>
+<TD>58847.2083</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6582072448 27.64437853644</TD>
+<TD>0.00015441 1.0050417e-06 -1.0114203e-06 0.00015441191</TD>
+<TD>meters</TD>
+<TD>3.785e-06</TD>
+<TD>3.854e-06</TD>
+<TD>3.716e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T050122-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6554643456</TD>
+<TD>27.64710126802</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0660</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827735</TD>
+<TD>58847.2093</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6554643456 27.64710126802</TD>
+<TD>0.00015440534 1.0056576e-06 -1.0113871e-06 0.00015440676</TD>
+<TD>meters</TD>
+<TD>6.6e-06</TD>
+<TD>6.650000000000001e-06</TD>
+<TD>6.55e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T050255-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.652739132</TD>
+<TD>27.64980487528</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0660</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827736</TD>
+<TD>58847.2104</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.652739132 27.64980487528</TD>
+<TD>0.0001544057 1.0059401e-06 -1.0117315e-06 0.00015440323</TD>
+<TD>meters</TD>
+<TD>6.6e-06</TD>
+<TD>6.650000000000001e-06</TD>
+<TD>6.55e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T050425-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6581139422</TD>
+<TD>27.6444185087</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0660</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827737</TD>
+<TD>58847.2114</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6581139422 27.6444185087</TD>
+<TD>0.00015440564 1.0059781e-06 -1.0113837e-06 0.00015440624</TD>
+<TD>meters</TD>
+<TD>6.6e-06</TD>
+<TD>6.650000000000001e-06</TD>
+<TD>6.55e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T050556-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6552856627</TD>
+<TD>27.6470109732</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>gSDSS</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827738</TD>
+<TD>58847.2125</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6552856627 27.6470109732</TD>
+<TD>0.00015440988 1.0055186e-06 -1.0090231e-06 0.00015440905</TD>
+<TD>meters</TD>
+<TD>4.75e-06</TD>
+<TD>5.375e-06</TD>
+<TD>4.125e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T050636-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6525367206</TD>
+<TD>27.64970847741</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>gSDSS</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827739</TD>
+<TD>58847.2129</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6525367206 27.64970847741</TD>
+<TD>0.00015440882 1.0059803e-06 -1.0104075e-06 0.00015441056</TD>
+<TD>meters</TD>
+<TD>4.75e-06</TD>
+<TD>5.375e-06</TD>
+<TD>4.125e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T050714-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.658486319</TD>
+<TD>27.64432000003</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>gSDSS</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827740</TD>
+<TD>58847.2134</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.658486319 27.64432000003</TD>
+<TD>0.0001544094 1.0058346e-06 -1.0099856e-06 0.00015440858</TD>
+<TD>meters</TD>
+<TD>4.75e-06</TD>
+<TD>5.375e-06</TD>
+<TD>4.125e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T050753-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.655340133</TD>
+<TD>27.64711040331</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0395</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827741</TD>
+<TD>58847.2138</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.655340133 27.64711040331</TD>
+<TD>0.00015440668 1.0047062e-06 -1.0113368e-06 0.00015440806</TD>
+<TD>meters</TD>
+<TD>3.95e-06</TD>
+<TD>3.985e-06</TD>
+<TD>3.915000000000001e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T050927-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6530704913</TD>
+<TD>27.64981005441</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0395</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827744</TD>
+<TD>58847.2149</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6530704913 27.64981005441</TD>
+<TD>0.00015440966 1.005807e-06 -1.0131668e-06 0.00015441299</TD>
+<TD>meters</TD>
+<TD>3.95e-06</TD>
+<TD>3.985e-06</TD>
+<TD>3.915000000000001e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T051101-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6578375728</TD>
+<TD>27.64443323307</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>J0395</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827745</TD>
+<TD>58847.216</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6578375728 27.64443323307</TD>
+<TD>0.0001544129 1.0055625e-06 -1.012872e-06 0.00015441001</TD>
+<TD>meters</TD>
+<TD>3.95e-06</TD>
+<TD>3.985e-06</TD>
+<TD>3.915000000000001e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T051236-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6550806545</TD>
+<TD>27.64715948393</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>zSDSS</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827742</TD>
+<TD>58847.2171</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6550806545 27.64715948393</TD>
+<TD>0.00015440553 1.0058865e-06 -1.0119101e-06 0.00015440474</TD>
+<TD>meters</TD>
+<TD>9.15e-06</TD>
+<TD>9.800000000000001e-06</TD>
+<TD>8.5e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T051330-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6522800181</TD>
+<TD>27.64993197768</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>zSDSS</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827746</TD>
+<TD>58847.2177</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6522800181 27.64993197768</TD>
+<TD>0.00015440452 1.005817e-06 -1.0092036e-06 0.0001544074</TD>
+<TD>meters</TD>
+<TD>9.15e-06</TD>
+<TD>9.800000000000001e-06</TD>
+<TD>8.5e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+<TR><TD>j02-20191230T051427-01_v202505 FITS</TD>
+<TD>JAST80,T80Cam</TD>
+<TD>180.6576184364</TD>
+<TD>27.64456281693</TD>
+<TD>2</TD>
+<TD>9216 9232</TD>
+<TD>0.00015433333333333334 0.00015433333333333334</TD>
+<TD>image/fits</TD>
+<TD>ICRS</TD>
+<TD>zSDSS</TD>
+<TD>https://archive.cefca.es/catalogues/vo/siap/jplus-dr4/reduced/get_fits?id=1827747</TD>
+<TD>58847.2184</TD>
+<TD>TPV</TD>
+<TD>4608.5 4616.5</TD>
+<TD>180.6576184364 27.64456281693</TD>
+<TD>0.00015440368 1.0055497e-06 -1.0087158e-06 0.00015440486</TD>
+<TD>meters</TD>
+<TD>9.15e-06</TD>
+<TD>9.800000000000001e-06</TD>
+<TD>8.5e-06</TD>
+<TD>C</TD>
+<TD>103023000</TD></TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+
+</RESOURCE>
+
+</VOTABLE>

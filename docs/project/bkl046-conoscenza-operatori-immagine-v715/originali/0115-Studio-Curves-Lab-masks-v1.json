@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_LABC_MASK_SEQUENCE",
+  "findings": [
+    "Nine native Float64 gamma1 palette cases:a only,joint ac and separate a-then-c with normal,inverted or disabled grayscale mask.12 Curves calls plus9 RGBWS setups.66 checks pass;mask pixels and enabled/inverted state preserved.",
+    "The mask contains weights0,0.25,0.5,0.75,1. Normal and inverted cases match per-stage affine blending with effective weight m and1-m respectively;disabled cases match full processing. First/final stage errors are at most3.45e-15. Fully protected pixels remain bit-identical to input;alpha unchanged.",
+    "Joint ac with b identity remains bit-identical to a alone in all three mask states. Split intermediate is identical to a alone. These checks confirm the original component omission;they do not resolve it.",
+    "Separate a-then-c with mask applied to both stages differs by0.023867560050575554 from the hypothetical all-selected ac composition blended only once at the end. With mask disabled,the difference is3.1086244689504383e-15. This comparison uses a source-informed mathematical composition,not a native joint ac result.",
+    "Mask placement/frequency is part of the workflow. A scoped unmasked split workaround must not be presented as equivalent to one final masked composition. Preserve mask pixels,state and each intermediate.",
+    "Extracted-archive replay exactly reproduces full analysis. No new random fields,training or scientific admission."
+  ],
+  "limitations": [
+    "One Float64 gamma1 RGB palette,fixed a/c curves and five grayscale mask weights. Other precision,RGB masks,out-of-range mask values,spaces,gamma and dynamic masks remain untested.",
+    "The once-final composition is a hypothetical numerical reference,not an executed corrected joint process. No equivalence claim for arbitrary workflows.",
+    "Synthetic behavior does not establish photometric integrity,scientific suitability or visual acceptance on astronomical masters."
+  ],
+  "verification": {
+    "file": "Verifica-Curves-Lab-masks-v1.json",
+    "sha256": "8de274bb548621efede2ef965a25990e07143e9e06921968b0cb454d81d9e02b"
+  },
+  "metrics": [
+    {
+      "case": "a_normal",
+      "firstStageMaxError": 3.4416913763379853e-15,
+      "finalStageMaxError": 3.4416913763379853e-15,
+      "effectiveWeightValues": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "fullyProtectedPixels": 832,
+      "fullyUnprotectedPixels": 816,
+      "maxDifferenceFromOneFinalMaskedACComposition": 0.6288414588467177,
+      "interpretation": "One-final-blend comparison is a hypothetical all-selected ac composition;not a native joint ac output or a validated workaround."
+    },
+    {
+      "case": "joint_normal",
+      "firstStageMaxError": 3.4416913763379853e-15,
+      "finalStageMaxError": 3.4416913763379853e-15,
+      "effectiveWeightValues": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "fullyProtectedPixels": 832,
+      "fullyUnprotectedPixels": 816,
+      "maxDifferenceFromOneFinalMaskedACComposition": 0.6288414588467177,
+      "interpretation": "One-final-blend comparison is a hypothetical all-selected ac composition;not a native joint ac output or a validated workaround."
+    },
+    {
+      "case": "split_normal",
+      "firstStageMaxError": 3.4416913763379853e-15,
+      "finalStageMaxError": 2.3314683517128287e-15,
+      "effectiveWeightValues": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "fullyProtectedPixels": 832,
+      "fullyUnprotectedPixels": 816,
+      "maxDifferenceFromOneFinalMaskedACComposition": 0.023867560050575554,
+      "interpretation": "One-final-blend comparison is a hypothetical all-selected ac composition;not a native joint ac output or a validated workaround."
+    },
+    {
+      "case": "a_inverted",
+      "firstStageMaxError": 2.6645352591003757e-15,
+      "finalStageMaxError": 2.6645352591003757e-15,
+      "effectiveWeightValues": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "fullyProtectedPixels": 816,
+      "fullyUnprotectedPixels": 832,
+      "maxDifferenceFromOneFinalMaskedACComposition": 0.6306964484008378,
+      "interpretation": "One-final-blend comparison is a hypothetical all-selected ac composition;not a native joint ac output or a validated workaround."
+    },
+    {
+      "case": "joint_inverted",
+      "firstStageMaxError": 2.6645352591003757e-15,
+      "finalStageMaxError": 2.6645352591003757e-15,
+      "effectiveWeightValues": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "fullyProtectedPixels": 816,
+      "fullyUnprotectedPixels": 832,
+      "maxDifferenceFromOneFinalMaskedACComposition": 0.6306964484008378,
+      "interpretation": "One-final-blend comparison is a hypothetical all-selected ac composition;not a native joint ac output or a validated workaround."
+    },
+    {
+      "case": "split_inverted",
+      "firstStageMaxError": 2.6645352591003757e-15,
+      "finalStageMaxError": 1.6653345369377348e-15,
+      "effectiveWeightValues": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "fullyProtectedPixels": 816,
+      "fullyUnprotectedPixels": 832,
+      "maxDifferenceFromOneFinalMaskedACComposition": 0.023867560050575554,
+      "interpretation": "One-final-blend comparison is a hypothetical all-selected ac composition;not a native joint ac output or a validated workaround."
+    },
+    {
+      "case": "a_disabled",
+      "firstStageMaxError": 3.4416913763379853e-15,
+      "finalStageMaxError": 3.4416913763379853e-15,
+      "effectiveWeightValues": [
+        1.0
+      ],
+      "fullyProtectedPixels": 0,
+      "fullyUnprotectedPixels": 4096,
+      "maxDifferenceFromOneFinalMaskedACComposition": 0.6306964484008378,
+      "interpretation": "One-final-blend comparison is a hypothetical all-selected ac composition;not a native joint ac output or a validated workaround."
+    },
+    {
+      "case": "joint_disabled",
+      "firstStageMaxError": 3.4416913763379853e-15,
+      "finalStageMaxError": 3.4416913763379853e-15,
+      "effectiveWeightValues": [
+        1.0
+      ],
+      "fullyProtectedPixels": 0,
+      "fullyUnprotectedPixels": 4096,
+      "maxDifferenceFromOneFinalMaskedACComposition": 0.6306964484008378,
+      "interpretation": "One-final-blend comparison is a hypothetical all-selected ac composition;not a native joint ac output or a validated workaround."
+    },
+    {
+      "case": "split_disabled",
+      "firstStageMaxError": 3.4416913763379853e-15,
+      "finalStageMaxError": 2.3314683517128287e-15,
+      "effectiveWeightValues": [
+        1.0
+      ],
+      "fullyProtectedPixels": 0,
+      "fullyUnprotectedPixels": 4096,
+      "maxDifferenceFromOneFinalMaskedACComposition": 3.1086244689504383e-15,
+      "interpretation": "One-final-blend comparison is a hypothetical all-selected ac composition;not a native joint ac output or a validated workaround."
+    }
+  ],
+  "archive": "Prove-Curves-Lab-masks-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

@@ -1,0 +1,59 @@
+{
+  "status": "FROZEN_BEFORE_NATIVE_POSITIVE_MAD_BACKGROUND_CONTRAST",
+  "input": {
+    "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\spcc-gaussian-noise-input-v1\\low-development-1\\pixels-rgb.npy",
+    "sha256": "3b65de4a48fcd48ed397e51277c7465ce5dde141b085e3c806d9584e0091d9c4"
+  },
+  "pairedBaseline": [
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-spcc-gaussian-noise-20261014-v1\\low-development-1\\input.xisf",
+      "sha256": "8dcdd860e7e4ae7974aaee3c268e38f6a906c76f619a5d64b0f93f1356cc0551"
+    },
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-spcc-gaussian-noise-20261014-v1\\low-development-1\\output.xisf",
+      "sha256": "8a6fa8a505409ed6cff76a5338202a8ec45c4046a34f36d91e45bd649400db59"
+    },
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-spcc-gaussian-noise-20261014-v1\\low-development-1\\parameters.js",
+      "sha256": "82f09ba2d7691f4f2ba2c6478de9a52e1fb545b6047f5e904b9b520b44483a92"
+    },
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-spcc-gaussian-noise-20261014-v1\\low-development-1\\receipt.json",
+      "sha256": "2c8f76db2cdfe9a2e7cf34d511f1a8b5415ec07d538dcdbd843b6cf89cf4f762"
+    }
+  ],
+  "inputStatistics": [
+    {
+      "channel": 0,
+      "median": 0.02000422216951847,
+      "rawMAD": 0.00020386278629302979
+    },
+    {
+      "channel": 1,
+      "median": 0.02000505104660988,
+      "rawMAD": 0.0002045789733529091
+    },
+    {
+      "channel": 2,
+      "median": 0.02000381238758564,
+      "rawMAD": 0.00020366627722978592
+    }
+  ],
+  "variableChanged": "neutralizeBackground=false totrue;otherparameters/input fixedexceptownedoutputdirectory.",
+  "applyCalibration": true,
+  "backgroundReferenceViewId": "",
+  "backgroundUseROI": false,
+  "backgroundLow": -2.8,
+  "backgroundHigh": 2,
+  "plannedNativeAttempts": 1,
+  "reusedDevelopmentNoiseImage": true,
+  "newIndependentNoiseImages": 0,
+  "purpose": "Compare nondegenerate noisybackground branch withpaired BN-disabledbaseline andearlierzeroMAD observations. Recordactualreference/affine/clipping effects withoutprespecifiedphysicalneutrality oruncertainty acceptance.",
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "limits": [
+    "Previously generated development image reused;notnew heldoutdata,notanotherindependentnoise realization.",
+    "One fixedpoint-sampledGaia scene andGaussianregime; no real-sky/diffuse-preservation validation.",
+    "RawMAD statistic isnotclaimed tobe nativeinternal sigma/reference-support estimator."
+  ]
+}

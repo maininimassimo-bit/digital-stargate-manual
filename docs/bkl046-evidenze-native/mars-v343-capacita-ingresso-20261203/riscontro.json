@@ -1,0 +1,35 @@
+{
+  "scope": "Offline launcher entry with real R4 static pins and O: space read, test trust/process identity/admission boundary",
+  "cases": [
+    {
+      "name": "missing",
+      "expected": "GAIA_LAUNCH_CAPACITY_POLICY",
+      "simulatedAdmissionCalls": 0
+    },
+    {
+      "name": "wrong-type",
+      "expected": "GAIA_LAUNCH_CAPACITY_POLICY",
+      "simulatedAdmissionCalls": 0
+    },
+    {
+      "name": "insufficient",
+      "minimumFreeBytes": 274877906944,
+      "expected": "GAIA_LAUNCH_CAPACITY_LOW",
+      "simulatedAdmissionCalls": 0
+    },
+    {
+      "name": "sufficient",
+      "minimumFreeBytes": 1,
+      "expected": "OFFLINE_INTERCEPT_BEFORE_R4",
+      "simulatedAdmissionCalls": 1
+    }
+  ],
+  "availableBytes": 230883328,
+  "candidateArchiveSha256": "7f68db5cf241ed437872488b90bc6352b999665a1c43b2a7f56db64fa64aeb10",
+  "candidateLauncherSha256": "46baef8e6c075dedc32911fa41545bd0e590d8939ea899b3bc5783b5fe23271d",
+  "canonicalActiveUnchangedSha256": "8928901db1f608b24d46a610f5707625073d586c0977b2129ccfc5321fe64a5a",
+  "claimFiles": 0,
+  "admissionRequested": false,
+  "pixInsightStarted": false,
+  "scientificAcceptance": false
+}

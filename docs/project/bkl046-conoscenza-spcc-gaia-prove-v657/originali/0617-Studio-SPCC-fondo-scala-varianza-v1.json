@@ -1,0 +1,55 @@
+{
+  "status": "VERIFIED_RECORDED_ORACLE_BACKGROUND_VARIANCE_SCALE_NOT_PHYSICAL_NOISE_GAIN",
+  "archiveSha256": "6f2fd1a1d1733858444bebc5f73292e2875b3f882a6cfce4a990846996267ce0",
+  "explicitParentNoiseArchiveSha256": "ce475f3a736d6428bb985db0c3fc4aed4263fa43ec8856f7ce6340f9f7980e1d",
+  "sourcePathsAccessed": false,
+  "maskDefinition": "All three expected-noiseless parent channels equal Float32(.02); exact generator oracle, fixed before original noise draw but selected here for posthoc diagnosis.",
+  "channelDiagnostics": [
+    {
+      "channel": 0,
+      "oracleBackgroundPixels": 935638,
+      "whiteBaselineSampleVariance": 8.993013919057812e-08,
+      "outputSampleVariance": 4.912465567250673e-06,
+      "sampleVarianceRatio": 54.625352651131514,
+      "empiricalAffineSlopeSquared": 54.62535235028839,
+      "relativeVarianceScalingResidual": 5.5073900995239455e-09,
+      "measuredBackgroundStdRatio": 7.390896606713661,
+      "label": "Posthoc sample variance over known-generator background pixels, not an operational noise estimator or ensemble uncertainty."
+    },
+    {
+      "channel": 1,
+      "oracleBackgroundPixels": 935638,
+      "whiteBaselineSampleVariance": 3.653420413265401e-08,
+      "outputSampleVariance": 1.9956937834244027e-06,
+      "sampleVarianceRatio": 54.62535261964735,
+      "empiricalAffineSlopeSquared": 54.62535478208353,
+      "relativeVarianceScalingResidual": -3.9586675049108067e-08,
+      "measuredBackgroundStdRatio": 7.390896604583733,
+      "label": "Posthoc sample variance over known-generator background pixels, not an operational noise estimator or ensemble uncertainty."
+    },
+    {
+      "channel": 2,
+      "oracleBackgroundPixels": 935638,
+      "whiteBaselineSampleVariance": 5.495897959493318e-08,
+      "outputSampleVariance": 3.002153640030828e-06,
+      "sampleVarianceRatio": 54.62535262040427,
+      "empiricalAffineSlopeSquared": 54.62535457702258,
+      "relativeVarianceScalingResidual": -3.581886698356129e-08,
+      "measuredBackgroundStdRatio": 7.390896604634939,
+      "label": "Posthoc sample variance over known-generator background pixels, not an operational noise estimator or ensemble uncertainty."
+    }
+  ],
+  "conditionalIdentity": "For deterministic a,b and the same pixels, Var(aX+b)=a^2 Var(X). Native estimated background and normalization depend on the data: this sample identity does not validate marginal uncertainty/covariance.",
+  "noiseOrPhotonImprovementEstablished": false,
+  "realMasterEstimatorAdmitted": false,
+  "nativeExecutions": 0,
+  "newIndependentNoiseImages": 0,
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "limits": [
+    "One previously used development realization, one fixed scene; no new independent test or acceptance tuning.",
+    "Known-noiseless mask is unavailable on real masters without additional justified background evidence.",
+    "Global scale approximately7.3909 increases descriptive samplevariance roughly54.63fold; not evidence of increased photons or better SNR.",
+    "Background/range estimation creates data dependence; no marginal uncertainty propagation or calibrated coverage established."
+  ]
+}

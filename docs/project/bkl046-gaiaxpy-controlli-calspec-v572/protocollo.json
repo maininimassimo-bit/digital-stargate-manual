@@ -1,0 +1,49 @@
+{
+  "schema": "BKL046_GAIAXPY_CALSPEC_ANCHOR_CONTROL_V1",
+  "gaiaxpy": "2.2.0",
+  "binsNm": [
+    [
+      400,
+      500
+    ],
+    [
+      500,
+      600
+    ],
+    [
+      600,
+      700
+    ],
+    [
+      700,
+      800
+    ],
+    [
+      800,
+      900
+    ],
+    [
+      900,
+      950
+    ]
+  ],
+  "normalization": "None; integrate absolute flux density",
+  "gaiaToFlamFactor": 100,
+  "targets": {
+    "GD153": {
+      "sourceId": "3944400490365194368",
+      "csv": "GD153-continuous-row.csv",
+      "csvSha256": "4081b50b07f930e07f6c611ebcc5675a356817836a52362b2f46b124a051ae1f",
+      "reference": "gd153_stiswfcnic_004.fits",
+      "referenceSha256": "008391418ce4ed0d3b37b7993d7fe5cbdd3dcbd422295b62e52bb19215dbf6b4"
+    },
+    "GD71": {
+      "sourceId": "3348071631670500736",
+      "csv": "GD71-continuous-row.csv",
+      "csvSha256": "03e8a9193870df00c52e9fc2da15a407003dadebe7f5e208555b8b723f168b58",
+      "reference": "gd71_stiswfcnic_004.fits",
+      "referenceSha256": "cd343c71be682cf4af45c6a7be1ef49ff5f65eeccae9ad94d7b3825df382748b"
+    }
+  },
+  "scope": "CALSPEC anchor control, not calibration holdout. Two WDs whose CALSPEC spectra anchor the Gaia SPSS scale; broad bins reduce sensitivity to unmatched line-spread functions but do not model those functions."
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_CENTERED_KERNEL_REOPEN_AND_METRICS",
+  "verification": {
+    "file": "Verifica-centered-background-native-v1.json",
+    "sha256": "1eec9f3a12544e908be04c056be7821ec53eceaa017d698878a21dac43ca9b9f"
+  },
+  "findings": [
+    "Centered3x3separablekernel reproduced by nativePixelMath with64bitworkingimage, norescale/truncate; all15x15interiortilepixels checked.",
+    "Sixteen centeredoutputmeasurementseries(4sourceconfigs x2apertures x2backgroundpolicies) matchpreviousanalyticstudy retainedmetrics; untreatedcontrols remain priorstudy.",
+    "All4nativeoutputs finite,savedXISF and reopenedexactly; fullinput/output,parameters andHistory archived."
+  ],
+  "scope": "Nativeprocessing confirmed for thislinearoperator; aperture/backgroundmetrics computedoutsidePixInsight using declaredrectangles. No calibrationorheldoutverification.",
+  "priorEvidence": {
+    "file": "Studio-centered-background-dev-v1.json",
+    "sha256": "7cd9ea511546965005c99a84e87c9845363c83198b5811f2ef69b55f7437b839"
+  },
+  "remaining": [
+    "Realisticgradient/contamination,candidateprocess comparisons, calibrateduncertaintycoverage andheldoutverification."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-centered-background-native-v1.zip"
+}

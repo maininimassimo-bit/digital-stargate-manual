@@ -1,0 +1,8 @@
+# BKL-051 · Tracciabilità della correzione ARB dell’API-probe R4
+
+Il rilievo ARB-APIOP-R4-001 riguardava i listener di errore e chiusura del processo figlio, che nella versione respinta venivano installati dopo una validazione in grado di sollevare un’eccezione. La verifica di custodia rilega il rilievo originario e la sua riproduzione al modulo successivo probe_common_owner_r3.cjs. Per tutti i sei descrittori presenti nel runtime storico di DSG-Shared, l’impronta del modulo coincide con quella fissata dal descrittore e con la copia del sorgente nella rispettiva operazione.
+
+- Due operazioni hanno un rilascio ordinario R4 con uscita zero e acquisizione e originale coincidenti con il registro. Sono stati riletti 624 membri dei due archivi permanenti. Le contabilità applicative dichiarano che l’accettazione scientifica non è avvenuta.
+- Quattro operazioni hanno disposizioni storiche per interruzione senza finalizzazione scientifica. I loro originali coincidono col registro e manca una ricevuta di rilascio ordinario. Tutte riportano il marker PROBE_PASSED. Due registrano anche un’uscita zero osservata.
+
+Due esecuzioni del verificatore hanno prodotto lo stesso dossier, archiviato sul volume fisico K. La sintesi conserva lo SHA-256 del rapporto dettagliato. Il registro attivo è rimasto invariato. La verifica copre i descrittori storici dell’API-probe. La candidatura F06 di produzione richiede il proprio bootstrap di fiducia e l’ammissione canonica. Nessuna nuova prova PixInsight è stata avviata. [Verifica dei prerequisiti F06](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/5b0467d694fc4c1378945202a129039cdf8e85f0)

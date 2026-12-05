@@ -1,0 +1,111 @@
+{
+  "status": "VERIFIED_NATIVE_FAILURES_AND_EXACT_PIXEL_ROLLBACK",
+  "sourceReport": {
+    "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Studio-SPCC-rumore-Gaussiano-v2.json",
+    "sha256": "2ce0799d38274aefd13ea27534e231dec07a92b3a8c3b4c59e2d0382ba9be770"
+  },
+  "failedAttempts": [
+    {
+      "id": "high-development-1",
+      "nativeReturn": false,
+      "inputOutputPixelsExactlyEqual": true,
+      "nativeErrorLines": [
+        "[2026-10-14 10:18:04] *** Error: Insufficient data: only 2 sample(s) are available; at least 5 are required."
+      ],
+      "consoleSha256": "75a0c165042f7370b8f79cac1a08086d826179bb63f30a0b616ecaa44418ca96",
+      "appliedCalibrationGainEstimate": null,
+      "interpretation": "Outputgain1 isunchanged input afternative failure/rollback, not a recoveredcalibration orvalidcolorresult."
+    },
+    {
+      "id": "high-development-2",
+      "nativeReturn": false,
+      "inputOutputPixelsExactlyEqual": true,
+      "nativeErrorLines": [
+        "[2026-10-14 10:18:08] *** Error: Insufficient data: only 2 sample(s) are available; at least 5 are required."
+      ],
+      "consoleSha256": "00f72de104d5881d38f7067a3769a7df46aae09dcf1176dbc6927da982f489cb",
+      "appliedCalibrationGainEstimate": null,
+      "interpretation": "Outputgain1 isunchanged input afternative failure/rollback, not a recoveredcalibration orvalidcolorresult."
+    },
+    {
+      "id": "high-development-3",
+      "nativeReturn": false,
+      "inputOutputPixelsExactlyEqual": true,
+      "nativeErrorLines": [
+        "[2026-10-14 10:18:13] *** Error: Insufficient data: only 2 sample(s) are available; at least 5 are required."
+      ],
+      "consoleSha256": "0cc88d14fb178823f5ec8bb0a4c10eadb18d628b50824c9e4db4c492c2119d6c",
+      "appliedCalibrationGainEstimate": null,
+      "interpretation": "Outputgain1 isunchanged input afternative failure/rollback, not a recoveredcalibration orvalidcolorresult."
+    },
+    {
+      "id": "high-development-4",
+      "nativeReturn": false,
+      "inputOutputPixelsExactlyEqual": true,
+      "nativeErrorLines": [
+        "[2026-10-14 10:18:18] *** Error: Insufficient data: only 2 sample(s) are available; at least 5 are required."
+      ],
+      "consoleSha256": "970be191e8576ef60eadba44f72de5e3e814650d5257605cd129f8130c1b667d",
+      "appliedCalibrationGainEstimate": null,
+      "interpretation": "Outputgain1 isunchanged input afternative failure/rollback, not a recoveredcalibration orvalidcolorresult."
+    },
+    {
+      "id": "high-verification-1",
+      "nativeReturn": false,
+      "inputOutputPixelsExactlyEqual": true,
+      "nativeErrorLines": [
+        "[2026-10-14 10:18:23] *** Error: Insufficient data: only 2 sample(s) are available; at least 5 are required."
+      ],
+      "consoleSha256": "7c2e5379dcb38327b355ffbbb678b2e311d4901cec34727ad102fe02e64e365c",
+      "appliedCalibrationGainEstimate": null,
+      "interpretation": "Outputgain1 isunchanged input afternative failure/rollback, not a recoveredcalibration orvalidcolorresult."
+    },
+    {
+      "id": "high-verification-2",
+      "nativeReturn": false,
+      "inputOutputPixelsExactlyEqual": true,
+      "nativeErrorLines": [
+        "[2026-10-14 10:18:27] *** Error: Insufficient data: only 2 sample(s) are available; at least 5 are required."
+      ],
+      "consoleSha256": "f4071840a4aea5500290bed7034ed7e853ba3c4bc2a261843cfee937398ffc8c",
+      "appliedCalibrationGainEstimate": null,
+      "interpretation": "Outputgain1 isunchanged input afternative failure/rollback, not a recoveredcalibration orvalidcolorresult."
+    },
+    {
+      "id": "high-verification-3",
+      "nativeReturn": false,
+      "inputOutputPixelsExactlyEqual": true,
+      "nativeErrorLines": [
+        "[2026-10-14 10:18:32] *** Error: Insufficient data: only 1 sample(s) are available; at least 5 are required."
+      ],
+      "consoleSha256": "e583e28177d809fd888e92a7c298ff613cc32aaa13784cd78316556c67be8ba9",
+      "appliedCalibrationGainEstimate": null,
+      "interpretation": "Outputgain1 isunchanged input afternative failure/rollback, not a recoveredcalibration orvalidcolorresult."
+    },
+    {
+      "id": "high-verification-4",
+      "nativeReturn": false,
+      "inputOutputPixelsExactlyEqual": true,
+      "nativeErrorLines": [
+        "[2026-10-14 10:18:37] *** Error: Insufficient data: only 2 sample(s) are available; at least 5 are required."
+      ],
+      "consoleSha256": "3c9c1ab6ed2f06806922249a750a6cc596dc7592167ee9c5c2722010acb91819",
+      "appliedCalibrationGainEstimate": null,
+      "interpretation": "Outputgain1 isunchanged input afternative failure/rollback, not a recoveredcalibration orvalidcolorresult."
+    }
+  ],
+  "successfulAttempts": 8,
+  "allHighNoiseAttemptsFailed": true,
+  "heldoutHighNoiseSuccesses": 0,
+  "heldoutHighNoiseAttempts": 4,
+  "heldoutLowNoiseSuccesses": 4,
+  "heldoutLowNoiseAttempts": 4,
+  "maximumSuccessfulRelativeGainError": 0.007466452697537318,
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "limits": [
+    "Only tested scene/configuration; no universal noise threshold, SNR estimator validation or learned workflow decision.",
+    "Report v2 gain1/errors on false returns describe unchanged output pixels and must not be treated as estimated calibration errors.",
+    "Native receipt completion doesnot imply processsuccess; eightfalse returns retained."
+  ]
+}

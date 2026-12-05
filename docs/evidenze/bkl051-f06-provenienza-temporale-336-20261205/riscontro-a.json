@@ -1,0 +1,103 @@
+{
+  "cameraAcquired": false,
+  "clockAndEdgeInputsAreSynthetic": true,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "refusals": [
+    {
+      "case": "ascom_getter_instead_of_physical_edge",
+      "error": "F06_CLOCK_SOURCE"
+    },
+    {
+      "case": "host_return_instead_of_exposure_start",
+      "error": "F06_CLOCK_START_OUTSIDE_TOLERANCE"
+    },
+    {
+      "case": "unbound_telemetry",
+      "error": "F06_CLOCK_TELEMETRY_PIN"
+    },
+    {
+      "case": "moved_clock_anchor",
+      "error": "F06_CLOCK_ANCHOR_INCONSISTENT"
+    },
+    {
+      "case": "outside_anchored_monotonic_span",
+      "error": "F06_CLOCK_EDGE_UNBRACKETED"
+    },
+    {
+      "case": "different_frame_hash",
+      "error": "F06_CLOCK_FRAME_BINDING"
+    },
+    {
+      "case": "different_clock_attestation",
+      "error": "F06_CLOCK_ATTESTATION_BINDING"
+    },
+    {
+      "case": "image_ready_before_measured_end",
+      "error": "F06_CLOCK_EDGE_HOST_ORDER"
+    },
+    {
+      "case": "wrong_capture_slot",
+      "error": "REVIEW_SLOT_BINDING"
+    },
+    {
+      "case": "widened_tolerance_declared_by_witness",
+      "error": "F06_CLOCK_TOLERANCE_POLICY"
+    },
+    {
+      "case": "narrowed_drift_declared_by_witness",
+      "error": "F06_CLOCK_RATE_POLICY"
+    },
+    {
+      "case": "midpoint_plausible_but_full_edge_interval_too_wide",
+      "error": "F06_CLOCK_START_OUTSIDE_TOLERANCE"
+    },
+    {
+      "case": "spoofed_canonical_number_on_supplement",
+      "error": "REVIEW_SLOT_BINDING"
+    },
+    {
+      "case": "shifted_reconnection_review_order",
+      "error": "REVIEW_SLOT_BINDING"
+    },
+    {
+      "case": "mislabeled_provenance",
+      "error": "REVIEW_SLOT_BINDING"
+    },
+    {
+      "case": "roster_binding_altered",
+      "error": "REVIEW_EVIDENCE_BINDING"
+    },
+    {
+      "case": "supplement_frames_missing",
+      "error": "REVIEW_SLOT_COUNT"
+    }
+  ],
+  "result": {
+    "admissionRequested": false,
+    "cameraOrAttestationsAuthenticated": false,
+    "evidenceSha256": "bfef1c74d4c9b0cdf7b1c0fe8e9c6089594eb9a80dbfb5e7b1670aff37b425d3",
+    "productionQualified": false,
+    "rosterSha256": "263ec43ff4c0ad7c6f3fc05097550a0823715240b1943913396b8b19305da807",
+    "schema": "BKL051_F06_REVIEW_336_EDGE_CHECK_V1",
+    "sessions": [
+      {
+        "checkedFrames": 168,
+        "checkedPriorToFirstGaps": 28,
+        "maxEdgeIntervalWidthMs": 0.127400292,
+        "maxGapIntervalWidthMs": 0.254800576,
+        "session": 1
+      },
+      {
+        "checkedFrames": 168,
+        "checkedPriorToFirstGaps": 28,
+        "maxEdgeIntervalWidthMs": 0.127400292,
+        "maxGapIntervalWidthMs": 0.254800584,
+        "session": 2
+      }
+    ],
+    "telemetrySha256": "9553811f767eda3b8dcc453f8a525eaad904ba2a30a34b476e924f48b803d65f"
+  },
+  "schema": "BKL051_F06_REVIEW_336_EDGE_TEST_V1",
+  "scientificClosures": 0
+}

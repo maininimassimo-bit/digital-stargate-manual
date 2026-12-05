@@ -1,0 +1,11 @@
+# BKL-051 F06 — identificabilità rispetto all’ordine di acquisizione
+
+L’audit rilegge il CSV congelato delle 240 pose e usa la stessa funzione di contrasto dell’analisi F06. Per i 16 blocchi connessi di ogni sessione, il modello di ordine include un effetto additivo del quartetto e uno della posizione nel quartetto. Il rango è calcolato con aritmetica razionale. Le prove con derive inserite sono sintetiche e servono a verificare la sensibilità del disegno.
+
+Su entrambe le sessioni, D1 occupa sempre i posti 1 e 4 di ciascun quartetto, D2 i posti 2 e 3. La durata è quindi confusa con la posizione. Dopo il controllo dell’ordine, le celle del disegno aggiungono 5 dei 7 gradi di libertà necessari. I quattro contrasti condizionati di pausa sono stimabili. Nessuno dei quattro contrasti condizionati del cambio di durata è stimabile con quel modello di ordine. Il contrasto corrente può riportare un cambio apparente di ±4 unità a fronte della sola deriva lineare sintetica di un’unità per blocco. Il segno si inverte fra le sessioni. Per le riconnessioni la stessa deriva produce −1 in sessione 1 e +1 in sessione 2. La cancellazione tra sessioni dipende da derive uguali.
+
+Sono state confrontate due varianti matematiche. Riequilibrare la durata in tutti i posti e conservare le altre assegnazioni rende stimabile l’effetto principale della durata, ma recupera solo 6 dei 7 gradi di libertà. Una seconda variante cambia la durata in quattro blocchi per sessione e conserva le frequenze delle celle pausa × cambio × durata, oltre al bilanciamento delle durate per quartetto. Lascia diseguali le frequenze delle durate per posizione e recupera tutti e 7 i gradi di libertà se l’analisi include esplicitamente gli effetti di ordine. Il controllo con effetti imposti e deriva additiva li recupera con errore numerico al massimo di 2,4 × 10⁻¹⁴. La semplice statistica di contrasto rimane sensibile alla deriva anche su questa variante.
+
+Il CSV operativo conserva lo SHA-256 originale. Le varianti documentano l’identificabilità e non costituiscono un piano di acquisizione approvato. Restano da fissare l’assetto di acquisizione e il modello d’analisi prima della prova fisica. Due esecuzioni hanno prodotto lo stesso JSON su K.
+
+[Fascicolo di acquisizione F06](../bkl051-f06-fascicolo-acquisizione-695a-m-20261204/README.md)

@@ -1,0 +1,187 @@
+{
+  "schema": "BKL046-NGC1850-raw-bias-v675",
+  "calwf3SourceCommit": "733bd3e2ff44ecab9721f33b52e7157a1f1eeca7",
+  "replay": [
+    {
+      "root": "ibch01ttq",
+      "filter": "F656N",
+      "cleanPixels": 1034752,
+      "defaultBiasDN": 2503.300048828125,
+      "gainC": 1.559999942779541,
+      "meanGain": 1.559999942779541,
+      "flatUnit": "UNITLESS",
+      "darkUnit": null,
+      "branches": {
+        "primary": {
+          "percentiles05_50_95Electrons": [
+            -3.7424118959350494e-07,
+            1.9993559585707033e-09,
+            3.862197316850665e-07
+          ],
+          "p99AbsElectrons": 1.5225928732576186e-06
+        },
+        "alternateDarkTime": {
+          "percentiles05_50_95Electrons": [
+            -0.008722065105420706,
+            -0.0034119512107326777,
+            -0.0004050742026644245
+          ],
+          "p99AbsElectrons": 0.023558930951666637
+        },
+        "alternateSingleAmpGain": {
+          "percentiles05_50_95Electrons": [
+            -3.7424118959350494e-07,
+            1.9993559585707033e-09,
+            3.862197316850665e-07
+          ],
+          "p99AbsElectrons": 1.5225928732576186e-06
+        }
+      }
+    },
+    {
+      "root": "ibch01tvq",
+      "filter": "F502N",
+      "cleanPixels": 1034745,
+      "defaultBiasDN": 2503.300048828125,
+      "gainC": 1.559999942779541,
+      "meanGain": 1.559999942779541,
+      "flatUnit": "UNITLESS",
+      "darkUnit": null,
+      "branches": {
+        "primary": {
+          "percentiles05_50_95Electrons": [
+            -4.6006269656118086e-07,
+            4.283920329584134e-09,
+            4.910412345182635e-07
+          ],
+          "p99AbsElectrons": 1.2638169803835639e-06
+        },
+        "alternateDarkTime": {
+          "percentiles05_50_95Electrons": [
+            -0.009609468492719087,
+            -0.00375927738965931,
+            -0.0004459447011649691
+          ],
+          "p99AbsElectrons": 0.02599398643565513
+        },
+        "alternateSingleAmpGain": {
+          "percentiles05_50_95Electrons": [
+            -4.6006269656118086e-07,
+            4.283920329584134e-09,
+            4.910412345182635e-07
+          ],
+          "p99AbsElectrons": 1.2638169803835639e-06
+        }
+      }
+    },
+    {
+      "root": "ibch01u9q",
+      "filter": "F673N",
+      "cleanPixels": 1034745,
+      "defaultBiasDN": 2503.300048828125,
+      "gainC": 1.559999942779541,
+      "meanGain": 1.559999942779541,
+      "flatUnit": "UNITLESS",
+      "darkUnit": null,
+      "branches": {
+        "primary": {
+          "percentiles05_50_95Electrons": [
+            -4.3477077369402647e-07,
+            4.481211846041333e-09,
+            4.624796380525704e-07
+          ],
+          "p99AbsElectrons": 1.234539124865818e-06
+        },
+        "alternateDarkTime": {
+          "percentiles05_50_95Electrons": [
+            -0.00921965148106376,
+            -0.003607423410945554,
+            -0.00042814272676015055
+          ],
+          "p99AbsElectrons": 0.024924244145980663
+        },
+        "alternateSingleAmpGain": {
+          "percentiles05_50_95Electrons": [
+            -4.3477077369402647e-07,
+            4.481211846041333e-09,
+            4.624796380525704e-07
+          ],
+          "p99AbsElectrons": 1.234539124865818e-06
+        }
+      }
+    }
+  ],
+  "biasFrames": [
+    {
+      "root": "ib91jak3q",
+      "serialChannels": {
+        "A": {
+          "colsFits": [
+            18,
+            25
+          ],
+          "medianDN": 2503.5,
+          "rowP05P50P95DN": [
+            2502.0,
+            2503.5,
+            2504.5
+          ],
+          "offsetToDefaultDN": 0.199951171875,
+          "offsetToDefaultElectrons": 0.31192381668370217
+        },
+        "C": {
+          "colsFits": [
+            2074,
+            2103
+          ],
+          "medianDN": 2503.0,
+          "rowP05P50P95DN": [
+            2502.075,
+            2503.0,
+            2504.0
+          ],
+          "offsetToDefaultDN": -0.300048828125,
+          "offsetToDefaultElectrons": -0.46807615470606834
+        }
+      },
+      "insertionMedianRawDN": 2503.0
+    },
+    {
+      "root": "ib91j8d2q",
+      "serialChannels": {
+        "A": {
+          "colsFits": [
+            18,
+            25
+          ],
+          "medianDN": 2503.0,
+          "rowP05P50P95DN": [
+            2501.5,
+            2503.0,
+            2504.0
+          ],
+          "offsetToDefaultDN": -0.300048828125,
+          "offsetToDefaultElectrons": -0.46807615470606834
+        },
+        "C": {
+          "colsFits": [
+            2074,
+            2103
+          ],
+          "medianDN": 2503.0,
+          "rowP05P50P95DN": [
+            2502.0,
+            2503.0,
+            2503.5
+          ],
+          "offsetToDefaultDN": -0.300048828125,
+          "offsetToDefaultElectrons": -0.46807615470606834
+        }
+      },
+      "insertionMedianRawDN": 2503.0
+    }
+  ],
+  "serialMediansAreDiagnosticOnly": true,
+  "cteExecuted": false,
+  "scientificClosures": 0
+}

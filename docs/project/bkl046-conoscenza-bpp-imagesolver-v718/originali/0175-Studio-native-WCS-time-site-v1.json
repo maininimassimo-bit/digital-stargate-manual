@@ -1,0 +1,106 @@
+{
+  "date": "2026-10-13",
+  "status": "ORIGINAL_WCS_CLASS_AND_CATALOG_HELPER_NATIVE_TIME_SITE_CONTRACTS_NOT_CELESTIAL_ACCURACY",
+  "nativeBuild": 1706,
+  "receipt": {
+    "status": "COMPLETED_DIAGNOSTICS",
+    "build": 1706,
+    "scope": "Original complete WCSKeywords class onownednative ImageWindow;original Catalog.newPosition staticmethod/native Position/ObserverPosition;time/sitecontracts only,notcelestial solving",
+    "cases": [
+      {
+        "start": 2460676.5,
+        "end": null,
+        "observation": 2460676.5006944444,
+        "propertySet": [],
+        "caseID": "fits_start_exposure_midpoint",
+        "status": "OBSERVED"
+      },
+      {
+        "start": 2460676.5,
+        "end": 2460676.5027777776,
+        "observation": 2460676.501388889,
+        "propertySet": [],
+        "caseID": "fits_end_over_exposure",
+        "status": "OBSERVED"
+      },
+      {
+        "start": null,
+        "end": null,
+        "observation": null,
+        "propertySet": [],
+        "caseID": "fits_end_without_start",
+        "status": "OBSERVED"
+      },
+      {
+        "start": 2460676.5,
+        "end": 2460676.5027777776,
+        "observation": 2460676.501388889,
+        "propertySet": [],
+        "caseID": "fits_reversed_dates_reordered",
+        "status": "OBSERVED"
+      },
+      {
+        "start": 2460676.5,
+        "end": null,
+        "observation": 2460676.5006944444,
+        "propertySet": [
+          true,
+          true
+        ],
+        "caseID": "xisf_property_time_exposure_precedence",
+        "status": "OBSERVED"
+      },
+      {
+        "start": 2460676.5,
+        "end": null,
+        "observation": 2460676.5,
+        "propertySet": [],
+        "caseID": "fits_start_only",
+        "status": "OBSERVED"
+      },
+      {
+        "lon": 0,
+        "lat": 10,
+        "directTopocentric": true,
+        "chosenTopocentric": false,
+        "caseID": "site_0_10",
+        "status": "OBSERVED"
+      },
+      {
+        "lon": 10,
+        "lat": 0,
+        "directTopocentric": true,
+        "chosenTopocentric": false,
+        "caseID": "site_10_0",
+        "status": "OBSERVED"
+      },
+      {
+        "lon": 10,
+        "lat": 10,
+        "directTopocentric": true,
+        "chosenTopocentric": true,
+        "caseID": "site_10_10",
+        "status": "OBSERVED"
+      }
+    ],
+    "actualCelestialImageSolutions": 0,
+    "independentNoiseFields": 0
+  },
+  "findings": [
+    "Exact completeWCSKeywords class46..533 executed onownednative ImageWindow withFITSKeyword/nativeview properties;not savedfile-format decode.",
+    "Start2025-01-01 plus120s exposure yieldsobservation+60s whileendTime remainsnull;explicitend+240s overridesexposure forobservation+120s.",
+    "Endwithoutstart nulls start/end/observation;endbeforestart reordersdates;startonly yieldsobservation=start inselectedcases.",
+    "Nativeview start2025/exposure120 properties override conflictingFITS start2000/exposure60 inselectedfixture;bothproperties set successfully.",
+    "NativeObserverPosition withlongitude0/latitude10 andlongitude10/latitude0 configuresnativePosition topocentric:true. Exactselected Catalog.newPosition returnsfalse forbothsitezeroaxis cases despite requestedtopocentric:true. Withaxes10/10 bothdirect/helper aretrue.",
+    "SourceAstrometricMetadata acceptsnonnullzeroaxes inExtractMetadata;fullactualclass/window-to-catalog connection andcelestialeffects remain untested."
+  ],
+  "limitations": [
+    "Nine contract cases,sixownedin-memoryimagewindows,nosavedformatfiles orimageastrometricsolutions;zeroindependentnoisefields.",
+    "OriginalWCS class andselectedcataloghelper,nativeView/Position/ObserverPosition;fullAstrometricMetadata andcataloglibrary notinstantiated.",
+    "No measuredphysicalexposuretimeline,proper-motion/parallax/topocentriccoordinate error orscientific solveraccuracy.",
+    "Data/resourceintegrity ofnativeunitstudy retained separately;theseconfiguration/timeprobes do notvalidateephemerisnumerics.",
+    "Fullviewdoc onlysetPropertyValue sectionread;ObserverPosition extractedtext fullyread,notrenderedlayout."
+  ],
+  "activatedInPortal": false,
+  "completeStudy": false
+}

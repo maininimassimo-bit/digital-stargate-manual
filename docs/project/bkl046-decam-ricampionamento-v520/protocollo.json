@@ -1,0 +1,20 @@
+{
+  "schema": "BKL046_DECAM_S12_RESAMPLING_CONTROL_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "datasets": {
+    "BKL046-DECam-bordi-FITS-v512": [
+      "2b4bc499dc8d4a0e8e3148469b4757aacc6db0444780a2497a2bcc6c2672176a",
+      "cc0522f8e12fa9eaaec17015f8eac89a3796fd1b45415de618e3bc595e7d25a2",
+      "ccb15336291af258db43822da9e29f1c74b138fd6c91b32c3457bcec1cac9ae1",
+      "aab68dd30cd5df7ff58c117ab2614ac95b3c76aa12dccdab2dfb83853eaa6e5a"
+    ],
+    "BKL046-DECam-bordi-holdout-FITS-v519": [
+      "efcfbca87965fd1ab1c5ffa636fe19d65d6072c1c73e26768f2663c655df4855",
+      "2db56522140a9c7ff3a4fc0483fd6ae4046f4febc41e504bfb3101bb30311852",
+      "95be935b891b20aaa8f2c5ed5d400be6490ab5590ea91d4e60620ef389efeafe",
+      "fe649c95ae06bd98db1e4709ac10c82dbcbbfa2c1f20c1c8a9ddf10ea45e0fbe"
+    ]
+  },
+  "method": "Replay original nearest baseline, then compare nearest and bilinear with identical support. Require all four reference stencil pixels and the target pixel finite and DQ zero, even when a bilinear weight is zero. Keep target grid, WCS, central fit splits and robust fit unchanged. Report the 0-64 pixel edge to held-center absolute P95 ratio and whether it crosses one.",
+  "limits": "Deterministic sensitivity on fixed calibrated images. Interpolation also changes the effective PSF. Neither a flat recovery nor an independent scientific closure."
+}

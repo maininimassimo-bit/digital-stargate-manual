@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_DECAM_S12_CENTER_BACKGROUND_SENSITIVITY_V1",
+  "baselineReportSha256": "880115d10ce9dd797ce39f54ff648a5319b8cc960bada8310ae6c780d15e38c8",
+  "contrastReportSha256": "233d8b9b1fa58b329451ec447c80e985c3df2f9ddb1f9e94cb95db8202407511",
+  "selection": "All four S12 sources per field from v297. Evaluate the original sources and visits without residual selection.",
+  "centers": "Original Gaia WCS, and a single positive-flux centroid within 3.5 pixels of the Gaia position. Use the original primary clipped background for centroid weights. Require unflagged finite core pixels and reject shifts greater than 2 pixels.",
+  "photometry": "Frozen v291 fractional r=5 aperture, reject DQ, nonfinite or saturated pixels using the v296 rule for each aperture. Compare both frozen annuli, [7,10) and [9,12) pixels, at both centers.",
+  "analysis": "Require bit-exact unmodified r=5 baseline flux. Full fixed-cohort comparisons per method or unavailable. Compare maximum absolute double difference across the same three visit pairs and six source pairs; diagnostic only."
+}

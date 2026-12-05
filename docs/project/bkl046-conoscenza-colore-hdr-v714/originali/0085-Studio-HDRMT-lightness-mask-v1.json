@@ -1,0 +1,207 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_INTERNAL_LIGHTNESS_MASK_EFFECT",
+  "verification": {
+    "file": "Verifica-HDRMT-lightness-mask-v1.json",
+    "sha256": "f0d84dde887e52444ca1d02876c695d44cd246c396d23d58baa2d37a95204c49"
+  },
+  "findings": [
+    "Four native mono Float64 calls enable lightnessMask for wavelet/median with no/automatic midtones, reusing the identical profile from previous controls. Parent files hash-match original archives.",
+    "All calls execute; finite products save/reopen exactly. Core<=8px, wings8..32px and outer>32px regions are fixed by input coordinates.",
+    "Outer-region mean absolute input change decreases in all four masked cases: no-balance wavelet0.0262814 to0.000856740, median0.0265613 to0.000863328; automatic wavelet0.00824312 to0.000407322, median0.0398543 to0.00207544.",
+    "Sample-sum ratios remain different from1: masked no-balance0.776409/0.761403, automatic1.096640/1.406026 for wavelet/median. Masked output medians do not exactly equal input median.",
+    "Reduced numeric change in weak regions is a scoped protection effect, not sufficient evidence of visual or scientific improvement. No random fields added."
+  ],
+  "analysis": {
+    "checks": [
+      {
+        "id": "profile_wavelet_none_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "profile_wavelet_none_identical_paired_input",
+        "pass": true
+      },
+      {
+        "id": "profile_wavelet_none_finite_output",
+        "pass": true
+      },
+      {
+        "id": "profile_median_none_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "profile_median_none_identical_paired_input",
+        "pass": true
+      },
+      {
+        "id": "profile_median_none_finite_output",
+        "pass": true
+      },
+      {
+        "id": "profile_wavelet_auto_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "profile_wavelet_auto_identical_paired_input",
+        "pass": true
+      },
+      {
+        "id": "profile_wavelet_auto_finite_output",
+        "pass": true
+      },
+      {
+        "id": "profile_median_auto_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "profile_median_auto_identical_paired_input",
+        "pass": true
+      },
+      {
+        "id": "profile_median_auto_finite_output",
+        "pass": true
+      }
+    ],
+    "checkCount": 12,
+    "metrics": [
+      {
+        "id": "profile_wavelet_none",
+        "inputMedian": 0.021834793836199816,
+        "outputMedian": 0.021364642064695648,
+        "unmaskedMedian": 0.00030929237185448814,
+        "sampleSumRatio": 0.7764093597423716,
+        "unmaskedSampleSumRatio": 0.06080341315912751,
+        "outputRange": [
+          0.019606303417662826,
+          0.760245662988589
+        ],
+        "regions": {
+          "core_r_le8": {
+            "pixels": 208,
+            "maskedMeanAbsChangeFromInput": 0.25550270330177877,
+            "unmaskedMeanAbsChangeFromInput": 0.4356627907289409,
+            "maxMaskToggleDifference": 0.21126289581958
+          },
+          "wings_r8_to32": {
+            "pixels": 3020,
+            "maskedMeanAbsChangeFromInput": 0.06600730212497116,
+            "unmaskedMeanAbsChangeFromInput": 0.2223653893495587,
+            "maxMaskToggleDifference": 0.22285462772695144
+          },
+          "outer_r_gt32": {
+            "pixels": 13156,
+            "maskedMeanAbsChangeFromInput": 0.0008567403574576982,
+            "unmaskedMeanAbsChangeFromInput": 0.026281432321533467,
+            "maxMaskToggleDifference": 0.07464843838328535
+          }
+        }
+      },
+      {
+        "id": "profile_median_none",
+        "inputMedian": 0.021834793836199816,
+        "outputMedian": 0.021358092818062224,
+        "unmaskedMedian": 1.8853560392582615e-06,
+        "sampleSumRatio": 0.7614031516082642,
+        "unmaskedSampleSumRatio": 0.027392648217059782,
+        "outputRange": [
+          0.01960004053538206,
+          0.760245662988589
+        ],
+        "regions": {
+          "core_r_le8": {
+            "pixels": 208,
+            "maskedMeanAbsChangeFromInput": 0.2917253279237677,
+            "unmaskedMeanAbsChangeFromInput": 0.49633018005744856,
+            "maxMaskToggleDifference": 0.24098581472552028
+          },
+          "wings_r8_to32": {
+            "pixels": 3020,
+            "maskedMeanAbsChangeFromInput": 0.06934539766416994,
+            "unmaskedMeanAbsChangeFromInput": 0.23001830881044832,
+            "maxMaskToggleDifference": 0.2444864586123928
+          },
+          "outer_r_gt32": {
+            "pixels": 13156,
+            "maskedMeanAbsChangeFromInput": 0.000863327827167483,
+            "unmaskedMeanAbsChangeFromInput": 0.026561323959086874,
+            "maxMaskToggleDifference": 0.07465711250274921
+          }
+        }
+      },
+      {
+        "id": "profile_wavelet_auto",
+        "inputMedian": 0.021834793836199816,
+        "outputMedian": 0.021824639344780607,
+        "unmaskedMedian": 0.0218347938361966,
+        "sampleSumRatio": 1.0966401138382147,
+        "unmaskedSampleSumRatio": 1.05330150082398,
+        "outputRange": [
+          0.02004412872623099,
+          0.9392093023192459
+        ],
+        "regions": {
+          "core_r_le8": {
+            "pixels": 208,
+            "maskedMeanAbsChangeFromInput": 0.1829873649369603,
+            "unmaskedMeanAbsChangeFromInput": 0.30810838486846015,
+            "maxMaskToggleDifference": 0.1472996597639521
+          },
+          "wings_r8_to32": {
+            "pixels": 3020,
+            "maskedMeanAbsChangeFromInput": 0.042848208899162646,
+            "unmaskedMeanAbsChangeFromInput": 0.14327670135151616,
+            "maxMaskToggleDifference": 0.18033501980262456
+          },
+          "outer_r_gt32": {
+            "pixels": 13156,
+            "maskedMeanAbsChangeFromInput": 0.00040732172425974396,
+            "unmaskedMeanAbsChangeFromInput": 0.008243116682733434,
+            "maxMaskToggleDifference": 0.07153883905761024
+          }
+        }
+      },
+      {
+        "id": "profile_median_auto",
+        "inputMedian": 0.021834793836199816,
+        "outputMedian": 0.021880153765112258,
+        "unmaskedMedian": 0.021834793836199816,
+        "sampleSumRatio": 1.4060259775003718,
+        "unmaskedSampleSumRatio": 2.8885841296383665,
+        "outputRange": [
+          0.019665250375004897,
+          0.9424976127536971
+        ],
+        "regions": {
+          "core_r_le8": {
+            "pixels": 208,
+            "maskedMeanAbsChangeFromInput": 0.23693211090120367,
+            "unmaskedMeanAbsChangeFromInput": 0.4019256874715714,
+            "maxMaskToggleDifference": 0.2083675518206899
+          },
+          "wings_r8_to32": {
+            "pixels": 3020,
+            "maskedMeanAbsChangeFromInput": 0.13523963526801433,
+            "unmaskedMeanAbsChangeFromInput": 0.5646519263595818,
+            "maxMaskToggleDifference": 0.7174814145224087
+          },
+          "outer_r_gt32": {
+            "pixels": 13156,
+            "maskedMeanAbsChangeFromInput": 0.0020754438906871644,
+            "unmaskedMeanAbsChangeFromInput": 0.03985427369565792,
+            "maxMaskToggleDifference": 0.6641256849822286
+          }
+        }
+      }
+    ],
+    "scope": "Single mono profile; regional differences describe internal lightness-mask effect, not conservation or presentation quality. No independent mask formula oracle."
+  },
+  "limitations": [
+    "One mono profile, fixed3 layers/1 iteration and intensity1. No RGB mask interaction, stochastic noise, object population or actual astronomical validation.",
+    "No independent internal mask formula or blend-order oracle established. Mask on/off differences are direct measurements only.",
+    "No claim of flux preservation, ideal mask strength or automatic workflow acceptance."
+  ],
+  "archive": "Prove-HDRMT-lightness-mask-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

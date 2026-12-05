@@ -1,0 +1,36 @@
+{
+  "schema": "BKL046_DECAM_GR_APERTURE_CONTROLS_V1",
+  "qualificationSha256": "81eac87a32c3d9ce676b2e1756bf0a78144ddba7f8f0c0021b8a4e0f26bf4ff1",
+  "gInputsSha256": "5ebb98365112ed56e91efdfbbb81c0ce68c57476ee07a25f62aa9e91b88ebd53",
+  "rInputsSha256": "f9ee894ac95056b56e7c0aff87eef6af0eb04d4d194e4c0365c5b7704af30e0f",
+  "gaiaSha256": "a525061d5c1edbc364d70d5e74e5a4baacbdfc77a4554202095042b4f5793e29",
+  "cohort": "All and only the 66 v324 qualified star-pair controls, no refitting the cohort. Preserve instrumental abstentions.",
+  "centers": [
+    "fixed Gaia WCS",
+    "positive flux centroid within 3 pixels, based on fixed 7–10 Annulus median, maximum offset 1.5 pixels"
+  ],
+  "backgrounds": [
+    [
+      7,
+      10
+    ],
+    [
+      7,
+      8.5
+    ],
+    [
+      8.5,
+      10
+    ]
+  ],
+  "aperturesPixels": [
+    2,
+    3,
+    5
+  ],
+  "subpixelsPerAxis": 8,
+  "primary": "g minus r in F(2)/F(5) and F(3)/F(5), fixed WCS and 7–10 median. Report signed intervals across all six variants and count stable per-star signs.",
+  "secondary": "Count signs by exposure pair without pooling repeats of the same Gaia source. Report within-pair centered 5-pixel instrumental g–r Pearson association with Gaia BP–RP and OLS slope. Record header airmass/FWHM if present. No attribution to filter alone.",
+  "quality": "Retest the positive aperture support and background for DQ=0, finite pixels, below the smaller amplifier saturation limit. Require at least 40 annulus pixels, positive fluxes and non-increasing enclosed fraction never allowed.",
+  "scientificClosures": 0
+}

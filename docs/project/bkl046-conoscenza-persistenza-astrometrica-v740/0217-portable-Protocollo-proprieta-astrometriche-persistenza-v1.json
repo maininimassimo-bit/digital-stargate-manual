@@ -1,0 +1,39 @@
+{
+  "date": "2026-10-13",
+  "status": "FROZEN_BEFORE_NATIVE_PROPERTY_PERSISTENCE",
+  "input": {
+    "path": "solved-linear.xisf",
+    "sha256": "00e935510cee4fc0e2991d54f133eb6fb5870a8d0a6ad4a681512f4dfaec1bb8",
+    "scope": "Owned prior ideal/noiseless synthetic solvedlinear image;not usermaster."
+  },
+  "cases": [
+    "baseline_no_extra_properties",
+    "seeded_old_standard_and_PCL_generation_properties"
+  ],
+  "procedure": "Open separate ownedwindows;ExtractMetadata original;seedmarkerproperties insecondarm;originalSaveKeywords/SaveProperties;native regenerate;saveownedXISF;close/reopen/ExtractMetadata. Never SaveSettings/Parameters.",
+  "seededProperties": {
+    "AstrometricSolution:StudyOldMarker": "old_standard",
+    "PCL:AstrometricSolution:Generation:Engine": "Recursive",
+    "StudyBKL046:KeepMarker": "keep_unrelated"
+  },
+  "capture": [
+    "Markerexistence/values before/afteroriginalSaveProperties andreread",
+    "All262144 mono pixelvalues exactcomparison eachstage",
+    "81native metadata gridcoords before/afterregenerate/reopen",
+    "Errors retained withoutthresholdrelaxation"
+  ],
+  "frozenAcceptance": {
+    "pixelValues": "Exactfloat32 equality",
+    "maxGeometricDifferenceArcsec": 1e-06,
+    "oldStandardMarkerExpectedRemoved": true,
+    "unrelatedMarkerExpectedRetained": true
+  },
+  "hypothesisNotAcceptanceCriterion": "PCLgeneration marker mayretained;actualcore/regenerate/geometric effect observed ratherthanassumed.",
+  "limits": [
+    "Sameprevious idealfield,0newindependentnoise fields;not alllegacy/distortion/format/propertymigration cases.",
+    "CreationTimeandother provenance timestamps expectedchange;not pixel/scientificaccuracy evidence.",
+    "No camera-aspect orphysicalcelestialaccuracy claim."
+  ],
+  "activatedInPortal": false,
+  "modelWeightsUpdated": false
+}

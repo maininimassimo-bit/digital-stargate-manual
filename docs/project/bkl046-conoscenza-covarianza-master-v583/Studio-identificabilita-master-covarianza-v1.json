@@ -1,0 +1,28 @@
+{
+  "status": "DETERMINISTIC_INFORMATION_COUNTEREXAMPLE_VERIFIED",
+  "protocolSha256": "29f63c13a743b748b3b47d433b8cf2e04b9d72590821207e228fbc5cb7b5d107",
+  "sameMasterBytes": true,
+  "samePixelSampleVarianceBytes": true,
+  "sameDiagonalVarianceOfMean": true,
+  "aperturePixels": 64,
+  "constantPatternEmpiricalVarianceOfMeanAperture": 0.0005580357142857143,
+  "checkerboardEmpiricalVarianceOfMeanAperture": 0.0,
+  "diagonalVarianceSum": 8.719308035714284e-06,
+  "constantToDiagonalRatio": 64,
+  "priorExactFloatingAssertionPassed": false,
+  "floatingRoundingResidual": 0.0,
+  "exactRationalApertureVariance": "1/1792",
+  "exactRationalDiagonalVariance": "1/114688",
+  "decisionRequirement": "A master plus a diagonal variance map cannot uniquely determine aperture covariance under an unknown acquisition/combination model. Require frame provenance and an admissible covariance/forward model, or abstain from uncertainty-dependent workflow admission.",
+  "limits": [
+    "Deterministic paired perturbations are an information counterexample, not independent random noise realizations.",
+    "Empirical sample covariance is not an estimate validated against population uncertainty here.",
+    "Arithmetic mean only; no claim about clipping, weighted or native integration operators.",
+    "No native PixInsight execution, model training or scientific family closure."
+  ],
+  "newIndependentNoiseFields": 0,
+  "nativeExecutions": 0,
+  "modelTrainingPerformed": false,
+  "activatedInPortal": false,
+  "completeStudy": false
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "BKL046_MARS_FITS_INDEPENDENT_WRITER_READBACK_V1",
+  "python": [
+    3,
+    12,
+    14
+  ],
+  "astropy": "7.2.0",
+  "numpy": "2.3.5",
+  "originalSha256": "0472464fe66211c5b4285fe34223979010b88660c6c77fd0f0925fcd8e123391",
+  "independentWriter": {
+    "shape": [
+      11,
+      17
+    ],
+    "negative": 175,
+    "aboveOne": 3,
+    "minimum": -137.125,
+    "maximum": 413.75,
+    "maxAstrometricErrorArcsec": 0.0,
+    "sha256": "1c7aaf46e204055ed6de949c20cbd710ced9b17bc78a6f523342848111049ffc"
+  },
+  "negatives": {
+    "writerMissingChecksums": "MARS_FORMAT_CHECKSUM_MISSING",
+    "wrongReceiptDigest": "MARS_FORMAT_OUTPUT_PIN",
+    "smallWcsShiftWithValidChecksum": "MARS_FORMAT_WCS_DRIFT",
+    "oneFloat32UlpWithValidChecksum": "MARS_FORMAT_PIXEL_DRIFT"
+  },
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

@@ -1,0 +1,79 @@
+{
+  "schema": "BKL051_F06_OPEN_QUALIFICATION_CHAIN_V1",
+  "githubReadBackCommit": "0ccddc68c5afaae8d06a915f9d0bf70aa889b175",
+  "loader": {
+    "archiveSha256": "a3f6b0c813c96619eb12f9b1ac4ede6dcb7fada9d5e2f26f0b7e893bb09eb17a",
+    "subjectSha256": "3a8e3c275a9f63f0fbcda3f1952e90a6b3ccdd52ff916818edb814b871970fd3",
+    "arbTechnicalReceiptSha256": "cd1c2d40c63acec62af1a87280024ccdb6eb731efc78b34b85b0c171f0b3fe99",
+    "rqTechnicalReceiptSha256": "26747e9ada9ad880236de2e4834f00d7b383f0c298d2e34266b4453658980f20",
+    "reviewedFindings": [
+      "sealed loader import for passive console gate",
+      "unbounded original FD4 handoff"
+    ],
+    "scope": "APPROVED_TECHNICAL_FIXTURE_ONLY"
+  },
+  "firstFrame": {
+    "checkedEvidence": [
+      {
+        "path": "docs/bkl046-evidenze-native-20261201/BKL051-F06-confondimento-ordine-pausa-20261204/riscontro.json",
+        "gitBlob": "bc155a82f7b84987a536dd06856acde2e6062dca",
+        "sha256": "e046eb411d3043e5d2ce1a5f615fbe6eff52e8d4eee00199ae06976555021333",
+        "bytes": 11429
+      },
+      {
+        "path": "docs/bkl046-evidenze-native-20261201/BKL051-F06-telemetria-protocollo-20261204/riscontro.json",
+        "gitBlob": "06f7ca52e7f08d5fd58aad1d50c7c1ed24ea5436",
+        "sha256": "3c7a6c74b765c0b478d303316d949def8d03eec8ba7a048e2a1adb0c6343e22e",
+        "bytes": 264
+      },
+      {
+        "path": "docs/bkl046-evidenze-native-20261201/BKL051-F06-telemetria-header-XISF-20261204/riscontro.json",
+        "gitBlob": "2cbcd3d9c36f06281afbd98f03b91fd50a1cf7bd",
+        "sha256": "d9129257ec16a6090dbede66a5e81fdf35d50accc6b752e288946e619cc4bd32",
+        "bytes": 442
+      },
+      {
+        "path": "docs/bkl046-evidenze-native-20261201/BKL051-F06-profilo-primo-frame-controllato-20261204/riscontro.json",
+        "gitBlob": "958b2fd802128d929f5da5c963185a40da814cec",
+        "sha256": "a2d0cf09a7fb7f96ec332af3f72bd8dc4b9a3c645158c3ec11c750574bbd22a4",
+        "bytes": 349
+      }
+    ],
+    "missing": [
+      "Attestazione camera 695A-M e seriale",
+      "Originali del disegno a due sessioni",
+      "Log acquisizione autenticati e legame temporale con XISF"
+    ]
+  },
+  "photonTransfer": {
+    "checkedEvidence": [
+      {
+        "path": "docs/project/bkl051-f06-illuminazione-inviluppo-20261204/riscontro.json",
+        "gitBlob": "24cb9bfe352d1c27c07e25299dd733e89e690ce4",
+        "sha256": "db35be0505b65f875dc24a76acf20567fa0367125b51a3ca410dd0f8c4b7a5e5",
+        "bytes": 4290
+      },
+      {
+        "path": "docs/project/bkl051-f06-guadagno-ingresso-regionale-20261204/riscontro.json",
+        "gitBlob": "1407d8408fed44bb458228ebd5380ba41b3af884",
+        "sha256": "f8d292631b5dc27d0358c465faf8b46cf44e7df8a50f56f9666a8da00f6c4739",
+        "bytes": 44346
+      }
+    ],
+    "missing": [
+      "Originali flat e dark appaiati",
+      "Registri monitor e attestazioni di calibrazione e sincronizzazione",
+      "Soglie e incertezza empirica fissate nel piano"
+    ]
+  },
+  "operational": {
+    "missing": [
+      "Fiducia di produzione e soggetto definitivo con ricevute ARB/RQ",
+      "Qualifica Qt sul soggetto corrente",
+      "Riconciliazione BKL-046 e ammissione canonica R4"
+    ],
+    "signedProductionSubjectVerified": false,
+    "physicalInputsVerified": false,
+    "nativeAdmissionRequested": false
+  }
+}

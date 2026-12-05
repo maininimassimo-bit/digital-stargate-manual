@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_DECAM_SKYMAPPER_GR_REFERENCE_V1",
+  "gaia": "a525061d5c1edbc364d70d5e74e5a4baacbdfc77a4554202095042b4f5793e29",
+  "v336": "ae36caad803eead9c01802e475e470616e69e74faba22ff57310d361105693e7",
+  "v339": "2d5f59b666a7bcc201294e77db72469b8fd091b4f3bb384f7c417aa2e9cd644c",
+  "photometry": "6b0fefb8b9cbb4eadeb69cb7245115239f1cfd850a406453c62f4475fba27f76",
+  "headers": "1fd2ea9673603f6bad6778b801ee5e41a0ead11fa354ecae003792a622bbd7c4",
+  "endpoint": "https://api.skymapper.nci.org.au/public/tap/sync/",
+  "docs": "https://skymapper.anu.edu.au/data-release/dr4/",
+  "quality": "Retain the v339 2.5 arcsec unique candidate and strict exact Gaia identity within 1 arcsec, and require the same g and r cuts: flags 0 through 3, nimaflags 0, ngood at least 2, the band-specific bit clear in flags_psf (g=8, r=4), class_star at least 0.9 and finite photometry with magnitude in (10,25) and error (0,0.05].",
+  "analysis": "No zero point fit or bandpass transformation. Reproduce v339 g-only source identities and g magnitudes before joint selection. Use the same Gaia stars in both bands in each field. Calculate DECam fixed-0 aperture magnitude plus MAGZERO minus SkyMapper PSF magnitude separately for g and r. Report medians of both residuals and of per-star g minus r residuals. Compare NGC253 minus each NGC1291 visit only if each field has at least three eligible sources in every involved visit. Report the available-cohort limit and no causal or statistical inference."
+}

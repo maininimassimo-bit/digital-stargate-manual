@@ -1,0 +1,37 @@
+{
+  "schema": "BKL046_DECAM_S12_ARCHIVED_FLAT_TRANSFER_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "archive": "BKL046-DECam-flat-provenienza-v308.zip",
+  "archiveSha256": "58bffc46c692558eab3f08c3897819e3bf55f3892f498c0dcad7fed594d05bf1",
+  "captureSha256": "1560d80d8d4f9e489d1d183c40b8296b801d857cdfb44b1241ce2485a48243ce",
+  "flatKeys": [
+    "m83",
+    "cal-59947",
+    "cal-59951",
+    "cal-59973"
+  ],
+  "shape": [
+    4088,
+    2040
+  ],
+  "detsec": "[10241:12288,18433:22528]",
+  "physicalCcd": 23,
+  "cropYX": [
+    256,
+    3840,
+    256,
+    1792
+  ],
+  "blockSizes": [
+    16,
+    64,
+    256
+  ],
+  "macrotileSize": 256,
+  "blockMinimumJointCoverage": 0.8,
+  "diagnosticP95": 0.01,
+  "method": "Each ordered pair uses the two complementary checkerboard halves of 256-pixel macrotiles. Fit only a scalar median reference-to-target ratio on the calibration half at each block size. Use jointly finite positive pixels and the same supports for block medians in target and calibrator. Compare held fractional errors of the scaled calibrated flat and of a spatially constant prediction trained on the same half. Keep all support failures and report P95 over held blocks; 1 percent is a diagnostic threshold, not a physical acceptance criterion.",
+  "limits": "Four same-detector processed r master flats previously archived. Same data as v308 with a new spatial holdout. Detector array comparison only. No detector illumination telemetry is assumed. No reapplication to science data or extrapolation to edges.",
+  "priorAuditSha256": "29c3c9557b2e807b152564612698db6ad9758b1541db23aa3da4724a9ebe069d",
+  "integrityRule": "Only all-valid FITS CHECKSUM and DATASUM files enter the primary spatial comparison. Keep the known M83 CHECKSUM failure as a separately reported sensitivity comparison only if archive SHA, exact captured subset SHA and all DATASUM values match; no replacement."
+}

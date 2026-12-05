@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_DECAM_NGC2207_RELATIVE_SIX_NIGHTS_V1",
+  "v443Result": "69a82aaae6d5efb3a8a31a4fd63d278e7ce478f73c59ec5c87cf2024d465dc09",
+  "v443Plan": "97e83727972fff76332fe31de3e2f95ec52c3ef5c3b32f8e92090ccbaa58ef7c",
+  "v443Code": "57f22350196670099f688fd9eaa5c26cad065f95e4dfa9d92460d9b9f71d9662",
+  "source": "The same 590 accepted paired stars across all six fixed 50 s nights. Reread the pinned FITS and SkyMapper positions. Reproduce v443 calibrated residuals where the header permits, but use only instrumental magnitudes in this assay.",
+  "method": "Center each calibration star per band by its median across the six nights. On each night compute offsets on the other three CCDs, using pooled medians. Compare no correction, gOnly (median g), gray (median per-star average of g and r shifts, applied to both), and twoBands (separate g and r medians). Never include the held CCD in offset estimation.",
+  "endpoints": "Compute held-detector RMS about each star mean for g, r and g-r, across all six nights and per programme separately. Gray must leave temporal colour equal within 1e-12 mag. gOnly must leave r identical. Report all candidates, no model selection and no scientific closure.",
+  "limits": "Simultaneous calibration on other detectors of each evaluated exposure, with all nights used for relative reference. No inference about an unobserved night or an absolute missing header zero point."
+}

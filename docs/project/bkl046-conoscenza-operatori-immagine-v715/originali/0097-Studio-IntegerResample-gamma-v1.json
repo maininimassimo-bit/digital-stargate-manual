@@ -1,0 +1,171 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_POWER_GAMMA_RESAMPLING_CONTRACT",
+  "verification": {
+    "file": "Verifica-IntegerResample-gamma-v1.json",
+    "sha256": "7ba37e2124247ee7f3e9a2346563ace8a3a87e8ec2a4014128d675aa6f71adf6"
+  },
+  "findings": [
+    "Ten native IntegerResample cases each preceded by explicit local RGBWorkingSpace setup:gamma2,sRGBGamma=false,applyGlobalRGBWS=false. No global setting changed. Input XISF records gamma2; input pixels match archived gamma-off fixtures.",
+    "30 integrity/shared-input/independent oracle checks pass. Output agrees with square input, bin, square-root output to1.12e-16; upsampling and identity agree with exact replication/identity.",
+    "Average2 maximum difference from gamma-off0.07152594;Average3 difference0.07016310. Gamma changes the averaging domain and raw encoded sample sums.",
+    "Median2 differs by up to0.01745008 because averaging central pair in linearized space does not commute with nonlinear encoding. Median3 central order statistic, min/max and replication agree exactly on tested positive values.",
+    "Earlier area-weighted raw-sum invariants with gamma disabled cannot be assumed in encoded gamma-on domain. No scientific classification of input linearity is inferred from metadata alone."
+  ],
+  "metrics": [
+    {
+      "case": "d2_average",
+      "oracleError": 0.0,
+      "maxAbsDifferenceGammaOff": 0.07152593685657771,
+      "meanDifferenceGammaOff": 0.054521664542051484,
+      "outputSum": 516.5635178243941,
+      "gammaOffSum": 460.73333333333335,
+      "rgbWorkingSpace": {
+        "gamma": "2",
+        "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+        "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+        "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+      }
+    },
+    {
+      "case": "d2_median",
+      "oracleError": 0.0,
+      "maxAbsDifferenceGammaOff": 0.017450084792646092,
+      "meanDifferenceGammaOff": 0.011409258035751577,
+      "outputSum": 472.47701962254905,
+      "gammaOffSum": 460.7939393939394,
+      "rgbWorkingSpace": {
+        "gamma": "2",
+        "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+        "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+        "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+      }
+    },
+    {
+      "case": "d2_maximum",
+      "oracleError": 0.0,
+      "maxAbsDifferenceGammaOff": 0.0,
+      "meanDifferenceGammaOff": 0.0,
+      "outputSum": 771.3818181818183,
+      "gammaOffSum": 771.3818181818183,
+      "rgbWorkingSpace": {
+        "gamma": "2",
+        "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+        "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+        "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+      }
+    },
+    {
+      "case": "d2_minimum",
+      "oracleError": 0.0,
+      "maxAbsDifferenceGammaOff": 0.0,
+      "meanDifferenceGammaOff": 0.0,
+      "outputSum": 149.96363636363637,
+      "gammaOffSum": 149.96363636363637,
+      "rgbWorkingSpace": {
+        "gamma": "2",
+        "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+        "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+        "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+      }
+    },
+    {
+      "case": "d3_average",
+      "oracleError": 1.1102230246251565e-16,
+      "maxAbsDifferenceGammaOff": 0.07016310389444236,
+      "meanDifferenceGammaOff": 0.05529292697889127,
+      "outputSum": 222.78569594920623,
+      "gammaOffSum": 198.40151515151516,
+      "rgbWorkingSpace": {
+        "gamma": "2",
+        "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+        "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+        "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+      }
+    },
+    {
+      "case": "d3_median",
+      "oracleError": 0.0,
+      "maxAbsDifferenceGammaOff": 0.0,
+      "meanDifferenceGammaOff": 0.0,
+      "outputSum": 198.40151515151518,
+      "gammaOffSum": 198.40151515151518,
+      "rgbWorkingSpace": {
+        "gamma": "2",
+        "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+        "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+        "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+      }
+    },
+    {
+      "case": "d3_maximum",
+      "oracleError": 0.0,
+      "maxAbsDifferenceGammaOff": 0.0,
+      "meanDifferenceGammaOff": 0.0,
+      "outputSum": 348.32878787878786,
+      "gammaOffSum": 348.32878787878786,
+      "rgbWorkingSpace": {
+        "gamma": "2",
+        "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+        "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+        "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+      }
+    },
+    {
+      "case": "d3_minimum",
+      "oracleError": 0.0,
+      "maxAbsDifferenceGammaOff": 0.0,
+      "meanDifferenceGammaOff": 0.0,
+      "outputSum": 48.474242424242426,
+      "gammaOffSum": 48.474242424242426,
+      "rgbWorkingSpace": {
+        "gamma": "2",
+        "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+        "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+        "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+      }
+    },
+    {
+      "case": "u2_average",
+      "oracleError": 0.0,
+      "maxAbsDifferenceGammaOff": 0.0,
+      "meanDifferenceGammaOff": 0.0,
+      "outputSum": 7604.1272727272735,
+      "gammaOffSum": 7604.1272727272735,
+      "rgbWorkingSpace": {
+        "gamma": "2",
+        "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+        "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+        "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+      }
+    },
+    {
+      "case": "identity_average",
+      "oracleError": 0.0,
+      "maxAbsDifferenceGammaOff": 0.0,
+      "meanDifferenceGammaOff": 0.0,
+      "outputSum": 1901.0318181818184,
+      "gammaOffSum": 1901.0318181818184,
+      "rgbWorkingSpace": {
+        "gamma": "2",
+        "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+        "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+        "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+      }
+    }
+  ],
+  "executionAccounting": {
+    "integerResampleCalls": 10,
+    "localRGBWorkingSpaceSetupCalls": 10,
+    "newNoiseFields": 0
+  },
+  "limitations": [
+    "One positive mono Float64 fixture, explicit power gamma2,factors1/2/3. No sRGB transfer, RGB/alpha, other bit depths, negative or out-of-range inputs.",
+    "Gamma2 is a controlled test setting, not recommended universally for astronomical linear masters.",
+    "The auxiliary rgbws JSON records gamma only; sRGB mode is configured in archived setup and serialized XISF gamma2. Missing isSRGB field is not used as evidence.",
+    "No physical flux, resolution or general workflow acceptance claim."
+  ],
+  "archive": "Prove-IntegerResample-gamma-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

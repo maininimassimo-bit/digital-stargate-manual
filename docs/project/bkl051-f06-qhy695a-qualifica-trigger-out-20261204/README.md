@@ -1,0 +1,13 @@
+# BKL-051 F06 · Qualifica dei fronti trigger-out della QHY695A
+
+Il manuale QHY695A descrive un'uscita trigger-out optoisolata che segnala il ciclo di esposizione. Per il collegamento elettrico rimanda al costruttore. Lo schema dei livelli, la polarità effettiva, la disponibilità in acquisizione comandata da software e la corrispondenza dei fronti all'integrazione sul sensore restano da accertare per la configurazione reale. La copia del manuale archiviata su K ha SHA-256 107cbb61a4b388bd6461d461c53d507ae0408754586ff48624ae1c3f18733008. [Manuale QHY695A, porte di trigger](https://www.qhyccd.com/file/repository/PDF/CameraManual/QHY695A_Manual_EN.pdf#page=21)
+
+Il collaudo proposto confronta i fronti registrati da trigger-out con un riferimento ottico indipendente dell'intervallo di integrazione del sensore. I registri condividono un contatore o una conversione attestata verso quel contatore. Il pacchetto di prova fissa camera, firmware, configurazione del monitor, polarità, frequenza, tolleranze e impronte degli originali. D1 e D2 sono verificati distintamente sia con connessione mantenuta sia con riconnessione. Il collegamento fisico va definito con le specifiche del costruttore.
+
+Il verificatore ricava dai campioni di calibrazione un intervallo di correzione per inizio e fine. Lo sottopone a campioni separati e rifiuta discrepanze, incertezza oltre soglia e il riuso dello stesso intervallo di acquisizione sotto un altro ID. Dopo la qualifica fisica, gli intervalli corretti possono essere mappati al QPC della VM per il controllo dei 240 slot. I valori ottenuti da prove separate evitano di identificare il fronte elettrico con l'istante fisico senza aver misurato lo scarto.
+
+Il banco sintetico usa 24 prove nei quattro gruppi, metà di calibrazione e metà di verifica. Tutte le verifiche di copertura sono riuscite e 11 controlli negativi sono stati respinti. Gli intervalli sintetici delle correzioni sono larghi 41–42 µs con il contatore di prova da 1 MHz. Questi numeri non descrivono le prestazioni della QHY695A. I due rapporti definitivi coincidono byte per byte con SHA-256 1d1be5ff4b3f3d8b09515968a2c3440bcc5b933c2839620bf279ed70af3afa90.
+
+Lo script riceve nell'ordine il JSON di policy, il JSON delle prove dichiarate e il percorso del rapporto. Il lettore verifica coerenza e limiti dei dati forniti. Le attestazioni fisiche e le impronte del piano richiedono la catena operativa prevista. Nessun collegamento alla camera, acquisizione fisica, avvio PixInsight o richiesta R4.
+
+[Controllo dei tempi di posa sui 240 slot congelati](../bkl051-f06-provenienza-temporale-posa-20261204/README.md)

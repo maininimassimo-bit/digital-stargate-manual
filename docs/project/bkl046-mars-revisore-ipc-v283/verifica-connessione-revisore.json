@@ -1,0 +1,36 @@
+{
+  "schema": "BKL046_MARS_REVIEW_IPC_REPLAY_V7",
+  "rows": [
+    {
+      "mode": "valid",
+      "exit": 0,
+      "expected": "SIGNED_DECISION"
+    },
+    {
+      "mode": "wrongKey",
+      "exit": 1,
+      "expected": "MARS_REVIEW_IPC_SIGNATURE"
+    },
+    {
+      "mode": "foreignScope",
+      "exit": 1,
+      "expected": "MARS_REVIEW_IPC_SCOPE"
+    },
+    {
+      "mode": "silent",
+      "exit": 1,
+      "expected": "MARS_REVIEW_IPC_TIMEOUT"
+    }
+  ],
+  "negatives": {
+    "duplicateFrame": true,
+    "contradictoryAccessibility": true,
+    "foreignWindow": true,
+    "foreignConsole": true
+  },
+  "challengeChecks": 2,
+  "liveDesktopReview": false,
+  "replayedSignedFixture": true,
+  "officialAdmissionRequested": false,
+  "pixInsightStarted": false
+}

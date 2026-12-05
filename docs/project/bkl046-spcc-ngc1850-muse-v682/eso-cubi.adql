@@ -1,0 +1,7 @@
+SELECT TOP 100 obs_publisher_did, obs_collection, obs_id, target_name, instrument_name,
+s_ra,s_dec,s_fov,s_region,t_min,t_max,t_exptime,em_min,em_max,em_res_power,access_url,access_estsize,proposal_id
+FROM ivoa.ObsCore
+WHERE instrument_name='MUSE'
+AND dataproduct_type='cube'
+AND 1=INTERSECTS(s_region,CIRCLE('ICRS',77.16855186683,-68.76546284541,0.00055))
+ORDER BY t_exptime DESC

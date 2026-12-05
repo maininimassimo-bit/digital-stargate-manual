@@ -1,0 +1,60 @@
+{
+  "laboratoryFixtureOnly": true,
+  "physicalQualification": false,
+  "refusals": [
+    {
+      "case": "altered_bytes",
+      "refusal": "F06_LIGHT_LOG_DIGEST"
+    },
+    {
+      "case": "wrong_monitor",
+      "refusal": "F06_LIGHT_MONITOR_BINDING"
+    },
+    {
+      "case": "overlap",
+      "refusal": "F06_LIGHT_INTERVAL_ORDER"
+    },
+    {
+      "case": "coverage_gap",
+      "refusal": "F06_LIGHT_COVERAGE_GAP"
+    },
+    {
+      "case": "oversized_interval",
+      "refusal": "F06_LIGHT_INTERVAL_DURATION"
+    },
+    {
+      "case": "spike",
+      "refusal": "F06_LIGHT_WITHIN_EXPOSURE_DRIFT"
+    },
+    {
+      "case": "pair_instability",
+      "refusal": "F06_LIGHT_PAIR_DIFFERENCE"
+    },
+    {
+      "case": "session_instability",
+      "refusal": "F06_LIGHT_SESSION_SPAN"
+    },
+    {
+      "case": "wrong_frame_duration",
+      "refusal": "F06_LIGHT_FLAT_BINDING"
+    }
+  ],
+  "valid": {
+    "exposures": [
+      {
+        "headerSha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "monitorMean": "1000.006666666666666666666667",
+        "sampleRangePpmOfMean": "10.000"
+      },
+      {
+        "headerSha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+        "monitorMean": "1000.033333333333333333333333",
+        "sampleRangePpmOfMean": "10.000"
+      }
+    ],
+    "flatsChecked": 2,
+    "monitorProvenanceEstablishedByThisCheck": false,
+    "nativeAdmissionRequested": false,
+    "sessionMonitorSpanPpm": "26.666"
+  }
+}

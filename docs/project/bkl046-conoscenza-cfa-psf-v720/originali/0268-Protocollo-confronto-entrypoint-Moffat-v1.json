@@ -1,0 +1,45 @@
+{
+  "date": "2026-10-13",
+  "status": "FROZEN_SELECTED_DEVELOPMENT_ENTRYPOINT_COMPARISON",
+  "parentInputSha256": "e558dd09cc8526c7cadbf56bc02c070991a40dd754d20b6b19f316511b36855f",
+  "caseIDs": [
+    "moffat_00",
+    "moffat_04",
+    "moffat_10",
+    "moffat_11",
+    "moffat_23",
+    "moffat_33",
+    "moffat_35"
+  ],
+  "entrypoints": [
+    "fitStarsFreshDetector",
+    "fitSourceRawDetectorCenter",
+    "fitSourceDetectorCenterPlusHalfPixel",
+    "fitSourcesRawDetectorCenter",
+    "fitSourcesDetectorCenterPlusHalfPixel"
+  ],
+  "repetitions": 2,
+  "circular": false,
+  "tolerance": 1e-08,
+  "growth": 1,
+  "matchingMode": "Fixed beta1.5/2.5 or free beta4.5 as parent",
+  "criteria": {
+    "centerPixels": 0.001,
+    "widthRelative": 0.001,
+    "betaRelative": 0.001
+  },
+  "checks": [
+    "Record actual native detector center/rectangle before each call.",
+    "Retain all returned fits, failures, exceptions and native statuses.",
+    "Exact pixel and history preservation per case.",
+    "Two repetitions are dependent repeatability checks, not independent fields.",
+    "Raw vs +0.5 center is a convention hypothesis; no hidden implementation cause inferred."
+  ],
+  "limits": [
+    "Same7 selected deterministic mathematical point fixtures; no new independent noise fields.",
+    "Only point density controls, not photon-conserving detector images.",
+    "No real camera, noise uncertainty, universal model or optimal workflow validation."
+  ],
+  "activatedInPortal": false,
+  "completeStudy": false
+}

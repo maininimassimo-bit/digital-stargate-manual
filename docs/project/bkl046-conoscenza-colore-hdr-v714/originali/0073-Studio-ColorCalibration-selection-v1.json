@@ -1,0 +1,414 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_REFERENCE_MASK_BOUNDARIES_VERIFIED",
+  "verification": {
+    "file": "Verifica-ColorCalibration-selection-v1.json",
+    "sha256": "a334578dfbd095c481ecabf127dae527fb24d6dc23a144c7a840be9fd5e68026"
+  },
+  "findings": [
+    "Two three-case native runs: control, eight selected white-reference boundary violations and eight background-reference violations. Second run uses exactly binary-representable thresholds to disambiguate endpoint semantics. Six native calls and twelve monochrome reference masks saved and reopened exactly.",
+    "Each mask equals the conjunction across RGB of strict lower<sample<upper. A single-channel violation excludes the whole reference pixel; exact lower and upper endpoints are excluded in the binary-threshold run.",
+    "Unmodified reference masks select4096 pixels; perturbed masks select4088. Rejected samples do not change calibrated output relative to control beyond4e-8.",
+    "Installed background help says values below/above limits are rejected; measured endpoint exclusion is stricter than an inclusive interpretation of that wording. Evidence is limited to tested range-selection mode."
+  ],
+  "analyses": [
+    {
+      "version": 1,
+      "checkCount": 18,
+      "checks": [
+        {
+          "id": "control_native_integrity",
+          "pass": true
+        },
+        {
+          "id": "control_background_mask_integrity",
+          "pass": true
+        },
+        {
+          "id": "control_background_strict_all_channel_selection",
+          "pass": true
+        },
+        {
+          "id": "control_white_mask_integrity",
+          "pass": true
+        },
+        {
+          "id": "control_white_strict_all_channel_selection",
+          "pass": true
+        },
+        {
+          "id": "control_output_matches_control",
+          "pass": true
+        },
+        {
+          "id": "white_boundaries_native_integrity",
+          "pass": true
+        },
+        {
+          "id": "white_boundaries_background_mask_integrity",
+          "pass": true
+        },
+        {
+          "id": "white_boundaries_background_strict_all_channel_selection",
+          "pass": true
+        },
+        {
+          "id": "white_boundaries_white_mask_integrity",
+          "pass": true
+        },
+        {
+          "id": "white_boundaries_white_strict_all_channel_selection",
+          "pass": true
+        },
+        {
+          "id": "white_boundaries_output_matches_control",
+          "pass": true
+        },
+        {
+          "id": "background_boundaries_native_integrity",
+          "pass": true
+        },
+        {
+          "id": "background_boundaries_background_mask_integrity",
+          "pass": true
+        },
+        {
+          "id": "background_boundaries_background_strict_all_channel_selection",
+          "pass": true
+        },
+        {
+          "id": "background_boundaries_white_mask_integrity",
+          "pass": true
+        },
+        {
+          "id": "background_boundaries_white_strict_all_channel_selection",
+          "pass": true
+        },
+        {
+          "id": "background_boundaries_output_matches_control",
+          "pass": true
+        }
+      ],
+      "metrics": [
+        {
+          "case": "control",
+          "mask": "background",
+          "limits": [
+            0.01,
+            0.08
+          ],
+          "selectedPixels": 4096,
+          "firstEightMaskPixels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "case": "control",
+          "mask": "white",
+          "limits": [
+            0.1,
+            0.5
+          ],
+          "selectedPixels": 4096,
+          "firstEightMaskPixels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "case": "white_boundaries",
+          "mask": "background",
+          "limits": [
+            0.01,
+            0.08
+          ],
+          "selectedPixels": 4096,
+          "firstEightMaskPixels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "case": "white_boundaries",
+          "mask": "white",
+          "limits": [
+            0.1,
+            0.5
+          ],
+          "selectedPixels": 4088,
+          "firstEightMaskPixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "case": "background_boundaries",
+          "mask": "background",
+          "limits": [
+            0.01,
+            0.08
+          ],
+          "selectedPixels": 4088,
+          "firstEightMaskPixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "case": "background_boundaries",
+          "mask": "white",
+          "limits": [
+            0.1,
+            0.5
+          ],
+          "selectedPixels": 4096,
+          "firstEightMaskPixels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "scope": "Selected external reference range masks, including single-channel boundary violations; structure detection disabled."
+    },
+    {
+      "version": 2,
+      "checkCount": 18,
+      "checks": [
+        {
+          "id": "control_native_integrity",
+          "pass": true
+        },
+        {
+          "id": "control_background_mask_integrity",
+          "pass": true
+        },
+        {
+          "id": "control_background_strict_all_channel_selection",
+          "pass": true
+        },
+        {
+          "id": "control_white_mask_integrity",
+          "pass": true
+        },
+        {
+          "id": "control_white_strict_all_channel_selection",
+          "pass": true
+        },
+        {
+          "id": "control_output_matches_control",
+          "pass": true
+        },
+        {
+          "id": "white_boundaries_native_integrity",
+          "pass": true
+        },
+        {
+          "id": "white_boundaries_background_mask_integrity",
+          "pass": true
+        },
+        {
+          "id": "white_boundaries_background_strict_all_channel_selection",
+          "pass": true
+        },
+        {
+          "id": "white_boundaries_white_mask_integrity",
+          "pass": true
+        },
+        {
+          "id": "white_boundaries_white_strict_all_channel_selection",
+          "pass": true
+        },
+        {
+          "id": "white_boundaries_output_matches_control",
+          "pass": true
+        },
+        {
+          "id": "background_boundaries_native_integrity",
+          "pass": true
+        },
+        {
+          "id": "background_boundaries_background_mask_integrity",
+          "pass": true
+        },
+        {
+          "id": "background_boundaries_background_strict_all_channel_selection",
+          "pass": true
+        },
+        {
+          "id": "background_boundaries_white_mask_integrity",
+          "pass": true
+        },
+        {
+          "id": "background_boundaries_white_strict_all_channel_selection",
+          "pass": true
+        },
+        {
+          "id": "background_boundaries_output_matches_control",
+          "pass": true
+        }
+      ],
+      "metrics": [
+        {
+          "case": "control",
+          "mask": "background",
+          "limits": [
+            0.015625,
+            0.0625
+          ],
+          "selectedPixels": 4096,
+          "firstEightMaskPixels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "case": "control",
+          "mask": "white",
+          "limits": [
+            0.125,
+            0.5
+          ],
+          "selectedPixels": 4096,
+          "firstEightMaskPixels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "case": "white_boundaries",
+          "mask": "background",
+          "limits": [
+            0.015625,
+            0.0625
+          ],
+          "selectedPixels": 4096,
+          "firstEightMaskPixels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "case": "white_boundaries",
+          "mask": "white",
+          "limits": [
+            0.125,
+            0.5
+          ],
+          "selectedPixels": 4088,
+          "firstEightMaskPixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "case": "background_boundaries",
+          "mask": "background",
+          "limits": [
+            0.015625,
+            0.0625
+          ],
+          "selectedPixels": 4088,
+          "firstEightMaskPixels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "case": "background_boundaries",
+          "mask": "white",
+          "limits": [
+            0.125,
+            0.5
+          ],
+          "selectedPixels": 4096,
+          "firstEightMaskPixels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "scope": "Selected external reference range masks, including single-channel boundary violations; structure detection disabled."
+    }
+  ],
+  "limitations": [
+    "No complete floating-point rounding audit, all-invalid reference branch, structure detection or ROI-mask interaction.",
+    "A selection mask proves numeric inclusion, not astrophysical suitability of background or white reference.",
+    "No new random draws or general physical color validation."
+  ],
+  "archive": "Prove-ColorCalibration-selection-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

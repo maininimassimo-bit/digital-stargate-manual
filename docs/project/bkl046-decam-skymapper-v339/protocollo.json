@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_COMMON_SKYMAPPER_G_REFERENCE_V1",
+  "v336": "ae36caad803eead9c01802e475e470616e69e74faba22ff57310d361105693e7",
+  "gaia": "a525061d5c1edbc364d70d5e74e5a4baacbdfc77a4554202095042b4f5793e29",
+  "method": "For the 9 frozen stars per field, get all SkyMapper DR4 master matches within 2.5 arcsec of verified WCS coordinates. Accept exactly one within the search, distance at most 1 arcsec, and exact Gaia DR3 ID. Require g_flags at most 3, g_nimaflags zero, g_ngood at least 2, no g bit in flags_psf, class_star at least 0.9 and finite high-quality g PSF magnitude with error in (0,0.05].",
+  "endpoint": "https://api.skymapper.nci.org.au/public/tap/sync/",
+  "analysis": "No adjustment. Add the absolute SkyMapper versus DELVE difference to each prior fixed-0 DECam-minus-DELVE residual and summarize per exposure. Maintain each observed band system; no color transformation. Report medians for the matched sample, comparing DELVE on precisely those stars. Report limits if either field has fewer than three accepted matches."
+}

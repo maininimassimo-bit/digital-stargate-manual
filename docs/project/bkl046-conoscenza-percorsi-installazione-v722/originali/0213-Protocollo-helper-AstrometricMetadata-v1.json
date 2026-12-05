@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-13",
+  "status": "FROZEN_BEFORE_NATIVE_HELPER_CASES",
+  "source": {
+    "path": "C:\\Program Files\\PixInsight\\include\\pjsr\\astrometry\\AstrometricMetadata.js",
+    "sha256": "f17828e28adae24179a942a33c3b539aee9e3143f4f921e6ac1ee62287324c06",
+    "fullSourceTextRead": true
+  },
+  "cases": [
+    "Convert_I_RD scaling2 aliases suppliednativePoint8,12;repeat samepoint yields4,6 then2,3 undercontrolledidentityprojection/nativeidentitymatrix.",
+    "Convert_I_RD explicitunscaled preservesnativePoint8,12.",
+    "modifyKeywords oldduplicateRA replacedonce;newduplicateRA semanticscaptured.",
+    "UpdateBasicKeywords writesX/Y fromxpixsz4.123456,FOCALLEN825.123456,RA/DEC/sitezero;oldDATEOBS withnulltime retained.",
+    "UpdateBasicKeywords focal0 removesFOCALLEN;unknownpixel/time/RA/DEC doesnotremovealloldhints.",
+    "loadControlPoints legacy4points/eightscalarcoordinate nativeVectors with4weights;sourcegate expectedcorruptionerror beforeSpline.",
+    "Samelegacy4points with16weights;sourcegate bypass/actualnativeSpline outcome observed,notassumedvalidlegacyformat."
+  ],
+  "controls": "OriginalAstrometricMetadata/nativePoint,Matrix,Vector,FITSKeyword;identityprojection and view.propertyValue map controlled;no realImageWindow/settings/catalog/filesolver.",
+  "limits": [
+    "No actualcelestialaccuracy,legacyfiledecode/persistence/scientificacceptance;Nversus4Nweightdimensions areprobeinputs,intendedlegacyformat notassumed.",
+    "Coordinateprojection identity double hasarbitraryunits;mutationcontract only.",
+    "Core spline/fitting result inlastcase recordedincludingfailure;no posthoc change."
+  ],
+  "newIndependentNoiseFields": 0,
+  "activatedInPortal": false,
+  "modelWeightsUpdated": false
+}

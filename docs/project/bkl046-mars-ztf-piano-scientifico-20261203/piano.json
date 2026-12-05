@@ -1,0 +1,78 @@
+{
+  "schema": "BKL046_MARS_ZTF_SCIENTIFIC_REVIEW_DRAFT_V1",
+  "milestone": "BKL-046",
+  "status": "REVIEW_DRAFT_NO_NATIVE_AUTHORITY",
+  "objective": "Measure the effect of MGC on the Orion ZTF r field from a captured post-SPFC reference; use M20 as negative atlas-coverage control.",
+  "inputs": {
+    "atlas": {
+      "path": "MARS-DR2-download/MARS-DR2-1.0.3-s08.xmars",
+      "sha256": "ac1e1ef999c63e82aa8c2b1630f229e61deb3d704fcd48cff06ad3f828620f19",
+      "byteLength": 1759519553
+    },
+    "pair": {
+      "path": "BKL046-MARS-ZTF-coppia-continua-v1.zip",
+      "sha256": "136862505037b71412e8e0e70b0717db94bbdfe6fee0a62e214150b47fc2a324"
+    },
+    "curve": {
+      "path": "BKL046-MARS-ZTF-SPFC-preflight-v1.zip",
+      "sha256": "8d6c6ad6de545daf5382f1edd267998b7ece84dfe1f8463993a746193d44d1b3",
+      "member": "curva/BKL046-ZTF-r-v1.xspd"
+    },
+    "curveReplica": {
+      "path": "BKL046-MARS-ZTF-SPFC-Orion-maschera-v1.zip",
+      "sha256": "27437700fa69914cb8059805884bace97fc416dbfc25a6158eb32cee09dbf040"
+    },
+    "geometry": {
+      "path": "BKL046-MARS-ZTF-rapporto-campo-20261203/riscontro.json",
+      "sha256": "c33b512e9b5a0150a76431ddfd6e2b0de6fa5cb2f1805abcee00dee0b499602c"
+    },
+    "positiveFixture": {
+      "path": "BKL046-MARS-ZTF-oracolo-post-SPFC-20261203/riscontro.json",
+      "sha256": "ffff9b8620ef4d90691ab75281ec14a35484c30e6153c5c80e94eee803665512"
+    },
+    "negativeFixture": {
+      "path": "BKL046-MARS-ZTF-controllo-copertura-M20-20261203/riscontro.json",
+      "sha256": "7113b4a835320920d15728e5d62046d1cec322ef0e01d5c75fbc41b47939a064"
+    },
+    "uiDossier": {
+      "path": "BKL046-MARS-v13-fascicolo-revisione-20261203/fascicolo.json",
+      "sha256": "e000f6fa6fc0f45ed0a014086a16f81344d708b16e2996241010d563efaab13e"
+    }
+  },
+  "steps": [
+    {
+      "stage": "QUALIFY_SEPARATE_UI_LAUNCHER",
+      "scope": "Resolve held v12 through reviewed R4 recovery; independently qualify the exact v13 UI subject and seal its reviewed identity."
+    },
+    {
+      "stage": "REVIEW_SCIENCE_SUBJECT",
+      "scope": "Bind input artifacts, verified local Gaia DR3/SP inventory, ZTF r response and QE binding, MARS s08, native build, execution material and acceptance thresholds in a distinct signed scientific subject."
+    },
+    {
+      "stage": "SPFC_BASELINE",
+      "scope": "Per field record solve/WCS and diagnostic, preserve an immutable post-SPFC image with certified DN mapping and a separate identity export."
+    },
+    {
+      "stage": "ORION_POSITIVE",
+      "scope": "Run MGC on a copy of the exact post-SPFC frame with R channel and s08 as the sole atlas; capture model provenance and native output. Measure paired flux, registration, and four-phase local background."
+    },
+    {
+      "stage": "M20_NEGATIVE",
+      "scope": "Reach the MGC reference/model check with the same atlas and channel. Require a reviewed explicit no-coverage diagnosis, no valid model, no published treatment, and unchanged snapshots."
+    },
+    {
+      "stage": "RECONCILE_AND_REVIEW",
+      "scope": "Retain original PID/session and reservation through the verified normal exit, immutable native evidence and release, then report each scientific endpoint and indeterminate result."
+    }
+  ],
+  "domains": {
+    "positive": "Orion",
+    "negative": "M20",
+    "channel": "R",
+    "ccd": "08",
+    "quadrant": "1"
+  },
+  "scientificNativeLimitsStatus": "PENDING_INDEPENDENT_REVIEW",
+  "nativeAdmissionRequested": false,
+  "scientificClosures": 0
+}

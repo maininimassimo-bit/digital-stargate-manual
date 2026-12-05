@@ -1,0 +1,132 @@
+{
+  "schema": "BKL046_M51_PIXEL_SCALE_FLAT_CROSS_VALIDATION_V1",
+  "inputPins": {
+    "acquisition": "19c617a96c12f065bad512b04c8a7c3da2a1d07d6c9c24403735cbce10a1e4cc",
+    "smoothFlatProgram": "ac6a2a185950977c4f7b5ace8449266df21808d5a83dedba898ac5f14d01d23f",
+    "wheel": "fb91f8fb21b56037ecc3c062ce2de4d97fdc7d4ecb1d2738280461d74c593562"
+  },
+  "tileSizeParitySamples": 32,
+  "tileStrideParitySamples": 113,
+  "preprocessing": "remove previously defined smooth flat and then a fitted plane within each tile",
+  "validation": "one flat excluded from map fitting and spatial checkerboard split for shrinkage",
+  "results": {
+    "red": {
+      "trainingTiles": 173,
+      "heldOutTiles": 172,
+      "trainingPixels": 177136,
+      "heldOutPixels": 176121,
+      "heldOutResidualCorrelation": [
+        [
+          0.9999999999999999,
+          0.030047455436547882,
+          0.029225041754269165
+        ],
+        [
+          0.030047455436547885,
+          0.9999999999999999,
+          0.024595840994990428
+        ],
+        [
+          0.029225041754269168,
+          0.024595840994990428,
+          1.0
+        ]
+      ],
+      "leaveOneFlatOut": [
+        {
+          "withheldFlat": 1,
+          "shrinkageFractionFitOnSeparateTiles": 0.04843701815780271,
+          "heldOutRmsUncorrectedThenFullThenShrinkage": [
+            0.04848933306475118,
+            0.060836581263997484,
+            0.0484479640156585
+          ],
+          "heldOutMseReductionFractionShrinkage": 0.00170558757224204,
+          "heldOutFractionTilesImprovedShrinkage": 0.7674418604651163
+        },
+        {
+          "withheldFlat": 2,
+          "shrinkageFractionFitOnSeparateTiles": 0.055381543128529644,
+          "heldOutRmsUncorrectedThenFullThenShrinkage": [
+            0.05697893883146289,
+            0.06613495743431497,
+            0.05693814645030208
+          ],
+          "heldOutMseReductionFractionShrinkage": 0.0014313281345503803,
+          "heldOutFractionTilesImprovedShrinkage": 0.7732558139534884
+        },
+        {
+          "withheldFlat": 3,
+          "shrinkageFractionFitOnSeparateTiles": 0.04618316351476208,
+          "heldOutRmsUncorrectedThenFullThenShrinkage": [
+            0.051302782404803224,
+            0.06267645876709951,
+            0.051267639246491206
+          ],
+          "heldOutMseReductionFractionShrinkage": 0.0013695600852757783,
+          "heldOutFractionTilesImprovedShrinkage": 0.7325581395348837
+        }
+      ]
+    },
+    "blue": {
+      "trainingTiles": 173,
+      "heldOutTiles": 172,
+      "trainingPixels": 177152,
+      "heldOutPixels": 176128,
+      "heldOutResidualCorrelation": [
+        [
+          1.0,
+          0.038228764317888894,
+          0.043214026502513984
+        ],
+        [
+          0.0382287643178889,
+          1.0,
+          0.0367444139815344
+        ],
+        [
+          0.04321402650251398,
+          0.0367444139815344,
+          1.0
+        ]
+      ],
+      "leaveOneFlatOut": [
+        {
+          "withheldFlat": 1,
+          "shrinkageFractionFitOnSeparateTiles": 0.06770670767588734,
+          "heldOutRmsUncorrectedThenFullThenShrinkage": [
+            0.03658960016666277,
+            0.04554073340700923,
+            0.03653162006774882
+          ],
+          "heldOutMseReductionFractionShrinkage": 0.003166700966645064,
+          "heldOutFractionTilesImprovedShrinkage": 0.8023255813953488
+        },
+        {
+          "withheldFlat": 2,
+          "shrinkageFractionFitOnSeparateTiles": 0.0798558802284739,
+          "heldOutRmsUncorrectedThenFullThenShrinkage": [
+            0.04264117278669356,
+            0.04933954976078082,
+            0.042583811951797106
+          ],
+          "heldOutMseReductionFractionShrinkage": 0.00268858712368103,
+          "heldOutFractionTilesImprovedShrinkage": 0.8023255813953488
+        },
+        {
+          "withheldFlat": 3,
+          "shrinkageFractionFitOnSeparateTiles": 0.06336221900254188,
+          "heldOutRmsUncorrectedThenFullThenShrinkage": [
+            0.03852109020476703,
+            0.046708665996709184,
+            0.03846399934850486
+          ],
+          "heldOutMseReductionFractionShrinkage": 0.0029619384969277185,
+          "heldOutFractionTilesImprovedShrinkage": 0.8372093023255814
+        }
+      ]
+    }
+  },
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

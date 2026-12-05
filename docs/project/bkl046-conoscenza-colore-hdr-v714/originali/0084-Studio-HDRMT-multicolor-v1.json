@@ -1,0 +1,481 @@
+{
+  "date": "2026-10-13",
+  "status": "THREE_CYCLIC_COLORS_MODE_SENSITIVITY_NOT_FULL_COLOR_VALIDATION",
+  "verification": {
+    "file": "Verifica-HDRMT-multicolor-v1.json",
+    "sha256": "a6d3c678e3a76634abcb144b6c01a04304ef489791eed48726720b8a1dd2708e"
+  },
+  "findings": [
+    "Twelve native RGB Float64 cases combine three cyclic colors1:0.7:0.4,0.4:1:0.7,0.7:0.4:1 with direct, direct preserveHue, intensity and lightness modes. Same spatial profile; wavelet3 layers, no midtones compensation.",
+    "All calls execute; inputs independently reconstructed, finite outputs save/reopen exactly. No random fields generated.",
+    "Cyclic channel permutation reproduces direct-mode outputs exactly and intensity outputs within2.23e-16. Direct preserveHue and lightness differ by up to0.113647 and0.114879 respectively; no channel-symmetry assumption is valid across all modes.",
+    "Intensity geometric HSI hue remains within2.55e-14 degrees on each selected common support. Other mode metrics vary with color, and fixed RGB ratios/sums are not generally preserved.",
+    "Common supports are1976 red,1908 green,1944 blue pixels; full denominators and undefined hue counts retained. Cross-color hue extrema are not computed on identical supports."
+  ],
+  "analysis": {
+    "checks": [
+      {
+        "id": "red_direct_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "red_direct_fixture_reconstruction",
+        "pass": true
+      },
+      {
+        "id": "red_direct_hue_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "red_direct_hue_fixture_reconstruction",
+        "pass": true
+      },
+      {
+        "id": "red_intensity_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "red_intensity_fixture_reconstruction",
+        "pass": true
+      },
+      {
+        "id": "red_lightness_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "red_lightness_fixture_reconstruction",
+        "pass": true
+      },
+      {
+        "id": "green_direct_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "green_direct_fixture_reconstruction",
+        "pass": true
+      },
+      {
+        "id": "green_direct_hue_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "green_direct_hue_fixture_reconstruction",
+        "pass": true
+      },
+      {
+        "id": "green_intensity_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "green_intensity_fixture_reconstruction",
+        "pass": true
+      },
+      {
+        "id": "green_lightness_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "green_lightness_fixture_reconstruction",
+        "pass": true
+      },
+      {
+        "id": "blue_direct_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "blue_direct_fixture_reconstruction",
+        "pass": true
+      },
+      {
+        "id": "blue_direct_hue_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "blue_direct_hue_fixture_reconstruction",
+        "pass": true
+      },
+      {
+        "id": "blue_intensity_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "blue_intensity_fixture_reconstruction",
+        "pass": true
+      },
+      {
+        "id": "blue_lightness_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "blue_lightness_fixture_reconstruction",
+        "pass": true
+      }
+    ],
+    "checkCount": 24,
+    "metrics": [
+      {
+        "color": "red",
+        "mode": "direct",
+        "fullPixels": 16384,
+        "undefinedHuePixels": 0,
+        "commonSupportPixels": 1976,
+        "outputRange": [
+          0.0,
+          0.760245662988589
+        ],
+        "sampleSumRatioPerChannel": [
+          0.06080341315912751,
+          0.03892571115506008,
+          0.026223730933026834
+        ],
+        "definedFullHueErrorDegrees": {
+          "median": 1.344747586099771,
+          "p95": 152.21156577391332,
+          "max": 154.92331337525422
+        },
+        "commonHueErrorDegrees": {
+          "median": 8.984591798428884,
+          "p95": 51.44548277039822,
+          "max": 89.37086597408482
+        }
+      },
+      {
+        "color": "red",
+        "mode": "direct_hue",
+        "fullPixels": 16384,
+        "undefinedHuePixels": 0,
+        "commonSupportPixels": 1976,
+        "outputRange": [
+          0.0,
+          0.6634837916615585
+        ],
+        "sampleSumRatioPerChannel": [
+          0.05669420295081813,
+          0.04342534710282026,
+          0.013540828161777716
+        ],
+        "definedFullHueErrorDegrees": {
+          "median": 1.324143505399441e-07,
+          "p95": 4.772522589379121,
+          "max": 5.804611110539389
+        },
+        "commonHueErrorDegrees": {
+          "median": 3.002048185824721,
+          "p95": 3.244397653756348,
+          "max": 3.2635066284147407
+        }
+      },
+      {
+        "color": "red",
+        "mode": "intensity",
+        "fullPixels": 16384,
+        "undefinedHuePixels": 4,
+        "commonSupportPixels": 1976,
+        "outputRange": [
+          4.303153869723478e-18,
+          0.7602456629885891
+        ],
+        "sampleSumRatioPerChannel": [
+          0.07539034779635366,
+          0.07534913800059144,
+          0.07524611351118592
+        ],
+        "definedFullHueErrorDegrees": {
+          "median": 6.3611093629270335e-15,
+          "p95": 1.2722218725854067e-14,
+          "max": 1.90833280887811e-14
+        },
+        "commonHueErrorDegrees": {
+          "median": 6.3611093629270335e-15,
+          "p95": 1.2722218725854067e-14,
+          "max": 1.90833280887811e-14
+        }
+      },
+      {
+        "color": "red",
+        "mode": "lightness",
+        "fullPixels": 16384,
+        "undefinedHuePixels": 0,
+        "commonSupportPixels": 1976,
+        "outputRange": [
+          0.0,
+          0.7602456629885884
+        ],
+        "sampleSumRatioPerChannel": [
+          0.3733938296024138,
+          0.0559413873611253,
+          0.007341449824811592
+        ],
+        "definedFullHueErrorDegrees": {
+          "median": 29.999999999999993,
+          "p95": 29.999999999999993,
+          "max": 29.999999999999993
+        },
+        "commonHueErrorDegrees": {
+          "median": 29.999999999999993,
+          "p95": 29.999999999999993,
+          "max": 29.999999999999993
+        }
+      },
+      {
+        "color": "green",
+        "mode": "direct",
+        "fullPixels": 16384,
+        "undefinedHuePixels": 0,
+        "commonSupportPixels": 1908,
+        "outputRange": [
+          0.0,
+          0.760245662988589
+        ],
+        "sampleSumRatioPerChannel": [
+          0.026223730933026834,
+          0.06080341315912751,
+          0.03892571115506008
+        ],
+        "definedFullHueErrorDegrees": {
+          "median": 1.344747586099752,
+          "p95": 152.2115657739133,
+          "max": 154.9233133752542
+        },
+        "commonHueErrorDegrees": {
+          "median": 8.830760094518922,
+          "p95": 29.48026304058578,
+          "max": 59.9334082333638
+        }
+      },
+      {
+        "color": "green",
+        "mode": "direct_hue",
+        "fullPixels": 16384,
+        "undefinedHuePixels": 0,
+        "commonSupportPixels": 1908,
+        "outputRange": [
+          0.0,
+          0.7771299627141708
+        ],
+        "sampleSumRatioPerChannel": [
+          0.01715577103553786,
+          0.0616182198701455,
+          0.04480440786938194
+        ],
+        "definedFullHueErrorDegrees": {
+          "median": 2.2033228944744884e-08,
+          "p95": 24.688645397867212,
+          "max": 30.000000000000014
+        },
+        "commonHueErrorDegrees": {
+          "median": 7.500289420630941,
+          "p95": 8.328832127266871,
+          "max": 8.388716186147585
+        }
+      },
+      {
+        "color": "green",
+        "mode": "intensity",
+        "fullPixels": 16384,
+        "undefinedHuePixels": 4,
+        "commonSupportPixels": 1908,
+        "outputRange": [
+          4.303153869723478e-18,
+          0.7602456629885891
+        ],
+        "sampleSumRatioPerChannel": [
+          0.07524611351118592,
+          0.07539034779635366,
+          0.07534913800059144
+        ],
+        "definedFullHueErrorDegrees": {
+          "median": 2.5444437451708134e-14,
+          "p95": 2.5444437451708134e-14,
+          "max": 2.5444437451708134e-14
+        },
+        "commonHueErrorDegrees": {
+          "median": 0.0,
+          "p95": 2.5444437451708134e-14,
+          "max": 2.5444437451708134e-14
+        }
+      },
+      {
+        "color": "green",
+        "mode": "lightness",
+        "fullPixels": 16384,
+        "undefinedHuePixels": 0,
+        "commonSupportPixels": 1908,
+        "outputRange": [
+          0.0,
+          0.760245662988589
+        ],
+        "sampleSumRatioPerChannel": [
+          0.004321693078226617,
+          0.24685538028689916,
+          0.014348166399700586
+        ],
+        "definedFullHueErrorDegrees": {
+          "median": 29.999999999999993,
+          "p95": 29.999999999999993,
+          "max": 30.000000000000014
+        },
+        "commonHueErrorDegrees": {
+          "median": 29.999999999999993,
+          "p95": 29.999999999999993,
+          "max": 30.000000000000014
+        }
+      },
+      {
+        "color": "blue",
+        "mode": "direct",
+        "fullPixels": 16384,
+        "undefinedHuePixels": 0,
+        "commonSupportPixels": 1944,
+        "outputRange": [
+          0.0,
+          0.760245662988589
+        ],
+        "sampleSumRatioPerChannel": [
+          0.03892571115506008,
+          0.026223730933026834,
+          0.06080341315912751
+        ],
+        "definedFullHueErrorDegrees": {
+          "median": 1.3447475860997773,
+          "p95": 152.21156577391332,
+          "max": 154.92331337525422
+        },
+        "commonHueErrorDegrees": {
+          "median": 8.88656580204076,
+          "p95": 41.88285004988534,
+          "max": 77.65611137609726
+        }
+      },
+      {
+        "color": "blue",
+        "mode": "direct_hue",
+        "fullPixels": 16384,
+        "undefinedHuePixels": 0,
+        "commonSupportPixels": 1944,
+        "outputRange": [
+          0.0,
+          0.724523841616415
+        ],
+        "sampleSumRatioPerChannel": [
+          0.052143634718005906,
+          0.017846033799886706,
+          0.058234734195840195
+        ],
+        "definedFullHueErrorDegrees": {
+          "median": 1.180048189305815e-07,
+          "p95": 5.048861627447147,
+          "max": 11.911799961156614
+        },
+        "commonHueErrorDegrees": {
+          "median": 4.486228368108375,
+          "p95": 10.001366510523754,
+          "max": 11.911799961156614
+        }
+      },
+      {
+        "color": "blue",
+        "mode": "intensity",
+        "fullPixels": 16384,
+        "undefinedHuePixels": 4,
+        "commonSupportPixels": 1944,
+        "outputRange": [
+          4.303153869723478e-18,
+          0.7602456629885891
+        ],
+        "sampleSumRatioPerChannel": [
+          0.07534913800059141,
+          0.07524611351118592,
+          0.07539034779635366
+        ],
+        "definedFullHueErrorDegrees": {
+          "median": 1.2722218725854067e-14,
+          "p95": 2.5444437451708134e-14,
+          "max": 2.5444437451708134e-14
+        },
+        "commonHueErrorDegrees": {
+          "median": 2.5444437451708134e-14,
+          "p95": 2.5444437451708134e-14,
+          "max": 2.5444437451708134e-14
+        }
+      },
+      {
+        "color": "blue",
+        "mode": "lightness",
+        "fullPixels": 16384,
+        "undefinedHuePixels": 0,
+        "commonSupportPixels": 1944,
+        "outputRange": [
+          0.0,
+          0.7602456629885889
+        ],
+        "sampleSumRatioPerChannel": [
+          0.39451350426982423,
+          0.01200727459465022,
+          0.5747256711610472
+        ],
+        "definedFullHueErrorDegrees": {
+          "median": 4.925244031075753,
+          "p95": 9.555915216671787,
+          "max": 10.500018869834507
+        },
+        "commonHueErrorDegrees": {
+          "median": 3.3133322668168392,
+          "p95": 6.372739591908314,
+          "max": 6.386892113258991
+        }
+      }
+    ],
+    "cyclicChannelComparisons": [
+      {
+        "mode": "direct",
+        "color": "green",
+        "maxDifferenceFromCyclicRedOutput": 0.0
+      },
+      {
+        "mode": "direct",
+        "color": "blue",
+        "maxDifferenceFromCyclicRedOutput": 0.0
+      },
+      {
+        "mode": "direct_hue",
+        "color": "green",
+        "maxDifferenceFromCyclicRedOutput": 0.11364617105261232
+      },
+      {
+        "mode": "direct_hue",
+        "color": "blue",
+        "maxDifferenceFromCyclicRedOutput": 0.06104004995485657
+      },
+      {
+        "mode": "intensity",
+        "color": "green",
+        "maxDifferenceFromCyclicRedOutput": 1.1102230246251565e-16
+      },
+      {
+        "mode": "intensity",
+        "color": "blue",
+        "maxDifferenceFromCyclicRedOutput": 2.220446049250313e-16
+      },
+      {
+        "mode": "lightness",
+        "color": "green",
+        "maxDifferenceFromCyclicRedOutput": 0.10389623793035911
+      },
+      {
+        "mode": "lightness",
+        "color": "blue",
+        "maxDifferenceFromCyclicRedOutput": 0.11487883363343385
+      }
+    ],
+    "scope": "Three cyclic colors, same noiseless point-sampled spatial profile, fixed wavelet3/no-midtones/default RGB environment. Common support defined separately per color; cross-color errors are not on identical pixel sets."
+  },
+  "limitations": [
+    "Three cyclic permutations of one color and one noiseless point-sampled profile, not a representative spectral/color population.",
+    "Default working-space environment only; asymmetric color-space response is not classified as a software defect. Internal color model equivalence not proved.",
+    "No RGB gamut/working-space sweep, calibrated noise metrics, masks/deringing, preview/full or astronomical quality admission."
+  ],
+  "archive": "Prove-HDRMT-multicolor-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

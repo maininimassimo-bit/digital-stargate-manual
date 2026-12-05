@@ -1,0 +1,7 @@
+{
+  "schema": "BKL046_F656N_GAIA_CROP_REAL_DQ_V1",
+  "control": "Use the same archived 30 Dor v708 exposures. Use reference-exposure Gaia detector seed to assign the v707 spatial blocks, train on block 1, use clean comparisons in block 0 for zero point, and score block 2. Neither NGC 6440 nor PixInsight is used.",
+  "fit": "Gaia core radius 4 pixels, Gaia annulus 7-10 pixels with at least 80% good sky pixels, quarter-pixel grid at radius at most 1.85 pixels. Fit amplitude and centre from only DQ=0, finite science and positive ERR. Permit only bit 16 as missing science core flags. Compute missing-sample nominal information using the median variance of the surviving core, independent of masked ERR. Require at least 95% estimated diagonal information retained at the fitted centre, fitted SNR at least 12 and a centre radius less than 1.60.",
+  "comparison": "Use each pair in fixed chronological orientation. Compare clean-clean, exactly one arm masked, and both arms masked separately. Train exposure-specific Gaussian and Moffat profiles on complete stamps only, SNR at least 20. Require at least 20 clean profile-training pairs and 20 clean zero-point pairs. Any arm-specific comparison with fewer than 20 distinct Gaia sources reports insufficient support. A flux ratio is a paired observational check rather than a true flux.",
+  "uncertainty": "Propagate ERR and the fitted annular plane at the selected centre. Report ratios and nominal diagnostic ranges without claiming calibrated intervals or counting the same Gaia source as independent across pairs."
+}

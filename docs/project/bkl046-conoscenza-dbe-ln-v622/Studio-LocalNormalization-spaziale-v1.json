@@ -1,0 +1,106 @@
+{
+  "build": 1706,
+  "producerCalls": 2,
+  "consumerCalls": 4,
+  "sourceFieldReused": true,
+  "checks": [
+    {
+      "caseID": "local_scale_off_raw_with_xnml",
+      "localScaleCorrections": false,
+      "consumedInputs": 4,
+      "referenceRMSE": 0.0005833133641464754,
+      "maximumReferenceError": 0.005237143635749841,
+      "geometry": {
+        "width": 256,
+        "height": 256,
+        "channels": 1,
+        "bits": 64
+      },
+      "exactReopen": true
+    },
+    {
+      "caseID": "local_scale_off_normalized_no_norm",
+      "localScaleCorrections": false,
+      "consumedInputs": 4,
+      "referenceRMSE": 0.0005833133770968734,
+      "maximumReferenceError": 0.005237136185169244,
+      "geometry": {
+        "width": 256,
+        "height": 256,
+        "channels": 1,
+        "bits": 64
+      },
+      "exactReopen": true
+    },
+    {
+      "caseID": "local_scale_on_raw_with_xnml",
+      "localScaleCorrections": true,
+      "consumedInputs": 4,
+      "referenceRMSE": 0.0005833133641464754,
+      "maximumReferenceError": 0.005237143635749841,
+      "geometry": {
+        "width": 256,
+        "height": 256,
+        "channels": 1,
+        "bits": 64
+      },
+      "exactReopen": true
+    },
+    {
+      "caseID": "local_scale_on_normalized_no_norm",
+      "localScaleCorrections": true,
+      "consumedInputs": 4,
+      "referenceRMSE": 0.0005833133770968734,
+      "maximumReferenceError": 0.005237136185169244,
+      "geometry": {
+        "width": 256,
+        "height": 256,
+        "channels": 1,
+        "bits": 64
+      },
+      "exactReopen": true
+    }
+  ],
+  "consumerComparisons": [
+    {
+      "configuration": "local_scale_off",
+      "maximumXNMLVsNormalizedDifference": 1.4901161193847656e-08,
+      "frozenTolerance": 1e-06,
+      "withinFrozenTolerance": true
+    },
+    {
+      "configuration": "local_scale_on",
+      "maximumXNMLVsNormalizedDifference": 1.4901161193847656e-08,
+      "frozenTolerance": 1e-06,
+      "withinFrozenTolerance": true
+    }
+  ],
+  "maximumLocalScaleToggleDifference": 0.0,
+  "originalInputByteChecks": [
+    {
+      "name": "identity",
+      "sha256": "94696bdb85f5a4cd87663eef05154c57fd391e6b0044a92abfcdbcf1fa2fdd69"
+    },
+    {
+      "name": "additive_gradient",
+      "sha256": "5763667fd5dda1bf4fce308f75fd54c8e2f602bd39e698ff3a3a8cc1629b2e7d"
+    },
+    {
+      "name": "multiplicative",
+      "sha256": "dac0276cb005ca3bef1b83334b2d8a599996a79a48c3f6776ff0a025f92552a5"
+    },
+    {
+      "name": "combined_spatial",
+      "sha256": "dd1f2c8a533583abc38e7bff4ad5e8062b9664bfde99e2adac6ec46a963ef7e3"
+    }
+  ],
+  "taggedBigIntFields": 96,
+  "limits": [
+    "One noiselesspoint-sampledstarfield andknownspatialgradients;zero newindependentnoise fields",
+    "Local scale correction documented experimental;comparativeerror notgeneral recommendation",
+    "Aggregateintegrationconsumerequivalence only;not independentcoefficientdecode orfullspatialinterpolator/API audit",
+    "No scientificvariance/rejection/weighting,RGB,drizzle orrealmasterworkflowadmission"
+  ],
+  "completeStudy": false,
+  "newIndependentNoiseFields": 0
+}

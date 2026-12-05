@@ -1,0 +1,77 @@
+{
+  "schema": "BKL046-BN-release-readback-v603",
+  "cases": [
+    {
+      "case": "success",
+      "operation": "ee2f36a9b6794bdf9589b3dc7158ce91",
+      "reservation": "72e22462-3ac5-48d6-ba9e-64143391819f",
+      "status": "RELEASE_CONFIRMED",
+      "sha256": {
+        "acquired": "6a04fc45d6f392f9cdcd4fa95d8f3bf7a91c2d464791e059a7c2a13cb8357655",
+        "original": "dacb3d7d90f261360e64d87e60b984b96dcfcd591bb743f554977db7920b7176",
+        "released": "6efc948dab4fbf728233f85e463825c4d6899d856d9aa021ea7049b18ae0fae6"
+      },
+      "otherReservationActive": false
+    },
+    {
+      "case": "parent-failure",
+      "operation": "5ef6ea1fd478451e92cd12871f1ccbd5",
+      "reservation": "5eb9d497-d44b-4b59-93e6-c2a04fa37308",
+      "status": "RETAINED",
+      "sha256": {
+        "acquired": "ffd6c4b87b7ac404c386371c5eb451b6f19b9cca4831dbbe1a699a12b5dc04ec",
+        "original": "8464f23d58e2ca7746d0917c79775b185deb1907d16f3e3d60df414a00b72bb7",
+        "active": "ffd6c4b87b7ac404c386371c5eb451b6f19b9cca4831dbbe1a699a12b5dc04ec"
+      },
+      "otherReservationActive": false
+    },
+    {
+      "case": "partial",
+      "operation": "d1bc1f07df8045909f2302dedd871e01",
+      "reservation": "7f8742c0-9cd4-47e5-8ad5-9e31fc339d49",
+      "status": "RETAINED",
+      "sha256": {
+        "acquired": "c8b4929e49282d8895643e72671eff437dc03640559e0dd08f604434c37f70d3",
+        "original": "69f9e553224087594d75af36177ac86e165bf63630f86af70a6674308f084c42",
+        "active": "c8b4929e49282d8895643e72671eff437dc03640559e0dd08f604434c37f70d3"
+      },
+      "otherReservationActive": false
+    },
+    {
+      "case": "bound-read-failure",
+      "operation": "d7e1a82df368470582dd1ad29a4636a8",
+      "reservation": "051f8857-d74b-4cc4-8afc-c52df47df0ef",
+      "status": "RETAINED",
+      "sha256": {
+        "acquired": "3bb61b69f6c7c9d590eb2359d86c1a6f95803cef077eed4490e82c07482a8870",
+        "original": "e402851f6a2b8b33a3c3f6334f19981eb037d727a7a22df42c1d70cdaa296111",
+        "active": "3bb61b69f6c7c9d590eb2359d86c1a6f95803cef077eed4490e82c07482a8870"
+      },
+      "otherReservationActive": false
+    },
+    {
+      "case": "lost-release-reply",
+      "operation": "ebfdde9fdee84a4cb9d3a957d75ea93c",
+      "reservation": "c7826f00-27dc-408a-8171-c0afddb1c4d5",
+      "status": "RELEASE_CONFIRMED",
+      "sha256": {
+        "acquired": "d4f40a73d90191d2bae0b4fcfac13f554dbc0c8da77025da7112326894c13245",
+        "original": "e8bb1faaf8a4d226a5df0193bd96486b7e3dd11f24af98d90609c7361f9b6a71",
+        "released": "c7265e9d06a5d6b5d74a2b36a0b4337185d795f02fe719a19013280c476d4fe3"
+      },
+      "otherReservationActive": false
+    }
+  ],
+  "additionalChecks": [
+    "partialRelease",
+    "exclusiveContention",
+    "nextReservation",
+    "unconfirmed",
+    "wrongExit",
+    "duplicateField",
+    "changedOriginal"
+  ],
+  "canonicallyRead": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

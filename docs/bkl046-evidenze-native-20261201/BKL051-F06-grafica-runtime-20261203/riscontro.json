@@ -1,0 +1,273 @@
+{
+  "schema": "BKL051_F06_GRAPHICAL_CURRENT_RUNTIME_V1",
+  "technicalFixture": {
+    "host": "DSG-SHARED",
+    "session": 2,
+    "originalFixtureSha256": "CA249C70E626B493DF70A9B8DA6DCDD788A4E22ABDB2C3F8CC6611DFFEB09237",
+    "isolatedFixtureSha256": "F02AE0805F6EDAC16441C2F1378D45F6DED3D55345FF033D3705EDFC8E919174",
+    "isolatedScanner": "stub for the fixture only",
+    "canonicalR4BeforeAfterSha256": "DD924326222921E870FF0D2DFEB41D82F353358127F3F5000EA76C7ED24107A9",
+    "pixInsightProcessIdentityPreserved": true,
+    "report": {
+      "schema": "BKL051_F06_INTERACTIVE_R4_FIXTURE_V1",
+      "cases": [
+        {
+          "mode": "success",
+          "session": 2,
+          "dimensions": [
+            667,
+            386
+          ],
+          "issuedActions": 1,
+          "witnessedExit": true,
+          "releaseCalls": 1,
+          "retained": false,
+          "releaseSha256": "58b9da735e72953336be40b1f2b77bbf8ccd8ca948a7b38e3868754ffad5acc6",
+          "driverOriginalSha256": "786945ad70ac2de31a1f47b254e2287246db45f0a6d4c0310679863588a61f4f",
+          "liveBeforeCleanup": false,
+          "requestSha256": "fb2879fc711e7a28e129d3ed3a5bb3863d612c927d0f63b4d90af76534f1f2c2",
+          "reservation": "77b9be12-5583-409a-9221-078b45bcacc1",
+          "commands": [
+            "STATUS",
+            "PREPARE",
+            "START",
+            "TICK",
+            "AUDIT_HISTORY",
+            "RETAIN",
+            "CLOSE_NATURAL",
+            "RELEASE_FILES",
+            "EXIT"
+          ],
+          "directory": "success-b6e883af94e2c8f0ecd837fe6560535a"
+        },
+        {
+          "mode": "expired",
+          "session": 2,
+          "dimensions": [
+            667,
+            386
+          ],
+          "issuedActions": 0,
+          "witnessedExit": false,
+          "releaseCalls": 0,
+          "retained": true,
+          "releaseSha256": null,
+          "driverOriginalSha256": "368c8c042c4b72419eb55c415ceed4e686d77dacf1876bc2a41a85fb23a25962",
+          "liveBeforeCleanup": true,
+          "requestSha256": "29118577f8eec400f4f3019bcff17807950fa516b1dd393922aded5b0e28b7db",
+          "reservation": "544ee2c9-1867-4e95-a7e2-e6ff53fce245",
+          "commands": [
+            "STATUS",
+            "PREPARE",
+            "START",
+            "TICK",
+            "AUDIT_HISTORY",
+            "RETAIN"
+          ],
+          "directory": "expired-1f421df9e9bf2696f514dbf5fade6275"
+        },
+        {
+          "mode": "drift",
+          "session": 2,
+          "dimensions": [
+            667,
+            386
+          ],
+          "issuedActions": 0,
+          "witnessedExit": false,
+          "releaseCalls": 0,
+          "retained": true,
+          "releaseSha256": null,
+          "driverOriginalSha256": "cd446399fddf4a42ad1dffe3046081cd8487782ae01c1c1a10a549aad0e0572a",
+          "liveBeforeCleanup": true,
+          "requestSha256": "8566b9f3251c1325e2973266c79b915587d922517445e16446c716826530409a",
+          "reservation": "62f013fd-40ce-4ff9-9932-9dd603439fd6",
+          "commands": [
+            "STATUS",
+            "PREPARE",
+            "START",
+            "TICK",
+            "AUDIT_HISTORY",
+            "RETAIN"
+          ],
+          "directory": "drift-71b3f0dd04cec23766fd464bcaf243eb"
+        },
+        {
+          "mode": "rejected",
+          "session": 2,
+          "dimensions": [
+            667,
+            386
+          ],
+          "issuedActions": 0,
+          "witnessedExit": false,
+          "releaseCalls": 0,
+          "retained": true,
+          "releaseSha256": null,
+          "driverOriginalSha256": "96b73b3be404e69db99b705fa4f521404805736d00b54d5df61fc212c75660dd",
+          "liveBeforeCleanup": true,
+          "requestSha256": "62802cd1b6f7d469a3613fc837fde280ad079bc7f0cd413a46f62b418cd80ce2",
+          "reservation": "6233cd20-bb9f-4e8f-ad4b-3eddbe21e113",
+          "commands": [
+            "STATUS",
+            "PREPARE",
+            "START",
+            "TICK",
+            "AUDIT_HISTORY",
+            "RETAIN"
+          ],
+          "directory": "rejected-8bed190829ad9cc7080c2173ec4e4001"
+        },
+        {
+          "mode": "mutated",
+          "session": 2,
+          "dimensions": [
+            667,
+            386
+          ],
+          "issuedActions": 1,
+          "witnessedExit": false,
+          "releaseCalls": 0,
+          "retained": true,
+          "releaseSha256": null,
+          "driverOriginalSha256": "346eb24d0798922261f1ce6071b4e6b1f7b95953a7d4a3383750574adbf96c4b",
+          "liveBeforeCleanup": true,
+          "requestSha256": "f80f47ff3f4aa770578efd871d39905baf8c9110d2d47f1fb38ef603d9246608",
+          "reservation": "96616756-4d11-4fa2-b604-6b7e63988617",
+          "commands": [
+            "STATUS",
+            "PREPARE",
+            "START",
+            "TICK",
+            "AUDIT_HISTORY",
+            "RETAIN"
+          ],
+          "directory": "mutated-e9f92056ac740d90a41288877073c466"
+        }
+      ],
+      "ephemeralSignatures": true,
+      "candidateSupervisorBinding": true,
+      "fixtureDriver": true,
+      "fixtureAuthority": true,
+      "originalFd4": true,
+      "qtDescendantOfOriginalParent": true,
+      "installedCoordinatorIsolated": true,
+      "admissionRequested": false,
+      "pixInsightStarted": false
+    }
+  },
+  "existingPixInsightUIAMetadata": {
+    "host": "DSG-SHARED",
+    "pid": 12004,
+    "hwnd": 66816,
+    "session": 2,
+    "imageSha256": "76D2339130B58BE3D112B66CAFC578D9F859D80C96842B2BA2DFBBDCDC8B2943",
+    "expectedImage": true,
+    "activeSha256": "DD924326222921E870FF0D2DFEB41D82F353358127F3F5000EA76C7ED24107A9",
+    "matches": 1,
+    "controls": [
+      {
+        "idMatches": true,
+        "classMatches": false,
+        "processMatches": true,
+        "controlType": "ControlType.Edit",
+        "isOffscreen": false,
+        "textPattern": true,
+        "textReadOnly": true,
+        "valuePattern": true,
+        "valueReadOnly": true
+      }
+    ],
+    "consoleContentRead": false,
+    "inputSent": false,
+    "exactF06BindingTested": false
+  },
+  "physicalEvidence": [
+    {
+      "mode": "success",
+      "dimensions": [
+        667,
+        386
+      ],
+      "hashes": {
+        "frame.png": "385FA1B51C91C154D2C334DAA7F95AF1ECCE795225FF0552A72D744A1EC9F460",
+        "console.txt": "C5D1563E4D3464F12E84BA30D53E49B1535B3926EBA6A06AD6A9919DEEF8EAC6",
+        "review-request.json": "FB2879FC711E7A28E129D3ED3A5BB3863D612C927D0F63B4D90AF76534F1F2C2",
+        "review-signed.json": "A3B62AC916F27BA31C0A662417025113B43A173B10B661F8AD28EA935AE8FF5E",
+        "window-binding.json": "5DF4F6D756ED3F204C998E435970D281DAEE64FBA0FEAEFAACFBE84EA7FDD236",
+        "test-public-key.der": "CB8888B410A03F584864CC92AC59B7BBD641A22773384364B3F4178076181FAB",
+        "close-observed.json": "E45261FAE53212FB004245D658582E446787E34328251A2C0745C589EFBF7C08",
+        "close-request.json": "1B1D2AFCDDA901672FFEE7146745E90299D385B2B61B61DAED3E30FE9E73926A",
+        "close-signed.json": "5BF3580F8358C59085415CC1F2E29E3998DF5497DDE67349CE82036CF59E0683",
+        "parent-exit.json": "72BA62FAD702F4D8483C7136B8E8B707F602B6727021097E968F510664C4AB3E",
+        "console-negative-cases.json": "6250D039B8B862572283B492270828D65C93FC7E30D7E662BAEB66A863B57DC6"
+      }
+    },
+    {
+      "mode": "expired",
+      "dimensions": [
+        667,
+        386
+      ],
+      "hashes": {
+        "frame.png": "4DDF72D0D956A055FFD24DD6AEC9F7D2C32D9404BEDBC43BE1DF044963DF025E",
+        "console.txt": "B5B74C2AE3F57F5EBAD446B1CD49731F0E5D908B8CF838CCE8D3F61FAFBD751C",
+        "review-request.json": "29118577F8EEC400F4F3019BCFF17807950FA516B1DD393922ADED5B0E28B7DB",
+        "review-signed.json": "095856EEFDF611AD0570DA218243F8E7517EAE2A6E3A91B321578A7B62148DEB",
+        "window-binding.json": "3A158B5F4EA8C51799300D4900FD453BB12CD1C608EFFAD8510360B3B6410EF0",
+        "test-public-key.der": "9EFA251ABFC9025B3F7993AE5FEE95E61E737CD3A98C62DA991C24475493CB36",
+        "parent-exit.json": "E1BCC1A1F224280DD6B7156BB3AD10405C8E3DD1BD17925AD3FB54DE9C9BD31F"
+      }
+    },
+    {
+      "mode": "drift",
+      "dimensions": [
+        667,
+        386
+      ],
+      "hashes": {
+        "frame.png": "8E473A9152672851711A8482C1A41062634BFA42315DEDD9D23FB78EA3B000CE",
+        "console.txt": "178BCD031E5964AB4512D8F401C2DD833279AA3CD23B69657261018FD29CB96B",
+        "review-request.json": "8566B9F3251C1325E2973266C79B915587D922517445E16446C716826530409A",
+        "review-signed.json": "D40AF9729A45B489B2DA10DBF284E9AD98FF25515E95E219E82B6F3185A0A50A",
+        "window-binding.json": "ABA7A1A45456E4ABAB41270CA48964ECC424B5216E162D953A9BF5799638F839",
+        "test-public-key.der": "26A3D0FA481087020CE408C00355FB215695A4FAE2DD2BF634D74EA4244EE282",
+        "close-request.json": "E13CCDF310C94A76D27FA1379BE283040674878ECCB7A94EEE3D535DBBA3E17A",
+        "parent-exit.json": "AD5ED3A203AFA9415558EFF3E9F9EBE5CF181FFFB7ECCABD59DA5061BDC08BA1"
+      }
+    },
+    {
+      "mode": "rejected",
+      "dimensions": [
+        667,
+        386
+      ],
+      "hashes": {
+        "frame.png": "DB487890A25CDD01AE8042F6C17C441308C685B31C14951907AF960A468CD075",
+        "console.txt": "7F0DDF33A87E4B9523A11682B10BB678BF61FFA4A75BEF153C9EAF5031B6E980",
+        "review-request.json": "62802CD1B6F7D469A3613FC837FDE280AD079BC7F0CD413A46F62B418CD80CE2",
+        "review-signed.json": "E479B5C364FE666CAC497F13B97F17B07FDD8F3E21D13FE533B1888C4AA00FC3",
+        "window-binding.json": "550FDF99C5FAAE0F9BE28AABC492AC3A8F5EFB092A311644EEF1900C640CC373",
+        "test-public-key.der": "8BA1BEC6D6D5D49966E8CB3AE5AE544A6AEFF8BECCDC1E1B003087C0168AEB29",
+        "parent-exit.json": "1C60633446F7F5A8EF94B56593315BB05FD2DD66E3F04843D2B98CF68C2318B4"
+      }
+    },
+    {
+      "mode": "mutated",
+      "dimensions": [
+        667,
+        386
+      ],
+      "hashes": {
+        "frame.png": "7E8E52FBC8E50EAD385BDBC2D96E8395B3588D8685A036D91ADDCE0910FBCB52",
+        "console.txt": "DE4A67466C05F293503E415EF52547562515CEA4EF0514F212211295E686F783",
+        "review-request.json": "F80F47FF3F4AA770578EFD871D39905BAF8C9110D2D47F1FB38EF603D9246608",
+        "review-signed.json": "129324D07C6FF2FC33986421F20CBE87B7C64B44B5962A6B0B48AACDC2393265",
+        "window-binding.json": "74DAFC7B4A3B19B83916F958F1AECA8487EB697202B050B0719A3B4904F9BC52",
+        "test-public-key.der": "961099EE959A6DE14BC655EF8CCE4ACC45023A45F9696A042E288712F800D352",
+        "close-request.json": "6D5C6697BE8579AC3D9CB4BD0E1DC0EBBA709AFBFF6E31D1AB3AB479D0C31126",
+        "parent-exit.json": "831F95357C4CA7CE7671A635DBCC85B1C6205F22C08BAAD6B1090FDF2B1FD06D"
+      }
+    }
+  ]
+}

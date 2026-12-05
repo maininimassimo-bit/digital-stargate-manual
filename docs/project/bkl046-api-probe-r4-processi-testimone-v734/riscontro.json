@@ -1,0 +1,57 @@
+{
+  "schema": "BKL046_R4_OWNER_REAL_NODE_CHILDREN_V734",
+  "runtime": "v24.22.3",
+  "baseHarnessSha256": "bd0715ce2bcef834b5e8dcdde8beafe2078c3c77e69f9fffad9d0b8d4bb5764b",
+  "cases": [
+    {
+      "scenario": "beforeReady",
+      "guardStarts": 1,
+      "parentStarts": 0,
+      "activeReads": 0,
+      "releaseReads": 0,
+      "originalReferencesRetained": true
+    },
+    {
+      "scenario": "wrongPid",
+      "guardStarts": 1,
+      "parentStarts": 1,
+      "activeReads": 0,
+      "releaseReads": 0,
+      "originalReferencesRetained": true
+    },
+    {
+      "scenario": "wrongAck",
+      "guardStarts": 1,
+      "parentStarts": 1,
+      "activeReads": 0,
+      "releaseReads": 0,
+      "originalReferencesRetained": true
+    },
+    {
+      "scenario": "guardianLost",
+      "guardStarts": 1,
+      "parentStarts": 1,
+      "activeReads": 1,
+      "releaseReads": 0,
+      "exitObserved": true,
+      "failedClosed": true
+    },
+    {
+      "scenario": "success",
+      "guardStarts": 1,
+      "parentStarts": 1,
+      "activeReads": 2,
+      "releaseReads": 1,
+      "sameChildAndPid": true,
+      "parentExit": 0,
+      "guardianExit": 0,
+      "simulatedReceiptVerified": true
+    }
+  ],
+  "actualWitnessProcesses": 9,
+  "creationTimeFixture": true,
+  "authoritativeRegistryAccesses": 0,
+  "admissionRequested": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

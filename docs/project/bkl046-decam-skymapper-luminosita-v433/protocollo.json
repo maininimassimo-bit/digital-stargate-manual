@@ -1,0 +1,51 @@
+{
+  "schema": "BKL046_DECAM_HELD_CCD_BRIGHTNESS_V1",
+  "sources": {
+    "NGC1365": {
+      "folder": "BKL046-DECam-NGC1365-SkyMapper-v405",
+      "resultSha256": "fe0fd32d6179cf63b66da0dc819f3b6ac32871a2bf89b3e89e82725a03326bd4",
+      "catalogSha256": {
+        "N4": "f69c33ceb35f4569b6803ed33b5c4e762c8651aac5fbee343bb6346664ee35a0",
+        "N12": "a6509a56b40c70cfcb68e23318287e40f9b094820d5437fa5c2ff2c24dffa4e0",
+        "S4": "e8d1b351803aa65dae94246fc3cd02977a2f87d5a7b6babc12eba42f649cf2ae",
+        "S12": "3913eac227b2b1c85289cc803eaedc7548204b9e53f80ca6d531835d009ef2db"
+      }
+    },
+    "NGC5128": {
+      "folder": "BKL046-DECam-NGC5128-geometria-v409",
+      "resultSha256": "ae14e9e7f8de652f3019c9013b90a93a55cd0506c382e1d574cc8402929a8acd",
+      "catalogSha256": {
+        "N4": "3ef6e478c9f9ca94c3be16c6df6185147d271412d14e06f47606207905954f9f",
+        "N12": "07a6ec60f9e91c3018e9844c039dd81bc4c97abaefe8c9fc8d22423a6857ede8",
+        "S4": "34d5b9aa8f19a70d3052086cc9919c649c17120700e1d3d45204b9b7244e5644",
+        "S12": "9edb6a59b883ec1e0c427c63af99f7ce405f33129a3366a7eada9142ec8f1415"
+      }
+    },
+    "NGC55": {
+      "folder": "BKL046-DECam-SkyMapper-prospettica-v411/NGC55",
+      "resultSha256": "81079d05e8066b4b8225b46ed09a9464835f9a37d81094ad2f0aaf18e84334f6",
+      "catalogSha256": {
+        "N4": "c38de78f216052eafae071b1367bc1eebcaa956a40695eb54dabbbf00feae561",
+        "N12": "7390904989b53146545b10b4d282318b6333dae95a32d9a699bc67504a45f6b9",
+        "S4": "0d73ddff12ec0fed409b773705b8e6e53501d650af6309dab23c2a2ab1e7bbd1",
+        "S12": "7e6da19d02143739ca0c6f124c089364246f847e2c0e1d0fada937df62f2b030"
+      }
+    },
+    "NGC300": {
+      "folder": "BKL046-DECam-SkyMapper-prospettica-v411/NGC300",
+      "resultSha256": "18391429c5fb3047c03a0378e26638d36db523f457e1313e58bdbdff73dbcf37",
+      "catalogSha256": {
+        "N4": "339658617a6995cd15dcddaf7431a5ef1359268b104e8ffd711e9edca8fd6c7c",
+        "N12": "9682766334f3c98a9a07a76fb03905a5154dcde3a04318745e19d0d5c88e3257",
+        "S4": "238a380cefddcd425c8fad4b07bbde9b663a973740e7ae1c127640d5fc983aae",
+        "S12": "73d3945d5750182843cbfaa909757d65deb11979d0dd52f2947206a226ea58bc"
+      }
+    }
+  },
+  "fitterSha256": "fd9895bf628e524bcc690eaf3f567baf95bd10410e4ea7328dbad9b61408855d",
+  "prospectiveReplaySha256": "70e213799e94987477fd344f33d7961e4f5353fd1e15bc65e00dc63a5d8be988",
+  "selection": "All and only stars in pinned residual files. Join catalogue g_psf by Gaia DR3 source, SkyMapper object and CCD. No magnitude used to fit the offset.",
+  "split": "Within each held CCD, sort by increasing SkyMapper g_psf then numeric Gaia source ID. First floor(n/2) are brighter, the rest fainter. At least 3 in each half or report insufficient support.",
+  "model": "Unchanged g-only median offset estimated on three other CCDs per visit. r unchanged.",
+  "endpoint": "Both g and paired g-r RMS strictly lower, r RMS unchanged, evaluated in each half. Report every half, medians, RMS, star-level count and available support. Descriptive only because this uses previously observed fields and shared training stars."
+}

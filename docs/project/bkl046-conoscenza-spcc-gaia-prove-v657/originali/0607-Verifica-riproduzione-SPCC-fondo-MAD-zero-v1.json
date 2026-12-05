@@ -1,0 +1,39 @@
+{
+  "status": "PASS_ARCHIVE_ONLY_ZERO_MAD_BACKGROUND_AND_CALCULATE_METADATA_REPLAY",
+  "archiveSha256": "feec6111c52a4bc2958973b85c48f85e277c49d55f067cb77fcee459a9a5d422",
+  "filesVerified": 49,
+  "exactRegeneratedPixels": 3145728,
+  "nativeAttempts": 2,
+  "nativeTrueReturns": 2,
+  "cases": [
+    {
+      "case": "zero-mad-apply",
+      "nativeReturned": true,
+      "applyCalibration": true,
+      "outputEqualsInput": false,
+      "outputEqualsBNDisabledBaseline": true,
+      "signaturePresent": true
+    },
+    {
+      "case": "zero-mad-calculate-only",
+      "nativeReturned": true,
+      "applyCalibration": false,
+      "outputEqualsInput": true,
+      "outputEqualsBNDisabledBaseline": false,
+      "signaturePresent": true
+    }
+  ],
+  "backgroundMedianChannelSpan": 0.007272572256624699,
+  "sourcePathsAccessed": false,
+  "nativeExecutions": 0,
+  "newIndependentNoiseImages": 0,
+  "reportedProcessSignatureVersion": "1.9.7",
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "limits": [
+    "Same frozenpoint-samplednoiselessfield,not2independentimage/scene realizations.",
+    "Native true isnot scientificneutrality andsignature/property isnotproof ofappliedcorrection.",
+    "No physicaldiffuse-sky preservation ornativeinternalempty-referencefallback explanation established.",
+    "Applicationbuild1706 andreportedprocesssignature1.9.7 aredistinctprovenancefacts; no independentlyloadedbinary/modelversion mapping."
+  ]
+}

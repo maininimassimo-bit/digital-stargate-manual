@@ -1,0 +1,206 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_ORIENTATION_AND_GROWTH_INTERVENTION",
+  "findings": [
+    "Three deterministic pixel-integrated Gaussian scenes:sigma2.4/1.2,angles0/45/90degrees,same total10000electrons and center32.5. Independent16/32quadrature,axis-aligned erf oracle and90degree transpose checks pass.",
+    "Nine native Gaussian fits vary growth0.5/1/2 on the same three inputs. Fitted parameters,MAD and flux remain identical across growth for each scene;only signal/count vary.47checks include8generator,36native/reconstruction and3growth-invariance checks;exact extracted replay.",
+    "At growth1,signal/total truth is0.975400875,0.918497883,0.854732653 for0/45/90degrees while signalCount remains71. The axis-aligned aperture does not rotate with the fitted ellipse.",
+    "At growth0.5 fractions are0.756020271,0.686243574,0.651257569;at growth2 they are1.000060843,0.997721368,0.993260305. Larger aperture reduces losses here but noise/contamination costs are untested.",
+    "Native flux/total remains about1.00011..1.00014 in these noiseless fields. Thus near-correct flux does not make signal rotation invariant.",
+    "Rotating the reference aperture yields matching0/90fractions in the transpose controls,while45degree discrete membership differs. This is a reference calculation,not a validated native correction."
+  ],
+  "metrics": [
+    {
+      "case": "angle0_growth0p5",
+      "angleDegrees": 0,
+      "growth": 0.5,
+      "fittedTheta": 0,
+      "fittedSx": 2.417404497263338,
+      "fittedSy": 1.2348266641229522,
+      "signalCount": 27,
+      "nativeSignalToTotalTruth": 0.7560202708051531,
+      "geometricTruthFraction": 0.75601096636279,
+      "rotatedPositiveSignalToTotalTruth": 0.7560202708051528,
+      "rotatedMaskDifferencePixels": 0,
+      "nativeFluxToTotalTruth": 1.000139829310767,
+      "fitRegionBounds": [
+        22,
+        22,
+        42,
+        42
+      ]
+    },
+    {
+      "case": "angle0_growth1",
+      "angleDegrees": 0,
+      "growth": 1,
+      "fittedTheta": 0,
+      "fittedSx": 2.417404497263338,
+      "fittedSy": 1.2348266641229522,
+      "signalCount": 71,
+      "nativeSignalToTotalTruth": 0.9754008750434908,
+      "geometricTruthFraction": 0.9753764078061661,
+      "rotatedPositiveSignalToTotalTruth": 0.9754008750434907,
+      "rotatedMaskDifferencePixels": 0,
+      "nativeFluxToTotalTruth": 1.000139829310767,
+      "fitRegionBounds": [
+        22,
+        22,
+        42,
+        42
+      ]
+    },
+    {
+      "case": "angle0_growth2",
+      "angleDegrees": 0,
+      "growth": 2,
+      "fittedTheta": 0,
+      "fittedSx": 2.417404497263338,
+      "fittedSy": 1.2348266641229522,
+      "signalCount": 221,
+      "nativeSignalToTotalTruth": 1.0000608427192728,
+      "geometricTruthFraction": 0.9999846841354889,
+      "rotatedPositiveSignalToTotalTruth": 1.0000608427192725,
+      "rotatedMaskDifferencePixels": 0,
+      "nativeFluxToTotalTruth": 1.000139829310767,
+      "fitRegionBounds": [
+        22,
+        22,
+        42,
+        42
+      ]
+    },
+    {
+      "case": "angle45_growth0p5",
+      "angleDegrees": 45,
+      "growth": 0.5,
+      "fittedTheta": 134.9999999999498,
+      "fittedSx": 2.417504340592308,
+      "fittedSy": 1.2346034305655222,
+      "signalCount": 27,
+      "nativeSignalToTotalTruth": 0.686243573744208,
+      "geometricTruthFraction": 0.6862367775372189,
+      "rotatedPositiveSignalToTotalTruth": 0.7448630656565606,
+      "rotatedMaskDifferencePixels": 8,
+      "nativeFluxToTotalTruth": 1.000110942246979,
+      "fitRegionBounds": [
+        22,
+        22,
+        42,
+        42
+      ]
+    },
+    {
+      "case": "angle45_growth1",
+      "angleDegrees": 45,
+      "growth": 1,
+      "fittedTheta": 134.9999999999498,
+      "fittedSx": 2.417504340592308,
+      "fittedSy": 1.2346034305655222,
+      "signalCount": 71,
+      "nativeSignalToTotalTruth": 0.918497882927541,
+      "geometricTruthFraction": 0.9184800114202735,
+      "rotatedPositiveSignalToTotalTruth": 0.9777146738567728,
+      "rotatedMaskDifferencePixels": 34,
+      "nativeFluxToTotalTruth": 1.000110942246979,
+      "fitRegionBounds": [
+        22,
+        22,
+        42,
+        42
+      ]
+    },
+    {
+      "case": "angle45_growth2",
+      "angleDegrees": 45,
+      "growth": 2,
+      "fittedTheta": 134.9999999999498,
+      "fittedSx": 2.417504340592308,
+      "fittedSy": 1.2346034305655222,
+      "signalCount": 221,
+      "nativeSignalToTotalTruth": 0.9977213676417074,
+      "geometricTruthFraction": 0.9976657394289447,
+      "rotatedPositiveSignalToTotalTruth": 1.0000499303016324,
+      "rotatedMaskDifferencePixels": 120,
+      "nativeFluxToTotalTruth": 1.000110942246979,
+      "fitRegionBounds": [
+        22,
+        22,
+        42,
+        42
+      ]
+    },
+    {
+      "case": "angle90_growth0p5",
+      "angleDegrees": 90,
+      "growth": 0.5,
+      "fittedTheta": 90,
+      "fittedSx": 2.417404497263339,
+      "fittedSy": 1.2348266641229524,
+      "signalCount": 27,
+      "nativeSignalToTotalTruth": 0.6512575692228204,
+      "geometricTruthFraction": 0.6512482647804578,
+      "rotatedPositiveSignalToTotalTruth": 0.7560202708051528,
+      "rotatedMaskDifferencePixels": 12,
+      "nativeFluxToTotalTruth": 1.0001398293107686,
+      "fitRegionBounds": [
+        22,
+        22,
+        42,
+        42
+      ]
+    },
+    {
+      "case": "angle90_growth1",
+      "angleDegrees": 90,
+      "growth": 1,
+      "fittedTheta": 90,
+      "fittedSx": 2.417404497263339,
+      "fittedSy": 1.2348266641229524,
+      "signalCount": 71,
+      "nativeSignalToTotalTruth": 0.8547326525172635,
+      "geometricTruthFraction": 0.8547081852799389,
+      "rotatedPositiveSignalToTotalTruth": 0.9754008750434907,
+      "rotatedMaskDifferencePixels": 44,
+      "nativeFluxToTotalTruth": 1.0001398293107686,
+      "fitRegionBounds": [
+        22,
+        22,
+        42,
+        42
+      ]
+    },
+    {
+      "case": "angle90_growth2",
+      "angleDegrees": 90,
+      "growth": 2,
+      "fittedTheta": 90,
+      "fittedSx": 2.417404497263339,
+      "fittedSy": 1.2348266641229524,
+      "signalCount": 221,
+      "nativeSignalToTotalTruth": 0.9932603049411891,
+      "geometricTruthFraction": 0.9931841463574045,
+      "rotatedPositiveSignalToTotalTruth": 1.0000608427192728,
+      "rotatedMaskDifferencePixels": 144,
+      "nativeFluxToTotalTruth": 1.0001398293107686,
+      "fitRegionBounds": [
+        22,
+        22,
+        42,
+        42
+      ]
+    }
+  ],
+  "limitations": [
+    "Three noiseless Gaussian scenes at one axis ratio/phase/background. No noise,blend,saturation,edge or general orientation correction calibrated.",
+    "Rotated aperture is a reference calculation,not a native treatment or approved mitigation.",
+    "Native reconstruction and fit invariance are numeric contracts,not proof of photometric or workflow acceptance."
+  ],
+  "verification": {
+    "file": "Verifica-PSF-ellipse-v1.json",
+    "sha256": "35b49035bf955232750fbb26ade6e53e8b707c16088f5b69c674e8ad4383ddaf"
+  },
+  "archive": "Prove-PSF-ellipse-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

@@ -1,0 +1,442 @@
+{
+  "schema": "BKL046_SMP27_DEMCELS_CROSS_TILE_SMOOTHING_TRANSFER_V1",
+  "evidenceSha256": {
+    "differentialSmoothing": "b606373263027b9e57ec2983884dd75a41c797c52da37e6331b37052bbaa779f",
+    "stis": "7f289f5578ab4d04ed855bf100eedcb8bd2ae0db8344fd9452f1f832774cf872",
+    "model": "4862f1905c0f169ad0528cd994bec3767a9c53dc9e39a32f8f4ec62bd80b48e9"
+  },
+  "summary": {
+    "LMC_c35_T16": {
+      "cases": 12,
+      "coreRmsFactorRange": [
+        7.101292085534586,
+        8.896751878278398
+      ],
+      "coreAgreementWorse": 12,
+      "heldOutWingAgreementWorse": 12
+    },
+    "LMC_c37_T05": {
+      "cases": 12,
+      "coreRmsFactorRange": [
+        2.251380320742798,
+        2.6017462690547806
+      ],
+      "coreAgreementWorse": 12,
+      "heldOutWingAgreementWorse": 12
+    }
+  },
+  "fittingScope": "Scale, constant and translation refit; differential kernel fixed at donor width.",
+  "independentObjects": 1,
+  "twoDimensionalPsfQualified": false,
+  "scientificClosuresAdded": 0,
+  "compared": [
+    {
+      "tile": "LMC_c35_T16",
+      "donorTile": "LMC_c37_T05",
+      "stisFile": "o5bm30020_crj.fits",
+      "extver": 1,
+      "projectionHalfWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "localKernelArcsec": 1.08,
+      "transferredKernelArcsec": 0.9,
+      "coreRmsLocal": 0.004198403164216081,
+      "coreRmsTransferred": 0.0355590699007228,
+      "wingRmsLocal": 0.02646462511068111,
+      "wingRmsTransferred": 0.0950982873202729
+    },
+    {
+      "tile": "LMC_c35_T16",
+      "donorTile": "LMC_c37_T05",
+      "stisFile": "o5bm30020_flt.fits",
+      "extver": 1,
+      "projectionHalfWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "localKernelArcsec": 1.08,
+      "transferredKernelArcsec": 0.89,
+      "coreRmsLocal": 0.004823946105488277,
+      "coreRmsTransferred": 0.03755019844033259,
+      "wingRmsLocal": 0.024172906759722883,
+      "wingRmsTransferred": 0.0962157446446581
+    },
+    {
+      "tile": "LMC_c35_T16",
+      "donorTile": "LMC_c37_T05",
+      "stisFile": "o5bm30020_flt.fits",
+      "extver": 2,
+      "projectionHalfWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "localKernelArcsec": 1.08,
+      "transferredKernelArcsec": 0.9,
+      "coreRmsLocal": 0.003995745520473155,
+      "coreRmsTransferred": 0.03554915646439204,
+      "wingRmsLocal": 0.02540216923210893,
+      "wingRmsTransferred": 0.09427842106599697
+    },
+    {
+      "tile": "LMC_c35_T16",
+      "donorTile": "LMC_c37_T05",
+      "stisFile": "o5bm30020_crj.fits",
+      "extver": 1,
+      "projectionHalfWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "localKernelArcsec": 1.08,
+      "transferredKernelArcsec": 0.9,
+      "coreRmsLocal": 0.004526428289793305,
+      "coreRmsTransferred": 0.03559822099802935,
+      "wingRmsLocal": 0.026770230569419403,
+      "wingRmsTransferred": 0.09502886899936419
+    },
+    {
+      "tile": "LMC_c35_T16",
+      "donorTile": "LMC_c37_T05",
+      "stisFile": "o5bm30020_flt.fits",
+      "extver": 1,
+      "projectionHalfWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "localKernelArcsec": 1.08,
+      "transferredKernelArcsec": 0.89,
+      "coreRmsLocal": 0.005296014787878269,
+      "coreRmsTransferred": 0.03760854789803408,
+      "wingRmsLocal": 0.02459546725643922,
+      "wingRmsTransferred": 0.09616003509460792
+    },
+    {
+      "tile": "LMC_c35_T16",
+      "donorTile": "LMC_c37_T05",
+      "stisFile": "o5bm30020_flt.fits",
+      "extver": 2,
+      "projectionHalfWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "localKernelArcsec": 1.08,
+      "transferredKernelArcsec": 0.9,
+      "coreRmsLocal": 0.004132096469004076,
+      "coreRmsTransferred": 0.03556513209796022,
+      "wingRmsLocal": 0.02566167447930058,
+      "wingRmsTransferred": 0.0941961638619917
+    },
+    {
+      "tile": "LMC_c35_T16",
+      "donorTile": "LMC_c37_T05",
+      "stisFile": "o5bm30020_crj.fits",
+      "extver": 1,
+      "projectionHalfWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "localKernelArcsec": 1.08,
+      "transferredKernelArcsec": 0.9,
+      "coreRmsLocal": 0.004082574863368843,
+      "coreRmsTransferred": 0.03605808565724069,
+      "wingRmsLocal": 0.028911749012345705,
+      "wingRmsTransferred": 0.09742533704475646
+    },
+    {
+      "tile": "LMC_c35_T16",
+      "donorTile": "LMC_c37_T05",
+      "stisFile": "o5bm30020_flt.fits",
+      "extver": 1,
+      "projectionHalfWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "localKernelArcsec": 1.08,
+      "transferredKernelArcsec": 0.9,
+      "coreRmsLocal": 0.00422006696755854,
+      "coreRmsTransferred": 0.03585712516898994,
+      "wingRmsLocal": 0.02660784184307875,
+      "wingRmsTransferred": 0.09489776698138397
+    },
+    {
+      "tile": "LMC_c35_T16",
+      "donorTile": "LMC_c37_T05",
+      "stisFile": "o5bm30020_flt.fits",
+      "extver": 2,
+      "projectionHalfWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "localKernelArcsec": 1.08,
+      "transferredKernelArcsec": 0.9,
+      "coreRmsLocal": 0.004302534288498186,
+      "coreRmsTransferred": 0.03608932805806826,
+      "wingRmsLocal": 0.027862147284461892,
+      "wingRmsTransferred": 0.09660969890908142
+    },
+    {
+      "tile": "LMC_c35_T16",
+      "donorTile": "LMC_c37_T05",
+      "stisFile": "o5bm30020_crj.fits",
+      "extver": 1,
+      "projectionHalfWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "localKernelArcsec": 1.08,
+      "transferredKernelArcsec": 0.9,
+      "coreRmsLocal": 0.004163546746588339,
+      "coreRmsTransferred": 0.03614388105318418,
+      "wingRmsLocal": 0.029475009019143503,
+      "wingRmsTransferred": 0.09756211514945888
+    },
+    {
+      "tile": "LMC_c35_T16",
+      "donorTile": "LMC_c37_T05",
+      "stisFile": "o5bm30020_flt.fits",
+      "extver": 1,
+      "projectionHalfWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "localKernelArcsec": 1.08,
+      "transferredKernelArcsec": 0.9,
+      "coreRmsLocal": 0.004621791940672695,
+      "coreRmsTransferred": 0.03598049858009616,
+      "wingRmsLocal": 0.027328437831489506,
+      "wingRmsTransferred": 0.09506338016654271
+    },
+    {
+      "tile": "LMC_c35_T16",
+      "donorTile": "LMC_c37_T05",
+      "stisFile": "o5bm30020_flt.fits",
+      "extver": 2,
+      "projectionHalfWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "localKernelArcsec": 1.08,
+      "transferredKernelArcsec": 0.9,
+      "coreRmsLocal": 0.00406864667468129,
+      "coreRmsTransferred": 0.0361409477903407,
+      "wingRmsLocal": 0.028361939025380305,
+      "wingRmsTransferred": 0.09672609926308966
+    },
+    {
+      "tile": "LMC_c37_T05",
+      "donorTile": "LMC_c35_T16",
+      "stisFile": "o5bm30020_crj.fits",
+      "extver": 1,
+      "projectionHalfWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "localKernelArcsec": 0.9,
+      "transferredKernelArcsec": 1.08,
+      "coreRmsLocal": 0.015167088520538068,
+      "coreRmsTransferred": 0.03706336466626513,
+      "wingRmsLocal": 0.02855081570209846,
+      "wingRmsTransferred": 0.03636756472766037
+    },
+    {
+      "tile": "LMC_c37_T05",
+      "donorTile": "LMC_c35_T16",
+      "stisFile": "o5bm30020_flt.fits",
+      "extver": 1,
+      "projectionHalfWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "localKernelArcsec": 0.89,
+      "transferredKernelArcsec": 1.08,
+      "coreRmsLocal": 0.01604897252539697,
+      "coreRmsTransferred": 0.03759838946163607,
+      "wingRmsLocal": 0.029665121953523485,
+      "wingRmsTransferred": 0.03886864731063122
+    },
+    {
+      "tile": "LMC_c37_T05",
+      "donorTile": "LMC_c35_T16",
+      "stisFile": "o5bm30020_flt.fits",
+      "extver": 2,
+      "projectionHalfWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "localKernelArcsec": 0.9,
+      "transferredKernelArcsec": 1.08,
+      "coreRmsLocal": 0.014379900501556634,
+      "coreRmsTransferred": 0.03679286205250306,
+      "wingRmsLocal": 0.02749498680027914,
+      "wingRmsTransferred": 0.03708281898716073
+    },
+    {
+      "tile": "LMC_c37_T05",
+      "donorTile": "LMC_c35_T16",
+      "stisFile": "o5bm30020_crj.fits",
+      "extver": 1,
+      "projectionHalfWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "localKernelArcsec": 0.9,
+      "transferredKernelArcsec": 1.08,
+      "coreRmsLocal": 0.015813188935407365,
+      "coreRmsTransferred": 0.03711527541568336,
+      "wingRmsLocal": 0.029005017562844435,
+      "wingRmsTransferred": 0.03684467317860609
+    },
+    {
+      "tile": "LMC_c37_T05",
+      "donorTile": "LMC_c35_T16",
+      "stisFile": "o5bm30020_flt.fits",
+      "extver": 1,
+      "projectionHalfWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "localKernelArcsec": 0.89,
+      "transferredKernelArcsec": 1.08,
+      "coreRmsLocal": 0.0167382552067928,
+      "coreRmsTransferred": 0.037684178376143976,
+      "wingRmsLocal": 0.030163427758108707,
+      "wingRmsTransferred": 0.039371455551201424
+    },
+    {
+      "tile": "LMC_c37_T05",
+      "donorTile": "LMC_c35_T16",
+      "stisFile": "o5bm30020_flt.fits",
+      "extver": 2,
+      "projectionHalfWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "localKernelArcsec": 0.9,
+      "transferredKernelArcsec": 1.08,
+      "coreRmsLocal": 0.014983935244190973,
+      "coreRmsTransferred": 0.036812394456899725,
+      "wingRmsLocal": 0.02776656102378721,
+      "wingRmsTransferred": 0.03749766225605018
+    },
+    {
+      "tile": "LMC_c37_T05",
+      "donorTile": "LMC_c35_T16",
+      "stisFile": "o5bm30020_crj.fits",
+      "extver": 1,
+      "projectionHalfWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "localKernelArcsec": 0.9,
+      "transferredKernelArcsec": 1.08,
+      "coreRmsLocal": 0.014887967881653578,
+      "coreRmsTransferred": 0.03698508350052955,
+      "wingRmsLocal": 0.029989728123332594,
+      "wingRmsTransferred": 0.03446487914471252
+    },
+    {
+      "tile": "LMC_c37_T05",
+      "donorTile": "LMC_c35_T16",
+      "stisFile": "o5bm30020_flt.fits",
+      "extver": 1,
+      "projectionHalfWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "localKernelArcsec": 0.9,
+      "transferredKernelArcsec": 1.08,
+      "coreRmsLocal": 0.015761676866056645,
+      "coreRmsTransferred": 0.03756006032738639,
+      "wingRmsLocal": 0.027824088957222607,
+      "wingRmsTransferred": 0.0368787803431053
+    },
+    {
+      "tile": "LMC_c37_T05",
+      "donorTile": "LMC_c35_T16",
+      "stisFile": "o5bm30020_flt.fits",
+      "extver": 2,
+      "projectionHalfWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "localKernelArcsec": 0.9,
+      "transferredKernelArcsec": 1.08,
+      "coreRmsLocal": 0.014103486930833378,
+      "coreRmsTransferred": 0.0366936945029586,
+      "wingRmsLocal": 0.028976800313874777,
+      "wingRmsTransferred": 0.03527883127345012
+    },
+    {
+      "tile": "LMC_c37_T05",
+      "donorTile": "LMC_c35_T16",
+      "stisFile": "o5bm30020_crj.fits",
+      "extver": 1,
+      "projectionHalfWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "localKernelArcsec": 0.9,
+      "transferredKernelArcsec": 1.08,
+      "coreRmsLocal": 0.015755511386753605,
+      "coreRmsTransferred": 0.03719626341176004,
+      "wingRmsLocal": 0.030617144969079055,
+      "wingRmsTransferred": 0.035361490138322405
+    },
+    {
+      "tile": "LMC_c37_T05",
+      "donorTile": "LMC_c35_T16",
+      "stisFile": "o5bm30020_flt.fits",
+      "extver": 1,
+      "projectionHalfWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "localKernelArcsec": 0.9,
+      "transferredKernelArcsec": 1.08,
+      "coreRmsLocal": 0.016696877741314536,
+      "coreRmsTransferred": 0.03775599092431479,
+      "wingRmsLocal": 0.028627810916374664,
+      "wingRmsTransferred": 0.03788258894480597
+    },
+    {
+      "tile": "LMC_c37_T05",
+      "donorTile": "LMC_c35_T16",
+      "stisFile": "o5bm30020_flt.fits",
+      "extver": 2,
+      "projectionHalfWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "localKernelArcsec": 0.9,
+      "transferredKernelArcsec": 1.08,
+      "coreRmsLocal": 0.01490209778890231,
+      "coreRmsTransferred": 0.03689358949734173,
+      "wingRmsLocal": 0.02955015737373202,
+      "wingRmsTransferred": 0.03591343585760289
+    }
+  ]
+}

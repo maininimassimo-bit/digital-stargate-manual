@@ -1,0 +1,476 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE VOTABLE SYSTEM "http://cdsweb.u-strasbg.fr/xml/VOTable.dtd">
+<VOTABLE version="1.1">
+<DESCRIPTION>STScI Hubble Legacy Archive SIAP</DESCRIPTION>
+  <PARAM datatype="char" arraysize="*" name="SORTORDER" value="Detector PropID"></PARAM>
+  <RESOURCE type="results">
+    <INFO name="QUERY_STATUS" value="OK"></INFO>
+    <PARAM datatype="char" name="INPUT:POS" value="74.200000,-66.405000" arraysize="*" unit="deg"></PARAM>
+    <PARAM datatype="double" name="INPUT:SIZE" value="0.018000" unit="deg"></PARAM>
+    <PARAM datatype="char" name="INPUT:FORMAT" value="image/fits" arraysize="*"></PARAM>
+    <PARAM datatype="char" name="INPUT:imagetype" value="best" arraysize="*"></PARAM>
+    <PARAM datatype="char" name="INPUT:inst" value="wfpc2" arraysize="*"></PARAM>
+    <PARAM datatype="int" name="INPUT:hrcmatch" value="0"></PARAM>
+    <PARAM datatype="double" name="INPUT:zoom" value="1.000000"></PARAM>
+    <PARAM datatype="double" name="INPUT:autoscale" value="99.500000" unit="%"></PARAM>
+    <PARAM datatype="int" name="INPUT:asinh" value="1"></PARAM>
+    <PARAM datatype="char" arraysize="*" name="refframe" ucd="VOX:STC_CoordRefFrame" value="ICRS"></PARAM>
+    <PARAM datatype="char" arraysize="3" name="projection" ucd="VOX:WCS_CoordProjection" value="TAN"></PARAM>
+    <TABLE>
+      <FIELD ID="URL" name="URL" datatype="char" ucd="VOX:Image_AccessReference" arraysize="*">
+      <DESCRIPTION>Link to data</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="RA" name="RA" datatype="double" unit="deg" ucd="POS_EQ_RA_MAIN">
+      <DESCRIPTION>RA (J2000)</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="DEC" name="DEC" datatype="double" unit="deg" ucd="POS_EQ_DEC_MAIN">
+      <DESCRIPTION>Dec (J2000)</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="Level" name="Level" datatype="int" ucd="PRODUCT_LEVEL">
+      <DESCRIPTION>Processing level: 1=exposure 2=combined 3=mosaic 4=color 5=HLSP</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="Target" name="Target" datatype="char" ucd="TARGET_NAME" arraysize="*">
+      <DESCRIPTION>Proposal target name</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="Detector" name="Detector" datatype="char" ucd="INST_ID" arraysize="*">
+      <DESCRIPTION>Detector</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="Aperture" name="Aperture" datatype="char" ucd="INST_APERT" arraysize="*">
+      <DESCRIPTION>Instrument aperture or slit</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="Spectral_Elt" name="Spectral_Elt" datatype="char" ucd="MAIN_FILTER" arraysize="*">
+      <DESCRIPTION>Filter or spectral element name</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="NExposures" name="NExposures" datatype="int" ucd="NUM_EXPOSURES">
+      <DESCRIPTION>Number of exposures combined in this image</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="ExpTime" name="ExpTime" datatype="double" unit="s" ucd="EXPOSURE_TIME">
+      <DESCRIPTION>Total exposure time</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="StartTime" name="StartTime" datatype="char" arraysize="*" ucd="TIME_EPOCH">
+      <DESCRIPTION>Start time of first exposure</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="Dataset" name="Dataset" datatype="char" arraysize="*" ucd="ID_MAIN">
+      <DESCRIPTION>Name of image: HST_propid_visit_detector_spectralelt_exposure</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="PropID" name="PropID" datatype="char" arraysize="*" ucd="ID_SET">
+      <DESCRIPTION>HST proposal number (or "multi" for combined images)</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="VisitNum" name="VisitNum" datatype="char" arraysize="*" ucd="ID_SET">
+      <DESCRIPTION>Visit number within proposal</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="PI_Name" name="PI_Name" datatype="char" arraysize="*" ucd="NAME_PI">
+      <DESCRIPTION>PI last name</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="DAOCat" name="DAOCat" datatype="char" arraysize="*">
+      <DESCRIPTION>Processing status for DAOphot catalog</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="SEXCat" name="SEXCat" datatype="char" arraysize="*">
+      <DESCRIPTION>Processing status for SExtractor catalog</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="Mode" name="Mode" datatype="char" arraysize="*">
+      <DESCRIPTION>Data collection mode</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="DBCreationDate" name="DBCreationDate" datatype="char" arraysize="*" ucd="TIME_EPOCH">
+      <DESCRIPTION>Date when this dataset was added to database</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="Source" name="Source" datatype="char" arraysize="*">
+      <DESCRIPTION>Source for this dataset (one of HLA, ECF, CADC, DADS, HLSP, HSTCACHE)</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="Wavelength" name="Wavelength" datatype="double" unit="0.1nm" ucd="INST_WAVELENGTH">
+      <DESCRIPTION>Characteristic wavelength for bandpass</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="Format" name="Format" datatype="char" ucd="VOX:Image_Format" arraysize="*">
+      <DESCRIPTION>Format of image</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="ReleaseDate" name="ReleaseDate" datatype="char" ucd="TIME_EPOCH" arraysize="*">
+      <DESCRIPTION>Date when these data are made public (GMT)</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="NReleaseDate" name="NReleaseDate" datatype="long" ucd="TIME_EPOCH">
+      <DESCRIPTION>Date when these data are made public (seconds since 1970)</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="Title" name="Title" datatype="char" ucd="VOX:Image_Title" arraysize="*">
+      <DESCRIPTION>Summary title</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="naxis" name="naxis" datatype="int" ucd="VOX:Image_Naxis" arraysize="*">
+      <DESCRIPTION>Image size (pixels)</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="scale" name="scale" datatype="double" unit="deg/pix" ucd="VOX:Image_Scale" arraysize="*">
+      <DESCRIPTION>Pixel scale</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="naxes" name="naxes" datatype="int" ucd="VOX:Image_Naxes">
+      <DESCRIPTION>WCS info</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="crpix" name="crpix" datatype="double" unit="pix" ucd="VOX:WCS_CoordRefPixel" arraysize="*">
+      <DESCRIPTION>WCS info</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="crval" name="crval" datatype="double" unit="deg" ucd="VOX:WCS_CoordRefValue" arraysize="*">
+      <DESCRIPTION>WCS info</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="cd_matrix" name="cd_matrix" datatype="double" unit="deg/pix" ucd="VOX:WCS_CDMatrix" arraysize="*">
+      <DESCRIPTION>WCS info</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="filename" name="filename" datatype="char" arraysize="*">
+      <DESCRIPTION>Filename (comma-separated list for color)</DESCRIPTION>
+      </FIELD>
+      <FIELD ID="regionSTCS" name="regionSTCS" datatype="char" arraysize="*">
+      <DESCRIPTION>STC/S footprint region description</DESCRIPTION>
+      </FIELD>
+      <DATA>
+        <TABLEDATA>
+<TR>
+<TD><![CDATA[https://hla.stsci.edu/cgi-bin/getdata.cgi?config=ops&amp;dataset=hst_06698_01_wfpc2_f502n_wf]]></TD>
+<TD>74.218433</TD>
+<TD>-66.406413</TD>
+<TD>2</TD>
+<TD>N11B</TD>
+<TD>WFPC2</TD>
+<TD>PC1-FIX</TD>
+<TD>F502N</TD>
+<TD>2</TD>
+<TD>1200.000000</TD>
+<TD>1999-05-12 04:16:13</TD>
+<TD>hst_06698_01_wfpc2_f502n_wf</TD>
+<TD>6698</TD>
+<TD>01</TD>
+<TD>CHU</TD>
+<TD>Loaded</TD>
+<TD>Loaded</TD>
+<TD>IMAGE</TD>
+<TD>2010-02-05 16:20:50</TD>
+<TD>CADC</TD>
+<TD>5012.0</TD>
+<TD>image/fits</TD>
+<TD>2000-05-12 14:43:57</TD>
+<TD>958142637</TD>
+<TD>06698_01 WFPC2 F502N (combined) N11B</TD>
+<TD>2000 2000</TD>
+<TD>2.77778E-05</TD>
+<TD>2</TD>
+<TD>1000.000 1000.000</TD>
+<TD>74.218433 -66.406413</TD>
+<TD>-2.77778E-05 0 0 2.77778E-05</TD>
+<TD>hst_06698_01_wfpc2_f502n_wf</TD>
+<TD>Polygon J2000 74.21326288 -66.41934465 74.23376000 -66.42241800 74.24090428 -66.41477658 74.26715700 -66.41878000 74.28684700 -66.39811100 74.23515300 -66.39022400 74.23507643 -66.39030443 74.18796300 -66.38332500 74.17102635 -66.40164172 74.17056900 -66.40157500 74.15167300 -66.42235300 74.15182329 -66.42237493 74.19806683 -66.42911401 74.20020099 -66.42942460 74.20363300 -66.42992400</TD>
+</TR>
+<TR>
+<TD><![CDATA[https://hla.stsci.edu/cgi-bin/getdata.cgi?config=ops&amp;dataset=hst_06698_01_wfpc2_f656n_wf]]></TD>
+<TD>74.218433</TD>
+<TD>-66.406413</TD>
+<TD>2</TD>
+<TD>N11B</TD>
+<TD>WFPC2</TD>
+<TD>PC1-FIX</TD>
+<TD>F656N</TD>
+<TD>2</TD>
+<TD>1000.000000</TD>
+<TD>1999-05-12 02:51:13</TD>
+<TD>hst_06698_01_wfpc2_f656n_wf</TD>
+<TD>6698</TD>
+<TD>01</TD>
+<TD>CHU</TD>
+<TD>Loaded</TD>
+<TD>Loaded</TD>
+<TD>IMAGE</TD>
+<TD>2010-02-05 16:20:50</TD>
+<TD>CADC</TD>
+<TD>6564.0</TD>
+<TD>image/fits</TD>
+<TD>2000-05-12 14:46:01</TD>
+<TD>958142761</TD>
+<TD>06698_01 WFPC2 F656N (combined) N11B</TD>
+<TD>2000 2000</TD>
+<TD>2.77778E-05</TD>
+<TD>2</TD>
+<TD>1000.000 1000.000</TD>
+<TD>74.218433 -66.406413</TD>
+<TD>-2.77778E-05 0 0 2.77778E-05</TD>
+<TD>hst_06698_01_wfpc2_f656n_wf</TD>
+<TD>Polygon J2000 74.17056900 -66.40157500 74.15167300 -66.42235300 74.15182329 -66.42237493 74.19806683 -66.42911401 74.20020099 -66.42942460 74.20363300 -66.42992400 74.21326288 -66.41934465 74.23376000 -66.42241800 74.24090428 -66.41477658 74.26715700 -66.41878000 74.28684700 -66.39811100 74.23515300 -66.39022400 74.23507643 -66.39030443 74.18796300 -66.38332500 74.17102635 -66.40164172</TD>
+</TR>
+<TR>
+<TD><![CDATA[https://hla.stsci.edu/cgi-bin/getdata.cgi?config=ops&amp;dataset=hst_06698_01_wfpc2_total_wf]]></TD>
+<TD>74.218433</TD>
+<TD>-66.406413</TD>
+<TD>2</TD>
+<TD>N11B</TD>
+<TD>WFPC2</TD>
+<TD>PC1-FIX</TD>
+<TD>detection</TD>
+<TD>4</TD>
+<TD>2200.000000</TD>
+<TD>1999-05-12 02:51:13</TD>
+<TD>hst_06698_01_wfpc2_total_wf</TD>
+<TD>6698</TD>
+<TD>01</TD>
+<TD>CHU</TD>
+<TD>Loaded</TD>
+<TD>Loaded</TD>
+<TD>IMAGE</TD>
+<TD>2010-02-05 16:20:50</TD>
+<TD>CADC</TD>
+<TD>5788.0</TD>
+<TD>image/fits</TD>
+<TD>2000-05-12 14:46:01</TD>
+<TD>958142761</TD>
+<TD>06698_01 WFPC2 detection (combined) N11B</TD>
+<TD>2000 2000</TD>
+<TD>2.77778E-05</TD>
+<TD>2</TD>
+<TD>1000.000 1000.000</TD>
+<TD>74.218433 -66.406413</TD>
+<TD>-2.77778E-05 0 0 2.77778E-05</TD>
+<TD>hst_06698_01_wfpc2_total_wf</TD>
+<TD>Polygon J2000 74.18796300 -66.38332500 74.17102635 -66.40164172 74.17056900 -66.40157500 74.15167300 -66.42235300 74.15182329 -66.42237493 74.19806683 -66.42911401 74.20020099 -66.42942460 74.20363300 -66.42992400 74.21326288 -66.41934465 74.23376000 -66.42241800 74.24090428 -66.41477658 74.26715700 -66.41878000 74.28684700 -66.39811100 74.23515300 -66.39022400 74.23507643 -66.39030443</TD>
+</TR>
+<TR>
+<TD><![CDATA[https://hla.stsci.edu/cgi-bin/fitscut.cgi?red=hst_06698_01_wfpc2_f656n_wf&amp;blue=hst_06698_01_wfpc2_f502n_wf&amp;size=ALL&amp;format=fits&amp;config=ops]]></TD>
+<TD>74.218433</TD>
+<TD>-66.406413</TD>
+<TD>4</TD>
+<TD>N11B</TD>
+<TD>WFPC2</TD>
+<TD>PC1-FIX</TD>
+<TD>F656N/F502N</TD>
+<TD>4</TD>
+<TD>2200.000000</TD>
+<TD>1999-05-12 02:51:13</TD>
+<TD>hst_06698_01_wfpc2_f656n_f502n_wf</TD>
+<TD>6698</TD>
+<TD>01</TD>
+<TD>CHU</TD>
+<TD>Loaded</TD>
+<TD>Loaded</TD>
+<TD>IMAGE</TD>
+<TD>2010-02-05 16:20:50</TD>
+<TD>CADC</TD>
+<TD>218.41509434</TD>
+<TD>image/fits</TD>
+<TD>2000-05-12 14:46:01</TD>
+<TD>958142761</TD>
+<TD>06698_01 WFPC2 F656N/F502N (color) N11B</TD>
+<TD>2000 2000</TD>
+<TD>2.77778E-05</TD>
+<TD>2</TD>
+<TD>1000.000 1000.000</TD>
+<TD>74.218433 -66.406413</TD>
+<TD>-2.77778E-05 0 0 2.77778E-05</TD>
+<TD>hst_06698_01_wfpc2_f656n_wf,hst_06698_01_wfpc2_f502n_wf</TD>
+<TD>Polygon J2000 74.17056900 -66.40157500 74.15167300 -66.42235300 74.15182329 -66.42237493 74.19806683 -66.42911401 74.20020099 -66.42942460 74.20363300 -66.42992400 74.21326288 -66.41934465 74.23376000 -66.42241800 74.24090428 -66.41477658 74.26715700 -66.41878000 74.28684700 -66.39811100 74.23515300 -66.39022400 74.23507643 -66.39030443 74.18796300 -66.38332500 74.17102635 -66.40164172</TD>
+</TR>
+<TR>
+<TD><![CDATA[https://hla.stsci.edu/cgi-bin/getdata.cgi?config=ops&amp;dataset=hst_08247_03_wfpc2_f300w_wf]]></TD>
+<TD>74.305298</TD>
+<TD>-66.394646</TD>
+<TD>2</TD>
+<TD>LMC-N11A-PC1</TD>
+<TD>WFPC2</TD>
+<TD>PC1-FIX</TD>
+<TD>F300W</TD>
+<TD>4</TD>
+<TD>56.000000</TD>
+<TD>2000-01-16 01:10:14</TD>
+<TD>hst_08247_03_wfpc2_f300w_wf</TD>
+<TD>8247</TD>
+<TD>03</TD>
+<TD>HEYDARI-MALAYERI</TD>
+<TD>Loaded</TD>
+<TD>Loaded</TD>
+<TD>IMAGE</TD>
+<TD>2010-02-05 21:10:48</TD>
+<TD>CADC</TD>
+<TD>2987.0</TD>
+<TD>image/fits</TD>
+<TD>2001-01-16 17:20:33</TD>
+<TD>979665633</TD>
+<TD>08247_03 WFPC2 F300W (combined) LMC-N11A-PC1</TD>
+<TD>1600 1600</TD>
+<TD>2.77778E-05</TD>
+<TD>2</TD>
+<TD>800.000 800.000</TD>
+<TD>74.305298 -66.394646</TD>
+<TD>-2.77778E-05 0 0 2.77778E-05</TD>
+<TD>hst_08247_03_wfpc2_f300w_wf</TD>
+<TD>Polygon J2000 74.25469100 -66.41598000 74.25493111 -66.41597717 74.30344400 -66.41539700 74.30346100 -66.41559000 74.35864900 -66.41481000 74.35864095 -66.41471856 74.35864059 -66.41471446 74.35888200 -66.41471100 74.35887403 -66.41462056 74.35714103 -66.39493712 74.35706261 -66.39404578 74.35693500 -66.39259500 74.32883435 -66.39299308 74.32826700 -66.38423200 74.30789240 -66.38444777 74.30733000 -66.37320600 74.25209600 -66.37365100 74.25210083 -66.37374713 74.25186300 -66.37374900 74.25297700 -66.39588500 74.25318992 -66.39588333</TD>
+</TR>
+<TR>
+<TD><![CDATA[https://hla.stsci.edu/cgi-bin/getdata.cgi?config=ops&amp;dataset=hst_08247_03_wfpc2_f410m_wf]]></TD>
+<TD>74.305298</TD>
+<TD>-66.394646</TD>
+<TD>2</TD>
+<TD>LMC-N11A-PC1</TD>
+<TD>WFPC2</TD>
+<TD>PC1-FIX</TD>
+<TD>F410M</TD>
+<TD>4</TD>
+<TD>200.000000</TD>
+<TD>2000-01-16 01:50:14</TD>
+<TD>hst_08247_03_wfpc2_f410m_wf</TD>
+<TD>8247</TD>
+<TD>03</TD>
+<TD>HEYDARI-MALAYERI</TD>
+<TD>Loaded</TD>
+<TD>Loaded</TD>
+<TD>IMAGE</TD>
+<TD>2010-02-05 21:10:48</TD>
+<TD>CADC</TD>
+<TD>4088.0</TD>
+<TD>image/fits</TD>
+<TD>2001-01-16 03:34:02</TD>
+<TD>979616042</TD>
+<TD>08247_03 WFPC2 F410M (combined) LMC-N11A-PC1</TD>
+<TD>1600 1600</TD>
+<TD>2.77778E-05</TD>
+<TD>2</TD>
+<TD>800.000 800.000</TD>
+<TD>74.305298 -66.394646</TD>
+<TD>-2.77778E-05 0 0 2.77778E-05</TD>
+<TD>hst_08247_03_wfpc2_f410m_wf</TD>
+<TD>Polygon J2000 74.35706261 -66.39404578 74.35693500 -66.39259500 74.32883435 -66.39299308 74.32826700 -66.38423200 74.30789240 -66.38444777 74.30733000 -66.37320600 74.25209600 -66.37365100 74.25210083 -66.37374713 74.25186300 -66.37374900 74.25297700 -66.39588500 74.25318992 -66.39588333 74.25469100 -66.41598000 74.25493111 -66.41597717 74.30344400 -66.41539700 74.30346100 -66.41559000 74.35864900 -66.41481000 74.35864095 -66.41471856 74.35864059 -66.41471446 74.35888200 -66.41471100 74.35887403 -66.41462056 74.35714103 -66.39493712</TD>
+</TR>
+<TR>
+<TD><![CDATA[https://hla.stsci.edu/cgi-bin/getdata.cgi?config=ops&amp;dataset=hst_08247_03_wfpc2_f467m_wf]]></TD>
+<TD>74.305298</TD>
+<TD>-66.394646</TD>
+<TD>2</TD>
+<TD>LMC-N11A-PC1</TD>
+<TD>WFPC2</TD>
+<TD>PC1-FIX</TD>
+<TD>F467M</TD>
+<TD>4</TD>
+<TD>140.000000</TD>
+<TD>2000-01-16 01:15:14</TD>
+<TD>hst_08247_03_wfpc2_f467m_wf</TD>
+<TD>8247</TD>
+<TD>03</TD>
+<TD>HEYDARI-MALAYERI</TD>
+<TD>Loaded</TD>
+<TD>Loaded</TD>
+<TD>IMAGE</TD>
+<TD>2010-02-05 21:10:48</TD>
+<TD>CADC</TD>
+<TD>4670.0</TD>
+<TD>image/fits</TD>
+<TD>2001-01-16 03:31:54</TD>
+<TD>979615914</TD>
+<TD>08247_03 WFPC2 F467M (combined) LMC-N11A-PC1</TD>
+<TD>1600 1600</TD>
+<TD>2.77778E-05</TD>
+<TD>2</TD>
+<TD>800.000 800.000</TD>
+<TD>74.305298 -66.394646</TD>
+<TD>-2.77778E-05 0 0 2.77778E-05</TD>
+<TD>hst_08247_03_wfpc2_f467m_wf</TD>
+<TD>Polygon J2000 74.32883435 -66.39299308 74.32826700 -66.38423200 74.30789240 -66.38444777 74.30733000 -66.37320600 74.25209600 -66.37365100 74.25210083 -66.37374713 74.25186300 -66.37374900 74.25297700 -66.39588500 74.25318992 -66.39588333 74.25469100 -66.41598000 74.25493111 -66.41597717 74.30344400 -66.41539700 74.30346100 -66.41559000 74.35864900 -66.41481000 74.35864095 -66.41471856 74.35864059 -66.41471446 74.35888200 -66.41471100 74.35887403 -66.41462056 74.35714103 -66.39493712 74.35706261 -66.39404578 74.35693500 -66.39259500</TD>
+</TR>
+<TR>
+<TD><![CDATA[https://hla.stsci.edu/cgi-bin/getdata.cgi?config=ops&amp;dataset=hst_08247_03_wfpc2_f547m_wf]]></TD>
+<TD>74.305298</TD>
+<TD>-66.394646</TD>
+<TD>2</TD>
+<TD>LMC-N11A-PC1</TD>
+<TD>WFPC2</TD>
+<TD>PC1-FIX</TD>
+<TD>F547M</TD>
+<TD>4</TD>
+<TD>40.000000</TD>
+<TD>2000-01-16 01:20:14</TD>
+<TD>hst_08247_03_wfpc2_f547m_wf</TD>
+<TD>8247</TD>
+<TD>03</TD>
+<TD>HEYDARI-MALAYERI</TD>
+<TD>Loaded</TD>
+<TD>Loaded</TD>
+<TD>IMAGE</TD>
+<TD>2010-02-05 21:10:48</TD>
+<TD>CADC</TD>
+<TD>5483.0</TD>
+<TD>image/fits</TD>
+<TD>2001-01-16 03:38:47</TD>
+<TD>979616327</TD>
+<TD>08247_03 WFPC2 F547M (combined) LMC-N11A-PC1</TD>
+<TD>1600 1600</TD>
+<TD>2.77778E-05</TD>
+<TD>2</TD>
+<TD>800.000 800.000</TD>
+<TD>74.305298 -66.394646</TD>
+<TD>-2.77778E-05 0 0 2.77778E-05</TD>
+<TD>hst_08247_03_wfpc2_f547m_wf</TD>
+<TD>Polygon J2000 74.30733000 -66.37320600 74.25209600 -66.37365100 74.25210083 -66.37374713 74.25186300 -66.37374900 74.25297700 -66.39588500 74.25318992 -66.39588333 74.25469100 -66.41598000 74.25493111 -66.41597717 74.30344400 -66.41539700 74.30346100 -66.41559000 74.35864900 -66.41481000 74.35864095 -66.41471856 74.35864059 -66.41471446 74.35888200 -66.41471100 74.35887403 -66.41462056 74.35714103 -66.39493712 74.35706261 -66.39404578 74.35693500 -66.39259500 74.32883435 -66.39299308 74.32826700 -66.38423200 74.30789240 -66.38444777</TD>
+</TR>
+<TR>
+<TD><![CDATA[https://hla.stsci.edu/cgi-bin/getdata.cgi?config=ops&amp;dataset=hst_08247_03_wfpc2_total_wf]]></TD>
+<TD>74.305298</TD>
+<TD>-66.394646</TD>
+<TD>2</TD>
+<TD>LMC-N11A-PC1</TD>
+<TD>WFPC2</TD>
+<TD>PC1-FIX</TD>
+<TD>detection</TD>
+<TD>16</TD>
+<TD>436.000000</TD>
+<TD>2000-01-16 01:10:14</TD>
+<TD>hst_08247_03_wfpc2_total_wf</TD>
+<TD>8247</TD>
+<TD>03</TD>
+<TD>HEYDARI-MALAYERI</TD>
+<TD>Loaded</TD>
+<TD>Loaded</TD>
+<TD>IMAGE</TD>
+<TD>2010-02-05 21:10:48</TD>
+<TD>CADC</TD>
+<TD>4307.0</TD>
+<TD>image/fits</TD>
+<TD>2001-01-16 17:20:33</TD>
+<TD>979665633</TD>
+<TD>08247_03 WFPC2 detection (combined) LMC-N11A-PC1</TD>
+<TD>1600 1600</TD>
+<TD>2.77778E-05</TD>
+<TD>2</TD>
+<TD>800.000 800.000</TD>
+<TD>74.305298 -66.394646</TD>
+<TD>-2.77778E-05 0 0 2.77778E-05</TD>
+<TD>hst_08247_03_wfpc2_total_wf</TD>
+<TD>Polygon J2000 74.35864900 -66.41481000 74.35864095 -66.41471856 74.35864059 -66.41471446 74.35888200 -66.41471100 74.35887403 -66.41462056 74.35714103 -66.39493712 74.35706261 -66.39404578 74.35693500 -66.39259500 74.32883435 -66.39299308 74.32826700 -66.38423200 74.30789240 -66.38444777 74.30733000 -66.37320600 74.25209600 -66.37365100 74.25210083 -66.37374713 74.25186300 -66.37374900 74.25297700 -66.39588500 74.25318992 -66.39588333 74.25469100 -66.41598000 74.25493111 -66.41597717 74.30344400 -66.41539700 74.30346100 -66.41559000</TD>
+</TR>
+<TR>
+<TD><![CDATA[https://hla.stsci.edu/cgi-bin/fitscut.cgi?red=hst_08247_03_wfpc2_f547m_wf&amp;green=hst_08247_03_wfpc2_f410m_wf&amp;blue=hst_08247_03_wfpc2_f300w_wf&amp;size=ALL&amp;format=fits&amp;config=ops]]></TD>
+<TD>74.305298</TD>
+<TD>-66.394646</TD>
+<TD>4</TD>
+<TD>LMC-N11A-PC1</TD>
+<TD>WFPC2</TD>
+<TD>PC1-FIX</TD>
+<TD>F547M/F410M/F300W</TD>
+<TD>16</TD>
+<TD>436.000000</TD>
+<TD>2000-01-16 01:10:14</TD>
+<TD>hst_08247_03_wfpc2_f547m_f410m_f300w_wf</TD>
+<TD>8247</TD>
+<TD>03</TD>
+<TD>HEYDARI-MALAYERI</TD>
+<TD>Loaded</TD>
+<TD>Loaded</TD>
+<TD>IMAGE</TD>
+<TD>2010-02-05 21:10:48</TD>
+<TD>CADC</TD>
+<TD>325.056603774</TD>
+<TD>image/fits</TD>
+<TD>2001-01-16 03:38:47</TD>
+<TD>979616327</TD>
+<TD>08247_03 WFPC2 F547M/F410M/F300W (color) LMC-N11A-PC1</TD>
+<TD>1600 1600</TD>
+<TD>2.77778E-05</TD>
+<TD>2</TD>
+<TD>800.000 800.000</TD>
+<TD>74.305298 -66.394646</TD>
+<TD>-2.77778E-05 0 0 2.77778E-05</TD>
+<TD>hst_08247_03_wfpc2_f547m_wf,hst_08247_03_wfpc2_f467m_wf,hst_08247_03_wfpc2_f410m_wf,hst_08247_03_wfpc2_f300w_wf</TD>
+<TD>Polygon J2000 74.30733000 -66.37320600 74.25209600 -66.37365100 74.25210083 -66.37374713 74.25186300 -66.37374900 74.25297700 -66.39588500 74.25318992 -66.39588333 74.25469100 -66.41598000 74.25493111 -66.41597717 74.30344400 -66.41539700 74.30346100 -66.41559000 74.35864900 -66.41481000 74.35864095 -66.41471856 74.35864059 -66.41471446 74.35888200 -66.41471100 74.35887403 -66.41462056 74.35714103 -66.39493712 74.35706261 -66.39404578 74.35693500 -66.39259500 74.32883435 -66.39299308 74.32826700 -66.38423200 74.30789240 -66.38444777</TD>
+</TR>
+        </TABLEDATA>
+      </DATA>
+    </TABLE>
+  </RESOURCE>
+</VOTABLE>
+

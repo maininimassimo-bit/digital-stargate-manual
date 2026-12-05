@@ -1,0 +1,7 @@
+# BKL-046 · Sensibilita della fotometria GO-9433 ai nuclei stellari
+
+La replica riottiene tutte le 48 misure del dossier di fotometria forzata e ripete ciascun fit escludendo dal campione usato per il fit il centro della sorgente principale entro raggi di 1,5 o 2,5 pixel, oppure entrambi i nuclei entro 1,5 pixel. Restano fissi ePSF, registrazione, posizione della terza componente, fondo planare e criterio DQ. Due esecuzioni hanno prodotto lo stesso rapporto.
+
+Nelle 12 misure da 340 s del controllo con controparte HSC, escludere 2,5 pixel attorno alla sorgente principale riduce la mediana del chi quadro ridotto diagonale da 188 a 48. Il flusso mediano passa da 17,85 a 18,01 elettroni/s. Nelle 24 misure lunghe delle quattro occorrenze irrisolte, la stessa esclusione lascia il chi quadro da 1.092 a 1.137 e sposta il flusso da +2,40 a +3,45 elettroni/s. Le otto misure corte delle occorrenze irrisolte restano tutte negative con ogni maschera. Per le esposizioni lunghe, il massimo del rapporto descrittivo ampiezza/errore diagonale diviso per la radice del chi quadro ridotto rimane sotto 0,54 in tutte le varianti irrisolte.
+
+Il risultato indica che, nei casi irrisolti, togliere il solo nucleo non elimina la discrepanza del modello. Le ampiezze e gli errori restano condizionati da ePSF, fondo e residui spaziali. Le osservazioni ripetute non sono un campione di sorgenti indipendenti. Nessuna significativita calibrata, nessun tasso di falsi sdoppiamenti e nessuna chiusura scientifica. Nessun avvio PixInsight.

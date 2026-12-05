@@ -1,0 +1,29 @@
+--- a/hst1pass.2026.03.24_v2b.F
++++ b/hst1pass.2026.03.24_v2b.F
+@@ -24561,6 +24561,26 @@ c
+ c     write(*,'(''WFC3UV_FLTREAD NAMEAP: '',20a,'' SUB? '',l1,5x,80a)')
+ c    .            NAMEAP,ISSUBARRAY,FILE
+  
++c  Accept the measured GO-11923 UVIS2 detector window before
++c  the generic full-frame aperture rejects user-defined subarrays.
++      if (ISSUBARRAY.and.NAMEAP(01:06).eq.'UVIS2 '.and.
++     .    CCDAMP.eq.'C   '.and.CENTERA1.eq.1557.and.
++     .    CENTERA2.eq.1540.and.SIZAXIS1.eq.1024.and.
++     .    SIZAXIS2.eq.1024) then
++          call readfits_r4e(FILE,pix1024 ,1024,1024,1)
++          call readfits_i2e(FILE,pix1024i,1024,1024,3)
++          do i = 1,1024
++          do j = 1,1024
++             pix(i+1019,j+1027) = pix1024(i,j)
++             pxq(i+1019,j+1027) = 0
++             if (iand(pix1024i(i,j),int(256,2)).eq.256)
++     .           pxq(i+1019,j+1027) = 1
++             enddo
++             enddo
++          print*,'DSG_UVIS2_WINDOW_1024'
++          return
++          endif
++
+       if (NAMEAP(01:06).eq.'UVIS  '.or.
+      .    NAMEAP(01:06).eq.'UVIS1 '.or.
+      .    NAMEAP(01:06).eq.'UVIS2 '.or.

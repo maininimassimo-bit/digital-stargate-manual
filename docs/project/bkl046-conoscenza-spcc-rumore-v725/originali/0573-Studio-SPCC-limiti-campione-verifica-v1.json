@@ -1,0 +1,33 @@
+{
+  "status": "EXACT_SMALL_SAMPLE_LIMITS_NOT_GENERAL_CALIBRATION",
+  "parentReport": {
+    "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Studio-SPCC-rumore-Gaussiano-v2.json",
+    "sha256": "2ce0799d38274aefd13ea27534e231dec07a92b3a8c3b4c59e2d0382ba9be770"
+  },
+  "groups": [
+    {
+      "regime": "low",
+      "heldoutAttempts": 4,
+      "gainCriterionSuccesses": 4,
+      "oneSided95PercentLowerSuccessProbability": 0.4728708045015879,
+      "oneSided95PercentUpperSuccessProbability": 1,
+      "method": "Exact one-sided binomial endpoint bounds:all-success lower p^n=.05;zero-success upper (1-p)^n=.05.",
+      "scope": "Conditional onIID Bernoulli outcomes underfrozenindependentGaussian draws,onefixedscene/configuration. No across-scene orreal-master probability."
+    },
+    {
+      "regime": "high",
+      "heldoutAttempts": 4,
+      "gainCriterionSuccesses": 0,
+      "oneSided95PercentLowerSuccessProbability": 0,
+      "oneSided95PercentUpperSuccessProbability": 0.5271291954984121,
+      "method": "Exact one-sided binomial endpoint bounds:all-success lower p^n=.05;zero-success upper (1-p)^n=.05.",
+      "scope": "Conditional onIID Bernoulli outcomes underfrozenindependentGaussian draws,onefixedscene/configuration. No across-scene orreal-master probability."
+    }
+  ],
+  "developmentOutcomesExcludedFromHeldoutBounds": true,
+  "noCoverageClaimForGainUncertainty": true,
+  "noUniversalNoiseThreshold": true,
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "interpretation": "FourofFour heldoutlow-noise successes donotprove >=95percent success probability;zeroofFour high-noise successes donotprove universalfailure. Bounds conditiononfixedgenerator andunchangedprocessing,not independent astronomicalscenes."
+}

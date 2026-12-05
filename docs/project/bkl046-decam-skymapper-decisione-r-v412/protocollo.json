@@ -1,0 +1,14 @@
+{
+  "schema": "BKL046_DECAM_R_DECISION_PLAN_V1",
+  "inputHashes": {
+    "NGC1365": "fe0fd32d6179cf63b66da0dc819f3b6ac32871a2bf89b3e89e82725a03326bd4",
+    "NGC5128": "ae14e9e7f8de652f3019c9013b90a93a55cd0506c382e1d574cc8402929a8acd",
+    "NGC55": "81079d05e8066b4b8225b46ed09a9464835f9a37d81094ad2f0aaf18e84334f6",
+    "NGC300": "18391429c5fb3047c03a0378e26638d36db523f457e1313e58bdbdff73dbcf37"
+  },
+  "estimatorSha256": "fd9895bf628e524bcc690eaf3f567baf95bd10410e4ea7328dbad9b61408855d",
+  "cohort": "All originally qualified same-exposure stars from v410 and v411. The outer held CCD is excluded from fitting and the r decision.",
+  "method": "For each outer held CCD, test r over the three calibration CCDs. On each one in turn predict the same-band offset using the pooled median from the other two. Enable r only if every one of the three internal tests improves r RMS strictly. Use the pooled medians from all three calibration CCDs for the outer test. Always use the fixed g correction. Do not select or refit based on outer outcomes.",
+  "criterion": "At least three stars per CCD. Require strict outer improvement in g and paired g minus r, identical r when skipped and strict r improvement when enabled. Report enabled, skipped, and all violations. Evaluate all visits and both unconditional comparators.",
+  "limits": "Exploratory analysis after observing v410 and v411. Shared calibration stars and repeated exposures do not yield independent folds. No production model or scientific closure."
+}

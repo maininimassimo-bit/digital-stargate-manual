@@ -1,0 +1,11 @@
+# BKL-046 · Ingresso della ricetta del cielo A826
+
+Il log storico lega muse_create_sky a 24 tabelle PIXTABLE_SKY e a cinque calibrazioni. Il verificatore conserva l'ordine del grafo e riconcilia ogni prodotto con la ricevuta del guest e con lo SHA-256 del FITS archiviato. Il file SOF operativo viene scritto soltanto dopo la verifica di tutti i canali e l'uscita confermata del lotto. Il rapporto intermedio rende visibili i canali mancanti. Alla verifica erano disponibili gli IFU 01, 02, 23 e 24. I quattro FITS contengono insieme 55.588.178 righe e occupano 1.557.204.480 byte.
+
+L'ispezione del pacchetto Debian MUSE 2.8.7+dfsg-3 verifica l'hash del pacchetto nell'indice Bookworm e registra le impronte del plugin e della libreria. Nel plugin sono presenti i simboli del percorso a cubi e del ripiego sui parametri LSF storici. Il candidato archivistico ha tutte le 24 estensioni CHANnn.SLICE_PARAM da 48 slice. Rimangono da provare il caricamento effettivo nella ricetta e l'identità del candidato con la calibrazione del 2016. [Indice dei pacchetti Debian](https://deb.debian.org/debian/pool/main/c/cpl-plugin-muse/) · [Sorgenti del pacchetto](https://sources.debian.org/src/cpl-plugin-muse/2.8.7%2Bdfsg-3/)
+
+La griglia storica misura 320 × 308 × 3801 voxel. Le tre immagini interne DATA, STAT e DQ del percorso ordinario occupano circa 4,19 GiB prima della griglia di indicizzazione. Usando una stima delle righe basata sugli IFU già verificati, tabella, cubo e griglia densa sommano circa 14,3–15,7 GiB, secondo la larghezza degli indici. Restano fuori temporanei, liste dei vicini, maschere e overhead. La stima riguarda le allocazioni e non misura il picco di memoria.
+
+MUSE_COLLAPSE_PIXTABLE evita le tre immagini interne. Il codice applica i pesi ai campioni della tabella prima di aggregarli nella proiezione, mentre il percorso ordinario collassa i piani già ricampionati. Per la replica storica serve il percorso ordinario, con memoria del guest appoggiata a disco se necessaria. Prima di qualificare la variante diretta occorre confrontare immagine, maschera del cielo e spettro risultante.
+
+Il collaudo di questo incremento ha verificato l'ingresso disponibile e il mancato rilascio del SOF con canali mancanti. La ricetta del cielo resta da eseguire.

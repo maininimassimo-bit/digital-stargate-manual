@@ -1,0 +1,5 @@
+# BKL-046 · Chiusura del testimone vincolata al riscontro v357
+
+Il padre confronta il digest del frame proveniente dal PID originale, verifica la finestra nella stessa sessione e registra in esclusiva l'intento di chiusura per la prenotazione. Il record associa operazione, richiesta, frame, identità della finestra e impronte del registro. L'intento viene riletto e il padre verifica di nuovo l'ammissione e la finestra prima di inviare WM_CLOSE. Un secondo tentativo trova l'intento esistente.
+
+Nella replica il testimone è uscito ordinariamente e R4 ha rilasciato dopo l'uscita del padre. Gli errori di impronta, finestra, script e registro, la richiesta di rilascio anticipata e la perdita di ammissione dopo la scrittura dell'intento hanno conservato le prenotazioni di prova. Il caso con ammissione persa ha lasciato l'intento e non ha chiuso il testimone, che si è spento al termine della propria attesa. Il registro canonico è rimasto invariato. Il motore PJSR di PixInsight resta da provare con un'ammissione reale.

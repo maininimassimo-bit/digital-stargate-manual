@@ -1,0 +1,444 @@
+{
+  "schema": "BKL046_CFA_SQUARE_DROP_SUPPORT_REFERENCE_V1",
+  "scale": 2,
+  "drop": 0.5,
+  "offsetQuarterPixels": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      7,
+      7
+    ]
+  ],
+  "interiorCells": 64,
+  "cases": {
+    "RGGB": {
+      "diverse": {
+        "R": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 1,
+          "totalWeight": 64
+        },
+        "G": {
+          "covered": 64,
+          "minWeight": 2,
+          "maxWeight": 2,
+          "totalWeight": 128
+        },
+        "B": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 1,
+          "totalWeight": 64
+        }
+      },
+      "repeated": {
+        "R": {
+          "covered": 4,
+          "minWeight": 0,
+          "maxWeight": 16,
+          "totalWeight": 64
+        },
+        "G": {
+          "covered": 8,
+          "minWeight": 0,
+          "maxWeight": 16,
+          "totalWeight": 128
+        },
+        "B": {
+          "covered": 4,
+          "minWeight": 0,
+          "maxWeight": 16,
+          "totalWeight": 64
+        }
+      },
+      "varying": {
+        "R": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 16,
+          "totalWeight": 544
+        },
+        "G": {
+          "covered": 64,
+          "minWeight": 12,
+          "maxWeight": 22,
+          "totalWeight": 1088
+        },
+        "B": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 16,
+          "totalWeight": 544
+        }
+      },
+      "omitted": {
+        "R": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 16,
+          "totalWeight": 544
+        },
+        "G": {
+          "covered": 64,
+          "minWeight": 12,
+          "maxWeight": 22,
+          "totalWeight": 1088
+        },
+        "B": {
+          "covered": 63,
+          "minWeight": 0,
+          "maxWeight": 16,
+          "totalWeight": 543
+        }
+      },
+      "omittedEffect": [
+        [
+          [
+            7,
+            7
+          ],
+          "B",
+          1
+        ]
+      ]
+    },
+    "GRBG": {
+      "diverse": {
+        "R": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 1,
+          "totalWeight": 64
+        },
+        "G": {
+          "covered": 64,
+          "minWeight": 2,
+          "maxWeight": 2,
+          "totalWeight": 128
+        },
+        "B": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 1,
+          "totalWeight": 64
+        }
+      },
+      "repeated": {
+        "R": {
+          "covered": 4,
+          "minWeight": 0,
+          "maxWeight": 16,
+          "totalWeight": 64
+        },
+        "G": {
+          "covered": 8,
+          "minWeight": 0,
+          "maxWeight": 16,
+          "totalWeight": 128
+        },
+        "B": {
+          "covered": 4,
+          "minWeight": 0,
+          "maxWeight": 16,
+          "totalWeight": 64
+        }
+      },
+      "varying": {
+        "R": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 16,
+          "totalWeight": 544
+        },
+        "G": {
+          "covered": 64,
+          "minWeight": 12,
+          "maxWeight": 22,
+          "totalWeight": 1088
+        },
+        "B": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 16,
+          "totalWeight": 544
+        }
+      },
+      "omitted": {
+        "R": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 16,
+          "totalWeight": 544
+        },
+        "G": {
+          "covered": 64,
+          "minWeight": 11,
+          "maxWeight": 22,
+          "totalWeight": 1087
+        },
+        "B": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 16,
+          "totalWeight": 544
+        }
+      },
+      "omittedEffect": [
+        [
+          [
+            7,
+            7
+          ],
+          "G",
+          1
+        ]
+      ]
+    },
+    "GBRG": {
+      "diverse": {
+        "R": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 1,
+          "totalWeight": 64
+        },
+        "G": {
+          "covered": 64,
+          "minWeight": 2,
+          "maxWeight": 2,
+          "totalWeight": 128
+        },
+        "B": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 1,
+          "totalWeight": 64
+        }
+      },
+      "repeated": {
+        "R": {
+          "covered": 4,
+          "minWeight": 0,
+          "maxWeight": 16,
+          "totalWeight": 64
+        },
+        "G": {
+          "covered": 8,
+          "minWeight": 0,
+          "maxWeight": 16,
+          "totalWeight": 128
+        },
+        "B": {
+          "covered": 4,
+          "minWeight": 0,
+          "maxWeight": 16,
+          "totalWeight": 64
+        }
+      },
+      "varying": {
+        "R": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 16,
+          "totalWeight": 544
+        },
+        "G": {
+          "covered": 64,
+          "minWeight": 12,
+          "maxWeight": 22,
+          "totalWeight": 1088
+        },
+        "B": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 16,
+          "totalWeight": 544
+        }
+      },
+      "omitted": {
+        "R": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 16,
+          "totalWeight": 544
+        },
+        "G": {
+          "covered": 64,
+          "minWeight": 11,
+          "maxWeight": 22,
+          "totalWeight": 1087
+        },
+        "B": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 16,
+          "totalWeight": 544
+        }
+      },
+      "omittedEffect": [
+        [
+          [
+            7,
+            7
+          ],
+          "G",
+          1
+        ]
+      ]
+    },
+    "BGGR": {
+      "diverse": {
+        "R": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 1,
+          "totalWeight": 64
+        },
+        "G": {
+          "covered": 64,
+          "minWeight": 2,
+          "maxWeight": 2,
+          "totalWeight": 128
+        },
+        "B": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 1,
+          "totalWeight": 64
+        }
+      },
+      "repeated": {
+        "R": {
+          "covered": 4,
+          "minWeight": 0,
+          "maxWeight": 16,
+          "totalWeight": 64
+        },
+        "G": {
+          "covered": 8,
+          "minWeight": 0,
+          "maxWeight": 16,
+          "totalWeight": 128
+        },
+        "B": {
+          "covered": 4,
+          "minWeight": 0,
+          "maxWeight": 16,
+          "totalWeight": 64
+        }
+      },
+      "varying": {
+        "R": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 16,
+          "totalWeight": 544
+        },
+        "G": {
+          "covered": 64,
+          "minWeight": 12,
+          "maxWeight": 22,
+          "totalWeight": 1088
+        },
+        "B": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 16,
+          "totalWeight": 544
+        }
+      },
+      "omitted": {
+        "R": {
+          "covered": 63,
+          "minWeight": 0,
+          "maxWeight": 16,
+          "totalWeight": 543
+        },
+        "G": {
+          "covered": 64,
+          "minWeight": 12,
+          "maxWeight": 22,
+          "totalWeight": 1088
+        },
+        "B": {
+          "covered": 64,
+          "minWeight": 1,
+          "maxWeight": 16,
+          "totalWeight": 544
+        }
+      },
+      "omittedEffect": [
+        [
+          [
+            7,
+            7
+          ],
+          "R",
+          1
+        ]
+      ]
+    }
+  },
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

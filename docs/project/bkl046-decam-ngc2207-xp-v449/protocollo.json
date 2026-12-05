@@ -1,0 +1,16 @@
+{
+  "schema": "BKL046_DECAM_NGC2207_XP_SIX_NIGHTS_V1",
+  "endpoint": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+  "catalogue": "gaiadr3.xp_continuous_mean_spectrum",
+  "v448Plan": "5af42a5831a5e0d3cc3080acc54642dfe81555c3ea5691784834e404dccc0905",
+  "v448Code": "660899fc9103c2f2b052ff1cebd78cfa69a392e273a26cc1cd0fe2e034eb2cad",
+  "v448Result": "3c53eb684920524905944487b29762da7981c00c9fa5226c613a9059a9d7b4a3",
+  "v436Plan": "8b3be21381b4d03806803f9f709320a88df520d8e204e59c502aa5353252f830",
+  "v436Code": "c429b5cc6096b54322055a4985b47a84ff0e872239e08617298890e116a643fb",
+  "v435Code": "306366b8fb5293cff96964ef7256d8b8aa94c9cfc134e4ae73198692d08e8535",
+  "expectedCohort": 590,
+  "queryBatch": 180,
+  "selection": "Query all common stars fixed in v443 and recovered in v448. Exact Gaia source identity. Apply the fixed v436 spectral and covariance criteria. Missing spectra do not change the SkyMapper-based fit.",
+  "endpointCriterion": "Compare pinned InstCal g and r magnitudes against synthetic Gaia XP AB g and r using v327 DECam mean focal plane passbands, with and without reference atmosphere. On each night use the frozen v448 held-CCD g shift, require at least three eligible matched stars and compare raw and corrected g, r and g-r RMS. Report every CCD-night and the recovered-night provenance.",
+  "limits": "Independent spectral measurements relative to PS1-derived FITS zero points and SkyMapper fit. Mean DECam response, only matched bright spectra, six repeated visits and the same field. No assertion of absolute accuracy or native execution."
+}

@@ -1,0 +1,7 @@
+# BKL-046 MARS · Callback candidati SPFC e MGC per ZTF
+
+Il generatore riusa due pacchetti DECam archiviati, vincolati per SHA-256, e adatta i callback alla geometria effettiva dei FITS ZTF. La testata dei due FITS dichiara larghezza 3.072, altezza 3.080 e campioni float a 32 bit. Cinque valori per ciascun campo sono estratti dai byte FITS vincolati. L'ordine delle righe è quello dei file. L'orientamento e la mappatura dei DN nell'host rimangono da attestare.
+
+SPFC richiede i nomi esatti della risposta ZTF r e della QE ideale, un'attestazione delle curve effettive prima e dopo il calcolo e la rilettura delle sette proprietà salvate. I controlli delle sentinelle separano le proprietà SPFC da una trasformazione incontrollata dei pixel. MGC vincola il solo atlante s08 prima dell'esecuzione e ne ripete il controllo dopo aver conservato la console. L'errore generico continua a lasciare la causa nativa indeterminata.
+
+Due repliche hanno superato 14 casi SPFC per campo e 11 casi MGC in Node. I casi includono derive tardive del profilo o dell'atlante, rifiuto della pubblicazione dopo alterazione e conservazione della console quando l'atlante cambia dopo la chiamata. Il lavoro non modifica gli script installati. La sonda e i callback vanno integrati con il custode e l'applicazione del modello su una copia prima della revisione del launcher completo. Nessuna esecuzione nativa o ammissione R4.

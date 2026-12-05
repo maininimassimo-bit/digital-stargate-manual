@@ -1,0 +1,153 @@
+{
+  "schema": "BKL046_SN1987A_F656N_DISJOINT_VISIT_PAIR_V1",
+  "program": 13401,
+  "sourceHeadersSha256": "8d16ae30783770e48314bc4f357b56546c7b29a18682b318770a6b9b265d0165",
+  "priorPair": [
+    "icd602d1q",
+    "icd603g1q"
+  ],
+  "priorDates": [
+    "2014-08-16",
+    "2014-08-17"
+  ],
+  "excludedVisitPrefixes": [
+    "icd602",
+    "icd603"
+  ],
+  "sortCriteria": [
+    "sharedDateCount",
+    "apertureOffsetArcsec",
+    "rollDifferenceDeg",
+    "rootNames"
+  ],
+  "eligible": [
+    {
+      "roots": [
+        "icd604hsq",
+        "icd605ldq"
+      ],
+      "dates": [
+        "2014-08-17",
+        "2014-08-20"
+      ],
+      "visitPrefixes": [
+        "icd604",
+        "icd605"
+      ],
+      "sharedDates": 1,
+      "offsetArcsec": 0.0,
+      "rollDeg": 8.000000000407681E-05,
+      "rootOrder": "icd604hsq|icd605ldq"
+    },
+    {
+      "roots": [
+        "icd604ifq",
+        "icd605m0q"
+      ],
+      "dates": [
+        "2014-08-17",
+        "2014-08-20"
+      ],
+      "visitPrefixes": [
+        "icd604",
+        "icd605"
+      ],
+      "sharedDates": 1,
+      "offsetArcsec": 0.0,
+      "rollDeg": 8.000000000407681E-05,
+      "rootOrder": "icd604ifq|icd605m0q"
+    },
+    {
+      "roots": [
+        "icd601baq",
+        "icd605ldq"
+      ],
+      "dates": [
+        "2014-08-16",
+        "2014-08-20"
+      ],
+      "visitPrefixes": [
+        "icd601",
+        "icd605"
+      ],
+      "sharedDates": 1,
+      "offsetArcsec": 0.0,
+      "rollDeg": 0.0003010000000003288,
+      "rootOrder": "icd601baq|icd605ldq"
+    },
+    {
+      "roots": [
+        "icd601bxq",
+        "icd605m0q"
+      ],
+      "dates": [
+        "2014-08-16",
+        "2014-08-20"
+      ],
+      "visitPrefixes": [
+        "icd601",
+        "icd605"
+      ],
+      "sharedDates": 1,
+      "offsetArcsec": 0.0,
+      "rollDeg": 0.0003010000000003288,
+      "rootOrder": "icd601bxq|icd605m0q"
+    },
+    {
+      "roots": [
+        "icd601baq",
+        "icd604hsq"
+      ],
+      "dates": [
+        "2014-08-16",
+        "2014-08-17"
+      ],
+      "visitPrefixes": [
+        "icd601",
+        "icd604"
+      ],
+      "sharedDates": 2,
+      "offsetArcsec": 0.0,
+      "rollDeg": 0.00022099999999625197,
+      "rootOrder": "icd601baq|icd604hsq"
+    },
+    {
+      "roots": [
+        "icd601bxq",
+        "icd604ifq"
+      ],
+      "dates": [
+        "2014-08-16",
+        "2014-08-17"
+      ],
+      "visitPrefixes": [
+        "icd601",
+        "icd604"
+      ],
+      "sharedDates": 2,
+      "offsetArcsec": 0.0,
+      "rollDeg": 0.00022099999999625197,
+      "rootOrder": "icd601bxq|icd604ifq"
+    }
+  ],
+  "selected": [
+    "icd604hsq",
+    "icd605ldq"
+  ],
+  "datesDisjointFromPriorPair": false,
+  "inputs": [
+    {
+      "root": "icd604hsq",
+      "url": "https://stpubdata.s3.amazonaws.com/hst/public/icd6/icd604hsq/icd604hsq_flc.fits",
+      "fullBytes": 169044480,
+      "headerSha256": "746d4e264eb386b09a674136880db0e8cfe92ff68d2b3994791d76e4270f93c4"
+    },
+    {
+      "root": "icd605ldq",
+      "url": "https://stpubdata.s3.amazonaws.com/hst/public/icd6/icd605ldq/icd605ldq_flc.fits",
+      "fullBytes": 169044480,
+      "headerSha256": "b6441f217e67c8cbdcfdb694ab61636e6368f845ada8e3b35344fb996eb0ab01"
+    }
+  ],
+  "fullScienceReadAtSelection": false
+}

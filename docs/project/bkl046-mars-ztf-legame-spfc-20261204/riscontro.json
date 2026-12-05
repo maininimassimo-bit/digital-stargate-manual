@@ -1,0 +1,99 @@
+{
+  "admissionRequested": false,
+  "energyInsteadOfPhotonMaxPp": {
+    "M20": 4.265010898485699,
+    "Orion": 1.282906482162971
+  },
+  "filter": {
+    "databaseChannel": "R",
+    "includesDetector": true,
+    "knots": 3203,
+    "memberSha256": "88bc5c5e97a7dcf91de3dc56fa9c75c75ea7f58a6e7cf5ff195bbd129a857007",
+    "monochromeProcessParameter": "grayFilterName",
+    "name": "BKL046 ZTF r SVO Relative v1",
+    "rangeNm": [
+      549.69,
+      739.48
+    ]
+  },
+  "gaia": {
+    "archiveBytes": 11931608848,
+    "dataRelease": 4,
+    "expectedCatalogMembers": [
+      {
+        "byteLength": 3420273512,
+        "name": "gdr3sp-1.0.0-s-01.xpsd",
+        "sha256": "d5274833305430d3a08de6d9e269ba57190d1684ff01086b682a6f104e79f514"
+      },
+      {
+        "byteLength": 3454327229,
+        "name": "gdr3sp-1.0.0-s-02.xpsd",
+        "sha256": "09312b26e6a47ef1fdf5bae5cc6e2ac5634aa3a8832d019e3dda979c480698cd"
+      },
+      {
+        "byteLength": 3449217211,
+        "name": "gdr3sp-1.0.0-s-03.xpsd",
+        "sha256": "4c209dca70c405d577e4590bbe8d73166fac790b4a1b2e9a39eae31a0614657e"
+      },
+      {
+        "byteLength": 1607790896,
+        "name": "gdr3sp-1.0.0-s-04.xpsd",
+        "sha256": "72b1ac646919a593dafe65eed57497e5198affcad4be437ca95f2e00fb6e584a"
+      }
+    ]
+  },
+  "nativeRequired": [
+    "Bind the exact reviewed runtime and a valid Gaia get-info DR3/SP result to the four pinned files.",
+    "Capture effective response and QE samples, exact names and actual gray input channel before calibration.",
+    "Record the native weighting convention or establish it independently with a discriminating reference.",
+    "Retain exact native diagnostics and the immutable post-SPFC frame before any MGC processing."
+  ],
+  "nativeVerified": false,
+  "negativeControlsPassed": [
+    "nonUnity",
+    "insufficientCoverage",
+    "duplicateName",
+    "wrongChannel"
+  ],
+  "pixInsightStartedByCheck": false,
+  "qe": {
+    "isUnityOnEntireResponseSupport": true,
+    "knots": [
+      [
+        1.0,
+        1.0
+      ],
+      [
+        500.0,
+        1.0
+      ],
+      [
+        1000.0,
+        1.0
+      ],
+      [
+        1500.0,
+        1.0
+      ],
+      [
+        2000.0,
+        1.0
+      ],
+      [
+        2500.0,
+        1.0
+      ]
+    ],
+    "name": "Ideal QE curve",
+    "processParameter": "deviceQECurveName"
+  },
+  "schema": "BKL046_MARS_ZTF_SPFC_DEPENDENCY_BINDING_DRAFT_V1",
+  "scientificClosures": 0,
+  "sourcePins": {
+    "gaiaInventory": "8808c6c15868f9f0e43a0dacc81cab521b741153b1821915f6b867bd80e15e8d",
+    "installedFiltersXspd": "f74d3f6dbfe4e23a6a0dc6211a91b2e0e2de1733b3a6f4bde764fe571795d372",
+    "installedWrapper": "be6aef58f85ce86cd174bf6354529fc43a63acb598aae543f5cff7541284182a",
+    "scientificPlan": "546e083275b4eb6e3087f76826c18f41f1f29121e0942f95a8dd8c0eb71bb8ef",
+    "xpSensitivity": "2b08f6b6017c6650a009aa0df122080f9976f26a71c53f6b3cb44e8a830bc965"
+  }
+}

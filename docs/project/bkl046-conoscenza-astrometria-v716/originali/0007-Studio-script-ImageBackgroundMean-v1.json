@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-13",
+  "installedBuild": 1706,
+  "activatedInPortal": false,
+  "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+  "evidenceArchive": "Prove-SNRmax-ImageBackgroundMean-v1.zip",
+  "verification": "Verifica-SNRmax-ImageBackgroundMean-v1.json",
+  "status": "FULL_SOURCE_READ_LEGACY_NATIVE_MAIN_AND_SELECTED_CONTRACTS",
+  "source": {
+    "relativePath": "src/scripts/ImageBackgroundMean.js",
+    "sha256": "22691d3798ec4e77745d95b04a1dc5302c63eb6de94974d0eb5796a3c2541e20"
+  },
+  "findings": [
+    "Algorithm extracts an entire-image-sized array after selecting a channel, but honors current ROI through legacy getPixels; a 4x4 ROI in8x8 fills16 entries and leaves48 undefined. Original calculation returns -1 with NaN bounds.",
+    "Original boolean sort comparator yields .2 for all three tested permutations in legacy engine, versus [.2,-1,-1] in V8. This is an engine-sensitive comparator, not evidence of a general sorting guarantee.",
+    "getPixels exists in tested legacy Image and is absent in tested V8 Image. A direct engine migration therefore fails before numerical background estimation.",
+    "Original main on an isolated native8x8 RGBA fixture measures all4 channels including alpha and leaves selectedChannel3; pixels match the preassigned values within Float32 tolerance.",
+    "readnoise affects only entry into a branch whose loop tests J>K; normally constructed central interval has J<=K. The body compares differences with r from rejection criterion, not .25*readnoise as the comment describes. Quantized mock fixture gives identical output for readnoise0 and100.",
+    "Returns only skymod, or -1 on failure; header-described sigma/skew are not returned. main displays only positive estimates, so zero/negative estimates are not reported as numeric results. No universal superiority to other background estimators is demonstrated."
+  ],
+  "limits": [
+    "One constant native RGBA main fixture, one ROI fixture and small controlled distributions. No contaminated-star/gradient/Poisson/quantization campaign or calibration of sky bias.",
+    "Reference to DAOPHOT/IDL MMM is a header attribution; algorithmic equivalence has not been established.",
+    "No installed code changes or proposed correction deployment."
+  ]
+}

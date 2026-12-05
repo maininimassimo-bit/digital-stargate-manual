@@ -1,0 +1,17 @@
+{
+  "schema": "BKL046_M42_GAIA_FLAT_SPLIT_SENSITIVITY_PROTOCOL_V1",
+  "manifestSha256": "64a6940383b2b337ac5f21b5c67cce9f67211304f1850f4e334cd8b8a7363568",
+  "gaiaMatchesSha256": "98b46ea6fd386c24cb28933e5433b0f16989c167185407865b8804e45de052d3",
+  "photometryDetailsSha256": "00a1890bcb331af2510af5f1afff78e291ed6b77d7762c9400c09b2b80d6a676",
+  "minimumCompleteHoldout": 12,
+  "flatGroupsByChronologicalIndex": [[0, 2, 4], [1, 3]],
+  "flatFractionalResponse": "Subtract per-phase metadata black value, then normalize by the image median within that green phase, then pixelwise median within group",
+  "dark": "Pixelwise median of same six 30s ISO1600 darks used in earlier photometry",
+  "apertureRadiusSensorPx": 7,
+  "skyAnnulusSensorPx": [13, 19],
+  "saturationGuardSensorADU": 16,
+  "shape": [2602, 3908],
+  "cfa": "RGGB",
+  "comparison": "Identical previously frozen stars, detector centers and split, for unflattened replay and the two independent flat groups",
+  "interpretation": "Sensitivity to available flats around actual detector tracks. Flat exposures are 2.5s, ISO100. No matching dark-flat, linearity or optical continuity was verified."
+}
