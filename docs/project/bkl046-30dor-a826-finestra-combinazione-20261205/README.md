@@ -33,3 +33,8 @@ La prova sulle quattro tabelle di collaudo ha confermato tutti i membri. Il lett
 ## Modulo MUSE della combinazione
 
 Il pacchetto Debian amd64 archiviato su H contiene muse_exp_combine.so con SHA-256 a3ec0729ffacc9ff3221ce2c647484a55d0340920e25d24387704a5d964ceee3. Sono presenti le dipendenze compilate per pesatura, combinazione delle tabelle e caricamento dell'OUTPUT_WCS. Le impostazioni di default verificate per EXPTIME, drizzle e reiezione cosmica coincidono con il log A826. Due letture hanno prodotto lo stesso rapporto con SHA-256 10005b19a5d833cef775ae4c3814983756f00da0e69d779601d4adf92274d43c. Prima dell'esecuzione resta da confermare l'impronta del modulo installato nel guest e da confrontare le uscite reali.
+## Esecuzione sequenziale nel guest
+
+Il programma controlla l'impronta di muse_exp_combine, le versioni Debian e la ricevuta della consegna riletta. Avvia la combinazione completa e poi le quattro esclusioni, una alla volta. Verifica nel log l'ordine d'ingresso, il peso per EXPTIME, drizzle e reiezione cosmica, e registra le impronte dei tre prodotti di ciascun passaggio. La ricevuta del lotto viene scritta dopo tutti e cinque i passaggi.
+
+Il collaudo con processi simulati ha verificato l'ordine completo. Nei casi di uscita diversa da zero, ordine delle pose difforme e prodotto mancante, l'esecuzione simulata si è arrestata prima del caso successivo. Il collaudo non ha eseguito il modulo MUSE nel guest né confrontato l'output scientifico.
