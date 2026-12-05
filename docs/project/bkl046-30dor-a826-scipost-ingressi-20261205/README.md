@@ -47,3 +47,9 @@ Il collaudo ha verificato la sintassi Bash e una scrittura con rilettura di 8 Ki
 ## Immagine di avvio della posa
 
 Il generatore ISO NoCloud verifica SOF e impronte degli ingressi, poi lega all'immagine la ricevuta della consegna e i tre componenti da eseguire nel guest. Il collaudo su un trasferimento sintetico da 32 membri ha riletto byte per byte gli otto file dell'ISO e ha respinto un SOF alterato. L'avvio dell'immagine nel guest con una consegna scientifica resta da fare.
+
+## Avvio dal sistema Windows
+
+Il launcher verifica che il rapporto della posa leghi 24 tabelle e i due prodotti del cielo alla consegna, poi controlla l'immagine ISO e il TAR. Il guest ricalcola l'impronta del TAR ed esegue le verifiche di contenuto. I dischi ospitati su H hanno capacità virtuali dedicate di 40 GiB per il lavoro, 48 GiB per lo swap e 32 GiB per l'uscita. Il launcher misura RAM e commit disponibili prima dell'avvio e verifica che non sia già in corso un'altra post-elaborazione.
+
+La prova sintetica senza avvio ha accettato il pacchetto di test in sola ispezione e ha rifiutato il manifesto alterato, l'ISO modificato e il TAR troncato prima di creare il guest. L'avvio completo dipende dalle tabelle e dal cielo qualificati.
