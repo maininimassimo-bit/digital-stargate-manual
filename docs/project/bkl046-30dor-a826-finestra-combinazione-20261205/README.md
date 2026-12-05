@@ -20,3 +20,8 @@ Il comparatore controlla l'impronta, la forma del cubo, i parametri WCS e le uni
 Prima di preparare le combinazioni, il verificatore incrocia consegna, ricevuta del guest e archivio di ciascuna posa. Controlla l'identificativo canonico, le 24 tabelle IFU attese, gli hash della consegna e della tabella ridotta, i puntamenti e i tempi letti nei grezzi. Richiede lo stesso modello del cielo per tutte le pose. Il rapporto associa le tabelle alla sequenza intera e alle quattro esclusioni.
 
 Il collaudo usa ricevute e FITS simulati con posizioni e tempi letti dai grezzi A826. Accetta quattro pose distinte e respinge un ingresso mancante, uno scambio di pose e una calibrazione del cielo difforme. Il confronto della prima posa ora usa lo stesso identificativo della ricevuta della ricetta, con un caso che respinge la ricevuta della seconda posa.
+## Pacchetto comune per le cinque combinazioni
+
+Il preparatore applica una finestra con margine di 3,125 Å ai cinque canali centrali. Registra le impronte delle quattro finestre e della griglia di uscita. Scrive cinque SOF con gli ingressi nell'ordine storico, uno per il lotto intero e quattro a esclusione singola. Ogni SOF usa lo stesso OUTPUT_WCS. La ricevuta fissa le opzioni candidate già ricavate dal log, inclusi peso per EXPTIME, drizzle a 0,6 e reiezione mediana a 10 sigma.
+
+Il collaudo ha riletto tutti i 14 membri del TAR e confermato il ritaglio sui quattro piccoli ingressi sintetici. Una dichiarazione con impronta errata è stata respinta prima di creare il pacchetto. Restano da eseguire le cinque ricette sulle tabelle A826 rigenerate e da confrontare le uscite con il ritaglio ESO.
