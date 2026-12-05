@@ -29,3 +29,11 @@ Il lotto reale ha consegnato i primi due IFU della posa MUSE.2014-08-19T09:10:05
 Ho verificato archivio sorgente, patch Debian, pacchetto amd64 ed ELF di muse_scipost per MUSE 2.8.7. Il sorgente dichiara subtract-model e sdpCube, e i valori predefiniti per la reiezione cosmica e il ricampionamento coincidono con quelli riportati per tutte e quattro le pose storiche. Il ramo subtract-model carica le righe e il continuo del cielo. Il simbolo per la lettura delle LSF storiche è presente nel binario e il file scientifico previsto contiene 48 record per ciascuna delle 24 estensioni CHANxx.SLICE_PARAM. [Pacchetto Debian Bookworm](https://packages.debian.org/en/source/bookworm/cpl-plugin-muse) · [Sorgenti Debian](https://sources.debian.org/src/cpl-plugin-muse/2.8.7%2Bdfsg-3/recipes)
 
 Il riscontro fissa l'impronta da verificare nel guest prima dell'esecuzione. Il confronto copre queste opzioni e la struttura della LSF, mentre la sottrazione effettiva del cielo, il ricampionamento e la parità scientifica richiedono i prodotti della prima posa completa.
+
+## Rilettura degli ingressi nel guest
+
+Il ricevitore ricontrolla l'impronta del plugin Debian, il SOF ordinato e il manifesto di consegna. Estrae soltanto i 32 membri attesi e verifica l'impronta di ogni file e del flusso TAR. Produce la ricevuta soltanto al termine.
+
+Il collaudo eseguito sull'host ha usato il plugin del pacchetto ufficiale, un FITS reale dal lotto corrente e 31 file di prova. Ha riletto 32 membri e respinto le alterazioni del plugin, del SOF e del contenuto FITS. La verifica all'interno del guest resta da eseguire con gli ingressi della posa completa.
+
+Il lotto corrente ha inoltre consegnato IFU 03 e 04 della prima posa, con 13.966.844 e 13.889.743 righe rispettivamente. Le riletture di intestazioni e impronte associano i quattro prodotti disponibili alla stessa posa.
