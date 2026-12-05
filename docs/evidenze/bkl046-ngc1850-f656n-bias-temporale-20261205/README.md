@@ -1,0 +1,5 @@
+# NGC 1850 · Controlli temporali del bias UVIS2
+
+L'interrogazione MAST dal 12 al 17 luglio 2010 ha restituito 11 dataset bias. Le quattro associazioni più vicine, due prima e due dopo la posa F656N, contengono sei RAW. Tutti usano il guadagno nominale 1,5, lo stesso OSCNTAB e il readout a quattro amplificatori. La misura riguarda l'overscan fisico sinistro di UVIS2, corrispondente all'amplificatore C, sulle righe del ritaglio di interesse. [STScI · Geometria dell'overscan UVIS](https://hst-docs.stsci.edu/wfc3ihb/chapter-6-uvis-imaging-with-wfc3/6-7-uvis-exposure-and-readout)
+
+Le mediane dei controlli sono tra 2503,0 e 2503,5 DN. I due RAW più vicini precedono la posa di 1,32 ore e la seguono di 12,55 ore. Entrambi danno 2503,0 DN. Il FLT della posa usa 2503,3 DN. Applicando il semplice scarto scalare dei controlli come sensibilità, la mediana del fondo resta negativa. Il calcolo non trasferisce il bias del full-frame al ritaglio a singolo amplificatore e non applica una nuova calibrazione. Rimane necessaria una stima del fondo adatta al readout effettivo.
