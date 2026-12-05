@@ -1,0 +1,350 @@
+{
+  "schema": "BKL046_MARS_ZTF_SAME_DETECTOR_CONTROL_20261206_V1",
+  "cataloguePins": {
+    "Orion": "e7dc2a372812693bbc36758ead510d7b07b1043143272d2dc8ec65566649a009",
+    "M20": "259513dedeccdbe5e0251be8fa9987d144a304783abc17c7ebbfd69f7f534b70"
+  },
+  "controlRule": {
+    "exptimeSeconds": 30,
+    "seeingDeltaArcsec": 0.45,
+    "airmassDelta": 0.15,
+    "controlInfoBits": 0,
+    "priorNights": 1,
+    "followingNights": 2,
+    "cutoutSizeArcsec": {
+      "Orion": 2400,
+      "M20": 1000
+    }
+  },
+  "fields": {
+    "Orion": {
+      "reference": {
+        "file": "Orion-sci.fits",
+        "fitsInfoBits": 0,
+        "catalogueInfoBits": 0,
+        "fitsSeeing": 3.022,
+        "catalogueSeeing": 3.06047,
+        "magZeroPoint": 26.237321,
+        "magZeroPointRms": 0.033448,
+        "sourceFitsSha256": "247f310e48272bad2d237c73579e5086eaa49f0df372a301ab6765393a5a40d8"
+      },
+      "nCatalogueRows": 28,
+      "nEligibleNights": 4,
+      "selected": [
+        {
+          "field": "408",
+          "ccdid": "8",
+          "qid": "1",
+          "filtercode": "zr",
+          "filefracday": "20180919477419",
+          "obsjd": "2458380.977419000",
+          "obsdate": "2018-09-19 11:27:29.988+00",
+          "seeing": "2.938280",
+          "airmass": "1.480000",
+          "infobits": "0",
+          "exptime": "30.000",
+          "maglimit": "20.396700",
+          "crval1": "83.692906991580",
+          "crval2": "-3.224910416688",
+          "imgtypecode": "o",
+          "moonillf": "0.731791",
+          "moonesb": "0.000000"
+        },
+        {
+          "field": "408",
+          "ccdid": "8",
+          "qid": "1",
+          "filtercode": "zr",
+          "filefracday": "20181112369433",
+          "obsjd": "2458434.869444400",
+          "obsdate": "2018-11-12 08:52:00.076+00",
+          "seeing": "3.098900",
+          "airmass": "1.325000",
+          "infobits": "0",
+          "exptime": "30.000",
+          "maglimit": "20.188499",
+          "crval1": "83.693098937230",
+          "crval2": "-3.166781447095",
+          "imgtypecode": "o",
+          "moonillf": "0.211730",
+          "moonesb": "0.000000"
+        },
+        {
+          "field": "408",
+          "ccdid": "8",
+          "qid": "1",
+          "filtercode": "zr",
+          "filefracday": "20181115376655",
+          "obsjd": "2458437.876666700",
+          "obsdate": "2018-11-15 09:02:24.563+00",
+          "seeing": "2.615660",
+          "airmass": "1.287000",
+          "infobits": "0",
+          "exptime": "30.000",
+          "maglimit": "20.467800",
+          "crval1": "83.694494190930",
+          "crval2": "-3.164349711085",
+          "imgtypecode": "o",
+          "moonillf": "0.478469",
+          "moonesb": "0.000000"
+        }
+      ],
+      "products": [
+        {
+          "image": "ztf_20180919477419_000408_zr_c08_o_q1_sciimg.fits",
+          "mask": "ztf_20180919477419_000408_zr_c08_o_q1_mskimg.fits",
+          "referenceCenterXY": [
+            1184.594397513671,
+            1184.9797776716446
+          ],
+          "shape": [
+            2371,
+            2370
+          ],
+          "fractionDqZeroFinite": 0.8986758066439235,
+          "fitsInfoBits": 0,
+          "archiveInfoBits": 0,
+          "magZeroPoint": 26.268706,
+          "magZeroPointRms": 0.023154
+        },
+        {
+          "image": "ztf_20181112369433_000408_zr_c08_o_q1_sciimg.fits",
+          "mask": "ztf_20181112369433_000408_zr_c08_o_q1_mskimg.fits",
+          "referenceCenterXY": [
+            1185.6101988069847,
+            1185.5963107890486
+          ],
+          "shape": [
+            2372,
+            2372
+          ],
+          "fractionDqZeroFinite": 0.899358095714761,
+          "fitsInfoBits": 0,
+          "archiveInfoBits": 0,
+          "magZeroPoint": 26.264237,
+          "magZeroPointRms": 0.030609
+        },
+        {
+          "image": "ztf_20181115376655_000408_zr_c08_o_q1_sciimg.fits",
+          "mask": "ztf_20181115376655_000408_zr_c08_o_q1_mskimg.fits",
+          "referenceCenterXY": [
+            1184.7254909788744,
+            1185.287222686168
+          ],
+          "shape": [
+            2371,
+            2371
+          ],
+          "fractionDqZeroFinite": 0.9008060102023591,
+          "fitsInfoBits": 0,
+          "archiveInfoBits": 0,
+          "magZeroPoint": 26.275371,
+          "magZeroPointRms": 0.025528
+        }
+      ]
+    },
+    "M20": {
+      "reference": {
+        "file": "M20-sci.fits",
+        "fitsInfoBits": 0,
+        "catalogueInfoBits": 67108864,
+        "fitsSeeing": 2.813,
+        "catalogueSeeing": 2.8568,
+        "magZeroPoint": 25.066944,
+        "magZeroPointRms": 0.071301,
+        "sourceFitsSha256": "6c973edcb379e678d7812fcb60841ea1bb4db4f1af96840d95b7d60e85bc403f"
+      },
+      "nCatalogueRows": 279,
+      "nEligibleNights": 7,
+      "selected": [
+        {
+          "field": "282",
+          "ccdid": "8",
+          "qid": "1",
+          "filtercode": "zr",
+          "filefracday": "20180508431725",
+          "obsjd": "2458246.931736100",
+          "obsdate": "2018-05-08 10:21:42.143+00",
+          "seeing": "2.780750",
+          "airmass": "1.895000",
+          "infobits": "0",
+          "exptime": "30.000",
+          "maglimit": "19.968100",
+          "crval1": "269.839401277000",
+          "crval2": "-24.747516295190",
+          "imgtypecode": "o",
+          "moonillf": "-0.469491",
+          "moonesb": "0.000000"
+        },
+        {
+          "field": "282",
+          "ccdid": "8",
+          "qid": "1",
+          "filtercode": "zr",
+          "filefracday": "20180608415486",
+          "obsjd": "2458277.915520800",
+          "obsdate": "2018-06-08 09:58:21.429+00",
+          "seeing": "2.627670",
+          "airmass": "1.994000",
+          "infobits": "0",
+          "exptime": "30.000",
+          "maglimit": "19.879101",
+          "crval1": "269.844405235700",
+          "crval2": "-24.737619540270",
+          "imgtypecode": "o",
+          "moonillf": "-0.338327",
+          "moonesb": "0.000000"
+        },
+        {
+          "field": "282",
+          "ccdid": "8",
+          "qid": "1",
+          "filtercode": "zr",
+          "filefracday": "20180614335972",
+          "obsjd": "2458283.835972200",
+          "obsdate": "2018-06-14 08:03:48.841+00",
+          "seeing": "2.646670",
+          "airmass": "1.889000",
+          "infobits": "0",
+          "exptime": "30.000",
+          "maglimit": "20.129400",
+          "crval1": "269.843712603400",
+          "crval2": "-24.723521701980",
+          "imgtypecode": "o",
+          "moonillf": "0.003836",
+          "moonesb": "0.000000"
+        }
+      ],
+      "products": [
+        {
+          "image": "ztf_20180508431725_000282_zr_c08_o_q1_sciimg.fits",
+          "mask": "ztf_20180508431725_000282_zr_c08_o_q1_mskimg.fits",
+          "referenceCenterXY": [
+            493.4398314653557,
+            493.97389610054495
+          ],
+          "shape": [
+            989,
+            988
+          ],
+          "fractionDqZeroFinite": 0.7351790750891384,
+          "fitsInfoBits": 0,
+          "archiveInfoBits": 0,
+          "magZeroPoint": 26.216357,
+          "magZeroPointRms": 0.026254
+        },
+        {
+          "image": "ztf_20180608415486_000282_zr_c08_o_q1_sciimg.fits",
+          "mask": "ztf_20180608415486_000282_zr_c08_o_q1_mskimg.fits",
+          "referenceCenterXY": [
+            493.8688172514141,
+            493.2371975180606
+          ],
+          "shape": [
+            988,
+            989
+          ],
+          "fractionDqZeroFinite": 0.7755390264570191,
+          "fitsInfoBits": 0,
+          "archiveInfoBits": 0,
+          "magZeroPoint": 26.17226,
+          "magZeroPointRms": 0.021563
+        },
+        {
+          "image": "ztf_20180614335972_000282_zr_c08_o_q1_sciimg.fits",
+          "mask": "ztf_20180614335972_000282_zr_c08_o_q1_mskimg.fits",
+          "referenceCenterXY": [
+            493.83429340590385,
+            493.4398045122283
+          ],
+          "shape": [
+            988,
+            989
+          ],
+          "fractionDqZeroFinite": 0.7351166474949137,
+          "fitsInfoBits": 0,
+          "archiveInfoBits": 0,
+          "magZeroPoint": 26.285608,
+          "magZeroPointRms": 0.022566
+        }
+      ]
+    }
+  },
+  "publicFits": [
+    {
+      "name": "ztf_20180919477419_000408_zr_c08_o_q1_sciimg.fits",
+      "bytes": 22501440,
+      "sha256": "2db5d1ace6f1b0e9a1dcad19c59cd0562804d367dfde2a470c0a027779994153",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2018/0919/477419/ztf_20180919477419_000408_zr_c08_o_q1_sciimg.fits?center=83.6903920773,-3.2326106313&size=2400arcsec&gzip=false"
+    },
+    {
+      "name": "ztf_20180919477419_000408_zr_c08_o_q1_mskimg.fits",
+      "bytes": 11257920,
+      "sha256": "addac75440c7a12a1974cb3a899beeba106adb773d94d180d141e4066ce00747",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2018/0919/477419/ztf_20180919477419_000408_zr_c08_o_q1_mskimg.fits?center=83.6903920773,-3.2326106313&size=2400arcsec&gzip=false"
+    },
+    {
+      "name": "ztf_20181112369433_000408_zr_c08_o_q1_sciimg.fits",
+      "bytes": 22530240,
+      "sha256": "16ed295aa15d622132501491919e0d18b6574bc8759d4e1de11aad40b4d87f91",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2018/1112/369433/ztf_20181112369433_000408_zr_c08_o_q1_sciimg.fits?center=83.6903920773,-3.2326106313&size=2400arcsec&gzip=false"
+    },
+    {
+      "name": "ztf_20181112369433_000408_zr_c08_o_q1_mskimg.fits",
+      "bytes": 11272320,
+      "sha256": "1cf0f5a42a2b81dd25ed1b8751337eb5865df2f92fd0ea154beda9b80792e35f",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2018/1112/369433/ztf_20181112369433_000408_zr_c08_o_q1_mskimg.fits?center=83.6903920773,-3.2326106313&size=2400arcsec&gzip=false"
+    },
+    {
+      "name": "ztf_20181115376655_000408_zr_c08_o_q1_sciimg.fits",
+      "bytes": 22510080,
+      "sha256": "ed80b98102365f740bc46a6c0f82d71e31b626c8fa31941fbf58581c2f8b7575",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2018/1115/376655/ztf_20181115376655_000408_zr_c08_o_q1_sciimg.fits?center=83.6903920773,-3.2326106313&size=2400arcsec&gzip=false"
+    },
+    {
+      "name": "ztf_20181115376655_000408_zr_c08_o_q1_mskimg.fits",
+      "bytes": 11260800,
+      "sha256": "93ad1baf7af58e9f5b6abc79438f6bbbad1e632d336b646bfa20477560728860",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2018/1115/376655/ztf_20181115376655_000408_zr_c08_o_q1_mskimg.fits?center=83.6903920773,-3.2326106313&size=2400arcsec&gzip=false"
+    },
+    {
+      "name": "ztf_20180508431725_000282_zr_c08_o_q1_sciimg.fits",
+      "bytes": 3934080,
+      "sha256": "0c59c8ae0de22593062e941f78c5dbea7bede792ae5533cff68ade9b86465165",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2018/0508/431725/ztf_20180508431725_000282_zr_c08_o_q1_sciimg.fits?center=269.8416837542,-24.6847858830&size=1000arcsec&gzip=false"
+    },
+    {
+      "name": "ztf_20180508431725_000282_zr_c08_o_q1_mskimg.fits",
+      "bytes": 1972800,
+      "sha256": "159ed32fd9d68a48b6f77268b612943e50b1621a192a05ace1d6b6936d6a68cc",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2018/0508/431725/ztf_20180508431725_000282_zr_c08_o_q1_mskimg.fits?center=269.8416837542,-24.6847858830&size=1000arcsec&gzip=false"
+    },
+    {
+      "name": "ztf_20180608415486_000282_zr_c08_o_q1_sciimg.fits",
+      "bytes": 3934080,
+      "sha256": "bbd87abf3188b1474edcb4f91b78357abdaf326b80b6722550eac563590a4938",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2018/0608/415486/ztf_20180608415486_000282_zr_c08_o_q1_sciimg.fits?center=269.8416837542,-24.6847858830&size=1000arcsec&gzip=false"
+    },
+    {
+      "name": "ztf_20180608415486_000282_zr_c08_o_q1_mskimg.fits",
+      "bytes": 1972800,
+      "sha256": "0c07f809a5c8e3225e78f5da4c8ed5e2f84e3bda64a6ae505cb64772abaa2be6",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2018/0608/415486/ztf_20180608415486_000282_zr_c08_o_q1_mskimg.fits?center=269.8416837542,-24.6847858830&size=1000arcsec&gzip=false"
+    },
+    {
+      "name": "ztf_20180614335972_000282_zr_c08_o_q1_sciimg.fits",
+      "bytes": 3934080,
+      "sha256": "39c0057a17a1018c468654293856b6cee1937ee2802bd461817500d43c676d79",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2018/0614/335972/ztf_20180614335972_000282_zr_c08_o_q1_sciimg.fits?center=269.8416837542,-24.6847858830&size=1000arcsec&gzip=false"
+    },
+    {
+      "name": "ztf_20180614335972_000282_zr_c08_o_q1_mskimg.fits",
+      "bytes": 1972800,
+      "sha256": "dddc42ea4023d0898baedaa9b3a39041164a0f23a9098f295f51b6de080c176e",
+      "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2018/0614/335972/ztf_20180614335972_000282_zr_c08_o_q1_mskimg.fits?center=269.8416837542,-24.6847858830&size=1000arcsec&gzip=false"
+    }
+  ],
+  "pixelSupportMeasured": true,
+  "photometricRepeatabilityMeasured": false,
+  "admissionRequested": false
+}
