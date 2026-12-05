@@ -1,6 +1,6 @@
 """Bind archived MUSE IFU and sky products to the four frozen scipost stages."""
 import argparse
-from hashlib import file_digest
+from hashlib import file_digest,sha256
 import json
 from pathlib import Path
 import sys
@@ -11,21 +11,51 @@ def digest(path):
         return file_digest(stream, "sha256").hexdigest()
 
 
-def pixel(path, exposure, ifu, expected_digest):
+BRANCH_SHA="6a6bcb4e6172b19ed0c140c88a839d7571ae31eedeb0c6aa93241fa9a09bd804"
+REFERENCE_SHA="08cd6d3321572c5085236dec593debe52d8f7da8d47ba68530ccbf833b6851e3"
+
+
+def read_poses(branch_file):
+    branch_file=branch_file.resolve(strict=True)
+    branches=json.loads(branch_file.read_bytes())
+    if digest(branch_file)!=BRANCH_SHA:
+        raise ValueError("Frozen science branches differ")
+    root=branch_file.parent.parent
+    reference=root/"BKL046-30Dor-A826-finestra-combinazione-20261205/riscontro-pesatura.json"
+    if digest(reference)!=REFERENCE_SHA:
+        raise ValueError("Frozen raw header evidence differs")
+    poses=json.loads(reference.read_bytes())["rawInputOrder"]
+    expected={}
+    for pose in poses:
+        raw=pose["raw"]+".fits"
+        entry=branches["assets"][raw]["source"]
+        source=(root/entry["path"]).resolve(strict=True)
+        if not source.is_relative_to(root) or source.stat().st_size!=entry["bytes"]:
+            raise ValueError(f"{raw}: archived raw path or size differs")
+        header=fits.getheader(source)
+        if (header["ARCFILE"] not in (raw,raw+".fz")
+                or sha256(header.tostring().encode("ascii")).hexdigest()!=pose["rawHeaderSha256"]
+                or entry["sha256"]!=pose["rawManifestSha256"]):
+            raise ValueError(f"{raw}: archived raw header differs")
+        expected[pose["raw"]]=header["DATE-OBS"]
+    return branches,expected
+
+
+def pixel(path, exposure, ifu, expected_digest, date_obs):
     with path.open("rb") as stream:
         observed = file_digest(stream, "sha256").hexdigest()
         if observed != expected_digest:
             raise ValueError(f"{path.name}: pixel table checksum differs")
         stream.seek(0)
         header = fits.getheader(stream)
-    if header["ARCFILE"] != exposure + ".fits" or header["DATE-OBS"] != exposure.removeprefix("MUSE."):
+    if header["ARCFILE"] != exposure + ".fits" or header["DATE-OBS"] != date_obs:
         raise ValueError(f"{path.name}: pixel table observation differs")
     if header["EXTNAME"] != f"CHAN{ifu}" or any(
         header[f"ESO DRS MUSE PIXTABLE LIMITS IFU {bound}"] != int(ifu)
         for bound in ("LOW", "HIGH")
     ):
         raise ValueError(f"{path.name}: pixel table IFU differs")
-    return {"arcfile": header["ARCFILE"], "channel": header["EXTNAME"],
+    return {"arcfile": header["ARCFILE"], "channel": header["EXTNAME"], "dateObs": header["DATE-OBS"],
             "sha256": observed, "bytes": path.stat().st_size}
 
 
@@ -58,7 +88,7 @@ def bind_sky(directory, manifest, inventory):
     return sky
 
 
-def bind_pixels(inventory, branches, archive):
+def bind_pixels(inventory, branches, dates, archive):
     if inventory["graphSha256"] != branches["graphSha256"]:
         raise ValueError("Science branches use a different reduction graph")
     poses = branches["orderedBranches"]
@@ -85,7 +115,7 @@ def bind_pixels(inventory, branches, archive):
                 missing.append(ifu)
                 continue
             record = json.loads(receipt.read_bytes())
-            verified[name] = pixel(directory / name, exposure, ifu, record["products"][name])
+            verified[name] = pixel(directory / name, exposure, ifu, record["products"][name], dates[exposure])
         result.append({"stage": stage["id"], "products": verified, "missingIfus": missing})
     return result
 
@@ -99,6 +129,7 @@ sample.add_argument("table", type=Path)
 sample.add_argument("exposure")
 sample.add_argument("ifu")
 sample.add_argument("sha256")
+sample.add_argument("--branches", type=Path)
 full = sub.add_parser("lot")
 full.add_argument("inventory", type=Path)
 full.add_argument("branches", type=Path)
@@ -110,14 +141,20 @@ sys.path.insert(0, str(args.runtime))
 from astropy.io import fits
 
 if args.mode == "sample":
-    result = {"sample": pixel(args.table, args.exposure, args.ifu, args.sha256),
+    if args.branches:
+        _, dates = read_poses(args.branches)
+        date_obs = dates[args.exposure]
+    else:
+        date_obs = args.exposure.removeprefix("MUSE.")
+    result = {"sample": pixel(args.table, args.exposure, args.ifu, args.sha256, date_obs),
               "readyForControlledScipost": False}
 else:
     if (args.sky is None) != (args.sky_manifest is None):
         parser.error("--sky and --sky-manifest must be supplied together")
     inventory = json.loads(args.inventory.read_bytes())
     sky = bind_sky(args.sky, args.sky_manifest, inventory) if args.sky else None
-    stages = bind_pixels(inventory, json.loads(args.branches.read_bytes()), args.archive)
+    branches, dates = read_poses(args.branches)
+    stages = bind_pixels(inventory, branches, dates, args.archive)
     for stage in stages:
         stage["readyForControlledScipost"] = sky is not None and not stage["missingIfus"]
     result = {

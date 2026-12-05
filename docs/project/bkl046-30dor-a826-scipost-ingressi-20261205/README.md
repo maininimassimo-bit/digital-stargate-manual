@@ -59,3 +59,8 @@ La prova sintetica senza avvio ha accettato il pacchetto di test in sola ispezio
 Il verificatore legge il risultato dal disco del guest dopo il marcatore terminale, controlla il TAR e le impronte dei singoli file, lega il risultato alla consegna e verifica i FITS. Il rapporto registra la forma delle estensioni DATA e STAT e controlla che il log mostri il caricamento dei 24 IFU. L'archivio definitivo viene nominato solo dopo le verifiche di contenuto.
 
 La prova sintetica ha riletto quattro FITS e ha respinto una terminazione incompleta, una modifica al disco e una ricevuta estranea. Il confronto con il cubo ESO pubblicato resta una verifica scientifica separata.
+## Identità temporale della seconda posa
+
+Il nome ufficiale MUSE.2014-08-19T09:21:26.136.fits e il DATE-OBS 2014-08-19T09:21:26.135 differiscono di 1 ms nell'originale ESO. I 20 FITS IFU già archiviati della posa riportano la stessa coppia e l'IFU corretto. La verifica del lotto usa ora l'header originale con impronta verificata per ciascuna posa e confronta separatamente ARCFILE e DATE-OBS.
+
+Il collaudo ha riletto i 20 header, ha verificato anche l'intero SHA-256 del FITS IFU 01 e ha respinto una copia di prova con DATE-OBS ricavato dal nome. Il modello del cielo e l'esecuzione di muse_scipost restano a valle.
