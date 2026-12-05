@@ -1,0 +1,24 @@
+{
+  "61": {
+    "adql": "SELECT TOP 1000 obs_publisher_did,obs_collection,instrument_name,obs_id,dataproduct_type,em_min,em_max,t_min,s_region,s_ra,s_dec FROM ivoa.ObsCore WHERE dataproduct_type IN ('spectrum','cube') AND em_min<=6.584E-7 AND em_max>=6.548E-7 AND CONTAINS(POINT('ICRS',77.166199752330,-68.765091846470),s_region)=1 ORDER BY obs_publisher_did",
+    "bytes": 4708,
+    "endpoint": "https://archive.eso.org/tap_obs/sync",
+    "httpStatus": 200,
+    "instruments": [
+      "MUSE"
+    ],
+    "rowCount": 20,
+    "sha256": "8ced8be897f6d153b3565e15fd1e93a7197e150ea5e472dcd3cf74b39e7ac737"
+  },
+  "617": {
+    "adql": "SELECT TOP 1000 obs_publisher_did,obs_collection,instrument_name,obs_id,dataproduct_type,em_min,em_max,t_min,s_region,s_ra,s_dec FROM ivoa.ObsCore WHERE dataproduct_type IN ('spectrum','cube') AND em_min<=6.584E-7 AND em_max>=6.548E-7 AND CONTAINS(POINT('ICRS',77.168551866830,-68.765462845410),s_region)=1 ORDER BY obs_publisher_did",
+    "bytes": 4708,
+    "endpoint": "https://archive.eso.org/tap_obs/sync",
+    "httpStatus": 200,
+    "instruments": [
+      "MUSE"
+    ],
+    "rowCount": 20,
+    "sha256": "8ced8be897f6d153b3565e15fd1e93a7197e150ea5e472dcd3cf74b39e7ac737"
+  }
+}

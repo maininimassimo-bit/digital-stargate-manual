@@ -1,0 +1,23 @@
+{
+  "61": {
+    "adql": "SELECT TOP 1000 obs_collection,instrument_name,obs_id,dataproduct_type,em_min,em_max,t_min,t_max,s_region,s_ra,s_dec FROM ivoa.ObsCore WHERE s_ra BETWEEN 76.46 AND 77.88 AND s_dec BETWEEN -69.02 AND -68.51 AND dataproduct_type IN ('spectrum','cube') AND CONTAINS(POINT('ICRS',77.166199752330,-68.765091846470),s_region)=1 ORDER BY obs_id",
+    "endpoint": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync",
+    "error": "HTTP Error 500: Internal Server Error",
+    "errorType": "HTTPError",
+    "httpStatus": 500
+  },
+  "617": {
+    "adql": "SELECT TOP 1000 obs_collection,instrument_name,obs_id,dataproduct_type,em_min,em_max,t_min,t_max,s_region,s_ra,s_dec FROM ivoa.ObsCore WHERE s_ra BETWEEN 76.46 AND 77.88 AND s_dec BETWEEN -69.02 AND -68.51 AND dataproduct_type IN ('spectrum','cube') AND CONTAINS(POINT('ICRS',77.168551866830,-68.765462845410),s_region)=1 ORDER BY obs_id",
+    "endpoint": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync",
+    "error": "HTTP Error 500: Internal Server Error",
+    "errorType": "HTTPError",
+    "httpStatus": 500
+  },
+  "stis-control": {
+    "adql": "SELECT TOP 1000 obs_collection,instrument_name,obs_id,dataproduct_type,em_min,em_max,t_min,t_max,s_region,s_ra,s_dec FROM ivoa.ObsCore WHERE s_ra BETWEEN 76.46 AND 77.88 AND s_dec BETWEEN -69.02 AND -68.51 AND dataproduct_type IN ('spectrum','cube') AND CONTAINS(POINT('ICRS',77.187938656040,-68.754586743430),s_region)=1 AND obs_id='obb642tmq' ORDER BY obs_id",
+    "endpoint": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync",
+    "error": "HTTP Error 500: Internal Server Error",
+    "errorType": "HTTPError",
+    "httpStatus": 500
+  }
+}
