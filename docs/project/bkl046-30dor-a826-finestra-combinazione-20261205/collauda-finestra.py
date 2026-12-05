@@ -34,7 +34,7 @@ with tempfile.TemporaryDirectory(prefix="collaudo-",dir=work) as folder:
         dest=tmp/f"cut-{chunk}.fits"
         report=tmp/f"report-{chunk}.json"
         call(work/"ritaglia-pixtable.py",runtime,source,original,dest,report,
-             "--lower",bound[0],"--upper",bound[1],"--block",chunk)
+             "--lower",bound[0],"--upper",bound[1],"--block",chunk,"--celestial-fixture")
         result=json.loads(report.read_bytes())
         with fits.open(dest,memmap=True) as actual, fits.open(tmp/"complete.fits",memmap=True) as expected:
             for got,want in zip(actual[1:],expected[1:],strict=True):
@@ -58,9 +58,50 @@ with tempfile.TemporaryDirectory(prefix="collaudo-",dir=work) as folder:
     failed=subprocess.run(invocation,capture_output=True,text=True)
     if failed.returncode==0 or bad.exists() or "Frozen input hash mismatch" not in failed.stderr:
         raise ValueError("Altered input claim was not rejected")
-with (work/"collaudo-finestra.json").open("x",encoding="utf-8",newline="\n") as out:
+    native = tmp/"native.fits"
+    first,last = "ESO DRS MUSE PIXTABLE EXP1 FIRST","ESO DRS MUSE PIXTABLE EXP1 LAST"
+    with fits.open(source,memmap=False) as image:
+        for name in ("xpos","ypos"):
+            image[name].data[:] = np.deg2rad(image[name].data)
+            image[name].header["BUNIT"]="rad"
+        h=image[0].header
+        h.remove("ESO DRS MUSE PIXTABLE WCS")
+        h[f"HIERARCH {first}"]=0
+        h[f"HIERARCH {last}"]=image["lambda"].data.size-1
+        image.writeto(native)
+    dest=tmp/"native-cut.fits"
+    proof=tmp/"native-cut.json"
+    call(work/"ritaglia-pixtable.py",runtime,native,digest(native),dest,proof,
+         "--lower",bound[0],"--upper",bound[1])
+    with fits.open(dest,memmap=False) as actual, fits.open(native,memmap=False) as previous:
+        waves=previous["lambda"].data.ravel()
+        mask=(waves>=bound[0])&(waves<=bound[1])
+        for column in previous[1:]:
+            expected=column.data.ravel()[mask]
+            if actual[column.name].data.ravel().tobytes()!=expected.tobytes():
+                raise ValueError(f"Native column {column.name} differs")
+        header=actual[0].header
+        origin=actual["origin"].data.astype(np.uint32)
+        coords={"X":actual["xpos"].data,"Y":actual["ypos"].data,
+                "LAMBDA":actual["lambda"].data,"IFU":(origin>>6)&31,"SLICE":origin&63}
+        for label,values in coords.items():
+            for side,value in (("LOW",values.min()),("HIGH",values.max())):
+                key=f"ESO DRS MUSE PIXTABLE LIMITS {label} {side}"
+                if header[key]!=value:
+                    raise ValueError(f"Native limit {key} differs")
+        if (header[first],header[last])!=(0,ref["selectedRows"]-1):
+            raise ValueError("Native exposure row range differs")
+    native_result=json.loads(proof.read_bytes())
+    wrong=tmp/"wrong-layout.fits"
+    result=subprocess.run([sys.executable,"-I","-S","-B",str(work/"ritaglia-pixtable.py"),
+                           str(runtime),str(source),original,str(wrong),str(tmp/"wrong.json"),
+                           "--lower",str(bound[0]),"--upper",str(bound[1])],
+                          capture_output=True,text=True)
+    if result.returncode==0 or wrong.exists() or "TAN pixel table in rad" not in result.stderr:
+        raise ValueError("Degrees input accepted as native")
+with (work/"collaudo-finestra-native.json").open("x",encoding="utf-8",newline="\n") as out:
     json.dump({"scope":"AIP measured values with synthetic positioned sky grid",
                "archiveHashMismatchRejected":True,"sevenColumnsMatchIndependentFixture":True,
-               "results":results},out,sort_keys=True,indent=2)
+               "nativeSynthetic":native_result,"degreeLayoutRejectedInNativeMode":True,"results":results},out,sort_keys=True,indent=2)
     out.write("\n")
 print(json.dumps({"inputRows":ref["inputRows"],"selectedRows":ref["selectedRows"]}))
