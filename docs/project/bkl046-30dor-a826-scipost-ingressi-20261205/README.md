@@ -43,3 +43,7 @@ Il lotto corrente ha inoltre consegnato IFU 03 e 04 della prima posa, con 13.966
 Lo script Linux verifica i dispositivi dedicati e gli ingressi prima di avviare muse_scipost con le opzioni storiche. Tiene traccia di memoria, swap e spazio durante la ricetta. Richiede i quattro prodotti attesi, registra le impronte e scrive i risultati su un disco d'uscita dedicato. Il TAR usa PAX per rappresentare file oltre il limite USTAR, utile per la tabella ridotta di circa 9,36 GB stimata dal log storico.
 
 Il collaudo ha verificato la sintassi Bash e una scrittura con rilettura di 8 KiB. Ha respinto stream vuoti, disallineati e oltre capacità, e ha verificato l'intestazione PAX per una tabella della dimensione attesa. La ricetta completa, il picco di spazio e il trasferimento di un prodotto reale oltre 8 GiB restano da misurare.
+
+## Immagine di avvio della posa
+
+Il generatore ISO NoCloud verifica SOF e impronte degli ingressi, poi lega all'immagine la ricevuta della consegna e i tre componenti da eseguire nel guest. Il collaudo su un trasferimento sintetico da 32 membri ha riletto byte per byte gli otto file dell'ISO e ha respinto un SOF alterato. L'avvio dell'immagine nel guest con una consegna scientifica resta da fare.
