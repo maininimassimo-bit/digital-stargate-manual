@@ -48,3 +48,8 @@ Il collaudo ha usato il ritaglio ESO come cubo in un TAR di prova, con altri pro
 L'immagine NoCloud lega la ricevuta, l'impronta del pacchetto e i componenti che verificano, eseguono e trasferiscono i risultati. Il bootstrap richiede tre dispositivi distinti, con sorgente in sola lettura, disco di lavoro da 12 GiB e disco di uscita da 8 GiB. La consegna in ingresso resta su un dispositivo separato dal boot. Dopo le cinque combinazioni, il bootstrap scrive i 27 file di risultato e pubblica il marcatore terminale insieme alla dimensione e all'impronta del TAR.
 
 Il collaudo ha riletto sette membri dell'immagine, verificato la sintassi Bash e respinto una ricevuta con impronta difforme, una libreria ISO alterata e una modifica al TAR. La prova non include l'avvio del guest o dati MUSE rigenerati.
+## Controllo di avvio su DSG-Shared
+
+Il launcher Windows verifica che le quattro finestre della consegna derivino dalle quattro tabelle attese e rilegge le impronte del TAR e della ISO NoCloud. In modalità di ispezione non crea dischi, directory di lavoro o processi QEMU. Il ramo di esecuzione verifica inoltre lo spazio, il margine di memoria, il binario QEMU e la catena del disco Debian di riferimento. Usa un overlay nuovo, un ingresso in sola lettura e nessuna interfaccia di rete.
+
+L'ispezione del pacchetto di prova è riuscita. Una ricevuta di riferimento modificata, una ISO alterata e un TAR troncato sono stati respinti. L'avvio effettivo del guest rimane da eseguire sulle pose A826 rigenerate.

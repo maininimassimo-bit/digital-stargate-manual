@@ -2,6 +2,7 @@
 from hashlib import sha256
 from io import BytesIO
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -138,10 +139,47 @@ with tempfile.TemporaryDirectory(prefix="collaudo-combine-pack-",dir=work) as ba
     ingress_cases["duplicate"]=receive("read-duplicate",proof,extra,"duplicate or non-regular")
     proof,exchanged=rewrite("switched",replace=True)
     ingress_cases["alteredSof"]=receive("read-switched",proof,exchanged,"SOF sequence differs")
+    local=Path(os.environ["LOCALAPPDATA"])/"DSG-A826-linux-reference"
+    wheel=local/"pycdlib-1.14.0-py2.py3-none-any.whl"
+    seeded=tmp/"seed"
+    receipt_digest=h(source_receipt.read_bytes())
+    subprocess.run([sys.executable,"-I","-S","-B",str(work/"prepara-seed-combinazione.py"),
+                    str(root),str(target),receipt_digest,str(wheel),str(seeded)],check=True,capture_output=True)
+    unused=local/f"unset-combine-{tmp.name}"
+    def inspect(name,binding_path,expected=None):
+        cmd=["pwsh","-NoProfile","-NonInteractive","-File",str(work/"avvia-combinazioni.ps1"),
+             "-Package",str(target),"-Binding",str(binding_path),"-Seed",str(seeded),"-Work",str(unused)]
+        result=subprocess.run(cmd,capture_output=True,text=True)
+        if unused.exists() or (target/"risultati-combine-8g.raw").exists() or (
+                target/"scratch-combine-12g.qcow2").exists():
+            raise ValueError(f"{name}: inspection created guest state")
+        if expected is not None:
+            if result.returncode==0 or expected not in result.stderr:
+                raise ValueError(f"{name} unexpectedly passed: {result.stderr}")
+            return {"rejected":True}
+        if result.returncode:
+            raise RuntimeError(result.stderr)
+        proof=json.loads(result.stdout)
+        if proof!={"packageVerified":True,"guestStarted":False,"stage":"muse_exp_combine"}:
+            raise ValueError("Host inspection evidence differs")
+        return proof
+
+    host_cases={"valid":inspect("valid",manifest)}
+    changed_manifest=tmp/"binding-changed.json"
+    changed_manifest.write_bytes(manifest.read_bytes()+b"\n")
+    host_cases["changedBinding"]=inspect("changedBinding",changed_manifest,"Impronta difforme")
+    iso=seeded/"seed.iso"
+    original_iso=iso.read_bytes()
+    iso.write_bytes(bytes([original_iso[0]^1])+original_iso[1:])
+    host_cases["changedIso"]=inspect("changedIso",manifest,"Impronta difforme")
+    iso.write_bytes(original_iso)
+    with archive.open("r+b") as stream:
+        stream.truncate(512)
+    host_cases["shortArchive"]=inspect("shortArchive",manifest,"Disco sorgente o ISO difformi")
 report={"scope":"four small synthetic reduced tables on the frozen ESO output grid",
         "cases":cases,"bundleMembersChecked":len(required),"selectedWavelengthsAngstrom":selected.tolist(),
-        "badBindingRejectedBeforeOutput":True,"receiveCases":ingress_cases,"executedScience":False}
-with (work/"collaudo-ricezione-combinazione.json").open("x",encoding="utf-8",newline="\n") as out:
+        "badBindingRejectedBeforeOutput":True,"receiveCases":ingress_cases,"hostInspectionCases":host_cases,"executedScience":False}
+with (work/"collaudo-avvio-combinazione.json").open("x",encoding="utf-8",newline="\n") as out:
     json.dump(report,out,sort_keys=True,indent=2)
     out.write("\n")
 print(json.dumps(report))
