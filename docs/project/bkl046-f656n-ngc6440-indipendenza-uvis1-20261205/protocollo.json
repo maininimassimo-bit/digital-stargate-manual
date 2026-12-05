@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_NGC6440_UVIS1_CONFIRMATION_SUPPORT_V1",
+  "qualificationCodeSha256": "1b01814e246581cd25fc139547ae906cbe0368895d2d3bdbad07cfb904cc0247",
+  "qualificationResultSha256": "33df3dcbfebb092e7ca5e9585586d70defbb5f3c7407669e2d8754d2ef823edb",
+  "minimumVerificationStars": 20,
+  "pairScope": "Use every one of the six frozen UVIS1 exposure pairs and both profile models.",
+  "independenceRule": "Enumerate all ways to hold one pair out and use one or more other pairs with no shared HST visit prefix or UT observation date across selected pairs. Compare per-model clean verification Gaia IDs with the union of profile-training, clean zero-point and clean verification IDs used on the other side.",
+  "acceptanceScope": "Necessary sample support only. No weights, fitting thresholds or coverage endpoints change; no pooling across models and no production selection."
+}
