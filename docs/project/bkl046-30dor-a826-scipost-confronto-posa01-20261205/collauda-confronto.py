@@ -20,6 +20,7 @@ with tempfile.TemporaryDirectory(prefix="A826-OH-collaudo-", dir=work) as base:
         ("fluxDelta", 0., 7., False, None),
         ("spectralShift", .1, 0., False, "No direct spectral pairing"),
         ("changedBytes", 0., 0., True, "differs from archive receipt"),
+        ("wrongStage", 0., 0., False, "Receipt does not bind"),
     )
     for name, shift, delta, bad_hash, error in cases:
         with fits.open(reference, memmap=False) as data:
@@ -28,7 +29,8 @@ with tempfile.TemporaryDirectory(prefix="A826-OH-collaudo-", dir=work) as base:
             data.writeto(cube, overwrite=True)
         with cube.open("rb") as stream:
             checksum = file_digest(stream, "sha256").hexdigest()
-        proof = {"stage": "muse_scipost#1", "verifiedInputIfus": 24, "archiveContentVerified": True,
+        stage = "MUSE.2014-08-19T09:10:05.503_pst" if name != "wrongStage" else "MUSE.2014-08-19T09:21:26.136_pst"
+        proof = {"stage": stage, "verifiedInputIfus": 24, "archiveContentVerified": True,
                  "products": {cube.name: {"sha256": "0"*64 if bad_hash else checksum}}}
         receipt.write_text(json.dumps(proof), encoding="utf-8")
         output = sandbox / (name + ".json")
@@ -47,7 +49,7 @@ with tempfile.TemporaryDirectory(prefix="A826-OH-collaudo-", dir=work) as base:
         if abs(value-delta) > .05 or comparison["maskDisagreement"] or not comparison["commonValid"]:
             raise RuntimeError(f"Incorrect numerical result for {name}: {value}")
         results[name] = {"contrastDifferenceMedian": value, "commonSpaxels": comparison["commonValid"]}
-with (work/"collaudo-contrasto.json").open("x", encoding="utf-8", newline="\n") as out:
+with (work/"collaudo-contrasto-stage-canonico.json").open("x", encoding="utf-8", newline="\n") as out:
     json.dump({"scope":"archived data and synthetic candidate perturbations", "cases":results},out,sort_keys=True,indent=2)
     out.write("\n")
 print(json.dumps(results))

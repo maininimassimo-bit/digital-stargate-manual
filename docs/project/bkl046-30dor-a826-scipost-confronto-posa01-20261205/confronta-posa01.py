@@ -128,7 +128,7 @@ if args.archive:
     receipt = args.archive/"riscontro-scipost.json"
     receipt_hash = digest(receipt)
     proof = json.loads(receipt.read_bytes())
-    if (proof["stage"] != "muse_scipost#1" or proof["verifiedInputIfus"] != 24
+    if (proof["stage"] != raw+"_pst" or proof["verifiedInputIfus"] != 24
             or proof["archiveContentVerified"] is not True):
         raise ValueError("Receipt does not bind verified first-pose output")
     candidate = args.archive/"DATACUBE_FINAL.fits"
