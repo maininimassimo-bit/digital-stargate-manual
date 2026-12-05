@@ -69,3 +69,8 @@ Il collaudo ha riletto i 20 header, ha verificato anche l'intero SHA-256 del FIT
 La selezione di una posa conserva l'ordine del lotto ma rilegge soltanto le sue tabelle. Gli stadi non esaminati restano esplicitamente fuori dalla verifica e non risultano pronti. La prova reale ha riletto tutto il contenuto dei 24 FITS IFU della prima posa, confermando ciascuna impronta. La post-elaborazione resta in attesa del modello del cielo convergente e verificato.
 
 La consegna dei 32 ingressi viene scritta prima in una directory temporanea, poi pubblicata nel percorso finale dopo la verifica di tutte le impronte e la scrittura della ricevuta. Nel collaudo, un'alterazione sull'ultimo ingresso ha provocato un rifiuto senza lasciare un pacchetto incompleto. Il retry sullo stesso percorso ha accettato e riletto tutti i 32 membri di prova.
+## Riuso della verifica di una posa
+
+Il controllo può riutilizzare un rapporto precedente mediante la sua impronta. Verifica che il rapporto riguardi la posa richiesta, che i 24 IFU corrispondano ai file archiviati per identità e dimensione e che ogni impronta coincida con la ricevuta individuale. La lettura completa dei FITS viene poi ripetuta durante la scrittura del TAR. Il modello del cielo convergente resta necessario prima di dichiarare la posa pronta.
+
+La prova riutilizza le 24 verifiche reali della prima posa. Un'impronta di rapporto errata, un rapporto per un'altra posa e un archivio troncato sono stati respinti. Nessuna post-elaborazione è stata avviata.
