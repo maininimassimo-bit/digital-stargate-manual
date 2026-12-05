@@ -1,7 +1,6 @@
 """Compare the NGC 1850 target with each held-out control under matched normalization."""
 from hashlib import sha256
 import json
-from itertools import product
 from math import expm1, isfinite, log
 from pathlib import Path
 from statistics import median
