@@ -10,4 +10,4 @@ Il controllo usa tutte le 30 esposizioni FLC del programma HST 13410 e le 420 co
 
 Le sei coppie UVIS1 superano il requisito di supporto senza trasferimenti fra chip. Passano tutte alla verifica fotometrica, che applicherà i tagli numerici fissati e la PAM UVIS1. La somma dei chip resta un limite di supporto, con calibrazione fra chip da dimostrare. Le due repliche producono il rapporto SHA-256 df5e05bead72a0ac79930247b4ca9a276314517e4217fec7930c3bc38a5d5809. [Struttura dei file WFC3](https://hst-docs.stsci.edu/wfc3dhb/chapter-2-wfc3-data-structure/2-2-wfc3-file-structure) · [Mappe di area per pixel STScI](https://www.stsci.edu/hst/instrumentation/wfc3/data-analysis/pixel-area-maps)
 
-- [Coorte precedente su UVIS2](../bkl046-f656n-ngc6440-coorte-integrale-20261204/README.md)
+- [Coorte precedente su UVIS2](../../bkl046-evidenze-native-20261201/BKL046-F656N-NGC6440-coorte-integrale-20261204/README.md)

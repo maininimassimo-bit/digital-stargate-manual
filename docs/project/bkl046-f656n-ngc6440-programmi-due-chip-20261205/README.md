@@ -10,7 +10,7 @@ Il controllo usa le 30 esposizioni del 2014 e le quattro del 2017, per tutte le 
 
 Nelle tre coppie aggregate sopra soglia nello zero point, il gruppo di profilo comprende rispettivamente 14, 16 e 11 stelle integre. Due o più gruppi mascherati possono superare 20 per alcune di queste coppie, mentre resta insufficiente il gruppo di profilo. La somma dei chip è un limite di supporto prima della calibrazione fra chip. Le 120 coppie esaminate non aggiungono quindi una prova mascherata conforme al protocollo.
 
-- [Confronto storico fra programmi su UVIS2](../bkl046-f656n-ngc6440-programmi-incrociati-20261204/README.md)
+- [Confronto storico fra programmi su UVIS2](../../bkl046-evidenze-native-20261201/BKL046-F656N-NGC6440-programmi-incrociati-20261204/README.md)
 - [Supporto su visite distinte nel programma del 2014](../bkl046-f656n-ngc6440-supporto-maschere-distinte-20261205/README.md)
 
 SHA-256 del rapporto **8f1dbf47d1c7f26a926cc3e390a24d7f0b1619f3b88149652db80c096a5baa24**.

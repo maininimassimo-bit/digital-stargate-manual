@@ -6,7 +6,7 @@ Ho sottratto la correzione leave-one-out dagli scarti Est–Nord misurati nelle 
 
 Le due esecuzioni hanno restituito il rapporto identico. Il risultato riguarda 16 direzioni misurate nello stesso campo e un solo ritaglio di riferimento. Restano da verificare la semantica DQ e le convenzioni geometriche nel processo PixInsight ammesso, oltre alla sensibilità su altre sorgenti e visite.
 
-- [Registrazione leave-one-out di Orione](../bkl046-orion-f658n-registrazione-loo-20261204/README.md)
+- [Registrazione leave-one-out di Orione](../../bkl046-evidenze-native-20261201/BKL046-Orion-F658N-registrazione-LOO-20261204/README.md)
 - [Pacchetto XDRZ e riferimento numerico](../bkl046-orion-f658n-xdrz-traslazione-20261204/README.md)
 
 SHA-256 del rapporto **39c3e4739b4eeeb18ed6042b1ea9d057497030e744ec29dd9c40b4ff36c7ac4b**.
