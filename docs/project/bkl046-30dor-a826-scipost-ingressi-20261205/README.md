@@ -23,3 +23,9 @@ Per la prima prova si dimensiona un disco di lavoro su H con capacità virtuale 
 Il confezionatore crea un archivio TAR con i 32 ingressi della posa conclusa e due file di accompagnamento, SOF ordinato e impronte SHA-256. Verifica gli ingressi mentre li legge. Il riscontro di consegna è scritto dopo l'archivio e identifica il manifesto a cui si riferisce. Il collaudo ha trasferito e riletto una tabella FITS A826 reale da 389.401.920 byte. Un payload alterato è stato respinto e la posa incompleta è stata rifiutata prima della creazione della cartella di consegna.
 
 Il lotto reale ha consegnato i primi due IFU della posa MUSE.2014-08-19T09:10:05.503. I due FITS archiviati contengono 13.881.775 e 13.875.353 righe. Le intestazioni e le impronte rileggono rispettivamente CHAN01 e CHAN02 della stessa posa. Il primo pacchetto completo resta in attesa delle altre 22 tabelle e del modello convergente del cielo.
+
+## Ricetta Debian candidata
+
+Ho verificato archivio sorgente, patch Debian, pacchetto amd64 ed ELF di muse_scipost per MUSE 2.8.7. Il sorgente dichiara subtract-model e sdpCube, e i valori predefiniti per la reiezione cosmica e il ricampionamento coincidono con quelli riportati per tutte e quattro le pose storiche. Il ramo subtract-model carica le righe e il continuo del cielo. Il simbolo per la lettura delle LSF storiche è presente nel binario e il file scientifico previsto contiene 48 record per ciascuna delle 24 estensioni CHANxx.SLICE_PARAM. [Pacchetto Debian Bookworm](https://packages.debian.org/en/source/bookworm/cpl-plugin-muse) · [Sorgenti Debian](https://sources.debian.org/src/cpl-plugin-muse/2.8.7%2Bdfsg-3/recipes)
+
+Il riscontro fissa l'impronta da verificare nel guest prima dell'esecuzione. Il confronto copre queste opzioni e la struttura della LSF, mentre la sottrazione effettiva del cielo, il ricampionamento e la parità scientifica richiedono i prodotti della prima posa completa.
