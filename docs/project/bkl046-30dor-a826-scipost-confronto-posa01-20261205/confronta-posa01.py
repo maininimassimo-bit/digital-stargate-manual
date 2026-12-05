@@ -1,4 +1,4 @@
-"""Compare the five archived OH samples for the first A826 exposure on a fixed grid."""
+"""Compare the five archived OH samples for a selected A826 exposure on a fixed grid."""
 import argparse
 from hashlib import file_digest, sha256
 import json
@@ -10,6 +10,7 @@ parser.add_argument("project", type=Path)
 parser.add_argument("runtime", type=Path)
 parser.add_argument("report", type=Path)
 parser.add_argument("--archive", type=Path)
+parser.add_argument("--pose", type=int, choices=range(1,5), default=1)
 args = parser.parse_args()
 sys.path.insert(0, str(args.runtime))
 import numpy as np
@@ -84,7 +85,13 @@ def stats(values):
 
 root = args.project
 catalog = root/"BKL046-30Dor-A826-proiezione-IFU24-20261204"
-raw = "MUSE.2014-08-19T09:10:05.503"
+exposures = (
+    "MUSE.2014-08-19T09:10:05.503",
+    "MUSE.2014-08-19T09:21:26.136",
+    "MUSE.2014-08-19T09:32:45.366",
+    "MUSE.2014-08-19T09:44:05.439",
+)
+raw = exposures[args.pose-1]
 manifest = catalog/"acquisizione.json"
 if digest(manifest) != "8e0b180a690bb6c23cffc615c025a68b041ef84d0b18bb4050a072de77e04290":
     raise ValueError("Archive catalogue differs")
@@ -130,7 +137,7 @@ if args.archive:
     proof = json.loads(receipt.read_bytes())
     if (proof["stage"] != raw+"_pst" or proof["verifiedInputIfus"] != 24
             or proof["archiveContentVerified"] is not True):
-        raise ValueError("Receipt does not bind verified first-pose output")
+        raise ValueError("Receipt does not bind verified selected-pose output")
     candidate = args.archive/"DATACUBE_FINAL.fits"
     candidate_hash = digest(candidate)
     if candidate_hash != proof["products"][candidate.name]["sha256"]:
@@ -146,8 +153,6 @@ for name, region in regions.items():
     baseline = region & ref_ok.all(axis=0)
     candidate_ok = region & run_ok.all(axis=0)
     common = baseline & candidate_ok
-    if not args.archive and not common.any():
-        raise ValueError("Self comparison has no support")
     result = {
         "referenceValid": int(baseline.sum()), "candidateValid": int(candidate_ok.sum()),
         "commonValid": int(common.sum()), "maskDisagreement": int((baseline ^ candidate_ok).sum()),
@@ -162,8 +167,12 @@ for name, region in regions.items():
         }
     comparisons[name] = result
 
+if not args.archive and not any(item["commonValid"] for item in comparisons.values()):
+    raise ValueError("Self comparison has no valid support in any aperture")
+
 report = {
-    "scope": "first exposure only" if args.archive else "historical archive self comparison",
+    "scope": ("first exposure only" if args.pose==1 else f"exposure {args.pose} only")
+             if args.archive else "historical archive self comparison",
     "raw": raw, "referenceSha256": record["sha256"], "candidateSha256": candidate_hash,
     "archiveReceiptSha256": receipt_hash, "gridHeaderSha256": pin,
     "airWavelengthsAngstrom": wavelengths.tolist(), "channelOffsetsAngstrom": error.tolist(),
