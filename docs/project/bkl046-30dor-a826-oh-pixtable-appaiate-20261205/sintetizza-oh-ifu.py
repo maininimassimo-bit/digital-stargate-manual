@@ -24,6 +24,7 @@ if len(requested)!=len(args.ifus):
     raise ValueError("Repeated IFU selection")
 offsets=(-8,0,8)
 pooled={offset:[] for offset in offsets}
+by_detector={offset:{} for offset in offsets}
 summaries={}
 pins={}
 for ifu in requested:
@@ -52,6 +53,7 @@ for ifu in requested:
                 raise ValueError(f"{file.name}: invalid contrast or support")
             values.append((a,b,b-a))
         pooled[offset].extend(values)
+        by_detector[offset][ifu]=values
         sums[str(offset)]=dict(zip(("pose1MinusSky","pose2MinusSky","pose2MinusPose1"),
                                   (measure([row[i] for row in values]) for i in range(3)),strict=True))
     summaries[str(ifu)]=sums
@@ -62,8 +64,23 @@ for offset,values in pooled.items():
     for index,name in enumerate(("pose1MinusSky","pose2MinusSky","pose2MinusPose1")):
         detector_medians=[s[str(offset)][name]["median"] for s in summaries.values()
                           if s[str(offset)][name]["n"]]
-        by_axis[name]={"pooledSlices":measure([row[index] for row in values]),
-                       "medianAcrossDetectorMedians":measure(detector_medians)}
+        pool=measure([row[index] for row in values])
+        detector=measure(detector_medians)
+        exclusions={}
+        if pool["n"]:
+            for drop in requested:
+                remaining=[row[index] for ifu,rows in by_detector[offset].items()
+                           if ifu!=drop for row in rows]
+                if remaining:
+                    exclusions[str(drop)]={"remainingSlices":len(remaining),
+                                           "median":stat.median(remaining)}
+        sensitivity={}
+        if exclusions:
+            medians=[case["median"] for case in exclusions.values()]
+            sensitivity={"minMedian":min(medians),"maxMedian":max(medians),
+                         "maxShift":max(abs(median-pool["median"]) for median in medians)}
+        by_axis[name]={"pooledSlices":pool,"medianAcrossDetectorMedians":detector,
+                       "leaveOneIfuOut":exclusions,"exclusionSensitivity":sensitivity}
     aggregate[str(offset)]=by_axis
 report={"ifus":requested,"packetSha256":pins,"posedRelativeToSky":[1,2],
         "scope":"detector-matched descriptive contrasts on joint slice support",

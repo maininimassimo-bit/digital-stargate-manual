@@ -16,3 +16,10 @@ Il segnale centrale già osservato nei grezzi persiste dopo la calibrazione di b
 La misura appaiata fra ciascuna posa e il cielo è estesa a un'intersezione unica dei campioni validi in cielo, posa 1 e posa 2. Ogni campione appartiene alla stessa banda in tutte e tre le tabelle. L'indice viene ricalcolato su questo insieme e l'effetto tra le pose si misura sulle differenze per slice. Per l'IFU 22 ci sono 44 slice comuni al centro, tutte positive rispetto al cielo in entrambe le pose. Le mediane sono +23,044 e +22,508 conteggi/s e la mediana delle differenze appaiate posa 2 meno posa 1 è +0,772 conteggi/s. Le due statistiche descrivono campioni, senza stimare un effetto causale o un residuo calibrato sul cubo.
 
 Il rapporto sintetico fissa le impronte delle singole misure e conserva separatamente la distribuzione per slice e le mediane per rivelatore. L'estensione ai rimanenti IFU è in elaborazione.
+## Risultato sui 24 IFU
+
+Il confronto sul supporto comune a cielo e prime due pose include 1.113 slice al centro e 1.152 slice in entrambi i controlli laterali. Le differenze scienza–cielo sono positive in 1.112 slice della prima posa e in 1.110 della seconda. Le mediane sono rispettivamente +20,7765 e +20,8622 conteggi/s. La mediana della differenza appaiata posa 2 meno posa 1 è +0,2508 conteggi/s. In entrambi i controlli a ±8 Å, le mediane scienza–cielo hanno modulo inferiore a 0,009 conteggi/s.
+
+L'esclusione, a turno, di un intero IFU sposta le mediane centrali di al massimo 0,460 e 0,468 conteggi/s, rispettivamente. Il controllo misura la sensibilità al singolo rivelatore e non tratta le slice come osservazioni statisticamente indipendenti. Il segnale misurato prima della sottrazione del cielo resta da confrontare con il residuo sul cubo ricostruito nelle coordinate celesti.
+
+Due sintesi hanno prodotto lo stesso SHA-256 982e2026c2d5aa1e1866d7b10e4a631bdc18a83f9b05488fa5423faf3a74586e. Tutti i 24 rapporti sono nell'archivio riletto con SHA-256 ff0f9d7823eaa0b13f2e782bfec8430fe198cef46900da8a36f576022b17ff8e.
