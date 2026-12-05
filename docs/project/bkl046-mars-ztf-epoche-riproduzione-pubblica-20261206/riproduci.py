@@ -37,7 +37,18 @@ def load(path,pin=None):
 
 
 def git_job(gh,src,dest):
-    raw=subprocess.check_output([gh,"api",f"repos/{REPO}/contents/{src}?ref={HEAD}"],timeout=30)
+    api_path = f"repos/{REPO}/contents/{src}?ref={HEAD}"
+    if gh == "-":
+        request = Request(f"https://api.github.com/{api_path}", headers={
+            "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28",
+            "User-Agent": "DSG-ZTF-replay",
+        })
+        with urlopen(request, timeout=30) as reply:
+            assert urlsplit(reply.geturl()).hostname == "api.github.com"
+            raw = reply.read(2*1024**2)
+    else:
+        raw = subprocess.check_output([gh,"api",api_path],timeout=30)
     obj=json.loads(raw)
     content=base64.b64decode(obj["content"])
     blob=sha1(f"blob {len(content)}\0".encode()+content).hexdigest()
@@ -48,7 +59,7 @@ def git_job(gh,src,dest):
     return dict(path=src,sha256=sha256(content).hexdigest(),gitBlob=blob,bytes=len(content))
 
 
-def science_job(url,dest,digest,size,archive=None):
+def science_job(url,dest,digest,size,archive=None,cache=None,curl=None):
     parsed=urlsplit(url)
     assert (parsed.scheme,parsed.hostname)==("https","irsa.ipac.caltech.edu")
     assert 0<size<65*1024**2
@@ -56,19 +67,49 @@ def science_job(url,dest,digest,size,archive=None):
     if archive is not None:
         raw = archive.read_bytes()
         origin = "verified_local_copy"
+    elif cache is not None and cache.is_file():
+        raw = cache.read_bytes()
+        origin = "verified_download_cache"
     else:
-        for attempt in range(3):
-            try:
-                request = Request(url, headers={"Range": f"bytes=0-{size-1}", "Accept-Encoding": "identity"})
-                with urlopen(request, timeout=30) as response:
-                    assert urlsplit(response.geturl()).hostname == parsed.hostname
-                    raw = response.read(size+1)
-                break
-            except OSError as exc:
-                if attempt == 2 or (isinstance(exc, HTTPError) and exc.code not in (429, 500, 502, 503, 504)):
-                    raise RuntimeError(f"{dest.name}: {exc}") from exc
-                time.sleep(2**attempt)
+        if curl is not None:
+            result = subprocess.run(
+                [curl, "--silent", "--show-error", "--fail", "--proto", "=https",
+                 "--max-time", "50", "--max-filesize", str(size), "--", url],
+                capture_output=True, timeout=55)
+            if result.returncode == 0:
+                raw = result.stdout
+            else:
+                print("curl fallback", dest.name, result.returncode, flush=True)
+                raw = None
+        else:
+            raw = None
+        if raw is None:
+            routes = [(url, size)]
+            if "?" not in url:
+                routes.extend([(url + "?", min(size, 2880)), (url + "?", size)])
+            else:
+                target, query = url.split("?", 1)
+                swapped = target + "?" + "&".join(sorted(query.split("&"), key=lambda arg: not arg.startswith("size=")))
+                routes = [(url, None), (swapped, size), (swapped, None), (url, size)] * 2
+            for attempt, (address, count) in enumerate(routes):
+                try:
+                    headers = {} if count is None else {"Range": f"bytes=0-{count-1}", "Accept-Encoding": "identity"}
+                    request = Request(address, headers=headers)
+                    with urlopen(request, timeout=30) as response:
+                        assert urlsplit(response.geturl()).hostname == parsed.hostname
+                        raw = response.read(size+1)
+                    if len(raw) != size and count is not None and count < size:
+                        continue
+                    break
+                except OSError as exc:
+                    if attempt == len(routes)-1 or (isinstance(exc, HTTPError) and exc.code not in (429, 500, 502, 503, 504)):
+                        raise RuntimeError(f"{dest.name}: {exc}") from exc
+                    time.sleep(min(2**attempt, 10))
     assert len(raw)==size and raw.startswith(b"SIMPLE  =") and sha256(raw).hexdigest()==digest,dest.name
+    if cache is not None and origin == "IRSA":
+        cache.parent.mkdir(parents=True,exist_ok=True)
+        with cache.open("xb") as file:
+            file.write(raw)
     dest.parent.mkdir(parents=True,exist_ok=True)
     with dest.open("xb") as file:
         file.write(raw)
@@ -110,7 +151,7 @@ def stellar(base, evidence, roster):
                 registrationComparedInHeldOutDetectorSectors=True,approvalLimitsEstablished=False,fields=fields)
 
 
-def main(gh,output,archive=None):
+def main(gh,output,archive=None,cache=None,curl=None):
     warnings.filterwarnings("ignore",category=FITSFixedWarning)
     with tempfile.TemporaryDirectory(prefix="ztf-public-",dir=output.parent) as tmp:
         base=Path(tmp)
@@ -125,8 +166,13 @@ def main(gh,output,archive=None):
         original=load(base/"riferimenti.json",REFERENCE_PIN)
         jobs=list(downloaded_files(base,evidence,original))
         assert len(jobs)==16
+        def acquire(job):
+            relative = job[1].relative_to(base)
+            return science_job(*job, None if archive is None else archive/relative,
+                               None if cache is None else cache/relative,curl)
         with ThreadPoolExecutor(max_workers=2) as pool:
-            assets=list(pool.map(lambda v:science_job(*v, None if archive is None else archive/v[1].relative_to(base)),jobs))
+            futures = [pool.submit(acquire, job) for job in jobs]
+            assets = [future.result() for future in futures]
         comparison=stellar(base,evidence,roster)
         calculated=(json.dumps(comparison,separators=(",",":"),allow_nan=False)+"\n").encode()
         receipt=[]
@@ -163,8 +209,11 @@ def main(gh,output,archive=None):
 if __name__=="__main__":
     import argparse
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("gh", help="Path to GitHub CLI")
+    parser.add_argument("gh", help="Path to GitHub CLI, or - for the public REST API")
     parser.add_argument("output", type=Path)
-    parser.add_argument("--verified-archive", type=Path, help="Reuse local FITS after checking every public pin")
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument("--download-cache", type=Path, help="Cache verified downloads across retries")
+    source.add_argument("--verified-archive", type=Path, help="Reuse local FITS after checking every public pin")
+    parser.add_argument("--curl", help="Path to curl executable to try before urllib")
     args = parser.parse_args()
-    main(args.gh, args.output, args.verified_archive)
+    main(args.gh, args.output, args.verified_archive, args.download_cache, args.curl)
