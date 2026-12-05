@@ -11,3 +11,8 @@ Sono state verificate le impronte delle tabelle di pixel reali per gli IFU 22 e 
 Il segnale centrale già osservato nei grezzi persiste dopo la calibrazione di base, anche sul supporto di rivelatore comune. La misura riguarda conteggi prima della calibrazione di flusso e della sottrazione del cielo, su campi celesti diversi. Il contributo al cubo ESO e l'attribuzione al doppietto OH o a emissione della sorgente richiedono ancora i prodotti rigenerati e la verifica sulla griglia celeste. Due esecuzioni per l'IFU 22 hanno prodotto lo stesso rapporto con SHA-256 c35daefd7e89c0cd3b21ecc5f3ba7f04f52146bc2f765f315f3724c15852d6ad.
 
 [Confronto appaiato sulle pose grezze](../bkl046-30dor-a826-oh-cielo-lampada-scienza-20261204/README.md)
+## Supporto comune alle prime due pose
+
+La misura appaiata fra ciascuna posa e il cielo è estesa a un'intersezione unica dei campioni validi in cielo, posa 1 e posa 2. Ogni campione appartiene alla stessa banda in tutte e tre le tabelle. L'indice viene ricalcolato su questo insieme e l'effetto tra le pose si misura sulle differenze per slice. Per l'IFU 22 ci sono 44 slice comuni al centro, tutte positive rispetto al cielo in entrambe le pose. Le mediane sono +23,044 e +22,508 conteggi/s e la mediana delle differenze appaiate posa 2 meno posa 1 è +0,772 conteggi/s. Le due statistiche descrivono campioni, senza stimare un effetto causale o un residuo calibrato sul cubo.
+
+Il rapporto sintetico fissa le impronte delle singole misure e conserva separatamente la distribuzione per slice e le mediane per rivelatore. L'estensione ai rimanenti IFU è in elaborazione.

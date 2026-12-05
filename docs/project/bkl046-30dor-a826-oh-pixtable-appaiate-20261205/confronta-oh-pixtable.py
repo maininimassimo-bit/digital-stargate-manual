@@ -11,6 +11,7 @@ parser.add_argument("runtime",type=Path)
 parser.add_argument("report",type=Path)
 parser.add_argument("--ifu",type=int,choices=range(1,25),required=True)
 parser.add_argument("--poses",type=int,choices=range(1,5),nargs="+",required=True)
+parser.add_argument("--common",action="store_true")
 args=parser.parse_args()
 sys.path.insert(0,str(args.runtime))
 import numpy as np
@@ -91,6 +92,42 @@ def compare(sky,science):
     return {"matchedDetectorRows":int(ids.size),"jointGoodRows":int(valid.sum()),"centreOffsetsA":metrics}
 
 
+def compare_common(dataset):
+    identifiers=dataset[0][0]
+    for item in dataset[1:]:
+        identifiers=np.intersect1d(identifiers,item[0],assume_unique=True)
+    slc=identifiers&63
+    if np.any(((identifiers>>6)&31)!=args.ifu) or np.any(slc<1) or np.any(slc>48):
+        raise ValueError("Encoded detector coordinates do not match chosen IFU")
+    samples=[]
+    for ids,bands,_ in dataset:
+        indices=np.searchsorted(ids,identifiers)
+        samples.append([value[indices] for value in bands])
+    wave,flux,var,dq=(np.array(group) for group in zip(*samples,strict=True))
+    valid=(np.isfinite(wave)&np.isfinite(flux)&np.isfinite(var)&(var>=0)&(dq==0)).all(axis=0)
+    by_offset={}
+    for offset in (-8,0,8):
+        in_band=[((wave>=FEATURE+offset+low)&(wave<=FEATURE+offset+high)).all(axis=0)&valid
+                 for low,high in BANDS.values()]
+        rows=[]
+        for number in range(1,49):
+            mask=[(slc==number)&selected for selected in in_band]
+            counts=[int(part.sum()) for part in mask]
+            if min(counts)<8:
+                continue
+            blue,core,red=(np.median(flux[:,selected],axis=1) for selected in mask)
+            contrasts=core-.5*(blue+red)
+            rows.append({"slice":number,"bandCountsBlueCoreRed":counts,
+                         "skyCountPerSecond":float(contrasts[0]),
+                         "posesCountPerSecond":contrasts[1:].tolist(),
+                         "posesMinusSky":(contrasts[1:]-contrasts[0]).tolist()})
+        by_offset[str(offset)]={"slices":rows,"slicesCompared":len(rows),
+             "posesMinusSky":[stats(np.array([row["posesMinusSky"][i] for row in rows]))
+                             for i in range(len(dataset)-1)]}
+    return {"detectorRowsCommon":int(identifiers.size),"jointGoodRows":int(valid.sum()),
+            "centreOffsetsA":by_offset}
+
+
 root=args.project
 ifu=args.ifu
 leaf=f"PIXTABLE_SKY_0001-{ifu:02}.fits"
@@ -99,14 +136,19 @@ sky=read_input(root/f"BKL046-30Dor-A826-scibasic-24IFU-20261205/IFU-{ifu:02}",le
 science_root=root/"BKL046-30Dor-A826-scibasic-quattro-pose-20261205"
 branches=json.loads((science_root/"ingressi-statici.json").read_bytes())["orderedBranches"]
 results={}
-for pose in sorted(set(args.poses)):
+ordered_poses=sorted(set(args.poses))
+dataset=[sky]
+for pose in ordered_poses:
     leaf=f"PIXTABLE_OBJECT_0001-{ifu:02}.fits"
     raw=branches[pose-1]["identifier"]
     science=read_input(science_root/f"base-scientifica/posa-{pose:02}/IFU-{ifu:02}",leaf,ifu,raw)
     results[str(pose)]={"science":science[2],"paired":compare(sky,science)}
+    dataset.append(science)
 report={"ifu":ifu,"sky":sky[2],"featureCentreAirAngstrom":FEATURE,"results":results,
         "scope":"calibrated detector pixel samples before flux calibration, sky subtraction and drizzle",
         "registeredCelestialAperture":False,"scientificEquivalenceVerified":False}
+if args.common:
+    report["common"]={"orderedPoses":ordered_poses,"measurement":compare_common(dataset)}
 with args.report.open("x",encoding="utf-8",newline="\n") as out:
     json.dump(report,out,sort_keys=True,indent=2)
     out.write("\n")
