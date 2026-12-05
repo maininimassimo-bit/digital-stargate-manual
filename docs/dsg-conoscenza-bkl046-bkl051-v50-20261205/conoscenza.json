@@ -1,0 +1,188 @@
+{
+  "BKL046": {
+    "a826CalibrationProvenance": {
+      "geometryTableInterpretationFieldsMatch": true,
+      "historicalGeometryDigestMatched": false,
+      "official2014GeometryCopiesWithSameDataBlocks": 3,
+      "scibasicHistoricalBlockDigestsMatched": [
+        "MASTER_BIAS",
+        "MASTER_FLAT",
+        "TRACE_TABLE",
+        "TWILIGHT_CUBE",
+        "WAVECAL_TABLE"
+      ],
+      "scientificEquivalenceVerified": false,
+      "scipostHistoricalBlockDigestsMatched": [
+        "LSF_PROFILE",
+        "STD_RESPONSE",
+        "STD_TELLURIC"
+      ],
+      "scipostHistoricalCubeHeaders": 5,
+      "skyHistoricalDigestMatched": false,
+      "skyLsfMatchesOfficialKit": true
+    },
+    "a826IdealLsfProjection": {
+      "candidateMinusScienceRangePercentagePoints": [
+        -6.183315073309631,
+        9.090304381807524
+      ],
+      "maxAbsoluteScienceReweightingPercentagePoints": 2.220446049250313e-14,
+      "medianCandidateMinusSciencePercentagePoints": 0.04432385705577524,
+      "scienceMedianFraction": 0.4626626412653505,
+      "slices": 1152
+    },
+    "a826Sky": {
+      "converged": true,
+      "historicalLsfIdentityProved": false,
+      "ifuCount": 24,
+      "posesWithVerifiedInputs": 4,
+      "productsVerified": 5,
+      "scientificEquivalenceVerified": false
+    },
+    "gaiaXpy": {
+      "formalCovarianceRank": 92,
+      "ngslRatios": 36,
+      "ngslRatiosAboveFormalScaleInAllTestedConvolutions": 19,
+      "ngslReferenceUncertaintyPropagated": false,
+      "numericalMethods": [
+        "eigvalsh",
+        "svd"
+      ],
+      "publicRatioReplayExact": true,
+      "samples": 343,
+      "strictHistoricalRankReplay": false,
+      "syntheticReplaysExact": 2,
+      "systematicCovariancePresent": false
+    },
+    "marsDecamControls": {
+      "actualMgcOutcomeVerified": false,
+      "orderedControlCount": 2,
+      "planSha256": "51a346d4322520a77f3a1b817d71077914f68610396d025af1c7590fc68a6b34"
+    },
+    "publicOriginalsV571": {
+      "manifestObjectRecords": 26,
+      "total": 32,
+      "verified": 20
+    },
+    "scientificClosure": false,
+    "demcelsSignedResidualTransfer": {
+      "30DoradusDistinctGaiaStars": 29,
+      "30DoradusSharedGaiaStars": 15,
+      "30DoradusTileHeldOutImprovement": {
+        "LMC_c45_T09": 0.7118781664481465,
+        "LMC_c47_T08": 0.3934892015025739
+      },
+      "n11DistinctGaiaStars": 5,
+      "n11PositiveTileMeasurements": 8,
+      "n11SingleTileChoices": 8,
+      "n11ChoicesImprovingHeldOutError": 0,
+      "commonPhysicalPsfVerified": false,
+      "publicReplayReports": 4,
+      "publicReplayFits": 14,
+      "sourceArchiveNeededForReplay": false,
+      "stellarFormulaScope": {
+        "dorTileMeasurements": 44,
+        "n11TileMeasurements": 8,
+        "n11DistinctStars": 5,
+        "formulaImprovementTransfersAcrossFields": false
+      }
+    },
+    "a826EffectiveFourPoseVerifier": {
+      "historicalParametersPerExposure": 25,
+      "syntheticFixtureVerified": true,
+      "realArchiveComparedInThisEvidence": false
+    },
+    "smp27DifferentialKernel": {
+      "stisDetectorPositionAngleDeg": 173.612,
+      "stisObservedCrossDispersionFwhmArcsec": [
+        0.38145089841682434,
+        0.410171960261288
+      ],
+      "differentialKernelFwhmArcsecByTile": {
+        "LMC_c35_T16": [
+          1.08
+        ],
+        "LMC_c37_T05": [
+          0.89,
+          0.9
+        ]
+      },
+      "transferredKernelsWorsenCoreAndWings": true,
+      "measurementsFromOneObject": true,
+      "twoDimensionalPsfQualified": false
+    }
+  },
+  "BKL051": {
+    "candidateStageStorageObservation": {
+      "drive": "O:",
+      "estimateSatisfied": false,
+      "estimatedMinimumBytes": 3415130112,
+      "nativeScratchIncluded": false,
+      "observedFreeBytes": 3395330048
+    },
+    "canonicalAdmission": false,
+    "controlledProductionQualification": "PENDING",
+    "expiredQtWitnessRetained": true,
+    "historicalFlatPairs": 8,
+    "maxSpatialDarkAssignmentWidthPpm": 144.9326586203956,
+    "offlineCandidateRegressionCasesPassed": 16,
+    "qtTechnicalSubject": "3a8e3c275a9f63f0fbcda3f1952e90a6b3ccdd52ff916818edb814b871970fd3",
+    "qtWitnessSession": 2
+  },
+  "establishedScientificClosuresByTheseRecords": 0,
+  "evidence": [
+    {
+      "path": "docs/dsg-conoscenza-bkl046-bkl051-v49-20261205/conoscenza.json",
+      "gitBlob": "ceda2584eeeaa7f0f96dac620521ee4b81348190",
+      "length": 4956,
+      "sha256": "002c87052711921da5fef02b23efb6c2b5b66244a93ce6b3e9b963bc95c3017b"
+    },
+    {
+      "path": "docs/project/bkl046-matrice-chiusura-riscontri-v20-20261205/matrice.json",
+      "gitBlob": "eefde172c7427f1be1c5241a4903aa8268b59638",
+      "length": 111146,
+      "sha256": "8c3131584250fc32d5aa883eaf322dc72c90031875a27b0f89d6b1f14c0bc25b"
+    },
+    {
+      "path": "docs/project/bkl046-demcels-riproduzione-pubblica-v2-20261205/riscontro.json",
+      "gitBlob": "b0d0457aeece8890a2585b9d09c5b917b3d8c44d",
+      "length": 8485,
+      "sha256": "8b59001d13f55602456c8a96b60787802ea16822348dc93222a0ddbbbd0b94ad"
+    },
+    {
+      "path": "docs/project/bkl046-30dor-demcels-formula-residui-stellari-20261205/riscontro.json",
+      "gitBlob": "c20a96c6e7cacd6be66fc015ff3008cac056bfc8",
+      "length": 11712,
+      "sha256": "4843ae84e102b55816014b7541593ca303ad48ab2525cbd0a1f89e8b3cc12994"
+    },
+    {
+      "path": "docs/project/bkl046-n11-demcels-formula-residui-stellari-20261205/riscontro.json",
+      "gitBlob": "a6f27f42a213b615d9d832617c8076baed090001",
+      "length": 5134,
+      "sha256": "f4e2e2fd1015e91e44ea233c50835bf6d369ce90855dc33d3dd8fe3888916570"
+    },
+    {
+      "path": "docs/project/bkl046-smp27-demcels-asse-stis-20261205/riscontro.json",
+      "gitBlob": "5792445ccbe940e7f323b9c6cac46adb51b5df1d",
+      "length": 13810,
+      "sha256": "8987e8f34cea4cd5fa2ac65654efdd272122da5ed37ff8b647a8f18cde1608f8"
+    },
+    {
+      "path": "docs/project/bkl046-smp27-proiezione-stis-demcels-20261205/riscontro.json",
+      "gitBlob": "12012fd7f154d94f20003c774e485e3d5fe7f730",
+      "length": 157726,
+      "sha256": "b606373263027b9e57ec2983884dd75a41c797c52da37e6331b37052bbaa779f"
+    },
+    {
+      "path": "docs/project/bkl046-smp27-trasferimento-kernel-tessere-20261205/riscontro.json",
+      "gitBlob": "a8a9d95845d9567c377da0f6b3d07e440fe076d0",
+      "length": 12928,
+      "sha256": "484c0a5ad44f87523e7050e8a8c4e4a8d3b329ed3fe18b4948112abc67b32bd0"
+    }
+  ],
+  "inputHeadCommit": "f2fe67f35b8b9f89e47c81086237ffd9e091362c",
+  "openAxes": 25,
+  "openFamilies": 7,
+  "openOwnerCriteria": 19,
+  "schema": "DSG_BKL046_BKL051_PUBLIC_KNOWLEDGE_V50"
+}
