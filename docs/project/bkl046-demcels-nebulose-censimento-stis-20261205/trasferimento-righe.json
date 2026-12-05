@@ -1,0 +1,1068 @@
+{
+  "schema": "BKL046_SMP27_SMP30_WEIGHTED_KERNEL_TRANSFER_V1",
+  "pins": {
+    "smp27Inventory": "05f8dd7790f79df41aaf5c6c0e84ae4a15a27eeec76e8a09a07411d81a033db7",
+    "smp27Projection": "b606373263027b9e57ec2983884dd75a41c797c52da37e6331b37052bbaa779f",
+    "confronto.json": "e2ddfca672280170b96964f00bc2d5d6825e7dae28b13a5eb7f95cba08e7c70f",
+    "doppietto-verificato.json": "db4c0f011f32812df0969fd25ccc5e1c710a59a2e2eda38218ee11fcdb90fdbc",
+    "profili-stis.json": "192e9da2a7fdc15069ee8b684ce230c56b6f166aae9b1c09d8dabc68825651a0",
+    "righe-pesate.json": "47b153eb041ec57eba9635cc1280fc8c96589c23f4e6f84bb0bf85f28362cafa",
+    "estendi-griglia.py": "17d0dfe37ce223c632bc664786640ad27b3427c18606ab98fd431f50388daec6",
+    "misura-stis.py": "14441db64169e67a9246e20b346dc17cc1d5e2f7fb3cfc231a6c106a1e1fb50c",
+    "misura-doppietto.py": "31570978695b7b2794be00ad789b867c9f8cdbf34f163b1897a41ce828c9467d",
+    "pesa-righe.py": "1856de468687b8b6e1349adff478f8a70ce6f7d28d582d100f8de026407d3082"
+  },
+  "tile": "LMC_c35_T16",
+  "velocityScenarioKmS": 250,
+  "weights": [
+    1.0,
+    0.898954228649694,
+    0.9981591826015028
+  ],
+  "smp27LineCounts": [
+    {
+      "file": "o5bm30020_crj.fits",
+      "lineCountRates": [
+        170.38966313442262,
+        3.1837028956784073,
+        1.2905637854350351
+      ]
+    },
+    {
+      "file": "o5bm30diq_flt.fits",
+      "lineCountRates": [
+        170.54370972658475,
+        -0.041384034708177364,
+        -4.216018789011441
+      ]
+    }
+  ],
+  "filterOnlyWeights": true,
+  "measureAbsolutePsf": false,
+  "cases": [
+    {
+      "target": "SMP27",
+      "stisFile": "o5bm30020_crj.fits",
+      "mode": "HalphaOnly",
+      "halfProjectionWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.6,
+        "coreRmsFraction": 0.005679512009109644,
+        "wingRmsFraction": 0.030953743114438114,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.23,
+        "shiftArcsec": -0.6,
+        "coreRmsFraction": 0.023436175408875114,
+        "wingRmsFraction": 0.028955856194602628,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP27",
+      "stisFile": "o5bm30020_crj.fits",
+      "mode": "HalphaOnly",
+      "halfProjectionWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.6,
+        "coreRmsFraction": 0.005247533573754209,
+        "wingRmsFraction": 0.031071761636346118,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.23,
+        "shiftArcsec": -0.6,
+        "coreRmsFraction": 0.02325197925311417,
+        "wingRmsFraction": 0.029247110001339408,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP27",
+      "stisFile": "o5bm30020_crj.fits",
+      "mode": "HalphaOnly",
+      "halfProjectionWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.6,
+        "coreRmsFraction": 0.007334959937363644,
+        "wingRmsFraction": 0.03342436533415464,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.23,
+        "shiftArcsec": -0.6,
+        "coreRmsFraction": 0.02329839160693233,
+        "wingRmsFraction": 0.026730007379750037,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP27",
+      "stisFile": "o5bm30020_crj.fits",
+      "mode": "HalphaOnly",
+      "halfProjectionWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.6,
+        "coreRmsFraction": 0.006574433714766012,
+        "wingRmsFraction": 0.03373090326820124,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.23,
+        "shiftArcsec": -0.6,
+        "coreRmsFraction": 0.022994252292822183,
+        "wingRmsFraction": 0.027361219526091194,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP27",
+      "stisFile": "o5bm30diq_flt.fits",
+      "mode": "HalphaOnly",
+      "halfProjectionWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.07,
+        "shiftArcsec": -0.58,
+        "coreRmsFraction": 0.008627146845626998,
+        "wingRmsFraction": 0.02117829399386594,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.23,
+        "shiftArcsec": -0.58,
+        "coreRmsFraction": 0.02587457939688941,
+        "wingRmsFraction": 0.04698143205649265,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP27",
+      "stisFile": "o5bm30diq_flt.fits",
+      "mode": "HalphaOnly",
+      "halfProjectionWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.07,
+        "shiftArcsec": -0.58,
+        "coreRmsFraction": 0.008980605831373008,
+        "wingRmsFraction": 0.02160920947985668,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.23,
+        "shiftArcsec": -0.58,
+        "coreRmsFraction": 0.025913196059765442,
+        "wingRmsFraction": 0.04726287172641521,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP27",
+      "stisFile": "o5bm30diq_flt.fits",
+      "mode": "HalphaOnly",
+      "halfProjectionWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.07,
+        "shiftArcsec": -0.58,
+        "coreRmsFraction": 0.008574354035490115,
+        "wingRmsFraction": 0.023613367495496602,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.23,
+        "shiftArcsec": -0.58,
+        "coreRmsFraction": 0.025182503983298066,
+        "wingRmsFraction": 0.044711621525100456,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP27",
+      "stisFile": "o5bm30diq_flt.fits",
+      "mode": "HalphaOnly",
+      "halfProjectionWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.07,
+        "shiftArcsec": -0.58,
+        "coreRmsFraction": 0.008914461930729721,
+        "wingRmsFraction": 0.02434355364014797,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.23,
+        "shiftArcsec": -0.58,
+        "coreRmsFraction": 0.025227718455247187,
+        "wingRmsFraction": 0.0453192087721167,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP30",
+      "stisFile": "o5bm32020_crj.fits",
+      "mode": "HalphaOnly",
+      "halfProjectionWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.23,
+        "shiftArcsec": -0.36,
+        "coreRmsFraction": 0.003625180119729635,
+        "wingRmsFraction": 0.003672010404307078,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.36,
+        "coreRmsFraction": 0.011881612912440583,
+        "wingRmsFraction": 0.05580115336513237,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP30",
+      "stisFile": "o5bm32020_crj.fits",
+      "mode": "HalphaOnly",
+      "halfProjectionWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.23,
+        "shiftArcsec": -0.36,
+        "coreRmsFraction": 0.003628211197940993,
+        "wingRmsFraction": 0.0037607683758469294,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.36,
+        "coreRmsFraction": 0.011879363947862823,
+        "wingRmsFraction": 0.05581427468340719,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP30",
+      "stisFile": "o5bm32020_crj.fits",
+      "mode": "HalphaOnly",
+      "halfProjectionWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.23,
+        "shiftArcsec": -0.36,
+        "coreRmsFraction": 0.0032541192846446,
+        "wingRmsFraction": 0.004640111967649716,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.36,
+        "coreRmsFraction": 0.011867653862969667,
+        "wingRmsFraction": 0.057523887860825365,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP30",
+      "stisFile": "o5bm32020_crj.fits",
+      "mode": "HalphaOnly",
+      "halfProjectionWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.23,
+        "shiftArcsec": -0.36,
+        "coreRmsFraction": 0.0032530915948061723,
+        "wingRmsFraction": 0.0047534720550280515,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.36,
+        "coreRmsFraction": 0.011862748448264826,
+        "wingRmsFraction": 0.05754473231504191,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP30",
+      "stisFile": "o5bm32haq_flt.fits",
+      "mode": "HalphaOnly",
+      "halfProjectionWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.23,
+        "shiftArcsec": -0.52,
+        "coreRmsFraction": 0.006259641665063261,
+        "wingRmsFraction": 0.011660027220323324,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.07,
+        "shiftArcsec": -0.52,
+        "coreRmsFraction": 0.01348262698836729,
+        "wingRmsFraction": 0.051281587104559934,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP30",
+      "stisFile": "o5bm32haq_flt.fits",
+      "mode": "HalphaOnly",
+      "halfProjectionWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.23,
+        "shiftArcsec": -0.52,
+        "coreRmsFraction": 0.00612789529104905,
+        "wingRmsFraction": 0.0117345086235313,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.07,
+        "shiftArcsec": -0.52,
+        "coreRmsFraction": 0.013422091817634974,
+        "wingRmsFraction": 0.051298516286252524,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP30",
+      "stisFile": "o5bm32haq_flt.fits",
+      "mode": "HalphaOnly",
+      "halfProjectionWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.23,
+        "shiftArcsec": -0.52,
+        "coreRmsFraction": 0.006385964118985218,
+        "wingRmsFraction": 0.010164762965105646,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.07,
+        "shiftArcsec": -0.52,
+        "coreRmsFraction": 0.013655887928445489,
+        "wingRmsFraction": 0.053015287534212426,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP30",
+      "stisFile": "o5bm32haq_flt.fits",
+      "mode": "HalphaOnly",
+      "halfProjectionWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.23,
+        "shiftArcsec": -0.52,
+        "coreRmsFraction": 0.006191354235655407,
+        "wingRmsFraction": 0.010292369878112051,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.07,
+        "shiftArcsec": -0.52,
+        "coreRmsFraction": 0.013566244544713509,
+        "wingRmsFraction": 0.0530414023355602,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP27",
+      "stisFile": "o5bm30020_crj.fits",
+      "mode": "filter_air",
+      "halfProjectionWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.6,
+        "coreRmsFraction": 0.005171205200249268,
+        "wingRmsFraction": 0.03713862834400622,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.11,
+        "shiftArcsec": -0.6,
+        "coreRmsFraction": 0.006109379496426966,
+        "wingRmsFraction": 0.029297219165798836,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP27",
+      "stisFile": "o5bm30020_crj.fits",
+      "mode": "filter_air",
+      "halfProjectionWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.6,
+        "coreRmsFraction": 0.005600904903180893,
+        "wingRmsFraction": 0.0373500211211569,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.11,
+        "shiftArcsec": -0.6,
+        "coreRmsFraction": 0.006452304213856141,
+        "wingRmsFraction": 0.029606217515127216,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP27",
+      "stisFile": "o5bm30020_crj.fits",
+      "mode": "filter_air",
+      "halfProjectionWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.6,
+        "coreRmsFraction": 0.00458993278988248,
+        "wingRmsFraction": 0.039546128871221706,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.11,
+        "shiftArcsec": -0.6,
+        "coreRmsFraction": 0.005229756702810012,
+        "wingRmsFraction": 0.03171111137512805,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP27",
+      "stisFile": "o5bm30020_crj.fits",
+      "mode": "filter_air",
+      "halfProjectionWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.6,
+        "coreRmsFraction": 0.004940936461989785,
+        "wingRmsFraction": 0.03998906213216208,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.11,
+        "shiftArcsec": -0.6,
+        "coreRmsFraction": 0.005500861795440959,
+        "wingRmsFraction": 0.032281783803320016,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP27",
+      "stisFile": "o5bm30diq_flt.fits",
+      "mode": "filter_air",
+      "halfProjectionWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.58,
+        "coreRmsFraction": 0.01615132726652484,
+        "wingRmsFraction": 0.03087116358047282,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.11,
+        "shiftArcsec": -0.58,
+        "coreRmsFraction": 0.0165017312530312,
+        "wingRmsFraction": 0.023816534631011223,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP27",
+      "stisFile": "o5bm30diq_flt.fits",
+      "mode": "filter_air",
+      "halfProjectionWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.58,
+        "coreRmsFraction": 0.016777547033496352,
+        "wingRmsFraction": 0.031407051833747486,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.11,
+        "shiftArcsec": -0.58,
+        "coreRmsFraction": 0.01710734656063223,
+        "wingRmsFraction": 0.02455761526775187,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP27",
+      "stisFile": "o5bm30diq_flt.fits",
+      "mode": "filter_air",
+      "halfProjectionWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.58,
+        "coreRmsFraction": 0.014721850567100271,
+        "wingRmsFraction": 0.03315434686818414,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.13,
+        "shiftArcsec": -0.58,
+        "coreRmsFraction": 0.015884968900258523,
+        "wingRmsFraction": 0.019628347787040746,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP27",
+      "stisFile": "o5bm30diq_flt.fits",
+      "mode": "filter_air",
+      "halfProjectionWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.58,
+        "coreRmsFraction": 0.0156526112191867,
+        "wingRmsFraction": 0.034044974742395,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.13,
+        "shiftArcsec": -0.58,
+        "coreRmsFraction": 0.016731216925149506,
+        "wingRmsFraction": 0.021192708005854613,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.6499999999999999,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP30",
+      "stisFile": "o5bm32020_crj.fits",
+      "mode": "filter_air",
+      "halfProjectionWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.11,
+        "shiftArcsec": -0.04,
+        "coreRmsFraction": 0.007377774550612156,
+        "wingRmsFraction": 0.01776539815124276,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.04,
+        "coreRmsFraction": 0.00757500006179401,
+        "wingRmsFraction": 0.02488622298639881,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP30",
+      "stisFile": "o5bm32020_crj.fits",
+      "mode": "filter_air",
+      "halfProjectionWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.11,
+        "shiftArcsec": -0.04,
+        "coreRmsFraction": 0.007532475444148911,
+        "wingRmsFraction": 0.0178299119951938,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.04,
+        "coreRmsFraction": 0.007724358853125762,
+        "wingRmsFraction": 0.02493337695782446,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP30",
+      "stisFile": "o5bm32020_crj.fits",
+      "mode": "filter_air",
+      "halfProjectionWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.11,
+        "shiftArcsec": -0.04,
+        "coreRmsFraction": 0.007194047164884425,
+        "wingRmsFraction": 0.019518007408973904,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.04,
+        "coreRmsFraction": 0.007424147475523871,
+        "wingRmsFraction": 0.026641500790230185,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP30",
+      "stisFile": "o5bm32020_crj.fits",
+      "mode": "filter_air",
+      "halfProjectionWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.11,
+        "shiftArcsec": -0.04,
+        "coreRmsFraction": 0.0074245365243178745,
+        "wingRmsFraction": 0.01960893089544212,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.04,
+        "coreRmsFraction": 0.0076456449304745915,
+        "wingRmsFraction": 0.026709999682388314,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP30",
+      "stisFile": "o5bm32haq_flt.fits",
+      "mode": "filter_air",
+      "halfProjectionWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.11,
+        "shiftArcsec": -0.04,
+        "coreRmsFraction": 0.001298145077297732,
+        "wingRmsFraction": 0.01492844785160408,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.04,
+        "coreRmsFraction": 0.002152041658938132,
+        "wingRmsFraction": 0.022048070463899446,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP30",
+      "stisFile": "o5bm32haq_flt.fits",
+      "mode": "filter_air",
+      "halfProjectionWidthArcsec": 2.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.11,
+        "shiftArcsec": -0.04,
+        "coreRmsFraction": 0.0013602489174490543,
+        "wingRmsFraction": 0.014949662104869988,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.04,
+        "coreRmsFraction": 0.002187701294173663,
+        "wingRmsFraction": 0.02206263848233845,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP30",
+      "stisFile": "o5bm32haq_flt.fits",
+      "mode": "filter_air",
+      "halfProjectionWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        3.0,
+        5.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.13,
+        "shiftArcsec": -0.04,
+        "coreRmsFraction": 0.0012427788418828169,
+        "wingRmsFraction": 0.009901350895943328,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.04,
+        "coreRmsFraction": 0.0022336764672418637,
+        "wingRmsFraction": 0.02381309777743384,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      }
+    },
+    {
+      "target": "SMP30",
+      "stisFile": "o5bm32haq_flt.fits",
+      "mode": "filter_air",
+      "halfProjectionWidthArcsec": 3.0,
+      "backgroundRingArcsec": [
+        4.0,
+        6.0
+      ],
+      "local": {
+        "status": "FIT",
+        "widthArcsec": 1.13,
+        "shiftArcsec": -0.04,
+        "coreRmsFraction": 0.0013303318600926906,
+        "wingRmsFraction": 0.009957790370137134,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      },
+      "fromOtherObject": {
+        "status": "FIT",
+        "widthArcsec": 1.09,
+        "shiftArcsec": -0.04,
+        "coreRmsFraction": 0.0022762007991320543,
+        "wingRmsFraction": 0.023836145951165892,
+        "widthAtSearchBoundary": false,
+        "shiftAtSearchBoundary": false,
+        "observedPeakArcsec": -0.2999999999999998,
+        "fullWingRangeSampled": true
+      }
+    }
+  ]
+}
