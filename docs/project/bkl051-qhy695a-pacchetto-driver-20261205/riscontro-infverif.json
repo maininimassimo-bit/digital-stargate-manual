@@ -1,0 +1,51 @@
+{
+  "schema": "BKL051_QHY695A_INFVERIF_V1",
+  "wdkVersion": "10.0.26100.6584",
+  "targetBuild": 26300,
+  "toolSha256": "859e311fc5fcdbc041750e50f3673258cbf90f46dbb170c27d7f9fc4f2afdf3a",
+  "infSha256": "61ceec8e5d431505f88ba9d51530008ce4e136750efe760ec8cf1a99bd3779bd",
+  "infVerif": [
+    {
+      "mode": "/h",
+      "exit": 0,
+      "output": [
+        "WARNING(2083) in QHYCameras.inf, line 62: Section [qhyccd_1st_install] not referenced or used.",
+        "WARNING(2083) in QHYCameras.inf, line 65: Section [qhyccd_2nd_install] not referenced or used.",
+        "WARNING(2083) in QHYCameras.inf, line 68: Section [qhyccd_1st_copyfiles] not referenced or used.",
+        "WARNING(2083) in QHYCameras.inf, line 71: Section [qhyccd_2nd_copyfiles] not referenced or used.",
+        "WARNING(2083) in QHYCameras.inf, line 80: Section [deldriverfiles] not referenced or used.",
+        "WARNING(2083) in QHYCameras.inf, line 84: Section [defaultuninstall] not referenced or used.",
+        "WARNING(2083) in QHYCameras.inf, line 569: Section [qhyccd_1st.install.ntx86.services] not referenced or used.",
+        "WARNING(2083) in QHYCameras.inf, line 573: Section [qhyccd_2nd.install.ntx86.services] not referenced or used.",
+        "WARNING(2083) in QHYCameras.inf, line 597: Section [qhyccd_1st.install.ntamd64.services] not referenced or used.",
+        "WARNING(2083) in QHYCameras.inf, line 601: Section [qhyccd_2nd.install.ntamd64.services] not referenced or used."
+      ]
+    },
+    {
+      "mode": "/w",
+      "exit": 1627,
+      "output": [
+        "ERROR(1322) in QHYCameras.inf, line 56: Destination file path 'C:\\Windows\\System32\\drivers' for file 'QHYCameras_FW.sys' is not isolated to DIRID 13.",
+        "ERROR(1322) in QHYCameras.inf, line 59: Destination file path 'C:\\Windows\\System32\\drivers' for file 'QHYCameras_IO.sys' is not isolated to DIRID 13.",
+        "WARNING(2083) in QHYCameras.inf, line 62: Section [qhyccd_1st_install] not referenced or used.",
+        "WARNING(2083) in QHYCameras.inf, line 65: Section [qhyccd_2nd_install] not referenced or used.",
+        "WARNING(2083) in QHYCameras.inf, line 68: Section [qhyccd_1st_copyfiles] not referenced or used.",
+        "WARNING(2083) in QHYCameras.inf, line 71: Section [qhyccd_2nd_copyfiles] not referenced or used.",
+        "WARNING(2083) in QHYCameras.inf, line 80: Section [deldriverfiles] not referenced or used.",
+        "WARNING(2083) in QHYCameras.inf, line 84: Section [defaultuninstall] not referenced or used.",
+        "WARNING(2083) in QHYCameras.inf, line 569: Section [qhyccd_1st.install.ntx86.services] not referenced or used.",
+        "WARNING(2083) in QHYCameras.inf, line 573: Section [qhyccd_2nd.install.ntx86.services] not referenced or used.",
+        "WARNING(2083) in QHYCameras.inf, line 597: Section [qhyccd_1st.install.ntamd64.services] not referenced or used.",
+        "WARNING(2083) in QHYCameras.inf, line 601: Section [qhyccd_2nd.install.ntamd64.services] not referenced or used."
+      ]
+    }
+  ],
+  "coInstaller": {
+    "registrationsOnAmd64": 2,
+    "copyDirectiveCommented": true,
+    "embeddedSignature": "Valid",
+    "alreadyInSystem32": false,
+    "inCameraCatalog": false
+  },
+  "installed": false
+}
