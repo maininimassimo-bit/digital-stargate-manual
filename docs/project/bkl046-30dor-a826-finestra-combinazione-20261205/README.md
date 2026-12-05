@@ -53,3 +53,8 @@ Il collaudo ha riletto sette membri dell'immagine, verificato la sintassi Bash e
 Il launcher Windows verifica che le quattro finestre della consegna derivino dalle quattro tabelle attese e rilegge le impronte del TAR e della ISO NoCloud. In modalità di ispezione non crea dischi, directory di lavoro o processi QEMU. Il ramo di esecuzione verifica inoltre lo spazio, il margine di memoria, il binario QEMU e la catena del disco Debian di riferimento. Usa un overlay nuovo, un ingresso in sola lettura e nessuna interfaccia di rete.
 
 L'ispezione del pacchetto di prova è riuscita. Una ricevuta di riferimento modificata, una ISO alterata e un TAR troncato sono stati respinti. L'avvio effettivo del guest rimane da eseguire sulle pose A826 rigenerate.
+## Effetto dell'esclusione di una posa sul residuo OH
+
+Il confronto usa gli stessi pixel celesti validi nei cinque cubi rigenerati e nel riferimento ESO. Per ciascuna esclusione riporta anche il supporto appaiato e i pixel persi rispetto alla combinazione completa. Su ciascuna delle due coppie di canali laterali misura il cambiamento di contrasto e la variazione del residuo assoluto rispetto a ESO. Un residuo assoluto più piccolo significa un accordo migliore nel campione comune. Le misure sono descrittive e non stimano una significatività o un effetto causale.
+
+Nel collaudo con perturbazioni note sul ritaglio ESO, le mediane misurate sono state −7, +7, 0 e 0. La perdita di uno spaxel in un caso ha ridotto il supporto comune da 25 a 24; il file modificato dopo la ricevuta è stato respinto. L'attribuzione sui dati A826 rigenerati resta aperta.
