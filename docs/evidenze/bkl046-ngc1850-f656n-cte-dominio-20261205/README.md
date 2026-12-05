@@ -1,0 +1,7 @@
+# NGC 1850 · Dominio empirico CTE nella posa F656N del 2010
+
+Il controllo ripete le aperture da tre pixel delle 23 stelle comuni alla posa FLT del 2010 e alla posa di riferimento del 2015. Rilegge il dark CRDS nominato nell'header, estrae lo stesso ritaglio UVIS2 e riaggiunge la sua corrente integrata in 158,723295 secondi al fondo FLT. L'header indica assenza di post-flash. Il fondo locale è stimato nell'anello valido da 7 a 10 pixel.
+
+Il fondo FLT più dark ha mediana −1,007 e intervallo da −2,154 a +1,334 elettroni per pixel. I valori negativi riguardano il livello residuo dopo calibrazione e non rappresentano un fondo fisico negativo. Solo una delle 23 aperture ricade in una fascia di fondo delle tabelle pubblicate. I flussi in apertura con mappa d'area applicata vanno da circa 296 a 18.986 elettroni. Le due repliche coincidono byte per byte.
+
+Le tabelle 6 e 7 sono stimate in F502N e richiedono il fondo totale. Per questa posa F656N resta da stabilire il livello fisico del fondo, incluso il contributo della calibrazione del bias, prima di usare i coefficienti come analisi di sensibilità. Non è stato applicato alcun moltiplicatore CTE. [STScI · WFC3 ISR 2024-04](https://www.stsci.edu/files/live/sites/www/files/home/hst/instrumentation/wfc3/documentation/instrument-science-reports-isrs/_documents/2024/WFC3-ISR-2024-04.pdf) · [Dark CRDS nominato nel FITS](https://hst-crds.stsci.edu/unchecked_get/references/hst/55515589i_drk.fits)
