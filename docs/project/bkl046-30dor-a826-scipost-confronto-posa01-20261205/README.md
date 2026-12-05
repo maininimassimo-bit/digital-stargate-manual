@@ -1,0 +1,7 @@
+# Confronto della prima posa A826 sui cinque canali OH
+
+La posa MUSE.2014-08-19T09:10:05.503 ha un ritaglio storico ESO identificato da PROV1 e ARCFILE. Lo script confronta il cubo della posa rigenerata con quel ritaglio. La griglia celeste è quella già fissata dal cubo combinato. Il confronto richiede coppie spettrali dirette entro 0,01 Å e misura il supporto comune, le differenze DATA e STAT e il contrasto alle due distanze laterali già usate per A826. Il calcolo della varianza usa i termini diagonali del ricampionamento e non include la covarianza tra spaxel o canali.
+
+Il collaudo su dati storici trova 14 spaxel validi comuni sui 25 del bersaglio e una differenza mediana di contrasto pari a zero. La perturbazione sintetica di sette unità nel canale centrale produce una differenza mediana pari a sette. Uno spostamento spettrale di 0,1 Å e una mancata corrispondenza dell'impronta del cubo interrompono il confronto. Due esecuzioni del controllo storico producono JSON identici.
+
+Il candidato scientifico deve provenire dalla rilettura archivistica della prima posa con 24 IFU. Il collaudo qui documentato non contiene quella posa rigenerata. La combinazione finale delle quattro pose e la verifica scientifica restano aperte.
