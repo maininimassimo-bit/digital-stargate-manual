@@ -1,5 +1,6 @@
 """Check the A826 five-case bundle with miniature native-coordinate inputs."""
 from hashlib import sha256
+from io import BytesIO
 import json
 from pathlib import Path
 import subprocess
@@ -88,10 +89,59 @@ with tempfile.TemporaryDirectory(prefix="collaudo-combine-pack-",dir=work) as ba
     negative=subprocess.run(wrong,capture_output=True,text=True)
     if negative.returncode==0 or bad.exists() or "binding.json: frozen digest differs" not in negative.stderr:
         raise ValueError("Wrong binding digest was not rejected")
+    ingest=work/"ricevi-ingressi-combinazione.py"
+    source_receipt=target/"consegna-combinazione.json"
+
+    def receive(label, path, source, error=None):
+        stage=tmp/label
+        argv=[sys.executable,"-I","-S","-B",str(ingest),str(path),h(path.read_bytes()),
+              str(source),str(stage)]
+        action=subprocess.run(argv,capture_output=True,text=True)
+        if error is not None:
+            if action.returncode==0 or stage.exists() or error not in action.stderr:
+                raise ValueError(f"{label} unexpectedly passed: {action.stderr}")
+            return {"rejectedBeforePublication":True}
+        if action.returncode:
+            raise RuntimeError(action.stderr)
+        proof=json.loads((stage/"ricezione-combinazione.json").read_bytes())
+        if proof["verifiedMembers"]!=14 or proof["cases"]!=cases:
+            raise ValueError("Guest receipt does not bind complete five-case delivery")
+        return {"verified":proof["verifiedMembers"]}
+
+    ingress_cases={"valid":receive("read-verified",source_receipt,archive)}
+    payload=archive.read_bytes()
+    broken=tmp/"archive-broken.tar"
+    broken.write_bytes(payload[:1024]+bytes([payload[1024]^1])+payload[1025:])
+    ingress_cases["archiveHash"]=receive("read-broken",source_receipt,broken,"Shipment archive digest differs")
+
+    def rewrite(name, replace=False, duplicate=False):
+        changed=tmp/f"{name}.tar"
+        copied=json.loads(source_receipt.read_bytes())
+        with tarfile.open(changed,"w") as out:
+            for leaf in sorted(required):
+                content=(target/leaf).read_bytes()
+                if leaf=="without1.sof" and replace:
+                    content=content.replace(b"pose-03.fits",b"pose-01.fits")
+                    copied["cases"]["without1"]["sha256"]=h(content)
+                member=tarfile.TarInfo(leaf)
+                member.size=len(content)
+                out.addfile(member,BytesIO(content))
+                if leaf=="all.sof" and duplicate:
+                    out.addfile(member,BytesIO(content))
+        copied["archive"]["sha256"]=h(changed.read_bytes())
+        copied["archive"]["bytes"]=changed.stat().st_size
+        proof=tmp/f"{name}.json"
+        proof.write_bytes(json.dumps(copied).encode())
+        return proof,changed
+
+    proof,extra=rewrite("duplicate",duplicate=True)
+    ingress_cases["duplicate"]=receive("read-duplicate",proof,extra,"duplicate or non-regular")
+    proof,exchanged=rewrite("switched",replace=True)
+    ingress_cases["alteredSof"]=receive("read-switched",proof,exchanged,"SOF sequence differs")
 report={"scope":"four small synthetic reduced tables on the frozen ESO output grid",
         "cases":cases,"bundleMembersChecked":len(required),"selectedWavelengthsAngstrom":selected.tolist(),
-        "badBindingRejectedBeforeOutput":True,"executedScience":False}
-with (work/"collaudo-pacchetto-combinazione.json").open("x",encoding="utf-8",newline="\n") as out:
+        "badBindingRejectedBeforeOutput":True,"receiveCases":ingress_cases,"executedScience":False}
+with (work/"collaudo-ricezione-combinazione.json").open("x",encoding="utf-8",newline="\n") as out:
     json.dump(report,out,sort_keys=True,indent=2)
     out.write("\n")
 print(json.dumps(report))

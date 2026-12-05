@@ -25,3 +25,8 @@ Il collaudo usa ricevute e FITS simulati con posizioni e tempi letti dai grezzi 
 Il preparatore applica una finestra con margine di 3,125 Å ai cinque canali centrali. Registra le impronte delle quattro finestre e della griglia di uscita. Scrive cinque SOF con gli ingressi nell'ordine storico, uno per il lotto intero e quattro a esclusione singola. Ogni SOF usa lo stesso OUTPUT_WCS. La ricevuta fissa le opzioni candidate già ricavate dal log, inclusi peso per EXPTIME, drizzle a 0,6 e reiezione mediana a 10 sigma.
 
 Il collaudo ha riletto tutti i 14 membri del TAR e confermato il ritaglio sui quattro piccoli ingressi sintetici. Una dichiarazione con impronta errata è stata respinta prima di creare il pacchetto. Restano da eseguire le cinque ricette sulle tabelle A826 rigenerate e da confrontare le uscite con il ritaglio ESO.
+## Rilettura del pacchetto di combinazione
+
+Il lettore verifica l'impronta della ricevuta, l'intero TAR, i 14 membri previsti e il contenuto dei cinque SOF. Controlla che l'uscita grigliata sia la stessa e conserva l'ordine delle tabelle. I file vengono preparati in un'area di lavoro che diventa la destinazione soltanto dopo tutte le verifiche.
+
+La prova sulle quattro tabelle di collaudo ha confermato tutti i membri. Il lettore ha respinto una modifica al TAR, un nome duplicato e un SOF con una posa scambiata anche quando le impronte del TAR e del SOF erano state aggiornate. Il test copre la consegna dal lato ricevente sul sistema attuale. Le cinque ricette scientifiche restano da eseguire nel guest con le tabelle rigenerate.
