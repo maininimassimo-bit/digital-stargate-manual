@@ -43,3 +43,8 @@ Il collaudo con processi simulati ha verificato l'ordine completo. Nei casi di u
 Il lettore richiede tutti e cinque i marcatori di completamento nell'ordine previsto, il trasferimento integrale e le ricevute legate alla consegna e all'impronta del modulo. Controlla l'inventario dei 27 membri, gli hash dei tre FITS di ogni caso e le intestazioni FITS. Avvia il confronto dei cinque cubi sulla stessa finestra ESO prima di promuovere la directory di archivio.
 
 Il collaudo ha usato il ritaglio ESO come cubo in un TAR di prova, con altri prodotti e marcatori simulati. Ha confrontato i cinque casi con differenza zero sui 25 spaxel del bersaglio. Un'impronta del trasferimento difforme e l'assenza del marcatore di un caso sono state respinte prima della pubblicazione su disco. La prova non include prodotti rigenerati dal guest.
+## Avvio isolato e trasferimento dal guest
+
+L'immagine NoCloud lega la ricevuta, l'impronta del pacchetto e i componenti che verificano, eseguono e trasferiscono i risultati. Il bootstrap richiede tre dispositivi distinti, con sorgente in sola lettura, disco di lavoro da 12 GiB e disco di uscita da 8 GiB. La consegna in ingresso resta su un dispositivo separato dal boot. Dopo le cinque combinazioni, il bootstrap scrive i 27 file di risultato e pubblica il marcatore terminale insieme alla dimensione e all'impronta del TAR.
+
+Il collaudo ha riletto sette membri dell'immagine, verificato la sintassi Bash e respinto una ricevuta con impronta difforme, una libreria ISO alterata e una modifica al TAR. La prova non include l'avvio del guest o dati MUSE rigenerati.
