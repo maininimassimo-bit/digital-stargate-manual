@@ -1,0 +1,19 @@
+{
+  "schema": "BKL046_IGAPS_HELD_OUT_FIELD_MARGINAL_TRANSFER_V1",
+  "referenceArchiveSha256": "041554004f929f6433bdcf37319326b3d1f3ce686a572e14cfe5578e49a8884e",
+  "referenceMeasurementsSha256": "e22f7e205b93737077ae4947bf13ef7bf8688a98616cd4b5ccbc4d056e7f4266",
+  "estimatorSha256": "65a5b3869459a077df7fa018631ab278e5350754ba083317e09eabbcddfd195d",
+  "sources": {
+    "2003": {"sha256":"45354b36f6dd99c50055d55405f54b29dfb3dc43dd382d382673088f97122fcf",
+             "fields":{"0023":[375604,375607],"1636":[378675,378678],"2881":[381567,381570],"7192":[379057,379060]}},
+    "2013": {"sha256":"24d8502865c24f5cf8c23490036ca9837a323fcb7255999b77481e8cdd5d5402",
+             "fields":{"2127":[1019533,1019536],"3079":[1022084,1022087],"7299":[1010259,1010262],"7585":[1019406,1019409]}}
+  },
+  "sides": [1,3,7],
+  "minimumTrainingTiles": 8,
+  "primarySides": [3,7],
+  "cohorts": ["referenceSameYear","referenceOtherYear","localCcdDisjoint"],
+  "quantities": ["sum","difference"],
+  "protocol": "Use the frozen paired estimators from v231. Fit marginal variances and normalized covariance on only the indicated training. Preserve all pre-existing accepted tiles, masks and selection records. Local training excludes both the reference and partner CCD of every scored group. Report per-field median absolute relative errors. Count both-improve, difference-only, sum-only, neither and ties across fields. A field without local support remains explicitly unscored for that model.",
+  "limits": "Eight acquired exposure pairs disjoint from 0834, reused from existing analyses. No new observations, no paired-tile independence assumption, no criterion based on the sign of a difference alone, no native run. Reference and target masking protocols differ."
+}

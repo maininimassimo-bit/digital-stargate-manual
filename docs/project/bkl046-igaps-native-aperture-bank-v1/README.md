@@ -1,0 +1,7 @@
+# BKL-046 — Banco per il ricalcolo nativo delle aperture IGAPS
+
+Ho estratto i campioni delle due pose per ciascuna delle 562 stelle già valutate nel confronto fotometrico del 2003. Il replay ha riprodotto il file fotometrico originale byte per byte. Il banco conserva i 49 pixel dell'apertura e i 248 dell'anello di fondo per ogni posa. Le somme attese sono conservate in un file di verifica separato dal manifest del calcolo.
+
+Il calcolo sfrutta la simmetria dell'apertura e dell'anello. L'integrale del piano stimato sull'apertura coincide con l'area dell'apertura moltiplicata per la media dell'anello. La somma compensata JavaScript ha riprodotto tutte le 1.124 somme archiviate. Lo scarto assoluto massimo è 1,46 × 10⁻¹¹ nelle unità di flusso archiviate. Il collaudo ha respinto un secondo uso dello stesso contesto, l'impronta di un campione alterato, un valore non finito e una forma errata.
+
+L'esecuzione del collaudo è avvenuta in Node. Il banco usa campioni già proiettati sulla griglia di riferimento e verifica il calcolo dell'apertura. Il ricampionamento WCS e l'I/O PJSR restano fuori da questo collaudo. Il kernel aspetta un adattatore di custodia che verifichi ogni caso e sigilli gli esiti. Per l'esecuzione PixInsight servono l'adattatore qualificato, la revisione di questo perimetro esatto e l'ammissione R4. L'operazione è distinta dalla candidata di controllo bilineare. NOISE_FLUX/3 resta aperto.

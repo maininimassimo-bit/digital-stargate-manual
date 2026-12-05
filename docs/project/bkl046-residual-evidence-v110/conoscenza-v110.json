@@ -1,0 +1,75 @@
+{
+  "axis": "NOISE_FLUX/3",
+  "baseDeliverySha256": "65511eaafd15af1ea7c7f07cdd90d7947d622b6d6f88b31f022e9ac2399c4c0d",
+  "baseVersion": "1.171",
+  "finalKnowledgeAccepted": false,
+  "findings": {
+    "detector2": [
+      {
+        "ccd": 2,
+        "field": "0023",
+        "medianSignedFractionalDifference": -0.05194174813738855,
+        "n": 11,
+        "within": {
+          "1": 0,
+          "2": 6,
+          "3": 11
+        }
+      },
+      {
+        "ccd": 2,
+        "field": "1636",
+        "medianSignedFractionalDifference": -0.026623432386084056,
+        "n": 32,
+        "within": {
+          "1": 16,
+          "2": 32,
+          "3": 32
+        }
+      },
+      {
+        "ccd": 2,
+        "field": "2881",
+        "medianSignedFractionalDifference": -0.029261139753422465,
+        "n": 33,
+        "within": {
+          "1": 15,
+          "2": 33,
+          "3": 33
+        }
+      },
+      {
+        "ccd": 2,
+        "field": "7192",
+        "medianSignedFractionalDifference": -0.006217747022761776,
+        "n": 30,
+        "within": {
+          "1": 25,
+          "2": 30,
+          "3": 30
+        }
+      }
+    ],
+    "pairWeightedTwoSigma": {
+      "descriptiveResampledRange95": [
+        0.94471596318629,
+        0.9719565217391304
+      ],
+      "meanByPair": 0.957982981593145,
+      "orderedResamples": 256,
+      "pairRange": [
+        0.9416058394160584,
+        0.98
+      ]
+    },
+    "trainingSensitivityTwoSigma": [
+      530,
+      540
+    ]
+  },
+  "parentSha256": "8e60c9df6e0b7c0585440cc35d199dde219cb1ffd30d375db57ab0da60d02f22",
+  "reportSha256": "d2f54c5317bc5d7f861a0e7df7d08fa947de8bfd4578e52563f0fb9376ce1a80",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V110",
+  "scientificClosures": 0,
+  "scope": "Descriptive pilot with four existing target pairs and no further training."
+}

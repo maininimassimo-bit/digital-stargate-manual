@@ -1,0 +1,7 @@
+SELECT source_id, ra, dec, pmra, pmdec, 2016.0 AS ref_epoch, phot_g_mean_mag, ruwe
+FROM gaia.dr3lite
+WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 201.6928333333, -47.4790555556, 0.065))
+AND phot_g_mean_mag <= 21.5
+ORDER BY source_id
+
+

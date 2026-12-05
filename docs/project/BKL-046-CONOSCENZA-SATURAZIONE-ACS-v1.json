@@ -1,0 +1,212 @@
+{
+  "criteria": {
+    "SATURATION_BLEND/1": {
+      "evidence": [
+        "gain2"
+      ],
+      "limit": "G191B2B integrated F606W supports retaining the recorded full-well pixels in these aperture tests. Photon redistribution, ADC loss and native behavior remain to be verified.",
+      "state": "OPEN"
+    },
+    "SATURATION_BLEND/3": {
+      "evidence": [
+        "gain2",
+        "color"
+      ],
+      "limit": "The specific F606W/F660N ratio agrees within 1% with the approximate CALSPEC prediction when recorded full-well pixels are retained. The result is not a general inter-band or CFA reconstruction test.",
+      "state": "OPEN"
+    },
+    "SATURATION_BLEND/4": {
+      "evidence": [
+        "alignment",
+        "coverage"
+      ],
+      "limit": "The crossed FLT/FLC radius-10 aperture fails the frozen 97% common support in both long exposures even when subpixel flux is close. Independent guides with adequate support and admitted native validation remain necessary.",
+      "state": "OPEN"
+    }
+  },
+  "evidence": {
+    "alignment": {
+      "archive": "BKL046-ACS17656-ricomposizione-CTE-v1.zip",
+      "archiveSha256": "8b2ab8a0fcd2686c0934ff494f9c6541ac4d69d41e2c2c1d53bff21b120cbd44",
+      "byteIdenticalReplay": true,
+      "publishedFiles": [
+        {
+          "bytes": 7242,
+          "member": "misura.py",
+          "sha256": "243af12e32ad61bec3642b2d56c2542151f901504eaba72df203ba4e6d45f349"
+        },
+        {
+          "bytes": 1441,
+          "member": "protocollo.json",
+          "sha256": "1906a7c2ba7001019f06a55451d50f84466864a1b2ee275d4b63e9c1a3db70c2"
+        },
+        {
+          "bytes": 2044,
+          "member": "README.md",
+          "sha256": "6cd23d01281e69e912930f8a4a16fb319072807757b3621dffd3b2eceb77d02d"
+        },
+        {
+          "bytes": 31832,
+          "member": "riscontro-1.json",
+          "sha256": "37cfde35fe8d47f8c40a3bbe508fb6de81f32020960d24ce624ed4cb3ea4d5a8"
+        }
+      ],
+      "reportMember": "riscontro-1.json",
+      "reportSha256": "37cfde35fe8d47f8c40a3bbe508fb6de81f32020960d24ce624ed4cb3ea4d5a8",
+      "summary": {
+        "matchedPixels": [
+          294,
+          296
+        ],
+        "qualified": 0
+      }
+    },
+    "color": {
+      "archive": "BKL046-ACS-G191B2B-colore-CALSPEC-v1.zip",
+      "archiveSha256": "9ceacc6767182382a5300484ff527d5ab554480c92b52080716acad0169a60d5",
+      "byteIdenticalReplay": true,
+      "publishedFiles": [
+        {
+          "bytes": 5399,
+          "member": "misura.py",
+          "sha256": "3d30d020597970b3be6d42db27cd13870f72c58a64b40799b1f23afb026fa161"
+        },
+        {
+          "bytes": 1740,
+          "member": "protocollo.json",
+          "sha256": "c7ef2c288137870c55bac1f6dca77ba73bf06739619f874e1dd112ee39151908"
+        },
+        {
+          "bytes": 2028,
+          "member": "README.md",
+          "sha256": "9fd6b7088fef8daf828ca6d41f2b0352151770d504930bf9ecd130f0b919a45d"
+        },
+        {
+          "bytes": 11631,
+          "member": "riscontro-1.json",
+          "sha256": "298363f6dd23ec3e136b993a04c91ef8da931bb8e753deefb1809a0ca55d2e49"
+        }
+      ],
+      "reportMember": "riscontro-1.json",
+      "reportSha256": "298363f6dd23ec3e136b993a04c91ef8da931bb8e753deefb1809a0ca55d2e49",
+      "summary": {
+        "F606W:excludeFullWell": [
+          -13.40352516121367,
+          -13.277833210491263
+        ],
+        "F606W:retainFullWell": [
+          0.8740149387867602,
+          0.992859209618957
+        ],
+        "F658N:retainFullWell": [
+          0.7128989987796652,
+          0.8615563046030505
+        ]
+      }
+    },
+    "coverage": {
+      "archive": "BKL046-ACS17656-supporto-attribuzione-v1.zip",
+      "archiveSha256": "ca3de4d7b9c97f41e49b44c468f5f4e02e6e373d15c5091fb87b18e3ed590a76",
+      "byteIdenticalReplay": true,
+      "publishedFiles": [
+        {
+          "bytes": 4192,
+          "member": "misura.py",
+          "sha256": "2c2108e56af7fa8cc5af9aff770b34e8b32c1c03a52c99ccdfa8f65ce3106621"
+        },
+        {
+          "bytes": 627,
+          "member": "protocollo.json",
+          "sha256": "d962cbc149864eafd36a64667bfbd6655b3dbc0afdc8b92aef762dc62359a834"
+        },
+        {
+          "bytes": 1896,
+          "member": "README.md",
+          "sha256": "774cfdca8bd795641630610eacf4d224c5eeb137f809893d97a2332bfd914b1c"
+        },
+        {
+          "bytes": 4152,
+          "member": "riscontro-1.json",
+          "sha256": "1110c13332c91b4c0f329c386d8f85a990da9e251cffb1b9510c7215848f5bf6"
+        }
+      ],
+      "reportMember": "riscontro-1.json",
+      "reportSha256": "1110c13332c91b4c0f329c386d8f85a990da9e251cffb1b9510c7215848f5bf6",
+      "summary": {
+        "integer": [
+          310,
+          300
+        ],
+        "perProduct": [
+          {
+            "FLC": {
+              "integer": 310,
+              "ownAlignment": 294,
+              "ownAlignmentCoverageMeetsDiagnostic": false
+            },
+            "FLT": {
+              "integer": 316,
+              "ownAlignment": 315,
+              "ownAlignmentCoverageMeetsDiagnostic": true
+            }
+          },
+          {
+            "FLC": {
+              "integer": 305,
+              "ownAlignment": 299,
+              "ownAlignmentCoverageMeetsDiagnostic": false
+            },
+            "FLT": {
+              "integer": 303,
+              "ownAlignment": 302,
+              "ownAlignmentCoverageMeetsDiagnostic": false
+            }
+          }
+        ],
+        "threshold": 308,
+        "warped": [
+          294,
+          296
+        ]
+      }
+    },
+    "gain2": {
+      "archive": "BKL046-G191B2B-F606W-gain2-v1.zip",
+      "archiveSha256": "aeebf2ec491eeb7580be18f6d2e9f1c1834a1deeb67c5771fe6449394de816dc",
+      "byteIdenticalReplay": true,
+      "publishedFiles": [
+        {
+          "bytes": 5882,
+          "member": "misura.py",
+          "sha256": "6f003a0a3acb32430628f7790510edcb2265578b353973b1372a35946255fb32"
+        },
+        {
+          "bytes": 1242,
+          "member": "protocollo.json",
+          "sha256": "839ec56f828061322dcc55d7042c5a8484ebf99294e27123401d0a60c0705455"
+        },
+        {
+          "bytes": 2140,
+          "member": "README.md",
+          "sha256": "9744e3a0a7d87f8b465cdfcbdb625eda3e0fde054128448a230dd0b59923c8c8"
+        },
+        {
+          "bytes": 54377,
+          "member": "riscontro-1.json",
+          "sha256": "a97516044bcf18c665ef0feb5c4d2fb8845957bd8585dd794143f289520852da"
+        }
+      ],
+      "reportMember": "riscontro-1.json",
+      "reportSha256": "a97516044bcf18c665ef0feb5c4d2fb8845957bd8585dd794143f289520852da",
+      "summary": {
+        "maxAbsFluxDifferencePct": 1.2233914560215386,
+        "qualifiedByFluxDiagnostic": 4
+      }
+    }
+  },
+  "nativeExecutions": 0,
+  "priorSignedGitHubCommit": "0903de8a3a00c965bfdf6cd633d845055c6fb91f",
+  "schema": "BKL046_ACS_SATURATION_KNOWLEDGE_V1",
+  "scientificClosures": 0,
+  "state": "INTERMEDIATE_EVIDENCE"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "BKL046_WFC3_GAIA_HELDOUT_CENTERS_V1",
+  "axes": [
+    "PSF_PIXEL/1",
+    "PSF_PIXEL/2",
+    "PSF_PIXEL/3"
+  ],
+  "catalog": "257fa6da7fb0c279df225457a4d20e87007d608bd3f7ee54a3625415b325938c",
+  "acquisition": "a031a3254dfb0e8556cdb3f33074fdbbcb3ac58ceb88b5525cc82d50976a0516",
+  "observations": [
+    "iacr03xaq",
+    "iacr04ayq",
+    "iacr51nyq"
+  ],
+  "ruweMax": 1.4,
+  "isolationArcsec": 1.2,
+  "peakSearchPx": 4,
+  "maximumSaturationElectrons": 45000,
+  "minimumPatchSNR": 20,
+  "minimumTraining": 8,
+  "minimumHoldout": 4,
+  "maxAffineCondition": 20,
+  "minTrainingSpanPixels": 400,
+  "descriptiveThresholdPx": 0.25,
+  "rule": "Use each source one time per exposure. Choose its global training/holdout group from SHA256 of decimal Gaia ID, first byte parity. No target measurement can train the fit where evaluated. Search for the highest pixel within 4 px of projected Gaia, require clean local 5x5, then estimate positive 3x3 moment. Train median translation and affine on the same training set, no residual clipping. Evaluate paired raw/translation/affine held-out radial deviations. Position at mid-exposure uses space motion and geocentric Gaia parallax, HST orbital displacement and covariance omitted."
+}

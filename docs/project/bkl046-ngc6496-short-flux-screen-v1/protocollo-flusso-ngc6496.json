@@ -1,0 +1,53 @@
+{
+  "schema": "BKL046_NGC6496_ARCHIVED_FLT_HOLDOUT_PHOTOMETRY_V1",
+  "roots": [
+    "j9l920wtq",
+    "j9l9a9j8q"
+  ],
+  "minimumNeighbourPx": 16,
+  "centroidResidualMaxPx": 1.5,
+  "selection": "Gaia match on astrometric holdout tiles in both visits",
+  "gaiaSourceMax": 50000,
+  "maximumRuWe": 1.4,
+  "anchorGmag": [
+    14.5,
+    19.5
+  ],
+  "maximumAnchorSearchPx": 4,
+  "minimumAnchorSNR": 15,
+  "tilePx": 384,
+  "apertures": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "skyAnnuli": [
+    [
+      16,
+      22
+    ],
+    [
+      20,
+      28
+    ]
+  ],
+  "allowedDQ": [
+    0,
+    64
+  ],
+  "coreRadius": 3,
+  "minimumSupport": 0.97,
+  "minimumSky": 100,
+  "primaryRadius": 12,
+  "maxDifferencePct": 5,
+  "pins": {
+    "flt/j9l920wtq_flt.fits": "f5945bdec17954b37bafd4656e6d0e27aa87e9148648f137633d168228a9b793",
+    "flt/j9l9a9j8q_flt.fits": "e1ed856fac5f43444d7a0e345ce09eb016e8466c689ee22d3a179a441c2c38a9",
+    "wfc1_newpam.fits": "025d0f14433531e68eb855f478d3728b6ed4a345dbfd2afb71277140baa31f9c",
+    "wfc2_newpam.fits": "e372a9f1e4409531422b3679b58073967584244de46fcfc27b1a190bf6b005a3",
+    "riscontro-astrometria.json": "388a9ac7eecd2b45ffdff7b268f6b00e7caee8fc032e7e5279d8fc8f8704b8b9",
+    "gaia/NGC6496.xml": "f9bf9c73f58a9bd6d28b5785d00b8bed9e49c5cbef2ec4ee94792f76cc0a3a04",
+    "concordanza-gaia.py": "0581f9be53ea143838c350cf59c4d30f5b1344f25dd497eaf34efbc3d1269bd3"
+  }
+}

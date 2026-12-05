@@ -1,0 +1,7 @@
+# BKL-046 · Riscontro della prenotazione IGAPS e degli handle originali
+
+Il verificatore usa un contesto ricevuto dal launcher e mantiene aperti gli handle osservativi dell'operatore, del custode R4 e del processo padre originale. Verifica la parentela, il PID e l'istante di creazione. Rilegge due volte active, acquired e original, confronta le impronte e conserva l'identità dei record per la durata della sessione. FILETIME resta un intero esatto nei record R4 e viene restituito come stringa decimale per il supervisore.
+
+Il collaudo usa il sorgente installato di R4 con impronta fissata, la sua interfaccia di prova e un registro replica. Avvia due processi Windows figli. R4 acquisisce il blocco replica e lega il processo testimone. Il verificatore respinge prenotazione estranea, stesso PID con altro istante di creazione, record alterato, record ripristinato con metadati diversi, riuso di una sessione fallita e uscita del testimone. Soltanto il custode replica rilascia il blocco dopo l'uscita ordinaria. Due repliche producono lo stesso riepilogo classificato.
+
+Per la prova IGAPS resta da collegare il verificatore al contesto autenticato del launcher e al callback dello storage. Il riscontro legge le prove di prenotazione e di processo. La qualificazione del launcher deve ancora dimostrare la provenienza del binding, la custodia e l'ammissione reale. Il registro canonico e PixInsight sono fuori dal collaudo.

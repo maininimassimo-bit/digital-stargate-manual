@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_UVIS_F814W_PEER_VETO_FPR_CONTROL_V1",
+  "scope": "Omega Centauri GO-15594 both registered FPR long exposures and two detectors each. Use all 1024 existing mask-blind transient-like candidates. Source selection disjoint in purpose from three exploratory photometry cases in the same frames.",
+  "selectionSha256": "d3de4f1bd23a44753a1a6d0054d2d72c9ac5741167166206839affc773a42aef",
+  "inputsSha256": "3e163b5dc6aee0e49e95eabcc38def44c52d0553fe56d34223b5b9eb15a0143c",
+  "maskReceiptSha256": "38147058cf8486bbef4664f440ebdab0f793fceb0a6d9646ca22c6faeb124719",
+  "contingencySha256": "acfbcaf9fa96d5cf01115e9d26b41c22dc7d21645cce91d0856665f6fbbcf63e",
+  "endpoint": "Among candidates rejected by FPR DQ256 but with archived central DQ 0 or 64, count nearest and four-neighbor readmissions after reprojecting the frozen detector coordinates through registered FPR WCS. Require exactly one peer extension with the four-pixel margin. Recheck the quarter-excess condition in the nearest-peer 3x3 on the FPR projection as a secondary result, retaining every original row. Keep all masks and candidates in the accounting and check each original control/candidate contingency.",
+  "interpretation": "Any observed readmission is a failed guarantee for preserving all of these vetoes, with transient-like candidates and no labelled truth or error-rate extrapolation. No aperture run or scientific closure."
+}

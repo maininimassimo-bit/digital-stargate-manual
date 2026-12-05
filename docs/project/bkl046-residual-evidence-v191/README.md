@@ -1,0 +1,5 @@
+# BKL-046 · Pubblicazione della consegna da parte del supervisore
+
+Il supervisore confronta l'helper da ExternalProcess con quello osservato tramite gli handle Windows. Prepara la consegna mentre gli handle restano aperti. Controlla l'impronta del codice e la generazione sia prima sia dopo la pubblicazione. Rilegge il file prima di restituirne il digest e conserva il file esistente in caso di collisione. Un cambio di generazione dopo la pubblicazione lascia il file in custodia senza restituire al client la conferma richiesta per il frame zero.
+
+Due collaudi su DSG-Shared hanno prodotto lo stesso rapporto, con processi Windows reali e generazione simulata. Il lettore Node esistente ha accettato la consegna valida. I sei casi avversi sono stati respinti. Il lettore usato è ancora quello isolato. L'integrazione deve usare il controllo R4 effettivo, collegare la chiamata al padre PJSR e verificare il completo percorso di ricevuta, finestra e uscita. Nessuna ammissione o esecuzione PixInsight.

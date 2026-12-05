@@ -1,0 +1,40 @@
+{
+  "schema": "BKL046_OMEGACEN_CROSS_VISIT_GAIA_CENTROID_TRANSFER_V1",
+  "axes": [
+    "PSF_PIXEL/1",
+    "PSF_PIXEL/2",
+    "PSF_PIXEL/3"
+  ],
+  "catalog": "a74d4c91d60f32f22b51382c49f8e35759daa478cbde0cf3e866f822ea10ef3f",
+  "peakCode": "4517197c1b9d183354bc2a9d6c8c18e41e08e0db585f4c560f987f959884a4b2",
+  "fixedCode": "cb9f4f0b6576a99b4f7cfa8a5cf1092afe9c11fb140555b9e35f76c4f06a48bd",
+  "anchor": "iaby02x7q",
+  "referenceCone": [
+    201.695,
+    -47.479,
+    0.059
+  ],
+  "selection": "All four chip-to-chip comparisons between public F606W exposures of Omega Centauri from proposals 11452 and 11911. Same threshold, training-ID parity, shared method support and fit rules as 47 Tuc. Subtract the mapped source-specific expected displacement from Gaia proper motion and geocentric parallax between epochs. Keep all coverage failures and compare raw and training-only translated residuals in the anchor detector coordinates. Upstream Gaia WCS overlap is unknown.",
+  "minimumCommonPairs": 20,
+  "catalogRows": 10592,
+  "querySha256": "873f3f44ffc33f9e5ac22c451c129d6418ec2f464dd894f3f2224271fc6affe3",
+  "late": "ibc301qrq",
+  "manifests": {
+    "BKL046-WFC3-EE-ammassi-v1": "3d6bf1d72f4966fbcdf8620b44294cca7815c9ce764158719cd82c9bbf2dbea7",
+    "BKL046-WFC3-seconda-acquisizione-v1": "cca891bd7af7d083c7d828e4b8049c1b092e6a73d6264afb65930aeb4aa53654"
+  },
+  "observations": {
+    "iaby02x7q": [
+      "OMEGA-CEN",
+      11452,
+      35
+    ],
+    "ibc301qrq": [
+      "OMEGACEN",
+      11911,
+      40
+    ]
+  },
+  "inheritedMeasureSha256": "81de8fbefadae0cdd7402dd3d5cd4f8e511e35c70ed988fd44f6e60daffefcee",
+  "diagnostics": "Count the OR of all DQ pixels in refused fixed-centre apertures and record astrometric solution types for Gaia-quality refusals. Diagnostics do not change selection."
+}

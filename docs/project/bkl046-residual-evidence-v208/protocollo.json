@@ -1,0 +1,148 @@
+{
+  "schema": "BKL046_DRIZZLE_NATIVE_SUPERVISION_ISOLATED_PROTOCOL_V1",
+  "axes": [
+    "CFA_DITHER_DRIZZLE/3",
+    "VERSION_BACKEND/2"
+  ],
+  "pins": {
+    "binding": {
+      "path": "O:\\BKL046-Drizzle-R4-FD3-v1\\binding.py",
+      "sha256": "b5fc89794259642aedd137ebc9c09285cfc26ac6a423228dd10d6742aa2113a9"
+    },
+    "collector": {
+      "path": "O:\\BKL046-Drizzle-R4-FD3-v1\\collect_binding.py",
+      "sha256": "4ced281ebc10ee4dcec43e42b0d98ae8ed2846c92d10eb3d4fa42db1c2f4603c"
+    },
+    "r4": {
+      "path": "K:\\DigitalStarGate\\pixinsight-coordination-20261114-r1\\coordinator.py",
+      "sha256": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335"
+    },
+    "fixture": {
+      "path": "original.py",
+      "sha256": "fd9f79420abc7b6e58c84693a8566777edc269f41844e5d0227fb95295d359c4"
+    },
+    "announce": {
+      "path": "O:\\BKL046-Drizzle-helper-rendezvous-v1\\announce.cjs",
+      "sha256": "2e82b820c9a33c05fec21c86d481fbe3ca3b58941ddc0a711ef2896f2c0ad22b"
+    },
+    "guardian": {
+      "path": "guardian.py",
+      "sha256": "d63721692e70cae499f067437bedd1e5d1ff553a389f16bfc8953032b2176985"
+    },
+    "originalFixture": {
+      "path": "testimone.py",
+      "sha256": "7c07916d5b467c7fb94592581d0aa89c2cdced61645530b765840cd524dc5fec"
+    },
+    "measure": {
+      "sha256": "ae41f80e0a9d74fe56d53e8431b772022d90835d59a9ea244f5a52294a004499",
+      "path": "misura.py"
+    },
+    "native_identity": {
+      "path": "native_identity.py",
+      "sha256": "fe483b726bf092f9b809bb9a8cc000ac253dbcb3e28560c8643d0029c4bfcc97"
+    },
+    "supervisore": {
+      "path": "O:\\BKL046-Drizzle-supervisore-consegna-v1\\supervisore.py",
+      "sha256": "6f56c7d74cd294e90956e6d1b8e3f30703064a1fa5b479b74c0570ab83e68ab3"
+    },
+    "rendezvous": {
+      "path": "O:\\BKL046-Drizzle-helper-rendezvous-v1\\rendezvous.py",
+      "sha256": "898fc949b77fadb7cd88e5375f0ab8384941b25360fdab259d94ff233a94e745"
+    },
+    "terminale": {
+      "path": "O:\\BKL046-Drizzle-ricevuta-terminale-v1\\terminale.py",
+      "sha256": "04e1d94078065202b8f6bdffb3a0ce1be25d8e7480354ac1dc4ef0a25e524d92"
+    },
+    "window_identity": {
+      "path": "O:\\BKL046-Drizzle-layout-finestra-v1\\window_identity.py",
+      "sha256": "d72fbd41e026c6e6a4f8a446463f226ef71c05c867dffb59e87b7dfd4a13ad12"
+    },
+    "window_actions": {
+      "path": "O:\\BKL046-Drizzle-layout-finestra-v1\\window_actions.py",
+      "sha256": "ed48458ccdc5243c99910904e270ab49ec7903d3c6c13bc94583393a59bcada8"
+    },
+    "handoff": {
+      "path": "O:\\BKL046-Drizzle-handoff-layout-v1\\handoff.cjs",
+      "sha256": "e8d75c22fc944471a6489dda6a8c2fca7201d7f5f2293d86afe8244c2ea1eee8"
+    },
+    "transport": {
+      "path": "O:\\BKL046-Drizzle-trasporto-esclusivo-v1\\transport.cjs",
+      "sha256": "b0d82af27740ef90cb59b3b7b6302750be7d361c0177a59b87659e4648c8d2cc"
+    },
+    "authorityServer": {
+      "path": "authority.py",
+      "sha256": "baac3d121e83c440b6d5d65edee380f5764c9a44dfe2b446200b99a3b5f42869"
+    },
+    "channel": {
+      "path": "O:\\BKL046-IGAPS-pipe-originale-v1\\lease_channel.cjs",
+      "sha256": "b06b93c6109ec4b373405df4218ffdf5dbd9e2f2cb56cb230d01170bfbed166f"
+    },
+    "mailbox": {
+      "sha256": "d17df7e5efc6d6b9dcff93553528cb52418ab3a03872e33a01939ff739300744",
+      "path": "mailbox.py"
+    },
+    "preboot": {
+      "sha256": "fe63160147e2d36ec55ae9561461a591921706e49c24b5b83b58c9872247a073",
+      "path": "O:\\BKL046-Drizzle-R4-preboot-v1\\preboot.py"
+    },
+    "endpoint": {
+      "path": "endpoint.cjs",
+      "sha256": "b3ce177ebfdcd7e3c781b0763c791dfba6f60cf8c9f9f183122bf8c76afca5b4"
+    },
+    "clientFixture": {
+      "path": "pjsr_fixture.cjs",
+      "sha256": "9d2a08e9c1efdb16903cdc78aa5bbfaa6edbb2f1b820cc010a58e7fde8261b6a"
+    },
+    "render": {
+      "path": "O:\\BKL046-Drizzle-PJSR-candidato-v1\\render.py",
+      "sha256": "f5c2e7f4757f9eae6b436b809ad5237b096c2cdd380bb8b6ef929ef914d9ca19"
+    },
+    "terminale_console": {
+      "path": "O:\\BKL046-Drizzle-PJSR-ricevuta-v1\\terminale_console.py",
+      "sha256": "2f2a20a8f5c4e6d8f8fecf0fa0c4bd0194d338847a87ec97ab9544ddecf3d62d"
+    },
+    "sorveglia": {
+      "sha256": "76a46894688afbdeb795b37acd1d8e7cb9cfda870fdec025e9492c1639104267",
+      "path": "sorveglia.py"
+    }
+  },
+  "scenarios": [
+    "success",
+    "changed-claim",
+    "foreign-console",
+    "busy-console"
+  ],
+  "r4Pins": {
+    "coordinator.py": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335"
+  },
+  "coordinatorPin": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335",
+  "bindingSourcePin": "b5fc89794259642aedd137ebc9c09285cfc26ac6a423228dd10d6742aa2113a9",
+  "collectorSourcePin": "4ced281ebc10ee4dcec43e42b0d98ae8ed2846c92d10eb3d4fa42db1c2f4603c",
+  "operation": "CENTERED_DRIZZLE_OS_WITNESS_ONLY",
+  "pjsrSources": {
+    "capture": {
+      "path": "O:/BKL046-Drizzle-centering-capture-v1/capture.js",
+      "sha256": "cde2ac2241951556dbca32dc893895dbf072332aac0565bc5297481fd7da06c6"
+    },
+    "runtime": {
+      "path": "O:/BKL046-Drizzle-PJSR-adapter-v1/pjsr_runtime.js",
+      "sha256": "e53adf560f773b0b1d281dd620594207e6a4f6486ada92106d6f0ac20db4450b"
+    },
+    "client": {
+      "path": "O:/BKL046-Drizzle-PJSR-bootstrap-v1/client.js",
+      "sha256": "bb2d7f523acc87f74d1bd8eba1c2111477161f4b62a9864a2c7b67bb64b7edbc"
+    },
+    "smoke": {
+      "path": "O:\\BKL046-Drizzle-PJSR-ricevuta-v1\\smoke.js",
+      "sha256": "6ab7094d3ed6af3445e3c12780661f302a6cec901eefba64e1232f6df15c39c8"
+    },
+    "publisher": {
+      "path": "O:\\BKL046-Drizzle-console-originale-v1\\publish.js",
+      "sha256": "1857c5f6fb0c4b2765315bb1f0c3d0a29d5a2c12ab3e7124bdd54c2f7008c920"
+    },
+    "host": {
+      "path": "O:\\BKL046-Drizzle-PJSR-candidato-v1\\host.js",
+      "sha256": "ee192b72ce6e6eda80575da30d0680f4a7e9643d8842862f3299ed96190d0bf5"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema": "BKL046_KNOWLEDGE_DECAM_AFFINE_BACKGROUND_ADDENDUM_V6",
+  "milestone": "BKL-046",
+  "axes": [
+    "PSF_PIXEL/3",
+    "DIFFUSE_BACKGROUND/3"
+  ],
+  "baselineVersion": "1.171",
+  "artifacts": {
+    "previousAddendum": {
+      "file": "BKL-046-MARS-DECAM-CONOSCENZA-v5-addendum.json",
+      "sha256": "6fbfddcc24c02b8fa61acbae139ab1fb951397516f134911d87272d088107f8a"
+    },
+    "archive": {
+      "file": "BKL046-DECam-PSF-fondo-affine-v1.zip",
+      "sha256": "985a04a387fc05f6b4c4bd32d23a1c56450fcf1a3d1d29e6adf9edac6e68b5f4"
+    },
+    "reportSha256": "090ba645352a7a1b7e2f1868666dd7735719e845d7be3c45601360fa25f07da3"
+  },
+  "apertureArcsec": [
+    4,
+    6
+  ],
+  "skyAnnulusArcsec": [
+    7.5,
+    9
+  ],
+  "results": {
+    "Orion": {
+      "stellarMeasures": 7,
+      "affineImprovesHeldOutError": 3,
+      "medianAffineOverConstant": 1.0015874717599402,
+      "stableAffineContrasts": 2,
+      "stableSigns": [
+        -1,
+        1
+      ],
+      "bothStarsImprove": false
+    },
+    "M20": {
+      "stellarMeasures": 6,
+      "affineImprovesHeldOutError": 0,
+      "medianAffineOverConstant": 1.0932802315932184,
+      "stableAffineContrasts": 0
+    }
+  },
+  "scientificClosures": 0,
+  "finalKnowledgeAccepted": false
+}

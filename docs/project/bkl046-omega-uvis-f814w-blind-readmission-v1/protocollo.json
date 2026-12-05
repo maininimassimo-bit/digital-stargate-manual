@@ -1,0 +1,11 @@
+{
+ "schema": "BKL046_OMEGA_FULL_DETECTOR_READMISSION_BLIND_V1",
+ "heldOutTransfer": "Use the NGC 2808 detector-wide rule verbatim with the previously frozen Omega synthetic set. The scene uses FPR registered WCS and equal duration 697 s. Keep all 116 trial IDs. Apply both rules to both poses with noncascading frozen peer masks.",
+ "centroidPolicy": "Use the same blind extraction including 8 ERR, 2.5 pixel aperture, annulus 4 to 7 pixels and 1.5 pixel matching. No change after seeing the results.",
+ "blindExtractorSha256": "78e14cde4f6cbc73aa5c17e936cd2e32c510bf705585325aa5ac9e2e8ee505d9",
+ "ruleSourceSha256": "4c659154d5b036c5488e02c0e384727875a3cccece07b07897a4ef341340d82f",
+ "maskReplaySha256": "718e8095ca0fcc1dd94e0d25811ac097a6d4514cae0defa9fce8df5b39618010",
+ "applicationSha256": "f80147ce72674a3b02902ea3bf850c6f7b15e65debb9897e5e017cb1ff1ff840",
+ "ngc2808SummarySha256": "8d7716adfbf66d64741d578cdb6230c8c7a4f7423ec853bda0bcbadfa3346760",
+ "endpoint": "Compare the original prereplay mask, recomputed masks, and both readmission masks. Count supported and measured persistent pairs within five percent and matched transient positive residuals. Inspect sign of change against NGC 2808 without pooling counts. No scientific closure."
+}

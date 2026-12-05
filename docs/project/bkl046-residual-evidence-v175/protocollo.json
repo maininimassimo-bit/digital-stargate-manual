@@ -1,0 +1,31 @@
+{
+  "schema": "BKL046_DRIZZLE_OS_GUARDIAN_DISK_INTEGRATION_PROTOCOL_V1",
+  "axes": [
+    "CFA_DITHER_DRIZZLE/3",
+    "VERSION_BACKEND/2"
+  ],
+  "runtimePin": "76d2339130b58be3d112b66cafc578d9f859d80c96842b2ba2dfbbdcdc8b2943",
+  "pins": {
+    "BKL046-Drizzle-centering-binding-v1/factory.js": "8cee7f6065bfbbf9f7570497cb5e71924399f4424cc050c1e1dc71e9523920d6",
+    "BKL046-Drizzle-centering-worker-v1/worker.js": "d4f0944c714a0f70417742c6cf4641aeeaa773a7e6b6e8871570ec38766e2af1",
+    "BKL046-Drizzle-centering-capture-v1/capture.js": "cde2ac2241951556dbca32dc893895dbf072332aac0565bc5297481fd7da06c6",
+    "BKL046-Drizzle-centering-binding-v1/inputs/binding.json": "960c0ecbf0e85421dd09690b00b2e938c7bac25090679e79eea41e28726491d4",
+    "BKL046-Drizzle-centering-reader-v1/fixture.json": "57475a6f9d8e69cf726b43f199f3d617d3c275a8aa481a0e0a751d5b07a5f14d",
+    "BKL046-Drizzle-centering-classifier-v1/misura.py": "7db379206b95c6b6c15518dfd6ac10dcb249130f5df0593326b5c2d65c363f05"
+  },
+  "scope": "Exact installed R4 guardian, isolated state, real Node child and actual file I/O with synthetic Drizzle data. No PixInsight, no writes in the canonical registry and no admission.",
+  "r4Pins": {
+    "coordinator.py": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335",
+    "MANIFEST-R4.json": "61d38f0160ba2650cea167e7e1a5fbe5af1d4b448ddc085f2f8845f36e7a4150",
+    "CURRENT.json": "da446f4272522fd192f6de3dab61fb63b22a0f4f8491772ae4475ca0cb2518dd",
+    "original-parent-adapter.cjs": "2fe08ef35c126f97b9fce3e382070acf21070ebe8c76fcf5519dc393024464a2"
+  },
+  "scenarios": [
+    "success",
+    "failed-child"
+  ],
+  "bindingSha256": "960c0ecbf0e85421dd09690b00b2e938c7bac25090679e79eea41e28726491d4",
+  "guardianHarnessSha256": "d63721692e70cae499f067437bedd1e5d1ff553a389f16bfc8953032b2176985",
+  "syntheticNodeChildSha256": "c9d676d45679c33a044ed667d4d9febf8d9b2aae66e1148e4d325e6829b424f3",
+  "mockDescriptorSha256": "95f35098dd8bcd940d42c67d18f352c392935aa9fde21f64421c6a97a0e4741e"
+}

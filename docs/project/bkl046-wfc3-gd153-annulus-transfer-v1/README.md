@@ -1,0 +1,7 @@
+# BKL-046 · Trasferimento del criterio dei picchi WFC3 al campo di GD153
+
+Le 48 esposizioni FLC indipendenti del programma 11450 sono state rilette da custodia con verifica SHA-256, identità, filtro, chip, tempo e piani SCI, ERR e DQ. Ogni posa ha due compagne della stessa visita, banda, chip e durata entro 0,16 giorni. Sono state prese le due più vicine per tempo. [Protocollo](protocollo.json)
+
+Il controllo eredita i centri e i veti fotometrici dal rapporto verificato su GD153. Su 48 pose, 47 erano state respinte e una sola forniva un centro misurato, in F814W. I tre pixel più elevati con DQ zero fra 5 e 10 pixel dal centro arrotondato misurano circa 7,68, 7,58 e 7,45 elettroni sopra il fondo dell’apertura. Nessuno dei tre supera i requisiti iniziali del criterio già usato nel campo di Stephan’s Quintet. Anche il controllo separato attorno alla posizione WCS del bersaglio resta sotto i requisiti iniziali in tutte le 48 pose. [Criterio precedente](../bkl046-wfc3-gaia-annulus-sky-repeat-v1/README.md) · [Esiti](riscontro.json)
+
+Queste visite forniscono ripetizioni temporali, ma nessun picco d’anello qualificato e nessun confronto a tre bande utilizzabile. L’esito delimita il dominio di applicabilità del campione a pose da 1–2 secondi. Per verificare il trasferimento resta da trovare un campo indipendente con terne omogenee, centri ammessi in più bande e segnale iniziale sufficiente. Entrambe le esecuzioni producono lo stesso SHA-256. Zero chiusure scientifiche.

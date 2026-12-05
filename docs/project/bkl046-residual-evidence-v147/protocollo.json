@@ -1,0 +1,51 @@
+{
+  "schema": "BKL046_WFC3_LMC_ARCHIVED_WCS_EPOCH_DIAGNOSTIC_V1",
+  "axes": [
+    "PSF_PIXEL/1",
+    "PSF_PIXEL/2",
+    "PSF_PIXEL/3"
+  ],
+  "previousProtocol": "02a4ec15ebd80737716048ce0c4b38d4148076ab6d4c7838232c0eab5f61f2a4",
+  "previousReport": "227386167adc23de0c23af89cc453e38f1ff29c9d20a1cebf542aedecbf96b00",
+  "helpers": {
+    "BKL046-WFC3-47Tuc-Gaia-centri-v1": {
+      "sha": "4517197c1b9d183354bc2a9d6c8c18e41e08e0db585f4c560f987f959884a4b2",
+      "function": "measurement"
+    },
+    "BKL046-WFC3-47Tuc-finestre-fisse-v1": {
+      "sha": "cb9f4f0b6576a99b4f7cfa8a5cf1092afe9c11fb140555b9e35f76c4f06a48bd",
+      "function": "center"
+    }
+  },
+  "exposures": {
+    "iabj02a6q": {
+      "folder": "BKL046-WFC3-LMC-ancore-prospettiche-v1",
+      "catalogue": "2009"
+    },
+    "ifk901urq": {
+      "folder": "BKL046-WFC3-LMC-visite-distinte-v1",
+      "catalogue": "2026"
+    }
+  },
+  "settings": {
+    "minimumEach": 20,
+    "maximumAffineCondition": 30,
+    "iterations": 10,
+    "huberPixels": 0.35,
+    "quarterPixel": 0.25,
+    "maximumRUWE": 1.4,
+    "isolationPixels": 30,
+    "maximumSeparationPx": 4,
+    "maximumCenterDisagreementPx": 0.8,
+    "peak": {
+      "minimumPatchSNR": 20,
+      "maximumSaturationElectrons": 45000,
+      "peakSearchPx": 4
+    },
+    "fixed": {
+      "maxPeak": 45000,
+      "minSNR": 20,
+      "minSkyPixels": 45
+    }
+  }
+}

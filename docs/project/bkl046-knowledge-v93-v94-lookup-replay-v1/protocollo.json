@@ -1,0 +1,26 @@
+{
+ "schema":"BKL046_KNOWLEDGE_VERSION_REPLAY_V1",
+ "versions":{
+   "93":{"commit":"439cdba7d5e5b1949b22e2fc3c277a471254696a","file":"bkl046-residual-evidence-v93/conoscenza-v93.json","sha":"bd4ba4a63b9edb92e8ba7dddd65573ce1a298738094a6cf0b5be8f061f6ef186"},
+   "94":{"commit":"d74c19bef9ddc01569fa4a996cc0b0f0067344fc","file":"bkl046-residual-evidence-v94/conoscenza-v94.json","sha":"b439a2be5295ef52691fd0c791ac62722da6c34daefa4ccb7f39c6b63362917c"}
+ },
+ "frozenCommands":[
+   ["central-recomputed-omega","eq","flux.recomputed.persistentPairsWithinFivePct",34,true,null,true],
+   ["central-nearest-omega","eq","flux.nearest.persistentPairsWithinFivePct",34,true,null,true],
+   ["central-four-omega","eq","flux.four.persistentPairsWithinFivePct",34,true,null,true],
+   ["known-support-bound","eq","idealSupportBounds.bothSupports",41,true,null,true],
+   ["blind-ngc-base","eq","maskReadmission.ngc2808.recomputed.persistentPairsWithinFivePct",35,null,true,true],
+   ["blind-ngc-nearest","eq","maskReadmission.ngc2808.nearest.persistentPairsWithinFivePct",43,null,true,true],
+   ["blind-ngc-four","eq","maskReadmission.ngc2808.four.persistentPairsWithinFivePct",42,null,true,true],
+   ["blind-omega-nearest-not-unchanged","gt","maskReadmission.omega.nearest.persistentPairsWithinFivePct","maskReadmission.omega.recomputed.persistentPairsWithinFivePct",null,true,true],
+   ["blind-omega-four-gain","gt","maskReadmission.omega.four.persistentPairsWithinFivePct","maskReadmission.omega.recomputed.persistentPairsWithinFivePct",null,false,false],
+   ["blind-ngc-nearest-residual-increase","gt","maskReadmission.ngc2808.nearest.transientPositiveMeasured","maskReadmission.ngc2808.recomputed.transientPositiveMeasured",null,true,true],
+   ["diffuse-ic-edge-loss","eq","diffuse.icEdgeJointPassWithSignalLoss",61,null,true,true],
+   ["diffuse-m8-interpolation-uniform","eq","diffuse.m8Interpolation.forecastJointPass",25,null,false,false],
+   ["remote-mask-count","eq","recovery.reconstructedMasks",16,null,true,true],
+   ["knowledge-baseline-final","eq","finalKnowledgeAccepted",true,false,false,false],
+   ["scientific-closure","gt","scientificClosures",0,false,false,false],
+   ["complete-corpus-transfer","eq","recovery.completeCorpusTransferVerified",true,null,null,null]
+ ],
+ "comparison":"Use identical claim IDs, operators, scope-bound paths and reference values against old, new isolated and new with pinned parent. null means unsupported by the tested document chain, distinct from a scoped false. These fixed claims are deterministic compatibility cases. No model, adapter deployment, stochastic sample or scientific closure."
+}

@@ -1,0 +1,79 @@
+{
+  "schema": "BKL046_LMC_HOT_MASK_APPLICATION_ON_REAL_LATE_EXPOSURES_V1",
+  "axes": [
+    "PSF_PIXEL/1",
+    "PSF_PIXEL/2",
+    "PSF_PIXEL/3"
+  ],
+  "catalog": "7d7f9b83012e47a5bd141be517126186743a60a96c1845f9b8517070ff7e9534",
+  "peakCode": "4517197c1b9d183354bc2a9d6c8c18e41e08e0db585f4c560f987f959884a4b2",
+  "fixedCode": "cb9f4f0b6576a99b4f7cfa8a5cf1092afe9c11fb140555b9e35f76c4f06a48bd",
+  "anchor": "iabj02a6q",
+  "referenceCone": [
+    80.4915,
+    -69.4935,
+    0.067
+  ],
+  "selection": "Apply the v141 hot-only mask policy to actual late-epoch windows rejected for core DQ/ERR. Keep v140 eligibility and fixed7 centers wherever all original methods measured. The reference exposure remains strict and unchanged. On recovered late cases require both v141 methods to return a measurement, no other DQ bit, valid ERR, clean 3x3 nucleus, 35 retained pixels, and standard sky/peak/SNR. Retain all clean and recovered denominators. Use the same v140 guard thresholds, selecting the symmetric method for the guard before testing. Compare the two masking methods on matched support.",
+  "minimumCommonPairs": 20,
+  "catalogRows": 18458,
+  "querySha256": "f46d58f790ec41c210e1c076b97f12d17452cdb69b932b385a7ced7f74d941ac",
+  "observations": {
+    "iabj02a6q": [
+      "LMC-FIELD-1",
+      11444,
+      349
+    ],
+    "ifk901urq": [
+      "LMC-FIELD-1",
+      17905,
+      350
+    ],
+    "ifk901utq": [
+      "LMC-FIELD-1",
+      17905,
+      350
+    ],
+    "ifk901uvq": [
+      "LMC-FIELD-1",
+      17905,
+      350
+    ],
+    "ifk901uxq": [
+      "LMC-FIELD-1",
+      17905,
+      350
+    ],
+    "ifk901uzq": [
+      "LMC-FIELD-1",
+      17905,
+      350
+    ]
+  },
+  "inheritedMeasureSha256": "1ce4ab7d6492264ca19433d1eea2261062124693cc8019c8a857f12b36d1e0d2",
+  "diagnostics": "Count the OR of all DQ pixels in refused fixed-centre apertures and record astrometric solution types for Gaia-quality refusals. Diagnostics do not change selection.",
+  "targets": [
+    "ifk901urq",
+    "ifk901utq",
+    "ifk901uvq",
+    "ifk901uxq",
+    "ifk901uzq"
+  ],
+  "previousCode": "f9fb39994405bd7c5f71c7b32fdd932d730e7ed7a24f24a35a7f84ba25cd6c3b",
+  "minimumCommonTrainingPairs": 20,
+  "minimumTrainingPerFit": 8,
+  "maxTrainingP90Pixels": 0.25,
+  "trainingFolds": 4,
+  "guard": "Use only stars assigned to training. Split them by second byte of SHA256 Gaia ID mod 4 so each common star is excluded from both median translations when tested. Require at least 20 common training pairs and 8 fit stars per exposure for every fold. Use P90 <= 0.25 px on the epoch-corrected cross-fitted fixed7 residuals. Evaluate all holdout cells without changing the verdict. Record the 8-pair diagnostic separately and keep the primary gate fixed at 20.",
+  "sensitivityMinimumCommonTrainingPairs": 8,
+  "anchorFolder": "BKL046-WFC3-LMC-ancore-prospettiche-v1",
+  "anchorManifest": "6700cf4efaf96388e4c82805e297621e5c57e79d8aaf01e009bdd1e9a31b355b",
+  "acquisition": "4c991b933c69c65671b8054762857f0c54c43ce40cf6e92262eec1e1a1d3c68d",
+  "preacquisitionSha256": "ca2657a4336fb57909a4515ccd80d457c694f9953848e02b1bec7aca63a82f33",
+  "hotBit": 16,
+  "maxHotPixels": 12,
+  "minPixels": 35,
+  "minSNR": 20,
+  "previousReport": "10324b6d962eb647b614465d1d487a065d5914f8ba0f28e6c3f6eaa5fc39a6c4",
+  "controlReport": "4b8b96abd232d09f99338977388518e02dfec0b838dacb106ce428b388b9a482"
+}

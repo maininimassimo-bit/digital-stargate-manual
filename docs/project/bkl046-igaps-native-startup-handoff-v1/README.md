@@ -1,0 +1,7 @@
+# BKL-046 — Script all'avvio e ticket R4
+
+Due archivi BKL-051 riconciliati contengono il sorgente esatto del supervisore che passa lo script con l'opzione -r=. I record della finestra concordano con il PID, la prenotazione, la versione del binario installato e l'impronta dello script. I record conservano l'handle di quelle istanze. La qualifica di un controllo Qt per l'invio di comandi resta aperta.
+
+Per IGAPS, il generatore aggiunge un'attesa limitata nel bridge. Il launcher scrive, sincronizza e rilegge il ticket, poi pubblica un segnale separato a creazione esclusiva. Il bridge verifica comunque firma, contesto, scadenza e PID nativo prima di avviare lo storage. Il primo messaggio ha un'attesa distinta dai messaggi scientifici successivi. Il collaudo offline ha verificato il bridge generato, la scrittura parziale, il segnale difforme, l'identità estranea, la scadenza e il rifiuto della riscrittura.
+
+Resta da collegare l'avvio originale del padre allo script già preparato, prima di emettere il ticket per il PID che il padre ha osservato. La qualifica di console, screenshot e chiusura deve verificare la stessa istanza; il trasporto con lo script all'avvio evita l'invio di comandi a un controllo Qt. La variante richiede revisione del fascicolo esatto e ammissione R4. Le due prove storiche riguardano i rispettivi probe sintetici e non qualificano gli esiti scientifici IGAPS.

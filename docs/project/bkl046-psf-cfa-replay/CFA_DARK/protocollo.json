@@ -1,0 +1,11 @@
+{
+  "schema": "BKL046_IC1805_BAYER_WEIGHT_DARK_SUPPORT_V1",
+  "measuredArchiveSha256": "8ee1bacd2c3cb97d405a9a0cc05fc732e7298b193adebe3584f88a87c5160763",
+  "stellarReceiptSha256": "eb36f255976fbef04ea8dd3acc20201153f20bec4dff1b3fe80c723e8d7768ae",
+  "captureReceiptSha256": "582a3adcdeb5509b4c4e9434b252726cf0473c86fdd6da272a69aa4358bc705f",
+  "rawZipSha256": "4a0c4142d8d0e7b056ec9b46046eec78fe6fc149aabf3c028923f81d6851f0a0",
+  "domain": "The four output cells in the even-anchored 2x2 block containing each published binned reference center returned to native coordinates. For each of the four input parities use the closest same-parity raw pixel to each output position plus the observed shift; wide deposits still span more than one output cell.",
+  "dark": "Sort 17 same ISO and exposure darks by EXIF timestamps. Use even-indexed for model and odd-indexed for held verification, with per-frame per-parity two-strip masked offset removed. Do not emit a master. Estimate per-pixel persistent median level and temporal robust MAD scale.",
+  "cutoffs": "Train by input parity on all distinct representative raw pixels. Flag median level 20 ADU above parity median or 8 parity MAD above it, whichever margin is higher. Flag temporal scale greater than max(8 ADU, 2.5 times parity median scale). Apply those training thresholds unchanged to held darks. For accepted training pixels normalize inverse variance by parity median and clip weights to [0.25,4].",
+  "limits": "Representative detector pixels, 72 stars and 17 matched darks from one acquisition. Dark-noise weights describe only the detector contribution. No shot noise, flat-field uncertainty, masks outside the sampled cells, native weights or photometric qualification."
+}

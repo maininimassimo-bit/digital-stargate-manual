@@ -1,0 +1,51 @@
+{
+  "schema": "BKL046_DRIZZLE_TERMINAL_WINDOW_ISOLATED_PROTOCOL_V1",
+  "axes": [
+    "CFA_DITHER_DRIZZLE/3",
+    "VERSION_BACKEND/2"
+  ],
+  "pins": {
+    "binding": {
+      "path": "O:\\BKL046-Drizzle-R4-FD3-v1\\binding.py",
+      "sha256": "b5fc89794259642aedd137ebc9c09285cfc26ac6a423228dd10d6742aa2113a9"
+    },
+    "collector": {
+      "path": "O:\\BKL046-Drizzle-R4-FD3-v1\\collect_binding.py",
+      "sha256": "4ced281ebc10ee4dcec43e42b0d98ae8ed2846c92d10eb3d4fa42db1c2f4603c"
+    },
+    "native_identity": {
+      "path": "native_identity.py",
+      "sha256": "fe483b726bf092f9b809bb9a8cc000ac253dbcb3e28560c8643d0029c4bfcc97"
+    },
+    "window_identity": {
+      "path": "O:\\BKL046-Drizzle-layout-finestra-v1\\window_identity.py",
+      "sha256": "d72fbd41e026c6e6a4f8a446463f226ef71c05c867dffb59e87b7dfd4a13ad12"
+    },
+    "window_actions": {
+      "path": "O:\\BKL046-Drizzle-layout-finestra-v1\\window_actions.py",
+      "sha256": "ed48458ccdc5243c99910904e270ab49ec7903d3c6c13bc94583393a59bcada8"
+    },
+    "window": {
+      "path": "testimone.py",
+      "sha256": "46adb63f72b00a30d7fe0d857ad60bd12e75e031bd7605dce7441482476d9377"
+    },
+    "terminale": {
+      "path": "terminale.py",
+      "sha256": "04e1d94078065202b8f6bdffb3a0ce1be25d8e7480354ac1dc4ef0a25e524d92"
+    },
+    "measure": {
+      "path": "misura.py",
+      "sha256": "bad1e8c2f893268fec26f525e37a07778bcecb5a46a6198cb4fc064979dee100"
+    }
+  },
+  "scenarios": [
+    "success",
+    "foreign-receipt",
+    "foreign-claim",
+    "scope-changed",
+    "bad-terminal-digest",
+    "layout-changed",
+    "changed-during-capture",
+    "authority-changed"
+  ]
+}

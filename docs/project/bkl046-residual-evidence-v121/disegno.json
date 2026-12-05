@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_GD153_CENTER_BOUND_SENSITIVITY_V1",
+  "sourceCodeSha256": "ecb3f9a737233e40cbf2adcf5b33c64ec5d564b899ac23df83b07f2e6ac1a9c6",
+  "sourceProtocolSha256": "9e0a721b4cfadb0e8b3ea50424d0b8ab5b15a2a1f967b81e5469cc12b0897f74",
+  "sourceReportSha256": "759d423f590f25c017d1861155e850a34d6dda40d3f6e328112455b28d5cc98e",
+  "referenceModelPin": "ed7d47df329495487af49a2ac354f9a7f1281716ba21ccce1c4e995abe8cbe58",
+  "axes": ["PSF_PIXEL/1","PSF_PIXEL/2","FILTER_COLOR/3"],
+  "fixed": "Identical 20 observations, r4 training, r4-r10 held-out mask, PAM, ERR, sky, template families, widths, axis ratios and orientations.",
+  "rangesQuarterPixels": {"narrow": [-2,-1,0,1,2], "expanded": [-6,-5,-4,-3,-2,-1,0,1,2,3,4,5,6]},
+  "design": "Only the centroid search interval changes. Keep a 0.25 pixel step. Require the expanded training loss to be no larger, then assess held-out wing sum and CALSPEC comparison independently.",
+  "scope": "Retrospective search-bound sensitivity. Candidate grid limit is not a measured astrometric reference."
+}

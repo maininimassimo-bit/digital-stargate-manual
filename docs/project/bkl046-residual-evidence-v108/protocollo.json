@@ -1,0 +1,19 @@
+{
+  "schema": "BKL046_IGAPS_REPEATABILITY_HELDOUT_PAIR_V1",
+  "axis": "NOISE_FLUX/3",
+  "ccdStudySha256": "d1859b81d5ab0a24fd5618609005cf94798773f633537bc8be6cf2cb058173af",
+  "applicationSha256": "eea42ac465d58d4878f9c19160aa2d9c0b6f09427a765d6345664aa8a2a756ef",
+  "maskSha256": "838f802adaa7356bb964bf1981de242f5726986f1ab5f3abe0ab5a858ddfb6d5",
+  "acquisitionSha256": "ad587f8382efb95a2cbb968e977a4025b7faaa9606d660f01f0253b8a2536b5d",
+  "fields": [
+    "7299",
+    "7585",
+    "2127",
+    "3079"
+  ],
+  "fit": "Per pair, use median absolute fractional difference divided by sqrt(2)*normal quantile 0.75, after spatially held-out photometric scaling. Transfer the median of the three other pair estimates to the held-out pair.",
+  "protocol": "Retain locally fitted photometric scale and corrected background covariance identical in all comparisons. Hold out all measurements from the target pair when fitting the transferred multiplicative repeatability component.",
+  "reference": "Compare with the earlier same-pair nested CCD repeatability floor and corrected background alone on identical stars. Report descriptive fractions within one and two sigma per pair and brightness bin.",
+  "stability": "Drop each of the three fitting pairs once, without tuning on the target pair, and report the resulting sensitivity range at two sigma.",
+  "scope": "Retrospective leave-one-pair-out in four 2013 fields. Transfer of the empirical uncertainty term conditional on within-pair photometric calibration; no native or scientific acceptance."
+}

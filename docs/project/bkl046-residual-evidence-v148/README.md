@@ -1,0 +1,15 @@
+# BKL-046 — Verifica della provenienza dei WCS incorporati
+
+Per i FLC di `iabj02a6q` e `ifk901urq` il controllo apre i FITS incorporati nelle estensioni HDRLET, risolve il chip con TG_EVER e confronta la trasformazione completa, incluse SIP e le tabelle di distorsione. Per ogni chip usa 63 punti interni e misura lo scostamento tra la trasformazione incorporata e quella SCI attiva, in pixel del WCS attivo. L'andata e ritorno del WCS attivo ha un errore massimo inferiore a 5 × 10⁻⁹ pixel. I numeri dei FITS provengono dai byte fissati negli addenda precedenti. [Diagnosi v147 sui WCS SCI attivi](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/6ae10182485c8f74a42390788f45677d3b9d9d21)
+
+| FLC | Soluzione incorporata | Corrispondenze incorporate / SCI attivo e trailer | Scarto P90 estensione SCI 1 / 2 |
+| --- | --- | ---: | ---: |
+| iabj02a6q | FIT_IMG Gaia EDR3, 8 giugno 2026 | 450 / 450 | < 3 × 10⁻⁹ / 15,643 px |
+| ifk901urq | FIT_IMG Gaia EDR3, 17 settembre 2026 | 393 / 381 | 0,031 / 0,029 px |
+| ifk901urq | FIT_SVM Gaia EDR3, 18 settembre 2026 | 1075 / 381 | 0,148 / 0,149 px |
+
+In `iabj02a6q` il primo SCI del FIT_IMG incorporato coincide con il primario alla precisione numerica. Nel secondo, gli otto coefficienti CRPIX/CRVAL/CD coincidono esattamente con la soluzione HSC30 e la WCS alternativa B. Il FIT_RMS dell'HDRLET, 8,765 mas, coincide con quello del trailer. In `ifk901urq` il FIT_IMG incorporato ha la stessa etichetta del primario, un FIT_RMS di 12,746 mas e 393 corrispondenze. Il trailer registra 11,639 mas e 381 corrispondenze, e il FLC attivo riporta 381. Per la diagnosi dell'epoca va quindi mantenuta l'identità della soluzione SCI per estensione. Il nome Gaia EDR3 da solo non seleziona una trasformazione univoca.
+
+Un replay offline delle funzioni della versione pubblica 3.11.0 usa tutti i 4.649 record di ciascuna delle tre risposte CSV archiviate. Il parser conserva, nei campi RA e DEC, esattamente i valori delle colonne ra e dec del servizio all'epoca richiesta. Il codice legge gli stessi campi nel calcolo dei residui. Un errore iniziale simulato produce la richiesta di ripiego priva di EPOCH e le coordinate della risposta di default. Nei segmenti del trailer attorno ai fit non si vede l'avviso di ripiego. Il replay verifica il comportamento del parser pubblico e la disponibilità del ripiego, mentre la risposta effettivamente ricevuta nei due fit storici resta ignota. [Parser e ripiego DrizzlePac](https://github.com/spacetelescope/drizzlepac/blob/8431c6b858b06e2fd1261f88d61869aee44ffbed/drizzlepac/haputils/astrometric_utils.py#L412) · [Lettura dei campi nel fit](https://github.com/spacetelescope/drizzlepac/blob/8431c6b858b06e2fd1261f88d61869aee44ffbed/drizzlepac/haputils/align_utils.py#L1177)
+
+Il prossimo controllo utile è recuperare un'esportazione legata al singolo fit del trailer o applicare il confronto dei centroidi a esposizioni indipendenti con HDRLET concordante sui due chip. I tre assi PSF/pixel restano aperti.

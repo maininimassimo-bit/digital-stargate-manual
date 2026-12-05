@@ -1,0 +1,56 @@
+{
+  "axes": [
+    "DIFFUSE_BACKGROUND/1",
+    "DIFFUSE_BACKGROUND/3"
+  ],
+  "cellsRequireCommonSites": 40,
+  "comparisons": [
+    "Halpha only",
+    "Halpha minus same epoch frozen scalar times r"
+  ],
+  "confidenceMinimum": 80,
+  "confidenceReceiptSha256": "94999d60422202ab0be2c9399744254c82171afbe84a65726a6177a0da66bf48",
+  "fields": [
+    [
+      "0834_nov2003",
+      "0834o_nov2003"
+    ],
+    [
+      "0834_nov2013",
+      "0834o_nov2013"
+    ]
+  ],
+  "fitTarget": "Cellwise median of sky-aligned pointed minus offset values. Fit the same model to each training partition, including for synthetic sensitivity.",
+  "fixedStellarFitSha256": "abc3f03b4db0c72b418758ced3acc93a7a1a693df5f9ecffad64bd952948e2e2",
+  "frameReceipts": [
+    "d2d13578812ca6d6d629b2380dfd24a770e934d5169d08cf8fea841fe796f865",
+    "9f2f44db691c31316754735e2036c85250802210b9dd819a4c51afd68fa63b54"
+  ],
+  "gaiaSha256": "e205be51911ba9d4ea5a8132c0ec2dc2133f5049049e02da0f0531be75912071",
+  "geometrySha256": "c927342ac9b9a1755034adb45cd060a4345861bd3683ed6d1ab14f2fd9bfe61a",
+  "holdout": "Two checkerboard directions and lower/upper quartile edge holdout on each axis. Keep insufficient partitions.",
+  "injection": {
+    "peak": 2,
+    "rToHalphaNormalizedAmplitude": [
+      0.0,
+      0.025,
+      0.05
+    ],
+    "scope": "Same positive diffuse sky in both pointings. Smooth added field constant at scale of each 11x11 sample box. Compare change of the corrected cell median against median of corrected site increments, both on common support. Ratios are a sensitivity bracket, not a calibrated line response.",
+    "sigmaCells": [
+      0.8,
+      2.5
+    ]
+  },
+  "maxCondition": 100,
+  "minTraining": 8,
+  "minValidation": 4,
+  "models": [
+    "none",
+    "offset",
+    "plane"
+  ],
+  "sampling": "81 sites per cell, nearest pixel, 11-by-11 median, confidence >=80 throughout, exclude samples within 10 arcsec of a Gaia source. Reject values at >=80 percent of detector saturation.",
+  "schema": "BKL046_IC1805_IGAPS_SEAM_TEST_V1",
+  "scope": "Relative seam and deterministic sensitivity on two epochs of one pointing pair. No absolute flux claim."
+}

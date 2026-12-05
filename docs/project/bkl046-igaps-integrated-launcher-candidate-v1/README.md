@@ -1,0 +1,7 @@
+# BKL-046 · Candidato integrato del launcher IGAPS
+
+Il launcher collega autorità, consumo persistente dell'enrollment, ammissione e lettura R4, ticket di bootstrap, verifica post-uscita e archivio. Autorizza il padre originale a concludere solo quando coincidono richiesta, prenotazione, identità del padre e impronte del rapporto. Richiede la rilettura dell'archivio e il codice zero del padre prima di chiamare il rilascio R4. Su errore conserva la prenotazione e passa i dettagli alla custodia.
+
+Il collaudo usa il codice R4 installato con un registro replica e processi Windows testimone. L'invocazione dell'adattatore avviene mediante lo shim di prova già verificato. Le chiavi delle revisioni sono effimere. Le ricevute di uscita PixInsight e di archivio finale sono simulate, mentre il registro replica emette le ricevute di acquisizione e rilascio effettive del collaudo. Il percorso positivo rilascia dopo l'uscita del padre. Un'impronta di fiducia errata impedisce l'avvio. Un errore post-uscita o una rilettura difforme trattengono la prenotazione.
+
+Il manifesto fissa separatamente i moduli e i controlli recuperati dai fascicoli precedenti. Restano da qualificare le capacità di produzione del supervisore, compresi avvio e chiusura dell'istanza PixInsight, emissione delle ricevute autentiche e pubblicazione su storage permanente. Il pacchetto è un candidato offline e non una prova nativa. L'ammissione canonica richiede ARB, RQ e il coordinatore. NOISE_FLUX/3 resta aperto.

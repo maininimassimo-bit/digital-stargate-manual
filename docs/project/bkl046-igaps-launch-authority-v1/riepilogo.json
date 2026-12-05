@@ -1,0 +1,23 @@
+{
+  "positive": true,
+  "negative": {
+    "trustPin": "IGAPS_AUTHORITY_PIN:trust",
+    "sameRoleKey": "IGAPS_AUTHORITY_ROLE_REUSE",
+    "rejectedArb": "IGAPS_AUTHORITY_REVIEW_SCOPE:arb",
+    "forgedRq": "IGAPS_AUTHORITY_SIGNATURE:rq",
+    "foreignArbAnchor": "IGAPS_AUTHORITY_RQ_ARB_PIN",
+    "foreignHost": "IGAPS_AUTHORITY_DEPLOYMENT_BINDING",
+    "expired": "IGAPS_AUTHORITY_ENROLLMENT_BINDING",
+    "foreignSigner": "IGAPS_AUTHORITY_SUPERVISOR_KEY",
+    "enrollmentReused": "IGAPS_AUTHORITY_ENROLLMENT_ALREADY_USED",
+    "expiresBeforeOriginal": "IGAPS_AUTHORITY_ENROLLMENT_EXPIRED_BEFORE_ORIGINAL",
+    "admissionDenied": "IGAPS_AUTHORITY_ADMISSION",
+    "originalReservation": "IGAPS_AUTHORITY_ORIGINAL_BINDING",
+    "expiresAfterAdmission": "IGAPS_AUTHORITY_ENROLLMENT_EXPIRED_AFTER_ADMISSION",
+    "invalidReadback": "IGAPS_AUTHORITY_TICKET_READBACK"
+  },
+  "cryptographyActual": true,
+  "registryAdmissionSimulated": true,
+  "realReviewReceiptsProduced": false,
+  "pixInsightStarted": false
+}

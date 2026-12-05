@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_UVIS_F814W_PEER_VETO_TRANSFER_CONTROL_V1",
+  "target": "NGC 2808, GO-11665, two long UVIS F814W FLCs, both detectors",
+  "selectionSha256": "60b680e82c100170409b859e54db4c81d004ef9d36632de7d37ca1ed20d7a201",
+  "inputsSha256": "86807cfb20762c833c6e4f3003ddf3d0f2a8d57d06dc99227803eda1528b768f",
+  "maskReceiptSha256": "4a555ffee0282bdec4cb781941117d5d2f48139afa86d6c1eb8f5db9827df239",
+  "contingencySha256": "54e3d113c9ad8c04eb542b5f14f16cc2257f71d2db30baa7bf91519ae8f3299b",
+  "population": "All 1024 mask-blind transient-like candidates frozen in the existing selection. Keep all denominators and require both masks to have rejected all 1024 in the existing contingency.",
+  "rules": "Apply the Omega single-sample and four-sample criteria without adjustment. With the existing peer correspondence, usable means DQ excluding bit 4096 is 0 or 64 and recomputed peer DQ256 mask equals 1. Consider only central rejected pixels whose archived DQ has no 4096 and no other disqualifying flag.",
+  "endpoint": "Count how often each rule would let through a vetoed transient-like central pixel, before any source-aperture checks. Any readmission shows that peer cleanliness alone cannot guarantee retention of all existing vetoes in this control panel.",
+  "limitations": "Retrospective transfer test, candidate labels only, no ground truth, no image writes, no field-wide error-rate estimate, no scientific closure."
+}

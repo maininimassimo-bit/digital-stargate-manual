@@ -1,0 +1,21 @@
+{
+ "schema": "BKL046_M8M20_OFFSET_EDGE_SIGNAL_PRESERVATION_V1",
+ "axis": ["DIFFUSE_BACKGROUND/1","DIFFUSE_BACKGROUND/3"],
+ "referenceSha256": "a84d66047802b999c61cce84b80e2cf79dc85032532fc9b30cf6c015684a9564",
+ "jointSha256": "b2b5d50339ccc6bff9718c0c6587427f0492e456b21795d1a403e44abef44a6b",
+ "centralControlsSha256": "78a1c8e8a5efe702155c8cc97b14c3798e76aa7c13e2d0e33319ac753bab96c9",
+ "injectionPeakADU": 2,
+ "sensitivity": 0.05,
+ "apertureRadius": 0.65,
+ "profiles": [
+   {"name":"shortCenter","x":0,"y":0,"sigmaX":0.38,"sigmaY":0.045,"degrees":0,"control":"shortFilament"},
+   {"name":"shortLeft","x":-0.8,"y":0,"sigmaX":0.38,"sigmaY":0.045,"degrees":90},
+   {"name":"shortTop","x":0,"y":-0.8,"sigmaX":0.38,"sigmaY":0.045,"degrees":0},
+   {"name":"shortCorner","x":0.75,"y":0.75,"sigmaX":0.38,"sigmaY":0.045,"degrees":45},
+   {"name":"broadCenter","x":0,"y":0,"sigmaX":0.58,"sigmaY":0.39,"degrees":0,"control":"broadDiffuse"},
+   {"name":"broadEdge","x":0.8,"y":0,"sigmaX":0.58,"sigmaY":0.39,"degrees":0},
+   {"name":"broadCorner","x":-0.75,"y":0.75,"sigmaX":0.58,"sigmaY":0.39,"degrees":45}
+ ],
+ "decision": "Use all 27 unscaled pairs, fixed common support, and refit an offset and a plane before and after each 2 ADU injection. Use aperture centered on profile and whole common-support L2 estimator inherited from historical controls. For complementary fits separately test the two checkerboard sets and four held-out edge bands, using 10 percent median improvement and no P90 increase versus offset. Report each exception, including a held-out pass followed by >5 percent signal damage.",
+ "limitations": "The shapes, shifts and rotations are bundled scenarios. Reused real pose pairs and known injection truth only during evaluation; no absolute sky or independent optical reference. No PixInsight or scientific closure."
+}

@@ -1,0 +1,10 @@
+{
+ "schema": "BKL046_IC1805_TIME_BRACKET_BACKGROUND_V1",
+ "axis": ["DIFFUSE_BACKGROUND/1","DIFFUSE_BACKGROUND/2","DIFFUSE_BACKGROUND/3"],
+ "referenceSha256": "636ed2f17a6a5315a87808afad6f05e6c309fc8bed1f0aa47ca5fc9bcac6c9a8",
+ "profileProtocolSha256": "00ee025a3397ab50570b980c2b8d69a859363ba7e6f50930f74c0bf3604d32b2",
+ "sourceInputs": "Reverify original registered unit-scale cells and all 72 IC 1805 target/reference pairs. Freeze their shared geometric mask and EXIF capture times.",
+ "estimator": "Fit offset and plane to each neighboring exposure minus the same reference, using the nearest earlier and later eligible exposures excluding the target and reference. Linearly interpolate coefficients by capture time. Abstain without a bracket. No target value enters fitted models given the frozen geometry.",
+ "endpoints": "On the unmodified excluded target, compare interpolated plane versus interpolated offset for the entire field, each checkerboard group and the four edges. Preserve the inherited 10 percent median gain and no P90 increase requirement. Also report direct fit as diagnostic only. Measure differential bias after all seven fixed 2 ADU injections without modifying the fitted forecast.",
+ "limits": "Offline interpolation uses one later exposure. Signal preservation tests algebraic independence conditional on frozen masks. Other exposures share scene and camera and do not identify absolute optical background. No PixInsight or scientific closure."
+}

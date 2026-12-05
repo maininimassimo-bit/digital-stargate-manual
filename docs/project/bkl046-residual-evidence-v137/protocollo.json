@@ -1,0 +1,60 @@
+{
+  "schema": "BKL046_47TUC_FROZEN_CROSS_PROGRAM_CENTROID_TRANSFER_V1",
+  "axes": [
+    "PSF_PIXEL/1",
+    "PSF_PIXEL/2",
+    "PSF_PIXEL/3"
+  ],
+  "catalog": "f3a171499c89732dee94a6c68c9b9ae5ed4685c3602404708fb071523949ede5",
+  "peakCode": "4517197c1b9d183354bc2a9d6c8c18e41e08e0db585f4c560f987f959884a4b2",
+  "fixedCode": "cb9f4f0b6576a99b4f7cfa8a5cf1092afe9c11fb140555b9e35f76c4f06a48bd",
+  "anchor": "iaby01kjq",
+  "referenceCone": [
+    5.658,
+    -72.064,
+    0.056
+  ],
+  "selection": "Use the 35s anchor GO-11452 and all four previously frozen GO-11444 F606W exposures of 47 Tuc. All 16 chip transitions; common holds and thresholds from v136. Subtract each Gaia source epoch transport. Separate registration based on disjoint training sources for each chip/exposure. Retain common-support and training failures. The archive WCS can share Gaia references upstream.",
+  "minimumCommonPairs": 20,
+  "catalogRows": 9845,
+  "querySha256": "d2280e5729e6534f5409eb19d7afea452f3ab5256c4789531336e7fecee441cc",
+  "observations": {
+    "iaby01kjq": [
+      "47TUC",
+      11452,
+      35
+    ],
+    "iabj01yuq": [
+      "NGC104",
+      11444,
+      350
+    ],
+    "iabj01yvq": [
+      "NGC104",
+      11444,
+      350
+    ],
+    "iabj01yxq": [
+      "NGC104",
+      11444,
+      350
+    ],
+    "iabj01yzq": [
+      "NGC104",
+      11444,
+      350
+    ]
+  },
+  "inheritedMeasureSha256": "1ce4ab7d6492264ca19433d1eea2261062124693cc8019c8a857f12b36d1e0d2",
+  "diagnostics": "Count the OR of all DQ pixels in refused fixed-centre apertures and record astrometric solution types for Gaia-quality refusals. Diagnostics do not change selection.",
+  "targets": [
+    "iabj01yuq",
+    "iabj01yvq",
+    "iabj01yxq",
+    "iabj01yzq"
+  ],
+  "anchorDirectory": "BKL046-WFC3-EE-ammassi-v1",
+  "anchorManifest": "3d6bf1d72f4966fbcdf8620b44294cca7815c9ce764158719cd82c9bbf2dbea7",
+  "ditherDirectory": "BKL046-WFC3-47Tuc-dither-Gaia-v1",
+  "ditherManifest": "9c5dbb07b42d1b5dd916ef8335a2587ede13ea795160f289d0752b8bf3430b25"
+}

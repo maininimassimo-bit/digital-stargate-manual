@@ -1,0 +1,41 @@
+{
+  "apertureControl": "Record the smoothing-induced flux change before per-star shape normalization inside the same 12-pixel aperture.",
+  "axes": [
+    "FILTER_COLOR/3",
+    "PSF_PIXEL/2",
+    "PSF_PIXEL/3"
+  ],
+  "bands": [
+    "halpha",
+    "r_i",
+    "i"
+  ],
+  "endpointAperture": 12,
+  "fixedTransfer": "Fit each same-year 0834o source only on even Gaia hash IDs; evaluate all four reserved visits on odd IDs.",
+  "isolationArcsec": 10,
+  "kernelTarget": "Circular covariance with variance equal to max eigenvalue from either band plus 0.5 pixel squared. Circular and elliptical kernels share trace per band.",
+  "localControl": "Fit on even Gaia hash IDs in each target as a separate control; score identical odd IDs.",
+  "magnitudeRange": [
+    13,
+    18
+  ],
+  "momentRadius": 7,
+  "purpose": "Compare profile shape under exactly normalized aperture sums, after measured centroid alignment. Keep training and validation inventories separate.",
+  "schema": "BKL046_IC1805_IGAPS_ELLIPTICAL_PSF_TRANSFER_V1",
+  "targetFields": [
+    "0834_nov2003",
+    "0834_nov2013",
+    "0842o_nov2003",
+    "0842o_nov2013"
+  ],
+  "targetFrameReceipt": "d2d13578812ca6d6d629b2380dfd24a770e934d5169d08cf8fea841fe796f865",
+  "trainingFields": [
+    "0834o_nov2003",
+    "0834o_nov2013"
+  ],
+  "trainingInputs": {
+    "catalog": "d2976d0ce4e7801258ba4d5b878f964e08a09e08ca307883dc10391a46b9f8ad",
+    "frames": "9f2f44db691c31316754735e2036c85250802210b9dd819a4c51afd68fa63b54",
+    "maps": "94999d60422202ab0be2c9399744254c82171afbe84a65726a6177a0da66bf48"
+  }
+}

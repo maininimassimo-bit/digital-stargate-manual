@@ -1,0 +1,8 @@
+{
+ "schema": "BKL046_OMEGA_PERSISTENT_SUPPORT_BOUND_V1",
+ "inputSha256": "d213478ae52642549c0aea780681a13b5ab22ad088b96edee1d5324a8a46cda7",
+ "scope": "All 52 persistent paired injections from the verified differential-flux replay. Keep exact input electrons and non-4096 DQ. Test additive relaxation of the mask at known injected positions only.",
+ "variants": "Baseline recomputed, ideal center only in primary, ideal center in both poses, all support in primary, all support in both poses. Readmission uses knowledge of the synthetic injection and is an upper bound. Do not use it as an operational rule.",
+ "endpoint": "Agreement within 5 percent of planned flux in both poses, with per-pose minima and cohort transitions. Flag residual failure after the full-support bound as fixed non-4096 DQ. Normalization and rows are unchanged.",
+ "scopeLimit": "One pair, known support, no calibrated aperture or scientific closure."
+}

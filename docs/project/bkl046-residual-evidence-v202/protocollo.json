@@ -1,0 +1,106 @@
+{
+  "schema": "BKL046_DRIZZLE_STDIO_ENDPOINT_R4_ISOLATED_PROTOCOL_V1",
+  "axes": [
+    "CFA_DITHER_DRIZZLE/3",
+    "VERSION_BACKEND/2"
+  ],
+  "pins": {
+    "binding": {
+      "path": "O:\\BKL046-Drizzle-R4-FD3-v1\\binding.py",
+      "sha256": "b5fc89794259642aedd137ebc9c09285cfc26ac6a423228dd10d6742aa2113a9"
+    },
+    "collector": {
+      "path": "O:\\BKL046-Drizzle-R4-FD3-v1\\collect_binding.py",
+      "sha256": "4ced281ebc10ee4dcec43e42b0d98ae8ed2846c92d10eb3d4fa42db1c2f4603c"
+    },
+    "r4": {
+      "path": "K:\\DigitalStarGate\\pixinsight-coordination-20261114-r1\\coordinator.py",
+      "sha256": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335"
+    },
+    "fixture": {
+      "path": "original.py",
+      "sha256": "fd9f79420abc7b6e58c84693a8566777edc269f41844e5d0227fb95295d359c4"
+    },
+    "announce": {
+      "path": "O:\\BKL046-Drizzle-helper-rendezvous-v1\\announce.cjs",
+      "sha256": "2e82b820c9a33c05fec21c86d481fbe3ca3b58941ddc0a711ef2896f2c0ad22b"
+    },
+    "guardian": {
+      "path": "guardian.py",
+      "sha256": "d63721692e70cae499f067437bedd1e5d1ff553a389f16bfc8953032b2176985"
+    },
+    "originalFixture": {
+      "path": "testimone.py",
+      "sha256": "4640f9e1161311c659753336ca3581d8913c54cf8ea6ae0f19e411578ae23b4a"
+    },
+    "measure": {
+      "path": "misura.py",
+      "sha256": "b6da227b3eb423f7f2b6cf299b784a739c94d4061c631b1face8574abbf77d99"
+    },
+    "native_identity": {
+      "path": "native_identity.py",
+      "sha256": "fe483b726bf092f9b809bb9a8cc000ac253dbcb3e28560c8643d0029c4bfcc97"
+    },
+    "supervisore": {
+      "path": "O:\\BKL046-Drizzle-supervisore-consegna-v1\\supervisore.py",
+      "sha256": "6f56c7d74cd294e90956e6d1b8e3f30703064a1fa5b479b74c0570ab83e68ab3"
+    },
+    "rendezvous": {
+      "path": "O:\\BKL046-Drizzle-helper-rendezvous-v1\\rendezvous.py",
+      "sha256": "898fc949b77fadb7cd88e5375f0ab8384941b25360fdab259d94ff233a94e745"
+    },
+    "terminale": {
+      "path": "O:\\BKL046-Drizzle-ricevuta-terminale-v1\\terminale.py",
+      "sha256": "04e1d94078065202b8f6bdffb3a0ce1be25d8e7480354ac1dc4ef0a25e524d92"
+    },
+    "window_identity": {
+      "path": "O:\\BKL046-Drizzle-layout-finestra-v1\\window_identity.py",
+      "sha256": "d72fbd41e026c6e6a4f8a446463f226ef71c05c867dffb59e87b7dfd4a13ad12"
+    },
+    "window_actions": {
+      "path": "O:\\BKL046-Drizzle-layout-finestra-v1\\window_actions.py",
+      "sha256": "ed48458ccdc5243c99910904e270ab49ec7903d3c6c13bc94583393a59bcada8"
+    },
+    "handoff": {
+      "path": "O:\\BKL046-Drizzle-handoff-layout-v1\\handoff.cjs",
+      "sha256": "e8d75c22fc944471a6489dda6a8c2fca7201d7f5f2293d86afe8244c2ea1eee8"
+    },
+    "transport": {
+      "path": "O:\\BKL046-Drizzle-trasporto-esclusivo-v1\\transport.cjs",
+      "sha256": "b0d82af27740ef90cb59b3b7b6302750be7d361c0177a59b87659e4648c8d2cc"
+    },
+    "authorityServer": {
+      "path": "authority.py",
+      "sha256": "baac3d121e83c440b6d5d65edee380f5764c9a44dfe2b446200b99a3b5f42869"
+    },
+    "channel": {
+      "path": "O:\\BKL046-IGAPS-pipe-originale-v1\\lease_channel.cjs",
+      "sha256": "b06b93c6109ec4b373405df4218ffdf5dbd9e2f2cb56cb230d01170bfbed166f"
+    },
+    "mailbox": {
+      "sha256": "d17df7e5efc6d6b9dcff93553528cb52418ab3a03872e33a01939ff739300744",
+      "path": "mailbox.py"
+    },
+    "preboot": {
+      "sha256": "fe63160147e2d36ec55ae9561461a591921706e49c24b5b83b58c9872247a073",
+      "path": "O:\\BKL046-Drizzle-R4-preboot-v1\\preboot.py"
+    },
+    "endpoint": {
+      "path": "endpoint.cjs",
+      "sha256": "b3ce177ebfdcd7e3c781b0763c791dfba6f60cf8c9f9f183122bf8c76afca5b4"
+    }
+  },
+  "scenarios": [
+    "success",
+    "changed-claim",
+    "changed-before-put",
+    "stale-mailbox"
+  ],
+  "r4Pins": {
+    "coordinator.py": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335"
+  },
+  "coordinatorPin": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335",
+  "bindingSourcePin": "b5fc89794259642aedd137ebc9c09285cfc26ac6a423228dd10d6742aa2113a9",
+  "collectorSourcePin": "4ced281ebc10ee4dcec43e42b0d98ae8ed2846c92d10eb3d4fa42db1c2f4603c",
+  "operation": "CENTERED_DRIZZLE_OS_WITNESS_ONLY"
+}

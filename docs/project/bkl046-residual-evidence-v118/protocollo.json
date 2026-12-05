@@ -1,0 +1,26 @@
+{
+  "schema": "BKL046_PSF_OFF_GRID_ELLIPTIC_V1",
+  "axes": ["PSF_PIXEL/1", "PSF_PIXEL/2", "NOISE_FLUX/1"],
+  "fitterSha256": "ec68c226d7cfe45a74c57303624403cb9b8035a7be9b59499597c132a7333665",
+  "widthsPixels": [0.55, 0.9, 1.35, 1.8],
+  "profiles": ["gaussian", "moffat-1.8", "moffat-3.5"],
+  "templateAspects": [0.65, 0.8],
+  "templateOrientationsDegrees": [0, 45, 90, 135],
+  "truthProfiles": ["gaussian", "moffat-1.8"],
+  "truthGeometry": [
+    {"label": "narrow", "majorFwhm": 0.62, "aspect": 0.73, "orientationDegrees": 27},
+    {"label": "broad", "majorFwhm": 1.67, "aspect": 0.83, "orientationDegrees": 71}
+  ],
+  "truthPhases": [[0.027, -0.033], [0.373, 0.041], [0.417, -0.368]],
+  "pixelCenters": [-3, -2, -1, 0, 1, 2, 3],
+  "gridPositionTenths": [-5,-4,-3,-2,-1,0,1,2,3,4,5],
+  "sourceElectrons": [250, 10000],
+  "backgroundElectronsPerPixel": 20,
+  "readNoiseElectronsRms": 4,
+  "replicatesPerScene": 256,
+  "seed": 460118,
+  "quadratureOrders": [20, 40],
+  "perPixelIntegralTolerance": 0.0000002,
+  "comparison": "The circular grid selects profile, width, flux, background and position. The nested elliptic grid adds aspect and angle. Use paired simulated observations and the exact previous weight and amplitude profiler.",
+  "scope": "Off-grid synthetic sensitivity only. Report finite-grid centroid and integrated model flux separately, with detector phase, width, flux and truth family retained."
+}
