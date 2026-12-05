@@ -53,3 +53,9 @@ Il generatore ISO NoCloud verifica SOF e impronte degli ingressi, poi lega all'i
 Il launcher verifica che il rapporto della posa leghi 24 tabelle e i due prodotti del cielo alla consegna, poi controlla l'immagine ISO e il TAR. Il guest ricalcola l'impronta del TAR ed esegue le verifiche di contenuto. I dischi ospitati su H hanno capacità virtuali dedicate di 40 GiB per il lavoro, 48 GiB per lo swap e 32 GiB per l'uscita. Il launcher misura RAM e commit disponibili prima dell'avvio e verifica che non sia già in corso un'altra post-elaborazione.
 
 La prova sintetica senza avvio ha accettato il pacchetto di test in sola ispezione e ha rifiutato il manifesto alterato, l'ISO modificato e il TAR troncato prima di creare il guest. L'avvio completo dipende dalle tabelle e dal cielo qualificati.
+
+## Rilettura e archiviazione delle uscite
+
+Il verificatore legge il risultato dal disco del guest dopo il marcatore terminale, controlla il TAR e le impronte dei singoli file, lega il risultato alla consegna e verifica i FITS. Il rapporto registra la forma delle estensioni DATA e STAT e controlla che il log mostri il caricamento dei 24 IFU. L'archivio definitivo viene nominato solo dopo le verifiche di contenuto.
+
+La prova sintetica ha riletto quattro FITS e ha respinto una terminazione incompleta, una modifica al disco e una ricevuta estranea. Il confronto con il cubo ESO pubblicato resta una verifica scientifica separata.
