@@ -1,0 +1,81 @@
+{
+  "schema": "BKL046_A826_MAKE_CUBE_RUNTIME_PLAN_V1",
+  "packageSha256": "4133d6873d3613913382d65bda1389aac4234ad701a57d42f06884cf278cc77a",
+  "sourceSha256": "c74a958eb3c02b3e209dcecff63700db557d2f3fd186a64d9b3df4aa5054c658",
+  "debPatchesSha256": "0d21c37beee4c100d8ad4fbe03e2bf96808ac41b70a59e10eaf1892ca133943c",
+  "module": "/usr/lib/x86_64-linux-gnu/cpl/plugins/muse-2.8.7/muse_scipost_make_cube.so",
+  "moduleSha256": "215af17d497f616fd4e16f41a786013327b65d65ef7fe750dcff9214512bf2fc",
+  "moduleBytes": 487112,
+  "requiredSymbols": [
+    "muse_pixtable_load_restricted_wavelength",
+    "muse_postproc_cube_load_output_wcs",
+    "muse_postproc_cube_resample_and_collapse",
+    "muse_wcs_position_celestial"
+  ],
+  "recipeOptions": {
+    "lambdamin": {
+      "default": "4000.",
+      "values": []
+    },
+    "lambdamax": {
+      "default": "10000.",
+      "values": []
+    },
+    "format": {
+      "default": "Cube",
+      "values": [
+        "Cube",
+        "Euro3D",
+        "xCube",
+        "xEuro3D"
+      ]
+    },
+    "resample": {
+      "default": "drizzle",
+      "values": [
+        "nearest",
+        "linear",
+        "quadratic",
+        "renka",
+        "drizzle",
+        "lanczos"
+      ]
+    },
+    "crtype": {
+      "default": "median",
+      "values": [
+        "iraf",
+        "mean",
+        "median"
+      ]
+    },
+    "crsigma": {
+      "default": "15.",
+      "values": []
+    },
+    "rc": {
+      "default": "1.25",
+      "values": []
+    },
+    "ld": {
+      "default": "1",
+      "values": []
+    },
+    "pixfrac": {
+      "default": "0.8,0.8",
+      "values": []
+    },
+    "dlambda": {
+      "default": "0.0",
+      "values": []
+    }
+  },
+  "librarySha256": "0e2e6a2768616cac5e30cef0a31507a05915e56bdaaa88dbb96a1e4be8a67a57",
+  "expectedDebianVersions": {
+    "esorex": "3.13.6+ds-1",
+    "cpl-plugin-muse": "2.8.7+dfsg-3"
+  },
+  "installedIdentityChecked": false,
+  "recipeExecuted": false,
+  "scientificClosure": false
+}

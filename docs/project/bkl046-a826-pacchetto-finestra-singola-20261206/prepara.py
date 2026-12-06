@@ -126,7 +126,7 @@ def prepare(runtime, archive, pose, receipt_sha, completion_path, completion_sha
         sof="reduced-window.fits PIXTABLE_OBJECT\noutput-wcs.fits OUTPUT_WCS\n"
         (stage/"window.sof").write_bytes(sof.encode("ascii"))
         options=["--resample=drizzle","--crtype=median","--crsigma=15","--rc=1.25",
-                 "--ld=1","--dlambda=1.25","--pixfrac=0.8,0.8","--format=sdpCube",
+                 "--ld=1","--dlambda=1.25","--pixfrac=0.8,0.8","--format=Cube",
                  "--lambdamin="+geom["inputWindowAngstrom"][0],"--lambdamax="+geom["inputWindowAngstrom"][1]]
         result={"schema":"BKL046_A826_POSE_WINDOW_PACKAGE_V1","pose":pose,"stage":record["stage"],
                 "fullComparisonSha256":completion_sha,"archiveReceiptSha256":receipt_sha,

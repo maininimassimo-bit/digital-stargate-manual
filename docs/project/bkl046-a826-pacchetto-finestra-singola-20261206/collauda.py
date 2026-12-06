@@ -14,7 +14,7 @@ def write_json(path,value):
     return sha256(raw).hexdigest()
 
 
-def main(runtime,out):
+def main(runtime,out,receiver=None):
     sys.path.insert(0,str(runtime))
     import numpy as np
     from astropy.io import fits
@@ -79,6 +79,7 @@ def main(runtime,out):
         assert ok["wcs"]["selectedFullZeroBasedPlanes"]==list(range(15,26))
         assert ok["wcs"]["verifiedWorldCoordinateCount"]==99
         assert ok["recipeExecuted"] is ok["scientificEquivalenceVerified"] is False
+        assert "--format=Cube" in ok["recipeOptions"] and "--format=sdpCube" not in ok["recipeOptions"]
         for filename in ("output-wcs.fits","reduced-window.fits"):
             with fits.open(positive/filename,checksum=True) as a, fits.open(clone/filename,checksum=True) as b:
                 for x,y in zip(a,b,strict=True):
@@ -88,6 +89,38 @@ def main(runtime,out):
         def cut_proof(path):
             return {k:v for k,v in json.loads((path/"window-table.json").read_bytes()).items() if k!="outputSha256"}
         assert cut_proof(positive)==cut_proof(clone)
+        receiver_report=None
+        if receiver:
+            gate=runpy.run_path(str(receiver))["verify_package"]
+            rx_failures={}
+            rx_receipt=positive/"consegna-finestra.json"
+            rx_sha=m["digest"](rx_receipt)
+            checked=gate(positive,rx_sha,stage)
+            assert checked["memberCount"]==5 and checked["recipeOptions"]==ok["recipeOptions"]
+
+            def rx_reject(want,operation):
+                try:
+                    operation()
+                except ValueError as exc:
+                    assert want in str(exc),str(exc)
+                    rx_failures[want]=True
+                else:
+                    raise AssertionError(f"Unexpected receiver acceptance {want}")
+
+            rx_reject("PACKAGE_RECEIPT_DIGEST_DIFFERS",lambda:gate(positive,"b"*64,stage))
+            rx_reject("PACKAGE_STAGE_DIFFERS",lambda:gate(positive,rx_sha,m["STAGES"][1]))
+            rx_reject("INCOMPLETE_OR_UNEXPECTED_INPUTS",lambda:gate(archive,rx_sha,stage))
+            tampered=clone/"reduced-window.fits"
+            content=tampered.read_bytes()
+            tampered.write_bytes(b"X"+content[1:])
+            rx_reject("PACKAGE_MEMBER_DIGEST_DIFFERS",lambda:gate(clone,m["digest"](clone/"consegna-finestra.json"),stage))
+            tampered.write_bytes(content)
+            downgraded=repeat|{"recipeOptions":["--format=sdpCube" if opt=="--format=Cube" else opt
+                                             for opt in ok["recipeOptions"]]}
+            new_sha=write_json(clone/"consegna-finestra.json",downgraded)
+            rx_reject("PACKAGE_RECIPE_OPTIONS_DIFFERS",lambda:gate(clone,new_sha,stage))
+            receiver_report={"checkedMembers":checked["memberCount"],"rejections":rx_failures,
+                             "receiverSha256":m["digest"](receiver),"installedRuntimeChecked":False}
         failures={}
 
         def reject(label,message,action):
@@ -117,7 +150,7 @@ def main(runtime,out):
             runtime,archive,1,receipt,compare,comparison,tmp/"wrong-table"))
     result={"schema":"BKL046_A826_WINDOW_PACKAGE_SYNTHETIC_QUALIFICATION_V1",
             "packageBuilderSha256":sha256(reader.read_bytes()).hexdigest(),"fixtureSynthetic":True,
-            "deterministicSciencePayloads":True,"fitsChecksumTimestampsPreserved":True,"accepted":semantic(ok),"rejected":failures,"regeneratedCubeUsed":False,
+            "receiverFixture":receiver_report,"deterministicSciencePayloads":True,"fitsChecksumTimestampsPreserved":True,"accepted":semantic(ok),"rejected":failures,"regeneratedCubeUsed":False,
             "nativeRecipeExecuted":False,"scientificClosure":False}
     with out.open("x",encoding="utf-8",newline="\n") as f:
         json.dump(result,f,indent=2,allow_nan=False)

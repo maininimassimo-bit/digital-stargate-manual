@@ -5,3 +5,5 @@ Il preparatore richiede una ricevuta di archivio per una delle quattro pose A826
 Nel collaudo sintetico la tabella conserva 19 righe nella finestra. Due invocazioni producono gli stessi pixel, gruppi di righe, metadati scientifici e trasformazioni WCS. Le checksum FITS restano valide e le impronte dei singoli file possono variare per i commenti di timestamp. Il rapporto sintetico ripetuto ha impronta identica. Sono stati respinti una posa scambiata, le impronte errate delle due ricevute, un collegamento a cubo diverso e la modifica della tabella ridotta a dimensione invariata. Nessun pacchetto viene pubblicato in questi casi.
 
 Il pacchetto reale richiede la ricevuta e il cubo della prima posa, ancora in elaborazione. Prima di attribuire equivalenza occorrono l'esecuzione separata con il modulo verificato e il confronto sui cinque canali interni.
+
+Il formato del comando separato è Cube. La ricetta integrale usa sdpCube, valore assente dal modulo make_cube. Il confronto scientifico richiede DATA e STAT e verifica la griglia, indipendentemente dal diverso involucro FITS.
