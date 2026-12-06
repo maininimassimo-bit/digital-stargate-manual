@@ -1,0 +1,7 @@
+# BKL-046 — capacità dei prodotti MUSE A826
+
+Il log storico identifica quattro prodotti per la prima posa: cubo, immagine del campo, immagine delle slice affiancate e tabella di pixel ridotta. Il sorgente MUSE 2.8.7 collega subtract-model al ramo che usa le righe e il continuo di cielo già forniti, evitando il ramo che duplica la tabella per stimare un nuovo modello. Le sottotabelle per slice avvolgono i dati della tabella madre. L'indice temporaneo ifuslice vale circa 1,34 GB se tutte le righe in ingresso sono ancora presenti. Esistono ulteriori allocazioni non dimensionate in questa verifica.
+
+Il modello di spazio assume la geometria storica di 319 × 309 × 3801, tre piani da quattro byte per voxel per la quota cubo, 1.152 slice, un piano Float32 per l'immagine affiancata e una riserva esplicita di 1 GiB per metadati e altri costi. Per le larghezze medie simulate di 50, 100 e 200 colonne per slice, il costo stimato è 14,72–17,16 GiB sul disco di uscita da 32 GiB e 23,44–25,88 GiB sul disco di lavoro da 40 GiB, comprendendo la copia degli ingressi nel secondo caso. A parità delle altre ipotesi il primo limite si raggiunge oltre circa 1.065 colonne medie per slice.
+
+Il dimensionamento usa gli ingressi fissati e la geometria storica. Le dimensioni effettive e il margine dello spazio di lavoro saranno verificati dal nuovo risultato. L'analisi non legge i dischi aperti del guest. La replica del rapporto coincide con SHA-256 dbc72e88f8951c0e3db24b9fbbf1141cf600265085d5a9e0bd030d31938c5437.
