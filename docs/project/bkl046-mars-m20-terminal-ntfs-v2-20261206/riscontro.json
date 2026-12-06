@@ -1,0 +1,84 @@
+{
+  "admissionRequested": false,
+  "cases": {
+    "aliasOnWire": {
+      "acknowledged": false,
+      "custodyReads": 0,
+      "replayRejected": true,
+      "result": "M20_TERMINAL_CLAIM_ALIAS"
+    },
+    "badReview": {
+      "acknowledged": false,
+      "custodyReads": 3,
+      "replayRejected": true,
+      "result": "M20_DIAGNOSTIC_REVIEW_UNVERIFIED"
+    },
+    "extraDiagnostic": {
+      "acknowledged": false,
+      "custodyReads": 0,
+      "replayRejected": true,
+      "result": "M20_TERMINAL_CLAIM_SCOPE"
+    },
+    "foreignBaseline": {
+      "acknowledged": false,
+      "custodyReads": 0,
+      "replayRejected": true,
+      "result": "M20_TERMINAL_BASELINE_PIN"
+    },
+    "foreignRequest": {
+      "acknowledged": false,
+      "custodyReads": 0,
+      "replayRejected": true,
+      "result": "M20_TERMINAL_CLAIM_SCOPE"
+    },
+    "foreignStart": {
+      "acknowledged": false,
+      "custodyReads": 0,
+      "replayRejected": true,
+      "result": "M20_TERMINAL_CLAIM_SCOPE"
+    },
+    "heldAlias": {
+      "acknowledged": false,
+      "custodyReads": 2,
+      "replayRejected": true,
+      "result": "M20_TERMINAL_HELD_PIN:after"
+    },
+    "lostAdmission": {
+      "acknowledged": false,
+      "custodyReads": 0,
+      "replayRejected": true,
+      "result": "M20_TERMINAL_ADMISSION_LOST"
+    },
+    "noReview": {
+      "acknowledged": true,
+      "custodyReads": 3,
+      "replayRejected": true,
+      "result": "INCONCLUSIVE_MISSING_DIAGNOSTIC"
+    },
+    "ok": {
+      "acknowledged": true,
+      "custodyReads": 3,
+      "replayRejected": true,
+      "result": "NO_COVERAGE_EVIDENCE_READY_FOR_REVIEW"
+    },
+    "olderSchema": {
+      "acknowledged": false,
+      "custodyReads": 0,
+      "replayRejected": true,
+      "result": "M20_TERMINAL_CLAIM_SCOPE"
+    },
+    "wrongAfterDigest": {
+      "acknowledged": false,
+      "custodyReads": 1,
+      "replayRejected": true,
+      "result": "LOCAL_CUSTODY_REQUEST_DIFFERS"
+    }
+  },
+  "diagnosisSimulated": true,
+  "nativeExecutions": 0,
+  "realLocalMessagePipe": true,
+  "realNtfsCustody": true,
+  "scientificClosures": 0,
+  "simulatedPriorOrionAndConsent": true,
+  "verifiedOriginalProcess": true
+}
