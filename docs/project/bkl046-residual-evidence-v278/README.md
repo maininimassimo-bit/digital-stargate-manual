@@ -1,0 +1,5 @@
+# BKL-046 — Rendiconto v278
+
+L'addendum integra i risultati ZTF successivi a v277 negli assi DIFFUSE_BACKGROUND/2 e NOISE_FLUX/1. La separazione dei termini è stata esaminata con iniezioni sul supporto reale e con livelli osservati su più notti. Le sostituzioni di bias e flat usano le mappe archiviate. Il riscontro contemporaneo e i log di pipeline mostrano l'estensione del fondo elevato su quattro quadranti e l'aumento della varianza. Conserva il supporto insufficiente a 32 px e l'analisi supplementare a 16 px.
+
+Gli input delle undici fonti sono stati riletti ai commit esatti e confrontati byte per byte con le copie locali. L'archivio include le fonti e il consolidatore. La rigenerazione ha prodotto gli stessi byte. Il rendiconto conserva 4.920 requisiti e 14.521 criteri di tracciabilità, con 25 assi aperti in 7 famiglie e 19 criteri Owner aperti. Zero chiusure scientifiche. Restano da qualificare la misura nativa, l'incertezza calibrata, l'attribuzione causale e il trasferimento completo dei materiali storici.
