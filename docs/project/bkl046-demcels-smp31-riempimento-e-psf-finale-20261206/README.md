@@ -34,4 +34,4 @@ della saturazione, l'incertezza e la trasferibilità a campi
 indipendenti.
 
 Le due esecuzioni hanno prodotto lo stesso SHA-256 per il JSON:
-ef3874e3a098e4d70793bfb5dddce910f7ad4f98eb1e11f63f0c48619afd1d6.
+ef3874e3a098e4d70793bfb5ddddce910f7ad4f98eb1e11f63f0c48619afd1d6.
