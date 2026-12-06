@@ -302,6 +302,14 @@ Non aggiornare Windows, ASCOM, CPWI, N.I.N.A. o i driver immediatamente prima di
 - revisione account e sicurezza;
 - aggiornamento inventario tecnico.
 
+### Archiviazione dei log storici ASCOM
+
+Il 6 dicembre 2026 sono stati archiviati 658 log ASCOM storici (79,87 GiB) in `D:\ASCOM-Archive\2026-12-06-verified` sull'EAGLE. Il manifesto `verified-sha256.csv` registra percorso relativo, dimensione e hash delle copie. Il registro `removed-from-c.csv` documenta gli originali rimossi dopo la verifica. Il riscontro finale ha confermato 658 copie presenti, zero originali residui tra i file archiviati e 80,17 GiB liberi su C:. Quattro log TS Shelter in uso o modificati durante l'intervento sono rimasti su C:.
+
+Per ripetere l'intervento, selezionare solo i log storici chiusi, mantenere i percorsi relativi e verificare gli hash SHA-256 prima di rimuovere gli originali. Se un file è in uso o cambia durante la verifica, lasciarlo nella posizione originale. Al termine, confrontare i due registri, rilevare lo spazio libero e verificare che gli orari dei campioni avanzino nel feed meteo dell'app e sul portale.
+
+Durante il trasferimento EAGLE Health ha avuto un'interruzione temporanea. Al ricontrollo successivo il punteggio era 100/100 con 5 segnali correnti su 5 alle 14:43:10, il feed meteo dell'app riportava una misura delle 14:42:54 e la telemetria del portale risultava corrente alle 14:43:09 (ora di Manciano). Vedi [Stato osservatorio](../status/index.md).
+
 ## 6.17 Dati da validare
 
 - modello e generazione hardware esatta dell’EAGLE;
