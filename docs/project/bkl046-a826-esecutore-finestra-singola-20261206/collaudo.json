@@ -1,0 +1,36 @@
+{
+  "cases": [
+    {
+      "scenario": "accepted",
+      "status": "PRODUCTS_READY_FOR_COMPARISON",
+      "error": null
+    },
+    {
+      "scenario": "nonzero",
+      "status": "FAILED",
+      "error": "RECIPE_EXIT_NONZERO"
+    },
+    {
+      "scenario": "missing",
+      "status": "FAILED",
+      "error": "PRODUCT_MISSING_OR_NOT_ORDINARY DATACUBE_FINAL.fits"
+    },
+    {
+      "scenario": "truncated",
+      "status": "FAILED",
+      "error": "PRODUCT_FITS_FRAMING_DIFFERS DATACUBE_FINAL.fits"
+    },
+    {
+      "scenario": "mutated",
+      "status": "FAILED",
+      "error": "PACKAGE_MEMBER_DIGEST_DIFFERS reduced-window.fits"
+    },
+    {
+      "scenario": "changedExecutable",
+      "status": "FAILED",
+      "error": "ESOREX_CHANGED_AFTER_VERIFY"
+    }
+  ],
+  "synthetic": true,
+  "recipeExecuted": false
+}
