@@ -1,0 +1,1172 @@
+{
+  "schema": "BKL046_SMP31_REAL_800S_SATURATION_WITH_590S_REFERENCE_V1",
+  "inputs": {
+    "control": [
+      "BKL046-DeMCELS-SMP31-controllo-590s-20261206/verifica.py",
+      "a11449d2b9f89b57c6c9e2e72f5ebd82e8a8b92409d08fe0cf0995fe7606a446"
+    ],
+    "align": [
+      "BKL046-DeMCELS-SMP31-scala-allineamento-stelle-20261206/verifica.py",
+      "a1d2291f4d3842d8df9482be58537d276b05df064673e51c5de091f22f92fd0f"
+    ],
+    "wing": [
+      "BKL046-DeMCELS-SMP31-ali-native-20261206/verifica.py",
+      "964e7b5ef4b3d3cfdac3278ad7fbdf8fd75e61e9bf795add88677c55458d0eb5"
+    ],
+    "calibration": [
+      "BKL046-DeMCELS-SMP31-calibrazione-pose-lunghe-20261206/riscontro.json",
+      "5da789d5a16efcaeed87b8177dd6dc90bb5ec89034f72583285e851dca5398e9"
+    ],
+    "catalog": [
+      "BKL046-DeMCELS-nebulose-Gaia-veduta-20261206/LMC-SMP-31-gaia.csv",
+      "9ae4a38ecd64252a46882649bb48414bd8328c77eb3cc9d0b3615567d98c92f3"
+    ],
+    "calibrationCode": [
+      "BKL046-DeMCELS-SMP31-calibrazione-pose-lunghe-20261206/verifica.py",
+      "3ce5d19cc3d7d59fdb41ae9d62c97d18ae704f020d7e0d8f67f8445950964874"
+    ],
+    "psf": [
+      "BKL046-DeMCELS-N662-trasferimento-stellare-2D-20261206/misura-covarianze.py",
+      "bc39fce232626a7355280a559153f7f62620de3816b93e0cffa470f3fd199282"
+    ],
+    "gaussian": [
+      "BKL046-DeMCELS-N662-trasferimento-stellare-2D-20261206/trasferisci.py",
+      "32c91786cfc2188b08e34a439da6e27d4d9a478eb6f705a763720ccf70136b26"
+    ],
+    "photometry": [
+      "BKL046-DeMCELS-SMP31-fotometria-breve-20261206/misura.py",
+      "5784037834a7fc4d08176d0a069cfe2aa2fde1db09f61f43cc6b9a42ab7ecb6a"
+    ],
+    "mask": [
+      "BKL046-DeMCELS-SMP31-recupero-maschere-reali-20261206/verifica.py",
+      "a4e877c8ba7cee9e41cc4821007fa85b3c0e5787ac5ea809a390c897045fd220"
+    ],
+    "detectors": [
+      "BKL046-DeMCELS-SMP31-pose-individuali-20261206/riscontro.json",
+      "532194c15c22f6fb48262a9f007b8957b798ec124f6f72f791a784d4d07c6bbd"
+    ]
+  },
+  "proxy": "c4d_190108_080340",
+  "proxyExposureSeconds": 590.7106,
+  "proxyNativeCoreDQZero": true,
+  "shortTemplates": 6,
+  "longTargets": 8,
+  "trainedOnNebularFlux": false,
+  "absoluteLinearityQualified": false,
+  "sameExposureGroundTruthAvailable": false,
+  "scientificClosure": false,
+  "proxyCalibrations": [
+    {
+      "long": "c4d_190108_071321",
+      "fwhmArcsec": 1.4917757895240618,
+      "scale590ToLong": 1.074026435785088,
+      "heldStellarScaleResidual": {
+        "4661418479875375360": 0.011573093984776461,
+        "4661418544263820800": 0.024273218212646608,
+        "4661418990939543040": -0.009629261635253572,
+        "4661419025299290496": -0.018946501991535913,
+        "4661419094018785664": -0.01565418545399555,
+        "4661430127829301248": 0.002271958783351735,
+        "4661430162189022336": 0.013575468421461068,
+        "4661430265268250368": 0.0033136511852682737,
+        "4661430333987691392": -0.007258065063512453,
+        "4661430364012944640": 0.0021059586779197392,
+        "4661430540146101504": -0.007655136672362617,
+        "4661430677585092480": 0.10456168488329531,
+        "4661430707610350080": 0.011968150020251755,
+        "4661430776329828864": 0.0004437317086425363,
+        "4661430845049310720": -0.0021594563652446164
+      },
+      "centroidHoldoutMedianArcsecAfter": 0.01068938911782192
+    },
+    {
+      "long": "c4d_190108_072715",
+      "fwhmArcsec": 1.5228284845991662,
+      "scale590ToLong": 1.038859874847042,
+      "heldStellarScaleResidual": {
+        "4661418479875375360": -0.0038836820178669296,
+        "4661418544263820800": 0.01428076638754372,
+        "4661418990939543040": -0.006437422329887088,
+        "4661419025299290496": -0.02549983640850495,
+        "4661430127829301248": -0.0008136489918264544,
+        "4661430162189022336": 0.011954264459200559,
+        "4661430265268250368": 0.007528650828728223,
+        "4661430333987691392": 0.003684009468392979,
+        "4661430364012944640": -0.0021920611676516932,
+        "4661430677585092480": 0.06827334169524191
+      },
+      "centroidHoldoutMedianArcsecAfter": 0.007221833132609791
+    },
+    {
+      "long": "c4d_190109_051942",
+      "fwhmArcsec": 1.4917757895240618,
+      "scale590ToLong": 1.143402042835971,
+      "heldStellarScaleResidual": {
+        "4661418479875375360": -0.019746538519486823,
+        "4661418544263820800": 0.021205550333962098,
+        "4661418990939543040": 0.027781265956224654,
+        "4661419025299290496": -0.01186773869479063,
+        "4661419094018785664": 0.008129424709906852,
+        "4661430127829301248": 0.03406357413955097,
+        "4661430162189022336": 0.018304445927244783,
+        "4661430265268250368": -0.006969525000162569,
+        "4661430333987691392": 0.008691412236129903,
+        "4661430364012944640": 0.002536115815855444,
+        "4661430540146101504": -0.022077412792258166,
+        "4661430677585092480": 0.18133141380419793,
+        "4661430707610350080": 0.013384892594772824,
+        "4661430776329828864": 0.007836617847505112,
+        "4661430845049310720": 0.03293558986185685
+      },
+      "centroidHoldoutMedianArcsecAfter": 0.011347029297338489
+    },
+    {
+      "long": "c4d_190109_055148",
+      "fwhmArcsec": 1.4917757895240618,
+      "scale590ToLong": 1.1320993013087874,
+      "heldStellarScaleResidual": {
+        "4661418479875375360": -0.025586297983441253,
+        "4661418544263820800": 0.02396961272591125,
+        "4661418990939543040": 0.02125175586841843,
+        "4661430127829301248": -0.0225963000453292,
+        "4661430162189022336": 0.02092253279716738,
+        "4661430265268250368": -0.007090321928158838,
+        "4661430333987691392": 0.00556825307235842,
+        "4661430364012944640": -0.003205960462005164,
+        "4661430540146101504": -0.03712226948062236,
+        "4661430677585092480": 0.17122494355962137
+      },
+      "centroidHoldoutMedianArcsecAfter": 0.015229278475512944
+    },
+    {
+      "long": "c4d_190109_063328",
+      "fwhmArcsec": 1.4917757895240618,
+      "scale590ToLong": 1.162190512301581,
+      "heldStellarScaleResidual": {
+        "4661418479875375360": -0.03153180025189928,
+        "4661418544263820800": 0.02389495959955168,
+        "4661418990939543040": 0.024143308957856213,
+        "4661419025299290496": -0.02413122779176835,
+        "4661419094018785664": -0.007018457197266015,
+        "4661430127829301248": -0.0250467361827037,
+        "4661430162189022336": 0.017237768454015256,
+        "4661430265268250368": -0.013840926346716409,
+        "4661430364012944640": -0.011870569673494202,
+        "4661430540146101504": -0.03374571320809794,
+        "4661430677585092480": 0.1942776984665544,
+        "4661430707610350080": 0.05017814385664843,
+        "4661430776329828864": 2.544211241506389e-05,
+        "4661430845049310720": 0.024382837516166767
+      },
+      "centroidHoldoutMedianArcsecAfter": 0.015377583177629052
+    },
+    {
+      "long": "c4d_190109_064720",
+      "fwhmArcsec": 1.4917757895240618,
+      "scale590ToLong": 1.1326195953881755,
+      "heldStellarScaleResidual": {
+        "4661418479875375360": -0.018145477967935975,
+        "4661418544263820800": 0.03368455100744505,
+        "4661418990939543040": 0.031633728592199484,
+        "4661419025299290496": -0.015316265217490743,
+        "4661419094018785664": 0.014201851849717562,
+        "4661430845049310720": 0.04873036863134517
+      },
+      "centroidHoldoutMedianArcsecAfter": 0.017083061594896892
+    },
+    {
+      "long": "c4d_190109_071505",
+      "fwhmArcsec": 1.4917757895240618,
+      "scale590ToLong": 1.1200141648789348,
+      "heldStellarScaleResidual": {
+        "4661418479875375360": -0.01731459970271565,
+        "4661418544263820800": 0.036675086874045526,
+        "4661418990939543040": 0.026617894061319758,
+        "4661419025299290496": -0.027782758244428774,
+        "4661419094018785664": 0.003295972881103282,
+        "4661430127829301248": -0.011663859477842764,
+        "4661430162189022336": 0.01762881172422892,
+        "4661430265268250368": -0.0010652982492619367,
+        "4661430333987691392": 0.0046238048759930095,
+        "4661430364012944640": 0.003976905258917585,
+        "4661430540146101504": -0.01808466237953743,
+        "4661430677585092480": 0.1918837577993413,
+        "4661430707610350080": 0.009160068096618623,
+        "4661430776329828864": 0.007567034137322404,
+        "4661430845049310720": 0.034970684001953245
+      },
+      "centroidHoldoutMedianArcsecAfter": 0.00904346652768886
+    },
+    {
+      "long": "c4d_190109_072858",
+      "fwhmArcsec": 1.4917757895240618,
+      "scale590ToLong": 1.1417495611850719,
+      "heldStellarScaleResidual": {
+        "4661418479875375360": -0.03332098926505833,
+        "4661418990939543040": 0.021356620182324537,
+        "4661430127829301248": -0.03439486894684485,
+        "4661430162189022336": 0.0078121914358024735,
+        "4661430265268250368": -0.016545013052448154,
+        "4661430333987691392": -0.0004402440004638297,
+        "4661430364012944640": -0.015955261013558708,
+        "4661430540146101504": -0.029504565393462467,
+        "4661430677585092480": 0.17423596088018245
+      },
+      "centroidHoldoutMedianArcsecAfter": 0.011138382487486737
+    }
+  ],
+  "cases": [
+    {
+      "long": "c4d_190108_071321",
+      "independent30SecondTemplate": "c4d_190109_050035",
+      "masksFillOnlyDQ3or4": true,
+      "observedCoreProxyUsedInTemplate": false,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 2698.584767727757,
+            "independentUnflaggedProxyPerSecond": 2524.266521374721,
+            "fractionalDifference": 0.06905698937769134
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 56.100325780907596,
+            "independentUnflaggedProxyPerSecond": 2524.266521374721,
+            "fractionalDifference": -0.9777755933036916
+          },
+          "actualCoreMaskFraction": 0.9479452054794519
+        },
+        {
+          "radiusArcsec": 2.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 3217.966305709396,
+            "independentUnflaggedProxyPerSecond": 3123.616593706104,
+            "fractionalDifference": 0.030205279416622544
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 416.5556714408323,
+            "independentUnflaggedProxyPerSecond": 3123.616593706104,
+            "fractionalDifference": -0.8666431493928651
+          },
+          "actualCoreMaskFraction": 0.3949224259520451
+        },
+        {
+          "radiusArcsec": 3.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 3350.4769057011413,
+            "independentUnflaggedProxyPerSecond": 3295.0556189714484,
+            "fractionalDifference": 0.01681952996805336
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 549.0433402818257,
+            "independentUnflaggedProxyPerSecond": 3295.0556189714484,
+            "fractionalDifference": -0.8333735742969918
+          },
+          "actualCoreMaskFraction": 0.20158387329013677
+        }
+      ]
+    },
+    {
+      "long": "c4d_190108_071321",
+      "independent30SecondTemplate": "c4d_190109_050240",
+      "masksFillOnlyDQ3or4": true,
+      "observedCoreProxyUsedInTemplate": false,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 2666.9535722027376,
+            "independentUnflaggedProxyPerSecond": 2524.266521374721,
+            "fractionalDifference": 0.056526143186460764
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 56.100325780907596,
+            "independentUnflaggedProxyPerSecond": 2524.266521374721,
+            "fractionalDifference": -0.9777755933036916
+          },
+          "actualCoreMaskFraction": 0.9479452054794519
+        },
+        {
+          "radiusArcsec": 2.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 3185.3052351119513,
+            "independentUnflaggedProxyPerSecond": 3123.616593706104,
+            "fractionalDifference": 0.019749107982761416
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 416.5556714408323,
+            "independentUnflaggedProxyPerSecond": 3123.616593706104,
+            "fractionalDifference": -0.8666431493928651
+          },
+          "actualCoreMaskFraction": 0.3949224259520451
+        },
+        {
+          "radiusArcsec": 3.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 3317.8152767096826,
+            "independentUnflaggedProxyPerSecond": 3295.0556189714484,
+            "fractionalDifference": 0.006907215042803561
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 549.0433402818257,
+            "independentUnflaggedProxyPerSecond": 3295.0556189714484,
+            "fractionalDifference": -0.8333735742969918
+          },
+          "actualCoreMaskFraction": 0.20158387329013677
+        }
+      ]
+    },
+    {
+      "long": "c4d_190108_071321",
+      "independent30SecondTemplate": "c4d_200217_045222",
+      "masksFillOnlyDQ3or4": true,
+      "observedCoreProxyUsedInTemplate": false,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 2728.584728565824,
+            "independentUnflaggedProxyPerSecond": 2524.266521374721,
+            "fractionalDifference": 0.08094161431092917
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 56.100325780907596,
+            "independentUnflaggedProxyPerSecond": 2524.266521374721,
+            "fractionalDifference": -0.9777755933036916
+          },
+          "actualCoreMaskFraction": 0.9479452054794519
+        },
+        {
+          "radiusArcsec": 2.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 3255.495899711509,
+            "independentUnflaggedProxyPerSecond": 3123.616593706104,
+            "fractionalDifference": 0.0422200683243692
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 416.5556714408323,
+            "independentUnflaggedProxyPerSecond": 3123.616593706104,
+            "fractionalDifference": -0.8666431493928651
+          },
+          "actualCoreMaskFraction": 0.3949224259520451
+        },
+        {
+          "radiusArcsec": 3.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 3388.0076460150663,
+            "independentUnflaggedProxyPerSecond": 3295.0556189714484,
+            "fractionalDifference": 0.028209547210202413
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 549.0433402818257,
+            "independentUnflaggedProxyPerSecond": 3295.0556189714484,
+            "fractionalDifference": -0.8333735742969918
+          },
+          "actualCoreMaskFraction": 0.20158387329013677
+        }
+      ]
+    },
+    {
+      "long": "c4d_190108_072715",
+      "independent30SecondTemplate": "c4d_190109_050035",
+      "masksFillOnlyDQ3or4": true,
+      "observedCoreProxyUsedInTemplate": false,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 2636.8221527743403,
+            "independentUnflaggedProxyPerSecond": 2421.6889839505006,
+            "fractionalDifference": 0.08883600257903179
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 172.69202190111346,
+            "independentUnflaggedProxyPerSecond": 2421.6889839505006,
+            "fractionalDifference": -0.9286894299616456
+          },
+          "actualCoreMaskFraction": 0.8133802816901408
+        },
+        {
+          "radiusArcsec": 2.5,
+          "filled": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 3214.412578960972,
+            "independentUnflaggedProxyPerSecond": 3028.099422972948,
+            "fractionalDifference": 0.0615280841093071
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 649.2739771579733,
+            "independentUnflaggedProxyPerSecond": 3028.099422972948,
+            "fractionalDifference": -0.7855836660341473
+          },
+          "actualCoreMaskFraction": 0.3095539608836358
+        },
+        {
+          "radiusArcsec": 3.5,
+          "filled": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 3368.669428802845,
+            "independentUnflaggedProxyPerSecond": 3196.806660713478,
+            "fractionalDifference": 0.05376076389024087
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 803.5227985243076,
+            "independentUnflaggedProxyPerSecond": 3196.806660713478,
+            "fractionalDifference": -0.7486482969398676
+          },
+          "actualCoreMaskFraction": 0.1578645235361653
+        }
+      ]
+    },
+    {
+      "long": "c4d_190108_072715",
+      "independent30SecondTemplate": "c4d_190109_050240",
+      "masksFillOnlyDQ3or4": true,
+      "observedCoreProxyUsedInTemplate": false,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 2607.6570445468456,
+            "independentUnflaggedProxyPerSecond": 2421.6889839505006,
+            "fractionalDifference": 0.0767927103062489
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 172.69202190111346,
+            "independentUnflaggedProxyPerSecond": 2421.6889839505006,
+            "fractionalDifference": -0.9286894299616456
+          },
+          "actualCoreMaskFraction": 0.8133802816901408
+        },
+        {
+          "radiusArcsec": 2.5,
+          "filled": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 3182.0988908981185,
+            "independentUnflaggedProxyPerSecond": 3028.099422972948,
+            "fractionalDifference": 0.05085680699809236
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 649.2739771579733,
+            "independentUnflaggedProxyPerSecond": 3028.099422972948,
+            "fractionalDifference": -0.7855836660341473
+          },
+          "actualCoreMaskFraction": 0.3095539608836358
+        },
+        {
+          "radiusArcsec": 3.5,
+          "filled": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 3336.354926436063,
+            "independentUnflaggedProxyPerSecond": 3196.806660713478,
+            "fractionalDifference": 0.04365239457160053
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 803.5227985243076,
+            "independentUnflaggedProxyPerSecond": 3196.806660713478,
+            "fractionalDifference": -0.7486482969398676
+          },
+          "actualCoreMaskFraction": 0.1578645235361653
+        }
+      ]
+    },
+    {
+      "long": "c4d_190108_072715",
+      "independent30SecondTemplate": "c4d_200217_045222",
+      "masksFillOnlyDQ3or4": true,
+      "observedCoreProxyUsedInTemplate": false,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 2638.249974844145,
+            "independentUnflaggedProxyPerSecond": 2421.6889839505006,
+            "fractionalDifference": 0.08942560020253665
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 172.69202190111346,
+            "independentUnflaggedProxyPerSecond": 2421.6889839505006,
+            "fractionalDifference": -0.9286894299616456
+          },
+          "actualCoreMaskFraction": 0.8133802816901408
+        },
+        {
+          "radiusArcsec": 2.5,
+          "filled": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 3217.192991339583,
+            "independentUnflaggedProxyPerSecond": 3028.099422972948,
+            "fractionalDifference": 0.06244628790325035
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 649.2739771579733,
+            "independentUnflaggedProxyPerSecond": 3028.099422972948,
+            "fractionalDifference": -0.7855836660341473
+          },
+          "actualCoreMaskFraction": 0.3095539608836358
+        },
+        {
+          "radiusArcsec": 3.5,
+          "filled": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 3371.4495318171525,
+            "independentUnflaggedProxyPerSecond": 3196.806660713478,
+            "fractionalDifference": 0.054630413922091
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 803.5227985243076,
+            "independentUnflaggedProxyPerSecond": 3196.806660713478,
+            "fractionalDifference": -0.7486482969398676
+          },
+          "actualCoreMaskFraction": 0.1578645235361653
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_051942",
+      "independent30SecondTemplate": "c4d_190109_050035",
+      "masksFillOnlyDQ3or4": true,
+      "observedCoreProxyUsedInTemplate": false,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "filled": {
+            "supportFraction": 1.0000000000000002,
+            "recoveredPerSecond": 2913.0769764204756,
+            "independentUnflaggedProxyPerSecond": 2697.6653951271674,
+            "fractionalDifference": 0.07985111188452398
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0000000000000002,
+            "recoveredPerSecond": 84.27123990273031,
+            "independentUnflaggedProxyPerSecond": 2697.6653951271674,
+            "fractionalDifference": -0.9687614186492696
+          },
+          "actualCoreMaskFraction": 0.8313158922295978
+        },
+        {
+          "radiusArcsec": 2.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 3389.548177941065,
+            "independentUnflaggedProxyPerSecond": 3340.6575892535725,
+            "fractionalDifference": 0.014635019417963413
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 267.6995720122294,
+            "independentUnflaggedProxyPerSecond": 3340.6575892535725,
+            "fractionalDifference": -0.9198662045241088
+          },
+          "actualCoreMaskFraction": 0.3758257203092059
+        },
+        {
+          "radiusArcsec": 3.5,
+          "filled": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 3470.939393912181,
+            "independentUnflaggedProxyPerSecond": 3521.8356373348483,
+            "fractionalDifference": -0.014451623716654538
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 343.229323336456,
+            "independentUnflaggedProxyPerSecond": 3521.8356373348483,
+            "fractionalDifference": -0.9025424924156327
+          },
+          "actualCoreMaskFraction": 0.19182502689135889
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_051942",
+      "independent30SecondTemplate": "c4d_190109_050240",
+      "masksFillOnlyDQ3or4": true,
+      "observedCoreProxyUsedInTemplate": false,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "filled": {
+            "supportFraction": 1.0000000000000002,
+            "recoveredPerSecond": 2852.06687714308,
+            "independentUnflaggedProxyPerSecond": 2697.6653951271674,
+            "fractionalDifference": 0.05723522357324606
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0000000000000002,
+            "recoveredPerSecond": 84.27123990273031,
+            "independentUnflaggedProxyPerSecond": 2697.6653951271674,
+            "fractionalDifference": -0.9687614186492696
+          },
+          "actualCoreMaskFraction": 0.8313158922295978
+        },
+        {
+          "radiusArcsec": 2.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 3322.2797404970256,
+            "independentUnflaggedProxyPerSecond": 3340.6575892535725,
+            "fractionalDifference": -0.00550126682113905
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 267.6995720122294,
+            "independentUnflaggedProxyPerSecond": 3340.6575892535725,
+            "fractionalDifference": -0.9198662045241088
+          },
+          "actualCoreMaskFraction": 0.3758257203092059
+        },
+        {
+          "radiusArcsec": 3.5,
+          "filled": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 3403.6251340433714,
+            "independentUnflaggedProxyPerSecond": 3521.8356373348483,
+            "fractionalDifference": -0.033565025590158615
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 343.229323336456,
+            "independentUnflaggedProxyPerSecond": 3521.8356373348483,
+            "fractionalDifference": -0.9025424924156327
+          },
+          "actualCoreMaskFraction": 0.19182502689135889
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_055148",
+      "independent30SecondTemplate": "c4d_190109_050035",
+      "masksFillOnlyDQ3or4": true,
+      "observedCoreProxyUsedInTemplate": false,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 2873.403053545676,
+            "independentUnflaggedProxyPerSecond": 2661.602675141932,
+            "fractionalDifference": 0.07957625696046056
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 45.535957047175636,
+            "independentUnflaggedProxyPerSecond": 2661.602675141932,
+            "fractionalDifference": -0.982891527171783
+          },
+          "actualCoreMaskFraction": 0.926896012509773
+        },
+        {
+          "radiusArcsec": 2.5,
+          "filled": {
+            "supportFraction": 1.0000000000000002,
+            "recoveredPerSecond": 3330.661511798047,
+            "independentUnflaggedProxyPerSecond": 3292.085524519094,
+            "fractionalDifference": 0.01171779620901181
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0000000000000002,
+            "recoveredPerSecond": 188.52709500792494,
+            "independentUnflaggedProxyPerSecond": 3292.085524519094,
+            "fractionalDifference": -0.9427332328993898
+          },
+          "actualCoreMaskFraction": 0.40555790661588387
+        },
+        {
+          "radiusArcsec": 3.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 3412.1577154184656,
+            "independentUnflaggedProxyPerSecond": 3473.334279675789,
+            "fractionalDifference": -0.01761320947865508
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 264.2357535275279,
+            "independentUnflaggedProxyPerSecond": 3473.334279675789,
+            "fractionalDifference": -0.9239244678884774
+          },
+          "actualCoreMaskFraction": 0.20692385202245575
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_055148",
+      "independent30SecondTemplate": "c4d_190109_050240",
+      "masksFillOnlyDQ3or4": true,
+      "observedCoreProxyUsedInTemplate": false,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 2806.525076295098,
+            "independentUnflaggedProxyPerSecond": 2661.602675141932,
+            "fractionalDifference": 0.054449299479095936
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 45.535957047175636,
+            "independentUnflaggedProxyPerSecond": 2661.602675141932,
+            "fractionalDifference": -0.982891527171783
+          },
+          "actualCoreMaskFraction": 0.926896012509773
+        },
+        {
+          "radiusArcsec": 2.5,
+          "filled": {
+            "supportFraction": 1.0000000000000002,
+            "recoveredPerSecond": 3254.754877710793,
+            "independentUnflaggedProxyPerSecond": 3292.085524519094,
+            "fractionalDifference": -0.011339513062545437
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0000000000000002,
+            "recoveredPerSecond": 188.52709500792494,
+            "independentUnflaggedProxyPerSecond": 3292.085524519094,
+            "fractionalDifference": -0.9427332328993898
+          },
+          "actualCoreMaskFraction": 0.40555790661588387
+        },
+        {
+          "radiusArcsec": 3.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 3336.0800553354948,
+            "independentUnflaggedProxyPerSecond": 3473.334279675789,
+            "fractionalDifference": -0.039516560540526435
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 264.2357535275279,
+            "independentUnflaggedProxyPerSecond": 3473.334279675789,
+            "fractionalDifference": -0.9239244678884774
+          },
+          "actualCoreMaskFraction": 0.20692385202245575
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_063328",
+      "independent30SecondTemplate": "c4d_190109_050035",
+      "masksFillOnlyDQ3or4": true,
+      "observedCoreProxyUsedInTemplate": false,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 2936.11596704252,
+            "independentUnflaggedProxyPerSecond": 2728.6135935870425,
+            "fractionalDifference": 0.07604681510902189
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 26.4128797739686,
+            "independentUnflaggedProxyPerSecond": 2728.6135935870425,
+            "fractionalDifference": -0.990320036579732
+          },
+          "actualCoreMaskFraction": 0.9682352941176471
+        },
+        {
+          "radiusArcsec": 2.5,
+          "filled": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 3399.0780932751745,
+            "independentUnflaggedProxyPerSecond": 3378.5804182651364,
+            "fractionalDifference": 0.0060669489763287565
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 131.84299627166112,
+            "independentUnflaggedProxyPerSecond": 3378.5804182651364,
+            "fractionalDifference": -0.9609768068390804
+          },
+          "actualCoreMaskFraction": 0.4551870148200423
+        },
+        {
+          "radiusArcsec": 3.5,
+          "filled": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 3475.2620216266905,
+            "independentUnflaggedProxyPerSecond": 3564.2115230884688,
+            "fractionalDifference": -0.024956291422542076
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 199.6924682361484,
+            "independentUnflaggedProxyPerSecond": 3564.2115230884688,
+            "fractionalDifference": -0.9439728907943403
+          },
+          "actualCoreMaskFraction": 0.23219814241486067
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_063328",
+      "independent30SecondTemplate": "c4d_190109_050240",
+      "masksFillOnlyDQ3or4": true,
+      "observedCoreProxyUsedInTemplate": false,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 2911.4614721460034,
+            "independentUnflaggedProxyPerSecond": 2728.6135935870425,
+            "fractionalDifference": 0.06701127597865142
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 26.4128797739686,
+            "independentUnflaggedProxyPerSecond": 2728.6135935870425,
+            "fractionalDifference": -0.990320036579732
+          },
+          "actualCoreMaskFraction": 0.9682352941176471
+        },
+        {
+          "radiusArcsec": 2.5,
+          "filled": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 3369.9157364721855,
+            "independentUnflaggedProxyPerSecond": 3378.5804182651364,
+            "fractionalDifference": -0.002564592438323632
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 131.84299627166112,
+            "independentUnflaggedProxyPerSecond": 3378.5804182651364,
+            "fractionalDifference": -0.9609768068390804
+          },
+          "actualCoreMaskFraction": 0.4551870148200423
+        },
+        {
+          "radiusArcsec": 3.5,
+          "filled": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 3445.9670494881566,
+            "independentUnflaggedProxyPerSecond": 3564.2115230884688,
+            "fractionalDifference": -0.03317549276588694
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 199.6924682361484,
+            "independentUnflaggedProxyPerSecond": 3564.2115230884688,
+            "fractionalDifference": -0.9439728907943403
+          },
+          "actualCoreMaskFraction": 0.23219814241486067
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_064720",
+      "independent30SecondTemplate": "c4d_190109_050035",
+      "masksFillOnlyDQ3or4": true,
+      "observedCoreProxyUsedInTemplate": false,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 2873.9699958047436,
+            "independentUnflaggedProxyPerSecond": 2655.5509245065773,
+            "fractionalDifference": 0.0822500029212394
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 34.27639282523971,
+            "independentUnflaggedProxyPerSecond": 2655.5509245065773,
+            "fractionalDifference": -0.9870925492300214
+          },
+          "actualCoreMaskFraction": 0.928794992175274
+        },
+        {
+          "radiusArcsec": 2.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 3314.2133273658674,
+            "independentUnflaggedProxyPerSecond": 3303.0216217834404,
+            "fractionalDifference": 0.0033883234395493123
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 145.35185561213282,
+            "independentUnflaggedProxyPerSecond": 3303.0216217834404,
+            "fractionalDifference": -0.9559942766788032
+          },
+          "actualCoreMaskFraction": 0.4460239268121041
+        },
+        {
+          "radiusArcsec": 3.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 3380.727971079021,
+            "independentUnflaggedProxyPerSecond": 3484.9695674930576,
+            "fractionalDifference": -0.02991176662957895
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 204.0938634698513,
+            "independentUnflaggedProxyPerSecond": 3484.9695674930576,
+            "fractionalDifference": -0.9414359696642436
+          },
+          "actualCoreMaskFraction": 0.22802355644929617
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_071505",
+      "independent30SecondTemplate": "c4d_190109_050035",
+      "masksFillOnlyDQ3or4": true,
+      "observedCoreProxyUsedInTemplate": false,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 2848.1084758055204,
+            "independentUnflaggedProxyPerSecond": 2632.513842267071,
+            "fractionalDifference": 0.08189686605893898
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 54.72916359456943,
+            "independentUnflaggedProxyPerSecond": 2632.513842267071,
+            "fractionalDifference": -0.9792103035828911
+          },
+          "actualCoreMaskFraction": 0.9270302079246764
+        },
+        {
+          "radiusArcsec": 2.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 3298.012984815919,
+            "independentUnflaggedProxyPerSecond": 3260.0014522545166,
+            "fractionalDifference": 0.011659974119065053
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 221.52403933450577,
+            "independentUnflaggedProxyPerSecond": 3260.0014522545166,
+            "fractionalDifference": -0.9320478709660369
+          },
+          "actualCoreMaskFraction": 0.3631875881523272
+        },
+        {
+          "radiusArcsec": 3.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 3370.6905030736602,
+            "independentUnflaggedProxyPerSecond": 3438.730983373867,
+            "fractionalDifference": -0.019786508636232325
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 291.56789313456613,
+            "independentUnflaggedProxyPerSecond": 3438.730983373867,
+            "fractionalDifference": -0.9152106127102452
+          },
+          "actualCoreMaskFraction": 0.1852784573319902
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_071505",
+      "independent30SecondTemplate": "c4d_190109_050240",
+      "masksFillOnlyDQ3or4": true,
+      "observedCoreProxyUsedInTemplate": false,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 2808.1025718883907,
+            "independentUnflaggedProxyPerSecond": 2632.513842267071,
+            "fractionalDifference": 0.06670002140239673
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 54.72916359456943,
+            "independentUnflaggedProxyPerSecond": 2632.513842267071,
+            "fractionalDifference": -0.9792103035828911
+          },
+          "actualCoreMaskFraction": 0.9270302079246764
+        },
+        {
+          "radiusArcsec": 2.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 3244.944817772368,
+            "independentUnflaggedProxyPerSecond": 3260.0014522545166,
+            "fractionalDifference": -0.00461859747692317
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 221.52403933450577,
+            "independentUnflaggedProxyPerSecond": 3260.0014522545166,
+            "fractionalDifference": -0.9320478709660369
+          },
+          "actualCoreMaskFraction": 0.3631875881523272
+        },
+        {
+          "radiusArcsec": 3.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 3317.438048297312,
+            "independentUnflaggedProxyPerSecond": 3438.730983373867,
+            "fractionalDifference": -0.035272586213635604
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 291.56789313456613,
+            "independentUnflaggedProxyPerSecond": 3438.730983373867,
+            "fractionalDifference": -0.9152106127102452
+          },
+          "actualCoreMaskFraction": 0.1852784573319902
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_072858",
+      "independent30SecondTemplate": "c4d_190109_050035",
+      "masksFillOnlyDQ3or4": true,
+      "observedCoreProxyUsedInTemplate": false,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "filled": {
+            "supportFraction": 1.0000000000000002,
+            "recoveredPerSecond": 2867.133045193841,
+            "independentUnflaggedProxyPerSecond": 2681.439623982705,
+            "fractionalDifference": 0.06925139001836933
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0000000000000002,
+            "recoveredPerSecond": 45.06287684706596,
+            "independentUnflaggedProxyPerSecond": 2681.439623982705,
+            "fractionalDifference": -0.9831945211654124
+          },
+          "actualCoreMaskFraction": 0.9212782540919721
+        },
+        {
+          "radiusArcsec": 2.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 3331.9377602427794,
+            "independentUnflaggedProxyPerSecond": 3333.8879194242604,
+            "fractionalDifference": -0.000584950432832132
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 174.95628207833306,
+            "independentUnflaggedProxyPerSecond": 3333.8879194242604,
+            "fractionalDifference": -0.9475218464727072
+          },
+          "actualCoreMaskFraction": 0.4245998315080034
+        },
+        {
+          "radiusArcsec": 3.5,
+          "filled": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 3406.599036219512,
+            "independentUnflaggedProxyPerSecond": 3516.472941294842,
+            "fractionalDifference": -0.03124548572094854
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 241.68226256639264,
+            "independentUnflaggedProxyPerSecond": 3516.472941294842,
+            "fractionalDifference": -0.931271399893838
+          },
+          "actualCoreMaskFraction": 0.21683033474302915
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_072858",
+      "independent30SecondTemplate": "c4d_190109_050240",
+      "masksFillOnlyDQ3or4": true,
+      "observedCoreProxyUsedInTemplate": false,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "filled": {
+            "supportFraction": 1.0000000000000002,
+            "recoveredPerSecond": 2878.1831974160864,
+            "independentUnflaggedProxyPerSecond": 2681.439623982705,
+            "fractionalDifference": 0.07337236746772646
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0000000000000002,
+            "recoveredPerSecond": 45.06287684706596,
+            "independentUnflaggedProxyPerSecond": 2681.439623982705,
+            "fractionalDifference": -0.9831945211654124
+          },
+          "actualCoreMaskFraction": 0.9212782540919721
+        },
+        {
+          "radiusArcsec": 2.5,
+          "filled": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 3340.6171163987574,
+            "independentUnflaggedProxyPerSecond": 3333.8879194242604,
+            "fractionalDifference": 0.002018423275506942
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 1.0,
+            "recoveredPerSecond": 174.95628207833306,
+            "independentUnflaggedProxyPerSecond": 3333.8879194242604,
+            "fractionalDifference": -0.9475218464727072
+          },
+          "actualCoreMaskFraction": 0.4245998315080034
+        },
+        {
+          "radiusArcsec": 3.5,
+          "filled": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 3415.392825079448,
+            "independentUnflaggedProxyPerSecond": 3516.472941294842,
+            "fractionalDifference": -0.02874474449337694
+          },
+          "measuredPixelsOnly": {
+            "supportFraction": 0.9999999999999998,
+            "recoveredPerSecond": 241.68226256639264,
+            "independentUnflaggedProxyPerSecond": 3516.472941294842,
+            "fractionalDifference": -0.931271399893838
+          },
+          "actualCoreMaskFraction": 0.21683033474302915
+        }
+      ]
+    }
+  ]
+}
