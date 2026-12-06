@@ -1,0 +1,1803 @@
+{
+  "schema": "BKL046_SMP31_N6_NEAR_THRESHOLD_POINT_SOURCE_CENSUS_V1",
+  "pins": {
+    "nativeCode": "619e86929c7d6b487ecbb646e101954207f4de3ed7b55790a677ec71adc3bd9c",
+    "recovered": "8a23314c35e2e460c89a756b299e559209825d92a2536d677148546a5c785d21",
+    "raw": "947ec67b5d589dea0649dbefb08cd7bb65901005cf932975bb8f0aa2d43aa38d",
+    "sections": "612aadb32fc2063af81034f127f64c134afa846c73c33b03f2ca0d457f8858b0",
+    "sample": "12744ebb724900f57c1f1c3757c163f238a3983c83727f486280da80f4af88f4"
+  },
+  "processingVersion": "vx",
+  "sameAmplifier": "A",
+  "longExposure": 810113,
+  "shortExposure": 810107,
+  "pixelsExamined": 4194304,
+  "candidateThresholdFraction": 0.75,
+  "rawThresholdADU": 46251.0,
+  "peakCandidatesNotAssumedIndependent": true,
+  "absoluteLinearityQualified": false,
+  "stellarScaleFromTraining": 0.9701478343103304,
+  "trainingCount": 6,
+  "heldCount": 9,
+  "calibrators": {
+    "4661430540146101504": {
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 4038.0,
+        "rawPeakFractionOfThreshold": 0.08730622040604527,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1059.6885232925415
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 42812.0,
+        "rawPeakFractionOfThreshold": 0.9256448509221422,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1004.8238635665895
+      },
+      "centroidGapArcsec": 0.024222817811609423,
+      "ratio": 0.9482256733747735,
+      "cohort": "held"
+    },
+    "4661430883743494272": {
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 3161.0,
+        "rawPeakFractionOfThreshold": 0.06834446822771399,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 616.9038101024628
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 26188.0,
+        "rawPeakFractionOfThreshold": 0.566214784545199,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 572.768643157959
+      },
+      "centroidGapArcsec": 0.02811601078341278,
+      "ratio": 0.9284569713758564,
+      "cohort": "training"
+    },
+    "4661430364012944640": {
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 2263.0,
+        "rawPeakFractionOfThreshold": 0.04892867181250135,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 136.2379308541616
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 7867.0,
+        "rawPeakFractionOfThreshold": 0.17009361959741412,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 132.53792517089846
+      },
+      "centroidGapArcsec": 0.023109004758269994,
+      "ratio": 0.9728415892691158,
+      "cohort": "held"
+    },
+    "4661418990939545600": {
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 2241.0,
+        "rawPeakFractionOfThreshold": 0.04845300642148278,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 122.26496024672191
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 6993.0,
+        "rawPeakFractionOfThreshold": 0.15119673088149446,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 118.22399992675781
+      },
+      "centroidGapArcsec": 0.03162686687130018,
+      "ratio": 0.9669491544281392,
+      "cohort": "training"
+    },
+    "4661430677585092480": {
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 2263.0,
+        "rawPeakFractionOfThreshold": 0.04892867181250135,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 123.71159865506492
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 7694.0,
+        "rawPeakFractionOfThreshold": 0.16635315993167715,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 118.61698797607423
+      },
+      "centroidGapArcsec": 0.01470556121921815,
+      "ratio": 0.9588186497112887,
+      "cohort": "held"
+    },
+    "4661430299603763712": {
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 2163.0,
+        "rawPeakFractionOfThreshold": 0.046766556398780565,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 81.36272734514871
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 5849.0,
+        "rawPeakFractionOfThreshold": 0.12646213054852867,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 81.96342485198974
+      },
+      "centroidGapArcsec": 0.010543250518622064,
+      "ratio": 1.0073829568703223,
+      "cohort": "training"
+    },
+    "4661430845049318528": {
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 2233.0,
+        "rawPeakFractionOfThreshold": 0.04828003718838512,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 124.18864392217
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 7155.0,
+        "rawPeakFractionOfThreshold": 0.15469935785172212,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 120.87858366394045
+      },
+      "centroidGapArcsec": 0.0391059967369575,
+      "ratio": 0.9733465141925215,
+      "cohort": "training"
+    },
+    "4661430776329828864": {
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 2235.0,
+        "rawPeakFractionOfThreshold": 0.04832327949665953,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 124.45885373306277
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 7084.0,
+        "rawPeakFractionOfThreshold": 0.15316425590798036,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 117.24908986511231
+      },
+      "centroidGapArcsec": 0.011177193684693557,
+      "ratio": 0.9420711050142416,
+      "cohort": "held"
+    },
+    "4661430707610350080": {
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 2221.0,
+        "rawPeakFractionOfThreshold": 0.04802058333873862,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 114.72970180447896
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 7013.0,
+        "rawPeakFractionOfThreshold": 0.15162915396423862,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 111.10466499786376
+      },
+      "centroidGapArcsec": 0.02675429881752487,
+      "ratio": 0.9684036762093835,
+      "cohort": "held"
+    },
+    "4661419094018785664": {
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 2203.0,
+        "rawPeakFractionOfThreshold": 0.04763140256426888,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 125.93520331382751
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 6514.0,
+        "rawPeakFractionOfThreshold": 0.1408401980497719,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 120.57662549591063
+      },
+      "centroidGapArcsec": 0.04353485639430678,
+      "ratio": 0.9574497227390547,
+      "cohort": "held"
+    },
+    "4661419025299291264": {
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 2220.0,
+        "rawPeakFractionOfThreshold": 0.04799896218460142,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 118.47284012222289
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 6555.0,
+        "rawPeakFractionOfThreshold": 0.14172666536939743,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 116.18602302856445
+      },
+      "centroidGapArcsec": 0.0374071043558569,
+      "ratio": 0.9806975413833311,
+      "cohort": "training"
+    },
+    "4661430845049310720": {
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 2170.0,
+        "rawPeakFractionOfThreshold": 0.046917904477741024,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 89.27871471214296
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 5790.0,
+        "rawPeakFractionOfThreshold": 0.12518648245443342,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 85.3846300125122
+      },
+      "centroidGapArcsec": 0.03018076056700739,
+      "ratio": 0.956382831986479,
+      "cohort": "held"
+    },
+    "4661419025299290496": {
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 2159.0,
+        "rawPeakFractionOfThreshold": 0.046680071782231734,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 81.494794075648
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 5789.0,
+        "rawPeakFractionOfThreshold": 0.12516486130029622,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 82.97513299865724
+      },
+      "centroidGapArcsec": 0.025805739889762275,
+      "ratio": 1.0181648280703073,
+      "cohort": "held"
+    },
+    "4661430810689578368": {
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 2172.0,
+        "rawPeakFractionOfThreshold": 0.046961146786015436,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 101.15707767105101
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 5511.0,
+        "rawPeakFractionOfThreshold": 0.11915418045015243,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 92.82156775665284
+      },
+      "centroidGapArcsec": 0.05966853159045128,
+      "ratio": 0.9175983519264553,
+      "cohort": "training"
+    },
+    "4661418990939543040": {
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 2152.0,
+        "rawPeakFractionOfThreshold": 0.04652872370327128,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 79.39691957028707
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 5066.0,
+        "rawPeakFractionOfThreshold": 0.10953276685909494,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 78.75632526779174
+      },
+      "centroidGapArcsec": 0.024673395995445355,
+      "ratio": 0.9919317486627647,
+      "cohort": "held"
+    }
+  },
+  "excludedCalibrators": {
+    "4661430299628055808": "Aperture is not clean in amplifier A in both exposures",
+    "4661430260933705728": "Aperture is not clean in amplifier A in both exposures",
+    "4661430127829301248": "Aperture is not clean in amplifier A in both exposures",
+    "4661418479875375360": "Aperture is not clean in amplifier A in both exposures",
+    "4661430746280307200": "Incomplete fit support or flat background",
+    "4661430333987691392": "Aperture is not clean in amplifier A in both exposures",
+    "4661430265268240640": "Aperture is not clean in amplifier A in both exposures",
+    "4661430162189022336": "Aperture is not clean in amplifier A in both exposures",
+    "4661430230908472192": "Aperture is not clean in amplifier A in both exposures",
+    "4661430265268250368": "Aperture is not clean in amplifier A in both exposures",
+    "4661418509903181440": "Aperture is not clean in amplifier A in both exposures",
+    "4661430162189035008": "Aperture is not clean in amplifier A in both exposures",
+    "4661430162189105152": "Aperture is not clean in amplifier A in both exposures",
+    "4661418544263820800": "Aperture is not clean in amplifier A in both exposures",
+    "4661430261007793536": "Aperture is not clean in amplifier A in both exposures"
+  },
+  "candidates": [
+    {
+      "rawXY1Based": [
+        371,
+        182
+      ],
+      "peakADU": 36946.0,
+      "peakFractionOfThreshold": 0.798815160753281,
+      "nebulousCenterDistanceArcsec": 338.40758794650066,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.11865061543207,
+        -67.74365363285195
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 3784.0,
+        "rawPeakFractionOfThreshold": 0.08181444725519449,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 915.9497056083678
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 36946.0,
+        "rawPeakFractionOfThreshold": 0.798815160753281,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 830.4975333724977
+      },
+      "centroidGapArcsec": 0.019690996260106557,
+      "ratio": 0.9067064799380952,
+      "relativeToFaintTraining": -0.06539349172215092
+    },
+    {
+      "rawXY1Based": [
+        900,
+        301
+      ],
+      "peakADU": 40953.0,
+      "peakFractionOfThreshold": 0.8854511253810728,
+      "nebulousCenterDistanceArcsec": 260.725652025221,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.14394891035246,
+        -67.7821635771388
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 4072.0,
+        "rawPeakFractionOfThreshold": 0.08804133964671035,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1094.4044988899232
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 40953.0,
+        "rawPeakFractionOfThreshold": 0.8854511253810728,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1027.9717356178285
+      },
+      "centroidGapArcsec": 0.016995724274757804,
+      "ratio": 0.9392977977160375,
+      "relativeToFaintTraining": -0.03179931501493671
+    },
+    {
+      "rawXY1Based": [
+        1026,
+        310
+      ],
+      "peakADU": 40693.0,
+      "peakFractionOfThreshold": 0.8798296253053988,
+      "nebulousCenterDistanceArcsec": 255.9123824445463,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.14624562480357,
+        -67.79136832423202
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 4029.0,
+        "rawPeakFractionOfThreshold": 0.08711163001881041,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 998.9372437979381
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 40693.0,
+        "rawPeakFractionOfThreshold": 0.8798296253053988,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 946.3773639007568
+      },
+      "centroidGapArcsec": 0.013592959009614058,
+      "ratio": 0.9473842023375265,
+      "relativeToFaintTraining": -0.023464085748319263
+    },
+    {
+      "rawXY1Based": [
+        503,
+        330
+      ],
+      "peakADU": 35499.0,
+      "peakFractionOfThreshold": 0.7675293507167412,
+      "nebulousCenterDistanceArcsec": 287.25896129679245,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.14778628555317,
+        -67.75306191523184
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 3619.0,
+        "rawPeakFractionOfThreshold": 0.07824695682255518,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 869.7819363530475
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 35499.0,
+        "rawPeakFractionOfThreshold": 0.7675293507167412,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 792.7650719696045
+      },
+      "centroidGapArcsec": 0.022781191952709872,
+      "ratio": 0.9114526743261985,
+      "relativeToFaintTraining": -0.06050125342583257
+    },
+    {
+      "rawXY1Based": [
+        116,
+        687
+      ],
+      "peakADU": 40543.0,
+      "peakFractionOfThreshold": 0.8765864521848177,
+      "nebulousCenterDistanceArcsec": 288.64323470333517,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.21485262799492,
+        -67.72411742422962
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 3944.0,
+        "rawPeakFractionOfThreshold": 0.08527383191714774,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1054.862147383372
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 40543.0,
+        "rawPeakFractionOfThreshold": 0.8765864521848177,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 960.7786562545775
+      },
+      "centroidGapArcsec": 0.028206645944692493,
+      "ratio": 0.9108096812818884,
+      "relativeToFaintTraining": -0.061164031841214106
+    },
+    {
+      "rawXY1Based": [
+        715,
+        765
+      ],
+      "peakADU": 42759.0,
+      "peakFractionOfThreshold": 0.9244989297528702,
+      "nebulousCenterDistanceArcsec": 160.3350530058753,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.23270213928936,
+        -67.7678040334408
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 4183.0,
+        "rawPeakFractionOfThreshold": 0.09044128775594042,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1051.6773275871276
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 42759.0,
+        "rawPeakFractionOfThreshold": 0.9244989297528702,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 991.7695755455018
+      },
+      "centroidGapArcsec": 0.014357293401748806,
+      "ratio": 0.9430359954805979,
+      "relativeToFaintTraining": -0.027946090143061597
+    },
+    {
+      "rawXY1Based": [
+        992,
+        788
+      ],
+      "peakADU": 42812.0,
+      "peakFractionOfThreshold": 0.9256448509221422,
+      "nebulousCenterDistanceArcsec": 130.69408078310212,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.23844724525266,
+        -67.78802865688013
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 4038.0,
+        "rawPeakFractionOfThreshold": 0.08730622040604527,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1059.6885232925415
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 42812.0,
+        "rawPeakFractionOfThreshold": 0.9256448509221422,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1004.8238635665895
+      },
+      "centroidGapArcsec": 0.024179448020673247,
+      "ratio": 0.9482256733747735,
+      "relativeToFaintTraining": -0.022596722025505667
+    },
+    {
+      "rawXY1Based": [
+        133,
+        827
+      ],
+      "peakADU": 36918.0,
+      "peakFractionOfThreshold": 0.7982097684374392,
+      "nebulousCenterDistanceArcsec": 266.4304927136894,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.24190373576742,
+        -67.72510846991472
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 3505.0,
+        "rawPeakFractionOfThreshold": 0.0757821452509135,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 890.5331360702514
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 36918.0,
+        "rawPeakFractionOfThreshold": 0.7982097684374392,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 804.1973978164673
+      },
+      "centroidGapArcsec": 0.0438592717355516,
+      "ratio": 0.9030516274388544,
+      "relativeToFaintTraining": -0.06916080673330993
+    },
+    {
+      "rawXY1Based": [
+        559,
+        842
+      ],
+      "peakADU": 37605.0,
+      "peakFractionOfThreshold": 0.813063501329701,
+      "nebulousCenterDistanceArcsec": 171.01012548391753,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.246821117975,
+        -67.75624927833587
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 3733.0,
+        "rawPeakFractionOfThreshold": 0.08071176839419689,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 916.6086845728556
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 37605.0,
+        "rawPeakFractionOfThreshold": 0.813063501329701,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 841.2024436126709
+      },
+      "centroidGapArcsec": 0.010778363889384,
+      "ratio": 0.9177334426028001,
+      "relativeToFaintTraining": -0.05402722126859272
+    },
+    {
+      "rawXY1Based": [
+        851,
+        934
+      ],
+      "peakADU": 46195.0,
+      "peakFractionOfThreshold": 0.9987892153683163,
+      "nebulousCenterDistanceArcsec": 103.93322063893963,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.26596977720227,
+        -67.77744247590779
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 4299.0,
+        "rawPeakFractionOfThreshold": 0.09294934163585652,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1160.775892314911
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 46195.0,
+        "rawPeakFractionOfThreshold": 0.9987892153683163,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1092.9783149215698
+      },
+      "centroidGapArcsec": 0.008428168418164916,
+      "ratio": 0.9415928795194618,
+      "relativeToFaintTraining": -0.029433611848618924
+    },
+    {
+      "rawXY1Based": [
+        600,
+        1245
+      ],
+      "peakADU": 35289.0,
+      "peakFractionOfThreshold": 0.7629889083479277,
+      "nebulousCenterDistanceArcsec": 115.37158214395593,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.32474626592754,
+        -67.75848971103632
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 3603.0,
+        "rawPeakFractionOfThreshold": 0.07790101835635986,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 860.5419051602681
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 35289.0,
+        "rawPeakFractionOfThreshold": 0.7629889083479277,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 799.3733631164552
+      },
+      "centroidGapArcsec": 0.02829910203781633,
+      "ratio": 0.9289185783086056,
+      "relativeToFaintTraining": -0.04249791067258768
+    },
+    {
+      "rawXY1Based": [
+        633,
+        1340
+      ],
+      "peakADU": 37714.0,
+      "peakFractionOfThreshold": 0.8154202071306567,
+      "nebulousCenterDistanceArcsec": 107.30332260744963,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.34323198204588,
+        -67.76071929478887
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 3700.0,
+        "rawPeakFractionOfThreshold": 0.07999827030766903,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1044.0761211369831
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 37714.0,
+        "rawPeakFractionOfThreshold": 0.8154202071306567,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 972.5274962554931
+      },
+      "centroidGapArcsec": 0.05297989653968957,
+      "ratio": 0.9314718309967911,
+      "relativeToFaintTraining": -0.03986609251262585
+    },
+    {
+      "rawXY1Based": [
+        329,
+        1349
+      ],
+      "peakADU": 42295.0,
+      "peakFractionOfThreshold": 0.9144667142332058,
+      "nebulousCenterDistanceArcsec": 187.14413970712883,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.34342966338556,
+        -67.73846398784875
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 4048.0,
+        "rawPeakFractionOfThreshold": 0.08752243194741735,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1090.0673845977783
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 42295.0,
+        "rawPeakFractionOfThreshold": 0.9144667142332058,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 987.0840979461668
+      },
+      "centroidGapArcsec": 0.029003217452805465,
+      "ratio": 0.9055257609697119,
+      "relativeToFaintTraining": -0.06661054228560714
+    },
+    {
+      "rawXY1Based": [
+        811,
+        1418
+      ],
+      "peakADU": 43233.0,
+      "peakFractionOfThreshold": 0.9347473568139067,
+      "nebulousCenterDistanceArcsec": 69.15562566387511,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.35917991561713,
+        -67.77358662473877
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 4182.0,
+        "rawPeakFractionOfThreshold": 0.0904196666018032,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1230.5309683736166
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 43233.0,
+        "rawPeakFractionOfThreshold": 0.9347473568139067,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1145.1421412872314
+      },
+      "centroidGapArcsec": 0.0238833808214124,
+      "ratio": 0.9306081445481678,
+      "relativeToFaintTraining": -0.0407563552314385
+    },
+    {
+      "rawXY1Based": [
+        805,
+        1827
+      ],
+      "peakADU": 40811.0,
+      "peakFractionOfThreshold": 0.8823809214935894,
+      "nebulousCenterDistanceArcsec": 155.41189384347294,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.43804247823829,
+        -67.77232081976891
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 4001.0,
+        "rawPeakFractionOfThreshold": 0.08650623770296859,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1018.0445175596872
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 40811.0,
+        "rawPeakFractionOfThreshold": 0.8823809214935894,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 959.0789869049072
+      },
+      "centroidGapArcsec": 0.030583818172897306,
+      "ratio": 0.9420796147538579,
+      "relativeToFaintTraining": -0.028931899411418938
+    },
+    {
+      "rawXY1Based": [
+        862,
+        1873
+      ],
+      "peakADU": 43874.0,
+      "peakFractionOfThreshold": 0.9486065166158569,
+      "nebulousCenterDistanceArcsec": 161.70002416896176,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.44721927281786,
+        -67.7763940882159
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 4275.0,
+        "rawPeakFractionOfThreshold": 0.09243043393656353,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1158.9627574551898
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 43874.0,
+        "rawPeakFractionOfThreshold": 0.9486065166158569,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1092.8803299377441
+      },
+      "centroidGapArcsec": 0.029194570863435722,
+      "ratio": 0.9429814054917975,
+      "relativeToFaintTraining": -0.028002359906153074
+    },
+    {
+      "rawXY1Based": [
+        689,
+        2318
+      ],
+      "peakADU": 44038.0,
+      "peakFractionOfThreshold": 0.952152385894359,
+      "nebulousCenterDistanceArcsec": 286.9456651177035,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.53205835562092,
+        -67.76279587859202
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 4015.0,
+        "rawPeakFractionOfThreshold": 0.08680893386088949,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1046.8498066031138
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 44038.0,
+        "rawPeakFractionOfThreshold": 0.952152385894359,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 986.2224879730225
+      },
+      "centroidGapArcsec": 0.017999931240732486,
+      "ratio": 0.9420859437068447,
+      "relativeToFaintTraining": -0.02892537571187237
+    },
+    {
+      "rawXY1Based": [
+        924,
+        2373
+      ],
+      "peakADU": 41833.0,
+      "peakFractionOfThreshold": 0.9044777410218158,
+      "nebulousCenterDistanceArcsec": 287.8948282162096,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.54398686073644,
+        -67.77985890401739
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 4108.0,
+        "rawPeakFractionOfThreshold": 0.08881970119564983,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1040.736063077291
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 41833.0,
+        "rawPeakFractionOfThreshold": 0.9044777410218158,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 979.5987158340454
+      },
+      "centroidGapArcsec": 0.02351103857696878,
+      "ratio": 0.9412556656656327,
+      "relativeToFaintTraining": -0.029781202021892716
+    },
+    {
+      "rawXY1Based": [
+        600,
+        2567
+      ],
+      "peakADU": 36680.0,
+      "peakFractionOfThreshold": 0.7930639337527837,
+      "nebulousCenterDistanceArcsec": 356.4140942058446,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.57951866124944,
+        -67.75573989376419
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 3633.0,
+        "rawPeakFractionOfThreshold": 0.0785496529804761,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 899.5494969711305
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 36680.0,
+        "rawPeakFractionOfThreshold": 0.7930639337527837,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 833.150600022888
+      },
+      "centroidGapArcsec": 0.033152582035331474,
+      "ratio": 0.926186499829288,
+      "relativeToFaintTraining": -0.04531405722540638
+    },
+    {
+      "rawXY1Based": [
+        566,
+        3022
+      ],
+      "peakADU": 44955.0,
+      "peakFractionOfThreshold": 0.9719789842381786,
+      "nebulousCenterDistanceArcsec": 473.3365366554208,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.66692375599834,
+        -67.75221674026947
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 4032.0,
+        "rawPeakFractionOfThreshold": 0.08717649348122203,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1135.9779586410523
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 44955.0,
+        "rawPeakFractionOfThreshold": 0.9719789842381786,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1061.4879349655153
+      },
+      "centroidGapArcsec": 0.02388742202376035,
+      "ratio": 0.934426523764028,
+      "relativeToFaintTraining": -0.03682048166576213
+    },
+    {
+      "rawXY1Based": [
+        428,
+        3051
+      ],
+      "peakADU": 38420.0,
+      "peakFractionOfThreshold": 0.8306847419515254,
+      "nebulousCenterDistanceArcsec": 491.3285870458346,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.67166745144877,
+        -67.74206143151613
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 3882.0,
+        "rawPeakFractionOfThreshold": 0.08393332036064086,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1000.12667906332
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 38420.0,
+        "rawPeakFractionOfThreshold": 0.8306847419515254,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 907.9205620254518
+      },
+      "centroidGapArcsec": 0.020441193879061056,
+      "ratio": 0.9078055620671724,
+      "relativeToFaintTraining": -0.0642605900238663
+    },
+    {
+      "rawXY1Based": [
+        89,
+        3087
+      ],
+      "peakADU": 35119.0,
+      "peakFractionOfThreshold": 0.7593133121446023,
+      "nebulousCenterDistanceArcsec": 535.6134803816306,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.67652493911734,
+        -67.71719749856783
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 3513.0,
+        "rawPeakFractionOfThreshold": 0.07595511448401115,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 868.4700016288756
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 35119.0,
+        "rawPeakFractionOfThreshold": 0.7593133121446023,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 771.7802190109252
+      },
+      "centroidGapArcsec": 0.0061295866261956555,
+      "ratio": 0.8886665256870104,
+      "relativeToFaintTraining": -0.08398854869499794
+    },
+    {
+      "rawXY1Based": [
+        100,
+        3236
+      ],
+      "peakADU": 44782.0,
+      "peakFractionOfThreshold": 0.9682385245724416,
+      "nebulousCenterDistanceArcsec": 569.246372678497,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.70522754079455,
+        -67.71765183751181
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 4116.0,
+        "rawPeakFractionOfThreshold": 0.08899267042874749,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1139.5580079841613
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 44782.0,
+        "rawPeakFractionOfThreshold": 0.9682385245724416,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 1025.9875623306275
+      },
+      "centroidGapArcsec": 0.039261539044937004,
+      "ratio": 0.9003381619383852,
+      "relativeToFaintTraining": -0.07195776757216821
+    },
+    {
+      "rawXY1Based": [
+        334,
+        3732
+      ],
+      "peakADU": 35329.0,
+      "peakFractionOfThreshold": 0.763853754513416,
+      "nebulousCenterDistanceArcsec": 669.2586572618762,
+      "centerDQ": 0,
+      "positionDeg": [
+        77.8020397787699,
+        -67.73355156990154
+      ],
+      "short": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 3677.0,
+        "rawPeakFractionOfThreshold": 0.07950098376251324,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 966.8584687900543
+      },
+      "long": {
+        "amplifier": "A",
+        "thresholdADU": 46251.0,
+        "rawPeakADU": 35329.0,
+        "rawPeakFractionOfThreshold": 0.763853754513416,
+        "pixelCountAtOrAboveThreshold": 0,
+        "dirtyDQInPeakAperture": 0,
+        "netFluxPerSecond": 889.1991006240844
+      },
+      "centroidGapArcsec": 0.032362468830962575,
+      "ratio": 0.9196786596251731,
+      "relativeToFaintTraining": -0.052022148481149055
+    }
+  ],
+  "excluded": [
+    {
+      "rawXY1Based": [
+        604,
+        19
+      ],
+      "peakADU": 53256.0,
+      "peakFractionOfThreshold": 1.1514561847311409,
+      "nebulousCenterDistanceArcsec": 351.36061492279987,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        637,
+        19
+      ],
+      "peakADU": 44919.0,
+      "peakFractionOfThreshold": 0.9712006226892391,
+      "nebulousCenterDistanceArcsec": 348.64342508679226,
+      "centerDQ": 0,
+      "reason": "Incomplete fit support or flat background"
+    },
+    {
+      "rawXY1Based": [
+        778,
+        129
+      ],
+      "peakADU": 51384.0,
+      "peakFractionOfThreshold": 1.110981384186288,
+      "nebulousCenterDistanceArcsec": 311.00715579300737,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        677,
+        166
+      ],
+      "peakADU": 52758.0,
+      "peakFractionOfThreshold": 1.1406888499708114,
+      "nebulousCenterDistanceArcsec": 308.5976601690207,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        741,
+        324
+      ],
+      "peakADU": 49943.0,
+      "peakFractionOfThreshold": 1.0798253010745713,
+      "nebulousCenterDistanceArcsec": 263.8921327699931,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        468,
+        371
+      ],
+      "peakADU": 52085.0,
+      "peakFractionOfThreshold": 1.1261378132364706,
+      "nebulousCenterDistanceArcsec": 282.6722849406329,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        952,
+        387
+      ],
+      "peakADU": 53715.0,
+      "peakFractionOfThreshold": 1.1613802944801193,
+      "nebulousCenterDistanceArcsec": 236.6723651682674,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        952,
+        392
+      ],
+      "peakADU": 53729.0,
+      "peakFractionOfThreshold": 1.1616829906380404,
+      "nebulousCenterDistanceArcsec": 235.36297199339805,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        290,
+        576
+      ],
+      "peakADU": 53514.0,
+      "peakFractionOfThreshold": 1.1570344424985406,
+      "nebulousCenterDistanceArcsec": 270.5346127353246,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        195,
+        586
+      ],
+      "peakADU": 46931.0,
+      "peakFractionOfThreshold": 1.0147023848133014,
+      "nebulousCenterDistanceArcsec": 287.5487937952119,
+      "centerDQ": 0,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        583,
+        589
+      ],
+      "peakADU": 48333.0,
+      "peakFractionOfThreshold": 1.0450152429136668,
+      "nebulousCenterDistanceArcsec": 218.04836293253732,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        296,
+        607
+      ],
+      "peakADU": 52909.0,
+      "peakFractionOfThreshold": 1.1439536442455298,
+      "nebulousCenterDistanceArcsec": 263.8298369401023,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        196,
+        661
+      ],
+      "peakADU": 53284.0,
+      "peakFractionOfThreshold": 1.1520615770469829,
+      "nebulousCenterDistanceArcsec": 275.1895444336604,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        670,
+        801
+      ],
+      "peakADU": 48164.0,
+      "peakFractionOfThreshold": 1.0413612678644786,
+      "nebulousCenterDistanceArcsec": 159.26265099265262,
+      "centerDQ": 0,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        425,
+        895
+      ],
+      "peakADU": 52616.0,
+      "peakFractionOfThreshold": 1.137618646083328,
+      "nebulousCenterDistanceArcsec": 190.60247114085834,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        669,
+        899
+      ],
+      "peakADU": 54554.0,
+      "peakFractionOfThreshold": 1.1795204428012367,
+      "nebulousCenterDistanceArcsec": 139.82048965522165,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        670,
+        909
+      ],
+      "peakADU": 54611.0,
+      "peakFractionOfThreshold": 1.1807528485870575,
+      "nebulousCenterDistanceArcsec": 137.7499166263617,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        670,
+        913
+      ],
+      "peakADU": 54601.0,
+      "peakFractionOfThreshold": 1.1805366370456856,
+      "nebulousCenterDistanceArcsec": 137.00136703453583,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        670,
+        934
+      ],
+      "peakADU": 54277.0,
+      "peakFractionOfThreshold": 1.17353138310523,
+      "nebulousCenterDistanceArcsec": 133.13880074526287,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        227,
+        936
+      ],
+      "peakADU": 47933.0,
+      "peakFractionOfThreshold": 1.0363667812587836,
+      "nebulousCenterDistanceArcsec": 231.87544013270946,
+      "centerDQ": 0,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        1011,
+        1124
+      ],
+      "peakADU": 51092.0,
+      "peakFractionOfThreshold": 1.104668007178223,
+      "nebulousCenterDistanceArcsec": 42.36162706509624,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        870,
+        1261
+      ],
+      "peakADU": 50819.0,
+      "peakFractionOfThreshold": 1.0987654320987654,
+      "nebulousCenterDistanceArcsec": 44.1950362411885,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        1036,
+        1285
+      ],
+      "peakADU": 51434.0,
+      "peakFractionOfThreshold": 1.1120624418931482,
+      "nebulousCenterDistanceArcsec": 0.49086890635061375,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        863,
+        1324
+      ],
+      "peakADU": 50768.0,
+      "peakFractionOfThreshold": 1.0976627532377679,
+      "nebulousCenterDistanceArcsec": 46.91120470416041,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        61,
+        1326
+      ],
+      "peakADU": 54932.0,
+      "peakFractionOfThreshold": 1.1876932390651014,
+      "nebulousCenterDistanceArcsec": 257.18508066484236,
+      "centerDQ": 1,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        68,
+        1326
+      ],
+      "peakADU": 39454.0,
+      "peakFractionOfThreshold": 0.8530410153293982,
+      "nebulousCenterDistanceArcsec": 255.3428580190022,
+      "centerDQ": 1,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        547,
+        1347
+      ],
+      "peakADU": 48637.0,
+      "peakFractionOfThreshold": 1.0515880737713779,
+      "nebulousCenterDistanceArcsec": 130.00179985735807,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        931,
+        1373
+      ],
+      "peakADU": 50402.0,
+      "peakFractionOfThreshold": 1.0897494108235497,
+      "nebulousCenterDistanceArcsec": 36.447958322118005,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        204,
+        1419
+      ],
+      "peakADU": 53242.0,
+      "peakFractionOfThreshold": 1.15115348857322,
+      "nebulousCenterDistanceArcsec": 222.16763231670222,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        853,
+        1456
+      ],
+      "peakADU": 50262.0,
+      "peakFractionOfThreshold": 1.0867224492443406,
+      "nebulousCenterDistanceArcsec": 66.32755253811273,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        841,
+        1462
+      ],
+      "peakADU": 50728.0,
+      "peakFractionOfThreshold": 1.0967979070722795,
+      "nebulousCenterDistanceArcsec": 69.71906150612776,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        155,
+        1577
+      ],
+      "peakADU": 52824.0,
+      "peakFractionOfThreshold": 1.1421158461438672,
+      "nebulousCenterDistanceArcsec": 244.71265800709776,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        893,
+        1696
+      ],
+      "peakADU": 50858.0,
+      "peakFractionOfThreshold": 1.0996086571101165,
+      "nebulousCenterDistanceArcsec": 114.90898531588512,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        450,
+        1699
+      ],
+      "peakADU": 40536.0,
+      "peakFractionOfThreshold": 0.8764351041058571,
+      "nebulousCenterDistanceArcsec": 189.26483265343208,
+      "centerDQ": 0,
+      "reason": "Ineligible stellar aperture"
+    },
+    {
+      "rawXY1Based": [
+        533,
+        1795
+      ],
+      "peakADU": 52665.0,
+      "peakFractionOfThreshold": 1.1386780826360512,
+      "nebulousCenterDistanceArcsec": 188.93688850861804,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        757,
+        1987
+      ],
+      "peakADU": 52087.0,
+      "peakFractionOfThreshold": 1.126181055544745,
+      "nebulousCenterDistanceArcsec": 199.10667412676608,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        241,
+        2050
+      ],
+      "peakADU": 53483.0,
+      "peakFractionOfThreshold": 1.1563641867202872,
+      "nebulousCenterDistanceArcsec": 290.7662032912151,
+      "centerDQ": 1,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        643,
+        2126
+      ],
+      "peakADU": 51661.0,
+      "peakFractionOfThreshold": 1.1169704438822945,
+      "nebulousCenterDistanceArcsec": 244.57554385804394,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        529,
+        2383
+      ],
+      "peakADU": 52640.0,
+      "peakFractionOfThreshold": 1.1381375537826208,
+      "nebulousCenterDistanceArcsec": 318.45979675315516,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        98,
+        2413
+      ],
+      "peakADU": 48386.0,
+      "peakFractionOfThreshold": 1.0461611640829387,
+      "nebulousCenterDistanceArcsec": 386.37805919372994,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        821,
+        2455
+      ],
+      "peakADU": 52989.0,
+      "peakFractionOfThreshold": 1.1456833365765065,
+      "nebulousCenterDistanceArcsec": 313.10621378153246,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        168,
+        2712
+      ],
+      "peakADU": 53513.0,
+      "peakFractionOfThreshold": 1.1570128213444033,
+      "nebulousCenterDistanceArcsec": 439.6675241664412,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        563,
+        2822
+      ],
+      "peakADU": 52692.0,
+      "peakFractionOfThreshold": 1.1392618537977557,
+      "nebulousCenterDistanceArcsec": 423.11935939087437,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        222,
+        3029
+      ],
+      "peakADU": 39911.0,
+      "peakFractionOfThreshold": 0.8629218827701023,
+      "nebulousCenterDistanceArcsec": 506.3810632543988,
+      "centerDQ": 0,
+      "reason": "Ineligible stellar aperture"
+    },
+    {
+      "rawXY1Based": [
+        231,
+        3334
+      ],
+      "peakADU": 54807.0,
+      "peakFractionOfThreshold": 1.1849905947979502,
+      "nebulousCenterDistanceArcsec": 579.0139373724361,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        230,
+        3345
+      ],
+      "peakADU": 54814.0,
+      "peakFractionOfThreshold": 1.1851419428769108,
+      "nebulousCenterDistanceArcsec": 581.7970677758685,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        336,
+        3356
+      ],
+      "peakADU": 48669.0,
+      "peakFractionOfThreshold": 1.0522799507037686,
+      "nebulousCenterDistanceArcsec": 574.9216469499083,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        259,
+        3449
+      ],
+      "peakADU": 53779.0,
+      "peakFractionOfThreshold": 1.1627640483449007,
+      "nebulousCenterDistanceArcsec": 604.6559360810675,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        114,
+        3514
+      ],
+      "peakADU": 53656.0,
+      "peakFractionOfThreshold": 1.160104646386024,
+      "nebulousCenterDistanceArcsec": 634.3606049633307,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        900,
+        3515
+      ],
+      "peakADU": 52017.0,
+      "peakFractionOfThreshold": 1.1246675747551405,
+      "nebulousCenterDistanceArcsec": 587.2654065687389,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        1080,
+        3635
+      ],
+      "peakADU": 50232.0,
+      "peakFractionOfThreshold": 1.0860738146202245,
+      "nebulousCenterDistanceArcsec": 617.7190101087762,
+      "centerDQ": 3,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    },
+    {
+      "rawXY1Based": [
+        782,
+        4093
+      ],
+      "peakADU": 51404.0,
+      "peakFractionOfThreshold": 1.111413807269032,
+      "nebulousCenterDistanceArcsec": 740.8588222494278,
+      "centerDQ": 1,
+      "reason": "Above threshold, nebular aperture, or nonzero DQ"
+    }
+  ],
+  "scientificClosure": false
+}
