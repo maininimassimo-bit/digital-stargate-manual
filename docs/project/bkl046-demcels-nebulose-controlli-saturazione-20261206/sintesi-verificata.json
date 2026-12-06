@@ -1,0 +1,157 @@
+{
+  "schema": "BKL046_N662_THREE_INDEPENDENT_NEBULAE_SATURATION_SUMMARY_V1",
+  "detectorReportSha256": "91ef1fd9ccb4f83b5c64d1a363eded6c3ed70d64826c164d82b2dffe5d0dd0ad",
+  "edgeReportSha256": "ec1c17f5393e6c5eae1f4a98541d4d1fe7f2ddaf1e66c71be86f902e91ffbe78",
+  "distinctExposureNumbers": 26,
+  "examinedDetectorOccurrences": 34,
+  "exposuresSharedByTarget": {
+    "809566": [
+      "LMC-SMP-16",
+      "LMC-SMP-34"
+    ],
+    "809569": [
+      "LMC-SMP-16",
+      "LMC-SMP-34"
+    ],
+    "809572": [
+      "LMC-SMP-16",
+      "LMC-SMP-34"
+    ],
+    "809575": [
+      "LMC-SMP-16",
+      "LMC-SMP-34"
+    ],
+    "809827": [
+      "LMC-SMP-16",
+      "LMC-SMP-34"
+    ],
+    "809845": [
+      "LMC-SMP-16",
+      "LMC-SMP-34"
+    ],
+    "810100": [
+      "LMC-SMP-16",
+      "LMC-SMP-34"
+    ],
+    "934580": [
+      "LMC-SMP-16",
+      "LMC-SMP-34"
+    ]
+  },
+  "reports": [
+    {
+      "target": "LMC-SMP-16",
+      "attemptedDetectors": 18,
+      "examinedDetectors": 18,
+      "unmatchedWithoutSameVersion": 2,
+      "recoveredDetectorEdgeChecks": [
+        "c4d_190107_072237"
+      ],
+      "failedDetectorChecks": [],
+      "siaIndexDifferences": [
+        1
+      ],
+      "byExposureSeconds": [
+        {
+          "seconds": 30.0,
+          "examinedDetectors": 7,
+          "centralSaturated": 0,
+          "centralGoodFlagZero": 7,
+          "withSaturationOrBleedWithin1Arcsec": 0,
+          "fractionSaturatedOrBleedWithin1Arcsec": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seconds": 800.0,
+          "examinedDetectors": 11,
+          "centralSaturated": 0,
+          "centralGoodFlagZero": 9,
+          "withSaturationOrBleedWithin1Arcsec": 1,
+          "fractionSaturatedOrBleedWithin1Arcsec": [
+            0.0,
+            0.8043478260869565
+          ]
+        }
+      ]
+    },
+    {
+      "target": "LMC-SMP-34",
+      "attemptedDetectors": 8,
+      "examinedDetectors": 8,
+      "unmatchedWithoutSameVersion": 2,
+      "recoveredDetectorEdgeChecks": [],
+      "failedDetectorChecks": [],
+      "siaIndexDifferences": [
+        1
+      ],
+      "byExposureSeconds": [
+        {
+          "seconds": 30.0,
+          "examinedDetectors": 3,
+          "centralSaturated": 0,
+          "centralGoodFlagZero": 3,
+          "withSaturationOrBleedWithin1Arcsec": 0,
+          "fractionSaturatedOrBleedWithin1Arcsec": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seconds": 800.0,
+          "examinedDetectors": 5,
+          "centralSaturated": 0,
+          "centralGoodFlagZero": 5,
+          "withSaturationOrBleedWithin1Arcsec": 0,
+          "fractionSaturatedOrBleedWithin1Arcsec": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "target": "LMC-SMP-71",
+      "attemptedDetectors": 9,
+      "examinedDetectors": 8,
+      "unmatchedWithoutSameVersion": 1,
+      "recoveredDetectorEdgeChecks": [],
+      "failedDetectorChecks": [
+        {
+          "observation": "c4d_190105_062059",
+          "reason": "Source has no unique detector in the full mask"
+        }
+      ],
+      "siaIndexDifferences": [
+        1
+      ],
+      "byExposureSeconds": [
+        {
+          "seconds": 30.0,
+          "examinedDetectors": 3,
+          "centralSaturated": 0,
+          "centralGoodFlagZero": 3,
+          "withSaturationOrBleedWithin1Arcsec": 0,
+          "fractionSaturatedOrBleedWithin1Arcsec": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seconds": 800.0,
+          "examinedDetectors": 5,
+          "centralSaturated": 2,
+          "centralGoodFlagZero": 1,
+          "withSaturationOrBleedWithin1Arcsec": 4,
+          "fractionSaturatedOrBleedWithin1Arcsec": [
+            0.0,
+            0.9777777777777777
+          ]
+        }
+      ]
+    }
+  ],
+  "exactStackContributionListVerified": false,
+  "scientificClosure": false
+}
