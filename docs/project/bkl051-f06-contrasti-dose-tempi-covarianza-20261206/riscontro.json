@@ -1,0 +1,116 @@
+{
+  "schema": "BKL051_F06_EQUAL_DURATION_LAG_DOSE_PAIRED_INTERVAL_FIXTURE_V1",
+  "synthetic": true,
+  "testedWithUnequalPairedSpacings": true,
+  "originalCadenceContrastsUnidentifiable": true,
+  "signedIntervalMatchesAllEndpointCombinations": true,
+  "positiveAndNegativeEffects": {
+    "schema": "BKL051_F06_EQUAL_DURATION_LAG_DOSE_PAIRED_INTERVAL_V1",
+    "timingVerifierSha256": "2dec8926ca73e1e177fc257ee0cb25860b67fb51ea83c7788b240d702469c474",
+    "covarianceVerifierSha256": "52c4e12ef61bfd0cf7a2ddc421893462f84859dfeb3960d7333c0b0c76481f6b",
+    "clockOrder": "permuted",
+    "physicalOriginalFrameCountClaimedByInput": 32,
+    "responsePairsUsed": 12,
+    "globalDoseBands": {
+      "low": [
+        "9",
+        "11"
+      ],
+      "middle": [
+        "19",
+        "21"
+      ],
+      "high": [
+        "29",
+        "31"
+      ]
+    },
+    "monitorDoseUnit": "synthetic-counts",
+    "contrasts": {
+      "middleMinusLow": {
+        "status": "ESTIMATED_INTERVAL",
+        "effectiveDoseContrast": [
+          "725131175276564/103690349263541",
+          "1348675809994256/103690349263541"
+        ],
+        "covarianceByLag": {
+          "horizontal1": {
+            "adjustedCovarianceContrastADU2": [
+              "2121482376490508860577/51845174631770500000",
+              "3063035086686541139423/51845174631770500000"
+            ],
+            "direction": "POSITIVE"
+          },
+          "horizontal2": {
+            "adjustedCovarianceContrastADU2": [
+              "-2029561089542078445423/51845174631770500000",
+              "-1081149388364151554577/51845174631770500000"
+            ],
+            "direction": "NEGATIVE"
+          },
+          "vertical1": {
+            "adjustedCovarianceContrastADU2": [
+              "-623856562921209525423/103690349263541000000",
+              "623856562921209525423/103690349263541000000"
+            ],
+            "direction": "UNRESOLVED"
+          }
+        },
+        "unitPairNoiseVariance": "91259394644551/103690349263541",
+        "normalizedCubicDriftTransferBySession": [
+          "0",
+          "6203435847840000/73098481829969235229"
+        ]
+      },
+      "highMinusMiddle": {
+        "status": "ESTIMATED_INTERVAL",
+        "effectiveDoseContrast": [
+          "726536572093010/103690349263541",
+          "1347270413177810/103690349263541"
+        ],
+        "covarianceByLag": {
+          "horizontal1": {
+            "adjustedCovarianceContrastADU2": [
+              "2654505657982550911/64806468289713125",
+              "3826141170988761589/64806468289713125"
+            ],
+            "direction": "POSITIVE"
+          },
+          "horizontal2": {
+            "adjustedCovarianceContrastADU2": [
+              "-2534279350351957089/64806468289713125",
+              "-1354108747030830411/64806468289713125"
+            ],
+            "direction": "NEGATIVE"
+          },
+          "vertical1": {
+            "adjustedCovarianceContrastADU2": [
+              "-776305453986003339/129612936579426250",
+              "776305453986003339/129612936579426250"
+            ],
+            "direction": "UNRESOLVED"
+          }
+        },
+        "unitPairNoiseVariance": "112929043159541/103690349263541",
+        "normalizedCubicDriftTransferBySession": [
+          "0",
+          "85589005018702500/73098481829969235229"
+        ]
+      }
+    },
+    "boundsAreDeterministicNotConfidenceIntervals": true,
+    "conditionalOnCommonDoseBandContrastsAndQuadraticDrift": true,
+    "endToEndSourceAuthenticationVerified": false,
+    "physicalGainQualified": false,
+    "admissionRequested": false,
+    "scientificClosure": false
+  },
+  "oneResponseMissingKeepsBothEstimable": true,
+  "rejections": {
+    "frameOrder": "FLAT_TIMING_BINDING_DIFFERS",
+    "duration": "DURATION_DOES_NOT_MATCH_TIMING",
+    "crossSessionDoseOverlap": "MONITOR_BANDS_OVERLAP_ACROSS_SESSIONS",
+    "missingWithValues": "UNAVAILABLE_RESPONSE_HAS_VALUES",
+    "monitor": "MONITOR_BINDING_DIFFERS"
+  }
+}
