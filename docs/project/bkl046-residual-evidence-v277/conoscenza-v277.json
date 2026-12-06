@@ -1,0 +1,133 @@
+{
+  "additions": {
+    "marsFrozenInputReadback": {
+      "boundary": "Le impronte dei file sono verificate. Catalogo caricato, risposta ZTF r, QE, calibrazione e output nativi restano da osservare.",
+      "classification": "FULL_BYTE_READBACK_OF_FROZEN_SCOPE",
+      "fileCount": 44,
+      "source": {
+        "commit": "fdcd4746233687beb9f796be98d44ba89cff5d2d",
+        "path": "docs/project/bkl046-mars-ztf-native-input-readback-20261207/riscontro.json",
+        "sha256": "6e343fe3e403e11dcc9625df754c0c4442297a9841cb572881d00a9ad38f9973"
+      },
+      "totalBytesRead": 14006866722
+    },
+    "marsPjsrGaiaNtfsV3": {
+      "boundary": "La composizione riunisce i controlli R4 durante Gaia e la ricevuta terminale M20 v2. Il launcher nativo resta incompleto.",
+      "classification": "COMPOSED_PJSR_WITH_SIMULATED_NATIVE_HOST",
+      "gaiaNegativeCases": [
+        "gaiaDifferentRoot",
+        "gaiaGridDifferent",
+        "gaiaProfileDrift",
+        "gaiaAdmissionLost"
+      ],
+      "negativeCases": [
+        "held",
+        "inputChanged",
+        "wrongModelReference",
+        "orionUnheld",
+        "changedStart",
+        "lostM20",
+        "closeAlsoFails",
+        "badTerminalAck",
+        "badCustody",
+        "falseAttempt",
+        "m20BaselineAlias",
+        "m20ConsoleAlias"
+      ],
+      "pjsrSha256": "3a24df2759b38dc4b715eb484094f707a67d7ffaa37717290e1884eb5528ea3d",
+      "source": {
+        "commit": "07e3cf1128d0e2a462f6e9f41595bf3260437096",
+        "path": "docs/project/bkl046-mars-pjsr-gaia-ntfs-v3-20261207/riscontro.json",
+        "sha256": "5369d8ae98e52987862cad0f5359687eba2330382636f32459d2f6540f2ce69f"
+      }
+    },
+    "marsR4ReplicaV2": {
+      "boundary": "Il modello, le proprietà SPFC e la diagnosi sono sintetici. Il rilascio riguarda il registro isolato.",
+      "caseOutcomes": {
+        "aliasOnWire": {
+          "isolatedRelease": false,
+          "terminal": "M20_TERMINAL_CLAIM_ALIAS"
+        },
+        "alteredXISF": {
+          "isolatedRelease": false,
+          "terminal": "ZTF_XISF_TREATMENT_PIXELS"
+        },
+        "diagnosticMissing": {
+          "isolatedRelease": false,
+          "terminal": "INCONCLUSIVE_MISSING_DIAGNOSTIC"
+        },
+        "foreignTerminal": {
+          "isolatedRelease": false,
+          "terminal": "M20_TERMINAL_CLAIM_SCOPE"
+        },
+        "heldAlias": {
+          "isolatedRelease": false,
+          "terminal": "M20_TERMINAL_HELD_PIN:after"
+        },
+        "m20SpfcMissing": {
+          "isolatedRelease": false,
+          "terminal": "SPFC_XISF_PROPERTY_SCOPE"
+        },
+        "nonZeroExit": {
+          "isolatedRelease": false,
+          "terminal": "NO_COVERAGE_EVIDENCE_READY_FOR_REVIEW"
+        },
+        "normal": {
+          "isolatedRelease": true,
+          "terminal": "NO_COVERAGE_EVIDENCE_READY_FOR_REVIEW"
+        },
+        "olderSchema": {
+          "isolatedRelease": false,
+          "terminal": "M20_TERMINAL_CLAIM_SCOPE"
+        },
+        "orionSpfcMissing": {
+          "isolatedRelease": false,
+          "terminal": "SPFC_XISF_PROPERTY_SCOPE"
+        },
+        "receiptReadMissing": {
+          "isolatedRelease": false,
+          "terminal": "ZTF_ORION_RECEIPT_TIMEOUT"
+        }
+      },
+      "classification": "ISOLATED_R4_WINDOWS_CUSTODY",
+      "source": {
+        "commit": "2aabacb392c175a7cbb167c1c2a7101ffd1dbbc2",
+        "path": "docs/project/bkl046-mars-m20-r4-ntfs-replica-20261206/riscontro.json",
+        "sha256": "d698f7e504b5c9a6cc916adb701e506d700cae4adf4caabf321da8f2eda6bd85"
+      }
+    },
+    "marsScmSession0": {
+      "classification": "ELEVATION_CANCELLED_BY_WINDOWS",
+      "nextEvidence": "Consenso Windows durante la qualifica del servizio temporaneo. Poi qualificare e revisionare il launcher prima dell'ammissione R4.",
+      "session0Qualified": false,
+      "source": {
+        "commit": "fdcd4746233687beb9f796be98d44ba89cff5d2d",
+        "path": "docs/project/bkl046-mars-ztf-native-input-readback-20261207/scm-98a3f1fd9e63.json",
+        "sha256": "46224078883264313a279862addf34c767e126da487584bd4c30eda3b56f4294"
+      }
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "5494db041f146802527c2c32d9d4a3ae1fe05ca2d6a2b52f3b67a3c166f62b78",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V277",
+  "scientificClosures": 0
+}
