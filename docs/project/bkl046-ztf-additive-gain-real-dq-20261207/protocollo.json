@@ -1,0 +1,51 @@
+{
+  "fields": [
+    "Orion",
+    "M20"
+  ],
+  "cellPx": 64,
+  "minDqZeroFiniteFraction": 0.8,
+  "sectorsPerAxis": 4,
+  "spatialTemplate": {
+    "angleDeg": 45,
+    "periodPx": 512,
+    "phaseDeg": 15
+  },
+  "illuminationScenarios": [
+    [
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0.99,
+      1.01
+    ],
+    [
+      0.95,
+      1.05
+    ]
+  ],
+  "truths": {
+    "additiveOnly": [
+      16,
+      0
+    ],
+    "gainOnly": [
+      0,
+      16
+    ],
+    "mixed": [
+      16,
+      16
+    ]
+  },
+  "cellDeltaNoiseSigmaDn": 1,
+  "independentNoiseFixture": true,
+  "repeats": 256,
+  "seed": 238277,
+  "holdout": "16 disjoint spatial blocks, same physical cells held out at all doses",
+  "nativeThresholdsApproved": false
+}
