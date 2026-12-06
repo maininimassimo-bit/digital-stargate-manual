@@ -1,0 +1,9 @@
+# BKL-046 — Custodia degli artefatti nella sequenza Orion–M20
+
+Il codice storico accettava lo stesso identificativo di oggetto per ruoli distinti, inclusi la baseline Orion e la baseline M20. Anche il log M20 poteva riferirsi alla baseline M20. Il collaudo riproduce nove collisioni che arrivavano all'esito descrittivo di assenza di copertura M20.
+
+La candidata rivendica gli identificativi restituiti dal livello di custodia per catalogo, baseline, esportazione d'identità, modello, trattamento, log e snapshot. Ferma la sequenza alla prima collisione e preserva i riferimenti ripetuti allo stesso oggetto quando servono a verificare la provenienza da uno stadio precedente. Lo snapshot M20 può avere gli stessi byte della baseline e deve avere un'identità distinta. Se M20 restituisce un modello, l'esito resta in attesa di revisione anche quando l'identità di quel modello è distinta. Un'identità duplicata anche in quel percorso causa il rifiuto.
+
+Il collaudo riproduce il difetto sul sorgente storico, poi verifica il rifiuto sugli stadi corretti e sul bundle ricomposto. Verifica anche il percorso normale, l'ammissione persa e il blocco del riuso della sequenza. La fixture storica è stata allineata al contratto M20 sostituendo il modello fittizio presente in caso di rifiuto con null. I riscontri dei due candidati sono stati riprodotti byte per byte.
+
+Soggetto di fixture 4ed8b8d81306b071e700f0930575e7e0de1830f3b28c3963a3c4a3817c5a2994. Bundle storico 0cce69bd54cca1c27548999f1e7faa5df144c24246f6cfcf9687f519ddded9ad. Gli identificativi simulati verificano il contratto degli stadi. L'identità dei file effettivi e la custodia del launcher restano da qualificare nella catena nativa. Questa candidata attende integrazione nel manifest definitivo e revisione. Nessun avvio PixInsight, richiesta R4 o chiusura scientifica.
