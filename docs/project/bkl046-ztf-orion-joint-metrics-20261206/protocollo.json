@@ -1,0 +1,25 @@
+{
+  "schema": "BKL046_ZTF_ORION_JOINT_HELDOUT_PROTOCOL_V1",
+  "sourceSha256": "9a8328322bfe1db17a3a8766b88b96d2b2d4a0d9d7371a09b0180bc3f5df6486",
+  "baselineSha256": "748c95d25bdcc44db39c4f2dcb906e292abcca5cdcfdc9638ed9496f0b52405b",
+  "support": "Exact Gaia ID intersection in both Orion night-pair test folds with the same training parity; use the previously archived list and verify it against the frozen rows.",
+  "comparators": [
+    "unconvolved",
+    "header"
+  ],
+  "recipe": "trainingMoments",
+  "errors": [
+    "abs moment difference in arcsec^2",
+    "abs(3 pixel flux ratio divided by its same-pair recipe-specific training scale minus 1)",
+    "abs(7 pixel flux ratio divided by its same-pair recipe-specific training scale minus 1)"
+  ],
+  "jointComparison": "For each star count strictly improved metrics. A joint improvement requires strictly smaller error on all three metrics. Also record component wins, exact ties and losses; no new fit is performed.",
+  "tailQuantiles": [
+    0.5,
+    0.75,
+    0.9,
+    0.95
+  ],
+  "sensitivity": "Drop the same Gaia source from both pairs in each fold, one source at a time; include the quantile-difference bounds and whether the paired intersection of joint wins changes.",
+  "interpretation": "Offline paired comparison on one field and four nights. A star is a shared repeated measurement across both pairs. Counts and quantiles are descriptive and not acceptance thresholds."
+}
