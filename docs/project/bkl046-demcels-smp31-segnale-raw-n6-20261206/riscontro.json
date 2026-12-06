@@ -1,0 +1,498 @@
+{
+  "schema": "BKL046_SMP31_N6_RAW_SIGNAL_AND_DQ_REPLAY_V1",
+  "pins": {
+    "rawManifest": "a06895fcf75341cea5535b5d9fca98db9ad5b22ce25758e6ccb3523f41d6ccd9",
+    "measure": "612aadb32fc2063af81034f127f64c134afa846c73c33b03f2ca0d457f8858b0",
+    "recovered": "8a23314c35e2e460c89a756b299e559209825d92a2536d677148546a5c785d21"
+  },
+  "comparesSameRawExposureAcrossProcessingVersions": true,
+  "rawTriggerMeasuredWithVendorHeaderThreshold": true,
+  "absoluteLinearityQualified": false,
+  "scientificClosure": false,
+  "observations": [
+    {
+      "version": "req",
+      "observation": "c4d_190109_045932",
+      "exp": 810107,
+      "exposureSeconds": 30.0,
+      "rawN6Hdu": 1,
+      "rawUnit": "adu",
+      "registrationCorrelation": 0.9990029689616259,
+      "offsetCorrelations": {
+        "1,0": 0.8396557424699953,
+        "-1,0": 0.8299975068705195,
+        "0,1": 0.8271858420782247,
+        "0,-1": 0.8412361541338158
+      },
+      "rawTrimMapping": {
+        "DATASEC": "[57:2104,1:4096]",
+        "DATASECA": "[57:1080,1:4096]",
+        "DATASECB": "[1081:2104,1:4096]",
+        "DETSEC": "[14337:16384,20481:24576]"
+      },
+      "reducedDetsec": "[14341:16380,20485:24572]",
+      "reducedSaturate": 49546.7826913035,
+      "rawAmplifiers": {
+        "A": {
+          "threshold": 46251.0,
+          "gainElectronsPerAdu": 4.006,
+          "apertures": [
+            {
+              "radiusArcsec": 0.5,
+              "pixels": 11,
+              "rawPeak": 8501.0,
+              "rawPeakFractionOfHeaderThreshold": 0.18380143132040389,
+              "atOrAboveRawThreshold": 0,
+              "rawAtOrAboveAndDq3or4": 0,
+              "calibratedPeak": 6488.244140625,
+              "dq3": 0,
+              "dq4": 0
+            },
+            {
+              "radiusArcsec": 1,
+              "pixels": 44,
+              "rawPeak": 8501.0,
+              "rawPeakFractionOfHeaderThreshold": 0.18380143132040389,
+              "atOrAboveRawThreshold": 0,
+              "rawAtOrAboveAndDq3or4": 0,
+              "calibratedPeak": 6488.244140625,
+              "dq3": 0,
+              "dq4": 0
+            },
+            {
+              "radiusArcsec": 1.5,
+              "pixels": 102,
+              "rawPeak": 8501.0,
+              "rawPeakFractionOfHeaderThreshold": 0.18380143132040389,
+              "atOrAboveRawThreshold": 0,
+              "rawAtOrAboveAndDq3or4": 0,
+              "calibratedPeak": 6488.244140625,
+              "dq3": 0,
+              "dq4": 0
+            },
+            {
+              "radiusArcsec": 3.5,
+              "pixels": 559,
+              "rawPeak": 8501.0,
+              "rawPeakFractionOfHeaderThreshold": 0.18380143132040389,
+              "atOrAboveRawThreshold": 0,
+              "rawAtOrAboveAndDq3or4": 0,
+              "calibratedPeak": 6488.244140625,
+              "dq3": 0,
+              "dq4": 0
+            }
+          ]
+        }
+      },
+      "rawId": {
+        "observation": "c4d_190109_045932",
+        "exposure": 810107,
+        "archiveParentMd5": "c810ae9ae5924d0fe509d81e4c029dc9",
+        "archiveHdu": 39,
+        "file": "decam-810107-raw-N6.fits",
+        "bytes": 5227200,
+        "sha256": "1a92a5a8d7f144db16d7c5f4ace17cbf33b926aa82d925e0adca0e7285cb17d8",
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/c810ae9ae5924d0fe509d81e4c029dc9/?hdus=0,39",
+        "header": {
+          "CCDNUM": 37,
+          "EXTNAME": "N6",
+          "DATASEC": "[57:2104,1:4096]",
+          "DATASECA": "[57:1080,1:4096]",
+          "DATASECB": "[1081:2104,1:4096]",
+          "DETSEC": "[14337:16384,20481:24576]",
+          "DETSECA": "[14337:15360,20481:24576]",
+          "DETSECB": "[15361:16384,20481:24576]",
+          "SATURATA": 46251.0,
+          "SATURATB": 42492.0,
+          "GAINA": 4.006,
+          "GAINB": 4.295,
+          "AMPSECA": "[1:1024,1:4096]",
+          "AMPSECB": "[2048:1025,1:4096]",
+          "BIASSECA": "[7:56,1:4096]",
+          "BIASSECB": "[2105:2154,1:4096]",
+          "TRIMSEC": "[57:2104,1:4096]",
+          "TRIMSECA": "[57:1080,1:4096]",
+          "TRIMSECB": "[1081:2104,1:4096]",
+          "BZERO": 32768,
+          "BSCALE": 1,
+          "BUNIT": "adu"
+        }
+      },
+      "reducedId": {
+        "name": "c4d_190109_045932_ooi_N662_req-hdu37.fits",
+        "parentArchiveMd5": "78889c6ce8d7d606775117135fbeb578",
+        "sha256": "887fefc3f99a13bc52185495f6069e5b9c5d792742a84628f47fae398847a62f",
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/78889c6ce8d7d606775117135fbeb578/?hdus=0,37"
+      },
+      "qualityId": {
+        "name": "c4d_190109_045932_ood_N662_req.fits.fz",
+        "archiveMd5": "006ce1b7bf4064e1bc622593644ab559",
+        "sha256": "6128983d42aa9cf5fe111e500965cf9b4e0f3244f65b9429126bf29d1eaf2665",
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/006ce1b7bf4064e1bc622593644ab559/"
+      }
+    },
+    {
+      "version": "vx",
+      "observation": "c4d_190109_045932",
+      "exp": 810107,
+      "exposureSeconds": 30.0,
+      "rawN6Hdu": 1,
+      "rawUnit": "adu",
+      "registrationCorrelation": 0.9990342799769604,
+      "offsetCorrelations": {
+        "1,0": 0.839148768810779,
+        "-1,0": 0.8300085396704349,
+        "0,1": 0.8275190818309379,
+        "0,-1": 0.8406976407632407
+      },
+      "rawTrimMapping": {
+        "DATASEC": "[57:2104,1:4096]",
+        "DATASECA": "[57:1080,1:4096]",
+        "DATASECB": "[1081:2104,1:4096]",
+        "DETSEC": "[14337:16384,20481:24576]"
+      },
+      "reducedDetsec": "[14341:16380,20485:24572]",
+      "reducedSaturate": 49546.7826913035,
+      "rawAmplifiers": {
+        "A": {
+          "threshold": 46251.0,
+          "gainElectronsPerAdu": 4.006,
+          "apertures": [
+            {
+              "radiusArcsec": 0.5,
+              "pixels": 11,
+              "rawPeak": 8501.0,
+              "rawPeakFractionOfHeaderThreshold": 0.18380143132040389,
+              "atOrAboveRawThreshold": 0,
+              "rawAtOrAboveAndDq3or4": 0,
+              "calibratedPeak": 6850.0546875,
+              "dq3": 0,
+              "dq4": 0
+            },
+            {
+              "radiusArcsec": 1,
+              "pixels": 44,
+              "rawPeak": 8501.0,
+              "rawPeakFractionOfHeaderThreshold": 0.18380143132040389,
+              "atOrAboveRawThreshold": 0,
+              "rawAtOrAboveAndDq3or4": 0,
+              "calibratedPeak": 6850.0546875,
+              "dq3": 0,
+              "dq4": 0
+            },
+            {
+              "radiusArcsec": 1.5,
+              "pixels": 102,
+              "rawPeak": 8501.0,
+              "rawPeakFractionOfHeaderThreshold": 0.18380143132040389,
+              "atOrAboveRawThreshold": 0,
+              "rawAtOrAboveAndDq3or4": 0,
+              "calibratedPeak": 6850.0546875,
+              "dq3": 0,
+              "dq4": 0
+            },
+            {
+              "radiusArcsec": 3.5,
+              "pixels": 559,
+              "rawPeak": 8501.0,
+              "rawPeakFractionOfHeaderThreshold": 0.18380143132040389,
+              "atOrAboveRawThreshold": 0,
+              "rawAtOrAboveAndDq3or4": 0,
+              "calibratedPeak": 6850.0546875,
+              "dq3": 0,
+              "dq4": 0
+            }
+          ]
+        }
+      },
+      "rawId": {
+        "observation": "c4d_190109_045932",
+        "exposure": 810107,
+        "archiveParentMd5": "c810ae9ae5924d0fe509d81e4c029dc9",
+        "archiveHdu": 39,
+        "file": "decam-810107-raw-N6.fits",
+        "bytes": 5227200,
+        "sha256": "1a92a5a8d7f144db16d7c5f4ace17cbf33b926aa82d925e0adca0e7285cb17d8",
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/c810ae9ae5924d0fe509d81e4c029dc9/?hdus=0,39",
+        "header": {
+          "CCDNUM": 37,
+          "EXTNAME": "N6",
+          "DATASEC": "[57:2104,1:4096]",
+          "DATASECA": "[57:1080,1:4096]",
+          "DATASECB": "[1081:2104,1:4096]",
+          "DETSEC": "[14337:16384,20481:24576]",
+          "DETSECA": "[14337:15360,20481:24576]",
+          "DETSECB": "[15361:16384,20481:24576]",
+          "SATURATA": 46251.0,
+          "SATURATB": 42492.0,
+          "GAINA": 4.006,
+          "GAINB": 4.295,
+          "AMPSECA": "[1:1024,1:4096]",
+          "AMPSECB": "[2048:1025,1:4096]",
+          "BIASSECA": "[7:56,1:4096]",
+          "BIASSECB": "[2105:2154,1:4096]",
+          "TRIMSEC": "[57:2104,1:4096]",
+          "TRIMSECA": "[57:1080,1:4096]",
+          "TRIMSECB": "[1081:2104,1:4096]",
+          "BZERO": 32768,
+          "BSCALE": 1,
+          "BUNIT": "adu"
+        }
+      },
+      "reducedId": {
+        "name": "c4d_190109_045932_ooi_N662_vx-hdu37.fits",
+        "parentArchiveMd5": "90cafa25797722f55f29d4c915509680",
+        "sha256": "92fb73c8b23b452ec46506f80045eacac68fc53e0d1bde0b04a87f4bfe27784a",
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/90cafa25797722f55f29d4c915509680/?hdus=0,37"
+      },
+      "qualityId": {
+        "name": "c4d_190109_045932_ood_N662_vx.fits.fz",
+        "archiveMd5": "938710717ba5207b00313f3ae97f93c7",
+        "sha256": "3213bf4063b9a9d8b3ab3b4cda871869390e0435ab61372ee98d404065d4cd48",
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/938710717ba5207b00313f3ae97f93c7/"
+      }
+    },
+    {
+      "version": "req",
+      "observation": "c4d_190109_050549",
+      "exp": 810113,
+      "exposureSeconds": 800.0,
+      "rawN6Hdu": 1,
+      "rawUnit": "adu",
+      "registrationCorrelation": 0.9999080697957632,
+      "offsetCorrelations": {
+        "1,0": 0.88045697585975,
+        "-1,0": 0.8588326066915605,
+        "0,1": 0.8250263263359647,
+        "0,-1": 0.6884447573978956
+      },
+      "rawTrimMapping": {
+        "DATASEC": "[57:2104,1:4096]",
+        "DATASECA": "[57:1080,1:4096]",
+        "DATASECB": "[1081:2104,1:4096]",
+        "DETSEC": "[14337:16384,20481:24576]"
+      },
+      "reducedDetsec": "[14341:16380,20485:24572]",
+      "reducedSaturate": 49546.7826913035,
+      "rawAmplifiers": {
+        "A": {
+          "threshold": 46251.0,
+          "gainElectronsPerAdu": 4.006,
+          "apertures": [
+            {
+              "radiusArcsec": 0.5,
+              "pixels": 12,
+              "rawPeak": 51434.0,
+              "rawPeakFractionOfHeaderThreshold": 1.1120624418931482,
+              "atOrAboveRawThreshold": 12,
+              "rawAtOrAboveAndDq3or4": 12,
+              "calibratedPeak": 49807.01953125,
+              "dq3": 12,
+              "dq4": 0
+            },
+            {
+              "radiusArcsec": 1,
+              "pixels": 44,
+              "rawPeak": 51434.0,
+              "rawPeakFractionOfHeaderThreshold": 1.1120624418931482,
+              "atOrAboveRawThreshold": 30,
+              "rawAtOrAboveAndDq3or4": 30,
+              "calibratedPeak": 49882.765625,
+              "dq3": 29,
+              "dq4": 15
+            },
+            {
+              "radiusArcsec": 1.5,
+              "pixels": 102,
+              "rawPeak": 51434.0,
+              "rawPeakFractionOfHeaderThreshold": 1.1120624418931482,
+              "atOrAboveRawThreshold": 38,
+              "rawAtOrAboveAndDq3or4": 38,
+              "calibratedPeak": 49882.765625,
+              "dq3": 37,
+              "dq4": 63
+            },
+            {
+              "radiusArcsec": 3.5,
+              "pixels": 556,
+              "rawPeak": 51434.0,
+              "rawPeakFractionOfHeaderThreshold": 1.1120624418931482,
+              "atOrAboveRawThreshold": 38,
+              "rawAtOrAboveAndDq3or4": 38,
+              "calibratedPeak": 49882.765625,
+              "dq3": 37,
+              "dq4": 92
+            }
+          ]
+        }
+      },
+      "rawId": {
+        "observation": "c4d_190109_050549",
+        "exposure": 810113,
+        "archiveParentMd5": "ce2cc64683fd9fbba044bad563a4d0e4",
+        "archiveHdu": 39,
+        "file": "decam-810113-raw-N6.fits",
+        "bytes": 8176320,
+        "sha256": "3f4248de5f99e28f379744ba23266341b70450c159f13d8401df34f5dc2f9169",
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/ce2cc64683fd9fbba044bad563a4d0e4/?hdus=0,39",
+        "header": {
+          "CCDNUM": 37,
+          "EXTNAME": "N6",
+          "DATASEC": "[57:2104,1:4096]",
+          "DATASECA": "[57:1080,1:4096]",
+          "DATASECB": "[1081:2104,1:4096]",
+          "DETSEC": "[14337:16384,20481:24576]",
+          "DETSECA": "[14337:15360,20481:24576]",
+          "DETSECB": "[15361:16384,20481:24576]",
+          "SATURATA": 46251.0,
+          "SATURATB": 42492.0,
+          "GAINA": 4.006,
+          "GAINB": 4.295,
+          "AMPSECA": "[1:1024,1:4096]",
+          "AMPSECB": "[2048:1025,1:4096]",
+          "BIASSECA": "[7:56,1:4096]",
+          "BIASSECB": "[2105:2154,1:4096]",
+          "TRIMSEC": "[57:2104,1:4096]",
+          "TRIMSECA": "[57:1080,1:4096]",
+          "TRIMSECB": "[1081:2104,1:4096]",
+          "BZERO": 32768,
+          "BSCALE": 1,
+          "BUNIT": "adu"
+        }
+      },
+      "reducedId": {
+        "name": "c4d_190109_050549_ooi_N662_req-hdu37.fits",
+        "parentArchiveMd5": "f42cd46be8e730c9c48a8ef13a1ce757",
+        "sha256": "d64ac29dd39920d24c49ee9f1db14e86978bf42b8693616e61d5d9e4ec2a6a42",
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/f42cd46be8e730c9c48a8ef13a1ce757/?hdus=0,37"
+      },
+      "qualityId": {
+        "name": "c4d_190109_050549_ood_N662_req.fits.fz",
+        "archiveMd5": "3c3a0647b7333da61a669e8f29d62c63",
+        "sha256": "16833e647e08ecba6e4c200b36c0efa0c68fc4482f9fd7d507b4012e27bf0195",
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/3c3a0647b7333da61a669e8f29d62c63/"
+      }
+    },
+    {
+      "version": "vx",
+      "observation": "c4d_190109_050549",
+      "exp": 810113,
+      "exposureSeconds": 800.0,
+      "rawN6Hdu": 1,
+      "rawUnit": "adu",
+      "registrationCorrelation": 0.9999078425560101,
+      "offsetCorrelations": {
+        "1,0": 0.8803771443543207,
+        "-1,0": 0.8588971133082633,
+        "0,1": 0.8250585625582694,
+        "0,-1": 0.6883820846518759
+      },
+      "rawTrimMapping": {
+        "DATASEC": "[57:2104,1:4096]",
+        "DATASECA": "[57:1080,1:4096]",
+        "DATASECB": "[1081:2104,1:4096]",
+        "DETSEC": "[14337:16384,20481:24576]"
+      },
+      "reducedDetsec": "[14341:16380,20485:24572]",
+      "reducedSaturate": 49546.7826913035,
+      "rawAmplifiers": {
+        "A": {
+          "threshold": 46251.0,
+          "gainElectronsPerAdu": 4.006,
+          "apertures": [
+            {
+              "radiusArcsec": 0.5,
+              "pixels": 12,
+              "rawPeak": 51434.0,
+              "rawPeakFractionOfHeaderThreshold": 1.1120624418931482,
+              "atOrAboveRawThreshold": 12,
+              "rawAtOrAboveAndDq3or4": 12,
+              "calibratedPeak": 49795.94921875,
+              "dq3": 12,
+              "dq4": 0
+            },
+            {
+              "radiusArcsec": 1,
+              "pixels": 44,
+              "rawPeak": 51434.0,
+              "rawPeakFractionOfHeaderThreshold": 1.1120624418931482,
+              "atOrAboveRawThreshold": 30,
+              "rawAtOrAboveAndDq3or4": 30,
+              "calibratedPeak": 49871.171875,
+              "dq3": 29,
+              "dq4": 15
+            },
+            {
+              "radiusArcsec": 1.5,
+              "pixels": 102,
+              "rawPeak": 51434.0,
+              "rawPeakFractionOfHeaderThreshold": 1.1120624418931482,
+              "atOrAboveRawThreshold": 38,
+              "rawAtOrAboveAndDq3or4": 38,
+              "calibratedPeak": 49871.171875,
+              "dq3": 37,
+              "dq4": 63
+            },
+            {
+              "radiusArcsec": 3.5,
+              "pixels": 556,
+              "rawPeak": 51434.0,
+              "rawPeakFractionOfHeaderThreshold": 1.1120624418931482,
+              "atOrAboveRawThreshold": 38,
+              "rawAtOrAboveAndDq3or4": 38,
+              "calibratedPeak": 49871.171875,
+              "dq3": 37,
+              "dq4": 92
+            }
+          ]
+        }
+      },
+      "rawId": {
+        "observation": "c4d_190109_050549",
+        "exposure": 810113,
+        "archiveParentMd5": "ce2cc64683fd9fbba044bad563a4d0e4",
+        "archiveHdu": 39,
+        "file": "decam-810113-raw-N6.fits",
+        "bytes": 8176320,
+        "sha256": "3f4248de5f99e28f379744ba23266341b70450c159f13d8401df34f5dc2f9169",
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/ce2cc64683fd9fbba044bad563a4d0e4/?hdus=0,39",
+        "header": {
+          "CCDNUM": 37,
+          "EXTNAME": "N6",
+          "DATASEC": "[57:2104,1:4096]",
+          "DATASECA": "[57:1080,1:4096]",
+          "DATASECB": "[1081:2104,1:4096]",
+          "DETSEC": "[14337:16384,20481:24576]",
+          "DETSECA": "[14337:15360,20481:24576]",
+          "DETSECB": "[15361:16384,20481:24576]",
+          "SATURATA": 46251.0,
+          "SATURATB": 42492.0,
+          "GAINA": 4.006,
+          "GAINB": 4.295,
+          "AMPSECA": "[1:1024,1:4096]",
+          "AMPSECB": "[2048:1025,1:4096]",
+          "BIASSECA": "[7:56,1:4096]",
+          "BIASSECB": "[2105:2154,1:4096]",
+          "TRIMSEC": "[57:2104,1:4096]",
+          "TRIMSECA": "[57:1080,1:4096]",
+          "TRIMSECB": "[1081:2104,1:4096]",
+          "BZERO": 32768,
+          "BSCALE": 1,
+          "BUNIT": "adu"
+        }
+      },
+      "reducedId": {
+        "name": "c4d_190109_050549_ooi_N662_vx-hdu37.fits",
+        "parentArchiveMd5": "f17819b613c09f094e7b32b3733dfad4",
+        "sha256": "8df1b643c3733ed989bf01a5e60693267ba213afb7927e02a04a66638afde722",
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/f17819b613c09f094e7b32b3733dfad4/?hdus=0,37"
+      },
+      "qualityId": {
+        "name": "c4d_190109_050549_ood_N662_vx.fits.fz",
+        "archiveMd5": "2d6858b078f65f0f8bbd714e93b83e26",
+        "sha256": "79a4c93b8071eb3955256646c07c41be83593e4d1ab23ab703b923a9b6e33f21",
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/2d6858b078f65f0f8bbd714e93b83e26/"
+      }
+    }
+  ]
+}
