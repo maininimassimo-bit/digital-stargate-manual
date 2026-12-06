@@ -1,0 +1,660 @@
+{
+  "schema": "BKL046_M42_AFFINE_SQUARE_GAIA_COLOR_HOLDOUT_V1",
+  "sourcePhotometrySha256": "c1fbaa74d9089be513de444a8abe88e0ab7b54b8bab21e8c3260cbc169bd380a",
+  "sourceColorCatalogSha256": "5e7b233f3b70a3aa93c41af9691c063fb249d7be039dc93454c7170fcfbbd96a",
+  "calibrationStars": 16,
+  "pairedHeldStars": 19,
+  "omittedMissingCatalogColor": [
+    {
+      "sourceId": "3209528493645506560",
+      "cohort": "held"
+    },
+    {
+      "sourceId": "3209530520870064896",
+      "cohort": "held"
+    }
+  ],
+  "baselineComparedOnExactlySameHoldout": true,
+  "primaryVariant": "(0.7, 'fullAffine')",
+  "estimator": "Theil\u2013Sen slope and median intercept fit only on the calibration cohort",
+  "colorReferenceFromGaiaDr3SyntheticJkcBminusV": true,
+  "colorAndGaiaFluxNotIndependentSpectrophotometry": true,
+  "cyclicReassignmentsAreControlsNotPValues": true,
+  "variants": {
+    "(0.7, 'centerOnly')": {
+      "slopeMagPerBminusV": 0.03436460138034342,
+      "baseline": {
+        "medianAbsoluteMag": 0.03603701499320522,
+        "p90AbsoluteMag": 0.3294069264251218,
+        "maximumAbsoluteMag": 1.303078377538455
+      },
+      "colorAdjusted": {
+        "medianAbsoluteMag": 0.02273897846794502,
+        "p90AbsoluteMag": 0.3370338036499516,
+        "maximumAbsoluteMag": 1.3023822280348407
+      },
+      "p90ChangeMag": 0.007626877224829798,
+      "medianChangeMag": -0.013298036525260199,
+      "heldImproved": 14,
+      "heldExtrapolatedOutsideCalibrationColorRange": 0,
+      "leaveOneCalibrationStarSlopeRange": [
+        -0.00015989249835339825,
+        0.0701645117053274
+      ],
+      "leaveOneCalibrationStarP90ChangeRangeMag": [
+        -0.0005570196124907723,
+        0.021309946064942187
+      ],
+      "trainingColorCyclicControlP90ChangeMag": [
+        0.014762544982376669,
+        -0.010925762565347719,
+        -0.015272187989417374,
+        0.0027455607680896277,
+        5.028816763141819e-05,
+        0.0032639889532054545,
+        0.003103932830942291,
+        0.020899420936238866,
+        0.01560792544507339,
+        0.008530858557134924,
+        -0.019044006248154388,
+        -0.00322966269343683,
+        -0.003782053551199427,
+        -0.01702960277487492,
+        -0.009959099707003538
+      ],
+      "held": [
+        {
+          "sourceId": "3016948722800534400",
+          "bMinusV": 0.32509800000000055,
+          "zeroOnlyResidualMag": 0.04525982451380628,
+          "colorResidualMag": 0.04120793732080017
+        },
+        {
+          "sourceId": "3016956659900090368",
+          "bMinusV": 0.20606999999999864,
+          "zeroOnlyResidualMag": -0.24788303776592358,
+          "colorResidualMag": -0.2478445751858301
+        },
+        {
+          "sourceId": "3017064034082961536",
+          "bMinusV": 0.6308630000000015,
+          "zeroOnlyResidualMag": 0.03729835800201187,
+          "colorResidualMag": 0.02273897846794502
+        },
+        {
+          "sourceId": "3017064515119491712",
+          "bMinusV": 0.0190210000000004,
+          "zeroOnlyResidualMag": 0.26956774660256855,
+          "colorResidualMag": 0.2760340735062538
+        },
+        {
+          "sourceId": "3017165360952680832",
+          "bMinusV": 0.5223969999999998,
+          "zeroOnlyResidualMag": 0.033373654345453474,
+          "colorResidualMag": 0.022541665664707014
+        },
+        {
+          "sourceId": "3017183605973742976",
+          "bMinusV": 0.06327999999999889,
+          "zeroOnlyResidualMag": -0.010199778743960053,
+          "colorResidualMag": -0.005254394732767353
+        },
+        {
+          "sourceId": "3017184602406157568",
+          "bMinusV": -0.1498374,
+          "zeroOnlyResidualMag": 0.568763645715336,
+          "colorResidualMag": 0.5810327242247438
+        },
+        {
+          "sourceId": "3017185461399602688",
+          "bMinusV": 0.4141749999999984,
+          "zeroOnlyResidualMag": 0.023744678611350878,
+          "colorResidualMag": 0.01663169582118799
+        },
+        {
+          "sourceId": "3017261293342035968",
+          "bMinusV": 0.4415519999999997,
+          "zeroOnlyResidualMag": 0.03603701499320522,
+          "colorResidualMag": 0.027983232511052628
+        },
+        {
+          "sourceId": "3017325649146578304",
+          "bMinusV": 0.10009200000000007,
+          "zeroOnlyResidualMag": -0.0787513640792028,
+          "colorResidualMag": -0.07507100977402334
+        },
+        {
+          "sourceId": "3017339083801172608",
+          "bMinusV": 1.058057999999999,
+          "zeroOnlyResidualMag": 0.014800734053352471,
+          "colorResidualMag": -0.014439031367390096
+        },
+        {
+          "sourceId": "3017339354370313600",
+          "bMinusV": -0.13873740000000012,
+          "zeroOnlyResidualMag": 0.25234356811074576,
+          "colorResidualMag": 0.2642311995448318
+        },
+        {
+          "sourceId": "3017387870320888064",
+          "bMinusV": 0.09843899999999906,
+          "zeroOnlyResidualMag": -0.0536398065087198,
+          "colorResidualMag": -0.0499026475174586
+        },
+        {
+          "sourceId": "3209439600703446016",
+          "bMinusV": -0.08806500000000028,
+          "zeroOnlyResidualMag": -0.020188769973579213,
+          "colorResidualMag": -0.010042475366478466
+        },
+        {
+          "sourceId": "3209526874441202560",
+          "bMinusV": 0.009636999999999674,
+          "zeroOnlyResidualMag": -0.02399285600193224,
+          "colorResidualMag": -0.017204051678893804
+        },
+        {
+          "sourceId": "3209537427177438336",
+          "bMinusV": 0.36638650000000084,
+          "zeroOnlyResidualMag": -0.005286119766289232,
+          "colorResidualMag": -0.01075686980338766
+        },
+        {
+          "sourceId": "3209545085102536192",
+          "bMinusV": 0.25047900000000034,
+          "zeroOnlyResidualMag": -0.010422843101963508,
+          "colorResidualMag": -0.011910478104569765
+        },
+        {
+          "sourceId": "3209571889994878336",
+          "bMinusV": 0.22744699999999973,
+          "zeroOnlyResidualMag": 1.303078377538455,
+          "colorResidualMag": 1.3023822280348407
+        },
+        {
+          "sourceId": "3209631985177275776",
+          "bMinusV": 0.5463059999999995,
+          "zeroOnlyResidualMag": 0.024630479743734668,
+          "colorResidualMag": 0.012976867808585587
+        }
+      ]
+    },
+    "(0.7, 'fullAffine')": {
+      "slopeMagPerBminusV": 0.034154722505917987,
+      "baseline": {
+        "medianAbsoluteMag": 0.035301614706568785,
+        "p90AbsoluteMag": 0.33005002112603116,
+        "maximumAbsoluteMag": 1.303793826492793
+      },
+      "colorAdjusted": {
+        "medianAbsoluteMag": 0.02345627819916025,
+        "p90AbsoluteMag": 0.3376303178481633,
+        "maximumAbsoluteMag": 1.3031019286629482
+      },
+      "p90ChangeMag": 0.007580296722132118,
+      "medianChangeMag": -0.011845336507408533,
+      "heldImproved": 14,
+      "heldExtrapolatedOutsideCalibrationColorRange": 0,
+      "leaveOneCalibrationStarSlopeRange": [
+        -0.00041173577652771305,
+        0.06949520601509249
+      ],
+      "leaveOneCalibrationStarP90ChangeRangeMag": [
+        -0.000561274133510925,
+        0.02154782386974613
+      ],
+      "trainingColorCyclicControlP90ChangeMag": [
+        0.01427649719681301,
+        -0.012419691047654446,
+        -0.016384877133603926,
+        0.002621984785377174,
+        5.389950959905354e-05,
+        0.0031745317289050834,
+        0.0030115761183873713,
+        0.02092285035615321,
+        0.015454447885644096,
+        0.00823630390208352,
+        -0.020093105419128066,
+        -0.003298918362870662,
+        -0.003802459835125449,
+        -0.01694410336484492,
+        -0.01101041075128345
+      ],
+      "held": [
+        {
+          "sourceId": "3016948722800534400",
+          "bMinusV": 0.32509800000000055,
+          "zeroOnlyResidualMag": 0.04784749072544514,
+          "colorResidualMag": 0.043820350088174774
+        },
+        {
+          "sourceId": "3016956659900090368",
+          "bMinusV": 0.20606999999999864,
+          "zeroOnlyResidualMag": -0.24702955606876742,
+          "colorResidualMag": -0.2469913283956033
+        },
+        {
+          "sourceId": "3017064034082961536",
+          "bMinusV": 0.6308630000000015,
+          "zeroOnlyResidualMag": 0.03792673756345266,
+          "colorResidualMag": 0.02345627819916025
+        },
+        {
+          "sourceId": "3017064515119491712",
+          "bMinusV": 0.0190210000000004,
+          "zeroOnlyResidualMag": 0.27026714744896196,
+          "colorResidualMag": 0.27669398181213545
+        },
+        {
+          "sourceId": "3017165360952680832",
+          "bMinusV": 0.5223969999999998,
+          "zeroOnlyResidualMag": 0.03299696849806111,
+          "colorResidualMag": 0.022231135265095656
+        },
+        {
+          "sourceId": "3017183605973742976",
+          "bMinusV": 0.06327999999999889,
+          "zeroOnlyResidualMag": -0.009911275647141338,
+          "colorResidualMag": -0.0049960951473572105
+        },
+        {
+          "sourceId": "3017184602406157568",
+          "bMinusV": -0.1498374,
+          "zeroOnlyResidualMag": 0.569181515834309,
+          "colorResidualMag": 0.5813756619922757
+        },
+        {
+          "sourceId": "3017185461399602688",
+          "bMinusV": 0.4141749999999984,
+          "zeroOnlyResidualMag": 0.02445283951176691,
+          "colorResidualMag": 0.017383298657836964
+        },
+        {
+          "sourceId": "3017261293342035968",
+          "bMinusV": 0.4415519999999997,
+          "zeroOnlyResidualMag": 0.035301614706568785,
+          "colorResidualMag": 0.027297020014594275
+        },
+        {
+          "sourceId": "3017325649146578304",
+          "bMinusV": 0.10009200000000007,
+          "zeroOnlyResidualMag": -0.07895499305528375,
+          "colorResidualMag": -0.07529711620038752
+        },
+        {
+          "sourceId": "3017339083801172608",
+          "bMinusV": 1.058057999999999,
+          "zeroOnlyResidualMag": 0.016840487414185645,
+          "colorResidualMag": -0.012220698631022313
+        },
+        {
+          "sourceId": "3017339354370313600",
+          "bMinusV": -0.13873740000000012,
+          "zeroOnlyResidualMag": 0.2523910896374062,
+          "colorResidualMag": 0.26420611837555735
+        },
+        {
+          "sourceId": "3017387870320888064",
+          "bMinusV": 0.09843899999999906,
+          "zeroOnlyResidualMag": -0.051755661218976456,
+          "colorResidualMag": -0.04804132660777791
+        },
+        {
+          "sourceId": "3209439600703446016",
+          "bMinusV": -0.08806500000000028,
+          "zeroOnlyResidualMag": -0.019349964436678135,
+          "colorResidualMag": -0.009265637459235879
+        },
+        {
+          "sourceId": "3209526874441202560",
+          "bMinusV": 0.009636999999999674,
+          "zeroOnlyResidualMag": -0.022579228530204887,
+          "colorResidualMag": -0.015831886251035827
+        },
+        {
+          "sourceId": "3209537427177438336",
+          "bMinusV": 0.36638650000000084,
+          "zeroOnlyResidualMag": -0.0030623744708506706,
+          "colorResidualMag": -0.00849971236830664
+        },
+        {
+          "sourceId": "3209545085102536192",
+          "bMinusV": 0.25047900000000034,
+          "zeroOnlyResidualMag": -0.011911794017720467,
+          "colorResidualMag": -0.013390343416321731
+        },
+        {
+          "sourceId": "3209571889994878336",
+          "bMinusV": 0.22744699999999973,
+          "zeroOnlyResidualMag": 1.303793826492793,
+          "colorResidualMag": 1.3031019286629482
+        },
+        {
+          "sourceId": "3209631985177275776",
+          "bMinusV": 0.5463059999999995,
+          "zeroOnlyResidualMag": 0.02581443378672077,
+          "colorResidualMag": 0.014231995293361333
+        }
+      ]
+    },
+    "(1.0, 'centerOnly')": {
+      "slopeMagPerBminusV": 0.040719821218765995,
+      "baseline": {
+        "medianAbsoluteMag": 0.03840132243512784,
+        "p90AbsoluteMag": 0.3309193416030593,
+        "maximumAbsoluteMag": 1.304323899888253
+      },
+      "colorAdjusted": {
+        "medianAbsoluteMag": 0.029222028395113404,
+        "p90AbsoluteMag": 0.3436126050607198,
+        "maximumAbsoluteMag": 1.3071549171167136
+      },
+      "p90ChangeMag": 0.012693263457660475,
+      "medianChangeMag": -0.009179294040014434,
+      "heldImproved": 15,
+      "heldExtrapolatedOutsideCalibrationColorRange": 0,
+      "leaveOneCalibrationStarSlopeRange": [
+        0.0110901321210162,
+        0.0708954339081829
+      ],
+      "leaveOneCalibrationStarP90ChangeRangeMag": [
+        0.005109952268027074,
+        0.02337462005282348
+      ],
+      "trainingColorCyclicControlP90ChangeMag": [
+        0.014706963680923224,
+        -0.02091946588957705,
+        -0.019968134892073497,
+        0.005635295662918316,
+        0.002741292169851972,
+        0.0017707785509236684,
+        -0.004653011883579861,
+        0.019285569281189463,
+        0.01734213142657204,
+        0.0027689941522928696,
+        -0.01588563020594108,
+        -0.008991346635808417,
+        -0.004113192070283989,
+        -0.018046840406849007,
+        -0.015163811865460397
+      ],
+      "held": [
+        {
+          "sourceId": "3016948722800534400",
+          "bMinusV": 0.32509800000000055,
+          "zeroOnlyResidualMag": 0.051114992364674094,
+          "colorResidualMag": 0.04996967833130094
+        },
+        {
+          "sourceId": "3016956659900090368",
+          "bMinusV": 0.20606999999999864,
+          "zeroOnlyResidualMag": -0.24460341529571394,
+          "colorResidualMag": -0.24090193044905975
+        },
+        {
+          "sourceId": "3017064034082961536",
+          "bMinusV": 0.6308630000000015,
+          "zeroOnlyResidualMag": 0.0345927257489862,
+          "colorResidualMag": 0.02099671558065702
+        },
+        {
+          "sourceId": "3017064515119491712",
+          "bMinusV": 0.0190210000000004,
+          "zeroOnlyResidualMag": 0.2718176435618034,
+          "colorResidualMag": 0.28313573024760647
+        },
+        {
+          "sourceId": "3017165360952680832",
+          "bMinusV": 0.5223969999999998,
+          "zeroOnlyResidualMag": 0.03840132243512784,
+          "colorResidualMag": 0.029222028395113404
+        },
+        {
+          "sourceId": "3017183605973742976",
+          "bMinusV": 0.06327999999999889,
+          "zeroOnlyResidualMag": -0.004909682120008085,
+          "colorResidualMag": 0.004606185998473705
+        },
+        {
+          "sourceId": "3017184602406157568",
+          "bMinusV": -0.1498374,
+          "zeroOnlyResidualMag": 0.5673261337680842,
+          "colorResidualMag": 0.5855201043131741
+        },
+        {
+          "sourceId": "3017185461399602688",
+          "bMinusV": 0.4141749999999984,
+          "zeroOnlyResidualMag": 0.031003905866398895,
+          "colorResidualMag": 0.026231392318321813
+        },
+        {
+          "sourceId": "3017261293342035968",
+          "bMinusV": 0.4415519999999997,
+          "zeroOnlyResidualMag": 0.0395057413256481,
+          "colorResidualMag": 0.03361844123206481
+        },
+        {
+          "sourceId": "3017325649146578304",
+          "bMinusV": 0.10009200000000007,
+          "zeroOnlyResidualMag": -0.07973966683699985,
+          "colorResidualMag": -0.07172277677722332
+        },
+        {
+          "sourceId": "3017339083801172608",
+          "bMinusV": 1.058057999999999,
+          "zeroOnlyResidualMag": 0.023930270071112147,
+          "colorResidualMag": -0.0070610441227676665
+        },
+        {
+          "sourceId": "3017339354370313600",
+          "bMinusV": -0.13873740000000012,
+          "zeroOnlyResidualMag": 0.25292485817226407,
+          "colorResidualMag": 0.27066683870182573
+        },
+        {
+          "sourceId": "3017387870320888064",
+          "bMinusV": 0.09843899999999906,
+          "zeroOnlyResidualMag": -0.04861256633242306,
+          "colorResidualMag": -0.04052836640817187
+        },
+        {
+          "sourceId": "3209439600703446016",
+          "bMinusV": -0.08806500000000028,
+          "zeroOnlyResidualMag": -0.019673774819267464,
+          "colorResidualMag": -0.003995165358431568
+        },
+        {
+          "sourceId": "3209526874441202560",
+          "bMinusV": 0.009636999999999674,
+          "zeroOnlyResidualMag": -0.020996054840452416,
+          "colorResidualMag": -0.009295853352332392
+        },
+        {
+          "sourceId": "3209537427177438336",
+          "bMinusV": 0.36638650000000084,
+          "zeroOnlyResidualMag": 0.001673884060664932,
+          "colorResidualMag": -0.0011526903110992519
+        },
+        {
+          "sourceId": "3209545085102536192",
+          "bMinusV": 0.25047900000000034,
+          "zeroOnlyResidualMag": -0.009373704544842099,
+          "colorResidualMag": -0.007480546238692142
+        },
+        {
+          "sourceId": "3209571889994878336",
+          "bMinusV": 0.22744699999999973,
+          "zeroOnlyResidualMag": 1.304323899888253,
+          "colorResidualMag": 1.3071549171167136
+        },
+        {
+          "sourceId": "3209631985177275776",
+          "bMinusV": 0.5463059999999995,
+          "zeroOnlyResidualMag": 0.025090932364101093,
+          "colorResidualMag": 0.014938068118567197
+        }
+      ]
+    },
+    "(1.0, 'fullAffine')": {
+      "slopeMagPerBminusV": 0.0407825804444959,
+      "baseline": {
+        "medianAbsoluteMag": 0.038203692167748216,
+        "p90AbsoluteMag": 0.3308642124803894,
+        "maximumAbsoluteMag": 1.3044840060491154
+      },
+      "colorAdjusted": {
+        "medianAbsoluteMag": 0.028885760882509437,
+        "p90AbsoluteMag": 0.3434525496653249,
+        "maximumAbsoluteMag": 1.3071948968659808
+      },
+      "p90ChangeMag": 0.012588337184935516,
+      "medianChangeMag": -0.009317931285238779,
+      "heldImproved": 14,
+      "heldExtrapolatedOutsideCalibrationColorRange": 0,
+      "leaveOneCalibrationStarSlopeRange": [
+        0.0107295875477572,
+        0.07061574849343988
+      ],
+      "leaveOneCalibrationStarP90ChangeRangeMag": [
+        0.004943825702563465,
+        0.019648772985294716
+      ],
+      "trainingColorCyclicControlP90ChangeMag": [
+        0.014474892858580779,
+        -0.020468122078466544,
+        -0.01961169787305489,
+        0.0055969004174858394,
+        0.0026855494319708018,
+        0.0018158510987263399,
+        -0.0045990394533270695,
+        0.019348687982289392,
+        0.017357702209531534,
+        0.003136350417656364,
+        -0.015432693616472537,
+        -0.008998516551769808,
+        -0.004025368802597795,
+        -0.017644818695579267,
+        -0.014732804462725013
+      ],
+      "held": [
+        {
+          "sourceId": "3016948722800534400",
+          "bMinusV": 0.32509800000000055,
+          "zeroOnlyResidualMag": 0.05292374067384742,
+          "colorResidualMag": 0.05165217172772721
+        },
+        {
+          "sourceId": "3016956659900090368",
+          "bMinusV": 0.20606999999999864,
+          "zeroOnlyResidualMag": -0.24500678187185088,
+          "colorResidualMag": -0.24142408183282354
+        },
+        {
+          "sourceId": "3017064034082961536",
+          "bMinusV": 0.6308630000000015,
+          "zeroOnlyResidualMag": 0.034554980454352346,
+          "colorResidualMag": 0.020813525798620804
+        },
+        {
+          "sourceId": "3017064515119491712",
+          "bMinusV": 0.0190210000000004,
+          "zeroOnlyResidualMag": 0.2717435894292919,
+          "colorResidualMag": 0.28295463035788165
+        },
+        {
+          "sourceId": "3017165360952680832",
+          "bMinusV": 0.5223969999999998,
+          "zeroOnlyResidualMag": 0.038203692167748216,
+          "colorResidualMag": 0.028885760882509437
+        },
+        {
+          "sourceId": "3017183605973742976",
+          "bMinusV": 0.06327999999999889,
+          "zeroOnlyResidualMag": -0.004447126863858841,
+          "colorResidualMag": 0.004958917836838038
+        },
+        {
+          "sourceId": "3017184602406157568",
+          "bMinusV": -0.1498374,
+          "zeroOnlyResidualMag": 0.5673467046847804,
+          "colorResidualMag": 0.5854442268950991
+        },
+        {
+          "sourceId": "3017185461399602688",
+          "bMinusV": 0.4141749999999984,
+          "zeroOnlyResidualMag": 0.03089834968702121,
+          "colorResidualMag": 0.02599399082264672
+        },
+        {
+          "sourceId": "3017261293342035968",
+          "bMinusV": 0.4415519999999997,
+          "zeroOnlyResidualMag": 0.039711989399435765,
+          "colorResidualMag": 0.03369112583023226
+        },
+        {
+          "sourceId": "3017325649146578304",
+          "bMinusV": 0.10009200000000007,
+          "zeroOnlyResidualMag": -0.07965063598356181,
+          "colorResidualMag": -0.07174587963418777
+        },
+        {
+          "sourceId": "3017339083801172608",
+          "bMinusV": 1.058057999999999,
+          "zeroOnlyResidualMag": 0.024148693514455033,
+          "colorResidualMag": -0.007014875594262837
+        },
+        {
+          "sourceId": "3017339354370313600",
+          "bMinusV": -0.13873740000000012,
+          "zeroOnlyResidualMag": 0.2531670606949774,
+          "colorResidualMag": 0.27081189626236213
+        },
+        {
+          "sourceId": "3017387870320888064",
+          "bMinusV": 0.09843899999999906,
+          "zeroOnlyResidualMag": -0.04846949317391136,
+          "colorResidualMag": -0.04049732321906252
+        },
+        {
+          "sourceId": "3209439600703446016",
+          "bMinusV": -0.08806500000000028,
+          "zeroOnlyResidualMag": -0.019766329408106742,
+          "colorResidualMag": -0.0041880450700376645
+        },
+        {
+          "sourceId": "3209526874441202560",
+          "bMinusV": 0.009636999999999674,
+          "zeroOnlyResidualMag": -0.020899995155829743,
+          "colorResidualMag": -0.009306250492348801
+        },
+        {
+          "sourceId": "3209537427177438336",
+          "bMinusV": 0.36638650000000084,
+          "zeroOnlyResidualMag": 0.001929422134068659,
+          "colorResidualMag": -0.001025998384734137
+        },
+        {
+          "sourceId": "3209545085102536192",
+          "bMinusV": 0.25047900000000034,
+          "zeroOnlyResidualMag": -0.009751893439975845,
+          "colorResidualMag": -0.007980307015908211
+        },
+        {
+          "sourceId": "3209571889994878336",
+          "bMinusV": 0.22744699999999973,
+          "zeroOnlyResidualMag": 1.3044840060491154,
+          "colorResidualMag": 1.3071948968659808
+        },
+        {
+          "sourceId": "3209631985177275776",
+          "bMinusV": 0.5463059999999995,
+          "zeroOnlyResidualMag": 0.02480165323014205,
+          "colorResidualMag": 0.01450865122905583
+        }
+      ]
+    }
+  },
+  "absoluteCameraResponseQualified": false,
+  "pixInsightStarted": false,
+  "scientificClosure": false
+}
