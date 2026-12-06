@@ -1,0 +1,9 @@
+# BKL-046 — Varianza locale del fondo ZTF in esposizioni simultanee
+
+La stima usa il MAD delle differenze tra coppie disgiunte di pixel a distanze di 1, 4 e 8 px, separatamente in orizzontale e verticale. La varianza è calcolata sotto l'ipotesi di coppie con varianza uguale, dopo la conversione del MAD gaussiano e la divisione per due. I riquadri hanno almeno l'80% di pixel DQ zero e il 70% di coppie valide. La griglia è ancorata alla posa del 22 giugno e trasferita tramite WCS.
+
+Il protocollo iniziale a 32 px fornisce copertura sufficiente sui CCD 12 e 15, mentre M20 e il CCD 14 restano sotto la soglia di otto celle comuni. Il controllo supplementare a 16 px recupera supporto in tutti e quattro i quadranti. A distanza di un pixel, rispetto alle due notti di luglio, i rapporti di varianza misurati tra 22 giugno e notte di confronto vanno da 1,53 a 1,89. Il termine approssimato da header, livello mediano / GAIN + (READNOI / GAIN)^2, produce rapporti compresi tra 1,63 e 1,72. Le varianze assolute misurate a distanza di un pixel vanno da 1,09 a 1,40 volte questo riferimento.
+
+Il rumore locale cresce assieme al fondo anche nei tre controlli simultanei. Il risultato è compatibile con un fondo di fotoni maggiore. La stima è sensibile al gradiente, alla scena residua e alla covarianza tra pixel. Il confronto non usa i prodotti di incertezza della pipeline e non isola Luna, atmosfera o trattamento strumentale. Il CCD 15 resta privo della coppia del 19 giugno per la maschera non acquisita. Nessuna prova PixInsight e nessuna chiusura scientifica. [Pipeline ZTF, descrizione delle mappe di rumore](https://irsa.ipac.caltech.edu/data/ZTF/docs/ztf_pipelines_deliverables.pdf#page=24)
+
+Una prova sintetica indipendente confronta l'estimatore con varianza nota. I due rapporti sono stati riprodotti byte per byte.
