@@ -7,3 +7,8 @@ Il manifesto dettagliato è custodito nelle due copie locali. Fissa la capsula, 
 Il fascicolo Stream34 v11 è una pratica distinta. L’ingresso nativo richiede i verbali autentici ARB e RQ sul soggetto esatto e le relative attestazioni. Il perimetro della capsula non li sostituisce.
 
 Su GitHub sono pubblicati verificatore, riepilogo e impronte. Il manifesto dettagliato, il registro storico e i contenuti della capsula rimangono negli archivi locali. Nessuna distribuzione della capsula e nessuna chiusura scientifica. [Verifica di una futura rilettura](../bkl046-v571-historical-github-readback-v1/README.md)
+
+
+## Rilettura del 6 dicembre 2026
+
+La rilettura della PR #659 ha confermato 20 membri diretti. La ricostruzione verificata ha usato anche 12 membri dell'archivio locale. Il nuovo riscontro documenta i membri già recuperabili da GitHub e i limiti della consegna. [Rilettura GitHub e ripristino ibrido](../bkl046-v571-github-hybrid-readback-20261206/README.md)
