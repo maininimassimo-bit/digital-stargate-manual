@@ -1,0 +1,5201 @@
+{
+  "schema": "BKL046_SMP31_N6_SHARED_PSF_BACKGROUND_SECTORS_V1",
+  "pins": {
+    "verifica.py": "70a411e36b6807f77a0134fc984cf69c4d1d1575a6ca392963143aab3dc312e7",
+    "riscontro.json": "91e135e28c097836283a579788b4405fb3f76785a89e7938a2c4f7fbf034c753"
+  },
+  "originalPhotometricSummaryReproduced": true,
+  "annulusArcsec": [
+    5,
+    7
+  ],
+  "apertureMinCoverage": 0.995,
+  "sectorMinValidPixels": 200,
+  "sectorMinCoverage": 0.9,
+  "sharedSupportAcrossSectors": true,
+  "sectorsOverlap": true,
+  "physicalDetectorLinearityQualified": false,
+  "scientificClosure": false,
+  "summary": {
+    "2.5": {
+      "scales": {
+        "whole": 0.9689071826520012,
+        "east": 0.9615995604579448,
+        "west": 0.957862690984767,
+        "north": 0.9494890299719587,
+        "south": 0.9649114522506046
+      },
+      "groups": {
+        "training": {
+          "bySector": {
+            "whole": {
+              "n": 6,
+              "median": 0.0,
+              "minimum": -0.04689623148706312,
+              "maximum": 0.0386121382643736,
+              "negative": 3,
+              "withinFivePercent": 6
+            },
+            "east": {
+              "n": 6,
+              "median": 5.551115123125783e-17,
+              "minimum": -0.0306358543851859,
+              "maximum": 0.0662990221390809,
+              "negative": 3,
+              "withinFivePercent": 5
+            },
+            "west": {
+              "n": 6,
+              "median": 5.551115123125783e-17,
+              "minimum": -0.06484235396422977,
+              "maximum": 0.04006846658303531,
+              "negative": 3,
+              "withinFivePercent": 5
+            },
+            "north": {
+              "n": 6,
+              "median": 0.0,
+              "minimum": -0.02734983829918536,
+              "maximum": 0.03724073136875283,
+              "negative": 3,
+              "withinFivePercent": 6
+            },
+            "south": {
+              "n": 6,
+              "median": 0.0,
+              "minimum": -0.07042831877055411,
+              "maximum": 0.0524610809558379,
+              "negative": 3,
+              "withinFivePercent": 4
+            }
+          },
+          "sectorSpanMedian": 0.030994941703429646,
+          "sectorSpanMax": 0.05440004922604613,
+          "sameNegativeDirectionInAllSectors": 2
+        },
+        "held": {
+          "bySector": {
+            "whole": {
+              "n": 8,
+              "median": -0.005077754450221683,
+              "minimum": -0.02458688399286757,
+              "maximum": 0.05585048465793507,
+              "negative": 5,
+              "withinFivePercent": 7
+            },
+            "east": {
+              "n": 8,
+              "median": -0.006344704031211568,
+              "minimum": -0.013508481847330223,
+              "maximum": 0.06836942094359078,
+              "negative": 5,
+              "withinFivePercent": 6
+            },
+            "west": {
+              "n": 8,
+              "median": 0.009311233755232462,
+              "minimum": -0.04719139421541163,
+              "maximum": 0.04391650160548943,
+              "negative": 2,
+              "withinFivePercent": 8
+            },
+            "north": {
+              "n": 8,
+              "median": 0.022918379662898447,
+              "minimum": -0.009602753839839329,
+              "maximum": 0.051742221152680345,
+              "negative": 2,
+              "withinFivePercent": 7
+            },
+            "south": {
+              "n": 8,
+              "median": -0.006566392229736595,
+              "minimum": -0.020774049231800706,
+              "maximum": 0.0799350861199486,
+              "negative": 5,
+              "withinFivePercent": 7
+            }
+          },
+          "sectorSpanMedian": 0.037763309162117675,
+          "sectorSpanMax": 0.05543343265112388,
+          "sameNegativeDirectionInAllSectors": 1
+        },
+        "bright": {
+          "bySector": {
+            "whole": {
+              "n": 23,
+              "median": -0.03794389605081139,
+              "minimum": -0.07182132144185926,
+              "maximum": -0.02104615995280945,
+              "negative": 23,
+              "withinFivePercent": 15
+            },
+            "east": {
+              "n": 23,
+              "median": -0.032028680294491796,
+              "minimum": -0.06401085188012356,
+              "maximum": -0.01229736760380129,
+              "negative": 23,
+              "withinFivePercent": 16
+            },
+            "west": {
+              "n": 23,
+              "median": -0.03147294767819764,
+              "minimum": -0.06117865579905313,
+              "maximum": -0.006131449622390428,
+              "negative": 23,
+              "withinFivePercent": 18
+            },
+            "north": {
+              "n": 23,
+              "median": -0.017346338007591888,
+              "minimum": -0.05203999435908657,
+              "maximum": -0.001737261691779901,
+              "negative": 23,
+              "withinFivePercent": 22
+            },
+            "south": {
+              "n": 23,
+              "median": -0.03774715188602318,
+              "minimum": -0.06879585700406421,
+              "maximum": -0.015735107411922522,
+              "negative": 23,
+              "withinFivePercent": 16
+            }
+          },
+          "sectorSpanMedian": 0.0159764350003464,
+          "sectorSpanMax": 0.027176541382841424,
+          "sameNegativeDirectionInAllSectors": 23
+        },
+        "gaiaScreened": {
+          "bySector": {
+            "whole": {
+              "n": 9,
+              "median": -0.04314336624496218,
+              "minimum": -0.06439585991887442,
+              "maximum": -0.02104615995280945,
+              "negative": 9,
+              "withinFivePercent": 5
+            },
+            "east": {
+              "n": 9,
+              "median": -0.035402849797864344,
+              "minimum": -0.054465441843228324,
+              "maximum": -0.01229736760380129,
+              "negative": 9,
+              "withinFivePercent": 6
+            },
+            "west": {
+              "n": 9,
+              "median": -0.03232114485693249,
+              "minimum": -0.05727807925481054,
+              "maximum": -0.010662644512598018,
+              "negative": 9,
+              "withinFivePercent": 8
+            },
+            "north": {
+              "n": 9,
+              "median": -0.025223429679453124,
+              "minimum": -0.049061414329383934,
+              "maximum": -0.001737261691779901,
+              "negative": 9,
+              "withinFivePercent": 9
+            },
+            "south": {
+              "n": 9,
+              "median": -0.0384903169918106,
+              "minimum": -0.058359896218188045,
+              "maximum": -0.017690971194017302,
+              "negative": 9,
+              "withinFivePercent": 6
+            }
+          },
+          "sectorSpanMedian": 0.01600625944677958,
+          "sectorSpanMax": 0.02154217859617502,
+          "sameNegativeDirectionInAllSectors": 9
+        }
+      }
+    },
+    "3.5": {
+      "scales": {
+        "whole": 0.9930969283304042,
+        "east": 1.000484292520942,
+        "west": 0.980370846392349,
+        "north": 0.976094915953283,
+        "south": 0.9988662312767852
+      },
+      "groups": {
+        "training": {
+          "bySector": {
+            "whole": {
+              "n": 6,
+              "median": 5.551115123125783e-17,
+              "minimum": -0.057117306743511564,
+              "maximum": 0.09564493615753578,
+              "negative": 3,
+              "withinFivePercent": 4
+            },
+            "east": {
+              "n": 6,
+              "median": -5.551115123125783e-17,
+              "minimum": -0.05670184277734802,
+              "maximum": 0.12480112536639676,
+              "negative": 3,
+              "withinFivePercent": 4
+            },
+            "west": {
+              "n": 6,
+              "median": 5.551115123125783e-17,
+              "minimum": -0.059078180410480075,
+              "maximum": 0.08275406775888339,
+              "negative": 3,
+              "withinFivePercent": 2
+            },
+            "north": {
+              "n": 6,
+              "median": 0.0,
+              "minimum": -0.05050196632323367,
+              "maximum": 0.06436561419704079,
+              "negative": 3,
+              "withinFivePercent": 4
+            },
+            "south": {
+              "n": 6,
+              "median": 5.551115123125783e-17,
+              "minimum": -0.07089891376995028,
+              "maximum": 0.1182322710046011,
+              "negative": 3,
+              "withinFivePercent": 3
+            }
+          },
+          "sectorSpanMedian": 0.06185977760284045,
+          "sectorSpanMax": 0.09266373818843832,
+          "sameNegativeDirectionInAllSectors": 1
+        },
+        "held": {
+          "bySector": {
+            "whole": {
+              "n": 8,
+              "median": 0.01282952950053362,
+              "minimum": -0.01603432690154738,
+              "maximum": 0.09049813368081772,
+              "negative": 2,
+              "withinFivePercent": 7
+            },
+            "east": {
+              "n": 8,
+              "median": -0.000677172263565673,
+              "minimum": -0.04114664043444993,
+              "maximum": 0.09356375736987976,
+              "negative": 4,
+              "withinFivePercent": 6
+            },
+            "west": {
+              "n": 8,
+              "median": 0.027006438777888886,
+              "minimum": -0.06949726685533131,
+              "maximum": 0.05408835078911589,
+              "negative": 1,
+              "withinFivePercent": 5
+            },
+            "north": {
+              "n": 8,
+              "median": 0.0287744591686917,
+              "minimum": -0.009831367219612974,
+              "maximum": 0.0720078555038488,
+              "negative": 1,
+              "withinFivePercent": 5
+            },
+            "south": {
+              "n": 8,
+              "median": -0.011659264954670845,
+              "minimum": -0.018009410629827083,
+              "maximum": 0.1280635681456428,
+              "negative": 6,
+              "withinFivePercent": 7
+            }
+          },
+          "sectorSpanMedian": 0.07307183844155563,
+          "sectorSpanMax": 0.10195768341456413,
+          "sameNegativeDirectionInAllSectors": 0
+        },
+        "bright": {
+          "bySector": {
+            "whole": {
+              "n": 21,
+              "median": -0.05963680450811881,
+              "minimum": -0.08960887639308479,
+              "maximum": -0.036052373640202084,
+              "negative": 21,
+              "withinFivePercent": 9
+            },
+            "east": {
+              "n": 21,
+              "median": -0.06464457921333122,
+              "minimum": -0.0950257396088593,
+              "maximum": -0.04147555329827335,
+              "negative": 21,
+              "withinFivePercent": 4
+            },
+            "west": {
+              "n": 21,
+              "median": -0.04782892967436547,
+              "minimum": -0.07785818865402905,
+              "maximum": -0.015156875356083899,
+              "negative": 21,
+              "withinFivePercent": 11
+            },
+            "north": {
+              "n": 21,
+              "median": -0.04158753744053134,
+              "minimum": -0.07230599872351506,
+              "maximum": -0.02129076498827609,
+              "negative": 21,
+              "withinFivePercent": 13
+            },
+            "south": {
+              "n": 21,
+              "median": -0.06439261125875195,
+              "minimum": -0.09633330671417795,
+              "maximum": -0.03783086673708058,
+              "negative": 21,
+              "withinFivePercent": 5
+            }
+          },
+          "sectorSpanMedian": 0.023971882717811255,
+          "sectorSpanMax": 0.040852023556699035,
+          "sameNegativeDirectionInAllSectors": 21
+        },
+        "gaiaScreened": {
+          "bySector": {
+            "whole": {
+              "n": 9,
+              "median": -0.06124334832909217,
+              "minimum": -0.07808103186434356,
+              "maximum": -0.03685623535406224,
+              "negative": 9,
+              "withinFivePercent": 3
+            },
+            "east": {
+              "n": 9,
+              "median": -0.06627004048291785,
+              "minimum": -0.08788568202448033,
+              "maximum": -0.04147555329827335,
+              "negative": 9,
+              "withinFivePercent": 2
+            },
+            "west": {
+              "n": 9,
+              "median": -0.05052108666946231,
+              "minimum": -0.07309620981953224,
+              "maximum": -0.023674561850318132,
+              "negative": 9,
+              "withinFivePercent": 4
+            },
+            "north": {
+              "n": 9,
+              "median": -0.04641440028362587,
+              "minimum": -0.07106751288161373,
+              "maximum": -0.02129076498827609,
+              "negative": 9,
+              "withinFivePercent": 5
+            },
+            "south": {
+              "n": 9,
+              "median": -0.06660407931291934,
+              "minimum": -0.08612679598908313,
+              "maximum": -0.04378301148422292,
+              "negative": 9,
+              "withinFivePercent": 2
+            }
+          },
+          "sectorSpanMedian": 0.02343068990725128,
+          "sectorSpanMax": 0.033079039844028046,
+          "sameNegativeDirectionInAllSectors": 9
+        }
+      }
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "4661418990939543040",
+      "cohort": "held",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9919317486627655,
+          "commonPsfRatio": 0.9895969443429695,
+          "supportShort": 1.0,
+          "supportLong": 1.0000000000000002,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.018096780776977538,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.012482032775878907,
+                "n": 548
+              },
+              "commonPsfRatio": 1.0103840974747083
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.015549532572428386,
+                "n": 549
+              },
+              "backgroundLong": {
+                "offset": -0.009206199645996093,
+                "n": 549
+              },
+              "commonPsfRatio": 0.9686143749625055
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.007893562316894531,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.006066398620605469,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9960256282504336
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.0070793469746907554,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": -0.00490142822265625,
+                "n": 551
+              },
+              "commonPsfRatio": 0.9822461242334032
+            }
+          },
+          "nativeFractionalDifference": 0.022454221492872906,
+          "commonPsfFractionalDifference": 0.021353708653844672,
+          "normalizedOnAllSectorsSupport": {
+            "whole": 0.021353708653844672,
+            "east": 0.050732694796086,
+            "west": 0.011224660986309809,
+            "north": 0.04901225481230598,
+            "south": 0.01796503911562697
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 1.0309871117100062,
+          "commonPsfRatio": 1.0310731029178268,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.018096780776977538,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.012482032775878907,
+                "n": 548
+              },
+              "commonPsfRatio": 1.0804975068040044
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.015549532572428386,
+                "n": 549
+              },
+              "backgroundLong": {
+                "offset": -0.009206199645996093,
+                "n": 549
+              },
+              "commonPsfRatio": 0.9880236444662128
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.007893562316894531,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.006066398620605469,
+                "n": 546
+              },
+              "commonPsfRatio": 1.0463814176192885
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.0070793469746907554,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": -0.00490142822265625,
+                "n": 551
+              },
+              "commonPsfRatio": 1.0151117034340325
+            }
+          },
+          "nativeFractionalDifference": 0.038053964375003746,
+          "commonPsfFractionalDifference": 0.038240149077158225,
+          "normalizedOnAllSectorsSupport": {
+            "whole": 0.038240149077158225,
+            "east": 0.0799744832389635,
+            "west": 0.007806023712379151,
+            "north": 0.0720078555038488,
+            "south": 0.01626391167161767
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661418990939545600",
+      "cohort": "training",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9669491544281391,
+          "commonPsfRatio": 0.9664630284643043,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.001602506637573242,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": 0.0040293121337890625,
+                "n": 539
+              },
+              "commonPsfRatio": 0.9535636184327448
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.0011492729187011718,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": -0.0028924560546875,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9757797623430112
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.0063189506530761715,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.0026763916015625,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9586151995180227
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.006123574574788411,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": 0.006473312377929688,
+                "n": 541
+              },
+              "commonPsfRatio": 0.9651559870661688
+            }
+          },
+          "nativeFractionalDifference": -0.0032971056256235753,
+          "commonPsfFractionalDifference": -0.002522588573455442,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.002522588573455442,
+            "east": -0.008356848688005791,
+            "west": 0.018705260708947735,
+            "north": 0.009611664019260502,
+            "south": 0.0002534272082623801
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9801244014997725,
+          "commonPsfRatio": 0.9826064373262666,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.001602506637573242,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": 0.0040293121337890625,
+                "n": 539
+              },
+              "commonPsfRatio": 0.9578245794531351
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.0011492729187011718,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": -0.0028924560546875,
+                "n": 545
+              },
+              "commonPsfRatio": 1.0006105836419885
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.0063189506530761715,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.0026763916015625,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9672954204400648
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.006123574574788411,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": 0.006473312377929688,
+                "n": 541
+              },
+              "commonPsfRatio": 0.9805275407798524
+            }
+          },
+          "nativeFractionalDifference": -0.013157381890051223,
+          "commonPsfFractionalDifference": -0.010563410987257993,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.010563410987257993,
+            "east": -0.04263906328835643,
+            "west": 0.0206449807479685,
+            "north": -0.009014999842125393,
+            "south": -0.018359505930530484
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661419025299290496",
+      "cohort": "held",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 1.018164828070307,
+          "commonPsfRatio": 1.0230211183916698,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.004615624745686849,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": 0.0035063171386718753,
+                "n": 542
+              },
+              "commonPsfRatio": 1.0273435655860659
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.008682076136271158,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.0020925140380859374,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9999286693912379
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.009037383397420247,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": -0.0020619964599609374,
+                "n": 541
+              },
+              "commonPsfRatio": 0.9986177013428118
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.00770117441813151,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.002597198486328125,
+                "n": 546
+              },
+              "commonPsfRatio": 1.0420417322843814
+            }
+          },
+          "nativeFractionalDifference": 0.0494945121370205,
+          "commonPsfFractionalDifference": 0.05585048465793507,
+          "normalizedOnAllSectorsSupport": {
+            "whole": 0.05585048465793507,
+            "east": 0.06836942094359078,
+            "west": 0.04391650160548943,
+            "north": 0.051742221152680345,
+            "south": 0.0799350861199486
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 1.0810381442039294,
+          "commonPsfRatio": 1.0829703469084586,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.004615624745686849,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": 0.0035063171386718753,
+                "n": 542
+              },
+              "commonPsfRatio": 1.0940933621187472
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.008682076136271158,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.0020925140380859374,
+                "n": 545
+              },
+              "commonPsfRatio": 1.0333974886354407
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.009037383397420247,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": -0.0020619964599609374,
+                "n": 541
+              },
+              "commonPsfRatio": 1.030706992868363
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.00770117441813151,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.002597198486328125,
+                "n": 546
+              },
+              "commonPsfRatio": 1.1267846049542811
+            }
+          },
+          "nativeFractionalDifference": 0.08844806931701887,
+          "commonPsfFractionalDifference": 0.09049813368081772,
+          "normalizedOnAllSectorsSupport": {
+            "whole": 0.09049813368081772,
+            "east": 0.09356375736987976,
+            "west": 0.05408835078911589,
+            "north": 0.05594955574760285,
+            "south": 0.1280635681456428
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661419025299291264",
+      "cohort": "training",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.980697541383331,
+          "commonPsfRatio": 0.9804079834024714,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0000000000000002,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.001075426737467448,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.005528202056884765,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9696355024831448
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.0015657424926757812,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": -0.008153152465820313,
+                "n": 542
+              },
+              "commonPsfRatio": 0.9962427802096263
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.006189664204915365,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": -0.0020397377014160158,
+                "n": 539
+              },
+              "commonPsfRatio": 0.9708603549671025
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.008695713678995768,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": 0.0021917915344238283,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9959645777089097
+            }
+          },
+          "nativeFractionalDifference": 0.01087432935466004,
+          "commonPsfFractionalDifference": 0.011869868400594674,
+          "normalizedOnAllSectorsSupport": {
+            "whole": 0.011869868400594674,
+            "east": 0.008356848688005902,
+            "west": 0.04006846658303531,
+            "north": 0.02250823792642964,
+            "south": 0.03218235765144595
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 1.0062600199127454,
+          "commonPsfRatio": 1.0035874193345418,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.001075426737467448,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.005528202056884765,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9829939732356946
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.0015657424926757812,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": -0.008153152465820313,
+                "n": 542
+              },
+              "commonPsfRatio": 1.033685596402632
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.006189664204915365,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": -0.0020397377014160158,
+                "n": 539
+              },
+              "commonPsfRatio": 0.9848944114665014
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.008695713678995768,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": 0.0021917915344238283,
+                "n": 547
+              },
+              "commonPsfRatio": 1.0349582916747377
+            }
+          },
+          "nativeFractionalDifference": 0.013157381890051223,
+          "commonPsfFractionalDifference": 0.010563410987258104,
+          "normalizedOnAllSectorsSupport": {
+            "whole": 0.010563410987258104,
+            "east": -0.017481852954609356,
+            "west": 0.05438222709954621,
+            "north": 0.009014999842125393,
+            "south": 0.036133026893719666
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661419094018785664",
+      "cohort": "held",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9574497227390547,
+          "commonPsfRatio": 0.9605974734926415,
+          "supportShort": 0.9999999999999998,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.0027467091878255207,
+                "n": 549
+              },
+              "backgroundLong": {
+                "offset": 0.005097923278808594,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9549667530099336
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.0016852378845214843,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": -0.0035387802124023436,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9649487738493789
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.0003742535909016927,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": -0.00144317626953125,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9630606052526185
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.0003941853841145833,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.0031014251708984374,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9543980771509676
+            }
+          },
+          "nativeFractionalDifference": -0.013088841846771282,
+          "commonPsfFractionalDifference": -0.008576372750808914,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.008576372750808914,
+            "east": -0.006897681447412984,
+            "west": 0.007397806524155115,
+            "north": 0.014293556694447096,
+            "south": -0.010895689003498799
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.998686058260967,
+          "commonPsfRatio": 0.99839832694869,
+          "supportShort": 1.0,
+          "supportLong": 0.9999999999999998,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.0027467091878255207,
+                "n": 549
+              },
+              "backgroundLong": {
+                "offset": 0.005097923278808594,
+                "n": 545
+              },
+              "commonPsfRatio": 0.988036338999385
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.0016852378845214843,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": -0.0035387802124023436,
+                "n": 543
+              },
+              "commonPsfRatio": 1.0064072613194304
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.0003742535909016927,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": -0.00144317626953125,
+                "n": 543
+              },
+              "commonPsfRatio": 1.0030387550434867
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.0003941853841145833,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.0031014251708984374,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9866105029107366
+            }
+          },
+          "nativeFractionalDifference": 0.005531504874370041,
+          "commonPsfFractionalDifference": 0.005338248933262291,
+          "normalizedOnAllSectorsSupport": {
+            "whole": 0.005338248933262291,
+            "east": -0.012441927988885881,
+            "west": 0.026557720502289994,
+            "north": 0.027603708051167963,
+            "south": -0.012269639299331336
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430299603763712",
+      "cohort": "training",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 1.0073829568703223,
+          "commonPsfRatio": 1.0063187607539048,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.0019717693328857424,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": -0.0075016975402832035,
+                "n": 543
+              },
+              "commonPsfRatio": 1.0253526710056766
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.003660249710083008,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": 0.007654628753662109,
+                "n": 543
+              },
+              "commonPsfRatio": 0.992365629859053
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.015185276667277018,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": -0.008815250396728515,
+                "n": 541
+              },
+              "commonPsfRatio": 0.9848486958747222
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.014513095219930014,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": 0.012123775482177735,
+                "n": 545
+              },
+              "commonPsfRatio": 1.0155317500623386
+            }
+          },
+          "nativeFractionalDifference": 0.03838087479364649,
+          "commonPsfFractionalDifference": 0.0386121382643736,
+          "normalizedOnAllSectorsSupport": {
+            "whole": 0.0386121382643736,
+            "east": 0.0662990221390809,
+            "west": 0.036020756627251016,
+            "north": 0.03724073136875283,
+            "south": 0.0524610809558379
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 1.084893702030265,
+          "commonPsfRatio": 1.0880816206388106,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.0019717693328857424,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": -0.0075016975402832035,
+                "n": 543
+              },
+              "commonPsfRatio": 1.1253458581389588
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.003660249710083008,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": 0.007654628753662109,
+                "n": 543
+              },
+              "commonPsfRatio": 1.0615005218435352
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.015185276667277018,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": -0.008815250396728515,
+                "n": 541
+              },
+              "commonPsfRatio": 1.038921864733225
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.014513095219930014,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": 0.012123775482177735,
+                "n": 545
+              },
+              "commonPsfRatio": 1.1169644542304467
+            }
+          },
+          "nativeFractionalDifference": 0.09233005488312984,
+          "commonPsfFractionalDifference": 0.09564493615753578,
+          "normalizedOnAllSectorsSupport": {
+            "whole": 0.09564493615753578,
+            "east": 0.12480112536639676,
+            "west": 0.08275406775888339,
+            "north": 0.06436561419704079,
+            "south": 0.1182322710046011
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430364012944640",
+      "cohort": "held",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9728415892691158,
+          "commonPsfRatio": 0.9707966531636563,
+          "supportShort": 0.9999999999999998,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.010743395487467448,
+                "n": 540
+              },
+              "backgroundLong": {
+                "offset": -0.0015984344482421874,
+                "n": 546
+              },
+              "commonPsfRatio": 0.952781167381483
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.009945265452067057,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.0017275810241699219,
+                "n": 540
+              },
+              "commonPsfRatio": 0.9876816064601452
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.0003528277079264323,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": -0.0027193832397460938,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9757374084408377
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.0011120319366455078,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": 0.0029450225830078124,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9669103994888588
+            }
+          },
+          "nativeFractionalDifference": 0.0027766437892431384,
+          "commonPsfFractionalDifference": 0.0019501047628560642,
+          "normalizedOnAllSectorsSupport": {
+            "whole": 0.0019501047628560642,
+            "east": -0.009170546076645691,
+            "west": 0.031130678494974973,
+            "north": 0.027644741161100272,
+            "south": 0.0020716380073961815
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9946798738350526,
+          "commonPsfRatio": 0.9955005295139273,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.010743395487467448,
+                "n": 540
+              },
+              "backgroundLong": {
+                "offset": -0.0015984344482421874,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9593177250762679
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.009945265452067057,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.0017275810241699219,
+                "n": 540
+              },
+              "commonPsfRatio": 1.0309244518138183
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.0003528277079264323,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": -0.0027193832397460938,
+                "n": 543
+              },
+              "commonPsfRatio": 1.0053242834708098
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.0011120319366455078,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": 0.0029450225830078124,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9878298675533747
+            }
+          },
+          "nativeFractionalDifference": 0.0014978602457380585,
+          "commonPsfFractionalDifference": 0.002420308748275035,
+          "normalizedOnAllSectorsSupport": {
+            "whole": 0.002420308748275035,
+            "east": -0.04114664043444993,
+            "west": 0.05156579839914732,
+            "north": 0.02994521028621544,
+            "south": -0.011048890610010353
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430540146101504",
+      "cohort": "bright",
+      "gaiaScreen": true,
+      "nativeOriginal": -0.022596722025505667,
+      "peakFractionOfThreshold": 0.9256448509221422,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9482256733747737,
+          "commonPsfRatio": 0.9485154071064812,
+          "supportShort": 0.9999999999999996,
+          "supportLong": 0.9999999999999998,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.011683781941731771,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": 0.006404190063476562,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9497744171753397
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.00912961959838867,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": -0.005424270629882813,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9476493416189159
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.01781487464904785,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": 0.019421043395996093,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9478395190534232
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.016230392456054687,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": -0.012877616882324219,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9478412315440617
+            }
+          },
+          "nativeFractionalDifference": -0.022596722025505334,
+          "commonPsfFractionalDifference": -0.02104615995280945,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.02104615995280945,
+            "east": -0.01229736760380129,
+            "west": -0.010662644512598018,
+            "north": -0.001737261691779901,
+            "south": -0.017690971194017302
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9565572403868409,
+          "commonPsfRatio": 0.9564951142104625,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.011683781941731771,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": 0.006404190063476562,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9589886529224044
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.00912961959838867,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": -0.005424270629882813,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9547849421052961
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.01781487464904785,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": 0.019421043395996093,
+                "n": 545
+              },
+              "commonPsfRatio": 0.955244102421537
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.016230392456054687,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": -0.012877616882324219,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9551328596015912
+            }
+          },
+          "nativeFractionalDifference": -0.03688608300035601,
+          "commonPsfFractionalDifference": -0.03685623535406224,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.03685623535406224,
+            "east": -0.04147555329827335,
+            "west": -0.02609818966078603,
+            "north": -0.021361461053592823,
+            "south": -0.04378301148422292
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430677585092480",
+      "cohort": "held",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9588186497112887,
+          "commonPsfRatio": 0.962330828332263,
+          "supportShort": 1.0,
+          "supportLong": 0.9999999999999998,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.03445224761962891,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": -0.02667196273803711,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9486098102510979
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.031053654352823895,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": 0.03264293670654297,
+                "n": 539
+              },
+              "commonPsfRatio": 0.9552937440579533
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.024875656763712565,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": -0.017987060546875,
+                "n": 543
+              },
+              "commonPsfRatio": 0.949438467850592
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.033218940099080406,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.0361750602722168,
+                "n": 540
+              },
+              "commonPsfRatio": 0.9516182536761774
+            }
+          },
+          "nativeFractionalDifference": -0.011677791980121643,
+          "commonPsfFractionalDifference": -0.0067873935062984225,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.0067873935062984225,
+            "east": -0.013508481847330223,
+            "west": -0.0026819573943031028,
+            "north": -5.3251927900843654e-05,
+            "south": -0.013776599441763904
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 1.0136685917805255,
+          "commonPsfRatio": 1.0132774623899268,
+          "supportShort": 1.0,
+          "supportLong": 0.9999999999999998,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.03445224761962891,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": -0.02667196273803711,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9791350253718478
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.031053654352823895,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": 0.03264293670654297,
+                "n": 539
+              },
+              "commonPsfRatio": 1.0063317160267844
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.024875656763712565,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": -0.017987060546875,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9820893931648664
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.033218940099080406,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.0361750602722168,
+                "n": 540
+              },
+              "commonPsfRatio": 0.9984731684030717
+            }
+          },
+          "nativeFractionalDifference": 0.020616735465238678,
+          "commonPsfFractionalDifference": 0.02032081006780495,
+          "normalizedOnAllSectorsSupport": {
+            "whole": 0.02032081006780495,
+            "east": -0.021338932863503524,
+            "west": 0.02648066262880877,
+            "north": 0.006141285149230624,
+            "south": -0.00039350902193491244
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430707610350080",
+      "cohort": "held",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9684036762093835,
+          "commonPsfRatio": 0.9656437914546133,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.0010652860005696614,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": 0.004655818939208984,
+                "n": 541
+              },
+              "commonPsfRatio": 0.9516853447535425
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.0013497511545817057,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.0031327247619628907,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9766013738091454
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.015285396575927736,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": 0.012326221466064453,
+                "n": 542
+              },
+              "commonPsfRatio": 0.9718602103772876
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.00919936498006185,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": -0.007680034637451172,
+                "n": 542
+              },
+              "commonPsfRatio": 0.9627528532253571
+            }
+          },
+          "nativeFractionalDifference": -0.001797827134445651,
+          "commonPsfFractionalDifference": -0.0033681153941449438,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.0033681153941449438,
+            "east": -0.010310129197314555,
+            "west": 0.019563015660536198,
+            "north": 0.02356128370012822,
+            "south": -0.0022370954559743916
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9928307958442286,
+          "commonPsfRatio": 0.9869482731154929,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.0010652860005696614,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": 0.004655818939208984,
+                "n": 541
+              },
+              "commonPsfRatio": 0.9612322122159436
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.0013497511545817057,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.0031327247619628907,
+                "n": 543
+              },
+              "commonPsfRatio": 1.0072870819507116
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.015285396575927736,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": 0.012326221466064453,
+                "n": 542
+              },
+              "commonPsfRatio": 1.0003514133483826
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.00919936498006185,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": -0.007680034637451172,
+                "n": 542
+              },
+              "commonPsfRatio": 0.9808772391534537
+            }
+          },
+          "nativeFractionalDifference": -0.0003638921632030945,
+          "commonPsfFractionalDifference": -0.006191394857346322,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.006191394857346322,
+            "east": -0.03923308001777237,
+            "west": 0.027455157053487778,
+            "north": 0.024850551927534603,
+            "south": -0.018009410629827083
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430776329828864",
+      "cohort": "held",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9420711050142416,
+          "commonPsfRatio": 0.9450847741522802,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.023328717549641928,
+                "n": 549
+              },
+              "backgroundLong": {
+                "offset": 0.011953659057617187,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9695251009950031
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.02169276873270671,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.005652923583984375,
+                "n": 541
+              },
+              "commonPsfRatio": 0.9126598151302698
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.010152085622151693,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": -0.007488632202148437,
+                "n": 539
+              },
+              "commonPsfRatio": 0.9403713205435101
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.010909318923950195,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.009835758209228516,
+                "n": 546
+              },
+              "commonPsfRatio": 0.946193903209214
+            }
+          },
+          "nativeFractionalDifference": -0.02894067100201092,
+          "commonPsfFractionalDifference": -0.02458688399286757,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.02458688399286757,
+            "east": 0.008242038435712251,
+            "west": -0.04719139421541163,
+            "north": -0.009602753839839329,
+            "south": -0.019398203843195017
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9753074657345503,
+          "commonPsfRatio": 0.9771732875366319,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.023328717549641928,
+                "n": 549
+              },
+              "backgroundLong": {
+                "offset": 0.011953659057617187,
+                "n": 544
+              },
+              "commonPsfRatio": 1.0329604294171413
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.02169276873270671,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.005652923583984375,
+                "n": 541
+              },
+              "commonPsfRatio": 0.9122377520634328
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.010152085622151693,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": -0.007488632202148437,
+                "n": 539
+              },
+              "commonPsfRatio": 0.966498568393349
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.010909318923950195,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.009835758209228516,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9811640187896786
+            }
+          },
+          "nativeFractionalDifference": -0.018007335114912815,
+          "commonPsfFractionalDifference": -0.01603432690154738,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.01603432690154738,
+            "east": 0.03246041655923282,
+            "west": -0.06949726685533131,
+            "north": -0.009831367219612974,
+            "south": -0.01772230548276621
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430810689578368",
+      "cohort": "training",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9175983519264553,
+          "commonPsfRatio": 0.9234690871248747,
+          "supportShort": 1.0,
+          "supportLong": 1.0000000000000002,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.00202484130859375,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": -0.004578742980957031,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9418212764795234
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.0016792615254720054,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": 0.00829427719116211,
+                "n": 544
+              },
+              "commonPsfRatio": 0.8957526193268031
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.012005408604939777,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": -0.015063152313232422,
+                "n": 540
+              },
+              "commonPsfRatio": 0.9342703638700147
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.016789722442626952,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.02447284698486328,
+                "n": 547
+              },
+              "commonPsfRatio": 0.8969543609061407
+            }
+          },
+          "nativeFractionalDifference": -0.054166468784864974,
+          "commonPsfFractionalDifference": -0.04689623148706312,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.04689623148706312,
+            "east": -0.020568108380792482,
+            "west": -0.06484235396422977,
+            "north": -0.016028269544507978,
+            "south": -0.07042831877055411
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9796968691316443,
+          "commonPsfRatio": 0.9794925004808321,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 0.9999999999999998,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.00202484130859375,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": -0.004578742980957031,
+                "n": 543
+              },
+              "commonPsfRatio": 1.0179746118061894
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.0016792615254720054,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": 0.00829427719116211,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9224523206600067
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.012005408604939777,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": -0.015063152313232422,
+                "n": 540
+              },
+              "commonPsfRatio": 0.9973394504147851
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.016789722442626952,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.02447284698486328,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9280477004777772
+            }
+          },
+          "nativeFractionalDifference": -0.013587844758687795,
+          "commonPsfFractionalDifference": -0.013698992979913727,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.013698992979913727,
+            "east": 0.017481852954609245,
+            "west": -0.059078180410480075,
+            "north": 0.021764824418488038,
+            "south": -0.07089891376995028
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430845049310720",
+      "cohort": "held",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9563828319864794,
+          "commonPsfRatio": 0.9610538155812656,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.004726394017537435,
+                "n": 549
+              },
+              "backgroundLong": {
+                "offset": 0.006092987060546875,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9560302386906585
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.0045547962188720705,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": -0.0037172698974609376,
+                "n": 539
+              },
+              "commonPsfRatio": 0.958955453993167
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.0006023883819580078,
+                "n": 549
+              },
+              "backgroundLong": {
+                "offset": -0.0024090576171875,
+                "n": 541
+              },
+              "commonPsfRatio": 0.9706393497159389
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.001093594233194987,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.004022331237792969,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9448663342372222
+            }
+          },
+          "nativeFractionalDifference": -0.014188561616113149,
+          "commonPsfFractionalDifference": -0.00810538636863034,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.00810538636863034,
+            "east": -0.005791726615010151,
+            "west": 0.0011408347132473295,
+            "north": 0.022275475625668673,
+            "south": -0.020774049231800706
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 1.0248483773282786,
+          "commonPsfRatio": 1.0202335575339994,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.004726394017537435,
+                "n": 549
+              },
+              "backgroundLong": {
+                "offset": 0.006092987060546875,
+                "n": 545
+              },
+              "commonPsfRatio": 1.0115772456164425
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.0045547962188720705,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": -0.0037172698974609376,
+                "n": 539
+              },
+              "commonPsfRatio": 1.0142853663347713
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.0006023883819580078,
+                "n": 549
+              },
+              "backgroundLong": {
+                "offset": -0.0024090576171875,
+                "n": 541
+              },
+              "commonPsfRatio": 1.040253277300909
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.001093594233194987,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.004022331237792969,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9865919037428891
+            }
+          },
+          "nativeFractionalDifference": 0.03187315232719046,
+          "commonPsfFractionalDifference": 0.027325257413913562,
+          "normalizedOnAllSectorsSupport": {
+            "whole": 0.027325257413913562,
+            "east": 0.011087583461754535,
+            "west": 0.034593562290457625,
+            "north": 0.06572963376719065,
+            "south": -0.012288259578268734
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430845049318528",
+      "cohort": "training",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9733465141925215,
+          "commonPsfRatio": 0.971351336839698,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.025867478052775065,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": 0.023478431701660155,
+                "n": 542
+              },
+              "commonPsfRatio": 0.9753624894316958
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.0242677370707194,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": -0.009045658111572265,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9399456196265228
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.026875750223795573,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": -0.011691913604736329,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9403628604258947
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.0255008061726888,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.027537784576416015,
+                "n": 540
+              },
+              "commonPsfRatio": 0.9646669174350403
+            }
+          },
+          "nativeFractionalDifference": 0.0032971056256236864,
+          "commonPsfFractionalDifference": 0.002522588573455442,
+          "normalizedOnAllSectorsSupport": {
+            "whole": 0.002522588573455442,
+            "east": 0.01431253667295418,
+            "west": -0.018705260708947624,
+            "north": -0.009611664019260502,
+            "south": -0.0002534272082623801
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 1.0257055392609138,
+          "commonPsfRatio": 1.0244435314940215,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.025867478052775065,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": 0.023478431701660155,
+                "n": 542
+              },
+              "commonPsfRatio": 1.039852511148537
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.0242677370707194,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": -0.009045658111572265,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9601311091427094
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.026875750223795573,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": -0.011691913604736329,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9607057472936684
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.0255008061726888,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.027537784576416015,
+                "n": 540
+              },
+              "commonPsfRatio": 1.017204921773718
+            }
+          },
+          "nativeFractionalDifference": 0.032736189635976576,
+          "commonPsfFractionalDifference": 0.03156449513575388,
+          "normalizedOnAllSectorsSupport": {
+            "whole": 0.03156449513575388,
+            "east": 0.03934916212267359,
+            "west": -0.02064498074796839,
+            "north": -0.01576605759142291,
+            "south": 0.018359505930530595
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430883743494272",
+      "cohort": "training",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9284569713758563,
+          "commonPsfRatio": 0.9284150753177285,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.01281428337097168,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": 0.0038636970520019532,
+                "n": 548
+              },
+              "commonPsfRatio": 0.9321401363468964
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.011597410837809245,
+                "n": 540
+              },
+              "backgroundLong": {
+                "offset": -0.004132232666015625,
+                "n": 543
+              },
+              "commonPsfRatio": 0.925372658616275
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.017374515533447266,
+                "n": 541
+              },
+              "backgroundLong": {
+                "offset": -0.005428104400634766,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9235206585353752
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.016821829477945964,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": 0.008031044006347656,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9319404178110039
+            }
+          },
+          "nativeFractionalDifference": -0.04297372159173207,
+          "commonPsfFractionalDifference": -0.0417915235424734,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.0417915235424734,
+            "east": -0.0306358543851859,
+            "west": -0.033919300411512365,
+            "north": -0.02734983829918536,
+            "south": -0.034170010484068314
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9368811833365804,
+          "commonPsfRatio": 0.9363739064489174,
+          "supportShort": 0.9999999999999998,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.01281428337097168,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": 0.0038636970520019532,
+                "n": 548
+              },
+              "commonPsfRatio": 0.9437549894652133
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.011597410837809245,
+                "n": 540
+              },
+              "backgroundLong": {
+                "offset": -0.004132232666015625,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9304025369912857
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.017374515533447266,
+                "n": 541
+              },
+              "backgroundLong": {
+                "offset": -0.005428104400634766,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9268002033795307
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.016821829477945964,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": 0.008031044006347656,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9434042192372055
+            }
+          },
+          "nativeFractionalDifference": -0.056697008658209036,
+          "commonPsfFractionalDifference": -0.057117306743511564,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.057117306743511564,
+            "east": -0.05670184277734802,
+            "west": -0.05096878348121103,
+            "north": -0.05050196632323367,
+            "south": -0.05552496450769606
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661431467858944768",
+      "cohort": "bright",
+      "gaiaScreen": true,
+      "nativeOriginal": -0.06539349172215092,
+      "peakFractionOfThreshold": 0.798815160753281,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.906706479938095,
+          "commonPsfRatio": 0.9065135714435516,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.029718335469563803,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": 0.01404825210571289,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9105394283134086
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.018177016576131185,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.0050531005859375,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9029981558553154
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.016912651062011716,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.003611431121826172,
+                "n": 548
+              },
+              "commonPsfRatio": 0.9029057552712996
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.01791073481241862,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": 0.008167152404785155,
+                "n": 541
+              },
+              "commonPsfRatio": 0.9090241804134064
+            }
+          },
+          "nativeFractionalDifference": -0.06539349172215103,
+          "commonPsfFractionalDifference": -0.06439585991887442,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.06439585991887442,
+            "east": -0.0530991633567508,
+            "west": -0.05727807925481054,
+            "north": -0.049061414329383934,
+            "south": -0.05791958599604563
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.914962648017948,
+          "commonPsfRatio": 0.9155548954250562,
+          "supportShort": 0.9999999999999996,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.029718335469563803,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": 0.01404825210571289,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9235574642146559
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.018177016576131185,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.0050531005859375,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9087094533035014
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.016912651062011716,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.003611431121826172,
+                "n": 548
+              },
+              "commonPsfRatio": 0.908536881031175
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.01791073481241862,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": 0.008167152404785155,
+                "n": 541
+              },
+              "commonPsfRatio": 0.920524169993733
+            }
+          },
+          "nativeFractionalDifference": -0.07876578354625019,
+          "commonPsfFractionalDifference": -0.07808103186434356,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.07808103186434356,
+            "east": -0.07688959125230443,
+            "west": -0.07309620981953224,
+            "north": -0.06921256715708723,
+            "south": -0.07843098387950576
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661431227340818560",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.03179931501493671,
+      "peakFractionOfThreshold": 0.8854511253810728,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9392977977160373,
+          "commonPsfRatio": 0.9413500311722973,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.0055042743682861325,
+                "n": 549
+              },
+              "backgroundLong": {
+                "offset": -0.007763919830322265,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9420229047663414
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.004920180638631185,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.010879936218261718,
+                "n": 538
+              },
+              "commonPsfRatio": 0.9397204941926657
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.008198118209838868,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": -0.019005775451660156,
+                "n": 540
+              },
+              "commonPsfRatio": 0.9442837677617727
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.008890326817830405,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": 0.01824808120727539,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9387705355366895
+            }
+          },
+          "nativeFractionalDifference": -0.031799315014936824,
+          "commonPsfFractionalDifference": -0.02844147713331735,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.02844147713331735,
+            "east": -0.020358428286178065,
+            "west": -0.018940289629038043,
+            "north": -0.0054821720376693195,
+            "south": -0.02709151876365723
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9467448182670857,
+          "commonPsfRatio": 0.9445511491164243,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.0055042743682861325,
+                "n": 549
+              },
+              "backgroundLong": {
+                "offset": -0.007763919830322265,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9456682656296622
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.004920180638631185,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.010879936218261718,
+                "n": 538
+              },
+              "commonPsfRatio": 0.9418254522244451
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.008198118209838868,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": -0.019005775451660156,
+                "n": 540
+              },
+              "commonPsfRatio": 0.9494482908551162
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.008890326817830405,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": 0.01824808120727539,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9402354743050753
+            }
+          },
+          "nativeFractionalDifference": -0.046765763906006175,
+          "commonPsfFractionalDifference": -0.048883223610000526,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.048883223610000526,
+            "east": -0.054789492749714896,
+            "west": -0.03931715667570734,
+            "north": -0.02729921513026523,
+            "south": -0.05869730614155022
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430471426582272",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.023464085748319263,
+      "peakFractionOfThreshold": 0.8798296253053988,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9473842023375264,
+          "commonPsfRatio": 0.9477848709680636,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.017278067270914715,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": -0.004432907104492187,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9444107573577951
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.022412347793579104,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.0065249443054199215,
+                "n": 542
+              },
+              "commonPsfRatio": 0.9519896041498265
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.008743810653686523,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": -0.0038671112060546875,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9465337042843143
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.010107088088989257,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": 0.002752838134765625,
+                "n": 539
+              },
+              "commonPsfRatio": 0.9497284669064472
+            }
+          },
+          "nativeFractionalDifference": -0.023464085748319263,
+          "commonPsfFractionalDifference": -0.021800139437632704,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.021800139437632704,
+            "east": -0.01787521938130232,
+            "west": -0.006131449622390428,
+            "north": -0.003112543267331569,
+            "south": -0.015735107411922522
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9577255792516458,
+          "commonPsfRatio": 0.9572934268092995,
+          "supportShort": 0.9999999999999998,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.017278067270914715,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": -0.004432907104492187,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9507715516101525
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.022412347793579104,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.0065249443054199215,
+                "n": 542
+              },
+              "commonPsfRatio": 0.9655114876708416
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.008743810653686523,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": -0.0038671112060546875,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9548568532409935
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.010107088088989257,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": 0.002752838134765625,
+                "n": 539
+              },
+              "commonPsfRatio": 0.9610782559931832
+            }
+          },
+          "nativeFractionalDifference": -0.03570973581175474,
+          "commonPsfFractionalDifference": -0.036052373640202084,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.036052373640202084,
+            "east": -0.04968867705611579,
+            "west": -0.015156875356083899,
+            "north": -0.021758194172692535,
+            "south": -0.03783086673708058
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661431399139490944",
+      "cohort": "bright",
+      "gaiaScreen": true,
+      "nativeOriginal": -0.06050125342583257,
+      "peakFractionOfThreshold": 0.7675293507167412,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9114526743261985,
+          "commonPsfRatio": 0.9115026079281976,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.018454949061075848,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": -0.009811134338378906,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9092256155213487
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.010842370986938476,
+                "n": 540
+              },
+              "backgroundLong": {
+                "offset": 0.008373031616210938,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9119988513618935
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.030545934041341146,
+                "n": 539
+              },
+              "backgroundLong": {
+                "offset": -0.011368637084960937,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9061749981424341
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.022765159606933594,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.022840137481689452,
+                "n": 542
+              },
+              "commonPsfRatio": 0.9108194925017611
+            }
+          },
+          "nativeFractionalDifference": -0.06050125342583246,
+          "commonPsfFractionalDifference": -0.0592467222367794,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.0592467222367794,
+            "east": -0.054465441843228324,
+            "west": -0.04788143442117099,
+            "north": -0.04561825409484077,
+            "south": -0.05605898823428501
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9167957104232023,
+          "commonPsfRatio": 0.9169629881251411,
+          "supportShort": 0.9999999999999998,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.018454949061075848,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": -0.009811134338378906,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9125560481179594
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.010842370986938476,
+                "n": 540
+              },
+              "backgroundLong": {
+                "offset": 0.008373031616210938,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9179527342836116
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.030545934041341146,
+                "n": 539
+              },
+              "backgroundLong": {
+                "offset": -0.011368637084960937,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9067262779400954
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.022765159606933594,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.022840137481689452,
+                "n": 542
+              },
+              "commonPsfRatio": 0.9157107922988547
+            }
+          },
+          "nativeFractionalDifference": -0.07692015650095674,
+          "commonPsfFractionalDifference": -0.07666315143402924,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.07666315143402924,
+            "east": -0.08788568202448033,
+            "west": -0.06366785827876131,
+            "north": -0.07106751288161373,
+            "south": -0.08324982502575784
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661431158621336192",
+      "cohort": "bright",
+      "gaiaScreen": true,
+      "nativeOriginal": -0.061164031841214106,
+      "peakFractionOfThreshold": 0.8765864521848177,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9108096812818889,
+          "commonPsfRatio": 0.9110281317552719,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.003509235382080078,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": -0.0013583374023437502,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9122552604137742
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.0018747170766194661,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": 0.0014437103271484374,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9101805034308569
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.021663904190063477,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": 0.006807174682617188,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9145310109812521
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.015617148081461588,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": -0.0051727294921875,
+                "n": 542
+              },
+              "commonPsfRatio": 0.9085993200375182
+            }
+          },
+          "nativeFractionalDifference": -0.06116403184121355,
+          "commonPsfFractionalDifference": -0.05973642463698969,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.05973642463698969,
+            "east": -0.05131481135522897,
+            "west": -0.04977977324170402,
+            "north": -0.036817717622013024,
+            "south": -0.058359896218188045
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9171002334336128,
+          "commonPsfRatio": 0.9175122803355323,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.003509235382080078,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": -0.0013583374023437502,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9198730837112924
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.0018747170766194661,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": 0.0014437103271484374,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9158853002564024
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.021663904190063477,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": 0.006807174682617188,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9243152708773652
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.015617148081461588,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": -0.0051727294921875,
+                "n": 542
+              },
+              "commonPsfRatio": 0.9128370831552252
+            }
+          },
+          "nativeFractionalDifference": -0.07661354615189453,
+          "commonPsfFractionalDifference": -0.07611004106310637,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.07611004106310637,
+            "east": -0.08057218830145929,
+            "west": -0.06577668682544557,
+            "north": -0.05304775614505508,
+            "south": -0.08612679598908313
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430574505824000",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.027946090143061597,
+      "peakFractionOfThreshold": 0.9244989297528702,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9430359954805976,
+          "commonPsfRatio": 0.9435992400532147,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.005855369567871094,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": 0.0023584556579589844,
+                "n": 540
+              },
+              "commonPsfRatio": 0.944455789350955
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.005336904525756836,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": -0.0036505699157714845,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9432258540301715
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 1.621246337890625e-05,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": 0.0014551734924316407,
+                "n": 540
+              },
+              "commonPsfRatio": 0.9432101907922524
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -3.482500712076823e-05,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.0012998199462890625,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9439415646920898
+            }
+          },
+          "nativeFractionalDifference": -0.02794609014306182,
+          "commonPsfFractionalDifference": -0.02612008977941105,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.02612008977941105,
+            "east": -0.017828389084147855,
+            "west": -0.015280725611671486,
+            "north": -0.006612861214301491,
+            "south": -0.02173244758325099
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9502044373936462,
+          "commonPsfRatio": 0.9501617842986018,
+          "supportShort": 1.0,
+          "supportLong": 0.9999999999999998,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.005855369567871094,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": 0.0023584556579589844,
+                "n": 540
+              },
+              "commonPsfRatio": 0.9518338219308378
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.005336904525756836,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": -0.0036505699157714845,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9494252112922358
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 1.621246337890625e-05,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": 0.0014551734924316407,
+                "n": 540
+              },
+              "commonPsfRatio": 0.9494128704030942
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -3.482500712076823e-05,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.0012998199462890625,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9508206733052197
+            }
+          },
+          "nativeFractionalDifference": -0.043282430982864994,
+          "commonPsfFractionalDifference": -0.04323358859238946,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.04323358859238946,
+            "east": -0.048626920935978535,
+            "west": -0.03156523392549826,
+            "north": -0.0273355030480108,
+            "south": -0.04810009235185775
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661431119927254656",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.06916080673330993,
+      "peakFractionOfThreshold": 0.7982097684374392,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9030516274388544,
+          "commonPsfRatio": 0.9039387470397146,
+          "supportShort": 1.0,
+          "supportLong": 0.9999999999999998,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.0101472536722819,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.006458969116210938,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9048034153467575
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.008699289957682292,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": -0.0028368949890136717,
+                "n": 550
+              },
+              "commonPsfRatio": 0.90234246804605
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.0026689688364664715,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": 0.0024344635009765623,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9039306709967531
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.00410305658976237,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": -0.0013772392272949218,
+                "n": 548
+              },
+              "commonPsfRatio": 0.9031972498959743
+            }
+          },
+          "nativeFractionalDifference": -0.06916080673330993,
+          "commonPsfFractionalDifference": -0.06705331199471676,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.06705331199471676,
+            "east": -0.059064237804080544,
+            "west": -0.05796261140689929,
+            "north": -0.047981975080376826,
+            "south": -0.06395841008072323
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9093732694674439,
+          "commonPsfRatio": 0.9102318276296174,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.0101472536722819,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.006458969116210938,
+                "n": 545
+              },
+              "commonPsfRatio": 0.911949248135316
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.008699289957682292,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": -0.0028368949890136717,
+                "n": 550
+              },
+              "commonPsfRatio": 0.9071223375079853
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.0026689688364664715,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": 0.0024344635009765623,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9102277210577824
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.00410305658976237,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": -0.0013772392272949218,
+                "n": 548
+              },
+              "commonPsfRatio": 0.9087851686176978
+            }
+          },
+          "nativeFractionalDifference": -0.08439347422913379,
+          "commonPsfFractionalDifference": -0.08344110059840759,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.08344110059840759,
+            "east": -0.08849218828067995,
+            "west": -0.07471510312032392,
+            "north": -0.06748031755822925,
+            "south": -0.09018330967495292
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430986822683648",
+      "cohort": "bright",
+      "gaiaScreen": true,
+      "nativeOriginal": -0.05402722126859272,
+      "peakFractionOfThreshold": 0.813063501329701,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9177334426028003,
+          "commonPsfRatio": 0.9183525224584087,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.008591969807942709,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": -0.004967765808105469,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9174489347281403
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.005654128392537434,
+                "n": 540
+              },
+              "backgroundLong": {
+                "offset": 0.004701957702636719,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9185048455907496
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.024880631764729818,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.016601581573486325,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9203042489045556
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.01587376594543457,
+                "n": 540
+              },
+              "backgroundLong": {
+                "offset": -0.009791164398193358,
+                "n": 546
+              },
+              "commonPsfRatio": 0.916876023197441
+            }
+          },
+          "nativeFractionalDifference": -0.054027221268592385,
+          "commonPsfFractionalDifference": -0.052176989807443674,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.052176989807443674,
+            "east": -0.04591373326832493,
+            "west": -0.04108923519461227,
+            "north": -0.030737354667767947,
+            "south": -0.04978221466967103
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9225447370624015,
+          "commonPsfRatio": 0.9230682715197897,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.008591969807942709,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": -0.004967765808105469,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9213274192990022
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.005654128392537434,
+                "n": 540
+              },
+              "backgroundLong": {
+                "offset": 0.004701957702636719,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9233763088744402
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.024880631764729818,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.016601581573486325,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9268850740313653
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.01587376594543457,
+                "n": 540
+              },
+              "backgroundLong": {
+                "offset": -0.009791164398193358,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9202237112274927
+            }
+          },
+          "nativeFractionalDifference": -0.07113172342906315,
+          "commonPsfFractionalDifference": -0.07051542987686688,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.07051542987686688,
+            "east": -0.0791185566966639,
+            "west": -0.05813569194518786,
+            "north": -0.050415017143960794,
+            "south": -0.07873178368315537
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430368347416576",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.029433611848618924,
+      "peakFractionOfThreshold": 0.9987892153683163,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9415928795194618,
+          "commonPsfRatio": 0.9429629954688721,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.004116376241048177,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": -0.0001850128173828125,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9420575548023161
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.0028737386067708335,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.00011993408203125,
+                "n": 539
+              },
+              "commonPsfRatio": 0.943598454405129
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.0004880110422770182,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.0036293792724609373,
+                "n": 543
+              },
+              "commonPsfRatio": 0.942185329034462
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.00203855832417806,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.003925895690917969,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9434545674910223
+            }
+          },
+          "nativeFractionalDifference": -0.029433611848618813,
+          "commonPsfFractionalDifference": -0.026776751837175095,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.026776751837175095,
+            "east": -0.020322394538452304,
+            "west": -0.014891734184753647,
+            "north": -0.007692243624670914,
+            "south": -0.02223715420677752
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9509804524464855,
+          "commonPsfRatio": 0.9508739826614754,
+          "supportShort": 1.0,
+          "supportLong": 1.0000000000000002,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.004116376241048177,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": -0.0001850128173828125,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9491176689619424
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.0028737386067708335,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": 0.00011993408203125,
+                "n": 539
+              },
+              "commonPsfRatio": 0.9521085183030642
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.0004880110422770182,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.0036293792724609373,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9493793187380115
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.00203855832417806,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.003925895690917969,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9518116272909122
+            }
+          },
+          "nativeFractionalDifference": -0.042501096771345614,
+          "commonPsfFractionalDifference": -0.04251643969930918,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.04251643969930918,
+            "east": -0.05134175912904149,
+            "west": -0.02882820128045105,
+            "north": -0.027369876411230232,
+            "south": -0.04710801357828087
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430815024033408",
+      "cohort": "bright",
+      "gaiaScreen": true,
+      "nativeOriginal": -0.04249791067258768,
+      "peakFractionOfThreshold": 0.7629889083479277,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9289185783086056,
+          "commonPsfRatio": 0.928466653797027,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.0066147327423095705,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": 0.003135242462158203,
+                "n": 548
+              },
+              "commonPsfRatio": 0.9294608925529366
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.005565754572550456,
+                "n": 539
+              },
+              "backgroundLong": {
+                "offset": -0.0028886985778808594,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9277159286285058
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.005777120590209961,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": -0.006519756317138672,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9288462910990967
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.009846035639444986,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": 0.009078655242919922,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9284887931059378
+            }
+          },
+          "nativeFractionalDifference": -0.04249791067258757,
+          "commonPsfFractionalDifference": -0.041738289878586965,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.041738289878586965,
+            "east": -0.03342209088542292,
+            "west": -0.03147294767819764,
+            "north": -0.021740892439243598,
+            "south": -0.03774715188602318
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9316100362491535,
+          "commonPsfRatio": 0.9322763472241138,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.0066147327423095705,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": 0.003135242462158203,
+                "n": 548
+              },
+              "commonPsfRatio": 0.9341821579530558
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.005565754572550456,
+                "n": 539
+              },
+              "backgroundLong": {
+                "offset": -0.0028886985778808594,
+                "n": 544
+              },
+              "commonPsfRatio": 0.930841445893547
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.005777120590209961,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": -0.006519756317138672,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9329853966442977
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.009846035639444986,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": 0.009078655242919922,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9323376655858293
+            }
+          },
+          "nativeFractionalDifference": -0.062004286575419676,
+          "commonPsfFractionalDifference": -0.06124334832909217,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.06124334832909217,
+            "east": -0.06627004048291785,
+            "west": -0.05052108666946231,
+            "north": -0.044165294383162856,
+            "south": -0.06660407931291934
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430814999846272",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.03986609251262585,
+      "peakFractionOfThreshold": 0.8154202071306567,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.931471830996791,
+          "commonPsfRatio": 0.9321430692305691,
+          "supportShort": 1.0,
+          "supportLong": 1.0000000000000002,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.0009210745493570963,
+                "n": 538
+              },
+              "backgroundLong": {
+                "offset": 0.005792884826660156,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9308007955647135
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.0017422040303548176,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": -0.005267562866210937,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9331333188294902
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.010842990875244141,
+                "n": 541
+              },
+              "backgroundLong": {
+                "offset": 0.006903915405273437,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9330188723235646
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.015044339497884114,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": -0.006704807281494141,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9301578744755625
+            }
+          },
+          "nativeFractionalDifference": -0.03986609251262585,
+          "commonPsfFractionalDifference": -0.03794389605081139,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.03794389605081139,
+            "east": -0.032028680294491796,
+            "west": -0.02581724122676987,
+            "north": -0.017346338007591888,
+            "south": -0.036017375163266196
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9373202841192975,
+          "commonPsfRatio": 0.9383694148285524,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.0009210745493570963,
+                "n": 538
+              },
+              "backgroundLong": {
+                "offset": 0.005792884826660156,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9358084064213784
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.0017422040303548176,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": -0.005267562866210937,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9402542745961986
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.010842990875244141,
+                "n": 541
+              },
+              "backgroundLong": {
+                "offset": 0.006903915405273437,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9400798423886415
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.015044339497884114,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": -0.006704807281494141,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9345466263466845
+            }
+          },
+          "nativeFractionalDifference": -0.05625489807982986,
+          "commonPsfFractionalDifference": -0.055107927474773,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.055107927474773,
+            "east": -0.06464457921333122,
+            "west": -0.040919792692504786,
+            "north": -0.03689710188631412,
+            "south": -0.06439261125875195
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661806160788438400",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.06661054228560714,
+      "peakFractionOfThreshold": 0.9144667142332058,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9055257609697114,
+          "commonPsfRatio": 0.9068598156763603,
+          "supportShort": 0.9999999999999998,
+          "supportLong": 1.0000000000000002,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.0021250089009602867,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.00138885498046875,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9067197485617072
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.0028861045837402345,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": 0.002138824462890625,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9069842933343438
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.027666155497233072,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": 0.023461074829101564,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9072825747690603
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.019449758529663085,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": -0.014353485107421874,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9060101498348777
+            }
+          },
+          "nativeFractionalDifference": -0.06661054228560759,
+          "commonPsfFractionalDifference": -0.06403850449927584,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.06403850449927584,
+            "east": -0.05707137789258354,
+            "west": -0.053116587721060204,
+            "north": -0.044451756545459964,
+            "south": -0.061043220368400375
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9108464158864704,
+          "commonPsfRatio": 0.9100976438369794,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.0021250089009602867,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.00138885498046875,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9098251161359273
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.0028861045837402345,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": 0.002138824462890625,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9103419120987041
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.027666155497233072,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": 0.023461074829101564,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9109645848726424
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.019449758529663085,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": -0.014353485107421874,
+                "n": 545
+              },
+              "commonPsfRatio": 0.908439813374981
+            }
+          },
+          "nativeFractionalDifference": -0.08291023019726707,
+          "commonPsfFractionalDifference": -0.08357621711000884,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.08357621711000884,
+            "east": -0.09061529207677899,
+            "west": -0.07143106565371993,
+            "north": -0.06672540755632606,
+            "south": -0.09052905691507662
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661419059733597440",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.0407563552314385,
+      "peakFractionOfThreshold": 0.9347473568139067,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9306081445481681,
+          "commonPsfRatio": 0.9332721869298278,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.049230003356933595,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": -0.05359451293945312,
+                "n": 548
+              },
+              "commonPsfRatio": 0.9350184501071008
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.13642473220825196,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": 0.1854962921142578,
+                "n": 541
+              },
+              "commonPsfRatio": 0.9193553125538789
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.07090972264607748,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.07066839218139648,
+                "n": 548
+              },
+              "commonPsfRatio": 0.9342845994620743
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.08963101704915365,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.12606155395507812,
+                "n": 541
+              },
+              "commonPsfRatio": 0.9232371022133449
+            }
+          },
+          "nativeFractionalDifference": -0.04075635523143806,
+          "commonPsfFractionalDifference": -0.03677854428185434,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.03677854428185434,
+            "east": -0.027642598274675967,
+            "west": -0.04020135536472258,
+            "north": -0.016013276646633212,
+            "south": -0.043189818029474636
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9307453342309375,
+          "commonPsfRatio": 0.93380910793589,
+          "supportShort": 1.0,
+          "supportLong": 1.0000000000000002,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.049230003356933595,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": -0.05359451293945312,
+                "n": 548
+              },
+              "commonPsfRatio": 0.9367461740152755
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.13642473220825196,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": 0.1854962921142578,
+                "n": 541
+              },
+              "commonPsfRatio": 0.9096377021565225
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.07090972264607748,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.07066839218139648,
+                "n": 548
+              },
+              "commonPsfRatio": 0.9355015320905635
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.08963101704915365,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.12606155395507812,
+                "n": 541
+              },
+              "commonPsfRatio": 0.916520137675369
+            }
+          },
+          "nativeFractionalDifference": -0.06287491565294845,
+          "commonPsfFractionalDifference": -0.059699933312842846,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.059699933312842846,
+            "east": -0.06370726555342943,
+            "west": -0.07214937540841426,
+            "north": -0.04158753744053134,
+            "south": -0.08243956099723038
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661794134878078080",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.028931899411418938,
+      "peakFractionOfThreshold": 0.8823809214935894,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9420796147538576,
+          "commonPsfRatio": 0.9426919345153127,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.023998308181762695,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": 0.020784454345703127,
+                "n": 542
+              },
+              "commonPsfRatio": 0.9432126367136734
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.01708520253499349,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": -0.008943290710449218,
+                "n": 545
+              },
+              "commonPsfRatio": 0.94069782486773
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.005956459045410156,
+                "n": 541
+              },
+              "backgroundLong": {
+                "offset": -0.003682518005371094,
+                "n": 545
+              },
+              "commonPsfRatio": 0.942152034535302
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.0066367467244466145,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.006791419982910156,
+                "n": 542
+              },
+              "commonPsfRatio": 0.9425431760087563
+            }
+          },
+          "nativeFractionalDifference": -0.02893189941141916,
+          "commonPsfFractionalDifference": -0.027056511300633024,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.027056511300633024,
+            "east": -0.019121185678906638,
+            "west": -0.017919965229452606,
+            "north": -0.007727309326441945,
+            "south": -0.023181688008444223
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9459585128871916,
+          "commonPsfRatio": 0.9468364759807184,
+          "supportShort": 1.0000000000000004,
+          "supportLong": 1.0000000000000002,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.023998308181762695,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": 0.020784454345703127,
+                "n": 542
+              },
+              "commonPsfRatio": 0.9478938988359484
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.01708520253499349,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": -0.008943290710449218,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9429787726380451
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.005956459045410156,
+                "n": 541
+              },
+              "backgroundLong": {
+                "offset": -0.003682518005371094,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9457863749008589
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.0066367467244466145,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.006791419982910156,
+                "n": 542
+              },
+              "commonPsfRatio": 0.9465626417891297
+            }
+          },
+          "nativeFractionalDifference": -0.0475574589791431,
+          "commonPsfFractionalDifference": -0.04658201131228845,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.04658201131228845,
+            "east": -0.052564936879199275,
+            "west": -0.03814074428253589,
+            "north": -0.03105081335540394,
+            "south": -0.05236295697052362
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661418823472772352",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.028002359906153074,
+      "peakFractionOfThreshold": 0.9486065166158569,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9429519321344009,
+          "commonPsfRatio": 0.944845753740219,
+          "supportShort": 1.0,
+          "supportLong": 0.9997181510710258,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.009604422251383464,
+                "n": 550
+              },
+              "backgroundLong": {
+                "offset": -0.012499923706054688,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9456866857025784
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.011085987091064453,
+                "n": 537
+              },
+              "backgroundLong": {
+                "offset": 0.014597072601318359,
+                "n": 542
+              },
+              "commonPsfRatio": 0.9438284594496825
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.01672919591267904,
+                "n": 540
+              },
+              "backgroundLong": {
+                "offset": 0.022255859375,
+                "n": 545
+              },
+              "commonPsfRatio": 0.943252061520568
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.0159454345703125,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": -0.01545297622680664,
+                "n": 544
+              },
+              "commonPsfRatio": 0.944940618975553
+            }
+          },
+          "nativeFractionalDifference": -0.028032740180534144,
+          "commonPsfFractionalDifference": -0.024833574714477336,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.024833574714477336,
+            "east": -0.01654833821657342,
+            "west": -0.014651610995158437,
+            "north": -0.006568763044660919,
+            "south": -0.020697063164159424
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "failure": "Aperture coverage 0.967503 is below 0.995"
+        }
+      ]
+    },
+    {
+      "sourceId": "4661794203597596544",
+      "cohort": "bright",
+      "gaiaScreen": true,
+      "nativeOriginal": -0.02892537571187237,
+      "peakFractionOfThreshold": 0.952152385894359,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9420859437068447,
+          "commonPsfRatio": 0.942748744740243,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.00709381103515625,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": -0.011833667755126953,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9441426657180667
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.015577427546183268,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": 0.008660240173339844,
+                "n": 550
+              },
+              "commonPsfRatio": 0.944395297123799
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.02346639633178711,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": -0.02517120361328125,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9435673440337176
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.028893327713012694,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": 0.026946773529052732,
+                "n": 550
+              },
+              "commonPsfRatio": 0.9428340526744439
+            }
+          },
+          "nativeFractionalDifference": -0.02892537571187226,
+          "commonPsfFractionalDifference": -0.0269978780012341,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.0269978780012341,
+            "east": -0.01815401697101915,
+            "west": -0.014059837581858692,
+            "north": -0.0062367081149068415,
+            "south": -0.022880233750637302
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9548991992401945,
+          "commonPsfRatio": 0.953863781858937,
+          "supportShort": 0.9999999999999998,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.00709381103515625,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": -0.011833667755126953,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9565249285182806
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.015577427546183268,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": 0.008660240173339844,
+                "n": 550
+              },
+              "commonPsfRatio": 0.9571609961531845
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.02346639633178711,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": -0.02517120361328125,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9553131084914706
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.028893327713012694,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": 0.026946773529052732,
+                "n": 550
+              },
+              "commonPsfRatio": 0.9541954801680751
+            }
+          },
+          "nativeFractionalDifference": -0.03855548911205642,
+          "commonPsfFractionalDifference": -0.03950585824228248,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.03950585824228248,
+            "east": -0.04393808511665487,
+            "west": -0.023674561850318132,
+            "north": -0.02129076498827609,
+            "south": -0.04472145489552737
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661793344604153216",
+      "cohort": "bright",
+      "gaiaScreen": true,
+      "nativeOriginal": -0.029781202021892716,
+      "peakFractionOfThreshold": 0.9044777410218158,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9412556656656322,
+          "commonPsfRatio": 0.9421233977244461,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.0014530181884765624,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": 0.004376602172851562,
+                "n": 549
+              },
+              "commonPsfRatio": 0.9412990086641673
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.0013320287068684894,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.0029160118103027342,
+                "n": 540
+              },
+              "commonPsfRatio": 0.9425784777060299
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.005502096811930339,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": 0.005200653076171875,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9421173347853066
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.009274959564208984,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.005572395324707031,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9412609589232331
+            }
+          },
+          "nativeFractionalDifference": -0.02978120202189305,
+          "commonPsfFractionalDifference": -0.027643292780888506,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.027643292780888506,
+            "east": -0.021111232397100665,
+            "west": -0.015956580648342822,
+            "north": -0.007763855035660461,
+            "south": -0.024510532310719202
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9497276071210661,
+          "commonPsfRatio": 0.9494182189203937,
+          "supportShort": 0.9999999999999998,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.0014530181884765624,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": 0.004376602172851562,
+                "n": 549
+              },
+              "commonPsfRatio": 0.9478297535914693
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.0013320287068684894,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.0029160118103027342,
+                "n": 540
+              },
+              "commonPsfRatio": 0.9502920791722196
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.005502096811930339,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": 0.005200653076171875,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9494313079663632
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.009274959564208984,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.005572395324707031,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9477126253220244
+            }
+          },
+          "nativeFractionalDifference": -0.04376252966612093,
+          "commonPsfFractionalDifference": -0.04398232253466261,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.04398232253466261,
+            "east": -0.052629051073653565,
+            "west": -0.030681009467810827,
+            "north": -0.02731661393900342,
+            "south": -0.05121166814236433
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661793860000230144",
+      "cohort": "bright",
+      "gaiaScreen": true,
+      "nativeOriginal": -0.04531405722540638,
+      "peakFractionOfThreshold": 0.7930639337527837,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.926186499829288,
+          "commonPsfRatio": 0.9271052652134714,
+          "supportShort": 1.0,
+          "supportLong": 0.9999999999999996,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.0002909024556477865,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": -0.0011514663696289063,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9275561956533598
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -4.885991414388021e-05,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": 0.0005907249450683594,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9269034721963971
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.013942305246988933,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": -0.007966136932373045,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9255396601930489
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.01546490987141927,
+                "n": 540
+              },
+              "backgroundLong": {
+                "offset": 0.012243423461914062,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9277717045844505
+            }
+          },
+          "nativeFractionalDifference": -0.04531405722540627,
+          "commonPsfFractionalDifference": -0.04314336624496218,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.04314336624496218,
+            "east": -0.035402849797864344,
+            "west": -0.03232114485693249,
+            "north": -0.025223429679453124,
+            "south": -0.0384903169918106
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9343499003616632,
+          "commonPsfRatio": 0.9338718009579506,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.0002909024556477865,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": -0.0011514663696289063,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9347465358069197
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -4.885991414388021e-05,
+                "n": 542
+              },
+              "backgroundLong": {
+                "offset": 0.0005907249450683594,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9334807581254512
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.013942305246988933,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": -0.007966136932373045,
+                "n": 546
+              },
+              "commonPsfRatio": 0.9307900558094152
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.01546490987141927,
+                "n": 540
+              },
+              "backgroundLong": {
+                "offset": 0.012243423461914062,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9352385448382133
+            }
+          },
+          "nativeFractionalDifference": -0.059245642193219594,
+          "commonPsfFractionalDifference": -0.05963680450811881,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.05963680450811881,
+            "east": -0.06570593582072293,
+            "west": -0.04782892967436547,
+            "north": -0.04641440028362587,
+            "south": -0.06369990740125508
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661793718243819520",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.03682048166576213,
+      "peakFractionOfThreshold": 0.9719789842381786,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9344265237640278,
+          "commonPsfRatio": 0.9350416090249279,
+          "supportShort": 0.9999999999999998,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.008692248662312826,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": -0.0029120445251464844,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9337334178831311
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.011458746592203776,
+                "n": 541
+              },
+              "backgroundLong": {
+                "offset": 0.004857807159423828,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9365185490860237
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.045523452758789065,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": 0.032036418914794924,
+                "n": 551
+              },
+              "commonPsfRatio": 0.9377275634158715
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.023319180806477866,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.011975460052490235,
+                "n": 539
+              },
+              "commonPsfRatio": 0.9325832261055906
+            }
+          },
+          "nativeFractionalDifference": -0.03682048166576224,
+          "commonPsfFractionalDifference": -0.03495234036182859,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.03495234036182859,
+            "east": -0.028978946872170952,
+            "west": -0.02228309140718232,
+            "north": -0.012387153705645804,
+            "south": -0.03350382677043584
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9492730341789807,
+          "commonPsfRatio": 0.9491998779174458,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.008692248662312826,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": -0.0029120445251464844,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9466288357198467
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.011458746592203776,
+                "n": 541
+              },
+              "backgroundLong": {
+                "offset": 0.004857807159423828,
+                "n": 543
+              },
+              "commonPsfRatio": 0.9521272795221031
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.045523452758789065,
+                "n": 545
+              },
+              "backgroundLong": {
+                "offset": 0.032036418914794924,
+                "n": 551
+              },
+              "commonPsfRatio": 0.9547320740443141
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.023319180806477866,
+                "n": 544
+              },
+              "backgroundLong": {
+                "offset": -0.011975460052490235,
+                "n": 539
+              },
+              "commonPsfRatio": 0.9443400075583446
+            }
+          },
+          "nativeFractionalDifference": -0.04422021845705715,
+          "commonPsfFractionalDifference": -0.044202181237996796,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.044202181237996796,
+            "east": -0.05382938763125866,
+            "west": -0.02880906442105957,
+            "north": -0.021886029278315955,
+            "south": -0.05458811401476982
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661793756921043200",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.0642605900238663,
+      "peakFractionOfThreshold": 0.8306847419515254,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9078055620671721,
+          "commonPsfRatio": 0.9085470117028636,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0000000000000002,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.0002746740976969401,
+                "n": 535
+              },
+              "backgroundLong": {
+                "offset": 0.0024720382690429686,
+                "n": 533
+              },
+              "commonPsfRatio": 0.9079137567699995
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -2.1139780680338543e-06,
+                "n": 537
+              },
+              "backgroundLong": {
+                "offset": -0.003096656799316406,
+                "n": 533
+              },
+              "commonPsfRatio": 0.9094287843412954
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.0012773672739664714,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.004717178344726562,
+                "n": 547
+              },
+              "commonPsfRatio": 0.9068727129829163
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.0009310404459635417,
+                "n": 526
+              },
+              "backgroundLong": {
+                "offset": -0.0037486648559570315,
+                "n": 519
+              },
+              "commonPsfRatio": 0.9098566083014972
+            }
+          },
+          "nativeFractionalDifference": -0.06426059002386653,
+          "commonPsfFractionalDifference": -0.06229716533210683,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.06229716533210683,
+            "east": -0.055829688256490484,
+            "west": -0.050564561183270684,
+            "north": -0.0448834221816139,
+            "south": -0.05705688726224045
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "failure": "Aperture coverage 0.918385 is below 0.995"
+        }
+      ]
+    },
+    {
+      "sourceId": "4661795268749521280",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.08398854869499794,
+      "peakFractionOfThreshold": 0.7593133121446023,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "failure": "Source has insufficient native detector margin"
+        },
+        {
+          "radiusArcsec": 3.5,
+          "failure": "Source has insufficient native detector margin"
+        }
+      ]
+    },
+    {
+      "sourceId": "4661795200030055168",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.07195776757216821,
+      "peakFractionOfThreshold": 0.9682385245724416,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.900338161938385,
+          "commonPsfRatio": 0.8993189884394255,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.011946678161621094,
+                "n": 549
+              },
+              "backgroundLong": {
+                "offset": -0.013675003051757813,
+                "n": 541
+              },
+              "commonPsfRatio": 0.9000467534254794
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.0171601931254069,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.01566265106201172,
+                "n": 548
+              },
+              "commonPsfRatio": 0.8992619391102551
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.006887499491373698,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": 0.0031553268432617187,
+                "n": 550
+              },
+              "commonPsfRatio": 0.9000776262082034
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.007561079661051432,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": -0.0036263275146484375,
+                "n": 539
+              },
+              "commonPsfRatio": 0.898529541959988
+            }
+          },
+          "nativeFractionalDifference": -0.07195776757216832,
+          "commonPsfFractionalDifference": -0.07182132144185926,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.07182132144185926,
+            "east": -0.06401085188012356,
+            "west": -0.06117865579905313,
+            "north": -0.05203999435908657,
+            "south": -0.06879585700406421
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.902410469995513,
+          "commonPsfRatio": 0.9041066284332928,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 0.9999999999999998,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": -0.011946678161621094,
+                "n": 549
+              },
+              "backgroundLong": {
+                "offset": -0.013675003051757813,
+                "n": 541
+              },
+              "commonPsfRatio": 0.9054125326570932
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": 0.0171601931254069,
+                "n": 546
+              },
+              "backgroundLong": {
+                "offset": 0.01566265106201172,
+                "n": 548
+              },
+              "commonPsfRatio": 0.9040409480830233
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": 0.006887499491373698,
+                "n": 548
+              },
+              "backgroundLong": {
+                "offset": 0.0031553268432617187,
+                "n": 550
+              },
+              "commonPsfRatio": 0.9055173982063354
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": -0.007561079661051432,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": -0.0036263275146484375,
+                "n": 539
+              },
+              "commonPsfRatio": 0.9026421442527637
+            }
+          },
+          "nativeFractionalDifference": -0.09140399988255155,
+          "commonPsfFractionalDifference": -0.08960887639308479,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.08960887639308479,
+            "east": -0.0950257396088593,
+            "west": -0.07785818865402905,
+            "north": -0.07230599872351506,
+            "south": -0.09633330671417795
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661792279452345728",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.052022148481149055,
+      "peakFractionOfThreshold": 0.763853754513416,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9196786596251731,
+          "commonPsfRatio": 0.9233953824534029,
+          "supportShort": 1.0,
+          "supportLong": 1.0000000000000002,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.0026831626892089844,
+                "n": 550
+              },
+              "backgroundLong": {
+                "offset": 0.0058673095703125,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9223855717234282
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.005983956654866536,
+                "n": 540
+              },
+              "backgroundLong": {
+                "offset": -0.004343833923339844,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9230450457975033
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.02954589525858561,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": -0.02122814178466797,
+                "n": 550
+              },
+              "commonPsfRatio": 0.9216128227333196
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.05168477694193522,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": 0.04544174194335938,
+                "n": 539
+              },
+              "commonPsfRatio": 0.9240794975662243
+            }
+          },
+          "nativeFractionalDifference": -0.052022148481148944,
+          "commonPsfFractionalDifference": -0.04697230138600861,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.04697230138600861,
+            "east": -0.04077995700813519,
+            "west": -0.03634930717623841,
+            "north": -0.02935916725595289,
+            "south": -0.04231678936874661
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9236633418493413,
+          "commonPsfRatio": 0.9244271537331176,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "sectorVariants": {
+            "east": {
+              "backgroundShort": {
+                "offset": 0.0026831626892089844,
+                "n": 550
+              },
+              "backgroundLong": {
+                "offset": 0.0058673095703125,
+                "n": 545
+              },
+              "commonPsfRatio": 0.9226127873524802
+            },
+            "west": {
+              "backgroundShort": {
+                "offset": -0.005983956654866536,
+                "n": 540
+              },
+              "backgroundLong": {
+                "offset": -0.004343833923339844,
+                "n": 544
+              },
+              "commonPsfRatio": 0.9237922715164129
+            },
+            "north": {
+              "backgroundShort": {
+                "offset": -0.02954589525858561,
+                "n": 547
+              },
+              "backgroundLong": {
+                "offset": -0.02122814178466797,
+                "n": 550
+              },
+              "commonPsfRatio": 0.9212156482364829
+            },
+            "south": {
+              "backgroundShort": {
+                "offset": 0.05168477694193522,
+                "n": 543
+              },
+              "backgroundLong": {
+                "offset": 0.04544174194335938,
+                "n": 539
+              },
+              "commonPsfRatio": 0.9257246246049297
+            }
+          },
+          "nativeFractionalDifference": -0.07000545121822466,
+          "commonPsfFractionalDifference": -0.06914710199812457,
+          "normalizedOnAllSectorsSupport": {
+            "whole": -0.06914710199812457,
+            "east": -0.07783381083599761,
+            "west": -0.05771140082769566,
+            "north": -0.05622329019427719,
+            "south": -0.07322462646310846
+          }
+        }
+      ]
+    }
+  ]
+}
