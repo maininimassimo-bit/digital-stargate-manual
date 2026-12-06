@@ -1,0 +1,9 @@
+# BKL-046 — Riscontro del fondo nei log della pipeline ZTF
+
+Sono disponibili i 16 log di calibrazione dei quattro quadranti e delle quattro notti già selezionate. Il verificatore abbina il nome d'ingresso a esposizione, campo, CCD e quadrante. Estrae la mediana globale dei pixel validi e la dispersione mediana delle partizioni, calcolate dopo l'applicazione della correzione di linearità. [Prodotti ZTF](https://irsa.ipac.caltech.edu/docs/program_interface/ztf_metadata.html)
+
+Il 22 giugno il fondo del quadrante M20 supera quello delle due notti di luglio di 235,77–239,18 DN. Nei tre quadranti di controllo l'aumento è 196,15–237,72 DN. Nei medesimi confronti con luglio il rapporto delle varianze dalla dispersione mediana di pipeline va da 1,33 a 1,71. Il rapporto conserva a fianco i risultati a un pixel nei ritagli quando il supporto era sufficiente. Le due misure descrivono supporti ed estimatori differenti e usano le stesse esposizioni.
+
+Tutti i confronti nello stesso CCD riportano lo stesso nome di starflat. I log riportano anche i coefficienti A e B usati nella correzione y = x / (1 + Bx + Ax²). Invertendo la formula sulle mediane di cielo nel ramo monotono, la differenza tra 22 giugno e le altre notti cambia di circa 0,09–0,15 DN. I coefficienti sono quelli stampati nei log; il risultato è una stima della correzione sulla mediana. Il nome di starflat comune non prova l'identità byte per byte della mappa. [Calibrazione strumentale ZTF, § 6.5](https://irsa.ipac.caltech.edu/data/ZTF/docs/ztf_pipelines_deliverables.pdf#page=24)
+
+Il log registra la creazione di sciunc.fits. Per la posa M20 del 22 giugno l'URL pubblico corrispondente ha restituito HTTP 404. Il confronto usa quindi i log pubblici e non le mappe di incertezza della pipeline. Il calcolo non riesegue il preprocessamento, non attribuisce l'eccesso a una causa specifica e non avvia PixInsight. La replica ha prodotto lo stesso riscontro byte per byte.
