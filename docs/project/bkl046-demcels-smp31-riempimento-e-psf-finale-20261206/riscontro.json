@@ -1,0 +1,923 @@
+{
+  "schema": "BKL046_SMP31_DQ_FILL_AND_FINAL_PSF_FACTORIAL_V1",
+  "evidence": {
+    "finalCode": "f970628dfbed8e2f5aaf740547fc128d60c4eb25dcb00c40f9e5d09ae7143f9d",
+    "finalReport": "5f4fdc21d104d3fef463d38d0ac99aed1477b8c5ec62ca6f8954fec6ad8ee86d",
+    "fillCode": "868857afce26037628c389e82d627fc4487003391d3275994ad9c6523656c501",
+    "fillReport": "4b4513ef8baab109c7d96c182b3ef93caa09e43cfc15c8e0094dec019f859565",
+    "kernelReport": "88cce486779a80e023889da2f95baf540b3d2e50056eccb7c85218edd58aded2",
+    "empiricalCode": "a779c92753f5c9d5a1e433e5ed18cb8e5024b6ce7a282683566c06447fb986d1"
+  },
+  "bothPriorReciprocalComparisonFamiliesReproduced": true,
+  "restoredApertureSumsReproduced": 51,
+  "fixedSupportForSixBranches": true,
+  "sameExposureGroundTruthAvailable": false,
+  "scientificClosure": false,
+  "summary": {
+    "legacy": {
+      "gaussian": {
+        "rmsMedian": 0.05359181825213601,
+        "shapeRmsMedian": 0.04421565750352102,
+        "absoluteFluxErrorMedian": 0.013741854977742607,
+        "absolutePixelDifferenceMedian": 0.046869278587393925,
+        "jointApertureAndPixelWithinFivePercent": 10
+      },
+      "empirical": {
+        "rmsMedian": 0.023596464159831316,
+        "shapeRmsMedian": 0.012669719161604493,
+        "absoluteFluxErrorMedian": 0.017701825369691004,
+        "absolutePixelDifferenceMedian": 0.021589858501568165,
+        "jointApertureAndPixelWithinFivePercent": 15
+      }
+    },
+    "remappedGaussian": {
+      "gaussian": {
+        "rmsMedian": 0.05320249772940807,
+        "shapeRmsMedian": 0.044556071266186686,
+        "absoluteFluxErrorMedian": 0.014188347722202455,
+        "absolutePixelDifferenceMedian": 0.047384054859941495,
+        "jointApertureAndPixelWithinFivePercent": 10
+      },
+      "empirical": {
+        "rmsMedian": 0.021729965687911607,
+        "shapeRmsMedian": 0.01293653163826102,
+        "absoluteFluxErrorMedian": 0.018137388381478492,
+        "absolutePixelDifferenceMedian": 0.02023765202722674,
+        "jointApertureAndPixelWithinFivePercent": 15
+      }
+    },
+    "remappedEmpirical": {
+      "gaussian": {
+        "rmsMedian": 0.04409245359162678,
+        "shapeRmsMedian": 0.04308647164534271,
+        "absoluteFluxErrorMedian": 0.01172666351420193,
+        "absolutePixelDifferenceMedian": 0.04203848658963046,
+        "jointApertureAndPixelWithinFivePercent": 12
+      },
+      "empirical": {
+        "rmsMedian": 0.01866048145600448,
+        "shapeRmsMedian": 0.01176005971117002,
+        "absoluteFluxErrorMedian": 0.012746635677452711,
+        "absolutePixelDifferenceMedian": 0.01721086193928184,
+        "jointApertureAndPixelWithinFivePercent": 17
+      }
+    }
+  },
+  "pairedInteractions": {
+    "scaledRmsOverReference": {
+      "median": -0.0011086849489758029,
+      "minimum": -0.008973290256202074,
+      "maximum": 0.0029378331954180333
+    },
+    "shapeOnlyRmsOverReference": {
+      "median": -0.00036927668877908236,
+      "minimum": -0.004455842793481991,
+      "maximum": 0.002095210545059593
+    },
+    "signedFluxDifferenceOverReference": {
+      "median": 3.403558434056375e-05,
+      "minimum": -0.00015684715527697346,
+      "maximum": 0.00792520816692921
+    },
+    "absolutePixelDifferenceOverReference": {
+      "median": 6.264061752952327e-06,
+      "minimum": -0.008095147416650668,
+      "maximum": 0.00692545347645614
+    }
+  },
+  "cases": [
+    {
+      "long": "c4d_190108_071321",
+      "short": "c4d_190109_050035",
+      "pixels": 293,
+      "metrics": {
+        "legacy": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.02681027595135608,
+            "shapeOnlyRmsOverReference": 0.019774545157294002,
+            "signedFluxDifferenceOverReference": 0.023024027060987384,
+            "absolutePixelDifferenceOverReference": 0.02457837914699898
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.023708097428825202,
+            "shapeOnlyRmsOverReference": 0.008882605626746616,
+            "signedFluxDifferenceOverReference": 0.02139098630722014,
+            "absolutePixelDifferenceOverReference": 0.021589858501568165
+          }
+        },
+        "remappedGaussian": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.02578081251377209,
+            "shapeOnlyRmsOverReference": 0.02039094694877121,
+            "signedFluxDifferenceOverReference": 0.021505808710156504,
+            "absolutePixelDifferenceOverReference": 0.023750070771042357
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.021729965687911607,
+            "shapeOnlyRmsOverReference": 0.009000277435849337,
+            "signedFluxDifferenceOverReference": 0.019904674857143867,
+            "absolutePixelDifferenceOverReference": 0.02008411654692975
+          }
+        },
+        "remappedEmpirical": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.022409797603618636,
+            "shapeOnlyRmsOverReference": 0.023327128124030413,
+            "signedFluxDifferenceOverReference": 0.0030402990523463735,
+            "absolutePixelDifferenceOverReference": 0.020203166179277875
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.009385660521556078,
+            "shapeOnlyRmsOverReference": 0.01003721114788265,
+            "signedFluxDifferenceOverReference": 0.001757876696044658,
+            "absolutePixelDifferenceOverReference": 0.008442064538514602
+          }
+        }
+      }
+    },
+    {
+      "long": "c4d_190108_071321",
+      "short": "c4d_190109_050240",
+      "pixels": 293,
+      "metrics": {
+        "legacy": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.02235694476788092,
+            "shapeOnlyRmsOverReference": 0.022314295348674556,
+            "signedFluxDifferenceOverReference": 0.012242104721165603,
+            "absolutePixelDifferenceOverReference": 0.020116091226621204
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.011397108537983317,
+            "shapeOnlyRmsOverReference": 0.006889763620256024,
+            "signedFluxDifferenceOverReference": 0.010660137573234918,
+            "absolutePixelDifferenceOverReference": 0.011107292375536752
+          }
+        },
+        "remappedGaussian": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.022368323698305007,
+            "shapeOnlyRmsOverReference": 0.02275018733531355,
+            "signedFluxDifferenceOverReference": 0.0112589667209686,
+            "absolutePixelDifferenceOverReference": 0.02022605129293927
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.010595046907792668,
+            "shapeOnlyRmsOverReference": 0.007430920076571512,
+            "signedFluxDifferenceOverReference": 0.009697111718274032,
+            "absolutePixelDifferenceOverReference": 0.010432952427355141
+          }
+        },
+        "remappedEmpirical": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.03209938688209614,
+            "shapeOnlyRmsOverReference": 0.026761002216142513,
+            "signedFluxDifferenceOverReference": -0.010365985446959436,
+            "absolutePixelDifferenceOverReference": 0.02426663468451479
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.02154152275294065,
+            "shapeOnlyRmsOverReference": 0.01343815028378837,
+            "signedFluxDifferenceOverReference": -0.01158049129485228,
+            "absolutePixelDifferenceOverReference": 0.014192158048795186
+          }
+        }
+      }
+    },
+    {
+      "long": "c4d_190108_071321",
+      "short": "c4d_200217_045222",
+      "pixels": 293,
+      "metrics": {
+        "legacy": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.03463552326525441,
+            "shapeOnlyRmsOverReference": 0.018164859355790142,
+            "signedFluxDifferenceOverReference": 0.03483177843145535,
+            "absolutePixelDifferenceOverReference": 0.035164605600901545
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.0339048025453423,
+            "shapeOnlyRmsOverReference": 0.0064966287981289205,
+            "signedFluxDifferenceOverReference": 0.03324520347138127,
+            "absolutePixelDifferenceOverReference": 0.03324674540502588
+          }
+        },
+        "remappedGaussian": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.03419199659766643,
+            "shapeOnlyRmsOverReference": 0.018446692499642956,
+            "signedFluxDifferenceOverReference": 0.034384799137599176,
+            "absolutePixelDifferenceOverReference": 0.03470746873359845
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.0332430260905603,
+            "shapeOnlyRmsOverReference": 0.006631919948747291,
+            "signedFluxDifferenceOverReference": 0.03280884944476914,
+            "absolutePixelDifferenceOverReference": 0.03280975380375168
+          }
+        },
+        "remappedEmpirical": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.022527445698599526,
+            "shapeOnlyRmsOverReference": 0.024271929767901677,
+            "signedFluxDifferenceOverReference": 0.01172666351420193,
+            "absolutePixelDifferenceOverReference": 0.022510495211750123
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.01340615537141495,
+            "shapeOnlyRmsOverReference": 0.013658261738339266,
+            "signedFluxDifferenceOverReference": 0.010439988673478728,
+            "absolutePixelDifferenceOverReference": 0.013589755367044841
+          }
+        }
+      }
+    },
+    {
+      "long": "c4d_190108_072715",
+      "short": "c4d_190109_050035",
+      "pixels": 293,
+      "metrics": {
+        "legacy": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.06603353467031264,
+            "shapeOnlyRmsOverReference": 0.01185344861742575,
+            "signedFluxDifferenceOverReference": 0.06063382437429499,
+            "absolutePixelDifferenceOverReference": 0.060681864915763335
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.06770367574746304,
+            "shapeOnlyRmsOverReference": 0.014167818898210761,
+            "signedFluxDifferenceOverReference": 0.05996800544608538,
+            "absolutePixelDifferenceOverReference": 0.05998107853153985
+          }
+        },
+        "remappedGaussian": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.06346200180973406,
+            "shapeOnlyRmsOverReference": 0.011372733063145598,
+            "signedFluxDifferenceOverReference": 0.05862107142911355,
+            "absolutePixelDifferenceOverReference": 0.05866449872404914
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.06499971317167338,
+            "shapeOnlyRmsOverReference": 0.013391000704980569,
+            "signedFluxDifferenceOverReference": 0.05797994294782116,
+            "absolutePixelDifferenceOverReference": 0.057992329229203284
+          }
+        },
+        "remappedEmpirical": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.02173359955580494,
+            "shapeOnlyRmsOverReference": 0.009154908865100259,
+            "signedFluxDifferenceOverReference": 0.021715923030821482,
+            "absolutePixelDifferenceOverReference": 0.021804353440719192
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.021350108728848426,
+            "shapeOnlyRmsOverReference": 0.006717333713453239,
+            "signedFluxDifferenceOverReference": 0.021460346614167403,
+            "absolutePixelDifferenceOverReference": 0.021500039924337265
+          }
+        }
+      }
+    },
+    {
+      "long": "c4d_190108_072715",
+      "short": "c4d_190109_050240",
+      "pixels": 293,
+      "metrics": {
+        "legacy": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.05482362490257297,
+            "shapeOnlyRmsOverReference": 0.015285987043764923,
+            "signedFluxDifferenceOverReference": 0.04973667945689875,
+            "absolutePixelDifferenceOverReference": 0.04974451013035564
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.05491538171598641,
+            "shapeOnlyRmsOverReference": 0.011639337038075858,
+            "signedFluxDifferenceOverReference": 0.049100196208332836,
+            "absolutePixelDifferenceOverReference": 0.04910019620833278
+          }
+        },
+        "remappedGaussian": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.05320249772940807,
+            "shapeOnlyRmsOverReference": 0.01510451741002909,
+            "signedFluxDifferenceOverReference": 0.04841957468493674,
+            "absolutePixelDifferenceOverReference": 0.048427231824914485
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.05317807654676866,
+            "shapeOnlyRmsOverReference": 0.011188441228995866,
+            "signedFluxDifferenceOverReference": 0.04779859886769744,
+            "absolutePixelDifferenceOverReference": 0.04779859886769752
+          }
+        },
+        "remappedEmpirical": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.014789851007723207,
+            "shapeOnlyRmsOverReference": 0.014686864353249172,
+            "signedFluxDifferenceOverReference": 0.0070741822551390054,
+            "absolutePixelDifferenceOverReference": 0.014586847342815545
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.009708109293731662,
+            "shapeOnlyRmsOverReference": 0.009290356537259861,
+            "signedFluxDifferenceOverReference": 0.006875311784994453,
+            "absolutePixelDifferenceOverReference": 0.009484736378772526
+          }
+        }
+      }
+    },
+    {
+      "long": "c4d_190108_072715",
+      "short": "c4d_200217_045222",
+      "pixels": 293,
+      "metrics": {
+        "legacy": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.06676270330915164,
+            "shapeOnlyRmsOverReference": 0.014486617747635286,
+            "signedFluxDifferenceOverReference": 0.06143465735835041,
+            "absolutePixelDifferenceOverReference": 0.06145047171876192
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.06741588024292572,
+            "shapeOnlyRmsOverReference": 0.011928975166716012,
+            "signedFluxDifferenceOverReference": 0.06082613714736018,
+            "absolutePixelDifferenceOverReference": 0.060826137147360175
+          }
+        },
+        "remappedGaussian": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.06574666355294613,
+            "shapeOnlyRmsOverReference": 0.014320151303299142,
+            "signedFluxDifferenceOverReference": 0.06065311737827095,
+            "absolutePixelDifferenceOverReference": 0.060668612597957444
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.06632769732461744,
+            "shapeOnlyRmsOverReference": 0.01154746520552773,
+            "signedFluxDifferenceOverReference": 0.060053842618927655,
+            "absolutePixelDifferenceOverReference": 0.06005384261892775
+          }
+        },
+        "remappedEmpirical": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.019220926560816084,
+            "shapeOnlyRmsOverReference": 0.013427973742641408,
+            "signedFluxDifferenceOverReference": 0.01620335267449069,
+            "absolutePixelDifferenceOverReference": 0.017998972302931668
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.016637787772798503,
+            "shapeOnlyRmsOverReference": 0.008570833341693323,
+            "signedFluxDifferenceOverReference": 0.015968416574735134,
+            "absolutePixelDifferenceOverReference": 0.016043351701516627
+          }
+        }
+      }
+    },
+    {
+      "long": "c4d_190109_051942",
+      "short": "c4d_190109_050035",
+      "pixels": 293,
+      "metrics": {
+        "legacy": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.03721879735353774,
+            "shapeOnlyRmsOverReference": 0.03797144378412867,
+            "signedFluxDifferenceOverReference": 0.006458267171294718,
+            "absolutePixelDifferenceOverReference": 0.034186129753260144
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.013751409948050908,
+            "shapeOnlyRmsOverReference": 0.012281308610642357,
+            "signedFluxDifferenceOverReference": 0.0024116004022796123,
+            "absolutePixelDifferenceOverReference": 0.014491188995974378
+          }
+        },
+        "remappedGaussian": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.03772192675603452,
+            "shapeOnlyRmsOverReference": 0.038515426128457556,
+            "signedFluxDifferenceOverReference": 0.005676493211909328,
+            "absolutePixelDifferenceOverReference": 0.03448885315235429
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.01247458582918985,
+            "shapeOnlyRmsOverReference": 0.011541470655276389,
+            "signedFluxDifferenceOverReference": 0.001649712542182824,
+            "absolutePixelDifferenceOverReference": 0.013449664286317274
+          }
+        },
+        "remappedEmpirical": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.038316444180259805,
+            "shapeOnlyRmsOverReference": 0.03743391968379015,
+            "signedFluxDifferenceOverReference": -0.003497403624384554,
+            "absolutePixelDifferenceOverReference": 0.03307229114074327
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.0091057306918,
+            "shapeOnlyRmsOverReference": 0.011081834519617641,
+            "signedFluxDifferenceOverReference": -0.00739583112158726,
+            "absolutePixelDifferenceOverReference": 0.010775600840596264
+          }
+        }
+      }
+    },
+    {
+      "long": "c4d_190109_051942",
+      "short": "c4d_190109_050240",
+      "pixels": 293,
+      "metrics": {
+        "legacy": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.048963121847987255,
+            "shapeOnlyRmsOverReference": 0.04421565750352102,
+            "signedFluxDifferenceOverReference": -0.013741854977742607,
+            "absolutePixelDifferenceOverReference": 0.041589637635314924
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.019845853518167762,
+            "shapeOnlyRmsOverReference": 0.015160682021769678,
+            "signedFluxDifferenceOverReference": -0.017701825369691004,
+            "absolutePixelDifferenceOverReference": 0.01988672517759869
+          }
+        },
+        "remappedGaussian": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.04952502063623043,
+            "shapeOnlyRmsOverReference": 0.044505704090501697,
+            "signedFluxDifferenceOverReference": -0.014188347722202455,
+            "absolutePixelDifferenceOverReference": 0.04182710767829882
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.020372942221166902,
+            "shapeOnlyRmsOverReference": 0.014952130381950753,
+            "signedFluxDifferenceOverReference": -0.018137388381478492,
+            "absolutePixelDifferenceOverReference": 0.02023765202722674
+          }
+        },
+        "remappedEmpirical": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.05419769511824721,
+            "shapeOnlyRmsOverReference": 0.04308647164534271,
+            "signedFluxDifferenceOverReference": -0.02454066249492326,
+            "absolutePixelDifferenceOverReference": 0.04299685817353817
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.02782730885097972,
+            "shapeOnlyRmsOverReference": 0.012821941839184644,
+            "signedFluxDifferenceOverReference": -0.028332855998922324,
+            "absolutePixelDifferenceOverReference": 0.028332855998922227
+          }
+        }
+      }
+    },
+    {
+      "long": "c4d_190109_055148",
+      "short": "c4d_190109_050035",
+      "pixels": 293,
+      "metrics": {
+        "legacy": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.05359181825213601,
+            "shapeOnlyRmsOverReference": 0.05355898245684927,
+            "signedFluxDifferenceOverReference": -8.886180394296339e-05,
+            "absolutePixelDifferenceOverReference": 0.046869278587393925
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.013168462836541252,
+            "shapeOnlyRmsOverReference": 0.011615082962071165,
+            "signedFluxDifferenceOverReference": -0.005745780373982545,
+            "absolutePixelDifferenceOverReference": 0.014120919561139707
+          }
+        },
+        "remappedGaussian": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.05444023293835859,
+            "shapeOnlyRmsOverReference": 0.05425067618446005,
+            "signedFluxDifferenceOverReference": -0.000503957732682192,
+            "absolutePixelDifferenceOverReference": 0.047384054859941495
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.01399394122122511,
+            "shapeOnlyRmsOverReference": 0.012021144234995357,
+            "signedFluxDifferenceOverReference": -0.006145278508622676,
+            "absolutePixelDifferenceOverReference": 0.014672196619384615
+          }
+        },
+        "remappedEmpirical": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.05385717744435522,
+            "shapeOnlyRmsOverReference": 0.052578950425711736,
+            "signedFluxDifferenceOverReference": -0.003283187090011075,
+            "absolutePixelDifferenceOverReference": 0.04579991941323977
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.01247603561134716,
+            "shapeOnlyRmsOverReference": 0.009133368270354696,
+            "signedFluxDifferenceOverReference": -0.008890141815429797,
+            "absolutePixelDifferenceOverReference": 0.013467531151003694
+          }
+        }
+      }
+    },
+    {
+      "long": "c4d_190109_055148",
+      "short": "c4d_190109_050240",
+      "pixels": 293,
+      "metrics": {
+        "legacy": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.06829790801386396,
+            "shapeOnlyRmsOverReference": 0.056585862246594565,
+            "signedFluxDifferenceOverReference": -0.022905394670343693,
+            "absolutePixelDifferenceOverReference": 0.05010755610478475
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.03292577485464111,
+            "shapeOnlyRmsOverReference": 0.012669719161604493,
+            "signedFluxDifferenceOverReference": -0.028457057847087186,
+            "absolutePixelDifferenceOverReference": 0.030271279738384085
+          }
+        },
+        "remappedGaussian": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.0687918264169011,
+            "shapeOnlyRmsOverReference": 0.0569313859377353,
+            "signedFluxDifferenceOverReference": -0.02311837341478884,
+            "absolutePixelDifferenceOverReference": 0.05042149432186536
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.03348511951782952,
+            "shapeOnlyRmsOverReference": 0.01293653163826102,
+            "signedFluxDifferenceOverReference": -0.028662584155545123,
+            "absolutePixelDifferenceOverReference": 0.030526349660343365
+          }
+        },
+        "remappedEmpirical": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.07098704417667853,
+            "shapeOnlyRmsOverReference": 0.05669288790411131,
+            "signedFluxDifferenceOverReference": -0.026821531554130473,
+            "absolutePixelDifferenceOverReference": 0.051022141515862984
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.03674395033824392,
+            "shapeOnlyRmsOverReference": 0.012668225331121448,
+            "signedFluxDifferenceOverReference": -0.032289069317101515,
+            "absolutePixelDifferenceOverReference": 0.03377934611025381
+          }
+        }
+      }
+    },
+    {
+      "long": "c4d_190109_063328",
+      "short": "c4d_190109_050035",
+      "pixels": 293,
+      "metrics": {
+        "legacy": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.06188829897458738,
+            "shapeOnlyRmsOverReference": 0.05958806467332975,
+            "signedFluxDifferenceOverReference": -0.005867453130217526,
+            "absolutePixelDifferenceOverReference": 0.05189250044260732
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.01987066800834883,
+            "shapeOnlyRmsOverReference": 0.014735425548978394,
+            "signedFluxDifferenceOverReference": -0.011569992481183622,
+            "absolutePixelDifferenceOverReference": 0.01892999845010307
+          }
+        },
+        "remappedGaussian": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.0626233017243559,
+            "shapeOnlyRmsOverReference": 0.060178374525030214,
+            "signedFluxDifferenceOverReference": -0.00616607094755095,
+            "absolutePixelDifferenceOverReference": 0.05235174822165676
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.020713584200993417,
+            "shapeOnlyRmsOverReference": 0.015182392023788968,
+            "signedFluxDifferenceOverReference": -0.011855047693218546,
+            "absolutePixelDifferenceOverReference": 0.019363912920369784
+          }
+        },
+        "remappedEmpirical": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.06224061414621713,
+            "shapeOnlyRmsOverReference": 0.05941002100438717,
+            "signedFluxDifferenceOverReference": -0.00706789996444579,
+            "absolutePixelDifferenceOverReference": 0.051576320112612935
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.01866048145600448,
+            "shapeOnlyRmsOverReference": 0.01176005971117002,
+            "signedFluxDifferenceOverReference": -0.012746635677452711,
+            "absolutePixelDifferenceOverReference": 0.01721086193928184
+          }
+        }
+      }
+    },
+    {
+      "long": "c4d_190109_063328",
+      "short": "c4d_190109_050240",
+      "pixels": 293,
+      "metrics": {
+        "legacy": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.0677073498815493,
+            "shapeOnlyRmsOverReference": 0.06129261187551921,
+            "signedFluxDifferenceOverReference": -0.014306953815211298,
+            "absolutePixelDifferenceOverReference": 0.05292357969876658
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.026391407187603903,
+            "shapeOnlyRmsOverReference": 0.012881539801781392,
+            "signedFluxDifferenceOverReference": -0.0200320030582698,
+            "absolutePixelDifferenceOverReference": 0.02224820543490294
+          }
+        },
+        "remappedGaussian": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.06810715756814156,
+            "shapeOnlyRmsOverReference": 0.06160014372119625,
+            "signedFluxDifferenceOverReference": -0.014457234895379534,
+            "absolutePixelDifferenceOverReference": 0.05316972532259181
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.026878408448409028,
+            "shapeOnlyRmsOverReference": 0.01318359702092841,
+            "signedFluxDifferenceOverReference": -0.02017533909055569,
+            "absolutePixelDifferenceOverReference": 0.022425603840131935
+          }
+        },
+        "remappedEmpirical": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.06754785239700338,
+            "shapeOnlyRmsOverReference": 0.06118219219186116,
+            "signedFluxDifferenceOverReference": -0.014290479005651613,
+            "absolutePixelDifferenceOverReference": 0.05294314469665186
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.025916342993548478,
+            "shapeOnlyRmsOverReference": 0.012396368802814238,
+            "signedFluxDifferenceOverReference": -0.020022653451659544,
+            "absolutePixelDifferenceOverReference": 0.022205287275944938
+          }
+        }
+      }
+    },
+    {
+      "long": "c4d_190109_064720",
+      "short": "c4d_190109_050035",
+      "pixels": 293,
+      "metrics": {
+        "legacy": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.046402170947132525,
+            "shapeOnlyRmsOverReference": 0.046500929706194086,
+            "signedFluxDifferenceOverReference": -0.0006184003104299229,
+            "absolutePixelDifferenceOverReference": 0.045893476243996395
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.016430788024377765,
+            "shapeOnlyRmsOverReference": 0.017051831513433896,
+            "signedFluxDifferenceOverReference": -0.001970710783920304,
+            "absolutePixelDifferenceOverReference": 0.018318079748121944
+          }
+        },
+        "remappedGaussian": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.046127654812877054,
+            "shapeOnlyRmsOverReference": 0.046294816843583185,
+            "signedFluxDifferenceOverReference": -0.001190516016523424,
+            "absolutePixelDifferenceOverReference": 0.04563326499004678
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.016204198019176864,
+            "shapeOnlyRmsOverReference": 0.016847684690299375,
+            "signedFluxDifferenceOverReference": -0.0025240725230054606,
+            "absolutePixelDifferenceOverReference": 0.018151527484565003
+          }
+        },
+        "remappedEmpirical": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.04409245359162678,
+            "shapeOnlyRmsOverReference": 0.04473935443070408,
+            "signedFluxDifferenceOverReference": -0.007591687721636764,
+            "absolutePixelDifferenceOverReference": 0.04383423534473807
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.014479048008036982,
+            "shapeOnlyRmsOverReference": 0.015556258784781788,
+            "signedFluxDifferenceOverReference": -0.00885866110511091,
+            "absolutePixelDifferenceOverReference": 0.01694797444121113
+          }
+        }
+      }
+    },
+    {
+      "long": "c4d_190109_071505",
+      "short": "c4d_190109_050035",
+      "pixels": 293,
+      "metrics": {
+        "legacy": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.04521511422290348,
+            "shapeOnlyRmsOverReference": 0.045701664882872646,
+            "signedFluxDifferenceOverReference": 0.0025614532173081628,
+            "absolutePixelDifferenceOverReference": 0.042463305553492176
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.020382570418965344,
+            "shapeOnlyRmsOverReference": 0.020721269125365697,
+            "signedFluxDifferenceOverReference": -0.0019156134921828327,
+            "absolutePixelDifferenceOverReference": 0.02220451941543089
+          }
+        },
+        "remappedGaussian": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.0458866994371589,
+            "shapeOnlyRmsOverReference": 0.04625403061290148,
+            "signedFluxDifferenceOverReference": 0.0017672626438343109,
+            "absolutePixelDifferenceOverReference": 0.0427489777876429
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.020183522874765363,
+            "shapeOnlyRmsOverReference": 0.02051399823389888,
+            "signedFluxDifferenceOverReference": -0.002689911353246255,
+            "absolutePixelDifferenceOverReference": 0.021956617707026244
+          }
+        },
+        "remappedEmpirical": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.043472364972508094,
+            "shapeOnlyRmsOverReference": 0.04290499253986435,
+            "signedFluxDifferenceOverReference": -0.002428488355421643,
+            "absolutePixelDifferenceOverReference": 0.039360710831439334
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.015986694821679,
+            "shapeOnlyRmsOverReference": 0.01706259576287921,
+            "signedFluxDifferenceOverReference": -0.006874820913282398,
+            "absolutePixelDifferenceOverReference": 0.018097715603405305
+          }
+        }
+      }
+    },
+    {
+      "long": "c4d_190109_071505",
+      "short": "c4d_190109_050240",
+      "pixels": 293,
+      "metrics": {
+        "legacy": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.04861256476595688,
+            "shapeOnlyRmsOverReference": 0.0442137764005828,
+            "signedFluxDifferenceOverReference": -0.013039407059774799,
+            "absolutePixelDifferenceOverReference": 0.04052375361201476
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.015256287523372297,
+            "shapeOnlyRmsOverReference": 0.010745844294098415,
+            "signedFluxDifferenceOverReference": -0.017524185011377313,
+            "absolutePixelDifferenceOverReference": 0.017879087067877122
+          }
+        },
+        "remappedGaussian": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.04920319644021879,
+            "shapeOnlyRmsOverReference": 0.044556071266186686,
+            "signedFluxDifferenceOverReference": -0.013462198536952852,
+            "absolutePixelDifferenceOverReference": 0.04084714442200249
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.015869129171825227,
+            "shapeOnlyRmsOverReference": 0.01043065960552635,
+            "signedFluxDifferenceOverReference": -0.017936045314369098,
+            "absolutePixelDifferenceOverReference": 0.01826099323091736
+          }
+        },
+        "remappedEmpirical": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.051278003309954356,
+            "shapeOnlyRmsOverReference": 0.04328585220678042,
+            "signedFluxDifferenceOverReference": -0.020161928795279005,
+            "absolutePixelDifferenceOverReference": 0.04203848658963046
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.020881769236978827,
+            "shapeOnlyRmsOverReference": 0.011255651091179675,
+            "signedFluxDifferenceOverReference": -0.024566293106099257,
+            "absolutePixelDifferenceOverReference": 0.024566293106099285
+          }
+        }
+      }
+    },
+    {
+      "long": "c4d_190109_072858",
+      "short": "c4d_190109_050035",
+      "pixels": 293,
+      "metrics": {
+        "legacy": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.06862708950755056,
+            "shapeOnlyRmsOverReference": 0.06254157000730919,
+            "signedFluxDifferenceOverReference": -0.013827376639128475,
+            "absolutePixelDifferenceOverReference": 0.05394861454885722
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.026218552930651017,
+            "shapeOnlyRmsOverReference": 0.013346912979715351,
+            "signedFluxDifferenceOverReference": -0.019060349421841094,
+            "absolutePixelDifferenceOverReference": 0.02166762266264294
+          }
+        },
+        "remappedGaussian": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.06956133623194123,
+            "shapeOnlyRmsOverReference": 0.06321301772392958,
+            "signedFluxDifferenceOverReference": -0.01427430832864185,
+            "absolutePixelDifferenceOverReference": 0.054532731672093944
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.027462491058845462,
+            "shapeOnlyRmsOverReference": 0.014168728436991445,
+            "signedFluxDifferenceOverReference": -0.019491487650554085,
+            "absolutePixelDifferenceOverReference": 0.02228807485649704
+          }
+        },
+        "remappedEmpirical": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.06693867472286245,
+            "shapeOnlyRmsOverReference": 0.06079107639945631,
+            "signedFluxDifferenceOverReference": -0.014046189151059374,
+            "absolutePixelDifferenceOverReference": 0.052354573898309206
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.02373114460079088,
+            "shapeOnlyRmsOverReference": 0.009991146760209131,
+            "signedFluxDifferenceOverReference": -0.019297404057312173,
+            "absolutePixelDifferenceOverReference": 0.02057588448517678
+          }
+        }
+      }
+    },
+    {
+      "long": "c4d_190109_072858",
+      "short": "c4d_190109_050240",
+      "pixels": 293,
+      "metrics": {
+        "legacy": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.06765874816837503,
+            "shapeOnlyRmsOverReference": 0.0630685956258631,
+            "signedFluxDifferenceOverReference": -0.010997352019165185,
+            "absolutePixelDifferenceOverReference": 0.05446428609539221
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.023596464159831316,
+            "shapeOnlyRmsOverReference": 0.0134079351130648,
+            "signedFluxDifferenceOverReference": -0.01628825547815438,
+            "absolutePixelDifferenceOverReference": 0.01831341854004071
+          }
+        },
+        "remappedGaussian": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.0681508649945993,
+            "shapeOnlyRmsOverReference": 0.06342872107958672,
+            "signedFluxDifferenceOverReference": -0.011238112797865685,
+            "absolutePixelDifferenceOverReference": 0.05476069422308165
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.02425334816857534,
+            "shapeOnlyRmsOverReference": 0.013805971917139476,
+            "signedFluxDifferenceOverReference": -0.01652083960034456,
+            "absolutePixelDifferenceOverReference": 0.018650577130522736
+          }
+        },
+        "remappedEmpirical": {
+          "gaussian": {
+            "scaledRmsOverReference": 0.06656546580178332,
+            "shapeOnlyRmsOverReference": 0.06163784618124719,
+            "signedFluxDifferenceOverReference": -0.011732731498432014,
+            "absolutePixelDifferenceOverReference": 0.05332070088854888
+          },
+          "empirical": {
+            "scaledRmsOverReference": 0.022840463401814847,
+            "shapeOnlyRmsOverReference": 0.012285458424640268,
+            "signedFluxDifferenceOverReference": -0.017017884667386518,
+            "absolutePixelDifferenceOverReference": 0.018726490557875917
+          }
+        }
+      }
+    }
+  ]
+}
