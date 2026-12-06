@@ -1,0 +1,1728 @@
+{
+  "schema": "BKL046_SMP31_REAL_SATURATION_SPATIAL_RESIDUALS_V1",
+  "evidenceSha256": "d3770944b4311f9144d6de31fbc603e53f7bfb417aadad129ee73ea9a724c1a7",
+  "implementationSha256": "619e86929c7d6b487ecbb646e101954207f4de3ed7b55790a677ec71adc3bd9c",
+  "proxy": "c4d_190108_080340",
+  "totalChecksAgainstPinnedPhotometry": 51,
+  "pixelWiseCovarianceModeled": false,
+  "sameExposureTruthAvailable": false,
+  "certifiedSpatialResolutionOrDeconvolution": false,
+  "scientificClosure": false,
+  "summary": {
+    "1.5": {
+      "withinFivePercentIntegrated": 0,
+      "withinIntegratedWithMoreThanFivePercentAbsoluteResidual": 0,
+      "withinIntegratedWithMoreThanFivePercentInAtLeastOneQuadrant": 0,
+      "maxAbsoluteResidualWithinIntegrated": null,
+      "centroidOffsetRangeArcsec": [
+        0.0011128933319454889,
+        0.022864198995763873
+      ]
+    },
+    "2.5": {
+      "withinFivePercentIntegrated": 14,
+      "withinIntegratedWithMoreThanFivePercentAbsoluteResidual": 14,
+      "withinIntegratedWithMoreThanFivePercentInAtLeastOneQuadrant": 8,
+      "maxAbsoluteResidualWithinIntegrated": 0.14671046097059415,
+      "centroidOffsetRangeArcsec": [
+        0.0063021430485159765,
+        0.04998127986488918
+      ]
+    },
+    "3.5": {
+      "withinFivePercentIntegrated": 15,
+      "withinIntegratedWithMoreThanFivePercentAbsoluteResidual": 15,
+      "withinIntegratedWithMoreThanFivePercentInAtLeastOneQuadrant": 11,
+      "maxAbsoluteResidualWithinIntegrated": 0.17217399323110355,
+      "centroidOffsetRangeArcsec": [
+        0.012081031110868416,
+        0.07276323715767902
+      ]
+    }
+  },
+  "cases": [
+    {
+      "long": "c4d_190108_071321",
+      "short": "c4d_190109_050035",
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.06905698937769161,
+          "summedAbsolutePixelDifference": 0.0812517529750833,
+          "positiveResidualFlux": 0.07515437117638747,
+          "negativeResidualFluxMagnitude": 0.006097381798695848,
+          "centroidOffsetEastNorthArcsec": [
+            -0.005110638151700826,
+            0.011730905874750883
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.012795810836359094,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.27187376471694735,
+              "signedDifferenceRelativeToRegion": 0.07682501195019296
+            },
+            "NW": {
+              "referenceShare": 0.26589663643860273,
+              "signedDifferenceRelativeToRegion": 0.08903568576843367
+            },
+            "SE": {
+              "referenceShare": 0.2342366319512737,
+              "signedDifferenceRelativeToRegion": 0.05837882698260304
+            },
+            "SW": {
+              "referenceShare": 0.22799296689317589,
+              "signedDifferenceRelativeToRegion": 0.047464336831655726
+            }
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.0302052794166224,
+          "summedAbsolutePixelDifference": 0.09191815039156331,
+          "positiveResidualFlux": 0.06106171490409286,
+          "negativeResidualFluxMagnitude": 0.030856435487470458,
+          "centroidOffsetEastNorthArcsec": [
+            -0.016702585430267897,
+            0.01535326811091349
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.022686983090331566,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.27287400444567017,
+              "signedDifferenceRelativeToRegion": 0.03617161009639955
+            },
+            "NW": {
+              "referenceShare": 0.2692627253526688,
+              "signedDifferenceRelativeToRegion": 0.05817581829947866
+            },
+            "SE": {
+              "referenceShare": 0.232115111939472,
+              "signedDifferenceRelativeToRegion": 0.011362763826042913
+            },
+            "SW": {
+              "referenceShare": 0.2257481582621892,
+              "signedDifferenceRelativeToRegion": 0.009005339204788954
+            }
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.016819529968053387,
+          "summedAbsolutePixelDifference": 0.0989516520968554,
+          "positiveResidualFlux": 0.057885591032454387,
+          "negativeResidualFluxMagnitude": 0.041066061064401,
+          "centroidOffsetEastNorthArcsec": [
+            -0.029452549493830506,
+            0.016843285461907123
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.03392858583610327,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.27224949793832426,
+              "signedDifferenceRelativeToRegion": 0.021206966035756163
+            },
+            "NW": {
+              "referenceShare": 0.2712081791476858,
+              "signedDifferenceRelativeToRegion": 0.04848042784503735
+            },
+            "SE": {
+              "referenceShare": 0.23207057430485498,
+              "signedDifferenceRelativeToRegion": -0.0087577850674271
+            },
+            "SW": {
+              "referenceShare": 0.22447174860913502,
+              "signedDifferenceRelativeToRegion": -0.00031148791919969286
+            }
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190108_071321",
+      "short": "c4d_190109_050240",
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.05652614318646109,
+          "summedAbsolutePixelDifference": 0.06612251253661916,
+          "positiveResidualFlux": 0.06132432786154012,
+          "negativeResidualFluxMagnitude": 0.004798184675079032,
+          "centroidOffsetEastNorthArcsec": [
+            -0.0027077777516905377,
+            0.001181893145101115
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.002954476562605848,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.27187376471694735,
+              "signedDifferenceRelativeToRegion": 0.0590946302463776
+            },
+            "NW": {
+              "referenceShare": 0.26589663643860273,
+              "signedDifferenceRelativeToRegion": 0.054244744945888025
+            },
+            "SE": {
+              "referenceShare": 0.2342366319512737,
+              "signedDifferenceRelativeToRegion": 0.06445773691954418
+            },
+            "SW": {
+              "referenceShare": 0.22799296689317589,
+              "signedDifferenceRelativeToRegion": 0.04797518673955638
+            }
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.019749107982761215,
+          "summedAbsolutePixelDifference": 0.07961798068874901,
+          "positiveResidualFlux": 0.049683544335755114,
+          "negativeResidualFluxMagnitude": 0.029934436352993896,
+          "centroidOffsetEastNorthArcsec": [
+            -0.014751888172818972,
+            0.005178495492930479
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.01563441780923286,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.27287400444567017,
+              "signedDifferenceRelativeToRegion": 0.021449843725219832
+            },
+            "NW": {
+              "referenceShare": 0.2692627253526688,
+              "signedDifferenceRelativeToRegion": 0.02747025507514139
+            },
+            "SE": {
+              "referenceShare": 0.232115111939472,
+              "signedDifferenceRelativeToRegion": 0.016845239354505607
+            },
+            "SW": {
+              "referenceShare": 0.2257481582621892,
+              "signedDifferenceRelativeToRegion": 0.011469652220310073
+            }
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.0069072150428034634,
+          "summedAbsolutePixelDifference": 0.08729161953962347,
+          "positiveResidualFlux": 0.04709941729121346,
+          "negativeResidualFluxMagnitude": 0.04019220224841,
+          "centroidOffsetEastNorthArcsec": [
+            -0.02767032833448898,
+            0.007187838482664549
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.028588670696471655,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.27224949793832426,
+              "signedDifferenceRelativeToRegion": 0.007219130143344739
+            },
+            "NW": {
+              "referenceShare": 0.2712081791476858,
+              "signedDifferenceRelativeToRegion": 0.019580579622531746
+            },
+            "SE": {
+              "referenceShare": 0.23207057430485498,
+              "signedDifferenceRelativeToRegion": -0.00355958170083054
+            },
+            "SW": {
+              "referenceShare": 0.22447174860913502,
+              "signedDifferenceRelativeToRegion": 0.002037990580439098
+            }
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190108_071321",
+      "short": "c4d_200217_045222",
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.08094161431092955,
+          "summedAbsolutePixelDifference": 0.08758627643598876,
+          "positiveResidualFlux": 0.08426394537345915,
+          "negativeResidualFluxMagnitude": 0.003322331062529608,
+          "centroidOffsetEastNorthArcsec": [
+            -0.010395878212681058,
+            -0.0012538446376027662
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.010471218180715265,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.27187376471694735,
+              "signedDifferenceRelativeToRegion": 0.06944469257659505
+            },
+            "NW": {
+              "referenceShare": 0.26589663643860273,
+              "signedDifferenceRelativeToRegion": 0.08274908458166419
+            },
+            "SE": {
+              "referenceShare": 0.2342366319512737,
+              "signedDifferenceRelativeToRegion": 0.0767285784860536
+            },
+            "SW": {
+              "referenceShare": 0.22799296689317589,
+              "signedDifferenceRelativeToRegion": 0.09687174803619154
+            }
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.042220068324369066,
+          "summedAbsolutePixelDifference": 0.09493436948715982,
+          "positiveResidualFlux": 0.06857721890576446,
+          "negativeResidualFluxMagnitude": 0.02635715058139538,
+          "centroidOffsetEastNorthArcsec": [
+            -0.021547212086362247,
+            0.0030970786124439043
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.02176865279768899,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.27287400444567017,
+              "signedDifferenceRelativeToRegion": 0.0334794246273907
+            },
+            "NW": {
+              "referenceShare": 0.2692627253526688,
+              "signedDifferenceRelativeToRegion": 0.052550171144942155
+            },
+            "SE": {
+              "referenceShare": 0.232115111939472,
+              "signedDifferenceRelativeToRegion": 0.02811655927811511
+            },
+            "SW": {
+              "referenceShare": 0.2257481582621892,
+              "signedDifferenceRelativeToRegion": 0.05496533460492675
+            }
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.02820954721020235,
+          "summedAbsolutePixelDifference": 0.10181059191298752,
+          "positiveResidualFlux": 0.06501006956159495,
+          "negativeResidualFluxMagnitude": 0.036800522351392584,
+          "centroidOffsetEastNorthArcsec": [
+            -0.03400610282093502,
+            0.004939234846325288
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.03436293162602921,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.27224949793832426,
+              "signedDifferenceRelativeToRegion": 0.018649084831353677
+            },
+            "NW": {
+              "referenceShare": 0.2712081791476858,
+              "signedDifferenceRelativeToRegion": 0.04318664806594292
+            },
+            "SE": {
+              "referenceShare": 0.23207057430485498,
+              "signedDifferenceRelativeToRegion": 0.007127389660030426
+            },
+            "SW": {
+              "referenceShare": 0.22447174860913502,
+              "signedDifferenceRelativeToRegion": 0.04350531276747767
+            }
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190108_072715",
+      "short": "c4d_190109_050035",
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.08883600257903193,
+          "summedAbsolutePixelDifference": 0.09512340200796895,
+          "positiveResidualFlux": 0.09197970229350046,
+          "negativeResidualFluxMagnitude": 0.0031436997144685093,
+          "centroidOffsetEastNorthArcsec": [
+            -0.0008473376583911646,
+            0.01445584246566349
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.014480654767634223,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.23045107807563286,
+              "signedDifferenceRelativeToRegion": 0.10210883337153676
+            },
+            "NW": {
+              "referenceShare": 0.29081142844062235,
+              "signedDifferenceRelativeToRegion": 0.10901994863496546
+            },
+            "SE": {
+              "referenceShare": 0.24151386147130094,
+              "signedDifferenceRelativeToRegion": 0.0813230109122997
+            },
+            "SW": {
+              "referenceShare": 0.23722363201244367,
+              "signedDifferenceRelativeToRegion": 0.058847553871968494
+            }
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 0.9999999999999998,
+          "signedFluxDifference": 0.06152808410930745,
+          "summedAbsolutePixelDifference": 0.08945542034304493,
+          "positiveResidualFlux": 0.07549175222617618,
+          "negativeResidualFluxMagnitude": 0.013963668116868735,
+          "centroidOffsetEastNorthArcsec": [
+            -0.0026049556857413725,
+            0.020883757355330768
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.021045596104672548,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.234635943134535,
+              "signedDifferenceRelativeToRegion": 0.07553212360716438
+            },
+            "NW": {
+              "referenceShare": 0.29691904688461856,
+              "signedDifferenceRelativeToRegion": 0.0844041464240756
+            },
+            "SE": {
+              "referenceShare": 0.23183987893531682,
+              "signedDifferenceRelativeToRegion": 0.04999636497707214
+            },
+            "SW": {
+              "referenceShare": 0.23660513104552933,
+              "signedDifferenceRelativeToRegion": 0.030232578242663132
+            }
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 0.9999999999999998,
+          "signedFluxDifference": 0.053760763890241064,
+          "summedAbsolutePixelDifference": 0.09014350634055573,
+          "positiveResidualFlux": 0.0719521351153984,
+          "negativeResidualFluxMagnitude": 0.018191371225157342,
+          "centroidOffsetEastNorthArcsec": [
+            -0.008362987993412938,
+            0.024120961928017576
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.025529597970019864,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.23596329616579118,
+              "signedDifferenceRelativeToRegion": 0.06640691625789835
+            },
+            "NW": {
+              "referenceShare": 0.2980230220357043,
+              "signedDifferenceRelativeToRegion": 0.07904267596270466
+            },
+            "SE": {
+              "referenceShare": 0.23047389414013258,
+              "signedDifferenceRelativeToRegion": 0.03806848613787249
+            },
+            "SW": {
+              "referenceShare": 0.235539787658372,
+              "signedDifferenceRelativeToRegion": 0.024458031887877717
+            }
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190108_072715",
+      "short": "c4d_190109_050240",
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.07679271030624898,
+          "summedAbsolutePixelDifference": 0.07997696575826074,
+          "positiveResidualFlux": 0.07838483803225484,
+          "negativeResidualFluxMagnitude": 0.0015921277260058768,
+          "centroidOffsetEastNorthArcsec": [
+            0.0005263492306447765,
+            -0.0009805549733127583
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.0011128933319454889,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.23045107807563286,
+              "signedDifferenceRelativeToRegion": 0.07757284223720448
+            },
+            "NW": {
+              "referenceShare": 0.29081142844062235,
+              "signedDifferenceRelativeToRegion": 0.06859330973249197
+            },
+            "SE": {
+              "referenceShare": 0.24151386147130094,
+              "signedDifferenceRelativeToRegion": 0.08944407260779166
+            },
+            "SW": {
+              "referenceShare": 0.23722363201244367,
+              "signedDifferenceRelativeToRegion": 0.07320629605898643
+            }
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 0.9999999999999998,
+          "signedFluxDifference": 0.05085680699809298,
+          "summedAbsolutePixelDifference": 0.07688047817797158,
+          "positiveResidualFlux": 0.06386864258803228,
+          "negativeResidualFluxMagnitude": 0.013011835589939305,
+          "centroidOffsetEastNorthArcsec": [
+            -0.0003349722478666467,
+            0.006293234509941403
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.0063021430485159765,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.234635943134535,
+              "signedDifferenceRelativeToRegion": 0.05647245357595085
+            },
+            "NW": {
+              "referenceShare": 0.29691904688461856,
+              "signedDifferenceRelativeToRegion": 0.04747508746977591
+            },
+            "SE": {
+              "referenceShare": 0.23183987893531682,
+              "signedDifferenceRelativeToRegion": 0.057532076354910894
+            },
+            "SW": {
+              "referenceShare": 0.23660513104552933,
+              "signedDifferenceRelativeToRegion": 0.04299083543928495
+            }
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 0.9999999999999998,
+          "signedFluxDifference": 0.04365239457160039,
+          "summedAbsolutePixelDifference": 0.078232338989748,
+          "positiveResidualFlux": 0.060942366780674204,
+          "negativeResidualFluxMagnitude": 0.017289972209073808,
+          "centroidOffsetEastNorthArcsec": [
+            -0.0062565835803332775,
+            0.010334721796162419
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.012081031110868416,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.23596329616579118,
+              "signedDifferenceRelativeToRegion": 0.04845465236754064
+            },
+            "NW": {
+              "referenceShare": 0.2980230220357043,
+              "signedDifferenceRelativeToRegion": 0.04419121704437923
+            },
+            "SE": {
+              "referenceShare": 0.23047389414013258,
+              "signedDifferenceRelativeToRegion": 0.04524882343782279
+            },
+            "SW": {
+              "referenceShare": 0.235539787658372,
+              "signedDifferenceRelativeToRegion": 0.036597649068592995
+            }
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190108_072715",
+      "short": "c4d_200217_045222",
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.08942560020253694,
+          "summedAbsolutePixelDifference": 0.09139719607349107,
+          "positiveResidualFlux": 0.09041139813801402,
+          "negativeResidualFluxMagnitude": 0.000985797935477063,
+          "centroidOffsetEastNorthArcsec": [
+            -0.005466002809863993,
+            -0.0012010598350396806
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.005596403438350975,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.23045107807563286,
+              "signedDifferenceRelativeToRegion": 0.08386663994637496
+            },
+            "NW": {
+              "referenceShare": 0.29081142844062235,
+              "signedDifferenceRelativeToRegion": 0.08250665311199555
+            },
+            "SE": {
+              "referenceShare": 0.24151386147130094,
+              "signedDifferenceRelativeToRegion": 0.08753501522778637
+            },
+            "SW": {
+              "referenceShare": 0.23722363201244367,
+              "signedDifferenceRelativeToRegion": 0.10523254033155625
+            }
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 0.9999999999999998,
+          "signedFluxDifference": 0.06244628790325067,
+          "summedAbsolutePixelDifference": 0.08532567683153042,
+          "positiveResidualFlux": 0.07388598236739055,
+          "negativeResidualFluxMagnitude": 0.011439694464139876,
+          "centroidOffsetEastNorthArcsec": [
+            -0.005825552865217867,
+            0.006602073416554374
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.008804796396454722,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.234635943134535,
+              "signedDifferenceRelativeToRegion": 0.06334548335545184
+            },
+            "NW": {
+              "referenceShare": 0.29691904688461856,
+              "signedDifferenceRelativeToRegion": 0.0604974998488517
+            },
+            "SE": {
+              "referenceShare": 0.23183987893531682,
+              "signedDifferenceRelativeToRegion": 0.05605277532949802
+            },
+            "SW": {
+              "referenceShare": 0.23660513104552933,
+              "signedDifferenceRelativeToRegion": 0.07026488377054421
+            }
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 0.9999999999999998,
+          "signedFluxDifference": 0.05463041392209104,
+          "summedAbsolutePixelDifference": 0.08623175140143008,
+          "positiveResidualFlux": 0.07043108266176057,
+          "negativeResidualFluxMagnitude": 0.015800668739669524,
+          "centroidOffsetEastNorthArcsec": [
+            -0.011431060809100752,
+            0.01048147143955988
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.015509042354693232,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.23596329616579118,
+              "signedDifferenceRelativeToRegion": 0.05492834494700189
+            },
+            "NW": {
+              "referenceShare": 0.2980230220357043,
+              "signedDifferenceRelativeToRegion": 0.05648122230986673
+            },
+            "SE": {
+              "referenceShare": 0.23047389414013258,
+              "signedDifferenceRelativeToRegion": 0.04383928954577384
+            },
+            "SW": {
+              "referenceShare": 0.235539787658372,
+              "signedDifferenceRelativeToRegion": 0.06254919562815105
+            }
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_051942",
+      "short": "c4d_190109_050035",
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0000000000000002,
+          "signedFluxDifference": 0.07985111188452408,
+          "summedAbsolutePixelDifference": 0.09516576861798665,
+          "positiveResidualFlux": 0.08750844025125537,
+          "negativeResidualFluxMagnitude": 0.007657328366731274,
+          "centroidOffsetEastNorthArcsec": [
+            -0.0073332731628978215,
+            0.0159316052585384
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.017538327782190805,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.1934591909711035,
+              "signedDifferenceRelativeToRegion": 0.0881933308096387
+            },
+            "NW": {
+              "referenceShare": 0.30683372250592744,
+              "signedDifferenceRelativeToRegion": 0.10702893449268747
+            },
+            "SE": {
+              "referenceShare": 0.18811491854530732,
+              "signedDifferenceRelativeToRegion": 0.06399084650500056
+            },
+            "SW": {
+              "referenceShare": 0.3115921679776615,
+              "signedDifferenceRelativeToRegion": 0.05748405779621779
+            }
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.014635019417963538,
+          "summedAbsolutePixelDifference": 0.12782318443173502,
+          "positiveResidualFlux": 0.07122910192484928,
+          "negativeResidualFluxMagnitude": 0.056594082506885746,
+          "centroidOffsetEastNorthArcsec": [
+            -0.03031100635799948,
+            0.02286502497561982
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.03796796641341755,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.20607214011214772,
+              "signedDifferenceRelativeToRegion": -0.012283656791348749
+            },
+            "NW": {
+              "referenceShare": 0.3072529520799851,
+              "signedDifferenceRelativeToRegion": 0.06528316328346684
+            },
+            "SE": {
+              "referenceShare": 0.19046366165714862,
+              "signedDifferenceRelativeToRegion": -0.02925597697242358
+            },
+            "SW": {
+              "referenceShare": 0.29621124615071853,
+              "signedDifferenceRelativeToRegion": 0.009047916835528727
+            }
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 0.9999999999999998,
+          "signedFluxDifference": -0.01445162371665456,
+          "summedAbsolutePixelDifference": 0.1495811779743509,
+          "positiveResidualFlux": 0.06756477712884817,
+          "negativeResidualFluxMagnitude": 0.08201640084550274,
+          "centroidOffsetEastNorthArcsec": [
+            -0.05043639214286397,
+            0.021762630079362202
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.05493124539239858,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.20885819782904416,
+              "signedDifferenceRelativeToRegion": -0.05767464629428592
+            },
+            "NW": {
+              "referenceShare": 0.30767995627628686,
+              "signedDifferenceRelativeToRegion": 0.04433246673988088
+            },
+            "SE": {
+              "referenceShare": 0.19141678277118987,
+              "signedDifferenceRelativeToRegion": -0.06946808148300247
+            },
+            "SW": {
+              "referenceShare": 0.2920450631234791,
+              "signedDifferenceRelativeToRegion": -0.009411752306949921
+            }
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_051942",
+      "short": "c4d_190109_050240",
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0000000000000002,
+          "signedFluxDifference": 0.05723522357324609,
+          "summedAbsolutePixelDifference": 0.07051405385959054,
+          "positiveResidualFlux": 0.06387463871641834,
+          "negativeResidualFluxMagnitude": 0.006639415143172238,
+          "centroidOffsetEastNorthArcsec": [
+            -0.004903147171217495,
+            -0.0009600059293674856
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.004996244946661328,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.1934591909711035,
+              "signedDifferenceRelativeToRegion": 0.05309480048391999
+            },
+            "NW": {
+              "referenceShare": 0.30683372250592744,
+              "signedDifferenceRelativeToRegion": 0.052665676259384404
+            },
+            "SE": {
+              "referenceShare": 0.18811491854530732,
+              "signedDifferenceRelativeToRegion": 0.06718341459019818
+            },
+            "SW": {
+              "referenceShare": 0.3115921679776615,
+              "signedDifferenceRelativeToRegion": 0.058299727129108705
+            }
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": -0.005501266821139113,
+          "summedAbsolutePixelDifference": 0.108790991623803,
+          "positiveResidualFlux": 0.05164486240133194,
+          "negativeResidualFluxMagnitude": 0.05714612922247106,
+          "centroidOffsetEastNorthArcsec": [
+            -0.026775725308445728,
+            0.0029567317140853366
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.026938480436402106,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.20607214011214772,
+              "signedDifferenceRelativeToRegion": -0.04007232857859194
+            },
+            "NW": {
+              "referenceShare": 0.3072529520799851,
+              "signedDifferenceRelativeToRegion": 0.01227519737951226
+            },
+            "SE": {
+              "referenceShare": 0.19046366165714862,
+              "signedDifferenceRelativeToRegion": -0.024100673707920166
+            },
+            "SW": {
+              "referenceShare": 0.29621124615071853,
+              "signedDifferenceRelativeToRegion": 0.012069884804793521
+            }
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 0.9999999999999998,
+          "signedFluxDifference": -0.03356502559015862,
+          "summedAbsolutePixelDifference": 0.13154109221746244,
+          "positiveResidualFlux": 0.048988033313651896,
+          "negativeResidualFluxMagnitude": 0.08255305890381054,
+          "centroidOffsetEastNorthArcsec": [
+            -0.04739910191569513,
+            0.0023807366003923414
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.047458853432999215,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.20885819782904416,
+              "signedDifferenceRelativeToRegion": -0.08367179954374819
+            },
+            "NW": {
+              "referenceShare": 0.30767995627628686,
+              "signedDifferenceRelativeToRegion": -0.005971675513348001
+            },
+            "SE": {
+              "referenceShare": 0.19141678277118987,
+              "signedDifferenceRelativeToRegion": -0.06457808861403921
+            },
+            "SW": {
+              "referenceShare": 0.2920450631234791,
+              "signedDifferenceRelativeToRegion": -0.006474307380034763
+            }
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_055148",
+      "short": "c4d_190109_050035",
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.07957625696046078,
+          "summedAbsolutePixelDifference": 0.09448464331804862,
+          "positiveResidualFlux": 0.08703045013925469,
+          "negativeResidualFluxMagnitude": 0.007454193178793918,
+          "centroidOffsetEastNorthArcsec": [
+            -0.002608067285455186,
+            0.016489878645308098
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.01669485288052727,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.20834862841750518,
+              "signedDifferenceRelativeToRegion": 0.09512731664495708
+            },
+            "NW": {
+              "referenceShare": 0.2928250855395091,
+              "signedDifferenceRelativeToRegion": 0.10239749649891373
+            },
+            "SE": {
+              "referenceShare": 0.20776914755398548,
+              "signedDifferenceRelativeToRegion": 0.07122963161030553
+            },
+            "SW": {
+              "referenceShare": 0.291057138489,
+              "signedDifferenceRelativeToRegion": 0.05144259844851232
+            }
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 1.0000000000000002,
+          "signedFluxDifference": 0.011717796209012022,
+          "summedAbsolutePixelDifference": 0.12951439175829127,
+          "positiveResidualFlux": 0.07061609398365165,
+          "negativeResidualFluxMagnitude": 0.05889829777463963,
+          "centroidOffsetEastNorthArcsec": [
+            -0.024628883829504254,
+            0.0220333873549656
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.0330462112354983,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.22138349433175825,
+              "signedDifferenceRelativeToRegion": -0.0021396816375957553
+            },
+            "NW": {
+              "referenceShare": 0.29155300837520826,
+              "signedDifferenceRelativeToRegion": 0.05497083520620167
+            },
+            "SE": {
+              "referenceShare": 0.2086294899608125,
+              "signedDifferenceRelativeToRegion": -0.016715918024858237
+            },
+            "SW": {
+              "referenceShare": 0.2784340073322212,
+              "signedDifferenceRelativeToRegion": -0.0012498204588827192
+            }
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": -0.01761320947865496,
+          "summedAbsolutePixelDifference": 0.1514754882474922,
+          "positiveResidualFlux": 0.06693113938441862,
+          "negativeResidualFluxMagnitude": 0.08454434886307358,
+          "centroidOffsetEastNorthArcsec": [
+            -0.04656172206309682,
+            0.019591420477545293
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.050515519573781066,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.224891989157493,
+              "signedDifferenceRelativeToRegion": -0.04783901795978066
+            },
+            "NW": {
+              "referenceShare": 0.2918997594387227,
+              "signedDifferenceRelativeToRegion": 0.033290557557797223
+            },
+            "SE": {
+              "referenceShare": 0.20898903673174762,
+              "signedDifferenceRelativeToRegion": -0.05461408983332409
+            },
+            "SW": {
+              "referenceShare": 0.27421921467203664,
+              "signedDifferenceRelativeToRegion": -0.018811071620063614
+            }
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_055148",
+      "short": "c4d_190109_050240",
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.054449299479096325,
+          "summedAbsolutePixelDifference": 0.06989553174650709,
+          "positiveResidualFlux": 0.062172415612801714,
+          "negativeResidualFluxMagnitude": 0.007723116133705384,
+          "centroidOffsetEastNorthArcsec": [
+            -0.0010784250291840172,
+            0.0026775456186112073
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.0028865638886597716,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.20834862841750518,
+              "signedDifferenceRelativeToRegion": 0.06146683758895278
+            },
+            "NW": {
+              "referenceShare": 0.2928250855395091,
+              "signedDifferenceRelativeToRegion": 0.050652598257843164
+            },
+            "SE": {
+              "referenceShare": 0.20776914755398548,
+              "signedDifferenceRelativeToRegion": 0.06047791936827628
+            },
+            "SW": {
+              "referenceShare": 0.291057138489,
+              "signedDifferenceRelativeToRegion": 0.04894218048590513
+            }
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 1.0000000000000002,
+          "signedFluxDifference": -0.011339513062545529,
+          "summedAbsolutePixelDifference": 0.11187047830181708,
+          "positiveResidualFlux": 0.05026548261963577,
+          "negativeResidualFluxMagnitude": 0.061604995682181314,
+          "centroidOffsetEastNorthArcsec": [
+            -0.022789774896309963,
+            0.005793590780544269
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.023514666358613028,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.22138349433175825,
+              "signedDifferenceRelativeToRegion": -0.029621100179244297
+            },
+            "NW": {
+              "referenceShare": 0.29155300837520826,
+              "signedDifferenceRelativeToRegion": 0.003933999757292495
+            },
+            "SE": {
+              "referenceShare": 0.2086294899608125,
+              "signedDifferenceRelativeToRegion": -0.026374747110341556
+            },
+            "SW": {
+              "referenceShare": 0.2784340073322212,
+              "signedDifferenceRelativeToRegion": -0.0015310982652872976
+            }
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": -0.03951656054052645,
+          "summedAbsolutePixelDifference": 0.13480152558599584,
+          "positiveResidualFlux": 0.04764248252273469,
+          "negativeResidualFluxMagnitude": 0.08715904306326114,
+          "centroidOffsetEastNorthArcsec": [
+            -0.04515344054418509,
+            0.003801574340843772
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.045313189696226636,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.224891989157493,
+              "signedDifferenceRelativeToRegion": -0.07347497248234357
+            },
+            "NW": {
+              "referenceShare": 0.2918997594387227,
+              "signedDifferenceRelativeToRegion": -0.015218472895860126
+            },
+            "SE": {
+              "referenceShare": 0.20898903673174762,
+              "signedDifferenceRelativeToRegion": -0.06378155880828208
+            },
+            "SW": {
+              "referenceShare": 0.27421921467203664,
+              "signedDifferenceRelativeToRegion": -0.01903846423747359
+            }
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_063328",
+      "short": "c4d_190109_050035",
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.07604681510902182,
+          "summedAbsolutePixelDifference": 0.08983669655928117,
+          "positiveResidualFlux": 0.08294175583415149,
+          "negativeResidualFluxMagnitude": 0.00689494072512965,
+          "centroidOffsetEastNorthArcsec": [
+            -0.005792288307746578,
+            0.01375504457946626
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.014924873708784335,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.20639210635930638,
+              "signedDifferenceRelativeToRegion": 0.08288650651656115
+            },
+            "NW": {
+              "referenceShare": 0.33070445008204413,
+              "signedDifferenceRelativeToRegion": 0.09783746816322447
+            },
+            "SE": {
+              "referenceShare": 0.19471228013606304,
+              "signedDifferenceRelativeToRegion": 0.059718001742609376
+            },
+            "SW": {
+              "referenceShare": 0.2681911634225866,
+              "signedDifferenceRelativeToRegion": 0.05576835514869644
+            }
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 0.9999999999999998,
+          "signedFluxDifference": 0.006066948976328482,
+          "summedAbsolutePixelDifference": 0.12844110424017582,
+          "positiveResidualFlux": 0.06725402660825214,
+          "negativeResidualFluxMagnitude": 0.06118707763192367,
+          "centroidOffsetEastNorthArcsec": [
+            -0.02933734651238351,
+            0.015500416467656472
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.03318045827077223,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.21718268183701658,
+              "signedDifferenceRelativeToRegion": -0.01825608858707773
+            },
+            "NW": {
+              "referenceShare": 0.32486170878077886,
+              "signedDifferenceRelativeToRegion": 0.05200776298446387
+            },
+            "SE": {
+              "referenceShare": 0.20077286254262036,
+              "signedDifferenceRelativeToRegion": -0.03583428414669974
+            },
+            "SW": {
+              "referenceShare": 0.2571827468395843,
+              "signedDifferenceRelativeToRegion": 0.001287319277410753
+            }
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 0.9999999999999998,
+          "signedFluxDifference": -0.024956291422541937,
+          "summedAbsolutePixelDifference": 0.15245890223910158,
+          "positiveResidualFlux": 0.06375130540827981,
+          "negativeResidualFluxMagnitude": 0.08870759683082174,
+          "centroidOffsetEastNorthArcsec": [
+            -0.05176679881176004,
+            0.01009216191491176
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.05274138025624695,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.21966009402895564,
+              "signedDifferenceRelativeToRegion": -0.06490761992759476
+            },
+            "NW": {
+              "referenceShare": 0.32392603686128824,
+              "signedDifferenceRelativeToRegion": 0.02990460393925203
+            },
+            "SE": {
+              "referenceShare": 0.20236605416787026,
+              "signedDifferenceRelativeToRegion": -0.0768615077976671
+            },
+            "SW": {
+              "referenceShare": 0.2540478149418858,
+              "signedDifferenceRelativeToRegion": -0.019017669231665865
+            }
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_063328",
+      "short": "c4d_190109_050240",
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.06701127597865117,
+          "summedAbsolutePixelDifference": 0.07883511237888219,
+          "positiveResidualFlux": 0.07292319417876669,
+          "negativeResidualFluxMagnitude": 0.005911918200115502,
+          "centroidOffsetEastNorthArcsec": [
+            -0.0029703220200523947,
+            0.00023327106697339228
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.0029794677869537443,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.20639210635930638,
+              "signedDifferenceRelativeToRegion": 0.06902808174354792
+            },
+            "NW": {
+              "referenceShare": 0.33070445008204413,
+              "signedDifferenceRelativeToRegion": 0.06344793438990684
+            },
+            "SE": {
+              "referenceShare": 0.19471228013606304,
+              "signedDifferenceRelativeToRegion": 0.07589047179428732
+            },
+            "SW": {
+              "referenceShare": 0.2681911634225866,
+              "signedDifferenceRelativeToRegion": 0.06340665187368653
+            }
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 0.9999999999999998,
+          "signedFluxDifference": -0.0025645924383236925,
+          "summedAbsolutePixelDifference": 0.1204088434306464,
+          "positiveResidualFlux": 0.058922125496161354,
+          "negativeResidualFluxMagnitude": 0.061486717934485034,
+          "centroidOffsetEastNorthArcsec": [
+            -0.02788141206141466,
+            -0.0019252941511352095
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.027947806642146255,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.21718268183701658,
+              "signedDifferenceRelativeToRegion": -0.03084423874193844
+            },
+            "NW": {
+              "referenceShare": 0.32486170878077886,
+              "signedDifferenceRelativeToRegion": 0.01675047721003804
+            },
+            "SE": {
+              "referenceShare": 0.20077286254262036,
+              "signedDifferenceRelativeToRegion": -0.021453906622278404
+            },
+            "SW": {
+              "referenceShare": 0.2571827468395843,
+              "signedDifferenceRelativeToRegion": 0.011664917976295682
+            }
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 0.9999999999999998,
+          "signedFluxDifference": -0.033175492765886785,
+          "summedAbsolutePixelDifference": 0.14488218475895367,
+          "positiveResidualFlux": 0.055853345996533445,
+          "negativeResidualFluxMagnitude": 0.08902883876242024,
+          "centroidOffsetEastNorthArcsec": [
+            -0.05066937392996536,
+            -0.007074044832447196
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.051160801056532784,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.21966009402895564,
+              "signedDifferenceRelativeToRegion": -0.07677346812822042
+            },
+            "NW": {
+              "referenceShare": 0.32392603686128824,
+              "signedDifferenceRelativeToRegion": -0.003735197637805091
+            },
+            "SE": {
+              "referenceShare": 0.20236605416787026,
+              "signedDifferenceRelativeToRegion": -0.06340597121113868
+            },
+            "SW": {
+              "referenceShare": 0.2540478149418858,
+              "signedDifferenceRelativeToRegion": -0.00893643413561594
+            }
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_064720",
+      "short": "c4d_190109_050035",
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.08225000292123895,
+          "summedAbsolutePixelDifference": 0.10352022804909816,
+          "positiveResidualFlux": 0.09288511548516856,
+          "negativeResidualFluxMagnitude": 0.010635112563929608,
+          "centroidOffsetEastNorthArcsec": [
+            -0.011046579210494498,
+            0.01608338042685907
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.01951158728060848,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.26430969920532343,
+              "signedDifferenceRelativeToRegion": 0.09149442977998479
+            },
+            "NW": {
+              "referenceShare": 0.31446674405040015,
+              "signedDifferenceRelativeToRegion": 0.10808524624424104
+            },
+            "SE": {
+              "referenceShare": 0.19305815179630215,
+              "signedDifferenceRelativeToRegion": 0.04742754976337776
+            },
+            "SW": {
+              "referenceShare": 0.22816540494797452,
+              "signedDifferenceRelativeToRegion": 0.06539837686030396
+            }
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.0033883234395493157,
+          "summedAbsolutePixelDifference": 0.14671046097059415,
+          "positiveResidualFlux": 0.07504939220507173,
+          "negativeResidualFluxMagnitude": 0.07166106876552242,
+          "centroidOffsetEastNorthArcsec": [
+            -0.04415872899573209,
+            0.023412282896246292
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.04998127986488918,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.2625924370388057,
+              "signedDifferenceRelativeToRegion": -0.003913317178826113
+            },
+            "NW": {
+              "referenceShare": 0.3124889120857417,
+              "signedDifferenceRelativeToRegion": 0.05968640936453145
+            },
+            "SE": {
+              "referenceShare": 0.1959364457759639,
+              "signedDifferenceRelativeToRegion": -0.06538496053233721
+            },
+            "SW": {
+              "referenceShare": 0.2289822050994887,
+              "signedDifferenceRelativeToRegion": -0.006219319180968617
+            }
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": -0.029911766629578784,
+          "summedAbsolutePixelDifference": 0.17217399323110355,
+          "positiveResidualFlux": 0.07113111330076237,
+          "negativeResidualFluxMagnitude": 0.10104287993034117,
+          "centroidOffsetEastNorthArcsec": [
+            -0.06934191183652957,
+            0.022049669941284822
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.07276323715767902,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.2621224144976246,
+              "signedDifferenceRelativeToRegion": -0.04551430607121937
+            },
+            "NW": {
+              "referenceShare": 0.3122178930852595,
+              "signedDifferenceRelativeToRegion": 0.037105559230445714
+            },
+            "SE": {
+              "referenceShare": 0.19710557325345798,
+              "signedDifferenceRelativeToRegion": -0.11094146998402828
+            },
+            "SW": {
+              "referenceShare": 0.22855411916365803,
+              "signedDifferenceRelativeToRegion": -0.033686919938601546
+            }
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_071505",
+      "short": "c4d_190109_050035",
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.081896866058939,
+          "summedAbsolutePixelDifference": 0.0983825393922712,
+          "positiveResidualFlux": 0.09013970272560512,
+          "negativeResidualFluxMagnitude": 0.008242836666666123,
+          "centroidOffsetEastNorthArcsec": [
+            -0.006323024792248555,
+            0.02197250448161292
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.022864198995763873,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.22930929722313276,
+              "signedDifferenceRelativeToRegion": 0.1027239099481199
+            },
+            "NW": {
+              "referenceShare": 0.3596954410695071,
+              "signedDifferenceRelativeToRegion": 0.10939459089067158
+            },
+            "SE": {
+              "referenceShare": 0.20422277682988269,
+              "signedDifferenceRelativeToRegion": 0.04561196891754993
+            },
+            "SW": {
+              "referenceShare": 0.20677248487747737,
+              "signedDifferenceRelativeToRegion": 0.0468030352123442
+            }
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.011659974119064987,
+          "summedAbsolutePixelDifference": 0.13498088888055523,
+          "positiveResidualFlux": 0.07332043149981013,
+          "negativeResidualFluxMagnitude": 0.06166045738074513,
+          "centroidOffsetEastNorthArcsec": [
+            -0.03538057964290862,
+            0.026724799642707714
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.044339602296491906,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.23796380351345003,
+              "signedDifferenceRelativeToRegion": 0.0015674288398609508
+            },
+            "NW": {
+              "referenceShare": 0.3461793288467475,
+              "signedDifferenceRelativeToRegion": 0.07170327835263639
+            },
+            "SE": {
+              "referenceShare": 0.2059221000441639,
+              "signedDifferenceRelativeToRegion": -0.046226026042399046
+            },
+            "SW": {
+              "referenceShare": 0.20993476759563856,
+              "signedDifferenceRelativeToRegion": -0.019130940874076546
+            }
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": -0.019786508636232377,
+          "summedAbsolutePixelDifference": 0.15880564931631708,
+          "positiveResidualFlux": 0.06950957034004235,
+          "negativeResidualFluxMagnitude": 0.08929607897627473,
+          "centroidOffsetEastNorthArcsec": [
+            -0.06061446110259096,
+            0.022306391051687385
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.06458860562443124,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.2399637471438938,
+              "signedDifferenceRelativeToRegion": -0.04542892942796238
+            },
+            "NW": {
+              "referenceShare": 0.3437287814230378,
+              "signedDifferenceRelativeToRegion": 0.05196906614809156
+            },
+            "SE": {
+              "referenceShare": 0.20661895330694308,
+              "signedDifferenceRelativeToRegion": -0.08607510135026349
+            },
+            "SW": {
+              "referenceShare": 0.2096885181261253,
+              "signedDifferenceRelativeToRegion": -0.04274782908507991
+            }
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_071505",
+      "short": "c4d_190109_050240",
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.06670002140239675,
+          "summedAbsolutePixelDifference": 0.08255238001051345,
+          "positiveResidualFlux": 0.07462620070645509,
+          "negativeResidualFluxMagnitude": 0.007926179304058355,
+          "centroidOffsetEastNorthArcsec": [
+            -0.0027341722689278453,
+            0.0030587734494106483
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.0041026568234491115,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.22930929722313276,
+              "signedDifferenceRelativeToRegion": 0.0812666854820814
+            },
+            "NW": {
+              "referenceShare": 0.3596954410695071,
+              "signedDifferenceRelativeToRegion": 0.06346621262667346
+            },
+            "SE": {
+              "referenceShare": 0.20422277682988269,
+              "signedDifferenceRelativeToRegion": 0.06381462750467368
+            },
+            "SW": {
+              "referenceShare": 0.20677248487747737,
+              "signedDifferenceRelativeToRegion": 0.05902094323114219
+            }
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": -0.004618597476923366,
+          "summedAbsolutePixelDifference": 0.12519278368299452,
+          "positiveResidualFlux": 0.06028709310303557,
+          "negativeResidualFluxMagnitude": 0.06490569057995893,
+          "centroidOffsetEastNorthArcsec": [
+            -0.03164011670895247,
+            0.0026459975795088547
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.0317505635941616,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.23796380351345003,
+              "signedDifferenceRelativeToRegion": -0.020635255299479176
+            },
+            "NW": {
+              "referenceShare": 0.3461793288467475,
+              "signedDifferenceRelativeToRegion": 0.02238947415858945
+            },
+            "SE": {
+              "referenceShare": 0.2059221000441639,
+              "signedDifferenceRelativeToRegion": -0.03024660107489479
+            },
+            "SW": {
+              "referenceShare": 0.20993476759563856,
+              "signedDifferenceRelativeToRegion": -0.0058612643269741055
+            }
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": -0.035272586213635625,
+          "summedAbsolutePixelDifference": 0.14957987690798963,
+          "positiveResidualFlux": 0.05715364534717701,
+          "negativeResidualFluxMagnitude": 0.09242623156081263,
+          "centroidOffsetEastNorthArcsec": [
+            -0.05726724326882553,
+            -0.0013027778049937988
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.05728205985838871,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.2399637471438938,
+              "signedDifferenceRelativeToRegion": -0.06635650910892338
+            },
+            "NW": {
+              "referenceShare": 0.3437287814230378,
+              "signedDifferenceRelativeToRegion": 0.00472962305952243
+            },
+            "SE": {
+              "referenceShare": 0.20661895330694308,
+              "signedDifferenceRelativeToRegion": -0.0709670515723981
+            },
+            "SW": {
+              "referenceShare": 0.2096885181261253,
+              "signedDifferenceRelativeToRegion": -0.03010178789257812
+            }
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_072858",
+      "short": "c4d_190109_050035",
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0000000000000002,
+          "signedFluxDifference": 0.06925139001836915,
+          "summedAbsolutePixelDifference": 0.08757436338824211,
+          "positiveResidualFlux": 0.07841287670330563,
+          "negativeResidualFluxMagnitude": 0.009161486684936477,
+          "centroidOffsetEastNorthArcsec": [
+            -0.006622116453129018,
+            0.012842170120612964
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.014449005492613201,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.23967223105678886,
+              "signedDifferenceRelativeToRegion": 0.07905878493454259
+            },
+            "NW": {
+              "referenceShare": 0.35203132180570834,
+              "signedDifferenceRelativeToRegion": 0.08792625059327912
+            },
+            "SE": {
+              "referenceShare": 0.1687533885492478,
+              "signedDifferenceRelativeToRegion": 0.048463096769556305
+            },
+            "SW": {
+              "referenceShare": 0.2395430585882551,
+              "signedDifferenceRelativeToRegion": 0.04663916665791258
+            }
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": -0.0005849504328322586,
+          "summedAbsolutePixelDifference": 0.1276752077924975,
+          "positiveResidualFlux": 0.06354512867983263,
+          "negativeResidualFluxMagnitude": 0.06413007911266488,
+          "centroidOffsetEastNorthArcsec": [
+            -0.030524409167639252,
+            0.0180927730984468
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.03548362993586394,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.23851052879087684,
+              "signedDifferenceRelativeToRegion": -0.009441735199138011
+            },
+            "NW": {
+              "referenceShare": 0.3461251829177979,
+              "signedDifferenceRelativeToRegion": 0.047028589138345255
+            },
+            "SE": {
+              "referenceShare": 0.17701690257673153,
+              "signedDifferenceRelativeToRegion": -0.0590599717142872
+            },
+            "SW": {
+              "referenceShare": 0.23834738571459385,
+              "signedDifferenceRelativeToRegion": -0.017437417759229724
+            }
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 0.9999999999999998,
+          "signedFluxDifference": -0.031245485720948454,
+          "summedAbsolutePixelDifference": 0.1517368646569942,
+          "positiveResidualFlux": 0.06024568946802287,
+          "negativeResidualFluxMagnitude": 0.09149117518897132,
+          "centroidOffsetEastNorthArcsec": [
+            -0.05096565451539657,
+            0.015379381874926379
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.05323554570996316,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.23921391589498328,
+              "signedDifferenceRelativeToRegion": -0.05146413471209128
+            },
+            "NW": {
+              "referenceShare": 0.34447092367005944,
+              "signedDifferenceRelativeToRegion": 0.02716208189281187
+            },
+            "SE": {
+              "referenceShare": 0.17910558440704646,
+              "signedDifferenceRelativeToRegion": -0.10341886129166636
+            },
+            "SW": {
+              "referenceShare": 0.23720957602791096,
+              "signedDifferenceRelativeToRegion": -0.041179620738567166
+            }
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_072858",
+      "short": "c4d_190109_050240",
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0000000000000002,
+          "signedFluxDifference": 0.07337236746772606,
+          "summedAbsolutePixelDifference": 0.08910668964550504,
+          "positiveResidualFlux": 0.08123952855661556,
+          "negativeResidualFluxMagnitude": 0.007867161088889477,
+          "centroidOffsetEastNorthArcsec": [
+            -0.0064734882444172775,
+            -0.000860318961304854
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.006530405712188895,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.23967223105678886,
+              "signedDifferenceRelativeToRegion": 0.07597388532677657
+            },
+            "NW": {
+              "referenceShare": 0.35203132180570834,
+              "signedDifferenceRelativeToRegion": 0.07121911022670203
+            },
+            "SE": {
+              "referenceShare": 0.1687533885492478,
+              "signedDifferenceRelativeToRegion": 0.06942130100283522
+            },
+            "SW": {
+              "referenceShare": 0.2395430585882551,
+              "signedDifferenceRelativeToRegion": 0.07671731205676376
+            }
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 1.0,
+          "signedFluxDifference": 0.0020184232755064806,
+          "summedAbsolutePixelDifference": 0.1290346085941544,
+          "positiveResidualFlux": 0.06552651593483044,
+          "negativeResidualFluxMagnitude": 0.06350809265932396,
+          "centroidOffsetEastNorthArcsec": [
+            -0.030549733821485445,
+            -0.00031483266176572655
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.030551356044675432,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.23851052879087684,
+              "signedDifferenceRelativeToRegion": -0.012873319965973828
+            },
+            "NW": {
+              "referenceShare": 0.3461251829177979,
+              "signedDifferenceRelativeToRegion": 0.027039331794891396
+            },
+            "SE": {
+              "referenceShare": 0.17701690257673153,
+              "signedDifferenceRelativeToRegion": -0.04124759116501756
+            },
+            "SW": {
+              "referenceShare": 0.23834738571459385,
+              "signedDifferenceRelativeToRegion": 0.01271829679229575
+            }
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 0.9999999999999998,
+          "signedFluxDifference": -0.02874474449337691,
+          "summedAbsolutePixelDifference": 0.1529931397030676,
+          "positiveResidualFlux": 0.062124197604845346,
+          "negativeResidualFluxMagnitude": 0.09086894209822227,
+          "centroidOffsetEastNorthArcsec": [
+            -0.05104029691687319,
+            -0.002824462465573621
+          ],
+          "centroidOffsetMagnitudeArcsec": 0.0511183870792302,
+          "quadrants": {
+            "NE": {
+              "referenceShare": 0.23921391589498328,
+              "signedDifferenceRelativeToRegion": -0.05469866554294794
+            },
+            "NW": {
+              "referenceShare": 0.34447092367005944,
+              "signedDifferenceRelativeToRegion": 0.008089524472668768
+            },
+            "SE": {
+              "referenceShare": 0.17910558440704646,
+              "signedDifferenceRelativeToRegion": -0.08668588199499937
+            },
+            "SW": {
+              "referenceShare": 0.23720957602791096,
+              "signedDifferenceRelativeToRegion": -0.012312921662453498
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
