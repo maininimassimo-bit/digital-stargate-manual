@@ -1,0 +1,3999 @@
+{
+  "schema": "BKL046_SMP31_N6_SHARED_PSF_BACKGROUND_SENSITIVITY_V1",
+  "pins": {
+    "verifica.py": "70a411e36b6807f77a0134fc984cf69c4d1d1575a6ca392963143aab3dc312e7",
+    "riscontro.json": "91e135e28c097836283a579788b4405fb3f76785a89e7938a2c4f7fbf034c753"
+  },
+  "originalPhotometricSummaryReproduced": true,
+  "annuliArcsec": [
+    [
+      4.0,
+      5.5
+    ],
+    [
+      5.0,
+      7.0
+    ],
+    [
+      6.0,
+      8.0
+    ]
+  ],
+  "phasePsf": 1.1827236442287419,
+  "matchedSupportAcrossBackgroundVariants": true,
+  "apertureMinCoverage": 0.995,
+  "backgroundMinValidPixels": 400,
+  "backgroundMinCoverage": 0.9,
+  "summary": {
+    "2.5": {
+      "scales": {
+        "4\u20135.5": 0.9380134343484913,
+        "5\u20137": 0.9689071826520012,
+        "6\u20138": 0.956240473687173
+      },
+      "cohorts": {
+        "training": {
+          "statistics": {
+            "4\u20135.5": {
+              "n": 6,
+              "median": 0.0,
+              "minimum": -0.0298611142569728,
+              "maximum": 0.0214476394296772,
+              "negative": 3,
+              "withinFivePercent": 6
+            },
+            "5\u20137": {
+              "n": 6,
+              "median": 0.0,
+              "minimum": -0.04689623148706312,
+              "maximum": 0.0386121382643736,
+              "negative": 3,
+              "withinFivePercent": 6
+            },
+            "6\u20138": {
+              "n": 6,
+              "median": -5.551115123125783e-17,
+              "minimum": -0.030600371821113748,
+              "maximum": 0.05003597085882627,
+              "negative": 3,
+              "withinFivePercent": 5
+            }
+          },
+          "changesVsBaseline": {
+            "4\u20135.5": {
+              "n": 6,
+              "medianChange": 0.013841446892105591,
+              "maxAbsoluteChange": 0.05395657967705647
+            },
+            "6\u20138": {
+              "n": 6,
+              "medianChange": 0.007895448080269984,
+              "maxAbsoluteChange": 0.020224182416223924
+            }
+          }
+        },
+        "held": {
+          "statistics": {
+            "4\u20135.5": {
+              "n": 8,
+              "median": 0.026607235647353233,
+              "minimum": -0.0157871218588429,
+              "maximum": 0.1110228103861135,
+              "negative": 1,
+              "withinFivePercent": 7
+            },
+            "5\u20137": {
+              "n": 8,
+              "median": -0.005077754450221683,
+              "minimum": -0.02458688399286757,
+              "maximum": 0.05585048465793507,
+              "negative": 5,
+              "withinFivePercent": 7
+            },
+            "6\u20138": {
+              "n": 8,
+              "median": 0.0173379792011632,
+              "minimum": -0.0078216447347349,
+              "maximum": 0.06753245898244842,
+              "negative": 1,
+              "withinFivePercent": 7
+            }
+          },
+          "changesVsBaseline": {
+            "4\u20135.5": {
+              "n": 8,
+              "medianChange": 0.0339086364726115,
+              "maxAbsoluteChange": 0.08966910173226883
+            },
+            "6\u20138": {
+              "n": 8,
+              "medianChange": 0.020654538552597412,
+              "maxAbsoluteChange": 0.03206140866821339
+            }
+          }
+        },
+        "bright": {
+          "statistics": {
+            "4\u20135.5": {
+              "n": 23,
+              "median": -0.007438675650494386,
+              "minimum": -0.04097767917154005,
+              "maximum": 0.00946573389828842,
+              "negative": 14,
+              "withinFivePercent": 23
+            },
+            "5\u20137": {
+              "n": 23,
+              "median": -0.03794389605081139,
+              "minimum": -0.07182132144185926,
+              "maximum": -0.02104615995280945,
+              "negative": 23,
+              "withinFivePercent": 15
+            },
+            "6\u20138": {
+              "n": 23,
+              "median": -0.027639188128366965,
+              "minimum": -0.057941315991085096,
+              "maximum": -0.008892138769291735,
+              "negative": 23,
+              "withinFivePercent": 20
+            }
+          },
+          "changesVsBaseline": {
+            "4\u20135.5": {
+              "n": 23,
+              "medianChange": 0.031030199525655,
+              "maxAbsoluteChange": 0.03507181237207058
+            },
+            "6\u20138": {
+              "n": 23,
+              "medianChange": 0.013461418089550481,
+              "maxAbsoluteChange": 0.016940071636340148
+            }
+          }
+        },
+        "gaiaScreened": {
+          "statistics": {
+            "4\u20135.5": {
+              "n": 9,
+              "median": -0.0116770333304278,
+              "minimum": -0.03516330577724103,
+              "maximum": 0.008073934370836477,
+              "negative": 6,
+              "withinFivePercent": 9
+            },
+            "5\u20137": {
+              "n": 9,
+              "median": -0.04314336624496218,
+              "minimum": -0.06439585991887442,
+              "maximum": -0.02104615995280945,
+              "negative": 9,
+              "withinFivePercent": 5
+            },
+            "6\u20138": {
+              "n": 9,
+              "median": -0.030576165426408508,
+              "minimum": -0.05350797536007823,
+              "maximum": -0.008892138769291735,
+              "negative": 9,
+              "withinFivePercent": 8
+            }
+          },
+          "changesVsBaseline": {
+            "4\u20135.5": {
+              "n": 9,
+              "medianChange": 0.03146633291453438,
+              "maxAbsoluteChange": 0.03507181237207058
+            },
+            "6\u20138": {
+              "n": 9,
+              "medianChange": 0.013344694244414423,
+              "maxAbsoluteChange": 0.016940071636340148
+            }
+          }
+        }
+      }
+    },
+    "3.5": {
+      "scales": {
+        "4\u20135.5": 0.9543319659604825,
+        "5\u20137": 0.9930969283304042,
+        "6\u20138": 0.9930497991247912
+      },
+      "cohorts": {
+        "training": {
+          "statistics": {
+            "4\u20135.5": {
+              "n": 6,
+              "median": 5.551115123125783e-17,
+              "minimum": -0.035171982881382124,
+              "maximum": 0.029026220492228916,
+              "negative": 3,
+              "withinFivePercent": 6
+            },
+            "5\u20137": {
+              "n": 6,
+              "median": 5.551115123125783e-17,
+              "minimum": -0.057117306743511564,
+              "maximum": 0.09564493615753578,
+              "negative": 3,
+              "withinFivePercent": 4
+            },
+            "6\u20138": {
+              "n": 6,
+              "median": 0.0,
+              "minimum": -0.059848994748186835,
+              "maximum": 0.09036603328882409,
+              "negative": 3,
+              "withinFivePercent": 4
+            }
+          },
+          "changesVsBaseline": {
+            "4\u20135.5": {
+              "n": 6,
+              "medianChange": 0.0024175280278474487,
+              "maxAbsoluteChange": 0.1308169190389179
+            },
+            "6\u20138": {
+              "n": 6,
+              "medianChange": -0.010712756309442129,
+              "maxAbsoluteChange": 0.025981296372839413
+            }
+          }
+        },
+        "held": {
+          "statistics": {
+            "4\u20135.5": {
+              "n": 8,
+              "median": 0.04145507603552512,
+              "minimum": -0.026155997279040832,
+              "maximum": 0.19594174285863408,
+              "negative": 1,
+              "withinFivePercent": 6
+            },
+            "5\u20137": {
+              "n": 8,
+              "median": 0.01282952950053362,
+              "minimum": -0.01603432690154738,
+              "maximum": 0.09049813368081772,
+              "negative": 2,
+              "withinFivePercent": 7
+            },
+            "6\u20138": {
+              "n": 8,
+              "median": 0.03566389335146536,
+              "minimum": -0.006121641764875063,
+              "maximum": 0.09089133473784927,
+              "negative": 1,
+              "withinFivePercent": 7
+            }
+          },
+          "changesVsBaseline": {
+            "4\u20135.5": {
+              "n": 8,
+              "medianChange": 0.0424512315281238,
+              "maxAbsoluteChange": 0.15770159378147586
+            },
+            "6\u20138": {
+              "n": 8,
+              "medianChange": 0.013826766451741468,
+              "maxAbsoluteChange": 0.036925929641663746
+            }
+          }
+        },
+        "bright": {
+          "statistics": {
+            "4\u20135.5": {
+              "n": 21,
+              "median": -0.01895394215322177,
+              "minimum": -0.05210168544674165,
+              "maximum": 0.005262422059118865,
+              "negative": 19,
+              "withinFivePercent": 19
+            },
+            "5\u20137": {
+              "n": 21,
+              "median": -0.05963680450811881,
+              "minimum": -0.08960887639308479,
+              "maximum": -0.036052373640202084,
+              "negative": 21,
+              "withinFivePercent": 9
+            },
+            "6\u20138": {
+              "n": 21,
+              "median": -0.05756127426761726,
+              "minimum": -0.08676779939102741,
+              "maximum": -0.031822527682995316,
+              "negative": 21,
+              "withinFivePercent": 9
+            }
+          },
+          "changesVsBaseline": {
+            "4\u20135.5": {
+              "n": 21,
+              "medianChange": 0.03750719094634314,
+              "maxAbsoluteChange": 0.04476828030140134
+            },
+            "6\u20138": {
+              "n": 21,
+              "medianChange": 0.0012115473376776986,
+              "maxAbsoluteChange": 0.00768333055928716
+            }
+          }
+        },
+        "gaiaScreened": {
+          "statistics": {
+            "4\u20135.5": {
+              "n": 9,
+              "median": -0.02202699093721905,
+              "minimum": -0.043660089054193385,
+              "maximum": 0.005262422059118865,
+              "negative": 8,
+              "withinFivePercent": 9
+            },
+            "5\u20137": {
+              "n": 9,
+              "median": -0.06124334832909217,
+              "minimum": -0.07808103186434356,
+              "maximum": -0.03685623535406224,
+              "negative": 9,
+              "withinFivePercent": 3
+            },
+            "6\u20138": {
+              "n": 9,
+              "median": -0.06401402537959777,
+              "minimum": -0.08078968688744614,
+              "maximum": -0.031822527682995316,
+              "negative": 9,
+              "withinFivePercent": 3
+            }
+          },
+          "changesVsBaseline": {
+            "4\u20135.5": {
+              "n": 9,
+              "medianChange": 0.03810342597281691,
+              "maxAbsoluteChange": 0.04476828030140134
+            },
+            "6\u20138": {
+              "n": 9,
+              "medianChange": 0.001705273276235375,
+              "maxAbsoluteChange": 0.00768333055928716
+            }
+          }
+        }
+      }
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "4661418990939543040",
+      "cohort": "held",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9919317486627655,
+          "commonPsfRatio": 0.9895969443429695,
+          "supportShort": 1.0,
+          "supportLong": 1.0000000000000002,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 1.0443276458834194,
+              "commonPsfRatio": 1.0421543220097909,
+              "offsetShort": 0.010894362131754558,
+              "offsetLong": -0.0032979393005371093,
+              "backgroundPixelsShort": 635,
+              "backgroundPixelsLong": 650,
+              "effectiveAreaShort": 283.44000000000005,
+              "effectiveAreaLong": 283.6
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9919317486627655,
+              "commonPsfRatio": 0.9895969443429695,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1095,
+              "backgroundPixelsLong": 1097,
+              "effectiveAreaShort": 283.44000000000005,
+              "effectiveAreaLong": 283.6
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9802755046123427,
+              "commonPsfRatio": 0.9779080022918443,
+              "offsetShort": -0.00260470708211263,
+              "offsetLong": 0.0007114028930664063,
+              "backgroundPixelsShort": 1277,
+              "backgroundPixelsLong": 1250,
+              "effectiveAreaShort": 283.44000000000005,
+              "effectiveAreaLong": 283.6
+            }
+          },
+          "nativeFractionalDifference": 0.022454221492872906,
+          "commonPsfFractionalDifference": 0.021353708653844672,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.1110228103861135,
+            "5\u20137": 0.021353708653844672,
+            "6\u20138": 0.022659079176102326
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 1.0309871117100062,
+          "commonPsfRatio": 1.0310731029178268,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 1.1413195622528185,
+              "commonPsfRatio": 1.141325434636486,
+              "offsetShort": 0.010894362131754558,
+              "offsetLong": -0.0032979393005371093,
+              "backgroundPixelsShort": 635,
+              "backgroundPixelsLong": 650,
+              "effectiveAreaShort": 555.36,
+              "effectiveAreaLong": 556.12
+            },
+            "5\u20137": {
+              "nativeRatio": 1.0309871117100062,
+              "commonPsfRatio": 1.0310731029178268,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1095,
+              "backgroundPixelsLong": 1097,
+              "effectiveAreaShort": 555.36,
+              "effectiveAreaLong": 556.12
+            },
+            "6\u20138": {
+              "nativeRatio": 1.0075914440230076,
+              "commonPsfRatio": 1.0076926719241663,
+              "offsetShort": -0.00260470708211263,
+              "offsetLong": 0.0007114028930664063,
+              "backgroundPixelsShort": 1277,
+              "backgroundPixelsLong": 1250,
+              "effectiveAreaShort": 555.36,
+              "effectiveAreaLong": 556.12
+            }
+          },
+          "nativeFractionalDifference": 0.038053964375003746,
+          "commonPsfFractionalDifference": 0.038240149077158225,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.19594174285863408,
+            "5\u20137": 0.038240149077158225,
+            "6\u20138": 0.014745355985450459
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661418990939545600",
+      "cohort": "training",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9669491544281391,
+          "commonPsfRatio": 0.9664630284643043,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9586126137620943,
+              "commonPsfRatio": 0.9581316082685909,
+              "offsetShort": -0.013854598999023436,
+              "offsetLong": -0.009685134887695313,
+              "backgroundPixelsShort": 644,
+              "backgroundPixelsLong": 645,
+              "effectiveAreaShort": 283.44,
+              "effectiveAreaLong": 283.44000000000005
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9669491544281391,
+              "commonPsfRatio": 0.9664630284643043,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1092,
+              "backgroundPixelsLong": 1084,
+              "effectiveAreaShort": 283.44,
+              "effectiveAreaLong": 283.44000000000005
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9538624869113849,
+              "commonPsfRatio": 0.9533552083804203,
+              "offsetShort": 0.004168844223022461,
+              "offsetLong": 0.00962158203125,
+              "backgroundPixelsShort": 1270,
+              "backgroundPixelsLong": 1277,
+              "effectiveAreaShort": 283.44,
+              "effectiveAreaLong": 283.44000000000005
+            }
+          },
+          "nativeFractionalDifference": -0.0032971056256235753,
+          "commonPsfFractionalDifference": -0.002522588573455442,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.0214476394296772,
+            "5\u20137": -0.002522588573455442,
+            "6\u20138": -0.0030173009678490237
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9801244014997725,
+          "commonPsfRatio": 0.9826064373262666,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9638089527116127,
+              "commonPsfRatio": 0.9661080626466221,
+              "offsetShort": -0.013854598999023436,
+              "offsetLong": -0.009685134887695313,
+              "backgroundPixelsShort": 644,
+              "backgroundPixelsLong": 645,
+              "effectiveAreaShort": 555.88,
+              "effectiveAreaLong": 555.68
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9801244014997725,
+              "commonPsfRatio": 0.9826064373262666,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1092,
+              "backgroundPixelsLong": 1084,
+              "effectiveAreaShort": 555.88,
+              "effectiveAreaLong": 555.68
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9550768752998171,
+              "commonPsfRatio": 0.9575417114165573,
+              "offsetShort": 0.004168844223022461,
+              "offsetLong": 0.00962158203125,
+              "backgroundPixelsShort": 1270,
+              "backgroundPixelsLong": 1277,
+              "effectiveAreaShort": 555.88,
+              "effectiveAreaLong": 555.68
+            }
+          },
+          "nativeFractionalDifference": -0.013157381890051223,
+          "commonPsfFractionalDifference": -0.010563410987257993,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.012339623009785194,
+            "5\u20137": -0.010563410987257993,
+            "6\u20138": -0.035756603283670585
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661419025299290496",
+      "cohort": "held",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 1.018164828070307,
+          "commonPsfRatio": 1.0230211183916698,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9578433191150341,
+              "commonPsfRatio": 0.961924072768674,
+              "offsetShort": -0.02387078603108724,
+              "offsetLong": -0.005529136657714843,
+              "backgroundPixelsShort": 645,
+              "backgroundPixelsLong": 644,
+              "effectiveAreaShort": 283.64,
+              "effectiveAreaLong": 283.84000000000003
+            },
+            "5\u20137": {
+              "nativeRatio": 1.018164828070307,
+              "commonPsfRatio": 1.0230211183916698,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1088,
+              "backgroundPixelsLong": 1087,
+              "effectiveAreaShort": 283.64,
+              "effectiveAreaLong": 283.84000000000003
+            },
+            "6\u20138": {
+              "nativeRatio": 1.0157903006807658,
+              "commonPsfRatio": 1.0208177442538091,
+              "offsetShort": 0.01068102518717448,
+              "offsetLong": 0.011523799896240234,
+              "backgroundPixelsShort": 1275,
+              "backgroundPixelsLong": 1274,
+              "effectiveAreaShort": 283.64,
+              "effectiveAreaLong": 283.84000000000003
+            }
+          },
+          "nativeFractionalDifference": 0.0494945121370205,
+          "commonPsfFractionalDifference": 0.05585048465793507,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.02549072064920921,
+            "5\u20137": 0.05585048465793507,
+            "6\u20138": 0.06753245898244842
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 1.0810381442039294,
+          "commonPsfRatio": 1.0829703469084586,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9565970662621848,
+              "commonPsfRatio": 0.9580233949841176,
+              "offsetShort": -0.02387078603108724,
+              "offsetLong": -0.005529136657714843,
+              "backgroundPixelsShort": 645,
+              "backgroundPixelsLong": 644,
+              "effectiveAreaShort": 556.1600000000001,
+              "effectiveAreaLong": 556.16
+            },
+            "5\u20137": {
+              "nativeRatio": 1.0810381442039294,
+              "commonPsfRatio": 1.0829703469084586,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1088,
+              "backgroundPixelsLong": 1087,
+              "effectiveAreaShort": 556.1600000000001,
+              "effectiveAreaLong": 556.16
+            },
+            "6\u20138": {
+              "nativeRatio": 1.081215701263148,
+              "commonPsfRatio": 1.0833094208283967,
+              "offsetShort": 0.01068102518717448,
+              "offsetLong": 0.011523799896240234,
+              "backgroundPixelsShort": 1275,
+              "backgroundPixelsLong": 1274,
+              "effectiveAreaShort": 556.1600000000001,
+              "effectiveAreaLong": 556.16
+            }
+          },
+          "nativeFractionalDifference": 0.08844806931701887,
+          "commonPsfFractionalDifference": 0.09049813368081772,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.0038680764716079175,
+            "5\u20137": 0.09049813368081772,
+            "6\u20138": 0.09089133473784927
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661419025299291264",
+      "cohort": "training",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.980697541383331,
+          "commonPsfRatio": 0.9804079834024714,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0000000000000002,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9582665277345696,
+              "commonPsfRatio": 0.9579132185946518,
+              "offsetShort": -0.00942840576171875,
+              "offsetLong": 0.00032526016235351563,
+              "backgroundPixelsShort": 639,
+              "backgroundPixelsLong": 653,
+              "effectiveAreaShort": 283.92,
+              "effectiveAreaLong": 283.68000000000006
+            },
+            "5\u20137": {
+              "nativeRatio": 0.980697541383331,
+              "commonPsfRatio": 0.9804079834024714,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1094,
+              "backgroundPixelsLong": 1086,
+              "effectiveAreaShort": 283.92,
+              "effectiveAreaLong": 283.68000000000006
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9723064626164714,
+              "commonPsfRatio": 0.9719893840705237,
+              "offsetShort": 0.000887298583984375,
+              "offsetLong": 0.0043678092956542965,
+              "backgroundPixelsShort": 1280,
+              "backgroundPixelsLong": 1268,
+              "effectiveAreaShort": 283.92,
+              "effectiveAreaLong": 283.68000000000006
+            }
+          },
+          "nativeFractionalDifference": 0.01087432935466004,
+          "commonPsfFractionalDifference": 0.011869868400594674,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.02121481795192226,
+            "5\u20137": 0.011869868400594674,
+            "6\u20138": 0.016469612839774994
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 1.0062600199127454,
+          "commonPsfRatio": 1.0035874193345418,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9628088014123815,
+              "commonPsfRatio": 0.9603687476808193,
+              "offsetShort": -0.00942840576171875,
+              "offsetLong": 0.00032526016235351563,
+              "backgroundPixelsShort": 639,
+              "backgroundPixelsLong": 653,
+              "effectiveAreaShort": 556.28,
+              "effectiveAreaLong": 556.12
+            },
+            "5\u20137": {
+              "nativeRatio": 1.0062600199127454,
+              "commonPsfRatio": 1.0035874193345418,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1094,
+              "backgroundPixelsLong": 1086,
+              "effectiveAreaShort": 556.28,
+              "effectiveAreaLong": 556.12
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9901418418254074,
+              "commonPsfRatio": 0.9875054047148052,
+              "offsetShort": 0.000887298583984375,
+              "offsetLong": 0.0043678092956542965,
+              "backgroundPixelsShort": 1280,
+              "backgroundPixelsLong": 1268,
+              "effectiveAreaShort": 556.28,
+              "effectiveAreaLong": 556.12
+            }
+          },
+          "nativeFractionalDifference": 0.013157381890051223,
+          "commonPsfFractionalDifference": 0.010563410987258104,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.006325662280693978,
+            "5\u20137": 0.010563410987258104,
+            "6\u20138": -0.005583198762914465
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661419094018785664",
+      "cohort": "held",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9574497227390547,
+          "commonPsfRatio": 0.9605974734926415,
+          "supportShort": 0.9999999999999998,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9546276951597141,
+              "commonPsfRatio": 0.9576797494697356,
+              "offsetShort": -0.009663883845011392,
+              "offsetLong": -0.007970962524414062,
+              "backgroundPixelsShort": 642,
+              "backgroundPixelsLong": 652,
+              "effectiveAreaShort": 283.55999999999995,
+              "effectiveAreaLong": 283.6
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9574497227390547,
+              "commonPsfRatio": 0.9605974734926415,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1095,
+              "backgroundPixelsLong": 1088,
+              "effectiveAreaShort": 283.55999999999995,
+              "effectiveAreaLong": 283.6
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9692424097886421,
+              "commonPsfRatio": 0.9726262159284361,
+              "offsetShort": 0.015136051177978515,
+              "offsetLong": 0.009431781768798827,
+              "backgroundPixelsShort": 1279,
+              "backgroundPixelsLong": 1254,
+              "effectiveAreaShort": 283.55999999999995,
+              "effectiveAreaLong": 283.6
+            }
+          },
+          "nativeFractionalDifference": -0.013088841846771282,
+          "commonPsfFractionalDifference": -0.008576372750808914,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.020965920530662485,
+            "5\u20137": -0.008576372750808914,
+            "6\u20138": 0.017135587430305188
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.998686058260967,
+          "commonPsfRatio": 0.99839832694869,
+          "supportShort": 1.0,
+          "supportLong": 0.9999999999999998,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.991676522065862,
+              "commonPsfRatio": 0.9914083294505373,
+              "offsetShort": -0.009663883845011392,
+              "offsetLong": -0.007970962524414062,
+              "backgroundPixelsShort": 642,
+              "backgroundPixelsLong": 652,
+              "effectiveAreaShort": 556.0799999999999,
+              "effectiveAreaLong": 556.16
+            },
+            "5\u20137": {
+              "nativeRatio": 0.998686058260967,
+              "commonPsfRatio": 0.99839832694869,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1095,
+              "backgroundPixelsLong": 1088,
+              "effectiveAreaShort": 556.0799999999999,
+              "effectiveAreaLong": 556.16
+            },
+            "6\u20138": {
+              "nativeRatio": 1.0251505068769837,
+              "commonPsfRatio": 1.0248090692527076,
+              "offsetShort": 0.015136051177978515,
+              "offsetLong": 0.009431781768798827,
+              "backgroundPixelsShort": 1279,
+              "backgroundPixelsLong": 1254,
+              "effectiveAreaShort": 556.0799999999999,
+              "effectiveAreaLong": 556.16
+            }
+          },
+          "nativeFractionalDifference": 0.005531504874370041,
+          "commonPsfFractionalDifference": 0.005338248933262291,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.038850593726826865,
+            "5\u20137": 0.005338248933262291,
+            "6\u20138": 0.031981548312991936
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430299603763712",
+      "cohort": "training",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 1.0073829568703223,
+          "commonPsfRatio": 1.0063187607539048,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9245001709777956,
+              "commonPsfRatio": 0.9236201421608214,
+              "offsetShort": -0.015615256627400716,
+              "offsetLong": 0.009330997467041016,
+              "backgroundPixelsShort": 643,
+              "backgroundPixelsLong": 645,
+              "effectiveAreaShort": 284.0,
+              "effectiveAreaLong": 283.32000000000005
+            },
+            "5\u20137": {
+              "nativeRatio": 1.0073829568703223,
+              "commonPsfRatio": 1.0063187607539048,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1090,
+              "backgroundPixelsLong": 1086,
+              "effectiveAreaShort": 284.0,
+              "effectiveAreaLong": 283.32000000000005
+            },
+            "6\u20138": {
+              "nativeRatio": 1.0051422146267361,
+              "commonPsfRatio": 1.0040868941626147,
+              "offsetShort": -0.0014116128285725912,
+              "offsetLong": -0.0007787895202636719,
+              "backgroundPixelsShort": 1275,
+              "backgroundPixelsLong": 1273,
+              "effectiveAreaShort": 284.0,
+              "effectiveAreaLong": 283.32000000000005
+            }
+          },
+          "nativeFractionalDifference": 0.03838087479364649,
+          "commonPsfFractionalDifference": 0.0386121382643736,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.015344441412682874,
+            "5\u20137": 0.0386121382643736,
+            "6\u20138": 0.05003597085882627
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 1.084893702030265,
+          "commonPsfRatio": 1.0880816206388106,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.918232187544106,
+              "commonPsfRatio": 0.9207662183905647,
+              "offsetShort": -0.015615256627400716,
+              "offsetLong": 0.009330997467041016,
+              "backgroundPixelsShort": 643,
+              "backgroundPixelsLong": 645,
+              "effectiveAreaShort": 555.72,
+              "effectiveAreaLong": 555.48
+            },
+            "5\u20137": {
+              "nativeRatio": 1.084893702030265,
+              "commonPsfRatio": 1.0880816206388106,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1090,
+              "backgroundPixelsLong": 1086,
+              "effectiveAreaShort": 555.72,
+              "effectiveAreaLong": 555.48
+            },
+            "6\u20138": {
+              "nativeRatio": 1.0796429865482087,
+              "commonPsfRatio": 1.0827877703299622,
+              "offsetShort": -0.0014116128285725912,
+              "offsetLong": -0.0007787895202636719,
+              "backgroundPixelsShort": 1275,
+              "backgroundPixelsLong": 1273,
+              "effectiveAreaShort": 555.72,
+              "effectiveAreaLong": 555.48
+            }
+          },
+          "nativeFractionalDifference": 0.09233005488312984,
+          "commonPsfFractionalDifference": 0.09564493615753578,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.035171982881382124,
+            "5\u20137": 0.09564493615753578,
+            "6\u20138": 0.09036603328882409
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430364012944640",
+      "cohort": "held",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9728415892691158,
+          "commonPsfRatio": 0.9707966531636563,
+          "supportShort": 0.9999999999999998,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9718672623987002,
+              "commonPsfRatio": 0.9698479600575705,
+              "offsetShort": -0.006289323170979817,
+              "offsetLong": -0.00565582275390625,
+              "backgroundPixelsShort": 649,
+              "backgroundPixelsLong": 647,
+              "effectiveAreaShort": 283.79999999999995,
+              "effectiveAreaLong": 283.24
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9728415892691158,
+              "commonPsfRatio": 0.9707966531636563,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1086,
+              "backgroundPixelsLong": 1086,
+              "effectiveAreaShort": 283.79999999999995,
+              "effectiveAreaLong": 283.24
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9908115594402009,
+              "commonPsfRatio": 0.9887636594013165,
+              "offsetShort": 0.004343795776367187,
+              "offsetLong": -0.004331130981445313,
+              "backgroundPixelsShort": 1270,
+              "backgroundPixelsLong": 1271,
+              "effectiveAreaShort": 283.79999999999995,
+              "effectiveAreaLong": 283.24
+            }
+          },
+          "nativeFractionalDifference": 0.0027766437892431384,
+          "commonPsfFractionalDifference": 0.0019501047628560642,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.03393824069395146,
+            "5\u20137": 0.0019501047628560642,
+            "6\u20138": 0.03401151343106945
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9946798738350526,
+          "commonPsfRatio": 0.9955005295139273,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9922476242343546,
+              "commonPsfRatio": 0.9930466222937251,
+              "offsetShort": -0.006289323170979817,
+              "offsetLong": -0.00565582275390625,
+              "backgroundPixelsShort": 649,
+              "backgroundPixelsLong": 647,
+              "effectiveAreaShort": 555.76,
+              "effectiveAreaLong": 555.6800000000001
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9946798738350526,
+              "commonPsfRatio": 0.9955005295139273,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1086,
+              "backgroundPixelsLong": 1086,
+              "effectiveAreaShort": 555.76,
+              "effectiveAreaLong": 555.6800000000001
+            },
+            "6\u20138": {
+              "nativeRatio": 1.031274916163105,
+              "commonPsfRatio": 1.032122573254236,
+              "offsetShort": 0.004343795776367187,
+              "offsetLong": -0.004331130981445313,
+              "backgroundPixelsShort": 1270,
+              "backgroundPixelsLong": 1271,
+              "effectiveAreaShort": 555.76,
+              "effectiveAreaLong": 555.6800000000001
+            }
+          },
+          "nativeFractionalDifference": 0.0014978602457380585,
+          "commonPsfFractionalDifference": 0.002420308748275035,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.04056728446089353,
+            "5\u20137": 0.002420308748275035,
+            "6\u20138": 0.03934623838993878
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430540146101504",
+      "cohort": "bright",
+      "gaiaScreen": true,
+      "nativeOriginal": -0.022596722025505667,
+      "peakFractionOfThreshold": 0.9256448509221422,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9482256733747737,
+          "commonPsfRatio": 0.9485154071064812,
+          "supportShort": 0.9999999999999996,
+          "supportLong": 0.9999999999999998,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9448330065137787,
+              "commonPsfRatio": 0.9451138283548373,
+              "offsetShort": -0.018601004282633463,
+              "offsetLong": -0.0048924446105957035,
+              "backgroundPixelsShort": 644,
+              "backgroundPixelsLong": 644,
+              "effectiveAreaShort": 283.4,
+              "effectiveAreaLong": 283.2
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9482256733747737,
+              "commonPsfRatio": 0.9485154071064812,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1085,
+              "backgroundPixelsLong": 1088,
+              "effectiveAreaShort": 283.4,
+              "effectiveAreaLong": 283.2
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9474500864692816,
+              "commonPsfRatio": 0.9477374506983334,
+              "offsetShort": -0.008468341827392579,
+              "offsetLong": -0.005126876831054688,
+              "backgroundPixelsShort": 1273,
+              "backgroundPixelsLong": 1267,
+              "effectiveAreaShort": 283.4,
+              "effectiveAreaLong": 283.2
+            }
+          },
+          "nativeFractionalDifference": -0.022596722025505334,
+          "commonPsfFractionalDifference": -0.02104615995280945,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.007569608010228102,
+            "5\u20137": -0.02104615995280945,
+            "6\u20138": -0.008892138769291735
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9565572403868409,
+          "commonPsfRatio": 0.9564951142104625,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9499213688361089,
+              "commonPsfRatio": 0.9498574417008098,
+              "offsetShort": -0.018601004282633463,
+              "offsetLong": -0.0048924446105957035,
+              "backgroundPixelsShort": 644,
+              "backgroundPixelsLong": 644,
+              "effectiveAreaShort": 555.44,
+              "effectiveAreaLong": 555.56
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9565572403868409,
+              "commonPsfRatio": 0.9564951142104625,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1085,
+              "backgroundPixelsLong": 1088,
+              "effectiveAreaShort": 555.44,
+              "effectiveAreaLong": 555.56
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9550200957431927,
+              "commonPsfRatio": 0.9549576838865288,
+              "offsetShort": -0.008468341827392579,
+              "offsetLong": -0.005126876831054688,
+              "backgroundPixelsShort": 1273,
+              "backgroundPixelsLong": 1267,
+              "effectiveAreaShort": 555.44,
+              "effectiveAreaLong": 555.56
+            }
+          },
+          "nativeFractionalDifference": -0.03688608300035601,
+          "commonPsfFractionalDifference": -0.03685623535406224,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.004688645481103038,
+            "5\u20137": -0.03685623535406224,
+            "6\u20138": -0.03835871601991592
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430677585092480",
+      "cohort": "held",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9588186497112887,
+          "commonPsfRatio": 0.962330828332263,
+          "supportShort": 1.0,
+          "supportLong": 0.9999999999999998,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9202802184027246,
+              "commonPsfRatio": 0.9232049019551999,
+              "offsetShort": -0.04618398348490397,
+              "offsetLong": -0.025614166259765626,
+              "backgroundPixelsShort": 647,
+              "backgroundPixelsLong": 647,
+              "effectiveAreaShort": 283.28000000000003,
+              "effectiveAreaLong": 283.91999999999996
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9588186497112887,
+              "commonPsfRatio": 0.962330828332263,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1090,
+              "backgroundPixelsLong": 1083,
+              "effectiveAreaShort": 283.28000000000003,
+              "effectiveAreaLong": 283.91999999999996
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9694640439789408,
+              "commonPsfRatio": 0.9730132863341073,
+              "offsetShort": -0.004785410563151042,
+              "offsetLong": -0.009267311096191406,
+              "backgroundPixelsShort": 1268,
+              "backgroundPixelsLong": 1237,
+              "effectiveAreaShort": 283.28000000000003,
+              "effectiveAreaLong": 283.91999999999996
+            }
+          },
+          "nativeFractionalDifference": -0.011677791980121643,
+          "commonPsfFractionalDifference": -0.0067873935062984225,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.0157871218588429,
+            "5\u20137": -0.0067873935062984225,
+            "6\u20138": 0.017540370972021213
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 1.0136685917805255,
+          "commonPsfRatio": 1.0132774623899268,
+          "supportShort": 1.0,
+          "supportLong": 0.9999999999999998,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9296792397669802,
+              "commonPsfRatio": 0.9293704616555185,
+              "offsetShort": -0.04618398348490397,
+              "offsetLong": -0.025614166259765626,
+              "backgroundPixelsShort": 647,
+              "backgroundPixelsLong": 647,
+              "effectiveAreaShort": 555.24,
+              "effectiveAreaLong": 555.88
+            },
+            "5\u20137": {
+              "nativeRatio": 1.0136685917805255,
+              "commonPsfRatio": 1.0132774623899268,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1090,
+              "backgroundPixelsLong": 1083,
+              "effectiveAreaShort": 555.24,
+              "effectiveAreaLong": 555.88
+            },
+            "6\u20138": {
+              "nativeRatio": 1.0346827414426414,
+              "commonPsfRatio": 1.03429729209619,
+              "offsetShort": -0.004785410563151042,
+              "offsetLong": -0.009267311096191406,
+              "backgroundPixelsShort": 1268,
+              "backgroundPixelsLong": 1237,
+              "effectiveAreaShort": 555.24,
+              "effectiveAreaLong": 555.88
+            }
+          },
+          "nativeFractionalDifference": 0.020616735465238678,
+          "commonPsfFractionalDifference": 0.02032081006780495,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.026155997279040832,
+            "5\u20137": 0.02032081006780495,
+            "6\u20138": 0.04153617775035201
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430707610350080",
+      "cohort": "held",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9684036762093835,
+          "commonPsfRatio": 0.9656437914546133,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9755095614304091,
+              "commonPsfRatio": 0.9726397275000713,
+              "offsetShort": 0.01199808120727539,
+              "offsetLong": 0.008825054168701172,
+              "backgroundPixelsShort": 646,
+              "backgroundPixelsLong": 648,
+              "effectiveAreaShort": 283.4,
+              "effectiveAreaLong": 283.48
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9684036762093835,
+              "commonPsfRatio": 0.9656437914546133,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1087,
+              "backgroundPixelsLong": 1084,
+              "effectiveAreaShort": 283.4,
+              "effectiveAreaLong": 283.48
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9730674963116427,
+              "commonPsfRatio": 0.9702500819633454,
+              "offsetShort": 0.005911064147949219,
+              "offsetLong": 0.0038627052307128908,
+              "backgroundPixelsShort": 1273,
+              "backgroundPixelsLong": 1273,
+              "effectiveAreaShort": 283.4,
+              "effectiveAreaLong": 283.48
+            }
+          },
+          "nativeFractionalDifference": -0.001797827134445651,
+          "commonPsfFractionalDifference": -0.0033681153941449438,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.036914495980145734,
+            "5\u20137": -0.0033681153941449438,
+            "6\u20138": 0.014650716699067035
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9928307958442286,
+          "commonPsfRatio": 0.9869482731154929,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 1.00768505159893,
+              "commonPsfRatio": 1.001374314649663,
+              "offsetShort": 0.01199808120727539,
+              "offsetLong": 0.008825054168701172,
+              "backgroundPixelsShort": 646,
+              "backgroundPixelsLong": 648,
+              "effectiveAreaShort": 555.76,
+              "effectiveAreaLong": 555.9200000000001
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9928307958442286,
+              "commonPsfRatio": 0.9869482731154929,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1087,
+              "backgroundPixelsLong": 1084,
+              "effectiveAreaShort": 555.76,
+              "effectiveAreaLong": 555.9200000000001
+            },
+            "6\u20138": {
+              "nativeRatio": 1.0022109196801912,
+              "commonPsfRatio": 0.9961112110386837,
+              "offsetShort": 0.005911064147949219,
+              "offsetLong": 0.0038627052307128908,
+              "backgroundPixelsShort": 1273,
+              "backgroundPixelsLong": 1273,
+              "effectiveAreaShort": 555.76,
+              "effectiveAreaLong": 555.9200000000001
+            }
+          },
+          "nativeFractionalDifference": -0.0003638921632030945,
+          "commonPsfFractionalDifference": -0.006191394857346322,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.04929348525157584,
+            "5\u20137": -0.006191394857346322,
+            "6\u20138": 0.003082838259058862
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430776329828864",
+      "cohort": "held",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9420711050142416,
+          "commonPsfRatio": 0.9450847741522802,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9511811156633221,
+              "commonPsfRatio": 0.9542289478956247,
+              "offsetShort": -0.0039832750956217446,
+              "offsetLong": -0.007787399291992188,
+              "backgroundPixelsShort": 641,
+              "backgroundPixelsLong": 648,
+              "effectiveAreaShort": 283.40000000000003,
+              "effectiveAreaLong": 283.48
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9420711050142416,
+              "commonPsfRatio": 0.9450847741522802,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1093,
+              "backgroundPixelsLong": 1085,
+              "effectiveAreaShort": 283.40000000000003,
+              "effectiveAreaLong": 283.48
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9456243983989749,
+              "commonPsfRatio": 0.9487611004210174,
+              "offsetShort": 0.013746515909830729,
+              "offsetLong": 0.01143533706665039,
+              "backgroundPixelsShort": 1277,
+              "backgroundPixelsLong": 1260,
+              "effectiveAreaShort": 283.40000000000003,
+              "effectiveAreaLong": 283.48
+            }
+          },
+          "nativeFractionalDifference": -0.02894067100201092,
+          "commonPsfFractionalDifference": -0.02458688399286757,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.017287080284085876,
+            "5\u20137": -0.02458688399286757,
+            "6\u20138": -0.0078216447347349
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9753074657345503,
+          "commonPsfRatio": 0.9771732875366319,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9928869735467503,
+              "commonPsfRatio": 0.9947411180512878,
+              "offsetShort": -0.0039832750956217446,
+              "offsetLong": -0.007787399291992188,
+              "backgroundPixelsShort": 641,
+              "backgroundPixelsLong": 648,
+              "effectiveAreaShort": 555.72,
+              "effectiveAreaLong": 555.6800000000001
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9753074657345503,
+              "commonPsfRatio": 0.9771732875366319,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1093,
+              "backgroundPixelsLong": 1085,
+              "effectiveAreaShort": 555.72,
+              "effectiveAreaLong": 555.6800000000001
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9849660775688389,
+              "commonPsfRatio": 0.9869707039998681,
+              "offsetShort": 0.013746515909830729,
+              "offsetLong": 0.01143533706665039,
+              "backgroundPixelsShort": 1277,
+              "backgroundPixelsLong": 1260,
+              "effectiveAreaShort": 555.72,
+              "effectiveAreaLong": 555.6800000000001
+            }
+          },
+          "nativeFractionalDifference": -0.018007335114912815,
+          "commonPsfFractionalDifference": -0.01603432690154738,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.04234286761015671,
+            "5\u20137": -0.01603432690154738,
+            "6\u20138": -0.006121641764875063
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430810689578368",
+      "cohort": "training",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9175983519264553,
+          "commonPsfRatio": 0.9234690871248747,
+          "supportShort": 1.0,
+          "supportLong": 1.0000000000000002,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9045200865799657,
+              "commonPsfRatio": 0.9100033080108355,
+              "offsetShort": -0.01687730153401693,
+              "offsetLong": -0.010633010864257813,
+              "backgroundPixelsShort": 643,
+              "backgroundPixelsLong": 654,
+              "effectiveAreaShort": 284.0,
+              "effectiveAreaLong": 283.32000000000005
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9175983519264553,
+              "commonPsfRatio": 0.9234690871248747,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1095,
+              "backgroundPixelsLong": 1087,
+              "effectiveAreaShort": 284.0,
+              "effectiveAreaLong": 283.32000000000005
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9245185820273758,
+              "commonPsfRatio": 0.9307355808494662,
+              "offsetShort": 0.015890216827392577,
+              "offsetLong": 0.0122552490234375,
+              "backgroundPixelsShort": 1275,
+              "backgroundPixelsLong": 1257,
+              "effectiveAreaShort": 284.0,
+              "effectiveAreaLong": 283.32000000000005
+            }
+          },
+          "nativeFractionalDifference": -0.054166468784864974,
+          "commonPsfFractionalDifference": -0.04689623148706312,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.0298611142569728,
+            "5\u20137": -0.04689623148706312,
+            "6\u20138": -0.0266720490708392
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9796968691316443,
+          "commonPsfRatio": 0.9794925004808321,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 0.9999999999999998,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9485044811512019,
+              "commonPsfRatio": 0.9482951842401459,
+              "offsetShort": -0.01687730153401693,
+              "offsetLong": -0.010633010864257813,
+              "backgroundPixelsShort": 643,
+              "backgroundPixelsLong": 654,
+              "effectiveAreaShort": 555.8000000000001,
+              "effectiveAreaLong": 555.3599999999999
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9796968691316443,
+              "commonPsfRatio": 0.9794925004808321,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1095,
+              "backgroundPixelsLong": 1087,
+              "effectiveAreaShort": 555.8000000000001,
+              "effectiveAreaLong": 555.3599999999999
+            },
+            "6\u20138": {
+              "nativeRatio": 1.0008964816449322,
+              "commonPsfRatio": 1.000690394193096,
+              "offsetShort": 0.015890216827392577,
+              "offsetLong": 0.0122552490234375,
+              "backgroundPixelsShort": 1275,
+              "backgroundPixelsLong": 1257,
+              "effectiveAreaShort": 555.8000000000001,
+              "effectiveAreaLong": 555.3599999999999
+            }
+          },
+          "nativeFractionalDifference": -0.013587844758687795,
+          "commonPsfFractionalDifference": -0.013698992979913727,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.006325662280693867,
+            "5\u20137": -0.013698992979913727,
+            "6\u20138": 0.007694070403154729
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430845049310720",
+      "cohort": "held",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9563828319864794,
+          "commonPsfRatio": 0.9610538155812656,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.959373697759084,
+              "commonPsfRatio": 0.9640186849044953,
+              "offsetShort": -0.0033285935719807942,
+              "offsetLong": -0.004138641357421875,
+              "backgroundPixelsShort": 635,
+              "backgroundPixelsLong": 651,
+              "effectiveAreaShort": 283.88,
+              "effectiveAreaLong": 283.56
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9563828319864794,
+              "commonPsfRatio": 0.9610538155812656,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1096,
+              "backgroundPixelsLong": 1084,
+              "effectiveAreaShort": 283.88,
+              "effectiveAreaLong": 283.56
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9660970423471861,
+              "commonPsfRatio": 0.9707608501091651,
+              "offsetShort": -0.005598370234171549,
+              "offsetLong": -0.008473186492919922,
+              "backgroundPixelsShort": 1275,
+              "backgroundPixelsLong": 1264,
+              "effectiveAreaShort": 283.88,
+              "effectiveAreaLong": 283.56
+            }
+          },
+          "nativeFractionalDifference": -0.014188561616113149,
+          "commonPsfFractionalDifference": -0.00810538636863034,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.027723750645497258,
+            "5\u20137": -0.00810538636863034,
+            "6\u20138": 0.015184858643352506
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 1.0248483773282786,
+          "commonPsfRatio": 1.0202335575339994,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 1.0295687970631604,
+              "commonPsfRatio": 1.025029588744765,
+              "offsetShort": -0.0033285935719807942,
+              "offsetLong": -0.004138641357421875,
+              "backgroundPixelsShort": 635,
+              "backgroundPixelsLong": 651,
+              "effectiveAreaShort": 555.76,
+              "effectiveAreaLong": 555.84
+            },
+            "5\u20137": {
+              "nativeRatio": 1.0248483773282786,
+              "commonPsfRatio": 1.0202335575339994,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1096,
+              "backgroundPixelsLong": 1084,
+              "effectiveAreaShort": 555.76,
+              "effectiveAreaLong": 555.84
+            },
+            "6\u20138": {
+              "nativeRatio": 1.0423390398544425,
+              "commonPsfRatio": 1.037802685821846,
+              "offsetShort": -0.005598370234171549,
+              "offsetLong": -0.008473186492919922,
+              "backgroundPixelsShort": 1275,
+              "backgroundPixelsLong": 1264,
+              "effectiveAreaShort": 555.76,
+              "effectiveAreaLong": 555.84
+            }
+          },
+          "nativeFractionalDifference": 0.03187315232719046,
+          "commonPsfFractionalDifference": 0.027325257413913562,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.07408074475754267,
+            "5\u20137": 0.027325257413913562,
+            "6\u20138": 0.04506610518072418
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430845049318528",
+      "cohort": "training",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9733465141925215,
+          "commonPsfRatio": 0.971351336839698,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9523123633935898,
+              "commonPsfRatio": 0.9503674137734327,
+              "offsetShort": -0.006272252400716146,
+              "offsetLong": 0.003238639831542969,
+              "backgroundPixelsShort": 641,
+              "backgroundPixelsLong": 654,
+              "effectiveAreaShort": 283.6,
+              "effectiveAreaLong": 283.52
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9733465141925215,
+              "commonPsfRatio": 0.971351336839698,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1092,
+              "backgroundPixelsLong": 1086,
+              "effectiveAreaShort": 283.6,
+              "effectiveAreaLong": 283.52
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9610662162308251,
+              "commonPsfRatio": 0.9591257389939256,
+              "offsetShort": -0.009402926762898764,
+              "offsetLong": -0.003660316467285156,
+              "backgroundPixelsShort": 1282,
+              "backgroundPixelsLong": 1259,
+              "effectiveAreaShort": 283.6,
+              "effectiveAreaLong": 283.52
+            }
+          },
+          "nativeFractionalDifference": 0.0032971056256236864,
+          "commonPsfFractionalDifference": 0.002522588573455442,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.0131703651275763,
+            "5\u20137": 0.002522588573455442,
+            "6\u20138": 0.0030173009678489127
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 1.0257055392609138,
+          "commonPsfRatio": 1.0244435314940215,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9832948077695794,
+              "commonPsfRatio": 0.9820326160272338,
+              "offsetShort": -0.006272252400716146,
+              "offsetLong": 0.003238639831542969,
+              "backgroundPixelsShort": 641,
+              "backgroundPixelsLong": 654,
+              "effectiveAreaShort": 555.8,
+              "effectiveAreaLong": 555.9200000000001
+            },
+            "5\u20137": {
+              "nativeRatio": 1.0257055392609138,
+              "commonPsfRatio": 1.0244435314940215,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1092,
+              "backgroundPixelsLong": 1086,
+              "effectiveAreaShort": 555.8,
+              "effectiveAreaLong": 555.9200000000001
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9998258541251147,
+              "commonPsfRatio": 0.9985941935347772,
+              "offsetShort": -0.009402926762898764,
+              "offsetLong": -0.003660316467285156,
+              "backgroundPixelsShort": 1282,
+              "backgroundPixelsLong": 1259,
+              "effectiveAreaShort": 555.8,
+              "effectiveAreaLong": 555.9200000000001
+            }
+          },
+          "nativeFractionalDifference": 0.032736189635976576,
+          "commonPsfFractionalDifference": 0.03156449513575388,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.029026220492228916,
+            "5\u20137": 0.03156449513575388,
+            "6\u20138": 0.005583198762914465
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430883743494272",
+      "cohort": "training",
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9284569713758563,
+          "commonPsfRatio": 0.9284150753177285,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9257063534317392,
+              "commonPsfRatio": 0.9256594549235498,
+              "offsetShort": -0.016751988728841146,
+              "offsetLong": -0.009531517028808594,
+              "backgroundPixelsShort": 650,
+              "backgroundPixelsLong": 644,
+              "effectiveAreaShort": 283.76,
+              "effectiveAreaLong": 283.64
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9284569713758563,
+              "commonPsfRatio": 0.9284150753177285,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1084,
+              "backgroundPixelsLong": 1091,
+              "effectiveAreaShort": 283.76,
+              "effectiveAreaLong": 283.64
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9270239919800866,
+              "commonPsfRatio": 0.9269791596419475,
+              "offsetShort": 0.006850274403889974,
+              "offsetLong": 0.009469718933105468,
+              "backgroundPixelsShort": 1263,
+              "backgroundPixelsLong": 1277,
+              "effectiveAreaShort": 283.76,
+              "effectiveAreaLong": 283.64
+            }
+          },
+          "nativeFractionalDifference": -0.04297372159173207,
+          "commonPsfFractionalDifference": -0.0417915235424734,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.0131703651275763,
+            "5\u20137": -0.0417915235424734,
+            "6\u20138": -0.030600371821113748
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9368811833365804,
+          "commonPsfRatio": 0.9363739064489174,
+          "supportShort": 0.9999999999999998,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9314331491647373,
+              "commonPsfRatio": 0.9309357425082428,
+              "offsetShort": -0.016751988728841146,
+              "offsetLong": -0.009531517028808594,
+              "backgroundPixelsShort": 650,
+              "backgroundPixelsLong": 644,
+              "effectiveAreaShort": 555.9599999999999,
+              "effectiveAreaLong": 555.96
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9368811833365804,
+              "commonPsfRatio": 0.9363739064489174,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1084,
+              "backgroundPixelsLong": 1091,
+              "effectiveAreaShort": 555.9599999999999,
+              "effectiveAreaLong": 555.96
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9341259599260914,
+              "commonPsfRatio": 0.9336167669122836,
+              "offsetShort": 0.006850274403889974,
+              "offsetLong": 0.009469718933105468,
+              "backgroundPixelsShort": 1263,
+              "backgroundPixelsLong": 1277,
+              "effectiveAreaShort": 555.9599999999999,
+              "effectiveAreaLong": 555.96
+            }
+          },
+          "nativeFractionalDifference": -0.056697008658209036,
+          "commonPsfFractionalDifference": -0.057117306743511564,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.024515812407784776,
+            "5\u20137": -0.057117306743511564,
+            "6\u20138": -0.059848994748186835
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661431467858944768",
+      "cohort": "bright",
+      "gaiaScreen": true,
+      "nativeOriginal": -0.06539349172215092,
+      "peakFractionOfThreshold": 0.798815160753281,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.906706479938095,
+          "commonPsfRatio": 0.9065135714435516,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9052242537824982,
+              "commonPsfRatio": 0.9050297811333353,
+              "offsetShort": -0.005837249755859375,
+              "offsetLong": -0.00048797607421875,
+              "backgroundPixelsShort": 647,
+              "backgroundPixelsLong": 649,
+              "effectiveAreaShort": 283.08,
+              "effectiveAreaLong": 283.12
+            },
+            "5\u20137": {
+              "nativeRatio": 0.906706479938095,
+              "commonPsfRatio": 0.9065135714435516,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1087,
+              "backgroundPixelsLong": 1089,
+              "effectiveAreaShort": 283.08,
+              "effectiveAreaLong": 283.12
+            },
+            "6\u20138": {
+              "nativeRatio": 0.905269258191441,
+              "commonPsfRatio": 0.9050739819828102,
+              "offsetShort": 0.008446693420410156,
+              "offsetLong": 0.012295150756835937,
+              "backgroundPixelsShort": 1272,
+              "backgroundPixelsLong": 1266,
+              "effectiveAreaShort": 283.08,
+              "effectiveAreaLong": 283.12
+            }
+          },
+          "nativeFractionalDifference": -0.06539349172215103,
+          "commonPsfFractionalDifference": -0.06439585991887442,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.03516330577724103,
+            "5\u20137": -0.06439585991887442,
+            "6\u20138": -0.05350797536007823
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.914962648017948,
+          "commonPsfRatio": 0.9155548954250562,
+          "supportShort": 0.9999999999999996,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9120805374413035,
+              "commonPsfRatio": 0.9126657473393844,
+              "offsetShort": -0.005837249755859375,
+              "offsetLong": -0.00048797607421875,
+              "backgroundPixelsShort": 647,
+              "backgroundPixelsLong": 649,
+              "effectiveAreaShort": 555.1199999999999,
+              "effectiveAreaLong": 554.84
+            },
+            "5\u20137": {
+              "nativeRatio": 0.914962648017948,
+              "commonPsfRatio": 0.9155548954250562,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1087,
+              "backgroundPixelsLong": 1089,
+              "effectiveAreaShort": 555.1199999999999,
+              "effectiveAreaLong": 554.84
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9122311290241875,
+              "commonPsfRatio": 0.9128216167898581,
+              "offsetShort": 0.008446693420410156,
+              "offsetLong": 0.012295150756835937,
+              "backgroundPixelsShort": 1272,
+              "backgroundPixelsLong": 1266,
+              "effectiveAreaShort": 555.1199999999999,
+              "effectiveAreaLong": 554.84
+            }
+          },
+          "nativeFractionalDifference": -0.07876578354625019,
+          "commonPsfFractionalDifference": -0.07808103186434356,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.043660089054193385,
+            "5\u20137": -0.07808103186434356,
+            "6\u20138": -0.08078968688744614
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661431227340818560",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.03179931501493671,
+      "peakFractionOfThreshold": 0.8854511253810728,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9392977977160373,
+          "commonPsfRatio": 0.9413500311722973,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9394447311264971,
+              "commonPsfRatio": 0.9415041708530851,
+              "offsetShort": 0.012311585744222007,
+              "offsetLong": 0.010982646942138671,
+              "backgroundPixelsShort": 636,
+              "backgroundPixelsLong": 649,
+              "effectiveAreaShort": 283.1600000000001,
+              "effectiveAreaLong": 283.56
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9392977977160373,
+              "commonPsfRatio": 0.9413500311722973,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1096,
+              "backgroundPixelsLong": 1084,
+              "effectiveAreaShort": 283.1600000000001,
+              "effectiveAreaLong": 283.56
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9386907635923588,
+              "commonPsfRatio": 0.9407327176340469,
+              "offsetShort": -0.014559205373128256,
+              "offsetLong": -0.011304454803466797,
+              "backgroundPixelsShort": 1272,
+              "backgroundPixelsLong": 1252,
+              "effectiveAreaShort": 283.1600000000001,
+              "effectiveAreaLong": 283.56
+            }
+          },
+          "nativeFractionalDifference": -0.031799315014936824,
+          "commonPsfFractionalDifference": -0.02844147713331735,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.0037214141895722808,
+            "5\u20137": -0.02844147713331735,
+            "6\u20138": -0.01621742279254268
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9467448182670857,
+          "commonPsfRatio": 0.9445511491164243,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9470396786954556,
+              "commonPsfRatio": 0.9448327877380231,
+              "offsetShort": 0.012311585744222007,
+              "offsetLong": 0.010982646942138671,
+              "backgroundPixelsShort": 636,
+              "backgroundPixelsLong": 649,
+              "effectiveAreaShort": 555.0,
+              "effectiveAreaLong": 555.2
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9467448182670857,
+              "commonPsfRatio": 0.9445511491164243,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1096,
+              "backgroundPixelsLong": 1084,
+              "effectiveAreaShort": 555.0,
+              "effectiveAreaLong": 555.2
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9456671118739911,
+              "commonPsfRatio": 0.9434922678139233,
+              "offsetShort": -0.014559205373128256,
+              "offsetLong": -0.011304454803466797,
+              "backgroundPixelsShort": 1272,
+              "backgroundPixelsLong": 1252,
+              "effectiveAreaShort": 555.0,
+              "effectiveAreaLong": 555.2
+            }
+          },
+          "nativeFractionalDifference": -0.046765763906006175,
+          "commonPsfFractionalDifference": -0.048883223610000526,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.009953746244787065,
+            "5\u20137": -0.048883223610000526,
+            "6\u20138": -0.04990437675385939
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430471426582272",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.023464085748319263,
+      "peakFractionOfThreshold": 0.8798296253053988,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9473842023375264,
+          "commonPsfRatio": 0.9477848709680636,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9464918762460433,
+              "commonPsfRatio": 0.9468924199110538,
+              "offsetShort": 0.016283051172892252,
+              "offsetLong": 0.01854228973388672,
+              "backgroundPixelsShort": 640,
+              "backgroundPixelsLong": 651,
+              "effectiveAreaShort": 283.08,
+              "effectiveAreaLong": 283.36
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9473842023375264,
+              "commonPsfRatio": 0.9477848709680636,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1088,
+              "backgroundPixelsLong": 1085,
+              "effectiveAreaShort": 283.08,
+              "effectiveAreaLong": 283.36
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9461031771480843,
+              "commonPsfRatio": 0.9465001045094665,
+              "offsetShort": -0.008007224400838215,
+              "offsetLong": -0.0030521392822265626,
+              "backgroundPixelsShort": 1275,
+              "backgroundPixelsLong": 1269,
+              "effectiveAreaShort": 283.08,
+              "effectiveAreaLong": 283.36
+            }
+          },
+          "nativeFractionalDifference": -0.023464085748319263,
+          "commonPsfFractionalDifference": -0.021800139437632704,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.00946573389828842,
+            "5\u20137": -0.021800139437632704,
+            "6\u20138": -0.010186108458836274
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9577255792516458,
+          "commonPsfRatio": 0.9572934268092995,
+          "supportShort": 0.9999999999999998,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9561031245956955,
+              "commonPsfRatio": 0.9556686569001739,
+              "offsetShort": 0.016283051172892252,
+              "offsetLong": 0.01854228973388672,
+              "backgroundPixelsShort": 640,
+              "backgroundPixelsLong": 651,
+              "effectiveAreaShort": 555.16,
+              "effectiveAreaLong": 555.36
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9577255792516458,
+              "commonPsfRatio": 0.9572934268092995,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1088,
+              "backgroundPixelsLong": 1085,
+              "effectiveAreaShort": 555.16,
+              "effectiveAreaLong": 555.36
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9552241755069469,
+              "commonPsfRatio": 0.9547962482009257,
+              "offsetShort": -0.008007224400838215,
+              "offsetLong": -0.0030521392822265626,
+              "backgroundPixelsShort": 1275,
+              "backgroundPixelsLong": 1269,
+              "effectiveAreaShort": 555.16,
+              "effectiveAreaLong": 555.36
+            }
+          },
+          "nativeFractionalDifference": -0.03570973581175474,
+          "commonPsfFractionalDifference": -0.036052373640202084,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.001400656152543256,
+            "5\u20137": -0.036052373640202084,
+            "6\u20138": -0.038521281568738686
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661431399139490944",
+      "cohort": "bright",
+      "gaiaScreen": true,
+      "nativeOriginal": -0.06050125342583257,
+      "peakFractionOfThreshold": 0.7675293507167412,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9114526743261985,
+          "commonPsfRatio": 0.9115026079281976,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9142151505806515,
+              "commonPsfRatio": 0.9142714521259434,
+              "offsetShort": 0.019363085428873696,
+              "offsetLong": 0.009227733612060546,
+              "backgroundPixelsShort": 650,
+              "backgroundPixelsLong": 648,
+              "effectiveAreaShort": 283.36,
+              "effectiveAreaLong": 283.2
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9114526743261985,
+              "commonPsfRatio": 0.9115026079281976,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1086,
+              "backgroundPixelsLong": 1089,
+              "effectiveAreaShort": 283.36,
+              "effectiveAreaLong": 283.2
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9124067801802532,
+              "commonPsfRatio": 0.9124587127615156,
+              "offsetShort": -0.0045680046081542965,
+              "offsetLong": -0.007100543975830078,
+              "backgroundPixelsShort": 1266,
+              "backgroundPixelsLong": 1272,
+              "effectiveAreaShort": 283.36,
+              "effectiveAreaLong": 283.2
+            }
+          },
+          "nativeFractionalDifference": -0.06050125342583246,
+          "commonPsfFractionalDifference": -0.0592467222367794,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.02531091917573458,
+            "5\u20137": -0.0592467222367794,
+            "6\u20138": -0.04578530414722892
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9167957104232023,
+          "commonPsfRatio": 0.9169629881251411,
+          "supportShort": 0.9999999999999998,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9222003617776405,
+              "commonPsfRatio": 0.9223745852573343,
+              "offsetShort": 0.019363085428873696,
+              "offsetLong": 0.009227733612060546,
+              "backgroundPixelsShort": 650,
+              "backgroundPixelsLong": 648,
+              "effectiveAreaShort": 555.12,
+              "effectiveAreaLong": 555.2
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9167957104232023,
+              "commonPsfRatio": 0.9169629881251411,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1086,
+              "backgroundPixelsLong": 1089,
+              "effectiveAreaShort": 555.12,
+              "effectiveAreaLong": 555.2
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9186157195846285,
+              "commonPsfRatio": 0.9187841416000079,
+              "offsetShort": -0.0045680046081542965,
+              "offsetLong": -0.007100543975830078,
+              "backgroundPixelsShort": 1266,
+              "backgroundPixelsLong": 1272,
+              "effectiveAreaShort": 555.12,
+              "effectiveAreaLong": 555.2
+            }
+          },
+          "nativeFractionalDifference": -0.07692015650095674,
+          "commonPsfFractionalDifference": -0.07666315143402924,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.03348665018360242,
+            "5\u20137": -0.07666315143402924,
+            "6\u20138": -0.0747854312948214
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661431158621336192",
+      "cohort": "bright",
+      "gaiaScreen": true,
+      "nativeOriginal": -0.061164031841214106,
+      "peakFractionOfThreshold": 0.8765864521848177,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9108096812818889,
+          "commonPsfRatio": 0.9110281317552719,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9108224127638487,
+              "commonPsfRatio": 0.9110413499484148,
+              "offsetShort": 0.007940991719563802,
+              "offsetLong": 0.007192573547363281,
+              "backgroundPixelsShort": 645,
+              "backgroundPixelsLong": 640,
+              "effectiveAreaShort": 283.55999999999995,
+              "effectiveAreaLong": 283.28
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9108096812818889,
+              "commonPsfRatio": 0.9110281317552719,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1085,
+              "backgroundPixelsLong": 1089,
+              "effectiveAreaShort": 283.55999999999995,
+              "effectiveAreaLong": 283.28
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9116587337890362,
+              "commonPsfRatio": 0.9118788234414092,
+              "offsetShort": 0.006646537780761718,
+              "offsetLong": 0.002903709411621094,
+              "backgroundPixelsShort": 1273,
+              "backgroundPixelsLong": 1273,
+              "effectiveAreaShort": 283.55999999999995,
+              "effectiveAreaLong": 283.28
+            }
+          },
+          "nativeFractionalDifference": -0.06116403184121355,
+          "commonPsfFractionalDifference": -0.05973642463698969,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.028754475588945394,
+            "5\u20137": -0.05973642463698969,
+            "6\u20138": -0.04639173039257527
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9171002334336128,
+          "commonPsfRatio": 0.9175122803355323,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9171464815859415,
+              "commonPsfRatio": 0.9175602774119448,
+              "offsetShort": 0.007940991719563802,
+              "offsetLong": 0.007192573547363281,
+              "backgroundPixelsShort": 645,
+              "backgroundPixelsLong": 640,
+              "effectiveAreaShort": 555.44,
+              "effectiveAreaLong": 555.48
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9171002334336128,
+              "commonPsfRatio": 0.9175122803355323,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1085,
+              "backgroundPixelsLong": 1089,
+              "effectiveAreaShort": 555.44,
+              "effectiveAreaLong": 555.48
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9187466423360567,
+              "commonPsfRatio": 0.9191621594201123,
+              "offsetShort": 0.006646537780761718,
+              "offsetLong": 0.002903709411621094,
+              "backgroundPixelsShort": 1273,
+              "backgroundPixelsLong": 1273,
+              "effectiveAreaShort": 555.44,
+              "effectiveAreaLong": 555.48
+            }
+          },
+          "nativeFractionalDifference": -0.07661354615189453,
+          "commonPsfFractionalDifference": -0.07611004106310637,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.038531339051950386,
+            "5\u20137": -0.07611004106310637,
+            "6\u20138": -0.074404767786871
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430574505824000",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.027946090143061597,
+      "peakFractionOfThreshold": 0.9244989297528702,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9430359954805976,
+          "commonPsfRatio": 0.9435992400532147,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9439235869287765,
+              "commonPsfRatio": 0.9444899704596051,
+              "offsetShort": 0.006653722127278646,
+              "offsetLong": 0.002985973358154297,
+              "backgroundPixelsShort": 647,
+              "backgroundPixelsLong": 649,
+              "effectiveAreaShort": 283.4,
+              "effectiveAreaLong": 283.48
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9430359954805976,
+              "commonPsfRatio": 0.9435992400532147,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1089,
+              "backgroundPixelsLong": 1086,
+              "effectiveAreaShort": 283.4,
+              "effectiveAreaLong": 283.48
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9435895690889777,
+              "commonPsfRatio": 0.9441538117641533,
+              "offsetShort": -0.002130572001139323,
+              "offsetLong": -0.00406351089477539,
+              "backgroundPixelsShort": 1276,
+              "backgroundPixelsLong": 1265,
+              "effectiveAreaShort": 283.4,
+              "effectiveAreaLong": 283.48
+            }
+          },
+          "nativeFractionalDifference": -0.02794609014306182,
+          "commonPsfFractionalDifference": -0.02612008977941105,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.006904523830847165,
+            "5\u20137": -0.02612008977941105,
+            "6\u20138": -0.012639772374844926
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9502044373936462,
+          "commonPsfRatio": 0.9501617842986018,
+          "supportShort": 1.0,
+          "supportLong": 0.9999999999999998,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9519448339505501,
+              "commonPsfRatio": 0.9519028916468373,
+              "offsetShort": 0.006653722127278646,
+              "offsetLong": 0.002985973358154297,
+              "backgroundPixelsShort": 647,
+              "backgroundPixelsLong": 649,
+              "effectiveAreaShort": 555.56,
+              "effectiveAreaLong": 555.5999999999999
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9502044373936462,
+              "commonPsfRatio": 0.9501617842986018,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1089,
+              "backgroundPixelsLong": 1086,
+              "effectiveAreaShort": 555.56,
+              "effectiveAreaLong": 555.5999999999999
+            },
+            "6\u20138": {
+              "nativeRatio": 0.951263437083738,
+              "commonPsfRatio": 0.9512213514515476,
+              "offsetShort": -0.002130572001139323,
+              "offsetLong": -0.00406351089477539,
+              "backgroundPixelsShort": 1276,
+              "backgroundPixelsLong": 1265,
+              "effectiveAreaShort": 555.56,
+              "effectiveAreaLong": 555.5999999999999
+            }
+          },
+          "nativeFractionalDifference": -0.043282430982864994,
+          "commonPsfFractionalDifference": -0.04323358859238946,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.0025453137904696277,
+            "5\u20137": -0.04323358859238946,
+            "6\u20138": -0.04212119846367057
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661431119927254656",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.06916080673330993,
+      "peakFractionOfThreshold": 0.7982097684374392,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9030516274388544,
+          "commonPsfRatio": 0.9039387470397146,
+          "supportShort": 1.0,
+          "supportLong": 0.9999999999999998,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9035542477131885,
+              "commonPsfRatio": 0.9044427282889378,
+              "offsetShort": 0.0,
+              "offsetLong": -0.0015791702270507814,
+              "backgroundPixelsShort": 645,
+              "backgroundPixelsLong": 633,
+              "effectiveAreaShort": 283.03999999999996,
+              "effectiveAreaLong": 283.43999999999994
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9030516274388544,
+              "commonPsfRatio": 0.9039387470397146,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1095,
+              "backgroundPixelsLong": 1095,
+              "effectiveAreaShort": 283.03999999999996,
+              "effectiveAreaLong": 283.43999999999994
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9059269763675206,
+              "commonPsfRatio": 0.906826790811049,
+              "offsetShort": 0.01711889902750651,
+              "offsetLong": 0.006452598571777344,
+              "backgroundPixelsShort": 1248,
+              "backgroundPixelsLong": 1273,
+              "effectiveAreaShort": 283.03999999999996,
+              "effectiveAreaLong": 283.43999999999994
+            }
+          },
+          "nativeFractionalDifference": -0.06916080673330993,
+          "commonPsfFractionalDifference": -0.06705331199471676,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.0357891527245241,
+            "5\u20137": -0.06705331199471676,
+            "6\u20138": -0.05167495440303793
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9093732694674439,
+          "commonPsfRatio": 0.9102318276296174,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9103447622535632,
+              "commonPsfRatio": 0.911204319496675,
+              "offsetShort": 0.0,
+              "offsetLong": -0.0015791702270507814,
+              "backgroundPixelsShort": 645,
+              "backgroundPixelsLong": 633,
+              "effectiveAreaShort": 555.1600000000001,
+              "effectiveAreaLong": 555.52
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9093732694674439,
+              "commonPsfRatio": 0.9102318276296174,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1095,
+              "backgroundPixelsLong": 1095,
+              "effectiveAreaShort": 555.1600000000001,
+              "effectiveAreaLong": 555.52
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9150340352670888,
+              "commonPsfRatio": 0.915907618502914,
+              "offsetShort": 0.01711889902750651,
+              "offsetLong": 0.006452598571777344,
+              "backgroundPixelsShort": 1248,
+              "backgroundPixelsLong": 1273,
+              "effectiveAreaShort": 555.1600000000001,
+              "effectiveAreaLong": 555.52
+            }
+          },
+          "nativeFractionalDifference": -0.08439347422913379,
+          "commonPsfFractionalDifference": -0.08344110059840759,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.04519145119528922,
+            "5\u20137": -0.08344110059840759,
+            "6\u20138": -0.07768208672904942
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430986822683648",
+      "cohort": "bright",
+      "gaiaScreen": true,
+      "nativeOriginal": -0.05402722126859272,
+      "peakFractionOfThreshold": 0.813063501329701,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9177334426028003,
+          "commonPsfRatio": 0.9183525224584087,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9199673900110965,
+              "commonPsfRatio": 0.9205938683668177,
+              "offsetShort": 0.013097906112670898,
+              "offsetLong": 0.004827384948730469,
+              "backgroundPixelsShort": 648,
+              "backgroundPixelsLong": 644,
+              "effectiveAreaShort": 283.52000000000004,
+              "effectiveAreaLong": 283.52
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9177334426028003,
+              "commonPsfRatio": 0.9183525224584087,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1087,
+              "backgroundPixelsLong": 1090,
+              "effectiveAreaShort": 283.52000000000004,
+              "effectiveAreaLong": 283.52
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9183145425339361,
+              "commonPsfRatio": 0.9189374833434711,
+              "offsetShort": 0.013454405466715495,
+              "offsetLong": 0.010476703643798829,
+              "backgroundPixelsShort": 1265,
+              "backgroundPixelsLong": 1275,
+              "effectiveAreaShort": 283.52000000000004,
+              "effectiveAreaLong": 283.52
+            }
+          },
+          "nativeFractionalDifference": -0.054027221268592385,
+          "commonPsfFractionalDifference": -0.052176989807443674,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.01857069988957305,
+            "5\u20137": -0.052176989807443674,
+            "6\u20138": -0.03901005172879268
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9225447370624015,
+          "commonPsfRatio": 0.9230682715197897,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9268544794838331,
+              "commonPsfRatio": 0.927386992063366,
+              "offsetShort": 0.013097906112670898,
+              "offsetLong": 0.004827384948730469,
+              "backgroundPixelsShort": 648,
+              "backgroundPixelsLong": 644,
+              "effectiveAreaShort": 555.72,
+              "effectiveAreaLong": 555.32
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9225447370624015,
+              "commonPsfRatio": 0.9230682715197897,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1087,
+              "backgroundPixelsLong": 1090,
+              "effectiveAreaShort": 555.72,
+              "effectiveAreaLong": 555.32
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9236985578565937,
+              "commonPsfRatio": 0.9242275924906812,
+              "offsetShort": 0.013454405466715495,
+              "offsetLong": 0.010476703643798829,
+              "backgroundPixelsShort": 1265,
+              "backgroundPixelsLong": 1275,
+              "effectiveAreaShort": 555.72,
+              "effectiveAreaLong": 555.32
+            }
+          },
+          "nativeFractionalDifference": -0.07113172342906315,
+          "commonPsfFractionalDifference": -0.07051542987686688,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.02823438264482525,
+            "5\u20137": -0.07051542987686688,
+            "6\u20138": -0.06930388253918918
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430368347416576",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.029433611848618924,
+      "peakFractionOfThreshold": 0.9987892153683163,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9415928795194618,
+          "commonPsfRatio": 0.9429629954688721,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.940237132429409,
+              "commonPsfRatio": 0.9415997669084321,
+              "offsetShort": -0.003834088643391927,
+              "offsetLong": 0.0019485092163085938,
+              "backgroundPixelsShort": 644,
+              "backgroundPixelsLong": 649,
+              "effectiveAreaShort": 283.32,
+              "effectiveAreaLong": 283.48
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9415928795194618,
+              "commonPsfRatio": 0.9429629954688721,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1090,
+              "backgroundPixelsLong": 1086,
+              "effectiveAreaShort": 283.32,
+              "effectiveAreaLong": 283.48
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9415676550559015,
+              "commonPsfRatio": 0.9429372198204714,
+              "offsetShort": -0.0012978235880533853,
+              "offsetLong": -0.001118011474609375,
+              "backgroundPixelsShort": 1279,
+              "backgroundPixelsLong": 1263,
+              "effectiveAreaShort": 283.32,
+              "effectiveAreaLong": 283.48
+            }
+          },
+          "nativeFractionalDifference": -0.029433611848618813,
+          "commonPsfFractionalDifference": -0.026776751837175095,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.0038233275010945977,
+            "5\u20137": -0.026776751837175095,
+            "6\u20138": -0.013912038062356302
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9509804524464855,
+          "commonPsfRatio": 0.9508739826614754,
+          "supportShort": 1.0,
+          "supportLong": 1.0000000000000002,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.948346015201,
+              "commonPsfRatio": 0.9482385343590106,
+              "offsetShort": -0.003834088643391927,
+              "offsetLong": 0.0019485092163085938,
+              "backgroundPixelsShort": 644,
+              "backgroundPixelsLong": 649,
+              "effectiveAreaShort": 555.76,
+              "effectiveAreaLong": 555.96
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9509804524464855,
+              "commonPsfRatio": 0.9508739826614754,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1090,
+              "backgroundPixelsLong": 1086,
+              "effectiveAreaShort": 555.76,
+              "effectiveAreaLong": 555.96
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9509258698456446,
+              "commonPsfRatio": 0.9508194402647087,
+              "offsetShort": -0.0012978235880533853,
+              "offsetLong": -0.001118011474609375,
+              "backgroundPixelsShort": 1279,
+              "backgroundPixelsLong": 1263,
+              "effectiveAreaShort": 555.76,
+              "effectiveAreaLong": 555.96
+            }
+          },
+          "nativeFractionalDifference": -0.042501096771345614,
+          "commonPsfFractionalDifference": -0.04251643969930918,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.006385023051532435,
+            "5\u20137": -0.04251643969930918,
+            "6\u20138": -0.042525922564308094
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430815024033408",
+      "cohort": "bright",
+      "gaiaScreen": true,
+      "nativeOriginal": -0.04249791067258768,
+      "peakFractionOfThreshold": 0.7629889083479277,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9289185783086056,
+          "commonPsfRatio": 0.928466653797027,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9294391721028747,
+              "commonPsfRatio": 0.9289842334636133,
+              "offsetShort": 0.022646156946818034,
+              "offsetLong": 0.01947702407836914,
+              "backgroundPixelsShort": 653,
+              "backgroundPixelsLong": 643,
+              "effectiveAreaShort": 283.64,
+              "effectiveAreaLong": 283.52
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9289185783086056,
+              "commonPsfRatio": 0.928466653797027,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1084,
+              "backgroundPixelsLong": 1092,
+              "effectiveAreaShort": 283.64,
+              "effectiveAreaLong": 283.52
+            },
+            "6\u20138": {
+              "nativeRatio": 0.927453537318158,
+              "commonPsfRatio": 0.9270023067762868,
+              "offsetShort": -0.011926571528116861,
+              "offsetLong": -0.006619319915771485,
+              "backgroundPixelsShort": 1266,
+              "backgroundPixelsLong": 1276,
+              "effectiveAreaShort": 283.64,
+              "effectiveAreaLong": 283.52
+            }
+          },
+          "nativeFractionalDifference": -0.04249791067258757,
+          "commonPsfFractionalDifference": -0.041738289878586965,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.009625875871542622,
+            "5\u20137": -0.041738289878586965,
+            "6\u20138": -0.030576165426408508
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9316100362491535,
+          "commonPsfRatio": 0.9322763472241138,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9326341099319087,
+              "commonPsfRatio": 0.9333109043951725,
+              "offsetShort": 0.022646156946818034,
+              "offsetLong": 0.01947702407836914,
+              "backgroundPixelsShort": 653,
+              "backgroundPixelsLong": 643,
+              "effectiveAreaShort": 555.5999999999999,
+              "effectiveAreaLong": 555.8
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9316100362491535,
+              "commonPsfRatio": 0.9322763472241138,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1084,
+              "backgroundPixelsLong": 1092,
+              "effectiveAreaShort": 555.5999999999999,
+              "effectiveAreaLong": 555.8
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9288217034261174,
+              "commonPsfRatio": 0.9294806840804123,
+              "offsetShort": -0.011926571528116861,
+              "offsetLong": -0.006619319915771485,
+              "backgroundPixelsShort": 1266,
+              "backgroundPixelsLong": 1276,
+              "effectiveAreaShort": 555.5999999999999,
+              "effectiveAreaLong": 555.8
+            }
+          },
+          "nativeFractionalDifference": -0.062004286575419676,
+          "commonPsfFractionalDifference": -0.06124334832909217,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.02202699093721905,
+            "5\u20137": -0.06124334832909217,
+            "6\u20138": -0.06401402537959777
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661430814999846272",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.03986609251262585,
+      "peakFractionOfThreshold": 0.8154202071306567,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.931471830996791,
+          "commonPsfRatio": 0.9321430692305691,
+          "supportShort": 1.0,
+          "supportLong": 1.0000000000000002,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9303675498420199,
+              "commonPsfRatio": 0.9310358566545666,
+              "offsetShort": -0.004502773284912109,
+              "offsetLong": -0.00012447357177734376,
+              "backgroundPixelsShort": 652,
+              "backgroundPixelsLong": 649,
+              "effectiveAreaShort": 283.64,
+              "effectiveAreaLong": 283.44
+            },
+            "5\u20137": {
+              "nativeRatio": 0.931471830996791,
+              "commonPsfRatio": 0.9321430692305691,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1083,
+              "backgroundPixelsLong": 1089,
+              "effectiveAreaShort": 283.64,
+              "effectiveAreaLong": 283.44
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9327188434151827,
+              "commonPsfRatio": 0.9333949746407946,
+              "offsetShort": 0.013625876108805338,
+              "offsetLong": 0.00812459945678711,
+              "backgroundPixelsShort": 1266,
+              "backgroundPixelsLong": 1274,
+              "effectiveAreaShort": 283.64,
+              "effectiveAreaLong": 283.44
+            }
+          },
+          "nativeFractionalDifference": -0.03986609251262585,
+          "commonPsfFractionalDifference": -0.03794389605081139,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.007438675650494386,
+            "5\u20137": -0.03794389605081139,
+            "6\u20138": -0.023890955962456162
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9373202841192975,
+          "commonPsfRatio": 0.9383694148285524,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.935200878010162,
+              "commonPsfRatio": 0.9362436130826971,
+              "offsetShort": -0.004502773284912109,
+              "offsetLong": -0.00012447357177734376,
+              "backgroundPixelsShort": 652,
+              "backgroundPixelsLong": 649,
+              "effectiveAreaShort": 555.96,
+              "effectiveAreaLong": 555.76
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9373202841192975,
+              "commonPsfRatio": 0.9383694148285524,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1083,
+              "backgroundPixelsLong": 1089,
+              "effectiveAreaShort": 555.96,
+              "effectiveAreaLong": 555.76
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9397491342961471,
+              "commonPsfRatio": 0.9408103117136248,
+              "offsetShort": 0.013625876108805338,
+              "offsetLong": 0.00812459945678711,
+              "backgroundPixelsShort": 1266,
+              "backgroundPixelsLong": 1274,
+              "effectiveAreaShort": 555.96,
+              "effectiveAreaLong": 555.76
+            }
+          },
+          "nativeFractionalDifference": -0.05625489807982986,
+          "commonPsfFractionalDifference": -0.055107927474773,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.01895394215322177,
+            "5\u20137": -0.055107927474773,
+            "6\u20138": -0.052605103447185386
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661806160788438400",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.06661054228560714,
+      "peakFractionOfThreshold": 0.9144667142332058,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9055257609697114,
+          "commonPsfRatio": 0.9068598156763603,
+          "supportShort": 0.9999999999999998,
+          "supportLong": 1.0000000000000002,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9035603329343208,
+              "commonPsfRatio": 0.9048890810951301,
+              "offsetShort": 0.008195813496907553,
+              "offsetLong": 0.01495574951171875,
+              "backgroundPixelsShort": 644,
+              "backgroundPixelsLong": 647,
+              "effectiveAreaShort": 283.28,
+              "effectiveAreaLong": 283.52000000000004
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9055257609697114,
+              "commonPsfRatio": 0.9068598156763603,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1087,
+              "backgroundPixelsLong": 1088,
+              "effectiveAreaShort": 283.28,
+              "effectiveAreaLong": 283.52000000000004
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9074245801029288,
+              "commonPsfRatio": 0.9087642776605208,
+              "offsetShort": -0.006376934051513672,
+              "offsetLong": -0.013082199096679688,
+              "backgroundPixelsShort": 1276,
+              "backgroundPixelsLong": 1273,
+              "effectiveAreaShort": 283.28,
+              "effectiveAreaLong": 283.52000000000004
+            }
+          },
+          "nativeFractionalDifference": -0.06661054228560759,
+          "commonPsfFractionalDifference": -0.06403850449927584,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.035313303669651686,
+            "5\u20137": -0.06403850449927584,
+            "6\u20138": -0.049648804179547534
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9108464158864704,
+          "commonPsfRatio": 0.9100976438369794,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9070678021827747,
+              "commonPsfRatio": 0.9063215424141574,
+              "offsetShort": 0.008195813496907553,
+              "offsetLong": 0.01495574951171875,
+              "backgroundPixelsShort": 644,
+              "backgroundPixelsLong": 647,
+              "effectiveAreaShort": 555.5600000000001,
+              "effectiveAreaLong": 555.84
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9108464158864704,
+              "commonPsfRatio": 0.9100976438369794,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1087,
+              "backgroundPixelsLong": 1088,
+              "effectiveAreaShort": 555.5600000000001,
+              "effectiveAreaLong": 555.84
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9144885374762669,
+              "commonPsfRatio": 0.9137367919343591,
+              "offsetShort": -0.006376934051513672,
+              "offsetLong": -0.013082199096679688,
+              "backgroundPixelsShort": 1276,
+              "backgroundPixelsLong": 1273,
+              "effectiveAreaShort": 555.5600000000001,
+              "effectiveAreaLong": 555.84
+            }
+          },
+          "nativeFractionalDifference": -0.08291023019726707,
+          "commonPsfFractionalDifference": -0.08357621711000884,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.050307885786897266,
+            "5\u20137": -0.08357621711000884,
+            "6\u20138": -0.07986810657464849
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661419059733597440",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.0407563552314385,
+      "peakFractionOfThreshold": 0.9347473568139067,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9306081445481681,
+          "commonPsfRatio": 0.9332721869298278,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9325919836139452,
+              "commonPsfRatio": 0.9353106761712298,
+              "offsetShort": 0.063777224222819,
+              "offsetLong": 0.05091823577880859,
+              "backgroundPixelsShort": 645,
+              "backgroundPixelsLong": 650,
+              "effectiveAreaShort": 283.76,
+              "effectiveAreaLong": 283.52
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9306081445481681,
+              "commonPsfRatio": 0.9332721869298278,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1090,
+              "backgroundPixelsLong": 1089,
+              "effectiveAreaShort": 283.76,
+              "effectiveAreaLong": 283.52
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9271282032139245,
+              "commonPsfRatio": 0.9298107633389745,
+              "offsetShort": 0.07019379933675131,
+              "offsetLong": 0.0802373504638672,
+              "backgroundPixelsShort": 1275,
+              "backgroundPixelsLong": 1263,
+              "effectiveAreaShort": 283.76,
+              "effectiveAreaLong": 283.52
+            }
+          },
+          "nativeFractionalDifference": -0.04075635523143806,
+          "commonPsfFractionalDifference": -0.03677854428185434,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.0028813640383932304,
+            "5\u20137": -0.03677854428185434,
+            "6\u20138": -0.027639188128366965
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9307453342309375,
+          "commonPsfRatio": 0.93380910793589,
+          "supportShort": 1.0,
+          "supportLong": 1.0000000000000002,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9341482996357988,
+              "commonPsfRatio": 0.9373151617217136,
+              "offsetShort": 0.063777224222819,
+              "offsetLong": 0.05091823577880859,
+              "backgroundPixelsShort": 645,
+              "backgroundPixelsLong": 650,
+              "effectiveAreaShort": 555.76,
+              "effectiveAreaLong": 555.44
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9307453342309375,
+              "commonPsfRatio": 0.93380910793589,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1090,
+              "backgroundPixelsLong": 1089,
+              "effectiveAreaShort": 555.76,
+              "effectiveAreaLong": 555.44
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9247612290428291,
+              "commonPsfRatio": 0.927869839654018,
+              "offsetShort": 0.07019379933675131,
+              "offsetLong": 0.0802373504638672,
+              "backgroundPixelsShort": 1275,
+              "backgroundPixelsLong": 1263,
+              "effectiveAreaShort": 555.76,
+              "effectiveAreaLong": 555.44
+            }
+          },
+          "nativeFractionalDifference": -0.06287491565294845,
+          "commonPsfFractionalDifference": -0.059699933312842846,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.017831116263241187,
+            "5\u20137": -0.059699933312842846,
+            "6\u20138": -0.06563614385524119
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661794134878078080",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.028931899411418938,
+      "peakFractionOfThreshold": 0.8823809214935894,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9420796147538576,
+          "commonPsfRatio": 0.9426919345153127,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9402439314510246,
+              "commonPsfRatio": 0.9408519403542963,
+              "offsetShort": 0.0026131312052408854,
+              "offsetLong": 0.009046096801757813,
+              "backgroundPixelsShort": 651,
+              "backgroundPixelsLong": 649,
+              "effectiveAreaShort": 283.84000000000003,
+              "effectiveAreaLong": 283.67999999999995
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9420796147538576,
+              "commonPsfRatio": 0.9426919345153127,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1087,
+              "backgroundPixelsLong": 1087,
+              "effectiveAreaShort": 283.84000000000003,
+              "effectiveAreaLong": 283.67999999999995
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9449570196494368,
+              "commonPsfRatio": 0.9455804135680803,
+              "offsetShort": 0.020778385798136394,
+              "offsetLong": 0.009319591522216796,
+              "backgroundPixelsShort": 1274,
+              "backgroundPixelsLong": 1270,
+              "effectiveAreaShort": 283.84000000000003,
+              "effectiveAreaLong": 283.67999999999995
+            }
+          },
+          "nativeFractionalDifference": -0.02893189941141916,
+          "commonPsfFractionalDifference": -0.027056511300633024,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.0030260824652010854,
+            "5\u20137": -0.027056511300633024,
+            "6\u20138": -0.011147886344936353
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9459585128871916,
+          "commonPsfRatio": 0.9468364759807184,
+          "supportShort": 1.0000000000000004,
+          "supportLong": 1.0000000000000002,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9424207037905024,
+              "commonPsfRatio": 0.9432951255630896,
+              "offsetShort": 0.0026131312052408854,
+              "offsetLong": 0.009046096801757813,
+              "backgroundPixelsShort": 651,
+              "backgroundPixelsLong": 649,
+              "effectiveAreaShort": 556.4000000000001,
+              "effectiveAreaLong": 556.36
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9459585128871916,
+              "commonPsfRatio": 0.9468364759807184,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1087,
+              "backgroundPixelsLong": 1087,
+              "effectiveAreaShort": 556.4000000000001,
+              "effectiveAreaLong": 556.36
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9515764735743323,
+              "commonPsfRatio": 0.9524720270558459,
+              "offsetShort": 0.020778385798136394,
+              "offsetLong": 0.009319591522216796,
+              "backgroundPixelsShort": 1274,
+              "backgroundPixelsLong": 1270,
+              "effectiveAreaShort": 556.4000000000001,
+              "effectiveAreaLong": 556.36
+            }
+          },
+          "nativeFractionalDifference": -0.0475574589791431,
+          "commonPsfFractionalDifference": -0.04658201131228845,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.011564990790479235,
+            "5\u20137": -0.04658201131228845,
+            "6\u20138": -0.04086176957561227
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661418823472772352",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.028002359906153074,
+      "peakFractionOfThreshold": 0.9486065166158569,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9429519321344009,
+          "commonPsfRatio": 0.944845753740219,
+          "supportShort": 1.0,
+          "supportLong": 0.9997181510710258,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9427008150460296,
+              "commonPsfRatio": 0.9445994375694228,
+              "offsetShort": 0.01302353541056315,
+              "offsetLong": 0.013302936553955078,
+              "backgroundPixelsShort": 641,
+              "backgroundPixelsLong": 648,
+              "effectiveAreaShort": 283.76,
+              "effectiveAreaLong": 283.76
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9429519321344009,
+              "commonPsfRatio": 0.944845753740219,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1087,
+              "backgroundPixelsLong": 1089,
+              "effectiveAreaShort": 283.76,
+              "effectiveAreaLong": 283.76
+            },
+            "6\u20138": {
+              "nativeRatio": 0.943763809953433,
+              "commonPsfRatio": 0.9456625096329009,
+              "offsetShort": 0.0015545686086018882,
+              "offsetLong": -0.0018488121032714843,
+              "backgroundPixelsShort": 1276,
+              "backgroundPixelsLong": 1268,
+              "effectiveAreaShort": 283.76,
+              "effectiveAreaLong": 283.76
+            }
+          },
+          "nativeFractionalDifference": -0.028032740180534144,
+          "commonPsfFractionalDifference": -0.024833574714477336,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.007021224835128237,
+            "5\u20137": -0.024833574714477336,
+            "6\u20138": -0.011062033395725757
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "failure": "Aperture coverage 0.967503 is below 0.995"
+        }
+      ]
+    },
+    {
+      "sourceId": "4661794203597596544",
+      "cohort": "bright",
+      "gaiaScreen": true,
+      "nativeOriginal": -0.02892537571187237,
+      "peakFractionOfThreshold": 0.952152385894359,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9420859437068447,
+          "commonPsfRatio": 0.942748744740243,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9449184602332047,
+              "commonPsfRatio": 0.9455868932563839,
+              "offsetShort": -0.0026877085367838544,
+              "offsetLong": -0.012991199493408203,
+              "backgroundPixelsShort": 653,
+              "backgroundPixelsLong": 635,
+              "effectiveAreaShort": 283.96000000000004,
+              "effectiveAreaLong": 283.76
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9420859437068447,
+              "commonPsfRatio": 0.942748744740243,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1087,
+              "backgroundPixelsLong": 1096,
+              "effectiveAreaShort": 283.96000000000004,
+              "effectiveAreaLong": 283.76
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9459500789700106,
+              "commonPsfRatio": 0.9466227921645529,
+              "offsetShort": 0.008545621236165365,
+              "offsetLong": -0.0061661720275878905,
+              "backgroundPixelsShort": 1263,
+              "backgroundPixelsLong": 1275,
+              "effectiveAreaShort": 283.96000000000004,
+              "effectiveAreaLong": 283.76
+            }
+          },
+          "nativeFractionalDifference": -0.02892537571187226,
+          "commonPsfFractionalDifference": -0.0269978780012341,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.008073934370836477,
+            "5\u20137": -0.0269978780012341,
+            "6\u20138": -0.01005780636489395
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9548991992401945,
+          "commonPsfRatio": 0.953863781858937,
+          "supportShort": 0.9999999999999998,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9603991437298973,
+              "commonPsfRatio": 0.9593540635498752,
+              "offsetShort": -0.0026877085367838544,
+              "offsetLong": -0.012991199493408203,
+              "backgroundPixelsShort": 653,
+              "backgroundPixelsLong": 635,
+              "effectiveAreaShort": 556.3199999999999,
+              "effectiveAreaLong": 556.2
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9548991992401945,
+              "commonPsfRatio": 0.953863781858937,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1087,
+              "backgroundPixelsLong": 1096,
+              "effectiveAreaShort": 556.3199999999999,
+              "effectiveAreaLong": 556.2
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9625040285570806,
+              "commonPsfRatio": 0.9614484444015495,
+              "offsetShort": 0.008545621236165365,
+              "offsetLong": -0.0061661720275878905,
+              "backgroundPixelsShort": 1263,
+              "backgroundPixelsLong": 1275,
+              "effectiveAreaShort": 556.3199999999999,
+              "effectiveAreaLong": 556.2
+            }
+          },
+          "nativeFractionalDifference": -0.03855548911205642,
+          "commonPsfFractionalDifference": -0.03950585824228248,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.005262422059118865,
+            "5\u20137": -0.03950585824228248,
+            "6\u20138": -0.031822527682995316
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661793344604153216",
+      "cohort": "bright",
+      "gaiaScreen": true,
+      "nativeOriginal": -0.029781202021892716,
+      "peakFractionOfThreshold": 0.9044777410218158,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9412556656656322,
+          "commonPsfRatio": 0.9421233977244461,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9400550756522239,
+              "commonPsfRatio": 0.9409202199404493,
+              "offsetShort": 0.002969185511271159,
+              "offsetLong": 0.007184371948242187,
+              "backgroundPixelsShort": 646,
+              "backgroundPixelsLong": 649,
+              "effectiveAreaShort": 283.96000000000004,
+              "effectiveAreaLong": 284.24
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9412556656656322,
+              "commonPsfRatio": 0.9421233977244461,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1089,
+              "backgroundPixelsLong": 1089,
+              "effectiveAreaShort": 283.96000000000004,
+              "effectiveAreaLong": 284.24
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9422769010372225,
+              "commonPsfRatio": 0.9431481942493836,
+              "offsetShort": 0.0031972408294677736,
+              "offsetLong": -0.0007295036315917969,
+              "backgroundPixelsShort": 1276,
+              "backgroundPixelsLong": 1270,
+              "effectiveAreaShort": 283.96000000000004,
+              "effectiveAreaLong": 284.24
+            }
+          },
+          "nativeFractionalDifference": -0.02978120202189305,
+          "commonPsfFractionalDifference": -0.027643292780888506,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": 0.0030988741584250246,
+            "5\u20137": -0.027643292780888506,
+            "6\u20138": -0.01369140901065069
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9497276071210661,
+          "commonPsfRatio": 0.9494182189203937,
+          "supportShort": 0.9999999999999998,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9474124044097121,
+              "commonPsfRatio": 0.9471028145269588,
+              "offsetShort": 0.002969185511271159,
+              "offsetLong": 0.007184371948242187,
+              "backgroundPixelsShort": 646,
+              "backgroundPixelsLong": 649,
+              "effectiveAreaShort": 556.64,
+              "effectiveAreaLong": 556.48
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9497276071210661,
+              "commonPsfRatio": 0.9494182189203937,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1089,
+              "backgroundPixelsLong": 1089,
+              "effectiveAreaShort": 556.64,
+              "effectiveAreaLong": 556.48
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9517264314138943,
+              "commonPsfRatio": 0.9514162714652112,
+              "offsetShort": 0.0031972408294677736,
+              "offsetLong": -0.0007295036315917969,
+              "backgroundPixelsShort": 1276,
+              "backgroundPixelsLong": 1270,
+              "effectiveAreaShort": 556.64,
+              "effectiveAreaLong": 556.48
+            }
+          },
+          "nativeFractionalDifference": -0.04376252966612093,
+          "commonPsfFractionalDifference": -0.04398232253466261,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.0075750909446358206,
+            "5\u20137": -0.04398232253466261,
+            "6\u20138": -0.0419249142351904
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661793860000230144",
+      "cohort": "bright",
+      "gaiaScreen": true,
+      "nativeOriginal": -0.04531405722540638,
+      "peakFractionOfThreshold": 0.7930639337527837,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.926186499829288,
+          "commonPsfRatio": 0.9271052652134714,
+          "supportShort": 1.0,
+          "supportLong": 0.9999999999999996,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9261417578871939,
+              "commonPsfRatio": 0.9270602202112149,
+              "offsetShort": -0.0005799293518066406,
+              "offsetLong": -0.0003955078125,
+              "backgroundPixelsShort": 653,
+              "backgroundPixelsLong": 639,
+              "effectiveAreaShort": 284.48,
+              "effectiveAreaLong": 284.55999999999995
+            },
+            "5\u20137": {
+              "nativeRatio": 0.926186499829288,
+              "commonPsfRatio": 0.9271052652134714,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1085,
+              "backgroundPixelsLong": 1093,
+              "effectiveAreaShort": 284.48,
+              "effectiveAreaLong": 284.55999999999995
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9272126028806091,
+              "commonPsfRatio": 0.928135659617479,
+              "offsetShort": 0.004152266184488932,
+              "offsetLong": 0.0006052398681640625,
+              "backgroundPixelsShort": 1261,
+              "backgroundPixelsLong": 1283,
+              "effectiveAreaShort": 284.48,
+              "effectiveAreaLong": 284.55999999999995
+            }
+          },
+          "nativeFractionalDifference": -0.04531405722540627,
+          "commonPsfFractionalDifference": -0.04314336624496218,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.0116770333304278,
+            "5\u20137": -0.04314336624496218,
+            "6\u20138": -0.029390948033526043
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9343499003616632,
+          "commonPsfRatio": 0.9338718009579506,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9342598770680338,
+              "commonPsfRatio": 0.9337819744891166,
+              "offsetShort": -0.0005799293518066406,
+              "offsetLong": -0.0003955078125,
+              "backgroundPixelsShort": 653,
+              "backgroundPixelsLong": 639,
+              "effectiveAreaShort": 556.52,
+              "effectiveAreaLong": 556.36
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9343499003616632,
+              "commonPsfRatio": 0.9338718009579506,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1085,
+              "backgroundPixelsLong": 1093,
+              "effectiveAreaShort": 556.52,
+              "effectiveAreaLong": 556.36
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9363685050074259,
+              "commonPsfRatio": 0.9358885872759669,
+              "offsetShort": 0.004152266184488932,
+              "offsetLong": 0.0006052398681640625,
+              "backgroundPixelsShort": 1261,
+              "backgroundPixelsLong": 1283,
+              "effectiveAreaShort": 556.52,
+              "effectiveAreaLong": 556.36
+            }
+          },
+          "nativeFractionalDifference": -0.059245642193219594,
+          "commonPsfFractionalDifference": -0.05963680450811881,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.021533378535301906,
+            "5\u20137": -0.05963680450811881,
+            "6\u20138": -0.05756127426761726
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661793718243819520",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.03682048166576213,
+      "peakFractionOfThreshold": 0.9719789842381786,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9344265237640278,
+          "commonPsfRatio": 0.9350416090249279,
+          "supportShort": 0.9999999999999998,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9337213140009059,
+              "commonPsfRatio": 0.9343344135527536,
+              "offsetShort": 0.0030678113301595054,
+              "offsetLong": 0.0056888961791992185,
+              "backgroundPixelsShort": 651,
+              "backgroundPixelsLong": 646,
+              "effectiveAreaShort": 284.35999999999996,
+              "effectiveAreaLong": 284.0
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9344265237640278,
+              "commonPsfRatio": 0.9350416090249279,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1089,
+              "backgroundPixelsLong": 1090,
+              "effectiveAreaShort": 284.35999999999996,
+              "effectiveAreaLong": 284.0
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9342955418366647,
+              "commonPsfRatio": 0.9349087546164434,
+              "offsetShort": -0.009192117055257161,
+              "offsetLong": -0.008075122833251952,
+              "backgroundPixelsShort": 1277,
+              "backgroundPixelsLong": 1279,
+              "effectiveAreaShort": 284.35999999999996,
+              "effectiveAreaLong": 284.0
+            }
+          },
+          "nativeFractionalDifference": -0.03682048166576224,
+          "commonPsfFractionalDifference": -0.03495234036182859,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.003922140836173593,
+            "5\u20137": -0.03495234036182859,
+            "6\u20138": -0.022307902308795313
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9492730341789807,
+          "commonPsfRatio": 0.9491998779174458,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9479286967982894,
+              "commonPsfRatio": 0.9478566698318784,
+              "offsetShort": 0.0030678113301595054,
+              "offsetLong": 0.0056888961791992185,
+              "backgroundPixelsShort": 651,
+              "backgroundPixelsLong": 646,
+              "effectiveAreaShort": 557.1200000000001,
+              "effectiveAreaLong": 556.8399999999999
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9492730341789807,
+              "commonPsfRatio": 0.9491998779174458,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1089,
+              "backgroundPixelsLong": 1090,
+              "effectiveAreaShort": 557.1200000000001,
+              "effectiveAreaLong": 556.8399999999999
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9489575786689614,
+              "commonPsfRatio": 0.9488850348724683,
+              "offsetShort": -0.009192117055257161,
+              "offsetLong": -0.008075122833251952,
+              "backgroundPixelsShort": 1277,
+              "backgroundPixelsLong": 1279,
+              "effectiveAreaShort": 557.1200000000001,
+              "effectiveAreaLong": 556.8399999999999
+            }
+          },
+          "nativeFractionalDifference": -0.04422021845705715,
+          "commonPsfFractionalDifference": -0.044202181237996796,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.0067851610965237175,
+            "5\u20137": -0.044202181237996796,
+            "6\u20138": -0.044473866558602415
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661793756921043200",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.0642605900238663,
+      "peakFractionOfThreshold": 0.8306847419515254,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9078055620671721,
+          "commonPsfRatio": 0.9085470117028636,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 1.0000000000000002,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9074672131435886,
+              "commonPsfRatio": 0.9082080086386942,
+              "offsetShort": 0.001655912399291992,
+              "offsetLong": 0.002694549560546875,
+              "backgroundPixelsShort": 633,
+              "backgroundPixelsLong": 653,
+              "effectiveAreaShort": 284.28000000000003,
+              "effectiveAreaLong": 284.12
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9078055620671721,
+              "commonPsfRatio": 0.9085470117028636,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1072,
+              "backgroundPixelsLong": 1066,
+              "effectiveAreaShort": 284.28000000000003,
+              "effectiveAreaLong": 284.12
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9099976023051053,
+              "commonPsfRatio": 0.9107500107001343,
+              "offsetShort": 0.020769707361857095,
+              "offsetLong": 0.01119485855102539,
+              "backgroundPixelsShort": 1259,
+              "backgroundPixelsLong": 1236,
+              "effectiveAreaShort": 284.28000000000003,
+              "effectiveAreaLong": 284.12
+            }
+          },
+          "nativeFractionalDifference": -0.06426059002386653,
+          "commonPsfFractionalDifference": -0.06229716533210683,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.03177505206042042,
+            "5\u20137": -0.06229716533210683,
+            "6\u20138": -0.047572199921251834
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "failure": "Aperture coverage 0.918385 is below 0.995"
+        }
+      ]
+    },
+    {
+      "sourceId": "4661795268749521280",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.08398854869499794,
+      "peakFractionOfThreshold": 0.7593133121446023,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "failure": "Source has insufficient native detector margin"
+        },
+        {
+          "radiusArcsec": 3.5,
+          "failure": "Source has insufficient native detector margin"
+        }
+      ]
+    },
+    {
+      "sourceId": "4661795200030055168",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.07195776757216821,
+      "peakFractionOfThreshold": 0.9682385245724416,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.900338161938385,
+          "commonPsfRatio": 0.8993189884394255,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9005985546535437,
+              "commonPsfRatio": 0.8995758207771644,
+              "offsetShort": 0.013135083516438802,
+              "offsetLong": 0.010786857604980469,
+              "backgroundPixelsShort": 649,
+              "backgroundPixelsLong": 651,
+              "effectiveAreaShort": 284.20000000000005,
+              "effectiveAreaLong": 284.15999999999997
+            },
+            "5\u20137": {
+              "nativeRatio": 0.900338161938385,
+              "commonPsfRatio": 0.8993189884394255,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1095,
+              "backgroundPixelsLong": 1089,
+              "effectiveAreaShort": 284.20000000000005,
+              "effectiveAreaLong": 284.15999999999997
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9018546457747333,
+              "commonPsfRatio": 0.9008346422377996,
+              "offsetShort": -0.0016106605529785157,
+              "offsetLong": -0.007534294128417969,
+              "backgroundPixelsShort": 1275,
+              "backgroundPixelsLong": 1258,
+              "effectiveAreaShort": 284.20000000000005,
+              "effectiveAreaLong": 284.15999999999997
+            }
+          },
+          "nativeFractionalDifference": -0.07195776757216832,
+          "commonPsfFractionalDifference": -0.07182132144185926,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.04097767917154005,
+            "5\u20137": -0.07182132144185926,
+            "6\u20138": -0.057941315991085096
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.902410469995513,
+          "commonPsfRatio": 0.9041066284332928,
+          "supportShort": 1.0000000000000002,
+          "supportLong": 0.9999999999999998,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9029012948674094,
+              "commonPsfRatio": 0.9046096620582389,
+              "offsetShort": 0.013135083516438802,
+              "offsetLong": 0.010786857604980469,
+              "backgroundPixelsShort": 649,
+              "backgroundPixelsLong": 651,
+              "effectiveAreaShort": 557.2800000000001,
+              "effectiveAreaLong": 557.0799999999999
+            },
+            "5\u20137": {
+              "nativeRatio": 0.902410469995513,
+              "commonPsfRatio": 0.9041066284332928,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1095,
+              "backgroundPixelsLong": 1089,
+              "effectiveAreaShort": 557.2800000000001,
+              "effectiveAreaLong": 557.0799999999999
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9051792143611519,
+              "commonPsfRatio": 0.9068850533690312,
+              "offsetShort": -0.0016106605529785157,
+              "offsetLong": -0.007534294128417969,
+              "backgroundPixelsShort": 1275,
+              "backgroundPixelsLong": 1258,
+              "effectiveAreaShort": 557.2800000000001,
+              "effectiveAreaLong": 557.0799999999999
+            }
+          },
+          "nativeFractionalDifference": -0.09140399988255155,
+          "commonPsfFractionalDifference": -0.08960887639308479,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.05210168544674165,
+            "5\u20137": -0.08960887639308479,
+            "6\u20138": -0.08676779939102741
+          }
+        }
+      ]
+    },
+    {
+      "sourceId": "4661792279452345728",
+      "cohort": "bright",
+      "gaiaScreen": false,
+      "nativeOriginal": -0.052022148481149055,
+      "peakFractionOfThreshold": 0.763853754513416,
+      "outcomes": [
+        {
+          "radiusArcsec": 2.5,
+          "nativeRatio": 0.9196786596251731,
+          "commonPsfRatio": 0.9233953824534029,
+          "supportShort": 1.0,
+          "supportLong": 1.0000000000000002,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9172041173245957,
+              "commonPsfRatio": 0.9208801734050291,
+              "offsetShort": -0.01113573710123698,
+              "offsetLong": -0.0017980575561523438,
+              "backgroundPixelsShort": 648,
+              "backgroundPixelsLong": 648,
+              "effectiveAreaShort": 284.32,
+              "effectiveAreaLong": 284.44
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9196786596251731,
+              "commonPsfRatio": 0.9233953824534029,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1090,
+              "backgroundPixelsLong": 1089,
+              "effectiveAreaShort": 284.32,
+              "effectiveAreaLong": 284.44
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9170664072609436,
+              "commonPsfRatio": 0.9207243639927567,
+              "offsetShort": -0.026368093490600587,
+              "offsetLong": -0.015291614532470703,
+              "backgroundPixelsShort": 1277,
+              "backgroundPixelsLong": 1276,
+              "effectiveAreaShort": 284.32,
+              "effectiveAreaLong": 284.44
+            }
+          },
+          "nativeFractionalDifference": -0.052022148481148944,
+          "commonPsfFractionalDifference": -0.04697230138600861,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.018265475009280885,
+            "5\u20137": -0.04697230138600861,
+            "6\u20138": -0.03714139975425801
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nativeRatio": 0.9236633418493413,
+          "commonPsfRatio": 0.9244271537331176,
+          "supportShort": 1.0,
+          "supportLong": 1.0,
+          "backgroundVariants": {
+            "4\u20135.5": {
+              "nativeRatio": 0.9191628170967402,
+              "commonPsfRatio": 0.919905485741675,
+              "offsetShort": -0.01113573710123698,
+              "offsetLong": -0.0017980575561523438,
+              "backgroundPixelsShort": 648,
+              "backgroundPixelsLong": 648,
+              "effectiveAreaShort": 557.4000000000001,
+              "effectiveAreaLong": 557.16
+            },
+            "5\u20137": {
+              "nativeRatio": 0.9236633418493413,
+              "commonPsfRatio": 0.9244271537331176,
+              "offsetShort": 0.0,
+              "offsetLong": 0.0,
+              "backgroundPixelsShort": 1090,
+              "backgroundPixelsLong": 1089,
+              "effectiveAreaShort": 557.4000000000001,
+              "effectiveAreaLong": 557.16
+            },
+            "6\u20138": {
+              "nativeRatio": 0.9188928634424017,
+              "commonPsfRatio": 0.9196285717218815,
+              "offsetShort": -0.026368093490600587,
+              "offsetLong": -0.015291614532470703,
+              "backgroundPixelsShort": 1277,
+              "backgroundPixelsLong": 1276,
+              "effectiveAreaShort": 557.4000000000001,
+              "effectiveAreaLong": 557.16
+            }
+          },
+          "nativeFractionalDifference": -0.07000545121822466,
+          "commonPsfFractionalDifference": -0.06914710199812457,
+          "onAllAnnuliSupport": {
+            "4\u20135.5": -0.03607390451828696,
+            "5\u20137": -0.06914710199812457,
+            "6\u20138": -0.07393509113804597
+          }
+        }
+      ]
+    }
+  ],
+  "detectorLinearityQualified": false,
+  "scientificClosure": false
+}
