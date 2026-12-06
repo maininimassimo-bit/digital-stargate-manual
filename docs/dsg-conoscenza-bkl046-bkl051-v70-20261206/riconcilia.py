@@ -82,7 +82,7 @@ def main(directory):
              supported="A 16.384 ADU il limite inferiore condizionale supera il 99,7% in tutti i 54 scenari, sotto le ipotesi congelate.",
              remaining="Calibrare il guadagno, verificare gli effetti del fondo, la copertura su dati indipendenti e il limite fisico di flusso."),
     ])
-    matrix.update(schema="BKL046_SCIENTIFIC_CLOSURE_MATRIX_V31", previousClosureMatrix=matrix_pin,
+    matrix.update(schema="BKL046_CLOSURE_MATRIX_IMPLEMENTATION_AUDIT_20261206_V31", previousClosureMatrix=matrix_pin,
                   githubReadBackTip=HEAD, latestKnowledgeReconciliation=previous)
     mbytes = encode(matrix)
     knowledge["annexedClosureMatrix"] = pin(MATRIX, mbytes)
