@@ -1,0 +1,7 @@
+# BKL-046 · Sequenza API-probe R4 con processi figli reali
+
+La prova del rilievo ARB-APIOP-R4-001 usa il modulo corretto e i due descrittori storici verificati per SHA-256. Conserva l’autenticazione, il binding e l’adattatore originali del protocollo. Avvia esclusivamente processi Node testimoni, con pipe reali, PID effettivi e tempo di creazione di fixture. Le letture di stato, la risposta terminale e le ricevute sono simulate in memoria.
+
+Sei casi negativi di avvio e associazione si arrestano prima di leggere lo stato in memoria. I due eseguibili assenti producono ENOENT mantenendo l’oggetto figlio e il primo errore. L’uscita 37 del padre e la perdita del custode dopo l’associazione impediscono il rilascio, senza leggere ricevute. Il caso nominale conserva il padre originale, osserva la chiusura di entrambi i processi e verifica la ricevuta simulata.
+
+La prova estende le regressioni offline dell’ordine custode–padre e della custodia del singolo figlio. Il collaudo SCM amministrativo, l’ammissione canonica e la prova scientifica restano aperti. Eseguire `collauda.cjs` con il Node della VM verificato. Il banco legge il verificatore v540 e i pacchetti statici installati fissati nei pin. Le repliche sono identiche.
