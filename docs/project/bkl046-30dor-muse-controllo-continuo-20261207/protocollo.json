@@ -1,0 +1,7 @@
+{
+  "schema": "BKL046_30DOR_MATCHED_MUSE_CONTINUUM_CONTROLS_V1",
+  "cohort": "The two geometry-selected 30 Dor apertures and both MUSE A exposures on their previously allowed common supports. Replay the entire previous line report exactly. Keep the two kernel-selected image masks, DATA/STAT validity and paired contrasts unchanged.",
+  "models": "Use constant, affine and quadratic continua fit to both fixed line-external bands. In addition divide each sideband by increasing wavelength parity (even or odd channel index within the band). Fit the affine continuum to one parity and score the complementary sideband channels without refitting. Each fitted and held-out partition must have at least two channels per sideband.",
+  "endpoints": "Evaluate the original full 6563–6574 Angstrom H-alpha window, the fixed 6565–6570 Angstrom core and the full window omitting each individual line channel in turn. Use signed mean-aperture minus mean-annulus and median-annulus contrasts. Normalize the comparison of off-line controls and the H-alpha window by the used channel count. Retain every paired outcome without using them to select an aperture.",
+  "limits": "These dependent wavelength and aperture comparisons probe continuum modelling and isolated channel sensitivity. Sidebands can contain real signal or spectral reduction structure. No confidence level, no cross-instrument calibration and no scientific closure."
+}
