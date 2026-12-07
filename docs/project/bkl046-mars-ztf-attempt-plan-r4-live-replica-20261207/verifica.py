@@ -1,0 +1,134 @@
+"""Join the v9 plan resolver to a live, isolated R4 reader and real input handles."""
+from contextlib import ExitStack
+from hashlib import sha256
+import json
+import msvcrt
+import os
+from pathlib import Path
+import runpy
+import subprocess
+import tempfile
+
+O=Path("O:/")
+RESOLVER=O/"BKL046-MARS-ZTF-V9-Risolutore-Piano-20261207/risolvi.py"
+LOCKS=O/"BKL046-MARS-DECam-Gaia-custodia-v1/custodia_gaia.py"
+SOURCE=O/"BKL046-MARS-ZTF-V9-Risolutore-R4-20261207"
+
+NODE_CODE=r"""
+const fs=require("node:fs"), c=require("node:crypto");
+const row=JSON.parse(fs.readFileSync(0,"utf8"));
+const bytes=Buffer.from(row.message,"utf8");
+if(row.command==="sign"){
+    const keys=c.generateKeyPairSync("ed25519");
+    const result={publicKey:keys.publicKey.export({type:"spki",format:"der"}).toString("base64"),
+        signature:c.sign(null,bytes,keys.privateKey).toString("base64")};
+    process.stdout.write(JSON.stringify(result));
+}else{
+    const key=c.createPublicKey({key:Buffer.from(row.publicKey,"base64"),format:"der",type:"spki"});
+    process.stdout.write(JSON.stringify(c.verify(null,bytes,key,Buffer.from(row.signature,"base64"))));
+}
+"""
+
+
+def need(ok,error):
+    if not ok:
+        raise ValueError(error)
+
+
+def pinned(path,wanted):
+    raw=path.read_bytes()
+    need(sha256(raw).hexdigest()==wanted,"R4_PLAN_SOURCE:"+path.name)
+    return raw
+
+
+def encoded(record):
+    return json.dumps(record,ensure_ascii=True,allow_nan=False,sort_keys=True,separators=(",",":"))
+
+
+def crypto(node, command, record, **kwargs):
+    result=subprocess.run([str(node),"-e",NODE_CODE],input=encoded(
+        dict(command=command,message=encoded(record),**kwargs)).encode(),capture_output=True,timeout=10,
+        creationflags=subprocess.CREATE_NO_WINDOW,check=True)
+    return json.loads(result.stdout)
+
+
+def run(agreement, node, live):
+    resolver=runpy.run_path(str(RESOLVER))
+    pinned(RESOLVER,"72f392bad50210bc242fee41ab3992e6334bc0cc8ad307fbd235128246c1e7c4")
+    pinned(LOCKS,"8af29ef24395b2a8c3d053a9000eb4d4a4a86425ff953c50e9bce74f3ea1797d")
+    safe,api=runpy.run_path(str(LOCKS))["load_windows_io"](O/"BKL051-F06-bootstrap-compose-v1/package")
+    static=(O/"BKL046-MARS-ZTF-Ingressi-Piano-v9-20261207/candidato/piano-statico.json").read_bytes()
+    geometry=(O/"BKL046-MARS-ZTF-Ingresso-Soggetto-v9-20261207/candidata/geometria-coni.json").read_bytes()
+    material=(O/"BKL046-rendiconto-v293-preparazione/fonti/launcherInputs.json").read_bytes()
+    atlas=json.loads(material)["mars"]["sha256"]
+    expected=json.loads(static)
+    admitted=agreement.read()
+    prefix=r"\\.\pipe\BKL046-MARS-PIPE-"
+    with tempfile.TemporaryDirectory(prefix="plan-admission-",dir=SOURCE) as loc, ExitStack() as stack:
+        root=Path(loc)/admitted["reservation"]
+        root.mkdir()
+        fragment=pinned(O/"BKL046-MARS-ZTF-SPFC-preflight-v1/curva/BKL046-ZTF-r-v1.xspd",
+                        resolver["FILTER_FRAGMENT"])
+        (root/"ztf-fragment.xspd").write_bytes(fragment)
+        scope=dict(**admitted,subjectSha256=expected["subjectSha256"],entrySha256=expected["entrySha256"],
+                   request="signed-isolated-fixture",descriptorSha256="1"*64,nonce="2"*32,workRoot=root.as_posix(),
+                   endpoint=prefix+"3"*32,xspdEndpoint=prefix+"4"*32,profileSlot=221,
+                   orientation={field:dict(transform="flipY",pixelCenterOffset=0.5,maxArcsec=0.01)
+                                for field in ("Orion","M20")},invocations={"Orion":"orion-fixture","M20":"m20-fixture"})
+        signature=crypto(node,"sign",scope)
+        def verify(record):
+            return crypto(node,"verify",record,**signature) is True
+        verified=[]
+        first_root=safe(root)
+        def paths(working, inputs, outputs):
+            need(first_root==Path(working) and len(set(outputs))==10,"R4_PLAN_ROOT")
+            for output in outputs:
+                leaf=Path(output)
+                need(leaf.parent==first_root and not leaf.exists(),"R4_PLAN_DESTINATION")
+            need(sum(entry["sha256"]==atlas for entry in inputs)==1,"R4_PLAN_ATLAS")
+            for row in inputs:
+                target=safe(row["path"])
+                handle=api.open(target)
+                info=api.info(handle)
+                try:
+                    descriptor=msvcrt.open_osfhandle(handle,os.O_RDONLY|os.O_BINARY)
+                except BaseException:
+                    api.close(handle)
+                    raise
+                stream=stack.enter_context(os.fdopen(descriptor,"rb"))
+                digest=sha256()
+                count=0
+                while data:=stream.read(8*1024**2):
+                    digest.update(data)
+                    count+=len(data)
+                need(count==(info[3]<<32|info[4]) and digest.hexdigest()==row["sha256"] and
+                     api.info(msvcrt.get_osfhandle(stream.fileno()))==info and safe(target)==target,
+                     "R4_PLAN_INPUT_DRIFT")
+                need(live() and agreement.read()==admitted,"R4_PLAN_LIVE")
+                verified.append((target,count))
+            return True
+
+        for changed, row, why in (({**scope,"request":"tampered"},admitted,"ZTF_PLAN_AUTHORITY"),
+                                  (scope,{**admitted,"originalSha256":"0"*64},"ZTF_PLAN_R4")):
+            try:
+                resolver["resolve"](static,geometry,material,admitted=row,run_binding=changed,
+                                    verify_signed_launch=verify,verify_paths=paths)
+            except ValueError as exc:
+                need(str(exc)==why,"R4_PLAN_REFUSAL")
+            else:
+                raise ValueError("R4_PLAN_NEGATIVE_ACCEPTED")
+        child=resolver["resolve"](static,geometry,material,admitted=admitted,run_binding=scope,
+                                  verify_signed_launch=verify,verify_paths=paths)
+        need(child["scope"]["reservation"]==admitted["reservation"] and agreement.read()==admitted and
+             len(verified)==8,"R4_PLAN_RESULT")
+        try:
+            with verified[-1][0].open("r+b"):
+                pass
+        except PermissionError:
+            pass
+        else:
+            raise ValueError("R4_PLAN_WRITE_HANDLE_NOT_FENCED")
+        return dict(signature="Ed25519 laboratory ephemeral",isolatedR4ActualRecords=True,
+                    lockedInputFiles=len(verified),bytesRead=sum(length for _,length in verified),
+                    alteredBindingRejected=True,alteredOriginalRecordRejected=True,
+                    scopeMatchedLiveReservation=True,orientationFixture=True,noNativeLaunch=True)
