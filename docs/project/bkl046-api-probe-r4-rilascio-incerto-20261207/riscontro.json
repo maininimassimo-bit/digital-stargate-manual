@@ -1,0 +1,64 @@
+{
+  "schema": "BKL046_API_PROBE_R4_UNCERTAIN_RELEASE_V1",
+  "baselineReproduced": true,
+  "baselineCaseCount": 9,
+  "releaseCases": [
+    {
+      "kind": "terminalRejected",
+      "memoryActiveReads": 1,
+      "memoryReceiptReads": 0,
+      "releaseCommandsObserved": 0,
+      "firstErrorPreserved": true,
+      "firstReleaseVerified": false,
+      "repeatOrFailureRejected": true
+    },
+    {
+      "kind": "activeChanged",
+      "memoryActiveReads": 2,
+      "memoryReceiptReads": 0,
+      "releaseCommandsObserved": 0,
+      "firstErrorPreserved": true,
+      "firstReleaseVerified": false,
+      "repeatOrFailureRejected": true
+    },
+    {
+      "kind": "negativeReleaseAck",
+      "memoryActiveReads": 2,
+      "memoryReceiptReads": 0,
+      "releaseCommandsObserved": 1,
+      "firstErrorPreserved": true,
+      "firstReleaseVerified": false,
+      "repeatOrFailureRejected": true
+    },
+    {
+      "kind": "guardExitAfterAck",
+      "memoryActiveReads": 2,
+      "memoryReceiptReads": 0,
+      "releaseCommandsObserved": 1,
+      "firstErrorPreserved": true,
+      "firstReleaseVerified": false,
+      "repeatOrFailureRejected": true
+    },
+    {
+      "kind": "receiptMismatch",
+      "memoryActiveReads": 2,
+      "memoryReceiptReads": 1,
+      "releaseCommandsObserved": 1,
+      "firstErrorPreserved": true,
+      "firstReleaseVerified": false,
+      "repeatOrFailureRejected": true
+    },
+    {
+      "kind": "releaseReplay",
+      "memoryActiveReads": 2,
+      "memoryReceiptReads": 1,
+      "releaseCommandsObserved": 1,
+      "firstErrorPreserved": true,
+      "firstReleaseVerified": true,
+      "repeatOrFailureRejected": true
+    }
+  ],
+  "authoritativeRegistryAccesses": 0,
+  "admissionRequested": false,
+  "pixInsightStarted": false
+}
