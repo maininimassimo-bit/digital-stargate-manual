@@ -1,0 +1,9 @@
+# BKL-046 · Trasferimento della risposta stellare PS1 verso ZTF in M20
+
+Quattro validazioni per quadrante, su 78–79 stelle appaiate per visita dopo il controllo della maschera di convoluzione. La varianza del kernel gaussiano è stimata dalle differenze dei secondi momenti troncati nelle stelle degli altri tre quadranti. Si confrontano una stima costante per visita e un piano spaziale. I tre metodi usano esattamente lo stesso campione per visita.
+
+A 2″ l'errore assoluto mediano nella frazione di flusso racchiuso rispetto a 5″ è 13,0–31,3 punti percentuali con PS1 nativo e scende a 3,6–7,5 punti con il kernel costante. Il piano riduce ulteriormente la mediana in una delle quattro visite e peggiora nelle restanti tre. A 3″ il residuo mediano del kernel costante arriva a 7,0 punti. Il kernel spaziale quindi non mostra un vantaggio mediano uniforme nel trasferimento effettivo, anche se la stima delle larghezze del precedente esperimento migliorava al P90.
+
+Le differenze residue includono la risposta al pixel ZTF, le ali stellari e gli effetti di selezione. Il protocollo richiede almeno il 99% del peso del kernel in pixel validi su tutto il supporto fino a 5″. Non include il ricampionamento esplicito sul reticolo ZTF e non dimostra l'equivalenza del segnale diffuso. PSF_PIXEL e FILTER_COLOR restano aperti.
+
+Riproduzione con `trasferisci.py O:\ O:\BKL046-ZTF-M20-PS1-PSF-Kernel-20261207 O:\BKL046-ZTF-M20-PS1-PSF-Kernel-20261207\replica.json`. Il secondo avvio produce lo stesso SHA-256 088d2633afb6c4ba8df70c95e6939c6c8d29b0b7ef80a4de8b4fd712093ed19a. Il driver precedente e gli ingressi sono vincolati per hash. Nessuna prova PixInsight.
