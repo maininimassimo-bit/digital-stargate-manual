@@ -1,0 +1,7 @@
+# BKL-046 · Lettura dei raster fotometrici
+
+L'adattatore legge finestre raster con la forma mainView.image.sample, distingue immagine e maschera, applica una convenzione di orientamento per ciascuna e verifica ogni timbro prima del fit. La replica usa le geometrie FITS reali di Orione e M20 e i timbri di riferimento già estratti. Verifica lettura diretta, ribaltamenti separati e ribaltamenti combinati per i 616 campioni delle 14 visite. Tutte le 1.848 misure sono identiche al calcolo sui timbri di riferimento. Cinque casi negativi verificano geometria, orientamento, bordo, identità dell'ingresso e campioni alterati.
+
+Per ripetere usare node verifica.cjs fonti/timbri.json <timbri-riferimento> <nuovo-rapporto>. Il file timbri di riferimento è fonti/timbri.json dell'archivio BKL046-Confronto-Nativo-Fotometria-Kernel-20261207 con SHA-256 72b3166f75e5759dffd089a812863aed7a7567d12930da9fc376710bdfba13e1. La griglia può essere ricostruita con estrai-raster.py dalla radice degli archivi FITS. Due estrazioni hanno prodotto gli stessi byte.
+
+Le finestre e la custodia sono rappresentate da testimoni in Node. In produzione l'identità delle finestre e i timbri devono essere attestati dal launcher e la convenzione FITS deve essere verificata nel runtime PixInsight. Restano da qualificare questi collegamenti e la pubblicazione degli output sotto R4.
