@@ -1,0 +1,809 @@
+{
+  "additions": {
+    "museSpatialCovarianceTransfer": {
+      "limits": [
+        "The 5x5 local model met the median error threshold in all three NGC 1850 products, but missed the tail threshold in each product.",
+        "Products may share field structure. Spectral residuals include possible scene or sky contamination.",
+        "The empirical continuum residual statistic cannot establish line-flux uncertainty or native behavior."
+      ],
+      "localNGC1850": {
+        "matchedCases": 426,
+        "summary": {
+          "ivo://eso.org/ID?ADP.2021-01-20T02:40:44.824": {
+            "1": {
+              "cases": 46,
+              "errors": {
+                "localDiagonal": {
+                  "bothThresholdsMet": true,
+                  "median": 0.09368874889314466,
+                  "p90": 0.22524638609452424
+                },
+                "localSpatial": {
+                  "bothThresholdsMet": true,
+                  "median": 0.09368874889314466,
+                  "p90": 0.22524638609452424
+                },
+                "stat": {
+                  "bothThresholdsMet": false,
+                  "median": 0.11468961419891988,
+                  "p90": 0.18872248744535458
+                },
+                "transferredDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.07530649814501728,
+                  "p90": 0.25221509693000604
+                },
+                "transferredSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.07530649814501728,
+                  "p90": 0.25221509693000604
+                }
+              }
+            },
+            "3": {
+              "cases": 46,
+              "errors": {
+                "localDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.11566226360599796,
+                  "p90": 0.26623384000336
+                },
+                "localSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.11386796960295337,
+                  "p90": 0.24535469187951775
+                },
+                "stat": {
+                  "bothThresholdsMet": false,
+                  "median": 0.16873072820283824,
+                  "p90": 0.3353065471640477
+                },
+                "transferredDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.10491847718429131,
+                  "p90": 0.2728903158958934
+                },
+                "transferredSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.36191958702451943,
+                  "p90": 0.6119649315277196
+                }
+              }
+            },
+            "5": {
+              "cases": 46,
+              "errors": {
+                "localDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.20896076360934146,
+                  "p90": 0.3017056661667949
+                },
+                "localSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.09503286248326881,
+                  "p90": 0.41184141533809504
+                },
+                "stat": {
+                  "bothThresholdsMet": false,
+                  "median": 0.27624888002179127,
+                  "p90": 0.3752098381823541
+                },
+                "transferredDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.2158900630910669,
+                  "p90": 0.3037775331029697
+                },
+                "transferredSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.6452328086166567,
+                  "p90": 1.15911877336562
+                }
+              }
+            }
+          },
+          "ivo://eso.org/ID?ADP.2021-01-27T03:20:39.398": {
+            "1": {
+              "cases": 46,
+              "errors": {
+                "localDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.11288929527924202,
+                  "p90": 0.23992815743478046
+                },
+                "localSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.11288929527924202,
+                  "p90": 0.23992815743478046
+                },
+                "stat": {
+                  "bothThresholdsMet": false,
+                  "median": 0.13660316809444367,
+                  "p90": 0.23863711727818515
+                },
+                "transferredDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.09001509240486377,
+                  "p90": 0.25753825699367716
+                },
+                "transferredSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.09001509240486377,
+                  "p90": 0.25753825699367716
+                }
+              }
+            },
+            "3": {
+              "cases": 46,
+              "errors": {
+                "localDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.13557526285233262,
+                  "p90": 0.2768673024346938
+                },
+                "localSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.11795955897691868,
+                  "p90": 0.2677703550697368
+                },
+                "stat": {
+                  "bothThresholdsMet": false,
+                  "median": 0.19575794467816582,
+                  "p90": 0.33935560741484455
+                },
+                "transferredDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.11816019157024149,
+                  "p90": 0.28279293019133905
+                },
+                "transferredSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.31877925885937264,
+                  "p90": 0.6266881479963398
+                }
+              }
+            },
+            "5": {
+              "cases": 46,
+              "errors": {
+                "localDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.18116128781524565,
+                  "p90": 0.29356724843177595
+                },
+                "localSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.0987423336933756,
+                  "p90": 0.2952098792974378
+                },
+                "stat": {
+                  "bothThresholdsMet": false,
+                  "median": 0.2490689438260828,
+                  "p90": 0.36742025616380136
+                },
+                "transferredDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.17384097721889064,
+                  "p90": 0.3015668681731307
+                },
+                "transferredSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.6221561786310782,
+                  "p90": 1.2079696478089992
+                }
+              }
+            }
+          },
+          "ivo://eso.org/ID?ADP.2021-01-27T21:34:07.898": {
+            "1": {
+              "cases": 50,
+              "errors": {
+                "localDiagonal": {
+                  "bothThresholdsMet": true,
+                  "median": 0.08233120954306006,
+                  "p90": 0.2161982796429727
+                },
+                "localSpatial": {
+                  "bothThresholdsMet": true,
+                  "median": 0.08233120954306006,
+                  "p90": 0.2161982796429727
+                },
+                "stat": {
+                  "bothThresholdsMet": true,
+                  "median": 0.09919714096626725,
+                  "p90": 0.21112552162925488
+                },
+                "transferredDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.07812785889959872,
+                  "p90": 0.2523867499662408
+                },
+                "transferredSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.07812785889959872,
+                  "p90": 0.2523867499662408
+                }
+              }
+            },
+            "3": {
+              "cases": 50,
+              "errors": {
+                "localDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.13223265689096736,
+                  "p90": 0.2653379906953481
+                },
+                "localSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.1309623151352351,
+                  "p90": 0.3030360803293485
+                },
+                "stat": {
+                  "bothThresholdsMet": false,
+                  "median": 0.21845189547604993,
+                  "p90": 0.3267886580790088
+                },
+                "transferredDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.14879079678398816,
+                  "p90": 0.27793791388181827
+                },
+                "transferredSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.3297297687297873,
+                  "p90": 0.6526725498417687
+                }
+              }
+            },
+            "5": {
+              "cases": 50,
+              "errors": {
+                "localDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.17933716913153985,
+                  "p90": 0.285792066601713
+                },
+                "localSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.09610337511637274,
+                  "p90": 0.26832132437879297
+                },
+                "stat": {
+                  "bothThresholdsMet": false,
+                  "median": 0.24607767389513813,
+                  "p90": 0.354648072007713
+                },
+                "transferredDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.1910799509258479,
+                  "p90": 0.30097219821264243
+                },
+                "transferredSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.7206174696290679,
+                  "p90": 1.1555911492386632
+                }
+              }
+            }
+          },
+          "pooled": {
+            "1": {
+              "cases": 142,
+              "errors": {
+                "localDiagonal": {
+                  "bothThresholdsMet": true,
+                  "median": 0.09559780003947016,
+                  "p90": 0.22762309295214397
+                },
+                "localSpatial": {
+                  "bothThresholdsMet": true,
+                  "median": 0.09559780003947016,
+                  "p90": 0.22762309295214397
+                },
+                "stat": {
+                  "bothThresholdsMet": false,
+                  "median": 0.11468961419891988,
+                  "p90": 0.21168528798619604
+                },
+                "transferredDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.08141252427465273,
+                  "p90": 0.2540979903440789
+                },
+                "transferredSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.08141252427465273,
+                  "p90": 0.2540979903440789
+                }
+              }
+            },
+            "3": {
+              "cases": 142,
+              "errors": {
+                "localDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.13075656427072818,
+                  "p90": 0.2752669213077171
+                },
+                "localSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.11901511930782449,
+                  "p90": 0.27964276899712653
+                },
+                "stat": {
+                  "bothThresholdsMet": false,
+                  "median": 0.19949808929391227,
+                  "p90": 0.3361761198896264
+                },
+                "transferredDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.12075893832433776,
+                  "p90": 0.2801068714976564
+                },
+                "transferredSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.34030862046712207,
+                  "p90": 0.6472237936510845
+                }
+              }
+            },
+            "5": {
+              "cases": 142,
+              "errors": {
+                "localDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.18462383770136387,
+                  "p90": 0.29723610780893944
+                },
+                "localSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.09619382238632118,
+                  "p90": 0.3008667178305671
+                },
+                "stat": {
+                  "bothThresholdsMet": false,
+                  "median": 0.25066011398926497,
+                  "p90": 0.3678413991083595
+                },
+                "transferredDiagonal": {
+                  "bothThresholdsMet": false,
+                  "median": 0.1836736536678581,
+                  "p90": 0.3023801706952945
+                },
+                "transferredSpatial": {
+                  "bothThresholdsMet": false,
+                  "median": 0.6603898805208582,
+                  "p90": 1.164889903755245
+                }
+              }
+            }
+          }
+        }
+      },
+      "references": [
+        "blocks",
+        "transfer",
+        "local"
+      ],
+      "stillRequired": [
+        "Frozen noise domains and independent acquisition controls with reproducible endpoint uncertainty.",
+        "Native measurements with all failures preserved and the scientific limits stated."
+      ],
+      "supportedDecision": "Estimate covariance locally when evaluating this diagnostic. The tested transfer of the full 30 Dor spatial matrix inflated errors on NGC 1850.",
+      "transferToNGC1850": {
+        "excludedApertureWindows": 50,
+        "heldCases": 426,
+        "summary": {
+          "ivo://eso.org/ID?ADP.2021-01-20T02:40:44.824": {
+            "1": {
+              "pooledDiagonal": {
+                "bothThresholdsMet": false,
+                "cases": 46,
+                "medianAbsoluteRelativeError": 0.07530649814501728,
+                "p90AbsoluteRelativeError": 0.25221509693000604
+              },
+              "pooledSpatial": {
+                "bothThresholdsMet": false,
+                "cases": 46,
+                "medianAbsoluteRelativeError": 0.07530649814501728,
+                "p90AbsoluteRelativeError": 0.25221509693000604
+              },
+              "stat": {
+                "bothThresholdsMet": false,
+                "cases": 46,
+                "medianAbsoluteRelativeError": 0.11468961419891988,
+                "p90AbsoluteRelativeError": 0.18872248744535458
+              }
+            },
+            "3": {
+              "pooledDiagonal": {
+                "bothThresholdsMet": false,
+                "cases": 46,
+                "medianAbsoluteRelativeError": 0.10491847718429131,
+                "p90AbsoluteRelativeError": 0.2728903158958934
+              },
+              "pooledSpatial": {
+                "bothThresholdsMet": false,
+                "cases": 46,
+                "medianAbsoluteRelativeError": 0.36191958702451943,
+                "p90AbsoluteRelativeError": 0.6119649315277196
+              },
+              "stat": {
+                "bothThresholdsMet": false,
+                "cases": 46,
+                "medianAbsoluteRelativeError": 0.16873072820283824,
+                "p90AbsoluteRelativeError": 0.3353065471640477
+              }
+            },
+            "5": {
+              "pooledDiagonal": {
+                "bothThresholdsMet": false,
+                "cases": 46,
+                "medianAbsoluteRelativeError": 0.2158900630910669,
+                "p90AbsoluteRelativeError": 0.3037775331029697
+              },
+              "pooledSpatial": {
+                "bothThresholdsMet": false,
+                "cases": 46,
+                "medianAbsoluteRelativeError": 0.6452328086166567,
+                "p90AbsoluteRelativeError": 1.15911877336562
+              },
+              "stat": {
+                "bothThresholdsMet": false,
+                "cases": 46,
+                "medianAbsoluteRelativeError": 0.27624888002179127,
+                "p90AbsoluteRelativeError": 0.3752098381823541
+              }
+            }
+          },
+          "ivo://eso.org/ID?ADP.2021-01-27T03:20:39.398": {
+            "1": {
+              "pooledDiagonal": {
+                "bothThresholdsMet": false,
+                "cases": 46,
+                "medianAbsoluteRelativeError": 0.09001509240486377,
+                "p90AbsoluteRelativeError": 0.25753825699367716
+              },
+              "pooledSpatial": {
+                "bothThresholdsMet": false,
+                "cases": 46,
+                "medianAbsoluteRelativeError": 0.09001509240486377,
+                "p90AbsoluteRelativeError": 0.25753825699367716
+              },
+              "stat": {
+                "bothThresholdsMet": false,
+                "cases": 46,
+                "medianAbsoluteRelativeError": 0.13660316809444367,
+                "p90AbsoluteRelativeError": 0.23863711727818515
+              }
+            },
+            "3": {
+              "pooledDiagonal": {
+                "bothThresholdsMet": false,
+                "cases": 46,
+                "medianAbsoluteRelativeError": 0.11816019157024149,
+                "p90AbsoluteRelativeError": 0.28279293019133905
+              },
+              "pooledSpatial": {
+                "bothThresholdsMet": false,
+                "cases": 46,
+                "medianAbsoluteRelativeError": 0.31877925885937264,
+                "p90AbsoluteRelativeError": 0.6266881479963398
+              },
+              "stat": {
+                "bothThresholdsMet": false,
+                "cases": 46,
+                "medianAbsoluteRelativeError": 0.19575794467816582,
+                "p90AbsoluteRelativeError": 0.33935560741484455
+              }
+            },
+            "5": {
+              "pooledDiagonal": {
+                "bothThresholdsMet": false,
+                "cases": 46,
+                "medianAbsoluteRelativeError": 0.17384097721889064,
+                "p90AbsoluteRelativeError": 0.3015668681731307
+              },
+              "pooledSpatial": {
+                "bothThresholdsMet": false,
+                "cases": 46,
+                "medianAbsoluteRelativeError": 0.6221561786310782,
+                "p90AbsoluteRelativeError": 1.2079696478089992
+              },
+              "stat": {
+                "bothThresholdsMet": false,
+                "cases": 46,
+                "medianAbsoluteRelativeError": 0.2490689438260828,
+                "p90AbsoluteRelativeError": 0.36742025616380136
+              }
+            }
+          },
+          "ivo://eso.org/ID?ADP.2021-01-27T21:34:07.898": {
+            "1": {
+              "pooledDiagonal": {
+                "bothThresholdsMet": false,
+                "cases": 50,
+                "medianAbsoluteRelativeError": 0.07812785889959872,
+                "p90AbsoluteRelativeError": 0.2523867499662408
+              },
+              "pooledSpatial": {
+                "bothThresholdsMet": false,
+                "cases": 50,
+                "medianAbsoluteRelativeError": 0.07812785889959872,
+                "p90AbsoluteRelativeError": 0.2523867499662408
+              },
+              "stat": {
+                "bothThresholdsMet": true,
+                "cases": 50,
+                "medianAbsoluteRelativeError": 0.09919714096626725,
+                "p90AbsoluteRelativeError": 0.21112552162925488
+              }
+            },
+            "3": {
+              "pooledDiagonal": {
+                "bothThresholdsMet": false,
+                "cases": 50,
+                "medianAbsoluteRelativeError": 0.14879079678398816,
+                "p90AbsoluteRelativeError": 0.27793791388181827
+              },
+              "pooledSpatial": {
+                "bothThresholdsMet": false,
+                "cases": 50,
+                "medianAbsoluteRelativeError": 0.3297297687297873,
+                "p90AbsoluteRelativeError": 0.6526725498417687
+              },
+              "stat": {
+                "bothThresholdsMet": false,
+                "cases": 50,
+                "medianAbsoluteRelativeError": 0.21845189547604993,
+                "p90AbsoluteRelativeError": 0.3267886580790088
+              }
+            },
+            "5": {
+              "pooledDiagonal": {
+                "bothThresholdsMet": false,
+                "cases": 50,
+                "medianAbsoluteRelativeError": 0.1910799509258479,
+                "p90AbsoluteRelativeError": 0.30097219821264243
+              },
+              "pooledSpatial": {
+                "bothThresholdsMet": false,
+                "cases": 50,
+                "medianAbsoluteRelativeError": 0.7206174696290679,
+                "p90AbsoluteRelativeError": 1.1555911492386632
+              },
+              "stat": {
+                "bothThresholdsMet": false,
+                "cases": 50,
+                "medianAbsoluteRelativeError": 0.24607767389513813,
+                "p90AbsoluteRelativeError": 0.354648072007713
+              }
+            }
+          },
+          "pooled": {
+            "1": {
+              "pooledDiagonal": {
+                "bothThresholdsMet": false,
+                "cases": 142,
+                "medianAbsoluteRelativeError": 0.08141252427465273,
+                "p90AbsoluteRelativeError": 0.2540979903440789
+              },
+              "pooledSpatial": {
+                "bothThresholdsMet": false,
+                "cases": 142,
+                "medianAbsoluteRelativeError": 0.08141252427465273,
+                "p90AbsoluteRelativeError": 0.2540979903440789
+              },
+              "stat": {
+                "bothThresholdsMet": false,
+                "cases": 142,
+                "medianAbsoluteRelativeError": 0.11468961419891988,
+                "p90AbsoluteRelativeError": 0.21168528798619604
+              }
+            },
+            "3": {
+              "pooledDiagonal": {
+                "bothThresholdsMet": false,
+                "cases": 142,
+                "medianAbsoluteRelativeError": 0.12075893832433776,
+                "p90AbsoluteRelativeError": 0.2801068714976564
+              },
+              "pooledSpatial": {
+                "bothThresholdsMet": false,
+                "cases": 142,
+                "medianAbsoluteRelativeError": 0.34030862046712207,
+                "p90AbsoluteRelativeError": 0.6472237936510845
+              },
+              "stat": {
+                "bothThresholdsMet": false,
+                "cases": 142,
+                "medianAbsoluteRelativeError": 0.19949808929391227,
+                "p90AbsoluteRelativeError": 0.3361761198896264
+              }
+            },
+            "5": {
+              "pooledDiagonal": {
+                "bothThresholdsMet": false,
+                "cases": 142,
+                "medianAbsoluteRelativeError": 0.1836736536678581,
+                "p90AbsoluteRelativeError": 0.3023801706952945
+              },
+              "pooledSpatial": {
+                "bothThresholdsMet": false,
+                "cases": 142,
+                "medianAbsoluteRelativeError": 0.6603898805208582,
+                "p90AbsoluteRelativeError": 1.164889903755245
+              },
+              "stat": {
+                "bothThresholdsMet": false,
+                "cases": 142,
+                "medianAbsoluteRelativeError": 0.25066011398926497,
+                "p90AbsoluteRelativeError": 0.3678413991083595
+              }
+            }
+          }
+        }
+      },
+      "within30Dor": {
+        "heldCases": 432,
+        "summary": {
+          "1": {
+            "pooledDiagonal": {
+              "bothDiagnosticThresholdsMet": false,
+              "cases": 144,
+              "medianAbsoluteRelativeError": 0.11722776696830606,
+              "ninetiethPercentileAbsoluteRelativeError": 0.2875335754937251,
+              "signedErrorRange": [
+                -0.6900165336360777,
+                0.4637065155430449
+              ]
+            },
+            "pooledSpatial": {
+              "bothDiagnosticThresholdsMet": false,
+              "cases": 144,
+              "medianAbsoluteRelativeError": 0.11722776696830606,
+              "ninetiethPercentileAbsoluteRelativeError": 0.2875335754937251,
+              "signedErrorRange": [
+                -0.6900165336360777,
+                0.4637065155430449
+              ]
+            },
+            "stat": {
+              "bothDiagnosticThresholdsMet": false,
+              "cases": 144,
+              "medianAbsoluteRelativeError": 0.10377744702278158,
+              "ninetiethPercentileAbsoluteRelativeError": 0.22644828685489823,
+              "signedErrorRange": [
+                -0.7310828994741755,
+                0.33386133119426087
+              ]
+            }
+          },
+          "3": {
+            "pooledDiagonal": {
+              "bothDiagnosticThresholdsMet": false,
+              "cases": 144,
+              "medianAbsoluteRelativeError": 0.32124357994503194,
+              "ninetiethPercentileAbsoluteRelativeError": 0.4811003632009639,
+              "signedErrorRange": [
+                -0.6711926350700916,
+                0.20416458989500352
+              ]
+            },
+            "pooledSpatial": {
+              "bothDiagnosticThresholdsMet": false,
+              "cases": 144,
+              "medianAbsoluteRelativeError": 0.22900344016911678,
+              "ninetiethPercentileAbsoluteRelativeError": 0.53227771955488,
+              "signedErrorRange": [
+                -0.5479013264746861,
+                0.9343323341940648
+              ]
+            },
+            "stat": {
+              "bothDiagnosticThresholdsMet": false,
+              "cases": 144,
+              "medianAbsoluteRelativeError": 0.3784852384229922,
+              "ninetiethPercentileAbsoluteRelativeError": 0.519909166635795,
+              "signedErrorRange": [
+                -0.6970885592501989,
+                0.09113658058016916
+              ]
+            }
+          },
+          "5": {
+            "pooledDiagonal": {
+              "bothDiagnosticThresholdsMet": false,
+              "cases": 144,
+              "medianAbsoluteRelativeError": 0.47493700597084126,
+              "ninetiethPercentileAbsoluteRelativeError": 0.6206875509257364,
+              "signedErrorRange": [
+                -0.771458585404546,
+                -0.13374013124391348
+              ]
+            },
+            "pooledSpatial": {
+              "bothDiagnosticThresholdsMet": false,
+              "cases": 144,
+              "medianAbsoluteRelativeError": 0.3043463449390208,
+              "ninetiethPercentileAbsoluteRelativeError": 0.5971093020636166,
+              "signedErrorRange": [
+                -0.6126754741015388,
+                0.9823079170864699
+              ]
+            },
+            "stat": {
+              "bothDiagnosticThresholdsMet": false,
+              "cases": 144,
+              "medianAbsoluteRelativeError": 0.5214705118634282,
+              "ninetiethPercentileAbsoluteRelativeError": 0.6457672833738504,
+              "signedErrorRange": [
+                -0.7884038676248863,
+                -0.23146221651640242
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "Restricted Session 0 exchange, DPAPI, cleanup and independent canonical-state readback.",
+        "pending": "Run the corrected v2 SCM witness in elevated Windows PowerShell 5.1 on DSG-Shared.",
+        "witnessWrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "798abe3ab32745676cb89b30addf090380d9feaecb1083a21894734e240cdb26",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V323",
+  "scientificClosures": 0
+}
