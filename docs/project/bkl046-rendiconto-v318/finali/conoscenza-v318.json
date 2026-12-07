@@ -1,0 +1,154 @@
+{
+  "additions": {
+    "m20LineTransferAndContinuum": {
+      "aggregationOnlyErrors": {
+        "meanMean": [
+          4.911546559955212e-16,
+          4.5834785604242166e-15
+        ],
+        "meanMedian": [
+          0.025024684225070853,
+          0.18699908766427933
+        ],
+        "medianMean": [
+          0.015111894585945005,
+          0.06029801508728369
+        ],
+        "medianMedian": [
+          0.056684588507152744,
+          0.17675007002495816
+        ]
+      },
+      "coarseMeasuredCases": 90,
+      "commonVphasTripletCells": 1040,
+      "conditionalCorrection": {
+        "continuumOnlyErrorMaxAfter": 1.8488155327093767,
+        "leakageErrorAfter": [
+          0.012424729305373743,
+          0.01801510400335976
+        ],
+        "negativeControls": 68,
+        "noLeakageErrorAfter": [
+          0.11928714392117477,
+          0.17284437500709945
+        ],
+        "positiveCases": 136
+      },
+      "heldSupportWithFourArcsecMask": 645,
+      "limits": [
+        "Fixed means preserve the injected line under aggregation but do not validate robustness or sky-background recovery.",
+        "Transfer correction depends on real r-band line leakage, can amplify continuum residuals, and overcorrects the zero-leakage controls.",
+        "The WHAM beam constrains velocities at a coarse scale. No field-resolved N II-to-H-alpha or calibrated diffuse continuum is available here."
+      ],
+      "matchedMaskRank": {
+        "commonCenter/160px": {
+          "rankBeforeAndAfter": [
+            -0.010777499768325456,
+            0.041692150866462795
+          ],
+          "shassaPixels": 109
+        },
+        "commonLowX/160px": {
+          "rankBeforeAndAfter": [
+            0.038765979527336195,
+            0.056257370630690126
+          ],
+          "shassaPixels": 86
+        }
+      },
+      "nativePixelSampledCases": 204,
+      "nativePixelSupportExclusions": 84,
+      "nextTest": "Use independent red continuum and spatially resolved line ratios to test the transfer on observed data before freezing an admitted PixInsight scientific run.",
+      "segmentCLineAduRatioRange": [
+        0.1625410249576088,
+        0.20081527646324357
+      ],
+      "stellarColorTransfer": {
+        "medAbsMag": [
+          0.03556784291482781,
+          0.025470309167934718
+        ],
+        "p90AbsMag": [
+          0.131869598493484,
+          0.07490530647817852
+        ],
+        "stars": 4075
+      },
+      "tripletCrossQuadrantSse": {
+        "plane": 3141.5926513759996,
+        "planeAndI": 1007.4685612895271,
+        "planeAndR": 724.154624470341,
+        "planeAndRI": 637.8945339826217
+      },
+      "whamVelocityConstraint": {
+        "beam": [
+          618,
+          34
+        ],
+        "lsrKmS": 5.920064895965421,
+        "narrowResponseRatio": 0.1703929427073144,
+        "rayleigh": 150.86065662128723
+      }
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "Restricted Session 0 exchange, DPAPI, cleanup and independent canonical-state readback.",
+        "pending": "Run the corrected v2 SCM witness in elevated Windows PowerShell 5.1 on DSG-Shared.",
+        "witnessWrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "faf299d96c16738ef518abd700dfbbac3cbc04163460e8b697cdb4f5ae2d81ca",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V318",
+  "scientificClosures": 0
+}
