@@ -1,0 +1,9 @@
+# BKL-046 · Sensibilità alla riga in VPHAS+ r sul campione M20
+
+Sui 252 pixel SHASSA del confronto a 4″ si stima, nei tre quadranti di addestramento, un coefficiente NB659 rispetto a SHASSA con i e un piano spaziale come covariate. Il prodotto del coefficiente, del template SHASSA centrato e del rapporto r/NB in ADU di riga viene sottratto a VPHAS+ r prima della regressione del continuo. Si usano gli estremi 0,16254 e 0,20082 e il punto medio dell'intervallo congelato del segmento C. La misura resta sui quadranti esclusi dalla stima e sui medesimi campioni. Non si valuta una correlazione residua con il template immesso.
+
+Con allineamento additivo delle visite ZTF, la correlazione residua NB659–ZTF r vale −0,365 senza correzione, −0,314 con il rapporto minimo, −0,308 con quello medio e −0,301 con quello massimo. Il segno resta negativo in tutti i controlli con un quadrante omesso. L'errore quadratico held-out NB659 sale da 111,08 a 114,56–115,64. Entro questo modello la sottrazione della riga ipotizzata attenua il residuo, ma non lo spiega interamente.
+
+I rapporti empirici delle pendenze condizionali r/NB, 0,51–0,78, includono strutture correlate al template. Non sono misure di trasmissione o valori locali di contaminazione. SHASSA ha risoluzione più grossolana e il coefficiente del template non separa Hα e [N II] su scala locale.
+
+Il confronto precedente e il controllo non corretto sono riprodotti indipendentemente prima di accettare il risultato. Le repliche danno SHA-256 8faf113c24110afe26dc92a8da6255b44e1e19b493d77948383e89409bf861ba. Riprodurre con `prova.py` usando gli stessi argomenti del precedente `confronta.py`. Nessuna chiusura scientifica o prova nativa.
