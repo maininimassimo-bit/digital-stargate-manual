@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_GAIA_XP_CFA_SHARED_FORMAL_COVARIANCE_PROTOCOL_V1",
+  "draws": 8192,
+  "seed": 460061,
+  "intervalQuantiles": [0.025, 0.5, 0.975],
+  "comparison": "Held-out P90 absolute B-R residual in magnitudes, debayer-first minus CFA direct. Retain the two responses, calibrations and zero policies for each field.",
+  "formalModel": "Independent Gaussian sources conditional on the reconstructed formal covariance for each star. Project through the existing exact response curves then take the nonlinear B-R ratio.",
+  "factorialReferences": ["GAVO nominal", "formal nominal", "formal mean with diagonal-only covariance", "formal mean with full covariance"],
+  "sharedPerturbation": "For each model and draw share identical flux changes across both routes, both calibrations and both zero policies. Refit the fixed calibration-A zero on the fit portion only.",
+  "positivity": "Reject a draw across both methods if any band flux in the fixed comparison population is nonpositive, and count rejected draws.",
+  "scope": "Conditional sensitivity only. No inter-source systematics, camera response error, measurement error, new population, confidence coverage or native qualification."
+}
