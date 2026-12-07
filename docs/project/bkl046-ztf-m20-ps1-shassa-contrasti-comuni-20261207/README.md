@@ -1,0 +1,7 @@
+# BKL-046 · M20 · Morfologia ottica e H-alfa su supporto SHASSA comune
+
+Il confronto rilegge l'analisi PS1/ZTF precedente. Aggrega 1.296 celle ottiche appaiate in 374 pixel nativi SHASSA 153. Per ciascun pixel usa la mediana delle celle corrispondenti; la mappa H-alfa fornisce una sola misura per pixel. Le aperture hanno da 20 a 155 pixel SHASSA. I piani si stimano sugli altri quadranti e il rapporto conserva anche le ripetizioni escludendo un quadrante dal riepilogo.
+
+Dopo il trattamento del fondo, la correlazione di rango ZTF r/H-alfa è positiva nelle sei aperture, da 0,16 a 0,62. Pan-STARRS1 r/H-alfa varia da −0,57 a +0,11. Le due mappe in banda r hanno correlazioni da −0,11 a +0,26 a questa risoluzione. Il confronto riguarda la morfologia, con un integrale di risposta spettrale e una riduzione del fondo diversi. I pixel SHASSA provengono da una mappa smussata e le aperture si sovrappongono. Restano da verificare la risposta spettrale comune e il flusso assoluto.
+
+Riprodurre con OPENBLAS_NUM_THREADS=1: python -I -S -B confronta.py <radice-archivi> <directory-temporanea> <nuovo-rapporto>. Due esecuzioni hanno prodotto byte identici. Le fonti corrispondono a Contrasti-Appaiati e a SHASSA-riferimento-v1.
