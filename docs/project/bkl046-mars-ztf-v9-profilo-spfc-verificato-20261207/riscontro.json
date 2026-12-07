@@ -1,0 +1,67 @@
+{
+  "cases": [
+    {
+      "case": "ordinary",
+      "reason": null,
+      "verifiedBaselines": [
+        "Orion",
+        "M20"
+      ],
+      "consumedExports": [
+        "Orion:before",
+        "Orion:after",
+        "M20:before",
+        "M20:after"
+      ],
+      "sameOriginalProcess": true
+    },
+    {
+      "case": "qeChanged",
+      "reason": "ZTF_PROFILE_CATALOG_READBACK",
+      "verifiedBaselines": [],
+      "consumedExports": [
+        "Orion:before"
+      ],
+      "sameOriginalProcess": true
+    },
+    {
+      "case": "noExport",
+      "reason": "ZTF_SPFC_XSPD_MISSING",
+      "verifiedBaselines": [],
+      "consumedExports": [],
+      "sameOriginalProcess": true
+    },
+    {
+      "case": "foreignExport",
+      "reason": "ZTF_SPFC_XSPD_BINDING",
+      "verifiedBaselines": [],
+      "consumedExports": [
+        "Orion:before"
+      ],
+      "sameOriginalProcess": true
+    },
+    {
+      "case": "foreignInput",
+      "reason": "ZTF_SPFC_XSPD_CONSUME_SCOPE",
+      "verifiedBaselines": [],
+      "consumedExports": [],
+      "sameOriginalProcess": true
+    },
+    {
+      "case": "replayedExport",
+      "reason": "ZTF_SPFC_XSPD_CONSUME_SCOPE",
+      "verifiedBaselines": [],
+      "consumedExports": [
+        "Orion:before"
+      ],
+      "sameOriginalProcess": true
+    }
+  ],
+  "realWindowsPipe": true,
+  "realFileCustody": true,
+  "filterManagerSimulated": true,
+  "spectralSemanticVerifierUsed": true,
+  "canonicalAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}
