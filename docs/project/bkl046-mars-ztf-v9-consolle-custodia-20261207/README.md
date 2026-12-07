@@ -1,0 +1,7 @@
+# Custodia del log MGC e lettura dei prodotti per BKL-046 MARS/ZTF v9
+
+Il client trasmette il ByteArray del log MGC a blocchi di 8 KiB sul canale già legato al processo e all'invocazione. Il supervisore verifica sequenza, formato, lunghezza totale e SHA-256 prima di creare il file locale con apertura esclusiva. Rilegge il file sotto custodia NTFS; il riscontro MGC deve citare quello stesso log. Un file presente viene preservato. Il percorso e il nome sono fissati dallo stadio Orion o M20.
+
+In replica con pipe Windows e custodia reale, Orion ha trasferito 1 MiB e M20 un log breve contenente caratteri UTF-8. Il banco ha rifiutato, fra gli altri casi, log oltre limite, offset errato, Base64 alterato, impronta difforme, collisione, riuso e sostituzione del pin dopo la conferma. MGC era simulato. Il riscontro M20 conserva l'esito senza modello e lascia la causa scientifica al verificatore diagnostico indipendente.
+
+Il lettore PJSR dei pin apre gli XISF previsti dal piano in sola lettura, limita la lettura alla dimensione osservata sul file aperto e verifica che la dimensione resti stabile. Il collaudo del lettore usa API File simulate e include sette rifiuti. Il supervisore resta responsabile della verifica indipendente su NTFS.
