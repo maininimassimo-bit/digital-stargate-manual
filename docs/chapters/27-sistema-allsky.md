@@ -1,7 +1,7 @@
 # Capitolo 27 – Sistema AllSky
 
 **Codice documento:** DSG-TM-001-27  
-**Revisione:** 2.5 — backend GPIO periodico esplicito, 07/12/2026
+**Revisione:** 2.6 — snapshot completo con Pegasus e GPIO, 07/12/2026
 **Stato:** acquisizione, sito locale e HTTPS pubblico operativi; limiti della mappa e collaudi residui espliciti
 
 ## 27.1 Scopo
@@ -838,3 +838,12 @@ Ricaricata la configurazione systemd e riavviato **soltanto `allskyperiodic.serv
 Verificati invariati 14 hash protetti, inclusi settings, moduli di telemetria e binario di cattura, e gli stati/PID/contatori dei servizi di acquisizione, rilevatori e Pegasus. Nessun pacchetto installato; esposizione, guadagno, modalità snapshot, banda USB, SDK, maschere e mappa non modificati. I reset USB correlati agli scatti non sono oggetto di questa correzione né vengono dichiarati eliminati.
 
 La modifica risolve la selezione del backend nell’ambiente attuale, non aggiorna Bullseye o i driver USB. [Verifiche e limiti della telemetria](../operations/allsky-live-panels.md#backend-gpio-esplicito-per-la-telemetria-7-dicembre-2026); [backup e rollback mirato](../operations/allsky-configuration-backup.md#backup-mirato-del-backend-gpio-7-dicembre-2026). Gli snapshot completi precedenti non includono il nuovo drop-in; questo aggiornamento non crea una nuova copia pubblica del backup.
+
+
+## 27.49 Snapshot completo con Pegasus e GPIO — 7 dicembre 2026
+
+Creato lo snapshot delle **19:41:47 Europe/Rome**, includendo interfaccia e menu Pegasus, i tre moduli Python di controllo/storico/riavvio, unit dedicata e drop-in GPIO. Restano incluse le personalizzazioni precedenti della mappa, le maschere, SEO, Pocket e revisione meteore. Produttore del backup esteso e salvato prima della modifica; nessun servizio arrestato o riavviato e nessuna variazione alle potenze o alla configurazione USB.
+
+Copia privata: **12.273.934 byte, 385 file oltre al manifest**, conservata su Raspberry e J: fuori da Git. Copia pubblica: **5.532.826 byte, 171 file oltre al manifest**, SHA-256 `24acb9f0e876dea02f764b71b4aee2962ab4fe1c237e7584ce4f9a2e4ab8bf10`. Verificati tutti gli hash anche dopo il trasferimento, hardlink settings e integrità dei due database SQLite. Cinque servizi e 18 hash di produzione invariati.
+
+[Download pubblico, perimetro e ripristino](../operations/allsky-configuration-backup.md). Export pubblico ottenuto da allowlist, con collegamento seriale specifico rimosso; credenziali, certificati, database, telemetria Pegasus, audit e candidate non pubblicati. Questo è un backup di configurazione, non un’immagine SD né un backup dello stato EEPROM della Powerbox. Nessun ripristino integrale collaudato.
