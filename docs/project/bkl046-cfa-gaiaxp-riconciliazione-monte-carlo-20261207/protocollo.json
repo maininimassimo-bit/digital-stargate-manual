@@ -1,0 +1,16 @@
+{
+  "schema": "BKL046_GAIA_XP_MC_RECONCILIATION_PROTOCOL_V1",
+  "releases": "Gaia DR3 for all observations",
+  "grid": "400 through 800 nm, spacing 10 nm",
+  "scenarios": [
+    "Default-grid untruncated formal Gaussian covariance, subselected to measured grid",
+    "Custom-grid untruncated formal Gaussian covariance",
+    "Custom-grid truncated formal Gaussian covariance",
+    "Custom-grid truncated covariance implied by the published upper-factor product"
+  ],
+  "prediction": "Reconstruct continuous BP and RP with the same coefficients, spectral calibration and archive truncation counts; no fitting to the sampled spectrum",
+  "finiteSampling": "For the two truncated sources, compare observed relative L2 deviations against fixed-seed Gaussian samples of size 10 and 20; this is a model sensitivity check, not a reconstruction of archived draws",
+  "seed": 460049,
+  "simulationReplicates": 256,
+  "nativeExecutions": 0
+}
