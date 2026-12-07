@@ -1,0 +1,15 @@
+{
+  "schema": "BKL046_M20_VPHAS_FIXED_STELLAR_MASK_V1",
+  "parentThreeBandSha256": "c8ec5416ac5f730a6b1a1618cf8835eaf9aa153c112190bac294689f9a575250",
+  "maskSelection": "VPHAS r point-source flag -1 or -2, r aperture-3 magnitude <=19.5; also flag peaks >=80% of saturation",
+  "radiiArcseconds": [
+    1,
+    2,
+    4
+  ],
+  "saturatedRadiusArcseconds": 8,
+  "minCommonSamplesPerCell": 20,
+  "minCoarsePixelsToFit": 48,
+  "compareMaskedToUnmaskedWithIdenticalRetainedCells": true,
+  "scienceClosurePermitted": false
+}
