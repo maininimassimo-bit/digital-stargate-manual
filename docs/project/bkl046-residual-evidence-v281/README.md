@@ -1,0 +1,7 @@
+# BKL-046 — Rendiconto v281 e aggiornamento della conoscenza
+
+La nuova coppia ZTF indipendente dalle pose già esaminate e il guadagno effettivo ottenuto da pose di cielo aggiornano NOISE_FLUX/1. Tre CCD hanno dati appaiati per la coppia del 31 luglio e 19 maggio. L’esclusione per dati mancanti del CCD14 è conservata. Il guadagno stimato su tre coppie del CCD08 è 5,74–5,95 e⁻/DN. Questa è una misura condizionata su pose di cielo, con una calibrazione indipendente del rivelatore ancora aperta.
+
+I confronti di NGC104 e NGC288 aggiornano SATURATION_BLEND/1 e SATURATION_BLEND/4. Il vantaggio fotometrico del raccordo a tre pixel in NGC104 non si trasferisce a NGC288. In NGC288, l’impiego della WCS MAST risolve il limite delle ancore brevi osservato con la WCS locale. Sul campione ristretto a 40 confronti con supporto comune, il raccordo Gaia riduce il residuo mediano al bordo da 402 a 114 e⁻/s, con errore assoluto mediano del flusso di 2,44% rispetto a 1,77% per la somma diretta. Si conservano i fallimenti e i risultati del controllo sul campo di allineamento.
+
+Restano aperti 25 assi in sette famiglie e 19 criteri Owner. Le aggiunte sono evidenze offline. Il trasferimento completo storico e l’accettazione finale della conoscenza restano aperti. Le nove fonti sono state rilette dai commit immutabili ai percorsi di `fonti.json`. Per riprodurre i due JSON, scaricare quelle fonti in `fonti` con i nomi indicati nell’indice ed eseguire `python -I -S -B consolida-v281.py . replica`. Due esecuzioni hanno prodotto byte identici.
