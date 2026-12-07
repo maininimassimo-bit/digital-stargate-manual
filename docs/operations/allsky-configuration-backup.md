@@ -216,3 +216,12 @@ L’archivio privato misura **12.186.867 byte** e resta sul Raspberry e nell’a
 Il solo rilevatore temporale è stato riavviato durante l’aggiornamento coordinato della maschera; l’acquisizione Allsky è rimasta attiva. I successivi interventi web non hanno riavviato servizi. Verificata la ripresa del confronto temporale dopo il fotogramma di inizializzazione e NTP sincronizzato al controllo.
 
 Per il rollback mirato delle maschere, produzione, copia privata e hash devono corrispondere prima del riavvio del solo temporale. Per il web, confrontare configurazione, controller, renderer e cache della pagina. Non usare un ripristino integrale per annullare una sola modifica grafica; il rollback non deve pubblicare o ripristinare candidati. Gli archivi media e le quarantene rimangono separati dal backup di configurazione. Nessun ripristino completo è stato eseguito.
+
+
+## Backup mirati dell’interfaccia Pegasus — 7 dicembre 2026
+
+L’installazione della pagina privata, l’estensione della telemetria e l’aggiunta del riavvio protetto dispongono di tre lotti di backup mirato prima delle modifiche, conservati privatamente sul Raspberry e su J: con copie e verifiche hash. Comprendono le revisioni precedenti dei file interessati; non sono snapshot completi dell’impianto e non vengono pubblicati come nuovi export sanificati. Lo snapshot completo del 29 novembre precede questi componenti e non ne attesta la copertura.
+
+Il rollback deve scegliere un singolo lotto coerente, fermare soltanto il servizio Pegasus e ripristinare insieme pagina/backend della fase corrispondente. Database di telemetria e registro dei cambi rimangono privati e vanno conservati. Fermare il servizio non modifica le uscite hardware; ripristinare il software non annulla un riavvio PF eventualmente già eseguito. La [guida Pegasus](allsky-pegasus-powerbox.md#backup-e-rollback) distingue rimozione del riavvio, ritorno alla prima pagina e disabilitazione del servizio.
+
+Prima di un prossimo snapshot completo verificare esplicitamente pagina amministrativa, unit e moduli Pegasus. Non aggiungere telemetria, audit o dettagli hardware privati all’export pubblico. Questo aggiornamento documentale non esegue un nuovo backup completo né modifica la configurazione operativa.

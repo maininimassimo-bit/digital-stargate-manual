@@ -1,7 +1,7 @@
 # Capitolo 22 – Inventario tecnico e Asset Management
 
 **Codice documento:** DSG-TM-001-22  
-**Revisione:** 0.4 — inventario camera e filtri M27 confermato dall'Owner 11/10/2026
+**Revisione:** 0.5 — integrazione Pegasus PPB Allsky verificata il 07/12/2026
 
 ## 22.1 Scopo
 
@@ -104,6 +104,12 @@ Gli identificativi Allsky sono assegnati in questo aggiornamento documentale. Se
 
 I servizi di rete e il certificato sono dipendenze operative, non nuovi asset hardware. Nessuna chiave privata, credenziale, indirizzo LAN, coordinata precisa o numero di serie è incluso in questa scheda pubblica. Procedura, backup e attività residue: [Capitolo 27 — Sistema Allsky](27-sistema-allsky.md).
 
+### 22.5.2 Controller anticondensa Allsky — verifica 7 dicembre 2026
+
+**Pegasus Astro Pocket Powerbox originale (PPB), firmware 1.5**: collegamento USB al Raspberry verificato, risposta di identificazione `PPB_OK`, letture e controllo manuale delle due uscite PWM operativi. Identificativo patrimoniale da formalizzare; seriale, revisione fisica, data di acquisto e modello/potenza della fascia non acquisiti. Non confondere con il Pegasus FocusCube o con Pocket Powerbox Micro/Advance.
+
+L’Owner ha dichiarato la fascia sul canale A; la mappatura dei carichi fisici resta da verificare prima di interventi sui collegamenti. Le impostazioni correnti sono variabili e vanno lette nella WebUI privata. Sensore ambiente Pegasus distinto da CloudWatcher; nessuna temperatura della fascia misurata. Firmware più recente non confermato, nessun aggiornamento effettuato. [Interfaccia, collaudi e limiti](../operations/allsky-pegasus-powerbox.md).
+
 ## 22.6 Procedura DSG-PROC-022-01 – Inserimento nuovo asset
 
 1. Assegnare Asset ID.
@@ -162,3 +168,4 @@ Le verifiche del 09/10/2026 attestano modello/firmware RUT955, Raspberry Pi 4 co
 | 0.2 | 09/10/2026 | Raspberry, camera e ottica Allsky censiti; firmware router e dipendenze software/rete aggiornati con limiti di verifica |
 | 0.3 | 09/10/2026 | SIM 1 e failover riconciliati con WebUI; HTTPS/tunnel e certificato collaudati; access point solo proposto e verifiche fisiche residue esplicite |
 | 0.4 | 11/10/2026 | Camera QHY695A riconfermata; filtri RGB ZWO e Optolong L-Pro come luminanza M27 censiti con provenienza Owner, limiti fisici e distinzione dalle curve nominali SPCC |
+| 0.5 | 07/12/2026 | Pocket Powerbox originale PPB firmware 1.5 e integrazione privata Allsky censite; limiti fisici, firmware e collaudi esplicitati |
