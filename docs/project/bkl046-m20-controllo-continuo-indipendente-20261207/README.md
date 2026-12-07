@@ -1,0 +1,7 @@
+# BKL-046 · Sensibilità al proxy del continuo in M20 a 4″
+
+Sul supporto già congelato di 252 pixel SHASSA si valuta un piano con la sola banda i VPHAS+ per il controllo del continuo. Gli offset delle visite e la regressione sono stimati fuori dal quadrante valutato. Con allineamento additivo, la correlazione residua NB659–ZTF r è −0,053 con i, rispetto a −0,365 con r e i. La correlazione NB659–SHASSA nei residui è +0,377 con i e +0,113 con r e i. L'errore quadratico held-out di NB659 è 230,73 con i e 111,08 con r e i. La scelta del proxy incide sul residuo anche quando il modello con r prevede meglio l'intensità NB659. Questo confronto non attribuisce l'effetto esclusivamente a Hα.
+
+Il controllo di PS1 i misura 106 stelle e una mediana della larghezza equivalente di 1,935″. Il peso è allineato al reticolo science. La maschera nativa viene proiettata via WCS per ciascun pixel interrogato, dato che non coincide con una traslazione intera. Dopo la normalizzazione del kernel a 4″ con soglia di peso valido del 95% e controllo sintetico, rimangono 11.553 campioni, 522 celle e 223 pixel SHASSA. Non si stima quindi una correlazione indipendente PS1 i sotto la soglia di 250.
+
+Il confronto precedente è riprodotto per intero. I due nuovi avvii producono SHA-256 a64a12c6bd683bf50577a67feb4e35441b2408058991e4015de7842c2780c8f5. Riprodurre con `verifica.py` usando gli stessi argomenti del precedente `confronta.py`. Nessuna chiusura scientifica o prova nativa.
