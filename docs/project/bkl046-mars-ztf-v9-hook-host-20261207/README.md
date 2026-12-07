@@ -1,0 +1,7 @@
+# Collegamento Gaia, SPFC e MARS al piano BKL-046 MARS/ZTF v9
+
+Il bridge seleziona gli endpoint Gaia, SPFC e MARS usando il piano v9. Le proiezioni usate sul filo rispettano i protocolli già collaudati. SPFC riceve l'impronta FITS e MARS riceve l'invocazione del campo. Il bridge accetta il modello solo dopo la ricevuta SPFC relativa alla stessa identità NTFS e agli stessi byte. La promozione della ricevuta SPFC richiede anche il verificatore della mappatura DN e della risposta spettrale. M20 richiede il consenso della propria invocazione e le ricevute sono consumabili una volta sola. La causa di un esito MGC senza modello resta delegata alla cattura e revisione diagnostica indipendente.
+
+Il collaudo usa cinque trasporti simulati mantenendo la codifica, le impronte e i contratti dei moduli PJSR. Verifica la separazione dei due campi e 17 rifiuti, tra cui endpoint duplicato o scambiato, richiesta diversa, M20 prima del consenso, perdita di ammissione durante SPFC e ricevute copiate o riutilizzate. Le prove precedenti sui singoli supervisori usavano pipe reali. Questo collaudo non avvia PixInsight e non tocca il registro canonico.
+
+Per il launcher completo restano da fornire le implementazioni di produzione per verifica DN e spettri, consenso M20, I/O degli artefatti, esportazione d'identità e riscontro terminale, con attivazione sotto ammissione R4.
