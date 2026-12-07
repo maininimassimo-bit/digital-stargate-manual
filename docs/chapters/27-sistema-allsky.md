@@ -1,7 +1,7 @@
 # Capitolo 27 – Sistema AllSky
 
 **Codice documento:** DSG-TM-001-27  
-**Revisione:** 2.3 — SEO verificata e revisione manuale meteore, 24/11/2026
+**Revisione:** 2.4 — interfaccia privata Pegasus e anticondensa, 07/12/2026
 **Stato:** acquisizione, sito locale e HTTPS pubblico operativi; limiti della mappa e collaudi residui espliciti
 
 ## 27.1 Scopo
@@ -816,3 +816,14 @@ Ogni mattina alle **08:00 Europe/Rome** il controllo produce un nuovo report pri
 La selezione propone una successiva revisione: non esegue quarantene, cancellazioni o pubblicazioni. Ogni spostamento richiede richiesta Owner e nuove verifiche, preservando gli originali. Il report viene prodotto anche vuoto; l’indisponibilità della sorgente viene dichiarata come controllo non completato. Non si riutilizzano i residui di vecchie notti al posto della notte corrente.
 
 La [procedura operativa completa](../operations/allsky-meteor-shadow.md#report-giornaliero-privato-da-flaggare-procedura-del-4-dicembre-2026) descrive contenuti, esclusioni, selezione, conservazione e limiti. Immagini e dettagli individuali restano nell’archivio privato, fuori da Git. Nessuna modifica alla configurazione Allsky o all’acquisizione.
+
+
+## 27.47 Controllo privato Pegasus e anticondensa — 7 dicembre 2026
+
+Collegata e identificata la **Pegasus Pocket Powerbox originale PPB, firmware 1.5**. La WebUI locale/VPN include **System → Pegasus · Anticondensa**: telemetria corrente, margine dalla rugiada, grafici 24 ore, storico delle regolazioni e controlli manuali A/B con conferma. La raccolta privata prosegue circa ogni minuto anche a pagina chiusa, con conservazione di sette giorni. Auto-Dew governa entrambi i canali; la percentuale PWM non misura il calore della fascia. La corrente PPB riguarda il gruppo 12 V, non le fasce.
+
+Il riavvio PF richiede conferma dedicata e non viene ritentato automaticamente; può interrompere le alimentazioni e non ripristina automaticamente le percentuali. Nessun riavvio hardware o aggiornamento firmware è stato eseguito. Non è confermata una versione firmware successiva alla 1.5 per il modello esatto; ciò non certifica che sia l’ultima disponibile.
+
+Il servizio Pegasus è separato da Allsky, senza nuova porta TCP. Pagina/API sono negate al pubblico e senza login. Acquisizione, mappa, maschere e rilevatori invariati; quindici test sintetici e verifiche reali documentate, percorso grafico autenticato completo e reboot fisico non collaudati. Backup mirati privati su Raspberry e J:, distinti dallo snapshot completo precedente.
+
+[Guida tecnica, procedure, limiti e rollback](../operations/allsky-pegasus-powerbox.md). Telemetria, audit, seriali e immagini private non sono inclusi nella documentazione pubblica.
