@@ -4,7 +4,8 @@ from datetime import datetime, timezone
 from pegasus_indoor import project
 class ProjectionTest(unittest.TestCase):
     def test_projection(self):
-        now=time.time()
+        # Fixed epoch is exactly representable; avoid datetime microsecond rounding at the TTL boundary.
+        now=1796670000.0
         with tempfile.TemporaryDirectory(dir=Path(__file__).parent) as tmp:
             path=Path(tmp)/'test.sqlite3'
             db=sqlite3.connect(path)

@@ -44,6 +44,19 @@ meta['pocket_links']={'files':['html/allsky/index.php','html/allsky/css/dsg-pock
 meta['meteor_manual_review']={'new_after':'2026-11-24T18:19:36.165126+00:00','service':'dsg-meteor-review.service','explicit_manual_approval_required':True,'historical_private_candidates_included':False,'runtime_private_decision_ledger_included':False}
 meta['pegasus']={'model':'Pocket Powerbox original PPB','firmware_verified':'1.5','service':'dsg-pegasus.service','private_admin_page':'html/pegasus.php','source_modules':['control.py','history.py','reboot.py'],'runtime_telemetry_and_audit_included':False,'hardware_reboot_performed':False}
 meta['gpio_periodic']={'dropin':'etc/systemd/system/allskyperiodic.service.d/30-dsg-gpio-backend.conf','backend':'rpigpio','acquisition_and_usb_configuration_changed':False}
+# The public portal consumer is pinned separately from the Raspberry configuration.
+portal_source=pathlib.Path('/home/pi/allsky-private-archive/portal-integration-source-20261207')
+portal_manifest=json.loads((portal_source/'manifest.json').read_text())
+expected_portal_files={'docs/javascripts/pegasus-indoor.js','docs/styles/immersive-portal.css','overrides/partials/immersive-scene.html','mkdocs.yml','docs/operations/allsky-pegasus-powerbox.md','docs/ui/immersive-portal-implementation.md'}
+if set(portal_manifest['files']) != expected_portal_files:
+    raise ValueError('Portal backup allowlist mismatch')
+for rel, expected in portal_manifest['files'].items():
+    src=portal_source/rel
+    if hashlib.sha256(src.read_bytes()).hexdigest() != expected:
+        raise ValueError('Portal source checksum mismatch')
+    for folder in (private, public): copy(src, folder/'portal-source'/rel)
+for folder in (private, public): copy(portal_source/'manifest.json',folder/'portal-source/manifest.json')
+meta['pegasus_indoor']={'source_module':'config/myFiles/live-panels/pegasus_indoor.py','collector':'config/myFiles/live-panels/dsg-live-telemetry.py','public_fields':['temperature_c','humidity_pct','source','location','state','measured_at','fresh_until'],'label':'Interno cupola','max_age_seconds':180,'portal_repository':portal_manifest['repository'],'portal_commit':portal_manifest['commit'],'portal_source_files_included':True,'private_runtime_database_included':False,'public_measurements_included':False,'private_https_config_included':True,'public_https_header_example_included':True}
 (private/'metadata.json').write_text(json.dumps(meta,indent=2))
 # Public export is an explicit allowlist, not a copy of the private archive.
 jsonfiles=['config/myFiles/meteor-review/config.json','config/settings.json','config/modules/postprocessing_day.json','config/modules/postprocessing_night.json','config/modules/postprocessing_daynight.json','config/modules/postprocessing_nightday.json','config/modules/postprocessing_periodic.json','config/overlay/config/overlay-Digital-Stargate.json','config/overlay/config/oe-config.json','html/allsky/configuration.json','config/myFiles/meteor-shadow/config.json','config/myFiles/meteor-shadow/vendor/UPSTREAM.json']
@@ -77,7 +90,7 @@ for rel in jsonfiles:
     if src.exists():
         dst=public/rel; dst.parent.mkdir(parents=True,exist_ok=True)
         dst.write_text(json.dumps(sanitize(json.loads(src.read_text())),ensure_ascii=False,indent=2)+'\n')
-textfiles=['config/myFiles/pegasus/control.py','config/myFiles/pegasus/history.py','config/myFiles/pegasus/reboot.py','html/pegasus.php','html/index.php','config/myFiles/meteor-review/review.py','html/meteor-review.php','html/includes/meteors.php','html/robots.txt','html/allsky/functions.php','html/allsky/show_thumbnails.php','html/allsky/videos/index.php','html/allsky/startrails/index.php','html/allsky/keograms/index.php','html/allsky/meteors/index.php','html/allsky/sitemap.xml','config/myFiles/modules/allsky_meteorarchive.py','config/myFiles/live-panels/dsg-live-telemetry.py','html/allsky/index.php','html/allsky/js/controller.js','html/allsky/js/dsg-live-panels.js','html/allsky/css/allsky.css','html/allsky/css/dsg-live-panels.css','html/allsky/css/dsg-pocket-links.css','html/allsky/myFiles/footer.php','config/myFiles/meteor-shadow/worker.py','config/myFiles/meteor-shadow/vendor/allsky_meteordetect.py','config/myFiles/meteor-shadow/vendor/LICENSE']
+textfiles=['config/myFiles/live-panels/pegasus_indoor.py','config/myFiles/pegasus/control.py','config/myFiles/pegasus/history.py','config/myFiles/pegasus/reboot.py','html/pegasus.php','html/index.php','config/myFiles/meteor-review/review.py','html/meteor-review.php','html/includes/meteors.php','html/robots.txt','html/allsky/functions.php','html/allsky/show_thumbnails.php','html/allsky/videos/index.php','html/allsky/startrails/index.php','html/allsky/keograms/index.php','html/allsky/meteors/index.php','html/allsky/sitemap.xml','config/myFiles/modules/allsky_meteorarchive.py','config/myFiles/live-panels/dsg-live-telemetry.py','html/allsky/index.php','html/allsky/js/controller.js','html/allsky/js/dsg-live-panels.js','html/allsky/css/allsky.css','html/allsky/css/dsg-live-panels.css','html/allsky/css/dsg-pocket-links.css','html/allsky/myFiles/footer.php','config/myFiles/meteor-shadow/worker.py','config/myFiles/meteor-shadow/vendor/allsky_meteordetect.py','config/myFiles/meteor-shadow/vendor/LICENSE']
 for rel in textfiles:
     src=base/rel
     if src.exists():
@@ -92,6 +105,15 @@ if gpio_dropin.is_file():
 for rel in ['html/allsky/virtualsky/virtualsky.js','html/allsky/virtualsky/messier.json','html/allsky/virtualsky/messier-preview']:
     copy(base/rel,public/rel)
 copy(base/'LICENSE',public/'ALLSKY-LICENSE')
+# Deliberately do not export the TLS configuration, key, certificate or authentication files.
+cors=public/'lighttpd/indoor-cors.conf.example'; cors.parent.mkdir(parents=True,exist_ok=True)
+cors.write_text('''# Requires mod_setenv; merge only this header into the existing public HTTPS socket.
+$SERVER["socket"] == ":23232" {
+    $HTTP["url"] == "/allsky/dsg-live-data.json" {
+        setenv.set-response-header += ( "Access-Control-Allow-Origin" => "https://maininimassimo-bit.github.io" )
+    }
+}
+''')
 (public/'metadata.json').write_text(json.dumps(meta,indent=2)+'\n')
 def manifest(folder):
     rows=[]
