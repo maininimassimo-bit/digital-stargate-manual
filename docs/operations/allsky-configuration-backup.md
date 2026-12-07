@@ -5,7 +5,7 @@ description: Snapshot privato della configurazione Allsky e copia pubblica sanif
 
 # Allsky: backup della configurazione
 
-Snapshot corrente acquisito il **29/11/2026 alle 18:14:30 Europe/Rome**, dopo l’aggiornamento delle maschere per la protezione luci, la verifica della calibrazione, il ritaglio della sola mappa e la scelta finale di etichette senza contorno nero. Acquisizione non fermata durante lo snapshot. Baseline **Allsky v2026.10.01_01**, Git `f1406ea78ba969313abd1ddd14a4272967081a06`, con personalizzazioni nel [§27.45](../chapters/27-sistema-allsky.md#2745-protezione-luci-maschere-e-mappa-aggiornata-29-novembre-2026). I precedenti interventi SEO, Pocket e revisione manuale restano inclusi.
+Snapshot corrente acquisito il **07/12/2026 alle 19:41:47 Europe/Rome**, dopo l’integrazione dell’interfaccia privata Pegasus (monitoraggio, legenda, controlli manuali e riavvio protetto) e la correzione GPIO del servizio periodico. Include anche maschere, calibrazione, ritaglio della mappa, SEO, Pocket e revisione manuale già documentati. **Nessun servizio fermato o riavviato per lo snapshot**. Baseline Allsky v2026.10.01_01, Git `f1406ea78ba969313abd1ddd14a4272967081a06`, con personalizzazioni nel [capitolo 27](../chapters/27-sistema-allsky.md#2749-snapshot-completo-con-pegasus-e-gpio-7-dicembre-2026).
 
 ## Due copie con finalità diverse
 
@@ -18,14 +18,16 @@ La copia privata **non è pubblicata su GitHub**. Include autenticazione, databa
 
 ## Download pubblico e integrità
 
-- [Snapshot pubblico sanificato, TAR.GZ](../assets/backups/allsky-public-20261129-181430.tar.gz).
-- [Checksum SHA-256 dell'archivio](../assets/backups/allsky-public-20261129-181430.tar.gz.sha256).
+- [Snapshot pubblico sanificato, TAR.GZ](../assets/backups/allsky-public-20261207-194147.tar.gz).
+- [Checksum SHA-256 dell'archivio](../assets/backups/allsky-public-20261207-194147.tar.gz.sha256).
 
-SHA-256 pubblico: `042935573374265f86c40eae523ae31c6369d91b0179935e9b88b7c4a516c5ae` (5.514.056 byte).
+SHA-256 pubblico: `24acb9f0e876dea02f764b71b4aee2962ab4fe1c237e7584ce4f9a2e4ab8bf10` (5.532.826 byte).
 
-L'archivio pubblico corrente contiene **163 file verificati**, oltre al proprio `SHA256SUMS`. Quello privato contiene **378 file verificati**, oltre al proprio manifest. I checksum verificano identità e integrità dei byte; non attestano un ripristino riuscito e non costituiscono una firma del produttore.
+L'archivio pubblico corrente contiene **171 file verificati**, oltre al proprio `SHA256SUMS`. Quello privato contiene **385 file verificati**, oltre al proprio manifest. I checksum verificano identità e integrità dei byte; non attestano un ripristino riuscito e non costituiscono una firma del produttore.
 
 ## Snapshot precedenti conservati
+
+La copia del **29/11/2026 alle 18:14:30**, dopo maschere e mappa, resta immutata: [archivio pubblico](../assets/backups/allsky-public-20261129-181430.tar.gz), [checksum](../assets/backups/allsky-public-20261129-181430.tar.gz.sha256). Comprende 378 file privati e 163 pubblici oltre ai manifest; precede Pegasus e il drop-in GPIO. SHA-256 pubblico `042935573374265f86c40eae523ae31c6369d91b0179935e9b88b7c4a516c5ae`, 5.514.056 byte.
 
 La copia del **24/11/2026 alle 19:36:19**, dopo SEO e revisione manuale, resta immutata: [archivio pubblico](../assets/backups/allsky-public-20261124-193619.tar.gz), [checksum](../assets/backups/allsky-public-20261124-193619.tar.gz.sha256). Contiene 378 file privati e 163 pubblici oltre ai manifest; precede le nuove maschere e la mappa del 29 novembre.
 
@@ -66,6 +68,8 @@ La copia del 10/10/2026 alle 01:48 resta immutata: [archivio pubblico precedente
 - Database SQLite acquisiti attraverso l'API di backup SQLite, invece di affidarsi alla sola copia del file in uso.
 - File del sito selezionati: Home, configurazione del sito, controller, CSS originali modificati e pannelli aggiunti, footer, immagini grafiche, favicon, sitemap, robots.txt e pagina meteore. Incluse le personalizzazioni amministrative `html/includes/meteors.php` e `html/js/jquery-allskysensor/jquery-allskysensor.js`.
 - Renderer `virtualsky/virtualsky.js`, catalogo Messier arricchito, 110 miniature DSS2 e relativi crediti: inclusi nelle copie privata e pubblica.
+- Interfaccia Pegasus: pagina amministrativa `html/pegasus.php`, menu in `html/index.php`, tre moduli Python `control.py`, `history.py`, `reboot.py` e unit `dsg-pegasus.service`. Nessun database di telemetria o audit runtime incluso.
+- Drop-in GPIO `allskyperiodic.service.d/30-dsg-gpio-backend.conf`, con selezione esplicita `rpigpio`.
 - Configurazione lighttpd, directory HTTPS compresa; servizi `allsky`, `allskyperiodic`, `allskyserver` e servizio/timer `dsg-live-telemetry` e unit `dsg-meteor-shadow`.
 - Configurazione `systemd-timesyncd`, eventuali drop-in, fuso e lista dei pacchetti Python del virtual environment.
 - Metadati con istante di acquisizione e commit Allsky, manifest dei file e checksum dell'archivio.
@@ -77,6 +81,8 @@ Sono inclusi codice, profilo e maschera fissata di `config/myFiles/meteor-shadow
 ## Contenuto pubblico e sanificazione
 
 L'esportazione pubblica è una lista esplicita di file: impostazioni camera sanificate, pipeline principali giorno/notte/periodica, configurazione overlay Digital Stargate, logo e maschere, configurazione del sito, Home/controller/CSS/footer, modulo archivio meteore, collector dei pannelli e relativi servizi systemd. L’export conserva worker/profilo/maschera, modulo upstream, licenza/provenienza e unit del rilevatore temporale privato, senza risultati o candidati. Il nuovo snapshot include la pagina `html/allsky/index.php` con i due collegamenti e il CSS dedicato `html/allsky/css/dsg-pocket-links.css`. Il sorgente e l’hosting della PWA restano separati: il backup Allsky ne conserva i collegamenti, non l’applicazione distribuita su Sites.
+
+Anche pagina/menu amministrativi, codice Pegasus, unit dedicata e drop-in GPIO sono inclusi nella copia pubblica sanificata. Il percorso seriale specifico diventa `__PRIVATE_SERIAL_DEVICE__`: la copia pubblica non è direttamente utilizzabile per comandare l’hardware e richiede adattamento privato verificato.
 
 Valori riservati sono sostituiti da `__PRIVATE_VALUE__`, `__PRIVATE_IP__`, `__PRIVATE_EMAIL__` o `__PRIVATE_RELAY_HOST__`. Coordinate precise, localizzazione configurata, credenziali e impostazioni di trasferimento sono rimosse; il riferimento pubblico Aircraft all'area approssimata di Manciano resta quello già documentato. Non sono inclusi database, token di sessione, password iniziali, certificati, chiavi, configurazione lighttpd privata, dati live o font di sistema. Il modulo Solar System e le dipendenze si ripristinano dalla copia privata o dal rispettivo progetto, non da questo export ridotto.
 
@@ -234,3 +240,24 @@ Prima del nuovo drop-in GPIO, conservate privatamente la unit originale `allskyp
 La sola modifica operativa è il file `/etc/systemd/system/allskyperiodic.service.d/30-dsg-gpio-backend.conf`, che imposta `GPIOZERO_PIN_FACTORY=rpigpio`. Per annullarla, verificare che sia ancora il file dell’intervento e rimuovere **solo questo drop-in**, senza eliminare l’intera directory o altri override eventualmente aggiunti. Eseguire `sudo systemctl daemon-reload` e riavviare **soltanto `allskyperiodic.service`**. Questo riporta alla selezione automatica precedente, che può nuovamente generare l’avviso di fallback.
 
 Non ripristinare settings, binario di acquisizione, SDK o unit Allsky per annullare una variabile del servizio periodico. Controllare JSON Pi Status e nuovi fotogrammi dopo il rollback. Nessun rollback è stato eseguito. Prima del prossimo snapshot completo verificare esplicitamente l’inclusione della directory drop-in; gli archivi completi precedenti non comprendono questa correzione. La [diagnosi e la correzione](allsky-live-panels.md#backend-gpio-esplicito-per-la-telemetria-7-dicembre-2026) sono documentate senza pubblicare i log grezzi privati.
+
+
+## Snapshot completo con Pegasus e GPIO — 7 dicembre 2026
+
+Il tool canonico e la [copia versionata](https://github.com/maininimassimo-bit/digital-stargate-manual/tree/main/tools/allsky/backup) sono stati estesi per includere pagina e menu amministrativi, codice/unit Pegasus e il drop-in GPIO. Il tool precedente è stato salvato prima della modifica. La cattura mantiene l’acquisizione e tutti i servizi attivi; questa estensione non modifica le impostazioni USB o le potenze delle fasce.
+
+| Verifica | Esito |
+| --- | --- |
+| Backup privato | 12.273.934 byte; 385 file oltre al manifest, solo su Raspberry e J: |
+| Export pubblico sanificato | 5.532.826 byte; 171 file oltre al manifest |
+| Manifest e archivi | Tutti gli hash verificati sia sul Raspberry sia dopo il trasferimento su J: |
+| SQLite | Due database di configurazione acquisiti tramite API coerente; `quick_check=ok` |
+| Settings camera | Hardlink preservato e verificato nel TAR |
+| Continuità | Stati, PID e contatori dei cinque servizi controllati invariati; 18 hash di produzione invariati |
+| Privacy | Niente chiavi, certificati, database, telemetria, audit o candidate nell’export pubblico; collegamento seriale specifico rimosso |
+
+Nella copia privata sono incluse autenticazione e configurazione HTTPS; non distribuirla. Nella copia pubblica rimangono soltanto i file della allowlist esplicita, i relativi segnaposto e i metadati generali. Le miniature Messier DSS2 sono risorse di riferimento, non immagini di acquisizione o candidate. Telemetria Pegasus, audit delle regolazioni e registri dei servizi meteore restano separati anche dal backup di sola configurazione.
+
+Il backup non legge o ripristina automaticamente le impostazioni EEPROM della Powerbox e non è uno snapshot dello stato fisico di tutte le uscite. Dopo un ripristino software, verificare modello, porta seriale, collegamenti fisici, Auto-Dew e PWM prima di usare i controlli; non inviare PF come prova automatica. Verificare anche la disponibilità di RPi.GPIO prima di abilitare l’override periodico. Nessun ripristino integrale o riavvio hardware è stato collaudato durante questa cattura.
+
+La copia privata è archiviata su J: fuori dai checkout Git con ACL riservata all’account Owner; copia remota in directory 0700. Gli archivi non sono cifrati. Il nuovo snapshot completo si aggiunge ai lotti mirati e a quelli storici, senza sovrascriverli. Il rollback del solo produttore di backup consiste nel ripristinare il suo sorgente precedente; non richiede riavvii o ripristini dell’impianto.

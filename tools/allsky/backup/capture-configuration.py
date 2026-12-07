@@ -31,9 +31,9 @@ for src in (base/'config').rglob('*.db'):
 webfiles=['functions.php','show_thumbnails.php','videos/index.php','startrails/index.php','keograms/index.php','dsg-site-logo-v20261124.webp','dsg-milkyway-v20261124.webp','index.php','configuration.json','js/controller.js','js/dsg-live-panels.js','css/allsky.css','css/dsg-live-panels.css','css/dsg-pocket-links.css','myFiles/footer.php','digital-stargate-logo.png','digital-stargate-via-lattea.png','allsky-favicon.png','sitemap.xml','meteors/index.php','virtualsky/virtualsky.js','virtualsky/messier.json','virtualsky/messier-preview']
 for rel in webfiles: copy(base/'html/allsky'/rel,private/'allsky/html/allsky'/rel)
 copy(base/'html/robots.txt',private/'allsky/html/robots.txt')
-for rel in ['html/meteor-review.php','html/includes/meteors.php','html/js/jquery-allskysensor/jquery-allskysensor.js']:
+for rel in ['html/index.php','html/pegasus.php','html/meteor-review.php','html/includes/meteors.php','html/js/jquery-allskysensor/jquery-allskysensor.js']:
     copy(base/rel,private/'allsky'/rel)
-for path in ['/etc/lighttpd','/etc/systemd/timesyncd.conf','/etc/systemd/system/allsky.service','/etc/systemd/system/allskyperiodic.service','/etc/systemd/system/allskyserver.service','/etc/systemd/system/dsg-live-telemetry.service','/etc/systemd/system/dsg-live-telemetry.timer','/etc/systemd/system/dsg-meteor-shadow.service','/etc/systemd/system/dsg-meteor-review.service']:
+for path in ['/etc/lighttpd','/etc/systemd/timesyncd.conf','/etc/systemd/system/allsky.service','/etc/systemd/system/allskyperiodic.service','/etc/systemd/system/allskyserver.service','/etc/systemd/system/dsg-live-telemetry.service','/etc/systemd/system/dsg-live-telemetry.timer','/etc/systemd/system/dsg-meteor-shadow.service','/etc/systemd/system/dsg-meteor-review.service','/etc/systemd/system/dsg-pegasus.service','/etc/systemd/system/allskyperiodic.service.d']:
     copy(path,private/path.lstrip('/'))
 for path in ['/etc/timezone','/etc/systemd/timesyncd.conf.d']:
     copy(path,private/path.lstrip('/'))
@@ -42,6 +42,8 @@ meta={'captured_at':datetime.now(ZoneInfo('Europe/Rome')).isoformat(),'allsky_co
 meta['meteor_shadow']={'service':'dsg-meteor-shadow.service','data_directory':'/var/lib/dsg-meteor-shadow','candidate_images_and_private_ledger_included':False,'profile_min_length_px':100,'public_upload_enabled':False}
 meta['pocket_links']={'files':['html/allsky/index.php','html/allsky/css/dsg-pocket-links.css'],'public_app_url':'https://digital-stargate-allsky-pocket.vibrantbadge.chatgpt.site/','android_guide_url':'https://maininimassimo-bit.github.io/digital-stargate-manual/operations/allsky-pocket-pwa/#installazione-e-prova-su-android','pwa_hosting_source_included':False}
 meta['meteor_manual_review']={'new_after':'2026-11-24T18:19:36.165126+00:00','service':'dsg-meteor-review.service','explicit_manual_approval_required':True,'historical_private_candidates_included':False,'runtime_private_decision_ledger_included':False}
+meta['pegasus']={'model':'Pocket Powerbox original PPB','firmware_verified':'1.5','service':'dsg-pegasus.service','private_admin_page':'html/pegasus.php','source_modules':['control.py','history.py','reboot.py'],'runtime_telemetry_and_audit_included':False,'hardware_reboot_performed':False}
+meta['gpio_periodic']={'dropin':'etc/systemd/system/allskyperiodic.service.d/30-dsg-gpio-backend.conf','backend':'rpigpio','acquisition_and_usb_configuration_changed':False}
 (private/'metadata.json').write_text(json.dumps(meta,indent=2))
 # Public export is an explicit allowlist, not a copy of the private archive.
 jsonfiles=['config/myFiles/meteor-review/config.json','config/settings.json','config/modules/postprocessing_day.json','config/modules/postprocessing_night.json','config/modules/postprocessing_daynight.json','config/modules/postprocessing_nightday.json','config/modules/postprocessing_periodic.json','config/overlay/config/overlay-Digital-Stargate.json','config/overlay/config/oe-config.json','html/allsky/configuration.json','config/myFiles/meteor-shadow/config.json','config/myFiles/meteor-shadow/vendor/UPSTREAM.json']
@@ -60,6 +62,7 @@ for p in (base/'config').glob('*.json'):
 def cleantext(t):
     for x in sorted(protected,key=len,reverse=True):
         if x not in ('true','false','none','None','1000'): t=t.replace(x,'__PRIVATE_VALUE__')
+    t=re.sub(r'/dev/serial/by-id/[^\s\"\']+', '__PRIVATE_SERIAL_DEVICE__', t)
     t=re.sub(r'\b(?:10\.(?:\d{1,3}\.){2}\d{1,3}|192\.168\.\d{1,3}\.\d{1,3}|172\.(?:1[6-9]|2\d|3[01])\.\d{1,3}\.\d{1,3})\b','__PRIVATE_IP__',t)
     t=re.sub(r'[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}','__PRIVATE_EMAIL__',t)
     t=re.sub(r'https://[^/\s\"\']+\.a\.run\.app','https://__PRIVATE_RELAY_HOST__',t)
@@ -74,15 +77,18 @@ for rel in jsonfiles:
     if src.exists():
         dst=public/rel; dst.parent.mkdir(parents=True,exist_ok=True)
         dst.write_text(json.dumps(sanitize(json.loads(src.read_text())),ensure_ascii=False,indent=2)+'\n')
-textfiles=['config/myFiles/meteor-review/review.py','html/meteor-review.php','html/includes/meteors.php','html/robots.txt','html/allsky/functions.php','html/allsky/show_thumbnails.php','html/allsky/videos/index.php','html/allsky/startrails/index.php','html/allsky/keograms/index.php','html/allsky/meteors/index.php','html/allsky/sitemap.xml','config/myFiles/modules/allsky_meteorarchive.py','config/myFiles/live-panels/dsg-live-telemetry.py','html/allsky/index.php','html/allsky/js/controller.js','html/allsky/js/dsg-live-panels.js','html/allsky/css/allsky.css','html/allsky/css/dsg-live-panels.css','html/allsky/css/dsg-pocket-links.css','html/allsky/myFiles/footer.php','config/myFiles/meteor-shadow/worker.py','config/myFiles/meteor-shadow/vendor/allsky_meteordetect.py','config/myFiles/meteor-shadow/vendor/LICENSE']
+textfiles=['config/myFiles/pegasus/control.py','config/myFiles/pegasus/history.py','config/myFiles/pegasus/reboot.py','html/pegasus.php','html/index.php','config/myFiles/meteor-review/review.py','html/meteor-review.php','html/includes/meteors.php','html/robots.txt','html/allsky/functions.php','html/allsky/show_thumbnails.php','html/allsky/videos/index.php','html/allsky/startrails/index.php','html/allsky/keograms/index.php','html/allsky/meteors/index.php','html/allsky/sitemap.xml','config/myFiles/modules/allsky_meteorarchive.py','config/myFiles/live-panels/dsg-live-telemetry.py','html/allsky/index.php','html/allsky/js/controller.js','html/allsky/js/dsg-live-panels.js','html/allsky/css/allsky.css','html/allsky/css/dsg-live-panels.css','html/allsky/css/dsg-pocket-links.css','html/allsky/myFiles/footer.php','config/myFiles/meteor-shadow/worker.py','config/myFiles/meteor-shadow/vendor/allsky_meteordetect.py','config/myFiles/meteor-shadow/vendor/LICENSE']
 for rel in textfiles:
     src=base/rel
     if src.exists():
         dst=public/rel; dst.parent.mkdir(parents=True,exist_ok=True); dst.write_text(cleantext(src.read_text()))
 for rel in ['html/allsky/dsg-site-logo-v20261124.webp','html/allsky/dsg-milkyway-v20261124.webp','config/overlay/images/meteor-digital-stargate-mask.png','config/overlay/images/star-digital-stargate-mask.png','config/overlay/images/digital-stargate-logo.png','html/allsky/digital-stargate-logo.png','html/allsky/digital-stargate-via-lattea.png','html/allsky/allsky-favicon.png','config/myFiles/meteor-shadow/meteor-mask.png']:
     copy(base/rel,public/rel)
-for name in ['dsg-live-telemetry.service','dsg-live-telemetry.timer','dsg-meteor-shadow.service','dsg-meteor-review.service']:
+for name in ['dsg-live-telemetry.service','dsg-live-telemetry.timer','dsg-meteor-shadow.service','dsg-meteor-review.service','dsg-pegasus.service','allskyperiodic.service']:
     src=pathlib.Path('/etc/systemd/system')/name; dst=public/'systemd'/name; dst.parent.mkdir(exist_ok=True); dst.write_text(cleantext(src.read_text()))
+gpio_dropin=pathlib.Path('/etc/systemd/system/allskyperiodic.service.d/30-dsg-gpio-backend.conf')
+if gpio_dropin.is_file():
+    dst=public/'systemd/allskyperiodic.service.d/30-dsg-gpio-backend.conf'; dst.parent.mkdir(parents=True,exist_ok=True); dst.write_text(cleantext(gpio_dropin.read_text()))
 for rel in ['html/allsky/virtualsky/virtualsky.js','html/allsky/virtualsky/messier.json','html/allsky/virtualsky/messier-preview']:
     copy(base/rel,public/rel)
 copy(base/'LICENSE',public/'ALLSKY-LICENSE')
