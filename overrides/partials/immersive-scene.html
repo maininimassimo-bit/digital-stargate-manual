@@ -22,4 +22,11 @@
     <button type="button" class="dsg-scene__mode" {{ "data-dsg-allsky-mode" if status_preview else "data-dsg-scene-mode" }} aria-pressed="false" hidden>Vista essenziale</button>
   </div>
   <p class="dsg-scene__status" role="status">Vista statica · informazioni e navigazione sempre disponibili</p>
+  {% if dome_sync %}
+  <div class="dsg-indoor" data-dsg-indoor aria-label="Temperatura e umidità all’interno della cupola">
+    <strong>Interno cupola · Pegasus</strong>
+    <div class="dsg-indoor__values"><span>Temperatura ambiente <b data-dsg-indoor-temperature>—</b></span><span>Umidità <b data-dsg-indoor-humidity>—</b></span></div>
+    <small data-dsg-indoor-note>Dati non disponibili o non aggiornati</small>
+  </div>
+  {% endif %}
 </section>

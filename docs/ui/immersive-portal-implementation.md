@@ -258,3 +258,8 @@ Rollback: revert delle PR Home/Status/cache nell’ordine inverso e rebuild Page
 ## Aggiornamento del consumer e del brand — 14 ottobre 2026
 
 Il portale mantiene scene/marker e URL; PR587–589 correggono il consumer Scientific Data Engine, il dettaglio sessione e Mission Control, non il motore WebGL o le fonti fisiche. Lo stato di catena è letto da catalogo, gallery e pacchetti; AP-013 espone baseline documentale distinta dallo stato presente. Brand/header/favicon usano il PNG Owner condiviso, ridimensionato via CSS. [Manutenzione implementativa](../developer/session-lineage-and-mission-control.md), [ricevute](../releases/2026-10-14-session-lineage-and-brand.md). Non attribuire questi aggiornamenti a una nuova validazione scientifica, della safety o di tutte le scene immersive.
+
+
+## Cupola: ambiente interno Pegasus (07/12/2026)
+
+La partial della scena aggiunge, solo su Stato osservatorio, il blocco inferiore **Interno cupola · Pegasus**, con temperatura ambiente, umidità e ora della misura. `pegasus-indoor.js` è un consumer pubblico separato dal renderer 3D: non aggiorna badge governati, non deduce safety e non accede a controlli. Riusa la proiezione JSON Allsky HTTPS, polling 30 s, scadenza 180 s e cancellazione dei valori alla scadenza o su errore. Dimensioni esterne e griglia cupola/Allsky invariate; spazio riservato internamente sotto i controlli, disponibile anche in vista essenziale. [Contratto, privacy e rollback](../operations/allsky-pegasus-powerbox.md#dati-ambientali-interni-nel-portale-7-dicembre-2026).

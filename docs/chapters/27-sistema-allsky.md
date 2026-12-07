@@ -1,7 +1,7 @@
 # Capitolo 27 – Sistema AllSky
 
 **Codice documento:** DSG-TM-001-27  
-**Revisione:** 2.6 — snapshot completo con Pegasus e GPIO, 07/12/2026
+**Revisione:** 2.7 — ambiente interno Pegasus nel portale, 07/12/2026
 **Stato:** acquisizione, sito locale e HTTPS pubblico operativi; limiti della mappa e collaudi residui espliciti
 
 ## 27.1 Scopo
@@ -847,3 +847,8 @@ Creato lo snapshot delle **19:41:47 Europe/Rome**, includendo interfaccia e menu
 Copia privata: **12.273.934 byte, 385 file oltre al manifest**, conservata su Raspberry e J: fuori da Git. Copia pubblica: **5.532.826 byte, 171 file oltre al manifest**, SHA-256 `24acb9f0e876dea02f764b71b4aee2962ab4fe1c237e7584ce4f9a2e4ab8bf10`. Verificati tutti gli hash anche dopo il trasferimento, hardlink settings e integrità dei due database SQLite. Cinque servizi e 18 hash di produzione invariati.
 
 [Download pubblico, perimetro e ripristino](../operations/allsky-configuration-backup.md). Export pubblico ottenuto da allowlist, con collegamento seriale specifico rimosso; credenziali, certificati, database, telemetria Pegasus, audit e candidate non pubblicati. Questo è un backup di configurazione, non un’immagine SD né un backup dello stato EEPROM della Powerbox. Nessun ripristino integrale collaudato.
+
+
+## 27.50 Ambiente interno Pegasus nel riquadro cupola — 07/12/2026
+
+La pagina Stato osservatorio presenta in fondo al riquadro della cupola **Interno cupola · Pegasus**: temperatura ambiente, umidità e ora della misura. Sono misure interne, distinte dal meteo CloudWatcher e dal sensore della camera. La proiezione pubblica contiene soltanto i due valori ambientali e metadati di provenienza/freschezza; i comandi e gli altri dati Pegasus restano privati. Il consumer rimuove i valori non correnti dopo 180 secondi e mantiene la lettura anche in vista essenziale, senza cambiare l’ingombro esterno della griglia. Nessuna modifica ad acquisizione, USB, maschere, mappa o rilevatori. [Implementazione, collaudo e rollback](../operations/allsky-pegasus-powerbox.md#dati-ambientali-interni-nel-portale-7-dicembre-2026). Lo snapshot completo delle 19:41:47 precede questa ulteriore integrazione; conservate copie mirate prima dell’intervento.
