@@ -1,0 +1,509 @@
+{
+  "admissionRequested": false,
+  "approvalGranted": false,
+  "inputReceiptBytes": 14006866722,
+  "inputReceiptFiles": 44,
+  "m20Replay": {
+    "guardCombinations": [
+      {
+        "guards": {
+          "ordinaryExitVerified": false,
+          "originalProcessVerified": false,
+          "releaseVerified": false,
+          "terminalRereadVerified": false
+        },
+        "verdict": "INCONCLUSIVE_NATIVE_CUSTODY_INCOMPLETE"
+      },
+      {
+        "guards": {
+          "ordinaryExitVerified": false,
+          "originalProcessVerified": false,
+          "releaseVerified": true,
+          "terminalRereadVerified": false
+        },
+        "verdict": "INCONCLUSIVE_NATIVE_CUSTODY_INCOMPLETE"
+      },
+      {
+        "guards": {
+          "ordinaryExitVerified": true,
+          "originalProcessVerified": false,
+          "releaseVerified": false,
+          "terminalRereadVerified": false
+        },
+        "verdict": "INCONCLUSIVE_NATIVE_CUSTODY_INCOMPLETE"
+      },
+      {
+        "guards": {
+          "ordinaryExitVerified": true,
+          "originalProcessVerified": false,
+          "releaseVerified": true,
+          "terminalRereadVerified": false
+        },
+        "verdict": "INCONCLUSIVE_NATIVE_CUSTODY_INCOMPLETE"
+      },
+      {
+        "guards": {
+          "ordinaryExitVerified": false,
+          "originalProcessVerified": false,
+          "releaseVerified": false,
+          "terminalRereadVerified": true
+        },
+        "verdict": "INCONCLUSIVE_NATIVE_CUSTODY_INCOMPLETE"
+      },
+      {
+        "guards": {
+          "ordinaryExitVerified": false,
+          "originalProcessVerified": false,
+          "releaseVerified": true,
+          "terminalRereadVerified": true
+        },
+        "verdict": "INCONCLUSIVE_NATIVE_CUSTODY_INCOMPLETE"
+      },
+      {
+        "guards": {
+          "ordinaryExitVerified": true,
+          "originalProcessVerified": false,
+          "releaseVerified": false,
+          "terminalRereadVerified": true
+        },
+        "verdict": "INCONCLUSIVE_NATIVE_CUSTODY_INCOMPLETE"
+      },
+      {
+        "guards": {
+          "ordinaryExitVerified": true,
+          "originalProcessVerified": false,
+          "releaseVerified": true,
+          "terminalRereadVerified": true
+        },
+        "verdict": "INCONCLUSIVE_NATIVE_CUSTODY_INCOMPLETE"
+      },
+      {
+        "guards": {
+          "ordinaryExitVerified": false,
+          "originalProcessVerified": true,
+          "releaseVerified": false,
+          "terminalRereadVerified": false
+        },
+        "verdict": "INCONCLUSIVE_NATIVE_CUSTODY_INCOMPLETE"
+      },
+      {
+        "guards": {
+          "ordinaryExitVerified": false,
+          "originalProcessVerified": true,
+          "releaseVerified": true,
+          "terminalRereadVerified": false
+        },
+        "verdict": "INCONCLUSIVE_NATIVE_CUSTODY_INCOMPLETE"
+      },
+      {
+        "guards": {
+          "ordinaryExitVerified": true,
+          "originalProcessVerified": true,
+          "releaseVerified": false,
+          "terminalRereadVerified": false
+        },
+        "verdict": "INCONCLUSIVE_NATIVE_CUSTODY_INCOMPLETE"
+      },
+      {
+        "guards": {
+          "ordinaryExitVerified": true,
+          "originalProcessVerified": true,
+          "releaseVerified": true,
+          "terminalRereadVerified": false
+        },
+        "verdict": "INCONCLUSIVE_NATIVE_CUSTODY_INCOMPLETE"
+      },
+      {
+        "guards": {
+          "ordinaryExitVerified": false,
+          "originalProcessVerified": true,
+          "releaseVerified": false,
+          "terminalRereadVerified": true
+        },
+        "verdict": "INCONCLUSIVE_NATIVE_CUSTODY_INCOMPLETE"
+      },
+      {
+        "guards": {
+          "ordinaryExitVerified": false,
+          "originalProcessVerified": true,
+          "releaseVerified": true,
+          "terminalRereadVerified": true
+        },
+        "verdict": "INCONCLUSIVE_NATIVE_CUSTODY_INCOMPLETE"
+      },
+      {
+        "guards": {
+          "ordinaryExitVerified": true,
+          "originalProcessVerified": true,
+          "releaseVerified": false,
+          "terminalRereadVerified": true
+        },
+        "verdict": "INCONCLUSIVE_NATIVE_CUSTODY_INCOMPLETE"
+      },
+      {
+        "guards": {
+          "ordinaryExitVerified": true,
+          "originalProcessVerified": true,
+          "releaseVerified": true,
+          "terminalRereadVerified": true
+        },
+        "verdict": "NO_COVERAGE_EVIDENCE_READY_FOR_REVIEW"
+      }
+    ],
+    "mismatchedIdentityCases": {
+      "claimSha256": "INCONCLUSIVE_MISSING_CUSTODY_BINDING",
+      "continuationStartSha256": "INCONCLUSIVE_MISSING_CUSTODY_BINDING",
+      "descriptorSha256": "INCONCLUSIVE_MISSING_CUSTODY_BINDING",
+      "invocation": "INCONCLUSIVE_MISSING_CUSTODY_BINDING",
+      "nonce": "INCONCLUSIVE_MISSING_CUSTODY_BINDING",
+      "request": "INCONCLUSIVE_MISSING_CUSTODY_BINDING",
+      "reservation": "INCONCLUSIVE_MISSING_CUSTODY_BINDING",
+      "session": "INCONCLUSIVE_MISSING_CUSTODY_BINDING"
+    },
+    "simulatedEvidence": true
+  },
+  "nativeObservationsStillRequired": [
+    "Exact graphical launcher approval and common R4 admission.",
+    "Loaded Gaia DR3/SP inventory, actual response and QE, and original post-SPFC output.",
+    "Orion geometry, photometry, PSF and background on the original output and support.",
+    "M20 atlas-specific diagnosis with unchanged references and verified original process exit and release."
+  ],
+  "offlineCatalog": {
+    "bytes": 1759519553,
+    "nativeOpened": false,
+    "sha256": "ac1e1ef999c63e82aa8c2b1630f229e61deb3d704fcd48cff06ad3f828620f19"
+  },
+  "operation": "BKL046_MARS_ZTF_ORION_M20_PAIR_SPFC_MGC",
+  "orionReplay": {
+    "cases": {
+      "aboveBoth": {
+        "apertures": {
+          "3": {
+            "comparison": "ABOVE_BOTH_EMPIRICAL_ENVELOPES",
+            "expandedP90Pp": "1.4041170901560014",
+            "historicalP90Pp": "1.4041170901560014",
+            "observedAbsP90Pp": "1.405",
+            "originalClassification": "ABOVE_FIXTURE_SENSITIVITY"
+          },
+          "7": {
+            "comparison": "ABOVE_BOTH_EMPIRICAL_ENVELOPES",
+            "expandedP90Pp": "0.1605246132334043",
+            "historicalP90Pp": "0.14733052492185644",
+            "observedAbsP90Pp": "0.161",
+            "originalClassification": "ABOVE_FIXTURE_SENSITIVITY"
+          }
+        },
+        "background": "SEPARATE_NATIVE_ENDPOINT",
+        "fixtureShiftPx": "0.100",
+        "psf": "SEPARATE_NATIVE_ENDPOINT",
+        "registrationBoundPx": "0.100",
+        "state": "REVIEW_ONLY"
+      },
+      "belowBoth": {
+        "apertures": {
+          "3": {
+            "comparison": "AT_OR_BELOW_BOTH_EMPIRICAL_ENVELOPES",
+            "expandedP90Pp": "1.4041170901560014",
+            "historicalP90Pp": "1.4041170901560014",
+            "observedAbsP90Pp": "0.10",
+            "originalClassification": "AT_OR_BELOW_FIXTURE_SENSITIVITY"
+          },
+          "7": {
+            "comparison": "AT_OR_BELOW_BOTH_EMPIRICAL_ENVELOPES",
+            "expandedP90Pp": "0.1605246132334043",
+            "historicalP90Pp": "0.14733052492185644",
+            "observedAbsP90Pp": "0.14",
+            "originalClassification": "AT_OR_BELOW_FIXTURE_SENSITIVITY"
+          }
+        },
+        "background": "SEPARATE_NATIVE_ENDPOINT",
+        "fixtureShiftPx": "0.100",
+        "psf": "SEPARATE_NATIVE_ENDPOINT",
+        "registrationBoundPx": "0.100",
+        "state": "REVIEW_ONLY"
+      },
+      "changedAtPointOne": {
+        "apertures": {
+          "3": {
+            "comparison": "AT_OR_BELOW_BOTH_EMPIRICAL_ENVELOPES",
+            "expandedP90Pp": "1.4041170901560014",
+            "historicalP90Pp": "1.4041170901560014",
+            "observedAbsP90Pp": "1.0",
+            "originalClassification": "AT_OR_BELOW_FIXTURE_SENSITIVITY"
+          },
+          "7": {
+            "comparison": "SENSITIVE_TO_DIRECTION_GRID_REVIEW_REQUIRED",
+            "expandedP90Pp": "0.1605246132334043",
+            "historicalP90Pp": "0.14733052492185644",
+            "observedAbsP90Pp": "0.15",
+            "originalClassification": "ABOVE_FIXTURE_SENSITIVITY"
+          }
+        },
+        "background": "SEPARATE_NATIVE_ENDPOINT",
+        "fixtureShiftPx": "0.100",
+        "psf": "SEPARATE_NATIVE_ENDPOINT",
+        "registrationBoundPx": "0.1",
+        "state": "REVIEW_ONLY"
+      },
+      "changedAtPointZeroFive": {
+        "apertures": {
+          "3": {
+            "comparison": "AT_OR_BELOW_BOTH_EMPIRICAL_ENVELOPES",
+            "expandedP90Pp": "0.7045935607355719",
+            "historicalP90Pp": "0.7045935607355719",
+            "observedAbsP90Pp": "0.1",
+            "originalClassification": "AT_OR_BELOW_FIXTURE_SENSITIVITY"
+          },
+          "7": {
+            "comparison": "SENSITIVE_TO_DIRECTION_GRID_REVIEW_REQUIRED",
+            "expandedP90Pp": "0.09425173564577889",
+            "historicalP90Pp": "0.08960106507302065",
+            "observedAbsP90Pp": "0.092",
+            "originalClassification": "ABOVE_FIXTURE_SENSITIVITY"
+          }
+        },
+        "background": "SEPARATE_NATIVE_ENDPOINT",
+        "fixtureShiftPx": "0.050",
+        "psf": "SEPARATE_NATIVE_ENDPOINT",
+        "registrationBoundPx": "0.049",
+        "state": "REVIEW_ONLY"
+      },
+      "changedAtPointZeroOne": {
+        "apertures": {
+          "3": {
+            "comparison": "AT_OR_BELOW_BOTH_EMPIRICAL_ENVELOPES",
+            "expandedP90Pp": "0.14143942199592194",
+            "historicalP90Pp": "0.14143942199592194",
+            "observedAbsP90Pp": "0.1",
+            "originalClassification": "AT_OR_BELOW_FIXTURE_SENSITIVITY"
+          },
+          "7": {
+            "comparison": "SENSITIVE_TO_DIRECTION_GRID_REVIEW_REQUIRED",
+            "expandedP90Pp": "0.03015163575681927",
+            "historicalP90Pp": "0.03008375671822592",
+            "observedAbsP90Pp": "0.0301",
+            "originalClassification": "ABOVE_FIXTURE_SENSITIVITY"
+          }
+        },
+        "background": "SEPARATE_NATIVE_ENDPOINT",
+        "fixtureShiftPx": "0.010",
+        "psf": "SEPARATE_NATIVE_ENDPOINT",
+        "registrationBoundPx": "0.010",
+        "state": "REVIEW_ONLY"
+      },
+      "equal_expanded": {
+        "apertures": {
+          "3": {
+            "comparison": "AT_OR_BELOW_BOTH_EMPIRICAL_ENVELOPES",
+            "expandedP90Pp": "1.4041170901560014",
+            "historicalP90Pp": "1.4041170901560014",
+            "observedAbsP90Pp": "0",
+            "originalClassification": "AT_OR_BELOW_FIXTURE_SENSITIVITY"
+          },
+          "7": {
+            "comparison": "SENSITIVE_TO_DIRECTION_GRID_REVIEW_REQUIRED",
+            "expandedP90Pp": "0.1605246132334043",
+            "historicalP90Pp": "0.14733052492185644",
+            "observedAbsP90Pp": "0.1605246132334043",
+            "originalClassification": "ABOVE_FIXTURE_SENSITIVITY"
+          }
+        },
+        "background": "SEPARATE_NATIVE_ENDPOINT",
+        "fixtureShiftPx": "0.100",
+        "psf": "SEPARATE_NATIVE_ENDPOINT",
+        "registrationBoundPx": "0.100",
+        "state": "REVIEW_ONLY"
+      },
+      "equal_historical": {
+        "apertures": {
+          "3": {
+            "comparison": "AT_OR_BELOW_BOTH_EMPIRICAL_ENVELOPES",
+            "expandedP90Pp": "1.4041170901560014",
+            "historicalP90Pp": "1.4041170901560014",
+            "observedAbsP90Pp": "0",
+            "originalClassification": "AT_OR_BELOW_FIXTURE_SENSITIVITY"
+          },
+          "7": {
+            "comparison": "AT_OR_BELOW_BOTH_EMPIRICAL_ENVELOPES",
+            "expandedP90Pp": "0.1605246132334043",
+            "historicalP90Pp": "0.14733052492185644",
+            "observedAbsP90Pp": "0.14733052492185644",
+            "originalClassification": "AT_OR_BELOW_FIXTURE_SENSITIVITY"
+          }
+        },
+        "background": "SEPARATE_NATIVE_ENDPOINT",
+        "fixtureShiftPx": "0.100",
+        "psf": "SEPARATE_NATIVE_ENDPOINT",
+        "registrationBoundPx": "0.100",
+        "state": "REVIEW_ONLY"
+      },
+      "noChangeAtPointZeroTwoFive": {
+        "apertures": {
+          "3": {
+            "comparison": "AT_OR_BELOW_BOTH_EMPIRICAL_ENVELOPES",
+            "expandedP90Pp": "0.3511459446199732",
+            "historicalP90Pp": "0.3511459446199732",
+            "observedAbsP90Pp": "0.1",
+            "originalClassification": "AT_OR_BELOW_FIXTURE_SENSITIVITY"
+          },
+          "7": {
+            "comparison": "ABOVE_BOTH_EMPIRICAL_ENVELOPES",
+            "expandedP90Pp": "0.06545019920726698",
+            "historicalP90Pp": "0.06545019920726698",
+            "observedAbsP90Pp": "0.066",
+            "originalClassification": "ABOVE_FIXTURE_SENSITIVITY"
+          }
+        },
+        "background": "SEPARATE_NATIVE_ENDPOINT",
+        "fixtureShiftPx": "0.025",
+        "psf": "SEPARATE_NATIVE_ENDPOINT",
+        "registrationBoundPx": "0.025",
+        "state": "REVIEW_ONLY"
+      },
+      "outside": {
+        "registrationBoundPx": "0.10000001",
+        "state": "OUTSIDE_SHIFT_FIXTURE_DOMAIN"
+      },
+      "rejectMissing": "REFUSED",
+      "rejectNegative": "REFUSED",
+      "rejectNonfinite": "REFUSED",
+      "zero": {
+        "apertures": {
+          "3": {
+            "comparison": "AT_OR_BELOW_BOTH_EMPIRICAL_ENVELOPES",
+            "expandedP90Pp": "2.3939183968479938E-14",
+            "historicalP90Pp": "2.3939183968479938E-14",
+            "observedAbsP90Pp": "0",
+            "originalClassification": "AT_OR_BELOW_FIXTURE_SENSITIVITY"
+          },
+          "7": {
+            "comparison": "AT_OR_BELOW_BOTH_EMPIRICAL_ENVELOPES",
+            "expandedP90Pp": "2.3939183968479938E-14",
+            "historicalP90Pp": "2.3939183968479938E-14",
+            "observedAbsP90Pp": "0",
+            "originalClassification": "AT_OR_BELOW_FIXTURE_SENSITIVITY"
+          }
+        },
+        "background": "SEPARATE_NATIVE_ENDPOINT",
+        "fixtureShiftPx": "0",
+        "psf": "SEPARATE_NATIVE_ENDPOINT",
+        "registrationBoundPx": "0",
+        "state": "REVIEW_ONLY"
+      }
+    },
+    "nativeExecutions": 0,
+    "schema": "BKL046_MARS_ORION_DUAL_SENSITIVITY_REPLAY_V1",
+    "scientificClosures": 0,
+    "simulatedMeasurements": true
+  },
+  "orionSensitivity": {
+    "nativeExecutions": 0,
+    "pins": {
+      "evaluator": "fcad8d7f94b36b99ee754f10cf0f40978da20f14aa21ef1d42c9af9e04cdf3b7",
+      "interleaved": "308b25d4b6b4e019480d2122bfa9209885531cb5b9b59b3d1e18bb3b581633a4",
+      "rules": "c63ca45bdb90fea1ee673b67ad6f4b12f465199653fa778dc1682b111c9424ea"
+    },
+    "schema": "BKL046_MARS_ORION_DUAL_SENSITIVITY_CANDIDATE_V1",
+    "scientificClosures": 0,
+    "steps": [
+      {
+        "apertures": {
+          "3": {
+            "expanded": 2.3939183968479938e-14,
+            "historical": 2.3939183968479938e-14
+          },
+          "7": {
+            "expanded": 2.3939183968479938e-14,
+            "historical": 2.3939183968479938e-14
+          }
+        },
+        "expandedNonzeroLevels": 0,
+        "shiftPx": "0"
+      },
+      {
+        "apertures": {
+          "3": {
+            "expanded": 0.06938067462180002,
+            "historical": 0.06938067462180002
+          },
+          "7": {
+            "expanded": 0.017898647596695183,
+            "historical": 0.017898647596695183
+          }
+        },
+        "expandedNonzeroLevels": 1,
+        "shiftPx": "0.005"
+      },
+      {
+        "apertures": {
+          "3": {
+            "expanded": 0.14143942199592194,
+            "historical": 0.14143942199592194
+          },
+          "7": {
+            "expanded": 0.03015163575681927,
+            "historical": 0.03008375671822592
+          }
+        },
+        "expandedNonzeroLevels": 2,
+        "shiftPx": "0.010"
+      },
+      {
+        "apertures": {
+          "3": {
+            "expanded": 0.3511459446199732,
+            "historical": 0.3511459446199732
+          },
+          "7": {
+            "expanded": 0.06545019920726698,
+            "historical": 0.06545019920726698
+          }
+        },
+        "expandedNonzeroLevels": 4,
+        "shiftPx": "0.025"
+      },
+      {
+        "apertures": {
+          "3": {
+            "expanded": 0.7045935607355719,
+            "historical": 0.7045935607355719
+          },
+          "7": {
+            "expanded": 0.09425173564577889,
+            "historical": 0.08960106507302065
+          }
+        },
+        "expandedNonzeroLevels": 6,
+        "shiftPx": "0.050"
+      },
+      {
+        "apertures": {
+          "3": {
+            "expanded": 1.4041170901560014,
+            "historical": 1.4041170901560014
+          },
+          "7": {
+            "expanded": 0.1605246132334043,
+            "historical": 0.14733052492185644
+          }
+        },
+        "expandedNonzeroLevels": 8,
+        "shiftPx": "0.100"
+      }
+    ],
+    "thresholdsApproved": false
+  },
+  "pins": {
+    "catalogReceipt": "2becade9fd0f63154675f1cf99ec00bec0b5628590e7d52090863f393b966bad",
+    "evaluator": "fcad8d7f94b36b99ee754f10cf0f40978da20f14aa21ef1d42c9af9e04cdf3b7",
+    "gridReceipt": "f1d7cb63e880b402149f630622ff72dec8d93f6dd097a69aaba587a09a07fae0",
+    "inputReceipt": "6e343fe3e403e11dcc9625df754c0c4442297a9841cb572881d00a9ad38f9973",
+    "interleaved": "308b25d4b6b4e019480d2122bfa9209885531cb5b9b59b3d1e18bb3b581633a4",
+    "orionEvaluator": "1ef1e475a85a202aab294b3bd666de63be608a4e3a9508ab37bb58c09d058b56",
+    "rules": "c63ca45bdb90fea1ee673b67ad6f4b12f465199653fa778dc1682b111c9424ea",
+    "subject": "8a623acba18e66d871d2691283ef4d70c71a424dfff0c42b1fae21c7556fd6e9"
+  },
+  "pixInsightStarted": false,
+  "schema": "BKL046_MARS_ZTF_EVIDENCE_BINDING_FOR_INDEPENDENT_REVIEW_V1",
+  "scientificClosures": 0
+}
