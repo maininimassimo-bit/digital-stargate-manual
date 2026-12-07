@@ -1,0 +1,9 @@
+# BKL-046 · Copertura M20 a 4″ tra 2018 e 2019
+
+Dieci visite ampie ZTF del 2019 già archiviate sono state rilette dai FITS e dalle maschere originali. Tutte sono del campo 282, CCD 08 Q1. La WCS dell'intersezione immagine–maschera è verificata con un reticolo 5×5. I 110–111 controlli stellari per visita forniscono mediane della larghezza equivalente fra 2,563″ e 3,020″. Tutte le visite coprono geometricamente le 1.576 celle candidate e la copertura nativa con almeno 20 campioni validi su 25 è fra 1.519 e 1.576 celle.
+
+Dopo il controllo a 4″ del peso valido del kernel e delle modalità sintetiche, con almeno due osservazioni per campione si ottengono 224 pixel SHASSA nelle otto visite 2018, 240 nelle dieci visite 2019 e **252** nelle diciotto visite combinate. L'aggregato conserva 682 celle e 15.198 campioni. Se si richiede almeno una visita per campione in ciascun anno si ottengono 247 pixel. Con almeno due per anno si ottengono 220. Il confronto con soglia 250 è quindi praticabile per copertura solo nel caso aggregato e non certifica la ripetibilità tra epoche.
+
+Il controllo riproduce esattamente il rapporto a otto visite prima di estendere il campione. Le repliche restituiscono lo stesso SHA-256 per qualificazione e copertura. Resta da verificare la calibrazione tra visite e l'effetto sul segnale diffuso e sui quadranti esclusi dalla stima. Nessuna correlazione fotometrica o chiusura scientifica è attribuita a questo esito.
+
+Per riprodurre usare `verifica.py <radice-fonti> <scratch> <rapporto>` e poi `unisci.py <radice-fonti> <scratch> <FITS-VPHAS> <FITS-ZTF-maggio-luglio> <maschere-ZTF-maggio-luglio> <FITS-ZTF-giugno> <rapporto-copertura>`. Il riscontro vincola i FITS e le maschere negli archivi già pubblicati.
