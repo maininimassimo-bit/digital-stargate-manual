@@ -1,0 +1,7 @@
+# Avvio v9 con log MGC e riscontro terminale M20
+
+Il generatore usa gli hook MARS che trasferiscono il log al padre attraverso il canale del supervisore. La sorgente include il lettore PJSR in sola lettura dei pin XISF e la raccolta del riscontro M20. Il bridge accetta la raccolta solo dopo il consenso M20 e per lo stesso oggetto restituito dallo stadio MARS. Rilegge la copia successiva per verificarne impronta e dimensione prima di consegnare la dichiarazione al protocollo terminale.
+
+Il collaudo ha assemblato un avvio di circa 136 kB, eseguito il controllo iniziale fino alla verifica dello slot con API PJSR simulate e respinto la sostituzione del sorgente M20. Il banco del bridge ha accettato il tentativo custodito e rifiutato sette anomalie, tra cui la perdita di ammissione, una copia della ricevuta e un XISF successivo alterato. L'autorità del banco ha continuato a legare START_NATIVE all'impronta complessiva dello script, usando chiavi di prova effimere.
+
+Il pacchetto contiene un host di prova. Restano da collegare il padre che predispone i supervisori e i riscontri Orion/M20, la verifica della chiusura naturale e il lancio PixInsight dopo le revisioni e l'ammissione R4. Nessuna approvazione operativa e nessuna ammissione sono state emesse durante il collaudo.
