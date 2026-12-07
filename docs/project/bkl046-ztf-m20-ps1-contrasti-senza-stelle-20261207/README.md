@@ -1,0 +1,7 @@
+# BKL-046 · M20 · Sensibilità alle stelle nelle aperture Pan-STARRS1 e ZTF
+
+Il confronto rilegge il rapporto appaiato e rimuove i punti entro 4, 8 o 16 arcsec da sorgenti PS1 con r < 18 e almeno due misure in banda. Per ciascun raggio confronta gli endpoint prima e dopo la rimozione sulle stesse celle, con almeno 20 campioni comuni per cella. I piani si stimano sugli altri quadranti. Il denominatore del campo scende da 1.296 celle senza esclusione a 1.202, 586 e 60. Il controllo a 16 arcsec è dichiarato insufficiente rispetto al minimo di 100 celle per stimare il fondo in questa prova.
+
+A 4 arcsec le tre correlazioni centrali restano tra 0,21 e 0,22, con variazioni da −0,002 a −0,011 rispetto alle stesse celle senza esclusione stellare. A 8 arcsec le tre aperture centrali hanno correlazioni tra 0,23 e 0,25; nella periferia un'apertura resta negativa e un'altra conserva solo nove celle, insufficienti per il confronto. L'accordo spaziale centrale è parziale e persiste con questi tagli. Restano da verificare la luce delle stelle più deboli, le ali PSF e la calibrazione del flusso diffuso assoluto.
+
+Riprodurre con OPENBLAS_NUM_THREADS=1: python -I -S -B confronta.py <radice-archivi> <directory-temporanea> <nuovo-rapporto>. Due esecuzioni hanno prodotto byte identici. Le fonti corrispondono al rapporto Contrasti-Appaiati e al catalogo del Censimento-Regione-Ampia.
