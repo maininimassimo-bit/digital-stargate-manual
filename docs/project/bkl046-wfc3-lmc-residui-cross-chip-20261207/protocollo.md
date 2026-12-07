@@ -1,0 +1,5 @@
+# Protocollo · propagazione dei residui LMC tra chip
+
+Riprodurre integralmente il confronto astrometrico interno alla visita. Estrarre i vettori dalle sole coppie con esito PASS sulle ancore e valutabili sulle stelle holdout. Usare il centratore con maschera simmetrica e traslazione stimata sulle ancore. Per ciascuna coppia portare i vettori sul piano di ciascun chip della prima posa.
+
+Riprodurre il banco pesato cross-chip senza cambiare selezione o pesi. Per ogni coppia applicare un vettore alla volta alla sola fase della posa di arrivo, sottraendo il residuo e mantenendo ferma la posa di riferimento. Misurare solo i nodi ammessi in tutte e cinque le pose che hanno la stessa coppia ordinata di chip usata per misurare il vettore. Confrontare le cinque pose con i quartetti che contengono la medesima coppia ed escludere qualsiasi riempimento o combinazione di residui non misurati. Conservare tutti i casi senza supporto ed esporre quantili per scenario, transizioni e conteggi. Il banco valuta la sensibilità geometrica nel dominio osservato e lascia aperta una perturbazione simultanea delle pose.
