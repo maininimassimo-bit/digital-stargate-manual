@@ -1,0 +1,5 @@
+# Protocollo · trasferimento della larghezza PSF da Orione a M20
+
+Riprodurre integralmente il confronto sulle dieci visite e cinque coppie M20 già archiviate. Usare l'intersezione di 30 stelle valide in tutte le visite e conservare posizioni, maschere, modello del fondo, criteri stellari e zero point originali. Confrontare la PSF empirica, la gaussiana con FWHM del log e la stessa gaussiana moltiplicata per un fattore comune congelato come mediana dei fattori di Orione.
+
+Valutare anche un fattore locale per visita, stimato sulla metà opposta del campione minimo mediante la stessa perdita mediana dei timbri di Orione. Separare le partizioni RA e Dec, ciascuna con 15 stelle di stima e 15 riservate. Usare l'intera griglia originale. Misurare sulle stelle riservate perdita del timbro e ripetibilità fra notti, sia prima sia dopo aver sottratto l'offset mediano della coppia. Le partizioni riusano stelle e pose. I risultati con 15 stelle sono verifiche circoscritte e non sostituiscono il confronto sulle 30 sorgenti o il requisito di un campione più ampio.
