@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_M51_XP_SPATIAL_SHARED_SLOPE_PROTOCOL_V1",
+  "cohort": "Identical 58 fixed Gaia matches and three archived exposures",
+  "spatialGuardArcsec": 90,
+  "families": ["east-west", "north-south", "quadrants"],
+  "references": ["rectangularNominal", "irradiance400to720", "irradiance410to690", "lambdaWeightStress400to720"],
+  "models": ["unitMedian", "unitMean", "sharedLinear", "separateLinear"],
+  "sharedLinear": "Estimate one slope from both routes with equal weights, centered within each route. Each route keeps a separate intercept. Unit-mean and separate-linear controls use the same mean intercept rule.",
+  "fitFrame": 1,
+  "endpoint": "P90 absolute held-out B-R in magnitudes, bilinear minus direct. Aggregate only when every region has sufficient fit and verification sources.",
+  "scope": "Conditional transfer across regions of the same acquisition series. The laboratory camera response is an external proxy, not the measured response of the M51 optical train."
+}
