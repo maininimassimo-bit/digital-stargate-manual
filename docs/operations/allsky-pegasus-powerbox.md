@@ -106,3 +106,8 @@ Test sintetici del filtro sul PC e sul Raspberry: allowlist esatta, dati scaduti
 Prima dell’intervento sono state conservate copie private mirate del collettore e della configurazione HTTPS sul Raspberry e su J:. Lo snapshot completo delle **19:41:47** precede questa proiezione; non viene dichiarato come backup della nuova integrazione. Per ripristinarla, riportare il collettore alla copia precedente e rimuovere soltanto l’header CORS dedicato, validando la configurazione prima del reload del solo server web. Il modulo `pegasus_indoor.py` diventa inutilizzato. Nel portale, ripristinare insieme partial, CSS, script e riferimento MkDocs dalla revisione precedente. Non arrestare Allsky o Pegasus e non ripristinare potenze delle fasce.
 
 Il codice riproducibile e il test del filtro sono in `tools/allsky/indoor/`. Il blocco UI conserva l’ingombro esterno della visualizzazione cupola e l’allineamento con l’anteprima Allsky.
+
+
+## Backup completo dopo l’integrazione ambientale — 7 dicembre 2026
+
+Il nuovo [snapshot delle 20:56:13](allsky-configuration-backup.md#snapshot-completo-con-ambiente-interno-pegasus-7-dicembre-2026) include l’interfaccia Pegasus completa, il filtro `pegasus_indoor.py`, il collettore aggiornato, la configurazione HTTPS privata e sei sorgenti pubblici del riquadro del portale fissati alla revisione della PR #664. La copia privata è conservata separatamente su Raspberry e J:; nel repository entra soltanto l’archivio sanificato con checksum. Telemetria, audit e candidati restano esclusi. Le verifiche hash, SQLite e continuità sono riuscite; nessun controllo della Powerbox o configurazione fotografica è stato modificato. Questo snapshot comprende la nuova proiezione, a differenza di quello precedente delle 19:41:47.

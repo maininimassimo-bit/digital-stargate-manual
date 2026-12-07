@@ -5,7 +5,7 @@ description: Snapshot privato della configurazione Allsky e copia pubblica sanif
 
 # Allsky: backup della configurazione
 
-Snapshot corrente acquisito il **07/12/2026 alle 19:41:47 Europe/Rome**, dopo l’integrazione dell’interfaccia privata Pegasus (monitoraggio, legenda, controlli manuali e riavvio protetto) e la correzione GPIO del servizio periodico. Include anche maschere, calibrazione, ritaglio della mappa, SEO, Pocket e revisione manuale già documentati. **Nessun servizio fermato o riavviato per lo snapshot**. Baseline Allsky v2026.10.01_01, Git `f1406ea78ba969313abd1ddd14a4272967081a06`, con personalizzazioni nel [capitolo 27](../chapters/27-sistema-allsky.md#2749-snapshot-completo-con-pegasus-e-gpio-7-dicembre-2026).
+Snapshot corrente del **07/12/2026, avviato alle 20:56:13 Europe/Rome**, dopo la pubblicazione di **temperatura e umidità Pegasus dell’interno cupola** nel portale. Comprende anche interfaccia privata Pegasus, correzione GPIO, maschere, calibrazione, ritaglio della mappa, SEO, Pocket e revisione manuale già documentati. **Nessun servizio fermato o riavviato per lo snapshot**. Baseline Allsky v2026.10.01_01, Git `f1406ea78ba969313abd1ddd14a4272967081a06`, con personalizzazioni nel [capitolo 27](../chapters/27-sistema-allsky.md#2751-snapshot-completo-con-ambiente-interno-pegasus-7-dicembre-2026).
 
 ## Due copie con finalità diverse
 
@@ -18,14 +18,16 @@ La copia privata **non è pubblicata su GitHub**. Include autenticazione, databa
 
 ## Download pubblico e integrità
 
-- [Snapshot pubblico sanificato, TAR.GZ](../assets/backups/allsky-public-20261207-194147.tar.gz).
-- [Checksum SHA-256 dell'archivio](../assets/backups/allsky-public-20261207-194147.tar.gz.sha256).
+- [Snapshot pubblico sanificato, TAR.GZ](../assets/backups/allsky-public-20261207-205613.tar.gz).
+- [Checksum SHA-256 dell'archivio](../assets/backups/allsky-public-20261207-205613.tar.gz.sha256).
 
-SHA-256 pubblico: `24acb9f0e876dea02f764b71b4aee2962ab4fe1c237e7584ce4f9a2e4ab8bf10` (5.532.826 byte).
+SHA-256 pubblico: `1de261f4dff75b4959b05d01f41518ae3497213bdc585beffddc2290f26cca38` (5.567.596 byte).
 
-L'archivio pubblico corrente contiene **171 file verificati**, oltre al proprio `SHA256SUMS`. Quello privato contiene **385 file verificati**, oltre al proprio manifest. I checksum verificano identità e integrità dei byte; non attestano un ripristino riuscito e non costituiscono una firma del produttore.
+L'archivio pubblico corrente contiene **180 file verificati**, oltre al proprio `SHA256SUMS`. Quello privato contiene **393 file verificati**, oltre al proprio manifest. I checksum verificano identità e integrità dei byte; non attestano un ripristino riuscito e non costituiscono una firma del produttore.
 
 ## Snapshot precedenti conservati
+
+La copia del **07/12/2026 alle 19:41:47** resta immutata: [archivio pubblico](../assets/backups/allsky-public-20261207-194147.tar.gz), [checksum](../assets/backups/allsky-public-20261207-194147.tar.gz.sha256). Comprende 385 file privati e 171 pubblici oltre ai manifest; include pagina privata Pegasus e GPIO, ma precede la pubblicazione dell’ambiente interno nel portale. SHA-256 pubblico `24acb9f0e876dea02f764b71b4aee2962ab4fe1c237e7584ce4f9a2e4ab8bf10`, 5.532.826 byte.
 
 La copia del **29/11/2026 alle 18:14:30**, dopo maschere e mappa, resta immutata: [archivio pubblico](../assets/backups/allsky-public-20261129-181430.tar.gz), [checksum](../assets/backups/allsky-public-20261129-181430.tar.gz.sha256). Comprende 378 file privati e 163 pubblici oltre ai manifest; precede Pegasus e il drop-in GPIO. SHA-256 pubblico `042935573374265f86c40eae523ae31c6369d91b0179935e9b88b7c4a516c5ae`, 5.514.056 byte.
 
@@ -261,3 +263,26 @@ Nella copia privata sono incluse autenticazione e configurazione HTTPS; non dist
 Il backup non legge o ripristina automaticamente le impostazioni EEPROM della Powerbox e non è uno snapshot dello stato fisico di tutte le uscite. Dopo un ripristino software, verificare modello, porta seriale, collegamenti fisici, Auto-Dew e PWM prima di usare i controlli; non inviare PF come prova automatica. Verificare anche la disponibilità di RPi.GPIO prima di abilitare l’override periodico. Nessun ripristino integrale o riavvio hardware è stato collaudato durante questa cattura.
 
 La copia privata è archiviata su J: fuori dai checkout Git con ACL riservata all’account Owner; copia remota in directory 0700. Gli archivi non sono cifrati. Il nuovo snapshot completo si aggiunge ai lotti mirati e a quelli storici, senza sovrascriverli. Il rollback del solo produttore di backup consiste nel ripristinare il suo sorgente precedente; non richiede riavvii o ripristini dell’impianto.
+
+
+## Snapshot completo con ambiente interno Pegasus — 7 dicembre 2026
+
+Lo snapshot **`configuration-backup-20261207-205613`** è successivo alla pubblicazione della PR #664. Comprende `pegasus_indoor.py`, il collettore che aggiunge `indoor` al JSON esistente e la configurazione HTTPS privata con il CORS dedicato. L’export pubblico include un esempio del solo header CORS, senza configurazione TLS, chiavi o autenticazione.
+
+La directory `portal-source/` contiene **sei file pubblici** della revisione `ccea77c6b9ee8f064fe6d2722725439c077973e1`, con manifest SHA-256: consumer `pegasus-indoor.js`, CSS, partial del riquadro, MkDocs e due guide. È un pacchetto della sola integrazione, non un checkout completo del portale; per ricostruire il sito usare il repository alla revisione indicata. Non copiare questi file nella document root Raspberry.
+
+| Verifica | Esito |
+| --- | --- |
+| Backup privato | 12.322.409 byte, 393 file oltre al manifest; Raspberry e J:, fuori da Git |
+| Export pubblico sanificato | 5.567.596 byte, 180 file oltre al manifest |
+| Manifest e TAR | Ogni file e i due archivi verificati sul Raspberry e di nuovo dopo il trasferimento su J: |
+| SQLite | Due database di configurazione consistenti, `quick_check=ok` anche sui byte trasferiti |
+| Settings camera | Hardlink conservato e verificato nel TAR |
+| Continuità | 18 hash protetti e stato/PID/riavvii dei cinque servizi invariati |
+| Privacy | Esclusi chiavi, certificati, database, telemetria, audit e candidati dal pubblico; percorso seriale sanificato |
+
+Le misure correnti Pegasus, il database storico e il registro delle regolazioni non sono dati di configurazione e restano separati anche dal backup privato. La copia pubblica dei sorgenti del portale è fissata alla revisione documentata e non contiene le misure correnti. Il backup include il software della Powerbox, non EEPROM o stato fisico delle uscite. Nessun comando alle fasce o riavvio hardware è stato eseguito.
+
+Conservati copia precedente del tool di cattura e lotti mirati dell’integrazione. Il tool aggiornato richiede una cache locale dei sei sorgenti pubblici fissati dal manifest e ne verifica gli hash prima di inserirli nei due archivi.
+
+Il ripristino rimane mirato e controllato: usare la copia privata per i valori riservati, verificare checksum, proprietà e dipendenze; reintegrare modulo e collettore insieme; validare lighttpd prima di ricaricare il solo server web. Per il portale usare la revisione indicata o confrontare i sei sorgenti, senza sovrascrivere modifiche successive. Dopo il ripristino verificare `Interno cupola`, timestamp, scadenza a 180 secondi, CORS e protezione della pagina comandi. Non applicare potenze o PF automaticamente. Nessun ripristino integrale è stato collaudato durante la cattura.

@@ -1,7 +1,7 @@
 # Capitolo 27 – Sistema AllSky
 
 **Codice documento:** DSG-TM-001-27  
-**Revisione:** 2.7 — ambiente interno Pegasus nel portale, 07/12/2026
+**Revisione:** 2.8 — backup completo dopo ambiente interno Pegasus, 07/12/2026
 **Stato:** acquisizione, sito locale e HTTPS pubblico operativi; limiti della mappa e collaudi residui espliciti
 
 ## 27.1 Scopo
@@ -852,3 +852,10 @@ Copia privata: **12.273.934 byte, 385 file oltre al manifest**, conservata su Ra
 ## 27.50 Ambiente interno Pegasus nel riquadro cupola — 07/12/2026
 
 La pagina Stato osservatorio presenta in fondo al riquadro della cupola **Interno cupola · Pegasus**: temperatura ambiente, umidità e ora della misura. Sono misure interne, distinte dal meteo CloudWatcher e dal sensore della camera. La proiezione pubblica contiene soltanto i due valori ambientali e metadati di provenienza/freschezza; i comandi e gli altri dati Pegasus restano privati. Il consumer rimuove i valori non correnti dopo 180 secondi e mantiene la lettura anche in vista essenziale, senza cambiare l’ingombro esterno della griglia. Nessuna modifica ad acquisizione, USB, maschere, mappa o rilevatori. [Implementazione, collaudo e rollback](../operations/allsky-pegasus-powerbox.md#dati-ambientali-interni-nel-portale-7-dicembre-2026). Lo snapshot completo delle 19:41:47 precede questa ulteriore integrazione; conservate copie mirate prima dell’intervento.
+
+
+## 27.51 Snapshot completo con ambiente interno Pegasus — 7 dicembre 2026
+
+Creato `configuration-backup-20261207-205613`, dopo la pubblicazione del riquadro **Interno cupola · Pegasus**. La copia privata comprende 393 file oltre al manifest (12.322.409 byte), quella pubblica sanificata 180 file oltre al manifest (5.567.596 byte). Incluse configurazione e interfaccia Pegasus, modulo ambientale, collettore aggiornato e sei sorgenti pubblici del riquadro fissati al commit `ccea77c6b9ee8f064fe6d2722725439c077973e1`. HTTPS e autenticazione restano soltanto nel privato; il pubblico conserva un esempio del solo header CORS. Database runtime, misure, audit e candidati sono esclusi.
+
+Tutti i file/TAR e i checksum sono verificati sul Raspberry e dopo la copia su J:, due database SQLite superano `quick_check`, hardlink settings preservato; 18 file protetti e cinque servizi invariati. Nessun arresto, comando hardware o modifica ad acquisizione, USB, maschere, calibrazione e rilevatori. Nessun ripristino integrale è stato collaudato. [Download sanificato, dettagli e ripristino](../operations/allsky-configuration-backup.md#snapshot-completo-con-ambiente-interno-pegasus-7-dicembre-2026). Lo snapshot delle 19:41:47 rimane conservato come precedente.
