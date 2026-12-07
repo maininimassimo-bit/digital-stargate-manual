@@ -1,7 +1,7 @@
-# Processo padre scientifico BKL-046 MARS/ZTF v9
+# BKL-046 MARS/ZTF v9, preparazione del padre scientifico
 
-Il padre usa un'unica custodia per i quattro cataloghi Gaia, l'atlante MARS, i due FITS e il frammento ZTF r. Le riletture di FITS e frammento vengono effettuate dagli stessi handle con limite di lunghezza, controllo d'identità e SHA-256. I verificatori effettivi montati sono Gaia, XSPD, le due baseline SPFC, i due export d'identità, i due supervisori MARS, il trattamento Orion e il terminale M20. MARS richiede la prova spettrale e l'export d'identità del proprio campo. Il padre associa la custodia degli ingressi al figlio prima di sbloccare i listener.
+Il padre registrato riceve il piano firmato per la prenotazione R4 e per l'iscrizione consumata. Verifica la firma dell'operatore, il riferimento alla fiducia attestata, l'impronta del piano e l'identita R4 prima di materializzare il piano o trattenere gli input. Il punto di ingresso trasmette l'esito al controllore dopo l'uscita controllata del processo originale.
 
-Il banco prepara il pacchetto con il risolutore del piano v9, i pin dei materiali reali, il catalogo XSPD installato e la firma Ed25519 effimera del piano di prova. Usa lo stesso schema R4 e un registro isolato. Collauda la preparazione e il blocco all'avvio senza permesso. Non esercita la produzione degli artefatti scientifici in questa prova.
+Il collaudo di preparazione ha trattenuto otto input effettivi per 13.766.924.000 byte e l'osservatore ha ricompilato lo stesso script. Un piano alterato e stato respinto prima di scrivere nel volume di prova. Il diniego di avvio ha lasciato PixInsight chiuso e ha rilasciato gli handle degli input. La verifica della firma e stata collaudata a parte con chiavi effimere.
 
-Restano l'host PJSR di produzione, l'integrazione con l'autorità di chiusura e la diagnosi indipendente, le revisioni ARB/RQ e l'ammissione R4 per un'esecuzione PixInsight. Il lettore dei modelli e il verificatore Orion usati dal banco provengono dalle sorgenti verificate nelle precedenti qualifiche.
+Restano l'emissione del piano da parte dell'operatore attestato e il collaudo del pacchetto con il token reale del firmatario in Sessione 0. Nessuna ammissione canonica o chiusura scientifica.
