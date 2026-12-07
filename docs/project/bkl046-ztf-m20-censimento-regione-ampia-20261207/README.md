@@ -1,0 +1,7 @@
+# BKL-046 · Copertura di una regione M20 piu ampia per la prova PSF
+
+Il cono PS1 DR2 di 0,36 gradi contiene 84.058 righe. Mantenendo i criteri stellari e l'isolamento a 12 secondi d'arco, il cerchio di 21 minuti d'arco fornisce 31 candidati. Origine del catalogo: [MAST PS1](https://catalogs.mast.stsci.edu/docs/panstarrs.html).
+
+L'archivio IRSA ha fornito immagini e maschere utilizzabili per due visite, che appartengono a coppie diverse. Superano i controlli 31 stelle nella visita del 20 giugno e 30 nella visita dell'8 agosto. I tentativi sulle altre visite, inclusi alcuni prodotti interi, hanno lasciato nove oggetti mancanti. Nessuna delle cinque coppie congelate e completa a questa scala. Le visite recuperate dimostrano che la regione puo fornire un campione adeguato se si recuperano le coppie. Fonte: [IRSA ZTF](https://irsa.ipac.caltech.edu/Missions/ztf.html).
+
+Due esecuzioni hanno riprodotto i conteggi del censimento, il controllo dei pixel della prima visita e il riscontro sulle visite disponibili. I manifest conservano anche i tentativi falliti. L'archivio H/K contiene i cataloghi e i FITS disponibili. Per riprodurre le misure, passare a misura-m20-ampio.py la cartella di questo pacchetto e la cartella fonti dell'archivio BKL046-ZTF-M20-PSF-Stelle-Reali-20261207. Il programma riproduce prima il controllo sui ritagli originali.
