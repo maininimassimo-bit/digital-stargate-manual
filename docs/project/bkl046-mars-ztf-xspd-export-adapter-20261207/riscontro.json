@@ -1,0 +1,69 @@
+{
+  "schema": "BKL046_ZTF_PJSR_FILTER_EXPORT_ADAPTER_FIXTURE_V1",
+  "results": [
+    {
+      "mode": "ordinary",
+      "status": "accepted",
+      "paths": [
+        "stage-1-before-spfc.xspd",
+        "stage-1-after-spfc.xspd",
+        "stage-2-before-spfc.xspd",
+        "stage-2-after-spfc.xspd"
+      ],
+      "receipts": 4
+    },
+    {
+      "mode": "collision",
+      "status": "ZTF_PJSR_XSPD_EXPORT_COLLISION",
+      "paths": [],
+      "receipts": 0
+    },
+    {
+      "mode": "wrongBinding",
+      "status": "ZTF_PJSR_XSPD_EXPORT_BINDING",
+      "paths": [],
+      "receipts": 0
+    },
+    {
+      "mode": "expired",
+      "status": "ZTF_PJSR_XSPD_EXPORT_ADMISSION",
+      "paths": [
+        "stage-1-before-spfc.xspd"
+      ],
+      "receipts": 0
+    },
+    {
+      "mode": "replay",
+      "status": "ZTF_PJSR_XSPD_EXPORT_BINDING",
+      "paths": [
+        "stage-1-before-spfc.xspd"
+      ],
+      "receipts": 1
+    },
+    {
+      "mode": "qeDrift",
+      "status": "ZTF_PROFILE_CATALOG_READBACK",
+      "paths": [
+        "stage-1-before-spfc.xspd",
+        "stage-1-after-spfc.xspd",
+        "stage-2-before-spfc.xspd",
+        "stage-2-after-spfc.xspd"
+      ],
+      "receipts": 3
+    },
+    {
+      "mode": "foreignReceipt",
+      "status": "ZTF_PJSR_XSPD_EXPORT_RECEIPT",
+      "paths": [
+        "stage-1-before-spfc.xspd",
+        "stage-1-after-spfc.xspd",
+        "stage-2-before-spfc.xspd"
+      ],
+      "receipts": 2
+    }
+  ],
+  "realNtfsExports": true,
+  "filterManagerSimulated": true,
+  "nativeAdmission": false,
+  "pixInsightStarted": false
+}
