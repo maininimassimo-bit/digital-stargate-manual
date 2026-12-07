@@ -1,0 +1,43 @@
+{
+  "schema": "BKL046_MARS_ZTF_PJSR_DRIVER_FIXTURE_V1",
+  "driverSha256": "b4aaa305e05fb8e8f0ca49e5567e7cf1ab2976b51d75fc6ba954b707a435819c",
+  "bundleSha256": "9256640ca12cb0137c696690e5998f7b0ce35e51b99d499a04b9ac523d57a26a",
+  "combinedSha256": "3a24df2759b38dc4b715eb484094f707a67d7ffaa37717290e1884eb5528ea3d",
+  "successfulSequence": [
+    "Gaia",
+    "SPFC:Orion",
+    "MGC:Orion",
+    "apply:Orion",
+    "SPFC:M20",
+    "MGC:M20"
+  ],
+  "negativeCases": [
+    "held",
+    "inputChanged",
+    "wrongModelReference",
+    "orionUnheld",
+    "changedStart",
+    "lostM20",
+    "closeAlsoFails",
+    "badTerminalAck",
+    "badCustody",
+    "falseAttempt",
+    "m20BaselineAlias",
+    "m20ConsoleAlias"
+  ],
+  "gaiaNegativeCases": [
+    "gaiaDifferentRoot",
+    "gaiaGridDifferent",
+    "gaiaProfileDrift",
+    "gaiaAdmissionLost"
+  ],
+  "realGaiaImplementation": true,
+  "gaiaProcessSimulated": true,
+  "terminalClaimSentOnOriginalChannel": true,
+  "terminalReadbackSent": true,
+  "noDiagnosticRemainedInconclusive": true,
+  "realComponentSequenceAndProtocol": true,
+  "nativeHostSimulated": true,
+  "nativeExecutions": 0,
+  "admissionRequested": false
+}
