@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_30DOR_WFPC2_NATIVE_CORE_WIDTH_PROTOCOL_V1",
+  "cohort": "The pre-existing 362 Gaia position candidates, taken from the frozen 30 Dor Gaussian-core source report. Both physical WFPC2 F656N exposures, all four detector chips, no positions chosen by measured width.",
+  "fit": "Use the exact published circular Gaussian core and affine background fit used for WFC3, in native coordinates, with DQ zero, finite positive ERR and finite SCI. Report statuses by exposure and chip. Repeat at catalog positions and at exposure epoch for candidates with finite proper motions; no substitute motion for the rest.",
+  "geometry": "Reproduce the published WFPC2 support and record which chips contribute to the two aperture radii and annulus at fixed center [224,288]. Compare core estimates only on chips that contribute at this center. Report per-chip accepted count, median, P90, counts within 30 arcseconds and matched-source visit differences.",
+  "scope": "The measured object is a circular Gaussian core conditional on candidate selection and fit quality. No PSF wing or effective kernel, no claim of validated resolution matching with the DeMCELS continuum-subtracted product.",
+  "verification": "Verify native FITS and manifests bytewise, require complete reproduction of the previous coverage report and report which foreground positions are repeatable in both exposures rather than pooling chips."
+}
