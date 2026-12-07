@@ -1,0 +1,7 @@
+# Processo padre scientifico BKL-046 MARS/ZTF v9
+
+Il padre usa un'unica custodia per i quattro cataloghi Gaia, l'atlante MARS, i due FITS e il frammento ZTF r. Le riletture di FITS e frammento vengono effettuate dagli stessi handle con limite di lunghezza, controllo d'identità e SHA-256. I verificatori effettivi montati sono Gaia, XSPD, le due baseline SPFC, i due export d'identità, i due supervisori MARS, il trattamento Orion e il terminale M20. MARS richiede la prova spettrale e l'export d'identità del proprio campo. Il padre associa la custodia degli ingressi al figlio prima di sbloccare i listener.
+
+Il banco prepara il pacchetto con il risolutore del piano v9, i pin dei materiali reali, il catalogo XSPD installato e la firma Ed25519 effimera del piano di prova. Usa lo stesso schema R4 e un registro isolato. Collauda la preparazione e il blocco all'avvio senza permesso. Non esercita la produzione degli artefatti scientifici in questa prova.
+
+Restano l'host PJSR di produzione, l'integrazione con l'autorità di chiusura e la diagnosi indipendente, le revisioni ARB/RQ e l'ammissione R4 per un'esecuzione PixInsight. Il lettore dei modelli e il verificatore Orion usati dal banco provengono dalle sorgenti verificate nelle precedenti qualifiche.
