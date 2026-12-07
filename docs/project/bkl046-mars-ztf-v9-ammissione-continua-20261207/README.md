@@ -1,0 +1,7 @@
+# Verifica continua dell'ammissione R4 per BKL-046 MARS/ZTF v9
+
+Lo script di avvio contiene la sorgente del client verificata tramite SHA-256 e il pin del canale locale, coperti dall'impronta dello script generato. Ogni richiesta deve corrispondere al piano e al numero di sequenza atteso. Il supervisore identifica il PID originale dalla pipe, verifica gli handle di processo e rilegge i tre record R4 usando identità e impronte stabilite all'ammissione. Il client accetta solo risposte legate ai byte della richiesta e al token del supervisore. Un errore invalida il canale per tutta la restante esecuzione. Il canale conferma anche la chiusura quando l'esecuzione termina con successo.
+
+Il primo rapporto usa pipe Windows, file NTFS e handle reali su DSG-Shared, su un registro isolato. I sette casi coprono la chiusura ordinaria, la comparsa del rilascio, l'alterazione del record attivo, l'uscita del custode, un processo estraneo, il replay e la sostituzione a byte invariati del record originale. Il secondo rapporto esercita lo script generato con le API PJSR simulate fino al controllo degli ingressi, compreso il rifiuto di un token alterato e di un endpoint già assegnato.
+
+Nessuna ammissione canonica e nessuna esecuzione PixInsight in questa qualifica. Il launcher finale deve gestire la durata del supervisore e chiudere il server anche se il client o il processo padre termina. Il confronto dei record avviene ai punti di controllo sincroni. Una chiamata nativa già in corso terminerà prima del successivo controllo.

@@ -1,0 +1,89 @@
+{
+  "cases": {
+    "aliasedLive": "ZTF_SCRIPT_LIVE_ADMISSION",
+    "changedLiveEndpoint": "ZTF_SCRIPT_LIVE_ADMISSION",
+    "wrongHostPin": "ZTF_SCRIPT_SOURCE_PIN",
+    "unpinnedInclude": "ZTF_SCRIPT_INDIRECT_SOURCE",
+    "differentConfirmationEndpoint": "ZTF_SCRIPT_CONFIRMATION",
+    "foreignVolume": "ZTF_SCRIPT_ROOT",
+    "verifiedStartup": {
+      "error": "ZTF_PJSR_ENTRY_ADMISSION",
+      "contacts": 2,
+      "closed": 2,
+      "pulses": [
+        "check",
+        "check",
+        "check",
+        "close"
+      ],
+      "inputChecks": 1,
+      "admissionChecks": 3
+    },
+    "changedReceipt": {
+      "error": "ZTF_HANDOFF_CONFIRMATION_RECEIPT_PIN",
+      "contacts": 1,
+      "closed": 1,
+      "pulses": [],
+      "inputChecks": 0,
+      "admissionChecks": 0
+    },
+    "liveReceiptChanged": {
+      "error": "ZTF_HANDOFF_ADMISSION",
+      "contacts": 2,
+      "closed": 2,
+      "pulses": [
+        "check"
+      ],
+      "inputChecks": 0,
+      "admissionChecks": 1
+    },
+    "admissionLost": {
+      "error": "ZTF_HANDOFF_ADMISSION",
+      "contacts": 1,
+      "closed": 1,
+      "pulses": [],
+      "inputChecks": 0,
+      "admissionChecks": 1
+    },
+    "bindingChanged": {
+      "error": "ZTF_HANDOFF_FILE_PIN:piano-firmato.json",
+      "contacts": 0,
+      "closed": 0,
+      "pulses": [],
+      "inputChecks": 0,
+      "admissionChecks": 0
+    },
+    "resolvedPlanChanged": {
+      "error": "ZTF_HANDOFF_FILE_PIN:piano-risolto.json",
+      "contacts": 0,
+      "closed": 0,
+      "pulses": [],
+      "inputChecks": 0,
+      "admissionChecks": 0
+    },
+    "libraryChanged": {
+      "error": "ZTF_HANDOFF_FILE_PIN:candidata-pjsr.js",
+      "contacts": 2,
+      "closed": 2,
+      "pulses": [
+        "check",
+        "close"
+      ],
+      "inputChecks": 0,
+      "admissionChecks": 1
+    }
+  },
+  "artifactPins": {
+    "startupScriptSha256": "e5abfcc64dfe19b21ec89db724ffa2583fd66b0a89b805008f6f482c42d549a2",
+    "bytes": 84012,
+    "hostSha256": "99c6056b63578cdc66247c679862e4504a5a521871d8522477949fe2ef703e3f",
+    "bindingSha256": "fcaff82606ec17d8f1570a6d7e9fa3ea476751d04846cd72d29303bb1e334b14",
+    "resolvedPlanSha256": "810dc44c4cdacfdfae8e1dc146413f600cb732f861dc97e0ab36cdc8a04ae78a"
+  },
+  "deterministicSameInputs": true,
+  "composedActualPjsrSources": true,
+  "hostAndFileApisSimulated": true,
+  "nativeAdmissions": 0,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}
