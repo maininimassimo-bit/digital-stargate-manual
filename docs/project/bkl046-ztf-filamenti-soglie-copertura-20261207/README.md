@@ -1,0 +1,7 @@
+# BKL-046 · ZTF · Sensibilità alla copertura del segnale diffuso
+
+Il controllo usa solo casi misurati in tutte le forme dello stesso gruppo. Applica la soglia alla frazione minima di flusso coperta dall'apertura fra quelle forme. Per ogni supporto confronta i limiti congiunti 2%, 5% e 10% su recupero di flusso, errore L2 e offset spurio. I conteggi per forma misurano il recupero su dati iniettati. Le notti si riusano fra forme e soglie.
+
+Al 5%, nelle iniezioni con sagome Hα del Cigno, i quattro miglioramenti della maschera unanime spariscono dopo aver richiesto una copertura di almeno il 50% in tutte le sagome. Rimangono otto casi, tutti conformi con e senza maschera unanime. Con una copertura minima dell'80%, le ellissi del Cigno migliorano da 8/24 a 11/24 e quelle di Orione da 16/24 a 20/24. Nel materiale M20 disponibile nessun caso comune alle forme raggiunge il 50%. Nel rapporto il denominatore zero è esplicito.
+
+La variazione delle soglie è un'analisi di sensibilità, senza scelta retrospettiva di un valore operativo. Due esecuzioni hanno prodotto byte identici. Riprodurre dall'archivio H/K con python -I -S -B soglie.py fonti <nuovo-rapporto>. Le fonti corrispondono ai rapporti Trasferimento-Morfologie e Sagome-MUSE. Restano aperti il recupero su emissione direttamente osservata con verità indipendente e il confronto PixInsight.
