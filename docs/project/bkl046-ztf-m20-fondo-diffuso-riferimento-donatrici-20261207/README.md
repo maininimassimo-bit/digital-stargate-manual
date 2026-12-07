@@ -1,0 +1,7 @@
+# BKL-046 · M20 ZTF · Fondo differenziale con tre notti di riferimento
+
+Per ogni notte valutata si stimano media e mediana delle altre tre. Il fit misura la differenza tra la notte riservata e quella mappa senza usare dati iniettati delle notti donatrici. La prova conserva le stesse sagome e maschere del controllo precedente e verifica la decomposizione dell'offset. Il fit con maschera fissa conserva invariata la risposta al segnale incrementale.
+
+Con celle da 16 pixel ed esclusione a tre sigma, la mediana delle altre notti porta la quota con segnale recuperato e fondo stabile da 0/24 a 16/24 per l'ellisse a 30°, da 16/24 a 21/24 per l'ellisse a 120° e da 4/24 a 21/24 per il profilo circolare. Per l'ellisse a 30° l'offset mediano assoluto scende dal 38,7% al 3,7% del segnale iniettato. La media ottiene rispettivamente 17/24, 20/24 e 20/24. Con celle da 32 pixel il risultato è più sensibile allo stimatore per l'ellisse a 30°: 11/16 con la media, 5/16 con la mediana.
+
+I donatori sono nelle unità DN archiviate e restano senza riscalatura. La sagoma nota è un controllo. Restano da verificare la selezione della maschera su dati indipendenti, l'effetto sul fondo astrofisico comune e la prova PixInsight. Riprodurre con OPENBLAS_NUM_THREADS=1: python -I -S -B confronta-donatrici.py <radice-archivi> <directory-temporanea> <nuovo-rapporto>. Due esecuzioni hanno prodotto byte identici.
