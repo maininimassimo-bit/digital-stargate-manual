@@ -1,0 +1,68 @@
+{
+  "host": "DSG-SHARED",
+  "cases": [
+    {
+      "case": "ordinary",
+      "reason": null,
+      "verifiedBaselines": [
+        "Orion",
+        "M20"
+      ],
+      "consumedProfiles": [
+        "Orion:before",
+        "Orion:after",
+        "M20:before",
+        "M20:after"
+      ]
+    },
+    {
+      "case": "changedBefore",
+      "reason": "ZTF_XSPD_SERVER_PROFILE_BINDING",
+      "verifiedBaselines": [],
+      "consumedProfiles": []
+    },
+    {
+      "case": "qeDrift",
+      "reason": "ZTF_PROFILE_CATALOG_READBACK",
+      "verifiedBaselines": [],
+      "consumedProfiles": [
+        "Orion:before"
+      ]
+    },
+    {
+      "case": "wrongPath",
+      "reason": "ZTF_XSPD_SERVER_PIN",
+      "verifiedBaselines": [],
+      "consumedProfiles": []
+    },
+    {
+      "case": "wrongInvocation",
+      "reason": "ZTF_XSPD_SERVER_EXPORT_SCOPE",
+      "verifiedBaselines": [],
+      "consumedProfiles": []
+    },
+    {
+      "case": "missingProof",
+      "reason": "ZTF_SPFC_XSPD_MISSING",
+      "verifiedBaselines": [],
+      "consumedProfiles": []
+    },
+    {
+      "case": "noConsent",
+      "reason": "ZTF_XSPD_SERVER_M20",
+      "verifiedBaselines": [
+        "Orion"
+      ],
+      "consumedProfiles": [
+        "Orion:before",
+        "Orion:after"
+      ]
+    }
+  ],
+  "windowsPipesReal": true,
+  "spectralVerificationReal": true,
+  "ntfsCustodyReal": true,
+  "pjsrFilterManagerSimulated": true,
+  "canonicalAdmission": false,
+  "pixInsightStarted": false
+}
