@@ -1,0 +1,5 @@
+# BKL-046 · Rendiconto v311
+
+Il rendiconto collega ai criteri PSF tre confronti di fotometria ZTF su M20. Il fattore di larghezza esterno di Orione migliora i residui dei timbri in 8 visite su 10 e lo scarto fotometrico mediano in 2 coppie su 5 sulle 30 stelle comuni. Nelle quattro partizioni spaziali, il confronto fra modelli dipende da come si stima lo zero tra notti. Il piano affine batte lo zero scalare in 3–6 confronti su 20 a seconda del modello di PSF. In 100 occorrenze riservate su 300 la leva della previsione supera quella massima di calibrazione.
+
+Il costruttore riconcilia ogni coppia e partizione tra i tre rapporti. Restano aperti 25 assi in sette famiglie e 19 criteri Owner. Le verifiche misurano la ripetibilità e lasciano aperti la calibrazione assoluta e il confronto PixInsight nativo. Per riprodurre, salvare in fonti/<chiave>.json i file elencati in fonti.json sotto docs/project, usando i commit indicati. Eseguire consolida.py con la cartella del pacchetto e una cartella di destinazione inesistente.
