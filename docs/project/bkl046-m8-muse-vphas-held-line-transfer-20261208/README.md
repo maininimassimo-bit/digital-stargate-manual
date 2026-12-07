@@ -1,6 +1,6 @@
 # M8 · Previsione dei conteggi NB659 dai profili di riga MUSE
 
-Sono stati rigiocati i tre cubi MUSE e i 403 riquadri di riferimento. Per 396 riquadri si ottiene un confronto con l'immagine VPHAS+ NB659 dello stesso CCD #79. Gli stessi spaxel MUSE entrano nella media dei conteggi VPHAS+, con interpolazione bilineare e quattro vicini validi a confidenza almeno 90. L'osservazione MUSE del 2023 fornisce il continuo locale e le righe. L'immagine VPHAS+ del 2015 fornisce i conteggi osservati. Ogni modello usa un piano spaziale e il continuo misurato come termini di disturbo.
+Sono stati rigiocati i tre cubi MUSE e i 403 riquadri di riferimento. Per 396 riquadri si ottiene un confronto con l'immagine VPHAS+ NB659 dello stesso CCD #79. Gli stessi spaxel MUSE entrano nella media dei conteggi VPHAS+, con interpolazione bilineare e quattro vicini validi a confidenza almeno 90. L'osservazione MUSE del 2023 fornisce il continuo locale e le righe. Il FITS VPHAS+ acquisito l'11 giugno 2012 e rilasciato nel 2015 fornisce i conteggi osservati. Ogni modello usa un piano spaziale e il continuo misurato come termini di disturbo.
 
 Si esclude a turno un puntamento MUSE intero e si rimuovono dall'addestramento i riquadri entro 8″ dai suoi riquadri di verifica. I modelli con Hα sola e con Hα+[N II] usano il medesimo supporto e lo stesso numero di coefficienti.
 
