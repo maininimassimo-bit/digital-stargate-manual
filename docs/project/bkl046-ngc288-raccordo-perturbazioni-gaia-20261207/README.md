@@ -1,0 +1,7 @@
+# BKL-046 · Perturbazioni Gaia sul raccordo saturo NGC 288
+
+La prova riproduce le 164 configurazioni del banco con scelta basata solo sulla guida. Delle 44 confrontabili in condizioni nominali, 26 conservano il 97% di copertura sullo stesso supporto per tutte le perturbazioni, relative a due sorgenti e sette pose lunghe. Le altre 18 restano indicate come insufficienza di supporto. Gli spostamenti di ±0,25 e ±0,50 px agiscono solo sulla guida. Il riferimento breve e la scelta nominale di raccordo restano fissi nell’analisi fotometrica. Si registra separatamente come cambierebbe la scelta se ricalcolata.
+
+Sul supporto comune, il raccordo fisso da 3 px passa da 107,5 e−/s di residuo mediano al bordo senza perturbazione a 189,7–239,6 e−/s con mezzo pixel. La somma diretta resta a 396,6 e−/s. L’errore mediano assoluto di flusso del raccordo fisso varia da 1,31% a 3,00% fra gli spostamenti. Con +0,50 px in x, ricalcolare la scelta cambierebbe il raccordo in 16 casi su 26. Gli scostamenti sono stress di sensibilità e non una distribuzione stimata degli errori. La validazione nativa e il criterio SATURATION_BLEND/4 restano aperti.
+
+Eseguire `verifica.py` con la radice dei pacchetti ACS, `protocollo.json` e un nuovo rapporto. Il codice e il risultato base sono controllati per SHA-256 prima del replay. Le due repliche sono identiche.
