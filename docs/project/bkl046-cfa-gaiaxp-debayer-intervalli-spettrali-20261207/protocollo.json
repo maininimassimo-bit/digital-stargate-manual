@@ -1,0 +1,11 @@
+{
+  "schema": "BKL046_GAIA_XP_PAIRED_ROUTE_FLUX_BOX_V1",
+  "unit": "mag",
+  "routeDifference": "P90 absolute debayer-first residual minus P90 absolute direct-CFA residual",
+  "boxMultipliers": [0.0, 0.5, 1.0, 2.0],
+  "spectrum": "Each sampled bin may move within k times its archived marginal standard error. The same changed spectrum is used for both methods. This deterministic box has no assigned probability.",
+  "fit": "Refit the existing calibration-A median on the same fit stars for every admissible spectral change. Keep calibration, model, route and held-out populations fixed.",
+  "bounds": "Use positive-band interval guards, fractional linear extrema on the box, interval medians, absolute value and monotone quantile. The route difference enclosure may be conservative because coordinate dependencies are dropped after taking marginal ranges.",
+  "stress": "Evaluate coherent plus and minus color-Jacobian corners, shared between both routes, with zero refitting.",
+  "claims": "No statistical significance, absolute camera response, new independent cohort, native execution or scientific closure."
+}
