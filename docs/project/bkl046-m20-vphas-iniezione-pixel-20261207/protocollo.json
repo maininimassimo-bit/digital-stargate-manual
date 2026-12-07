@@ -1,0 +1,50 @@
+{
+  "schema": "BKL046_VPHAS_NATIVE_PIXEL_INJECTION_V1",
+  "threshold": 90,
+  "retainedWidths": [
+    48,
+    96
+  ],
+  "anglesAndWidths": [
+    {
+      "angle": 0,
+      "major": 1,
+      "minor": 1
+    },
+    {
+      "angle": 30,
+      "major": 2,
+      "minor": 0.6
+    },
+    {
+      "angle": 110,
+      "major": 2,
+      "minor": 0.6
+    }
+  ],
+  "placements": "same four coarse quadrant centroids as parent control",
+  "amplitudesNbAdu": [
+    2,
+    8
+  ],
+  "minimumSupport": 12,
+  "support": "analytic unblurred shape >= exp(-2) on prior coarse coordinates",
+  "continuumModes": [
+    "none",
+    "varyingColor"
+  ],
+  "rLeakageModes": [
+    "zero",
+    "min162",
+    "max162"
+  ],
+  "psf": "flux-normalized Gaussian from CCD seeing, evaluated at natively sampled pixel centers",
+  "metrics": [
+    "signedFluxRatio",
+    "shapeProjectionRatio",
+    "normalizedL2Error",
+    "nativeAggregationOnlyNormalizedL2Error"
+  ],
+  "diagnosticThreshold": 0.05,
+  "scientificClosurePermitted": false
+}
