@@ -1,0 +1,7 @@
+# BKL-046 · M20 ZTF · Griglia più fine per il fondo diffuso
+
+Il controllo riproduce esattamente il rapporto a 64 pixel. Sugli stessi FITS delle quattro notti ripete le iniezioni pixel per pixel con celle di 32 e 16 pixel. Mantiene centri, profili, soglia minima dell'80% di pixel DQ-zero finiti per cella, ampiezze e regole di maschera. Cambiano la griglia, il numero di celle e l'aggregazione mediana.
+
+Le celle comuni passano da 56 a 288 e 1.576. I casi che contengono almeno metà del flusso per tutte e tre le forme passano da 0 a 16 e 24. Nessuno raggiunge l'80% di copertura su tutte le forme. Alla copertura del 50%, nessun confronto con le tre forme soddisfa congiuntamente le soglie del 5%. Per la sola ellisse a 30° sui casi coperti, flusso ed errore L2 restano fuori soglia con entrambe le griglie più fini e la maschera unanime. Il controllo separa l'aumento della copertura comune dalla risposta del fit.
+
+Due esecuzioni hanno prodotto byte identici. Eseguire con OPENBLAS_NUM_THREADS=1: python -I -S -B griglia.py <radice-archivi> <directory-temporanea> <nuovo-rapporto>. Il codice verifica il rapporto e l'operatore precedenti, poi riusa gli ingressi FITS archiviati. Restano aperti il recupero su dati osservati con riferimento indipendente e il confronto PixInsight.
