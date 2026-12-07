@@ -1,0 +1,9 @@
+# BKL-046 · Fotometria da FITS custoditi sotto R4 in replica
+
+Il coordinatore R4 esatto associa una prenotazione di replica al processo padre Node. Il padre avvia il broker tramite pipe ereditate e gli passa la stessa prenotazione, richiesta, identità di processo e sessione. Il broker prepara al massimo una coppia FITS per visita. Un lettore Astropy separato rilegge direttamente le copie custodite e ne verifica impronta e geometria. Il calcolo Node ricalcola le magnitudini mentre gli handle rimangono aperti. Il padre verifica il broker prima e dopo il calcolo e controlla che la directory della custodia sia vuota dopo il rilascio.
+
+Lo scenario riuscito produce 1.232 magnitudini rilette dal supervisore e una ricevuta R4 di rilascio dopo l'uscita a zero del padre. Lo scenario alterato modifica una magnitudine nella prima visita, rifiuta l'impronta, termina senza pubblicazione e conserva la prenotazione nel registro di replica. I file FITS delle fonti non vengono modificati. I due registri, il readback e le impronte sono conservati nell'archivio H/K.
+
+Eseguire python -I -S -B collauda.py <node-assoluto> <geometria> <timbri> <intestazioni> <impronte> <riferimento> <python-assoluto> <radice-fonti>. I due argomenti timbri e intestazioni conservano la posizione dell'ingresso precedente. Il lettore ricalcola i timbri dai FITS. Geometria, impronte e riferimento vengono dai pacchetti Lettura-Raster, Custodia-Timbri e Kernel.
+
+Il test usa il registro di replica e il lettore Astropy. Restano da verificare la lettura delle finestre reali nel runtime PixInsight e l'ammissione nel registro canonico.
