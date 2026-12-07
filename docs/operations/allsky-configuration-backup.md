@@ -225,3 +225,12 @@ L’installazione della pagina privata, l’estensione della telemetria e l’ag
 Il rollback deve scegliere un singolo lotto coerente, fermare soltanto il servizio Pegasus e ripristinare insieme pagina/backend della fase corrispondente. Database di telemetria e registro dei cambi rimangono privati e vanno conservati. Fermare il servizio non modifica le uscite hardware; ripristinare il software non annulla un riavvio PF eventualmente già eseguito. La [guida Pegasus](allsky-pegasus-powerbox.md#backup-e-rollback) distingue rimozione del riavvio, ritorno alla prima pagina e disabilitazione del servizio.
 
 Prima di un prossimo snapshot completo verificare esplicitamente pagina amministrativa, unit e moduli Pegasus. Non aggiungere telemetria, audit o dettagli hardware privati all’export pubblico. Questo aggiornamento documentale non esegue un nuovo backup completo né modifica la configurazione operativa.
+
+
+## Backup mirato del backend GPIO — 7 dicembre 2026
+
+Prima del nuovo drop-in GPIO, conservate privatamente la unit originale `allskyperiodic.service`, l’assenza di drop-in preesistenti, i suoi checksum e la baseline degli hash protetti e dei servizi. Copia locale su J: confrontata con il checksum prima dell’applicazione. Dopo la correzione sono conservate separatamente configurazione applicata e verifiche: non sono un nuovo snapshot completo né un export pubblico di log o telemetria.
+
+La sola modifica operativa è il file `/etc/systemd/system/allskyperiodic.service.d/30-dsg-gpio-backend.conf`, che imposta `GPIOZERO_PIN_FACTORY=rpigpio`. Per annullarla, verificare che sia ancora il file dell’intervento e rimuovere **solo questo drop-in**, senza eliminare l’intera directory o altri override eventualmente aggiunti. Eseguire `sudo systemctl daemon-reload` e riavviare **soltanto `allskyperiodic.service`**. Questo riporta alla selezione automatica precedente, che può nuovamente generare l’avviso di fallback.
+
+Non ripristinare settings, binario di acquisizione, SDK o unit Allsky per annullare una variabile del servizio periodico. Controllare JSON Pi Status e nuovi fotogrammi dopo il rollback. Nessun rollback è stato eseguito. Prima del prossimo snapshot completo verificare esplicitamente l’inclusione della directory drop-in; gli archivi completi precedenti non comprendono questa correzione. La [diagnosi e la correzione](allsky-live-panels.md#backend-gpio-esplicito-per-la-telemetria-7-dicembre-2026) sono documentate senza pubblicare i log grezzi privati.

@@ -1,7 +1,7 @@
 # Capitolo 27 – Sistema AllSky
 
 **Codice documento:** DSG-TM-001-27  
-**Revisione:** 2.4 — interfaccia privata Pegasus e anticondensa, 07/12/2026
+**Revisione:** 2.5 — backend GPIO periodico esplicito, 07/12/2026
 **Stato:** acquisizione, sito locale e HTTPS pubblico operativi; limiti della mappa e collaudi residui espliciti
 
 ## 27.1 Scopo
@@ -827,3 +827,14 @@ Il riavvio PF richiede conferma dedicata e non viene ritentato automaticamente; 
 Il servizio Pegasus è separato da Allsky, senza nuova porta TCP. Pagina/API sono negate al pubblico e senza login. Acquisizione, mappa, maschere e rilevatori invariati; quindici test sintetici e verifiche reali documentate, percorso grafico autenticato completo e reboot fisico non collaudati. Backup mirati privati su Raspberry e J:, distinti dallo snapshot completo precedente.
 
 [Guida tecnica, procedure, limiti e rollback](../operations/allsky-pegasus-powerbox.md). Telemetria, audit, seriali e immagini private non sono inclusi nella documentazione pubblica.
+
+
+## 27.48 Avviso GPIO del servizio periodico corretto — 7 dicembre 2026
+
+Dopo backup mirato verificato sul Raspberry e su J:, aggiunto il drop-in `/etc/systemd/system/allskyperiodic.service.d/30-dsg-gpio-backend.conf` con il solo `Environment=GPIOZERO_PIN_FACTORY=rpigpio`. Il backend RPi.GPIO già presente è stato provato come utente del servizio con warning trattati come errori: temperatura CPU letta e `RPiGPIOFactory` selezionata senza fallback a `lgpio` mancante.
+
+Ricaricata la configurazione systemd e riavviato **soltanto `allskyperiodic.service`**. La telemetria Raspberry riprende ad aggiornarsi dopo il riavvio; nessun nuovo `PinFactoryFallback` nella finestra di verifica successiva. Le vecchie righe rimangono nel log e la riga `Terminated` al momento dell’intervento appartiene all’arresto intenzionale del solo servizio periodico. Non sono stati aggiunti filtri per nascondere gli avvisi.
+
+Verificati invariati 14 hash protetti, inclusi settings, moduli di telemetria e binario di cattura, e gli stati/PID/contatori dei servizi di acquisizione, rilevatori e Pegasus. Nessun pacchetto installato; esposizione, guadagno, modalità snapshot, banda USB, SDK, maschere e mappa non modificati. I reset USB correlati agli scatti non sono oggetto di questa correzione né vengono dichiarati eliminati.
+
+La modifica risolve la selezione del backend nell’ambiente attuale, non aggiorna Bullseye o i driver USB. [Verifiche e limiti della telemetria](../operations/allsky-live-panels.md#backend-gpio-esplicito-per-la-telemetria-7-dicembre-2026); [backup e rollback mirato](../operations/allsky-configuration-backup.md#backup-mirato-del-backend-gpio-7-dicembre-2026). Gli snapshot completi precedenti non includono il nuovo drop-in; questo aggiornamento non crea una nuova copia pubblica del backup.
