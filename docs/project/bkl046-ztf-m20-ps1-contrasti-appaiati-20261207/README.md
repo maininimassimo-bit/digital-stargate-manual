@@ -1,0 +1,7 @@
+# BKL-046 · M20 · Contrasti spaziali appaiati Pan-STARRS1 e ZTF r
+
+Il confronto rilegge la copertura PS1 verificata e usa gli stessi 25 punti per cella in PS1 e nelle quattro visite ZTF. Una cella è ammessa con almeno 20 punti validi in tutti gli ingressi. Restano 1.296 celle e 29.194 punti, con 45–611 celle per apertura. Le visite ZTF sono riportate allo zero fotometrico della prima notte. Le mediane dei pixel appaiati forniscono un confronto di rango e conservano le differenze di PSF e passabanda.
+
+Con la mediana delle quattro visite, la correlazione di rango grezza va da 0,18 a 0,61. Dopo la rimozione di piani calibrati sugli altri quadranti, le tre aperture centrali hanno correlazioni da 0,23 a 0,25. Una delle aperture periferiche scende a −0,04. Le omissioni di quadrante mostrano ulteriore variabilità. Le celle e le aperture sovrapposte rendono i conteggi descrittivi.
+
+Il confronto fornisce un controllo morfologico indipendente, con un accordo parziale. Restano aperti la stima del flusso assoluto in una passabanda comune, la risposta alla risoluzione e la prova PixInsight. Riprodurre con OPENBLAS_NUM_THREADS=1: python -I -S -B confronta.py <radice-archivi> <directory-temporanea> <nuovo-rapporto>. Due ricostruzioni hanno prodotto byte identici.
