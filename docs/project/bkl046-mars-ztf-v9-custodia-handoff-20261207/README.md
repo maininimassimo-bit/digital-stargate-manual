@@ -1,0 +1,7 @@
+# BKL-046 MARS/ZTF — consegna degli ingressi del launcher
+
+Il componente prepara tre file in una directory della prenotazione sul volume O. Controlla l'impronta v9 della libreria PJSR, passa il mandato al risolutore firmato e scrive i byte verificati del mandato e il piano risolto. La firma viene verificata prima della preparazione e viaggia tramite il canale di autorità. Il componente tiene aperti gli handle dei tre file, condivide soltanto la lettura, verifica i pin prima e dopo l'autorizzazione di avvio e conserva la custodia fino all'uscita del processo originale. Se il callback di avvio fallisce con esito incerto, l'oggetto resta in custodia.
+
+Il banco collega il risolutore v9 e il modulo Windows già usato per la custodia, con una chiave Ed25519 effimera. Un processo testimone separato rilegge i tre hash. Una seconda apertura in scrittura è respinta dal kernel Windows per tutti e tre i file durante il testimone. Il banco verifica il rifiuto del permesso, le alterazioni, la perdita dell'ammissione o dello storage e l'ordine del ciclo di vita. I callback di autorizzazione, ammissione e identità dello storage appartengono al banco. Il processo testimone legge i file senza eseguire il codice PJSR.
+
+Restano l'adattatore PJSR operativo, il collaudo SCM, le revisioni ARB e RQ del launcher completo e l'ammissione R4 per la prova scientifica. Nessun avvio PixInsight né scrittura nel registro canonico.
