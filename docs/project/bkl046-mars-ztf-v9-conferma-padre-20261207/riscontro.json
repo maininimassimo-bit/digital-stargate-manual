@@ -1,0 +1,52 @@
+{
+  "cases": [
+    {
+      "case": "ordinary",
+      "serverRefused": null,
+      "clientAccepted": true,
+      "genuinePidObserved": true
+    },
+    {
+      "case": "unicodePath",
+      "serverRefused": null,
+      "clientAccepted": true,
+      "genuinePidObserved": true
+    },
+    {
+      "case": "foreignPeer",
+      "serverRefused": "ZTF_HANDOFF_FOREIGN_PEER",
+      "clientAccepted": false,
+      "genuinePidObserved": false
+    },
+    {
+      "case": "foreignRequest",
+      "serverRefused": "ZTF_HANDOFF_REQUEST_MISMATCH",
+      "clientAccepted": false,
+      "genuinePidObserved": true
+    },
+    {
+      "case": "leaseDrift",
+      "serverRefused": "ZTF_HANDOFF_ADMISSION_DRIFT",
+      "clientAccepted": false,
+      "genuinePidObserved": true
+    },
+    {
+      "case": "custodyDrift",
+      "serverRefused": "ZTF_HANDOFF_CUSTODY_DRIFT",
+      "clientAccepted": false,
+      "genuinePidObserved": true
+    },
+    {
+      "case": "substitutedReceipt",
+      "serverRefused": null,
+      "clientAccepted": false,
+      "genuinePidObserved": true
+    }
+  ],
+  "processAndPipeReal": true,
+  "fileCustodyReverified": true,
+  "admissionCallbackSimulated": true,
+  "planFixture": true,
+  "nativeAdmission": false,
+  "pixInsightStarted": false
+}
