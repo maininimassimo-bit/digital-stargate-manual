@@ -1,0 +1,7 @@
+# BKL-046 · Impronte dei timbri di fotometria
+
+La tabella contiene l'impronta di 1.232 timbri, 616 coppie immagine/maschera su 14 visite. Ogni impronta include ruolo, stella, visita, campo e impronta FITS. Si accettano le letture nell'ordine fissato e la ricevuta lega i risultati alla richiesta e alla prenotazione fornite dal chiamante. Il collaudo usa una prenotazione testimone. Verifica anche tabella alterata, timbro alterato, visita errata, letture fuori ordine, perdita della validità, ingresso privo di custodia, ripresa dopo errore, esito parziale e riuso della ricevuta. Due esecuzioni producono tabelle e rapporti identici.
+
+Eseguire node verifica.cjs <geometria> <timbri-riferimento> <nuovo-rapporto> <nuova-tabella>. Le fonti sono i file fonti/timbri.json dei pacchetti Lettura-Raster e Kernel, con SHA-256 rispettivamente 6a3e9db072b1cb63b7377dfc220f557a0f3d5ad2a932613aa010d510e379958f e 72b3166f75e5759dffd089a812863aed7a7567d12930da9fc376710bdfba13e1.
+
+La tabella e la ricevuta usano SHA-256. La verifica della prenotazione viva, la custodia reale delle finestre e la firma degli output dipendono dai rispettivi adattatori operativi. Restano da qualificare la rappresentazione numerica FITS in PixInsight e il collegamento al launcher R4.
