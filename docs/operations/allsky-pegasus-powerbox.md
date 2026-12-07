@@ -88,3 +88,21 @@ Per rimuovere soltanto il riavvio, fermare esclusivamente `dsg-pegasus`, riprist
 Per disabilitare l’interfaccia, fermare solo `dsg-pegasus` e rimuovere il collegamento dal menu con un confronto del file corrente. Ripristinare l’intero `index.php` precedente soltanto se non annulla modifiche successive. L’arresto del servizio non invia comandi di spegnimento o ripristino alle fasce e un rollback software non annulla un eventuale PF già inviato. Nessun rollback integrale o riavvio hardware è stato eseguito.
 
 Lo [snapshot completo del 7 dicembre alle 19:41:47](allsky-configuration-backup.md#snapshot-completo-con-pegasus-e-gpio-7-dicembre-2026) include pagina/menu amministrativi, unit e i tre moduli Python Pegasus, oltre al drop-in GPIO. Telemetria, audit e dettagli hardware privati restano esclusi dall’export pubblico; il percorso seriale viene sostituito da un segnaposto. I backup mirati precedenti rimangono conservati. Il ripristino software non ripristina automaticamente EEPROM o potenze della Powerbox.
+
+## Dati ambientali interni nel portale — 7 dicembre 2026
+
+In fondo al riquadro cupola della [pagina Stato osservatorio](../status/index.md) sono disponibili **Temperatura ambiente** e **Umidità**, sotto il titolo **Interno cupola · Pegasus**. Questi valori si riferiscono all’interno della cupola, come indicato dall’Owner, e non al meteo esterno CloudWatcher né alla temperatura del sensore fotografico.
+
+Il servizio di raccolta Allsky legge in sola lettura l’ultima misura SQLite già acquisita da Pegasus, senza aprire una seconda connessione seriale. Esporta esclusivamente temperatura, umidità, provenienza interna, stato e timestamp nel campo `indoor` del JSON pubblico esistente. Nessun controllo, corrente, tensione, percentuale delle fasce, audit o identificativo hardware è aggiunto alla proiezione pubblica. Il servizio Pegasus e le sue uscite non vengono modificati.
+
+Il produttore accetta solo numeri finiti nei limiti di validazione del protocollo applicativo (temperatura −80…100 °C; umidità 0…100%), connessione seriale valida e misura non più vecchia di **180 secondi**; questi limiti servono a scartare dati invalidi, non sono soglie di sicurezza. Il browser aggiorna ogni 30 secondi, mostra l’ora italiana della misura e rimuove i valori alla scadenza, anche senza una nuova risposta. Dati mancanti, non validi, futuri oltre 5 secondi, scaduti o collegamento non disponibile mostrano trattini e un avviso. Il polling si sospende quando la pagina è nascosta.
+
+Il trasporto riusa HTTPS e `dsg-live-data.json`; CORS è limitato all’origine del portale GitHub Pages, senza credenziali. Non è aperta alcuna nuova porta. L’interfaccia di comando Pegasus rimane amministrativa e protetta. Questi dati non costituiscono Safety Authority.
+
+### Collaudo e ripristino della proiezione
+
+Test sintetici del filtro sul PC e sul Raspberry: allowlist esatta, dati scaduti/futuri, valori fuori range o mancanti e seriale non connessa. Verificate letture reali, HTTP 200 e header CORS. Test browser automatizzati coprono aggiornamento, scadenza, errore della sorgente e contenimento del riquadro su desktop e telefono. Acquisizione, parametri fotografici, USB, maschere, calibrazione e rilevatori non sono modificati.
+
+Prima dell’intervento sono state conservate copie private mirate del collettore e della configurazione HTTPS sul Raspberry e su J:. Lo snapshot completo delle **19:41:47** precede questa proiezione; non viene dichiarato come backup della nuova integrazione. Per ripristinarla, riportare il collettore alla copia precedente e rimuovere soltanto l’header CORS dedicato, validando la configurazione prima del reload del solo server web. Il modulo `pegasus_indoor.py` diventa inutilizzato. Nel portale, ripristinare insieme partial, CSS, script e riferimento MkDocs dalla revisione precedente. Non arrestare Allsky o Pegasus e non ripristinare potenze delle fasce.
+
+Il codice riproducibile e il test del filtro sono in `tools/allsky/indoor/`. Il blocco UI conserva l’ingombro esterno della visualizzazione cupola e l’allineamento con l’anteprima Allsky.

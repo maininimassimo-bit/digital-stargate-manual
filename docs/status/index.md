@@ -128,3 +128,7 @@ Nella vista della cupola, **Interno** mostra la ripresa pubblica senza audio.
 La ripresa è distinta dalla telemetria e non determina lo stato della cupola
 o la Safety. Se il collegamento manca o scade, il video viene rimosso e il
 portale segnala l'indisponibilità. [Riferimento tecnico](../developer/dome-camera-public-relay.md).
+
+## Ambiente interno della cupola
+
+Il riquadro cupola include **temperatura ambiente e umidità Pegasus**, etichettate **Interno cupola**. Sono misure interne, distinte dal meteo CloudWatcher. L’ora della misura è espressa in ora italiana; i valori non disponibili o più vecchi di 180 secondi sono rimossi. Si tratta di sola consultazione, senza comandi agli apparati. Vedi la [procedura tecnica Pegasus](../operations/allsky-pegasus-powerbox.md#dati-ambientali-interni-nel-portale-7-dicembre-2026).

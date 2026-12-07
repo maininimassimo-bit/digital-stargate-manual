@@ -147,3 +147,13 @@ body:has(.dsg-immersive-page) .md-nav__link--active { border-left-color: var(--d
   .md-typeset .dsg-status-overview { grid-template-columns: 1fr; }
   .md-typeset .dsg-status-visuals { grid-column: 1; grid-row: 2; grid-template-rows: repeat(2, 22rem); }
 }
+
+/* Indoor Pegasus readings stay inside the existing dome panel, below its controls. */
+.dsg-scene:has([data-dsg-indoor]) .dsg-scene__toolbar { bottom: 6.7rem; }
+.md-typeset .dsg-immersive-page .dsg-scene:has([data-dsg-indoor]) .dsg-scene__status { bottom: 5rem; }
+.dsg-scene:has([data-dsg-indoor]) .dsg-scene__canvas { height: calc(100% - 5rem); }
+.dsg-indoor { position: absolute; z-index: 2; bottom: .6rem; left: .75rem; right: .75rem; padding: .45rem .6rem; border-top: 1px solid #8cc3dd44; background: #071724ed; color: #d7e9f6; font-size: max(.6rem, 12px); line-height: 1.4; }
+.dsg-indoor > strong { color: #acf1f3; font-weight: 500; }
+.dsg-indoor__values { display: flex; flex-wrap: wrap; gap: .15rem 1rem; }
+.dsg-indoor__values b { white-space: nowrap; }
+.dsg-indoor small { display: block; color: #b4c7d8; font-size: max(.55rem, 11px); }
