@@ -1,0 +1,1 @@
+SELECT COUNT(*) AS n FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',270.9041666667,-24.3866666667,0.37)) AND phot_g_mean_mag < 18
