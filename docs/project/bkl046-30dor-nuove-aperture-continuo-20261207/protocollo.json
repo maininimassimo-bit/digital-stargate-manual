@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_30DOR_GEOMETRY_APERTURES_EQ6_PROTOCOL_V1",
+  "cohort": "The two WFC3–DeMCELS apertures previously selected from geometry alone, with their four WFC3 images and unchanged radii. Replay the geometry report byte for byte before interpreting the new endpoint.",
+  "products": "Read archived N662 800 s, r 30 s, N673 60 s and N673 400 s for both tiles. Reconstruct the previously used Eq. 6 diagnostic with nominal widths 1480,160,100 and the simpler N662 minus r control.",
+  "support": "For each kernel scenario use the same angular grid and require common geometric support from the previous case, all products and both tiles. Apply the previously fixed differential tile kernel on a common raw validity map for all products within each tile. Preserve the 75% mass, Gaia veto and 50% coverage thresholds.",
+  "endpoint": "Compare raw N662, published continuum-subtracted tiles, N662 minus r and reconstructed Eq. 6 on identical aperture/annulus samples. Report mean minus median and mean minus mean; verify linear decomposition with the latter and preserve faint or negative values.",
+  "limits": "Previous response kernels remain proxies. The expression uses released combined products, so it diagnoses the contrast but cannot establish the exact exposure-level pipeline, physical units, or absolute cross-instrument calibration."
+}
