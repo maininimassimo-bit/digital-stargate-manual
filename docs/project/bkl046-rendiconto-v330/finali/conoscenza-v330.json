@@ -1,0 +1,271 @@
+{
+  "additions": {
+    "m8DiffuseIdenticalSupport": {
+      "calibratedAbsoluteFlux": false,
+      "panels": {
+        "119": {
+          "1": {
+            "cells": 224,
+            "pixels": 126,
+            "ranks": {
+              "matched": {
+                "NB659/ZTF2018": 0.015037120359955006,
+                "NB659/ZTF2019": 0.006458192725909261,
+                "ZTF2018/ZTF2019": 0.9958185226846644
+              },
+              "native": {
+                "NB659/ZTF2018": -0.1119610048743907,
+                "NB659/ZTF2019": -0.11631646044244469,
+                "ZTF2018/ZTF2019": 0.9970363704536934
+              }
+            },
+            "samples": 5105
+          },
+          "2": {
+            "cells": 166,
+            "pixels": 103,
+            "ranks": {
+              "matched": {
+                "NB659/ZTF2018": 0.2885713658129421,
+                "NB659/ZTF2019": 0.2869129728067478,
+                "ZTF2018/ZTF2019": 0.9956837850898388
+              },
+              "native": {
+                "NB659/ZTF2018": 0.24901155383736767,
+                "NB659/ZTF2019": 0.24953872512410494,
+                "ZTF2018/ZTF2019": 0.9944537187541186
+              }
+            },
+            "samples": 3741
+          }
+        },
+        "153": {
+          "1": {
+            "cells": 224,
+            "pixels": 130,
+            "ranks": {
+              "matched": {
+                "NB659/ZTF2018": 0.02449029755970995,
+                "NB659/ZTF2019": 0.02196124486200822,
+                "ZTF2018/ZTF2019": 0.9983066817790764
+              },
+              "native": {
+                "NB659/ZTF2018": -0.025986972374332572,
+                "NB659/ZTF2019": -0.028406778735200533,
+                "ZTF2018/ZTF2019": 0.9980663398380423
+              }
+            },
+            "samples": 5105
+          },
+          "2": {
+            "cells": 166,
+            "pixels": 100,
+            "ranks": {
+              "matched": {
+                "NB659/ZTF2018": 0.3038343834383438,
+                "NB659/ZTF2019": 0.2908130813081308,
+                "ZTF2018/ZTF2019": 0.9944314431443143
+              },
+              "native": {
+                "NB659/ZTF2018": 0.26291029102910285,
+                "NB659/ZTF2019": 0.2506810681068107,
+                "ZTF2018/ZTF2019": 0.9936873687368736
+              }
+            },
+            "samples": 3741
+          }
+        }
+      },
+      "references": [
+        "kernels",
+        "diffuse"
+      ],
+      "sameSkyAcrossShassaGrids": true
+    },
+    "m8LocalBackground": {
+      "byBand": {
+        "ha": {
+          "estimators": {
+            "constant": {
+              "medianOfFoldMaxP90": 0.09143048521626833,
+              "withinTolerance": 2,
+              "worstP90": 0.27312516267302256
+            },
+            "plane": {
+              "medianOfFoldMaxP90": 0.08494412753341868,
+              "withinTolerance": 3,
+              "worstP90": 0.42003553004044447
+            },
+            "quadratic": {
+              "medianOfFoldMaxP90": 0.0761946224076982,
+              "withinTolerance": 4,
+              "worstP90": 0.1984888733697737
+            }
+          },
+          "pairedFolds": 9
+        },
+        "i": {
+          "estimators": {
+            "constant": {
+              "medianOfFoldMaxP90": 0.06567194957694487,
+              "withinTolerance": 6,
+              "worstP90": 0.09259197771772092
+            },
+            "plane": {
+              "medianOfFoldMaxP90": 0.06389539933467314,
+              "withinTolerance": 6,
+              "worstP90": 0.0931600560772488
+            },
+            "quadratic": {
+              "medianOfFoldMaxP90": 0.06002413938523771,
+              "withinTolerance": 6,
+              "worstP90": 0.08505626573017627
+            }
+          },
+          "pairedFolds": 12
+        },
+        "r": {
+          "estimators": {
+            "constant": {
+              "medianOfFoldMaxP90": 0.059778562518520574,
+              "withinTolerance": 8,
+              "worstP90": 0.2530933874817454
+            },
+            "plane": {
+              "medianOfFoldMaxP90": 0.056901668342869804,
+              "withinTolerance": 8,
+              "worstP90": 0.2649494318816596
+            },
+            "quadratic": {
+              "medianOfFoldMaxP90": 0.05512465005229554,
+              "withinTolerance": 10,
+              "worstP90": 0.07351840324913977
+            }
+          },
+          "pairedFolds": 12
+        }
+      },
+      "diffuseSignalPreservationVerified": false,
+      "references": [
+        "background"
+      ]
+    },
+    "m8NominalFourArcsec": {
+      "biggestSyntheticCorrectError": 0.0002566703821997307,
+      "folds": {
+        "ha": {
+          "attempted": 12,
+          "maxP90": 0.27312516267302256,
+          "measurable": 9,
+          "withinTolerance": 2
+        },
+        "i": {
+          "attempted": 12,
+          "maxP90": 0.09259197771772092,
+          "measurable": 12,
+          "withinTolerance": 6
+        },
+        "r": {
+          "attempted": 12,
+          "maxP90": 0.2530933874817454,
+          "measurable": 12,
+          "withinTolerance": 8
+        },
+        "ztf": {
+          "attempted": 12,
+          "maxP90": 0.057000511976974,
+          "measurable": 12,
+          "withinTolerance": 12
+        }
+      },
+      "jointVphasZtfReferenceQualified": false,
+      "references": [
+        "absolute",
+        "synthetic"
+      ],
+      "smallestSyntheticWrongError": 0.13668976597884064
+    },
+    "m8RelativeStellarPsf": {
+      "absoluteFourArcsecQualified": false,
+      "aperturesNativePixels": [
+        3,
+        5,
+        8
+      ],
+      "heldFolds": 12,
+      "improvedFolds": [
+        10,
+        10,
+        6
+      ],
+      "pairedSampleCentersAfter": 35302,
+      "pairedSampleCentersBefore": 35732,
+      "references": [
+        "stars",
+        "kernels"
+      ],
+      "sixCcdCount": 6,
+      "threeBandMatchedStars": 195
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "Restricted Session 0 exchange, DPAPI, cleanup and independent canonical-state readback.",
+        "pending": "Run the corrected v2 SCM witness in elevated Windows PowerShell 5.1 on DSG-Shared.",
+        "witnessWrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "ed56ba059a07f47ddcebfda99ee53cef2443a0852461d39a38285b5e30011cf8",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V330",
+  "scientificClosures": 0
+}
