@@ -125,3 +125,21 @@ La Home usa per il controller integrato `js/controller.js?v=dsg-upgrade-20261112
 
 
 Dal controllo serale del 12 novembre le maschere aggiornate e Auto-Gain/Auto White Balance disabilitati sono descritti nel §27.36. Il passaggio non modifica i pannelli o la calibrazione della mappa. Il cambio di area analizzata richiede cautela nei confronti fra conteggi stellari storici e nuovi.
+
+
+## Backend GPIO esplicito per la telemetria — 7 dicembre 2026
+
+Il servizio periodico produceva ripetutamente `PinFactoryFallback: Falling back from lgpio: No module named 'lgpio'`. Il fallback su `RPiGPIOFactory` riusciva e la temperatura CPU era disponibile: l’avviso non attestava un’interruzione dell’acquisizione.
+
+La correzione seleziona esplicitamente **`rpigpio`**, già installato e compatibile con il Raspberry Pi 4 locale, tramite il solo ambiente di `allskyperiodic.service`:
+
+```ini
+[Service]
+Environment=GPIOZERO_PIN_FACTORY=rpigpio
+```
+
+Il file è `30-dsg-gpio-backend.conf` nella directory drop-in della unit. Non cambia l’ambiente di `allsky.service` e non modifica `allsky_pistatus.py`, il helper condiviso o la logica di lettura. Non sono state installate librerie né soppressi warning. Il test preliminare come utente del servizio, con `-W error`, ha letto la temperatura CPU senza avvisi e confermato `RPiGPIOFactory`.
+
+Dopo backup e validazione systemd, ricaricata la configurazione e riavviato soltanto il servizio periodico. Verificati aggiornamento successivo del JSON Pi Status, assenza di nuovi fallback nella finestra osservata, acquisizione attiva e file protetti invariati. Le righe di warning storiche rimangono consultabili; la terminazione al momento del riavvio era intenzionale. La verifica non garantisce assenza di ogni anomalia futura e non affronta i reset USB della camera.
+
+La scelta è specifica di questo impianto Pi 4/Bullseye. Non copiarla automaticamente su Pi 5 o su un ambiente senza RPi.GPIO. Una futura migrazione deve rivalidare backend e dipendenze. [Riferimento GPIO Zero](https://gpiozero.readthedocs.io/en/stable/api_pins.html); [procedura di rollback](allsky-configuration-backup.md#backup-mirato-del-backend-gpio-7-dicembre-2026).
