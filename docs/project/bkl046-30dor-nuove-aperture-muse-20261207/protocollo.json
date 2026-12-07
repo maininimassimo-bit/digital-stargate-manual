@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_30DOR_GEOMETRY_APERTURES_SHORT_MUSE_PROTOCOL_V1",
+  "cohort": "The two WFC3–DeMCELS apertures fixed in the byte-reproduced geometry selection. Keep the four selected WFC3 images and the published DeMCELS tiles. Retain the prior mask under each of its two kernel scenarios.",
+  "spectralEstimator": "Use the archived 45-arcsec cutouts for A818, A785, C003 and C037. Select observed air wavelengths 6563–6574 Angstrom for H-alpha and 6554–6560 plus 6575–6581 Angstrom for sidebands, with at least two channels per sideband. Require finite DATA and positive finite STAT at every channel used. Fit an affine sideband continuum and integrate the signed line residual.",
+  "support": "Sample the original MUSE spatial plane by the same nearest-pixel rule as the earlier short-exposure study. Score each cube, exact joint support of A818/A785 and of C003/C037, and all four cubes, using only astrometric mask intersection and existing minimum common 50% coverage in aperture and annulus. Keep different fields separate without scale fitting or gap filling.",
+  "endpoint": "Use mean aperture minus annulus median and mean aperture minus annulus mean on the same samples. Record signs separately on all exposures with support, and compare with WFC3 and DeMCELS on the very same points. Keep every failure.",
+  "limits": "H-alpha line alone provides an independent spectral observable, with different passbands, PSFs and units. Nearest pixels and repeated images are dependent. No absolute calibration or claim of matching PSFs or native qualification."
+}
