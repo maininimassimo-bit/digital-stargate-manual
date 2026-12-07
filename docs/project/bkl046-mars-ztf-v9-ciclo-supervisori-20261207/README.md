@@ -1,0 +1,7 @@
+# Ciclo dei supervisori concorrenti per BKL-046 MARS/ZTF v9
+
+Il gruppo predispone tutti i listener prima di associare il processo originale, rifiuta endpoint duplicati e lega ogni connessione allo stesso handle di processo. Il lettore condiviso serializza le verifiche di ammissione R4. Alla prima anomalia il gruppo annulla gli altri canali e considera concluso il lavoro solo dopo l'uscita di tutti i supervisori. Un'operazione scientifica già entrata in codice sincrono deve tornare prima che il server possa concludere. Il gruppo non termina quel processo e non ha un callback di rilascio del coordinatore.
+
+La replica usa due pipe Windows contemporanee. Il testimone ottiene una verifica R4, percorre il protocollo originale Orion fino alla conferma di rilettura mentre il canale R4 è ancora aperto, poi convalida e chiude quel canale. I tre casi negativi esercitano l'uscita del testimone prima di uno stadio obbligatorio, la comparsa del rilascio durante una richiesta Orion e un PID cliente non corrispondente. Una prova aggiuntiva chiude il gruppo prima dell'associazione del processo. In tutti i casi i thread terminano.
+
+Processi, pipe e registro NTFS sono reali su DSG-Shared, su una replica isolata. La produzione dei pixel Orion è sostituita da un testimone. Restano da collegare tutti i gestori al processo PixInsight effettivo e da sottoporre il launcher a revisione e ad ammissione R4.
