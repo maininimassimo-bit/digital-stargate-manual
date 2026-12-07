@@ -1,0 +1,1091 @@
+{
+  "inputs": {
+    "GD153": "c08da38fbf87080791edbdf78b11b14f5255d63d917e4a42aafbc47c1c7b564d",
+    "GRW70": "5d7dacaf43fedd3211f73e33cf285b2d0e07a54d74bbf4a0818eb160ce2bc51e",
+    "projection": "cc7aba22640ecbd62bc0e984cc634a3e5758297866284e89c75e7da85b8456e3"
+  },
+  "nativeExecutions": 0,
+  "scenarios": {
+    "GD153_to_GRW70_UVIS1": {
+      "folds": [
+        {
+          "results": {
+            "ibbsc5": {
+              "observedVector": [
+                2.7005351028696225,
+                0.9293694292504249
+              ],
+              "predictions": {
+                "both002": {
+                  "adjustedError": 59.63540173799083,
+                  "baseline": 1427.7525061771018,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 1312.888063585622,
+                  "predicted": 1372.5234653236128,
+                  "unadjustedError": 114.86444259147993
+                },
+                "filter002": {
+                  "adjustedError": 159.9355410957296,
+                  "baseline": 673.0074789169796,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 706.2771467629257,
+                  "predicted": 546.3416056671961,
+                  "unadjustedError": 33.26966784594606
+                },
+                "qe002": {
+                  "adjustedError": 219.57094280301862,
+                  "baseline": 1153.9860456578467,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 1005.8519354016003,
+                  "predicted": 1225.4228782046189,
+                  "unadjustedError": 148.13411025624646
+                }
+              },
+              "vectorError": 5.352182539113919,
+              "zeroVectorError": 2.855979232742476
+            },
+            "ibbsy1": {
+              "observedVector": [
+                -1.8460392382788964,
+                -4.236444604847225
+              ],
+              "predictions": {
+                "both002": {
+                  "adjustedError": 98.61900605099999,
+                  "baseline": -193.58438552706755,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": -150.19442031657746,
+                  "predicted": -248.81342636757745,
+                  "unadjustedError": 43.38996521049009
+                },
+                "filter002": {
+                  "adjustedError": 13.660528402729568,
+                  "baseline": 346.4472432422849,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 206.1208415897701,
+                  "predicted": 219.78136999249966,
+                  "unadjustedError": 140.32640165251482
+                },
+                "qe002": {
+                  "adjustedError": 112.27953429155579,
+                  "baseline": -140.79060740072225,
+                  "correctAdjusted": false,
+                  "correctUnadjusted": false,
+                  "observed": 42.92575945058448,
+                  "predicted": -69.35377484097131,
+                  "unadjustedError": 183.71636685130673
+                }
+              },
+              "vectorError": 2.2488186675758666,
+              "zeroVectorError": 4.621182073799353
+            }
+          },
+          "trainingVisits": [
+            [
+              "GD153/UVIS1",
+              "iaah12"
+            ],
+            [
+              "GD153/UVIS1",
+              "iaah14"
+            ]
+          ],
+          "transferredVectorMmag": [
+            0.37620807695550573,
+            -3.8917675537237315
+          ]
+        }
+      ],
+      "summary": {
+        "byVariant": {
+          "both002": {
+            "correctAdjusted": 2,
+            "correctUnadjusted": 2,
+            "meanAdjustedError": 79.12720389449541,
+            "meanUnadjustedError": 79.12720390098501
+          },
+          "filter002": {
+            "correctAdjusted": 2,
+            "correctUnadjusted": 2,
+            "meanAdjustedError": 86.79803474922959,
+            "meanUnadjustedError": 86.79803474923044
+          },
+          "qe002": {
+            "correctAdjusted": 1,
+            "correctUnadjusted": 1,
+            "meanAdjustedError": 165.92523854728722,
+            "meanUnadjustedError": 165.92523855377658
+          }
+        },
+        "heldOutVisits": 2,
+        "vectorMeanError": 3.8005006033448927,
+        "zeroVectorMeanError": 3.7385806532709145
+      }
+    },
+    "GRW70_SAME_UVIS2_LEAVE_ONE_OUT": {
+      "folds": [
+        {
+          "results": {
+            "ibbsb0": {
+              "observedVector": [
+                6.856066157918878,
+                -6.305537203650729
+              ],
+              "predictions": {
+                "both002": {
+                  "adjustedError": 140.82865473297102,
+                  "baseline": 1174.4935555269246,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 798.1209923665572,
+                  "predicted": 938.9496470995282,
+                  "unadjustedError": 376.37256316036746
+                },
+                "filter002": {
+                  "adjustedError": 226.07564115934844,
+                  "baseline": 733.3345273251934,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 534.8709767056633,
+                  "predicted": 308.7953355463149,
+                  "unadjustedError": 198.4635506195301
+                },
+                "qe002": {
+                  "adjustedError": 366.90429575154747,
+                  "baseline": 837.7828496172658,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 659.8738378198801,
+                  "predicted": 1026.7781335714276,
+                  "unadjustedError": 177.9090117973857
+                }
+              },
+              "vectorError": 8.155453282543917,
+              "zeroVectorError": 9.31479696978866
+            }
+          },
+          "trainingVisits": [
+            [
+              "GRW70/UVIS2",
+              "ibbsc0"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsd5"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbse1"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsj5"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsz1"
+            ]
+          ],
+          "transferredVectorMmag": [
+            2.3134618576284147,
+            -13.078731753841868
+          ]
+        },
+        {
+          "results": {
+            "ibbsc0": {
+              "observedVector": [
+                2.7965453049349813,
+                -13.804844114397154
+              ],
+              "predictions": {
+                "both002": {
+                  "adjustedError": 7.009628340800987,
+                  "baseline": 786.8676007034409,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 522.0108928742878,
+                  "predicted": 529.0205212150888,
+                  "unadjustedError": 264.85670782915304
+                },
+                "filter002": {
+                  "adjustedError": 73.03809373882018,
+                  "baseline": 917.5631968220226,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 469.83820045402194,
+                  "predicted": 542.8762941928421,
+                  "unadjustedError": 447.7249963680007
+                },
+                "qe002": {
+                  "adjustedError": 66.02846544359232,
+                  "baseline": 265.92822588714716,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 448.796515090123,
+                  "predicted": 382.7680496465307,
+                  "unadjustedError": 182.86828920297586
+                }
+              },
+              "vectorError": 2.2501293676754,
+              "zeroVectorError": 14.085254227927859
+            }
+          },
+          "trainingVisits": [
+            [
+              "GRW70/UVIS2",
+              "ibbsb0"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsd5"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbse1"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsj5"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsz1"
+            ]
+          ],
+          "transferredVectorMmag": [
+            3.1253660282251943,
+            -11.578870371692583
+          ]
+        },
+        {
+          "results": {
+            "ibbsd5": {
+              "observedVector": [
+                2.403200089734338,
+                -20.712043495783245
+              ],
+              "predictions": {
+                "both002": {
+                  "adjustedError": 67.55514345068019,
+                  "baseline": 637.0161604839064,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 321.70485673425094,
+                  "predicted": 389.26000018493113,
+                  "unadjustedError": 315.3113037496555
+                },
+                "filter002": {
+                  "adjustedError": 344.1881878566636,
+                  "baseline": 1088.105617445297,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 414.422209312433,
+                  "predicted": 758.6103971690966,
+                  "unadjustedError": 673.683408132864
+                },
+                "qe002": {
+                  "adjustedError": 276.6330446806096,
+                  "baseline": -54.465634771544615,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": false,
+                  "observed": 303.9064704666714,
+                  "predicted": 27.273425786061836,
+                  "unadjustedError": 358.372105238216
+                }
+              },
+              "vectorError": 10.545066297333031,
+              "zeroVectorError": 20.850997972339744
+            }
+          },
+          "trainingVisits": [
+            [
+              "GRW70/UVIS2",
+              "ibbsb0"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsc0"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbse1"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsj5"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsz1"
+            ]
+          ],
+          "transferredVectorMmag": [
+            3.2040350712653227,
+            -10.197430495415365
+          ]
+        },
+        {
+          "results": {
+            "ibbse1": {
+              "observedVector": [
+                5.820186889747574,
+                -7.651635956180625
+              ],
+              "predictions": {
+                "both002": {
+                  "adjustedError": 99.93156710072628,
+                  "baseline": 1303.5913240575096,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 961.299667285041,
+                  "predicted": 1061.2312343857673,
+                  "unadjustedError": 342.2916567724686
+                },
+                "filter002": {
+                  "adjustedError": 171.9866279807644,
+                  "baseline": 865.0862600893623,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 621.5485318210218,
+                  "predicted": 449.5619038402574,
+                  "unadjustedError": 243.53772826834052
+                },
+                "qe002": {
+                  "adjustedError": 271.918194986898,
+                  "baseline": 835.1288851141186,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 736.3749573149707,
+                  "predicted": 1008.2931523018688,
+                  "unadjustedError": 98.75392779914785
+                }
+              },
+              "vectorError": 6.122965792739525,
+              "zeroVectorError": 9.61364177809355
+            }
+          },
+          "trainingVisits": [
+            [
+              "GRW70/UVIS2",
+              "ibbsb0"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsc0"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsd5"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsj5"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsz1"
+            ]
+          ],
+          "transferredVectorMmag": [
+            2.5206377112626757,
+            -12.809512003335888
+          ]
+        },
+        {
+          "results": {
+            "ibbsj5": {
+              "observedVector": [
+                2.4963975535283502,
+                -5.810765235995042
+              ],
+              "predictions": {
+                "both002": {
+                  "adjustedError": 104.5614033258812,
+                  "baseline": -106.37867337257475,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": -278.25952144049165,
+                  "predicted": -382.82092476637285,
+                  "unadjustedError": 171.8808480679169
+                },
+                "filter002": {
+                  "adjustedError": 239.79721009157151,
+                  "baseline": 557.1062643161131,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 370.0773544734444,
+                  "predicted": 130.2801443818729,
+                  "unadjustedError": 187.02890984266867
+                },
+                "qe002": {
+                  "adjustedError": 135.23580705672043,
+                  "baseline": -266.8611139485631,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": -251.71305179018904,
+                  "predicted": -116.47724473346861,
+                  "unadjustedError": 15.148062158374074
+                }
+              },
+              "vectorError": 7.399070346531499,
+              "zeroVectorError": 6.324317621143869
+            }
+          },
+          "trainingVisits": [
+            [
+              "GRW70/UVIS2",
+              "ibbsb0"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsc0"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsd5"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbse1"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsz1"
+            ]
+          ],
+          "transferredVectorMmag": [
+            3.1853955785065207,
+            -13.177686147373006
+          ]
+        },
+        {
+          "results": {
+            "ibbsz1": {
+              "observedVector": [
+                -1.9490205498031692,
+                -17.414369966853272
+              ],
+              "predictions": {
+                "both002": {
+                  "adjustedError": 210.76359018792812,
+                  "baseline": 165.7802525527084,
+                  "correctAdjusted": false,
+                  "correctUnadjusted": true,
+                  "observed": 82.40122695739187,
+                  "predicted": -128.36236323053626,
+                  "unadjustedError": 83.37902559531652
+                },
+                "filter002": {
+                  "adjustedError": 220.63319763619882,
+                  "baseline": 613.2596945709995,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 42.53877828851459,
+                  "predicted": 263.1719759247134,
+                  "unadjustedError": 570.720916282485
+                },
+                "qe002": {
+                  "adjustedError": 431.3967875596033,
+                  "baseline": -50.85561872964263,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": false,
+                  "observed": 436.48627236324177,
+                  "predicted": 5.08948480363847,
+                  "unadjustedError": 487.3418910928844
+                }
+              },
+              "vectorError": 8.90405000471742,
+              "zeroVectorError": 17.523097969422995
+            }
+          },
+          "trainingVisits": [
+            [
+              "GRW70/UVIS2",
+              "ibbsb0"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsc0"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsd5"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbse1"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsj5"
+            ]
+          ],
+          "transferredVectorMmag": [
+            4.074479199172824,
+            -10.856965201201358
+          ]
+        }
+      ],
+      "summary": {
+        "byVariant": {
+          "both002": {
+            "correctAdjusted": 5,
+            "correctUnadjusted": 6,
+            "meanAdjustedError": 105.1083311898313,
+            "meanUnadjustedError": 259.0153508624797
+          },
+          "filter002": {
+            "correctAdjusted": 6,
+            "correctUnadjusted": 6,
+            "meanAdjustedError": 212.61982641056116,
+            "meanUnadjustedError": 386.8599182523148
+          },
+          "qe002": {
+            "correctAdjusted": 6,
+            "correctUnadjusted": 4,
+            "meanAdjustedError": 258.0194325798285,
+            "meanUnadjustedError": 220.0655478814973
+          }
+        },
+        "heldOutVisits": 6,
+        "vectorMeanError": 7.229455848590132,
+        "zeroVectorMeanError": 12.95201775645278
+      }
+    },
+    "GRW70_UVIS1_to_UVIS2": {
+      "folds": [
+        {
+          "results": {
+            "ibbsb0": {
+              "observedVector": [
+                6.856066157918878,
+                -6.305537203650729
+              ],
+              "predictions": {
+                "both002": {
+                  "adjustedError": 340.42357433152415,
+                  "baseline": 1174.4935555269246,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 798.1209923665572,
+                  "predicted": 1138.5445666980813,
+                  "unadjustedError": 376.37256316036746
+                },
+                "filter002": {
+                  "adjustedError": 144.9351837196342,
+                  "baseline": 733.3345273251934,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 534.8709767056633,
+                  "predicted": 679.8061604252975,
+                  "unadjustedError": 198.4635506195301
+                },
+                "qe002": {
+                  "adjustedError": 195.48838995526592,
+                  "baseline": 837.7828496172658,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 659.8738378198801,
+                  "predicted": 855.362227775146,
+                  "unadjustedError": 177.9090117973857
+                }
+              },
+              "vectorError": 7.935414557790872,
+              "zeroVectorError": 9.31479696978866
+            },
+            "ibbsc0": {
+              "observedVector": [
+                2.7965453049349813,
+                -13.804844114397154
+              ],
+              "predictions": {
+                "both002": {
+                  "adjustedError": 228.90771900092125,
+                  "baseline": 786.8676007034409,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 522.0108928742878,
+                  "predicted": 750.9186118752091,
+                  "unadjustedError": 264.85670782915304
+                },
+                "filter002": {
+                  "adjustedError": 394.19662946810524,
+                  "baseline": 917.5631968220226,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 469.83820045402194,
+                  "predicted": 864.0348299221272,
+                  "unadjustedError": 447.7249963680007
+                },
+                "qe002": {
+                  "adjustedError": 165.28891104448337,
+                  "baseline": 265.92822588714716,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 448.796515090123,
+                  "predicted": 283.50760404563965,
+                  "unadjustedError": 182.86828920297586
+                }
+              },
+              "vectorError": 12.380138139106464,
+              "zeroVectorError": 14.085254227927859
+            },
+            "ibbsd5": {
+              "observedVector": [
+                2.403200089734338,
+                -20.712043495783245
+              ],
+              "predictions": {
+                "both002": {
+                  "adjustedError": 279.362314922034,
+                  "baseline": 637.0161604839064,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 321.70485673425094,
+                  "predicted": 601.0671716562849,
+                  "unadjustedError": 315.3113037496555
+                },
+                "filter002": {
+                  "adjustedError": 620.1550412329694,
+                  "baseline": 1088.105617445297,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 414.422209312433,
+                  "predicted": 1034.5772505454024,
+                  "unadjustedError": 673.683408132864
+                },
+                "qe002": {
+                  "adjustedError": 340.7927270791139,
+                  "baseline": -54.465634771544615,
+                  "correctAdjusted": false,
+                  "correctUnadjusted": false,
+                  "observed": 303.9064704666714,
+                  "predicted": -36.886256612442466,
+                  "unadjustedError": 358.372105238216
+                }
+              },
+              "vectorError": 19.160663724756013,
+              "zeroVectorError": 20.850997972339744
+            },
+            "ibbse1": {
+              "observedVector": [
+                5.820186889747574,
+                -7.651635956180625
+              ],
+              "predictions": {
+                "both002": {
+                  "adjustedError": 306.34266794746907,
+                  "baseline": 1303.5913240575096,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 961.299667285041,
+                  "predicted": 1267.64233523251,
+                  "unadjustedError": 342.2916567724686
+                },
+                "filter002": {
+                  "adjustedError": 190.00936136844598,
+                  "baseline": 865.0862600893623,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 621.5485318210218,
+                  "predicted": 811.5578931894678,
+                  "unadjustedError": 243.53772826834052
+                },
+                "qe002": {
+                  "adjustedError": 116.33330596087217,
+                  "baseline": 835.1288851141186,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 736.3749573149707,
+                  "predicted": 852.7082632758429,
+                  "unadjustedError": 98.75392779914785
+                }
+              },
+              "vectorError": 8.06603834825965,
+              "zeroVectorError": 9.61364177809355
+            },
+            "ibbsj5": {
+              "observedVector": [
+                2.4963975535283502,
+                -5.810765235995042
+              ],
+              "predictions": {
+                "both002": {
+                  "adjustedError": 135.93185924509817,
+                  "baseline": -106.37867337257475,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": -278.25952144049165,
+                  "predicted": -142.3276621953935,
+                  "unadjustedError": 171.8808480679169
+                },
+                "filter002": {
+                  "adjustedError": 133.50054294277402,
+                  "baseline": 557.1062643161131,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 370.0773544734444,
+                  "predicted": 503.57789741621843,
+                  "unadjustedError": 187.02890984266867
+                },
+                "qe002": {
+                  "adjustedError": 2.4313160055302205,
+                  "baseline": -266.8611139485631,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": -251.71305179018904,
+                  "predicted": -249.28173578465882,
+                  "unadjustedError": 15.148062158374074
+                }
+              },
+              "vectorError": 4.643697004971275,
+              "zeroVectorError": 6.324317621143869
+            },
+            "ibbsz1": {
+              "observedVector": [
+                -1.9490205498031692,
+                -17.414369966853272
+              ],
+              "predictions": {
+                "both002": {
+                  "adjustedError": 47.43003678465057,
+                  "baseline": 165.7802525527084,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 82.40122695739187,
+                  "predicted": 129.83126374204244,
+                  "unadjustedError": 83.37902559531652
+                },
+                "filter002": {
+                  "adjustedError": 517.1925493825893,
+                  "baseline": 613.2596945709995,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 42.53877828851459,
+                  "predicted": 559.7313276711038,
+                  "unadjustedError": 570.720916282485
+                },
+                "qe002": {
+                  "adjustedError": 469.76251291682553,
+                  "baseline": -50.85561872964263,
+                  "correctAdjusted": false,
+                  "correctUnadjusted": false,
+                  "observed": 436.48627236324177,
+                  "predicted": -33.276240553583776,
+                  "unadjustedError": 487.3418910928844
+                }
+              },
+              "vectorError": 15.938961358246631,
+              "zeroVectorError": 17.523097969422995
+            }
+          },
+          "trainingVisits": [
+            [
+              "GRW70/UVIS1",
+              "ibbsc5"
+            ],
+            [
+              "GRW70/UVIS1",
+              "ibbsy1"
+            ]
+          ],
+          "transferredVectorMmag": [
+            0.42724793229536306,
+            -1.6535375877984002
+          ]
+        }
+      ],
+      "summary": {
+        "byVariant": {
+          "both002": {
+            "correctAdjusted": 6,
+            "correctUnadjusted": 6,
+            "meanAdjustedError": 223.0663620386162,
+            "meanUnadjustedError": 259.0153508624797
+          },
+          "filter002": {
+            "correctAdjusted": 6,
+            "correctUnadjusted": 6,
+            "meanAdjustedError": 333.3315513524197,
+            "meanUnadjustedError": 386.8599182523148
+          },
+          "qe002": {
+            "correctAdjusted": 4,
+            "correctUnadjusted": 4,
+            "meanAdjustedError": 215.01619382701517,
+            "meanUnadjustedError": 220.0655478814973
+          }
+        },
+        "heldOutVisits": 6,
+        "vectorMeanError": 11.354152188855151,
+        "zeroVectorMeanError": 12.95201775645278
+      }
+    },
+    "GRW70_UVIS2_to_UVIS1": {
+      "folds": [
+        {
+          "results": {
+            "ibbsc5": {
+              "observedVector": [
+                2.7005351028696225,
+                0.9293694292504249
+              ],
+              "predictions": {
+                "both002": {
+                  "adjustedError": 142.61873125774878,
+                  "baseline": 1427.7525061771018,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 1312.888063585622,
+                  "predicted": 1170.2693323278731,
+                  "unadjustedError": 114.86444259147993
+                },
+                "filter002": {
+                  "adjustedError": 420.12958612238515,
+                  "baseline": 673.0074789169796,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 706.2771467629257,
+                  "predicted": 286.1475606405405,
+                  "unadjustedError": 33.26966784594606
+                },
+                "qe002": {
+                  "adjustedError": 277.5108552945394,
+                  "baseline": 1153.9860456578467,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 1005.8519354016003,
+                  "predicted": 1283.3627906961397,
+                  "unadjustedError": 148.13411025624646
+                }
+              },
+              "vectorError": 12.884549873984378,
+              "zeroVectorError": 2.855979232742476
+            },
+            "ibbsy1": {
+              "observedVector": [
+                -1.8460392382788964,
+                -4.236444604847225
+              ],
+              "predictions": {
+                "both002": {
+                  "adjustedError": 300.87313902479974,
+                  "baseline": -193.58438552706755,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": -150.19442031657746,
+                  "predicted": -451.0675593413772,
+                  "unadjustedError": 43.38996521049009
+                },
+                "filter002": {
+                  "adjustedError": 246.53351662393064,
+                  "baseline": 346.4472432422849,
+                  "correctAdjusted": false,
+                  "correctUnadjusted": true,
+                  "observed": 206.1208415897701,
+                  "predicted": -40.41267503416054,
+                  "unadjustedError": 140.32640165251482
+                },
+                "qe002": {
+                  "adjustedError": 54.33962177809556,
+                  "baseline": -140.79060740072225,
+                  "correctAdjusted": false,
+                  "correctUnadjusted": false,
+                  "observed": 42.92575945058448,
+                  "predicted": -11.413862327511083,
+                  "unadjustedError": 183.71636685130673
+                }
+              },
+              "vectorError": 9.14712211207994,
+              "zeroVectorError": 4.621182073799353
+            }
+          },
+          "trainingVisits": [
+            [
+              "GRW70/UVIS2",
+              "ibbsb0"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsc0"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsd5"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbse1"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsj5"
+            ],
+            [
+              "GRW70/UVIS2",
+              "ibbsz1"
+            ]
+          ],
+          "transferredVectorMmag": [
+            3.070562574343492,
+            -11.949865995476678
+          ]
+        }
+      ],
+      "summary": {
+        "byVariant": {
+          "both002": {
+            "correctAdjusted": 2,
+            "correctUnadjusted": 2,
+            "meanAdjustedError": 221.74593514127426,
+            "meanUnadjustedError": 79.12720390098501
+          },
+          "filter002": {
+            "correctAdjusted": 1,
+            "correctUnadjusted": 2,
+            "meanAdjustedError": 333.3315513731579,
+            "meanUnadjustedError": 86.79803474923044
+          },
+          "qe002": {
+            "correctAdjusted": 1,
+            "correctUnadjusted": 1,
+            "meanAdjustedError": 165.92523853631747,
+            "meanUnadjustedError": 165.92523855377658
+          }
+        },
+        "heldOutVisits": 2,
+        "vectorMeanError": 11.015835993032159,
+        "zeroVectorMeanError": 3.7385806532709145
+      }
+    },
+    "GRW70_to_GD153_UVIS1": {
+      "folds": [
+        {
+          "results": {
+            "iaah12": {
+              "observedVector": [
+                0.22553237689599404,
+                -0.2373231896496688
+              ],
+              "predictions": {
+                "both002": {
+                  "adjustedError": 21.72907882343611,
+                  "baseline": 511.48349772093013,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 499.10395275312754,
+                  "predicted": 477.37487392969143,
+                  "unadjustedError": 12.379544967802588
+                },
+                "filter002": {
+                  "adjustedError": 46.02353888307175,
+                  "baseline": 350.7561492417248,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 343.2513211159127,
+                  "predicted": 297.2277822328409,
+                  "unadjustedError": 7.504828125812139
+                },
+                "qe002": {
+                  "adjustedError": 24.294460120277563,
+                  "baseline": 574.5485522770599,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 569.6738354599622,
+                  "predicted": 593.9682955802398,
+                  "unadjustedError": 4.874716817097692
+                }
+              },
+              "vectorError": 1.4305077374183788,
+              "zeroVectorError": 0.3273944858635365
+            },
+            "iaah14": {
+              "observedVector": [
+                0.5268837770150174,
+                -7.546211917797795
+              ],
+              "predictions": {
+                "both002": {
+                  "adjustedError": 56.7002830083341,
+                  "baseline": 127.37328834545264,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 36.56438154641965,
+                  "predicted": 93.26466455475375,
+                  "unadjustedError": 90.80890679903298
+                },
+                "filter002": {
+                  "adjustedError": 192.29855232184056,
+                  "baseline": 435.12931085879035,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 189.30239152806533,
+                  "predicted": 381.6009438499059,
+                  "unadjustedError": 245.82691933072502
+                },
+                "qe002": {
+                  "adjustedError": 135.59826950899182,
+                  "baseline": 106.06518190008367,
+                  "correctAdjusted": true,
+                  "correctUnadjusted": true,
+                  "observed": 261.0831947127943,
+                  "predicted": 125.48492520380248,
+                  "unadjustedError": 155.01801281271062
+                }
+              },
+              "vectorError": 5.893516612429867,
+              "zeroVectorError": 7.564583321161522
+            }
+          },
+          "trainingVisits": [
+            [
+              "GRW70/UVIS1",
+              "ibbsc5"
+            ],
+            [
+              "GRW70/UVIS1",
+              "ibbsy1"
+            ]
+          ],
+          "transferredVectorMmag": [
+            0.42724793229536306,
+            -1.6535375877984002
+          ]
+        }
+      ],
+      "summary": {
+        "byVariant": {
+          "both002": {
+            "correctAdjusted": 2,
+            "correctUnadjusted": 2,
+            "meanAdjustedError": 39.214680915885104,
+            "meanUnadjustedError": 51.594225883417785
+          },
+          "filter002": {
+            "correctAdjusted": 2,
+            "correctUnadjusted": 2,
+            "meanAdjustedError": 119.16104560245616,
+            "meanUnadjustedError": 126.66587372826858
+          },
+          "qe002": {
+            "correctAdjusted": 2,
+            "correctUnadjusted": 2,
+            "meanAdjustedError": 79.94636481463469,
+            "meanUnadjustedError": 79.94636481490416
+          }
+        },
+        "heldOutVisits": 2,
+        "vectorMeanError": 3.662012174924123,
+        "zeroVectorMeanError": 3.9459889035125295
+      }
+    }
+  },
+  "schema": "BKL046_WFC3_HELD_OUT_APERTURE_PROJECTION_V1",
+  "scientificClosures": 0
+}
