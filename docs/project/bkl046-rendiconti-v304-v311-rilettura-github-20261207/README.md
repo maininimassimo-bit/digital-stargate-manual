@@ -1,0 +1,7 @@
+# BKL-046 · Ripristino GitHub dei rendiconti v304–v311
+
+La PR #586 risulta integrata su main. Il ramo di lavoro corrente è quello della PR #627, aperta in bozza. Una ricostruzione da zero ha riletto e verificato da GitHub 76 oggetti Git complessivi, con controlli di dimensione, identità del blob e SHA-256. I costruttori fissati hanno riprodotto byte per byte tutti i 16 documenti delle otto versioni, usando l'uscita appena ricostruita come genitore della versione successiva. Le due letture hanno prodotto lo stesso rapporto. [PR #586](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/586) · [PR #627](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/627)
+
+Per ripetere, eseguire rileggi.py con Python 3.12 e GitHub CLI, passando una directory di lavoro in cui creare file temporanei. Gli input di questi rendiconti provengono dai commit fissati nel verificatore.
+
+La capsula storica v571, che contiene la conoscenza integrale v1.146, è stata riletta separatamente. La nuova ricostruzione combina 22 membri diretti da GitHub con 10 flussi compressi e le strutture ZIP del supplemento locale. Produce i medesimi 35.754.463 byte e la stessa impronta della capsula originale. Il supplemento resta necessario e la lettura della capsula interamente da GitHub resta aperta. Il publisher storico è rimasto fermo. [Ripristino storico verificato](../bkl046-v571-ripristino-contenitore-esatto-20261207/README.md)
