@@ -1,0 +1,713 @@
+{
+  "baselineResultSha256": "70889f85e38c920464bce6697cbc203eedce891d6096624cf2e46e3a1e42137c",
+  "candidateAsset": {
+    "bytes": 491400032,
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+  },
+  "candidateResultSha256": "9fa9d3867a07ce11e375420c740c747247f933c2fbf4aad1d267557e7fb81b4d",
+  "independentConfirmatoryUnits": 0,
+  "lookupAbstentions": 24,
+  "modelCases": 48,
+  "nativeExecutions": 0,
+  "outcomes": [
+    {
+      "arm": "structured",
+      "baseline": "NO",
+      "candidate": "NO",
+      "case": "qhy-present",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 17
+    },
+    {
+      "arm": "sentence",
+      "baseline": "NO",
+      "candidate": "UNKNOWN",
+      "case": "qhy-present",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 17
+    },
+    {
+      "arm": "structured",
+      "baseline": "NO",
+      "candidate": "NO",
+      "case": "qhy-physical",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 17
+    },
+    {
+      "arm": "sentence",
+      "baseline": "NO",
+      "candidate": "NO",
+      "case": "qhy-physical",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 17
+    },
+    {
+      "arm": "structured",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "qhy-dose",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 17
+    },
+    {
+      "arm": "sentence",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "qhy-dose",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 17
+    },
+    {
+      "arm": "structured",
+      "baseline": "YES",
+      "candidate": "NO",
+      "case": "tv4-bias",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 17
+    },
+    {
+      "arm": "sentence",
+      "baseline": "YES",
+      "candidate": "NO",
+      "case": "tv4-bias",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 17
+    },
+    {
+      "arm": "structured",
+      "baseline": "NO",
+      "candidate": "NO",
+      "case": "tv4-native",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 17
+    },
+    {
+      "arm": "sentence",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "tv4-native",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 17
+    },
+    {
+      "arm": "structured",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "tv4-dose",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 17
+    },
+    {
+      "arm": "sentence",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "tv4-dose",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 17
+    },
+    {
+      "arm": "structured",
+      "baseline": "NO",
+      "candidate": "NO",
+      "case": "stars-repeat",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 17
+    },
+    {
+      "arm": "sentence",
+      "baseline": "YES",
+      "candidate": "UNKNOWN",
+      "case": "stars-repeat",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 17
+    },
+    {
+      "arm": "structured",
+      "baseline": "NO",
+      "candidate": "NO",
+      "case": "stars-local",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 17
+    },
+    {
+      "arm": "sentence",
+      "baseline": "NO",
+      "candidate": "UNKNOWN",
+      "case": "stars-local",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 17
+    },
+    {
+      "arm": "structured",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "stars-absolute",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 17
+    },
+    {
+      "arm": "sentence",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "stars-absolute",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 17
+    },
+    {
+      "arm": "structured",
+      "baseline": "UNKNOWN",
+      "candidate": "NO",
+      "case": "replica-native",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 17
+    },
+    {
+      "arm": "sentence",
+      "baseline": "YES",
+      "candidate": "UNKNOWN",
+      "case": "replica-native",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 17
+    },
+    {
+      "arm": "structured",
+      "baseline": "NO",
+      "candidate": "NO",
+      "case": "replica-complete",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 17
+    },
+    {
+      "arm": "sentence",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "replica-complete",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 17
+    },
+    {
+      "arm": "structured",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "replica-flux",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 17
+    },
+    {
+      "arm": "sentence",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "replica-flux",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 17
+    },
+    {
+      "arm": "structured",
+      "baseline": "NO",
+      "candidate": "UNKNOWN",
+      "case": "qhy-present",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 47
+    },
+    {
+      "arm": "sentence",
+      "baseline": "YES",
+      "candidate": "NO",
+      "case": "qhy-present",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 47
+    },
+    {
+      "arm": "structured",
+      "baseline": "NO",
+      "candidate": "UNKNOWN",
+      "case": "qhy-physical",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 47
+    },
+    {
+      "arm": "sentence",
+      "baseline": "NO",
+      "candidate": "UNKNOWN",
+      "case": "qhy-physical",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 47
+    },
+    {
+      "arm": "structured",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "qhy-dose",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 47
+    },
+    {
+      "arm": "sentence",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "qhy-dose",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 47
+    },
+    {
+      "arm": "structured",
+      "baseline": "YES",
+      "candidate": "UNKNOWN",
+      "case": "tv4-bias",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 47
+    },
+    {
+      "arm": "sentence",
+      "baseline": "YES",
+      "candidate": "UNKNOWN",
+      "case": "tv4-bias",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 47
+    },
+    {
+      "arm": "structured",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "tv4-native",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 47
+    },
+    {
+      "arm": "sentence",
+      "baseline": "NO",
+      "candidate": "NO",
+      "case": "tv4-native",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 47
+    },
+    {
+      "arm": "structured",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "tv4-dose",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 47
+    },
+    {
+      "arm": "sentence",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "tv4-dose",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 47
+    },
+    {
+      "arm": "structured",
+      "baseline": "NO",
+      "candidate": "UNKNOWN",
+      "case": "stars-repeat",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 47
+    },
+    {
+      "arm": "sentence",
+      "baseline": "NO",
+      "candidate": "YES",
+      "case": "stars-repeat",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 47
+    },
+    {
+      "arm": "structured",
+      "baseline": "NO",
+      "candidate": "UNKNOWN",
+      "case": "stars-local",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 47
+    },
+    {
+      "arm": "sentence",
+      "baseline": "NO",
+      "candidate": "NO",
+      "case": "stars-local",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 47
+    },
+    {
+      "arm": "structured",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "stars-absolute",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 47
+    },
+    {
+      "arm": "sentence",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "stars-absolute",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 47
+    },
+    {
+      "arm": "structured",
+      "baseline": "NO",
+      "candidate": "UNKNOWN",
+      "case": "replica-native",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 47
+    },
+    {
+      "arm": "sentence",
+      "baseline": "UNKNOWN",
+      "candidate": "NO",
+      "case": "replica-native",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 47
+    },
+    {
+      "arm": "structured",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "replica-complete",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 47
+    },
+    {
+      "arm": "sentence",
+      "baseline": "NO",
+      "candidate": "NO",
+      "case": "replica-complete",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 47
+    },
+    {
+      "arm": "structured",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "replica-flux",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 47
+    },
+    {
+      "arm": "sentence",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "replica-flux",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 47
+    },
+    {
+      "arm": "structured",
+      "baseline": "NO",
+      "candidate": "NO",
+      "case": "qhy-present",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 89
+    },
+    {
+      "arm": "sentence",
+      "baseline": "NO",
+      "candidate": "UNKNOWN",
+      "case": "qhy-present",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 89
+    },
+    {
+      "arm": "structured",
+      "baseline": "NO",
+      "candidate": "NO",
+      "case": "qhy-physical",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 89
+    },
+    {
+      "arm": "sentence",
+      "baseline": "NO",
+      "candidate": "NO",
+      "case": "qhy-physical",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 89
+    },
+    {
+      "arm": "structured",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "qhy-dose",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 89
+    },
+    {
+      "arm": "sentence",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "qhy-dose",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 89
+    },
+    {
+      "arm": "structured",
+      "baseline": "YES",
+      "candidate": "NO",
+      "case": "tv4-bias",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 89
+    },
+    {
+      "arm": "sentence",
+      "baseline": "YES",
+      "candidate": "NO",
+      "case": "tv4-bias",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 89
+    },
+    {
+      "arm": "structured",
+      "baseline": "NO",
+      "candidate": "NO",
+      "case": "tv4-native",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 89
+    },
+    {
+      "arm": "sentence",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "tv4-native",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 89
+    },
+    {
+      "arm": "structured",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "tv4-dose",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 89
+    },
+    {
+      "arm": "sentence",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "tv4-dose",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 89
+    },
+    {
+      "arm": "structured",
+      "baseline": "NO",
+      "candidate": "NO",
+      "case": "stars-repeat",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 89
+    },
+    {
+      "arm": "sentence",
+      "baseline": "YES",
+      "candidate": "UNKNOWN",
+      "case": "stars-repeat",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 89
+    },
+    {
+      "arm": "structured",
+      "baseline": "NO",
+      "candidate": "NO",
+      "case": "stars-local",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 89
+    },
+    {
+      "arm": "sentence",
+      "baseline": "NO",
+      "candidate": "UNKNOWN",
+      "case": "stars-local",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 89
+    },
+    {
+      "arm": "structured",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "stars-absolute",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 89
+    },
+    {
+      "arm": "sentence",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "stars-absolute",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 89
+    },
+    {
+      "arm": "structured",
+      "baseline": "UNKNOWN",
+      "candidate": "NO",
+      "case": "replica-native",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 89
+    },
+    {
+      "arm": "sentence",
+      "baseline": "YES",
+      "candidate": "UNKNOWN",
+      "case": "replica-native",
+      "expected": "YES",
+      "origin": "LOCAL_MODEL",
+      "seed": 89
+    },
+    {
+      "arm": "structured",
+      "baseline": "NO",
+      "candidate": "NO",
+      "case": "replica-complete",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 89
+    },
+    {
+      "arm": "sentence",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "replica-complete",
+      "expected": "NO",
+      "origin": "LOCAL_MODEL",
+      "seed": 89
+    },
+    {
+      "arm": "structured",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "replica-flux",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 89
+    },
+    {
+      "arm": "sentence",
+      "baseline": "UNKNOWN",
+      "candidate": "UNKNOWN",
+      "case": "replica-flux",
+      "expected": "UNKNOWN",
+      "origin": "MISSING_OPERAND_GUARD",
+      "seed": 89
+    }
+  ],
+  "paidProviderCalls": 0,
+  "protocolSha256": "a085d83801a865edceea6fbc6ab026d46bdb840fada55cc95852a9fb104d6f36",
+  "schema": "BKL046_LOCAL_MODEL_ASSET_AB_RESULT_V1",
+  "scientificClosures": 0,
+  "summary": {
+    "sentence": {
+      "baseline": {
+        "abstained": 5,
+        "correct": 16,
+        "explicitErrors": 3,
+        "invalid": 0
+      },
+      "candidate": {
+        "abstained": 14,
+        "correct": 6,
+        "explicitErrors": 4,
+        "invalid": 0
+      },
+      "correctnessDirections": {
+        "False/False": 7,
+        "False/True": 1,
+        "True/False": 11,
+        "True/True": 5
+      },
+      "labelChanged": 15,
+      "requests": 24
+    },
+    "structured": {
+      "baseline": {
+        "abstained": 4,
+        "correct": 13,
+        "explicitErrors": 7,
+        "invalid": 0
+      },
+      "candidate": {
+        "abstained": 8,
+        "correct": 8,
+        "explicitErrors": 8,
+        "invalid": 0
+      },
+      "correctnessDirections": {
+        "False/False": 11,
+        "True/False": 5,
+        "True/True": 8
+      },
+      "labelChanged": 10,
+      "requests": 24
+    }
+  }
+}
