@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_ASI2600MC_LOCAL_PEDESTAL_TRANSFER_PROTOCOL_V1",
+  "jointCodeSha256": "c0c648d94ae999a94a210bdf0bbbde0d9eeaf6e333c0704cc97231ee57a9bca3",
+  "jointPolicySha256": "4fa3348d1b9280750d71a7969f1b2d78986097143bf943c1457f5b6ee0ffd9c0",
+  "jointReceiptSha256": "e7e3bc6758a7f6a6ea919b1b8e64ade76492dea8856fdf35471882a4f6227b1f",
+  "nativeBlocks": [21,21],
+  "gapBlocksPerAxis": 1,
+  "models": ["otherTilesOnly","localMedian","localPlane"],
+  "frozenVarianceModel": "linearPerParity",
+  "nominalZCut": 1.959963984540054,
+  "method": "Start from the background predicted on other tiles and the signal-dependent noise scale frozen in the prior experiment. In each of four distinct axis-direction folds, use a whole half of the 21-by-21 disjoint aperture lattice to fit a median or affine residual background. Skip the central strip. Compare the same held sums with both local estimators and the unchanged other-tile estimate, using the same fixed variance. Do not fit on the evaluated half. Report whole-exposure-pair variation, as folds, parities, phases and tiles reuse acquisitions. One lamp setting and one session; no scientific closure."
+}
