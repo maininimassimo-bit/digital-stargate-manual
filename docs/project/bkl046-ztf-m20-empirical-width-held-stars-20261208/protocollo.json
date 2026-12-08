@@ -1,0 +1,21 @@
+{
+  "schema": "BKL046_ZTF_M20_EMPIRICAL_WIDTH_HELD_STAR_PROTOCOL_V1",
+  "historicalDriverSha256": "95e6341d7c987c78a8a6a1b236aeca457c03039b1ae059da041f25940b281c29",
+  "historicalReportSha256": "2770245ec6b408766547de020655a5f32bf354fca37e9cd379766c04d9cb625a",
+  "widthFactors": [
+    0.9,
+    0.95,
+    1.0,
+    1.05,
+    1.1
+  ],
+  "selection": "Minimize median normalized residual energy on spatial half of the 30 original matched isolated stars in each exposure. Tie-break by closeness to unit scale then lower factor.",
+  "validation": "Evaluate on opposite spatial half. Repeat on RA and Dec, each direction. Compare only stars eligible for every width candidate in every exposure within a comparison.",
+  "eligibility": "Keep the original pixel mask, fixed catalog position and 90 percent PSF mass floor in the 9 by 9 support. Record all rejections and enforce a minimum of five training and five held sources per fold.",
+  "endpoints": [
+    "held normalized stamp loss",
+    "held paired-exposure median absolute magnitude difference",
+    "held paired-exposure P90 magnitude difference after removing the median offset"
+  ],
+  "scope": "Empirical center PSF width resampling on isolated archival stars. Finite comparison on the same exposures as the blend stress test. No direct calibration of crowded-scene PSFs or native operator validation."
+}
