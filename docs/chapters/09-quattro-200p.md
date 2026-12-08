@@ -1,7 +1,7 @@
 # Capitolo 9 – Sistema ottico Sky-Watcher Quattro 200P
 
 **Codice documento:** DSG-TM-001-09  
-**Revisione:** 0.4 Draft consolidato  
+**Revisione:** 0.5 Draft consolidato  
 **Sistema:** Ottica Newton a largo campo
 
 ## 9.1 Scopo
@@ -246,3 +246,5 @@ L’ESATTO gestisce la messa a fuoco automatica. Devono essere documentati:
 Setup confermato Quattro 200P con correttore/riduttore 0,95×, focale 760 mm, ESATTO ed Evoguide separato. Nel profilo Skywatcher Copy: iperbole pesata simmetrica, passo 5000, offset iniziale 3, un frame/punto, guida non sospesa. AF LPRO/UHC 5 s e Extreme 10 s iniziali prudenziali, bin 1×1, gain/offset espliciti 910/99 uguali ai precedenti valori camera. Nessun offset differenziale o backlash inventato. ASTAP/D80 downsample 2.
 
 Lo storico di 60 curve appartiene al TEST ALPHA12, non al Copy: la scelta è trasferita al setup corrispondente e richiede collaudo sul cielo. TEST non riceve modifiche autofocus in questo intervento. [Metodo, parametri, indicazioni PrimaLuceLab e rollback](../operations/nina-autofocus-platesolver-2026-12-08.md). Nessun movimento o collegamento driver modificato.
+
+Assestamento AF aggiornato da 3 a **1 s** sul solo Copy, con nuovo backup preventivo e readback PASS; esposizioni invariate e TEST preservato. Collaudo sul cielo da effettuare.

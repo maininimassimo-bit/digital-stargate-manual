@@ -1,7 +1,7 @@
 # Capitolo 8 – Sistema ottico Celestron C8 XLT
 
 **Codice documento:** DSG-TM-001-08  
-**Revisione:** 0.4 Draft consolidato  
+**Revisione:** 0.5 Draft consolidato  
 **Sistema:** Ottica ad alta focale
 
 ## 8.1 Scopo
@@ -249,3 +249,5 @@ Aprire la copertura con anticipo sufficiente quando le condizioni lo consentono 
 Confermato Pegasus sullo specchio primario e guida OAG. Profilo C8: iperbole pesata asimmetrica, passo 200, offset iniziale 4, un frame/punto e pausa guida; backlash e verso fisico restano da misurare. Tempi AF 6 s L-Pro/L, 10 s RGB, 15 s Hα/SII/OIII, bin 2×2 e gain/offset espliciti 15/132. Offset fra filtri non calibrati disabilitati. ASTAP/D80 con downsample 1, due tentativi e intervallo 1 minuto; focale salvata 1260 mm conservata.
 
 Configurazione salvata con backup/readback; nessuna acquisizione o prova meccanica eseguita. [Dossier operativo e limiti della taratura storica](../operations/nina-autofocus-platesolver-2026-12-08.md). Le istruzioni fisiche di questo capitolo non sono autorizzate dalla sola pubblicazione del dossier.
+
+Assestamento AF aggiornato da 3 a **2 s** sul solo C8, con nuovo backup preventivo e readback PASS; esposizioni invariate. Collaudo sul cielo da effettuare.

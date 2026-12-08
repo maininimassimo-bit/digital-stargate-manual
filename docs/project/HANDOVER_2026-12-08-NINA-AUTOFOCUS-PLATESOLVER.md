@@ -2,7 +2,7 @@
 
 | Campo | Valore |
 |---|---|
-| Versione | 1.0 |
+| Versione | 1.1 |
 | Stato | Analisi offline e configurazione salvata; collaudo fisico aperto |
 | Branch previsto | docs/nina-autofocus-platesolver-20261208 |
 
@@ -12,6 +12,7 @@ L’Owner richiede calibrazione dallo storico C8/Quattro, attenzione alla veloci
 
 - Analizzati 103 report C8 e 60 TEST Quattro; nessun report Copy. Confronto tre modelli su 98+58 curve con almeno sette punti validi.
 - Iperbole pesata asimmetrica conservata C8; simmetrica scelta Copy. Passo 200/5000, offset iniziale 4/3, un frame/punto e guardie esistenti conservati.
+- Aggiornamento successivo autorizzato: assestamento C8 3→2 s, Copy 3→1 s; nuovo backup privato su J: `backup-before-settle.zip` CRC PASS, rilettura dei 17 file PASS (due conformi ai preparati, altri 15 byte-identici). Nessun caricamento/runtime o comando hardware; collaudo sul cielo ancora da effettuare. Rollback della sola riduzione dal distinto backup pre-assestamento.
 - Tempi AF espliciti: C8 6 s L-Pro/L, 10 s RGB, 15 s Hα/SII/OIII; Copy 5 s LPRO/UHC, 10 s Extreme.
 - Gain/offset AF 15/132 e 910/99: gli stessi valori camera precedenti, resi espliciti; nessuna variazione delle LIGHT.
 - Offset fra filtri C8 disabilitati perché nulli/non calibrati. Nessun backlash o compensazione termica inventati.

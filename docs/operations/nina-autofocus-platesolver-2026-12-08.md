@@ -3,7 +3,7 @@
 | Campo | Valore |
 |---|---|
 | Identificativo | DSG-OPS-NINA-20261208 |
-| Versione | 1.0 |
+| Versione | 1.1 |
 | Data | 08/12/2026, Europe/Rome |
 | Stato | Analisi storica e configurazioni salvate; collaudo autofocus sul cielo non eseguito |
 | Ambito | Celestron C8 + Riduttore; Skywatcher 4-200P + Evoguide Copy |
@@ -82,7 +82,7 @@ Nel bootstrap per data civile l’intervallo diagnostico 95% della mediana log(e
 | Passo AF | 200, conservato | 5000, conservato |
 | Offset iniziale | 4, conservato | 3, conservato |
 | Frame per punto | 1 | 1 |
-| Attesa dopo movimento | 3 s | 3 s |
+| Attesa dopo movimento | 2 s | 1 s |
 | Tentativi totali AF | 2 | 2 |
 | Timeout AF | 600 s | 600 s |
 | Soglia R² | 0,85, conservata | 0,85, conservata |
@@ -122,7 +122,7 @@ T ≈ (N + 2) × esposizione_AF
   + tempi di lettura, movimento e calcolo
 ```
 
-Con 11 punti C8: quota esposizioni+settle circa 111 s a 6 s, 163 s a 10 s, 228 s a 15 s. Con sette punti Quattro: circa 66 s a 5 s, 111 s a 10 s. Le due esposizioni aggiuntive sono una stima del controllo iniziale/finale; estensioni della curva, driver e retry aumentano la durata reale. Non sono tempi misurati con la nuova configurazione.
+Con 11 punti C8 e assestamento 2 s: quota esposizioni+settle circa 100 s a 6 s, 152 s a 10 s, 217 s a 15 s. Con sette punti Quattro e assestamento 1 s: circa 52 s a 5 s, 97 s a 10 s. Il numero di punti è un’ipotesi di pianificazione, non un vincolo fisso della routine; il risparmio teorico rispetto a 3 s è rispettivamente 11 s e 14 s in questi esempi. Le due esposizioni aggiuntive sono una stima del controllo iniziale/finale; estensioni della curva, driver e retry aumentano la durata reale. Non sono tempi misurati con la nuova configurazione.
 
 Fast Focus, uso di L come riferimento per tutti i filtri e compensazione termica automatica potrebbero ridurre i tempi, ma richiedono prima offset ripetibili, temperatura affidabile e verifica sul cielo. Non si abilita una scorciatoia che trasferisca una posizione non calibrata a un altro filtro.
 
@@ -151,6 +151,18 @@ Il pacchetto portatile è stato verificato localmente per CRC e SHA-256; non si 
 
 Backup privati datati dei 17 file dei profili prima dell’autofocus, successivi alla configurazione ASTAP. Dopo la copia dei soli due profili inattivi: rilettura completa, XML valido, whitelist delle modifiche, confronto byte per byte con i due file preparati e conservazione degli altri 15 file. Nessuna sovrascrittura del TEST attivo.
 
+### Aggiornamento autorizzato dell’assestamento — 8 dicembre 2026
+
+L’Owner ha autorizzato esclusivamente `FocuserSettleTime` da 3 a **2 s sul C8** e da 3 a **1 s sullo Skywatcher Copy**, lasciando invariate le esposizioni e senza azionare la strumentazione.
+
+Prima della modifica è stata acquisita una nuova copia completa dei **17 file** dei profili e creato il backup privato `backup-before-settle.zip`, con controllo CRC superato, conservato su **J:** insieme a Before/Prepared/After, piano delle modifiche, SHA-256 e ricevuta. I percorsi personali e i profili integrali non vengono pubblicati.
+
+Dopo la scrittura dei soli due `.profile` inattivi è stata eseguita una nuova rilettura da EAGLE: **PASS**, due file byte-identici ai preparati, altri **15 byte-identici al backup**; XML valido. Il confronto byte per byte ammette esclusivamente i due valori di assestamento: esposizioni per filtro, gain/offset, modelli, plate solver, sequenze e tutte le altre impostazioni restano invariati. TEST ALPHA12 rimane attivo e invariato.
+
+Non sono stati caricati i profili modificati, riavviata NINA, connessi dispositivi o impartiti comandi hardware. I valori saranno letti al prossimo normale caricamento di C8/Copy. **Il collaudo sul cielo resta da effettuare**: precisione, vibrazioni e risparmio temporale effettivo non sono attestati dalla verifica dei file.
+
+Rollback della sola riduzione: con C8/Copy non attivi, ripristinare soltanto i rispettivi `.profile` dal nuovo backup pre-assestamento e verificare la rilettura. Questo riporta entrambi a 3 s conservando la configurazione AF e ASTAP/D80 precedente; non usare il backup pre-autofocus per annullare soltanto l’assestamento.
+
 I backup e i manifest individuali restano privati: i profili contengono credenziali e dati del sito. Non pubblicare XML integrali, RTSP autenticati, seriali, coordinate o path personali.
 
 Per annullare questo intervento: ripristinare **soltanto C8 e Copy** dal backup immediatamente precedente all’autofocus quando non sono attivi, oppure annullare i campi registrati nel manifest privato; verificare il readback. Questo conserva ASTAP/D80 e il pacchetto A. Per annullare anche ASTAP usare il distinto backup pre-ASTAP, ripristinando percorso vecchio e downsample C8 precedente, con ASTAP chiuso e senza sovrascrivere il profilo attivo.
@@ -159,13 +171,14 @@ Il rollback documentale è il revert della PR; non modifica automaticamente EAGL
 
 ## Residui da verificare sul cielo, fuori da questo intervento
 
-1. Tre autofocus ripetuti per setup e filtro, con stessa configurazione; conservare frame e report per misurare stelle, saturazione, fuoco finale e ripetibilità.
-2. Verificare Extreme a 10 s e C8 narrowband a 15 s ai due estremi della curva; regolare un parametro per volta solo dopo misura.
-3. Misurare backlash/verso fisico Pegasus; scegliere un solo livello di compensazione e limiti sicuri.
-4. Verificare ripresa guida OAG/Evoguide, cambio filtro e post-flip.
-5. Ricostruire offset dei filtri con misure ravvicinate e controllo della deriva termica, prima di introdurre un filtro di riferimento.
-6. Verificare recovery delle sequenze e trigger HFR; le sequenze non sono state modificate.
-7. Il produttore PrimaLuceLab segnala il Device Hub come possibile rimedio a movimenti irregolari con connessione ASCOM diretta: qui non è stata dimostrata quell’anomalia e non si cambia driver o percorso di connessione.
+1. Collaudare sul cielo gli assestamenti 2 s C8/1 s Copy rispetto ai precedenti 3 s, verificando vibrazioni, ripetibilità e HFR finale in condizioni comparabili; nessuna equivalenza di precisione o durata misurata è già dichiarata.
+2. Tre autofocus ripetuti per setup e filtro, con stessa configurazione; conservare frame e report per misurare stelle, saturazione, fuoco finale e ripetibilità.
+3. Verificare Extreme a 10 s e C8 narrowband a 15 s ai due estremi della curva; regolare un parametro per volta solo dopo misura.
+4. Misurare backlash/verso fisico Pegasus; scegliere un solo livello di compensazione e limiti sicuri.
+5. Verificare ripresa guida OAG/Evoguide, cambio filtro e post-flip.
+6. Ricostruire offset dei filtri con misure ravvicinate e controllo della deriva termica, prima di introdurre un filtro di riferimento.
+7. Verificare recovery delle sequenze e trigger HFR; le sequenze non sono state modificate.
+8. Il produttore PrimaLuceLab segnala il Device Hub come possibile rimedio a movimenti irregolari con connessione ASCOM diretta: qui non è stata dimostrata quell’anomalia e non si cambia driver o percorso di connessione.
 
 Nessun collaudo hardware viene sostituito dalle prove sintetiche, dalle curve storiche o dalla rilettura dei file.
 
@@ -188,3 +201,4 @@ Nessun collaudo hardware viene sostituito dalle prove sintetiche, dalle curve st
 | Versione | Data | Modifica |
 |---|---|---|
 | 1.0 | 08/12/2026 | Analisi storica, modelli distinti, configurazione AF per filtro, evidenza plate solver, rollback e limiti |
+| 1.1 | 08/12/2026 | Assestamento C8 2 s/Copy 1 s autorizzato, backup preventivo, readback PASS; esposizioni invariate e collaudo sul cielo aperto |
