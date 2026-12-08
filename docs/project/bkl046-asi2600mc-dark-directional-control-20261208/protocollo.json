@@ -1,0 +1,11 @@
+{
+  "schema": "BKL046_ASI2600MC_DIRECTIONAL_PEDESTAL_DARK_CONTROL_PROTOCOL_V1",
+  "historicalDriverSha256": "4970277d61a9f091245fad43046aa5af7ad5c4a01a2a1c182349cd94f41b568b",
+  "historicalProtocolSha256": "5c662d7a2a8f734c7df385d2eecec8f543cfad28cde72043c92512c9ad861d99",
+  "archivedDarkDetailsSha256": "16c92e44a9d2899247ffad76b091caadd5c08755097c9c46a359ece42734f187",
+  "priorLocalFlatSha256": "2eee84b38f514a9c88bcdde803e61f191937c1a3dce62ef9dab50912d165890e",
+  "nativeBlocks": [21,21],
+  "gapBlocksPerAxis": 1,
+  "nominalZCut": 1.959963984540054,
+  "method": "Apply the flat half-tile pedestal design to the two non-illuminated series and to the flat series. Use the same scale estimator in each: propagate the shared bilinear weights from native variance learned on the six other pairs in the same tile and parity. Derive a common pedestal from the other eight tiles of the tested pair. Estimate a further median or affine background from one half tile and evaluate on the distinct half; skip the centre strip. Compare the direction and whole-pair spread. Series differ in exposure or acquisition conditions. These real-data controls do not establish the physical origin of any difference."
+}
