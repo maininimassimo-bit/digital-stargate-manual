@@ -1,7 +1,7 @@
 # Capitolo 26 – Monitoraggio meteo e sicurezza ambientale
 
 **Codice documento:** DSG-TM-001-26  
-**Revisione:** 0.1 Draft
+**Revisione:** 0.2 Draft
 
 ## 26.1 Scopo
 
@@ -133,8 +133,21 @@ Per evitare cicli ripetuti di apertura e chiusura:
 
 ## 26.12 Dati da validare
 
-> **DA VALIDARE:** sensori meteo effettivamente installati e relativo software di integrazione.
+> **Riscontro 08/12/2026:** verificati software CloudWatcher, sorgente JSON attiva e profilo SafetyMonitor Hub. Il modello pioggia indicato dall’Owner corrisponde al tipo C; anemometro Black confermato. Il collaudo fisico del sensore e della propagazione dei guasti resta aperto. Vedere il [dossier operativo](../operations/cloudwatcher-configuration-2026-12-08.md).
 
 > **DA VALIDARE:** soglie operative di vento, umidità e margine di rugiada.
 
-> **DA VALIDARE:** durata minima dello stato SAFE prima di una eventuale riapertura.
+> **Riscontro 08/12/2026:** CloudWatcher configurato con ritardo di ritorno a SAFE di 300 s. È un’impostazione osservata, non attestazione del collaudo di riapertura o dell’intera catena di sicurezza.
+
+
+## 26.13 Configurazione CloudWatcher verificata l’8 dicembre 2026
+
+Il [dossier operativo e di continuità](../operations/cloudwatcher-configuration-2026-12-08.md) registra le modifiche locali separatamente autorizzate dall’Owner, i backup privati e i limiti delle verifiche. La pubblicazione di questo capitolo non esegue ulteriori modifiche sul dispositivo.
+
+- **UNKNOWN generates UNSAFE** attivo; soglie pioggia tipo C **3200 / 2800 / 10 cicli**. Il valore 10 è il minimo Rain/limite UNKNOWN, non la soglia d’inizio pioggia.
+- Quota CloudWatcher allineata al riferimento N.I.N.A. confermato dall’Owner come SLM; valore esatto conservato privatamente. Anemometro Black e riscaldamento invariati.
+- JSON aggiornato e N.I.N.A. osservato UNSAFE coerentemente con VeryLight diurno; nessuna prova con acqua, fault injection o chiusura fisica effettuata.
+- **Wet non è configurato UNSAFE**: un’eventuale modifica richiede proposta e autorizzazione separate.
+- **Relè da verificare:** indicazione Opened → Closed dopo Stop/Start con controllo disabilitato. Non rappresenta lo stato cupola e non certifica assenza di effetti indiretti. Non abilitarlo o comandarlo per inferenza.
+
+Restano collaudo pioggia in manutenzione isolata, comportamento completo su dati mancanti/UNKNOWN, persistenza dopo riavvio e confronto stagionale con AllSky. Le procedure delle sezioni precedenti descrivono obiettivi operativi: questa verifica non attesta la loro esecuzione o acceptance complessiva.
