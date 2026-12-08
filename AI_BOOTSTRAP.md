@@ -1,5 +1,10 @@
 # Digital StarGate AI Bootstrap
 
+## N.I.N.A. — autofocus e ASTAP/D80, 8 dicembre 2026
+
+Analisi storica di 163 report e configurazione salvata nei profili C8 e Skywatcher Copy: modelli iperbolici pesati distinti, tempi AF per filtro e gain/offset espliciti ai valori camera esistenti. Lo storico Quattro è del TEST, non del Copy; collaudo autofocus sul cielo non eseguito. ASTAP 2026.11.29/D80 già collegato a C8/Copy/TEST, prove standalone su copie riuscite. Nessun azionamento o modifica alle sequenze; elaborazioni sospese e H/K esclusi. [Dossier, metodo, parametri e rollback](docs/operations/nina-autofocus-platesolver-2026-12-08.md). Rilascio documentale e gate attestati nella PR applicabile.
+
+
 ## CloudWatcher — configurazione e verifiche, 8 dicembre 2026
 
 Leggere il [dossier operativo](docs/operations/cloudwatcher-configuration-2026-12-08.md) e il [capitolo 26](docs/chapters/26-monitoraggio-meteo-sicurezza-ambientale.md#2613-configurazione-cloudwatcher-verificata-l8-dicembre-2026): UNKNOWN → UNSAFE attivo, pioggia tipo C 3200/2800/10, quota allineata al riferimento SLM Owner, Black e riscaldamento conservati. Backup privati verificati; acquisizione/JSON ripresi e N.I.N.A. UNSAFE diurno. Il dossier conserva l’anomalia temporanea d’inserimento quota, poi corretta. Relè Opened → Closed con controllo disabilitato da chiarire; nessun comando cupola/montatura inviato, nessuna certificazione di assenza effetti indiretti. Prove acqua/guasti/riavvio e collaudo fisico restano aperti. Questa nota documentale non autorizza nuovi azionamenti, modifiche o ripresa delle elaborazioni. Le sezioni sotto restano snapshot storici.

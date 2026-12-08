@@ -1,5 +1,10 @@
 # Current Technical Baseline — 2026-10-07
 
+## N.I.N.A. — autofocus e ASTAP/D80, 8 dicembre 2026
+
+Analisi storica di 163 report e configurazione salvata nei profili C8 e Skywatcher Copy: modelli iperbolici pesati distinti, tempi AF per filtro e gain/offset espliciti ai valori camera esistenti. Lo storico Quattro è del TEST, non del Copy; collaudo autofocus sul cielo non eseguito. ASTAP 2026.11.29/D80 già collegato a C8/Copy/TEST, prove standalone su copie riuscite. Nessun azionamento o modifica alle sequenze; elaborazioni sospese e H/K esclusi. [Dossier, metodo, parametri e rollback](../operations/nina-autofocus-platesolver-2026-12-08.md). Rilascio documentale e gate attestati nella PR applicabile.
+
+
 ## BKL-051 — accesso e prova diagnostica, 15 ottobre 2026
 
 PR596 rilasciata e prova autorizzata interrotta dopo una esecuzione diagnostica collegata al piano: seconda richiesta non confermata per rifiuto di accesso, nessun reinvio, ripristino completo di traffico/configurazione/IAM. Candidato frontend previene richieste con accesso scaduto o prossimo alla scadenza; 49 test locali PASS, gate exact-head e rilascio del successore ancora necessari. [Stato, limiti e residui](BKL-051-OWNER-SESSION-EXPIRY-2026-10-15.md). Copertura 1/3, zero controlli qualificati; milestone OPEN / NOT_VALIDATED, 37% indicativo. Snapshot successivi storici.

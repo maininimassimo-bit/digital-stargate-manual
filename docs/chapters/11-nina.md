@@ -1,7 +1,7 @@
 # Capitolo 11 — N.I.N.A.
 
 **Codice capitolo:** DSG-CH-011  
-**Revisione:** 0.4  
+**Revisione:** 0.5  
 **Stato:** Bozza consolidata
 
 ## 11.1 Scopo
@@ -37,14 +37,15 @@ flowchart TD
 
 ## 11.4 Profili operativi
 
-| ID profilo | Configurazione | Uso previsto |
-|---|---|---|
-| DSG-NINA-C8-LRGB | C8 + QHY695A + LRGB | Galassie e ammassi |
-| DSG-NINA-C8-SHO | C8 + QHY695A + SHO | Nebulose compatte |
-| DSG-NINA-Q200-OSC | Quattro 200P + ToupTek 294MC | Largo campo a colori |
-| DSG-NINA-Q200-SHO | Quattro 200P + QHY695A + SHO | Nebulose estese |
+I profili effettivamente verificati l’8 dicembre 2026 sono distinti dai precedenti identificativi di progetto:
 
-> **DA VALIDARE:** nomi effettivi dei profili e versioni delle configurazioni.
+| Profilo salvato | Setup confermato | Stato della verifica |
+|---|---|---|
+| Celestron C8 + Riduttore | C8 0,63×, QHY695A mono, Pegasus sul primario, OAG | Configurazione salvata e analisi storica |
+| Skywatcher 4-200P + Evoguide Copy | Quattro 0,95×/760 mm, ATR294C, ESATTO, Evoguide | Configurazione salvata; curve storiche del TEST, non del Copy |
+| CGX-L TEST ALPHA12 | Profilo separato del Quattro | Attivo durante la verifica; solo precedente aggiornamento plate solver |
+
+[Dossier operativo con parametri, metodo matematico, prove e rollback](../operations/nina-autofocus-platesolver-2026-12-08.md). Le procedure di connessione/esposizione sotto sono istruzioni per un futuro avvio autorizzato, non attività eseguite nel collaudo offline.
 
 ## 11.5 Sequenza di inizializzazione
 
@@ -76,8 +77,10 @@ ASTAP è il solver di riferimento. Il flusso standard prevede:
 |---|---|
 | Coordinate iniziali | Coerenti con il target |
 | Scala immagine | Configurata correttamente |
-| Tolleranza centratura | **DA VALIDARE** |
-| Numero massimo tentativi | **DA VALIDARE** |
+| Tolleranza centratura | 1 arcmin salvato; collaudo reale aperto |
+| Numero massimo tentativi | 2 totali, intervallo 1 minuto |
+
+ASTAP 2026.11.29 x64/D80 affiancato al vecchio programma: downsample 1 sul C8, 2 su Copy e TEST. Prove standalone su copie M27/NGC281 riuscite; non equivalgono a centratura hardware. [Dettagli e limiti](../operations/nina-autofocus-platesolver-2026-12-08.md#plate-solver-configurazione-precedente-conservata).
 
 ## 11.7 Autofocus
 
@@ -88,6 +91,14 @@ L'autofocus viene eseguito:
 - al cambio filtro, quando previsto;
 - dopo variazioni termiche significative;
 - quando l'FWHM supera la soglia prevista.
+
+### Configurazione salvata l’8 dicembre 2026
+
+Iperbole pesata asimmetrica C8, simmetrica Copy; passo 200/5000, offset iniziale 4/3, un frame per punto, settle 3 s, due tentativi, timeout 600 s e R² 0,85. Pausa guida C8 sì/Copy no. Offset differenziali dei filtri non calibrati, disabilitati.
+
+Tempi AF C8: L-Pro/L 6 s, RGB 10 s, Hα/SII/OIII 15 s, bin 2×2, gain/offset 15/132. Copy: LPRO/UHC 5 s, Extreme 10 s iniziali prudenziali, bin 1×1, gain/offset 910/99. Gli override gain/offset fissano i valori camera esistenti senza modificare le LIGHT. Nessuna nuova calibrazione fisica, misura di backlash o attivazione Fast Focus.
+
+L’analisi usa 103 report C8 e 60 TEST Quattro, con limiti di trasferibilità al Copy. [Metodo, verifica e residui](../operations/nina-autofocus-platesolver-2026-12-08.md#metodo-matematico-offline).
 
 ### Parametri da registrare
 
