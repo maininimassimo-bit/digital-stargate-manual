@@ -1,0 +1,9 @@
+# BKL-046 · Nuove sorgenti Gaia nel campo M8
+
+La selezione geometrica sui tre prodotti MUSE ha scelto nove ID Gaia DR3 distinti da quelli precedenti, prima di leggere il flusso. Il prodotto con identificativo del 31 agosto contiene cinque sorgenti e quello del 1º settembre quattro. Il terzo prodotto ha zero sorgenti selezionate. Il campione ha i limiti di copertura e luminosità del protocollo pubblicato.
+
+Sulle posizioni nominali, le cinque sorgenti del prodotto del 31 agosto si fermano al limite del ricentraggio in entrambe le coordinate del rivelatore. Le quattro del prodotto del 1º settembre hanno segnale insufficiente. Nessuno dei 17 controlli valutabili passa.
+
+Sul prodotto del 31 agosto abbiamo applicato alle cinque sorgenti nuove una traslazione fissa di +0,75″ est e −0,50″ nord, stimata da quattro fit sulle sorgenti precedenti. Tutti e cinque i profili restano al limite di −0,60″ lungo y nel profilo aggregato. Nessuno dei 10 controlli valutabili passa. Gli altri due prodotti hanno troppo pochi fit precedenti per stimare la traslazione con il criterio congelato.
+
+Le repliche da H e K coincidono byte per byte. Impronte dei riscontri SHA-256 per coorte 4a15af0276263761d3d685f32ebb16b8d0fae6a79c8ff5748e7727dc649acf1d e per trasferimento 2011fe3b7f6dc918dd8e6dc3b71d6cef788478e5b672f04eed74d726a268e99f. Per riprodurre le misure usare i cubi MUSE 6500–6650 Å e il produttore, le sorgenti Gaia, il precedente rapporto di traslazione e la politica di misura fissati nei protocolli. La verifica riguarda sorgenti diverse negli stessi cubi. La PSF resta da qualificare e non è stata eseguita alcuna prova PixInsight.

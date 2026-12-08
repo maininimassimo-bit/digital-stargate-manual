@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_M8_MUSE_GAIA_FIXED_OFFSET_NEW_COHORT_PROTOCOL_V1",
+  "cohortProtocolSha256": "ccb4fbbac2ecda6b8f5a727c93ca9a81177fb73cbd9f7b5f54aecc6ae81763ee",
+  "cohortGeometrySha256": "0cb7d50fe6a5881c8c658d2c328b9d1b4783d3e5b4c37ea11fcdf5442908651f",
+  "cohortNominalSha256": "4a15af0276263761d3d685f32ebb16b8d0fae6a79c8ff5748e7727dc649acf1d",
+  "earlierOffsetResultSha256": "f3642535b79f761d6b36796fb10613b926ba8894b5f1df5575994c222f37bcdc",
+  "minimumEarlierTrainedCases": 3,
+  "method": "Use coordinate-wise median east/north shift of all earlier fitted folds of a product, including refused held cores. Apply this one fixed shift before measuring the disjoint catalog cohort, without using their flux or centroid to choose the shift. Other products retain insufficient prior fit status. Apply original core quality and control criteria without changes.",
+  "limits": "This is an external-source-ID transfer of an exploratory model between cohorts in the same exposures. It is not a new field, an empirical diffuse PSF, a validated astrometric correction, or photometric calibration."
+}
