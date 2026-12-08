@@ -4,7 +4,8 @@
 |---|---|
 | Versione | 1.1 |
 | Stato | Analisi offline e configurazione salvata; collaudo fisico aperto |
-| Branch previsto | docs/nina-autofocus-platesolver-20261208 |
+| Branch aggiornamento assestamento | docs/nina-af-settle-20261208 |
+| Rilascio precedente | PR #668, autofocus e ASTAP/D80 |
 
 L’Owner richiede calibrazione dallo storico C8/Quattro, attenzione alla velocità, esposizioni per filtro e facoltà di impostare gain/offset AF, senza attivare strumentazione, con documentazione GitHub comprensiva del plate solver.
 

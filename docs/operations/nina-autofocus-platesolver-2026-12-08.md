@@ -165,7 +165,9 @@ Rollback della sola riduzione: con C8/Copy non attivi, ripristinare soltanto i r
 
 I backup e i manifest individuali restano privati: i profili contengono credenziali e dati del sito. Non pubblicare XML integrali, RTSP autenticati, seriali, coordinate o path personali.
 
-Per annullare questo intervento: ripristinare **soltanto C8 e Copy** dal backup immediatamente precedente all’autofocus quando non sono attivi, oppure annullare i campi registrati nel manifest privato; verificare il readback. Questo conserva ASTAP/D80 e il pacchetto A. Per annullare anche ASTAP usare il distinto backup pre-ASTAP, ripristinando percorso vecchio e downsample C8 precedente, con ASTAP chiuso e senza sovrascrivere il profilo attivo.
+### Rollback dell’intera configurazione autofocus e del plate solver
+
+Per annullare l’intera configurazione autofocus (non soltanto la riduzione dell’assestamento): ripristinare **soltanto C8 e Copy** dal backup immediatamente precedente all’autofocus quando non sono attivi, oppure annullare i campi registrati nel manifest privato; verificare il readback. Questo conserva ASTAP/D80 e il pacchetto A. Per annullare anche ASTAP usare il distinto backup pre-ASTAP, ripristinando percorso vecchio e downsample C8 precedente, con ASTAP chiuso e senza sovrascrivere il profilo attivo.
 
 Il rollback documentale è il revert della PR; non modifica automaticamente EAGLE.
 
