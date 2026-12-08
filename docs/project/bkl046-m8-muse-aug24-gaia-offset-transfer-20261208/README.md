@@ -1,0 +1,7 @@
+# BKL-046 · Trasferimento della traslazione Gaia–MUSE del 24 agosto
+
+La traslazione di +0,7875″ est e −1,0125″ nord deriva dai due scarti già misurati, convertiti da coordinate del rivelatore tramite WCS. Prima di aprire i ritagli della verifica sono state selezionate le sole due stelle nuove che soddisfano i criteri di luminosità, isolamento e distanza dal bordo. Le due nuove sorgenti appartengono alla stessa esposizione.
+
+Nelle tre bande, i due centri passano da fuori soglia a 0 e 0,075″ dalle posizioni previste dopo la traslazione. I profili restano esclusi perché il fit si ferma alla larghezza minima della griglia, con FWHM di circa 0,589″. Nessuno dei quattro controlli valutabili passa. Il trasferimento concorda con le posizioni dei due nuclei alla risoluzione della griglia. Il campione rimane sotto il minimo di tre sorgenti per il criterio del puntamento, con zero larghezze accettate.
+
+Il rapporto è identico su H e K, con SHA-256 38670977d7019db06b97282894c9b64a2454f5d906871817abe9ae9acbd056f7. I FITS nuovi sono nei pacchetti H e K. Su GitHub sono presenti descrittore e richieste SODA, protocollo, selezione, codice e risultati. Per riprodurre le misure passare a misura.py runtime scientifico, pacchetto PSF Gaia, directory dei due ritagli e un nuovo output. Il protocollo fissa gli ingressi della selezione. Nessuna prova PixInsight.
