@@ -1,0 +1,153 @@
+{
+  "canonicalRegistryAccesses": 0,
+  "cases": [
+    {
+      "case": "returned",
+      "evidenceFilesUnchanged": true,
+      "fixtureLockHeld": true,
+      "readback": {
+        "holdReservation": true,
+        "releaseAllowed": false,
+        "resumeAllowed": false,
+        "state": "RETURN_RECORDED"
+      }
+    },
+    {
+      "case": "no-receipt",
+      "evidenceFilesUnchanged": true,
+      "fixtureLockHeld": true,
+      "readback": {
+        "holdReservation": true,
+        "releaseAllowed": false,
+        "resumeAllowed": false,
+        "state": "OUTCOME_UNKNOWN_RETURN_UNATTESTED"
+      }
+    },
+    {
+      "case": "unattested-receipt",
+      "evidenceFilesUnchanged": true,
+      "fixtureLockHeld": true,
+      "readback": {
+        "holdReservation": true,
+        "releaseAllowed": false,
+        "resumeAllowed": false,
+        "state": "OUTCOME_UNKNOWN_RETURN_UNATTESTED"
+      }
+    },
+    {
+      "case": "missing-intent",
+      "evidenceFilesUnchanged": true,
+      "fixtureLockHeld": true,
+      "readback": {
+        "holdReservation": true,
+        "releaseAllowed": false,
+        "resumeAllowed": false,
+        "state": "OUTCOME_UNKNOWN_INTENT_MISSING"
+      }
+    },
+    {
+      "case": "partial-intent",
+      "evidenceFilesUnchanged": true,
+      "fixtureLockHeld": true,
+      "readback": {
+        "holdReservation": true,
+        "releaseAllowed": false,
+        "resumeAllowed": false,
+        "state": "OUTCOME_UNKNOWN_INTENT_UNTRUSTED"
+      }
+    },
+    {
+      "case": "wrong-claim",
+      "evidenceFilesUnchanged": true,
+      "fixtureLockHeld": true,
+      "readback": {
+        "holdReservation": true,
+        "releaseAllowed": false,
+        "resumeAllowed": false,
+        "state": "OUTCOME_UNKNOWN_INTENT_UNTRUSTED"
+      }
+    },
+    {
+      "case": "same-bytes-new-file",
+      "evidenceFilesUnchanged": true,
+      "fixtureLockHeld": true,
+      "readback": {
+        "holdReservation": true,
+        "releaseAllowed": false,
+        "resumeAllowed": false,
+        "state": "OUTCOME_UNKNOWN_INTENT_UNTRUSTED"
+      }
+    },
+    {
+      "case": "hardlinked-intent",
+      "evidenceFilesUnchanged": true,
+      "fixtureLockHeld": true,
+      "readback": {
+        "holdReservation": true,
+        "releaseAllowed": false,
+        "resumeAllowed": false,
+        "state": "OUTCOME_UNKNOWN_INTENT_UNTRUSTED"
+      }
+    },
+    {
+      "case": "missing-sealed-receipt",
+      "evidenceFilesUnchanged": true,
+      "fixtureLockHeld": true,
+      "readback": {
+        "holdReservation": true,
+        "releaseAllowed": false,
+        "resumeAllowed": false,
+        "state": "OUTCOME_UNKNOWN_RECEIPT_UNTRUSTED"
+      }
+    },
+    {
+      "case": "altered-receipt",
+      "evidenceFilesUnchanged": true,
+      "fixtureLockHeld": true,
+      "readback": {
+        "holdReservation": true,
+        "releaseAllowed": false,
+        "resumeAllowed": false,
+        "state": "OUTCOME_UNKNOWN_RECEIPT_UNTRUSTED"
+      }
+    },
+    {
+      "case": "absent-stage",
+      "evidenceFilesUnchanged": true,
+      "fixtureLockHeld": true,
+      "readback": {
+        "holdReservation": true,
+        "releaseAllowed": false,
+        "resumeAllowed": false,
+        "state": "STAGE_UNTRUSTED"
+      }
+    },
+    {
+      "case": "altered-stage",
+      "evidenceFilesUnchanged": true,
+      "fixtureLockHeld": true,
+      "readback": {
+        "holdReservation": true,
+        "releaseAllowed": false,
+        "resumeAllowed": false,
+        "state": "STAGE_UNTRUSTED"
+      }
+    },
+    {
+      "case": "alternate-journal",
+      "evidenceFilesUnchanged": true,
+      "fixtureLockHeld": true,
+      "readback": {
+        "holdReservation": true,
+        "releaseAllowed": false,
+        "resumeAllowed": false,
+        "state": "DIRECTORY_UNTRUSTED"
+      }
+    }
+  ],
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "productionQualified": false,
+  "schema": "BKL046_R18_RESUME_JOURNAL_TAMPER_REPLICA_V1",
+  "trustedInputsSuppliedByFixture": true
+}
