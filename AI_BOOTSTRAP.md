@@ -1,5 +1,10 @@
 # Digital StarGate AI Bootstrap
 
+## CloudWatcher — configurazione e verifiche, 8 dicembre 2026
+
+Leggere il [dossier operativo](docs/operations/cloudwatcher-configuration-2026-12-08.md) e il [capitolo 26](docs/chapters/26-monitoraggio-meteo-sicurezza-ambientale.md#2613-configurazione-cloudwatcher-verificata-l8-dicembre-2026): UNKNOWN → UNSAFE attivo, pioggia tipo C 3200/2800/10, quota allineata al riferimento SLM Owner, Black e riscaldamento conservati. Backup privati verificati; acquisizione/JSON ripresi e N.I.N.A. UNSAFE diurno. Il dossier conserva l’anomalia temporanea d’inserimento quota, poi corretta. Relè Opened → Closed con controllo disabilitato da chiarire; nessun comando cupola/montatura inviato, nessuna certificazione di assenza effetti indiretti. Prove acqua/guasti/riavvio e collaudo fisico restano aperti. Questa nota documentale non autorizza nuovi azionamenti, modifiche o ripresa delle elaborazioni. Le sezioni sotto restano snapshot storici.
+
+
 ## Stato locale — riattivazione Import, 20 novembre 2026
 
 [Handover operativo](docs/project/HANDOVER_2026-11-20-ONEDRIVE-IMPORT-RESUME.md):
