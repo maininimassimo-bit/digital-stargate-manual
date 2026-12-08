@@ -1,0 +1,80 @@
+{
+  "schema": "BKL046_M8_MUSE_ANGULAR_REGISTRATION_PROTOCOL_V1",
+  "inputs": {
+    "producer": "17c2c9c848521fd7c6f13c31a9e07cfd7f217edaf316bcd9aeb516cdd2044372",
+    "grid": "adaebc3ea7db170fc99e7e2b0b377c7b042a5da89f14c5680878473098006ee5",
+    "curve": "893d5e55c3f32eee9e3c496f2adc720ac869db6c3fcdce87a78eec810d82eb65",
+    "original": "29b4c4b701a2d964bcb90ea37fdf182cb09dc7a679b755dafc781928c3eb8880",
+    "folds": "8514d7e45b703431b30e980b9c59cad5528a73dc9d162e1dac2331fbebc74283",
+    "foldPolicy": "fd582ec7584498569905303f66cdee8f387e9aa19a7c6b6f86028c47eb0f9898"
+  },
+  "offsetsArcsec": [
+    [
+      0,
+      0
+    ],
+    [
+      0.5,
+      0
+    ],
+    [
+      -0.5,
+      0
+    ],
+    [
+      0,
+      0.5
+    ],
+    [
+      0,
+      -0.5
+    ],
+    [
+      0.5,
+      0.5
+    ],
+    [
+      0.5,
+      -0.5
+    ],
+    [
+      -0.5,
+      0.5
+    ],
+    [
+      -0.5,
+      -0.5
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      -1
+    ]
+  ],
+  "fitMetric": "NB659Lines",
+  "testMetrics": [
+    "NB659Lines",
+    "NB659HalphaOnly",
+    "NB659MeasuredBand"
+  ],
+  "models": [
+    "identity",
+    "shift",
+    "gain",
+    "shiftGain"
+  ],
+  "support": "For every pair, intersect valid sky samples of the right cube at nominal positions and the left cube at all 13 shifts. Use only original blocks and original guarded splits. Reject blocks with fewer than the same 12 common samples, then use the existing split minimums and keep all skipped cases.",
+  "evaluation": "Uniform block weights. Fit shift with training SSE for the declared metric. Positive gain through the origin. Compare on held blocks on identical support and retain every partition and refused model. Relative RMS to identity per endpoint.",
+  "limitations": "This is bounded shift and gain sensitivity, not a measured astrometric correction, calibration, or PSF estimate. Spatial phases reuse sky samples."
+}
