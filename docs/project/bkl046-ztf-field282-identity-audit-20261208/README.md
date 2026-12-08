@@ -1,0 +1,9 @@
+# BKL-046 · Identità del campo ZTF 282 nel campione 2019
+
+Il campione era stato attribuito a Messier 20 nei rapporti elencati in [rettifiche.json](rettifiche.json). I FITS dei ritagli selezionati alle coordinate ICRS (269,86°, −24,78°) identificano il campo ZTF 282. La posizione ICRS di Messier 20 è (270,675°, −22,9716667°), distante 1,95586° dal centro di selezione. [SIMBAD, CDS](https://simbad.cds.unistra.fr/simbad/sim-id?Ident=M20)
+
+L'audit riproduce il risultato storico del censimento esteso, verifica i dati dei ritagli stretti con le impronte registrate e proietta la posizione di M20 nella WCS di dieci ritagli stretti e dieci ritagli estesi delle stesse visite. Il centro catalogato è esterno a tutti e venti. Le 58 posizioni catalogate delle 29 coppie PS1 distano fra 1,69467° e 2,27282° da M20. [Riscontro](riscontro.json)
+
+Le misure pubblicate su questo campione descrivono il campo 282. Per conclusioni su M20 servirà un campione selezionato alle coordinate catalogate e verificato tramite WCS. L'audit copre i dataset qui identificati. Nessuna prova nativa o chiusura scientifica.
+
+Riproduzione su DSG-Shared con Python, Astropy 7.2.0 e gli ingressi originali. Passare in ordine la directory del [censimento esteso](../bkl046-ztf-m20-censimento-regione-ampia-20261207/README.md), la sottodirectory fonti del [campione delle stelle](../bkl046-ztf-m20-psf-stelle-reali-20261207/README.md), la directory del [recupero IRSA](../bkl046-ztf-m20-recupero-irsa-alternativo-20261207/README.md), la directory BKL046-ZTF-M20-Luna-Iniezioni-2019-20261207, il riscontro JSON delle [coppie osservate](../bkl046-ztf-m20-observed-pairs-20261208/README.md) e un percorso di output assente. I due avvii hanno prodotto riscontri identici.

@@ -1,0 +1,9 @@
+# BKL-046 · ZTF, intensità locale appaiata intorno a M20
+
+Nelle due coppie 2019 con esposizioni e log verificati, la mediana delle differenze locali Luna alta meno Luna sotto l'orizzonte è rispettivamente **1.263,72 DN** e **348,20 DN**. Le corrispondenti differenze del fondo globale di quadrante sono **1.283,76 DN** e **337,00 DN**. [Selezione e dati di partenza](../bkl046-ztf-m20-catalogue-coordinate-2019-20261208/README.md)
+
+Il confronto usa un anello a 35–75″ dal centro catalogato di M20, campionato ogni 2″. Per ogni posizione seleziona il pixel scientifico nativo più vicino, riporta quel pixel sulla griglia nativa della maschera verificandone la coincidenza e scarta i campioni se uno dei nove pixel della maschera è marcato in almeno una visita. Restano 1.711 punti comuni su 3.452 nella prima coppia e 1.350 nella seconda. La mediana locale della differenza è positiva in tutti gli otto settori di ciascuna coppia. [Protocollo](protocollo.json) · [Riscontro](riscontro.json) · [Maschere ZTF, sezione 10.3](https://irsa.ipac.caltech.edu/data/ZTF/docs/ztf_pipelines_deliverables.pdf#page=78)
+
+È una misura dell'intensità locale, che può includere nebulosità diffusa. Le due coppie e i settori descrivono il campione disponibile. Non isolano un effetto causale della Luna né forniscono una calibrazione di brillanza superficiale. Restano tre coppie primarie senza il riscontro congiunto richiesto dal campione di partenza.
+
+Due esecuzioni hanno prodotto lo stesso JSON. Su DSG-Shared, eseguire misura.py con la directory locale delle maschere, la directory del [campione 2019](../bkl046-ztf-m20-catalogue-coordinate-2019-20261208/README.md) e un nuovo percorso JSON. I quattro FITS delle maschere sono archiviati con i loro hash. Nessuna prova nativa o chiusura scientifica.

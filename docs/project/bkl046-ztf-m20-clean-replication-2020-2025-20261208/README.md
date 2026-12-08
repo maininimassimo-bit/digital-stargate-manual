@@ -1,0 +1,9 @@
+# BKL-046 · ZTF M20, replica indipendente 2020–2025
+
+La selezione multiennale usa la stessa posizione catalogata, banda r, CCD 11 e quadrante 2 del 2019. Richiede INFOBITS = 0 già nella query e lo verifica anche nell'intestazione dei FITS analizzati. Il 2020 non aveva notti idonee con Luna alta. Il piano, fissato prima di acquisire i FITS, contiene 21 coppie Luna alta contro Luna sotto l'orizzonte e 7 controlli tra notti con Luna sotto l'orizzonte. Ogni coppia usa visite dello stesso anno. Nessuna notte UTC è riutilizzata. Soglie e anello sono quelli del confronto 2019. [Piano](piano.json) · [Metodo locale del 2019](../bkl046-ztf-m20-local-masked-background-20261208/README.md) · [Controlli del 2019](../bkl046-ztf-m20-held-dark-controls-20261208/README.md)
+
+Le 7 coppie lunari misurabili su 21 danno tutte differenze positive, da +143,47 a +2.413,57 DN, con mediana +615,41 DN. Coprono 2021, 2023, 2024 e 2025. I 3 controlli misurabili su 7 danno −9,46, +2,88 e +40,50 DN in 2025, 2020 e 2024. Soltanto 2024 e 2025 contribuiscono a entrambi i gruppi misurati. [Riscontro](riscontro.json)
+
+Dopo i recuperi restano 27 prodotti indisponibili su 112. Il riscontro identifica i singoli prodotti mancanti. Il risultato riproduce il segno positivo sul sottoinsieme misurabile. L'ampia perdita di coppie e la copertura temporale disuguale fra gruppi limitano l'inferenza all'insieme disponibile. La metrica rimane intensità locale in DN.
+
+Due esecuzioni hanno prodotto lo stesso JSON. Su DSG-Shared, riprodurre la selezione con seleziona.py. Per misura.py passare la directory dei FITS e manifest, quella della misura locale del 2019 e un nuovo percorso JSON. I prodotti recuperati sono conservati con le rispettive impronte su H: e K:. Nessuna prova nativa o chiusura scientifica.
