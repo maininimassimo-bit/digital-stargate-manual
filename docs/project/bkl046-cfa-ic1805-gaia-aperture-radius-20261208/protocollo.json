@@ -1,0 +1,16 @@
+{
+  "schema": "BKL046_IC1805_GAIA_CFA_APERTURE_TRANSFER_PROTOCOL_V1",
+  "driverSha256": "d36db65591107671efd06f53fbe619c525ccc9ab4df7bb2888b902de8e46fc6b",
+  "reportSha256": "45f7fb481cf00e2bfa01f0890319220f1027d5359eed409d0339a6a3af4930bd",
+  "radiiNativePixels": [
+    4,
+    6,
+    8
+  ],
+  "backgroundAnnulusNativePixels": [
+    9,
+    12
+  ],
+  "minimumSupport": 0.95,
+  "design": "Replay frozen direct CFA and debayer photometry for real Canon IC1805 at the nominal and two archived Gaia corrections. Use the same geometry, masks, affine annulus and two calibration choices. Compare apertures of 4, 6 and 8 native pixels on the common set of stars across radii and calibrations. Retain aperture eligibility and positive-flux failures. Do not select a radius using the held set."
+}
