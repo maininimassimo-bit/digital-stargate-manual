@@ -1,0 +1,9 @@
+# BKL-046 · ZTF M20, ali e anisotropia dei template PSF IRSA
+
+IRSA ha restituito 24 dei 56 template centrali delle visite congelate. Le 32 richieste restanti hanno restituito HTTP 503. Le visite recuperate consentono un confronto appaiato per una delle 21 coppie lunari e tre dei sette controlli. [Formato dei prodotti ZTF](https://irsa.ipac.caltech.edu/data/ZTF/docs/releases/dr06/src/dr06.html#fileproducts) · [Manifest](acquisizione.json)
+
+Per ciascun template si confronta il flusso positivo oltre tre pixel dal centroide con una gaussiana circolare campionata sullo stesso reticolo, con la FWHM del FITS. Le mediane sono **17,21%** per i template e **0,16%** per le gaussiane. La mediana delle differenze appaiate è **17,02 punti percentuali**, con intervallo **13,33–22,49 punti**. Il rapporto assiale minore/maggiore del nucleo ha mediana **0,895**. Il contributo negativo assoluto al flusso normalizzato ha mediana **0,184%**. [Misure per visita](riscontro.json)
+
+I template descrivono il centro del quadrante. La forma locale della PSF presso M20 e il suo effetto sulle statistiche di intensità o rumore restano da misurare. Il risultato delimita la precedente prova gaussiana e la disponibilità attuale limita ogni confronto tra gruppi. [Prova gaussiana](../bkl046-ztf-m20-gaussian-seeing-sensitivity-20261208/README.md)
+
+L'archivio contiene i 24 FITS originali con le impronte, il piano congelato, il manifest e il codice. Due esecuzioni hanno prodotto lo stesso file, poi riprodotto dall'archivio. Eseguire misura.py con la directory estratta e un percorso d'uscita nuovo. Nessuna prova nativa o chiusura scientifica.
