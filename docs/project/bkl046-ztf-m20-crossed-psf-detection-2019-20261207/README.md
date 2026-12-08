@@ -1,5 +1,7 @@
 # BKL-046 · Crossed source models and detection filters in M20
 
+> **Rettifica del campo osservato.** Il campione ZTF 2019 di questa analisi riguarda il campo 282, selezionato alle coordinate ICRS (269,86°, −24,78°). La posizione di M20 in SIMBAD è esterna ai ritagli verificati. Le misure si riferiscono al campo osservato. [Verifica WCS](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
 The five prespecified 2019 M20 pairs use the same cutouts, masks, list of sky positions, zero points and archived DAOPhot center PSFs. Each brightness and Poisson realization is rendered once and searched by both detectors, keeping the planted pixel values identical across detectors. Both injected profiles use bilinear subpixel translation. Both detection filters are zero-sum correlation kernels, evaluated at integer positions. Each detector uses its own robust blank-image scale and a five-sigma threshold. FFT correlations were checked against direct dot products with the correct orientation for the asymmetric filter.
 
 A position is used only if its stamp is valid in both frames and neither detector finds a pre-existing peak within two pixels in either frame. The common support was 150, 130, 159, 145 and 154 positions in roster order, differing from the earlier Gaussian-only selection by one position in one pair. Association after detection uses the same 1.5-pixel tolerance.

@@ -1,5 +1,7 @@
 # BKL-046 · ZTF M20 flux variance after bilinear resampling
 
+> **Rettifica del campo osservato.** Il campione ZTF 2019 di questa analisi riguarda il campo 282, selezionato alle coordinate ICRS (269,86°, −24,78°). La posizione di M20 in SIMBAD è esterna ai ritagli verificati. Le misure si riferiscono al campo osservato. [Verifica WCS](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
 Five frozen M20 pairs contribute 384 common sky positions sampled in both images, or 768 blank flux measurements per resampling phase. This extends NOISE_FLUX/3 with a controlled interpolation on the same calibrated archival pixels, exact masks and per-exposure empirical PSFs. Non-overlapping stamps and finite unflagged support are enforced in both images. Observations within the same exposure remain statistically related.
 
 For each phase, the same bilinear operator A is applied to the science stamp and its empirical PSF. The fitted flux estimator matches the transformed PSF and removes an affine background. Given equal independent input pixel variance from the logged ZTF sigmaPixDn, its variance can be computed either from the output variances only or by applying the interpolation adjoint to its weights. The latter is equivalent to carrying the full covariance A C A-transpose. Direct resampled flux and adjoint raw-pixel flux agree within the 1e-8 DN check.

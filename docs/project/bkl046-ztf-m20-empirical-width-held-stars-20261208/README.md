@@ -1,5 +1,7 @@
 # M20 · Larghezza della PSF empirica su stelle isolate riservate
 
+> **Rettifica del campo osservato.** Il campione ZTF 2019 di questa analisi riguarda il campo 282, selezionato alle coordinate ICRS (269,86°, −24,78°). La posizione di M20 in SIMBAD è esterna ai ritagli verificati. Le misure si riferiscono al campo osservato. [Verifica WCS](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
 Si riproducono le dieci visite, le cinque coppie e il campione originale di 30 stelle isolate. Sui timbri si mantengono le coordinate di catalogo, il fondo piano, le maschere e la soglia del 90% della massa PSF. Si provano i fattori 0,90, 0,95, 1,00, 1,05 e 1,10 rispetto alla PSF empirica centrale. Il fattore per visita minimizza il residuo mediano sui timbri di addestramento. L'altra metà del cielo resta riservata. Si ripete la divisione lungo RA e Dec, in entrambe le direzioni.
 
 Tre stelle lasciano il confronto appaiato per insufficiente massa del timbro in almeno una variante. Restano 27 stelle comuni e 13–14 stelle per metà. Nei 40 confronti visita–partizione, il residuo mediano dei timbri di verifica migliora in 35 casi, resta uguale in due e peggiora in tre. Il fattore scelto è 0,90 in 34 casi, 0,95 in quattro e 1,00 in due. Il limite inferiore è quindi il risultato più frequente di questa griglia.

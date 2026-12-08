@@ -1,5 +1,7 @@
 # BKL-046 · False faint-source flux from a companion-only scene
 
+> **Rettifica del campo osservato.** Il campione ZTF 2019 di questa analisi riguarda il campo 282, selezionato alle coordinate ICRS (269,86°, −24,78°). La posizione di M20 in SIMBAD è esterna ai ritagli verificati. Le misure si riferiscono al campo osservato. [Verifica WCS](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
 The five M20 pairs, 200 positions, three Poisson repeats, masks, support and fit from 22175091faddbf1dc699ca77a493ddd912c997c2 are retained. The faint target is removed and the exact companion photons from the two-source scene are retained. Both previous scenes, including the opposite single-source control with the companion absent, replay exactly. Subtracting the target-only fit from the double-source fit agrees with subtracting the blank fit from the companion-only fit within 1.1e-11 DN, confirming the flux transfer directly for this linear estimator.
 
 At 2 arcsec, the table counts false faint-target detections above five formal sigma, out of 600 realizations per side. The two magnitude rows identify the companion brightness through the absent target that would have been one magnitude fainter.

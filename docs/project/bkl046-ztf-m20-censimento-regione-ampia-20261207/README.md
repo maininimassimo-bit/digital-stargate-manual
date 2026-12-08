@@ -1,5 +1,7 @@
 # BKL-046 · Copertura di una regione M20 piu ampia per la prova PSF
 
+> **Rettifica del campo osservato.** Il campione ZTF 2019 di questa analisi riguarda il campo 282, selezionato alle coordinate ICRS (269,86°, −24,78°). La posizione di M20 in SIMBAD è esterna ai ritagli verificati. Le misure si riferiscono al campo osservato. [Verifica WCS](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
 Il cono PS1 DR2 di 0,36 gradi contiene 84.058 righe. Mantenendo i criteri stellari e l'isolamento a 12 secondi d'arco, il cerchio di 21 minuti d'arco fornisce 31 candidati. Origine del catalogo: [MAST PS1](https://catalogs.mast.stsci.edu/docs/panstarrs.html).
 
 L'archivio IRSA ha fornito immagini e maschere utilizzabili per due visite, che appartengono a coppie diverse. Superano i controlli 31 stelle nella visita del 20 giugno e 30 nella visita dell'8 agosto. I tentativi sulle altre visite, inclusi alcuni prodotti interi, hanno lasciato nove oggetti mancanti. Nessuna delle cinque coppie congelate e completa a questa scala. Le visite recuperate dimostrano che la regione puo fornire un campione adeguato se si recuperano le coppie. Fonte: [IRSA ZTF](https://irsa.ipac.caltech.edu/Missions/ztf.html).

@@ -1,5 +1,7 @@
 # BKL-046 · Ripetibilita sulle cinque coppie M20 ZTF ampliate
 
+> **Rettifica del campo osservato.** Il campione ZTF 2019 di questa analisi riguarda il campo 282, selezionato alle coordinate ICRS (269,86°, −24,78°). La posizione di M20 in SIMBAD è esterna ai ritagli verificati. Le misure si riferiscono al campo osservato. [Verifica WCS](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
 Sono stati recuperati tutti e nove i prodotti mancanti dall'API pubblica IRSA ripetendo le richieste con ritagli che coprono lo stesso cerchio stellare. Il controllo ha verificato ID CCD, campo, filtro, epoca, zero point e integrita dei FITS. Sono complete le dieci visite e le cinque coppie originali. Quattro coppie hanno 31 stelle appaiate e una ne ha 30; 30 sorgenti sono comuni a tutte le coppie. Fonte: [API immagini ZTF di IRSA](https://irsa.ipac.caltech.edu/docs/program_interface/ztf_api.html).
 
 | Metodo | Scarto assoluto mediano fra visite | Dispersione assoluta mediana dopo centratura |

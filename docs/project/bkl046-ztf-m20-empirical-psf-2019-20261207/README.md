@@ -1,5 +1,7 @@
 # BKL-046 · Empirical PSF sensitivity of blind M20 injections
 
+> **Rettifica del campo osservato.** Il campione ZTF 2019 di questa analisi riguarda il campo 282, selezionato alle coordinate ICRS (269,86°, −24,78°). La posizione di M20 in SIMBAD è esterna ai ritagli verificati. Le misure si riferiscono al campo osservato. [Verifica WCS](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
 Ten public ZTF DAOPhot center PSF stamps, one for each prespecified exposure, were recovered from IRSA. Each is a 23×23 grid with unit pixel sum, a centered maximum and a reported FWHM equal to the exact science log value. Stamps can contain small negative fitted values. The test clips those values before defining the nonnegative Poisson mean, bilinearly shifts to the same subpixel positions, then normalizes the central 9×9 support. The report retains the original negative mass, shape moments and retained support per exposure.
 
 Images, masks, positions, apparent magnitudes, Poisson seed schedule, Gaussian detection filter, threshold and association rule are unchanged from 58c5708a5d10df65b25a8aa0174e45926f77129e. The original pixel-integrated Gaussian arm matches every earlier output count exactly. An additional Gaussian arm uses the same bilinear shift as the DAOPhot stamp so the comparison can distinguish interpolation sensitivity from the added change of source shape.

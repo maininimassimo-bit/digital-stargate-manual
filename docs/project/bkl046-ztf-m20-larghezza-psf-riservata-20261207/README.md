@@ -1,5 +1,7 @@
 # M20 ZTF · Trasferimento della larghezza gaussiana stimata in Orione
 
+> **Rettifica del campo osservato.** Il campione ZTF 2019 di questa analisi riguarda il campo 282, selezionato alle coordinate ICRS (269,86°, −24,78°). La posizione di M20 in SIMBAD è esterna ai ritagli verificati. Le misure si riferiscono al campo osservato. [Verifica WCS](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
 Il confronto sulle dieci visite e le cinque coppie M20 è riprodotto integralmente. Sul campione comune di 30 stelle, il fattore esterno 1,05 viene dalla mediana dei 16 fattori delle partizioni di Orione. Il fattore locale viene scelto per visita con la perdita mediana dei timbri di 15 stelle e misurato sulle altre 15. Le due partizioni spaziali sono ripetute separatamente su RA e Dec. Posizioni, maschere, fondo e zero point rimangono fissati.
 
 | Confronto con la FWHM del log | Migliora lo scarto assoluto mediano tra visite | Migliora la dispersione mediana dopo aver rimosso l'offset di coppia |

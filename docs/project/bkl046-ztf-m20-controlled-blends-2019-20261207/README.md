@@ -1,5 +1,7 @@
 # BKL-046 · Controlled two-source blends on the M20 2019 backgrounds
 
+> **Rettifica del campo osservato.** Il campione ZTF 2019 di questa analisi riguarda il campo 282, selezionato alle coordinate ICRS (269,86°, −24,78°). La posizione di M20 in SIMBAD è esterna ai ritagli verificati. Le misure si riferiscono al campo osservato. [Verifica WCS](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
 All five frozen M20 pairs were used with the same empirical center PSFs, zero points, masks and detector from the preceding crossed-filter test. The candidate positions must be valid in both exposures for the full isolated and blended series. The companion is one magnitude brighter than the target. Its separations are 2, 4 and 6 arcsec with cardinal directions assigned deterministically on the sky grid. The isolated and blended arms share the same simulated target photons within each exposure and realization. Companion photons are sampled separately. Candidate groups are separated by at least 25 arcsec on the tangent grid.
 
 The detector searches the cutout before association. A peak within 1.5 pixels counts for the closer of the two sources. Recovery of both sources requires distinct peaks. A peak near either source is recorded separately as a detection of the blend. The five pairs contribute 200 positions, each with three Poisson realizations. Counts below are descriptive sums out of 600 realizations per illumination condition, with repeated realizations and positions within the same exposures.

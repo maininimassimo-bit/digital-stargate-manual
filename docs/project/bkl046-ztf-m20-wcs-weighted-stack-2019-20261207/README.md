@@ -1,5 +1,7 @@
 # BKL-046 · WCS-registered two-exposure stacks on M20
 
+> **Rettifica del campo osservato.** Il campione ZTF 2019 di questa analisi riguarda il campo 282, selezionato alle coordinate ICRS (269,86°, −24,78°). La posizione di M20 in SIMBAD è esterna ai ritagli verificati. Le misure si riferiscono al campo osservato. [Verifica WCS](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
 Five prespecified M20 pairs contribute 332 common quiet positions. For each pair, the two real FITS WCS transformations are used to align the images on each of the two reference grids. The nonreference image is bilinearly interpolated from its calibrated pixels. The two grids and all weight rules use the same positions and finite unflagged interpolation support. Each exposure is put on the same photometric zero-point scale. Its matched empirical PSF is transformed with the identical WCS mapping before weighting, and flux is estimated with an affine background.
 
 Three stack weights were compared: equal weights, inverse calibrated input-pixel variance, and inverse individual output-pixel variance after interpolation. Formal flux noise was calculated both with the full adjoint and with diagonals only. Applying the full adjoint to the original input pixels reproduces the stack flux within 1e-8 DN. The model uses a single archived white-noise scale per exposure and assumes noise independence between exposures.

@@ -1,5 +1,7 @@
 # BKL-046 · ZTF M20 source recovery against Pan-STARRS1 DR2
 
+> **Rettifica del campo osservato.** Il campione ZTF 2019 di questa analisi riguarda il campo 282, selezionato alle coordinate ICRS (269,86°, −24,78°). La posizione di M20 in SIMBAD è esterna ai ritagli verificati. Le misure si riferiscono al campo osservato. [Verifica WCS](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
 The independent denominator comes from the public PS1 DR2 mean catalog. The cone query around (269.86, -24.78) with radius 0.185 deg returned 23,503 unique objects. A 0.17 deg central region, at least two r observations, positive r PSF magnitude error at most 0.05 mag, absolute r PSF minus Kron magnitude at most 0.15 mag and no other query result within 3 arcsec leave 6,510 reference objects between r=15 and r=21. The sample is restricted to comparatively isolated, stellar-like PS1 entries. Source association uses a unique positional counterpart and unique reverse assignment. The comparison checks radii 0.7, 1.0 and 1.3 arcsec and uses exploratory east/west 10-arcsec controls for chance matches.
 
 The metadata plan contains five pairs. Six exact single-epoch PSF catalogs were recoverable with two complete pairs. The other three pairs remain unmeasured because one or both archive products were unavailable in this run. FITS camera identity and the photometric zero point were cross-checked against the pinned log results. In the 19.5–20 reference bin (542 objects) at 1 arcsec:

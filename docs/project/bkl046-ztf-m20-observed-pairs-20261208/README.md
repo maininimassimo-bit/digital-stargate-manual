@@ -1,5 +1,7 @@
 # M20 · Coppie PS1 osservate nelle dieci visite ZTF
 
+> **Rettifica del campo osservato.** Il campione ZTF 2019 di questa analisi riguarda il campo 282, selezionato alle coordinate ICRS (269,86°, −24,78°). La posizione di M20 in SIMBAD è esterna ai ritagli verificati. Le misure si riferiscono al campo osservato. [Verifica WCS](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
 Il catalogo PS1 fissa posizione, separazione e contrasto prima di leggere i flussi ZTF. La selezione conserva 29 coppie fra 2″ e 6″ con differenza di magnitudine r fra 0,5 e 2. Sette non hanno altre sorgenti di catalogo entro 10″. Per le altre, le sorgenti vicine ammesse devono essere oltre tre magnitudini più deboli del membro più debole. Il confronto non aggiunge o modifica fotoni.
 
 Il fit a una sorgente e quello a due sorgenti usano la stessa unione di supporti da 9×9 pixel e lo stesso fondo affine. I filtri di maschera, che ammettono i bit della precedente analisi stellare con valore combinato 2050, lasciano tre fit visita–sorgente esclusi. Le cinque coppie di visite forniscono 142 confronti su 145 pianificati.

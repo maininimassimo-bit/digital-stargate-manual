@@ -1,5 +1,7 @@
 # BKL-046 · Joint fit on original pixels versus WCS stack GLS
 
+> **Rettifica del campo osservato.** Il campione ZTF 2019 di questa analisi riguarda il campo 282, selezionato alle coordinate ICRS (269,86°, −24,78°). La posizione di M20 in SIMBAD è esterna ai ritagli verificati. Le misure si riferiscono al campo osservato. [Verifica WCS](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
 The same five ZTF M20 pairs and the same 332 sky positions per reference grid from dbe0e8d400064e80f5a6301dcfa0a3fcc6ff020f are retained. The earlier equal-weight stack recreates the exact stored control. Within a reference grid, each fit uses precisely the input pixels with nonzero interpolation taps. The common flux parameter, empirical per-exposure PSF and separate affine backgrounds are identical in the two routes. In the stack fit, the source and all background terms are projected through the same linear operator as the pixels.
 
 The joint fit whitens the original inputs by their individual archive noise scales. The stacked fit uses generalized least squares with the full pixel covariance from the bilinear interpolation and the weights. The test checks that the projected stack cannot contain more formal flux information than the original-pixel joint fit with the same nuisance model.

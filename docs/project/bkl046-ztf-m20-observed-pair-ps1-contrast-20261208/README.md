@@ -1,5 +1,7 @@
 # M20 · Flusso del membro debole e contrasto delle coppie rispetto a PS1
 
+> **Rettifica del campo osservato.** Il campione ZTF 2019 di questa analisi riguarda il campo 282, selezionato alle coordinate ICRS (269,86°, −24,78°). La posizione di M20 in SIMBAD è esterna ai ritagli verificati. Le misure si riferiscono al campo osservato. [Verifica WCS](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
 Il riferimento è la fotometria r del catalogo PS1 per le stesse 29 coppie. Per ogni visita si stima uno zero additivo su 30–31 stelle isolate con identificativi disgiunti da quelli delle coppie. Le correzioni vanno da circa +0,14 a +0,25 mag. Il contrasto fra i membri è indipendente dallo zero scalare. Tre fit oscurati dalla maschera restano esclusi.
 
 | Separazione | Coppie / misure utilizzabili | Scarto assoluto del membro debole dopo correzione, una → due sorgenti | Scarto assoluto del contrasto | Scarto assoluto del flusso totale con correzione |

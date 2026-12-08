@@ -1,5 +1,7 @@
 # BKL-046 · Position-error sensitivity of two-source M20 fits
 
+> **Rettifica del campo osservato.** Il campione ZTF 2019 di questa analisi riguarda il campo 282, selezionato alle coordinate ICRS (269,86°, −24,78°). La posizione di M20 in SIMBAD è esterna ai ritagli verificati. Le misure si riferiscono al campo osservato. [Verifica WCS](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
 The five pairs, the 200 previously accepted sky locations and three Poisson realizations are held fixed. This analysis rerenders the exact same target/companion photons as the known-position comparison, then freezes the image pixels and changes only the coordinates passed to its two-source fit. The exact-position control reproduces every prior aggregate exactly. Deterministic angle draws give each sky position a fixed direction, shared between both images and between hypotheses. The test applies common shifts of 0.25 and 0.50 pixels, and companion-only shifts of 0.25, 0.50 and 1.00 pixels. The fit keeps the original unflagged pixel support even when the PSF shifts.
 
 At 2 arcsec, the r=20.25 target gives the following descriptive results. Above and below refer to the lunar horizon. Counts are out of 600 realizations per side. The bias is the median across the 15 per-exposure-realization medians of fractional target flux error, calculated before imposing the five-formal-sigma cutoff.

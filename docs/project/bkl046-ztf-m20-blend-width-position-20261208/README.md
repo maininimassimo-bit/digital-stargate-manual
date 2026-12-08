@@ -1,5 +1,7 @@
 # M20 · Effetto congiunto della larghezza PSF e della posizione nel fit di due sorgenti
 
+> **Rettifica del campo osservato.** Il campione ZTF 2019 di questa analisi riguarda il campo 282, selezionato alle coordinate ICRS (269,86°, −24,78°). La posizione di M20 in SIMBAD è esterna ai ritagli verificati. Le misure si riferiscono al campo osservato. [Verifica WCS](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
 Il calcolo riproduce le iniezioni sulle cinque coppie ZTF e i 200 punti già selezionati. Mantiene i pixel e i fotoni simulati e modifica le PSF del solo fit. Confronta fattori di larghezza 0,90, 1,00 e 1,10, applicati alle due sorgenti o alla sola compagna, con spostamento della compagna di zero o mezzo pixel. La soglia storica di massa PSF minima sul timbro resta al 90%. I fit sotto soglia restano riportati. Per ogni confronto il riferimento usa le stesse scene ammesse e lo stesso spostamento.
 
 A 2″ e con magnitudine r 19,75 per il bersaglio assente, sui fondi con Luna sotto l'orizzonte e spostamento della compagna di mezzo pixel, i falsi bersagli sopra cinque sigma sono 26/600 con la larghezza originaria, 44/600 con la sola PSF della compagna ristretta del 10% e 4/600 con la sola PSF della compagna allargata del 10%.
