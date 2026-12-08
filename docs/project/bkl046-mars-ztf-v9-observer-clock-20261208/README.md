@@ -1,0 +1,5 @@
+# BKL-046 · Intervalli del collaudo v5
+
+La ricevuta di chiusura della finestra è stata scritta 6,551 secondi prima del record terminale REFUSED con motivo ZTF_PROBE_OBSERVER_TIME. Le marche temporali sono quelle dei file della replica. Non indicano l'istante di emissione del permesso, né distinguono la verifica Node iniziale da quella successiva alla firma. Il limite di 5 secondi, l'ordine dei permessi e il comportamento al rifiuto restano invariati.
+
+In 12 campioni con token ordinario sullo stesso host, Date.now di Node è sempre compreso tra le due letture UTC precise di Python. Il costo osservato in questo secondo banco è 297–453 ms per impronta e identità del Node installato da 93.742.384 byte e 328–453 ms per avvio e rilettura identità. Il token del servizio e la concorrenza della prova v5 richiedono misure dedicate. Il banco non apre il vault e non avvia PixInsight.
