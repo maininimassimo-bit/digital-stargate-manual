@@ -1,0 +1,7 @@
+# BKL-046 · Collegamento del launcher MARS/ZTF all'avvio SCM
+
+Il controller candidato mantiene gli handle mentre prepara l'osservatore, pubblica la richiesta in esclusiva e richiede un singolo avvio del servizio. R4 deve avere già associato il padre alla prenotazione. Il codice di avvio controlla il comando SCM, l'account, la modalità a richiesta e lo stato fermo prima di inviare StartService sullo stesso handle.
+
+Su DSG-Shared un servizio temporaneo ha accettato un avvio dopo la verifica dell'ImagePath e ha respinto sia un comando difforme sia la ripetizione mentre era attivo. È stato eseguito con token ristretto reale in Sessione 0. La rimozione del servizio di prova e della sua directory è stata verificata. In un secondo banco con il codice R4 installato in replica, il launcher ha ordinato la preparazione dell'osservatore prima della pubblicazione e l'avvio dopo la rilettura della richiesta. Il secondo invio è stato respinto. Quel banco sostituisce l'avvio del servizio con un testimone. Una prima esecuzione del banco non terminava in un controllo SCM già qualificato altrove; è stata chiusa e il banco mirato è stato rieseguito dopo aver corretto un conflitto fra i nomi delle funzioni di prova.
+
+I due collaudi qualificano componenti complementari. Restano il punto di ingresso operativo dell'osservatore, la prova combinata dell'emittente e le firme per il soggetto definitivo. Nessuna ammissione di produzione e nessun avvio PixInsight.
