@@ -1,0 +1,80 @@
+{
+  "canonicalRegistryAccesses": 0,
+  "cases": {
+    "accounting_changed": {
+      "archiveVisible": true,
+      "releaseEligible": false,
+      "result": "API_PROBE_PROVIDERS_PERMANENT_ARCHIVE_CHANGED",
+      "stagingVisible": false
+    },
+    "after_rename": {
+      "archiveVisible": true,
+      "releaseEligible": false,
+      "result": "REPLICA_ARCHIVE_GUARD",
+      "stagingVisible": false
+    },
+    "before_rename": {
+      "archiveVisible": false,
+      "releaseEligible": false,
+      "result": "REPLICA_ARCHIVE_GUARD",
+      "stagingVisible": true
+    },
+    "collision": {
+      "archiveVisible": true,
+      "releaseEligible": false,
+      "result": "ARCHIVE_OPERATION_ALREADY_EXISTS",
+      "stagingVisible": false
+    },
+    "extra_member": {
+      "archiveVisible": true,
+      "releaseEligible": false,
+      "result": "API_PROBE_PROVIDERS_PERMANENT_ARCHIVE_MEMBER_SET",
+      "stagingVisible": false
+    },
+    "folder_replaced": {
+      "archiveVisible": true,
+      "releaseEligible": false,
+      "result": "ARCHIVE_HELD_IDENTITY_MISMATCH",
+      "stagingVisible": false
+    },
+    "hardlink_late": {
+      "archiveVisible": true,
+      "releaseEligible": false,
+      "result": "API_PROBE_PROVIDERS_PERMANENT_ARCHIVE_MEMBER_METADATA",
+      "stagingVisible": false
+    },
+    "normal": {
+      "archiveVisible": true,
+      "releaseEligible": true,
+      "result": "RELEASE_ELIGIBLE",
+      "stagingVisible": false
+    },
+    "replace_late": {
+      "archiveVisible": true,
+      "releaseEligible": false,
+      "result": "API_PROBE_PROVIDERS_PERMANENT_ARCHIVE_MEMBER_IDENTITY",
+      "stagingVisible": false
+    },
+    "replace_promoted": {
+      "archiveVisible": true,
+      "releaseEligible": false,
+      "result": "ARCHIVE_PUBLICATION_MEMBER_IDENTITY",
+      "stagingVisible": false
+    },
+    "replace_stage": {
+      "archiveVisible": true,
+      "releaseEligible": false,
+      "result": "ARCHIVE_PUBLICATION_MEMBER_IDENTITY",
+      "stagingVisible": false
+    },
+    "zip_changed": {
+      "archiveVisible": false,
+      "releaseEligible": false,
+      "result": "API_PROBE_PROVIDERS_PREFINAL_ARCHIVE_CHANGED",
+      "stagingVisible": false
+    }
+  },
+  "formalReleasePerformed": false,
+  "pixInsightStarted": false,
+  "schema": "BKL046_R17_ARCHIVE_MEMBER_IDENTITY_V1"
+}
