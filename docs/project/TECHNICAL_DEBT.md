@@ -1,5 +1,9 @@
 # Technical Debt Register
 
+## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
+
+C8 2 s e Skywatcher Copy 1 s, dai precedenti 3 s; esposizioni e altre impostazioni invariate. Backup preventivo privato su J: con CRC PASS e readback completo PASS: due profili conformi ai preparati, altri 15 file byte-identici. TEST attivo preservato; nessun caricamento dei profili o azionamento. **Collaudo sul cielo da effettuare**, senza precisione o risparmio temporale misurati. [Stato, backup e rollback della sola riduzione](../operations/nina-autofocus-platesolver-2026-12-08.md#aggiornamento-autorizzato-dellassestamento-8-dicembre-2026).
+
 ## N.I.N.A. — residui autofocus, 8 dicembre 2026
 
 Analisi storica e configurazioni salvate non chiudono il collaudo sul cielo: restano ripetibilità del Copy, stelle/saturazione per filtro, Extreme 10 s e C8 narrowband 15 s, backlash/verso C8, offset filtri e recovery delle sequenze. Nessun automatismo termico o Fast Focus attivato. [Dossier e criteri futuri](../operations/nina-autofocus-platesolver-2026-12-08.md#residui-da-verificare-sul-cielo-fuori-da-questo-intervento). ASTAP/D80 provato standalone su copie, non centratura hardware; nessuna milestone scientifica promossa.

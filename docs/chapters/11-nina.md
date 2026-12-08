@@ -1,7 +1,7 @@
 # Capitolo 11 — N.I.N.A.
 
 **Codice capitolo:** DSG-CH-011  
-**Revisione:** 0.5  
+**Revisione:** 0.6  
 **Stato:** Bozza consolidata
 
 ## 11.1 Scopo
@@ -94,7 +94,7 @@ L'autofocus viene eseguito:
 
 ### Configurazione salvata l’8 dicembre 2026
 
-Iperbole pesata asimmetrica C8, simmetrica Copy; passo 200/5000, offset iniziale 4/3, un frame per punto, settle 3 s, due tentativi, timeout 600 s e R² 0,85. Pausa guida C8 sì/Copy no. Offset differenziali dei filtri non calibrati, disabilitati.
+Iperbole pesata asimmetrica C8, simmetrica Copy; passo 200/5000, offset iniziale 4/3, un frame per punto, assestamento 2 s C8/1 s Copy, due tentativi, timeout 600 s e R² 0,85. Pausa guida C8 sì/Copy no. Offset differenziali dei filtri non calibrati, disabilitati.
 
 Tempi AF C8: L-Pro/L 6 s, RGB 10 s, Hα/SII/OIII 15 s, bin 2×2, gain/offset 15/132. Copy: LPRO/UHC 5 s, Extreme 10 s iniziali prudenziali, bin 1×1, gain/offset 910/99. Gli override gain/offset fissano i valori camera esistenti senza modificare le LIGHT. Nessuna nuova calibrazione fisica, misura di backlash o attivazione Fast Focus.
 
