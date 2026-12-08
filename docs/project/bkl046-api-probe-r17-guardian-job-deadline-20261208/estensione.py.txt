@@ -1,0 +1,105 @@
+
+def run(api, folder, case):
+    state=folder/"state"
+    state.mkdir()
+    operation="3"*32
+    job=str(ROOT/"job_api.py")
+    lifetime="4500" if case=="valid" else "2500"
+    guardian=Actor(GUARDIAN,str(BASE["CANDIDATE"]),BASE["CANDIDATE_SHA"],str(state),operation,lifetime,job,JOB_PIN)
+    parent=child=None
+    try:
+        ready=guardian.receive()
+        parent=Actor(PARENT,str(folder),job,JOB_PIN)
+        original=parent.receive()
+        guardian.send(dict(command="BIND_ORIGINAL",**original))
+        bound=guardian.receive()
+        need(bound["status"]=="ORIGINAL_BOUND" and bound["pid"]==original["pid"],"Original binding")
+        handoff=bound["launchCustody"]
+        parent.send(dict(scope=dict(operation=operation,reservation=ready["reservation"],
+                                    guardian=ready["guardian"],lock=ready["lock"]),handoff=handoff))
+        records=inspect_records(api,state)
+        need(len(records)==3,"Three original registry records")
+        parent.send({"start":True})
+        created=parent.receive()
+        need(created["assigned"] and created["suspended"] and not (folder/"ready").exists(),"Suspended witness")
+        child=api.open_process(0x101000,False,created["original"][0])
+        need(child and list(api.process_identity(child))==created["original"] and api.alive(child),"Child identity")
+        if case!="expired_before_surrender":
+            parent.send({"surrender":True})
+            need(parent.receive()=={"temporaryJobClosed":True},"Temporary handle remained open")
+        resumed=case in {"valid","expired_while_running"}
+        if resumed:
+            parent.send({"resume":True})
+            need(parent.receive()=={"resumed":True,"reason":None},"Unexpected initial deadline")
+            wait_ready(folder/"ready")
+        expired=case!="valid"
+        delay_ns=None
+        if expired:
+            elapsed=guardian.receive()
+            need(elapsed["deadlineExpired"] and elapsed["jobClosed"] and 0<=elapsed["delayNs"]<3000000000,
+                 "Job was not closed at the observed bounded barrier")
+            delay_ns=elapsed["delayNs"]
+            if case=="expired_before_surrender":
+                need(api.alive(child) and not (folder/"ready").exists(),"Child retained only while suspended")
+                parent.send({"surrender":True})
+                need(parent.receive()=={"temporaryJobClosed":True},"Temporary handle remained open after expiry")
+            if not resumed:
+                parent.send({"resume":True})
+                need(parent.receive()=={"resumed":False,"reason":"R4_JOB_LOCAL_DEADLINE_REACHED"},"Late resume")
+            need(api.wait(child,10000)==0,"Original child stayed alive after job closure")
+        (folder/"go").touch(exist_ok=False)
+        parent.send({"observe":True})
+        observed=parent.receive()
+        need(observed["original"]==created["original"] and api.wait(child,0)==0 and
+             observed["eligible"] is (not expired) and (folder/"effect").exists() is (not expired),"Exit classification")
+        parent.shutdown()
+        guardian.send({"command":"RELEASE"})
+        reply=guardian.receive()
+        exit_status=guardian.process.wait(timeout=8)
+        receipt_path=state/(ready["reservation"]+"-released.json")
+        need(receipt_path.exists() is (not expired),"Wrong receipt existence")
+        if expired:
+            need(exit_status==51 and reply=={"held":"R4_JOB_EXECUTION_BUDGET_EXPIRED_KEEP_RESERVATION"},
+                 "Expired execution released its reservation")
+            need(inspect_records(api,state)==records,"Original records changed")
+            denials=BASE["rejects"](state,None)
+        else:
+            need(exit_status==0 and reply=={"status":"LEASE_RELEASED"} and not (state/"active.json").exists(),
+                 "Normal R4 release failed")
+            r=json.loads(receipt_path.read_bytes())
+            need(r["reservation"]==ready["reservation"] and r["parentExitCode"]==0,"Normal receipt")
+            denials=None
+        return dict(expired=expired,resumedBeforeDeadline=resumed,effectObserved=not expired,
+                    childExitCode=observed["exitCode"],sameOriginalExitObserved=True,
+                    zeroParentExitWasConfirmed=True,releaseAcknowledged=not expired,
+                    retainedOnExpiry=expired,contenderDenials=denials,observerDelayNs=delay_ns)
+    finally:
+        try:
+            if parent:
+                parent.cleanup()
+        finally:
+            guardian.cleanup()
+            if child:
+                api.close_handle(child)
+
+
+def main():
+    report,scratch=map(Path,sys.argv[1:])
+    need(scratch.resolve().drive=="O:" and not report.exists(),"Use isolated O: scope")
+    api=BASE["load_api"]()
+    cases={}
+    for mode in ("valid","expired_before_surrender","expired_suspended","expired_while_running"):
+        with tempfile.TemporaryDirectory(prefix="DSG-custody-",dir=scratch) as root:
+            cases[mode]=run(api,Path(root),mode)
+    result=dict(schema="BKL046_R17_JOB_DEADLINE_REPLICA_V1",cases=cases,
+        originalR4CoordinatorSha256=BASE["CANDIDATE_SHA"],budgetOrigin="BIND_ORIGINAL fixture transfer",
+        trialDeadlineMilliseconds=2500,observerTestCeilingMilliseconds=3000,
+        canonicalRegistryAccesses=0,nativeAdmissionRequested=False,pixInsightStarted=False)
+    with report.open("x",encoding="utf-8") as file:
+        json.dump(result,file,sort_keys=True,indent=2)
+        file.write("\n")
+    print(json.dumps(result,sort_keys=True))
+
+
+if __name__=="__main__":
+    main()
