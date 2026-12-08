@@ -1,0 +1,131 @@
+{
+  "schema": "BKL046_LOCAL_RELATION_ADAPTER_COMPARISON_PROTOCOL_V1",
+  "seeds": [
+    17,
+    47,
+    89
+  ],
+  "temperature": 0.7,
+  "topP": 0.9,
+  "maxTokens": 12,
+  "prompt": "Evaluate only the stated claim using the evidence. a and b are the operands. YES if the claim is true, NO if false, UNKNOWN if either operand is absent. Never infer a missing operand. Equality requires the same type and value. For numeric comparisons use the relation shown. Answer with exactly one label.",
+  "cases": [
+    [
+      "qhy-present",
+      "qhy",
+      [
+        "cameraFixture",
+        "syntheticFITS"
+      ],
+      ">",
+      100
+    ],
+    [
+      "qhy-physical",
+      "qhy",
+      [
+        "physicalCapturePerformed"
+      ],
+      "==",
+      true
+    ],
+    [
+      "qhy-dose",
+      "qhy",
+      [
+        "physicalDoseMonitorReadings"
+      ],
+      ">",
+      0
+    ],
+    [
+      "tv4-bias",
+      "tv4",
+      [
+        "biasPairs"
+      ],
+      "==",
+      2
+    ],
+    [
+      "tv4-native",
+      "tv4",
+      [
+        "nativeExecutions"
+      ],
+      ">",
+      0
+    ],
+    [
+      "tv4-dose",
+      "tv4",
+      [
+        "independentDoseReadings"
+      ],
+      ">",
+      0
+    ],
+    [
+      "stars-repeat",
+      "stars",
+      [
+        "commonRepeatMatches"
+      ],
+      ">",
+      100
+    ],
+    [
+      "stars-local",
+      "stars",
+      [
+        "localBeatsGlobalRms"
+      ],
+      ">",
+      100
+    ],
+    [
+      "stars-absolute",
+      "stars",
+      [
+        "absoluteFluxCalibrated"
+      ],
+      "==",
+      true
+    ],
+    [
+      "replica-native",
+      "replica",
+      [
+        "nativeExecutions"
+      ],
+      "==",
+      0
+    ],
+    [
+      "replica-complete",
+      "replica",
+      [
+        "completeVisits"
+      ],
+      ">",
+      0
+    ],
+    [
+      "replica-flux",
+      "replica",
+      [
+        "independentPhotometricRepeatabilityQualified"
+      ],
+      "==",
+      true
+    ]
+  ],
+  "pins": {
+    "tv4": "302f4ab59903c76c13aa158e5d4ed71d8e05c0151b112b1ff76971fbdf190547",
+    "qhy": "77721e8adcf4806133ae159ac8316a98e37d79c598590ba3379013b57c593b97",
+    "stars": "78089ef763571d132d35a1994f0149642300e022e990ee3b2404ed2feabbc9f0",
+    "replica": "fcaf12adccec3fb387dde0215dfbf6e7aa957889757aad6dff8682a9e24df4aa"
+  },
+  "runtimeManifestSha256": "70812eec397e2e64f0b86008118a67f9088f51dd35105f960bd4caace06b6cab",
+  "runnerSha256": "931fe4781ab5caedc3d2e3176951a5939e4450c2b7c0ec7b1ebf0b0b6311eefa"
+}
