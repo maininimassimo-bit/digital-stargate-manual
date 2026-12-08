@@ -1,0 +1,46 @@
+{
+  "schema": "BKL046_INSTALLED_R4_WITNESS_REPLICA_V1",
+  "installedGuardianSha256": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335",
+  "cases": {
+    "successful": {
+      "activeRetained": false,
+      "releaseReceipt": true,
+      "originalRecord": true,
+      "excludedClients": [
+        "BKL-049",
+        "BKL-051"
+      ]
+    },
+    "wrong_create": {
+      "activeRetained": true,
+      "releaseReceipt": false,
+      "originalRecord": false,
+      "excludedClients": [
+        "BKL-049",
+        "BKL-051"
+      ]
+    },
+    "released_early": {
+      "activeRetained": true,
+      "releaseReceipt": false,
+      "originalRecord": true,
+      "excludedClients": [
+        "BKL-049",
+        "BKL-051"
+      ]
+    },
+    "lost_transport": {
+      "activeRetained": true,
+      "releaseReceipt": false,
+      "originalRecord": true,
+      "excludedClients": [
+        "BKL-049",
+        "BKL-051"
+      ]
+    }
+  },
+  "realScanner": true,
+  "canonicalStateFilesAccessed": 0,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false
+}
