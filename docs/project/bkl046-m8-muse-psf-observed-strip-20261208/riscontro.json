@@ -1,0 +1,3112 @@
+{
+  "cubes": [
+    {
+      "arcfile": "ADP.2023-09-01T12:56:41.557",
+      "sha256": "7fc6a86337247d3c0c920ad0c1e56019a5899576bb16d6dc36805d1115a8b036"
+    },
+    {
+      "arcfile": "ADP.2023-08-30T11:07:04.738",
+      "sha256": "fa195ee57fb282d007ae054932fc8eb8d65adcffdf845b89cc3892df490e7eb5"
+    },
+    {
+      "arcfile": "ADP.2023-08-31T15:47:56.161",
+      "sha256": "102d52ca617683b32e5956b76083dcb063c4566208346649d3f46691d30c1d3d"
+    }
+  ],
+  "effectivePsfMeasured": false,
+  "exploratoryRebin": true,
+  "fitMetric": "NB659Lines",
+  "gaussianSigmaArcsec": [
+    0.5,
+    0.75,
+    1.0
+  ],
+  "heldOutcomesUsedForFit": false,
+  "kernelRadiusArcsec": 2,
+  "nativeExecutions": 0,
+  "pairs": [
+    {
+      "grids": [
+        {
+          "cases": [
+            {
+              "axis": "x",
+              "cutCell": -0.5,
+              "excludedCenterAxis": 0,
+              "guardedTraining": 2,
+              "held": [
+                [
+                  0,
+                  -14
+                ],
+                [
+                  1,
+                  -14
+                ],
+                [
+                  2,
+                  -14
+                ],
+                [
+                  3,
+                  -14
+                ],
+                [
+                  4,
+                  -14
+                ],
+                [
+                  5,
+                  -14
+                ],
+                [
+                  6,
+                  -14
+                ],
+                [
+                  7,
+                  -14
+                ],
+                [
+                  8,
+                  -14
+                ],
+                [
+                  9,
+                  -14
+                ],
+                [
+                  10,
+                  -14
+                ],
+                [
+                  11,
+                  -14
+                ],
+                [
+                  12,
+                  -14
+                ],
+                [
+                  13,
+                  -14
+                ]
+              ],
+              "models": {
+                "blurEitherGain": {
+                  "blur": {
+                    "side": "right",
+                    "sigmaArcsec": 1.0
+                  },
+                  "gain": 3.0032778222178758,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 138.69474195215008,
+                      "improved": false,
+                      "rmsRatioToIdentity": 2.3272477035618584,
+                      "sse": 751.1820778692469
+                    },
+                    "NB659Lines": {
+                      "identitySse": 92.42636541340711,
+                      "improved": false,
+                      "rmsRatioToIdentity": 3.447551004701157,
+                      "sse": 1098.543541700144
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 88.78592518280075,
+                      "improved": false,
+                      "rmsRatioToIdentity": 3.6371559660048725,
+                      "sse": 1174.5404382699764
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 315.41950474592596
+                },
+                "blurLeft": {
+                  "blur": {
+                    "side": "left",
+                    "sigmaArcsec": 0.5
+                  },
+                  "gain": 1.0,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 138.69474195215008,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9828771449810969,
+                      "sse": 133.98570624701654
+                    },
+                    "NB659Lines": {
+                      "identitySse": 92.42636541340711,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9686556845995303,
+                      "sse": 86.72308888723062
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 88.78592518280075,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9678972332914348,
+                      "sse": 83.17687917274769
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 444.31720182823966
+                },
+                "blurRight": {
+                  "blur": {
+                    "side": "right",
+                    "sigmaArcsec": 1.0
+                  },
+                  "gain": 1.0,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 138.69474195215008,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9259009524171071,
+                      "sse": 118.90197228500006
+                    },
+                    "NB659Lines": {
+                      "identitySse": 92.42636541340711,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9064781201602002,
+                      "sse": 75.94698313549615
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 88.78592518280075,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9051268922362781,
+                      "sse": 72.73828570516196
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 380.4827697464596
+                },
+                "gain": {
+                  "blur": {
+                    "side": "none",
+                    "sigmaArcsec": 0
+                  },
+                  "gain": 2.9614076266820555,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 138.69474195215008,
+                      "improved": false,
+                      "rmsRatioToIdentity": 2.3336766455191245,
+                      "sse": 755.3380397521341
+                    },
+                    "NB659Lines": {
+                      "identitySse": 92.42636541340711,
+                      "improved": false,
+                      "rmsRatioToIdentity": 3.4358739979715422,
+                      "sse": 1091.114513778916
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 88.78592518280075,
+                      "improved": false,
+                      "rmsRatioToIdentity": 3.6217902782558777,
+                      "sse": 1164.6373714746157
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 381.14883522767235
+                },
+                "identity": {
+                  "blur": {
+                    "side": "none",
+                    "sigmaArcsec": 0
+                  },
+                  "gain": 1.0,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 138.69474195215008,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0,
+                      "sse": 138.69474195215008
+                    },
+                    "NB659Lines": {
+                      "identitySse": 92.42636541340711,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0,
+                      "sse": 92.42636541340711
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 88.78592518280075,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0,
+                      "sse": 88.78592518280075
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 443.5207686136772
+                }
+              },
+              "status": "EVALUATED",
+              "training": [
+                [
+                  -14,
+                  -14
+                ],
+                [
+                  -13,
+                  -14
+                ],
+                [
+                  -12,
+                  -14
+                ],
+                [
+                  -11,
+                  -14
+                ],
+                [
+                  -10,
+                  -14
+                ],
+                [
+                  -9,
+                  -14
+                ],
+                [
+                  -8,
+                  -14
+                ],
+                [
+                  -7,
+                  -14
+                ],
+                [
+                  -6,
+                  -14
+                ],
+                [
+                  -5,
+                  -14
+                ],
+                [
+                  -4,
+                  -14
+                ],
+                [
+                  -3,
+                  -14
+                ]
+              ],
+              "trainingDirection": "lower"
+            },
+            {
+              "axis": "x",
+              "cutCell": -0.5,
+              "excludedCenterAxis": 0,
+              "guardedTraining": 2,
+              "held": [
+                [
+                  -14,
+                  -14
+                ],
+                [
+                  -13,
+                  -14
+                ],
+                [
+                  -12,
+                  -14
+                ],
+                [
+                  -11,
+                  -14
+                ],
+                [
+                  -10,
+                  -14
+                ],
+                [
+                  -9,
+                  -14
+                ],
+                [
+                  -8,
+                  -14
+                ],
+                [
+                  -7,
+                  -14
+                ],
+                [
+                  -6,
+                  -14
+                ],
+                [
+                  -5,
+                  -14
+                ],
+                [
+                  -4,
+                  -14
+                ],
+                [
+                  -3,
+                  -14
+                ],
+                [
+                  -2,
+                  -14
+                ],
+                [
+                  -1,
+                  -14
+                ]
+              ],
+              "models": {
+                "blurEitherGain": {
+                  "blur": {
+                    "side": "right",
+                    "sigmaArcsec": 1.0
+                  },
+                  "gain": 0.4038208847177603,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 77.1881650486268,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.978256509118407,
+                      "sse": 73.86797769685164
+                    },
+                    "NB659Lines": {
+                      "identitySse": 463.65708099762674,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0105894113391787,
+                      "sse": 473.52878457968575
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 510.1415801481365,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.014539257544677,
+                      "sse": 525.0835786178847
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 11.223243367799494
+                },
+                "blurLeft": {
+                  "blur": {
+                    "side": "left",
+                    "sigmaArcsec": 1.0
+                  },
+                  "gain": 1.0,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 77.1881650486268,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9859612004998106,
+                      "sse": 75.03611955550738
+                    },
+                    "NB659Lines": {
+                      "identitySse": 463.65708099762674,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.007646081999939,
+                      "sse": 470.7745077044779
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 510.1415801481365,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0078402389496828,
+                      "sse": 518.172201990898
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 65.3073803832295
+                },
+                "blurRight": {
+                  "blur": {
+                    "side": "right",
+                    "sigmaArcsec": 1.0
+                  },
+                  "gain": 1.0,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 77.1881650486268,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.8144320471343622,
+                      "sse": 51.19887586760757
+                    },
+                    "NB659Lines": {
+                      "identitySse": 463.65708099762674,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9232683566031935,
+                      "sse": 395.23263610856895
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 510.1415801481365,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9272440874404924,
+                      "sse": 438.6103428295757
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 67.76391162525441
+                },
+                "gain": {
+                  "blur": {
+                    "side": "none",
+                    "sigmaArcsec": 0
+                  },
+                  "gain": 0.3816172257917537,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 77.1881650486268,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.1669318623710085,
+                      "sse": 105.10943778537182
+                    },
+                    "NB659Lines": {
+                      "identitySse": 463.65708099762674,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0879749653944246,
+                      "sse": 548.8260301196556
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 510.1415801481365,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0880974133276744,
+                      "sse": 603.9851749172534
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 22.345371147001313
+                },
+                "identity": {
+                  "blur": {
+                    "side": "none",
+                    "sigmaArcsec": 0
+                  },
+                  "gain": 1.0,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 77.1881650486268,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0,
+                      "sse": 77.1881650486268
+                    },
+                    "NB659Lines": {
+                      "identitySse": 463.65708099762674,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0,
+                      "sse": 463.65708099762674
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 510.1415801481365,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0,
+                      "sse": 510.1415801481365
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 83.17598335331074
+                }
+              },
+              "status": "EVALUATED",
+              "training": [
+                [
+                  2,
+                  -14
+                ],
+                [
+                  3,
+                  -14
+                ],
+                [
+                  4,
+                  -14
+                ],
+                [
+                  5,
+                  -14
+                ],
+                [
+                  6,
+                  -14
+                ],
+                [
+                  7,
+                  -14
+                ],
+                [
+                  8,
+                  -14
+                ],
+                [
+                  9,
+                  -14
+                ],
+                [
+                  10,
+                  -14
+                ],
+                [
+                  11,
+                  -14
+                ],
+                [
+                  12,
+                  -14
+                ],
+                [
+                  13,
+                  -14
+                ]
+              ],
+              "trainingDirection": "upper"
+            },
+            {
+              "axis": "y",
+              "cutCell": -14.0,
+              "excludedCenterAxis": 28,
+              "guardedTraining": 0,
+              "held": [],
+              "status": "INSUFFICIENT_SUPPORT",
+              "training": [],
+              "trainingDirection": "lower"
+            },
+            {
+              "axis": "y",
+              "cutCell": -14.0,
+              "excludedCenterAxis": 28,
+              "guardedTraining": 0,
+              "held": [],
+              "status": "INSUFFICIENT_SUPPORT",
+              "training": [],
+              "trainingDirection": "upper"
+            }
+          ],
+          "commonSkyFullFootprint": 116,
+          "occupiedBlocks": 31,
+          "phaseArcsec": 0,
+          "referencePhaseArcsec": 0,
+          "retainedBlocks": 28,
+          "support": [
+            {
+              "cell": [
+                -14,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                -13,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                -12,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                -11,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                -10,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                -9,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                -8,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                -7,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                -6,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                -5,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                -4,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                -3,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                -2,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                -1,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                0,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                1,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                2,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                3,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                4,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                5,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                6,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                7,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                8,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                9,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                10,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                11,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                11,
+                -13
+              ],
+              "matchedCenters": 1
+            },
+            {
+              "cell": [
+                12,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                14,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                -13
+              ],
+              "matchedCenters": 1
+            }
+          ]
+        },
+        {
+          "cases": [
+            {
+              "axis": "x",
+              "cutCell": 0,
+              "excludedCenterAxis": 0,
+              "guardedTraining": 0,
+              "held": [],
+              "status": "INSUFFICIENT_SUPPORT",
+              "training": [],
+              "trainingDirection": "lower"
+            },
+            {
+              "axis": "x",
+              "cutCell": 0,
+              "excludedCenterAxis": 0,
+              "guardedTraining": 0,
+              "held": [],
+              "status": "INSUFFICIENT_SUPPORT",
+              "training": [],
+              "trainingDirection": "upper"
+            },
+            {
+              "axis": "y",
+              "cutCell": 0,
+              "excludedCenterAxis": 0,
+              "guardedTraining": 0,
+              "held": [],
+              "status": "INSUFFICIENT_SUPPORT",
+              "training": [],
+              "trainingDirection": "lower"
+            },
+            {
+              "axis": "y",
+              "cutCell": 0,
+              "excludedCenterAxis": 0,
+              "guardedTraining": 0,
+              "held": [],
+              "status": "INSUFFICIENT_SUPPORT",
+              "training": [],
+              "trainingDirection": "upper"
+            }
+          ],
+          "commonSkyFullFootprint": 116,
+          "occupiedBlocks": 58,
+          "phaseArcsec": 1,
+          "referencePhaseArcsec": 2,
+          "retainedBlocks": 0,
+          "support": [
+            {
+              "cell": [
+                -15,
+                -15
+              ],
+              "matchedCenters": 1
+            },
+            {
+              "cell": [
+                -15,
+                -14
+              ],
+              "matchedCenters": 1
+            },
+            {
+              "cell": [
+                -14,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -14,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -13,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -13,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -12,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -12,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -11,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -11,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -10,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -10,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -9,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -9,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -8,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -8,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -7,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -7,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -6,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -6,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -5,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -5,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -4,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -4,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -3,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -3,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -2,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -2,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -1,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                -1,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                0,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                0,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                1,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                1,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                2,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                2,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                3,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                3,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                4,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                4,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                5,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                5,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                6,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                6,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                7,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                7,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                8,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                8,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                9,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                9,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                10,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                10,
+                -14
+              ],
+              "matchedCenters": 3
+            },
+            {
+              "cell": [
+                11,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                11,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                12,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                12,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                13,
+                -15
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                13,
+                -14
+              ],
+              "matchedCenters": 3
+            }
+          ]
+        }
+      ],
+      "left": "ADP.2023-09-01T12:56:41.557",
+      "right": "ADP.2023-08-30T11:07:04.738"
+    },
+    {
+      "grids": [
+        {
+          "cases": [
+            {
+              "axis": "x",
+              "cutCell": 13,
+              "excludedCenterAxis": 9,
+              "guardedTraining": 0,
+              "held": [
+                [
+                  14,
+                  -13
+                ],
+                [
+                  14,
+                  -12
+                ],
+                [
+                  14,
+                  -11
+                ],
+                [
+                  14,
+                  -10
+                ]
+              ],
+              "status": "INSUFFICIENT_SUPPORT",
+              "training": [],
+              "trainingDirection": "lower"
+            },
+            {
+              "axis": "x",
+              "cutCell": 13,
+              "excludedCenterAxis": 9,
+              "guardedTraining": 0,
+              "held": [],
+              "status": "INSUFFICIENT_SUPPORT",
+              "training": [
+                [
+                  14,
+                  -13
+                ],
+                [
+                  14,
+                  -12
+                ],
+                [
+                  14,
+                  -11
+                ],
+                [
+                  14,
+                  -10
+                ]
+              ],
+              "trainingDirection": "upper"
+            },
+            {
+              "axis": "y",
+              "cutCell": 7,
+              "excludedCenterAxis": 1,
+              "guardedTraining": 1,
+              "held": [
+                [
+                  13,
+                  8
+                ],
+                [
+                  13,
+                  9
+                ],
+                [
+                  13,
+                  10
+                ],
+                [
+                  13,
+                  11
+                ],
+                [
+                  13,
+                  12
+                ],
+                [
+                  13,
+                  13
+                ]
+              ],
+              "models": {
+                "blurEitherGain": {
+                  "blur": {
+                    "side": "right",
+                    "sigmaArcsec": 1.0
+                  },
+                  "gain": 0.23468890995518427,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 14.27101274053681,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9726887841545037,
+                      "sse": 13.502140106192648
+                    },
+                    "NB659Lines": {
+                      "identitySse": 34.684491787009996,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.700831605690933,
+                      "sse": 17.03580631138046
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 44.62712750685395,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.6563203748282045,
+                      "sse": 19.223422323019683
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 23.71625663242807
+                },
+                "blurLeft": {
+                  "blur": {
+                    "side": "left",
+                    "sigmaArcsec": 1.0
+                  },
+                  "gain": 1.0,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 14.27101274053681,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9368138080875603,
+                      "sse": 12.52452778576793
+                    },
+                    "NB659Lines": {
+                      "identitySse": 34.684491787009996,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.1022612068319166,
+                      "sse": 42.140955787581376
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 44.62712750685395,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0923838038437261,
+                      "sse": 53.25365723889787
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 105.06797405668432
+                },
+                "blurRight": {
+                  "blur": {
+                    "side": "right",
+                    "sigmaArcsec": 1.0
+                  },
+                  "gain": 1.0,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 14.27101274053681,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.043325008088365,
+                      "sse": 15.53438372010365
+                    },
+                    "NB659Lines": {
+                      "identitySse": 34.684491787009996,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9870613817168741,
+                      "sse": 33.792759443815584
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 44.62712750685395,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9918191205096749,
+                      "sse": 43.89993595294489
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 75.85369389993645
+                },
+                "gain": {
+                  "blur": {
+                    "side": "none",
+                    "sigmaArcsec": 0
+                  },
+                  "gain": 0.1370615046588666,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 14.27101274053681,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9357196774032832,
+                      "sse": 12.495289387042627
+                    },
+                    "NB659Lines": {
+                      "identitySse": 34.684491787009996,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.7750018307620061,
+                      "sse": 20.83247130321627
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 44.62712750685395,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.7422937916027788,
+                      "sse": 24.589550516378765
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 69.9281533170951
+                },
+                "identity": {
+                  "blur": {
+                    "side": "none",
+                    "sigmaArcsec": 0
+                  },
+                  "gain": 1.0,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 14.27101274053681,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0,
+                      "sse": 14.27101274053681
+                    },
+                    "NB659Lines": {
+                      "identitySse": 34.684491787009996,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0,
+                      "sse": 34.684491787009996
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 44.62712750685395,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0,
+                      "sse": 44.62712750685395
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 136.2159147838727
+                }
+              },
+              "status": "EVALUATED",
+              "training": [
+                [
+                  13,
+                  5
+                ],
+                [
+                  14,
+                  -13
+                ],
+                [
+                  14,
+                  -12
+                ],
+                [
+                  14,
+                  -11
+                ],
+                [
+                  14,
+                  -10
+                ]
+              ],
+              "trainingDirection": "lower"
+            },
+            {
+              "axis": "y",
+              "cutCell": 7,
+              "excludedCenterAxis": 1,
+              "guardedTraining": 1,
+              "held": [
+                [
+                  13,
+                  5
+                ],
+                [
+                  13,
+                  6
+                ],
+                [
+                  14,
+                  -13
+                ],
+                [
+                  14,
+                  -12
+                ],
+                [
+                  14,
+                  -11
+                ],
+                [
+                  14,
+                  -10
+                ]
+              ],
+              "models": {
+                "blurEitherGain": {
+                  "blur": {
+                    "side": "left",
+                    "sigmaArcsec": 1.0
+                  },
+                  "gain": 0.4118275995203795,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 110.86863652179505,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.7344295969397956,
+                      "sse": 59.80108271712513
+                    },
+                    "NB659Lines": {
+                      "identitySse": 150.51523304241593,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.6762543843023145,
+                      "sse": 68.8336252141996
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 155.7991206755279,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.6707112277925658,
+                      "sse": 70.08678769211997
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 8.314645855894364
+                },
+                "blurLeft": {
+                  "blur": {
+                    "side": "left",
+                    "sigmaArcsec": 0.5
+                  },
+                  "gain": 1.0,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 110.86863652179505,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9790205097768566,
+                      "sse": 106.26549918179188
+                    },
+                    "NB659Lines": {
+                      "identitySse": 150.51523304241593,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9737761978331393,
+                      "sse": 142.72457714309988
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 155.7991206755279,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9732012458540557,
+                      "sse": 147.56056677000913
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 36.17530911295272
+                },
+                "blurRight": {
+                  "blur": {
+                    "side": "right",
+                    "sigmaArcsec": 1.0
+                  },
+                  "gain": 1.0,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 110.86863652179505,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.735682048109753,
+                      "sse": 60.00521882356284
+                    },
+                    "NB659Lines": {
+                      "identitySse": 150.51523304241593,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.7711205219643305,
+                      "sse": 89.50040031504929
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 155.7991206755279,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.7788683311725685,
+                      "sse": 94.51333625411925
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 33.705059597606436
+                },
+                "gain": {
+                  "blur": {
+                    "side": "none",
+                    "sigmaArcsec": 0
+                  },
+                  "gain": 0.4397980971718533,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 110.86863652179505,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.766539090456549,
+                      "sse": 65.14443483044487
+                    },
+                    "NB659Lines": {
+                      "identitySse": 150.51523304241593,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.7203036906155272,
+                      "sse": 78.092933182733
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 155.7991206755279,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.7151103940402748,
+                      "sse": 79.67300235704211
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 8.607285588963006
+                },
+                "identity": {
+                  "blur": {
+                    "side": "none",
+                    "sigmaArcsec": 0
+                  },
+                  "gain": 1.0,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 110.86863652179505,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0,
+                      "sse": 110.86863652179505
+                    },
+                    "NB659Lines": {
+                      "identitySse": 150.51523304241593,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0,
+                      "sse": 150.51523304241593
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 155.7991206755279,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0,
+                      "sse": 155.7991206755279
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 34.3620392538503
+                }
+              },
+              "status": "EVALUATED",
+              "training": [
+                [
+                  13,
+                  9
+                ],
+                [
+                  13,
+                  10
+                ],
+                [
+                  13,
+                  11
+                ],
+                [
+                  13,
+                  12
+                ],
+                [
+                  13,
+                  13
+                ]
+              ],
+              "trainingDirection": "upper"
+            }
+          ],
+          "commonSkyFullFootprint": 144,
+          "occupiedBlocks": 58,
+          "phaseArcsec": 0,
+          "referencePhaseArcsec": 0,
+          "retainedBlocks": 13,
+          "support": [
+            {
+              "cell": [
+                13,
+                -14
+              ],
+              "matchedCenters": 1
+            },
+            {
+              "cell": [
+                13,
+                -13
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                13,
+                -12
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                13,
+                -11
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                13,
+                -10
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                13,
+                -9
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                13,
+                -8
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                13,
+                -7
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                13,
+                -6
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                13,
+                -5
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                13,
+                -4
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                13,
+                -3
+              ],
+              "matchedCenters": 3
+            },
+            {
+              "cell": [
+                13,
+                -2
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                13,
+                -1
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                13,
+                0
+              ],
+              "matchedCenters": 3
+            },
+            {
+              "cell": [
+                13,
+                1
+              ],
+              "matchedCenters": 3
+            },
+            {
+              "cell": [
+                13,
+                2
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                13,
+                3
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                13,
+                4
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                13,
+                5
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                6
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                7
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                8
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                9
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                10
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                11
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                12
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                13
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                -13
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                14,
+                -12
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                14,
+                -11
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                14,
+                -10
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                14,
+                -9
+              ],
+              "matchedCenters": 3
+            },
+            {
+              "cell": [
+                14,
+                -8
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                -7
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                -6
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                -5
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                -4
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                -3
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                -2
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                -1
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                0
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                1
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                2
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                3
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                4
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                5
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                6
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                7
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                8
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                9
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                10
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                11
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                12
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                13
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                14
+              ],
+              "matchedCenters": 1
+            }
+          ]
+        },
+        {
+          "cases": [
+            {
+              "axis": "x",
+              "cutCell": 13.0,
+              "excludedCenterAxis": 28,
+              "guardedTraining": 0,
+              "held": [],
+              "status": "INSUFFICIENT_SUPPORT",
+              "training": [],
+              "trainingDirection": "lower"
+            },
+            {
+              "axis": "x",
+              "cutCell": 13.0,
+              "excludedCenterAxis": 28,
+              "guardedTraining": 0,
+              "held": [],
+              "status": "INSUFFICIENT_SUPPORT",
+              "training": [],
+              "trainingDirection": "upper"
+            },
+            {
+              "axis": "y",
+              "cutCell": -0.5,
+              "excludedCenterAxis": 0,
+              "guardedTraining": 2,
+              "held": [
+                [
+                  13,
+                  0
+                ],
+                [
+                  13,
+                  1
+                ],
+                [
+                  13,
+                  2
+                ],
+                [
+                  13,
+                  3
+                ],
+                [
+                  13,
+                  4
+                ],
+                [
+                  13,
+                  5
+                ],
+                [
+                  13,
+                  6
+                ],
+                [
+                  13,
+                  7
+                ],
+                [
+                  13,
+                  8
+                ],
+                [
+                  13,
+                  9
+                ],
+                [
+                  13,
+                  10
+                ],
+                [
+                  13,
+                  11
+                ],
+                [
+                  13,
+                  12
+                ],
+                [
+                  13,
+                  13
+                ]
+              ],
+              "models": {
+                "blurEitherGain": {
+                  "status": "REJECT_NONPOSITIVE_OR_RANK"
+                },
+                "blurLeft": {
+                  "blur": {
+                    "side": "left",
+                    "sigmaArcsec": 1.0
+                  },
+                  "gain": 1.0,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 79.30901229748194,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9539491159896214,
+                      "sse": 72.1727013918465
+                    },
+                    "NB659Lines": {
+                      "identitySse": 145.76788579412434,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0336982427658614,
+                      "sse": 155.75765886630973
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 177.33503689652613,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0371565089143437,
+                      "sse": 190.75816849845222
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 122.03143999754826
+                },
+                "blurRight": {
+                  "blur": {
+                    "side": "right",
+                    "sigmaArcsec": 1.0
+                  },
+                  "gain": 1.0,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 79.30901229748194,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9242977615000649,
+                      "sse": 67.75577915001276
+                    },
+                    "NB659Lines": {
+                      "identitySse": 145.76788579412434,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9254572917446086,
+                      "sse": 124.84599589894188
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 177.33503689652613,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9333377397996127,
+                      "sse": 154.4799796855785
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 133.69355598143466
+                },
+                "gain": {
+                  "status": "REJECT_NONPOSITIVE_OR_RANK"
+                },
+                "identity": {
+                  "blur": {
+                    "side": "none",
+                    "sigmaArcsec": 0
+                  },
+                  "gain": 1.0,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 79.30901229748194,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0,
+                      "sse": 79.30901229748194
+                    },
+                    "NB659Lines": {
+                      "identitySse": 145.76788579412434,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0,
+                      "sse": 145.76788579412434
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 177.33503689652613,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0,
+                      "sse": 177.33503689652613
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 146.34856747141384
+                }
+              },
+              "status": "EVALUATED",
+              "training": [
+                [
+                  13,
+                  -14
+                ],
+                [
+                  13,
+                  -13
+                ],
+                [
+                  13,
+                  -12
+                ],
+                [
+                  13,
+                  -11
+                ],
+                [
+                  13,
+                  -10
+                ],
+                [
+                  13,
+                  -9
+                ],
+                [
+                  13,
+                  -8
+                ],
+                [
+                  13,
+                  -7
+                ],
+                [
+                  13,
+                  -6
+                ],
+                [
+                  13,
+                  -5
+                ],
+                [
+                  13,
+                  -4
+                ],
+                [
+                  13,
+                  -3
+                ]
+              ],
+              "trainingDirection": "lower"
+            },
+            {
+              "axis": "y",
+              "cutCell": -0.5,
+              "excludedCenterAxis": 0,
+              "guardedTraining": 2,
+              "held": [
+                [
+                  13,
+                  -14
+                ],
+                [
+                  13,
+                  -13
+                ],
+                [
+                  13,
+                  -12
+                ],
+                [
+                  13,
+                  -11
+                ],
+                [
+                  13,
+                  -10
+                ],
+                [
+                  13,
+                  -9
+                ],
+                [
+                  13,
+                  -8
+                ],
+                [
+                  13,
+                  -7
+                ],
+                [
+                  13,
+                  -6
+                ],
+                [
+                  13,
+                  -5
+                ],
+                [
+                  13,
+                  -4
+                ],
+                [
+                  13,
+                  -3
+                ],
+                [
+                  13,
+                  -2
+                ],
+                [
+                  13,
+                  -1
+                ]
+              ],
+              "models": {
+                "blurEitherGain": {
+                  "blur": {
+                    "side": "right",
+                    "sigmaArcsec": 1.0
+                  },
+                  "gain": 0.3422577048276371,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 65.66173774126172,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.8228981816213478,
+                      "sse": 44.46359539228593
+                    },
+                    "NB659Lines": {
+                      "identitySse": 193.50546871475842,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.7138132216760518,
+                      "sse": 98.59670900803901
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 222.8480929912465,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.7271249228898706,
+                      "sse": 117.82216087386745
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 19.391640037280506
+                },
+                "blurLeft": {
+                  "blur": {
+                    "side": "left",
+                    "sigmaArcsec": 0.5
+                  },
+                  "gain": 1.0,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 65.66173774126172,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.970953327140402,
+                      "sse": 61.9026271226323
+                    },
+                    "NB659Lines": {
+                      "identitySse": 193.50546871475842,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9728960022691657,
+                      "sse": 183.15807942741876
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 222.8480929912465,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9736525754815786,
+                      "sse": 211.25984457274947
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 145.05078213992388
+                },
+                "blurRight": {
+                  "blur": {
+                    "side": "right",
+                    "sigmaArcsec": 1.0
+                  },
+                  "gain": 1.0,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 65.66173774126172,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9224486205808199,
+                      "sse": 55.87232497071825
+                    },
+                    "NB659Lines": {
+                      "identitySse": 193.50546871475842,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.933193089910062,
+                      "sse": 168.51411030796925
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 222.8480929912465,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.9380894431189318,
+                      "sse": 196.1089521732291
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 122.03432825125134
+                },
+                "gain": {
+                  "blur": {
+                    "side": "none",
+                    "sigmaArcsec": 0
+                  },
+                  "gain": 0.31214378700541534,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 65.66173774126172,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.8790869774227167,
+                      "sse": 50.742991300851436
+                    },
+                    "NB659Lines": {
+                      "identitySse": 193.50546871475842,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.7600726448810801,
+                      "sse": 111.79012666710672
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 222.8480929912465,
+                      "improved": true,
+                      "rmsRatioToIdentity": 0.767360170126446,
+                      "sse": 131.2222344745682
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 30.201931510283778
+                },
+                "identity": {
+                  "blur": {
+                    "side": "none",
+                    "sigmaArcsec": 0
+                  },
+                  "gain": 1.0,
+                  "held": {
+                    "NB659HalphaOnly": {
+                      "identitySse": 65.66173774126172,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0,
+                      "sse": 65.66173774126172
+                    },
+                    "NB659Lines": {
+                      "identitySse": 193.50546871475842,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0,
+                      "sse": 193.50546871475842
+                    },
+                    "NB659MeasuredBand": {
+                      "identitySse": 222.8480929912465,
+                      "improved": false,
+                      "rmsRatioToIdentity": 1.0,
+                      "sse": 222.8480929912465
+                    }
+                  },
+                  "status": "EVALUATED",
+                  "trainingSse": 142.45851167191418
+                }
+              },
+              "status": "EVALUATED",
+              "training": [
+                [
+                  13,
+                  2
+                ],
+                [
+                  13,
+                  3
+                ],
+                [
+                  13,
+                  4
+                ],
+                [
+                  13,
+                  5
+                ],
+                [
+                  13,
+                  6
+                ],
+                [
+                  13,
+                  7
+                ],
+                [
+                  13,
+                  8
+                ],
+                [
+                  13,
+                  9
+                ],
+                [
+                  13,
+                  10
+                ],
+                [
+                  13,
+                  11
+                ],
+                [
+                  13,
+                  12
+                ],
+                [
+                  13,
+                  13
+                ]
+              ],
+              "trainingDirection": "upper"
+            }
+          ],
+          "commonSkyFullFootprint": 144,
+          "occupiedBlocks": 45,
+          "phaseArcsec": 1,
+          "referencePhaseArcsec": 2,
+          "retainedBlocks": 28,
+          "support": [
+            {
+              "cell": [
+                12,
+                -3
+              ],
+              "matchedCenters": 1
+            },
+            {
+              "cell": [
+                12,
+                0
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                12,
+                4
+              ],
+              "matchedCenters": 1
+            },
+            {
+              "cell": [
+                12,
+                5
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                12,
+                6
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                12,
+                7
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                12,
+                8
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                12,
+                9
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                12,
+                10
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                12,
+                11
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                12,
+                12
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                12,
+                13
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                13,
+                -14
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                -13
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                -12
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                -11
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                -10
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                -9
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                -8
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                -7
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                -6
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                -5
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                -4
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                -3
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                -2
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                -1
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                0
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                1
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                2
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                3
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                4
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                5
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                6
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                7
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                8
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                9
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                10
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                11
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                12
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                13,
+                13
+              ],
+              "matchedCenters": 4
+            },
+            {
+              "cell": [
+                14,
+                -14
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                -13
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                -12
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                -11
+              ],
+              "matchedCenters": 2
+            },
+            {
+              "cell": [
+                14,
+                -10
+              ],
+              "matchedCenters": 2
+            }
+          ]
+        }
+      ],
+      "left": "ADP.2023-09-01T12:56:41.557",
+      "right": "ADP.2023-08-31T15:47:56.161"
+    },
+    {
+      "grids": [
+        {
+          "cases": [
+            {
+              "axis": "x",
+              "cutCell": 0,
+              "excludedCenterAxis": 0,
+              "guardedTraining": 0,
+              "held": [],
+              "status": "INSUFFICIENT_SUPPORT",
+              "training": [],
+              "trainingDirection": "lower"
+            },
+            {
+              "axis": "x",
+              "cutCell": 0,
+              "excludedCenterAxis": 0,
+              "guardedTraining": 0,
+              "held": [],
+              "status": "INSUFFICIENT_SUPPORT",
+              "training": [],
+              "trainingDirection": "upper"
+            },
+            {
+              "axis": "y",
+              "cutCell": 0,
+              "excludedCenterAxis": 0,
+              "guardedTraining": 0,
+              "held": [],
+              "status": "INSUFFICIENT_SUPPORT",
+              "training": [],
+              "trainingDirection": "lower"
+            },
+            {
+              "axis": "y",
+              "cutCell": 0,
+              "excludedCenterAxis": 0,
+              "guardedTraining": 0,
+              "held": [],
+              "status": "INSUFFICIENT_SUPPORT",
+              "training": [],
+              "trainingDirection": "upper"
+            }
+          ],
+          "commonSkyFullFootprint": 3,
+          "occupiedBlocks": 3,
+          "phaseArcsec": 0,
+          "referencePhaseArcsec": 0,
+          "retainedBlocks": 0,
+          "support": [
+            {
+              "cell": [
+                13,
+                -14
+              ],
+              "matchedCenters": 1
+            },
+            {
+              "cell": [
+                14,
+                -14
+              ],
+              "matchedCenters": 1
+            },
+            {
+              "cell": [
+                14,
+                -13
+              ],
+              "matchedCenters": 1
+            }
+          ]
+        },
+        {
+          "cases": [
+            {
+              "axis": "x",
+              "cutCell": 0,
+              "excludedCenterAxis": 0,
+              "guardedTraining": 0,
+              "held": [],
+              "status": "INSUFFICIENT_SUPPORT",
+              "training": [],
+              "trainingDirection": "lower"
+            },
+            {
+              "axis": "x",
+              "cutCell": 0,
+              "excludedCenterAxis": 0,
+              "guardedTraining": 0,
+              "held": [],
+              "status": "INSUFFICIENT_SUPPORT",
+              "training": [],
+              "trainingDirection": "upper"
+            },
+            {
+              "axis": "y",
+              "cutCell": 0,
+              "excludedCenterAxis": 0,
+              "guardedTraining": 0,
+              "held": [],
+              "status": "INSUFFICIENT_SUPPORT",
+              "training": [],
+              "trainingDirection": "lower"
+            },
+            {
+              "axis": "y",
+              "cutCell": 0,
+              "excludedCenterAxis": 0,
+              "guardedTraining": 0,
+              "held": [],
+              "status": "INSUFFICIENT_SUPPORT",
+              "training": [],
+              "trainingDirection": "upper"
+            }
+          ],
+          "commonSkyFullFootprint": 3,
+          "occupiedBlocks": 1,
+          "phaseArcsec": 1,
+          "referencePhaseArcsec": 2,
+          "retainedBlocks": 0,
+          "support": [
+            {
+              "cell": [
+                13,
+                -14
+              ],
+              "matchedCenters": 3
+            }
+          ]
+        }
+      ],
+      "left": "ADP.2023-08-30T11:07:04.738",
+      "right": "ADP.2023-08-31T15:47:56.161"
+    }
+  ],
+  "parentInsufficientResultSha256": "6c7b740acc55f5c92663b20207524a99a2078d0383372b30bd2bed649407a5fc",
+  "policySha256": "19febc855e6dccb49cd650647f67b141e6097bb509fdd02a878738b4d1498159",
+  "schema": "BKL046_M8_MUSE_PSF_OBSERVED_STRIP_V1",
+  "scientificClosures": 0,
+  "sharedSkyAcrossFolds": true,
+  "stripProtocolSha256": "0ce7a058d9072a56dd7e9911e320f49e2cb9e8c2e04428360b276f7739388f75",
+  "trainTestStencilsDisjoint": true
+}
