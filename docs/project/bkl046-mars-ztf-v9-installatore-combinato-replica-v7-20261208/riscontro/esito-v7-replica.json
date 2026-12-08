@@ -1,0 +1,351 @@
+{
+  "host": "DSG-SHARED",
+  "nonce": "72bafeb29041461ea4983d18",
+  "status": "PASSED",
+  "scmPhases": [
+    {
+      "role": "arb",
+      "phase": "enroll",
+      "start": 0,
+      "exit": 0,
+      "serviceExit": 0
+    },
+    {
+      "role": "rq",
+      "phase": "enroll",
+      "start": 0,
+      "exit": 0,
+      "serviceExit": 0
+    },
+    {
+      "role": "deployment",
+      "phase": "enroll",
+      "start": 0,
+      "exit": 0,
+      "serviceExit": 0
+    },
+    {
+      "role": "operator",
+      "phase": "enroll",
+      "start": 0,
+      "exit": 0,
+      "serviceExit": 0
+    },
+    {
+      "role": "arb",
+      "phase": "sign",
+      "start": 0,
+      "exit": 0,
+      "serviceExit": 0
+    },
+    {
+      "role": "rq",
+      "phase": "sign",
+      "start": 0,
+      "exit": 0,
+      "serviceExit": 0
+    },
+    {
+      "role": "deployment",
+      "phase": "sign",
+      "start": 0,
+      "exit": 0,
+      "serviceExit": 0
+    },
+    {
+      "role": "operator",
+      "phase": "sign",
+      "start": 0,
+      "exit": 0,
+      "serviceExit": 0
+    }
+  ],
+  "receiptHashes": {
+    "arb": "8FEBE68670462173148442F5800C7336899085F78DBE842F800D7747F6032278",
+    "rq": "6A857A55C3B53F97472F3F6844E3E652E18349CB132FE631BDF23C95DF862391",
+    "deployment": "49BD54E0D52341EDE19EBA1EED3D12AA34622CDE09E09098F92181A1B987A714",
+    "operator": "38FD84B0916ED6467BFE28A33E0A8F2F8110347B869064D4D5A625D9B723AA3E"
+  },
+  "releaseVerified": true,
+  "disk": {
+    "nonce": "72bafeb29041461ea4983d18",
+    "reservation": "4110f27c-ad3c-45c0-8fda-a3ec26010dc6",
+    "activeAbsent": true,
+    "files": [
+      {
+        "name": "4110f27c-ad3c-45c0-8fda-a3ec26010dc6-acquired.json",
+        "bytes": 255,
+        "sha256": "9909219B0DB6F706FD7864E7FACA194C06A45F760C9C9E332011257776A43755"
+      },
+      {
+        "name": "4110f27c-ad3c-45c0-8fda-a3ec26010dc6-original.json",
+        "bytes": 84,
+        "sha256": "6C35AEDC59C9D01356CEE39E6DBC92654E4AE375EBB14520C19A52C02501F6B1"
+      },
+      {
+        "name": "4110f27c-ad3c-45c0-8fda-a3ec26010dc6-released.json",
+        "bytes": 333,
+        "sha256": "ABDC3DEFB50A27EE8242AF46EAB2A11ABA9C570714A791DFF42A1EBC4166D785"
+      },
+      {
+        "name": "terminal.json",
+        "bytes": 1271,
+        "sha256": "9FE6FB4CCFACA1ED7B751B7265CCFEF1ABE51FEAFAA271F66A095C0283492911"
+      },
+      {
+        "name": "orientation-original-window.png",
+        "bytes": 4788,
+        "sha256": "03EE8AEB5179EBD8E64E9E984CD945526A5E52EB26F01B5890682FF364B448BA"
+      }
+    ],
+    "testServicesRemaining": 0,
+    "pixInsightRunning": 0
+  },
+  "serviceSession": 0,
+  "restricted": true,
+  "vaultReads": 3,
+  "terminalOutcome": "SIGNED",
+  "permitTiming": [
+    {
+      "action": "START",
+      "nodeChecks": 2,
+      "issueToPassMs": 3078,
+      "observerReturnToSecondCheckMs": 2640
+    },
+    {
+      "action": "CLOSE",
+      "nodeChecks": 2,
+      "issueToPassMs": 3875,
+      "observerReturnToSecondCheckMs": 3265
+    },
+    {
+      "action": "RELEASE",
+      "nodeChecks": 2,
+      "issueToPassMs": 3578,
+      "observerReturnToSecondCheckMs": 2797
+    }
+  ],
+  "rawTiming": [
+    [
+      0,
+      0,
+      "issue_enter",
+      1703
+    ],
+    [
+      0,
+      0,
+      "observer_enter",
+      1703
+    ],
+    [
+      0,
+      0,
+      "observer_return",
+      2141
+    ],
+    [
+      0,
+      1,
+      "verify_enter",
+      2391
+    ],
+    [
+      0,
+      1,
+      "pin_enter",
+      2391
+    ],
+    [
+      0,
+      1,
+      "node_enter",
+      2750
+    ],
+    [
+      0,
+      1,
+      "node_pass",
+      3078
+    ],
+    [
+      0,
+      2,
+      "verify_enter",
+      3953
+    ],
+    [
+      0,
+      2,
+      "pin_enter",
+      3969
+    ],
+    [
+      0,
+      2,
+      "node_enter",
+      4297
+    ],
+    [
+      0,
+      2,
+      "node_pass",
+      4781
+    ],
+    [
+      0,
+      2,
+      "issue_pass",
+      4781
+    ],
+    [
+      1,
+      0,
+      "issue_enter",
+      6578
+    ],
+    [
+      1,
+      0,
+      "observer_enter",
+      6594
+    ],
+    [
+      1,
+      0,
+      "observer_return",
+      7188
+    ],
+    [
+      1,
+      1,
+      "verify_enter",
+      7359
+    ],
+    [
+      1,
+      1,
+      "pin_enter",
+      7375
+    ],
+    [
+      1,
+      1,
+      "node_enter",
+      7703
+    ],
+    [
+      1,
+      1,
+      "node_pass",
+      8219
+    ],
+    [
+      1,
+      2,
+      "verify_enter",
+      9406
+    ],
+    [
+      1,
+      2,
+      "pin_enter",
+      9406
+    ],
+    [
+      1,
+      2,
+      "node_enter",
+      9828
+    ],
+    [
+      1,
+      2,
+      "node_pass",
+      10453
+    ],
+    [
+      1,
+      2,
+      "issue_pass",
+      10453
+    ],
+    [
+      2,
+      0,
+      "issue_enter",
+      11016
+    ],
+    [
+      2,
+      0,
+      "observer_enter",
+      11016
+    ],
+    [
+      2,
+      0,
+      "observer_return",
+      11797
+    ],
+    [
+      2,
+      1,
+      "verify_enter",
+      12016
+    ],
+    [
+      2,
+      1,
+      "pin_enter",
+      12031
+    ],
+    [
+      2,
+      1,
+      "node_enter",
+      12422
+    ],
+    [
+      2,
+      1,
+      "node_pass",
+      12828
+    ],
+    [
+      2,
+      2,
+      "verify_enter",
+      13719
+    ],
+    [
+      2,
+      2,
+      "pin_enter",
+      13734
+    ],
+    [
+      2,
+      2,
+      "node_enter",
+      14094
+    ],
+    [
+      2,
+      2,
+      "node_pass",
+      14594
+    ],
+    [
+      2,
+      2,
+      "issue_pass",
+      14594
+    ]
+  ],
+  "cleanupVerified": true,
+  "productionServicesUnchanged": true,
+  "requestedNativeAdmission": false,
+  "pixInsightStarted": false,
+  "transcriptSha256": "62D883778A5374E6F900C35D9F117DACB1BE541B9740145F692C5F7D8EAE3536"
+}
