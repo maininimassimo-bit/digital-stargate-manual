@@ -1,0 +1,43 @@
+{
+  "schema": "BKL046_R18_COMMON_R2_PIPE_FAILURE_V1",
+  "checks": [
+    {
+      "version": "old",
+      "phase": "BIND_ORIGINAL",
+      "firstErrorPreserved": true,
+      "uncaughtStreamErrors": 1,
+      "retryWrites": 0
+    },
+    {
+      "version": "r2",
+      "phase": "BIND_ORIGINAL",
+      "firstErrorPreserved": true,
+      "uncaughtStreamErrors": 0,
+      "retryWrites": 0
+    },
+    {
+      "version": "r2",
+      "phase": "RELEASE",
+      "firstErrorPreserved": true,
+      "uncaughtStreamErrors": 0,
+      "retryWrites": 0
+    },
+    {
+      "version": "r2",
+      "phase": "BIND_ORIGINAL_STDOUT",
+      "firstErrorPreserved": true,
+      "uncaughtStreamErrors": 0,
+      "retryWrites": 0
+    },
+    {
+      "version": "r2",
+      "phase": "RELEASE_STDERR",
+      "firstErrorPreserved": true,
+      "uncaughtStreamErrors": 0,
+      "retryWrites": 0
+    }
+  ],
+  "canonicalRegistryAccesses": 0,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false
+}
