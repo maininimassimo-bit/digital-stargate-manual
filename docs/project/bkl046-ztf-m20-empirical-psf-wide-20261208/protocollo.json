@@ -1,0 +1,13 @@
+{
+  "schema": "BKL046_ZTF_M20_EMPIRICAL_WIDTH_WIDE_PROTOCOL_V1",
+  "historicalDriverSha256": "66856ab68eb06184c016eaaa474e6ff4365391315fc7a952d274e15e279687ce",
+  "historicalReportSha256": "53fcfc3a368b7e4896f17a7cd6a27ba4c15ff2c151016a92dc8577d14a886a25",
+  "narrowFactors": [0.90, 0.95, 1.00, 1.05, 1.10],
+  "wideFactors": [0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95, 1.00, 1.05, 1.10],
+  "validation": "Keep the original RA and Dec half splits by catalog position. Use the same stars across widths and visits, original 90 percent PSF mass and positive flux rules. Require at least five training and five held sources per fold.",
+  "stampSelection": "Fit one factor per visit using median normalized residual energy on training stars. Evaluate the original and both trained grids on the same held stars.",
+  "photometrySelection": "Fit one common factor per pair of visits using median absolute magnitude difference on training stars in the extended grid. Evaluate all methods on the same held stars. The shared factor controls a different objective and cannot quantify an absolute calibration.",
+  "tieBreak": "Nearest to one, then smaller factor.",
+  "scores": ["median normalized stamp energy", "median absolute visit-to-visit magnitude difference", "P90 absolute visit-to-visit difference after removing the median offset"],
+  "scope": "Thirty original isolated stars in ten archival M20 ZTF visits, four spatial holdout splits on the same exposures. The folds share stars and exposures. Descriptive paired comparisons only."
+}
