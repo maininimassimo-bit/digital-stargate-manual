@@ -1,0 +1,7 @@
+# BKL-046 · Riproduzione M20 della candidata da archivi verificati
+
+Il collaudo ha usato una cartella nuova. Il codice e i rapporti di riferimento provengono dall'archivio della candidata Git. I 112 FITS, i template PSF centrali e il catalogo PS1 provengono dagli archivi incrementali, con impronte confrontate su H: e K:. Il runtime Python/Astropy già installato su DSG-Shared è stato riutilizzato.
+
+Sono stati riprodotti byte per byte sei rapporti: intensità, PSF stellare locale, modelli PSF, convoluzione del fondo, convoluzione del rumore e propagazione del rumore di conteggio. Il collaudo ha identificato una dipendenza del codice dal protocollo e dal campionatore della misura di rumore nativo. Durante la riproduzione erano forniti dal relativo archivio. Il ramo candidato ora include anche la directory della misura di rumore nativo, con i file originali del dossier. [Rapporto e impronte](riscontro.json) · [Misura di rumore nativo](../bkl046-ztf-m20-native-pixel-noise-20261208/README.md)
+
+Per ripetere il collaudo storico, eseguire riproduci.py con una directory di lavoro nuova e le due radici degli archivi. Il generatore legge la candidata originale da 173 file e verifica le impronte delle copie d'archivio prima del replay. La consegna riguarda il dossier scientifico M20 e i suoi prerequisiti documentali. I prodotti osservativi rimangono negli archivi e presso i rispettivi cataloghi. Nessuna prova nativa o chiusura scientifica. [Generatore](riproduci.py)
