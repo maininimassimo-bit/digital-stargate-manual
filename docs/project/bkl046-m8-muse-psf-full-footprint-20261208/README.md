@@ -1,0 +1,7 @@
+# M8 · Limite di supporto per un confronto PSF a impronta completa
+
+Si rigiocano i tre FITS MUSE su un reticolo comune di 1″. Le sfocature di prova sono gaussiane troncate su 5×5 campioni, con sigma 0,5″, 0,75″ e 1″. Si mantengono soltanto i centri con i 25 campioni realmente osservati in entrambi i cubi. Tutti i modelli, incluso il riferimento senza correzione, usano lo stesso supporto. Rimangono fissi i riquadri originali di 4″ e gli split spaziali.
+
+I campioni centrali passano da 382 a 116, da 422 a 144 e da 36 a 3 nelle tre coppie. Restano sei riquadri con almeno 12 centri, tutti in una sola fase della seconda coppia. Nessuna delle 24 divisioni soddisfa contemporaneamente i requisiti di addestramento e verifica. Il rapporto conserva tutti i rifiuti. Questo è un limite della geometria di prova e non misura se una PSF più larga riduca l'errore.
+
+Riproduzione con Python 3.12 e il runtime NumPy/Astropy fissato. Passare a misura.py runtime, directory dei tre FITS, directory baseline, split spaziali, codice del controllo angolare e nuovo output. Impostare OPENBLAS_NUM_THREADS a 1. Le esecuzioni dai FITS su H: e dal pacchetto K: hanno prodotto SHA-256 6C7B740ACC55F5C92663B20207524A99A2078D0383372B30BD2BED649407A5FC. Il test sintetico conferma la normalizzazione del kernel, l'esclusione dell'impronta con campioni mancanti e la stima del guadagno su un caso esatto. Nessuna prova PixInsight.
