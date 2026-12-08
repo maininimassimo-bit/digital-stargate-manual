@@ -1,0 +1,5 @@
+# BKL-046 · Custodia degli handle dei tre processi della sonda MARS/ZTF
+
+Il controller conserva gli handle originali di padre, coordinatore e osservatore, controlla i PID e applica per il solo SID del servizio un ACE di interrogazione e attesa. Il contesto ripristina le DACL originali a fine passaggio. Il controller candidato richiede questo contesto per l'ingresso di orientamento.
+
+Un servizio temporaneo con token ristretto reale in Sessione 0 ha verificato gli handle di tre processi testimone in Sessione 2. Windows ha respinto l'apertura con PROCESS_TERMINATE per ciascuno. Le tre DACL sono state rilette e sono tornate identiche alla copia iniziale. Il banco ha anche ripetuto i controlli sulla pipe, sulle ACL di pending e consumed e sul comando STOP. I testimoni rappresentano soltanto i tre ruoli. L'emittente operativo non è stato usato e nessuna ammissione R4 è stata chiesta. Il servizio temporaneo e la cartella sono stati rimossi e la loro assenza confermata. PixInsight è rimasto chiuso.
