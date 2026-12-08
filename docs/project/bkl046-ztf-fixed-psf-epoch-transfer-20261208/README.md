@@ -1,0 +1,13 @@
+# BKL-046 · Trasferimento della larghezza PSF ZTF a nuove epoche
+
+Il protocollo fissa il fattore 1,10 dalla scelta modale delle cinque coppie del 2019. Confronta la PSF nominale, quella allargata del 10% e quella ristretta del 15% come controllo di sensibilità. Non ricalibra il fattore sulle visite di verifica. Le dieci coppie selezionate hanno ritagli di scienza e maschera completi, appartengono al 2020–2025 e coprono un'altra regione del campo 282, su CCD 11, quadrante 2. Sono state rilette le posizioni PS1 DR2 e recuperate 18 PSF centrali d'archivio su 20.
+
+La regola originale esclude ogni altra sorgente catalogata entro 12″. In questa regione non lascia stelle misurabili. Il protocollo esplorativo è stato fissato dopo quel riscontro e prima di misurare la fotometria sui bersagli ammessi. Esclude le stelle con vicini entro 6″ che sommano oltre il 5% del flusso PS1, o con vicini senza magnitudine r utilizzabile. Restano 65 candidati sul catalogo, poi tre coppie su dieci con almeno otto stelle condivise. Due coppie mancano della PSF centrale di una visita e cinque hanno fra una e quattro stelle condivise.
+
+Sulle tre coppie misurabili, del 2021, 2023 e 2025, si confrontano rispettivamente 18, 9 e 8 stelle. Per il fattore 1,10, la mediana delle tre variazioni dello scarto assoluto mediano fra visite è −0,0060 mag. Il P90 centrato migliora in tutte e tre, con variazione mediana −0,0103 mag. Il fattore 0,85 aumenta lo scarto assoluto mediano in tutte e tre, con variazione mediana +0,0080 mag.
+
+Il confronto è esplorativo e condizionato dalla copertura e dalla selezione stellare. Tutte le coppie misurabili appartengono al gruppo con condizioni lunari distinte. L'esito riguarda la ripetibilità temporale e lascia aperte l'accuratezza assoluta, la portabilità ad altre coppie e la modellazione delle scene affollate. Nessuna prova PixInsight o chiusura scientifica.
+
+I due rapporti sono riproducibili byte per byte. Su DSG-Shared, espandere il pacchetto con ps1.csv e psf, quindi eseguire misura.py con un percorso JSON assente e l'impronta di recupero 1dc01cc39ece0cbd8c1bab1e8510719ac4d88f661981bf9f2f9429d2c0903510. Aggiungere exploratory come terzo argomento per la selezione esplorativa. Il driver usa anche i FITS e i manifest fissati della campagna multiennale precedente, conservati su H: e K:. Impostare OPENBLAS_NUM_THREADS=1.
+
+Prodotti e catalogo pubblici. [PSF centrali e immagini ZTF su IRSA](https://irsa.ipac.caltech.edu/docs/program_interface/ztf_api.html) · [Catalogo PS1 DR2 su MAST](https://catalogs.mast.stsci.edu/docs/panstarrs.html)
