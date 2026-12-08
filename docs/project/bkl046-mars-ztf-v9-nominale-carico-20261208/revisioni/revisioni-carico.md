@@ -1,0 +1,7 @@
+# BKL-046 · Revisione indipendente del collaudo con carico CPU
+
+ARB e RQ hanno approvato il solo collaudo tecnico in replica sotto carico CPU. Entrambi hanno ricalcolato il carico dalle due serie originali. I worker hanno usato l'87,98% e l'89,42% di un core per 3,25 s campionati ciascuno, coprendo i 2,991 s tra ready e terminal. La quota aggregata dei due worker è stata circa il 44,35% della capacità logica della VM. Lo scarto massimo fra una frontiera del collaudo e il campione più vicino che la racchiude è 155,1682 ms, sotto la soglia di 500 ms.
+
+Il terminale di replica attesta il servizio ristretto in Sessione 0, tre letture del vault di prova e il rilascio dopo i tre permessi. I riscontri riportano zero arresti forzati, errori di pulizia, servizi di prova residui e processi PixInsight. RQ ha riletto direttamente i log protetti del carico e ha verificato lo stato dalla documentazione di presa in consegna del terminale. Lo scope riguarda un'esecuzione breve con due worker CPU sotto normale. I/O, memoria, durata prolungata, ammissione canonica e validazione scientifica restano fuori dal collaudo.
+
+[Riscontro verificato](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/33244fc8a8a11bb1dbc9356d6a3ff1195dd0079d)
