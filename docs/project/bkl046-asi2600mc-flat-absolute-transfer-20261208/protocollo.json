@@ -1,0 +1,14 @@
+{
+  "schema": "BKL046_ASI2600MC_FLAT_ABSOLUTE_TRANSFER_PROTOCOL_V1",
+  "historicalDriverSha256": "4970277d61a9f091245fad43046aa5af7ad5c4a01a2a1c182349cd94f41b568b",
+  "historicalDetailsSha256": "16c92e44a9d2899247ffad76b091caadd5c08755097c9c46a359ece42734f187",
+  "flatTrials": 7,
+  "flatExposureSeconds": 3,
+  "trainingGroups": {
+    "sameFlat": "Other six whole chronological flat pairs",
+    "matchedDark": "All seven pairs in the 3-second nonilluminated series"
+  },
+  "models": ["diagonal", "sharedWeights", "empiricalOtherPairs"],
+  "measurements": "Absolute residual variance and excursions above nominal 1.959963984540054 sigma, on disjoint 3x3 supports, with no amplitude centering, scaling or clipping from the held pair.",
+  "scope": "Single flat illumination level. No photon-transfer gain, dose linearity, formal uncertainty coverage, QHY inference or PixInsight execution."
+}
