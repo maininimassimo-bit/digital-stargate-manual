@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_ZTF_M20_CROSS_CONVOLUTION_PLAN_V1",
+  "archiveIndexSha256": "bc2c0d80e5b0170c820ecea712632c58bf05226819b8c31cb67c0c0c6468f0bd",
+  "empiricalReportSha256": "df14144f1ea549669c0637b10ab909362072d66123f03dca33bebbd52e48c2de",
+  "gaussianProtocolSha256": "7261ff47790ccbcc4b282662b0b2c82eb747d79264c05ed57dc0a8cb14afabc4",
+  "minValidMass": [0.9, 0.95, 0.99],
+  "kernels": ["positiveFullStamp", "positiveCoreThreePixels"],
+  "scope": "Cross-convolve each image with the other visit's central template. Positive normalized weights, original DN, geometric stamp origin, science and mask native pixels, same-support comparison. Renormalize surviving weights. Central stamp proxy, no scientific closure."
+}
