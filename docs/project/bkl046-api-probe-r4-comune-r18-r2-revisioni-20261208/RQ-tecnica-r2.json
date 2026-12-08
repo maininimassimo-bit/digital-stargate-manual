@@ -1,0 +1,21 @@
+{
+  "schema": "BKL046_R18_COMMON_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "decision": "APPROVED_TECHNICAL",
+  "subjectSha256": "accfec588da141221ce1ada16b37a9ab59131624e4b42f8dc73cedaa0b461478",
+  "arbSha256": "f9c675d2b78f5b9fa3bb4c892d52d8f119235ea0983faa73b3f9548e7480dcc2",
+  "scope": "COMMON_COORDINATOR_CANDIDATE",
+  "checks": [
+    "All candidate, draft manifest, predecessor and evidence pins reconciled",
+    "Independent pipe replay: predecessor uncaught error, four R2 cases without uncaught errors or retries",
+    "Independent NTFS replay: identity-v2 on three milestones, explicit transfer on BKL-051",
+    "Custodian loss retains active; wrong lock refused before spawning parent",
+    "Draft CURRENT and the distinct handoff pin checked; launcher fixture reports read"
+  ],
+  "signedReceipt": false,
+  "productionAuthorized": false,
+  "fullScientificLauncherReviewed": false,
+  "canonicalRegistryAccesses": 0,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false
+}
