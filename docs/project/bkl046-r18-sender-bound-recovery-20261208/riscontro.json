@@ -1,0 +1,107 @@
+{
+  "abruptCase": {
+    "alteredSenderCreationTimeRejected": true,
+    "case": "abrupt-after-publication",
+    "contentionWithoutHandleRejected": true,
+    "evidenceFilesUnchanged": true,
+    "independentOpenOfSameFileRejectedAsSenderSource": true,
+    "independentProcessSawContentionBeforeAndAfterReadback": true,
+    "independentReadback": {
+      "holdReservation": true,
+      "releaseAllowed": false,
+      "resumeAllowed": false,
+      "state": "RETURN_RECORDED"
+    },
+    "injectedControllerExitCode": 74,
+    "metadataAliasUnderContentionRejected": true,
+    "originalLockHeldThroughoutReadback": true,
+    "originalParentAndChildExited": true,
+    "originalSenderKernelHandleComparedBeforeAndAfter": true,
+    "otherFileHandleRejected": true,
+    "readWithoutLockRefused": true,
+    "readWriteAndDeleteSharingDeniedToIndependentOpen": true,
+    "sameLockReopenableAfterReadback": true,
+    "sameLockReopened": true,
+    "sharedDataHandleRejected": true,
+    "transferredHandleIdentityAndSignedStageMatched": true,
+    "unrelatedSenderPidRejected": true
+  },
+  "abruptControllerExitTested": true,
+  "canonicalRegistryAccesses": 0,
+  "cases": [
+    {
+      "case": "nominal",
+      "firstControllerExited": true,
+      "historicalWitnessRan": true,
+      "originalSenderKernelHandleComparedBeforeAndAfter": true,
+      "resultFromNewProcess": {
+        "holdReservation": true,
+        "releaseAllowed": false,
+        "resumeAllowed": false,
+        "state": "RETURN_RECORDED"
+      },
+      "retainedRecords": 3,
+      "stagePacketAsReturnRejected": true,
+      "transferredHandleIdentityAndSignedStageMatched": true,
+      "verifiedAnchorAndSignedPackets": true,
+      "wrongAnchorRejected": true
+    },
+    {
+      "case": "intent-before-call",
+      "firstControllerExited": true,
+      "historicalWitnessRan": false,
+      "originalSenderKernelHandleComparedBeforeAndAfter": true,
+      "resultFromNewProcess": {
+        "holdReservation": true,
+        "releaseAllowed": false,
+        "resumeAllowed": false,
+        "state": "OUTCOME_UNKNOWN_RETURN_UNATTESTED"
+      },
+      "retainedRecords": 3,
+      "stagePacketAsReturnRejected": false,
+      "transferredHandleIdentityAndSignedStageMatched": true,
+      "verifiedAnchorAndSignedPackets": true,
+      "wrongAnchorRejected": true
+    },
+    {
+      "case": "call-before-receipt",
+      "firstControllerExited": true,
+      "historicalWitnessRan": true,
+      "originalSenderKernelHandleComparedBeforeAndAfter": true,
+      "resultFromNewProcess": {
+        "holdReservation": true,
+        "releaseAllowed": false,
+        "resumeAllowed": false,
+        "state": "OUTCOME_UNKNOWN_RETURN_UNATTESTED"
+      },
+      "retainedRecords": 3,
+      "stagePacketAsReturnRejected": false,
+      "transferredHandleIdentityAndSignedStageMatched": true,
+      "verifiedAnchorAndSignedPackets": true,
+      "wrongAnchorRejected": true
+    },
+    {
+      "case": "receipt-before-response",
+      "firstControllerExited": true,
+      "historicalWitnessRan": true,
+      "originalSenderKernelHandleComparedBeforeAndAfter": true,
+      "resultFromNewProcess": {
+        "holdReservation": true,
+        "releaseAllowed": false,
+        "resumeAllowed": false,
+        "state": "RETURN_RECORDED"
+      },
+      "retainedRecords": 3,
+      "stagePacketAsReturnRejected": false,
+      "transferredHandleIdentityAndSignedStageMatched": true,
+      "verifiedAnchorAndSignedPackets": true,
+      "wrongAnchorRejected": true
+    }
+  ],
+  "fixtureAuthorityOnly": true,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "powerLossTested": false,
+  "productionQualified": false,
+  "schema": "BKL046_R18_SIGNED_EVIDENCE_SENDER_BOUND_RECOVERY_V1"
+}
