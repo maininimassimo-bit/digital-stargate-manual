@@ -1,0 +1,5 @@
+# BKL-046 · ACL e stop SCM in Sessione 0
+
+Il collaudo elevato su DSG-Shared ha creato un servizio Windows temporaneo con SID ristretto e lo ha eseguito in Sessione 0. Il controllore del banco era in Sessione 2. Sono stati verificati i due sensi delle pipe locali, l'attribuzione degli handle e il round trip DPAPI CurrentUser. Il token del servizio ha letto la richiesta in pending e Windows ha negato l'apertura in scrittura. Il servizio ha creato e riletto il record in consumed. Il comando SCM STOP è arrivato durante una nuova attesa della pipe e l'ha interrotta prima della connessione.
+
+Il banco non ha emesso permessi della sonda e ha lasciato chiuso PixInsight. Il servizio canonico è rimasto fermo e disabilitato. Il servizio temporaneo e la cartella protetta sono stati rimossi e la loro assenza è stata verificata. I primi due tentativi si sono fermati durante la preparazione, a causa della gestione degli array in PowerShell 5.1 e della modalità di caricamento dello script ACL. Entrambe le cause sono state corrette e i tentativi conservati nell'archivio. Resta la prova integrata del launcher con il servizio operativo e le firme per lo specifico soggetto.
