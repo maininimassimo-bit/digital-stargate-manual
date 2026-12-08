@@ -1,0 +1,18 @@
+{
+  "schema": "BKL046_TV4_FLAT24_BACKGROUND_TRANSFER_V1",
+  "clearSession": "2003-02-27",
+  "redComparisonSource": "9365caae809d0b0b6d50877f470c45671cdeca66",
+  "clearProtocolSha256": "9a6dd4d70cc02b1969e47e8dcb3d0a0249bf48ed7cfc3d4da4a660f126177743",
+  "clearCaptureSha256": "8600fcdc4d6af79200356f8c87c2832e3d5a508f7f814851e4b97f35c580b3c2",
+  "redApertureCodeSha256": "7682d5b640a05c3c31222222b5968920cfb7a184824c4b7d5594968d9930f5b9",
+  "runs": ["BB", "FS"],
+  "pairs": [[0, 1], [2, 3], [4, 5]],
+  "primaryHeldPair": 2,
+  "edges": [128, 384, 640, 896],
+  "phases": [[0, 0], [0, 0.5], [0.5, 0], [0.5, 0.5]],
+  "apertureSide": 8,
+  "threshold": 1.96,
+  "readoutModes": ["raw", "quadrantOverscan"],
+  "reference": "allOtherTiles",
+  "design": "Use the same detector support as RED. Hold out each adjacent pair in turn and estimate per-tile variance as the unweighted average from the other two pairs of the same acquisition sequence. Treat pair 2 as primary. Predict aperture pedestal from disjoint tiles in the held contrast. Compare raw and quadrant overscan corrected data. Multiple phases and pair rotations reuse data."
+}
