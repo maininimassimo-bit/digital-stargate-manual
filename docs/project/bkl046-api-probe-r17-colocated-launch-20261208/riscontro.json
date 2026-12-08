@@ -1,0 +1,44 @@
+{
+  "canonicalRegistryAccesses": 0,
+  "cases": {
+    "carrier_live": {
+      "childCreated": true,
+      "contenderVerdicts": {
+        "BKL-046": "HOST_BUSY_OR_LOCK_UNAVAILABLE",
+        "BKL-049": "HOST_BUSY_OR_LOCK_UNAVAILABLE",
+        "BKL-051": "HOST_BUSY_OR_LOCK_UNAVAILABLE"
+      },
+      "effectObserved": true,
+      "originalChildExitVerified": true,
+      "originalRecordsIntact": true,
+      "releaseReceiptAbsent": true
+    },
+    "carrier_lost_before_call": {
+      "childCreated": false,
+      "contenderVerdicts": {
+        "BKL-046": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-049": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-051": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+      },
+      "effectObserved": false,
+      "originalRecordsIntact": true,
+      "releaseReceiptAbsent": true
+    },
+    "carrier_lost_with_child": {
+      "childCreated": true,
+      "contenderVerdicts": {
+        "BKL-046": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-049": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-051": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+      },
+      "effectObserved": true,
+      "originalChildExitVerified": true,
+      "originalRecordsIntact": true,
+      "releaseReceiptAbsent": true
+    }
+  },
+  "coordinatorSha256": "d8ebb704adc6bcfe72adfcc856b8a12231abd24bbb8de81e67c815a6fe3776df",
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "schema": "BKL046_R17_COLOCATED_LAUNCH_REPLICA_V1"
+}
