@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_M20_DARK_LEVEL_PREDICTOR_PLAN_V1",
+  "sectorCodeSha256": "ce9c7e04c481508b86c4adc8e0aff41f09c82509db74d6b68d1052a425ddf757",
+  "sectorPlanSha256": "65c4331270409f4841f50fc81c706642d7e877e27a16f830ad715089eb13846d",
+  "splits": "Original common sky grid, one of four complete quadrants held out. Report each triplet independently.",
+  "models": ["constant", "coordinates", "darkLevel", "coordinatesAndDarkLevel"],
+  "endpoints": ["held median absolute prediction error in DN", "held median signed prediction error in DN", "dark predictor coefficient"],
+  "predictors": "The bright comparison uses the weighted dark reference. The dark-drift comparison uses the earlier dark. Center and scale only using the three training quadrants.",
+  "interpretation": "Dark enters both the contrast and the predictor. Shared error and astronomical structure preclude physical gain or causal inference."
+}
