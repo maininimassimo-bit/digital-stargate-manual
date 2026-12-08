@@ -1,0 +1,11 @@
+# BKL-046 · Verifica dell'intento firmato RQ R18 R2
+
+Su DSG-Shared, un processo di prova produce l'intento e le ricevute con chiavi Ed25519 effimere. Le chiavi ARB, RQ e del testimone sono distinte. Il processo pubblica e sincronizza i file di replica, passa separatamente le impronte di fiducia al banco e termina. Ogni caso avvia un nuovo processo di sola lettura.
+
+Il verificatore controlla la policy, la decisione e la chiave pubblica del testimone con le rispettive impronte attese. Rilegge la busta ARB firmata e confronta l'intento con ruolo, soggetto, manifesto, lotto, decisione, busta ARB, corpo RQ e finestra autorizzata. Se la ricevuta RQ è presente, ne verifica firma e contenuto. Senza ricevuta, un intento autenticato lascia l'esito incerto. Senza intento, la presenza di una ricevuta non completa questa catena di evidenza. In tutti gli esiti il verificatore nega ripresa e rilascio.
+
+I quindici scenari comprendono il caso con ricevuta verificata, l'intento autentico senza ricevuta, la ricevuta senza intento e dodici rifiuti. Fra i rifiuti vi sono l'intento alterato, la firma del testimone estraneo, la riutilizzazione della chiave RQ come chiave del testimone, il lotto o la decisione difformi, la finestra scaduta, la busta ARB sostituita e una RQ riferita a un'altra busta ARB. I lettori non modificano i file di prova. Due esecuzioni hanno prodotto lo stesso riepilogo.
+
+La prova verifica le firme e il recupero a posteriori con pin forniti dal banco. Il produttore sintetizza la firma RQ prima dell'intento. La finestra è verificata sull'ora dichiarata nella firma del testimone. L'ordine effettivo fra scrittura dell'intento e firma RQ rimane da verificare nell'emittente. Restano da qualificare la custodia degli ingressi, la fonte di fiducia del testimone, il collegamento al firmatario che crea l'intento prima della firma, il lock e le identità SCM. Nessuna autorizzazione operativa, ammissione o esecuzione PixInsight.
+
+Riproduzione su DSG-Shared con il Node del firmatario, eseguendo collauda.cjs da una cartella scrivibile che contenga recupera.cjs. Il banco rimuove i fascicoli effimeri a fine prova. Il rapporto conserva gli stati, senza includere chiavi private o firme di prova.
