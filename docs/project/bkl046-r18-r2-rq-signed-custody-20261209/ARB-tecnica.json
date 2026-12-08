@@ -1,0 +1,30 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "ARB",
+  "reviewer": "arb_api_probe_r17",
+  "scope": "RQ_SIGNED_CUSTODY_FIXTURE_V5",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "findings": [
+    "Custodian Ed25519 public key comes from pinned fixture context",
+    "Verified signature over PID, FILETIME, NTFS identity and context hash before witness key use",
+    "Three cases rejected before RQ intent, signing or receipt"
+  ],
+  "productionQualified": false,
+  "limitations": [
+    "V1 intent contains no digest of the launch custody evidence",
+    "Role uniqueness is checked on fixture-encoded strings; canonical DER equivalence requires qualification",
+    "No production SCM token, ACL or operational trust qualification"
+  ],
+  "files": {
+    "collauda.py": "47164b6df5b059fc83d9c40203a5f2151b7b9ba98ac1a3e115b0f78a117143af",
+    "custode-fixture.py": "5edbfea2a06d8cd23225333a0816c0c5cf978116dc3e99a05dbe038102ffdc56",
+    "custodia-avvio.cjs": "46f3a578e862d1b628762e0d0998d8334f9ee7458779e4fb8283e790777cf6d8",
+    "firmatario-fixture.cjs": "779e011c84d3a4151ac7c9b22502f67681b3c7e1dcab9fdf9db72b013d8d593d",
+    "process-time.py": "e4f8f4f63a48ee6c5c95ebaaef13fb1578e06e786675832ff016378e4263e0f2",
+    "riscontro.json": "983f80baa59756a1184966a64a44acd391d53d6a26ad64bdea77c7cf987fb014",
+    "testimone-avvio.py": "035694561dadd25fc81e5bc1436f18db96c8903716060b3d5b2da8cfc1594480",
+    "testimone.cjs": "5743dcffaf102249bbbf44c77e5e001a5ca9810eb7a34f003d57b5a6d1f27187"
+  }
+}
