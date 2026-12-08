@@ -1,0 +1,7 @@
+# BKL-046 · Riscontro sui FITS per due coppie Gaia–MUSE in M8
+
+Due stelle sono state selezionate dalle impronte ESO prima di valutare il flusso. Il metodo usa le coordinate Gaia propagate e le soglie già previste per il nucleo stellare. Il margine critico della prima stella scende da 2,772″ sull'impronta di archivio a 2,672″ sul FITS del 23 agosto. L'apertura necessaria ricade sul bordo. La seconda stella ha margine utile nel FITS del 19 agosto, ma il segnale è sotto soglia in tutte e tre le bande.
+
+Nella posa del 24 agosto entrambe presentano segnale forte. I centri stimati hanno scarti di circa 1,28″ e 1,29″ rispetto a Gaia, superiori alla soglia radiale di 0,60″. Gli scarti sul rivelatore sono rispettivamente (−0,825″, −0,975″) e (−0,750″, −1,050″) e si ripetono nelle tre bande. Questo comportamento motiva una verifica di registrazione con altre sorgenti. Nessuna delle coppie produce una larghezza qualificata in due esposizioni.
+
+Il rapporto è identico su H e K, con SHA-256 20f374f4682ac78640874a3b191d2216faa67b65f28533f5105e86b16d60cff6. Le tre nuove immagini sono nei pacchetti H e K. Su GitHub sono presenti descrittori e richieste SODA, codice, protocollo e risultati. Per riprodurre, passare a misura.py runtime scientifico, pacchetto PSF Gaia, pacchetto della precedente prova sulle esposizioni indipendenti, rapporto della geometria Gaia, bordo-a.fits, bordo-b.fits, MUSE-1-6500-6650.fits, ampio-b.fits e un nuovo output. Nessuna prova PixInsight.
