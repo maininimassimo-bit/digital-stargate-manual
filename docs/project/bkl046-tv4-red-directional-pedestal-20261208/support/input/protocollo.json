@@ -1,0 +1,41 @@
+{
+  "schema": "BKL046_REAL_DARK_CROSSPAIR_PROTOCOL_V1",
+  "nasaRegions": {
+    "center": [
+      384,
+      384,
+      640,
+      640
+    ],
+    "upperLeft": [
+      64,
+      64,
+      320,
+      320
+    ],
+    "upperRight": [
+      704,
+      64,
+      960,
+      320
+    ],
+    "lowerLeft": [
+      64,
+      704,
+      320,
+      960
+    ],
+    "lowerRight": [
+      704,
+      704,
+      960,
+      960
+    ]
+  },
+  "nasaStep": 4,
+  "pairing": "Sort by PDS START_TIME. Four disjoint adjacent differences in TV4 MRI; use all pair-pair comparisons. LDN1320 uses the previously frozen regions, parities and five disjoint pairs.",
+  "ratio": "Var((D_i+D_j)/2) divided by (Var(D_i)+Var(D_j))/4. Spatial variances computed independently. Ratio 1 means cross term zero in this sample. Constrained descriptive comparison only.",
+  "scope": "Two datasets and different detectors/settings. Measure temporal contrast similarity and cross-term effect. Unknown shared additive map cancels within differences; never infer the equicorrelation coefficient of original frames. Samples within one sequence cannot be treated as independent sequences.",
+  "scriptSha256": "606194b7184d2d2b9903836950797ebe27fd4c9c861a72f1a11915c1a5027aa5",
+  "inputBundleSha256": "d8189fcc5c785eb368252827ddef65bca5536362be264a9a61f01a45721841ca"
+}
