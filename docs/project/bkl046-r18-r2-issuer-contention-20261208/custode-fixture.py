@@ -1,0 +1,109 @@
+"""For the fixture, run the exact signer with an inherited no-share NTFS lock."""
+from contextlib import contextmanager
+import ctypes as ct
+from ctypes import wintypes as w
+from hashlib import sha256
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+ROOT=Path(__file__).resolve().parent
+NODE=Path(r"C:\Program Files\DSG-MARS-v12-Signer\node.exe")
+NODE_PIN="b29e0c4f4f9ebcd1aabc5824a0ac8993b407733c3531d6f486bcc0f39051c484"
+WORKER_PIN="75cae49b798ccb21941fc1177ca9de06bc7bb99b2c20682ee02b1529fab67b60"
+FILES=Path("O:/BKL046-API-probe-R4-Custodia-Avvio-R18-20261208/release_custody.py")
+FILES_PIN="4445af66551a9986cc6cf50af049b63519e9f2fdea2a7054b032e77e553750cd"
+
+
+def exact(path,pin):
+    raw=path.read_bytes()
+    if sha256(raw).hexdigest()!=pin:
+        raise ValueError(f"Pin differs: {path.name}")
+    return raw
+
+
+def adapter():
+    ns={"__name__":"fixture_only"}
+    exec(compile(exact(FILES,FILES_PIN),str(FILES),"exec"),ns)
+    return ns,ns["WindowsFiles"]()
+
+
+def identity(api,handle):
+    volume,ids=api.identity(handle)
+    return str(volume),ids.hex()
+
+
+def pin(root):
+    _,api=adapter()
+    handle=api.open(root/"arb.lock",0xC0000000,0,0)
+    try:
+        return identity(api,handle)
+    finally:
+        api.close_handle(handle)
+
+
+@contextmanager
+def shared_with_worker(api,handle):
+    dll=ct.WinDLL("kernel32",use_last_error=True)
+    current=dll.GetCurrentProcess
+    current.restype=w.HANDLE
+    duplicate=dll.DuplicateHandle
+    duplicate.argtypes=[w.HANDLE,w.HANDLE,w.HANDLE,ct.POINTER(w.HANDLE),w.DWORD,w.BOOL,w.DWORD]
+    duplicate.restype=w.BOOL
+    target=w.HANDLE()
+    if not duplicate(current(),handle,current(),ct.byref(target),0x80,True,0):
+        raise ct.WinError(ct.get_last_error())
+    try:
+        yield target.value
+    finally:
+        api.close_handle(target)
+
+
+def run(root,mode,expected,*,inherit=True):
+    exact(NODE,NODE_PIN)
+    source=exact(ROOT/"firmatario-fixture.cjs",WORKER_PIN).decode("ascii")
+    ns,api=adapter()
+    with api.directory(root):
+        try:
+            handle=api.open(root/"arb.lock",0xC0000000,0,0)
+        except OSError as error:
+            if error.winerror!=32:
+                raise
+            print('{"status":"BUSY","win32":32}',flush=True)
+            return
+        try:
+            properties=api.info(handle,0,ns["BasicInfo"]).attributes
+            if identity(api,handle)!=expected or properties & 0x410:
+                raise ValueError("Unexpected lock file")
+            startupinfo=subprocess.STARTUPINFO()
+            argv=[str(NODE),"-e",source,mode,str(root)]
+            if inherit:
+                with shared_with_worker(api,handle) as inheritable:
+                    startupinfo.lpAttributeList={"handle_list":[inheritable]}
+                    process=subprocess.Popen(argv,startupinfo=startupinfo,close_fds=True)
+            else:
+                process=subprocess.Popen(argv,close_fds=True)
+            try:
+                code=process.wait(timeout=20)
+            finally:
+                if process.poll() is None:
+                    process.kill()
+                    process.wait(timeout=5)
+            if code!=0:
+                raise ValueError(f"Replica signer exit {code}")
+        finally:
+            api.close_handle(handle)
+
+
+if __name__=="__main__":
+    if os.environ.get("COMPUTERNAME","").upper()!="DSG-SHARED":
+        raise SystemExit("Require the qualification VM")
+    mode, location, volume, file_id, inheritance=sys.argv[1:]
+    root=Path(location).resolve(strict=True)
+    if root.parent!=ROOT or not root.name.startswith("replica-") or mode not in {"held","issue"}:
+        raise SystemExit("Require a bounded fixture")
+    if inheritance not in {"inherit","omit"}:
+        raise SystemExit("Unknown fixture control")
+    run(root,mode,(volume,file_id),inherit=inheritance=="inherit")
