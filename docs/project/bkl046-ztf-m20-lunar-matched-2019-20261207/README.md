@@ -1,5 +1,7 @@
 # BKL-046 · ZTF M20 lunar-background comparison in 2019
 
+> **Rettifica del campo osservato.** Le cinque coppie ZTF del 2019 di questo rapporto riguardano il campo 282, CCD 8, quadrante 1, con centro di selezione ICRS (269,86°, −24,78°). La posizione di M20 è fuori dai ritagli verificati per questo campione. [Verifica WCS](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
 Independent calendar-year comparison for field 282, CCD 8, quadrant 1, ZTF r, 30 s. The public IRSA query returned 160 metadata records. The match plan was frozen before any of the selected science logs were opened. It used the exposure midpoint, topocentric Palomar geometry with Astropy 7.2.0 and NumPy 2.3.5, the archived absolute lunar illumination fraction, astronomical night and rejection of bit 25. One exposure per UTC date, across both sides of each pair. The five primary pairs passed maximum differences of 0.10 in airmass, 0.35 arcsec in seeing and 26 days. The reserved secondary pass added no pair. The five primary pairs cover all five eligible lunar-bright dates.
 
 All ten pinned logs were recovered. Three initially returned HTTP 503 and were recovered by retrying the same archive objects. Both the plan and the output replayed byte-for-byte. The reported metric is the unique pipeline log median of corrected good pixels, in DN.
