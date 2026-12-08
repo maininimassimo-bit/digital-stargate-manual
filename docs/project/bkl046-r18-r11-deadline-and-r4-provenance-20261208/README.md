@@ -1,0 +1,9 @@
+# BKL-046 · Scadenza dell’osservatore R11 e provenienza del custode installato
+
+L’osservatore R11 conserva lo stesso figlio e la stessa richiesta. Le singole attese durano fino a cinque secondi. Il limite complessivo di sessanta secondi parte dopo la creazione del processo ed è verificato su tempo monotono prima di accettare anche una chiusura consegnata prima del timer. ARB e RQ hanno riprodotto l’accettazione a 59.999 ms e il rifiuto a 60.000 e 60.001 ms con timer differito. Il risultato tardivo non viene memorizzato. Il banco verifica l’uscita SIGTERM di un figlio Win32 innocuo e zero tentativi di arresto se l’identità è cambiata o il figlio è già uscito. Lo stop è un tentativo circoscritto all’osservatore. Le revisioni sono tecniche, sul solo delta.
+
+Entrambi i descrittori R10 sono arrivati a START con testimone. Il riscontro vale per il bootstrap R10 e lascia distinte la regressione temporale risolta in R11 e la validazione nativa. Il banco R11 usa una sessione isolata separata.
+
+Due letture coincidenti del custode installato hanno verificato il manifest, i pin MARS e il legame dei verbali con CURRENT. Il file installato coordinator.py ha impronta d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335. Il campo reviewedGuardianSha256 e i due verbali attestano invece 05e568e96a4cbbc43a37747deedc5a2bbb2f5e9828217c199b90d3f5fc6f78a5. La corrispondenza con i pin del client, da sola, lascia quindi aperta la provenienza dell’eseguibile installato. I verbali storici non contengono ammissione scientifica.
+
+Riproduzione su DSG-Shared: Node con --unhandled-rejections=strict per scadenza/collauda.cjs e percorso JSON assente; Python isolato per provenienza/verifica.py con il percorso del custode R11 e un percorso JSON assente. I file dello stato canonico e la configurazione installata sono rimasti intatti. PixInsight è rimasto chiuso.
