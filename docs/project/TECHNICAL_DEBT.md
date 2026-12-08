@@ -1,5 +1,10 @@
 # Technical Debt Register
 
+## N.I.N.A. — residui autofocus, 8 dicembre 2026
+
+Analisi storica e configurazioni salvate non chiudono il collaudo sul cielo: restano ripetibilità del Copy, stelle/saturazione per filtro, Extreme 10 s e C8 narrowband 15 s, backlash/verso C8, offset filtri e recovery delle sequenze. Nessun automatismo termico o Fast Focus attivato. [Dossier e criteri futuri](../operations/nina-autofocus-platesolver-2026-12-08.md#residui-da-verificare-sul-cielo-fuori-da-questo-intervento). ASTAP/D80 provato standalone su copie, non centratura hardware; nessuna milestone scientifica promossa.
+
+
 ## Campo ultima osservazione senza Aladin — 30 ottobre2026
 
 Ritaglio DSS2 da coordinate J2000 della projection,con endpointsecondario,boundedtimeout e statoesplicito. Immaginearchivio distinta da ripresadellasessione;missingcoordinates/failure non inventano centro. Dataset e no-opimmutati. [Contratto,limiti,test e rollback](HANDOVER_2026-10-30-LATEST-SKY-FALLBACK.md). RilascioattestatonellaPR.
