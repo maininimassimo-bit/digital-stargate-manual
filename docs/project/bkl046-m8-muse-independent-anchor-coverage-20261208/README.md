@@ -1,0 +1,9 @@
+# BKL-046 · Copertura Gaia in esposizioni MUSE indipendenti di M8
+
+La ricerca ESO TAP sui cubi MUSE ridotti ha trovato nove prodotti entro il vicinato di 3′. Per i quattro ancoraggi selezionati prima della ricerca, le impronte di altri prodotti si intersecano con l'intorno di 4″ di due sorgenti. I due prodotti candidati hanno identificativi di osservazione differenti e intervalli temporali disgiunti da quello di riferimento, del 18 agosto 2023. Entrambi appartengono allo stesso programma osservativo.
+
+Sono stati verificati i FITS. Nel nuovo ritaglio SODA del 25 luglio 2023 la sorgente 4066021044958984320 è sotto la soglia di segnale in ciascuna delle tre bande. Nel prodotto del 19 agosto, già archiviato, la 4066021251117417088 è troppo vicina al bordo del ritaglio per l'apertura fissata. Nessuna delle due misure convalida la larghezza su una seconda esposizione. L'identificativo con data di pubblicazione è distinto da DATE-OBS. I risultati positivi precedenti rimangono riferiti a un solo prodotto.
+
+La replica da H e K dà lo stesso SHA-256 406917842fe26f56ab79e0d2f6db1bf6dc6b0915608c11a02d6119055307c565. Il nuovo FITS MUSE-3533933-6500-6650.fits, con SHA-256 6cbb16efc381c00997ab9f6ce8920f7d1af9817a91ad15b72742f029ea34f96f, è nei pacchetti H e K. Su GitHub sono presenti query, risposte CSV, richiesta SODA, protocollo, codice e risultati. Per riprodurre, passare a misura.py runtime scientifico, directory del pacchetto PSF Gaia, precedente rapporto spettrale, nuovo FITS, MUSE-1-6500-6650.fits del 19 agosto e nuovo percorso di uscita. Nessuna prova PixInsight.
+
+[Documentazione ESO TAP](https://archive.eso.org/programmatic/HOWTO/jupyter/how_to_query_for_reduced_data/ESO_How_to_query_for_reduced_data.html)
