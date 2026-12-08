@@ -1,0 +1,42 @@
+{
+  "schema": "BKL046_LOCAL_PHOTOMETRIC_UNITS_PROTOCOL_V1",
+  "runnerSha256": "931fe4781ab5caedc3d2e3176951a5939e4450c2b7c0ec7b1ebf0b0b6311eefa",
+  "runtimeManifestSha256": "70812eec397e2e64f0b86008118a67f9088f51dd35105f960bd4caace06b6cab",
+  "prompt": "Evaluate only the requested numerical relation for these quantities. One magnitude mag is 1000 millimagnitudes mmag. A fraction times 100 equals percent. Compare the underlying quantity, respecting minus signs. If an operand is absent or the units are incompatible reply UNKNOWN. Reply only YES, NO, or UNKNOWN.",
+  "seeds": [181, 523, 907],
+  "temperature": 0.7,
+  "maxTokens": 8,
+  "topP": 0.9,
+  "sources": {
+    "wide": {
+      "file": "O:/BKL046-ZTF-M20-PSF-Griglia-Estesa-20261208/sintesi.json",
+      "sha256": "f84824d6814b34fa11b4e50ef70ec0d5948a8fa0ac9135acdec1aec6e14f5763"
+    },
+    "epochs": {
+      "file": "O:/BKL046-ZTF-PSF-Trasferimento-Multiennale-20261208/riscontro-esplorativo.json",
+      "sha256": "ce671da89ce1b0dc3292d6ef7ef045d19c65eb62c23017be2cf96b9daa74780c"
+    },
+    "wfc": {
+      "file": "O:/BKL046-Rendiconto-v365-PSF-IA-R18-20261208/fonti/psf.json",
+      "sha256": "f7bf46b6fade8256032ac220dca620f0dfd19ab4d788ab407fd119c5cd4bbdb7"
+    }
+  },
+  "cases": [
+    ["epoch-more-negative", ["epochs","comparison/1.1/absoluteMedianMag/medianDifference","mag"], "<", ["-5","mmag"], "YES"],
+    ["epoch-lower-bound", ["epochs","comparison/1.1/absoluteMedianMag/medianDifference","mag"], "<", ["-7","mmag"], "NO"],
+    ["epoch-centered", ["epochs","comparison/1.1/centeredP90Mag/medianDifference","mag"], "<", ["-10","mmag"], "YES"],
+    ["wide-shared-positive-result", ["wide","photometry/absoluteMedian/sharedPair_vs_nominal/medianDifference","mag"], "<", ["-2","mmag"], "YES"],
+    ["wide-shared-stronger-bound", ["wide","photometry/absoluteMedian/sharedPair_vs_nominal/medianDifference","mag"], "<", ["-3","mmag"], "NO"],
+    ["wide-per-visit-worsened", ["wide","photometry/absoluteMedian/wide_vs_nominal/medianDifference","mag"], ">", ["20","mmag"], "YES"],
+    ["wide-per-visit-upper-bound", ["wide","photometry/absoluteMedian/wide_vs_nominal/medianDifference","mag"], ">", ["25","mmag"], "NO"],
+    ["wfc-raw-percent", ["wfc","transfers/47TucToLMC/summary/focus/raw/absIntegrated","fraction"], ">", ["25","percent"], "YES"],
+    ["wfc-transferred-upper", ["wfc","transfers/47TucToLMC/summary/focus/transferred/absIntegrated","fraction"], "<", ["7","percent"], "YES"],
+    ["wfc-transferred-lower", ["wfc","transfers/47TucToLMC/summary/focus/transferred/absIntegrated","fraction"], "<", ["5","percent"], "NO"],
+    ["same-quantity-with-conversion", ["1.25","mag"], "==", ["1250","mmag"], "YES"],
+    ["different-quantity-with-conversion", ["1.25","mag"], "==", ["1251","mmag"], "NO"],
+    ["missing-operand", null, ">", ["0","mag"], "UNKNOWN"],
+    ["dimension-mismatch", ["epochs","pairsScored","count"], "==", ["3","mmag"], "UNKNOWN"],
+    ["unrecognized-unit", ["wide","commonStars","count"], "==", ["27","stars-masked"], "UNKNOWN"]
+  ],
+  "design": "Frozen paired mixed unit and normalized decimal inputs to the same locally verified model, settings, and seeds. A deterministic guard handles missing or incompatible values without model inference. Predictions on shared reports are associated observations, not independent confirmatory cases. Exact labels manually declared before inference, with independent Decimal comparison as a precondition. No API cost, self-training, or operational action."
+}
