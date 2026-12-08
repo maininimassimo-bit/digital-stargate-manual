@@ -1,0 +1,2829 @@
+{
+  "additions": {
+    "fieldCorrection": {
+      "alteredHistoricalJson": false,
+      "amendedDocuments": 24,
+      "angularSeparationDegrees": 1.9558633576302755,
+      "predecessorKeys": {
+        "m20Astrometry": "ZTF_FIELD_282_CCD8_Q1",
+        "m20Blend": "ZTF_FIELD_282_CCD8_Q1",
+        "m20Isolated": "ZTF_FIELD_282_CCD8_Q1"
+      },
+      "verifiedFootprintsExcludingCatalogueM20": 20
+    },
+    "historicDeliveryV571": {
+      "capsuleSha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd",
+      "distinctResidualContents": 14,
+      "distributionRightsConfirmed": false,
+      "fullRemoteRecoveryVerified": false,
+      "residualOccurrences": 15
+    },
+    "m20LocalIntensity": {
+      "candidate2019Pairs": 5,
+      "clean2020To2025ByYear": {
+        "2020": {
+          "control": {
+            "candidates": 1,
+            "measured": 1,
+            "medianDn": 2.881195068359375
+          },
+          "lunar": {
+            "candidates": 0,
+            "measured": 0,
+            "medianDn": null
+          }
+        },
+        "2021": {
+          "control": {
+            "candidates": 0,
+            "measured": 0,
+            "medianDn": null
+          },
+          "lunar": {
+            "candidates": 3,
+            "measured": 2,
+            "medianDn": 1302.7423858642578
+          }
+        },
+        "2022": {
+          "control": {
+            "candidates": 1,
+            "measured": 0,
+            "medianDn": null
+          },
+          "lunar": {
+            "candidates": 0,
+            "measured": 0,
+            "medianDn": null
+          }
+        },
+        "2023": {
+          "control": {
+            "candidates": 1,
+            "measured": 0,
+            "medianDn": null
+          },
+          "lunar": {
+            "candidates": 2,
+            "measured": 2,
+            "medianDn": 508.5761413574219
+          }
+        },
+        "2024": {
+          "control": {
+            "candidates": 3,
+            "measured": 1,
+            "medianDn": 40.503936767578125
+          },
+          "lunar": {
+            "candidates": 4,
+            "measured": 2,
+            "medianDn": 533.9248199462891
+          }
+        },
+        "2025": {
+          "control": {
+            "candidates": 1,
+            "measured": 1,
+            "medianDn": -9.46392822265625
+          },
+          "lunar": {
+            "candidates": 12,
+            "measured": 1,
+            "medianDn": 615.4129028320312
+          }
+        }
+      },
+      "clean2020To2025Controls": {
+        "candidates": 7,
+        "maxAbsoluteDn": 40.503936767578125,
+        "maxDn": 40.503936767578125,
+        "measured": 3,
+        "medianDn": 2.881195068359375,
+        "minDn": -9.46392822265625,
+        "positive": 2
+      },
+      "clean2020To2025Lunar": {
+        "candidates": 21,
+        "maxAbsoluteDn": 2413.5694274902344,
+        "maxDn": 2413.5694274902344,
+        "measured": 7,
+        "medianDn": 615.4129028320312,
+        "minDn": 143.4676513671875,
+        "positive": 7
+      },
+      "darkControl2019MaxAbsoluteDn": 611.185791015625,
+      "darkControl2019Pairs": 5,
+      "detector": [
+        282,
+        11,
+        2
+      ],
+      "limitations": [
+        "Annulus may contain diffuse emission",
+        "Original DN scale does not calibrate surface brightness",
+        "Incomplete paired measurements and uneven year coverage",
+        "The result does not isolate a causal lunar effect"
+      ],
+      "measured2019Dn": [
+        1263.7245483398438,
+        348.1982727050781
+      ],
+      "nativeExecutions": 0,
+      "relatedAxes": [
+        "DIFFUSE_BACKGROUND/2",
+        "DIFFUSE_BACKGROUND/3"
+      ]
+    },
+    "nativeCommonCandidate": {
+      "guardedLossDescriptorsBkl051": 2,
+      "nativeM20Evidence": false,
+      "operationalSignaturesVerified": false,
+      "productionAuthorized": false,
+      "protectedRegistryTested": false,
+      "scientificLauncherReviewed": false,
+      "subjectSha256": "accfec588da141221ce1ada16b37a9ab59131624e4b42f8dc73cedaa0b461478",
+      "technicalReviewRoles": [
+        "ARB",
+        "RQ"
+      ]
+    },
+    "sources": {
+      "arb": {
+        "byteLength": 844,
+        "commit": "80b23d0c494f9acb02d94cafddc79e5860d38935",
+        "path": "docs/project/bkl046-api-probe-r4-comune-r18-r2-revisioni-20261208/ARB-tecnica-r2.json",
+        "sha256": "f9c675d2b78f5b9fa3bb4c892d52d8f119235ea0983faa73b3f9548e7480dcc2"
+      },
+      "catalogue": {
+        "byteLength": 2741,
+        "commit": "1211e38dcb15338fc947d4d996efe326bd270d28",
+        "path": "docs/project/bkl046-ztf-m20-catalogue-coordinate-2019-20261208/riscontro.json",
+        "sha256": "da5cfc0861edd1007bb2d5b906950a7561051b7d164bb33a35039de24a11deaf"
+      },
+      "clean": {
+        "byteLength": 16561,
+        "commit": "80b23d0c494f9acb02d94cafddc79e5860d38935",
+        "path": "docs/project/bkl046-ztf-m20-clean-replication-2020-2025-20261208/riscontro.json",
+        "sha256": "6e8ebffb71c4a712f7c919e75dcbf5a7d419211ebd410910ddbe0389c66e2967"
+      },
+      "controls": {
+        "byteLength": 2305,
+        "commit": "9852953be18b59093a3182bb93d5169f3c0770a9",
+        "path": "docs/project/bkl046-ztf-m20-held-dark-controls-20261208/riscontro.json",
+        "sha256": "3755fa9468b4f08a8b24b1bb0c8839b5508911d15c48b8c51538e0cd7ff39fd6"
+      },
+      "fieldAudit": {
+        "byteLength": 8108,
+        "commit": "2550d076b5de7f81a7bd85919fddad9e672cf82e",
+        "path": "docs/project/bkl046-ztf-field282-identity-audit-20261208/riscontro.json",
+        "sha256": "3ede7647c60848735ea72d74fa1816b118088ab24a3c007a65cb204af0a63a93"
+      },
+      "local": {
+        "byteLength": 2927,
+        "commit": "fe17b02629a7048e914b3532335b22d76d8ae53f",
+        "path": "docs/project/bkl046-ztf-m20-local-masked-background-20261208/riscontro.json",
+        "sha256": "071a39b1b8e70bb2609d9c1ac7bddfefe64471f9f8afa352c88136429b66615c"
+      },
+      "loss": {
+        "byteLength": 1667,
+        "commit": "10a7c80dbf4e2424cb27d485569aefdde7a44980",
+        "path": "docs/project/bkl046-r18-r2-guardian-loss-20261208/riscontro.json",
+        "sha256": "1786a8ca26dda9652a2517a6e9be407df2d765f23bb407ecf4ca68fcbd3a7bc4"
+      },
+      "rectifications": {
+        "byteLength": 12743,
+        "commit": "2550d076b5de7f81a7bd85919fddad9e672cf82e",
+        "path": "docs/project/bkl046-ztf-field282-identity-audit-20261208/rettifiche.json",
+        "sha256": "229e65ed4609ea214f5fb34e9d84b844006ae8c152fa972e69c7ff9ba10b0e45"
+      },
+      "rq": {
+        "byteLength": 1013,
+        "commit": "80b23d0c494f9acb02d94cafddc79e5860d38935",
+        "path": "docs/project/bkl046-api-probe-r4-comune-r18-r2-revisioni-20261208/RQ-tecnica-r2.json",
+        "sha256": "6395a7ccae4f30d2380b9f4b9bffb77b4fdaefd637f95af6495c72e710dfa0cf"
+      },
+      "triage": {
+        "byteLength": 7831,
+        "commit": "a5c0ae3ae250b872bbe637ff3a7c9805d1fb254b",
+        "path": "docs/project/bkl046-v571-residual-content-inspection-20261208/riscontro.json",
+        "sha256": "932675556ec8e041ac64a756e2b4b53de55972a0dc8cecf1504d5e656c4f718a"
+      }
+    }
+  },
+  "baseVersion": 345,
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "Restricted Session 0 exchange, DPAPI, cleanup and independent canonical-state readback.",
+        "pending": "Run the corrected v2 SCM witness in elevated Windows PowerShell 5.1 on DSG-Shared.",
+        "witnessWrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "incrementV338": {
+    "marsR18R2": {
+      "candidateCases": [
+        {
+          "case": "ordinary",
+          "claimModeWithoutPlanPin": true,
+          "controllerReadbackVerified": true,
+          "coordinatorAndParentExited": true,
+          "delegatedClaimBound": true,
+          "nativeDispatch": false,
+          "negative": {
+            "bindTranscript": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+            "changedTransitiveDependency": "ZTF_CLAIM_RUNTIME_PIN",
+            "changedTrustPin": "MARS_AUTH_TRUST_PIN",
+            "close": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+            "consumeClose": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+            "consumeStart": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+            "enrollmentReplay": "MARS_CLAIM_ALREADY_CONSUMED",
+            "issue": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+            "issuePlan": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+            "issuerWithoutPlanPin": "ZTF_BRIDGE_FIELDS",
+            "joinClaim": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+            "ordinaryWithoutPlanPin": "ZTF_BRIDGE_FIELDS",
+            "prematurePlanPin": "ZTF_BRIDGE_FIELDS",
+            "release": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+            "start": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+            "writeWhileBridgeOpen": "0x80070020"
+          },
+          "parentVerified": true,
+          "planVaultReads": 1,
+          "preparedStateFilesPreserved": 3,
+          "rejection": null,
+          "releaseReceipt": false
+        },
+        {
+          "case": "changed",
+          "claimModeWithoutPlanPin": true,
+          "controllerReadbackVerified": true,
+          "coordinatorAndParentExited": true,
+          "delegatedClaimBound": true,
+          "nativeDispatch": false,
+          "negative": {
+            "bindTranscript": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+            "changedTransitiveDependency": "ZTF_CLAIM_RUNTIME_PIN",
+            "changedTrustPin": "MARS_AUTH_TRUST_PIN",
+            "close": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+            "consumeClose": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+            "consumeStart": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+            "enrollmentReplay": "MARS_CLAIM_ALREADY_CONSUMED",
+            "issue": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+            "issuePlan": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+            "issuerWithoutPlanPin": "ZTF_BRIDGE_FIELDS",
+            "joinClaim": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+            "ordinaryWithoutPlanPin": "ZTF_BRIDGE_FIELDS",
+            "prematurePlanPin": "ZTF_BRIDGE_FIELDS",
+            "release": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+            "start": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+            "writeWhileBridgeOpen": "0x80070020"
+          },
+          "parentVerified": false,
+          "planVaultReads": 1,
+          "preparedStateFilesPreserved": 3,
+          "rejection": "ZTF_PLAN_DELIVERY_FRAME",
+          "releaseReceipt": false
+        }
+      ],
+      "liveObservation": {
+        "host": "DSG-SHARED",
+        "matchingAttestationComments": 0,
+        "scm": {
+          "canonicalDisabled": true,
+          "nativeAdmissionRequested": false,
+          "pixInsightClosed": true,
+          "receipts": 0,
+          "win32Canonical": {
+            "openError": 0,
+            "pid": 0,
+            "state": 1
+          }
+        },
+        "utc": "2026-12-08T03:27:21.5462380Z"
+      },
+      "orientationReplicaSource": {
+        "bytes": 1806,
+        "commit": "57f499becf91ac742a7703beced75e8523a537b3",
+        "file": "orientation.md",
+        "gitBlob": "46e936c8184c0c92579978a69b4f4ef1400826f4",
+        "name": "orientation",
+        "path": "docs/project/bkl046-mars-v9-r18-r2-orientation-replica-20261208/README.md",
+        "sha256": "0d280728c52cb43ce3dde7a8b10f1cf8e9cdf8d858095fb4fd8440313eed07e7"
+      },
+      "rebindReplica": {
+        "PixInsightStarted": false,
+        "canonicalRegistryAccessed": false,
+        "changed": [
+          "launcher/acquisizione_controllore.py",
+          "launcher/assembla.py",
+          "launcher/autorita.cjs",
+          "launcher/avvio_produzione.py",
+          "launcher/controllore_r4.py",
+          "launcher/descrittore.json",
+          "launcher/handoff.js",
+          "launcher/risolvi_piano.py",
+          "probe/collauda-uscita.py",
+          "probe/controlla_sonda.py",
+          "probe/dist.json",
+          "probe/guardiano-replica.py",
+          "probe/orientamento_al_piano.py",
+          "test/descrittore.json"
+        ],
+        "entrypoints": {
+          "launcher": {
+            "argvVerified": true,
+            "changedCurrentRejected": true,
+            "started": false
+          },
+          "probe": {
+            "argvVerified": true,
+            "changedCurrentRejected": true,
+            "started": false
+          }
+        },
+        "files": 165,
+        "nativeAdmissionRequested": false,
+        "probePins": 57,
+        "sameInputsByteIdentical": true,
+        "unsignedProductionRejected": true
+      },
+      "receiptCustodyReplica": {
+        "actualEmitterCalled": true,
+        "alteredDurableReceiptRefused": true,
+        "arbDurableStageRecoveredWithoutSigning": true,
+        "canonicalRegistryAccessed": false,
+        "exactRecoveredReceiptsVerifiedByCommon": true,
+        "journalInSeparateProcesses": true,
+        "nativeAdmissionRequested": false,
+        "ownerDecisionFixture": true,
+        "productionReceiptsIssued": false,
+        "realVaultUsed": false,
+        "revocationAfterSignatureHeld": true,
+        "revokedAttestationDeniedRecovery": true,
+        "rolesInSeparateProcesses": true,
+        "rqPublishedRecoveredWithoutSigning": true,
+        "schema": "BKL046_R18_R2_INTEGRATED_CUSTODY_REPLICA_V1",
+        "windowsServiceStarted": false
+      },
+      "remaining": [
+        "Qualify SCM witness with elevated token in DSG-Shared.",
+        "Verify authenticated Owner attestation for the common R18 R2 policy.",
+        "Qualify real service token, ACL, vault and attestation reader.",
+        "Verify signed production receipts, rebind exact inputs and review launcher.",
+        "Use R4 admission for native MARS orientation and an independently reviewed scientific plan."
+      ]
+    },
+    "ztfM20": {
+      "crossVisitCovariance": {
+        "controlNominal": {
+          "rawMedianDn2": -3.9063021444379302,
+          "residualMedianDn2": -3.8390477217656027,
+          "residualPositive": 2,
+          "sharedModelMedianDn2": -0.06725442267232763
+        },
+        "darkPairs": 5,
+        "lunarNominal": {
+          "rawMedianDn2": 8.104790671922977,
+          "residualMedianDn2": 8.243830884293246,
+          "residualPositive": 10,
+          "sharedModelMedianDn2": -0.1636511649266882
+        },
+        "lunarPairs": 14,
+        "lunarSensitivityMedianDn2": [
+          7.13992443120646,
+          8.243830884293246,
+          10.656264142932582
+        ],
+        "scientificScope": "Diagnostic on common support. PSF and subpixel differences remain."
+      },
+      "robustNoise": {
+        "control": {
+          "finitePlanMedianPairedScaleDifferenceBounds": [
+            -18.7365392576432,
+            27.450127771702114
+          ],
+          "finitePlanMedianVarianceDifference1Bounds": [
+            -30.85892591907532,
+            9.363302580904133
+          ],
+          "firstScaleIncrease": 2,
+          "lowerScaleDifference": -43.06375076819285,
+          "matched": 5,
+          "medianPairedScaleDifference": 3.5236290442846183,
+          "medianVarianceDifference1": -9.061940402797987,
+          "medianVarianceDifference2": 6.678002349928391,
+          "planned": 7,
+          "robustAllEightSectorOmissionsPositive": 0,
+          "scaleDifferencePositive": 3,
+          "secondScaleIncrease": 3,
+          "upperScaleDifference": 64.92279945402713
+        },
+        "lunar": {
+          "finitePlanMedianPairedScaleDifferenceBounds": [
+            7.9864794552414935,
+            79.0911267809829
+          ],
+          "finitePlanMedianVarianceDifference1Bounds": [
+            33.72798265865279,
+            239.11668843688338
+          ],
+          "firstScaleIncrease": 13,
+          "lowerScaleDifference": -110.38907308713951,
+          "matched": 14,
+          "medianPairedScaleDifference": 31.5142941308807,
+          "medianVarianceDifference1": 131.4293421886552,
+          "medianVarianceDifference2": 137.98856751302688,
+          "planned": 21,
+          "robustAllEightSectorOmissionsPositive": 5,
+          "scaleDifferencePositive": 11,
+          "secondScaleIncrease": 14,
+          "upperScaleDifference": 108.47537508613885
+        }
+      }
+    }
+  },
+  "incrementV339": {
+    "productionAndDeliveryObservation": {
+      "comparison": {
+        "ahead_by": 2131,
+        "base": "8679257ae02e4c1068bd94511811f78646332b0c",
+        "behind_by": 116,
+        "status": "diverged"
+      },
+      "draftPullRequest": {
+        "base": "main",
+        "draft": true,
+        "head": "f289a95ecf60181e9e6f85e6e593c82063268140",
+        "number": 627,
+        "state": "open"
+      },
+      "host": "DSG-SHARED",
+      "matchingAttestationComments": 0,
+      "scm": {
+        "canonicalDisabled": true,
+        "nativeAdmissionRequested": false,
+        "pixInsightClosed": true,
+        "receipts": 0,
+        "win32Canonical": {
+          "openError": 0,
+          "pid": 0,
+          "state": 1
+        }
+      },
+      "utc": "2026-12-08T04:00:54.0672796Z"
+    },
+    "ztfM20CompleteFrozenPlan": {
+      "crossConvolutionIntensity": {
+        "3": {
+          "control": {
+            "0.9": {
+              "afterMedianDn": -9.249062074853043,
+              "afterPositive": 2,
+              "beforeMedianDn": -8.18878173828125,
+              "eligible": 5,
+              "maxAbsoluteChangeDn": 1.0602803365717932,
+              "total": 7
+            },
+            "0.95": {
+              "afterMedianDn": -12.783318499419806,
+              "afterPositive": 2,
+              "beforeMedianDn": -13.1331787109375,
+              "eligible": 4,
+              "maxAbsoluteChangeDn": 0.9423438993767945,
+              "total": 7
+            },
+            "0.99": {
+              "afterMedianDn": -29.473596440638175,
+              "afterPositive": 1,
+              "beforeMedianDn": -29.258056640625,
+              "eligible": 3,
+              "maxAbsoluteChangeDn": 0.8362016924602358,
+              "total": 7
+            }
+          },
+          "lunar": {
+            "0.9": {
+              "afterMedianDn": 905.1999109496845,
+              "afterPositive": 15,
+              "beforeMedianDn": 904.7650146484375,
+              "eligible": 15,
+              "maxAbsoluteChangeDn": 1.5393703367899434,
+              "total": 21
+            },
+            "0.95": {
+              "afterMedianDn": 1028.8079415680145,
+              "afterPositive": 13,
+              "beforeMedianDn": 1029.7782287597656,
+              "eligible": 13,
+              "maxAbsoluteChangeDn": 1.3236550793913011,
+              "total": 21
+            },
+            "0.99": {
+              "afterMedianDn": 1029.0033030114214,
+              "afterPositive": 9,
+              "beforeMedianDn": 1030.495361328125,
+              "eligible": 9,
+              "maxAbsoluteChangeDn": 1.4920583167036057,
+              "total": 21
+            }
+          }
+        },
+        "5": {
+          "control": {
+            "0.9": {
+              "afterMedianDn": -12.694075639918651,
+              "afterPositive": 2,
+              "beforeMedianDn": -13.028732299804688,
+              "eligible": 4,
+              "maxAbsoluteChangeDn": 1.2130160734138258,
+              "total": 7
+            },
+            "0.95": {
+              "afterMedianDn": -29.361166451964436,
+              "afterPositive": 1,
+              "beforeMedianDn": -29.27825927734375,
+              "eligible": 3,
+              "maxAbsoluteChangeDn": 0.9089451581666026,
+              "total": 7
+            },
+            "0.99": {
+              "eligible": 0,
+              "total": 7
+            }
+          },
+          "lunar": {
+            "0.9": {
+              "afterMedianDn": 1028.8673044916943,
+              "afterPositive": 13,
+              "beforeMedianDn": 1029.519775390625,
+              "eligible": 13,
+              "maxAbsoluteChangeDn": 1.3354177396199702,
+              "total": 21
+            },
+            "0.95": {
+              "afterMedianDn": 1028.8792622778724,
+              "afterPositive": 11,
+              "beforeMedianDn": 1029.9425659179688,
+              "eligible": 11,
+              "maxAbsoluteChangeDn": 1.6296291464485648,
+              "total": 21
+            },
+            "0.99": {
+              "afterMedianDn": 904.7871787156558,
+              "afterPositive": 1,
+              "beforeMedianDn": 904.3212890625,
+              "eligible": 1,
+              "maxAbsoluteChangeDn": 0.4658896531558412,
+              "total": 21
+            }
+          }
+        }
+      },
+      "crossConvolutionNoise": {
+        "0.9": {
+          "control": {
+            "convolved_robust": {
+              "medianDn2": -1.2733286071069982,
+              "positive": 1
+            },
+            "convolved_secondMoment": {
+              "medianDn2": -0.7263875464641293,
+              "positive": 2
+            },
+            "eligible": 6,
+            "native_robust": {
+              "medianDn2": 10.06765637450264,
+              "positive": 4
+            },
+            "native_secondMoment": {
+              "medianDn2": -6.2970919579467335,
+              "positive": 2
+            },
+            "total": 7
+          },
+          "lunar": {
+            "convolved_robust": {
+              "medianDn2": 3.0410289211087327,
+              "positive": 17
+            },
+            "convolved_secondMoment": {
+              "medianDn2": 2.5937998221450558,
+              "positive": 17
+            },
+            "eligible": 17,
+            "native_robust": {
+              "medianDn2": 38.22095294308633,
+              "positive": 12
+            },
+            "native_secondMoment": {
+              "medianDn2": 24.137278956040973,
+              "positive": 12
+            },
+            "total": 21
+          }
+        },
+        "0.95": {
+          "control": {
+            "convolved_robust": {
+              "medianDn2": -1.7491890073029444,
+              "positive": 0
+            },
+            "convolved_secondMoment": {
+              "medianDn2": -0.883483407527096,
+              "positive": 1
+            },
+            "eligible": 4,
+            "native_robust": {
+              "medianDn2": -4.542456453679208,
+              "positive": 2
+            },
+            "native_secondMoment": {
+              "medianDn2": -7.975149329348007,
+              "positive": 1
+            },
+            "total": 7
+          },
+          "lunar": {
+            "convolved_robust": {
+              "medianDn2": 2.998443945670796,
+              "positive": 13
+            },
+            "convolved_secondMoment": {
+              "medianDn2": 4.202362362062761,
+              "positive": 13
+            },
+            "eligible": 13,
+            "native_robust": {
+              "medianDn2": 62.07351633654298,
+              "positive": 9
+            },
+            "native_secondMoment": {
+              "medianDn2": 34.71364067095712,
+              "positive": 11
+            },
+            "total": 21
+          }
+        }
+      },
+      "intensity": {
+        "control": {
+          "candidates": 7,
+          "maxAbsoluteDn": 94.9224853515625,
+          "maxDn": 40.503936767578125,
+          "measured": 7,
+          "medianDn": -9.46392822265625,
+          "minDn": -94.9224853515625,
+          "positive": 2
+        },
+        "lunar": {
+          "candidates": 21,
+          "maxAbsoluteDn": 2413.5694274902344,
+          "maxDn": 2413.5694274902344,
+          "measured": 21,
+          "medianDn": 873.6846313476562,
+          "minDn": 143.4676513671875,
+          "positive": 21
+        }
+      },
+      "localStellarPsf": {
+        "acceptedVisits": 56,
+        "comparisonCentreTemplates": 24,
+        "holdoutErrors": {
+          "annularFluxFraction": {
+            "median": 0.0007594524745001552,
+            "medianAbsolute": 0.014646571109739659,
+            "p90Absolute": 0.06756699538991062
+          },
+          "axisRatio": {
+            "median": 0.0027847695652759574,
+            "medianAbsolute": 0.02040231555941474,
+            "p90Absolute": 0.057685438102523245
+          },
+          "momentFwhmArcsec": {
+            "median": 0.00031837643556142936,
+            "medianAbsolute": 0.0503038325918399,
+            "p90Absolute": 0.17000990048478837
+          }
+        },
+        "holdouts": 681,
+        "medianAnnularFluxDifferenceToCentre": -0.01821558976313012,
+        "selectedStars": 19
+      },
+      "nativeScaleNoise": {
+        "control": {
+          "finitePlanMedianPairedScaleDifferenceBounds": [
+            3.5236290442846183,
+            3.5236290442846183
+          ],
+          "finitePlanMedianVarianceDifference1Bounds": [
+            -9.061940402797987,
+            -9.061940402797987
+          ],
+          "firstScaleIncrease": 3,
+          "lowerScaleDifference": -46.42649659746144,
+          "matched": 7,
+          "medianPairedScaleDifference": 3.5236290442846183,
+          "medianVarianceDifference1": -9.061940402797987,
+          "medianVarianceDifference2": -18.193079755159516,
+          "planned": 7,
+          "robustAllEightSectorOmissionsPositive": 0,
+          "scaleDifferencePositive": 4,
+          "secondScaleIncrease": 3,
+          "upperScaleDifference": 64.92279945402713
+        },
+        "lunar": {
+          "finitePlanMedianPairedScaleDifferenceBounds": [
+            25.36404899495514,
+            25.36404899495514
+          ],
+          "finitePlanMedianVarianceDifference1Bounds": [
+            167.29907569163572,
+            167.29907569163572
+          ],
+          "firstScaleIncrease": 20,
+          "lowerScaleDifference": -110.38907308713951,
+          "matched": 21,
+          "medianPairedScaleDifference": 25.36404899495514,
+          "medianVarianceDifference1": 167.29907569163572,
+          "medianVarianceDifference2": 175.28555514687721,
+          "planned": 21,
+          "robustAllEightSectorOmissionsPositive": 7,
+          "scaleDifferencePositive": 15,
+          "secondScaleIncrease": 21,
+          "upperScaleDifference": 123.40722111643987
+        }
+      },
+      "observationalOverlap": {
+        "sameYearOnly": {
+          "count": 5,
+          "outcomes": {
+            "correctedNoiseDn2": {
+              "median": 2.043147582679996,
+              "positive": 3
+            },
+            "localIntensityDn": {
+              "median": 492.6814880371094,
+              "positive": 5
+            },
+            "rawNoiseDn2": {
+              "median": 1.6363059662395472,
+              "positive": 3
+            },
+            "robustNoiseDn2": {
+              "median": 36.71380073040457,
+              "positive": 4
+            }
+          }
+        },
+        "strict": {
+          "count": 1,
+          "outcomes": {
+            "correctedNoiseDn2": {
+              "median": 47.64463182874214,
+              "positive": 1
+            },
+            "localIntensityDn": {
+              "median": 679.0197448730469,
+              "positive": 1
+            },
+            "rawNoiseDn2": {
+              "median": 45.86212856264562,
+              "positive": 1
+            },
+            "robustNoiseDn2": {
+              "median": 36.71380073040457,
+              "positive": 1
+            }
+          }
+        },
+        "wide": {
+          "count": 5,
+          "outcomes": {
+            "correctedNoiseDn2": {
+              "median": 11.955530002788208,
+              "positive": 3
+            },
+            "localIntensityDn": {
+              "median": 679.0197448730469,
+              "positive": 5
+            },
+            "rawNoiseDn2": {
+              "median": 6.563580569895521,
+              "positive": 3
+            },
+            "robustNoiseDn2": {
+              "median": 5.051405542079991,
+              "positive": 3
+            }
+          }
+        }
+      },
+      "pairs": 28,
+      "remainingScientificLimits": [
+        "Narrow observational overlap and unisolated causal effect.",
+        "PSF support and wings outside five arcsec.",
+        "Noise covariance introduced by smoothing."
+      ],
+      "scienceAndMaskProducts": 112
+    }
+  },
+  "incrementV340": {
+    "asi2600mcFlatTransfer": {
+      "gainQualified": false,
+      "independentAcquisitionDoses": 1,
+      "linearImprovedPairs": 7,
+      "quadraticImprovedOverLinearPairs": 3,
+      "summary": {
+        "B": {
+          "heldRows": 63,
+          "models": {
+            "constantPerParity": {
+              "medianAbsolute": 0.03569749719160198,
+              "medianSigned": 0.00871615331938358,
+              "p95Absolute": 0.1347902133375447,
+              "wholePairMedianAbsolute": [
+                0.02962688121234036,
+                0.030429432545509005,
+                0.04465851674518462,
+                0.0572967821542667,
+                0.027129463766369266,
+                0.05393948391470238,
+                0.03341649907641475
+              ],
+              "withinTenPercent": 58
+            },
+            "linearPerParity": {
+              "medianAbsolute": 0.03392350082847906,
+              "medianSigned": 0.018860043689827855,
+              "p95Absolute": 0.10047110588342036,
+              "wholePairMedianAbsolute": [
+                0.02829168689352901,
+                0.04394962782986944,
+                0.03870455009009732,
+                0.03948005324295656,
+                0.020963291364341385,
+                0.059640354598137435,
+                0.015450144827977352
+              ],
+              "withinTenPercent": 59
+            },
+            "linearQuadraticPerParity": {
+              "medianAbsolute": 0.03579960566751661,
+              "medianSigned": 0.020610454613231965,
+              "p95Absolute": 0.09612370100947953,
+              "wholePairMedianAbsolute": [
+                0.02829168689352901,
+                0.046206559756624355,
+                0.036303486595484435,
+                0.03579960566751661,
+                0.02083141269202371,
+                0.05985969394067636,
+                0.013260885702023106
+              ],
+              "withinTenPercent": 60
+            },
+            "linearShared": {
+              "medianAbsolute": 0.03757395848129952,
+              "medianSigned": 0.027021555891336924,
+              "p95Absolute": 0.09645073420422161,
+              "wholePairMedianAbsolute": [
+                0.03504697198779083,
+                0.04812496664920385,
+                0.04454743513638415,
+                0.03948296506509941,
+                0.027021555891336924,
+                0.055443428174643206,
+                0.02400760777247135
+              ],
+              "withinTenPercent": 60
+            }
+          },
+          "outsideTrainingSignal": 8,
+          "quadraticNonzero": 55
+        },
+        "G1": {
+          "heldRows": 63,
+          "models": {
+            "constantPerParity": {
+              "medianAbsolute": 0.03816937599808112,
+              "medianSigned": -0.003447098613711286,
+              "p95Absolute": 0.12920508520911975,
+              "wholePairMedianAbsolute": [
+                0.037720933605860374,
+                0.03895568035174335,
+                0.03695742633892163,
+                0.06586197685171935,
+                0.04101073482602724,
+                0.0325655330847352,
+                0.04121891949951517
+              ],
+              "withinTenPercent": 57
+            },
+            "linearPerParity": {
+              "medianAbsolute": 0.03254390347042624,
+              "medianSigned": 0.014774522749266161,
+              "p95Absolute": 0.09163702247404529,
+              "wholePairMedianAbsolute": [
+                0.04053015043967556,
+                0.03254390347042624,
+                0.03360592056764755,
+                0.0620605918724324,
+                0.027823771514911444,
+                0.034681281971821076,
+                0.024630330761542973
+              ],
+              "withinTenPercent": 60
+            },
+            "linearQuadraticPerParity": {
+              "medianAbsolute": 0.03523492556112151,
+              "medianSigned": 0.014692717880754325,
+              "p95Absolute": 0.09081317244285421,
+              "wholePairMedianAbsolute": [
+                0.04044183185698902,
+                0.03678814086914173,
+                0.03558128949836914,
+                0.06283367986611843,
+                0.02181923216756565,
+                0.03980732516912777,
+                0.02251204199054002
+              ],
+              "withinTenPercent": 61
+            },
+            "linearShared": {
+              "medianAbsolute": 0.03199340392192984,
+              "medianSigned": 0.011580445462478384,
+              "p95Absolute": 0.09346345319881781,
+              "wholePairMedianAbsolute": [
+                0.038497729159632676,
+                0.03199340392192984,
+                0.03231233552248591,
+                0.06165227607460877,
+                0.023877233053761993,
+                0.035475111164129935,
+                0.021744090341658584
+              ],
+              "withinTenPercent": 60
+            }
+          },
+          "outsideTrainingSignal": 6,
+          "quadraticNonzero": 58
+        },
+        "G2": {
+          "heldRows": 63,
+          "models": {
+            "constantPerParity": {
+              "medianAbsolute": 0.03229364133329504,
+              "medianSigned": 0.0027866325441963102,
+              "p95Absolute": 0.10652328720135582,
+              "wholePairMedianAbsolute": [
+                0.03929728535051913,
+                0.03229364133329504,
+                0.025719593299260435,
+                0.040450619494823536,
+                0.019244793083730505,
+                0.038046138558008535,
+                0.02958280419488668
+              ],
+              "withinTenPercent": 59
+            },
+            "linearPerParity": {
+              "medianAbsolute": 0.029252934603013037,
+              "medianSigned": 0.01166069429258676,
+              "p95Absolute": 0.09922796809479818,
+              "wholePairMedianAbsolute": [
+                0.016436404805367566,
+                0.013252288173362103,
+                0.014391721553480119,
+                0.03184475285928956,
+                0.021945529536342656,
+                0.043691218620283134,
+                0.03776211281303099
+              ],
+              "withinTenPercent": 60
+            },
+            "linearQuadraticPerParity": {
+              "medianAbsolute": 0.03060677687104607,
+              "medianSigned": 0.011082831950565364,
+              "p95Absolute": 0.09732281615759018,
+              "wholePairMedianAbsolute": [
+                0.016436404805367788,
+                0.01267239403496534,
+                0.01184378080258952,
+                0.032301306810144204,
+                0.019965381608966215,
+                0.04403680895926465,
+                0.03775695553173253
+              ],
+              "withinTenPercent": 61
+            },
+            "linearShared": {
+              "medianAbsolute": 0.026562827527778943,
+              "medianSigned": 0.00904398961523789,
+              "p95Absolute": 0.10267477879140102,
+              "wholePairMedianAbsolute": [
+                0.014390925402026022,
+                0.010703188086125248,
+                0.013195482594184016,
+                0.034328885020486366,
+                0.0190806344299137,
+                0.03896986851097184,
+                0.034727451664056774
+              ],
+              "withinTenPercent": 58
+            }
+          },
+          "outsideTrainingSignal": 7,
+          "quadraticNonzero": 47
+        },
+        "R": {
+          "heldRows": 63,
+          "models": {
+            "constantPerParity": {
+              "medianAbsolute": 0.02671937683031511,
+              "medianSigned": 0.0014032306387024018,
+              "p95Absolute": 0.0727316986096873,
+              "wholePairMedianAbsolute": [
+                0.03285182298230693,
+                0.03419342640828349,
+                0.03736774814195698,
+                0.016848537962437904,
+                0.018121490816951136,
+                0.017553497094994874,
+                0.024186672226468975
+              ],
+              "withinTenPercent": 63
+            },
+            "linearPerParity": {
+              "medianAbsolute": 0.015069448315886635,
+              "medianSigned": 0.0008901594265582347,
+              "p95Absolute": 0.04928687898329031,
+              "wholePairMedianAbsolute": [
+                0.02006296458475898,
+                0.014617320217129803,
+                0.026061568272777835,
+                0.017469041874972002,
+                0.011097286935227935,
+                0.010635426543418758,
+                0.01573346685175503
+              ],
+              "withinTenPercent": 63
+            },
+            "linearQuadraticPerParity": {
+              "medianAbsolute": 0.016178069224584535,
+              "medianSigned": 0.001436822662491677,
+              "p95Absolute": 0.05413698929710543,
+              "wholePairMedianAbsolute": [
+                0.018756788812640757,
+                0.014617320217129803,
+                0.023262358692968,
+                0.018469909934447415,
+                0.01212428625889661,
+                0.010635426543418758,
+                0.017503965669251387
+              ],
+              "withinTenPercent": 63
+            },
+            "linearShared": {
+              "medianAbsolute": 0.02725362974022061,
+              "medianSigned": 0.025702844930784563,
+              "p95Absolute": 0.07570132620956434,
+              "wholePairMedianAbsolute": [
+                0.02850363720509974,
+                0.03738551822657876,
+                0.032112681361111006,
+                0.007711734307794815,
+                0.029418060202750285,
+                0.01954231342250279,
+                0.02160342908332069
+              ],
+              "withinTenPercent": 62
+            }
+          },
+          "outsideTrainingSignal": 7,
+          "quadraticNonzero": 45
+        },
+        "all": {
+          "heldRows": 252,
+          "models": {
+            "constantPerParity": {
+              "medianAbsolute": 0.03306476405542502,
+              "medianSigned": -0.0002311453245507633,
+              "p95Absolute": 0.1110074349789673,
+              "wholePairMedianAbsolute": [
+                0.03485675731001808,
+                0.03335839188434897,
+                0.032008783057400625,
+                0.039837457095309226,
+                0.024181313500514945,
+                0.036432354098144326,
+                0.03229927524099241
+              ],
+              "withinTenPercent": 237
+            },
+            "linearPerParity": {
+              "medianAbsolute": 0.026330304841006402,
+              "medianSigned": 0.009382554223872464,
+              "p95Absolute": 0.09057496681098619,
+              "wholePairMedianAbsolute": [
+                0.025778768862931456,
+                0.02485876961299288,
+                0.028520786791189523,
+                0.0299457010278259,
+                0.018594614156626277,
+                0.03450292324440318,
+                0.0252059154416846
+              ],
+              "withinTenPercent": 242
+            },
+            "linearQuadraticPerParity": {
+              "medianAbsolute": 0.026523830168776186,
+              "medianSigned": 0.009108121858655394,
+              "p95Absolute": 0.08947967350636228,
+              "wholePairMedianAbsolute": [
+                0.02400261188644992,
+                0.027076540895171863,
+                0.030769295268513353,
+                0.029942390968516974,
+                0.019661123501545474,
+                0.03630622242307796,
+                0.023957366671473523
+              ],
+              "withinTenPercent": 245
+            },
+            "linearShared": {
+              "medianAbsolute": 0.03166326693828292,
+              "medianSigned": 0.01824614409383174,
+              "p95Absolute": 0.09547899227107545,
+              "wholePairMedianAbsolute": [
+                0.03341637153435961,
+                0.035371615105261434,
+                0.03234145715718184,
+                0.03491449055625012,
+                0.025125569219950128,
+                0.036217366821316654,
+                0.02608587525682482
+              ],
+              "withinTenPercent": 240
+            }
+          },
+          "outsideTrainingSignal": 28,
+          "quadraticNonzero": 205
+        }
+      }
+    },
+    "m20ConditionalNoise": {
+      "causalAttributionEstablished": false,
+      "envelope": {
+        "control": {
+          "absoluteExceedanceCount": 207,
+          "conditionalMedianEnvelopeDn2": [
+            -0.40248959006273755,
+            -0.0031719933953520546,
+            0.3987647588187687
+          ],
+          "eligible": 4,
+          "observedMedianResidualDn2": -0.16782155637127188,
+          "simulations": 512
+        },
+        "lunar": {
+          "absoluteExceedanceCount": 4,
+          "conditionalMedianEnvelopeDn2": [
+            -0.4130843505653935,
+            -0.01990884544043936,
+            0.4072477454723337
+          ],
+          "eligible": 13,
+          "observedMedianResidualDn2": 0.550560853819497,
+          "simulations": 512
+        }
+      },
+      "groupsByYear": {
+        "control": {
+          "allPairs": {
+            "absoluteExceedanceCount": 207,
+            "observedMedianResidualDn2": -0.16782155637127188,
+            "pairs": 4,
+            "simulatedMedianIntervalDn2": [
+              -0.40248959006273755,
+              -0.0031719933953520546,
+              0.3987647588187687
+            ],
+            "simulations": 512
+          },
+          "byYear": {
+            "2020": {
+              "absoluteExceedanceCount": 166,
+              "observedMedianResidualDn2": 0.36271420998362686,
+              "pairs": 1,
+              "simulatedMedianIntervalDn2": [
+                -0.6742329061859584,
+                0.023645534675194535,
+                0.7284336092641385
+              ],
+              "simulations": 512
+            },
+            "2022": {
+              "absoluteExceedanceCount": 366,
+              "observedMedianResidualDn2": -0.18105898051863223,
+              "pairs": 1,
+              "simulatedMedianIntervalDn2": [
+                -0.9633854092037942,
+                0.00904290851483014,
+                0.9460800231984107
+              ],
+              "simulations": 512
+            },
+            "2024": {
+              "absoluteExceedanceCount": 135,
+              "observedMedianResidualDn2": -0.27059083094913955,
+              "pairs": 2,
+              "simulatedMedianIntervalDn2": [
+                -0.5238581413633303,
+                -0.012470129332680768,
+                0.4796152688124854
+              ],
+              "simulations": 512
+            }
+          },
+          "equalYearWeight": {
+            "absoluteExceedanceCount": 217,
+            "observedMedianResidualDn2": -0.18105898051863223,
+            "pairs": 4,
+            "simulatedMedianIntervalDn2": [
+              -0.46182377322675977,
+              0.013573870930134985,
+              0.4907390540284716
+            ],
+            "simulations": 512
+          },
+          "leaveOneYearOut": {
+            "2020": {
+              "absoluteExceedanceCount": 237,
+              "observedMedianResidualDn2": -0.18105898051863223,
+              "pairs": 3,
+              "simulatedMedianIntervalDn2": [
+                -0.5064738260892963,
+                -0.0022101372650883966,
+                0.4547824146957042
+              ],
+              "simulations": 512
+            },
+            "2022": {
+              "absoluteExceedanceCount": 240,
+              "observedMedianResidualDn2": -0.15458413222391154,
+              "pairs": 3,
+              "simulatedMedianIntervalDn2": [
+                -0.45814886770136665,
+                -0.015006364982292436,
+                0.4558294293397889
+              ],
+              "simulations": 512
+            },
+            "2024": {
+              "absoluteExceedanceCount": 408,
+              "observedMedianResidualDn2": 0.09082761473249731,
+              "pairs": 2,
+              "simulatedMedianIntervalDn2": [
+                -0.5973311944125609,
+                0.010226190704027666,
+                0.6267690994755348
+              ],
+              "simulations": 512
+            }
+          }
+        },
+        "lunar": {
+          "allPairs": {
+            "absoluteExceedanceCount": 4,
+            "observedMedianResidualDn2": 0.550560853819497,
+            "pairs": 13,
+            "simulatedMedianIntervalDn2": [
+              -0.4130843505653935,
+              -0.01990884544043936,
+              0.4072477454723337
+            ],
+            "simulations": 512
+          },
+          "byYear": {
+            "2021": {
+              "absoluteExceedanceCount": 61,
+              "observedMedianResidualDn2": 0.550560853819497,
+              "pairs": 3,
+              "simulatedMedianIntervalDn2": [
+                -0.7702215790392827,
+                -0.029572591982953034,
+                0.7240256676736013
+              ],
+              "simulations": 512
+            },
+            "2023": {
+              "absoluteExceedanceCount": 34,
+              "observedMedianResidualDn2": 1.7869945044265014,
+              "pairs": 1,
+              "simulatedMedianIntervalDn2": [
+                -1.6787122015354348,
+                0.027374286948453008,
+                2.15800490241952
+              ],
+              "simulations": 512
+            },
+            "2024": {
+              "absoluteExceedanceCount": 484,
+              "observedMedianResidualDn2": 0.03125711592385505,
+              "pairs": 2,
+              "simulatedMedianIntervalDn2": [
+                -0.9016965663662367,
+                -0.05730415973899905,
+                0.879403819508474
+              ],
+              "simulations": 512
+            },
+            "2025": {
+              "absoluteExceedanceCount": 15,
+              "observedMedianResidualDn2": 0.7178391833001945,
+              "pairs": 7,
+              "simulatedMedianIntervalDn2": [
+                -0.6428579014350907,
+                -0.010991559026159892,
+                0.5884372297273501
+              ],
+              "simulations": 512
+            }
+          },
+          "equalYearWeight": {
+            "absoluteExceedanceCount": 5,
+            "observedMedianResidualDn2": 0.6342000185598458,
+            "pairs": 13,
+            "simulatedMedianIntervalDn2": [
+              -0.5014870438281694,
+              -0.023653705657950885,
+              0.5115382046480602
+            ],
+            "simulations": 512
+          },
+          "leaveOneYearOut": {
+            "2021": {
+              "absoluteExceedanceCount": 45,
+              "observedMedianResidualDn2": 0.42611839907690474,
+              "pairs": 10,
+              "simulatedMedianIntervalDn2": [
+                -0.4469956604382213,
+                -0.016623760038213198,
+                0.4959901528278806
+              ],
+              "simulations": 512
+            },
+            "2023": {
+              "absoluteExceedanceCount": 38,
+              "observedMedianResidualDn2": 0.342479234336556,
+              "pairs": 12,
+              "simulatedMedianIntervalDn2": [
+                -0.3766003149954804,
+                -0.0339212747751613,
+                0.37484887152025587
+              ],
+              "simulations": 512
+            },
+            "2024": {
+              "absoluteExceedanceCount": 5,
+              "observedMedianResidualDn2": 0.7178391833001945,
+              "pairs": 11,
+              "simulatedMedianIntervalDn2": [
+                -0.4588262382000695,
+                -0.018177755404497953,
+                0.4628170939821214
+              ],
+              "simulations": 512
+            },
+            "2025": {
+              "absoluteExceedanceCount": 119,
+              "observedMedianResidualDn2": 0.342479234336556,
+              "pairs": 6,
+              "simulatedMedianIntervalDn2": [
+                -0.5791915727221498,
+                -0.029265317765436394,
+                0.5918984900635866
+              ],
+              "simulations": 512
+            }
+          }
+        }
+      },
+      "sharedYears": {
+        "2024": {
+          "contrast": {
+            "absoluteExceedanceCount": 306,
+            "observedMedianResidualDn2": 0.3018479468729946,
+            "pairs": 4,
+            "simulatedMedianIntervalDn2": [
+              -1.0079604390148469,
+              -0.0020756098509420173,
+              1.0560804666868866
+            ],
+            "simulations": 512
+          },
+          "counts": {
+            "control": 2,
+            "lunar": 2
+          }
+        }
+      }
+    },
+    "m20HeldTemporalControls": {
+      "bracket": {
+        "contrastsDn": {
+          "brightMinusEarlierDry": 766.0806274414062,
+          "brightMinusInterpolatedDark": 663.6019628948286,
+          "brightMinusLaterDry": 571.6035461425781,
+          "brightMinusMeanDark": 668.422248840332,
+          "laterMinusEarlierDark": 194.31800842285156
+        },
+        "magnitudeZeroPointRange": 0.03292599999999979,
+        "nCommon": 1582,
+        "status": "BRACKETED_MEASUREMENT"
+      },
+      "held": {
+        "contrastsDn": {
+          "brightMinusEarlierDry": 580.8745727539062,
+          "brightMinusLaterDry": 576.8770751953125,
+          "brightMinusMeanDark": 578.6665649414062,
+          "laterMinusEarlierDark": 4.48272705078125
+        },
+        "magnitudeZeroPointRange": 0.20457500000000195,
+        "nCommon": 1786,
+        "status": "EXPLORATORY_MEASUREMENT"
+      }
+    },
+    "productionAndDeliveryObservation": {
+      "host": "DSG-SHARED",
+      "pullRequest": {
+        "base": "8679257ae02e4c1068bd94511811f78646332b0c",
+        "changedFiles": 181,
+        "checks": [
+          {
+            "conclusion": "success",
+            "details_url": "https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/47984819741/job/147207246921",
+            "id": 147207246921,
+            "name": "portal",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "details_url": "https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/47984819798/job/147202585107",
+            "id": 147202585107,
+            "name": "Validate MkDocs artifact",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "details_url": "https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/47984819780/job/147202585083",
+            "id": 147202585083,
+            "name": "F6 real forecast values + governed setup evidence + read-only portal",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "details_url": "https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/47984819764/job/147202585052",
+            "id": 147202585052,
+            "name": "build-word",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "details_url": "https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/47984819792/job/147202584919",
+            "id": 147202584919,
+            "name": "F4-C bounded acquisition evidence reconciliation",
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "details_url": "https://github.com/maininimassimo-bit/digital-stargate-manual/actions/runs/47984819707/job/147202584736",
+            "id": 147202584736,
+            "name": "F4-D sanitized read-only forecast projection",
+            "status": "completed"
+          }
+        ],
+        "draft": true,
+        "head": "70e5dcf5c6a6b4cececdbc8d43c79ef02043f8e4",
+        "number": 666,
+        "state": "open"
+      },
+      "scm": {
+        "canonicalDisabled": true,
+        "nativeAdmissionRequested": false,
+        "pixInsightClosed": true,
+        "receipts": 0,
+        "win32Canonical": {
+          "openError": 0,
+          "pid": 0,
+          "state": 1
+        }
+      },
+      "utc": "2026-12-08T04:45:56.8767462Z"
+    }
+  },
+  "incrementV341": {
+    "acceptedProductionDecision": null,
+    "boundPreEffectsPermit": {
+      "live": {
+        "originalNodeExitVerified": true,
+        "permitPublished": true,
+        "publicationFailure": null,
+        "releaseReceiptAbsent": true,
+        "retainedFixtureRecords": 3,
+        "sourceEffects": 1
+      },
+      "lostAfterPermit": {
+        "originalNodeExitVerified": true,
+        "permitPublished": true,
+        "publicationFailure": null,
+        "releaseReceiptAbsent": true,
+        "retainedFixtureRecords": 3,
+        "sourceEffects": 1
+      },
+      "lostBeforePermit": {
+        "originalNodeExitVerified": true,
+        "permitPublished": false,
+        "publicationFailure": "R4_LAUNCH_CUSTODY_CUSTODIAN_EXITED",
+        "releaseReceiptAbsent": true,
+        "retainedFixtureRecords": 3,
+        "sourceEffects": 0
+      },
+      "wrongOriginal": {
+        "originalNodeExitVerified": true,
+        "permitPublished": false,
+        "publicationFailure": "WRONG_ORIGINAL_PROCESS",
+        "releaseReceiptAbsent": true,
+        "retainedFixtureRecords": 3,
+        "sourceEffects": 0
+      }
+    },
+    "openTechnicalBoundaries": [
+      "The original Windows process can start after custodian loss following the last live check.",
+      "A published permit remains usable after custodian loss. Review the required revocation semantics.",
+      "The approved common source and full scientific launcher need operational trust, signed review and native admission.",
+      "The pre-effects gate was exercised in Node and requires verification in the admitted PJSR runtime."
+    ],
+    "originalInTransit": {
+      "afterGuardianExitWin32": 32,
+      "afterParentExitWin32": 0,
+      "guardedLockWin32": 32,
+      "milestone": "BKL-051",
+      "nativeCallbackNotReached": true,
+      "operation": "d621d029d79c02f8dcdceb27dc7c59f3",
+      "releaseReceiptAbsent": true,
+      "releaseRefused": true,
+      "reservationRecordsPreserved": 3,
+      "retryRefused": true,
+      "startInTransitRefusedAtCustodyBoundary": true
+    },
+    "productionObservation": {
+      "branchHead": "3a83c943d5c23cded944bdd3bbb560f448771cba",
+      "host": "DSG-SHARED",
+      "matchingOwnerAttestationComments": 0,
+      "scm": {
+        "canonicalDisabled": true,
+        "nativeAdmissionRequested": false,
+        "pixInsightClosed": true,
+        "receipts": 0,
+        "win32Canonical": {
+          "openError": 0,
+          "pid": 0,
+          "state": 1
+        }
+      },
+      "utc": "2026-12-08T07:14:08.5463141Z"
+    },
+    "secondAdmission": {
+      "controls": {
+        "BKL-046": "LEASE_READY",
+        "BKL-049": "LEASE_READY",
+        "BKL-051": "LEASE_READY"
+      },
+      "refusals": 12,
+      "stages": {
+        "childExitedParentLive": {
+          "BKL-046": "HOST_BUSY_OR_LOCK_UNAVAILABLE",
+          "BKL-049": "HOST_BUSY_OR_LOCK_UNAVAILABLE",
+          "BKL-051": "HOST_BUSY_OR_LOCK_UNAVAILABLE"
+        },
+        "custodianGoneBeforeChild": {
+          "BKL-046": "HOST_BUSY_OR_LOCK_UNAVAILABLE",
+          "BKL-049": "HOST_BUSY_OR_LOCK_UNAVAILABLE",
+          "BKL-051": "HOST_BUSY_OR_LOCK_UNAVAILABLE"
+        },
+        "originalChildLive": {
+          "BKL-046": "HOST_BUSY_OR_LOCK_UNAVAILABLE",
+          "BKL-049": "HOST_BUSY_OR_LOCK_UNAVAILABLE",
+          "BKL-051": "HOST_BUSY_OR_LOCK_UNAVAILABLE"
+        },
+        "parentExitedActiveRetained": {
+          "BKL-046": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+          "BKL-049": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+          "BKL-051": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+        }
+      }
+    },
+    "suspendedStartup": {
+      "afterRecheck": {
+        "childCodeExecuted": true,
+        "lockPreservedAtChecks": true,
+        "originalExitCode": 0,
+        "postExitFailure": "R4_LAUNCH_CUSTODY_CUSTODIAN_EXITED",
+        "preResumeFailure": null,
+        "recordsPreserved": 3,
+        "retryRefused": true,
+        "sameOriginalHandle": true,
+        "suspendedProcessCreated": true
+      },
+      "beforeRecheck": {
+        "childCodeExecuted": false,
+        "lockPreservedAtChecks": true,
+        "originalExitCode": 123,
+        "postExitFailure": "R4_LAUNCH_CUSTODY_ACTOR_OR_STICKY_FAILURE",
+        "preResumeFailure": "R4_LAUNCH_CUSTODY_CUSTODIAN_EXITED",
+        "recordsPreserved": 3,
+        "retryRefused": true,
+        "sameOriginalHandle": true,
+        "suspendedProcessCreated": true
+      },
+      "live": {
+        "childCodeExecuted": true,
+        "lockPreservedAtChecks": true,
+        "originalExitCode": 0,
+        "postExitFailure": null,
+        "preResumeFailure": null,
+        "recordsPreserved": 3,
+        "retryRefused": true,
+        "sameOriginalHandle": true,
+        "suspendedProcessCreated": true
+      }
+    }
+  },
+  "incrementV342": {
+    "approvedProductionDecision": null,
+    "openBoundaries": [
+      "Permission after custodian loss still requires an accepted plan and integrated R17-01 proof.",
+      "R17-02 replica results do not replace review and canonical R4 admission.",
+      "Common scope attestation and operational ARB/RQ signatures remain outstanding.",
+      "ZTF results do not identify a causal effect or close an axis."
+    ],
+    "productionObservation": {
+      "branchHead": "861d696406051bd72a76fb4f2a56501896f47265",
+      "host": "DSG-SHARED",
+      "marsService": {
+        "startType": "Disabled",
+        "status": "Stopped"
+      },
+      "pixInsightProcesses": 0,
+      "utc": "2026-12-08T08:14:31.9775054Z"
+    },
+    "r4": {
+      "blockedReview": {
+        "findings": [
+          "Il permesso pubblicato non viene vincolato ai record obbligatori. Lo snapshot accetta anche il permesso assente o sostituito.",
+          "Un errore CloseHandle puo sostituire la perdita di custodia come causa primaria.",
+          "Il permesso gia pubblicato consente alla sola istanza originale di proseguire dopo la perdita del custode. Il piano deve esplicitare la semantica al confine di pubblicazione.",
+          "Il publisher non confronta direttamente la directory con la preimmagine di PREPARE. In replica, il lock di entry.js ha impedito di rinominare la directory e il suo genitore."
+        ],
+        "nativeAdmissionRequested": false,
+        "pixInsightStarted": false,
+        "review": "ARB technical reassessment",
+        "rqRequested": false,
+        "signed": false,
+        "status": "BLOCKED",
+        "subjectSha256": "09795a393cb99985d525ebf6cc2d1fad3b3c372ab441d9366deb9c9e6c38770f",
+        "verifiedSources": 8
+      },
+      "colocatedLaunch": {
+        "carrier_live": {
+          "childCreated": true,
+          "contenderVerdicts": {
+            "BKL-046": "HOST_BUSY_OR_LOCK_UNAVAILABLE",
+            "BKL-049": "HOST_BUSY_OR_LOCK_UNAVAILABLE",
+            "BKL-051": "HOST_BUSY_OR_LOCK_UNAVAILABLE"
+          },
+          "effectObserved": true,
+          "originalChildExitVerified": true,
+          "originalRecordsIntact": true,
+          "releaseReceiptAbsent": true
+        },
+        "carrier_lost_before_call": {
+          "childCreated": false,
+          "contenderVerdicts": {
+            "BKL-046": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+            "BKL-049": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+            "BKL-051": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+          },
+          "effectObserved": false,
+          "originalRecordsIntact": true,
+          "releaseReceiptAbsent": true
+        },
+        "carrier_lost_with_child": {
+          "childCreated": true,
+          "contenderVerdicts": {
+            "BKL-046": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+            "BKL-049": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+            "BKL-051": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+          },
+          "effectObserved": true,
+          "originalChildExitVerified": true,
+          "originalRecordsIntact": true,
+          "releaseReceiptAbsent": true
+        }
+      },
+      "guardianReleaseCases": 9,
+      "nodeFormalCompletionSimulated": true,
+      "nodeRelease": {
+        "disposition-failed": {
+          "receiptPresent": true,
+          "receiptReadsByOwner": 0,
+          "releaseWrites": 1,
+          "releasedConfirmed": false,
+          "repeatedReleaseRefused": true,
+          "retained": true
+        },
+        "response-lost": {
+          "receiptPresent": true,
+          "receiptReadsByOwner": 0,
+          "releaseWrites": 1,
+          "releasedConfirmed": false,
+          "repeatedReleaseRefused": true,
+          "retained": false
+        },
+        "valid": {
+          "receiptPresent": true,
+          "receiptReadsByOwner": 1,
+          "releaseWrites": 1,
+          "releasedConfirmed": true,
+          "repeatedReleaseRefused": true,
+          "retained": false
+        }
+      },
+      "permitCorrectionReplicaCases": 9
+    },
+    "reviews": {
+      "attestationObservation": {
+        "candidatePin": "48284a147009439698d1d2c06cb0c9cf004be1a8f938df4475f6fc2d92da1f92",
+        "checkedUtc": "2026-12-08T08:10:03.0537961Z",
+        "comments": [
+          {
+            "candidatePinPresent": false,
+            "id": 7375961241,
+            "login": "maininimassimo-bit",
+            "marsV12": false,
+            "scopeNamed": false,
+            "updated_at": "2026-12-03T10:55:18Z"
+          },
+          {
+            "candidatePinPresent": false,
+            "id": 7456650595,
+            "login": "maininimassimo-bit",
+            "marsV12": true,
+            "scopeNamed": false,
+            "updated_at": "2026-12-06T11:30:37Z"
+          }
+        ],
+        "ownerAttestationCandidateFound": false,
+        "pr": "https://github.com/maininimassimo-bit/digital-stargate-manual/pull/659"
+      },
+      "controlsReplicaOnly": 2,
+      "ownerCommonScopeAttestationFound": false,
+      "rejectedBeforeAdmission": 14
+    },
+    "ztfM20": {
+      "eligibleMaximumMatchings": {
+        "sameYearOnly": {
+          "assignments": 576,
+          "maximumMatches": 5,
+          "metrics": {
+            "correctedNoiseDn2": {
+              "maximum": 52.4794182544335,
+              "minimum": -6.6479232295022825,
+              "positiveAssignments": 424
+            },
+            "localIntensityDn": {
+              "maximum": 886.1004180908203,
+              "minimum": 263.4270324707031,
+              "positiveAssignments": 576
+            },
+            "rawNoiseDn2": {
+              "maximum": 48.56012516809005,
+              "minimum": -8.165269476945056,
+              "positiveAssignments": 424
+            },
+            "robustNoiseDn2": {
+              "maximum": 58.48442166241274,
+              "minimum": -76.92315074441477,
+              "positiveAssignments": 264
+            }
+          }
+        },
+        "strict": {
+          "assignments": 1,
+          "maximumMatches": 1,
+          "metrics": {
+            "correctedNoiseDn2": {
+              "maximum": 47.64463182874214,
+              "minimum": 47.64463182874214,
+              "positiveAssignments": 1
+            },
+            "localIntensityDn": {
+              "maximum": 679.0197448730469,
+              "minimum": 679.0197448730469,
+              "positiveAssignments": 1
+            },
+            "rawNoiseDn2": {
+              "maximum": 45.86212856264562,
+              "minimum": 45.86212856264562,
+              "positiveAssignments": 1
+            },
+            "robustNoiseDn2": {
+              "maximum": 36.71380073040457,
+              "minimum": 36.71380073040457,
+              "positiveAssignments": 1
+            }
+          }
+        },
+        "wide": {
+          "assignments": 14,
+          "maximumMatches": 5,
+          "metrics": {
+            "correctedNoiseDn2": {
+              "maximum": 32.00492484676762,
+              "minimum": 11.955530002788208,
+              "positiveAssignments": 14
+            },
+            "localIntensityDn": {
+              "maximum": 679.0197448730469,
+              "minimum": 406.6881103515625,
+              "positiveAssignments": 14
+            },
+            "rawNoiseDn2": {
+              "maximum": 21.910706378523145,
+              "minimum": 6.563580569895521,
+              "positiveAssignments": 14
+            },
+            "robustNoiseDn2": {
+              "maximum": 43.552575632111726,
+              "minimum": -6.130431246862315,
+              "positiveAssignments": 6
+            }
+          }
+        }
+      },
+      "frozenVisits": 56,
+      "observationalAssociationOnly": true
+    }
+  },
+  "incrementV343": {
+    "commonR4": {
+      "archiveMarkerCases": 7,
+      "completeLauncherReviewedAndApproved": false,
+      "r6WitnessLaunches": 2,
+      "r7PostExitRelease": {
+        "normal": {
+          "activeRetained": false,
+          "cleanOriginalParentExit": true,
+          "commonReviewedPrefixInvocations": 1,
+          "receiptPresent": true,
+          "releaseCalls": 1
+        },
+        "removed": {
+          "activeRetained": true,
+          "cleanOriginalParentExit": true,
+          "commonReviewedPrefixInvocations": 1,
+          "receiptPresent": false,
+          "releaseCalls": 1
+        },
+        "shadowed": {
+          "activeRetained": true,
+          "cleanOriginalParentExit": true,
+          "commonReviewedPrefixInvocations": 0,
+          "receiptPresent": false,
+          "releaseCalls": 0
+        }
+      },
+      "r8DraftSha256": "7bbe904430a851e15e03e5df0617fb038e7b0f79e69f65bba49aac1ea00048af",
+      "r8PipeCases": 5,
+      "r8ReadonlyRecovery": {
+        "archive_absent": "PRESERVE_ARCHIVE_ABSENT",
+        "commit_absent": "PRESERVE_UNCOMMITTED",
+        "later_reservation": "VERIFIED_RELEASE",
+        "lock_busy": "PRESERVE_UNCERTAIN",
+        "marker_removed": "PRESERVE_UNCERTAIN",
+        "marker_without_receipt": "PRESERVE_MARKER_WITHOUT_RECEIPT",
+        "receipt_but_active": "PRESERVE_ACTIVE",
+        "released": "VERIFIED_RELEASE"
+      },
+      "registryBoundRecoveryReplica": {
+        "archive_absent": "PRESERVE_ARCHIVE_ABSENT",
+        "commit_absent": "PRESERVE_UNCOMMITTED",
+        "later_reservation": "VERIFIED_RELEASE",
+        "lock_busy": "PRESERVE_UNCERTAIN",
+        "lock_replaced": "PRESERVE_UNCERTAIN",
+        "marker_removed": "PRESERVE_UNCERTAIN",
+        "marker_without_receipt": "PRESERVE_MARKER_WITHOUT_RECEIPT",
+        "original_replaced": "PRESERVE_UNCERTAIN",
+        "receipt_but_active": "PRESERVE_ACTIVE",
+        "released": "VERIFIED_RELEASE",
+        "wrong_registry": "PRESERVE_UNCERTAIN"
+      }
+    },
+    "marsZtf": {
+      "controllerFilesVerified": 165,
+      "isolatedEntries": [
+        "launcher",
+        "probe"
+      ],
+      "operationalQualification": false,
+      "probePinsVerified": 57,
+      "scienceExecuted": false
+    },
+    "openBoundaries": [
+      "ARB verified the pipe correction and blocked R8 for reader identity and linkage.",
+      "The registry binding correction passed in replica and requires a pinned operational entrypoint.",
+      "The complete launcher and operational trust are not approved.",
+      "Startup tracing, isolated native behavior and the graphic lifecycle require VM evidence.",
+      "BKL-046 MARS/ZTF science has yet to receive admission and was not executed in this increment.",
+      "The seven families, final knowledge acceptance and complete GitHub transfer are still open."
+    ],
+    "productionObservation": {
+      "adminToken": false,
+      "host": "DSG-SHARED",
+      "marsService": {
+        "startType": "Disabled",
+        "status": "Stopped"
+      },
+      "pixInsightProcesses": 0,
+      "utc": "2026-12-08T11:57:46.1022885+00:00"
+    }
+  },
+  "incrementV344": {
+    "installedR4": {
+      "archiveSha256": "05e568e96a4cbbc43a37747deedc5a2bbb2f5e9828217c199b90d3f5fc6f78a5",
+      "canonicalAdmission": false,
+      "membersMatch": true,
+      "witnessCoverageR11": 2
+    },
+    "marsZtf": {
+      "forgedWindowRejectedBeforeSigning": true,
+      "fullServiceIssuerAndGuiCombined": false,
+      "operationalTrustAndSignatures": false,
+      "packageSha256": "4b6b3eeafd3c3e2cac1c53b06a55f2e1b7148cc3550e5c120eb45813640a8e62",
+      "pixInsightStarted": false,
+      "productionAdmission": false,
+      "realQtWitness": true,
+      "replicaPermits": 3,
+      "session0ComponentsPassed": true
+    },
+    "outstanding": [
+      "Full pairing of Session 0 issuer with the R3 graphical witness",
+      "Operative trust, signed reviews and deployment mandate for the exact subject",
+      "Admission and native orientation observations for Orion and M20",
+      "Seven scientific families, Owner criteria, final knowledge and full GitHub transfer"
+    ],
+    "scientificDiagnostics": {
+      "caliper": {
+        "sameYearOnly": null,
+        "strict": 1.0,
+        "wide": 2.0
+      },
+      "m20PairingBreakpoints": 26,
+      "nativeExecutions": 0,
+      "scientificClosures": 0
+    }
+  },
+  "incrementV345": {
+    "marsZtfSigningReplica": {
+      "attestationObservationUtc": "2026-12-08T14:29:37.843Z",
+      "authenticOwnerAttestationObserved": false,
+      "campaignV5Status": "PASSED",
+      "candidateV5AclChecks": 8,
+      "crossedRoleAndAlteredGrantRejected": true,
+      "nominalPhasesV4": 8,
+      "pixInsightStarted": false,
+      "productionSignatures": false,
+      "r4Admission": false,
+      "session0RestrictedRoles": 4,
+      "verifiedByProbeAuthority": true,
+      "verifiedRecoveryCheckpoints": [
+        "RegisterBeforeRecord",
+        "SignImageBeforeRecord",
+        "StartBeforeReturn"
+      ]
+    },
+    "outstanding": [
+      "Authentic R3 attestation and canonical signed trust chain",
+      "Combined Session 0 issuer and R3 graphical witness",
+      "R4 admission and native orientation observations for Orion and M20",
+      "Scientific completion of all seven families, final knowledge and full GitHub transfer"
+    ],
+    "scienceM20": {
+      "catalogGainPositiveInAllScenarios": true,
+      "catalogMeasurements": 287,
+      "matchedRepeatMeasurements": 142,
+      "nativeExecutions": 0,
+      "repeatabilityDependsOnVisitBlock": true,
+      "scientificClosures": 0,
+      "sensitivityScenarios": 37,
+      "sourcePairs": 29
+    }
+  },
+  "incrementV346": {
+    "outstanding": [
+      "Owner attestation of the exact R3 subject and trust on PR 659",
+      "Canonical signed trust chain and launcher permission for R4",
+      "Timing robustness under controlled load and expiry refusal on replica",
+      "Native Orion/M20 orientation, seven scientific families, final knowledge and full GitHub transfer"
+    ],
+    "replica": {
+      "canonicalAdmission": false,
+      "graphicalWitness": true,
+      "independentSecondPassReview": false,
+      "independentlyReviewedFirstPass": true,
+      "nominalPasses": 2,
+      "permitTiming": [
+        [
+          {
+            "action": "START",
+            "issueToPassMs": 3078,
+            "nodeChecks": 2,
+            "observerReturnToSecondCheckMs": 2640
+          },
+          {
+            "action": "CLOSE",
+            "issueToPassMs": 3875,
+            "nodeChecks": 2,
+            "observerReturnToSecondCheckMs": 3265
+          },
+          {
+            "action": "RELEASE",
+            "issueToPassMs": 3578,
+            "nodeChecks": 2,
+            "observerReturnToSecondCheckMs": 2797
+          }
+        ],
+        [
+          {
+            "action": "START",
+            "issueToPassMs": 703,
+            "nodeChecks": 2,
+            "observerReturnToSecondCheckMs": 609
+          },
+          {
+            "action": "CLOSE",
+            "issueToPassMs": 703,
+            "nodeChecks": 2,
+            "observerReturnToSecondCheckMs": 578
+          },
+          {
+            "action": "RELEASE",
+            "issueToPassMs": 703,
+            "nodeChecks": 2,
+            "observerReturnToSecondCheckMs": 547
+          }
+        ]
+      ],
+      "pixInsightStarted": false,
+      "previousObserverTimeRefusalClosed": false,
+      "releaseVerifiedAgainstDistinctReservations": true,
+      "restrictedSession0": true,
+      "reviewScope": "nominal fixture",
+      "twoVerificationRoundsPerPermit": true
+    }
+  },
+  "observationSha256V338": "cd3dd4a51003247c8729dbdcdf8d95fe75605355e19c056e2310d2f70d1e6d21",
+  "observationSha256V339": "8ac81b992fb8a021b370f313c2b87a12713c5594153f052b5ef403253819fb8d",
+  "observationSha256V340": "ab34b1fc6ade9c2a3df6165884b8b8b916c56139aeb01eacbafc2488768e321e",
+  "observationSha256V341": "debad4e20d84412ce1f63c4e4f209b555fbcf3706429cbe38ccbd7af3e446727",
+  "observationSha256V342": "84158841f96dcd79c31764316b410fb201cc8de9abcc54d54f1b1072c530b95f",
+  "observationSha256V343": "77fe67e27db968aa465b280e4050452b1dd98b6d9c8a2439eff26d8930250204",
+  "parentSha256": "ae73d824071e86540a0192e82ffbdd60da82d8e9a068400823b1ce8bad969b57",
+  "schema": "BKL046_KNOWLEDGE_INCREMENT_V346",
+  "scientificClosures": 0,
+  "sourcePinsV338": [
+    {
+      "bytes": 9974,
+      "commit": "8aabbfd7964c8a69089aea0e32cbe879dd31c3db",
+      "file": "knowledge.json",
+      "gitBlob": "b8afe66a3a347abd4684f54a726224054a5bd6c2",
+      "name": "knowledge",
+      "path": "docs/project/bkl046-rendiconto-v337/finali/conoscenza-v337.json",
+      "sha256": "8d46bc9d2f122538cf8d295f9a5a0c6f8c693a025fe3e592a5204d1ae4231df1"
+    },
+    {
+      "bytes": 589442,
+      "commit": "8aabbfd7964c8a69089aea0e32cbe879dd31c3db",
+      "file": "ledger.json",
+      "gitBlob": "79f52277e687625cd0842230b849c4c3549cfcf4",
+      "name": "ledger",
+      "path": "docs/project/bkl046-rendiconto-v337/finali/rendiconto-v337.json",
+      "sha256": "498dd90c7b776448e929a65a9a2c727dd116fa846dc0736da8b9c834a05ff715"
+    },
+    {
+      "bytes": 44794,
+      "commit": "96403bdea4a36ac96ac1f47277ef2d165e695925",
+      "file": "noise.json",
+      "gitBlob": "ee6b2a3c37be217e55996b7f3937db9189fd0311",
+      "name": "noise",
+      "path": "docs/project/bkl046-ztf-m20-extended-shared-noise-support-20261208/riscontro.json",
+      "sha256": "09c86a2c1ada71af0a8d7cffb7743e9047ec3b282d942197c46e9dded4a5cffb"
+    },
+    {
+      "bytes": 120606,
+      "commit": "b15857cc1760ed66e238000fd1290702afc96733",
+      "file": "covariance.json",
+      "gitBlob": "52e201db1a3603f831c72fba74c0b06efdce6b2d",
+      "name": "covariance",
+      "path": "docs/project/bkl046-ztf-m20-cross-visit-covariance-20261208/riscontro.json",
+      "sha256": "0c66aa5db48bcf00e1a089155ab62b0af48e6e5f4d7e6e520f309abc30b1607e"
+    },
+    {
+      "bytes": 1806,
+      "commit": "57f499becf91ac742a7703beced75e8523a537b3",
+      "file": "orientation.md",
+      "gitBlob": "46e936c8184c0c92579978a69b4f4ef1400826f4",
+      "name": "orientation",
+      "path": "docs/project/bkl046-mars-v9-r18-r2-orientation-replica-20261208/README.md",
+      "sha256": "0d280728c52cb43ce3dde7a8b10f1cf8e9cdf8d858095fb4fd8440313eed07e7"
+    },
+    {
+      "bytes": 3369,
+      "commit": "55b2b83a724250a4334b4c7b5ac3b60f86ba880c",
+      "file": "candidate.json",
+      "gitBlob": "1b4fd15a53905fe2aa412327c0496f9e287681d6",
+      "name": "candidate",
+      "path": "docs/project/bkl046-mars-v9-r18-r2-pinned-controller-candidate-20261208/riscontro.json",
+      "sha256": "de0cf007cf088b755c1b3a76b01b16090451e34d2db496d7c47965754e0dbbe7"
+    },
+    {
+      "bytes": 936,
+      "commit": "ff422126f177390baea30b55dbace4c0feb8a093",
+      "file": "rebind.json",
+      "gitBlob": "a338b30bee8936bfdfd665f0f87f6dd1ab5eb829",
+      "name": "rebind",
+      "path": "docs/project/bkl046-mars-v9-r18-r2-pin-rebind-replica-20261208/riscontro.json",
+      "sha256": "3e10f08b1d5460f41f35094f4765b6a42b89ae9419066e4dd39c6f4d109b63b8"
+    },
+    {
+      "bytes": 642,
+      "commit": "b2fae47fe6c18ad373f20f4534dae20d99e659c1",
+      "file": "roles.json",
+      "gitBlob": "b8a409bcd17880bbee60313aa9833de597eb362c",
+      "name": "roles",
+      "path": "docs/project/bkl046-r18-r2-integrated-receipt-custody-20261208/riscontro.json",
+      "sha256": "40fa467e37283069204787dcf6de35460895fed9d4fbfb69c0134af082605707"
+    },
+    {
+      "bytes": 531,
+      "commit": "3b6d0295e76f2e4afcf030a96fa5630748dcd045",
+      "file": "attestation.txt",
+      "gitBlob": "fde3f3d7f89f55b587519a853e1169f0f0928d7b",
+      "name": "attestation",
+      "path": "docs/project/bkl046-r18-r2-public-trust-candidate-20261208/attestazione-da-pubblicare.txt",
+      "sha256": "661a3bdd0b3814fb1e60f1926642ea6eb4266a92f35afdbb0d6e138d12fc6bd3"
+    }
+  ],
+  "sourcePinsV339": [
+    {
+      "bytes": 22139,
+      "commit": "9ab79f0fec24b4552f14a68bf5e3455d350dc380",
+      "file": "knowledge.json",
+      "gitBlob": "69e902bbbaf867c4ac9b632d48d731576b4ff1fa",
+      "name": "knowledge",
+      "path": "docs/project/bkl046-rendiconto-v338/finali/conoscenza-v338.json",
+      "sha256": "4b8c70e999e59de1b9319d4caffd76eae7e4b30799c42caaf1cef227bd3ee0e2"
+    },
+    {
+      "bytes": 602320,
+      "commit": "9ab79f0fec24b4552f14a68bf5e3455d350dc380",
+      "file": "ledger.json",
+      "gitBlob": "b19d8f418cdcf86481498fe2a36d576ec73c900e",
+      "name": "ledger",
+      "path": "docs/project/bkl046-rendiconto-v338/finali/rendiconto-v338.json",
+      "sha256": "7e3b1ed73ac7e66aab6a71a261ee114503efa4898b39bc4fda57e95ddb20ff4c"
+    },
+    {
+      "bytes": 20586,
+      "commit": "01377ab46625c0eba783b98c87559347ca9f4d0b",
+      "file": "intensity.json",
+      "gitBlob": "c782dcc085cdf948dc0c9c5ec2a3193155efe7be",
+      "name": "intensity",
+      "path": "docs/project/bkl046-ztf-m20-complete-frozen-cohort-20261208/riscontro.json",
+      "sha256": "ec3f49951c2704636da6bd52f9c6dca11bbc49c4f07218a38357367c38b9d783"
+    },
+    {
+      "bytes": 65284,
+      "commit": "01377ab46625c0eba783b98c87559347ca9f4d0b",
+      "file": "nativeNoise.json",
+      "gitBlob": "4a6c40c452388b3907eb307a4cf9c9c51b04f08b",
+      "name": "nativeNoise",
+      "path": "docs/project/bkl046-ztf-m20-complete-frozen-cohort-20261208/rumore/riscontro.json",
+      "sha256": "dce396075ffb85d453f18edf8e428a7393864ce4c33e570710a66fa8637c6592"
+    },
+    {
+      "bytes": 12387,
+      "commit": "3253b824adf46bcb949168c2452409e2d6d0f79f",
+      "file": "overlap.json",
+      "gitBlob": "adefa82aeb29de2c7dfc8885c535444fe25dd044",
+      "name": "overlap",
+      "path": "docs/project/bkl046-ztf-m20-observational-overlap-20261208/riscontro.json",
+      "sha256": "6b7c7e188e9eaba5edea8d3e39aaa395ed0e34077d35831200ed36b411c5a8e9"
+    },
+    {
+      "bytes": 154358,
+      "commit": "56341f89ee8ab8e1c9129b3cc2e3a6e933ed5861",
+      "file": "stellar.json",
+      "gitBlob": "789e523e5790f5f46de265ea6b12628874526ea7",
+      "name": "stellar",
+      "path": "docs/project/bkl046-ztf-m20-local-stellar-psf-20261208/riscontro-finale.json",
+      "sha256": "f2bf539252363a7347f1acb11dcbdeb1625e188a9c4b5f8c3a00935cb5b497a7"
+    },
+    {
+      "bytes": 693512,
+      "commit": "b3c469c394d10ace01d6db0868644bfe6a5075c5",
+      "file": "model.json",
+      "gitBlob": "79ab1cfb6c79a51a76c7a8edcb4e908cb8cac851",
+      "name": "model",
+      "path": "docs/project/bkl046-ztf-m20-local-psf-holdout-20261208/riscontro.json",
+      "sha256": "31009d928e1b84da1b51d70bd6a334c217175d4544bed9dd490da6afe930c653"
+    },
+    {
+      "bytes": 60143,
+      "commit": "243b2a0836b9d699ef6a586b996905630602a998",
+      "file": "cross.json",
+      "gitBlob": "84d22655a741e860e993c80b845b0a1d75e8c415",
+      "name": "cross",
+      "path": "docs/project/bkl046-ztf-m20-local-psf-cross-convolution-20261208/riscontro.json",
+      "sha256": "3d31e73edc1b85af6172184362cf8ea580e1108cebf2cbcb164457185224d5c6"
+    },
+    {
+      "bytes": 53555,
+      "commit": "f289a95ecf60181e9e6f85e6e593c82063268140",
+      "file": "noiseAfter.json",
+      "gitBlob": "5394473fca8a5b49fe82f4e4a96e88640451388a",
+      "name": "noiseAfter",
+      "path": "docs/project/bkl046-ztf-m20-noise-after-local-psf-20261208/riscontro.json",
+      "sha256": "cbfa79f1484491a112487054de973fdea91015c435d362e228315718c2225638"
+    }
+  ],
+  "sourcePinsV340": [
+    {
+      "bytes": 618761,
+      "commit": "f4eb0bcaf3ffa28cc769d709a976b6f36d5c4251",
+      "file": "ledger.json",
+      "gitBlob": "6de5c6a6332e4734f79f83ab33a3eb3d24057814",
+      "name": "ledger",
+      "path": "docs/project/bkl046-rendiconto-v339/finali/rendiconto-v339.json",
+      "sha256": "c769db4a6291220eb65d7a9a20698221dbaba2fbf562f65c5468e3267ac1b9c3"
+    },
+    {
+      "bytes": 37546,
+      "commit": "f4eb0bcaf3ffa28cc769d709a976b6f36d5c4251",
+      "file": "knowledge.json",
+      "gitBlob": "ed7178942000b9c03cec41f79546928740eac35a",
+      "name": "knowledge",
+      "path": "docs/project/bkl046-rendiconto-v339/finali/conoscenza-v339.json",
+      "sha256": "ed57c2cf49ef7b90ba846bf788d51e95925bda9685749f8f7951b8bb37a54288"
+    },
+    {
+      "bytes": 9642,
+      "commit": "899a493e966d6c84e9a85fa4f74b8fd2f23dd79f",
+      "file": "envelope.json",
+      "gitBlob": "0fa76409dc4f51392deb5c9b314ff6a294452538",
+      "name": "envelope",
+      "path": "docs/project/bkl046-ztf-m20-conditional-noise-envelope-20261208/riscontro.json",
+      "sha256": "e97836e2d4209a0caa1d41b2c20485f5e8199e88ed44b1e048acee3cc302c9f4"
+    },
+    {
+      "bytes": 6821,
+      "commit": "b7d9de36795230d0b990a58cfee217b34c321aa8",
+      "file": "years.json",
+      "gitBlob": "8eb407b83096534c5cebd1d4ee8bb17e4ec5f26d",
+      "name": "years",
+      "path": "docs/project/bkl046-ztf-m20-conditional-envelope-year-sensitivity-20261208/riscontro.json",
+      "sha256": "55b8106f2f8bf20943971527812ebe3f983e2f0dee8d3c5fbeef14c153d4cd78"
+    },
+    {
+      "bytes": 1067,
+      "commit": "587fda719b5c97b8a1cd61412de7896289f63305",
+      "file": "held.json",
+      "gitBlob": "1fb4b92829149b934ffe02d80f8a077e7ee167d4",
+      "name": "held",
+      "path": "docs/project/bkl046-ztf-m20-held-triplet-20261208/riscontro.json",
+      "sha256": "43b1e0da8d4210404a1093974da801ccb2d2d8ddd1c7332d67605fe57463f655"
+    },
+    {
+      "bytes": 1258,
+      "commit": "ff9641c407791e08fc9d2b29560d771a2503dd7a",
+      "file": "bracket.json",
+      "gitBlob": "ce102673ab351e2bbaced5a233628a6783b80ad5",
+      "name": "bracket",
+      "path": "docs/project/bkl046-ztf-m20-bracketed-triplet-2026-20261208/riscontro.json",
+      "sha256": "3c37cbed8a16c9e74ff3cf880516012a58d089ee712e09d4430f297f4ad072eb"
+    },
+    {
+      "bytes": 308241,
+      "commit": "c6205b592a7881e50dc426891abd20a7fe9766e6",
+      "file": "flat.json",
+      "gitBlob": "6784e562d99cbc8b358ed57f69ecb35f9139b3ae",
+      "name": "flat",
+      "path": "docs/project/bkl046-asi2600mc-flat-variance-transfer-20261208/riscontro.json",
+      "sha256": "d13abaa54f878d72d7cacb0d3bb529d113ddbeec423ddb994a607c6d50efca1b"
+    }
+  ],
+  "sourcePinsV341": [
+    {
+      "bytes": 647351,
+      "commit": "7a22323f11a6d13eb75c218884ccb134b4c83113",
+      "file": "ledger.json",
+      "gitBlob": "909958c370b8424f7e08d4cd6c21a908a5f4655e",
+      "name": "ledger",
+      "path": "docs/project/bkl046-rendiconto-v340/finali/rendiconto-v340.json",
+      "sha256": "3f04e355484b849f2328ec2d7d69b6a4cc3f1b6d94509d2cc01642579fb8c3af"
+    },
+    {
+      "bytes": 64422,
+      "commit": "7a22323f11a6d13eb75c218884ccb134b4c83113",
+      "file": "knowledge.json",
+      "gitBlob": "1d7c9bfd909801eeebbf592007b9fcf620fc3004",
+      "name": "knowledge",
+      "path": "docs/project/bkl046-rendiconto-v340/finali/conoscenza-v340.json",
+      "sha256": "53c2c1a6b019fbf5d99a41472141ac2e816bff7d5afcd4c8262e6802a8d22c4b"
+    },
+    {
+      "bytes": 1094,
+      "commit": "e7088e538bfe39a0bdb1ef1617ad2bcfc6db0720",
+      "file": "transit.json",
+      "gitBlob": "952e7c92838e89b24cf573260097d3e238036f14",
+      "name": "transit",
+      "path": "docs/project/bkl046-api-probe-r4-guardian-loss-in-transit-20261208/riscontro.json",
+      "sha256": "e1ed32a997f6e8f3ced7ff85c9ebfd506d8c913b6de39da8b5084617ffddb680"
+    },
+    {
+      "bytes": 1277,
+      "commit": "a5e7e665af54ebd4e176866e5001ebdb3c4ff25f",
+      "file": "suspended.json",
+      "gitBlob": "b53b11d8ee748269fb1ac5e74234b04385f2e58a",
+      "name": "suspended",
+      "path": "docs/project/bkl046-api-probe-r4-suspended-start-witness-20261208/riscontro.json",
+      "sha256": "c7a9741032f6222cb7778ec89f90a6f8be6df0975485095bb69f8a0b5bed0dde"
+    },
+    {
+      "bytes": 1337,
+      "commit": "37ed3113bebf19b7c87689c5c3a326ef1ef3fb16",
+      "file": "second.json",
+      "gitBlob": "51b796aefc223de1c889c8a184192c6eb6162db9",
+      "name": "second",
+      "path": "docs/project/bkl046-api-probe-r4-second-admission-rejection-20261208/riscontro.json",
+      "sha256": "f9aa346c47de85fcdca8d2798e05817cb4cff617f2522333ed03204e7136c02e"
+    },
+    {
+      "bytes": 1240,
+      "commit": "3a83c943d5c23cded944bdd3bbb560f448771cba",
+      "file": "permit.json",
+      "gitBlob": "e45b63b455b08c1163752771d9e2fee5f2cb4940",
+      "name": "permit",
+      "path": "docs/project/bkl046-api-probe-r4-original-bound-effects-permit-20261208/riscontro.json",
+      "sha256": "e556e60414bd8000949dc829d3b75e74a0ead5b8ec85cdd0b82ee65f6e7c0b2e"
+    }
+  ],
+  "sourcePinsV342": [
+    {
+      "bytes": 71687,
+      "commit": "609e777a185b53980fbf419b72557ab3718b7113",
+      "file": "knowledge.json",
+      "gitBlob": "5bb879086459d8a33fca9c5a9ed7ed74d94a8ef0",
+      "name": "knowledge",
+      "path": "docs/project/bkl046-rendiconto-v341/finali/conoscenza-v341.json",
+      "sha256": "1306f25b7a6fcc7a59efa39f4f7b1081299dcd2a1159227c45a0b9a001511b42"
+    },
+    {
+      "bytes": 655009,
+      "commit": "609e777a185b53980fbf419b72557ab3718b7113",
+      "file": "ledger.json",
+      "gitBlob": "66c1e775f603d540fed1a00b43d1b6a4b543cf3c",
+      "name": "ledger",
+      "path": "docs/project/bkl046-rendiconto-v341/finali/rendiconto-v341.json",
+      "sha256": "bf0f14627662d28ad7c9cdd12ef31a7063e88091da95d2072dfed8232ad9b9f9"
+    },
+    {
+      "bytes": 909,
+      "commit": "f1ba19bcc6b1dc432beda5e9866df2aec440cd1f",
+      "file": "arb.json",
+      "gitBlob": "45dc4129669807e4ceb1ffc7fa80b2ff173cce73",
+      "name": "arb",
+      "path": "docs/project/bkl046-api-probe-r4-permit-custody-20261208/riesame/verdetto-arb.json",
+      "sha256": "c9a7c5cd3104d7009582e5b4c28dce6134081dd81415bf2d110bb6decc3b4f0a"
+    },
+    {
+      "bytes": 632,
+      "commit": "f1ba19bcc6b1dc432beda5e9866df2aec440cd1f",
+      "file": "permit.json",
+      "gitBlob": "bd6b5edae1ede1e6ee86e71a8a1deb613cf126b0",
+      "name": "permit",
+      "path": "docs/project/bkl046-api-probe-r4-permit-custody-20261208/riscontro-replica.json",
+      "sha256": "38482353cbd9fff520abe5fd0643aae1562417c2ed2c38721b184277e51ecab6"
+    },
+    {
+      "bytes": 1617,
+      "commit": "79f197d4c7f733f812d26b6837deb5fa409c1108",
+      "file": "launch.json",
+      "gitBlob": "40394a3f1707d43a7b06168e32cd18495b07d370",
+      "name": "launch",
+      "path": "docs/project/bkl046-api-probe-r17-colocated-launch-20261208/riscontro.json",
+      "sha256": "144c37fc1490fd0ca3f521d18725f96178788a5a7e3f783c29f6d863890119ab"
+    },
+    {
+      "bytes": 4243,
+      "commit": "90a34f79dd2fe05d2389214f81908546eeefa6f4",
+      "file": "release.json",
+      "gitBlob": "9ca7b11645bff17a93db735125da7d729c5f9491",
+      "name": "release",
+      "path": "docs/project/bkl046-api-probe-r17-r18-r2-release-20261208/riscontro.json",
+      "sha256": "9ef297de843f3692ed945d93fdfe12cf30cd8c54fa6ad03ddc9206111a86efe2"
+    },
+    {
+      "bytes": 1109,
+      "commit": "ccbef9bf6173d7cd045c8d5caf625ce47fc0e97c",
+      "file": "nodeRelease.json",
+      "gitBlob": "32c92f45f9cc8a3d2ef8114b43ed7da24f4bdd10",
+      "name": "nodeRelease",
+      "path": "docs/project/bkl046-api-probe-r17-r18-r2-node-release-20261208/riscontro.json",
+      "sha256": "fe9c501cd89b09ac466685e30f6797b747b9a7ad6492754b90adab8a62981da0"
+    },
+    {
+      "bytes": 3457,
+      "commit": "47085a608a59cb916011f049bdafd8159f346856",
+      "file": "reviews.json",
+      "gitBlob": "d91e7034ef22ef44ad0ba7e76210c30cd5345cf4",
+      "name": "reviews",
+      "path": "docs/project/bkl046-api-probe-r17-review-provenance-20261208/riscontro.json",
+      "sha256": "0eeda9455c1b2a8e316c2937a6e29066b28550dee93c7e39aec3098f88c22195"
+    },
+    {
+      "bytes": 713,
+      "commit": "47085a608a59cb916011f049bdafd8159f346856",
+      "file": "attestation.json",
+      "gitBlob": "cad4c91fa122f12dff956106819a2d7fa9f79ed9",
+      "name": "attestation",
+      "path": "docs/project/bkl046-api-probe-r17-review-provenance-20261208/riscontro-pr659.json",
+      "sha256": "f4ffe1a7ab0479a245c684c31f9015a5739ca71a4f543a72f948a752ce1a4257"
+    },
+    {
+      "bytes": 26515,
+      "commit": "861d696406051bd72a76fb4f2a56501896f47265",
+      "file": "m20.json",
+      "gitBlob": "00c1cadf5ec1cded52e78d254256b534536c4b30",
+      "name": "m20",
+      "path": "docs/project/bkl046-ztf-m20-match-enumeration-20261208/riscontro.json",
+      "sha256": "774156f702ddef558a9c211ad56e48cb4824b2755459554b843955e697bf7395"
+    }
+  ],
+  "sourcePinsV343": [
+    {
+      "bytes": 83407,
+      "commit": "2a10eb2251db1b5724e6c766d8d97350d2b1f828",
+      "file": "knowledge.json",
+      "gitBlob": "cc8803d279951b0e825ed80174820645efd6991a",
+      "name": "knowledge",
+      "path": "docs/project/bkl046-rendiconto-v342/finali/conoscenza-v342.json",
+      "sha256": "0e3c808159a99db9fb15957de8407bbc1d6f79e1effb58022a767111b1f5dc18"
+    },
+    {
+      "bytes": 667350,
+      "commit": "2a10eb2251db1b5724e6c766d8d97350d2b1f828",
+      "file": "ledger.json",
+      "gitBlob": "ac4b539dbdccea9c535b225ba7aca469abaa8e6d",
+      "name": "ledger",
+      "path": "docs/project/bkl046-rendiconto-v342/finali/rendiconto-v342.json",
+      "sha256": "267eb6e6274bf46e14705265ea50f0261c5a966c885ee3000a6c29f338c1a055"
+    },
+    {
+      "bytes": 972,
+      "commit": "7a02fec0fa941aee3b1becf52f26975332465c42",
+      "file": "mars.json",
+      "gitBlob": "ec9845f303651005c0306963aefa871353c0ab99",
+      "name": "mars",
+      "path": "docs/project/bkl046-r18-r6-mars-rebind-exit-custody-20261208/mars/riscontro.json",
+      "sha256": "eafda9e99806e96eb5e8abf6933117f32fd145fa4d74111414d0c80cf63c6870"
+    },
+    {
+      "bytes": 1883,
+      "commit": "8f70753df120b6b4d79e548193938fe95931cbed",
+      "file": "r6.json",
+      "gitBlob": "70b2c94ee87ac86d3fd6f4f73ad9d8efeeab552f",
+      "name": "r6",
+      "path": "docs/project/bkl046-r18-r6-bootstrap-and-archive-commit-20261208/bootstrap-r6/riscontro-bootstrap.json",
+      "sha256": "8cc0480774d64fa2912485ad95a5b64449616a89b7eaa69a3333bd412f6ebbab"
+    },
+    {
+      "bytes": 1609,
+      "commit": "8f70753df120b6b4d79e548193938fe95931cbed",
+      "file": "marker.json",
+      "gitBlob": "d621df500194e1556fde9fcaff9e0ccf05073c4d",
+      "name": "marker",
+      "path": "docs/project/bkl046-r18-r6-bootstrap-and-archive-commit-20261208/marcatore/riscontro.json",
+      "sha256": "273dc122ba32b5cac2599155b012db6aaf616a7b6f27d8cf4c8aac1455c6378c"
+    },
+    {
+      "bytes": 758,
+      "commit": "75bc725e1f9dd08305cd690f33d026377633e6d5",
+      "file": "r7release.json",
+      "gitBlob": "088fd980b4290c51c0cc8045b02fa83cba2dfa44",
+      "name": "r7release",
+      "path": "docs/project/bkl046-r18-r7-original-release-replica-20261208/riscontro.json",
+      "sha256": "f4f76b4b46b029fc4887ff4e67f4a5d16eadca084560e08820fced9fa5a43fcc"
+    },
+    {
+      "bytes": 3940,
+      "commit": "84f9e2424452c8450bb4d54a03482f39effddb0a",
+      "file": "r8subject.json",
+      "gitBlob": "e5bfe280c0dbb1827ed7c0fad29ad627f4cc0f4b",
+      "name": "r8subject",
+      "path": "docs/project/bkl046-r18-r8-parent-pipe-review-subject-20261208/soggetto-r8/soggetto.json",
+      "sha256": "7bbe904430a851e15e03e5df0617fb038e7b0f79e69f65bba49aac1ea00048af"
+    },
+    {
+      "bytes": 970,
+      "commit": "84f9e2424452c8450bb4d54a03482f39effddb0a",
+      "file": "pipe.json",
+      "gitBlob": "27da27dedaac54946636f8ece17611e94374e15b",
+      "name": "pipe",
+      "path": "docs/project/bkl046-r18-r8-parent-pipe-review-subject-20261208/pipe/riscontro.json",
+      "sha256": "c61f75b6e46c32c38031ade5cec30b70b19d4496112ff42a62a6388926ccb9a3"
+    },
+    {
+      "bytes": 537,
+      "commit": "84f9e2424452c8450bb4d54a03482f39effddb0a",
+      "file": "reader.json",
+      "gitBlob": "808833c78c4bf36379f2dade104c294c2b3e2a7b",
+      "name": "reader",
+      "path": "docs/project/bkl046-r18-r8-parent-pipe-review-subject-20261208/lettore/riscontro.json",
+      "sha256": "4b0818268c46bb7469a9c38848a4431533adcc23df13f0ee7f1e427fb71943b6"
+    },
+    {
+      "bytes": 678,
+      "commit": "2adbd3b6f41518e1f67e5094e5173d7a45d4949b",
+      "file": "stateBinding.json",
+      "gitBlob": "37a32909c66b5668bc40cda9e3a67c25e0239d74",
+      "name": "stateBinding",
+      "path": "docs/project/bkl046-r18-reconciliation-registry-identity-20261208/riscontro.json",
+      "sha256": "8e354d4f07932c37490265a1c9da64af6723e21ac29bfb5f1cf069c6ea1b5acf"
+    }
+  ],
+  "sourcePinsV344": [
+    {
+      "bytes": 90545,
+      "commit": "71f053471f4cdd81c5263f09c296f0ff7b8273ff",
+      "file": "knowledge.json",
+      "gitBlob": "1589132eb1b6c17ed6ad46e2b8e673b2450f2e3d",
+      "name": "knowledge",
+      "path": "docs/project/bkl046-rendiconto-v343/finali/conoscenza-v343.json",
+      "sha256": "d5090cb829105fa49169d91abcc54862b6bb9591f5d292a08a2f6c4a32579dfc"
+    },
+    {
+      "bytes": 674843,
+      "commit": "71f053471f4cdd81c5263f09c296f0ff7b8273ff",
+      "file": "ledger.json",
+      "gitBlob": "6bac99220e6ed1240aa193f81ce3be23fd3223e8",
+      "name": "ledger",
+      "path": "docs/project/bkl046-rendiconto-v343/finali/rendiconto-v343.json",
+      "sha256": "b757964afe6dbb34192551740ad02bf5dd3f86d3208671ba251c28bd341cae84"
+    },
+    {
+      "bytes": 1490,
+      "commit": "068a62860a967dde4f64b80fda191ec4c83773cd",
+      "file": "provenance.json",
+      "gitBlob": "e54e725afb44fe4be355f8805a98d7b2dd74f7d9",
+      "name": "provenance",
+      "path": "docs/project/bkl046-mars-orientamento-r4-20261208/provenienza.json",
+      "sha256": "04f7bcf70d9d5b3f2e132d47916333b32d3a00fd0f837bf88857d875d806a611"
+    },
+    {
+      "bytes": 1884,
+      "commit": "598163a0561917367d9d5a1766af5a9b02d0d17a",
+      "file": "r11.json",
+      "gitBlob": "0900dfd6e5ca7928c3129df950d2b5e58dc2dedc",
+      "name": "r11",
+      "path": "docs/project/bkl046-r18-r11-avvio-testimone-20261208/riscontro-bootstrap.json",
+      "sha256": "0ee4ccbc34af9a25eef4da57a436d9efa324a5584d715db395e2e9eff7df5a44"
+    },
+    {
+      "bytes": 1668,
+      "commit": "951c6772419b707e22343f3693052bea8d70f78d",
+      "file": "scm.json",
+      "gitBlob": "dc19a3b1b9403770ef65cae2dabe81959afb0a8d",
+      "name": "scm",
+      "path": "docs/project/bkl046-mars-orientamento-scm-sessione-zero-20261208/riscontro.json",
+      "sha256": "70530d9c40aaaf29b55b8c76caa2e2d980b3b32b12cabfc6d5a8fd35dff5569d"
+    },
+    {
+      "bytes": 2541,
+      "commit": "068a62860a967dde4f64b80fda191ec4c83773cd",
+      "file": "gui.json",
+      "gitBlob": "c5250314aa9d1e381920faad05413e99d5cd02dd",
+      "name": "gui",
+      "path": "docs/project/bkl046-mars-orientamento-r4-20261208/orientamento-replica.json",
+      "sha256": "2ddfd12da576933f90f54c5270fbc6726bec7f67ef27d8e2369748c8d3eba42b"
+    },
+    {
+      "bytes": 1072,
+      "commit": "0988a779c9bc317da1d6a0d44ba3fb6f580e588d",
+      "file": "interattivo.json",
+      "gitBlob": "333078809e97b4daec9cf466563a1c8c760f4730",
+      "name": "interattivo",
+      "path": "docs/project/bkl046-mars-orientamento-vincolo-interattivo-scm-20261208/riscontro-interattivo.json",
+      "sha256": "6d5af02611177d3b93a13b08a28a78593eb99d2e47e0d83240266f9c1b859b5c"
+    },
+    {
+      "bytes": 41806,
+      "commit": "a82cc20eb3a28efc0de76e7fc24e77fee954e40a",
+      "file": "psf.json",
+      "gitBlob": "51f80d065c97dc3ac47a42293da10188b02fc273",
+      "name": "psf",
+      "path": "docs/project/bkl046-ztf-m20-caliper-breakpoints-20261208/riscontro.json",
+      "sha256": "250339b33827930df875e1a05537081a5856ed8e0d1004ad18ac5f1b14597d05"
+    },
+    {
+      "bytes": 3075,
+      "commit": "7a8ce001402c4ed38c23459a65853fa0576093fd",
+      "file": "combined.json",
+      "gitBlob": "fe5775a9cfb818c9599e4f9d140f434712252222",
+      "name": "combined",
+      "path": "docs/project/bkl046-mars-orientamento-r3-combinato-20261208/riscontro.json",
+      "sha256": "0c6dcc459cb007bbb029b12bbdb39e06212ce0a840e2165504ef439b0c45e7d2"
+    }
+  ],
+  "sourcePinsV345": [
+    {
+      "bytes": 95269,
+      "commit": "b808f2dd3c4b9a1e9d39cd766290dc3b7f5d96a6",
+      "file": "knowledge.json",
+      "gitBlob": "96f4e769ac5e57e1158a6485e36c52d59bf50fb7",
+      "name": "knowledge",
+      "path": "docs/project/bkl046-rendiconto-v344/finali/conoscenza-v344.json",
+      "sha256": "be5451f0248faa85b2571b624ae22ae33819c5824362b19f3598193764d54a80"
+    },
+    {
+      "bytes": 679903,
+      "commit": "b808f2dd3c4b9a1e9d39cd766290dc3b7f5d96a6",
+      "file": "ledger.json",
+      "gitBlob": "d1c25e80816e48af5355630615742b2ee9eab382",
+      "name": "ledger",
+      "path": "docs/project/bkl046-rendiconto-v344/finali/rendiconto-v344.json",
+      "sha256": "cfbb4fb116499a600ffd44a85edcfe3928b8ae8079f219bc9e11944c48caf29b"
+    },
+    {
+      "bytes": 41131,
+      "commit": "cf4980496ea4faeef697248e1cb222e23e1d25ba",
+      "file": "science.json",
+      "gitBlob": "3a485d3b861d6cd91e9faa91162472aa55e2500a",
+      "name": "science",
+      "path": "docs/project/bkl046-ztf-m20-pair-sensitivity-20261208/riscontro.json",
+      "sha256": "a849d59716731fddef90080949fb78e99aed7dd6038ae23b2ea5cc01496249da"
+    },
+    {
+      "bytes": 2493,
+      "commit": "d44fab72afe97a6fc211783386e9d29bc5be07ec",
+      "file": "nominal.json",
+      "gitBlob": "bbf28e7f94fa1b52ecc15153ba50ae7b66cb9767",
+      "name": "nominal",
+      "path": "docs/project/bkl046-mars-orientamento-esiti-scm-v4-20261208/nominale.json",
+      "sha256": "a455505b13808be561673ac2198820b0bdb033262ed961ec1a64b4eecc107fd3"
+    },
+    {
+      "bytes": 688,
+      "commit": "d44fab72afe97a6fc211783386e9d29bc5be07ec",
+      "file": "interrupts.json",
+      "gitBlob": "2f83f9b2c316d3703f6f57351e043fb94658e47e",
+      "name": "interrupts",
+      "path": "docs/project/bkl046-mars-orientamento-esiti-scm-v4-20261208/interruzioni.json",
+      "sha256": "c53292a7a6d9daa0ea7f8946c6c2a9f5c3d3d3b3b3633aa47027dc34e97ebea3"
+    },
+    {
+      "bytes": 292,
+      "commit": "26f016eec0fb921e65179d2225337d00f4aeb6a8",
+      "file": "trust.json",
+      "gitBlob": "03610c78515b1a8a82fe4e0ba528fcd3ad90e19e",
+      "name": "trust",
+      "path": "docs/project/bkl046-mars-orientamento-lettura-attestazione-r3-20261208/riscontro-api.json",
+      "sha256": "3924f9bc20086ae4bdac22949e98ebd824c62c566adc663b345b88064d4eeee7"
+    },
+    {
+      "bytes": 433,
+      "commit": "babccc8eae1cb101147b22c9a85b13de5ff3495d",
+      "file": "acl.json",
+      "gitBlob": "ac5094879f81efae6eb4e889e1187ac727d677f0",
+      "name": "acl",
+      "path": "docs/project/bkl046-mars-orientamento-acl-replica-v5-20261208/collaudo-acl.json",
+      "sha256": "d1fdeffefa00739673bea0162517258aa5641065672f331aca5c23b5dddfb29f"
+    },
+    {
+      "bytes": 1640,
+      "commit": "17580d8b9c4e75d33ea805057875640d652ae402",
+      "file": "scmV5.json",
+      "gitBlob": "63221e834fbc4bcc40a8cc9593bb905b24fb7951",
+      "name": "scmV5",
+      "path": "docs/project/bkl046-mars-orientamento-esiti-recupero-scm-v5-20261208/riscontro.json",
+      "sha256": "47ae8ee053eb668b4690f102ff24a1b30a22d3450541aa4fb670c050aeb62a46"
+    }
+  ],
+  "sourcePinsV346": [
+    {
+      "bytes": 99650,
+      "file": "knowledge.json",
+      "gitBlob": "061c135fafb87f059b38b847d9a8094acff68ecc",
+      "name": "knowledge",
+      "path": "docs/project/bkl046-rendiconto-v345/finali/conoscenza-v345.json",
+      "revision": "adf09af96ac4f44925df55246412cbee9c0f6a51",
+      "sha256": "ae73d824071e86540a0192e82ffbdd60da82d8e9a068400823b1ce8bad969b57"
+    },
+    {
+      "bytes": 684604,
+      "file": "ledger.json",
+      "gitBlob": "ed1120cd999c92cbc15565a0b778be969f927744",
+      "name": "ledger",
+      "path": "docs/project/bkl046-rendiconto-v345/finali/rendiconto-v345.json",
+      "revision": "adf09af96ac4f44925df55246412cbee9c0f6a51",
+      "sha256": "f6e551fb209a740661a482cd0f74d010dcecb584d3b839d211dc0bddd4155435"
+    },
+    {
+      "bytes": 5970,
+      "file": "nominal.json",
+      "gitBlob": "59ef24aab22b68844f782d1fc9933acfa1bd3004",
+      "name": "nominal",
+      "path": "docs/project/bkl046-mars-ztf-v9-installatore-combinato-replica-v7-20261208/riscontro/esito-v7-replica.json",
+      "revision": "23438e8657a2afa95a0eae3ee2215097e7554962",
+      "sha256": "6cc63a31cbf7ef093936cb805f5c995d54d1b1c0631bf732dac9f843ca1c626c"
+    },
+    {
+      "bytes": 1205,
+      "file": "reviews.md",
+      "gitBlob": "69288d041e8257bb611cc248ab2f2a69e301608d",
+      "name": "reviews",
+      "path": "docs/project/bkl046-mars-ztf-v9-installatore-combinato-replica-v7-20261208/revisioni/revisioni-v7.md",
+      "revision": "c937bac9eedbd5445790101fbaf61972b935fa62",
+      "sha256": "e3c470b5b2ccc439a419745e2f70525730467cfd2eaf59dc523fe75481e5f8f2"
+    },
+    {
+      "bytes": 5941,
+      "file": "replication.json",
+      "gitBlob": "be8bb97b7c849fb34c48e760dcb5a0df8396e191",
+      "name": "replication",
+      "path": "docs/project/bkl046-mars-ztf-v9-installatore-combinato-replica-v7-20261208/riscontro/esito-v7-replica2.json",
+      "revision": "51d0e64930c9063df0975db67fb15ecf9c09f3d0",
+      "sha256": "cbb0d71f280a88c316ce0021325dfad875abc4c51a2fddafc93a66356518b54a"
+    }
+  ]
+}

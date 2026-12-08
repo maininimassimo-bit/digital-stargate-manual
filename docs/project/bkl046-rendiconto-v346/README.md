@@ -1,0 +1,5 @@
+# BKL-046 · Rendiconto e conoscenza v346
+
+Il collaudo SCM + Qt v7 ha prodotto due esiti nominali su DSG-Shared, con prenotazioni di replica distinte. ARB e RQ hanno riesaminato il primo esito. Entrambi attestano l'uscita del testimone grafico, il rilascio R4 di replica e la rimozione dei servizi temporanei. In ogni esecuzione il servizio ristretto in Sessione 0 ha effettuato tre letture del vault di prova e due verifiche per permesso.
+
+La ripetizione nominale lascia aperta la verifica di robustezza temporale dopo il rifiuto della v5. L'ammissione canonica e l'avvio di PixInsight restano privi di evidenza. La riconciliazione conserva 4.920 requisiti, 14.521 criteri, 19 criteri Owner aperti, 25 assi aperti in sette famiglie e zero chiusure scientifiche. Le impronte verificano cinque sorgenti GitHub. Due esecuzioni del consolidatore hanno prodotto gli stessi byte.
