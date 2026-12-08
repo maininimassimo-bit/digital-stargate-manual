@@ -1,0 +1,125 @@
+{
+  "additions": {
+    "asi2600mc": {
+      "halfPixelExceedance": {
+        "matchedDark": 0.9809055897491271,
+        "otherPairsSameTile": 0.38339992081488683,
+        "samePairOtherTiles": 0.10570312781197133,
+        "zero": 0.31947593852355755
+      },
+      "halfPixelSameFlatVarianceRatio": 0.9817803707868215,
+      "illuminationLevels": 1,
+      "relatedAxes": [
+        "NOISE_FLUX/1",
+        "NOISE_FLUX/2",
+        "NOISE_FLUX/3"
+      ],
+      "wholePairs": 7
+    },
+    "qhy695a": {
+      "acquisitionProtocolTestedOffline": true,
+      "archivedAsiFitsRead": 4,
+      "hardwareTested": false,
+      "independentDoseAcquired": false,
+      "syntheticFits": 192
+    },
+    "sources": {
+      "dose": {
+        "byteLength": 512,
+        "commit": "a5a57d26af8efae115f0bec80bd9ddbacd91026d",
+        "path": "docs/project/bkl046-qhy695a-dose-protocol-20261208/collaudo.json",
+        "sha256": "4d1ebb13a075e47e4b51aebcedcd90a2bb898278a1b0d8b254363681122155e3"
+      },
+      "fits": {
+        "byteLength": 926,
+        "commit": "092364917478aa27da9ed512bbdffbd6c5121eaa",
+        "path": "docs/project/bkl046-qhy695a-fits-dose-extraction-20261208/riscontro.json",
+        "sha256": "c837fa460f743c468170ef8290c59eca4dd0c0af813de27a3917e590674b0ee6"
+      },
+      "flat": {
+        "byteLength": 16917,
+        "commit": "769e828fc5a45513cd5f79167a1f9d7b8659d92d",
+        "path": "docs/project/bkl046-asi2600mc-flat-absolute-transfer-20261208/finali/riscontro.json",
+        "sha256": "4f47396c61ec23e5ed0b9ff566d53c8482cf9ac6a1871c4ecab7fe9088e76e43"
+      },
+      "residual": {
+        "byteLength": 7831,
+        "commit": "a5c0ae3ae250b872bbe637ff3a7c9805d1fb254b",
+        "path": "docs/project/bkl046-v571-residual-content-inspection-20261208/riscontro.json",
+        "sha256": "932675556ec8e041ac64a756e2b4b53de55972a0dc8cecf1504d5e656c4f718a"
+      },
+      "tile": {
+        "byteLength": 8545,
+        "commit": "199d16e4f8344aada14ec6909611c54ce2078307",
+        "path": "docs/project/bkl046-asi2600mc-held-tile-location-20261208/sintesi.json",
+        "sha256": "a7eb9644a6e72aad4db95fa9d5e36b01583984ebf0fc99d9ef30037c8e9a30ab"
+      }
+    },
+    "v571": {
+      "completeRemoteRecoveryVerified": false,
+      "originalCapsuleSha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd",
+      "residualOccurrences": 15,
+      "residualUniqueContent": 14
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "Restricted Session 0 exchange, DPAPI, cleanup and independent canonical-state readback.",
+        "pending": "Run the corrected v2 SCM witness in elevated Windows PowerShell 5.1 on DSG-Shared.",
+        "witnessWrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "c2a36000b04385fe96084b9e1c8eb20cb70352de83aaabd450a41079c2e2ebbf",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V335",
+  "scientificClosures": 0
+}
