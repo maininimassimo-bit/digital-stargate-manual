@@ -1,0 +1,42 @@
+{
+  "cases": {
+    "admissionDenied": {
+      "admissionChecks": 1,
+      "custodianChecks": 0,
+      "error": "DENIED_FOR_FIXTURE",
+      "originalProcessRetained": true,
+      "permitVisible": false,
+      "state": "HOLD"
+    },
+    "custodyLostInStage": {
+      "admissionChecks": 2,
+      "custodianChecks": 2,
+      "error": "CUSTODIAN_EXITED",
+      "originalProcessRetained": true,
+      "permitVisible": false,
+      "state": "HOLD"
+    },
+    "live": {
+      "admissionChecks": 2,
+      "custodianChecks": 2,
+      "error": null,
+      "originalProcessRetained": true,
+      "permitVisible": true,
+      "state": "RUNNING"
+    },
+    "wrongEntry": {
+      "admissionChecks": 0,
+      "custodianChecks": 0,
+      "error": "API_PROBE_EFFECTS_ORIGINAL_PROCESS_OR_ENTRY",
+      "originalProcessRetained": true,
+      "permitVisible": false,
+      "state": "HOLD"
+    }
+  },
+  "factoryWiringParsed": true,
+  "fullLauncherExecuted": false,
+  "nativeAdmissionRequested": false,
+  "originalSessionMethodsExecuted": true,
+  "pixInsightStarted": false,
+  "schema": "BKL046_API_PROBE_R4_EFFECTS_CONSOLIDATED_LIFECYCLE_V1"
+}
