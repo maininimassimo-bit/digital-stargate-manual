@@ -1,0 +1,14 @@
+{
+ "schema":"BKL046_M20_VPHAS_COLOR_SHASSA_PROTOCOL_V1",
+ "thresholds":[1,90,100],
+ "cellMinimumCommonSamples":20,
+ "cellMinimumCoverageFraction":0.75,
+ "cellMinimumSamplesPerSubquadrant":3,
+ "minimumTrainingCells":16,
+ "minimumHeldoutCells":6,
+ "guardRadiiNativePixels":[0,2],
+ "primaryThreshold":90,
+ "primaryGuardNativePixels":2,
+ "models":["plane+r","plane+r+i","plane+r+SHASSA","plane+r+i+SHASSA"],
+ "scope":"common triple-band support, ordinal continuum sensitivity, one fixed CCD triple, quadrant holdout"
+}
