@@ -1,0 +1,33 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "decision": "APPROVED_TECHNICAL",
+  "scope": "Detached fixture startup, explicit three-handle standard streams, and import diagnosis",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "arbTechnicalSha256": "A86FA32031B3077F30870B7F336A61A2D945834459192DEC572A6F67604FFF69",
+  "productionQualified": false,
+  "files": {
+    "diagnostica.py": "56899E1F0B036941D49EA009B6D5579892268628FC86670D9F8AFAE879F5CFAB",
+    "protocollo.json": "8A93FFC41112CFCEFC6B069A1677E37D037EF72D2EDE59FD02F4F0256EEFCD5D",
+    "riscontro.json": "1B2F852C7D7011F41C97AB65CA7383069D85E75C507991B11FCF0ACF053E1593",
+    "runtime.py": "0FCE50705EBF944CC928928FE84E098007AE1C2566E4D60EBE64E3B29D9804A5",
+    "runtime-protocol.json": "09324571E8A13E5B62C13966F6925DFB9DE8262F7EC7D92FD1B52295FB00430D",
+    "runtime-riscontro.json": "3B8302F2CC4D765F0ABB1FA4B5C24D17B5BCDFDB2C8B136065BE1F358D595B5D",
+    "stdio.py": "0396848DFD4F819492CA8F475061E715DC3E75609A6DFAF70E3B19ED89AA4084",
+    "stdio-protocol.json": "FC6164E07305C9DE36C7C77818C9056BB7BF156CA2D0B84A49926186685DFFFC",
+    "stdio-riscontro.json": "D6AB597971AC599232EA7384910E872E0C9C9FA8552316B4E567F0C9E03F8248"
+  },
+  "findings": [
+    "Three independent replay reports match",
+    "Restricted detached Python with explicit standard files reaches interpreter and json",
+    "Restricted ctypes fails to load _ctypes",
+    "Process cleanup covers exceptional handle-reset path"
+  ],
+  "limitations": [
+    "Exceptional handle-reset path reviewed statically only",
+    "Three handles denotes configured allow list",
+    "No native dependency cause, SCM, production IPC or qualification"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "BKL046_R18_RESTRICTED_STARTUP_SUBSYSTEM_V1",
+  "minimalEngine": "bb6b0b6dfe084943a9594a3c5885226642e7e421e08765efcf0aaa2e2d31c5a1",
+  "minimalProtocol": "3764058e9d893d7f9824e92716faf7897f029bba14dfd61e1889f549f706b734",
+  "minimalReceipt": "3c409fd1dda32741f0563644fa2feff654aa1cc598b5f3f89e32a26f44766faf",
+  "loaderSource": "8153d40645d6db6320472bc1691ff875a2c50a6a34509578756f30a56594cfe9",
+  "debugEngine": "5f228eae88ea985d83fc3c4c29d2eb2ea6bce6e8f5ea5cc034d84465c7784793",
+  "debugReceipt": "67890e5c4aa918e686e88fcd8d82ece8f225ad6db239b7b13ae21b0458a554cf",
+  "fixtures": [
+    {
+      "name": "ntdll-console-no-window.exe",
+      "library": "ntdll.dll",
+      "entry": "RtlExitUserProcess",
+      "subsystem": 3,
+      "contextFlags": 134217728
+    },
+    {
+      "name": "ntdll-console-detached.exe",
+      "library": "ntdll.dll",
+      "entry": "RtlExitUserProcess",
+      "subsystem": 3,
+      "contextFlags": 8
+    },
+    {
+      "name": "ntdll-gui-no-interface.exe",
+      "library": "ntdll.dll",
+      "entry": "RtlExitUserProcess",
+      "subsystem": 2,
+      "contextFlags": 0
+    }
+  ],
+  "method": "Use the same exit-only PE bytes, other than the two-byte subsystem field. Compare console no-window, detached console, and GUI (without window creation). Retain the same token types, scope, same fixture comparisons with and without debugger and explicit final child signal wait. Suppress console windows and verify unchanged source bytes, no existing ACL or host license changes.",
+  "scope": "Interpret results only for the tested launch modes. Events confirm mapping, not successful initialization. No production SCM, R4, signing, or PixInsight."
+}
