@@ -1,0 +1,24 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "ARB",
+  "reviewer": "arb_api_probe_r17",
+  "decision": "APPROVED_TECHNICAL",
+  "scope": "Restricted token mode diagnostics only",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "files": {
+    "diagnostica.py": "CF012C82F3226F62F7E99D4CD6A45A5EB54E49C5ABD6CDF86CB0EF4CC044AE3D",
+    "protocollo.json": "C60205C30935FF158471E9DFE17B1A23E5554F72F7C80185CD5BCB87B6F539A8",
+    "riscontro.json": "1D19CC204A824B21C1ADC11C1360B1C9575708135475BBF1CD01C560ACF15D01"
+  },
+  "findings": [
+    "Both restricted profiles exit 0xC0000142",
+    "WRITE_RESTRICTED grants owner-only read handle and DELETE handle on pinned scratch sample"
+  ],
+  "limitations": [
+    "No read or delete action on the scratch sample",
+    "No DLL or exact resource identified",
+    "No production or SCM qualification"
+  ]
+}

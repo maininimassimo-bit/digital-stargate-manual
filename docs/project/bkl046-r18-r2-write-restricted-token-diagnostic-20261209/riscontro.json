@@ -1,0 +1,106 @@
+{
+  "modes": [
+    {
+      "cases": {
+        "privatePython": {
+          "created": true,
+          "exitCode": 3221225794,
+          "exitHex": "0xC0000142",
+          "probeReached": false,
+          "restrictedListVerified": true
+        },
+        "systemCmd": {
+          "created": true,
+          "exitCode": 3221225794,
+          "exitHex": "0xC0000142",
+          "probeReached": false,
+          "restrictedListVerified": true
+        }
+      },
+      "flags": 1,
+      "grantedModificationChecks": [],
+      "namespace": {
+        "addDirectory": 5,
+        "addFileDlls": 5,
+        "addFileLib": 5,
+        "addFileRoot": 5,
+        "changeStdlibDacl": 5,
+        "changeStdlibOwner": 5,
+        "deleteStdlib": 5,
+        "readExe": 0,
+        "readExecuteExe": 0,
+        "readOwnerOnlyFile": 5,
+        "readStdlib": 0,
+        "writeForeignReport": 5,
+        "writeStdlib": 5
+      },
+      "profile": "restrictedAllAccess"
+    },
+    {
+      "cases": {
+        "privatePython": {
+          "created": true,
+          "exitCode": 3221225794,
+          "exitHex": "0xC0000142",
+          "probeReached": false,
+          "restrictedListVerified": true
+        },
+        "systemCmd": {
+          "created": true,
+          "exitCode": 3221225794,
+          "exitHex": "0xC0000142",
+          "probeReached": false,
+          "restrictedListVerified": true
+        }
+      },
+      "flags": 9,
+      "grantedModificationChecks": [
+        "deleteStdlib"
+      ],
+      "namespace": {
+        "addDirectory": 5,
+        "addFileDlls": 5,
+        "addFileLib": 5,
+        "addFileRoot": 5,
+        "changeStdlibDacl": 5,
+        "changeStdlibOwner": 5,
+        "deleteStdlib": 0,
+        "readExe": 0,
+        "readExecuteExe": 0,
+        "readOwnerOnlyFile": 0,
+        "readStdlib": 0,
+        "writeForeignReport": 5,
+        "writeStdlib": 5
+      },
+      "profile": "restrictedWriteChecks"
+    },
+    {
+      "cases": {
+        "privatePython": {
+          "created": true,
+          "exitCode": 37,
+          "exitHex": "0x00000025",
+          "probeReached": true,
+          "restrictedListVerified": true
+        },
+        "systemCmd": {
+          "created": true,
+          "exitCode": 37,
+          "exitHex": "0x00000025",
+          "probeReached": true,
+          "restrictedListVerified": true
+        }
+      },
+      "flags": 1,
+      "namespace": {},
+      "profile": "privilegesDisabled"
+    }
+  ],
+  "nativeExecutions": 0,
+  "productionQualified": false,
+  "protocolSha256": "c60205c30935ff158471e9dfe17b1a23e5554f72f7c80185cd5bcb87b6f539a8",
+  "schema": "BKL046_R18_RESTRICTED_WRITE_MODE_DIAGNOSTIC_V1",
+  "scmQualified": false,
+  "scratchProbeCreations": [],
+  "signatures": 0
+}
