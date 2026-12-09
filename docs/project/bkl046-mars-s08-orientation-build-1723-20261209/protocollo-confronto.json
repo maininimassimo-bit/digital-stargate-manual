@@ -1,0 +1,90 @@
+{
+  "schema": "BKL046_MARS_PIXINSIGHT_BUILD_CATALOG_COMPARISONS_PROPOSAL_V1",
+  "state": "PROPOSED_NO_NATIVE_AUTHORITY",
+  "authorizesAdmission": false,
+  "nativeExecutions": 0,
+  "productionQualified": false,
+  "baseline": {
+    "releaseReportedByWindows": "1.9.6",
+    "buildDeclaredInExistingPlan": 1719,
+    "knownFilePins": [
+      {
+        "packageMember": "bin\\PixInsight.exe",
+        "bytes": 82432472,
+        "sha256": "76d2339130b58be3d112b66cafc578d9f859d80c96842b2ba2dfbbdcdc8b2943"
+      },
+      {
+        "packageMember": "bin\\Gaia-pxm.dll",
+        "bytes": 4180440,
+        "sha256": "dcfe138512bca597647a39fb78f48f70e978d4a2bd714c904357293c9821fcb5"
+      },
+      {
+        "packageMember": "bin\\ColorCalibration-pxm.dll",
+        "bytes": 11071448,
+        "sha256": "5dd2aaedca08deed88117b6fa72dedc25f0c82e40165ecec4a3bba7d8703579b"
+      },
+      {
+        "packageMember": "bin\\GradientCorrection-pxm.dll",
+        "bytes": 5384664,
+        "sha256": "57f20ddd1328da56bb7a0b7d70bf3a0c287fde802a84f1868411be69993ea26d"
+      },
+      {
+        "packageMember": "library\\filters.xspd",
+        "bytes": 465530,
+        "sha256": "f74d3f6dbfe4e23a6a0dc6211a91b2e0e2de1733b3a6f4bde764fe571795d372"
+      }
+    ],
+    "runtimeCatalogObserved": false
+  },
+  "newBuild": {
+    "build": 1723,
+    "reference": "https://pixinsight.net/dev/index.php?articles/pixinsight-1-9-6-build-1723-released.35/",
+    "installerVerified": false,
+    "installed": false,
+    "dataReleaseUsedBySpfcWhenPresent": "Gaia DR4/SP"
+  },
+  "fixedInputs": {
+    "geometrySha256": "b3c56725a96e4f437b00721b63ad8c43ad025e3358f662618301d3c66cae620f",
+    "catalogSha256": "ac1e1ef999c63e82aa8c2b1630f229e61deb3d704fcd48cff06ad3f828620f19",
+    "subjectSha256": "fbce844c1f50bee0805ffdd030840171926cdf7187f9b8df0b2cc9564d23059b",
+    "planSha256": "974d8d14180eb65727b6d55805b705a0383fc10d8f3587df2f887ec869dccb12",
+    "canonicalR4ManifestSha256": "61d38f0160ba2650cea167e7e1a5fbe5af1d4b448ddc085f2f8845f36e7a4150",
+    "fieldPins": {
+      "M20": "895e8de4205e0fef17169a02d806494a770008f81b6bd631a5f482d4d627cb79",
+      "Orion": "1c35d7126f8d6ea9f283d238ceaf8c21752c74e228a72498a619a33af0dc72ee"
+    }
+  },
+  "comparisons": [
+    {
+      "comparison": "build",
+      "first": "1719 + DR3/SP",
+      "second": "1723 + identical DR3/SP",
+      "reportActualCatalog": true
+    },
+    {
+      "comparison": "catalog",
+      "first": "1723 + DR3/SP",
+      "second": "1723 + DR4/SP",
+      "reportActualCatalog": true
+    }
+  ],
+  "keepFixed": [
+    "byte-identical FITS and WCS",
+    "CPU backend and threading",
+    "filter and QE curves",
+    "MARS s08 atlas for Orion",
+    "star selection parameters and measured selection evidence"
+  ],
+  "record": [
+    "running build and exact binary/module digests",
+    "actual catalog release and exact data manifest",
+    "same-view WCS evidence",
+    "matched source list and rejections",
+    "calibration fit coefficients and residuals",
+    "output and native receipt hashes"
+  ],
+  "atlas": {
+    "Orion": "candidate geometry-positive; requires native tile and science verification",
+    "M20": "geometry-negative for s08; requires separate reference arm for MGC"
+  }
+}
