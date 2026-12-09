@@ -1,0 +1,220 @@
+{
+  "admissionRequested": false,
+  "armOrder": [
+    "original",
+    "gradientOnly",
+    "gradientAndSources"
+  ],
+  "codeSha256": {
+    "BKL046-MARS-DECam-Callback-Differenziale-20261209/verifica_prodotto.py": "37c5f6cde05704bc48529d7bab1c61e1bc8e95b47acc43d06d695f61a5406c8f",
+    "BKL046-MARS-DECam-Produttore-Differenziale-20261209/produttore.js": "57fd0a1f23d326f3a91b22b6be7c65781a5807f0d5c29325d7e611960ed54e5d",
+    "BKL046-MARS-DECam-Trasporto-Differenziale-20261209/trasporto.py": "a51ab7aeedf302441287a4fbee2b74aeaebd8c824fd70d2de6193bb46ac825af",
+    "BKL046-MARS-MGC-Scala-Comune-20261209/verifica.cjs": "0bd02ad3927a67b5158a21a91e583b4bc0e04135a3a29017862cb200216585ad"
+  },
+  "configuredGaiaSha256": "b93e5311a28d8c48d9e93b34a80a53aeae6d3de8dafda13e83e47977d2302f91",
+  "gaiaLeaves": [
+    "gdr3sp-1.0.0-s-01.xpsd",
+    "gdr3sp-1.0.0-s-02.xpsd",
+    "gdr3sp-1.0.0-s-03.xpsd",
+    "gdr3sp-1.0.0-s-04.xpsd"
+  ],
+  "geometry": [
+    2046,
+    4094
+  ],
+  "isolatedSlot": 221,
+  "mars": {
+    "bytes": 1759519553,
+    "leaf": "MARS-DR2-1.0.3-s08.xmars",
+    "sha256": "ac1e1ef999c63e82aa8c2b1630f229e61deb3d704fcd48cff06ad3f828620f19"
+  },
+  "nativeExecutions": 0,
+  "referencePlanSha256": "51a346d4322520a77f3a1b817d71077914f68610396d025af1c7590fc68a6b34",
+  "reviewed": false,
+  "schema": "BKL046_DECAM_ORION_DIFFERENTIAL_PLAN_DRAFT_V1",
+  "settingsSha256": "55c171780d681dc0d0fa22be3b07ce30d022340a682757ce6b536c09e59fa7dd",
+  "sourceManifestSha256": "052d7a2a54a21192ad39914932580b22ee7863e4544b58707e3ee12a4fee548f",
+  "stages": {
+    "gradientAndSources": {
+      "fitsBytes": 33517440,
+      "mgc": {
+        "databaseTable": [
+          [
+            true,
+            "MARS-DR2-1.0.3-s08.xmars"
+          ]
+        ],
+        "inputXisf": "stage-3-calibrated.xisf",
+        "outputXisf": "stage-3-model.xisf",
+        "step": {
+          "allowMARSMosaics": false,
+          "autoScaleFactors": false,
+          "command": "model",
+          "edgeCorrection": false,
+          "enforceFieldLimits": true,
+          "gradientScalePixels": 1024,
+          "grayMARSFilter": "R"
+        }
+      },
+      "sequence": 3,
+      "spfc": {
+        "arm": "gradientAndSources",
+        "deviceQECurveName": "Ideal QE curve",
+        "field": "Orion",
+        "grayFilterName": "BKL046 DECam r DR1 Instrument Relative v1",
+        "inputFits": "Orion-DECam-r-gradiente-e-sorgenti-note.fits",
+        "inputFitsSha256": "4a0aa48062c14600c7b28e4e2d32fb546f303b3779a32b7434b5d8d3f6d4a208",
+        "outputXisf": "stage-3-calibrated.xisf",
+        "samples": [
+          [
+            2013,
+            10,
+            -8353.556640625
+          ],
+          [
+            2045,
+            6,
+            274596.625
+          ],
+          [
+            17,
+            17,
+            1199.626953125
+          ],
+          [
+            511,
+            1024,
+            729.6014404296875
+          ],
+          [
+            1400,
+            3070,
+            177.98426818847656
+          ]
+        ]
+      },
+      "wcsMaximumOffsetArcsec": 0.0
+    },
+    "gradientOnly": {
+      "fitsBytes": 33517440,
+      "mgc": {
+        "databaseTable": [
+          [
+            true,
+            "MARS-DR2-1.0.3-s08.xmars"
+          ]
+        ],
+        "inputXisf": "stage-2-calibrated.xisf",
+        "outputXisf": "stage-2-model.xisf",
+        "step": {
+          "allowMARSMosaics": false,
+          "autoScaleFactors": false,
+          "command": "model",
+          "edgeCorrection": false,
+          "enforceFieldLimits": true,
+          "gradientScalePixels": 1024,
+          "grayMARSFilter": "R"
+        }
+      },
+      "sequence": 2,
+      "spfc": {
+        "arm": "gradientOnly",
+        "deviceQECurveName": "Ideal QE curve",
+        "field": "Orion",
+        "grayFilterName": "BKL046 DECam r DR1 Instrument Relative v1",
+        "inputFits": "Orion-DECam-r-gradiente-noto.fits",
+        "inputFitsSha256": "65c94c5a8f71b30212690ead890711f3a855b4ebf50f17d0881d8ca6bd3bf1d6",
+        "outputXisf": "stage-2-calibrated.xisf",
+        "samples": [
+          [
+            2013,
+            10,
+            -8353.556640625
+          ],
+          [
+            2045,
+            6,
+            274596.625
+          ],
+          [
+            17,
+            17,
+            1199.626953125
+          ],
+          [
+            511,
+            1024,
+            229.60145568847656
+          ],
+          [
+            1400,
+            3070,
+            -122.01573181152344
+          ]
+        ]
+      },
+      "wcsMaximumOffsetArcsec": 0.0
+    },
+    "original": {
+      "fitsBytes": 33517440,
+      "mgc": {
+        "databaseTable": [
+          [
+            true,
+            "MARS-DR2-1.0.3-s08.xmars"
+          ]
+        ],
+        "inputXisf": "stage-1-calibrated.xisf",
+        "outputXisf": "stage-1-model.xisf",
+        "step": {
+          "allowMARSMosaics": false,
+          "autoScaleFactors": false,
+          "command": "model",
+          "edgeCorrection": false,
+          "enforceFieldLimits": true,
+          "gradientScalePixels": 1024,
+          "grayMARSFilter": "R"
+        }
+      },
+      "sequence": 1,
+      "spfc": {
+        "arm": "original",
+        "deviceQECurveName": "Ideal QE curve",
+        "field": "Orion",
+        "grayFilterName": "BKL046 DECam r DR1 Instrument Relative v1",
+        "inputFits": "Orion-DECam-r-pilot-epoca.fits",
+        "inputFitsSha256": "bc354fee58fc6a7841f01ef3cba34c4452d41678d3262acdf47e856e923548d1",
+        "outputXisf": "stage-1-calibrated.xisf",
+        "samples": [
+          [
+            2013,
+            10,
+            -9550.78515625
+          ],
+          [
+            2045,
+            6,
+            273373.3125
+          ],
+          [
+            17,
+            17,
+            1271.0645751953125
+          ],
+          [
+            511,
+            1024,
+            304.9252624511719
+          ],
+          [
+            1400,
+            3070,
+            -178.42129516601562
+          ]
+        ]
+      },
+      "wcsMaximumOffsetArcsec": 0.0
+    }
+  },
+  "wcsGridPoints": 1089
+}
