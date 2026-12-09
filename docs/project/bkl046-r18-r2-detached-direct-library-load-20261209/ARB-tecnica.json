@@ -1,0 +1,23 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "ARB",
+  "reviewer": "arb_api_probe_r17",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "findings": [
+    "Tre pin verificati. Replay indipendente con uscita 0 e report byte-identico.",
+    "ABI x64 e salti verificati. GetLastError immediato in caso di fallimento, due rami convergono su ExitProcess.",
+    "Trenta osservazioni, controllo 126 per DLL assente, errore 1114 riprodotto per sette bersagli con token ristretto."
+  ],
+  "limitations": [
+    "Caricamento diretto senza PyInit e con layout della replica. Non identifica la singola dipendenza o la causa.",
+    "La ricerca System32 e dichiarata dai flag, senza traccia o pin autonomo dei binari di sistema. SCM, R4, firma e PixInsight esclusi."
+  ],
+  "files": {
+    "diagnostica.py": "A37B165BCE70611FCCF763FB209ACA706F613DB747E835FF2DAA1DE7095447A1",
+    "protocollo.json": "7F7A22AD78613AE919D04C7F6296962F7266673DF1447455A9D5E3877DCD1291",
+    "riscontro.json": "ABA29EF5E40280F385998260BF6A95159792C755E1A6B4867402B63BA05E5AFE"
+  }
+}
