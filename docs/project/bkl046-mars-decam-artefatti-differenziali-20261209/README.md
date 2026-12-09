@@ -1,0 +1,7 @@
+# BKL-046 MARS · Artefatti dei tre ingressi Orion in custodia Windows
+
+Il controllo del padre trattiene lo XISF calibrato prima di MGC. Alla ricezione della risposta controlla che lo stesso file sotto custodia mantenga lunghezza e impronta. Rilegge quindi la ricevuta SPFC, i byte della console e il modello. Verifica le identità fornite dal padre, i legami con lo stadio e l'ordine delle riletture. Confronta la geometria e la WCS del modello con lo XISF calibrato. Il valore restituito da `verify_final` è il riscontro atteso dal componente di pubblicazione.
+
+Su DSG-Shared il collaudo ha trattenuto dodici artefatti per i tre ingressi e altri quattro per il caso con modello traslato di un pixel. Un processo Windows separato ha potuto rileggerli. Scrittura, rinomina ed eliminazione sono state respinte fino alla prova di uscita simulata. Lo scrittore PJSR candidato accetta ora anche lo stadio 3, con nomi compatibili con il padre.
+
+Il collaudo usa i FITS congelati e XISF sintetici. Il padre operativo deve ancora fornire le identità attestate, il controllo dell'ammissione e la prova di uscita del processo. Questa custodia verifica integrità, geometria e WCS. La scala dei modelli e il recupero del segnale richiedono la prova scientifica in PixInsight dopo l'ammissione R4. [Pubblicazione dei riscontri](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/5a2877413a0f3111e7ae5d441792e3ff849cc327)
