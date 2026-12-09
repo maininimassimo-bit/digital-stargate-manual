@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_ZTF_M20_JOINT_DIFFERENTIAL_SKY_V1",
+  "skyPredictionEngineSha256": "bbc4d2f21d47e7eb0bcfe3f1f504bfec2872099b946f818819b75c8df19b9197",
+  "skyPredictionReceiptSha256": "e7f141e437d1330706d7b95ea548b0b8500ea6ab4a0e8c222436da1edc8f28bb",
+  "data": "Same four M20 visits and 154 strict common-sky cells with four frozen sectors. Normalize with existing FITS MAGZP factors. Repeat unchanged pairwise controls. Use the same sampled pixels for all visit pairs.",
+  "method": "Compare no correction, stand-alone affine fits to each of six median difference maps, and a joint affine model: one offset and plane per visit, fitted to all six differences simultaneously with coefficient sums constrained to zero. Withhold an entire sector from the fit across all six pairs and report held P90 and loop residuals. The gauge preserves the ensemble mean and leaves the absolute shared background unspecified.",
+  "injections": "Use the previously fixed central and offset shapes at 4 normalized DN. Inject the profile in all four visits equally, or in the second visit only. Form pixel differences after injection, then the median. Compare retained flux in the reconstructed visits, holding the fit support fixed. Compare observed residuals separately and include a direct arithmetic zero-sum check. Synthetic common preservation alone does not establish astrophysical calibration.",
+  "scope": "Offline only; no reference-based mask, no gain claim, no native execution."
+}
