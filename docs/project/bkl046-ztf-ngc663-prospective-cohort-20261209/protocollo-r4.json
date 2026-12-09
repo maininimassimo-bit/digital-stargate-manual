@@ -1,0 +1,77 @@
+{
+  "schema": "BKL046_ZTF_NGC663_PROSPECTIVE_GEOMETRY_V4",
+  "target": "NGC 663",
+  "centerDegrees": [
+    26.5875,
+    61.211666666666666
+  ],
+  "centerSource": "https://simbad.u-strasbg.fr/simbad/sim-basic?Ident=NGC663",
+  "metadata": {
+    "intersect": "CENTER",
+    "squareDegrees": 0,
+    "where": "filtercode='zr' AND infobits=0 AND exptime BETWEEN 29 AND 31 AND seeing BETWEEN 1.5 AND 3.0 AND filefracday BETWEEN 20180901000000 AND 20190131235999",
+    "grouping": [
+      "field",
+      "ccdid",
+      "qid"
+    ],
+    "ranking": "Earliest visit, then earliest at least 7 calendar days after the previous selected visit; keep groups with four such visits, sort by descending total distinct eligible nights then ascending numeric detector tuple; take first group."
+  },
+  "catalog": {
+    "release": "dr2",
+    "table": "mean",
+    "radiusDegrees": 0.37,
+    "filters": {
+      "nDetections.gte": 3,
+      "nr.gte": 2
+    },
+    "columns": [
+      "objID",
+      "raMean",
+      "decMean",
+      "nDetections",
+      "nr",
+      "rMeanPSFMag",
+      "rMeanPSFMagErr",
+      "rMeanKronMag"
+    ],
+    "pageSize": 100000
+  },
+  "pairSelection": {
+    "engineSha256": "a4410e8e8ae9a3e9ed4aa8934e49930dad9ea1f6adb655cb842b1fa600714066",
+    "planSha256": "1c79fdd0c61c3b69ecf8dd8f5e115b27aad95745b06bef7cbaa63de85967d11b",
+    "radiusArcsec": 1260,
+    "strata": [
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4.5
+      ],
+      [
+        4.5,
+        6
+      ]
+    ],
+    "minimumTotal": 12,
+    "minimumPerBand": 3
+  },
+  "primary": {
+    "width": 0.9,
+    "comparison": "Absolute PS1 total-magnitude residual versus nominal width, same joint fit with a held-out nominal scalar. Evaluate each donor independently; no outcome-based selection of exposures, pairs, masks or donors.",
+    "donorReceiptSha256": "af7774993c69efcbcbca5b33c4a4ccd5ce01bec40206fc9527c1a5011759de01",
+    "donors": [
+      "Cigno",
+      "Orione"
+    ],
+    "secondaryWidth": 1.1
+  },
+  "qualification": "Minimum target coverage, verified FITS and masks, disjoint nominal calibrators, all three widths and both components in all four selected visits. This protocol measures transfer versus catalog, not absolute flux or native PixInsight.",
+  "geometryReason": "Footprint queries for entire centered squares rejected the four-visit support. Freeze the same metadata ranking at the field center, then test each catalog pair against the four full quadrants using corner half-planes and a 32 arcsec guard square. Apply before target pixel acquisition.",
+  "geometry": {
+    "guardFullWidthArcsec": 32,
+    "vertices": "four archived RA/Dec corners with great-circle edges; all four guard-square corners around pair midpoint must be inside every selected visit"
+  }
+}
