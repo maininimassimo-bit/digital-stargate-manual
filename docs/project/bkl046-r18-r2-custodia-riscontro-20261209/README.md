@@ -1,0 +1,7 @@
+# BKL-046 R18 R2 · Ricevuta del tentativo diagnostico su DSG-Shared
+
+L'osservatore PowerShell 7 collega il preflight della candidata fissata a un percorso di output univoco. Nel modo diagnostico tiene il riferimento al processo Python locale fino alla sua uscita. Se esiste un rapporto, verifica le impronte e il contenuto mentre un handle di sola lettura impedisce scritture e sostituzioni. La ricevuta include il PID locale, il codice d'uscita e il confronto dello stato canonico prima e dopo. Il consenso continua a essere gestito da Windows. L'osservatore non è un autenticatore contro un'altra attività con lo stesso account.
+
+La modalità con consenso crea un marker locale esclusivo prima dell'avvio, legato alla decisione RQ che copre un singolo tentativo. La modalità preflight non crea quel marker. Un mutex respinge due invocazioni simultanee nella stessa sessione Windows. Il test in sessione 2 ha verificato la contesa, il rifiuto di uno switch live falso, l'assenza del marker e il preflight con gli stessi pin. Il ramo con broker richiede ancora l'esecuzione effettiva nella sessione attiva. In questo collaudo non è stato chiesto consenso, non è partito il broker, non è stata richiesta l'ammissione R4 e PixInsight è rimasto chiuso.
+
+[Riscontro richiesto per il contenuto R18](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/8a7b44980353fea14a5fb89627560858c145b8af)
