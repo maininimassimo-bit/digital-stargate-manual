@@ -1,0 +1,16 @@
+{
+  "schema": "BKL046_M20_DECAM_CONTRAST_PROTOCOL_V1",
+  "coreOffsetsArcsec": [-0.75, 0, 0.75],
+  "annulusRadiiArcsec": [8, 12],
+  "anglesPerRadius": 32,
+  "minCommonPerRadius": 24,
+  "minCommonPerQuadrantOnEachRadius": 4,
+  "coreSamplesRequired": 9,
+  "minimumDifferentNightPairsPerPoint": 1,
+  "annulusSamplesDerivedFromExactSameSkyPositionsInEachPair": true,
+  "estimator": "median(core)-median(common annulus); multiply by 10**(0.4*(30-MAGZERO))",
+  "exposureSelection": "all nine immutable InstCal image/DQ pairs",
+  "detectorSelection": "greatest valid sky sample count for each point/exposure; tie by DETPOS",
+  "policy": "four finite bilinear neighbors and DQ zero, with independent WCS and verified integer translation",
+  "inference": "descriptive only; per-point cross-night median; no independent-sample inference; no pass threshold"
+}
