@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_ZTF_M20_WIDE_COVERAGE_DIAGNOSTIC_V1",
+  "wideManifestSha256": "0c0a8fab0a56832bf4b4c2038607cf7d46686811216e9165c946957af2999a41",
+  "transferEngineSha256": "50721ea290658b14f2ea34592c40f850a9b48a0379737ff138e67197e01592a9",
+  "transferReceiptSha256": "5abad2092d2762264ddcbd7afda9109692c4bb100934aea2496f5479c025fd86",
+  "rule": "Transfer the detector-coordinate M20 replay from 1000 to archived 1800 arcseconds. Use the same four visits, 64 pixel grid, common finite and DQ zero, primary 80 percent, and unchanged exploratory levels.",
+  "audit": "Verify every pixel of science and mask in the narrow footprint against the wide crop, with detector origins calculated using the same IRSA catalog. Attribute cell pruning to geometry, non-finite science, and DQ across visits. Separately count cells with at least 80% DQ-good finite pixels in each visit individually and in both pairs, and report cumulative coverage for 1, 2, 3, 4 visits at every visit order. Diagnostic weakened cases cannot qualify as primary.",
+  "decision": "Only fit the original residual model on a field meeting the pinned support minimum. If the wide crop fails, retain exact refusal and use coverage bound as measured input for independent data selection."
+}
