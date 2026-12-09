@@ -1,0 +1,11 @@
+{
+  "schema": "BKL046_R18_RUNTIME_NAMESPACE_ACL_FIXTURE_V1",
+  "aclHelperSha256": "a8f8035a223cdcf9fdc84d824dbb500f0d647ae9d365f710d953d11adf4408ce",
+  "runtimeInventorySha256": "114e8aa99a0ff95c8ccfed28b86c21a71989b5ffc2041f640d84577c0c62de2f",
+  "runtimeReportSha256": "a0b1246b05ff70f1c72b3113ae4e41af797b947226730b574563f19d2a955bef",
+  "workerSourceSha256": "3aeee569c0f38ca86701578f2db08d8b3dfb72c6144f79569348d9746274399b",
+  "scope": "An ordinary-user copy of the exact 781-file Python runtime on the VM. Set protected DACLs only on the scratch root and its files/directories. The ordinary owner remains able to remove the fixture. Two primary restricted tokens with distinct restricting SIDs receive execute and read, no add-file, add-directory, delete, write-data, write-DACL, or write-owner.",
+  "method": "Compare read/write/create/delete open probes for each restricted effective thread without file teaching handles or shared locks, and start actual Python with each primary restricted token through CreateProcessAsUserW. Validate the child's effective primary SID list and use only already verified worker import declarations. The child writes its diagnostic to the separate per-role report file. Refuse mismatched ACLs or token scope.",
+  "limits": "A duplicate of the user's processes is not the installed SCM service identity. Do not touch the installed runtime, services, production state, journal, signing, or PixInsight. Record privileged caller capabilities honestly. An ordinary owner can still update the fixture.",
+  "windowsLoaderControl": "A role-only restricting SID produced STATUS_ACCESS_DENIED during child startup. Use the same two role SIDs plus World and BUILTIN Users in each restricting list for Windows image loading. The private protected DACL grants neither shared group, so private runtime decisions remain role-specific. Verify the complete restricting list in both processes and checks."
+}
