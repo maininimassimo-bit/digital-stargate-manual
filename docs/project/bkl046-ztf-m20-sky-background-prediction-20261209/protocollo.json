@@ -1,0 +1,31 @@
+{
+  "schema": "BKL046_ZTF_M20_SKY_BACKGROUND_PREDICTION_V1",
+  "supportEngineSha256": "9e30ca7e8bd228701e06ea2dd8d3cfbbe0ef50f065d2cbbcb1aa45ebf3dcf25c",
+  "supportReceiptSha256": "a517d6c97cd449879fa7265c8c2844566d4087273651aaafe61db23d56aefe35",
+  "scope": "Four archived M20 2018 visits, fixed sky-coordinate tiles from the strict DQ replay, using only the 154 cells where the same projected sky pixels pass finite and all-DQ-zero. Verify all four sector counts before fitting.",
+  "pairOrder": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "model": "For each pair, the cell value is median of the pixel differences on the joint sky support. Compare constant, affine and full quadratic OLS with each sector excluded in turn. P90 absolute residual is the predeclared predictive endpoint. Record raw DN and median differences after scaling each observation to the first per FITS MAGZP.",
+  "injection": {
+    "peakDN": 4,
+    "angleDeg": 30,
+    "sigmaPx": [
+      180,
+      80
+    ],
+    "positions": [
+      "medianOfSupportedCellCentres",
+      "medianOfSupportedCellCentresPlus(256,-256)"
+    ],
+    "test": "Inject at sky pixels before their median in the second image of a pair in the normalized arm. Compare injection and baseline using identical tiles, fit, and held-out sectors. Sum the signed median response within ellipse radius 2 relative to the response before background fitting. Refuse aperture with fewer than six cells. Within 10 percent of unity is the predefined flux tolerance."
+  },
+  "limits": "A model which predicts the paired background well may absorb extended features. Outcomes concern matched sky background and synthetic recoverability; no native, physical detector gain, or absolute astrophysical calibration claim."
+}
