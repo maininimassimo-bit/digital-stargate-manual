@@ -1,0 +1,27 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "ARB",
+  "reviewer": "arb_api_probe_r17",
+  "decision": "APPROVED_TECHNICAL_PREFLIGHT_ONLY",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "findings": [
+    "Preflight e simulazione riprodotti byte per byte con uscita 0.",
+    "Azzeramento del last-error prima della chiamata verificato dopo iniezione del valore 1234. ID del thread valorizzato isolatamente classificato come incerto.",
+    "Win32 5 e 1314 con struttura vuota classificati in modo distinto. Riscontri precedenti preservati nel rifiuto tardivo."
+  ],
+  "limitations": [
+    "Nessun live, UAC, prova su stazione separata o effetto SCM/R4.",
+    "Attesa senza termine nel ramo elevato invariata se il broker non esce."
+  ],
+  "files": {
+    "diagnostica.py": "89169901D7EAC9D7E0D8E700B724099E07D4EF496EA8E33D1D5EF77795C0763E",
+    "attesta.py": "D1EBA3CCB207A581A6E7563612588D4656248AAC2E71B2B26D6132AD4C786591",
+    "broker.py": "F42A31BCECA62571D1F3D17432591D07931C8FCFA09E703CB6B73433D0A0FCDF",
+    "protocollo.json": "7C5C39A2138B74CF272A03FC63E16391AABE146C498E5B0EDA4999246C8BFC2F",
+    "prova-rifiuto.py": "F9A91E0E238EC95D75F7EA8E234DE8A7E74EBBF072EBF0F53CDE84082311DBE1",
+    "preflight.json": "1A7C37308C0EDF6C4ED91670DDD2DD0B402E929E8912CFC7A7DEB07C1CD9D46C",
+    "rifiuto-simulato.json": "7FE3161DC1997A4BF37D86CE6B9E7D2CA0B6DB87AFBAD94C5600189352FDBCBB"
+  }
+}
