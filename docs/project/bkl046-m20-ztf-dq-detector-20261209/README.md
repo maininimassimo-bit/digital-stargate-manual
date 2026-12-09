@@ -1,0 +1,7 @@
+# BKL-046 — lacune di qualità persistenti sul centro di M20
+
+La posa ZTF r del 16 luglio 2025 usa campo 282, CCD 11, quadrante 2. Le pose del 9 maggio e del 6 giugno usano campo 1324, CCD 3, quadrante 1. I FITS scienza e maschera verificati coprono l'intero reticolo di 16.641 punti a ±450″ in ogni epoca. La coppia di luglio ha ritagli di dimensioni differenti e i quattro pixel di ciascun campione coincidono dopo traslazione intera dei WCS. [Base a due epoche](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/4c72a89df15624ee44197065d833d7076506728c)
+
+Delle 96 lacune di maggio e giugno, 42 riportano saturazione (bit 8, valore 256) in entrambe le pose e 54 il flag alone da sorgente brillante (bit 12, valore 4096) in entrambe. Il nuovo quadrante recupera due punti del gruppo saturato. Restano 40 punti marcati per saturazione e 54 per alone in tutte e tre le epoche. L'unione ha 16.547 punti utilizzabili e l'intersezione 16.489. Il significato dei flag è registrato direttamente negli header dei tre FITS maschera.
+
+Le 94 esclusioni condivise si ripetono nelle stesse coordinate celesti con due rivelatori. Per un riferimento empirico su quei punti serve cercare pose più brevi e verificare separatamente il trattamento dell'alone. Il risultato stabilisce copertura e DQ. Zero prove native e zero chiusure scientifiche. Il replay del JSON è identico byte per byte e le evidenze FITS sono archiviate su H: e K:.
