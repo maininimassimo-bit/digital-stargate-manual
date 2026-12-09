@@ -1,0 +1,5 @@
+# BKL-046 R18 R2 — Verificatore del riscontro diagnostico
+
+Il verificatore legge il futuro rapporto del broker senza avviare processi o chiedere ammissione. Controlla il protocollo, la custodia del runtime, la chiusura del broker e il ritiro delle due stazioni. Verifica le quattro celle di attestazione, i 16 esiti dei test di caricamento e le letture del registro sintetico consentita e negata, inclusi i riscontri d'identità e il diniego atteso. I campi aggregati positivi richiedono anche le evidenze sottostanti.
+
+Due collaudi sintetici hanno accettato il rapporto completo e respinto gli stessi 25 casi alterati. Il programma da riga di comando ha respinto anche i tre documenti storici reali usati come controlli negativi, cioè preflight, prova dell'adattatore e annullamento Windows. Il verificatore accerta il contenuto del rapporto. La provenienza del futuro rapporto deve essere confermata dall'esecuzione effettiva nella sessione autorizzata. Zero avvii del broker elevato e di PixInsight in questo collaudo.
