@@ -1,0 +1,23 @@
+{
+  "schema": "BKL046_ZTF_ORION_ARCHIVED_CUTOUT_CORNERS_V1",
+  "raDeg": 83.69,
+  "decDeg": -3.23,
+  "coneRadiusDeg": 0.5,
+  "candidateRadiusArcsec": 1700,
+  "columns": [
+    "objID",
+    "raMean",
+    "decMean",
+    "nDetections",
+    "nr",
+    "rMeanPSFMag",
+    "rMeanPSFMagErr",
+    "rMeanKronMag"
+  ],
+  "filters": {
+    "nDetections.gte": 3,
+    "nr.gte": 2
+  },
+  "pageSize": 100000,
+  "method": "Extend the PS1 candidate search to include corners of the archived 2400 arcsec images without changing the catalog eligibility, pair separation, neighbor guard, pixel masks, width models, four exposure cohort, or coverage floor (12 pairs total, three per separation stratum). Verify prior subset preservation. Candidacy is decided from the catalog without inspecting fits."
+}
