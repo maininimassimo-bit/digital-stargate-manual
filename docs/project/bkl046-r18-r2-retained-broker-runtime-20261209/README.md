@@ -1,0 +1,7 @@
+# Custodia del runtime Python durante l'avvio del testimone
+
+Su DSG-Shared, gli handle in sola lettura sono rimasti aperti per tutti i 781 file e le 56 directory del runtime Python, inclusa la radice. Il banco ha verificato tipo e percorso dei nodi ed escluso i reparse point. Prima e dopo l'avvio ha confrontato l'inventario atteso e le impronte dei file lette dagli stessi handle. Il figlio ordinario ha caricato `json`, `ctypes` e `hashlib` ed è uscito con codice 0.
+
+Sul file temporaneo, le aperture concorrenti che richiedono scrittura o cancellazione sono state respinte con Win32 32. Sulla directory temporanea, due richieste concorrenti di handle con diritto di aggiungere file o cancellare la directory sono state respinte. Tutte le aperture di controllo sono riuscite dopo il rilascio. La creazione tramite percorso di un nuovo file nella directory temporanea è comunque riuscita e il confronto con l'inventario previsto ha rilevato subito il file in più. [Condivisione degli handle Win32](https://learn.microsoft.com/en-us/windows/win32/api/fileapi/nf-fileapi-createfilew)
+
+Prima di trattenere il runtime, il banco ha verificato che DSGSetup ricevesse Win32 5 tentando di aprire ciascuna delle 58 directory controllate, che comprendono 56 directory del runtime e due antenati con i diritti di aggiunta di file, aggiunta di sottodirectory o cancellazione. La verifica riguarda l'identità ordinaria osservata e le maschere testate. Restano da verificare l'avvio attraverso UAC, la custodia in quel ramo, il broker elevato e la stazione privata.
