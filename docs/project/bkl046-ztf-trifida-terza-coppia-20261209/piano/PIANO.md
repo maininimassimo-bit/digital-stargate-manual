@@ -1,0 +1,5 @@
+# BKL-046 — Recupero della terza coppia ZTF al centro della Trifida
+
+Si conserva l'ordine delle tre coppie nominate nel piano originale e si escludono le quattro notti già misurate. Per ognuna si tentano le varianti di ritaglio fissate nell'esecutore e si sceglie la prima coppia con quattro FITS validi. La scelta precede ogni misura di flusso. Il controllo esistente verifica identità osservativa, tempo, filtro, CCD, quadrante della posa scientifica e copertura del quadrato di semilato 450″. I due prodotti di ogni notte devono avere la stessa epoca. Un recupero riuscito richiede ancora la verifica della registrazione fra scienza e maschera e il confronto con la soglia 5+5.
+
+Il recupero interroga l'archivio pubblico e conserva tutti gli esiti ordinati. [IRSA ZTF](https://irsa.ipac.caltech.edu/docs/program_interface/ztf_api.html#cutouts)
