@@ -1,0 +1,67 @@
+{
+  "admissionRequested": false,
+  "canonicalStateAccessed": false,
+  "cases": {
+    "F06-after-active": {
+      "acquired": false,
+      "active": true,
+      "exitCode": 33,
+      "releasedReceipt": false,
+      "restart": {
+        "F06": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "R11": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+      },
+      "unchanged": true
+    },
+    "F06-after-receipt": {
+      "acquired": true,
+      "active": true,
+      "exitCode": 33,
+      "releasedReceipt": true,
+      "restart": {
+        "F06": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "R11": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+      },
+      "unchanged": true
+    },
+    "F06-control": {
+      "active": false,
+      "released": true
+    },
+    "R11-after-active": {
+      "acquired": false,
+      "active": true,
+      "exitCode": 33,
+      "releasedReceipt": false,
+      "restart": {
+        "F06": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "R11": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+      },
+      "unchanged": true
+    },
+    "R11-after-receipt": {
+      "acquired": true,
+      "active": true,
+      "exitCode": 33,
+      "releasedReceipt": true,
+      "restart": {
+        "F06": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "R11": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+      },
+      "unchanged": true
+    },
+    "R11-control": {
+      "active": false,
+      "released": true
+    }
+  },
+  "pins": {
+    "F06": "43b3231c661507fc4177fbec893bf9f68d3da68508852517489ae5c3a8f6e74d",
+    "R11": "8357719715ee86345da84a0ea5a18d44c2dabf4c5242d0c6738823b8ed068294"
+  },
+  "pixInsightStarted": false,
+  "powerLossSimulated": false,
+  "productionAuthorityChecked": false,
+  "realProcessTermination": true,
+  "schema": "DSG_R4_WRITE_BOUNDARY_NTFS_CHILD_EXIT_V1"
+}
