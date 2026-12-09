@@ -1,0 +1,89 @@
+{
+  "cases": [
+    {
+      "apphelpObserved": true,
+      "exitHex": "0x00000025",
+      "image": "systemCmd",
+      "initialBreakpointObserved": true,
+      "profile": "control",
+      "pythonRuntimeObserved": false,
+      "restrictedModuleEvents": null
+    },
+    {
+      "apphelpObserved": true,
+      "exitHex": "0x00000025",
+      "image": "privatePython",
+      "initialBreakpointObserved": true,
+      "profile": "control",
+      "pythonRuntimeObserved": true,
+      "restrictedModuleEvents": null
+    },
+    {
+      "apphelpObserved": false,
+      "exitHex": "0xC0000142",
+      "image": "systemCmd",
+      "initialBreakpointObserved": false,
+      "profile": "restricted",
+      "pythonRuntimeObserved": false,
+      "restrictedModuleEvents": [
+        {
+          "kind": "create",
+          "name": "cmd.exe",
+          "scope": "system32"
+        },
+        {
+          "kind": "load",
+          "name": "ntdll.dll",
+          "scope": "system32"
+        },
+        {
+          "kind": "load",
+          "name": "kernel32.dll",
+          "scope": "system32"
+        },
+        {
+          "kind": "load",
+          "name": "kernelbase.dll",
+          "scope": "system32"
+        }
+      ]
+    },
+    {
+      "apphelpObserved": false,
+      "exitHex": "0xC0000142",
+      "image": "privatePython",
+      "initialBreakpointObserved": false,
+      "profile": "restricted",
+      "pythonRuntimeObserved": false,
+      "restrictedModuleEvents": [
+        {
+          "kind": "create",
+          "name": "python.exe",
+          "scope": "privateRuntime"
+        },
+        {
+          "kind": "load",
+          "name": "ntdll.dll",
+          "scope": "system32"
+        },
+        {
+          "kind": "load",
+          "name": "kernel32.dll",
+          "scope": "system32"
+        },
+        {
+          "kind": "load",
+          "name": "kernelbase.dll",
+          "scope": "system32"
+        }
+      ]
+    }
+  ],
+  "eventSequenceStableForRestricted": true,
+  "nativeExecutions": 0,
+  "productionQualified": false,
+  "protocolSha256": "1cfd2a0f4a7c769117ffbf9aac19985e704b207159c18ad835b1ffd73b76103f",
+  "rawControlMultiplicityExcluded": true,
+  "rootCauseQualified": false,
+  "schema": "BKL046_R18_RESTRICTED_STARTUP_DEBUG_CANONICAL_V1"
+}

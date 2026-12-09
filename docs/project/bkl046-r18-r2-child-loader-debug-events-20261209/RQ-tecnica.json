@@ -1,0 +1,26 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "decision": "APPROVED_TECHNICAL",
+  "scope": "Self-created fixture debugger notifications only",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "arbTechnicalSha256": "F20DA301DBF01454EE5DD6231C41B0DDF3F81C513D0579AF31EE5B6705012351",
+  "productionQualified": false,
+  "files": {
+    "diagnostica.py": "5F228EAE88EA985D83FC3C4C29D2EB2EA6BCE6E8F5EA5CC034D84465C7784793",
+    "protocollo.json": "1CFD2A0F4A7C769117FFBF9AAC19985E704B207159C18AD835B1FFD73B76103F",
+    "confronta.py": "7B86693E6E2016142CA363B9021E6AFBD0857D0268D2976136D2F1ACC75E0251",
+    "confronto.json": "67890E5C4AA918E686E88FCD8D82ECE8F225AD6DB239B7B13AE21B0458A554CF"
+  },
+  "findings": [
+    "Plain and debug exit codes agree",
+    "Restricted children show ntdll kernel32 kernelbase mapping then exit 0xC0000142 without initial breakpoint"
+  ],
+  "limitations": [
+    "Canonical trace omits variable control load multiplicity",
+    "No claim about DLL initialization or exact cause",
+    "No production or SCM qualification"
+  ]
+}
