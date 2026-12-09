@@ -1,0 +1,250 @@
+{
+  "access": {
+    "control": {
+      "roleAbsent": {
+        "ENUMERATE": true,
+        "GLOBALATOMS": true,
+        "READATTRIBUTES": true,
+        "READ_CONTROL": true
+      },
+      "roleGranted": {
+        "ENUMERATE": true,
+        "GLOBALATOMS": true,
+        "READATTRIBUTES": true,
+        "READ_CONTROL": true
+      }
+    },
+    "restricted": {
+      "roleAbsent": {
+        "ENUMERATE": false,
+        "GLOBALATOMS": false,
+        "READATTRIBUTES": false,
+        "READ_CONTROL": false
+      },
+      "roleGranted": {
+        "ENUMERATE": true,
+        "GLOBALATOMS": true,
+        "READATTRIBUTES": true,
+        "READ_CONTROL": true
+      }
+    }
+  },
+  "brokerSignalFailed": false,
+  "brokerSignalWinError": null,
+  "brokerTerminal": {
+    "exitCode": 0,
+    "inconsistentSignaled": 0,
+    "noticeError": null,
+    "statusErrors": {},
+    "timeouts": 0,
+    "waitErrors": {}
+  },
+  "childAttestation": [
+    {
+      "profile": "control",
+      "proof": {
+        "activeInputDesktop": false,
+        "exitCode": 37,
+        "inheritedHandleCount": 3,
+        "interpreterVerified": true,
+        "mismatchesRejected": [
+          "desktop",
+          "nonce",
+          "pid",
+          "session",
+          "station"
+        ],
+        "nativeLibraries": {
+          "gdi32.dll": 0,
+          "ole32.dll": 0
+        },
+        "restrictedListVerified": true,
+        "stderrBytes": 0,
+        "stderrRelevant": [],
+        "userObjectsVerified": true
+      },
+      "station": "roleGranted"
+    },
+    {
+      "profile": "control",
+      "proof": {
+        "activeInputDesktop": false,
+        "exitCode": 37,
+        "inheritedHandleCount": 3,
+        "interpreterVerified": true,
+        "mismatchesRejected": [
+          "desktop",
+          "nonce",
+          "pid",
+          "session",
+          "station"
+        ],
+        "nativeLibraries": {
+          "gdi32.dll": 0,
+          "ole32.dll": 0
+        },
+        "restrictedListVerified": true,
+        "stderrBytes": 0,
+        "stderrRelevant": [],
+        "userObjectsVerified": true
+      },
+      "station": "roleAbsent"
+    },
+    {
+      "profile": "restricted",
+      "proof": {
+        "activeInputDesktop": false,
+        "exitCode": 37,
+        "inheritedHandleCount": 3,
+        "interpreterVerified": true,
+        "mismatchesRejected": [
+          "desktop",
+          "nonce",
+          "pid",
+          "session",
+          "station"
+        ],
+        "nativeLibraries": {
+          "gdi32.dll": 0,
+          "ole32.dll": 0
+        },
+        "restrictedListVerified": true,
+        "stderrBytes": 0,
+        "stderrRelevant": [],
+        "userObjectsVerified": true
+      },
+      "station": "roleGranted"
+    },
+    {
+      "profile": "restricted",
+      "proof": {
+        "exitCode": 1,
+        "inheritedHandleCount": 3,
+        "interpreterVerified": true,
+        "restrictedListVerified": true,
+        "stderrBytes": 396,
+        "stderrRelevant": [
+          "ImportError: DLL load failed while importing _ctypes: Routine di inizializzazione della libreria di collegamento dinamico (DLL) non riuscita."
+        ],
+        "userObjectsVerified": false
+      },
+      "station": "roleAbsent"
+    }
+  ],
+  "fixtureStationsRetired": 2,
+  "installedDirectoryAccess": {
+    "accessDeniedCodes": [
+      "addFile",
+      "addDirectory",
+      "delete"
+    ],
+    "checked": 58,
+    "expectedWin32": 5
+  },
+  "nativeExecutions": 0,
+  "productionQualified": false,
+  "protocolSha256": "d4a87e72e49219a48adc5789620e67e6a88a4b090278457d64b737ef261d6e8b",
+  "records": [
+    {
+      "exitCode": 37,
+      "profile": "control",
+      "station": "roleGranted",
+      "target": "win32u.dll"
+    },
+    {
+      "exitCode": 37,
+      "profile": "control",
+      "station": "roleGranted",
+      "target": "gdi32.dll"
+    },
+    {
+      "exitCode": 37,
+      "profile": "control",
+      "station": "roleGranted",
+      "target": "user32.dll"
+    },
+    {
+      "exitCode": 37,
+      "profile": "control",
+      "station": "roleGranted",
+      "target": "ole32.dll"
+    },
+    {
+      "exitCode": 37,
+      "profile": "control",
+      "station": "roleAbsent",
+      "target": "win32u.dll"
+    },
+    {
+      "exitCode": 37,
+      "profile": "control",
+      "station": "roleAbsent",
+      "target": "gdi32.dll"
+    },
+    {
+      "exitCode": 37,
+      "profile": "control",
+      "station": "roleAbsent",
+      "target": "user32.dll"
+    },
+    {
+      "exitCode": 37,
+      "profile": "control",
+      "station": "roleAbsent",
+      "target": "ole32.dll"
+    },
+    {
+      "exitCode": 37,
+      "profile": "restricted",
+      "station": "roleGranted",
+      "target": "win32u.dll"
+    },
+    {
+      "exitCode": 37,
+      "profile": "restricted",
+      "station": "roleGranted",
+      "target": "gdi32.dll"
+    },
+    {
+      "exitCode": 37,
+      "profile": "restricted",
+      "station": "roleGranted",
+      "target": "user32.dll"
+    },
+    {
+      "exitCode": 37,
+      "profile": "restricted",
+      "station": "roleGranted",
+      "target": "ole32.dll"
+    },
+    {
+      "exitCode": 37,
+      "profile": "restricted",
+      "station": "roleAbsent",
+      "target": "win32u.dll"
+    },
+    {
+      "exitCode": 66650,
+      "profile": "restricted",
+      "station": "roleAbsent",
+      "target": "gdi32.dll"
+    },
+    {
+      "exitCode": 66650,
+      "profile": "restricted",
+      "station": "roleAbsent",
+      "target": "user32.dll"
+    },
+    {
+      "exitCode": 66650,
+      "profile": "restricted",
+      "station": "roleAbsent",
+      "target": "ole32.dll"
+    }
+  ],
+  "restrictedSameChildStationAndLibrariesPassed": true,
+  "retainedRuntimeReadbackMatched": true,
+  "schema": "BKL046_R18_PRIVATE_STATION_RETAINED_RUNTIME_V5",
+  "signatures": 0,
+  "synchronousCreationRefusal": null
+}
