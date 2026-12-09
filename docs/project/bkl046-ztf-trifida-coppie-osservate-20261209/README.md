@@ -1,0 +1,7 @@
+# BKL-046 · Coppia catalogata nelle quattro pose ZTF della Trifida
+
+I piani sono selezionati dai cataloghi Gaia e Pan-STARRS1 senza usare i pixel ZTF. Il criterio stretto con due controparti Gaia e PS1 non produce coppie nell'intervallo fissato di separazione e di flusso. Il criterio PS1 trova una coppia risolta a 3,58″ con rapporto di flusso r di 0,268. La primaria ha una controparte Gaia univoca. La compagna non ha una controparte Gaia entro la soglia adottata. La coppia è un controllo osservativo di sovrapposizione apparente e la sua associazione fisica resta ignota.
+
+Il test applica il cercatore di compagne alla stessa stella nelle quattro pose ZTF. La ricerca riceve la posizione catalogata della primaria e il modello dei settori opposti. La posizione della compagna PS1 è usata soltanto per misurare l'errore di localizzazione. Separatamente, un fit forzato alle due posizioni dà rapporti di flusso tra circa 0,23 e 0,33. La ricerca supera la soglia e localizza la compagna entro 0,75 pixel in tre pose. Nella posa del 21 giugno, la posizione migliore è entro tolleranza ma il punteggio resta sotto soglia.
+
+Tutte e quattro le pose e i quattro piani di riproduzione restano nel dossier. L'esito riguarda una sola coppia, osservata in più notti, e non stima la completezza del rilevamento a campo intero. Nessuna iniezione, esecuzione PixInsight o chiusura scientifica in questo controllo.
