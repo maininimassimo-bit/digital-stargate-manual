@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_ZTF_M20_ROBUST_DIFFERENTIAL_SKY_V1",
+  "jointEngineSha256": "6d96ba570060b27439f4fe5df7d8a516c8306516f763de5fc336d789eb824483",
+  "jointReceiptSha256": "2d77ab848dd586d14c549d65344980170ff2e94d8b8420985360a194e72e5db9",
+  "support": "Preserve all 154 cells, 4 visits, 6 pair differences, and sectors from joint model. Fit the same zero-sum affine planes with least squares or Huber loss at thresholds 1, 1.5 and 2 times the training scale.",
+  "scale": "Pooled scaled MAD from OLS fit residuals computed only on training sectors for each fit, with the same scale held fixed throughout that fit. Recompute from training data for each distinct injected input. Use IRLS with explicit convergence and rank checks. No fit or hyperparameter selection on held sectors.",
+  "injections": "Replicate previous 4 DN central and offset shapes, once in each possible single visit in turn and once common to all. Check per-visit flux and its redistribution, and retain mean conservation. Reproduce earlier least-squares arms.",
+  "acceptance": "A candidate requires observing no more than 10 percent P90 degradation versus joint OLS in each of 24 held comparisons, at least 90 percent flux retained in the injecting visit in all eight single-visit combinations, and absolute spurious contribution no greater than 5 percent in any other visit. Common-sky and zero-sum invariants must agree to 1e-9 DN-cell. This synthetic control does not validate absolute sky or astrophysical calibration."
+}
