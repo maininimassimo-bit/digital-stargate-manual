@@ -1,0 +1,45 @@
+{
+  "schema": "BKL046_ACS_NGC288_TRANSITION_KNOWN_SOURCE_INJECTION_V1",
+  "recompositionEngine": "cd3608a159df8cf05406046437c0a801735b81c3100c1688e92a3d024acf7e0d",
+  "recompositionReport": "78b0a936b763c50310691b87969073b4173834d79c95ebb73fe15f66158c89e0",
+  "detectorCode": "511453753c1e567a5189c8d7bf64cefce9709baa555f452df455f350ea304053",
+  "detectorReport": "02247dd9351bb37becff43b5ab5277ae438cba96bd23f98b1dcfe39205e864e4",
+  "detectorProtocol": "a23cc3bb4ae8aaf35f5e156aa2cb0e8057c74890be53f7012e57afed6ed3b4d6",
+  "thresholdInRobustScales": 5,
+  "contrastLevels": [
+    4,
+    8,
+    16
+  ],
+  "templateFwhmPx": 2.2,
+  "phases": [
+    [
+      0.25,
+      0.25
+    ],
+    [
+      -0.25,
+      0.25
+    ],
+    [
+      -0.25,
+      -0.25
+    ],
+    [
+      0.25,
+      -0.25
+    ]
+  ],
+  "locationBands": {
+    "transition": [
+      1,
+      3
+    ],
+    "exterior": [
+      4,
+      7
+    ]
+  },
+  "locationSectors": 8,
+  "method": "Choose one location per eight angular sectors and distance band using only the common valid-pixel mask and trail geometry, before inspecting pixel values. Center near the middle distance of its band, then nearest the middle angle, then row-major tie-break. Inject the same analytic 2.2 px FWHM Gaussian into each already recomposed and reference image, one at a time, with fixed phase and central neighbor-contrast amplitude. Use strict eight-neighbor maxima and the frozen outer-ring robust scale; record a recovery within one pixel of the injected fractional position. Flag baseline conflicts across all methods and report clean paired results. This measures a controlled detection response after recomposition, not source recovery through the original clipping or pipeline."
+}
