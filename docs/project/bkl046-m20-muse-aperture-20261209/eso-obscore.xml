@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?><VOTABLE version="1.3" xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3">
+<RESOURCE type="results">
+<INFO name="QUERY_STATUS" value="OK"/>
+<INFO name="QUERY" value="SELECT obs_publisher_did, target_name, instrument_name, s_ra, s_dec, s_region, em_min, em_max, em_res_power, calib_level, t_min, t_max, access_estsize, access_url
+FROM ivoa.ObsCore
+WHERE instrument_name=&apos;MUSE&apos; AND dataproduct_type=&apos;cube&apos;
+AND em_min &lt;= 6.5628E-7 AND em_max &gt;= 6.58345E-7
+AND 1=INTERSECTS(s_region,CIRCLE(&apos;ICRS&apos;,270.675,-22.9716666667,0.177))
+ORDER BY s_ra,s_dec,obs_publisher_did"/>
+<TABLE>
+<FIELD arraysize="*" datatype="char" name="obs_publisher_did" ucd="meta.ref.ivoid" utype="obscore:Curation.publisherDID">
+<DESCRIPTION>IVOA dataset identifier for the published data set. It must be unique within the namespace controlled by the publisher.</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="target_name" ucd="meta.id;src" utype="obscore:Target.name">
+<DESCRIPTION>The target name as assigned by the Principal Investigator; ref. Ref. OBJECT keyword in ESO SDP standard. For spectroscopic public surveys, the value shall be set to the survey source identifier, which shall be unique within the survey</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="instrument_name" ucd="meta.id;instr" utype="obscore:Provenance.ObsConfig.Instrument.name">
+<DESCRIPTION>Name of the instrument(s) utilised to gather the data; if the data set combines multiple instruments, usually the value MULTI is assigned.</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="s_ra" ucd="pos.eq.ra" unit="deg" utype="obscore:Char.SpatialAxis.Coverage.Location.Coord.Position2D.Value2.C1">
+<DESCRIPTION>Equatorial coordinate: Right Ascension (FK5/J2000); Image/tile/cube centre, barycentre of image arrays in MEF format ; spectroscopic target position; centre of the survey field in case of catalogues. Ref. RA keyword in ESO SDP standard.</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="s_dec" ucd="pos.eq.dec" unit="deg" utype="obscore:Char.SpatialAxis.Coverage.Location.Coord.Position2D.Value2.C2">
+<DESCRIPTION>Equatorial coordinate: Declination (FK5/J2000); Image/tile/cube centre, barycentre of image arrays in MEF format ; spectroscopic target position; centre of the survey field in case of catalogues. Ref. DEC keyword in ESO SDP standard.</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="s_region" ucd="pos.outline;obs.field" utype="obscore:Char.SpatialAxis.Coverage.Support.Area" xtype="adql:REGION">
+<DESCRIPTION>The spatial footprint of the data set. For an ESO spectrum, the returned footprint is the position (s_ra,s_dec).</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="em_min" ucd="em.wl;stat.min" unit="m" utype="obscore:Char.SpectralAxis.Coverage.Bounds.Limits.LoLimit">
+<DESCRIPTION>Minimum specrtal value observed, expressed in vacuum wavelength in meters; ref. WAVELMIN keyword in ESO SDP standard.</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="em_max" ucd="em.wl;stat.max" unit="m" utype="obscore:Char.SpectralAxis.Coverage.Bounds.Limits.HiLimit">
+<DESCRIPTION>Maximum spectral value observed, expressed in vacuum wavelength in meters; ref. WAVELMAX keyword in ESO SDP standard.</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="em_res_power" ucd="spect.resolution" utype="obscore:Char.SpectralAxis.Resolution.ResolPower.refVal">
+<DESCRIPTION>The characteristic spectral resolving power (lambda/delta(lambda)) of the data set. Ref. SPECRES keyword in ESO SDP standard, computed from em_min and em_max when SPECRES not provided := central lambda / delta(lambda) = 0.5*(wavelmin+wavelmax) / (wavelmax-wavelmin)</DESCRIPTION>
+</FIELD>
+<FIELD datatype="int" name="calib_level" ucd="meta.code;obs.calib" utype="obscore:ObsDataset.calibLevel">
+<DESCRIPTION>Calibration level: 0-instrument (raw) data in non-standard format, 1-instrumental (raw) data in standard format, 2-science ready data with instrument signature removed, 3-more highly processed data. Ref. PRODLVL keyword in ESO SDP standard if present, otherwise: set to 3 when dataproduct_type contains token deep or tile, set to 4 for catalogs.</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="t_min" ucd="time.start;obs.exposure" unit="d" utype="obscore:Char.TimeAxis.Coverage.Bounds.Limits.StartTime">
+<DESCRIPTION>Start time in MJD; ref MJD-OBS keyword in ESO SDP standard.</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="t_max" ucd="time.end;obs.exposure" unit="d" utype="obscore:Char.TimeAxis.Coverage.Bounds.Limits.StopTime">
+<DESCRIPTION>Stop time in MJD; ref. MJD-END keyword in ESO SDP standard.</DESCRIPTION>
+</FIELD>
+<FIELD datatype="long" name="access_estsize" ucd="phys.size;meta.file" unit="kbyte" utype="obscore:Access.size">
+<DESCRIPTION>Estimated size of the downloaded file in KBytes.</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="access_url" ucd="meta.ref.url" utype="obscore:Access.reference">
+<DESCRIPTION>A URL that points to the DataLink (VO Standard) service that is used to download the dataset, associated files, their provenance or derived products, etc.</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+  <TR>
+    <TD>ivo://eso.org/ID?ADP.2016-07-15T13:22:09.534</TD>
+    <TD>M20</TD>
+    <TD>MUSE</TD>
+    <TD>270.589324</TD>
+    <TD>-23.124442</TD>
+    <TD>POLYGON J2000 270.695283 -23.133444 270.483294 -23.133315 270.483321 -23.115315 270.695282 -23.115444</TD>
+    <TD>4.74959E-7</TD>
+    <TD>9.34959E-7</TD>
+    <TD>3026.5095</TD>
+    <TD>2</TD>
+    <TD>56894.18203822</TD>
+    <TD>56894.22035924</TD>
+    <TD>33480037</TD>
+    <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2016-07-15T13:22:09.534</TD>
+  </TR>
+  <TR>
+    <TD>ivo://eso.org/ID?ADP.2016-07-15T13:22:09.506</TD>
+    <TD>M20</TD>
+    <TD>MUSE</TD>
+    <TD>270.589947</TD>
+    <TD>-23.108119</TD>
+    <TD>POLYGON J2000 270.695832 -23.117065 270.48399 -23.116937 270.484017 -23.099048 270.695831 -23.099177</TD>
+    <TD>4.74958E-7</TD>
+    <TD>9.34958E-7</TD>
+    <TD>3026.5088</TD>
+    <TD>2</TD>
+    <TD>56894.1373465</TD>
+    <TD>56894.17569004</TD>
+    <TD>33254406</TD>
+    <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2016-07-15T13:22:09.506</TD>
+  </TR>
+  <TR>
+    <TD>ivo://eso.org/ID?ADP.2016-07-19T06:16:41.288</TD>
+    <TD>M20</TD>
+    <TD>MUSE</TD>
+    <TD>270.590438</TD>
+    <TD>-22.946843</TD>
+    <TD>POLYGON J2000 270.696107 -22.955788 270.484699 -22.955661 270.484726 -22.937772 270.696106 -22.9379</TD>
+    <TD>4.74959E-7</TD>
+    <TD>9.34959E-7</TD>
+    <TD>3026.5132</TD>
+    <TD>2</TD>
+    <TD>56891.05426242</TD>
+    <TD>56891.09553086</TD>
+    <TD>33225969</TD>
+    <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2016-07-19T06:16:41.288</TD>
+  </TR>
+  <TR>
+    <TD>ivo://eso.org/ID?ADP.2023-09-26T12:29:44.267</TD>
+    <TD>M 20</TD>
+    <TD>MUSE</TD>
+    <TD>270.590806</TD>
+    <TD>-23.020205</TD>
+    <TD>POLYGON J2000 270.600465 -23.028928 270.581087 -23.028928 270.581088 -23.011428 270.600464 -23.011428</TD>
+    <TD>4.69955E-7</TD>
+    <TD>9.349550000000001E-7</TD>
+    <TD>3013.89990234375</TD>
+    <TD>2</TD>
+    <TD>60196.99671425</TD>
+    <TD>60197.03233265</TD>
+    <TD>3010155</TD>
+    <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2023-09-26T12:29:44.267</TD>
+  </TR>
+  <TR>
+    <TD>ivo://eso.org/ID?ADP.2023-09-22T13:12:01.074</TD>
+    <TD>M 20</TD>
+    <TD>MUSE</TD>
+    <TD>270.590896</TD>
+    <TD>-23.035661</TD>
+    <TD>POLYGON J2000 270.600556 -23.044383 270.581177 -23.044383 270.581178 -23.026883 270.600555 -23.026883</TD>
+    <TD>4.69955E-7</TD>
+    <TD>9.349550000000001E-7</TD>
+    <TD>3013.903564453125</TD>
+    <TD>2</TD>
+    <TD>60194.03467498</TD>
+    <TD>60194.06994993</TD>
+    <TD>3010152</TD>
+    <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2023-09-22T13:12:01.074</TD>
+  </TR>
+  <TR>
+    <TD>ivo://eso.org/ID?ADP.2023-09-26T13:36:50.297</TD>
+    <TD>M 20</TD>
+    <TD>MUSE</TD>
+    <TD>270.60747</TD>
+    <TD>-23.004733</TD>
+    <TD>POLYGON J2000 270.617158 -23.013455 270.597722 -23.013456 270.597723 -22.995956 270.617157 -22.995956</TD>
+    <TD>4.69954E-7</TD>
+    <TD>9.349539999999999E-7</TD>
+    <TD>3013.898193359375</TD>
+    <TD>2</TD>
+    <TD>60200.04443085</TD>
+    <TD>60200.07967608</TD>
+    <TD>3019527</TD>
+    <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2023-09-26T13:36:50.297</TD>
+  </TR>
+  <TR>
+    <TD>ivo://eso.org/ID?ADP.2023-09-22T13:53:35.102</TD>
+    <TD>M 20</TD>
+    <TD>MUSE</TD>
+    <TD>270.6075</TD>
+    <TD>-23.020192</TD>
+    <TD>POLYGON J2000 270.617249 -23.028915 270.597691 -23.028915 270.597692 -23.011415 270.617248 -23.011415</TD>
+    <TD>4.69955E-7</TD>
+    <TD>9.349550000000001E-7</TD>
+    <TD>3013.902587890625</TD>
+    <TD>2</TD>
+    <TD>60196.10067583</TD>
+    <TD>60196.1358737</TD>
+    <TD>3038284</TD>
+    <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2023-09-22T13:53:35.102</TD>
+  </TR>
+  <TR>
+    <TD>ivo://eso.org/ID?ADP.2023-09-26T13:48:40.178</TD>
+    <TD>M 20</TD>
+    <TD>MUSE</TD>
+    <TD>270.607501</TD>
+    <TD>-23.004906</TD>
+    <TD>POLYGON J2000 270.61728 -23.013656 270.597663 -23.013656 270.597664 -22.9961 270.617279 -22.9961</TD>
+    <TD>4.69954E-7</TD>
+    <TD>9.349539999999999E-7</TD>
+    <TD>3013.8984375</TD>
+    <TD>2</TD>
+    <TD>60201.09007175</TD>
+    <TD>60201.1387524</TD>
+    <TD>3057338</TD>
+    <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2023-09-26T13:48:40.178</TD>
+  </TR>
+  <TR>
+    <TD>ivo://eso.org/ID?ADP.2023-09-21T14:45:08.284</TD>
+    <TD>M 20</TD>
+    <TD>MUSE</TD>
+    <TD>270.607681</TD>
+    <TD>-23.035445</TD>
+    <TD>POLYGON J2000 270.617341 -23.044168 270.597961 -23.044168 270.597963 -23.026668 270.61734 -23.026668</TD>
+    <TD>4.69956E-7</TD>
+    <TD>9.34956E-7</TD>
+    <TD>3013.9067</TD>
+    <TD>2</TD>
+    <TD>60191.01096686</TD>
+    <TD>60191.04619307</TD>
+    <TD>3010150</TD>
+    <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2023-09-21T14:45:08.284</TD>
+  </TR>
+  <TR>
+    <TD>ivo://eso.org/ID?ADP.2016-07-22T15:57:54.814</TD>
+    <TD>HH399</TD>
+    <TD>MUSE</TD>
+    <TD>270.622022</TD>
+    <TD>-23.056908</TD>
+    <TD>POLYGON J2000 270.631593 -23.065686 270.612391 -23.065686 270.612392 -23.048075 270.631591 -23.048075</TD>
+    <TD>4.7499900000000003E-7</TD>
+    <TD>9.34999E-7</TD>
+    <TD>3026.7119</TD>
+    <TD>2</TD>
+    <TD>56831.26430394</TD>
+    <TD>56831.28179867</TD>
+    <TD>2968652</TD>
+    <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2016-07-22T15:57:54.814</TD>
+  </TR>
+  <TR>
+    <TD>ivo://eso.org/ID?ADP.2023-09-26T12:29:44.287</TD>
+    <TD>M 20</TD>
+    <TD>MUSE</TD>
+    <TD>270.624133</TD>
+    <TD>-23.004643</TD>
+    <TD>POLYGON J2000 270.633851 -23.013366 270.614355 -23.013366 270.614356 -22.995866 270.63385 -22.995866</TD>
+    <TD>4.69955E-7</TD>
+    <TD>9.349550000000001E-7</TD>
+    <TD>3013.9013671875</TD>
+    <TD>2</TD>
+    <TD>60197.081062</TD>
+    <TD>60197.11622604</TD>
+    <TD>3028907</TD>
+    <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2023-09-26T12:29:44.287</TD>
+  </TR>
+  <TR>
+    <TD>ivo://eso.org/ID?ADP.2023-09-22T13:12:01.094</TD>
+    <TD>M 20</TD>
+    <TD>MUSE</TD>
+    <TD>270.624193</TD>
+    <TD>-23.020097</TD>
+    <TD>POLYGON J2000 270.633943 -23.028819 270.614384 -23.028819 270.61438499999997 -23.011319 270.633941 -23.011319</TD>
+    <TD>4.69956E-7</TD>
+    <TD>9.34956E-7</TD>
+    <TD>3013.905029296875</TD>
+    <TD>2</TD>
+    <TD>60194.11742974</TD>
+    <TD>60194.15273308</TD>
+    <TD>3038284</TD>
+    <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2023-09-22T13:12:01.094</TD>
+  </TR>
+  <TR>
+    <TD>ivo://eso.org/ID?ADP.2023-09-26T13:48:40.168</TD>
+    <TD>M 20</TD>
+    <TD>MUSE</TD>
+    <TD>270.635333</TD>
+    <TD>-22.989499</TD>
+    <TD>POLYGON J2000 270.64502 -22.998221 270.625587 -22.998222 270.625588 -22.980722 270.645019 -22.980722</TD>
+    <TD>4.69954E-7</TD>
+    <TD>9.349539999999999E-7</TD>
+    <TD>3013.897705078125</TD>
+    <TD>2</TD>
+    <TD>60201.04801263</TD>
+    <TD>60201.08377415</TD>
+    <TD>3019533</TD>
+    <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2023-09-26T13:48:40.168</TD>
+  </TR>
+  <TR>
+    <TD>ivo://eso.org/ID?ADP.2023-09-26T12:29:44.277</TD>
+    <TD>M 20</TD>
+    <TD>MUSE</TD>
+    <TD>270.640825</TD>
+    <TD>-23.004542</TD>
+    <TD>POLYGON J2000 270.650483 -23.013265 270.631108 -23.013265 270.631109 -22.995765 270.650482 -22.995765</TD>
+    <TD>4.69955E-7</TD>
+    <TD>9.349550000000001E-7</TD>
+    <TD>3013.900634765625</TD>
+    <TD>2</TD>
+    <TD>60197.03913092</TD>
+    <TD>60197.07444936</TD>
+    <TD>3010150</TD>
+    <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2023-09-26T12:29:44.277</TD>
+  </TR>
+  <TR>
+    <TD>ivo://eso.org/ID?ADP.2023-09-22T13:12:01.084</TD>
+    <TD>M 20</TD>
+    <TD>MUSE</TD>
+    <TD>270.640885</TD>
+    <TD>-23.019982</TD>
+    <TD>POLYGON J2000 270.650575 -23.028705 270.63113699999997 -23.028705 270.631138 -23.011205 270.650573 -23.011205</TD>
+    <TD>4.69955E-7</TD>
+    <TD>9.349550000000001E-7</TD>
+    <TD>3013.904296875</TD>
+    <TD>2</TD>
+    <TD>60194.07604098</TD>
+    <TD>60194.11137222</TD>
+    <TD>3019530</TD>
+    <TD>https://archive.eso.org/datalink/links?ID=ivo://eso.org/ID?ADP.2023-09-22T13:12:01.084</TD>
+  </TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>
