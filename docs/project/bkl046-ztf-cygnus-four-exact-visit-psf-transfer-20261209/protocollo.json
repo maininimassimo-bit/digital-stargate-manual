@@ -1,0 +1,19 @@
+{
+  "schema": "BKL046_ZTF_CYGNUS_FOUR_EXACT_VISIT_PSF_ZERO_TRANSFER_V1",
+  "fitSource": "affdfa4d1d6ecf58ad7d47a1dca0d0c5c8d47230508045ccb44a5e7d023bdf17",
+  "priorPlan": "fed21d30e532d91ab9607b626fdcdd5290c2bcb034ac63685eabf5d611404643",
+  "priorReceipt": "897b911783cddd4673f2efec824d15a98322ccaabdb63109230a692452eb5d0d",
+  "newPsfReceipt": "3c0a4c5e7f0ab1c38c99a7850eca61a392102e0a328187586cf005848ed01ca2",
+  "newPsfSha256": "820b3bacdd0640a4d682aba130d85a10f21829e81d9067d1bfc7201df6998bf4",
+  "testedVisits": [
+    "20180701398715",
+    "20180715425949",
+    "20180730366562",
+    "20180814427847"
+  ],
+  "method": "Use the frozen four visits, the same 21 eligible pairs, PS1 sources, original science and mask, pair fitter, three widths, spatial splits, and original 20-star minimum training. Verify the July 15 and August 14 exact archived central PSFs. Keep the nominal zero local. Estimate a target visit width-dependent differential correction from the three other visits by taking the median per training star across donors, then the median across those isolated stars. Report separate pair and held-star endpoints, and preserve signed residuals. The four-visit in-field comparison supplies one protocol result, not a cross-field or absolute flux validation.",
+  "threeVisitFitCodeSha256": "611913fcb025672e3d315d910e912dcac9e4b2724b4dba0168967f9d55d09224",
+  "fourthPsfSha256": "9669e1d46bb5d0014847a83f2ea7717a32c5809e15d7de5924e2520e8798783f",
+  "fourthSource": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2018/0715/425949/ztf_20180715425949_000768_zr_c02_o_q4_sciimgdaopsfcent.fits?gzip=false",
+  "fourthLogSha256": "82c95dcefcbf25d19c79a04372e96e664c60fdfd49aa3d132efd5e22b7a96695"
+}
