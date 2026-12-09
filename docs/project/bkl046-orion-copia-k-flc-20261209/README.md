@@ -1,0 +1,5 @@
+# BKL-046 · Seconda copia fisica dei FITS di Orione
+
+I dodici FLC originali delle visite 02, 04 e 06 sono riletti per dimensione e SHA-256 sia su H:, sia sul volume K: fisico tramite la condivisione Work. La destinazione è la nuova sottocartella dedicata BKL046-archivi-scientifici. I due gruppi conservano gli stessi nomi, manifesti e byte dei dossier di acquisizione. Il trasferimento riguarda soltanto file grezzi archivistici. Nessun checkout è stato toccato.
+
+La replica del confronto a tre visite dalla nuova copia restituisce lo stesso SHA-256 del calcolo da H:. Questo documento aggiorna la disponibilità delle fonti rispetto alla v443. La copertura e la conclusione scientifica sono quelle della prova originale. PixInsight è rimasto chiuso. I FITS completi si trovano sui due archivi fisici. [Confronto a tre visite](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/6695ad30f20c4c79078a2d9354533f8f7720854a) · [Misura della capacità su K fisico](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/9a90d809aac01ac9cddbc13283bafb19cd6a522c)
