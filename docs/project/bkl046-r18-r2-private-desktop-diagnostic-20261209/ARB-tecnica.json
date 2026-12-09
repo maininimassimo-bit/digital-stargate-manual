@@ -1,0 +1,24 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "ARB",
+  "reviewer": "arb_api_probe_r17",
+  "decision": "APPROVED_TECHNICAL",
+  "scope": "Private desktop diagnostic only",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "files": {
+    "diagnostica-desktop.py": "8404D9DBB4CA5D60465378C5786D5D0A20B5EC8EC37CA3328D93E995ED1FD2E6",
+    "riscontro.json": "29BF226C8664275A7855CFFA6867D9ADB4FB77AFC60B18ACB463CFC90FB5288E"
+  },
+  "findings": [
+    "Control exit 37",
+    "Restricted role exit 0xC0000142",
+    "Exclusive station creation returned Win32 5 and 183"
+  ],
+  "limitations": [
+    "No new noninteractive station exercised",
+    "No DLL or exact resource identified",
+    "No production or SCM qualification"
+  ]
+}
