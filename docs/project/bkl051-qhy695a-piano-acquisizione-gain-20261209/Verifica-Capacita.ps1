@@ -25,14 +25,18 @@ public static class DsgAcquisitionCapacity20261209 {
 '@
 }
 function Get-Capacity([string] $Root) {
+    if ($Root -notmatch '^(?:[A-Za-z]:\\|\\\\[^\\]+\\[^\\]+(?:\\[^\\]+)*\\)$') {
+        throw ('Percorso di calcolo disco non assoluto o con separatori mancanti: ' + $Root)
+    }
     [ulong] $avail = 0
     [ulong] $total = 0
     [ulong] $free = 0
     $ok = [DsgAcquisitionCapacity20261209]::GetDiskFreeSpaceEx($Root, [ref]$avail, [ref]$total, [ref]$free)
+    $failure = [Runtime.InteropServices.Marshal]::GetLastWin32Error()
     if (!$ok) {
         return [ordered]@{
             accessible = $false
-            win32 = [Runtime.InteropServices.Marshal]::GetLastWin32Error()
+            win32 = $failure
         }
     }
     [ordered]@{
@@ -56,10 +60,10 @@ $record = [ordered]@{
     frameBytesEstimated = $capture
     bytesIncludingPilotReserve = $reservation
     storage = [ordered]@{
-        HPhysicalViaU = Get-Capacity 'U:'
-        KPhysicalWorkShare = Get-Capacity '\172.30.246.1DSG-K-Work$'
-        KPhysicalKnownWorkDirectory = Get-Capacity '\172.30.246.1DSG-K-Work$camera-workbook-provenance-20261023-r1'
-        OGuest = Get-Capacity 'O:'
+        HPhysicalViaU = Get-Capacity 'U:\'
+        KPhysicalWorkShare = Get-Capacity '\\172.30.246.1\DSG-K-Work$\'
+        KPhysicalKnownWorkDirectory = Get-Capacity '\\172.30.246.1\DSG-K-Work$\camera-workbook-provenance-20261023-r1\'
+        OGuest = Get-Capacity 'O:\'
     }
     acquisitionStarted = $false
     pixInsightStarted = $false
