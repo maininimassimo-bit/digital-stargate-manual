@@ -1,0 +1,7 @@
+# BKL-046 | Controlli isolati e seconda terna NGC 663
+
+Sono verificati dieci FITS su dodici per le quattro esposizioni congelate. Restano da recuperare l'immagine scientifica dell'8 settembre e la maschera del 23 settembre. Per il 1º e il 16 settembre sono disponibili immagine, maschera e PSF. Le griglie scientifiche e delle maschere coincidono per traslazione intera. I controlli dei timbri lasciano 68 coppie comuni, di cui sei a 2–3″. Le FWHM delle PSF dell'8 e del 23 settembre coincidono esattamente con i log originali a 2,044 e 2,5671 pixel. Restano da rileggere i log del 1º e del 16 settembre.
+
+La calibrazione nominale dispone di 1.715 stelle isolate selezionate dal catalogo PS1, con separazione minima di 15″ dai membri delle coppie bersaglio e un margine geometrico verificato nelle quattro esposizioni. Le divisioni per ascensione retta e declinazione assegnano alternativamente 857 o 858 stelle alla stima e le altre alla verifica. I conteggi derivano dalla selezione geometrica e di catalogo, prima della verifica del supporto sui pixel. Le divisioni conservano le soglie del protocollo e precedono la misura dei flussi.
+
+Restano aperti il confronto fotometrico a quattro visite e la conferma nativa. L'archivio incrementale comprende i nuovi FITS e i dati per riprodurre le divisioni. [Coorte congelata](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/96df8121affe0994e796f4183b865bb3a10e7344) · [Primo controllo dei timbri](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/b9f8f45a19551bdf1bf3184bab6974c5c29e6658)

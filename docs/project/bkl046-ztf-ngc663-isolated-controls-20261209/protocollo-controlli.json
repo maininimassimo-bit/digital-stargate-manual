@@ -1,0 +1,19 @@
+{
+  "schema": "BKL046_ZTF_NGC663_NOMINAL_ISOLATED_ZERO_PROTOCOL_V1",
+  "cohortSha256": "216ad6fd995d7a315a8c1f1bd44c840bf2c9f66b9fccbcf916d92f7bbd07ecc9",
+  "pairGeometryEngineSha256": "5992d54971f3c06d1266491dcdee4f1e7e47b017a82566ebbc834e6b9ed396ec",
+  "candidateRadiusArcsec": 1260,
+  "guardWidthArcsec": 32,
+  "magnitudeLimits": [
+    15,
+    19.5
+  ],
+  "maximumRMagError": 0.05,
+  "minimumRDetections": 4,
+  "maxPsfKronDifference": 0.2,
+  "isolationArcsec": 10,
+  "pairMemberDistanceArcsec": 15,
+  "minimumControlsPerTrainingFold": 20,
+  "rule": "Use PS1 r point sources without another returned catalog source within 10 arcsec, at least 15 arcsec away from every member of the frozen target pairs. Require each control's guard square inside every one of the four selected quadrants. For each axis rank by coordinate then PS1 object ID, split by median rank and cross each half as training and held. At measurement, require the same supported control set across the four visits and >=20 each training fold. Fit the median PS1-minus-instrumental nominal scalar per visit and training fold. Do not select or refit the external width corrections using the target.",
+  "nativeExecutions": 0
+}
