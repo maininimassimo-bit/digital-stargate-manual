@@ -1,0 +1,7 @@
+# BKL-046 MARS · Fascicolo di revisione del differenziale Orion
+
+Il fascicolo riunisce il piano, la libreria PJSR, i moduli del padre Windows e i riferimenti di analisi per l'operazione candidata `BKL046_MARS_DECAM_ORION_DIFFERENTIAL_001`. Per ciascuno dei 14 file il riscontro fissa commit, percorso, dimensione, oggetto Git e SHA-256. I byte sono stati riletti direttamente su GitHub e confrontati con le copie locali e con il contenuto dello ZIP.
+
+Il soggetto distingue la replica integrata su DSG-Shared dalla prova nativa. La replica ha pubblicato tre risposte e trattenuto dodici artefatti fino all'uscita del processo Qt, con ammissione simulata. Per la revisione di produzione restano il launcher effettivo, il mandato sui byte distribuiti, la generazione R4 qualificata e la verifica indipendente ARB e RQ. L'ammissione reale, la scala SPFC comune, la compatibilità delle unità dei modelli e l'esito scientifico richiedono riscontri separati.
+
+Il limite cumulativo di prodotti e risposte è 506.757.120 byte. Copiando anche i tre FITS sul disco di lavoro il budget parziale sale a 607.309.440 byte. Durante la verifica O: aveva 591.134.720 byte disponibili. Prima del lancio resta da confermare l'accesso ai FITS sul K: fisico dal contesto PixInsight e da qualificare la capacità per temporanei e log. [Custodia dei FITS](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/b547d61c7684e570584aa798d17af318ff608a9c)
