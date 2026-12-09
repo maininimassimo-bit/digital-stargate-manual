@@ -1,0 +1,7 @@
+# BKL‑046 · Provenienza del mosaico ACS/WFC F660N sul campo N11B
+
+L'header FITS primario del mosaico HLA 0037140 identifica otto immagini di ingresso in `D001DATA`–`D008DATA`. Sono i due chip SCI di ciascuna delle quattro esposizioni FLC. Gli identificativi coincidono esattamente con quelli del test precedente, per entrambe le durate (348 e 465 s) e per entrambe le visite (01 e 02). Il mosaico aggiunge zero esposizioni indipendenti al test del fondo diffuso.
+
+Il server ha risposto HTTP 200 completo anche a una richiesta Range. L'estrazione usa solo i blocchi completi dell'header primario fino alla scheda END. Il download integrale è stato interrotto dal limite di trasferimento, quindi la verifica riguarda i metadati di provenienza dichiarati nell'header. Il nome HTTP termina in `_drz.fits` e il nome interno verificato termina in `_drc.fits`. I pixel e la tabella dell'estensione 4 non rientrano nella verifica. [Prodotto HLA](https://hla.stsci.edu/cgi-bin/getdata.cgi?config=ops&dataset=hst_mos_0037140_acs_wfc_f660n) · [Documentazione HLA](https://hla.stsci.edu/hla_faq.html)
+
+Il rapporto precedente conserva il roster utilizzato per l'incrocio e il verificatore ne controlla l'impronta. L'header originale viene conservato byte per byte per consentire la ripetizione del confronto. [Analisi delle coppie di esposizioni](https://github.com/maininimassimo-bit/digital-stargate-manual/tree/3932c1860952954a7eac45130fca78303744cd92/docs/project/bkl046-n11b-fondo-coppie-esposizioni-20261209)
