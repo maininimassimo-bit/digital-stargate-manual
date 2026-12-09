@@ -1,0 +1,122 @@
+{
+  "acsSystematicsIncluded": false,
+  "modelReportSha256": "6f5d642bf3b1621cee2d5a35b043cce17795e4feb441788a0bc9d73cc5b4dd2e",
+  "nativeExecutions": 0,
+  "observedCovarianceSha256": "d00eb4c988df8959c0041e54117ade4c7ad0534687a774215e13a39a0a5796ab",
+  "replicateComparisonAcsByteExact": true,
+  "schema": "BKL046_GAIA_DR4_ACS_FORMAL_COVARIANCE_V1",
+  "scientificClosures": 0,
+  "seed": 20261209,
+  "simulationModelAndCalspecUncertaintyIncluded": false,
+  "summary": {
+    "GD153": {
+      "bands": [
+        "F606W",
+        "F658N",
+        "F660N"
+      ],
+      "formalBandCovariance": [
+        [
+          1.9698579675049823e-21,
+          -6.017869215666411e-24,
+          -3.844246656455688e-24
+        ],
+        [
+          -6.0178692156664174e-24,
+          3.977560467666832e-23,
+          1.5307234054293223e-23
+        ],
+        [
+          -3.844246656455691e-24,
+          1.5307234054293238e-23,
+          6.753894676508947e-24
+        ]
+      ],
+      "lowestSpectralEigenvalueRelative": -1.4533890572002336e-16,
+      "ratios": {
+        "F658N/F606W": {
+          "modelResidualOverObservedFormalSigma": 1.3741768632480944,
+          "observed": 0.02351466931019168,
+          "pctSigmaFull": 0.37674782889484515,
+          "prediction": 0.023636409021063353,
+          "sigmaDiagonal": 5.144818690567525e-05,
+          "sigmaFull": 8.859100609794961e-05,
+          "sigmaMc": 8.87300212853464e-05
+        },
+        "F658N/F660N": {
+          "modelResidualOverObservedFormalSigma": 0.9292329463269454,
+          "observed": 2.608287440151144,
+          "pctSigmaFull": 0.1423228934033614,
+          "prediction": 2.611736929544435,
+          "sigmaDiagonal": 0.003948383286057153,
+          "sigmaFull": 0.003712190153099577,
+          "sigmaMc": 0.0037159963191847854
+        },
+        "F660N/F606W": {
+          "modelResidualOverObservedFormalSigma": 0.9509326911390784,
+          "observed": 0.009015367305080861,
+          "pctSigmaFull": 0.4048214143898299,
+          "prediction": 0.009050072675269883,
+          "sigmaDiagonal": 2.42172439447131e-05,
+          "sigmaFull": 3.6496137436866633e-05,
+          "sigmaMc": 3.6514370211752194e-05
+        }
+      }
+    },
+    "GD71": {
+      "bands": [
+        "F606W",
+        "F658N",
+        "F660N"
+      ],
+      "formalBandCovariance": [
+        [
+          9.506382076339104e-21,
+          -1.1470894979189617e-23,
+          -7.709775324963953e-24
+        ],
+        [
+          -1.1470894979189595e-23,
+          8.602565295241962e-23,
+          3.310234677909234e-23
+        ],
+        [
+          -7.709775324963956e-24,
+          3.3102346779092337e-23,
+          1.4548642312329675e-23
+        ]
+      ],
+      "lowestSpectralEigenvalueRelative": -1.4679798756060634e-16,
+      "ratios": {
+        "F658N/F606W": {
+          "modelResidualOverObservedFormalSigma": 2.3830147084056597,
+          "observed": 0.022998292476354536,
+          "pctSigmaFull": 0.4283323578962686,
+          "prediction": 0.02323304117833892,
+          "sigmaDiagonal": 6.405458446248697e-05,
+          "sigmaFull": 9.850912843984954e-05,
+          "sigmaMc": 9.837690118752629e-05
+        },
+        "F658N/F660N": {
+          "modelResidualOverObservedFormalSigma": 1.53823240740803,
+          "observed": 2.6024141229888693,
+          "pctSigmaFull": 0.1567523084023223,
+          "prediction": 2.6086891024566987,
+          "sigmaDiagonal": 0.004387850314373887,
+          "sigmaFull": 0.0040793442119731035,
+          "sigmaMc": 0.004089530319183027
+        },
+        "F660N/F606W": {
+          "modelResidualOverObservedFormalSigma": 1.6999152184901116,
+          "observed": 0.008837291602898707,
+          "pctSigmaFull": 0.45750844299477467,
+          "prediction": 0.008906021478933426,
+          "sigmaDiagonal": 2.8982883859678434e-05,
+          "sigmaFull": 4.043135521532984e-05,
+          "sigmaMc": 4.041043826725837e-05
+        }
+      }
+    }
+  },
+  "trials": 100000
+}
