@@ -1,0 +1,23 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "ARB",
+  "reviewer": "arb_api_probe_r17",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "findings": [
+    "Tre pin verificati e replica indipendente byte per byte.",
+    "32 avvii. Ogni bersaglio appare in una mappatura System32 in entrambi i profili. Esiti uguali con e senza debug.",
+    "Tre caricamenti riescono con token ristretto, cinque terminano con Win32 1114."
+  ],
+  "limitations": [
+    "Intersezione diretta degli import statici fra otto DLL. Delay load, forwarding, API set e risoluzioni transitive non rilevati.",
+    "Impronte per percorso prima e dopo, senza vincolare i byte alle mappature o identificare DllMain. Cleanup osservato senza iniezione di guasti."
+  ],
+  "files": {
+    "diagnostica.py": "78E210008530B42D7EDEB686194484F847E0F3A322F4EBE94DE24E791FA83B45",
+    "protocollo.json": "046658490686491F71550AE74834F375B0886EA34520AAE513E4EFCD16EB65DA",
+    "riscontro.json": "DF18126BD7F4BB278F60464D629C713A4F139D530465C680E3AD7BE34C53AAF2"
+  }
+}
