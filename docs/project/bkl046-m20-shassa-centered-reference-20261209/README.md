@@ -1,0 +1,9 @@
+# BKL-046 — riferimento SHASSA sul centro reale di M20
+
+Sul reticolo catalografico da 15′ × 15′ sono stati verificati i FITS SHASSA dei campi 119 e 153, nelle varianti Hα, continuo e differenza a piena risoluzione e con le copie smussate già custodite. Si usa il WCS separato di ciascun FITS, si escludono BLANK e non finiti e si converte l'unità dichiarata dR in Rayleigh. Il campionamento per la copertura usa il pixel più vicino. [SHASSA](https://amundsen.astro.swarthmore.edu/SHASSA/) · [FITS del campo 153](https://amundsen.swarthmore.edu/ImagePages/153.html)
+
+La differenza a piena risoluzione del campo 153 copre tutti i 16.641 campioni del reticolo, che ricadono su 400 pixel nativi distinti. La mediana sui pixel nativi del campo è 481,45 R. Il campione centrale vale 1.559,4 R nella differenza a piena risoluzione e 1.379,4 R nella variante smussata. I 54 punti marcati per alone da ZTF cadono su 5 pixel SHASSA distinti. I 40 punti marcati per saturazione cadono su 11. Il campo 119 non ha campioni validi sul reticolo e non fornisce un confronto appaiato qui.
+
+Entrambi i ritagli SODA VPHAS+ già impiegati per il campo ZTF etichettato M20 hanno copertura nulla sul reticolo catalografico. Questo controllo riguarda i due ritagli esatti. Per confrontare con VPHAS+ occorrono esposizioni o ritagli verificati sul centro reale. [Identità celeste del campo ZTF](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/61bea937cf350da209bd380f1936643d9f6ccfb1)
+
+SHASSA fornisce un riferimento morfologico a risoluzione più grossolana, con campioni spazialmente correlati. La mappa con continuo sottratto non è calibrata come riferimento in banda r per questo studio. Il confronto d'intensità richiede risposta di banda, contributi Hα/[N II] e verifica del continuo. Nessuna prova PixInsight e nessuna chiusura scientifica. Replay JSON identico e acquisizioni conservate negli archivi H: e K:.
