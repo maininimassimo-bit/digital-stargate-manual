@@ -1,0 +1,7 @@
+# BKL-046 — N11B e Orione, confronto Drizzle su pose singole
+
+La prova separa le risposte delle due pose in ciascuna coppia di Orione, conservando il supporto d'uscita comune già congelato. Lo stesso replay riproduce byte per byte il risultato precedente ottenuto dalle differenze. Si confrontano 32 condizioni F658N a fase zero per campo, sulle stesse otto combinazioni di scala, raggio e pixfrac. La propagazione degli ERR assume pixel d'ingresso indipendenti. [Confronto precedente con operatori diversi](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/5710f22b1c60d0c1f3f118a1bee8a537dbd929be)
+
+A 0,025″/pixel le mediane del rapporto fra deviazione standard completa e diagonale rimangono vicine, intorno a 2,1–2,3. A 0,05″/pixel e raggio 0,10″ persiste la differenza maggiore, intorno all'11–14% fra mediane su pose singole. Scambiando fra campi la mediana per configurazione, l'errore relativo mediano è 1,61% su Orione e 3,54% su N11B. Entro il 10% cadono rispettivamente 28 e 27 casi su 32.
+
+Serializzare le singole pose rimuove la differenza tra operatori di combinazione. Il supporto effettivo, i campi e la geometria dei detector restano distinti. I casi riusano quattro esposizioni per campo e non costituiscono osservazioni indipendenti. Il confronto non qualifica un fattore universale, la covarianza d'ingresso o il processo nativo PixInsight. Zero chiusure scientifiche.
