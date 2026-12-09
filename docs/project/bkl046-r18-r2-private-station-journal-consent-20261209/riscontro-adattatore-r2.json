@@ -1,0 +1,43 @@
+{
+  "journalReadUsesRealThreadRole": true,
+  "malformedFramesRejected": true,
+  "negativeControlsRecorded": true,
+  "ordinaryProcessBridge": true,
+  "privateStationTested": false,
+  "processRestrictionSimulated": true,
+  "productionQualified": false,
+  "reader": {
+    "cases": [
+      {
+        "expectedRead": true,
+        "granted": true,
+        "journalUnchanged": true,
+        "readback": {
+          "fieldsMatched": {
+            "bytes": true,
+            "inode": true,
+            "volume": true
+          },
+          "matched": true,
+          "observedAllowed": true,
+          "wellFormed": true
+        }
+      },
+      {
+        "expectedRead": false,
+        "granted": false,
+        "journalUnchanged": true,
+        "readback": {
+          "errno": 13,
+          "matched": true,
+          "observedAllowed": false,
+          "wellFormed": true,
+          "winerror": null
+        }
+      }
+    ],
+    "passed": true,
+    "workerSha256": "3aeee569c0f38ca86701578f2db08d8b3dfb72c6144f79569348d9746274399b"
+  },
+  "signatureInvoked": false
+}
