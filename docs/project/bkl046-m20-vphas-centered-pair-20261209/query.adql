@@ -1,0 +1,5 @@
+SELECT TOP 250 dp_id, obs_collection, filter, target_name, instrument_name, s_ra, s_dec, s_region, access_url, access_estsize, t_min, t_exptime
+FROM ivoa.ObsCore
+WHERE dataproduct_type='image' AND INTERSECTS(CIRCLE('ICRS',270.675,-22.9716666667,0.18),s_region)=1
+AND obs_collection LIKE 'VPHAS%' AND (filter='NB_659' OR filter='r_SDSS')
+ORDER BY filter,t_min,dp_id
