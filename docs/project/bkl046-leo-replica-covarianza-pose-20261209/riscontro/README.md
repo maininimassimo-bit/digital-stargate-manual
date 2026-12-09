@@ -1,0 +1,5 @@
+# BKL-046 — Replica della covarianza sul Tripletto del Leone
+
+Tre RAW distinti, della stessa notte e configurazione nominale di M51, hanno riprodotto i residui Gaia a P90 di 0,62 e 0,77 pixel. Applicando la stessa selezione di aperture, restano 284 posizioni rosse e 283 blu. [Piano congelato](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/8ac2c0a75aa014c72a441f854e209ae2f9e65a8c) · [Controllo M51](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/658d10addd6edf57d3c0fbce95e7fc4b59ac5e8b)
+
+La dispersione robusta normalizzata si avvicina al valore unitario in 6 confronti su 8 con le correlazioni stimate sugli altri quadranti del Leone e in 5 su 8 con le correlazioni trasferite da M51. Tutti gli intervalli appaiati al 95% da ricampionamento a blocchi includono zero. Due replay concordano. Il risultato aggiunge un campo con pose distinte, mentre la verifica tra notti e l'interpretazione strumentale rimangono aperte. Nessuna prova PixInsight.
