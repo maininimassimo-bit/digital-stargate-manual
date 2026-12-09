@@ -1,0 +1,177 @@
+{
+  "access": {
+    "control": {
+      "desktops": {
+        "default": {
+          "CREATEWINDOW": true,
+          "READOBJECTS": true,
+          "READ_CONTROL": true,
+          "WRITEOBJECTS": true
+        },
+        "ownerOnly": {
+          "CREATEWINDOW": true,
+          "READOBJECTS": true,
+          "READ_CONTROL": true,
+          "WRITEOBJECTS": true
+        },
+        "restrictedRoleGranted": {
+          "CREATEWINDOW": true,
+          "READOBJECTS": true,
+          "READ_CONTROL": true,
+          "WRITEOBJECTS": true
+        }
+      },
+      "station": {
+        "ENUMERATE": true,
+        "GLOBALATOMS": true,
+        "READATTRIBUTES": true,
+        "READ_CONTROL": true
+      }
+    },
+    "restricted": {
+      "desktops": {
+        "default": {
+          "CREATEWINDOW": false,
+          "READOBJECTS": false,
+          "READ_CONTROL": false,
+          "WRITEOBJECTS": false
+        },
+        "ownerOnly": {
+          "CREATEWINDOW": false,
+          "READOBJECTS": false,
+          "READ_CONTROL": false,
+          "WRITEOBJECTS": false
+        },
+        "restrictedRoleGranted": {
+          "CREATEWINDOW": true,
+          "READOBJECTS": true,
+          "READ_CONTROL": true,
+          "WRITEOBJECTS": true
+        }
+      },
+      "station": {
+        "ENUMERATE": false,
+        "GLOBALATOMS": false,
+        "READATTRIBUTES": false,
+        "READ_CONTROL": false
+      }
+    }
+  },
+  "existingDescriptorsUnchanged": true,
+  "fixtureDesktopsRetired": 2,
+  "nativeExecutions": 0,
+  "productionQualified": false,
+  "protocolSha256": "a3f32292c4e8dab24392f65178eaead3a2f1956be1633ce25e20188446063c0c",
+  "records": [
+    {
+      "desktop": "default",
+      "exitCode": 37,
+      "profile": "control",
+      "target": "win32u.dll"
+    },
+    {
+      "desktop": "default",
+      "exitCode": 37,
+      "profile": "control",
+      "target": "gdi32.dll"
+    },
+    {
+      "desktop": "default",
+      "exitCode": 37,
+      "profile": "control",
+      "target": "user32.dll"
+    },
+    {
+      "desktop": "ownerOnly",
+      "exitCode": 37,
+      "profile": "control",
+      "target": "win32u.dll"
+    },
+    {
+      "desktop": "ownerOnly",
+      "exitCode": 37,
+      "profile": "control",
+      "target": "gdi32.dll"
+    },
+    {
+      "desktop": "ownerOnly",
+      "exitCode": 37,
+      "profile": "control",
+      "target": "user32.dll"
+    },
+    {
+      "desktop": "restrictedRoleGranted",
+      "exitCode": 37,
+      "profile": "control",
+      "target": "win32u.dll"
+    },
+    {
+      "desktop": "restrictedRoleGranted",
+      "exitCode": 37,
+      "profile": "control",
+      "target": "gdi32.dll"
+    },
+    {
+      "desktop": "restrictedRoleGranted",
+      "exitCode": 37,
+      "profile": "control",
+      "target": "user32.dll"
+    },
+    {
+      "desktop": "default",
+      "exitCode": 37,
+      "profile": "restricted",
+      "target": "win32u.dll"
+    },
+    {
+      "desktop": "default",
+      "exitCode": 66650,
+      "profile": "restricted",
+      "target": "gdi32.dll"
+    },
+    {
+      "desktop": "default",
+      "exitCode": 66650,
+      "profile": "restricted",
+      "target": "user32.dll"
+    },
+    {
+      "desktop": "ownerOnly",
+      "exitCode": 37,
+      "profile": "restricted",
+      "target": "win32u.dll"
+    },
+    {
+      "desktop": "ownerOnly",
+      "exitCode": 66650,
+      "profile": "restricted",
+      "target": "gdi32.dll"
+    },
+    {
+      "desktop": "ownerOnly",
+      "exitCode": 66650,
+      "profile": "restricted",
+      "target": "user32.dll"
+    },
+    {
+      "desktop": "restrictedRoleGranted",
+      "exitCode": 37,
+      "profile": "restricted",
+      "target": "win32u.dll"
+    },
+    {
+      "desktop": "restrictedRoleGranted",
+      "exitCode": 66650,
+      "profile": "restricted",
+      "target": "gdi32.dll"
+    },
+    {
+      "desktop": "restrictedRoleGranted",
+      "exitCode": 66650,
+      "profile": "restricted",
+      "target": "user32.dll"
+    }
+  ],
+  "schema": "BKL046_R18_PRIVATE_DESKTOP_ACCESS_AND_LOADER_V1",
+  "signatures": 0
+}

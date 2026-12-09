@@ -1,0 +1,25 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "scope": "Permessi della stazione e dei desktop temporanei in replica DSG-Shared",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "arbTechnicalSha256": "C47A40EFCD5858DF1AA08B68DC25DE077F2294550165640AB9B2D0BF871244D8",
+  "findings": [
+    "Cinque pin verificati e replica indipendente byte per byte con uscita 0.",
+    "18 avvii. Controllo tutti 37, ristretto win32u 37 e gdi32/user32 1114 nei tre contesti.",
+    "AccessCheck misura 0/4 sulla stazione e 4/4 sul desktop con ACE del ruolo. Ripristino del thread e chiusura dei due desktop verificati."
+  ],
+  "limitations": [
+    "Controlli sui singoli diritti, nessuna attestazione del desktop aperto dal figlio.",
+    "Stazione separata e causa esatta non verificate. Nessun R4, firma, SCM o PixInsight."
+  ],
+  "files": {
+    "diagnostica.py": "E6AE03DDA9C3611E2B8B2F12331296CC9AF1919D970BFDED0CBABC712139E7C0",
+    "protocollo.json": "A3F32292C4E8DAB24392F65178EAEAD3A2F1956BE1633CE25E20188446063C0C",
+    "riscontro.json": "8AC28EB470E61B47FA24768AC3273CE032BBB52F42C4FF13FCC447BEEFFF1B80"
+  }
+}
