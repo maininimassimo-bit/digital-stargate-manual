@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_R18_RUNTIME_DEPENDENCY_CUSTODY_FIXTURE_V1",
+  "pythonImageSha256": "c42d93504af87179011bdf7cbd81a1fd1e834ce8df36e49e34f12148e32c368d",
+  "ntfsAdapterSha256": "4445af66551a9986cc6cf50af049b63519e9f2fdea2a7054b032e77e553750cd",
+  "workerSourceSha256": "3aeee569c0f38ca86701578f2db08d8b3dfb72c6144f79569348d9746274399b",
+  "scope": "An isolated copied interpreter on the VM. Freeze the installed Python tree and verify all copied bytes. Hold only private runtime files and their ancestors through read-only NTFS handles. Start a child with the exact import declarations of the existing worker, stand-alone and without journal access or signatures. Transfer all explicit handles and verify file identities from the child. Check sharing denies write and delete before and after releasing the launcher handles, while child remains live.",
+  "controls": "Baseline exact roster and worker dependency paths; extra file, missing file and one benign changed-byte file are refused before launch. Report actual import origins and loaded image modules within the copied interpreter, system modules outside the scope, and any unclassified paths. Test environment isolation without loading foreign executable code.",
+  "limits": "This test qualifies retention of already known private Python objects in a scratch fixture. It does not claim that directory open handles alone forbid creation of new names, restrict every runtime module in unexercised worker branches, verify kernel DLL bytes or Node, prove trust under the service identity, or authorize native launch."
+}
