@@ -1,0 +1,5 @@
+# BKL-046 — Canale locale tra launcher e controllore SCM
+
+Il canale usa una named pipe Win32 locale con istanza esclusiva. Verifica PID, FILETIME, sessione e impronta degli eseguibili per i due estremi. La sessione consente prima la richiesta al firmatario e poi l'avvio operatore per il mandato appena restituito. Una richiesta fuori ordine, un mandato diverso o un identificativo di revisione errato interrompono lo scambio. Il controllore conserva i byte originali della consegna e del mandato.
+
+Il collaudo ha usato due processi reali, una pipe Win32 e messaggi superiori a 100 kB. Gli esiti dei servizi erano simulati. Il test ha verificato il rifiuto di un FILETIME diverso e l'interruzione dopo una richiesta fuori ambito. Resta da qualificare il collegamento effettivo fra launcher ordinario e controllore amministrativo con le operazioni SCM reali. Nessuna ammissione canonica e nessun avvio PixInsight.
