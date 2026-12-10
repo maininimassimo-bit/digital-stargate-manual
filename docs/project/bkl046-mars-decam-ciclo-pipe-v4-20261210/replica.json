@@ -1,0 +1,92 @@
+{
+  "cases": [
+    {
+      "mode": "valid",
+      "signCount": 2,
+      "challengeCount": 3,
+      "exitObserved": true,
+      "releaseCalls": 1,
+      "released": true,
+      "releaseAfterParentExit": true,
+      "pipeAcknowledgements": [
+        "START_NATIVE",
+        "CLOSE_NATURAL"
+      ],
+      "exitCode": 0,
+      "writeDenied": true,
+      "fragmentWriteDenied": true,
+      "ordinarySettingsHeld": true,
+      "wireAcknowledgements": 11,
+      "actualStageReceipts": 3,
+      "observedDelaysSeconds": {
+        "profile": 5.344,
+        "SPFC": 5.359,
+        "MGC": 5.344
+      },
+      "terminalReceipt": {
+        "bindingSha256": "657ab817ce11ae044e9951c3e9d665c675e668f6a22617aa30a77cce5afd9f65",
+        "descriptorSha256": "44295affa83d40494c39610e7f807b8473bd4cce20658d47eb9d34fb2deee63a",
+        "nonce": "2e5a8cfed33d713c7e9c215d82ce5dd7",
+        "operation": "BKL046_MARS_DECAM_ORION_DIFFERENTIAL_001",
+        "outcome": "MODEL_READ_BACK",
+        "request": "r4-integrated-3e5ab1ecfa3002f719c6bba094761f58",
+        "reservation": "41e96003-63c4-4c82-987d-bb36b240243d",
+        "schema": "BKL046_DECAM_DIFFERENTIAL_TERMINAL_V1",
+        "session": 2,
+        "slot": 221,
+        "stages": [
+          {
+            "arm": "original",
+            "frameSha256": "2cb43d07d5fd88ac6e0b0cac934a1dc4641139dc5bab2a22f00777abbf8e31e2",
+            "outcome": "MODEL_READ_BACK",
+            "replySha256": "bf7b59fa48f63e065423f3c9b5e0759beaff48a8c29f5b1c83bc76aead8cbb7d",
+            "requestSha256": "d9548ba27a5dc2fa2e864b66688c0b23e2d69624567602516252a356bda577d7",
+            "sequence": 1
+          },
+          {
+            "arm": "gradientOnly",
+            "frameSha256": "45da1edde58dc35b7e15aee92aeb1a2d31c6ac15ba59b8f29d797eb254a2b1e8",
+            "outcome": "MODEL_READ_BACK",
+            "replySha256": "19d8ad43e7f9eed38569c72217c173032c1a962105e54d7602f11d5a55437850",
+            "requestSha256": "cae6e6f4b36fc0d91c549b7502e736a56f597244ae8dbc0d9b49eb0b06f57099",
+            "sequence": 2
+          },
+          {
+            "arm": "gradientAndSources",
+            "frameSha256": "12da954aec9f1a0e39602ea3845af8ff31337d348633dac312825986ed301789",
+            "outcome": "MODEL_READ_BACK",
+            "replySha256": "525720c2d105e0657020792b91e1a9bb6b1645653766cf76e3b724d1af1bb1ad",
+            "requestSha256": "326f020b4b5ddfab628f54e4545efb6c0b7b7f77526654976a82f877fd5f948e",
+            "sequence": 3
+          }
+        ]
+      },
+      "witnessPid": 7264,
+      "closePosted": true,
+      "terminalSha256": "4dc797c75ec6bd8ff2582b7cd1ab6dfe6a8a34c0350be64cc66af7cb261f7ff0",
+      "frameSha256": "97c99f44f8672c6655defae447c24e6e091df7072e1f7c8709ea4daeed979638"
+    },
+    {
+      "mode": "replayedObservation",
+      "signCount": 1,
+      "challengeCount": 2,
+      "exitObserved": false,
+      "releaseCalls": 0,
+      "released": false,
+      "releaseAfterParentExit": false,
+      "pipeAcknowledgements": [
+        "START_NATIVE"
+      ],
+      "refusal": "DECAM_CHANNEL_FAILED",
+      "closePosted": false
+    }
+  ],
+  "realPermitNamedPipe": true,
+  "installedFd3AdapterWrapper": true,
+  "actualDpapiCurrentUser": true,
+  "actualProofsWithEphemeralKeys": true,
+  "actualParentStageReceipts": true,
+  "producerScientificPixelsSimulated": true,
+  "canonicalAdmissionRequested": false,
+  "pixInsightStarted": false
+}
