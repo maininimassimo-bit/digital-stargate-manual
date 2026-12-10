@@ -1,0 +1,5 @@
+# Trasferimento fotometrico F606W fra 1 e 10 secondi
+
+Usare le stelle di controllo v471 con indice di catalogo divisibile per tre. Deduplicare le stelle ripetute nella stessa visita. Misurare i due flussi con raggio cinque, fondo tra dieci e quindici pixel, PAM per chip, ERR e stima del fondo in otto settori. Richiedere DQ zero, rapporto segnale-rumore almeno 20 e assenza di picchi concorrenti sopra la soglia del 5%. Conservare anche i rifiuti.
+
+Per visita e nel campione complessivo riportare i quantili 16, 50 e 84 per il rapporto tra il flusso da 10 secondi e dieci volte il flusso A8. Riportare il maggiore flusso A8 verificato e il rapporto fra la luminosità di ogni sorgente target e questo limite. Valutare la dipendenza dalla luminosità separando le due metà del campione per flusso A8. Il campione complessivo conta separatamente le misure di una stella in visite diverse. Il confronto non si estende oltre l'intervallo osservato e non convalida pose da 340 secondi o il recupero del flusso saturo.
