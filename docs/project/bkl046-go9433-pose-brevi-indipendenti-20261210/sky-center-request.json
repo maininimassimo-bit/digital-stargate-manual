@@ -1,0 +1,56 @@
+{
+  "format": "json",
+  "page": 1,
+  "pagesize": 1000,
+  "params": {
+    "columns": "*",
+    "filters": [
+      {
+        "paramName": "obs_collection",
+        "values": [
+          "HST"
+        ]
+      },
+      {
+        "paramName": "filters",
+        "values": [
+          "F606W"
+        ]
+      },
+      {
+        "paramName": "instrument_name",
+        "values": [
+          "ACS/WFC"
+        ]
+      },
+      {
+        "paramName": "s_ra",
+        "values": [
+          {
+            "max": 5.95,
+            "min": 5.35
+          }
+        ]
+      },
+      {
+        "paramName": "s_dec",
+        "values": [
+          {
+            "max": -71.96,
+            "min": -72.2
+          }
+        ]
+      },
+      {
+        "paramName": "t_exptime",
+        "values": [
+          {
+            "max": 15,
+            "min": 0.01
+          }
+        ]
+      }
+    ]
+  },
+  "service": "Mast.Caom.Filtered"
+}
