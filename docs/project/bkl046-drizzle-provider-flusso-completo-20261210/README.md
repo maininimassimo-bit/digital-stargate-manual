@@ -1,0 +1,7 @@
+# BKL-046 Drizzle. Flusso del provider v6 con operatore separato
+
+Su DSG-Shared, nella sessione interattiva 2, il punto d'ingresso `serveInteractive` della candidata v6 ha completato la disponibilità firmata e la lettura firmata della console. L'operatore ha usato processi distinti e il canale su file esclusivi previsto dalla candidata. Nel caso valido la disponibilità ha richiesto 863 ms e la lettura firmata 418 ms. Il riuso è stato respinto. Con marcatore alterato o controllo diverso da quello iscritto, il provider ha rifiutato la lettura e l'operatore non ha ricevuto una risposta valida.
+
+Il primo tentativo ha isolato un problema di integrazione. Il peer CommonJS confronta le identità con uguaglianza rigorosa e respinge oggetti provenienti da un altro contesto JavaScript, anche se hanno gli stessi campi. Un adattatore del solo testimone materializza nel contesto CommonJS i fatti che il test ha osservato indipendentemente. Il collaudo ha anche ripetuto il rifiuto senza adattatore. La scelta va ancora recepita nel collegamento dell'ispettore operativo e verificata in revisione.
+
+Per ripetere, importare `probe` da `prova.mjs` in Node REPL con il provider Windows Sky inizializzato e passare il client Sky e l'identificativo della sessione interattiva. Il soggetto v6, la finestra testimone e il runtime Node sono fissati per impronta. Chiavi, ricevuta e stato del motore sono di prova. Il registro R4 non è stato usato da questo collaudo. Nessun avvio PixInsight e nessuna chiusura scientifica.
