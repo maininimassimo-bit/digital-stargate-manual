@@ -1,0 +1,5 @@
+# BKL-046 MARS DECam — launcher collegato al servizio SCM
+
+Il punto di ingresso runWithScm verifica le impronte del pacchetto prima di chiedere l'acquisizione. Usa l'adattatore FD3 installato per raccogliere l'identità del padre originale e la prova dei permessi sul processo. Il ponte e l'osservatore devono essere identificati prima della consegna. L'avvio viene richiesto una sola volta e la ricevuta deve corrispondere al mandato, al passaggio di consegne e al comando esatto del servizio. Il medesimo processo del servizio deve risultare collegato a entrambi i canali prima del primo mandato.
+
+Il collaudo esegue il costruttore reale del passaggio di consegne e confronta l'impronta del comando con quella calcolata dalla sorgente del dispatcher. Simula l'avvio e il collegamento per verificare la sequenza, il rifiuto della ricevuta difforme e il rifiuto di una prenotazione cambiata. Gli adattatori operativi per consegnare la richiesta protetta e avviare SCM e l'osservatore restano da collegare e qualificare. Nessuna prova nativa è stata avviata.
