@@ -1,0 +1,17 @@
+# BKL‑046 · Conoscenza PixInsight — fondo diffuso e filamenti DECam
+
+Aggiornamento del 10 dicembre 2026 per la milestone riaperta con la PR #586. Le verifiche su DSG‑Shared riguardano il confronto DECam r di Orione con MARS e MGC. Si riferiscono all’asse sui filamenti analitici e sulle componenti diffuse a basso contrasto della famiglia `DIFFUSE_BACKGROUND`. L’inventario conserva 4.920 requisiti, 25 assi aperti, sette famiglie aperte e zero chiusure scientifiche. Il rendiconto dei requisiti ha SHA‑256 `43244404fa40de5407fdaef31a50eb946c82c758b3180bfedf8b1bdd3903ff2b`. [Riapertura BKL‑046](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/586)
+
+## Evidenze verificate
+
+| Controllo | Esito in replica | SHA‑256 del riscontro |
+|---|---|---|
+| Recupero dei filamenti e calibrazione SPFC | Il rapporto rilegge le sette proprietà SPFC dei tre XISF di calibrazione e le confronta con le ricevute. Ha misurato il 65% atteso di recupero al centro e al bordo su modelli sintetici. Una proprietà discordante ha fermato la misura anche con impronte coerenti lungo la catena delle ricevute. | `9d53e829140346811e3cc1cafa971c73415d71543ec7cceef81f245b60a4b91a` |
+| Compatibilità additiva delle unità numeriche | Il confronto tra ingresso, modello e correzione sintetica ha coperto 8.376.324 pixel. Una variazione dell’1% del modello è stata rilevata. Il criterio candidato ammette due ULP alla precisione del risultato. | `1a4a671a161cee89d3158233f359ce956a124530d8134e2293aa0f8195ffc9be` |
+| Acquisizione dei due prodotti di MGC | L’adattatore candidato ha associato immagine corretta e modello alla stessa invocazione simulata. Ha respinto ammissione assente, proprietà mancante, viste aggiuntive, sostituzione di vista, prodotti con impronta uguale e ordine incoerente. | `4e75d641fe6b28686a622ddc087acab112de64327d3c5132682ffa811b4a968c` |
+
+Il modulo MGC di PixInsight 1.9.6 installato su DSG‑Shared contiene il nome `showGradientModel`. La prova ammessa dovrà confermare il valore operativo di `command`, le identità delle due viste, la formula di correzione e la scala numerica dei prodotti. La validazione richiede inoltre un riscontro indipendente per la provenienza e per le unità fisiche del modello e il confronto sui prodotti nativi. [Dimostrazione PixInsight](https://www.youtube.com/watch?v=BHE3J069NCo)
+
+## Consegna della conoscenza storica
+
+La capsula v571 / Conoscenza v1.146 è una consegna distinta da questo aggiornamento documentale. Le teste verificate delle PR #627 e #659 rendevano rileggibili 22 dei 32 membri diretti e 64 delle 69 occorrenze annidate. La rilettura della destinazione privata attende ancora la decisione del titolare. L’ultimo controllo locale ha riletto 708 rapporti incorporati, il testo circostante e gli otto contenuti distinti di progetto residui con lo stesso risultato sulle due copie. Le forme cercate di percorsi UNC e URI locali hanno prodotto zero corrispondenze. I riferimenti ai profili Windows già censiti restano nel perimetro di consegna. SHA‑256 del riscontro `ab0e871233a4b2457aef088ce9e0e67fe508e704040916ddb879d50ec10a3e4a`. [PR #627](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/627) · [PR #659](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/659)
