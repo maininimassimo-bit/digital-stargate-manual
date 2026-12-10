@@ -1,0 +1,31 @@
+{
+  "schema": "BKL046_ZTF_M20_NATIVE_PIXEL_NOISE_PLAN_V1",
+  "target": [
+    270.675,
+    -22.9716666667
+  ],
+  "radiiArcsec": [
+    35,
+    75
+  ],
+  "gridArcsec": 4,
+  "gridExtentArcsec": 76,
+  "stepsPixels": [
+    1,
+    2
+  ],
+  "primaryStepPixels": 1,
+  "minimumCommon": 80,
+  "minimumFraction": 0.15,
+  "rejectMask": "nonzero in a one-pixel collar around each checkerboard point",
+  "center": "median of four corners at all surviving grid points",
+  "noise": "Gaussian-consistent MAD of checkerboard coefficients [0.5,-0.5,-0.5,0.5]",
+  "ratioMinAbsoluteSignalDn": 50,
+  "reportSha256": "6e8ebffb71c4a712f7c919e75dcbf5a7d419211ebd410910ddbe0389c66e2967",
+  "manifests": {
+    "acquisizione.json": "f322e533974308888bd78f22a70ab0a8e30ea8bf38cb6e95b4f98b866f38f646",
+    "recupero.json": "538b2fba15d92d95f3f00be7f814f134917f1881cba61cf61ba1145951953a85",
+    "recupero-2.json": "710dab837f564246ffe5c932804b2608d1fc586273e09d325cd4b609902166ae"
+  },
+  "analysisUnit": "one preselected, measured pair of distinct nights"
+}
