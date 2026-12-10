@@ -1,0 +1,5 @@
+# BKL-046 — Lettura R4 e ACQUIRE del firmatario SCM
+
+L'adattatore collega l'emissione del mandato R5 alla lettura del registro R4 canonico e della ricevuta ACQUIRE. Il codice Python verifica ruolo e processo SCM prima di aprire il registro. Usa il lettore R4 per controllare i processi originali e la ricevuta consumata su NTFS. La catena ARB, RQ, iscrizione e operatore determina il contenuto atteso della ricevuta. Le identità NTFS del handoff passano a Python come byte originali e il firmatario rileva anche la sostituzione di un file con uno di contenuto identico.
+
+Il collaudo Python ha usato il codice R4 installato, processi effettivi, una replica del registro e una ricevuta reale su O:. Il collaudo Node ha verificato l'emissione e la verifica del mandato R5 con chiavi effimere, il rifiuto del token ordinario e il blocco definitivo del lettore dopo il cambio di identità della ricevuta. I due collaudi coprono confini distinti. Restano da qualificare l'ingresso SCM, il collegamento al riscontro autenticato del titolare e il percorso completo sotto il token effettivo in Sessione 0. Nessuna ammissione canonica e nessun avvio PixInsight.
