@@ -1,0 +1,9 @@
+# DECam S12 — effetto del bias con flat-field
+
+Usare le terne di cielo e gli zero della stessa notte già congelati in v460. Per ogni terna scegliere quattro dome flat pubblici dello stesso filtro r, programma e notte osservativa, precedenti la prima posa di cielo. Preferire il primo gruppo con una stessa esposizione più vicina a 5 secondi, e scegliere i quattro più vicini alla posa. Controllare compatibilità della lettura e livello centrale utile. Congelare la lista prima dei pixel. Se mancano quattro flat in una notte, verificare la disponibilità e lasciare esplicita la lacuna.
+
+Dividere per la mediana delle risposte dei singoli flat dopo overscan e normalizzazione sulla regione centrale comune. Calcolare separatamente un master flat senza mappa di zero e un master flat con la mappa di zero della stessa notte sottratta. Calcolare quattro configurazioni sugli stessi fotogrammi: overscan, overscan più bias, overscan più flat, overscan più bias e flat coerentemente corretto. Per tutte le configurazioni usare i centri e gli abbinamenti dell'overscan e le stesse scale di trasparenza di v460. Limitare la prova al S12 non rimappato.
+
+Riportare il cambiamento del P95 fra le configurazioni con flat e la sensibilità togliendo un blocco di 512 righe alla volta. Separare il confronto dell'effetto del bias dato il flat da quello del flat da solo. I dome flat non rappresentano integralmente la calibrazione fotometrica DECam, che comprende star flat e correzioni di area.
+
+Includere soltanto pixel con segnale sopra 3.000 ADU e valore grezzo sotto 30.000 ADU. Richiedere almeno il 90% della regione centrale valido in ciascun flat e almeno tre campioni validi per pixel del master. Escludere da tutte le configurazioni le aperture la cui finestra di misura tocca pixel non validi di uno dei due master.
