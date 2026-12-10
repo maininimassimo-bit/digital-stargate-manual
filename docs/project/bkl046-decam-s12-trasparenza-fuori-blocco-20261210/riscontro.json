@@ -1,0 +1,727 @@
+{
+  "archiveSkyAcquisitionSha256": "203b21710080be90d056f256593fa1ac53fe659b278dbc5160aaa951f430d1dd",
+  "comparisons": {
+    "A-after": {
+      "excludedComparedToV461": 0,
+      "flatMapValidFraction": {
+        "full": 0.995762825012207,
+        "pair13": 0.9957606792449951,
+        "pair24": 0.995762825012207
+      },
+      "groups": {
+        "above10000": {
+          "sources": 11
+        },
+        "all": {
+          "changeP95FromV462": {
+            "bias": -0.0016767538953100236,
+            "biasFull": 0.007795134364362674,
+            "biasPair13": -0.0019467093859152351,
+            "biasPair24": 0.0016685270807250407,
+            "flatFull": 0.007816976920020854,
+            "flatPair13": -0.002423190394531219,
+            "flatPair24": 0.0034702233228692397,
+            "overscan": -0.0016669381283925533
+          },
+          "changes": {
+            "full": {
+              "biasWithFlatMinusFlat": -0.002079308700915272,
+              "flatMinusOverscan": -0.027715291308250026
+            },
+            "pair13": {
+              "biasWithFlatMinusFlat": -0.0009789794798346352,
+              "flatMinusOverscan": -0.02244445569396171
+            },
+            "pair24": {
+              "biasWithFlatMinusFlat": -0.0011526378676793292,
+              "flatMinusOverscan": -0.02881126708750223
+            }
+          },
+          "p95Spread": {
+            "bias": 0.14899874262855006,
+            "biasFull": 0.11383098468687979,
+            "biasPair13": 0.12020214952224874,
+            "biasPair24": 0.11366167974086352,
+            "flatFull": 0.11591029338779506,
+            "flatPair13": 0.12118112900208337,
+            "flatPair24": 0.11481431760854285,
+            "overscan": 0.14362558469604508
+          },
+          "sources": 37
+        },
+        "upTo10000": {
+          "changeP95FromV462": {
+            "bias": -0.0005239855922843928,
+            "biasFull": 0.0010285291374419747,
+            "biasPair13": -0.0003942537341919128,
+            "biasPair24": -0.0008953168294289215,
+            "flatFull": 0.001036871240379461,
+            "flatPair13": -0.0021695061920032066,
+            "flatPair24": -0.0003276293497321142,
+            "overscan": -0.0005209181651226746
+          },
+          "changes": {
+            "full": {
+              "biasWithFlatMinusFlat": 0.00018024210183541223,
+              "flatMinusOverscan": -0.03360386148960766
+            },
+            "pair13": {
+              "biasWithFlatMinusFlat": 0.0014737079413705,
+              "flatMinusOverscan": -0.02849433552945374
+            },
+            "pair24": {
+              "biasWithFlatMinusFlat": 0.0021892670105217726,
+              "flatMinusOverscan": -0.030585263651327688
+            }
+          },
+          "p95Spread": {
+            "bias": 0.1536142575034329,
+            "biasFull": 0.11851152626175288,
+            "biasPair13": 0.12491451806144188,
+            "biasPair24": 0.1235391490087192,
+            "flatFull": 0.11833128415991746,
+            "flatPair13": 0.12344081012007138,
+            "flatPair24": 0.12134988199819743,
+            "overscan": 0.15193514564952512
+          },
+          "sources": 26
+        }
+      },
+      "scaleTrainingByBlock": {
+        "1": {
+          "relativeScales": [
+            1.0,
+            1.0158657910797744,
+            1.0179245531068106
+          ],
+          "testSources": 3,
+          "trainingSources": 34
+        },
+        "2": {
+          "relativeScales": [
+            1.0,
+            1.0161501644428996,
+            1.0225935067400798
+          ],
+          "testSources": 6,
+          "trainingSources": 31
+        },
+        "3": {
+          "relativeScales": [
+            1.0,
+            1.0074343769076481,
+            1.0248894411753957
+          ],
+          "testSources": 10,
+          "trainingSources": 27
+        },
+        "4": {
+          "relativeScales": [
+            1.0,
+            1.0161501644428996,
+            1.0225935067400798
+          ],
+          "testSources": 6,
+          "trainingSources": 31
+        },
+        "5": {
+          "relativeScales": [
+            1.0,
+            1.0256080123421174,
+            1.0257334862814855
+          ],
+          "testSources": 5,
+          "trainingSources": 32
+        },
+        "6": {
+          "relativeScales": [
+            1.0,
+            1.0219956807696082,
+            1.020728823746253
+          ],
+          "testSources": 3,
+          "trainingSources": 34
+        },
+        "7": {
+          "relativeScales": [
+            1.0,
+            1.0093238135237295,
+            1.0188641407524266
+          ],
+          "testSources": 4,
+          "trainingSources": 33
+        }
+      },
+      "v461Sources": 37
+    },
+    "A-before": {
+      "excludedComparedToV461": 0,
+      "flatMapValidFraction": {
+        "full": 0.9910836219787598,
+        "pair13": 0.9910829067230225,
+        "pair24": 0.9910826683044434
+      },
+      "groups": {
+        "above10000": {
+          "changeP95FromV462": {
+            "bias": 0.0007583983067414868,
+            "biasFull": 0.002727368073412388,
+            "biasPair13": 0.002722083749868272,
+            "biasPair24": 0.0027388093552867324,
+            "flatFull": 0.002729720095347235,
+            "flatPair13": 0.002720817835308177,
+            "flatPair24": 0.0027386304598350647,
+            "overscan": 0.0002329133849107573
+          },
+          "changes": {
+            "full": {
+              "biasWithFlatMinusFlat": -0.0007922798443987869,
+              "flatMinusOverscan": 0.001969308314510518
+            },
+            "pair13": {
+              "biasWithFlatMinusFlat": 0.0004275903878845286,
+              "flatMinusOverscan": -0.00155755701499901
+            },
+            "pair24": {
+              "biasWithFlatMinusFlat": 6.986980065711718e-05,
+              "flatMinusOverscan": 0.005417098816916079
+            }
+          },
+          "p95Spread": {
+            "bias": 0.037822850369509345,
+            "biasFull": 0.03829991807679139,
+            "biasPair13": 0.035992922979565176,
+            "biasPair24": 0.04260985822425285,
+            "flatFull": 0.039092197921190175,
+            "flatPair13": 0.03556533259168065,
+            "flatPair24": 0.042539988423595736,
+            "overscan": 0.03712288960667966
+          },
+          "sources": 45
+        },
+        "all": {
+          "changeP95FromV462": {
+            "bias": 0.0020522332238464835,
+            "biasFull": 0.0010403620233318672,
+            "biasPair13": 0.0011099035620296543,
+            "biasPair24": 0.001117528617285632,
+            "flatFull": 0.0010496309174765628,
+            "flatPair13": 0.0011104939126799496,
+            "flatPair24": 0.0011185272972562416,
+            "overscan": 0.0020505997809763254
+          },
+          "changes": {
+            "full": {
+              "biasWithFlatMinusFlat": 0.0025036356392776765,
+              "flatMinusOverscan": -0.03620253301978005
+            },
+            "pair13": {
+              "biasWithFlatMinusFlat": -0.0005828632953317897,
+              "flatMinusOverscan": -0.035211542802221746
+            },
+            "pair24": {
+              "biasWithFlatMinusFlat": -0.0009881437589989855,
+              "flatMinusOverscan": -0.027285933075914856
+            }
+          },
+          "p95Spread": {
+            "bias": 0.13170629978826548,
+            "biasFull": 0.09725195417930103,
+            "biasPair13": 0.09515644546224987,
+            "biasPair24": 0.10267677472488956,
+            "flatFull": 0.09474831854002336,
+            "flatPair13": 0.09573930875758166,
+            "flatPair24": 0.10366491848388855,
+            "overscan": 0.1309508515598034
+          },
+          "sources": 82
+        },
+        "upTo10000": {
+          "changeP95FromV462": {
+            "bias": 4.788114497944473e-07,
+            "biasFull": 0.001742944763454865,
+            "biasPair13": -0.0008908233618628025,
+            "biasPair24": -0.0008861689525097444,
+            "flatFull": 0.0017417629921797073,
+            "flatPair13": -0.000890960991814696,
+            "flatPair24": -0.0008863225588011808,
+            "overscan": 4.778296500695944e-07
+          },
+          "changes": {
+            "full": {
+              "biasWithFlatMinusFlat": 5.568632560799813e-05,
+              "flatMinusOverscan": -0.024883330848991345
+            },
+            "pair13": {
+              "biasWithFlatMinusFlat": -0.0013259451370259967,
+              "flatMinusOverscan": -0.019957146360685657
+            },
+            "pair24": {
+              "biasWithFlatMinusFlat": 0.0009759163547851252,
+              "flatMinusOverscan": -0.026906706168770556
+            }
+          },
+          "p95Spread": {
+            "bias": 0.13685336354713534,
+            "biasFull": 0.11341868511297606,
+            "biasPair13": 0.11696323813864776,
+            "biasPair24": 0.11231553982237398,
+            "flatFull": 0.11336299878736807,
+            "flatPair13": 0.11828918327567375,
+            "flatPair24": 0.11133962346758886,
+            "overscan": 0.1382463296363594
+          },
+          "sources": 37
+        }
+      },
+      "scaleTrainingByBlock": {
+        "1": {
+          "relativeScales": [
+            1.0,
+            1.0482835853453232,
+            1.0334769644587964
+          ],
+          "testSources": 10,
+          "trainingSources": 72
+        },
+        "2": {
+          "relativeScales": [
+            1.0,
+            1.0487449566179883,
+            1.038233176042826
+          ],
+          "testSources": 15,
+          "trainingSources": 67
+        },
+        "3": {
+          "relativeScales": [
+            1.0,
+            1.0486907643978194,
+            1.0365236245162452
+          ],
+          "testSources": 10,
+          "trainingSources": 72
+        },
+        "4": {
+          "relativeScales": [
+            1.0,
+            1.0486915035431137,
+            1.0375589781962544
+          ],
+          "testSources": 13,
+          "trainingSources": 69
+        },
+        "5": {
+          "relativeScales": [
+            1.0,
+            1.049064440616958,
+            1.0344921871055912
+          ],
+          "testSources": 10,
+          "trainingSources": 72
+        },
+        "6": {
+          "relativeScales": [
+            1.0,
+            1.0476270962678287,
+            1.0368966425520734
+          ],
+          "testSources": 16,
+          "trainingSources": 66
+        },
+        "7": {
+          "relativeScales": [
+            1.0,
+            1.0486907643978194,
+            1.0334769644587964
+          ],
+          "testSources": 8,
+          "trainingSources": 74
+        }
+      },
+      "v461Sources": 82
+    },
+    "B-after": {
+      "excludedComparedToV461": 0,
+      "flatMapValidFraction": {
+        "full": 0.9958155155181885,
+        "pair13": 0.9958155155181885,
+        "pair24": 0.9958138465881348
+      },
+      "groups": {
+        "above10000": {
+          "changeP95FromV462": {
+            "bias": 0.00040762264680390195,
+            "biasFull": 0.0005492898530967544,
+            "biasPair13": 0.000549717689807043,
+            "biasPair24": 0.0005495912228719521,
+            "flatFull": 0.0005491158870480628,
+            "flatPair13": 0.0005497534295112599,
+            "flatPair24": 0.0005496795194620402,
+            "overscan": 0.00040786351870857745
+          },
+          "changes": {
+            "full": {
+              "biasWithFlatMinusFlat": 0.0003236158165189629,
+              "flatMinusOverscan": 0.0143042040661788
+            },
+            "pair13": {
+              "biasWithFlatMinusFlat": -5.559008910135943e-05,
+              "flatMinusOverscan": 0.01546636394708429
+            },
+            "pair24": {
+              "biasWithFlatMinusFlat": -0.0001844090075434554,
+              "flatMinusOverscan": 0.015343600839095098
+            }
+          },
+          "p95Spread": {
+            "bias": 0.026795353871628305,
+            "biasFull": 0.04204517814295553,
+            "biasPair13": 0.0428281321182407,
+            "biasPair24": 0.04257655009180941,
+            "flatFull": 0.04172156232643657,
+            "flatPair13": 0.04288372220734206,
+            "flatPair24": 0.04276095909935287,
+            "overscan": 0.02741735826025777
+          },
+          "sources": 17
+        },
+        "all": {
+          "changeP95FromV462": {
+            "bias": 0.00013674258167051256,
+            "biasFull": 0.00013862692347062222,
+            "biasPair13": 0.00014390771131944646,
+            "biasPair24": -2.5684312621010452e-05,
+            "flatFull": 0.00013962982812526503,
+            "flatPair13": 0.00014556411478830467,
+            "flatPair24": -2.541674113386294e-05,
+            "overscan": 0.00013733551884675954
+          },
+          "changes": {
+            "full": {
+              "biasWithFlatMinusFlat": -0.002841142052657175,
+              "flatMinusOverscan": -0.022784495775850525
+            },
+            "pair13": {
+              "biasWithFlatMinusFlat": -0.004717023457359915,
+              "flatMinusOverscan": -0.0016741038929861118
+            },
+            "pair24": {
+              "biasWithFlatMinusFlat": -0.00357442579289223,
+              "flatMinusOverscan": -0.028937444643150276
+            }
+          },
+          "p95Spread": {
+            "bias": 0.1422268650107421,
+            "biasFull": 0.12045076198450659,
+            "biasPair13": 0.13968527246266826,
+            "biasPair24": 0.11356452937697178,
+            "flatFull": 0.12329190403716377,
+            "flatPair13": 0.14440229592002818,
+            "flatPair24": 0.11713895516986401,
+            "overscan": 0.1460763998130143
+          },
+          "sources": 34
+        },
+        "upTo10000": {
+          "changeP95FromV462": {
+            "bias": -0.00036025909406076084,
+            "biasFull": -0.00045439896582574746,
+            "biasPair13": -0.0004572235372186928,
+            "biasPair24": -0.0004524840379324102,
+            "flatFull": -0.0004544528990705343,
+            "flatPair13": -0.0004574714435923444,
+            "flatPair24": -0.0004532185904429775,
+            "overscan": -0.00036150762664172165
+          },
+          "changes": {
+            "full": {
+              "biasWithFlatMinusFlat": 0.00042342605499740005,
+              "flatMinusOverscan": -0.026902307539680065
+            },
+            "pair13": {
+              "biasWithFlatMinusFlat": -2.5148979528544224e-05,
+              "flatMinusOverscan": -0.021890534881029655
+            },
+            "pair24": {
+              "biasWithFlatMinusFlat": -0.00164430817437336,
+              "flatMinusOverscan": -0.03183592765286575
+            }
+          },
+          "p95Spread": {
+            "bias": 0.19004538353913653,
+            "biasFull": 0.16641736134737925,
+            "biasPair13": 0.17098055897150372,
+            "biasPair24": 0.1594160070048228,
+            "flatFull": 0.16599393529238185,
+            "flatPair13": 0.17100570795103226,
+            "flatPair24": 0.16106031517919617,
+            "overscan": 0.19289624283206191
+          },
+          "sources": 17
+        }
+      },
+      "scaleTrainingByBlock": {
+        "1": {
+          "relativeScales": [
+            1.0,
+            1.0054122839234174,
+            1.0108681065227014
+          ],
+          "testSources": 6,
+          "trainingSources": 28
+        },
+        "2": {
+          "relativeScales": [
+            1.0,
+            1.0081944011569162,
+            1.0126426316591037
+          ],
+          "testSources": 2,
+          "trainingSources": 32
+        },
+        "3": {
+          "relativeScales": [
+            1.0,
+            1.008748759642268,
+            1.0132449773364258
+          ],
+          "testSources": 6,
+          "trainingSources": 28
+        },
+        "4": {
+          "relativeScales": [
+            1.0,
+            1.0086357461672812,
+            1.0116926904907866
+          ],
+          "testSources": 7,
+          "trainingSources": 27
+        },
+        "5": {
+          "relativeScales": [
+            1.0,
+            1.008748759642268,
+            1.0126426316591037
+          ],
+          "testSources": 2,
+          "trainingSources": 32
+        },
+        "6": {
+          "relativeScales": [
+            1.0,
+            1.0077530561465509,
+            1.0116926904907866
+          ],
+          "testSources": 7,
+          "trainingSources": 27
+        },
+        "7": {
+          "relativeScales": [
+            1.0,
+            1.007112835915107,
+            1.0119055639419612
+          ],
+          "testSources": 4,
+          "trainingSources": 30
+        }
+      },
+      "v461Sources": 34
+    },
+    "B-before": {
+      "excludedComparedToV461": 0,
+      "flatMapValidFraction": {
+        "full": 0.991339921951294,
+        "pair13": 0.9913320541381836,
+        "pair24": 0.9913249015808105
+      },
+      "groups": {
+        "above10000": {
+          "changeP95FromV462": {
+            "bias": 9.152522571887617e-05,
+            "biasFull": -0.0003433283988772892,
+            "biasPair13": 0.0003811859074612442,
+            "biasPair24": -0.00018312878399494303,
+            "flatFull": -0.00035011962108293104,
+            "flatPair13": 0.000436151278462929,
+            "flatPair24": -0.00035189710094075954,
+            "overscan": 5.537935920361947e-06
+          },
+          "changes": {
+            "full": {
+              "biasWithFlatMinusFlat": -0.0004777526391036985,
+              "flatMinusOverscan": -0.002844914401435736
+            },
+            "pair13": {
+              "biasWithFlatMinusFlat": 1.8511524195491402e-05,
+              "flatMinusOverscan": -0.0033589343111904216
+            },
+            "pair24": {
+              "biasWithFlatMinusFlat": 0.0005546767911249403,
+              "flatMinusOverscan": 0.0004090870054173912
+            }
+          },
+          "p95Spread": {
+            "bias": 0.04265656644301188,
+            "biasFull": 0.039637651976842575,
+            "biasPair13": 0.03961989623038708,
+            "biasPair24": 0.04392408281392434,
+            "flatFull": 0.040115404615946273,
+            "flatPair13": 0.03960138470619159,
+            "flatPair24": 0.0433694060227994,
+            "overscan": 0.04296031901738201
+          },
+          "sources": 46
+        },
+        "all": {
+          "changeP95FromV462": {
+            "bias": -9.398815222683155e-05,
+            "biasFull": 0.00045406786333537785,
+            "biasPair13": 0.0004565084425488669,
+            "biasPair24": -0.0005628921257215952,
+            "flatFull": 0.00031506027010934357,
+            "flatPair13": 0.00031730716803163306,
+            "flatPair24": -0.0006192257776527904,
+            "overscan": -9.356060052975734e-05
+          },
+          "changes": {
+            "full": {
+              "biasWithFlatMinusFlat": 0.004923736954667482,
+              "flatMinusOverscan": -0.031217404404457832
+            },
+            "pair13": {
+              "biasWithFlatMinusFlat": 0.003324768868286976,
+              "flatMinusOverscan": -0.02318931055022301
+            },
+            "pair24": {
+              "biasWithFlatMinusFlat": 0.0013325413081519688,
+              "flatMinusOverscan": -0.028998669605072164
+            }
+          },
+          "p95Spread": {
+            "bias": 0.1417972506097272,
+            "biasFull": 0.1151956008503267,
+            "biasPair13": 0.12162472661818101,
+            "biasPair24": 0.11382314000319685,
+            "flatFull": 0.11027186389565921,
+            "flatPair13": 0.11829995774989403,
+            "flatPair24": 0.11249059869504488,
+            "overscan": 0.14148926830011704
+          },
+          "sources": 87
+        },
+        "upTo10000": {
+          "changeP95FromV462": {
+            "bias": 0.0011547083694768423,
+            "biasFull": 0.0011896812471730023,
+            "biasPair13": 0.0011893133867501293,
+            "biasPair24": 0.00030989717233148584,
+            "flatFull": 0.0011922446167307865,
+            "flatPair13": 0.0011955649519806155,
+            "flatPair24": 0.00030865072650726466,
+            "overscan": -0.0004050701099015397
+          },
+          "changes": {
+            "full": {
+              "biasWithFlatMinusFlat": -0.002441227074110486,
+              "flatMinusOverscan": -0.02059009566431491
+            },
+            "pair13": {
+              "biasWithFlatMinusFlat": -0.0059536832072532575,
+              "flatMinusOverscan": -0.017427971702627304
+            },
+            "pair24": {
+              "biasWithFlatMinusFlat": 0.004587421914799522,
+              "flatMinusOverscan": -0.020066420060896567
+            }
+          },
+          "p95Spread": {
+            "bias": 0.1586286224909822,
+            "biasFull": 0.13299389867194097,
+            "biasPair13": 0.1326435665004858,
+            "biasPair24": 0.14054622326426933,
+            "flatFull": 0.13543512574605146,
+            "flatPair13": 0.13859724970773907,
+            "flatPair24": 0.1359588013494698,
+            "overscan": 0.15602522141036637
+          },
+          "sources": 41
+        }
+      },
+      "scaleTrainingByBlock": {
+        "1": {
+          "relativeScales": [
+            1.0,
+            1.051977424265148,
+            1.0371547052744705
+          ],
+          "testSources": 9,
+          "trainingSources": 78
+        },
+        "2": {
+          "relativeScales": [
+            1.0,
+            1.0530763613239498,
+            1.036398585808994
+          ],
+          "testSources": 13,
+          "trainingSources": 74
+        },
+        "3": {
+          "relativeScales": [
+            1.0,
+            1.0528201774493675,
+            1.037726873743523
+          ],
+          "testSources": 14,
+          "trainingSources": 73
+        },
+        "4": {
+          "relativeScales": [
+            1.0,
+            1.0523309939559338,
+            1.0371178819252647
+          ],
+          "testSources": 15,
+          "trainingSources": 72
+        },
+        "5": {
+          "relativeScales": [
+            1.0,
+            1.0519097828363941,
+            1.0361599455793882
+          ],
+          "testSources": 10,
+          "trainingSources": 77
+        },
+        "6": {
+          "relativeScales": [
+            1.0,
+            1.0511742097773538,
+            1.036600402689394
+          ],
+          "testSources": 21,
+          "trainingSources": 66
+        },
+        "7": {
+          "relativeScales": [
+            1.0,
+            1.0524326215716346,
+            1.0371547052744705
+          ],
+          "testSources": 5,
+          "trainingSources": 82
+        }
+      },
+      "v461Sources": 87
+    }
+  },
+  "nativeExecutions": 0,
+  "protocolSha256": "6c414ea7cf8fbe59d182e94bdca237e15953719026c5bfc1ae55d402e7c9b933",
+  "referenceProtocolSha256": "9e427be049e6c91241f138f7740c1b5dfe3f1e4949e96134bc622251befb2e4f",
+  "sameNightFlatAcquisitionSha256": "8be40278e19bab16fb25798f9bf688b23e9d871f85bb88ef646ce3377b3a3d04",
+  "sameNightZeroAcquisitionSha256": "952150507485dfe67da38742a908a916cceb1d8b8dd4a4376be8ba00ab923482",
+  "schema": "BKL046_DECAM_S12_BLOCK_HELD_OUT_TRANSPARENCY_V1",
+  "scientificClosure": false,
+  "v462ProtocolSha256": "1a6cf097831ab9aee35622240da4a987572e81f9929f3b9a2e286d8bcbfe348c"
+}
