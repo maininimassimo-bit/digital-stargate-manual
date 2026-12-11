@@ -163,3 +163,9 @@ Per BKL-051, le due prove API storiche hanno avuto rilascio R4 con codice zero. 
 La catena dei verbali dal 27 ottobre al 15 novembre 2026 copre tutti gli 80 fotogrammi storici in dieci serie. Per otto serie flat sono stati riletti gli archivi e ricalcolate le impronte delle 16 mappe XISF di media e varianza. Per le prime due serie sono stati riletti il verbale, l'esito nativo e le due revisioni. Non risultano fotogrammi storici pendenti nella copertura tecnica. Restano da qualificare gain, rumore di lettura e applicabilita temporale. La campagna Eagle ha il proprio piano di acquisizione.
 
 [Catena dei verbali e impronte delle mappe](BKL051-calibrazione-storica-80-riconciliazione.json)
+
+## Ricalcolo delle mappe storiche M51 BKL-051
+
+Per quattro serie M51, Green, HA 7nm, L-Pro e Red, sono stati ricalcolati i momenti interi di 237.772.800 campioni UInt16 da 40 flat originali verificati per impronta. Le otto mappe native Float64 di media e varianza sono state confrontate in tutti i pixel. Gli scarti massimi assoluti, su campioni normalizzati, sono 2,22e-16 per la media e 1,76e-18 per la varianza, entro i massimi registrati nei riscontri precedenti. Il ricalcolo verifica i prodotti descrittivi archiviati. La qualifica del gain e del rumore di lettura richiede la campagna dedicata.
+
+[Ricalcolo e impronte delle mappe](BKL051-M51-ricalcolo-mappe-storiche-riscontro.json)
