@@ -397,3 +397,7 @@ Su DSG-Shared, R5 ha superato la preparazione elevata e la verifica separata con
 ## Orion Correction
 
 [Qualifica in replica del coordinatore, dei canali NTFS e dell’iscrizione dedicata](Orion-Correction-Qualifica-Replica.md).
+
+## API-probe BKL-051
+
+[Chiusura della prova di compatibilità API su dati sintetici](BKL051-API-Probe-Chiusura-Nativa.md).
