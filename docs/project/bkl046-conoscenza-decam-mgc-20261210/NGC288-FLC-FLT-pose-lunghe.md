@@ -27,3 +27,18 @@ Il confronto usa le 33 sorgenti con almeno due misure valide per visita a tutti 
 Valori in punti percentuali di FLC−FLT, con contrasto della seconda visita rispetto alla prima. Gli intervalli sono descrittivi per raggio. Restano aperti il recupero del flusso saturo, la calibrazione assoluta e il trasferimento a campi indipendenti.
 
 [Riscontro riprodotto e impronte degli ingressi](NGC288-FLC-FLT-intervalli-appaiati-riscontro.json).
+
+## Sensibilità alla stima del fondo
+
+Ho mantenuto fissi le 33 sorgenti, le esposizioni e i pixel di apertura. Il controllo ha ricostruito il flusso di apertura prima della sottrazione del fondo da entrambi gli anelli in 1.195 misure. Lo scarto massimo della ricostruzione è stato inferiore a 3 × 10⁻¹² elettroni al secondo.
+
+| Raggio | Contrasto con anello 16–22 px | Contrasto con anello 20–28 px | Sorgenti che cambiano segno |
+| --- | ---: | ---: | ---: |
+| 3 px | +0,055 | +0,054 | 0 su 33 |
+| 6 px | +0,040 | +0,038 | 2 su 33 |
+| 9 px | +0,015 | +0,025 | 1 su 33 |
+| 12 px | +0,014 | +0,028 | 4 su 33 |
+
+I contrasti sono espressi in punti percentuali di FLC−FLT. A 12 px il contrasto mediano resta positivo con entrambi gli anelli, mentre il massimo spostamento tra le singole sorgenti raggiunge 0,114 punti. Gli anelli si sovrappongono e il confronto rimane condizionato allo stesso campo e alle due visite.
+
+[Riscontro riprodotto per anello di fondo](NGC288-FLC-FLT-sensibilita-fondo-riscontro.json).
