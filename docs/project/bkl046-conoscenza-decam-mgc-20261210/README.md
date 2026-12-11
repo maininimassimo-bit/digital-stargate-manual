@@ -343,3 +343,9 @@ La rilettura ha collegato 13 riscontri pubblicati alle copie verificate su H: e 
 La misura ha riprodotto i 198 abbinamenti della fotometria reciproca e ha usato i 177 con supporto verificato. In 95 abbinamenti saturi, relativi a 42 sorgenti, l'esclusione dei pixel DQ256 nella posa lunga rimuove il 22,43% mediano del flusso di apertura. Il rapporto mediano lungo/breve corretto per la durata passa da 1,009 a 0,788. Escludendo anche i pixel reciproci nella posa breve il rapporto e 1,070 e solo 29 abbinamenti su 95 rientrano nel 5% rispetto all'unita. Nei restanti 82 abbinamenti, senza il flag nel supporto, il confronto e invariato. Si tratta di pose ACS F606W d'archivio a gain 2. Il confronto quantifica l'effetto sul supporto fotometrico; resta da validare la separazione da una compagna reale.
 
 [Riscontro numerico](NGC288-rimozione-DQ256-riscontro.json)
+
+## BKL-051 Eagle, rilettura dopo un'interruzione
+
+Il controllo usa il registro di acquisizione, le finestre temporali originarie e i dodici livelli del piano. Rilegge i FITS disponibili e distingue gruppi completi, assenze, file fuori sessione, file non elencati e duplicati dei campioni pixel anche quando gli header differiscono. Il collaudo sintetico ha confermato il rifiuto di un nome riusato e di finestre sovrapposte. Il manifesto definitivo e la verifica scientifica richiedono le sessioni reali complete.
+
+[Riscontro del collaudo](BKL051-QHY695A-sessione-interrotta-riscontro.json)
