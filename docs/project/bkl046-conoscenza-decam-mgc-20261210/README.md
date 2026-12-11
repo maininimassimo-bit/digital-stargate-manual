@@ -177,3 +177,11 @@ Sulle otto pose lunghe F606W si sono esaminati 400 abbinamenti alle pose brevi, 
 Il controllo riguarda la geometria dei flag originari di queste pose. Per valutare il flusso recuperabile, le scie prive del flag e la contaminazione da sorgenti vicine servono misure dedicate.
 
 [Riscontro e impronte degli archivi H e K](NGC288-estensione-dq256-riscontro.json)
+
+## BKL-051, indipendenza dei fotogrammi QHY695A
+
+L'analisi confronta gli SHA-256 dei piani UInt16 decodificati. Rifiuta una copia esatta dei pixel del pilota o di un altro fotogramma finale anche se il FITS ha un'intestazione, una data o un hash del file diversi. Riusando gli array gia verificati nell'analisi del lotto finale si evita la seconda lettura dei 208 FITS.
+
+Il collaudo a pieno formato ha verificato 24 FITS sintetici del pilota e 208 del lotto definitivo. Ha respinto entrambi i riusi con header aggiornato e ha riprodotto i risultati del gain e della copertura del collaudo precedente. Restano da verificare gli ingressi reali di Eagle e l'indipendenza delle due sessioni di acquisizione.
+
+[Riscontro del collaudo](BKL051-QHY695A-indipendenza-pixel-riscontro.json)
