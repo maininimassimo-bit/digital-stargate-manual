@@ -301,3 +301,9 @@ Tre prenotazioni consecutive alternano BKL-051 e BKL-046 MARS/ZTF sullo stesso r
 Stimando il modello su quattro filtri e prevedendo il quinto, l'errore quadratico medio relativo a pieno campo e 0,502% con intercetta libera e 0,681% con intercetta ancorata al bias storico. Nella regione centrale vale 0,501% e 0,796%. L'ordine si conserva usando solo i punti di interpolazione, compensando l'illuminazione, e in tutte le 3.125 combinazioni che escludono una coppia per filtro. Il confronto quantifica la trasferibilita tra i cinque filtri del campione storico. La calibrazione del gain fisico richiede acquisizioni indipendenti a piu livelli con dark appaiati.
 
 [Riscontro numerico](BKL051-M51-varianza-filtro-escluso-riscontro.json)
+
+## BKL-046 MGC, ricalcolo dei criteri numerici della replica
+
+Il ricalcolo ha riprodotto i tre XISF sintetici con gli stessi SHA-256 del dossier firmato di replica. Il confronto indipendente rappresenta le distanze Float32 tramite codici interi ordinati. Su 8.376.324 pixel, la distanza massima dalla sottrazione attesa e zero ULP. I conteggi per le cinque alternative coincidono con il rapporto di replica. Una variazione di un ULP resta nella tolleranza e una variazione oltre due ULP e respinta. Il risultato copre l'aritmetica sui prodotti della replica. Il pilota nativo e la verifica delle unita fisiche restano aperti.
+
+[Riscontro del ricalcolo](MGC-ricalcolo-Float32-replica-riscontro.json)
