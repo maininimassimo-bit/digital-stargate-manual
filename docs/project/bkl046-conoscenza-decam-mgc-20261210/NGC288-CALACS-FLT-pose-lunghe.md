@@ -9,3 +9,9 @@ Il controllo confronta i FLT MAST e i FLT del replay CALACS 10.4.1 già conserva
 Il confronto estende il precedente riscontro su 64 posizioni puntuali all’intero rivelatore e quantifica quanto la maschera incida sulla disponibilità delle misure. L’assenza del bit nel replay richiede ancora evidenza indipendente prima di accettare scientificamente i pixel coinvolti. Restano aperti il recupero dei nuclei saturi, la nuova ricalibrazione CTE delle pose lunghe e la calibrazione del flusso assoluto.
 
 [Riscontro e impronte degli ingressi](NGC288-CALACS-FLT-pose-lunghe-riscontro.json)
+
+## Misure ottenute soltanto con la maschera del replay
+
+A 12 px, le dieci misure disponibili soltanto nel replay riguardano nove sorgenti. Nel confronto MAST FLT/FLC, tutte e dieci riportano supporto insufficiente per entrambi gli anelli di fondo. Quattro delle nove sorgenti hanno almeno due misure MAST valide per visita su altre esposizioni. Il risultato distingue l'aumento della disponibilità dalla verifica del flusso. Il replay era stato eseguito con `PCTECORR=OMIT`.
+
+[Riscontro per le misure disponibili soltanto nel replay](NGC288-CALACS-FLT-misure-solo-replay-riscontro.json)
