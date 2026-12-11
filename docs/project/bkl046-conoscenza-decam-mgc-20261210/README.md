@@ -103,3 +103,11 @@ La replica di R14 ha verificato 99 componenti e trattenuto 101 file. I casi con 
 ARB ha chiesto modifiche per l'uso del pilota sulla catena comune R18 composta. L'osservatore di R14 richiede ancora i byte del coordinatore storico. Il launcher originale, il passaggio al custode e il relativo protocollo sono inoltre in fascicoli separati. Il nuovo soggetto deve vincolarli insieme e provare in replica la sequenza integrata di avvio, chiusura e rilascio, mantenendo il piano di una sola invocazione sul FITS originale di Orione.
 
 [Prerequisiti misurati ed esito ARB tecnico](MGC-R14-prerequisiti-riscontro.json)
+
+## Passaggio al custode MGC con R18 in replica
+
+I byte esatti del custode R18 composto R2 e il passaggio MGC già congelato hanno completato il binding e il rilascio su un registro temporaneo. Il processo testimone è stato avviato dopo la conferma di disponibilità del custode. Il caso valido ha prodotto una ricevuta verificata dopo l'uscita del processo originale. Nei tre casi con dossier alterato, risposta riferita a un'altra richiesta o doppia risposta, la prenotazione della replica era ancora trattenuta prima della pulizia.
+
+Il dossier della prova è sintetico e il piano scientifico conserva la sua impronta. Restano da qualificare l'ingresso operativo con l'osservatore allineato al coordinatore definitivo, le firme e l'ammissione R4.
+
+[Casi e impronte del collaudo in replica](MGC-passaggio-R18-replica-riscontro.json)
