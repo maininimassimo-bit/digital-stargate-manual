@@ -154,6 +154,12 @@ Questi valori fissano un riferimento per valutare congiuntamente precisione nume
 
 Per BKL-046, il testimone Stream34 su PixInsight build 1719 ha calcolato gli hash di otto file. La rilettura ha ricalcolato tutti gli SHA-256 su 139.469.422 byte, confrontato i record di acquisizione e rilascio R4 e verificato la chiusura della finestra originale. I 52 campioni di memoria del processo sono rimasti sopra i minimi operativi registrati. La prova copre l'hashing a flusso e il ciclo di vita del processo.
 
-Per BKL-051, le due prove API storiche hanno avuto rilascio R4 con codice zero. I loro identificativi sono distinti da quelli del fascicolo R18 attuale. I verbali della calibrazione R6 attestano il completamento tecnico di dieci bias su 80 fotogrammi. La rilettura ha verificato i verbali e conserva i 70 flat indicati come pendenti. Il rilascio scientifico e la campagna Eagle richiedono le rispettive prove.
+Per BKL-051, le due prove API storiche hanno avuto rilascio R4 con codice zero. I loro identificativi sono distinti da quelli del fascicolo R18 attuale. Il verbale R6 del 27 ottobre attestava dieci bias su 80 fotogrammi. I nove verbali successivi, fino al 15 novembre, chiudono la copertura tecnica dei 70 flat rimanenti. Il rilascio scientifico e la campagna Eagle richiedono le rispettive prove.
 
 [Riscontri e impronte delle prove storiche](BKL046-BKL051-prove-native-storiche.json)
+
+## Copertura finale della calibrazione storica BKL-051
+
+La catena dei verbali dal 27 ottobre al 15 novembre 2026 copre tutti gli 80 fotogrammi storici in dieci serie. Per otto serie flat sono stati riletti gli archivi e ricalcolate le impronte delle 16 mappe XISF di media e varianza. Per le prime due serie sono stati riletti il verbale, l'esito nativo e le due revisioni. Non risultano fotogrammi storici pendenti nella copertura tecnica. Restano da qualificare gain, rumore di lettura e applicabilita temporale. La campagna Eagle ha il proprio piano di acquisizione.
+
+[Catena dei verbali e impronte delle mappe](BKL051-calibrazione-storica-80-riconciliazione.json)
