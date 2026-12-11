@@ -79,3 +79,11 @@ I 44 riscontri coprono tutti i 25 assi del rendiconto. Le sette famiglie restano
 Il fascicolo Drizzle dispone di un collaudo del provider con testimone. Restano da qualificare il collegamento operativo e gli ingressi scientifici appaiati. I confronti IA richiedono dati osservati tenuti da parte. Per il pilota MARS servono ancora attestazione e revisioni operative sul soggetto esatto, preflight canonico e ammissione R4.
 
 [Mappa dei 25 assi e riferimenti ai piani](BKL046-mappa-prove-native.json)
+
+## Sensibilità alla precisione numerica sul campo di Orione
+
+Sui 8.376.324 pixel del FITS di Orione abbiamo applicato il validatore invariato a sette scale di un gradiente noto. Con prodotto corretto Float32, le cinque alternative sono tutte distinguibili a partire da 10⁻⁶ fra le scale provate. A 10⁻⁸ il criterio non è soddisfatto. Con prodotto corretto Float64, il criterio è soddisfatto anche a 10⁻¹⁰, la minima scala diversa da zero provata. Il controllo con modello nullo fallisce in entrambe le rappresentazioni.
+
+Il risultato dipende dal FITS, dal gradiente e dal formato numerico. La prova impiega un gradiente prescritto sul FITS e lascia aperta la verifica delle alternative sui prodotti del pilota MGC, insieme alla misura delle unità fisiche.
+
+[Scale provate ed esiti per alternativa](MGC-Orion-limite-quantizzazione-riscontro.json)
