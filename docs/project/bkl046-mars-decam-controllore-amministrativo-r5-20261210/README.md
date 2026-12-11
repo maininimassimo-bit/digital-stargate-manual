@@ -1,0 +1,5 @@
+# BKL-046 — Controllore amministrativo per i due servizi SCM
+
+Il controllore associa il ponte Python al launcher Node tramite identità e relazione padre-figlio osservate da Windows. La richiesta di emissione deve avere la stessa iscrizione, lo stesso soggetto e lo stesso chiamante FD3. Il nonce della finestra resta distinto dal nonce dell'iscrizione. Dopo l'emissione, il controllore consegna al servizio operatore esattamente il mandato e la consegna originali. Le due operazioni richiamano i controlli SCM già congelati.
+
+Il collaudo ha verificato le cinque dipendenze operative, le identità osservate e il rifiuto della sessione ordinaria. Le chiamate di avvio sono state simulate. Restano da qualificare il collegamento al contesto amministrativo e i due servizi effettivi. Il controllore operatore usa il lettore GitHub CLI già qualificato dal suo installatore. Nessuna ammissione canonica e nessun avvio PixInsight.

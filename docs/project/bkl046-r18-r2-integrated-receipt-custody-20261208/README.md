@@ -1,0 +1,9 @@
+# Cooperazione R18 R2 · Emissione e custodia nello stesso collaudo
+
+Su DSG-Shared, il banco ha collegato gli emettitori ARB e RQ in due processi Node distinti al registro NTFS, gestito da un processo Python separato. L'emettitore effettivo ha firmato ciascuna ricevuta con una chiave Ed25519 effimera. Dopo l'arresto del processo di custodia, il banco ha recuperato la ricevuta ARB intermedia e riletto la ricevuta RQ già pubblicata, con zero nuove richieste di firma per entrambe. Il verificatore comune R18 R2 ha accettato la coppia recuperata. [Riscontro](riscontro.json)
+
+Una revoca simulata prima del recupero impedisce la pubblicazione. Una revoca simulata dopo la firma conserva l'intento e blocca una nuova invocazione automatica. Anche una ricevuta intermedia alterata viene respinta senza una nuova firma. Le due esecuzioni hanno prodotto lo stesso riscontro. [Custodia NTFS](../bkl046-r18-r2-receipt-journal-replica-20261208/README.md)
+
+La prova usa un'attestazione simulata e chiavi effimere. Per il servizio operativo restano da qualificare la policy attestata, la rilettura GitHub in Sessione 0, il token Windows effettivo, l'integrazione con il vault e le ACL. Il test non ha avviato servizi, letto il registro canonico, emesso ricevute operative o richiesto l'ammissione R4. [Lettura GitHub](../bkl046-r18-r2-github-owner-readback-20261208/README.md)
+
+Riprodurre su DSG-Shared con collauda.cjs nella directory di replica. I processi e le cartelle temporanee sono eliminati alla fine del collaudo. Il pacchetto contiene i sorgenti locali riutilizzati e non contiene chiavi o ricevute effimere.

@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_R18_PRIVATE_STATION_FIXTURE_V1",
+  "method": "A hash-pinned elevated process creates only two random named noninteractive stations and identically protected fixture desktops. It restores its own context before signaling ready. The ordinary process launches test images under its own disabled-privilege control token and the same restricted profile. The station DACL differs only in the secondary SID (a nonparticipating SID vs the same role SID as the desktop), preserving the interactive user's security. No existing DACL change. Ready/done events are local to the same session and time-bounded.",
+  "scope": "Requires ordinary DSGSetup linked to the same administrative account for one consent. No installation, services, production files, R4, signing, or PixInsight.",
+  "pins": {
+    "broker": "f42a31bceca62571d1f3d17432591d07931c8fcfa09e703cb6b73433d0a0fcdf",
+    "python": "c42d93504af87179011bdf7cbd81a1fd1e834ce8df36e49e34f12148e32c368d",
+    "pair": "e6ae03dda9c3611e2b8b2f12331296cc9af1919d970bfded0cbabc712139e7c0",
+    "direct": "a37b165bce70611fccf763fb209aca706f613db747e835ff2daa1de7095447a1",
+    "minimal": "bb6b0b6dfe084943a9594a3c5885226642e7e421e08765efcf0aaa2e2d31c5a1"
+  }
+}

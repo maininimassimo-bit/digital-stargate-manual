@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_NGC288_GAIA_HOLDOUT_RESIDUAL_PROTOCOL_V1",
+  "wcsCodeSha256": "f6e7e038430b89dad3848c9d5ffb70c540f3b9f1fafcc3f86e71490a53afc66c",
+  "wcsReportSha256": "2f71bc84c14d300dd698d3133225ba0812a82a9a601119e66bd25a8834e80468",
+  "stressRadiiPx": [0.25,0.5],
+  "minAnchorsPerTileMedian": 8,
+  "directions": 8,
+  "directionalQuantile": 0.9,
+  "scope": "Reproduce the published Gaia fit and retain held residual vectors. Compare individual residual amplitudes and tile medians. Choose the real residual nearest the within-sector radial P90 as a candidate stress vector for a future donor-only replay, not an uncertainty bound."
+}

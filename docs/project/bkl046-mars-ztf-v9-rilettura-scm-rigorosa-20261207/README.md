@@ -1,0 +1,7 @@
+# BKL-046 · Verifica della ricevuta SCM della sonda MARS/ZTF v9
+
+Il lettore verifica il formato prodotto dal blocco SCM v2 già distribuito. Richiede tutti i campi obbligatori, rifiuta i duplicati, un codice di uscita ambiguo, un recupero incompleto e le diagnostiche del controller. La ricevuta deve riportare il servizio di prova in Sessione 0 con il token ristretto, il round-trip DPAPI e la conferma di entrambi gli interlocutori. La rilettura interroga separatamente SCM e la directory di prova. Il servizio marcato per l'eliminazione costituisce un esito incompleto.
+
+Le sei regressioni usano record in memoria e sostituti delle interrogazioni Windows. L'ingresso di ispezione è stato eseguito separatamente su DSG-Shared: il servizio canonico era fermo e disabilitato, PixInsight chiuso e le ricevute assenti. Il collaudo elevato resta da eseguire. Il lettore verifica contenuto e stato corrente, mentre autenticità e provenienza della ricevuta dipendono dalla custodia del collaudo. Il blocco v2 e il registro canonico restano intatti.
+
+Eseguire le regressioni con python -I -S -B test_rileggi.py. Dopo il collaudo eseguire python -I -S -B rileggi.py con il nome esatto della ricevuta prodotta nella directory del blocco v2.

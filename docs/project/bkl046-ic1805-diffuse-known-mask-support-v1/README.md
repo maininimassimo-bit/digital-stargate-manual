@@ -1,0 +1,8 @@
+# BKL-046 · Supporto spaziale delle maschere a profilo noto su IC 1805
+
+Sulle stesse 72 coppie di pose allineate e sui sette profili da 2 ADU ho escluso le celle in cui il profilo iniettato supera lo 0,5%, il 2% o il 5% del picco. Una stessa maschera vale per la posa di partenza e per quella con segnale. Ogni ripartizione a scacchiera o al bordo richiede almeno 12 celle per il fit e 12 per la verifica. La geometria, le soglie e la maschera sono fissate prima del fit e vengono applicate in entrambe le direzioni. [Inversione del riferimento](../bkl046-ic1805-diffuse-reference-reversal-v1/README.md) · [Protocollo](protocollo.json)
+
+Il filamento corto al centro e quello nell’angolo conservano supporto in tutte le regioni a tutte e tre le soglie. Per queste sei combinazioni profilo-soglia, tutte le 72 coppie rispettano la tolleranza congiunta del 5% su flusso e forma, con offset e piano, in entrambe le direzioni. I cinque profili rimanenti lasciano almeno una regione di verifica con meno di 12 celle anche alla soglia più permissiva. Il profilo largo centrale lascia solo otto celle complessive al 5%. Il profilo largo nell’angolo ne lascia 111, ma la regione meno coperta ne contiene solo sei. [Riscontro](riscontro.json)
+
+Su 1.512 combinazioni coppia-profilo-soglia, 432 sono valutabili e 1.080 restano senza esito per supporto spaziale insufficiente. Le coppie riusano pose. La maschera usa il profilo iniettato noto e fornisce un limite per questa prova. Restano aperte la stima della maschera da dati indipendenti e la verifica nativa per DIFFUSE_BACKGROUND/1 e DIFFUSE_BACKGROUND/3.
+

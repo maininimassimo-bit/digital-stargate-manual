@@ -1,0 +1,9 @@
+# BKL-046 · Precisione finale e conversione degli ingressi Drizzle
+
+Il calcolo esatto riunisce tre rapporti storici verificati con SHA-256. Ricostruisce per tutti i 580 scarti la sottrazione nativa registrata, il riferimento congelato e l'arrotondamento a 24 bit dei due modelli aritmetici archiviati. Questi modelli usano gli ingressi convertiti e, rispettivamente, la geometria nominale e quella codificata.
+
+Per i 173 scarti impossibili nella griglia osservata, da 1 a 7 bit di significando in più rendono geometricamente possibile una differenza entro il 5%. La distribuzione per incremento da 1 a 7 bit è 77, 54, 20, 10, 8, 3 e 1. Questo è un risultato sulla rappresentabilità di coppie alternative.
+
+Arrotondando a 53 bit le uscite ideali con gli ingressi già convertiti, nel modello a geometria codificata rientrano 88 dei 173 confronti e 85 restano fuori. Nel modello a geometria nominale rientrano 89 e ne restano fuori 84. Le classificazioni coincidono con quelle senza arrotondamento finale, anche applicando il massimo errore teorico di arrotondamento a 53 bit. Nel modello a geometria codificata con ingressi originali e calcolo esatto rientrano tutti i 173. I modelli descrivono ipotesi aritmetiche a partire da dati archiviati e lasciano da misurare la precisione interna effettiva di PixInsight.
+
+Una prova nativa sulla precisione deve verificare sul binario installato quali modalità sono disponibili e distinguere la precisione degli ingressi da quella della sottrazione prima del salvataggio. Dovrà conservare separatamente i 88 testimoni conformi in entrambi i modelli prima del salvataggio, gli 84 fuori soglia in entrambi e il testimone che cambia con la geometria. Il limite del 5% resta fissato. I 580 risultati nativi storici rimangono fallimenti e non è stata richiesta un'ammissione.

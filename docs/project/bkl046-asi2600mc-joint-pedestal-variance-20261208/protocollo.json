@@ -1,0 +1,11 @@
+{
+  "schema": "BKL046_ASI2600MC_PEDESTAL_AND_VARIANCE_CHECK_PROTOCOL_V1",
+  "pedestalDriverSha256": "78e4414f5d99963603679ff51ea492c97b8d08aadeb4f347487c663490b565f3",
+  "pedestalProtocolSha256": "3612f5a5e693c9ecb12e65899bfa66870ef1041d54a6a2e113773f6aadad07ec",
+  "pedestalReceiptSha256": "369db8135d30a091806ea226b8346846ea10c590c9082233d4fcf379cadb4cb6",
+  "signalReceiptSha256": "d13abaa54f878d72d7cacb0d3bb529d113ddbeec423ddb994a607c6d50efca1b",
+  "center": "medianOtherTiles",
+  "models": ["historicalSameTileOtherPairs", "constantPerParity", "linearPerParity"],
+  "nominalZCut": 1.959963984540054,
+  "method": "Use the historical background predictor on other tiles of the same flat pair. Compare the original six-other-pair noise scale with constant and signal-dependent native variance estimates fitted on pairs and tiles both disjoint from the target. For every model propagate shared bilinear weights and judge the same held residual sums after the same background correction. Account for pair reuse across phases and tiles. Single dose, camera and session. No QHY695A inference, sensor gain or calibrated Gaussian tail claim."
+}

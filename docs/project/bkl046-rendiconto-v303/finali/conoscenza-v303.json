@@ -1,0 +1,136 @@
+{
+  "additions": {
+    "limits": [
+      "Two fields share the ZTF instrument, CCD configuration and filter.",
+      "The held-out partitions reuse sources and visits across comparisons.",
+      "Relative PS1-system calibration does not establish absolute ZTF photometry.",
+      "Native implementation and final scientific validation require their own evidence."
+    ],
+    "m20Region": {
+      "GaussianCenteredWins": 5,
+      "finalCompletePairs": 5,
+      "initialCompletePairs": 0,
+      "sharedStars": 30
+    },
+    "orionProfile": {
+      "calibratedWidthFactorRange": [
+        0.9,
+        1.1
+      ],
+      "firstGaussianPairFixedAndFittedCentre": [
+        0.23093722383651816,
+        0.22630866120935256
+      ]
+    },
+    "ps1Validation": {
+      "M20": {
+        "empirical": {
+          "comparisons": 40,
+          "externalOffsetBeatsRaw": 40,
+          "localOffsetBeatsRaw": 37,
+          "medianPs1Error": {
+            "fittedColor": 0.04966387265579985,
+            "offsetOnly": 0.09407770836897278,
+            "publishedColor": 0.051634065888628636
+          },
+          "publishedColorBeatsOffset": 37
+        },
+        "gaussian": {
+          "comparisons": 40,
+          "externalOffsetBeatsRaw": 40,
+          "localOffsetBeatsRaw": 40,
+          "medianPs1Error": {
+            "fittedColor": 0.04328533037220236,
+            "offsetOnly": 0.095472321156993,
+            "publishedColor": 0.06129445570543927
+          },
+          "publishedColorBeatsOffset": 37
+        }
+      },
+      "Orion": {
+        "empirical": {
+          "comparisons": 16,
+          "externalOffsetBeatsRaw": 10,
+          "localOffsetBeatsRaw": 16,
+          "medianPs1Error": {
+            "fittedColor": 0.0324808108747669,
+            "offsetOnly": 0.03298083737487012,
+            "publishedColor": 0.029425147127124136
+          },
+          "publishedColorBeatsOffset": 10
+        },
+        "gaussian": {
+          "comparisons": 16,
+          "externalOffsetBeatsRaw": 12,
+          "localOffsetBeatsRaw": 16,
+          "medianPs1Error": {
+            "fittedColor": 0.025386983216237932,
+            "offsetOnly": 0.026209636728674823,
+            "publishedColor": 0.02567413994984745
+          },
+          "publishedColorBeatsOffset": 12
+        }
+      }
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "Restricted Session 0 exchange, DPAPI, cleanup and independent canonical-state readback.",
+        "pending": "Run the corrected v2 SCM witness in elevated Windows PowerShell 5.1 on DSG-Shared.",
+        "witnessWrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "962b75b5933acca09948d0291e3560f1dd74ce47ac8e3a1ec608e54df9f2e36c",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V303",
+  "scientificClosures": 0
+}

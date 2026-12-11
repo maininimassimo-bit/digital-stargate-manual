@@ -1,0 +1,7 @@
+# BKL-046 · Fondo residuo dei flat ASI2600MC su metà riquadro
+
+Sono state valutate 5.040 divisioni su sette coppie di flat. Il fondo stimato sugli altri riquadri rimane la baseline. Dopo aver escluso la striscia centrale, si stimano mediana o piano residuo su 210 somme con impronte native disgiunte e si verificano le 210 somme dell'altra metà. La varianza predetta resta fissa per tutti i modelli.
+
+A mezzo pixel sui due assi, nelle divisioni lungo x la quota sopra 1,96 sigma scende dal 10,56% al 6,63% con la mediana e al 6,21% con il piano. Lungo y, la mediana riduce la quota dal 10,53% al 10,05% e il piano la porta al 12,65%. I due tagli misurano il trasferimento della stima in direzioni diverse. La prova non stabilisce l'origine fisica della differenza. Le coppie vengono riusate nelle divisioni, nelle parità e nelle fasi. La copertura nominale del 95% resta da qualificare.
+
+Le due esecuzioni sugli stessi ingressi hanno riprodotto sia il rapporto sia il dettaglio compresso. Per riprodurre usare misura.py con runtime, directory dei tre ZIP FITS, kit dei calibratori, kit del fondo degli altri riquadri, rapporto della varianza dal segnale, pacchetto della prova congiunta e nuovo output. I protocolli vincolano gli ingressi tramite SHA-256. Nessuna prova QHY695A o PixInsight.

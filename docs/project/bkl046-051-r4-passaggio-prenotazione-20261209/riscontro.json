@@ -1,0 +1,41 @@
+{
+  "canonicalRegistryAccessed": false,
+  "fixtureOnly": true,
+  "machineRegistryWritten": false,
+  "nativeAdmission": false,
+  "pixInsightStarted": false,
+  "scenarios": {
+    "active": {
+      "candidateLease": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+      "legacyLease": 5
+    },
+    "afterEnable": {
+      "candidateLease": "RESERVED_RELEASED",
+      "legacyLease": 5
+    },
+    "afterPublish": {
+      "candidateLease": 5,
+      "legacyLease": 5
+    },
+    "afterSeal": {
+      "candidateLease": "SELECTOR_ABSENT",
+      "legacyLease": 5
+    },
+    "beforeSeal": {
+      "candidateLease": "SELECTOR_ABSENT",
+      "legacyLease": 0
+    },
+    "current": {
+      "candidateLease": "R4_REGISTRY_CURRENT_CHANGED",
+      "legacyLease": 5
+    },
+    "parentFailure": {
+      "candidateLease": "PARENT_FAILED_RESERVATION_RETAINED",
+      "legacyLease": 5
+    },
+    "selector": {
+      "candidateLease": "SELECTOR_MISMATCH",
+      "legacyLease": 5
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Esportazione d'identità SPFC per BKL-046 MARS/ZTF v9
+
+Il client apre l'XISF SPFC attestato con la normalizzazione disattivata, salva un prodotto distinto e chiude la finestra che ha aperto prima di chiedere il riscontro. Il padre richiede la stessa prenotazione, lo stesso campo e la baseline già custodita. Trattiene l'esportazione su un handle separato, confronta tutti i campioni Float32 a livello di bit, rilegge le sette proprietà SPFC e controlla le chiavi FITS legate alla codifica DN e alla provenienza. Confronta il WCS in 1.089 punti. Solo allora restituisce l'attestazione che il piano richiede prima di MGC.
+
+La replica usa i FITS reali Orion e M20 come sorgenti dei campioni, con pipe Windows e custodia NTFS. Le API finestra e salvataggio sono simulate. Per ogni campo un file XISF riserializzato con proprietà equivalenti e byte diversi è stato accettato. Il banco ha rifiutato la modifica di un pixel, lo spostamento del WCS, una parola chiave FITS alterata, una proprietà SPFC alterata, una baseline diversa, la riapertura di una finestra preesistente e l'errore di chiusura. Le ultime due prove lasciano intatta la finestra preesistente.
+
+Il launcher completo deve predisporre i due endpoint distinti e legarli ai pin del piano prima dell'avvio. L'esportazione nativa resta da collaudare con PixInsight dopo le revisioni e l'ammissione R4.

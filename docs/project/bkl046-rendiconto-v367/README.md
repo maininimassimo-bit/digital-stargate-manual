@@ -1,0 +1,10 @@
+# BKL-046 | File di conoscenza e rendiconto v367
+
+La v367 verifica tutti i 60 file aggiunti dai nove commit successivi alla v366 e i due documenti della v366. Ogni file aggiunto è stato riletto al commit di pubblicazione e associato a una voce di archivio con lo stesso SHA-256. Le nove coppie di ZIP su H: e K: coincidono byte per byte.
+
+- **CFA M8–M20.** Le 14 pose RGGB alimentano un confronto a coorte fissa con 38 sorgenti R, 53 G e 38 B. Nel modello con flusso noto il CFA diretto riduce l'errore nel 90º percentile in 106 configurazioni su 108. Recupero del flusso e ripetibilità sui dati reali favoriscono lo stesso metodo in 62 configurazioni. Restano aperti il confronto con profili empirici indipendenti e la verifica nativa.
+- **IA locale.** Nelle 36 coppie decisionali, il modello si astiene 36 volte con gli operandi tipizzati e 35 con gli operandi normalizzati. Il caso restante con operandi normalizzati è errato. Il confronto riguarda il corpus selezionato e il modello già fissato. Le 72 inferenze locali non aggiungono unità di conferma indipendenti.
+- **R18 R2.** Sei banchi e dodici verbali tecnici ARB e RQ coprono contesa, recupero, intento attestato e legame del lock all'oggetto NTFS. Nell'esperimento ARB si misurano due invocazioni di firma quando il custode viene perso e il lock non è ereditato. I due casi con lock ereditato contano una sola invocazione ciascuno. Nei due nuovi scenari RQ il file estraneo e il collegamento aggiuntivo sono respinti prima della firma. Restano da qualificare la custodia firmata e la fiducia operativa.
+- **Accettazione.** Restano aperti tutti i 25 assi scientifici nelle sette famiglie e i 19 criteri finali. I 4.920 requisiti e i 14.521 criteri restano nel rendiconto. In questo incremento non si registra alcuna nuova esecuzione nativa o chiusura scientifica.
+
+Per riprodurre, estrarre lo ZIP e passare a consolida.py la radice del pacchetto e una directory di uscita assente. Due esecuzioni hanno prodotto gli stessi byte per conoscenza e rendiconto. Per ricostruire le fonti pubblicate, fonti-github.py riceve una nuova cartella di destinazione e le radici di custodia H e K.

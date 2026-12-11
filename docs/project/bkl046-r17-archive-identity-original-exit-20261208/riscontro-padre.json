@@ -1,0 +1,41 @@
+{
+  "canonicalRegistryAccesses": 0,
+  "cases": {
+    "active_failure": {
+      "childExitObserved": true,
+      "jobClosed": true,
+      "parentExit": 17,
+      "reason": "R4_ORIGINAL_PARENT_EXIT_REVOKES_JOB",
+      "revocationSignalled": true,
+      "wouldAllowReleaseChecks": false
+    },
+    "active_zero": {
+      "childExitObserved": true,
+      "jobClosed": true,
+      "parentExit": 0,
+      "reason": "R4_ORIGINAL_PARENT_EXIT_REVOKES_JOB",
+      "revocationSignalled": true,
+      "wouldAllowReleaseChecks": false
+    },
+    "empty_failure": {
+      "childExitObserved": false,
+      "jobClosed": true,
+      "parentExit": 17,
+      "reason": "R4_ORIGINAL_PARENT_EXIT_REVOKES_JOB",
+      "revocationSignalled": true,
+      "wouldAllowReleaseChecks": false
+    },
+    "empty_zero": {
+      "childExitObserved": false,
+      "jobClosed": true,
+      "parentExit": 0,
+      "reason": null,
+      "revocationSignalled": false,
+      "wouldAllowReleaseChecks": true
+    }
+  },
+  "guardianSha256": "fabca277737c50c5564a42bf7740286734cc71f70726a0b69ad9f27da0e76d8a",
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "schema": "BKL046_R17_GUARDIAN_ORIGINAL_PARENT_EXIT_V1"
+}

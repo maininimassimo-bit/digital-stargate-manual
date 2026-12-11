@@ -1,0 +1,7 @@
+# BKL-046 MARS/ZTF v9 — controllo indipendente dell'indice MARS R
+
+Il controllo usa l'atlante MARS distribuito sullo storage e i FITS vincolati al piano v9. L'indice XMARS dichiara 73 cerchi di ricerca per il filtro R. Il programma costruisce un limite continuo e conservativo per ciascun campo, includendo il bordo esterno dei pixel e i termini non lineari TPV. Calcola poi la differenza tra la distanza del centro di proiezione dal centro di ogni cerchio e la somma dei due raggi. Il limite viene confrontato separatamente con WCSLIB su una griglia di 16.641 punti per FITS. [Convenzione TPV registrata](https://fits.gsfc.nasa.gov/registry/tpvwcs/tpv.html)
+
+Il cerchio conservativo M20 ha raggio 0,623542° e resta almeno 3,617484° fuori da ogni cerchio R dichiarato. Il controllo Orion è interamente contenuto in tre cerchi dichiarati. Questo riscontro riguarda l'indice dell'atlante specifico, con le coordinate e il filtro del piano. La validità dei pixel delle immagini di riferimento, i criteri di selezione effettivi di MGC e la qualità della correzione dipendono dalla prova nativa.
+
+Il modulo MultiscaleProcessing-pxm.dll installato contiene una stringa specifica per l'assenza di dati di riferimento per il filtro. Il rapporto ne registra impronta e offset. Il testo effettivo della console M20, la prova indipendente della sua provenienza e la decisione diagnostica firmata sono ancora da acquisire. Nessun avvio PixInsight e nessuna chiusura scientifica.

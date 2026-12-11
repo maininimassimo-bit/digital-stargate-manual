@@ -1,0 +1,266 @@
+{
+  "additions": {
+    "ztfCrossedInstrumentCalibration": {
+      "independentDoseMeasured": false,
+      "independentStarflatPixelsAvailable": false,
+      "measurements": {
+        "M20": {
+          "commonCells": 60,
+          "largestCenteredChangeRelativeP90": 0.3374826661322237,
+          "largestGlobalMedianChangeDn": 0.7901035024180203,
+          "nightPairs": 3,
+          "perMapP90MaximumRangeDn": {
+            "bias": [
+              0.18583746715345342,
+              0.20407502027551344
+            ],
+            "flat": [
+              0.10959718966479387,
+              0.2196873139439902
+            ]
+          }
+        },
+        "Orion": {
+          "commonCells": 1188,
+          "largestCenteredChangeRelativeP90": 0.3481335352686562,
+          "largestGlobalMedianChangeDn": 1.3535845254643846,
+          "nightPairs": 3,
+          "perMapP90MaximumRangeDn": {
+            "bias": [
+              0.16247233768572186,
+              0.28341392084278677
+            ],
+            "flat": [
+              1.5726340876961558,
+              4.189436612075519
+            ]
+          }
+        }
+      },
+      "sources": [
+        {
+          "commit": "8f836dabcc23c8e672cead8b246484200e4df936",
+          "path": "docs/project/bkl046-ztf-calibration-centered-spatial-20261207/riscontro.json",
+          "sha256": "1f420ba4416210cd66f8bb6eebf4108ea5f9f18fb7e82bc5c39e7f5cc32c6baa"
+        },
+        {
+          "commit": "4568487c4820a91b25460887c0d2de8926648591",
+          "path": "docs/project/bkl046-ztf-crossed-bias-flat-spatial-20261207/riscontro-finale.json",
+          "sha256": "e25008f9a29293af769d0cc6acea9911c0855afe897fb99efd2dd3d38c5f870e"
+        },
+        {
+          "commit": "d18d554822b63deead7cefc0b6384e7df93d3053",
+          "path": "docs/project/bkl046-ztf-starflat-public-scope-20261207/riscontro.json",
+          "sha256": "72979f135332bb35736de964969cbdbd27a780d99f198f01963b2fadedbc6967"
+        }
+      ],
+      "starflatNominalCid": 28025
+    },
+    "ztfHeldOutSpatialTransfer": {
+      "absoluteZeropointPredicted": false,
+      "fields": {
+        "M20": {
+          "commonStars": 1968,
+          "comparisons": {
+            "heldNight": {
+              "fixedMedianP90Mmag": {
+                "affinePosition": 17.358724677685757,
+                "colorMagnitude": 17.771333935690166,
+                "constant": 16.951013245253144,
+                "quadraticPosition": 17.31545271967071
+              },
+              "folds": 4,
+              "nestedMedianP90Mmag": 18.063829717545165,
+              "nestedWinsVersusConstant": 0,
+              "selections": {
+                "affinePosition": 0,
+                "colorMagnitude": 1,
+                "constant": 3,
+                "quadraticPosition": 0
+              }
+            },
+            "heldNightAndSector": {
+              "fixedMedianP90Mmag": {
+                "affinePosition": 19.07329370647124,
+                "colorMagnitude": 18.33457105731547,
+                "constant": 17.449489403346345,
+                "quadraticPosition": 19.114941946711273
+              },
+              "folds": 64,
+              "nestedMedianP90Mmag": 18.699152377228504,
+              "nestedWinsVersusConstant": 5,
+              "selections": {
+                "affinePosition": 3,
+                "colorMagnitude": 16,
+                "constant": 40,
+                "quadraticPosition": 5
+              }
+            }
+          }
+        },
+        "Orion": {
+          "commonStars": 362,
+          "comparisons": {
+            "heldNight": {
+              "fixedMedianP90Mmag": {
+                "affinePosition": 20.92296506260729,
+                "colorMagnitude": 21.72194277421251,
+                "constant": 17.604841753517512,
+                "quadraticPosition": 21.115035349194624
+              },
+              "folds": 4,
+              "nestedMedianP90Mmag": 17.604841753517512,
+              "nestedWinsVersusConstant": 0,
+              "selections": {
+                "affinePosition": 0,
+                "colorMagnitude": 0,
+                "constant": 4,
+                "quadraticPosition": 0
+              }
+            },
+            "heldNightAndSector": {
+              "fixedMedianP90Mmag": {
+                "affinePosition": 19.493151152920188,
+                "colorMagnitude": 19.801517718928245,
+                "constant": 16.200668719957267,
+                "quadraticPosition": 18.91646572172133
+              },
+              "folds": 32,
+              "nestedMedianP90Mmag": 16.200668719957267,
+              "nestedWinsVersusConstant": 1,
+              "selections": {
+                "affinePosition": 1,
+                "colorMagnitude": 0,
+                "constant": 31,
+                "quadraticPosition": 0
+              }
+            }
+          }
+        }
+      },
+      "sharedNightsAndStars": true,
+      "sources": [
+        {
+          "commit": "6f7f494919b14ffd04ce01adde00073ccc0b2072",
+          "path": "docs/project/bkl046-ztf-zubercal-held-out-spatial-color-20261207/riscontro.json",
+          "sha256": "d1eb613dafc258d6ae66f476679eb2ec3cb931dea957312e8123bfc3b5ffaad5"
+        },
+        {
+          "commit": "fe876fdb5075030bcd0f179c83274f3ca7237e00",
+          "path": "docs/project/bkl046-ztf-zubercal-nested-quadratic-20261207/riscontro.json",
+          "sha256": "74e052c5bf6d36e619d9c3637e9bac764eb20ff24662d4f164b1adf29f9c32f7"
+        }
+      ]
+    },
+    "ztfZubercalPs1Color": {
+      "afterPs1Color": {
+        "M20": {
+          "lowerCenteredP90": 0,
+          "ps1Stars": [
+            2008,
+            2232
+          ],
+          "severeM20Contrast": {
+            "archiveWithPs1Color": {
+              "medianMmag": -17.296280477814562,
+              "p90AbsCenteredMmag": 55.90902497495813
+            },
+            "archiveZeroColor": {
+              "medianMmag": -32.67256222504855,
+              "p90AbsCenteredMmag": 56.49995803833008
+            },
+            "colorP25P75": [
+              0.833899974822998,
+              1.1642236709594727
+            ],
+            "colorTerm": {
+              "medianMmag": 15.471108133834523,
+              "p90AbsCenteredMmag": 7.080476823456606
+            },
+            "first": "20180622292558",
+            "originalCommon": 2158,
+            "residualAfter": {
+              "medianMmag": 10.256989373302739,
+              "p90AbsCenteredMmag": 17.97038218518422
+            },
+            "residualBefore": {
+              "medianMmag": 26.27293072480441,
+              "p90AbsCenteredMmag": 17.601299285888672
+            },
+            "residualRedMinusBlueAfterMmag": -5.568161869570865,
+            "residualRedMinusBlueBeforeMmag": 5.900382995605469,
+            "second": "20180708267083",
+            "status": "MEASURED",
+            "validPs1Colors": 2018,
+            "zubercal": {
+              "medianMmag": -6.6509246826171875,
+              "p90AbsCenteredMmag": 55.7107925415039
+            }
+          }
+        },
+        "Orion": {
+          "lowerCenteredP90": 6,
+          "ps1Stars": [
+            362,
+            458
+          ],
+          "severeM20Contrast": null
+        }
+      },
+      "lowerP90Pairs": 7,
+      "medianCloserToZeroPairs": 11,
+      "pairedSample": {
+        "M20": {
+          "commonStars": [
+            2146,
+            2384
+          ],
+          "pairs": 6
+        },
+        "Orion": {
+          "commonStars": [
+            363,
+            459
+          ],
+          "pairs": 6
+        }
+      },
+      "sameOriginalDetections": true,
+      "sources": [
+        {
+          "commit": "d6e76fab640cbe3833404b7781837bc88c007f17",
+          "path": "docs/project/bkl046-ztf-zubercal-paired-photometry-20261207/riscontro-finale.json",
+          "sha256": "0413e1e613fe2e04f8c8d11f8611770933cf01460ab50bf1ae3d1d294eba82a3"
+        },
+        {
+          "commit": "b0bf88e7fa9dcc0423ed7466ac57ddad84b93265",
+          "path": "docs/project/bkl046-ztf-zubercal-ps1-color-control-20261207/riscontro.json",
+          "sha256": "b4ccbcb8924691a5981c466b867f4ded527469893c08b9179db0a2871206db65"
+        }
+      ]
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "ff74cd0cacb7fb537419e13ab4c639a6cd0d690e8502bb73cff4eb06790fc1ec",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V285",
+  "scientificClosures": 0
+}

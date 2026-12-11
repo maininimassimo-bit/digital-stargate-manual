@@ -1,0 +1,13 @@
+# BKL-046 · Conoscenza e rendiconto v337
+
+Il rendiconto v337 corregge l'attribuzione delle tre prove richiamate in v336. Larghezza PSF, deblend e astrometria di quel campione riguardano il campo ZTF 282, CCD 8, quadrante 1. La posizione catalogata di M20 è fuori da tutti i 20 ritagli verificati per quel campione. [Audit del campo](../bkl046-ztf-field282-identity-audit-20261208/README.md)
+
+Le nuove misure su M20 riguardano il CCD 11, quadrante 2. Nel 2019, due coppie con Luna alta hanno scarti locali positivi, ma una coppia di controllo con la Luna sotto l'orizzonte varia di 611 DN. Nel campione indipendente 2020–2025 a INFOBITS = 0, sette coppie lunari su 21 sono misurabili e tutte positive, con mediana 615,41 DN. Sono misurabili tre controlli su sette. Disponibilità dei dati, copertura temporale disuguale e possibile emissione diffusa nell'anello limitano il risultato al campione osservato. [Misura 2019](../bkl046-ztf-m20-local-masked-background-20261208/README.md) · [Controlli 2019](../bkl046-ztf-m20-held-dark-controls-20261208/README.md) · [Replica 2020–2025](../bkl046-ztf-m20-clean-replication-2020-2025-20261208/README.md)
+
+Il coordinatore comune R18 R2 ha le due revisioni tecniche sullo stesso soggetto. Il collaudo di perdita del custode verifica due descrittori BKL-051 in replica. Per la prova scientifica BKL-046 servono ancora le ricevute operative, la qualifica del launcher completo e l'ammissione R4. [Revisioni tecniche](../bkl046-api-probe-r4-comune-r18-r2-revisioni-20261208/README.md) · [Collaudo del custode](../bkl046-r18-r2-guardian-loss-20261208/README.md)
+
+Il v571 originario mantiene la propria impronta. La verifica del contenuto residuo registra 15 occorrenze e 14 contenuti distinti. Il trasferimento completo e il recupero indipendente della capsula restano da verificare dopo la conferma di destinatari, utilizzo e condizioni di distribuzione. [Verifica v571](../bkl046-v571-residual-content-inspection-20261208/README.md)
+
+Il rendiconto conserva 4.920 requisiti e 14.521 criteri di tracciabilità. Restano aperti 25 assi scientifici in sette famiglie e 19 criteri finali dell'Owner. Le chiusure scientifiche restano a zero. [Conoscenza v337](finali/conoscenza-v337.json) · [Rendiconto v337](finali/rendiconto-v337.json)
+
+Il manifest fonti.json indica commit, percorso, SHA-256 e dimensione delle 12 sorgenti. L'archivio include le sorgenti e il generatore. Due esecuzioni hanno prodotto gli stessi due documenti.

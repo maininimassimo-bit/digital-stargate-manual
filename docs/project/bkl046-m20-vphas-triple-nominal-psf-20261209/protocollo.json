@@ -1,0 +1,10 @@
+{
+ "schema":"BKL046_M20_VPHAS_PSF_SUPPORT_PROTOCOL_V1",
+ "targetFwhmArcsec":[2.0,3.0],
+ "truncatedAtSigma":4.0,
+ "confidenceThresholds":[90,100],
+ "inputFwhm":"per-CCD header SEEING in native pixels; local WCS scale measured at each point",
+ "kernel":"separable sampled Gaussian centered on true subpixel coordinate; all points in square stencil required",
+ "policy":"retain intersection with previous matched four-neighbor finite support and apply minimum confidence of each full stencil",
+ "scope":"nominal Gaussian response sensitivity, no kernel recovery or equivalence claim"
+}

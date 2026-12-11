@@ -1,0 +1,15 @@
+# BKL-046 · Controllo MARS DECam r con due campi
+
+**Aggiornamento sul controllo positivo.** Il CCD Orion resta un controllo di copertura geometrica. Con le tessere intere il rapporto stimato è circa 189 rispetto al massimo 63,16 del criterio documentato. L'idoneità di questo ingresso a MGC con limite attivo richiede verifica nativa. [Rilettura del limite di campo](BKL-046-MARS-DECAM-LIMITI-CAMPO-v1.md)
+
+Orion e M20 sono due pose DECam InstCal da 150 s sul CCD N5, nello stesso filtro r e con proiezione TPV. Nel campionamento geometrico, 1.089 punti su 1.089 di Orion ricadono nelle tessere MARS e nessuno dei 1.089 punti di M20 vi ricade. Orion identifica il campo della posa selezionata. Il centro nominale di M42 cade fuori dal CCD. Il controllo storico con IC 1805 rimane documentato nel [preflight v2](BKL-046-MARS-CONOSCENZA-PREFLIGHT-v2.json).
+
+Il classificatore richiede una calibrazione SPFC riuscita per campo e verifica le immagini calibrate usate nelle due invocazioni MGC. Orion deve produrre un modello positivo, rileggibile prima della calibrazione e dell'invocazione di M20. Solo una diagnosi terminale esplicita, univoca e già revisionata permette di classificare M20 come fuori copertura. Una risposta inattesa, assente o ambigua rimane distinta. Le due serie di regressione offline coprono 17 casi storici e 22 del nuovo controllo.
+
+La risposta DECam r candidata deriva dalla tabella DES DR1, senza l'atmosfera di riferimento e normalizzata a uno. Il pivot è 640,814 nm per la risposta strumentale media e 641,765 nm con atmosfera standard. Il modello atmosferico cambia il rapporto sintetico M20/Orion di circa 0,21% con una sorgente Gaia XP campionata per campo. Nelle immagini lo stesso rapporto misurato passa da 1,064 a 1,232 fra aperture di 3 e 7 pixel, a fronte di 1,248 atteso con la curva strumentale. L'apertura, le condizioni diverse tra pose e l'uso di una sola sorgente per campo limitano il confronto. La risposta candidata rappresenta la media del piano focale DECam. [Risposta ufficiale NOIRLab](https://noirlab.edu/science/programs/ctio/filters/Dark-Energy-Camera) · [Spettri Gaia DR3 elaborati da DPAC, tramite Gaia@AIP](https://gaia.aip.de/metadata/gaiadr3/xp_sampled_mean_spectrum/)
+
+Restano aperte la disponibilità e la configurazione XPSD Gaia DR3/SP, la qualifica del formato della risposta per SPFC, il collegamento al launcher e la qualifica dei messaggi diagnostici. Seguono le revisioni ARB e RQ e l'ammissione del coordinatore nella VM. Le evidenze archiviate attestano zero esecuzioni native e zero chiusure scientifiche.
+
+Il [file di conoscenza](BKL-046-MARS-CONOSCENZA-DECAM-v1.json) contiene le impronte delle evidenze. Il classificatore e la suite di regressione inclusi si eseguono dalla directory sotto indicata con `python -E -S -B test_decam.py`. I test usano ricevute, log nativi e prodotti calibrati simulati.
+
+- `bkl046-mars-decam-replay/preflight/`

@@ -1,0 +1,5 @@
+# BKL-046 — Composizione del candidato PJSR per Orione e M20
+
+Il file unico contiene il bundle con identificativi distinti per gli artefatti, seguito dal chiamante che controlla gli stessi identificativi nella ricevuta terminale M20 v2. Il banco esegue il file unico in un contesto JavaScript privo delle API native. Con ricevute coerenti effettua sei chiamate scientifiche simulate e cinque invii sullo stesso canale. I tre controlli di custodia respingono il riuso della baseline Orione, il riuso della baseline M20 come console e una baseline dichiarata con byte identici e identità diversa.
+
+La seconda composizione in una cartella separata riproduce il file PJSR e il riscontro. Il manifest rilegge le impronte del binario PixInsight e del coordinatore installati, dell'inventario dei FITS codificati e del riscontro R4 in replica. Il pacchetto congela solo il componente PJSR. L'ingresso nativo e il collegamento al servizio SCM richiedono completamento e revisione. Nessun avvio PixInsight e nessuna richiesta di ammissione.

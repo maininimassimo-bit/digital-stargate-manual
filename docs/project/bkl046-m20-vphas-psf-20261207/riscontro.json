@@ -1,0 +1,838 @@
+{
+  "diffusePsfTransferQualified": false,
+  "nativeExecutions": 0,
+  "pins": {
+    "BKL046-M20-VPHAS-Colore-Stelle-20261207/finale.json": "e311e53ba233527bad723a457aaaf2132130406c5a04abeedddcc53271570080",
+    "BKL046-M20-VPHAS-Colore-Stelle-20261207/misura.py": "d77b02b804bda2d6f3b1572509bbdf155bfba06470379aa75f9bb6b667f13a62",
+    "ha-full.fz": "e6f772533992da71b11343e85ce339ac46932a70d7eb130035c8975149573420",
+    "ha-weight.fz": "81e5011e5896c8d6c05e099e2dbdfd4a4cef3f34b08e613e3f48cb2daa1d0b00",
+    "i-full.fz": "bad5cfc21589326a09b965203bcf5f234446a3c41210dc561041ecab52183193",
+    "i-weight.fz": "8558c3f77153d0c5c6e8162716bfedd4f9bd3904b6adb9d7811fa89c42b35e45",
+    "protocollo.json": "da4c6e5effb73e7393a318a5249e4579c0694097a2c8801f795d366cdb2383dd",
+    "r-full.fz": "9814349fcf073d89bdda87f6a41dde8ec5a2051a0ed74a1acda36421f7b8e7d9",
+    "r-weight.fz": "50143a783c1b8c8dd960f708a74ebb44d1a60181175517a75a7ed5257ab1ba88"
+  },
+  "protocol": {
+    "aperturesNativePixels": [
+      3,
+      5,
+      8
+    ],
+    "backgroundAnnulusNativePixels": [
+      13,
+      17
+    ],
+    "centroidRadiusNativePixels": 8,
+    "matchRadiusArcsec": 0.6,
+    "maximumCandidatesPerCcd": 48,
+    "maximumRMag": 17.6,
+    "minimumConfidence": 90,
+    "minimumStarsPerHalf": 8,
+    "momentRadiusNativePixels": 9,
+    "normalizationRadiusNativePixels": 12,
+    "schema": "BKL046_M20_VPHAS_HELD_STELLAR_PSF_V1",
+    "scienceClosurePermitted": false,
+    "target": "broadest training-band median second-moment Gaussian",
+    "trainingSplit": "north/south halves of the accepted stars, reversed in the second fold",
+    "trimmedStampHalfWidth": 18
+  },
+  "result": {
+    "ccd": {
+      "85": {
+        "accepted": 6,
+        "candidates": 8,
+        "rejectionsByBand": {
+          "ha/CONFIDENCE": 1,
+          "ha/EDGE": 1,
+          "i/CONFIDENCE": 1,
+          "i/EDGE": 1,
+          "r/EDGE": 1
+        },
+        "status": "INSUFFICIENT_HELD_STARS"
+      },
+      "86": {
+        "accepted": 43,
+        "candidates": 48,
+        "folds": [
+          {
+            "fold": "trainSouth",
+            "kernelSigmaPixels": {
+              "ha": 0.22148506063017803,
+              "i": 0.0,
+              "r": 0.8037614267659184
+            },
+            "medianHeldEllipticityByBand": {
+              "ha": 0.024702821031986344,
+              "i": 0.01887794730670328,
+              "r": 0.020408636586371598
+            },
+            "medianHeldSigmaPixelsByBand": {
+              "ha": 2.9365486080158165,
+              "i": 2.9410127929577534,
+              "r": 2.843633355886434
+            },
+            "medianMatchedEnclosedFractionSpread": [
+              0.009671054190739964,
+              0.013941172934020862,
+              0.009903244106581666
+            ],
+            "medianMatchedHeldSigmaPixelsByBand": {
+              "ha": 2.9365570484370505,
+              "i": 2.9410127929577534,
+              "r": 2.920338399103585
+            },
+            "medianRawEnclosedFractionSpread": [
+              0.03806075805513462,
+              0.027994605687891028,
+              0.014005018796153568
+            ],
+            "p90MatchedSpread": [
+              0.02550040112916473,
+              0.02848510202611621,
+              0.02710009327905253
+            ],
+            "p90RawSpread": [
+              0.048432708651631004,
+              0.04243165272954309,
+              0.02913119236550814
+            ],
+            "testStars": 22,
+            "trainingWidthsPixels": {
+              "ha": 2.9443524007221242,
+              "i": 2.952671111336393,
+              "r": 2.8411677635373285
+            }
+          },
+          {
+            "fold": "trainNorth",
+            "kernelSigmaPixels": {
+              "ha": 0.16198308893688432,
+              "i": 0.0,
+              "r": 0.7505368649381731
+            },
+            "medianHeldEllipticityByBand": {
+              "ha": 0.02336916023742397,
+              "i": 0.011890687837352476,
+              "r": 0.019121894963300523
+            },
+            "medianHeldSigmaPixelsByBand": {
+              "ha": 2.9443524007221242,
+              "i": 2.952671111336393,
+              "r": 2.8411677635373285
+            },
+            "medianMatchedEnclosedFractionSpread": [
+              0.014027715569326471,
+              0.01829442099775913,
+              0.012682925722071303
+            ],
+            "medianMatchedHeldSigmaPixelsByBand": {
+              "ha": 2.944352401822557,
+              "i": 2.952671111336393,
+              "r": 2.908763914280431
+            },
+            "medianRawEnclosedFractionSpread": [
+              0.03822316165990364,
+              0.03055622505267175,
+              0.0155591213129328
+            ],
+            "p90MatchedSpread": [
+              0.02155563807335842,
+              0.026969008040264808,
+              0.020238286501060965
+            ],
+            "p90RawSpread": [
+              0.04695845464539322,
+              0.03764672919918077,
+              0.021001346296646406
+            ],
+            "testStars": 21,
+            "trainingWidthsPixels": {
+              "ha": 2.9365486080158165,
+              "i": 2.9410127929577534,
+              "r": 2.843633355886434
+            }
+          }
+        ],
+        "rejectionsByBand": {
+          "ha/EDGE": 1,
+          "i/CONFIDENCE": 3,
+          "i/EDGE": 1,
+          "i/MOMENT_OUTLIER": 1,
+          "r/EDGE": 1
+        },
+        "status": "MEASURED"
+      },
+      "87": {
+        "accepted": 44,
+        "candidates": 48,
+        "folds": [
+          {
+            "fold": "trainSouth",
+            "kernelSigmaPixels": {
+              "ha": 0.2932509102750631,
+              "i": 0.0,
+              "r": 0.7810865399401354
+            },
+            "medianHeldEllipticityByBand": {
+              "ha": 0.043900087037557156,
+              "i": 0.029345805434785988,
+              "r": 0.02897317773076974
+            },
+            "medianHeldSigmaPixelsByBand": {
+              "ha": 2.9667596524046607,
+              "i": 2.9621077920443755,
+              "r": 2.8745647805748593
+            },
+            "medianMatchedEnclosedFractionSpread": [
+              0.016408614263423382,
+              0.01811018422945898,
+              0.01762378892026567
+            ],
+            "medianMatchedHeldSigmaPixelsByBand": {
+              "ha": 2.9670686728093667,
+              "i": 2.9621077920443755,
+              "r": 2.945088768264407
+            },
+            "medianRawEnclosedFractionSpread": [
+              0.0370742456940214,
+              0.030248077331171963,
+              0.01784126818141535
+            ],
+            "p90MatchedSpread": [
+              0.031087396885709544,
+              0.04524938402305537,
+              0.034903399211322794
+            ],
+            "p90RawSpread": [
+              0.05265267199275304,
+              0.049205046946716305,
+              0.038534655516823155
+            ],
+            "testStars": 22,
+            "trainingWidthsPixels": {
+              "ha": 2.9482444426118244,
+              "i": 2.9627928361207876,
+              "r": 2.857979217365481
+            }
+          },
+          {
+            "fold": "trainNorth",
+            "kernelSigmaPixels": {
+              "ha": 0.0,
+              "i": 0.16607306658883045,
+              "r": 0.7338529535369019
+            },
+            "medianHeldEllipticityByBand": {
+              "ha": 0.040363032165336155,
+              "i": 0.03514101748854992,
+              "r": 0.029344937270247118
+            },
+            "medianHeldSigmaPixelsByBand": {
+              "ha": 2.9482444426118244,
+              "i": 2.9627928361207876,
+              "r": 2.857979217365481
+            },
+            "medianMatchedEnclosedFractionSpread": [
+              0.01355311823035299,
+              0.014502589190350856,
+              0.0139701506057196
+            ],
+            "medianMatchedHeldSigmaPixelsByBand": {
+              "ha": 2.9482444426118244,
+              "i": 2.962792838953604,
+              "r": 2.9214208215386757
+            },
+            "medianRawEnclosedFractionSpread": [
+              0.03872699826837775,
+              0.02592654554545082,
+              0.015573967858188098
+            ],
+            "p90MatchedSpread": [
+              0.025576388012280425,
+              0.03342784563124308,
+              0.02665074733449123
+            ],
+            "p90RawSpread": [
+              0.051053995814926464,
+              0.04637537323991324,
+              0.02682743004084749
+            ],
+            "testStars": 22,
+            "trainingWidthsPixels": {
+              "ha": 2.9667596524046607,
+              "i": 2.9621077920443755,
+              "r": 2.8745647805748593
+            }
+          }
+        ],
+        "rejectionsByBand": {
+          "i/CONFIDENCE": 4,
+          "r/CONFIDENCE": 3
+        },
+        "status": "MEASURED"
+      },
+      "88": {
+        "accepted": 46,
+        "candidates": 48,
+        "folds": [
+          {
+            "fold": "trainSouth",
+            "kernelSigmaPixels": {
+              "ha": 0.0,
+              "i": 0.21190283789220446,
+              "r": 0.7166034190846156
+            },
+            "medianHeldEllipticityByBand": {
+              "ha": 0.05716110310874156,
+              "i": 0.04889134729673983,
+              "r": 0.053050163188582244
+            },
+            "medianHeldSigmaPixelsByBand": {
+              "ha": 3.032961515992187,
+              "i": 3.0110338350583787,
+              "r": 2.9391426786017645
+            },
+            "medianMatchedEnclosedFractionSpread": [
+              0.019796054460168466,
+              0.011547826419994633,
+              0.011485985041459923
+            ],
+            "medianMatchedHeldSigmaPixelsByBand": {
+              "ha": 3.032961515992187,
+              "i": 3.0110368784419297,
+              "r": 2.9901773961369225
+            },
+            "medianRawEnclosedFractionSpread": [
+              0.04090309088532279,
+              0.023598850755693013,
+              0.012636424242523536
+            ],
+            "p90MatchedSpread": [
+              0.027456545684876286,
+              0.02542595576388867,
+              0.02225302052317424
+            ],
+            "p90RawSpread": [
+              0.048061076904734136,
+              0.03958442247696117,
+              0.026919986969493628
+            ],
+            "testStars": 23,
+            "trainingWidthsPixels": {
+              "ha": 3.0064019055615296,
+              "i": 2.99892474147939,
+              "r": 2.9197486120418374
+            }
+          },
+          {
+            "fold": "trainNorth",
+            "kernelSigmaPixels": {
+              "ha": 0.0,
+              "i": 0.3640478012888659,
+              "r": 0.7485291392532895
+            },
+            "medianHeldEllipticityByBand": {
+              "ha": 0.056411697870927924,
+              "i": 0.040022336455172836,
+              "r": 0.03949400998442243
+            },
+            "medianHeldSigmaPixelsByBand": {
+              "ha": 3.0064019055615296,
+              "i": 2.99892474147939,
+              "r": 2.9197486120418374
+            },
+            "medianMatchedEnclosedFractionSpread": [
+              0.01825406580308958,
+              0.01488996467182968,
+              0.013183885662247596
+            ],
+            "medianMatchedHeldSigmaPixelsByBand": {
+              "ha": 3.0064019055615296,
+              "i": 3.0035914202381324,
+              "r": 2.985801179430757
+            },
+            "medianRawEnclosedFractionSpread": [
+              0.03958236430755835,
+              0.026034730211119572,
+              0.015614356544759844
+            ],
+            "p90MatchedSpread": [
+              0.02569715565451237,
+              0.027301645915323424,
+              0.031865658705606786
+            ],
+            "p90RawSpread": [
+              0.05068861233322103,
+              0.03293327674741149,
+              0.031147070618734233
+            ],
+            "testStars": 23,
+            "trainingWidthsPixels": {
+              "ha": 3.032961515992187,
+              "i": 3.0110338350583787,
+              "r": 2.9391426786017645
+            }
+          }
+        ],
+        "rejectionsByBand": {
+          "ha/CONFIDENCE": 1,
+          "ha/EDGE": 1,
+          "i/CONFIDENCE": 1,
+          "i/EDGE": 1,
+          "r/CONFIDENCE": 1,
+          "r/EDGE": 1
+        },
+        "status": "MEASURED"
+      },
+      "93": {
+        "accepted": 37,
+        "candidates": 48,
+        "folds": [
+          {
+            "fold": "trainSouth",
+            "kernelSigmaPixels": {
+              "ha": 0.44436406729679734,
+              "i": 0.0,
+              "r": 0.8329811546417006
+            },
+            "medianHeldEllipticityByBand": {
+              "ha": 0.051182992049123355,
+              "i": 0.03845209204090749,
+              "r": 0.032848330186533437
+            },
+            "medianHeldSigmaPixelsByBand": {
+              "ha": 2.9847001020494064,
+              "i": 2.9721845174050823,
+              "r": 2.884799666990186
+            },
+            "medianMatchedEnclosedFractionSpread": [
+              0.017817896867297345,
+              0.017536594257024585,
+              0.013446915617032373
+            ],
+            "medianMatchedHeldSigmaPixelsByBand": {
+              "ha": 2.9993723084538115,
+              "i": 2.9721845174050823,
+              "r": 2.964223495765156
+            },
+            "medianRawEnclosedFractionSpread": [
+              0.04167373920103118,
+              0.028812103268985867,
+              0.017122642182781145
+            ],
+            "p90MatchedSpread": [
+              0.029592912189831795,
+              0.033149821414829715,
+              0.025221427171883422
+            ],
+            "p90RawSpread": [
+              0.0530402745729689,
+              0.048100064013136996,
+              0.028801400040736076
+            ],
+            "testStars": 19,
+            "trainingWidthsPixels": {
+              "ha": 2.943046131173794,
+              "i": 2.9764038628051788,
+              "r": 2.8574678214344544
+            }
+          },
+          {
+            "fold": "trainNorth",
+            "kernelSigmaPixels": {
+              "ha": 0.0,
+              "i": 0.273045588997984,
+              "r": 0.7657451145825543
+            },
+            "medianHeldEllipticityByBand": {
+              "ha": 0.04132666134192209,
+              "i": 0.018208274186627627,
+              "r": 0.02194039966561956
+            },
+            "medianHeldSigmaPixelsByBand": {
+              "ha": 2.943046131173794,
+              "i": 2.9764038628051788,
+              "r": 2.8574678214344544
+            },
+            "medianMatchedEnclosedFractionSpread": [
+              0.017386860748822924,
+              0.01907420246146041,
+              0.014252059534821393
+            ],
+            "medianMatchedHeldSigmaPixelsByBand": {
+              "ha": 2.943046131173794,
+              "i": 2.976664666457158,
+              "r": 2.927706451490189
+            },
+            "medianRawEnclosedFractionSpread": [
+              0.044084149475790424,
+              0.033356603188420875,
+              0.017750832597340394
+            ],
+            "p90MatchedSpread": [
+              0.02428547850266722,
+              0.0316070127018587,
+              0.025464517481329184
+            ],
+            "p90RawSpread": [
+              0.051438385388818696,
+              0.04023604676033184,
+              0.02803805745483999
+            ],
+            "testStars": 18,
+            "trainingWidthsPixels": {
+              "ha": 2.9847001020494064,
+              "i": 2.9721845174050823,
+              "r": 2.884799666990186
+            }
+          }
+        ],
+        "rejectionsByBand": {
+          "ha/CONFIDENCE": 4,
+          "ha/EDGE": 2,
+          "ha/MOMENT_OUTLIER": 2,
+          "i/CONFIDENCE": 3,
+          "i/EDGE": 2,
+          "i/MOMENT_OUTLIER": 1,
+          "r/CONFIDENCE": 6,
+          "r/EDGE": 2,
+          "r/MOMENT_OUTLIER": 2
+        },
+        "status": "MEASURED"
+      },
+      "94": {
+        "accepted": 43,
+        "candidates": 48,
+        "folds": [
+          {
+            "fold": "trainSouth",
+            "kernelSigmaPixels": {
+              "ha": 0.0,
+              "i": 0.14808843555691786,
+              "r": 0.8072882923302206
+            },
+            "medianHeldEllipticityByBand": {
+              "ha": 0.07049327375322434,
+              "i": 0.048097112096731176,
+              "r": 0.044603307299203365
+            },
+            "medianHeldSigmaPixelsByBand": {
+              "ha": 3.020391519683843,
+              "i": 2.989522755684405,
+              "r": 2.9047118259162676
+            },
+            "medianMatchedEnclosedFractionSpread": [
+              0.024180336911104744,
+              0.014397347282160189,
+              0.011423818566137556
+            ],
+            "medianMatchedHeldSigmaPixelsByBand": {
+              "ha": 3.020391519683843,
+              "i": 2.9895227557114836,
+              "r": 2.978773626268577
+            },
+            "medianRawEnclosedFractionSpread": [
+              0.04727088463141582,
+              0.03214759188196159,
+              0.015622109902266867
+            ],
+            "p90MatchedSpread": [
+              0.03463482170555981,
+              0.031926332651686554,
+              0.023993628079744478
+            ],
+            "p90RawSpread": [
+              0.06275457754372943,
+              0.05003425099466992,
+              0.028246272427107963
+            ],
+            "testStars": 22,
+            "trainingWidthsPixels": {
+              "ha": 2.9933725634095993,
+              "i": 2.9897071961360466,
+              "r": 2.8824581378469163
+            }
+          },
+          {
+            "fold": "trainNorth",
+            "kernelSigmaPixels": {
+              "ha": 0.0,
+              "i": 0.4307187312193396,
+              "r": 0.8278974215204794
+            },
+            "medianHeldEllipticityByBand": {
+              "ha": 0.046475546548361835,
+              "i": 0.025513177884819105,
+              "r": 0.027733021046173256
+            },
+            "medianHeldSigmaPixelsByBand": {
+              "ha": 2.9933725634095993,
+              "i": 2.9897071961360466,
+              "r": 2.8824581378469163
+            },
+            "medianMatchedEnclosedFractionSpread": [
+              0.013925172322434842,
+              0.012548096397829056,
+              0.010172233201758973
+            ],
+            "medianMatchedHeldSigmaPixelsByBand": {
+              "ha": 2.9933725634095993,
+              "i": 3.0022945266393695,
+              "r": 2.9612900387699677
+            },
+            "medianRawEnclosedFractionSpread": [
+              0.04213772043655151,
+              0.028338815259470462,
+              0.013551997810257954
+            ],
+            "p90MatchedSpread": [
+              0.01892295577795794,
+              0.02509972130858884,
+              0.02035829681993717
+            ],
+            "p90RawSpread": [
+              0.04928879772187278,
+              0.04310830649866648,
+              0.023650220187742432
+            ],
+            "testStars": 21,
+            "trainingWidthsPixels": {
+              "ha": 3.020391519683843,
+              "i": 2.989522755684405,
+              "r": 2.9047118259162676
+            }
+          }
+        ],
+        "rejectionsByBand": {
+          "ha/CONFIDENCE": 4,
+          "i/CONFIDENCE": 4,
+          "r/CONFIDENCE": 3
+        },
+        "status": "MEASURED"
+      },
+      "95": {
+        "accepted": 43,
+        "candidates": 48,
+        "folds": [
+          {
+            "fold": "trainSouth",
+            "kernelSigmaPixels": {
+              "ha": 0.0,
+              "i": 0.3859976312070417,
+              "r": 0.8538548031140633
+            },
+            "medianHeldEllipticityByBand": {
+              "ha": 0.08129594177717558,
+              "i": 0.05898152618215219,
+              "r": 0.04725184458574383
+            },
+            "medianHeldSigmaPixelsByBand": {
+              "ha": 3.0550344111344425,
+              "i": 3.019817505851406,
+              "r": 2.9569349261821154
+            },
+            "medianMatchedEnclosedFractionSpread": [
+              0.019581049940940065,
+              0.015751182165788358,
+              0.010290180958811956
+            ],
+            "medianMatchedHeldSigmaPixelsByBand": {
+              "ha": 3.0550344111344425,
+              "i": 3.026441920013542,
+              "r": 3.0308500283415967
+            },
+            "medianRawEnclosedFractionSpread": [
+              0.0455826889107572,
+              0.02617888036615562,
+              0.013339686750832469
+            ],
+            "p90MatchedSpread": [
+              0.03148974517731605,
+              0.03577042761041715,
+              0.02981459962013949
+            ],
+            "p90RawSpread": [
+              0.05427369610058265,
+              0.03693960308253783,
+              0.027286805039634925
+            ],
+            "testStars": 22,
+            "trainingWidthsPixels": {
+              "ha": 3.02283191964095,
+              "i": 2.998085829842559,
+              "r": 2.8997318478782197
+            }
+          },
+          {
+            "fold": "trainNorth",
+            "kernelSigmaPixels": {
+              "ha": 0.0,
+              "i": 0.46253376586900563,
+              "r": 0.7679655562197679
+            },
+            "medianHeldEllipticityByBand": {
+              "ha": 0.06346539095768888,
+              "i": 0.051487443000169275,
+              "r": 0.03818616433338373
+            },
+            "medianHeldSigmaPixelsByBand": {
+              "ha": 3.02283191964095,
+              "i": 2.998085829842559,
+              "r": 2.8997318478782197
+            },
+            "medianMatchedEnclosedFractionSpread": [
+              0.020471862891186965,
+              0.015523901474102542,
+              0.011633530201967113
+            ],
+            "medianMatchedHeldSigmaPixelsByBand": {
+              "ha": 3.02283191964095,
+              "i": 3.015371839777198,
+              "r": 2.9666803538803084
+            },
+            "medianRawEnclosedFractionSpread": [
+              0.04495477331518033,
+              0.027307689389530432,
+              0.012643248886381131
+            ],
+            "p90MatchedSpread": [
+              0.032399451613437824,
+              0.033033935584766194,
+              0.022280102266064028
+            ],
+            "p90RawSpread": [
+              0.058240082828279305,
+              0.04396140722213837,
+              0.025888565503708882
+            ],
+            "testStars": 21,
+            "trainingWidthsPixels": {
+              "ha": 3.0550344111344425,
+              "i": 3.019817505851406,
+              "r": 2.9569349261821154
+            }
+          }
+        ],
+        "rejectionsByBand": {
+          "ha/CONFIDENCE": 3,
+          "i/CONFIDENCE": 5,
+          "r/CONFIDENCE": 4
+        },
+        "status": "MEASURED"
+      },
+      "96": {
+        "accepted": 47,
+        "candidates": 48,
+        "folds": [
+          {
+            "fold": "trainSouth",
+            "kernelSigmaPixels": {
+              "ha": 0.0,
+              "i": 0.4302259309479005,
+              "r": 0.8450118676805921
+            },
+            "medianHeldEllipticityByBand": {
+              "ha": 0.07853078613661635,
+              "i": 0.06429654321746592,
+              "r": 0.056406000489376995
+            },
+            "medianHeldSigmaPixelsByBand": {
+              "ha": 3.0669716394688775,
+              "i": 3.0420955118910724,
+              "r": 2.939508024284381
+            },
+            "medianMatchedEnclosedFractionSpread": [
+              0.025247022848138595,
+              0.01659453622771906,
+              0.012975888587120565
+            ],
+            "medianMatchedHeldSigmaPixelsByBand": {
+              "ha": 3.0669716394688775,
+              "i": 3.0538088396811904,
+              "r": 3.017364420348989
+            },
+            "medianRawEnclosedFractionSpread": [
+              0.05375876886250108,
+              0.03457534037814308,
+              0.016496108503047058
+            ],
+            "p90MatchedSpread": [
+              0.02986062923112186,
+              0.03322543005611903,
+              0.024124293531747366
+            ],
+            "p90RawSpread": [
+              0.06003810333025457,
+              0.05122420942050108,
+              0.028106227161329943
+            ],
+            "testStars": 24,
+            "trainingWidthsPixels": {
+              "ha": 3.0442776017090716,
+              "i": 3.013723903181502,
+              "r": 2.924650587633759
+            }
+          },
+          {
+            "fold": "trainNorth",
+            "kernelSigmaPixels": {
+              "ha": 0.0,
+              "i": 0.3898332128469935,
+              "r": 0.8749900642145308
+            },
+            "medianHeldEllipticityByBand": {
+              "ha": 0.07443738863821792,
+              "i": 0.06024739010327751,
+              "r": 0.0571539899028789
+            },
+            "medianHeldSigmaPixelsByBand": {
+              "ha": 3.0442776017090716,
+              "i": 3.013723903181502,
+              "r": 2.924650587633759
+            },
+            "medianMatchedEnclosedFractionSpread": [
+              0.01688326386693645,
+              0.011443991151896538,
+              0.009379208910048842
+            ],
+            "medianMatchedHeldSigmaPixelsByBand": {
+              "ha": 3.0442776017090716,
+              "i": 3.0210722304616215,
+              "r": 3.008473716467826
+            },
+            "medianRawEnclosedFractionSpread": [
+              0.04660854067146197,
+              0.02708060128929546,
+              0.01286661146360002
+            ],
+            "p90MatchedSpread": [
+              0.02426238272082707,
+              0.023329761153108097,
+              0.020668550347578085
+            ],
+            "p90RawSpread": [
+              0.05775604308569291,
+              0.04042730222426114,
+              0.02146373077174233
+            ],
+            "testStars": 23,
+            "trainingWidthsPixels": {
+              "ha": 3.0669716394688775,
+              "i": 3.0420955118910724,
+              "r": 2.939508024284381
+            }
+          }
+        ],
+        "rejectionsByBand": {
+          "ha/CONFIDENCE": 1,
+          "i/CONFIDENCE": 1
+        },
+        "status": "MEASURED"
+      }
+    },
+    "testedFolds": 14
+  },
+  "sameSourceInThreeBands": true,
+  "schema": "BKL046_M20_VPHAS_HELD_STELLAR_PSF_V1",
+  "scientificClosures": 0
+}

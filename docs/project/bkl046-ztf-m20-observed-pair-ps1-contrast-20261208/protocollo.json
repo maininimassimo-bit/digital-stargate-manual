@@ -1,0 +1,15 @@
+{
+  "schema": "BKL046_ZTF_M20_PAIR_PS1_CONTRAST_PROTOCOL_V1",
+  "observedPairsSha256": "fe6ae786aa8f8d09c35a13d3bb0be2985509445b66a3ee95938897224bdb4935",
+  "isolatedPhotometrySha256": "f7ced88d7603d03aa7579f1f71a092b392cf7c62a95aab5895a48acd92b2babe",
+  "minimumIndependentZeroPointStarsPerVisit": 20,
+  "separationBinsArcsec": [[2,3],[3,4.5],[4.5,6]],
+  "zeroPointTransfer": "Median PS1 r minus ZTF empirical-fit magnitude from the archived isolated controls in each visit. Reject any control identifier shared with the observed pairs.",
+  "endpoints": [
+    "faint single and joint magnitude residuals against PS1 before and after the isolated-star offset",
+    "joint faint minus bright contrast against PS1; identical dependence on the scalar exposure zero point",
+    "joint total magnitude against the sum of PS1 fluxes after the isolated-star offset"
+  ],
+  "aggregation": "For each observed pair and each endpoint, take the median over visits first. Then summarize pair-level statistics in the predeclared separation bins.",
+  "scope": "PS1 catalog photometry is an external catalog comparison with shared position priors, possible blend bias, passband differences and epoch variability. No absolute single-source truth or native PixInsight claim."
+}

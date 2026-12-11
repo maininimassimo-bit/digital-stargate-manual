@@ -1,0 +1,7 @@
+# I dodici canali del padre BKL-046 MARS/ZTF v9
+
+Il padre ricava gli endpoint dai supervisori effettivamente predisposti e li confronta con il piano. I pin dei canali sono inclusi nello script di avvio custodito. Il padre rilegge l'impronta di quello script prima di richiedere il permesso di lancio. La conferma iniziale verifica gli handle di custodia. Il gruppo apre tutti i listener prima del lancio e associa ogni connessione allo stesso figlio Windows. Gli stadi di M20 richiedono il consenso della propria invocazione.
+
+La replica usa un figlio Node, dodici pipe Windows, il lettore R4 su un registro NTFS isolato, i blocchi effettivi sullo script generato e i protocolli di conferma iniziale, verifica continuativa e trasporto Gaia. Nel caso nominale ha completato e chiuso tutti e dodici i canali. Il banco ha respinto una coppia di endpoint scambiata prima di creare il figlio e ha arrestato il flusso avviato quando mancava il consenso M20.
+
+I gestori scientifici, XSPD e il terminale della replica forniscono esiti simulati. Il padre operativo deve ancora istanziare i verificatori scientifici effettivi e collegare il riscontro terminale alla chiusura naturale prima delle revisioni e dell'ammissione R4. Nessun avvio PixInsight né scrittura nel registro canonico.

@@ -1,0 +1,35 @@
+{
+  "schema": "BKL046_R18_V5_ARB_TECHNICAL_FIXTURE_DECISION_V1",
+  "decision": "APPROVED_TECHNICAL_FOR_DIAGNOSTIC_FIXTURE_RETRY",
+  "scope": "V5 isolated temporary station diagnostic retry under normal Windows consent",
+  "pins": {
+    "diagnostica.py": "C602095DD7D4CF59F5323A54779FA5CC32446BCB8D9662173F9882F31FAF5C00",
+    "protocollo.json": "D4A87E72E49219A48ADC5789620E67E6A88A4B090278457D64B737EF261D6E8B",
+    "prova-chiusura.py": "258A97F7BF0F55887A35370CBD91130F711992353DDABE493268616F6BE5A7C6",
+    "attesta.py": "D1EBA3CCB207A581A6E7563612588D4656248AAC2E71B2B26D6132AD4C786591",
+    "broker.py": "F42A31BCECA62571D1F3D17432591D07931C8FCFA09E703CB6B73433D0A0FCDF",
+    "preflight.json": "7810FAC3A61CBD9497077ACCBA04048F90569F552552263C5F87753EFB3629D0",
+    "riscontro-simulato.json": "DAB71846D46FD5CD3521E90CAD0BF7559F63C28235CBFC790D0D67C1BCD26876"
+  },
+  "review": {
+    "operationalDelta": "Only allowed observation requests READ_CONTROL | WINSTA_READATTRIBUTES (0x00020002). Absence and retirement probes request READ_CONTROL (0x00020000).",
+    "source": "https://learn.microsoft.com/en-us/windows/win32/winstation/window-station-security-and-access-rights",
+    "independentPreflightExit": 0,
+    "independentSimulationExit": 0,
+    "byteIdenticalReplayReports": true,
+    "observedSession": 2,
+    "observedConnectionState": 0,
+    "runtimeFilesHeld": 781,
+    "localChildControls": 4,
+    "requiredLiveObservations": [
+      "UOI_FLAGS succeeds on the disposable stations",
+      "Restricted same-child station and library observations",
+      "Exact broker termination and temporary station retirement"
+    ]
+  },
+  "signed": false,
+  "liveExecutedDuringReview": false,
+  "productionQualified": false,
+  "authorizesAdmission": false,
+  "pixInsightStarted": false
+}

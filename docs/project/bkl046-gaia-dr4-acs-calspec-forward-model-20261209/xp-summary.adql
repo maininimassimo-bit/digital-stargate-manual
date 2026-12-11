@@ -1,0 +1,3 @@
+SELECT f.source_id,f.has_xp,x.*
+FROM gaiadr4.all_source_flags AS f JOIN gaiadr4.xp_summary AS x ON f.source_id=x.source_id
+WHERE f.source_id IN (3348071631670500736,3944400490365194368)\n

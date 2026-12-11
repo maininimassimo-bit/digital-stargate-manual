@@ -1,0 +1,7 @@
+# BKL-046 — Ripristino byte per byte della capsula storica v571
+
+Due letture hanno recuperato da un commit GitHub fissato 22 membri diretti. Il ripristino ricomprime quei membri e inserisce i dieci flussi compressi e le strutture ZIP conservati nel supplemento locale. Ogni flusso e ogni struttura sono verificati prima del montaggio. In entrambe le letture lo ZIP ripristinato ha la stessa lunghezza di 35.754.463 byte e lo stesso SHA-256 dell'originale. Il verificatore storico ha inoltre confermato il file di conoscenza integrale v1.146 di 1.153.824.341 byte.
+
+Il supplemento costa 34.811.576 byte e resta sulle copie fisiche H: e K:. Il ripristino di prova usa il supplemento e gli oggetti Git del commit indicato, con il manifesto storico fissato. Il verificatore distingue il recupero dei byte esatti dello ZIP dalla precedente ricostruzione dei soli contenuti. La rilettura interamente da GitHub e la decisione sulla distribuzione dei contenuti misti restano aperte.
+
+Per riprodurre usare Python 3.12 e GitHub CLI. Passare a ripristina.py il volume con i banchi fissati, la directory con supplemento-locale.zip, la modalità verify e una nuova directory di uscita. La modalità supplement si usa solo per preparare un supplemento dagli originali presenti. Il publisher storico non è stato eseguito. Su GitHub sono pubblicati il codice e il riscontro aggregato. [Commit dei membri riletti](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/c0d633dbc6b9f53ffaef489eed1a75285359c05e)

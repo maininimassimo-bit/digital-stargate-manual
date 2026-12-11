@@ -1,0 +1,52 @@
+{
+  "schema": "BKL046_IGAPS_V7_LAUNCHER_FIXTURE_V1",
+  "subjectSha256": "6907e92810b69e55e7306e6ea8a854054600da480ef4d733a33e4a7efe718921",
+  "results": [
+    {
+      "scenario": "normal",
+      "calls": [
+        "admit",
+        "archive",
+        "finish",
+        "release",
+        "readback"
+      ],
+      "replayRejected": true
+    },
+    {
+      "scenario": "lost-ack",
+      "calls": [
+        "admit",
+        "archive",
+        "finish",
+        "release",
+        "readback"
+      ],
+      "replayRejected": true
+    },
+    {
+      "scenario": "missing-durable",
+      "calls": [
+        "admit",
+        "archive",
+        "finish",
+        "release",
+        "readback"
+      ],
+      "replayRejected": true
+    },
+    {
+      "scenario": "numerical-rejection",
+      "calls": [
+        "admit",
+        "rejection",
+        "retained"
+      ],
+      "replayRejected": true
+    }
+  ],
+  "distinctArchiveVolumes": true,
+  "liveAdmission": false,
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

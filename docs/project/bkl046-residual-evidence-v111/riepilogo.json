@@ -1,0 +1,1538 @@
+{
+  "axis": "NOISE_FLUX/3",
+  "catalogueSha256": "aa6c564df4d673fed01a263d10d94f8943a9925cf26d3dc8245fb5ba89f71cca",
+  "cohortSha256": "3f055e58aadc710e6749b236d0adb90ab905b18d0c15f64aec4e09ef664bc308",
+  "designSha256": "231face51cc8808e094fd51e7c1af3723a573d69c7a05ed2bfd4e1e931dfe7d4",
+  "detailsSha256": "0eb1d415577e6813ffc49be7e6a2df41ce6fe12708536364fa7c2e18edcae1f8",
+  "directionalReplication": true,
+  "eligiblePairs": 8,
+  "evaluable": true,
+  "fields": [
+    {
+      "byCCD": [
+        {
+          "ccd": 1,
+          "medianSignedFractionalDifference": 0.019144120150547922,
+          "n": 40,
+          "negative": 6,
+          "withinOneSigma": 21,
+          "withinTwoSigma": 38
+        },
+        {
+          "ccd": 2,
+          "medianSignedFractionalDifference": -0.03813418067460106,
+          "n": 47,
+          "negative": 44,
+          "withinOneSigma": 11,
+          "withinTwoSigma": 44
+        },
+        {
+          "ccd": 3,
+          "medianSignedFractionalDifference": 0.018640366563177756,
+          "n": 63,
+          "negative": 12,
+          "withinOneSigma": 45,
+          "withinTwoSigma": 62
+        },
+        {
+          "ccd": 4,
+          "medianSignedFractionalDifference": 0.0007059119065352399,
+          "n": 80,
+          "negative": 40,
+          "withinOneSigma": 37,
+          "withinTwoSigma": 64
+        }
+      ],
+      "byMagnitude": [
+        {
+          "bin": 0,
+          "medianSignedFractionalDifference": 0.005773910115386151,
+          "n": 49,
+          "negative": 22,
+          "withinOneSigma": 25,
+          "withinTwoSigma": 44
+        },
+        {
+          "bin": 1,
+          "medianSignedFractionalDifference": 0.006437041548193315,
+          "n": 181,
+          "negative": 80,
+          "withinOneSigma": 89,
+          "withinTwoSigma": 164
+        }
+      ],
+      "field": "7072",
+      "folds": [
+        {
+          "ccd": 1,
+          "positiveTest": 40,
+          "scale": 1.0885239499249872,
+          "scored": 40,
+          "trainingCCDs": [
+            2,
+            3,
+            4
+          ],
+          "trainingStars": 190
+        },
+        {
+          "ccd": 2,
+          "positiveTest": 47,
+          "scale": 1.1022314938618296,
+          "scored": 47,
+          "trainingCCDs": [
+            1,
+            3,
+            4
+          ],
+          "trainingStars": 183
+        },
+        {
+          "ccd": 3,
+          "positiveTest": 63,
+          "scale": 1.0812607947925992,
+          "scored": 63,
+          "trainingCCDs": [
+            1,
+            2,
+            4
+          ],
+          "trainingStars": 167
+        },
+        {
+          "ccd": 4,
+          "positiveTest": 80,
+          "scale": 1.0954879236807233,
+          "scored": 80,
+          "trainingCCDs": [
+            1,
+            2,
+            3
+          ],
+          "trainingStars": 150
+        }
+      ],
+      "night": "2003-11-03",
+      "nonpositive": 0,
+      "overall": {
+        "medianSignedFractionalDifference": 0.006431404705720287,
+        "n": 230,
+        "negative": 102,
+        "withinOneSigma": 114,
+        "withinTwoSigma": 208
+      },
+      "runs": [
+        372248,
+        372251
+      ],
+      "selection": {
+        "counts": {
+          "ACCEPTED_APERTURE": 230,
+          "CATALOGUE_NEIGHBOR": 724,
+          "MAGNITUDE": 177,
+          "PARTNER_GEOMETRY": 151,
+          "PARTNER_QUALITY": 76,
+          "PROPER_MOTION": 17,
+          "REFERENCE_GEOMETRY": 517,
+          "REFERENCE_QUALITY": 155
+        },
+        "geometryAndQualityByCCD": {
+          "1": 40,
+          "2": 47,
+          "3": 63,
+          "4": 80
+        },
+        "mask": {
+          "eligible": 27,
+          "gaiaSources": 2047,
+          "masked": 7,
+          "maskedTileKeys": [
+            [
+              2,
+              1600,
+              1344
+            ],
+            [
+              2,
+              1088,
+              2624
+            ],
+            [
+              3,
+              448,
+              1600
+            ],
+            [
+              4,
+              320,
+              192
+            ],
+            [
+              4,
+              1728,
+              320
+            ],
+            [
+              4,
+              960,
+              2368
+            ],
+            [
+              4,
+              1344,
+              3136
+            ]
+          ],
+          "propagated": 2027,
+          "referenceUtc": "2003-11-03T22:31:18.8",
+          "retained": 20
+        }
+      }
+    },
+    {
+      "byCCD": [
+        {
+          "ccd": 1,
+          "medianSignedFractionalDifference": 0.031712485575883735,
+          "n": 29,
+          "negative": 7,
+          "withinOneSigma": 11,
+          "withinTwoSigma": 21
+        },
+        {
+          "ccd": 2,
+          "medianSignedFractionalDifference": -0.028455205559015304,
+          "n": 24,
+          "negative": 24,
+          "withinOneSigma": 12,
+          "withinTwoSigma": 24
+        },
+        {
+          "ccd": 3,
+          "medianSignedFractionalDifference": -0.014541083026085672,
+          "n": 39,
+          "negative": 23,
+          "withinOneSigma": 18,
+          "withinTwoSigma": 34
+        },
+        {
+          "ccd": 4,
+          "medianSignedFractionalDifference": 0.01088206073720895,
+          "n": 69,
+          "negative": 22,
+          "withinOneSigma": 34,
+          "withinTwoSigma": 50
+        }
+      ],
+      "byMagnitude": [
+        {
+          "bin": 0,
+          "medianSignedFractionalDifference": 0.005901455094746741,
+          "n": 47,
+          "negative": 19,
+          "withinOneSigma": 29,
+          "withinTwoSigma": 38
+        },
+        {
+          "bin": 1,
+          "medianSignedFractionalDifference": -0.0001031769645533922,
+          "n": 114,
+          "negative": 57,
+          "withinOneSigma": 46,
+          "withinTwoSigma": 91
+        }
+      ],
+      "field": "7165",
+      "folds": [
+        {
+          "ccd": 1,
+          "positiveTest": 29,
+          "scale": 1.2713580799457904,
+          "scored": 29,
+          "trainingCCDs": [
+            2,
+            3,
+            4
+          ],
+          "trainingStars": 132
+        },
+        {
+          "ccd": 2,
+          "positiveTest": 24,
+          "scale": 1.2833784834645445,
+          "scored": 24,
+          "trainingCCDs": [
+            1,
+            3,
+            4
+          ],
+          "trainingStars": 137
+        },
+        {
+          "ccd": 3,
+          "positiveTest": 39,
+          "scale": 1.2773485606320545,
+          "scored": 39,
+          "trainingCCDs": [
+            1,
+            2,
+            4
+          ],
+          "trainingStars": 122
+        },
+        {
+          "ccd": 4,
+          "positiveTest": 69,
+          "scale": 1.2678913222641532,
+          "scored": 69,
+          "trainingCCDs": [
+            1,
+            2,
+            3
+          ],
+          "trainingStars": 92
+        }
+      ],
+      "night": "2003-11-14",
+      "nonpositive": 0,
+      "overall": {
+        "medianSignedFractionalDifference": 0.0037705319198055825,
+        "n": 161,
+        "negative": 76,
+        "withinOneSigma": 75,
+        "withinTwoSigma": 129
+      },
+      "runs": [
+        374970,
+        374973
+      ],
+      "selection": {
+        "counts": {
+          "ACCEPTED_APERTURE": 161,
+          "CATALOGUE_NEIGHBOR": 175,
+          "MAGNITUDE": 68,
+          "PARTNER_GEOMETRY": 95,
+          "PARTNER_QUALITY": 48,
+          "PROPER_MOTION": 6,
+          "REFERENCE_GEOMETRY": 213,
+          "REFERENCE_QUALITY": 74
+        },
+        "geometryAndQualityByCCD": {
+          "1": 29,
+          "2": 24,
+          "3": 39,
+          "4": 69
+        },
+        "mask": {
+          "eligible": 39,
+          "gaiaSources": 840,
+          "masked": 4,
+          "maskedTileKeys": [
+            [
+              1,
+              832,
+              3392
+            ],
+            [
+              2,
+              960,
+              320
+            ],
+            [
+              4,
+              1088,
+              2624
+            ],
+            [
+              4,
+              320,
+              3520
+            ]
+          ],
+          "propagated": 834,
+          "referenceUtc": "2003-11-14T00:12:31.4",
+          "retained": 35
+        }
+      }
+    },
+    {
+      "byCCD": [
+        {
+          "ccd": 1,
+          "medianSignedFractionalDifference": 0.011079990369948847,
+          "n": 11,
+          "negative": 2,
+          "withinOneSigma": 11,
+          "withinTwoSigma": 11
+        },
+        {
+          "ccd": 2,
+          "medianSignedFractionalDifference": -0.028813370825753366,
+          "n": 12,
+          "negative": 11,
+          "withinOneSigma": 5,
+          "withinTwoSigma": 11
+        },
+        {
+          "ccd": 3,
+          "medianSignedFractionalDifference": -0.00264083082545577,
+          "n": 31,
+          "negative": 16,
+          "withinOneSigma": 23,
+          "withinTwoSigma": 30
+        },
+        {
+          "ccd": 4,
+          "medianSignedFractionalDifference": 0.011042930082404772,
+          "n": 31,
+          "negative": 11,
+          "withinOneSigma": 23,
+          "withinTwoSigma": 31
+        }
+      ],
+      "byMagnitude": [
+        {
+          "bin": 0,
+          "medianSignedFractionalDifference": 0.00324069329516034,
+          "n": 15,
+          "negative": 6,
+          "withinOneSigma": 10,
+          "withinTwoSigma": 13
+        },
+        {
+          "bin": 1,
+          "medianSignedFractionalDifference": 0.00013865050111894108,
+          "n": 70,
+          "negative": 34,
+          "withinOneSigma": 52,
+          "withinTwoSigma": 70
+        }
+      ],
+      "field": "0060",
+      "folds": [
+        {
+          "ccd": 1,
+          "positiveTest": 11,
+          "scale": 1.0244132267159143,
+          "scored": 11,
+          "trainingCCDs": [
+            2,
+            3,
+            4
+          ],
+          "trainingStars": 74
+        },
+        {
+          "ccd": 2,
+          "positiveTest": 12,
+          "scale": 1.031860074908964,
+          "scored": 12,
+          "trainingCCDs": [
+            1,
+            3,
+            4
+          ],
+          "trainingStars": 73
+        },
+        {
+          "ccd": 3,
+          "positiveTest": 31,
+          "scale": 1.028351311813542,
+          "scored": 31,
+          "trainingCCDs": [
+            1,
+            2,
+            4
+          ],
+          "trainingStars": 54
+        },
+        {
+          "ccd": 4,
+          "positiveTest": 31,
+          "scale": 1.0231753544447504,
+          "scored": 31,
+          "trainingCCDs": [
+            1,
+            2,
+            3
+          ],
+          "trainingStars": 54
+        }
+      ],
+      "night": "2003-12-07",
+      "nonpositive": 0,
+      "overall": {
+        "medianSignedFractionalDifference": 0.0005427321642583811,
+        "n": 85,
+        "negative": 40,
+        "withinOneSigma": 62,
+        "withinTwoSigma": 83
+      },
+      "runs": [
+        379723,
+        379726
+      ],
+      "selection": {
+        "counts": {
+          "ACCEPTED_APERTURE": 85,
+          "CATALOGUE_NEIGHBOR": 45,
+          "MAGNITUDE": 59,
+          "PARTNER_GEOMETRY": 46,
+          "PARTNER_QUALITY": 24,
+          "PROPER_MOTION": 1,
+          "REFERENCE_GEOMETRY": 146,
+          "REFERENCE_QUALITY": 43
+        },
+        "geometryAndQualityByCCD": {
+          "1": 11,
+          "2": 12,
+          "3": 31,
+          "4": 31
+        },
+        "mask": {
+          "eligible": 58,
+          "gaiaSources": 449,
+          "masked": 4,
+          "maskedTileKeys": [
+            [
+              2,
+              1344,
+              320
+            ],
+            [
+              3,
+              448,
+              2368
+            ],
+            [
+              4,
+              1088,
+              960
+            ],
+            [
+              4,
+              448,
+              2240
+            ]
+          ],
+          "propagated": 447,
+          "referenceUtc": "2003-12-07T21:52:00.3",
+          "retained": 54
+        }
+      }
+    },
+    {
+      "byCCD": [
+        {
+          "ccd": 1,
+          "medianSignedFractionalDifference": 0.023566050047914847,
+          "n": 47,
+          "negative": 2,
+          "withinOneSigma": 33,
+          "withinTwoSigma": 41
+        },
+        {
+          "ccd": 2,
+          "medianSignedFractionalDifference": -0.03920383248635606,
+          "n": 50,
+          "negative": 50,
+          "withinOneSigma": 10,
+          "withinTwoSigma": 46
+        },
+        {
+          "ccd": 3,
+          "medianSignedFractionalDifference": -0.006412020327428969,
+          "n": 78,
+          "negative": 48,
+          "withinOneSigma": 50,
+          "withinTwoSigma": 77
+        },
+        {
+          "ccd": 4,
+          "medianSignedFractionalDifference": 0.014495387552304716,
+          "n": 85,
+          "negative": 23,
+          "withinOneSigma": 57,
+          "withinTwoSigma": 75
+        }
+      ],
+      "byMagnitude": [
+        {
+          "bin": 0,
+          "medianSignedFractionalDifference": -0.005430638254282076,
+          "n": 61,
+          "negative": 33,
+          "withinOneSigma": 30,
+          "withinTwoSigma": 54
+        },
+        {
+          "bin": 1,
+          "medianSignedFractionalDifference": 0.005284244644297203,
+          "n": 199,
+          "negative": 90,
+          "withinOneSigma": 120,
+          "withinTwoSigma": 185
+        }
+      ],
+      "field": "0429",
+      "folds": [
+        {
+          "ccd": 1,
+          "positiveTest": 47,
+          "scale": 0.9387189234169062,
+          "scored": 47,
+          "trainingCCDs": [
+            2,
+            3,
+            4
+          ],
+          "trainingStars": 213
+        },
+        {
+          "ccd": 2,
+          "positiveTest": 50,
+          "scale": 0.9525966155736707,
+          "scored": 50,
+          "trainingCCDs": [
+            1,
+            3,
+            4
+          ],
+          "trainingStars": 210
+        },
+        {
+          "ccd": 3,
+          "positiveTest": 78,
+          "scale": 0.9481917726762245,
+          "scored": 78,
+          "trainingCCDs": [
+            1,
+            2,
+            4
+          ],
+          "trainingStars": 182
+        },
+        {
+          "ccd": 4,
+          "positiveTest": 85,
+          "scale": 0.9406373234760181,
+          "scored": 85,
+          "trainingCCDs": [
+            1,
+            2,
+            3
+          ],
+          "trainingStars": 175
+        }
+      ],
+      "night": "2003-10-12",
+      "nonpositive": 0,
+      "overall": {
+        "medianSignedFractionalDifference": 0.003986693473824492,
+        "n": 260,
+        "negative": 123,
+        "withinOneSigma": 150,
+        "withinTwoSigma": 239
+      },
+      "runs": [
+        367374,
+        367377
+      ],
+      "selection": {
+        "counts": {
+          "ACCEPTED_APERTURE": 260,
+          "CATALOGUE_NEIGHBOR": 242,
+          "MAGNITUDE": 96,
+          "PARTNER_GEOMETRY": 123,
+          "PARTNER_QUALITY": 10,
+          "PROPER_MOTION": 8,
+          "REFERENCE_GEOMETRY": 317,
+          "REFERENCE_QUALITY": 13
+        },
+        "geometryAndQualityByCCD": {
+          "1": 47,
+          "2": 50,
+          "3": 78,
+          "4": 85
+        },
+        "mask": {
+          "eligible": 353,
+          "gaiaSources": 1069,
+          "masked": 36,
+          "maskedTileKeys": [
+            [
+              1,
+              64,
+              576
+            ],
+            [
+              1,
+              960,
+              704
+            ],
+            [
+              1,
+              960,
+              960
+            ],
+            [
+              1,
+              192,
+              1600
+            ],
+            [
+              1,
+              704,
+              1600
+            ],
+            [
+              1,
+              448,
+              1856
+            ],
+            [
+              1,
+              704,
+              1984
+            ],
+            [
+              1,
+              64,
+              2240
+            ],
+            [
+              1,
+              576,
+              2752
+            ],
+            [
+              2,
+              960,
+              192
+            ],
+            [
+              2,
+              1600,
+              1472
+            ],
+            [
+              2,
+              1088,
+              1856
+            ],
+            [
+              2,
+              1472,
+              1984
+            ],
+            [
+              2,
+              1728,
+              1984
+            ],
+            [
+              2,
+              1216,
+              2496
+            ],
+            [
+              3,
+              1472,
+              704
+            ],
+            [
+              3,
+              1344,
+              1088
+            ],
+            [
+              3,
+              192,
+              1216
+            ],
+            [
+              3,
+              960,
+              1344
+            ],
+            [
+              3,
+              64,
+              1600
+            ],
+            [
+              3,
+              1344,
+              1600
+            ],
+            [
+              3,
+              1728,
+              1984
+            ],
+            [
+              3,
+              1472,
+              2112
+            ],
+            [
+              3,
+              1728,
+              2240
+            ],
+            [
+              3,
+              1344,
+              3904
+            ],
+            [
+              4,
+              960,
+              704
+            ],
+            [
+              4,
+              1856,
+              1216
+            ],
+            [
+              4,
+              1472,
+              1344
+            ],
+            [
+              4,
+              960,
+              1472
+            ],
+            [
+              4,
+              1600,
+              1472
+            ],
+            [
+              4,
+              448,
+              1600
+            ],
+            [
+              4,
+              448,
+              2368
+            ],
+            [
+              4,
+              64,
+              2496
+            ],
+            [
+              4,
+              1472,
+              3136
+            ],
+            [
+              4,
+              64,
+              3904
+            ],
+            [
+              4,
+              448,
+              3904
+            ]
+          ],
+          "propagated": 1061,
+          "referenceUtc": "2003-10-12T00:53:21.5",
+          "retained": 317
+        }
+      }
+    },
+    {
+      "byCCD": [
+        {
+          "ccd": 1,
+          "medianSignedFractionalDifference": 0.0004934146618683373,
+          "n": 12,
+          "negative": 6,
+          "withinOneSigma": 11,
+          "withinTwoSigma": 12
+        },
+        {
+          "ccd": 2,
+          "medianSignedFractionalDifference": -0.013427420407686155,
+          "n": 17,
+          "negative": 12,
+          "withinOneSigma": 11,
+          "withinTwoSigma": 17
+        },
+        {
+          "ccd": 3,
+          "medianSignedFractionalDifference": 0.007649189741256129,
+          "n": 27,
+          "negative": 6,
+          "withinOneSigma": 22,
+          "withinTwoSigma": 25
+        },
+        {
+          "ccd": 4,
+          "medianSignedFractionalDifference": -0.005615387062341285,
+          "n": 31,
+          "negative": 20,
+          "withinOneSigma": 23,
+          "withinTwoSigma": 27
+        }
+      ],
+      "byMagnitude": [
+        {
+          "bin": 0,
+          "medianSignedFractionalDifference": -0.0029703942511956085,
+          "n": 23,
+          "negative": 12,
+          "withinOneSigma": 17,
+          "withinTwoSigma": 22
+        },
+        {
+          "bin": 1,
+          "medianSignedFractionalDifference": -0.0004739213492122087,
+          "n": 64,
+          "negative": 32,
+          "withinOneSigma": 50,
+          "withinTwoSigma": 59
+        }
+      ],
+      "field": "1292",
+      "folds": [
+        {
+          "ccd": 1,
+          "positiveTest": 12,
+          "scale": 1.0004714202137417,
+          "scored": 12,
+          "trainingCCDs": [
+            2,
+            3,
+            4
+          ],
+          "trainingStars": 75
+        },
+        {
+          "ccd": 2,
+          "positiveTest": 17,
+          "scale": 1.0021494215265938,
+          "scored": 17,
+          "trainingCCDs": [
+            1,
+            3,
+            4
+          ],
+          "trainingStars": 70
+        },
+        {
+          "ccd": 3,
+          "positiveTest": 27,
+          "scale": 0.9978735990250442,
+          "scored": 27,
+          "trainingCCDs": [
+            1,
+            2,
+            4
+          ],
+          "trainingStars": 60
+        },
+        {
+          "ccd": 4,
+          "positiveTest": 31,
+          "scale": 1.0029637502249324,
+          "scored": 31,
+          "trainingCCDs": [
+            1,
+            2,
+            3
+          ],
+          "trainingStars": 56
+        }
+      ],
+      "night": "2003-11-17",
+      "nonpositive": 0,
+      "overall": {
+        "medianSignedFractionalDifference": -0.0011197053764173878,
+        "n": 87,
+        "negative": 44,
+        "withinOneSigma": 67,
+        "withinTwoSigma": 81
+      },
+      "runs": [
+        376397,
+        376400
+      ],
+      "selection": {
+        "counts": {
+          "ACCEPTED_APERTURE": 87,
+          "CATALOGUE_NEIGHBOR": 83,
+          "MAGNITUDE": 55,
+          "PARTNER_GEOMETRY": 48,
+          "PARTNER_QUALITY": 29,
+          "PROPER_MOTION": 5,
+          "REFERENCE_GEOMETRY": 207,
+          "REFERENCE_QUALITY": 57
+        },
+        "geometryAndQualityByCCD": {
+          "1": 12,
+          "2": 17,
+          "3": 27,
+          "4": 31
+        },
+        "mask": {
+          "eligible": 49,
+          "gaiaSources": 571,
+          "masked": 2,
+          "maskedTileKeys": [
+            [
+              2,
+              1088,
+              2624
+            ],
+            [
+              3,
+              832,
+              320
+            ]
+          ],
+          "propagated": 562,
+          "referenceUtc": "2003-11-17T22:55:30.9",
+          "retained": 47
+        }
+      }
+    },
+    {
+      "byCCD": [
+        {
+          "ccd": 1,
+          "medianSignedFractionalDifference": 0.007969454480844079,
+          "n": 27,
+          "negative": 7,
+          "withinOneSigma": 23,
+          "withinTwoSigma": 27
+        },
+        {
+          "ccd": 2,
+          "medianSignedFractionalDifference": -0.039125536327775344,
+          "n": 40,
+          "negative": 40,
+          "withinOneSigma": 8,
+          "withinTwoSigma": 33
+        },
+        {
+          "ccd": 3,
+          "medianSignedFractionalDifference": 0.01139864373848486,
+          "n": 40,
+          "negative": 12,
+          "withinOneSigma": 25,
+          "withinTwoSigma": 39
+        },
+        {
+          "ccd": 4,
+          "medianSignedFractionalDifference": 0.014809467877639367,
+          "n": 67,
+          "negative": 19,
+          "withinOneSigma": 47,
+          "withinTwoSigma": 66
+        }
+      ],
+      "byMagnitude": [
+        {
+          "bin": 0,
+          "medianSignedFractionalDifference": 0.006966704017877042,
+          "n": 37,
+          "negative": 18,
+          "withinOneSigma": 20,
+          "withinTwoSigma": 34
+        },
+        {
+          "bin": 1,
+          "medianSignedFractionalDifference": 0.0038337750083602138,
+          "n": 137,
+          "negative": 60,
+          "withinOneSigma": 83,
+          "withinTwoSigma": 131
+        }
+      ],
+      "field": "2310",
+      "folds": [
+        {
+          "ccd": 1,
+          "positiveTest": 27,
+          "scale": 1.0145653695908874,
+          "scored": 27,
+          "trainingCCDs": [
+            2,
+            3,
+            4
+          ],
+          "trainingStars": 147
+        },
+        {
+          "ccd": 2,
+          "positiveTest": 40,
+          "scale": 1.0240871729120853,
+          "scored": 40,
+          "trainingCCDs": [
+            1,
+            3,
+            4
+          ],
+          "trainingStars": 134
+        },
+        {
+          "ccd": 3,
+          "positiveTest": 40,
+          "scale": 1.0142201883720179,
+          "scored": 40,
+          "trainingCCDs": [
+            1,
+            2,
+            4
+          ],
+          "trainingStars": 134
+        },
+        {
+          "ccd": 4,
+          "positiveTest": 67,
+          "scale": 1.0111246612580402,
+          "scored": 67,
+          "trainingCCDs": [
+            1,
+            2,
+            3
+          ],
+          "trainingStars": 107
+        }
+      ],
+      "night": "2003-11-02",
+      "nonpositive": 0,
+      "overall": {
+        "medianSignedFractionalDifference": 0.004010539032508365,
+        "n": 174,
+        "negative": 78,
+        "withinOneSigma": 103,
+        "withinTwoSigma": 165
+      },
+      "runs": [
+        371636,
+        371639
+      ],
+      "selection": {
+        "counts": {
+          "ACCEPTED_APERTURE": 174,
+          "CATALOGUE_NEIGHBOR": 288,
+          "MAGNITUDE": 129,
+          "PARTNER_GEOMETRY": 96,
+          "PARTNER_QUALITY": 47,
+          "PROPER_MOTION": 10,
+          "REFERENCE_GEOMETRY": 463,
+          "REFERENCE_QUALITY": 92
+        },
+        "geometryAndQualityByCCD": {
+          "1": 27,
+          "2": 40,
+          "3": 40,
+          "4": 67
+        },
+        "mask": {
+          "eligible": 32,
+          "gaiaSources": 1299,
+          "masked": 7,
+          "maskedTileKeys": [
+            [
+              2,
+              1216,
+              576
+            ],
+            [
+              2,
+              1088,
+              2240
+            ],
+            [
+              3,
+              1472,
+              704
+            ],
+            [
+              3,
+              832,
+              3136
+            ],
+            [
+              4,
+              320,
+              576
+            ],
+            [
+              4,
+              960,
+              2112
+            ],
+            [
+              4,
+              320,
+              2880
+            ]
+          ],
+          "propagated": 1288,
+          "referenceUtc": "2003-11-02T02:41:57.0",
+          "retained": 25
+        }
+      }
+    },
+    {
+      "byCCD": [
+        {
+          "ccd": 1,
+          "medianSignedFractionalDifference": 0.004283981373636548,
+          "n": 17,
+          "negative": 4,
+          "withinOneSigma": 13,
+          "withinTwoSigma": 16
+        },
+        {
+          "ccd": 2,
+          "medianSignedFractionalDifference": -0.032640471177222116,
+          "n": 47,
+          "negative": 47,
+          "withinOneSigma": 17,
+          "withinTwoSigma": 45
+        },
+        {
+          "ccd": 3,
+          "medianSignedFractionalDifference": 0.024253315789795067,
+          "n": 56,
+          "negative": 5,
+          "withinOneSigma": 30,
+          "withinTwoSigma": 53
+        },
+        {
+          "ccd": 4,
+          "medianSignedFractionalDifference": 0.004236084621684131,
+          "n": 73,
+          "negative": 30,
+          "withinOneSigma": 57,
+          "withinTwoSigma": 72
+        }
+      ],
+      "byMagnitude": [
+        {
+          "bin": 0,
+          "medianSignedFractionalDifference": -0.001791658541017502,
+          "n": 39,
+          "negative": 20,
+          "withinOneSigma": 23,
+          "withinTwoSigma": 38
+        },
+        {
+          "bin": 1,
+          "medianSignedFractionalDifference": 0.0035260751055805483,
+          "n": 154,
+          "negative": 66,
+          "withinOneSigma": 94,
+          "withinTwoSigma": 148
+        }
+      ],
+      "field": "2780",
+      "folds": [
+        {
+          "ccd": 1,
+          "positiveTest": 17,
+          "scale": 1.0167233086065486,
+          "scored": 17,
+          "trainingCCDs": [
+            2,
+            3,
+            4
+          ],
+          "trainingStars": 176
+        },
+        {
+          "ccd": 2,
+          "positiveTest": 47,
+          "scale": 1.0243690529347051,
+          "scored": 47,
+          "trainingCCDs": [
+            1,
+            3,
+            4
+          ],
+          "trainingStars": 146
+        },
+        {
+          "ccd": 3,
+          "positiveTest": 56,
+          "scale": 1.00924397095523,
+          "scored": 56,
+          "trainingCCDs": [
+            1,
+            2,
+            4
+          ],
+          "trainingStars": 137
+        },
+        {
+          "ccd": 4,
+          "positiveTest": 73,
+          "scale": 1.0152298001393685,
+          "scored": 73,
+          "trainingCCDs": [
+            1,
+            2,
+            3
+          ],
+          "trainingStars": 120
+        }
+      ],
+      "night": "2003-12-13",
+      "nonpositive": 0,
+      "overall": {
+        "medianSignedFractionalDifference": 0.0034117152174913514,
+        "n": 193,
+        "negative": 86,
+        "withinOneSigma": 117,
+        "withinTwoSigma": 186
+      },
+      "runs": [
+        380932,
+        380935
+      ],
+      "selection": {
+        "counts": {
+          "ACCEPTED_APERTURE": 193,
+          "CATALOGUE_NEIGHBOR": 424,
+          "MAGNITUDE": 146,
+          "PARTNER_GEOMETRY": 124,
+          "PARTNER_QUALITY": 68,
+          "PROPER_MOTION": 11,
+          "REFERENCE_GEOMETRY": 551,
+          "REFERENCE_QUALITY": 119
+        },
+        "geometryAndQualityByCCD": {
+          "1": 17,
+          "2": 47,
+          "3": 56,
+          "4": 73
+        },
+        "mask": {
+          "eligible": 27,
+          "gaiaSources": 1636,
+          "masked": 5,
+          "maskedTileKeys": [
+            [
+              2,
+              1472,
+              960
+            ],
+            [
+              2,
+              1216,
+              1472
+            ],
+            [
+              2,
+              1600,
+              1728
+            ],
+            [
+              4,
+              1088,
+              960
+            ],
+            [
+              4,
+              64,
+              3392
+            ]
+          ],
+          "propagated": 1625,
+          "referenceUtc": "2003-12-13T03:48:03.7",
+          "retained": 22
+        }
+      }
+    },
+    {
+      "byCCD": [
+        {
+          "ccd": 1,
+          "medianSignedFractionalDifference": 0.011426162394866376,
+          "n": 16,
+          "negative": 2,
+          "withinOneSigma": 14,
+          "withinTwoSigma": 16
+        },
+        {
+          "ccd": 2,
+          "medianSignedFractionalDifference": -0.011206110036903524,
+          "n": 23,
+          "negative": 18,
+          "withinOneSigma": 23,
+          "withinTwoSigma": 23
+        },
+        {
+          "ccd": 3,
+          "medianSignedFractionalDifference": 0.003768051330288597,
+          "n": 30,
+          "negative": 8,
+          "withinOneSigma": 25,
+          "withinTwoSigma": 28
+        },
+        {
+          "ccd": 4,
+          "medianSignedFractionalDifference": -0.0019654160917130666,
+          "n": 47,
+          "negative": 27,
+          "withinOneSigma": 35,
+          "withinTwoSigma": 43
+        }
+      ],
+      "byMagnitude": [
+        {
+          "bin": 0,
+          "medianSignedFractionalDifference": 0.0007974737045898326,
+          "n": 36,
+          "negative": 17,
+          "withinOneSigma": 31,
+          "withinTwoSigma": 34
+        },
+        {
+          "bin": 1,
+          "medianSignedFractionalDifference": 0.001068718104478907,
+          "n": 80,
+          "negative": 38,
+          "withinOneSigma": 66,
+          "withinTwoSigma": 76
+        }
+      ],
+      "field": "2691",
+      "folds": [
+        {
+          "ccd": 1,
+          "positiveTest": 16,
+          "scale": 0.9668549470890092,
+          "scored": 16,
+          "trainingCCDs": [
+            2,
+            3,
+            4
+          ],
+          "trainingStars": 100
+        },
+        {
+          "ccd": 2,
+          "positiveTest": 23,
+          "scale": 0.9694967157373265,
+          "scored": 23,
+          "trainingCCDs": [
+            1,
+            3,
+            4
+          ],
+          "trainingStars": 93
+        },
+        {
+          "ccd": 3,
+          "positiveTest": 30,
+          "scale": 0.9661004143185831,
+          "scored": 30,
+          "trainingCCDs": [
+            1,
+            2,
+            4
+          ],
+          "trainingStars": 86
+        },
+        {
+          "ccd": 4,
+          "positiveTest": 47,
+          "scale": 0.9690187452150777,
+          "scored": 47,
+          "trainingCCDs": [
+            1,
+            2,
+            3
+          ],
+          "trainingStars": 69
+        }
+      ],
+      "night": "2003-11-18",
+      "nonpositive": 0,
+      "overall": {
+        "medianSignedFractionalDifference": 0.0007974737045898326,
+        "n": 116,
+        "negative": 55,
+        "withinOneSigma": 97,
+        "withinTwoSigma": 110
+      },
+      "runs": [
+        376606,
+        376609
+      ],
+      "selection": {
+        "counts": {
+          "ACCEPTED_APERTURE": 116,
+          "CATALOGUE_NEIGHBOR": 122,
+          "MAGNITUDE": 106,
+          "PARTNER_GEOMETRY": 72,
+          "PARTNER_QUALITY": 29,
+          "PROPER_MOTION": 6,
+          "REFERENCE_GEOMETRY": 340,
+          "REFERENCE_QUALITY": 68
+        },
+        "geometryAndQualityByCCD": {
+          "1": 16,
+          "2": 23,
+          "3": 30,
+          "4": 47
+        },
+        "mask": {
+          "eligible": 56,
+          "gaiaSources": 859,
+          "masked": 5,
+          "maskedTileKeys": [
+            [
+              2,
+              1728,
+              320
+            ],
+            [
+              2,
+              1600,
+              1728
+            ],
+            [
+              3,
+              1344,
+              3648
+            ],
+            [
+              4,
+              320,
+              64
+            ],
+            [
+              4,
+              1472,
+              3392
+            ]
+          ],
+          "propagated": 851,
+          "referenceUtc": "2003-11-18T04:28:27.1",
+          "retained": 51
+        }
+      }
+    }
+  ],
+  "frozenFloor2013": 0.019003501548613203,
+  "measurementPlanSha256": "3fa3f5f7f68cb4c898f827acda24917694f81b6ba5fa6f077ffe9c7545949684",
+  "negativeEligiblePairs": 8,
+  "oneSidedExactP": 0.00390625,
+  "pixInsightStarted": false,
+  "schema": "BKL046_IGAPS_CCD2_MEASUREMENTS_V1",
+  "scientificClosure": false,
+  "windowsSha256": "e9c6a8658db37458bd178699e6b8c3b95ff8785946d99a87008c17894a420674"
+}

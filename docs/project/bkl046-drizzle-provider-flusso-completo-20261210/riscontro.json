@@ -1,0 +1,43 @@
+{
+  "schema": "BKL046_DRIZZLE_PEER_FULL_FLOW_FIXTURE_V1",
+  "candidateSha256": "e3f4b0238c60b3483c2d2c492f7899e63346fab88f6831a2d209906661fdc608",
+  "fixtureExeSha256": "86a608b1bde19a8deb159e962cb977b898e3e9679e45ce6333c1fff00cb59e19",
+  "session": 2,
+  "positive": {
+    "signedReadinessAccepted": true,
+    "acceptedSignedConsole": true,
+    "boundReceiptHash": true,
+    "boundFrameHash": true,
+    "replayRejected": true,
+    "readinessMs": 863,
+    "consoleMs": 418
+  },
+  "negative": {
+    "signedReadinessAccepted": true,
+    "refusedByProvider": true,
+    "refusedByOwner": true,
+    "readinessMs": 975
+  },
+  "wrongControl": {
+    "signedReadinessAccepted": true,
+    "refusedByProvider": true,
+    "refusedByOwner": true,
+    "readinessMs": 883
+  },
+  "differentRealm": {
+    "signedReadinessAccepted": true,
+    "refusedByProvider": true,
+    "refusedByOwner": true,
+    "callbackWithDifferentObjectPrototypesRejected": true
+  },
+  "signedTerminalControl": true,
+  "preservedPeerEntryPoint": true,
+  "separateOwnerProcesses": true,
+  "realGuiObservation": true,
+  "witnessesExitedNormally": true,
+  "ephemeralKeys": true,
+  "productionStateSimulated": true,
+  "admissionRequested": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

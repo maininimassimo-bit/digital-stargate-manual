@@ -1,0 +1,38 @@
+{
+  "canonicalRegistryAccesses": 0,
+  "controls": {
+    "BKL-046": "LEASE_READY",
+    "BKL-049": "LEASE_READY",
+    "BKL-051": "LEASE_READY"
+  },
+  "coordinatorSha256": "d8ebb704adc6bcfe72adfcc856b8a12231abd24bbb8de81e67c815a6fe3776df",
+  "loss": {
+    "releaseReceiptAbsent": true,
+    "retainedOriginalRecords": 3,
+    "stages": {
+      "childExitedParentLive": {
+        "BKL-046": "HOST_BUSY_OR_LOCK_UNAVAILABLE",
+        "BKL-049": "HOST_BUSY_OR_LOCK_UNAVAILABLE",
+        "BKL-051": "HOST_BUSY_OR_LOCK_UNAVAILABLE"
+      },
+      "custodianGoneBeforeChild": {
+        "BKL-046": "HOST_BUSY_OR_LOCK_UNAVAILABLE",
+        "BKL-049": "HOST_BUSY_OR_LOCK_UNAVAILABLE",
+        "BKL-051": "HOST_BUSY_OR_LOCK_UNAVAILABLE"
+      },
+      "originalChildLive": {
+        "BKL-046": "HOST_BUSY_OR_LOCK_UNAVAILABLE",
+        "BKL-049": "HOST_BUSY_OR_LOCK_UNAVAILABLE",
+        "BKL-051": "HOST_BUSY_OR_LOCK_UNAVAILABLE"
+      },
+      "parentExitedActiveRetained": {
+        "BKL-046": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-049": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY",
+        "BKL-051": "UNRESOLVED_PREVIOUS_RESERVATION_NO_AUTOMATIC_RECOVERY"
+      }
+    }
+  },
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "schema": "BKL046_API_PROBE_R4_SECOND_ADMISSION_R18_R2_V1"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "BKL046_VPHAS_LINE_TRANSFER_CORRECTION_V1",
+  "variant": "meanMean",
+  "estimatedLeakage": "midpoint of the existing 162 option envelope, independent of injected line amplitude and case truth",
+  "sensitivity": [
+    "zero",
+    "min162",
+    "mid162",
+    "max162"
+  ],
+  "transfer": "divide the fixed-coefficient paired NB residual by 1 - c * k for each held-out quadrant",
+  "controls": [
+    "no line leakage in r",
+    "minimum modeled line leakage",
+    "maximum modeled line leakage",
+    "varying continuum color"
+  ],
+  "minTransfer": 0.75,
+  "diagnosticThreshold": 0.05,
+  "scientificClosurePermitted": false
+}

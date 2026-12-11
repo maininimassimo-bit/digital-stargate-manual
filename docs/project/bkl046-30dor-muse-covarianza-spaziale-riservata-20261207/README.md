@@ -1,0 +1,9 @@
+# BKL-046 · Covarianza spaziale MUSE verificata fuori campione
+
+Nelle sei aperture MUSE di 30 Doradus si stimano le covarianze dei residui spaxel dopo regressione affine pesata da STAT nelle due finestre fuori dalle righe in esame. Per ogni prova una finestra fornisce la matrice e l'altra rimane esclusa dalla stima. La previsione usa la varianza STAT della finestra esclusa, la geometria dell'apertura e la correzione per i due parametri del continuo. Si confrontano apertura da uno spaxel, 3×3 e 5×5, matrice diagonale e matrice empirica. Una variante esclude anche l'apertura valutata.
+
+Nelle 12 aperture-finestra da 5×5, la correlazione mediana degli spaxel adiacenti varia fra 0,160 e 0,305. Le componenti fuori diagonale spiegano il 40,6–84,8% della varianza descrittiva della somma nel campione osservato. La sola STAT sottostima l'RMS fuori riga del 20,6–64,2%. La matrice spaziale dell'altra finestra, per la stessa apertura, riduce l'errore assoluto mediano dal 39,9% al 23,7%, ma i singoli errori vanno da −51,0% a +110,3%. Escludendo anche l'apertura, l'errore mediano è 35,6%.
+
+La covarianza empirica dei canali laterali può contenere residui di cielo e continuo. La previsione assume l'indipendenza spettrale e non sostituisce il modello AR(1) della somma nei fit delle righe, che incorpora già la dispersione empirica dell'apertura. I dati non giustificano un unico fattore trasferibile a tutte le finestre. Nessuna prova nativa o chiusura scientifica.
+
+Riproduzione con `python -I -S -B verifica.py <radice-fonti> <radice-FITS-H> <rapporto>`. Le due esecuzioni danno SHA-256 b40763ef2ca7c86a5c46ebb57329a765394f82bab4e34270edaeb3a84b328772.

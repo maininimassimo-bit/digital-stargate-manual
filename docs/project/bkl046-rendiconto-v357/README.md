@@ -1,0 +1,3 @@
+# BKL-046 · Rendiconto v357
+
+Il rendiconto registra il confronto a secondo momento uguale, le 36 coppie MUSE esaminate per geometria e i controlli sui FITS. La traslazione del 24 agosto avvicina due sorgenti di verifica entro 0,075″, mentre entrambe le larghezze raggiungono il limite inferiore. Restano aperti 25 assi scientifici in sette famiglie e 19 criteri dipendenti dall’Owner. Il rendiconto conserva 4.920 requisiti e 14.521 criteri. Due consolidamenti hanno prodotto gli stessi byte. Il file fonti.json vincola i sei ingressi GitHub a commit e impronte.

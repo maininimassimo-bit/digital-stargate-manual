@@ -1,0 +1,965 @@
+{
+  "apertureRadiiArcsec": [
+    1.0,
+    2.0,
+    3.0,
+    5.0
+  ],
+  "nativeExecutions": 0,
+  "pins": {
+    "BKL046-M8-Pesi-Pixel-20261207/ingressi.json": "33fe0c6306ddfc94faf564d6f8db33697b8a75ea3a8580b5f9d9bc6194073389",
+    "BKL046-M8-VPHAS-PSF-20261207/riscontro.json": "286fe72c99906157432356596921598391f680d8b93e819aff70b26b9ec2f3af",
+    "BKL046-M8-ZTF-Gaia-Copertura-20261207/gaia.csv": "c64fd3d3552d63fc43790b55756e857a6318aea737f44211fb59c84ff5d1bd93",
+    "BKL046-M8-ZTF-Gaia-Copertura-20261207/risultato.json": "fcce656354ea804e7a5f731f0827cf74f358b0b6440f45465ed5e4959f1b72dd",
+    "BKL046-ZTF-Flat-Substitution-20261207/misura.py": "596acfaebc8a18c52d72fd8eb1d1769cde4bd0bcc76a8c2e599e4716925a59ca",
+    "BKL046-ZTF-M20-PS1-PSF-20261207/misura.py": "3b8631cbc9c986ec55d6db4dcd4bb630a5f3c335f459ace806d43da28c7ccce6"
+  },
+  "referencePixelIntegratedCircularGaussian": true,
+  "schema": "BKL046_M8_HELD_NOMINAL_4ARCSEC_PSF_V1",
+  "scientificClosures": 0,
+  "targetFwhmArcsec": 4.0,
+  "tolerance": {
+    "medianAbsoluteBias": 0.03,
+    "minimumHeldStars": 8,
+    "p90AbsoluteError": 0.08
+  },
+  "transient": {
+    "20180708281250": {
+      "trainNorth": {
+        "acceptedStars": 119,
+        "heldCandidates": 127,
+        "medianBias": [
+          0.009800785103836251,
+          0.015199660081307353,
+          0.002500357789146701
+        ],
+        "p90AbsoluteError": [
+          0.01834839300762877,
+          0.03839726124805261,
+          0.03803633542146472
+        ],
+        "rejections": {
+          "EDGE": 6,
+          "KERNEL_MASK": 1,
+          "LOW_SIGNAL": 1
+        },
+        "status": "WITHIN_TOLERANCE",
+        "trainingNativeSigmaArcsec": 1.0877521566629453
+      },
+      "trainSouth": {
+        "acceptedStars": 113,
+        "heldCandidates": 128,
+        "medianBias": [
+          0.011456920472347892,
+          0.019601760983059102,
+          0.00729134694383704
+        ],
+        "p90AbsoluteError": [
+          0.020616227481023996,
+          0.053368769930482875,
+          0.05115995033226832
+        ],
+        "rejections": {
+          "EDGE": 8,
+          "KERNEL_MASK": 3,
+          "LOW_SIGNAL": 4
+        },
+        "status": "WITHIN_TOLERANCE",
+        "trainingNativeSigmaArcsec": 1.094748129922796
+      }
+    },
+    "20180709292708": {
+      "trainNorth": {
+        "acceptedStars": 120,
+        "heldCandidates": 127,
+        "medianBias": [
+          0.010030439894120141,
+          0.016718036471026765,
+          0.00347418459365606
+        ],
+        "p90AbsoluteError": [
+          0.016151379490237965,
+          0.03559934426059278,
+          0.03709236887504683
+        ],
+        "rejections": {
+          "EDGE": 7
+        },
+        "status": "WITHIN_TOLERANCE",
+        "trainingNativeSigmaArcsec": 1.1069913329120844
+      },
+      "trainSouth": {
+        "acceptedStars": 113,
+        "heldCandidates": 128,
+        "medianBias": [
+          0.010657905617655034,
+          0.01796773731405865,
+          0.0060956372587333
+        ],
+        "p90AbsoluteError": [
+          0.021751500217995625,
+          0.055014039709784544,
+          0.057000511976974
+        ],
+        "rejections": {
+          "EDGE": 8,
+          "KERNEL_MASK": 3,
+          "LOW_SIGNAL": 4
+        },
+        "status": "WITHIN_TOLERANCE",
+        "trainingNativeSigmaArcsec": 1.1112810084825633
+      }
+    },
+    "20180731226829": {
+      "trainNorth": {
+        "acceptedStars": 118,
+        "heldCandidates": 124,
+        "medianBias": [
+          0.00940536922123554,
+          0.017845764137489645,
+          0.009118546693057117
+        ],
+        "p90AbsoluteError": [
+          0.018259331810086488,
+          0.04246337791654455,
+          0.0420446348806853
+        ],
+        "rejections": {
+          "EDGE": 6
+        },
+        "status": "WITHIN_TOLERANCE",
+        "trainingNativeSigmaArcsec": 0.9865841304450055
+      },
+      "trainSouth": {
+        "acceptedStars": 113,
+        "heldCandidates": 125,
+        "medianBias": [
+          0.010773150865291764,
+          0.020910198686694526,
+          0.012396813635472403
+        ],
+        "p90AbsoluteError": [
+          0.0224829945525692,
+          0.05345339695588877,
+          0.05550486893152087
+        ],
+        "rejections": {
+          "EDGE": 7,
+          "KERNEL_MASK": 2,
+          "LOW_SIGNAL": 3
+        },
+        "status": "WITHIN_TOLERANCE",
+        "trainingNativeSigmaArcsec": 0.996522865378799
+      }
+    },
+    "20190504482118": {
+      "trainNorth": {
+        "acceptedStars": 79,
+        "heldCandidates": 90,
+        "medianBias": [
+          0.007184475236417215,
+          0.005518773429762647,
+          -0.009943286009083674
+        ],
+        "p90AbsoluteError": [
+          0.02014301664905498,
+          0.03897899190321023,
+          0.042560718362436
+        ],
+        "rejections": {
+          "BACKGROUND_MASK": 3,
+          "KERNEL_MASK": 3,
+          "LOW_SIGNAL": 5
+        },
+        "status": "WITHIN_TOLERANCE",
+        "trainingNativeSigmaArcsec": 1.337760125852641
+      },
+      "trainSouth": {
+        "acceptedStars": 87,
+        "heldCandidates": 91,
+        "medianBias": [
+          0.005011263233328789,
+          0.0014029402857327344,
+          -0.014942637000449177
+        ],
+        "p90AbsoluteError": [
+          0.01749899451260197,
+          0.04374335399665468,
+          0.050506479559949635
+        ],
+        "rejections": {
+          "KERNEL_MASK": 1,
+          "LOW_SIGNAL": 3
+        },
+        "status": "WITHIN_TOLERANCE",
+        "trainingNativeSigmaArcsec": 1.332913408518275
+      }
+    },
+    "20190804263958": {
+      "trainNorth": {
+        "acceptedStars": 78,
+        "heldCandidates": 86,
+        "medianBias": [
+          0.010397261208163311,
+          0.018939991591132077,
+          0.008810633094998022
+        ],
+        "p90AbsoluteError": [
+          0.01983538571955728,
+          0.04562881664794,
+          0.042269822848826515
+        ],
+        "rejections": {
+          "EDGE": 6,
+          "LOW_SIGNAL": 2
+        },
+        "status": "WITHIN_TOLERANCE",
+        "trainingNativeSigmaArcsec": 1.10667610085812
+      },
+      "trainSouth": {
+        "acceptedStars": 81,
+        "heldCandidates": 87,
+        "medianBias": [
+          0.008184419332823961,
+          0.014836277791133612,
+          0.004965366186104436
+        ],
+        "p90AbsoluteError": [
+          0.0195256930503592,
+          0.045212222945594516,
+          0.05395148647400183
+        ],
+        "rejections": {
+          "EDGE": 5,
+          "KERNEL_MASK": 1
+        },
+        "status": "WITHIN_TOLERANCE",
+        "trainingNativeSigmaArcsec": 1.1034602335809738
+      }
+    },
+    "20190817230914": {
+      "trainNorth": {
+        "acceptedStars": 73,
+        "heldCandidates": 87,
+        "medianBias": [
+          0.003657501244157174,
+          -0.003500857411914915,
+          -0.016597181642848957
+        ],
+        "p90AbsoluteError": [
+          0.012509108561452709,
+          0.02665076664285164,
+          0.03595804716976567
+        ],
+        "rejections": {
+          "EDGE": 4,
+          "LOW_SIGNAL": 10
+        },
+        "status": "WITHIN_TOLERANCE",
+        "trainingNativeSigmaArcsec": 1.3883998119656127
+      },
+      "trainSouth": {
+        "acceptedStars": 75,
+        "heldCandidates": 88,
+        "medianBias": [
+          0.0015970309281915507,
+          -0.004404754768217889,
+          -0.016120160747956414
+        ],
+        "p90AbsoluteError": [
+          0.013798561410684923,
+          0.037174831226125964,
+          0.04531808253882189
+        ],
+        "rejections": {
+          "EDGE": 5,
+          "KERNEL_MASK": 2,
+          "LOW_SIGNAL": 6
+        },
+        "status": "WITHIN_TOLERANCE",
+        "trainingNativeSigmaArcsec": 1.3818097235591582
+      }
+    }
+  },
+  "visual": {
+    "ha": {
+      "ESO_CCD_#70": {
+        "trainNorth": {
+          "acceptedStars": 21,
+          "heldCandidates": 21,
+          "medianBias": [
+            -0.011024505561032238,
+            -0.03071597538890891,
+            -0.03830521911275031
+          ],
+          "p90AbsoluteError": [
+            0.02270609048378816,
+            0.06660298995157704,
+            0.08517263233607164
+          ],
+          "rejections": {},
+          "status": "RESIDUAL_EXCEEDS_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.4377595185921936
+        },
+        "trainSouth": {
+          "acceptedStars": 19,
+          "heldCandidates": 21,
+          "medianBias": [
+            -0.006962040541618614,
+            -0.019088500940814268,
+            -0.02558465013805311
+          ],
+          "p90AbsoluteError": [
+            0.025760201727550246,
+            0.07183688095215887,
+            0.08917056259326632
+          ],
+          "rejections": {
+            "EDGE": 2
+          },
+          "status": "RESIDUAL_EXCEEDS_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.4445420168005752
+        }
+      },
+      "ESO_CCD_#71": {
+        "trainNorth": {
+          "acceptedStars": 18,
+          "heldCandidates": 20,
+          "medianBias": [
+            -0.010532158996399782,
+            -0.02900628077614137,
+            -0.03557959192647325
+          ],
+          "p90AbsoluteError": [
+            0.025060951775985926,
+            0.07207008370947969,
+            0.09143048521626833
+          ],
+          "rejections": {
+            "EDGE": 2
+          },
+          "status": "RESIDUAL_EXCEEDS_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.44399309626400196
+        },
+        "trainSouth": {
+          "acceptedStars": 16,
+          "heldCandidates": 21,
+          "medianBias": [
+            -0.0008003497624386319,
+            -0.002577378310630374,
+            -0.003348417477818222
+          ],
+          "p90AbsoluteError": [
+            0.019530557589710118,
+            0.053593286868141826,
+            0.06580731319887284
+          ],
+          "rejections": {
+            "LOW_SIGNAL": 5
+          },
+          "status": "WITHIN_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.4485315851887326
+        }
+      },
+      "ESO_CCD_#72": {
+        "trainNorth": {
+          "acceptedStars": 18,
+          "heldCandidates": 18,
+          "medianBias": [
+            -0.007638120039506438,
+            -0.021072277005657836,
+            -0.02458852642830689
+          ],
+          "p90AbsoluteError": [
+            0.030494271558542167,
+            0.08438333119182612,
+            0.09820992172246934
+          ],
+          "rejections": {},
+          "status": "RESIDUAL_EXCEEDS_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.44958523250375837
+        },
+        "trainSouth": {
+          "acceptedStars": 13,
+          "heldCandidates": 18,
+          "medianBias": [
+            -0.005099779793042519,
+            -0.01719846315613771,
+            -0.026134396132256765
+          ],
+          "p90AbsoluteError": [
+            0.08092484743119867,
+            0.22567435335412556,
+            0.27312516267302256
+          ],
+          "rejections": {
+            "EDGE": 1,
+            "LOW_SIGNAL": 3,
+            "OUTER_SIGNAL": 1
+          },
+          "status": "RESIDUAL_EXCEEDS_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.4538165601476148
+        }
+      },
+      "ESO_CCD_#78": {
+        "trainNorth": {
+          "acceptedStars": 14,
+          "heldCandidates": 16,
+          "medianBias": [
+            -0.010113109860612868,
+            -0.028425086677403094,
+            -0.03423941383184864
+          ],
+          "p90AbsoluteError": [
+            0.03434615547831152,
+            0.09455502887293714,
+            0.11313177656849008
+          ],
+          "rejections": {
+            "EDGE": 2
+          },
+          "status": "RESIDUAL_EXCEEDS_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.43928124995822004
+        },
+        "trainSouth": {
+          "acceptedStars": 13,
+          "heldCandidates": 16,
+          "medianBias": [
+            -0.018063124647374668,
+            -0.046491782245821456,
+            -0.045959119544645155
+          ],
+          "p90AbsoluteError": [
+            0.08607497381827202,
+            0.22934769198068902,
+            0.254076836619443
+          ],
+          "rejections": {
+            "LOW_SIGNAL": 3
+          },
+          "status": "RESIDUAL_EXCEEDS_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.4375252514347714
+        }
+      },
+      "ESO_CCD_#79": {
+        "trainNorth": {
+          "acceptedStars": 7,
+          "heldCandidates": 11,
+          "rejections": {
+            "EDGE": 1,
+            "LOW_SIGNAL": 3
+          },
+          "status": "INSUFFICIENT_HELD_STARS",
+          "trainingNativeSigmaArcsec": 0.4529810258320391
+        },
+        "trainSouth": {
+          "acceptedStars": 9,
+          "heldCandidates": 11,
+          "medianBias": [
+            -0.002633890096775282,
+            -0.0010589191893136674,
+            -0.004384019759451352
+          ],
+          "p90AbsoluteError": [
+            0.019899864437298152,
+            0.05659994443914879,
+            0.06987227998225867
+          ],
+          "rejections": {
+            "LOW_SIGNAL": 2
+          },
+          "status": "WITHIN_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.457332244285253
+        }
+      },
+      "ESO_CCD_#80": {
+        "trainNorth": {
+          "acceptedStars": 5,
+          "heldCandidates": 11,
+          "rejections": {
+            "EDGE": 2,
+            "LOW_SIGNAL": 4
+          },
+          "status": "INSUFFICIENT_HELD_STARS",
+          "trainingNativeSigmaArcsec": 0.4732093553815797
+        },
+        "trainSouth": {
+          "acceptedStars": 7,
+          "heldCandidates": 11,
+          "rejections": {
+            "EDGE": 2,
+            "LOW_SIGNAL": 2
+          },
+          "status": "INSUFFICIENT_HELD_STARS",
+          "trainingNativeSigmaArcsec": 0.4629507362141296
+        }
+      }
+    },
+    "i": {
+      "ESO_CCD_#70": {
+        "trainNorth": {
+          "acceptedStars": 21,
+          "heldCandidates": 21,
+          "medianBias": [
+            -0.012096230563525517,
+            -0.0334909252114437,
+            -0.03924770804998323
+          ],
+          "p90AbsoluteError": [
+            0.024039888978389268,
+            0.0659950367986295,
+            0.07668536119415237
+          ],
+          "rejections": {},
+          "status": "RESIDUAL_EXCEEDS_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.42053273202066155
+        },
+        "trainSouth": {
+          "acceptedStars": 20,
+          "heldCandidates": 21,
+          "medianBias": [
+            -0.00636049283579726,
+            -0.01788958727699763,
+            -0.021298594745971844
+          ],
+          "p90AbsoluteError": [
+            0.016972414150589542,
+            0.04672047405205807,
+            0.05465853795973739
+          ],
+          "rejections": {
+            "EDGE": 1
+          },
+          "status": "WITHIN_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.43238282161614816
+        }
+      },
+      "ESO_CCD_#71": {
+        "trainNorth": {
+          "acceptedStars": 18,
+          "heldCandidates": 20,
+          "medianBias": [
+            -0.010334346544247322,
+            -0.02981115853287164,
+            -0.03861999369279734
+          ],
+          "p90AbsoluteError": [
+            0.021655007763445474,
+            0.06156051128078935,
+            0.07930970487921449
+          ],
+          "rejections": {
+            "EDGE": 2
+          },
+          "status": "RESIDUAL_EXCEEDS_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.42063108704060753
+        },
+        "trainSouth": {
+          "acceptedStars": 21,
+          "heldCandidates": 21,
+          "medianBias": [
+            -0.008344435531951355,
+            -0.023226185603090754,
+            -0.027311335811261994
+          ],
+          "p90AbsoluteError": [
+            0.012502997996485299,
+            0.03573886762758177,
+            0.044056975155928324
+          ],
+          "rejections": {},
+          "status": "WITHIN_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.4344068160844357
+        }
+      },
+      "ESO_CCD_#72": {
+        "trainNorth": {
+          "acceptedStars": 18,
+          "heldCandidates": 18,
+          "medianBias": [
+            -0.011860093591744225,
+            -0.032633631473153596,
+            -0.0384065531074409
+          ],
+          "p90AbsoluteError": [
+            0.028724876118044397,
+            0.07856678524048911,
+            0.09259197771772092
+          ],
+          "rejections": {},
+          "status": "RESIDUAL_EXCEEDS_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.43370662540727495
+        },
+        "trainSouth": {
+          "acceptedStars": 17,
+          "heldCandidates": 18,
+          "medianBias": [
+            -0.00958939637868475,
+            -0.027319566831535302,
+            -0.03679392723591046
+          ],
+          "p90AbsoluteError": [
+            0.02548953937329352,
+            0.07303997072924473,
+            0.09171371935935468
+          ],
+          "rejections": {
+            "EDGE": 1
+          },
+          "status": "RESIDUAL_EXCEEDS_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.4449544243315632
+        }
+      },
+      "ESO_CCD_#78": {
+        "trainNorth": {
+          "acceptedStars": 14,
+          "heldCandidates": 16,
+          "medianBias": [
+            -0.006067942932070067,
+            -0.01673253491102958,
+            -0.019315182996458957
+          ],
+          "p90AbsoluteError": [
+            0.0107280739380378,
+            0.028839958767759254,
+            0.033914888181936935
+          ],
+          "rejections": {
+            "EDGE": 2
+          },
+          "status": "WITHIN_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.41473945344706037
+        },
+        "trainSouth": {
+          "acceptedStars": 16,
+          "heldCandidates": 16,
+          "medianBias": [
+            -0.012952958282514887,
+            -0.03628309194670387,
+            -0.044419253075523024
+          ],
+          "p90AbsoluteError": [
+            0.025576638919119585,
+            0.07336096504921771,
+            0.09228982934559338
+          ],
+          "rejections": {},
+          "status": "RESIDUAL_EXCEEDS_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.4160801721645432
+        }
+      },
+      "ESO_CCD_#79": {
+        "trainNorth": {
+          "acceptedStars": 10,
+          "heldCandidates": 11,
+          "medianBias": [
+            -0.006227215907863293,
+            -0.01707120735754511,
+            -0.0198166401632201
+          ],
+          "p90AbsoluteError": [
+            0.013172601243095253,
+            0.035810450540005104,
+            0.04137258804542723
+          ],
+          "rejections": {
+            "EDGE": 1
+          },
+          "status": "WITHIN_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.4167906044301202
+        },
+        "trainSouth": {
+          "acceptedStars": 11,
+          "heldCandidates": 11,
+          "medianBias": [
+            -0.007762578611569537,
+            -0.02268090484653762,
+            -0.028078943725626804
+          ],
+          "p90AbsoluteError": [
+            0.014877249943916315,
+            0.03981420964596949,
+            0.04432254864240748
+          ],
+          "rejections": {},
+          "status": "WITHIN_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.41768538034782443
+        }
+      },
+      "ESO_CCD_#80": {
+        "trainNorth": {
+          "acceptedStars": 9,
+          "heldCandidates": 11,
+          "medianBias": [
+            -0.006358898399958762,
+            -0.017484974106919737,
+            -0.020229374487082286
+          ],
+          "p90AbsoluteError": [
+            0.009479225643537042,
+            0.02653354436762269,
+            0.03190512885266639
+          ],
+          "rejections": {
+            "EDGE": 2
+          },
+          "status": "WITHIN_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.42176681553438133
+        },
+        "trainSouth": {
+          "acceptedStars": 9,
+          "heldCandidates": 11,
+          "medianBias": [
+            -0.010549730590070555,
+            -0.029885433111179083,
+            -0.03647446331547888
+          ],
+          "p90AbsoluteError": [
+            0.02465297125944879,
+            0.06758609951803878,
+            0.07965655916100112
+          ],
+          "rejections": {
+            "EDGE": 2
+          },
+          "status": "RESIDUAL_EXCEEDS_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.4172438235497598
+        }
+      }
+    },
+    "r": {
+      "ESO_CCD_#70": {
+        "trainNorth": {
+          "acceptedStars": 21,
+          "heldCandidates": 21,
+          "medianBias": [
+            -0.010358080643585843,
+            -0.028942777781601148,
+            -0.034782789718541984
+          ],
+          "p90AbsoluteError": [
+            0.0208870618939144,
+            0.06038491326912132,
+            0.07683271661898738
+          ],
+          "rejections": {},
+          "status": "RESIDUAL_EXCEEDS_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.451924145473796
+        },
+        "trainSouth": {
+          "acceptedStars": 19,
+          "heldCandidates": 21,
+          "medianBias": [
+            -0.005423065702391455,
+            -0.015718310872854302,
+            -0.019875181341037607
+          ],
+          "p90AbsoluteError": [
+            0.017592058096359272,
+            0.04884332699383947,
+            0.0580253264739883
+          ],
+          "rejections": {
+            "EDGE": 2
+          },
+          "status": "WITHIN_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.458830126496178
+        }
+      },
+      "ESO_CCD_#71": {
+        "trainNorth": {
+          "acceptedStars": 18,
+          "heldCandidates": 20,
+          "medianBias": [
+            -0.007532061613699265,
+            -0.02115954540065615,
+            -0.025244015822769805
+          ],
+          "p90AbsoluteError": [
+            0.020498078752350886,
+            0.059285202233180234,
+            0.07668948398617961
+          ],
+          "rejections": {
+            "EDGE": 2
+          },
+          "status": "WITHIN_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.45490981990031765
+        },
+        "trainSouth": {
+          "acceptedStars": 21,
+          "heldCandidates": 21,
+          "medianBias": [
+            -0.006207900459491572,
+            -0.017345310930625468,
+            -0.024313529232566022
+          ],
+          "p90AbsoluteError": [
+            0.01123115710430303,
+            0.03251203610661213,
+            0.041725301282824034
+          ],
+          "rejections": {},
+          "status": "WITHIN_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.4632496361963334
+        }
+      },
+      "ESO_CCD_#72": {
+        "trainNorth": {
+          "acceptedStars": 17,
+          "heldCandidates": 18,
+          "medianBias": [
+            -0.008557615758130271,
+            -0.023400707617066807,
+            -0.02719490879531805
+          ],
+          "p90AbsoluteError": [
+            0.015436743522625473,
+            0.04129632259237189,
+            0.05172773795644399
+          ],
+          "rejections": {
+            "EDGE": 1
+          },
+          "status": "WITHIN_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.46742202886621187
+        },
+        "trainSouth": {
+          "acceptedStars": 17,
+          "heldCandidates": 18,
+          "medianBias": [
+            -0.007518096986678435,
+            -0.021886682973978888,
+            -0.028529781930515696
+          ],
+          "p90AbsoluteError": [
+            0.019817994941371663,
+            0.053651490718848165,
+            0.061531798563052846
+          ],
+          "rejections": {
+            "EDGE": 1
+          },
+          "status": "WITHIN_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.47394738771880973
+        }
+      },
+      "ESO_CCD_#78": {
+        "trainNorth": {
+          "acceptedStars": 14,
+          "heldCandidates": 16,
+          "medianBias": [
+            -0.005459139436318469,
+            -0.014972226050754822,
+            -0.017167384596872504
+          ],
+          "p90AbsoluteError": [
+            0.013635802591967701,
+            0.038101241268237926,
+            0.04566162188808828
+          ],
+          "rejections": {
+            "EDGE": 2
+          },
+          "status": "WITHIN_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.4459699548210822
+        },
+        "trainSouth": {
+          "acceptedStars": 16,
+          "heldCandidates": 16,
+          "medianBias": [
+            -0.01065789509221636,
+            -0.02953001547401371,
+            -0.034784989170984104
+          ],
+          "p90AbsoluteError": [
+            0.02325766832634321,
+            0.06514223905607464,
+            0.0784588580077808
+          ],
+          "rejections": {},
+          "status": "RESIDUAL_EXCEEDS_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.4444940488057433
+        }
+      },
+      "ESO_CCD_#79": {
+        "trainNorth": {
+          "acceptedStars": 9,
+          "heldCandidates": 11,
+          "medianBias": [
+            -0.0068298647703271265,
+            -0.018037799651618114,
+            -0.019328485676919582
+          ],
+          "p90AbsoluteError": [
+            0.07794319237199208,
+            0.21522015129194721,
+            0.2530933874817454
+          ],
+          "rejections": {
+            "EDGE": 2
+          },
+          "status": "RESIDUAL_EXCEEDS_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.4417890966453388
+        },
+        "trainSouth": {
+          "acceptedStars": 11,
+          "heldCandidates": 11,
+          "medianBias": [
+            -0.0070932784044739905,
+            -0.020582537096170528,
+            -0.024177523599626438
+          ],
+          "p90AbsoluteError": [
+            0.010635145619146052,
+            0.029680316995939204,
+            0.035362052497140084
+          ],
+          "rejections": {},
+          "status": "WITHIN_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.4537212160093095
+        }
+      },
+      "ESO_CCD_#80": {
+        "trainNorth": {
+          "acceptedStars": 9,
+          "heldCandidates": 11,
+          "medianBias": [
+            -0.007702862160769985,
+            -0.021916380286694848,
+            -0.025622983910001285
+          ],
+          "p90AbsoluteError": [
+            0.019395899498466977,
+            0.05430669341830233,
+            0.06515601375505439
+          ],
+          "rejections": {
+            "EDGE": 2
+          },
+          "status": "WITHIN_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.45832057867022624
+        },
+        "trainSouth": {
+          "acceptedStars": 9,
+          "heldCandidates": 11,
+          "medianBias": [
+            -0.008641341795396357,
+            -0.025171876704498997,
+            -0.033178340370503934
+          ],
+          "p90AbsoluteError": [
+            0.01440665583586625,
+            0.03956194652787838,
+            0.048160181333901105
+          ],
+          "rejections": {
+            "EDGE": 2
+          },
+          "status": "RESIDUAL_EXCEEDS_TOLERANCE",
+          "trainingNativeSigmaArcsec": 0.45234046238347675
+        }
+      }
+    }
+  }
+}

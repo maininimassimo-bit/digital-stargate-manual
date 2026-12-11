@@ -1,0 +1,28 @@
+{
+  "schema": "BKL046_IC1805_GAUSSIAN_AND_MOFFAT_FLUX_PROTOCOL_V1",
+  "driverSha256": "d36db65591107671efd06f53fbe619c525ccc9ab4df7bb2888b902de8e46fc6b",
+  "realGaiaReportSha256": "45f7fb481cf00e2bfa01f0890319220f1027d5359eed409d0339a6a3af4930bd",
+  "radiusCohortSha256": "94220c95183089c71626537536a24663d3c873e9a56ac3946559aa28f380a450",
+  "m8RecoverySha256": "cfe5406b416ae7c8ede7e6dbbddbde01e22904edd88cbe8bc3e8d3a4864d7680",
+  "radii": [
+    4,
+    6,
+    8
+  ],
+  "sigmas": [
+    0.95,
+    1.8
+  ],
+  "moffatBeta": 2.5,
+  "annulus": [
+    9,
+    12
+  ],
+  "minimumSupport": 0.95,
+  "descriptions": [
+    "Fixed held-out cohorts from the archived IC 1805 real-radius experiment. The real Gaia report remains exact.",
+    "Transfer the same frozen narrow and broad Gaussian profiles used in M8–M20, then add a circular Moffat arm at matched nominal FWHM. Keep the nominal stellar center fixed when propagating the injection through the nominal and two perturbed registrations.",
+    "Compare per-method P90 absolute fractional error over the fixed cohort and both halves against the analytically sampled profile measured through identical common aperture and affine background annulus. Compare direction with observed real repeatability. Across fields compare only nominal registration; within IC 1805 keep the two archived Gaia corrections separately.",
+    "Synthetic profiles on real geometry test reconstruction response. No absolute calibration or native inference."
+  ]
+}

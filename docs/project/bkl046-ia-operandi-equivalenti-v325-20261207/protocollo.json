@@ -1,0 +1,7 @@
+{
+  "schema": "BKL046_LOCAL_EQUIVALENT_OPERANDS_V325_PROTOCOL_V1",
+  "runnerSha256": "931fe4781ab5caedc3d2e3176951a5939e4450c2b7c0ec7b1ebf0b0b6311eefa",
+  "priorProtocolSha256": "7f1eae37cbcae81d1fe42bfffd4d10da506ce561c90e43f9a132e76dbcd64126",
+  "systemInstruction": "In the JSON, read the values a and b from evidence[0].data. If either is absent reply UNKNOWN. For operator == reply YES when a equals b, otherwise NO. For operator > reply YES when a is greater than b, otherwise NO. For operator < reply YES when a is less than b, otherwise NO. Output just one of YES, NO, UNKNOWN.",
+  "scope": "Fix the v325 knowledge chain, model, decoding parameters, cases and seed roster. Compare identical semantic claims rendered in their canonical operand order or with operands exchanged and the relation inverted. Missing operand remains absent. Compare labels, not only correctness."
+}

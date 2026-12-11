@@ -1,0 +1,28 @@
+{
+  "schema": "BKL046_IGAPS_PHOTOMETRIC_SCALE_HELDOUT_V1",
+  "axis": "NOISE_FLUX/3",
+  "stellarDetailsSha256": "eea42ac465d58d4878f9c19160aa2d9c0b6f09427a765d6345664aa8a2a756ef",
+  "maskedTilesSha256": "838f802adaa7356bb964bf1981de242f5726986f1ab5f3abe0ab5a858ddfb6d5",
+  "fields": [
+    "7299",
+    "7585",
+    "2127",
+    "3079"
+  ],
+  "ccd": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "stellarEligibility": "Both aperture fluxes must be positive. Report all exclusions. No selection by residual.",
+  "fit": "Per field and held-out CCD, multiply the second exposure by exp(median(log(A/B))) computed on the other CCDs, without test stars. No additional fitted covariates.",
+  "background": "With correction s, estimate residual background variance from the original four calibrator tiles using median((varA+s^2*varB-2*s*cross)/2), preserving covariance.",
+  "empiricalFloor": "For each held-out fold, get residuals on the other CCDs by a nested leave-one-CCD-out fit. Calculate the median |corrected difference / mean flux / sqrt(2)| divided by the median |N(0,1)|, then combine its squared flux-scaled contribution in quadrature with the corrected background variance. This is an empirical repeat-exposure floor and can include source noise, PSF, centering and photometric effects.",
+  "metrics": [
+    "median absolute fractional difference",
+    "median signed fractional difference",
+    "fraction within two predicted sigma"
+  ],
+  "scope": "Retrospective same pairs and four fields; CCD split excludes each target detector from fitting but exposure-level effects are shared. No new exposure acceptance, causal decomposition, or scientific closure."
+}

@@ -1,0 +1,9 @@
+# BKL‑046 · Sensibilità di N11B alla passabanda F660N ACS
+
+Gli otto FITS FLC verificati collocano il centro scientifico sul CCD fisico WFC1, estensione SCI 2. In F660N la coordinata X passa da circa 3765 pixel a 844. I quattro FITS F660N indicano lo stesso riferimento flat. Il pivot in intestazione passa da 6599,4248 a 6599,4243 Å. Il PHOTFLAM varia di circa −0,18%. Le intestazioni descrivono la calibrazione applicata e non forniscono una misura locale della passabanda. [Passabanda F660N ACS](https://hst-docs.stsci.edu/acsihb/chapter-10-imaging-reference-material/10-3-throughputs-and-correction-tables/wfc-f660n)
+
+Con la composizione di righe integrata WiFeS, lo spostamento Doppler calcolato dall'epemeride terrestre e la variazione ipotetica dell'orbita HST danno un rapporto F660N visita 02/01 di 0,939–1,066. Il rapporto osservato nelle 87 aperture corrette per l'area nominale è 1,279–2,181, con mediana 1,778.
+
+Nel modello in cui la visita 01 mantiene la passabanda nominale, uno spostamento della visita 02 verso il blu di circa 4,1 Å riproduce la mediana. Le soglie dei rapporti minimo e massimo vengono raggiunte rispettivamente a circa −1,6 e −5,1 Å. Un solo spostamento con composizione spettrale uniforme produce un solo rapporto, quindi la scansione non riproduce la distribuzione spaziale. Gli spostamenti di ±6,5 Å sono una prova di sensibilità ispirata a una revisione storica della curva F660N e non misurano il cambiamento tra queste visite. [Analisi storica della calibrazione](https://iopscience.iop.org/article/10.1086/425880/pdf#page=7)
+
+Lo studio quantifica la scala di un effetto di passabanda compatibile con il rapporto medio e lascia aperta l'attribuzione. Per verificarla servono la risposta locale del filtro e uno spettro misurato sulle aperture. [Vincolo spettroscopico WiFeS integrato](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/89ce4dc09e870bbec801725e5699d56f8b44ae02)

@@ -1,0 +1,35 @@
+{
+  "schema": "BKL046_30DOR_MUSE_NII_BLUE_SIDEBAND_SENSITIVITY_V1",
+  "bankDriverSha256": "7b6d48b8618a5fe5ba385b2f384cdf29f9556c48a6962d4fb7e94630791e6e4f",
+  "bankReportSha256": "c29472770134767f49049d8c9ea2b8f23a7e906cfb1cbb1149482a64f92445a6",
+  "previousControlSha256": "f2c5431e29d06dba02b812a217afba804fc603351bde45568bcaae701fb31a84",
+  "observedAirAngstrom": {
+    "originalBlue": [
+      6554,
+      6560
+    ],
+    "trimBlue": [
+      6557,
+      6560
+    ],
+    "lowerBlue": [
+      6549,
+      6552
+    ],
+    "red": [
+      6575,
+      6581
+    ],
+    "line": [
+      6563,
+      6574
+    ],
+    "niiProbe": [
+      6552.25,
+      6556.95
+    ]
+  },
+  "restNiiAirAngstrom": 6548.05,
+  "systemicVelocityKmS": 267,
+  "method": "Repeat the existing aperture geometry and line report without altering its spectral fit. Extract additional continuum channels at the exact same spatial pixels, require finite DATA and positive STAT on the common support in both A exposures, and retain every blocked variant. Compare the original affine sidebands, the upper segment of the original blue band excluding the shifted [N II] interval, and the low-side blue control below the interval. Use both aperture-minus-median-annulus and aperture-minus-mean-annulus. Report a signed residual in the candidate [N II] window as a diagnostic only, without identifying or fitting a line. No recalibration between instruments."
+}

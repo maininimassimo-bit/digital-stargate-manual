@@ -1,0 +1,7 @@
+# BKL-046 MARS DECam · custodia dopo l'interruzione del canale
+
+Se il canale si interrompe dopo il possibile avvio, il padre conserva l'intero tentativo, gli handle e i blocchi di lettura. Attende l'uscita del processo originale senza inviare comandi alla finestra. Se manca un handle attestato o il riscontro di uscita rimane incerto, la custodia continua. Il padre registra gli eventi in file diagnostici locali e termina con codice 41 quando l'uscita è verificata. L'operatore R4 rifiuta il rilascio dopo un'uscita del padre diversa da zero, prima di consultare il mandato di rilascio.
+
+Su DSG-Shared, il testimone ha attraversato l'adattatore FD3 installato con R4 in replica. Il test ha chiuso il canale del padre mentre il processo originale era ancora vivo. Una seconda apertura in scrittura è stata respinta fino all'uscita del testimone. L'handle originale ha confermato il codice 37. Il padre è uscito con codice 41, la prenotazione di replica è rimasta attiva e l'operatore non ha richiesto il mandato di rilascio. Il collaudo ha anche ripetuto i rifiuti per ammissione assente, FD3 difforme, soggetto difforme e mandato di rilascio assente.
+
+Questo riscontro riguarda l'interruzione del canale dopo l'avvio di un testimone, con firme di ammissione e rilascio simulate. Il caso senza handle attestato resta da qualificare. Il registro R4 canonico è rimasto privo di ammissione e PixInsight chiuso.

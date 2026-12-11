@@ -1,0 +1,45 @@
+{
+  "schema": "BKL046_WFC3_LMC_WCS_PROVENANCE_V1",
+  "axes": [
+    "PSF_PIXEL/1",
+    "PSF_PIXEL/2",
+    "PSF_PIXEL/3"
+  ],
+  "diagnosticReference": "d25e9c008d561d62b5485f4f90f3debf3ece382b5eb4c1864cad0b6c3b7ef9f9",
+  "upstreamCommit": "8431c6b858b06e2fd1261f88d61869aee44ffbed",
+  "upstreamFiles": {
+    "align.py": "821264fe2744c4775edb851208f40b546555c5784db795330eab30cd2ad4530d",
+    "astrometric_utils.py": "c4ac88217959a028164745db81648118b033e103f051ed56bf1d4cef73b3f13b",
+    "runastrodriz.py": "c16f521d91ef19ec0468ad73e9d7d71f75b2ece23815ed14911a1cfb17adc3bd"
+  },
+  "products": {
+    "iabj02a6q": {
+      "flc": "aeb76bb0607741c2e62fe8b058159aa5e17af6483f62314c55727a2116895450",
+      "trailer": "adbdde46e7cdd2c0bc8a4fdfecb2203434afbaa318a3d4f0e51ae27115092c46",
+      "date": "2009-07-15",
+      "epoch": "2009.534"
+    },
+    "ifk901urq": {
+      "flc": "0ac733eb2afe7fab288a227737fa8fc537e472eeec8c332ab668d28445782948",
+      "trailer": "7255700d784b63fce9980d2ef5c88e0b10165c0462daf9471dcb55f2686ee730",
+      "date": "2026-09-12",
+      "epoch": "2026.696"
+    }
+  },
+  "catalogs": {
+    "2009": {
+      "epoch": "2009.534",
+      "sha": "c9fad3aa67bcc6a9a0c2d65bd26e52b2bd631d1ff5e857ed8c94ec58ef9ebbfd"
+    },
+    "2026": {
+      "epoch": "2026.696",
+      "sha": "fe8d50521ec6152d0cf576940d06fb06e0cb335fd3e14bc4e71faee5bca1ba99"
+    },
+    "default": {
+      "epoch": "2016",
+      "sha": "fb7570a567b02b393207dffd527e303466a577b9f335df4e6029083c39c1a7d5"
+    }
+  },
+  "method": "Fixed cone and stable source_id across the three HTTP responses. Split by availability of both proper motion components. Tangent plane uses default declination and linear proper motion, with no parallax or perspective correction. Compare vector residual against zero-shift baseline on the same rows.",
+  "scope": "Current public service response plus historical trailer provenance. The historical reference list and actual matched row identities are not recovered."
+}

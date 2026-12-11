@@ -1,0 +1,38 @@
+{
+  "schema": "BKL046_ACS_NGC288_TRANSITION_MASK_ALIGNMENT_INJECTION_V1",
+  "engineSha256": "cd3608a159df8cf05406046437c0a801735b81c3100c1688e92a3d024acf7e0d",
+  "engineReportSha256": "78b0a936b763c50310691b87969073b4173834d79c95ebb73fe15f66158c89e0",
+  "priorInjectionCodeSha256": "9f5d4775a768448ffb82a8a6d766549246ca2530c320b073adb13bf270a2d237",
+  "priorInjectionProtocolSha256": "0ac33cf930b599041e1645e1ef4a445bc8f58ab9c38f570dec6ce9499cb8c37f",
+  "priorInjectionReportSha256": "0702f81e4ee677b1be1b3280c28370c44b58b64aec54f3f5acaa0da1e7dcac47",
+  "peakReportSha256": "02247dd9351bb37becff43b5ab5277ae438cba96bd23f98b1dcfe39205e864e4",
+  "contrastLevels": [
+    16,
+    32,
+    64
+  ],
+  "phasesFromPrior": true,
+  "donorOffsets": {
+    "ideal": [
+      0,
+      0
+    ],
+    "xPlus": [
+      0.5,
+      0
+    ],
+    "xMinus": [
+      -0.5,
+      0
+    ],
+    "yPlus": [
+      0,
+      0.5
+    ],
+    "yMinus": [
+      0,
+      -0.5
+    ]
+  },
+  "method": "Use the same geometry-selected sites, 5x5 Gaussian templates, fixed threshold and paired images as the earlier NGC288 injection diagnostic. Add the source into the aligned long plane only outside the existing saturated trail; direct uses that plane. Add the source into the aligned short donor with one prespecified relative displacement and into the held reference at the known position. Apply the unchanged cosinusoidal blend weights. Do not recalculate the detector saturation, masks, sky or astrometry. Compare ideal and displaced additive propagation; verify equality with the same original full-signal added after recomposition on blend and reference at the shared contrast. The test approximates occlusion under a fixed mask and does not model charge bleed kinetics or detector response."
+}

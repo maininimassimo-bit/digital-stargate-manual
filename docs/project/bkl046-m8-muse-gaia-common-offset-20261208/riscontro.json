@@ -1,0 +1,285 @@
+{
+  "absoluteAstrometryCorrected": false,
+  "empiricalPsfQualified": false,
+  "exploratory": true,
+  "heldOutcomesUsedForFit": false,
+  "nativeExecutions": 0,
+  "parentResultSha256": "180dd7669503bda4dfa84a8a9bc8488e57942521636cdbb310f108f63adce9ca",
+  "pointings": {
+    "ADP.2023-08-30T11:07:04.738": {
+      "cases": [
+        {
+          "heldId": "4066020632642072448",
+          "heldNominalContrast": 19.122595102553234,
+          "status": "INSUFFICIENT_TRAINING_SUPPORT",
+          "trainingIds": []
+        },
+        {
+          "heldId": "4066021044958984960",
+          "heldNominalContrast": null,
+          "status": "INSUFFICIENT_TRAINING_SUPPORT",
+          "trainingIds": [
+            "4066020632642072448"
+          ]
+        }
+      ],
+      "passHeld": 0,
+      "peakFoldSeparationArcsec": null,
+      "pointingTranslationSupported": false,
+      "sourceAttempts": 2
+    },
+    "ADP.2023-08-31T15:47:56.161": {
+      "cases": [
+        {
+          "gridBoundary": false,
+          "heldId": "4066021044958929024",
+          "heldNominalContrast": 1.4948569564746517,
+          "heldProfiles": {
+            "blue": {
+              "status": "REJECT_EDGE"
+            },
+            "pooled": {
+              "status": "REJECT_EDGE"
+            },
+            "red": {
+              "status": "REJECT_EDGE"
+            }
+          },
+          "heldShiftedContrast": null,
+          "shiftEastNorthArcsec": [
+            0.75,
+            -1.0
+          ],
+          "status": "REFUSED_HELD_CORE",
+          "trainingIds": [
+            "4066021044958984960",
+            "4066021044961848832",
+            "4066021148038146816"
+          ],
+          "trainingMedianContrast": 25.436116725956303,
+          "trainingWeakestContrast": 21.668215083213333
+        },
+        {
+          "gridBoundary": false,
+          "heldId": "4066021044958984960",
+          "heldNominalContrast": 1.394964433527834,
+          "heldProfiles": {
+            "blue": {
+              "annulusValidFraction": 0.881159420289855,
+              "corePixels": 205,
+              "fitRmsOverPeak": 0.030965385268941617,
+              "gaiaOffsetArcsec": [
+                0.15,
+                -0.6
+              ],
+              "gaussianFwhmArcsec": 0.9419280180123798,
+              "peakOverRobustAnnulus": 102.2526871855157,
+              "status": "REJECT_CENTROID_BOUND"
+            },
+            "pooled": {
+              "annulusValidFraction": 0.881159420289855,
+              "corePixels": 205,
+              "fitRmsOverPeak": 0.03107086373224654,
+              "gaiaOffsetArcsec": [
+                0.15,
+                -0.6
+              ],
+              "gaussianFwhmArcsec": 0.9419280180123798,
+              "peakOverRobustAnnulus": 102.30357600032937,
+              "status": "REJECT_CENTROID_BOUND"
+            },
+            "red": {
+              "annulusValidFraction": 0.881159420289855,
+              "corePixels": 205,
+              "fitRmsOverPeak": 0.03184115115539623,
+              "gaiaOffsetArcsec": [
+                0.15,
+                -0.6
+              ],
+              "gaussianFwhmArcsec": 0.9419280180123798,
+              "peakOverRobustAnnulus": 92.37258267414155,
+              "status": "REJECT_CENTROID_BOUND"
+            }
+          },
+          "heldShiftedContrast": 14.370448117975306,
+          "shiftEastNorthArcsec": [
+            0.75,
+            -0.5
+          ],
+          "status": "REFUSED_HELD_CORE",
+          "trainingIds": [
+            "4066021044958929024",
+            "4066021044961848832",
+            "4066021148038146816"
+          ],
+          "trainingMedianContrast": 14.885991537958828,
+          "trainingWeakestContrast": 8.66107977963742
+        },
+        {
+          "gridBoundary": false,
+          "heldId": "4066021044961848832",
+          "heldNominalContrast": 3.6112738312422086,
+          "heldProfiles": {
+            "blue": {
+              "annulusValidFraction": 1.0,
+              "corePixels": 201,
+              "fitRmsOverPeak": 0.03385659357767711,
+              "gaiaOffsetArcsec": [
+                -0.15,
+                -0.6
+              ],
+              "gaussianFwhmArcsec": 0.9419280180123798,
+              "peakOverRobustAnnulus": 145.3337794872709,
+              "status": "REJECT_CENTROID_BOUND"
+            },
+            "pooled": {
+              "annulusValidFraction": 1.0,
+              "corePixels": 201,
+              "fitRmsOverPeak": 0.03415286803037955,
+              "gaiaOffsetArcsec": [
+                -0.15,
+                -0.6
+              ],
+              "gaussianFwhmArcsec": 0.9419280180123798,
+              "peakOverRobustAnnulus": 151.82875598673218,
+              "status": "REJECT_CENTROID_BOUND"
+            },
+            "red": {
+              "annulusValidFraction": 1.0,
+              "corePixels": 201,
+              "fitRmsOverPeak": 0.03459730769689848,
+              "gaiaOffsetArcsec": [
+                -0.15,
+                -0.6
+              ],
+              "gaussianFwhmArcsec": 0.9419280180123798,
+              "peakOverRobustAnnulus": 148.99203979554338,
+              "status": "REJECT_CENTROID_BOUND"
+            }
+          },
+          "heldShiftedContrast": 13.158404156198719,
+          "shiftEastNorthArcsec": [
+            0.5,
+            -0.5
+          ],
+          "status": "REFUSED_HELD_CORE",
+          "trainingIds": [
+            "4066021044958929024",
+            "4066021044958984960",
+            "4066021148038146816"
+          ],
+          "trainingMedianContrast": 14.59480410299235,
+          "trainingWeakestContrast": 13.759646245299324
+        },
+        {
+          "gridBoundary": false,
+          "heldId": "4066021148038146816",
+          "heldNominalContrast": 2.378200852977499,
+          "heldProfiles": {
+            "blue": {
+              "annulusValidFraction": 1.0,
+              "corePixels": 198,
+              "fitRmsOverPeak": 0.04166190242511674,
+              "gaiaOffsetArcsec": [
+                0.15,
+                -0.6
+              ],
+              "gaussianFwhmArcsec": 0.9419280180123798,
+              "peakOverRobustAnnulus": 70.29610417036358,
+              "status": "REJECT_CENTROID_BOUND"
+            },
+            "pooled": {
+              "annulusValidFraction": 1.0,
+              "corePixels": 198,
+              "fitRmsOverPeak": 0.041917446293041116,
+              "gaiaOffsetArcsec": [
+                0.15,
+                -0.6
+              ],
+              "gaussianFwhmArcsec": 0.9419280180123798,
+              "peakOverRobustAnnulus": 75.45374269053569,
+              "status": "REJECT_CENTROID_BOUND"
+            },
+            "red": {
+              "annulusValidFraction": 1.0,
+              "corePixels": 198,
+              "fitRmsOverPeak": 0.042284060538714315,
+              "gaiaOffsetArcsec": [
+                0.15,
+                -0.6
+              ],
+              "gaussianFwhmArcsec": 0.9419280180123798,
+              "peakOverRobustAnnulus": 79.16571800773986,
+              "status": "REJECT_CENTROID_BOUND"
+            }
+          },
+          "heldShiftedContrast": 14.885991537958828,
+          "shiftEastNorthArcsec": [
+            0.75,
+            -0.5
+          ],
+          "status": "REFUSED_HELD_CORE",
+          "trainingIds": [
+            "4066021044958929024",
+            "4066021044958984960",
+            "4066021044961848832"
+          ],
+          "trainingMedianContrast": 14.370448117975306,
+          "trainingWeakestContrast": 8.66107977963742
+        }
+      ],
+      "passHeld": 0,
+      "peakFoldSeparationArcsec": null,
+      "pointingTranslationSupported": false,
+      "sourceAttempts": 4
+    },
+    "ADP.2023-09-01T12:56:41.557": {
+      "cases": [
+        {
+          "heldId": "4066021044958984960",
+          "heldNominalContrast": null,
+          "status": "INSUFFICIENT_TRAINING_SUPPORT",
+          "trainingIds": [
+            "4066021216757686912",
+            "4066021251117427072",
+            "4066021251120280448"
+          ]
+        },
+        {
+          "heldId": "4066021216757686912",
+          "heldNominalContrast": -0.4337288778568561,
+          "status": "INSUFFICIENT_TRAINING_SUPPORT",
+          "trainingIds": [
+            "4066021251117427072",
+            "4066021251120280448"
+          ]
+        },
+        {
+          "heldId": "4066021251117427072",
+          "heldNominalContrast": -0.5126664389520379,
+          "status": "INSUFFICIENT_TRAINING_SUPPORT",
+          "trainingIds": [
+            "4066021216757686912",
+            "4066021251120280448"
+          ]
+        },
+        {
+          "heldId": "4066021251120280448",
+          "heldNominalContrast": -0.30834269285971183,
+          "status": "INSUFFICIENT_TRAINING_SUPPORT",
+          "trainingIds": [
+            "4066021216757686912",
+            "4066021251117427072"
+          ]
+        }
+      ],
+      "passHeld": 0,
+      "peakFoldSeparationArcsec": null,
+      "pointingTranslationSupported": false,
+      "sourceAttempts": 4
+    }
+  },
+  "protocolSha256": "f77b3d3ba2843fbb2f7dc6d4275cdff8adffed8039e439f1be8ceb0b96520723",
+  "schema": "BKL046_M8_MUSE_GAIA_COMMON_TRANSLATION_V1",
+  "scientificClosures": 0
+}

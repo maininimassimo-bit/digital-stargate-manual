@@ -1,0 +1,41 @@
+{
+  "schema": "BKL046_ZTF_NTFS_STAGES_PIPE_FIXTURE_V1",
+  "host": "DSG-SHARED",
+  "sourceSha256": {
+    "lock": "8af29ef24395b2a8c3d053a9000eb4d4a4a86425ff953c50e9bce74f3ea1797d",
+    "custody": "d4e34a1738a99cd7859d3da291a59237e736de6fbd79edf28e02df985446b8ea",
+    "bundle": "53e60f40477470f4a9b21c0ae851d40b70b91ad0f8d77b49be827ea34b4ababf"
+  },
+  "cases": [
+    {
+      "case": "ordinary",
+      "outcome": "NO_COVERAGE_EVIDENCE_COLLECTED_REVIEW_PENDING",
+      "callbacks": 10,
+      "heldRoles": 9
+    },
+    {
+      "case": "aliasOrionBaseline",
+      "outcome": "MARS_ARTIFACT_ALIAS:M20:baseline:Orion:baseline",
+      "callbacks": 7,
+      "heldRoles": 6
+    },
+    {
+      "case": "aliasM20Console",
+      "outcome": "MARS_ARTIFACT_ALIAS:M20:console:M20:baseline",
+      "callbacks": 10,
+      "heldRoles": 9
+    },
+    {
+      "case": "admissionLost",
+      "outcome": "MARS_ADMISSION_LOST",
+      "callbacks": 1,
+      "heldRoles": 1
+    }
+  ],
+  "realNodePythonPipes": true,
+  "realFileHandles": true,
+  "gaiaSimulated": true,
+  "admissionSimulated": true,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

@@ -1,0 +1,5 @@
+# Controller interattivo della replica grafica R3
+
+Il controller lega la richiesta al processo padre effettivo, all'osservatore, al custode, al nonce e all'identita del registro di replica. Tiene in custodia i tre processi e concede al solo SID del servizio temporaneo le facolta gia usate per l'osservazione, ripristinando i descrittori a fine tentativo. Dopo la consegna collega il servizio al PID e all'ora di creazione osservati via SCM prima di aprire il canale. Il record di disponibilita deve appartenere allo stesso PID e alla stessa richiesta. Le funzioni di dispaccio e di configurazione dell'osservatore saranno fornite dal banco proprietario del tentativo.
+
+Il collaudo ha esercitato otto casi su DSG-Shared, fra cui la richiesta vincolata al padre corrente, il rifiuto di un altro PID, della chiave osservatore divergente e di una disponibilita non associata all'identita attesa. Il banco ha letto e scritto solo una replica su O:. Non ha avviato SCM o interagito con il desktop. Restano da collegare il controller e l'osservatore in attesa, registrare il servizio temporaneo con la configurazione protetta e qualificare il tentativo combinato.

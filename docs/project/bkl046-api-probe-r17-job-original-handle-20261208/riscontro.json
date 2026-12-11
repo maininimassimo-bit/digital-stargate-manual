@@ -1,0 +1,57 @@
+{
+  "canonicalRegistryAccesses": 0,
+  "cases": {
+    "custody_lost": {
+      "capturedBeforeResume": true,
+      "effectObserved": false,
+      "observedExitCode": 0,
+      "oldZeroCheckAcceptsCancelled": true,
+      "originalExitObserved": true,
+      "resumed": false,
+      "retryRefused": true,
+      "zeroExitAccepted": false
+    },
+    "nonzero": {
+      "capturedBeforeResume": true,
+      "effectObserved": true,
+      "observedExitCode": 17,
+      "oldZeroCheckAcceptsCancelled": false,
+      "originalExitObserved": true,
+      "resumed": true,
+      "retryRefused": true,
+      "zeroExitAccepted": false
+    },
+    "revoked_after_resume": {
+      "capturedBeforeResume": true,
+      "effectObserved": false,
+      "observedExitCode": 0,
+      "oldZeroCheckAcceptsCancelled": true,
+      "originalExitObserved": true,
+      "resumed": true,
+      "retryRefused": true,
+      "zeroExitAccepted": false
+    },
+    "valid": {
+      "capturedBeforeResume": true,
+      "effectObserved": true,
+      "observedExitCode": 0,
+      "oldZeroCheckAcceptsCancelled": false,
+      "originalExitObserved": true,
+      "resumed": true,
+      "retryRefused": true,
+      "zeroExitAccepted": true
+    }
+  },
+  "exactApiProbeSessionExecuted": true,
+  "nativeAdmissionRequested": false,
+  "oldPopenRefusedByJobPath": true,
+  "originalSources": {
+    "native_held_process.py": "4ec60b1fc2203624871a0492d6b88dc74090cec4735d722e8d46df7146b3462c",
+    "probe_original_exit.py": "c9bdbcb4e0abe192a0a80ecd59a17c0f1e96ec3c7281fb03a7d844ed94ea24d2",
+    "probe_session.py": "5e7425bbfbbecc03179ca00cf09fbffc412d19eef37d47044abd53e2ae797e21"
+  },
+  "pixInsightStarted": false,
+  "providersSimulated": true,
+  "schema": "BKL046_R17_WIN32_JOB_ORIGINAL_HANDLE_ADAPTER_REPLICA_V1",
+  "win32JobApiSha256": "b597c0d49dd213c405a7f379609bb29932538a4af71c6a2c472b1962cf0ff62e"
+}

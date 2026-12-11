@@ -1,0 +1,34 @@
+{
+  "schema": "BKL046_IGAPS_2003_FIELD_AND_EPOCH_TRANSFER_V1",
+  "axis": "NOISE_FLUX/3",
+  "cohortSha256": "494ade33a68167738609940f5e96c9ef12a89db50c3f353534269220a53ab7d6",
+  "acquisitionSha256": "929349e02aee0c1ee3027fe0cf32dfbd1f9c69b9c0bf121e7302b742420d2c97",
+  "calibrationScriptSha256": "72d265481615f06467ec2366f7fee5ecbf8935e9ff8935ee4dea4de4f99e7cc5",
+  "pairMeasureSha256": "144fd2e87075904dd07cbaa2fbd4c301d2b0c2b575d995204343c26cc7503172",
+  "sourceTrainingSha256": "5d2ab10382bcb767137824f4cca33c0f5c0e454ccb9ea9d9aae7571827e6df7f",
+  "fields": [
+    "7192",
+    "0023",
+    "1636",
+    "2881"
+  ],
+  "apertures": [
+    1,
+    3,
+    7
+  ],
+  "budgets": [
+    4,
+    8,
+    12
+  ],
+  "repetitions": 12,
+  "detectorBandPixels": 512,
+  "adjacentBandsExcluded": 1,
+  "targetSeparationDegrees": 0.06,
+  "minimumCalibrationSeparationDegrees": 0.02,
+  "primary": "7x7 using four local calibration tiles, using identical held-out tiles for all comparisons.",
+  "comparison": "Same 0834 source field in 2003 and 2013. Compare raw covariance transfer and rescaling from local 1x1 for each source epoch with direct local same-aperture calibration.",
+  "mask": "Common upstream detector quality and residual clipping without Gaia for the two source years and all targets.",
+  "scope": "New held-out fields from 2003, selected using index metadata before reading image pixels. Cross-epoch transfer also changes exposure duration. No native execution or scientific closure."
+}

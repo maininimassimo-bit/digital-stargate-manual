@@ -1,0 +1,5 @@
+# Protocollo · separazione della larghezza PSF e dello zero fotometrico su M20
+
+Riprodurre integralmente il confronto delle 30 stelle comuni, dieci visite e cinque coppie. Mantenere le quattro partizioni spaziali del confronto precedente. In ogni partizione, sulle sole 15 stelle di stima, calcolare la mediana delle differenze di magnitudine fra le due notti per ciascun modello. Applicarla alle differenze delle 15 stelle riservate. Non centrare mai il campione di verifica su se stesso.
+
+Per ciascuno dei quattro modelli confrontare tre casi. Conservare lo zero originale del log, applicare a tutti lo stesso offset stimato con la gaussiana del log, oppure applicare a ciascuno l'offset stimato con quel modello. Riportare mediana e P90 del residuo assoluto sulle stelle riservate. Il confronto con offset comune tiene separato l'effetto della forma del profilo dal cambiamento dello zero. Contare i miglioramenti rispetto alla gaussiana del log sotto lo stesso schema di offset e conservare separatamente tutte le partizioni.

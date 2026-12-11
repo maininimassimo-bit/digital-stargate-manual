@@ -1,0 +1,50 @@
+{
+  "cases": [
+    {
+      "mode": "valid",
+      "consumed": 1,
+      "abortObserved": false,
+      "exitCode": 37,
+      "writeDenied": true,
+      "replayRefused": true,
+      "witnessPid": 7272,
+      "entrySha256": "a37022f7a9504d84fabe310e6475637bdc608ce0b8fb8c33887f61cb28c07015",
+      "bindingSha256": "5eaf9ac978e58a3ae5a04f6227e9fbf8610a588886270d9509925803a787b462"
+    },
+    {
+      "mode": "altered",
+      "consumed": 0,
+      "abortObserved": false,
+      "refusal": "MARS_AUTH_ACTION_PACKET_SCOPE",
+      "witnessStarted": false
+    },
+    {
+      "mode": "drift",
+      "consumed": 0,
+      "abortObserved": false,
+      "refusal": "DECAM_CHANNEL_PARENT_DRIFT",
+      "witnessStarted": false
+    },
+    {
+      "mode": "reply",
+      "consumed": 0,
+      "abortObserved": false,
+      "refusal": "DECAM_CHANNEL_RESPONSE_SCOPE",
+      "witnessStarted": false
+    },
+    {
+      "mode": "timeout",
+      "consumed": 0,
+      "abortObserved": true,
+      "refusal": "DECAM_CHANNEL_SIGNER_DEADLINE",
+      "witnessStarted": false
+    }
+  ],
+  "pidBoundPythonChild": true,
+  "realNodePythonPipes": true,
+  "ephemeralEd25519Signatures": true,
+  "claimReadbackVerified": true,
+  "fixtureR4Observation": true,
+  "pixInsightStarted": false,
+  "admissionRequested": false
+}

@@ -1,0 +1,7 @@
+# BKL-046 — Sensibilità al campione al centro catalografico della Trifida
+
+Si usano i report congelati per le coppie ZTF del 9 maggio e 6 giugno 2025, CCD 3, e del 21 giugno e 14 luglio 2025, CCD 11. Si riproducono i P90 per forma e flusso relativo a 3 e 7 pixel usando i residui per stella, i kernel e le normalizzazioni già misurate. Si omette a turno una stella dal solo gruppo di verifica, conservando invariati i due modelli. Si registrano il delta fra kernel a momenti e immagine senza convoluzione, il suo intervallo e i conteggi per segno. Il minimo di cinque stelle vale anche dopo le omissioni per qualunque conclusione oltre la diagnostica.
+
+Si ripete l'analisi sullo stesso insieme di stelle di verifica fra le due coppie per ciascuna partizione che raggiunge il minimo originale. Le stelle comuni sono identificate prima delle omissioni. Le normalizzazioni restano quelle di addestramento delle coppie originarie. Non si aggiungono misure o notti. Il confronto tratta le coppie come osservazioni ripetute con due rivelatori distinti e separa gli esiti di forma e flusso relativo.
+
+Il riscontro v418 riguarda invece il campo di controllo ZTF 2018, con centro distante 1,875 gradi dalla Trifida. I valori v418 restano riferiti a quel campo e non fanno parte del campione del centro catalografico.

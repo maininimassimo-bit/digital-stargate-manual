@@ -1,0 +1,169 @@
+{
+  "baseDeliverySha256": "65511eaafd15af1ea7c7f07cdd90d7947d622b6d6f88b31f022e9ac2399c4c0d",
+  "baseLocatorSha256": "a4a9a6e50e67dde0a38251685e08a3bdd04aaa6ad5a07e45eac82cb222adb7dc",
+  "baseVersion": "1.171",
+  "finalKnowledgeAccepted": false,
+  "findings": {
+    "iaau61PredecessorFlat": {
+      "F438W-F606W": {
+        "nominalFLCSigmaMmag": 5.558384628693476,
+        "originalMmag": 19.402325147058107,
+        "predecessorMmag": 19.401974012613977,
+        "predecessorOverNominalSigma": 3.4905778042881677,
+        "shiftMmag": -0.0003511344441307074
+      },
+      "F438W-F814W": {
+        "nominalFLCSigmaMmag": 3.8391002610239857,
+        "originalMmag": 20.511631005298256,
+        "predecessorMmag": 20.51026759696755,
+        "predecessorOverNominalSigma": 5.342467297662328,
+        "shiftMmag": -0.001363408330703919
+      },
+      "F606W-F814W": {
+        "nominalFLCSigmaMmag": 5.2356026337195,
+        "originalMmag": 1.1093058582401483,
+        "predecessorMmag": 1.108293584353575,
+        "predecessorOverNominalSigma": 0.21168405279951819,
+        "shiftMmag": -0.0010122738865732117
+      }
+    },
+    "iaau61ProductEffects": {
+      "F438W-F606W": {
+        "commonFLCMmag": 19.402325147058107,
+        "commonFLTMmag": 19.391663610941407,
+        "nominalFLCMmag": 19.402325147058107,
+        "nominalFLCSigmaMmag": 5.558384628693476,
+        "productEffectMmag": -0.010661536116700177,
+        "skySupportEffectMmag": 0.0,
+        "state": "MEASURED"
+      },
+      "F438W-F814W": {
+        "commonFLCMmag": 20.511631005298256,
+        "commonFLTMmag": 20.640093311306998,
+        "nominalFLCMmag": 20.511631005298256,
+        "nominalFLCSigmaMmag": 3.8391002610239857,
+        "productEffectMmag": 0.12846230600874264,
+        "skySupportEffectMmag": 0.0,
+        "state": "MEASURED"
+      },
+      "F606W-F814W": {
+        "commonFLCMmag": 1.1093058582401483,
+        "commonFLTMmag": 1.248429700365591,
+        "nominalFLCMmag": 1.1093058582401483,
+        "nominalFLCSigmaMmag": 5.2356026337195,
+        "productEffectMmag": 0.13912384212544282,
+        "skySupportEffectMmag": 0.0,
+        "state": "MEASURED"
+      }
+    },
+    "program12698": {
+      "flcFiles": 72,
+      "hotPixelFootprints": [
+        {
+          "chip": 1,
+          "coresPreviouslyCounted": 10,
+          "covered": 36,
+          "coveredOutsideRejectedCores": 26,
+          "coveredVisits": 6,
+          "differentStatesWithinVisit": 0,
+          "hot": 36,
+          "hotOutsideRejectedCores": 26,
+          "hotVisits": 6,
+          "x": 245,
+          "y": 1792
+        },
+        {
+          "chip": 1,
+          "coresPreviouslyCounted": 10,
+          "covered": 36,
+          "coveredOutsideRejectedCores": 26,
+          "coveredVisits": 6,
+          "differentStatesWithinVisit": 0,
+          "hot": 24,
+          "hotOutsideRejectedCores": 14,
+          "hotVisits": 4,
+          "x": 248,
+          "y": 1789
+        },
+        {
+          "chip": 2,
+          "coresPreviouslyCounted": 18,
+          "covered": 36,
+          "coveredOutsideRejectedCores": 18,
+          "coveredVisits": 6,
+          "differentStatesWithinVisit": 0,
+          "hot": 24,
+          "hotOutsideRejectedCores": 6,
+          "hotVisits": 4,
+          "x": 258,
+          "y": 258
+        }
+      ],
+      "qualifiedTriplets": 0,
+      "rejectedCores": {
+        "affectedFramesRepeatedAcrossVisits": 35,
+        "differentHotPixels": 16,
+        "frames": 41,
+        "hotAcrossBands": 12,
+        "maxDistinctVisits": 3,
+        "occurrences": 70,
+        "repeatAcrossVisits": 3,
+        "repeatedChipCounts": {
+          "1": 2,
+          "2": 1
+        },
+        "saturatedFrames": 0
+      },
+      "usableDitherGroups": 23,
+      "visits": 12
+    }
+  },
+  "parentSha256": "c9ca14df4aa516fcc2155d593d1557b41c02932f020ef445236b30315324e576",
+  "remaining": "Independent admitted visits with data quality control, independent uncertainty estimates, native admission and verified full corpus transfer.",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V100",
+  "scientificClosures": 0,
+  "sourcePins": {
+    "flatEffect": {
+      "archiveSha256": "ce0c316a1bd3c4a8e43e9734e5a3947f6eed4753952f6df836ff89094c211f6a",
+      "commit": "2ca6abf2d7339bafc99c09d29a7b0eb2f1465824",
+      "gitBlob": "295fb19b1b231042cab3b8009bbbd558cea2bc2e",
+      "path": "docs/project/bkl046-wfc3-grw70-11426-controlled-flat-v1/riscontro.json",
+      "sha256": "44138201ef05549a5f9c535e45a91fa9bfcf7632550533b2d40b6ae0ace909e0"
+    },
+    "gaia12698": {
+      "archiveSha256": "d3d3219b4c7a31b91ed63d2331ca199bb4e7e1ac4b99fe7f092ee6c6146781a7",
+      "commit": "3df55eaff95e437fdd5c59e047f74886562527ac",
+      "gitBlob": "9624b199cdc7cc739b5af8d66142081da7b36bf0",
+      "path": "docs/project/bkl046-wfc3-grw70-12698-screening-v1/riscontro-gaia.json",
+      "sha256": "bc7f2939b8bf34bc184f18a658f40fd33579e64d61287f70d024faf07ad677bf"
+    },
+    "hotCores": {
+      "archiveSha256": "1a7ac8fa330274346768d90ce31a22a301c17704a2586bd4d85263f126ed10bf",
+      "commit": "1e7aeda8168399ea503629429ee0d67ca046a0fb",
+      "gitBlob": "ce507886feb360b1ca9c4fe97ebf58e6a0dcce26",
+      "path": "docs/project/bkl046-wfc3-grw70-12698-detector-dq-recurrence-v1/riscontro.json",
+      "sha256": "e2c8cfc39b2d192dfb02e5782de2de6b5051a903df1b7712105345c4adc4a260"
+    },
+    "hotFootprints": {
+      "archiveSha256": "c2157e3a022070741ebebd394d0c08bde456da3431f3c9602f30ffdd4df8b477",
+      "commit": "2ff37e45907215e69d36589970fdfee2244be370",
+      "gitBlob": "f20769f1c7d1107af31b9c3990a94fe2273ae8a7",
+      "path": "docs/project/bkl046-wfc3-grw70-12698-detector-dq-footprint-v1/riscontro.json",
+      "sha256": "a0f467ce4e100453a5390217d395242d96ca3d3cede4c05b5198cff408513ed9"
+    },
+    "productEffect": {
+      "archiveSha256": "14977305f523c7b6d299b0b1eb303bcc0d72249a80f86aba919b3100461fa8c7",
+      "commit": "a13b61b1bda0441cef79af2c029aef6de05ac85a",
+      "gitBlob": "a9c7046fd68c6f0f2f2b82cbb36cd44522529d04",
+      "path": "docs/project/bkl046-wfc3-grw70-11426-paired-products-v1/riscontro.json",
+      "sha256": "692b3360d85eecf9a7ba703d7183a1dbfbdb84e3114f82ad27a226a9457b2f4c"
+    },
+    "program12698": {
+      "archiveSha256": "d3d3219b4c7a31b91ed63d2331ca199bb4e7e1ac4b99fe7f092ee6c6146781a7",
+      "commit": "3df55eaff95e437fdd5c59e047f74886562527ac",
+      "gitBlob": "e846d1efbdd36abb35bc9d2fd698939af0a98bad",
+      "path": "docs/project/bkl046-wfc3-grw70-12698-screening-v1/riscontro.json",
+      "sha256": "8113230a61a22b781ec79fa7f186feea6467e65b9b7c730286332715c2bdd4d4"
+    }
+  }
+}

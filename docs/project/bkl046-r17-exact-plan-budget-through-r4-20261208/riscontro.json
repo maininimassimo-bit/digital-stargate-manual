@@ -1,0 +1,76 @@
+{
+  "schema": "BKL046_R17_EXACT_PLAN_JOB_BUDGET_ARCHIVE_RELEASE_REPLICA_V1",
+  "cases": {
+    "valid": {
+      "outcome": "LEASE_RELEASED",
+      "retained": false,
+      "receiptPresent": true,
+      "releaseWrites": 1,
+      "confirmed": true,
+      "parentExitCode": 0,
+      "proofEmitted": true,
+      "responses": [
+        "status",
+        "prepare",
+        "release",
+        "exit"
+      ]
+    },
+    "expiry-before-receipt": {
+      "outcome": "UNEXPECTED_GUARDIAN_EXIT",
+      "retained": true,
+      "receiptPresent": false,
+      "releaseWrites": 1,
+      "confirmed": false,
+      "parentExitCode": 0,
+      "proofEmitted": true,
+      "responses": [
+        "status",
+        "prepare",
+        "release",
+        "exit"
+      ]
+    },
+    "expiry-after-receipt": {
+      "outcome": "UNEXPECTED_GUARDIAN_EXIT",
+      "retained": true,
+      "receiptPresent": true,
+      "releaseWrites": 1,
+      "confirmed": false,
+      "parentExitCode": 0,
+      "proofEmitted": true,
+      "responses": [
+        "status",
+        "prepare",
+        "release",
+        "exit"
+      ]
+    },
+    "plan-altered-before-guardian": {
+      "admissionStarted": false,
+      "handoffAccepted": false,
+      "retained": false,
+      "releaseWrites": 0
+    },
+    "plan-altered-before-parent": {
+      "admissionStarted": true,
+      "handoffAccepted": false,
+      "retained": true,
+      "releaseWrites": 0
+    },
+    "duration-altered-fd4": {
+      "admissionStarted": true,
+      "handoffAccepted": false,
+      "retained": true,
+      "releaseWrites": 0
+    }
+  },
+  "guardianPin": "e6a920e344a7ddacfc7317b67cbf56bb37ecf3fface973eec0d08bda8a0bce9a",
+  "adapterPin": "7b27aaf9a212a9846b074f237538d997b8c16c344c6a7ef9e335c7202ce2eb45",
+  "ownerPin": "dee465da6c7ab167d364f68f4cac5f5280eedad038b0d9190921b8f5c283aacb",
+  "nativePriorStagesModeled": true,
+  "originalExitWireExercised": true,
+  "canonicalRegistryAccesses": 0,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "BKL046_IGAPS_STELLAR_2003_TRANSFER_V1",
+  "axis": "NOISE_FLUX/3",
+  "acquisitionSha256": "929349e02aee0c1ee3027fe0cf32dfbd1f9c69b9c0bf121e7302b742420d2c97",
+  "cohortSha256": "494ade33a68167738609940f5e96c9ef12a89db50c3f353534269220a53ab7d6",
+  "catalogSha256": "4651b0147a3a42001b684120f47880f37766b1039811d652dc4f9482e165c6f9",
+  "fieldTileInputSha256": "45354b36f6dd99c50055d55405f54b29dfb3dc43dd382d382673088f97122fcf",
+  "pairMeasureSha256": "144fd2e87075904dd07cbaa2fbd4c301d2b0c2b575d995204343c26cc7503172",
+  "stellarApertureProgramSha256": "b99b985135f2cf2559a1ca3f532c8178b7343c8987e1b4eb61003a1525c01dea",
+  "maskProgramSha256": "1350b25ad7eae2d0f99e57fdd734e5966c824f221df6f0c231e873c9b7873d59",
+  "training2013Sha256": "9925791602bcab48569a5b8dca9acae6fd6888149bd4b57a4d612b78958bb861",
+  "fields": [
+    "7192",
+    "0023",
+    "1636",
+    "2881"
+  ],
+  "brightnessBins": [
+    [
+      12.5,
+      14
+    ],
+    [
+      14,
+      15.5
+    ]
+  ],
+  "candidateIsolationArcsec": 22,
+  "backgroundGaiaMaskArcsec": 22,
+  "apertureSide": 7,
+  "skyAnnulusPixels": [
+    8,
+    12
+  ],
+  "calibrationTiles": 4,
+  "targetSeparationDegrees": 0.06,
+  "calibratorSeparationDegrees": 0.02,
+  "detectorBandPixels": 512,
+  "adjacentBandsExcluded": 1,
+  "minPhotometricTrainingStars": 12,
+  "minNonemptyTrainingCCDs": 2,
+  "scale": "Use both positive sums and train the log median A/B on other CCDs in the same 2003 pair. Skip folds below the fixed population minima. No exclusion by residual.",
+  "term": "Fixed median of the four 2013 pair floor estimates. No refit or adjustment on 2003. Combine with the corrected 2003 background covariance.",
+  "scope": "Held-out 2003 frames compared to a 2013 uncertainty term with local photometric scale. Exposure duration also differs. No criterion closure."
+}

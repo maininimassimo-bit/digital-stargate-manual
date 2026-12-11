@@ -1,0 +1,28 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "decision": "APPROVED_TECHNICAL_PREFLIGHT_ONLY",
+  "arbTechnicalSha256": "D1369ADDB32CEC5E958D738683B5639734E11DA72C6791AEB1EFC7972E547FCA",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "findings": [
+    "Sette membri ARB verificati e due replay byte-identici con uscita 0.",
+    "BrokenPipeError errno 32 registrato durante stato attivo. Lo stesso handle 103 resta in attesa fino a esito terminale 37.",
+    "Errore di segnalazione e ritiro osservati in simulazione. Figlio ordinario vero exit 37 via Win32."
+  ],
+  "limitations": [
+    "Nessuna prova elevata, custodia o peer del broker reale, firma, SCM/R4 o PixInsight.",
+    "Interruzione esterna e altri errori non OSError non simulati. Attesa senza scadenza senza esito terminale."
+  ],
+  "files": {
+    "diagnostica.py": "B8BD30881430421A14A90AB1C8AB4F42F29DEC735FF9C071F6973FF86B213559",
+    "attesta.py": "D1EBA3CCB207A581A6E7563612588D4656248AAC2E71B2B26D6132AD4C786591",
+    "broker.py": "F42A31BCECA62571D1F3D17432591D07931C8FCFA09E703CB6B73433D0A0FCDF",
+    "protocollo.json": "A0FA468B0F1071E2E933153F53CDC9D07AF0B7CDAC92542CBD405FB0EE15B19E",
+    "prova-chiusura.py": "A067FBE4F69F8ED296CC9F6C5A8D7136A97BFEA5A71C73F42C1E7F6F3C51C196",
+    "preflight.json": "C87C90E7737A185FA3577012C9E748BABBB6FDAE357DF4667216B0455DFFFB49",
+    "riscontro-simulato.json": "DAB71846D46FD5CD3521E90CAD0BF7559F63C28235CBFC790D0D67C1BCD26876"
+  }
+}

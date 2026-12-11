@@ -1,0 +1,5 @@
+# BKL-046 MARS/ZTF — byte degli ingressi del candidato PJSR
+
+Su DSG-Shared sono stati riletti tutti e quattro i frammenti Gaia DR3/SP 1.0.0 del percorso Small Set usato nel banco del candidato v3. Totale Gaia 11.931.608.848 byte. Coincidono anche gli hash dell'atlante MARS s08, dell'eseguibile PixInsight 1.9.6, del wrapper di riferimento in lettura e del componente PJSR candidato. Il lettore calcola l'hash dallo stesso handle con cui ottiene la lunghezza, aprendo i file in sola lettura e condividendo soltanto la lettura. Due controlli negativi rifiutano lunghezza e hash errati.
+
+La replica Node del candidato v3 ha riprodotto il riscontro precedente, inclusi i quattro casi negativi Gaia. Le API Gaia sono simulate nella replica. Il riscontro documenta gli ingressi a riposo e il comportamento candidato con tali percorsi. La configurazione Gaia in PixInsight, la risposta ZTF r, la QE effettiva e gli output scientifici devono ancora essere osservati nella prova nativa ammessa da R4. Nessuna ammissione o chiusura scientifica.

@@ -1,0 +1,43 @@
+{
+  "schema": "BKL046_DRIZZLE_OPERATOR_SERVICES_ISOLATED_PROTOCOL_V1",
+  "axes": [
+    "CFA_DITHER_DRIZZLE/3",
+    "VERSION_BACKEND/2"
+  ],
+  "pins": {
+    "binding": {
+      "path": "O:\\BKL046-Drizzle-R4-FD3-v1\\binding.py",
+      "sha256": "b5fc89794259642aedd137ebc9c09285cfc26ac6a423228dd10d6742aa2113a9"
+    },
+    "collector": {
+      "path": "O:\\BKL046-Drizzle-R4-FD3-v1\\collect_binding.py",
+      "sha256": "4ced281ebc10ee4dcec43e42b0d98ae8ed2846c92d10eb3d4fa42db1c2f4603c"
+    },
+    "admission": {
+      "path": "O:\\BKL046-Drizzle-ammissione-canonica-v1\\ammissione.py",
+      "sha256": "190168e3e95900a608c03fb4ef19e0af5ef4beb598ba156096e8379258b32078"
+    },
+    "guardian": {
+      "sha256": "5845d38a094882305b2e4c2548b37c8dda08204f03ae8ff51dbe12ea7117f19f",
+      "path": "guardian.py"
+    },
+    "r4": {
+      "path": "K:\\DigitalStarGate\\pixinsight-coordination-20261114-r1\\coordinator.py",
+      "sha256": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335"
+    },
+    "services": {
+      "sha256": "4004838eaaee9db63ae8a14e72f2fa4e3bb1083706b1b5132ae536bea9172152",
+      "path": "servizi.py"
+    }
+  },
+  "scenarios": [
+    "success",
+    "foreign-frame",
+    "capture-changed",
+    "layout-changed"
+  ],
+  "r4Pins": {
+    "coordinator.py": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335"
+  },
+  "measureSha256": "c5a819d055d58d03e1cf54868bc8fed629e8a9b0e3708855a9683a6c44c40103"
+}

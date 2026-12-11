@@ -1,0 +1,26 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "scope": "Custodia runtime del broker con figlio ordinario DSG-Shared",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "arbTechnicalSha256": "FA839496C427974B70BF88B436EF8085EC941CFF9FB85BADC863A7408D137A76",
+  "findings": [
+    "Sei pin verificati e replica indipendente byte per byte con uscita 0.",
+    "781 file e 56 directory del runtime trattenuti. Figlio ordinario e rilettura esatti.",
+    "174 aperture richieste sulle directory installate con errore 5. Concorrenti in replica con errore 32, creazione tramite percorso rilevata dal confronto degli inventari."
+  ],
+  "limitations": [
+    "Nessuna esclusione completa di modifiche al namespace. Permessi riferiti al token ordinario corrente e ai singoli accessi richiesti.",
+    "Dipendenze esterne, altre identita, FileId/hardlink, UAC, ramo elevato e produzione non qualificati."
+  ],
+  "files": {
+    "custodia.py": "523DB6A41E4BA1883848994810B9A4CADD0E10081BF764E1D8AC29AB1B306FC8",
+    "diagnostica.py": "C8FB63E71B274EF32D4B106CC7EECE6D957A2E04B422EA50A02EBAB75E5EA1FA",
+    "protocollo.json": "739068751B0CF538B2E8D2DD7B13C1AA4ED0466794270F152256933C99AE88CD",
+    "riscontro.json": "E06EE38A0E4C17C69B1B693859500E1A63511560D19F28A7D6CC90344CEA2B89"
+  }
+}

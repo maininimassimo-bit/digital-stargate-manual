@@ -1,0 +1,47 @@
+{
+  "inputs": {
+    "source": "BKL046-Confronto-Nativo-Fotometria-Ingressi-20261207/manifest.json",
+    "sha256": "c7d371c17bef7610680c4d699d09b09e9d76bb9450360013f63d9eb4c838e272",
+    "local": "fonti/ingressi.json"
+  },
+  "parameters": {
+    "source": "BKL046-Confronto-Nativo-Fotometria-PSF-20261207/parametri.json",
+    "sha256": "737cf2d2783d3ee5320c587f03181c5cac5f8bee9bc1e6bf0e02d22adb876316",
+    "local": "fonti/parametri.json"
+  },
+  "encoding": {
+    "source": "BKL046-Confronto-Nativo-Fotometria-Codifica-FITS-20261207/intestazioni.json",
+    "sha256": "a08ecb7f92489086df1384b673ae663466be2432ad4a367995ccbbaf9ee1220c",
+    "local": "fonti/intestazioni.json"
+  },
+  "pins": {
+    "source": "BKL046-Confronto-Nativo-Fotometria-Custodia-Timbri-20261207/impronte.json",
+    "sha256": "959d9ef39a66c5c66960d61791f1ce3aa88eed16cf0765df13eeb92afac7b384",
+    "local": "fonti/impronte.json"
+  },
+  "geometry": {
+    "source": "BKL046-Confronto-Nativo-Fotometria-Lettura-Raster-20261207/fonti/timbri.json",
+    "sha256": "6a3e9db072b1cb63b7377dfc220f557a0f3d5ad2a932613aa010d510e379958f",
+    "local": "fonti/geometria.json"
+  },
+  "reference": {
+    "source": "BKL046-Confronto-Nativo-Fotometria-Kernel-20261207/fonti/riferimento.json",
+    "sha256": "d7772b414a80637181f78466fa7bc877fd65eee150375de22d2739c4c4ac772e",
+    "local": "fonti/riferimento.json"
+  },
+  "replica": {
+    "source": "BKL046-Confronto-Nativo-Fotometria-R4-Custodia-FITS-20261207/riscontro.json",
+    "sha256": "93345c16909a5abb073415685cd8899a9af6007f4e92b1a9f2e9232747f69736",
+    "local": "fonti/r4-replica.json"
+  },
+  "pjsr": {
+    "source": "BKL046-Confronto-Nativo-Fotometria-Ingresso-PJSR-20261207/ingresso.js",
+    "sha256": "cc43c032fc399c882f5d9dd4f696058aeb44773a9c6e3d67d20261d1d7735d83",
+    "local": "moduli/ingresso.js"
+  },
+  "broker": {
+    "source": "BKL046-Confronto-Nativo-Fotometria-Broker-FITS-20261207/broker.py",
+    "sha256": "17375a3c6d0c6812ab780279f222fa4e52cd2af4c94b182ce432900d4bf31f3b",
+    "local": "moduli/broker.py"
+  }
+}

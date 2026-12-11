@@ -1,0 +1,11 @@
+{
+  "schema": "BKL046_ASI2600MC_HELD_TILE_LOCATION_PROTOCOL_V1",
+  "historicalDriverSha256": "4970277d61a9f091245fad43046aa5af7ad5c4a01a2a1c182349cd94f41b568b",
+  "flatCasesSha256": "31c43173af93e70f99cc843bba094adb2980f5f16c1e5c1ae4dcfb16d8a52d3a",
+  "historicalDarkDetailsSha256": "16c92e44a9d2899247ffad76b091caadd5c08755097c9c46a359ece42734f187",
+  "models": ["zero", "sameTileOtherPairs", "medianOtherTiles", "planarOtherTiles"],
+  "variance": "Shared weights and scalar variance from the six other whole pairs, unchanged across all location models.",
+  "location": "Fit only means of sums on the eight other detector tiles for the same parity, same bilinear phase and same held exposure pair, or use the median tile mean over the other six pairs at the held tile.",
+  "evaluation": "Uncentered absolute errors after the predicted location, same seven chronological pairs and disjoint 3x3 supports, all five phases. Summarize whole-pair rates without treating spatial samples as independent.",
+  "scope": "One ASI2600MC flat session and illumination level. Other tiles of the same acquisition are needed for the spatial models. No dose linearity or native operator qualification."
+}

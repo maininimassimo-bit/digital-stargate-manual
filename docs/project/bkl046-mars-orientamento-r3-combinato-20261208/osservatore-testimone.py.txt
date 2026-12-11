@@ -1,0 +1,48 @@
+def signed_observer(data,authority,evidence):
+    from firma_osservatore import bind_observer_signing
+    from vault_dpapi import primitives
+    generator=(
+        "const c=require('node:crypto');const k=c.generateKeyPairSync('ed25519');"
+        "console.log(JSON.stringify({pub:k.publicKey.export({format:'der',type:'spki'}).toString('base64'),"
+        "pri:k.privateKey.export({format:'der',type:'pkcs8'}).toString('base64')}));"
+    )
+    material=subprocess.run([str(NODE),"-e",generator],input=b"",capture_output=True,check=True,timeout=8)
+    key=json.loads(material.stdout)
+    public_der=b64decode(key.pop("pub"),validate=True)
+    secret=bytearray(b64decode(key.pop("pri"),validate=True))
+    crypt,_,_=primitives()
+    blob=Path(data["work"])/"observer-fixture.dpapi"
+    try:
+        protected=crypt(secret,True)
+        with blob.open("xb") as writer:
+            writer.write(protected)
+    finally:
+        secret[:]=bytes(len(secret))
+    public=dict(publicKey=b64encode(public_der).decode("ascii"),sha256=sha256(public_der).hexdigest())
+    calls=[]
+    reason=None
+    issuer=ProcessWitness(**data["observerExpectedIssuer"])
+    try:
+        with bind_observer_signing(path=blob,blob_sha256=sha256(protected).hexdigest(),public_der=public_der,
+                public_sha256=public["sha256"],admitted=data["admitted"],claim=data["claim"],
+                read_live=authority.read) as signer,LocalPipe(data["pipeAddress"]) as pipe:
+            def sign(body):
+                result=signer(body)
+                calls.append(True)
+                return result
+            reader=bind_live_probe_observer(evidence=evidence,read_start=lambda:data["testStart"],sign=sign)
+            pipe.begin_accept()
+            print(json.dumps(public),flush=True)
+            try:
+                serve_observer(pipe,issuer=issuer,check=lambda:authority.read()==data["admitted"],
+                               observe=reader,seconds=20)
+            except ValueError as exc:
+                if data["mode"] not in {"signedAltered","signedWindowAltered"}:
+                    raise
+                reason=str(exc)
+    finally:
+        issuer.close()
+    result={"signedEvidence":len(calls)}
+    if reason is not None:
+        result["reason"]=reason
+    print(json.dumps(result),flush=True)

@@ -1,0 +1,45 @@
+{
+  "schema": "BKL046_F300X_OUTER_WING_CENTROID_V1",
+  "translationArchiveSha256": "7acb1d2a49f6d29a0e714b565b3bcabc1c46cb081937df8687906555cbbe2fc5",
+  "jointArchiveSha256": "da314ffcaa9f587674a5ae1c799b500411babff2ecd5ce99f3dc08ef89059e74",
+  "annuliPx": [
+    [
+      8,
+      12
+    ],
+    [
+      12,
+      16
+    ],
+    [
+      16,
+      20
+    ]
+  ],
+  "searchRadiusPx": 2,
+  "gridStepPx": 0.25,
+  "minPairs": 25,
+  "maxWithinPoseSpanPx": 0.75,
+  "maxWcsCorrectedBetweenPoseSpanArcsec": 0.04,
+  "dqBitDiagnosis": [
+    16,
+    32,
+    256,
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "syntheticOffsetsPx": [
+    [
+      0.5,
+      -0.75
+    ],
+    [
+      -0.5,
+      0.75
+    ]
+  ],
+  "syntheticTolerancePx": 0.38,
+  "scope": "Exploratory F300X-only diagnostic. Fixed common DQ-zero support across grid; mirror loss weighted by ERR with no covariance correction. Synthetic sensitivity controls use the same mask and errors, noiseless symmetric radial template. No native run."
+}

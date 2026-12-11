@@ -1,0 +1,72 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const { spawnSync } = require('node:child_process');
+const { createHash } = require('node:crypto');
+const { createRequire } = require('node:module');
+const vm = require('node:vm');
+const { verifyJob } = require('./verifica-richiesta.cjs');
+
+const reference = path.resolve(__dirname, '../BKL046-MARS-DECam-Sessione-V4-Integrata-20261210/collauda.cjs');
+const hash = raw => createHash('sha256').update(raw).digest('hex');
+const raw = fs.readFileSync(reference);
+assert.equal(hash(raw), '4dbeeddf13ba1fce12b42e6007fc30ac7d7bfbe34a9287c3ed437eba247519f5');
+const end = raw.indexOf("const {bindCustodiedSigner}");
+assert(end > 0);
+const work = path.normalize(fs.mkdtempSync('O:/decam-scm-job-contract-'));
+const make = vm.runInThisContext('(function(require,__dirname){' + raw.subarray(0, end).toString('utf8') +
+    '\nreturn {fixture,signer,program,workspace};})', { filename: reference });
+const node = 'C:/Program Files/DSG-MARS-v12-Signer/node.exe';
+
+try {
+    const api = make(createRequire(reference), path.dirname(reference));
+    const { inputs, sessionNonce } = api.fixture(work, () => null);
+    const chain = Object.fromEntries(Object.entries(inputs).filter(([key]) =>
+        key.endsWith('Sha256') || key.endsWith('Raw')).map(([key, value]) =>
+            [key, Buffer.isBuffer(value) ? value.toString('base64') : value]));
+    const trustObservation = { schema: 'BKL046_DECAM_V4_GITHUB_TRUST_OBSERVATION_V1', status: 'ATTESTED',
+        trustSha256: inputs.trustSha256, localAndPublishedTrustMatch: true, selfProofsVerified: 5,
+        repositoryId: 1299488083, pullId: 5592595238, ownerComment: { authorId: 304545711, id: 1 } };
+    const original = {
+        schema: 'BKL046_DECAM_SCM_JOB_V1', host: 'DSG-SHARED', operation: 'BKL046_MARS_DECAM_ORION_DIFFERENTIAL_001',
+        runtimeSha256: '1283a955d9be960c80463c2a4406e591409b67655dd428dce7fdc8f3231d38dc',
+        manifestSha256: 'eda94c2aa7266c5f651f79e109830c19a7e228040e3494ee625c8bb629aff795',
+        observerManifestSha256: api.program.observerManifestSha256, subjectSha256: inputs.subjectSha256,
+        enrollmentSha256: hash(inputs.enrollmentRaw), ownerCommentId: trustObservation.ownerComment.id,
+        sessionNonce, reservation: '00000000-0000-4000-8000-000000000011', activeSha256: 'a'.repeat(64),
+        acquisitionSha256: 'b'.repeat(64), handoffSha256: 'c'.repeat(64),
+        notBeforeMs: Date.now() - 1000, expiresAtMs: Date.now() + 20000,
+    };
+    const options = { chain, trustObservation, installedRoot: api.workspace };
+    const packet = (body, role = 'deployment') => api.signer(body, role).toString('base64');
+    const attempt = (job = packet(original), input = {}) => verifyJob({ ...options, ...input, job }, inputs.trustSha256);
+    assert.equal(attempt().jobSha256, hash(Buffer.from(packet(original), 'base64')));
+    assert.throws(() => attempt(packet(original, 'operator')), /DECAM_SCM_JOB_SIGNATURE/);
+    assert.throws(() => attempt(packet({ ...original, observerManifestSha256: '0'.repeat(64) })), /DECAM_SCM_JOB_SCOPE/);
+    assert.throws(() => attempt(packet({ ...original, runtimeSha256:
+        '4b361515781da0c7ecbaaf9ef6510ef1102dba3701a71f330bebf030e8377027' })), /DECAM_SCM_JOB_SCOPE/);
+    const changed = Buffer.from(packet(original), 'base64');
+    const handoff = Buffer.from(original.handoffSha256);
+    changed[changed.indexOf(handoff)] = 'd'.charCodeAt(0);
+    assert.throws(() => attempt(changed.toString('base64')), /DECAM_SCM_JOB_SIGNATURE/);
+    assert.throws(() => attempt(packet({ ...original, ownerCommentId: 2 })), /DECAM_SCM_JOB_SCOPE/);
+    assert.throws(() => attempt(packet({ ...original, expiresAtMs: Date.now() - 1 })), /DECAM_SCM_JOB_EXPIRED/);
+    assert.throws(() => attempt(undefined, { trustObservation: { ...trustObservation, status: 'PENDING_OWNER_ATTESTATION' } }),
+        /DECAM_SCM_JOB_ATTESTATION/);
+    assert.equal(hash(fs.readFileSync(node)), 'b29e0c4f4f9ebcd1aabc5824a0ac8993b407733c3531d6f486bcc0f39051c484');
+    const command = spawnSync(node, [path.join(__dirname, 'verifica-richiesta.cjs')], {
+        input: JSON.stringify({ ...options, job: packet(original) }), timeout: 5000,
+    });
+    assert.equal(command.status, 13);
+    assert.match(command.stderr.toString(), /DECAM_SCM_JOB_ATTESTATION/);
+    console.log(JSON.stringify({ actualArbRqEnrollmentAndOwnerSignatures: true, ephemeralKeys: true,
+        separateDeploymentJobSignature: true, wrongSignerRejected: true, wrongRuntimeAndObserverRejected: true,
+        wrongOwnerCommentRejected: true, expiredJobRejected: true, pendingAttestationRejected: true,
+        tamperedHandoffSignatureRejected: true,
+        productionEntrypointRejectedFixtureTrust: true, serviceDispatched: false,
+        canonicalAdmissionRequested: false, pixInsightStarted: false }, null, 2));
+} finally {
+    fs.rmdirSync(work);
+}

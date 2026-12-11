@@ -1,0 +1,29 @@
+{
+  "schema": "BKL046_47TUC_GO11444_BASE_WCS_DISJOINT_ANCHORS_V1",
+  "axes": [
+    "PSF_PIXEL/1",
+    "PSF_PIXEL/2",
+    "PSF_PIXEL/3"
+  ],
+  "manifest": "9c5dbb07b42d1b5dd916ef8335a2587ede13ea795160f289d0752b8bf3430b25",
+  "catalog": "79ee28f87a5583c5cb4a51600f710804b87cdf9dbfbb7f6bbffdcc299da73787",
+  "peakCode": "4517197c1b9d183354bc2a9d6c8c18e41e08e0db585f4c560f987f959884a4b2",
+  "fixedCode": "cb9f4f0b6576a99b4f7cfa8a5cf1092afe9c11fb140555b9e35f76c4f06a48bd",
+  "anchor": "iabj01yuq",
+  "referenceCone": [
+    5.658,
+    -72.064,
+    0.056
+  ],
+  "selection": "Use both chips and the three ordered pairs with the earliest exposure, same chip and same globally held-out Gaia source. Restrict matched comparison to sources successfully measured with all three methods in both exposures; preserve each refusal. WCS transport uses the same geometry for all three. Fit a separate median detector offset per exposure and method only on the shared admissible training stars of that exposure. Report raw and translation-corrected radial differential error. Keep detector displacement and retained pairs. No absolute truth or native closure.",
+  "minimumCommonPairs": 20,
+  "minimumDetectorShiftPixels": 10,
+  "previousReport": "4085e4bd02b4e605b053980131a8ac9be418ee4ebeaa10e4c091a79f4d24cc7e",
+  "previousCode": "6907f7de1352e6fed0786e860356842ddc2f7d6fb5dcfe1095c39fc5178d0e43",
+  "coarseMethod": "Training-only two-stage alignment under the base WCS. Reuse the previous clean 3x3 score on a 2-pixel grid within ±96 pixels then locally refine within ±5 pixels at integer resolution. Require interior maxima at both stages. Use the same resulting offset for each centroid method. No held-out observations enter fit or window choice. If the fine training maximum is at the edge, expand the fine scan to ±12 pixels before any holdout measurements. Record both scans.",
+  "wideRadius": 96,
+  "wideStep": 2,
+  "fineRadius": 5,
+  "geometry": "Read the original non-Gaia pipeline IDC_2731450pi HDRLET; match SCI extensions by TG_EVER and retain SIP, CPDIS and D2IM. Compare its geometry to the active archive WCS over a fixed 7x7 detector grid.",
+  "expandedFineRadius": 12
+}

@@ -1,0 +1,5 @@
+# Diagnostica del bias storico per BKL-051 F06
+
+Rileggere i dieci XISF di CAL-SERIES-00 dalla copia di sola lettura su K: e i dieci flat F06 dalla custodia già fissata. Verificare impronte, dimensione, decodifica UInt16 e ordine delle coppie. Verificare che gli header dei venti file concordino per identificatore camera, gain impostato, offset, modo di lettura e binning. Non riportare l'identificatore univoco della camera.
+
+Per ogni coppia bias calcolare la differenza, il suo scarto medio e l'RMS equivalente per singolo frame, come radice della varianza campionaria della differenza divisa per due, in ADU. Ripetere nei quattro quadranti geometrici, senza rimuovere outlier. Calcolare lo stesso indicatore a pieno fotogramma sui flat e riportare la frazione di varianza flat rappresentata dal rapporto delle mediane bias e flat. Il confronto riguarda serie acquisite in date diverse e non fornisce un guadagno calibrato, un rumore in elettroni o una qualifica di applicabilità. Conservare il confronto a sola lettura e non cambiare il piano F06.

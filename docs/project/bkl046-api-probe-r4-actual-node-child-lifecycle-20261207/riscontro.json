@@ -1,0 +1,43 @@
+{
+  "schema": "BKL046_API_PROBE_R4_ACTUAL_CHILD_LIFECYCLE_V1",
+  "finding": "ARB-APIOP-R4-001",
+  "sourceSha256": "582b2ee102342daff70b32f2dcc082be2fbe8f71324d8fe3f3cd5cff0c1f66f1",
+  "exactDescriptorsVerified": 2,
+  "failedStarts": [
+    {
+      "role": "guardian",
+      "firstErrorPreserved": true,
+      "actualNodeErrorCode": "ENOENT",
+      "closeObserved": true,
+      "sameChildRetained": true,
+      "leaseRefused": true
+    },
+    {
+      "role": "parent",
+      "firstErrorPreserved": true,
+      "actualNodeErrorCode": "ENOENT",
+      "closeObserved": true,
+      "sameChildRetained": true,
+      "leaseRefused": true
+    }
+  ],
+  "controlledProcesses": [
+    {
+      "role": "guardian",
+      "actualChildHandleVerified": true,
+      "duplicateCaptureRejected": true,
+      "cleanClose": true,
+      "unexpectedExitRefused": true
+    },
+    {
+      "role": "parent",
+      "actualChildHandleVerified": true,
+      "duplicateCaptureRejected": true,
+      "cleanClose": true,
+      "unexpectedExitRefused": false
+    }
+  ],
+  "admissionRequested": false,
+  "canonicalHostIoCalls": 0,
+  "pixInsightStarted": false
+}

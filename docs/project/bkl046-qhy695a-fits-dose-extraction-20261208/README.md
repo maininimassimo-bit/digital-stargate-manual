@@ -1,0 +1,11 @@
+# BKL-046 · Ingresso FITS e log di dose per QHY695A
+
+estrai.py legge un set di acquisizione da una directory contenente manifest.json, configurazione, registro del monitor e FITS originali. Verifica gli SHA-256 prima della lettura, la modalità dichiarata negli header, il tipo di immagine, la temperatura, la durata, il riquadro di misura e l'unicità dei fotogrammi. La compatibilità con gli header effettivi della QHY695A e del software di acquisizione va verificata sui primi originali.
+
+Il manifesto usa BKL046_CAMERA_FITS_DOSE_INPUT_V1. I campi configuration e monitor sono riferimenti con file relativo e sha256. Ogni elemento pairs contiene session, level, pair e due riferimenti flat e dark per ruolo. La configurazione dichiara instrument, imageTypes, fixedHeaderValues, fitsNaiveTimescale se necessario, temperatureC, temperatureToleranceC, rectangleXYWH, monitorWindowToleranceSeconds, clipBoundsDn e usableSignalSpanDn. collauda.py mostra la struttura con file sintetici.
+
+Il registro BKL046_EXPOSURE_DOSE_LOG_V1 contiene referenceId, unit e righe con flatSha256, startUtc, endUtc e integratedDose. Gli estremi del monitor vengono confrontati con DATE-OBS ed EXPTIME. La tolleranza deve riflettere la sincronizzazione misurata dei due orologi. Le pose senza dose restano nel resoconto e il valutatore esclude le relative coppie dal fit. I record del monitor senza un FITS corrispondente e le finestre fuori tolleranza fermano l'estrazione.
+
+Per ogni coppia si ricavano media, differenza media e varianza centrata della differenza sul medesimo riquadro. Il valutatore del protocollo applica il fattore un mezzo per la varianza temporale. Avviare estrai.py con runtime NumPy/Astropy, directory di acquisizione e nuovo JSON di uscita. Passare il JSON a verifica.py del protocollo a più livelli.
+
+Due collaudi identici hanno attraversato 192 FITS sintetici, 48 coppie abbinate e 42 verifiche a livello escluso. Sono state rifiutate una finestra del monitor alterata e una modifica ai byte di un FITS. Quattro FITS originali ASI2600MC hanno verificato separatamente la lettura delle statistiche native. Il controllo ASI è privo di dose monitorata. La prova reale QHY695A e la validazione della sincronizzazione restano aperte. [Protocollo a più dosi](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/a5a57d26af8efae115f0bec80bd9ddbacd91026d)

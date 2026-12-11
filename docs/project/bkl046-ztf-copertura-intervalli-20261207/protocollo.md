@@ -1,0 +1,3 @@
+# Copertura empirica degli intervalli sui fondi ZTF
+
+Riutilizzare i due rapporti congelati dei fit, i fattori a coppia esclusa del campo bersaglio e i fattori dell'altro campo. Per ciascun percorso gia fissato, contare quante posizioni quiete hanno |flusso| minore o uguale a 1 oppure 1,959963984540054 volte la sigma prevista. Confrontare le frequenze con 0,6826894921370859 e 0,95. Usare le stesse posizioni per i tre fattori. Valutare per coppia e poi fare la media dell'errore assoluto assegnando pari peso a ogni coppia. Conservare separatamente griglia, stimatore, peso, campo e livello. Le soglie sono un riferimento gaussiano; le verifiche di fondo appaiate non stabiliscono la copertura su sorgenti luminose o la validita di un modello gaussiano.

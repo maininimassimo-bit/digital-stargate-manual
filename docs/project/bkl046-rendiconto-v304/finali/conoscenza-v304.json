@@ -1,0 +1,183 @@
+{
+  "additions": {
+    "limits": [
+      "The archival WCS and recalibrated pixels were qualified on the four specific short-exposure chips.",
+      "Independent Gaia alignment and donor-only selection preserve exclusions and do not validate missing reference data.",
+      "Flux, boundary gradient and local-peak diagnostics can rank the same method differently.",
+      "These stellar ACS cases do not establish applicability to extended sources or native PixInsight products."
+    ],
+    "recomposition": {
+      "commonSupport": {
+        "COMMON_APERTURE_SUPPORT_INSUFFICIENT": 124,
+        "MEASURED": 40
+      },
+      "donorOnlyEndpoint": {
+        "direct": {
+          "medianAbsoluteFluxErrorPct": 1.918528855511692,
+          "medianBoundaryRms": 404.5714832236962,
+          "withinFivePct": 40
+        },
+        "fixedThree": {
+          "medianAbsoluteFluxErrorPct": 2.4395321059725306,
+          "medianBoundaryRms": 113.15607872173348,
+          "withinFivePct": 29
+        },
+        "selected": {
+          "medianAbsoluteFluxErrorPct": 2.374859336225499,
+          "medianBoundaryRms": 133.68096546160962,
+          "withinFivePct": 38
+        }
+      },
+      "donorOnlySupport": {
+        "MEASURED": 44,
+        "NO_DECISION": 64,
+        "REFERENCE_SUPPORT_INSUFFICIENT": 56
+      },
+      "gaiaSameSupport": {
+        "direct": {
+          "medianAbsoluteFluxErrorPct": 1.7845582715329045,
+          "medianBoundaryRms": 401.8173015743521,
+          "withinFivePct": 36
+        },
+        "gaia": {
+          "medianAbsoluteFluxErrorPct": 2.438245404156053,
+          "medianBoundaryRms": 113.15598970627488,
+          "withinFivePct": 25
+        },
+        "wing": {
+          "medianAbsoluteFluxErrorPct": 4.224168661191535,
+          "medianBoundaryRms": 176.50211140455883,
+          "withinFivePct": 24
+        }
+      },
+      "globalAdmission": {
+        "EVALUATED": 41,
+        "PREVIOUS_SUPPORT_SCREEN_FAILED": 23
+      },
+      "peaksAtTwentyPercent": {
+        "NGC104": {
+          "direct": {
+            "anyMissingReference": 0,
+            "anyUnmatchedCandidate": 0
+          },
+          "selected": {
+            "anyMissingReference": 0,
+            "anyUnmatchedCandidate": 2
+          }
+        },
+        "NGC288": {
+          "direct": {
+            "anyMissingReference": 6,
+            "anyUnmatchedCandidate": 26
+          },
+          "selected": {
+            "anyMissingReference": 2,
+            "anyUnmatchedCandidate": 14
+          }
+        }
+      },
+      "unvalidatedSelections": 56,
+      "wingSelectedEndpoints": {
+        "direct": {
+          "medianAbsoluteFluxErrorPct": 1.1704021318214686,
+          "medianBoundaryRms": 361.48195532497346,
+          "withinFivePct": 50
+        },
+        "selected": {
+          "medianAbsoluteFluxErrorPct": 1.1988114861628096,
+          "medianBoundaryRms": 314.6581915950779,
+          "withinFivePct": 50
+        }
+      }
+    },
+    "shortWcs": {
+      "chips": [
+        {
+          "chip": 1,
+          "heldOutP90Px": 0.3914668126246758,
+          "medianCoordinateDifferencePx": 55.74589013149905,
+          "root": "j9l9abyoq"
+        },
+        {
+          "chip": 2,
+          "heldOutP90Px": 0.3642812026237973,
+          "medianCoordinateDifferencePx": 53.79622241983116,
+          "root": "j9l9abyoq"
+        },
+        {
+          "chip": 1,
+          "heldOutP90Px": 0.4100318973531097,
+          "medianCoordinateDifferencePx": 45.413116240320036,
+          "root": "j9l9ada9q"
+        },
+        {
+          "chip": 2,
+          "heldOutP90Px": 0.3626984141177957,
+          "medianCoordinateDifferencePx": 44.114172427677296,
+          "root": "j9l9ada9q"
+        }
+      ],
+      "qualifiedChips": 4
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "Restricted Session 0 exchange, DPAPI, cleanup and independent canonical-state readback.",
+        "pending": "Run the corrected v2 SCM witness in elevated Windows PowerShell 5.1 on DSG-Shared.",
+        "witnessWrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "95ef4ced595a1f60c009c562634bc1145cb820a65544715b6eda169098279c0a",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V304",
+  "scientificClosures": 0
+}

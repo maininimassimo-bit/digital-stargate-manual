@@ -1,0 +1,58 @@
+{
+  "admissionRequested": false,
+  "bootstrapSha256": "bc36d62f89e8e51be9714d881321c40680fc8de69fa4c4035e728ba21a7a24cf",
+  "cases": [
+    {
+      "case": "replacementPin",
+      "expectedError": null,
+      "witnessEntered": true
+    },
+    {
+      "case": "stalePath",
+      "expectedError": "BOOTSTRAP_RUNTIME",
+      "witnessEntered": false
+    },
+    {
+      "case": "staleDigest",
+      "expectedError": "BOOTSTRAP_PIN_MISMATCH",
+      "witnessEntered": false
+    },
+    {
+      "case": "wrongVersion",
+      "expectedError": "BOOTSTRAP_RUNTIME",
+      "witnessEntered": false
+    },
+    {
+      "case": "changedManifest",
+      "expectedError": "BOOTSTRAP_PIN_MISMATCH",
+      "witnessEntered": false
+    },
+    {
+      "case": "missingIsolationSwitch",
+      "expectedError": "BOOTSTRAP_ISOLATION",
+      "witnessEntered": false
+    },
+    {
+      "case": "changedWitness",
+      "expectedError": "SOURCE_HASH",
+      "witnessEntered": false
+    },
+    {
+      "case": "linkedWitness",
+      "expectedError": "SOURCE_NOT_PRIVATE_FILE",
+      "witnessEntered": false
+    },
+    {
+      "case": "replacementPinRechecked",
+      "expectedError": null,
+      "witnessEntered": true
+    }
+  ],
+  "descriptorSha256": "d9e1ebaf520a473a0e1773aac63609f09746857ac33072a2f43e50f1bc91345a",
+  "gateAccessed": false,
+  "literalEntrySha256": "5d30354c42a29d9bbfe693cbf01085086bf46403cf4763c5419caae19bf7f358",
+  "loaderSha256": "81638765b50947f6644078494b3176701f9d9337683d2049ffd96c18b37a91d7",
+  "pixInsightStarted": false,
+  "pythonSha256": "c42d93504af87179011bdf7cbd81a1fd1e834ce8df36e49e34f12148e32c368d",
+  "schema": "BKL046_API_PROBE_R4_PYTHON_RUNTIME_FIXTURE_V1"
+}

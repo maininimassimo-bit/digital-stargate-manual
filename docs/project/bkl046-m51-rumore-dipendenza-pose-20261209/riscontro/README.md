@@ -1,0 +1,5 @@
+# BKL-046 — Correlazione fra pose nei controlli di fondo M51
+
+Sono state riprodotte le misure congelate per 276 aperture rosse e 274 blu. Il nuovo confronto conserva le varianze locali per posa e trasferisce soltanto la matrice di correlazione stimata negli altri tre quadranti. Le correlazioni stimate tra pose vanno da circa 0,062 a 0,485. La deviazione standard prevista per la media delle pose aumenta in mediana di un fattore 1,155–1,293 a seconda del quadrante e del canale. [Piano congelato](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/3c66bf7b22f22bd2286fc7e9c88521241e88c9db)
+
+La dispersione robusta normalizzata si avvicina a uno in quattro degli otto confronti, di cui tre in rosso. Tutti gli intervalli appaiati al 95% da ricampionamento a blocchi 2×2 e 3×3 includono zero. Due replay danno lo stesso esito. Le tre pose condividono il campo e la serie: la correlazione osservata può includere struttura del cielo comune. Il risultato non sostiene una correzione empirica uniforme e non determina una covarianza puramente elettronica. Nessuna prova PixInsight.

@@ -1,0 +1,11 @@
+{
+  "schema": "BKL046_CANON_IC1805_DIRECTIONAL_PEDESTAL_TRANSFER_PROTOCOL_V1",
+  "historicalDriverSha256": "e247335b722bdbba284b57d697effdbf6a57d4efcb084ceded9c392179061edf",
+  "historicalPolicySha256": "a75b6f68cae31cadb94c62583d88d798bff0fc6e73cbc25e0c0fb2d4159fb63f",
+  "historicalDarkDetailsSha256": "27f55b72c56b33df15dba0d99871bb100f34237a8a15d3e06072897049b1ee0c",
+  "asiRowReceiptSha256": "1d4f681df5664641af09aa2b437fb793e68ba9b229c71948ba773b0d896d7a75",
+  "canonFlatMetadata": {"iso":100,"secondsNumerator":25,"secondsDenominator":10,"wholePairs":8},
+  "nominalZCut": 1.959963984540054,
+  "models": ["noPedestal","allOtherTiles","sameSensorRow","sameSensorColumn"],
+  "method": "Keep the historical Canon raw decoder, masks, held-pair variance and nine top-left tile geometries. Add the eight chronological disjoint flat pairs chosen by EXIF, leaving the last unpaired frame outside. Compare additive pedestals derived from other tiles, same-row tiles and same-column tiles on exactly the same held sums. Exclude target tiles from coefficient estimates. Reject saturated flat tiles. Compute no cross-ISO detector gain and no assumption that the dark sets match the flat acquisition configuration."
+}

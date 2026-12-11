@@ -1,0 +1,150 @@
+{
+  "additions": {
+    "ztfPairHoldout": {
+      "commonPositions": 332,
+      "distinctNights": 10,
+      "limits": [
+        "One field and one point-source flux estimator across the five pairs.",
+        "Weighting methods and reference grids reuse the same exposures.",
+        "Aggregate blank-scale agreement leaves per-position covariance and native propagation open."
+      ],
+      "metricsByGrid": {
+        "brightGrid": {
+          "equal": {
+            "diagonalSigma": {
+              "improved": 3,
+              "medianErrorAfter": 0.14611634247227195,
+              "medianErrorBefore": 0.1450559698516972
+            },
+            "fullSigma": {
+              "improved": 1,
+              "medianErrorAfter": 0.14859377053078446,
+              "medianErrorBefore": 0.08050207913899035
+            }
+          },
+          "inverseInputVariance": {
+            "diagonalSigma": {
+              "improved": 5,
+              "medianErrorAfter": 0.02853229024687719,
+              "medianErrorBefore": 0.2727687200306023
+            },
+            "fullSigma": {
+              "improved": 4,
+              "medianErrorAfter": 0.04721169608133292,
+              "medianErrorBefore": 0.12630170327208703
+            }
+          },
+          "inverseOutputPixelVariance": {
+            "diagonalSigma": {
+              "improved": 5,
+              "medianErrorAfter": 0.09141658463096655,
+              "medianErrorBefore": 0.2673994424271635
+            },
+            "fullSigma": {
+              "improved": 3,
+              "medianErrorAfter": 0.06185424279962786,
+              "medianErrorBefore": 0.02911059282001682
+            }
+          }
+        },
+        "darkGrid": {
+          "equal": {
+            "diagonalSigma": {
+              "improved": 4,
+              "medianErrorAfter": 0.14345065704124302,
+              "medianErrorBefore": 0.2533233146693591
+            },
+            "fullSigma": {
+              "improved": 3,
+              "medianErrorAfter": 0.11879346099226051,
+              "medianErrorBefore": 0.10608324189711282
+            }
+          },
+          "inverseInputVariance": {
+            "diagonalSigma": {
+              "improved": 5,
+              "medianErrorAfter": 0.060517309104540895,
+              "medianErrorBefore": 0.12039663297085307
+            },
+            "fullSigma": {
+              "improved": 4,
+              "medianErrorAfter": 0.0400744384517565,
+              "medianErrorBefore": 0.0878494378434468
+            }
+          },
+          "inverseOutputPixelVariance": {
+            "diagonalSigma": {
+              "improved": 4,
+              "medianErrorAfter": 0.2177008361138579,
+              "medianErrorBefore": 0.23757809335822697
+            },
+            "fullSigma": {
+              "improved": 3,
+              "medianErrorAfter": 0.10573732014478847,
+              "medianErrorBefore": 0.08014231945842441
+            }
+          }
+        }
+      }
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "SCM witness receipt plus its independent cleanup and canonical-state readback.",
+        "pending": "Obtain the real elevated test-service receipt on DSG-Shared in Session 0."
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "470818d19f0f4d3d6280af16a791935654a53879df29a989af5d1a4912bb573e",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V300",
+  "scientificClosures": 0
+}

@@ -1,0 +1,7 @@
+# BKL-046 · Revisione indipendente del collaudo nominale v7
+
+ARB e RQ hanno approvato il solo riscontro tecnico di replica. I revisori hanno verificato il rapporto PASSED, quattro ricevute di prova, otto fasi SCM e la corrispondenza del terminale con il servizio ristretto in Sessione 0. Le tre azioni hanno avuto due verifiche ciascuna e tre letture del vault di prova in tutto. Sono attestati l'uscita del testimone originale, il rilascio del registro di replica e l'assenza del file active.json. I revisori hanno consultato il dossier e i relativi hash. La rilettura diretta dei cinque artefatti protetti è attestata separatamente nel riscontro originale del collaudo.
+
+Dal ritorno dell'osservatore all'esito della seconda verifica sono trascorsi 2.640, 3.265 e 2.797 millisecondi per START, CLOSE e RELEASE. I tempi non sono misurati dall'istante di firma e il singolo esito positivo lascia aperta la riproducibilità a fronte del rifiuto temporale v5. L'approvazione è tecnica e circoscritta a questo esito. Nessuna ammissione canonica e nessun avvio PixInsight.
+
+[Riscontro verificato](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/23438e8657a2afa95a0eae3ee2215097e7554962)

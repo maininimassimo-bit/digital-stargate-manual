@@ -1,0 +1,17 @@
+{
+  "schema": "BKL046_ACS_NGC288_TRANSITION_RESIDUAL_DIAGNOSTIC_V1",
+  "engineSha256": "cd3608a159df8cf05406046437c0a801735b81c3100c1688e92a3d024acf7e0d",
+  "priorReportSha256": "78b0a936b763c50310691b87969073b4173834d79c95ebb73fe15f66158c89e0",
+  "transitionDistancePx": [
+    0,
+    3
+  ],
+  "referenceDistancePx": [
+    4,
+    7
+  ],
+  "minimumReferencePixels": 20,
+  "minimumTransitionPixels": 8,
+  "thresholdScale": 3,
+  "method": "Repeat the existing WCS-qualified ACS recomposition unchanged. On the exact common aperture, examine signed residuals against each held-short exposure. Use the same outside-mask residual median and 1.4826×MAD for every method, with annulus distance 4–7 pixels from the saturation trail where candidate composites equal the long image. In the 0<distance<=3 transition report signed tail fractions, L1 residual and counts of strict positive maxima and negative minima over eight valid neighbors beyond 3 scales. Retain exclusions and paired source-exposure results. Residual extrema are not astrophysical detections and reused exposures are not independent."
+}

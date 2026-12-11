@@ -1,0 +1,12 @@
+{
+ "schema":"BKL046_M20_MATCHED_PSF_MORPHOLOGY_PROTOCOL_V1",
+ "thresholds":[90,100],
+ "cellMinimumCommonSamples":20,
+ "cellMinimumCoverageFraction":0.75,
+ "cellMinimumSamplesPerSubquadrant":3,
+ "minimumTrainingCells":16,
+ "minimumHeldoutCells":6,
+ "guardRadiiNativePixels":[0,2],
+ "models":["plane+r","plane+r+i","plane+r+SHASSA","plane+r+i+SHASSA"],
+ "scope":"identical source samples and cells across original, 2 and 3 arcsec arms; nominal Gaussian model"
+}

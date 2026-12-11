@@ -1,0 +1,347 @@
+{
+  "coverage": {
+    "criteria": 14521,
+    "ownerCriteriaOpen": 19,
+    "requirements": 4920,
+    "scientificAxesOpen": 25,
+    "scientificClosures": 0,
+    "scientificFamiliesOpen": 7
+  },
+  "distribution": {
+    "sequence": [
+      "authenticate the exact capsule-specific distribution decision and its evidence",
+      "recheck target repository and audience",
+      "publish once under the approved scope",
+      "download independently and verify original bytes and dependency recovery"
+    ],
+    "v1171": {
+      "capsuleSha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3",
+      "disposition": "INTERMEDIATE_LOCAL_CAPSULE",
+      "finalBaseline": false,
+      "knowledgeSha256": "65511eaafd15af1ea7c7f07cdd90d7947d622b6d6f88b31f022e9ac2399c4c0d"
+    },
+    "v571": {
+      "capsuleSha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd",
+      "currentCandidateAssetCount": 0,
+      "currentCandidateReleaseCount": 0,
+      "disposition": "LOCAL_RECOVERABLE_REMOTE_READBACK_ABSENT",
+      "embeddedReports": 708,
+      "exactDistributionDecisionVerified": false,
+      "historicalObjects": 32,
+      "knowledgeSha256": "7b11789d0616b54cb002c506f0bd2c4e4cfb123a0569f8c409a09da67b2e567e"
+    }
+  },
+  "evidencePins": {
+    "knowledge": "0e6199c79d9ea1868ed2d20e2bffba471669dc732878efd2d559de83ca371339",
+    "ledger": "e7587991c6ec79006b06cadf4cea57114c7cb31483da95cf14b050df122d4eba",
+    "matrixPlan": "f7b7c340e366a1ef1e815e4b23f7bc2381cda51d46deb0a5d7acc464be2561b0"
+  },
+  "families": {
+    "CFA_DITHER_DRIZZLE": {
+      "axes": [
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "CFA_DITHER_DRIZZLE/1",
+          "title": "Four Bayer patterns"
+        },
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "CFA_DITHER_DRIZZLE/2",
+          "title": "Subpixel dither diversity versus repeated identical offsets"
+        },
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "CFA_DITHER_DRIZZLE/3",
+          "title": "Coverage holes and varying weights"
+        },
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "CFA_DITHER_DRIZZLE/4",
+          "title": "Debayer/registration/drizzle alternatives at matched angular scale"
+        }
+      ],
+      "nextWork": "Freeze channel and phase strata, establish four Bayer patterns on the same exact control grid, and reproduce native masks, coverage and recovered flux against the offline oracle."
+    },
+    "DIFFUSE_BACKGROUND": {
+      "axes": [
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "DIFFUSE_BACKGROUND/1",
+          "title": "Analytic low-contrast filaments and broad diffuse components"
+        },
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "DIFFUSE_BACKGROUND/2",
+          "title": "Additive gradients and multiplicative sensitivity variation separately"
+        },
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "DIFFUSE_BACKGROUND/3",
+          "title": "Contaminated background samples and field edges"
+        }
+      ],
+      "nextWork": "Keep additive sky and multiplicative gain separate. Freeze low-contrast structure, contamination and edges with matched apertures before comparing native background outputs."
+    },
+    "FILTER_COLOR": {
+      "axes": [
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "FILTER_COLOR/1",
+          "title": "Broadband response and narrowband channel mappings"
+        },
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "FILTER_COLOR/2",
+          "title": "Nominal versus perturbed filter/QE curves"
+        },
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "FILTER_COLOR/3",
+          "title": "PSF mismatch between bands"
+        },
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "FILTER_COLOR/4",
+          "title": "Background and stellar spectral variation"
+        }
+      ],
+      "nextWork": "Bind measured transmission, detector QE, spectra and common PSF to the same data. Keep nominal and perturbed throughput, stellar and diffuse cases separately reproducible."
+    },
+    "NOISE_FLUX": {
+      "axes": [
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "NOISE_FLUX/1",
+          "title": "Poisson-dominated, read-noise-dominated and mixed regimes"
+        },
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "NOISE_FLUX/2",
+          "title": "Spatially varying exposure/noise"
+        },
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "NOISE_FLUX/3",
+          "title": "Independent and resampled correlated noise"
+        }
+      ],
+      "nextWork": "Retain the signed CCD2 replication, the undercovered opposed-order cohort and the blinded selector. Run exact admitted aperture replay and prequalify an independent cohort under a new declared design before examining residuals."
+    },
+    "PSF_PIXEL": {
+      "axes": [
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "PSF_PIXEL/1",
+          "title": "Well sampled through undersampled Gaussian and Moffat profiles"
+        },
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "PSF_PIXEL/2",
+          "title": "Ellipticity, orientation and subpixel phase"
+        },
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "PSF_PIXEL/3",
+          "title": "Spatially variable PSF and chromatic widths"
+        },
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "PSF_PIXEL/4",
+          "title": "Isolated versus confused point sources"
+        }
+      ],
+      "nextWork": "Freeze Gaussian and Moffat truth across ellipticity, angle, phase, chromatic width and confusion. Compare shape and flux at matched pixel scale using admitted native outputs."
+    },
+    "SATURATION_BLEND": {
+      "axes": [
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "SATURATION_BLEND/1",
+          "title": "Unsaturated, detector-saturated and near-limit cores"
+        },
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "SATURATION_BLEND/2",
+          "title": "Close pairs and extended-plus-point overlap"
+        },
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "SATURATION_BLEND/3",
+          "title": "Channel-dependent saturation"
+        },
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "SATURATION_BLEND/4",
+          "title": "Mask transition and recomposition cases"
+        }
+      ],
+      "nextWork": "Use independently pinned linearity, clipping, and channel-specific cases. Preserve mask transitions, overlap and recomposition failures with the calibrated reference."
+    },
+    "VERSION_BACKEND": {
+      "axes": [
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "VERSION_BACKEND/1",
+          "title": "Knowledge versions on one exact input"
+        },
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "VERSION_BACKEND/2",
+          "title": "Model or adapter changes as separate experiments"
+        },
+        {
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "id": "VERSION_BACKEND/3",
+          "title": "Repeated stochastic decision outcomes"
+        }
+      ],
+      "nextWork": "Compare exact knowledge versions on common inputs. Separate runtime, provider and adapter effects and retain repeated outcomes under the approved no-paid-service scope."
+    }
+  },
+  "native": {
+    "igapsAperture": {
+      "disposition": "REPLICA_EVIDENCE_PUBLISHED_INDEPENDENT_REVIEW_PENDING",
+      "subjectSha256": "65f183c61bcaf1f8814522d8af6f88356632c17c6f462a2a5edffeff9c86fe55"
+    },
+    "sequence": [
+      "exact-subject authenticated ARB",
+      "exact-subject authenticated RQ bound to ARB",
+      "operating approval and enrollment",
+      "DSG-Shared preflight",
+      "canonical R4 admission",
+      "native run and readback"
+    ],
+    "stream34V11": {
+      "disposition": "PENDING_INDEPENDENT_REVIEW",
+      "subjectSha256": "0b029846da0412875e26595e2ead8361bc35fcef2c882ec2be95303b9582bdd1"
+    }
+  },
+  "nativeAdmissionRequested": false,
+  "ownerCriteria": [
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_01",
+      "remaining": "Completare le aree prive di risultati semantici e verificare la copertura del dominio riaperto.",
+      "responsibility": "studio",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_02",
+      "remaining": "Verificare per processo ingressi, parametri, ordine, diramazioni, maschere e decisioni con riferimenti comportamentali.",
+      "responsibility": "studio",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_03",
+      "remaining": "Agganciare a tutti i criteri sia l'evidenza pertinente sia i limiti. Sette famiglie e 25 assi restano aperti.",
+      "responsibility": "studio",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_04",
+      "remaining": "Verificare i vincoli di versione e il dominio di applicazione per tutte le famiglie, comprese le prove native richieste.",
+      "responsibility": "studio e revisori indipendenti",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_05",
+      "remaining": "Consolidare esiti positivi, negativi e correzioni per criterio. Le verifiche parziali restano tali.",
+      "responsibility": "studio",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_06",
+      "remaining": "Verificare la risoluzione delle dipendenze e delle impronte anche dalla destinazione di consegna.",
+      "responsibility": "verifica VM dopo decisione di distribuzione",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_07",
+      "remaining": "Costruire la baseline finale soltanto quando supera i criteri. L'indice rimane intermedio.",
+      "responsibility": "studio e Owner",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_08",
+      "remaining": "Verificare che la conoscenza consolidata contenga la logica utilizzabile oltre ai riferimenti.",
+      "responsibility": "studio",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_09",
+      "remaining": "Accettare la baseline finale solo a valle del riscontro dei criteri ancora aperti.",
+      "responsibility": "studio e Owner",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_10",
+      "remaining": "Verificare i vincoli e la conservazione su tutta la baseline finale e sullo storico consegnato.",
+      "responsibility": "verifica VM dopo decisione di distribuzione",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_01",
+      "remaining": "Trasferire la baseline finale e verificare il recupero delle versioni storiche dalla destinazione autorizzata.",
+      "responsibility": "verifica VM dopo decisione di distribuzione",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_02",
+      "remaining": "Rileggere da GitHub i contenuti effettivi della documentazione, dei protocolli e degli script con la loro logica.",
+      "responsibility": "verifica VM dopo decisione di distribuzione",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_03",
+      "remaining": "Dimostrare disponibilit\u00e0 remota degli esiti originali, compresi rifiuti, fallimenti e correzioni.",
+      "responsibility": "verifica VM dopo decisione di distribuzione",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_04",
+      "remaining": "Completare il riscontro degli artefatti e delle dipendenze per la consegna effettiva.",
+      "responsibility": "verifica VM dopo decisione di distribuzione",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_05",
+      "remaining": "Verificare oggetto remoto, dimensione, SHA-256, versione, ruolo e dipendenze per gli artefatti consegnati.",
+      "responsibility": "verifica VM dopo decisione di distribuzione",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_06",
+      "remaining": "Ottenere una decisione sulla destinazione e sul perimetro dei contenuti misti. Verificare i byte remoti.",
+      "responsibility": "Owner per decisione, VM per verifica",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_07",
+      "remaining": "Riscaricare da remoto e verificare dimensioni e impronte, inclusa la ricostruzione degli archivi divisi.",
+      "responsibility": "verifica VM dopo decisione di distribuzione",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_08",
+      "remaining": "Riprodurre da una copia nuova i protocolli richiesti e recuperare storico e dipendenze.",
+      "responsibility": "verifica VM dopo decisione di distribuzione",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_09",
+      "remaining": "Verificare il collegamento requisito, protocollo, prova, esito e decisione nell'intera baseline.",
+      "responsibility": "studio e verifica VM",
+      "status": "NOT_YET_SATISFIED"
+    }
+  ],
+  "ownerResponsibilities": {
+    "Owner per decisione, VM per verifica": 1,
+    "studio": 5,
+    "studio e Owner": 2,
+    "studio e revisori indipendenti": 1,
+    "studio e verifica VM": 1,
+    "verifica VM dopo decisione di distribuzione": 9
+  },
+  "schema": "BKL046_MILESTONE_EXECUTION_MATRIX_V1",
+  "verifiedCompleteGithubTransfer": false,
+  "verifyFinalBaseline": false
+}

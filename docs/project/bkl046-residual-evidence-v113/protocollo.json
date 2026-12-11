@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_IGAPS_TEMPORAL_ORDER_MATCHED_NIGHTS_V1",
+  "axis": "NOISE_FLUX/3",
+  "inventorySha256": "6c8998e9d1021d1997eb9332ea00e6c0e1a5fd51eff4bc221daa2c7c9f3ec3a3",
+  "excludePreviouslyAnalyzedOrReservedFields": ["0834","0842","0857","0872","7299","7585","2127","3079","7192","0023","1636","2881","7072","7165","0060","0429","1292","2310","2780","2691","7594"],
+  "selection": "Use the fixed best field match per night from the metadata inventory. Discard it if it overlaps a prior field and do not substitute a different match. Require disjoint runs and field families.",
+  "primaryEndpoint": "Fix numerator to the nominal pointing and denominator to the offset, regardless of acquisition order. For each pair estimate the common logarithmic scale solely on stars CCD 2 in neither pose. Compute median signed log residual on stars CCD 2 in both. Per night subtract the nominal-first median from the offset-first median.",
+  "eligibility": "At least 12 CCD2-to-CCD2 stars per pair, at least 12 calibration stars spanning at least two CCDs on each side, and complete verified header chronology. Require all frozen nights for the one-sided exact positive-sign test. Zero counts as not positive. No replacement after freeze.",
+  "scope": "Approximately 30-second r_i images, matched by night on different nearby fields. This comparison retains field-level and scheduling confounding and does not extrapolate to 2003 short exposures."
+}

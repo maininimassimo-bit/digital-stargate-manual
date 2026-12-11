@@ -1,0 +1,67 @@
+{
+  "cases": [
+    {
+      "case": "ordinary",
+      "error": null,
+      "result": {
+        "field": "Orion",
+        "source": {
+          "objectId": "ntfs:28a2285ca228312c:00000000000000000005000000049553",
+          "sha256": "5392d4fb3971eda35f64833a3ea94a55ee19c025cb37139da2f4c6572b64a642",
+          "byteLength": 37862634
+        },
+        "model": {
+          "objectId": "ntfs:28a2285ca228312c:00000000000000000005000000049554",
+          "sha256": "70c6a74e29f37d6edcd7ffec46285a994bb5ca45ed24a2887e075e9296ec5c2c",
+          "byteLength": 37861507
+        },
+        "artifact": {
+          "objectId": "ntfs:28a2285ca228312c:00000000000000000005000000049555",
+          "sha256": "f9b5bc3b335ab6431d461224b4e59b9e1a226b7c74d041a2731327f962182aab",
+          "byteLength": 37861507
+        },
+        "pixels": 9461760,
+        "covered": 8813808,
+        "medianEncoded": -7.62939453125e-06,
+        "fitsSha256": "1c35d7126f8d6ea9f283d238ceaf8c21752c74e228a72498a619a33af0dc72ee",
+        "treatmentSha256": "f9b5bc3b335ab6431d461224b4e59b9e1a226b7c74d041a2731327f962182aab",
+        "gridSamples": 1089,
+        "wcsMaxArcsec": {
+          "baseline": 0.0,
+          "treatment": 0.0
+        }
+      }
+    },
+    {
+      "case": "foreignBaseline",
+      "error": "ZTF_ORION_TREATMENT_INPUT",
+      "result": null
+    },
+    {
+      "case": "collision",
+      "error": "ZTF_ORION_TREATMENT_OUTPUT",
+      "result": null
+    },
+    {
+      "case": "wrongPixel",
+      "error": "ZTF_XISF_TREATMENT_PIXELS",
+      "result": null
+    },
+    {
+      "case": "wrongWcs",
+      "error": "ZTF_XISF_WCS_DRIFT",
+      "result": null
+    },
+    {
+      "case": "foreignFits",
+      "error": "ZTF_ORION_TREATMENT_FITS",
+      "result": null
+    }
+  ],
+  "realEncodedFits": true,
+  "realWindowsCustody": true,
+  "synthesizedTreatment": true,
+  "nativeAdmission": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

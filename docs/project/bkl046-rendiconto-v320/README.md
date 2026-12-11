@@ -1,0 +1,5 @@
+# BKL-046 · Rendiconto v320
+
+L'addendum riconcilia cinque riscontri relativi alle 18 visite M20 ZTF, alla calibrazione stellare, al confronto diffuso e alla sua ripetizione con gruppi disgiunti. La copertura combinata supera la soglia con 252 pixel SHASSA e quella strettamente tra epoche ne conserva 247. Dopo la correzione degli offset il residuo NB659–ZTF r è negativo nei due gruppi disgiunti con proxy r/i. L'uso del solo i VPHAS+ riduce l'ampiezza del residuo sul campione combinato. PS1 i mantiene 223 pixel dopo il controllo a 4″ e il confronto col proxy indipendente resta sotto soglia.
+
+Il controllo reversibile conserva il rendiconto precedente per ogni campo estraneo all'addendum, inclusi lo stato dei 25 assi e i 19 criteri Owner. Le sorgenti con commit e SHA-256 sono in fonti.json. Per ricostruire usare `python -I -S -B consolida.py <radice> <cartella-nuova>`. L'archivio H/K contiene anche le sorgenti rilette dai commit pubblicati.

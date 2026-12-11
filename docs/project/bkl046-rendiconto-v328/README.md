@@ -1,0 +1,7 @@
+# BKL-046 · Conoscenza e rendiconto v328
+
+La v328 consolida dieci rapporti e collega ciascuno al commit e alla SHA-256 dei suoi byte. Sette rapporti coprono il passaggio al Python del firmatario, i descrittori rigenerati, il padre e il custode, il rifiuto di start prima di prepare e la rilettura degli ingressi statici. La qualifica riguarda un registro temporaneo e prove di sola lettura dove indicato. Restano da verificare prepare effettivo, revisioni ARB e RQ applicabili e ammissione canonica.
+
+Tre rapporti registrano le misure stellari M20 su pixel, previsione dei centri e miscele per le ali. Gli aggiornamenti riguardano PSF_PIXEL/1 e /2. La selezione delle miscele non risolve il residuo a 3″ della visita più difficile, mentre il vantaggio di integrare il pixel ZTF a 2″ si ripete con centri previsti. Il trasferimento al diffuso resta aperto.
+
+Sono conservati esattamente i 4.920 requisiti, i 14.521 criteri tracciati, i 25 assi aperti in sette famiglie e i 19 criteri finali aperti. Zero nuove chiusure scientifiche. Le due ricostruzioni coincidono. Per riprodurre scaricare gli oggetti indicati in `fonti.json` in `fonti/<chiave>.json` ed eseguire `consolida.py` con la directory del fascicolo e un nuovo percorso di uscita.

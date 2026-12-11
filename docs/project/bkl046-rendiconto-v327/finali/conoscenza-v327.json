@@ -1,0 +1,158 @@
+{
+  "additions": {
+    "apiProbeR4": {
+      "finding": "ARB-APIOP-R4-001",
+      "originalParentCases": 9,
+      "references": [
+        "custody",
+        "release",
+        "replay",
+        "replayManifest"
+      ],
+      "releaseCases": [
+        {
+          "firstErrorPreserved": true,
+          "firstReleaseVerified": false,
+          "kind": "terminalRejected",
+          "memoryActiveReads": 1,
+          "memoryReceiptReads": 0,
+          "releaseCommandsObserved": 0,
+          "repeatOrFailureRejected": true
+        },
+        {
+          "firstErrorPreserved": true,
+          "firstReleaseVerified": false,
+          "kind": "activeChanged",
+          "memoryActiveReads": 2,
+          "memoryReceiptReads": 0,
+          "releaseCommandsObserved": 0,
+          "repeatOrFailureRejected": true
+        },
+        {
+          "firstErrorPreserved": true,
+          "firstReleaseVerified": false,
+          "kind": "negativeReleaseAck",
+          "memoryActiveReads": 2,
+          "memoryReceiptReads": 0,
+          "releaseCommandsObserved": 1,
+          "repeatOrFailureRejected": true
+        },
+        {
+          "firstErrorPreserved": true,
+          "firstReleaseVerified": false,
+          "kind": "guardExitAfterAck",
+          "memoryActiveReads": 2,
+          "memoryReceiptReads": 0,
+          "releaseCommandsObserved": 1,
+          "repeatOrFailureRejected": true
+        },
+        {
+          "firstErrorPreserved": true,
+          "firstReleaseVerified": false,
+          "kind": "receiptMismatch",
+          "memoryActiveReads": 2,
+          "memoryReceiptReads": 1,
+          "releaseCommandsObserved": 1,
+          "repeatOrFailureRejected": true
+        },
+        {
+          "firstErrorPreserved": true,
+          "firstReleaseVerified": true,
+          "kind": "releaseReplay",
+          "memoryActiveReads": 2,
+          "memoryReceiptReads": 1,
+          "releaseCommandsObserved": 1,
+          "repeatOrFailureRejected": true
+        }
+      ],
+      "remainingChecks": [
+        "exact launcher and descriptors on DSG-Shared",
+        "elevated SCM witness receipt",
+        "applicable independent ARB and RQ reviews",
+        "canonical R4 admission",
+        "reproducible native scientific evidence"
+      ],
+      "replay": {
+        "admissionRequested": false,
+        "archiveSha256": "48f3c1d70cbb432a8fc87b6a55cd1889c0cce99ec8bee354d077c50028fe1dad",
+        "authoritativeRegistryAccessesDuringReplay": 0,
+        "baselineCases": 9,
+        "githubInputs": 4,
+        "nodeSha256": "b29e0c4f4f9ebcd1aabc5824a0ac8993b407733c3531d6f486bcc0f39051c484",
+        "physicalCopiesVerified": [
+          "H",
+          "K"
+        ],
+        "pixInsightStarted": false,
+        "releaseCases": 6,
+        "runs": [
+          "2e8bbc7b8b8fc7e7ea4b4451ffa51a5515aab2357f55afde53145b3719cf9329",
+          "2e8bbc7b8b8fc7e7ea4b4451ffa51a5515aab2357f55afde53145b3719cf9329"
+        ],
+        "schema": "BKL046_API_PROBE_R4_ISOLATED_REPLAY_V1",
+        "vmInputsInVerifiedBundle": 11
+      },
+      "state": "OFFLINE_FIXTURE_QUALIFIED_CANONICAL_ADMISSION_PENDING"
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "Restricted Session 0 exchange, DPAPI, cleanup and independent canonical-state readback.",
+        "pending": "Run the corrected v2 SCM witness in elevated Windows PowerShell 5.1 on DSG-Shared.",
+        "witnessWrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "d7eead9b87b912d4f3a3c41d95926085497ca4e880db17b35284e859735aeda6",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V327",
+  "scientificClosures": 0
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "BKL046_ZTF_ORION_DIFFERENTIAL_TRANSFER_V1",
+  "manifestSha256": "89d7b856c9d2c24017503382e4aa2102ae81da54da2e4b3d4f5131100e70254a",
+  "robustEngineSha256": "c594d13075e0e211783f1dc9534d44de9eabdf509e0c613e69895f9255b75cb3",
+  "visits": [
+    "20180904517975",
+    "20181125305405",
+    "20181228317211",
+    "20190107228704"
+  ],
+  "cohort": "All four already archived Orion science/mask FITS pairs. Tile the first visit from its crop origin with full 64x64 cells. WCS projects the reference pixel centres to nearest native pixels. No flag relaxation. Require >=80% simultaneous finite DQ-zero support with full geometric coverage, >=124 cells and >=24 cells per median-split quadrant.",
+  "arms": [
+    null,
+    1,
+    0.75
+  ],
+  "peaksDn": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "injections": "Use M20 frozen 180x80 px Gaussian sigma, 30 degree angle, at the median supported cell centre and that point +256,-256 pixels. Require >=6 cells in each radius-2 elliptical aperture. Inject once per visit and jointly in all four, keep samples and held-sector assignments fixed.",
+  "acceptance": "OLS comparison and zero-sum inter-visit affine fit. Huber scale is computed on training residuals per fold. Preserve 90% in the injecting visit, <=5% in any other visit and <=10% P90 worsening in each of 24 comparisons. Distinct field and nights, same instrument and detector. No native or absolute calibration claim."
+}

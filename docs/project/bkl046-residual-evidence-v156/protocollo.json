@@ -1,0 +1,21 @@
+{
+  "schema": "BKL046_IC1805_IGAPS_EDGE_PAIR_GEOMETRIC_SCREEN_V1",
+  "axes": [
+    "DIFFUSE_BACKGROUND/1",
+    "DIFFUSE_BACKGROUND/3"
+  ],
+  "confidenceProgram": "ba8a696cafe847103ecb2a2cb3c7df20e903616d36386cb3a0561f278ead26e6",
+  "inputs": {
+    "candidati.json": "1001945af895a1874f9eceb31ac2af155db8855b47035b817eda8e1d79b16848",
+    "acquisizione-header.json": "51503c2becd8fcf55971c1c5232ba9d9e02fd30043d6c64f134f8abbe7bc920f",
+    "acquisizione-confmap.json": "94999d60422202ab0be2c9399744254c82171afbe84a65726a6177a0da66bf48"
+  },
+  "previousReport": "de5a74882f3bb59fc4edc06305e54b8dc495b51d99180c980fd680aee7e2b099",
+  "settings": {
+    "confidenceMinimum": 80,
+    "minimumSites": 40,
+    "minimumPerEdge": 12,
+    "maxPairs": 4
+  },
+  "selection": "Two distinct field labels and four distinct runs per pair. Match Halpha and r within 20 minutes per view. Require confidence at all 121 pixels at every contributing sample. Select at most four pairs greedily without reusing a run, prioritizing reduction of the four fixed edge deficits, then left gain, total gain and support. Use lexicographic view order on ties. No intensity is used."
+}

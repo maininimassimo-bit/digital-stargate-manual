@@ -1,0 +1,24 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "ARB",
+  "reviewer": "arb_api_probe_r17",
+  "scope": "Matrice import nativi in replica DSG-Shared",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "findings": [
+    "Pin confermati. Replay indipendente di 16 avvii e 4 tracce con uscita 0 e rapporto identico.",
+    "Controllo 8 su 8. Quattro import concludono con marker nel profilo ristretto, quattro falliscono con errore di inizializzazione DLL.",
+    "Le tracce confermano esiti e marker; _ctypes.pyd e libffi-8.dll figurano anche nel caso fallito."
+  ],
+  "limitations": [
+    "Nessuna attribuzione causale alla singola DLL o ricostruzione dell ordine di inizializzazione.",
+    "Qualifica del worker completo, SCM, R4, firma e PixInsight escluse."
+  ],
+  "files": {
+    "diagnostica.py": "B1621B1787DC17D7370CF3BD4AA33B225624BCF109B67AEB6D62AA391C95D605",
+    "protocollo.json": "4935511D12275B6E3D143C27607BC99060CF3F83888F8D17764339510D351D35",
+    "riscontro.json": "A5A69B80CFACD3DF6EC6FE1AAB7987FBEC0834DD46C83605282D81AEC68973F3"
+  }
+}

@@ -1,0 +1,7 @@
+# BKL-046 MARS ZTF v9 — profilo FilterManager
+
+La sorgente PCL 2.16.0 inclusa in PixInsight 1.9.6 deriva il percorso della banca dati FilterManager da Application/ConfigDirectory e Application/Instance. Le scritture di SaveToConfigurationFiltersDatabaseFile e SaveToConfigurationWhiteReferencesDatabaseFile usano rispettivamente filters-NNN-pxi.xspd e white-references-NNN-pxi.xspd. Initialize cerca prima il file dello slot e, se assente, consulta l'impostazione predefinita e la banca dati di fabbrica. Il confronto indipendente con la banca dati di fabbrica resta quindi necessario prima della fusione.
+
+Il launcher costruisce un solo vettore di argomenti con slot esplicito, modalità automazione, script di avvio utente disabilitati e script del tentativo. Il controllo PJSR ricava slot, versione, PID e profilo dal core. Richiede poi un riscontro dal padre che leghi il PID e i percorsi alla prenotazione corrente e ricontrolla il core subito dopo il riscontro. Il padre di produzione deve ancora implementare la custodia corrispondente e verificare la creazione e la persistenza effettiva dei file durante la prova nativa.
+
+Il collaudo con oggetti CoreApplication simulati verifica il rifiuto di profili e processi discordanti. L'inventario sul profilo DSGSetup conferma l'assenza dei tre file previsti per lo slot 221 al momento del controllo. Gli hash della documentazione e della sorgente PCL installate sono nel riscontro. Il collaudo ha usato Node e Python. Nessuna richiesta a R4 e nessun avvio di PixInsight.

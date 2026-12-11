@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_M20_CROSSED_DARK_PREDICTOR_PLAN_V1",
+  "previousCodeSha256": "325d5617456089235e85efc3a153352dc2fb4f97f4357c3b979dad2611585af4",
+  "previousPlanSha256": "bd01c801db659ca49da24199c333c0c88ea2b3f1115a078b3165dd30d4884d1e",
+  "fold": "Original common sky grid, one complete quadrant held out from fitting.",
+  "comparisons": ["bright minus earlier dark, predict with earlier vs later dark", "bright minus later dark, predict with later vs earlier dark"],
+  "metric": "Median of the four held median absolute prediction errors in DN, plus held signed error, coefficient and quadrant count.",
+  "interpretation": "Crossing separates the frames used for subtraction and prediction. It does not remove shared sky structure, detector systematics or temporal changes. No physical gain inference."
+}

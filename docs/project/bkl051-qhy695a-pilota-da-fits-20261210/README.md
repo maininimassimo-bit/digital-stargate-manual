@@ -1,0 +1,7 @@
+# BKL-051 F06 — pilota direttamente dai FITS
+
+prepara.py legge una directory dedicata al pilota, raggruppa i FITS per durata dichiarata, richiede due flat e due dark per ogni livello e calcola le impronte. Il lettore qualificato verifica impostazioni, identita della camera e timestamp all'interno della finestra di acquisizione. Il comando produce un solo ZIP con il manifesto e il rapporto che propone le dodici esposizioni. La directory sorgente viene ricontrollata prima di emettere il risultato. Il nome di uscita deve essere nuovo.
+
+Nel runtime con NumPy e Astropy, passare directory, piano e ZIP di uscita, poi le opzioni --camera-id-sha256, --start, --end e --exposure-step-seconds. Usare limiti temporali espliciti e la risoluzione di esposizione verificata sul dispositivo. Il comando si aspetta una directory con soli FITS del pilota. Il report contiene il riferimento al manifesto e va mantenuto con gli originali.
+
+copertura.py usa lo stesso lettore UTC del pilota per la riconciliazione delle due sessioni photon transfer. Accetta il rapporto del pilota estratto dallo ZIP e la sua impronta. Il collaudo ha prodotto due ZIP identici a partire da 24 FITS sintetici a piena risoluzione. Ha respinto una camera difforme, un insieme di fotogrammi incompleto o sovrannumerario e una modifica dopo la lettura del batch. Il controllo della copertura e stato rieseguito su misure sintetiche. Restano da verificare i FITS reali di Eagle e la stabilita del pannello.

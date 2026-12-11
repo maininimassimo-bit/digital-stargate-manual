@@ -1,0 +1,9 @@
+# M8 · Scala NB659 del CCD #79 con 23 spettri stellari Gaia XP
+
+Nei tre ritagli MUSE nessuna stella supera i controlli in entrambe le immagini. Il controllo si estende alle sorgenti Gaia XP sullo stesso CCD VPHAS+, acquisite l'11 giugno 2012. La selezione è fissata usando disponibilità XP, moti propri, assenza della segnalazione VARIABLE, isolamento, maschera, segnale e stabilità del flusso di apertura. Non usa i rapporti spettroscopici. Tutti i 23 spettri vengono recuperati dalla stessa partizione ufficiale Gaia DR3, con griglia 336–1020 nm e intervallo di 2 nm.
+
+Si integra lo spettro a bassa risoluzione con la curva di laboratorio NB659 del segmento B e ponderazione fotonica. Il confronto usa il punto zero dell'header e Vega CALSPEC, con Vega a 0 mag nello scenario riportato. Per la curva nominale, le mediane misurato/previsto sono 0,806 a 2″, 0,834 a 3″ e 0,845 a 4″. Nell'apertura da 4″ il 5° e 95° percentile descrittivo sono 0,704 e 0,915. Le traslazioni plausibili della curva danno mediane 0,845–0,848 a 4″. Lo scarto mediano del 15,5% a 4″ è riferito a questa configurazione e non costituisce una correzione di throughput del diffuso. Restano da verificare la perdita di apertura oltre 4″, le differenze di calibrazione e la variabilità, la struttura spettrale sotto la risoluzione XP e la covarianza degli spettri.
+
+Le due esecuzioni riproducono selezione e integrazione. Il blocco bulk originale è negli archivi H e K con impronta e codice. La risposta locale effettiva del filtro e la fotometria assoluta del diffuso restano aperte. Nessuna prova PixInsight.
+
+Dati Gaia DR3 prodotti da ESA Gaia e dal Data Processing and Analysis Consortium. [Tabella XP campionata e licenza](https://gaia.aip.de/metadata/gaiadr3/xp_sampled_mean_spectrum/) · [DOI del prodotto](https://doi.org/10.17876/gaia/dr.3/52) · [Partizione ESA usata](https://cdn.gea.esac.esa.int/Gaia/gdr3/Spectroscopy/xp_sampled_mean_spectrum/XpSampledMeanSpectrum_462225-462254.csv.gz)

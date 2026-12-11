@@ -1,0 +1,16 @@
+{
+  "schema": "BKL046_OMEGA_LOCAL_EXCESS_INJECTION_V1",
+  "inputsSha256": "3e163b5dc6aee0e49e95eabcc38def44c52d0553fe56d34223b5b9eb15a0143c",
+  "maskReceiptSha256": "38147058cf8486bbef4664f440ebdab0f793fceb0a6d9646ca22c6faeb124719",
+  "geometry": "64 evenly spaced interior grid positions per chip per exposure, both directions. Select by geometry, original DQ/mask cleanliness, finite SCI/ERR and unique FPR peer, without reference to peak, excess or flux. Keep separate nearest and all-four denominators.",
+  "amplitudesInOriginalCentralERR": [10, 20, 40, 80],
+  "footprints": {
+    "single": [[0,0,1]],
+    "shared": [[0,0,1],[1,0,1]],
+    "offCenter": [[0,0,1],[1,0,1.3]],
+    "diffuse": [[0,0,1],[-1,-1,0.8],[0,-1,0.8],[1,-1,0.8],[-1,0,0.8],[1,0,0.8],[-1,1,0.8],[0,1,0.8],[1,1,0.8]]
+  },
+  "labels": "transient adds the footprint only in the original exposure; persistent adds the same electron footprint to the nearest-grid patch in both exposures. They are modeled labels, not ground truth for the archive scene. No injection into FITS files. Do not synthesize saturation, an updated pipeline ERR, or an AstroDrizzle candidate prediction.",
+  "veto": "Induce a central mask nomination in memory, holding peer mask and archived DQ fixed. Preserve it when the original central sample is a 3x3 local maximum, its excess over the other eight is at least 20 original ERR, and the nearest-peer excess is under one quarter of the original excess.",
+  "endpoint": "Residual admitted injections by footprint, amplitude, label, and peer selection criterion. Keep all failures. Repeated grid positions and reverse directions are not independent observations. No scientific closure."
+}

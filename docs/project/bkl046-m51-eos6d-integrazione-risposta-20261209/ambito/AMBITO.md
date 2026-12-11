@@ -1,0 +1,3 @@
+# BKL-046 — Supporto comune per la prova di slittamento
+
+La risposta misurata copre 380–720 nm. Il controllo nominale conserva 400–720 nm per confrontare trapezio e integrazione esatta. Lo slittamento di −10 nm termina a 710 nm e rende incompleto il dominio originario. Prima della misura dei P90 degli scenari, la prova di slittamento fissa quindi 400–710 nm per tutti e cinque i casi, compreso il riferimento a slittamento zero. Si confrontano anche le due integrazioni nominali per quantificare il solo effetto della perdita del tratto 710–720 nm. Nessuna estrapolazione della risposta.

@@ -1,0 +1,78 @@
+{
+  "copiedRuntimeFiles": 781,
+  "nativeExecutions": 0,
+  "productionQualified": false,
+  "protocolSha256": "09324571e8a13e5b62c13966f6925dfb9de8262f7ec7d92fd1b52295fb00430d",
+  "records": [
+    {
+      "cases": {
+        "privatePython": {
+          "created": true,
+          "exitCode": 3221225794,
+          "exitHex": "0xC0000142",
+          "probeReached": false,
+          "restrictedListVerified": true
+        },
+        "systemCmd": {
+          "created": true,
+          "exitCode": 3221225794,
+          "exitHex": "0xC0000142",
+          "probeReached": false,
+          "restrictedListVerified": true
+        }
+      },
+      "checks": {
+        "addDirectory": 5,
+        "addFileDlls": 5,
+        "addFileLib": 5,
+        "addFileRoot": 5,
+        "changeStdlibDacl": 5,
+        "changeStdlibOwner": 5,
+        "deleteStdlib": 5,
+        "readExe": 0,
+        "readExecuteExe": 0,
+        "readStdlib": 0,
+        "writeForeignReport": 5,
+        "writeStdlib": 5
+      },
+      "context": "noWindow",
+      "flags": 134217728
+    },
+    {
+      "cases": {
+        "privatePython": {
+          "created": true,
+          "exitCode": 1,
+          "exitHex": "0x00000001",
+          "probeReached": false,
+          "restrictedListVerified": true
+        },
+        "systemCmd": {
+          "created": true,
+          "exitCode": 37,
+          "exitHex": "0x00000025",
+          "probeReached": true,
+          "restrictedListVerified": true
+        }
+      },
+      "checks": {
+        "addDirectory": 5,
+        "addFileDlls": 5,
+        "addFileLib": 5,
+        "addFileRoot": 5,
+        "changeStdlibDacl": 5,
+        "changeStdlibOwner": 5,
+        "deleteStdlib": 5,
+        "readExe": 0,
+        "readExecuteExe": 0,
+        "readStdlib": 0,
+        "writeForeignReport": 5,
+        "writeStdlib": 5
+      },
+      "context": "detached",
+      "flags": 8
+    }
+  ],
+  "schema": "BKL046_R18_RESTRICTED_STARTUP_DETACHED_RUNTIME_V1",
+  "signatures": 0
+}

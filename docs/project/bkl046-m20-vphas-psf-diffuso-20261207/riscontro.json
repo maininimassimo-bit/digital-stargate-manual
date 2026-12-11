@@ -1,0 +1,1940 @@
+{
+  "calibratedDiffuseContinuum": false,
+  "exactPsfTransferToZtfOrShassaQualified": false,
+  "kernels": {
+    "86": {
+      "kernelSigmaPixels": {
+        "ha": 0.19398021107896674,
+        "i": 0.0,
+        "r": 0.7775837891080013
+      },
+      "maskRadius": 4,
+      "targetSigmaPixels": 2.9468419521470732,
+      "trainingWidthsPixels": {
+        "ha": 2.9404505043689704,
+        "i": 2.9468419521470732,
+        "r": 2.8424005597118813
+      }
+    },
+    "87": {
+      "kernelSigmaPixels": {
+        "ha": 0.17115344691983542,
+        "i": 0.0,
+        "r": 0.7487300523737059
+      },
+      "maskRadius": 3,
+      "targetSigmaPixels": 2.9624503140825817,
+      "trainingWidthsPixels": {
+        "ha": 2.9575020475082425,
+        "i": 2.9624503140825817,
+        "r": 2.86627199897017
+      }
+    },
+    "88": {
+      "kernelSigmaPixels": {
+        "ha": 0.0,
+        "i": 0.29761907108799557,
+        "r": 0.7326840011255811
+      },
+      "maskRadius": 3,
+      "targetSigmaPixels": 3.019681710776858,
+      "trainingWidthsPixels": {
+        "ha": 3.019681710776858,
+        "i": 3.0049792882688844,
+        "r": 2.9294456453218007
+      }
+    },
+    "93": {
+      "kernelSigmaPixels": {
+        "ha": 0.24876108602467165,
+        "i": 0.0,
+        "r": 0.7765416615600715
+      },
+      "maskRadius": 4,
+      "targetSigmaPixels": 2.9742941901051303,
+      "trainingWidthsPixels": {
+        "ha": 2.9638731166116,
+        "i": 2.9742941901051303,
+        "r": 2.87113374421232
+      }
+    },
+    "94": {
+      "kernelSigmaPixels": {
+        "ha": 0.0,
+        "i": 0.3217792839656979,
+        "r": 0.8176218957473481
+      },
+      "maskRadius": 4,
+      "targetSigmaPixels": 3.0068820415467212,
+      "trainingWidthsPixels": {
+        "ha": 3.0068820415467212,
+        "i": 2.989614975910226,
+        "r": 2.8935849818815917
+      }
+    },
+    "95": {
+      "kernelSigmaPixels": {
+        "ha": 0.0,
+        "i": 0.4258223153548305,
+        "r": 0.8123905206843036
+      },
+      "maskRadius": 4,
+      "targetSigmaPixels": 3.0389331653876965,
+      "trainingWidthsPixels": {
+        "ha": 3.0389331653876965,
+        "i": 3.0089516678469823,
+        "r": 2.9283333870301673
+      }
+    },
+    "96": {
+      "kernelSigmaPixels": {
+        "ha": 0.0,
+        "i": 0.4106149351363517,
+        "r": 0.8600888125746623
+      },
+      "maskRadius": 4,
+      "targetSigmaPixels": 3.0556246205889748,
+      "trainingWidthsPixels": {
+        "ha": 3.0556246205889748,
+        "i": 3.0279097075362875,
+        "r": 2.9320793059590704
+      }
+    }
+  },
+  "nativeExecutions": 0,
+  "pins": {
+    "BKL046-M20-VPHAS-Colore-i-20261207/confronta.py": "c998b3fcc02e487ccf7ca7cbc112b7ae0ec1531456988f56428064d3cd1435c6",
+    "BKL046-M20-VPHAS-Colore-i-20261207/riscontro.json": "c8ec5416ac5f730a6b1a1618cf8835eaf9aa153c112190bac294689f9a575250",
+    "BKL046-M20-VPHAS-PSF-20261207/riscontro.json": "2b1dd9226704bc130237bb8353966d7c1259d50bceec9e8258bebfd789a59827",
+    "protocollo.json": "c3caa01b82f07d6013684c48e7c90e76c0bcd24fddad02500942c1ca44f6a2d7"
+  },
+  "protocol": {
+    "existingSupport": "three VPHAS bands, four ZTF visits, PS1 r and native SHASSA cells as in the frozen parent analysis",
+    "kernel": "separable normalized sampled Gaussian, truncated at four sigma",
+    "nonQualifiedCcdPolicy": "exclude the CCD from both matched and native controls",
+    "psfEstimation": "mean of the north and south training widths per CCD and band from the verified stellar experiment",
+    "sameSupportRule": "all taps in the largest kernel square on a CCD must be finite and have confidence at least 90 in each band",
+    "schema": "BKL046_M20_VPHAS_DIFFUSE_PSF_TRANSFER_V1",
+    "scientificClosurePermitted": false,
+    "target": "maximum estimated width across the three bands on each CCD"
+  },
+  "result": {
+    "commonPsf": {
+      "cases": {
+        "commonCenter/160px": {
+          "scores": {
+            "plane": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.3405915230554263,
+                  -0.09383256058087656,
+                  0.47888933930808314,
+                  0.6131803035912623
+                ],
+                "rank": 0.42206451612903223
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.7022173797325172,
+                  0.3065523576240049,
+                  0.7445319718500178,
+                  0.6578748611625322
+                ],
+                "rank": 0.6908264208909368
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.6346230620799788,
+                  0.47647624879713063,
+                  0.6270090826421834,
+                  0.8432876712328766
+                ],
+                "rank": 0.6511336405529953
+              }
+            },
+            "planeAndI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.17946137467562714,
+                  0.005861254483422273,
+                  0.2767850295268042,
+                  0.3902110329507589
+                ],
+                "rank": 0.26111213517665127
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.22514804710892278,
+                  -0.1633977779721809,
+                  0.21952092440626841,
+                  0.1481673454276194
+                ],
+                "rank": 0.19748079877112132
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.5665380264821347,
+                  0.41663896422010316,
+                  0.4924019151337198,
+                  0.735564605701592
+                ],
+                "rank": 0.5466236559139783
+              }
+            },
+            "planeAndR": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.0023038791669439088,
+                  -0.05870002624442306,
+                  0.039701408594728635,
+                  0.2611329137356534
+                ],
+                "rank": 0.05526881720430106
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  -0.12326169405815424,
+                  -0.391584288338728,
+                  -0.17479795047093152,
+                  -0.01932617549055905
+                ],
+                "rank": -0.1513917050691244
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.5270227560050569,
+                  0.3721634152742542,
+                  0.431836359054704,
+                  0.712462051092188
+                ],
+                "rank": 0.49321044546850995
+              }
+            },
+            "planeAndRI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  -0.00022456583937720408,
+                  -0.05890998162890385,
+                  0.034683495301640874,
+                  0.24490188818955938
+                ],
+                "rank": 0.05169278033794162
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  -0.10501364029542885,
+                  -0.3854605896247047,
+                  -0.1653756678681903,
+                  -0.021251388374676043
+                ],
+                "rank": -0.14241474654377878
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.5228890811098543,
+                  0.3928440206456128,
+                  0.4317633181042952,
+                  0.7074861162532394
+                ],
+                "rank": 0.49247926267281095
+              }
+            }
+          },
+          "shassaPixels": 125
+        },
+        "commonCenter/24px": {
+          "scores": {
+            "plane": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.19478260869565217,
+                  -0.34210526315789475,
+                  0.21001221001221002,
+                  null
+                ],
+                "rank": 0.21001221001221002
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.6121739130434782,
+                  0.543859649122807,
+                  0.6556776556776556,
+                  null
+                ],
+                "rank": 0.6556776556776556
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.44869565217391305,
+                  0.03684210526315789,
+                  0.46642246642246643,
+                  null
+                ],
+                "rank": 0.46642246642246643
+              }
+            },
+            "planeAndI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  -0.05565217391304347,
+                  -0.38947368421052625,
+                  -0.03724053724053724,
+                  null
+                ],
+                "rank": -0.03724053724053724
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.35739130434782607,
+                  -0.005263157894736842,
+                  0.2704517704517705,
+                  null
+                ],
+                "rank": 0.2704517704517705
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.2217391304347826,
+                  -0.06491228070175438,
+                  0.2692307692307693,
+                  null
+                ],
+                "rank": 0.2692307692307693
+              }
+            },
+            "planeAndR": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  -0.12347826086956522,
+                  -0.2508771929824561,
+                  -0.17216117216117213,
+                  null
+                ],
+                "rank": -0.17216117216117213
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  -0.003478260869565217,
+                  -0.4052631578947368,
+                  -0.152014652014652,
+                  null
+                ],
+                "rank": -0.152014652014652
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.21652173913043476,
+                  0.07894736842105264,
+                  0.2692307692307693,
+                  null
+                ],
+                "rank": 0.2692307692307693
+              }
+            },
+            "planeAndRI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  -0.1226086956521739,
+                  -0.2631578947368421,
+                  -0.18681318681318682,
+                  null
+                ],
+                "rank": -0.18681318681318682
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.05304347826086955,
+                  -0.34210526315789475,
+                  -0.11660561660561661,
+                  null
+                ],
+                "rank": -0.11660561660561661
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.11304347826086956,
+                  -0.02456140350877193,
+                  0.1855921855921856,
+                  null
+                ],
+                "rank": 0.1855921855921856
+              }
+            }
+          },
+          "shassaPixels": 27
+        },
+        "commonCenter/64px": {
+          "scores": {
+            "plane": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.14497661667472989,
+                  -0.20600375234521578,
+                  0.25079208834476613,
+                  0.6225641025641024
+                ],
+                "rank": 0.22261835184102868
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.642154491211095,
+                  0.45328330206379,
+                  0.6492048355839921,
+                  0.5678632478632477
+                ],
+                "rank": 0.6272355347749855
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.4701661022415739,
+                  0.2684803001876173,
+                  0.4786059245132118,
+                  0.6403418803418803
+                ],
+                "rank": 0.4904734073641146
+              }
+            },
+            "planeAndI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.08143847766489275,
+                  -0.06810506566604127,
+                  0.1635547079270356,
+                  0.3388034188034188
+                ],
+                "rank": 0.13027469316189363
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.34808901790033864,
+                  0.09831144465290809,
+                  0.3300932049586269,
+                  0.0652991452991453
+                ],
+                "rank": 0.29409701928696674
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.391549750040316,
+                  0.29962476547842404,
+                  0.3649143314159156,
+                  0.3764102564102564
+                ],
+                "rank": 0.38486265341905324
+              }
+            },
+            "planeAndR": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  -0.0653120464441219,
+                  -0.15103189493433397,
+                  -0.030729951705681508,
+                  0.11316239316239315
+                ],
+                "rank": -0.05371127995324373
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  -0.09111433639735526,
+                  -0.36078799249530963,
+                  -0.1336552954566428,
+                  -0.18974358974358974
+                ],
+                "rank": -0.1557568673290474
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.33018867924528295,
+                  0.24502814258911826,
+                  0.2764465225014612,
+                  0.3647863247863247
+                ],
+                "rank": 0.3050263004091175
+              }
+            },
+            "planeAndRI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  -0.051120786969843575,
+                  -0.16585365853658537,
+                  -0.023778030699191,
+                  0.12547008547008545
+                ],
+                "rank": -0.046873173582700184
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  -0.06982744718593774,
+                  -0.31031894934333965,
+                  -0.1171060321757052,
+                  -0.2458119658119658
+                ],
+                "rank": -0.1392752776154296
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.3164812127076278,
+                  0.26210131332082554,
+                  0.27884585807007295,
+                  0.42495726495726494
+                ],
+                "rank": 0.3063705435417885
+              }
+            }
+          },
+          "shassaPixels": 59
+        },
+        "commonLowX/160px": {
+          "scores": {
+            "plane": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.03750300120048019,
+                  0.6482998726002724,
+                  0.3290834828415467,
+                  0.6612814655361772
+                ],
+                "rank": 0.6447359646365048
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  -0.009651860744297719,
+                  0.6200412950841279,
+                  0.48707867313051106,
+                  0.6237095286210078
+                ],
+                "rank": 0.5884420817971361
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.24974789915966386,
+                  0.65403286034354,
+                  0.2670916517158453,
+                  0.66289592760181
+                ],
+                "rank": 0.6596739927786829
+              }
+            },
+            "planeAndI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.029435774309723887,
+                  0.4965514211659272,
+                  0.19864870023285108,
+                  0.5352765452708343
+                ],
+                "rank": 0.4893728505149237
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  -0.005426170468187274,
+                  0.2451346483328208,
+                  -0.11642554490972246,
+                  0.24182884505557267
+                ],
+                "rank": 0.2052930921146646
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.5548619447779112,
+                  0.43666256644554763,
+                  -0.06691605909073557,
+                  0.47382814216052366
+                ],
+                "rank": 0.433526727447674
+              }
+            },
+            "planeAndR": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.15812725090036014,
+                  0.3989917849141151,
+                  0.06832843455357483,
+                  0.42962263322057725
+                ],
+                "rank": 0.3715453428220297
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.1298919567827131,
+                  0.1254557835083249,
+                  -0.36214070313394664,
+                  0.09372666168782674
+                ],
+                "rank": 0.07261329751255156
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.5591836734693878,
+                  0.4056473224091728,
+                  -0.11440241248997976,
+                  0.43202785221631596
+                ],
+                "rank": 0.40018291463031236
+              }
+            },
+            "planeAndRI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.15572629051620648,
+                  0.3982669243948513,
+                  0.0906210634805512,
+                  0.4293590475772086
+                ],
+                "rank": 0.37394609734487977
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.13056422569027612,
+                  0.11619733778500198,
+                  -0.38023437798221166,
+                  0.07743926547467382
+                ],
+                "rank": 0.06066668572027399
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.5546698679471789,
+                  0.4067565786583491,
+                  -0.0948200175592625,
+                  0.43202785221631596
+                ],
+                "rank": 0.4012784970514543
+              }
+            }
+          },
+          "shassaPixels": 108
+        },
+        "commonLowX/24px": {
+          "scores": {
+            "plane": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  null,
+                  0.40175438596491225,
+                  null,
+                  0.40175438596491225
+                ],
+                "rank": 0.40175438596491225
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  null,
+                  0.23157894736842102,
+                  null,
+                  0.23157894736842102
+                ],
+                "rank": 0.23157894736842102
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  null,
+                  0.43684210526315786,
+                  null,
+                  0.43684210526315786
+                ],
+                "rank": 0.43684210526315786
+              }
+            },
+            "planeAndI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  null,
+                  0.5,
+                  null,
+                  0.5
+                ],
+                "rank": 0.5
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  null,
+                  0.15964912280701754,
+                  null,
+                  0.15964912280701754
+                ],
+                "rank": 0.15964912280701754
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  null,
+                  0.6684210526315789,
+                  null,
+                  0.6684210526315789
+                ],
+                "rank": 0.6684210526315789
+              }
+            },
+            "planeAndR": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  null,
+                  0.5175438596491229,
+                  null,
+                  0.5175438596491229
+                ],
+                "rank": 0.5175438596491229
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  null,
+                  0.11228070175438597,
+                  null,
+                  0.11228070175438597
+                ],
+                "rank": 0.11228070175438597
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  null,
+                  0.5368421052631579,
+                  null,
+                  0.5368421052631579
+                ],
+                "rank": 0.5368421052631579
+              }
+            },
+            "planeAndRI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  null,
+                  0.46315789473684205,
+                  null,
+                  0.46315789473684205
+                ],
+                "rank": 0.46315789473684205
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  null,
+                  0.2070175438596491,
+                  null,
+                  0.2070175438596491
+                ],
+                "rank": 0.2070175438596491
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  null,
+                  0.5456140350877193,
+                  null,
+                  0.5456140350877193
+                ],
+                "rank": 0.5456140350877193
+              }
+            }
+          },
+          "shassaPixels": 19
+        },
+        "commonLowX/64px": {
+          "scores": {
+            "plane": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  -0.03,
+                  0.5919287696577245,
+                  0.23546019198193116,
+                  0.5919287696577245
+                ],
+                "rank": 0.5919287696577245
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  -0.04692307692307692,
+                  0.4169750231267345,
+                  0.0220214568040655,
+                  0.4169750231267345
+                ],
+                "rank": 0.4169750231267345
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.21307692307692308,
+                  0.6632747456059205,
+                  0.13833992094861663,
+                  0.6632747456059205
+                ],
+                "rank": 0.6632747456059205
+              }
+            },
+            "planeAndI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.5499999999999999,
+                  0.6218778908418131,
+                  0.35855448898927167,
+                  0.6218778908418131
+                ],
+                "rank": 0.6218778908418131
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.3869230769230769,
+                  0.40864939870490286,
+                  -0.2433653303218521,
+                  0.40864939870490286
+                ],
+                "rank": 0.40864939870490286
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.6415384615384615,
+                  0.7257169287696578,
+                  0.0028232636928289105,
+                  0.7257169287696578
+                ],
+                "rank": 0.7257169287696578
+              }
+            },
+            "planeAndR": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.6415384615384615,
+                  0.5901942645698427,
+                  0.06493506493506496,
+                  0.5901942645698427
+                ],
+                "rank": 0.5901942645698427
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.2907692307692308,
+                  0.3364939870490287,
+                  -0.383399209486166,
+                  0.3364939870490287
+                ],
+                "rank": 0.3364939870490287
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.5615384615384615,
+                  0.6595744680851063,
+                  -0.10559006211180126,
+                  0.6595744680851063
+                ],
+                "rank": 0.6595744680851063
+              }
+            },
+            "planeAndRI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.5669230769230769,
+                  0.5735430157261795,
+                  0.08187464709203841,
+                  0.5735430157261795
+                ],
+                "rank": 0.5735430157261795
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.43,
+                  0.3776595744680851,
+                  -0.3596837944664032,
+                  0.3776595744680851
+                ],
+                "rank": 0.3776595744680851
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.5761538461538462,
+                  0.6755319148936171,
+                  -0.05251270468661773,
+                  0.6755319148936171
+                ],
+                "rank": 0.6755319148936171
+              }
+            }
+          },
+          "shassaPixels": 47
+        }
+      },
+      "iDetectors": {
+        "ESO_CCD_#85": {
+          "cutoutCompared": 452,
+          "cutoutExact": 452,
+          "magZeroPoint": 23.793,
+          "maxConfidence": 102,
+          "minConfidence": 93,
+          "photZeroPoint": 27.2842500203449,
+          "sampleCount": 452,
+          "seeingPixels": 5.070518
+        },
+        "ESO_CCD_#86": {
+          "cutoutCompared": 5332,
+          "cutoutExact": 5332,
+          "magZeroPoint": 23.793,
+          "maxConfidence": 106,
+          "minConfidence": 78,
+          "photZeroPoint": 27.2842500203449,
+          "sampleCount": 5332,
+          "seeingPixels": 5.036277
+        },
+        "ESO_CCD_#87": {
+          "cutoutCompared": 4942,
+          "cutoutExact": 4942,
+          "magZeroPoint": 23.793,
+          "maxConfidence": 107,
+          "minConfidence": 0,
+          "photZeroPoint": 27.2842500203449,
+          "sampleCount": 4942,
+          "seeingPixels": 5.131688
+        },
+        "ESO_CCD_#88": {
+          "cutoutCompared": 242,
+          "cutoutExact": 242,
+          "magZeroPoint": 23.793,
+          "maxConfidence": 109,
+          "minConfidence": 96,
+          "photZeroPoint": 27.2842500203449,
+          "sampleCount": 242,
+          "seeingPixels": 5.362455
+        },
+        "ESO_CCD_#93": {
+          "cutoutCompared": 494,
+          "cutoutExact": 494,
+          "magZeroPoint": 23.793,
+          "maxConfidence": 104,
+          "minConfidence": 77,
+          "photZeroPoint": 27.2842500203449,
+          "sampleCount": 494,
+          "seeingPixels": 5.296371
+        },
+        "ESO_CCD_#94": {
+          "cutoutCompared": 12081,
+          "cutoutExact": 12081,
+          "magZeroPoint": 23.793,
+          "maxConfidence": 109,
+          "minConfidence": 0,
+          "photZeroPoint": 27.2842500203449,
+          "sampleCount": 12081,
+          "seeingPixels": 5.451117
+        },
+        "ESO_CCD_#95": {
+          "cutoutCompared": 9830,
+          "cutoutExact": 9830,
+          "magZeroPoint": 23.793,
+          "maxConfidence": 110,
+          "minConfidence": 72,
+          "photZeroPoint": 27.2842500203449,
+          "sampleCount": 9830,
+          "seeingPixels": 5.606681
+        },
+        "ESO_CCD_#96": {
+          "cutoutCompared": 709,
+          "cutoutExact": 709,
+          "magZeroPoint": 23.793,
+          "maxConfidence": 104,
+          "minConfidence": 75,
+          "photZeroPoint": 27.2842500203449,
+          "sampleCount": 709,
+          "seeingPixels": 5.738217
+        }
+      },
+      "rawRIRank": 0.8946565245981741,
+      "shassaPixels": 315,
+      "threeBandCells": 990,
+      "threeBandSamples": 22157,
+      "unscaledNarrowBandResidualByQuadrant": {
+        "plane": [
+          {
+            "cells": 81,
+            "narrowBandSse": 867.1112401553424,
+            "testQuadrant": 0
+          },
+          {
+            "cells": 76,
+            "narrowBandSse": 1100.9599880653775,
+            "testQuadrant": 1
+          },
+          {
+            "cells": 73,
+            "narrowBandSse": 342.84978147114794,
+            "testQuadrant": 2
+          },
+          {
+            "cells": 85,
+            "narrowBandSse": 251.51843205907355,
+            "testQuadrant": 3
+          }
+        ],
+        "planeAndI": [
+          {
+            "cells": 81,
+            "narrowBandSse": 263.21121723016273,
+            "testQuadrant": 0
+          },
+          {
+            "cells": 76,
+            "narrowBandSse": 281.8488468858518,
+            "testQuadrant": 1
+          },
+          {
+            "cells": 73,
+            "narrowBandSse": 118.1695487642541,
+            "testQuadrant": 2
+          },
+          {
+            "cells": 85,
+            "narrowBandSse": 105.50255874582845,
+            "testQuadrant": 3
+          }
+        ],
+        "planeAndR": [
+          {
+            "cells": 81,
+            "narrowBandSse": 104.73960089509558,
+            "testQuadrant": 0
+          },
+          {
+            "cells": 76,
+            "narrowBandSse": 83.66824493556628,
+            "testQuadrant": 1
+          },
+          {
+            "cells": 73,
+            "narrowBandSse": 76.67237215867495,
+            "testQuadrant": 2
+          },
+          {
+            "cells": 85,
+            "narrowBandSse": 81.92206123266764,
+            "testQuadrant": 3
+          }
+        ],
+        "planeAndRI": [
+          {
+            "cells": 81,
+            "narrowBandSse": 104.74273447880167,
+            "testQuadrant": 0
+          },
+          {
+            "cells": 76,
+            "narrowBandSse": 85.82773532653044,
+            "testQuadrant": 1
+          },
+          {
+            "cells": 73,
+            "narrowBandSse": 76.61327227114919,
+            "testQuadrant": 2
+          },
+          {
+            "cells": 85,
+            "narrowBandSse": 82.80381521898026,
+            "testQuadrant": 3
+          }
+        ]
+      }
+    },
+    "native": {
+      "cases": {
+        "commonCenter/160px": {
+          "scores": {
+            "plane": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.3405915230554263,
+                  -0.09383256058087656,
+                  0.47888933930808314,
+                  0.6131803035912623
+                ],
+                "rank": 0.42206451612903223
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.7022173797325172,
+                  0.3065523576240049,
+                  0.7445319718500178,
+                  0.6578748611625322
+                ],
+                "rank": 0.6908264208909368
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.6346230620799788,
+                  0.47647624879713063,
+                  0.6270090826421834,
+                  0.8432876712328766
+                ],
+                "rank": 0.6511336405529953
+              }
+            },
+            "planeAndI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.17947800918224766,
+                  -0.033225439594086255,
+                  0.28636069812540405,
+                  0.380496112550907
+                ],
+                "rank": 0.257726574500768
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.24839477011111855,
+                  -0.17414049514478175,
+                  0.2550480426851314,
+                  0.1541799333580155
+                ],
+                "rank": 0.21735791090629794
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.5666544680284783,
+                  0.41471437319569593,
+                  0.494030728327837,
+                  0.7397112180673823
+                ],
+                "rank": 0.5473241167434715
+              }
+            },
+            "planeAndR": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.05272306873378136,
+                  -0.09463738955471962,
+                  0.15512071843078823,
+                  0.2880858941132913
+                ],
+                "rank": 0.13051920122887864
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.05965134074123362,
+                  -0.33069722683929664,
+                  0.07287660827042682,
+                  0.04879674194742687
+                ],
+                "rank": 0.03925038402457757
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.5315889280723934,
+                  0.39637826961770617,
+                  0.44727721597113423,
+                  0.7169937060348018
+                ],
+                "rank": 0.5059354838709677
+              }
+            },
+            "planeAndRI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.01495442145185974,
+                  -0.10244073134458925,
+                  0.10630014717751508,
+                  0.2592965568308033
+                ],
+                "rank": 0.09334562211981566
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  -0.005971787876771576,
+                  -0.39623829936138566,
+                  -0.02843118994664359,
+                  -0.04183635690485004
+                ],
+                "rank": -0.04361290322580645
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.526556989819682,
+                  0.3889948385967981,
+                  0.4311059495506156,
+                  0.6996667900777488
+                ],
+                "rank": 0.4933087557603686
+              }
+            }
+          },
+          "shassaPixels": 125
+        },
+        "commonCenter/24px": {
+          "scores": {
+            "plane": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.19478260869565217,
+                  -0.34210526315789475,
+                  0.21001221001221002,
+                  null
+                ],
+                "rank": 0.21001221001221002
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.6121739130434782,
+                  0.543859649122807,
+                  0.6556776556776556,
+                  null
+                ],
+                "rank": 0.6556776556776556
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.44869565217391305,
+                  0.03684210526315789,
+                  0.46642246642246643,
+                  null
+                ],
+                "rank": 0.46642246642246643
+              }
+            },
+            "planeAndI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  -0.0826086956521739,
+                  -0.443859649122807,
+                  -0.0586080586080586,
+                  null
+                ],
+                "rank": -0.0586080586080586
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.37739130434782603,
+                  -0.0035087719298245615,
+                  0.28083028083028083,
+                  null
+                ],
+                "rank": 0.28083028083028083
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.2295652173913043,
+                  -0.0543859649122807,
+                  0.2796092796092796,
+                  null
+                ],
+                "rank": 0.2796092796092796
+              }
+            },
+            "planeAndR": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.08956521739130434,
+                  -0.2789473684210526,
+                  0.03479853479853479,
+                  null
+                ],
+                "rank": 0.03479853479853479
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.2678260869565217,
+                  -0.12631578947368421,
+                  0.2032967032967033,
+                  null
+                ],
+                "rank": 0.2032967032967033
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.2208695652173913,
+                  0.07719298245614034,
+                  0.25946275946275943,
+                  null
+                ],
+                "rank": 0.25946275946275943
+              }
+            },
+            "planeAndRI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  -0.08434782608695651,
+                  -0.3614035087719299,
+                  -0.11538461538461539,
+                  null
+                ],
+                "rank": -0.11538461538461539
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.16086956521739126,
+                  -0.3526315789473684,
+                  0.017094017094017096,
+                  null
+                ],
+                "rank": 0.017094017094017096
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.13999999999999999,
+                  -0.019298245614035085,
+                  0.20695970695970692,
+                  null
+                ],
+                "rank": 0.20695970695970692
+              }
+            }
+          },
+          "shassaPixels": 27
+        },
+        "commonCenter/64px": {
+          "scores": {
+            "plane": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.14497661667472989,
+                  -0.20600375234521578,
+                  0.25079208834476613,
+                  0.6225641025641024
+                ],
+                "rank": 0.22261835184102868
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.642154491211095,
+                  0.45328330206379,
+                  0.6492048355839921,
+                  0.5678632478632477
+                ],
+                "rank": 0.6272355347749855
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.4701661022415739,
+                  0.2684803001876173,
+                  0.4786059245132118,
+                  0.6403418803418803
+                ],
+                "rank": 0.4904734073641146
+              }
+            },
+            "planeAndI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.0697468150298339,
+                  -0.09362101313320827,
+                  0.15924820818850166,
+                  0.3121367521367521
+                ],
+                "rank": 0.11992986557568677
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.37139171101435253,
+                  0.08649155722326454,
+                  0.35777784613491653,
+                  0.10495726495726496
+                ],
+                "rank": 0.3109292811221508
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.39679084018706656,
+                  0.30431519699812387,
+                  0.36848257405641516,
+                  0.3894017094017094
+                ],
+                "rank": 0.3883109292811222
+              }
+            },
+            "planeAndR": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.02910820835349137,
+                  -0.21144465290806758,
+                  0.06887323510412503,
+                  0.2875213675213675
+                ],
+                "rank": 0.054938632378725906
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.2208514755684567,
+                  -0.12701688555347093,
+                  0.1861330708419207,
+                  0.06119658119658119
+                ],
+                "rank": 0.16434833430742257
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.3454281567489115,
+                  0.2654784240150094,
+                  0.29065797163862317,
+                  0.3723076923076923
+                ],
+                "rank": 0.31870251315020465
+              }
+            },
+            "planeAndRI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  -0.032252862441541685,
+                  -0.18686679174484055,
+                  0.03731274416315482,
+                  0.23282051282051283
+                ],
+                "rank": 0.00713033313851549
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.13183357522980163,
+                  -0.2407129455909944,
+                  0.08462271986219201,
+                  -0.0988034188034188
+                ],
+                "rank": 0.05347749853886617
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.33284954039671016,
+                  0.2560975609756098,
+                  0.27909194376941776,
+                  0.3764102564102564
+                ],
+                "rank": 0.3067796610169492
+              }
+            }
+          },
+          "shassaPixels": 59
+        },
+        "commonLowX/160px": {
+          "scores": {
+            "plane": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.03750300120048019,
+                  0.6482998726002724,
+                  0.3290834828415467,
+                  0.6612814655361772
+                ],
+                "rank": 0.6447359646365048
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  -0.009651860744297719,
+                  0.6200412950841279,
+                  0.48707867313051106,
+                  0.6237095286210078
+                ],
+                "rank": 0.5884420817971361
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.24974789915966386,
+                  0.65403286034354,
+                  0.2670916517158453,
+                  0.66289592760181
+                ],
+                "rank": 0.6596739927786829
+              }
+            },
+            "planeAndI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  -0.006386554621848738,
+                  0.48467908447919866,
+                  0.2270107264190556,
+                  0.5291371963273733
+                ],
+                "rank": 0.480551030323816
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  -0.04192076830732293,
+                  0.2311755919694241,
+                  -0.082337672252548,
+                  0.23304265694328516
+                ],
+                "rank": 0.1970142997322968
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.5351740696278511,
+                  0.4317752493080877,
+                  -0.06664885292209032,
+                  0.4697974783640118
+                ],
+                "rank": 0.42935398744367276
+              }
+            },
+            "planeAndR": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.03385354141656663,
+                  0.5022844089091948,
+                  0.16822536931709736,
+                  0.5237886043140184
+                ],
+                "rank": 0.47359646365048064
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.04211284513805522,
+                  0.19375741334621976,
+                  -0.26621368859029654,
+                  0.16274216930984492
+                ],
+                "rank": 0.13916754789600538
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.5116446578631452,
+                  0.4374533233756535,
+                  -0.08936137725693781,
+                  0.4618459781223916
+                ],
+                "rank": 0.42842036068478656
+              }
+            },
+            "planeAndRI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.01157262905162065,
+                  0.44692044106664325,
+                  0.16452265526587012,
+                  0.48019812854193206
+                ],
+                "rank": 0.42491449693713257
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.0695798319327731,
+                  0.14642182489127095,
+                  -0.3682482727029812,
+                  0.10648859992092433
+                ],
+                "rank": 0.08487429382567854
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.5169267707082833,
+                  0.4167838158414972,
+                  -0.10692063976791236,
+                  0.44664587268813427
+                ],
+                "rank": 0.40708032048167514
+              }
+            }
+          },
+          "shassaPixels": 108
+        },
+        "commonLowX/24px": {
+          "scores": {
+            "plane": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  null,
+                  0.40175438596491225,
+                  null,
+                  0.40175438596491225
+                ],
+                "rank": 0.40175438596491225
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  null,
+                  0.23157894736842102,
+                  null,
+                  0.23157894736842102
+                ],
+                "rank": 0.23157894736842102
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  null,
+                  0.43684210526315786,
+                  null,
+                  0.43684210526315786
+                ],
+                "rank": 0.43684210526315786
+              }
+            },
+            "planeAndI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  null,
+                  0.4736842105263158,
+                  null,
+                  0.4736842105263158
+                ],
+                "rank": 0.4736842105263158
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  null,
+                  0.0824561403508772,
+                  null,
+                  0.0824561403508772
+                ],
+                "rank": 0.0824561403508772
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  null,
+                  0.6192982456140351,
+                  null,
+                  0.6192982456140351
+                ],
+                "rank": 0.6192982456140351
+              }
+            },
+            "planeAndR": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  null,
+                  0.38947368421052625,
+                  null,
+                  0.38947368421052625
+                ],
+                "rank": 0.38947368421052625
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  null,
+                  0.07543859649122807,
+                  null,
+                  0.07543859649122807
+                ],
+                "rank": 0.07543859649122807
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  null,
+                  0.5175438596491229,
+                  null,
+                  0.5175438596491229
+                ],
+                "rank": 0.5175438596491229
+              }
+            },
+            "planeAndRI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  null,
+                  0.39649122807017545,
+                  null,
+                  0.39649122807017545
+                ],
+                "rank": 0.39649122807017545
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  null,
+                  0.08771929824561404,
+                  null,
+                  0.08771929824561404
+                ],
+                "rank": 0.08771929824561404
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  null,
+                  0.5982456140350877,
+                  null,
+                  0.5982456140350877
+                ],
+                "rank": 0.5982456140350877
+              }
+            }
+          },
+          "shassaPixels": 19
+        },
+        "commonLowX/64px": {
+          "scores": {
+            "plane": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  -0.03,
+                  0.5919287696577245,
+                  0.23546019198193116,
+                  0.5919287696577245
+                ],
+                "rank": 0.5919287696577245
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  -0.04692307692307692,
+                  0.4169750231267345,
+                  0.0220214568040655,
+                  0.4169750231267345
+                ],
+                "rank": 0.4169750231267345
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.21307692307692308,
+                  0.6632747456059205,
+                  0.13833992094861663,
+                  0.6632747456059205
+                ],
+                "rank": 0.6632747456059205
+              }
+            },
+            "planeAndI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.5515384615384615,
+                  0.5966697502312673,
+                  0.3800112930547713,
+                  0.5966697502312673
+                ],
+                "rank": 0.5966697502312673
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.3653846153846153,
+                  0.3869102682701203,
+                  -0.17786561264822137,
+                  0.3869102682701203
+                ],
+                "rank": 0.3869102682701203
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.5823076923076923,
+                  0.700277520814061,
+                  0.02089215132693394,
+                  0.700277520814061
+                ],
+                "rank": 0.700277520814061
+              }
+            },
+            "planeAndR": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.4338461538461538,
+                  0.5461378353376503,
+                  0.13043478260869568,
+                  0.5461378353376503
+                ],
+                "rank": 0.5461378353376503
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.27999999999999997,
+                  0.35534227567067533,
+                  -0.21174477696216829,
+                  0.35534227567067533
+                ],
+                "rank": 0.35534227567067533
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.5223076923076923,
+                  0.6827012025901944,
+                  -0.1552795031055901,
+                  0.6827012025901944
+                ],
+                "rank": 0.6827012025901944
+              }
+            },
+            "planeAndRI": {
+              "NB659/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.3392307692307693,
+                  0.5375809435707678,
+                  0.21287408243929987,
+                  0.5375809435707678
+                ],
+                "rank": 0.5375809435707678
+              },
+              "NB659/ZTF-r": {
+                "omittedQuadrants": [
+                  0.2561538461538462,
+                  0.3654024051803886,
+                  -0.3122529644268775,
+                  0.3654024051803886
+                ],
+                "rank": 0.3654024051803886
+              },
+              "ZTF-r/SHASSA-Halpha": {
+                "omittedQuadrants": [
+                  0.5138461538461538,
+                  0.7059435707678076,
+                  0.031055900621118016,
+                  0.7059435707678076
+                ],
+                "rank": 0.7059435707678076
+              }
+            }
+          },
+          "shassaPixels": 47
+        }
+      },
+      "iDetectors": {
+        "ESO_CCD_#85": {
+          "cutoutCompared": 452,
+          "cutoutExact": 452,
+          "magZeroPoint": 23.793,
+          "maxConfidence": 102,
+          "minConfidence": 93,
+          "photZeroPoint": 27.2842500203449,
+          "sampleCount": 452,
+          "seeingPixels": 5.070518
+        },
+        "ESO_CCD_#86": {
+          "cutoutCompared": 5332,
+          "cutoutExact": 5332,
+          "magZeroPoint": 23.793,
+          "maxConfidence": 106,
+          "minConfidence": 78,
+          "photZeroPoint": 27.2842500203449,
+          "sampleCount": 5332,
+          "seeingPixels": 5.036277
+        },
+        "ESO_CCD_#87": {
+          "cutoutCompared": 4942,
+          "cutoutExact": 4942,
+          "magZeroPoint": 23.793,
+          "maxConfidence": 107,
+          "minConfidence": 0,
+          "photZeroPoint": 27.2842500203449,
+          "sampleCount": 4942,
+          "seeingPixels": 5.131688
+        },
+        "ESO_CCD_#88": {
+          "cutoutCompared": 242,
+          "cutoutExact": 242,
+          "magZeroPoint": 23.793,
+          "maxConfidence": 109,
+          "minConfidence": 96,
+          "photZeroPoint": 27.2842500203449,
+          "sampleCount": 242,
+          "seeingPixels": 5.362455
+        },
+        "ESO_CCD_#93": {
+          "cutoutCompared": 494,
+          "cutoutExact": 494,
+          "magZeroPoint": 23.793,
+          "maxConfidence": 104,
+          "minConfidence": 77,
+          "photZeroPoint": 27.2842500203449,
+          "sampleCount": 494,
+          "seeingPixels": 5.296371
+        },
+        "ESO_CCD_#94": {
+          "cutoutCompared": 12081,
+          "cutoutExact": 12081,
+          "magZeroPoint": 23.793,
+          "maxConfidence": 109,
+          "minConfidence": 0,
+          "photZeroPoint": 27.2842500203449,
+          "sampleCount": 12081,
+          "seeingPixels": 5.451117
+        },
+        "ESO_CCD_#95": {
+          "cutoutCompared": 9830,
+          "cutoutExact": 9830,
+          "magZeroPoint": 23.793,
+          "maxConfidence": 110,
+          "minConfidence": 72,
+          "photZeroPoint": 27.2842500203449,
+          "sampleCount": 9830,
+          "seeingPixels": 5.606681
+        },
+        "ESO_CCD_#96": {
+          "cutoutCompared": 709,
+          "cutoutExact": 709,
+          "magZeroPoint": 23.793,
+          "maxConfidence": 104,
+          "minConfidence": 75,
+          "photZeroPoint": 27.2842500203449,
+          "sampleCount": 709,
+          "seeingPixels": 5.738217
+        }
+      },
+      "rawRIRank": 0.8564956571992868,
+      "shassaPixels": 315,
+      "threeBandCells": 990,
+      "threeBandSamples": 22157,
+      "unscaledNarrowBandResidualByQuadrant": {
+        "plane": [
+          {
+            "cells": 81,
+            "narrowBandSse": 867.1110846950249,
+            "testQuadrant": 0
+          },
+          {
+            "cells": 76,
+            "narrowBandSse": 1100.9589748807005,
+            "testQuadrant": 1
+          },
+          {
+            "cells": 73,
+            "narrowBandSse": 342.8499014138592,
+            "testQuadrant": 2
+          },
+          {
+            "cells": 85,
+            "narrowBandSse": 251.51816866199988,
+            "testQuadrant": 3
+          }
+        ],
+        "planeAndI": [
+          {
+            "cells": 81,
+            "narrowBandSse": 271.5350845762306,
+            "testQuadrant": 0
+          },
+          {
+            "cells": 76,
+            "narrowBandSse": 300.7708658449696,
+            "testQuadrant": 1
+          },
+          {
+            "cells": 73,
+            "narrowBandSse": 119.36751534510029,
+            "testQuadrant": 2
+          },
+          {
+            "cells": 85,
+            "narrowBandSse": 103.86196535629055,
+            "testQuadrant": 3
+          }
+        ],
+        "planeAndR": [
+          {
+            "cells": 81,
+            "narrowBandSse": 188.46656006302194,
+            "testQuadrant": 0
+          },
+          {
+            "cells": 76,
+            "narrowBandSse": 164.64694792577663,
+            "testQuadrant": 1
+          },
+          {
+            "cells": 73,
+            "narrowBandSse": 107.72548361408883,
+            "testQuadrant": 2
+          },
+          {
+            "cells": 85,
+            "narrowBandSse": 100.20671890088533,
+            "testQuadrant": 3
+          }
+        ],
+        "planeAndRI": [
+          {
+            "cells": 81,
+            "narrowBandSse": 161.16128562942848,
+            "testQuadrant": 0
+          },
+          {
+            "cells": 76,
+            "narrowBandSse": 150.2526497279658,
+            "testQuadrant": 1
+          },
+          {
+            "cells": 73,
+            "narrowBandSse": 94.87246151113877,
+            "testQuadrant": 2
+          },
+          {
+            "cells": 85,
+            "narrowBandSse": 87.80891904973267,
+            "testQuadrant": 3
+          }
+        ]
+      }
+    },
+    "originalCells": 1040,
+    "rejectedSamples": 879,
+    "sampleCount": 22157
+  },
+  "schema": "BKL046_M20_VPHAS_DIFFUSE_PSF_TRANSFER_V1",
+  "scientificClosures": 0
+}

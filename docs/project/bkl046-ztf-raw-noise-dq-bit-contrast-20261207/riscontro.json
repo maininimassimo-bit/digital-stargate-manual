@@ -1,0 +1,792 @@
+{
+  "bright": "20180622292558",
+  "limitations": [
+    "Conditional mask comparison on identical cells, not attribution to a physical noise source.",
+    "The complementary selection rejects any other set bit, including unknown values.",
+    "The existing first-order quantization and nominal-gain approximations are inherited."
+  ],
+  "nativeExecutions": 0,
+  "parentPins": {
+    "inputs.json": "c3ad5589ae6fac3424f43cbcf05f88c02e8954ce0130ada89f5cf0b6451f54d4",
+    "misura.py": "a478cbda5e4f9af7ccb6062edd2633908f9af9b1469fb16c4ed3c44f78f66e1a",
+    "riscontro-v2.json": "8e6a30ea0847dce25db21f122c13504d9474c86b03c4984de4a9a5c7bc5a937a"
+  },
+  "physicalCauseEstablished": false,
+  "quiet": "20180709251007",
+  "results": [
+    {
+      "ccd": 8,
+      "orientation": {
+        "horizontal": {
+          "cells": 121,
+          "nonadditivityDn2": [
+            -0.025059850199909306,
+            0.053384503618786994,
+            0.2995492374162154
+          ],
+          "otherBitsReductionWithSourceBitsRejectedDn2": [
+            -0.030266903289344782,
+            0.0,
+            0.01827246575545871
+          ],
+          "otherBitsReductionWithSourceBitsRetainedDn2": [
+            -0.026087488214500354,
+            0.053384503618786994,
+            0.2995492374162154
+          ],
+          "passes": {
+            "all": {
+              "excessDn2P10P50P90": [
+                54.52105335459142,
+                63.5846578404186,
+                77.2326322840577
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.4458240783976128,
+                1.6769214123262282,
+                2.028357729123311
+              ]
+            },
+            "dqZero": {
+              "excessDn2P10P50P90": [
+                40.65703390502794,
+                42.84725325429584,
+                45.00498834942376
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.0770496937165983,
+                1.13444859901515,
+                1.1895390414134748
+              ]
+            },
+            "rejectOtherBits": {
+              "excessDn2P10P50P90": [
+                54.5309127151633,
+                63.38234218359251,
+                77.13877488105187
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.4423418207284573,
+                1.6751930998490274,
+                2.025881936399841
+              ]
+            },
+            "rejectSourceBits": {
+              "excessDn2P10P50P90": [
+                40.66069873034399,
+                42.81650526181496,
+                45.006363857394994
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.0773505193836976,
+                1.134922669149303,
+                1.1895390414134748
+              ]
+            }
+          },
+          "sourceBitsReductionWithOtherBitsRejectedDn2": [
+            12.119373500914627,
+            20.889092513390473,
+            31.856122522193893
+          ],
+          "sourceBitsReductionWithOtherBitsRetainedDn2": [
+            12.11670075028752,
+            21.084309936966953,
+            31.932316052998765
+          ]
+        },
+        "vertical": {
+          "cells": 121,
+          "nonadditivityDn2": [
+            -0.033974077231953004,
+            0.04301742366746453,
+            0.17488577525914195
+          ],
+          "otherBitsReductionWithSourceBitsRejectedDn2": [
+            -0.03370987770930611,
+            0.0,
+            0.02675084318956067
+          ],
+          "otherBitsReductionWithSourceBitsRetainedDn2": [
+            -0.030109494831734196,
+            0.03628554686038399,
+            0.1794900047691499
+          ],
+          "passes": {
+            "all": {
+              "excessDn2P10P50P90": [
+                52.964345027445304,
+                61.89707905950456,
+                72.06657219795129
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.401917823697359,
+                1.6334464859499267,
+                1.8918885004365518
+              ]
+            },
+            "dqZero": {
+              "excessDn2P10P50P90": [
+                40.406380018604466,
+                42.72868177550203,
+                45.55731551057945
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.0686393473447413,
+                1.1306905741125521,
+                1.2092563559442329
+              ]
+            },
+            "rejectOtherBits": {
+              "excessDn2P10P50P90": [
+                52.981634031103,
+                61.67164217442861,
+                71.96255263796856
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.4010821420684418,
+                1.627080243302503,
+                1.8910431382503257
+              ]
+            },
+            "rejectSourceBits": {
+              "excessDn2P10P50P90": [
+                40.406380018604466,
+                42.727363051730435,
+                45.47442249749076
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.0686393473447413,
+                1.1306905741125521,
+                1.209488982203315
+              ]
+            }
+          },
+          "sourceBitsReductionWithOtherBitsRejectedDn2": [
+            11.036140670818689,
+            18.899941331347556,
+            28.68700963170579
+          ],
+          "sourceBitsReductionWithOtherBitsRetainedDn2": [
+            11.063373515628449,
+            19.06056183792188,
+            28.606730046209236
+          ]
+        }
+      },
+      "pairedSkyCells": 121,
+      "selectedPixelFractionP10P50P90ByMode": {
+        "all": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "dqZero": [
+          0.72381591796875,
+          0.7908782958984375,
+          0.8712921142578125
+        ],
+        "rejectOtherBits": [
+          0.9989471435546875,
+          0.999664306640625,
+          0.9999542236328125
+        ],
+        "rejectSourceBits": [
+          0.7238311767578125,
+          0.790924072265625,
+          0.8712921142578125
+        ]
+      }
+    },
+    {
+      "ccd": 12,
+      "orientation": {
+        "horizontal": {
+          "cells": 121,
+          "nonadditivityDn2": [
+            -0.03290413895468447,
+            0.028493778365046296,
+            0.17251844343576295
+          ],
+          "otherBitsReductionWithSourceBitsRejectedDn2": [
+            -0.029260755219802093,
+            0.0,
+            0.020779097162709093
+          ],
+          "otherBitsReductionWithSourceBitsRetainedDn2": [
+            -0.025891956839345198,
+            0.023554256922750483,
+            0.17831044781348737
+          ],
+          "passes": {
+            "all": {
+              "excessDn2P10P50P90": [
+                46.97521829223083,
+                54.67381723546075,
+                63.30835887091936
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.2655739191882407,
+                1.459266550881708,
+                1.6698486628775626
+              ]
+            },
+            "dqZero": {
+              "excessDn2P10P50P90": [
+                38.81911685788635,
+                41.392734361423,
+                44.004201817012664
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.047971282820018,
+                1.1063984614878442,
+                1.1671336685410336
+              ]
+            },
+            "rejectOtherBits": {
+              "excessDn2P10P50P90": [
+                46.87518488680772,
+                54.65957115323875,
+                63.2753653273448
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.262776251384298,
+                1.4588916117889454,
+                1.670238139824778
+              ]
+            },
+            "rejectSourceBits": {
+              "excessDn2P10P50P90": [
+                38.831988741288846,
+                41.377177287125704,
+                43.95189586169734
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.0482952821485856,
+                1.1062577137237815,
+                1.1676819572056152
+              ]
+            }
+          },
+          "sourceBitsReductionWithOtherBitsRejectedDn2": [
+            6.892904403990713,
+            13.554795898477693,
+            19.43551869593611
+          ],
+          "sourceBitsReductionWithOtherBitsRetainedDn2": [
+            6.987092145682176,
+            13.596061462087405,
+            19.495014255151347
+          ]
+        },
+        "vertical": {
+          "cells": 121,
+          "nonadditivityDn2": [
+            -0.08246861814790662,
+            0.0022860295394764307,
+            0.07446480079579487
+          ],
+          "otherBitsReductionWithSourceBitsRejectedDn2": [
+            -0.02673053796576852,
+            0.0,
+            0.012337506224028516
+          ],
+          "otherBitsReductionWithSourceBitsRetainedDn2": [
+            -0.09365786818524668,
+            0.0023265809195152087,
+            0.0708453121749244
+          ],
+          "passes": {
+            "all": {
+              "excessDn2P10P50P90": [
+                47.33507401655397,
+                54.38880375895119,
+                61.82497655175677
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.2640687568060176,
+                1.4543029392571658,
+                1.639530732255094
+              ]
+            },
+            "dqZero": {
+              "excessDn2P10P50P90": [
+                39.388960667200124,
+                41.98962286483111,
+                44.63615082648087
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.0606490471022323,
+                1.1183691761981218,
+                1.1867936843460172
+              ]
+            },
+            "rejectOtherBits": {
+              "excessDn2P10P50P90": [
+                47.36598194373811,
+                54.415549753208076,
+                61.832442093656006
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.2637005427424486,
+                1.4523490614015613,
+                1.6390995268565238
+              ]
+            },
+            "rejectSourceBits": {
+              "excessDn2P10P50P90": [
+                39.388960667200124,
+                41.98962286483111,
+                44.63615082648087
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.060164056074257,
+                1.1184351037796683,
+                1.1854789871114386
+              ]
+            }
+          },
+          "sourceBitsReductionWithOtherBitsRejectedDn2": [
+            6.91715106025169,
+            12.459914830866836,
+            19.299698746380116
+          ],
+          "sourceBitsReductionWithOtherBitsRetainedDn2": [
+            7.000081374840896,
+            12.43017923121279,
+            19.310647169100825
+          ]
+        }
+      },
+      "pairedSkyCells": 121,
+      "selectedPixelFractionP10P50P90ByMode": {
+        "all": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "dqZero": [
+          0.79742431640625,
+          0.8458251953125,
+          0.9130401611328125
+        ],
+        "rejectOtherBits": [
+          0.998382568359375,
+          0.9998321533203125,
+          0.999969482421875
+        ],
+        "rejectSourceBits": [
+          0.79742431640625,
+          0.8458251953125,
+          0.9130401611328125
+        ]
+      }
+    },
+    {
+      "ccd": 14,
+      "orientation": {
+        "horizontal": {
+          "cells": 110,
+          "nonadditivityDn2": [
+            -0.053350411681265086,
+            0.03128620480205058,
+            0.24290536992982512
+          ],
+          "otherBitsReductionWithSourceBitsRejectedDn2": [
+            -0.030797153788059004,
+            0.0,
+            0.03428126691157944
+          ],
+          "otherBitsReductionWithSourceBitsRetainedDn2": [
+            -0.053350411681265086,
+            0.03467569409969684,
+            0.26397600278828576
+          ],
+          "passes": {
+            "all": {
+              "excessDn2P10P50P90": [
+                53.120016363652475,
+                65.84911132584824,
+                81.88124576115895
+              ],
+              "positiveExcessCells": 110,
+              "ratioToNominalShotP10P50P90": [
+                1.7468830415526133,
+                2.084877654417754,
+                2.5458625056373667
+              ]
+            },
+            "dqZero": {
+              "excessDn2P10P50P90": [
+                35.42715322272277,
+                39.01919042999315,
+                42.45070101638493
+              ],
+              "positiveExcessCells": 110,
+              "ratioToNominalShotP10P50P90": [
+                1.1606998752445918,
+                1.2423882766170835,
+                1.3406230730077702
+              ]
+            },
+            "rejectOtherBits": {
+              "excessDn2P10P50P90": [
+                53.07552938790933,
+                65.78191586507769,
+                81.70344439371489
+              ],
+              "positiveExcessCells": 110,
+              "ratioToNominalShotP10P50P90": [
+                1.7450776242811936,
+                2.0855509664181864,
+                2.5444679248792466
+              ]
+            },
+            "rejectSourceBits": {
+              "excessDn2P10P50P90": [
+                35.39364350246516,
+                39.01919042999315,
+                42.49987571728155
+              ],
+              "positiveExcessCells": 110,
+              "ratioToNominalShotP10P50P90": [
+                1.161083421119626,
+                1.2422338382105806,
+                1.3406230730077702
+              ]
+            }
+          },
+          "sourceBitsReductionWithOtherBitsRejectedDn2": [
+            16.22641459397306,
+            26.070603003488817,
+            40.403285363177844
+          ],
+          "sourceBitsReductionWithOtherBitsRetainedDn2": [
+            16.412655124809508,
+            26.004871727931796,
+            40.49313233418758
+          ]
+        },
+        "vertical": {
+          "cells": 110,
+          "nonadditivityDn2": [
+            -0.10894228118096123,
+            0.01807869321510225,
+            0.1284643233457331
+          ],
+          "otherBitsReductionWithSourceBitsRejectedDn2": [
+            -0.030107324463723724,
+            0.0,
+            0.01819751763305393
+          ],
+          "otherBitsReductionWithSourceBitsRetainedDn2": [
+            -0.09722656746754126,
+            0.0181379360997056,
+            0.13038340190852865
+          ],
+          "passes": {
+            "all": {
+              "excessDn2P10P50P90": [
+                49.30805712327557,
+                62.795203604352054,
+                76.86032961213279
+              ],
+              "positiveExcessCells": 110,
+              "ratioToNominalShotP10P50P90": [
+                1.6168393402765737,
+                1.9765531106070304,
+                2.3666539473026837
+              ]
+            },
+            "dqZero": {
+              "excessDn2P10P50P90": [
+                34.5099032819969,
+                37.521030776315555,
+                41.55507523463835
+              ],
+              "positiveExcessCells": 110,
+              "ratioToNominalShotP10P50P90": [
+                1.116277289135935,
+                1.2128357678675195,
+                1.2887233548978119
+              ]
+            },
+            "rejectOtherBits": {
+              "excessDn2P10P50P90": [
+                49.276964335887236,
+                62.766991352697325,
+                76.89875950181299
+              ],
+              "positiveExcessCells": 110,
+              "ratioToNominalShotP10P50P90": [
+                1.615946607751902,
+                1.97444163392612,
+                2.3649277900840016
+              ]
+            },
+            "rejectSourceBits": {
+              "excessDn2P10P50P90": [
+                34.49571403682357,
+                37.521030776315555,
+                41.714074066457734
+              ],
+              "positiveExcessCells": 110,
+              "ratioToNominalShotP10P50P90": [
+                1.116277289135935,
+                1.2131796074016385,
+                1.2886899400477136
+              ]
+            }
+          },
+          "sourceBitsReductionWithOtherBitsRejectedDn2": [
+            14.37248629186351,
+            24.450709527078093,
+            35.76556780666734
+          ],
+          "sourceBitsReductionWithOtherBitsRetainedDn2": [
+            14.763830903257759,
+            24.433511326292532,
+            35.664610349989516
+          ]
+        }
+      },
+      "pairedSkyCells": 110,
+      "selectedPixelFractionP10P50P90ByMode": {
+        "all": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "dqZero": [
+          0.6712615966796875,
+          0.7364501953125,
+          0.8109878540039063
+        ],
+        "rejectOtherBits": [
+          0.9987030029296875,
+          0.999786376953125,
+          0.9999542236328125
+        ],
+        "rejectSourceBits": [
+          0.6712890625,
+          0.7364501953125,
+          0.8110504150390625
+        ]
+      }
+    },
+    {
+      "ccd": 15,
+      "orientation": {
+        "horizontal": {
+          "cells": 121,
+          "nonadditivityDn2": [
+            -0.05621428233361314,
+            0.019193334210100943,
+            0.10062346665084476
+          ],
+          "otherBitsReductionWithSourceBitsRejectedDn2": [
+            -0.029020296092511444,
+            0.0,
+            0.0342587483510286
+          ],
+          "otherBitsReductionWithSourceBitsRetainedDn2": [
+            -0.04754609830921197,
+            0.011562855310643272,
+            0.10062346665084476
+          ],
+          "passes": {
+            "all": {
+              "excessDn2P10P50P90": [
+                39.672398209361354,
+                46.9520875269175,
+                56.199422534582986
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.3073346225846934,
+                1.482443592548759,
+                1.7292551334765065
+              ]
+            },
+            "dqZero": {
+              "excessDn2P10P50P90": [
+                32.52413489926517,
+                35.287118157591465,
+                38.21368668496125
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.0474646204913824,
+                1.1244117407172147,
+                1.1764563640990775
+              ]
+            },
+            "rejectOtherBits": {
+              "excessDn2P10P50P90": [
+                39.58485458419337,
+                46.95521326577981,
+                56.125944310791475
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.3075078256722907,
+                1.4825433716588337,
+                1.7383962659101035
+              ]
+            },
+            "rejectSourceBits": {
+              "excessDn2P10P50P90": [
+                32.52413489926517,
+                35.25809786149895,
+                38.20006769791322
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.0474646204913824,
+                1.1238545358216911,
+                1.176267326933665
+              ]
+            }
+          },
+          "sourceBitsReductionWithOtherBitsRejectedDn2": [
+            6.434494172787062,
+            11.766922554346237,
+            19.825973087986966
+          ],
+          "sourceBitsReductionWithOtherBitsRetainedDn2": [
+            6.459496404703167,
+            11.702994607987407,
+            19.82575662605025
+          ]
+        },
+        "vertical": {
+          "cells": 121,
+          "nonadditivityDn2": [
+            -0.08821989698891741,
+            0.0028402479540829972,
+            0.08768075793179264
+          ],
+          "otherBitsReductionWithSourceBitsRejectedDn2": [
+            -0.034879572222692445,
+            0.0,
+            0.018994448416684406
+          ],
+          "otherBitsReductionWithSourceBitsRetainedDn2": [
+            -0.07294257540429783,
+            0.0021523510141321367,
+            0.08301731431542692
+          ],
+          "passes": {
+            "all": {
+              "excessDn2P10P50P90": [
+                39.93808653139625,
+                46.73351108551297,
+                55.00214627194647
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.3187220545698337,
+                1.4782188283664845,
+                1.7428785415793082
+              ]
+            },
+            "dqZero": {
+              "excessDn2P10P50P90": [
+                33.01991124836805,
+                35.27577937574802,
+                38.62762893013506
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.056275882123769,
+                1.1311561234241998,
+                1.1994335306482775
+              ]
+            },
+            "rejectOtherBits": {
+              "excessDn2P10P50P90": [
+                40.089080150399425,
+                46.73351108551297,
+                55.03414965234134
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.3165522363261828,
+                1.478479379739692,
+                1.743083432737151
+              ]
+            },
+            "rejectSourceBits": {
+              "excessDn2P10P50P90": [
+                32.99429688695038,
+                35.27577937574802,
+                38.62762893013506
+              ],
+              "positiveExcessCells": 121,
+              "ratioToNominalShotP10P50P90": [
+                1.056275882123769,
+                1.130725198494652,
+                1.1994335306482775
+              ]
+            }
+          },
+          "sourceBitsReductionWithOtherBitsRejectedDn2": [
+            6.413066147166077,
+            11.325949886563016,
+            17.85345033455988
+          ],
+          "sourceBitsReductionWithOtherBitsRetainedDn2": [
+            6.133912007998241,
+            11.373503232111027,
+            17.56097142983375
+          ]
+        }
+      },
+      "pairedSkyCells": 121,
+      "selectedPixelFractionP10P50P90ByMode": {
+        "all": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "dqZero": [
+          0.7798919677734375,
+          0.847991943359375,
+          0.903594970703125
+        ],
+        "rejectOtherBits": [
+          0.9981689453125,
+          0.99981689453125,
+          0.999969482421875
+        ],
+        "rejectSourceBits": [
+          0.7798919677734375,
+          0.84820556640625,
+          0.9037017822265625
+        ]
+      }
+    }
+  ],
+  "schema": "BKL046_ZTF_RAW_DQ_SOURCE_OTHER_BITS_V1",
+  "scientificClosures": 0,
+  "sourceBitNumbers": [
+    1,
+    11
+  ]
+}

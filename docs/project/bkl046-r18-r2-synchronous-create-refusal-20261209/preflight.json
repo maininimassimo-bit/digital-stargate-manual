@@ -1,0 +1,112 @@
+{
+  "childControls": {
+    "nativeExecutions": 0,
+    "productionQualified": false,
+    "protocolSha256": "7c5c39a2138b74cf272a03fc63e16391aabe146c498e5b0eda4999246c8bfc2f",
+    "records": [
+      {
+        "desktopFixture": 0,
+        "profile": "control",
+        "result": {
+          "activeInputDesktop": false,
+          "exitCode": 37,
+          "inheritedHandleCount": 3,
+          "interpreterVerified": true,
+          "mismatchesRejected": [
+            "desktop",
+            "nonce",
+            "pid",
+            "session",
+            "station"
+          ],
+          "nativeLibraries": {
+            "gdi32.dll": 0,
+            "ole32.dll": 0
+          },
+          "restrictedListVerified": true,
+          "stderrBytes": 0,
+          "stderrRelevant": [],
+          "userObjectsVerified": true
+        }
+      },
+      {
+        "desktopFixture": 1,
+        "profile": "control",
+        "result": {
+          "activeInputDesktop": false,
+          "exitCode": 37,
+          "inheritedHandleCount": 3,
+          "interpreterVerified": true,
+          "mismatchesRejected": [
+            "desktop",
+            "nonce",
+            "pid",
+            "session",
+            "station"
+          ],
+          "nativeLibraries": {
+            "gdi32.dll": 0,
+            "ole32.dll": 0
+          },
+          "restrictedListVerified": true,
+          "stderrBytes": 0,
+          "stderrRelevant": [],
+          "userObjectsVerified": true
+        }
+      },
+      {
+        "desktopFixture": 0,
+        "profile": "restricted",
+        "result": {
+          "exitCode": 1,
+          "inheritedHandleCount": 3,
+          "interpreterVerified": true,
+          "restrictedListVerified": true,
+          "stderrBytes": 396,
+          "stderrRelevant": [
+            "ImportError: DLL load failed while importing _ctypes: Routine di inizializzazione della libreria di collegamento dinamico (DLL) non riuscita."
+          ],
+          "userObjectsVerified": false
+        }
+      },
+      {
+        "desktopFixture": 1,
+        "profile": "restricted",
+        "result": {
+          "exitCode": 1,
+          "inheritedHandleCount": 3,
+          "interpreterVerified": true,
+          "restrictedListVerified": true,
+          "stderrBytes": 396,
+          "stderrRelevant": [
+            "ImportError: DLL load failed while importing _ctypes: Routine di inizializzazione della libreria di collegamento dinamico (DLL) non riuscita."
+          ],
+          "userObjectsVerified": false
+        }
+      }
+    ],
+    "retiredFixtureDesktops": 2,
+    "schema": "BKL046_R18_PRIVATE_STATION_RETAINED_RUNTIME_V3",
+    "signatures": 0
+  },
+  "connectionState": 4,
+  "directoryAccess": {
+    "accessDeniedCodes": [
+      "addFile",
+      "addDirectory",
+      "delete"
+    ],
+    "checked": 58,
+    "expectedWin32": 5
+  },
+  "elevatedBrokerTested": false,
+  "elevationRequested": false,
+  "nativeExecutions": 0,
+  "productionQualified": false,
+  "protocolSha256": "7c5c39a2138b74cf272a03fc63e16391aabe146c498e5b0eda4999246c8bfc2f",
+  "runtimeFilesHeld": 781,
+  "runtimeReadbackMatched": true,
+  "schema": "BKL046_R18_PRIVATE_STATION_RETAINED_PREFLIGHT_V3",
+  "separateStationTested": false,
+  "session": 2
+}

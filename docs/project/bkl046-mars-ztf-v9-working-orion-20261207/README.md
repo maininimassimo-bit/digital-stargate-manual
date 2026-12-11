@@ -1,0 +1,7 @@
+# BKL-046 MARS/ZTF — salvataggio e rilettura della copia Orion
+
+L'adattatore riserva la destinazione tramite il padre. Apre baseline e modello in viste separate, apre una seconda copia della baseline e scrive i pixel soltanto su quella vista. Dopo il salvataggio XISF, il padre vincola l'identità NTFS dell'artefatto e verifica la correzione rispetto al FITS, alla baseline e al modello in custodia. Il figlio riapre il file già protetto e lo confronta con la vista di lavoro. La conferma finale avviene dopo la chiusura delle sole viste aperte dall'adattatore. La ricevuta del padre attesta il file, con identità distinta da quella della vista in memoria.
+
+Il banco collega JavaScript e Python con una pipe Windows reale e rilegge l'XISF di prova mediante il verificatore precedente. Il FITS Orion è quello fissato dal piano. L'uscita coincide su 9.461.760 pixel. Il banco respinge una destinazione occupata, la modifica del file salvato, una rilettura diversa, una vista preesistente, un processo estraneo e la chiusura fallita. Le API ImageWindow e Image sono simulate. Le firme di apertura e salvataggio usate dall'adattatore sono documentate in ImageWindow HTML installato su DSG-Shared, SHA-256 26ee4aa36247b779b5e3c5ec1dd2b5be702083e6059b91b95fe6155930c03e53.
+
+Restano l'integrazione dell'host PixInsight completo e la verifica nativa di salvataggio, custodia e console, il collaudo SCM, le revisioni ARB e RQ e l'ammissione R4 per la prova scientifica. Nessun avvio PixInsight o chiusura scientifica.

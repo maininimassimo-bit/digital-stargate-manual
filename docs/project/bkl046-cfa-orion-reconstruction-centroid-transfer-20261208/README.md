@@ -1,0 +1,9 @@
+# BKL-046 · Ricostruzione CFA con scarti di centraggio osservati a Orione
+
+Il confronto rilegge l'intero banco WFC3/ZTF precedente e riproduce il risultato nominale. Per il nuovo test seleziona nove posizioni su una griglia spaziale fissata prima delle misure, i quattro mosaici Bayer e tutti i 79 insiemi di scarti empirici, ciascuno dalle quattro visite ZTF reali. Lo spostamento produce un errore nelle coordinate di deposito, mantenendo il valore sintetico associato alla posizione fisica originaria del campione. Maschere, scala da mezzo pixel e drop da 0,8 pixel restano comuni. Gli errori sono valutati sul supporto comune alle due geometrie e a entrambi i metodi.
+
+Su 5.536 confronti di colore con supporto sufficiente, il debayer bilineare con richiesta di tutti i vicini ha RMS più basso in 5.529 dopo gli spostamenti. Il metodo con RMS minore cambia in 98 confronti rispetto alla geometria nominale valutata sugli stessi pixel. In RGGB il confronto B−G cambia in 60 casi su 690. Il cambiamento mediano del bias assoluto di flusso verde è circa +0,077 punti percentuali con CFA diretto e +0,140 con debayer bilineare, per ciascuno dei quattro mosaici. I denominatori sono confronti correlati nello stesso banco sintetico.
+
+Gli offset provengono dai centri di stelle osservate, mentre colori e intensità del banco sono sintetici e privi di rumore. Il risultato lascia aperti il comportamento della risposta CFA reale, il trasferimento ad altri campi e la verifica nativa. Due repliche producono JSON e gzip identici.
+
+Per riprodurre usare misura.py con directory WFC3 GO 11444, cartella fonti del banco Orione Poisson GLS, rapporto della geometria di fase, rapporto CFA diretto, directory del confronto debayer, directory degli scarti stellari osservati e un nuovo output. Impostare OPENBLAS_NUM_THREADS=1. [Geometria osservata e pesata](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/84c4c74eb5a7f286c2e8546b93cd105f702db5d2)

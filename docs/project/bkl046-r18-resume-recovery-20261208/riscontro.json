@@ -1,0 +1,71 @@
+{
+  "canonicalRegistryAccesses": 0,
+  "cases": [
+    {
+      "case": "nominal",
+      "custodianExitCode": 0,
+      "durableReturnReceiptObserved": true,
+      "exclusiveWhileWitnessAlone": true,
+      "reopenedSameLockAfterChildExit": true,
+      "responseObserved": true,
+      "retainedRecordsUnchanged": 3,
+      "separateProcessRecovery": {
+        "alteredRequestBlocked": true,
+        "sameRequestBlocked": true,
+        "state": "RETURN_RECORDED_NO_RETRY"
+      },
+      "witnessRan": true
+    },
+    {
+      "case": "intent-before-call",
+      "custodianExitCode": 71,
+      "durableReturnReceiptObserved": false,
+      "exclusiveWhileWitnessAlone": true,
+      "reopenedSameLockAfterChildExit": true,
+      "responseObserved": false,
+      "retainedRecordsUnchanged": 3,
+      "separateProcessRecovery": {
+        "alteredRequestBlocked": true,
+        "sameRequestBlocked": true,
+        "state": "OUTCOME_UNKNOWN_NO_RETRY"
+      },
+      "witnessRan": false
+    },
+    {
+      "case": "call-before-receipt",
+      "custodianExitCode": 72,
+      "durableReturnReceiptObserved": false,
+      "exclusiveWhileWitnessAlone": true,
+      "reopenedSameLockAfterChildExit": true,
+      "responseObserved": false,
+      "retainedRecordsUnchanged": 3,
+      "separateProcessRecovery": {
+        "alteredRequestBlocked": true,
+        "sameRequestBlocked": true,
+        "state": "OUTCOME_UNKNOWN_NO_RETRY"
+      },
+      "witnessRan": true
+    },
+    {
+      "case": "receipt-before-response",
+      "custodianExitCode": 73,
+      "durableReturnReceiptObserved": true,
+      "exclusiveWhileWitnessAlone": true,
+      "reopenedSameLockAfterChildExit": true,
+      "responseObserved": false,
+      "retainedRecordsUnchanged": 3,
+      "separateProcessRecovery": {
+        "alteredRequestBlocked": true,
+        "sameRequestBlocked": true,
+        "state": "RETURN_RECORDED_NO_RETRY"
+      },
+      "witnessRan": true
+    }
+  ],
+  "crashInsideSyscallTested": false,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "powerLossTested": false,
+  "productionQualified": false,
+  "schema": "BKL046_R18_RESUME_PROCESS_CRASH_RECOVERY_V1"
+}

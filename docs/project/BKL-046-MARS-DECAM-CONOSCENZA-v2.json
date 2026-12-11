@@ -1,0 +1,190 @@
+{
+  "axisEvidence": {
+    "DIFFUSE_BACKGROUND/1": {
+      "matchedAngularSupport": {
+        "M20": {
+          "equalPatchMedianDelta": -0.5556277056277055,
+          "leaveOnePatchOutMedianRange": [
+            -0.5636363636363636,
+            -0.5476190476190474
+          ],
+          "pairs": 64,
+          "sampledPatches": 8,
+          "signReversed": 4
+        },
+        "Orion": {
+          "equalPatchMedianDelta": 1.666666666666667,
+          "leaveOnePatchOutMedianRange": [
+            1.554166666666667,
+            1.7440476190476193
+          ],
+          "pairs": 12,
+          "sampledPatches": 3,
+          "signReversed": 12
+        }
+      },
+      "newSource": "spatialSensitivity",
+      "remaining": "Independent calibrated diffuse response, reference spectral scale, uncertainty and native validation.",
+      "retained": {
+        "remaining": "Independent calibrated diffuse response, reference spectral scale, uncertainty and native validation.",
+        "scientificClosure": false,
+        "scope": "Same-band relative morphology and reproducible residual diagnostics on two DECam fields.",
+        "sources": [
+          "repeatability",
+          "gaiaMask",
+          "orionConvolution",
+          "replication"
+        ]
+      },
+      "scientificClosure": false
+    },
+    "DIFFUSE_BACKGROUND/3": {
+      "remaining": "Native behavior at edges and gaps and independent tests of contamination and abstention.",
+      "scientificClosure": false,
+      "scope": "Geometric holes, DQ and finite SCI support; masking and filtering change usable coverage.",
+      "sources": [
+        "coverage",
+        "gaiaMask",
+        "orionConvolution"
+      ]
+    },
+    "PSF_PIXEL/3": {
+      "chromaticExploratory": {
+        "M20": {
+          "detectors": 2,
+          "equalCcdMedian": 0.0007501855808028091,
+          "pairs": 2,
+          "stableNegative": 0,
+          "stablePositive": 0
+        },
+        "Orion": {
+          "detectors": 11,
+          "equalCcdMedian": 0.0016511345429311985,
+          "pairs": 40,
+          "stableNegative": 0,
+          "stablePositive": 0
+        }
+      },
+      "chromaticFixed": {
+        "M20": {
+          "blueCandidates": 0,
+          "pairs": 0,
+          "redCandidates": 11
+        },
+        "Orion": {
+          "blueCandidates": 0,
+          "pairs": 0,
+          "redCandidates": 172
+        }
+      },
+      "finiteApertureWingDiagnostic": {
+        "M20": {
+          "detectors": 8,
+          "nominalMedian": -0.000689649029507966,
+          "nominalNegative": 8,
+          "pairedCore": 16,
+          "pairedWing": 13,
+          "stableNegative": 0,
+          "stablePositive": 0
+        },
+        "Orion": {
+          "detectors": 12,
+          "nominalMedian": -0.013229700532227606,
+          "nominalNegative": 203,
+          "pairedCore": 235,
+          "pairedWing": 204,
+          "stableNegative": 59,
+          "stablePositive": 0
+        }
+      },
+      "gaiaPhotometry": {
+        "ids": 217,
+        "missingColor": 0,
+        "replySha256": "d0b1baa50554d78195a8c19e5f7a3b4878e02d4a4291e77928217c42fed8e2f2",
+        "withPhotometricSnr20": 190
+      },
+      "newSources": [
+        "wingAperture",
+        "chromaticDiagnostic"
+      ],
+      "remaining": "Blue coverage, chromatic replication, wing response beyond 4 arcsec and independent PSF transfer.",
+      "retained": {
+        "remaining": "Field-wide and chromatic PSF, wing response, and an independently qualified transfer.",
+        "scientificClosure": false,
+        "scope": "Same-band local Gaia stellar-core widths with disjoint fit and check sets for Orion.",
+        "sources": [
+          "psf",
+          "orionConvolution"
+        ]
+      },
+      "scientificClosure": false
+    }
+  },
+  "baseEvidenceKeys": [
+    "coverage",
+    "repeatability",
+    "gaiaMask",
+    "psf",
+    "orionConvolution",
+    "replication"
+  ],
+  "completeGithubTransferVerified": false,
+  "finalKnowledgeAccepted": false,
+  "nativeRuns": 0,
+  "previousAddendumSha256": "a8b22c39f8c5be3028cd58f611db50a434721265858c14974737dc00b50fb5bd",
+  "previousKnowledgeSha256": "9e1329c71dd7f1dd251d315c050e51cf5d43915740ff83451b309a2e0ccebb85",
+  "publicEvidenceDocument": {
+    "commit": "2344a6fde6e190fd26a196ba520d4e075e0432b4",
+    "gitBlob": "f5f2c96659fcc946f4c9984d34f097c86fc2f899",
+    "path": "docs/project/BKL-046-RICONCILIAZIONE-MARS-DECAM-v1.md",
+    "repository": "maininimassimo-bit/digital-stargate-manual"
+  },
+  "schema": "BKL046_KNOWLEDGE_MARS_DECAM_RECONCILIATION_V2",
+  "scientificClosuresAdded": 0,
+  "sourcePins": [
+    {
+      "archive": "BKL046-riconciliazione-MARS-DECam-v1.zip",
+      "key": "previous",
+      "members": {
+        "conoscenza-addendum.json": "a8b22c39f8c5be3028cd58f611db50a434721265858c14974737dc00b50fb5bd"
+      },
+      "sha256": "4b345a85c6b2cd83011a2a156ec807252862f47aafbdb4eb0663ea0c872e0108"
+    },
+    {
+      "archive": "BKL046-MARS-DECam-SkyMapper-sensibilita-tessere-v1.zip",
+      "key": "spatialSensitivity",
+      "members": {
+        "replica.json": "9a4a6df62b6ade3cdba4347b3b6f54adc475c9f5b03eae8b1d6361e6163afa70",
+        "riscontro.json": "9a4a6df62b6ade3cdba4347b3b6f54adc475c9f5b03eae8b1d6361e6163afa70"
+      },
+      "sha256": "7b85f9deef53cb52b2527eafbeb0061e6730b9eaa96b320c322a988d70eb20f0"
+    },
+    {
+      "archive": "BKL046-MARS-DECam-PSF-ali-v1.zip",
+      "key": "wingAperture",
+      "members": {
+        "confronto-campione.json": "b3699494c169bf0d2126ba82b4e1f063965dc5b76256f90318b6c2924dec3877",
+        "replica.json": "f89a75325aa6e52a92f074a46ab24337040762f92d279a04725bd148389d3090",
+        "riscontro.json": "f89a75325aa6e52a92f074a46ab24337040762f92d279a04725bd148389d3090"
+      },
+      "sha256": "7827825ee5fa93d8ce2c6b3fb1108b0bd28f447709d5e3d41e619d20edf41474"
+    },
+    {
+      "archive": "BKL046-MARS-DECam-PSF-cromatica-v1.zip",
+      "key": "chromaticDiagnostic",
+      "members": {
+        "esplorativo-replica.json": "7e020322d67eb1e6725d1b1aa6a568ac8f936bbec292a97625f9682401fc8e3a",
+        "esplorativo.json": "7e020322d67eb1e6725d1b1aa6a568ac8f936bbec292a97625f9682401fc8e3a",
+        "provenienza.json": "ac9067826005aed2e487274cf910960635695116f928634c5838e2447a318ff8",
+        "replica.json": "88a6420013be12269661cca593ad4616cefcafe854fc4185f9cb623ccd3741c0",
+        "riscontro.json": "88a6420013be12269661cca593ad4616cefcafe854fc4185f9cb623ccd3741c0"
+      },
+      "sha256": "9eb829e8e4b4b2cec3a9a034a9b97b2c2efd78be8137e8636d0017adbfdeba27"
+    }
+  ],
+  "support": {
+    "current": 59167,
+    "old": 58603,
+    "total": 66049
+  }
+}

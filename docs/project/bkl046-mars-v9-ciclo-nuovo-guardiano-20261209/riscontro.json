@@ -1,0 +1,49 @@
+{
+  "schema": "BKL046_BOUND_R4_WITNESS_REPLICA_V1",
+  "candidateGuardianSha256": "8236e2989a94d2b3ac20c02cbcb4e3e2c8b524e3db0f5d6dd9fb7dacb3c86f0b",
+  "cases": {
+    "successful": {
+      "activeRetained": false,
+      "releaseReceipt": true,
+      "originalRecord": true,
+      "excludedClients": [
+        "BKL-049",
+        "BKL-051"
+      ]
+    },
+    "wrong_create": {
+      "activeRetained": true,
+      "releaseReceipt": false,
+      "originalRecord": false,
+      "excludedClients": [
+        "BKL-049",
+        "BKL-051"
+      ]
+    },
+    "released_early": {
+      "activeRetained": true,
+      "releaseReceipt": false,
+      "originalRecord": true,
+      "excludedClients": [
+        "BKL-049",
+        "BKL-051"
+      ]
+    },
+    "lost_transport": {
+      "activeRetained": true,
+      "releaseReceipt": false,
+      "originalRecord": true,
+      "excludedClients": [
+        "BKL-049",
+        "BKL-051"
+      ]
+    }
+  },
+  "alteredCurrentRejectedBeforeClaim": true,
+  "realScanner": true,
+  "realNtfsIdentity": true,
+  "registrySource": "ISOLATED_FIXTURE",
+  "canonicalStateFilesAccessed": 0,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false
+}

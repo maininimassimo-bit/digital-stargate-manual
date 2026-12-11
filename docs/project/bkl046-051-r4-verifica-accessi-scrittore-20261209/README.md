@@ -1,0 +1,5 @@
+# R4 — Separazione dello scrittore prima della pubblicazione
+
+La stessa sessione ordinaria che legge il registro riesce anche ad aprire i quattro predecessori richiedendo diritti di modifica. Il lock del coordinatore è stato detenuto durante le letture. I controlli usano esclusivamente aperture su oggetti esistenti, con chiusura immediata, e rileggono tutte le impronte. Non è stato scritto alcun file o permesso canonico.
+
+Per pubblicare, la custodia del lock deve essere accompagnata dall'esclusione degli altri scrittori sui file e sulle directory che ne governano la sostituzione. NTFS controlla anche i diritti della directory padre. Il riscontro non attiva la pubblicazione, non chiede ammissione e non modifica il requisito di fiducia e firma F06. I dettagli tecnici e il replay restano sugli archivi fisici. [Diritti NTFS sulle directory](https://learn.microsoft.com/en-us/windows/win32/wmisdk/file-and-directory-access-rights-constants)

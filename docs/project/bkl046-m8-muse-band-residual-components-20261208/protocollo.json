@@ -1,0 +1,18 @@
+{
+  "schema": "BKL046_M8_MUSE_BAND_RESIDUAL_COMPONENT_PROTOCOL_V1",
+  "sourceSha256": "29b4c4b701a2d964bcb90ea37fdf182cb09dc7a679b755dafc781928c3eb8880",
+  "producerSha256": "17c2c9c848521fd7c6f13c31a9e07cfd7f217edaf316bcd9aeb516cdd2044372",
+  "pairCount": 3,
+  "gridPhasesArcsec": [
+    0,
+    2
+  ],
+  "bandField": "NB659MeasuredBand",
+  "lineField": "NB659Lines",
+  "scaleUnit": 1E+17,
+  "minimumRows": 8,
+  "minimumAdjacentPairs": 4,
+  "matchPolicy": "Keep fixed common-sky blocks; select adjacent pair within x and y separately, deterministic lexicographic greedy without shared endpoints within each orientation.",
+  "statistics": "Raw, demeaned, and adjacent differences. Sum of squares for measured band inter-pointing residual = line residual SS + residual outside the adopted line functional SS + 2 cross product. Report median relative line dominance after rescaling, absolute quantified terms, all leave-one-out cases, and all unsupported cases.",
+  "interpretation": "The remaining band includes continuum and any mismatch in the local line and continuum functionals. Results describe the existing blocks only, with reused grids and no independent uncertainty coverage."
+}

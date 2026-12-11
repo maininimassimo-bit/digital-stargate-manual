@@ -1,0 +1,7 @@
+# BKL-046 · Collaudo R4 del confronto fotometrico in replica
+
+Il collaudo esegue il codice R4 immutato con impronta d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335. Il registro è una nuova directory per scenario. Il coordinatore ha acquisito il blocco e legato al processo padre Node il suo PID, istante di creazione e chiamante. Il padre rilegge l'acquisizione e l'identità originale e usa quella prenotazione per le 14 ricevute fotometriche del testimone.
+
+Con output integri, il padre ha verificato e pubblicato 1.232 magnitudini nella replica. Dopo l'uscita a zero, R4 ha emesso il rilascio, riletto dal collaudo. Con un risultato alterato è mancata la pubblicazione, il padre è uscito con errore e R4 ha conservato il record attivo, identico all'acquisizione. L'archivio H/K conserva i due registri, i pacchetti e il readback del caso riuscito.
+
+Per riprodurre usare python -I -S -B collauda.py <node-assoluto> <geometria> <timbri> <intestazioni> <impronte> <riferimento>. Gli ingressi sono quelli dell'Ingresso-PJSR. La replica usa lo scanner isolato del collaudo e un testimone Node per il runtime grafico. Restano da qualificare il broker reale delle finestre e la prova sotto ammissione canonica. Nessuna prova PixInsight è stata avviata.

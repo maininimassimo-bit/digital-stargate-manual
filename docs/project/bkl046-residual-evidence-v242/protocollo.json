@@ -1,0 +1,42 @@
+{
+  "schema": "BKL046_F300X_DQ_MASKED_JOINT_V1",
+  "priorArchiveSha256": "0ee7e43ebc082dcb18cb192ebfacd8e62e6c7a274dccfc0fdab8d1ed59dff511",
+  "fitExposures": [
+    "ie6y54a4q",
+    "ie6y54a8q",
+    "ie6y54aeq"
+  ],
+  "heldOutExposures": [
+    "ie6y54a5q",
+    "ie6y54a9q"
+  ],
+  "chip": 2,
+  "templateSigmaPix": 1,
+  "patchHalfWidthPix": 7,
+  "gridHalfWidthPix": 4,
+  "gridStepPix": 0.5,
+  "minTemplateEnergyFraction": 0.6,
+  "minContributingFramesPerGroup": 2,
+  "minSNR": 5,
+  "maxPeakDisagreementPix": 1,
+  "controlDisplacementsPix": [
+    [
+      18,
+      0
+    ],
+    [
+      -18,
+      0
+    ],
+    [
+      0,
+      18
+    ],
+    [
+      0,
+      -18
+    ]
+  ],
+  "minAffineAnchors": 4,
+  "method": "One constant background per stamp, common amplitude within each group, profile weighted least squares on native detector pixels. Grid offsets are relative to the per-FITS Gaia WCS prediction. DQ=0 and finite SCI/ERR with ERR>0; rank three after excluding every anchor. Same-visit diagnostic, no calibrated error-bar statement or transfer to P330E subarrays."
+}

@@ -1,0 +1,27 @@
+{
+  "schema": "BKL046_R18_R2_COMMON_REVIEW_ASSEMBLY_V1",
+  "subjectSha256": "accfec588da141221ce1ada16b37a9ab59131624e4b42f8dc73cedaa0b461478",
+  "checks": [
+    "dual signed fixture assembles the exact common candidate and verifies at launcher preflight",
+    "unattested entry rejects the otherwise valid pair",
+    "foreign policy digest",
+    "identical reviewer keys",
+    "technical ARB report provided instead of a signed receipt",
+    "foreign ARB signer",
+    "blocked ARB",
+    "ARB signed for a foreign subject",
+    "RQ signed for a foreign manifest",
+    "RQ references a different signed ARB receipt",
+    "edited technical RQ evidence",
+    "edited manifest",
+    "edited CURRENT draft",
+    "edited custodian",
+    "alternate subject file"
+  ],
+  "fixtureKeysEphemeral": true,
+  "productionTrustAttested": false,
+  "productionFilesWritten": false,
+  "canonicalRegistryAccesses": 0,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false
+}

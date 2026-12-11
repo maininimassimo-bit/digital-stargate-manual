@@ -1,0 +1,5 @@
+# BKL-046 — Custodia del firmatario di deployment SCM R5
+
+Il controllo verifica il token primario ristretto del servizio DSGDecamV4Deployment, la sessione 0, la relazione tra il servizio e Node e il PID e comando registrati da Windows SCM. Il comando usato durante il commissioning viene rifiutato. Il controllo si ripete prima della firma, dopo l'apertura DPAPI, insieme alla verifica della scadenza, della prenotazione osservata e delle impronte del pacchetto. Il firmatario consuma il proprio tentativo prima della lettura della custodia.
+
+Il collaudo su DSG-Shared ha usato DPAPI CurrentUser e una chiave Ed25519 effimera. Ha verificato la firma e il rifiuto della sessione interattiva ordinaria, delle identità incongruenti, di un mandato scaduto, del riuso e della deriva durante l'apertura. La prova positiva in Sessione 0 richiede ancora l'integrazione con l'osservazione della prenotazione e l'esecuzione dal servizio. La chiave privata installata è rimasta chiusa. Nessun avvio PixInsight.

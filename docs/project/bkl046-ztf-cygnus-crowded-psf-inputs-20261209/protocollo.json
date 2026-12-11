@@ -1,0 +1,36 @@
+{
+  "schema": "BKL046_ZTF_CYGNUS_CROWDED_INPUTS_V1",
+  "manifestSha256": "b82a16eb63ffe56ed028daf4d89e2abbc4ce57aca15ebcdd32af037cb88ca665",
+  "priorPlanSha256": "4ea60672d901bf9876da99ed1149550f87b37c93a03a0f9752c94481752eec29",
+  "field": 768,
+  "ccd": 2,
+  "quadrant": 4,
+  "visits": [
+    "20180701398715",
+    "20180715425949",
+    "20180730366562",
+    "20180814427847"
+  ],
+  "center": [
+    314.1342009163,
+    44.46960787785
+  ],
+  "catalogRadiusDeg": 0.35,
+  "candidateRadiusArcsec": 1240,
+  "pageSize": 100000,
+  "columns": [
+    "objID",
+    "raMean",
+    "decMean",
+    "nDetections",
+    "nr",
+    "rMeanPSFMag",
+    "rMeanPSFMagErr",
+    "rMeanKronMag"
+  ],
+  "archiveProducts": [
+    "sciimgdaopsfcent.fits",
+    "sciimlog.txt"
+  ],
+  "method": "Keep all four previously pinned Cygnus visits. Acquire exact public ancillary IRSA products for each cataloged quadrant and the public PS1 DR2 mean catalog. Verify identifiers, all matched science and mask bytes, and per-visit calibration before any crowded comparison. Record unavailable products and keep the original coverage threshold."
+}

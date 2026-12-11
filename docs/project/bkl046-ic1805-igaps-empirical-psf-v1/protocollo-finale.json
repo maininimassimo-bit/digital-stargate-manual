@@ -1,0 +1,39 @@
+{
+  "apertureRadius": 12,
+  "axes": [
+    "FILTER_COLOR/3",
+    "PSF_PIXEL/3"
+  ],
+  "backgroundAnnulus": [
+    18,
+    25
+  ],
+  "bands": [
+    "halpha",
+    "r_i",
+    "i"
+  ],
+  "comparison": "Matched 12-pixel aperture integral for each target star to isolate shape effects. Same odd-hash target IDs in Gaia-center, measured recentering, and Gaussian variants.",
+  "confidenceMinimum": 80,
+  "equalBlurControl": "Apply the same Gaussian variance difference to both profiles to test the effect of smoothing without differential PSF matching.",
+  "fields": [
+    "0834o_nov2003",
+    "0834o_nov2013"
+  ],
+  "gaussianMatch": "Median circular second-moment variance of even Gaia ID hash stars, in each visit or in each CCD with >=12 train triplets. Convolve both bands to the larger variance.",
+  "inputs": {
+    "catalog": "d2976d0ce4e7801258ba4d5b878f964e08a09e08ca307883dc10391a46b9f8ad",
+    "frames": "9f2f44db691c31316754735e2036c85250802210b9dd819a4c51afd68fa63b54",
+    "maps": "94999d60422202ab0be2c9399744254c82171afbe84a65726a6177a0da66bf48"
+  },
+  "isolationArcsec": 10,
+  "magnitudeRange": [
+    13,
+    18
+  ],
+  "maxCentroidShift": 1.5,
+  "momentRadius": 7,
+  "saturationLimitFraction": 0.8,
+  "schema": "BKL046_IC1805_IGAPS_EMPIRICAL_PSF_TRANSFER_V1",
+  "scope": "Empirical profiles in archived images. Centering and target stellar normalization are controls, not an operational flux correction. No PSF model validated for production."
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_ZTF_EPOCH_TRANSFER_EXPLORATORY_ROSTER_V1",
+  "parentProtocolSha256": "752d78b9316bb899e7e2f802e4337eb47583390e89776b048ecf7a11ad9e77e6",
+  "reason": "The original neighbour rule yielded zero candidates before any photometry. This is a separate exploratory analysis with the same frozen visits and factors.",
+  "maximumNeighbourRadiusArcsec": 6,
+  "maximumNeighbourFluxFraction": 0.05,
+  "neighbourDefinition": "Reject a catalogue star if the sum of PS1 r-band flux of other neighbours within six arcsec exceeds five percent of that star. Reject if any neighbour in this radius lacks a finite positive r-band magnitude.",
+  "otherCutsAndEndpoints": "Unchanged."
+}

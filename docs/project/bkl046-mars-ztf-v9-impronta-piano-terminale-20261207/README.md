@@ -1,0 +1,7 @@
+# BKL-046 MARS/ZTF — impronta del piano firmato nel terminale R4
+
+Il risolutore calcola SHA-256 sugli stessi byte JSON canonici usati per verificare la firma del piano completo. Controlla che il piano rimanga identico dopo la verifica della firma e dopo la validazione dei percorsi. L'autorità usa l'impronta risultante come requisito del permesso di avvio e la confronta con il permesso di chiusura. Il padre inserisce l'impronta nel transcript terminale V3 dopo la rilettura della ricevuta. I frame del processo testimone restano al loro protocollo originario. Il lettore e la valutazione indipendente confrontano il transcript V3 con l'impronta fornita dal risolutore.
+
+Il banco esercita permessi validamente firmati per un altro piano, la modifica del piano dopo la verifica della firma e un transcript che contiene un'impronta estranea. Usa firme Ed25519 effimere, processi e pipe reali e un registro R4 isolato. Gli stadi di elaborazione e il riscontro della finestra sono di laboratorio. Il rilascio verificato appartiene alla prenotazione isolata.
+
+Lo ZIP contiene tutta la replica. Il commit pubblica le variazioni alla replica del commit 57b6b537f8a441a22900cd15789fc4dc73564c15 e il riscontro verificato. Restano il collaudo SCM, l'integrazione con tutti gli stadi nativi, le revisioni ARB e RQ e l'ammissione R4 del launcher operativo. Nessuna esecuzione PixInsight o chiusura scientifica.

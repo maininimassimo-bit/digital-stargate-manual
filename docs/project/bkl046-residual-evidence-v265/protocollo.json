@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_NGC288_DQ4096_RECOMPUTED_EXCLUSION_V1",
+  "sourceProgramSha256": "63dae9108be8f1a7bc81623b1f4602fe678a504275042e222c84832ebb867717",
+  "sourceProtocolSha256": "8d8a972dc04031f60ff720b13320184ed494f2182433f99cf9561ffba04f1823",
+  "sourceManifestSha256": "ecc76844d429afd960ec909556694a6774aee52efa5b2edd9eb3008b6c151e4a",
+  "sourceReportSha256": "82e488369e50dd2aa8779cea7ed613c95de5b1bbd52d63e874df044a744724e8",
+  "counterfactualBit": 4096,
+  "scope": "Reproduce all 64 original tests. For insufficient-support cases with bit 4096 inside the aperture, recompute the exact same frozen tests after masking that bit in memory only. Preserve all other bits, recorded SCI, thresholds and short references. The counterfactual result never admits a historically excluded sample."
+}

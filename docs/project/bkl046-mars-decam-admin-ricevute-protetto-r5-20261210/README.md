@@ -1,0 +1,5 @@
+# Attivatore amministrativo protetto BKL-046
+
+L'installatore conserva l'attivatore e il layout dei permessi nella sottocartella amministrativa del runtime delle ricevute. L'attivatore carica le dipendenze operative dalla copia installata e verifica l'impronta del manifesto dei suoi 86 file. Prima di aprire il controllo SCM per ARB o RQ richiede la politica attestata e vincola alla richiesta i file locali della politica, del verdetto e della relazione. Il firmatario verifica poi la firma del verdetto prima di utilizzare la chiave del ruolo.
+
+Il collaudo ha usato una replica NTFS e ha interrogato in sola lettura i quattro servizi registrati. I quattro SID ristretti non accedono alla cartella amministrativa. Il test copre anche il rifiuto della politica priva di attestazione, della reinstallazione su un runtime esistente e dell'esecuzione amministrativa dalla replica. L'attestazione reale del titolare risultava ancora mancante. L'installazione di produzione e il collaudo in Sessione 0 restano da eseguire.

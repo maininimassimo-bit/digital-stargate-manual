@@ -1,0 +1,124 @@
+{
+  "additions": {
+    "marsCandidateEvidenceReview": {
+      "acceptedThresholds": false,
+      "endpointNames": [
+        "photometry3px",
+        "photometry7px",
+        "psf",
+        "background"
+      ],
+      "exactPjsrCandidateSha256": "3a24df2759b38dc4b715eb484094f707a67d7ffaa37717290e1884eb5528ea3d",
+      "nativeExecutions": 0,
+      "remaining": [
+        "Qualifica SCM elevata sulla VM e revisione del launcher esatto.",
+        "Approvazione delle soglie native e ammissione R4.",
+        "Evidenze Orion e M20 attribuite al processo originale e rilascio verificato."
+      ],
+      "simulatedCases": 19,
+      "sources": [
+        {
+          "commit": "08c12385a8917dbedcf14330a4cf32a59d63d565",
+          "path": "docs/project/bkl046-mars-orion-m20-candidate-review-rules-20261207/criteri.json",
+          "sha256": "c63ca45bdb90fea1ee673b67ad6f4b12f465199653fa778dc1682b111c9424ea"
+        },
+        {
+          "commit": "08c12385a8917dbedcf14330a4cf32a59d63d565",
+          "path": "docs/project/bkl046-mars-orion-m20-candidate-review-rules-20261207/riscontro.json",
+          "sha256": "f10ce6792f2bd97910b88ec3eb474ecd56c2e9773db3a64a4c50947cbaaeb104"
+        }
+      ]
+    },
+    "ztfNoiseMaskSelection": {
+      "boundary": "Le tre notti di controllo condividono la stessa posa brillante. Le selezioni usano celle appaiate. Il confronto non identifica la causa fisica del residuo né misura il guadagno indipendentemente.",
+      "brightExposure": "20180622292558",
+      "byControl": {
+        "20180619292442": {
+          "cellsAcrossFourCcd": 429,
+          "dqZeroToNominalShotMedianRatio": [
+            0.993376631345587,
+            1.0544552913905418
+          ],
+          "otherBitsRemovalAbsoluteMedianChangeDn2Max": 0.042924009558660714,
+          "sourceBitsRemovalMedianReductionDn2": [
+            6.875305866663762,
+            16.23470284608176
+          ]
+        },
+        "20180708267083": {
+          "cellsAcrossFourCcd": 472,
+          "dqZeroToNominalShotMedianRatio": [
+            1.1180892363372354,
+            1.356294385178806
+          ],
+          "otherBitsRemovalAbsoluteMedianChangeDn2Max": 0.060176419427079963,
+          "sourceBitsRemovalMedianReductionDn2": [
+            10.59408119496026,
+            30.56110255864393
+          ]
+        },
+        "20180709251007": {
+          "cellsAcrossFourCcd": 473,
+          "dqZeroToNominalShotMedianRatio": [
+            1.1063984614878442,
+            1.2423882766170835
+          ],
+          "otherBitsRemovalAbsoluteMedianChangeDn2Max": 0.053384503618786994,
+          "sourceBitsRemovalMedianReductionDn2": [
+            11.373503232111027,
+            26.004871727931796
+          ]
+        }
+      },
+      "sourceBitNumbers": [
+        1,
+        11
+      ],
+      "sources": [
+        {
+          "commit": "9f155fbad32eabc65b8f1c4f9e35d96772d815cc",
+          "path": "docs/project/bkl046-ztf-raw-noise-overscan-controls-20261207/riscontro.json",
+          "sha256": "4fccb152eb1a15518dee58e394b9a9f46a8a648f406bd60153a00054fbc6aad6"
+        },
+        {
+          "commit": "58169fa1d7073bf6241944679967c66aa32a06b9",
+          "path": "docs/project/bkl046-ztf-raw-noise-joint-dq-sky-20261207/riscontro-v2.json",
+          "sha256": "8e6a30ea0847dce25db21f122c13504d9474c86b03c4984de4a9a5c7bc5a937a"
+        },
+        {
+          "commit": "5d4f87173efd1954ae062855f42f64f094173805",
+          "path": "docs/project/bkl046-ztf-raw-noise-dq-bit-contrast-20261207/riscontro.json",
+          "sha256": "3bd4187aa6c65ff595f9f882786df9417b5fdda3249379708083c522aae09877"
+        },
+        {
+          "commit": "fd019093f96d6cddffc4270feb2472de928116a0",
+          "path": "docs/project/bkl046-ztf-raw-dq-additional-control-nights-20261207/riscontro.json",
+          "sha256": "1463d74bc3b3fc8730fcb3634a6dbe1af9e3ecc180ec8757f1774f1506a844a3"
+        }
+      ]
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "8f4c9d3d8a8741e7025e2b7cfb8d7c1f80d41dde2f04c9e3db3d117bdf7c2f69",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V280",
+  "scientificClosures": 0
+}

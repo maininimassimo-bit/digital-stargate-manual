@@ -1,0 +1,27 @@
+{
+  "schema": "BKL046_ZTF_ORION_EXPANDED_PS1_CATALOG_TRANSFER_V1",
+  "raDeg": 83.69,
+  "decDeg": -3.23,
+  "coneRadiusDeg": 0.335,
+  "candidateRadiusArcsec": 1190,
+  "columns": [
+    "objID",
+    "raMean",
+    "decMean",
+    "nDetections",
+    "nr",
+    "rMeanPSFMag",
+    "rMeanPSFMagErr",
+    "rMeanKronMag"
+  ],
+  "filters": {
+    "nDetections.gte": 3,
+    "nr.gte": 2
+  },
+  "pageSize": 100000,
+  "narrowEngine": "786e4a996e3f62fa098ad10deb55170a6c6b442f29e9a91b5f91d0097bbdbfe7",
+  "narrowPlan": "793a435c74887194564e64ab0619d9ef94e5cb79b31773a83fbf0b00fb7ec864",
+  "wideEngine": "a80816be18e461b0c16f6350fe1165ceec68ca64535bc872735ef15c7746addc",
+  "wideResult": "636caf4f2eb69f301b8d6122409fdbdfb593b46d9b307617ac8e625bba23085e",
+  "method": "Expand the public DR2 mean catalog only. Keep the 16 arcsec guard beyond the 1190 arcsec candidate radius and unchanged pair-selection, finite-mask, width, visit and calibration requirements. Do not select candidates using measured results. Record the payload, exact query and digest. Require full images and frozen 12-pair / three-per-stratum descriptive support floor, even if below."
+}

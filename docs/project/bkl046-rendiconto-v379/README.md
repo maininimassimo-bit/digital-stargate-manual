@@ -1,0 +1,9 @@
+# BKL-046 | Rendiconto v379
+
+Il controllo dei picchi presso la transizione della maschera di saturazione è riprodotto su NGC288 e applicato con le stesse soglie a NGC104. Il raccordo sulle ali produce rispettivamente 14 e 2 picchi senza riscontro nella posa breve. La somma diretta produce zero in entrambi i campioni. NGC104 contribuisce con una sola posa lunga misurabile e i due conteggi condividono la stessa assegnazione guida–riferimento. Restano aperti il tasso di falsi rilevamenti astronomici e la prova nativa.
+
+Due pacchetti tecnici del launcher hanno superato le revisioni ARB e RQ per preflight e simulazioni. Il primo conserva i riscontri dopo il rifiuto sincrono di creazione del processo. Il secondo continua a osservare lo stesso handle se il canale di avanzamento si interrompe. L'attesa può restare indefinita senza riscontro terminale. La sessione interattiva era disconnessa durante il preflight e il broker elevato non è stato eseguito.
+
+Il rendiconto verifica 33 file pubblicati dopo v378, i due file del rendiconto precedente e le copie H: e K: di cinque pacchetti di evidenza. La copertura resta di 4.920 requisiti e 14.521 criteri. Restano aperti 25 assi scientifici in sette famiglie e 19 criteri finali dell'Owner. Nessuna chiusura scientifica, accettazione finale del file di conoscenza o consegna GitHub completa.
+
+Riprodurre con `consolida.py`, la cartella del pacchetto e un nuovo percorso di uscita. Le due esecuzioni hanno prodotto gli stessi byte per conoscenza e rendiconto. [Prova NGC288](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/88a2b4534e1a1f316fbe84919ffcfd5cea2a7dd3) · [Prova NGC104](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/a242d4459c1ca0bf6d22cde73f9bac3415ca0758) · [Revisioni del banco broker](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/5c466aca130e1566c18312a2a8a6fa92651a735c)

@@ -1,0 +1,40 @@
+{
+  "cases": {
+    "collision": {
+      "confirmedSameFileAfterClose": false,
+      "fault": 183,
+      "finalReadWhileHandleHeld": null,
+      "prepublicationProbe": {
+        "read": 32,
+        "rename": 32
+      },
+      "stageRemoved": true
+    },
+    "permissionLost": {
+      "confirmedSameFileAfterClose": false,
+      "fault": "PERMIT_BEFORE_RENAME",
+      "finalReadWhileHandleHeld": null,
+      "prepublicationProbe": {
+        "read": 32,
+        "rename": 32
+      },
+      "stageRemoved": true
+    },
+    "success": {
+      "confirmedSameFileAfterClose": true,
+      "fault": null,
+      "finalReadWhileHandleHeld": {
+        "read": 32
+      },
+      "prepublicationProbe": {
+        "read": 32,
+        "rename": 32
+      },
+      "stageRemoved": true
+    }
+  },
+  "nativeAdmissionRequested": false,
+  "nativePjsrRuntimeTested": false,
+  "pixInsightStarted": false,
+  "schema": "BKL046_API_PROBE_R4_EXCLUSIVE_PERMIT_FILE_V1"
+}

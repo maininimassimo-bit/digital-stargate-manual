@@ -1,0 +1,17 @@
+{
+  "schema": "BKL046_47TUC_FIXED_CENTER_WINDOWS_V1",
+  "axes": [
+    "PSF_PIXEL/1",
+    "PSF_PIXEL/2"
+  ],
+  "centers": "c8f32deea312cd3f1ef9f80d69e856c3225d266349512bb52e9870325eab39c8",
+  "paired": "236ada3d198fc7fad565f60ef49239673ade0222db7ff8e5d5ffbc64371c8d1d",
+  "sizes": [
+    5,
+    7
+  ],
+  "minSkyPixels": 45,
+  "minSNR": 20,
+  "maxPeak": 45000,
+  "rule": "No adaptation to measured peaks. For each original matched held-out source round its own Gaia projection to the nearest integer pixel, apply a fixed 5x5 or 7x7 aperture, require finite clean SCI/ERR/DQ within it, then measure first moments of positive sky-subtracted signal. Sky is median in valid Chebyshev radius 5–6 pixels. Demand positive net SNR>=20, max signal <45000. Compare only matched accepted pairs to the original peak-centered estimator on those same pairs and keep rejected counts. The Gaia-centered window can truncate the PSF or favor agreement with Gaia, so report both differential repeatability and shift relative to the original estimator."
+}

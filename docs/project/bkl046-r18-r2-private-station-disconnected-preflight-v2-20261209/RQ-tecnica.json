@@ -1,0 +1,30 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "scope": "Preflight disconnesso e controlli negativi simulati del banco stazione v2",
+  "decision": "APPROVED_TECHNICAL_PREFLIGHT_ONLY",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "arbTechnicalSha256": "1B04D20718924890AE778353E4551075A22C320D01F8D9FCE0ACDED1EFF542C0",
+  "findings": [
+    "Dieci pin verificati. Due replay indipendenti byte per byte con uscita 0.",
+    "781 file e quattro figli locali. Nei controlli lo stesso figlio misura il desktop e carica due DLL; i ristretti si fermano dopo il frame interpreter.",
+    "Il segnale di chiusura simulato fallito preserva attesa e handle fino a uscita. I due rifiuti prima del marker valgono solo nella cella negativa."
+  ],
+  "limitations": [
+    "Nessuna prova del ramo elevato, UAC, stazione separata o peer degli eventi.",
+    "La simulazione esclude rifiuto sincrono di creazione del processo. Attesa senza termine se il broker non esce."
+  ],
+  "files": {
+    "diagnostica.py": "1D8900F6429922261FC5DA4B72C877B0D70B1DF87639DE022D7D66D708ADB1BD",
+    "attesta.py": "C335E2A32B357840B446398A5EBBAB2E7061491D67F8989833A38DBA6F11C825",
+    "broker.py": "F42A31BCECA62571D1F3D17432591D07931C8FCFA09E703CB6B73433D0A0FCDF",
+    "protocollo.json": "70D71E27E4131F58FC27F20651AEB57DB3684B2C62E94FDD824B68CEF7651ABB",
+    "preflight.json": "737109BBFC8614EDC43CE60E8ED3EC8627BD048F8490E6C3377FC9D0C4065B94",
+    "rifiuto.json": "56CFA270DE38933CF94595D7864FE87A67036D1A261E7BC9AFAFCDFFE6EFBA1C",
+    "prova-chiusura.py": "83B2D96ECD15384780E764D69E0BC39DC2A0DAD55F011E1048061062C3AE3EC6",
+    "riscontro-simulato.json": "9C5D984F837CC6237B86A4B2FD2EF2564EB9E778B3F32B2364F58EE47BB75961"
+  }
+}

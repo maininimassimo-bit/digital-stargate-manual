@@ -1,0 +1,35 @@
+{
+  "schema": "BKL046_R18_R2_WINDOWS_PIPE_V1",
+  "candidateSha256": "baf39b4ed836641f29482d3a213be03e24da577a1098fc7a56d1789871d7411e",
+  "checks": [
+    {
+      "mode": "healthy",
+      "writes": [
+        "BIND_ORIGINAL",
+        "RELEASE"
+      ],
+      "firstError": null,
+      "retryWrites": 0
+    },
+    {
+      "mode": "bind",
+      "writes": [
+        "BIND_ORIGINAL"
+      ],
+      "firstError": "EPIPE",
+      "retryWrites": 0
+    },
+    {
+      "mode": "release",
+      "writes": [
+        "BIND_ORIGINAL",
+        "RELEASE"
+      ],
+      "firstError": "EPIPE",
+      "retryWrites": 0
+    }
+  ],
+  "canonicalRegistryAccesses": 0,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false
+}

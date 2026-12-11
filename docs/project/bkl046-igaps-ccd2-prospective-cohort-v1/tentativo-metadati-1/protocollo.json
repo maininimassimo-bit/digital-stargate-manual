@@ -1,0 +1,31 @@
+{
+  "schema": "BKL046_IGAPS_CCD2_PROSPECTIVE_V1",
+  "axis": "NOISE_FLUX/3",
+  "targetEpoch": 2003,
+  "acquisitionIndexSha256": "dd3dbb16d8950b2d9ef445870e05e5d2823c27e456b489a3c04aeb050a514342",
+  "original2003CohortSha256": "494ade33a68167738609940f5e96c9ef12a89db50c3f353534269220a53ab7d6",
+  "training2013CohortSha256": "ad587f8382efb95a2cbb968e977a4025b7faaa9606d660f01f0253b8a2536b5d",
+  "longitudeSlots": [
+    104,
+    111,
+    119,
+    126,
+    151,
+    160,
+    177,
+    188
+  ],
+  "maxSlotDistanceDegrees": 4,
+  "minCenterSeparationDegrees": 1.25,
+  "excludedFieldFamilies": [
+    "0834",
+    "0842",
+    "0857",
+    "0872"
+  ],
+  "minCCD2Stars": 12,
+  "endpoint": "For each of the eight metadata-selected pairs, median signed A-minus-scaled-B fractional residual on reference CCD 2 using the frozen v109 estimator. One vote per night. Zero sign counts as not negative.",
+  "decision": "Evaluable only if all eight selected pairs have at least 12 eligible CCD 2 sources. With 7 or 8 negative medians, the one-sided exact sign test rejects the null p(negative)<=0.5 at alpha 0.05. A positive result replicates a directional association in the selected domain. It does not identify a detector cause or close the axis.",
+  "secondary": "Report 1- and 2-sigma coverage per pair and CCD, Gaia magnitude strata, signed medians, negative cases and excluded folds. Retain the fixed 2013 coefficient.",
+  "noReplacementAfterFreeze": true
+}

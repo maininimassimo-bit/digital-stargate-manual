@@ -1,0 +1,76 @@
+{
+  "canonicalRegistryAccessed": false,
+  "cases": [
+    {
+      "case": "ordinary",
+      "claimModeWithoutPlanPin": true,
+      "controllerReadbackVerified": true,
+      "coordinatorAndParentExited": true,
+      "delegatedClaimBound": true,
+      "nativeDispatch": false,
+      "negative": {
+        "bindTranscript": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+        "changedTrustPin": "MARS_AUTH_TRUST_PIN",
+        "close": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+        "consumeClose": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+        "consumeStart": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+        "enrollmentReplay": "MARS_CLAIM_ALREADY_CONSUMED",
+        "issue": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+        "issuePlan": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+        "issuerWithoutPlanPin": "ZTF_BRIDGE_FIELDS",
+        "joinClaim": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+        "ordinaryWithoutPlanPin": "ZTF_BRIDGE_FIELDS",
+        "prematurePlanPin": "ZTF_BRIDGE_FIELDS",
+        "release": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+        "start": "ZTF_BRIDGE_CLAIM_ONLY_ACTION"
+      },
+      "parentVerified": true,
+      "planVaultReads": 1,
+      "preparedStateFilesPreserved": 3,
+      "rejection": null,
+      "releaseReceipt": false
+    },
+    {
+      "case": "changed",
+      "claimModeWithoutPlanPin": true,
+      "controllerReadbackVerified": true,
+      "coordinatorAndParentExited": true,
+      "delegatedClaimBound": true,
+      "nativeDispatch": false,
+      "negative": {
+        "bindTranscript": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+        "changedTrustPin": "MARS_AUTH_TRUST_PIN",
+        "close": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+        "consumeClose": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+        "consumeStart": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+        "enrollmentReplay": "MARS_CLAIM_ALREADY_CONSUMED",
+        "issue": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+        "issuePlan": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+        "issuerWithoutPlanPin": "ZTF_BRIDGE_FIELDS",
+        "joinClaim": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+        "ordinaryWithoutPlanPin": "ZTF_BRIDGE_FIELDS",
+        "prematurePlanPin": "ZTF_BRIDGE_FIELDS",
+        "release": "ZTF_BRIDGE_CLAIM_ONLY_ACTION",
+        "start": "ZTF_BRIDGE_CLAIM_ONLY_ACTION"
+      },
+      "parentVerified": false,
+      "planVaultReads": 1,
+      "preparedStateFilesPreserved": 3,
+      "rejection": "ZTF_PLAN_DELIVERY_FRAME",
+      "releaseReceipt": false
+    }
+  ],
+  "layoutSha256": "68c73f83cbef25fab0bff0a8effbbcb430cdd91d647327d637826c9976d94588",
+  "nativeAdmission": false,
+  "pins": {
+    "bridge": "ee2792a831a099b284217baa3d0d9a1f354ae7805142e6010bf7cec02dcd4eea",
+    "guardian": "d8ebb704adc6bcfe72adfcc856b8a12231abd24bbb8de81e67c815a6fe3776df",
+    "node": "b29e0c4f4f9ebcd1aabc5824a0ac8993b407733c3531d6f486bcc0f39051c484",
+    "orientation": "c2f9620378624b17bd2f21d295c5b96589715ee3d49036c80a0d5976933ad71f",
+    "python": "c42d93504af87179011bdf7cbd81a1fd1e834ce8df36e49e34f12148e32c368d"
+  },
+  "pixInsightStarted": false,
+  "productionSigned": false,
+  "schema": "BKL046_MARS_R18_R2_CLAIM_PHASE_REPLICA_V1",
+  "scientificClosures": 0
+}

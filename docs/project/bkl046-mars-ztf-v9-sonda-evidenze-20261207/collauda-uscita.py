@@ -1,0 +1,295 @@
+"""Test the orientation-specific close and exact R4 release in an isolated register."""
+from hashlib import sha256
+import ctypes as ct
+from ctypes import wintypes as w
+import json
+from os import getpid
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+from uuid import uuid4
+
+HERE=Path(__file__).parent
+sys.path.insert(0,str(HERE))
+from ammissione import LiveAdmission
+from applicazione import ApplicationSupervisor,observe_spawn
+from assembla import assemble
+from chiudi_sonda import EXIT,FRAME,INTENT,close_orientation
+from evidenze_sonda import OrientationEvidence
+from conferma import wire
+from controlla_sonda import _run,installation
+from ingresso_padre import bind_parent_handoff
+from finestra_nativa import describe
+from fonte_r4 import ProcessWitness,ReadAuthority,identity,kernel
+from ricevuta_orientamento import RESULT,endpoint_for
+from rilascio import OrientationRelease,read_reply
+from verifica import OPERATION,verify_observations
+
+
+def h(raw):
+    return sha256(raw).hexdigest()
+
+
+def source(witness):
+    return dict(pid=witness.pid,creation=witness.creation,session=witness.session)
+
+
+def parent(data=None):
+    if data is None:
+        data=json.loads(sys.stdin.buffer.readline())
+    work,state=map(Path,(data["work"],data["state"]))
+    scope,admitted,proof=(data[k] for k in ("scope","admitted","claim"))
+    original=ProcessWitness(**data["original"])
+    guardian=ProcessWitness(**data["guardian"])
+    authority=ReadAuthority(state,directory_id=tuple(data["directoryId"]),reservation=scope["reservation"],
+        original=original,guardian=guardian,caller_pid=data["controller"],record_pins=data["pins"],operation=OPERATION)
+    assert authority.read()==admitted and original.pid==getpid()
+    title="BKL046 orientation "+scope["reservation"][:8]
+    app_process=subprocess.Popen([sys.executable,"-I","-S","-B",str(HERE/"testimone-qt.py"),
+        "C:/Program Files/DSG-MARS-UI-v11/qt-runtime",str(work/"qt-fixture.png"),title,"ordinary"],
+        stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+    observer=None
+    witness=observe_spawn(app_process)
+    try:
+        shown=read_reply(app_process.stdout,4)
+        app=ApplicationSupervisor.__new__(ApplicationSupervisor)
+        app.process,app._witness=app_process,witness
+        facts=app.observe()
+        window_class=describe(shown["hwnd"],facts["pid"])["windowClass"]
+        observed=dict(data["fixture"],scope=scope,pid=facts["pid"])
+        selected=verify_observations(observed,expected_scope=scope,expected_pid=facts["pid"],max_arcsec=.05)
+        receipt=dict(schema="BKL046_ZTF_ORIENTATION_OBSERVATION_RECEIPT_V1",admission=admitted,
+            pid=facts["pid"],creationFiletime=facts["creationFiletime"],scriptSha256=data["script"],
+            rawObservations=observed,selected=selected)
+        (work/RESULT).write_bytes(wire(receipt))
+        observer=subprocess.Popen([sys.executable,"-I","-S","-B",str(Path(__file__)),"observer"],
+            stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+        observer.stdin.write(wire(dict(data,title=title,windowClass=window_class))+bytes([10]))
+        observer.stdin.flush()
+        decision_calls=[]
+
+        def observe(action):
+            observer.stdin.write(wire(dict(action=action))+bytes([10]))
+            observer.stdin.flush()
+            return read_reply(observer.stdout,4)
+
+        def authorize(request):
+            decision_calls.append(request.copy())
+            if data["mode"]=="changedObservation":
+                (work/RESULT).write_bytes(wire(dict(receipt,creationFiletime="1")))
+            if data["mode"]=="denied":
+                return None
+            if data["mode"]=="changedObservation":
+                return {"testScope":h(wire(request))}
+            assert observe("close")==request
+            if data["mode"]=="changedPendingFrame":
+                (work/FRAME).write_bytes(b"fixture substitution")
+            return {"testScope":h(wire(request))}
+
+        def consume(result,request):
+            assert decision_calls==[request]
+            return result=={"testScope":h(wire(request))}
+
+        def release(request):
+            assert observe("release")==request
+            return dict(action="RELEASE_ORIENTATION_PROBE",reservation=scope["reservation"],
+                claimSha256=proof["claimSha256"],observationSha256=request["observationSha256"])
+
+        try:
+            outcome=close_orientation(work=work,admitted=admitted,claim=proof,application=app,
+                read_live=authority.read,script_sha256=data["script"],max_arcsec=.05,title=title,window_class=window_class,
+                authorize_close=authorize,consume_close=consume,authorize_release=release,seconds=4)
+        except ValueError as exc:
+            (work/"camera-fixture.json").write_bytes(wire(dict(reason=str(exc),stillLive=app_process.poll() is None)))
+            return
+        assert app_process.poll()==0
+        if data["mode"]=="changedFrame":
+            (work/"orientation-original-window.png").write_bytes(b"fixture substitution")
+        sys.stdout.buffer.write(wire(outcome)+bytes([10]))
+        sys.stdout.buffer.flush()
+    finally:
+        if observer is not None:
+            observer.stdin.close()
+            assert observer.wait(timeout=5)==0 and not observer.stderr.read()
+        if app_process.poll() is None:
+            app_process.terminate()
+        app_process.wait(timeout=5)
+        witness.close()
+        original.close()
+        guardian.close()
+
+
+def test(root,fixture,mode):
+    state=root/("record-"+mode)/"state"
+    state.mkdir(parents=True)
+    guard=subprocess.Popen([sys.executable,"-I","-S","-B",str(HERE/"guardiano-replica.py"),str(state),"ordinary"],
+        stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+    guardian=observe_spawn(guard)
+    scientific=original=None
+    try:
+        ready=read_reply(guard.stdout,5)
+        assert ready["status"]=="LEASE_READY"
+        reservation=ready["reservation"]
+        work=root/reservation
+        work.mkdir()
+        scientific=subprocess.Popen([sys.executable,"-I","-S","-B",str(Path(__file__)),"parent"],
+            stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+        original=observe_spawn(scientific)
+        guard.stdin.write(wire(dict(command="BIND_ORIGINAL",pid=original.pid,
+            creationFiletime=str(original.creation)))+bytes([10]))
+        guard.stdin.flush()
+        assert read_reply(guard.stdout,5)["status"]=="ORIGINAL_BOUND"
+        files=("active.json",f"{reservation}-acquired.json",f"{reservation}-original.json")
+        pins={name:h((state/name).read_bytes()) for name in files}
+        directory=identity(state,directory=True)
+        authority=ReadAuthority(state,directory_id=directory,reservation=reservation,original=original,
+            guardian=guardian,caller_pid=getpid(),record_pins=pins,operation=OPERATION)
+        admitted=authority.read()
+        scope=dict(operation=OPERATION,reservation=reservation,session=original.session,request="testimone",
+                   subjectSha256="a"*64)
+        nonce=uuid4().hex
+        live=LiveAdmission(scope=scope,admission=admitted,nonce=nonce,endpoints=[endpoint_for(nonce)],
+            seconds=15,operation=OPERATION)
+        _,script=assemble(scope=scope,nonce=nonce,live_pin=live.launch_pin(),
+            native_profile=dict(reservation=reservation,slot=221,configDirectory="C:/fixture"))
+        claim=dict(action="ACQUIRE",claimSha256="d"*64,sessionNonce=uuid4().hex)
+        release=OrientationRelease(state=state,authority=authority,guardian=guard,parent=scientific,witness=original,
+            claim_sha256=claim["claimSha256"])
+        handoff=dict(state=state.as_posix(),work=work.as_posix(),admitted=admitted,scope=scope,claim=claim,
+            original=source(original),guardian=source(guardian),controller=getpid(),pins=pins,directoryId=list(directory),
+            mode=mode,fixture=fixture,script=script)
+        scientific.stdin.write(wire(handoff)+bytes([10]))
+        scientific.stdin.close()
+        scientific.stdin=None
+        stdout,stderr=scientific.communicate(timeout=14)
+        assert scientific.returncode==0 and not stderr,(scientific.returncode,stderr.decode())
+        reason=None
+        verified=False
+        if mode in {"denied","changedObservation","changedPendingFrame"}:
+            fault=json.loads((work/"camera-fixture.json").read_bytes())
+            reason={"denied":"ZTF_ORIENTATION_CLOSE_PERMISSION","changedObservation":"ZTF_ORIENTATION_CLOSE_DRIFT","changedPendingFrame":"ZTF_ORIENTATION_CLOSE_PUBLICATION_DRIFT"}[mode]
+            assert fault==dict(reason=reason,stillLive=True) and not stdout
+            assert not (work/INTENT).exists()
+        else:
+            report=json.loads(stdout)
+            assert report["originalExitVerified"] is True
+            try:
+                released=release.commit(work/EXIT,report["evidenceSha256"])
+                assert released["activeAbsent"] and released["originalRecordsVerified"]
+                verified=True
+            except ValueError as exc:
+                reason=str(exc)
+            if mode=="ordinary":
+                assert verified and reason is None,(verified,reason)
+            else:
+                assert reason=="ZTF_ORIENTATION_RELEASE_FRAME",reason
+        assert (state/"active.json").exists()!=verified
+        assert bool(list(state.glob("*-released.json")))==verified
+        return dict(case=mode,reason=reason,releaseVerified=verified,exitEvidence=(work/EXIT).is_file(),
+                    closeIntent=(work/INTENT).is_file())
+    finally:
+        if guard.stdin and not guard.stdin.closed:
+            guard.stdin.close()
+        assert guard.wait(timeout=5) in (0,1) and not guard.stderr.read()
+        guardian.close()
+        if original is not None:
+            original.close()
+
+
+def dispatched_parent():
+    state,base=map(Path,sys.argv[2:4])
+    with bind_parent_handoff(sys.stdin.buffer,state=state,work_base=base) as (authority,admitted,work,claim):
+        config=json.loads((work/"fixture-dispatch.json").read_bytes())
+        payload=dict(config,work=work.as_posix(),state=state.as_posix(),admitted=admitted,claim=claim,
+            original=source(authority.original),guardian=source(authority.guardian),controller=authority.caller_pid,
+            pins=authority.record_pins,directoryId=list(authority.directory_id))
+        parent(payload)
+
+
+def combined_controller(root,fixture):
+    state=root/"combined"/"state"
+    base=root/"combined-work"
+    state.mkdir(parents=True)
+    base.mkdir()
+    argv=[sys.executable,"-I","-S","-B"]
+    assert installation(sys.executable)[-3:]==[OPERATION,"--guardian","--identity-v2"]
+    claim=dict(action="ACQUIRE",claimSha256="e"*64,sessionNonce=uuid4().hex)
+    class FixtureClaim:
+        def acquire(self):
+            return dict(claim)
+        def bind(self,authority,received):
+            return received==claim and authority.read()["operation"]==OPERATION
+
+    def dispatch(authority,handoff):
+        admitted=authority.read()
+        work=Path(handoff["workRoot"])
+        scope=dict(operation=OPERATION,reservation=admitted["reservation"],session=admitted["session"],
+            request="testimone-integrato",subjectSha256="a"*64)
+        nonce=uuid4().hex
+        live=LiveAdmission(scope=scope,admission=admitted,nonce=nonce,endpoints=[endpoint_for(nonce)],
+            seconds=15,operation=OPERATION)
+        _,script=assemble(scope=scope,nonce=nonce,live_pin=live.launch_pin(),
+            native_profile=dict(reservation=scope["reservation"],slot=221,configDirectory="C:/fixture"))
+        (work/"fixture-dispatch.json").write_bytes(wire(dict(mode="ordinary",scope=scope,fixture=fixture,script=script)))
+        return True
+
+    released=_run(guardian_argv=argv+[str(HERE/"guardiano-replica.py"),str(state),"ordinary"],
+        parent_argv=argv+[str(Path(__file__)),"dispatched",str(state),str(base)],state=state,work_base=base,
+        controller_claim=FixtureClaim(),dispatch=dispatch,preflight=lambda:True,seconds=15)
+    assert released["activeAbsent"] and released["originalRecordsVerified"]
+    return dict(released=True,exactController=True,scopedParentEntry=True,
+                receiptSha256=released["releaseSha256"])
+
+def observer_process():
+    data=json.loads(sys.stdin.buffer.readline())
+    original=ProcessWitness(**data["original"])
+    guardian=ProcessWitness(**data["guardian"])
+    try:
+        authority=ReadAuthority(Path(data["state"]),directory_id=tuple(data["directoryId"]),
+            reservation=data["scope"]["reservation"],original=original,guardian=guardian,
+            caller_pid=data["controller"],record_pins=data["pins"],operation=OPERATION)
+        def verify_fixture_image(witness):
+            query=kernel.QueryFullProcessImageNameW
+            query.argtypes=(w.HANDLE,w.DWORD,w.LPWSTR,ct.POINTER(w.DWORD))
+            query.restype=w.BOOL
+            expected=Path(sys.executable)
+            name=ct.create_unicode_buffer(32768)
+            length=w.DWORD(len(name))
+            return bool(query(witness.handle,0,name,ct.byref(length))) and Path(name.value)==expected
+
+        with OrientationEvidence(work=data["work"],admitted=data["admitted"],claim=data["claim"],
+                read_live=authority.read,verify_image=verify_fixture_image,
+                script_sha256=data["script"],max_arcsec=.05,title=data["title"],
+                window_class=data["windowClass"]) as evidence:
+            for line in sys.stdin.buffer:
+                action=json.loads(line)["action"]
+                read={"close":evidence.read_close,"release":evidence.read_release}[action]
+                result=read()
+                assert read()==result
+                sys.stdout.buffer.write(wire(result)+bytes([10]))
+                sys.stdout.buffer.flush()
+    finally:
+        original.close()
+        guardian.close()
+
+
+if len(sys.argv)==2 and sys.argv[1]=="observer":
+    observer_process()
+elif len(sys.argv)==2 and sys.argv[1]=="parent":
+    parent()
+elif len(sys.argv)>1 and sys.argv[1]=="dispatched":
+    dispatched_parent()
+else:
+    with tempfile.TemporaryDirectory(prefix="orientation-exit-",dir=HERE) as name:
+        work=Path(name)
+        fixture=work/"fixture.json"
+        made=subprocess.run([sys.executable,"-I","-S","-B",str(HERE/"collauda.py"),sys.argv[1],str(fixture)],
+            capture_output=True,check=True,timeout=15)
+        assert not made.stderr
+        cases=[test(work,json.loads(fixture.read_bytes()),mode)
+            for mode in ("ordinary","denied","changedObservation","changedPendingFrame","changedFrame")]
+        combined=combined_controller(work,json.loads(fixture.read_bytes()))
+    print(json.dumps(dict(cases=cases,combined=combined,actualR4GuardianReplica=True,realQtWindow=True,
+        fixtureClosePermission=True,independentObserverProcess=True,trueNativeProbe=False,canonicalRegistryWritten=False,
+        pixInsightStarted=False,nativeAdmission=False)))

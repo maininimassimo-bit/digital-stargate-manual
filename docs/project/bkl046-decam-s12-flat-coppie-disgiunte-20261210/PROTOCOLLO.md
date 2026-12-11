@@ -1,0 +1,7 @@
+# DECam S12 — Ripetibilità con coppie disgiunte di dome flat
+
+Usare i dati e gli identificativi congelati in v461. Ogni notte ha quattro dome flat ordinati come in v461. Formare due coppie disgiunte con gli elementi 1 e 3, e 2 e 4. In ciascuna coppia richiedere entrambi i campioni validi per pixel. Ripetere il confronto con e senza sottrazione della mappa di zero sul cielo e sui flat. Per il master a quattro pose mantenere la soglia di tre campioni e le altre regole di v461.
+
+Per tutti i modelli tenere soltanto le stesse sorgenti con corrispondenza in tutte le pose. Usare le verifiche di geometria, response, DATASUM e aperture del codice congelato. Segnalare le sorgenti perse rispetto a v461. Suddividere per amplificatore e notte poi per mediana dei flussi di apertura overscan, fino a 10.000 ADU e oltre 10.000 ADU. Calcolare la scala relativa di trasparenza usando tutte le sorgenti comuni di notte e amplificatore, e applicarla ai due gruppi di luminosità. Con almeno 12 sorgenti riportare mediana e P95 della dispersione relativa, il cambiamento P95 rispetto all'overscan e il cambiamento dovuto al bias per ciascun master. Calcolare anche l'intervallo ottenuto escludendo un blocco di 512 righe alla volta, ricalcolando le scale con le sorgenti rimaste.
+
+Le due coppie sono indipendenti nella costruzione del flat. Usano le stesse pose di cielo e gli stessi zero. Questo confronto misura la sensibilità alla scelta del master sui dati già osservati e non cambia lo stato di accettazione scientifica.

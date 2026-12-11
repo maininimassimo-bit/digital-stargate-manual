@@ -1,0 +1,11 @@
+{
+ "schema": "BKL046_NGC2808_FULL_DETECTOR_READMISSION_BLIND_V1",
+ "blindExtractorSha256": "78e14cde4f6cbc73aa5c17e936cd2e32c510bf705585325aa5ac9e2e8ee505d9",
+ "baselineReportSha256": "1b0280036102248b5dbcacb0fef2d4ddabbc14688a85c67834311011469c73ab",
+ "maskReplaySha256": "d3c9cbee73e199ca74a1c8cfabd5ae8ae6cf11280696789c8930ee8392e4a9a4",
+ "applicationSha256": "861701ca4885e4e1cf744cc0a6cf5f3d14b3d2360c11f704d66176d90324910b",
+ "population": "Scan every originally DQ 0/64 detector pixel vetoed by the DQ256 mask after injections, in both poses. No centered injection coordinates enter mask construction or extraction. Require finite 3x3 SCI and finite positive ERR in the first frame. Match through active archive WCS into one peer extension at four-pixel margin.",
+ "rule": "Freeze the two input DQ256 masks for all peer decisions. An accepted peer cell has recomputed mask 1 and archived DQ after excluding 4096 equal to 0 or 64. Use nearest or all four neighboring cells. Preserve the original veto if the original is a local maximum with excess at least 20 ERR and exposure-normalized peer excess under a quarter. Non-finite peer patches do not qualify.",
+ "endpoint": "Apply frozen extraction across each of the four SCI detectors using the two variant masks. Reproduce exact prior baseline detection statistics and matched case summaries before interpreting variant differences. Associate truth only after complete extraction. Count detector mask changes, paired persistent flux within 5 percent and transient positive aperture residuals.",
+ "limits": "Paired artificial injections, one independent astronomical field, fixed scene subtraction and no production deployment or scientific closure."
+}

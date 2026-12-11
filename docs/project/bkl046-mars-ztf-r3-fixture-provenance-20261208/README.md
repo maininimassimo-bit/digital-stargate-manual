@@ -1,0 +1,7 @@
+# BKL-046 · Riscontro nominale SCM v5 per MARS/ZTF R3
+
+La ricevuta nominale v5 riletta riporta esito positivo per le otto fasi di iscrizione e firma di ARB, RQ, deployment e operatore, con codici di avvio e uscita pari a zero. Il controller riporta verifica del bridge, rifiuto del ruolo estraneo e del grant alterato, zero chiamate al registro di stato e rimozione verificata dei servizi temporanei. Questa ricevuta è distinta dal primo tentativo nominale v5, il cui runner era scaduto senza un riscontro valido. I tre recuperi per interruzione sono conservati nel fascicolo pubblicato. [Recuperi SCM R3](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/17580d8b9c4e75d33ea805057875640d652ae402)
+
+La rilettura confronta le impronte delle quattro ricevute riportate dal controller e dal bridge. Il collaudo usa il soggetto canonico della sonda e una radice di fiducia distinta da quella candidata alla produzione. Le firme effimere sono attestate qui dalla ricevuta del controller, senza una nuova emissione o verifica crittografica sui file rimossi al termine della replica.
+
+Una nuova esecuzione PlanOnly, con installatore identico a quello dello ZIP v5, ha verificato 18 sorgenti senza modificare SCM. La lettura della PR #659 non ha rilevato l'attestazione richiesta per le chiavi candidate. Le firme operative R3 restano da verificare prima di un'ammissione. Nessuna ammissione R4 o esecuzione PixInsight in questa verifica. [Attestazione Owner](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/659)

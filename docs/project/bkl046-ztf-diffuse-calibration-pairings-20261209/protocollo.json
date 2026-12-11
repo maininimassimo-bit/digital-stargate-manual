@@ -1,0 +1,40 @@
+{
+  "schema": "BKL046_ZTF_CALIBRATION_PAIRING_SENSITIVITY_V1",
+  "controllerSha256": "1559f3eac55365e71156ce53c46b6c556d487bbfc9ba79dab3981975bdc7a497",
+  "reportSha256": "d7d0b65630bfa4bc7d4560c3151c9f61087bb76bd02b2c54111613c7df965424",
+  "pairs": [
+    [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  ],
+  "comparison": "All perfect matchings of the four frozen visits, each contrast chronological. Preserve all original inputs, support, calibration choices and model design. Retain the original chronological result before testing alternatives.",
+  "factors": "Repeat modeling with both orders of assigning the two chronological residuals to illumination factors. Never change which two images are used to build a residual. Residual magnitude ratios do not depend on order.",
+  "criterion": "For each visit pair report the ratio between P90 absolute calibration-induced change and observed P90 absolute spatial residual. Compute the fraction of combinations under the same 10 percent ceiling and list the held-sector improvements under both assignments. No independence claim for alternately paired visits; no instrument-only covariance claim."
+}

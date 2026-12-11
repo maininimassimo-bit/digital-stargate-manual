@@ -1,0 +1,11 @@
+{
+  "schema": "BKL046_ACS17656_CTE_REGISTRATION_CROSSED_RECOMPOSITION_V1",
+  "recompositionCode": "b7d76dfb882fa07fc1c1f1f6d21f48153371452ff015bcbf3660bd596213d6a2",
+  "recompositionProtocol": "70b869249f5c5ca51279ebc77a43669aa3e1c60ef47be312323ccb6267991348",
+  "subpixelCode": "ea16510254c1b2ec37894bf3feaa4b707d0138a36055be46f2cbb30c24626417",
+  "subpixelWideProtocol": "3a296ea2791bd3083484f99399434f95a9ae8d11a455c244ea6addba2049be3b",
+  "cteProtocol": "68a72cb299fe5b3bed210b83415a90c766f0f33e183398c332e1f86031d01b10",
+  "analysis": "Keep the original two long/short-guide/held-reference swaps, both correction states, and use the exact same support over all crossed product and registration choices per long exposure. Register in the wings using the frozen wide grid and fixed 40/150 s normalization. Use both geometries on both product types, with integer alignment alongside them. Score the recorded values and the three frozen transition widths with held short flux and mask-edge gradient residuals.",
+  "thresholds": "Inherited at least 97% of 317 aperture pixels and 5% absolute flux; report diagnostics when support fails. Do not select method by the held core.",
+  "limits": "Four fixed exposures of a single source. The same images appear in both core swaps and calibration products. Matching masks and aligning by the wings mitigate specific confounds without proving the cause of the residuals or calibration accuracy."
+}

@@ -1,0 +1,201 @@
+{
+  "schema": "BKL046_ZTF_ORION_PAIRED_SECTOR_OMISSION_V1",
+  "support": "Drop Gaia IDs associated with the named sector in either pair from both pairs",
+  "trainingScalesChanged": false,
+  "nativePixInsightExecution": false,
+  "scientificClosures": 0,
+  "folds": [
+    {
+      "trainingGroup": 0,
+      "stars": 57,
+      "sectorsOmitted": 8,
+      "starsChangingSectorsBetweenPairs": 0,
+      "retainedRange": [
+        43,
+        56
+      ],
+      "comparators": {
+        "header": {
+          "jointWinsAcrossPairsRange": [
+            0,
+            0
+          ],
+          "p90DeltaRanges": [
+            {
+              "momentArcsec2": {
+                "min": -0.5716688219256848,
+                "max": -0.5537434906214751,
+                "reduced": 8
+              },
+              "fluxRadius3": {
+                "min": 0.003926390714609117,
+                "max": 0.0063090432149157626,
+                "reduced": 0
+              },
+              "fluxRadius7": {
+                "min": -0.003053169926132719,
+                "max": 0.0003531238868587083,
+                "reduced": 6
+              }
+            },
+            {
+              "momentArcsec2": {
+                "min": -0.10789268546836041,
+                "max": -0.06659685033932529,
+                "reduced": 8
+              },
+              "fluxRadius3": {
+                "min": 0.00016524544752169468,
+                "max": 0.0008404299166266949,
+                "reduced": 0
+              },
+              "fluxRadius7": {
+                "min": -0.0005040361163702843,
+                "max": 0.0005084600736490197,
+                "reduced": 1
+              }
+            }
+          ]
+        },
+        "unconvolved": {
+          "jointWinsAcrossPairsRange": [
+            0,
+            1
+          ],
+          "p90DeltaRanges": [
+            {
+              "momentArcsec2": {
+                "min": -0.5257364006602738,
+                "max": -0.5128936417104057,
+                "reduced": 8
+              },
+              "fluxRadius3": {
+                "min": 0.0036729008896722697,
+                "max": 0.006435868516048944,
+                "reduced": 0
+              },
+              "fluxRadius7": {
+                "min": -0.002835979293353868,
+                "max": 0.00038886325946727376,
+                "reduced": 6
+              }
+            },
+            {
+              "momentArcsec2": {
+                "min": -0.02512815907569492,
+                "max": 0.004404339567653501,
+                "reduced": 6
+              },
+              "fluxRadius3": {
+                "min": 9.256864217947747e-05,
+                "max": 0.0002745053193481638,
+                "reduced": 0
+              },
+              "fluxRadius7": {
+                "min": -0.00033681930950564196,
+                "max": -2.2461292896316237e-05,
+                "reduced": 8
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "trainingGroup": 1,
+      "stars": 47,
+      "sectorsOmitted": 8,
+      "starsChangingSectorsBetweenPairs": 0,
+      "retainedRange": [
+        36,
+        45
+      ],
+      "comparators": {
+        "header": {
+          "jointWinsAcrossPairsRange": [
+            0,
+            1
+          ],
+          "p90DeltaRanges": [
+            {
+              "momentArcsec2": {
+                "min": -0.5700627622286696,
+                "max": -0.5601544080467797,
+                "reduced": 8
+              },
+              "fluxRadius3": {
+                "min": 0.0030952258844781783,
+                "max": 0.005346134855384599,
+                "reduced": 0
+              },
+              "fluxRadius7": {
+                "min": -0.0011974986522715891,
+                "max": 0.00017342597315495034,
+                "reduced": 7
+              }
+            },
+            {
+              "momentArcsec2": {
+                "min": -0.09487997617988442,
+                "max": -0.09116743794375043,
+                "reduced": 8
+              },
+              "fluxRadius3": {
+                "min": -0.0005883691400098146,
+                "max": -3.6997944981354e-05,
+                "reduced": 8
+              },
+              "fluxRadius7": {
+                "min": 0.0002844194040395598,
+                "max": 0.0009759493307641698,
+                "reduced": 0
+              }
+            }
+          ]
+        },
+        "unconvolved": {
+          "jointWinsAcrossPairsRange": [
+            0,
+            0
+          ],
+          "p90DeltaRanges": [
+            {
+              "momentArcsec2": {
+                "min": -0.5225298803489165,
+                "max": -0.5145907942420096,
+                "reduced": 8
+              },
+              "fluxRadius3": {
+                "min": 0.0030289453084490214,
+                "max": 0.0051895324459982906,
+                "reduced": 0
+              },
+              "fluxRadius7": {
+                "min": -0.0009686092680846851,
+                "max": 0.0005217407335431634,
+                "reduced": 6
+              }
+            },
+            {
+              "momentArcsec2": {
+                "min": -0.008889647808077772,
+                "max": -0.007976348787757492,
+                "reduced": 8
+              },
+              "fluxRadius3": {
+                "min": -1.2812052435973165e-05,
+                "max": 3.365754208428662e-05,
+                "reduced": 2
+              },
+              "fluxRadius7": {
+                "min": -6.603413077233e-06,
+                "max": 6.77412360629015e-05,
+                "reduced": 3
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

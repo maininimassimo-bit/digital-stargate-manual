@@ -1,0 +1,59 @@
+{
+  "schema": "BKL046_MARS_ZTF_PJSR_DRIVER_FIXTURE_V1",
+  "driverSha256": "1beac3025ece58e59a81be27fafa50497e9b381d337149f3e4e272854eb198d7",
+  "bundleSha256": "6cef69a1bf4179ea54807d35599328cb0f8c14dd771792d69f663fd181db67f4",
+  "combinedSha256": "7f88b6ada7bab3ab260c9a21558163a7cb8ce66b213c88033fd5a7931d9fab52",
+  "successfulSequence": [
+    "Gaia",
+    "SPFC:Orion",
+    "MGC:Orion",
+    "apply:Orion",
+    "SPFC:M20",
+    "MGC:M20"
+  ],
+  "negativeCases": [
+    "held",
+    "inputChanged",
+    "wrongModelReference",
+    "orionUnheld",
+    "changedStart",
+    "lostM20",
+    "closeAlsoFails",
+    "badTerminalAck",
+    "badCustody",
+    "falseAttempt",
+    "m20BaselineAlias",
+    "m20ConsoleAlias"
+  ],
+  "gaiaNegativeCases": [
+    "gaiaDifferentRoot",
+    "gaiaGridDifferent",
+    "gaiaProfileDrift",
+    "gaiaBitsAbsent",
+    "gaiaBitsDifferent",
+    "gaiaBitsDrift",
+    "gaiaAdmissionLost"
+  ],
+  "realGaiaImplementation": true,
+  "gaiaProcessSimulated": true,
+  "gaiaCaptureFailures": [
+    "gaiaCaptureForeignRequest",
+    "gaiaCaptureWrongLength",
+    "gaiaCaptureMissing"
+  ],
+  "gaiaExactCaptureChecked": true,
+  "xspdCases": [
+    "xspdMismatchedFilter",
+    "xspdWrongSession",
+    "xspdMissingAfter",
+    "xspdQeDrift"
+  ],
+  "xspdSemanticSha256": "0e8a7576bcb5c2ada780852570fdb6a5a8208cd112557f417ac53b1a5a51abc3",
+  "terminalClaimSentOnOriginalChannel": true,
+  "terminalReadbackSent": true,
+  "noDiagnosticRemainedInconclusive": true,
+  "realComponentSequenceAndProtocol": true,
+  "nativeHostSimulated": true,
+  "nativeExecutions": 0,
+  "admissionRequested": false
+}

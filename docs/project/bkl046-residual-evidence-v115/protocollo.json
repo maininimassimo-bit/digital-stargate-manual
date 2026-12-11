@@ -1,0 +1,23 @@
+{
+  "schema": "BKL046_IGAPS_BLINDED_COVERAGE_V1",
+  "targetCcd": 2,
+  "minTargetStars": 12,
+  "minScaleStars": 12,
+  "minDistinctCcdsEachSide": 2,
+  "metadataMatchOrder": [
+    "seconds",
+    "skySeparationDegrees",
+    "gapDifferenceSeconds",
+    "nominalRuns",
+    "offsetRuns"
+  ],
+  "sealedDemoCohortSha256": "f24d266b05e6848a6b8dcbd5d5c772123f27443db8979a85038867a3368e5bf5",
+  "retrospectiveInputs": {
+    "verifica.json": "aa4a01efbc44d963c55db91dc4727510d878feeafe0e1e0a38216c95213d18ef",
+    "misure.json": "99ea0137696d2bc545a8f948356bb01500353741359731ef1de5060e2f072b74",
+    "riepilogo.json": "73542e51b61791b6504a7bfec42a28bb310d7b552521b4e66057d3db44762c48",
+    "finestre.json": "3bd033c7a46feb1d9ff0c4f01bddb3218a17ba7eae40c10a5c2f1e9287e61b4e"
+  },
+  "tallyContract": "Each row contributes only pair identity, two detector numbers, and a boolean for positive flux in both poses. The selector only sees a 4x4 count table and fixed metadata priority. Failed states are retained.",
+  "decisionScope": "Eligibility only. Applied to an immutable retrospective cohort as regression. No published photometric residues are reopened during future prospective selection."
+}

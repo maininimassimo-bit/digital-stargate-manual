@@ -1,0 +1,5 @@
+# Riscontro GitHub per l'attestazione MARS/ZTF R3
+
+Il lettore usa l'eseguibile GitHub CLI verificato sulla VM e consulta in lettura esclusivamente i commenti della PR #659. Per un eventuale commento conforme verifica l'identita numerica e il ruolo del titolare, il riferimento alla PR, le quattro impronte pubbliche e le impronte di soggetto e trust. Rilegge il singolo commento per rilevare modifiche del testo o della data tra le due letture. Stampa la prova solo quando i due riscontri concordano.
+
+La lettura effettiva ha esaminato due commenti e trovato zero attestazioni corrispondenti. Gli otto casi del collaudo con risposte simulate includono la paginazione, una PR diversa, un autore privo del ruolo previsto e la modifica dopo l'elenco. Il JSON della lettura documenta l'osservazione dell'API. Per l'uso da parte del firmatario, l'acquisizione deve avvenire nel perimetro di amministrazione che congela l'impronta della policy; un JSON fornito da un chiamante ordinario non costituisce una prova autenticata.

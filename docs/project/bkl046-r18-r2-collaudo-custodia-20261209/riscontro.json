@@ -1,0 +1,39 @@
+{
+  "observerSha256": "07AA5A400BC6D8DC9869CA163F458766C1E52DB7B1FA3E2C43E1CC693D097C33",
+  "scenarios": {
+    "valid": {
+      "observerExit": 0,
+      "syntheticProcessExit": 0,
+      "reportPresent": true,
+      "contentVerified": true,
+      "receiptConfirmed": true
+    },
+    "nonzero": {
+      "observerExit": 1,
+      "syntheticProcessExit": 32,
+      "reportPresent": true,
+      "contentVerified": true,
+      "receiptConfirmed": false
+    },
+    "absent": {
+      "observerExit": 1,
+      "syntheticProcessExit": 0,
+      "reportPresent": false,
+      "contentVerified": null,
+      "receiptConfirmed": false
+    },
+    "altered": {
+      "observerExit": 1,
+      "syntheticProcessExit": 0,
+      "reportPresent": true,
+      "contentVerified": false,
+      "receiptConfirmed": false
+    }
+  },
+  "replayRejectedBeforeProcessStart": true,
+  "realSingleAttemptMarkerUnchanged": true,
+  "windowsConsentRequested": false,
+  "liveDiagnosticExecuted": false,
+  "nativeExecutions": 0,
+  "admissionRequested": false
+}

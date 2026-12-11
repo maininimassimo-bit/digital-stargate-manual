@@ -1,0 +1,121 @@
+{
+  "additions": {
+    "uvis2JointColorTransfer": {
+      "apertures": {
+        "10": {
+          "heldOutMeanMmag": {
+            "both002": 21.57201301433889,
+            "filter002": 22.837762113039997,
+            "official": 10.958447116652145,
+            "qe002": 22.018825945308308
+          },
+          "reverse": {
+            "selected": "official",
+            "uvis1Official": 17.223792940703888,
+            "uvis1Score": 17.223792940703888
+          },
+          "trainedModel": "official",
+          "visitWins": {
+            "both002": 1,
+            "official": 5
+          }
+        },
+        "5": {
+          "heldOutMeanMmag": {
+            "both002": 30.9866830215425,
+            "filter002": 34.33127100770093,
+            "official": 19.77494620598437,
+            "qe002": 23.581358005976412
+          },
+          "reverse": {
+            "selected": "official",
+            "uvis1Official": 18.80177407806878,
+            "uvis1Score": 18.80177407806878
+          },
+          "trainedModel": "official",
+          "visitWins": {
+            "official": 3,
+            "qe002": 3
+          }
+        }
+      },
+      "chipEffectIsolated": false,
+      "heldOutStandard": "GRW70",
+      "heldOutVisits": 6,
+      "source": {
+        "commit": "440eafa8005cd4003afb4f9940561d5273cf98ad",
+        "path": "docs/project/bkl046-wfc3-joint-color-uvis2-transfer-20261207/riscontro.json",
+        "sha256": "de12a5a946c29158e81b963067fd2763f443f46c6b5c45dc801a89a4f9232c46"
+      },
+      "trainingStandards": 2,
+      "trainingVisits": 4
+    },
+    "wfc3ColorApertureProjection": {
+      "aperturePx": [
+        5,
+        10
+      ],
+      "chromaticPsfEffectIsolated": false,
+      "expression": "2 * (r10 - r5) dot (variant - nominal)",
+      "hardwareCalibration": false,
+      "pairedSwitchesMmagSquared": [
+        {
+          "apertureProjection": 183.7163668513067,
+          "cohort": "GRW70/UVIS1",
+          "delta10": 42.92575945058448,
+          "delta5": -140.79060740072225,
+          "direction": "variant_to_nominal",
+          "variant": "qe002",
+          "visit": "ibbsy1"
+        },
+        {
+          "apertureProjection": 358.372105238216,
+          "cohort": "GRW70/UVIS2",
+          "delta10": 303.9064704666714,
+          "delta5": -54.465634771544615,
+          "direction": "variant_to_nominal",
+          "variant": "qe002",
+          "visit": "ibbsd5"
+        },
+        {
+          "apertureProjection": 487.34189109288445,
+          "cohort": "GRW70/UVIS2",
+          "delta10": 436.48627236324177,
+          "delta5": -50.85561872964263,
+          "direction": "variant_to_nominal",
+          "variant": "qe002",
+          "visit": "ibbsz1"
+        }
+      ],
+      "physicalVisits": 10,
+      "source": {
+        "commit": "743ba2fd9547208b638227d3647e0a760a5fc13a",
+        "path": "docs/project/bkl046-wfc3-color-aperture-projection-20261207/riscontro.json",
+        "sha256": "cc7aba22640ecbd62bc0e984cc634a3e5758297866284e89c75e7da85b8456e3"
+      }
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "ef3d5e43ebf9be48fe6a7c66db22ce9733aec67686fd49992fa5e72f1d7fbf18",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V283",
+  "scientificClosures": 0
+}

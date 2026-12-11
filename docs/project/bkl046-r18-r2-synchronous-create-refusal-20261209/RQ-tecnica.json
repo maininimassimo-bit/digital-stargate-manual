@@ -1,0 +1,28 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "decision": "APPROVED_TECHNICAL_PREFLIGHT_ONLY",
+  "arbTechnicalSha256": "3AF2D69079D1E6D575A77213A8FDBEB75EDEB994B275E6A5C4FB9B9419F16324",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "findings": [
+    "Sette membri ARB verificati, due replay indipendenti byte per byte con uscita 0.",
+    "Stale last-error e thread-only verificati come esiti incerti. I rifiuti 5/1314 sono distinti.",
+    "Rifiuto tardivo con tre attestazioni e dodici risultati precedenti preservati. Pulizia broker osservata in simulazione."
+  ],
+  "limitations": [
+    "Nessuna prova Windows reale del rifiuto, recupero campi parziali, UAC, stazione, broker o peer effettivi.",
+    "L'attesa nel ramo live può essere indefinita. Nessun R4/SCM, firma o PixInsight."
+  ],
+  "files": {
+    "diagnostica.py": "89169901D7EAC9D7E0D8E700B724099E07D4EF496EA8E33D1D5EF77795C0763E",
+    "attesta.py": "D1EBA3CCB207A581A6E7563612588D4656248AAC2E71B2B26D6132AD4C786591",
+    "broker.py": "F42A31BCECA62571D1F3D17432591D07931C8FCFA09E703CB6B73433D0A0FCDF",
+    "protocollo.json": "7C5C39A2138B74CF272A03FC63E16391AABE146C498E5B0EDA4999246C8BFC2F",
+    "prova-rifiuto.py": "F9A91E0E238EC95D75F7EA8E234DE8A7E74EBBF072EBF0F53CDE84082311DBE1",
+    "preflight.json": "1A7C37308C0EDF6C4ED91670DDD2DD0B402E929E8912CFC7A7DEB07C1CD9D46C",
+    "rifiuto-simulato.json": "7FE3161DC1997A4BF37D86CE6B9E7D2CA0B6DB87AFBAD94C5600189352FDBCBB"
+  }
+}

@@ -1,0 +1,5 @@
+# Copertura del segnale per il gain QHY695A
+
+Rileggere soltanto le cinque serie di flat M51 del 22 marzo, CAL-SERIES-01–05, con hash, classe, geometria e ordine fissati. Confrontare i parametri di lettura con quelli dei dieci bias storici già verificati. Non usare dati M27. Calcolare media del segnale e metà della varianza campionaria della differenza per coppia a pieno campo e nel rettangolo centrale di metà altezza e metà larghezza. Escludere la coppia dal fit solo se un fotogramma contiene i codici UInt16 estremi, registrando il motivo.
+
+Quantificare la copertura del segnale netto dopo sottrazione del pedestal bias storico e le mediane per filtro. Per diagnosticare l'identificabilità, stimare una retta con intercetta libera sulle mediane dei cinque filtri e ripeterla togliendo ciascun filtro. Ripetere con intercetta imposta alla varianza mediana del bias storico e confrontare i residui. La seconda stima è condizionata all'applicabilità del bias e al modello lineare, senza pretesa di calibrazione. Filtri ed esposizioni cambiano insieme e non sono una rampa di illuminazione a impostazioni costanti. Nessuna modifica al piano F06.

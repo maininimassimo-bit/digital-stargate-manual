@@ -1,0 +1,5 @@
+# Protocollo · forma del filamento isolando il contributo della maschera
+
+Riprodurre integralmente il controllo ZTF con iniezione sulle sole notti donatrici. Per ogni apertura misurabile congelare i mediani delle celle, il DQ e le due maschere del fit affine. Con la maschera modificata risolvere anche il fit direttamente sull'incremento mediano della notte valutata. Verificare che il risultato coincida elemento per elemento, entro la tolleranza numerica, con la differenza dei residui a maschera fissa. Riconciliare i flussi in apertura con il rapporto di attribuzione già pubblicato.
+
+Per ogni scenario riportare l'errore L2 rispetto al profilo realmente iniettato e campionato nell'apertura. Misurare separatamente il residuo apparente, quello del solo segnale e quello con la maschera originale. Riportare anche l'errore di sola forma dopo normalizzazione allo stesso flusso in apertura, dichiarandolo indefinito quando il flusso recuperato non è positivo. Confrontare i cambi di decisione con il criterio congiunto del 5% sul flusso e del 5% su L2. Conservare il numero di celle e i rifiuti. Non estendere il criterio a zone del profilo non coperte.

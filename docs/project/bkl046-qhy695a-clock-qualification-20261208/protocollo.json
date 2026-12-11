@@ -1,0 +1,6 @@
+{
+  "schema": "BKL046_QHY695A_CLOCK_CHECK_PROTOCOL_V1",
+  "extractorSha256": "767c14dbdedb92e9230b48d2aba42541f0b880645b7f60f52d2263df85efda97",
+  "fixtureSha256": "863ce9e10660f0762e15eb7be5bc86cfaf7640e7a6910ea52ae706240f6d66e7",
+  "rule": "Check common events independently recorded by each clock before and after the flat windows. Use at least three anchors per session, a frozen relative drift bound, maximum marker spacing, traceable measurement uncertainty, and explicit clock continuity evidence. No extrapolation. Match raw FITS and monitor edges and add the conservative relative clock bound. Anchor origin, drift specification and continuity are external prerequisites."
+}

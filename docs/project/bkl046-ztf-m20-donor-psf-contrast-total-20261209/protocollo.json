@@ -1,0 +1,24 @@
+{
+  "schema": "BKL046_ZTF_M20_DONOR_PSF_BOTH_COMPONENTS_V1",
+  "donorEngine": "91cb1ed51491badf6c980d44d52b399a2ab63fafbda79b25aa5be892b5d06789",
+  "donorReceipt": "78089ef763571d132d35a1994f0149642300e022e990ee3b2404ed2feabbc9f0",
+  "priorFaintReceipt": "8a62e3771e6bee89de95c3079d1d7e999af3fdfa2dbe0dafcddbb28efd319f1c",
+  "contrastReceipt": "5e95a8d5302e6e52f7624ee6d81a95a8642df6f73e445d71920841b31d568ffc",
+  "observedReceipt": "fe6ae786aa8f8d09c35a13d3bb0be2985509445b66a3ee95938897224bdb4935",
+  "strataArcsec": [
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4.5
+    ],
+    [
+      4.5,
+      6
+    ]
+  ],
+  "method": "Replay the exact frozen donor fit. Retain the already computed bright coefficient in addition to the faint coefficient. Require exact replay after removing the new field. Confirm both nominal components fit exactly and reconstruct the PS1 contrast and total residual baselines before computing alternatives. Both-component support and all failures retained.",
+  "metrics": "The within-pair faint minus bright magnitude contrast uses no scalar offset. The sum of both fluxes is compared externally against PS1 using the same fixed isolated-star offset as the faint-component review. Report paired per-source medians over visits, directional counts and raw denominator. Treat catalog PS1 measurements and shared positions as external comparison only."
+}

@@ -1,0 +1,175 @@
+{
+  "adql": "SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, ra_error, dec_error, pmra_error, pmdec_error, phot_g_mean_mag, bp_rp, ruwe, astrometric_params_solved, duplicated_source FROM gaiadr3.gaia_source WHERE CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',5.704805545011,-72.069099704906,0.000555555556))=1 OR CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',5.706165267992,-72.068994247383,0.000555555556))=1 OR CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',5.606303122347,-72.081662198172,0.000555555556))=1 ORDER BY source_id",
+  "endpoint": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "gaiaCsvSha256": "bce55bca323e417ceec31ff2b77c7e351fa6d71a0fa29e0f9a358a812cada57f",
+  "hstEpochJyear": 2003.0184837249144,
+  "photometricMatchValidated": false,
+  "protocolSha256": "781eb95549f8615d229488a4b172a4416d89617105d79adf379b7a1b82ba97b4",
+  "rows": [
+    {
+      "candidates": [
+        {
+          "astrometric_params_solved": 95.0,
+          "bp_rp": 1.0030851,
+          "catalogueSeparationArcsec": 1.6108959227140731,
+          "dec": -72.06900568755547,
+          "dec_error": 0.01683297,
+          "duplicated_source": "false",
+          "hstEpochSeparationArcsec": 1.5512395875537839,
+          "parallax": 0.2292540106959703,
+          "phot_g_mean_mag": 13.793588,
+          "pmdec": -3.035408457609471,
+          "pmdec_error": 0.022668138,
+          "pmra": 5.425008933614312,
+          "pmra_error": 0.021083927,
+          "ra": 5.70622654057972,
+          "ra_error": 0.015859023,
+          "ref_epoch": 2016.0,
+          "ruwe": 1.4871033,
+          "source_id": "4689641564666780928"
+        },
+        {
+          "astrometric_params_solved": 95.0,
+          "bp_rp": 1.053585,
+          "catalogueSeparationArcsec": 0.07379698024256265,
+          "dec": -72.06911115815308,
+          "dec_error": 0.016062424,
+          "duplicated_source": "false",
+          "hstEpochSeparationArcsec": 0.002151435157206331,
+          "parallax": 0.21464075796616938,
+          "phot_g_mean_mag": 13.863172,
+          "pmdec": -3.2307557140492174,
+          "pmdec_error": 0.02086927,
+          "pmra": 4.871200455597116,
+          "pmra_error": 0.018396141,
+          "ra": 5.704860766881164,
+          "ra_error": 0.014000256,
+          "ref_epoch": 2016.0,
+          "ruwe": 1.181947,
+          "source_id": "4689641568947375104"
+        }
+      ],
+      "centroidXY": [
+        2106.2413941673217,
+        930.2263482273585
+      ],
+      "dec": -72.06909970490631,
+      "ordinals": [
+        1071
+      ],
+      "ra": 5.704805545011427,
+      "uniqueGeometricCandidate": "4689641568947375104"
+    },
+    {
+      "candidates": [
+        {
+          "astrometric_params_solved": 95.0,
+          "bp_rp": 1.0030851,
+          "catalogueSeparationArcsec": 0.07942313435792894,
+          "dec": -72.06900568755547,
+          "dec_error": 0.01683297,
+          "duplicated_source": "false",
+          "hstEpochSeparationArcsec": 0.0030806870528662274,
+          "parallax": 0.2292540106959703,
+          "phot_g_mean_mag": 13.793588,
+          "pmdec": -3.035408457609471,
+          "pmdec_error": 0.022668138,
+          "pmra": 5.425008933614312,
+          "pmra_error": 0.021083927,
+          "ra": 5.70622654057972,
+          "ra_error": 0.015859023,
+          "ref_epoch": 2016.0,
+          "ruwe": 1.4871033,
+          "source_id": "4689641564666780928"
+        },
+        {
+          "astrometric_params_solved": 95.0,
+          "bp_rp": 1.053585,
+          "catalogueSeparationArcsec": 1.5058362975172082,
+          "dec": -72.06911115815308,
+          "dec_error": 0.016062424,
+          "duplicated_source": "false",
+          "hstEpochSeparationArcsec": 1.5559093881314918,
+          "parallax": 0.21464075796616938,
+          "phot_g_mean_mag": 13.863172,
+          "pmdec": -3.2307557140492174,
+          "pmdec_error": 0.02086927,
+          "pmra": 4.871200455597116,
+          "pmra_error": 0.018396141,
+          "ra": 5.704860766881164,
+          "ra_error": 0.014000256,
+          "ref_epoch": 2016.0,
+          "ruwe": 1.181947,
+          "source_id": "4689641568947375104"
+        }
+      ],
+      "centroidXY": [
+        2117.297586272171,
+        959.131477707508
+      ],
+      "dec": -72.06899424738309,
+      "ordinals": [
+        1079,
+        1152
+      ],
+      "ra": 5.706165267992127,
+      "uniqueGeometricCandidate": "4689641564666780928"
+    },
+    {
+      "candidates": [
+        {
+          "astrometric_params_solved": 95.0,
+          "bp_rp": null,
+          "catalogueSeparationArcsec": 1.3530334714099355,
+          "dec": -72.08128746541615,
+          "dec_error": 0.23920968,
+          "duplicated_source": "false",
+          "hstEpochSeparationArcsec": 1.3876766268245004,
+          "parallax": 0.08029643772760595,
+          "phot_g_mean_mag": 18.148895,
+          "pmdec": -2.959104343275891,
+          "pmdec_error": 0.3185315,
+          "pmra": 6.079255315071498,
+          "pmra_error": 0.38852772,
+          "ra": 5.606396934077892,
+          "ra_error": 0.25974575,
+          "ref_epoch": 2016.0,
+          "ruwe": 1.7653201,
+          "source_id": "4689641495951582080"
+        },
+        {
+          "astrometric_params_solved": 31.0,
+          "bp_rp": 0.9993162,
+          "catalogueSeparationArcsec": 0.06965483745019217,
+          "dec": -72.08167186195764,
+          "dec_error": 0.011294297,
+          "duplicated_source": "false",
+          "hstEpochSeparationArcsec": 0.006469908047696365,
+          "parallax": 0.180295408675865,
+          "phot_g_mean_mag": 13.845327,
+          "pmdec": -2.687882893009734,
+          "pmdec_error": 0.014206665,
+          "pmra": 5.146838050327161,
+          "pmra_error": 0.013843598,
+          "ra": 5.606357605694801,
+          "ra_error": 0.011664,
+          "ref_epoch": 2016.0,
+          "ruwe": 0.967896,
+          "source_id": "4689641500228040192"
+        }
+      ],
+      "centroidXY": [
+        936.1874679320966,
+        1033.6305056262975
+      ],
+      "dec": -72.08166219817197,
+      "ordinals": [
+        284
+      ],
+      "ra": 5.606303122346937,
+      "uniqueGeometricCandidate": "4689641500228040192"
+    }
+  ],
+  "schema": "BKL046_GO9433_A8_GAIA_DR3_GEOMETRIC_MATCH_V1",
+  "scientificClosures": 0
+}

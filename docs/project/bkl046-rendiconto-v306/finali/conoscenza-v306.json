@@ -1,0 +1,248 @@
+{
+  "additions": {
+    "limits": [
+      "The separate 47 Tuc reference visit tests the same dither bank, with only two frames meeting the common-source floor.",
+      "LMC is a separate dither bank; exact common support depends on admitting unique detector transitions.",
+      "The LMC residual stress perturbs one exposure per scenario. No two accepted pairwise residual cohorts meet a 20-star joint floor.",
+      "Native matched-scale CFA reconstruction and independent scientific closure remain open."
+    ],
+    "lmc": {
+      "fiveP10MinusBestQuartetP90": [
+        12.899999999999999,
+        17.799999999999997,
+        15.399999999999999,
+        18.0,
+        12.699999999999996,
+        15.0,
+        13.399999999999999,
+        12.799999999999997
+      ],
+      "jointFloorStars": 20,
+      "jointPairIntersections": [
+        {
+          "commonStars": 15,
+          "edges": [
+            [
+              "ifk901utq",
+              2,
+              "ifk901uxq",
+              1
+            ],
+            [
+              "ifk901utq",
+              2,
+              "ifk901uzq",
+              1
+            ]
+          ]
+        },
+        {
+          "commonStars": 10,
+          "edges": [
+            [
+              "ifk901utq",
+              2,
+              "ifk901uxq",
+              1
+            ],
+            [
+              "ifk901uvq",
+              2,
+              "ifk901uxq",
+              1
+            ]
+          ]
+        },
+        {
+          "commonStars": 15,
+          "edges": [
+            [
+              "ifk901utq",
+              2,
+              "ifk901uxq",
+              1
+            ],
+            [
+              "ifk901uxq",
+              1,
+              "ifk901uzq",
+              1
+            ]
+          ]
+        },
+        {
+          "commonStars": 5,
+          "edges": [
+            [
+              "ifk901utq",
+              2,
+              "ifk901uzq",
+              1
+            ],
+            [
+              "ifk901uvq",
+              2,
+              "ifk901uxq",
+              1
+            ]
+          ]
+        },
+        {
+          "commonStars": 15,
+          "edges": [
+            [
+              "ifk901utq",
+              2,
+              "ifk901uzq",
+              1
+            ],
+            [
+              "ifk901uxq",
+              1,
+              "ifk901uzq",
+              1
+            ]
+          ]
+        },
+        {
+          "commonStars": 10,
+          "edges": [
+            [
+              "ifk901uvq",
+              2,
+              "ifk901uxq",
+              1
+            ],
+            [
+              "ifk901uxq",
+              1,
+              "ifk901uzq",
+              1
+            ]
+          ]
+        }
+      ],
+      "qualifyingJointPairs": 0,
+      "supportByPlane": [
+        72,
+        73
+      ],
+      "weightedPassFive": 112,
+      "weightedPassSameQuartet": [
+        64,
+        69,
+        68,
+        67,
+        70
+      ],
+      "weightedPassSeparateQuartetPerChip": 73
+    },
+    "wfc47Tuc": {
+      "separateAnchorFixed7": [
+        {
+          "allAcceptedCommon": 13,
+          "anyGain": 115,
+          "anyLoss": 155,
+          "correction": "translation",
+          "countP10MedianP90": [
+            33.0,
+            35.0,
+            37.0
+          ],
+          "heldOut": 167,
+          "method": "fixed7",
+          "used": [
+            "iabj01yuq",
+            "iabj01yvq"
+          ],
+          "withoutMeasuredPerturbation": [
+            "iabj01yxq",
+            "iabj01yzq"
+          ]
+        },
+        {
+          "allAcceptedCommon": 144,
+          "anyGain": 116,
+          "anyLoss": 95,
+          "correction": "translation",
+          "countP10MedianP90": [
+            39.0,
+            44.0,
+            48.0
+          ],
+          "heldOut": 144,
+          "method": "fixed7",
+          "used": [
+            "iabj01yuq",
+            "iabj01yvq"
+          ],
+          "withoutMeasuredPerturbation": [
+            "iabj01yxq",
+            "iabj01yzq"
+          ]
+        }
+      ],
+      "singleVisitReplayed": true
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "Restricted Session 0 exchange, DPAPI, cleanup and independent canonical-state readback.",
+        "pending": "Run the corrected v2 SCM witness in elevated Windows PowerShell 5.1 on DSG-Shared.",
+        "witnessWrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "0fd6601bc7226959894c8fa6724896f343ec9e8aadb9ee7374fba3292550ef01",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V306",
+  "scientificClosures": 0
+}

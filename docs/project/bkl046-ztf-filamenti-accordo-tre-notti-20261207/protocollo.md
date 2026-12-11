@@ -1,0 +1,5 @@
+# Protocollo · accordo richiesto alle notti donatrici nella maschera ZTF
+
+Confrontare la regola pubblicata, con almeno due notti concordi su tre, con l'unanimità su tre. Mantenere invariati soglia per cella, scala robusta, dilatazione, fit affine, aperture, dati e iniezioni. La notte valutata resta esclusa dalla costruzione di entrambe le maschere. Controllare numericamente che la maschera unanime sia un sottoinsieme della precedente prima e dopo l'iniezione.
+
+Per ogni caso confrontare il residuo spurio sulla notte valutata senza iniezione e la risposta al solo segnale quando l'iniezione è presente. Misurare in coppia la variazione assoluta dell'offset da maschera e il numero di esiti che rispettano insieme gli errori massimi del 5% sul flusso e su L2. Registrare anche i casi che rispettano entrambi i criteri e in cui l'offset spurio resta entro il 5% del flusso di riferimento. Conservare i rifiuti. Il confronto non modifica la regola già pubblicata e resta condizionato ai campi e alle morfologie già congelati.

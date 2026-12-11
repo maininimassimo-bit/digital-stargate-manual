@@ -1,0 +1,104 @@
+{
+  "aim": "Compare lunar DN to dark background interpolated in time at the lunar visit, on common support. Use recorded dates and no fitted trends; keep all rejection outcomes.",
+  "byYear": {
+    "2018": {
+      "brightNights": 5,
+      "candidates": 0,
+      "darkNights": 3,
+      "selected": 0
+    },
+    "2019": {
+      "brightNights": 1,
+      "candidates": 0,
+      "darkNights": 0,
+      "selected": 0
+    },
+    "2026": {
+      "brightNights": 15,
+      "candidates": 6,
+      "darkNights": 12,
+      "selected": 1
+    }
+  },
+  "excludedNights": [
+    "20190620",
+    "20190701",
+    "20190702",
+    "20190710",
+    "20190712",
+    "20190721",
+    "20190722",
+    "20190724",
+    "20190726",
+    "20190727",
+    "20190728",
+    "20190730",
+    "20190801",
+    "20190802",
+    "20190803",
+    "20190804",
+    "20190808",
+    "20190820",
+    "20190828",
+    "20190829"
+  ],
+  "limits": [
+    0.1,
+    0.35,
+    26
+  ],
+  "maximumMagzpRange": 0.25,
+  "membership": [
+    {
+      "bright": {
+        "air": 1.943,
+        "illumination": 0.785989,
+        "jd": 2461196.9185417,
+        "moon": 30.977001713412122,
+        "night": "20260605",
+        "ref": "20260605418380",
+        "seeing": 2.18575,
+        "separation": 39.44121085680364,
+        "sun": -25.24866143766957
+      },
+      "darkEarlier": {
+        "air": 1.905,
+        "illumination": 0.701707,
+        "jd": 2461185.9391204,
+        "moon": -15.62476460394281,
+        "night": "20260525",
+        "ref": "20260525438958",
+        "seeing": 2.14167,
+        "separation": 93.61489712458118,
+        "sun": -22.46612152883965
+      },
+      "darkLater": {
+        "air": 1.888,
+        "illumination": 0.000968,
+        "jd": 2461206.8759491,
+        "moon": -28.053367029276234,
+        "night": "20260615",
+        "ref": "20260615375810",
+        "seeing": 2.09013,
+        "separation": 174.98809186625397,
+        "sun": -30.675034220303214
+      },
+      "score": 1.6284626423036275,
+      "spans": [
+        0.05500000000000016,
+        0.09562000000000026,
+        20.93682869989425
+      ],
+      "year": "2026"
+    }
+  ],
+  "metadataRows": 525,
+  "pins": {
+    "esclusioni-buie-2019.json": "956467fbbe1a1ac94c7bb020037b52c66c4c3d1e3a5883a2903df2651570329f",
+    "esclusioni-lunari-2019.json": "8cc07cef9ed8a4844d37f47549f3ca17523c31e792b939ad69dbf0c7f8dd3ce6",
+    "recente.csv": "af02a22e9c72a745a5878af9e8c466f7fb6959ce8a31a0dfe65a691f0adc1e78",
+    "storico.csv": "d45bb3257b8a0bfe9319b5735e19a34db540936f62a2a4f2a2873d91d4e4d73f"
+  },
+  "publicRowsAfterExclusions": 430,
+  "schema": "BKL046_M20_BRACKETED_TRIPLET_PLAN_V1"
+}

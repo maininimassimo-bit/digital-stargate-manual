@@ -1,0 +1,73 @@
+{
+  "schema": "BKL046_DRIZZLE_SUPERVISOR_R4_ISOLATED_PROTOCOL_V1",
+  "axes": [
+    "CFA_DITHER_DRIZZLE/3",
+    "VERSION_BACKEND/2"
+  ],
+  "pins": {
+    "binding": {
+      "path": "O:\\BKL046-Drizzle-R4-FD3-v1\\binding.py",
+      "sha256": "b5fc89794259642aedd137ebc9c09285cfc26ac6a423228dd10d6742aa2113a9"
+    },
+    "collector": {
+      "path": "O:\\BKL046-Drizzle-R4-FD3-v1\\collect_binding.py",
+      "sha256": "4ced281ebc10ee4dcec43e42b0d98ae8ed2846c92d10eb3d4fa42db1c2f4603c"
+    },
+    "r4": {
+      "path": "K:\\DigitalStarGate\\pixinsight-coordination-20261114-r1\\coordinator.py",
+      "sha256": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335"
+    },
+    "rendezvous": {
+      "path": "O:\\BKL046-Drizzle-helper-rendezvous-v1\\rendezvous.py",
+      "sha256": "898fc949b77fadb7cd88e5375f0ab8384941b25360fdab259d94ff233a94e745"
+    },
+    "fixture": {
+      "path": "O:\\BKL046-Drizzle-helper-rendezvous-v1\\fixture.cjs",
+      "sha256": "506f29d61e33981436821c4733829030f50650a78dfc0d9e827a5ac10df4c8f8"
+    },
+    "announce": {
+      "path": "O:\\BKL046-Drizzle-helper-rendezvous-v1\\announce.cjs",
+      "sha256": "2e82b820c9a33c05fec21c86d481fbe3ca3b58941ddc0a711ef2896f2c0ad22b"
+    },
+    "reader": {
+      "path": "O:\\BKL046-Drizzle-handoff-layout-v1\\handoff.cjs",
+      "sha256": "e8d75c22fc944471a6489dda6a8c2fca7201d7f5f2293d86afe8244c2ea1eee8"
+    },
+    "supervisore": {
+      "path": "O:\\BKL046-Drizzle-supervisore-consegna-v1\\supervisore.py",
+      "sha256": "6f56c7d74cd294e90956e6d1b8e3f30703064a1fa5b479b74c0570ab83e68ab3"
+    },
+    "nodeReadback": {
+      "path": "rileggi.cjs",
+      "sha256": "077c7b805b5a5a5bb2952e9b67dc37bb279ca83b25d00eb1d4d2b7a0b445834e"
+    },
+    "autorita": {
+      "path": "autorita.py",
+      "sha256": "46148bb00dca9181482d5dab3e7271a12b1e6e364aa7533b14766213354c899f"
+    },
+    "guardian": {
+      "path": "guardian.py",
+      "sha256": "d63721692e70cae499f067437bedd1e5d1ff553a389f16bfc8953032b2176985"
+    },
+    "originalFixture": {
+      "path": "original.cjs",
+      "sha256": "6b7a8d5c5dc37da63e89177dab1993fe0b568adf3b70b458edd322b6deeb9920"
+    },
+    "measure": {
+      "path": "misura.py",
+      "sha256": "2959fb9dad007818d4763c9b16a684451dc9bca7c3f10017f0f365b93bb48eb2"
+    }
+  },
+  "scenarios": [
+    "success",
+    "collision",
+    "changed-before-link",
+    "changed-after-link",
+    "wrong-code",
+    "wrong-external-pid",
+    "expired-before-link"
+  ],
+  "r4Pins": {
+    "coordinator.py": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335"
+  }
+}

@@ -1,0 +1,7 @@
+# BKL-046 · Deposito permanente e rilettura dell'archivio IGAPS
+
+Il deposito verifica che il rapporto post-uscita, il ticket e l'ammissione identifichino la stessa richiesta e prenotazione. Il rapporto conserva i due identificativi letti dal contesto fissato. Il servizio controlla l'impronta del file sorgente e scrive con creazione esclusiva su H fisico e sul volume O della VM ospitato da K, verificando le identità dei due volumi. Rilegge entrambi gli ZIP prima delle ricevute e rilegge ZIP e ricevute prima di restituire l'esito al launcher.
+
+Due repliche nelle directory di prova confermano la rilettura del deposito. La rilettura esplicita ripetuta conserva gli identificativi NTFS e le date di modifica. I controlli negativi respingono prenotazione estranea, rapporto numerico di un'altra richiesta, esito scientifico negativo, impronta errata, collisione sulla copia remota, uso dello stesso volume per entrambe le destinazioni e modifica dopo la ricevuta. Una collisione conserva il file precedente e non produce la coppia di ricevute.
+
+Un controllo aggiuntivo ricostruisce lo ZIP esatto del verificatore post-uscita e deposita quello stesso payload su entrambi i volumi, usando il rapporto con gli identificativi attesi. Richiesta, uscita PixInsight e autorizzazione sono dati del collaudo. Il deposito restituisce una prova di rilettura al launcher. Il rilascio resta responsabilità del coordinatore dopo l'uscita del padre originale. Nessun avvio PixInsight e nessun uso del registro canonico.

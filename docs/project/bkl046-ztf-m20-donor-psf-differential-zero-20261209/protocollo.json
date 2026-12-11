@@ -1,0 +1,23 @@
+{
+  "schema": "BKL046_ZTF_M20_COMPANIONS_WIDTH_DEPENDENT_ZERO_V1",
+  "bothEngine": "e93ee869dc2a82ce963dece1a850992b9d4607c217ad047cd804ad0118786adb",
+  "bothReceipt": "712d5003dff03decd2feae5091857efac38c23e619f628c94d35bc8610cee4d9",
+  "widthReceipt": "78089ef763571d132d35a1994f0149642300e022e990ee3b2404ed2feabbc9f0",
+  "minimumControlStars": 20,
+  "strataArcsec": [
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4.5
+    ],
+    [
+      4.5,
+      6
+    ]
+  ],
+  "method": "Replay the exact two-component analysis, adding a read-only callback at the pinned isolated-donor checkpoint. For each visit and width, take the median isolated-star nominal magnitude minus magnitude at that width, on the same stars. Add this differential intercept to the previously anchored PS1 zero. All width fits for each retained calibrator must be valid; controls are disjoint from both target components. Do not select widths using PS1 or target photometry.",
+  "metrics": "Compare common scalar calibration and width-adjusted scalar calibration on the same stamps and same source pairs. Report the paired pair-level median absolute-error changes for faint magnitude and total magnitude. Within-pair contrast remains unchanged. This test isolates a scalar response on archived stars, not a fully independent absolute calibration."
+}

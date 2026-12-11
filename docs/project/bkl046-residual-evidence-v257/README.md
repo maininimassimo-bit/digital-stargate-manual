@@ -1,0 +1,9 @@
+# LAMOST MRS-N and the frozen WHAM beams
+
+This check applies the existing 0.5-degree circular beam and 90% support threshold to the 29 frozen pointings. The nominal design strip is 40–215 degrees in Galactic longitude and −5 to +5 degrees in latitude. Quadrature at 4096 and 8192 nodes must agree for every beam. The strip reaches the threshold in 16/16 IC 1805 beams and 8/13 IC 1396 beams. Four IC 1396 beams at b≈5.09 degrees have about 39% nominal intersection and one at b≈5.94 degrees has none.
+
+The 3.3-arcsec apertures give an upper bound on directly measured angular support. Even all 4000 apertures of one plate, hypothetically placed without overlap in one beam, give at most 0.3362% coverage. All 60 plate configurations reported for the first three years give an idealized upper bound of 20.17% if every available fiber is assigned to one beam. These are geometric bounds under intentionally generous assumptions. They provide no estimate of actual per-beam coverage, spatial reconstruction error or current campaign completeness. Repeated subexposures at the same coordinates do not expand the footprint.
+
+MRS-N red spectra span 6300–6800 Å and could provide local line-ratio controls if actual fibers, calibration and sample selection are verified. The survey selects fiber positions in part from optical data and can target brighter nebular structures. Interpolation to a beam mean needs its own spatial-validation test. The published pipeline description uses relative-flux spectra and does not establish an absolute red-continuum reference usable for these two fields.
+
+[Survey plan](https://arxiv.org/html/2007.05240) · [Fiber instrument](https://www.lamost.org/public/instrument/spectragraph?locale=en) · [Pipeline and first three observing years](https://doi.org/10.1088/1674-4527/ac7387)

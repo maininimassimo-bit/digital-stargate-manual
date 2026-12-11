@@ -1,0 +1,7 @@
+# DECam S12 — ripetibilità sulle terne complete
+
+Usare le sei pose e le otto zero congelate dal controllo fotometrico precedente. Mantenere i rivelamenti e il metodo di apertura della sua implementazione. In ogni notte e amplificatore ammettere una sorgente solo se i tre abbinamenti univoci chiudono il ciclo. Usare l'intersezione dei campioni per tutte le correzioni e conservare almeno 12 stelle. Riferire il numero di stelle iniziali e quante chiudono il ciclo.
+
+Calcolare il rapporto di trasparenza rispetto alla prima posa con la mediana delle stelle comuni sull'overscan solo. Applicare gli stessi rapporti alle tre correzioni. Per stella misurare la differenza tra massimo e minimo del logaritmo del flusso normalizzato, espressa come frazione tramite expm1. Riferire mediana, P95 e conteggio di miglioramenti/peggioramenti per ciascuna mappa rispetto all'overscan. Ripetere i riepiloghi per flusso mediano di riferimento da 2.000 a 10.000 ADU e oltre 10.000 ADU, se la fascia ha almeno 12 stelle.
+
+Controllare la sensibilità spaziale rimuovendo un blocco di 512 righe alla volta nella posa di riferimento e ricalcolando le scale e le differenze P95. Riferire l'intervallo delle differenze, senza interpretarlo come intervallo di confidenza. Ogni terna condivide condizioni d'acquisizione e le due notti riguardano campi diversi. Il confronto verifica la ripetibilità relativa sul campione comune.

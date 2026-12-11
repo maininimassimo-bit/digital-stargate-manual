@@ -1,0 +1,7 @@
+# Canale XSPD v9 per il padre BKL-046 MARS/ZTF
+
+Il server usa il catalogo PixInsight con impronta fissata, rilegge tramite handle gli export iniziali e controlla che il profilo aggiunga soltanto la curva ZTF r attesa e conservi la QE unitaria. I quattro export di campo devono provenire dallo stesso figlio, rispettare campo, invocazione e fase e restare in custodia NTFS. SPFC consuma ciascuna prova una sola volta prima della consegna della baseline. Gli export M20 richiedono il consenso della propria invocazione.
+
+La replica usa tre pipe Windows su DSG-Shared, un unico figlio, il catalogo installato, la curva archiviata e gli ingressi FITS reali Orion e M20. FilterManager e SPFC producono i file tramite banco di prova. Il caso nominale ha completato quattro export e due baseline con verifica indipendente. Sei varianti hanno esercitato un baseline XSPD iniziale diverso, QE alterata, percorso estraneo, invocazione estranea, export mancante e M20 senza consenso.
+
+Il padre può usare il metodo serve come gestore del canale XSPD e consume_for_spfc per la verifica spettrale. La replica usa un registro isolato. Restano da qualificare il collegamento al terminale effettivo e la produzione dei file da PixInsight dopo le revisioni e l'ammissione R4.

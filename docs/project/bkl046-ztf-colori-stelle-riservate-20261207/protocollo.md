@@ -1,0 +1,3 @@
+# Termine di colore PS1 su stelle riservate
+
+Per ciascun campo usare le stelle comuni a tutte le visite, con identificativo PS1 esatto, stessa magnitudine r del rapporto stellare e incertezza fotometrica g e r tra 0 e 0,05 mag. Su ciascuna visita e profilo, confrontare correzioni apprese su un semipiano e misurate sull'altro: solo offset, offset piu il termine g-r del FITS e regressione robusta g-r con pendenza stimata da coppie di calibratori separati in colore di almeno 0,1 mag. Usare nei tre confronti le stesse sorgenti. Ripetere per ascensione retta e declinazione nei due versi. Il termine FITS segue la definizione ZTF del sistema PS1; le misure sono confronti relativi con PS1. I campioni condivisi fra semipiani e visite non costituiscono repliche indipendenti.

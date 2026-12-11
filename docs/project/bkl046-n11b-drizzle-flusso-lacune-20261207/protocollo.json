@@ -1,0 +1,16 @@
+{
+  "schema": "BKL046_N11B_DRIZZLE_SYNTHETIC_FLUX_GAPS_PROTOCOL_V1",
+  "phaseDriverSha256": "4950cf559d8bd4952983d9cb0aaf651c8e16b0965bf7df6f746217c809e7a90e",
+  "phaseProtocolSha256": "2a192d8a57ae9532f96fa3e5705f5c3290f1f705f5d9b9edafec925cd7c6cb51",
+  "phaseResultSha256": "c181b5ee03d5b7ee33991a0fd09c486e541b383293ae2998dfc2d8effd335bac",
+  "gaussianFwhmArcsec": [0.08,0.15],
+  "detectorSubsamplesPerAxis": 7,
+  "outputSubsamplesPerAxis": 16,
+  "innerRadiusArcsec": 0.10,
+  "referenceRadiusArcsec": 0.25,
+  "missingColumnWidth": 2,
+  "firstFrameStartColumn": 16,
+  "secondFrameSameStartColumn": 16,
+  "secondFrameSeparatedStartColumn": 13,
+  "scope": "A unit circular Gaussian is integrated on each input detector geometry. Use observed and repeated local phases, original DQ, and two controlled missing-column layouts. Compare enclosed fractions to the no-added-gap image and analytic truth. A missing output pixel intersecting the reference aperture disqualifies formal photometry; zero-filled estimates are retained exclusively as a failure diagnostic."
+}

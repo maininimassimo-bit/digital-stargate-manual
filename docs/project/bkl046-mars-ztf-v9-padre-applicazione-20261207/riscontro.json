@@ -1,0 +1,95 @@
+{
+  "host": "DSG-SHARED",
+  "cases": [
+    {
+      "case": "ordinary",
+      "result": {
+        "stage": {
+          "verified": "STAGE_VERIFIED"
+        },
+        "live": 2
+      },
+      "rejected": null,
+      "cause": null,
+      "client": {
+        "first": true,
+        "final": true,
+        "opened": 2,
+        "evidence": "STAGE_VERIFIED",
+        "error": null
+      },
+      "threadsJoined": true,
+      "r4ParentStillAdmitted": true,
+      "distinctBoundPid": true,
+      "applicationExitVerified": true
+    },
+    {
+      "case": "missing",
+      "result": null,
+      "rejected": "ZTF_GROUP_CHANNEL_FAILED:stage",
+      "cause": "ZTF_R4_ORIGINAL_EXITED",
+      "client": {
+        "first": true,
+        "final": true,
+        "opened": 1,
+        "evidence": null,
+        "error": null
+      },
+      "threadsJoined": true,
+      "r4ParentStillAdmitted": true,
+      "distinctBoundPid": true,
+      "applicationExitVerified": true
+    },
+    {
+      "case": "revoked",
+      "result": null,
+      "rejected": "ZTF_GROUP_CHANNEL_FAILED:stage",
+      "cause": "ZTF_R4_RELEASE_PRESENT",
+      "client": {
+        "first": true,
+        "final": false,
+        "opened": 2,
+        "evidence": null,
+        "error": "FIXTURE_PIPE_CLOSED"
+      },
+      "threadsJoined": true,
+      "r4ParentStillAdmitted": false,
+      "distinctBoundPid": true,
+      "applicationExitVerified": true
+    },
+    {
+      "case": "foreign",
+      "result": null,
+      "rejected": "ZTF_GROUP_CHANNEL_FAILED:live",
+      "cause": "ZTF_GROUP_FOREIGN_PROCESS",
+      "client": {
+        "first": false,
+        "final": false,
+        "opened": 1,
+        "evidence": null,
+        "error": null
+      },
+      "threadsJoined": true,
+      "r4ParentStillAdmitted": true,
+      "distinctBoundPid": true,
+      "applicationExitVerified": true
+    },
+    {
+      "case": "permitDenied",
+      "applicationStarted": false,
+      "permitDenied": true
+    },
+    {
+      "case": "wrongParent",
+      "applicationStarted": false,
+      "foreignParentRefused": true
+    }
+  ],
+  "preLaunchCancellation": true,
+  "realWindowsPipes": true,
+  "actualProcessHandles": true,
+  "isolatedRegistry": true,
+  "canonicalRegistryWritten": false,
+  "pixInsightStarted": false,
+  "admissionRequested": false
+}

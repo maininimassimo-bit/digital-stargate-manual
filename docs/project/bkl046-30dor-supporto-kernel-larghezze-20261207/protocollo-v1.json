@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_30DOR_BANDWIDTH_PROXY_SUPPORT_PROTOCOL_V1",
+  "cohort": "All six previously frozen centers and both aperture radii. Use only discovery/reserved WFC3 pairs for which the published Gaussian stellar-core report has accepted widths in both images. Keep both DeMCELS tiles, and evaluate support with and without the two WFPC2 exposures.",
+  "widths": "For each eligible image, summarize all already accepted stellar-core widths separately as the median and 90th percentile. In each scenario use a target equal to the largest such width across eligible WFC3 images and N662 tiles. Apply the Gaussian differential width in quadrature. For WFPC2 use the zero-input-width limit because comparable measurements are absent.",
+  "qualification": "These are geometry and support stress scenarios. In DeMCELS, N662 widths are proxies for the continuum-subtracted tiles. The WFPC2 unresolved-width approximation is a scenario. Do not treat either as physical PSF matching.",
+  "controls": "Use the existing Gaussian mass threshold, common support threshold, Gaia veto, annular geometry and unsmoothed control and reproduce the full existing common-support report exactly. Record contrast only at qualified support, together with the original unsmoothed contrast on the very same samples.",
+  "publication": "Keep raw pixels private, publish the aggregate support and measured contrast evidence. No native execution, PSF qualification or scientific closure."
+}

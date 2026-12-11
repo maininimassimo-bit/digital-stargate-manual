@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_ZTF_DIFFUSE_BACKGROUND_CONSTANT_ABLATION_V1",
+  "comparisonEngine": "f703eab1c55d4da6122827c3b9a9b99c068008836848604d95f8706aef812fe7",
+  "comparisonReceipt": "9b5a422d3ae7b54d1878235aeb82da0032f3a1ae395396bdce2dd37ac268610d",
+  "m20JointEngine": "6d96ba570060b27439f4fe5df7d8a516c8306516f763de5fc336d789eb824483",
+  "definition": "Use the same masked common-sky cells and six visit pairs per field. For each of four held sectors, fit one offset per visit (sum zero) to the mean pairwise differences on the three training sectors. Fit in normalized DN. Compare observed held P90 against uncorrected, joint affine OLS, and published Huber arms by exact frozen matrices.",
+  "injections": "Use both frozen profiles independently at 1 and 2 normalized DN in each single visit. Recompute the same joint constant using training sectors. Measure signed aperture response relative to before model subtraction, with same per-visit retention and transfer limits. Verify the sum-zero invariant. No claims about real source response or absolute calibration."
+}

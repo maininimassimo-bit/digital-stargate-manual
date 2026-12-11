@@ -1,0 +1,23 @@
+{
+  "schema": "BKL046_M8_MUSE_GAIA_COMMON_TRANSLATION_PROTOCOL_V1",
+  "parentCodeSha256": "d6b87c29fbfb6be1b383e5c4d87cd608125a01c2d909f7ce635dcb8d0cd8fc65",
+  "parentPolicySha256": "847ef88ec90baba53724aa58a87d3cca9948bf5c8a3f1a110b091c4a7e7dc420",
+  "parentResultSha256": "180dd7669503bda4dfa84a8a9bc8488e57942521636cdbb310f108f63adce9ca",
+  "gridBoundsEastNorthArcsec": [
+    -2,
+    2
+  ],
+  "gridStepArcsec": 0.25,
+  "searchCoreRadiusArcsec": 0.55,
+  "searchAnnulusArcsec": [
+    1.0,
+    1.6
+  ],
+  "searchMinAnnulusFraction": 0.85,
+  "minTrainingAnchors": 2,
+  "minTrainingWorstScore": 5,
+  "heldCentroidToleranceArcsec": 0.35,
+  "maxFoldTranslationSpreadArcsec": 0.5,
+  "design": "In each pointing, hold out one Gaia source ID. Fit one common offset from the median pooled-continuum core contrast over all other source IDs with support at nominal coordinates. Reject candidate offsets without support on all training IDs. Require the weakest training core contrast to be at least five; ties choose the shorter offset. Test the shifted position only on the held source, with the original independent core profile criteria and an added centroid tolerance.",
+  "analysis": "Offset search on the same Gaia candidates is exploratory, triggered by the frozen center-bound failures. No changes to initial profile thresholds. Pointing-level translation is supported only if all held cases pass with shifts consistent within 0.5 arcsec and at least three IDs support the evaluation. This does not identify a WCS correction for other data."
+}

@@ -1,0 +1,9 @@
+# BKL-046 · Integrazione sul pixel con centri ZTF previsti
+
+Nelle quattro visite M20 si confrontano quattro posizionamenti della previsione PS1: centro ZTF misurato come controllo, sola WCS, correzione mediana e piano spaziale. I due modelli di correzione sono stimati negli altri tre quadranti, come la larghezza del kernel. La posizione ZTF osservata della stella di verifica serve alle aperture di valutazione e al residuo astrometrico. Ogni confronto usa 73–76 stelle e lo stesso supporto per tutti gli otto metodi.
+
+Il residuo astrometrico radiale mediano è 0,208–0,322″ con sola WCS, 0,075–0,085″ con correzione mediana e 0,048–0,081″ con il piano. Il piano migliora rispetto alla mediana in tre visite su quattro. Con correzione mediana, l'errore fotometrico assoluto mediano a 2″ scende da 1,82–5,89 a 1,19–4,40 punti percentuali con l'integrazione sul pixel. La riduzione si osserva in tutte e quattro le visite anche con la sola WCS o con il piano. A 3″ la visita 20180708267083 conserva circa 5,1–5,3 punti di errore con ciascuna soluzione.
+
+Il metodo usa gli stessi campi precedenti, una PSF gaussiana per il kernel e una risposta uniforme del pixel. Un errore astrometrico minore non comporta necessariamente un residuo mediano minore nella frazione di flusso. Restano aperti il trasferimento al diffuso, PSF_PIXEL e FILTER_COLOR.
+
+Riproduzione su DSG-Shared con `misura.py O:\ O:\BKL046-ZTF-M20-PS1-PSF-Astrometria-Riservata-20261207 <riscontro-nuovo.json>`. I due avvii hanno prodotto lo stesso SHA-256 9a7af2baa9c3ca8f3bf70b58018846b8e3050a3cbcdc02c38062b8de1db5fa23. Nessuna prova PixInsight.

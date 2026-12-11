@@ -1,0 +1,7 @@
+# BKL‑046 · Puntamento WiFeS per la replica spettrale di N11B
+
+L'incrocio degli 83 puntamenti pubblicati con il centro scientifico ACS e gli 87 centri del reticolo trova un candidato a RA 74,1983°, Dec −66,4058°. Il centro WiFeS dista 3,781″ dal centro scientifico. Nel rettangolo nominale 38″ × 25″, il disco inscritto di raggio 12,5″ contiene i centri di 77 delle 88 posizioni, comprese 28 aperture circolari intere da 5″. L'apertura scientifica da 5″ è compresa per qualsiasi angolo nominale del rettangolo. La copertura dell'anello di fondo e quella delle maschere del cubo restano da misurare. [Lah et al., appendice, tabelle 2–3](https://arxiv.org/html/2403.02013#Sx3)
+
+La pubblicazione fornisce misure integrate sul puntamento. Il confronto BKL‑046 richiede il cubo con spaxel, WCS, varianza, copertura utile e soluzione spettrale. Una richiesta al servizio Data Central con raggio 30″ è scaduta senza risposta. La sezione sulla disponibilità dei dati indica il primo autore come canale per ottenere gli spettri ridotti. Il cubo resta da acquisire. [Disponibilità dei dati](https://arxiv.org/html/2403.02013#Sx2) · [Data Central Archives](https://archives.datacentral.org.au/)
+
+Il verificatore rilegge l'HTML pubblico per impronta e richiama il verificatore HLA fissato del reticolo N11B. Il riscontro è geometrico e lascia aperta la replica scientifica. [Reticolo N11B](https://github.com/maininimassimo-bit/digital-stargate-manual/tree/fd0f38329d151b6caef6ffb0df2a5af340c23575/docs/project/bkl046-n11b-ricerca-visite-f660n-20261209)

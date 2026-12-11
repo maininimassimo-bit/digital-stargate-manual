@@ -1,0 +1,7 @@
+# Orion BKL-046 nel piano PJSR v9
+
+Il bridge collega il trattamento Orion al contratto del piano v9. Conserva l'identità della richiesta PJSR e usa i campi previsti dal protocollo del supervisore sulla pipe. Il risultato del supervisore dev'essere quello prodotto durante la stessa chiamata. Il passo di attestazione consuma una sola volta quel risultato e rifiuta pin diversi per l'immagine SPFC o per il modello MGC.
+
+La replica usa il codice esatto di ordinamento del piano v9. Gaia, SPFC e MGC forniscono esiti simulati al piano. I quattro oggetti finestra e il salvataggio PJSR sono simulati. La pipe Windows, il controllo del PID lato server, il file XISF e i relativi handle sono reali su DSG-Shared. Nel caso ordinario il piano accetta tutti e tre i pin Orion e raggiunge la chiamata alla custodia prima della pubblicazione; il collaudo si arresta in quel punto.
+
+Il test esercita sette rifiuti del bridge, inclusi richiesta diversa, ammissione assente, ticket o ricevuta copiati e riuso. I sei casi negativi della replica interrompono la catena prima del passaggio alla custodia. Il test non chiede l'ammissione R4 né esegue PixInsight. Restano da integrare il controllo live R4, gli hook degli altri stadi e la diagnostica M20 nel launcher finale, da sottoporre a revisione indipendente.

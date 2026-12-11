@@ -1,0 +1,7 @@
+# BKL-046 v571 — Provenienza della riga Gaia incorporata
+
+Le copie archiviate su H e K contengono lo stesso rapporto e la stessa riga. La query TAP originale interroga le tabelle Gaia DR3 `hipparcos2_best_neighbour` e `gaia_source`. La risposta ESA è risultata identica byte per byte a quella registrata e tutti i 13 campi coincidono. Il rapporto conserva l'associazione come candidata. [Tabella delle associazioni Hipparcos](https://gea.esac.esa.int/archive/documentation/GDR3/Gaia_archive/chap_datamodel/sec_dm_cross-matches/ssec_dm_hipparcos2_best_neighbour.html) · [Tabella Gaia DR3](https://gea.esac.esa.int/archive/documentation/GDR3/Gaia_archive/chap_datamodel/sec_dm_main_source_catalogue/ssec_dm_gaia_source.html)
+
+Le istruzioni Gaia DR3 indicano i crediti per ESA, Gaia e DPAC e i riferimenti di missione e release. Il team dell'archivio ESA indica CC BY-NC 3.0 IGO per i dati Gaia e rinvia alle condizioni d'uso ESDC. La verifica associa queste fonti all'oggetto esatto. La finalità, i destinatari e le condizioni applicabili alla capsula mista restano parte della decisione di consegna. [Crediti e citazioni DR3](https://gea.esac.esa.int/archive/documentation/GDR3/Miscellaneous/sec_credit_and_citation_instructions/) · [Licenza secondo il team dell'archivio ESA](https://arxiv.org/html/2612.02808v1#S7.SS1)
+
+Il fascicolo conserva il codice, le impronte e i conteggi. La riga, la query con l'identificativo specifico e i byte della risposta restano negli archivi già custoditi.

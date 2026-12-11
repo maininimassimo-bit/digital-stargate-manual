@@ -1,0 +1,11 @@
+{
+  "schema": "BKL046_ZTF_M20_HELD_ASTROMETRY_PROTOCOL_V1",
+  "historicalDriverSha256": "66856ab68eb06184c016eaaa474e6ff4365391315fc7a952d274e15e279687ce",
+  "historicalReportSha256": "53fcfc3a368b7e4896f17a7cd6a27ba4c15ff2c151016a92dc8577d14a886a25",
+  "widthFactors": [0.9, 1.0, 1.1],
+  "gridShiftPixels": [-0.6, -0.5, -0.4, -0.3, -0.2, -0.1, 0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6],
+  "reference": "Find the lowest residual, positive-flux shifted PSF template on the fixed 9x9 stamp. Retain the original 90 percent PSF-mass floor. Flag solutions on the edge of the search grid, without using them as astrometric references.",
+  "validation": "Fit a constant offset from the same spatial training halves as the width experiment. Evaluate on the opposing half. Use models with width 0.90, 1.00 and 1.10 on the same stars for sensitivity, not as independent measurements.",
+  "endpoints": ["held radial shift in native pixels with original WCS", "held residual after median offset trained on the opposite half", "count at or above 0.5 pixels", "shift change due to width choice"],
+  "scope": "Model-relative isolated-star centroids in the frozen 2019 M20 exposures. Does not determine companion centroid errors in crowded scenes or qualify a native PixInsight operation."
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "BKL046_R18_ARCHIVE_COMMIT_REPLICA_V1",
+  "results": {
+    "normal": {
+      "markerVisible": true,
+      "authorizedByCustody": true,
+      "memberWriteAndDeleteBlockedAtCommit": true,
+      "isolatedReceiptBindsExactProof": true,
+      "directoryVisible": true
+    },
+    "replace_stage": {
+      "markerVisible": false,
+      "authorizedByCustody": false,
+      "error": "ARCHIVE_PUBLICATION_MEMBER_IDENTITY",
+      "directoryVisible": true
+    },
+    "interrupted_after_rename": {
+      "markerVisible": false,
+      "authorizedByCustody": false,
+      "error": "INTERRUPTED_AFTER_RENAME",
+      "directoryVisible": true
+    },
+    "interrupted_before_commit": {
+      "markerVisible": false,
+      "authorizedByCustody": false,
+      "error": "INTERRUPTED_BEFORE_COMMIT",
+      "directoryVisible": true
+    },
+    "lost_after_commit": {
+      "markerVisible": true,
+      "authorizedByCustody": false,
+      "memberWriteAndDeleteBlockedAtCommit": true,
+      "error": "INTERRUPTED_AFTER_COMMIT",
+      "directoryVisible": true
+    },
+    "forged_marker": {
+      "markerVisible": true,
+      "authorizedByCustody": false,
+      "memberWriteAndDeleteBlockedAtCommit": true,
+      "error": "ARCHIVE_RELEASE_COMMIT_BINDING",
+      "directoryVisible": true
+    },
+    "marker_removed": {
+      "markerVisible": false,
+      "authorizedByCustody": false,
+      "memberWriteAndDeleteBlockedAtCommit": true,
+      "error": "ARCHIVE_RELEASE_MEMBER_SET",
+      "directoryVisible": true
+    }
+  },
+  "canonicalRegistryAccesses": 0,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false
+}

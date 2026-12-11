@@ -1,0 +1,7 @@
+# DECam S12. Trasferimento del bias su dark indipendenti
+
+Fissare dal catalogo pubblico i tre dark più vicini alla rampa precedente e i tre più vicini alla rampa successiva, rispettivamente prima delle 01:14 e dopo le 04:34 UTC. Usare esposizioni DECam raw S12 da 300 s, filtro Y, programma 2014A-0415 e la stessa notte osservativa di v456. Escludere pose con geometria, guadagno, binning, FPA o firmware diversi dal riferimento.
+
+Applicare la stessa sottrazione di overscan per riga e le stesse mediane su blocchi centrali da 16 px di v456. Centrare ogni immagine sulla mediana del supporto comune. Per ciascuna direzione stimare la struttura con la mediana dei tre dark della sequenza di origine. Predire i singoli dark dell’altra sequenza invariando la struttura, aggiungendo la variazione del bias ricavata dagli otto zero indipendenti di v456 oppure sottraendola come controllo del segno. Nessun parametro è stimato sui dark di verifica oltre alla centratura per esposizione.
+
+Riportare i P95 per esposizione e amplificatore, in ADU, insieme al confronto del segno, alla variazione fra mappe di bias e alla separazione temporale. Accettare una direzione come coerente con beneficio solo se il P95 della correzione a segno fisico è inferiore a entrambi i controlli in tutte e tre le esposizioni per entrambi gli amplificatori. I dark con filtro Y sondano il trasferimento della struttura al variare delle condizioni. Nessuna inferenza sulla correzione delle pose di cielo o sulla validazione nativa.

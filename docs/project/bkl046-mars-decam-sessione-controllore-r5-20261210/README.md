@@ -1,0 +1,5 @@
+# BKL-046 — Sessione del launcher con il controllore SCM
+
+Prima di preparare il ponte, l'ingresso verifica l'attestazione del titolare, la catena firmata, la validità dell'iscrizione, l'identità Windows del launcher e le impronte delle installazioni. Il ponte e il controllore si legano alla stessa iscrizione e allo stesso processo. Il percorso nativo viene chiamato una sola volta e soltanto dopo il collegamento al controllore. Una mancata chiusura del ponte rende incerto l'esito della sessione.
+
+Sul launcher effettivo è stata verificata l'identità del processo Node. Il controllo live sulla PR #659 ha fermato l'ingresso prima del ponte perché manca l'attestazione. Il collaudo ha simulato il controllore e il percorso nativo. Resta da qualificare l'avvio del controllore tramite il contesto amministrativo autorizzato e l'intero percorso in Sessione 0. I due runtime di produzione risultano assenti e i servizi sono fermi. Nessuna ammissione canonica e nessun avvio PixInsight.

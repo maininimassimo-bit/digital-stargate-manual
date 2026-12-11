@@ -1,0 +1,147 @@
+{
+  "cases": {
+    "altered-permit": {
+      "dataOnlyDiagnosticClassification": "ABORT",
+      "diagnosticIO": "NOT_STARTED",
+      "error": "CAL_API_EFFECTS_PERMIT_PIN",
+      "explicitFileActions": {
+        "cancel.json": {
+          "exists": 2
+        },
+        "native-effects-permit.bin": {
+          "close": 1,
+          "exists": 1,
+          "open": 1,
+          "read": 1
+        }
+      },
+      "ordinaryTerminalObserved": false,
+      "receiptState": null,
+      "writeAttempts": 0
+    },
+    "cancelled-after-close": {
+      "dataOnlyDiagnosticClassification": "ABORT",
+      "diagnosticIO": "COMPLETED",
+      "error": "CAL_API_ENTRY_CANCELLED",
+      "explicitFileActions": {
+        "cancel.json": {
+          "exists": 55
+        },
+        "native-effects-permit.bin": {
+          "close": 1,
+          "exists": 1,
+          "open": 1,
+          "read": 1
+        },
+        "probe-receipt.json": {
+          "close": 1,
+          "exists": 1,
+          "open": 1,
+          "read": 1,
+          "write": 1
+        }
+      },
+      "ordinaryTerminalObserved": false,
+      "receiptState": "PROBE_PASSED",
+      "writeAttempts": 1
+    },
+    "cancelled-after-write": {
+      "dataOnlyDiagnosticClassification": "HOLD",
+      "diagnosticIO": "UNCERTAIN",
+      "error": "CAL_API_RECEIPT_OWNED_IO_FAILURE",
+      "explicitFileActions": {
+        "cancel.json": {
+          "exists": 53
+        },
+        "native-effects-permit.bin": {
+          "close": 1,
+          "exists": 1,
+          "open": 1,
+          "read": 1
+        },
+        "probe-receipt.json": {
+          "exists": 1,
+          "write": 1
+        }
+      },
+      "ordinaryTerminalObserved": false,
+      "receiptState": "PROBE_PASSED",
+      "writeAttempts": 1
+    },
+    "cancelled-before-permit": {
+      "dataOnlyDiagnosticClassification": "ABORT",
+      "diagnosticIO": "NOT_STARTED",
+      "error": "CAL_API_EFFECTS_PERMIT_EXPIRED_OR_CANCELLED",
+      "explicitFileActions": {
+        "cancel.json": {
+          "exists": 1
+        }
+      },
+      "ordinaryTerminalObserved": false,
+      "receiptState": null,
+      "writeAttempts": 0
+    },
+    "missing-permit": {
+      "dataOnlyDiagnosticClassification": "ABORT",
+      "diagnosticIO": "NOT_STARTED",
+      "error": "CAL_API_EFFECTS_PERMIT_EXPIRED_OR_CANCELLED",
+      "explicitFileActions": {
+        "cancel.json": {
+          "exists": 80
+        },
+        "native-effects-permit.bin": {
+          "exists": 80
+        }
+      },
+      "ordinaryTerminalObserved": false,
+      "receiptState": null,
+      "writeAttempts": 0
+    },
+    "normal": {
+      "dataOnlyDiagnosticClassification": null,
+      "diagnosticIO": null,
+      "error": null,
+      "explicitFileActions": {
+        "cancel.json": {
+          "exists": 56
+        },
+        "native-effects-permit.bin": {
+          "close": 1,
+          "exists": 1,
+          "open": 1,
+          "read": 1
+        },
+        "probe-receipt.json": {
+          "close": 1,
+          "exists": 1,
+          "open": 1,
+          "read": 1,
+          "write": 1
+        }
+      },
+      "ordinaryTerminalObserved": true,
+      "receiptState": "PROBE_PASSED",
+      "writeAttempts": 1
+    }
+  },
+  "decoderPins": {
+    "probe_native_diagnostic.py": "fe510919137660b94a4a8fd7fad20959f4c203f5ce8a34972f420d0644c6bdff",
+    "probe_receipt.py": "d1ddbc4a3afeeaa978536e5fd4712aca368de2ddc9eaeb3d07bdc058eef06e0b"
+  },
+  "filesystemModel": true,
+  "generatedEntrySha256": "0c59ca5fb46b8bd376c77725cd42fe75870e7662d0e7fcd155bd88643e8a3936",
+  "nativeAdmissionRequested": false,
+  "nativePjsrRuntimeTested": false,
+  "pixInsightStarted": false,
+  "schema": "BKL046_R17_EXACT_PROBE_IO_MODEL_V1",
+  "scientificClosures": 0,
+  "sourcePins": {
+    "00-native_dark_statistics.js": "0603e624bac28deb5b597bda01ebb5d37d2ccb001d575dc4dec4dfc62a433357",
+    "01-native_calibration_uint16_frame.jsh": "d1d6a8e4560f3e62dca48621014ed8df58c3c411c3dd50f291d0dcabf4ee84a6",
+    "02-native_calibration_pair_statistics.jsh": "d621849911d073b2872d3e80a8f5febce2e916b9296a7f43350f769d7a89ee97",
+    "03-native_calibration_pair_adapter.jsh": "1bf00a42b7de8bcdc73870356c019b492ab0d27dfa0357676642ce5af4be4c6f",
+    "04-native_calibration_pair_compatibility_probe.jsh": "82709c3a1ba9fe5a372f4d43e172442fcd6cb4d5133ffadaa88b4911d5567259",
+    "05-native_probe_owner.jsh": "199374ef5d467ea81ea5986873da289dd8fbdf79fbb81ad375b2e6b7f039af16",
+    "probe_entry.py": "a36e6b46ca19f3dae018052b39f9a5b3e108905d8e1537623077dd0e6c6ec1e8"
+  }
+}

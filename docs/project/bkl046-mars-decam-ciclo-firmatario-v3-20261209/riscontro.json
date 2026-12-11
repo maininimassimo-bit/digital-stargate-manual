@@ -1,0 +1,101 @@
+{
+  "cases": [
+    {
+      "mode": "valid",
+      "consumed": 1,
+      "signCount": 2,
+      "exitCode": 0,
+      "writeDenied": true,
+      "fragmentWriteDenied": true,
+      "ordinarySettingsHeld": true,
+      "wireAcknowledgements": 11,
+      "actualStageReceipts": 3,
+      "observedDelaysSeconds": {
+        "profile": 5.359,
+        "SPFC": 5.344,
+        "MGC": 5.343
+      },
+      "terminalReceipt": {
+        "bindingSha256": "6ca82b0eadb547269d1cbc28e33f358408bef512426dc6e1cd7312c53307aebf",
+        "descriptorSha256": "44295affa83d40494c39610e7f807b8473bd4cce20658d47eb9d34fb2deee63a",
+        "nonce": "6045e9429e6133e75af1536d27bd0e9f",
+        "operation": "BKL046_MARS_DECAM_ORION_DIFFERENTIAL_001",
+        "outcome": "MODEL_READ_BACK",
+        "request": "r4-integration-0474d450-e185-4c8b-abc8-bbdf9e42071d",
+        "reservation": "0474d450-e185-4c8b-abc8-bbdf9e42071d",
+        "schema": "BKL046_DECAM_DIFFERENTIAL_TERMINAL_V1",
+        "session": 2,
+        "slot": 221,
+        "stages": [
+          {
+            "arm": "original",
+            "frameSha256": "13b3031ea58fe33d1cb823f260fa3b7e301c91dca86e17ee8c37454d29de8095",
+            "outcome": "MODEL_READ_BACK",
+            "replySha256": "35dc471f798584373a3575327db6f4e69403d3ac12e30ff87dfeaf2b469871a7",
+            "requestSha256": "5007ec762b88f802d4813c43f71d456ef1f0ba74879cde840d1ed6a0eef91a13",
+            "sequence": 1
+          },
+          {
+            "arm": "gradientOnly",
+            "frameSha256": "ff1a610bd43d148191a1e549d85567e93ece4f5083004ff2c6ddd985c149b512",
+            "outcome": "MODEL_READ_BACK",
+            "replySha256": "bb01ee915be84cbb75c840ea0c1671e85a22d551b67e2a51bebcd331d30d149d",
+            "requestSha256": "0b0cf82339d8b58a4262ad7d5ade9368438551236ad843de89c9ee1558724f6d",
+            "sequence": 2
+          },
+          {
+            "arm": "gradientAndSources",
+            "frameSha256": "8d37fb7d1110c33c9ed7b3883f0fcdb6d88a00152a42a885c6b26cc5ac409ca6",
+            "outcome": "MODEL_READ_BACK",
+            "replySha256": "b96ef54f4cadad62ade7496338a70304c6528ca8581af571df2fe6f2b2f62b97",
+            "requestSha256": "a01960048c91f1ddbe7147c4c232c6eea4885b5f0ef3650295dac42068a90d8c",
+            "sequence": 3
+          }
+        ]
+      },
+      "witnessPid": 2136,
+      "closePosted": true,
+      "terminalSha256": "82afbdd3b91b05427b47ce87a45fd3e65089c107d5814a3e127c2c18256f9ade",
+      "frameSha256": "97c99f44f8672c6655defae447c24e6e091df7072e1f7c8709ea4daeed979638",
+      "windowsParentBound": true,
+      "independentOriginalExit": true,
+      "closeAfterStartPermitExpired": true,
+      "replicaReleased": true,
+      "replicaRecordSha256": {
+        "acquired": "2ba22b1f9db960a23e087dbff9fa1b10042d47d90c9d399687b3badd46df2540",
+        "original": "12c0500e36b4b9d911d9e70f9865c95a387a7d35c1357a7a17bd34d21b4f3a93",
+        "released": "a8b423d95e2814d6c89d9251b91fde44b39909fcd2907effae9fc9520c3c98a9"
+      }
+    },
+    {
+      "mode": "wrongFrame",
+      "consumed": 1,
+      "signCount": 1,
+      "refusal": "MARS_AUTH_ACTION_PACKET_SCOPE",
+      "closePosted": false,
+      "windowsParentBound": true,
+      "replicaReleased": false,
+      "originalReservationPreserved": true
+    },
+    {
+      "mode": "wrongExit",
+      "consumed": 1,
+      "signCount": 2,
+      "refusal": "MARS_AUTH_RELEASE_EXIT",
+      "closePosted": true,
+      "windowsParentBound": true,
+      "replicaReleased": false,
+      "originalReservationPreserved": true
+    }
+  ],
+  "independentNodePeerSamples": true,
+  "originalPythonGuard": true,
+  "installedCoordinatorInReplica": true,
+  "ephemeralEd25519Signatures": true,
+  "actualDpapiCurrentUser": true,
+  "actualParentStageReceipts": true,
+  "producerScientificPixelsSimulated": true,
+  "canonicalAdmissionRequested": false,
+  "canonicalCurrentUnchanged": true,
+  "pixInsightStarted": false
+}

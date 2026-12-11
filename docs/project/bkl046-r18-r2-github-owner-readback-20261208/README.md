@@ -1,0 +1,7 @@
+# Cooperazione R18 R2 · Lettura diretta dell'attestazione GitHub
+
+Il lettore usa l'API REST pubblica di GitHub da DSG-Shared, su HTTPS con verifica del certificato. La destinazione è fissata al repository Digital StarGate e il riferimento alla PR #659 viene controllato nella risposta. Il lettore verifica ID del commento, account Owner mediante identificativo numerico, associazione, URL, tempi e testo esatto, compresa l'impronta della policy. Il confronto delle revisioni rileva una modifica fra due letture. Nessun token o header Authorization è necessario per questa lettura pubblica. [API GitHub](https://docs.github.com/en/rest/issues/comments)
+
+In due letture reali il commento 7456650595 è risultato scritto dall'Owner per MARS v12 ed è stato respinto per il perimetro R18 R2. Il caso positivo del nuovo perimetro usa una risposta di replica. Il banco ha inoltre respinto una PR diversa, un altro repository, un account diverso con lo stesso login, un ruolo diverso, un timestamp non valido, un commento modificato e una policy con impronta difforme. Non sono stati pubblicati commenti. [Riscontro](riscontro.json) · [Attestazione storica](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/659#issuecomment-7456650595)
+
+La policy operativa resta in attesa dell'attestazione specifica. Il collaudo ha usato il Node del firmatario nella sessione corrente. Restano da qualificare la connettività del token del servizio in Sessione 0 e l'integrazione con l'emissione idempotente. Nessun servizio installato è stato avviato.

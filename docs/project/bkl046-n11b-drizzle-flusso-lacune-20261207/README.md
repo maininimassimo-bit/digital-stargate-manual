@@ -1,0 +1,7 @@
+# BKL-046 · Fotometria sintetica nelle lacune del drizzle N11B
+
+Due sorgenti gaussiane di flusso unitario, FWHM 0,08 e 0,15 arcsec, sono integrate sui pixel nativi delle griglie ACS. Si usa la geometria osservata o a fase ripetuta, con DQ originario, due colonne mancanti coincidenti oppure due colonne mancanti separate. La frazione entro 0,10 arcsec è normalizzata a 0,25 arcsec. Se un pixel scoperto interseca l’apertura di riferimento, la misura è respinta. Il valore ottenuto riempiendo a zero compare solo come diagnostica di errore.
+
+Con fasi osservate e pixfrac 0,7, l’apertura è completa in 75 configurazioni su 96 con DQ originario, in 0 con colonne coincidenti e in 75 con colonne separate. A copertura completa, per la sorgente più stretta le colonne separate cambiano la frazione rispetto al DQ originario fra −1,38 e +0,89 punti percentuali. L’errore mediano rispetto alla gaussiana analitica è 4,30 punti con colonne separate e 4,49 con DQ originario. La simulazione non misura il flusso delle sorgenti reali e lascia aperti CFA_DITHER_DRIZZLE/2 e CFA_DITHER_DRIZZLE/3.
+
+Eseguire `verifica.py` con radice dei precedenti pacchetti, runtime Astropy/NumPy, runtime drizzle, radice dell’archivio ACS, `protocollo.json` e nuova directory di uscita. Gli ingressi includono il fascicolo del commit `96d4a4749caf92f3702e05b773b818c1aa74d250`. Le repliche hanno prodotto rapporti e dettagli compressi identici.

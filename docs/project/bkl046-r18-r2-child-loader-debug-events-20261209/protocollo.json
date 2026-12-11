@@ -1,0 +1,7 @@
+{
+  "schema": "BKL046_R18_RESTRICTED_STARTUP_DEBUG_EVENTS_V1",
+  "loaderSource": "8153d40645d6db6320472bc1691ff875a2c50a6a34509578756f30a56594cfe9",
+  "loaderReceipt": "1523fe3d2b470b01211855248e3faa98533b8d038b71011b2add9cbc186d5693",
+  "method": "Run only self-created cmd/Python inert fixtures, with and without DEBUG_ONLY_THIS_PROCESS, under privileges-disabled control and frozen full restricted token. Verify child SID list before resume. Read debug notifications CREATE_PROCESS, LOAD_DLL, EXCEPTION, EXIT_PROCESS. Record file basename and scope for module handles only, omit pointers, PIDs and arbitrary child output. Continue the initial debugger breakpoint, forward other exceptions unchanged. Compare observed exits with no debugger and keep debugger effect explicit.",
+  "scope": "No kernel tracing, trusted worker, inherited secret handles, external process attachment, SCM, configuration change or native application execution. A module-load notification confirms loader mapping only, not entrypoint execution or the exact cause of a subsequent failure."
+}

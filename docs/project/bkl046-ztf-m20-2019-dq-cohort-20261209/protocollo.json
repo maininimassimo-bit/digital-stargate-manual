@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_ZTF_M20_2019_DQ_COHORT_V1",
+  "archiveLoaderSha256": "432b96e7d002421a610a28e451315ba99159245b041361bc916cbde60462f447",
+  "metadataSha256": "58947fe8fda9a8fbb84b712690b6e3e9b8e8c495004948003e3aba476001105b",
+  "replayEngineSha256": "41d8dd27e8e478488d5ab88168cc5958173946cdd0551d0e6446fb2ddbe8919f",
+  "cohort": "All ten already archived 2019 M20 CCD08 Q1 visits, disjoint in date from the previous 2018 cohort. Enumerate every four-visit combination. Keep the 64 pixel detector-aligned grid, cell coverage at least 80% with the same DQ-zero pixels in the four visits, 128 total cells and at least 24 in every sector.",
+  "selection": "Use only footprint and DQ to rank. Prefer eligible combinations, then larger count of qualifying cells, then lexicographic on chronological visit IDs. Freeze selection before measuring intensity-dependent endpoints. For the selected combination verify the finite-pixel constraint does not change eligible cells. If no eligible combination, preserve the complete selection ledger and refuse model fit.",
+  "pairing": "Adjacent chronological pairs in the selected cohort, same empirical residual replay and parameters frozen for Cygnus and independently reused for Orion."
+}

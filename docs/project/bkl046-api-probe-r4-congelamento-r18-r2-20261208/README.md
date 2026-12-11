@@ -1,0 +1,11 @@
+# Congelamento dei descrittori della composizione R18 R2
+
+Il compositore parte dai due descrittori R18 verificati e dai sette file prodotti dal verificatore delle ricevute comuni. Li collega ai moduli candidati del launcher persistente e al bootstrap Python. Aggiorna i pin del CURRENT, del manifesto, dei due verbali comuni, del custode e dell'adattatore nei descrittori e nei riferimenti Python. Fissa separatamente handoff.cjs. Rigenera il manifesto del bootstrap e assegna nuovi identificativi alle operazioni e alle sessioni. Entrambi i piani scientifici mantengono la stessa impronta.
+
+`congela.py` è il compositore interno. I file del coordinatore passati al compositore devono essere l'esito del verificatore delle ricevute comuni, con chiavi pubbliche e policy attestate per quel perimetro. Il caricatore persistente verifica poi le firme scientifiche legate al descrittore generato. Il compositore non aggiorna percorsi canonici o profili, non produce firme e non richiede ammissioni.
+
+Su DSG-Shared, `node collauda.cjs` prepara i file comuni da firme effimere, congela due repliche indipendenti in cartelle temporanee e verifica che coincidano byte per byte. L'esito comprende 50 file, 30 moduli Python e 78 pin per ciascuno dei due descrittori. Controlla che i pin Python delle cinque fonti comuni coincidano con quelli Node. Con una coppia distinta di firme scientifiche di prova per ogni descrittore carica il rispettivo root, verifica il rifiuto della pubblicazione prima di prepare, il rifiuto di un root duplicato e quello dell'ingresso protetto privo dell'attestazione di produzione. Il banco non crea processi del launcher, non consulta il registro canonico e lascia PixInsight chiuso.
+
+Le due esecuzioni del banco usano nuove chiavi effimere. Le repliche all'interno di ciascuna esecuzione condividono le stesse ricevute, così il confronto verifica la riproducibilità per gli stessi ingressi. I rapporti pubblicati confrontano esiti e conteggi. Nessuna chiave, ricevuta o policy effimera viene archiviata.
+
+Restano l'attestazione delle chiavi e le firme operative del coordinatore comune, il congelamento con quelle ricevute, il collaudo del percorso integrato in replica e ARB e RQ del launcher scientifico completo. Nessuna ammissione canonica o esito scientifico è attestato.

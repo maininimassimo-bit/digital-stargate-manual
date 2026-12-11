@@ -1,0 +1,7 @@
+# Processo padre R4 e applicazione originale BKL-046 MARS/ZTF v9
+
+Il processo padre registrato nel record R4 resta distinto dal figlio autorizzato a elaborare. Il padre verifica il proprio PID, la sessione e i record acquisiti, predispone i supervisori, poi chiede alla custodia di rileggere i pin e convalidare il permesso di lancio. Le pipe vengono attribuite al figlio effettivamente creato usando PID, sessione e data di creazione Windows. La perdita del record R4 interrompe lo scambio. La verifica separata dell'uscita confronta il risultato del Popen con l'handle della stessa applicazione.
+
+La replica usa processi e pipe Windows reali, il lettore R4 su un registro NTFS isolato, i blocchi effettivi per i file di avvio e Node come applicazione testimone. Il riscontro nominale mostra che il padre R4 resta ammesso dopo l'uscita del figlio. I controlli includono un PID estraneo, un padre R4 diverso, permesso assente, rilascio comparso durante la prova e un figlio terminato prima dello stadio obbligatorio. Il banco non esegue PixInsight né valuta la chiusura della sua finestra.
+
+Il supervisore conserva la prova dell'uscita, senza emettere un rilascio R4. Il collegamento ai gestori scientifici completi e la chiusura naturale restano da qualificare prima dell'avvio nativo.

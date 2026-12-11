@@ -1,0 +1,7 @@
+# BKL-046 · Canale del supervisore per i FITS fotometrici
+
+Il canale riusa il protocollo a frame del supervisore scientifico e aggiunge le operazioni di custodia, convalida, rilascio e chiusura per la fotometria. Ogni scambio deve corrispondere al campo, alla visita e alla richiesta. Il server mantiene gli handle NTFS fino al rilascio o alla chiusura del canale. L'adattamento JavaScript abilita il protocollo PHOTOMETRY e chiude il client dopo finish. Il componente server verifica per ogni messaggio il callback di ammissione e identità del client.
+
+Due collaudi con pipe Windows hanno ottenuto rapporti identici. Sono stati riletti tutti i 28 FITS di 14 visite. Una richiesta esterna al perimetro, un frame con hash errato, l'identificativo di scambio errato e la perdita di validità hanno prodotto un rifiuto. La chiusura della pipe mentre i file erano custoditi ha rimosso le copie temporanee.
+
+Riprodurre con python -I -S -B verifica.py <radice-fonti> <directory-temporanea> <nuovo-rapporto>. Il collaudo usa un client Python e il callback di un testimone. Restano da qualificare il client JavaScript dentro PixInsight, il callback del supervisore sotto ammissione canonica e l'associazione alle finestre effettive.

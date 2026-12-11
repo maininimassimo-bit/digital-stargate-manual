@@ -1,0 +1,7 @@
+{
+  "schema": "BKL046_OMEGA_LOCAL_EXCESS_VETO_DIAGNOSTIC_V1",
+  "rule": "Keep the current veto when the central SCI sample is a 3 by 3 local maximum, its excess over the median of eight neighbors is at least 20 pipeline ERR, and the nearest FPR peer sample excess is less than one quarter of the central excess. Apply the same rule to both cohorts. Unavailable neighborhoods are not candidates for readmission.",
+  "thresholdOrigin": "Bright transient candidate filter in the existing Omega comparison. Both long exposures have identical 697 s EXPTIME.",
+  "primaryScope": "Frozen panel of 1024 transient-like proposals and all 11 masked stellar pixels in the three exploratory apertures. Report how many peer-clean nominations would still pass, with and without the local veto. No threshold optimization.",
+  "dependence": "The control panel was selected on local peaks and the 20 ERR cut, so performance on it is a replay of an inclusion property. The post-reprojection quarter test is diagnostic. No independent ground truth, measurement recovery or new scientific closure."
+}

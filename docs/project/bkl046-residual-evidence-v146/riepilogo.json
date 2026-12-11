@@ -1,0 +1,111 @@
+{
+  "commonSources": 4649,
+  "comparisons": {
+    "2009:2026": {
+      "deltaYears": 17.162,
+      "maxShiftWithoutMotionMas": 0.0,
+      "residualFromLinearMotionMas": {
+        "maximum": 11.723469849508039,
+        "median": 0.25949986475002507,
+        "p90": 1.1428285733621384
+      },
+      "rowsWithMotion": 3486,
+      "rowsWithoutMotion": 1163,
+      "shiftMas": {
+        "maximum": 469.182354722766,
+        "median": 38.43276086675928,
+        "p90": 85.60179740337047
+      }
+    },
+    "default:2009": {
+      "deltaYears": -6.466,
+      "maxShiftWithoutMotionMas": 0.0,
+      "residualFromLinearMotionMas": {
+        "maximum": 12.392493190146036,
+        "median": 0.27431577013837904,
+        "p90": 1.208087280920533
+      },
+      "rowsWithMotion": 3486,
+      "rowsWithoutMotion": 1163,
+      "shiftMas": {
+        "maximum": 173.92086763068676,
+        "median": 14.550272627086631,
+        "p90": 32.29645191971205
+      }
+    },
+    "default:2026": {
+      "deltaYears": 10.696,
+      "maxShiftWithoutMotionMas": 0.0,
+      "residualFromLinearMotionMas": {
+        "maximum": 12.27924710546931,
+        "median": 0.27180981958071343,
+        "p90": 1.1970421013566916
+      },
+      "rowsWithMotion": 3486,
+      "rowsWithoutMotion": 1163,
+      "shiftMas": {
+        "maximum": 295.2735562156947,
+        "median": 23.883679912306025,
+        "p90": 53.994689220343936
+      }
+    }
+  },
+  "historicalCatalogueRecovered": false,
+  "nativeExecutions": 0,
+  "products": {
+    "iabj02a6q": {
+      "catalogue": "GAIAeDR3",
+      "completeEpochParameterVisible": false,
+      "dateObs": "2009-07-15",
+      "fallbackWarnings": 0,
+      "nominalEpochFromTaggedSource": "2009.534",
+      "queryVisible": {
+        "CAT": "GAIAeDR3",
+        "DEC": "-69.49849235515426",
+        "FORMAT": "CSV",
+        "MINDET": "5",
+        "RA": "80.4827574992472",
+        "SR": "0.03312428816625865"
+      },
+      "trailerLines": 2189,
+      "trailerQueryLine": 1509,
+      "wcsNames": [
+        "IDC_2731450pi-FIT_IMG_GAIAeDR3",
+        "IDC_2731450pi-FIT_IMG_GAIAeDR3"
+      ]
+    },
+    "ifk901urq": {
+      "catalogue": "GAIAeDR3",
+      "completeEpochParameterVisible": false,
+      "dateObs": "2026-09-12",
+      "fallbackWarnings": 0,
+      "nominalEpochFromTaggedSource": "2026.696",
+      "queryVisible": {
+        "CAT": "GAIAeDR3",
+        "DEC": "-69.4986820146063",
+        "FORMAT": "CSV",
+        "MINDET": "5",
+        "RA": "80.49035815239475",
+        "SR": "0.03312428743973689"
+      },
+      "trailerLines": 2120,
+      "trailerQueryLine": 1440,
+      "wcsNames": [
+        "IDC_2731450pi-FIT_IMG_GAIAeDR3",
+        "IDC_2731450pi-FIT_IMG_GAIAeDR3"
+      ]
+    }
+  },
+  "protocolSha256": "02a4ec15ebd80737716048ce0c4b38d4148076ab6d4c7838232c0eab5f61f2a4",
+  "schema": "BKL046_WFC3_LMC_WCS_PROVENANCE_V1",
+  "scientificClosures": 0,
+  "upstreamLines": {
+    "&EPOCH={:.3f}": 449,
+    "Problem accessing catalog service - getting catalog using:": 464,
+    "Time(fits.getval(inputs[0], 'date-obs')).decimalyear": 283,
+    "create_astrometric_catalog": 1104,
+    "generate_astrometric_catalog": 331,
+    "perform_align": 1178,
+    "user_epoch='match'": 185
+  }
+}

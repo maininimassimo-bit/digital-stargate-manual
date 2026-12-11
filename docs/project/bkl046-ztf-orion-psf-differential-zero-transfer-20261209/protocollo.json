@@ -1,0 +1,15 @@
+{
+  "schema": "BKL046_ZTF_ORION_PSF_WIDTH_ZERO_TRANSFER_V1",
+  "orionSource": "8d14a444e8982151e6fc89fa847dafa98c366473fdb5a45417aa59e698bb3aaa",
+  "orionReceipt": "54ebcd8844687a58f7118787c1e58acc1e4680059a21e63e0527cd02a752b0d6",
+  "m20ZeroReceipt": "d39b00de56d736b84cffb494089991d4db557bca5b39e77f534b9c90773bf9c6",
+  "widths": [
+    0.9,
+    1,
+    1.1
+  ],
+  "minimumPerHalf": 20,
+  "method": "Run exact archived four-visit Orion real-star PSF engine. At the original empirical stamp location also fit two fixed resized empirical stamps using the M20 23×23 separable interpolation, flux normalization, same masks and affine background. Confirm historical receipt exactly. Keep only stars valid at all widths and visits; report all exclusions. Split by RA and Dec, each way, without overlap in a fold.",
+  "calibration": "For each visit fit one nominal PS1 scalar from training stars and a differential scalar at each width using the same stars. Compare common and width-specific calibration on held stars. No width optimization or held target in zero estimation.",
+  "endpoints": "Absolute PS1 magnitude discrepancy and visit-pair absolute repeatability at fixed width; aggregate model changes on exact matched held supports. Report spatial fold dependence. Orion stars are isolated and independently observed relative to M20, so this procedure tests isolated zero transport only; no external crowded-field or absolute flux qualification."
+}

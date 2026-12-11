@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_ZTF_M20_SKY_BACKGROUND_PROTECTION_V1",
+  "predictionEngineSha256": "bbc4d2f21d47e7eb0bcfe3f1f504bfec2872099b946f818819b75c8df19b9197",
+  "predictionReceiptSha256": "e7f141e437d1330706d7b95ea548b0b8500ea6ab4a0e8c222436da1edc8f28bb",
+  "support": "Fixed 154 strict common-sky tiles of the four M20 visits and the inherited four held sectors. Same two visit pairs, MAGZP-normalized response, apertures and synthetic signal as preceding test.",
+  "rules": "Compare unmasked training and masks of ellipse radius 2, 2.5, 3 sigma, with center correct or shifted by 64 or 128 pixels in X. Only training data are removed. Measure held-sector prediction in the full original evaluation set including cells inside the proposed mask.",
+  "criterion": "A setting is retained in this controlled test only if both pairs preserve 90–110% of summed injected response and every held-sector observed P90 is no more than 110% of the same model fitted without masking. Also report separate pass counts. A known injection footprint is a control; acquisition of an independent real-source mask is not qualified."
+}

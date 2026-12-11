@@ -1,0 +1,48 @@
+{
+  "schema": "BKL046_R17_GUARDIAN_JOB_FD4_FD5_REPLICA_V1",
+  "cases": {
+    "live": {
+      "handoffAccepted": true,
+      "temporaryJobReleasedBeforeResume": true,
+      "nativeWitnessInvoked": true,
+      "originalExitObserved": true,
+      "resumed": true,
+      "effectObserved": true,
+      "reservationRetained": true
+    },
+    "guardian-lost": {
+      "handoffAccepted": true,
+      "temporaryJobReleasedBeforeResume": true,
+      "nativeWitnessInvoked": true,
+      "originalExitObserved": true,
+      "resumed": false,
+      "effectObserved": false,
+      "reservationRetained": true
+    },
+    "alias": {
+      "handoffAccepted": false,
+      "nativeWitnessInvoked": false,
+      "effectObserved": false,
+      "reservationRetained": true
+    },
+    "foreign-scope": {
+      "handoffAccepted": false,
+      "nativeWitnessInvoked": false,
+      "effectObserved": false,
+      "reservationRetained": true
+    },
+    "missing-ack": {
+      "handoffAccepted": false,
+      "nativeWitnessInvoked": false,
+      "effectObserved": false,
+      "reservationRetained": true
+    }
+  },
+  "guardianPin": "d8ebb704adc6bcfe72adfcc856b8a12231abd24bbb8de81e67c815a6fe3776df",
+  "adapterPin": "baf39b4ed836641f29482d3a213be03e24da577a1098fc7a56d1789871d7411e",
+  "candidateHandoffPin": "5865981d1c9b19b673780bebbf20ef569cf8c5169bcdcc242b98874c79588936",
+  "candidateParentPin": "d41e4246249b312dbb0e8087deaf1ccaccd897575036e1e2043561febb47e775",
+  "canonicalRegistryAccesses": 0,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false
+}

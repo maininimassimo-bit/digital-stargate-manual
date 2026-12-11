@@ -1,0 +1,83 @@
+{
+  "schema": "BKL046_R18_SIGNED_RECOVERY_REPLICA_V1",
+  "cases": [
+    {
+      "name": "valid_two_signatures",
+      "result": "RETURN_RECORDED",
+      "classifierStarts": 1
+    },
+    {
+      "name": "missing_return_attestation",
+      "result": "OUTCOME_UNKNOWN_RETURN_UNATTESTED",
+      "classifierStarts": 1
+    },
+    {
+      "name": "different_policy_same_external_pin",
+      "result": "REJECTED_BEFORE_CLASSIFIER",
+      "classifierStarts": 0
+    },
+    {
+      "name": "same_key_for_both_roles",
+      "result": "REJECTED_BEFORE_CLASSIFIER",
+      "classifierStarts": 0
+    },
+    {
+      "name": "stage_by_foreign_key",
+      "result": "REJECTED_BEFORE_CLASSIFIER",
+      "classifierStarts": 0
+    },
+    {
+      "name": "return_by_stage_key",
+      "result": "REJECTED_BEFORE_CLASSIFIER",
+      "classifierStarts": 0
+    },
+    {
+      "name": "wrong_role_with_valid_signature",
+      "result": "REJECTED_BEFORE_CLASSIFIER",
+      "classifierStarts": 0
+    },
+    {
+      "name": "wrong_reservation_signed",
+      "result": "REJECTED_BEFORE_CLASSIFIER",
+      "classifierStarts": 0
+    },
+    {
+      "name": "old_boot_return_signed",
+      "result": "REJECTED_BEFORE_CLASSIFIER",
+      "classifierStarts": 0
+    },
+    {
+      "name": "old_nonce_stage_signed",
+      "result": "REJECTED_BEFORE_CLASSIFIER",
+      "classifierStarts": 0
+    },
+    {
+      "name": "wrong_plan_return_signed",
+      "result": "REJECTED_BEFORE_CLASSIFIER",
+      "classifierStarts": 0
+    },
+    {
+      "name": "receipt_wrong_stage_digest",
+      "result": "REJECTED_BEFORE_CLASSIFIER",
+      "classifierStarts": 0
+    },
+    {
+      "name": "duplicate_stage_field",
+      "result": "REJECTED_BEFORE_CLASSIFIER",
+      "classifierStarts": 0
+    },
+    {
+      "name": "signed_receipt_does_not_match_disk",
+      "result": "OUTCOME_UNKNOWN_RECEIPT_UNTRUSTED",
+      "classifierStarts": 1
+    }
+  ],
+  "classifierStarts": 3,
+  "filesUnchanged": true,
+  "ephemeralFixtureKeys": true,
+  "operationalTrustAttested": false,
+  "productionAclQualified": false,
+  "canonicalRegistryAccesses": 0,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false
+}

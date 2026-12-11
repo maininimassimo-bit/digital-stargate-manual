@@ -1,0 +1,5 @@
+# Protocollo · sensibilità al campione del cambio di centro M8–M20
+
+Riprodurre dai flussi delle due metà i P90 congelati per ciascuna calibrazione, geometria e metodo. La differenza fra i P90 è definita come debayer anticipato meno CFA diretto. Usare l'intersezione delle stelle valide nelle due calibrazioni per ciascun colore e ripetere sul campione comune a R, G e B.
+
+Omettere esaustivamente zero, una e due stelle, usando sempre le stesse omissioni per entrambe le calibrazioni, le tre geometrie e i due metodi. In blu verificare se entrambe le calibrazioni favoriscono il CFA diretto con il fit binned e il centro fissato dal mosaico, e se il segno si inverte con lo stesso fit ricentrato. Registrare anche la concordanza con il fit mosaic nominale. In rosso e verde registrare l'unanimità delle sei configurazioni e gli intervalli completi delle differenze. Conservare separate le omissioni per colore e quelle sul campione RGB comune. Le omissioni non forniscono esiti indipendenti né misure di calibrazione assoluta.

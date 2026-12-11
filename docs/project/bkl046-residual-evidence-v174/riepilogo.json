@@ -1,0 +1,48 @@
+{
+  "admissionRequested": false,
+  "canonicalRegistryAccessed": false,
+  "installedCoordinatorPin": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335",
+  "nativeExecutions": 0,
+  "originalOsChildrenObserved": true,
+  "protocolSha256": "8ce1c6045f9c632789bff3807bddee6b03c0c75d0312569332d44cb23ffb1bcb",
+  "scenarios": {
+    "contention": {
+      "exclusiveContentionObserved": true,
+      "originalBound": true,
+      "release": true,
+      "retained": false
+    },
+    "early-release": {
+      "originalBound": true,
+      "refusal": "ORIGINAL_PARENT_NOT_EXITED",
+      "release": false,
+      "retained": true
+    },
+    "failed-child": {
+      "originalBound": true,
+      "refusal": "PARENT_FAILED_RESERVATION_RETAINED",
+      "release": false,
+      "retained": true
+    },
+    "preexisting": {
+      "originalBound": false,
+      "refusal": "PREEXISTING_PARENT_NO_ADOPTION",
+      "release": false,
+      "retained": true
+    },
+    "success": {
+      "exclusiveContentionObserved": false,
+      "originalBound": true,
+      "release": true,
+      "retained": false
+    },
+    "wrong-creation": {
+      "originalBound": false,
+      "refusal": "LAUNCH_HANDLE_IDENTITY_MISMATCH",
+      "release": false,
+      "retained": true
+    }
+  },
+  "schema": "BKL046_DRIZZLE_R4_LIVE_OS_WITNESS_ISOLATED_V1",
+  "scientificClosures": 0
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "BKL046_R18_V5_RQ_TECHNICAL_FIXTURE_DECISION_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "decision": "APPROVED_TECHNICAL_FOR_DIAGNOSTIC_FIXTURE_RETRY",
+  "arbReceiptSha256": "250cee3daecf4c022326899c5d9b5eea10520eb8bb7c81fc2a732d6883cf70c1",
+  "scope": "V5 isolated temporary station diagnostic retry under normal Windows consent",
+  "pins": {
+    "diagnostica.py": "C602095DD7D4CF59F5323A54779FA5CC32446BCB8D9662173F9882F31FAF5C00",
+    "protocollo.json": "D4A87E72E49219A48ADC5789620E67E6A88A4B090278457D64B737EF261D6E8B",
+    "prova-chiusura.py": "258A97F7BF0F55887A35370CBD91130F711992353DDABE493268616F6BE5A7C6",
+    "attesta.py": "D1EBA3CCB207A581A6E7563612588D4656248AAC2E71B2B26D6132AD4C786591",
+    "broker.py": "F42A31BCECA62571D1F3D17432591D07931C8FCFA09E703CB6B73433D0A0FCDF",
+    "preflight.json": "7810FAC3A61CBD9497077ACCBA04048F90569F552552263C5F87753EFB3629D0",
+    "riscontro-simulato.json": "DAB71846D46FD5CD3521E90CAD0BF7559F63C28235CBFC790D0D67C1BCD26876"
+  },
+  "findings": [
+    "V4 to V5 operational change limited to requested READ_CONTROL plus WINSTA_READATTRIBUTES for observation. Absence and retirement still request only READ_CONTROL.",
+    "Independent preflight and closure simulation matched the pinned reports byte for byte.",
+    "Separate stations, same-child restricted observation, and broker termination on the real path remain to be evidenced."
+  ],
+  "liveExecutedDuringReview": false,
+  "productionQualified": false,
+  "authorizesAdmission": false,
+  "pixInsightStarted": false
+}

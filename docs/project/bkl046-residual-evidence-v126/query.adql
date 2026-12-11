@@ -1,0 +1,4 @@
+SELECT TOP 20000 source_id,ra,dec,ref_epoch,ra_error,dec_error,pmra,pmdec,pmra_error,pmdec_error,ruwe,astrometric_params_solved,phot_g_mean_mag,parallax
+FROM gaiadr3.gaia_source
+WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',5.658,-72.064,0.056))
+ORDER BY source_id

@@ -1,0 +1,30 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "RQ",
+  "reviewer": "rq_f06_m51_corrente",
+  "scope": "RQ_PROCESS_INSTANCE_FIXTURE_V4",
+  "decision": "APPROVED_TECHNICAL",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "findings": [
+    "Launcher reads creation FILETIME of the original child process handle",
+    "Witness rereads actual parent creation before and after attestation",
+    "Stale creation, wrong PID and missing frame refused before intent or receipt"
+  ],
+  "productionQualified": false,
+  "limitations": [
+    "Synchronous pipe reader is bounded in size; child deadline comes from the replica harness",
+    "PID, FILETIME and lock are not inside the signed intent",
+    "Cooperative same-context launcher, no real PID recycling, no SCM token or production trust qualification"
+  ],
+  "files": {
+    "collauda.py": "bd0bf01ecae84ce6b6f77ea9c0ef2fe6c1a98d0378a56a3ac30f918f1f0b9bfe",
+    "custode-fixture.py": "feac360258ecf7113b3aa68543dd666c5af7e2dd6c5a6ad032e1fde10089107a",
+    "firmatario-fixture.cjs": "0734c5db8a0db573f0a21730fd0d7199b3de4367d120db55015962c5dd37816a",
+    "process-time.py": "e4f8f4f63a48ee6c5c95ebaaef13fb1578e06e786675832ff016378e4263e0f2",
+    "riscontro.json": "da98e5c2c124c0aa302066e272b460c3e1ff3fcc342c35aa7309a4e048f60bca",
+    "testimone-avvio.py": "0bad431e7f59bb185716db94064ca44f94abd556f4019deb10f0777c94d71c15",
+    "testimone.cjs": "564d6071ba2abbdbb1c60d26504d6b5e2943bf096e932f4e37dd9f700b21e86c"
+  },
+  "arbTechnicalSha256": "fe937761e8aebc1c8a711ba59b229b31ccb5b22a15043f8417d68173cf2fbb48"
+}

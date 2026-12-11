@@ -1,0 +1,56 @@
+{
+  "host": "DSG-SHARED",
+  "status": "PASSED",
+  "checks": [
+    {
+      "checkpoint": "RegisterBeforeRecord",
+      "nonce": "16d9192da5b34609821daf8e",
+      "markerSha256": "A17C1B803D0013860802270745849579B93DBA53711132DDCC34F3B12E641D20",
+      "actions": [
+        "DISABLE_STOP_DELETE",
+        "ABSENT",
+        "ABSENT",
+        "ABSENT"
+      ],
+      "serviceStartsDuringRecovery": 0,
+      "replicaPreserved": true,
+      "source": "reconciled prior controller observation"
+    },
+    {
+      "checkpoint": "SignImageBeforeRecord",
+      "nonce": "765a40f52f964b0d95510296",
+      "controllerExit": -1,
+      "observedMode": "Disabled",
+      "observedState": "Stopped",
+      "nativeStart": null,
+      "markerSha256": "F5D2FA1936F7FEE22F26AD03C4FC7038D02BD7CE6447674CD2493CAA9607C9C4",
+      "actions": [
+        "DISABLE_STOP_DELETE",
+        "DISABLE_STOP_DELETE",
+        "DISABLE_STOP_DELETE",
+        "DISABLE_STOP_DELETE"
+      ],
+      "serviceStartsDuringRecovery": 0,
+      "replicaPreserved": true
+    },
+    {
+      "checkpoint": "StartBeforeReturn",
+      "nonce": "37555c7b792b48498e3e5b27",
+      "controllerExit": -1,
+      "observedMode": "Manual",
+      "observedState": "Running",
+      "nativeStart": 0,
+      "markerSha256": "0CE4BC85ABDF6E65C58BE6E8284A8832A89C35A779549CCD0673E14B470DBBFE",
+      "actions": [
+        "DISABLE_STOP_DELETE",
+        "ABSENT",
+        "ABSENT",
+        "ABSENT"
+      ],
+      "serviceStartsDuringRecovery": 0,
+      "replicaPreserved": true
+    }
+  ],
+  "pixInsightStarted": false,
+  "admissionRequested": false
+}

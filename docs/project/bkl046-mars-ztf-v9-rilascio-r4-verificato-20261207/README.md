@@ -1,0 +1,5 @@
+# BKL-046 MARS ZTF v9 — rilascio verificato dal guardiano R4
+
+Il padre confronta la prova di chiusura con l'handle del processo originale, ottiene la decisione di rilascio dall'autorità e pubblica il record in creazione esclusiva, con flush e rilettura. Il controllore verifica lo stesso record, il codice d'uscita e il FILETIME del padre registrato. Soltanto allora manda RELEASE al guardiano. Dopo il riscontro del guardiano verifica l'assenza di active.json e rilegge la ricevuta e i record di acquisizione e del padre, compresa l'identità NTFS di entrambi gli originali.
+
+Il collaudo esegue il codice esatto di coordinator.py installato, con la sua verifica di parentela e gli handle reali, in un registro isolato. L'inventario PixInsight e la decisione applicativa sono simulati. I quattro casi negativi trattengono la prenotazione: padre con uscita non zero, prova alterata, originale sostituito con copia byte per byte e processo ancora segnalato dall'inventario. Il registro canonico e PixInsight restano fuori dal collaudo.

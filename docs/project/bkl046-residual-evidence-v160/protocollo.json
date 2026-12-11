@@ -1,0 +1,34 @@
+{
+  "schema": "BKL046_IC1805_EXTERNAL_VTSS_MDW_SIX_ARCMIN_V1",
+  "axes": [
+    "DIFFUSE_BACKGROUND/1",
+    "DIFFUSE_BACKGROUND/3"
+  ],
+  "geometryScript": "ccf7b3edeced8f51250f6b15bfe8537a11b47e82eda01493a9a03eb824639123",
+  "mdwReport": "d07e137b4bce3258511d3348a3445954cbe44a82f574fc6aa10c9b6c10bf5e14",
+  "mdwAssetSha256": "2a3800e7c150638b5fc8cb1289606f2580ca894e7d17208306303c2a98f8b6dc",
+  "v159Report": "92fc158edd52e97443d3ac36a6ed9c540e47d3a919b30c7a7ffb79dd7d37221a",
+  "minSitesPerCell": 40,
+  "minimumComparisonCells": 8,
+  "smoothing": {
+    "beamFwhmArcsec": 360,
+    "gridStepPx": 12,
+    "halfWidthSteps": 13,
+    "minWeightFraction": 0.6
+  },
+  "scope": "Gaia/WCS-frozen 192-cell grid. Require VTSS contributor bit, no SHASSA bit and no quality or processing flags in all four bilinear sample corners. The WHAM zero-point bit is allowed with VTSS; WHAM-only is not used for the detail comparison. Match the nominal 6 arcminute scale by masked Gaussian smoothing of direct MDW measurements, require 60% kernel weight, and compare rank only.",
+  "files": [
+    {
+      "file": "Halpha_map.fits",
+      "url": "https://lambda.gsfc.nasa.gov/data/foregrounds/fink_halpha/Halpha_map.fits",
+      "bytes": 149304960,
+      "sha256": "9a5150f8cfffe9510729a5b0cf7071d050ae8fa79780ae9cbd89c7ab6005deea"
+    },
+    {
+      "file": "Halpha_mask.fits",
+      "url": "https://lambda.gsfc.nasa.gov/data/foregrounds/fink_halpha/Halpha_mask.fits",
+      "bytes": 37330560,
+      "sha256": "a468686dcd2ce0f3708963b6710105212fcbfed3d79328a0383c8453394a8aa8"
+    }
+  ]
+}

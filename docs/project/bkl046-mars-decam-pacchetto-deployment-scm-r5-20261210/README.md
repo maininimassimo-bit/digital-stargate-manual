@@ -1,0 +1,5 @@
+# BKL-046 — Pacchetto riproducibile del firmatario SCM
+
+Il pacchetto congela i 30 file usati dal percorso di emissione del mandato R5, compresi i riferimenti al pacchetto operatore. Il manifesto fissa le impronte di altri 10 file già installati. La custodia privata e i record di esecuzione restano fuori dall'archivio.
+
+Su DSG-Shared, due compilazioni hanno prodotto gli stessi byte. La replica estratta ha verificato le impronte del pacchetto operatore, ha rifiutato l'ingresso SCM da un percorso ordinario e ha letto la PR #659 via HTTPS. La verifica ha respinto un membro alterato, uno mancante e un percorso estraneo. Il riscontro GitHub restituisce PENDING_OWNER_ATTESTATION. Restano da qualificare l'installazione protetta, la consegna dal launcher e l'esecuzione dal servizio in Sessione 0. SCM e il registro canonico sono rimasti intatti. PixInsight è rimasto chiuso.

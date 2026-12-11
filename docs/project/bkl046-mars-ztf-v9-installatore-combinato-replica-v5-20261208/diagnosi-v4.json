@@ -1,0 +1,25 @@
+﻿{
+    "nonce":  "78a225ac31de4336a5e1c957",
+    "logs":  {
+                 "qt-plan.stderr":  [
+
+                                    ],
+                 "qt-run.stderr":  [
+                                       "Traceback (most recent call last):",
+                                       "  File \"C:\\Program Files\\DSG-MARS-ZTF-R3-Lab\\78a225ac31de4336a5e1c957\\collauda-combinata.py\", line 313, in \u003cmodule\u003e",
+                                       "    send(sys.stdout.buffer, attempt(nonce, root, root/\"fixture.json\", plan))",
+                                       "                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+                                       "  File \"C:\\Program Files\\DSG-MARS-ZTF-R3-Lab\\78a225ac31de4336a5e1c957\\collauda-combinata.py\", line 281, in attempt",
+                                       "    require(scientific.returncode == 0 and not stderr, \"ZTF_QT_RUN_PARENT_RESULT\")",
+                                       "  File \"C:\\Program Files\\DSG-MARS-ZTF-R3-Lab\\78a225ac31de4336a5e1c957\\collauda-combinata.py\", line 41, in require",
+                                       "    raise ValueError(reason)",
+                                       "ValueError: ZTF_QT_RUN_PARENT_RESULT"
+                                   ]
+             },
+    "markers":  {
+                    "pending\\request.json":  false,
+                    "pending\\dispatch.json":  false,
+                    "control-out\\dispatch-return.json":  false,
+                    "service-out\\terminal.json":  false
+                }
+}

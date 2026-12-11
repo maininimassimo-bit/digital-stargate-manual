@@ -1,0 +1,5 @@
+SELECT TOP 200 dp_id, obs_collection, filter, target_name, instrument_name, s_ra, s_dec, s_region, access_url, access_estsize, t_min, t_exptime
+FROM ivoa.ObsCore
+WHERE dataproduct_type='image' AND INTERSECTS(CIRCLE('ICRS',269.8563740082,-24.6630973855,0.22),s_region)=1
+AND (obs_collection LIKE 'VPHAS%' OR instrument_name='OMEGACAM')
+ORDER BY obs_collection,filter,dp_id

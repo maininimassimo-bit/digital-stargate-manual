@@ -1,0 +1,7 @@
+# BKL-046 · Bootstrap e status del padre originale API probe R4
+
+Per ciascuno dei due descrittori rigenerati, il padre è stato avviato con gli argomenti esatti del descrittore e lo stesso Python del firmatario. Il registro del custode era temporaneo. Il custode ha verificato l'identità Windows del padre e il manifesto ha autenticato il bootstrap e il caricatore. Il transport OriginalParentChannel e il parser fissato hanno letto due risposte status dallo stesso figlio originale. Entrambe riportano AWAIT_ORIGINAL_PREPARATION e prepareAttempted=false.
+
+Due esecuzioni complete producono lo stesso rapporto SHA-256 995e41db7dc51e0fec46f138924cbb3b5d3b2b184e5e571dad53d7afa57ff256. La prova termina esclusivamente il padre di collaudo dopo le risposte e chiude il custode tramite EOF. Il registro temporaneo conserva la prenotazione fino alla rimozione della directory di prova. Il registro canonico e PixInsight restano fuori dalla prova.
+
+La copia di collaudo è collocata nel percorso logico separato indicato dal generatore, con tutti i 41 file riletti dopo il test. Il wrapper richiede il riproduttore della prova padre–custode precedente con la sua impronta esatta. Eseguire `node collauda.cjs 0` e `node collauda.cjs 1`. I descrittori ufficiali, le revisioni e il gate di produzione non sono stati cambiati.

@@ -1,0 +1,228 @@
+{
+  "additions": {
+    "m20CatalogRecoveryAndQuality": {
+      "crowdedCompletenessMeasured": false,
+      "matchedPairs": 5,
+      "ps1AllRadii": [
+        {
+          "0.7": {
+            "cleanSnr5": -12.546125461254613,
+            "matched": -6.273062730627307
+          },
+          "1.0": {
+            "cleanSnr5": -12.177121771217712,
+            "matched": -5.719557195571956
+          },
+          "1.3": {
+            "cleanSnr5": -12.361623616236162,
+            "matched": -5.904059040590406
+          }
+        },
+        {
+          "0.7": {
+            "cleanSnr5": -17.89667896678967,
+            "matched": -9.22509225092251
+          },
+          "1.0": {
+            "cleanSnr5": -17.89667896678967,
+            "matched": -9.22509225092251
+          },
+          "1.3": {
+            "cleanSnr5": -18.081180811808117,
+            "matched": -9.409594095940959
+          }
+        },
+        {
+          "0.7": {
+            "cleanSnr5": -40.40590405904059,
+            "matched": -18.26568265682657
+          },
+          "1.0": {
+            "cleanSnr5": -40.22140221402214,
+            "matched": -16.789667896678967
+          },
+          "1.3": {
+            "cleanSnr5": -40.03690036900369,
+            "matched": -16.236162361623617
+          }
+        },
+        {
+          "0.7": {
+            "cleanSnr5": -68.45018450184502,
+            "matched": -39.85239852398524
+          },
+          "1.0": {
+            "cleanSnr5": -68.08118081180812,
+            "matched": -39.11439114391144
+          },
+          "1.3": {
+            "cleanSnr5": -68.26568265682657,
+            "matched": -38.92988929889299
+          }
+        },
+        {
+          "0.7": {
+            "cleanSnr5": -11.808118081180812,
+            "matched": -1.1070110701107012
+          },
+          "1.0": {
+            "cleanSnr5": -11.808118081180812,
+            "matched": -0.7380073800738007
+          },
+          "1.3": {
+            "cleanSnr5": -11.992619926199263,
+            "matched": -0.7380073800738007
+          }
+        }
+      ],
+      "ps1OneArcsecMedianDeltaPp": {
+        "cleanSnr5": -17.89667896678967,
+        "matched": -9.22509225092251
+      },
+      "ps1R195To20Denominator": 542,
+      "sources": [
+        {
+          "commit": "9fb8049ba3f9f0960d2d184dcf6a89b20d8c9073",
+          "path": "docs/project/bkl046-ztf-m20-lunar-retention-2019-20261207/riscontro.json",
+          "sha256": "c3ad3a2b37a52c13c2adebe813a53256ada8e1853c4811e9e563022eead0cbcd"
+        },
+        {
+          "commit": "74f2d52908fa655d2a0f668c2115529e4b62a5e0",
+          "path": "docs/project/bkl046-ztf-m20-ps1-completeness-2019-five-pairs-20261207/riscontro.json",
+          "sha256": "8f93c6b71e80d36075547d5fa11a8e149862cc589df787982c6322aa924a416f"
+        }
+      ],
+      "zubercalR18To185MedianAnyDeltaPp": -0.2764976958525346,
+      "zubercalR18To185MedianStrictDeltaPp": -33.73271889400922,
+      "zubercalReferenceCount": 1085
+    },
+    "m20IndependentLunarBackground": {
+      "additiveGradientSeparatedFromMultiplicative": false,
+      "brighterSkyPairs": 5,
+      "extinctionIndependentlyMeasured": false,
+      "medianSkyIncreaseDn": 424.038971,
+      "olderSampleNights": 9,
+      "prospectivelyPaired2019": 5,
+      "sources": [
+        {
+          "commit": "ad7329ce5f61615f7ce94e2d6de127463e05f803",
+          "path": "docs/project/bkl046-ztf-m20-sun-moon-geometry-20261207/riscontro-finale.json",
+          "sha256": "55acd8eaed135903e1dcd861b7f5c1e9ebf0a98d20abe1491087c2ffbc91534f"
+        },
+        {
+          "commit": "de2bc1f1da63150b9615d06b00e89a6a06eb0801",
+          "path": "docs/project/bkl046-ztf-m20-lunar-matched-2019-20261207/riscontro.json",
+          "sha256": "78dc6ecde5a485d9904efa90a66b874d98e01ca2d822451f91266acc6cf830c2"
+        }
+      ]
+    },
+    "m20PipelinePointSourceDepth": {
+      "independentSensitivityCurveMeasured": false,
+      "pipelineInputsReconstructArchive": true,
+      "same2019Pairs": 5,
+      "sources": [
+        {
+          "commit": "ba8cf8262cd861e565f9524466551e22cc373ee8",
+          "path": "docs/project/bkl046-ztf-m20-lunar-depth-2019-20261207/riscontro.json",
+          "sha256": "21407fcfa50cfdcb884e33fdde53fc14d6f6261600c6490c51461be83dea1781"
+        }
+      ],
+      "summary": {
+        "archiveDeltaMag": -0.444700000000001,
+        "maxAbsoluteArchiveReconstructionResidualMag": 5.0509319931002494e-05,
+        "measuredNoiseModelResidualMag": 6.096742102223995e-06,
+        "measuredNoiseModelResidualMagMedianAbsolute": 2.838913690655226e-05,
+        "measuredNoiseTermMag": -0.36245804472396914,
+        "skyPoissonModelResidualMag": 0.0449217635118893,
+        "skyPoissonModelResidualMagMedianAbsolute": 0.0449217635118893,
+        "skyPoissonTermMag": -0.41313687434231794,
+        "widthTermMag": -0.033894401103956494,
+        "zeropointDeltaMag": -0.010459158019202164
+      }
+    },
+    "m20TargetedAndBlindInjection": {
+      "asymmetricEmpiricalPsfUsed": false,
+      "blindPairs": 5,
+      "blindR205": [
+        {
+          "deltaPp": -22.0,
+          "pair": [
+            "20190710274016",
+            "20190701306447"
+          ],
+          "positions": 150
+        },
+        {
+          "deltaPp": -52.417302798982185,
+          "pair": [
+            "20190808236400",
+            "20190802258692"
+          ],
+          "positions": 131
+        },
+        {
+          "deltaPp": -42.138364779874216,
+          "pair": [
+            "20190712290220",
+            "20190724235856"
+          ],
+          "positions": 159
+        },
+        {
+          "deltaPp": -76.32183908045978,
+          "pair": [
+            "20190620354757",
+            "20190702279688"
+          ],
+          "positions": 145
+        },
+        {
+          "deltaPp": -47.83549783549784,
+          "pair": [
+            "20190721315556",
+            "20190804272882"
+          ],
+          "positions": 154
+        }
+      ],
+      "blindR205MedianDeltaPp": -47.83549783549784,
+      "forcedPairs": 3,
+      "pixInsightDetectorEquivalenceEstablished": false,
+      "sources": [
+        {
+          "commit": "b282dbafe7707bf166ca8305afe4398ebb4fe373",
+          "path": "docs/project/bkl046-ztf-m20-targeted-injection-2019-20261207/riscontro.json",
+          "sha256": "c0316ca4119a91e1d8c2111b86fefce09fc38a823eb625991f4c60403580c947"
+        },
+        {
+          "commit": "58c5708a5d10df65b25a8aa0174e45926f77129e",
+          "path": "docs/project/bkl046-ztf-m20-blind-injection-2019-20261207/riscontro.json",
+          "sha256": "3fd08e411b659d403a1e85a8a0289911ce6a65577f35f5497101e08b12edfd83"
+        }
+      ]
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "e8a33545435205c1882a255f91679223494559bb15545cbf06bb78cbe0809ce5",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V286",
+  "scientificClosures": 0
+}

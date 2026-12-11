@@ -1,0 +1,11 @@
+# BKL-046 · Identità del mittente nel recupero R18
+
+Su DSG-Shared, il lettore della replica confronta il PID dichiarato con il padre riportato da Windows. Apre il relativo processo e verifica che sia vivo e che il suo tempo di creazione corrisponda. Prima e dopo la lettura duplica l'handle indicato dal padre e verifica, con CompareObjectHandles, che punti allo stesso oggetto kernel dell'handle ereditato. Restano attivi il confronto con l'identità NTFS dell'attestazione firmata e i controlli di condivisione esclusiva.
+
+Il banco ha riprodotto i cinque scenari di recupero con lo stesso ingresso CLI. Ha respinto un PID estraneo, un tempo di creazione alterato e un'apertura indipendente dello stesso file NTFS presentata come handle originale del padre. Due casi ordinari hanno restituito il ritorno registrato e due lo hanno lasciato indeterminato. Dopo l'arresto del controller originario, il ritorno è risultato registrato. La prenotazione simulata è rimasta trattenuta senza facoltà di ripresa o rilascio.
+
+Il PID, il tempo di creazione e il riferimento all'handle sono passati dal launcher di replica. I processi condividono il token e il lettore ha PROCESS_DUP_HANDLE sul padre nel banco. Il risultato lega la lettura al padre indicato dal sistema operativo e al suo oggetto kernel in questo contesto. I confronti attestano l'oggetto presente nello slot del padre nei due istanti osservati. La restrizione a un servizio autorizzato, la fiducia in un mittente privilegiato e l'integrazione nel registro canonico restano da qualificare. Nessuna ammissione e nessun avvio di PixInsight.
+
+Riproduzione su DSG-Shared con il Python del firmatario e le opzioni -I -S -B. Eseguire collauda.py e confrontare lo standard output con riscontro.json. Gli ingressi locali del banco e le loro impronte sono dichiarati in testa al codice.
+
+Riferimenti Win32. [CompareObjectHandles](https://learn.microsoft.com/en-us/windows/win32/api/handleapi/nf-handleapi-compareobjecthandles) · [GetProcessTimes](https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getprocesstimes)

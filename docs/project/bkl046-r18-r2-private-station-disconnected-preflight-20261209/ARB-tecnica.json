@@ -1,0 +1,24 @@
+{
+  "schema": "BKL046_R18_R2_TECHNICAL_REVIEW_V1",
+  "role": "ARB",
+  "reviewer": "arb_api_probe_r17",
+  "decision": "APPROVED_TECHNICAL_PREFLIGHT_ONLY",
+  "fixtureOnly": true,
+  "independentReplayMatches": true,
+  "productionQualified": false,
+  "findings": [
+    "Quattro impronte verificate. Replay indipendente di --preflight con uscita 0, sessione 2 disconnessa, nessuna stazione creata.",
+    "Il ramo con elevazione non e stato eseguito."
+  ],
+  "limitations": [
+    "Buffer del broker verificato in memoria. Impronta di Python per percorso, senza vincolare runtime e dipendenze attraverso l avvio.",
+    "Il programma non attesta dal figlio la stazione o il desktop effettivamente aperti. Identita dei peer degli eventi senza verifica indipendente.",
+    "Creazione, ripristino e ritiro degli oggetti del ramo elevato ancora da verificare."
+  ],
+  "files": {
+    "diagnostica.py": "CD54B969AB532BCC79F73A71CE5D4E5148EF288F154A8351363AD453CA05D368",
+    "broker.py": "F42A31BCECA62571D1F3D17432591D07931C8FCFA09E703CB6B73433D0A0FCDF",
+    "protocollo.json": "BADF952FFE587B26239B389FCDEFCBBFE1E89DB4BF98EF2A2ECA217F8DC6A530",
+    "preflight.json": "A8508EBD7486F8CCE731D05F7495C920AB31FC8B06AA76EF92B3719464648EB6"
+  }
+}

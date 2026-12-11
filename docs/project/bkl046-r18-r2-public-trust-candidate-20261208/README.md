@@ -1,0 +1,9 @@
+# Cooperazione R18 R2 · Candidata di fiducia e richieste di revisione
+
+Gli SPKI pubblici dei servizi ARB e RQ di DSG-Shared coincidono con le impronte già attestate sulla PR #659. Il commento, pubblicato dall'Owner, lega però le chiavi al recupero MARS v12 della prenotazione fe07f35f. Il coordinatore R18 R2 è condiviso anche con BKL-049 e BKL-051 e richiede una decisione esplicita sul proprio perimetro. I servizi esistenti sono configurati per MARS v12. La lettura non ha avviato servizi, letto chiavi private o prodotto ricevute operative. [Attestazione precedente](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/659#issuecomment-7456650595)
+
+La policy candidata riusa solo gli SPKI pubblici e ha SHA-256 48284a147009439698d1d2c06cb0c9cf004be1a8f938df4475f6fc2d92da1f92. Il file attestazione-da-pubblicare.txt contiene il testo da usare se l'Owner conferma tale riuso per il coordinatore comune. La pubblicazione del candidato documenta i byte proposti. La conferma richiede una decisione distinta dell'Owner. [Testo dell'attestazione](attestazione-da-pubblicare.txt)
+
+Il generatore di richieste vincola ARB al soggetto e al manifesto R18 R2 e al verbale tecnico corrispondente. Produce il corpo RQ solo dopo aver verificato una ricevuta ARB canonica, con firma valida e perimetro esatto. RQ include l'hash della ricevuta ARB. Il collaudo ha passato entrambe le ricevute effimere al verificatore comune e ha verificato il rifiuto di ruolo, perimetro, firma o radice di fiducia difformi nei casi riportati. L'ingresso protetto resta chiuso in assenza dell'attestazione operativa. [Riscontro](riscontro.json)
+
+Dopo la conferma del perimetro occorre un emettitore revisionato e configurato per le ricevute comuni. Il candidato non modifica i servizi già installati. La policy pubblica candidata, il testo, le fonti e i due riscontri sono nell'archivio H: e K:.

@@ -1,0 +1,13 @@
+{
+ "schema":"BKL046_M20_VPHAS_SHASSA_MORPHOLOGY_PROTOCOL_V1",
+ "thresholds":[1,90,100],
+ "cellMinimumCommonSamples":20,
+ "cellMinimumCoverageFraction":0.75,
+ "cellMinimumSamplesPerSubquadrant":3,
+ "minimumTrainingCells":16,
+ "minimumHeldoutCells":6,
+ "cellAggregation":"median of matched VPHAS samples in each native SHASSA pixel; require one ordered CCD pair",
+ "folds":"leave one tangent-plane quadrant out; train and predict separately within each fixed ordered CCD pair",
+ "models":["plane","plane+r","plane+r+SHASSA"],
+ "scope":"descriptive relative morphology; no PSF equivalence, absolute calibration or criterion closure"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "BKL046_30DOR_HELD_RING_CONTINUUM_PROTOCOL_V1",
+  "continuumSourceSha256": "3b623ff2f7b720b23c2b88860d2f4ddfd2df4bdeefb4cfbac48d8d7032b464ef",
+  "continuumReportSha256": "ed63b30fb1a33fa194715903e517afb59babbbe39f971ffcadbdbcdf3c9cd198",
+  "guardArcsecToQuadrantAxes": 0.75,
+  "candidateModels": [
+    "rUnit",
+    "N673.t060",
+    "N673.t400"
+  ],
+  "corrections": [
+    "offset",
+    "offsetAndR"
+  ],
+  "training": "Three guarded annulus quadrants in one tile; no aperture samples used.",
+  "validation": "Held guarded annulus quadrant and full prior aperture; compare each aperture mean to the held annulus mean on the same samples as the published product.",
+  "minimumTrainingPoints": 24,
+  "minimumValidationPoints": 8,
+  "scope": "Two apertures in one 30 Doradus field, shared exposures and oversampled grid. Within-product consistency, no independent pixel uncertainty or externally calibrated flux."
+}

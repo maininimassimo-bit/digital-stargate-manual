@@ -1,0 +1,9 @@
+# BKL-046 | Riscontro dell'uscita del broker v4
+
+L'attesa distingue scadenza, errore Win32 di attesa, errore nella lettura dello stato e handle segnalato con processo ancora indicato come attivo. Un'attesa inconcludente lascia in custodia l'handle originale. Il banco comunica che lo stato è pendente e rallenta i controlli quando una chiamata ritorna subito senza un esito terminale. Il rapporto finale include le anomalie osservate. Se il canale di avanzamento si chiude mentre il broker è ancora attivo, la diagnosi registra l'errore del canale e prosegue l'osservazione sullo stesso handle. Il banco ha riprodotto questo caso con un canale interrotto simulato. [Attesa Win32](https://learn.microsoft.com/en-us/windows/win32/api/synchapi/nf-synchapi-waitforsingleobject)
+
+Un errore nel segnale di chiusura resta un esito di diagnosi negativo. Il rapporto lo conserva dopo aver verificato l'uscita del broker e il ritiro delle stazioni. Il programma termina con codice 2 dopo la scrittura del rapporto. Le simulazioni coprono codice Win32 di attesa, errore di stato, esito incoerente e segnale di chiusura fallito. Un processo ordinario di prova ha fornito un controllo reale della lettura del proprio codice di uscita attraverso un handle Windows.
+
+Il preflight disconnesso ha verificato 781 file e quattro testimoni locali. Il collaudo del broker elevato e delle stazioni reali resta aperto. Quando Windows non fornisce uno stato terminale, l'attesa può continuare senza scadenza finale e la custodia resta in vigore. Nessuna prova nativa, modifica R4 o qualificazione di produzione.
+
+Riprodurre con Python -I -S -B, eseguendo diagnostica.py --preflight con un nuovo file di uscita e prova-chiusura.py con un altro file assente.

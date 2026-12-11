@@ -1,0 +1,167 @@
+{
+  "additions": {
+    "limits": [
+      "Nominal expected variance is a reconstruction-model endpoint on the frozen 145 LMC nodes.",
+      "Residual scenarios perturb one exposure and share stars and nodes. Their quantiles are descriptive.",
+      "The crossover is normalized to an assumed synthetic signal covariance and is not an acquisition rule.",
+      "The matched-scale native CFA comparison and the simultaneous-perturbation criterion remain open."
+    ],
+    "lmcReconstruction": {
+      "applicableJointPairs": 0,
+      "crossovers": {
+        "averageComponents": {
+          "below": {
+            "0.05": 12342,
+            "0.2": 15125,
+            "1.0": 18400
+          },
+          "maximum": 4.8043476832874825,
+          "observations": 18705,
+          "p50P90P95P99": [
+            0.0,
+            0.39400997406203536,
+            0.5954473568890651,
+            1.199932206031287
+          ],
+          "strictlyBetterAtZero": 11375,
+          "thresholdZero": 11375
+        },
+        "component0": {
+          "below": {
+            "0.05": 11367,
+            "0.2": 13979,
+            "1.0": 18078
+          },
+          "maximum": 6.9821808971908474,
+          "observations": 18705,
+          "p50P90P95P99": [
+            0.0,
+            0.5677642571584386,
+            0.8224377397200313,
+            1.5899563307576619
+          ],
+          "strictlyBetterAtZero": 10454,
+          "thresholdZero": 10454
+        }
+      },
+      "nominal": [
+        {
+          "averageComponents": {
+            "better": 72,
+            "observations": 72,
+            "ratioP10MedianP90": [
+              0.7621733688026945,
+              0.8999149515731972,
+              0.9793692437262211
+            ],
+            "tied": 0,
+            "worse": 0
+          },
+          "component0": {
+            "better": 72,
+            "observations": 72,
+            "ratioP10MedianP90": [
+              0.7553414520376488,
+              0.9192050461358683,
+              0.9934130550645182
+            ],
+            "tied": 0,
+            "worse": 0
+          },
+          "plane": 1
+        },
+        {
+          "averageComponents": {
+            "better": 73,
+            "observations": 73,
+            "ratioP10MedianP90": [
+              0.7829104702301656,
+              0.8957112102080471,
+              0.9687953783996536
+            ],
+            "tied": 0,
+            "worse": 0
+          },
+          "component0": {
+            "better": 73,
+            "observations": 73,
+            "ratioP10MedianP90": [
+              0.7766558666090373,
+              0.9095848002448566,
+              0.979979170365327
+            ],
+            "tied": 0,
+            "worse": 0
+          },
+          "plane": 2
+        }
+      ],
+      "relativeNoiseAmplitudes": [
+        "0.05",
+        "0.2",
+        "1.0"
+      ],
+      "scenarioGroups": 8
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "Restricted Session 0 exchange, DPAPI, cleanup and independent canonical-state readback.",
+        "pending": "Run the corrected v2 SCM witness in elevated Windows PowerShell 5.1 on DSG-Shared.",
+        "witnessWrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "48ea6cb2e9d96f45baef20b656be69737cd74f7cbb1939dd0e8d85761d2e4958",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V307",
+  "scientificClosures": 0
+}

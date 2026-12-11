@@ -1,0 +1,274 @@
+{
+  "additions": {
+    "fieldCorrection": {
+      "alteredHistoricalJson": false,
+      "amendedDocuments": 24,
+      "angularSeparationDegrees": 1.9558633576302755,
+      "predecessorKeys": {
+        "m20Astrometry": "ZTF_FIELD_282_CCD8_Q1",
+        "m20Blend": "ZTF_FIELD_282_CCD8_Q1",
+        "m20Isolated": "ZTF_FIELD_282_CCD8_Q1"
+      },
+      "verifiedFootprintsExcludingCatalogueM20": 20
+    },
+    "historicDeliveryV571": {
+      "capsuleSha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd",
+      "distinctResidualContents": 14,
+      "distributionRightsConfirmed": false,
+      "fullRemoteRecoveryVerified": false,
+      "residualOccurrences": 15
+    },
+    "m20LocalIntensity": {
+      "candidate2019Pairs": 5,
+      "clean2020To2025ByYear": {
+        "2020": {
+          "control": {
+            "candidates": 1,
+            "measured": 1,
+            "medianDn": 2.881195068359375
+          },
+          "lunar": {
+            "candidates": 0,
+            "measured": 0,
+            "medianDn": null
+          }
+        },
+        "2021": {
+          "control": {
+            "candidates": 0,
+            "measured": 0,
+            "medianDn": null
+          },
+          "lunar": {
+            "candidates": 3,
+            "measured": 2,
+            "medianDn": 1302.7423858642578
+          }
+        },
+        "2022": {
+          "control": {
+            "candidates": 1,
+            "measured": 0,
+            "medianDn": null
+          },
+          "lunar": {
+            "candidates": 0,
+            "measured": 0,
+            "medianDn": null
+          }
+        },
+        "2023": {
+          "control": {
+            "candidates": 1,
+            "measured": 0,
+            "medianDn": null
+          },
+          "lunar": {
+            "candidates": 2,
+            "measured": 2,
+            "medianDn": 508.5761413574219
+          }
+        },
+        "2024": {
+          "control": {
+            "candidates": 3,
+            "measured": 1,
+            "medianDn": 40.503936767578125
+          },
+          "lunar": {
+            "candidates": 4,
+            "measured": 2,
+            "medianDn": 533.9248199462891
+          }
+        },
+        "2025": {
+          "control": {
+            "candidates": 1,
+            "measured": 1,
+            "medianDn": -9.46392822265625
+          },
+          "lunar": {
+            "candidates": 12,
+            "measured": 1,
+            "medianDn": 615.4129028320312
+          }
+        }
+      },
+      "clean2020To2025Controls": {
+        "candidates": 7,
+        "maxAbsoluteDn": 40.503936767578125,
+        "maxDn": 40.503936767578125,
+        "measured": 3,
+        "medianDn": 2.881195068359375,
+        "minDn": -9.46392822265625,
+        "positive": 2
+      },
+      "clean2020To2025Lunar": {
+        "candidates": 21,
+        "maxAbsoluteDn": 2413.5694274902344,
+        "maxDn": 2413.5694274902344,
+        "measured": 7,
+        "medianDn": 615.4129028320312,
+        "minDn": 143.4676513671875,
+        "positive": 7
+      },
+      "darkControl2019MaxAbsoluteDn": 611.185791015625,
+      "darkControl2019Pairs": 5,
+      "detector": [
+        282,
+        11,
+        2
+      ],
+      "limitations": [
+        "Annulus may contain diffuse emission",
+        "Original DN scale does not calibrate surface brightness",
+        "Incomplete paired measurements and uneven year coverage",
+        "The result does not isolate a causal lunar effect"
+      ],
+      "measured2019Dn": [
+        1263.7245483398438,
+        348.1982727050781
+      ],
+      "nativeExecutions": 0,
+      "relatedAxes": [
+        "DIFFUSE_BACKGROUND/2",
+        "DIFFUSE_BACKGROUND/3"
+      ]
+    },
+    "nativeCommonCandidate": {
+      "guardedLossDescriptorsBkl051": 2,
+      "nativeM20Evidence": false,
+      "operationalSignaturesVerified": false,
+      "productionAuthorized": false,
+      "protectedRegistryTested": false,
+      "scientificLauncherReviewed": false,
+      "subjectSha256": "accfec588da141221ce1ada16b37a9ab59131624e4b42f8dc73cedaa0b461478",
+      "technicalReviewRoles": [
+        "ARB",
+        "RQ"
+      ]
+    },
+    "sources": {
+      "arb": {
+        "byteLength": 844,
+        "commit": "80b23d0c494f9acb02d94cafddc79e5860d38935",
+        "path": "docs/project/bkl046-api-probe-r4-comune-r18-r2-revisioni-20261208/ARB-tecnica-r2.json",
+        "sha256": "f9c675d2b78f5b9fa3bb4c892d52d8f119235ea0983faa73b3f9548e7480dcc2"
+      },
+      "catalogue": {
+        "byteLength": 2741,
+        "commit": "1211e38dcb15338fc947d4d996efe326bd270d28",
+        "path": "docs/project/bkl046-ztf-m20-catalogue-coordinate-2019-20261208/riscontro.json",
+        "sha256": "da5cfc0861edd1007bb2d5b906950a7561051b7d164bb33a35039de24a11deaf"
+      },
+      "clean": {
+        "byteLength": 16561,
+        "commit": "80b23d0c494f9acb02d94cafddc79e5860d38935",
+        "path": "docs/project/bkl046-ztf-m20-clean-replication-2020-2025-20261208/riscontro.json",
+        "sha256": "6e8ebffb71c4a712f7c919e75dcbf5a7d419211ebd410910ddbe0389c66e2967"
+      },
+      "controls": {
+        "byteLength": 2305,
+        "commit": "9852953be18b59093a3182bb93d5169f3c0770a9",
+        "path": "docs/project/bkl046-ztf-m20-held-dark-controls-20261208/riscontro.json",
+        "sha256": "3755fa9468b4f08a8b24b1bb0c8839b5508911d15c48b8c51538e0cd7ff39fd6"
+      },
+      "fieldAudit": {
+        "byteLength": 8108,
+        "commit": "2550d076b5de7f81a7bd85919fddad9e672cf82e",
+        "path": "docs/project/bkl046-ztf-field282-identity-audit-20261208/riscontro.json",
+        "sha256": "3ede7647c60848735ea72d74fa1816b118088ab24a3c007a65cb204af0a63a93"
+      },
+      "local": {
+        "byteLength": 2927,
+        "commit": "fe17b02629a7048e914b3532335b22d76d8ae53f",
+        "path": "docs/project/bkl046-ztf-m20-local-masked-background-20261208/riscontro.json",
+        "sha256": "071a39b1b8e70bb2609d9c1ac7bddfefe64471f9f8afa352c88136429b66615c"
+      },
+      "loss": {
+        "byteLength": 1667,
+        "commit": "10a7c80dbf4e2424cb27d485569aefdde7a44980",
+        "path": "docs/project/bkl046-r18-r2-guardian-loss-20261208/riscontro.json",
+        "sha256": "1786a8ca26dda9652a2517a6e9be407df2d765f23bb407ecf4ca68fcbd3a7bc4"
+      },
+      "rectifications": {
+        "byteLength": 12743,
+        "commit": "2550d076b5de7f81a7bd85919fddad9e672cf82e",
+        "path": "docs/project/bkl046-ztf-field282-identity-audit-20261208/rettifiche.json",
+        "sha256": "229e65ed4609ea214f5fb34e9d84b844006ae8c152fa972e69c7ff9ba10b0e45"
+      },
+      "rq": {
+        "byteLength": 1013,
+        "commit": "80b23d0c494f9acb02d94cafddc79e5860d38935",
+        "path": "docs/project/bkl046-api-probe-r4-comune-r18-r2-revisioni-20261208/RQ-tecnica-r2.json",
+        "sha256": "6395a7ccae4f30d2380b9f4b9bffb77b4fdaefd637f95af6495c72e710dfa0cf"
+      },
+      "triage": {
+        "byteLength": 7831,
+        "commit": "a5c0ae3ae250b872bbe637ff3a7c9805d1fb254b",
+        "path": "docs/project/bkl046-v571-residual-content-inspection-20261208/riscontro.json",
+        "sha256": "932675556ec8e041ac64a756e2b4b53de55972a0dc8cecf1504d5e656c4f718a"
+      }
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "Restricted Session 0 exchange, DPAPI, cleanup and independent canonical-state readback.",
+        "pending": "Run the corrected v2 SCM witness in elevated Windows PowerShell 5.1 on DSG-Shared.",
+        "witnessWrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "32d1550c9220a95867db8a682a5f51855da552e22a8b5d504669564a71e929a8",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V337",
+  "scientificClosures": 0
+}

@@ -1,0 +1,7 @@
+# BKL-046 — Sensibilità nominale del filtro MDW all'emissione [N II]
+
+La figura 2 di MDW DR1 riproduce la curva di un filtro del produttore. La digitalizzazione usa il colore della curva e i riferimenti degli assi e restituisce 664 campioni. La larghezza a metà massimo stimata è 2,82 nm e i valori alle lunghezze d'onda in aria sono 95,7% per H-alfa, 32,8% per [N II] 6548 e 9,7% per [N II] 6583. Sono valori ricavati dal grafico e la trasmissione dei singoli sistemi osservativi non è stata misurata. [Figura 2 di MDW DR1](https://arxiv.org/html/2510.22900v1#S2.F2) · [Lunghezze d'onda SDSS](https://sdss.org/dr19/tutorials/conversions/)
+
+La forma positiva dei 29 spettri WHAM H-alfa su ±60 km/s pesa la trasmissione per ogni linea sotto l'ipotesi di profili cinematici coincidenti e rapporto fotonico [N II] 6548:6583 pari a 1:3. La quota relativa rispetto a H-alfa è il rapporto intrinseco 6583/H-alfa moltiplicato per 0,215–0,221 nel caso nominale. Con gli spostamenti di scenario di ±0,2 nm nel filtro e ±30 km/s nel riferimento di velocità, il coefficiente varia fra 0,214 e 0,328. Questi scenari non sono limiti d'incertezza. Sono stati usati spettri H-alfa, mentre mancano misure [N II] negli stessi fasci. Rimane da qualificare il continuo e il filtro effettivo prima del trasferimento in Rayleigh. Zero chiusure scientifiche.
+
+L'immagine sorgente è identificata dall'URL e conservata separatamente su H: e K:. L'archivio per la riproduzione contiene le coordinate digitalizzate e i risultati.

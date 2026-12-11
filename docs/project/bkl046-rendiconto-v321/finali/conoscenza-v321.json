@@ -1,0 +1,278 @@
+{
+  "additions": {
+    "continuumSensitivityAndConditionalCovariance": {
+      "geometryGuard": {
+        "Cygnus": {
+          "allQuadrantsAccept": {
+            "accepted": 8,
+            "falseAccept": 1,
+            "missedPass": 20,
+            "trueAccept": 7
+          },
+          "fullOnlyAccept": {
+            "accepted": 24,
+            "falseAccept": 5,
+            "missedPass": 8,
+            "trueAccept": 19
+          }
+        },
+        "M20": {
+          "allQuadrantsAccept": {
+            "accepted": 0,
+            "falseAccept": 0,
+            "missedPass": 0,
+            "trueAccept": 0
+          },
+          "fullOnlyAccept": {
+            "accepted": 0,
+            "falseAccept": 0,
+            "missedPass": 0,
+            "trueAccept": 0
+          }
+        },
+        "Orion": {
+          "allQuadrantsAccept": {
+            "accepted": 8,
+            "falseAccept": 0,
+            "missedPass": 10,
+            "trueAccept": 8
+          },
+          "fullOnlyAccept": {
+            "accepted": 16,
+            "falseAccept": 0,
+            "missedPass": 2,
+            "trueAccept": 16
+          }
+        }
+      },
+      "heldWindowSeparable": {
+        "1x1": {
+          "separable": {
+            "medianAbsoluteError": 0.10614695670407748,
+            "range": [
+              -0.204920779754729,
+              0.24660568911801817
+            ]
+          },
+          "spatialOnly": {
+            "medianAbsoluteError": 0.11655005689043013,
+            "range": [
+              -0.19951623727168044,
+              0.2492445775435359
+            ]
+          }
+        },
+        "3x3": {
+          "separable": {
+            "medianAbsoluteError": 0.16476390206416863,
+            "range": [
+              -0.3575006680629622,
+              0.5190633538168845
+            ]
+          },
+          "spatialOnly": {
+            "medianAbsoluteError": 0.1582775242624198,
+            "range": [
+              -0.3414833886424059,
+              0.5439986273658772
+            ]
+          }
+        },
+        "5x5": {
+          "separable": {
+            "medianAbsoluteError": 0.23327476423350646,
+            "range": [
+              -0.5339743297881105,
+              1.0170517847289737
+            ]
+          },
+          "spatialOnly": {
+            "medianAbsoluteError": 0.23692614022226127,
+            "range": [
+              -0.5103778346495323,
+              1.1029879023331453
+            ]
+          }
+        }
+      },
+      "heldWindowSpatial": {
+        "1x1": {
+          "heldApertureDiagonal": {
+            "medianAbsoluteFractionalError": 0.1165500568904303,
+            "rangeSigned": [
+              -0.19951623727168044,
+              0.2492445775435359
+            ]
+          },
+          "heldWindowAndApertureSpatial": {
+            "medianAbsoluteFractionalError": 0.046605038415416744,
+            "rangeSigned": [
+              -0.2569688616869332,
+              0.284197701041248
+            ]
+          },
+          "heldWindowSpatial": {
+            "medianAbsoluteFractionalError": 0.1165500568904303,
+            "rangeSigned": [
+              -0.19951623727168044,
+              0.2492445775435359
+            ]
+          },
+          "stat": {
+            "medianAbsoluteFractionalError": 0.07372956197155234,
+            "rangeSigned": [
+              -0.2715380383294701,
+              0.21823506400612125
+            ]
+          }
+        },
+        "3x3": {
+          "heldApertureDiagonal": {
+            "medianAbsoluteFractionalError": 0.28037664576008475,
+            "rangeSigned": [
+              -0.48858012397193995,
+              0.220121272014002
+            ]
+          },
+          "heldWindowAndApertureSpatial": {
+            "medianAbsoluteFractionalError": 0.14284517780712558,
+            "rangeSigned": [
+              -0.28574136960954466,
+              0.3983110303276627
+            ]
+          },
+          "heldWindowSpatial": {
+            "medianAbsoluteFractionalError": 0.15827752426241987,
+            "rangeSigned": [
+              -0.341483388642406,
+              0.5439986273658775
+            ]
+          },
+          "stat": {
+            "medianAbsoluteFractionalError": 0.2802799093395072,
+            "rangeSigned": [
+              -0.5022502381248901,
+              0.006913247285747159
+            ]
+          }
+        },
+        "5x5": {
+          "heldApertureDiagonal": {
+            "medianAbsoluteFractionalError": 0.4253915507595945,
+            "rangeSigned": [
+              -0.6368507212607402,
+              -0.04852012544793061
+            ]
+          },
+          "heldWindowAndApertureSpatial": {
+            "medianAbsoluteFractionalError": 0.35630569599460193,
+            "rangeSigned": [
+              -0.3906457404734346,
+              0.5509558455176702
+            ]
+          },
+          "heldWindowSpatial": {
+            "medianAbsoluteFractionalError": 0.23692614022226116,
+            "rangeSigned": [
+              -0.5103778346495325,
+              1.1029879023331453
+            ]
+          },
+          "stat": {
+            "medianAbsoluteFractionalError": 0.39869289729199303,
+            "rangeSigned": [
+              -0.6420302327384093,
+              -0.20636147739253763
+            ]
+          }
+        }
+      },
+      "jointLineCovariance": {
+        "conditionalSigma": [
+          4.7329015875418744e-05,
+          0.0004420384525297964
+        ],
+        "epochComparisons": 40,
+        "minimumSharedFitEpochCorrelation": 0.9999999998445339
+      },
+      "limits": [
+        "The modeled line removal does not isolate a calibrated continuum.",
+        "The geometric forecast does not eliminate false acceptance in the independent field.",
+        "Local AR1 line errors and held continuum covariance tests are conditional. They cannot be treated as independent multipliers."
+      ],
+      "m20Line": {
+        "correlations": {
+          "high": -0.3009186667596507,
+          "low": -0.3137189619088112,
+          "mid": -0.3076922500099358,
+          "planeAndRI": -0.3651158587933229
+        },
+        "ratio": {
+          "high": 0.20081527646324357,
+          "low": 0.1625410249576088,
+          "mid": 0.1816781507104262
+        }
+      }
+    }
+  },
+  "baseVersion": "1.171",
+  "delivery": {
+    "completeGithubTransferVerified": false,
+    "finalKnowledgeAccepted": false,
+    "historicalV1146": {
+      "bytes": 35754463,
+      "sha256": "16276ed6372b09cec3f600cb0a0f77359b95c47c6367b42d98e0dd09d4d345fd"
+    },
+    "interimV1171": {
+      "bytes": 103445718,
+      "sha256": "25be4e999a09fecf4f883c7896714161e6c87ad177d30642abe160f58f9332f3"
+    },
+    "publicDocumentationUpdated": true,
+    "requiredForFullRemoteReadback": [
+      "Confirm the exact recipients, permitted use, repository and external data scope",
+      "Publish the authorized bytes via a suitable private or public carrier",
+      "Download the published object independently and verify the full capsule and reconstructed knowledge digest"
+    ]
+  },
+  "dependencies": {
+    "githubDelivery": [
+      {
+        "dependency": "Owner and applicable source conditions",
+        "evidence": "Authenticated Owner decision with scope and rights that match the original capsule.",
+        "pending": "Confirm destination, recipients and permitted use for mixed contents."
+      },
+      {
+        "dependency": "Approved distribution scope",
+        "evidence": "Fresh download with original ZIP digest and independent knowledge-file verification.",
+        "pending": "Transfer approved bytes and reconstruct them with only remotely supplied inputs."
+      }
+    ],
+    "nativeExecution": [
+      {
+        "dependency": "Windows administrative context",
+        "evidence": "Restricted Session 0 exchange, DPAPI, cleanup and independent canonical-state readback.",
+        "pending": "Run the corrected v2 SCM witness in elevated Windows PowerShell 5.1 on DSG-Shared.",
+        "witnessWrapperSha256": "6aec845f24030eb138a148bf985e5cd36b53c6c51ea4c06efa846e0c10bd9b0a"
+      },
+      {
+        "dependency": "Session 0 qualification",
+        "evidence": "Actual restricted-token channels and role-bound observer evidence, then ARB and RQ on exact complete bytes.",
+        "pending": "Qualify the complete launcher through the attested signer and observer."
+      },
+      {
+        "dependency": "Exact approved launch chain",
+        "evidence": "Recorded live R4 admission, native window/output/exit and the authenticated release.",
+        "pending": "Obtain coordinator admission before the PixInsight orientation probe."
+      },
+      {
+        "dependency": "Verified native orientation",
+        "evidence": "Approved orientation provenance, exact signed plan, new R4 decision, reproducible scientific outcomes.",
+        "pending": "Bind the released orientation layout to the separate reviewed science plan."
+      }
+    ]
+  },
+  "finalKnowledgeAccepted": false,
+  "parentSha256": "9e8376e4da6171c3dbde165de1b213c44c84fa6372d88abdb475e7405a1c443d",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V321",
+  "scientificClosures": 0
+}

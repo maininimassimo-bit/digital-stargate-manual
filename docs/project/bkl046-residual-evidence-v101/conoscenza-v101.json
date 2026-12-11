@@ -1,0 +1,187 @@
+{
+  "baseDeliverySha256": "65511eaafd15af1ea7c7f07cdd90d7947d622b6d6f88b31f022e9ac2399c4c0d",
+  "baseLocatorSha256": "a4a9a6e50e67dde0a38251685e08a3bdd04aaa6ad5a07e45eac82cb222adb7dc",
+  "baseVersion": "1.171",
+  "finalKnowledgeAccepted": false,
+  "findings": {
+    "program12333": {
+      "centeringSensitivity": {
+        "commonCenterStableAbove3": 3,
+        "contrasts": 48,
+        "frames": 33,
+        "independentCenterStableAbove3": 0,
+        "largestIndependentMovementMmag": 31.591485828677833,
+        "minimumSharedOffsets": 13,
+        "nominalAbove3": 10,
+        "validOffsetCount": 791
+      },
+      "fixedRadiusRepeatability": {
+        "betweenVisits": {
+          "contrasts": 48,
+          "countsAbove3": {
+            "errOnly": 10,
+            "medianMad": 10,
+            "medianSector": 10
+          },
+          "maxAbsoluteMmag": 31.737753305903652,
+          "medianAbsoluteMmag": 7.177481296681663
+        },
+        "betweenVisitsByChip": {
+          "1": {
+            "contrasts": 45,
+            "countsAbove3": {
+              "errOnly": 10,
+              "medianMad": 10,
+              "medianSector": 10
+            },
+            "maxAbsoluteMmag": 31.737753305903652,
+            "medianAbsoluteMmag": 7.664701678385427
+          },
+          "2": {
+            "contrasts": 3,
+            "countsAbove3": {
+              "errOnly": 0,
+              "medianMad": 0,
+              "medianSector": 0
+            },
+            "maxAbsoluteMmag": 2.31883668135265,
+            "medianAbsoluteMmag": 2.316301020276569
+          }
+        },
+        "withinVisit": {
+          "contrasts": 9,
+          "countsAbove3": {
+            "errOnly": 2,
+            "medianMad": 2,
+            "medianSector": 2
+          },
+          "maxAbsoluteMmag": 17.972755762019915,
+          "medianAbsoluteMmag": 9.030444680475284
+        }
+      },
+      "fixedRadiusTriplets": 11,
+      "flcFiles": 120,
+      "hotPixelFootprints": [
+        {
+          "chip": 1,
+          "covered": 60,
+          "coveredVisits": 10,
+          "differentStatesWithinVisit": 0,
+          "distinctDarkReferences": 10,
+          "hot": 60,
+          "hotInsideRejectedCores": 0,
+          "hotVisits": 10,
+          "states": {
+            "HOT": 60,
+            "NO_CHIP": 60
+          },
+          "x": 245,
+          "y": 1792
+        },
+        {
+          "chip": 1,
+          "covered": 60,
+          "coveredVisits": 10,
+          "differentStatesWithinVisit": 0,
+          "distinctDarkReferences": 10,
+          "hot": 6,
+          "hotInsideRejectedCores": 0,
+          "hotVisits": 1,
+          "states": {
+            "HOT": 6,
+            "NO_CHIP": 60,
+            "NO_HOT_BIT": 54
+          },
+          "x": 248,
+          "y": 1789
+        },
+        {
+          "chip": 2,
+          "covered": 60,
+          "coveredVisits": 10,
+          "differentStatesWithinVisit": 0,
+          "distinctDarkReferences": 10,
+          "hot": 12,
+          "hotInsideRejectedCores": 3,
+          "hotVisits": 2,
+          "states": {
+            "HOT": 12,
+            "NO_CHIP": 60,
+            "NO_HOT_BIT": 48
+          },
+          "x": 258,
+          "y": 258
+        }
+      ],
+      "nestedSupport": {
+        "anySaturation": 0,
+        "completenessAt5": {
+          "0": 19,
+          "1": 3,
+          "2": 3,
+          "3": 11
+        },
+        "frames": 59,
+        "hotBitInner": 10,
+        "hotBitOuter": 39,
+        "innerDQ": 17,
+        "noInvalidPixelButRejected": 0,
+        "outerDQ": 56,
+        "retainedRadii": {
+          "5": 42,
+          "none": 17
+        }
+      },
+      "qualifiedDualRadiusTriplets": 0,
+      "visits": 20
+    }
+  },
+  "parentSha256": "b4ec3421396e55f648c9c69d482baf026b8276b65771024b6526d61cad283512",
+  "remaining": "Independent comparisons at both apertures, systematic uncertainties, native admission and verified full corpus transfer.",
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V101",
+  "scientificClosures": 0,
+  "sourcePins": {
+    "centerGrid": {
+      "archiveSha256": "3874d57e5cd7962a89b3f92dbf8a65144b0f6421fd12789fd84a8c233449d54c",
+      "commit": "928d5dfbb8a8252aaf241cb2623c3345ed2d3dc3",
+      "gitBlob": "e2d6686a8ced767ebfb33ceffe93db3c876eba2e",
+      "path": "docs/project/bkl046-wfc3-grw70-12333-fixed-radius-centering-v1/riscontro.json",
+      "sha256": "54c52d157a1eb59aa1609160906643f90bba7d6dae4cd95aefd45e2f468b0ca3"
+    },
+    "fixedRadius": {
+      "archiveSha256": "69ae67cdeffc5d8dd936297d7de42ffe8c00dafd219acb6621c0519aaf41ef6d",
+      "commit": "ce1ec1040864f8953dba81db292a23dd2ca3fab4",
+      "gitBlob": "fd4ac789434ad18908c90201c219c184e7782a09",
+      "path": "docs/project/bkl046-wfc3-grw70-12333-fixed-radius-color-v1/riscontro.json",
+      "sha256": "c5cacba3738cfe569bba193d30b2088d869d5b7eeb42c90497a55481639f9539"
+    },
+    "gaia": {
+      "archiveSha256": "db8c9c2c265dfc36fab5386e45cce1ccb1db55b634d1a5e3e2ebd4ceca8691d2",
+      "commit": "eab1f4f99177191c5cc8687c102ca02745598393",
+      "gitBlob": "4a622e92577006c3228c3428e3789834ec53f649",
+      "path": "docs/project/bkl046-wfc3-grw70-12333-screening-v1/riscontro-gaia.json",
+      "sha256": "e875980faddb7a215bfa3b578ddae2b61f7dedfa2710934157397461b8ff3a99"
+    },
+    "hotFootprints": {
+      "archiveSha256": "577c9a538c8b78e07fbe5d825403c9dad6df2b2c92f366dde3c3bb9ce40062d5",
+      "commit": "b72171f855191a3fbbbb8ceeb8534590226cca83",
+      "gitBlob": "30b82f922c9b473bfbd3d764cbe4234d2b440efd",
+      "path": "docs/project/bkl046-wfc3-grw70-12333-hot-pixel-transfer-v1/riscontro.json",
+      "sha256": "3a398b428f81c10df202da3229004ad9e25682ad84a476799aa4dafdbaaa8115"
+    },
+    "nestedSupport": {
+      "archiveSha256": "45ddac46efacdfb3bdac426026aabd569fc85fab73d012ad47c628f5059e04d5",
+      "commit": "aa44ced89b4fab3bf9ec8acd71ee2d0fd411a39f",
+      "gitBlob": "0a0e16b79474963785b7cad32705a7f0b929717d",
+      "path": "docs/project/bkl046-wfc3-grw70-12333-nested-aperture-veto-v1/riscontro.json",
+      "sha256": "6f67ef43138e4b39274a2a2beb271ef55b04345131b27900c5162e9352b6c0de"
+    },
+    "screening": {
+      "archiveSha256": "db8c9c2c265dfc36fab5386e45cce1ccb1db55b634d1a5e3e2ebd4ceca8691d2",
+      "commit": "eab1f4f99177191c5cc8687c102ca02745598393",
+      "gitBlob": "d978c435f4856504b9940c0be35ce5651ef8227b",
+      "path": "docs/project/bkl046-wfc3-grw70-12333-screening-v1/riscontro.json",
+      "sha256": "58b20ab81e85342bcbbe73c3b76a1178bc4af1f442ef057d235ee728b18e0079"
+    }
+  }
+}

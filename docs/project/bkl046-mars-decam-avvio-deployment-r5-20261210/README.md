@@ -1,0 +1,5 @@
+# BKL-046 — Avvio controllato del firmatario SCM
+
+Il controllore riceve la richiesta esatta e l'impronta della policy. Verifica attestazione, pacchetto, permessi, prenotazione R4 viva e stato del servizio. Usa un blocco esclusivo Windows e un giornale NTFS per impedire un secondo avvio della stessa richiesta. Il risultato è associato all'esatto comando SCM. Dopo il completamento confermato ripristina il comando di commissioning. Un risultato incerto dopo l'ingresso nella chiamata di avvio conserva lo stato da ispezionare.
+
+Il collaudo ha usato il blocco Win32 e il giornale effettivi. Ha letto lo stato SCM del servizio installato e ha simulato le transizioni di avvio, cambio di PID, uscita e mancata risposta. Il servizio installato è rimasto fermo. Restano da qualificare la consegna dal launcher tramite il controllore amministrativo e l'esecuzione dal servizio in Sessione 0. Nessuna ammissione canonica e nessun avvio PixInsight.

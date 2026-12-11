@@ -1,0 +1,5 @@
+# BKL-046 MARS DECam — emissione del mandato SCM R5
+
+Il candidato costruisce il mandato a partire dalle revisioni verificate, dall'iscrizione monouso, dalla prenotazione osservata e dall'impronta dei byte originali del passaggio di consegne. Controlla di nuovo prenotazione, iscrizione e attestazione prima e dopo la firma. I valori NTFS a 64 bit rimangono nei byte originali e vengono interpretati dal verificatore Python. Prima di firmare, il candidato crea un record esclusivo su NTFS associato all'iscrizione. Un record incompleto non autorizza un altro tentativo.
+
+Il verificatore del pacchetto SCM R5 estratto ha accettato il mandato generato nel collaudo con chiavi effimere. La prova ha respinto una seconda emissione anche con una nuova istanza del firmatario, una prenotazione cambiata durante la firma e un'attestazione mancante. Il registro di consumo era effettivo su NTFS. L'osservazione della prenotazione e la custodia della chiave di produzione restano da qualificare nel servizio dedicato. Nessuna richiesta R4, installazione, avvio SCM o esecuzione PixInsight.

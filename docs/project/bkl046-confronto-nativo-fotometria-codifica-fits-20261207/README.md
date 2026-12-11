@@ -1,0 +1,7 @@
+# BKL-046 · Codifica FITS della fotometria
+
+I 28 FITS di Orione e M20 sono stati riletti con impronta e senza riscalatura. Tutte le immagini scientifiche hanno BITPIX −32 e tutte le maschere BITPIX 16, con BSCALE 1 e BZERO 0. I 49.896 DN dei timbri si conservano esattamente in Float32, e i 49.896 valori maschera si conservano reinterpretando i bit Int16 come UInt16. I DN dei timbri vanno da 168,56 a 5.878,78, quindi un'importazione normalizzata cambierebbe i valori da confrontare. Nei FITS verificati non si osserva il bit più significativo delle maschere; due casi artificiali esercitano quella decodifica.
+
+Il decoder verifica tipo e intervallo. La custodia deve confrontare anche l'impronta di ogni timbro per respingere un raster riscalato che conserva il tipo Float32. Due riletture di Astropy e due prove Node hanno prodotto byte identici. Le prove negative riguardano una riscalatura dichiarata, campioni non finiti o non rappresentabili e maschere fuori dal contratto Int16.
+
+Riprodurre intestazioni.json con verifica-fits.py dalla radice degli archivi. Eseguire node verifica.cjs intestazioni.json <timbri-riferimento> <nuovo-rapporto> usando fonti/timbri.json dell'archivio Kernel con SHA-256 72b3166f75e5759dffd089a812863aed7a7567d12930da9fc376710bdfba13e1. La rappresentazione restituita dalle finestre PixInsight deve ancora essere osservata e confrontata durante una prova ammessa.
