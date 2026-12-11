@@ -45,3 +45,11 @@ La convoluzione incrociata riduce il residuo tra i profili stellari di almeno il
 Applicando i due metodi alla misura Hα su supporto comune, il contrasto nell’apertura piena resta negativo entro 3″ e positivo entro 5″ in entrambe le visite. Entro 5″, la differenza visita 02 meno visita 01 è positiva senza convoluzione e diventa negativa nei sei scenari di convoluzione incrociata e nei sei scenari con kernel uguale. Solo F658N e F660N sono convolute. Lo studio misura la sensibilità del confronto tra visite e lascia aperta la qualifica del flusso fisico.
 
 [Riscontri e impronte degli archivi](N11B-ACS-PSF-comune-Halpha-riscontro.json)
+
+## Rumore di lettura e rumore fotonico su DECam S12
+
+Nelle differenze fra coppie di esposizioni, il rapporto tra varianza misurata e varianza a pixel indipendenti in aperture quadrate di 16 pixel per lato è 2,34–6,30 nei dark da 300 s e 0,97–1,06 nei flat di cupola. Nei dark la varianza varia fortemente fra amplificatori e coppie. Il test non isola la sola elettronica di lettura.
+
+Fra le 13 pose brevi di cielo, tre in banda g soddisfano su entrambi gli amplificatori il criterio nominale di regime misto. Nelle differenze spaziali, la varianza in queste tre pose è 0,99–1,05 volte la previsione nominale a distanze da 1 a 8 pixel. Le sette pose in u ricadono nel regime prevalentemente di lettura secondo i valori nominali degli header. Le pose brevi hanno puntamenti diversi, quindi il confronto lascia aperta una misura temporale appaiata dei due contributi. Il nuovo riscontro riporta la notte corretta ricavata dalla directory d’archivio.
+
+[Riscontri e impronte degli archivi](DECam-S12-regimi-rumore-riscontro.json) · [Archivio NOIRLab](https://astroarchive.noirlab.edu/)
