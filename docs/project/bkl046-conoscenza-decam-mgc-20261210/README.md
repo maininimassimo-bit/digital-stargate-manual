@@ -257,3 +257,11 @@ Il controllo usa DATE-OBS come inizio della posa, EXPTIME per la durata e l'ulti
 Su 208 FITS sintetici a pieno formato ha riconosciuto una posa il cui inizio rientrava nella sessione ma la cui fine oltrepassava la chiusura. La campagna reale richiede ancora la conferma del significato di DATE-OBS e dell'orologio Eagle. I rapporti si collegano tramite l'impronta del manifesto.
 
 [Riscontro del collaudo](BKL051-QHY695A-intervalli-fits-riscontro.json)
+
+## BKL-051, doppia custodia della campagna QHY695A
+
+Il lotto viene pubblicato separatamente su H e K dopo la verifica delle impronte. Il nome include lo SHA-256 del manifesto. Una copia completa riletta viene riusata dopo un'interruzione. Una copia differente viene conservata e respinta.
+
+La prova ha usato 208 file sintetici di trasporto su H e K fisici, con identificativi volume distinti. Ha verificato la ripresa da una sola copia, il rifiuto di un file alterato e l'assenza di modifiche agli ingressi originali. I file della prova sono segnaposto per il trasporto. La verifica del formato, del tempo di acquisizione e del risultato scientifico usa i rispettivi collaudi.
+
+[Riscontro del collaudo](BKL051-QHY695A-archiviazione-riscontro.json)
