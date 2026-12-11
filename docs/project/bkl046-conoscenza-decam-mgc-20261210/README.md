@@ -95,3 +95,11 @@ Il modulo di identità di v9 coincide byte per byte con quello corretto in v7. I
 La revisione ARB indipendente ha chiesto modifiche per l'uso sulla catena comune R18 composta. Il candidato v9 richiede gli identificativi della catena R4 storica, inclusi manifest comune e adattatore. Serve un nuovo soggetto che vincoli le impronte del coordinatore composto, seguito da collaudo integrato in replica e nuova revisione. RQ resta in attesa dell'esito ARB sul nuovo soggetto.
 
 [Riscontro di riproduzione ed esito tecnico](Drizzle-v9-linea-identita-R4-riscontro.json)
+
+## Revisione tecnica del primo pilota MARS/MGC
+
+La replica di R14 ha verificato 99 componenti e trattenuto 101 file. I casi con soggetto storico, piano diverso o revisioni mancanti si sono fermati prima dell'apertura del canale. Il preflight SCM R3 ha verificato archivio e runtime dalla sessione interattiva. La qualifica del token ristretto in Sessione 0 rimane da eseguire.
+
+ARB ha chiesto modifiche per l'uso del pilota sulla catena comune R18 composta. L'osservatore di R14 richiede ancora i byte del coordinatore storico. Il launcher originale, il passaggio al custode e il relativo protocollo sono inoltre in fascicoli separati. Il nuovo soggetto deve vincolarli insieme e provare in replica la sequenza integrata di avvio, chiusura e rilascio, mantenendo il piano di una sola invocazione sul FITS originale di Orione.
+
+[Prerequisiti misurati ed esito ARB tecnico](MGC-R14-prerequisiti-riscontro.json)
