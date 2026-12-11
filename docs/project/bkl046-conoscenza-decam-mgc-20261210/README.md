@@ -63,3 +63,11 @@ Lo stesso testimone in memoria ha interrotto stdin, stdout e stderr durante il b
 Il controllo varia solo l'adattatore. Restano aperti il collaudo con il custode effettivo, l'ammissione R4 e la validazione scientifica.
 
 [Casi, esiti e impronte degli adattatori](R18-confronto-adapter-riscontro.json)
+
+## Versioni della conoscenza a input fisso
+
+Lo stesso modello locale ha risposto a otto domande con tre seed. Domande, opzioni, istruzioni e impostazioni sono identiche tra le prove. Cambiano solo gli estratti verificati di v415 e v416. Le risposte corrette sono 21 su 24 con v415 e 23 su 24 con v416. Le domande coprono dati presenti in entrambe le versioni, dati aggiunti in v416 e lo stato delle chiusure scientifiche.
+
+Il confronto misura l'uso degli estratti su otto domande. Restano da verificare la consultazione delle versioni complete, la generalizzazione su dati osservati e la prova scientifica nativa.
+
+[Domande, seed appaiati, esiti e impronte](IA-conoscenza-input-fisso-riscontro.json)
