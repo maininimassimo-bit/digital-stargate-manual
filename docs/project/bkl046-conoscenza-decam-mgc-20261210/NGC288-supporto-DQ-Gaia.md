@@ -184,3 +184,11 @@ Le due associazioni NGC 288 includono ciascuna una posa da 10 s e quattro da 130
 La classe da 520 s, priva della sola posa breve, non ha finestre che soddisfano la soglia fissata di 128 pixel per ciascuna classe confrontata. Le zone misurate condividono finestre di cielo, ma occupano posizioni diverse. I tempi ricavati da CTX indicano la durata delle pose contribuenti. I pesi effettivi restano quelli del prodotto drizzle.
 
 [Riscontro e impronte dell’archivio](NGC288-rumore-copertura-variabile-riscontro.json) · [Documentazione DrizzlePac su WHT e CTX](https://www.stsci.edu/scientific-community/software/drizzlepac/frequently-asked-questions)
+
+## Sorgente puntiforme sovrapposta a emissione estesa
+
+Su 55 riquadri di fondo DRC di NGC 288, abbiamo iniettato una componente estesa gaussiana o esponenziale e una sorgente puntiforme Moffat a distanza di 0, 2 o 4 pixel. Su 1.320 combinazioni per metodo, il flusso puntiforme è recuperato entro il 10% in 103 casi con il solo fit puntiforme, in 345 con un profilo esteso errato e in 726 con quello noto dalla simulazione. Nei controlli con sorgente puntiforme assente, le stime superano la soglia diagnostica di 7,5 unità di dispersione del singolo pixel rispettivamente in 1.212, 674 e 336 casi su 1.320.
+
+Le combinazioni riusano i medesimi fondi. I centri e le larghezze sono forniti al fit e il segnale iniettato è privo di rumore di conteggio aggiuntivo. La soglia diagnostica è espressa in unità di fondo, senza una calibrazione di significatività. Restano da verificare il recupero su sorgenti osservate e il comportamento nella prova nativa.
+
+[Misure per riquadro e impronte](NGC288-sovrapposizione-estesa-riscontro.json)
