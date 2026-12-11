@@ -125,3 +125,11 @@ La replica usava un registro temporaneo e il manifest R18 in bozza. La prenotazi
 Il controllo legge il rapporto firmato e lo confronta con le soglie del piano Orion e con le impronte dei tre prodotti riportate nella ricevuta. Verifica anche gli scarti WCS registrati e le impostazioni lette prima e dopo MGC. Due esecuzioni su un dossier di replica hanno respinto cinque alterazioni delle misure o dei riferimenti ai prodotti. Il descrittore e le impostazioni della replica appartengono a un altro dossier. Restano da verificare sulle uscite native del piano Orion i parametri effettivi e i risultati scientifici.
 
 [Rapporto e impronte del collaudo](MGC-criteri-pilota-replica-riscontro.json)
+
+## Passaggio Drizzle al custode R18 in replica
+
+Su DSG-Shared, il percorso Drizzle con le impronte aggiornate e il custode R18 hanno associato un processo testimone usando PID e ora di creazione. Il file di layout di 12 byte coincideva con il descrittore. Dopo l'uscita normale del testimone, il custode ha emesso la ricevuta di rilascio del registro temporaneo. Alterando un byte del layout, la prenotazione e rimasta trattenuta. Anche il cambiamento dell'autorita simulata ha conservato la prenotazione e ha impedito di inviare la richiesta al testimone.
+
+Le autorizzazioni erano simulate e il test si e svolto su file temporanei. Il layout sara verificato in PixInsight quando sara disponibile il pacchetto R18 firmato, installato e ammesso dal coordinatore. Il caso DrizzleIntegration resta da provare separatamente.
+
+[Rapporto e impronte del collaudo](Drizzle-passaggio-R18-replica-riscontro.json)
