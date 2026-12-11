@@ -25,3 +25,9 @@ Sulle stesse pose si misurano aperture da 2 e 4 pixel, con anello da raggio + 2 
 La dispersione misura i residui in aperture selezionate come fondo e include effetti residui del cielo. Il denominatore assume ERR diagonali. Le aperture per i due raggi appartengono agli stessi campi e il confronto lascia aperta la stima della covarianza.
 
 [Riscontro con misure per esposizione e raggio](NGC288-rumore-nativo-aperture-pose-lunghe.json).
+
+## Trasferimento della covarianza tra visite
+
+La correlazione spaziale è stimata separatamente per chip e prodotto sulle finestre valide di una visita. La diagonale è normalizzata a 1. La matrice ottenuta viene applicata ai pesi firmati delle aperture e agli ERR dell’altra visita, conservando lo stesso supporto usato per il confronto diagonale. Le visite condividono il campo e la selezione del fondo è condizionata al FLT.
+
+La dispersione robusta normalizzata si avvicina a 1 in 28 dei 32 gruppi esposizione–prodotto–raggio. L’intervallo dei gruppi passa da 1,076–1,491 con i soli ERR diagonali a 0,703–1,032 con la correlazione trasferita. La deviazione standard prevista aumenta di un fattore mediano tra 1,202 e 1,778 secondo il gruppo. Alcuni gruppi rivelano una sovrastima del rumore. Restano aperte la calibrazione assoluta e la generalizzazione ad altri campi o al rumore dopo ricampionamento. [Misure per gruppo e coefficienti per chip](NGC288-covarianza-aperture-due-visite.json).
