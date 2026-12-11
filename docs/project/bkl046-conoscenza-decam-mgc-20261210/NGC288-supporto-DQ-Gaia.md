@@ -208,3 +208,11 @@ Per le stesse dieci sorgenti Gaia in due pose F606W, abbiamo confrontato il mode
 Il modello alla posizione della sorgente ottiene un errore inferiore per tutte le dieci sorgenti in ciascuna visita, rispetto a entrambi i controlli. Rispetto al centro del chip, la riduzione mediana dell'RMS pesato per sorgente è 0,569 nella prima visita e 0,600 nella seconda. Il confronto riguarda un solo filtro, due pose e le stesse dieci sorgenti. La dipendenza cromatica, la trasferibilità ad altri campi e la prova PixInsight restano da verificare.
 
 [Misure per sorgente e per posa](NGC288-ePSF-campo-riscontro.json)
+
+## Filamenti deboli e componenti diffuse
+
+Su 55 riquadri di fondo DRC di NGC 288 abbiamo iniettato segnali analitici a tre livelli e due orientamenti. A un picco di 0,75 volte la dispersione robusta locale del singolo pixel, la frazione mediana di flusso recuperato per i filamenti è pari al 70,9–71,5% dopo sottrazione di un piano e al 42,5–43,6% dopo sottrazione di una quadratica. La componente ampia conserva circa l'1% del flusso integrato con il piano e presenta un residuo integrato negativo con la quadratica.
+
+Per la componente ampia, il punteggio calcolato sulla forma nota supera la soglia empirica ricavata dall'altra visita in 46 su 52 e 47 su 58 combinazioni con il piano. I corrispondenti controlli senza iniezione superano la soglia in 2 e 5 casi. Il punteggio può quindi superare la soglia anche quando quasi tutto il flusso integrato è stato sottratto. I due orientamenti riusano lo stesso fondo e i centri sono noti. Il risultato non stima la significatività di una rilevazione alla cieca né il comportamento del processo nativo MGC.
+
+[Misure per riquadro, controlli senza iniezione e soglie trasferite](NGC288-filamenti-deboli-riscontro.json)
