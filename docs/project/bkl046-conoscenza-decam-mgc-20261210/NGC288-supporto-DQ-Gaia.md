@@ -176,3 +176,11 @@ Sulla curva pubblica SVO ACS/WFC F606W abbiamo applicato perturbazioni controlla
 Nel confronto con i residui fotometrici dei mosaici, il 90° percentile dello scarto logaritmico a raggio 20 pixel scende al massimo di 0,34 punti percentuali, da 6,64 a 6,30, sulle 37 sorgenti misurabili a quel raggio. A raggio 6 pixel non si osserva un miglioramento sulle 43 sorgenti. Le perturbazioni sono ipotesi di stress del modello. Il calcolo lascia aperta la calibrazione del flusso assoluto e non stima una correzione della risposta per le due visite.
 
 [Riscontri e impronte degli archivi](NGC288-F606W-passabanda-riscontro.json) · [Risposta SVO ACS/WFC F606W](https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=HST%2FACS_WFC.F606W) · [Spettri Gaia XP di GAVO](https://dc.zah.uni-heidelberg.de/tableinfo/gdr3spec.spectra)
+
+### Rumore del fondo al variare della copertura
+
+Le due associazioni NGC 288 includono ciascuna una posa da 10 s e quattro da 130 s. Abbiamo ricavato il tempo cumulativo dai contributi identificati nella mappa CTX e confrontato nella stessa finestra zone da 400 s e da 530 s. In 214–245 finestre per prodotto, il rapporto mediano della varianza robusta è 1,25–1,30 nei quattro mosaici DRZ e DRC. Il rapporto 530/400, atteso per una varianza inversamente proporzionale al tempo, è 1,325. Il rapporto mediano dei pesi WHT è circa 0,755.
+
+La classe da 520 s, priva della sola posa breve, non ha finestre che soddisfano la soglia fissata di 128 pixel per ciascuna classe confrontata. Le zone misurate condividono finestre di cielo, ma occupano posizioni diverse. I tempi ricavati da CTX indicano la durata delle pose contribuenti. I pesi effettivi restano quelli del prodotto drizzle.
+
+[Riscontro e impronte dell’archivio](NGC288-rumore-copertura-variabile-riscontro.json) · [Documentazione DrizzlePac su WHT e CTX](https://www.stsci.edu/scientific-community/software/drizzlepac/frequently-asked-questions)
