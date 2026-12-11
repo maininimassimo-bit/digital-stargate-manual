@@ -295,3 +295,9 @@ La prova si ferma alla costruzione e verifica degli ingressi del custode. Instal
 Tre prenotazioni consecutive alternano BKL-051 e BKL-046 MARS/ZTF sullo stesso registro NTFS di replica. In ogni fase, mentre il processo testimone originario era attivo, il secondo custode ha ricevuto WinError 32 e i record sono rimasti intatti. Dopo l'uscita del testimone, il custode ha scritto la ricevuta di rilascio verificata e l'altro client ha ottenuto una prenotazione distinta. Il risultato si e ripetuto in due esecuzioni. Il collaudo ha usato il codice del coordinatore revisionato, un CURRENT di replica e processi Python testimone. Restano da qualificare l'installazione di produzione, il preflight e l'ammissione R4 per la prima prova nativa.
 
 [Riscontro del collaudo](R18-R2-contesa-registro-replica-riscontro.json)
+
+## BKL-051: predizione della varianza M51 a filtro escluso
+
+Stimando il modello su quattro filtri e prevedendo il quinto, l'errore quadratico medio relativo a pieno campo e 0,502% con intercetta libera e 0,681% con intercetta ancorata al bias storico. Nella regione centrale vale 0,501% e 0,796%. L'ordine si conserva usando solo i punti di interpolazione, compensando l'illuminazione, e in tutte le 3.125 combinazioni che escludono una coppia per filtro. Il confronto quantifica la trasferibilita tra i cinque filtri del campione storico. La calibrazione del gain fisico richiede acquisizioni indipendenti a piu livelli con dark appaiati.
+
+[Riscontro numerico](BKL051-M51-varianza-filtro-escluso-riscontro.json)
