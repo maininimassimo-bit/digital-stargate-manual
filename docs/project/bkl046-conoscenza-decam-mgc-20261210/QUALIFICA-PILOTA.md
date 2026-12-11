@@ -11,3 +11,13 @@ Aggiornamento dell’11 dicembre 2026 per il pilota DECam r di Orione. L’inven
 | Pacchetto di qualifica SCM | La prova dai file estratti ha ottenuto tre riscontri grafici, due firme DPAPI e la ricevuta di rilascio del registro R4 di prova. Il processo di prova operava con il token interattivo. | `7965b716485a99769725f905a9ba48e79e0fe24081ab6ba3bfab2613e33b6c4f` |
 
 La qualifica in sessione 0 attende il consenso Windows. Per la prova nativa servono inoltre l’attestazione specifica, le ricevute operative ARB e RQ e l’ammissione R4. La validazione scientifica richiede ancora che PixInsight produca le due immagini dalla stessa invocazione e che vengano verificati la formula di correzione e il significato fisico della scala numerica. [Coordinamento e attestazioni](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/659)
+
+## Separazione del fondo additivo e del guadagno spaziale
+
+Le forme spaziali del banco provengono dai residui DECam di due esposizioni di Orione. Costruiamo anche il caso limite in cui fondo additivo e guadagno hanno esattamente la stessa forma. Ripetendo una sola illuminazione, il sistema ha rango 1 e ampiezze additive e moltiplicative diverse producono le stesse immagini. Due illuminazioni distinte rendono il sistema risolvibile nel modello con forme note.
+
+In 400 repliche per condizione con rumore simulato di 30 ADU per campione e termini iniettati da 100 ADU, i livelli 0,99 e 1,01 producono un 95° percentile dell’errore assoluto di circa 261–291 ADU sui due coefficienti. Con livelli 0,75 e 1,25 l’intervallo scende a circa 10–10,5 ADU. Nel caso ideale di un buio e un flat, con livelli 0 e 1, resta fra circa 3,2 e 5,2 ADU.
+
+Le forme, i livelli e il rumore sono noti al banco. Il risultato quantifica l’identificabilità numerica e l’amplificazione del rumore. La risposta del modello MGC nativo e la calibrazione del guadagno fisico richiedono ancora evidenza.
+
+[Riscontro e impronte dell’archivio](MGC-identificabilita-additivo-guadagno-riscontro.json)
