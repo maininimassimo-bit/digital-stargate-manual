@@ -367,3 +367,9 @@ Il controllo appaiato ha ridotto da quattro a due i thread di elaborazione del p
 Il confronto ha inviato 32 richieste appaiate allo stesso modello locale, passando da completamento diretto a interfaccia chat. Il template restituito dal server coincide byte per byte con il prompt costruito dal client. Tutte le sequenze di token ottenute con il tokenizer coincidono e corrispondono per lunghezza al conteggio del prompt nell'interfaccia chat. Tutte le risposte coincidono, con 12 corrette su 16 per v415 e 14 su 16 per v416. L'interfaccia chat non restituisce i parametri effettivi del campionatore. Il risultato copre il campione a scelta vincolata su un seed e un backend locale.
 
 [Riscontro del confronto](BKL046-conoscenza-adattatori-locali-riscontro.json)
+
+## R18, collaudo amministrativo della replica R5
+
+Su DSG-Shared, R5 ha superato la preparazione elevata e la verifica separata con il token ordinario di DSGSetup. La correzione usa la forma canonica per tre descrittori ACL equivalenti verificati da ARB e RQ. Il token ordinario legge la chiave HKLM64 di replica, apre il lock in esclusiva e crea, rilegge e rimuove il record testimone. I tentativi di modifica amministrativa sono respinti. La rilettura del CURRENT canonico conferma la baseline precedente. Il risultato riguarda la replica amministrativa e non conferisce ammissione R4.
+
+[Riscontro del collaudo](R18-R5-collaudo-amministrativo-replica-riscontro.json)
