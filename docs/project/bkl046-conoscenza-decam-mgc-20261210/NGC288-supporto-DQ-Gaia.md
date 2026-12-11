@@ -64,3 +64,11 @@ Con distanza massima di 0,32 pixel, il controllo copre 209.505 corrispondenze in
 Il fondo residuo contiene una componente condivisa fra associazioni. Il confronto non separa struttura celeste, errori di calibrazione comuni e altre cause condivise. Il rapporto osservato non è una correzione universale da sottrarre alla varianza dei mosaici.
 
 [Riscontro e impronte dell’archivio](NGC288-covarianza-incrociata-riscontro.json)
+
+## Ripetibilità fotometrica fra i mosaici di NGC 288
+
+Per 95 sorgenti Gaia isolate secondo il catalogo e misurabili in entrambe le associazioni, confrontiamo i flussi DRZ e DRC con raggi da 6 e 12 pixel e due anelli di fondo. I prodotti di ogni associazione condividono la maschera dell’apertura. Centriamo ciascuna apertura sulle coordinate Gaia all’epoca della posa e calcoliamo le aree frazionarie senza interpolare SCI. Per ciascuna combinazione, 93 sorgenti su 95 differiscono al massimo del 5% fra associazioni. Il 90° percentile dello scarto assoluto va da 1,56% a 1,77%. In ciascuna associazione, la differenza mediana DRC meno DRZ va da +0,20% a +0,33%.
+
+Tre sorgenti superano il 5% in almeno una combinazione. Il riscontro sulle dieci singole pose FLC mantiene i criteri di qualità del rivelatore e documenta gli scarti per raggio e fondo. Per la sorgente con scarto intorno al −11,8% nei mosaici, passa tutti i criteri una sola posa per associazione. Questo campione è insufficiente per attribuire lo scarto a variabilità stellare o per usare il confronto come calibrazione assoluta.
+
+[Riscontri e impronte degli archivi](NGC288-ripetibilita-fotometrica-mosaici-riscontro.json)
