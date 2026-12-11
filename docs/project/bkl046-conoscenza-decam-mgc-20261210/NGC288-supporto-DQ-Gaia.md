@@ -152,3 +152,11 @@ Sul mosaico `j9l9ad010`, l’estrazione in sola lettura ha lasciato invariato il
 Il controllo di 412 misure di apertura su 103 sorgenti Gaia non rileva differenze nei flussi calcolati. Il riscontro riguarda la riproducibilità numerica su questa seconda associazione e sulle aperture selezionate. La calibrazione assoluta del flusso resta aperta.
 
 [Riscontri e impronte degli archivi](NGC288-replica-mosaico-j9l9ad010-riscontro.json)
+
+### Controlli PSF sui pixel nativi ACS/WFC e DECam
+
+Su 20 ritagli delle pose ACS/WFC F606W di NGC 288, due ritagli hanno larghezze sotto 2 pixel in tutti i fit analitici a profilo gaussiano e Moffat. Nessuna sorgente soddisfa il criterio in entrambe le pose. Il modello ePSF ufficiale ACS/WFC SM3, interpolato per posizione nel proprio chip, produce un residuo ponderato più basso di entrambi i modelli analitici in tutti i 40 confronti sui pixel esclusi dal fit. Il risultato riguarda i ritagli selezionati. La larghezza del modello empirico e la ripetibilità del criterio sotto 2 pixel restano da verificare separatamente.
+
+Il controllo separato su 31 stelle DECam ricampiona per stella, tenendo fisse tre visite per ciascuno dei due campi. Per l’estensione ellittica rispetto al fit circolare, gli intervalli bootstrap al 95% includono zero sia sui ritagli interi sia sulle ali. Le larghezze circolari stimate sono tutte superiori a 2 pixel.
+
+[Riscontri e impronte degli archivi](NGC288-DECam-PSF-riscontro.json) · [Libreria PSF ACS/WFC di STScI](https://www.stsci.edu/hst/instrumentation/acs/data-analysis/psf)

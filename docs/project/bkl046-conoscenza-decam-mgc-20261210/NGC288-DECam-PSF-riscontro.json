@@ -1,0 +1,218 @@
+{
+  "schema": "BKL046_ACS_DECAM_PSF_COMPARISON_KNOWLEDGE_V1",
+  "decam": {
+    "schema": "BKL046_DECAM_PSF_STAR_CLUSTER_SENSITIVITY_V1",
+    "sourceArchiveSha256": "6d807ba8451304f188b806a2daab3f1f037edd9ea408cfe45a054524f3ffc715",
+    "sourceReportSha256": "457a567622567e2d184b917c69012bdcd55b2c253ae50d67c4d6978333aef18e",
+    "bootstrapReplicates": 20000,
+    "seed": 6012411,
+    "scope": "Star-cluster resampling within each of two archived fields; three visits held fixed per field; paired held-out error changes; no field-population inference or native validation",
+    "scientificClosures": 0,
+    "fields": {
+      "NGC1291": {
+        "stars": 18,
+        "stamps": 54,
+        "circularFittedFwhmPixels": {
+          "minimum": 2.85,
+          "maximum": 5.35,
+          "foldsBelowTwoPixels": 0,
+          "folds": 108
+        },
+        "comparisons": {
+          "full:shapeExtension-minus-circular": {
+            "meanPerStar": 7.201195387350238e-06,
+            "conditionalBootstrap95": [
+              -1.6839010182263716e-05,
+              3.2550772599532736e-05
+            ],
+            "excludeVisitMean": {
+              "c4d_160205_020003": 1.0801793081025357e-05,
+              "c4d_171212_053832": 2.216721004454806e-05,
+              "c4d_181106_080357": -1.1365416963522703e-05
+            },
+            "improvedStars": 1,
+            "tiedStars": 14,
+            "worsenedStars": 3
+          },
+          "full:circular-minus-historicCircular": {
+            "meanPerStar": -0.011424818939636466,
+            "conditionalBootstrap95": [
+              -0.016126666636848603,
+              -0.007353477831541379
+            ],
+            "excludeVisitMean": {
+              "c4d_160205_020003": -0.0066751171896256775,
+              "c4d_171212_053832": -0.015318189805390578,
+              "c4d_181106_080357": -0.012281149823893145
+            },
+            "improvedStars": 17,
+            "tiedStars": 0,
+            "worsenedStars": 1
+          },
+          "wings:shapeExtension-minus-circular": {
+            "meanPerStar": 0.00012357462717911522,
+            "conditionalBootstrap95": [
+              -2.3226356115550274e-05,
+              0.0003513569532007843
+            ],
+            "excludeVisitMean": {
+              "c4d_160205_020003": 0.00018536194076867286,
+              "c4d_171212_053832": 0.0002152525952188149,
+              "c4d_181106_080357": -2.9890654450142042e-05
+            },
+            "improvedStars": 1,
+            "tiedStars": 14,
+            "worsenedStars": 3
+          },
+          "wings:circular-minus-historicCircular": {
+            "meanPerStar": -0.04064270073459437,
+            "conditionalBootstrap95": [
+              -0.0601395875420742,
+              -0.024048798519635428
+            ],
+            "excludeVisitMean": {
+              "c4d_160205_020003": -0.016085222711200137,
+              "c4d_171212_053832": -0.05655851996973507,
+              "c4d_181106_080357": -0.049284359522847904
+            },
+            "improvedStars": 17,
+            "tiedStars": 0,
+            "worsenedStars": 1
+          }
+        }
+      },
+      "NGC253": {
+        "stars": 13,
+        "stamps": 39,
+        "circularFittedFwhmPixels": {
+          "minimum": 2.35,
+          "maximum": 3.94,
+          "foldsBelowTwoPixels": 0,
+          "folds": 78
+        },
+        "comparisons": {
+          "full:shapeExtension-minus-circular": {
+            "meanPerStar": -0.000587164862265887,
+            "conditionalBootstrap95": [
+              -0.0012771044208417276,
+              2.033735506142232e-05
+            ],
+            "excludeVisitMean": {
+              "c4d_141213_012820": -0.0008223883315615592,
+              "c4d_160903_080748": -0.000762109394206462,
+              "c4d_181129_022345": -0.00017699686102963934
+            },
+            "improvedStars": 8,
+            "tiedStars": 1,
+            "worsenedStars": 4
+          },
+          "full:circular-minus-historicCircular": {
+            "meanPerStar": -0.002590524321422182,
+            "conditionalBootstrap95": [
+              -0.015360899523438417,
+              0.011070805275897785
+            ],
+            "excludeVisitMean": {
+              "c4d_141213_012820": -0.003601975416406031,
+              "c4d_160903_080748": -0.0012815056117574503,
+              "c4d_181129_022345": -0.0028880919361030646
+            },
+            "improvedStars": 6,
+            "tiedStars": 0,
+            "worsenedStars": 7
+          },
+          "wings:shapeExtension-minus-circular": {
+            "meanPerStar": 4.586060752642258e-05,
+            "conditionalBootstrap95": [
+              -0.0017484663345280619,
+              0.0026118575289932186
+            ],
+            "excludeVisitMean": {
+              "c4d_141213_012820": -0.0012642792975160596,
+              "c4d_160903_080748": 0.00011292862080776042,
+              "c4d_181129_022345": 0.001288932499287567
+            },
+            "improvedStars": 9,
+            "tiedStars": 1,
+            "worsenedStars": 3
+          },
+          "wings:circular-minus-historicCircular": {
+            "meanPerStar": -0.017587666986114157,
+            "conditionalBootstrap95": [
+              -0.04233075395726108,
+              0.0014420922916364063
+            ],
+            "excludeVisitMean": {
+              "c4d_141213_012820": -0.01195353796599689,
+              "c4d_160903_080748": -0.012150037595287065,
+              "c4d_181129_022345": -0.028659425397058517
+            },
+            "improvedStars": 8,
+            "tiedStars": 0,
+            "worsenedStars": 5
+          }
+        }
+      }
+    }
+  },
+  "acsAnalytic": {
+    "schema": "BKL046_NGC288_NATIVE_PSF_SAMPLING_SCREEN_V1",
+    "purpose": "Identify repeatable candidates with Gaussian and Moffat widths below two native pixels, not an instrument effective PSF calibration",
+    "reference": "https://www.stsci.edu/hst/instrumentation/acs/data-analysis/psf",
+    "rosterSha256": "7214f5161bd8fa9ec7935fe0b1ba2115155a9c56dd8acd985a9ce861646ee4f6",
+    "exposures": [
+      "j9l9abyoq",
+      "j9l9ada9q"
+    ],
+    "stamps": 20,
+    "fittedStamps": 20,
+    "belowTwoPixelsInAllFourFits": 2,
+    "gaiaSourcesBelowTwoPixelsInBothExposures": 0,
+    "scientificClosures": 0
+  },
+  "acsEmpirical": {
+    "schema": "BKL046_NGC288_ACS_OFFICIAL_EPSF_HOLDOUT_V1",
+    "libraryUrl": "https://www.stsci.edu/files/live/sites/www/files/home/hst/instrumentation/acs/data-analysis/psf/_documents/STDPSF_ACSWFC_F606W_SM3.fits",
+    "librarySha256": "6a8d9af2f12d7961686a58c95584faea0132f277eee5592a87412577eca8a892",
+    "analyticScreenSha256": "026ded6ac236c6d8a12ff90442b66f32f6eb011a5b171ada821299c5ae412701",
+    "stampCount": 20,
+    "holdoutFolds": 40,
+    "fitDelta": {
+      "gaussian": {
+        "medianDeltaWeightedRms": -4.40838818001539,
+        "epsfSmaller": 40
+      },
+      "moffat": {
+        "medianDeltaWeightedRms": -2.337564724061507,
+        "epsfSmaller": 40
+      }
+    },
+    "nativeExecutions": 0,
+    "scientificClosures": 0,
+    "scope": "Same 20 FLT stamps and DQ-zero holdouts; fixed standard SM3 template at each detector position, no focus fit; weighted residual comparison not a calibration of FWHM from ePSF",
+    "archivedFitsHeaderWarnings": [
+      "Verification reported errors:",
+      "HDU 0:",
+      "    Card 11:",
+      "        Card keyword 'NXPSFs' is not upper case.",
+      "    Card 12:",
+      "        Card keyword 'NYPSFs' is not upper case.",
+      "Note: astropy.io.fits uses zero-based indexing.\n"
+    ]
+  },
+  "archivePins": {
+    "BKL046-DECam-PSF-Sensibilita-Stelle-20261211.zip": {
+      "archiveSha256": "b4063d194009b2ff6ee9a91ed676ab1aa1cfa61af4c33ac8f613729943ffd89c",
+      "reportSha256": "7b661955de85679878f121f17a246cc7339e025a60e06cbb9f3abb28b7b133b0"
+    },
+    "BKL046-NGC288-PSF-Campionamento-Nativo-20261211.zip": {
+      "archiveSha256": "2b1c2a9e87e198296ef48019ebabbb6ddc030d2eb59db81a70d2e97783464e58",
+      "reportSha256": "026ded6ac236c6d8a12ff90442b66f32f6eb011a5b171ada821299c5ae412701"
+    },
+    "BKL046-NGC288-PSF-Riferimento-STScI-20261211.zip": {
+      "archiveSha256": "59964cf9a579249c4aa43c10b03f33c39bab2c108b92380ab393d0fe95eee186",
+      "reportSha256": "8e322884e43a4eb509f92a0ebadbe5aeca75a718770a2137cb87d1ef6e055e28"
+    }
+  },
+  "scientificClosures": 0
+}
