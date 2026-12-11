@@ -361,3 +361,9 @@ Due avvii indipendenti del medesimo modello CPU locale hanno ripetuto 96 richies
 Il controllo appaiato ha ridotto da quattro a due i thread di elaborazione del prompt nel medesimo runtime locale. Pesi, prompt, seed e quattro thread di generazione restano identici. Le 32 risposte coincidono con la baseline, comprese 12 risposte corrette su 16 per v415 e 14 su 16 per v416. Il confronto isola il profilo di prefill sul sottoinsieme a un seed. La portabilita fra backend e il comportamento su dati scientifici indipendenti restano da verificare.
 
 [Riscontro del confronto](BKL046-conoscenza-thread-prefill-riscontro.json)
+
+## BKL-046 Conoscenza, adattatori locali
+
+Il confronto ha inviato 32 richieste appaiate allo stesso modello locale, passando da completamento diretto a interfaccia chat. Il template restituito dal server coincide byte per byte con il prompt costruito dal client. Tutte le sequenze di token ottenute con il tokenizer coincidono e corrispondono per lunghezza al conteggio del prompt nell'interfaccia chat. Tutte le risposte coincidono, con 12 corrette su 16 per v415 e 14 su 16 per v416. L'interfaccia chat non restituisce i parametri effettivi del campionatore. Il risultato copre il campione a scelta vincolata su un seed e un backend locale.
+
+[Riscontro del confronto](BKL046-conoscenza-adattatori-locali-riscontro.json)
