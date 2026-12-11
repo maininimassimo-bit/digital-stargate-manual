@@ -94,3 +94,13 @@ Abbiamo estratto il DRZ dal disco del replay completato, collegato in sola lettu
 SCI differisce in 458 campioni finiti, con scarto massimo di 1,91 × 10⁻⁶ elettroni/s. WHT differisce in 144 campioni, con scarto massimo di 6,10 × 10⁻⁵. Lo scarto WHT è di uno o due passi binary32. Su 103 sorgenti Gaia misurabili in questa associazione, la differenza di flusso non supera l’8,0 × 10⁻¹⁰% in 412 misure di apertura. Il confronto verifica la riproducibilità numerica su questa associazione usando i FLT e i WCS pubblicati.
 
 [Riscontri e impronte degli archivi](NGC288-mosaico-flt-riprodotto-riscontro.json)
+
+## Confronto della scala fotometrica F606W con Gaia
+
+Per 43 delle 95 sorgenti della coorte appaiata, Gaia DR3 GSPC restituisce un flusso sintetico ACS/WFC F606W con flag di validazione 1. Per le altre 52 sorgenti, la query fissata non restituisce una riga. Convertiamo il flusso Gaia in tasso atteso tramite il PHOTFLAM SCI di ciascun mosaico a 0,05 arcsec/pixel. [Catalogo Gaia DR3 GSPC](https://gaia.aip.de/metadata/gaiadr3/synthetic_photometry_gspc/)
+
+Per l’apertura di 6 pixel, la correzione tabulata di energia racchiusa è 0,883. Il rapporto mediano HST/Gaia corretto varia fra 0,961 e 0,967 secondo prodotto, associazione e annulus. Per ciascuna combinazione, fra 27 e 30 sorgenti su 43 rientrano nel 5%. A 12 pixel, il fattore nominale è delimitato dai valori tabulati a 10 e 20 pixel. Il rapporto mediano varia fra circa 0,947 e 0,985 lungo gli estremi di questo intervallo.
+
+Gli anelli di fondo nei mosaici sono più vicini alla sorgente dell’annulus usato per la calibrazione ACS. La correzione nominale non isola l’effetto delle ali della PSF sottratte con il fondo locale. La selezione Gaia, la dipendenza dal colore e la differenza di epoca restano parte del confronto. Il risultato è un controllo fra cataloghi dello stesso filtro e non costituisce una calibrazione assoluta indipendente. [STScI ACS ISR 2020‑08, tabella 3](https://www.stsci.edu/files/live/sites/www/files/home/hst/instrumentation/acs/documentation/instrument-science-reports-isrs/_documents/isr2008.pdf#page=10)
+
+[Riscontro e impronte dell’archivio](NGC288-gaia-f606w-mosaici-riscontro.json)
