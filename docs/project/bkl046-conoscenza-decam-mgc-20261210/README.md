@@ -185,3 +185,11 @@ L'analisi confronta gli SHA-256 dei piani UInt16 decodificati. Rifiuta una copia
 Il collaudo a pieno formato ha verificato 24 FITS sintetici del pilota e 208 del lotto definitivo. Ha respinto entrambi i riusi con header aggiornato e ha riprodotto i risultati del gain e della copertura del collaudo precedente. Restano da verificare gli ingressi reali di Eagle e l'indipendenza delle due sessioni di acquisizione.
 
 [Riscontro del collaudo](BKL051-QHY695A-indipendenza-pixel-riscontro.json)
+
+## Corrispondenza WCS delle aperture di NGC 288
+
+Su 198 confronti tra pose brevi e lunghe con raggio di 14 pixel, 177 hanno conservato almeno il 95% del supporto in entrambe le immagini, il nucleo e i pixel con DQ256 quando presenti. Le coppie di pixel corrispondenti sono state verificate in entrambe le direzioni via WCS. In questi 177 casi il rapporto fotometrico coincide con quello della selezione precedente.
+
+Il nuovo controllo ha escluso 21 casi per supporto insufficiente, fra cui due casi saturi con scarto maggiore del 5%. Dei 95 casi saturi ammessi dal controllo geometrico, 94 rientrano nel 5%. Il conteggio vale per il sottoinsieme conservato. Gli esclusi rendono impropria un'estensione diretta della percentuale all'intero campione.
+
+[Riscontro e impronte degli archivi H e K](NGC288-corrispondenza-pixel-riscontro.json)
