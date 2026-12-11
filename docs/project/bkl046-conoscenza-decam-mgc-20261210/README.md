@@ -319,3 +319,9 @@ I due descrittori condividono 86 destinazioni. Ventiquattro dipendenze esistenti
 Il collaudo ha costruito la policy dai byte del coordinatore di replica firmati con chiavi effimere, dall'identita del lock di prova e dalle impronte di Python, del canale di consegna e della policy di revisione. Il lettore del launcher ha verificato che le impronte del coordinatore coincidessero in entrambi i descrittori. La replica ha respinto una divergenza fra descrittori, un lock diverso, una prenotazione attiva, una baseline diversa, una ricevuta alterata e un interprete con impronta diversa. L'impronta operativa dipende ancora dai byte firmati effettivi e dalla rilettura protetta sulla VM.
 
 [Riscontro del collaudo](BKL051-R18-R2-policy-macchina-replica-riscontro.json)
+
+## BKL-051 Eagle, convenzione temporale dei FITS
+
+Il controllo confronta DATE-OBS con intervalli testimone indipendenti di inizio e fine per pose di diversa durata. Valuta ciascuna interpretazione entro la precisione dichiarata e i limiti forniti per scarto e deriva dell'orologio. I FITS sintetici hanno riprodotto i quattro esiti possibili, inizio, fine, ambiguita e incompatibilita con entrambe le ipotesi. La convenzione effettiva di Eagle resta da verificare sui primi scatti reali con riscontri temporali indipendenti.
+
+[Riscontro del collaudo](BKL051-Eagle-convenzione-DATE-OBS-riscontro.json)
