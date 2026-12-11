@@ -1,0 +1,166 @@
+{
+  "archiveSha256": "1a15555d31674f70300d55d9e913496c482d2b04a7802c6458e28570c6a73d6a",
+  "reportSha256": "443b8f29e031f0b8d23138fc1a138283465cde9c6c8e315964e97f56042092ab",
+  "observation": {
+    "schema": "BKL046_NGC288_FLT_REPLAY_PRECISION_AND_COVERAGE_V1",
+    "publicSha256": "7798eedf9a0f2ff407b3e6b1f0dd71c075f8c9cd3e87bbf576bc64380f8947d2",
+    "replaySha256": "61c9306e4e254023fb5fd85faf50d5f8fd6da1e597c7820a6a3255295d0f9dbd",
+    "baselineSha256": "13184fcf523a9b7d26db9d623c535b7c7ce671fdaa56dfdc8be89d9441e418f5",
+    "exactContextAndSupport": true,
+    "differencesOnlyInsideSupport": true,
+    "simultaneousScienceAndWeightDifferences": 123,
+    "maximumRelativeWeightDifference": 2.2873004959324936e-07,
+    "planes": {
+      "SCI": {
+        "differentSamples": 514,
+        "maximumUlp": 619,
+        "ulpHistogram": {
+          "1": 257,
+          "2": 128,
+          "3": 34,
+          "4": 38,
+          "5": 11,
+          "6": 4,
+          "7": 6,
+          "8": 8,
+          "9": 1,
+          "11": 4,
+          "12": 2,
+          "14": 1,
+          "15": 2,
+          "19": 1,
+          "28": 1,
+          "29": 2,
+          "30": 2,
+          "31": 1,
+          "35": 1,
+          "36": 1,
+          "39": 1,
+          "45": 1,
+          "48": 1,
+          "56": 1,
+          "57": 1,
+          "60": 1,
+          "133": 1,
+          "178": 1,
+          "619": 1
+        },
+        "extremes": {
+          "ulp": {
+            "difference": 619,
+            "coordinateXY": [
+              1910,
+              4188
+            ],
+            "publicValue": -2.1906938854954205e-05,
+            "replayValue": -2.190581290051341e-05,
+            "absoluteDifference": 1.1259544407948852e-09,
+            "ulpDistance": 619,
+            "exposures": 3
+          },
+          "absolute": {
+            "difference": 7.62939453125e-06,
+            "coordinateXY": [
+              1867,
+              2663
+            ],
+            "publicValue": 100.26612091064453,
+            "replayValue": 100.26611328125,
+            "absoluteDifference": 7.62939453125e-06,
+            "ulpDistance": 1,
+            "exposures": 5
+          }
+        },
+        "coverage": {
+          "0": {
+            "samples": 1384110,
+            "differentSamples": 0
+          },
+          "1": {
+            "samples": 707505,
+            "differentSamples": 13
+          },
+          "2": {
+            "samples": 1349959,
+            "differentSamples": 36
+          },
+          "3": {
+            "samples": 1481827,
+            "differentSamples": 66
+          },
+          "4": {
+            "samples": 1301523,
+            "differentSamples": 30
+          },
+          "5": {
+            "samples": 13719656,
+            "differentSamples": 369
+          }
+        }
+      },
+      "WHT": {
+        "differentSamples": 144,
+        "maximumUlp": 2,
+        "ulpHistogram": {
+          "1": 133,
+          "2": 11
+        },
+        "extremes": {
+          "ulp": {
+            "difference": 2,
+            "coordinateXY": [
+              3857,
+              439
+            ],
+            "publicValue": 504.24102783203125,
+            "replayValue": 504.240966796875,
+            "absoluteDifference": 6.103515625e-05,
+            "ulpDistance": 2,
+            "exposures": 5
+          },
+          "absolute": {
+            "difference": 0.0001220703125,
+            "coordinateXY": [
+              1748,
+              1081
+            ],
+            "publicValue": 533.687255859375,
+            "replayValue": 533.6871337890625,
+            "absoluteDifference": 0.0001220703125,
+            "ulpDistance": 2,
+            "exposures": 5
+          }
+        },
+        "coverage": {
+          "0": {
+            "samples": 1384110,
+            "differentSamples": 0
+          },
+          "1": {
+            "samples": 707505,
+            "differentSamples": 7
+          },
+          "2": {
+            "samples": 1349959,
+            "differentSamples": 12
+          },
+          "3": {
+            "samples": 1481827,
+            "differentSamples": 18
+          },
+          "4": {
+            "samples": 1301523,
+            "differentSamples": 10
+          },
+          "5": {
+            "samples": 13719656,
+            "differentSamples": 97
+          }
+        }
+      }
+    },
+    "nativePixInsightRun": false,
+    "reconstructedHistoricalPipeline": false,
+    "scientificClosures": 0
+  }
+}

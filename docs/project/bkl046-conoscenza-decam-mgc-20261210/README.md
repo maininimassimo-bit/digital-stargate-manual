@@ -141,3 +141,11 @@ Sette riscontri sono stati riletti su due copie fisiche. Di tre rapporti sono st
 L'inventario scientifico BKL-046 conserva 4.920 requisiti, 25 assi aperti, sette famiglie aperte e zero chiusure scientifiche. Le prossime evidenze richieste sono l'installazione e l'ammissione del coordinatore R18 e il primo FITS reale acquisito via Eagle per BKL-051. La consegna integrale v571 segue la decisione di distribuzione privata.
 
 [Riscontri, archivi e riferimenti GitHub](BKL046-BKL051-collaudi-operativi-riconciliati.json)
+
+## Precisione e copertura del mosaico NGC 288
+
+Nel confronto tra il mosaico DRZ pubblicato e la replica, il contesto e il supporto dei pesi positivi coincidono. I dieci contributi dei rivelatori sono stati ricondotti alle cinque esposizioni con le schede DnnnDATA. Le 144 differenze del piano dei pesi sono entro due ULP Float32. Nel piano scientifico 514 campioni differiscono. Il massimo di 619 ULP corrisponde a circa 1,13e-9 elettroni/s e si trova in un campione vicino a zero. Il massimo scarto assoluto, circa 7,63e-6 elettroni/s, equivale a un ULP in un campione di circa 100 elettroni/s.
+
+Questi valori fissano un riferimento per valutare congiuntamente precisione numerica e scarto assoluto su questo mosaico. La prova PixInsight resta soggetta al piano scientifico e all'ammissione R4.
+
+[Riscontro per piano e numero di esposizioni](NGC288-precisione-copertura-replica-riscontro.json)
