@@ -44,3 +44,13 @@ Per i mosaici di j9l9ab010 e j9l9ad010, confrontiamo SCI, WHT e CTX dei prodotti
 La griglia di puntamento e i mosaici misurano supporti diversi. I valori WHT descrivono i pesi pubblicati. La calibrazione delle incertezze e la covarianza del rumore ricampionato restano da verificare.
 
 [Riscontri e impronte degli archivi](NGC288-geometria-copertura-riscontro.json)
+
+## Covarianza del fondo nei mosaici ricampionati
+
+Nei prodotti DRZ e DRC di due associazioni NGC 288, misuriamo la covarianza su 125 riquadri accettati di 128 × 128 pixel. Usiamo lo stesso supporto per i prodotti di ogni associazione, con WHT positivo, CTX uguale e maschera delle sorgenti. Sottraiamo un piano locale. La correlazione mediana fra pixel adiacenti è fra 0,465 e 0,522 secondo prodotto, asse e associazione. La correlazione nel controllo con permutazione spaziale rimane inferiore a 0,004 in valore assoluto. Nei blocchi completi 4 × 4, il rapporto mediano tra varianza della somma e previsione a pixel indipendenti va da 5,05 a 5,90.
+
+Con una maschera del cielo più severa, la correlazione adiacente scende a 0,386–0,444 e il rapporto 4 × 4 a 4,04–4,52. Il controllo con rumore bianco sintetico restituisce una correlazione orizzontale di −0,006. La media mobile con correlazione orizzontale attesa 0,5 restituisce 0,490.
+
+Le due associazioni usano pose distinte dello stesso campo. Il risultato misura la struttura correlata residua dopo la selezione del cielo e resta sensibile a quella selezione. Per quantificare la sola componente introdotta dal ricampionamento e calibrare le incertezze servono controlli ulteriori. [DrizzlePac Handbook, pesi e rumore correlato](https://hst-docs.stsci.edu/drizzpac/chapter-3-description-of-the-drizzle-algorithm/3-3-weight-maps-and-correlated-noise)
+
+[Riscontri e impronte degli archivi](NGC288-covarianza-mosaici-riscontro.json)
