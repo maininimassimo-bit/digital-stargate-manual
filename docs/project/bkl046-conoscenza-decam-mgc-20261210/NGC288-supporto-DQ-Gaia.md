@@ -14,3 +14,13 @@ Il WCS MAST originale e il WCS con rifinitura affine concordano su 126 associazi
 La selezione da FLT favorisce picchi puliti e luminosi. Le misure riguardano il confronto relativo fra prodotti d’archivio della stessa esposizione. La validazione del flusso assoluto, il confronto con la calibrazione CALACS in corso e la prova scientifica con PixInsight restano aperti.
 
 [Riscontro e impronte delle evidenze](NGC288-supporto-DQ-Gaia-riscontro.json)
+
+## Ripetibilità e rumore nei pixel nativi
+
+Per 10 sorgenti Gaia misurabili in entrambe le esposizioni, lo scarto massimo fra le pose è del 2,78% nei FLT e del 2,85% nei FLC. Entrambi gli anelli di fondo sono inclusi. Ogni posa conserva la propria maschera di supporto.
+
+Su 64 riquadri del rivelatore ACS, il confronto usa coppie di pixel distanti 1 o 4 pixel, in entrambe le direzioni. I prodotti FLT e FLC condividono i pixel con DQ zero, errori finiti e positivi e una selezione di cielo definita sul FLT. Non si applica alcun ricampionamento. La mediana per riquadro della dispersione robusta, normalizzata con ERR, va da 1,005 a 1,022 nei FLT e da 1,013 a 1,041 nei FLC.
+
+Le sorgenti e i riquadri appartengono alle stesse due esposizioni. I risultati riguardano il flusso relativo e il rumore nei pixel nativi per questo campo. Per il rumore ricampionato e la validazione del flusso assoluto restano necessari i rispettivi controlli scientifici.
+
+[Misure e impronte del confronto](NGC288-ripetibilita-rumore-riscontro.json)
