@@ -201,3 +201,11 @@ In una replica NTFS su DSG-Shared, tre processi sono stati interrotti prima di s
 Il registro usato era una chiave HKCU dedicata alla prova, poi rimossa. La prova copre l'arresto dei processi nei passaggi finali. La configurazione HKLM di produzione, il comportamento dopo perdita di alimentazione e l'ammissione R4 richiedono evidenze proprie.
 
 [Riscontro del collaudo](R18-transizione-registro-riscontro.json)
+
+## BKL-051, ripetibilita spaziale nei dieci bias storici
+
+Il ricalcolo ha riprodotto sulla copia H e su K i momenti di 59.443.200 pixel UInt16, acquisiti in 10 bias da 1 ms della stessa sessione. La varianza campionaria mediana per pixel e 335,96 ADU quadrati. Le mappe di varianza ottenute dividendo l'acquisizione in due meta contigue oppure alternate hanno correlazioni di Pearson rispettivamente 0,00014 e 0,00091. Nelle code superiori allo 0,1%, con eventuali ex aequo inclusi, 7 e 5 pixel ricorrono nelle due meta. Le mappe delle medie hanno correlazioni 0,0576 e 0,0561.
+
+Il riscontro documenta la scarsa ripetibilita della graduatoria della varianza pixel per pixel in questa serie breve. Non determina la precisione della stima del rumore sull'intero sensore o la sua conversione in elettroni. Restano necessari i dark appaiati acquisiti nelle due sessioni previste dalla campagna.
+
+[Riscontro del ricalcolo](BKL051-QHY695A-ripetibilita-bias-riscontro.json)
