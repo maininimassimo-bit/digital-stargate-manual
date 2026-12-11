@@ -144,3 +144,11 @@ Nelle due associazioni NGC 288, 1.797 posizioni dei due chip sono marcate in alm
 Il controllo confronta i flag conservati nei FLT pubblici in coordinate del rivelatore. La marcatura ricorrente è fortemente associata ai pixel già classificati come caldi nelle immagini. La sovrapposizione non attribuisce una causa a ogni singolo flag e non costituisce un nuovo catalogo indipendente dei difetti.
 
 [Riscontri e impronte degli archivi](NGC288-ricorrenza-flag-dq-riscontro.json) · [Definizioni dei flag DQ ACS](https://www.stsci.edu/hst/instrumentation/acs/data-analysis/dq-flag-definitions)
+
+### Confronto DRZ e fotometria sulla seconda associazione
+
+Sul mosaico `j9l9ad010`, l’estrazione in sola lettura ha lasciato invariato il disco del replay. La griglia coincide entro 1,35 × 10⁻⁹ pixel nei 25 punti controllati. Coincidono tutti i 19.944.580 campioni CTX e il supporto dei 18.560.470 pixel con WHT positivo. SCI presenta 514 differenze con scarto massimo di 7,63 × 10⁻⁶ elettroni/s. WHT presenta 144 differenze, ciascuna di uno o due passi binary32.
+
+Il controllo di 412 misure di apertura su 103 sorgenti Gaia non rileva differenze nei flussi calcolati. Il riscontro riguarda la riproducibilità numerica su questa seconda associazione e sulle aperture selezionate. La calibrazione assoluta del flusso resta aperta.
+
+[Riscontri e impronte degli archivi](NGC288-replica-mosaico-j9l9ad010-riscontro.json)
