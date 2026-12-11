@@ -200,3 +200,11 @@ Abbiamo confrontato i FLT F606W da 10 s e 130 s delle due visite. Per le apertur
 Il controllo più restrittivo, che richiede aperture intere senza altri flag, lascia cinque misure a 10 pixel e zero a 14 pixel. Nelle misure ammesse con supporto comune la posa lunga ha al massimo cinque pixel saturi nell'apertura e la scia identificata rimane già nel disco. Il confronto verifica la fotometria relativa in queste condizioni. Restano da verificare le scie estese, i casi scartati per flag o copertura e la prova PixInsight.
 
 [Definizioni dei flag DQ ACS](https://www.stsci.edu/hst/instrumentation/acs/data-analysis/dq-flag-definitions) · [Misure e cause di esclusione](NGC288-coppie-sature-riscontro.json)
+
+## Effetto della posizione sul modello ePSF in NGC 288
+
+Per le stesse dieci sorgenti Gaia in due pose F606W, abbiamo confrontato il modello ePSF alla posizione della sorgente con il modello al centro del medesimo chip e quello alla posizione riflessa. In ogni confronto abbiamo ristimato solo centro, ampiezza e fondo sui pixel di addestramento. L'errore è misurato sui pixel tenuti da parte.
+
+Il modello alla posizione della sorgente ottiene un errore inferiore per tutte le dieci sorgenti in ciascuna visita, rispetto a entrambi i controlli. Rispetto al centro del chip, la riduzione mediana dell'RMS pesato per sorgente è 0,569 nella prima visita e 0,600 nella seconda. Il confronto riguarda un solo filtro, due pose e le stesse dieci sorgenti. La dipendenza cromatica, la trasferibilità ad altri campi e la prova PixInsight restano da verificare.
+
+[Misure per sorgente e per posa](NGC288-ePSF-campo-riscontro.json)
