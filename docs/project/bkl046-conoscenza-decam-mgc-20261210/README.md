@@ -19,3 +19,7 @@ La capsula v571 / Conoscenza v1.146 è una consegna distinta da questo aggiornam
 ## Aggiornamento ACS di NGC 288
 
 [Confronto fotometrico appaiato dei prodotti FLT e FLC](NGC288-FLC-FLT.md).
+
+## Ellitticità e orientamento della PSF DECam
+
+[Diagnostica fotometrica su M83 e NGC 1365](DECam-PSF-Orientamento.md).
