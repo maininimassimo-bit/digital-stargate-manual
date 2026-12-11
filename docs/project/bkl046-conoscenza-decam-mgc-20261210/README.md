@@ -313,3 +313,9 @@ Il ricalcolo ha riprodotto i tre XISF sintetici con gli stessi SHA-256 del dossi
 I due descrittori condividono 86 destinazioni. Ventiquattro dipendenze esistenti sono state rilette, 54 file di preparazione sono riutilizzabili, sette righe dipendono dalle firme comuni e l'ingresso protetto dipende dall'attestazione della policy della macchina. La replica ha compilato quest'ultima impronta e aggiornato la sola riga dell'ingresso in entrambi i descrittori prima delle firme scientifiche. Il client ha respinto la vecchia versione dell'ingresso, una policy alterata e le firme anteriori alla compilazione. Ha accettato entrambi i nuovi descrittori con ricevute di prova distinte. I byte operativi richiedono ancora attestazione, qualifica amministrativa e revisione. Il collaudo ha usato chiavi effimere.
 
 [Riscontro del collaudo](BKL051-R18-R2-ingresso-compilato-riscontro.json)
+
+## BKL-051 R18 R2, costruzione della policy della VM
+
+Il collaudo ha costruito la policy dai byte del coordinatore di replica firmati con chiavi effimere, dall'identita del lock di prova e dalle impronte di Python, del canale di consegna e della policy di revisione. Il lettore del launcher ha verificato che le impronte del coordinatore coincidessero in entrambi i descrittori. La replica ha respinto una divergenza fra descrittori, un lock diverso, una prenotazione attiva, una baseline diversa, una ricevuta alterata e un interprete con impronta diversa. L'impronta operativa dipende ancora dai byte firmati effettivi e dalla rilettura protetta sulla VM.
+
+[Riscontro del collaudo](BKL051-R18-R2-policy-macchina-replica-riscontro.json)
