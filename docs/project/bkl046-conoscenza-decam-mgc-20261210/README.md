@@ -23,3 +23,5 @@ La capsula v571 / Conoscenza v1.146 è una consegna distinta da questo aggiornam
 ## Ellitticità e orientamento della PSF DECam
 
 [Diagnostica fotometrica su M83 e NGC 1365](DECam-PSF-Orientamento.md).
+
+[Controllo per esposizione e verifica su stelle reali](DECam-PSF-Controlli.md).
