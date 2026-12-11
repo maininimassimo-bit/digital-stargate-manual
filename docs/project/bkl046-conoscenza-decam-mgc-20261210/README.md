@@ -55,3 +55,11 @@ Sulle 108 coppie di risposte già archiviate, fornire confronti espliciti con le
 Nel ricampionamento appaiato delle 18 unità sintetiche all'interno degli scenari, gli intervalli descrittivi al 95% sono rispettivamente da +13,0 a +26,9, da +3,7 a +25,9 e da +16,7 a +50,0 punti. Seed e rappresentazioni restano associati allo stesso caso. Il confronto isola l'annotazione del prompt con modello invariato. Restano da verificare la generalizzazione su dati osservati e l'effetto di cambiare versione della conoscenza o modello.
 
 [Misure per caso e impronte degli ingressi](IA-ripetibilita-appaiata-riscontro.json)
+
+## Regressione dell'adattatore API-probe sul candidato R18 composto R2
+
+Lo stesso testimone in memoria ha interrotto stdin, stdout e stderr durante il binding e il rilascio, usando i byte verificati dell'adattatore installato, di R18 R3 autonomo e di R18 composto R2. L'adattatore installato conserva il primo errore in 2 casi su 6. Entrambe le candidate lo conservano in 6 casi su 6, senza errori di stream non gestiti e senza scritture aggiuntive. Una seconda chiamata di rilascio conserva l'errore iniziale nelle due candidate.
+
+Il controllo varia solo l'adattatore. Restano aperti il collaudo con il custode effettivo, l'ammissione R4 e la validazione scientifica.
+
+[Casi, esiti e impronte degli adattatori](R18-confronto-adapter-riscontro.json)
