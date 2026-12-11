@@ -160,3 +160,11 @@ Su 20 ritagli delle pose ACS/WFC F606W di NGC 288, due ritagli hanno larghezze s
 Il controllo separato su 31 stelle DECam ricampiona per stella, tenendo fisse tre visite per ciascuno dei due campi. Per l’estensione ellittica rispetto al fit circolare, gli intervalli bootstrap al 95% includono zero sia sui ritagli interi sia sulle ali. Le larghezze circolari stimate sono tutte superiori a 2 pixel.
 
 [Riscontri e impronte degli archivi](NGC288-DECam-PSF-riscontro.json) · [Libreria PSF ACS/WFC di STScI](https://www.stsci.edu/hst/instrumentation/acs/data-analysis/psf)
+
+### Larghezza ePSF sotto 2 pixel nelle due pose ACS
+
+Nelle 20 posizioni campionate, le corde a metà altezza del modello ePSF SM3 fisso sono comprese fra 1,46 e 1,65 pixel. In seguito abbiamo stimato una sola dilatazione isotropa per ogni fit, usando separatamente i pixel di apprendimento di ciascuna posa e partendo dalla stessa forma empirica. Le corde massime così stimate sono comprese fra 1,50 e 1,66 pixel e restano sotto 2 pixel per tutte e dieci le stelle in entrambe le pose.
+
+La dilatazione riduce il residuo in 12 verifiche su 40, con uno scarto mediano del residuo ponderato di +0,011 rispetto al modello empirico fisso. I risultati ripetono il criterio sotto 2 pixel entro questo modello. La forma ePSF è condivisa e i due fit non costituiscono calibrazioni indipendenti della forma strumentale.
+
+[Riscontri e impronte degli archivi](NGC288-ePSF-larghezza-per-posa-riscontro.json)
