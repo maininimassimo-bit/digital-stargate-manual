@@ -12,3 +12,9 @@ Il piano di ciascuna esposizione conserva i riferimenti registrati nei relativi 
 Il pacchetto interno `BKL046-CALACS-130s-Preparazione-Coorte-20261211.zip` è stato verificato su due volumi fisici. Gli hash completi sono nel [riscontro della preparazione](NGC288-CALACS-preparazione-replay-CTE.json).
 
 Stato scientifico al momento di questo riscontro preparatorio. Zero replay da 130 s confrontati e zero requisiti scientifici chiusi.
+
+## Esito del primo replay da 130 s
+
+Il replay CALACS 10.4.1 dell’esposizione `j9l9abyqq` ha completato la correzione CTE di C e D. Ha raggiunto il limite di 12.000 secondi durante la correzione di A. CALACS e la procedura ospite hanno riportato il codice 124. QEMU è uscito con codice 0.
+
+Il volume dei risultati contiene i log e i codici di uscita. I prodotti FITS finali sono assenti, quindi il confronto SCI, ERR, DQ e fotometrico con MAST resta aperto. Il tentativo e le relative impronte sono conservati su H: e K:. [Riscontro del timeout](NGC288-CALACS-replay-130s-timeout.json)
