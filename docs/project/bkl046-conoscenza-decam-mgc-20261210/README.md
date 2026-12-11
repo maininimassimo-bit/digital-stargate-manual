@@ -15,3 +15,7 @@ Il modulo MGC di PixInsight 1.9.6 installato su DSG‑Shared contiene il nome `s
 ## Consegna della conoscenza storica
 
 La capsula v571 / Conoscenza v1.146 è una consegna distinta da questo aggiornamento documentale. Le teste verificate delle PR #627 e #659 rendevano rileggibili 22 dei 32 membri diretti e 64 delle 69 occorrenze annidate. La rilettura della destinazione privata attende ancora la decisione del titolare. L’ultimo controllo locale ha riletto 708 rapporti incorporati, il testo circostante e gli otto contenuti distinti di progetto residui con lo stesso risultato sulle due copie. Le forme cercate di percorsi UNC e URI locali hanno prodotto zero corrispondenze. I riferimenti ai profili Windows già censiti restano nel perimetro di consegna. SHA‑256 del riscontro `ab0e871233a4b2457aef088ce9e0e67fe508e704040916ddb879d50ec10a3e4a`. [PR #627](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/627) · [PR #659](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/659)
+
+## Aggiornamento ACS di NGC 288
+
+[Confronto fotometrico appaiato dei prodotti FLT e FLC](NGC288-FLC-FLT.md).
