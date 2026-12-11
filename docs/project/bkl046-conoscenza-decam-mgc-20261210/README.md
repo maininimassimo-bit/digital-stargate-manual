@@ -385,3 +385,7 @@ Su DSG-Shared, R5 ha superato la preparazione elevata e la verifica separata con
 ## Preparazione del replay CTE di NGC 288
 
 [Piani e riferimenti per le otto pose da 130 s](NGC288-CALACS-preparazione-replay-CTE.md)
+
+## Dither WCS nelle due visite di NGC 288
+
+[Misura sulla seconda visita con lo stesso metodo](NGC288-dither-WCS-seconda-visita.md)

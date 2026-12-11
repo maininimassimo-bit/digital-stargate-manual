@@ -1737,6 +1737,41 @@
               "reportSha256": "e2a9a6cbda6858900f131192fac1b0af1fcbb9022c480579cf15f21d95bca56a",
               "sameChipPairCount": 20,
               "scope": "Fixed pixel-center mesh of a single ACS/WFC association; archived FLT WCS with distortion"
+            },
+            {
+              "kind": "OBSERVED_WCS_SUBPIXEL_DIVERSITY_SECOND_VISIT",
+              "reportSha256": "418939bf66c9dc8838ba1572283dd0f9e1644a99bf924902bdce6dbddbeeb5b6",
+              "archiveSha256": "f8b660666a5da7283bd57b7ef5cddee9b466b66a82274d94446fbc312b43c9f9",
+              "githubSha256": "8335bcc4a61dd25e44a89fd9560c1de017e16b3cc4bdca5505173a087077d5f7",
+              "evidencePath": "docs/project/bkl046-conoscenza-decam-mgc-20261210/NGC288-dither-WCS-seconda-visita.json",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "phaseThresholdPixels": 0.1,
+              "summary": [
+                {
+                  "association": "j9l9ab010",
+                  "pairCount": 20,
+                  "pairsAboveThresholdEverywhere": 0,
+                  "pairsBelowThresholdEverywhere": 2,
+                  "rangeFractionAtLeastPointOnePixel": [
+                    0.0,
+                    0.978494623655914
+                  ]
+                },
+                {
+                  "association": "j9l9ad010",
+                  "pairCount": 20,
+                  "pairsAboveThresholdEverywhere": 0,
+                  "pairsBelowThresholdEverywhere": 2,
+                  "rangeFractionAtLeastPointOnePixel": [
+                    0.0,
+                    0.9806034482758621
+                  ]
+                }
+              ],
+              "changesScientificClosure": false
             }
           ],
           "incrementalOfflineControls": [],
@@ -3547,7 +3582,7 @@
     "requirements": 4920,
     "sha256": "fff82e1b1d0abeb822ff290147e5c4c931d9e222ab051c72ee54e67874d12ed7"
   },
-  "latestEvidenceEntries": 52,
+  "latestEvidenceEntries": 53,
   "nativeAdmissionProven": false,
   "reconciledPreviousSha256": "cbdeaf7842ee3bd1c0b6f65021a3fa8f21967cacbeacb95567459633d4317303",
   "schema": "BKL046_SCIENTIFIC_REQUIREMENTS_DELTA_V1",
@@ -3640,8 +3675,8 @@
   ],
   "verifiedAdditionalPublicRecords": 13,
   "verifiedDraftChecksArchiveSha256": "8d76637ed97e66bb793c98ae605c0e4fb4594d2ad3bb5dd2f5d4ebd06bc74477",
-  "previousPublishedRendicontoSha256": "482204f7a7e638a92ee03cfc0db0be994e137850558c77e070d749cb696ca9ac",
-  "archive": "BKL046-Rendiconto-NGC288-CALACS-FLT-Integrale-20261211.zip",
-  "archiveSha256": "e5179dd6d2a42be6fa90d36a69b91a4e77500794971b65ae4b4d9e8860adeac6",
-  "reportSha256": "6491154bfd241cc4dbed5f006650cc89e600f36e92a3498bdbaeddfc1f2bfe6c"
+  "previousPublishedRendicontoSha256": "b4387d69c9913733052cc556da618af889baabf29951256ca26a5815cbd433e8",
+  "archive": "BKL046-Rendiconto-NGC288-Dither-Seconda-Visita-20261211.zip",
+  "archiveSha256": "b3c0200c5347eb1e194849501f3731cf854c3f96d929263bff0be233bf111695",
+  "reportSha256": "61030f667be18bb35dccd89601ba89cd6b3b2d9ad67467dbbd901f54711dabe5"
 }
