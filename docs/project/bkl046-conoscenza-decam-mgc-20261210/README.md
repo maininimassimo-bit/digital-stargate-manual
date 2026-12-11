@@ -281,3 +281,11 @@ La prova usa l'assemblatore del perimetro R18 Composto R2, rilegge 126 sorgenti 
 Questo collaudo usa solo dati di replica e non avvia il custode. La generazione dei descrittori operativi richiede le firme comuni effettive e nuove approvazioni legate alle impronte finali.
 
 [Riscontro del raccordo](R18-Composto-R2-raccordo-dopo-firme.json)
+
+## R18 Composto R2, stesso CURRENT per MARS/ZTF e BKL-051
+
+Un solo pacchetto del coordinatore, assemblato con firme effimere, alimenta entrambi i collaudi. Il client MARS/ZTF verifica i sette file comuni, i due verbali, il runtime e il comando del custode legato al CURRENT assemblato. Respinge registro in bozza, verbale alterato e comando con impronta difforme. Gli stessi byte alimentano il ricalcolo e la verifica dei due descrittori BKL-051.
+
+La prova si ferma alla costruzione e verifica degli ingressi del custode. Installazione, ammissione R4 e avvio della prova nativa richiedono i controlli operativi sul pacchetto firmato effettivo.
+
+[Riscontro del collaudo congiunto](R18-Composto-R2-raccordo-MARS-riscontro.json)
