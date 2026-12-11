@@ -119,3 +119,9 @@ Due esecuzioni su DSG-Shared hanno restituito lo stesso esito. L'osservatore DEC
 La replica usava un registro temporaneo e il manifest R18 in bozza. La prenotazione temporanea era ancora trattenuta alla fine dell'osservazione. Il collaudo operativo richiede il pacchetto firmato installato, la qualifica del servizio e l'ammissione R4 per la prova scientifica MARS/MGC.
 
 [Riscontro e impronte del collaudo](MGC-osservatore-R18-replica-riscontro.json)
+
+## Controllo del dossier del pilota MGC
+
+Il controllo legge il rapporto firmato e lo confronta con le soglie del piano Orion e con le impronte dei tre prodotti riportate nella ricevuta. Verifica anche gli scarti WCS registrati e le impostazioni lette prima e dopo MGC. Due esecuzioni su un dossier di replica hanno respinto cinque alterazioni delle misure o dei riferimenti ai prodotti. Il descrittore e le impostazioni della replica appartengono a un altro dossier. Restano da verificare sulle uscite native del piano Orion i parametri effettivi e i risultati scientifici.
+
+[Rapporto e impronte del collaudo](MGC-criteri-pilota-replica-riscontro.json)
