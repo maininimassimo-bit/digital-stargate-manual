@@ -233,3 +233,11 @@ Sono stati ricalcolati 59.443.200 campioni dai dieci originali della serie CAL-S
 Le mappe native originarie della serie Blu non erano disponibili nelle ubicazioni verificate. Il riscontro costituisce un riferimento numerico indipendente, con un campionamento di controllo a doppia precisione, in vista del confronto con le mappe native. Il gain fisico resta da misurare con la campagna QHY695A.
 
 [Riscontro del ricalcolo](BKL051-M51-flat-blu-riscontro.json)
+
+## Rendiconto congiunto dei requisiti aperti
+
+Otto nuovi riscontri sono stati riletti dal commit di pubblicazione, dalla testa della PR e dagli archivi H e K. Il registro BKL-046 conserva le 4.920 voci storiche, i 25 assi e le sette famiglie aperte. Le evidenze indicizzate salgono a 47, con l'estensione DQ256, il supporto WCS reciproco e il confronto tra estratti di conoscenza con opzioni ruotate. Le chiusure scientifiche restano zero.
+
+Il piano QHY695A BKL-051 richiede due sessioni da 104 fotogrammi. Il fascicolo distingue gli 80 frame storici revisionati, i nuovi ricalcoli e il collaudo sintetico d'indipendenza dei FITS. Il percorso di accettazione parte dal primo FITS reale di Eagle, prosegue con il pilota e le due sessioni reali e richiede la prova nativa ammessa da R4. Le evidenze sull'installazione in replica del coordinatore sono collegate ai due percorsi senza promuovere lo stato operativo.
+
+[Registro integrato e impronte](Rendiconto-integrato-BKL046-BKL051.json)
