@@ -136,3 +136,11 @@ Il residuo mediano per sorgente resta −3,49% a 6 pixel e −0,40% a 20 pixel. 
 La replica offline dell’associazione `j9l9ad010` con AstroDrizzle 3.11.0 riproduce le dieci maschere del bit 4096 su cinque esposizioni ACS e due chip per esposizione. Coincidono tutti gli 83.886.080 pixel confrontati, inclusi i 434.847 marcati. L’applicazione delle maschere conserva gli altri bit DQ. Il disco della replica e il pacchetto di verifica sono conservati con SHA‑256 verificato su due volumi fisici. Il confronto del mosaico DRZ per questa seconda associazione è ancora aperto.
 
 [Riscontro delle maschere e impronte degli archivi](NGC288-replica-flt-j9l9ad010-riscontro.json)
+
+### Ricorrenza del bit 4096 nelle coordinate del rivelatore
+
+Nelle due associazioni NGC 288, 1.797 posizioni dei due chip sono marcate in almeno tre delle cinque esposizioni di ciascuna visita. Fra queste posizioni, 1.706 (94,94%) portano anche il bit ACS 16 in almeno una delle dieci esposizioni. In 1.716 posizioni è presente almeno uno stesso bit diverso da 4096 in tutte e dieci le esposizioni.
+
+Il controllo confronta i flag conservati nei FLT pubblici in coordinate del rivelatore. La marcatura ricorrente è fortemente associata ai pixel già classificati come caldi nelle immagini. La sovrapposizione non attribuisce una causa a ogni singolo flag e non costituisce un nuovo catalogo indipendente dei difetti.
+
+[Riscontri e impronte degli archivi](NGC288-ricorrenza-flag-dq-riscontro.json) · [Definizioni dei flag DQ ACS](https://www.stsci.edu/hst/instrumentation/acs/data-analysis/dq-flag-definitions)
