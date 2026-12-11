@@ -47,3 +47,11 @@ Con il kernel Square, profili gaussiani integrati sul pixel e quattro traslazion
 Con sigma 1,1 pixel, lo scarto rosso–blu massimo scende a 0,010 magnitudini. Le quattro pose complete restituiscono lo stesso flusso in rosso e blu nel controllo acromatico. I risultati riguardano il modello geometrico senza rumore. Restano da verificare dati reali, altri kernel e il comportamento nella prova PixInsight.
 
 [Profili, centri subpixel e misure per fase](CFA-quattro-Bayer-profili-riscontro.json)
+
+## Ripetibilità delle decisioni del modello locale
+
+Sulle 108 coppie di risposte già archiviate, fornire confronti espliciti con le soglie ha migliorato l'accuratezza di 19,4 punti percentuali, ma ha aumentato di 14,8 punti le divergenze tra rappresentazioni equivalenti e di 33,3 punti la quota di casi instabili al cambiare del seed.
+
+Nel ricampionamento appaiato delle 18 unità sintetiche all'interno degli scenari, gli intervalli descrittivi al 95% sono rispettivamente da +13,0 a +26,9, da +3,7 a +25,9 e da +16,7 a +50,0 punti. Seed e rappresentazioni restano associati allo stesso caso. Il confronto isola l'annotazione del prompt con modello invariato. Restano da verificare la generalizzazione su dati osservati e l'effetto di cambiare versione della conoscenza o modello.
+
+[Misure per caso e impronte degli ingressi](IA-ripetibilita-appaiata-riscontro.json)
