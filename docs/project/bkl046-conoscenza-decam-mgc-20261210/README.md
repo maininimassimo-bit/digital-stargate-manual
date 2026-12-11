@@ -331,3 +331,9 @@ Il controllo confronta DATE-OBS con intervalli testimone indipendenti di inizio 
 Sono state valutate 960 iniezioni su 20 riquadri di due pose ACS F606W. Il confronto sottrae la misura originale dalla misura con iniezione, usando la stessa maschera in entrambi i fit. Con rapporto di flusso 100:1 ed esclusione dei pixel sopra il 25% del picco iniettato, sostituire la PSF locale con quella al centro del chip da un errore mediano sul flusso debole dell'11,47% a quattro pixel di separazione e dell'1,76% a otto. Entro il 5% rientrano rispettivamente 10 e 38 casi su 40. Il fit con le stesse PSF locali dell'iniezione riproduce il flusso e funge da controllo positivo. Il confronto isola maschera e sensibilita alla PSF, con posizioni note, senza riprodurre elettronica o blooming.
 
 [Riscontro numerico](NGC288-coppie-esclusione-nucleo-riscontro.json)
+
+## Rendiconto congiunto aggiornato
+
+La rilettura ha collegato 13 riscontri pubblicati alle copie verificate su H: e K:. Il rendiconto BKL-046 conserva 4.920 requisiti storici, sette famiglie e 25 assi. Le evidenze assegnate agli assi passano da 47 a 50, senza chiusure scientifiche. Il piano BKL-051 conserva 208 fotogrammi in due sessioni indipendenti. Gli 80 fotogrammi storici riesaminati restano documentati separatamente. La qualifica del coordinatore e le prove a chiavi effimere restano evidenze operative di replica. Per le prove native servono la qualifica amministrativa, le firme operative e l'ammissione R4. Per il gain fisico servono i FITS Eagle con dark appaiati.
+
+[Rendiconto con impronte e riscontri](Rendiconto-integrato-BKL046-BKL051-aggiornato.json)
