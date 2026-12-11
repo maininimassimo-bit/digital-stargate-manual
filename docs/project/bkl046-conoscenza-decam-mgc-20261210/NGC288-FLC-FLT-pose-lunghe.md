@@ -12,3 +12,18 @@ Il confronto usa otto coppie FLT/FLC MAST delle stesse esposizioni ACS/WFC F606W
 Le statistiche aggregano prima le singole esposizioni all'interno di ogni sorgente e visita. Si riferiscono al sottoinsieme con supporto comune e almeno due misure per visita. Restano aperti il recupero del flusso per i nuclei saturi, la calibrazione del flusso assoluto e il confronto con una nuova ricalibrazione CTE. Nessuna chiusura scientifica è attribuita a questo controllo.
 
 [Riscontro e impronte degli ingressi](NGC288-FLC-FLT-pose-lunghe-riscontro.json)
+
+## Intervalli appaiati tra le due visite
+
+Il confronto usa le 33 sorgenti con almeno due misure valide per visita a tutti e quattro i raggi. Per ogni sorgente sono state confrontate le mediane delle due visite. Gli intervalli al 95% provengono da 8.192 ricampionamenti delle sorgenti appaiate, condizionati alle due visite e al campione selezionato. Le 16 esclusioni di una posa per visita misurano la sensibilità alle esposizioni disponibili.
+
+| Raggio | Contrasto mediano | Intervallo condizionato al 95% | Intervallo delle 16 esclusioni |
+| --- | ---: | ---: | ---: |
+| 3 px | +0,054 | -0,001 / +0,151 | +0,038 / +0,079 |
+| 6 px | +0,040 | +0,001 / +0,085 | +0,025 / +0,049 |
+| 9 px | +0,018 | -0,014 / +0,053 | +0,012 / +0,032 |
+| 12 px | +0,015 | -0,037 / +0,058 | +0,010 / +0,028 |
+
+Valori in punti percentuali di FLC−FLT, con contrasto della seconda visita rispetto alla prima. Gli intervalli sono descrittivi per raggio. Restano aperti il recupero del flusso saturo, la calibrazione assoluta e il trasferimento a campi indipendenti.
+
+[Riscontro riprodotto e impronte degli ingressi](NGC288-FLC-FLT-intervalli-appaiati-riscontro.json).
