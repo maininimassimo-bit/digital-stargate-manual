@@ -1,0 +1,113 @@
+{
+  "schema": "BKL046_NGC288_FLT_REPLAY_DRZ_KNOWLEDGE_V1",
+  "mosaic": {
+    "schema": "BKL046_NGC288_FLT_REPLAY_DRZ_COMPARISON_V1",
+    "referenceSha256": "9f314b2be22c21f20f688eb56d2d4a022ce9101d6b4aa8c2f31bab74f3400e54",
+    "replaySha256": "6378fd7e9358842525d5a06ff0c177f9a446d8356b2e9cc4bc8223127dc73016",
+    "readOnlySourceDiskSha256": "faacb8300bd5cda4254b780d87719cb9678ff26c2a40644b1186137c80dd7161",
+    "fullHistoricalPipelineRegenerated": false,
+    "scientificClosures": 0,
+    "grid": {
+      "publicShape": [
+        4490,
+        4442
+      ],
+      "replayShape": [
+        4490,
+        4442
+      ],
+      "points": 25,
+      "maximumCoordinateDifferencePixels": 1.3346834748517722e-09
+    },
+    "sameGrid": true,
+    "planesCompared": true,
+    "positiveWeightSupport": {
+      "public": 18561631,
+      "replay": 18561631,
+      "different": 0,
+      "common": 18561631
+    },
+    "planes": {
+      "SCI": {
+        "differentSamples": 458,
+        "differentFiniteness": 0,
+        "maxAbsoluteDifference": 1.9073486328125e-06,
+        "finitePairs": 18570054,
+        "rmsDifference": 5.168239973737943e-10
+      },
+      "WHT": {
+        "differentSamples": 144,
+        "differentFiniteness": 0,
+        "maxAbsoluteDifference": 6.103515625e-05,
+        "finitePairs": 19944580,
+        "rmsDifference": 1.3819720891411694e-07
+      },
+      "CTX": {
+        "differentSamples": 0,
+        "differentFiniteness": 0,
+        "maxAbsoluteDifference": 0.0,
+        "finitePairs": 19944580,
+        "rmsDifference": 0.0
+      },
+      "SCICommonPositiveWeight": {
+        "differentSamples": 458,
+        "differentFiniteness": 0,
+        "maxAbsoluteDifference": 1.9073486328125e-06,
+        "finitePairs": 18561631,
+        "rmsDifference": 5.169412477055704e-10
+      }
+    }
+  },
+  "photometry": {
+    "schema": "BKL046_NGC288_FLT_REPLAY_DRZ_FLOAT_AND_APERTURE_V1",
+    "parentComparisonSha256": "121ddb3568dd17f5003b19fc4011379bc6055aaeb59a44db8c943105027159f0",
+    "gaiaApertureRosterSha256": "a0d2733d036f8105f088bfcca29a4a758aea958667d9cde17e8581c670544997",
+    "arrays": {
+      "SCI": {
+        "finiteDifferences": 458,
+        "binary32DistanceHistogram": {
+          "1": 231,
+          "2": 134,
+          "3": 27,
+          "4": 24,
+          "5": 4,
+          "6": 2,
+          "7": 5,
+          "8": 7,
+          "11": 1,
+          "12": 1,
+          "14": 4,
+          "15": 7,
+          "16": 1,
+          "22": 1,
+          "29": 2,
+          "31": 2,
+          "45": 1,
+          "58": 1,
+          "71": 1,
+          "476": 1,
+          "736": 1
+        },
+        "maximumAbsoluteDifference": 1.9073486328125e-06
+      },
+      "WHT": {
+        "finiteDifferences": 144,
+        "binary32DistanceHistogram": {
+          "1": 138,
+          "2": 6
+        },
+        "maximumAbsoluteDifference": 6.103515625e-05
+      }
+    },
+    "gaiaSources": 103,
+    "measurements": 412,
+    "maximumAbsoluteApertureDifferencePercent": 7.954050573457762e-10,
+    "absoluteFluxQualified": false,
+    "scientificClosures": 0
+  },
+  "dualArchiveSha256": {
+    "BKL046-NGC288-Mosaico-FLT-Riprodotto-20261211.zip": "c7470bfd4142bfe275c0bc71a269d8a651b21452830dee45a78e9928de8f6886",
+    "BKL046-NGC288-Mosaico-FLT-Fotometria-20261211.zip": "9454786ee2c920a5460309feacf2bacff8306c7b1a0483f05a30fdb0708194d1"
+  },
+  "scientificClosures": 0
+}

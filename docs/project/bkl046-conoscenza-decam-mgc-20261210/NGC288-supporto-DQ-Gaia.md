@@ -86,3 +86,11 @@ In 55 riquadri di fondo DRC delle due associazioni, iniettiamo coppie gaussiane 
 Le stime usano centri forniti e il caso con profilo corretto conosce la forma iniettata. Le prove riusano lo stesso fondo a fasi e orientamenti diversi e non aggiungono rumore di conteggio al segnale sintetico. La misura verifica il recupero dei flussi nel banco controllato. I risultati restano aperti per coppie astronomiche osservate e individuazione automatica.
 
 [Riscontri e impronte degli archivi](NGC288-maschere-flt-e-coppie-riscontro.json)
+
+### Confronto del mosaico DRZ riprodotto
+
+Abbiamo estratto il DRZ dal disco del replay completato, collegato in sola lettura. Il suo SHA‑256 è identico prima e dopo l’estrazione. Il mosaico riprodotto e il prodotto MAST hanno dimensioni 4.490 × 4.442 e la griglia coincide entro 1,4 × 10⁻⁹ pixel nei 25 punti verificati. Tutti i 19.944.580 campioni CTX coincidono, così come il supporto dei 18.561.631 pixel con WHT positivo.
+
+SCI differisce in 458 campioni finiti, con scarto massimo di 1,91 × 10⁻⁶ elettroni/s. WHT differisce in 144 campioni, con scarto massimo di 6,10 × 10⁻⁵. Lo scarto WHT è di uno o due passi binary32. Su 103 sorgenti Gaia misurabili in questa associazione, la differenza di flusso non supera l’8,0 × 10⁻¹⁰% in 412 misure di apertura. Il confronto verifica la riproducibilità numerica su questa associazione usando i FLT e i WCS pubblicati.
+
+[Riscontri e impronte degli archivi](NGC288-mosaico-flt-riprodotto-riscontro.json)
