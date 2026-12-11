@@ -265,3 +265,11 @@ Il lotto viene pubblicato separatamente su H e K dopo la verifica delle impronte
 La prova ha usato 208 file sintetici di trasporto su H e K fisici, con identificativi volume distinti. Ha verificato la ripresa da una sola copia, il rifiuto di un file alterato e l'assenza di modifiche agli ingressi originali. I file della prova sono segnaposto per il trasporto. La verifica del formato, del tempo di acquisizione e del risultato scientifico usa i rispettivi collaudi.
 
 [Riscontro del collaudo](BKL051-QHY695A-archiviazione-riscontro.json)
+
+## Sensibilita del fondo diffuso alla separazione sul cielo
+
+La proiezione WCS dei 55 ritagli delle due visite mostra una coppia sovrapposta su 754 confronti. L'intersezione occupa il 70,3% di un ritaglio. Un margine di 6,4 arcosecondi fra i centri lascia 24 ritagli nella prima visita e 27 nella seconda.
+
+Sul medesimo sottoinsieme, ricalibrando dopo l'esclusione, le strutture ampie a 0,75 sigma con fondo planare superano la soglia in 64 casi su 102, contro 52 con la calibrazione precedente. Forma e orientamento coincidono in 5 casi contro 2. Per i filamenti, il conteggio sale da 45 a 63 e le classificazioni corrette da 41 a 56. La soglia sale in una visita e scende nell'altra. Il risultato documenta la sensibilita alla selezione dei fondi, senza stabilire indipendenza statistica o validazione nativa.
+
+[Riscontro geometrico e numerico](NGC288-cielo-disgiunto-riscontro.json)
