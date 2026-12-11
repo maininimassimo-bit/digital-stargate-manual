@@ -21,3 +21,11 @@ In 400 repliche per condizione con rumore simulato di 30 ADU per campione e term
 Le forme, i livelli e il rumore sono noti al banco. Il risultato quantifica l’identificabilità numerica e l’amplificazione del rumore. La risposta del modello MGC nativo e la calibrazione del guadagno fisico richiedono ancora evidenza.
 
 [Riscontro e impronte dell’archivio](MGC-identificabilita-additivo-guadagno-riscontro.json)
+
+## Controllo dell’illuminazione sui flat DECam S12
+
+Su due notti del programma 2013A-9999, otto coppie a 1, 4, 8 e 12 secondi sono racchiuse da flat di riferimento a 2 secondi. Il segnale misurato fra i riferimenti cambia tra circa −0,53% e +3,25%. Dopo la normalizzazione ai riferimenti, un modello con guadagno e offset stimato su una notte non supera il semplice rapporto fra tempi di posa nell’altra, per nessuno dei due amplificatori.
+
+Sedici verifiche su flat da 2 secondi esclusi dalla propria interpolazione misurano un errore mediano assoluto di circa 0,10–0,11%, con un massimo del 2,77% sulla stessa esposizione per entrambi gli amplificatori. Le verifiche condividono alcuni riferimenti e hanno intervalli di interpolazione più lunghi di quelli delle coppie a durata variabile. I dati documentano la deriva relativa su un CCD in due notti. Restano aperte la calibrazione del guadagno fisico e la validazione MGC nativa.
+
+[Misure e impronte degli archivi](DECam-S12-ancore-flat-riscontro.json)
