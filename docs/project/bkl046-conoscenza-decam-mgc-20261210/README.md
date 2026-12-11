@@ -381,3 +381,7 @@ Su DSG-Shared, R5 ha superato la preparazione elevata e la verifica separata con
 ## Rilettura CALACS delle pose lunghe NGC 288
 
 [Confronto integrale dei piani SCI, ERR e DQ](NGC288-CALACS-FLT-pose-lunghe.md)
+
+## Preparazione del replay CTE di NGC 288
+
+[Piani e riferimenti per le otto pose da 130 s](NGC288-CALACS-preparazione-replay-CTE.md)
