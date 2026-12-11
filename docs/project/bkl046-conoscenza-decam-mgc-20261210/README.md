@@ -393,3 +393,7 @@ Su DSG-Shared, R5 ha superato la preparazione elevata e la verifica separata con
 ## Rumore sui pixel nativi delle pose lunghe di NGC 288
 
 [Confronto FLT/FLC sulle due visite](NGC288-rumore-nativo-pose-lunghe.md)
+
+## Orion Correction
+
+[Qualifica in replica del coordinatore, dei canali NTFS e dell’iscrizione dedicata](Orion-Correction-Qualifica-Replica.md).
