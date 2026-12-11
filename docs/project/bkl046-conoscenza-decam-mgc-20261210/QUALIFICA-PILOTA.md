@@ -29,3 +29,11 @@ Su due notti del programma 2013A-9999, otto coppie a 1, 4, 8 e 12 secondi sono r
 Sedici verifiche su flat da 2 secondi esclusi dalla propria interpolazione misurano un errore mediano assoluto di circa 0,10–0,11%, con un massimo del 2,77% sulla stessa esposizione per entrambi gli amplificatori. Le verifiche condividono alcuni riferimenti e hanno intervalli di interpolazione più lunghi di quelli delle coppie a durata variabile. I dati documentano la deriva relativa su un CCD in due notti. Restano aperte la calibrazione del guadagno fisico e la validazione MGC nativa.
 
 [Misure e impronte degli archivi](DECam-S12-ancore-flat-riscontro.json)
+
+## Trasferimento della PSF tra F658N e F660N su N11B
+
+Per ognuna delle due direzioni tra F658N e F660N, abbiamo stimato un kernel simmetrico e normalizzato su due stelle di una visita e l’abbiamo applicato alla terza stella dell’altra visita. I 24 confronti incrociano le due visite, i due centraggi e le tre stelle lasciate fuori a turno.
+
+Da F658N a F660N, il residuo migliora di almeno il 5% in 6 confronti su 12 e peggiora in 3. Da F660N a F658N, nessun confronto raggiunge il 5% di miglioramento e il residuo peggiora in 6. Il test misura la trasferibilità locale sui tre oggetti selezionati. Un kernel comune per la misura del contrasto Hα resta da qualificare.
+
+[Riscontro e impronte dell’archivio](N11B-ACS-PSF-trasferimento-bande-riscontro.json)
