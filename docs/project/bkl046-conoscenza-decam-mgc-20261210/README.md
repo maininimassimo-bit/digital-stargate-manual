@@ -29,3 +29,13 @@ La capsula v571 / Conoscenza v1.146 è una consegna distinta da questo aggiornam
 ## NGC 288 con maschera DQ d’archivio
 
 [Supporto fotometrico e associazioni Gaia](NGC288-supporto-DQ-Gaia.md).
+
+## Limite superiore del segnale CFA nelle pose di M42
+
+Nelle 16 pose RAW Canon EOS 40D a ISO 1600 e 30 s, il decoder LibRaw 0.21.4 riporta un livello del bianco di 16.224 ADU per tutte e quattro le fasi. I massimi effettivi per fase e posa sono fra 16.003 e 16.012 ADU. Una maschera posta entro 64 ADU dal valore dichiarato non seleziona alcun campione.
+
+Dopo aver visto i massimi abbiamo contato, a scopo descrittivo, i campioni sopra tre soglie. A 16.000 ADU si contano 1.461 campioni rossi, 4.158 nel primo verde, 27.152 blu e 3.301 nel secondo verde. Tra i quadrati CFA 2 × 2, 24.016 superano la soglia in una sola fase e 4.969 in più fasi. A 15.800 ADU i conteggi sono rispettivamente 10.305 e 23.642. L'ordine delle fasi è quello delle sottogriglie RAW, senza demosaicizzazione.
+
+Le pose appartengono alla stessa notte e usano una sola impostazione. Il confronto quantifica la sensibilità della maschera alla soglia. Restano da misurare il limite fisico, la risposta al variare dell'esposizione e la perdita di flusso nella prova nativa.
+
+[Misure per fase e impronte degli archivi](M42-limite-cfa-raw-riscontro.json)
