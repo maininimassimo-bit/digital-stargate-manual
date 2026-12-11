@@ -71,3 +71,11 @@ Lo stesso modello locale ha risposto a otto domande con tre seed. Domande, opzio
 Il confronto misura l'uso degli estratti su otto domande. Restano da verificare la consultazione delle versioni complete, la generalizzazione su dati osservati e la prova scientifica nativa.
 
 [Domande, seed appaiati, esiti e impronte](IA-conoscenza-input-fisso-riscontro.json)
+
+## Prove native ancora necessarie
+
+I 44 riscontri coprono tutti i 25 assi del rendiconto. Le sette famiglie restano aperte. La mappa riporta per ogni asse il prossimo controllo e indica dove esiste già un ingresso candidato. Il primo pilota MARS/MGC usa una sola posa DECam di Orione. Verifica l'identità di ingresso, modello e immagine corretta della stessa invocazione e il confronto sui pixel. Il piano differenziale con filamenti richiede controlli ulteriori su componenti ampie, contaminazione e bordi.
+
+Il fascicolo Drizzle dispone di un collaudo del provider con testimone. Restano da qualificare il collegamento operativo e gli ingressi scientifici appaiati. I confronti IA richiedono dati osservati tenuti da parte. Per il pilota MARS servono ancora attestazione e revisioni operative sul soggetto esatto, preflight canonico e ammissione R4.
+
+[Mappa dei 25 assi e riferimenti ai piani](BKL046-mappa-prove-native.json)
