@@ -31,3 +31,15 @@ La dispersione misura i residui in aperture selezionate come fondo e include eff
 La correlazione spaziale è stimata separatamente per chip e prodotto sulle finestre valide di una visita. La diagonale è normalizzata a 1. La matrice ottenuta viene applicata ai pesi firmati delle aperture e agli ERR dell’altra visita, conservando lo stesso supporto usato per il confronto diagonale. Le visite condividono il campo e la selezione del fondo è condizionata al FLT.
 
 La dispersione robusta normalizzata si avvicina a 1 in 28 dei 32 gruppi esposizione–prodotto–raggio. L’intervallo dei gruppi passa da 1,076–1,491 con i soli ERR diagonali a 0,703–1,032 con la correlazione trasferita. La deviazione standard prevista aumenta di un fattore mediano tra 1,202 e 1,778 secondo il gruppo. Alcuni gruppi rivelano una sovrastima del rumore. Restano aperte la calibrazione assoluta e la generalizzazione ad altri campi o al rumore dopo ricampionamento. [Misure per gruppo e coefficienti per chip](NGC288-covarianza-aperture-due-visite.json).
+
+## Attenuazione della covarianza
+
+Il fattore moltiplica i termini fuori diagonale della matrice, lasciando la diagonale unitaria. È scelto separatamente su ciascuna visita con una griglia da 0 a 1 a passi di 0,1. Per ogni prova interna la covarianza è stimata escludendo un’esposizione, poi valutata su quella esclusa. Le visite `j9l9ab010` e `j9l9ad010` hanno selezionato rispettivamente 0,5 e 0,6. Ciascun fattore è stato poi applicato alla visita opposta.
+
+| Modello | Scostamento assoluto medio della dispersione robusta dal valore atteso 1 |
+|---|---:|
+| ERR diagonali | 0,285 |
+| Covarianza trasferita completa | 0,117 |
+| Covarianza trasferita attenuata | 0,070 |
+
+La distanza da 1 si riduce rispetto alla covarianza completa in 22 dei 32 gruppi esposizione–prodotto–raggio. I risultati riguardano il fondo selezionato sullo stesso campo e lasciano aperta la validazione assoluta e su campi esterni. [Riscontro per gruppo e punteggi usati per scegliere i fattori](NGC288-covarianza-attenuata-due-visite.json).
