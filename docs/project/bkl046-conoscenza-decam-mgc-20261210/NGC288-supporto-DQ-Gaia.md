@@ -122,3 +122,11 @@ Sulle 37 sorgenti del campione da 20 pixel, il rapporto di flusso mediano misura
 L’accordo mediano a 20 pixel dipende dalla selezione, dal raggio e dalla stima del fondo. La crescita a 40 pixel indica che la stima non ha raggiunto un plateau stabile in questo campo. L’origine dell’eccesso nell’apertura maggiore resta da verificare. [STScI ACS ISR 2020‑08](https://www.stsci.edu/files/live/sites/www/files/home/hst/instrumentation/acs/documentation/instrument-science-reports-isrs/_documents/isr2008.pdf#page=10)
 
 [Riscontro e impronte dell’archivio](NGC288-gaia-f606w-curva-crescita-riscontro.json)
+
+### Sensibilità a colore e magnitudine Gaia
+
+Usiamo un solo residuo per sorgente, pari alla mediana dei quattro mosaici, e stimiamo insieme le dipendenze da BP−RP e G. Il campione copre BP−RP da −0,14 a 0,99 mag e G da 16,54 a 17,65 mag. Gli intervalli bootstrap al 95% includono zero per entrambi i coefficienti, sia a 6 pixel (43 sorgenti) sia a 20 pixel (37 sorgenti). Per esempio, a 6 pixel l’intervallo per il colore è da −4,20 a +9,51 punti percentuali per magnitudine e quello per G va da −5,48 a +5,09.
+
+Il residuo mediano per sorgente resta −3,49% a 6 pixel e −0,40% a 20 pixel. L’ampiezza degli intervalli lascia indeterminata una correzione di colore o magnitudine. Tutte le 43 sorgenti hanno flag Gaia di variabilità `NOT_AVAILABLE`, che lascia aperta la variabilità individuale. [Documentazione Gaia DR3 sulla variabilità](https://gea.esac.esa.int/archive/documentation/GDR3/Data_analysis/chap_cu7var/sec_cu7var_intro/ssec_cu7var_dataproducts.html)
+
+[Riscontro e impronte dell’archivio](NGC288-gaia-f606w-colore-riscontro.json)
