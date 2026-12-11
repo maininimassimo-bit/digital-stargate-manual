@@ -355,3 +355,9 @@ Il controllo usa il registro di acquisizione, le finestre temporali originarie e
 Due avvii indipendenti del medesimo modello CPU locale hanno ripetuto 96 richieste ciascuno, con due versioni della conoscenza, quattro domande, quattro rotazioni e tre seed. Le 96 coppie a prompt e seed identici hanno fornito lo stesso esito. Cambiando seed, si sono osservati esiti diversi in 2 gruppi su 16 per v415 e 3 su 16 per v416, in entrambi gli avvii. Le risposte corrette per avvio sono 35 su 48 e 42 su 48. Il risultato riguarda i quattro quesiti selezionati con risposte a scelta vincolata e un solo runtime. Non stabilisce ripetibilita su altri backend o accuratezza su immagini native.
 
 [Riscontro del confronto](BKL046-conoscenza-ripetizione-stesso-seed-riscontro.json)
+
+## BKL-046 Conoscenza, profilo CPU di prefill
+
+Il controllo appaiato ha ridotto da quattro a due i thread di elaborazione del prompt nel medesimo runtime locale. Pesi, prompt, seed e quattro thread di generazione restano identici. Le 32 risposte coincidono con la baseline, comprese 12 risposte corrette su 16 per v415 e 14 su 16 per v416. Il confronto isola il profilo di prefill sul sottoinsieme a un seed. La portabilita fra backend e il comportamento su dati scientifici indipendenti restano da verificare.
+
+[Riscontro del confronto](BKL046-conoscenza-thread-prefill-riscontro.json)
