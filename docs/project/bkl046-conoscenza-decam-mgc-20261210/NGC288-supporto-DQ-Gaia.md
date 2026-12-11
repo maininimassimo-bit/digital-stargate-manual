@@ -34,3 +34,13 @@ Le differenze DQ rispetto a MAST sono tutte sul bit 4096. Il totale è 53.760 pi
 La prova riguarda una singola esposizione e i riferimenti archiviati. L'identità del binario storico resta da dimostrare. Il replay FLT dell'associazione è una prova separata. Il rendiconto mantiene aperte le chiusure scientifiche.
 
 [Riscontro e impronte degli archivi](NGC288-CALACS-a03-riscontro.json)
+
+## Diversità dei puntamenti e copertura dei mosaici pubblicati
+
+Per l'associazione j9l9ab010, proiettiamo i cinque WCS pubblicati su una griglia fissa di 561 punti per chip del primo FLT. Includiamo le tabelle di distorsione e verifichiamo il ritorno alle coordinate del chip di origine. Tutte e cinque le pose coprono 928 punti su 1.122 della griglia. La coppia j9l9abyoq/j9l9abyqq resta sotto 0,1 pixel di differenza di fase subpixel su entrambi i chip. Nelle altre coppie sullo stesso chip, almeno il 94,6% dei punti comuni raggiunge la soglia descrittiva.
+
+Per i mosaici di j9l9ab010 e j9l9ad010, confrontiamo SCI, WHT e CTX dei prodotti DRZ e DRC sulla stessa griglia di ciascuna associazione. La copertura valida coincide all'interno di ciascuna coppia, rispettivamente su 18.561.631 e 18.560.470 pixel. Il CTX differisce su 7.588 e 13.744 pixel, e il WHT positivo su 329.164 e 243.406 pixel. Per il conteggio delle pose, raggruppiamo i due bit CTX dei chip che le intestazioni attribuiscono alla stessa esposizione.
+
+La griglia di puntamento e i mosaici misurano supporti diversi. I valori WHT descrivono i pesi pubblicati. La calibrazione delle incertezze e la covarianza del rumore ricampionato restano da verificare.
+
+[Riscontri e impronte degli archivi](NGC288-geometria-copertura-riscontro.json)

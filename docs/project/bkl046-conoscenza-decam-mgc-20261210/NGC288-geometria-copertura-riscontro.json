@@ -1,0 +1,414 @@
+{
+  "schema": "BKL046_NGC288_DRIZZLE_GEOMETRY_AND_COVERAGE_KNOWLEDGE_V1",
+  "geometry": {
+    "schema": "BKL046_NGC288_FLT_DITHER_WCS_SCREEN_V1",
+    "associationSha256": "c9be01640a79082b7973c9a6371ad971ee7cf9e1c7272d33a1f9b86b23f828bd",
+    "association": "j9l9ab010",
+    "astropy": "7.2.0",
+    "members": [
+      "j9l9abyoq_flt.fits",
+      "j9l9abyqq_flt.fits",
+      "j9l9abysq_flt.fits",
+      "j9l9abyuq_flt.fits",
+      "j9l9abywq_flt.fits"
+    ],
+    "gridStridePixels": 128,
+    "chips": [
+      {
+        "chip": 1,
+        "gridPoints": 561,
+        "coverageHistogram": {
+          "1": 0,
+          "2": 17,
+          "3": 17,
+          "4": 62,
+          "5": 465
+        },
+        "sameChipPerExposure": [
+          561,
+          561,
+          512,
+          465,
+          434
+        ],
+        "referenceRoundtripMaxPixel": 1.6796093404991552e-09
+      },
+      {
+        "chip": 2,
+        "gridPoints": 561,
+        "coverageHistogram": {
+          "1": 0,
+          "2": 49,
+          "3": 47,
+          "4": 2,
+          "5": 463
+        },
+        "sameChipPerExposure": [
+          561,
+          561,
+          512,
+          465,
+          463
+        ],
+        "referenceRoundtripMaxPixel": 1.7610091163078323e-09
+      }
+    ],
+    "sameChipPairs": [
+      {
+        "chip": 1,
+        "from": "j9l9abyoq_flt.fits",
+        "to": "j9l9abyqq_flt.fits",
+        "commonGridPoints": 561,
+        "medianDisplacementPixels": [
+          0.0055182529135890945,
+          -0.026803212449294733
+        ],
+        "medianToroidalPhaseDistancePixels": 0.033665820233878894,
+        "fractionAtLeastPointOnePixel": 0.0,
+        "repeatedPointingControlFraction": 0.0
+      },
+      {
+        "chip": 1,
+        "from": "j9l9abyoq_flt.fits",
+        "to": "j9l9abysq_flt.fits",
+        "commonGridPoints": 512,
+        "medianDisplacementPixels": [
+          81.90032547003489,
+          -89.7078034616774
+        ],
+        "medianToroidalPhaseDistancePixels": 0.3953236498908108,
+        "fractionAtLeastPointOnePixel": 0.958984375,
+        "repeatedPointingControlFraction": 0.0
+      },
+      {
+        "chip": 1,
+        "from": "j9l9abyoq_flt.fits",
+        "to": "j9l9abyuq_flt.fits",
+        "commonGridPoints": 465,
+        "medianDisplacementPixels": [
+          163.90191811298268,
+          -179.51711433287778
+        ],
+        "medianToroidalPhaseDistancePixels": 0.39831739240547015,
+        "fractionAtLeastPointOnePixel": 0.9526881720430107,
+        "repeatedPointingControlFraction": 0.0
+      },
+      {
+        "chip": 1,
+        "from": "j9l9abyoq_flt.fits",
+        "to": "j9l9abywq_flt.fits",
+        "commonGridPoints": 434,
+        "medianDisplacementPixels": [
+          245.61308978988473,
+          -269.316995737889
+        ],
+        "medianToroidalPhaseDistancePixels": 0.41227200119303986,
+        "fractionAtLeastPointOnePixel": 0.9516129032258065,
+        "repeatedPointingControlFraction": 0.0
+      },
+      {
+        "chip": 1,
+        "from": "j9l9abyqq_flt.fits",
+        "to": "j9l9abysq_flt.fits",
+        "commonGridPoints": 512,
+        "medianDisplacementPixels": [
+          81.90178136277223,
+          -89.67923416161116
+        ],
+        "medianToroidalPhaseDistancePixels": 0.39288609014934506,
+        "fractionAtLeastPointOnePixel": 0.966796875,
+        "repeatedPointingControlFraction": 0.0
+      },
+      {
+        "chip": 1,
+        "from": "j9l9abyqq_flt.fits",
+        "to": "j9l9abyuq_flt.fits",
+        "commonGridPoints": 465,
+        "medianDisplacementPixels": [
+          163.88775434427203,
+          -179.48787134926124
+        ],
+        "medianToroidalPhaseDistancePixels": 0.39147737809889316,
+        "fractionAtLeastPointOnePixel": 0.946236559139785,
+        "repeatedPointingControlFraction": 0.0
+      },
+      {
+        "chip": 1,
+        "from": "j9l9abyqq_flt.fits",
+        "to": "j9l9abywq_flt.fits",
+        "commonGridPoints": 434,
+        "medianDisplacementPixels": [
+          245.61253282499024,
+          -269.2867889435777
+        ],
+        "medianToroidalPhaseDistancePixels": 0.4064632113059478,
+        "fractionAtLeastPointOnePixel": 0.9539170506912442,
+        "repeatedPointingControlFraction": 0.0
+      },
+      {
+        "chip": 1,
+        "from": "j9l9abysq_flt.fits",
+        "to": "j9l9abyuq_flt.fits",
+        "commonGridPoints": 465,
+        "medianDisplacementPixels": [
+          81.79649337267688,
+          -89.61950653189274
+        ],
+        "medianToroidalPhaseDistancePixels": 0.3975695604073254,
+        "fractionAtLeastPointOnePixel": 0.978494623655914,
+        "repeatedPointingControlFraction": 0.0
+      },
+      {
+        "chip": 1,
+        "from": "j9l9abysq_flt.fits",
+        "to": "j9l9abywq_flt.fits",
+        "commonGridPoints": 434,
+        "medianDisplacementPixels": [
+          163.44911082154442,
+          -179.22411539956278
+        ],
+        "medianToroidalPhaseDistancePixels": 0.4035240366184901,
+        "fractionAtLeastPointOnePixel": 0.9654377880184332,
+        "repeatedPointingControlFraction": 0.0
+      },
+      {
+        "chip": 1,
+        "from": "j9l9abyuq_flt.fits",
+        "to": "j9l9abywq_flt.fits",
+        "commonGridPoints": 434,
+        "medianDisplacementPixels": [
+          81.56915786025172,
+          -89.4551886041456
+        ],
+        "medianToroidalPhaseDistancePixels": 0.3880826407358321,
+        "fractionAtLeastPointOnePixel": 0.9585253456221198,
+        "repeatedPointingControlFraction": 0.0
+      },
+      {
+        "chip": 2,
+        "from": "j9l9abyoq_flt.fits",
+        "to": "j9l9abyqq_flt.fits",
+        "commonGridPoints": 561,
+        "medianDisplacementPixels": [
+          0.020073783769930742,
+          0.005758312051966641
+        ],
+        "medianToroidalPhaseDistancePixels": 0.027402091237963985,
+        "fractionAtLeastPointOnePixel": 0.0,
+        "repeatedPointingControlFraction": 0.0
+      },
+      {
+        "chip": 2,
+        "from": "j9l9abyoq_flt.fits",
+        "to": "j9l9abysq_flt.fits",
+        "commonGridPoints": 512,
+        "medianDisplacementPixels": [
+          80.20114603518402,
+          -85.56383500468054
+        ],
+        "medianToroidalPhaseDistancePixels": 0.39910664249044925,
+        "fractionAtLeastPointOnePixel": 0.96484375,
+        "repeatedPointingControlFraction": 0.0
+      },
+      {
+        "chip": 2,
+        "from": "j9l9abyoq_flt.fits",
+        "to": "j9l9abyuq_flt.fits",
+        "commonGridPoints": 465,
+        "medianDisplacementPixels": [
+          160.449417110578,
+          -171.2888779644813
+        ],
+        "medianToroidalPhaseDistancePixels": 0.39808802100634644,
+        "fractionAtLeastPointOnePixel": 0.9612903225806452,
+        "repeatedPointingControlFraction": 0.0
+      },
+      {
+        "chip": 2,
+        "from": "j9l9abyoq_flt.fits",
+        "to": "j9l9abywq_flt.fits",
+        "commonGridPoints": 463,
+        "medianDisplacementPixels": [
+          240.27061668452848,
+          -256.5156865138963
+        ],
+        "medianToroidalPhaseDistancePixels": 0.3899944046737477,
+        "fractionAtLeastPointOnePixel": 0.9762419006479481,
+        "repeatedPointingControlFraction": 0.0
+      },
+      {
+        "chip": 2,
+        "from": "j9l9abyqq_flt.fits",
+        "to": "j9l9abysq_flt.fits",
+        "commonGridPoints": 512,
+        "medianDisplacementPixels": [
+          80.18051073564266,
+          -85.5688943148242
+        ],
+        "medianToroidalPhaseDistancePixels": 0.39633029406180925,
+        "fractionAtLeastPointOnePixel": 0.96484375,
+        "repeatedPointingControlFraction": 0.0
+      },
+      {
+        "chip": 2,
+        "from": "j9l9abyqq_flt.fits",
+        "to": "j9l9abyuq_flt.fits",
+        "commonGridPoints": 465,
+        "medianDisplacementPixels": [
+          160.41584308060578,
+          -171.2924788088314
+        ],
+        "medianToroidalPhaseDistancePixels": 0.398580408276541,
+        "fractionAtLeastPointOnePixel": 0.9720430107526882,
+        "repeatedPointingControlFraction": 0.0
+      },
+      {
+        "chip": 2,
+        "from": "j9l9abyqq_flt.fits",
+        "to": "j9l9abywq_flt.fits",
+        "commonGridPoints": 463,
+        "medianDisplacementPixels": [
+          240.24944833257746,
+          -256.51892050945935
+        ],
+        "medianToroidalPhaseDistancePixels": 0.3935589605984861,
+        "fractionAtLeastPointOnePixel": 0.978401727861771,
+        "repeatedPointingControlFraction": 0.0
+      },
+      {
+        "chip": 2,
+        "from": "j9l9abysq_flt.fits",
+        "to": "j9l9abyuq_flt.fits",
+        "commonGridPoints": 465,
+        "medianDisplacementPixels": [
+          80.06153411602372,
+          -85.55446995944341
+        ],
+        "medianToroidalPhaseDistancePixels": 0.40190802032486034,
+        "fractionAtLeastPointOnePixel": 0.9612903225806452,
+        "repeatedPointingControlFraction": 0.0
+      },
+      {
+        "chip": 2,
+        "from": "j9l9abysq_flt.fits",
+        "to": "j9l9abywq_flt.fits",
+        "commonGridPoints": 463,
+        "medianDisplacementPixels": [
+          159.89765128692534,
+          -170.8147090039024
+        ],
+        "medianToroidalPhaseDistancePixels": 0.40283122245136277,
+        "fractionAtLeastPointOnePixel": 0.958963282937365,
+        "repeatedPointingControlFraction": 0.0
+      },
+      {
+        "chip": 2,
+        "from": "j9l9abyuq_flt.fits",
+        "to": "j9l9abywq_flt.fits",
+        "commonGridPoints": 463,
+        "medianDisplacementPixels": [
+          79.83494248422448,
+          -85.26240911560365
+        ],
+        "medianToroidalPhaseDistancePixels": 0.39800849435544955,
+        "fractionAtLeastPointOnePixel": 0.9654427645788337,
+        "repeatedPointingControlFraction": 0.0
+      }
+    ],
+    "photometricOrResampledPerformanceQualified": false,
+    "scientificClosures": 0
+  },
+  "mosaicCoverage": {
+    "schema": "BKL046_NGC288_DRIZZLED_PRODUCT_COVERAGE_V1",
+    "associations": [
+      {
+        "association": "j9l9ab010",
+        "pixels": 19944580,
+        "sameGridCheckMaxPixel": 5.729816621169448e-10,
+        "products": {
+          "DRZ": {
+            "validPixels": 18561631,
+            "weightWithoutContext": 0,
+            "contextWithoutWeight": 0,
+            "nonfiniteScienceWithWeightAndContext": 0,
+            "exposureHistogram": [
+              1382949,
+              707180,
+              1347163,
+              1481293,
+              1264052,
+              13761943
+            ]
+          },
+          "DRC": {
+            "validPixels": 18561631,
+            "weightWithoutContext": 0,
+            "contextWithoutWeight": 0,
+            "nonfiniteScienceWithWeightAndContext": 0,
+            "exposureHistogram": [
+              1382949,
+              707169,
+              1347109,
+              1481213,
+              1263069,
+              13763071
+            ]
+          }
+        },
+        "commonValidPixels": 18561631,
+        "differentValidSupportPixels": 0,
+        "differentContextPixels": 7588,
+        "differentPositiveWeightPixels": 329164,
+        "maximumCommonWeightDifference": 213.07949829101562
+      },
+      {
+        "association": "j9l9ad010",
+        "pixels": 19944580,
+        "sameGridCheckMaxPixel": 3.9835867937654257e-10,
+        "products": {
+          "DRZ": {
+            "validPixels": 18560470,
+            "weightWithoutContext": 0,
+            "contextWithoutWeight": 0,
+            "nonfiniteScienceWithWeightAndContext": 0,
+            "exposureHistogram": [
+              1384110,
+              707505,
+              1349959,
+              1481827,
+              1301523,
+              13719656
+            ]
+          },
+          "DRC": {
+            "validPixels": 18560470,
+            "weightWithoutContext": 0,
+            "contextWithoutWeight": 0,
+            "nonfiniteScienceWithWeightAndContext": 0,
+            "exposureHistogram": [
+              1384110,
+              707448,
+              1349905,
+              1481689,
+              1298917,
+              13722511
+            ]
+          }
+        },
+        "commonValidPixels": 18560470,
+        "differentValidSupportPixels": 0,
+        "differentContextPixels": 13744,
+        "differentPositiveWeightPixels": 243406,
+        "maximumCommonWeightDifference": 204.6063232421875
+      }
+    ],
+    "weightSemantics": "published WHT values, without calibration as an uncertainty estimate",
+    "scientificClosures": 0,
+    "productManifestSha256": "cf63aca6c126ffb63dedad4753a24d73de978f476ecec9db06f680f865386c8c"
+  },
+  "dualArchiveSha256": {
+    "BKL046-NGC288-FLT-Dither-WCS-20261211.zip": "4747540aa13ca493305f72b376b7613950fe1af4be7ba6f10c0fcad7a7c476a8",
+    "BKL046-NGC288-Drizzle-Copertura-Prodotti-20261211.zip": "36012832ca6cc69ca3a6a37e06a5b3c3dfcc2d4c844fbba398e32385ea04c59a"
+  },
+  "scientificClosures": 0
+}
