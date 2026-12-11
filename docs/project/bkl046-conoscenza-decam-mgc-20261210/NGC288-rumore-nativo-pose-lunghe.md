@@ -43,3 +43,11 @@ Il fattore moltiplica i termini fuori diagonale della matrice, lasciando la diag
 | Covarianza trasferita attenuata | 0,070 |
 
 La distanza da 1 si riduce rispetto alla covarianza completa in 22 dei 32 gruppi esposizione–prodotto–raggio. I risultati riguardano il fondo selezionato sullo stesso campo e lasciano aperta la validazione assoluta e su campi esterni. [Riscontro per gruppo e punteggi usati per scegliere i fattori](NGC288-covarianza-attenuata-due-visite.json).
+
+## Verifica su NGC 104
+
+Le due covarianze fissate su NGC 288 sono state applicate a `j6mf01b1q` e `j6mf95l4q`, due pose ACS/WFC da 340 secondi in F606W di NGC 104. I dati del campo esterno non sono stati usati per stimare il modello. Il confronto usa la stessa griglia di finestre e lo stesso supporto per FLT e FLC. Le aperture accettate sono 1.756 al raggio di 2 pixel e 1.267 al raggio di 4 pixel, contate una volta per coppia FLT/FLC.
+
+Entrambe le covarianze avvicinano la dispersione robusta a 1 rispetto ai soli ERR diagonali in tutti gli otto gruppi. Al raggio di 2 pixel la covarianza completa è la più vicina a 1 in tutti e quattro i gruppi. Al raggio di 4 pixel il modello attenuato dà il risultato più vicino in tre gruppi su quattro.
+
+Il confronto è esterno al campo di stima, ma usa solo due esposizioni dello stesso strumento e filtro. Rimangono da verificare la copertura su altre configurazioni e la calibrazione del rumore assoluto. [Riscontro per esposizione, raggio e prodotto](NGC288-NGC104-covarianza-campo-esterno.json).
