@@ -25,3 +25,7 @@ La capsula v571 / Conoscenza v1.146 è una consegna distinta da questo aggiornam
 [Diagnostica fotometrica su M83 e NGC 1365](DECam-PSF-Orientamento.md).
 
 [Controllo per esposizione e verifica su stelle reali](DECam-PSF-Controlli.md).
+
+## NGC 288 con maschera DQ d’archivio
+
+[Supporto fotometrico e associazioni Gaia](NGC288-supporto-DQ-Gaia.md).
