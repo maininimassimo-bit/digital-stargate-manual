@@ -149,3 +149,11 @@ Nel confronto tra il mosaico DRZ pubblicato e la replica, il contesto e il suppo
 Questi valori fissano un riferimento per valutare congiuntamente precisione numerica e scarto assoluto su questo mosaico. La prova PixInsight resta soggetta al piano scientifico e all'ammissione R4.
 
 [Riscontro per piano e numero di esposizioni](NGC288-precisione-copertura-replica-riscontro.json)
+
+## Rilettura delle prove native storiche
+
+Per BKL-046, il testimone Stream34 su PixInsight build 1719 ha calcolato gli hash di otto file. La rilettura ha ricalcolato tutti gli SHA-256 su 139.469.422 byte, confrontato i record di acquisizione e rilascio R4 e verificato la chiusura della finestra originale. I 52 campioni di memoria del processo sono rimasti sopra i minimi operativi registrati. La prova copre l'hashing a flusso e il ciclo di vita del processo.
+
+Per BKL-051, le due prove API storiche hanno avuto rilascio R4 con codice zero. I loro identificativi sono distinti da quelli del fascicolo R18 attuale. I verbali della calibrazione R6 attestano il completamento tecnico di dieci bias su 80 fotogrammi. La rilettura ha verificato i verbali e conserva i 70 flat indicati come pendenti. Il rilascio scientifico e la campagna Eagle richiedono le rispettive prove.
+
+[Riscontri e impronte delle prove storiche](BKL046-BKL051-prove-native-storiche.json)
