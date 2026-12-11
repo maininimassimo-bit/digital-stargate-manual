@@ -111,3 +111,11 @@ I byte esatti del custode R18 composto R2 e il passaggio MGC già congelato hann
 Il dossier della prova è sintetico e il piano scientifico conserva la sua impronta. Restano da qualificare l'ingresso operativo con l'osservatore allineato al coordinatore definitivo, le firme e l'ammissione R4.
 
 [Casi e impronte del collaudo in replica](MGC-passaggio-R18-replica-riscontro.json)
+
+## Osservazione del processo originale con R18 in replica
+
+Due esecuzioni su DSG-Shared hanno restituito lo stesso esito. L'osservatore DECAM adattato in replica ha verificato il custode R18 e il processo testimone tramite gli handle Windows. La proiezione per il renderer coincideva con quella attesa dal piano Orion e la proiezione Node riportava l'impronta del manifest R18. L'osservatore ha respinto una concessione con l'impronta del record attivo alterata e ha rifiutato una nuova verifica dopo l'uscita del testimone.
+
+La replica usava un registro temporaneo e il manifest R18 in bozza. La prenotazione temporanea era ancora trattenuta alla fine dell'osservazione. Il collaudo operativo richiede il pacchetto firmato installato, la qualifica del servizio e l'ammissione R4 per la prova scientifica MARS/MGC.
+
+[Riscontro e impronte del collaudo](MGC-osservatore-R18-replica-riscontro.json)
