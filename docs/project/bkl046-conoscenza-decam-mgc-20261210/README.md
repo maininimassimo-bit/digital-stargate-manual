@@ -349,3 +349,9 @@ La misura ha riprodotto i 198 abbinamenti della fotometria reciproca e ha usato 
 Il controllo usa il registro di acquisizione, le finestre temporali originarie e i dodici livelli del piano. Rilegge i FITS disponibili e distingue gruppi completi, assenze, file fuori sessione, file non elencati e duplicati dei campioni pixel anche quando gli header differiscono. Il collaudo sintetico ha confermato il rifiuto di un nome riusato e di finestre sovrapposte. Il manifesto definitivo e la verifica scientifica richiedono le sessioni reali complete.
 
 [Riscontro del collaudo](BKL051-QHY695A-sessione-interrotta-riscontro.json)
+
+## BKL-046 Conoscenza, ripetizione a seed invariato
+
+Due avvii indipendenti del medesimo modello CPU locale hanno ripetuto 96 richieste ciascuno, con due versioni della conoscenza, quattro domande, quattro rotazioni e tre seed. Le 96 coppie a prompt e seed identici hanno fornito lo stesso esito. Cambiando seed, si sono osservati esiti diversi in 2 gruppi su 16 per v415 e 3 su 16 per v416, in entrambi gli avvii. Le risposte corrette per avvio sono 35 su 48 e 42 su 48. Il risultato riguarda i quattro quesiti selezionati con risposte a scelta vincolata e un solo runtime. Non stabilisce ripetibilita su altri backend o accuratezza su immagini native.
+
+[Riscontro del confronto](BKL046-conoscenza-ripetizione-stesso-seed-riscontro.json)
