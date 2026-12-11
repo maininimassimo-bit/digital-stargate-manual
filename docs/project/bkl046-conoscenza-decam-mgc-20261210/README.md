@@ -373,3 +373,7 @@ Il confronto ha inviato 32 richieste appaiate allo stesso modello locale, passan
 Su DSG-Shared, R5 ha superato la preparazione elevata e la verifica separata con il token ordinario di DSGSetup. La correzione usa la forma canonica per tre descrittori ACL equivalenti verificati da ARB e RQ. Il token ordinario legge la chiave HKLM64 di replica, apre il lock in esclusiva e crea, rilegge e rimuove il record testimone. I tentativi di modifica amministrativa sono respinti. La rilettura del CURRENT canonico conferma la baseline precedente. Il risultato riguarda la replica amministrativa e non conferisce ammissione R4.
 
 [Riscontro del collaudo](R18-R5-collaudo-amministrativo-replica-riscontro.json)
+
+## Fotometria nativa sulle pose lunghe di NGC 288
+
+[Confronto FLT/FLC sulle otto pose da 130 s](NGC288-FLC-FLT-pose-lunghe.md)
