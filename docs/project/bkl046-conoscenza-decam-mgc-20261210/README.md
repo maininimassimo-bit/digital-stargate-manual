@@ -273,3 +273,11 @@ La proiezione WCS dei 55 ritagli delle due visite mostra una coppia sovrapposta 
 Sul medesimo sottoinsieme, ricalibrando dopo l'esclusione, le strutture ampie a 0,75 sigma con fondo planare superano la soglia in 64 casi su 102, contro 52 con la calibrazione precedente. Forma e orientamento coincidono in 5 casi contro 2. Per i filamenti, il conteggio sale da 45 a 63 e le classificazioni corrette da 41 a 56. La soglia sale in una visita e scende nell'altra. Il risultato documenta la sensibilita alla selezione dei fondi, senza stabilire indipendenza statistica o validazione nativa.
 
 [Riscontro geometrico e numerico](NGC288-cielo-disgiunto-riscontro.json)
+
+## Raccordo dei descrittori BKL-051 dopo le firme comuni
+
+La prova usa l'assemblatore del perimetro R18 Composto R2, rilegge 126 sorgenti revisionati e ricalcola due descrittori da 86 righe a partire dal pacchetto prodotto con firme effimere. Le firme comuni e quelle dei due descrittori sono verificate separatamente. Le firme dei descrittori preliminari, il CURRENT di Ripresa R3, il CURRENT in bozza e un modulo di registro alterato vengono respinti.
+
+Questo collaudo usa solo dati di replica e non avvia il custode. La generazione dei descrittori operativi richiede le firme comuni effettive e nuove approvazioni legate alle impronte finali.
+
+[Riscontro del raccordo](R18-Composto-R2-raccordo-dopo-firme.json)
