@@ -217,3 +217,11 @@ Su DSG-Shared, gli eseguibili Python e PixInsight coincidono con le impronte di 
 Ciascun launcher ha 51 file ancora assenti dalla propria destinazione operativa e verificati nelle copie di revisione. Il pacchetto di replica conserva entrambi gli insiemi, in tutto 102 file, e la prova li ha riletti dagli archivi H e K. Il CURRENT canonico e ancora quello storico. Restano da verificare le firme e il preflight sotto blocco dopo l'installazione autorizzata.
 
 [Riscontro dei quattro descrittori](R18-descrittori-prontezza-riscontro.json)
+
+## Conoscenza v415 e v416 con opzioni ruotate
+
+Le stesse otto domande sono state eseguite con tre seed e quattro rotazioni cicliche. Le posizioni della risposta attesa sono bilanciate e il modello locale e rimasto lo stesso. L'esecuzione originaria era corretta in 21 e 23 risposte su 24. Nel disegno bilanciato risultano corrette 65/96 per v415 e 83/96 per v416. Le risposte semantiche cambiano con l'ordine in 17/24 gruppi v415 e 10/24 gruppi v416.
+
+Le rotazioni e i seed ripetono le stesse domande. Il riscontro misura la sensibilita del modello ai due estratti e alla presentazione delle opzioni. La validazione su casi fisici indipendenti e sul flusso PixInsight resta aperta.
+
+[Riscontro del confronto controllato](Conoscenza-opzioni-ruotate-riscontro.json)
