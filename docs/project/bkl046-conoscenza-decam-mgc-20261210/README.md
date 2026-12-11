@@ -389,3 +389,7 @@ Su DSG-Shared, R5 ha superato la preparazione elevata e la verifica separata con
 ## Dither WCS nelle due visite di NGC 288
 
 [Misura sulla seconda visita con lo stesso metodo](NGC288-dither-WCS-seconda-visita.md)
+
+## Rumore sui pixel nativi delle pose lunghe di NGC 288
+
+[Confronto FLT/FLC sulle due visite](NGC288-rumore-nativo-pose-lunghe.md)
