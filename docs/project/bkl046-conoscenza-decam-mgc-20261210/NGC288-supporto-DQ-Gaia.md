@@ -112,3 +112,13 @@ Sulle stesse 43 sorgenti Gaia abbiamo mantenuto identiche le aperture, passando 
 Per il raggio di 6 pixel, il fondo lontano aumenta il flusso mediano di 0,17–0,19%, considerando i due modelli e i quattro mosaici. Per il raggio di 12 pixel, l’aumento è di 0,63–0,72%. Con il raggio di 6 pixel e la correzione nominale ACS, il rapporto mediano HST/Gaia resta fra 0,964 e 0,968. Il cambio di annulus spiega solo una parte dello scarto osservato. Rimane da calibrare la risposta d’apertura sul singolo mosaico e verificare la dipendenza dalla selezione delle sorgenti e dal colore. [STScI ACS ISR 2020‑08](https://www.stsci.edu/files/live/sites/www/files/home/hst/instrumentation/acs/documentation/instrument-science-reports-isrs/_documents/isr2008.pdf#page=10)
 
 [Riscontro e impronte dell’archivio](NGC288-gaia-f606w-fondo-ampio-riscontro.json)
+
+### Curva di crescita nei mosaici F606W
+
+Abbiamo misurato aperture di 6, 12, 20 e 40 pixel mantenendo il fondo dall’annulus esterno. Per ogni confronto usiamo le stesse sorgenti in tutti e quattro i mosaici e applichiamo una distanza minima dal vicino Gaia pari al raggio maggiore più 4 pixel.
+
+Sulle 37 sorgenti del campione da 20 pixel, il rapporto di flusso mediano misurato fra 6 e 20 pixel è 0,920–0,924. Le frazioni di energia racchiusa tabulate prevedono 0,933. Dopo la correzione nominale a 20 pixel, il rapporto mediano HST/Gaia è 0,997–1,000. Sulle 19 sorgenti ammesse anche a 40 pixel, passando da 20 a 40 pixel il flusso corretto cresce del 3,16–3,31% come mediana delle differenze appaiate.
+
+L’accordo mediano a 20 pixel dipende dalla selezione, dal raggio e dalla stima del fondo. La crescita a 40 pixel indica che la stima non ha raggiunto un plateau stabile in questo campo. L’origine dell’eccesso nell’apertura maggiore resta da verificare. [STScI ACS ISR 2020‑08](https://www.stsci.edu/files/live/sites/www/files/home/hst/instrumentation/acs/documentation/instrument-science-reports-isrs/_documents/isr2008.pdf#page=10)
+
+[Riscontro e impronte dell’archivio](NGC288-gaia-f606w-curva-crescita-riscontro.json)
