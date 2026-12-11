@@ -225,3 +225,11 @@ Le stesse otto domande sono state eseguite con tre seed e quattro rotazioni cicl
 Le rotazioni e i seed ripetono le stesse domande. Il riscontro misura la sensibilita del modello ai due estratti e alla presentazione delle opzioni. La validazione su casi fisici indipendenti e sul flusso PixInsight resta aperta.
 
 [Riscontro del confronto controllato](Conoscenza-opzioni-ruotate-riscontro.json)
+
+## BKL-051, riferimento a pieno formato dei flat Blu M51
+
+Sono stati ricalcolati 59.443.200 campioni dai dieci originali della serie CAL-SERIES-01. Gli hash corrispondono alla rilettura dei file successiva alla prova PixInsight 1.9.5 build 1706. I ricalcoli dalle due copie fisiche H e K producono le stesse mappe intere di somma e numeratore della varianza campionaria. Le rispettive impronte e i denominatori permettono di ricostruire media e varianza senza arrotondamenti intermedi.
+
+Le mappe native originarie della serie Blu non erano disponibili nelle ubicazioni verificate. Il riscontro costituisce un riferimento numerico indipendente, con un campionamento di controllo a doppia precisione, in vista del confronto con le mappe native. Il gain fisico resta da misurare con la campagna QHY695A.
+
+[Riscontro del ricalcolo](BKL051-M51-flat-blu-riscontro.json)
