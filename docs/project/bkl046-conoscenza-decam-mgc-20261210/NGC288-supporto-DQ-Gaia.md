@@ -130,3 +130,9 @@ Usiamo un solo residuo per sorgente, pari alla mediana dei quattro mosaici, e st
 Il residuo mediano per sorgente resta −3,49% a 6 pixel e −0,40% a 20 pixel. L’ampiezza degli intervalli lascia indeterminata una correzione di colore o magnitudine. Tutte le 43 sorgenti hanno flag Gaia di variabilità `NOT_AVAILABLE`, che lascia aperta la variabilità individuale. [Documentazione Gaia DR3 sulla variabilità](https://gea.esac.esa.int/archive/documentation/GDR3/Data_analysis/chap_cu7var/sec_cu7var_intro/ssec_cu7var_dataproducts.html)
 
 [Riscontro e impronte dell’archivio](NGC288-gaia-f606w-colore-riscontro.json)
+
+### Seconda associazione FLT di NGC 288
+
+La replica offline dell’associazione `j9l9ad010` con AstroDrizzle 3.11.0 riproduce le dieci maschere del bit 4096 su cinque esposizioni ACS e due chip per esposizione. Coincidono tutti gli 83.886.080 pixel confrontati, inclusi i 434.847 marcati. L’applicazione delle maschere conserva gli altri bit DQ. Il disco della replica e il pacchetto di verifica sono conservati con SHA‑256 verificato su due volumi fisici. Il confronto del mosaico DRZ per questa seconda associazione è ancora aperto.
+
+[Riscontro delle maschere e impronte degli archivi](NGC288-replica-flt-j9l9ad010-riscontro.json)
