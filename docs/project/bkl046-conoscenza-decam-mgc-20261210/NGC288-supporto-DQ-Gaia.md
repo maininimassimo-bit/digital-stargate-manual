@@ -72,3 +72,17 @@ Per 95 sorgenti Gaia isolate secondo il catalogo e misurabili in entrambe le ass
 Tre sorgenti superano il 5% in almeno una combinazione. Il riscontro sulle dieci singole pose FLC mantiene i criteri di qualità del rivelatore e documenta gli scarti per raggio e fondo. Per la sorgente con scarto intorno al −11,8% nei mosaici, passa tutti i criteri una sola posa per associazione. Questo campione è insufficiente per attribuire lo scarto a variabilità stellare o per usare il confronto come calibrazione assoluta.
 
 [Riscontri e impronte degli archivi](NGC288-ripetibilita-fotometrica-mosaici-riscontro.json)
+
+## Replay AstroDrizzle delle maschere FLT
+
+Su DSG‑Shared, AstroDrizzle 3.11.0 ha rigenerato le dieci maschere dei cinque FLT dell’associazione j9l9ab010 a partire dai WCS pubblicati. Il confronto copre 83.886.080 pixel rivelatore. Tutti i 296.406 pixel marcati con il bit DQ 4096 e tutti i pixel non marcati coincidono con MAST. Gli altri bit DQ non sono cambiati nel replay. Per il FLT della posa breve j9l9abyoq, applicando le due maschere rigenerate al prodotto CALACS in memoria, coincidono tutti i campioni DQ.
+
+Il replay riproduce le maschere di questa associazione a partire dai prodotti FLT e dai loro WCS d’archivio. L’intera pipeline storica e la provenienza del suo binario restano fuori da questo riscontro.
+
+## Coppie a flusso noto su fondo reale
+
+In 55 riquadri di fondo DRC delle due associazioni, iniettiamo coppie gaussiane e Moffat con centri e flussi noti. Per le coppie Moffat con rapporto 0,5 e intensità primaria pari a 150 volte la dispersione robusta locale del singolo pixel, a due pixel di separazione il fit con il profilo corretto recupera entrambi i flussi entro il 10% in 141 prove su 220. Il fit gaussiano fisso riesce in 0 su 220 e le piccole aperture in 2 su 220. A quattro pixel, i conteggi sono rispettivamente 139, 0 e 0 su 220.
+
+Le stime usano centri forniti e il caso con profilo corretto conosce la forma iniettata. Le prove riusano lo stesso fondo a fasi e orientamenti diversi e non aggiungono rumore di conteggio al segnale sintetico. La misura verifica il recupero dei flussi nel banco controllato. I risultati restano aperti per coppie astronomiche osservate e individuazione automatica.
+
+[Riscontri e impronte degli archivi](NGC288-maschere-flt-e-coppie-riscontro.json)
