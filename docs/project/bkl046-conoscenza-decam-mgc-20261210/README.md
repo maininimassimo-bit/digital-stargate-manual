@@ -249,3 +249,11 @@ Su 55 ritagli dei mosaici, ogni iniezione e stata valutata contro quattro sagome
 La prova parte da posizioni note, usa due visite dello stesso campo e valuta iniezioni analitiche. Il superamento della soglia e il riconoscimento morfologico sono due risultati distinti. Restano da verificare la ricerca su posizioni ignote, la trasferibilita su altri campi e il confronto MGC nativo.
 
 [Riscontro del confronto](NGC288-rilevazione-cieca-riscontro.json)
+
+## BKL-051, intervalli di esposizione nei FITS
+
+Il controllo usa DATE-OBS come inizio della posa, EXPTIME per la durata e l'ultima cifra del timestamp per stimare l'incertezza di rappresentazione. Distingue posa che si estende oltre la sessione, sovrapposizione incompatibile con una singola camera e intervalli ambigui per risoluzione insufficiente.
+
+Su 208 FITS sintetici a pieno formato ha riconosciuto una posa il cui inizio rientrava nella sessione ma la cui fine oltrepassava la chiusura. La campagna reale richiede ancora la conferma del significato di DATE-OBS e dell'orologio Eagle. I rapporti si collegano tramite l'impronta del manifesto.
+
+[Riscontro del collaudo](BKL051-QHY695A-intervalli-fits-riscontro.json)
