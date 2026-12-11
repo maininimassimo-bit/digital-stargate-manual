@@ -209,3 +209,11 @@ Il ricalcolo ha riprodotto sulla copia H e su K i momenti di 59.443.200 pixel UI
 Il riscontro documenta la scarsa ripetibilita della graduatoria della varianza pixel per pixel in questa serie breve. Non determina la precisione della stima del rumore sull'intero sensore o la sua conversione in elettroni. Restano necessari i dark appaiati acquisiti nelle due sessioni previste dalla campagna.
 
 [Riscontro del ricalcolo](BKL051-QHY695A-ripetibilita-bias-riscontro.json)
+
+## Rilettura dei descrittori e dei binari R18
+
+Su DSG-Shared, gli eseguibili Python e PixInsight coincidono con le impronte di entrambe le candidate. Le 24 dipendenze esterne gia presenti coincidono per ciascun descrittore. I quattro descrittori sono stati riletti contro 62 file revisionati per ciascuna operazione di R18 Composto R2 e 60 per ciascuna operazione di Ripresa R3.
+
+Ciascun launcher ha 51 file ancora assenti dalla propria destinazione operativa e verificati nelle copie di revisione. Il pacchetto di replica conserva entrambi gli insiemi, in tutto 102 file, e la prova li ha riletti dagli archivi H e K. Il CURRENT canonico e ancora quello storico. Restano da verificare le firme e il preflight sotto blocco dopo l'installazione autorizzata.
+
+[Riscontro dei quattro descrittori](R18-descrittori-prontezza-riscontro.json)
