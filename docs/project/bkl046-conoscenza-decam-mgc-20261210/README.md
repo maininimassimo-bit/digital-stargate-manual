@@ -325,3 +325,9 @@ Il collaudo ha costruito la policy dai byte del coordinatore di replica firmati 
 Il controllo confronta DATE-OBS con intervalli testimone indipendenti di inizio e fine per pose di diversa durata. Valuta ciascuna interpretazione entro la precisione dichiarata e i limiti forniti per scarto e deriva dell'orologio. I FITS sintetici hanno riprodotto i quattro esiti possibili, inizio, fine, ambiguita e incompatibilita con entrambe le ipotesi. La convenzione effettiva di Eagle resta da verificare sui primi scatti reali con riscontri temporali indipendenti.
 
 [Riscontro del collaudo](BKL051-Eagle-convenzione-DATE-OBS-riscontro.json)
+
+## BKL-046 NGC 288, coppie stellari con nucleo escluso
+
+Sono state valutate 960 iniezioni su 20 riquadri di due pose ACS F606W. Il confronto sottrae la misura originale dalla misura con iniezione, usando la stessa maschera in entrambi i fit. Con rapporto di flusso 100:1 ed esclusione dei pixel sopra il 25% del picco iniettato, sostituire la PSF locale con quella al centro del chip da un errore mediano sul flusso debole dell'11,47% a quattro pixel di separazione e dell'1,76% a otto. Entro il 5% rientrano rispettivamente 10 e 38 casi su 40. Il fit con le stesse PSF locali dell'iniezione riproduce il flusso e funge da controllo positivo. Il confronto isola maschera e sensibilita alla PSF, con posizioni note, senza riprodurre elettronica o blooming.
+
+[Riscontro numerico](NGC288-coppie-esclusione-nucleo-riscontro.json)
