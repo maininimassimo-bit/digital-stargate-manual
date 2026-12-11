@@ -51,3 +51,15 @@ Le due covarianze fissate su NGC 288 sono state applicate a `j6mf01b1q` e `j6mf9
 Entrambe le covarianze avvicinano la dispersione robusta a 1 rispetto ai soli ERR diagonali in tutti gli otto gruppi. Al raggio di 2 pixel la covarianza completa è la più vicina a 1 in tutti e quattro i gruppi. Al raggio di 4 pixel il modello attenuato dà il risultato più vicino in tre gruppi su quattro.
 
 Il confronto è esterno al campo di stima, ma usa solo due esposizioni dello stesso strumento e filtro. Rimangono da verificare la copertura su altre configurazioni e la calibrazione del rumore assoluto. [Riscontro per esposizione, raggio e prodotto](NGC288-NGC104-covarianza-campo-esterno.json).
+
+## Verifica su N11B in F660N
+
+Il modello congelato su NGC 288 è stato applicato alle quattro coppie ACS/WFC FLT/FLC del programma 9419, due da 348 s e due da 465 s, tutte in F660N. La scelta delle pose deriva dal controllo preesistente sulle due visite. Gli otto FITS provengono dall’archivio pubblico HST/MAST e le quattro impronte FLC coincidono con quelle già registrate. Il modello non è stato ricalibrato.
+
+| Modello | Dispersione normalizzata tra i 16 gruppi | Gruppi più vicini a 1 rispetto agli ERR diagonali |
+|---|---:|---:|
+| ERR diagonali | 0,972–1,148 | riferimento |
+| Covarianza completa | 0,562–0,871 | 0/16 |
+| Covarianza attenuata | 0,669–0,943 | 3/16 |
+
+La correzione attenuata è più vicina a 1 della correzione completa in tutti i gruppi, ma sul campo N11B gli ERR diagonali sono più vicini al valore atteso in 13 gruppi su 16. Campo, banda, durata e contesto CRDS cambiano tra le prove: il confronto delimita l’uso del modello trasferito e non isola la causa della differenza. [Riscontro per esposizione, raggio e prodotto](NGC288-N11B-F660N-covarianza-campo-esterno.json) · [Archivio HST/MAST](https://registry.opendata.aws/mast-hst/)
