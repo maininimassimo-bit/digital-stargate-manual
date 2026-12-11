@@ -169,3 +169,11 @@ La catena dei verbali dal 27 ottobre al 15 novembre 2026 copre tutti gli 80 foto
 Per quattro serie M51, Green, HA 7nm, L-Pro e Red, sono stati ricalcolati i momenti interi di 237.772.800 campioni UInt16 da 40 flat originali verificati per impronta. Le otto mappe native Float64 di media e varianza sono state confrontate in tutti i pixel. Gli scarti massimi assoluti, su campioni normalizzati, sono 2,22e-16 per la media e 1,76e-18 per la varianza, entro i massimi registrati nei riscontri precedenti. Il ricalcolo verifica i prodotti descrittivi archiviati. La qualifica del gain e del rumore di lettura richiede la campagna dedicata.
 
 [Ricalcolo e impronte delle mappe](BKL051-M51-ricalcolo-mappe-storiche-riscontro.json)
+
+## Estensione dei pixel DQ256 in NGC 288
+
+Sulle otto pose lunghe F606W si sono esaminati 400 abbinamenti alle pose brevi, con 354 ritagli interamente disponibili. Il bit DQ 256 era presente entro tre pixel dal centro in 186 abbinamenti, relativi a 48 sorgenti distinte. I pixel marcati collegati al nucleo raggiungevano al massimo 2,455 pixel dal centro, anche ammettendo piccoli salti verticali. Nei ritagli completi nessun abbinamento con pixel DQ256 entro 14 pixel era privo di un nucleo marcato.
+
+Il controllo riguarda la geometria dei flag originari di queste pose. Per valutare il flusso recuperabile, le scie prive del flag e la contaminazione da sorgenti vicine servono misure dedicate.
+
+[Riscontro e impronte degli archivi H e K](NGC288-estensione-dq256-riscontro.json)
