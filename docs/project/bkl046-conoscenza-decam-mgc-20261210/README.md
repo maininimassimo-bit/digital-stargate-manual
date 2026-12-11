@@ -133,3 +133,11 @@ Su DSG-Shared, il percorso Drizzle con le impronte aggiornate e il custode R18 h
 Le autorizzazioni erano simulate e il test si e svolto su file temporanei. Il layout sara verificato in PixInsight quando sara disponibile il pacchetto R18 firmato, installato e ammesso dal coordinatore. Il caso DrizzleIntegration resta da provare separatamente.
 
 [Rapporto e impronte del collaudo](Drizzle-passaggio-R18-replica-riscontro.json)
+
+## Riconciliazione dei collaudi operativi del 11 dicembre
+
+Sette riscontri sono stati riletti su due copie fisiche. Di tre rapporti sono stati verificati anche i riferimenti pubblicati su GitHub. I risultati riguardano il processo testimone MGC, il controllo del dossier Orion, il layout Drizzle, la ripresa della pubblicazione R18 dopo l'arresto del processo, la trattenuta della prenotazione e la verifica delle ricevute API probe BKL-051 in replica. Il controllo dei 50 flat storici ha trovato 50 piani pixel distinti.
+
+L'inventario scientifico BKL-046 conserva 4.920 requisiti, 25 assi aperti, sette famiglie aperte e zero chiusure scientifiche. Le prossime evidenze richieste sono l'installazione e l'ammissione del coordinatore R18 e il primo FITS reale acquisito via Eagle per BKL-051. La consegna integrale v571 segue la decisione di distribuzione privata.
+
+[Riscontri, archivi e riferimenti GitHub](BKL046-BKL051-collaudi-operativi-riconciliati.json)
