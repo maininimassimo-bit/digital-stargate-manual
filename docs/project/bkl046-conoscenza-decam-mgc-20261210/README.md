@@ -377,3 +377,7 @@ Su DSG-Shared, R5 ha superato la preparazione elevata e la verifica separata con
 ## Fotometria nativa sulle pose lunghe di NGC 288
 
 [Confronto FLT/FLC sulle otto pose da 130 s](NGC288-FLC-FLT-pose-lunghe.md)
+
+## Rilettura CALACS delle pose lunghe NGC 288
+
+[Confronto integrale dei piani SCI, ERR e DQ](NGC288-CALACS-FLT-pose-lunghe.md)
