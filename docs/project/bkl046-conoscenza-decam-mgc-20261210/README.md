@@ -39,3 +39,11 @@ Dopo aver visto i massimi abbiamo contato, a scopo descrittivo, i campioni sopra
 Le pose appartengono alla stessa notte e usano una sola impostazione. Il confronto quantifica la sensibilità della maschera alla soglia. Restano da misurare il limite fisico, la risposta al variare dell'esposizione e la perdita di flusso nella prova nativa.
 
 [Misure per fase e impronte degli archivi](M42-limite-cfa-raw-riscontro.json)
+
+## Fase mancante nei quattro pattern Bayer
+
+Con il kernel Square, profili gaussiani integrati sul pixel e quattro traslazioni intere, abbiamo confrontato RGGB, BGGR, GRBG e GBRG. Tolta a turno una posa, la copertura di rosso e blu resta al 75% in tutti i casi. Per il profilo più compatto, con sigma 0,55 pixel, il flusso recuperato varia invece dal 60,0% all'86,5%. Correggere dividendo per la sola area coperta lascia una stima dall'80,0% al 115,3% del valore iniettato e uno scarto rosso–blu fino a 0,396 magnitudini.
+
+Con sigma 1,1 pixel, lo scarto rosso–blu massimo scende a 0,010 magnitudini. Le quattro pose complete restituiscono lo stesso flusso in rosso e blu nel controllo acromatico. I risultati riguardano il modello geometrico senza rumore. Restano da verificare dati reali, altri kernel e il comportamento nella prova PixInsight.
+
+[Profili, centri subpixel e misure per fase](CFA-quattro-Bayer-profili-riscontro.json)
