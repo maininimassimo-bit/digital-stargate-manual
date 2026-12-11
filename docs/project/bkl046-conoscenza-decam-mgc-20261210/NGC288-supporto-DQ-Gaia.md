@@ -24,3 +24,13 @@ Su 64 riquadri del rivelatore ACS, il confronto usa coppie di pixel distanti 1 o
 Le sorgenti e i riquadri appartengono alle stesse due esposizioni. I risultati riguardano il flusso relativo e il rumore nei pixel nativi per questo campo. Per il rumore ricampionato e la validazione del flusso assoluto restano necessari i rispettivi controlli scientifici.
 
 [Misure e impronte del confronto](NGC288-ripetibilita-rumore-riscontro.json)
+
+## Riproduzione CALACS e maschera AstroDrizzle per j9l9abyoq
+
+Il replay CALACS 10.4.1 dell'esposizione ACS/WFC j9l9abyoq ha rigenerato i prodotti FLT e FLC. Per ciascun prodotto coincidono i 33.554.432 campioni SCI ed ERR dei due chip. Per tutte le 51 aperture Gaia per prodotto, lo scarto di flusso è zero con entrambi gli anelli di fondo e la selezione DQ stretta.
+
+Le differenze DQ rispetto a MAST sono tutte sul bit 4096. Il totale è 53.760 pixel nei FLT e 102.874 nei FLC. Sul FLC, le due maschere prodotte dal replay AstroDrizzle, inizializzato con i cinque FLC e i WCS pubblicati, coincidono pixel per pixel con il bit 4096 pubblicato per j9l9abyoq. Applicandole al prodotto CALACS in memoria, coincidono tutti i campioni DQ FLC.
+
+La prova riguarda una singola esposizione e i riferimenti archiviati. L'identità del binario storico resta da dimostrare. Il replay FLT dell'associazione è una prova separata. Il rendiconto mantiene aperte le chiusure scientifiche.
+
+[Riscontro e impronte degli archivi](NGC288-CALACS-a03-riscontro.json)
