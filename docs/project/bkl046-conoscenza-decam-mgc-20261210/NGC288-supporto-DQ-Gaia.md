@@ -168,3 +168,11 @@ Nelle 20 posizioni campionate, le corde a metà altezza del modello ePSF SM3 fis
 La dilatazione riduce il residuo in 12 verifiche su 40, con uno scarto mediano del residuo ponderato di +0,011 rispetto al modello empirico fisso. I risultati ripetono il criterio sotto 2 pixel entro questo modello. La forma ePSF è condivisa e i due fit non costituiscono calibrazioni indipendenti della forma strumentale.
 
 [Riscontri e impronte degli archivi](NGC288-ePSF-larghezza-per-posa-riscontro.json)
+
+### Sensibilità alla risposta F606W
+
+Sulla curva pubblica SVO ACS/WFC F606W abbiamo applicato perturbazioni controllate. Con spettri sintetici e normalizzazione a un riferimento da 6.000 K, uno spostamento di ±30 Å produce variazioni relative fino all’1,29%. Ripetendo il calcolo su 43 spettri Gaia XP distribuiti da GAVO e normalizzando alla mediana del campione, la variazione massima è dell’1,27%. Un’inclinazione del 3% ogni 1.000 Å produce fino allo 0,57% sul campione osservato. Una variazione uniforme del 3% si annulla nella normalizzazione.
+
+Nel confronto con i residui fotometrici dei mosaici, il 90° percentile dello scarto logaritmico a raggio 20 pixel scende al massimo di 0,34 punti percentuali, da 6,64 a 6,30, sulle 37 sorgenti misurabili a quel raggio. A raggio 6 pixel non si osserva un miglioramento sulle 43 sorgenti. Le perturbazioni sono ipotesi di stress del modello. Il calcolo lascia aperta la calibrazione del flusso assoluto e non stima una correzione della risposta per le due visite.
+
+[Riscontri e impronte degli archivi](NGC288-F606W-passabanda-riscontro.json) · [Risposta SVO ACS/WFC F606W](https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=HST%2FACS_WFC.F606W) · [Spettri Gaia XP di GAVO](https://dc.zah.uni-heidelberg.de/tableinfo/gdr3spec.spectra)
