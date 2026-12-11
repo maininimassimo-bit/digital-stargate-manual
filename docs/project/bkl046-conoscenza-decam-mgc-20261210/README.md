@@ -337,3 +337,9 @@ Sono state valutate 960 iniezioni su 20 riquadri di due pose ACS F606W. Il confr
 La rilettura ha collegato 13 riscontri pubblicati alle copie verificate su H: e K:. Il rendiconto BKL-046 conserva 4.920 requisiti storici, sette famiglie e 25 assi. Le evidenze assegnate agli assi passano da 47 a 50, senza chiusure scientifiche. Il piano BKL-051 conserva 208 fotogrammi in due sessioni indipendenti. Gli 80 fotogrammi storici riesaminati restano documentati separatamente. La qualifica del coordinatore e le prove a chiavi effimere restano evidenze operative di replica. Per le prove native servono la qualifica amministrativa, le firme operative e l'ammissione R4. Per il gain fisico servono i FITS Eagle con dark appaiati.
 
 [Rendiconto con impronte e riscontri](Rendiconto-integrato-BKL046-BKL051-aggiornato.json)
+
+## BKL-046 NGC 288, effetto della rimozione dei pixel DQ256
+
+La misura ha riprodotto i 198 abbinamenti della fotometria reciproca e ha usato i 177 con supporto verificato. In 95 abbinamenti saturi, relativi a 42 sorgenti, l'esclusione dei pixel DQ256 nella posa lunga rimuove il 22,43% mediano del flusso di apertura. Il rapporto mediano lungo/breve corretto per la durata passa da 1,009 a 0,788. Escludendo anche i pixel reciproci nella posa breve il rapporto e 1,070 e solo 29 abbinamenti su 95 rientrano nel 5% rispetto all'unita. Nei restanti 82 abbinamenti, senza il flag nel supporto, il confronto e invariato. Si tratta di pose ACS F606W d'archivio a gain 2. Il confronto quantifica l'effetto sul supporto fotometrico; resta da validare la separazione da una compagna reale.
+
+[Riscontro numerico](NGC288-rimozione-DQ256-riscontro.json)
