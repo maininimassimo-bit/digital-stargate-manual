@@ -37,3 +37,11 @@ Per ognuna delle due direzioni tra F658N e F660N, abbiamo stimato un kernel simm
 Da F658N a F660N, il residuo migliora di almeno il 5% in 6 confronti su 12 e peggiora in 3. Da F660N a F658N, nessun confronto raggiunge il 5% di miglioramento e il residuo peggiora in 6. Il test misura la trasferibilità locale sui tre oggetti selezionati. Un kernel comune per la misura del contrasto Hα resta da qualificare.
 
 [Riscontro e impronte dell’archivio](N11B-ACS-PSF-trasferimento-bande-riscontro.json)
+
+### Convoluzione incrociata e segno del contrasto Hα su N11B
+
+La convoluzione incrociata riduce il residuo tra i profili stellari di almeno il 5% in 12 prove su 12 rispetto alle immagini originali. Se entrambe le bande ricevono come controllo lo stesso kernel medio, il miglioramento rispetto a quel controllo resta in 2 prove su 12 e il residuo peggiora in 8. Le prove escludono una stella e una visita dalla stima dei kernel.
+
+Applicando i due metodi alla misura Hα su supporto comune, il contrasto nell’apertura piena resta negativo entro 3″ e positivo entro 5″ in entrambe le visite. Entro 5″, la differenza visita 02 meno visita 01 è positiva senza convoluzione e diventa negativa nei sei scenari di convoluzione incrociata e nei sei scenari con kernel uguale. Solo F658N e F660N sono convolute. Lo studio misura la sensibilità del confronto tra visite e lascia aperta la qualifica del flusso fisico.
+
+[Riscontri e impronte degli archivi](N11B-ACS-PSF-comune-Halpha-riscontro.json)
