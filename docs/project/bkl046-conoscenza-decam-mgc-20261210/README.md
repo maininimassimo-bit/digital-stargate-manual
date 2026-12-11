@@ -241,3 +241,11 @@ Otto nuovi riscontri sono stati riletti dal commit di pubblicazione, dalla testa
 Il piano QHY695A BKL-051 richiede due sessioni da 104 fotogrammi. Il fascicolo distingue gli 80 frame storici revisionati, i nuovi ricalcoli e il collaudo sintetico d'indipendenza dei FITS. Il percorso di accettazione parte dal primo FITS reale di Eagle, prosegue con il pilota e le due sessioni reali e richiede la prova nativa ammessa da R4. Le evidenze sull'installazione in replica del coordinatore sono collegate ai due percorsi senza promuovere lo stato operativo.
 
 [Registro integrato e impronte](Rendiconto-integrato-BKL046-BKL051.json)
+
+## Riconoscimento senza forma o orientamento noti in NGC 288
+
+Su 55 ritagli dei mosaici, ogni iniezione e stata valutata contro quattro sagome. La soglia usa il massimo fra le sagome sui ritagli senza iniezione dell'altra visita. Per le strutture ampie a 0,75 sigma, con fondo planare, 56 dei 110 casi superano la soglia e in tre casi la sagoma vincente ha forma e orientamento corretti. Per i filamenti, 49 casi superano la soglia e 44 recuperano entrambi i parametri. Le 110 iniezioni per forma riusano due volte i 55 fondi con orientamenti diversi.
+
+La prova parte da posizioni note, usa due visite dello stesso campo e valuta iniezioni analitiche. Il superamento della soglia e il riconoscimento morfologico sono due risultati distinti. Restano da verificare la ricerca su posizioni ignote, la trasferibilita su altri campi e il confronto MGC nativo.
+
+[Riscontro del confronto](NGC288-rilevazione-cieca-riscontro.json)
