@@ -1,7 +1,7 @@
 # Capitolo 27 – Sistema AllSky
 
 **Codice documento:** DSG-TM-001-27  
-**Revisione:** 2.8 — backup completo dopo ambiente interno Pegasus, 07/12/2026
+**Revisione:** 2.9 — ripristino grafici amministrativi Pegasus, 11/12/2026
 **Stato:** acquisizione, sito locale e HTTPS pubblico operativi; limiti della mappa e collaudi residui espliciti
 
 ## 27.1 Scopo
@@ -859,3 +859,12 @@ La pagina Stato osservatorio presenta in fondo al riquadro della cupola **Intern
 Creato `configuration-backup-20261207-205613`, dopo la pubblicazione del riquadro **Interno cupola · Pegasus**. La copia privata comprende 393 file oltre al manifest (12.322.409 byte), quella pubblica sanificata 180 file oltre al manifest (5.567.596 byte). Incluse configurazione e interfaccia Pegasus, modulo ambientale, collettore aggiornato e sei sorgenti pubblici del riquadro fissati al commit `ccea77c6b9ee8f064fe6d2722725439c077973e1`. HTTPS e autenticazione restano soltanto nel privato; il pubblico conserva un esempio del solo header CORS. Database runtime, misure, audit e candidati sono esclusi.
 
 Tutti i file/TAR e i checksum sono verificati sul Raspberry e dopo la copia su J:, due database SQLite superano `quick_check`, hardlink settings preservato; 18 file protetti e cinque servizi invariati. Nessun arresto, comando hardware o modifica ad acquisizione, USB, maschere, calibrazione e rilevatori. Nessun ripristino integrale è stato collaudato. [Download sanificato, dettagli e ripristino](../operations/allsky-configuration-backup.md#snapshot-completo-con-ambiente-interno-pegasus-7-dicembre-2026). Lo snapshot delle 19:41:47 rimane conservato come precedente.
+
+
+## 27.52 Ripristino grafici amministrativi Pegasus — 11 dicembre 2026
+
+Lo storico era raccolto correttamente, ma il lettore PHP troncava a circa 16 KiB una risposta JSON di circa 645 kB. Dopo backup mirato privato della pagina e dei componenti Pegasus, corretta la lettura della riga del socket con limite di 4 MiB e controllo di completezza/timeout. Nessun aggiornamento firmware o driver e nessun riavvio necessario.
+
+Collaudati nella pagina autenticata i quattro grafici e le legende, con circa 1.387 campioni delle ultime 24 ore; sei prove del trasporto e lettura reale riuscite. Verificati 49 file protetti invariati, cinque servizi con stessi PID/riavvii/avvio, uscite e registro dei comandi Pegasus invariati, accessi senza sessione respinti. I file runtime dei moduli `*-debug.json` sono esclusi dal confronto perché cambiano durante l’acquisizione.
+
+USB, fasce, acquisizione, parametri fotografici, maschere, calibrazione e rilevatori non sono modificati. Backup con checksum su Raspberry e J:, privato perché comprende anche telemetria e audit; nessuna immagine o candidata coinvolta. Lo snapshot pubblico del 7 dicembre resta storico e non viene dichiarato comprensivo della correzione. [Causa, collaudo e ripristino della sola pagina](../operations/allsky-pegasus-powerbox.md#ripristino-dei-grafici-dello-storico-11-dicembre-2026).

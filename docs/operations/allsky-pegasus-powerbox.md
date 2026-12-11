@@ -1,6 +1,6 @@
 # Pegasus Pocket Powerbox nell’amministrazione Allsky
 
-Aggiornamento tecnico del **7 dicembre 2026**. Integrazione privata del controller **Pegasus Astro Pocket Powerbox originale (PPB), firmware 1.5**, riconosciuto con risposta `PPB_OK`. Non è il modello Micro o Advance. Il collegamento USB e la versione sono stati verificati via protocollo seriale; numero di serie, revisione della scheda e caratteristiche della fascia non sono stati rilevati.
+Aggiornamento tecnico del **11 dicembre 2026** (installazione e integrazione ambientale del 7 dicembre). Integrazione privata del controller **Pegasus Astro Pocket Powerbox originale (PPB), firmware 1.5**, riconosciuto con risposta `PPB_OK`. Non è il modello Micro o Advance. Il collegamento USB e la versione sono stati verificati via protocollo seriale; numero di serie, revisione della scheda e caratteristiche della fascia non sono stati rilevati.
 
 ## Accesso e componenti
 
@@ -75,7 +75,7 @@ Riferimenti del produttore: [Pocket Powerbox originale](https://pegasusastro.com
 - Verificati sintassi PHP/JavaScript, archivio SQLite isolato, raccolta periodica reale e `quick_check=ok` del database.
 - Sul servizio reale: letture, applicazione a valori invariati, rifiuto di percentuali non valide/stato obsoleto/peer non autorizzato; richiesta di riavvio senza conferma respinta. Nessun comando PF reale eseguito.
 - Accessi senza login e dalla porta pubblica respinti con **403**. Verificati 11 hash protetti e PID/contatori di riavvio invariati per Allsky e rilevatori; riavviato soltanto il servizio Pegasus per caricare il proprio codice.
-- Il percorso grafico autenticato completo e il riavvio fisico non sono stati collaudati dall’assistente: il browser di verifica non aveva una sessione amministrativa attiva. Non sono state cercate credenziali.
+- Nel collaudo iniziale del 7 dicembre il percorso grafico autenticato completo non era stato verificato, per assenza di una sessione amministrativa attiva. Il successivo collaudo dei quattro grafici è documentato nella sezione dell’11 dicembre. Il riavvio fisico non è stato eseguito dall’assistente durante questi collaudi; non sono state cercate credenziali.
 
 Il funzionamento del comando non attesta un sensore di temperatura della fascia o un effetto anticondensa misurato. Nessuna immagine o candidata meteora è stata coinvolta.
 
@@ -111,3 +111,36 @@ Il codice riproducibile e il test del filtro sono in `tools/allsky/indoor/`. Il 
 ## Backup completo dopo l’integrazione ambientale — 7 dicembre 2026
 
 Il nuovo [snapshot delle 20:56:13](allsky-configuration-backup.md#snapshot-completo-con-ambiente-interno-pegasus-7-dicembre-2026) include l’interfaccia Pegasus completa, il filtro `pegasus_indoor.py`, il collettore aggiornato, la configurazione HTTPS privata e sei sorgenti pubblici del riquadro del portale fissati alla revisione della PR #664. La copia privata è conservata separatamente su Raspberry e J:; nel repository entra soltanto l’archivio sanificato con checksum. Telemetria, audit e candidati restano esclusi. Le verifiche hash, SQLite e continuità sono riuscite; nessun controllo della Powerbox o configurazione fotografica è stato modificato. Questo snapshot comprende la nuova proiezione, a differenza di quello precedente delle 19:41:47.
+
+
+## Ripristino dei grafici dello storico — 11 dicembre 2026
+
+### Causa e correzione
+
+Le letture correnti funzionavano, mentre la pagina autenticata mostrava **«Storico non aggiornato: Nessuna risposta valida dalla Pegasus»**. Il servizio restituiva correttamente circa 1.387 campioni delle ultime 24 ore in un’unica riga JSON di circa 645 kB. In `html/pegasus.php`, `fgets($socket, 16384)` ne leggeva soltanto i primi 16 KiB circa: la decodifica della risposta troncata falliva. Non era una perdita dei dati nel database.
+
+Corretta soltanto la lettura del socket nella pagina PHP: una riga completa, con limite di **4 MiB (4.194.304 byte, terminatore incluso)**, verifica del terminatore newline, controllo del timeout e rifiuto delle risposte vuote, incomplete o superiori al limite. Il timeout già previsto resta di 25 secondi. Il limite mantiene la memoria di lettura delimitata; non viene sostituito con una lettura senza limite o fino alla chiusura del socket. Il JSON continua a essere decodificato e validato dal percorso esistente.
+
+Nessuna variazione al database, alla conservazione di sette giorni, ai campioni, alla finestra di 24 ore o ai colori delle serie. Restano invariati autenticazione, CSRF, restrizione dell’accesso pubblico e comandi di applicazione/riavvio. Non sono stati inviati comandi alle fasce o alle alimentazioni; nessun servizio è stato riavviato.
+
+### Backup e collaudo
+
+Prima della modifica è stato creato un **backup mirato privato Pegasus**, distinto da uno snapshot completo Allsky: pagina PHP, tre moduli Python, unit systemd, copia coerente SQLite e registro delle regolazioni. Il database copiato supera `quick_check`. Archivio e manifest sono conservati su Raspberry e J:, fuori da Git, con checksum verificato dopo il trasferimento. La copia contiene telemetria e audit privati e **non deve essere pubblicata**.
+
+Verifiche completate:
+
+- sintassi PHP valida;
+- sei prove del blocco di lettura effettivo: risposte complete da 20, 700.000 e 4.194.304 byte; rifiuto di risposta vuota, senza terminatore e oltre il limite;
+- risposta reale del servizio letta completamente e decodificata come JSON valido, circa 645 kB e 1.387 campioni;
+- nella sessione amministrativa autenticata, visualizzati e selezionati tutti e quattro i grafici: temperatura/rugiada/margine, umidità, tensione e PWM A/B; legende presenti, registro delle regolazioni caricato e nessun errore o avviso nella console durante il collaudo;
+- 49 file di configurazione/codice protetti invariati; esclusi dal confronto i cinque file `*-debug.json` dei moduli, aggiornati normalmente dal runtime;
+- PID, contatore riavvii e istante di avvio invariati per acquisizione Allsky, servizio periodico, Pegasus e due servizi meteore;
+- uscite e modalità Pegasus invariate tra prima e dopo, registro dei comandi invariato; accessi HTTP senza sessione ancora respinti con 403 per pagina e storico.
+
+Il numero di campioni può cambiare naturalmente mentre scorre la finestra temporale. Non è stato eseguito un test fisico delle fasce o un ripristino integrale. USB, impostazioni fotografiche, maschere, calibrazione e candidati meteore non sono stati modificati.
+
+### Ripristino mirato
+
+Per annullare questa sola correzione, confrontare la pagina corrente con quella salvata nel lotto privato dell’intervento e ripristinare **soltanto `html/pegasus.php`**, dopo verifica di checksum e sintassi PHP. Non ripristinare database, audit, moduli Python, configurazione fotografica o unit; non riavviare Pegasus o Allsky e non applicare potenze alle fasce. Il ritorno alla versione precedente riproduce il limite di lettura e può far ricomparire l’errore dello storico.
+
+Lo snapshot completo pubblico del 7 dicembre rimane una copia storica e **non include questa correzione dell’11 dicembre**. Il nuovo backup è mirato e privato: non è stata prodotta né sostituita una copia pubblica completa.
