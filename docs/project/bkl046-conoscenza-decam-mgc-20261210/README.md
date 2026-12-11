@@ -193,3 +193,11 @@ Su 198 confronti tra pose brevi e lunghe con raggio di 14 pixel, 177 hanno conse
 Il nuovo controllo ha escluso 21 casi per supporto insufficiente, fra cui due casi saturi con scarto maggiore del 5%. Dei 95 casi saturi ammessi dal controllo geometrico, 94 rientrano nel 5%. Il conteggio vale per il sottoinsieme conservato. Gli esclusi rendono impropria un'estensione diretta della percentuale all'intero campione.
 
 [Riscontro e impronte degli archivi H e K](NGC288-corrispondenza-pixel-riscontro.json)
+
+## Ripresa della pubblicazione R18 tra registro e CURRENT
+
+In una replica NTFS su DSG-Shared, tre processi sono stati interrotti prima di scrivere il vincolo al registro, dopo averlo scritto e dopo aver sostituito CURRENT.json. Un nuovo processo ha osservato la sequenza 0, 0, 1, 2 sotto lock esclusivo. La rimozione del vincolo a pubblicazione conclusa ha provocato il rifiuto della replica. Due esecuzioni hanno prodotto lo stesso riscontro.
+
+Il registro usato era una chiave HKCU dedicata alla prova, poi rimossa. La prova copre l'arresto dei processi nei passaggi finali. La configurazione HKLM di produzione, il comportamento dopo perdita di alimentazione e l'ammissione R4 richiedono evidenze proprie.
+
+[Riscontro del collaudo](R18-transizione-registro-riscontro.json)
