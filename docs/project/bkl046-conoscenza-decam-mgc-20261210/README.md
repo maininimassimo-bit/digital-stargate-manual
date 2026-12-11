@@ -289,3 +289,9 @@ Un solo pacchetto del coordinatore, assemblato con firme effimere, alimenta entr
 La prova si ferma alla costruzione e verifica degli ingressi del custode. Installazione, ammissione R4 e avvio della prova nativa richiedono i controlli operativi sul pacchetto firmato effettivo.
 
 [Riscontro del collaudo congiunto](R18-Composto-R2-raccordo-MARS-riscontro.json)
+
+## Contesa tra i client sul registro R18 di replica
+
+Tre prenotazioni consecutive alternano BKL-051 e BKL-046 MARS/ZTF sullo stesso registro NTFS di replica. In ogni fase, mentre il processo testimone originario era attivo, il secondo custode ha ricevuto WinError 32 e i record sono rimasti intatti. Dopo l'uscita del testimone, il custode ha scritto la ricevuta di rilascio verificata e l'altro client ha ottenuto una prenotazione distinta. Il risultato si e ripetuto in due esecuzioni. Il collaudo ha usato il codice del coordinatore revisionato, un CURRENT di replica e processi Python testimone. Restano da qualificare l'installazione di produzione, il preflight e l'ammissione R4 per la prima prova nativa.
+
+[Riscontro del collaudo](R18-R2-contesa-registro-replica-riscontro.json)
