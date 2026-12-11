@@ -192,3 +192,11 @@ Su 55 riquadri di fondo DRC di NGC 288, abbiamo iniettato una componente estesa 
 Le combinazioni riusano i medesimi fondi. I centri e le larghezze sono forniti al fit e il segnale iniettato è privo di rumore di conteggio aggiuntivo. La soglia diagnostica è espressa in unità di fondo, senza una calibrazione di significatività. Restano da verificare il recupero su sorgenti osservate e il comportamento nella prova nativa.
 
 [Misure per riquadro e impronte](NGC288-sovrapposizione-estesa-riscontro.json)
+
+## Pose brevi e lunghe con saturazione locale in NGC 288
+
+Abbiamo confrontato i FLT F606W da 10 s e 130 s delle due visite. Per le aperture di raggio 14 pixel, i confronti con supporto comune di almeno il 95% producono 198 misure su 400 tentativi. Tra queste, 106 misure su 42 sorgenti Gaia distinte contengono pixel con bit DQ 256 nella posa lunga e hanno il nucleo pulito nella posa breve. Il rapporto di flusso, diviso per il rapporto delle durate, ha mediana 1,010 nella prima visita e 1,008 nella seconda. In 103 delle 106 misure lo scarto è entro il 5%. Gli estremi sono 0,839 e 1,073.
+
+Il controllo più restrittivo, che richiede aperture intere senza altri flag, lascia cinque misure a 10 pixel e zero a 14 pixel. Nelle misure ammesse con supporto comune la posa lunga ha al massimo cinque pixel saturi nell'apertura e la scia identificata rimane già nel disco. Il confronto verifica la fotometria relativa in queste condizioni. Restano da verificare le scie estese, i casi scartati per flag o copertura e la prova PixInsight.
+
+[Definizioni dei flag DQ ACS](https://www.stsci.edu/hst/instrumentation/acs/data-analysis/dq-flag-definitions) · [Misure e cause di esclusione](NGC288-coppie-sature-riscontro.json)
