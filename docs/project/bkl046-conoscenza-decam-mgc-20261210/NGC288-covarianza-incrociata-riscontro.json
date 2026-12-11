@@ -1,0 +1,80 @@
+{
+  "schema": "BKL046_NGC288_CROSS_VISIT_COVARIANCE_KNOWLEDGE_V1",
+  "reportSha256": "2ac38cbc14934d54aa8e2924f4f6fc042c19ec05c4db730e6dd704781be78385",
+  "archiveSha256": "cebca86b2fe7495fa7fcdc71a19e710f029c35f284cc63ed3272ad1e2f88fb26",
+  "measurement": {
+    "schema": "BKL046_NGC288_NEAREST_PIXEL_CROSS_VISIT_COVARIANCE_V1",
+    "manifestSha256": "cf63aca6c126ffb63dedad4753a24d73de978f476ecec9db06f680f865386c8c",
+    "baselineCovarianceSha256": "ab23a0ae6aba52db79836a20818a1d80aa03538e581c15d43b585c9e9698349c",
+    "visits": [
+      "j9l9ab010",
+      "j9l9ad010"
+    ],
+    "distinctExposures": 10,
+    "sameSkyField": true,
+    "interpolationApplied": false,
+    "summary": {
+      "0.2": {
+        "measuredWindows": 51,
+        "matchedSamples": 76291,
+        "variants": {
+          "DRZ": {
+            "medianZeroLagCorrelation": 0.2325959438071639,
+            "medianShuffledCorrelation": -0.0019642613765193076,
+            "adjacent": []
+          },
+          "DRC": {
+            "medianZeroLagCorrelation": 0.22110896515760925,
+            "medianShuffledCorrelation": -0.002528698366735163,
+            "adjacent": []
+          }
+        }
+      },
+      "0.32": {
+        "measuredWindows": 58,
+        "matchedSamples": 209505,
+        "variants": {
+          "DRZ": {
+            "medianZeroLagCorrelation": 0.24945562765500118,
+            "medianShuffledCorrelation": -0.0006500085057196913,
+            "adjacent": [
+              {
+                "axis": "x",
+                "windows": 58,
+                "medianCrossVisitCovariance": 0.0001305192407038664,
+                "medianWithinVisitCovariance": 0.00033037767681683486
+              },
+              {
+                "axis": "y",
+                "windows": 58,
+                "medianCrossVisitCovariance": 0.00015275131101391204,
+                "medianWithinVisitCovariance": 0.0003074669882281183
+              }
+            ]
+          },
+          "DRC": {
+            "medianZeroLagCorrelation": 0.23769461854417082,
+            "medianShuffledCorrelation": 0.0006985748514818269,
+            "adjacent": [
+              {
+                "axis": "x",
+                "windows": 58,
+                "medianCrossVisitCovariance": 0.0001298750966017289,
+                "medianWithinVisitCovariance": 0.0003058824560703647
+              },
+              {
+                "axis": "y",
+                "windows": 58,
+                "medianCrossVisitCovariance": 0.0001529977433181854,
+                "medianWithinVisitCovariance": 0.00029641820332197564
+              }
+            ]
+          }
+        }
+      }
+    },
+    "covarianceSourceIsolated": false,
+    "scientificClosures": 0
+  },
+  "scientificClosures": 0
+}

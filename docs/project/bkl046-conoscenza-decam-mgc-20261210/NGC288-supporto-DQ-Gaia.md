@@ -54,3 +54,13 @@ Con una maschera del cielo più severa, la correlazione adiacente scende a 0,386
 Le due associazioni usano pose distinte dello stesso campo. Il risultato misura la struttura correlata residua dopo la selezione del cielo e resta sensibile a quella selezione. Per quantificare la sola componente introdotta dal ricampionamento e calibrare le incertezze servono controlli ulteriori. [DrizzlePac Handbook, pesi e rumore correlato](https://hst-docs.stsci.edu/drizzpac/chapter-3-description-of-the-drizzle-algorithm/3-3-weight-maps-and-correlated-noise)
 
 [Riscontri e impronte degli archivi](NGC288-covarianza-mosaici-riscontro.json)
+
+### Struttura condivisa fra le due associazioni
+
+Le due associazioni contengono dieci pose distinte dello stesso campo. Per confrontarle usiamo la coppia di pixel più vicina per ciascuna posizione celeste, senza interpolare i valori SCI. Manteniamo il supporto comune ai prodotti DRZ e DRC di entrambe le associazioni e sottraiamo un piano locale per prodotto.
+
+Con distanza massima di 0,32 pixel, il controllo copre 209.505 corrispondenze in 58 riquadri. La correlazione mediana fra associazioni è 0,249 per DRZ e 0,238 per DRC. Riducendo la distanza a 0,20 pixel, con 76.291 corrispondenze in 51 riquadri, le mediane diventano 0,233 e 0,221. Il controllo con permutazione spaziale rimane sotto 0,003 in valore assoluto. Con la soglia di 0,32 pixel, la covarianza dei vicini misurata fra associazioni è compresa tra circa il 40% e il 52% di quella misurata all'interno delle associazioni, usando gli stessi campioni appaiati.
+
+Il fondo residuo contiene una componente condivisa fra associazioni. Il confronto non separa struttura celeste, errori di calibrazione comuni e altre cause condivise. Il rapporto osservato non è una correzione universale da sottrarre alla varianza dei mosaici.
+
+[Riscontro e impronte dell’archivio](NGC288-covarianza-incrociata-riscontro.json)
