@@ -87,3 +87,11 @@ Sui 8.376.324 pixel del FITS di Orione abbiamo applicato il validatore invariato
 Il risultato dipende dal FITS, dal gradiente e dal formato numerico. La prova impiega un gradiente prescritto sul FITS e lascia aperta la verifica delle alternative sui prodotti del pilota MGC, insieme alla misura delle unità fisiche.
 
 [Scale provate ed esiti per alternativa](MGC-Orion-limite-quantizzazione-riscontro.json)
+
+## Esito ARB tecnico della prova Drizzle v9
+
+Il modulo di identità di v9 coincide byte per byte con quello corretto in v7. Il collaudo isolato sui byte di v9 ha accettato due osservazioni equivalenti provenienti da contesti JavaScript diversi e ha respinto 12 osservazioni e due richieste incoerenti. Il descrittore riguarda il solo layout di 12 byte.
+
+La revisione ARB indipendente ha chiesto modifiche per l'uso sulla catena comune R18 composta. Il candidato v9 richiede gli identificativi della catena R4 storica, inclusi manifest comune e adattatore. Serve un nuovo soggetto che vincoli le impronte del coordinatore composto, seguito da collaudo integrato in replica e nuova revisione. RQ resta in attesa dell'esito ARB sul nuovo soggetto.
+
+[Riscontro di riproduzione ed esito tecnico](Drizzle-v9-linea-identita-R4-riscontro.json)
