@@ -307,3 +307,9 @@ Stimando il modello su quattro filtri e prevedendo il quinto, l'errore quadratic
 Il ricalcolo ha riprodotto i tre XISF sintetici con gli stessi SHA-256 del dossier firmato di replica. Il confronto indipendente rappresenta le distanze Float32 tramite codici interi ordinati. Su 8.376.324 pixel, la distanza massima dalla sottrazione attesa e zero ULP. I conteggi per le cinque alternative coincidono con il rapporto di replica. Una variazione di un ULP resta nella tolleranza e una variazione oltre due ULP e respinta. Il risultato copre l'aritmetica sui prodotti della replica. Il pilota nativo e la verifica delle unita fisiche restano aperti.
 
 [Riscontro del ricalcolo](MGC-ricalcolo-Float32-replica-riscontro.json)
+
+## BKL-051 R18 R2, collegamento dell'ingresso protetto
+
+I due descrittori condividono 86 destinazioni. Ventiquattro dipendenze esistenti sono state rilette, 54 file di preparazione sono riutilizzabili, sette righe dipendono dalle firme comuni e l'ingresso protetto dipende dall'attestazione della policy della macchina. La replica ha compilato quest'ultima impronta e aggiornato la sola riga dell'ingresso in entrambi i descrittori prima delle firme scientifiche. Il client ha respinto la vecchia versione dell'ingresso, una policy alterata e le firme anteriori alla compilazione. Ha accettato entrambi i nuovi descrittori con ricevute di prova distinte. I byte operativi richiedono ancora attestazione, qualifica amministrativa e revisione. Il collaudo ha usato chiavi effimere.
+
+[Riscontro del collaudo](BKL051-R18-R2-ingresso-compilato-riscontro.json)
