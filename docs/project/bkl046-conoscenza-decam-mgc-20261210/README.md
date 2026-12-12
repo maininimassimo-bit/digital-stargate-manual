@@ -825,3 +825,9 @@ Il nuovo comando applica il controllo prima di calcolare le durate. La replica c
 Metadati TAN di 363 riquadri confrontati con le WCS delle due immagini del piano. In tutte e cinque le bande, Orione mostra supporto geometrico in 4.225 punti campionati su 4.225. Nel FITS etichettato M20 nessun punto campionato ricade nei riquadri. I cinque punti di controllo per immagine danno lo stesso esito. Il risultato definisce il contrasto atteso sui punti verificati. La copertura continua, il contenuto delle tessere e la risposta nativa di PixInsight restano da accertare.
 
 [Riscontro S08 e ZTF, revisionato da ARB e RQ](BKL046-MARS-ZTF-Supporto-Atlante-S08-20261213.json)
+
+### Geometria continua dell’atlante MARS S08 sui FITS ZTF
+
+Gli header originali dei FITS dichiarano la proiezione TPV. Un limite conservativo dei polinomi di distorsione racchiude l'intera impronta di ogni immagine in una calotta sferica. Per Orione la calotta è interamente contenuta in due tessere per ciascuna delle cinque bande. Per il FITS etichettato M20 la separazione minima garantita rispetto alle tessere è superiore a 3,61°. Il risultato geometrico usa i metadati dell'atlante. La validità dei pixel delle tessere e la risposta di PixInsight restano da accertare in una prova ammessa.
+
+[Riscontro geometrico](BKL046-MARS-ZTF-Supporto-Continuo-Atlante-S08-20261213.json) · [Convenzione FITS TPV](https://fits.gsfc.nasa.gov/registry/tpvwcs/tpv.html)

@@ -1,0 +1,137 @@
+{
+  "schema": "BKL046_MARS_S08_ZTF_FROZEN_FIELDS_CONTINUOUS_GEOMETRY_V1",
+  "planSha256": "974d8d14180eb65727b6d55805b705a0383fc10d8f3587df2f887ec869dccb12",
+  "atlasSha256": "ac1e1ef999c63e82aa8c2b1630f229e61deb3d704fcd48cff06ad3f828620f19",
+  "atlasMetadataSha256": "3a23f74b07ae9b2abe7e0eb4846771a5f8a6bd0dd5d101cae4bca1287ed45728",
+  "geometrySourceSha256": "81b4481938f61231115d541d13ac3ec8b335c20d8c25b29fcd38c35a2e3305ba",
+  "astropyVersion": "7.2.0",
+  "tileCount": 363,
+  "fields": {
+    "M20": {
+      "inputFitsSha256": "895e8de4205e0fef17169a02d806494a770008f81b6bd631a5f482d4d627cb79",
+      "fieldCapRadiusDeg": 0.6235419718918248,
+      "bands": {
+        "G": {
+          "tiles": 73,
+          "minimumCapGapLowerBoundDeg": 3.6226482316395034,
+          "allTilesDisjointByCap": true,
+          "wholeFieldContainedInTiles": []
+        },
+        "OIII": {
+          "tiles": 72,
+          "minimumCapGapLowerBoundDeg": 3.624750781344383,
+          "allTilesDisjointByCap": true,
+          "wholeFieldContainedInTiles": []
+        },
+        "R": {
+          "tiles": 73,
+          "minimumCapGapLowerBoundDeg": 3.623090304152315,
+          "allTilesDisjointByCap": true,
+          "wholeFieldContainedInTiles": []
+        },
+        "B": {
+          "tiles": 73,
+          "minimumCapGapLowerBoundDeg": 3.6196619097693854,
+          "allTilesDisjointByCap": true,
+          "wholeFieldContainedInTiles": []
+        },
+        "Ha": {
+          "tiles": 72,
+          "minimumCapGapLowerBoundDeg": 3.618625700027058,
+          "allTilesDisjointByCap": true,
+          "wholeFieldContainedInTiles": []
+        }
+      }
+    },
+    "Orion": {
+      "inputFitsSha256": "1c35d7126f8d6ea9f283d238ceaf8c21752c74e228a72498a619a33af0dc72ee",
+      "fieldCapRadiusDeg": 0.6135342285326341,
+      "bands": {
+        "G": {
+          "tiles": 73,
+          "minimumCapGapLowerBoundDeg": -15.544971825199868,
+          "allTilesDisjointByCap": false,
+          "wholeFieldContainedInTiles": [
+            {
+              "tileUuid": "e9d7b256-933a-4b40-80e9-03112ae7a336",
+              "minimumCapMarginDeg": 6.9802468594376625
+            },
+            {
+              "tileUuid": "e9c120cd-a7e5-4c94-b73b-78af9b1bf4dc",
+              "minimumCapMarginDeg": 4.195176015772616
+            }
+          ]
+        },
+        "OIII": {
+          "tiles": 72,
+          "minimumCapGapLowerBoundDeg": -15.244061929414375,
+          "allTilesDisjointByCap": false,
+          "wholeFieldContainedInTiles": [
+            {
+              "tileUuid": "a5f6a31b-7c85-49b7-a155-57cd1f19e2ec",
+              "minimumCapMarginDeg": 4.19366494868406
+            },
+            {
+              "tileUuid": "0449c400-61c8-46df-b475-2bd41c90ffb8",
+              "minimumCapMarginDeg": 6.379319418276068
+            }
+          ]
+        },
+        "R": {
+          "tiles": 73,
+          "minimumCapGapLowerBoundDeg": -15.544498738709072,
+          "allTilesDisjointByCap": false,
+          "wholeFieldContainedInTiles": [
+            {
+              "tileUuid": "764bdc93-5178-47f3-a521-3934a2f8768d",
+              "minimumCapMarginDeg": 6.982530897118279
+            },
+            {
+              "tileUuid": "7784c60c-5b58-43a9-ab1b-b3ff85de4ecc",
+              "minimumCapMarginDeg": 4.191519036560754
+            }
+          ]
+        },
+        "B": {
+          "tiles": 73,
+          "minimumCapGapLowerBoundDeg": -15.548135102019605,
+          "allTilesDisjointByCap": false,
+          "wholeFieldContainedInTiles": [
+            {
+              "tileUuid": "29f36b29-580b-42aa-ac82-20a78183c090",
+              "minimumCapMarginDeg": 6.985198023901192
+            },
+            {
+              "tileUuid": "bad5ee92-c410-4d75-9448-8bbad060a67d",
+              "minimumCapMarginDeg": 4.194960585228718
+            }
+          ]
+        },
+        "Ha": {
+          "tiles": 72,
+          "minimumCapGapLowerBoundDeg": -15.551033780014551,
+          "allTilesDisjointByCap": false,
+          "wholeFieldContainedInTiles": [
+            {
+              "tileUuid": "5a167a49-bdf2-4aa9-8d2d-5cecf9d589e6",
+              "minimumCapMarginDeg": 4.194246034900071
+            },
+            {
+              "tileUuid": "2bdb5fd5-a308-4061-8fd7-2602741873d0",
+              "minimumCapMarginDeg": 6.978208253138151
+            }
+          ]
+        }
+      }
+    }
+  },
+  "footprint": "Closed outer pixel edges of each frozen TPV FITS rectangle.",
+  "fitsTpvConvention": "https://fits.gsfc.nasa.gov/registry/tpvwcs/tpv.html",
+  "fieldBound": "The absolute sum of the bounded TPV monomials on each axis gives a plane radius and thus a spherical cap about CRVAL. PV2 uses exchanged axes.",
+  "containment": "The whole source cap lies inside a linear-TAN tile when its radius is smaller than its center's signed distance to all four inward great-circle edges and to the tile projection hemisphere.",
+  "disjointness": "Positive lower bound between the source and tile spherical caps.",
+  "atlasPixelsDecoded": false,
+  "nativeExecutions": 0,
+  "admissionRequested": false,
+  "scientificClosures": 0
+}
