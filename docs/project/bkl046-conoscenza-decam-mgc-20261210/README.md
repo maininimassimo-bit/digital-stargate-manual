@@ -463,3 +463,7 @@ Il verificatore affianca il confronto dei pixel con un controllo delle coordinat
 ### BKL-046 - Esito del replay CALACS da 130 secondi
 
 Nel replay TCG di `j9l9abyqq`, CALACS ha raggiunto il limite di otto ore con la correzione dell’amplificatore D in corso. Il registro attesta il completamento di C e il codice 124 nel guest. QEMU è uscito regolarmente dopo 8 ore, 5 minuti e 37 secondi a parete. L’archivio di interruzione è stato riletto su H: e K:. Il replay ha prodotto zero FITS verificati. [Riscontro del replay](CALACS-Replay-Esteso-130s-Interruzione-20261212.json)
+
+### BKL-046 - Bit DQ 256 nei nuclei delle pose lunghe di NGC 288
+
+Nelle due visite ACS/WFC F606W da 130 s, il bit 256 nel nucleo coincide tra FLT e FLC in tutte le 755 valutazioni in cui le due immagini hanno un chip comune univoco. Le altre 133 valutazioni restano senza classificazione. Tra le 111 sorgenti Gaia, il bit è sempre assente per 50, sempre presente per 34 e variabile tra le esposizioni valutabili per 27. I casi con bit presente in entrambi i prodotti hanno tutti supporto insufficiente per la fotometria appaiata. La lista conserva i casi variabili per i controlli successivi sul recupero del flusso. [Riscontro](BKL046-NGC288-Pose-Lunghe-DQ256-Nuclei-20261212.json)
