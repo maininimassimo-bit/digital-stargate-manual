@@ -413,3 +413,9 @@ Su blocchi 8×8 a pieno campo i flat vanno da 0,990 a 1,013. Nei bias la mediana
 Gli esiti congelati su NGC 104 e N11B sono stati ricalcolati separatamente per esposizione, raggio, prodotto, chip e metà orizzontale del rivelatore. La misura confronta la distanza della dispersione robusta normalizzata dal valore ideale 1, usando gli stessi centri di apertura per ciascun modello.
 
 La covarianza attenuata avvicina la dispersione a 1 in 30 dei 32 strati su NGC 104. Il vantaggio resta per tutte le omissioni di una finestra in 27 strati. In N11B la stessa correzione peggiora 51 dei 64 strati e il peggioramento resta per tutte le omissioni in 46. Gli strati condividono esposizioni. Il risultato esclude l'uso indifferenziato del correttore sui due campi e lascia aperta la qualifica del rumore assoluto. [Riscontro numerico](Covarianza-Nativa-Strati-Esterni-riscontro.json)
+
+## BKL-046, confronto appaiato F658N e F660N in N11B
+
+Il modello congelato su NGC 288 è stato applicato alle quattro coppie di prodotti FLT e FLC F658N dell'ACS/WFC, con verifica delle versioni provenienti da MAST. Le quattro esposizioni F658N sono state abbinate a quelle F660N per posizione nominale e durata di 348 o 465 s. [Archivio HST di MAST](https://registry.opendata.aws/mast-hst/)
+
+La covarianza attenuata avvicina la dispersione normalizzata a 1 in 56 dei 64 strati F658N e in 13 dei 64 strati F660N. Il segno dell'effetto cambia in 14 dei 16 confronti per esposizione, raggio e prodotto. Le esposizioni e i pixel di supporto differiscono fra le bande. Il confronto verifica la trasferibilità del modello a queste serie e lascia aperta la stima dell'effetto isolato del filtro. [Riscontro numerico](Covarianza-N11B-F658N-F660N-riscontro.json)
