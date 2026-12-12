@@ -95,6 +95,18 @@
         "verifiedOriginalExit": true,
         "verifiedRelease": true,
         "changesScientificClosure": false
+      },
+      {
+        "kind": "CAMERA_HISTORICAL_BIAS_FLAT_SPATIAL_SCALING",
+        "githubLeaf": "BKL051-M51-rumore-spaziale-bias-flat-riscontro.json",
+        "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/4362b3ffe3e7edf91298a06353abd55ed124bd13",
+        "githubSha256": "163a29fbc215cc3b7006704041aeab0ba2766a56aa1d88f7d311f16b76669735",
+        "archiveSha256": "b7123f49824c1589a8e9b21bca30d5a42a4ae0e41065071d788f2d745bd18a07",
+        "verifiedPhysicalCopies": [
+          "H",
+          "K"
+        ],
+        "advancesScientificClosure": false
       }
     ],
     "historicalCoverageSha256": "025ea3e08e5dcff3e4647b9d62ed43e6817170f04ea05ba540330e4304957f92",
@@ -1145,7 +1157,55 @@
               "changesScientificClosure": false
             }
           ],
-          "incrementalOfflineControls": [],
+          "incrementalOfflineControls": [
+            {
+              "kind": "COVARIANCE_EXTERNAL_DETECTOR_STRATA",
+              "githubLeaf": "Covarianza-Nativa-Strati-Esterni-riscontro.json",
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/7cd7920bc1198567bc98450640544e271a32cd84",
+              "githubSha256": "5aed22ba211ceff272f86d7de5a836af5d3f022fbad28ce8bd7a7ee8a22f8ad6",
+              "archiveSha256": "fc709193ae72aaf6f57a16551f4a81d9e0059c32467a49c5f892df41c252a75e",
+              "verifiedPhysicalCopies": [
+                "H",
+                "K"
+              ],
+              "advancesScientificClosure": false
+            },
+            {
+              "kind": "N11B_COVARIANCE_PAIRED_NARROWBANDS",
+              "githubLeaf": "Covarianza-N11B-F658N-F660N-riscontro.json",
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/4b88d5728a96e3a2d5eb960c343f066797690fdd",
+              "githubSha256": "d5207343e622b87ee802484cc0cf37f19438cd959a9e8030b9eb35e8ccb7c339",
+              "archiveSha256": "647828e923778d75897d1d8b0f7626df6cbae1e1b1b92fed5178cf75524dbbab",
+              "verifiedPhysicalCopies": [
+                "H",
+                "K"
+              ],
+              "advancesScientificClosure": false
+            },
+            {
+              "kind": "N11B_COVARIANCE_COMMON_PIXEL_MASK",
+              "githubLeaf": "Covarianza-N11B-Maschera-Comune-riscontro.json",
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/4cada0788374a841777a0a578c22c9eddc9cadb5",
+              "githubSha256": "2b023e093b2aeb33d14a436ec6deaa2bdc8644b748ee5bf28d17e1c62455e314",
+              "archiveSha256": "3a00a265909fefbf7b3644779344b8eda8b1dbef837f27128e9639f03a9a04ad",
+              "verifiedPhysicalCopies": [
+                "H",
+                "K"
+              ],
+              "advancesScientificClosure": false
+            },
+            {
+              "kind": "N11B_COVARIANCE_NEAREST_SKY_CENTER",
+              "githubLeaf": "Covarianza-N11B-Registrazione-Nativa-riscontro.json",
+              "githubSha256": "d17dde9efdfd3cab91dbe096cf1aadc3c109601f5ff26ef70f8646771cb07f03",
+              "archiveSha256": "7110f32c7f50bde24b5556fc489e053b67b64991daaeb2d1f032b8398ecc34cb",
+              "verifiedPhysicalCopies": [
+                "H",
+                "K"
+              ],
+              "advancesScientificClosure": false
+            }
+          ],
           "status": "COMPLETION_NOT_PROVEN"
         }
       ],
@@ -2066,27 +2126,27 @@
                   "differentFiniteness": 0,
                   "differentSamples": 458,
                   "finitePairs": 18570054,
-                  "maxAbsoluteDifference": 1.9073486328125e-06,
-                  "rmsDifference": 5.168239973737943e-10
+                  "maxAbsoluteDifference": 1.9073486328125E-06,
+                  "rmsDifference": 5.168239973737943E-10
                 },
                 "SCICommonPositiveWeight": {
                   "differentFiniteness": 0,
                   "differentSamples": 458,
                   "finitePairs": 18561631,
-                  "maxAbsoluteDifference": 1.9073486328125e-06,
-                  "rmsDifference": 5.169412477055704e-10
+                  "maxAbsoluteDifference": 1.9073486328125E-06,
+                  "rmsDifference": 5.169412477055704E-10
                 },
                 "WHT": {
                   "differentFiniteness": 0,
                   "differentSamples": 144,
                   "finitePairs": 19944580,
-                  "maxAbsoluteDifference": 6.103515625e-05,
-                  "rmsDifference": 1.3819720891411694e-07
+                  "maxAbsoluteDifference": 6.103515625E-05,
+                  "rmsDifference": 1.3819720891411694E-07
                 }
               },
               "gaiaApertureMeasurements": 412,
               "kind": "ARCHIVAL_DRZ_BASELINE_REPLAY",
-              "maximumAbsoluteApertureDifferencePercent": 7.954050573457762e-10,
+              "maximumAbsoluteApertureDifferencePercent": 7.954050573457762E-10,
               "physicalCopies": [
                 "H",
                 "K"
@@ -2144,7 +2204,7 @@
               "gaiaApertureMeasurements": 412,
               "gaiaSources": 103,
               "kind": "NGC288_SECOND_ASSOC_FLT_DRZ_REPLAY",
-              "maxSciDifferenceElectronsPerSecond": 7.62939453125e-06,
+              "maxSciDifferenceElectronsPerSecond": 7.62939453125E-06,
               "maximumAbsoluteApertureDifferencePercent": 0.0,
               "physicalCopies": [
                 "H",
@@ -2586,7 +2646,7 @@
                   "sources": 37
                 },
                 "6": {
-                  "minimumP90DeltaPercentagePoints": 5.329070518200751e-15,
+                  "minimumP90DeltaPercentagePoints": 5.329070518200751E-15,
                   "nominalP90AbsPercentLogResidual": 8.330548457990472,
                   "sources": 43
                 }
@@ -2648,70 +2708,70 @@
               "fullRegionSummary": {
                 "3": {
                   "baseline": [
-                    -3.5436694751569734e-15,
-                    -3.3435493748928354e-15
+                    -3.5436694751569734E-15,
+                    -3.3435493748928354E-15
                   ],
                   "crossRangePerVisit": [
                     [
-                      -3.6626087066069886e-15,
-                      -3.64746121537474e-15
+                      -3.6626087066069886E-15,
+                      -3.64746121537474E-15
                     ],
                     [
-                      -3.52792751035786e-15,
-                      -3.50624190091051e-15
+                      -3.52792751035786E-15,
+                      -3.50624190091051E-15
                     ]
                   ],
                   "equalRangePerVisit": [
                     [
-                      -3.660836410775494e-15,
-                      -3.64401342845593e-15
+                      -3.660836410775494E-15,
+                      -3.64401342845593E-15
                     ],
                     [
-                      -3.5213313566060748e-15,
-                      -3.509872591048568e-15
+                      -3.5213313566060748E-15,
+                      -3.509872591048568E-15
                     ]
                   ],
                   "visitDifferenceCrossRange": [
-                    1.1953370501687996e-16,
-                    1.5636680569647859e-16
+                    1.1953370501687996E-16,
+                    1.5636680569647859E-16
                   ],
                   "visitDifferenceEqualRange": [
-                    1.2268207184985543e-16,
-                    1.5096381972692603e-16
+                    1.2268207184985543E-16,
+                    1.5096381972692603E-16
                   ]
                 },
                 "5": {
                   "baseline": [
-                    1.1493202568424228e-15,
-                    1.3108459746112331e-15
+                    1.1493202568424228E-15,
+                    1.3108459746112331E-15
                   ],
                   "crossRangePerVisit": [
                     [
-                      1.058778810104541e-15,
-                      1.0746695515062785e-15
+                      1.058778810104541E-15,
+                      1.0746695515062785E-15
                     ],
                     [
-                      9.947148200909437e-16,
-                      1.020225854503803e-15
+                      9.947148200909437E-16,
+                      1.020225854503803E-15
                     ]
                   ],
                   "equalRangePerVisit": [
                     [
-                      1.060540175054282e-15,
-                      1.0780212355798324e-15
+                      1.060540175054282E-15,
+                      1.0780212355798324E-15
                     ],
                     [
-                      1.0034848441832089e-15,
-                      1.017287357341426e-15
+                      1.0034848441832089E-15,
+                      1.017287357341426E-15
                     ]
                   ],
                   "visitDifferenceCrossRange": [
-                    -7.995473141533478e-17,
-                    -3.8552955600738155e-17
+                    -7.995473141533478E-17,
+                    -3.8552955600738155E-17
                   ],
                   "visitDifferenceEqualRange": [
-                    -7.453639139662349e-17,
-                    -4.3723303377007084e-17
+                    -7.453639139662349E-17,
+                    -4.3723303377007084E-17
                   ]
                 }
               },
@@ -3918,6 +3978,18 @@
         "H",
         "K"
       ]
+    },
+    {
+      "kind": "BKL046_MGC_MANDATE_PROCESS_CRASH_REPLICA",
+      "githubLeaf": "Orion-Correction-Mandati-Arresto-Replica-riscontro.json",
+      "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/84c168aa1b77a0c82f8177cc637094256a887445",
+      "githubSha256": "e5fdaea5962893136c4a1fcb1b83bd3faebb9e9179ef26a4fd9422ed052c8bff",
+      "archiveSha256": "11104b74bfd9dfd6ebf04a50e29737f95cd01c3b71219e952c635b990f547003",
+      "verifiedPhysicalCopies": [
+        "H",
+        "K"
+      ],
+      "advancesScientificClosure": false
     }
   ],
   "verifiedAdditionalPublicRecords": 13,

@@ -427,3 +427,9 @@ Il confronto è stato ripetuto imponendo gli stessi pixel del nucleo e dell'anel
 La covarianza attenuata avvicina la dispersione normalizzata a 1 in tutti i 16 confronti F658N e in nessuno dei 16 confronti F660N. La scelta dei pixel ammissibili sul rivelatore non spiega il divario osservato. Le due serie conservano esposizioni diverse e lo stesso indice del rivelatore può campionare punti diversi del cielo. L'effetto isolato del filtro e la qualifica del rumore assoluto restano aperti. [Riscontro a maschera comune](Covarianza-N11B-Maschera-Comune-riscontro.json)
 
 La WCS delle esposizioni fornisce uno scarto mediano tra 0,60 e 0,83 pixel a seconda della coppia e del chip. Solo 20 dei 4.608 centri della griglia geometrica distano mezzo pixel o meno. Questo dato quantifica lo scostamento sul cielo per una griglia di prova. Rimane da verificare un confronto con aperture registrate sul cielo.
+
+### N11B con centri registrati sulla WCS
+
+I centri delle aperture F660N sono stati scelti nel pixel nativo più vicino alle posizioni F658N previste dalla WCS, senza ricampionare. Un'unica maschera relativa è stata applicata a ciascuna coppia di aperture. Lo scarto residuo mediano è 0,31 pixel. La covarianza attenuata migliora 16 confronti su 16 in F658N e 1 su 16 in F660N. [Riscontro con centri registrati](Covarianza-N11B-Registrazione-Nativa-riscontro.json)
+
+Il rendiconto collega questa verifica e gli altri tre riscontri N11B alle evidenze sull'asse del rumore correlato. Registra anche il confronto storico bias–flat di BKL-051 e il test di arresto del processo in replica di BKL-046. Restano aperte le sette famiglie scientifiche. [Rendiconto aggiornato](Rendiconto-integrato-BKL046-BKL051-aggiornato.json)
