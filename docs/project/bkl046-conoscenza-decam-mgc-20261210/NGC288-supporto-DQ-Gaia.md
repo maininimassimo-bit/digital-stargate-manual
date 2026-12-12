@@ -185,6 +185,8 @@ La classe da 520 s, priva della sola posa breve, non ha finestre che soddisfano 
 
 [Riscontro e impronte dell’archivio](NGC288-rumore-copertura-variabile-riscontro.json) · [Documentazione DrizzlePac su WHT e CTX](https://www.stsci.edu/scientific-community/software/drizzlepac/frequently-asked-questions)
 
+Nel confronto sullo stesso supporto abbiamo tenuto soltanto i pixel validi in entrambi i mosaici, con lo stesso insieme di esposizioni contribuenti. Abbiamo escluso le sorgenti rilevate in almeno uno dei due prodotti e stimato il fondo sugli stessi pixel in ogni riquadro. A 400 s rispetto a 530 s, il rapporto mediano della varianza robusta è 1,300 in DRZ e 1,298 in DRC nella prima visita (214 riquadri). Nella seconda visita è 1,263 e 1,262 (233 riquadri). Nessun riquadro a 520 s soddisfa la stessa soglia. Il controllo riguarda due visite dello stesso campo e lascia aperta la calibrazione del rumore assoluto. [Riscontro con supporto comune](NGC288-rumore-copertura-supporto-comune-riscontro.json)
+
 ## Sorgente puntiforme sovrapposta a emissione estesa
 
 Su 55 riquadri di fondo DRC di NGC 288, abbiamo iniettato una componente estesa gaussiana o esponenziale e una sorgente puntiforme Moffat a distanza di 0, 2 o 4 pixel. Su 1.320 combinazioni per metodo, il flusso puntiforme è recuperato entro il 10% in 103 casi con il solo fit puntiforme, in 345 con un profilo esteso errato e in 726 con quello noto dalla simulazione. Nei controlli con sorgente puntiforme assente, le stime superano la soglia diagnostica di 7,5 unità di dispersione del singolo pixel rispettivamente in 1.212, 674 e 336 casi su 1.320.
