@@ -527,3 +527,7 @@ Quattro FLC a gain 2, due da 40 s e due da 400 s, condividono 713 sorgenti Gaia 
 | Controllo di affollamento superato | 18 | 13,01% | 1,03% | 1,03% | 16 / 0 / 0 |
 
 Il controllo di affollamento esclude quattro sorgenti per un vicino Gaia e tre per un picco secondario nelle pose brevi. Il campione appaiato evidenzia un accordo migliore includendo DQ256. L'estensione lungo la scia non migliora la mediana nel campione appaiato. Restano aperti i contributi di sorgenti non risolte, la saturazione con trabocco orizzontale e la prova nativa. [Riscontro con impronte e archivi](BKL046-47Tuc-ACS-DQ256-Fotometria-e-Affollamento-20261212.json).
+
+### Custodia degli ingressi di 47 Tuc nella replica R4
+
+Su DSG-Shared, la replica NTFS ha mantenuto gli ingressi FITS e JSON in sola lettura fino all'uscita del processo padre originale. Con il testimone Node, l'uscita 0 ha prodotto una ricevuta di rilascio verificata. Con uscita 44, la prenotazione di prova e' rimasta trattenuta e la ricevuta di rilascio risultava assente. I riscontri sono identici e gli archivi sono stati riletti su H: e K:. La qualifica del launcher canonico e la prova nativa con PixInsight restano aperte. [Riscontro della replica](BKL046-47Tuc-Collaudo-Replica-R4-20261212.json).
