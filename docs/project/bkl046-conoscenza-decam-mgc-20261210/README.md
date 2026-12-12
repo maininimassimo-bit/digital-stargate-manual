@@ -407,3 +407,9 @@ Su DSG-Shared, R5 ha superato la preparazione elevata e la verifica separata con
 Il confronto usa 25 coppie di flat su cinque filtri e cinque coppie di bias QHY695A. Per blocchi quadrati non sovrapposti si divide la varianza delle medie di blocco per quella dei singoli pixel e si moltiplica per il numero di pixel per blocco. Un rapporto vicino a 1 è coerente con la scala attesa per pixel indipendenti. Il calcolo usa due origini della griglia.
 
 Su blocchi 8×8 a pieno campo i flat vanno da 0,990 a 1,013. Nei bias la mediana è 0,806 e una coppia raggiunge 2,517. Sottraendo la media di ciascun quadrante il massimo si riduce a 1,816. Il confronto riguarda sessioni e date diverse. Per stimare il gain fisico servono flat a più livelli e dark appaiati acquisiti nel pilota. [Riscontro numerico](BKL051-M51-rumore-spaziale-bias-flat-riscontro.json)
+
+## BKL-046, trasferimento spaziale della covarianza ACS
+
+Gli esiti congelati su NGC 104 e N11B sono stati ricalcolati separatamente per esposizione, raggio, prodotto, chip e metà orizzontale del rivelatore. La misura confronta la distanza della dispersione robusta normalizzata dal valore ideale 1, usando gli stessi centri di apertura per ciascun modello.
+
+La covarianza attenuata avvicina la dispersione a 1 in 30 dei 32 strati su NGC 104. Il vantaggio resta per tutte le omissioni di una finestra in 27 strati. In N11B la stessa correzione peggiora 51 dei 64 strati e il peggioramento resta per tutte le omissioni in 46. Gli strati condividono esposizioni. Il risultato esclude l'uso indifferenziato del correttore sui due campi e lascia aperta la qualifica del rumore assoluto. [Riscontro numerico](Covarianza-Nativa-Strati-Esterni-riscontro.json)
