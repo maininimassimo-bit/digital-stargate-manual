@@ -559,3 +559,17 @@ Nella visita 11880 il contrasto laterale risulta positivo in entrambe le pose pe
 ### Perimetro dell'attestazione BKL-051 F06
 
 La policy pubblica attestata sulla PR 659 riguarda la prova API precedente e contiene le chiavi pubbliche di ARB e RQ per quello scopo. Il controllo F06 richiede le assegnazioni di ARB, RQ, Owner e supervisore e un'attestazione dell'Owner relativa a F06. [Riscontro di perimetro](BKL051-F06-Perimetro-Attestazioni-PR659-20261212.json).
+
+### Riallineamento completo dei pacchetti BKL-051 alla candidata R4
+
+Il verificatore del launcher ha accettato tre pacchetti ricostruiti in replica dai pin
+Python fino ai descrittori e alle ricevute, mantenendo le impronte dei piani scientifici.
+Ha respinto 41 sostituzioni di componenti e le tre coppie di ricevute storiche usate
+con i nuovi descrittori. Due descrittori storici richiedono la versione precedente
+dell'adattatore, recuperata dal fascicolo per verificare i rispettivi archivi.
+Il terzo è coerente con l'adattatore installato.
+
+Le chiavi effimere del collaudo non conferiscono approvazione operativa.
+Restano da emettere le ricevute operative ARB e RQ per i nuovi descrittori.
+Il collaudo ha osservato zero chiamate di avvio e zero richieste di ammissione.
+[Riscontro riepilogativo e impronte degli archivi](BKL051-R4-Riallineamento-Pacchetto-Completo-20261212-Sintesi.json).
