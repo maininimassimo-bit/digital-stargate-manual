@@ -851,3 +851,9 @@ Il verificatore storico ha ricalcolato il verdetto consultivo dalle misure dei 1
 La scelta della variante e il punto zero usano solo le altre stelle. Nel campione NGC 288, il P90 dei residui sulla stella esclusa peggiora da 8,41 a 8,55 a raggio 6 e da 6,64 a 6,84 a raggio 20, in unità 100 × log(rapporto). Mantenendo le stesse 37 stelle per entrambi i raggi, a raggio 6 passa da 7,23 a 7,44. Lo spostamento fisso di −30 Å riduce invece il P90 a 6,33 a raggio 20 sul campione già misurato. Il confronto riguarda un solo campo e riusa le misure nei diversi insiemi di addestramento. La correzione di passabanda e la calibrazione assoluta restano da qualificare.
 
 [Riscontro a stella esclusa](BKL046-NGC288-F606W-Passabanda-Stella-Esclusa-20261213.json)
+
+### Verifica dello spostamento fisso su GO 9433 A8
+
+Sul campo 30 Doradus, applicando lo spostamento fisso di −30 Å a due stelle con spettro Gaia XP, il contrasto assoluto passa da 8,082 a 7,995 con interpolazione lineare e a 7,993 con PCHIP, in unità 100 × log(rapporto). La terza sorgente è priva di flusso GSPC e manca nella risposta XP. Le due stelle utili sono su CCD diversi nella stessa esposizione. La correzione CTE indipendente, le incertezze fra CCD e la covarianza spettrale restano da valutare. Il confronto non qualifica una correzione di passabanda.
+
+[Metadati degli spettri Gaia XP campionati](https://dc.zah.uni-heidelberg.de/tableinfo/gdr3spec.spectra) · [Riscontro del confronto](BKL046-GO9433-A8-F606W-Trasferimento-XP-20261213.json)
