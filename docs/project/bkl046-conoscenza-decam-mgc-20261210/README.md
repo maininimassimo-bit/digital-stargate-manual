@@ -779,3 +779,9 @@ L'audit retrospettivo confronta il residuo spaziale `pixelL2` e l'errore integra
 Ricalcolando le mediane dopo ciascuna delle 16 omissioni ammissibili per GD153, F438W cambia l'insieme dei candidati sulle mediane in un caso. In F814W, due omissioni eliminano tutti i candidati che miglioravano entrambe le metriche in ogni visita. F606W resta invariato nelle quattro omissioni verificabili. Ogni visita GRW70 contiene una sola esposizione nel campione valutabile, quindi la sensibilità a un'omissione che preservi tutte le visite resta aperta.
 
 [Trasferimento per visita](BKL046-WFC3-PSF-Trasferimento-Congiunto-Per-Visita-20261212.json) · [Sensibilità alla singola esposizione](BKL046-WFC3-PSF-Sensibilita-Esposizioni-20261212.json)
+
+### BKL-051 e unicità dei piani pixel del pilota Eagle
+
+Il collaudo con FITS sintetici a pieno formato ha riprodotto il riuso dello stesso piano pixel in due file con impronte SHA-256 diverse. Dopo la rilettura di entrambe le copie archiviate, il nuovo controllo accetta il lotto con 24 piani UInt16 distinti e respinge quello con piani identici. Eseguire il controllo prima di usare le raccomandazioni del pilota, con l'impronta attestata della camera e quella dello ZIP custodito. Il primo lotto Eagle reale e la verifica della sua provenienza restano aperti.
+
+[Riscontro del collaudo](BKL051-QHY695A-Piani-Pixel-Pilota-20261212.json)
