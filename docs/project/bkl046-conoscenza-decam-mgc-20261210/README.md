@@ -656,3 +656,28 @@ RQ hanno ripetuto il collaudo con chiavi effimere. La prova copre il
 verificatore, mentre la concorrenza dei launcher protetti, SCM e
 l'ammissione canonica restano da qualificare.
 [Rapporto riepilogativo e impronte](BKL046-BKL051-47Tuc-Residui-e-Generazioni-R4-20261212.json).
+
+### CFA e Drizzle con supporto comune
+
+Il confronto analitico con kernel Square e senza rumore copre 1.920 casi.
+Nei 1.536 casi con una fase mancante il supporto comune rosso e blu copre
+128 posizioni su 256. Con larghezze uguali il bias relativo sul supporto
+comune è nullo. Con sigma di 0,55 e 0,66 pixel il massimo assoluto è 0,0581
+mag, rispetto a 0,3304 mag su supporti indipendenti e 0,0000345 mag con tutte
+le fasi. La quota di flusso trattenuta sul supporto comune varia con il
+profilo e il centraggio. ARB e RQ hanno riletto 1.536 FITS sintetici e
+verificato tutti i 221.184 pixel. Restano da qualificare la lettura e
+il risultato di Drizzle in PixInsight.
+
+### MARS e riproduzione mirata sui FITS di 47 Tuc
+
+Il collaudo MARS in replica copre il binding della sola orientazione ZTF.
+Ha verificato 32 configurazioni, respinto 62 associazioni non valide e
+rifiutato un'impronta del comando alterata. Il comando è stato costruito
+per la verifica. Restano da qualificare SCM e l'ammissione R4 canonica.
+
+Per 47 Tuc, la rilettura di quattro FITS e il replay di 12 righe
+confermano i due sforamenti relativi alla prima posa breve per la stessa
+sorgente. Con la seconda posa breve entrambi rientrano nella soglia
+descrittiva. La causa della differenza resta da verificare.
+[Riscontri revisionati e impronte](BKL046-CFA-MARS-47Tuc-Verifiche-20261212.json).
