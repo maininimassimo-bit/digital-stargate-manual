@@ -547,3 +547,15 @@ I test sui riferimenti astrometrici esclusi dal fit passano sui 16 abbinamenti p
 ### Transizione R4 con blocco atomico in replica
 
 Il collaudo ha usato NTFS e chiavi temporanee HKCU e ha verificato 16 casi di arresto e ripristino. Nei due casi di arresto durante la preparazione del blocco, la vecchia generazione resta utilizzabile e il riavvio del tentativo completa la transizione. Restano aperte la qualifica dell'installazione in produzione e la verifica della durata in caso di perdita di alimentazione. [Riscontro di replica](BKL046-R4-Transizione-Atomica-Replica-20261212.json).
+
+### Revisione della replica R4 e profilo isolato di 47 Tuc
+
+ARB e RQ hanno riprodotto il collaudo integrato usando copie dei dati diverse. Dopo l'uscita 0 del padre originale, il guardian di replica ha rilasciato la prenotazione. Una prova aggiuntiva ha verificato il rifiuto esplicito di RELEASE dopo l'uscita 44. Lo script con profilo isolato ha calcolato e consegnato 174 misure nella replica PJSR, fermando la consegna in caso di profilo alterato durante la lettura. Restano aperte la configurazione operativa e la prova con PixInsight reale. [Revisioni in replica](BKL046-47Tuc-Replica-Integrata-Revisioni-20261212.json) e [riscontro del profilo](BKL046-47Tuc-Avvio-PJSR-Profilo-Isolato-Riscontro-20261212.json).
+
+### Segnale laterale lungo le scie DQ256 di 47 Tuc
+
+Nella visita 11880 il contrasto laterale risulta positivo in entrambe le pose per cinque sorgenti per lato. Le visite successive offrono meno supporto e nessuna sorgente di 11880 ha una misura ripetuta sullo stesso lato in 12730. Il confronto non consente di attribuire il segnale al trabocco laterale. [Confronto fra visite](BKL046-47Tuc-Segnale-Laterale-Confronto-Visite-20261212.json).
+
+### Perimetro dell'attestazione BKL-051 F06
+
+La policy pubblica attestata sulla PR 659 riguarda la prova API precedente e contiene le chiavi pubbliche di ARB e RQ per quello scopo. Il controllo F06 richiede le assegnazioni di ARB, RQ, Owner e supervisore e un'attestazione dell'Owner relativa a F06. [Riscontro di perimetro](BKL051-F06-Perimetro-Attestazioni-PR659-20261212.json).
