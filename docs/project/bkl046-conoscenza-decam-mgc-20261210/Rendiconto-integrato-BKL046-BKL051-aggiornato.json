@@ -3621,6 +3621,37 @@
               },
               "screenedSources": 11,
               "changesScientificClosure": false
+            },
+            {
+              "kind": "47TUC_INDEPENDENT_VISITS_DQ256_SCREENED_PHOTOMETRY",
+              "evidencePath": "docs/project/bkl046-conoscenza-decam-mgc-20261210/BKL046-47Tuc-Visite-Indipendenti-20261212.json",
+              "reportSha256": "3a723b1cfcd0357d5513afff6943fdeee3d91f5714c80bc59a714e1aa4ce19c7",
+              "archives": {
+                "Copertura": {
+                  "archive": "BKL046-47Tuc-Visite-Indipendenti-Copertura-20261212.zip",
+                  "sha256": "4191b30732171f810a70ec6e9ba169be47eb04e25269c24a495aa0b12853b265",
+                  "sourceReportSha256": {
+                    "copertura-visite-indipendenti-H.json": "2d2c983b41214ab3062ce9606ffc74a4032be70831b6be363526f67c0a1a0c53"
+                  }
+                },
+                "Astrometria": {
+                  "archive": "BKL046-47Tuc-Visite-Indipendenti-Astrometria-20261212.zip",
+                  "sha256": "76a4df42a02def34eac80202cbcde1fbc697170c7dcd895d3644b6060726ae49",
+                  "sourceReportSha256": {
+                    "astrometria-visite-indipendenti-H.json": "9e91df82e4b04b0a8b52b743599430083db6d84891942e776998a921a191c8d1"
+                  }
+                },
+                "Fotometria": {
+                  "archive": "BKL046-47Tuc-Visite-Indipendenti-Fotometria-20261212.zip",
+                  "sha256": "589369f6cfa07dd536cbeb0aaa73bd42631b4d3faaba288769457e03021a541e",
+                  "sourceReportSha256": {
+                    "fotometria-visite-indipendenti-H.json": "4ddc2eeb15b6849b4889da329c714c3d44fdfe4c9bcfe55916a4c25276d26d7a",
+                    "affollamento-visite-indipendenti-H.json": "5d8a1c7d0b46b8400d5c4f364ed514661802250780bd9828c352805fe9682b6f"
+                  }
+                }
+              },
+              "sameScreenedSources": 90,
+              "changesScientificClosure": false
             }
           ],
           "incrementalOfflineControls": [
@@ -4179,7 +4210,7 @@
     "requirements": 4920,
     "sha256": "fff82e1b1d0abeb822ff290147e5c4c931d9e222ab051c72ee54e67874d12ed7"
   },
-  "latestEvidenceEntries": 71,
+  "latestEvidenceEntries": 72,
   "nativeAdmissionProven": false,
   "reconciledPreviousSha256": "cbdeaf7842ee3bd1c0b6f65021a3fa8f21967cacbeacb95567459633d4317303",
   "schema": "BKL046_SCIENTIFIC_REQUIREMENTS_DELTA_V1",
@@ -4292,12 +4323,26 @@
       "archiveSha256": "81a199717425a5d260fa7c18f1840af3eca29d0538aba9855f7030a9892d2a44",
       "productionQualified": false,
       "changesScientificClosure": false
+    },
+    {
+      "kind": "R4_ATOMIC_MAINTENANCE_MARKER_HKCU_REPLICA",
+      "evidencePath": "docs/project/bkl046-conoscenza-decam-mgc-20261210/BKL046-R4-Transizione-Atomica-Replica-20261212.json",
+      "reportSha256": "a49d7ec7a18918cfed73ef2ef334ba416ca808fc82d951695233f08c015fbe61",
+      "archive": {
+        "archive": "BKL046-47Tuc-R4-Transizione-Atomica-Registro-Replica-20261212.zip",
+        "sha256": "a65d3d92d7432e336dcf0585b76a35bb10106141b736cde9c49d9ac80bf83344",
+        "sourceReportSha256": {
+          "qualifica-transizione-atomica-hkcu-H.json": "baa2fdc7576ddcb20bc43c832167aba7abe391feb8349c16c1646962f31ed52b"
+        }
+      },
+      "authorizesProduction": false,
+      "changesScientificClosure": false
     }
   ],
   "verifiedAdditionalPublicRecords": 13,
   "verifiedDraftChecksArchiveSha256": "8d76637ed97e66bb793c98ae605c0e4fb4594d2ad3bb5dd2f5d4ebd06bc74477",
-  "previousPublishedRendicontoSha256": "dce39d93841108fea48ec59b1f77c345feab483c249cbb76efe9bb7f146a9707",
-  "archive": "BKL046-BKL051-Rendiconto-47Tuc-Ripetibilita-R4-20261212.zip",
-  "archiveSha256": "b72ac04d08ea73b3d341cd085c56542086c3a927899edcb7bd5bedf803c1310c",
-  "reportSha256": "6909c3618617014405aa14657ced3b58e60917a82300309b2ded745b4f2f9e95"
+  "previousPublishedRendicontoSha256": "dd7f7dd1271a47f11236d58c54bb43f591e2094579db076a51d695e132f4bd26",
+  "archive": "BKL046-Rendiconto-47Tuc-Visite-Indipendenti-20261212.zip",
+  "archiveSha256": "f6d8ce2c27589a8d84de41971a52d3787dfc12c36e6974cd4bd4758215d2c644",
+  "reportSha256": "198c691e5d62d14d868ff68d4309b368a2ee2589f11ea6729da880c57a39f144"
 }

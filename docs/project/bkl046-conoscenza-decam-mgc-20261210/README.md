@@ -539,3 +539,11 @@ L'intersezione di sorgenti, anelli di fondo e tre metodi nelle due pose contiene
 ### Rifiuto delle generazioni miste R4 nel client BKL-051
 
 Il verificatore del client API ha rifiutato i tre file sostituiti singolarmente, l'intera generazione di replica, il descrittore precedente con politica riallineata e il CURRENT di replica anche dopo l'allineamento delle impronte. Il controllo del registro installato ha continuato a passare. Il collaudo ha osservato zero chiamate di avvio. [Riscontro del client](BKL051-R4-Generazioni-Miste-20261212.json).
+
+### Verifica fotometrica in due visite indipendenti di 47 Tuc
+
+I test sui riferimenti astrometrici esclusi dal fit passano sui 16 abbinamenti posa-chip. Per le 90 sorgenti comuni ai due campioni che passano il controllo di affollamento, lo scarto mediano assoluto dai riferimenti brevi scende dal 3,62% allo 0,70% e dal 3,00% allo 0,80% includendo DQ256. Per entrambe le visite zero delle 90 sorgenti superano il 5% includendo DQ256. Solo due sorgenti già vagliate nel campione originale superano tutti i criteri nei tre gruppi. La validazione nativa e il controllo del trabocco orizzontale restano aperti. [Riscontro delle visite](BKL046-47Tuc-Visite-Indipendenti-20261212.json).
+
+### Transizione R4 con blocco atomico in replica
+
+Il collaudo ha usato NTFS e chiavi temporanee HKCU e ha verificato 16 casi di arresto e ripristino. Nei due casi di arresto durante la preparazione del blocco, la vecchia generazione resta utilizzabile e il riavvio del tentativo completa la transizione. Restano aperte la qualifica dell'installazione in produzione e la verifica della durata in caso di perdita di alimentazione. [Riscontro di replica](BKL046-R4-Transizione-Atomica-Replica-20261212.json).

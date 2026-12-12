@@ -1,0 +1,591 @@
+{
+  "schema": "BKL046_47TUC_INDEPENDENT_400S_VISITS_SUMMARY_V1",
+  "archiveEvidence": {
+    "Copertura": {
+      "archive": "BKL046-47Tuc-Visite-Indipendenti-Copertura-20261212.zip",
+      "sha256": "4191b30732171f810a70ec6e9ba169be47eb04e25269c24a495aa0b12853b265",
+      "sourceReportSha256": {
+        "copertura-visite-indipendenti-H.json": "2d2c983b41214ab3062ce9606ffc74a4032be70831b6be363526f67c0a1a0c53"
+      }
+    },
+    "Astrometria": {
+      "archive": "BKL046-47Tuc-Visite-Indipendenti-Astrometria-20261212.zip",
+      "sha256": "76a4df42a02def34eac80202cbcde1fbc697170c7dcd895d3644b6060726ae49",
+      "sourceReportSha256": {
+        "astrometria-visite-indipendenti-H.json": "9e91df82e4b04b0a8b52b743599430083db6d84891942e776998a921a191c8d1"
+      }
+    },
+    "Fotometria": {
+      "archive": "BKL046-47Tuc-Visite-Indipendenti-Fotometria-20261212.zip",
+      "sha256": "589369f6cfa07dd536cbeb0aaa73bd42631b4d3faaba288769457e03021a541e",
+      "sourceReportSha256": {
+        "fotometria-visite-indipendenti-H.json": "4ddc2eeb15b6849b4889da329c714c3d44fdfe4c9bcfe55916a4c25276d26d7a",
+        "affollamento-visite-indipendenti-H.json": "5d8a1c7d0b46b8400d5c4f364ed514661802250780bd9828c352805fe9682b6f"
+      }
+    }
+  },
+  "commonGeometricSourcesAllVisits": 422,
+  "chips": {
+    "12385": {
+      "jbn502qpq": {
+        "2": {
+          "status": "PASS",
+          "train": 244,
+          "holdout": 291,
+          "holdoutP90Px": 0.2193037580407898,
+          "affineDeltaCoefficients": [
+            [
+              0.9021811133905214,
+              0.9509477942811795
+            ],
+            [
+              0.060625729953969226,
+              0.028978507986510776
+            ],
+            [
+              0.04246306546440133,
+              0.10597137909523736
+            ]
+          ],
+          "initialization": {
+            "searchPixels": 32,
+            "trainingOnly": true,
+            "votingAnchors": 190,
+            "shiftXY": [
+              -1,
+              -1
+            ],
+            "agreement": 165,
+            "otherPeakVotes": 26,
+            "agreementTiles": 32,
+            "status": "INITIAL_SHIFT_ESTIMATED"
+          }
+        },
+        "1": {
+          "status": "PASS",
+          "train": 339,
+          "holdout": 311,
+          "holdoutP90Px": 0.2420269791426768,
+          "affineDeltaCoefficients": [
+            [
+              0.9485940429249303,
+              0.003872801761268081
+            ],
+            [
+              0.029181839058470424,
+              -0.004981822158795097
+            ],
+            [
+              -0.06051658675732752,
+              -0.003508981053249339
+            ]
+          ],
+          "initialization": {
+            "searchPixels": 32,
+            "trainingOnly": true,
+            "votingAnchors": 271,
+            "shiftXY": [
+              -1,
+              0
+            ],
+            "agreement": 237,
+            "otherPeakVotes": 46,
+            "agreementTiles": 33,
+            "status": "INITIAL_SHIFT_ESTIMATED"
+          }
+        }
+      },
+      "jbn502qrq": {
+        "2": {
+          "status": "PASS",
+          "train": 244,
+          "holdout": 289,
+          "holdoutP90Px": 0.24279480055718441,
+          "affineDeltaCoefficients": [
+            [
+              0.8879620050531184,
+              -0.05151264307727621
+            ],
+            [
+              0.09083137765012106,
+              0.004722392573143497
+            ],
+            [
+              -0.007418633371443897,
+              0.17457800088255285
+            ]
+          ],
+          "initialization": {
+            "searchPixels": 32,
+            "trainingOnly": true,
+            "votingAnchors": 190,
+            "shiftXY": [
+              -1,
+              0
+            ],
+            "agreement": 164,
+            "otherPeakVotes": 22,
+            "agreementTiles": 32,
+            "status": "INITIAL_SHIFT_ESTIMATED"
+          }
+        },
+        "1": {
+          "status": "PASS",
+          "train": 339,
+          "holdout": 312,
+          "holdoutP90Px": 0.2568114251838089,
+          "affineDeltaCoefficients": [
+            [
+              0.909483646384218,
+              0.03757303138535271
+            ],
+            [
+              0.05995274645342373,
+              -0.00688459764540246
+            ],
+            [
+              0.0038203468342326227,
+              -0.12717605330173673
+            ]
+          ],
+          "initialization": {
+            "searchPixels": 32,
+            "trainingOnly": true,
+            "votingAnchors": 271,
+            "shiftXY": [
+              -1,
+              0
+            ],
+            "agreement": 237,
+            "otherPeakVotes": 36,
+            "agreementTiles": 33,
+            "status": "INITIAL_SHIFT_ESTIMATED"
+          }
+        }
+      },
+      "jbn501qcq": {
+        "2": {
+          "status": "PASS",
+          "train": 87,
+          "holdout": 110,
+          "holdoutP90Px": 0.2837044600093077,
+          "affineDeltaCoefficients": [
+            [
+              -0.23901486009346892,
+              0.015507545214750599
+            ],
+            [
+              0.23317753417451587,
+              0.054251051187230864
+            ],
+            [
+              -0.008856568030495754,
+              0.22392956329669858
+            ]
+          ]
+        },
+        "1": {
+          "status": "PASS",
+          "train": 150,
+          "holdout": 137,
+          "holdoutP90Px": 0.28854717524405193,
+          "affineDeltaCoefficients": [
+            [
+              -0.21185872862804597,
+              0.14314062422166635
+            ],
+            [
+              0.17018592975794855,
+              0.12209558326084799
+            ],
+            [
+              -0.12241025425079413,
+              -0.2554606953859657
+            ]
+          ]
+        }
+      },
+      "jbn501qeq": {
+        "2": {
+          "status": "PASS",
+          "train": 83,
+          "holdout": 109,
+          "holdoutP90Px": 0.27751352523451084,
+          "affineDeltaCoefficients": [
+            [
+              -0.18492579289709354,
+              -0.090890393719474
+            ],
+            [
+              0.2749478428883713,
+              0.05780267556156349
+            ],
+            [
+              -0.0435001419210439,
+              0.2747951063942622
+            ]
+          ]
+        },
+        "1": {
+          "status": "PASS",
+          "train": 144,
+          "holdout": 132,
+          "holdoutP90Px": 0.2870833177641864,
+          "affineDeltaCoefficients": [
+            [
+              -0.16815801913609826,
+              0.0624488581163563
+            ],
+            [
+              0.21066886876257826,
+              0.10594288185093274
+            ],
+            [
+              -0.11485620062422083,
+              -0.11426897526910888
+            ]
+          ]
+        }
+      }
+    },
+    "12730": {
+      "jbw802yjq": {
+        "2": {
+          "status": "PASS",
+          "train": 255,
+          "holdout": 244,
+          "holdoutP90Px": 0.21111728150653056,
+          "affineDeltaCoefficients": [
+            [
+              -0.1264054604211018,
+              0.9527246129025648
+            ],
+            [
+              0.0861566814921976,
+              0.013168015445813058
+            ],
+            [
+              0.1383296207887122,
+              0.08025523240419027
+            ]
+          ],
+          "initialization": {
+            "searchPixels": 32,
+            "trainingOnly": true,
+            "votingAnchors": 187,
+            "shiftXY": [
+              0,
+              -1
+            ],
+            "agreement": 169,
+            "otherPeakVotes": 26,
+            "agreementTiles": 31,
+            "status": "INITIAL_SHIFT_ESTIMATED"
+          }
+        },
+        "1": {
+          "status": "PASS",
+          "train": 338,
+          "holdout": 331,
+          "holdoutP90Px": 0.23246249416082554,
+          "affineDeltaCoefficients": [
+            [
+              -0.09464959684277816,
+              -0.021301758181259817
+            ],
+            [
+              0.0598859161747999,
+              0.0026527913118522435
+            ],
+            [
+              -0.04457782021097951,
+              0.028983234375052305
+            ]
+          ],
+          "initialization": {
+            "searchPixels": 32,
+            "trainingOnly": true,
+            "votingAnchors": 262,
+            "shiftXY": [
+              0,
+              0
+            ],
+            "agreement": 232,
+            "otherPeakVotes": 36,
+            "agreementTiles": 33,
+            "status": "INITIAL_SHIFT_ESTIMATED"
+          }
+        }
+      },
+      "jbw802ylq": {
+        "2": {
+          "status": "PASS",
+          "train": 256,
+          "holdout": 242,
+          "holdoutP90Px": 0.21286357165333802,
+          "affineDeltaCoefficients": [
+            [
+              0.9089627240064473,
+              -0.006499763812560957
+            ],
+            [
+              0.05456401149668082,
+              -0.00019597119204715907
+            ],
+            [
+              0.10879059883326,
+              0.028119449791652495
+            ]
+          ],
+          "initialization": {
+            "searchPixels": 32,
+            "trainingOnly": true,
+            "votingAnchors": 186,
+            "shiftXY": [
+              -1,
+              0
+            ],
+            "agreement": 166,
+            "otherPeakVotes": 28,
+            "agreementTiles": 31,
+            "status": "INITIAL_SHIFT_ESTIMATED"
+          }
+        },
+        "1": {
+          "status": "PASS",
+          "train": 333,
+          "holdout": 335,
+          "holdoutP90Px": 0.24285848398367602,
+          "affineDeltaCoefficients": [
+            [
+              0.8898333350781902,
+              0.012694976961992755
+            ],
+            [
+              0.06868136371910281,
+              -0.015907767458060565
+            ],
+            [
+              0.07938616414091854,
+              -0.05317956786667378
+            ]
+          ],
+          "initialization": {
+            "searchPixels": 32,
+            "trainingOnly": true,
+            "votingAnchors": 262,
+            "shiftXY": [
+              -1,
+              0
+            ],
+            "agreement": 229,
+            "otherPeakVotes": 31,
+            "agreementTiles": 33,
+            "status": "INITIAL_SHIFT_ESTIMATED"
+          }
+        }
+      },
+      "jbw801y1q": {
+        "2": {
+          "status": "PASS",
+          "train": 96,
+          "holdout": 90,
+          "holdoutP90Px": 0.2302303075301962,
+          "affineDeltaCoefficients": [
+            [
+              -0.1953431267768072,
+              -0.0712686044928123
+            ],
+            [
+              0.14070603702636691,
+              0.0210893517075163
+            ],
+            [
+              -0.08974694624965554,
+              0.30645402350974726
+            ]
+          ]
+        },
+        "1": {
+          "status": "PASS",
+          "train": 144,
+          "holdout": 148,
+          "holdoutP90Px": 0.24579085497463293,
+          "affineDeltaCoefficients": [
+            [
+              -0.22813415657209135,
+              0.033499226585518606
+            ],
+            [
+              0.17931957373373397,
+              0.0210385054957455
+            ],
+            [
+              -0.09206502178632049,
+              0.07499467492258993
+            ]
+          ]
+        }
+      },
+      "jbw801y3q": {
+        "2": {
+          "status": "PASS",
+          "train": 95,
+          "holdout": 90,
+          "holdoutP90Px": 0.2305996048130968,
+          "affineDeltaCoefficients": [
+            [
+              -0.18467282315488956,
+              -0.047471527781403816
+            ],
+            [
+              0.09513412054009888,
+              0.055556957026804576
+            ],
+            [
+              -0.0860814529683918,
+              0.27337823567519237
+            ]
+          ]
+        },
+        "1": {
+          "status": "PASS",
+          "train": 142,
+          "holdout": 146,
+          "holdoutP90Px": 0.25924006772405855,
+          "affineDeltaCoefficients": [
+            [
+              -0.21993012464417083,
+              0.023939738789191766
+            ],
+            [
+              0.13779827529136154,
+              0.07041650042106318
+            ],
+            [
+              -0.1350770704734507,
+              0.01985296902448708
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "coreCandidates": {
+    "12385": 634,
+    "12730": 636
+  },
+  "matched": {
+    "12385": {
+      "wings": {
+        "sources": 436,
+        "absoluteMedianPct": 4.577534397757893,
+        "sourcesAboveFive": 202
+      },
+      "fixedWithDQ256": {
+        "sources": 436,
+        "absoluteMedianPct": 0.7258383782206668,
+        "sourcesAboveFive": 4
+      },
+      "trail": {
+        "sources": 436,
+        "absoluteMedianPct": 0.7258383782206668,
+        "sourcesAboveFive": 4
+      }
+    },
+    "12730": {
+      "wings": {
+        "sources": 397,
+        "absoluteMedianPct": 4.178866178617668,
+        "sourcesAboveFive": 178
+      },
+      "fixedWithDQ256": {
+        "sources": 397,
+        "absoluteMedianPct": 0.7935641930020387,
+        "sourcesAboveFive": 4
+      },
+      "trail": {
+        "sources": 397,
+        "absoluteMedianPct": 0.7935641930020387,
+        "sourcesAboveFive": 4
+      }
+    }
+  },
+  "screenedByVisit": {
+    "12385": {
+      "wings": {
+        "sources": 307,
+        "absoluteMedianPct": 4.143808935857562,
+        "sourcesAboveFive": 126
+      },
+      "fixedWithDQ256": {
+        "sources": 307,
+        "absoluteMedianPct": 0.7077734479060571,
+        "sourcesAboveFive": 1
+      },
+      "trail": {
+        "sources": 307,
+        "absoluteMedianPct": 0.7077734479060571,
+        "sourcesAboveFive": 1
+      }
+    },
+    "12730": {
+      "wings": {
+        "sources": 259,
+        "absoluteMedianPct": 3.410533169011837,
+        "sourcesAboveFive": 97
+      },
+      "fixedWithDQ256": {
+        "sources": 259,
+        "absoluteMedianPct": 0.790243192442619,
+        "sourcesAboveFive": 2
+      },
+      "trail": {
+        "sources": 259,
+        "absoluteMedianPct": 0.790243192442619,
+        "sourcesAboveFive": 2
+      }
+    }
+  },
+  "commonScreenedSummary": {
+    "12385": {
+      "wings": {
+        "sources": 90,
+        "absoluteMedianPct": 3.621702864003656,
+        "sourcesAboveFive": 31
+      },
+      "fixedWithDQ256": {
+        "sources": 90,
+        "absoluteMedianPct": 0.6978703618749471,
+        "sourcesAboveFive": 0
+      },
+      "trail": {
+        "sources": 90,
+        "absoluteMedianPct": 0.6978703618749471,
+        "sourcesAboveFive": 0
+      }
+    },
+    "12730": {
+      "wings": {
+        "sources": 90,
+        "absoluteMedianPct": 2.9955781589982715,
+        "sourcesAboveFive": 26
+      },
+      "fixedWithDQ256": {
+        "sources": 90,
+        "absoluteMedianPct": 0.7980486452998758,
+        "sourcesAboveFive": 0
+      },
+      "trail": {
+        "sources": 90,
+        "absoluteMedianPct": 0.7980486452998758,
+        "sourcesAboveFive": 0
+      }
+    }
+  },
+  "commonScreenedInNewVisits": 90,
+  "originalScreenedSourcesMeasuredAndPassingAllThreeVisits": 2,
+  "unresolvedBlendsExcluded": false,
+  "nativePixInsightRun": false,
+  "scientificClosures": 0
+}
