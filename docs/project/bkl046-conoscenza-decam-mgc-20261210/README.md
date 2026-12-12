@@ -401,3 +401,9 @@ Su DSG-Shared, R5 ha superato la preparazione elevata e la verifica separata con
 ## API-probe BKL-051
 
 [Chiusura della prova di compatibilità API su dati sintetici](BKL051-API-Probe-Chiusura-Nativa.md).
+
+## BKL-051, varianza spaziale nei flat M51 e nei bias storici
+
+Il confronto usa 25 coppie di flat su cinque filtri e cinque coppie di bias QHY695A. Per blocchi quadrati non sovrapposti si divide la varianza delle medie di blocco per quella dei singoli pixel e si moltiplica per il numero di pixel per blocco. Un rapporto vicino a 1 è coerente con la scala attesa per pixel indipendenti. Il calcolo usa due origini della griglia.
+
+Su blocchi 8×8 a pieno campo i flat vanno da 0,990 a 1,013. Nei bias la mediana è 0,806 e una coppia raggiunge 2,517. Sottraendo la media di ciascun quadrante il massimo si riduce a 1,816. Il confronto riguarda sessioni e date diverse. Per stimare il gain fisico servono flat a più livelli e dark appaiati acquisiti nel pilota. [Riscontro numerico](BKL051-M51-rumore-spaziale-bias-flat-riscontro.json)
