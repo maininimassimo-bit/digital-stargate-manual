@@ -1,0 +1,62 @@
+{
+  "schema": "DSG_BKL046_CFA_SQUARE_REVIEWED_REFERENCE_AND_EXPORT_PLAN_V1",
+  "evidence": {
+    "BKL046-CFA-Square-Mappe-Riferimento-RGB-Pesi-20261212": {
+      "archiveSha256": "de7ce0949b88ce6c2daa6e07234892d6a828aefef1d7a8a568094b474ec2a946",
+      "reportSha256": "bc9aa66a053b85355e7ded4cbbb1eb559fc21310154a5631854be98520ca7034",
+      "reviewsSha256": "1c7686f301bb48f4dd18270a7b20fcea3fd4babfc2c88cf47cce219c4c7fbf28"
+    },
+    "BKL046-CFA-Square-Confronto-Export-FITS-20261212": {
+      "archiveSha256": "8ca857d780e5395e0bb422bf0f2937d931ba8af51801731e75feffa358cc0856",
+      "reportSha256": "32ef4dba499659c6d8eed458b2ce3e4a43fad23dea43a37b7c818121dad9ec65",
+      "reviewsSha256": "7f267f468a4242a3d4221158fbc444487944dea5d7f5056b2b7dacf4ce1f94f1"
+    },
+    "BKL046-CFA-Square-Roster-PreAvvio-Proposta-20261212": {
+      "archiveSha256": "f9059fff08b0a6d20c5d6865103fd3dbe9455265e897b070566039038140a58b",
+      "reportSha256": "4dd7ff9d143f29942d5de88e692a4d3bd7ff8d84f2b1e86f666ebb8f503fcdb7",
+      "reviewsSha256": "85ee74931091188922940018b043d30d66080a11bdbccfa69269d9d1ec8d1b8a"
+    }
+  },
+  "fitInputs": 1536,
+  "referenceCases": 1920,
+  "expectedExportCount": 3840,
+  "arrayAxes": [
+    "case",
+    "R/G/B",
+    "yIndex",
+    "xIndex"
+  ],
+  "outputShape": [
+    1920,
+    3,
+    16,
+    16
+  ],
+  "weightConvention": "sum of overlap areas in native pixel-square units",
+  "largestRedBlueBiasReplayErrorMag": 6.869504964868156e-16,
+  "comparatorFixtureCases": 20,
+  "comparatorControls": [
+    "relativeButRescaledWeights",
+    "missingSupport",
+    "alteredBrightness",
+    "swappedDeclaredAxes",
+    "missingPlannedCase",
+    "changedFitsBytes"
+  ],
+  "widthShardCaseCounts": [
+    320,
+    320,
+    320,
+    320,
+    320,
+    320
+  ],
+  "smokeCases": 20,
+  "independentGreenPhotometricValidation": false,
+  "nativeProvenanceVerified": false,
+  "operationalApproval": false,
+  "productionChanged": false,
+  "admissionRequested": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

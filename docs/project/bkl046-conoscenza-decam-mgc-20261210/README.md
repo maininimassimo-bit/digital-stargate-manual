@@ -715,3 +715,20 @@ ha rilevato la struttura di riga introdotta e respinto uno ZIP difforme,
 una camera diversa e un FITS alterato. Il primo lotto Eagle reale deve
 ancora essere verificato. Il controllo lascia intatti gli originali.
 [Riscontri revisionati e impronte](BKL051-QHY695A-Anomalia-Righe-e-Diagnostica-Eagle-20261212.json).
+
+### CFA Square, mappe di riferimento ed export previsti
+
+ARB e RQ hanno riprodotto le mappe RGB e dei pesi di 1.920 casi da
+1.536 FITS sintetici. Il riferimento usa griglie 16 × 16 e pesi espressi
+come aree di sovrapposizione in pixel nativi quadrati. Gli scarti del
+ricalcolo del bias rosso/blu sono entro 6,87 × 10⁻¹⁶ mag. La verifica
+indipendente della fotometria del verde resta aperta.
+
+Il comparatore ha verificato 20 casi FITS sintetici e sei controlli
+negativi. Distingue la riscalatura uniforme dei pesi dal confronto
+assoluto. Il piano proposto associa ai 1.920 casi 3.840 nomi univoci di
+export e ripartisce i casi in sei segmenti disgiunti da 320.
+Il lotto preliminare da 20 copre i quattro schemi Bayer e i cinque
+stati di fase. Firma del piano, ammissione R4, verso delle coordinate
+e provenienza degli export di PixInsight restano da qualificare.
+[Riscontri revisionati e impronte](BKL046-CFA-Square-Mappe-Confronto-e-Roster-20261212.json).
