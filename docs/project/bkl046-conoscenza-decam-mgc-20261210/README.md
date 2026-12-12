@@ -419,3 +419,11 @@ La covarianza attenuata avvicina la dispersione a 1 in 30 dei 32 strati su NGC 1
 Il modello congelato su NGC 288 è stato applicato alle quattro coppie di prodotti FLT e FLC F658N dell'ACS/WFC, con verifica delle versioni provenienti da MAST. Le quattro esposizioni F658N sono state abbinate a quelle F660N per posizione nominale e durata di 348 o 465 s. [Archivio HST di MAST](https://registry.opendata.aws/mast-hst/)
 
 La covarianza attenuata avvicina la dispersione normalizzata a 1 in 56 dei 64 strati F658N e in 13 dei 64 strati F660N. Il segno dell'effetto cambia in 14 dei 16 confronti per esposizione, raggio e prodotto. Le esposizioni e i pixel di supporto differiscono fra le bande. Il confronto verifica la trasferibilità del modello a queste serie e lascia aperta la stima dell'effetto isolato del filtro. [Riscontro numerico](Covarianza-N11B-F658N-F660N-riscontro.json)
+
+### N11B a parità di maschera sul rivelatore
+
+Il confronto è stato ripetuto imponendo gli stessi pixel del nucleo e dell'anello di fondo nelle due bande e nei prodotti FLT e FLC. Le regole di maschera e il modello di covarianza sono rimasti quelli congelati. I confronti dispongono di 527–976 aperture con supporto comune.
+
+La covarianza attenuata avvicina la dispersione normalizzata a 1 in tutti i 16 confronti F658N e in nessuno dei 16 confronti F660N. La scelta dei pixel ammissibili sul rivelatore non spiega il divario osservato. Le due serie conservano esposizioni diverse e lo stesso indice del rivelatore può campionare punti diversi del cielo. L'effetto isolato del filtro e la qualifica del rumore assoluto restano aperti. [Riscontro a maschera comune](Covarianza-N11B-Maschera-Comune-riscontro.json)
+
+La WCS delle esposizioni fornisce uno scarto mediano tra 0,60 e 0,83 pixel a seconda della coppia e del chip. Solo 20 dei 4.608 centri della griglia geometrica distano mezzo pixel o meno. Questo dato quantifica lo scostamento sul cielo per una griglia di prova. Rimane da verificare un confronto con aperture registrate sul cielo.
