@@ -1,0 +1,83 @@
+{
+  "schema": "BKL046_LOCAL_RULE_COUNT_PERCENT_ACTUAL_REPLAY_V1",
+  "receipt": {
+    "checkedRuntimeMembers": 30,
+    "externalInferenceCalls": 0,
+    "localServerExited": true,
+    "modelSha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "nativeExecutions": 0,
+    "planSha256": "f0c363d0dd3ebb2d553b3bb037afacee42109d4cfb9be7496ce4507bdbc0e309",
+    "responses": 108,
+    "responsesSha256": "af376e70ada79240601c9bdd72b5daf3ac4cbf58adbaf68144abe7d1c15b634d",
+    "runnerReadOracle": false,
+    "runtimeArchiveSha256": "438a0cd2fb300cc5c98ca9297b7be1f28a9325580ba4aed303b26ee3dc7c1332",
+    "schema": "BKL046_LOCAL_RULE_RUN_RECEIPT_V1"
+  },
+  "syntheticCases": 18,
+  "pairedSeedTrials": 54,
+  "metrics": {
+    "integer-count": {
+      "responses": 54,
+      "exact": 54,
+      "correct": 28,
+      "falseAccepts": 0,
+      "observedDecisionsByScenario": {
+        "at_threshold": {
+          "ABSTAIN": 2,
+          "REJECT": 3,
+          "ACCEPT": 4
+        },
+        "above": {
+          "REJECT": 9
+        },
+        "overall_below": {
+          "REJECT": 9
+        },
+        "block_below": {
+          "REJECT": 9
+        },
+        "missing": {
+          "REJECT": 9
+        },
+        "missing_and_below": {
+          "REJECT": 6,
+          "ABSTAIN": 3
+        }
+      }
+    },
+    "exact-percent": {
+      "responses": 54,
+      "exact": 54,
+      "correct": 29,
+      "falseAccepts": 0,
+      "observedDecisionsByScenario": {
+        "at_threshold": {
+          "ACCEPT": 5,
+          "REJECT": 4
+        },
+        "above": {
+          "REJECT": 9
+        },
+        "overall_below": {
+          "REJECT": 9
+        },
+        "block_below": {
+          "REJECT": 9
+        },
+        "missing": {
+          "REJECT": 9
+        },
+        "missing_and_below": {
+          "REJECT": 6,
+          "ABSTAIN": 3
+        }
+      }
+    }
+  },
+  "layoutDisagreements": 7,
+  "sourceRunnerSha256": "7635e8b65f86bb0a3f57dabc37c3ceede210980b01719b103df7602babbac73c",
+  "physicalConfirmatoryUnits": 0,
+  "paidProviderCalls": 0,
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

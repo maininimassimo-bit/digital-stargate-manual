@@ -831,3 +831,11 @@ Metadati TAN di 363 riquadri confrontati con le WCS delle due immagini del piano
 Gli header originali dei FITS dichiarano la proiezione TPV. Un limite conservativo dei polinomi di distorsione racchiude l'intera impronta di ogni immagine in una calotta sferica. Per Orione la calotta è interamente contenuta in due tessere per ciascuna delle cinque bande. Per il FITS etichettato M20 la separazione minima garantita rispetto alle tessere è superiore a 3,61°. Il risultato geometrico usa i metadati dell'atlante. La validità dei pixel delle tessere e la risposta di PixInsight restano da accertare in una prova ammessa.
 
 [Riscontro geometrico](BKL046-MARS-ZTF-Supporto-Continuo-Atlante-S08-20261213.json) · [Convenzione FITS TPV](https://fits.gsfc.nasa.gov/registry/tpvwcs/tpv.html)
+
+### Modello locale con conteggi e percentuali equivalenti
+
+Il test usa 18 casi sintetici congelati, tre seed per caso e due rappresentazioni esatte degli stessi dati. Il modello ha prodotto 54 risposte nel formato atteso per rappresentazione. Le decisioni corrette sono 28 su 54 con i conteggi e 29 su 54 con le percentuali. Le decisioni differiscono in 7 dei 54 confronti appaiati. Non si sono osservati falsi ACCEPT nel campione. In entrambe le rappresentazioni, tutti i nove tentativi con valori sopra soglia sono stati respinti e quelli con soli dati mancanti hanno restituito REJECT anziché ABSTAIN. Il test usa un ordine fisso. I risultati riguardano il modello e i casi esaminati.
+
+La replica ha invertito l'ordine delle due rappresentazioni in una seconda sessione, usando un seme già osservato per ciascun caso. Nessuna delle 36 decisioni è cambiata rispetto alla stessa rappresentazione, allo stesso prompt e allo stesso seme della prima esecuzione. Il confronto riguarda un solo seme per caso; ordine e sessione sono cambiati insieme.
+
+[Riscontro del modello locale](BKL046-IA-Regole-Conteggi-Percentuali-20261213.json) · [Replica a ordine inverso](BKL046-IA-Regole-Conteggi-Percentuali-Ordine-Inverso-20261213.json)
