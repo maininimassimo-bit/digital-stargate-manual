@@ -497,3 +497,16 @@ Sulla sorgente isolata già identificata in NGC 104 sono state confrontate le co
 Questa esclusione riguarda il metodo che stima il nucleo dalle ali. Il precedente controllo sulla carica misurata nella scia usava un supporto diverso. Resta necessario un campo indipendente con riferimenti brevi e supporto comune sufficiente.
 
 [Riscontro e impronte degli ingressi](BKL046-NGC104-DQ256-Verifica-Ali-Diagnostica-20261212.json).
+
+### Confronto tra ali e scia di saturazione su NGC 1850
+
+Nel campione WFC3/UVIS1 F467M, le aperture frazionarie 6–12 px sulle ali sono state confrontate con l'apertura estesa lungo la scia DQ256 sulle stesse sorgenti e pose. I riferimenti da 10 s sono stati scambiati fra stima e verifica. Il campione iniziale era già stato selezionato con entrambe le pose brevi.
+
+| Posa | Sorgenti confrontabili | Scarto mediano dalle ali | Scarto mediano con la scia | Oltre il 5%, ali / scia |
+| --- | ---: | ---: | ---: | ---: |
+| 300 s | 39 | 7,46% | 0,77% | 28 / 2 |
+| 500 s | 35 | 7,24% | 0,88% | 22 / 0 |
+
+I valori sono mediane per sorgente degli scarti assoluti dopo la sintesi delle ripetizioni per sorgente. I metodi differiscono per apertura e stima del fondo. La misura in UVIS non applica una correzione di area dei pixel e riguarda un solo chip e un solo filtro. L'esito riguarda il campione selezionato e la verifica su ACS/WFC resta aperta.
+
+[Rapporto sulle ali](BKL046-NGC1850-DQ256-Verifica-Ali-20261212.json) · [Confronto appaiato sulle sorgenti](BKL046-NGC1850-Confronto-Ali-Scia-20261212.json)
