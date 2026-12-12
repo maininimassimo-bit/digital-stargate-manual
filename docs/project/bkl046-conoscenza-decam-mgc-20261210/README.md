@@ -811,3 +811,11 @@ I FITS codificati di M20 e Orione corrispondono alle impronte e alle dimensioni 
 Il verificatore del launcher ha selezionato orientamento diretto e offset zero su entrambi i campi con le coordinate calcolate offline. Ha respinto due interpretazioni compatibili, due interpretazioni fuori tolleranza e un PID diverso da quello della fixture. La prova ha usato una prenotazione e un PID simulati.
 
 [Riscontro FITS e WCS](BKL046-MARS-ZTF-Verifica-Ingressi-WCS-20261212.json) · [Replica del verificatore](BKL046-MARS-ZTF-Verificatore-Orientamento-Replica-FITS-20261212.json)
+
+### BKL-051 e cronologia del pilota Eagle
+
+Il controllo usa entrambe le letture di DATE-OBS, come inizio o come fine posa. Nella replica, 24 pose separate restano compatibili con entrambe le letture. Conservando i 24 piani UInt16 distinti e ripetendo il timestamp, il controllo individua 276 coppie sovrapposte in entrambe le letture. Il risultato riguarda i FITS sintetici. La convenzione del timestamp e l'orologio di Eagle restano da verificare sulle pose reali.
+
+Il nuovo comando applica il controllo prima di calcolare le durate. La replica con pose separate ha prodotto 12 durate proposte. Il lotto incompatibile con entrambe le letture è stato respinto prima di caricare il calcolatore o creare il rapporto. Gli altri rilievi cronologici restano visibili nel rapporto.
+
+[Diagnostica cronologica](BKL051-QHY695A-Cronologia-Pilota-Eagle-20261212.json) · [Calcolo delle durate con verifica cronologica](BKL051-QHY695A-Durate-Pilota-Cronologia-Vincolante-20261212.json)
