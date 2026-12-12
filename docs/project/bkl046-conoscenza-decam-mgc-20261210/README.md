@@ -333,6 +333,12 @@ Il controllo cerca dodici durate di posa che coprano, con lo stesso scatto, i li
 ### BKL-051 - Rumore dei dark a esposizione minima
 
 Il controllo ricalcola il gain con intercetta libera e fissata a zero e converte il rumore dei dark da ADU a elettroni. Conserva le quattro stime per coppia in ogni regione e sessione e i motivi di inammissibilità dei fit. Il collaudo con misure sintetiche ha recuperato 2 e 1,5 elettroni per le due sessioni con il fit a intercetta libera. Il risultato riguarda i dark a esposizione minima. Il rumore di lettura resta da isolare e la verifica sulle due sessioni reali resta aperta. [Riscontro del collaudo](BKL051-QHY695A-Rumore-Esposizione-Minima-riscontro.json)
+    
+### BKL-051 - Dipendenza dalla durata della varianza dei dark
+
+Il controllo usa il manifesto di acquisizione per legare ogni coppia di dark alla sua durata. Stima l'intercetta della relazione tra durata e varianza temporale, conserva i residui e ripete il calcolo omettendo una durata alla volta. Il collaudo sintetico ha recuperato 1,6 e 1,5 elettroni a esposizione zero nelle due sessioni di prova. Il risultato sui dati reali potrà includere contributi del sistema di lettura e della quantizzazione. Restano da verificare le due sessioni QHY695A.
+[Riscontro del collaudo](BKL051-QHY695A-Varianza-Dark-Tempo-riscontro.json) · [EMVA 1288 Linear, sezione 3.1](https://www.emva.org/wp-content/uploads/EMVA1288Linear_4.0Release.pdf#page=12)
+
 
 ## BKL-046 NGC 288, coppie stellari con nucleo escluso
 
