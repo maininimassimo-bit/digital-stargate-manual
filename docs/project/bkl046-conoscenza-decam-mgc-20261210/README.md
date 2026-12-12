@@ -698,3 +698,20 @@ orizzontale dei sette lag arriva a 0,1971. I cinque confronti riusano
 quattro coppie della stessa sessione. Restano da verificare la
 ripetibilità fra sessioni, il gain e l'applicabilità ai dati scientifici.
 [Riscontri revisionati e impronte](BKL051-QHY695A-Rumore-Aperture-e-Predizione-20261212.json).
+
+### BKL-051 e anomalia di riga QHY695A
+
+ARB e RQ hanno ricalcolato le 45 differenze dei dieci bias da entrambe
+le copie fisiche. Le nove differenze che includono la prima esposizione
+hanno un rapporto di varianza orizzontale tra 0,937 e 0,998 nelle righe
+0–539 dell'array. Nelle altre 36 il rapporto è tra 0,756 e 0,764.
+Sottrarre la mediana per riga attenua lo scarto. Le differenze riusano
+le stesse esposizioni. La causa fisica e la ripetibilità restano aperte.
+
+Per il pilota Eagle è stata verificata in replica la diagnostica sui
+due dark del livello più breve. Il controllo usa l'impronta dello ZIP
+dell'importatore e l'impronta attestata della camera. La prova sintetica
+ha rilevato la struttura di riga introdotta e respinto uno ZIP difforme,
+una camera diversa e un FITS alterato. Il primo lotto Eagle reale deve
+ancora essere verificato. Il controllo lascia intatti gli originali.
+[Riscontri revisionati e impronte](BKL051-QHY695A-Anomalia-Righe-e-Diagnostica-Eagle-20261212.json).
