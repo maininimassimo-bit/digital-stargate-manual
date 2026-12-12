@@ -516,3 +516,14 @@ Nel campione WFC3/UVIS1 F467M, le aperture frazionarie 6–12 px sulle ali sono 
 I valori sono mediane per sorgente degli scarti assoluti dopo la sintesi delle ripetizioni per sorgente. I metodi differiscono per apertura e stima del fondo. La misura in UVIS non applica una correzione di area dei pixel e riguarda un solo chip e un solo filtro. L'esito riguarda il campione selezionato e la verifica su ACS/WFC resta aperta.
 
 [Rapporto sulle ali](BKL046-NGC1850-DQ256-Verifica-Ali-20261212.json) · [Confronto appaiato sulle sorgenti](BKL046-NGC1850-Confronto-Ali-Scia-20261212.json)
+
+### Verifica fotometrica ACS/WFC F606W sui nuclei DQ256 di 47 Tuc
+
+Quattro FLC a gain 2, due da 40 s e due da 400 s, condividono 713 sorgenti Gaia dopo il controllo dei due chip. L'astrometria sulle stelle escluse dal fit raggiunge un P90 di 0,23–0,36 px. Il controllo dei nuclei individua 155 candidate prima delle esclusioni fotometriche. Le pose brevi e le lunghe risalgono a visite distinte, separate di circa 81 giorni e con rotazione relativa di circa 82°.
+
+| Campione appaiato | Sorgenti | Scarto mediano dalle ali | Scarto con DQ256 in apertura | Scarto con scia estesa | Oltre il 5%, ali / apertura / scia |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Tutti i metodi confrontabili | 25 | 12,32% | 0,96% | 0,96% | 21 / 1 / 1 |
+| Controllo di affollamento superato | 18 | 13,01% | 1,03% | 1,03% | 16 / 0 / 0 |
+
+Il controllo di affollamento esclude quattro sorgenti per un vicino Gaia e tre per un picco secondario nelle pose brevi. Il campione appaiato evidenzia un accordo migliore includendo DQ256. L'estensione lungo la scia non migliora la mediana nel campione appaiato. Restano aperti i contributi di sorgenti non risolte, la saturazione con trabocco orizzontale e la prova nativa. [Riscontro con impronte e archivi](BKL046-47Tuc-ACS-DQ256-Fotometria-e-Affollamento-20261212.json).
