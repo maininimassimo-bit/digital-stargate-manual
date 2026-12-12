@@ -531,3 +531,11 @@ Il controllo di affollamento esclude quattro sorgenti per un vicino Gaia e tre p
 ### Custodia degli ingressi di 47 Tuc nella replica R4
 
 Su DSG-Shared, la replica NTFS ha mantenuto gli ingressi FITS e JSON in sola lettura fino all'uscita del processo padre originale. Con il testimone Node, l'uscita 0 ha prodotto una ricevuta di rilascio verificata. Con uscita 44, la prenotazione di prova e' rimasta trattenuta e la ricevuta di rilascio risultava assente. I riscontri sono identici e gli archivi sono stati riletti su H: e K:. La qualifica del launcher canonico e la prova nativa con PixInsight restano aperte. [Riscontro della replica](BKL046-47Tuc-Collaudo-Replica-R4-20261212.json).
+
+### Ripetibilità nelle due pose da 400 s di 47 Tuc
+
+L'intersezione di sorgenti, anelli di fondo e tre metodi nelle due pose contiene 14 sorgenti. Il controllo di affollamento ne conserva 11. Nel campione di 11, gli scarti assoluti mediani rispetto ai riferimenti brevi sono 1,33% e 1,26% includendo DQ256, e 11,06% e 11,10% con le sole ali. Nessuna sorgente supera il 5% in una delle due pose includendo DQ256. Le due pose lunghe provengono dalla stessa visita. Restano da verificare la generalizzazione a visite indipendenti e la prova nativa con PixInsight. [Riscontro di ripetibilità](BKL046-47Tuc-Ripetibilita-400s-ACS-20261212.json).
+
+### Rifiuto delle generazioni miste R4 nel client BKL-051
+
+Il verificatore del client API ha rifiutato i tre file sostituiti singolarmente, l'intera generazione di replica, il descrittore precedente con politica riallineata e il CURRENT di replica anche dopo l'allineamento delle impronte. Il controllo del registro installato ha continuato a passare. Il collaudo ha osservato zero chiamate di avvio. [Riscontro del client](BKL051-R4-Generazioni-Miste-20261212.json).
