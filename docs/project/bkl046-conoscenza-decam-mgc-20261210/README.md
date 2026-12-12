@@ -481,3 +481,11 @@ Sui nuclei puliti oscurati, il raggio di esclusione di 6 pixel è selezionato in
 A 6 pixel, l’interpolazione bilineare riduce l’errore da 4,84% a 3,00% sulle cinque coppie con supporto sufficiente. Le aperture frazionarie centrano i pesi sulle coordinate subpixel senza ricampionare le immagini. Sulle 13 coppie pulite l’errore mediano scende da 4,12% a 1,62%, con miglioramento su sei sorgenti su otto. [Allineamento bilineare](BKL046-NGC288-Ali-DQ256-Allineamento-20261212.json) · [Aperture frazionarie](BKL046-NGC288-Ali-DQ256-Aperture-Frazionarie-20261212.json)
 
 Sui nuclei marcati dal bit 256, il metodo produce stime per 69 coppie su 95 e per 26 sorgenti. Per le quattro sorgenti stimate in entrambe le visite, la differenza mediana assoluta è 1,07% e il massimo è 5,53%. I riferimenti puliti delle stesse sorgenti differiscono in mediana dello 0,44%. Il confronto misura la ripetibilità delle stime. Resta da verificare il flusso reale dei nuclei marcati. [Stime](BKL046-NGC288-DQ256-Nuclei-Marcati-Stime-20261212.json) · [Ripetibilità tra visite](BKL046-NGC288-DQ256-Nuclei-Marcati-Ripetibilita-Visite-20261212.json)
+
+### Confronto con pose brevi per i nuclei DQ256 di NGC 288
+
+Le stime dalle ali nelle esposizioni FLC F606W da 130 secondi sono state confrontate con il flusso diretto in due pose FLC distinte da 10 secondi, una per visita. Il confronto nella stessa visita è riuscito per 19 sorgenti su 26. Sono state usate aperture frazionarie da 12 px e gli stessi due anelli di fondo.
+
+Per ogni sorgente è stata calcolata la mediana degli scarti con segno e poi il suo valore assoluto. La mediana dei 19 valori è del 2,13%, il massimo del 14,35%. 4 sorgenti superano il 5%. Gli anelli condividono pixel e le due visite coprono lo stesso campo. Restano aperti il trasferimento ad altri campi e la verifica nativa prevista dal protocollo.
+
+[Misure, esclusioni e impronte degli ingressi](BKL046-NGC288-DQ256-Confronto-10s-20261212.json).
