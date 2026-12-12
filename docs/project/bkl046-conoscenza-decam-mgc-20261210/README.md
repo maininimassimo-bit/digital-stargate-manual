@@ -455,3 +455,7 @@ Sulle stesse aperture appaiate, la covarianza attenuata porta la varianza previs
 Sulle quattro coppie di esposizioni N11B, il confronto di rango entro ciascun riquadro mostra una concordanza modesta fra F658N e F660N. Con la varianza diagonale, la mediana delle otto mediane per esposizione e raggio è 0,114 per FLT e 0,102 per FLC. Il controllo fra FLT e FLC della stessa banda è 0,999 in F658N e 0,996 in F660N. I tre modelli di varianza producono valori simili. Le aperture sono correlate e il confronto resta descrittivo per queste quattro coppie. [Riscontro della concordanza locale](Covarianza-N11B-Concordanza-Locale-riscontro.json)
 
 Il rendiconto collega questa verifica e gli altri tre riscontri N11B alle evidenze sull'asse del rumore correlato. Registra anche il confronto storico bias–flat di BKL-051 e il test di arresto del processo in replica di BKL-046. Restano aperte le sette famiglie scientifiche. [Rendiconto aggiornato](Rendiconto-integrato-BKL046-BKL051-aggiornato.json)
+
+### BKL-046 - Coordinate del caso di controllo CALACS per WHPX
+
+Il verificatore affianca il confronto dei pixel con un controllo delle coordinate celesti. Ha riletto i FLT e FLC TCG di riferimento della posa da 10 s e verificato 81 coordinate per chip e prodotto. Un controllo sintetico ha rilevato una variazione del riferimento celeste. L’esito riguarda il verificatore. Per qualificare WHPX servono una nuova esecuzione, il confronto dei prodotti e il tempo a parete. [Riscontro del collaudo](CALACS-WHPX-Coordinate-Collaudo-riscontro.json)
