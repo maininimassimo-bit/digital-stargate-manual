@@ -590,3 +590,16 @@ Python. `run_parent` non è stato invocato.
 Le approvazioni riguardano la replica. Restano aperte la qualifica del registro e
 della catena di produzione, l'ammissione R4 per la candidata e le rispettive prove
 scientifiche. [Sintesi e impronte delle evidenze](BKL046-BKL051-R4-Revisioni-Collaudi-Replica-20261212.json).
+
+### Covarianza direzionale delle coppie storiche di bias e flat QHY695A
+
+Il ricalcolo ha confrontato cinque coppie bias di ottobre e 25 coppie flat di
+marzo, cinque per filtro. Nella regione centrale, al primo pixel di distanza,
+la mediana della covarianza normalizzata lungo le righe vale -0.03075
+nei bias e +0.00407 nei flat. Il segno è coerente con tutte le
+coppie di ciascuna serie e si conserva a pieno fotogramma. Lungo le colonne
+le mediane centrali sono vicine a zero.
+
+Le due serie provengono da sessioni diverse. L'evidenza descrive il rumore
+spaziale storico e lascia aperta la validazione del guadagno e del protocollo
+di acquisizione F06. [Riscontro con lag, regioni, filtri e impronte](BKL051-QHY695A-Covarianza-Direzionale-20261212.json).
