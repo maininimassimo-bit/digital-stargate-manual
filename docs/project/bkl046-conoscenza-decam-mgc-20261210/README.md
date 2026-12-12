@@ -490,6 +490,12 @@ Per ogni sorgente è stata calcolata la mediana degli scarti con segno e poi il 
 
 [Misure, esclusioni e impronte degli ingressi](BKL046-NGC288-DQ256-Confronto-10s-20261212.json).
 
+Il controllo della provenienza distingue la visita AB, registrata come `Failed Archived`, dalla visita AD, registrata come `Archived`. Il risultato aggregato su 19 sorgenti è descrittivo. Nella sola visita AD sono confrontabili 11 sorgenti. Lo scarto mediano è del 2,22%, il massimo del 7,23% e due sorgenti superano il 5%. Anche la visita 29 del medesimo campo è registrata come fallita. La ripetibilità fra visite riuscite resta aperta.
+
+Per il campo indipendente NGC 6496 il rapporto mediano tra la posa ripetuta e la posa della visita fallita è 9,54 nei RAW e 9,51 nei FLT su 72 sorgenti. Il disaccordo è quindi già presente nei dati acquisiti. La causa non è stata stabilita.
+
+[Verifica della provenienza e confronto separato per visita](BKL046-ACS10775-DQ256-Provenienza-Riferimenti-20261212.json).
+
 ### Verifica delle ali in un secondo campo ACS/WFC, NGC 104
 
 Sulla sorgente isolata già identificata in NGC 104 sono state confrontate le configurazioni con due pose lunghe F606W da 150 s, due riferimenti brevi da 40 s scambiati fra stima e verifica, e due anelli di fondo. Il supporto minimo utile delle due pose lunghe è del 96,60% e del 94,08%, sotto la soglia del 97%. Entrambi i nuclei brevi e i campioni del fondo soddisfano i rispettivi controlli. Nessuna delle otto condizioni emette una misura di recupero.
