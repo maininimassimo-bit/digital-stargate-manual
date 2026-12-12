@@ -18,3 +18,11 @@ Restano l’iscrizione nel contesto operativo, la qualifica dei firmatari con il
 | Pacchetto di qualifica SCM riallineato | `3715b3322baaac8ce6d3b39c876a6d62b19e94fb0e4f4df61761d4ce52656ce3` |
 | Rilettura dell’ambito dei record pubblici | `ea6a6d7425478a831acae1cb701b0067b2ae7beea0f0d7b6a3e00369fb2e95e9` |
 | Iscrizione Correction e prova effimera | `01e76b6463863a558b088f07b839fe5f1c038b881d5a4be55002a7492a41329d` |
+
+## Consumo dei mandati dopo un arresto del processo
+
+Le revisioni ARB e RQ hanno approvato il collaudo in replica. Nei sei casi funzionali, il launcher ha scritto la ricevuta prima dell'effetto simulato. Ha respinto mandati riferiti a un'altra richiesta e ha bloccato l'effetto quando il mandato è scaduto dopo la scrittura.
+
+Due processi distinti sono stati arrestati subito dopo la scrittura della ricevuta di avvio o chiusura. In entrambi i casi i byte riletti coincidevano con la risposta del verificatore. Un nuovo processo ha tentato una seconda pubblicazione, che è stata respinta, e ha riletto la ricevuta intatta.
+
+Il test usa lock NTFS e pubblicazione esclusiva su O:. L'attestazione, l'ammissione R4 e la grafica sono simulate. Restano da qualificare il recupero operativo, la tenuta in caso di perdita di alimentazione e gli import transitivi Python. [Riscontro della replica](Orion-Correction-Mandati-Arresto-Replica-riscontro.json)
