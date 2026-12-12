@@ -803,3 +803,11 @@ La replica ha verificato che gli handle di scrittura già aperti impediscono la 
 Il confronto usa le ricette e le partizioni archiviate, con P90 del residuo di forma e degli errori relativi di flusso ai raggi 3 e 7 pixel. Due partizioni M20 restano fuori per insufficienza di riferimenti. In nessuna delle sei partizioni valutabili, due M20 e quattro Orione, una ricetta migliora tutti e tre gli indicatori rispetto al riferimento senza convoluzione. La ricetta stimata dai momenti migliora la forma, mentre il P90 dell'errore di flusso a raggio 3 aumenta in ciascuna partizione. Le dimensioni degli aumenti differiscono fra le partizioni. L'analisi usa scale stimate separatamente per raggio e riguarda i dati già misurati. Il flusso assoluto, la significatività e la prova nativa restano da verificare.
 
 [Riscontro del confronto, revisionato da ARB e RQ](BKL046-ZTF-Forma-Flusso-M20-Orion-20261212.json)
+
+### Verifica offline dei FITS del piano MARS/ZTF
+
+I FITS codificati di M20 e Orione corrispondono alle impronte e alle dimensioni fissate nel piano. Astropy restituisce tutti e cinque i valori di controllo alle coordinate dirette per ciascun campo. Le tre riflessioni non riproducono quei valori. Lo spostamento di mezzo pixel su entrambi gli assi produce uno scarto fra 0,715578″ e 0,716205″ nei dieci punti congelati, rispetto a un limite operativo massimo di 0,05″. La prova in PixInsight resta necessaria per verificare la convenzione effettiva.
+
+Il verificatore del launcher ha selezionato orientamento diretto e offset zero su entrambi i campi con le coordinate calcolate offline. Ha respinto due interpretazioni compatibili, due interpretazioni fuori tolleranza e un PID diverso da quello della fixture. La prova ha usato una prenotazione e un PID simulati.
+
+[Riscontro FITS e WCS](BKL046-MARS-ZTF-Verifica-Ingressi-WCS-20261212.json) · [Replica del verificatore](BKL046-MARS-ZTF-Verificatore-Orientamento-Replica-FITS-20261212.json)
