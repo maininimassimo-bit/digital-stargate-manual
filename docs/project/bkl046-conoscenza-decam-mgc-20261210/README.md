@@ -771,3 +771,11 @@ ARB e RQ hanno approvato la proposta e le prove offline. Prima
 di una prova PixInsight servono il chiamante e i ruoli di produzione
 qualificati, le revisioni operative sul piano definitivo e R4.
 [Riscontri revisionati e impronte](BKL046-CFA-Square-Soggetto-R2-e-Catena-Host-20261212.json).
+
+### Trasferimento della PSF WFC3 per visita
+
+L'audit retrospettivo confronta il residuo spaziale `pixelL2` e l'errore integrato assoluto `absIntegrated` rispetto al riferimento circolare. Le 44 esposizioni archiviate coprono sei celle valutabili sul chip 1 e tre celle senza supporto sufficiente sul chip 2. In quattro celle almeno una variante migliora entrambe le mediane. Il miglioramento congiunto vale in tutte le visite per GD153/F438W, GD153/F814W e GRW70/F438W. In F606W, entrambe le stelle mostrano un compromesso fra i due errori e nessuna variante migliora entrambe le mediane. Il risultato riguarda i dati già misurati. La scelta operativa del modello e la verifica su nuovi dati restano aperte.
+
+Ricalcolando le mediane dopo ciascuna delle 16 omissioni ammissibili per GD153, F438W cambia l'insieme dei candidati sulle mediane in un caso. In F814W, due omissioni eliminano tutti i candidati che miglioravano entrambe le metriche in ogni visita. F606W resta invariato nelle quattro omissioni verificabili. Ogni visita GRW70 contiene una sola esposizione nel campione valutabile, quindi la sensibilità a un'omissione che preservi tutte le visite resta aperta.
+
+[Trasferimento per visita](BKL046-WFC3-PSF-Trasferimento-Congiunto-Per-Visita-20261212.json) · [Sensibilità alla singola esposizione](BKL046-WFC3-PSF-Sensibilita-Esposizioni-20261212.json)
