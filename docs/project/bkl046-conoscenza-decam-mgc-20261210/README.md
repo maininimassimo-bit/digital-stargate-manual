@@ -603,3 +603,21 @@ le mediane centrali sono vicine a zero.
 Le due serie provengono da sessioni diverse. L'evidenza descrive il rumore
 spaziale storico e lascia aperta la validazione del guadagno e del protocollo
 di acquisizione F06. [Riscontro con lag, regioni, filtri e impronte](BKL051-QHY695A-Covarianza-Direzionale-20261212.json).
+
+### F06 · Prova di scrittura su K: fisico e roster rivisto
+
+Il collaudo ha generato, sincronizzato e riletto 288 file sintetici su K:.
+Anche la copia di destinazione si trova su K: fisico. I 288 SHA-256 coincidono,
+le aperture in creazione esclusiva respingono i duplicati e le directory
+temporanee sono state rimosse. O: non ospita i dati del collaudo.
+
+ARB e RQ hanno riprodotto il confronto tra i roster e ricalcolato i digest.
+I 288 nomi nominali mantengono lo stesso ordine. Il roster rivisto modifica
+12 etichette di durata e 2 di pausa su 13 pose supplementari della sessione 1.
+Il test di scrittura copre l'ingombro a dimensione costante. Il controllo dei
+tempi e dei veri XISF rimane legato al roster rivisto e alla prova fisica.
+
+O: ospita le evidenze grafiche previste dal launcher. Al controllo il volume
+supera il massimo dichiarato per i soli due pacchetti grafici. La misura
+esclude il costo dei manifest, dei log e degli altri temporanei.
+[Revisioni e impronte delle evidenze](BKL051-F06-Scrittura-K-Roster-Revisioni-20261212.json).
