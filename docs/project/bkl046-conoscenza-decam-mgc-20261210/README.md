@@ -752,3 +752,22 @@ Restano da verificare la convenzione geometrica e gli export reali
 di PixInsight, con osservazioni del processo originale provenienti
 dal supervisore protetto e ammissione R4.
 [Riscontri revisionati e impronte](BKL046-CFA-Square-Preparazione-Controllo-Geometria-20261212.json).
+
+### CFA Square, proposta R2 e verifica sul processo originale
+
+La proposta R2 stabilisce due casi diagnostici e quattro export grezzi.
+L'ingresso PJSR conserva la forma delle immagini e la scala dei pesi.
+Il programma rimane inattivo al caricamento. Il chiamante protetto
+deve verificare il piano e l'identità della cartella prima dell'invocazione.
+
+Nella replica su DSG-Shared, tre processi Python sono stati osservati
+sull'handle originale. Il caso nominale ha riconosciuto l'ipotesi
+geometrica 536 sui FITS sintetici sotto custodia. L'uscita a 17
+e i contenuti scambiati hanno fermato il confronto. Il lettore NTFS
+ristretto ha letto gli export e ha ricevuto Win32 5 tentando
+di aggiungere un file. I ruoli della replica sono sintetici.
+
+ARB e RQ hanno approvato la proposta e le prove offline. Prima
+di una prova PixInsight servono il chiamante e i ruoli di produzione
+qualificati, le revisioni operative sul piano definitivo e R4.
+[Riscontri revisionati e impronte](BKL046-CFA-Square-Soggetto-R2-e-Catena-Host-20261212.json).
