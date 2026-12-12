@@ -489,3 +489,11 @@ Le stime dalle ali nelle esposizioni FLC F606W da 130 secondi sono state confron
 Per ogni sorgente è stata calcolata la mediana degli scarti con segno e poi il suo valore assoluto. La mediana dei 19 valori è del 2,13%, il massimo del 14,35%. 4 sorgenti superano il 5%. Gli anelli condividono pixel e le due visite coprono lo stesso campo. Restano aperti il trasferimento ad altri campi e la verifica nativa prevista dal protocollo.
 
 [Misure, esclusioni e impronte degli ingressi](BKL046-NGC288-DQ256-Confronto-10s-20261212.json).
+
+### Verifica delle ali in un secondo campo ACS/WFC, NGC 104
+
+Sulla sorgente isolata già identificata in NGC 104 sono state confrontate le configurazioni con due pose lunghe F606W da 150 s, due riferimenti brevi da 40 s scambiati fra stima e verifica, e due anelli di fondo. Il supporto minimo utile delle due pose lunghe è del 96,60% e del 94,08%, sotto la soglia del 97%. Entrambi i nuclei brevi e i campioni del fondo soddisfano i rispettivi controlli. Nessuna delle otto condizioni emette una misura di recupero.
+
+Questa esclusione riguarda il metodo che stima il nucleo dalle ali. Il precedente controllo sulla carica misurata nella scia usava un supporto diverso. Resta necessario un campo indipendente con riferimenti brevi e supporto comune sufficiente.
+
+[Riscontro e impronte degli ingressi](BKL046-NGC104-DQ256-Verifica-Ali-Diagnostica-20261212.json).
