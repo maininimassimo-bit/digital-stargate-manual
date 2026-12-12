@@ -819,3 +819,9 @@ Il controllo usa entrambe le letture di DATE-OBS, come inizio o come fine posa. 
 Il nuovo comando applica il controllo prima di calcolare le durate. La replica con pose separate ha prodotto 12 durate proposte. Il lotto incompatibile con entrambe le letture è stato respinto prima di caricare il calcolatore o creare il rapporto. Gli altri rilievi cronologici restano visibili nel rapporto.
 
 [Diagnostica cronologica](BKL051-QHY695A-Cronologia-Pilota-Eagle-20261212.json) · [Calcolo delle durate con verifica cronologica](BKL051-QHY695A-Durate-Pilota-Cronologia-Vincolante-20261212.json)
+
+### Supporto dell’atlante MARS S08 sui FITS ZTF del piano
+
+Metadati TAN di 363 riquadri confrontati con le WCS delle due immagini del piano. In tutte e cinque le bande, Orione mostra supporto geometrico in 4.225 punti campionati su 4.225. Nel FITS etichettato M20 nessun punto campionato ricade nei riquadri. I cinque punti di controllo per immagine danno lo stesso esito. Il risultato definisce il contrasto atteso sui punti verificati. La copertura continua, il contenuto delle tessere e la risposta nativa di PixInsight restano da accertare.
+
+[Riscontro S08 e ZTF, revisionato da ARB e RQ](BKL046-MARS-ZTF-Supporto-Atlante-S08-20261213.json)
