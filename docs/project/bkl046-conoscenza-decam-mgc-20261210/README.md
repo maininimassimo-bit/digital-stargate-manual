@@ -339,6 +339,10 @@ Il controllo ricalcola il gain con intercetta libera e fissata a zero e converte
 Il controllo usa il manifesto di acquisizione per legare ogni coppia di dark alla sua durata. Stima l'intercetta della relazione tra durata e varianza temporale, conserva i residui e ripete il calcolo omettendo una durata alla volta. Il collaudo sintetico ha recuperato 1,6 e 1,5 elettroni a esposizione zero nelle due sessioni di prova. Il risultato sui dati reali potrà includere contributi del sistema di lettura e della quantizzazione. Restano da verificare le due sessioni QHY695A.
 [Riscontro del collaudo](BKL051-QHY695A-Varianza-Dark-Tempo-riscontro.json) · [EMVA 1288 Linear, sezione 3.1](https://www.emva.org/wp-content/uploads/EMVA1288Linear_4.0Release.pdf#page=12)
 
+### BKL-051 - Capacità per la campagna QHY695A
+
+Il controllo dalla VM conferma che H: via U: e il percorso di lavoro su K: dispongono dei 2.996.000.000 byte previsti dal piano congelato per 208 fotogrammi, pilota e manifesti. La precedente interrogazione di K: usava un percorso UNC malformato. O: disponeva di 758.468.608 byte. Restano da verificare la connessione a Eagle e il primo FITS reale. [Riscontro di capacità](BKL051-QHY695A-Capacita-Acquisizione-v2-riscontro.json)
+
 
 ## BKL-046 NGC 288, coppie stellari con nucleo escluso
 
