@@ -797,3 +797,9 @@ Il nuovo comando calcola le durate comuni del pilota dopo aver riletto e ricalco
 La replica ha verificato che gli handle di scrittura già aperti impediscono la custodia esclusiva anche dopo la revoca dei permessi. Dopo la chiusura degli handle, la lettura era disponibile e la creazione risultava respinta per i due ruoli provati. Il riscontro ARB e RQ riguarda una replica temporanea. La qualifica dei ruoli operativi e la prova nativa della geometria restano aperte.
 
 [Riscontro della replica NTFS](BKL046-CFA-Square-Custodia-Revoca-Scrittore-Replica-20261212.json)
+
+### Forma e flusso su M20 e Orione con ZTF
+
+Il confronto usa le ricette e le partizioni archiviate, con P90 del residuo di forma e degli errori relativi di flusso ai raggi 3 e 7 pixel. Due partizioni M20 restano fuori per insufficienza di riferimenti. In nessuna delle sei partizioni valutabili, due M20 e quattro Orione, una ricetta migliora tutti e tre gli indicatori rispetto al riferimento senza convoluzione. La ricetta stimata dai momenti migliora la forma, mentre il P90 dell'errore di flusso a raggio 3 aumenta in ciascuna partizione. Le dimensioni degli aumenti differiscono fra le partizioni. L'analisi usa scale stimate separatamente per raggio e riguarda i dati già misurati. Il flusso assoluto, la significatività e la prova nativa restano da verificare.
+
+[Riscontro del confronto, revisionato da ARB e RQ](BKL046-ZTF-Forma-Flusso-M20-Orion-20261212.json)
