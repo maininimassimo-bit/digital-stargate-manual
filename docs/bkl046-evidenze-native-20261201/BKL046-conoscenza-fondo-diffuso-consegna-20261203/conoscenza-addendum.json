@@ -1,0 +1,72 @@
+{
+  "schema": "BKL046_KNOWLEDGE_DIFFUSE_AND_DELIVERY_ADDENDUM_V1",
+  "sources": {
+    "baseline": {
+      "commit": "ef82ad422b8cc04047fdb012d3390486e1bc1168",
+      "path": "docs/bkl046-evidenze-native-20261201/BKL046-conoscenza-CFA-MARS-consegna-20261203/BKL-046-CONOSCENZA.json",
+      "sha256": "60bb7edb56081b29e2a0a0a72b0861b2420a2d4a73b2548623657fdbeb90874c",
+      "gitBlob": "a8fb752691eaa04905e477ad8da61deb842b0ee3"
+    },
+    "negativeSamples": {
+      "commit": "ef82ad422b8cc04047fdb012d3390486e1bc1168",
+      "path": "docs/bkl046-evidenze-native-20261201/BKL046-MARS-DECam-controllo-campioni-negativi-20261203/riscontro.json",
+      "sha256": "c47fc8bf208c5f1b98885e98272ddbf8bb1384133378bb12f9e8f3b2eedcc430",
+      "gitBlob": "b536d2d07f4e4ce480ef717ccf6e6eb26677fa9f"
+    },
+    "registration": {
+      "commit": "ef82ad422b8cc04047fdb012d3390486e1bc1168",
+      "path": "docs/bkl046-evidenze-native-20261201/BKL046-MARS-DECam-riferimento-disallineato-20261203/riscontro.json",
+      "sha256": "c883bf4a80c3e261a9fcdadd47a7c1b90734d43e1c19e35a6fccc9fb1a97cbc8",
+      "gitBlob": "2e1c09b51ebba3a53433560b33ce76ce24b057f0"
+    },
+    "historical510": {
+      "commit": "ef82ad422b8cc04047fdb012d3390486e1bc1168",
+      "path": "docs/bkl046-evidenze-native-20261201/BKL046-consegna-originale-0510-20261203/Studio-SPCC-aperture-vs-CSV-v1.json",
+      "sha256": "42efcf952dd12ea55aa4eed5f67e234e0306948b97bb1a7d9bcfdb027baa5cdf",
+      "gitBlob": "c1125eb51317f168e35a4950591c1cce4e343c05"
+    },
+    "historical647": {
+      "commit": "ef82ad422b8cc04047fdb012d3390486e1bc1168",
+      "path": "docs/bkl046-evidenze-native-20261201/BKL046-consegna-originale-0647-20261203/Studio-forward-narrowband-quadratura-v1.json",
+      "sha256": "460cd86e66ac48573cd7b49624f48fb212638615f2370d284843e2ab5cb1b58b",
+      "gitBlob": "e250a358e0ce70fb2704237421dfea0a4ab0ef9d"
+    },
+    "residual": {
+      "commit": "ef82ad422b8cc04047fdb012d3390486e1bc1168",
+      "path": "docs/bkl046-evidenze-native-20261201/BKL046-consegna-residui-34-20261203/inventario-residui.json",
+      "sha256": "3c7341bc63de070c7ea285b24c8ea708eb858b47370259723934424a4e4297bb",
+      "gitBlob": "eb0c523b15da58ca5b6db217fd2287a4375e8f3b"
+    }
+  },
+  "requirements": 4920,
+  "openScientificAxes": 25,
+  "ownerCriteria": 19,
+  "scientificClosures": 0,
+  "updates": [
+    {
+      "state": "OPEN",
+      "remaining": "Verificare il segno e le unità dei campioni lungo la catena nativa.",
+      "evidence": "negativeSamples",
+      "id": "DIFFUSE_BACKGROUND/1"
+    },
+    {
+      "state": "OPEN",
+      "remaining": "Misurare la sensibilità del fit su pose indipendenti con calibrazione del detector e verifica nativa.",
+      "evidence": "registration",
+      "id": "DIFFUSE_BACKGROUND/2"
+    }
+  ],
+  "historicalDelivery": {
+    "scopedOriginals": 708,
+    "previousVerifiedFromGitHub": 672,
+    "additionallyReadBack": [
+      510,
+      647
+    ],
+    "verifiedFromGitHub": 674,
+    "residualOriginals": 34,
+    "residualPhysicalArchiveSha256": "e74c797fae5b28e3e3b99fd34e3af13d8f7d4195939ef6e985645564216a7bac",
+    "complete": false
+  },
+  "nativeMgcOutputsUsed": 0
+}

@@ -1,0 +1,5 @@
+# BKL-046 · Padre candidato per la prova PJSR nativa v359
+
+Il padre per il testimone senza dati entra sulla prenotazione canonica già associata a lui. Controlla il permesso di avvio, registra l'intento, verifica le riserve di memoria e rilegge l'ammissione prima di creare il processo PixInsight. Il canale accetta un solo collegamento e autentica il PID originale. La chiusura richiede un permesso legato al frame e alla finestra osservata. L'esito usa lo stesso handle di processo per verificare l'uscita e conserva le impronte delle evidenze. Il padre non contiene un comando di acquisizione o di rilascio R4.
+
+Due collaudi hanno verificato le otto impronte di dipendenza, il rifiuto di un'operazione estranea prima dell'avvio, il rifiuto di permessi difformi o scaduti e la ricezione su named pipe da un testimone Qt arrivato oltre cinque secondi. Il registro canonico è rimasto invariato. Il percorso dopo l'ammissione e i permessi firmati richiede ancora l'integrazione con l'operatore, le revisioni e il collaudo con PixInsight.

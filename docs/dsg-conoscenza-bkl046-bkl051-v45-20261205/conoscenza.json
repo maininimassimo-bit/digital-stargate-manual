@@ -1,0 +1,72 @@
+{
+  "schema": "DSG_BKL046_BKL051_PUBLIC_KNOWLEDGE_V45",
+  "inputHeadCommit": "745cbf4646189cbd6fe76fb74ab315040a730066",
+  "evidence": [
+    {
+      "artifact": "docs/dsg-conoscenza-bkl046-bkl051-v44-20261205/conoscenza.json",
+      "gitBlob": "99cbe1dc382ed33c71f7cd873feab22f5098f71f",
+      "sha256": "a4946d6d55c05d474d23fd1cba9e664562cd06d391160f3c3d355b2097625924"
+    },
+    {
+      "artifact": "docs/project/bkl046-a826-cielo-convergenza-20261205/verifica-cielo.json",
+      "gitBlob": "465c11a24501efcd25054796daad5c3bc99f33d7",
+      "sha256": "63ba876ecb385716118dba1fa239d424611836f4a7fe436d7da86a0bf75de2f6"
+    },
+    {
+      "artifact": "docs/project/bkl046-a826-cielo-convergenza-20261205/confronto-log-completo.json",
+      "gitBlob": "bea12b4c9e75b4a6a23d3db4ea4777e514fe940c",
+      "sha256": "d428d83a09352f68132353d982b17a58151588e5cf4e3e26461565f63cbbe167"
+    },
+    {
+      "artifact": "docs/project/bkl046-a826-oh-modello-rigenerato-20261205/riscontro-a.json",
+      "gitBlob": "8c0e00e79a4b9577bae00f19e28e458646bf484e",
+      "sha256": "9ca27bc9b98c66d3d7ec18db6d1c587827893b916091684d3518dbebe658e751"
+    },
+    {
+      "artifact": "docs/project/bkl046-v571-script-gaiaxpy-20261205/riscontro.json",
+      "gitBlob": "ff857d0ee5db766d54321d4326ae82773077f030",
+      "sha256": "596fd010695f6edb7ec1d705d4323a1135aba6242f4223f76afb175d4089a104"
+    }
+  ],
+  "BKL046": {
+    "a826Sky": {
+      "ifus": 24,
+      "fit": "CONVERGED_IN_RECIPE_LOG",
+      "products": 5,
+      "wavelengthAngstrom": [
+        4600.0,
+        9350.0
+      ],
+      "historicalProductEquivalenceVerified": false,
+      "ohModelComponentAngstrom": [
+        6568.773999999999,
+        6568.786
+      ],
+      "ohResidualAttributed": false
+    },
+    "v571Gaia": {
+      "newOriginalScripts": 3,
+      "historicalExactAnalyzerReplayExit": 1,
+      "observedFloatDifferences": [
+        {
+          "path": [
+            "cases",
+            1,
+            "minimumCorrelationEigenvalueRelativeToScale"
+          ],
+          "historic": -0.003010269801257802,
+          "current": -0.003010269801257821,
+          "absoluteDifference": 1.8648277366750676E-17
+        }
+      ]
+    }
+  },
+  "BKL051": {
+    "scientificQualification": "PENDING",
+    "priorEvidenceInheritedFrom": "99cbe1dc382ed33c71f7cd873feab22f5098f71f"
+  },
+  "openFamilies": 7,
+  "openAxes": 25,
+  "openOwnerCriteria": 19,
+  "establishedScientificClosuresByTheseRecords": 0
+}

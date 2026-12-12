@@ -1,0 +1,166 @@
+{
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V320",
+  "predecessor": {
+    "path": "docs/project/bkl046-decam-psf-stelle-osservate-v319/conoscenza-v319.json",
+    "sha256": "423f2df99c138669263ef274348554b857ca6df4e11880eb5985014c692c10c3",
+    "commit": "4f295bb0b1d445803ed995f1c430aa77082b7e13"
+  },
+  "decam": {
+    "verifiedArchiveCopies": 2,
+    "archiveMembersVerified": 4,
+    "partialAxes": [
+      "PSF_PIXEL/1",
+      "PSF_PIXEL/2",
+      "PSF_PIXEL/3"
+    ],
+    "nativeExecution": false,
+    "measuredStamps": 24,
+    "stage": "DECam_S12_REAL_STAR_PROFILE_GRID_SENSITIVITY",
+    "byteExactReplica": true,
+    "verificationSha256": "f56c6ac4467f7805d3f7c9b6d4c6cefe8a7608e849a5bd6266f863de6815e32d",
+    "outcomes": {
+      "M83": {
+        "after": {
+          "relativeSseFull": {
+            "count": 12,
+            "medianGaussian": 0.477382265179701,
+            "medianMoffat": 0.47915010840677297,
+            "moffatWins": 5
+          },
+          "relativeSseOuter": {
+            "count": 12,
+            "medianGaussian": 0.7852875782758104,
+            "medianMoffat": 0.7797822417620262,
+            "moffatWins": 10
+          }
+        },
+        "before": {
+          "relativeSseFull": {
+            "count": 12,
+            "medianGaussian": 0.4682711343029968,
+            "medianMoffat": 0.47224148713358644,
+            "moffatWins": 7
+          },
+          "relativeSseOuter": {
+            "count": 12,
+            "medianGaussian": 0.7838739745847956,
+            "medianMoffat": 0.7797822417620262,
+            "moffatWins": 10
+          }
+        },
+        "perModel": {
+          "gaussian": {
+            "fitFolds": 24,
+            "gridBoundaryAfter": 2,
+            "gridBoundaryBefore": 18,
+            "metrics": {
+              "relativeSseFull": {
+                "count": 12,
+                "improved": 0,
+                "medianDelta": 0.0
+              },
+              "relativeSseOuter": {
+                "count": 12,
+                "improved": 1,
+                "medianDelta": 0.0
+              }
+            }
+          },
+          "moffat": {
+            "fitFolds": 24,
+            "gridBoundaryAfter": 3,
+            "gridBoundaryBefore": 17,
+            "metrics": {
+              "relativeSseFull": {
+                "count": 12,
+                "improved": 0,
+                "medianDelta": 0.0005974467891114166
+              },
+              "relativeSseOuter": {
+                "count": 12,
+                "improved": 2,
+                "medianDelta": 0.0
+              }
+            }
+          }
+        }
+      },
+      "NGC1365": {
+        "after": {
+          "relativeSseFull": {
+            "count": 12,
+            "medianGaussian": 0.011867842946319741,
+            "medianMoffat": 0.006821228016590249,
+            "moffatWins": 12
+          },
+          "relativeSseOuter": {
+            "count": 12,
+            "medianGaussian": 0.09915769811407313,
+            "medianMoffat": 0.028861588952492342,
+            "moffatWins": 12
+          }
+        },
+        "before": {
+          "relativeSseFull": {
+            "count": 12,
+            "medianGaussian": 0.011867842946319741,
+            "medianMoffat": 0.006821228016590249,
+            "moffatWins": 12
+          },
+          "relativeSseOuter": {
+            "count": 12,
+            "medianGaussian": 0.09915769811407313,
+            "medianMoffat": 0.028861588952492342,
+            "moffatWins": 12
+          }
+        },
+        "perModel": {
+          "gaussian": {
+            "fitFolds": 24,
+            "gridBoundaryAfter": 0,
+            "gridBoundaryBefore": 24,
+            "metrics": {
+              "relativeSseFull": {
+                "count": 12,
+                "improved": 0,
+                "medianDelta": 0.0
+              },
+              "relativeSseOuter": {
+                "count": 12,
+                "improved": 0,
+                "medianDelta": 0.0
+              }
+            }
+          },
+          "moffat": {
+            "fitFolds": 24,
+            "gridBoundaryAfter": 0,
+            "gridBoundaryBefore": 24,
+            "metrics": {
+              "relativeSseFull": {
+                "count": 12,
+                "improved": 0,
+                "medianDelta": 0.0
+              },
+              "relativeSseOuter": {
+                "count": 12,
+                "improved": 0,
+                "medianDelta": 0.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "independentReplicateField": false,
+    "archiveSha256": "2741e232bda10032de410e39c0d72926e4b255115ff631e6953c86dba3339617"
+  },
+  "mars": {
+    "nativeTrialInThisIncrement": false,
+    "r4Admission": false
+  },
+  "production": {
+    "incompleteFamilies": 7,
+    "scientificClosures": 0
+  }
+}

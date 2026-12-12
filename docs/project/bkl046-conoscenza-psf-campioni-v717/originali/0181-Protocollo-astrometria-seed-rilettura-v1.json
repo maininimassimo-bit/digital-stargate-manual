@@ -1,0 +1,53 @@
+{
+  "date": "2026-10-13",
+  "status": "FROZEN_BEFORE_NATIVE_REREAD_AND_SEED_VARIANTS",
+  "parentProtocol": {
+    "file": "Protocollo-astrometria-positiva-pilota-v2.json",
+    "sha256": "9c2d817883e495eb640c0d724fbdbc70060a71b976e5b5c0e87f7eb6ea2469dd"
+  },
+  "inputDesign": "Sameimmutable512x512 ideal40starfield/catalog/rawTANtruth;no newnoise/inputdesign",
+  "reread": {
+    "files": [
+      "solved-linear.xisf",
+      "solved-distortion.xisf"
+    ],
+    "compare": "81nativeExtractMetadata.Convert_I_RD points versusstorednative-v3 grid",
+    "maxRereadDifferenceArcsec": 1e-06
+  },
+  "seedCases": [
+    {
+      "id": "small_fov_offset",
+      "centerEastArcsec": 60,
+      "centerNorthArcsec": 30,
+      "scaleFactor": 0.9
+    },
+    {
+      "id": "large_fov_offset",
+      "centerEastArcsec": -60,
+      "centerNorthArcsec": -30,
+      "scaleFactor": 1.1
+    }
+  ],
+  "solverVariants": [
+    "linear",
+    "distortion"
+  ],
+  "frozenAcceptance": {
+    "maxRawGridResidualArcsec": 0.1,
+    "minValidMatches": 30,
+    "maxInternalRMSPixels": 0.05
+  },
+  "capture": [
+    "Declaredseedcenter/scale andeffectiveinitialprojection",
+    "Localcatalogsupportcount/detections/matchtrace",
+    "Solvefailures andsavedoutputs",
+    "Gridresiduals fromsameindependentTANgroundtruth"
+  ],
+  "limits": [
+    "Sameidealfield,notindependentSensor/noisetrials orblindsolver.",
+    "Catalogvisibility dependsinitialmap;possiblelostsupport treatedasresult,not reason torelaxcriteria.",
+    "Nativecatalogplacement modelmismatch retained.",
+    "Fullcampaign andobservationalaccuracy stillopen."
+  ],
+  "activatedInPortal": false
+}

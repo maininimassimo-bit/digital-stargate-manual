@@ -1,0 +1,52 @@
+{
+  "schema": "BKL046_ACS_XDRZ_NUMERIC_ASSESSOR_TEST_V1",
+  "fixtureSha256": "262afd3ea4c13defd92e7a32eebc31960a2a466606a9077fa3282b39c6625d80",
+  "accepted": [
+    "detector",
+    "reference"
+  ],
+  "rejected": [
+    {
+      "case": "no_mask_effect",
+      "error": "No distinguishable active rejection"
+    },
+    {
+      "case": "inconsistent_scales",
+      "error": "Rejection addressing disagrees across scales"
+    },
+    {
+      "case": "reserved_bit_changed_pixels",
+      "error": "reservedBit baseline mismatch"
+    },
+    {
+      "case": "missing_scale_variant",
+      "error": "Missing or extra witness variant"
+    },
+    {
+      "case": "wrong_build",
+      "error": "Wrong receipt schema, build or fixture"
+    },
+    {
+      "case": "other_archive",
+      "error": "Wrong receipt schema, build or fixture"
+    },
+    {
+      "case": "wrong_probe",
+      "error": "Probe coordinates differ"
+    },
+    {
+      "case": "zero_weight",
+      "error": "Invalid probe values or weights"
+    },
+    {
+      "case": "nonfinite_intensity",
+      "error": "Invalid probe values or weights"
+    },
+    {
+      "case": "duplicate_json_field",
+      "error": "Duplicate observation field"
+    }
+  ],
+  "syntheticOnly": true,
+  "nativeExecutions": 0
+}

@@ -1,0 +1,92 @@
+{
+  "canonical": {
+    "acquiredSha256": "dd924326222921e870ff0d2dfeb41d82f353358127f3f5000ea76c7ed24107a9",
+    "activeSha256": "dd924326222921e870ff0d2dfeb41d82f353358127f3f5000ea76c7ed24107a9",
+    "bootId": 24,
+    "originalSha256": "628532c6a7483fdfb55b38693c9e7f45abee9bf153ff23a75f9068f45f143ad4",
+    "reservation": "fe07f35f-ab77-430a-87b7-a529f2187768"
+  },
+  "canonicalRelease": {
+    "observation": "NOT_VISIBLE_WITH_CURRENT_TOKEN",
+    "winError": 2
+  },
+  "coordinatorSha256": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335",
+  "decision": {
+    "checks": {
+      "approvedBootMatches": false,
+      "approvedNeverStartedStateMatches": false,
+      "approvedProbeImageMatches": false,
+      "canonicalOperationIsScientificMARS": false,
+      "protectedReceiptsReadable": false,
+      "workerBoundToCurrentR4": false
+    },
+    "dispatchAllowed": false,
+    "mismatches": [
+      "approvedBootMatches",
+      "approvedProbeImageMatches",
+      "approvedNeverStartedStateMatches",
+      "workerBoundToCurrentR4",
+      "canonicalOperationIsScientificMARS",
+      "protectedReceiptsReadable"
+    ]
+  },
+  "decisionRulesTested": 6,
+  "facts": {
+    "actualImagePin": "1c0352cd2fe2d500d7c7be06f90852a7bfaa61b4598b92aaf06cddbeb08c62bd",
+    "approvedStatusMatches": false,
+    "canonicalOperation": "BKL046_MARS_UI_QUALIFICATION_DSG_SHARED_1719_001",
+    "currentBoot": 24,
+    "receiptVisibility": {
+      "dispatch": {
+        "observation": "ACCESS_DENIED_WITH_CURRENT_TOKEN",
+        "winError": null
+      },
+      "result": {
+        "observation": "NOT_VISIBLE_WITH_CURRENT_TOKEN",
+        "winError": 3
+      },
+      "startIntent": {
+        "observation": "NOT_VISIBLE_WITH_CURRENT_TOKEN",
+        "winError": 2
+      },
+      "terminal": {
+        "observation": "ACCESS_DENIED_WITH_CURRENT_TOKEN",
+        "winError": null
+      }
+    },
+    "reviewedBoot": 23,
+    "reviewedImagePin": "f87a5b23f8aaf05be366a4af2eab229f7e615b52f13e761a25a761a16c837fd1",
+    "workerScopeMatches": false
+  },
+  "schema": "BKL046_MARS_SCM_BOOT_SCOPE_INSPECTION_V1",
+  "serviceState": {
+    "checkpoint": 0,
+    "controls": 0,
+    "flags": 0,
+    "pid": 0,
+    "serviceError": 0,
+    "serviceType": 16,
+    "state": 1,
+    "waitHint": 0,
+    "winError": 0
+  },
+  "worker": {
+    "acquiredSha256": "8928901db1f608b24d46a610f5707625073d586c0977b2129ccfc5321fe64a5a",
+    "activeSha256": "8928901db1f608b24d46a610f5707625073d586c0977b2129ccfc5321fe64a5a",
+    "bootId": 24,
+    "originalSha256": "a716bdb51c7778d0f0da27c00de5b9d12f0892ebe58e96cb3e8bb4410b02eaf7",
+    "reservation": "4cbfc473-7bd6-4314-a58c-92728127a9e8"
+  },
+  "workerConfigurationSha256": "c5828b4f89f4139a407005380847bccf5a48770e8f3e40938b76403d3ac4ecaa",
+  "workerHistoricalDisposition": {
+    "archiveAttemptSha256": "0fdd5275c8ac2ad8e077ed472336de67eda8ca8b86b4ddfa036f5251f2941675",
+    "attemptReferencesDisposition": true,
+    "cancellationOrCommissioningReceiptValidated": false,
+    "dispositionSha256": "aa8719a2a6ebb160cd5b2e3c5edcb74d7896ce49f68c840c493424979e61a44d",
+    "nativeStartEvidence": "STARTED_AND_ADMINISTRATIVELY_CLOSED",
+    "ordinaryRelease": false,
+    "recordHashesMatch": true,
+    "recordNtfsIdentitiesMatch": true,
+    "reservation": "4cbfc473-7bd6-4314-a58c-92728127a9e8"
+  }
+}

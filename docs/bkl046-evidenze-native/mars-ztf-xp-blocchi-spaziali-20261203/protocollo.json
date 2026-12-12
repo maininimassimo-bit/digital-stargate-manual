@@ -1,0 +1,22 @@
+{
+  "schema": "BKL046_ZTF_XP_SPATIAL_HOLDOUT_V1",
+  "cohorts": {
+    "Orion": 255,
+    "M20": 311
+  },
+  "partition": [
+    "parity",
+    "all 16 sectors individually",
+    "2x2 quadrants",
+    "four x stripes",
+    "four y stripes"
+  ],
+  "fit": "Median log(measured DN per second / synthetic Gaia XP photon flux) on complement only, per field and aperture or PSF. Replay exact previous parity and keep the held group out of the fit.",
+  "metrics": [
+    "p90 pooled absolute percent residual",
+    "range of withheld group medians",
+    "error recovering multiplicative +2% injection with scale fixed"
+  ],
+  "limits": "Same archived frames; no cross-visit inference, independence of pixels or stars, or external acceptance tolerance.",
+  "sparseGroupRule": "At least five held and five training sources. Report sparse or empty groups explicitly without scoring them. Pool only scored sources and report the resulting denominator."
+}

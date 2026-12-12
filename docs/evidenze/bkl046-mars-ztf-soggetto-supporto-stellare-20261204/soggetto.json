@@ -1,0 +1,134 @@
+{
+  "evaluationContract": {
+    "M20Role": "NEGATIVE_ATLAS_COVERAGE_DIAGNOSTIC",
+    "fluxScale": "FROZEN_ON_REFERENCE",
+    "skyMask": "DQ_ZERO_ON_SAME_REGISTERED_PIXELS",
+    "stellarApertureMask": "ZTF_SOURCE_BITS_1_AND_11_ONLY"
+  },
+  "inheritedVerifiedGroups": [
+    "runtimePins",
+    "currentPolicyPins",
+    "archiveEvidence",
+    "studyMethods",
+    "planInputs",
+    "ztfFrames",
+    "gaiaSpectraFiles"
+  ],
+  "nativeAdmissionRequested": false,
+  "nativeLaunchAuthority": false,
+  "newReviewEvidence": [
+    {
+      "byteLength": 2846,
+      "path": "BKL046-MARS-ZTF-ingressi-supporto-stellare-20261204/riscontro.json",
+      "sha256": "a7cf17cd1d87a7d83de3295dc9fde4abadee35a4a377bf5e42a6a22d109185fc"
+    },
+    {
+      "byteLength": 1001,
+      "path": "BKL046-MARS-ZTF-XP-fondo-annulare-DQ-20261204/protocollo-candidato.json",
+      "sha256": "fd007b140ab55a8f66b207d98be8c597bdb2f4942abb61c0f4d59f2da33c9a84"
+    },
+    {
+      "byteLength": 16679,
+      "path": "BKL046-MARS-ZTF-XP-fondo-annulare-DQ-20261204/riscontro.json",
+      "sha256": "2b8138ea245ab2e9d0893bb3c8e8278f4f3e0b63c9864dad7e4745ecf082495a"
+    },
+    {
+      "byteLength": 2101,
+      "path": "BKL046-MARS-ZTF-XP-fotometria-appaiata-20261204/misura.py",
+      "sha256": "e3ca695769f26ec0a0fc5571611a52537a2c5497e34052d1b418dee2be02ecc9"
+    },
+    {
+      "byteLength": 9934,
+      "path": "BKL046-MARS-ZTF-XP-fotometria-appaiata-20261204/riscontro.json",
+      "sha256": "9cc226fbe4a857ca3d89ca1962edde7d0133ad9611cff46745893daddf4f41e2"
+    },
+    {
+      "byteLength": 19326,
+      "path": "BKL046-MARS-ZTF-Gaia-sagoma-DQ-20261204/riscontro.json",
+      "sha256": "c5ff29945eb67056a29ae69d74b3e7825070b0bfb32a47949f95b2f2fe331b2d"
+    },
+    {
+      "byteLength": 2432,
+      "path": "BKL046-MARS-ZTF-XISF-politica-DQ-20261204/politica.py",
+      "sha256": "0981a6e20bb59f64f21ef9f9868c083af9d732f701e78c1819696896452ae8f3"
+    },
+    {
+      "byteLength": 2073,
+      "path": "BKL046-MARS-ZTF-XISF-politica-DQ-20261204/riscontro.json",
+      "sha256": "4389b8face40f47b9900ef0a5895a5ab3eca22ecc10b6e9fb06d330fcf194b12"
+    },
+    {
+      "byteLength": 6890,
+      "path": "BKL046-MARS-ZTF-SCM-commit-permesso-20261204/broker_pipe.py",
+      "sha256": "9ce3e95c4f4afad76a25f1c57548aa383a3f7ff7f47e0b66c6f9735ced1635be"
+    },
+    {
+      "byteLength": 2657,
+      "path": "BKL046-MARS-ZTF-SCM-commit-permesso-20261204/workload.py",
+      "sha256": "7b4655935f151e6c3f67f0b4581deac321c4b3dfc3c568de5b1e81eda811d321"
+    },
+    {
+      "byteLength": 750,
+      "path": "BKL046-MARS-ZTF-SCM-commit-R4-replica-20261204/riscontro.json",
+      "sha256": "cbec68b0a92626c6dc54ac64ee986482e35bc905ddd799e4e8cfa86f962469a3"
+    },
+    {
+      "byteLength": 26024,
+      "path": "BKL046-MARS-ZTF-fascicolo-componenti-20261204/fascicolo.json",
+      "sha256": "db254a53e83793a0aac1f2840edf28439169be109cd59ad7403eeb3012fbdd03"
+    }
+  ],
+  "operationFamily": "BKL046_MARS_ZTF_ORION_M20_PAIR_SPFC_MGC",
+  "outstanding": [
+    "Recover retained R4 reservation with reviewed authority",
+    "Qualify SCM service token and complete exact production launcher",
+    "Approve native scientific acceptance limits and sign the exact final subject",
+    "Validate metadata serialization, Gaia/SPFC/MGC, endpoint evidence and ordinary release under R4"
+  ],
+  "predecessor": {
+    "byteLength": 8878,
+    "path": "BKL046-MARS-ZTF-soggetto-scientifico-20261204/soggetto.json",
+    "sha256": "4ed8b8d81306b071e700f0930575e7e0de1830f3b28c3963a3c4a3817c5a2994"
+  },
+  "schema": "BKL046_MARS_ZTF_SCIENCE_REVIEW_SUBJECT_V2",
+  "scientificClosures": 0,
+  "scope": "REVIEW_DRAFT_NO_PRODUCTION_LAUNCHER_OR_NATIVE_AUTHORITY",
+  "stageOrder": [
+    "QUALIFY_SEPARATE_UI_LAUNCHER",
+    "REVIEW_SCIENCE_SUBJECT",
+    "SPFC_BASELINE",
+    "ORION_POSITIVE",
+    "M20_NEGATIVE",
+    "RECONCILE_AND_REVIEW"
+  ],
+  "workingFits": [
+    {
+      "field": "Orion",
+      "fits": {
+        "byteLength": 37872000,
+        "path": "BKL046-MARS-ZTF-ingressi-supporto-stellare-20261204/Orion-pre-spfc-stellar-support-candidate.fits",
+        "sha256": "73ea70c80087f660f6e6dd6c5ba338b43d1be25bc29be5f0a48349c4665177e2"
+      },
+      "requiredXisfPolicy": {
+        "DSGDQAL": 2050,
+        "DSGDQPL": "fd007b140ab55a8f66b207d98be8c597bdb2f4942abb61c0f4d59f2da33c9a84",
+        "DSGDQSH": "2320b273d3f6dfaadccdfdf33ffdcabfed81103a3ac113e30443ca0164f36f21",
+        "DSGSCSH": "247f310e48272bad2d237c73579e5086eaa49f0df372a301ab6765393a5a40d8"
+      }
+    },
+    {
+      "field": "M20",
+      "fits": {
+        "byteLength": 37872000,
+        "path": "BKL046-MARS-ZTF-ingressi-supporto-stellare-20261204/M20-pre-spfc-stellar-support-candidate.fits",
+        "sha256": "5cf7a3e8aca79c738e49d74ad757ed25e344ffbf565b240b63553c8352e6153e"
+      },
+      "requiredXisfPolicy": {
+        "DSGDQAL": 2050,
+        "DSGDQPL": "fd007b140ab55a8f66b207d98be8c597bdb2f4942abb61c0f4d59f2da33c9a84",
+        "DSGDQSH": "6b6d4eb86e746543d13822e69c6bddb0688815dde748189aa263cc0ce9265753",
+        "DSGSCSH": "6c973edcb379e678d7812fcb60841ea1bb4db4f1af96840d95b7d60e85bc403f"
+      }
+    }
+  ]
+}

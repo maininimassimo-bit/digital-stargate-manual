@@ -1,0 +1,19 @@
+{
+  "schema": "BKL046_DECAM_NGC2207_MULTINIGHT_HDU_V1",
+  "metadataSha256": "fba44df57c0cac146658ca41edaec74810fcbd80711f0b1738b4c2d2b20c4642",
+  "hduParserSha256": "ff150e55365866c63fe3c3bccaa87616d07bdb442dfa30a8e8c8e5cfe0bb1b86",
+  "field": "NGC2207",
+  "programmes": [
+    "2021A-0275",
+    "2023A-237157"
+  ],
+  "nightsPerProgramme": 3,
+  "detectors": [
+    "N4",
+    "N12",
+    "S4",
+    "S12"
+  ],
+  "selection": "Take first three nights per programme in the frozen v441 ranking of time separation then pointing. Later WCS or catalogue failures are reported without replacement.",
+  "criterion": "Check exact metadata from each of four HDU products of each pair. Require all four detector shapes and SCI WCS keys. This result is metadata prior to reading any pixels."
+}

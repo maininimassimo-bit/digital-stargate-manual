@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL_SOURCE_TEXT_READ_NATIVE_CONTRACTS_PENDING",
+  "source": {
+    "relativePath": "src/scripts/BatchPreprocessing/BPP-OperationQueue.js",
+    "sha256": "8e4c9ef98a24b6362a50d280da7c8070d5c71c0e19b6be08ac1c7db090d1fbd6",
+    "lineCount": 585
+  },
+  "reviewedLines": [
+    1,
+    585
+  ],
+  "findings": [
+    "clear() resets environment andoperations only;run() separately resets interruption/status/timing/event state.",
+    "Missing event-script file returnsundefinedbefore uninstalling a previous installed script;read/compile failures instead uninstall it.",
+    "run() triggers pipeline-start event beforeloop,but checks interruption only afterexecuteTask;source indicates first operation can execute despite start-event interruption.",
+    "OperationBlock._perform catches exceptions andmarksFAILED;queue doesnotautomatically interrupt merely onFAILED.",
+    "addOperationBlock wrapper discards callback returnvalue;explicit status returns are effective forOperationBlock.run,not automatically propagated bythe convenience callback.",
+    "Step callback at run initialization is outside a cleanuptry/finally;exceptions mayleavequeueRUNNING.",
+    "SameOperationBlock instance can be addedmultiple times;__index__ overwritten andstatus reused.",
+    "Event script compiles without executing body,thenbody andmatchinghook run at each event;state resets perrun andengine.env clearedfinally."
+  ],
+  "limitations": [
+    "Source findings require discriminating native verification;not all claimed runtime outcomes established.",
+    "No calibration/image pipeline or scientific execution performed bythis read.",
+    "Dependencies/globalengine/event/callback/ElapsedTime contracts remain separate."
+  ],
+  "activatedInPortal": false
+}

@@ -1,0 +1,142 @@
+{
+  "BKL046": {
+    "a826CalibrationProvenance": {
+      "geometryTableInterpretationFieldsMatch": true,
+      "historicalGeometryDigestMatched": false,
+      "official2014GeometryCopiesWithSameDataBlocks": 3,
+      "scibasicHistoricalBlockDigestsMatched": [
+        "MASTER_BIAS",
+        "MASTER_FLAT",
+        "TRACE_TABLE",
+        "TWILIGHT_CUBE",
+        "WAVECAL_TABLE"
+      ],
+      "scientificEquivalenceVerified": false,
+      "scipostHistoricalBlockDigestsMatched": [
+        "LSF_PROFILE",
+        "STD_RESPONSE",
+        "STD_TELLURIC"
+      ],
+      "scipostHistoricalCubeHeaders": 5,
+      "skyHistoricalDigestMatched": false,
+      "skyLsfMatchesOfficialKit": true
+    },
+    "a826IdealLsfProjection": {
+      "candidateMinusScienceRangePercentagePoints": [
+        -6.183315073309631,
+        9.090304381807524
+      ],
+      "maxAbsoluteScienceReweightingPercentagePoints": 2.220446049250313e-14,
+      "medianCandidateMinusSciencePercentagePoints": 0.04432385705577524,
+      "scienceMedianFraction": 0.4626626412653505,
+      "slices": 1152
+    },
+    "a826Sky": {
+      "converged": true,
+      "historicalLsfIdentityProved": false,
+      "ifuCount": 24,
+      "posesWithVerifiedInputs": 4,
+      "productsVerified": 5,
+      "scientificEquivalenceVerified": false
+    },
+    "gaiaXpy": {
+      "formalCovarianceRank": 92,
+      "ngslRatios": 36,
+      "ngslRatiosAboveFormalScaleInAllTestedConvolutions": 19,
+      "ngslReferenceUncertaintyPropagated": false,
+      "numericalMethods": [
+        "eigvalsh",
+        "svd"
+      ],
+      "publicRatioReplayExact": true,
+      "samples": 343,
+      "strictHistoricalRankReplay": false,
+      "syntheticReplaysExact": 2,
+      "systematicCovariancePresent": false
+    },
+    "marsDecamControls": {
+      "actualMgcOutcomeVerified": false,
+      "orderedControlCount": 2,
+      "planSha256": "51a346d4322520a77f3a1b817d71077914f68610396d025af1c7590fc68a6b34"
+    },
+    "publicOriginalsV571": {
+      "manifestObjectRecords": 26,
+      "total": 32,
+      "verified": 20
+    },
+    "scientificClosure": false,
+    "demcelsSignedResidualTransfer": {
+      "30DoradusDistinctGaiaStars": 29,
+      "30DoradusSharedGaiaStars": 15,
+      "30DoradusTileHeldOutImprovement": {
+        "LMC_c45_T09": 0.7118781664481465,
+        "LMC_c47_T08": 0.3934892015025739
+      },
+      "n11DistinctGaiaStars": 5,
+      "n11PositiveTileMeasurements": 8,
+      "n11SingleTileChoices": 8,
+      "n11ChoicesImprovingHeldOutError": 0,
+      "commonPhysicalPsfVerified": false
+    },
+    "a826EffectiveFourPoseVerifier": {
+      "historicalParametersPerExposure": 25,
+      "syntheticFixtureVerified": true,
+      "realArchiveComparedInThisEvidence": false
+    }
+  },
+  "BKL051": {
+    "candidateStageStorageObservation": {
+      "drive": "O:",
+      "estimateSatisfied": false,
+      "estimatedMinimumBytes": 3415130112,
+      "nativeScratchIncluded": false,
+      "observedFreeBytes": 3395330048
+    },
+    "canonicalAdmission": false,
+    "controlledProductionQualification": "PENDING",
+    "expiredQtWitnessRetained": true,
+    "historicalFlatPairs": 8,
+    "maxSpatialDarkAssignmentWidthPpm": 144.9326586203956,
+    "offlineCandidateRegressionCasesPassed": 16,
+    "qtTechnicalSubject": "3a8e3c275a9f63f0fbcda3f1952e90a6b3ccdd52ff916818edb814b871970fd3",
+    "qtWitnessSession": 2
+  },
+  "establishedScientificClosuresByTheseRecords": 0,
+  "evidence": [
+    {
+      "path": "docs/dsg-conoscenza-bkl046-bkl051-v48-20261205/conoscenza.json",
+      "gitBlob": "edeec7e1402abdc636594a1f6ae034437ddda4b6",
+      "length": 5507,
+      "sha256": "caddcef37ab8975f18bf1294302d32519aabcacf892c296176ff5b6c23298fa0"
+    },
+    {
+      "path": "docs/project/bkl046-matrice-chiusura-riscontri-v19-20261205/matrice.json",
+      "gitBlob": "1688bf2221fac2bfa9964046cd01dd3b71ea5d77",
+      "length": 108585,
+      "sha256": "809eef502c9e6d99a67c38c0d71a1c0a08300bdac00b3efc9306afd5bd506cdf"
+    },
+    {
+      "path": "docs/project/bkl046-30dor-demcels-residui-gaia-flusso-20261205/riscontro.json",
+      "gitBlob": "24aa3126ff6dd0b765ea52e1e7ef0b91595beaff",
+      "length": 15670,
+      "sha256": "a82a27d7b9b76c61b0bd9d351aa722783532d3fdb2b4792ccd09846e8ff19574"
+    },
+    {
+      "path": "docs/project/bkl046-n11-demcels-residui-gaia-flusso-20261205/riscontro.json",
+      "gitBlob": "04af2c264a5dc2dada6515c9e9f69b5842cd8439",
+      "length": 4584,
+      "sha256": "0059f47fdfcebcdec63cf5df1227c5cece47a047759d5a498ffb833ed967133a"
+    },
+    {
+      "path": "docs/project/bkl046-a826-scipost-parametri-effettivi-20261205/collaudo-quattro-pose.json",
+      "gitBlob": "ae3625e8fe9e230036f07eeba7ac8a378e353d92",
+      "length": 428,
+      "sha256": "4a17f15927d44c6d86e438037ef499c54442a04a6b4809fcf62d46a1bf334e61"
+    }
+  ],
+  "inputHeadCommit": "c8c4c4e387e8ba5b532b822c1ed2faa34fc7f827",
+  "openAxes": 25,
+  "openFamilies": 7,
+  "openOwnerCriteria": 19,
+  "schema": "DSG_BKL046_BKL051_PUBLIC_KNOWLEDGE_V49"
+}

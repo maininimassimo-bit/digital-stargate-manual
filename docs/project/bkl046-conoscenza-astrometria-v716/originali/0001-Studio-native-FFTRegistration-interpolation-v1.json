@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-13",
+  "installedBuild": 1706,
+  "activatedInPortal": false,
+  "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+  "evidenceArchive": "Prove-FFTRegistration-detailed-v1.zip",
+  "verification": "Verifica-FFTRegistration-20261013-v1.json",
+  "status": "LIMITED_NATIVE_ARRAY_AND_IMAGE_CONTRACTS_VERIFIED",
+  "source": {
+    "relativePath": "src/scripts/FFTRegistration/FFTRegistrationEngine.js",
+    "sha256": "60d0f347205e3cceab6b04addb4ff1ab06cb0a473649e409259d55488ce74d49",
+    "lineCount": 780
+  },
+  "runs": [
+    "pi-fft-contracts-20261013",
+    "pi-fft-wrapper-config-v2-20261013"
+  ],
+  "findings": [
+    "21 finite bilinear cases checked against independent four-corner arithmetic including boundaries, partial rows, constants, ramp and signed impulse.",
+    "Seven Lanczos and cubic weight phases satisfy zeroth/first moments within 2.220446049250313e-16. This does not establish image moment conservation after clamping/boundaries.",
+    "Negative constants are preserved in the recorded cases; do not carry forward the untested suspicion that every negative constant is erased.",
+    "Mixed-sign impulse fixture has minimum +0.098997429 with Lanczos, -0.179870605 with cubic and -0.109375 with bilinear before wrapper clamp. General linearity/negative-structure preservation is not established for clamped Lanczos.",
+    "Coverage supplied as [7,7,7,7] becomes [1,7,1,7] with two excluded pixels. Fresh coverage becomes [1,0,1,0]. The standard wrapper allocates fresh coverage.",
+    "All-zero homography produces four NaNs counted as four covered samples in bilinear resampling. Finite numerator divided by zero instead maps outside and is excluded.",
+    "Float64 RGBA identity wrapper returns three Float32 channels exactly equal to independent Float32 rounding; input pixels and measured selection state remain unchanged.",
+    "Wrapper clamps signed impulse output to source range [-0.5,0.125] in all three kernels; it does not restore negative structure lost by Lanczos."
+  ],
+  "limits": [
+    "Small deterministic fixtures only; no flux/PSF/noise covariance validation over astronomical scenes.",
+    "Initial wrapper test used nonexistent selectChannel method; failure preserved, corrected use of selectedChannel verified in new run."
+  ]
+}

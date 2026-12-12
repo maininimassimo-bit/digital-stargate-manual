@@ -1,0 +1,1078 @@
+{
+  "schema": "BKL046_SMP31_EMPIRICAL_STELLAR_PSF_CROSS_CONVOLUTION_V1",
+  "nocturnalControlSha256": "057320c3fdb55903f6e0423b60be37825110a064da7471e59446772ad78056f4",
+  "pixelStepArcsec": 0.26,
+  "apertureArcsec": 2.5,
+  "sharedProxy": "c4d_190108_080340",
+  "reciprocalConvolutionWithoutDeconvolution": true,
+  "heldStarsExcludedFromAllKernelFits": true,
+  "usesGaussianCentroidsForBothModels": true,
+  "usedNebularFluxToFitPSF": false,
+  "exactSecondMomentEqualityAfterDiscreteSamplingClaimed": false,
+  "independentLongProxyReplicates": 0,
+  "scientificClosure": false,
+  "kernelAudit": {
+    "c4d_190108_080340": {
+      "trainingStars": 13,
+      "centerEastNorthArcsec": [
+        0.04923716479116193,
+        -0.001140799585727726
+      ],
+      "covarianceSkyArcsec2": [
+        [
+          0.6941740905394652,
+          0.010732270847887599
+        ],
+        [
+          0.010732270847887604,
+          0.6240014708148751
+        ]
+      ]
+    },
+    "c4d_190108_045542": {
+      "trainingStars": 11,
+      "centerEastNorthArcsec": [
+        0.014404177591767462,
+        0.0036710559376121107
+      ],
+      "covarianceSkyArcsec2": [
+        [
+          0.5642913825707848,
+          0.01272749207686118
+        ],
+        [
+          0.012727492076861177,
+          0.6280235507446731
+        ]
+      ]
+    },
+    "c4d_190108_045847": {
+      "trainingStars": 8,
+      "centerEastNorthArcsec": [
+        0.021942723741730674,
+        0.013525152651265122
+      ],
+      "covarianceSkyArcsec2": [
+        [
+          0.7061911798520795,
+          0.004290672707945518
+        ],
+        [
+          0.004290672707945521,
+          0.6257237116357067
+        ]
+      ]
+    },
+    "c4d_190109_050035": {
+      "trainingStars": 15,
+      "centerEastNorthArcsec": [
+        0.011511501521409612,
+        0.01314478808168219
+      ],
+      "covarianceSkyArcsec2": [
+        [
+          0.3085301665141096,
+          0.018390559609051945
+        ],
+        [
+          0.018390559609051945,
+          0.27480482030390363
+        ]
+      ]
+    },
+    "c4d_190109_050240": {
+      "trainingStars": 10,
+      "centerEastNorthArcsec": [
+        0.011624389560065456,
+        -0.004202156889115015
+      ],
+      "covarianceSkyArcsec2": [
+        [
+          0.3038713101410123,
+          0.013546837778402173
+        ],
+        [
+          0.013546837778402173,
+          0.3012426603244307
+        ]
+      ]
+    },
+    "c4d_200217_045222": {
+      "trainingStars": 11,
+      "centerEastNorthArcsec": [
+        0.002876062991188453,
+        -0.005829220433590802
+      ],
+      "covarianceSkyArcsec2": [
+        [
+          0.45680927287572665,
+          0.033125791866790356
+        ],
+        [
+          0.03312579186679035,
+          0.45228596997828285
+        ]
+      ]
+    },
+    "c4d_200217_045523": {
+      "trainingStars": 3,
+      "centerEastNorthArcsec": [
+        0.030792479996853472,
+        -0.0016096190079832918
+      ],
+      "covarianceSkyArcsec2": [
+        [
+          0.7253040288368341,
+          0.013267352301290895
+        ],
+        [
+          0.013267352301290891,
+          0.5941063556646914
+        ]
+      ]
+    }
+  },
+  "excludedStars": {
+    "c4d_190108_080340": {
+      "4661430746280307200": "Fitted centroid differs from Gaia by more than 2.5 pixels"
+    },
+    "c4d_190108_045542": {
+      "4661418544263820800": "Peak SNR below 20",
+      "4661430162189105152": "Peak SNR below 20",
+      "4661430261007793536": "Peak SNR below 20",
+      "4661430746280307200": "Peak SNR below 20"
+    },
+    "c4d_190108_045847": {
+      "4661418990939543040": "Peak SNR below 20",
+      "4661419025299290496": "Peak SNR below 20",
+      "4661419094018785664": "Outside image with fit and sky support",
+      "4661430162189105152": "Peak SNR below 20",
+      "4661430230908472192": "Outside image with fit and sky support",
+      "4661430261007793536": "Peak SNR below 20",
+      "4661430540146101504": "Outside image with fit and sky support",
+      "4661430707610350080": "Outside image with fit and sky support",
+      "4661430746280307200": "Outside image with fit and sky support",
+      "4661430776329828864": "Outside image with fit and sky support",
+      "4661430810689578368": "Outside image with fit and sky support",
+      "4661430845049310720": "Outside image with fit and sky support",
+      "4661430845049318528": "Outside image with fit and sky support",
+      "4661430883743494272": "Outside image with fit and sky support"
+    },
+    "c4d_190109_050035": {},
+    "c4d_190109_050240": {
+      "4661419025299290496": "Outside image with fit and sky support",
+      "4661419025299291264": "Outside image with fit and sky support",
+      "4661419094018785664": "Outside image with fit and sky support",
+      "4661430707610350080": "Outside image with fit and sky support",
+      "4661430746280307200": "Outside image with fit and sky support",
+      "4661430776329828864": "Outside image with fit and sky support",
+      "4661430810689578368": "Outside image with fit and sky support",
+      "4661430845049310720": "Outside image with fit and sky support",
+      "4661430845049318528": "Outside image with fit and sky support",
+      "4661430883743494272": "Outside image with fit and sky support"
+    },
+    "c4d_200217_045222": {
+      "4661418544263820800": "Peak SNR below 20",
+      "4661418990939543040": "Peak SNR below 20",
+      "4661419025299290496": "Peak SNR below 20",
+      "4661430162189105152": "Peak SNR below 20",
+      "4661430261007793536": "Peak SNR below 20",
+      "4661430810689578368": "Peak SNR below 20"
+    },
+    "c4d_200217_045523": {
+      "4661418509903181440": "Peak SNR below 20",
+      "4661418544263820800": "Peak SNR below 20",
+      "4661418990939543040": "Peak SNR below 20",
+      "4661418990939545600": "Peak SNR below 20",
+      "4661419025299290496": "Peak SNR below 20",
+      "4661419025299291264": "Peak SNR below 20",
+      "4661419094018785664": "Outside image with fit and sky support",
+      "4661430162189035008": "Peak SNR below 20",
+      "4661430162189105152": "Peak SNR below 20",
+      "4661430230908472192": "Peak SNR below 20",
+      "4661430261007793536": "Peak SNR below 20",
+      "4661430265268250368": "Peak SNR below 20",
+      "4661430299603763712": "Peak SNR below 20",
+      "4661430364012944640": "Peak SNR below 20",
+      "4661430540146101504": "Outside image with fit and sky support",
+      "4661430677585092480": "Peak SNR below 20",
+      "4661430707610350080": "Outside image with fit and sky support",
+      "4661430746280307200": "Outside image with fit and sky support",
+      "4661430776329828864": "Outside image with fit and sky support",
+      "4661430810689578368": "Outside image with fit and sky support",
+      "4661430845049310720": "Outside image with fit and sky support",
+      "4661430845049318528": "Outside image with fit and sky support",
+      "4661430883743494272": "Outside image with fit and sky support"
+    }
+  },
+  "summary": {
+    "heldStars": {
+      "scaledRmsOverReference": {
+        "comparisons": 60,
+        "empiricalImproves": 42,
+        "empiricalMedian": 0.03214436967640195,
+        "gaussianMedian": 0.05231395653970275,
+        "medianPairedChange": -0.020066990899662844
+      },
+      "shapeOnlyRmsOverReference": {
+        "comparisons": 60,
+        "empiricalImproves": 47,
+        "empiricalMedian": 0.02249759572811753,
+        "gaussianMedian": 0.04230090520689764,
+        "medianPairedChange": -0.022785114554824362
+      }
+    },
+    "nebula": {
+      "scaledRmsOverReference": {
+        "comparisons": 6,
+        "empiricalImproves": 4,
+        "empiricalMedian": 0.02951491647972919,
+        "gaussianMedian": 0.046548709951878514,
+        "medianPairedChange": -0.014871232913664902
+      },
+      "shapeOnlyRmsOverReference": {
+        "comparisons": 6,
+        "empiricalImproves": 6,
+        "empiricalMedian": 0.013777849677363207,
+        "gaussianMedian": 0.03080894955350314,
+        "medianPairedChange": -0.023065513346052988
+      }
+    }
+  },
+  "cases": [
+    {
+      "short": "c4d_190108_045542",
+      "heldStars": {
+        "4661418479875375360": {
+          "empirical": {
+            "scaledRmsOverReference": 0.04573559132463409,
+            "shapeOnlyRmsOverReference": 0.004761004899649472,
+            "signedFluxDifferenceOverReference": 0.04441773164911256
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.04577954592201772,
+            "shapeOnlyRmsOverReference": 0.020103398173332336,
+            "signedFluxDifferenceOverReference": 0.04618894891284642
+          }
+        },
+        "4661418990939543040": {
+          "empirical": {
+            "scaledRmsOverReference": 0.03967556236197814,
+            "shapeOnlyRmsOverReference": 0.022371799457045618,
+            "signedFluxDifferenceOverReference": -0.03572592091160687
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.04490393613549443,
+            "shapeOnlyRmsOverReference": 0.026696465204631963,
+            "signedFluxDifferenceOverReference": -0.03396526705723457
+          }
+        },
+        "4661419025299290496": {
+          "empirical": {
+            "scaledRmsOverReference": 0.04059657719043243,
+            "shapeOnlyRmsOverReference": 0.04051910477953092,
+            "signedFluxDifferenceOverReference": 0.0002868825350086368
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.04766356378128122,
+            "shapeOnlyRmsOverReference": 0.0474887610722546,
+            "signedFluxDifferenceOverReference": 0.0016137296542291235
+          }
+        },
+        "4661419094018785664": {
+          "empirical": {
+            "scaledRmsOverReference": 0.041866752229368656,
+            "shapeOnlyRmsOverReference": 0.034545656179355046,
+            "signedFluxDifferenceOverReference": 0.027681145980568367
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.04069724624003589,
+            "shapeOnlyRmsOverReference": 0.036103322953815145,
+            "signedFluxDifferenceOverReference": 0.02893765737082199
+          }
+        },
+        "4661430127829301248": {
+          "empirical": {
+            "scaledRmsOverReference": 0.04439123941081518,
+            "shapeOnlyRmsOverReference": 0.009199457830027844,
+            "signedFluxDifferenceOverReference": 0.04319742920061298
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.0440566592855913,
+            "shapeOnlyRmsOverReference": 0.020370947926507885,
+            "signedFluxDifferenceOverReference": 0.04489188231838703
+          }
+        },
+        "4661430162189022336": {
+          "empirical": {
+            "scaledRmsOverReference": 0.04988789931891226,
+            "shapeOnlyRmsOverReference": 0.02713884171811291,
+            "signedFluxDifferenceOverReference": 0.03056208821967532
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.04335636422771603,
+            "shapeOnlyRmsOverReference": 0.02101236669425279,
+            "signedFluxDifferenceOverReference": 0.03258775036838624
+          }
+        },
+        "4661430265268250368": {
+          "empirical": {
+            "scaledRmsOverReference": 0.03297780295386159,
+            "shapeOnlyRmsOverReference": 0.03889780285565094,
+            "signedFluxDifferenceOverReference": -0.014466396772426338
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.028689483457865348,
+            "shapeOnlyRmsOverReference": 0.03158834421970173,
+            "signedFluxDifferenceOverReference": -0.012092693932630794
+          }
+        },
+        "4661430333987691392": {
+          "empirical": {
+            "scaledRmsOverReference": 0.04108447759573773,
+            "shapeOnlyRmsOverReference": 0.01885174896268333,
+            "signedFluxDifferenceOverReference": 0.030531744492310997
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.039356612443781504,
+            "shapeOnlyRmsOverReference": 0.02289914967278296,
+            "signedFluxDifferenceOverReference": 0.03257646878446807
+          }
+        },
+        "4661430364012944640": {
+          "empirical": {
+            "scaledRmsOverReference": 0.05959152434368552,
+            "shapeOnlyRmsOverReference": 0.034425756885909264,
+            "signedFluxDifferenceOverReference": 0.032726397941107876
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.0569871105797581,
+            "shapeOnlyRmsOverReference": 0.03510316858598384,
+            "signedFluxDifferenceOverReference": 0.03491989533025475
+          }
+        },
+        "4661430540146101504": {
+          "empirical": {
+            "scaledRmsOverReference": 0.02999770216073745,
+            "shapeOnlyRmsOverReference": 0.008521097706747142,
+            "signedFluxDifferenceOverReference": 0.0304769155402429
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.032659176596210183,
+            "shapeOnlyRmsOverReference": 0.02204232765139431,
+            "signedFluxDifferenceOverReference": 0.032185817988777954
+          }
+        },
+        "4661430707610350080": {
+          "empirical": {
+            "scaledRmsOverReference": 0.042900589508858486,
+            "shapeOnlyRmsOverReference": 0.01712773055587824,
+            "signedFluxDifferenceOverReference": 0.03463135426117048
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.03997404537844158,
+            "shapeOnlyRmsOverReference": 0.019864102090823038,
+            "signedFluxDifferenceOverReference": 0.036956356949112035
+          }
+        },
+        "4661430776329828864": {
+          "empirical": {
+            "scaledRmsOverReference": 0.06348052301657076,
+            "shapeOnlyRmsOverReference": 0.01820285320331741,
+            "signedFluxDifferenceOverReference": 0.06279893902299882
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.06107025926499168,
+            "shapeOnlyRmsOverReference": 0.024025265266105055,
+            "signedFluxDifferenceOverReference": 0.06469446818215085
+          }
+        },
+        "4661430845049310720": {
+          "empirical": {
+            "scaledRmsOverReference": 0.05260617167818066,
+            "shapeOnlyRmsOverReference": 0.025104916989767183,
+            "signedFluxDifferenceOverReference": 0.0453106846937652
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.05616186747889052,
+            "shapeOnlyRmsOverReference": 0.036437033177394315,
+            "signedFluxDifferenceOverReference": 0.04590998298716786
+          }
+        }
+      },
+      "heldComparisonExclusions": {
+        "4661430677585092480": "Insufficient common convolution support"
+      },
+      "nebula": {
+        "empirical": {
+          "scaledRmsOverReference": 0.0410923558222332,
+          "shapeOnlyRmsOverReference": 0.006375840181872965,
+          "signedFluxDifferenceOverReference": 0.0432687901466271
+        },
+        "gaussian": {
+          "scaledRmsOverReference": 0.04399809080569801,
+          "shapeOnlyRmsOverReference": 0.024874115688872277,
+          "signedFluxDifferenceOverReference": 0.04458299443615865
+        }
+      }
+    },
+    {
+      "short": "c4d_190108_045847",
+      "heldStars": {
+        "4661418479875375360": {
+          "empirical": {
+            "scaledRmsOverReference": 0.025244499826284215,
+            "shapeOnlyRmsOverReference": 0.012924991472333967,
+            "signedFluxDifferenceOverReference": 0.02633709981397292
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.027154226900826608,
+            "shapeOnlyRmsOverReference": 0.02169410881021003,
+            "signedFluxDifferenceOverReference": 0.027272653471773323
+          }
+        },
+        "4661418544263820800": {
+          "empirical": {
+            "scaledRmsOverReference": 0.03670345129055013,
+            "shapeOnlyRmsOverReference": 0.03911823050337804,
+            "signedFluxDifferenceOverReference": -0.012270574797719314
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.03626714721972709,
+            "shapeOnlyRmsOverReference": 0.036783911899589634,
+            "signedFluxDifferenceOverReference": -0.010596769915495075
+          }
+        },
+        "4661430127829301248": {
+          "empirical": {
+            "scaledRmsOverReference": 0.03696087298900389,
+            "shapeOnlyRmsOverReference": 0.014381903130575038,
+            "signedFluxDifferenceOverReference": 0.036958457140082945
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.03544256491853852,
+            "shapeOnlyRmsOverReference": 0.02003369516236314,
+            "signedFluxDifferenceOverReference": 0.03817905154617485
+          }
+        },
+        "4661430162189022336": {
+          "empirical": {
+            "scaledRmsOverReference": 0.036442383842903894,
+            "shapeOnlyRmsOverReference": 0.02104246705476793,
+            "signedFluxDifferenceOverReference": 0.023067268141352404
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.03018743791714288,
+            "shapeOnlyRmsOverReference": 0.01604824999765243,
+            "signedFluxDifferenceOverReference": 0.02439741715095245
+          }
+        },
+        "4661430265268250368": {
+          "empirical": {
+            "scaledRmsOverReference": 0.022018625029198064,
+            "shapeOnlyRmsOverReference": 0.025296867199936783,
+            "signedFluxDifferenceOverReference": -0.010733425037286914
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.018522680427961066,
+            "shapeOnlyRmsOverReference": 0.019032426743171186,
+            "signedFluxDifferenceOverReference": -0.00975987781593779
+          }
+        },
+        "4661430333987691392": {
+          "empirical": {
+            "scaledRmsOverReference": 0.04677786097499056,
+            "shapeOnlyRmsOverReference": 0.02291851311250882,
+            "signedFluxDifferenceOverReference": 0.03751559333137133
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.04233973969124986,
+            "shapeOnlyRmsOverReference": 0.022644388148099985,
+            "signedFluxDifferenceOverReference": 0.03871067814508011
+          }
+        },
+        "4661430364012944640": {
+          "empirical": {
+            "scaledRmsOverReference": 0.028772116957943,
+            "shapeOnlyRmsOverReference": 0.031477634713954525,
+            "signedFluxDifferenceOverReference": -0.022532545472287224
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.02653945846085102,
+            "shapeOnlyRmsOverReference": 0.024267082760315348,
+            "signedFluxDifferenceOverReference": -0.02166138760834191
+          }
+        }
+      },
+      "heldComparisonExclusions": {
+        "4661430677585092480": "Insufficient common convolution support"
+      },
+      "nebula": {
+        "empirical": {
+          "scaledRmsOverReference": 0.04256041969713409,
+          "shapeOnlyRmsOverReference": 0.01064074411740961,
+          "signedFluxDifferenceOverReference": 0.0423044337204459
+        },
+        "gaussian": {
+          "scaledRmsOverReference": 0.040799889838418806,
+          "shapeOnlyRmsOverReference": 0.01806463505202665,
+          "signedFluxDifferenceOverReference": 0.04335216757406868
+        }
+      }
+    },
+    {
+      "short": "c4d_190109_050035",
+      "heldStars": {
+        "4661418479875375360": {
+          "empirical": {
+            "scaledRmsOverReference": 0.010558886833578689,
+            "shapeOnlyRmsOverReference": 0.012614261654299148,
+            "signedFluxDifferenceOverReference": -0.005598041227716788
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.05298790551430415,
+            "shapeOnlyRmsOverReference": 0.05310015393182777,
+            "signedFluxDifferenceOverReference": 0.00042440702617851933
+          }
+        },
+        "4661418544263820800": {
+          "empirical": {
+            "scaledRmsOverReference": 0.0262630801667613,
+            "shapeOnlyRmsOverReference": 0.02829662335147094,
+            "signedFluxDifferenceOverReference": -0.012381193624693587
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.05758630342066431,
+            "shapeOnlyRmsOverReference": 0.0560953724022499,
+            "signedFluxDifferenceOverReference": -0.00620034012984505
+          }
+        },
+        "4661418990939543040": {
+          "empirical": {
+            "scaledRmsOverReference": 0.04803817172316332,
+            "shapeOnlyRmsOverReference": 0.022623391999189443,
+            "signedFluxDifferenceOverReference": -0.0399183112557
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.07910871404369127,
+            "shapeOnlyRmsOverReference": 0.060683666298962706,
+            "signedFluxDifferenceOverReference": -0.03491498440469487
+          }
+        },
+        "4661419025299290496": {
+          "empirical": {
+            "scaledRmsOverReference": 0.02730894190264493,
+            "shapeOnlyRmsOverReference": 0.023139779957648123,
+            "signedFluxDifferenceOverReference": -0.01822359407080243
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.06425992425865895,
+            "shapeOnlyRmsOverReference": 0.059394865105771626,
+            "signedFluxDifferenceOverReference": -0.012678255051099208
+          }
+        },
+        "4661419094018785664": {
+          "empirical": {
+            "scaledRmsOverReference": 0.0323767042846815,
+            "shapeOnlyRmsOverReference": 0.03447409026821745,
+            "signedFluxDifferenceOverReference": -0.026334174922392095
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.06519332956236029,
+            "shapeOnlyRmsOverReference": 0.06029071363576735,
+            "signedFluxDifferenceOverReference": -0.02075195004823427
+          }
+        },
+        "4661430127829301248": {
+          "empirical": {
+            "scaledRmsOverReference": 0.013807576188627416,
+            "shapeOnlyRmsOverReference": 0.01122741918441297,
+            "signedFluxDifferenceOverReference": -0.015843001077842866
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.06006176203870695,
+            "shapeOnlyRmsOverReference": 0.05679312333268933,
+            "signedFluxDifferenceOverReference": -0.009667326537227128
+          }
+        },
+        "4661430162189022336": {
+          "empirical": {
+            "scaledRmsOverReference": 0.019963687650208645,
+            "shapeOnlyRmsOverReference": 0.018653840404208286,
+            "signedFluxDifferenceOverReference": 0.006413652165275563
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.06071235765892507,
+            "shapeOnlyRmsOverReference": 0.06341500675519872,
+            "signedFluxDifferenceOverReference": 0.012303434267962432
+          }
+        },
+        "4661430265268250368": {
+          "empirical": {
+            "scaledRmsOverReference": 0.032442750687030716,
+            "shapeOnlyRmsOverReference": 0.029720974253625854,
+            "signedFluxDifferenceOverReference": -0.02751409334904542
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.07003612007441032,
+            "shapeOnlyRmsOverReference": 0.06318715371941686,
+            "signedFluxDifferenceOverReference": -0.02110520190148346
+          }
+        },
+        "4661430333987691392": {
+          "empirical": {
+            "scaledRmsOverReference": 0.02317283538680326,
+            "shapeOnlyRmsOverReference": 0.023194260386333154,
+            "signedFluxDifferenceOverReference": 0.005323142275233117
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.05713977234392245,
+            "shapeOnlyRmsOverReference": 0.06058708735983672,
+            "signedFluxDifferenceOverReference": 0.011487749517419044
+          }
+        },
+        "4661430364012944640": {
+          "empirical": {
+            "scaledRmsOverReference": 0.02415781312724017,
+            "shapeOnlyRmsOverReference": 0.017394539360459295,
+            "signedFluxDifferenceOverReference": 0.013281637585083494
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.05152416770708247,
+            "shapeOnlyRmsOverReference": 0.0548907194506094,
+            "signedFluxDifferenceOverReference": 0.02011820916068996
+          }
+        },
+        "4661430540146101504": {
+          "empirical": {
+            "scaledRmsOverReference": 0.01830082387867033,
+            "shapeOnlyRmsOverReference": 0.02129750533537013,
+            "signedFluxDifferenceOverReference": -0.007912808791179948
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.04921974876668066,
+            "shapeOnlyRmsOverReference": 0.048854154052400844,
+            "signedFluxDifferenceOverReference": -0.0014891964186681816
+          }
+        },
+        "4661430677585092480": {
+          "empirical": {
+            "scaledRmsOverReference": 0.15686450199525526,
+            "shapeOnlyRmsOverReference": 0.1425614141253396,
+            "signedFluxDifferenceOverReference": 0.25283088836514334
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.17525795883156053,
+            "shapeOnlyRmsOverReference": 0.17705385687045885,
+            "signedFluxDifferenceOverReference": 0.25910648702279016
+          }
+        },
+        "4661430707610350080": {
+          "empirical": {
+            "scaledRmsOverReference": 0.025342915122932255,
+            "shapeOnlyRmsOverReference": 0.012649797777173552,
+            "signedFluxDifferenceOverReference": 0.022191022292832985
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.05811318575810205,
+            "shapeOnlyRmsOverReference": 0.06154709689200513,
+            "signedFluxDifferenceOverReference": 0.028663888449112163
+          }
+        },
+        "4661430776329828864": {
+          "empirical": {
+            "scaledRmsOverReference": 0.01929579211046264,
+            "shapeOnlyRmsOverReference": 0.013729353100503168,
+            "signedFluxDifferenceOverReference": -0.010130508917715386
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.0669285011181109,
+            "shapeOnlyRmsOverReference": 0.06530383357295953,
+            "signedFluxDifferenceOverReference": -0.00410869593620411
+          }
+        },
+        "4661430845049310720": {
+          "empirical": {
+            "scaledRmsOverReference": 0.039254093287287434,
+            "shapeOnlyRmsOverReference": 0.05043490574724246,
+            "signedFluxDifferenceOverReference": 0.04781107893536207
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.08032445837019231,
+            "shapeOnlyRmsOverReference": 0.09472721406734641,
+            "signedFluxDifferenceOverReference": 0.05336652379947293
+          }
+        }
+      },
+      "heldComparisonExclusions": {},
+      "nebula": {
+        "empirical": {
+          "scaledRmsOverReference": 0.014325617640242363,
+          "shapeOnlyRmsOverReference": 0.01698800381526503,
+          "signedFluxDifferenceOverReference": -0.005106557168678139
+        },
+        "gaussian": {
+          "scaledRmsOverReference": 0.04909932909805901,
+          "shapeOnlyRmsOverReference": 0.04915622635905922,
+          "signedFluxDifferenceOverReference": 0.0002529369821671068
+        }
+      }
+    },
+    {
+      "short": "c4d_190109_050240",
+      "heldStars": {
+        "4661418479875375360": {
+          "empirical": {
+            "scaledRmsOverReference": 0.013818563906251477,
+            "shapeOnlyRmsOverReference": 0.006320598960365021,
+            "signedFluxDifferenceOverReference": -0.014807395304804238
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.05712059320568428,
+            "shapeOnlyRmsOverReference": 0.053643392174646184,
+            "signedFluxDifferenceOverReference": -0.009130097174075757
+          }
+        },
+        "4661418544263820800": {
+          "empirical": {
+            "scaledRmsOverReference": 0.027603314873787057,
+            "shapeOnlyRmsOverReference": 0.03104652364184529,
+            "signedFluxDifferenceOverReference": -0.007653863480080014
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.050849828259223,
+            "shapeOnlyRmsOverReference": 0.0506583584780762,
+            "signedFluxDifferenceOverReference": -0.0020849253302341886
+          }
+        },
+        "4661418990939543040": {
+          "empirical": {
+            "scaledRmsOverReference": 0.026818973578519336,
+            "shapeOnlyRmsOverReference": 0.03157419960065505,
+            "signedFluxDifferenceOverReference": 0.020099488500043394
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.06465241561595081,
+            "shapeOnlyRmsOverReference": 0.07160675921055447,
+            "signedFluxDifferenceOverReference": 0.02543878318749826
+          }
+        },
+        "4661430127829301248": {
+          "empirical": {
+            "scaledRmsOverReference": 0.019742703599204672,
+            "shapeOnlyRmsOverReference": 0.012879198865486665,
+            "signedFluxDifferenceOverReference": -0.022833982192859148
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.05950475091979728,
+            "shapeOnlyRmsOverReference": 0.05296788940575443,
+            "signedFluxDifferenceOverReference": -0.016743822363646577
+          }
+        },
+        "4661430162189022336": {
+          "empirical": {
+            "scaledRmsOverReference": 0.02172836908483417,
+            "shapeOnlyRmsOverReference": 0.022056066951701807,
+            "signedFluxDifferenceOverReference": 0.018199846917277496
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.06388440749753761,
+            "shapeOnlyRmsOverReference": 0.06940799256498424,
+            "signedFluxDifferenceOverReference": 0.024008624272846557
+          }
+        },
+        "4661430265268250368": {
+          "empirical": {
+            "scaledRmsOverReference": 0.02847409119793411,
+            "shapeOnlyRmsOverReference": 0.03142533260700849,
+            "signedFluxDifferenceOverReference": -0.028958412649571108
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.06203026280238764,
+            "shapeOnlyRmsOverReference": 0.056090677534284615,
+            "signedFluxDifferenceOverReference": -0.022917790799384163
+          }
+        },
+        "4661430333987691392": {
+          "empirical": {
+            "scaledRmsOverReference": 0.025656855600309666,
+            "shapeOnlyRmsOverReference": 0.021159745781067326,
+            "signedFluxDifferenceOverReference": 0.01493135248139743
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.05124997214575233,
+            "shapeOnlyRmsOverReference": 0.05548471056732331,
+            "signedFluxDifferenceOverReference": 0.02127955325743347
+          }
+        },
+        "4661430364012944640": {
+          "empirical": {
+            "scaledRmsOverReference": 0.025873227669972576,
+            "shapeOnlyRmsOverReference": 0.020169901933494418,
+            "signedFluxDifferenceOverReference": -0.024294085535326748
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.060592097944643264,
+            "shapeOnlyRmsOverReference": 0.053306334690373935,
+            "signedFluxDifferenceOverReference": -0.018419930488147496
+          }
+        },
+        "4661430540146101504": {
+          "empirical": {
+            "scaledRmsOverReference": 0.012650899263230193,
+            "shapeOnlyRmsOverReference": 0.009639370321032398,
+            "signedFluxDifferenceOverReference": -0.014271639571522887
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.05597694231755702,
+            "shapeOnlyRmsOverReference": 0.053044575356021195,
+            "signedFluxDifferenceOverReference": -0.008288183545267946
+          }
+        },
+        "4661430677585092480": {
+          "empirical": {
+            "scaledRmsOverReference": 0.09215861668792588,
+            "shapeOnlyRmsOverReference": 0.09868435452749941,
+            "signedFluxDifferenceOverReference": 0.14670882712486466
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.11923989364078226,
+            "shapeOnlyRmsOverReference": 0.13876001240315314,
+            "signedFluxDifferenceOverReference": 0.15391633800564208
+          }
+        }
+      },
+      "heldComparisonExclusions": {},
+      "nebula": {
+        "empirical": {
+          "scaledRmsOverReference": 0.017937477137225172,
+          "shapeOnlyRmsOverReference": 0.016914955237316804,
+          "signedFluxDifferenceOverReference": -0.020099945457222046
+        },
+        "gaussian": {
+          "scaledRmsOverReference": 0.05445499182224187,
+          "shapeOnlyRmsOverReference": 0.04917147074544675,
+          "signedFluxDifferenceOverReference": -0.014931714280926989
+        }
+      }
+    },
+    {
+      "short": "c4d_200217_045222",
+      "heldStars": {
+        "4661418479875375360": {
+          "empirical": {
+            "scaledRmsOverReference": 0.02586376350317186,
+            "shapeOnlyRmsOverReference": 0.008166912258441694,
+            "signedFluxDifferenceOverReference": -0.02343289527241066
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.051959758511108005,
+            "shapeOnlyRmsOverReference": 0.04260463850993664,
+            "signedFluxDifferenceOverReference": -0.019637465136526422
+          }
+        },
+        "4661419094018785664": {
+          "empirical": {
+            "scaledRmsOverReference": 0.047335510496782134,
+            "shapeOnlyRmsOverReference": 0.02643586959385656,
+            "signedFluxDifferenceOverReference": -0.040474748599308996
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.06168202710259587,
+            "shapeOnlyRmsOverReference": 0.04119454990498933,
+            "signedFluxDifferenceOverReference": -0.03689392637784983
+          }
+        },
+        "4661430127829301248": {
+          "empirical": {
+            "scaledRmsOverReference": 0.011802562127417619,
+            "shapeOnlyRmsOverReference": 0.011041880190522869,
+            "signedFluxDifferenceOverReference": 0.001356759099893079
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.0347997165463769,
+            "shapeOnlyRmsOverReference": 0.03566118064121163,
+            "signedFluxDifferenceOverReference": 0.005677442316392334
+          }
+        },
+        "4661430162189022336": {
+          "empirical": {
+            "scaledRmsOverReference": 0.017804648657727868,
+            "shapeOnlyRmsOverReference": 0.013551795939121682,
+            "signedFluxDifferenceOverReference": 0.010831553705475061
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.04037370132068433,
+            "shapeOnlyRmsOverReference": 0.04199717190385863,
+            "signedFluxDifferenceOverReference": 0.01493169935966554
+          }
+        },
+        "4661430265268250368": {
+          "empirical": {
+            "scaledRmsOverReference": 0.031912035068122395,
+            "shapeOnlyRmsOverReference": 0.03915759117990512,
+            "signedFluxDifferenceOverReference": -0.028931705923536888
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.04050836884998041,
+            "shapeOnlyRmsOverReference": 0.037450999309847355,
+            "signedFluxDifferenceOverReference": -0.024797343164273955
+          }
+        },
+        "4661430333987691392": {
+          "empirical": {
+            "scaledRmsOverReference": 0.02050103424707292,
+            "shapeOnlyRmsOverReference": 0.02007514474414009,
+            "signedFluxDifferenceOverReference": 0.011623739981160286
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.041542252286092644,
+            "shapeOnlyRmsOverReference": 0.04524699315107844,
+            "signedFluxDifferenceOverReference": 0.015736247400719217
+          }
+        },
+        "4661430364012944640": {
+          "empirical": {
+            "scaledRmsOverReference": 0.04964369465203203,
+            "shapeOnlyRmsOverReference": 0.03697297459536627,
+            "signedFluxDifferenceOverReference": -0.05786941757737685
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.05982815337487047,
+            "shapeOnlyRmsOverReference": 0.03367287057987422,
+            "signedFluxDifferenceOverReference": -0.05323687366213914
+          }
+        },
+        "4661430540146101504": {
+          "empirical": {
+            "scaledRmsOverReference": 0.03032824268160523,
+            "shapeOnlyRmsOverReference": 0.009784373831726017,
+            "signedFluxDifferenceOverReference": -0.02992428375832723
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.05266815456829749,
+            "shapeOnlyRmsOverReference": 0.039051980588048915,
+            "signedFluxDifferenceOverReference": -0.02589404211253754
+          }
+        },
+        "4661430707610350080": {
+          "empirical": {
+            "scaledRmsOverReference": 0.03817609085511412,
+            "shapeOnlyRmsOverReference": 0.037980902642626914,
+            "signedFluxDifferenceOverReference": 0.0004432832375826923
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.04133973928581588,
+            "shapeOnlyRmsOverReference": 0.040945903371734337,
+            "signedFluxDifferenceOverReference": 0.0049591733631300094
+          }
+        },
+        "4661430776329828864": {
+          "empirical": {
+            "scaledRmsOverReference": 0.05190849644742238,
+            "shapeOnlyRmsOverReference": 0.02234079542218826,
+            "signedFluxDifferenceOverReference": -0.05474282418975618
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.07100126020772835,
+            "shapeOnlyRmsOverReference": 0.04329172408114822,
+            "signedFluxDifferenceOverReference": -0.050471593327132025
+          }
+        },
+        "4661430845049310720": {
+          "empirical": {
+            "scaledRmsOverReference": 0.05080682944850786,
+            "shapeOnlyRmsOverReference": 0.04740577998154161,
+            "signedFluxDifferenceOverReference": 0.04880120865318083
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.07295970067607356,
+            "shapeOnlyRmsOverReference": 0.07584408229393776,
+            "signedFluxDifferenceOverReference": 0.05197765999370474
+          }
+        }
+      },
+      "heldComparisonExclusions": {
+        "4661430677585092480": "Insufficient common convolution support"
+      },
+      "nebula": {
+        "empirical": {
+          "scaledRmsOverReference": 0.009071782770465565,
+          "shapeOnlyRmsOverReference": 0.009111032233027337,
+          "signedFluxDifferenceOverReference": -0.00045688531325738246
+        },
+        "gaussian": {
+          "scaledRmsOverReference": 0.03590851361433056,
+          "shapeOnlyRmsOverReference": 0.036743783418134,
+          "signedFluxDifferenceOverReference": 0.0030998149892751403
+        }
+      }
+    },
+    {
+      "short": "c4d_200217_045523",
+      "heldStars": {
+        "4661418479875375360": {
+          "empirical": {
+            "scaledRmsOverReference": 0.026258831161292746,
+            "shapeOnlyRmsOverReference": 0.023002448311641846,
+            "signedFluxDifferenceOverReference": 0.0053796941401840215
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.01778611266506698,
+            "shapeOnlyRmsOverReference": 0.013939858577509848,
+            "signedFluxDifferenceOverReference": 0.006970288245192524
+          }
+        },
+        "4661430127829301248": {
+          "empirical": {
+            "scaledRmsOverReference": 0.05101319437039758,
+            "shapeOnlyRmsOverReference": 0.020002350702802804,
+            "signedFluxDifferenceOverReference": 0.03803803506458325
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.04424289008161308,
+            "shapeOnlyRmsOverReference": 0.012546508625369114,
+            "signedFluxDifferenceOverReference": 0.0395957719273452
+          }
+        },
+        "4661430162189022336": {
+          "empirical": {
+            "scaledRmsOverReference": 0.05678064922007977,
+            "shapeOnlyRmsOverReference": 0.04219760007591627,
+            "signedFluxDifferenceOverReference": 0.02259455989263004
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.047364473753560996,
+            "shapeOnlyRmsOverReference": 0.03279823800282097,
+            "signedFluxDifferenceOverReference": 0.023585742357083106
+          }
+        },
+        "4661430333987691392": {
+          "empirical": {
+            "scaledRmsOverReference": 0.06751033501821525,
+            "shapeOnlyRmsOverReference": 0.024438794899606577,
+            "signedFluxDifferenceOverReference": 0.05252553869960197
+          },
+          "gaussian": {
+            "scaledRmsOverReference": 0.05943297508420297,
+            "shapeOnlyRmsOverReference": 0.014003547626788933,
+            "signedFluxDifferenceOverReference": 0.05440514725063572
+          }
+        }
+      },
+      "heldComparisonExclusions": {},
+      "nebula": {
+        "empirical": {
+          "scaledRmsOverReference": 0.0656568512266926,
+          "shapeOnlyRmsOverReference": 0.018696709783420102,
+          "signedFluxDifferenceOverReference": 0.054638500184237326
+        },
+        "gaussian": {
+          "scaledRmsOverReference": 0.06169483830665918,
+          "shapeOnlyRmsOverReference": 0.01958290242925198,
+          "signedFluxDifferenceOverReference": 0.056144041018970414
+        }
+      }
+    }
+  ]
+}

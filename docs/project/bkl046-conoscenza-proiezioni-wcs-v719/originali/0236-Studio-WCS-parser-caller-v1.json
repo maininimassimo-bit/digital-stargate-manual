@@ -1,0 +1,409 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_WCS_KEYWORD_TO_METADATA_CALLER_CHAIN_NONFINITE_FALLBACK_BLOCKING",
+  "sourceSha256": "f17828e28adae24179a942a33c3b539aee9e3143f4f921e6ac1ee62287324c06",
+  "protocolSha256": "ee825dee46757f005c5f2c208083f77507ecc1cabad80b211d2ce8a235c9c4d8",
+  "nativeCases": 8,
+  "callerContractChecks": 18,
+  "checks": [
+    {
+      "name": "leading_RA_with_fallback_read_nonfinite_not_null",
+      "passed": true
+    },
+    {
+      "name": "leading_RA_with_fallback_metadata_nonfinite_not_null",
+      "passed": true
+    },
+    {
+      "name": "scalar_RA_nan_with_fallback_read_nonfinite_not_null",
+      "passed": true
+    },
+    {
+      "name": "scalar_RA_nan_with_fallback_metadata_nonfinite_not_null",
+      "passed": true
+    },
+    {
+      "name": "empty_DEC_with_fallback_read_nonfinite_not_null",
+      "passed": true
+    },
+    {
+      "name": "empty_DEC_with_fallback_metadata_nonfinite_not_null",
+      "passed": true
+    },
+    {
+      "name": "valid_RA_hours_to_degrees_read",
+      "passed": true
+    },
+    {
+      "name": "valid_DEC_degrees_read",
+      "passed": true
+    },
+    {
+      "name": "alias_only_valid_read",
+      "passed": true
+    },
+    {
+      "name": "trailing_primary_accepted_read",
+      "passed": true
+    },
+    {
+      "name": "property_precedence_read",
+      "passed": true
+    },
+    {
+      "name": "noncanonical_scalar_retained_read",
+      "passed": true
+    },
+    {
+      "name": "valid_RA_hours_to_degrees_metadata",
+      "passed": true
+    },
+    {
+      "name": "valid_DEC_degrees_metadata",
+      "passed": true
+    },
+    {
+      "name": "alias_only_valid_metadata",
+      "passed": true
+    },
+    {
+      "name": "trailing_primary_accepted_metadata",
+      "passed": true
+    },
+    {
+      "name": "property_precedence_metadata",
+      "passed": true
+    },
+    {
+      "name": "noncanonical_scalar_retained_metadata",
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "caseID": "valid_sexagesimal",
+      "status": "OBSERVED",
+      "read": {
+        "ra": {
+          "value": 188.73625,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "dec": {
+          "value": -12.582416666666667,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "reference": null
+      },
+      "metadata": {
+        "ra": {
+          "value": 188.73625,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "dec": {
+          "value": -12.582416666666667,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "reference": "ICRS"
+      }
+    },
+    {
+      "caseID": "leading_RA_with_fallback",
+      "status": "OBSERVED",
+      "read": {
+        "ra": {
+          "value": null,
+          "isNull": false,
+          "isNaN": true,
+          "finite": false,
+          "type": "number"
+        },
+        "dec": {
+          "value": 20,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "reference": null
+      },
+      "metadata": {
+        "ra": {
+          "value": null,
+          "isNull": false,
+          "isNaN": true,
+          "finite": false,
+          "type": "number"
+        },
+        "dec": {
+          "value": 20,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "reference": "ICRS"
+      }
+    },
+    {
+      "caseID": "scalar_RA_nan_with_fallback",
+      "status": "OBSERVED",
+      "read": {
+        "ra": {
+          "value": null,
+          "isNull": false,
+          "isNaN": true,
+          "finite": false,
+          "type": "number"
+        },
+        "dec": {
+          "value": 20,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "reference": null
+      },
+      "metadata": {
+        "ra": {
+          "value": null,
+          "isNull": false,
+          "isNaN": true,
+          "finite": false,
+          "type": "number"
+        },
+        "dec": {
+          "value": 20,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "reference": "ICRS"
+      }
+    },
+    {
+      "caseID": "trailing_RA_with_fallback",
+      "status": "OBSERVED",
+      "read": {
+        "ra": {
+          "value": 188.73625,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "dec": {
+          "value": 20,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "reference": null
+      },
+      "metadata": {
+        "ra": {
+          "value": 188.73625,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "dec": {
+          "value": 20,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "reference": "ICRS"
+      }
+    },
+    {
+      "caseID": "empty_DEC_with_fallback",
+      "status": "OBSERVED",
+      "read": {
+        "ra": {
+          "value": 15,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "dec": {
+          "value": null,
+          "isNull": false,
+          "isNaN": true,
+          "finite": false,
+          "type": "number"
+        },
+        "reference": null
+      },
+      "metadata": {
+        "ra": {
+          "value": 15,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "dec": {
+          "value": null,
+          "isNull": false,
+          "isNaN": true,
+          "finite": false,
+          "type": "number"
+        },
+        "reference": "ICRS"
+      }
+    },
+    {
+      "caseID": "alias_only_valid",
+      "status": "OBSERVED",
+      "read": {
+        "ra": {
+          "value": 15,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "dec": {
+          "value": 1,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "reference": null
+      },
+      "metadata": {
+        "ra": {
+          "value": 15,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "dec": {
+          "value": 1,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "reference": "ICRS"
+      }
+    },
+    {
+      "caseID": "scalar_RA_outside_interval",
+      "status": "OBSERVED",
+      "read": {
+        "ra": {
+          "value": 360.1,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "dec": {
+          "value": 20,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "reference": null
+      },
+      "metadata": {
+        "ra": {
+          "value": 360.1,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "dec": {
+          "value": 20,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "reference": "ICRS"
+      }
+    },
+    {
+      "caseID": "XISF_property_precedence",
+      "status": "OBSERVED",
+      "read": {
+        "ra": {
+          "value": 42,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "dec": {
+          "value": 20,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "reference": null
+      },
+      "metadata": {
+        "ra": {
+          "value": 42,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "dec": {
+          "value": 20,
+          "isNull": false,
+          "isNaN": false,
+          "finite": true,
+          "type": "number"
+        },
+        "reference": "ICRS"
+      }
+    }
+  ],
+  "findings": [
+    "Three primarykeyword malformedcases produceNaN/non-null numericfields inWCSKeywords.Read andpropagate throughactualAstrometricMetadata.ExtractMetadata;validOBJCTRA/OBJCTDEC aliasesnotused.",
+    "ValidsexagesimalRA hours\u00d715 yields188.73625degrees,DECdegrees\u221212.5824166667;alias-onlyRA15/DEC1 recovered.",
+    "TrailingRA text accepted asfiniteprimary;scalar360.1 retained asnoncanonicallongitude,notautomaticallygeometrywrong.",
+    "NativeObservation:Center:RA property42 precedesmalformedFITS RA/validalias.",
+    "Selectedsourceengine metadataDelta usesConvert_I_RD sharedPoint andrawRA differences;scaledcase/circularcallerimpact stillpending,not inferredfromthiskeywordchain."
+  ],
+  "limitations": [
+    "No actualFITS/XISFdecode,settings,astrometricnumericalsolve orcamera/celestialaccuracy.",
+    "Malformedinput handling measured;solver/UIcalleradmission remainsseparate.",
+    "No independentnoise fields;windows aredeterministicsoftwarefixtures.",
+    "NativeFITSKeyword/window properties in memory;not actualfileformat decode,persistence,UIvalidations orlater numericalsolver admission.",
+    "Eightdeterministic16x16softwarefixtures,0independentnoise fields;no realcamera/sky truth.",
+    "Arithmetic comparison bound inanalysis verifiesunitconversion,not scientificpositionalaccuracy."
+  ],
+  "newIndependentNoiseFields": 0,
+  "actualFileDecodes": 0,
+  "numericalSolves": 0,
+  "activatedInPortal": false,
+  "modelWeightsUpdated": false,
+  "completeStudy": false
+}

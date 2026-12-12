@@ -1,0 +1,7 @@
+# BKL-046 — Geometria dei flat e dei dati scientifici sul CCD S12
+
+Le dimensioni degli array e le estensioni riportate in DETSEC non danno da sole una corrispondenza univoca. Il controllo mette in relazione i pixel a risposta sotto l'80% della mediana del flat con il bit meno significativo DQ presente in tutte e tre le visite. Per ciascuno dei quattro flat prova 196 trasformazioni, includendo tutte le traslazioni interne e i ribaltamenti. Il criterio richiede un vincitore concorde su due partizioni spaziali, almeno 50% di corrispondenza e almeno 25 punti percentuali di vantaggio sul secondo.
+
+Nessun flat supera il criterio. Le corrispondenze migliori raggiungono 8,6% e 12,5% al massimo nelle due partizioni. Un candidato ricorrente è uno spostamento di 3 pixel su entrambi gli assi, ma nella prima partizione è a pari merito. Nessuna mappa è stata adottata e nessun flat è stato riapplicato. I pixel attenuati e il bit DQ scelto potrebbero rappresentare difetti distinti. Serve un riferimento indipendente con geometria di lettura verificabile o un prodotto grezzo verificato. Le richieste al catalogo per restringere le esposizioni grezze sono andate in timeout in questa sessione.
+
+La replica è identica byte per byte. Il test copre soltanto le traslazioni intere e i ribaltamenti su S12 e non qualifica una ricalibrazione dei prodotti InstCal. [Manuale NOIRLab per i prodotti DECam](https://noirlab.edu/science/sites/default/files/media/archives/documents/scidoc1203.pdf#page=95)

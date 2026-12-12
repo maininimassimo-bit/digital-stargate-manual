@@ -1,0 +1,56 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL_DIALOG_SOURCE_READ_SELECTED_CONTROL_FLOW_TESTED",
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "sources": [
+    {
+      "path": "src/scripts/CatalogStarGenerator/CatalogStarGenerator.js",
+      "sha256": "18e8216e62c3b89c70c3673bca9e305241f05df51217f4cfda4d0879cc671395",
+      "coverage": "FULL_SOURCE_READ",
+      "lineCount": 99
+    },
+    {
+      "path": "src/scripts/CatalogStarGenerator/CatalogStarGeneratorDialog.js",
+      "sha256": "46c99a34255a7bd7072094399d9f41df52efbc26527925cdbb215903a8232570",
+      "coverage": "FULL_SOURCE_READ",
+      "lineCount": 963
+    }
+  ],
+  "verification": {
+    "file": "Verifica-CatalogStarGenerator-control-v1.json",
+    "sha256": "1e84b2bc6d8d0222f0f916d00ef64ba1424703e958ace0a23fbe2b0739d36d04"
+  },
+  "findings": [
+    {
+      "level": "CONTROLLED_METHOD",
+      "finding": "validate() rejects resolution0/null and ordinary out-of-range coordinates, but returns true for injectedNaN in resolution or coordinate fields. Control widgets/editor admission ofNaN was not tested."
+    },
+    {
+      "level": "CONTROLLED_CALLBACK",
+      "finding": "New-instance callback calls newInstance even when validate(false) returns false; SaveParameters is skipped in this case. Actual native contents of resulting process instance not tested."
+    },
+    {
+      "level": "CONTROLLED_MAIN",
+      "finding": "Noninteractive and view-target paths bypass dialog and save parameters before render. Interactive accepted path saves settings and parameters before render; injected render failure propagates after simulated persistence. Cancel does not save."
+    },
+    {
+      "level": "CONTROLLED_METHOD_AND_SOURCE",
+      "finding": "calculateParameters defaults updateControls=false; all current internal calls omit argument. Engine changes occur without this method refreshing appearance controls. No native visual/UI stale-value claim established."
+    },
+    {
+      "level": "SOURCE_ONLY",
+      "finding": "UI specifies width/height1..65536, beta1..8, FWHM0.2..100arcsec and magnitude-5..25. validate itself checks resolution and coordinates, then warns for dynamic range>10; it does not duplicate all widget-domain checks."
+    },
+    {
+      "level": "SOURCE_ONLY",
+      "finding": "Online coordinate search, VizieR mirror/catalog selection and reset-settings actions exist; none invoked by this study. Automatic appearance is explicitly for visualization, not independently optimized scientific truth."
+    }
+  ],
+  "remaining": [
+    "NativeGUI, editor/parameter coercion, reset/new-instance contents and actual persistence failure semantics.",
+    "Full render/catalog/noise/WCS and dependency bodies not fully reviewed or validated.",
+    "No new scientific images, calibration, model training or portal activation."
+  ],
+  "archive": "Prove-CatalogStarGenerator-control-v1.zip"
+}

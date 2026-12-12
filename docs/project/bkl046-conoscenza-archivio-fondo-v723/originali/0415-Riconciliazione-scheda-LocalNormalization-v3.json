@@ -1,0 +1,1344 @@
+{
+  "cardID": "process_documentation:LocalNormalization",
+  "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.131.json",
+  "parentKnowledgeSha256": "386fda8eb4ea873a29bb9099999aaecf9c743413a4cc4d075e16dc2b0cd8b918",
+  "priorCard": {
+    "id": "process_documentation:LocalNormalization",
+    "name": "LocalNormalization",
+    "kind": "process_documentation",
+    "source": {
+      "relativePath": "doc/tools/LocalNormalization/LocalNormalization.html",
+      "sha256": "6543573b0539a529dafc6357fb4f7cdc671e96bfc08740e7b14fcf782d5bec7a",
+      "encodingStatus": "UTF8_VALID"
+    },
+    "studyStatus": "SCOPED_NATIVE_NORMALIZATION_CONSUMER_AND_COMPLETENESS_CONTRACTS_NOT_COMPLETE",
+    "applicationAnalysis": {
+      "purpose": "Rendere immagini registrate statisticamente compatibili con un riferimento prima dell\u2019integrazione.",
+      "preconditions": [
+        "Registrazione al riferimento; qualit\u00e0 e provenienza del riferimento da valutare."
+      ],
+      "parameters": [
+        "Scala spaziale, componente moltiplicativa/location, global location, dati XNML e modelli di fondo."
+      ],
+      "risks": [
+        "Normalizzazione non equivale a rimozione certa del fondo. Scala troppo locale pu\u00f2 assimilare struttura reale al riferimento; riferimento errato trasferisce errori. La scala predefinita non \u00e8 ottima per ogni immagine.",
+        "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+        "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+        "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+        "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+      ],
+      "testsPlanned": [
+        "Stesso segnale con differenze additive/moltiplicative note; emissione diffusa e riferimento con artefatti; scale diverse; conservazione della struttura e coerenza dei dati XNML."
+      ],
+      "basis": "Installed source identity andall prior evidence preserved;selected native normalization/consumer/error/precision contracts added with limits. Not full scientific admission."
+    },
+    "nativeValidation": "MONO_NOISELESS_REGISTERED_FIELD_CONTRACTS_NOT_PHOTOMETRIC_OR_UNCERTAINTY_ADMISSION",
+    "reviewedSections": [
+      "__Description__",
+      "__parameter002__",
+      "__parameter004__"
+    ],
+    "unresolvedIssues": [
+      "Valutazione PSF-aperture, rejection e altri parametri da completare.",
+      "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+      "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+      "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+      "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains.",
+      "Spatial andRGB additions use one reused noiseless point-sampled field. Experimental local-scale improvement and affine channel recovery do not validate noise uncertainty, physical color calibration, alpha/CFA/drizzle orreal-master workflow selection."
+    ],
+    "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+    "reconciliationHistory": [
+      {
+        "date": "2026-10-14",
+        "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.129.json",
+        "parentSha256": "ee980a819e4fddc8737a8b0160a11bf57bede99a5660bb9f9529e6d4c9bfa19e",
+        "card": {
+          "id": "process_documentation:LocalNormalization",
+          "name": "LocalNormalization",
+          "kind": "process_documentation",
+          "source": {
+            "relativePath": "doc/tools/LocalNormalization/LocalNormalization.html",
+            "sha256": "6543573b0539a529dafc6357fb4f7cdc671e96bfc08740e7b14fcf782d5bec7a",
+            "encodingStatus": "UTF8_VALID"
+          },
+          "studyStatus": "SELECTED_APPLICATION_SECTIONS_REVIEWED_NATIVE_AND_VISUAL_REVIEW_PENDING",
+          "applicationAnalysis": {
+            "purpose": "Rendere immagini registrate statisticamente compatibili con un riferimento prima dell\u2019integrazione.",
+            "preconditions": [
+              "Registrazione al riferimento; qualit\u00e0 e provenienza del riferimento da valutare."
+            ],
+            "parameters": [
+              "Scala spaziale, componente moltiplicativa/location, global location, dati XNML e modelli di fondo."
+            ],
+            "risks": [
+              "Normalizzazione non equivale a rimozione certa del fondo. Scala troppo locale pu\u00f2 assimilare struttura reale al riferimento; riferimento errato trasferisce errori. La scala predefinita non \u00e8 ottima per ogni immagine."
+            ],
+            "testsPlanned": [
+              "Stesso segnale con differenze additive/moltiplicative note; emissione diffusa e riferimento con artefatti; scale diverse; conservazione della struttura e coerenza dei dati XNML."
+            ],
+            "basis": "Selected installed documentation sections read; proposals are not experimental results."
+          },
+          "nativeValidation": "NOT_ESTABLISHED",
+          "reviewedSections": [
+            "__Description__",
+            "__parameter002__",
+            "__parameter004__"
+          ],
+          "unresolvedIssues": [
+            "Valutazione PSF-aperture, rejection e altri parametri da completare."
+          ],
+          "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY"
+        }
+      },
+      {
+        "card": {
+          "id": "process_documentation:LocalNormalization",
+          "name": "LocalNormalization",
+          "kind": "process_documentation",
+          "source": {
+            "relativePath": "doc/tools/LocalNormalization/LocalNormalization.html",
+            "sha256": "6543573b0539a529dafc6357fb4f7cdc671e96bfc08740e7b14fcf782d5bec7a",
+            "encodingStatus": "UTF8_VALID"
+          },
+          "studyStatus": "SCOPED_NATIVE_NORMALIZATION_CONSUMER_AND_COMPLETENESS_CONTRACTS_NOT_COMPLETE",
+          "applicationAnalysis": {
+            "purpose": "Rendere immagini registrate statisticamente compatibili con un riferimento prima dell\u2019integrazione.",
+            "preconditions": [
+              "Registrazione al riferimento; qualit\u00e0 e provenienza del riferimento da valutare."
+            ],
+            "parameters": [
+              "Scala spaziale, componente moltiplicativa/location, global location, dati XNML e modelli di fondo."
+            ],
+            "risks": [
+              "Normalizzazione non equivale a rimozione certa del fondo. Scala troppo locale pu\u00f2 assimilare struttura reale al riferimento; riferimento errato trasferisce errori. La scala predefinita non \u00e8 ottima per ogni immagine.",
+              "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+              "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+              "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+              "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+            ],
+            "testsPlanned": [
+              "Stesso segnale con differenze additive/moltiplicative note; emissione diffusa e riferimento con artefatti; scale diverse; conservazione della struttura e coerenza dei dati XNML."
+            ],
+            "basis": "Installed source identity andall prior evidence preserved;selected native normalization/consumer/error/precision contracts added with limits. Not full scientific admission."
+          },
+          "nativeValidation": "MONO_NOISELESS_REGISTERED_FIELD_CONTRACTS_NOT_PHOTOMETRIC_OR_UNCERTAINTY_ADMISSION",
+          "reviewedSections": [
+            "__Description__",
+            "__parameter002__",
+            "__parameter004__"
+          ],
+          "unresolvedIssues": [
+            "Valutazione PSF-aperture, rejection e altri parametri da completare.",
+            "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+            "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+            "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+            "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+          ],
+          "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+          "reconciliationHistory": [
+            {
+              "date": "2026-10-14",
+              "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.129.json",
+              "parentSha256": "ee980a819e4fddc8737a8b0160a11bf57bede99a5660bb9f9529e6d4c9bfa19e",
+              "card": {
+                "id": "process_documentation:LocalNormalization",
+                "name": "LocalNormalization",
+                "kind": "process_documentation",
+                "source": {
+                  "relativePath": "doc/tools/LocalNormalization/LocalNormalization.html",
+                  "sha256": "6543573b0539a529dafc6357fb4f7cdc671e96bfc08740e7b14fcf782d5bec7a",
+                  "encodingStatus": "UTF8_VALID"
+                },
+                "studyStatus": "SELECTED_APPLICATION_SECTIONS_REVIEWED_NATIVE_AND_VISUAL_REVIEW_PENDING",
+                "applicationAnalysis": {
+                  "purpose": "Rendere immagini registrate statisticamente compatibili con un riferimento prima dell\u2019integrazione.",
+                  "preconditions": [
+                    "Registrazione al riferimento; qualit\u00e0 e provenienza del riferimento da valutare."
+                  ],
+                  "parameters": [
+                    "Scala spaziale, componente moltiplicativa/location, global location, dati XNML e modelli di fondo."
+                  ],
+                  "risks": [
+                    "Normalizzazione non equivale a rimozione certa del fondo. Scala troppo locale pu\u00f2 assimilare struttura reale al riferimento; riferimento errato trasferisce errori. La scala predefinita non \u00e8 ottima per ogni immagine."
+                  ],
+                  "testsPlanned": [
+                    "Stesso segnale con differenze additive/moltiplicative note; emissione diffusa e riferimento con artefatti; scale diverse; conservazione della struttura e coerenza dei dati XNML."
+                  ],
+                  "basis": "Selected installed documentation sections read; proposals are not experimental results."
+                },
+                "nativeValidation": "NOT_ESTABLISHED",
+                "reviewedSections": [
+                  "__Description__",
+                  "__parameter002__",
+                  "__parameter004__"
+                ],
+                "unresolvedIssues": [
+                  "Valutazione PSF-aperture, rejection e altri parametri da completare."
+                ],
+                "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY"
+              }
+            }
+          ],
+          "currentEvidenceReconciliation": {
+            "evidence": [
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-metadati-v1.json",
+                "sha256": "f93518e750d889fedd7f035ccda1bd05cb795ef3ffae9d72fbc0ea869289809e"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-LocalNormalization-metadati-v1.json",
+                "sha256": "af9412426613d94e7439969d8ffa4b40d1577014cc573c1fe7b9944b71f881d8"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-affine-v1.json",
+                "sha256": "69e7e06bb4a7ec7f11ac2655b9a5849a971a21f84c3bc5b0654d7bf8d5704baf"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-affine-v1.json",
+                "sha256": "22360c4fe21f078249d9def86b7a50b0e1994f0cef7b2da6275fb1cfcf83615b"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-saturazione-v1.json",
+                "sha256": "e6d27deb7ffc9f8ec6430ae202131ac47d587a8fc37be1cb34be8012cfa54a22"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-saturazione-v1.json",
+                "sha256": "62bf3cc37cbdc6f060108d028b4fccb45caa6b0f17359fefbe2de3e51e6419eb"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-XNML-v1.json",
+                "sha256": "8f3d570624f51d41ab8caf222dcd372e2a3dc7ae61ebd91235a49beabf43af3d"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-XNML-v1.json",
+                "sha256": "7e0d426ecd261e1d088e233c5d86d9068fda2d21c3f4af49ce7c94708ee147fa"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-consumatore-v1.json",
+                "sha256": "f2e3db10c0edff6b6355602a0646529295075c079a8483fa00463b58f730b65c"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-consumatore-v1.json",
+                "sha256": "94c28865d8ee7d7545379378952042180e735bae69e2732cb8ab9885fb8094df"
+              }
+            ],
+            "findings": [
+              "62constructor properties captured;documentation text andselectedformula vectors reviewed,not fullalgorithm/source/illustration audit.",
+              "20viewattempts:16directtrue,4directfalse;all20saved/reopenedtargetproofs exact. Same noiseless field reused.",
+              "PSF relative-saturation fails selectedadditive/combined cases;pairedabsolute flagcontrols succeed withchangedfitcounts. No generalmethod recommendation oruncertainty claim.",
+              "5globalproducer calls:4directreceipttrue and1guardedproducer evidenced bycompletedoutput/nextstep before reportingfailure.10targetrows,XNML10,normalizedimage7;3globalimage exactreopenproofs;remaining4producerimages consumed,butnotmemory-before-save proof.",
+              "XNMLconsumer/normalized-image integrations agreewithin1.12e-8 inconstantaffine case;missingoneXNMLexcludesoneof4images despite success."
+            ],
+            "limitations": [
+              "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+              "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+              "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+              "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+            ],
+            "date": "2026-10-14",
+            "additionalLocalNormalizationAccounting": {
+              "viewAttempts": 20,
+              "directViewSuccessfulReturns": 16,
+              "directViewFalseReturns": 4,
+              "globalProducerCalls": 5,
+              "directBatchSuccessfulReturns": 4,
+              "guardedProducerCallsWithoutCompleteOriginalReceipt": 1,
+              "processedBatchTargetRows": 10,
+              "xnmlFiles": 10,
+              "normalizedFileImages": 7,
+              "exactViewTargetReopenProofs": 20,
+              "exactGlobalNormalizedReopenProofs": 3,
+              "newIndependentNoiseFields": 0
+            },
+            "nativeCaseAccountingScope": "Prior scoped counts retained;newcase accounting stated separately without inferring olderaggregate.",
+            "completeStudy": false,
+            "newIndependentNoiseFields": 0
+          }
+        },
+        "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.130.json",
+        "parentKnowledgeSha256": "77ad727c92f9a8532af6fcc69ee456af648553d3bd2cf9740fdf209819b4f60a",
+        "scope": "Spatial multiscale/PSF andRGB channel contract additions only;no fullclosure."
+      }
+    ],
+    "currentEvidenceReconciliation": {
+      "evidence": [
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-metadati-v1.json",
+          "sha256": "f93518e750d889fedd7f035ccda1bd05cb795ef3ffae9d72fbc0ea869289809e"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-LocalNormalization-metadati-v1.json",
+          "sha256": "af9412426613d94e7439969d8ffa4b40d1577014cc573c1fe7b9944b71f881d8"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-affine-v1.json",
+          "sha256": "69e7e06bb4a7ec7f11ac2655b9a5849a971a21f84c3bc5b0654d7bf8d5704baf"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-affine-v1.json",
+          "sha256": "22360c4fe21f078249d9def86b7a50b0e1994f0cef7b2da6275fb1cfcf83615b"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-saturazione-v1.json",
+          "sha256": "e6d27deb7ffc9f8ec6430ae202131ac47d587a8fc37be1cb34be8012cfa54a22"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-saturazione-v1.json",
+          "sha256": "62bf3cc37cbdc6f060108d028b4fccb45caa6b0f17359fefbe2de3e51e6419eb"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-XNML-v1.json",
+          "sha256": "8f3d570624f51d41ab8caf222dcd372e2a3dc7ae61ebd91235a49beabf43af3d"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-XNML-v1.json",
+          "sha256": "7e0d426ecd261e1d088e233c5d86d9068fda2d21c3f4af49ce7c94708ee147fa"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-consumatore-v1.json",
+          "sha256": "f2e3db10c0edff6b6355602a0646529295075c079a8483fa00463b58f730b65c"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-consumatore-v1.json",
+          "sha256": "94c28865d8ee7d7545379378952042180e735bae69e2732cb8ab9885fb8094df"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-spaziale-v1.json",
+          "sha256": "a1de28af0f12d6cb0a520679f02506ae545ead0f7bb15fe49604addf53f180d0"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-spaziale-PSF-v1.json",
+          "sha256": "587740651c5f583b9a5186311a27b7e4f8ad6bf3513ab5062eeaf4740d6cbe46"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-RGB-v1.json",
+          "sha256": "76cc4e0f58c02549c5d2cb62c74f4f873f861b0b1263c174229d68be4106f006"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-spaziale-v1.json",
+          "sha256": "632440c0f75e9a4f7d865db2321b53ec7e8ee11260aa34bb431dc2a148a6145b"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-spaziale-PSF-v1.json",
+          "sha256": "8228127b8211b04f1754fd058e97dcad14e49b87164fa42dc48820d94f5904aa"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-RGB-v1.json",
+          "sha256": "486cdd2559dfb36650c0074632ec00d6d32a14459a5940ecfee404b16ec21508"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-archivio-autonomo-spaziale-PSF-v1.json",
+          "sha256": "bf69975a0244eecef6c3358f01ff3020b7a7ed1f6a1c9e571c7db21e67e9cb82"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-archivio-autonomo-spaziale-multiscala-v1.json",
+          "sha256": "4e921a4552239e7275bc1e84f8efe4b97cf6a65b2ec2ec6f39cf2e6a6054e8b5"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Diagnostica-flussi-spaziali-LN-v1.json",
+          "sha256": "2a03b712a3146f5bbeb777a2ce94753215290ea85aad11e74e29d963bb2fea6d"
+        }
+      ],
+      "findings": [
+        "62constructor properties captured;documentation text andselectedformula vectors reviewed,not fullalgorithm/source/illustration audit.",
+        "20viewattempts:16directtrue,4directfalse;all20saved/reopenedtargetproofs exact. Same noiseless field reused.",
+        "PSF relative-saturation fails selectedadditive/combined cases;pairedabsolute flagcontrols succeed withchangedfitcounts. No generalmethod recommendation oruncertainty claim.",
+        "5globalproducer calls:4directreceipttrue and1guardedproducer evidenced bycompletedoutput/nextstep before reportingfailure.10targetrows,XNML10,normalizedimage7;3globalimage exactreopenproofs;remaining4producerimages consumed,butnotmemory-before-save proof.",
+        "XNMLconsumer/normalized-image integrations agreewithin1.12e-8 inconstantaffine case;missingoneXNMLexcludesoneof4images despite success."
+      ],
+      "limitations": [
+        "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+        "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+        "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+        "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+      ],
+      "date": "2026-10-14",
+      "additionalLocalNormalizationAccounting": {
+        "viewAttempts": 24,
+        "directViewSuccessfulReturns": 20,
+        "directViewFalseReturns": 4,
+        "globalProducerCalls": 9,
+        "directBatchSuccessfulReturns": 8,
+        "guardedProducerCallsWithoutCompleteOriginalReceipt": 1,
+        "processedBatchTargetRows": 26,
+        "xnmlFiles": 26,
+        "normalizedFileImages": 23,
+        "exactViewTargetReopenProofs": 24,
+        "exactGlobalNormalizedReopenProofs": 3,
+        "newIndependentNoiseFields": 0
+      },
+      "nativeCaseAccountingScope": "Prior scoped counts retained;newcase accounting stated separately without inferring olderaggregate.",
+      "completeStudy": false,
+      "newIndependentNoiseFields": 0,
+      "spatialAndRGBAdditionalAccounting": {
+        "additionalViewCalls": 4,
+        "additionalProducerCalls": 4,
+        "additionalBatchTargetRows": 16,
+        "additionalXNMLFiles": 16,
+        "additionalNormalizedImages": 16,
+        "newIndependentNoiseFields": 0
+      },
+      "priorAdditionalAccountingBeforeSpatialRGB": {
+        "viewAttempts": 20,
+        "directViewSuccessfulReturns": 16,
+        "directViewFalseReturns": 4,
+        "globalProducerCalls": 5,
+        "directBatchSuccessfulReturns": 4,
+        "guardedProducerCallsWithoutCompleteOriginalReceipt": 1,
+        "processedBatchTargetRows": 10,
+        "xnmlFiles": 10,
+        "normalizedFileImages": 7,
+        "exactViewTargetReopenProofs": 20,
+        "exactGlobalNormalizedReopenProofs": 3,
+        "newIndependentNoiseFields": 0
+      },
+      "spatialAndRGBEvidenceScope": {
+        "multiscale": [
+          {
+            "configuration": "local_scale_off",
+            "maximumXNMLVsNormalizedDifference": 1.4901161193847656e-08,
+            "frozenTolerance": 1e-06,
+            "withinFrozenTolerance": true
+          },
+          {
+            "configuration": "local_scale_on",
+            "maximumXNMLVsNormalizedDifference": 1.4901161193847656e-08,
+            "frozenTolerance": 1e-06,
+            "withinFrozenTolerance": true
+          }
+        ],
+        "psf": [
+          {
+            "configuration": "local_scale_off",
+            "maximumXNMLVsNormalizedDifference": 2.2351741790771484e-08,
+            "frozenTolerance": 1e-06,
+            "withinFrozenTolerance": true
+          },
+          {
+            "configuration": "local_scale_on",
+            "maximumXNMLVsNormalizedDifference": 1.4901161193847656e-08,
+            "frozenTolerance": 1e-06,
+            "withinFrozenTolerance": true
+          }
+        ],
+        "rgbNativeSuccesses": 4,
+        "referenceRecoveryOrConsumerAgreementIsNotScientificAdmission": true
+      }
+    }
+  },
+  "newCard": {
+    "id": "process_documentation:LocalNormalization",
+    "name": "LocalNormalization",
+    "kind": "process_documentation",
+    "source": {
+      "relativePath": "doc/tools/LocalNormalization/LocalNormalization.html",
+      "sha256": "6543573b0539a529dafc6357fb4f7cdc671e96bfc08740e7b14fcf782d5bec7a",
+      "encodingStatus": "UTF8_VALID"
+    },
+    "studyStatus": "SCOPED_SCALE_AND_WHITE_NOISE_RECONCILED_NOT_COMPLETE",
+    "applicationAnalysis": {
+      "purpose": "Rendere immagini registrate statisticamente compatibili con un riferimento prima dell\u2019integrazione.",
+      "preconditions": [
+        "Registrazione al riferimento; qualit\u00e0 e provenienza del riferimento da valutare."
+      ],
+      "parameters": [
+        "Scala spaziale, componente moltiplicativa/location, global location, dati XNML e modelli di fondo."
+      ],
+      "risks": [
+        "Normalizzazione non equivale a rimozione certa del fondo. Scala troppo locale pu\u00f2 assimilare struttura reale al riferimento; riferimento errato trasferisce errori. La scala predefinita non \u00e8 ottima per ogni immagine.",
+        "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+        "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+        "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+        "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+      ],
+      "testsPlanned": [
+        "Stesso segnale con differenze additive/moltiplicative note; emissione diffusa e riferimento con artefatti; scale diverse; conservazione della struttura e coerenza dei dati XNML."
+      ],
+      "basis": "Installed source identity andall prior evidence preserved;selected native normalization/consumer/error/precision contracts added with limits. Not full scientific admission."
+    },
+    "nativeValidation": "CONTROLLED_MONO_RGB_SCALE_GAUSSIAN_NOISE_NOT_GENERAL_PHOTOMETRIC_OR_UNCERTAINTY_ADMISSION",
+    "reviewedSections": [
+      "__Description__",
+      "__parameter002__",
+      "__parameter004__"
+    ],
+    "unresolvedIssues": [
+      "Valutazione PSF-aperture, rejection e altri parametri da completare.",
+      "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+      "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+      "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+      "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains.",
+      "Spatial andRGB additions use one reused noiseless point-sampled field. Experimental local-scale improvement and affine channel recovery do not validate noise uncertainty, physical color calibration, alpha/CFA/drizzle orreal-master workflow selection.",
+      "Scale1024 rejected on256x256geometry;exactdimension boundaryunproved. FrozenPSF sigma.003 fails78/80including64/64heldout;multiscale240returns truebutideal-affine intervalcoverage17/64,28/64,31/64. Same point-sampled morphology/white Gaussian model;no nativeuncertainty estimator,RGBnoise,Poisson/correlatednoise orreal-masterworkflow admission. Held-out drawsmustnotbe reused forparameter tuning."
+    ],
+    "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+    "reconciliationHistory": [
+      {
+        "date": "2026-10-14",
+        "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.129.json",
+        "parentSha256": "ee980a819e4fddc8737a8b0160a11bf57bede99a5660bb9f9529e6d4c9bfa19e",
+        "card": {
+          "id": "process_documentation:LocalNormalization",
+          "name": "LocalNormalization",
+          "kind": "process_documentation",
+          "source": {
+            "relativePath": "doc/tools/LocalNormalization/LocalNormalization.html",
+            "sha256": "6543573b0539a529dafc6357fb4f7cdc671e96bfc08740e7b14fcf782d5bec7a",
+            "encodingStatus": "UTF8_VALID"
+          },
+          "studyStatus": "SELECTED_APPLICATION_SECTIONS_REVIEWED_NATIVE_AND_VISUAL_REVIEW_PENDING",
+          "applicationAnalysis": {
+            "purpose": "Rendere immagini registrate statisticamente compatibili con un riferimento prima dell\u2019integrazione.",
+            "preconditions": [
+              "Registrazione al riferimento; qualit\u00e0 e provenienza del riferimento da valutare."
+            ],
+            "parameters": [
+              "Scala spaziale, componente moltiplicativa/location, global location, dati XNML e modelli di fondo."
+            ],
+            "risks": [
+              "Normalizzazione non equivale a rimozione certa del fondo. Scala troppo locale pu\u00f2 assimilare struttura reale al riferimento; riferimento errato trasferisce errori. La scala predefinita non \u00e8 ottima per ogni immagine."
+            ],
+            "testsPlanned": [
+              "Stesso segnale con differenze additive/moltiplicative note; emissione diffusa e riferimento con artefatti; scale diverse; conservazione della struttura e coerenza dei dati XNML."
+            ],
+            "basis": "Selected installed documentation sections read; proposals are not experimental results."
+          },
+          "nativeValidation": "NOT_ESTABLISHED",
+          "reviewedSections": [
+            "__Description__",
+            "__parameter002__",
+            "__parameter004__"
+          ],
+          "unresolvedIssues": [
+            "Valutazione PSF-aperture, rejection e altri parametri da completare."
+          ],
+          "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY"
+        }
+      },
+      {
+        "card": {
+          "id": "process_documentation:LocalNormalization",
+          "name": "LocalNormalization",
+          "kind": "process_documentation",
+          "source": {
+            "relativePath": "doc/tools/LocalNormalization/LocalNormalization.html",
+            "sha256": "6543573b0539a529dafc6357fb4f7cdc671e96bfc08740e7b14fcf782d5bec7a",
+            "encodingStatus": "UTF8_VALID"
+          },
+          "studyStatus": "SCOPED_NATIVE_NORMALIZATION_CONSUMER_AND_COMPLETENESS_CONTRACTS_NOT_COMPLETE",
+          "applicationAnalysis": {
+            "purpose": "Rendere immagini registrate statisticamente compatibili con un riferimento prima dell\u2019integrazione.",
+            "preconditions": [
+              "Registrazione al riferimento; qualit\u00e0 e provenienza del riferimento da valutare."
+            ],
+            "parameters": [
+              "Scala spaziale, componente moltiplicativa/location, global location, dati XNML e modelli di fondo."
+            ],
+            "risks": [
+              "Normalizzazione non equivale a rimozione certa del fondo. Scala troppo locale pu\u00f2 assimilare struttura reale al riferimento; riferimento errato trasferisce errori. La scala predefinita non \u00e8 ottima per ogni immagine.",
+              "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+              "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+              "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+              "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+            ],
+            "testsPlanned": [
+              "Stesso segnale con differenze additive/moltiplicative note; emissione diffusa e riferimento con artefatti; scale diverse; conservazione della struttura e coerenza dei dati XNML."
+            ],
+            "basis": "Installed source identity andall prior evidence preserved;selected native normalization/consumer/error/precision contracts added with limits. Not full scientific admission."
+          },
+          "nativeValidation": "MONO_NOISELESS_REGISTERED_FIELD_CONTRACTS_NOT_PHOTOMETRIC_OR_UNCERTAINTY_ADMISSION",
+          "reviewedSections": [
+            "__Description__",
+            "__parameter002__",
+            "__parameter004__"
+          ],
+          "unresolvedIssues": [
+            "Valutazione PSF-aperture, rejection e altri parametri da completare.",
+            "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+            "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+            "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+            "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+          ],
+          "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+          "reconciliationHistory": [
+            {
+              "date": "2026-10-14",
+              "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.129.json",
+              "parentSha256": "ee980a819e4fddc8737a8b0160a11bf57bede99a5660bb9f9529e6d4c9bfa19e",
+              "card": {
+                "id": "process_documentation:LocalNormalization",
+                "name": "LocalNormalization",
+                "kind": "process_documentation",
+                "source": {
+                  "relativePath": "doc/tools/LocalNormalization/LocalNormalization.html",
+                  "sha256": "6543573b0539a529dafc6357fb4f7cdc671e96bfc08740e7b14fcf782d5bec7a",
+                  "encodingStatus": "UTF8_VALID"
+                },
+                "studyStatus": "SELECTED_APPLICATION_SECTIONS_REVIEWED_NATIVE_AND_VISUAL_REVIEW_PENDING",
+                "applicationAnalysis": {
+                  "purpose": "Rendere immagini registrate statisticamente compatibili con un riferimento prima dell\u2019integrazione.",
+                  "preconditions": [
+                    "Registrazione al riferimento; qualit\u00e0 e provenienza del riferimento da valutare."
+                  ],
+                  "parameters": [
+                    "Scala spaziale, componente moltiplicativa/location, global location, dati XNML e modelli di fondo."
+                  ],
+                  "risks": [
+                    "Normalizzazione non equivale a rimozione certa del fondo. Scala troppo locale pu\u00f2 assimilare struttura reale al riferimento; riferimento errato trasferisce errori. La scala predefinita non \u00e8 ottima per ogni immagine."
+                  ],
+                  "testsPlanned": [
+                    "Stesso segnale con differenze additive/moltiplicative note; emissione diffusa e riferimento con artefatti; scale diverse; conservazione della struttura e coerenza dei dati XNML."
+                  ],
+                  "basis": "Selected installed documentation sections read; proposals are not experimental results."
+                },
+                "nativeValidation": "NOT_ESTABLISHED",
+                "reviewedSections": [
+                  "__Description__",
+                  "__parameter002__",
+                  "__parameter004__"
+                ],
+                "unresolvedIssues": [
+                  "Valutazione PSF-aperture, rejection e altri parametri da completare."
+                ],
+                "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY"
+              }
+            }
+          ],
+          "currentEvidenceReconciliation": {
+            "evidence": [
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-metadati-v1.json",
+                "sha256": "f93518e750d889fedd7f035ccda1bd05cb795ef3ffae9d72fbc0ea869289809e"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-LocalNormalization-metadati-v1.json",
+                "sha256": "af9412426613d94e7439969d8ffa4b40d1577014cc573c1fe7b9944b71f881d8"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-affine-v1.json",
+                "sha256": "69e7e06bb4a7ec7f11ac2655b9a5849a971a21f84c3bc5b0654d7bf8d5704baf"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-affine-v1.json",
+                "sha256": "22360c4fe21f078249d9def86b7a50b0e1994f0cef7b2da6275fb1cfcf83615b"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-saturazione-v1.json",
+                "sha256": "e6d27deb7ffc9f8ec6430ae202131ac47d587a8fc37be1cb34be8012cfa54a22"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-saturazione-v1.json",
+                "sha256": "62bf3cc37cbdc6f060108d028b4fccb45caa6b0f17359fefbe2de3e51e6419eb"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-XNML-v1.json",
+                "sha256": "8f3d570624f51d41ab8caf222dcd372e2a3dc7ae61ebd91235a49beabf43af3d"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-XNML-v1.json",
+                "sha256": "7e0d426ecd261e1d088e233c5d86d9068fda2d21c3f4af49ce7c94708ee147fa"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-consumatore-v1.json",
+                "sha256": "f2e3db10c0edff6b6355602a0646529295075c079a8483fa00463b58f730b65c"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-consumatore-v1.json",
+                "sha256": "94c28865d8ee7d7545379378952042180e735bae69e2732cb8ab9885fb8094df"
+              }
+            ],
+            "findings": [
+              "62constructor properties captured;documentation text andselectedformula vectors reviewed,not fullalgorithm/source/illustration audit.",
+              "20viewattempts:16directtrue,4directfalse;all20saved/reopenedtargetproofs exact. Same noiseless field reused.",
+              "PSF relative-saturation fails selectedadditive/combined cases;pairedabsolute flagcontrols succeed withchangedfitcounts. No generalmethod recommendation oruncertainty claim.",
+              "5globalproducer calls:4directreceipttrue and1guardedproducer evidenced bycompletedoutput/nextstep before reportingfailure.10targetrows,XNML10,normalizedimage7;3globalimage exactreopenproofs;remaining4producerimages consumed,butnotmemory-before-save proof.",
+              "XNMLconsumer/normalized-image integrations agreewithin1.12e-8 inconstantaffine case;missingoneXNMLexcludesoneof4images despite success."
+            ],
+            "limitations": [
+              "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+              "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+              "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+              "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+            ],
+            "date": "2026-10-14",
+            "additionalLocalNormalizationAccounting": {
+              "viewAttempts": 20,
+              "directViewSuccessfulReturns": 16,
+              "directViewFalseReturns": 4,
+              "globalProducerCalls": 5,
+              "directBatchSuccessfulReturns": 4,
+              "guardedProducerCallsWithoutCompleteOriginalReceipt": 1,
+              "processedBatchTargetRows": 10,
+              "xnmlFiles": 10,
+              "normalizedFileImages": 7,
+              "exactViewTargetReopenProofs": 20,
+              "exactGlobalNormalizedReopenProofs": 3,
+              "newIndependentNoiseFields": 0
+            },
+            "nativeCaseAccountingScope": "Prior scoped counts retained;newcase accounting stated separately without inferring olderaggregate.",
+            "completeStudy": false,
+            "newIndependentNoiseFields": 0
+          }
+        },
+        "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.130.json",
+        "parentKnowledgeSha256": "77ad727c92f9a8532af6fcc69ee456af648553d3bd2cf9740fdf209819b4f60a",
+        "scope": "Spatial multiscale/PSF andRGB channel contract additions only;no fullclosure."
+      },
+      {
+        "card": {
+          "id": "process_documentation:LocalNormalization",
+          "name": "LocalNormalization",
+          "kind": "process_documentation",
+          "source": {
+            "relativePath": "doc/tools/LocalNormalization/LocalNormalization.html",
+            "sha256": "6543573b0539a529dafc6357fb4f7cdc671e96bfc08740e7b14fcf782d5bec7a",
+            "encodingStatus": "UTF8_VALID"
+          },
+          "studyStatus": "SCOPED_NATIVE_NORMALIZATION_CONSUMER_AND_COMPLETENESS_CONTRACTS_NOT_COMPLETE",
+          "applicationAnalysis": {
+            "purpose": "Rendere immagini registrate statisticamente compatibili con un riferimento prima dell\u2019integrazione.",
+            "preconditions": [
+              "Registrazione al riferimento; qualit\u00e0 e provenienza del riferimento da valutare."
+            ],
+            "parameters": [
+              "Scala spaziale, componente moltiplicativa/location, global location, dati XNML e modelli di fondo."
+            ],
+            "risks": [
+              "Normalizzazione non equivale a rimozione certa del fondo. Scala troppo locale pu\u00f2 assimilare struttura reale al riferimento; riferimento errato trasferisce errori. La scala predefinita non \u00e8 ottima per ogni immagine.",
+              "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+              "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+              "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+              "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+            ],
+            "testsPlanned": [
+              "Stesso segnale con differenze additive/moltiplicative note; emissione diffusa e riferimento con artefatti; scale diverse; conservazione della struttura e coerenza dei dati XNML."
+            ],
+            "basis": "Installed source identity andall prior evidence preserved;selected native normalization/consumer/error/precision contracts added with limits. Not full scientific admission."
+          },
+          "nativeValidation": "MONO_NOISELESS_REGISTERED_FIELD_CONTRACTS_NOT_PHOTOMETRIC_OR_UNCERTAINTY_ADMISSION",
+          "reviewedSections": [
+            "__Description__",
+            "__parameter002__",
+            "__parameter004__"
+          ],
+          "unresolvedIssues": [
+            "Valutazione PSF-aperture, rejection e altri parametri da completare.",
+            "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+            "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+            "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+            "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains.",
+            "Spatial andRGB additions use one reused noiseless point-sampled field. Experimental local-scale improvement and affine channel recovery do not validate noise uncertainty, physical color calibration, alpha/CFA/drizzle orreal-master workflow selection."
+          ],
+          "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+          "reconciliationHistory": [
+            {
+              "date": "2026-10-14",
+              "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.129.json",
+              "parentSha256": "ee980a819e4fddc8737a8b0160a11bf57bede99a5660bb9f9529e6d4c9bfa19e",
+              "card": {
+                "id": "process_documentation:LocalNormalization",
+                "name": "LocalNormalization",
+                "kind": "process_documentation",
+                "source": {
+                  "relativePath": "doc/tools/LocalNormalization/LocalNormalization.html",
+                  "sha256": "6543573b0539a529dafc6357fb4f7cdc671e96bfc08740e7b14fcf782d5bec7a",
+                  "encodingStatus": "UTF8_VALID"
+                },
+                "studyStatus": "SELECTED_APPLICATION_SECTIONS_REVIEWED_NATIVE_AND_VISUAL_REVIEW_PENDING",
+                "applicationAnalysis": {
+                  "purpose": "Rendere immagini registrate statisticamente compatibili con un riferimento prima dell\u2019integrazione.",
+                  "preconditions": [
+                    "Registrazione al riferimento; qualit\u00e0 e provenienza del riferimento da valutare."
+                  ],
+                  "parameters": [
+                    "Scala spaziale, componente moltiplicativa/location, global location, dati XNML e modelli di fondo."
+                  ],
+                  "risks": [
+                    "Normalizzazione non equivale a rimozione certa del fondo. Scala troppo locale pu\u00f2 assimilare struttura reale al riferimento; riferimento errato trasferisce errori. La scala predefinita non \u00e8 ottima per ogni immagine."
+                  ],
+                  "testsPlanned": [
+                    "Stesso segnale con differenze additive/moltiplicative note; emissione diffusa e riferimento con artefatti; scale diverse; conservazione della struttura e coerenza dei dati XNML."
+                  ],
+                  "basis": "Selected installed documentation sections read; proposals are not experimental results."
+                },
+                "nativeValidation": "NOT_ESTABLISHED",
+                "reviewedSections": [
+                  "__Description__",
+                  "__parameter002__",
+                  "__parameter004__"
+                ],
+                "unresolvedIssues": [
+                  "Valutazione PSF-aperture, rejection e altri parametri da completare."
+                ],
+                "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY"
+              }
+            },
+            {
+              "card": {
+                "id": "process_documentation:LocalNormalization",
+                "name": "LocalNormalization",
+                "kind": "process_documentation",
+                "source": {
+                  "relativePath": "doc/tools/LocalNormalization/LocalNormalization.html",
+                  "sha256": "6543573b0539a529dafc6357fb4f7cdc671e96bfc08740e7b14fcf782d5bec7a",
+                  "encodingStatus": "UTF8_VALID"
+                },
+                "studyStatus": "SCOPED_NATIVE_NORMALIZATION_CONSUMER_AND_COMPLETENESS_CONTRACTS_NOT_COMPLETE",
+                "applicationAnalysis": {
+                  "purpose": "Rendere immagini registrate statisticamente compatibili con un riferimento prima dell\u2019integrazione.",
+                  "preconditions": [
+                    "Registrazione al riferimento; qualit\u00e0 e provenienza del riferimento da valutare."
+                  ],
+                  "parameters": [
+                    "Scala spaziale, componente moltiplicativa/location, global location, dati XNML e modelli di fondo."
+                  ],
+                  "risks": [
+                    "Normalizzazione non equivale a rimozione certa del fondo. Scala troppo locale pu\u00f2 assimilare struttura reale al riferimento; riferimento errato trasferisce errori. La scala predefinita non \u00e8 ottima per ogni immagine.",
+                    "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+                    "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+                    "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+                    "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+                  ],
+                  "testsPlanned": [
+                    "Stesso segnale con differenze additive/moltiplicative note; emissione diffusa e riferimento con artefatti; scale diverse; conservazione della struttura e coerenza dei dati XNML."
+                  ],
+                  "basis": "Installed source identity andall prior evidence preserved;selected native normalization/consumer/error/precision contracts added with limits. Not full scientific admission."
+                },
+                "nativeValidation": "MONO_NOISELESS_REGISTERED_FIELD_CONTRACTS_NOT_PHOTOMETRIC_OR_UNCERTAINTY_ADMISSION",
+                "reviewedSections": [
+                  "__Description__",
+                  "__parameter002__",
+                  "__parameter004__"
+                ],
+                "unresolvedIssues": [
+                  "Valutazione PSF-aperture, rejection e altri parametri da completare.",
+                  "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+                  "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+                  "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+                  "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+                ],
+                "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+                "reconciliationHistory": [
+                  {
+                    "date": "2026-10-14",
+                    "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.129.json",
+                    "parentSha256": "ee980a819e4fddc8737a8b0160a11bf57bede99a5660bb9f9529e6d4c9bfa19e",
+                    "card": {
+                      "id": "process_documentation:LocalNormalization",
+                      "name": "LocalNormalization",
+                      "kind": "process_documentation",
+                      "source": {
+                        "relativePath": "doc/tools/LocalNormalization/LocalNormalization.html",
+                        "sha256": "6543573b0539a529dafc6357fb4f7cdc671e96bfc08740e7b14fcf782d5bec7a",
+                        "encodingStatus": "UTF8_VALID"
+                      },
+                      "studyStatus": "SELECTED_APPLICATION_SECTIONS_REVIEWED_NATIVE_AND_VISUAL_REVIEW_PENDING",
+                      "applicationAnalysis": {
+                        "purpose": "Rendere immagini registrate statisticamente compatibili con un riferimento prima dell\u2019integrazione.",
+                        "preconditions": [
+                          "Registrazione al riferimento; qualit\u00e0 e provenienza del riferimento da valutare."
+                        ],
+                        "parameters": [
+                          "Scala spaziale, componente moltiplicativa/location, global location, dati XNML e modelli di fondo."
+                        ],
+                        "risks": [
+                          "Normalizzazione non equivale a rimozione certa del fondo. Scala troppo locale pu\u00f2 assimilare struttura reale al riferimento; riferimento errato trasferisce errori. La scala predefinita non \u00e8 ottima per ogni immagine."
+                        ],
+                        "testsPlanned": [
+                          "Stesso segnale con differenze additive/moltiplicative note; emissione diffusa e riferimento con artefatti; scale diverse; conservazione della struttura e coerenza dei dati XNML."
+                        ],
+                        "basis": "Selected installed documentation sections read; proposals are not experimental results."
+                      },
+                      "nativeValidation": "NOT_ESTABLISHED",
+                      "reviewedSections": [
+                        "__Description__",
+                        "__parameter002__",
+                        "__parameter004__"
+                      ],
+                      "unresolvedIssues": [
+                        "Valutazione PSF-aperture, rejection e altri parametri da completare."
+                      ],
+                      "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY"
+                    }
+                  }
+                ],
+                "currentEvidenceReconciliation": {
+                  "evidence": [
+                    {
+                      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-metadati-v1.json",
+                      "sha256": "f93518e750d889fedd7f035ccda1bd05cb795ef3ffae9d72fbc0ea869289809e"
+                    },
+                    {
+                      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-LocalNormalization-metadati-v1.json",
+                      "sha256": "af9412426613d94e7439969d8ffa4b40d1577014cc573c1fe7b9944b71f881d8"
+                    },
+                    {
+                      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-affine-v1.json",
+                      "sha256": "69e7e06bb4a7ec7f11ac2655b9a5849a971a21f84c3bc5b0654d7bf8d5704baf"
+                    },
+                    {
+                      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-affine-v1.json",
+                      "sha256": "22360c4fe21f078249d9def86b7a50b0e1994f0cef7b2da6275fb1cfcf83615b"
+                    },
+                    {
+                      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-saturazione-v1.json",
+                      "sha256": "e6d27deb7ffc9f8ec6430ae202131ac47d587a8fc37be1cb34be8012cfa54a22"
+                    },
+                    {
+                      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-saturazione-v1.json",
+                      "sha256": "62bf3cc37cbdc6f060108d028b4fccb45caa6b0f17359fefbe2de3e51e6419eb"
+                    },
+                    {
+                      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-XNML-v1.json",
+                      "sha256": "8f3d570624f51d41ab8caf222dcd372e2a3dc7ae61ebd91235a49beabf43af3d"
+                    },
+                    {
+                      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-XNML-v1.json",
+                      "sha256": "7e0d426ecd261e1d088e233c5d86d9068fda2d21c3f4af49ce7c94708ee147fa"
+                    },
+                    {
+                      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-consumatore-v1.json",
+                      "sha256": "f2e3db10c0edff6b6355602a0646529295075c079a8483fa00463b58f730b65c"
+                    },
+                    {
+                      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-consumatore-v1.json",
+                      "sha256": "94c28865d8ee7d7545379378952042180e735bae69e2732cb8ab9885fb8094df"
+                    }
+                  ],
+                  "findings": [
+                    "62constructor properties captured;documentation text andselectedformula vectors reviewed,not fullalgorithm/source/illustration audit.",
+                    "20viewattempts:16directtrue,4directfalse;all20saved/reopenedtargetproofs exact. Same noiseless field reused.",
+                    "PSF relative-saturation fails selectedadditive/combined cases;pairedabsolute flagcontrols succeed withchangedfitcounts. No generalmethod recommendation oruncertainty claim.",
+                    "5globalproducer calls:4directreceipttrue and1guardedproducer evidenced bycompletedoutput/nextstep before reportingfailure.10targetrows,XNML10,normalizedimage7;3globalimage exactreopenproofs;remaining4producerimages consumed,butnotmemory-before-save proof.",
+                    "XNMLconsumer/normalized-image integrations agreewithin1.12e-8 inconstantaffine case;missingoneXNMLexcludesoneof4images despite success."
+                  ],
+                  "limitations": [
+                    "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+                    "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+                    "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+                    "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+                  ],
+                  "date": "2026-10-14",
+                  "additionalLocalNormalizationAccounting": {
+                    "viewAttempts": 20,
+                    "directViewSuccessfulReturns": 16,
+                    "directViewFalseReturns": 4,
+                    "globalProducerCalls": 5,
+                    "directBatchSuccessfulReturns": 4,
+                    "guardedProducerCallsWithoutCompleteOriginalReceipt": 1,
+                    "processedBatchTargetRows": 10,
+                    "xnmlFiles": 10,
+                    "normalizedFileImages": 7,
+                    "exactViewTargetReopenProofs": 20,
+                    "exactGlobalNormalizedReopenProofs": 3,
+                    "newIndependentNoiseFields": 0
+                  },
+                  "nativeCaseAccountingScope": "Prior scoped counts retained;newcase accounting stated separately without inferring olderaggregate.",
+                  "completeStudy": false,
+                  "newIndependentNoiseFields": 0
+                }
+              },
+              "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.130.json",
+              "parentKnowledgeSha256": "77ad727c92f9a8532af6fcc69ee456af648553d3bd2cf9740fdf209819b4f60a",
+              "scope": "Spatial multiscale/PSF andRGB channel contract additions only;no fullclosure."
+            }
+          ],
+          "currentEvidenceReconciliation": {
+            "evidence": [
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-metadati-v1.json",
+                "sha256": "f93518e750d889fedd7f035ccda1bd05cb795ef3ffae9d72fbc0ea869289809e"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-LocalNormalization-metadati-v1.json",
+                "sha256": "af9412426613d94e7439969d8ffa4b40d1577014cc573c1fe7b9944b71f881d8"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-affine-v1.json",
+                "sha256": "69e7e06bb4a7ec7f11ac2655b9a5849a971a21f84c3bc5b0654d7bf8d5704baf"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-affine-v1.json",
+                "sha256": "22360c4fe21f078249d9def86b7a50b0e1994f0cef7b2da6275fb1cfcf83615b"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-saturazione-v1.json",
+                "sha256": "e6d27deb7ffc9f8ec6430ae202131ac47d587a8fc37be1cb34be8012cfa54a22"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-saturazione-v1.json",
+                "sha256": "62bf3cc37cbdc6f060108d028b4fccb45caa6b0f17359fefbe2de3e51e6419eb"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-XNML-v1.json",
+                "sha256": "8f3d570624f51d41ab8caf222dcd372e2a3dc7ae61ebd91235a49beabf43af3d"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-XNML-v1.json",
+                "sha256": "7e0d426ecd261e1d088e233c5d86d9068fda2d21c3f4af49ce7c94708ee147fa"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-consumatore-v1.json",
+                "sha256": "f2e3db10c0edff6b6355602a0646529295075c079a8483fa00463b58f730b65c"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-consumatore-v1.json",
+                "sha256": "94c28865d8ee7d7545379378952042180e735bae69e2732cb8ab9885fb8094df"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-spaziale-v1.json",
+                "sha256": "a1de28af0f12d6cb0a520679f02506ae545ead0f7bb15fe49604addf53f180d0"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-spaziale-PSF-v1.json",
+                "sha256": "587740651c5f583b9a5186311a27b7e4f8ad6bf3513ab5062eeaf4740d6cbe46"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-RGB-v1.json",
+                "sha256": "76cc4e0f58c02549c5d2cb62c74f4f873f861b0b1263c174229d68be4106f006"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-spaziale-v1.json",
+                "sha256": "632440c0f75e9a4f7d865db2321b53ec7e8ee11260aa34bb431dc2a148a6145b"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-spaziale-PSF-v1.json",
+                "sha256": "8228127b8211b04f1754fd058e97dcad14e49b87164fa42dc48820d94f5904aa"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-RGB-v1.json",
+                "sha256": "486cdd2559dfb36650c0074632ec00d6d32a14459a5940ecfee404b16ec21508"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-archivio-autonomo-spaziale-PSF-v1.json",
+                "sha256": "bf69975a0244eecef6c3358f01ff3020b7a7ed1f6a1c9e571c7db21e67e9cb82"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-archivio-autonomo-spaziale-multiscala-v1.json",
+                "sha256": "4e921a4552239e7275bc1e84f8efe4b97cf6a65b2ec2ec6f39cf2e6a6054e8b5"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Diagnostica-flussi-spaziali-LN-v1.json",
+                "sha256": "2a03b712a3146f5bbeb777a2ce94753215290ea85aad11e74e29d963bb2fea6d"
+              }
+            ],
+            "findings": [
+              "62constructor properties captured;documentation text andselectedformula vectors reviewed,not fullalgorithm/source/illustration audit.",
+              "20viewattempts:16directtrue,4directfalse;all20saved/reopenedtargetproofs exact. Same noiseless field reused.",
+              "PSF relative-saturation fails selectedadditive/combined cases;pairedabsolute flagcontrols succeed withchangedfitcounts. No generalmethod recommendation oruncertainty claim.",
+              "5globalproducer calls:4directreceipttrue and1guardedproducer evidenced bycompletedoutput/nextstep before reportingfailure.10targetrows,XNML10,normalizedimage7;3globalimage exactreopenproofs;remaining4producerimages consumed,butnotmemory-before-save proof.",
+              "XNMLconsumer/normalized-image integrations agreewithin1.12e-8 inconstantaffine case;missingoneXNMLexcludesoneof4images despite success."
+            ],
+            "limitations": [
+              "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+              "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+              "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+              "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+            ],
+            "date": "2026-10-14",
+            "additionalLocalNormalizationAccounting": {
+              "viewAttempts": 24,
+              "directViewSuccessfulReturns": 20,
+              "directViewFalseReturns": 4,
+              "globalProducerCalls": 9,
+              "directBatchSuccessfulReturns": 8,
+              "guardedProducerCallsWithoutCompleteOriginalReceipt": 1,
+              "processedBatchTargetRows": 26,
+              "xnmlFiles": 26,
+              "normalizedFileImages": 23,
+              "exactViewTargetReopenProofs": 24,
+              "exactGlobalNormalizedReopenProofs": 3,
+              "newIndependentNoiseFields": 0
+            },
+            "nativeCaseAccountingScope": "Prior scoped counts retained;newcase accounting stated separately without inferring olderaggregate.",
+            "completeStudy": false,
+            "newIndependentNoiseFields": 0,
+            "spatialAndRGBAdditionalAccounting": {
+              "additionalViewCalls": 4,
+              "additionalProducerCalls": 4,
+              "additionalBatchTargetRows": 16,
+              "additionalXNMLFiles": 16,
+              "additionalNormalizedImages": 16,
+              "newIndependentNoiseFields": 0
+            },
+            "priorAdditionalAccountingBeforeSpatialRGB": {
+              "viewAttempts": 20,
+              "directViewSuccessfulReturns": 16,
+              "directViewFalseReturns": 4,
+              "globalProducerCalls": 5,
+              "directBatchSuccessfulReturns": 4,
+              "guardedProducerCallsWithoutCompleteOriginalReceipt": 1,
+              "processedBatchTargetRows": 10,
+              "xnmlFiles": 10,
+              "normalizedFileImages": 7,
+              "exactViewTargetReopenProofs": 20,
+              "exactGlobalNormalizedReopenProofs": 3,
+              "newIndependentNoiseFields": 0
+            },
+            "spatialAndRGBEvidenceScope": {
+              "multiscale": [
+                {
+                  "configuration": "local_scale_off",
+                  "maximumXNMLVsNormalizedDifference": 1.4901161193847656e-08,
+                  "frozenTolerance": 1e-06,
+                  "withinFrozenTolerance": true
+                },
+                {
+                  "configuration": "local_scale_on",
+                  "maximumXNMLVsNormalizedDifference": 1.4901161193847656e-08,
+                  "frozenTolerance": 1e-06,
+                  "withinFrozenTolerance": true
+                }
+              ],
+              "psf": [
+                {
+                  "configuration": "local_scale_off",
+                  "maximumXNMLVsNormalizedDifference": 2.2351741790771484e-08,
+                  "frozenTolerance": 1e-06,
+                  "withinFrozenTolerance": true
+                },
+                {
+                  "configuration": "local_scale_on",
+                  "maximumXNMLVsNormalizedDifference": 1.4901161193847656e-08,
+                  "frozenTolerance": 1e-06,
+                  "withinFrozenTolerance": true
+                }
+              ],
+              "rgbNativeSuccesses": 4,
+              "referenceRecoveryOrConsumerAgreementIsNotScientificAdmission": true
+            }
+          }
+        },
+        "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.131.json",
+        "parentKnowledgeSha256": "386fda8eb4ea873a29bb9099999aaecf9c743413a4cc4d075e16dc2b0cd8b918",
+        "scope": "Sixscale and480frozenGaussian-noise viewattempts;not general scientificadmission."
+      }
+    ],
+    "currentEvidenceReconciliation": {
+      "evidence": [
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-metadati-v1.json",
+          "sha256": "f93518e750d889fedd7f035ccda1bd05cb795ef3ffae9d72fbc0ea869289809e"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-LocalNormalization-metadati-v1.json",
+          "sha256": "af9412426613d94e7439969d8ffa4b40d1577014cc573c1fe7b9944b71f881d8"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-affine-v1.json",
+          "sha256": "69e7e06bb4a7ec7f11ac2655b9a5849a971a21f84c3bc5b0654d7bf8d5704baf"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-affine-v1.json",
+          "sha256": "22360c4fe21f078249d9def86b7a50b0e1994f0cef7b2da6275fb1cfcf83615b"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-saturazione-v1.json",
+          "sha256": "e6d27deb7ffc9f8ec6430ae202131ac47d587a8fc37be1cb34be8012cfa54a22"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-saturazione-v1.json",
+          "sha256": "62bf3cc37cbdc6f060108d028b4fccb45caa6b0f17359fefbe2de3e51e6419eb"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-XNML-v1.json",
+          "sha256": "8f3d570624f51d41ab8caf222dcd372e2a3dc7ae61ebd91235a49beabf43af3d"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-XNML-v1.json",
+          "sha256": "7e0d426ecd261e1d088e233c5d86d9068fda2d21c3f4af49ce7c94708ee147fa"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-consumatore-v1.json",
+          "sha256": "f2e3db10c0edff6b6355602a0646529295075c079a8483fa00463b58f730b65c"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-consumatore-v1.json",
+          "sha256": "94c28865d8ee7d7545379378952042180e735bae69e2732cb8ab9885fb8094df"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-spaziale-v1.json",
+          "sha256": "a1de28af0f12d6cb0a520679f02506ae545ead0f7bb15fe49604addf53f180d0"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-spaziale-PSF-v1.json",
+          "sha256": "587740651c5f583b9a5186311a27b7e4f8ad6bf3513ab5062eeaf4740d6cbe46"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-RGB-v1.json",
+          "sha256": "76cc4e0f58c02549c5d2cb62c74f4f873f861b0b1263c174229d68be4106f006"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-spaziale-v1.json",
+          "sha256": "632440c0f75e9a4f7d865db2321b53ec7e8ee11260aa34bb431dc2a148a6145b"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-spaziale-PSF-v1.json",
+          "sha256": "8228127b8211b04f1754fd058e97dcad14e49b87164fa42dc48820d94f5904aa"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-RGB-v1.json",
+          "sha256": "486cdd2559dfb36650c0074632ec00d6d32a14459a5940ecfee404b16ec21508"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-archivio-autonomo-spaziale-PSF-v1.json",
+          "sha256": "bf69975a0244eecef6c3358f01ff3020b7a7ed1f6a1c9e571c7db21e67e9cb82"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-archivio-autonomo-spaziale-multiscala-v1.json",
+          "sha256": "4e921a4552239e7275bc1e84f8efe4b97cf6a65b2ec2ec6f39cf2e6a6054e8b5"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Diagnostica-flussi-spaziali-LN-v1.json",
+          "sha256": "2a03b712a3146f5bbeb777a2ce94753215290ea85aad11e74e29d963bb2fea6d"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-scala-v1.json",
+          "sha256": "2f9eb7563691446cb8674df05a96d3b0215aeaca3742c131daa8e3b83a9922a6"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-scala-v1.json",
+          "sha256": "6b6f238f974fdb7630df60d152b9fde90b2d08ce52ca81feaca5a6880a4444be"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-archivio-autonomo-scala-v1.json",
+          "sha256": "e8f521e2073cf455a19806f6d92db4b06e92ec99dc11edc228fede0dbfb78099"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Audit-copertura-parametri-LocalNormalization-v1.json",
+          "sha256": "88044cec5ccbf31dc2a2ac2c489f34da3fd6fc19688b0f7ca9439127c6165760"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-rumore-v1.json",
+          "sha256": "35f17ed5adc7fd5bb5b43689f4f95419ba6444011e4b8e499b6d869b53bf902e"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-rumore-v1.json",
+          "sha256": "7a01ff99cc1d07ef4c953adf7dfcaf28434cc85b4c635040fb5bfd5ccf4b3952"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Diagnostica-fallimenti-LN-rumore-v1.json",
+          "sha256": "b3198b13904d3a9c729f4d2d0e2ea8e1f731b320f9756e0e65f21778f14c8612"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Registro-campi-LN-rumore-v1.json",
+          "sha256": "3f4f0bc5766e52908835de84110cf54b7bc97fc05775285d81f98d7532da3ef3"
+        }
+      ],
+      "findings": [
+        "62constructor properties captured;documentation text andselectedformula vectors reviewed,not fullalgorithm/source/illustration audit.",
+        "20viewattempts:16directtrue,4directfalse;all20saved/reopenedtargetproofs exact. Same noiseless field reused.",
+        "PSF relative-saturation fails selectedadditive/combined cases;pairedabsolute flagcontrols succeed withchangedfitcounts. No generalmethod recommendation oruncertainty claim.",
+        "5globalproducer calls:4directreceipttrue and1guardedproducer evidenced bycompletedoutput/nextstep before reportingfailure.10targetrows,XNML10,normalizedimage7;3globalimage exactreopenproofs;remaining4producerimages consumed,butnotmemory-before-save proof.",
+        "XNMLconsumer/normalized-image integrations agreewithin1.12e-8 inconstantaffine case;missingoneXNMLexcludesoneof4images despite success."
+      ],
+      "limitations": [
+        "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+        "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+        "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+        "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+      ],
+      "date": "2026-10-14",
+      "additionalLocalNormalizationAccounting": {
+        "viewAttempts": 510,
+        "directViewSuccessfulReturns": 426,
+        "directViewFalseReturns": 84,
+        "globalProducerCalls": 9,
+        "directBatchSuccessfulReturns": 8,
+        "guardedProducerCallsWithoutCompleteOriginalReceipt": 1,
+        "processedBatchTargetRows": 26,
+        "xnmlFiles": 26,
+        "normalizedFileImages": 23,
+        "exactViewTargetReopenProofs": 510,
+        "exactGlobalNormalizedReopenProofs": 3,
+        "newIndependentNoiseFields": 240
+      },
+      "nativeCaseAccountingScope": "Prior scoped counts retained;newcase accounting stated separately without inferring olderaggregate.",
+      "completeStudy": false,
+      "newIndependentNoiseFields": 0,
+      "spatialAndRGBAdditionalAccounting": {
+        "additionalViewCalls": 4,
+        "additionalProducerCalls": 4,
+        "additionalBatchTargetRows": 16,
+        "additionalXNMLFiles": 16,
+        "additionalNormalizedImages": 16,
+        "newIndependentNoiseFields": 0
+      },
+      "priorAdditionalAccountingBeforeSpatialRGB": {
+        "viewAttempts": 20,
+        "directViewSuccessfulReturns": 16,
+        "directViewFalseReturns": 4,
+        "globalProducerCalls": 5,
+        "directBatchSuccessfulReturns": 4,
+        "guardedProducerCallsWithoutCompleteOriginalReceipt": 1,
+        "processedBatchTargetRows": 10,
+        "xnmlFiles": 10,
+        "normalizedFileImages": 7,
+        "exactViewTargetReopenProofs": 20,
+        "exactGlobalNormalizedReopenProofs": 3,
+        "newIndependentNoiseFields": 0
+      },
+      "spatialAndRGBEvidenceScope": {
+        "multiscale": [
+          {
+            "configuration": "local_scale_off",
+            "maximumXNMLVsNormalizedDifference": 1.4901161193847656e-08,
+            "frozenTolerance": 1e-06,
+            "withinFrozenTolerance": true
+          },
+          {
+            "configuration": "local_scale_on",
+            "maximumXNMLVsNormalizedDifference": 1.4901161193847656e-08,
+            "frozenTolerance": 1e-06,
+            "withinFrozenTolerance": true
+          }
+        ],
+        "psf": [
+          {
+            "configuration": "local_scale_off",
+            "maximumXNMLVsNormalizedDifference": 2.2351741790771484e-08,
+            "frozenTolerance": 1e-06,
+            "withinFrozenTolerance": true
+          },
+          {
+            "configuration": "local_scale_on",
+            "maximumXNMLVsNormalizedDifference": 1.4901161193847656e-08,
+            "frozenTolerance": 1e-06,
+            "withinFrozenTolerance": true
+          }
+        ],
+        "rgbNativeSuccesses": 4,
+        "referenceRecoveryOrConsumerAgreementIsNotScientificAdmission": true
+      },
+      "priorAccountingBeforeScaleNoise": {
+        "viewAttempts": 24,
+        "directViewSuccessfulReturns": 20,
+        "directViewFalseReturns": 4,
+        "globalProducerCalls": 9,
+        "directBatchSuccessfulReturns": 8,
+        "guardedProducerCallsWithoutCompleteOriginalReceipt": 1,
+        "processedBatchTargetRows": 26,
+        "xnmlFiles": 26,
+        "normalizedFileImages": 23,
+        "exactViewTargetReopenProofs": 24,
+        "exactGlobalNormalizedReopenProofs": 3,
+        "newIndependentNoiseFields": 0
+      },
+      "scaleAndNoiseReconciliation": {
+        "scaleAttempts": 6,
+        "scaleTrueReturns": 4,
+        "scaleFalseReturns": 2,
+        "noiseAttempts": 480,
+        "noiseTrueReturns": 402,
+        "noiseFalseReturns": 78,
+        "uniqueNoiseFields": 240,
+        "developmentNoiseFields": 48,
+        "verificationNoiseFields": 192,
+        "counterfactualIntervalNotNativeUncertaintyEstimator": true,
+        "scientificAdmission": false
+      }
+    }
+  },
+  "scientificAdmission": false,
+  "completeStudy": false
+}

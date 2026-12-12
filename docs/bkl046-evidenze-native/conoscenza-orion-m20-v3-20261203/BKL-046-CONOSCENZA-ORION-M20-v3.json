@@ -1,0 +1,111 @@
+{
+  "schema": "BKL046_KNOWLEDGE_EXTENSION_ORION_M20_V3",
+  "previous": {
+    "archive": "BKL046-conoscenza-orion-m20-v2-20261203",
+    "file": "BKL-046-CONOSCENZA-ORION-M20-v2.json",
+    "githubPath": "docs/bkl046-evidenze-native/conoscenza-orion-m20-v2-20261203/BKL-046-CONOSCENZA-ORION-M20-v2.json",
+    "sha256": "c6dbc6dcbd50342f2f19804959ec61b393ca9635463b8c5512b07875b7fd3d01"
+  },
+  "verifiedEvidenceHead": "37cdc886cf3db9757748058ebcbae4c96870938e",
+  "matrixSha256": "c53040aa257f3ff0021b586623329af281c99f78c5a2e7e987a73e3bc14c106d",
+  "familiesOpen": 7,
+  "axisIdsOpen": [
+    "CFA_DITHER_DRIZZLE/1",
+    "CFA_DITHER_DRIZZLE/2",
+    "CFA_DITHER_DRIZZLE/3",
+    "CFA_DITHER_DRIZZLE/4",
+    "DIFFUSE_BACKGROUND/1",
+    "DIFFUSE_BACKGROUND/2",
+    "DIFFUSE_BACKGROUND/3",
+    "FILTER_COLOR/1",
+    "FILTER_COLOR/2",
+    "FILTER_COLOR/3",
+    "FILTER_COLOR/4",
+    "NOISE_FLUX/1",
+    "NOISE_FLUX/2",
+    "NOISE_FLUX/3",
+    "PSF_PIXEL/1",
+    "PSF_PIXEL/2",
+    "PSF_PIXEL/3",
+    "PSF_PIXEL/4",
+    "SATURATION_BLEND/1",
+    "SATURATION_BLEND/2",
+    "SATURATION_BLEND/3",
+    "SATURATION_BLEND/4",
+    "VERSION_BACKEND/1",
+    "VERSION_BACKEND/2",
+    "VERSION_BACKEND/3"
+  ],
+  "ownerCriteriaOpen": 19,
+  "cumulativeScientificClosures": 0,
+  "gateObservation": {
+    "reservation": "4cbfc473-7bd6-4314-a58c-92728127a9e8",
+    "recordSha256": "8928901db1f608b24d46a610f5707625073d586c0977b2129ccfc5321fe64a5a",
+    "pixInsightProcessCount": 0
+  },
+  "evidence": [
+    {
+      "archive": "BKL046-MARS-M20-DECam-raw-instcal-20261203",
+      "file": "confronto.json",
+      "githubPath": "docs/bkl046-evidenze-native/m20-decam-raw-instcal-20261203/confronto.json",
+      "sha256": "defb5b966ca8fd30dd462f4022a9a2fae70ed711c80724dbdeae13ac2804b64d"
+    },
+    {
+      "archive": "BKL046-MARS-M20-RAW-InstCal-SkyMapper-20261203",
+      "file": "riscontro.json",
+      "githubPath": "docs/bkl046-evidenze-native/m20-raw-instcal-skymapper-20261203/riscontro.json",
+      "sha256": "3cddd94cf08b7042204d65d5c64cb0fc751db412adec4eafa0749e2ed2c55fee"
+    },
+    {
+      "archive": "BKL046-MARS-M20-PanSTARRS-indipendente-20261203",
+      "file": "riscontro-PS1.json",
+      "githubPath": "docs/bkl046-evidenze-native/m20-pan-starrs-terzo-riferimento-20261203/riscontro-PS1.json",
+      "sha256": "1325e1ce237c3e78193ebdf6a2697ef3516a08f0e83128374ce9218fbb5aacc3"
+    },
+    {
+      "archive": "BKL046-MARS-M20-PanSTARRS-replica-notti-20261203",
+      "file": "copertura-rimanente.json",
+      "githubPath": "docs/bkl046-evidenze-native/m20-pan-starrs-replica-notti-20261203/copertura-rimanente.json",
+      "sha256": "a16982d410b230b159b8920234564ce416b1265671306fc7d42dafca3faa6dca"
+    },
+    {
+      "archive": "BKL046-MARS-M20-PanSTARRS-replica-notti-20261203",
+      "file": "candidati/riscontro-PS1.json",
+      "githubPath": "docs/bkl046-evidenze-native/m20-pan-starrs-replica-notti-20261203/candidati/riscontro-PS1.json",
+      "sha256": "100650f6c5834fa3b0abfd72db7a0d619d8923fccb579a215c69e49be91c3ebc"
+    },
+    {
+      "archive": "BKL046-MARS-M20-confronto-per-notte-20261203",
+      "file": "confronto.json",
+      "githubPath": "docs/bkl046-evidenze-native/m20-confronto-per-notte-20261203/confronto.json",
+      "sha256": "498ece29b3f3a5b0369812ae1c5d4a028e0d78cfc357549a6635cfb9cbcdfa1a"
+    },
+    {
+      "archive": "BKL046-MARS-M20-copertura-14-warp-20261203",
+      "file": "copertura-per-notte.json",
+      "githubPath": "docs/bkl046-evidenze-native/m20-copertura-14-warp-20261203/copertura-per-notte.json",
+      "sha256": "2a1824bfe73b3d3365bf0a9eb2af1c29606a2eb34cd66d986d50a07bae8bde3d"
+    }
+  ],
+  "m20": {
+    "archiveWarps": 14,
+    "fullyFilteredComparisons": 36,
+    "geometryUpperBoundComparisons": 20,
+    "maximumMatchedSubtilesFull": 7.0,
+    "maximumMatchedSubtilesUpperBound": 7.0,
+    "matchedSubtilesStack": [
+      11,
+      12,
+      11,
+      12
+    ],
+    "decamNights": [
+      "2024-04-19",
+      "2024-04-24"
+    ],
+    "criterion": "At least eight matched subtiles with eight common finite points each, per fixed selected region and night.",
+    "singleWarpReplication": "INSUFFICIENT_SUPPORT_ON_FROZEN_GRID",
+    "calibrationStageAttribution": "OPEN",
+    "nativeMARSValidation": "OPEN"
+  }
+}

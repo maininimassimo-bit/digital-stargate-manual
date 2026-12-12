@@ -1,0 +1,79 @@
+{
+  "status": "NOISE_FREE_BACKGROUND_OPERATOR_CONTROLS_VERIFIED",
+  "protocolSha256": "1b13ee2d8103240beccff6a996628bbce70d823fafa15b55e664b68ee2df42f4",
+  "cases": [
+    {
+      "regime": "FLAT_WHITE",
+      "aperturePixels": 16,
+      "skyPixels": 48,
+      "estimatedSkyElectrons": 100.0,
+      "noiseFreeFluxOperator": 160.0,
+      "scientificTargetFlux": 160,
+      "systematicBias": 0.0,
+      "expectedOperatorAgreementAbsolute": 0.0
+    },
+    {
+      "regime": "FLAT_COMMON_PLUS_WHITE",
+      "aperturePixels": 16,
+      "skyPixels": 48,
+      "estimatedSkyElectrons": 100.0,
+      "noiseFreeFluxOperator": 160.0,
+      "scientificTargetFlux": 160,
+      "systematicBias": 0.0,
+      "expectedOperatorAgreementAbsolute": 0.0
+    },
+    {
+      "regime": "POISSON_READ",
+      "aperturePixels": 16,
+      "skyPixels": 48,
+      "estimatedSkyElectrons": 100.0,
+      "noiseFreeFluxOperator": 160.0,
+      "scientificTargetFlux": 160,
+      "systematicBias": 0.0,
+      "expectedOperatorAgreementAbsolute": 0.0
+    },
+    {
+      "regime": "GRADIENT_SYMMETRIC",
+      "aperturePixels": 16,
+      "skyPixels": 48,
+      "estimatedSkyElectrons": 100.0,
+      "noiseFreeFluxOperator": 160.0,
+      "scientificTargetFlux": 160,
+      "systematicBias": 0.0,
+      "expectedOperatorAgreementAbsolute": 0.0
+    },
+    {
+      "regime": "GRADIENT_ASYMMETRIC",
+      "aperturePixels": 16,
+      "skyPixels": 16,
+      "estimatedSkyElectrons": 97.0,
+      "noiseFreeFluxOperator": 208.0,
+      "scientificTargetFlux": 160,
+      "systematicBias": 48.0,
+      "expectedOperatorAgreementAbsolute": 0.0
+    },
+    {
+      "regime": "SKY_CONTAMINATED",
+      "aperturePixels": 16,
+      "skyPixels": 48,
+      "estimatedSkyElectrons": 103.33333333333333,
+      "noiseFreeFluxOperator": 106.66666666666674,
+      "scientificTargetFlux": 160,
+      "systematicBias": -53.33333333333326,
+      "expectedOperatorAgreementAbsolute": 8.526512829121202e-14
+    }
+  ],
+  "noiseFreeCases": 6,
+  "newIndependentNoiseFields": 0,
+  "limits": [
+    "Fixed masks andlinear skymean estimator;no adaptive backgroundalgorithm,mask estimationerror ornativeprocessintegration.",
+    "Tophat target andspecificflat/lineargradient/contamination geometries;no full diffuse orPSFscene admission.",
+    "Independent identicallydistributed frames;cross-frame temporalcorrelation notcovered.",
+    "Intervals estimate fluxoperator expectation;systematic sky contamination/gradientbias mayprevent scientifictargetcoverage.",
+    "No modeltraining,portalactivation oroperationaluncertaintyvalidation."
+  ],
+  "scientificFinding": "Fixed asymmetric sky underlineargradient biases targetflux upward48electrons;8contaminated skypixels bias downward160/3electrons. These are deterministic operatorbiases,not randomvariance;uncertaintyinterval validity foroperator expectation cannot byitself prove targetflux correctness.",
+  "modelTrainingPerformed": false,
+  "activatedInPortal": false,
+  "completeStudy": false
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_DECAM_FIELD_TRANSFER_FALSIFICATION_V1",
+  "v335": "a116d48c64c15e52d462b8f1ac983f713ed21e24a7ab0fa07da298eb3f0864d2",
+  "v328": "4835873bc9cc3ca2d35f194bea84f26fd3754555f9b08b070c6b5f45b8be5cd9",
+  "v327": "1fd2ea9673603f6bad6778b801ee5e41a0ead11fa354ecae003792a622bbd7c4",
+  "train": "Use NGC1291 g-band DELVE independent exposures only. Per each of the six frozen estimators deduplicate by Gaia source and exposure. Use the all-pose median and, as a sensitivity check, separate medians of the three individual poses.",
+  "test": "Apply the g-band offsets without refitting to NGC253 g, on the frozen independent DELVE matches. Prove disjoint Gaia IDs, DELVE IDs, and union of science and catalogue exposure IDs across fields. Compare raw and adjusted RMS and absolute error for each star and estimator, preserve r unadjusted as a within-field reference.",
+  "decision": "If all six all-pose offsets and all eighteen individual-pose offsets worsen test RMS, record that the specific NGC1291 additive correction fails to transfer to the held-out NGC253 exposure.",
+  "limits": "Retrospective independent-field falsification with a single target exposure. PHOTREF comparison is descriptive only. No population inference, physical attribution, or absolute calibration acceptance."
+}

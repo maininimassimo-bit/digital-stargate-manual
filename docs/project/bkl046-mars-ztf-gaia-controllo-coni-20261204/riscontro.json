@@ -1,0 +1,822 @@
+{
+  "admissionRequested": false,
+  "installedGaiaReadOnlyExampleSha256": "08a1da285adb883796f69a5e704328e849dd7975c0830139f6b219121e558448",
+  "localXpsdMembershipVerified": false,
+  "nativeRequired": {
+    "commands": [
+      "get-info",
+      "search"
+    ],
+    "comparisonUnit": "Distinct positional matches per cone and magnitude interval, then actual image footprint and SPFC retained sources.",
+    "dataRelease": 4,
+    "expectedSpectralGrid": {
+      "count": 343,
+      "startNm": 336.0,
+      "stepNm": 2.0
+    },
+    "getInfo": [
+      "isValid",
+      "databaseFilePaths",
+      "databaseHasMeanSpectrumData",
+      "databaseSpectrumStart",
+      "databaseSpectrumStep",
+      "databaseSpectrumCount"
+    ],
+    "scope": "Require pinned local XPSD set and record filters, overlaps, rejected ambiguous matches and truncation."
+  },
+  "offlineSearchFootprints": {
+    "M20": {
+      "archivedDr3ByMagnitude": {
+        "13.5": {
+          "all": 2343,
+          "both": 2286,
+          "continuous": 2286,
+          "sampled": 2286
+        },
+        "14.38": {
+          "all": 5204,
+          "both": 5068,
+          "continuous": 5068,
+          "sampled": 5068
+        },
+        "14.91": {
+          "all": 8133,
+          "both": 7912,
+          "continuous": 7912,
+          "sampled": 7912
+        },
+        "17.65": {
+          "all": 60776,
+          "both": 8467,
+          "continuous": 54334,
+          "sampled": 8467
+        },
+        "19.5": {
+          "all": 190673,
+          "both": 8467,
+          "continuous": 54336,
+          "sampled": 8467
+        }
+      },
+      "cones": [
+        {
+          "archivedDr3ByMagnitude": {
+            "13.5": {
+              "all": 216,
+              "both": 211,
+              "continuous": 211,
+              "sampled": 211
+            },
+            "14.38": {
+              "all": 471,
+              "both": 454,
+              "continuous": 454,
+              "sampled": 454
+            },
+            "14.91": {
+              "all": 721,
+              "both": 697,
+              "continuous": 697,
+              "sampled": 697
+            },
+            "17.65": {
+              "all": 4596,
+              "both": 736,
+              "continuous": 4157,
+              "sampled": 736
+            },
+            "19.5": {
+              "all": 12397,
+              "both": 736,
+              "continuous": 4157,
+              "sampled": 736
+            }
+          },
+          "centerDec": -25.17978587,
+          "centerRA": 269.29681302,
+          "count": 12397,
+          "id": "M20-00",
+          "magnitudeHigh": 19.5,
+          "querySha256": "84d6208e0bed6eb96aa570a39976f18d5d1aebe6e809f5d7a045a5ce6a454b5e",
+          "radiusDeg": 0.252,
+          "tapSha256": "649fefcbbafafa8176a0a482dc32fc6b135de8a99b3400fd15d80d6f3c0d91c0"
+        },
+        {
+          "archivedDr3ByMagnitude": {
+            "13.5": {
+              "all": 305,
+              "both": 296,
+              "continuous": 296,
+              "sampled": 296
+            },
+            "14.38": {
+              "all": 709,
+              "both": 678,
+              "continuous": 678,
+              "sampled": 678
+            },
+            "14.91": {
+              "all": 1096,
+              "both": 1052,
+              "continuous": 1052,
+              "sampled": 1052
+            },
+            "17.65": {
+              "all": 8189,
+              "both": 1131,
+              "continuous": 6979,
+              "sampled": 1131
+            },
+            "19.5": {
+              "all": 24997,
+              "both": 1131,
+              "continuous": 6979,
+              "sampled": 1131
+            }
+          },
+          "centerDec": -25.17978587,
+          "centerRA": 269.66000151,
+          "count": 24997,
+          "id": "M20-01",
+          "magnitudeHigh": 19.5,
+          "querySha256": "66146290c59d4cde92d9a80c11e87508f7cb15dc52c8110bc56f4d37117624d1",
+          "radiusDeg": 0.252,
+          "tapSha256": "04ff480e0dc45f30573dfb75ab6d1cd7a764475dbc8cf4a21224f45fb9362733"
+        },
+        {
+          "archivedDr3ByMagnitude": {
+            "13.5": {
+              "all": 281,
+              "both": 272,
+              "continuous": 272,
+              "sampled": 272
+            },
+            "14.38": {
+              "all": 660,
+              "both": 641,
+              "continuous": 641,
+              "sampled": 641
+            },
+            "14.91": {
+              "all": 1027,
+              "both": 989,
+              "continuous": 989,
+              "sampled": 989
+            },
+            "17.65": {
+              "all": 8484,
+              "both": 1072,
+              "continuous": 7321,
+              "sampled": 1072
+            },
+            "19.5": {
+              "all": 28873,
+              "both": 1072,
+              "continuous": 7321,
+              "sampled": 1072
+            }
+          },
+          "centerDec": -25.17978587,
+          "centerRA": 270.02319,
+          "count": 28873,
+          "id": "M20-02",
+          "magnitudeHigh": 19.5,
+          "querySha256": "f74bc0da43032e117dadb0e8d8386ba7c658d010b7a4209a507f4b6c475751ea",
+          "radiusDeg": 0.252,
+          "tapSha256": "9e66e32c0020e044da2eec09b00c69cd0dbf2c4c8ed58f3d5e74e3a691ffdce6"
+        },
+        {
+          "archivedDr3ByMagnitude": {
+            "13.5": {
+              "all": 196,
+              "both": 189,
+              "continuous": 189,
+              "sampled": 189
+            },
+            "14.38": {
+              "all": 438,
+              "both": 425,
+              "continuous": 425,
+              "sampled": 425
+            },
+            "14.91": {
+              "all": 714,
+              "both": 693,
+              "continuous": 693,
+              "sampled": 693
+            },
+            "17.65": {
+              "all": 6756,
+              "both": 742,
+              "continuous": 6131,
+              "sampled": 742
+            },
+            "19.5": {
+              "all": 26662,
+              "both": 742,
+              "continuous": 6131,
+              "sampled": 742
+            }
+          },
+          "centerDec": -25.17978587,
+          "centerRA": 270.38637849,
+          "count": 26662,
+          "id": "M20-03",
+          "magnitudeHigh": 19.5,
+          "querySha256": "78a0fb8f4f48ec0b2845781bb382f0bcb02a2a250929e724e99b0d2fbf9272ad",
+          "radiusDeg": 0.252,
+          "tapSha256": "08893efd36434191d7c69a55a30b423acdd874fc73c7bd66195937db0cb57513"
+        },
+        {
+          "archivedDr3ByMagnitude": {
+            "13.5": {
+              "all": 210,
+              "both": 205,
+              "continuous": 205,
+              "sampled": 205
+            },
+            "14.38": {
+              "all": 460,
+              "both": 443,
+              "continuous": 443,
+              "sampled": 443
+            },
+            "14.91": {
+              "all": 719,
+              "both": 695,
+              "continuous": 695,
+              "sampled": 695
+            },
+            "17.65": {
+              "all": 4144,
+              "both": 744,
+              "continuous": 3793,
+              "sampled": 744
+            },
+            "19.5": {
+              "all": 10875,
+              "both": 744,
+              "continuous": 3794,
+              "sampled": 744
+            }
+          },
+          "centerDec": -24.84978587,
+          "centerRA": 269.29681302,
+          "count": 10875,
+          "id": "M20-10",
+          "magnitudeHigh": 19.5,
+          "querySha256": "ca4a8eef4d01bb6169b3e569c4f3eb106a27c24e442bbbfda3049efc2be67397",
+          "radiusDeg": 0.252,
+          "tapSha256": "e22f6a35533248130c63b0d70a065561bacc983434043575591db5c5e8b51fa1"
+        },
+        {
+          "archivedDr3ByMagnitude": {
+            "13.5": {
+              "all": 264,
+              "both": 262,
+              "continuous": 262,
+              "sampled": 262
+            },
+            "14.38": {
+              "all": 562,
+              "both": 553,
+              "continuous": 553,
+              "sampled": 553
+            },
+            "14.91": {
+              "all": 878,
+              "both": 864,
+              "continuous": 864,
+              "sampled": 864
+            },
+            "17.65": {
+              "all": 6375,
+              "both": 918,
+              "continuous": 5814,
+              "sampled": 918
+            },
+            "19.5": {
+              "all": 18722,
+              "both": 918,
+              "continuous": 5814,
+              "sampled": 918
+            }
+          },
+          "centerDec": -24.84978587,
+          "centerRA": 269.66000151,
+          "count": 18722,
+          "id": "M20-11",
+          "magnitudeHigh": 19.5,
+          "querySha256": "7343e60e3477ac94568fba4f1158d09e981ade02f8deb7416eb3a8a3eda47bf7",
+          "radiusDeg": 0.252,
+          "tapSha256": "16b98297f0dd228bd07c7c641606721c02ee76a90aa760d4586400ab7482f6f4"
+        },
+        {
+          "archivedDr3ByMagnitude": {
+            "13.5": {
+              "all": 269,
+              "both": 262,
+              "continuous": 262,
+              "sampled": 262
+            },
+            "14.38": {
+              "all": 635,
+              "both": 621,
+              "continuous": 621,
+              "sampled": 621
+            },
+            "14.91": {
+              "all": 1039,
+              "both": 1009,
+              "continuous": 1009,
+              "sampled": 1009
+            },
+            "17.65": {
+              "all": 7941,
+              "both": 1084,
+              "continuous": 6922,
+              "sampled": 1084
+            },
+            "19.5": {
+              "all": 24207,
+              "both": 1084,
+              "continuous": 6922,
+              "sampled": 1084
+            }
+          },
+          "centerDec": -24.84978587,
+          "centerRA": 270.02319,
+          "count": 24207,
+          "id": "M20-12",
+          "magnitudeHigh": 19.5,
+          "querySha256": "db11d43693ecc593abea4e2eb54415240d34098d99202059fbcf7289f7b6ae52",
+          "radiusDeg": 0.252,
+          "tapSha256": "2a9b27cb2874fa701ea6e0b8e966e64d7ce91b27fe5989b24a4cb9b584627809"
+        },
+        {
+          "archivedDr3ByMagnitude": {
+            "13.5": {
+              "all": 212,
+              "both": 207,
+              "continuous": 207,
+              "sampled": 207
+            },
+            "14.38": {
+              "all": 441,
+              "both": 430,
+              "continuous": 430,
+              "sampled": 430
+            },
+            "14.91": {
+              "all": 702,
+              "both": 687,
+              "continuous": 687,
+              "sampled": 687
+            },
+            "17.65": {
+              "all": 5888,
+              "both": 737,
+              "continuous": 5296,
+              "sampled": 737
+            },
+            "19.5": {
+              "all": 20321,
+              "both": 737,
+              "continuous": 5297,
+              "sampled": 737
+            }
+          },
+          "centerDec": -24.84978587,
+          "centerRA": 270.38637849,
+          "count": 20321,
+          "id": "M20-13",
+          "magnitudeHigh": 19.5,
+          "querySha256": "0b386a88e417d795b1860f3e5dc9069ffe4897feaf845dc4854be9acbaec6005",
+          "radiusDeg": 0.252,
+          "tapSha256": "2d5712d0539d12a30a0574717f3853e4437fa4c03ed31fccc30a1a5f2a679b55"
+        },
+        {
+          "archivedDr3ByMagnitude": {
+            "13.5": {
+              "all": 203,
+              "both": 198,
+              "continuous": 198,
+              "sampled": 198
+            },
+            "14.38": {
+              "all": 421,
+              "both": 411,
+              "continuous": 411,
+              "sampled": 411
+            },
+            "14.91": {
+              "all": 663,
+              "both": 649,
+              "continuous": 649,
+              "sampled": 649
+            },
+            "17.65": {
+              "all": 4441,
+              "both": 695,
+              "continuous": 4130,
+              "sampled": 695
+            },
+            "19.5": {
+              "all": 12458,
+              "both": 695,
+              "continuous": 4130,
+              "sampled": 695
+            }
+          },
+          "centerDec": -24.51978587,
+          "centerRA": 269.29681302,
+          "count": 12458,
+          "id": "M20-20",
+          "magnitudeHigh": 19.5,
+          "querySha256": "e6fa94492fb39b147de97e9a74976c0bd2946f468c1bb72947dab113e2185dc5",
+          "radiusDeg": 0.252,
+          "tapSha256": "89334229d29ff7f5779ac8b32d17d9afb4d9a215ae933d24b3a60ce502242312"
+        },
+        {
+          "archivedDr3ByMagnitude": {
+            "13.5": {
+              "all": 253,
+              "both": 250,
+              "continuous": 250,
+              "sampled": 250
+            },
+            "14.38": {
+              "all": 534,
+              "both": 527,
+              "continuous": 527,
+              "sampled": 527
+            },
+            "14.91": {
+              "all": 827,
+              "both": 811,
+              "continuous": 811,
+              "sampled": 811
+            },
+            "17.65": {
+              "all": 6435,
+              "both": 871,
+              "continuous": 5897,
+              "sampled": 871
+            },
+            "19.5": {
+              "all": 19357,
+              "both": 871,
+              "continuous": 5897,
+              "sampled": 871
+            }
+          },
+          "centerDec": -24.51978587,
+          "centerRA": 269.66000151,
+          "count": 19357,
+          "id": "M20-21",
+          "magnitudeHigh": 19.5,
+          "querySha256": "c5abd99671b9b1a0f8a8da479c5440e57554d9d4f1b96fca37021d065667d33f",
+          "radiusDeg": 0.252,
+          "tapSha256": "e72925f773496e9a7c53196c08a54a54bace918b4d339e641f1dacd313f1de9d"
+        },
+        {
+          "archivedDr3ByMagnitude": {
+            "13.5": {
+              "all": 288,
+              "both": 279,
+              "continuous": 279,
+              "sampled": 279
+            },
+            "14.38": {
+              "all": 674,
+              "both": 655,
+              "continuous": 655,
+              "sampled": 655
+            },
+            "14.91": {
+              "all": 1088,
+              "both": 1059,
+              "continuous": 1059,
+              "sampled": 1059
+            },
+            "17.65": {
+              "all": 7860,
+              "both": 1136,
+              "continuous": 6994,
+              "sampled": 1136
+            },
+            "19.5": {
+              "all": 23047,
+              "both": 1136,
+              "continuous": 6994,
+              "sampled": 1136
+            }
+          },
+          "centerDec": -24.51978587,
+          "centerRA": 270.02319,
+          "count": 23047,
+          "id": "M20-22",
+          "magnitudeHigh": 19.5,
+          "querySha256": "0cac91dc8eff94820c041f85522a29bf780ddcf19884e3574f16fb62c6097a29",
+          "radiusDeg": 0.252,
+          "tapSha256": "73eb455ca3c23d67177834134bf3fcf855ee8b1dd741bf516b4b38db0952ff70"
+        },
+        {
+          "archivedDr3ByMagnitude": {
+            "13.5": {
+              "all": 178,
+              "both": 176,
+              "continuous": 176,
+              "sampled": 176
+            },
+            "14.38": {
+              "all": 410,
+              "both": 401,
+              "continuous": 401,
+              "sampled": 401
+            },
+            "14.91": {
+              "all": 642,
+              "both": 622,
+              "continuous": 622,
+              "sampled": 622
+            },
+            "17.65": {
+              "all": 4794,
+              "both": 664,
+              "continuous": 4183,
+              "sampled": 664
+            },
+            "19.5": {
+              "all": 14621,
+              "both": 664,
+              "continuous": 4183,
+              "sampled": 664
+            }
+          },
+          "centerDec": -24.51978587,
+          "centerRA": 270.38637849,
+          "count": 14621,
+          "id": "M20-23",
+          "magnitudeHigh": 19.5,
+          "querySha256": "8810024fb48d4955e2baea4f1f081369019a58af5e885576c5efba9c9cc8307f",
+          "radiusDeg": 0.252,
+          "tapSha256": "ea933f6d1278cd870940f5defaf01583f7f281d3641b90be543bdd15691095f6"
+        },
+        {
+          "archivedDr3ByMagnitude": {
+            "13.5": {
+              "all": 169,
+              "both": 163,
+              "continuous": 163,
+              "sampled": 163
+            },
+            "14.38": {
+              "all": 341,
+              "both": 333,
+              "continuous": 333,
+              "sampled": 333
+            },
+            "14.91": {
+              "all": 507,
+              "both": 498,
+              "continuous": 498,
+              "sampled": 498
+            },
+            "17.65": {
+              "all": 3815,
+              "both": 537,
+              "continuous": 3569,
+              "sampled": 537
+            },
+            "19.5": {
+              "all": 12587,
+              "both": 537,
+              "continuous": 3569,
+              "sampled": 537
+            }
+          },
+          "centerDec": -24.18978587,
+          "centerRA": 269.29681302,
+          "count": 12587,
+          "id": "M20-30",
+          "magnitudeHigh": 19.5,
+          "querySha256": "696bc8060617ed38499b0429b83b34d45a53a684b42677a6f1769fdb4d471af1",
+          "radiusDeg": 0.252,
+          "tapSha256": "715a21c7b34791e7220b54b015003e1da9363a51d0d4b1f2d989094cc550bb71"
+        },
+        {
+          "archivedDr3ByMagnitude": {
+            "13.5": {
+              "all": 183,
+              "both": 181,
+              "continuous": 181,
+              "sampled": 181
+            },
+            "14.38": {
+              "all": 388,
+              "both": 382,
+              "continuous": 382,
+              "sampled": 382
+            },
+            "14.91": {
+              "all": 579,
+              "both": 565,
+              "continuous": 565,
+              "sampled": 565
+            },
+            "17.65": {
+              "all": 4174,
+              "both": 587,
+              "continuous": 3850,
+              "sampled": 587
+            },
+            "19.5": {
+              "all": 13679,
+              "both": 587,
+              "continuous": 3850,
+              "sampled": 587
+            }
+          },
+          "centerDec": -24.18978587,
+          "centerRA": 269.66000151,
+          "count": 13679,
+          "id": "M20-31",
+          "magnitudeHigh": 19.5,
+          "querySha256": "26d748f09a5412593ac9f188e1c4fa372706876a9f0ba3fbc234cddcb05834f8",
+          "radiusDeg": 0.252,
+          "tapSha256": "231b335e525c7d2e936f23b9d0f63085aff4b202c79f2c788e6c7bee919196df"
+        },
+        {
+          "archivedDr3ByMagnitude": {
+            "13.5": {
+              "all": 209,
+              "both": 203,
+              "continuous": 203,
+              "sampled": 203
+            },
+            "14.38": {
+              "all": 469,
+              "both": 458,
+              "continuous": 458,
+              "sampled": 458
+            },
+            "14.91": {
+              "all": 744,
+              "both": 724,
+              "continuous": 724,
+              "sampled": 724
+            },
+            "17.65": {
+              "all": 5040,
+              "both": 774,
+              "continuous": 4522,
+              "sampled": 774
+            },
+            "19.5": {
+              "all": 15266,
+              "both": 774,
+              "continuous": 4522,
+              "sampled": 774
+            }
+          },
+          "centerDec": -24.18978587,
+          "centerRA": 270.02319,
+          "count": 15266,
+          "id": "M20-32",
+          "magnitudeHigh": 19.5,
+          "querySha256": "ca2be13e51dd65eee7eb8e634b3c2262b7614bc3fe047d0bd21afd3aa4ee6c6c",
+          "radiusDeg": 0.252,
+          "tapSha256": "890986ee3ca830d45ba13e56b7b5d5a2a6194b48f54f0bd4eb2944d3939705cc"
+        },
+        {
+          "archivedDr3ByMagnitude": {
+            "13.5": {
+              "all": 229,
+              "both": 225,
+              "continuous": 225,
+              "sampled": 225
+            },
+            "14.38": {
+              "all": 542,
+              "both": 526,
+              "continuous": 526,
+              "sampled": 526
+            },
+            "14.91": {
+              "all": 820,
+              "both": 793,
+              "continuous": 793,
+              "sampled": 793
+            },
+            "17.65": {
+              "all": 5629,
+              "both": 838,
+              "continuous": 4917,
+              "sampled": 838
+            },
+            "19.5": {
+              "all": 16162,
+              "both": 838,
+              "continuous": 4917,
+              "sampled": 838
+            }
+          },
+          "centerDec": -24.18978587,
+          "centerRA": 270.38637849,
+          "count": 16162,
+          "id": "M20-33",
+          "magnitudeHigh": 19.5,
+          "querySha256": "0d9380f77c6addfaf04cde12a0e85a9d1583eda5bc89de468b524ccc9259fbbd",
+          "radiusDeg": 0.252,
+          "tapSha256": "a3c221fe63080e9a1ce7ff2b822e03959dfacc634099283a7bc43f26372ef543"
+        }
+      ],
+      "distinctSources": 190673,
+      "duplicateSightings": 103558
+    },
+    "Orion": {
+      "archivedDr3ByMagnitude": {
+        "13.5": {
+          "all": 248,
+          "both": 245,
+          "continuous": 245,
+          "sampled": 245
+        },
+        "14.38": {
+          "all": 481,
+          "both": 477,
+          "continuous": 477,
+          "sampled": 477
+        },
+        "14.91": {
+          "all": 671,
+          "both": 664,
+          "continuous": 664,
+          "sampled": 664
+        },
+        "17.65": {
+          "all": 3516,
+          "both": 709,
+          "continuous": 3466,
+          "sampled": 709
+        },
+        "19.5": {
+          "all": 8815,
+          "both": 709,
+          "continuous": 3471,
+          "sampled": 709
+        }
+      },
+      "cones": [
+        {
+          "archivedDr3ByMagnitude": {
+            "13.5": {
+              "all": 248,
+              "both": 245,
+              "continuous": 245,
+              "sampled": 245
+            },
+            "14.38": {
+              "all": 481,
+              "both": 477,
+              "continuous": 477,
+              "sampled": 477
+            },
+            "14.91": {
+              "all": 671,
+              "both": 664,
+              "continuous": 664,
+              "sampled": 664
+            },
+            "17.65": {
+              "all": 3516,
+              "both": 709,
+              "continuous": 3466,
+              "sampled": 709
+            },
+            "19.5": {
+              "all": 8815,
+              "both": 709,
+              "continuous": 3471,
+              "sampled": 709
+            }
+          },
+          "centerDec": -3.2325795681985787,
+          "centerRA": 83.69042184776238,
+          "count": 8815,
+          "id": "Orion",
+          "magnitudeHigh": 19.5,
+          "querySha256": "f9a2ad72d3672f85dc5ec0b1b5dc0890812e1861c729bdbfbbdbf2ba91741fb7",
+          "radiusDeg": 0.65,
+          "tapSha256": "388bdb6a40f836b150c360c633b254e9d8c77b3a75943dedb538f4a52ca74022"
+        }
+      ],
+      "distinctSources": 8815,
+      "duplicateSightings": 0
+    }
+  },
+  "schema": "BKL046_MARS_GAIA_DR3_ARCHIVE_CONES_V1",
+  "scientificClosures": 0,
+  "sourceArchiveSha256": "8d6c6ad6de545daf5382f1edd267998b7ece84dfe1f8463993a746193d44d1b3"
+}

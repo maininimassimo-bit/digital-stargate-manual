@@ -1,0 +1,50 @@
+{
+  "schema": "BKL046_DECAM_PROSPECTIVE_SECOND_NIGHT_V1",
+  "endpoint": "https://astroarchive.noirlab.edu/api/adv_search/find/?rectype=file&limit=2500",
+  "coordinatesSource": "https://asd.gsfc.nasa.gov/archive/galex/surveys/NGS.html",
+  "fields": {
+    "NGC7793": [
+      359.457083,
+      -32.591667
+    ],
+    "NGC1313": [
+      49.565833,
+      -66.498056
+    ],
+    "NGC1407": [
+      55.049167,
+      -18.58
+    ],
+    "NGC1800": [
+      76.605833,
+      -31.954167
+    ],
+    "NGC2090": [
+      86.758333,
+      -34.250833
+    ],
+    "NGC2207": [
+      94.091667,
+      -21.372778
+    ]
+  },
+  "releaseCutoff": "2026-12-01",
+  "halfWidthDeg": 0.8,
+  "exposureSeconds": [
+    45,
+    180
+  ],
+  "maxSeparationSeconds": 600,
+  "maxCentreSeparationDeg": 0.12,
+  "excludedProgrammes": [
+    "2012B-0001",
+    "2014A-0390",
+    "2018A-0909",
+    "2023A-248307"
+  ],
+  "finderSha256": "261b003803284043c19731e4bdae2d4dea8cf49d2c395a59c6ffa674ae3daacd",
+  "priorResultSha256": "d1bea14b9612ca85d070cc58a3956d5f4356d7d85732a962e57dcc7b2b1c0fef",
+  "method": "Use the v437 exact SCI/DQ and same programme, night and exposure checks. Exclude the NGC7793 date already evaluated. Rank metadata-only pairs, first preferring a second NGC7793 night, then a different field from a previously unused programme. Keep the best pair per field, programme and night, including rejected fallback decisions. If NGC7793 has no second night, explicitly distinguish the different-field fallback.",
+  "scope": "Metadata only. No scientific inference when there is no second night on the same field. Preserve exact metadata and justify later WCS and catalogue gates before reading pixel measurements.",
+  "raWrap": "Split boxes crossing 0 or 360 degrees in two requests and join by immutable exposure identity before pairing."
+}

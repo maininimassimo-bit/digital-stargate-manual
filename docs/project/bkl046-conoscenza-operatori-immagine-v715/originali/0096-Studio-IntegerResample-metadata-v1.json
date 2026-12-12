@@ -1,0 +1,302 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_GEOMETRY_METADATA_AND_PREVIEW_REJECTION",
+  "verification": {
+    "file": "Verifica-IntegerResample-metadata-v1.json",
+    "sha256": "e38f06cd61eaefbc16c3a6ab4e172621259d25c5e536753821a3210fff4d9102"
+  },
+  "findings": [
+    "Seven process attempts:five successful main-view cases andtwo rejected preview attempts. Initial preview exception retained; follow-up captures unchanged main pixels/keywords/preview after rejection.25 execution/pixel/metadata/serialization checks pass.",
+    "Downsample2 changes XPIXSZ/YPIXSZ3.76 to7.52, upsample2 to1.88. Synthetic CRPIX/CRVAL/CTYPE/CD keywords are removed on geometry change; EXPTIME120,GAIN1.5,FOCALLEN500 remain unchanged.",
+    "Geometry changes delete the owned preview. Identity preserves keywords and preview. Preview application throws an explicit cannot-execute error; follow-up main output remains unchanged.",
+    "forceResolution=false preserves72x72 pixels/inch despite requested300x150. forceResolution=true writes300x150 to XISF for both identity and downsample. Identity-resolution leaves samples unchanged.",
+    "Print resolution does not establish angular scale or new image detail. Rescaled pixel-size metadata and retained gain are descriptive metadata behaviors, not proof of physical detector rebinnig or noise-unit correctness."
+  ],
+  "metrics": [
+    {
+      "case": "down",
+      "executed": true,
+      "beforeKeywords": {
+        "XPIXSZ": "3.76",
+        "YPIXSZ": "3.76",
+        "FOCALLEN": "500",
+        "EXPTIME": "120",
+        "GAIN": "1.5",
+        "CRPIX1": "33",
+        "CRPIX2": "33",
+        "CRVAL1": "180",
+        "CRVAL2": "45",
+        "CTYPE1": "'RA---TAN'",
+        "CTYPE2": "'DEC--TAN'",
+        "CD1_1": "-0.00043",
+        "CD2_2": "0.00043"
+      },
+      "afterKeywords": {
+        "XPIXSZ": "7.52",
+        "YPIXSZ": "7.52",
+        "FOCALLEN": "500",
+        "EXPTIME": "120",
+        "GAIN": "1.5"
+      },
+      "previewCountBefore": 1,
+      "previewCountAfter": 0,
+      "inputResolution": {
+        "horizontal": "72",
+        "vertical": "72",
+        "unit": "inch"
+      },
+      "outputResolution": {
+        "horizontal": "72",
+        "vertical": "72",
+        "unit": "inch"
+      },
+      "outputShape": [
+        32,
+        32
+      ]
+    },
+    {
+      "case": "up",
+      "executed": true,
+      "beforeKeywords": {
+        "XPIXSZ": "3.76",
+        "YPIXSZ": "3.76",
+        "FOCALLEN": "500",
+        "EXPTIME": "120",
+        "GAIN": "1.5",
+        "CRPIX1": "33",
+        "CRPIX2": "33",
+        "CRVAL1": "180",
+        "CRVAL2": "45",
+        "CTYPE1": "'RA---TAN'",
+        "CTYPE2": "'DEC--TAN'",
+        "CD1_1": "-0.00043",
+        "CD2_2": "0.00043"
+      },
+      "afterKeywords": {
+        "XPIXSZ": "1.88",
+        "YPIXSZ": "1.88",
+        "FOCALLEN": "500",
+        "EXPTIME": "120",
+        "GAIN": "1.5"
+      },
+      "previewCountBefore": 1,
+      "previewCountAfter": 0,
+      "inputResolution": {
+        "horizontal": "72",
+        "vertical": "72",
+        "unit": "inch"
+      },
+      "outputResolution": {
+        "horizontal": "72",
+        "vertical": "72",
+        "unit": "inch"
+      },
+      "outputShape": [
+        130,
+        130
+      ]
+    },
+    {
+      "case": "identity",
+      "executed": true,
+      "beforeKeywords": {
+        "XPIXSZ": "3.76",
+        "YPIXSZ": "3.76",
+        "FOCALLEN": "500",
+        "EXPTIME": "120",
+        "GAIN": "1.5",
+        "CRPIX1": "33",
+        "CRPIX2": "33",
+        "CRVAL1": "180",
+        "CRVAL2": "45",
+        "CTYPE1": "'RA---TAN'",
+        "CTYPE2": "'DEC--TAN'",
+        "CD1_1": "-0.00043",
+        "CD2_2": "0.00043"
+      },
+      "afterKeywords": {
+        "XPIXSZ": "3.76",
+        "YPIXSZ": "3.76",
+        "FOCALLEN": "500",
+        "EXPTIME": "120",
+        "GAIN": "1.5",
+        "CRPIX1": "33",
+        "CRPIX2": "33",
+        "CRVAL1": "180",
+        "CRVAL2": "45",
+        "CTYPE1": "'RA---TAN'",
+        "CTYPE2": "'DEC--TAN'",
+        "CD1_1": "-0.00043",
+        "CD2_2": "0.00043"
+      },
+      "previewCountBefore": 1,
+      "previewCountAfter": 1,
+      "inputResolution": {
+        "horizontal": "72",
+        "vertical": "72",
+        "unit": "inch"
+      },
+      "outputResolution": {
+        "horizontal": "72",
+        "vertical": "72",
+        "unit": "inch"
+      },
+      "outputShape": [
+        65,
+        65
+      ]
+    },
+    {
+      "case": "identity_resolution",
+      "executed": true,
+      "beforeKeywords": {
+        "XPIXSZ": "3.76",
+        "YPIXSZ": "3.76",
+        "FOCALLEN": "500",
+        "EXPTIME": "120",
+        "GAIN": "1.5",
+        "CRPIX1": "33",
+        "CRPIX2": "33",
+        "CRVAL1": "180",
+        "CRVAL2": "45",
+        "CTYPE1": "'RA---TAN'",
+        "CTYPE2": "'DEC--TAN'",
+        "CD1_1": "-0.00043",
+        "CD2_2": "0.00043"
+      },
+      "afterKeywords": {
+        "XPIXSZ": "3.76",
+        "YPIXSZ": "3.76",
+        "FOCALLEN": "500",
+        "EXPTIME": "120",
+        "GAIN": "1.5",
+        "CRPIX1": "33",
+        "CRPIX2": "33",
+        "CRVAL1": "180",
+        "CRVAL2": "45",
+        "CTYPE1": "'RA---TAN'",
+        "CTYPE2": "'DEC--TAN'",
+        "CD1_1": "-0.00043",
+        "CD2_2": "0.00043"
+      },
+      "previewCountBefore": 1,
+      "previewCountAfter": 1,
+      "inputResolution": {
+        "horizontal": "72",
+        "vertical": "72",
+        "unit": "inch"
+      },
+      "outputResolution": {
+        "horizontal": "300",
+        "vertical": "150",
+        "unit": "inch"
+      },
+      "outputShape": [
+        65,
+        65
+      ]
+    },
+    {
+      "case": "down_resolution",
+      "executed": true,
+      "beforeKeywords": {
+        "XPIXSZ": "3.76",
+        "YPIXSZ": "3.76",
+        "FOCALLEN": "500",
+        "EXPTIME": "120",
+        "GAIN": "1.5",
+        "CRPIX1": "33",
+        "CRPIX2": "33",
+        "CRVAL1": "180",
+        "CRVAL2": "45",
+        "CTYPE1": "'RA---TAN'",
+        "CTYPE2": "'DEC--TAN'",
+        "CD1_1": "-0.00043",
+        "CD2_2": "0.00043"
+      },
+      "afterKeywords": {
+        "XPIXSZ": "7.52",
+        "YPIXSZ": "7.52",
+        "FOCALLEN": "500",
+        "EXPTIME": "120",
+        "GAIN": "1.5"
+      },
+      "previewCountBefore": 1,
+      "previewCountAfter": 0,
+      "inputResolution": {
+        "horizontal": "72",
+        "vertical": "72",
+        "unit": "inch"
+      },
+      "outputResolution": {
+        "horizontal": "300",
+        "vertical": "150",
+        "unit": "inch"
+      },
+      "outputShape": [
+        32,
+        32
+      ]
+    },
+    {
+      "case": "preview",
+      "executed": false,
+      "beforeKeywords": {
+        "XPIXSZ": "3.76",
+        "YPIXSZ": "3.76",
+        "FOCALLEN": "500",
+        "EXPTIME": "120",
+        "GAIN": "1.5",
+        "CRPIX1": "33",
+        "CRPIX2": "33",
+        "CRVAL1": "180",
+        "CRVAL2": "45",
+        "CTYPE1": "'RA---TAN'",
+        "CTYPE2": "'DEC--TAN'",
+        "CD1_1": "-0.00043",
+        "CD2_2": "0.00043"
+      },
+      "afterKeywords": {
+        "XPIXSZ": "3.76",
+        "YPIXSZ": "3.76",
+        "FOCALLEN": "500",
+        "EXPTIME": "120",
+        "GAIN": "1.5",
+        "CRPIX1": "33",
+        "CRPIX2": "33",
+        "CRVAL1": "180",
+        "CRVAL2": "45",
+        "CTYPE1": "'RA---TAN'",
+        "CTYPE2": "'DEC--TAN'",
+        "CD1_1": "-0.00043",
+        "CD2_2": "0.00043"
+      },
+      "previewCountBefore": 1,
+      "previewCountAfter": 1,
+      "inputResolution": {
+        "horizontal": "72",
+        "vertical": "72",
+        "unit": "inch"
+      },
+      "outputResolution": {
+        "horizontal": "72",
+        "vertical": "72",
+        "unit": "inch"
+      },
+      "outputShape": [
+        65,
+        65
+      ]
+    }
+  ],
+  "limitations": [
+    "Synthetic keyword collection is not a verified astrometric solution; no plate solving, WCS reconstruction or celestial accuracy tested.",
+    "Image properties, masks and mask references, RGB, metric print units and other factors remain untested.",
+    "First preview rejection lacks post-error observations; unchanged state established only by dedicated follow-up.",
+    "No random fields added; metadata contracts do not establish scientific workflow acceptance."
+  ],
+  "archive": "Prove-IntegerResample-metadata-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

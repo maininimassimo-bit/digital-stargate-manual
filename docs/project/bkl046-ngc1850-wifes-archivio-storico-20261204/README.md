@@ -1,0 +1,9 @@
+# BKL-046 · NGC 1850 · Identificazione delle osservazioni WiFeS del 2018
+
+Le pose aggiuntive di NGC 1850 risalgono al 10–13 settembre 2018. La tesi di Dalgleish identifica quattro campi analizzati (WAGGS, 1, 2 e 3), e Saracino et al. attribuiscono il programma aggiuntivo a G. Da Costa. Il campo 1 è prioritario per verificare la copertura di Gaia 4661271076597871488, sorgente 617, sulla base della precedente georeferenziazione della figura di puntamento. [Tesi, p. 78](https://researchonline.ljmu.ac.uk/id/eprint/13378/1/2020dalgleishphd.pdf#page=100) · [Saracino et al., §2](https://doi.org/10.1093/mnras/stad2706)
+
+L'archivio Data Central del telescopio ANU 2,3 m copre le osservazioni a partire dall'inizio delle operazioni automatizzate nel 2022. La campagna del 2018 precede quel perimetro. La tabella A1 di Saracino et al. contiene 27 sistemi con orbita vincolata, tra cui i controlli 47 e 260. La 617 è assente da questo sottoinsieme. La presenza di 617 nelle estrazioni complete WiFeS resta da verificare. [Data Central, ADASS 2026](https://pretalx.adass.org/media/adass2026/submissions/9ZVATZ/resources/a1_ADASS_2026_Archive_Pos_cXfXeQo.pdf) · [Saracino et al., tabella A1](https://researchonline.ljmu.ac.uk/id/eprint/21390/8/A%20closer%20look%20at%20the%20binary%20content%20of%20NGC%201850.pdf#page=22)
+
+La richiesta di reperimento identifica il campo 1, le notti e il programma. L'ingresso preferito è un cubo ridotto R7000 per singola esposizione con WCS, varianza e maschere disponibili. In alternativa serve lo spettro individuale estratto, con identificazione Gaia e provenienza per esposizione. La replica del riscontro ha prodotto lo SHA-256 636c0f1de37912b0865b71c39edb2a9465564ec91809c1b8ed1c578146c569f8. I PDF di riferimento sono archiviati su H:. Cubi acquisiti in questo passaggio: zero.
+
+[Verifica riproducibile](verifica.py) · [Riscontro](riscontro.json)

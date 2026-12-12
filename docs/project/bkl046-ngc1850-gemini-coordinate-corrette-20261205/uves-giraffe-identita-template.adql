@@ -1,0 +1,1 @@
+SELECT TOP 400 dp_id,prog_id,instrument,ob_id,tpl_start,tpl_expno,tpl_nexp,date_obs,release_date,target FROM dbo.raw WHERE dp_cat='SCIENCE' AND prog_id IN ('093.D-0438(A)','117.2ACN.001') AND instrument IN ('GIRAFFE','UVES') ORDER BY date_obs

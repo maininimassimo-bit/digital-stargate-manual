@@ -1,0 +1,67 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_SIGNAL_APERTURE_RECONSTRUCTION_NOT_PHOTOMETRIC_ADMISSION",
+  "findings": [
+    "Signal and signalCount independently reconstructed on40 existing fits from8 fields,using positive residual pixels inside an axis-aligned ellipse with radii kf*sx+1,kf*sy+1 and growth1. Count matches exactly;max signal error below6e-17.",
+    "296checks pass:176 inherited integrity/flux checks plus120 new signal/count/subset checks. Exact extracted archive replay;no new calls or independent fields.",
+    "Rotating the aperture by fitted theta changes selected pixels in20/40 cases. Axis-aligned reconstruction matches observed counts/signal;this is a measured numeric contract,not a claim about optimal aperture shape.",
+    "Mean signal/total truth ranges0.98014..1.01712 across5models,while signal/geometric-aperture truth ranges1.01120..1.04018. Geometric aperture contains0.96927..0.97782 of total source. Near-unity total ratio can conceal opposing aperture loss and within-aperture measurement excess.",
+    "SignalCount counts positive selected pixels rather than all geometric ellipse pixels. Both fitted geometry and observed residual signs affect membership.",
+    "No automatic promotion of signal to unbiased photometry. Aperture,background,selection and missing-source denominators remain necessary in decision metrics."
+  ],
+  "summary": [
+    {
+      "mode": "Gaussian",
+      "fields": 8,
+      "meanNativeSignalToFullTruth": 0.9801420592045768,
+      "meanNativeSignalToApertureTruth": 1.0112035145543543,
+      "meanGeometricSourceFraction": 0.9692655976902103,
+      "rotatedMaskDiffersFields": 4
+    },
+    {
+      "mode": "Moffat25",
+      "fields": 8,
+      "meanNativeSignalToFullTruth": 1.0171153946291986,
+      "meanNativeSignalToApertureTruth": 1.0401762061810957,
+      "meanGeometricSourceFraction": 0.9778222783871792,
+      "rotatedMaskDiffersFields": 5
+    },
+    {
+      "mode": "Moffat4",
+      "fields": 8,
+      "meanNativeSignalToFullTruth": 0.9989423760399962,
+      "meanNativeSignalToApertureTruth": 1.0245336218197783,
+      "meanGeometricSourceFraction": 0.9750148063448986,
+      "rotatedMaskDiffersFields": 3
+    },
+    {
+      "mode": "Moffat6",
+      "fields": 8,
+      "meanNativeSignalToFullTruth": 0.9909881927737803,
+      "meanNativeSignalToApertureTruth": 1.0185832380837179,
+      "meanGeometricSourceFraction": 0.9728976728816081,
+      "rotatedMaskDiffersFields": 5
+    },
+    {
+      "mode": "MoffatA",
+      "fields": 8,
+      "meanNativeSignalToFullTruth": 0.9864645822433978,
+      "meanNativeSignalToApertureTruth": 1.0152428915458682,
+      "meanGeometricSourceFraction": 0.9716392315027637,
+      "rotatedMaskDiffersFields": 3
+    }
+  ],
+  "limitations": [
+    "Selected nearly circular noisy Gaussian source,interior regions and five model families;strong ellipticity and growth changes require native tests.",
+    "SignalCount counts positive selected pixels,not all geometric aperture pixels. Pixel membership changes with fitted parameters and observed data.",
+    "Agreement with native arithmetic does not establish unbiased total-source flux or calibrated uncertainty. Known aperture/full truth comparisons are oracle diagnostics.",
+    "No new independent fields,model training or runtime activation."
+  ],
+  "verification": {
+    "file": "Verifica-PSF-signal-v1.json",
+    "sha256": "08041bf1d7b10675964d0b138e377f447ad1f5e4850926dc4eaaa6451b8a60bb"
+  },
+  "archive": "Prove-PSF-signal-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

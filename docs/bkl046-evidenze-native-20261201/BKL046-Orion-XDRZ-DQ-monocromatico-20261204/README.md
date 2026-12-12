@@ -1,0 +1,13 @@
+# BKL-046 · Maschera DQ monocromatica per il confronto XDRZ
+
+Il pacchetto contiene due immagini testimone sintetiche e sei coppie di ritagli scientifici di Orione, una quieta e una con perturbazione nei soli fotositi già esclusi dalla DQ. I sei ritagli coprono tutte le otto configurazioni precedentemente escluse dal confronto senza maschera. La generazione legge le impronte del serializzatore e dell'header PCL installati e rilegge ogni RejectionMap XDRZ da 33 × 33 pixel, a un canale, con il bit di esclusione 0x04. Il bit 0x40 resta un controllo riservato. L'uso di 0x04 è una codifica di test per trasportare la selezione DQ, senza attribuzione fisica alla causa dei flag ACS.
+
+Nel motore offline, applicare la maschera nelle coordinate del rivelatore rende identiche le aperture ricostruite sulle due versioni di ciascun ritaglio. Senza maschera, la perturbazione sposta il rateo da 0,00506 a 0,71134 punti percentuali rispetto al riferimento mascherato. L'implementazione alternativa con indice della maschera arrotondato nelle coordinate di riferimento produce pesi e campioni diversi in tutti e otto i casi. Resta da determinare quale convenzione usa la build nativa.
+
+Il testimone sintetico usa una traslazione asimmetrica e tre punti di controllo. A scala 1 e 2, l'oracolo a intersezione di rettangoli separa la maschera applicata sul rivelatore, quella applicata sul riferimento e la maschera ignorata. Il valutatore normalizza i pesi sul punto di controllo non mascherato, richiede la stessa classificazione a entrambe le scale e verifica che il bit riservato riproduca il controllo senza maschera. Le due repliche riconoscono i due modelli simulati e respingono dieci alterazioni, fra cui la maschera ignorata, esiti diversi fra scale, peso nullo, build errata o coordinate diverse.
+
+Le direzioni delle matrici e i punti del testimone usano una convenzione matematica dichiarata. Il primo passaggio nativo deve verificare i controlli senza maschera e l'origine rispetto al reticolo effettivo prima di interpretare i casi mascherati. Le prove offline non attestano la convenzione di PixInsight o l'ammissione R4. Nessuna prova PixInsight è stata avviata.
+
+Per riprodurre, usare verifica.py con radice archivio, cartella nuova di uscita, runtime Astropy/NumPy, runtime Drizzle e radice dell'installazione PixInsight. Per il collaudo numerico usare valuta.py test con lo ZIP e un file di esito nuovo. Le due repliche producono gli stessi byte. Lo ZIP è archiviato su H con SHA-256 262afd3ea4c13defd92e7a32eebc31960a2a466606a9077fa3282b39c6625d80.
+
+[Controllo precedente del supporto](../BKL046-Orion-Drizzle-riferimento-nativo-20261204/README.md)

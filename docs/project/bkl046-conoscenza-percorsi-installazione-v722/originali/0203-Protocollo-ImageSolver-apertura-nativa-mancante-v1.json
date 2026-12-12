@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-13",
+  "status": "FROZEN_BEFORE_NATIVE_MISSING_FILE_OPEN",
+  "parentMainProtocolSha256": "a95fc575f1ce82f4843afda3e4c88a1880016d83696fc0f28dd309e06894bc60",
+  "documentation": {
+    "path": "C:\\Program Files\\PixInsight\\doc\\pjsr\\objects\\ImageWindow\\ImageWindow.html",
+    "sha256": "8223d0a4e614e921fa145363fc8ee3502d65398abc67590b72c177d39e9904b7",
+    "readRanges": [
+      [
+        1699,
+        1718
+      ],
+      [
+        2216,
+        2249
+      ]
+    ],
+    "contract": "open returns hidden windows per image and throws iffilecannotopen;forceClose immediately destroyswindow resources."
+  },
+  "cases": [
+    "Direct realImageWindow.open onownedmissingFITSpathexpectedexception",
+    "Originalmain withonlyopen adapter callingrealnativeAPI,allsolver/preferences/windows/dialogsremainingdoubles;missingA thenmissingB;expectedcaughtopenerror followednullcleanupTypeError andBunattempted"
+  ],
+  "ownership": "Unique ownedrun directory;File.exists mustfalse beforeeachopen;no realfilesoruserimages opened.",
+  "limits": [
+    "Missinglocalfile failure only;not realformatdecode,network/OOM/abort/nativeforceCloseexception modes.",
+    "Originalmainotherdependencies remaincontrolled;no numericalastrometry orsettingspersist."
+  ],
+  "newIndependentNoiseFields": 0,
+  "activatedInPortal": false
+}

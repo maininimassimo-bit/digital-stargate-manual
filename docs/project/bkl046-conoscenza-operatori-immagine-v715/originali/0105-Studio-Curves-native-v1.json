@@ -1,0 +1,195 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_CURVES_LINEAR_AND_IDENTITY",
+  "verification": {
+    "file": "Verifica-Curves-native-v1.json",
+    "sha256": "3e4006582de3ac92e5a04fe52ba723b3dfeabb9790e89253c710ad5f1ebc5a4d"
+  },
+  "findings": [
+    "Seven native monoFloat64 cases: identity with Linear,CubicSpline,AkimaSubsplines; linear contrast,inversion,constant and plateau.21 execution/save/reopen,raw finite pixel and independent interpolation checks pass.",
+    "For selected linear curves, persisted pixels match independent piecewise interpolation within1.12e-16. Identity is exact for all three selected interpolation modes; this does not validate nontrivial cubic or Akima curves.",
+    "Explicit decreasing control points yield1-x. This is intensity inversion, not a test of the UI Invert Curve command.",
+    "A constant0.4 curve reduces4095 distinct input values to1. The plateau curve maps1639 samples to0.5 and reduces distinct values to2457. Finite bounded output does not imply preservation of signal distinctions.",
+    "Nonidentity curves change intensity sums. No claim of flux preservation, resolution improvement or scientific acceptance."
+  ],
+  "metrics": [
+    {
+      "case": "identity_linear",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "interpolation": 1,
+      "oracleError": 0.0,
+      "inputUnique": 4095,
+      "outputUnique": 4095,
+      "outputMin": 0.0,
+      "outputMax": 1.0,
+      "samplesAtHalf": 1,
+      "inputSum": 2051.2970085470088,
+      "outputSum": 2051.2970085470088
+    },
+    {
+      "case": "identity_cubic",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "interpolation": 0,
+      "oracleError": 0.0,
+      "inputUnique": 4095,
+      "outputUnique": 4095,
+      "outputMin": 0.0,
+      "outputMax": 1.0,
+      "samplesAtHalf": 1,
+      "inputSum": 2051.2970085470088,
+      "outputSum": 2051.2970085470088
+    },
+    {
+      "case": "identity_akima",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "interpolation": 2,
+      "oracleError": 0.0,
+      "inputUnique": 4095,
+      "outputUnique": 4095,
+      "outputMin": 0.0,
+      "outputMax": 1.0,
+      "samplesAtHalf": 1,
+      "inputSum": 2051.2970085470088,
+      "outputSum": 2051.2970085470088
+    },
+    {
+      "case": "contrast",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.25,
+          0.1
+        ],
+        [
+          0.75,
+          0.9
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "interpolation": 1,
+      "oracleError": 0.0,
+      "inputUnique": 4095,
+      "outputUnique": 4095,
+      "outputMin": 0.0,
+      "outputMax": 1.0,
+      "samplesAtHalf": 1,
+      "inputSum": 2051.2970085470088,
+      "outputSum": 2051.4188034188037
+    },
+    {
+      "case": "invert",
+      "points": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "interpolation": 1,
+      "oracleError": 0.0,
+      "inputUnique": 4095,
+      "outputUnique": 4095,
+      "outputMin": 0.0,
+      "outputMax": 1.0,
+      "samplesAtHalf": 1,
+      "inputSum": 2051.2970085470088,
+      "outputSum": 2044.7029914529915
+    },
+    {
+      "case": "constant",
+      "points": [
+        [
+          0,
+          0.4
+        ],
+        [
+          1,
+          0.4
+        ]
+      ],
+      "interpolation": 1,
+      "oracleError": 0.0,
+      "inputUnique": 4095,
+      "outputUnique": 1,
+      "outputMin": 0.4,
+      "outputMax": 0.4,
+      "samplesAtHalf": 0,
+      "inputSum": 2051.2970085470088,
+      "outputSum": 1638.4000000000003
+    },
+    {
+      "case": "plateau",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.3,
+          0.5
+        ],
+        [
+          0.7,
+          0.5
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "interpolation": 1,
+      "oracleError": 1.1102230246251565e-16,
+      "inputUnique": 4095,
+      "outputUnique": 2457,
+      "outputMin": 0.0,
+      "outputMax": 1.0,
+      "samplesAtHalf": 1639,
+      "inputSum": 2051.2970085470088,
+      "outputSum": 2051.161680911681
+    }
+  ],
+  "limitations": [
+    "Normalized64x64 monoFloat64 ramp and seven configurations only. Nontrivial cubic/Akima interpolation, overshoot, signed/out-of-range input, integer formats and masks remain untested.",
+    "RGB and alpha channel order, HSV/saturation behavior and the previously recorded S/H documentation discrepancy remain unresolved by this study.",
+    "UI Invert Curve, noise statistics, PSF/photometry and astronomical visual acceptance are not tested."
+  ],
+  "archive": "Prove-Curves-native-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "BKL046-F656N-30Dor-frozen-validation-v702",
+  "geometrySha256": "ca770c46bb91dd5b54395e0df87cc2a7afd699689cba55bd78a62517b43cbfe9",
+  "selectionSha256": "4299f246b8c1ef473edfc62eea755d579283f9ec51c96415f8e4fa2d8251a169",
+  "calibrationSha256": "5f5638c53db0eacf93eadcbc870de2621d2876dd249167566ad7ecd51c0b1984",
+  "verificationPairs": [
+    {
+      "name": "oct20-oct27",
+      "input": "ib6wd1rrq",
+      "reference": "ib6wr8jhq"
+    },
+    {
+      "name": "oct22-oct26",
+      "input": "ib6wd4kvq",
+      "reference": "ib6wd6e9q"
+    }
+  ],
+  "apertureRadiusPixels": 3,
+  "minimumPerEstimationAndTest": 20,
+  "sourceSelection": "Use the pinned Gaia cone, G 14-20, RUWE <=1.4 and no Gaia neighbor within 0.7 arcsec and 2.5 magnitudes. Use the v699 compensated aperture and DQ rules on UVIS2.",
+  "calibration": "Transfer all four frozen scalar and relative-floor NGC 1850 v700 calibrations. Estimate only the target zero point on the fixed estimation blocks. Leave reserved blocks unused.",
+  "score": "Covered count, median and P90 half-width, interval score and insufficient-support outcomes. Account for repeated stars across the two pairs."
+}

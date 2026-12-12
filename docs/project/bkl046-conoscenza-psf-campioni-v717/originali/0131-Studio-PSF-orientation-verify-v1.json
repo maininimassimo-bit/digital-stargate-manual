@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-13",
+  "status": "FROZEN_ENDPOINT_INDEPENDENT_SEED_REPLICATION_SCOPED_ONLY",
+  "findings": [
+    "Twelve new independent shot/read fields generated under a frozen protocol;each exact transpose creates its paired90degree image.24native Gaussian fits,12independent pairs,12derived images. Seeds46018200..46018211 disjoint from precedingPSF development seeds.",
+    "Fixed endpoint:both orientations detected with valid fit and normalized signal0-signal90>0.05. Missing/failed pairs count as nonsuccess. Sample size12 andcritical10 chosen from one-sidedalpha0.025,power>=0.8 atsuccessprobability0.9 before draws. Diagnostic contrast is not a workflow acceptance gate.",
+    "All12 pairs satisfy endpoint,no missing measurements. One-sided binomialp0.000244140625 rejects probability-of-success<=0.5 in this fixed protocol. Differences range0.0986483..0.1300142 of true total source signal.",
+    "All72 technical checks pass,including exact primary RNG replay,raw pixels and exact within-pair transpose. Archive analysis replay is exact.",
+    "Independent-seed confirmation supports the scoped orientation restriction;it does not validate other morphologies,noise models,photometric uncertainty or an operational selector."
+  ],
+  "endpoint": {
+    "successes": 12,
+    "independentPairs": 12,
+    "missingPairMeasurements": 0,
+    "oneSidedBinomialP": 0.000244140625,
+    "predeclaredCriticalCount": 10,
+    "rejectNull": true,
+    "null": "Probability of pair success <=0.5 for this fixed scene/noise protocol"
+  },
+  "pairDifferences": [
+    0.1300142304574925,
+    0.1159984314103325,
+    0.11705582092282985,
+    0.11343699981078281,
+    0.11598897673202313,
+    0.11508320265105332,
+    0.10891409912756844,
+    0.1078209781397923,
+    0.09864826237858726,
+    0.11873722096497419,
+    0.11298561251449313,
+    0.11844082737965178
+  ],
+  "newIndependentVerificationNoiseFields": 12,
+  "derivedTransposedImages": 12,
+  "newNativeCalls": 24,
+  "limitations": [
+    "New seeds,not held-out morphology or broad scientific workflow validation.",
+    "Paired transposition preserves noise dependence intentionally;threshold and settings frozen before generation.",
+    "No proof of unbiased photometry,noise-model generality or calibrated workflow acceptance. The5percentage-point contrast is a frozen diagnostic endpoint,not a quality gate.",
+    "Observed orientation images in a pair share transposed shot/read noise;only pairs are independent.",
+    "Protocol was frozen before generation;analyzer written after native launch from the explicit frozen endpoint definition."
+  ],
+  "verification": {
+    "file": "Verifica-PSF-orientation-verify-v1.json",
+    "sha256": "74961e9eaed7e31e01ed4082f2f1278f07d6c92a23bd000efde786a5c13e75df"
+  },
+  "archive": "Prove-PSF-orientation-verify-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

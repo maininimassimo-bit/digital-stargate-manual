@@ -1,0 +1,1 @@
+SELECT TOP 1000 dp_id,instrument,dp_tech,ra,dec,object,prog_id,ob_id,ob_name,tpl_start,date_obs,obs_mode,ins_mode,grat_path,lambda_min,lambda_max,release_date,access_estsize,access_url FROM dbo.raw WHERE dp_cat='SCIENCE' AND prog_id='117.2ACN.001' AND CONTAINS(s_region,CIRCLE('ICRS',77.168554053375,-68.765457977402,0.25))=1 ORDER BY date_obs,dp_id

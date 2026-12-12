@@ -1,0 +1,23 @@
+{
+  "schema": "BKL046_TRANSFER_DECAM_GAIA_COLOR_V1",
+  "parentResultSha256": "6b0fefb8b9cbb4eadeb69cb7245115239f1cfd850a406453c62f4475fba27f76",
+  "target": "Predict DECam instrumental g-r from Gaia BP-RP in NGC253, with slope fit only on NGC1291 and five target stars for a zero point.",
+  "primaryEstimator": "fixed-0 g-r for radius 5 pixels",
+  "sensitivityEstimators": [
+    "fixed-1",
+    "fixed-2",
+    "centroid-0",
+    "centroid-1",
+    "centroid-2"
+  ],
+  "sensitivityApertures": [
+    2,
+    3,
+    5
+  ],
+  "train": "OLS across NGC1291 observations after centering x and y within each of N27, N18 and N31. No NGC253 row enters slope fit. The 18 repeated Gaia sources are not independent replicates.",
+  "primaryAnchors": "Five lowest SHA-256 digests of the ASCII Gaia source ID among the frozen NGC253 12, in hash order. Remaining seven targets are held out. The same split applies to all estimators.",
+  "targetIntercept": "Mean observed g-r minus slope times BP-RP on target anchors only. Constant baseline uses the same anchor mean g-r and slope zero.",
+  "anchorSensitivity": "Enumerate all 792 five-star anchor subsets only for the primary estimator. Report distribution of holdout RMSE, target count and proportion improving over the five-anchor constant baseline. Splits share stars and are not independent.",
+  "limits": "Instrumental transformation on one external field and one pair. Anchor colors are supplied and do not estimate the slope. No absolute calibration, additional data, causal isolation of atmosphere or promotion of scientific closure."
+}

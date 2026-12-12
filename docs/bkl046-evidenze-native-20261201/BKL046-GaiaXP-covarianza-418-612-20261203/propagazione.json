@@ -1,0 +1,106 @@
+{
+  "manifestSha256": "e852b417c5d679a1d8852d1e8842ce97b2ce7c14c0a9489b2bb561ec817d4220",
+  "modelSha256": "3ee2f70a8f0d54de450963354674bd72ab8c00cc5b96d40bbd271c2e4bd8b05d",
+  "nominalDifferentialMag": {
+    "signed": -0.06076207635618652,
+    "clipped": -0.5921124431391969
+  },
+  "linearPairSigmaMag": 0.5092265499211307,
+  "sources": {
+    "418": {
+      "catalog": "4014256896483509888",
+      "corrMin": [
+        0.047546200023002874,
+        0.0963101210118199
+      ],
+      "compare": {
+        "flux": {
+          "scaleModelOverCatalogue": 0.9999999739823396,
+          "relativeRMS": 1.6876268838883567e-06
+        },
+        "sigma": {
+          "scaleModelOverCatalogue": 1.000000037118874,
+          "relativeRMS": 4.2834201179076357e-07
+        }
+      },
+      "lin": {
+        "bpRpUncorrelatedSigmaMag": 0.38928630502028455,
+        "bpRpUnknownCrossSigmaRangeMag": [
+          0.38928630502028455,
+          0.38928630502028455
+        ],
+        "diagonalSampleSigmaMag": 0.41548360712291704,
+        "componentSigmasMag": [
+          0.38928630502028455,
+          0.0
+        ]
+      }
+    },
+    "612": {
+      "catalog": "4014222605464881408",
+      "corrMin": [
+        0.06388894067136579,
+        0.08299444139924494
+      ],
+      "compare": {
+        "flux": {
+          "scaleModelOverCatalogue": 0.9999999691341254,
+          "relativeRMS": 1.6498220109715886e-06
+        },
+        "sigma": {
+          "scaleModelOverCatalogue": 1.000000023101374,
+          "relativeRMS": 4.451485804743129e-07
+        }
+      },
+      "lin": {
+        "bpRpUncorrelatedSigmaMag": 0.32828014236050257,
+        "bpRpUnknownCrossSigmaRangeMag": [
+          0.32828014236050257,
+          0.32828014236050257
+        ],
+        "diagonalSampleSigmaMag": 0.47230740758648593,
+        "componentSigmasMag": [
+          0.32828014236050257,
+          0.0
+        ]
+      }
+    }
+  },
+  "monteCarlo": {
+    "seed": 418612,
+    "attempted": 20000,
+    "nonPositiveRejected": 5,
+    "conditionalIndependence": [
+      "BP/RP",
+      "between sources"
+    ],
+    "probabilities": [
+      0.025,
+      0.16,
+      0.5,
+      0.84,
+      0.975
+    ],
+    "signedMag": [
+      -1.195960110583324,
+      -0.5844271155848586,
+      -0.06188592413151439,
+      0.4651366626143927,
+      1.0074566957595668
+    ],
+    "clippedMag": [
+      -1.2020106913431226,
+      -0.8254744014734164,
+      -0.4628668391671319,
+      -0.10333326394747104,
+      0.251078329492489
+    ],
+    "pairedClippingShiftMag": [
+      -1.1624222514230071,
+      -0.7220209635837286,
+      -0.3983530103824101,
+      -0.08494881124736904,
+      0.33299317651126237
+    ]
+  }
+}

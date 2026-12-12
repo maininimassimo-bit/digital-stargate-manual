@@ -1,0 +1,109 @@
+{
+  "date": "2026-10-13",
+  "status": "SEEDED_POISSON_READ_NOISE_ABE_DEVELOPMENT",
+  "verification": {
+    "file": "Verifica-ABE-noise-v1.json",
+    "sha256": "9fb3f1fd1d419526b61061220ba8c8321eefa883f3cd1df5023c9f26bbb1f26c"
+  },
+  "findings": [
+    "32 native ABE normalized-subtraction calls reuse16 newly generated sensor fields:8 background controls and8 centered integrated-Gaussian sources. Each field is processed at degrees1 and4.192 numerical/provenance checks pass. Distinct seeds and generator/configuration hashes were saved before native execution.",
+    "Ideal forward model:lambda=10000*(background+signal)+2 dark electrons;Poisson draw followed by independent Gaussian read noise sigma5 electrons;gain2 e-/ADU and bias100 ADU. Analysis input removes known bias and expected dark level and normalizes by10000. Dark shot variance remains. ADC quantization,clipping and nonlinear response explicitly omitted.",
+    "All saved counts/read-noise arrays and inputs regenerate exactly with NumPy2.3.5 PCG64. Field-level standardized moments are descriptive,not independent proof of RNG distribution or calibrated noise estimation. Source and control fields have independent seeds;degrees share exact input fields.",
+    "Central64 mean response fractions over8 source-control pairs are0.54332837 (sampleSD0.01631343) for degree1 and0.05518782 (sampleSD0.01396679) for degree4. Untreated difference averages1.00058391 (sampleSD0.00622772). These are truth-assisted finite-scene responses,not universal recovery fractions.",
+    "Whole-field degree4 response mean is-0.33640378 with sampleSD0.65539831 and range-1.46841334 to0.70078155;degree1 mean0.00339914 with sampleSD0.03275584. Control residual aperture-sum SD is51.9035 versus1.56314. This records sensitivity of the fitted correction across realizations;it does not isolate a single internal mechanism.",
+    "Every paired degree difference is retained. Eight repeats per scene are development sample size,not power-calibrated or an independent verification campaign. Exact archive replay reproduces all analysis and draws. No model training or portal activation."
+  ],
+  "metrics": [
+    {
+      "region": "whole",
+      "degree": 1,
+      "independentReplicates": 8,
+      "meanResponseFraction": 0.0033991366637773357,
+      "sampleSDResponseFraction": 0.03275584228922732,
+      "minResponseFraction": -0.03833147070485082,
+      "maxResponseFraction": 0.049558660811024204,
+      "untreatedMeanFraction": 1.0000002861388047,
+      "untreatedSampleSDFraction": 0.008835394252179196,
+      "controlResidualApertureSumSampleSD": 1.563137401663431
+    },
+    {
+      "region": "whole",
+      "degree": 4,
+      "independentReplicates": 8,
+      "meanResponseFraction": -0.33640377752830675,
+      "sampleSDResponseFraction": 0.6553983108098342,
+      "minResponseFraction": -1.4684133430737616,
+      "maxResponseFraction": 0.7007815465549735,
+      "untreatedMeanFraction": 1.0000002861388047,
+      "untreatedSampleSDFraction": 0.008835394252179196,
+      "controlResidualApertureSumSampleSD": 51.90354526673617
+    },
+    {
+      "region": "whole",
+      "comparison": "degree4-minus-degree1_paired_on_exact_inputs",
+      "independentReplicates": 8,
+      "meanDifference": -0.3398029141920841,
+      "sampleSDDifference": 0.6689880231108227,
+      "allObservedDifferences": [
+        -0.4260896838122256,
+        -0.22610893658304515,
+        0.7167655867261847,
+        -0.7122092362860827,
+        0.37301683397842034,
+        -0.5339167851695784,
+        -1.481646741115701,
+        -0.42823435127464476
+      ]
+    },
+    {
+      "region": "central64",
+      "degree": 1,
+      "independentReplicates": 8,
+      "meanResponseFraction": 0.5433283714461434,
+      "sampleSDResponseFraction": 0.016313434596335854,
+      "minResponseFraction": 0.5211429438244581,
+      "maxResponseFraction": 0.5653764823823684,
+      "untreatedMeanFraction": 1.0005839081338292,
+      "untreatedSampleSDFraction": 0.0062277171260125335,
+      "controlResidualApertureSumSampleSD": 0.49539385090470506
+    },
+    {
+      "region": "central64",
+      "degree": 4,
+      "independentReplicates": 8,
+      "meanResponseFraction": 0.055187818296482886,
+      "sampleSDResponseFraction": 0.013966787562374404,
+      "minResponseFraction": 0.03363927524056379,
+      "maxResponseFraction": 0.07654461796610368,
+      "untreatedMeanFraction": 1.0005839081338292,
+      "untreatedSampleSDFraction": 0.0062277171260125335,
+      "controlResidualApertureSumSampleSD": 0.49696182764700375
+    },
+    {
+      "region": "central64",
+      "comparison": "degree4-minus-degree1_paired_on_exact_inputs",
+      "independentReplicates": 8,
+      "meanDifference": -0.48814055314966054,
+      "sampleSDDifference": 0.015690477778607787,
+      "allObservedDifferences": [
+        -0.49010319980376227,
+        -0.47071968272041176,
+        -0.4641525964591018,
+        -0.48506606752386205,
+        -0.49265836838819,
+        -0.4861051579895568,
+        -0.5097471827081286,
+        -0.5065721696042711
+      ]
+    }
+  ],
+  "limitations": [
+    "One noise regime,one broad source morphology and additive linear background,mono Float64. No measured flat/dark uncertainty,correlated acquisition noise,real detector calibration or astronomical validation.",
+    "Independent control/source fields are combined into8 differences;32 process calls are not32 independent sensor fields. Candidate comparisons pair degrees on exact same inputs.",
+    "No confidence coverage,scientific acceptance threshold,sample-size calibration or universal polynomial-degree ranking established.",
+    "Truth-assisted background/source identities and flux scale are available in this synthetic experiment,not automatically on real masters."
+  ],
+  "archive": "Prove-ABE-noise-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

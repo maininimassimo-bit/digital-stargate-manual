@@ -1,0 +1,7 @@
+# BKL-046 · Riscontro della disposizione MARS v334
+
+Sulla VM sono stati riletti il pacchetto v334, l'esecutore, i verbali ARB/RQ e l'autorizzazione dell'emittente. Il verificatore originale, fissato per SHA-256, accetta le firme all'istante di emissione. Usa le chiavi pubbliche già archiviate nel pacchetto v334. Oggi la stessa autorizzazione è rifiutata con RECOVERY_TIME, essendo scaduta il 2 dicembre 2026 alle 00:30:38 UTC. La directory protetta dell'esecutore per questa prenotazione è assente nella VM.
+
+Il riscontro dei byte su O: conferma che il processo PixInsight della prova interrotta è uscito a zero dopo chiusura amministrativa, osservato tramite il suo handle. Il marcatore scientifico non è stato prodotto. L'uscita riguarda PixInsight, mentre il rilascio ordinario R4 non è attestato. Sono state rilette le quattro evidenze originali del tentativo e il preflight archiviato.
+
+Il percorso v334 è specifico per la disposizione amministrativa della prenotazione interrotta. Il bootstrap v507 riguarda invece la successiva preparazione del servizio MARS. Per applicare il recupero v334 servono un'autorizzazione rinnovata dall'emittente previsto, l'installazione protetta su DSG-Shared e le verifiche sotto blocco dell'esecutore. Questa rilettura non emette autorizzazioni, non richiede ammissione e non cambia lo stato canonico. [Verifica della prenotazione corrente](../g191b2b-prerequisiti-vm-20261203/README.md)

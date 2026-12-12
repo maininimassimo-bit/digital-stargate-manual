@@ -1,0 +1,86 @@
+{
+  "byteStreamCount": 336,
+  "candidateSha256": "8da76abb38cb065fcc4a4f1438ed09c2484b44614e271a4064a409b03fd320a6",
+  "continuityTestPassed": true,
+  "extendedCensusUniqueBlockCount": 56,
+  "headerCount": 336,
+  "headerLedgerSha256": "ce1cc52032f0ef66c98fd955ea02cea4b0d109e3705e37a2f047feb0130baa04",
+  "legacyCensusUniqueBlockCount": 40,
+  "nativeAdmissionRequested": false,
+  "negativeControls": [
+    {
+      "case": "extended-telemetry-at-legacy-validation",
+      "observed": "SESSION_BLOCK_ORDER"
+    },
+    {
+      "case": "extended-design-at-frozen-bridge",
+      "observed": "FROZEN_DESIGN_PIN"
+    },
+    {
+      "case": "swapped-pair-block",
+      "observed": "SESSION_BLOCK_ORDER"
+    },
+    {
+      "case": "cross-block-link-change",
+      "observed": "F06_EXTENDED_CONNECTION_CONTINUITY"
+    },
+    {
+      "case": "changed-recorded-gap",
+      "observed": "F06_EXTENDED_GAP_SIGN"
+    }
+  ],
+  "officialValidatorsChanged": false,
+  "pins": {
+    "bridge": "1b133f44afd2d62032549ac08095c01637939acf5d02753797b1b7f79bb9d4af",
+    "fixture": "ccc64b17ebfde968c30aa29885fd5deaa7fc9fc25d9ede1bf3eb00eb780a9f38",
+    "orderVariant": "caf2bdba2d8e59496ac706b870520e0ef46c820b2902f19498025457a819dd56",
+    "reconnectAudit": "246323da9adffacf0ad75d5a8872511420d939543d1e0345947f24c468e46e16"
+  },
+  "pixInsightStarted": false,
+  "realCameraAcquired": false,
+  "schema": "BKL051_F06_EXTENDED_RECONNECT_INTAKE_FIXTURE_V1",
+  "scientificClosures": 0,
+  "telemetry": {
+    "blocks": 56,
+    "frames": 336,
+    "perSessionBlocks": {
+      "1": 28,
+      "2": 28
+    },
+    "sessions": 2
+  },
+  "timingMatrix": [
+    {
+      "columnNormalizedCondition": 1.8029613898384445,
+      "fixtureGapDifferencesMs": [
+        22,
+        -11,
+        6,
+        21,
+        -24,
+        8
+      ],
+      "maxSyntheticCoefficientError": 1.6653345369377348e-16,
+      "pairs": 6,
+      "rank": 5,
+      "residualDegreesOfFreedom": 1,
+      "session": 1
+    },
+    {
+      "columnNormalizedCondition": 1.9804515719450604,
+      "fixtureGapDifferencesMs": [
+        10,
+        -23,
+        18,
+        3,
+        -16,
+        11
+      ],
+      "maxSyntheticCoefficientError": 2.7200464103316335e-15,
+      "pairs": 6,
+      "rank": 5,
+      "residualDegreesOfFreedom": 1,
+      "session": 2
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "status": "PASS_ARCHIVE_ONLY_SPCC_PIXELS_AND_GAIN_REPLAY",
+  "archiveSha256": "6b9c449057a806699af90734e677889a9d82eac00facf5b61c3a193583909fc0",
+  "manifestSha256": "f1078090d06f0ba8ac33117cf3a4bf87b617c930ac2939846eb1dd033fdb9c7f",
+  "verifierSha256": "d9bf7044d1493da685c5421ca98d3413eec5a50421c709ef632831fdf16fcd06",
+  "filesVerified": 33,
+  "nativeXISFPixelsDecoded": 6291456,
+  "regeneratedInputPixelsExact": true,
+  "metrics": [
+    {
+      "channel": 0,
+      "pixelInferredFactor": 1.0,
+      "idealKnownGainFactor": 1.0,
+      "factorRelativeErrorVsIdeal": 0.0,
+      "maximumPixelResidualToUniformMultiplication": 0.0,
+      "min": 0.019999999552965164,
+      "max": 0.15379658341407776,
+      "outOfRangeSamples": 0
+    },
+    {
+      "channel": 1,
+      "pixelInferredFactor": 0.6363713779158477,
+      "idealKnownGainFactor": 0.6363636363636362,
+      "factorRelativeErrorVsIdeal": 1.2165296332300457e-05,
+      "maximumPixelResidualToUniformMultiplication": 4.994986466111406e-09,
+      "min": 0.012727427296340466,
+      "max": 0.12334659695625305,
+      "outOfRangeSamples": 0
+    },
+    {
+      "channel": 2,
+      "pixelInferredFactor": 0.777810222793468,
+      "idealKnownGainFactor": 0.7777777777777777,
+      "factorRelativeErrorVsIdeal": 4.1715020173249684e-05,
+      "maximumPixelResidualToUniformMultiplication": 4.3000418642469285e-09,
+      "min": 0.01555620413273573,
+      "max": 0.08546426147222519,
+      "outOfRangeSamples": 0
+    }
+  ],
+  "sourcePathsAccessed": false,
+  "nativeExecutions": 0,
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "limits": [
+    "Regeneration verifies declared point-sampled generator, not physical optical PSF.",
+    "Native replay still requires original external Gaia files and installed executable/modules.",
+    "No independent catalog truth or excluded heldout calibration stars."
+  ]
+}

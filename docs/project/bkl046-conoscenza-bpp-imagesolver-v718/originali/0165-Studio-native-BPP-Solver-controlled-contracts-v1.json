@@ -1,0 +1,169 @@
+{
+  "date": "2026-10-13",
+  "status": "ORIGINAL_PLATESOLVER_WRAPPER_CONTROLLED_DEPENDENCIES_NOT_NATIVE_ASTROMETRIC_VALIDATION",
+  "nativeBuild": 1706,
+  "receipt": {
+    "status": "COMPLETED_DIAGNOSTICS",
+    "build": 1706,
+    "scope": "Original complete PlateSolver wrapper class;ImageSolver,WCSKeywords,constants,logging andpersistence controlled;no library include,catalog,GUI,real settings orscientific solution",
+    "cases": [
+      {
+        "result": true,
+        "observationTime": 2459000,
+        "startTime": null,
+        "events": [
+          "metadata.SaveParameters",
+          "initialize",
+          "wcs.Read"
+        ],
+        "caseID": "initialize_wcs_time_fallback",
+        "status": "OBSERVED"
+      },
+      {
+        "result": true,
+        "observationTime": 2451545,
+        "startTime": null,
+        "events": [
+          "metadata.SaveParameters",
+          "initialize",
+          "wcs.Read"
+        ],
+        "caseID": "initialize_engine_time_fallback",
+        "status": "OBSERVED"
+      },
+      {
+        "result": false,
+        "observationTime": 2451545,
+        "events": [
+          "metadata.SaveParameters",
+          "initialize",
+          "warning:Error: injected initialize"
+        ],
+        "caseID": "initialize_failure_after_default_parameters",
+        "status": "OBSERVED"
+      },
+      {
+        "result": true,
+        "engine": {
+          "imageSolverDec": 13,
+          "imageSolverObservationTime": 2458000,
+          "imageSolverFocalLength": 600,
+          "imageSolverRa": 46,
+          "imageSolverPixelSize": 5,
+          "imageSolverForceDefaults": false,
+          "platesolveFallbackManual": false
+        },
+        "events": [
+          "solveImage",
+          "config.SaveSettings",
+          "config.SaveParameters",
+          "metadata.SaveSettings",
+          "metadata.SaveParameters"
+        ],
+        "caseID": "execute_void_success_and_copies",
+        "status": "OBSERVED"
+      },
+      {
+        "result": false,
+        "error": "Error: injected solve",
+        "engine": {
+          "imageSolverDec": 12,
+          "imageSolverObservationTime": 2451545,
+          "imageSolverFocalLength": 500,
+          "imageSolverRa": 45,
+          "imageSolverPixelSize": 4,
+          "imageSolverForceDefaults": false,
+          "platesolveFallbackManual": false
+        },
+        "events": [
+          "solveImage",
+          "warning:Error: injected solve"
+        ],
+        "caseID": "execute_solver_throw_no_persistence",
+        "status": "OBSERVED"
+      },
+      {
+        "result": false,
+        "error": "Error: injected config save",
+        "engine": {
+          "imageSolverDec": 12,
+          "imageSolverObservationTime": 2451545,
+          "imageSolverFocalLength": 500,
+          "imageSolverRa": 45,
+          "imageSolverPixelSize": 4,
+          "imageSolverForceDefaults": false,
+          "platesolveFallbackManual": false
+        },
+        "events": [
+          "solveImage",
+          "config.SaveSettings",
+          "warning:Error: injected config save"
+        ],
+        "caseID": "execute_config_save_failure",
+        "status": "OBSERVED"
+      },
+      {
+        "result": false,
+        "error": "Error: injected metadata parameters",
+        "engine": {
+          "imageSolverDec": 12,
+          "imageSolverObservationTime": 2451545,
+          "imageSolverFocalLength": 500,
+          "imageSolverRa": 45,
+          "imageSolverPixelSize": 4,
+          "imageSolverForceDefaults": false,
+          "platesolveFallbackManual": false
+        },
+        "events": [
+          "solveImage",
+          "config.SaveSettings",
+          "config.SaveParameters",
+          "metadata.SaveSettings",
+          "metadata.SaveParameters",
+          "warning:Error: injected metadata parameters"
+        ],
+        "caseID": "execute_metadata_parameters_failure",
+        "status": "OBSERVED"
+      },
+      {
+        "catalog": "PPMXL",
+        "magnitude": 12,
+        "distortion": true,
+        "rbf": 7,
+        "maxSpline": 100,
+        "appCoordinates": true,
+        "caseID": "reset_configuration_selected_defaults",
+        "status": "OBSERVED"
+      },
+      {
+        "returnsUndefined": true,
+        "events": [
+          "metadata.SaveParameters",
+          "initialize",
+          "solveImage",
+          "warning:Error: injected solve"
+        ],
+        "caseID": "solve_wrapper_no_manual_fallback",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "findings": [
+    "Complete273line PlateSolver wrapper read;exact class body loaded andconstructed in native PJSR. ImageSolver,WCSKeywords,external constants,persistence andlogging controlled.",
+    "Installed included entry inspected at1..110 declares6.5.0/min core1.9.5;wrapper default comment6.3.1/core1.9.2 isolder context,not demonstrated incompatibility.",
+    "initializeSolver calls default SaveParameters before initialize;failure after initialize can leave default metadata/persistence callback already applied in controlled sequence.",
+    "Missing observationTime falls back to controlled WCS time thenengine time;startTime remains null in both tested cleared-time cases.",
+    "executeSolver calls solver thenfour persistence callbacks andonly then copies metadata to engine;void/nonthrow success accepted as source contract.",
+    "Injected persistence failure yields false after controlled successful solve call;previous callbacks have occurred andengine metadata copy has not. No real preferences written.",
+    "Manual fallback disabled with controlled solver throw returns undefined without executing interactive fallback.",
+    "This wrapper doesnot directly consume FileItem timestamp/observationTimestamp;full consumers andnative metadata extraction remain open."
+  ],
+  "limitations": [
+    "Actual ImageSolver6.5.0 library,astrometry includes,WCSKeywords andcatalogs notloaded;controlled success isnot astrometric orscientific evidence.",
+    "RBF7/maxSpline100 in fixture arecontrolled injected constants,not verified installed defaults.",
+    "No image/celestial solution,real catalog query,GUI orsettings writes;zero independent sensor fields.",
+    "Full configuration compatibility,time units/start-versus-observation semantics,metadata consumers andscientific accuracy require later native/library validation."
+  ],
+  "activatedInPortal": false,
+  "completeStudy": false
+}

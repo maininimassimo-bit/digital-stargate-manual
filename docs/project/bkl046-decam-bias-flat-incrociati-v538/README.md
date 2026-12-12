@@ -1,0 +1,7 @@
+# Controllo incrociato del bias e del flat DECam S12 tra notti
+
+Lo stimatore puntuale di v537 confronta il modello scalare, il solo bias, il solo flat e i due termini insieme. Si provano le calibrazioni dichiarate da InstCal e due alternative ciascuna da una notte differente. Per i bias le liste HISTORY degli ingressi sono disgiunte. Per i flat si usano i dome esterni al master della posa, già identificati in v529. Tutti i modelli condividono la geometria, il campionamento e la maschera.
+
+Nella fascia 16–64 pixel ad alto contrasto, il flat di un'altra notte batte il modello scalare in 24/24 confronti. Aggiungere il bias della stessa notte alternativa peggiora tutti e 24 i confronti rispetto al solo flat e al modello scalare. Rispetto allo scalare il peggioramento del P95 va dallo 0,26% al 5,35% ad alto contrasto e dal 3,45% al 9,28% a basso contrasto. Il bias effettivamente citato da InstCal aggiunto al relativo flat migliora 12/12 fit ad alto contrasto e 10/12 a basso contrasto rispetto al solo flat della posa.
+
+Questo controllo replica il trasferimento del flat ad alto contrasto con un'altra metrica e segnala che, a peso unitario, sostituire il bias con quello di un'altra notte non è supportato sulle sei immagini. Il contrasto qui è puntuale e le 24 valutazioni riusano tre notti. Il risultato non qualifica una calibrazione assoluta né il bordo esterno o la prova nativa con PixInsight. Le due repliche coincidono.

@@ -1,0 +1,5 @@
+# BKL-046 MARS PJSR v378
+
+Il profilo UIA è vincolato al soggetto esaminato, all'iscrizione firmata e alla richiesta di avvio. Il processo padre dichiara l'impronta dopo aver letto il profilo atteso. L'autorità candidata consuma il permesso di chiusura solo con una rilettura canonica della ricevuta terminale che coincide con richiesta, prenotazione, nonce, frame e finestra. Il verificatore di rilascio usa lo stesso controllo.
+
+Le fixture usano chiavi e ricevute di prova. Congelano i record R4 reali in sola lettura. Coprono l'assenza della prova, la modifica dei byte, una richiesta diversa anche con hash rifirmato, il formato storico e un profilo diverso anche con firma valida. Restano da qualificare il lettore di produzione del servizio, il profilo UIA della build e l'integrazione con l'operatore dell'intera catena. Nessuna prova nativa o scientifica richiesta.

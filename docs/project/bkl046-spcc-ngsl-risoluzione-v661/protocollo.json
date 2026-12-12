@@ -1,0 +1,15 @@
+{
+  "schema": "BKL046-SPCC-NGSL-resolution-v661",
+  "priorComparisonSha256": "75d26d8e49bae8d86bb1767cab2fb21bc827583e671d11411916ded23394e5dc",
+  "profiles": [
+    {"name": "broad", "bp": 30, "rp": 35},
+    {"name": "middle", "bp": 45, "rp": 50},
+    {"name": "narrow", "bp": 60, "rp": 70}
+  ],
+  "basis": "Illustrative Gaussian sensitivities, with resolving powers informed by De Angeli et al. and Montegriffo et al., not the effective per-source Gaia response",
+  "sources": ["https://doi.org/10.1051/0004-6361/202243680", "https://doi.org/10.1051/0004-6361/202243880"],
+  "fwhm": "center wavelength divided by resolving power",
+  "convolution": "Constant sigma within each window, local Gaussian normalized to unit area, STIS native piecewise-linear FLAM, all exposures as in v660",
+  "integration": "Top-hat times wavelength after convolution, tails bounded at 8 sigma and convergence checked at quadrature orders 4 and 8",
+  "comparison": "Report all nine sources, all combinations, and no fit or scale estimation. Describe paired error changes without an acceptance threshold."
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "BKL046_M42_SPATIAL_HOLDOUT_REGISTRATION_SUMMARY_V1",
+  "fullerReportSha256": "5c5018331e7cb353ce4d1155b103b8d46c27d67dca4b93550af9916a74d8d9d3",
+  "manifestSha256": "64a6940383b2b337ac5f21b5c67cce9f67211304f1850f4e334cd8b8a7363568",
+  "runtime": {
+    "libraw": [
+      0,
+      21,
+      4
+    ],
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "comparisonFrames": 15,
+  "referenceCount": 120,
+  "placedShiftControl": {
+    "acceptedCount": 96,
+    "identityAcceptedCount": 97,
+    "sensorXY": [
+      -26,
+      14
+    ]
+  },
+  "holdoutCandidateMatches": 471.0,
+  "metrics": [
+    {
+      "model": "translation",
+      "fittedFrames": 3,
+      "checkedMatches": 83.0,
+      "withinTwoSensorPixels": 18,
+      "p90Minimum": 102.83009847477021,
+      "p90Maximum": 123.0910496671448
+    },
+    {
+      "model": "similarity",
+      "fittedFrames": 15,
+      "checkedMatches": 471.0,
+      "withinTwoSensorPixels": 220,
+      "p90Minimum": 65.65187857488195,
+      "p90Maximum": 139.96904549072573
+    },
+    {
+      "model": "affine",
+      "fittedFrames": 15,
+      "checkedMatches": 471.0,
+      "withinTwoSensorPixels": 277,
+      "p90Minimum": 65.05549506911463,
+      "p90Maximum": 140.56837035907137
+    }
+  ]
+}

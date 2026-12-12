@@ -1,0 +1,11 @@
+{
+  "schema": "BKL046_M83_S12_RAW_OVERSCAN_FLAT_ABLATION_V1",
+  "geometrySha256": "d1c321a3eae67d1a73359c520682f8cc88f5321c6522111e0d81f1e881fa9836",
+  "centerReceiptSha256": "c20373458c4ea511a599bc37aa34e39f42f2e71111052a4b7ff25eb6ad701b01",
+  "masterSubsetSha256": "7fa3ecccd390acd04dc5dc65fa5c12e468d4927fdb38c993ae75fbdbe3e6d4c3",
+  "selection": "The four frozen M83 S12 targets and all three v298 visits. Reuse v311 raw-active to InstCal geometry. Require valid complete measurements before comparing contrasts.",
+  "branches": "RAW after row-by-row median overscan subtraction in each DATASEC amplifier using its BIASSEC. Same RAW divided by the exactly placed archival master flat. Existing published InstCal photometry as the comparison arm, without applying any new corrections to it.",
+  "apertures": "Use the same Gaia coordinates, fractional r5 weights and primary 7-10 px background as v298. Keep the existing DQ mask, and reject raw saturation using the raw amplifier threshold before overscan subtraction, nonfinite pixels and locations outside flat support. Compare identical common support.",
+  "endpoint": "Maximum and median of absolute visit double differences over source and visit pairs. Report signed paired flux ratio between the two raw branches. No threshold adjustment or source selection after scoring.",
+  "limits": "Raw branches omit master bias, crosstalk, nonlinearity and starflat corrections. Their differences identify sensitivity to the archived master in these apertures and cannot identify residual gain accuracy of InstCal."
+}

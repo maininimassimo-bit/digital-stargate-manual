@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_DECAM_SKYMAPPER_G_PASSBAND_V1",
+  "skyMapperBand": "d0a542657876c7e5ffb0904a5ff163746dc424abe40f0f8dcdc870db8ab2acdc",
+  "v327Code": "af7c3381572df0270b45acd1f8a3d2056c03d9dcc43b6c7071816626c583fc5b",
+  "v327Plan": "ac44bb98e6066d4e8597268d0e49116053578b699a6060b4563039d44ff4f2c7",
+  "v327Result": "1fd2ea9673603f6bad6778b801ee5e41a0ead11fa354ecae003792a622bbd7c4",
+  "v339Result": "2d5f59b666a7bcc201294e77db72469b8fd091b4f3bb384f7c417aa2e9cd644c",
+  "primary": "Use the six frozen Gaia XP spectra, the DECam g passband and SVO SkyMapper g normalized photon passband. Integrate both over wavelength with the same AB reference. Propagate the same-source covariance on their difference. Check the DECam replay reproduces v327. For stars also accepted in v339, subtract the predicted DECam-minus-SkyMapper bandpass difference from each observed difference. No zero-point fit or catalogue color regression.",
+  "limits": "Conclusions apply only to the six available spectra and matched observations. NGC253 has no frozen Gaia XP spectrum. Profiles and covariance omit night-specific transmission, measurement and calibration systematics."
+}

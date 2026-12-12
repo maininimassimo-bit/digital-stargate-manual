@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_DECAM_XP_SAME_CCD_CONTRAST_V1",
+  "previousReportSha256": "880115d10ce9dd797ce39f54ff648a5319b8cc960bada8310ae6c780d15e38c8",
+  "selection": "All unordered pairs of v296 complete XP sources sharing a CCD, fixed without reference to residual size. Both fields and all three visits.",
+  "externalContrast": "Observed r5 magnitude difference minus synthetic Gaia XP magnitude difference in each visit, using reference-atmosphere response.",
+  "visitContrast": "Difference of the same observed pair contrast between visits. Gaia XP and any multiplicative same-CCD per-visit scale cancel algebraically.",
+  "diagnostic": "For each M83 visit pair, compute the maximum absolute double difference in every triple of complete S12 stars in each field. Report the full ranges as an exhaustive descriptive comparison at matched sample size. No independence or causal claims.",
+  "limits": "Pair contrasts share stars, and triples overlap. Counts are descriptive, not independent samples. Source-dependent effects can remain. No absolute calibration."
+}

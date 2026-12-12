@@ -1,0 +1,71 @@
+{
+  "schema": "BKL046-BN-signed-launcher-integration-test-v644",
+  "cases": [
+    {
+      "mode": "success",
+      "refused": false,
+      "releaseEvidence": true,
+      "receiptSha256": "f51911b64e4b457fdffa2d217f4d826ddf6078e0847fff6b824a42b5db329c35"
+    },
+    {
+      "mode": "wrong-ready",
+      "refused": true,
+      "releaseEvidence": false
+    },
+    {
+      "mode": "invalid-peer",
+      "refused": true,
+      "releaseEvidence": false
+    },
+    {
+      "mode": "changed-assignment",
+      "refused": true,
+      "releaseEvidence": false
+    },
+    {
+      "mode": "changed-child",
+      "refused": true,
+      "releaseEvidence": false
+    },
+    {
+      "mode": "partial-custody",
+      "refused": true,
+      "releaseEvidence": false
+    },
+    {
+      "mode": "changed-after-custody",
+      "refused": true,
+      "releaseEvidence": false
+    },
+    {
+      "mode": "attestation-changed-after-custody",
+      "refused": true,
+      "releaseEvidence": false
+    }
+  ],
+  "sourceWindowAndR4RecordsFromWitness": true,
+  "signaturesAndNativeMetadataSimulated": true,
+  "preflight": {
+    "host": "DSG-SHARED",
+    "session": 2,
+    "r4FilesVerified": 6,
+    "freeBytes": 3892011945984,
+    "outputRootExists": true,
+    "hostLockBusy": false,
+    "activeReservation": {
+      "milestone": "BKL-046",
+      "operation": "BKL046_MARS_UI_QUALIFICATION_DSG_SHARED_1719_001",
+      "reservation": "4cbfc473-7bd6-4314-a58c-92728127a9e8"
+    },
+    "componentPinsVerified": 10,
+    "reasons": [
+      "R4_RESERVATION_RETAINED",
+      "BN_REVIEW_AND_LIVE_OBSERVER_AUTHORITY_UNAVAILABLE"
+    ],
+    "canRequestAdmission": false,
+    "admissionRequested": false,
+    "pixInsightStarted": false
+  },
+  "admissionRequested": false,
+  "pixInsightStarted": false
+}

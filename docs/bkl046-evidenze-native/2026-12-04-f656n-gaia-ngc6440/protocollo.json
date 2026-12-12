@@ -1,0 +1,7 @@
+{
+  "schema": "BKL046_F656N_GAIA_CROP_NGC6440_EXTERNAL_V1",
+  "target": "The two fixed NGC 6440 pairs from the reserved DQ study. Keep the four dates, orientation, original hashes, and indexed Gaia parent catalogue. The 30 Dor and NGC 6440 selected Gaia ID sets must be disjoint.",
+  "method": "Use the archived 30 Dor real-DQ Gaia-cutout extractor unmodified for crop and grid fitting. Apply its three fixed detector blocks and the minimum of 20 clean profile-training pairs, 20 clean zero-point pairs, and 20 verification stars per separately reported mask class.",
+  "intervals": "Transfer the full-calibration scalar and floor parameters from the 30 Dor clean interval comparison with no fitting to NGC 6440. Apply only to clean-clean verification observations. Masked observations permit an observational ratio only. No fallback when support is insufficient.",
+  "report": "If a pair fails profile training, record common geometry, individually eligible clean training stars and jointly eligible clean training stars, then stop that pair before fitting. Report unresolved criteria explicitly."
+}

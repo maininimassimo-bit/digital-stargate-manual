@@ -1,0 +1,3883 @@
+{
+  "schema": "BKL046_LEO_COLOR_TRANSFER_FROM_M51_V1",
+  "inputPins": {
+    "leoPlate": "91015d01fe823bce12ecbbbf678248abec44eef0394e547625197e8a6f3db195",
+    "leoAcquisition": "692c16c9ef34b6b114e0b1f2bb763ec276d76758e0d03da674e4bace48f3292e",
+    "xpQuery": "2baa5f8b4bcc720204451344009f7b3dc5471ac3aa2b4499b42fb0795d515a11",
+    "xpTable": "f08b1aa0d1b72a494240f70b68586508e2712b777df00e74fcd1189adc94d18f",
+    "cameraProgram": "fd5310881095e52ece2b9c055f74d99ff85c3ba1f303c08a9875344f8b288d56",
+    "m51CameraReport": "7afcc6dd7188b29474492163672734af3b08446f0931a7b2a561d45761404ff8",
+    "m51Split": "21b425374b071bb126738ceb2bf9401820431274e1660c59c1c3ce64c15aa9f1",
+    "directProgram": "c5b556069050659f027a4ee5e17d353a9deabf2b13d3f5497c444e2cdc2f6fc8",
+    "bilinearProgram": "a5228a3ed1cf6e1c27020b6f45764b650ed1abec064e744038e0c2494d9f2fed",
+    "greenPeaks": "9017af68d1fedc5867bb841b3d5c9a55ea56d2adc275cdf90939727d4779b5af",
+    "peakConfig": "58b7f521ad2a77f7a1c63968fbc85dc2da44cc043a34d4f239920724c2cb1489",
+    "wheel": "fb91f8fb21b56037ecc3c062ce2de4d97fdc7d4ecb1d2738280461d74c593562"
+  },
+  "astrometricCandidates": 53,
+  "gaiaXpReturned": 19,
+  "starsMeasuredInAllFramesBothMethods": 19,
+  "minimumStarsForIndependentLocalCalibrationAndTest": 30,
+  "localCalibrationFitted": false,
+  "testIds": [
+    "3964162047210213504",
+    "3964185549271193600",
+    "3964234026566574080",
+    "3964235336532087808",
+    "3964283337086565120",
+    "3964284470957947648",
+    "3965006433484826112",
+    "3965035604902678528",
+    "3965037254172124544",
+    "3965037803926027264",
+    "3965060073332081024",
+    "3965082574665347200",
+    "3965107863432783104",
+    "3965116388943242240",
+    "3965704279771600768",
+    "3965709536811037824",
+    "3965709953423519232",
+    "3965715725859566848",
+    "3965721738813782784"
+  ],
+  "statusCountsByFrame": [
+    {
+      "direct": {
+        "MEASURED": 52,
+        "LOW_BACKGROUND_SNR": 1
+      },
+      "bilinear": {
+        "MEASURED": 52,
+        "DIRECT_FILTER_EXCLUDED": 1
+      }
+    },
+    {
+      "direct": {
+        "MEASURED": 52,
+        "LOW_BACKGROUND_SNR": 1
+      },
+      "bilinear": {
+        "MEASURED": 52,
+        "DIRECT_FILTER_EXCLUDED": 1
+      }
+    },
+    {
+      "direct": {
+        "MEASURED": 51,
+        "LOW_BACKGROUND_SNR": 2
+      },
+      "bilinear": {
+        "MEASURED": 51,
+        "DIRECT_FILTER_EXCLUDED": 2
+      }
+    }
+  ],
+  "reportFrames": [
+    {
+      "3964001308058322176": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.37793455747680954,
+          "channels": {
+            "red": {
+              "signalDN": 3539.0,
+              "sampleCount": 30,
+              "backgroundOnlySNR": 48.42319376397778
+            },
+            "blue": {
+              "signalDN": 5012.5,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 43.376773900400195
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4365738061159469,
+          "redDN": 13442.0,
+          "blueDN": 20095.25
+        }
+      },
+      "3964162047210213504": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.08422387046590339,
+          "channels": {
+            "red": {
+              "signalDN": 21771.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 123.33684880740869
+            },
+            "blue": {
+              "signalDN": 20146.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 146.7397481883928
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.09776397646743247,
+          "redDN": 85907.125,
+          "blueDN": 78509.75
+        }
+      },
+      "3964165517543786752": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5075147376943232,
+          "channels": {
+            "red": {
+              "signalDN": 3952.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 47.976065127943386
+            },
+            "blue": {
+              "signalDN": 6307.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 65.82920195842136
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4668319710589285,
+          "redDN": 16007.75,
+          "blueDN": 24607.25
+        }
+      },
+      "3964166204738532608": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.06037148482914842,
+          "channels": {
+            "red": {
+              "signalDN": 1574.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 28.66181421231638
+            },
+            "blue": {
+              "signalDN": 1664.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 23.99965146143505
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.16573138848472388,
+          "redDN": 5872.125,
+          "blueDN": 6840.5
+        }
+      },
+      "3964185549271193600": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5525798163945904,
+          "channels": {
+            "red": {
+              "signalDN": 6812.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 73.68642987768729
+            },
+            "blue": {
+              "signalDN": 11332.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 157.70340184828095
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5082842999748722,
+          "redDN": 27800.0,
+          "blueDN": 44397.5
+        }
+      },
+      "3964188366769801088": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3258518769438278,
+          "channels": {
+            "red": {
+              "signalDN": 3455.5,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 41.21910935555959
+            },
+            "blue": {
+              "signalDN": 4665.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 64.92114098325368
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3424949184050472,
+          "redDN": 13660.25,
+          "blueDN": 18726.5
+        }
+      },
+      "3964189358906684032": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3457140786781089,
+          "channels": {
+            "red": {
+              "signalDN": 11567.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 92.15050964727783
+            },
+            "blue": {
+              "signalDN": 15904.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 107.88500497178136
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4126948056008514,
+          "redDN": 44455.0,
+          "blueDN": 65012.75
+        }
+      },
+      "3964189500641134080": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.49658310098411873,
+          "channels": {
+            "red": {
+              "signalDN": 2997.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 42.446435151784925
+            },
+            "blue": {
+              "signalDN": 4735.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 48.284413319808195
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.44788070940810565,
+          "redDN": 12111.5,
+          "blueDN": 18295.75
+        }
+      },
+      "3964194585882408320": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.05096889041574543,
+          "channels": {
+            "red": {
+              "signalDN": 7823.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 99.71725591363769
+            },
+            "blue": {
+              "signalDN": 8199.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 73.35164468374325
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.044041777871185975,
+          "redDN": 30738.25,
+          "blueDN": 32010.75
+        }
+      },
+      "3964196368293323264": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.49437846797772805,
+          "channels": {
+            "red": {
+              "signalDN": 4031.5,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 53.15205548295559
+            },
+            "blue": {
+              "signalDN": 6356.5,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 72.37729891728476
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4596020072912764,
+          "redDN": 16065.75,
+          "blueDN": 24532.5
+        }
+      },
+      "3964197983201027968": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.42900690345035586,
+          "channels": {
+            "red": {
+              "signalDN": 1005.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 17.982291232384917
+            },
+            "blue": {
+              "signalDN": 1492.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 19.01804241635529
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.44120810795702226,
+          "redDN": 3783.75,
+          "blueDN": 5680.75
+        }
+      },
+      "3964198773475008768": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.41013477806151666,
+          "channels": {
+            "red": {
+              "signalDN": 20266.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 151.95538858612846
+            },
+            "blue": {
+              "signalDN": 29568.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 142.15178173311529
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4029182591798857,
+          "redDN": 80661.75,
+          "blueDN": 116905.5
+        }
+      },
+      "3964211039901603200": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.8960030508848394,
+          "channels": {
+            "red": {
+              "signalDN": 3282.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 43.413810570856604
+            },
+            "blue": {
+              "signalDN": 7491.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 90.93843721493519
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.897126437943475,
+          "redDN": 13070.0,
+          "blueDN": 29862.5
+        }
+      },
+      "3964214029198838528": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.07750808781043932,
+          "channels": {
+            "red": {
+              "signalDN": 3865.0,
+              "sampleCount": 32,
+              "backgroundOnlySNR": 61.445382195377626
+            },
+            "blue": {
+              "signalDN": 4151.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 59.86932284640439
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.16378871199493525,
+          "redDN": 14490.75,
+          "blueDN": 16850.25
+        }
+      },
+      "3964214411451440640": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4742809080592446,
+          "channels": {
+            "red": {
+              "signalDN": 13695.0,
+              "sampleCount": 32,
+              "backgroundOnlySNR": 116.63664421997272
+            },
+            "blue": {
+              "signalDN": 21197.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 144.8154576243784
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5541965158839072,
+          "redDN": 51315.75,
+          "blueDN": 85492.75
+        }
+      },
+      "3964223929098957312": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.459556293653382,
+          "channels": {
+            "red": {
+              "signalDN": 1429.0,
+              "sampleCount": 30,
+              "backgroundOnlySNR": 16.75939382926353
+            },
+            "blue": {
+              "signalDN": 2182.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 28.323627127383503
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4694403992222219,
+          "redDN": 5601.25,
+          "blueDN": 8631.0
+        }
+      },
+      "3964230457449244672": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.7522416242383134,
+          "channels": {
+            "red": {
+              "signalDN": 16287.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 148.28937994790243
+            },
+            "blue": {
+              "signalDN": 32564.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 259.426748176187
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.7592815608044822,
+          "redDN": 64294.5,
+          "blueDN": 129385.75
+        }
+      },
+      "3964234026566574080": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.24769428218242864,
+          "channels": {
+            "red": {
+              "signalDN": 3957.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 57.07128655823227
+            },
+            "blue": {
+              "signalDN": 4971.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 56.6015185900767
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.23662420714796872,
+          "redDN": 15435.125,
+          "blueDN": 19193.75
+        }
+      },
+      "3964235336532087808": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3525327767739466,
+          "channels": {
+            "red": {
+              "signalDN": 2062.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 34.435342175554744
+            },
+            "blue": {
+              "signalDN": 2853.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 52.90513827054153
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3786783738186539,
+          "redDN": 7994.25,
+          "blueDN": 11330.5
+        }
+      },
+      "3964247706037884800": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5762089578377463,
+          "channels": {
+            "red": {
+              "signalDN": 1474.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 20.876224695939598
+            },
+            "blue": {
+              "signalDN": 2506.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 39.234496616728386
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.557655835758304,
+          "redDN": 5789.25,
+          "blueDN": 9675.75
+        }
+      },
+      "3964259800665165184": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4906669049080004,
+          "channels": {
+            "red": {
+              "signalDN": 1416.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 19.705966909386323
+            },
+            "blue": {
+              "signalDN": 2225.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 30.964531337135995
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4809695101855898,
+          "redDN": 5555.25,
+          "blueDN": 8651.5
+        }
+      },
+      "3964268214506021248": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3829525148081464,
+          "channels": {
+            "red": {
+              "signalDN": 3717.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 66.50763831917884
+            },
+            "blue": {
+              "signalDN": 5289.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 73.60512640094935
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4028210101069847,
+          "redDN": 14473.5,
+          "blueDN": 20975.0
+        }
+      },
+      "3964283337086565120": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.046437736183751244,
+          "channels": {
+            "red": {
+              "signalDN": 61569.5,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 481.97293284989195
+            },
+            "blue": {
+              "signalDN": 64260.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 412.7462299860382
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.05127351805153003,
+          "redDN": 241431.0,
+          "blueDN": 253106.0
+        }
+      },
+      "3964284470957947648": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4371729842798683,
+          "channels": {
+            "red": {
+              "signalDN": 16489.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 258.15547275069207
+            },
+            "blue": {
+              "signalDN": 24664.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 320.1530428367492
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.460920959809513,
+          "redDN": 64292.25,
+          "blueDN": 98294.0
+        }
+      },
+      "3965006433484826112": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.6669427364737177,
+          "channels": {
+            "red": {
+              "signalDN": 1101.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 14.291619370874994
+            },
+            "blue": {
+              "signalDN": 2035.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 25.48833219953464
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.6128150378395941,
+          "redDN": 4542.75,
+          "blueDN": 7988.125
+        }
+      },
+      "3965034814628696320": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4599546093695356,
+          "channels": {
+            "red": {
+              "signalDN": 15926.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 203.00358144964767
+            },
+            "blue": {
+              "signalDN": 24327.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 306.4704360747595
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.48812044263329823,
+          "redDN": 62033.75,
+          "blueDN": 97247.0
+        }
+      },
+      "3965035330024771712": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.18832750048021102,
+          "channels": {
+            "red": {
+              "signalDN": 2096.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 38.867567408010885
+            },
+            "blue": {
+              "signalDN": 2493.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 29.737878635048485
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.17391257468151716,
+          "redDN": 8451.75,
+          "blueDN": 9920.0
+        }
+      },
+      "3965035604902678528": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.13878010590756812,
+          "channels": {
+            "red": {
+              "signalDN": 11503.5,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 175.67307093322697
+            },
+            "blue": {
+              "signalDN": 13072.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 163.72652506747755
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.11444643076347369,
+          "redDN": 45835.0,
+          "blueDN": 50930.25
+        }
+      },
+      "3965037254172124544": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5030347421656717,
+          "channels": {
+            "red": {
+              "signalDN": 5323.0,
+              "sampleCount": 32,
+              "backgroundOnlySNR": 90.66912846774952
+            },
+            "blue": {
+              "signalDN": 8460.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 109.8157128770231
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5664621278822005,
+          "redDN": 20032.0,
+          "blueDN": 33752.75
+        }
+      },
+      "3965037803926027264": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5534730986873159,
+          "channels": {
+            "red": {
+              "signalDN": 1513.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 24.107153297541515
+            },
+            "blue": {
+              "signalDN": 2519.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 31.5504220199645
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5342480533577003,
+          "redDN": 5879.5,
+          "blueDN": 9617.0
+        }
+      },
+      "3965060073332081024": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.054759747318258896,
+          "channels": {
+            "red": {
+              "signalDN": 5190.5,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 76.48341568532132
+            },
+            "blue": {
+              "signalDN": 5459.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 56.978216821154625
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.04840847265057572,
+          "redDN": 20183.25,
+          "blueDN": 21103.5
+        }
+      },
+      "3965070376958230144": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.2073763112605761,
+          "channels": {
+            "red": {
+              "signalDN": 18317.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 88.06122111760934
+            },
+            "blue": {
+              "signalDN": 22172.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 86.78244802335414
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.15160539841551549,
+          "redDN": 73338.75,
+          "blueDN": 84328.75
+        }
+      },
+      "3965070827930178816": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4586865769625669,
+          "channels": {
+            "red": {
+              "signalDN": 1147.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 17.95768859512668
+            },
+            "blue": {
+              "signalDN": 1750.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 20.874964946383816
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4332907687369626,
+          "redDN": 4527.0,
+          "blueDN": 6747.25
+        }
+      },
+      "3965070896649655936": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.45685907915104307,
+          "channels": {
+            "red": {
+              "signalDN": 5334.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 48.56484021870888
+            },
+            "blue": {
+              "signalDN": 8124.5,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 47.329856569366136
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.43823488732683213,
+          "redDN": 21399.25,
+          "blueDN": 32040.0
+        }
+      },
+      "3965081960485410560": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.535835351088948,
+          "channels": {
+            "red": {
+              "signalDN": 1008.5,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 15.401077240505881
+            },
+            "blue": {
+              "signalDN": 1652.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 13.794176836570427
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5509386732292952,
+          "redDN": 3942.0,
+          "blueDN": 6547.75
+        }
+      },
+      "3965082574665347200": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.032372173037029175,
+          "channels": {
+            "red": {
+              "signalDN": 1586.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 22.07179626997649
+            },
+            "blue": {
+              "signalDN": 1634.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 25.58226954179337
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.0019106482538280138,
+          "redDN": 6387.25,
+          "blueDN": 6398.5
+        }
+      },
+      "3965082677744561920": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.15668501379825409,
+          "channels": {
+            "red": {
+              "signalDN": 1430.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 16.570680389585707
+            },
+            "blue": {
+              "signalDN": 1652.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 17.242721045713033
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.11255695194672025,
+          "redDN": 5694.25,
+          "blueDN": 6316.25
+        }
+      },
+      "3965107863432783104": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4841397610096682,
+          "channels": {
+            "red": {
+              "signalDN": 21491.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 105.36109238242203
+            },
+            "blue": {
+              "signalDN": 33567.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 129.65688313221992
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4808236228258851,
+          "redDN": 85418.75,
+          "blueDN": 133009.5
+        }
+      },
+      "3965116388943242240": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.038712956940653374,
+          "channels": {
+            "red": {
+              "signalDN": 2259.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 28.293927488328627
+            },
+            "blue": {
+              "signalDN": 2341.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 26.6554325124461
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.032117877873095765,
+          "redDN": 9026.25,
+          "blueDN": 9297.25
+        }
+      },
+      "3965130407716483968": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.036894410869479116,
+          "channels": {
+            "red": {
+              "signalDN": 868.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 11.267144063505445
+            },
+            "blue": {
+              "signalDN": 839.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 12.581720223404893
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.03445858142503448,
+          "redDN": 3496.5,
+          "blueDN": 3609.25
+        }
+      },
+      "3965704279771600768": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.4069280416110324,
+          "channels": {
+            "red": {
+              "signalDN": 1798.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 28.648157058149135
+            },
+            "blue": {
+              "signalDN": 1236.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 18.535168290975506
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.41551922711331524,
+          "redDN": 6902.0,
+          "blueDN": 4707.25
+        }
+      },
+      "3965707788760007040": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3386004391483994,
+          "channels": {
+            "red": {
+              "signalDN": 45015.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 146.44465668490403
+            },
+            "blue": {
+              "signalDN": 61489.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 209.00811620004833
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3477672456685479,
+          "redDN": 175115.25,
+          "blueDN": 241229.75
+        }
+      },
+      "3965708265501250176": {
+        "direct": {
+          "status": "LOW_BACKGROUND_SNR",
+          "channel": "red"
+        },
+        "bilinear": {
+          "status": "DIRECT_FILTER_EXCLUDED"
+        }
+      },
+      "3965709536811037824": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.07299486639832731,
+          "channels": {
+            "red": {
+              "signalDN": 3408.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 55.29727386006129
+            },
+            "blue": {
+              "signalDN": 3645.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 35.73972190534906
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.07241508566623019,
+          "redDN": 13480.25,
+          "blueDN": 14410.0
+        }
+      },
+      "3965709953423519232": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3343114701603207,
+          "channels": {
+            "red": {
+              "signalDN": 3095.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 33.479081102677945
+            },
+            "blue": {
+              "signalDN": 4211.0,
+              "sampleCount": 30,
+              "backgroundOnlySNR": 41.484953274054675
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.2740329461307239,
+          "redDN": 12527.75,
+          "blueDN": 16124.5
+        }
+      },
+      "3965715725859566848": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3868080029814039,
+          "channels": {
+            "red": {
+              "signalDN": 972.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 15.217849445913803
+            },
+            "blue": {
+              "signalDN": 1388.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 15.384685204511682
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.46728676477341863,
+          "redDN": 3758.0,
+          "blueDN": 5779.25
+        }
+      },
+      "3965721738813782784": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.45343938014556795,
+          "channels": {
+            "red": {
+              "signalDN": 7406.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 103.12155010993426
+            },
+            "blue": {
+              "signalDN": 11245.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 110.25875797685876
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4262920566575319,
+          "redDN": 29645.25,
+          "blueDN": 43900.75
+        }
+      },
+      "3965726824055040000": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.28203763867759457,
+          "channels": {
+            "red": {
+              "signalDN": 1008.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 18.355215200771863
+            },
+            "blue": {
+              "signalDN": 1307.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 18.51100792238335
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3316944870527262,
+          "redDN": 3938.5,
+          "blueDN": 5345.75
+        }
+      },
+      "3966553210122597760": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.1654865491202347,
+          "channels": {
+            "red": {
+              "signalDN": 4458.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 71.03085882382027
+            },
+            "blue": {
+              "signalDN": 5192.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 60.16431649141888
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.17006244600691905,
+          "redDN": 17370.75,
+          "blueDN": 20316.25
+        }
+      },
+      "3966577674256289152": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.16117486204691261,
+          "channels": {
+            "red": {
+              "signalDN": 31967.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 101.86825769497814
+            },
+            "blue": {
+              "signalDN": 27557.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 79.49019174552471
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.13966971162071834,
+          "redDN": 124768.0,
+          "blueDN": 109707.25
+        }
+      },
+      "3966618321826784640": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3491068416743831,
+          "channels": {
+            "red": {
+              "signalDN": 1691.5,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 21.95665228504546
+            },
+            "blue": {
+              "signalDN": 2333.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 22.875383046688437
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3621225880848533,
+          "redDN": 6704.0,
+          "blueDN": 9358.0
+        }
+      },
+      "3966620344755773952": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.12143418963906283,
+          "channels": {
+            "red": {
+              "signalDN": 1614.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 20.573137037531794
+            },
+            "blue": {
+              "signalDN": 1805.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 21.299952905977513
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.14989209453331442,
+          "redDN": 6478.0,
+          "blueDN": 7437.0
+        }
+      },
+      "3966622994751200896": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.16079295924712814,
+          "channels": {
+            "red": {
+              "signalDN": 42337.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 93.02983062474227
+            },
+            "blue": {
+              "signalDN": 49095.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 120.34579197140687
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.1439399204258592,
+          "redDN": 165427.5,
+          "blueDN": 188879.0
+        }
+      }
+    },
+    {
+      "3964001308058322176": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.43872867526636783,
+          "channels": {
+            "red": {
+              "signalDN": 4589.0,
+              "sampleCount": 30,
+              "backgroundOnlySNR": 51.37368865488571
+            },
+            "blue": {
+              "signalDN": 6874.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 67.40050709941548
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4675089373688643,
+          "redDN": 17973.5,
+          "blueDN": 27646.25
+        }
+      },
+      "3964162047210213504": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.10171160113104606,
+          "channels": {
+            "red": {
+              "signalDN": 30092.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 147.5280811489388
+            },
+            "blue": {
+              "signalDN": 27401.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 188.79551490853973
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.08689859416210197,
+          "redDN": 118666.25,
+          "blueDN": 109538.75
+        }
+      },
+      "3964165517543786752": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.39583895200010794,
+          "channels": {
+            "red": {
+              "signalDN": 5379.5,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 70.92434142888742
+            },
+            "blue": {
+              "signalDN": 7746.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 85.8571841456394
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4463282604175005,
+          "redDN": 20603.25,
+          "blueDN": 31079.0
+        }
+      },
+      "3964166204738532608": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.06258334290391755,
+          "channels": {
+            "red": {
+              "signalDN": 1955.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 34.98047697444031
+            },
+            "blue": {
+              "signalDN": 2071.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 28.821368269307257
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.061229479306039065,
+          "redDN": 7674.75,
+          "blueDN": 8120.0
+        }
+      },
+      "3964185549271193600": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5290005099590912,
+          "channels": {
+            "red": {
+              "signalDN": 8447.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 107.67118250063882
+            },
+            "blue": {
+              "signalDN": 13750.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 202.09218476175718
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5492744259015111,
+          "redDN": 33217.5,
+          "blueDN": 55090.5
+        }
+      },
+      "3964188366769801088": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.32717555014567956,
+          "channels": {
+            "red": {
+              "signalDN": 4345.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 79.12044647554934
+            },
+            "blue": {
+              "signalDN": 5873.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 110.98167906443842
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3377889373085581,
+          "redDN": 17106.625,
+          "blueDN": 23349.625
+        }
+      },
+      "3964189358906684032": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.40788553574148073,
+          "channels": {
+            "red": {
+              "signalDN": 13663.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 126.6811959674744
+            },
+            "blue": {
+              "signalDN": 19893.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 181.12117856594972
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4049536077719368,
+          "redDN": 54426.0,
+          "blueDN": 79029.25
+        }
+      },
+      "3964189500641134080": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.48698990326442715,
+          "channels": {
+            "red": {
+              "signalDN": 3760.5,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 49.57914043002716
+            },
+            "blue": {
+              "signalDN": 5889.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 68.24107469529388
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5063511573209358,
+          "redDN": 14814.25,
+          "blueDN": 23616.75
+        }
+      },
+      "3964194585882408320": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.07730964376765323,
+          "channels": {
+            "red": {
+              "signalDN": 9363.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 149.18392354585671
+            },
+            "blue": {
+              "signalDN": 10054.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 114.47830776596885
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.05837799826827089,
+          "redDN": 37178.75,
+          "blueDN": 39232.5
+        }
+      },
+      "3964196368293323264": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4455709727851349,
+          "channels": {
+            "red": {
+              "signalDN": 5203.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 69.81153851580116
+            },
+            "blue": {
+              "signalDN": 7843.0,
+              "sampleCount": 30,
+              "backgroundOnlySNR": 137.9747296741573
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.41386494641605187,
+          "redDN": 20697.0,
+          "blueDN": 30300.75
+        }
+      },
+      "3964197983201027968": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.588125509209245,
+          "channels": {
+            "red": {
+              "signalDN": 1053.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 16.777813894455527
+            },
+            "blue": {
+              "signalDN": 1810.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 33.5640730002384
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5484965160692147,
+          "redDN": 4212.75,
+          "blueDN": 6981.75
+        }
+      },
+      "3964198773475008768": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.38580254096141586,
+          "channels": {
+            "red": {
+              "signalDN": 24387.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 179.67450711086897
+            },
+            "blue": {
+              "signalDN": 34792.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 217.88453412437573
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3938106713816787,
+          "redDN": 95511.25,
+          "blueDN": 137271.0
+        }
+      },
+      "3964211039901603200": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.8823772242347605,
+          "channels": {
+            "red": {
+              "signalDN": 3953.0,
+              "sampleCount": 32,
+              "backgroundOnlySNR": 55.45093885206478
+            },
+            "blue": {
+              "signalDN": 8910.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 144.57121775033627
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.9467919602672549,
+          "redDN": 14913.0,
+          "blueDN": 35668.25
+        }
+      },
+      "3964214029198838528": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.2170070696647339,
+          "channels": {
+            "red": {
+              "signalDN": 4321.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 78.68341754219763
+            },
+            "blue": {
+              "signalDN": 5277.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 110.1571900220674
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.17873082064517457,
+          "redDN": 17169.0,
+          "blueDN": 20241.25
+        }
+      },
+      "3964214411451440640": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5546074799881029,
+          "channels": {
+            "red": {
+              "signalDN": 15086.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 183.1394024595531
+            },
+            "blue": {
+              "signalDN": 25143.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 261.0965928006612
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5526009220189714,
+          "redDN": 59904.25,
+          "blueDN": 99654.75
+        }
+      },
+      "3964223929098957312": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4922609567929221,
+          "channels": {
+            "red": {
+              "signalDN": 2200.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 29.51862093691381
+            },
+            "blue": {
+              "signalDN": 3462.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 41.63165813426004
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.496236228614407,
+          "redDN": 8758.5,
+          "blueDN": 13833.25
+        }
+      },
+      "3964230457449244672": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.7170230479736428,
+          "channels": {
+            "red": {
+              "signalDN": 19510.0,
+              "sampleCount": 30,
+              "backgroundOnlySNR": 266.9501300749382
+            },
+            "blue": {
+              "signalDN": 37763.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 326.79044644405235
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.7674914205389661,
+          "redDN": 74457.75,
+          "blueDN": 150975.5
+        }
+      },
+      "3964234026566574080": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.31002898684919783,
+          "channels": {
+            "red": {
+              "signalDN": 4572.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 72.84726032806331
+            },
+            "blue": {
+              "signalDN": 6083.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 77.53803754603835
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3280454662177127,
+          "redDN": 17918.75,
+          "blueDN": 24239.625
+        }
+      },
+      "3964235336532087808": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.40532675098472903,
+          "channels": {
+            "red": {
+              "signalDN": 2413.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 45.5982958594398
+            },
+            "blue": {
+              "signalDN": 3505.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 49.64122629529735
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3701258718771676,
+          "redDN": 9701.25,
+          "blueDN": 13642.0
+        }
+      },
+      "3964247706037884800": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4799524127204841,
+          "channels": {
+            "red": {
+              "signalDN": 1950.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 42.186887334553795
+            },
+            "blue": {
+              "signalDN": 3034.0,
+              "sampleCount": 31,
+              "backgroundOnlySNR": 52.506454524795735
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4625493643776689,
+          "redDN": 7650.75,
+          "blueDN": 11714.5
+        }
+      },
+      "3964259800665165184": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4543968211698567,
+          "channels": {
+            "red": {
+              "signalDN": 1751.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 27.41404771583855
+            },
+            "blue": {
+              "signalDN": 2661.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 47.612812904852
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4382881152702223,
+          "redDN": 6908.5,
+          "blueDN": 10344.25
+        }
+      },
+      "3964268214506021248": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3621739374584801,
+          "channels": {
+            "red": {
+              "signalDN": 4320.0,
+              "sampleCount": 32,
+              "backgroundOnlySNR": 73.58456415192146
+            },
+            "blue": {
+              "signalDN": 6030.5,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 82.39936002300459
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.41224870140424485,
+          "redDN": 16104.375,
+          "blueDN": 23542.0
+        }
+      },
+      "3964283337086565120": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.04458945274813375,
+          "channels": {
+            "red": {
+              "signalDN": 69794.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 556.0259938032427
+            },
+            "blue": {
+              "signalDN": 72720.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 772.4486396991491
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.05082030833929911,
+          "redDN": 276001.75,
+          "blueDN": 289227.75
+        }
+      },
+      "3964284470957947648": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4466809094264402,
+          "channels": {
+            "red": {
+              "signalDN": 18845.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 295.04153581095227
+            },
+            "blue": {
+              "signalDN": 28436.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 374.9055809781285
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4578367454260787,
+          "redDN": 73540.75,
+          "blueDN": 112114.75
+        }
+      },
+      "3965006433484826112": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.6700855172509592,
+          "channels": {
+            "red": {
+              "signalDN": 1278.0,
+              "sampleCount": 30,
+              "backgroundOnlySNR": 19.672350052037025
+            },
+            "blue": {
+              "signalDN": 2369.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 43.929993888157334
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.6509263751852706,
+          "redDN": 5067.25,
+          "blueDN": 9228.75
+        }
+      },
+      "3965034814628696320": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5037591255319247,
+          "channels": {
+            "red": {
+              "signalDN": 17690.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 312.00093804527864
+            },
+            "blue": {
+              "signalDN": 28134.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 275.8577053731387
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.47172068251247506,
+          "redDN": 71193.25,
+          "blueDN": 109932.75
+        }
+      },
+      "3965035330024771712": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.08223375092703206,
+          "channels": {
+            "red": {
+              "signalDN": 2580.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 53.857409561670245
+            },
+            "blue": {
+              "signalDN": 2783.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 34.857016467471695
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.102460667151836,
+          "redDN": 9985.75,
+          "blueDN": 10974.0
+        }
+      },
+      "3965035604902678528": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.10890380819232198,
+          "channels": {
+            "red": {
+              "signalDN": 12947.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 183.3680333367232
+            },
+            "blue": {
+              "signalDN": 14313.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 224.0875299581937
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.08897951462367099,
+          "redDN": 51519.25,
+          "blueDN": 55919.25
+        }
+      },
+      "3965037254172124544": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.6055811103339874,
+          "channels": {
+            "red": {
+              "signalDN": 5473.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 87.20320555019478
+            },
+            "blue": {
+              "signalDN": 9560.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 119.73879893245757
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5964247684989404,
+          "redDN": 21738.0,
+          "blueDN": 37652.125
+        }
+      },
+      "3965037803926027264": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.6035271656464809,
+          "channels": {
+            "red": {
+              "signalDN": 1528.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 24.346153495468233
+            },
+            "blue": {
+              "signalDN": 2664.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 41.708179962874866
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5374465804045134,
+          "redDN": 6266.5,
+          "blueDN": 10280.25
+        }
+      },
+      "3965060073332081024": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.025875382711283222,
+          "channels": {
+            "red": {
+              "signalDN": 4934.0,
+              "sampleCount": 30,
+              "backgroundOnlySNR": 60.759546264006694
+            },
+            "blue": {
+              "signalDN": 5053.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 65.5908743696924
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.06244726501419025,
+          "redDN": 19142.0,
+          "blueDN": 20275.25
+        }
+      },
+      "3965070376958230144": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.06351087902771671,
+          "channels": {
+            "red": {
+              "signalDN": 21630.0,
+              "sampleCount": 32,
+              "backgroundOnlySNR": 95.5198804719001
+            },
+            "blue": {
+              "signalDN": 22933.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 135.3107534606045
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.1619955127567095,
+          "redDN": 78921.125,
+          "blueDN": 91620.25
+        }
+      },
+      "3965070827930178816": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.49316165459902184,
+          "channels": {
+            "red": {
+              "signalDN": 1301.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 14.81363421558837
+            },
+            "blue": {
+              "signalDN": 2049.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 19.34662342920861
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5760992239660145,
+          "redDN": 4842.75,
+          "blueDN": 8232.5
+        }
+      },
+      "3965070896649655936": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.46559351744762584,
+          "channels": {
+            "red": {
+              "signalDN": 5810.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 48.51341853539599
+            },
+            "blue": {
+              "signalDN": 8921.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 49.44048152357662
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.45226569454000853,
+          "redDN": 23291.25,
+          "blueDN": 35326.375
+        }
+      },
+      "3965081960485410560": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4654617037303166,
+          "channels": {
+            "red": {
+              "signalDN": 1084.5,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 14.818357672655413
+            },
+            "blue": {
+              "signalDN": 1665.0,
+              "sampleCount": 30,
+              "backgroundOnlySNR": 19.527215343403622
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4190987409757205,
+          "redDN": 4388.75,
+          "blueDN": 6456.25
+        }
+      },
+      "3965082574665347200": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.17406128026792853,
+          "channels": {
+            "red": {
+              "signalDN": 1409.0,
+              "sampleCount": 30,
+              "backgroundOnlySNR": 19.27897146466366
+            },
+            "blue": {
+              "signalDN": 1654.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 21.4698805081083
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.1993979718486423,
+          "redDN": 5538.25,
+          "blueDN": 6654.75
+        }
+      },
+      "3965082677744561920": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.05202591648765484,
+          "channels": {
+            "red": {
+              "signalDN": 1365.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 19.68721408945844
+            },
+            "blue": {
+              "signalDN": 1432.0,
+              "sampleCount": 30,
+              "backgroundOnlySNR": 16.031188091914654
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.013264952625176529,
+          "redDN": 5562.375,
+          "blueDN": 5630.75
+        }
+      },
+      "3965107863432783104": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.43913947191903197,
+          "channels": {
+            "red": {
+              "signalDN": 21619.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 98.41800531386083
+            },
+            "blue": {
+              "signalDN": 32396.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 153.04624872175836
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.48600602307732566,
+          "redDN": 84180.0,
+          "blueDN": 131707.75
+        }
+      },
+      "3965116388943242240": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.1993162492651704,
+          "channels": {
+            "red": {
+              "signalDN": 2391.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 24.381844191691954
+            },
+            "blue": {
+              "signalDN": 1990.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 22.057293628946862
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.17566411732300174,
+          "redDN": 9452.25,
+          "blueDN": 8040.25
+        }
+      },
+      "3965130407716483968": {
+        "direct": {
+          "status": "LOW_BACKGROUND_SNR",
+          "channel": "red"
+        },
+        "bilinear": {
+          "status": "DIRECT_FILTER_EXCLUDED"
+        }
+      },
+      "3965704279771600768": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.24795952825264972,
+          "channels": {
+            "red": {
+              "signalDN": 1915.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 27.122096535091135
+            },
+            "blue": {
+              "signalDN": 1524.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 21.20896438552596
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.2597265876331327,
+          "redDN": 7471.0,
+          "blueDN": 5881.5
+        }
+      },
+      "3965707788760007040": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3921554613218195,
+          "channels": {
+            "red": {
+              "signalDN": 49295.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 294.00897058056864
+            },
+            "blue": {
+              "signalDN": 70740.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 249.58225695332814
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.39119835425163,
+          "redDN": 192141.5,
+          "blueDN": 275486.625
+        }
+      },
+      "3965708265501250176": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5433204286063589,
+          "channels": {
+            "red": {
+              "signalDN": 676.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 12.309648289406526
+            },
+            "blue": {
+              "signalDN": 1115.0,
+              "sampleCount": 30,
+              "backgroundOnlySNR": 22.884371735024814
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4807151246060254,
+          "redDN": 2748.25,
+          "blueDN": 4279.0
+        }
+      },
+      "3965709536811037824": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.06384980799137197,
+          "channels": {
+            "red": {
+              "signalDN": 3500.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 55.766712849567284
+            },
+            "blue": {
+              "signalDN": 3712.0,
+              "sampleCount": 30,
+              "backgroundOnlySNR": 35.16251999189188
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.056099276109739304,
+          "redDN": 14157.75,
+          "blueDN": 14908.5
+        }
+      },
+      "3965709953423519232": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.24233219006824502,
+          "channels": {
+            "red": {
+              "signalDN": 3799.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 40.35385564104878
+            },
+            "blue": {
+              "signalDN": 4749.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 43.2385500934849
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.25697532222317027,
+          "redDN": 14844.25,
+          "blueDN": 18808.25
+        }
+      },
+      "3965715725859566848": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5186736322668324,
+          "channels": {
+            "red": {
+              "signalDN": 1001.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 18.91582849370047
+            },
+            "blue": {
+              "signalDN": 1614.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 20.573137037531794
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.46972100875373124,
+          "redDN": 4140.0,
+          "blueDN": 6381.0
+        }
+      },
+      "3965721738813782784": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5184084509669242,
+          "channels": {
+            "red": {
+              "signalDN": 7804.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 84.417043271502
+            },
+            "blue": {
+              "signalDN": 12580.0,
+              "sampleCount": 32,
+              "backgroundOnlySNR": 76.9213760590955
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.44310122739130964,
+          "redDN": 31292.75,
+          "blueDN": 47063.5
+        }
+      },
+      "3965726824055040000": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3751817886243788,
+          "channels": {
+            "red": {
+              "signalDN": 1049.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 32.84675734313494
+            },
+            "blue": {
+              "signalDN": 1482.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 23.202523537905613
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3968717582739716,
+          "redDN": 4074.5,
+          "blueDN": 5872.5
+        }
+      },
+      "3966553210122597760": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.17097349465467623,
+          "channels": {
+            "red": {
+              "signalDN": 3993.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 47.11950800751701
+            },
+            "blue": {
+              "signalDN": 4674.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 59.577969339172
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.159823416219647,
+          "redDN": 15732.5,
+          "blueDN": 18227.5
+        }
+      },
+      "3966577674256289152": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.1435360350444478,
+          "channels": {
+            "red": {
+              "signalDN": 30274.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 122.31652041035296
+            },
+            "blue": {
+              "signalDN": 26525.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 138.42711130070768
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.14358857855539656,
+          "redDN": 118402.75,
+          "blueDN": 103735.25
+        }
+      },
+      "3966618321826784640": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5800632740330726,
+          "channels": {
+            "red": {
+              "signalDN": 1375.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 17.526681181292574
+            },
+            "blue": {
+              "signalDN": 2346.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 26.712364235027145
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.51302887764359,
+          "redDN": 5575.5,
+          "blueDN": 8943.25
+        }
+      },
+      "3966620344755773952": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.16981436401951094,
+          "channels": {
+            "red": {
+              "signalDN": 1456.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 19.53596003824841
+            },
+            "blue": {
+              "signalDN": 1702.5,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 14.706052891538668
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.19010525856905208,
+          "redDN": 5889.5,
+          "blueDN": 7016.5
+        }
+      },
+      "3966622994751200896": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.07390493520135263,
+          "channels": {
+            "red": {
+              "signalDN": 39055.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 116.46739371157427
+            },
+            "blue": {
+              "signalDN": 41806.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 183.7543406809072
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.1345264904721709,
+          "redDN": 151290.75,
+          "blueDN": 171247.0
+        }
+      }
+    },
+    {
+      "3964001308058322176": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.43822020997807054,
+          "channels": {
+            "red": {
+              "signalDN": 4871.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 49.671251801644296
+            },
+            "blue": {
+              "signalDN": 7293.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 59.1671094867117
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4704329548961797,
+          "redDN": 19077.0,
+          "blueDN": 29422.75
+        }
+      },
+      "3964162047210213504": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.09568241622728042,
+          "channels": {
+            "red": {
+              "signalDN": 31723.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 218.5745089392214
+            },
+            "blue": {
+              "signalDN": 29047.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 205.69596293858805
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.09311621760886678,
+          "redDN": 125378.0,
+          "blueDN": 115073.375
+        }
+      },
+      "3964165517543786752": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.465246217782696,
+          "channels": {
+            "red": {
+              "signalDN": 5434.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 75.62303967909978
+            },
+            "blue": {
+              "signalDN": 8341.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 116.07872174519161
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4494065044996478,
+          "redDN": 21517.0,
+          "blueDN": 32549.5
+        }
+      },
+      "3964166204738532608": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.13765900430197628,
+          "channels": {
+            "red": {
+              "signalDN": 1934.5,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 32.3060957510236
+            },
+            "blue": {
+              "signalDN": 2196.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 27.991703181177087
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.16886839054756075,
+          "redDN": 7484.5,
+          "blueDN": 8744.0
+        }
+      },
+      "3964185549271193600": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.6071923666146759,
+          "channels": {
+            "red": {
+              "signalDN": 8474.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 117.99244067399177
+            },
+            "blue": {
+              "signalDN": 14824.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 196.08967943399705
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5908109390245307,
+          "redDN": 34182.5,
+          "blueDN": 58901.75
+        }
+      },
+      "3964188366769801088": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.315275692097131,
+          "channels": {
+            "red": {
+              "signalDN": 4535.0,
+              "sampleCount": 30,
+              "backgroundOnlySNR": 55.846076673544864
+            },
+            "blue": {
+              "signalDN": 6063.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 78.7012608951999
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.345399106385508,
+          "redDN": 17666.0,
+          "blueDN": 24282.75
+        }
+      },
+      "3964189358906684032": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.41200562702542415,
+          "channels": {
+            "red": {
+              "signalDN": 14290.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 176.65952234747948
+            },
+            "blue": {
+              "signalDN": 20885.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 166.38397112331612
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4135384246742212,
+          "redDN": 56498.25,
+          "blueDN": 82689.5
+        }
+      },
+      "3964189500641134080": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5207711024631314,
+          "channels": {
+            "red": {
+              "signalDN": 3818.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 81.11135606081824
+            },
+            "blue": {
+              "signalDN": 6168.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 70.2309729759793
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.48049767046535785,
+          "redDN": 15094.875,
+          "blueDN": 23497.875
+        }
+      },
+      "3964194585882408320": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.03124324148981769,
+          "channels": {
+            "red": {
+              "signalDN": 9865.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 125.74597080251
+            },
+            "blue": {
+              "signalDN": 10153.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 117.65183076605852
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.033698390513731184,
+          "redDN": 39113.0,
+          "blueDN": 40346.0
+        }
+      },
+      "3964196368293323264": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4042758656233233,
+          "channels": {
+            "red": {
+              "signalDN": 5291.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 74.93629909512647
+            },
+            "blue": {
+              "signalDN": 7678.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 108.74331968481971
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4080367179223132,
+          "redDN": 20963.0,
+          "blueDN": 30525.875
+        }
+      },
+      "3964197983201027968": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.38707653029010125,
+          "channels": {
+            "red": {
+              "signalDN": 1217.5,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 18.592772970070314
+            },
+            "blue": {
+              "signalDN": 1739.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 24.6294129893073
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.39580071862659505,
+          "redDN": 4859.5,
+          "blueDN": 6997.0
+        }
+      },
+      "3964198773475008768": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4070283116959075,
+          "channels": {
+            "red": {
+              "signalDN": 24871.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 215.2266820302949
+            },
+            "blue": {
+              "signalDN": 36183.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 283.2445712456271
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.39891000796803544,
+          "redDN": 97486.0,
+          "blueDN": 140768.75
+        }
+      },
+      "3964211039901603200": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.916069269483035,
+          "channels": {
+            "red": {
+              "signalDN": 3932.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 52.757826147247776
+            },
+            "blue": {
+              "signalDN": 9142.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 113.01758945420976
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.9331915843318781,
+          "redDN": 15512.5,
+          "blueDN": 36640.25
+        }
+      },
+      "3964214029198838528": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.17787287715908745,
+          "channels": {
+            "red": {
+              "signalDN": 4393.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 81.46241585085487
+            },
+            "blue": {
+              "signalDN": 5175.0,
+              "sampleCount": 30,
+              "backgroundOnlySNR": 70.80814572720683
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.1475409175508233,
+          "redDN": 17453.75,
+          "blueDN": 19994.25
+        }
+      },
+      "3964214411451440640": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.592273330170098,
+          "channels": {
+            "red": {
+              "signalDN": 15598.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 224.967886716024
+            },
+            "blue": {
+              "signalDN": 26914.0,
+              "sampleCount": 32,
+              "backgroundOnlySNR": 246.85157972032943
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.541737666930482,
+          "redDN": 61852.25,
+          "blueDN": 101871.0
+        }
+      },
+      "3964223929098957312": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.47697551350327594,
+          "channels": {
+            "red": {
+              "signalDN": 2382.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 44.17106181578336
+            },
+            "blue": {
+              "signalDN": 3696.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 49.5912831740152
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4646063952044191,
+          "redDN": 9325.25,
+          "blueDN": 14305.5
+        }
+      },
+      "3964230457449244672": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.7635729738486363,
+          "channels": {
+            "red": {
+              "signalDN": 19890.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 226.47439242740407
+            },
+            "blue": {
+              "signalDN": 40185.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 503.31627982226024
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.7677301738782422,
+          "redDN": 78123.25,
+          "blueDN": 158442.75
+        }
+      },
+      "3964234026566574080": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.2943712676368273,
+          "channels": {
+            "red": {
+              "signalDN": 4895.0,
+              "sampleCount": 31,
+              "backgroundOnlySNR": 59.299066061045686
+            },
+            "blue": {
+              "signalDN": 6419.5,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 128.19821218658845
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3278725289204864,
+          "redDN": 18790.25,
+          "blueDN": 25414.5
+        }
+      },
+      "3964235336532087808": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.2833404965548169,
+          "channels": {
+            "red": {
+              "signalDN": 2698.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 42.98816893375215
+            },
+            "blue": {
+              "signalDN": 3502.5,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 51.61028098214775
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.2779263595226234,
+          "redDN": 10633.25,
+          "blueDN": 13735.25
+        }
+      },
+      "3964247706037884800": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.2796073729134122,
+          "channels": {
+            "red": {
+              "signalDN": 2264.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 47.26092063861296
+            },
+            "blue": {
+              "signalDN": 2929.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 31.11251465454906
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3183996261748543,
+          "redDN": 8552.625,
+          "blueDN": 11467.25
+        }
+      },
+      "3964259800665165184": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5046753659147273,
+          "channels": {
+            "red": {
+              "signalDN": 1766.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 24.57679206354255
+            },
+            "blue": {
+              "signalDN": 2811.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 44.00964484821368
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.49203073525129104,
+          "redDN": 6860.25,
+          "blueDN": 10793.25
+        }
+      },
+      "3964268214506021248": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4255582915706032,
+          "channels": {
+            "red": {
+              "signalDN": 3974.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 63.31911910405154
+            },
+            "blue": {
+              "signalDN": 5881.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 99.95094499605493
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.43165055651551454,
+          "redDN": 15842.5,
+          "blueDN": 23576.75
+        }
+      },
+      "3964283337086565120": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.03930582395893435,
+          "channels": {
+            "red": {
+              "signalDN": 67923.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 787.0841427285525
+            },
+            "blue": {
+              "signalDN": 70427.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 621.065292925801
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.048244463644064026,
+          "redDN": 265825.25,
+          "blueDN": 277903.5
+        }
+      },
+      "3964284470957947648": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4249550131289802,
+          "channels": {
+            "red": {
+              "signalDN": 18470.0,
+              "sampleCount": 32,
+              "backgroundOnlySNR": 220.22565507411866
+            },
+            "blue": {
+              "signalDN": 27318.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 354.60350406318173
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.47950893154433066,
+          "redDN": 69559.5,
+          "blueDN": 108183.25
+        }
+      },
+      "3965006433484826112": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.43175741630661957,
+          "channels": {
+            "red": {
+              "signalDN": 1587.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 19.87714162194667
+            },
+            "blue": {
+              "signalDN": 2362.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 42.262857602878775
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.44006688843875086,
+          "redDN": 6172.25,
+          "blueDN": 9257.0
+        }
+      },
+      "3965034814628696320": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.49843075785835245,
+          "channels": {
+            "red": {
+              "signalDN": 17257.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 274.9617610414236
+            },
+            "blue": {
+              "signalDN": 27311.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 342.06970059041305
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4814862501995443,
+          "redDN": 67983.25,
+          "blueDN": 105924.5
+        }
+      },
+      "3965035330024771712": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4010123283726475,
+          "channels": {
+            "red": {
+              "signalDN": 2086.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 33.84686422303047
+            },
+            "blue": {
+              "signalDN": 3018.0,
+              "sampleCount": 30,
+              "backgroundOnlySNR": 41.294489624098595
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.36707937899829435,
+          "redDN": 8368.75,
+          "blueDN": 11735.25
+        }
+      },
+      "3965035604902678528": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.05713010616992745,
+          "channels": {
+            "red": {
+              "signalDN": 12327.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 181.17748084059497
+            },
+            "blue": {
+              "signalDN": 12993.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 149.45172369635162
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.07481580137489371,
+          "redDN": 48841.75,
+          "blueDN": 52326.0
+        }
+      },
+      "3965037254172124544": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5926010121685495,
+          "channels": {
+            "red": {
+              "signalDN": 5208.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 86.97345395261354
+            },
+            "blue": {
+              "signalDN": 8989.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 107.2257485160252
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.6039472548088396,
+          "redDN": 20092.25,
+          "blueDN": 35043.5
+        }
+      },
+      "3965037803926027264": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.42885178480959874,
+          "channels": {
+            "red": {
+              "signalDN": 1567.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 28.534347440088794
+            },
+            "blue": {
+              "signalDN": 2326.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 35.52097735390846
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.43256418076934133,
+          "redDN": 6267.25,
+          "blueDN": 9334.75
+        }
+      },
+      "3965060073332081024": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.1428134271217457,
+          "channels": {
+            "red": {
+              "signalDN": 4076.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 56.72423808097363
+            },
+            "blue": {
+              "signalDN": 4649.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 48.52385601786918
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.1395657147397481,
+          "redDN": 16089.25,
+          "blueDN": 18296.25
+        }
+      },
+      "3965070376958230144": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.07106175576012455,
+          "channels": {
+            "red": {
+              "signalDN": 20897.5,
+              "sampleCount": 31,
+              "backgroundOnlySNR": 112.51410582323932
+            },
+            "blue": {
+              "signalDN": 22311.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 125.9172766984923
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.14924519942432413,
+          "redDN": 77818.5,
+          "blueDN": 89285.5
+        }
+      },
+      "3965070827930178816": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.6199098420690089,
+          "channels": {
+            "red": {
+              "signalDN": 1052.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 17.069463644596382
+            },
+            "blue": {
+              "signalDN": 1862.0,
+              "sampleCount": 32,
+              "backgroundOnlySNR": 24.66824097623828
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.5362441680595941,
+          "redDN": 4224.25,
+          "blueDN": 6922.25
+        }
+      },
+      "3965070896649655936": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4621602062214492,
+          "channels": {
+            "red": {
+              "signalDN": 5260.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 42.16878909805657
+            },
+            "blue": {
+              "signalDN": 8051.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 42.7597909668444
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.41741541720199815,
+          "redDN": 21979.5,
+          "blueDN": 32283.75
+        }
+      },
+      "3965081960485410560": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.44624332205389916,
+          "channels": {
+            "red": {
+              "signalDN": 960.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 15.02997476139635
+            },
+            "blue": {
+              "signalDN": 1448.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 14.76575089484314
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.47260232589500933,
+          "redDN": 3755.5,
+          "blueDN": 5803.75
+        }
+      },
+      "3965082574665347200": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.19578762892213383,
+          "channels": {
+            "red": {
+              "signalDN": 1422.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 23.072982226821345
+            },
+            "blue": {
+              "signalDN": 1703.0,
+              "sampleCount": 30,
+              "backgroundOnlySNR": 19.065023268526993
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.0965015291455811,
+          "redDN": 5777.25,
+          "blueDN": 6314.25
+        }
+      },
+      "3965082677744561920": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.02191709877755925,
+          "channels": {
+            "red": {
+              "signalDN": 1251.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 14.496448368791413
+            },
+            "blue": {
+              "signalDN": 1226.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 13.261826633887935
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.016664008151114303,
+          "redDN": 4978.5,
+          "blueDN": 5055.5
+        }
+      },
+      "3965107863432783104": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.34386621944451745,
+          "channels": {
+            "red": {
+              "signalDN": 21320.0,
+              "sampleCount": 32,
+              "backgroundOnlySNR": 103.75812881739192
+            },
+            "blue": {
+              "signalDN": 29264.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 115.11021640637598
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4588342734968308,
+          "redDN": 77771.75,
+          "blueDN": 118674.0
+        }
+      },
+      "3965116388943242240": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.16865798041741512,
+          "channels": {
+            "red": {
+              "signalDN": 1963.5,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 23.42171066984264
+            },
+            "blue": {
+              "signalDN": 1681.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 16.482434162658922
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.07585505236641239,
+          "redDN": 7517.0,
+          "blueDN": 7009.75
+        }
+      },
+      "3965130407716483968": {
+        "direct": {
+          "status": "LOW_BACKGROUND_SNR",
+          "channel": "red"
+        },
+        "bilinear": {
+          "status": "DIRECT_FILTER_EXCLUDED"
+        }
+      },
+      "3965704279771600768": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.2953497176879136,
+          "channels": {
+            "red": {
+              "signalDN": 2007.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 36.54654455153683
+            },
+            "blue": {
+              "signalDN": 1529.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 24.36208684199668
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.3408421438839144,
+          "redDN": 8052.25,
+          "blueDN": 5882.75
+        }
+      },
+      "3965707788760007040": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3741346829533495,
+          "channels": {
+            "red": {
+              "signalDN": 50148.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 412.40023830121294
+            },
+            "blue": {
+              "signalDN": 70779.5,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 277.03492151673254
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.3753228375235637,
+          "redDN": 193816.5,
+          "blueDN": 273854.5
+        }
+      },
+      "3965708265501250176": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.1746493783615444,
+          "channels": {
+            "red": {
+              "signalDN": 934.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 16.711900508504986
+            },
+            "blue": {
+              "signalDN": 1097.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 17.174877409637286
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.1888416739530095,
+          "redDN": 3634.75,
+          "blueDN": 4325.25
+        }
+      },
+      "3965709536811037824": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.20185242230409547,
+          "channels": {
+            "red": {
+              "signalDN": 3289.0,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 47.43681109174272
+            },
+            "blue": {
+              "signalDN": 3961.0,
+              "sampleCount": 30,
+              "backgroundOnlySNR": 54.19730728994517
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.14606734728136073,
+          "redDN": 13284.5,
+          "blueDN": 15197.5
+        }
+      },
+      "3965709953423519232": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.26848333079937825,
+          "channels": {
+            "red": {
+              "signalDN": 3700.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 44.91686259448141
+            },
+            "blue": {
+              "signalDN": 4738.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 52.22796934915666
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.2905573788653816,
+          "redDN": 14919.75,
+          "blueDN": 19497.75
+        }
+      },
+      "3965715725859566848": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.21504511116638514,
+          "channels": {
+            "red": {
+              "signalDN": 1292.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 17.3354810229512
+            },
+            "blue": {
+              "signalDN": 1575.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 23.618843089228495
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.2845169549475515,
+          "redDN": 4954.25,
+          "blueDN": 6438.5
+        }
+      },
+      "3965721738813782784": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4505402319559272,
+          "channels": {
+            "red": {
+              "signalDN": 7929.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 76.39273710455876
+            },
+            "blue": {
+              "signalDN": 12007.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 71.61305831749442
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4447718803436937,
+          "redDN": 31595.0,
+          "blueDN": 47591.25
+        }
+      },
+      "3965726824055040000": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.26681794779521756,
+          "channels": {
+            "red": {
+              "signalDN": 1111.0,
+              "sampleCount": 30,
+              "backgroundOnlySNR": 15.201516889454453
+            },
+            "blue": {
+              "signalDN": 1420.5,
+              "sampleCount": 27,
+              "backgroundOnlySNR": 20.487683233755103
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.31875294752710137,
+          "redDN": 4245.75,
+          "blueDN": 5694.5
+        }
+      },
+      "3966553210122597760": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.10734935918534012,
+          "channels": {
+            "red": {
+              "signalDN": 3541.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 52.04424918119143
+            },
+            "blue": {
+              "signalDN": 3909.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 36.90871204723107
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.10840622035834283,
+          "redDN": 14028.5,
+          "blueDN": 15501.5
+        }
+      },
+      "3966577674256289152": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.11522622862736209,
+          "channels": {
+            "red": {
+              "signalDN": 24789.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 85.39929234458215
+            },
+            "blue": {
+              "signalDN": 22293.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 69.30772568949985
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": 0.13503285367286397,
+          "redDN": 98212.375,
+          "blueDN": 86726.75
+        }
+      },
+      "3966618321826784640": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.4724345489507264,
+          "channels": {
+            "red": {
+              "signalDN": 1240.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 17.562088618022457
+            },
+            "blue": {
+              "signalDN": 1916.0,
+              "sampleCount": 29,
+              "backgroundOnlySNR": 19.998216418635696
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.42424581050485743,
+          "redDN": 5024.25,
+          "blueDN": 7426.25
+        }
+      },
+      "3966620344755773952": {
+        "direct": {
+          "status": "LOW_BACKGROUND_SNR",
+          "channel": "red"
+        },
+        "bilinear": {
+          "status": "DIRECT_FILTER_EXCLUDED"
+        }
+      },
+      "3966622994751200896": {
+        "direct": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.1755847973014575,
+          "channels": {
+            "red": {
+              "signalDN": 31100.0,
+              "sampleCount": 26,
+              "backgroundOnlySNR": 79.11273078995222
+            },
+            "blue": {
+              "signalDN": 36559.0,
+              "sampleCount": 28,
+              "backgroundOnlySNR": 101.30560273626487
+            }
+          }
+        },
+        "bilinear": {
+          "status": "MEASURED",
+          "blueMinusRedMag": -0.14610573371670973,
+          "redDN": 126656.75,
+          "blueDN": 144900.75
+        }
+      }
+    }
+  ],
+  "comparisons": {
+    "direct": {
+      "m51FixedZeroMag": -0.08840968368224666,
+      "heldOutP90MagWithM51Zero": [
+        0.11855652789864114,
+        0.11794902414348676,
+        0.197640887189749
+      ],
+      "heldOutMedianBiasMagWithM51Zero": [
+        0.05311094156697761,
+        0.04036183190822967,
+        0.060242853791794504
+      ]
+    },
+    "bilinear": {
+      "m51FixedZeroMag": -0.08608014191995172,
+      "heldOutP90MagWithM51Zero": [
+        0.11568230792520434,
+        0.11891989617827824,
+        0.12318452786835939
+      ],
+      "heldOutMedianBiasMagWithM51Zero": [
+        0.055006804081035254,
+        0.04243432919303988,
+        0.049484534886317245
+      ]
+    }
+  },
+  "bootstrapP05P95BilinearMinusDirectP90Mag": [
+    [
+      -0.04514012308728883,
+      0.0255188878794292
+    ],
+    [
+      -0.030286160150824908,
+      0.005420990119337721
+    ],
+    [
+      -0.10638681960562875,
+      -0.006041937722037538
+    ]
+  ],
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

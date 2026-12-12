@@ -1,0 +1,135 @@
+{
+  "date": "2026-10-13",
+  "status": "CONNECTED_ACTUAL_CLASSES_WITH_CONTROLLED_ENVIRONMENT_NOT_REAL_FILE_OR_SCIENTIFIC_VALIDATION",
+  "nativeBuild": 1706,
+  "receipt": {
+    "status": "COMPLETED_DIAGNOSTICS",
+    "build": 1706,
+    "scope": "Actual FileItem/ActiveFrame/FrameGroup/FrameGroupsManager and selected StackEngine methods; controlled engine/defaults/Overscan/peripheral rebuild callbacks; no images or real FITS reads",
+    "cases": [
+      {
+        "ids": [
+          "main",
+          "main",
+          "main",
+          "main",
+          "main",
+          "_R",
+          "_G"
+        ],
+        "caseID": "associated_id_validation",
+        "status": "OBSERVED"
+      },
+      {
+        "mainCurrent": "cal",
+        "rFailed": true,
+        "mainFailed": false,
+        "mainProcessed": true,
+        "rProcessed": true,
+        "caseID": "actual_file_and_active_versions",
+        "status": "OBSERVED"
+      },
+      {
+        "activePaths": [
+          "disabled",
+          "rejected"
+        ],
+        "total": 3,
+        "caseID": "actual_active_frames_state",
+        "status": "OBSERVED"
+      },
+      {
+        "type": 3,
+        "binning": 2,
+        "exposure": 321,
+        "current": "dummy",
+        "failed": false,
+        "keywordShared": true,
+        "keywordAfter": "B",
+        "caseID": "actual_dummy_metadata_and_associated_id",
+        "status": "OBSERVED"
+      },
+      {
+        "pre": 2,
+        "post": 1,
+        "allRaw": 2,
+        "caseID": "manager_dual_mode_and_calibration",
+        "status": "OBSERVED"
+      },
+      {
+        "pre": 2,
+        "post": 1,
+        "postFrames": 2,
+        "caseID": "manager_mixed_geometry",
+        "status": "OBSERVED"
+      },
+      {
+        "before": {
+          "cachedID": "1_1__100_mono__1_none_64x64",
+          "currentID": "1_1__100.005_mono__1_none_64x64",
+          "exposure": 100.005,
+          "hasMaster": true,
+          "highSigma": 9
+        },
+        "after": {
+          "cachedID": "1_1__100.005_mono__1_none_64x64",
+          "currentID": "1_1__100.005_mono__1_none_64x64",
+          "exposure": 100.005,
+          "hasMaster": true,
+          "highSigma": 3,
+          "first": "masterdark"
+        },
+        "caseID": "manager_master_append_and_rebuild",
+        "status": "OBSERVED"
+      },
+      {
+        "aliases": true,
+        "sigma": 9,
+        "cacheEntriesAfterClear": 2,
+        "groupsAfterClear": 0,
+        "caseID": "manager_property_cache_alias_and_clear",
+        "status": "OBSERVED"
+      },
+      {
+        "before": {
+          "a": 0
+        },
+        "stale": {
+          "a": 0
+        },
+        "after": {
+          "b": 0
+        },
+        "caseID": "manager_path_index_same_count_replace",
+        "status": "OBSERVED"
+      },
+      {
+        "referenceFirst": true,
+        "ambiguousIDRejected": true,
+        "caseID": "manager_duplicate_reference_and_identity",
+        "status": "OBSERVED"
+      }
+    ]
+  },
+  "findings": [
+    "Actual FileItem and ActiveFrame construct and track main and RGB-associated states independently;processed history can remain true while current state is failed.",
+    "Actual activeFrames returns disabled and descriptor-rejected frames when their processing state is not failed;quality acceptance must be established downstream.",
+    "Actual dummy clones metadata from underlying FileItem and creates usable custom associated-ID current path;keyword map remains a shared reference in tested clone.",
+    "Actual manager and selected installed StackEngine matching methods create PRE+POST for light,PRE only for bias;registration-enabled POST combines tested mixed geometry while PRE separates.",
+    "Actual manager append of master dark100.005s to raw dark100s sets exposure with stale cached ID;selected installed reconstructGroups(true) refreshes ID by master-first construction.",
+    "Controlled rebuild changes ID from100 to100.005 and ccHighSigma9 property saved under prior ID is not restored;new constructed value3 remains. Peripheral callbacks and caller reachability are controlled/unverified.",
+    "Property cache stores live CC reference;changing source config after caching changes cached value. clear removes groups but keeps property cache.",
+    "Path index remains stale after same-count direct groups replacement until explicit invalidate;this matches documented caller precondition.",
+    "Reference lookup returns first duplicate path,whereas group ID lookup rejects ambiguity;upstream duplicate-file gate not exercised."
+  ],
+  "limitations": [
+    "Original FileItem251,ActiveFrame248,FrameGroupsManager551 and FrameGroup2538line classes loaded;Keywords original;selected StackEngine findGroup,bestGroupMatchingKeywordsIndex,reconstructGroups methods exact.",
+    "BPP defaults,engine values,smart path extraction,Overscan class and peripheral reconstruction callbacks controlled. Full StackEngine pipeline not instantiated.",
+    "No actual FITS read or metadata decoding,GUI,pipeline scheduling,real overscan,image calibration/integration or scientific efficacy verified.",
+    "Direct groups replacement and duplicate insertion intentionally bypass higher-level gates;not evidence of real GUI failure.",
+    "Ten software cases and zero independent sensor fields;analysis replay is not native rerun.",
+    "No model training or portal activation."
+  ],
+  "activatedInPortal": false,
+  "completeStudy": false
+}

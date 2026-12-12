@@ -1,0 +1,5 @@
+# BKL-046 — Criteri del controllo storico di campionamento Moffat
+
+Dai fit registrati sono state ricalcolate le differenze di centro, FWHM sui due assi e beta. Applicando le soglie congelate del protocollo, 31 dei 36 controlli puntuali passano. In quattro casi manca un fit corrispondente. Nel quinto, moffat_33, il fit è marcato valido ma ha errore relativo del 36,55% in FWHM e del 55,67% in beta, a fronte di una soglia dello 0,1% per entrambe le grandezze. [Ricalcolo](riscontro.json)
+
+La verifica ha collegato il protocollo, lo studio, il suo indice da 231 elementi e la ricevuta storica. La ricevuta consultabile sostituisce parentArrayFile con il nome del file e conserva l'impronta dell'array padre. L'originale resta in custodia su H:. Il lavoro corrente ricalcola gli esiti dai fit registrati. I 231 elementi dell'archivio sperimentale e l'array padre non sono stati riletti in questa esecuzione. Nessun nuovo fit PixInsight o campo indipendente.

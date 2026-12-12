@@ -1,0 +1,311 @@
+{
+  "BKL046": {
+    "a826CalibrationProvenance": {
+      "geometryTableInterpretationFieldsMatch": true,
+      "historicalGeometryDigestMatched": false,
+      "official2014GeometryCopiesWithSameDataBlocks": 3,
+      "scibasicHistoricalBlockDigestsMatched": [
+        "MASTER_BIAS",
+        "MASTER_FLAT",
+        "TRACE_TABLE",
+        "TWILIGHT_CUBE",
+        "WAVECAL_TABLE"
+      ],
+      "scientificEquivalenceVerified": false,
+      "scipostHistoricalBlockDigestsMatched": [
+        "LSF_PROFILE",
+        "STD_RESPONSE",
+        "STD_TELLURIC"
+      ],
+      "scipostHistoricalCubeHeaders": 5,
+      "skyHistoricalDigestMatched": false,
+      "skyLsfMatchesOfficialKit": true
+    },
+    "a826IdealLsfProjection": {
+      "candidateMinusScienceRangePercentagePoints": [
+        -6.183315073309631,
+        9.090304381807524
+      ],
+      "maxAbsoluteScienceReweightingPercentagePoints": 2.220446049250313e-14,
+      "medianCandidateMinusSciencePercentagePoints": 0.04432385705577524,
+      "scienceMedianFraction": 0.4626626412653505,
+      "slices": 1152
+    },
+    "a826Sky": {
+      "converged": true,
+      "historicalLsfIdentityProved": false,
+      "ifuCount": 24,
+      "posesWithVerifiedInputs": 4,
+      "productsVerified": 5,
+      "scientificEquivalenceVerified": false
+    },
+    "gaiaXpy": {
+      "formalCovarianceRank": 92,
+      "ngslRatios": 36,
+      "ngslRatiosAboveFormalScaleInAllTestedConvolutions": 19,
+      "ngslReferenceUncertaintyPropagated": false,
+      "numericalMethods": [
+        "eigvalsh",
+        "svd"
+      ],
+      "publicRatioReplayExact": true,
+      "samples": 343,
+      "strictHistoricalRankReplay": false,
+      "syntheticReplaysExact": 2,
+      "systematicCovariancePresent": false
+    },
+    "marsDecamControls": {
+      "actualMgcOutcomeVerified": false,
+      "orderedControlCount": 2,
+      "planSha256": "51a346d4322520a77f3a1b817d71077914f68610396d025af1c7590fc68a6b34"
+    },
+    "publicOriginalsV571": {
+      "manifestObjectRecords": 26,
+      "total": 32,
+      "verified": 20
+    },
+    "scientificClosure": false,
+    "demcelsSignedResidualTransfer": {
+      "30DoradusDistinctGaiaStars": 29,
+      "30DoradusSharedGaiaStars": 15,
+      "30DoradusTileHeldOutImprovement": {
+        "LMC_c45_T09": 0.7118781664481465,
+        "LMC_c47_T08": 0.3934892015025739
+      },
+      "n11DistinctGaiaStars": 5,
+      "n11PositiveTileMeasurements": 8,
+      "n11SingleTileChoices": 8,
+      "n11ChoicesImprovingHeldOutError": 0,
+      "commonPhysicalPsfVerified": false,
+      "publicReplayReports": 4,
+      "publicReplayFits": 14,
+      "sourceArchiveNeededForReplay": false,
+      "stellarFormulaScope": {
+        "dorTileMeasurements": 44,
+        "n11TileMeasurements": 8,
+        "n11DistinctStars": 5,
+        "formulaImprovementTransfersAcrossFields": false
+      }
+    },
+    "a826EffectiveFourPoseVerifier": {
+      "historicalParametersPerExposure": 25,
+      "syntheticFixtureVerified": true,
+      "realArchiveComparedInThisEvidence": false
+    },
+    "smp27DifferentialKernel": {
+      "stisDetectorPositionAngleDeg": 173.612,
+      "stisObservedCrossDispersionFwhmArcsec": [
+        0.38145089841682434,
+        0.410171960261288
+      ],
+      "differentialKernelFwhmArcsecByTile": {
+        "LMC_c35_T16": [
+          1.08
+        ],
+        "LMC_c37_T05": [
+          0.89,
+          0.9
+        ]
+      },
+      "transferredKernelsWorsenCoreAndWings": true,
+      "measurementsFromOneObject": true,
+      "twoDimensionalPsfQualified": false
+    },
+    "smp27StellarPsfControl": {
+      "pairedStars": 3,
+      "catalogSources": 299,
+      "candidateStars": 15,
+      "t16MinusT05Arcsec": [
+        0.02301397286963347,
+        0.16012666488198923
+      ],
+      "gaussianBothAxesFailedStars": 1,
+      "ccdInputFileLineCounts": [
+        8,
+        17
+      ],
+      "rawExposureOverlapDetermined": false,
+      "durationComparisonSeconds": [
+        30,
+        800
+      ],
+      "t800MinusT030Arcsec": [
+        -0.013528540568137348,
+        0.10238453660698066
+      ],
+      "widerInBothWindows": 2,
+      "narrowerInBothWindows": 1,
+      "durationCausalityEstablished": false
+    },
+    "ngc1850Source617IndependentReference": {
+      "gaiaId": "4661271076597871488",
+      "emmiHistoricalFramesVerified": 11,
+      "directEmmiImagesRegistered": 4,
+      "emmiHeldOutValidationCounts": [
+        43,
+        45,
+        45,
+        50
+      ],
+      "onSkySlitletAssignmentVerified": false,
+      "emmiForcedPhotometryControls": 14,
+      "emmiForcedPhotometryPassed": false,
+      "wfiFramesRegistered": 4,
+      "wfiForcedTraceDesigns": 24,
+      "wfiMinimumEmpiricalUpperTailRank": 0.47368421052631576,
+      "wfiReferenceResolutionNm": 4.4,
+      "haToNiiSeparationNm": [
+        1.4750999999999976,
+        2.064899999999966
+      ],
+      "independentSpectrumQualified": false
+    }
+  },
+  "BKL051": {
+    "candidateStageStorageObservation": {
+      "operation": "05664aa9514d4debb235d72284e00693",
+      "drive": "O:",
+      "observedFreeBytes": 5948092416,
+      "estimatedMinimumBytes": 3415130112,
+      "estimateSatisfied": true,
+      "boundedGraphicsPayloadBytes": 35127296,
+      "remainingAfterFlatEstimateAndGraphPayloadBytes": 2497835008,
+      "nativeScratchIncluded": false,
+      "nativeScratchMeasured": false,
+      "wholeTransportLogBoundVerified": false,
+      "openFileAllocationObserverCollaudedWithFixture": true
+    },
+    "canonicalAdmission": false,
+    "controlledProductionQualification": "PENDING",
+    "expiredQtWitnessRetained": true,
+    "historicalFlatPairs": 8,
+    "maxSpatialDarkAssignmentWidthPpm": 144.9326586203956,
+    "offlineCandidateRegressionCasesPassed": 16,
+    "qtTechnicalSubject": "3a8e3c275a9f63f0fbcda3f1952e90a6b3ccdd52ff916818edb814b871970fd3",
+    "qtWitnessSession": 2,
+    "temporaryStorageConfiguration": {
+      "observedUserTempDrive": "C:",
+      "configuredSwapDrive": "C:",
+      "observedFreeBytes": 41049202688,
+      "activeF06ProcessEnvironmentVerified": false
+    },
+    "volumeRecovery": {
+      "bytesReclaimed": 2552770560,
+      "archivalImageCompressed": true,
+      "sameDigestAsArchivedCopy": true,
+      "filesRemoved": 0,
+      "originalAclVerified": true
+    },
+    "qhy695aDriverQualification": {
+      "rejectedStableKernelPolicy": true,
+      "betaVersion": "26.05.12.1051",
+      "betaInfAcceptedBySetupApi": true,
+      "stableAndAlteredInfRejectedBySetupApi": true,
+      "betaCoreKernelFilesVerified": true,
+      "betaCoInstallerInCatalog": false,
+      "infVerifWhqlPassed": true,
+      "infVerifWindowsDriverIsolationPassed": false,
+      "cameraFirmwarePhaseObserved": false,
+      "cameraIoPhaseObserved": false,
+      "driverInstalled": false
+    }
+  },
+  "establishedScientificClosuresByTheseRecords": 0,
+  "evidence": [
+    {
+      "path": "docs/dsg-conoscenza-bkl046-bkl051-v52-20261205/conoscenza.json",
+      "gitBlob": "c1bb0252a610ff84f2a0069bfec1a826ac06394f",
+      "length": 9301,
+      "sha256": "a4491a218f532ddd563d5409c50a0afc7b18ee146481bcd24194b5c792426677"
+    },
+    {
+      "path": "docs/project/bkl046-matrice-chiusura-riscontri-v21-20261205/matrice.json",
+      "gitBlob": "e35674212a89695ab08990f8efc95ca528755b7a",
+      "length": 114916,
+      "sha256": "3929e051eb94f2f2418e25ab3784b2c550c42ee4bb029e8577363cbfb2a59ff8"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-emmi-grezzi-eso-20261205/EMMI-originali-scaricati.json",
+      "gitBlob": "6bc4aabbc5f800b20804f4ecb780b45e20f5c445",
+      "length": 7672,
+      "sha256": "41a99e0ef67d9abe66aed1bbdbed735c8d7f90e96b753d92415dc7123afb7da9"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-emmi-registrazione-20261205/riscontro.json",
+      "gitBlob": "769dd060cdf80961604fdbd30688965304e9d16c",
+      "length": 81287,
+      "sha256": "419b540cd7c3c110bee0581cd0a572770f52a75d10f9c1c78367f94e06b24764"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-emmi-maschere-20261205/riscontro-hotfly.json",
+      "gitBlob": "1bb213cc28f535b03b11e56711ec35b2a225d1b3",
+      "length": 1171,
+      "sha256": "eda4fce6cb2538080a1b4a82d9256d24e7f6468e4da43bcd17818cf270c1d658"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-emmi-maschere-20261205/riscontro-maschere.json",
+      "gitBlob": "5eb4e827e664199f414f1c647df1c24e05244e60",
+      "length": 102531,
+      "sha256": "1312bc1901e7c30d952c88bf4ed80cfcf0d1a97b3f2e2316471326bbbfc68b7d"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-emmi-bande-dirette-20261205/riscontro-bande-astrometria.json",
+      "gitBlob": "e71571364ba6f7e4ed9fc6e18eeccfb17cc08cf9",
+      "length": 21835,
+      "sha256": "84ade5d45b15201ba2d003eb87b9551832f53a49893af1b07eabb70a81f80de1"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-emmi-fotometria-forzata-20261205/riscontro.json",
+      "gitBlob": "ea09eaa3124ad3a688b46e72625a8e239e219900",
+      "length": 223124,
+      "sha256": "bcfec92de82923575acdfc9a7ed57d65047f014eadf12e06a87bdea56e658692"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-wfi-halpha-20261205/riscontro-geometria-wfi.json",
+      "gitBlob": "0ec33ee11827a200df036a5a6010ec548055b17b",
+      "length": 12178,
+      "sha256": "623f2cd57b9358afba27bdf282003d59d7a878fb3e1484ca89a0fb584c3e54f9"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-wfi-halpha-20261205/riscontro-tracce-lmc7b.json",
+      "gitBlob": "5ae2f5397f34e6de2fe1201905191ba8ce7697f4",
+      "length": 14428,
+      "sha256": "bccd1d9614bf64d4cadaef454c69bb859cbaad8cb61d69fcafde3dd30afafdea"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-wfi-halpha-20261205/riscontro-tracce-lmc4b.json",
+      "gitBlob": "ac0418b93735cda57a0871e154b60dbecdebfa28",
+      "length": 13445,
+      "sha256": "98bbf9de249040d7cd7ce5828c3a2e1802e49479eab8823e140a5be8aa156a3b"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-wfi-halpha-20261205/riscontro-angolo-lmc4-prima.json",
+      "gitBlob": "4ebfd50e40650492ce5dad97301f36a446b0d7cc",
+      "length": 11458,
+      "sha256": "e653bccac7789915f00070d4eb944d515ca43ad6f179e91cf096cfcf2ae15a57"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-wfi-halpha-20261205/riscontro-angolo-lmc4-seconda.json",
+      "gitBlob": "41ea7bdc49c95f1344b4a5d66f1bf50371dfc24a",
+      "length": 11665,
+      "sha256": "252830ed9265845fbc8c69099e151ad6aeacac823cb09b54d191196ec67e5f8e"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-wfi-halpha-20261205/riscontro-traccia-locale.json",
+      "gitBlob": "3855ba4d4c4d6b9e7a87e9325f6812896221ea89",
+      "length": 28110,
+      "sha256": "53718b551126dd7ad92c06e788f1fe37a681853fa77015c454f5b111e65e60a3"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-wfi-halpha-20261205/riscontro-banda-halpha.json",
+      "gitBlob": "9784a642943a1dbb2daf8ba339d192cfa61090a6",
+      "length": 9361,
+      "sha256": "77fb9f4f2824552ab5fd19d2d91cf09eb5dba87882128ce2645f8c1a10ff8e60"
+    }
+  ],
+  "inputHeadCommit": "15c2355ca8b9deb73d83ea5d63a62eb8286eb162",
+  "openAxes": 25,
+  "openFamilies": 7,
+  "openOwnerCriteria": 19,
+  "schema": "DSG_BKL046_BKL051_PUBLIC_KNOWLEDGE_V53"
+}

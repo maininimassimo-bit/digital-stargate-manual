@@ -1,0 +1,7 @@
+# BKL-046 MARS · Abbinamento posizionale al riferimento Gaia DR3
+
+Il verificatore rilegge i 17 coni TAP archiviati, controlla le impronte del riferimento e confronta le coordinate celesti con le righe della sonda locale. Per ciascun cono conserva soltanto associazioni univoche in entrambe le direzioni. Le sorgenti viste in più coni si contano una volta per identificativo Gaia, separatamente per campo. Il rapporto distingue abbinamenti, ambiguità e mancate corrispondenze. Mantiene separati disponibilità locale dello spettro e flag dell'archivio pubblico.
+
+Le tre distanze di 0,05, 0,2 e 0,5 secondi d'arco servono a misurare sensibilità al raggio. Non sono soglie native approvate. Il collaudo ha usato quattro sorgenti per cono alle coordinate del catalogo pubblico con uno scarto iniettato di 0,035 secondi d'arco. Tutte le 68 osservazioni vengono riassociate. M20 conta 32 sorgenti distinte dopo la deduplicazione di 64 osservazioni. Orion ne conta quattro. I controlli coprono passaggio sullo zero dell'ascensione retta, distanza polare, due candidati, due righe che reclamano la stessa sorgente e assenza di corrispondenza.
+
+Due repliche sono identiche sullo storage H:. Un eventuale JSON di cattura resta una misura separata finché il launcher revisionato non lo lega all'edizione XPSD attiva e alla prenotazione R4. Nessuna prova del catalogo locale, nuova esecuzione PixInsight o chiusura scientifica. [Contratto della sonda Gaia](../bkl046-mars-ztf-gaia-sonda-revisione-20261204/README.md)

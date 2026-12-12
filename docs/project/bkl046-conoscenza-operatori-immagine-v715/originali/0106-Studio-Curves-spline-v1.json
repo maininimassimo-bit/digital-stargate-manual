@@ -1,0 +1,453 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_NONTRIVIAL_SPLINES_WITH_RETAINED_DISCRIMINATION_FAILURE",
+  "verification": {
+    "file": "Verifica-Curves-spline-v1.json",
+    "sha256": "389359ee8c53a406d0bb1f769d4e1176870d05d2beaa1126970bb7a4bda737f6"
+  },
+  "findings": [
+    "Twelve native monoFloat64 cases:three four/five-point shapes with Linear,CubicSpline,Akima plus three exact-binary corner follow-ups.41 checks:40 pass and1 initial discrimination failure retained. All12 native pixel predictions agree within5.56e-16.",
+    "Four-point Akima output is bit-identical to cubic and differs from linear by up to0.0288675. This agrees with the source fallback when fewer than5 points are supplied; broader sparse configurations are not all tested.",
+    "Shelf cubic reference ranges-0.119887..1.269026; native output equals reference clipped to0..1.813 negative and1639 above-one reference samples become endpoint plateaus. Shelf Akima also undershoots, down to-0.125; no claim that Akima always preserves range.",
+    "Initial decimal corner slopes0.8,0.8,1.1999999999999997,1.2000000000000002 do not activate the exact-corner condition. The proposed discrimination check fails and is retained; this is fixture inadequacy, not native pixel mismatch.",
+    "The exact-binary corner has slopes0.5,0.5,1.5,1.5. Native Akima matches piecewise linear exactly and differs from the smooth Akima candidate by0.0185185, supporting the PCL-specific corner convention on this fixture.",
+    "Extracted-archive analysis reproduced all41 results exactly, including the initial failed discrimination; archived members remained unchanged."
+  ],
+  "metrics": {
+    "initial": [
+      {
+        "case": "contrast_linear",
+        "oracle": "linear",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.25,
+            0.1
+          ],
+          [
+            0.75,
+            0.9
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "mode": 1,
+        "oracleMaxError": 0.0,
+        "unclampedReferenceMin": 0.0,
+        "unclampedReferenceMax": 1.0,
+        "unclampedBelowZero": 0,
+        "unclampedAboveOne": 0,
+        "outputMin": 0.0,
+        "outputMax": 1.0,
+        "outputZeroCount": 1,
+        "outputOneCount": 2,
+        "maxDifferenceFromLinear": 0.0,
+        "outputUnique": 4095,
+        "outputSum": 2051.4188034188037
+      },
+      {
+        "case": "contrast_cubic",
+        "oracle": "natural_cubic_dense_system",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.25,
+            0.1
+          ],
+          [
+            0.75,
+            0.9
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "mode": 0,
+        "oracleMaxError": 2.220446049250313e-16,
+        "unclampedReferenceMin": 0.0,
+        "unclampedReferenceMax": 1.0,
+        "unclampedBelowZero": 0,
+        "unclampedAboveOne": 0,
+        "outputMin": 0.0,
+        "outputMax": 1.0,
+        "outputZeroCount": 1,
+        "outputOneCount": 2,
+        "maxDifferenceFromLinear": 0.02886751297783785,
+        "outputUnique": 4095,
+        "outputSum": 2051.477524974278
+      },
+      {
+        "case": "contrast_akima",
+        "oracle": "natural_cubic_dense_system",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.25,
+            0.1
+          ],
+          [
+            0.75,
+            0.9
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "mode": 2,
+        "oracleMaxError": 2.220446049250313e-16,
+        "unclampedReferenceMin": 0.0,
+        "unclampedReferenceMax": 1.0,
+        "unclampedBelowZero": 0,
+        "unclampedAboveOne": 0,
+        "outputMin": 0.0,
+        "outputMax": 1.0,
+        "outputZeroCount": 1,
+        "outputOneCount": 2,
+        "maxDifferenceFromLinear": 0.02886751297783785,
+        "outputUnique": 4095,
+        "outputSum": 2051.477524974278
+      },
+      {
+        "case": "shelf_linear",
+        "oracle": "linear",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.2,
+            0
+          ],
+          [
+            0.4,
+            1
+          ],
+          [
+            0.8,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "mode": 1,
+        "oracleMaxError": 1.1102230246251565e-16,
+        "unclampedReferenceMin": 0.0,
+        "unclampedReferenceMax": 1.0,
+        "unclampedBelowZero": 0,
+        "unclampedAboveOne": 0,
+        "outputMin": 0.0,
+        "outputMax": 1.0,
+        "outputZeroCount": 815,
+        "outputOneCount": 2462,
+        "maxDifferenceFromLinear": 1.1102230246251565e-16,
+        "outputUnique": 821,
+        "outputSum": 2871.25
+      },
+      {
+        "case": "shelf_cubic",
+        "oracle": "natural_cubic_dense_system",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.2,
+            0
+          ],
+          [
+            0.4,
+            1
+          ],
+          [
+            0.8,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "mode": 0,
+        "oracleMaxError": 2.220446049250313e-16,
+        "unclampedReferenceMin": -0.11988692301332554,
+        "unclampedReferenceMax": 1.2690256366457664,
+        "unclampedBelowZero": 813,
+        "unclampedAboveOne": 1639,
+        "outputMin": 0.0,
+        "outputMax": 1.0,
+        "outputZeroCount": 815,
+        "outputOneCount": 1643,
+        "maxDifferenceFromLinear": 0.04467071765905162,
+        "outputUnique": 1637,
+        "outputSum": 2840.9657212664383
+      },
+      {
+        "case": "shelf_akima",
+        "oracle": "source_informed_corner_akima_hermite",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.2,
+            0
+          ],
+          [
+            0.4,
+            1
+          ],
+          [
+            0.8,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "mode": 2,
+        "oracleMaxError": 5.551115123125783e-16,
+        "unclampedReferenceMin": -0.125,
+        "unclampedReferenceMax": 1.0,
+        "unclampedBelowZero": 813,
+        "unclampedAboveOne": 0,
+        "outputMin": 0.0,
+        "outputMax": 1.0,
+        "outputZeroCount": 815,
+        "outputOneCount": 2462,
+        "maxDifferenceFromLinear": 0.1173672112501295,
+        "outputUnique": 821,
+        "outputSum": 2905.351511624949
+      },
+      {
+        "case": "corner_linear",
+        "oracle": "linear",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.25,
+            0.2
+          ],
+          [
+            0.5,
+            0.4
+          ],
+          [
+            0.75,
+            0.7
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "mode": 1,
+        "oracleMaxError": 0.0,
+        "unclampedReferenceMin": 0.0,
+        "unclampedReferenceMax": 1.0,
+        "unclampedBelowZero": 0,
+        "unclampedAboveOne": 0,
+        "outputMin": 0.0,
+        "outputMax": 1.0,
+        "outputZeroCount": 1,
+        "outputOneCount": 2,
+        "maxDifferenceFromLinear": 0.0,
+        "outputUnique": 4095,
+        "outputSum": 1846.347619047619
+      },
+      {
+        "case": "corner_cubic",
+        "oracle": "natural_cubic_dense_system",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.25,
+            0.2
+          ],
+          [
+            0.5,
+            0.4
+          ],
+          [
+            0.75,
+            0.7
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "mode": 0,
+        "oracleMaxError": 1.1102230246251565e-16,
+        "unclampedReferenceMin": 0.0,
+        "unclampedReferenceMax": 1.0,
+        "unclampedBelowZero": 0,
+        "unclampedAboveOne": 0,
+        "outputMin": 0.0,
+        "outputMax": 1.0,
+        "outputZeroCount": 1,
+        "outputOneCount": 2,
+        "maxDifferenceFromLinear": 0.008583169640003385,
+        "outputUnique": 4095,
+        "outputSum": 1839.0343212856642
+      },
+      {
+        "case": "corner_akima",
+        "oracle": "source_informed_corner_akima_hermite",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.25,
+            0.2
+          ],
+          [
+            0.5,
+            0.4
+          ],
+          [
+            0.75,
+            0.7
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "mode": 2,
+        "oracleMaxError": 2.220446049250313e-16,
+        "unclampedReferenceMin": 0.0,
+        "unclampedReferenceMax": 1.0,
+        "unclampedBelowZero": 0,
+        "unclampedAboveOne": 0,
+        "outputMin": 0.0,
+        "outputMax": 1.0,
+        "outputZeroCount": 1,
+        "outputOneCount": 2,
+        "maxDifferenceFromLinear": 0.014814808852895156,
+        "outputUnique": 4095,
+        "outputSum": 1837.8163649791063
+      }
+    ],
+    "followup": [
+      {
+        "case": "corner_linear",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.25,
+            0.125
+          ],
+          [
+            0.5,
+            0.25
+          ],
+          [
+            0.75,
+            0.625
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "oracleMaxError": 0.0,
+        "smoothCandidateDifference": 0.01851851106611896,
+        "linearCandidateDifference": 0.0
+      },
+      {
+        "case": "corner_cubic",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.25,
+            0.125
+          ],
+          [
+            0.5,
+            0.25
+          ],
+          [
+            0.75,
+            0.625
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "oracleMaxError": 2.220446049250313e-16,
+        "smoothCandidateDifference": 0.0068732173756757,
+        "linearCandidateDifference": 0.021457924100008463
+      },
+      {
+        "case": "corner_akima",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.25,
+            0.125
+          ],
+          [
+            0.5,
+            0.25
+          ],
+          [
+            0.75,
+            0.625
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "oracleMaxError": 2.220446049250313e-16,
+        "smoothCandidateDifference": 0.01851851106611896,
+        "linearCandidateDifference": 0.0
+      }
+    ]
+  },
+  "limitations": [
+    "Only normalized64x64 monoFloat64 ramps, selected control points and installed build1706. Signed/out-of-range inputs, integer formats, masks, RGB/alpha order, HSV/S and UI inversion remain untested.",
+    "Dense natural-spline solve and Hermite Akima evaluation are source-informed references, not evidence that the public source is identical to the installed binary. Floating-point equality affects corner branching.",
+    "No noise calibration, photometric preservation, spatial resolution or astronomical visual acceptance. No new independent sensor-noise fields."
+  ],
+  "archive": "Prove-Curves-spline-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

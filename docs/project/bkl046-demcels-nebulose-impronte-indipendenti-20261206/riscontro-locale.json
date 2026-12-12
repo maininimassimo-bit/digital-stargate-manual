@@ -1,0 +1,353 @@
+{
+  "schema": "BKL046_DEMCELS_INDEPENDENT_RED_REFERENCE_FOOTPRINTS_V1",
+  "censusSha256": "35667e77aa68fc200b9d67d7e5bf875bf70385c39f1d48d0b9a8d6bfc70a44a2",
+  "targets": 12,
+  "additionalTargets": 9,
+  "targetContainment": "HST gnomonic polygons or circles within center box; ESO archive point containment",
+  "mastCenterBoxHalfWidthDegrees": [
+    0.7,
+    0.3
+  ],
+  "filterLookup": {
+    "query": {
+      "service": "Mast.Caom.Filtered",
+      "format": "json",
+      "pagesize": 1000,
+      "page": 1,
+      "params": {
+        "columns": "obs_id,obs_collection,filters,instrument_name,proposal_id",
+        "filters": [
+          {
+            "paramName": "obs_collection",
+            "values": [
+              "HST"
+            ]
+          },
+          {
+            "paramName": "obs_id",
+            "values": [
+              "hst_12257_41_wfc3_uvis_total_ibhy41",
+              "hst_7553_77_wfpc2_pc_total_u3lh77",
+              "hst_8702_02_wfpc2_pc_total_u64b02",
+              "hst_8702_03_wfpc2_pc_total_u64b03",
+              "hst_8702_04_wfpc2_pc_total_u64b04",
+              "hst_8702_06_wfpc2_pc_total_u64b06",
+              "hst_9891_57_acs_wfc_total_j8ne57",
+              "o5bm05010",
+              "o5bm05qoq",
+              "o5bm08010",
+              "o5bm11010",
+              "o5bm11zaq",
+              "o5bm13010",
+              "o5bm27010",
+              "o5bm29010",
+              "o5bm32010",
+              "o5bm33010",
+              "o5bm42010",
+              "o5bm45010",
+              "o5bm50010",
+              "o6kpa9o4q"
+            ]
+          }
+        ]
+      }
+    },
+    "responseSha256": "a1f8cad3c4e5aa837d975a2e4a9762a7cd9606fc6ce064d89a1dc2223a8b689b",
+    "requestedObservations": 21,
+    "resolvedObservations": 21
+  },
+  "candidateMetadataRows": 0,
+  "actualPixelsVerified": false,
+  "absolutePsfQualified": false,
+  "scientificClosure": false,
+  "rows": [
+    {
+      "target": "LMC-J-41",
+      "archive": "MAST",
+      "query": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27HST%27+AND+dataproduct_type%3D%27image%27+AND+s_ra+BETWEEN+80.839625000+AND+82.239625000+AND+s_dec+BETWEEN+-69.316222222+AND+-68.716222222+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "f3e2e78d18be314dcc4496decdd3f089893cbb59d87bc8eec64efbf98b346620",
+      "metadataRows": 2829,
+      "footprintRows": 2,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-J-41",
+      "archive": "ESO",
+      "query": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+dataproduct_type%3D%27cube%27+AND+em_min%3C6.56e-7+AND+em_max%3E6.59e-7+AND+CONTAINS%28POINT%28%27ICRS%27%2C81.5396250000%2C-69.0162222222%29%2Cs_region%29%3D1+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "b7038fe45d80d4dda9535c18191118c20a106cb19333e9f24179557a5dfa1689",
+      "metadataRows": 0,
+      "footprintRows": 0,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-16",
+      "archive": "MAST",
+      "query": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27HST%27+AND+dataproduct_type%3D%27image%27+AND+s_ra+BETWEEN+74.807958333+AND+76.207958333+AND+s_dec+BETWEEN+-70.115111111+AND+-69.515111111+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "24fbac0e08b2ac9ec44824fe59268d818a1a506d65a1ca2a22abd2cee0b5af66",
+      "metadataRows": 2216,
+      "footprintRows": 48,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-16",
+      "archive": "ESO",
+      "query": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+dataproduct_type%3D%27cube%27+AND+em_min%3C6.56e-7+AND+em_max%3E6.59e-7+AND+CONTAINS%28POINT%28%27ICRS%27%2C75.5079583333%2C-69.8151111111%29%2Cs_region%29%3D1+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "b7038fe45d80d4dda9535c18191118c20a106cb19333e9f24179557a5dfa1689",
+      "metadataRows": 0,
+      "footprintRows": 0,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-18",
+      "archive": "MAST",
+      "query": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27HST%27+AND+dataproduct_type%3D%27image%27+AND+s_ra+BETWEEN+75.227666667+AND+76.627666667+AND+s_dec+BETWEEN+-70.413277778+AND+-69.813277778+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "9a1aca280e3486dc23a1a265945360f609305b3555a14026d816c70f9de2272b",
+      "metadataRows": 1137,
+      "footprintRows": 2,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-18",
+      "archive": "ESO",
+      "query": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+dataproduct_type%3D%27cube%27+AND+em_min%3C6.56e-7+AND+em_max%3E6.59e-7+AND+CONTAINS%28POINT%28%27ICRS%27%2C75.9276666667%2C-70.1132777778%29%2Cs_region%29%3D1+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "b7038fe45d80d4dda9535c18191118c20a106cb19333e9f24179557a5dfa1689",
+      "metadataRows": 0,
+      "footprintRows": 0,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-19",
+      "archive": "MAST",
+      "query": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27HST%27+AND+dataproduct_type%3D%27image%27+AND+s_ra+BETWEEN+75.222083333+AND+76.622083333+AND+s_dec+BETWEEN+-70.531555556+AND+-69.931555556+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "73454f36fdff04b2843c0c3ed75df5f6709c93737afed138ff3150f2c52b122d",
+      "metadataRows": 1418,
+      "footprintRows": 69,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-19",
+      "archive": "ESO",
+      "query": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+dataproduct_type%3D%27cube%27+AND+em_min%3C6.56e-7+AND+em_max%3E6.59e-7+AND+CONTAINS%28POINT%28%27ICRS%27%2C75.9220833333%2C-70.2315555556%29%2Cs_region%29%3D1+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "b7038fe45d80d4dda9535c18191118c20a106cb19333e9f24179557a5dfa1689",
+      "metadataRows": 0,
+      "footprintRows": 0,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-30",
+      "archive": "MAST",
+      "query": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27HST%27+AND+dataproduct_type%3D%27image%27+AND+s_ra+BETWEEN+76.594208333+AND+77.994208333+AND+s_dec+BETWEEN+-67.194083333+AND+-66.594083333+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "191ccd11599e6c4e97f41720fb9550423b9a7fa2b1c94ce5488a6d2911ee63f0",
+      "metadataRows": 233,
+      "footprintRows": 46,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-30",
+      "archive": "ESO",
+      "query": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+dataproduct_type%3D%27cube%27+AND+em_min%3C6.56e-7+AND+em_max%3E6.59e-7+AND+CONTAINS%28POINT%28%27ICRS%27%2C77.2942083333%2C-66.8940833333%29%2Cs_region%29%3D1+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "b7038fe45d80d4dda9535c18191118c20a106cb19333e9f24179557a5dfa1689",
+      "metadataRows": 0,
+      "footprintRows": 0,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-31",
+      "archive": "MAST",
+      "query": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27HST%27+AND+dataproduct_type%3D%27image%27+AND+s_ra+BETWEEN+76.634291667+AND+78.034291667+AND+s_dec+BETWEEN+-68.090333333+AND+-67.490333333+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "ba1ac1bb9d7d78d14b7b48c892d9da59087b559087593e7e3efbe00db8cd6c5f",
+      "metadataRows": 1569,
+      "footprintRows": 122,
+      "candidates": [],
+      "unknownFootprintRows": 1,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-31",
+      "archive": "ESO",
+      "query": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+dataproduct_type%3D%27cube%27+AND+em_min%3C6.56e-7+AND+em_max%3E6.59e-7+AND+CONTAINS%28POINT%28%27ICRS%27%2C77.3342916667%2C-67.7903333333%29%2Cs_region%29%3D1+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "b7038fe45d80d4dda9535c18191118c20a106cb19333e9f24179557a5dfa1689",
+      "metadataRows": 0,
+      "footprintRows": 0,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-34",
+      "archive": "MAST",
+      "query": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=18000&QUERY=SELECT+TOP+18000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27HST%27+AND+dataproduct_type%3D%27image%27+AND+s_ra+BETWEEN+76.871583333+AND+78.271583333+AND+s_dec+BETWEEN+-69.106388889+AND+-68.506388889+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "4653f7b7f52070e6082573b6072cebce204e8a7bd01ebcda174fb3118767c4c7",
+      "metadataRows": 10651,
+      "footprintRows": 51,
+      "candidates": [],
+      "unknownFootprintRows": 1,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-34",
+      "archive": "ESO",
+      "query": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+dataproduct_type%3D%27cube%27+AND+em_min%3C6.56e-7+AND+em_max%3E6.59e-7+AND+CONTAINS%28POINT%28%27ICRS%27%2C77.5715833333%2C-68.8063888889%29%2Cs_region%29%3D1+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "b7038fe45d80d4dda9535c18191118c20a106cb19333e9f24179557a5dfa1689",
+      "metadataRows": 0,
+      "footprintRows": 0,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-53",
+      "archive": "MAST",
+      "query": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27HST%27+AND+dataproduct_type%3D%27image%27+AND+s_ra+BETWEEN+79.687208333+AND+81.087208333+AND+s_dec+BETWEEN+-67.301527778+AND+-66.701527778+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "1ed5cf59810c626e68a26621de7ca69d15dbd74b218727da1b8a930b27cb4814",
+      "metadataRows": 198,
+      "footprintRows": 48,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-53",
+      "archive": "ESO",
+      "query": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+dataproduct_type%3D%27cube%27+AND+em_min%3C6.56e-7+AND+em_max%3E6.59e-7+AND+CONTAINS%28POINT%28%27ICRS%27%2C80.3872083333%2C-67.0015277778%29%2Cs_region%29%3D1+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "b7038fe45d80d4dda9535c18191118c20a106cb19333e9f24179557a5dfa1689",
+      "metadataRows": 0,
+      "footprintRows": 0,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-71",
+      "archive": "MAST",
+      "query": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27HST%27+AND+dataproduct_type%3D%27image%27+AND+s_ra+BETWEEN+81.938416667+AND+83.338416667+AND+s_dec+BETWEEN+-71.044000000+AND+-70.444000000+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "c6f96a7b813eabfc3c7619459ad4af0074851c920f85bcd62247388ae1315cc8",
+      "metadataRows": 2504,
+      "footprintRows": 2,
+      "candidates": [],
+      "unknownFootprintRows": 1,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-71",
+      "archive": "ESO",
+      "query": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+dataproduct_type%3D%27cube%27+AND+em_min%3C6.56e-7+AND+em_max%3E6.59e-7+AND+CONTAINS%28POINT%28%27ICRS%27%2C82.6384166667%2C-70.7440000000%29%2Cs_region%29%3D1+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "b7038fe45d80d4dda9535c18191118c20a106cb19333e9f24179557a5dfa1689",
+      "metadataRows": 0,
+      "footprintRows": 0,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-79",
+      "archive": "MAST",
+      "query": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27HST%27+AND+dataproduct_type%3D%27image%27+AND+s_ra+BETWEEN+82.836500000+AND+84.236500000+AND+s_dec+BETWEEN+-70.635166667+AND+-70.035166667+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "af77f424f47f756c404213784f7cd4a7e68060d1e8d56c6016f0ea977778b842",
+      "metadataRows": 1846,
+      "footprintRows": 0,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-79",
+      "archive": "ESO",
+      "query": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+dataproduct_type%3D%27cube%27+AND+em_min%3C6.56e-7+AND+em_max%3E6.59e-7+AND+CONTAINS%28POINT%28%27ICRS%27%2C83.5365000000%2C-70.3351666667%29%2Cs_region%29%3D1+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "b7038fe45d80d4dda9535c18191118c20a106cb19333e9f24179557a5dfa1689",
+      "metadataRows": 0,
+      "footprintRows": 0,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-80",
+      "archive": "MAST",
+      "query": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27HST%27+AND+dataproduct_type%3D%27image%27+AND+s_ra+BETWEEN+82.961958333+AND+84.361958333+AND+s_dec+BETWEEN+-70.632472222+AND+-70.032472222+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "14207eae1a843e82f1e4f2ce597a846c549c9fce0e427b197990ccaedfd9841a",
+      "metadataRows": 1832,
+      "footprintRows": 2,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-80",
+      "archive": "ESO",
+      "query": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+dataproduct_type%3D%27cube%27+AND+em_min%3C6.56e-7+AND+em_max%3E6.59e-7+AND+CONTAINS%28POINT%28%27ICRS%27%2C83.6619583333%2C-70.3324722222%29%2Cs_region%29%3D1+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "b7038fe45d80d4dda9535c18191118c20a106cb19333e9f24179557a5dfa1689",
+      "metadataRows": 0,
+      "footprintRows": 0,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-93",
+      "archive": "MAST",
+      "query": "https://mast.stsci.edu/vo-tap/api/v0.1/caom/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27HST%27+AND+dataproduct_type%3D%27image%27+AND+s_ra+BETWEEN+86.711666667+AND+88.111666667+AND+s_dec+BETWEEN+-69.466694444+AND+-68.866694444+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "145200f918b064637e6e8bfadf0dd61107f9c3d67d0bbd72507a51f707ff4ff2",
+      "metadataRows": 135,
+      "footprintRows": 2,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    },
+    {
+      "target": "LMC-SMP-93",
+      "archive": "ESO",
+      "query": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=6000&QUERY=SELECT+TOP+6000+obs_publisher_did%2Cobs_id%2Ctarget_name%2Cinstrument_name%2Cs_region%2Cs_resolution%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+dataproduct_type%3D%27cube%27+AND+em_min%3C6.56e-7+AND+em_max%3E6.59e-7+AND+CONTAINS%28POINT%28%27ICRS%27%2C87.4116666667%2C-69.1666944444%29%2Cs_region%29%3D1+ORDER+BY+obs_publisher_did%2Cobs_id",
+      "responseSha256": "b7038fe45d80d4dda9535c18191118c20a106cb19333e9f24179557a5dfa1689",
+      "metadataRows": 0,
+      "footprintRows": 0,
+      "candidates": [],
+      "unknownFootprintRows": 0,
+      "unknownFootprintRedObservations": [],
+      "unidentifiedSpectralMetadata": []
+    }
+  ]
+}

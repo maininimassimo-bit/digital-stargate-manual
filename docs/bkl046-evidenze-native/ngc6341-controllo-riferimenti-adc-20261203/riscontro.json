@@ -1,0 +1,72 @@
+{
+  "absoluteFluxVerified": false,
+  "baselineReproduced": true,
+  "controls": {
+    "cleanLong": {
+      "briefOverFiveSecondsRateMinusOne": {
+        "count": 844,
+        "medianSigned": -0.025983965189192715,
+        "p90Absolute": 0.1212626234944106,
+        "within10Percent": 696,
+        "within5Percent": 427
+      },
+      "candidates": 1085,
+      "refusals": {
+        "nonzero_DQ_or_missing_short_core": 1,
+        "subsecond_QUALITY": 5,
+        "subsecond_SIGNAL": 235
+      }
+    },
+    "matched": {
+      "with4096": {
+        "adcInMatchedPairs": {
+          "count": 6,
+          "medianSigned": -0.04596197854711809,
+          "p90Absolute": 0.08681162718264451,
+          "within10Percent": 5,
+          "within5Percent": 3
+        },
+        "controlsInMatchedPairs": {
+          "count": 6,
+          "medianSigned": -0.06966521116470215,
+          "p90Absolute": 0.11354650002813943,
+          "within10Percent": 4,
+          "within5Percent": 3
+        },
+        "matchedADC": 6,
+        "measuredADC": 184,
+        "medianDetectorDistancePixels": 346.88944115242373,
+        "pairedDifferencePercentagePoints": 3.5078195776028167,
+        "uniqueControls": 6
+      },
+      "without4096": {
+        "adcInMatchedPairs": {
+          "count": 15,
+          "medianSigned": -0.04218460303305016,
+          "p90Absolute": 0.11880403058165469,
+          "within10Percent": 12,
+          "within5Percent": 8
+        },
+        "controlsInMatchedPairs": {
+          "count": 15,
+          "medianSigned": -0.03345705857239456,
+          "p90Absolute": 0.08630681877519046,
+          "within10Percent": 15,
+          "within5Percent": 10
+        },
+        "matchedADC": 15,
+        "measuredADC": 123,
+        "medianDetectorDistancePixels": 380.94178236678016,
+        "pairedDifferencePercentagePoints": -1.7142026561123735,
+        "uniqueControls": 11
+      }
+    }
+  },
+  "longADCFluxRecoveryTested": false,
+  "matchingRule": "Same physical chip, detector distance <=512 px, 5 s amplitude ratio in [1/1.2,1.2]. Minimize absolute log amplitude difference, then distance, then index; with replacement.",
+  "nativeExecutions": 0,
+  "receiptSha256": "8545ed660133be076c75c5455843ef680a50091c1d1cef9a424c7d14a79aaf71",
+  "schema": "BKL046_NGC6341_ADC_SHORT_REFERENCE_MATCHED_CONTROL_V1",
+  "scientificClosures": 0,
+  "sourceSha256": "abc86098b098385ecc991f6481ce8a86c04837ec7694bf22e44e265a0b162d69"
+}

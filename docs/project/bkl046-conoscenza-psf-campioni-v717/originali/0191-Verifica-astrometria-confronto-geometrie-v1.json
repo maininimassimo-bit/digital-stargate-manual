@@ -1,0 +1,151 @@
+{
+  "status": "PASS_INTEGRITY_AND_FROZEN_ANALYSIS_NOT_ALL_SOLUTIONS_ADMITTED",
+  "nativeFields": 128,
+  "exactRegenerationFields": 128,
+  "archiveFilesVerified": 297,
+  "metrics": {
+    "nativeAttempts": 128,
+    "nativeSolved": 127,
+    "scopedAdmitted": 108,
+    "scopedRejected": 20,
+    "newIndependentDevelopmentSensorFields": 128,
+    "newIndependentVerificationSensorFields": 0,
+    "gridPointsPerField": 81,
+    "dependentGridMeasurements": 10287,
+    "cohorts": {
+      "regular": {
+        "fields": 64,
+        "nativeSolved": 63,
+        "admitted": 44,
+        "rejected": 20,
+        "nativeExceptions": 1,
+        "rawResidualRangeArcsec": [
+          0.012888019743694322,
+          697.6248907466003
+        ],
+        "rejectedDiagnostics": [
+          {
+            "caseID": "regular_000_linear",
+            "maxRawGridResidualArcsec": 697.5253159555783,
+            "absoluteOrientationDegrees": 179.99826699641963
+          },
+          {
+            "caseID": "regular_001_linear",
+            "maxRawGridResidualArcsec": 697.4713486949113,
+            "absoluteOrientationDegrees": 179.99788630229648
+          },
+          {
+            "caseID": "regular_002_linear",
+            "maxRawGridResidualArcsec": 697.4772286966614,
+            "absoluteOrientationDegrees": 179.99528680359288
+          },
+          {
+            "caseID": "regular_005_linear",
+            "maxRawGridResidualArcsec": 697.4888804823668,
+            "absoluteOrientationDegrees": 179.99915120905834
+          },
+          {
+            "caseID": "regular_009_linear",
+            "maxRawGridResidualArcsec": 697.4725421662237,
+            "absoluteOrientationDegrees": 179.9981919771022
+          },
+          {
+            "caseID": "regular_011_linear",
+            "maxRawGridResidualArcsec": 697.5341914277221,
+            "absoluteOrientationDegrees": 179.99488071906816
+          },
+          {
+            "caseID": "regular_014_linear",
+            "maxRawGridResidualArcsec": 697.6248907466003,
+            "absoluteOrientationDegrees": 179.99153662857637
+          },
+          {
+            "caseID": "regular_015_linear",
+            "maxRawGridResidualArcsec": 697.4973685761692,
+            "absoluteOrientationDegrees": 179.99804837974602
+          },
+          {
+            "caseID": "regular_021_linear",
+            "maxRawGridResidualArcsec": 697.6165057806843,
+            "absoluteOrientationDegrees": 179.99546861657407
+          },
+          {
+            "caseID": "regular_022_linear",
+            "maxRawGridResidualArcsec": 697.49615827078,
+            "absoluteOrientationDegrees": 179.99676425766364
+          },
+          {
+            "caseID": "regular_024_linear",
+            "maxRawGridResidualArcsec": 697.277422833014,
+            "absoluteOrientationDegrees": 179.96678639619495
+          },
+          {
+            "caseID": "regular_032_linear",
+            "maxRawGridResidualArcsec": 697.5418990818922,
+            "absoluteOrientationDegrees": 179.99835176985212
+          },
+          {
+            "caseID": "regular_034_linear",
+            "maxRawGridResidualArcsec": 697.4638301477955,
+            "absoluteOrientationDegrees": 179.99921970540876
+          },
+          {
+            "caseID": "regular_037_linear",
+            "maxRawGridResidualArcsec": 697.5193881906679,
+            "absoluteOrientationDegrees": 179.9976853831231
+          },
+          {
+            "caseID": "regular_045_linear",
+            "maxRawGridResidualArcsec": 697.4748577319515,
+            "absoluteOrientationDegrees": 179.99654487935504
+          },
+          {
+            "caseID": "regular_048_linear",
+            "maxRawGridResidualArcsec": 697.5341154595008,
+            "absoluteOrientationDegrees": 179.9973175048552
+          },
+          {
+            "caseID": "regular_050_linear",
+            "maxRawGridResidualArcsec": 697.5559718753694,
+            "absoluteOrientationDegrees": 179.9990547958909
+          },
+          {
+            "caseID": "regular_056_linear",
+            "maxRawGridResidualArcsec": null,
+            "absoluteOrientationDegrees": null
+          },
+          {
+            "caseID": "regular_057_linear",
+            "maxRawGridResidualArcsec": 697.4986497677024,
+            "absoluteOrientationDegrees": 179.99729044282688
+          },
+          {
+            "caseID": "regular_059_linear",
+            "maxRawGridResidualArcsec": 697.5659889948764,
+            "absoluteOrientationDegrees": 179.99398498967665
+          }
+        ]
+      },
+      "perturbed": {
+        "fields": 64,
+        "nativeSolved": 64,
+        "admitted": 64,
+        "rejected": 0,
+        "nativeExceptions": 0,
+        "rawResidualRangeArcsec": [
+          0.007657069134842597,
+          0.047223526721443275
+        ],
+        "rejectedDiagnostics": []
+      }
+    },
+    "frozenPrimaryTest": {
+      "name": "One-sided Fisher exact regular rejection greater than perturbed",
+      "alpha": 0.05,
+      "pValue": 1.6396679895431426e-07,
+      "rejectNull": true,
+      "scope": "Conditional independent noise fields on these two fixed geometries only; not a general geometry population or internal causal mechanism."
+    }
+  },
+  "completeStudy": false
+}

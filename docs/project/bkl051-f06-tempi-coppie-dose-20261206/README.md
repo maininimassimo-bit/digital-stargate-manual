@@ -1,0 +1,7 @@
+# BKL-051 F06 · Verifica della cadenza effettiva per i contrasti di dose
+
+Per ogni coppia il verificatore legge entrambi gli inizi di esposizione, la durata comune e la disponibilità della risposta. Richiede l'ordine del disegno scelto, sei coppie per sessione, impronte degli originali distinte e tempi monotoni senza sovrapposizioni. I riferimenti ai due registri dei tempi sono dichiarati nell'ingresso. La loro autenticità va stabilita a monte.
+
+Il modello usa la media dei momenti dei due tempi di centro esposizione. La media dei quadrati è essenziale quando cambia l'intervallo fra i frame di una coppia. Il quadrato del tempo medio omette un termine che varia con la separazione fra i frame. Il rapporto conserva i pesi esatti, la varianza con rumore unitario, il trasferimento residuo di una deriva cubica, i contrasti stimabili con le risposte presenti e l'effetto di un'ulteriore coppia mancante.
+
+Il collaudo sintetico riproduce la confusione fra dose e deriva con l'ordine originale equispaziato. Nell'ordine alternativo recupera gli stessi contrasti noti con distanze irregolari all'interno delle coppie e con una coppia mancante. Due esclusioni possono rendere il contrasto indeterminato. Sovrapposizione, riuso di un frame o di un registro, ordine errato e durata difforme vengono respinti. Due esecuzioni hanno impronte identiche. Il riscontro è offline e lascia invariati i piani congelati.

@@ -1,0 +1,9 @@
+# BKL-046 — confronto proiettato DeMCELS e STIS
+
+Sono stati analizzati 31 ritagli DeMCELS su otto sorgenti, proiettandoli lungo l'asse STIS misurato e usando due semilarghezze trasversali, 2″ e 3″. Per ciascuna proiezione con segnale positivo si è adattato nel nucleo un allargamento gaussiano monodimensionale dei profili STIS, con traslazione, ampiezza e fondo liberi. Le ali fra 1,5″ e 3,5″ sono state tenute fuori dal fit. Il confronto include due finestre attorno a Hα e tutte le pose STIS idonee.
+
+Dei 62 casi di proiezione, sei sono stati rifiutati e tutti riguardano SMP80. I tre FITS corrispondenti hanno ciascuno 35.340 pixel finiti con un solo valore distinto in tutto il ritaglio. I ritagli N662 breve e lungo sono interamente a zero. Il prodotto Hα sottratto è interamente a circa 29,91. La presenza di una WCS e di un margine geometrico segue un controllo diverso dalla verifica del segnale.
+
+Sui 56 casi rimasti sono stati ottenuti 188 adattamenti. Cinquanta raggiungono un limite di ricerca sulla larghezza o sulla traslazione. Tra le coppie N662 breve/lungo in cui entrambi gli adattamenti restano interni alla griglia, la differenza di larghezza raggiunge 0,75″ per SMP31. Le stime associate a SMP16, SMP34 e SMP71 differiscono rispettivamente fino a 0,60″, 0,45″ e 0,30″. Le ali e i risultati al limite sono conservati nel rapporto. L'allargamento misura l'accordo con un profilo osservato lungo un asse. La PSF bidimensionale e la trasferibilità a sorgenti e pose diverse restano da qualificare.
+
+Il rapporto è stato replicato byte per byte con SHA-256 f457e5edd6450b2b22c3261fa3c7aba1d0b5aa18fdc673397e86a5b433caa8cd. I FITS sono su H:, nella cartella della campagna precedente. I verificatori leggono le impronte del manifesto di acquisizione e del rapporto completo dei profili. [Campagna STIS e ritagli DeMCELS](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/0197e999770b7f0c790ec9c2a11d07746da9dc11)

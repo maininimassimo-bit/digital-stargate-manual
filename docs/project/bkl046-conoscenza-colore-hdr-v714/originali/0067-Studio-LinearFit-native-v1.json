@@ -1,0 +1,163 @@
+{
+  "date": "2026-10-13",
+  "status": "SELECTED_NATIVE_AFFINE_CONTRACTS_NOT_PHOTOMETRIC_VALIDATION",
+  "verification": {
+    "file": "Verifica-LinearFit-native-v1.json",
+    "sha256": "83c5e0979c400fc3e6486fb32da60bb2ce6ca52537004d2c6da801de1e75fbc5"
+  },
+  "findings": [
+    "Seven cases: identity, mono affine, per-channel RGB affine, target/reference threshold exclusions, constant pair and geometry mismatch. Six execute; mismatch returnsfalse and leaves target pixels unchanged. All products finite, saved and reopened exactly; references unchanged.",
+    "Known inverse affine transforms match all output pixels within6.89e-9 for tested in-range Float64 fixtures.",
+    "With rejectLow0.02 and rejectHigh0.95, injected values0.02,0.95,0,1 in either reference or target are excluded from fit: native logs report4092 of4096 samples. Fitted transform still applies to excluded target pixels.",
+    "Constant target0.2 and reference0.4 execute with native logged intercept0/slope2 and zero residual. Infinitely many affine coefficient pairs map this one intensity pair; success and zero residual do not prove identifiability.",
+    "Normalization between channels or passbands is an empirical fit, not established physical color or absolute-flux calibration."
+  ],
+  "metrics": [
+    {
+      "id": "identity",
+      "maxAnalyticTransformError": 0.0,
+      "inputRange": [
+        0.1,
+        0.4
+      ],
+      "outputRange": [
+        0.1,
+        0.4
+      ],
+      "firstFourOutputPixelsPerChannel": [
+        [
+          0.1,
+          0.10271062271062271,
+          0.10542124542124542,
+          0.10813186813186813
+        ]
+      ],
+      "scope": "Exact affine fixtures; constant response does not identify unique slope/intercept."
+    },
+    {
+      "id": "affine",
+      "maxAnalyticTransformError": 6.887017844903198e-09,
+      "inputRange": [
+        0.1,
+        0.25
+      ],
+      "outputRange": [
+        0.10000000186073749,
+        0.40000000688701787
+      ],
+      "firstFourOutputPixelsPerChannel": [
+        [
+          0.10000000186073749,
+          0.10271062461677472,
+          0.1054212473728119,
+          0.1081318701288491
+        ]
+      ],
+      "scope": "Exact affine fixtures; constant response does not identify unique slope/intercept."
+    },
+    {
+      "id": "rgb_affine",
+      "maxAnalyticTransformError": 6.887017844903198e-09,
+      "inputRange": [
+        0.1,
+        0.43000000000000005
+      ],
+      "outputRange": [
+        0.09999999892448709,
+        0.40000000688701787
+      ],
+      "firstFourOutputPixelsPerChannel": [
+        [
+          0.10000000186073749,
+          0.10271062461677472,
+          0.1054212473728119,
+          0.1081318701288491
+        ],
+        [
+          0.09999999911324649,
+          0.10271062184510382,
+          0.10542124457696112,
+          0.10813186730881844
+        ],
+        [
+          0.09999999892448709,
+          0.10271062166162706,
+          0.10542124439876702,
+          0.10813186713590701
+        ]
+      ],
+      "scope": "Exact affine fixtures; constant response does not identify unique slope/intercept."
+    },
+    {
+      "id": "target_thresholds",
+      "maxAnalyticTransformError": 5.551115123125783e-17,
+      "inputRange": [
+        0.0,
+        1.0
+      ],
+      "outputRange": [
+        0.0,
+        0.5
+      ],
+      "firstFourOutputPixelsPerChannel": [
+        [
+          0.009999999999999946,
+          0.47500000000000003,
+          0.0,
+          0.5
+        ]
+      ],
+      "scope": "Exact affine fixtures; constant response does not identify unique slope/intercept."
+    },
+    {
+      "id": "reference_thresholds",
+      "maxAnalyticTransformError": 5.551115123125783e-17,
+      "inputRange": [
+        0.2,
+        0.8
+      ],
+      "outputRange": [
+        0.09999999999999998,
+        0.4000000000000001
+      ],
+      "firstFourOutputPixelsPerChannel": [
+        [
+          0.09999999999999998,
+          0.10271062271062269,
+          0.1054212454212454,
+          0.1081318681318681
+        ]
+      ],
+      "scope": "Exact affine fixtures; constant response does not identify unique slope/intercept."
+    },
+    {
+      "id": "constant",
+      "maxAnalyticTransformError": 0.0,
+      "inputRange": [
+        0.2,
+        0.2
+      ],
+      "outputRange": [
+        0.4,
+        0.4
+      ],
+      "firstFourOutputPixelsPerChannel": [
+        [
+          0.4,
+          0.4,
+          0.4,
+          0.4
+        ]
+      ],
+      "scope": "Exact affine fixtures; constant response does not identify unique slope/intercept."
+    }
+  ],
+  "limitations": [
+    "No noisy regression, in-range outliers, differing astrophysical morphology/passbands, gradients, clipping/out-of-range transforms, previews, masks, integer formats or complete parameter branch audit.",
+    "Threshold exclusion verified only at selected boundaries with otherwise exactly affine data; no broad robustness claim.",
+    "Public implementation equivalence and full internal estimator not established."
+  ],
+  "archive": "Prove-LinearFit-native-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

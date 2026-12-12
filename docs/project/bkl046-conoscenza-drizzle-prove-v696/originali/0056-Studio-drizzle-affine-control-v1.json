@@ -1,0 +1,172 @@
+{
+  "date": "2026-10-13",
+  "status": "AFFINE_DEVELOPMENT_WITH_EXPLICIT_NUMERIC_DISCREPANCY",
+  "verification": {
+    "file": "Verifica-drizzle-affine-control-v1.json",
+    "sha256": "56b79e37fb725645cc08f0aeb663c3ac4182e0f38b6a7915b105a70386fd3236"
+  },
+  "design": "Exact unit-pixel area means of reference field 0.125+x/1024+y/2048; each source pixel uses reference center (x+0.5-dx,y+0.5-dy). Four repeated or half-pixel shifted 32x32 mono inputs; scale2/3, drop1/0.5/0.25. Same explicit unit-normalization XDRZ construction and exact square-kernel settings as constant control.",
+  "findings": [
+    "All12 native cases completed;24 image/weight products finite and reopened exactly.",
+    "Independent area-overlap weighted-sample oracle agrees within4e-8 in11 cases. Dithered scale3/drop1 fails that initial tolerance: max4.47034836e-8, approximately3 local Float32 ULPs. This describes magnitude, not proof of a rounding-error cause.",
+    "All weight and coverage comparisons pass. Error against ideal physical affine truth remains distinct from implementation-oracle error.",
+    "After declared drop-area rescaling, dithered scale2 reconstructs this affine interior to at most1.49e-8. Repeated scale2 interior RMSE is about2.7296e-4.",
+    "At scale3, dithered interior RMSE depends on drop: about7.429e-5,3.714e-5,1.486e-4 for drops1,0.5,0.25. Smaller drop is not monotonically better even for this plane.",
+    "Repeated scale3/drop0.25 has zero residual on the selected covered centers but covers only1024/9216 pixels; a covered-only score would conceal extensive missing data."
+  ],
+  "metrics": [
+    {
+      "id": "repeated_s2_d1",
+      "nativeOracleMaxAbsError": 1.4901161193847656e-08,
+      "weightMaxAbsError": 0.0,
+      "maxErrorInLocalFloat32ULPs": 1.0,
+      "coveredPixels": 4096,
+      "totalPixels": 4096,
+      "interiorCoveredPixels": 3136,
+      "interiorCorrectedIntensityRMSE": 0.0002729575171913807,
+      "interiorCorrectedIntensityMaxAbsError": 0.00036622583866119385,
+      "scope": "Drop-area rescaling used only for this controlled square-kernel comparison; interior truth error differs from implementation-oracle error."
+    },
+    {
+      "id": "repeated_s2_d05",
+      "nativeOracleMaxAbsError": 0.0,
+      "weightMaxAbsError": 0.0,
+      "maxErrorInLocalFloat32ULPs": 0.0,
+      "coveredPixels": 4096,
+      "totalPixels": 4096,
+      "interiorCoveredPixels": 3136,
+      "interiorCorrectedIntensityRMSE": 0.0002729575167846423,
+      "interiorCorrectedIntensityMaxAbsError": 0.0003662109375,
+      "scope": "Drop-area rescaling used only for this controlled square-kernel comparison; interior truth error differs from implementation-oracle error."
+    },
+    {
+      "id": "repeated_s2_d025",
+      "nativeOracleMaxAbsError": 0.0,
+      "weightMaxAbsError": 0.0,
+      "maxErrorInLocalFloat32ULPs": 0.0,
+      "coveredPixels": 4096,
+      "totalPixels": 4096,
+      "interiorCoveredPixels": 3136,
+      "interiorCorrectedIntensityRMSE": 0.0002729575167846423,
+      "interiorCorrectedIntensityMaxAbsError": 0.0003662109375,
+      "scope": "Drop-area rescaling used only for this controlled square-kernel comparison; interior truth error differs from implementation-oracle error."
+    },
+    {
+      "id": "repeated_s3_d1",
+      "nativeOracleMaxAbsError": 1.4901161221603232e-08,
+      "weightMaxAbsError": 5.960463955734241e-08,
+      "maxErrorInLocalFloat32ULPs": 1.0000000018626451,
+      "coveredPixels": 9216,
+      "totalPixels": 9216,
+      "interiorCoveredPixels": 7056,
+      "interiorCorrectedIntensityRMSE": 0.00029715850566732025,
+      "interiorCorrectedIntensityMaxAbsError": 0.0004882961511611938,
+      "scope": "Drop-area rescaling used only for this controlled square-kernel comparison; interior truth error differs from implementation-oracle error."
+    },
+    {
+      "id": "repeated_s3_d05",
+      "nativeOracleMaxAbsError": 3.725290305400808e-09,
+      "weightMaxAbsError": 2.120525977034049e-14,
+      "maxErrorInLocalFloat32ULPs": 1.0000000018626451,
+      "coveredPixels": 9216,
+      "totalPixels": 9216,
+      "interiorCoveredPixels": 7056,
+      "interiorCorrectedIntensityRMSE": 0.00029715850562856105,
+      "interiorCorrectedIntensityMaxAbsError": 0.0004882961511611938,
+      "scope": "Drop-area rescaling used only for this controlled square-kernel comparison; interior truth error differs from implementation-oracle error."
+    },
+    {
+      "id": "repeated_s3_d025",
+      "nativeOracleMaxAbsError": 0.0,
+      "weightMaxAbsError": 0.0,
+      "maxErrorInLocalFloat32ULPs": 0.0,
+      "coveredPixels": 1024,
+      "totalPixels": 9216,
+      "interiorCoveredPixels": 784,
+      "interiorCorrectedIntensityRMSE": 0.0,
+      "interiorCorrectedIntensityMaxAbsError": 0.0,
+      "scope": "Drop-area rescaling used only for this controlled square-kernel comparison; interior truth error differs from implementation-oracle error."
+    },
+    {
+      "id": "dithered_s2_d1",
+      "nativeOracleMaxAbsError": 1.4901161193847656e-08,
+      "weightMaxAbsError": 0.0,
+      "maxErrorInLocalFloat32ULPs": 1.0,
+      "coveredPixels": 4096,
+      "totalPixels": 4096,
+      "interiorCoveredPixels": 3136,
+      "interiorCorrectedIntensityRMSE": 1.4901161193847656e-08,
+      "interiorCorrectedIntensityMaxAbsError": 1.4901161193847656e-08,
+      "scope": "Drop-area rescaling used only for this controlled square-kernel comparison; interior truth error differs from implementation-oracle error."
+    },
+    {
+      "id": "dithered_s2_d05",
+      "nativeOracleMaxAbsError": 0.0,
+      "weightMaxAbsError": 0.0,
+      "maxErrorInLocalFloat32ULPs": 0.0,
+      "coveredPixels": 4096,
+      "totalPixels": 4096,
+      "interiorCoveredPixels": 3136,
+      "interiorCorrectedIntensityRMSE": 0.0,
+      "interiorCorrectedIntensityMaxAbsError": 0.0,
+      "scope": "Drop-area rescaling used only for this controlled square-kernel comparison; interior truth error differs from implementation-oracle error."
+    },
+    {
+      "id": "dithered_s2_d025",
+      "nativeOracleMaxAbsError": 0.0,
+      "weightMaxAbsError": 0.0,
+      "maxErrorInLocalFloat32ULPs": 0.0,
+      "coveredPixels": 4096,
+      "totalPixels": 4096,
+      "interiorCoveredPixels": 3136,
+      "interiorCorrectedIntensityRMSE": 0.0,
+      "interiorCorrectedIntensityMaxAbsError": 0.0,
+      "scope": "Drop-area rescaling used only for this controlled square-kernel comparison; interior truth error differs from implementation-oracle error."
+    },
+    {
+      "id": "dithered_s3_d1",
+      "nativeOracleMaxAbsError": 4.4703483609298544e-08,
+      "weightMaxAbsError": 5.96046526579741e-08,
+      "maxErrorInLocalFloat32ULPs": 3.000000001862645,
+      "coveredPixels": 9216,
+      "totalPixels": 9216,
+      "interiorCoveredPixels": 7056,
+      "interiorCorrectedIntensityRMSE": 7.42894387629654e-05,
+      "interiorCorrectedIntensityMaxAbsError": 0.00012208521366119385,
+      "scope": "Drop-area rescaling used only for this controlled square-kernel comparison; interior truth error differs from implementation-oracle error."
+    },
+    {
+      "id": "dithered_s3_d05",
+      "nativeOracleMaxAbsError": 3.725290305400808e-09,
+      "weightMaxAbsError": 2.120525977034049e-14,
+      "maxErrorInLocalFloat32ULPs": 1.0000000018626451,
+      "coveredPixels": 9216,
+      "totalPixels": 9216,
+      "interiorCoveredPixels": 7056,
+      "interiorCorrectedIntensityRMSE": 3.714448978634161e-05,
+      "interiorCorrectedIntensityMaxAbsError": 6.105005741119385e-05,
+      "scope": "Drop-area rescaling used only for this controlled square-kernel comparison; interior truth error differs from implementation-oracle error."
+    },
+    {
+      "id": "dithered_s3_d025",
+      "nativeOracleMaxAbsError": 0.0,
+      "weightMaxAbsError": 0.0,
+      "maxErrorInLocalFloat32ULPs": 0.0,
+      "coveredPixels": 9025,
+      "totalPixels": 9216,
+      "interiorCoveredPixels": 7056,
+      "interiorCorrectedIntensityRMSE": 0.00014857925279545186,
+      "interiorCorrectedIntensityMaxAbsError": 0.000244140625,
+      "scope": "Drop-area rescaling used only for this controlled square-kernel comparison; interior truth error differs from implementation-oracle error."
+    }
+  ],
+  "limitations": [
+    "One original numerical tolerance failure retained; no post-hoc passing threshold substituted.",
+    "No PSF, noise, CFA, distortion, rejection, nonunit normalization, empirical optical response or held-out verification.",
+    "Affine reconstruction does not measure angular resolution; finite examples do not rank workflows generally.",
+    "XDRZ contains inherited template CreationTime; actual control provenance is launcher and receipt."
+  ],
+  "archive": "Prove-drizzle-affine-control-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

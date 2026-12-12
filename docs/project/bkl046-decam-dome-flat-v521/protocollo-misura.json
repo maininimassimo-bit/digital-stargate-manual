@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_DECAM_RAW_DOME_FLAT_TRANSFER_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "acquisitionSha256": "1ed1285dbbfcafbc495a4b07b9f4da08ebf233e56f9c96f7e1c5b2b9a4d12b37",
+  "preprocessing": "Subtract the median of each matching amplifier overscan row. Use positive corrected values and raw levels below a conservative 30000 ADU diagnostic cutoff. Compute medians on fixed 16 by 16 blocks with at least 90 percent valid pixels. Normalize each exposure's two halves by each amplifier's central block median, at least 256 pixels from an array edge.",
+  "comparison": "Report relative differences on the same detector coordinates for each pair within a night and for the average of each night's two maps between nights. Evaluate 0-64, 64-128, 128-256 and center separately. Keep unsupported blocks missing. Report coverage and only compute a percentile where at least 80 percent of the region is jointly supported. A nightly map requires support in both inputs. Preserve two flat measurements per night and three night averages as the acquisition units.",
+  "limits": "Raw dome illumination comparison after overscan and scalar normalization. Residual includes illumination, additive bias structure, higher-order electronics and detector effects. No inference of physical gain or reuse in InstCal pipeline. No native test."
+}

@@ -1,0 +1,69 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_OUTPUT_CLIPPING_RESTRICTION",
+  "verification": {
+    "file": "Verifica-LinearFit-range-v1.json",
+    "sha256": "87a1b720044c9b80a973058ff3d258914711de28cf24c7cef0c432a430cf020a"
+  },
+  "findings": [
+    "Three deterministic mono Float64 fixtures have exact affine relations on4092 accepted pixels and four excluded0/1 target samples. All native calls execute; reference unchanged and saved outputs reopen exactly.",
+    "Native output agrees with clip((target-a)/b,0,1) within2.98e-9. Negative-only, upper-only and both-end excursions are truncated, not retained or globally minmax-rescaled.",
+    "Target samples excluded from fitting still receive the fitted transformation and clipping. A successful fit therefore does not guarantee preservation of flux or inter-channel ratios.",
+    "No new stochastic fields generated."
+  ],
+  "metrics": [
+    {
+      "id": "negative_only",
+      "rawAffineRange": [
+        -0.2,
+        0.8
+      ],
+      "outputRange": [
+        0.0,
+        0.7999999970315823
+      ],
+      "maxClippedOracleError": 2.976686994116129e-09,
+      "belowZeroBeforeClipping": 2,
+      "aboveOneBeforeClipping": 0,
+      "interiorMaxError": 2.976686994116129e-09
+    },
+    {
+      "id": "upper_only",
+      "rawAffineRange": [
+        0.0,
+        2.0
+      ],
+      "outputRange": [
+        0.0,
+        1.0
+      ],
+      "maxClippedOracleError": 5.551115123125783e-17,
+      "belowZeroBeforeClipping": 0,
+      "aboveOneBeforeClipping": 2,
+      "interiorMaxError": 5.551115123125783e-17
+    },
+    {
+      "id": "both_ends",
+      "rawAffineRange": [
+        -0.2,
+        1.8
+      ],
+      "outputRange": [
+        0.0,
+        1.0
+      ],
+      "maxClippedOracleError": 2.976686994116129e-09,
+      "belowZeroBeforeClipping": 2,
+      "aboveOneBeforeClipping": 2,
+      "interiorMaxError": 2.976686994116129e-09
+    }
+  ],
+  "limitations": [
+    "Only three synthetic mono Float64 cases on installed build1706; RGB, integer samples, masks and previews remain untested for this range contract.",
+    "No noisy/error-in-variables regression, in-range outliers, passband morphology or physical normalization validation.",
+    "Fit residuals alone do not establish scientific suitability; inspect transformed range and lost samples."
+  ],
+  "archive": "Prove-LinearFit-range-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

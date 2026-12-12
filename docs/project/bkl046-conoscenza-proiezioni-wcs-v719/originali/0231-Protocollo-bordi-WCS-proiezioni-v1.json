@@ -1,0 +1,92 @@
+{
+  "date": "2026-10-13",
+  "status": "FROZEN_BEFORE_NATIVE_BOUNDARY_WCS_CASES",
+  "sourceSha256": "a995f094abcd800f38276747c7da7fd3f00ba2dcdd8838844e58539d38e0bc31",
+  "TANAnglesDegrees": [
+    89,
+    89.999,
+    89.999427,
+    89.9999,
+    90,
+    91,
+    180
+  ],
+  "SINRadiusRadians": [
+    0.999999,
+    1,
+    1.000001
+  ],
+  "MERLatitudesDegrees": [
+    -90,
+    90
+  ],
+  "ZEAScaledRadius": [
+    0.999999,
+    1,
+    1.000001
+  ],
+  "WCSThetaDegrees": [
+    90,
+    90.000005,
+    90.00002,
+    -90.000005,
+    -90.00002
+  ],
+  "brokenLineProjections": [
+    "CAR",
+    "MER",
+    "AIT"
+  ],
+  "pairs": {
+    "antimeridian": [
+      [
+        179.9,
+        0
+      ],
+      [
+        180.1,
+        0
+      ]
+    ],
+    "local_wrap": [
+      [
+        359.9,
+        0
+      ],
+      [
+        0.1,
+        0
+      ]
+    ]
+  },
+  "originMode1": {
+    "projection": "TAN",
+    "origin": [
+      10,
+      20
+    ],
+    "suppliedCenter": [
+      173.1,
+      20
+    ],
+    "probeSky": [
+      10,
+      20
+    ]
+  },
+  "expectedPredictions": [
+    "TANDirect domain cutoff denominatorcos(angle)<1e-5;null vsfinite comparedanalytically.",
+    "SINinverse strictnormr2<1;limb/outside outcomesrecorded.",
+    "MERpole nonfinite/null/largefinite valuesrecorded;noinversecall onnonfinite.",
+    "WCS theta0 slightlybeyond90 clampswithin1e-5;2e-5 violationthrows.",
+    "CAR/MER/AIT distinguishprojection-plane antimeridian jumpfromlocalRAwrap.",
+    "originMode1 overrides suppliedcenter;probeatorigin mapszero."
+  ],
+  "limits": [
+    "Finite fixed boundaryprobes andcustomWCS only;notallsky/physicalaccuracy orscientifictolerance.",
+    "Nonfiniteinputs neverpassed to normalizationloop;outputs explicitlycaptured.",
+    "No image,preferences,persistence/camera/catalog orindependentnoise fields."
+  ],
+  "newIndependentNoiseFields": 0,
+  "activatedInPortal": false
+}

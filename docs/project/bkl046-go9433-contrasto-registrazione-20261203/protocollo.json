@@ -1,0 +1,29 @@
+{
+  "schema": "BKL046_GO9433_CONTRAST_REGISTRATION_SENSITIVITY_V1",
+  "cohorts": [
+    "long primary DQ 256 at centre",
+    "other measured pairs"
+  ],
+  "testedScalesPx": "0.5× and 1.0× the per-exposure per-chip held-out registration P90",
+  "directionsDeg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+  ],
+  "perturbations": [
+    "coherent translation of both long-exposure centres",
+    "companion-only translation in the long exposure as a separate stress test"
+  ],
+  "fixed": [
+    "short fit and flux normalization",
+    "original common DQ-zero support",
+    "PAM correction",
+    "PSF cube and exposure pair identity"
+  ],
+  "score": "Per case, contrast change envelope relative to baseline and whether discrete probes bracket zero long-versus-short contrast mismatch. The radius is empirical registration scale, not a confidence interval. No fit is selected using its ability to reduce discrepancy."
+}

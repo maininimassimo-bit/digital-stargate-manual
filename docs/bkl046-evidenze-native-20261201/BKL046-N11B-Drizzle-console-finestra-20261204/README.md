@@ -1,0 +1,7 @@
+# BKL-046 N11B · Console e finestra originale
+
+Il verificatore richiede una sola coppia ordinata di marker DSG_N11B_WAIT e DSG_N11B_DONE sulla console della finestra già associata al processo originale. Controlla prenotazione, impronta dello script e impronta della ricevuta riletta sotto custodia. Rilegge la stessa console e la stessa identità prima e dopo l’acquisizione e subito prima dell’eventuale chiusura. La verifica non conferisce autorità per la chiusura.
+
+In due repliche la finestra WinForms originale ha mostrato i marker del corpo PJSR simulato in Node. La finestra omonima di controllo mostrava anch’essa i marker esatti. Nel caso conforme è stata acquisita solo la finestra originale, quindi il testimone è uscito a zero sullo stesso handle e R4 ha rilasciato la prenotazione di laboratorio. La finestra omonima è rimasta viva. Nel caso difforme sono stati respinti sia il marker con impronta errata sull’originale sia i marker validi della finestra omonima. Nessuna chiusura è stata inviata e la prenotazione è rimasta trattenuta.
+
+Il report pubblicato descrive gli esiti e l’impronta delle catture, custodite su H:. I tre record di R4 canonico coincidevano prima e dopo. Il collaudo ha usato finestre WinForms reali e integrazioni simulate. Restano da qualificare l’estrazione della console PixInsight, il ticket operativo e l’ammissione R4 per la prova nativa.

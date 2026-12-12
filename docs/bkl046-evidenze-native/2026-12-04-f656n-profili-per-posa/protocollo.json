@@ -1,0 +1,7 @@
+{
+  "schema": "BKL046_F656N_EXPOSURE_INDEPENDENT_PSF_V1",
+  "variant": "Estimate each exposure profile from its own clean, unmasked and SNR >= 20 stars among the geometrically common sources of training block 1. Require at least 20 eligible stars per exposure. Do not require the Gaia IDs used to fit two independent PSFs to match.",
+  "controls": "Use the same Gaia detector positions, mask rules, image pairs and detector blocks. On 30 Dor compare against the archived paired-profile method, measuring count changes and shifts in clean flux-ratio statistics. On NGC 6440 reconcile the joint and individual training counts with the earlier exact read.",
+  "verification": "Retain the minimum of 20 clean zero-point pairs and 20 verification stars per mask class per pair. Transfer the unchanged 30 Dor scalar and floor only as diagnostics on NGC 6440; parameters were calibrated with paired profiles and are not certified for this estimator.",
+  "qualification": "No threshold adoption from this diagnostic. Explicitly record absent clean and masked verification support. Publish only aggregate results."
+}

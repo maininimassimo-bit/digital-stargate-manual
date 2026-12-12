@@ -1,0 +1,166 @@
+{
+  "status": "SCOPED_NATIVE_CHANNEL_REJECTION_AND_ALPHA_POLICY_CONTROLS",
+  "build": 1706,
+  "nativeCases": 8,
+  "grayRejectedUnchangedCases": 4,
+  "rgbSuccessfulCases": 4,
+  "exactSavedReopens": 8,
+  "outcomes": [
+    {
+      "caseID": "GRAY_TargetBackground",
+      "kind": "GRAY",
+      "mode": "TargetBackground",
+      "geometry": {
+        "channels": 1,
+        "nominalChannels": 1,
+        "bits": 64
+      },
+      "successfulReturn": false,
+      "processException": "BackgroundNeutralization: Cannot execute instance on view: DSG_BNC_GRAY_TargetBackground\nReason: BackgroundNeutralization can only be executed on color images.",
+      "maximumNominalChannelDifference": 0.0,
+      "allPixelsUnchanged": true,
+      "exactReopen": true
+    },
+    {
+      "caseID": "GRAY_RescaleAsNeeded",
+      "kind": "GRAY",
+      "mode": "RescaleAsNeeded",
+      "geometry": {
+        "channels": 1,
+        "nominalChannels": 1,
+        "bits": 64
+      },
+      "successfulReturn": false,
+      "processException": "BackgroundNeutralization: Cannot execute instance on view: DSG_BNC_GRAY_RescaleAsNeeded\nReason: BackgroundNeutralization can only be executed on color images.",
+      "maximumNominalChannelDifference": 0.0,
+      "allPixelsUnchanged": true,
+      "exactReopen": true
+    },
+    {
+      "caseID": "GRAY_ALPHA_TargetBackground",
+      "kind": "GRAY_ALPHA",
+      "mode": "TargetBackground",
+      "geometry": {
+        "channels": 2,
+        "nominalChannels": 1,
+        "bits": 64
+      },
+      "successfulReturn": false,
+      "processException": "BackgroundNeutralization: Cannot execute instance on view: DSG_BNC_GRAY_ALPHA_TargetBackground\nReason: BackgroundNeutralization can only be executed on color images.",
+      "maximumNominalChannelDifference": 0.0,
+      "allPixelsUnchanged": true,
+      "exactReopen": true,
+      "maximumAlphaDifference": 0.0,
+      "alphaUnchanged": true
+    },
+    {
+      "caseID": "GRAY_ALPHA_RescaleAsNeeded",
+      "kind": "GRAY_ALPHA",
+      "mode": "RescaleAsNeeded",
+      "geometry": {
+        "channels": 2,
+        "nominalChannels": 1,
+        "bits": 64
+      },
+      "successfulReturn": false,
+      "processException": "BackgroundNeutralization: Cannot execute instance on view: DSG_BNC_GRAY_ALPHA_RescaleAsNeeded\nReason: BackgroundNeutralization can only be executed on color images.",
+      "maximumNominalChannelDifference": 0.0,
+      "allPixelsUnchanged": true,
+      "exactReopen": true,
+      "maximumAlphaDifference": 0.0,
+      "alphaUnchanged": true
+    },
+    {
+      "caseID": "RGB_TargetBackground",
+      "kind": "RGB",
+      "mode": "TargetBackground",
+      "geometry": {
+        "channels": 3,
+        "nominalChannels": 3,
+        "bits": 64
+      },
+      "successfulReturn": true,
+      "processException": null,
+      "maximumNominalChannelDifference": 0.15000000223517418,
+      "allPixelsUnchanged": false,
+      "exactReopen": true
+    },
+    {
+      "caseID": "RGB_RescaleAsNeeded",
+      "kind": "RGB",
+      "mode": "RescaleAsNeeded",
+      "geometry": {
+        "channels": 3,
+        "nominalChannels": 3,
+        "bits": 64
+      },
+      "successfulReturn": true,
+      "processException": null,
+      "maximumNominalChannelDifference": 0.09999999999999998,
+      "allPixelsUnchanged": false,
+      "exactReopen": true
+    },
+    {
+      "caseID": "RGB_ALPHA_TargetBackground",
+      "kind": "RGB_ALPHA",
+      "mode": "TargetBackground",
+      "geometry": {
+        "channels": 4,
+        "nominalChannels": 3,
+        "bits": 64
+      },
+      "successfulReturn": true,
+      "processException": null,
+      "maximumNominalChannelDifference": 0.15000000223517418,
+      "allPixelsUnchanged": false,
+      "exactReopen": true,
+      "maximumAlphaDifference": 0.0,
+      "alphaUnchanged": true
+    },
+    {
+      "caseID": "RGB_ALPHA_RescaleAsNeeded",
+      "kind": "RGB_ALPHA",
+      "mode": "RescaleAsNeeded",
+      "geometry": {
+        "channels": 4,
+        "nominalChannels": 3,
+        "bits": 64
+      },
+      "successfulReturn": true,
+      "processException": null,
+      "maximumNominalChannelDifference": 0.09999999999999998,
+      "allPixelsUnchanged": false,
+      "exactReopen": true,
+      "maximumAlphaDifference": 0.21907216236383298,
+      "alphaUnchanged": false
+    }
+  ],
+  "nominalComparisons": [
+    {
+      "mode": "TargetBackground",
+      "rgbVersusRGBAlphaNominalMaximumDifference": 0.0
+    },
+    {
+      "mode": "RescaleAsNeeded",
+      "rgbVersusRGBAlphaNominalMaximumDifference": 0.0
+    }
+  ],
+  "findings": [
+    "GRAY andGRAY_ALPHA rejected inbothmodes withallpixels unchanged;nominalchannel count ispart ofadmissible inputcontract.",
+    "RGB_ALPHA TargetBackground preservesalpha exactly,butRescaleAsNeeded changesalpha bymax0.219072162363833 inthisfixture. NominalRGB andalpha mustbe evaluated separately.",
+    "Saved/reopened outputs retainallchannels,pixels andnominalgeometry exactly;fileintegrity doesnotprovealpha orscientificsignal preservation."
+  ],
+  "protocolSha256": "e8a404d9a3b7f77c507a83585cddce6934be1b29c693aa875be3448cccfae809",
+  "receiptSha256": "fa51bb512c199ffa69b8a9d2d65881f84f76884082d6b1b564fff2839c20bde1",
+  "limits": [
+    "Eightdeterministic templatecases,zero independentnoise fields.",
+    "Format/channel policy only;no scientificcolorcalibration,noiseorcameravalidation.",
+    "Do notassume monochromesupport oralpha preservation fromRGBdocumentation.",
+    "Alpha transformation mechanism/globalrange source notisolated;other alpha patterns,modes,formats andnoise remainuntested."
+  ],
+  "newIndependentNoiseFields": 0,
+  "modelTrainingPerformed": false,
+  "activatedInPortal": false,
+  "completeStudy": false,
+  "canonicalIntegration": "PENDING"
+}

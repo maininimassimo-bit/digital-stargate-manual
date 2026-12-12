@@ -1,0 +1,21 @@
+{
+  "schema": "BKL046-SPCC-NGSL-narrowband-v660",
+  "sources": 9,
+  "bandCentersNm": [
+    500.7,
+    656.3,
+    672.4
+  ],
+  "widthsNm": [
+    3,
+    9
+  ],
+  "weighting": "Rectangular transmission times wavelength, piecewise-linear native spectrum",
+  "relativeColor": "500.7:656.3 and 672.4:656.3 at matching width, no normalization fit",
+  "fluxScale": "GaiaXPy times 100 to FLAM",
+  "inputScope": "Historical NGSL cohort v575 with separate observations; calibration holdout unresolved",
+  "baselineReplay": "All 54 broad-band fractional residuals retained and checked against v575",
+  "gaiaxpy": "2.2.0",
+  "coverageMetric": "Descriptive; all nine targets; no scientific acceptance threshold",
+  "hstResolutionMatched": false
+}

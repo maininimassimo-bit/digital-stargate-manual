@@ -1,0 +1,7 @@
+# Digital StarGate · XISF nativi di archivio e riferimento numerico M51
+
+Sono stati riletti 229 header candidati su O: e 1.068 nella radice di progetto su H:, inclusi membri di archivi selezionati. L'inventario non ha trovato proprietà SPFC. Su H: 73 header superavano il limite di lettura impostato e su O: 125 candidati avevano una firma diversa. Il risultato riguarda i file e i profili effettivamente letti. Il riscontro v12 di BKL-046 documenta l'avvio e il marcatore di qualifica grafica senza elaborazione MARS o MGC.
+
+Le due mappe native storiche BKL-051 CAL-SERIES-04 hanno provenienza e hash verificati nel pacchetto tecnico della build 1706. Sono XISF Float64 little-endian e ciascuna contiene una miniatura separata di 125.600 byte. Nessuna delle due contiene proprietà SPFC. Le mappe documentano la serializzazione storica del formato e il controllo numerico dei flat. Il salvataggio SPFC su build 1719 resta da osservare.
+
+Il confronto indipendente ha usato le dieci copie M51 già preparate per F06 e ha ricostruito la media e la varianza campionaria da somme intere. Su 5.944.320 valori per mappa gli errori massimi sono 2,22 × 10⁻¹⁶ per la media e 1,72 × 10⁻¹⁸ per la varianza. Le due letture producono lo stesso riscontro. Il nuovo quesito delle cinque coppie resta aperto. Nessuna nuova ammissione R4, esecuzione PixInsight o chiusura scientifica.

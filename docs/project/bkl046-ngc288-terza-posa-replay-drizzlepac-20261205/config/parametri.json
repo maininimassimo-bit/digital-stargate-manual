@@ -1,0 +1,150 @@
+{
+  "associations": {
+    "j9l929010": {
+      "inputFiles": [
+        "j9l929dwq_flc.fits",
+        "j9l929dyq_flc.fits",
+        "j9l929e0q_flc.fits",
+        "j9l929e2q_flc.fits",
+        "j9l929e4q_flc.fits"
+      ],
+      "loggedHeader": {
+        "build": "True",
+        "coeffs": "True",
+        "context": "True",
+        "crbit": "4096",
+        "group": "",
+        "in_memory": "False",
+        "input": "j9l929010_pipeline_flc_asn.fits",
+        "mdriztab": "True",
+        "num_cores": "1",
+        "output": "",
+        "proc_unit": "native",
+        "resetbits": "4096",
+        "rules_file": "",
+        "runfile": "j9l929010_pydriz",
+        "stepsize": "10",
+        "updatewcs": "False",
+        "wcskey": ""
+      },
+      "loggedStages": {
+        "Blot": {
+          "blot_addsky": "True",
+          "blot_interp": "poly5",
+          "blot_sinscl": "1.0",
+          "blot_skyval": "0.0",
+          "coeffs": "True"
+        },
+        "Create Median": {
+          "combine_bufsize": "None",
+          "combine_grow": "1",
+          "combine_hthresh": "None",
+          "combine_lthresh": "None",
+          "combine_maskpt": "0.3",
+          "combine_nhigh": "1",
+          "combine_nlow": "0",
+          "combine_nsigma": "4 3",
+          "combine_type": "median",
+          "compress": "False",
+          "median": "True",
+          "median_newmasks": "True",
+          "proc_unit": "native"
+        },
+        "Driz_CR": {
+          "crbit": "4096",
+          "driz_cr": "True",
+          "driz_cr_corr": "False",
+          "driz_cr_ctegrow": "0",
+          "driz_cr_grow": "1",
+          "driz_cr_scale": "1.5 1.2",
+          "driz_cr_snr": "3.5 3.0",
+          "inmemory": "False"
+        },
+        "Final Drizzle": {
+          "bits": "336",
+          "build": "True",
+          "clean": "True",
+          "coeffs": "True",
+          "crbit": "4096",
+          "fillval": "None",
+          "kernel": "square",
+          "logfile": "j9l929010_pydriz.log",
+          "maskval": "None",
+          "pixfrac": "1.0",
+          "proc_unit": "native",
+          "rules_file": "None",
+          "stepsize": "10",
+          "units": "cps",
+          "wcskey": "",
+          "wht_type": "EXP",
+          "wt_scl": "exptime"
+        },
+        "Separate Drizzle": {
+          "bits": "336",
+          "build": "False",
+          "clean": "True",
+          "coeffs": "True",
+          "compress": "False",
+          "crbit": "None",
+          "fillval": "None",
+          "kernel": "turbo",
+          "num_cores": "1",
+          "pixfrac": "1.0",
+          "proc_unit": "electrons",
+          "rules_file": "None",
+          "stepsize": "10",
+          "units": "cps",
+          "wcskey": "",
+          "wht_type": "None",
+          "wt_scl": "exptime"
+        },
+        "Static Mask": {
+          "static": "True",
+          "static_sig": "4.0"
+        },
+        "Subtract Sky": {
+          "sky_bits": "0",
+          "skyclip": "5",
+          "skyfile": "",
+          "skylower": "-100.0",
+          "skylsigma": "4.0",
+          "skymask_cat": "",
+          "skymethod": "localmin",
+          "skystat": "median",
+          "skysub": "True",
+          "skyupper": "None",
+          "skyuser": "",
+          "skyusigma": "4.0",
+          "skywidth": "0.10000000149011612",
+          "use_static": "True"
+        }
+      }
+    }
+  },
+  "loggedPython": "3.12.13",
+  "loggedVersions": {
+    "astropy": "7.2.0",
+    "drizzlepac": "3.11.0",
+    "numpy": "2.4.2",
+    "photutils": "2.3.0",
+    "stwcs": "1.7.7",
+    "tweakwcs": "0.8.12"
+  },
+  "mdriztab": {
+    "file": "37g1550cj_mdz.fits",
+    "filter": "ANY",
+    "minImages": 4,
+    "row": 3,
+    "selected": {
+      "blot_interp": "poly5",
+      "combine_nhigh": "1",
+      "combine_nlow": "0",
+      "combine_type": "median",
+      "crbitval": "4096",
+      "driz_cr_scale": "1.5 1.2",
+      "driz_cr_snr": "3.5 3.0",
+      "driz_sep_bits": "336",
+      "final_bits": "336"
+    }
+  }
+}

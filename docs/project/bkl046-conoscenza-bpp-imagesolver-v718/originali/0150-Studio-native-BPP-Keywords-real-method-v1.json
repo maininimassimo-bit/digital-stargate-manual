@@ -1,0 +1,256 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_INSTALLED_KEYWORD_CODE_AND_EXACT_FRAMEGROUP_METHOD",
+  "activatedInPortal": false,
+  "analysis": {
+    "checks": [
+      {
+        "id": "collection_accepts_ten_contract",
+        "pass": true
+      },
+      {
+        "id": "duplicate_and_empty_rejected_contract",
+        "pass": true
+      },
+      {
+        "id": "replace_can_create_empty_contract",
+        "pass": true
+      },
+      {
+        "id": "replace_collision_no_change_contract",
+        "pass": true
+      },
+      {
+        "id": "mode_cycle_contract",
+        "pass": true
+      },
+      {
+        "id": "mode_filter_and_disabled_contract",
+        "pass": true
+      },
+      {
+        "id": "order_move_and_sort_contract",
+        "pass": true
+      },
+      {
+        "id": "real_method_counts_ten_contract",
+        "pass": true
+      },
+      {
+        "id": "matcher_real_counts_nine_ten_contract",
+        "pass": true
+      },
+      {
+        "id": "empty_string_presence_contract",
+        "pass": true
+      },
+      {
+        "id": "zero_string_valid_contract",
+        "pass": true
+      },
+      {
+        "id": "numeric_zero_outside_string_contract_contract",
+        "pass": true
+      },
+      {
+        "id": "strict_inverse_extra_target_contract",
+        "pass": true
+      },
+      {
+        "id": "keyword_name_case_sensitive_contract",
+        "pass": true
+      },
+      {
+        "id": "add_error_messages",
+        "pass": true
+      }
+    ],
+    "checkCount": 15,
+    "outcomes": [
+      {
+        "id": "collection_accepts_ten",
+        "status": "OBSERVED",
+        "names": [
+          "K1",
+          "K2",
+          "K3",
+          "K4",
+          "K5",
+          "K6",
+          "K7",
+          "K8",
+          "K9",
+          "K10"
+        ],
+        "results": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      {
+        "id": "duplicate_and_empty_rejected",
+        "status": "OBSERVED",
+        "duplicateError": "Keyword \"GAIN\" is already in the list.",
+        "emptyError": "Unable to add an empty keyword.",
+        "names": [
+          "GAIN"
+        ]
+      },
+      {
+        "id": "replace_can_create_empty",
+        "status": "OBSERVED",
+        "names": [
+          ""
+        ]
+      },
+      {
+        "id": "replace_collision_no_change",
+        "status": "OBSERVED",
+        "names": [
+          "A",
+          "B"
+        ]
+      },
+      {
+        "id": "mode_cycle",
+        "status": "OBSERVED",
+        "modes": [
+          1,
+          3,
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "mode_filter_and_disabled",
+        "status": "OBSERVED",
+        "pre": {
+          "P": "A",
+          "BOTH": "C"
+        },
+        "post": {
+          "Q": "B",
+          "BOTH": "C"
+        },
+        "disabled": {}
+      },
+      {
+        "id": "order_move_and_sort",
+        "status": "OBSERVED",
+        "before": [
+          "B",
+          "A",
+          "C"
+        ],
+        "preSorted": [
+          "A",
+          "B"
+        ],
+        "postSorted": [
+          "A",
+          "C"
+        ],
+        "newIndex": 0,
+        "after": [
+          "A",
+          "B",
+          "C"
+        ],
+        "boundary": "undefined",
+        "afterRemove": [
+          "A",
+          "C"
+        ]
+      },
+      {
+        "id": "real_method_counts_ten",
+        "status": "OBSERVED",
+        "count": 10
+      },
+      {
+        "id": "matcher_real_counts_nine_ten",
+        "status": "OBSERVED",
+        "actualCounts": [
+          9,
+          10
+        ],
+        "compatibleOrder": [
+          "NINE",
+          "TEN"
+        ],
+        "storedCounts": [
+          "9",
+          "10"
+        ],
+        "bias": "NINE",
+        "dark": "NINE"
+      },
+      {
+        "id": "empty_string_presence",
+        "status": "OBSERVED",
+        "ownProperty": true,
+        "count": -1
+      },
+      {
+        "id": "zero_string_valid",
+        "status": "OBSERVED",
+        "count": 1
+      },
+      {
+        "id": "numeric_zero_outside_string_contract",
+        "status": "OBSERVED",
+        "ownProperty": true,
+        "count": -1
+      },
+      {
+        "id": "strict_inverse_extra_target",
+        "status": "OBSERVED",
+        "count": -1
+      },
+      {
+        "id": "keyword_name_case_sensitive",
+        "status": "OBSERVED",
+        "accepted": true,
+        "names": [
+          "GAIN",
+          "gain"
+        ]
+      }
+    ],
+    "nativeSoftwareCases": 14,
+    "realImageCalibrationExecutions": 0,
+    "newIndependentNoiseFields": 0,
+    "limits": [
+      "Classi Keyword/Keywords e CalibrationMatcher installate invariate;metodo FrameGroup estratto esattamente dalle righe1249..1282.",
+      "Metodo applicato a riceventi con mappe controllate;non sono costruiti FrameGroup reali.",
+      "Simboli e gestore dei gruppi controllati;GUI,importazione dei keyword e immagini non verificati.",
+      "Zero numerico fuori dal contratto documentato String:String;lo zero stringa è verificato separatamente.",
+      "Dieci nomi ammessi dalla classe non dimostrano limiti o configurazioni della GUI né efficacia scientifica."
+    ]
+  },
+  "findings": [
+    "La collezione installata accetta dieci nomi;il metodo esatto di FrameGroup conta10 su mappe di stringhe. Il selettore collegato preferisce9 per bias e dark a pari esposizione nei casi preparati.",
+    "L’aggiunta rifiuta nome vuoto e duplicati esatti;la sostituzione consente un nome vuoto e non modifica la lista in caso di collisione.",
+    "Modi,ciclo,filtraggio,ordinamento e spostamento sono verificati su liste controllate. Nomi GAIN/gain sono distinti per la collezione.",
+    "Una proprietà con valore stringa vuota è presente ma produce mancata corrispondenza con controllo diretto;lo zero stringa è accettato,lo zero numerico è una prova fuori contratto.",
+    "Quattordici casi software e15controlli superati;analisi riprodotta identica dall’archivio. Nessuna immagine elaborata."
+  ],
+  "limitations": [
+    "Classi Keyword/Keywords e CalibrationMatcher installate invariate;metodo FrameGroup estratto esattamente dalle righe1249..1282.",
+    "Metodo applicato a riceventi con mappe controllate;non sono costruiti FrameGroup reali.",
+    "Simboli e gestore dei gruppi controllati;GUI,importazione dei keyword e immagini non verificati.",
+    "Zero numerico fuori dal contratto documentato String:String;lo zero stringa è verificato separatamente.",
+    "Dieci nomi ammessi dalla classe non dimostrano limiti o configurazioni della GUI né efficacia scientifica."
+  ],
+  "verification": "Verifica-BPP-Keywords-real-method-v1.json",
+  "evidenceArchive": "Prove-BPP-Keywords-real-method-v1.zip"
+}

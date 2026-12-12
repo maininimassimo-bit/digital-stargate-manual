@@ -1,0 +1,7 @@
+# BKL-051 F06 · Geometria della covarianza fra marzo e settembre
+
+Il controllo rilegge 56 flat originali, organizzati per filtro in cinque coppie disgiunte del 22 marzo e due del 16 settembre. Mantiene i differenti tempi di esposizione di ciascuna sessione. Confronta le mappe di covarianza in griglie 4×4 e 8×8 sulle stesse coordinate del sensore, prima e dopo la rimozione delle componenti additive di riga e colonna della mappa. Conserva i confronti fra coppie e con tutti gli spostamenti ciclici diversi da zero. Gli spostamenti sono controlli descrittivi.
+
+Nelle mappe 8×8 ripulite, la correlazione posizionale al primo ritardo orizzontale va da −0,015 a +0,180 secondo il filtro. Emerge una corrispondenza locale a ritardo orizzontale due nel blu, con correlazione +0,264 e uno spostamento ciclico su 63 almeno altrettanto alto. Le due coppie di settembre per lo stesso filtro hanno però correlazione grezza −0,254 a quel ritardo. Nel verde, il primo ritardo verticale mostra +0,752 sulla griglia grossolana dopo la rimozione dei termini d'asse e −0,143 sulla griglia fine.
+
+La configurazione osservata dipende dalla scala, dal filtro e dalla coppia. Le letture archiviate non supportano una mappa correttiva fissa trasferibile fra sessioni. I dark abbinati non sono disponibili per entrambi i periodi e non sono sottratti qui. L'identità seriale della camera e la separazione da un effetto di illuminazione richiedono ancora evidenza fisica. Le repliche coincidono byte per byte.

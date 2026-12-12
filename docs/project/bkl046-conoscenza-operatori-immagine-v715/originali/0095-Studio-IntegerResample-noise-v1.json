@@ -1,0 +1,706 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_PAIRED_NOISE_BINNING_AND_REPLICATION",
+  "verification": {
+    "file": "Verifica-IntegerResample-noise-v1.json",
+    "sha256": "0856628153feef3e88d02b9938e57f29963eef14387930aab9ebdd7b6c07de5b"
+  },
+  "findings": [
+    "48 native calls reuse16 independent DEV sensor fields from prior morphology study: factor2 Average/Median/Upsample. No new random draws; same exact parent pixels verified.176 integrity/parent/operator/area-aperture checks pass.",
+    "Average2-square preserves matched central aperture sum after factor4 area weighting to within8e-13 synthetic electrons. Median differs: paired mean aperture changes-352.8 and-133.2 electrons for two widths; these sparse DEV means are not calibrated bias estimates.",
+    "Average background population-variance ratios average0.2310/0.2379, versus0.2770/0.2832 median. The independent equal-variance linear expectation is0.25, not a guaranteed empirical sample ratio or a general correlated-input law.",
+    "Upsample2 exactly replicates pixels; background population variance ratio1 and matched aperture sum recovered by dividing sum by4. Pixel count increases without independent data.",
+    "For four replicas of one random input pixel, correlation1 gives block-sum variance16v, versus4v if incorrectly treated independent. This factor4 covariance consequence follows from exact replication, not an empirical calibration study."
+  ],
+  "metrics": [
+    {
+      "case": "s0p7_r0_average",
+      "sigma": 0.7,
+      "replicate": 0,
+      "mode": "average",
+      "inputBackgroundMeanElectrons": 100.04781494992464,
+      "outputBackgroundMeanElectrons": 100.04781494992466,
+      "backgroundVarianceRatio": 0.2250973411068937,
+      "inputApertureElectrons": 996.7324678186986,
+      "areaWeightedOutputApertureElectrons": 996.7324678186983,
+      "pairedApertureDifferenceElectrons": -3.410605131648481e-13
+    },
+    {
+      "case": "s0p7_r0_median",
+      "sigma": 0.7,
+      "replicate": 0,
+      "mode": "median",
+      "inputBackgroundMeanElectrons": 100.04781494992464,
+      "outputBackgroundMeanElectrons": 99.91973033561257,
+      "backgroundVarianceRatio": 0.27372868822210167,
+      "inputApertureElectrons": 996.7324678186986,
+      "areaWeightedOutputApertureElectrons": 548.4309256763271,
+      "pairedApertureDifferenceElectrons": -448.30154214237155
+    },
+    {
+      "case": "s0p7_r0_upsample",
+      "sigma": 0.7,
+      "replicate": 0,
+      "mode": "upsample",
+      "inputBackgroundMeanElectrons": 100.04781494992464,
+      "outputBackgroundMeanElectrons": 100.04781494992463,
+      "backgroundVarianceRatio": 1.0,
+      "inputApertureElectrons": 996.7324678186986,
+      "areaWeightedOutputApertureElectrons": 996.7324678186985,
+      "pairedApertureDifferenceElectrons": -1.1368683772161603e-13
+    },
+    {
+      "case": "s0p7_r1_average",
+      "sigma": 0.7,
+      "replicate": 1,
+      "mode": "average",
+      "inputBackgroundMeanElectrons": 99.91096653409149,
+      "outputBackgroundMeanElectrons": 99.91096653409149,
+      "backgroundVarianceRatio": 0.24093165761759022,
+      "inputApertureElectrons": 1213.4700445759913,
+      "areaWeightedOutputApertureElectrons": 1213.4700445759918,
+      "pairedApertureDifferenceElectrons": 4.547473508864641e-13
+    },
+    {
+      "case": "s0p7_r1_median",
+      "sigma": 0.7,
+      "replicate": 1,
+      "mode": "median",
+      "inputBackgroundMeanElectrons": 99.91096653409149,
+      "outputBackgroundMeanElectrons": 99.49269672327407,
+      "backgroundVarianceRatio": 0.2732842374263979,
+      "inputApertureElectrons": 1213.4700445759913,
+      "areaWeightedOutputApertureElectrons": 1010.3316425145979,
+      "pairedApertureDifferenceElectrons": -203.13840206139344
+    },
+    {
+      "case": "s0p7_r1_upsample",
+      "sigma": 0.7,
+      "replicate": 1,
+      "mode": "upsample",
+      "inputBackgroundMeanElectrons": 99.91096653409149,
+      "outputBackgroundMeanElectrons": 99.9109665340915,
+      "backgroundVarianceRatio": 1.0,
+      "inputApertureElectrons": 1213.4700445759913,
+      "areaWeightedOutputApertureElectrons": 1213.4700445759916,
+      "pairedApertureDifferenceElectrons": 2.2737367544323206e-13
+    },
+    {
+      "case": "s0p7_r2_average",
+      "sigma": 0.7,
+      "replicate": 2,
+      "mode": "average",
+      "inputBackgroundMeanElectrons": 100.32290108505065,
+      "outputBackgroundMeanElectrons": 100.32290108505063,
+      "backgroundVarianceRatio": 0.22541215890295194,
+      "inputApertureElectrons": 657.8282871893596,
+      "areaWeightedOutputApertureElectrons": 657.8282871893593,
+      "pairedApertureDifferenceElectrons": -2.2737367544323206e-13
+    },
+    {
+      "case": "s0p7_r2_median",
+      "sigma": 0.7,
+      "replicate": 2,
+      "mode": "median",
+      "inputBackgroundMeanElectrons": 100.32290108505065,
+      "outputBackgroundMeanElectrons": 100.31127810283083,
+      "backgroundVarianceRatio": 0.29497473501692734,
+      "inputApertureElectrons": 657.8282871893596,
+      "areaWeightedOutputApertureElectrons": -82.95398728579266,
+      "pairedApertureDifferenceElectrons": -740.7822744751522
+    },
+    {
+      "case": "s0p7_r2_upsample",
+      "sigma": 0.7,
+      "replicate": 2,
+      "mode": "upsample",
+      "inputBackgroundMeanElectrons": 100.32290108505065,
+      "outputBackgroundMeanElectrons": 100.32290108505065,
+      "backgroundVarianceRatio": 0.9999999999999999,
+      "inputApertureElectrons": 657.8282871893596,
+      "areaWeightedOutputApertureElectrons": 657.8282871893596,
+      "pairedApertureDifferenceElectrons": 0.0
+    },
+    {
+      "case": "s0p7_r3_average",
+      "sigma": 0.7,
+      "replicate": 3,
+      "mode": "average",
+      "inputBackgroundMeanElectrons": 100.44599012457452,
+      "outputBackgroundMeanElectrons": 100.44599012457452,
+      "backgroundVarianceRatio": 0.2609180148552046,
+      "inputApertureElectrons": 1552.110214371285,
+      "areaWeightedOutputApertureElectrons": 1552.1102143712853,
+      "pairedApertureDifferenceElectrons": 2.2737367544323206e-13
+    },
+    {
+      "case": "s0p7_r3_median",
+      "sigma": 0.7,
+      "replicate": 3,
+      "mode": "median",
+      "inputBackgroundMeanElectrons": 100.44599012457452,
+      "outputBackgroundMeanElectrons": 100.38150147060404,
+      "backgroundVarianceRatio": 0.288545991905613,
+      "inputApertureElectrons": 1552.110214371285,
+      "areaWeightedOutputApertureElectrons": 1297.1913034442389,
+      "pairedApertureDifferenceElectrons": -254.91891092704623
+    },
+    {
+      "case": "s0p7_r3_upsample",
+      "sigma": 0.7,
+      "replicate": 3,
+      "mode": "upsample",
+      "inputBackgroundMeanElectrons": 100.44599012457452,
+      "outputBackgroundMeanElectrons": 100.44599012457452,
+      "backgroundVarianceRatio": 1.0000000000000002,
+      "inputApertureElectrons": 1552.110214371285,
+      "areaWeightedOutputApertureElectrons": 1552.110214371285,
+      "pairedApertureDifferenceElectrons": 0.0
+    },
+    {
+      "case": "s0p7_r4_average",
+      "sigma": 0.7,
+      "replicate": 4,
+      "mode": "average",
+      "inputBackgroundMeanElectrons": 98.94808076306896,
+      "outputBackgroundMeanElectrons": 98.94808076306896,
+      "backgroundVarianceRatio": 0.22164045006247776,
+      "inputApertureElectrons": 806.9547907934442,
+      "areaWeightedOutputApertureElectrons": 806.954790793444,
+      "pairedApertureDifferenceElectrons": -2.2737367544323206e-13
+    },
+    {
+      "case": "s0p7_r4_median",
+      "sigma": 0.7,
+      "replicate": 4,
+      "mode": "median",
+      "inputBackgroundMeanElectrons": 98.94808076306896,
+      "outputBackgroundMeanElectrons": 98.79459266148577,
+      "backgroundVarianceRatio": 0.29429617178159445,
+      "inputApertureElectrons": 806.9547907934442,
+      "areaWeightedOutputApertureElectrons": 186.31335396944218,
+      "pairedApertureDifferenceElectrons": -620.6414368240021
+    },
+    {
+      "case": "s0p7_r4_upsample",
+      "sigma": 0.7,
+      "replicate": 4,
+      "mode": "upsample",
+      "inputBackgroundMeanElectrons": 98.94808076306896,
+      "outputBackgroundMeanElectrons": 98.94808076306896,
+      "backgroundVarianceRatio": 0.9999999999999999,
+      "inputApertureElectrons": 806.9547907934442,
+      "areaWeightedOutputApertureElectrons": 806.9547907934442,
+      "pairedApertureDifferenceElectrons": 0.0
+    },
+    {
+      "case": "s0p7_r5_average",
+      "sigma": 0.7,
+      "replicate": 5,
+      "mode": "average",
+      "inputBackgroundMeanElectrons": 100.35789172751335,
+      "outputBackgroundMeanElectrons": 100.35789172751336,
+      "backgroundVarianceRatio": 0.21089756410050803,
+      "inputApertureElectrons": 900.2581765195712,
+      "areaWeightedOutputApertureElectrons": 900.2581765195715,
+      "pairedApertureDifferenceElectrons": 3.410605131648481e-13
+    },
+    {
+      "case": "s0p7_r5_median",
+      "sigma": 0.7,
+      "replicate": 5,
+      "mode": "median",
+      "inputBackgroundMeanElectrons": 100.35789172751335,
+      "outputBackgroundMeanElectrons": 100.29351438900105,
+      "backgroundVarianceRatio": 0.2542085941907946,
+      "inputApertureElectrons": 900.2581765195712,
+      "areaWeightedOutputApertureElectrons": 407.43876812336805,
+      "pairedApertureDifferenceElectrons": -492.81940839620313
+    },
+    {
+      "case": "s0p7_r5_upsample",
+      "sigma": 0.7,
+      "replicate": 5,
+      "mode": "upsample",
+      "inputBackgroundMeanElectrons": 100.35789172751335,
+      "outputBackgroundMeanElectrons": 100.35789172751335,
+      "backgroundVarianceRatio": 1.0,
+      "inputApertureElectrons": 900.2581765195712,
+      "areaWeightedOutputApertureElectrons": 900.2581765195714,
+      "pairedApertureDifferenceElectrons": 2.2737367544323206e-13
+    },
+    {
+      "case": "s0p7_r6_average",
+      "sigma": 0.7,
+      "replicate": 6,
+      "mode": "average",
+      "inputBackgroundMeanElectrons": 99.92705442678488,
+      "outputBackgroundMeanElectrons": 99.92705442678486,
+      "backgroundVarianceRatio": 0.20661328391437545,
+      "inputApertureElectrons": 1131.7931919090786,
+      "areaWeightedOutputApertureElectrons": 1131.793191909078,
+      "pairedApertureDifferenceElectrons": -6.821210263296962e-13
+    },
+    {
+      "case": "s0p7_r6_median",
+      "sigma": 0.7,
+      "replicate": 6,
+      "mode": "median",
+      "inputBackgroundMeanElectrons": 99.92705442678488,
+      "outputBackgroundMeanElectrons": 99.89130111150986,
+      "backgroundVarianceRatio": 0.24429521140512572,
+      "inputApertureElectrons": 1131.7931919090786,
+      "areaWeightedOutputApertureElectrons": 1122.5573614270638,
+      "pairedApertureDifferenceElectrons": -9.235830482014762
+    },
+    {
+      "case": "s0p7_r6_upsample",
+      "sigma": 0.7,
+      "replicate": 6,
+      "mode": "upsample",
+      "inputBackgroundMeanElectrons": 99.92705442678488,
+      "outputBackgroundMeanElectrons": 99.92705442678486,
+      "backgroundVarianceRatio": 0.9999999999999998,
+      "inputApertureElectrons": 1131.7931919090786,
+      "areaWeightedOutputApertureElectrons": 1131.7931919090786,
+      "pairedApertureDifferenceElectrons": 0.0
+    },
+    {
+      "case": "s0p7_r7_average",
+      "sigma": 0.7,
+      "replicate": 7,
+      "mode": "average",
+      "inputBackgroundMeanElectrons": 100.01650339728386,
+      "outputBackgroundMeanElectrons": 100.01650339728386,
+      "backgroundVarianceRatio": 0.256724986104683,
+      "inputApertureElectrons": 714.0376265085264,
+      "areaWeightedOutputApertureElectrons": 714.0376265085263,
+      "pairedApertureDifferenceElectrons": -1.1368683772161603e-13
+    },
+    {
+      "case": "s0p7_r7_median",
+      "sigma": 0.7,
+      "replicate": 7,
+      "mode": "median",
+      "inputBackgroundMeanElectrons": 100.01650339728386,
+      "outputBackgroundMeanElectrons": 100.08937002443122,
+      "backgroundVarianceRatio": 0.2927717722407398,
+      "inputApertureElectrons": 714.0376265085264,
+      "areaWeightedOutputApertureElectrons": 661.5020994966521,
+      "pairedApertureDifferenceElectrons": -52.53552701187425
+    },
+    {
+      "case": "s0p7_r7_upsample",
+      "sigma": 0.7,
+      "replicate": 7,
+      "mode": "upsample",
+      "inputBackgroundMeanElectrons": 100.01650339728386,
+      "outputBackgroundMeanElectrons": 100.01650339728386,
+      "backgroundVarianceRatio": 1.0,
+      "inputApertureElectrons": 714.0376265085264,
+      "areaWeightedOutputApertureElectrons": 714.0376265085263,
+      "pairedApertureDifferenceElectrons": -1.1368683772161603e-13
+    },
+    {
+      "case": "s1p8_r0_average",
+      "sigma": 1.8,
+      "replicate": 0,
+      "mode": "average",
+      "inputBackgroundMeanElectrons": 99.74748963457233,
+      "outputBackgroundMeanElectrons": 99.74748963457233,
+      "backgroundVarianceRatio": 0.2303817840827524,
+      "inputApertureElectrons": 1331.247282589662,
+      "areaWeightedOutputApertureElectrons": 1331.2472825896625,
+      "pairedApertureDifferenceElectrons": 4.547473508864641e-13
+    },
+    {
+      "case": "s1p8_r0_median",
+      "sigma": 1.8,
+      "replicate": 0,
+      "mode": "median",
+      "inputBackgroundMeanElectrons": 99.74748963457233,
+      "outputBackgroundMeanElectrons": 99.64138225835201,
+      "backgroundVarianceRatio": 0.2877543319787449,
+      "inputApertureElectrons": 1331.247282589662,
+      "areaWeightedOutputApertureElectrons": 1189.1600759128105,
+      "pairedApertureDifferenceElectrons": -142.08720667685157
+    },
+    {
+      "case": "s1p8_r0_upsample",
+      "sigma": 1.8,
+      "replicate": 0,
+      "mode": "upsample",
+      "inputBackgroundMeanElectrons": 99.74748963457233,
+      "outputBackgroundMeanElectrons": 99.74748963457233,
+      "backgroundVarianceRatio": 1.0,
+      "inputApertureElectrons": 1331.247282589662,
+      "areaWeightedOutputApertureElectrons": 1331.2472825896623,
+      "pairedApertureDifferenceElectrons": 2.2737367544323206e-13
+    },
+    {
+      "case": "s1p8_r1_average",
+      "sigma": 1.8,
+      "replicate": 1,
+      "mode": "average",
+      "inputBackgroundMeanElectrons": 100.08342593243933,
+      "outputBackgroundMeanElectrons": 100.08342593243933,
+      "backgroundVarianceRatio": 0.246970026664549,
+      "inputApertureElectrons": 954.43894034154,
+      "areaWeightedOutputApertureElectrons": 954.4389403415396,
+      "pairedApertureDifferenceElectrons": -4.547473508864641e-13
+    },
+    {
+      "case": "s1p8_r1_median",
+      "sigma": 1.8,
+      "replicate": 1,
+      "mode": "median",
+      "inputBackgroundMeanElectrons": 100.08342593243933,
+      "outputBackgroundMeanElectrons": 100.02506191712112,
+      "backgroundVarianceRatio": 0.2491537734925651,
+      "inputApertureElectrons": 954.43894034154,
+      "areaWeightedOutputApertureElectrons": 782.4759371847864,
+      "pairedApertureDifferenceElectrons": -171.96300315675364
+    },
+    {
+      "case": "s1p8_r1_upsample",
+      "sigma": 1.8,
+      "replicate": 1,
+      "mode": "upsample",
+      "inputBackgroundMeanElectrons": 100.08342593243933,
+      "outputBackgroundMeanElectrons": 100.08342593243933,
+      "backgroundVarianceRatio": 1.0,
+      "inputApertureElectrons": 954.43894034154,
+      "areaWeightedOutputApertureElectrons": 954.43894034154,
+      "pairedApertureDifferenceElectrons": 0.0
+    },
+    {
+      "case": "s1p8_r2_average",
+      "sigma": 1.8,
+      "replicate": 2,
+      "mode": "average",
+      "inputBackgroundMeanElectrons": 99.13215257681107,
+      "outputBackgroundMeanElectrons": 99.13215257681108,
+      "backgroundVarianceRatio": 0.23646200636107556,
+      "inputApertureElectrons": 1201.7479350662823,
+      "areaWeightedOutputApertureElectrons": 1201.747935066283,
+      "pairedApertureDifferenceElectrons": 6.821210263296962e-13
+    },
+    {
+      "case": "s1p8_r2_median",
+      "sigma": 1.8,
+      "replicate": 2,
+      "mode": "median",
+      "inputBackgroundMeanElectrons": 99.13215257681107,
+      "outputBackgroundMeanElectrons": 99.1485259255172,
+      "backgroundVarianceRatio": 0.2513990405193528,
+      "inputApertureElectrons": 1201.7479350662823,
+      "areaWeightedOutputApertureElectrons": 855.1727160036442,
+      "pairedApertureDifferenceElectrons": -346.5752190626381
+    },
+    {
+      "case": "s1p8_r2_upsample",
+      "sigma": 1.8,
+      "replicate": 2,
+      "mode": "upsample",
+      "inputBackgroundMeanElectrons": 99.13215257681107,
+      "outputBackgroundMeanElectrons": 99.13215257681108,
+      "backgroundVarianceRatio": 0.9999999999999998,
+      "inputApertureElectrons": 1201.7479350662823,
+      "areaWeightedOutputApertureElectrons": 1201.7479350662825,
+      "pairedApertureDifferenceElectrons": 2.2737367544323206e-13
+    },
+    {
+      "case": "s1p8_r3_average",
+      "sigma": 1.8,
+      "replicate": 3,
+      "mode": "average",
+      "inputBackgroundMeanElectrons": 100.60800677691806,
+      "outputBackgroundMeanElectrons": 100.60800677691806,
+      "backgroundVarianceRatio": 0.23152213737900193,
+      "inputApertureElectrons": 1554.0287104480046,
+      "areaWeightedOutputApertureElectrons": 1554.0287104480049,
+      "pairedApertureDifferenceElectrons": 2.2737367544323206e-13
+    },
+    {
+      "case": "s1p8_r3_median",
+      "sigma": 1.8,
+      "replicate": 3,
+      "mode": "median",
+      "inputBackgroundMeanElectrons": 100.60800677691806,
+      "outputBackgroundMeanElectrons": 100.42685504992788,
+      "backgroundVarianceRatio": 0.2938972591226167,
+      "inputApertureElectrons": 1554.0287104480046,
+      "areaWeightedOutputApertureElectrons": 1525.6992761778329,
+      "pairedApertureDifferenceElectrons": -28.32943427017176
+    },
+    {
+      "case": "s1p8_r3_upsample",
+      "sigma": 1.8,
+      "replicate": 3,
+      "mode": "upsample",
+      "inputBackgroundMeanElectrons": 100.60800677691806,
+      "outputBackgroundMeanElectrons": 100.60800677691805,
+      "backgroundVarianceRatio": 1.0000000000000002,
+      "inputApertureElectrons": 1554.0287104480046,
+      "areaWeightedOutputApertureElectrons": 1554.0287104480046,
+      "pairedApertureDifferenceElectrons": 0.0
+    },
+    {
+      "case": "s1p8_r4_average",
+      "sigma": 1.8,
+      "replicate": 4,
+      "mode": "average",
+      "inputBackgroundMeanElectrons": 100.14783176768499,
+      "outputBackgroundMeanElectrons": 100.14783176768498,
+      "backgroundVarianceRatio": 0.2142626507144658,
+      "inputApertureElectrons": 872.222853815526,
+      "areaWeightedOutputApertureElectrons": 872.2228538155252,
+      "pairedApertureDifferenceElectrons": -7.958078640513122e-13
+    },
+    {
+      "case": "s1p8_r4_median",
+      "sigma": 1.8,
+      "replicate": 4,
+      "mode": "median",
+      "inputBackgroundMeanElectrons": 100.14783176768499,
+      "outputBackgroundMeanElectrons": 99.98686775095936,
+      "backgroundVarianceRatio": 0.25512413187580446,
+      "inputApertureElectrons": 872.222853815526,
+      "areaWeightedOutputApertureElectrons": 717.1587914745538,
+      "pairedApertureDifferenceElectrons": -155.0640623409722
+    },
+    {
+      "case": "s1p8_r4_upsample",
+      "sigma": 1.8,
+      "replicate": 4,
+      "mode": "upsample",
+      "inputBackgroundMeanElectrons": 100.14783176768499,
+      "outputBackgroundMeanElectrons": 100.14783176768499,
+      "backgroundVarianceRatio": 1.0,
+      "inputApertureElectrons": 872.222853815526,
+      "areaWeightedOutputApertureElectrons": 872.2228538155259,
+      "pairedApertureDifferenceElectrons": -1.1368683772161603e-13
+    },
+    {
+      "case": "s1p8_r5_average",
+      "sigma": 1.8,
+      "replicate": 5,
+      "mode": "average",
+      "inputBackgroundMeanElectrons": 99.32315826939002,
+      "outputBackgroundMeanElectrons": 99.32315826939002,
+      "backgroundVarianceRatio": 0.26419639879290924,
+      "inputApertureElectrons": 1450.6132182612066,
+      "areaWeightedOutputApertureElectrons": 1450.6132182612064,
+      "pairedApertureDifferenceElectrons": -2.2737367544323206e-13
+    },
+    {
+      "case": "s1p8_r5_median",
+      "sigma": 1.8,
+      "replicate": 5,
+      "mode": "median",
+      "inputBackgroundMeanElectrons": 99.32315826939002,
+      "outputBackgroundMeanElectrons": 99.3582042254482,
+      "backgroundVarianceRatio": 0.34376705466678065,
+      "inputApertureElectrons": 1450.6132182612066,
+      "areaWeightedOutputApertureElectrons": 1475.9241828462318,
+      "pairedApertureDifferenceElectrons": 25.310964585025204
+    },
+    {
+      "case": "s1p8_r5_upsample",
+      "sigma": 1.8,
+      "replicate": 5,
+      "mode": "upsample",
+      "inputBackgroundMeanElectrons": 99.32315826939002,
+      "outputBackgroundMeanElectrons": 99.32315826939,
+      "backgroundVarianceRatio": 1.0,
+      "inputApertureElectrons": 1450.6132182612066,
+      "areaWeightedOutputApertureElectrons": 1450.6132182612064,
+      "pairedApertureDifferenceElectrons": -2.2737367544323206e-13
+    },
+    {
+      "case": "s1p8_r6_average",
+      "sigma": 1.8,
+      "replicate": 6,
+      "mode": "average",
+      "inputBackgroundMeanElectrons": 99.44986177690474,
+      "outputBackgroundMeanElectrons": 99.44986177690474,
+      "backgroundVarianceRatio": 0.2538563645398922,
+      "inputApertureElectrons": 995.4241966780367,
+      "areaWeightedOutputApertureElectrons": 995.4241966780371,
+      "pairedApertureDifferenceElectrons": 4.547473508864641e-13
+    },
+    {
+      "case": "s1p8_r6_median",
+      "sigma": 1.8,
+      "replicate": 6,
+      "mode": "median",
+      "inputBackgroundMeanElectrons": 99.44986177690474,
+      "outputBackgroundMeanElectrons": 99.00339872213559,
+      "backgroundVarianceRatio": 0.29846444368576924,
+      "inputApertureElectrons": 995.4241966780367,
+      "areaWeightedOutputApertureElectrons": 896.2934366218867,
+      "pairedApertureDifferenceElectrons": -99.13076005614994
+    },
+    {
+      "case": "s1p8_r6_upsample",
+      "sigma": 1.8,
+      "replicate": 6,
+      "mode": "upsample",
+      "inputBackgroundMeanElectrons": 99.44986177690474,
+      "outputBackgroundMeanElectrons": 99.44986177690474,
+      "backgroundVarianceRatio": 1.0,
+      "inputApertureElectrons": 995.4241966780367,
+      "areaWeightedOutputApertureElectrons": 995.4241966780364,
+      "pairedApertureDifferenceElectrons": -2.2737367544323206e-13
+    },
+    {
+      "case": "s1p8_r7_average",
+      "sigma": 1.8,
+      "replicate": 7,
+      "mode": "average",
+      "inputBackgroundMeanElectrons": 99.39247689037373,
+      "outputBackgroundMeanElectrons": 99.39247689037373,
+      "backgroundVarianceRatio": 0.22520831583282616,
+      "inputApertureElectrons": 1405.087609172503,
+      "areaWeightedOutputApertureElectrons": 1405.0876091725024,
+      "pairedApertureDifferenceElectrons": -6.821210263296962e-13
+    },
+    {
+      "case": "s1p8_r7_median",
+      "sigma": 1.8,
+      "replicate": 7,
+      "mode": "median",
+      "inputBackgroundMeanElectrons": 99.39247689037373,
+      "outputBackgroundMeanElectrons": 99.05397580465569,
+      "backgroundVarianceRatio": 0.28611696966668665,
+      "inputApertureElectrons": 1405.087609172503,
+      "areaWeightedOutputApertureElectrons": 1257.1043767688,
+      "pairedApertureDifferenceElectrons": -147.98323240370314
+    },
+    {
+      "case": "s1p8_r7_upsample",
+      "sigma": 1.8,
+      "replicate": 7,
+      "mode": "upsample",
+      "inputBackgroundMeanElectrons": 99.39247689037373,
+      "outputBackgroundMeanElectrons": 99.39247689037373,
+      "backgroundVarianceRatio": 1.0,
+      "inputApertureElectrons": 1405.087609172503,
+      "areaWeightedOutputApertureElectrons": 1405.0876091725029,
+      "pairedApertureDifferenceElectrons": -2.2737367544323206e-13
+    }
+  ],
+  "summaries": [
+    {
+      "sigma": 0.7,
+      "mode": "average",
+      "independentFields": 8,
+      "backgroundVarianceRatio": {
+        "mean": 0.23102943208308557,
+        "min": 0.20661328391437545,
+        "max": 0.2609180148552046
+      },
+      "pairedApertureDifferenceElectrons": {
+        "mean": -7.105427357601002e-14,
+        "min": -6.821210263296962e-13,
+        "max": 4.547473508864641e-13
+      }
+    },
+    {
+      "sigma": 0.7,
+      "mode": "median",
+      "independentFields": 8,
+      "backgroundVarianceRatio": {
+        "mean": 0.27701317527366176,
+        "min": 0.24429521140512572,
+        "max": 0.29497473501692734
+      },
+      "pairedApertureDifferenceElectrons": {
+        "mean": -352.7966665400072,
+        "min": -740.7822744751522,
+        "max": -9.235830482014762
+      }
+    },
+    {
+      "sigma": 0.7,
+      "mode": "upsample",
+      "independentFields": 8,
+      "backgroundVarianceRatio": {
+        "mean": 1.0,
+        "min": 0.9999999999999998,
+        "max": 1.0000000000000002
+      },
+      "pairedApertureDifferenceElectrons": {
+        "mean": 2.842170943040401e-14,
+        "min": -1.1368683772161603e-13,
+        "max": 2.2737367544323206e-13
+      }
+    },
+    {
+      "sigma": 1.8,
+      "mode": "average",
+      "independentFields": 8,
+      "backgroundVarianceRatio": {
+        "mean": 0.23785746054593404,
+        "min": 0.2142626507144658,
+        "max": 0.26419639879290924
+      },
+      "pairedApertureDifferenceElectrons": {
+        "mean": -4.263256414560601e-14,
+        "min": -7.958078640513122e-13,
+        "max": 6.821210263296962e-13
+      }
+    },
+    {
+      "sigma": 1.8,
+      "mode": "median",
+      "independentFields": 8,
+      "backgroundVarianceRatio": {
+        "mean": 0.28320962562604,
+        "min": 0.2491537734925651,
+        "max": 0.34376705466678065
+      },
+      "pairedApertureDifferenceElectrons": {
+        "mean": -133.2277441727769,
+        "min": -346.5752190626381,
+        "max": 25.310964585025204
+      }
+    },
+    {
+      "sigma": 1.8,
+      "mode": "upsample",
+      "independentFields": 8,
+      "backgroundVarianceRatio": {
+        "mean": 1.0,
+        "min": 0.9999999999999998,
+        "max": 1.0000000000000002
+      },
+      "pairedApertureDifferenceElectrons": {
+        "mean": -4.263256414560601e-14,
+        "min": -2.2737367544323206e-13,
+        "max": 2.2737367544323206e-13
+      }
+    }
+  ],
+  "theory": {
+    "average2IndependentEqualVarianceRatio": 0.25,
+    "replication2SamePixelCovarianceCorrelation": 1,
+    "replication2BlockSumVarianceToDiagonalApproximation": 4,
+    "scope": "Linear-operator consequence for known independent sensor samples, not empirical covariance calibration for arbitrary images or median binning."
+  },
+  "sampling": {
+    "newIndependentFields": 0,
+    "reusedIndependentFields": 16,
+    "totalDevelopmentSensorFields": 37408,
+    "nativeCalls": 48,
+    "role": "DEV"
+  },
+  "limitations": [
+    "Eight realizations per width, one background/read-noise regime and phase. No calibrated confidence or superiority claim.",
+    "Gamma disabled, mono Float64,factor2; no correlated input study or independent VERIFY sample.",
+    "Known synthetic normalization/background and block-aligned aperture. No general observational flux calibration, metadata/WCS or resolution claim."
+  ],
+  "archive": "Prove-IntegerResample-noise-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

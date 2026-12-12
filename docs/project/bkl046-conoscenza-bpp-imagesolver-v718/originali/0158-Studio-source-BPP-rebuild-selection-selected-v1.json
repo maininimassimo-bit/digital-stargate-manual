@@ -1,0 +1,65 @@
+{
+  "date": "2026-10-13",
+  "status": "SELECTED_SOURCE_READ_NATIVE_REBUILD_AND_AUTOMATIC_SELECTION_PENDING",
+  "sourceSections": {
+    "BPP-StackEngine.js": [
+      [
+        997,
+        1227
+      ]
+    ],
+    "BPP-Operations.js": [
+      [
+        24,
+        115
+      ],
+      [
+        1291,
+        1518
+      ]
+    ],
+    "BPP-Global.js": [
+      [
+        140,
+        144
+      ],
+      [
+        268,
+        275
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-Global.js",
+      "sha256": "0872b4108032866d2bee5d64aa148c47845b7cc92956ff6c68a1df0ff86848f6"
+    },
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-OperationQueue.js",
+      "sha256": "8e4c9ef98a24b6362a50d280da7c8070d5c71c0e19b6be08ac1c7db090d1fbd6"
+    },
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-Operations.js",
+      "sha256": "04d4dda932b4c1511feae8b9c85d8e90b1a8c8f341fdae57cc733eecd1f3ebb4"
+    },
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-StackEngine.js",
+      "sha256": "e7e9bb5b25dcf2f8c53546f973cf3f74c9cf2d9225f4cd85502f76b9362caadb"
+    }
+  ],
+  "fullPreviouslyReadSource": [
+    "BPP-OperationQueue.js"
+  ],
+  "findings": [
+    "Original POST reconstruction handles overscan geometry,CFA parents,associated RGB channels and recombination groups.",
+    "Original removePurgedElements removes groups and FileItems through manager methods;selected exact method replaces previous controlled cleanup.",
+    "updateFastIntegrationData assigns bitwise result (previousValue || true) & groupEnabled for shared items;order dependence is an open native hypothesis.",
+    "Actual automatic FrameSelection operation applies group filters and explicitly marks descriptor-rejected frames as failed;no config/no enabled filters returns DONE with warning before marking.",
+    "Interactive frame selection depends on GUI and is not covered by proposed automatic fixtures."
+  ],
+  "limitations": [
+    "Only recorded StackEngine/Operations/Global sections read;full snapshots do not imply complete reading.",
+    "Logical grouping and descriptor filters are not image quality or physical efficacy proofs."
+  ],
+  "activatedInPortal": false
+}

@@ -1,0 +1,105 @@
+{
+  "date": "2026-10-13",
+  "activatedInPortal": false,
+  "status": "FULL_SHORT_ENTRY_SOURCE_REVIEW_AND_BINARY_INVENTORY_QUALIFICATION_NOT_NATIVE_VALIDATION",
+  "sources": [
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/FBPP.js",
+      "sha256": "2334e377b42a89397237e08ccfac1806381abd1a05391c9afd3de9eef0929347",
+      "lineCount": 45,
+      "reviewScope": "FULL_FILE_TEXT_READ_ONLY_NOT_INCLUDED_DEPENDENCIES",
+      "includes": [
+        "\"BPP-Main.js\""
+      ]
+    },
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/WBPP.js",
+      "sha256": "4773a772a9de341fdbb0b17edb1c53b6e86a6d5bea2a39fa72a34f238e753641",
+      "lineCount": 45,
+      "reviewScope": "FULL_FILE_TEXT_READ_ONLY_NOT_INCLUDED_DEPENDENCIES",
+      "includes": [
+        "\"BPP-Main.js\""
+      ]
+    },
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-Engine.js",
+      "sha256": "e78eb9d765f171b05eef25c4264ded70e2ac4db7d8c94516353c1264fe346e77",
+      "lineCount": 67,
+      "reviewScope": "FULL_FILE_TEXT_READ_ONLY_NOT_INCLUDED_DEPENDENCIES",
+      "includes": [
+        "\"BPP-ExecutionCache.js\"",
+        "\"BPP-ConsoleLogger.js\"",
+        "\"BPP-ProcessLogger.js\"",
+        "\"BPP-OperationQueue.js\"",
+        "\"BPP-Overscan.js\"",
+        "\"BPP-ExecutionMonitorDialog.js\"",
+        "\"BPP-BPPOperationQueue.js\"",
+        "\"BPP-PresetsDialog.js\"",
+        "\"BPP-ProcessLogDialog.js\"",
+        "\"BPP-LNReferenceSelector.js\"",
+        "\"BPP-Keywords.js\"",
+        "\"BPP-FileItem.js\"",
+        "\"BPP-ActiveFrame.js\"",
+        "\"BPP-FrameGroup.js\"",
+        "\"BPP-FrameGroupsManager.js\"",
+        "\"BPP-FrameSelectionParameters.js\"",
+        "\"BPP-FrameSelection.js\"",
+        "\"BPP-PersistedPayload.js\"",
+        "\"BPP-SettingsManager.js\"",
+        "\"BPP-ParametersManager.js\"",
+        "\"BPP-CalibrationMatcher.js\"",
+        "\"BPP-SubframeAnalyzer.js\"",
+        "\"BPP-Processing.js\"",
+        "\"BPP-Solver.js\"",
+        "\"BPP-Pipeline.js\"",
+        "\"BPP-Diagnostic.js\"",
+        "\"BPP-StackEngine.js\"",
+        "\"BPP-Operations.js\""
+      ]
+    },
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/examples/pipeline-builder-example.js",
+      "sha256": "246c628bc5f8918224193d1783e339c3693dbabfdd022185e7a930b5a9cdfa1b",
+      "lineCount": 67,
+      "reviewScope": "FULL_FILE_TEXT_READ_ONLY_NOT_INCLUDED_DEPENDENCIES",
+      "includes": []
+    }
+  ],
+  "binaryEntry": {
+    "relativePath": "src/scripts/CosmicPhotons/ImageBlend/lib/._ControlColour.js",
+    "sha256": "1fae1ee41f21da6f9af6a174d3ea45fe50a1e1f9a6d0003ab46e0512a5098f4d",
+    "sizeBytes": 220,
+    "headerHex": "00051607000200004d6163204f532058202020202020202000020000000900000032000000aa00000002000000dc00000000",
+    "headerLabel": "Mac OS X        ",
+    "validUTF8": false,
+    "binaryContainerEntries": [
+      {
+        "id": 9,
+        "offset": 50,
+        "length": 170
+      },
+      {
+        "id": 2,
+        "offset": 220,
+        "length": 0
+      }
+    ],
+    "classification": "BINARY_METADATA_CONTAINER_NOT_REVIEWABLE_AS_JAVASCRIPT_TEXT",
+    "pairedControlColourSourceExists": true,
+    "scope": "Structural binary classification;no native execution or interpretation as workflow code."
+  },
+  "findings": [
+    "WBPP and FBPP entrypoints require enginev8 and minimum1.9.4,include the sameBPP-Main.js,andcallBPPmain withfastModefalse/true andseparateVersion/settings identifiers. Entrypoint reading does not validate the preprocessing engine.",
+    "BPP-Engine.js includes orchestration/data/domain modules,thenconstructsStackEngineandcallsparametersManager.setDefaultParameters. Merely including this file initializes engine state. Dependencies not yet reviewed in this increment.",
+    "Pipeline-builder example firstcallsbuildPipelineForLight(),thenqueuesonecustomoperation withlabel parameter. Its comments specify replacement of light pipeline and no default fallback for an empty builder;actual host implementation requires separate verification.",
+    "A220byte ._ControlColour.js inventory entry is a binary metadata container withMacOSXheaderandtwoin-boundrecords,notUTF8JavaScripttext. Preserve the row historically and exclude it from JavaScript-source coverage claims."
+  ],
+  "limitations": [
+    "No WBPP/FBPP engine or user pipeline executed.",
+    "Main initialization,dependency closure,settings/cache/file side effects and calibration/integration scientific behavior remain unreviewed or unvalidated here.",
+    "Example comments are declarations;no host callback/replacement/fallback behavior proven by this reading.",
+    "Binary structural classification does not imply all other inventoried entries are valid or executable JavaScript."
+  ],
+  "verification": "Verifica-BPP-entry-binary-v1.json",
+  "evidenceArchive": "Prove-BPP-entry-binary-v1.zip"
+}

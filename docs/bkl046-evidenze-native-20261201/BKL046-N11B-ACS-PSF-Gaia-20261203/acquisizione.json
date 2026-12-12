@@ -1,0 +1,8 @@
+{
+  "source": "ESA/Gaia/DPAC, Gaia DR3, ESA Gaia Archive",
+  "queryUrl": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&MAXREC=10000&QUERY=SELECT+source_id%2C+ra%2C+dec%2C+ref_epoch%2C+ra_error%2C+dec_error%2C+pmra%2C+pmdec%2C%0A+++++++phot_g_mean_mag%2C+ruwe%2C+duplicated_source%0AFROM+gaiadr3.gaia_source%0AWHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C74.2%2C-66.405%2C0.009%29%29%0AORDER+BY+source_id",
+  "returnedRows": 155,
+  "byteLength": 21640,
+  "sha256": "b72dd0ec53e6ca2276bd60eab696a01dbc07e89194f91cc39b0e3aae366582ad",
+  "retrievedUtc": "2026-12-03T14:37:36.732040+00:00"
+}

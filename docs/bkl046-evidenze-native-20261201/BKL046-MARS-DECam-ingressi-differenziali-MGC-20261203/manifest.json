@@ -1,0 +1,61 @@
+{
+  "schema": "BKL046_DECAM_MGC_DIFFERENTIAL_INJECTION_INPUTS_V1",
+  "original": {
+    "name": "Orion-DECam-r-pilot-epoca.fits",
+    "sha256": "bc354fee58fc6a7841f01ef3cba34c4452d41678d3262acdf47e856e923548d1",
+    "bytes": 33517440
+  },
+  "sourceReportSha256": "b2afc7e23f2a8b703b809edf792b284db94a0c2269967d4ec490c22a5262001a",
+  "geometry": [
+    2046,
+    4094
+  ],
+  "gradient": {
+    "xCoefficient": 1300,
+    "yCoefficient": -850,
+    "bowlCoefficient": 300
+  },
+  "probes": [
+    {
+      "x": 511,
+      "y": 1024,
+      "sigmaPixels": 4,
+      "amplitude": 500.0
+    },
+    {
+      "x": 1400,
+      "y": 3070,
+      "sigmaPixels": 192,
+      "amplitude": 300.0
+    }
+  ],
+  "variants": {
+    "gradientOnly": {
+      "name": "Orion-DECam-r-gradiente-noto.fits",
+      "sha256": "65c94c5a8f71b30212690ead890711f3a855b4ebf50f17d0881d8ca6bd3bf1d6",
+      "bytes": 33517440,
+      "samples": 8376324,
+      "negativeSamples": 3946154,
+      "wcsGridPoints": 1089,
+      "wcsMaximumOffsetArcsec": 0.0,
+      "maximumFloat32QuantizationError": 0.003992967394879088,
+      "probeCenterQuantizationError": []
+    },
+    "gradientAndSources": {
+      "name": "Orion-DECam-r-gradiente-e-sorgenti-note.fits",
+      "sha256": "4a0aa48062c14600c7b28e4e2d32fb546f303b3779a32b7434b5d8d3f6d4a208",
+      "bytes": 33517440,
+      "samples": 8376324,
+      "negativeSamples": 3850807,
+      "wcsGridPoints": 1089,
+      "wcsMaximumOffsetArcsec": 0.0,
+      "maximumFloat32QuantizationError": 0.003992967394879088,
+      "probeCenterQuantizationError": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "nativeRunAuthorized": false,
+  "nativeModelsObserved": 0
+}

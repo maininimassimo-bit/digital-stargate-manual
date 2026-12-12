@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_NGC1365_EXTERNAL_PHOTOMETRY_PLAN_V1",
+  "targetFits": "44d0da8952a8927930c9e8133bfcf2528b09667c09fd68d1d740db23533d22ea",
+  "donorCalibration": "b2b4012b1805cb4f798e13837ce0b34c6de1f8cd296131b3edd21c42ae675bd0",
+  "donorHeaders": "4947fd444bc9bcb85b83a3eb24b8cd1f3b92bf929f316f1709664773f8368da7",
+  "apertureCode": "841ca22b9089f15b90ff74c48131f96e81363bdd13e990740c327a0dd992dd5f",
+  "aperturePlan": "7a84f28504dfece7e64fcbc84c6aab64904a64d7b62342b10f68241f298b560b",
+  "targetCohort": "Apply the v400 SkyMapper DR4 catalogue cuts and ordered TOP 160 per N4, N12, S4 and S12 common WCS box. Use v325 fixed-0 aperture and require valid paired measurements on the same CCD on all six pointings. Exclude ambiguous duplicate IDs. No residual clipping. Require at least three new identified stars across the four CCDs.",
+  "donors": "Evaluate NGC1291 and NGC253 separately. Within each donor field use the median of the archived offset and header values over its eligible exposures. Fit no quantity to target photometry.",
+  "comparison": "Report raw RMS and unadjusted offset transfer, then exposure-time-normalized header transfer as the primary model. Rate term is MAGZERO minus 2.5 log10(EXPTIME), with MAGZPT agreement within 0.001 mag. Include direct MAGZERO transport as sensitivity. Report g, r and paired g minus r for each target visit. Every band and paired color must improve vs raw on every target visit to claim an improvement for that donor and model in this field.",
+  "limitations": "Three visits repeat stars; report descriptively. NGC1365 holds out field and programme but shares SkyMapper catalogue and instrument. This is not a native PixInsight or production qualification."
+}

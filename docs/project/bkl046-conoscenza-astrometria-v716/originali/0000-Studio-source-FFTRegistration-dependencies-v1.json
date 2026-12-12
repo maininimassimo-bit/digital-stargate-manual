@@ -1,0 +1,75 @@
+{
+  "date": "2026-10-13",
+  "installedBuild": 1706,
+  "activatedInPortal": false,
+  "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+  "evidenceArchive": "Prove-FFTRegistration-detailed-v1.zip",
+  "verification": "Verifica-FFTRegistration-20261013-v1.json",
+  "status": "FOUR_SCRIPT_FILES_AND_PERSISTENCE_DEPENDENCY_FULL_SOURCE_READ_LIMITED_NATIVE_VALIDATION",
+  "sources": [
+    {
+      "relativePath": "src/scripts/FFTRegistration/FFTRegistration.js",
+      "sha256": "ea83da49ffd57250e97b91e39c88a33ceebbaa1105a68e800ee23d2759b68118",
+      "lineCount": 163
+    },
+    {
+      "relativePath": "src/scripts/FFTRegistration/FFTRegistrationConfig.js",
+      "sha256": "35db6c6c2f52b40ae4e377b119097ec3f891df1d1ec96109302fe714e68c2dce",
+      "lineCount": 162
+    },
+    {
+      "relativePath": "src/scripts/FFTRegistration/FFTRegistrationEngine.js",
+      "sha256": "60d0f347205e3cceab6b04addb4ff1ab06cb0a473649e409259d55488ce74d49",
+      "lineCount": 780
+    },
+    {
+      "relativePath": "src/scripts/FFTRegistration/FFTRegistrationDialog.js",
+      "sha256": "440b2ac041c237ecbeb7a02277d52505b4e83ae153c8fe17dcf6abf6399966ca",
+      "lineCount": 695
+    },
+    {
+      "relativePath": "include/pjsr/utility/PersistentObject.js",
+      "sha256": "23fbb88a7b7a700f1ec31e6f0a2e055b5acee02c086642edffb37910a3a60203",
+      "lineCount": 260
+    },
+    {
+      "relativePath": "doc/pjsr/objects/FFTRegistration/FFTRegistration.html",
+      "sha256": "44f622639567ee870eef52355c0241e8255bee51af33fe60a9bf012aa5767304",
+      "lineCount": 652
+    },
+    {
+      "relativePath": "doc/pjsr/objects/FFTRegistrationModel/FFTRegistrationModel.html",
+      "sha256": "a3c303069e7978c41476a5a439476b76866f2749e68ca798ce857eea4ba63e14",
+      "lineCount": 169
+    },
+    {
+      "relativePath": "src/scripts/FFTRegistration/change-log.txt",
+      "sha256": "75f2d4973ec5cb74f31f94b8f758915efeff79066644e76e8f3292a1e3b7cce8",
+      "lineCount": 125
+    }
+  ],
+  "documentaryReview": {
+    "FFTRegistration": "All prose sections and 20 member definitions read; embedded equation SVGs not visually reviewed in this increment.",
+    "FFTRegistrationModel": "Six constant definitions read. Matrix inventory lists zero members for this constants-only object; this does not mean no constants exist.",
+    "changeLog": "Vendor results read as attributed claims only; not reproduced and not imported as local scientific validation."
+  },
+  "findings": [
+    "Engine file ends at line780. No separate JavaScript parallel implementation was found: registration fitting delegates to the native FFTRegistration object.",
+    "FRMatrix parameters uses finite one-pixel differences at reference center, summarized as a similarity. It does not fully represent affine anisotropy or projective field variation.",
+    "Resample reads full nominal channels into Float32Array, allocates fresh zero coverage, and clamps covered interpolated samples to the source channel minimum/maximum. Alpha is omitted.",
+    "File process reads only first image of multi-image files and closes other opened images. Read format hints are empty; input range normalization must be studied separately.",
+    "Integration initializes from Float32-converted reference samples, accumulates in Float64 and counts per-pixel coverage, then outputs Float32. It has no statistical weighting, rejection or photometric normalization step.",
+    "Accumulation occurs before output writing. A later failed save marks the result unsuccessful but does not undo its integration contribution.",
+    "Callback false breaks the target loop and still permits creation/display of an integration. Results list is initialized in constructor, not reset by Run.",
+    "OutputFilePath avoids existing files only when overwrite is false. Empty postfix plus overwrite can compute the original target path.",
+    "Dialog adds only exact-string unique paths; configuration imports are not deduplicated or canonicalized. Numeric edits use parseFloat and reject NaN only at that edit helper; Validate itself permits NaN.",
+    "Affine/projective dialog displays refinement as checked even if config.refine is false; native core forces model refinement independently.",
+    "PersistentObject StringList lacks escaping for pipe delimiter and leaves old entries when an empty array is saved. JSON parameter quote substitution conflicts with literal double apostrophes. DeleteSettings uses prefix without module.",
+    "Target metadata preservation claim is narrowed by tested custom keyword/property and alignment matrix; integrated custom metadata was not propagated. Astrometric inheritance remains untested."
+  ],
+  "limits": [
+    "Source audit and selected native contracts do not establish correctness of every GUI branch, dependency in the binary core, model fit or scientific workflow.",
+    "Document equations and all visual documentation remain separate coverage items.",
+    "No installed script was changed."
+  ]
+}

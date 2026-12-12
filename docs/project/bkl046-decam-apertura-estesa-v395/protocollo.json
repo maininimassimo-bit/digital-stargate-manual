@@ -1,0 +1,26 @@
+{
+  "schema": "BKL046_DECAM_WIDE_APERTURE_COLOR_CONTROL_V1",
+  "v392": "a91b0c60b1cb9d7e951a30613103be25aaf607c9d4b52a547a5f1ccc15426704",
+  "v325": "6b0fefb8b9cbb4eadeb69cb7245115239f1cfd850a406453c62f4475fba27f76",
+  "v325Code": "841ca22b9089f15b90ff74c48131f96e81363bdd13e990740c327a0dd992dd5f",
+  "v325Plan": "7a84f28504dfece7e64fcbc84c6aab64904a64d7b62342b10f68241f298b560b",
+  "radii": [
+    5,
+    8,
+    10,
+    12
+  ],
+  "annuli": [
+    [
+      15,
+      19
+    ],
+    [
+      17,
+      21
+    ]
+  ],
+  "subpixel": 8,
+  "method": "Use the same frozen matched Gaia stars and DECam WCS positions accepted jointly by SkyMapper v392. Reread the pinned SCI/DQ frames. Use fixed 8x8 subpixels and reject any nonfinite, saturated or DQ-flagged pixel in the aperture and annulus. Preserve unpaired observations only as abstentions. Recover the previous F5 magnitude at the original 7–10 pixel background. Compare g-r changes due to background separately from the increments due to aperture radius under each new annulus. Use only paired measurements, and report a field contrast if >=3 sources per field in the corresponding sample. No new cuts on source brightness and no calibration fit. The outermost usable radius is not infinite-aperture flux.",
+  "exposureMetadata": "1fd2ea9673603f6bad6778b801ee5e41a0ead11fa354ecae003792a622bbd7c4"
+}

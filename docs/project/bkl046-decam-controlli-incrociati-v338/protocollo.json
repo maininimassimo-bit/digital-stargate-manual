@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_DECAM_CROSS_FIELD_REFERENCE_DISCOVERY_V1",
+  "gaiaSha256": "a525061d5c1edbc364d70d5e74e5a4baacbdfc77a4554202095042b4f5793e29",
+  "v336Sha256": "ae36caad803eead9c01802e475e470616e69e74faba22ff57310d361105693e7",
+  "fields": {"NGC1291": "PS1", "NGC253": "Gaia"},
+  "query": "Search the public NOIRLab file index for DECam InstCal image g products having the crossed PHOTREF. Bounding box uses the median coordinates of the frozen v336 Gaia stars with a margin of 2 degrees in RA and 1.15 degrees in Dec. Restrict exposure to [80,100] seconds and dates before 2026-01-01. Use exact exposure IDs and deduplicate reprocessing versions. Preserve rows even without MAGZERO and give a separate count of usable index zero points.",
+  "limits": "Pointing-centre box is a discovery filter. Candidate qualification requires actual same-cohort CCD footprints, SCI/DQ and usable photometry. A null result applies only to the searched public index and explicit filters."
+}

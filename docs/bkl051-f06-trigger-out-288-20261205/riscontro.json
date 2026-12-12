@@ -1,0 +1,92 @@
+{
+  "cameraAcquired": false,
+  "inputsSynthetic": true,
+  "negativeCases": [
+    {
+      "case": "caller-supplied wrong calibration pin",
+      "error": "F06_TRIGGER_BRIDGE_CALIBRATION_PIN"
+    },
+    {
+      "case": "witness assigned a different calibration",
+      "error": "F06_TRIGGER_BRIDGE_CALIBRATION_BINDING"
+    },
+    {
+      "case": "firmware other than calibrated firmware",
+      "error": "F06_TRIGGER_BRIDGE_CONFIGURATION"
+    },
+    {
+      "case": "ASCOM property instead of trigger",
+      "error": "F06_TRIGGER_BRIDGE_SIGNAL"
+    },
+    {
+      "case": "changed recorder counter",
+      "error": "F06_TRIGGER_BRIDGE_MONITOR"
+    },
+    {
+      "case": "swapped device connection",
+      "error": "F06_TRIGGER_BRIDGE_SLOT"
+    },
+    {
+      "case": "trigger edges beyond measured host return",
+      "error": "F06_CLOCK_EDGE_HOST_ORDER"
+    },
+    {
+      "case": "wrong bound frame digest passed downstream",
+      "error": "F06_CLOCK_FRAME_BINDING"
+    },
+    {
+      "case": "forged supplement canonical number",
+      "error": "F06_TRIGGER_BRIDGE_SLOT"
+    },
+    {
+      "case": "base sequence substituted for review order",
+      "error": "F06_TRIGGER_BRIDGE_SLOT"
+    }
+  ],
+  "pixInsightStarted": false,
+  "result": {
+    "calibrationPolicySha256": "95630c5cb06e31c842c22fcacdf6cd0716c04ce5cb4df7982223e2f537576c9e",
+    "calibrationTrialsSha256": "fccfcf2e5868b0e3e5f6434e485a58e4b850e2a6459f95c7504d694c25b18e72",
+    "checkedFrames": 288,
+    "clock": {
+      "admissionRequested": false,
+      "cameraOrAttestationsAuthenticated": false,
+      "evidenceSha256": "0bf2240124184078a09d335899e9bf94ecdf4f9eae5852552df9d9632a744357",
+      "productionQualified": false,
+      "rosterSha256": "19de610a4a0ce8e9e785bf09089d729a62102e01b19f7b4381fc18451f688fbb",
+      "schema": "BKL051_F06_REVIEW_288_EDGE_CHECK_V1",
+      "sessions": [
+        {
+          "checkedFrames": 144,
+          "checkedPriorToFirstGaps": 24,
+          "maxEdgeIntervalWidthMs": 0.171400468,
+          "maxGapIntervalWidthMs": 0.337800908,
+          "session": 1
+        },
+        {
+          "checkedFrames": 144,
+          "checkedPriorToFirstGaps": 24,
+          "maxEdgeIntervalWidthMs": 0.16940046,
+          "maxGapIntervalWidthMs": 0.337800908,
+          "session": 2
+        }
+      ],
+      "telemetrySha256": "2171724d5a1c1f3515467663b7651b9cd0e13c0670356fa26b136da3905e9495"
+    },
+    "declaredTriggerSha256": "01cf7334afdd1a8d14f8ee8e77965e2b942058418031d55e7c8ce56329fa3a99",
+    "frameTreatment": {
+      "firstAfterReconnect": 4,
+      "reconnectFollowingEnvelope": 16,
+      "remain": 268
+    },
+    "hardwareAuthenticated": false,
+    "nativeAdmissionRequested": false,
+    "predecessorCalibrationCodeSha256": "0ef1e4c657fc01d3ab7608d5314faadcfdf4ae018c8f0465ac36f472962094d3",
+    "predecessorClockCodeSha256": "292b9d24c119a85281a7949f6569c40e423e6e7edc8b27485430228ee4d09dfe",
+    "schema": "BKL051_F06_CALIBRATED_TRIGGER_BRIDGE_REVIEW_288_V1",
+    "scientificClosures": 0,
+    "source": "calibrated_qhy695a_trigger_out"
+  },
+  "schema": "BKL051_F06_CALIBRATED_TRIGGER_BRIDGE_TEST_REVIEW_288_V1",
+  "scientificClosures": 0
+}

@@ -1,0 +1,315 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_PIXEL_INTEGRATED_PSF_MORPHOLOGY_BIAS",
+  "verification": {
+    "file": "Verifica-Morphology-psf-v1.json",
+    "sha256": "08db5e4f763f0ab5663c01f2cd7b4b7a59717c6ea563d8f4df20bfd61db119da"
+  },
+  "findings": [
+    "Twelve native cases: Gaussian sigma0.7/1.8 pixels, phases0/.35, identity/erosion/selection. Inputs use analytical Gaussian pixel integrals with known1000-electron synthetic flux, scale1000 electrons per normalized unit and background0.02. Independent32-node quadrature checks input truth.",
+    "Full3-square structure,1 iteration, amount0.25 for treatments, selectionPoint0.5. Native output agrees with independent erosion or median blend oracle.48 integrity/input/operator/flux checks pass.",
+    "Erosion retains0.755862..0.835742 of input background-subtracted flux; moment width ratio0.982012..0.998192. Flux reduction is much larger than the relative width change.",
+    "Selection retains0.847575..0.979899 flux; moment width ratio1.004247..1.040339 increases. It does not uniformly shrink this width metric.",
+    "Subpixel phases change response; treatment-induced centroid shifts reach0.001902 pixels. Input sampling bias is reported separately from treatment shift.",
+    "Known-background sample sums and second moments are descriptive fixture measurements, not a general PSF fit, physical calibration of observations or resolution improvement. No random fields added."
+  ],
+  "metrics": [
+    {
+      "case": "s0p7_p0_identity",
+      "sigma": 0.7,
+      "phase": 0,
+      "mode": "identity",
+      "input": {
+        "flux": 999.9999999999998,
+        "cx": 31.500000000000004,
+        "cy": 31.5,
+        "momentSigmaPixels": 0.7572735422584636,
+        "peakAboveBackground": 179.29827855411045
+      },
+      "output": {
+        "flux": 999.9999999999998,
+        "cx": 31.500000000000004,
+        "cy": 31.5,
+        "momentSigmaPixels": 0.7572735422584636,
+        "peakAboveBackground": 179.29827855411045
+      },
+      "fluxRatio": 1.0,
+      "momentSigmaRatio": 1.0,
+      "centroidShiftPixels": 0.0,
+      "outputCentroidErrorFromContinuousCenter": 3.552713678800501e-15
+    },
+    {
+      "case": "s0p7_p0_erosion",
+      "sigma": 0.7,
+      "phase": 0,
+      "mode": "erosion",
+      "input": {
+        "flux": 999.9999999999998,
+        "cx": 31.500000000000004,
+        "cy": 31.5,
+        "momentSigmaPixels": 0.7572735422584636,
+        "peakAboveBackground": 179.29827855411045
+      },
+      "output": {
+        "flux": 755.8620040639452,
+        "cx": 31.5,
+        "cy": 31.5,
+        "momentSigmaPixels": 0.7559043126585198,
+        "peakAboveBackground": 135.8585296265825
+      },
+      "fluxRatio": 0.7558620040639453,
+      "momentSigmaRatio": 0.9981918956314514,
+      "centroidShiftPixels": 3.552713678800501e-15,
+      "outputCentroidErrorFromContinuousCenter": 0.0
+    },
+    {
+      "case": "s0p7_p0_selection",
+      "sigma": 0.7,
+      "phase": 0,
+      "mode": "selection",
+      "input": {
+        "flux": 999.9999999999998,
+        "cx": 31.500000000000004,
+        "cy": 31.5,
+        "momentSigmaPixels": 0.7572735422584636,
+        "peakAboveBackground": 179.29827855411045
+      },
+      "output": {
+        "flux": 847.5745886643283,
+        "cx": 31.50000000000001,
+        "cy": 31.500000000000004,
+        "momentSigmaPixels": 0.7878212038103602,
+        "peakAboveBackground": 142.35241391050937
+      },
+      "fluxRatio": 0.8475745886643284,
+      "momentSigmaRatio": 1.040339005454743,
+      "centroidShiftPixels": 7.944109290391274e-15,
+      "outputCentroidErrorFromContinuousCenter": 1.1234667099445444e-14
+    },
+    {
+      "case": "s0p7_p0p35_identity",
+      "sigma": 0.7,
+      "phase": 0.35,
+      "mode": "identity",
+      "input": {
+        "flux": 1000.0,
+        "cx": 31.850016226293846,
+        "cy": 31.149983773706147,
+        "momentSigmaPixels": 0.7571373646131064,
+        "peakAboveBackground": 265.12905801967725
+      },
+      "output": {
+        "flux": 1000.0,
+        "cx": 31.850016226293846,
+        "cy": 31.149983773706147,
+        "momentSigmaPixels": 0.7571373646131064,
+        "peakAboveBackground": 265.12905801967725
+      },
+      "fluxRatio": 1.0,
+      "momentSigmaRatio": 1.0,
+      "centroidShiftPixels": 0.0,
+      "outputCentroidErrorFromContinuousCenter": 2.2947444827063238e-05
+    },
+    {
+      "case": "s0p7_p0p35_erosion",
+      "sigma": 0.7,
+      "phase": 0.35,
+      "mode": "erosion",
+      "input": {
+        "flux": 1000.0,
+        "cx": 31.850016226293846,
+        "cy": 31.149983773706147,
+        "momentSigmaPixels": 0.7571373646131064,
+        "peakAboveBackground": 265.12905801967725
+      },
+      "output": {
+        "flux": 760.3477377611923,
+        "cx": 31.850853190805527,
+        "cy": 31.149146809194466,
+        "momentSigmaPixels": 0.7535974981586477,
+        "peakAboveBackground": 205.84809304680851
+      },
+      "fluxRatio": 0.7603477377611924,
+      "momentSigmaRatio": 0.9953246707666217,
+      "centroidShiftPixels": 0.0011836465636439683,
+      "outputCentroidErrorFromContinuousCenter": 0.0012065940084710317
+    },
+    {
+      "case": "s0p7_p0p35_selection",
+      "sigma": 0.7,
+      "phase": 0.35,
+      "mode": "selection",
+      "input": {
+        "flux": 1000.0,
+        "cx": 31.850016226293846,
+        "cy": 31.149983773706147,
+        "momentSigmaPixels": 0.7571373646131064,
+        "peakAboveBackground": 265.12905801967725
+      },
+      "output": {
+        "flux": 858.5072306536688,
+        "cx": 31.848671450599593,
+        "cy": 31.1513285494004,
+        "momentSigmaPixels": 0.7624012587979035,
+        "peakAboveBackground": 220.38889154307319
+      },
+      "fluxRatio": 0.8585072306536687,
+      "momentSigmaRatio": 1.0069523635086837,
+      "centroidShiftPixels": 0.0019018000251626922,
+      "outputCentroidErrorFromContinuousCenter": 0.0018788525803356288
+    },
+    {
+      "case": "s1p8_p0_identity",
+      "sigma": 1.8,
+      "phase": 0,
+      "mode": "identity",
+      "input": {
+        "flux": 1000.0,
+        "cx": 31.499999999999996,
+        "cy": 31.499999999999996,
+        "momentSigmaPixels": 1.8230011885167072,
+        "peakAboveBackground": 44.41245999638149
+      },
+      "output": {
+        "flux": 1000.0,
+        "cx": 31.499999999999996,
+        "cy": 31.499999999999996,
+        "momentSigmaPixels": 1.8230011885167072,
+        "peakAboveBackground": 44.41245999638149
+      },
+      "fluxRatio": 1.0,
+      "momentSigmaRatio": 1.0,
+      "centroidShiftPixels": 0.0,
+      "outputCentroidErrorFromContinuousCenter": 5.0242958677880805e-15
+    },
+    {
+      "case": "s1p8_p0_erosion",
+      "sigma": 1.8,
+      "phase": 0,
+      "mode": "erosion",
+      "input": {
+        "flux": 1000.0,
+        "cx": 31.499999999999996,
+        "cy": 31.499999999999996,
+        "momentSigmaPixels": 1.8230011885167072,
+        "peakAboveBackground": 44.41245999638149
+      },
+      "output": {
+        "flux": 833.6698207503536,
+        "cx": 31.499999999999993,
+        "cy": 31.499999999999996,
+        "momentSigmaPixels": 1.7917436445363775,
+        "peakAboveBackground": 39.393118631806125
+      },
+      "fluxRatio": 0.8336698207503536,
+      "momentSigmaRatio": 0.982853799450475,
+      "centroidShiftPixels": 3.552713678800501e-15,
+      "outputCentroidErrorFromContinuousCenter": 7.944109290391274e-15
+    },
+    {
+      "case": "s1p8_p0_selection",
+      "sigma": 1.8,
+      "phase": 0,
+      "mode": "selection",
+      "input": {
+        "flux": 1000.0,
+        "cx": 31.499999999999996,
+        "cy": 31.499999999999996,
+        "momentSigmaPixels": 1.8230011885167072,
+        "peakAboveBackground": 44.41245999638149
+      },
+      "output": {
+        "flux": 979.8990632927719,
+        "cx": 31.500000000000004,
+        "cy": 31.5,
+        "momentSigmaPixels": 1.832321375141138,
+        "peakAboveBackground": 41.52815502627086
+      },
+      "fluxRatio": 0.9798990632927719,
+      "momentSigmaRatio": 1.005112551041184,
+      "centroidShiftPixels": 7.944109290391274e-15,
+      "outputCentroidErrorFromContinuousCenter": 3.552713678800501e-15
+    },
+    {
+      "case": "s1p8_p0p35_identity",
+      "sigma": 1.8,
+      "phase": 0.35,
+      "mode": "identity",
+      "input": {
+        "flux": 1000.0,
+        "cx": 31.850000000000005,
+        "cy": 31.15,
+        "momentSigmaPixels": 1.8230011885167094,
+        "peakAboveBackground": 47.55795307631755
+      },
+      "output": {
+        "flux": 1000.0,
+        "cx": 31.850000000000005,
+        "cy": 31.15,
+        "momentSigmaPixels": 1.8230011885167094,
+        "peakAboveBackground": 47.55795307631755
+      },
+      "fluxRatio": 1.0,
+      "momentSigmaRatio": 1.0,
+      "centroidShiftPixels": 0.0,
+      "outputCentroidErrorFromContinuousCenter": 3.552713678800501e-15
+    },
+    {
+      "case": "s1p8_p0p35_erosion",
+      "sigma": 1.8,
+      "phase": 0.35,
+      "mode": "erosion",
+      "input": {
+        "flux": 1000.0,
+        "cx": 31.850000000000005,
+        "cy": 31.15,
+        "momentSigmaPixels": 1.8230011885167094,
+        "peakAboveBackground": 47.55795307631755
+      },
+      "output": {
+        "flux": 835.7422482128813,
+        "cx": 31.850306762414665,
+        "cy": 31.149693237585325,
+        "momentSigmaPixels": 1.7902081670248908,
+        "peakAboveBackground": 43.71002779673365
+      },
+      "fluxRatio": 0.8357422482128813,
+      "momentSigmaRatio": 0.9820115194118437,
+      "centroidShiftPixels": 0.0004338275672478962,
+      "outputCentroidErrorFromContinuousCenter": 0.00043382756725040834
+    },
+    {
+      "case": "s1p8_p0p35_selection",
+      "sigma": 1.8,
+      "phase": 0.35,
+      "mode": "selection",
+      "input": {
+        "flux": 1000.0,
+        "cx": 31.850000000000005,
+        "cy": 31.15,
+        "momentSigmaPixels": 1.8230011885167094,
+        "peakAboveBackground": 47.55795307631755
+      },
+      "output": {
+        "flux": 975.9972120407904,
+        "cx": 31.8493952364438,
+        "cy": 31.150604763556203,
+        "momentSigmaPixels": 1.8307430016484814,
+        "peakAboveBackground": 45.44650493952794
+      },
+      "fluxRatio": 0.9759972120407904,
+      "momentSigmaRatio": 1.0042467405839,
+      "centroidShiftPixels": 0.0008552648232128089,
+      "outputCentroidErrorFromContinuousCenter": 0.0008552648232102968
+    }
+  ],
+  "limitations": [
+    "Two noiseless isolated Gaussian widths and two phases, no blends, saturation, gradients, masks, RGB or realistic detector noise.",
+    "Electron units refer to synthetic truth. Background is known exactly; real background estimation uncertainty is untested.",
+    "Moment width is neither fitted FWHM nor recovered resolving power; phase coverage is sparse.",
+    "Boundary oracle uses edge padding, but flat distant background makes this fixture nondiscriminatory for boundary rules."
+  ],
+  "archive": "Prove-Morphology-psf-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

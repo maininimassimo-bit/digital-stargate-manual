@@ -1,0 +1,63 @@
+{
+  "status": "VERIFIED_FIELD_INCREMENT_PUBLICATION_AND_KNOWLEDGE_RECONCILIATION_PENDING",
+  "parentKnowledge": {
+    "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.131.json",
+    "sha256": "386fda8eb4ea873a29bb9099999aaecf9c743413a4cc4d075e16dc2b0cd8b918"
+  },
+  "previousAccounting": {
+    "development": 70400,
+    "verification": 54380,
+    "total": 124780,
+    "derivedTransposeImagesExcluded": 12,
+    "incrementEvidence": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\study\\Registro-campi-fondo-stimato-v2.json",
+    "scope": "Independent16x16 syntheticframes only;0newdevelopment,12,288newverification;noisefreecontrols,pixels,replay andmultiplemetrics excluded. Sixfixedsky domains only."
+  },
+  "increment": {
+    "development": 48,
+    "verification": 192,
+    "total": 240
+  },
+  "prospectiveAccounting": {
+    "development": 70448,
+    "verification": 54572,
+    "total": 125020
+  },
+  "countingUnit": "Independent pseudorandom noise realization conditional on thefixedscene/generator;not independent astronomical scene",
+  "nativeAttempts": 480,
+  "nativeSuccessfulReturns": 402,
+  "nativeFalseReturns": 78,
+  "sharedMethodOutputsNotCountedTwice": true,
+  "noiselessReferenceCounted": false,
+  "starsPixelsMetricsAndReplaysExcluded": true,
+  "noiseArrayHashesUnique": 240,
+  "seedCoordinateTuplesUnique": 240,
+  "evidence": [
+    {
+      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Protocollo-LocalNormalization-rumore-v1.json",
+      "sha256": "b5aad4a464819a22d0ad8fc4a50ba3d39db5bf5ae90eb002d6b5d1d2e9165a37"
+    },
+    {
+      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Indice-campi-rumore-v1.json",
+      "sha256": "27758018cad32e76a5f3e9f0ec6313ff27921e78195ecab7acc5b8e7ed49d68b"
+    },
+    {
+      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-dataset-rumore-v1.json",
+      "sha256": "6faf526894c39c8c2e9682af210c32afaaa998c72c6e6109c119aa4f604edaf1"
+    },
+    {
+      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-rumore-v1.json",
+      "sha256": "35f17ed5adc7fd5bb5b43689f4f95419ba6444011e4b8e499b6d869b53bf902e"
+    },
+    {
+      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-rumore-v1.json",
+      "sha256": "7a01ff99cc1d07ef4c953adf7dfcaf28434cc85b4c635040fb5bfd5ccf4b3952"
+    }
+  ],
+  "limits": [
+    "Byte uniqueness verifies distinct arrays;statistical independence relies ondeclared PCG64 generation model,not onhashes",
+    "Same point-sampled morphology andnoiseless reference reused;held-out split containsnewnoise draws,not newscenes",
+    "No nativeuncertainty estimator,allfamilies orworkflow admission established"
+  ],
+  "scientificAdmission": false,
+  "completeStudy": false
+}

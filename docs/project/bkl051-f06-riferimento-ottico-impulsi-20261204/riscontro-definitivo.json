@@ -1,0 +1,143 @@
+{
+  "hardwareAcquired": false,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "refusals": [
+    {
+      "case": "uncalibrated saturation",
+      "error": "F06_OPTICAL_PHOTOMETRY_STATE"
+    },
+    {
+      "case": "same patch assigned to different pulse",
+      "error": "F06_OPTICAL_PATCH_REUSE"
+    },
+    {
+      "case": "wrong photodiode counter",
+      "error": "F06_OPTICAL_SCOPE"
+    },
+    {
+      "case": "policy changed",
+      "error": "F06_OPTICAL_POLICY_PIN"
+    },
+    {
+      "case": "signal exceeds possible pulse overlap",
+      "error": "F06_OPTICAL_INCONSISTENT_PULSES"
+    },
+    {
+      "case": "unobserved border pulses leave ambiguous exposure",
+      "error": "F06_OPTICAL_EDGE_AMBIGUITY"
+    },
+    {
+      "case": "no pulse above detection bound",
+      "error": "F06_OPTICAL_NO_DETECTED_OVERLAP"
+    },
+    {
+      "case": "pulse calibration claims zero lower illumination",
+      "error": "F06_OPTICAL_RATE"
+    }
+  ],
+  "schema": "BKL051_F06_OPTICAL_EDGE_INTERVAL_SYNTHETIC_TEST_V1",
+  "scientificClosures": 0,
+  "successes": [
+    {
+      "case": 1,
+      "integerOracleAllCandidatesEnclosed": true,
+      "integerOracleCandidateCount": 49,
+      "trueGateTicks": [
+        250,
+        1030
+      ],
+      "verified": {
+        "admissionRequested": false,
+        "cameraFrameSha256": "233209396774c7512cc84f67d27cd94f750ac3b6d4cd4a874796a150c872095b",
+        "edgeBracketsTick": {
+          "end": [
+            1026,
+            1034
+          ],
+          "start": [
+            246,
+            254
+          ]
+        },
+        "frequencyHz": 1000000,
+        "hardwareAcquiredHere": false,
+        "observationSha256": "1fdb0c21bfea43fd898dd02e38be677ef93d85d31571aee49777216343fc1a71",
+        "photodiodeLogSha256": "ff13cfac15ab1562f1855c9b571bd3a114b543540dd70492b5a1392afab5cb95",
+        "physicalSourcesAuthenticatedHere": false,
+        "policySha256": "dff48a0bf47d58a20a70cf112f12da6bdcf69e558b0b60e30555a29b07436784",
+        "pulseCount": 8,
+        "schema": "BKL051_F06_OPTICAL_EDGE_INTERVAL_V1",
+        "singleContiguousGateAssumed": true,
+        "source": "declared_optical_pulse_photometry"
+      }
+    },
+    {
+      "case": 2,
+      "integerOracleAllCandidatesEnclosed": true,
+      "integerOracleCandidateCount": 42,
+      "trueGateTicks": [
+        261,
+        1205
+      ],
+      "verified": {
+        "admissionRequested": false,
+        "cameraFrameSha256": "a18659d1b53cb5096626631efb97ce46f2cc0e0c686592dfc0e902d1fa1d0363",
+        "edgeBracketsTick": {
+          "end": [
+            1202,
+            1209
+          ],
+          "start": [
+            257,
+            265
+          ]
+        },
+        "frequencyHz": 1000000,
+        "hardwareAcquiredHere": false,
+        "observationSha256": "d18650832234379ad8dc065a7a90766a9650d6a96676eaf5f5a91070baa324d8",
+        "photodiodeLogSha256": "230bcbcd2a7b075857a8e59f02b3f33359d94f41d1157cad2eb61e97f7c1058a",
+        "physicalSourcesAuthenticatedHere": false,
+        "policySha256": "dff48a0bf47d58a20a70cf112f12da6bdcf69e558b0b60e30555a29b07436784",
+        "pulseCount": 8,
+        "schema": "BKL051_F06_OPTICAL_EDGE_INTERVAL_V1",
+        "singleContiguousGateAssumed": true,
+        "source": "declared_optical_pulse_photometry"
+      }
+    },
+    {
+      "case": 3,
+      "integerOracleAllCandidatesEnclosed": true,
+      "integerOracleCandidateCount": 54,
+      "trueGateTicks": [
+        437,
+        1024
+      ],
+      "verified": {
+        "admissionRequested": false,
+        "cameraFrameSha256": "1ccf1c7a2ee976512278fe3bc2f9b252de33d9c66ff020b3846b6a4f853cf1a8",
+        "edgeBracketsTick": {
+          "end": [
+            1021,
+            1028
+          ],
+          "start": [
+            432,
+            442
+          ]
+        },
+        "frequencyHz": 1000000,
+        "hardwareAcquiredHere": false,
+        "observationSha256": "12b5fdb58501720c2f687a5b11d1c81250a9995ef84e004ae6c1f4a8732e0fb6",
+        "photodiodeLogSha256": "69189755cdb3d207367d6be7dd29560873ff82992dfad9e51d2fa4de53f1b8f6",
+        "physicalSourcesAuthenticatedHere": false,
+        "policySha256": "dff48a0bf47d58a20a70cf112f12da6bdcf69e558b0b60e30555a29b07436784",
+        "pulseCount": 8,
+        "schema": "BKL051_F06_OPTICAL_EDGE_INTERVAL_V1",
+        "singleContiguousGateAssumed": true,
+        "source": "declared_optical_pulse_photometry"
+      }
+    }
+  ],
+  "synthetic": true
+}

@@ -1,0 +1,82 @@
+{
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V321",
+  "predecessor": {
+    "path": "docs/project/bkl046-decam-psf-griglia-estesa-v320/conoscenza-v320.json",
+    "commit": "d6e024483b8fd7a05e8953bafd90f1ed6da3fa28",
+    "sha256": "b78dc6a18810d7886392fef8a6fe08393971e504cb2a762c099407451f5f5f7b"
+  },
+  "decam": {
+    "outcomes": {
+      "NGC1291": {
+        "verificationSha256": "23da192b0f38de80e763a49089dc3b433e916b48084cab9c4a04838d2b065bd2",
+        "stats": {
+          "boundaryByModel": {
+            "gaussian": 0,
+            "moffat": 0
+          },
+          "relativeSseFull": {
+            "count": 54,
+            "medianGaussian": 0.009612158414525677,
+            "medianMoffat": 0.0063136709954275776,
+            "moffatWins": 53
+          },
+          "relativeSseOuter": {
+            "count": 54,
+            "medianGaussian": 0.05549723292806794,
+            "medianMoffat": 0.022291200091622936,
+            "moffatWins": 51
+          },
+          "status": {
+            "OK": 54
+          }
+        }
+      },
+      "NGC253": {
+        "verificationSha256": "a7620412f3485e6a2840279e08c38d1ddfbf31ea93dfde2b5577c6c9e08d8f3d",
+        "stats": {
+          "boundaryByModel": {
+            "gaussian": 0,
+            "moffat": 0
+          },
+          "relativeSseFull": {
+            "count": 39,
+            "medianGaussian": 0.013534759400938496,
+            "medianMoffat": 0.00991559466703946,
+            "moffatWins": 39
+          },
+          "relativeSseOuter": {
+            "count": 39,
+            "medianGaussian": 0.1333941206679081,
+            "medianMoffat": 0.0549991985713053,
+            "moffatWins": 38
+          },
+          "status": {
+            "OK": 39
+          }
+        }
+      }
+    },
+    "partialAxes": [
+      "PSF_PIXEL/1",
+      "PSF_PIXEL/2",
+      "PSF_PIXEL/3"
+    ],
+    "stage": "DECam_REAL_STAR_PROFILE_INDEPENDENT_FIELDS",
+    "byteExactReplica": true,
+    "verifiedArchiveCopies": 2,
+    "measuredStamps": 93,
+    "archiveSha256": "c7e023750bc1db98765fbe1b9bc6b3f110e2c21abac6d309974b78a4420f320d",
+    "distinctGaiaSources": 31,
+    "archiveMembersVerified": 6,
+    "independentReplicateFields": true,
+    "nativeExecution": false
+  },
+  "mars": {
+    "nativeTrialInThisIncrement": false,
+    "r4Admission": false
+  },
+  "production": {
+    "incompleteFamilies": 7,
+    "scientificClosures": 0
+  }
+}

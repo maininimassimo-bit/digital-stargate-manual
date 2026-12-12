@@ -1,0 +1,5 @@
+SELECT source_id, ra, dec, ref_epoch, ra_error, dec_error, pmra, pmdec,
+       phot_g_mean_mag, ruwe, duplicated_source
+FROM gaiadr3.gaia_source
+WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',74.2,-66.405,0.009))
+ORDER BY source_id

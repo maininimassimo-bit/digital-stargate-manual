@@ -1,0 +1,79 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_GLOBAL_RGB_OUTPUT_RESCALING",
+  "verification": {
+    "file": "Verifica-ColorCalibration-range-v1.json",
+    "sha256": "0c02f2066a57d03aa44cdef69b844b470ab3f07b9c691336d5f35925e1663114"
+  },
+  "findings": [
+    "Four RGB Float64 cases keep external background/white references fixed. Relative to control, only one or two red-channel target pixels are set to0/1 to produce negative, upper or both-end transformed excursions.",
+    "Control matches unrescaled background-relative mapping. Three out-of-range cases match global minmax normalization of all RGB samples within1.56e-8; clipping hypotheses disagree by0.30..0.38.",
+    "Raw predicted ranges are[-0.02,0.62], [0.16,1.98], [-0.02,1.98]; observed outputs span0..1. Unchanged green/blue inputs change by up to0.27875,0.286154 and0.21 relative to control.",
+    "All four native calls execute, references unchanged, outputs finite and reopen exactly. Numeric behavior differs from selected LinearFit clipping cases. No new random draws."
+  ],
+  "metrics": [
+    {
+      "id": "control",
+      "rawRange": [
+        0.16,
+        0.62
+      ],
+      "outputRange": [
+        0.16,
+        0.6200000172108412
+      ],
+      "maxOracleError": 1.721084119665761e-08,
+      "clipHypothesisError": 1.721084119665761e-08,
+      "unchangedGreenBlueMaxChangeFromControl": 0.0
+    },
+    {
+      "id": "negative",
+      "rawRange": [
+        -0.02,
+        0.62
+      ],
+      "outputRange": [
+        0.0,
+        1.0
+      ],
+      "maxOracleError": 1.5541445019806588e-08,
+      "clipHypothesisError": 0.38,
+      "unchangedGreenBlueMaxChangeFromControl": 0.2787499832292091
+    },
+    {
+      "id": "upper",
+      "rawRange": [
+        0.16,
+        1.98
+      ],
+      "outputRange": [
+        0.0,
+        0.9999999999999999
+      ],
+      "maxOracleError": 3.3334621729608216e-09,
+      "clipHypothesisError": 0.3672527454632044,
+      "unchangedGreenBlueMaxChangeFromControl": 0.286153852633395
+    },
+    {
+      "id": "both",
+      "rawRange": [
+        -0.02,
+        1.98
+      ],
+      "outputRange": [
+        0.0,
+        1.0
+      ],
+      "maxOracleError": 4.973262412999446e-09,
+      "clipHypothesisError": 0.30000000000000004,
+      "unchangedGreenBlueMaxChangeFromControl": 0.2100000081025063
+    }
+  ],
+  "limitations": [
+    "Only selected RGB Float64 automatic range-selection cases with constant references. Manual mode, integer samples, preview/ROI effects and exact trigger-rounding boundaries are not established.",
+    "Global rescaling changes offset and scale in all channels; scientific flux interpretation needs explicit handling. No universal adapter or physical calibration admission."
+  ],
+  "archive": "Prove-ColorCalibration-range-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

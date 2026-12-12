@@ -1,0 +1,7 @@
+# BKL-046 · Originali d'archivio Gaia e SPCC v724
+
+Il lotto ripristina i byte di 30 rapporti della conoscenza storica v1.146. Il controllo dei valori JSON decodificati ha verificato che i riferimenti assoluti rimandino all'albero storico di Digital StarGate PixInsight. Registri e ricevute conservano nomi e impronte degli ingressi, senza allegare gli archivi a cui rimandano. [Impronte](impronte.json)
+
+Sono inclusi i riscontri di custodia, gli audit sulle bande e sui limiti delle prove, i registri dei risultati critici, le verifiche di normalizzazione e i protocolli per valutare l'effetto del profilo e leggere gli esiti delle regressioni. Il conteggio registrato nello stadio di misura della PSF è distinto dal numero degli oggetti effettivamente ammessi alla regressione finale. Le prove controllate dei guadagni riusano spettri della stessa origine nella preparazione e nella calibrazione, quindi lasciano aperta la verifica fotometrica indipendente.
+
+Il rapporto 461 con dati derivati dai singoli spettri resta in custodia per la verifica della provenienza. Per riprodurre le copie eseguire estrai.py con la capsula, l'inventario v590 e una directory vuota. Nessuna prova nativa nuova e nessuna chiusura scientifica. [Lotto v723](../bkl046-conoscenza-archivio-fondo-v723/README.md)

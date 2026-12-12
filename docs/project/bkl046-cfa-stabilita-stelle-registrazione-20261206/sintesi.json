@@ -1,0 +1,69 @@
+{
+  "schema": "BKL046_CFA_REGISTRATION_TRAINING_STABILITY_V1",
+  "reportsSha256": {
+    "m42.json": "48bf9b2f5d2cbfa7f8401cf6094e6b150ab8c4d88b3d88573c13eb7b39726104",
+    "ic1805.json": "94e46494b7f5100ee63949394bc55c2352bb54cd333534ce98e49c1a2ebff39d"
+  },
+  "m42": {
+    "poses": 15,
+    "heldSourcePoseAssociations": 360,
+    "trainingStarsPerPoseRange": [
+      20,
+      20
+    ],
+    "heldMedianResidualNativePixelRangeAcrossPoses": {
+      "translation": [
+        0.7455272925345102,
+        8.056716104703415
+      ],
+      "similarity": [
+        0.2098278693036726,
+        2.448373443179642
+      ],
+      "affine": [
+        0.16376999194871356,
+        0.36671655765471123
+      ]
+    },
+    "affineBetterMedianThanSimilarityPoses": 14,
+    "affineBetterMedianThanTranslationPoses": 15,
+    "largestSingleTrainingStarOmissionShiftNativePixels": 0.2552236110257298,
+    "spatialHalfFitsAccepted": 60,
+    "spatialHalfFitsExcluded": 0,
+    "largestSpatialHalfSelectionShiftNativePixels": 1.7153180801609427
+  },
+  "ic1805": {
+    "poses": 10,
+    "heldSourcePoseAssociations": 82,
+    "trainingStarsPerPoseRange": [
+      12,
+      16
+    ],
+    "heldMedianResidualNativePixelRangeAcrossPoses": {
+      "translation": [
+        0.07653590666881238,
+        0.4090412436084099
+      ],
+      "similarity": [
+        0.09358926304943369,
+        0.21546801969839705
+      ],
+      "affine": [
+        0.0812628383375371,
+        0.15775244480363182
+      ]
+    },
+    "affineBetterMedianThanSimilarityPoses": 7,
+    "affineBetterMedianThanTranslationPoses": 9,
+    "largestSingleTrainingStarOmissionShiftNativePixels": 0.20006234517411267,
+    "spatialHalfFitsAccepted": 40,
+    "spatialHalfFitsExcluded": 0,
+    "largestSpatialHalfSelectionShiftNativePixels": 2.2202473891951047
+  },
+  "ic1805AttemptedPoses": 38,
+  "ic1805PreviousPhotometryExactlyReproduced": true,
+  "scope": "Real centroids. Held stars never fit. Spatial halves retain held cohort and can extrapolate.",
+  "independentAbsoluteAstrometricReference": false,
+  "pixInsightStarted": false,
+  "scientificClosure": false
+}

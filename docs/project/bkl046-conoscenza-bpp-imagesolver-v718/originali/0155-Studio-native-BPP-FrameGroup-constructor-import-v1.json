@@ -1,0 +1,213 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_CONSTRUCTOR_AND_IMPORT_METHOD_CONTRACTS_NOT_SCIENTIFIC_VALIDATION",
+  "nativeBuild": 1706,
+  "receipt": {
+    "status": "COMPLETED_DIAGNOSTICS",
+    "build": 1706,
+    "scope": "Actual FrameGroup constructor, Keywords and Matcher; controlled defaults, engine, FileItem-shaped fixtures; selected import method with controlled path extractor; zero images",
+    "cases": [
+      {
+        "id": "light_constructor_master_flag",
+        "status": "OBSERVED",
+        "hasMaster": false,
+        "firstIsMaster": true
+      },
+      {
+        "id": "bias_constructor_normalizes",
+        "status": "OBSERVED",
+        "filter": "",
+        "exposure": 0,
+        "exposureTimes": [
+          0
+        ],
+        "hasMaster": true
+      },
+      {
+        "id": "dark_constructor_filter",
+        "status": "OBSERVED",
+        "filter": ""
+      },
+      {
+        "id": "first_item_geometry_and_keywords",
+        "status": "OBSERVED",
+        "size": {
+          "width": 128,
+          "height": 96
+        },
+        "keywords": {
+          "SESSION": "ITEM"
+        },
+        "groupID": "3_1_L_100_mono_SESSION:ITEM_2_none_*"
+      },
+      {
+        "id": "append_master_light",
+        "status": "OBSERVED",
+        "hasMaster": true,
+        "paths": [
+          "master",
+          "raw"
+        ],
+        "exposure": 200,
+        "exposureTimes": [
+          200
+        ],
+        "groupID": "3_1_L_100_mono__1_none_64x64",
+        "currentID": "3_1_L_200_mono__1_none_64x64"
+      },
+      {
+        "id": "append_second_master",
+        "status": "OBSERVED",
+        "paths": [
+          "master1",
+          "master2"
+        ],
+        "exposure": 100,
+        "exposureTimes": [
+          100,
+          200
+        ]
+      },
+      {
+        "id": "remove_master_flags",
+        "status": "OBSERVED",
+        "afterRemoveMaster": false,
+        "afterEmpty": false
+      },
+      {
+        "id": "fast_config_requires_enabled",
+        "status": "OBSERVED",
+        "a": {
+          "enabled": false,
+          "manuallyChanged": false,
+          "saveRegisteredImages": false,
+          "weightingScheme": 0
+        },
+        "b": {
+          "enabled": false,
+          "manuallyChanged": false,
+          "saveRegisteredImages": true,
+          "weightingScheme": 0,
+          "extra": "X"
+        }
+      },
+      {
+        "id": "cc_config_requires_enabled",
+        "status": "OBSERVED",
+        "a": {
+          "enabled": false,
+          "highSigma": 3,
+          "CCTemplate": ""
+        },
+        "b": {
+          "enabled": false,
+          "highSigma": 9,
+          "CCTemplate": "",
+          "extra": "X"
+        }
+      },
+      {
+        "id": "cc_template_switch",
+        "status": "OBSERVED",
+        "before": {
+          "enabled": false,
+          "highSigma": 3,
+          "CCTemplate": "ICON"
+        },
+        "after": {
+          "enabled": true,
+          "highSigma": 3,
+          "CCTemplate": ""
+        }
+      },
+      {
+        "id": "drizzle_local_invalid_scale",
+        "status": "OBSERVED",
+        "scale": -2,
+        "dropShrink": 3
+      },
+      {
+        "id": "external_drizzle_empty_link_sync",
+        "status": "OBSERVED",
+        "restoredLink": "PARENT",
+        "sourceScale": 4,
+        "emptyLinkScale": 4,
+        "emptyLinkEnabled": true
+      },
+      {
+        "id": "auto_fast_threshold_controlled",
+        "status": "OBSERVED",
+        "enabled": true,
+        "manuallyChanged": true,
+        "automaticGroups": 1
+      },
+      {
+        "id": "actual_constructed_keyword_nine_ten",
+        "status": "OBSERVED",
+        "counts": [
+          9,
+          10
+        ],
+        "selectedCount": 9
+      },
+      {
+        "id": "sanitize_values",
+        "status": "OBSERVED",
+        "underscore": "A-FILTER:B",
+        "colon": "A:B",
+        "repeat": "A-FILTER:B",
+        "empty": ""
+      },
+      {
+        "id": "update_path_precedence",
+        "status": "OBSERVED",
+        "keywords": {
+          "SESSION": "PATH-VALUE",
+          "HEADER": "A:B"
+        }
+      },
+      {
+        "id": "sanitized_prior_collision_distinct",
+        "status": "OBSERVED",
+        "equal": false,
+        "keywordsA": {
+          "SESSION": "A-FILTER:B"
+        },
+        "keywordsB": {
+          "SESSION": "A",
+          "FILTER": "B"
+        }
+      },
+      {
+        "id": "sanitizer_many_to_one",
+        "status": "OBSERVED",
+        "rawDistinct": true,
+        "equal": true,
+        "normalizedValue": "A-B"
+      }
+    ]
+  },
+  "findings": [
+    "Actual constructed FrameGroups with nine and ten matching keywords are counted correctly by actual method; actual Matcher still selects nine in tested bias selection.",
+    "Actual sanitizer replaces underscore with hyphen; prior delimiter collision does not survive this selected import normalization unchanged.",
+    "Distinct raw A_B and A-B normalize to A-B and yield same actual constructed group ID; preservation of raw metadata is required for provenance,not a demonstrated incorrect grouping.",
+    "Selected updateKeywords method gives controlled path extraction precedence over header then sanitizes;real extraction and metadata decoding are unverified.",
+    "Light constructor hasMaster false even when controlled first item isMaster true;append master can change hasMaster to true.",
+    "Append master changes nominal exposure while cached id remains original in this direct method sequence;manager/caller refresh remains unverified.",
+    "Partial fast/CC config without enabled is ignored;with enabled it copies arbitrary supplied keys.",
+    "CC template disables automatic correction;enableCC clears template.",
+    "Drizzle setters locally accept negative scale and dropShrink three;upstream validation/actual native integration domain not tested.",
+    "External drizzle constructor temporarily uses empty linked ID and synchronizes controlled RGB group with same empty linked ID;reachability in real manager unverified.",
+    "Controlled automatic fast threshold three activates once and marks manuallyChanged true."
+  ],
+  "limitations": [
+    "Actual FrameGroup, Keywords and CalibrationMatcher source loaded unchanged;BPP defaults and engine remain explicitly controlled.",
+    "FileItems are shaped fixtures;no real FileItem constructor,ActiveFrame,descriptor generation,GUI or FITS file read.",
+    "Exact sanitizer and updateKeywords methods selected;path extractor controlled. Full Helper,FileItem and Global not read.",
+    "18 logical cases;36 native case executions include instrumentation retry,not independent sensor fields.",
+    "No image calibration,integration or scientific quality measured;vendor efficacy statements remain unvalidated.",
+    "No model training,no portal activation."
+  ],
+  "activatedInPortal": false,
+  "completeStudy": false
+}

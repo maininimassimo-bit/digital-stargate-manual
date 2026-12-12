@@ -1,0 +1,6 @@
+{
+  "schema": "BKL046_DECAM_S12_BIAS_FLAT_FACTORIAL_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "method": "Keep v537 sample grid, geometric limits, matched support, amplifier scalars, fit splits and contrast strata. Test scalar-only, exact bias only, archived dome master only, both, and the same three nontrivial combinations for the two other nights. Alternate bias is that night's archived master bias; alternate flat is that night's mean of the two raw dome exposures. Use declared bias exposure identifiers and verified dome membership to exclude overlaps with the applied calibration. Fit each model independently in the same central blocks and evaluate the same held samples.",
+  "criterion": "Report relative changes versus scalar-only and conditional bias gain versus the corresponding flat-only model in each stratum. A cross-night success concerns membership-disjoint calibrations of the same CCD and filter on the same six scenes; do not infer portable physical radiometry or native qualification."
+}

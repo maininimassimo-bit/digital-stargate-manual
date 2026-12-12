@@ -1,0 +1,31 @@
+{
+  "status": "FROZEN_BEFORE_NATIVE_EXECUTION",
+  "bodySha256": "32f08c0ce459aa9bb8e2ef123016e2d97ed65af1736e4a9b3b2b511dfe9af395",
+  "query": {
+    "RA": 180,
+    "Dec": 30,
+    "radius": 0.2,
+    "magnitudeHigh": 15,
+    "sourceLimit": 256,
+    "normalizeSpectrum": true,
+    "photonFluxUnits": [
+      false,
+      true
+    ]
+  },
+  "predictions": {
+    "energy": "(energy-min(energy))/(max(energy)-min(energy)); quantization and Float32 roundoff allowed",
+    "photon": "native unnormalized photon/max(native unnormalized photon)"
+  },
+  "toleranceAbsolute": 2e-06,
+  "referenceReceipts": [
+    "pi-gaia-dr3sp-energy-query-20261014-v1/receipt.json",
+    "pi-gaia-dr3sp-spectral-query-20261014-v1/receipt.json"
+  ],
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "limits": [
+    "Two matched catalog sources only.",
+    "Tests normalization semantics, not absolute irradiance or catalog scientific accuracy."
+  ]
+}

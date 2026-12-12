@@ -1,0 +1,53 @@
+{
+  "status": "FROZEN_BEFORE_OFFLINE_REFERENCE_PREREQUISITE_TEST",
+  "date": "2026-10-14",
+  "scope": "Offline contract checks for planning a preregistered comparison; no platform activation or scientific acceptance.",
+  "input": {
+    "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\spcc-independent-spectral-reference-discovery-v1\\Inventario-metadati-NGSL-v2-v1.json",
+    "sha256": "62068f8d1eec371b2afe694f2f4d3f57ff01deb4a69a5dc7163363595419f6d5"
+  },
+  "metadataCriteria": {
+    "requiredDataQuality": "good",
+    "maximumAbsoluteSlitOffsetPixels": 0.9,
+    "RAWithinDegrees": [
+      0,
+      360
+    ],
+    "DECWithinDegrees": [
+      -90,
+      90
+    ]
+  },
+  "requiredEvidence": [
+    "verifiedGaiaSourceIdentity",
+    "catalogCalibrationRoleResolved",
+    "heldoutRoleDeclared",
+    "energyFluxUnitsAndConversionVerified",
+    "wavelengthAirVacuumConventionVerified",
+    "velocityReferenceFrameAndShiftVerified",
+    "measuredPassbandAndConditionsAvailable",
+    "spectralResolutionComparisonDefined",
+    "uncertaintyAndCovarianceModelDeclared",
+    "frozenComparisonCriteriaAvailable"
+  ],
+  "outcomeIfComplete": "COMPARISON_PREREQUISITES_COMPLETE_NOT_VALIDATED",
+  "outcomeIfMissing": "NOT_READY_FOR_PHYSICAL_COMPARISON",
+  "noScientificAcceptanceFromOutcome": true,
+  "plannedControls": [
+    "complete artificial metadata passes prerequisite logic only",
+    "each required evidence omitted individually blocks comparison",
+    "suspect quality blocks reference use under this protocol",
+    "missing or offset>.9 blocks",
+    "invalid coordinates block",
+    "original379 records all preserve missing evidence; no sourceIDs invented"
+  ],
+  "nativeAttempts": 0,
+  "newIndependentNoiseImages": 0,
+  "scientificAdmission": false,
+  "platformActivation": false,
+  "limits": [
+    "A true prerequisite flag requires separately verified evidence, not a filename or boolean assertion.",
+    "No fixed source count establishes representativeness or coverage.",
+    "Library STATERR is counting uncertainty; full calibration and correlation model is not supplied by that column alone."
+  ]
+}

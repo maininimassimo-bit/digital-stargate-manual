@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_NGC6440_UVIS1_MASKED_VISIT_DISJOINT_SUPPORT_V1",
+  "independenceCodeSha256": "baa830f432e9dc6b305900a3889d3a58aa88f31dd246ea0daccc771aa4932fcb",
+  "independenceResultSha256": "9a580592be3fc9580f5ae7da3a3aae150fc92d29ba92260f2ad9b99e7cea46c2",
+  "minimumPerSide": 20,
+  "pairScope": "Enumerate all configurations with one calibration pair and two verification pairs chosen from the six frozen UVIS1 pairs. Reject any shared visit or UT date.",
+  "sourceScope": "A calibration source must be clean and absent from all profile, zero-point and successful verification roles on the test side. A masked verification source must be absent from every such calibration-side role. Count a recurring Gaia source once, separately in each masking category.",
+  "testScope": "Evaluate left-only, right-only and both-masked categories separately for Gaussian and Moffat results. Count only originally fitted sources. Keep configurations that fail the minimum. No calibration or interval scoring in this audit."
+}

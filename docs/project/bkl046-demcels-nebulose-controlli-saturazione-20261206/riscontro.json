@@ -1,0 +1,2853 @@
+{
+  "schema": "BKL046_N662_THREE_INDEPENDENT_NEBULAE_SATURATION_FLAGS_V1",
+  "fieldsSha256": "b722e14806faf6282ffe1a4a6b764ac1e43f2016be0c71c193befe1436f4b0c9",
+  "siaHelperSha256": "eaac6324ba13d0e861fe145b99f534a2a3462382bbc387d08b25a55d367e723a",
+  "maskHelperSha256": "3c6ce14c57b08e07cbc1b34a4c78cb66b4ac7457b1c15f9339886dc65ed85ccb",
+  "reports": [
+    {
+      "target": "LMC-SMP-16",
+      "positionDegrees": [
+        75.50795833333332,
+        -69.81511111111111
+      ],
+      "query": "https://astroarchive.noirlab.edu/api/sia/vohdu?POS=75.5079583333,-69.8151111111&SIZE=0.004&VERB=3&format=json",
+      "siaSha256": "4b6b53758cc20b5b282e283a385a505a6fee50f78e31fbfc166c12228e83a781",
+      "unmatchedCandidates": [
+        {
+          "observation": "c4d_190108_053625",
+          "archiveHdu": 45,
+          "available": [
+            "ooi/req",
+            "ooi/vx"
+          ]
+        },
+        {
+          "observation": "c4d_190109_044912",
+          "archiveHdu": 45,
+          "available": [
+            "ooi/req",
+            "ooi/vx"
+          ]
+        }
+      ],
+      "unsupportedArchiveNames": [],
+      "detectorMeasurements": [
+        {
+          "observation": "c4d_190107_050416",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 11,
+          "fullMask": {
+            "name": "c4d_190107_050416_ood_N662_v1.fits.fz",
+            "sha256": "f08ee1da686eda0ac3c586351929723251b61273a5ea8b72a2523f6eedd41211",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/707910bfdb7c540c15999b565d9822f4/",
+            "md5": "707910bfdb7c540c15999b565d9822f4"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 12,
+              "ccdnum": 12,
+              "chip": "S24",
+              "xy": [
+                723.9187555975059,
+                2409.1187339700728
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190107_050416_ooi_N662_v1-corrected-hdu12.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/58966df35072a233df9c130affd0af7f/?hdus=0,12",
+            "sha256": "b9ef3629e0166977e5c43869a1d0200df63e17f0c88a72c14dc108f8eeaefd38"
+          },
+          "measurement": {
+            "detectorXY": [
+              723.9187555975059,
+              2409.1187339700728
+            ],
+            "chip": "S24",
+            "ccdnum": 12,
+            "exposureNumber": 809565,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 11169.6772239335,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 10,
+                "flags": {
+                  "0": 10
+                },
+                "finitePeak": 35611.73828125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 45,
+                "flags": {
+                  "0": 45
+                },
+                "finitePeak": 35611.73828125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 102,
+                "flags": {
+                  "0": 102
+                },
+                "finitePeak": 35611.73828125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 561,
+                "flags": {
+                  "0": 561
+                },
+                "finitePeak": 35611.73828125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190107_051806",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 45,
+          "fullMask": {
+            "name": "c4d_190107_051806_ood_N662_v1.fits.fz",
+            "sha256": "1e84cab1791f8b521589bd3dfc313a527c37c3dee41768b2cc04b57d8534c698",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/d7f9dee66a1352893d2a0c5cd02b6011/",
+            "md5": "d7f9dee66a1352893d2a0c5cd02b6011"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 46,
+              "ccdnum": 46,
+              "chip": "N15",
+              "xy": [
+                1451.9705915677596,
+                2346.760022402787
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190107_051806_ooi_N662_v1-corrected-hdu46.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/0e6401d270150cddfd78de00b4866aa5/?hdus=0,46",
+            "sha256": "b5fd4427ef99620ba8fc2c0bcc279dc91ed48c1dd93b1ce06f64a4dcabf3ac7a"
+          },
+          "measurement": {
+            "detectorXY": [
+              1451.9705915677596,
+              2346.760022402787
+            ],
+            "chip": "N15",
+            "ccdnum": 46,
+            "exposureNumber": 809566,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 9383.60302644843,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 10,
+                "flags": {
+                  "0": 10
+                },
+                "finitePeak": 28140.47265625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 45,
+                "flags": {
+                  "0": 45
+                },
+                "finitePeak": 28140.47265625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 102,
+                "flags": {
+                  "0": 102
+                },
+                "finitePeak": 28140.47265625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 561,
+                "flags": {
+                  "0": 561
+                },
+                "finitePeak": 28140.47265625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190107_054547",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 11,
+          "fullMask": {
+            "name": "c4d_190107_054547_ood_N662_v1.fits.fz",
+            "sha256": "8c284a744b7a7c7f8d359e57b8dafefa72e1f6b50de18bb4e0c32c6f23b8ed94",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/2b8ecdc68d96e4b1081bcd2e18181bb6/",
+            "md5": "2b8ecdc68d96e4b1081bcd2e18181bb6"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 12,
+              "ccdnum": 12,
+              "chip": "S24",
+              "xy": [
+                994.3114053903373,
+                2730.239642414255
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190107_054547_ooi_N662_v1-corrected-hdu12.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/249826cfb2892802fa367c810e93889e/?hdus=0,12",
+            "sha256": "cec271d116c90b62d72611c3cc1fa79a93157f8925bf8e6e856788e00db3aaf8"
+          },
+          "measurement": {
+            "detectorXY": [
+              994.3114053903373,
+              2730.239642414255
+            ],
+            "chip": "S24",
+            "ccdnum": 12,
+            "exposureNumber": 809568,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 11169.6772239335,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 13,
+                "flags": {
+                  "0": 13
+                },
+                "finitePeak": 25490.890625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 46,
+                "flags": {
+                  "0": 46
+                },
+                "finitePeak": 25490.890625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 101,
+                "flags": {
+                  "0": 101
+                },
+                "finitePeak": 25490.890625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 556,
+                "flags": {
+                  "0": 556
+                },
+                "finitePeak": 25490.890625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190107_055937",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 45,
+          "fullMask": {
+            "name": "c4d_190107_055937_ood_N662_v1.fits.fz",
+            "sha256": "dcf4ffdadfdb8309be42fcf9c0fc7e64f001e1e17e77ecadfe5369ac72b608f9",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/c6164ba822aa5030ab1a44bffbc03df8/",
+            "md5": "c6164ba822aa5030ab1a44bffbc03df8"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 46,
+              "ccdnum": 46,
+              "chip": "N15",
+              "xy": [
+                1721.486239428259,
+                2657.7338947165845
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190107_055937_ooi_N662_v1-corrected-hdu46.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/5e9166dbe03b0a00be20f800197be4ab/?hdus=0,46",
+            "sha256": "7b431c2bccd61fb760bcc149eccd92ed1004eb05f3132f4121c6d8de8f08b60b"
+          },
+          "measurement": {
+            "detectorXY": [
+              1721.486239428259,
+              2657.7338947165845
+            ],
+            "chip": "N15",
+            "ccdnum": 46,
+            "exposureNumber": 809569,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 9383.60302644843,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 12,
+                "flags": {
+                  "0": 12
+                },
+                "finitePeak": 29924.556640625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 48,
+                "flags": {
+                  "0": 48
+                },
+                "finitePeak": 29924.556640625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 102,
+                "flags": {
+                  "0": 102
+                },
+                "finitePeak": 29924.556640625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 553,
+                "flags": {
+                  "0": 553
+                },
+                "finitePeak": 29924.556640625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190107_062717",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 11,
+          "fullMask": {
+            "name": "c4d_190107_062717_ood_N662_v1.fits.fz",
+            "sha256": "ad5c3f7890da72237803f09f5fd6baa56fa3aa85800677928c62557edadd47f0",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/7a3d9f12360c364e4ce81a067cc679d6/",
+            "md5": "7a3d9f12360c364e4ce81a067cc679d6"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 12,
+              "ccdnum": 12,
+              "chip": "S24",
+              "xy": [
+                128.07986619846633,
+                2382.9348543370397
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190107_062717_ooi_N662_v1-corrected-hdu12.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/30a39ebc42f3e77f128816fa63f9fa1a/?hdus=0,12",
+            "sha256": "d7973c04d432dba01d6003f82975621de2856a9be852624d29712cea6544ebd3"
+          },
+          "measurement": {
+            "detectorXY": [
+              128.07986619846633,
+              2382.9348543370397
+            ],
+            "chip": "S24",
+            "ccdnum": 12,
+            "exposureNumber": 809571,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 11169.6772239335,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 9,
+                "flags": {
+                  "0": 9
+                },
+                "finitePeak": 29907.927734375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 45,
+                "flags": {
+                  "0": 45
+                },
+                "finitePeak": 29907.927734375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 100,
+                "flags": {
+                  "0": 100
+                },
+                "finitePeak": 29907.927734375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 559,
+                "flags": {
+                  "0": 559
+                },
+                "finitePeak": 29907.927734375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190107_064107",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 45,
+          "fullMask": {
+            "name": "c4d_190107_064107_ood_N662_v1.fits.fz",
+            "sha256": "aad80338a853ddd87a62cee6ff3cce67bd1f369ff42b8de056dbc40441bd97db",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/24bc6f2bd77713b2cf51ff9d34b1655b/",
+            "md5": "24bc6f2bd77713b2cf51ff9d34b1655b"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 46,
+              "ccdnum": 46,
+              "chip": "N15",
+              "xy": [
+                879.2378291042551,
+                2332.398521366201
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190107_064107_ooi_N662_v1-corrected-hdu46.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/8b0168b5070a84e6b7441fcf2cacda82/?hdus=0,46",
+            "sha256": "fe12b239917d1f087320fb27064810162a5a1f4b59c0ffffdb7f3881441bc84f"
+          },
+          "measurement": {
+            "detectorXY": [
+              879.2378291042551,
+              2332.398521366201
+            ],
+            "chip": "N15",
+            "ccdnum": 46,
+            "exposureNumber": 809572,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 4,
+            "scienceHeaderSaturate": 9383.60302644843,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 13,
+                "flags": {
+                  "3": 1,
+                  "4": 12
+                },
+                "finitePeak": 42345.88671875,
+                "saturatedFlag3": 1,
+                "bleedFlag4": 12
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 46,
+                "flags": {
+                  "0": 9,
+                  "3": 1,
+                  "4": 36
+                },
+                "finitePeak": 42345.88671875,
+                "saturatedFlag3": 1,
+                "bleedFlag4": 36
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 102,
+                "flags": {
+                  "0": 53,
+                  "3": 1,
+                  "4": 48
+                },
+                "finitePeak": 42345.88671875,
+                "saturatedFlag3": 1,
+                "bleedFlag4": 48
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 555,
+                "flags": {
+                  "0": 506,
+                  "3": 1,
+                  "4": 48
+                },
+                "finitePeak": 42345.88671875,
+                "saturatedFlag3": 1,
+                "bleedFlag4": 48
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190107_070848",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 11,
+          "fullMask": {
+            "name": "c4d_190107_070848_ood_N662_v1.fits.fz",
+            "sha256": "bf8225193afc5817279787b96064b42389912651605ea0e2ce4326e2b1ed0158",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/14f35ed97c25702305c02ac52fe88fdf/",
+            "md5": "14f35ed97c25702305c02ac52fe88fdf"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 12,
+              "ccdnum": 12,
+              "chip": "S24",
+              "xy": [
+                1261.880391506168,
+                1994.5894006673088
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190107_070848_ooi_N662_v1-corrected-hdu12.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/2df990be28f9c03e62a56d3b48f03c83/?hdus=0,12",
+            "sha256": "60905d48d585ef4ee3bc76f6b0a5406eaaaf640cb3ddea2572c796e5371e653d"
+          },
+          "measurement": {
+            "detectorXY": [
+              1261.880391506168,
+              1994.5894006673088
+            ],
+            "chip": "S24",
+            "ccdnum": 12,
+            "exposureNumber": 809574,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 11169.6772239335,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 11,
+                "flags": {
+                  "0": 11
+                },
+                "finitePeak": 25527.12109375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 45,
+                "flags": {
+                  "0": 45
+                },
+                "finitePeak": 25527.12109375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 103,
+                "flags": {
+                  "0": 103
+                },
+                "finitePeak": 25527.12109375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 560,
+                "flags": {
+                  "0": 559,
+                  "1": 1
+                },
+                "finitePeak": 25527.12109375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190107_072237",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 45,
+          "fullMask": {
+            "name": "c4d_190107_072237_ood_N662_v1.fits.fz",
+            "sha256": "20916d3068ccb8747b617968ad8b826acc3d5a12a7c512037ff114d9d96c6e4a",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/ceea87aaff537ede4e65e274ba0f40ce/",
+            "md5": "ceea87aaff537ede4e65e274ba0f40ce"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 46,
+              "ccdnum": 46,
+              "chip": "N15",
+              "xy": [
+                2032.302881185945,
+                1957.6309613153173
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190107_072237_ooi_N662_v1-corrected-hdu46.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/6064a14286b506c2f10e3e825ad236e7/?hdus=0,46",
+            "sha256": "e781286f01946add85f3e70c02d9ba01e725b2f4e9e069df98d43e789a642b4a"
+          },
+          "failed": {
+            "type": "ValueError",
+            "detail": "Insufficient detector margin for local audit"
+          }
+        },
+        {
+          "observation": "c4d_190108_045241",
+          "exposureSeconds": 30.0,
+          "archiveHduIndexReportedBySia": 11,
+          "fullMask": {
+            "name": "c4d_190108_045241_ood_N662_v1.fits.fz",
+            "sha256": "a5138622bfb0a8b58fa24654e2f8193203b2a2c507230eb6e77ab3c602659c85",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/7f9ece528297c2fd35c4ecda1d7abdbc/",
+            "md5": "7f9ece528297c2fd35c4ecda1d7abdbc"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 12,
+              "ccdnum": 12,
+              "chip": "S24",
+              "xy": [
+                721.7852440581992,
+                2421.1890756263865
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190108_045241_ooi_N662_v1-corrected-hdu12.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/6f698503ddd62eec01500c51d6aee1a3/?hdus=0,12",
+            "sha256": "2095acc8277170a5316f7a1e6a830fce029f5c9e80d5b97f34ae13cff07200c5"
+          },
+          "measurement": {
+            "detectorXY": [
+              721.7852440581992,
+              2421.1890756263865
+            ],
+            "chip": "S24",
+            "ccdnum": 12,
+            "exposureNumber": 809825,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 11169.6591406586,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 11,
+                "flags": {
+                  "0": 11
+                },
+                "finitePeak": 1213.55908203125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 44,
+                "flags": {
+                  "0": 44
+                },
+                "finitePeak": 1213.55908203125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 102,
+                "flags": {
+                  "0": 102
+                },
+                "finitePeak": 1213.55908203125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 560,
+                "flags": {
+                  "0": 559,
+                  "1": 1
+                },
+                "finitePeak": 1213.55908203125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190108_045443",
+          "exposureSeconds": 30.0,
+          "archiveHduIndexReportedBySia": 45,
+          "fullMask": {
+            "name": "c4d_190108_045443_ood_N662_v1.fits.fz",
+            "sha256": "b6593db924895af136c2db495ec7be6b3f85c1bcf4de1a1fdf314f5f61bf6633",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/579af2bf10ea61d016c91c29778001a9/",
+            "md5": "579af2bf10ea61d016c91c29778001a9"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 46,
+              "ccdnum": 46,
+              "chip": "N15",
+              "xy": [
+                1449.7663108339957,
+                2328.087860972622
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190108_045443_ooi_N662_v1-corrected-hdu46.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/8b17c06212c6cffb8022e2d57f9bae3b/?hdus=0,46",
+            "sha256": "b6f5012d90c097036e1d9cae0b7d4bd6a78f13c3ddf9eedcb818cc15caaf91e3"
+          },
+          "measurement": {
+            "detectorXY": [
+              1449.7663108339957,
+              2328.087860972622
+            ],
+            "chip": "N15",
+            "ccdnum": 46,
+            "exposureNumber": 809827,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 9383.92197007004,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 10,
+                "flags": {
+                  "0": 10
+                },
+                "finitePeak": 1486.0400390625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 44,
+                "flags": {
+                  "0": 44
+                },
+                "finitePeak": 1486.0400390625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 102,
+                "flags": {
+                  "0": 102
+                },
+                "finitePeak": 1486.0400390625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 559,
+                "flags": {
+                  "0": 559
+                },
+                "finitePeak": 1486.0400390625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190108_052235",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 11,
+          "fullMask": {
+            "name": "c4d_190108_052235_ood_N662_v1.fits.fz",
+            "sha256": "6910a853e41e26c28a597d4f70ff3f07375e2e60306bf5e63ede004fe505cdc5",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/42ce60ea30f650fc03c386308ebfce78/",
+            "md5": "42ce60ea30f650fc03c386308ebfce78"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 12,
+              "ccdnum": 12,
+              "chip": "S24",
+              "xy": [
+                626.0448701067635,
+                3238.94685454539
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190108_052235_ooi_N662_v1-corrected-hdu12.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/1bc09b23b78b91a96ff9a18f7e852cb6/?hdus=0,12",
+            "sha256": "1c9ba010214f6735d7f9fff4ca27d40183974350ecbddfac5f838f669e9b8658"
+          },
+          "measurement": {
+            "detectorXY": [
+              626.0448701067635,
+              3238.94685454539
+            ],
+            "chip": "S24",
+            "ccdnum": 12,
+            "exposureNumber": 809841,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 11169.6591406586,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 9,
+                "flags": {
+                  "0": 9
+                },
+                "finitePeak": 31024.673828125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 45,
+                "flags": {
+                  "0": 45
+                },
+                "finitePeak": 31024.673828125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 100,
+                "flags": {
+                  "0": 100
+                },
+                "finitePeak": 31024.673828125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 557,
+                "flags": {
+                  "0": 557
+                },
+                "finitePeak": 31024.673828125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190108_060406",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 11,
+          "fullMask": {
+            "name": "c4d_190108_060406_ood_N662_v1.fits.fz",
+            "sha256": "185e819f12129c62a15b595b71434f89c1f930e763c7f41dfce6d0af2db8a62e",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/fd960758aaa10df6774c12d78cca95b3/",
+            "md5": "fd960758aaa10df6774c12d78cca95b3"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 12,
+              "ccdnum": 12,
+              "chip": "S24",
+              "xy": [
+                196.79031664015565,
+                1629.832346765116
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190108_060406_ooi_N662_v1-corrected-hdu12.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/31ac46ac4a295a7083857187b40858e0/?hdus=0,12",
+            "sha256": "43a7541e49b289245ed055c92e877d580c289bd10dbc9f8d0c98e38044ce8da4"
+          },
+          "measurement": {
+            "detectorXY": [
+              196.79031664015565,
+              1629.832346765116
+            ],
+            "chip": "S24",
+            "ccdnum": 12,
+            "exposureNumber": 809844,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 11169.6591406586,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 11,
+                "flags": {
+                  "0": 8,
+                  "1": 3
+                },
+                "finitePeak": 25053.75390625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 44,
+                "flags": {
+                  "0": 37,
+                  "1": 7
+                },
+                "finitePeak": 25053.75390625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 102,
+                "flags": {
+                  "0": 91,
+                  "1": 11
+                },
+                "finitePeak": 25053.75390625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 559,
+                "flags": {
+                  "0": 532,
+                  "1": 27
+                },
+                "finitePeak": 25053.75390625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190108_061756",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 45,
+          "fullMask": {
+            "name": "c4d_190108_061756_ood_N662_v1.fits.fz",
+            "sha256": "d229862740a3d2d58ab6881146c7216e32b8255dd56d460aebdb8f1d137f938f",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/4452f8c6118befc02046e310779f35ad/",
+            "md5": "4452f8c6118befc02046e310779f35ad"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 46,
+              "ccdnum": 46,
+              "chip": "N15",
+              "xy": [
+                982.0508070615388,
+                1619.0952534537942
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190108_061756_ooi_N662_v1-corrected-hdu46.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/afda516d403d34cc636710a8493f4418/?hdus=0,46",
+            "sha256": "d13be6c7a69010ea7724f8cf2333a6d7e53266c1a01623516f590b20b9b37150"
+          },
+          "measurement": {
+            "detectorXY": [
+              982.0508070615388,
+              1619.0952534537942
+            ],
+            "chip": "N15",
+            "ccdnum": 46,
+            "exposureNumber": 809845,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 9383.92197007004,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 9,
+                "flags": {
+                  "0": 9
+                },
+                "finitePeak": 27330.5859375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 45,
+                "flags": {
+                  "0": 45
+                },
+                "finitePeak": 27330.5859375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 100,
+                "flags": {
+                  "0": 100
+                },
+                "finitePeak": 27330.5859375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 556,
+                "flags": {
+                  "0": 556
+                },
+                "finitePeak": 27330.5859375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190109_044812",
+          "exposureSeconds": 30.0,
+          "archiveHduIndexReportedBySia": 11,
+          "fullMask": {
+            "name": "c4d_190109_044812_ood_N662_v1.fits.fz",
+            "sha256": "6963f5f3fddf65fb977944a25d5ce9c6fb36316c3a00f3cf5438b3e51cc04492",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/6b0cc5bd45b685787cc634e98d35a169/",
+            "md5": "6b0cc5bd45b685787cc634e98d35a169"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 12,
+              "ccdnum": 12,
+              "chip": "S24",
+              "xy": [
+                1022.1616102876178,
+                2715.266095220066
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190109_044812_ooi_N662_v1-corrected-hdu12.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/4d226725a742eb5418b369afad15e9c8/?hdus=0,12",
+            "sha256": "2c19242bd98e973340fb73982bb04696b6aabf0552318a6398e2deafe3d9e8f5"
+          },
+          "measurement": {
+            "detectorXY": [
+              1022.1616102876178,
+              2715.266095220066
+            ],
+            "chip": "S24",
+            "ccdnum": 12,
+            "exposureNumber": 810096,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 11169.6281408951,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 11,
+                "flags": {
+                  "0": 11
+                },
+                "finitePeak": 2759.90869140625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 44,
+                "flags": {
+                  "0": 44
+                },
+                "finitePeak": 2759.90869140625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 102,
+                "flags": {
+                  "0": 102
+                },
+                "finitePeak": 2759.90869140625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 559,
+                "flags": {
+                  "0": 559
+                },
+                "finitePeak": 2759.90869140625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190109_045114",
+          "exposureSeconds": 30.0,
+          "archiveHduIndexReportedBySia": 11,
+          "fullMask": {
+            "name": "c4d_190109_045114_ood_N662_v1.fits.fz",
+            "sha256": "c97933f852c04cdb69c5ef4770fae31247b5b9d44383b532a6fc01b4a4aacb59",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/525d8d45701194f19c6bc88cd5cd3f2e/",
+            "md5": "525d8d45701194f19c6bc88cd5cd3f2e"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 12,
+              "ccdnum": 12,
+              "chip": "S24",
+              "xy": [
+                152.8042378145292,
+                2349.309579573562
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190109_045114_ooi_N662_v1-corrected-hdu12.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/b13cbc3be19f4305e6912c94c251981e/?hdus=0,12",
+            "sha256": "b4f09fbc960c464fdfdb1a92795c866ffe2688dfd146430ec48717f29bf12782"
+          },
+          "measurement": {
+            "detectorXY": [
+              152.8042378145292,
+              2349.309579573562
+            ],
+            "chip": "S24",
+            "ccdnum": 12,
+            "exposureNumber": 810099,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 11169.6281408951,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 12,
+                "flags": {
+                  "0": 12
+                },
+                "finitePeak": 2750.260498046875,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 45,
+                "flags": {
+                  "0": 45
+                },
+                "finitePeak": 2750.260498046875,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 102,
+                "flags": {
+                  "0": 102
+                },
+                "finitePeak": 2750.260498046875,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 558,
+                "flags": {
+                  "0": 558
+                },
+                "finitePeak": 2750.260498046875,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190109_045215",
+          "exposureSeconds": 30.0,
+          "archiveHduIndexReportedBySia": 45,
+          "fullMask": {
+            "name": "c4d_190109_045215_ood_N662_v1.fits.fz",
+            "sha256": "50a59156b3a16b6329a45335bb3ea439c574bad04b0f999af2469fee9490dddb",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/759d158931c4eb392a92ea3c30bf5c8f/",
+            "md5": "759d158931c4eb392a92ea3c30bf5c8f"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 46,
+              "ccdnum": 46,
+              "chip": "N15",
+              "xy": [
+                890.3856013694704,
+                2295.452554970451
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190109_045215_ooi_N662_v1-corrected-hdu46.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/f7dbda5f622d670cb922e1e201184085/?hdus=0,46",
+            "sha256": "d8d42f1d6a92d4313c4d3f509df31d6a30f45e27549e9ad1d5509233794bfdf8"
+          },
+          "measurement": {
+            "detectorXY": [
+              890.3856013694704,
+              2295.452554970451
+            ],
+            "chip": "N15",
+            "ccdnum": 46,
+            "exposureNumber": 810100,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 9383.88580011579,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 12,
+                "flags": {
+                  "0": 12
+                },
+                "finitePeak": 2847.488037109375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 47,
+                "flags": {
+                  "0": 47
+                },
+                "finitePeak": 2847.488037109375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 104,
+                "flags": {
+                  "0": 104
+                },
+                "finitePeak": 2847.488037109375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 551,
+                "flags": {
+                  "0": 551
+                },
+                "finitePeak": 2847.488037109375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_200217_044922",
+          "exposureSeconds": 30.0,
+          "archiveHduIndexReportedBySia": 11,
+          "fullMask": {
+            "name": "c4d_200217_044922_ood_N662_v1.fits.fz",
+            "sha256": "baaaf13b280b1c20827e6a38879b2d5e79915e2ec53c9e93ac802140988a1b2f",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/cd29d4c09d267a09f5ce2d8f126c4394/",
+            "md5": "cd29d4c09d267a09f5ce2d8f126c4394"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 12,
+              "ccdnum": 12,
+              "chip": "S24",
+              "xy": [
+                691.8775872066471,
+                2410.94686842424
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_200217_044922_ooi_N662_v1-corrected-hdu12.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/b5194721c6da05c1ab25933232a4a296/?hdus=0,12",
+            "sha256": "6aae2bb883a1db342c2923a3975ccd65861be45f0144dafeedc1fa24aa8d1e02"
+          },
+          "measurement": {
+            "detectorXY": [
+              691.8775872066471,
+              2410.94686842424
+            ],
+            "chip": "S24",
+            "ccdnum": 12,
+            "exposureNumber": 934578,
+            "pipelineVersion": "V4.8.2a",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 52098.130655489,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 10,
+                "flags": {
+                  "0": 10
+                },
+                "finitePeak": 749.7843017578125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 45,
+                "flags": {
+                  "0": 45
+                },
+                "finitePeak": 749.7843017578125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 101,
+                "flags": {
+                  "0": 101
+                },
+                "finitePeak": 749.7843017578125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 559,
+                "flags": {
+                  "0": 559
+                },
+                "finitePeak": 749.7843017578125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_200217_045124",
+          "exposureSeconds": 30.0,
+          "archiveHduIndexReportedBySia": 45,
+          "fullMask": {
+            "name": "c4d_200217_045124_ood_N662_v1.fits.fz",
+            "sha256": "3518c4a5e04ec32e9aaebb0f96652ba9842f46944fb293c0158c670e3849c933",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/32dd7a87629e94bf0c111eb0a9593294/",
+            "md5": "32dd7a87629e94bf0c111eb0a9593294"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 46,
+              "ccdnum": 46,
+              "chip": "N15",
+              "xy": [
+                1453.706902869616,
+                2350.6729708983526
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_200217_045124_ooi_N662_v1-corrected-hdu46.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/cf1db87168595b884e9331ded47d5b53/?hdus=0,46",
+            "sha256": "efcf22e2cb026225a86eee5f722ffb497b82dc6fc9ecda453d89abe23b5eec21"
+          },
+          "measurement": {
+            "detectorXY": [
+              1453.706902869616,
+              2350.6729708983526
+            ],
+            "chip": "N15",
+            "ccdnum": 46,
+            "exposureNumber": 934580,
+            "pipelineVersion": "V4.8.2a",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 40812.2412675864,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 13,
+                "flags": {
+                  "0": 13
+                },
+                "finitePeak": 670.8654174804688,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 47,
+                "flags": {
+                  "0": 47
+                },
+                "finitePeak": 670.8654174804688,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 101,
+                "flags": {
+                  "0": 101
+                },
+                "finitePeak": 670.8654174804688,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 554,
+                "flags": {
+                  "0": 554
+                },
+                "finitePeak": 670.8654174804688,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "target": "LMC-SMP-34",
+      "positionDegrees": [
+        77.57158333333332,
+        -68.80638888888889
+      ],
+      "query": "https://astroarchive.noirlab.edu/api/sia/vohdu?POS=77.5715833333,-68.8063888889&SIZE=0.004&VERB=3&format=json",
+      "siaSha256": "0ef474f54bb077d5a8a5bbdae2745653f4ca2a275ddeb1a0befffb4fcac09ef6",
+      "unmatchedCandidates": [
+        {
+          "observation": "c4d_190108_053625",
+          "archiveHdu": 10,
+          "available": [
+            "ooi/req",
+            "ooi/vx"
+          ]
+        },
+        {
+          "observation": "c4d_190109_044912",
+          "archiveHdu": 10,
+          "available": [
+            "ooi/req",
+            "ooi/vx"
+          ]
+        }
+      ],
+      "unsupportedArchiveNames": [],
+      "detectorMeasurements": [
+        {
+          "observation": "c4d_190107_051806",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 10,
+          "fullMask": {
+            "name": "c4d_190107_051806_ood_N662_v1.fits.fz",
+            "sha256": "1e84cab1791f8b521589bd3dfc313a527c37c3dee41768b2cc04b57d8534c698",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/d7f9dee66a1352893d2a0c5cd02b6011/",
+            "md5": "d7f9dee66a1352893d2a0c5cd02b6011"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 11,
+              "ccdnum": 11,
+              "chip": "S23",
+              "xy": [
+                1146.0292364886427,
+                1653.4421631401876
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190107_051806_ooi_N662_v1-corrected-hdu11.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/0e6401d270150cddfd78de00b4866aa5/?hdus=0,11",
+            "sha256": "1757b87b14ef454ff162bee663037748fd11f5a1c900fb1c4392931f11a61247"
+          },
+          "measurement": {
+            "detectorXY": [
+              1146.0292364886427,
+              1653.4421631401876
+            ],
+            "chip": "S23",
+            "ccdnum": 11,
+            "exposureNumber": 809566,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 11847.045172089,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 12,
+                "flags": {
+                  "0": 12
+                },
+                "finitePeak": 23187.00390625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 44,
+                "flags": {
+                  "0": 44
+                },
+                "finitePeak": 23187.00390625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 104,
+                "flags": {
+                  "0": 104
+                },
+                "finitePeak": 23187.00390625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 559,
+                "flags": {
+                  "0": 559
+                },
+                "finitePeak": 23187.00390625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190107_055937",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 10,
+          "fullMask": {
+            "name": "c4d_190107_055937_ood_N662_v1.fits.fz",
+            "sha256": "dcf4ffdadfdb8309be42fcf9c0fc7e64f001e1e17e77ecadfe5369ac72b608f9",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/c6164ba822aa5030ab1a44bffbc03df8/",
+            "md5": "c6164ba822aa5030ab1a44bffbc03df8"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 11,
+              "ccdnum": 11,
+              "chip": "S23",
+              "xy": [
+                1424.5507069093273,
+                1976.4085372718766
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190107_055937_ooi_N662_v1-corrected-hdu11.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/5e9166dbe03b0a00be20f800197be4ab/?hdus=0,11",
+            "sha256": "90f6c0aabb2e88b40333c9510522502ae7325db3ee4aa34b16a3078f1302f1ae"
+          },
+          "measurement": {
+            "detectorXY": [
+              1424.5507069093273,
+              1976.4085372718766
+            ],
+            "chip": "S23",
+            "ccdnum": 11,
+            "exposureNumber": 809569,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 11847.045172089,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 12,
+                "flags": {
+                  "0": 12
+                },
+                "finitePeak": 24919.2421875,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 48,
+                "flags": {
+                  "0": 48
+                },
+                "finitePeak": 24919.2421875,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 104,
+                "flags": {
+                  "0": 104
+                },
+                "finitePeak": 24919.2421875,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 552,
+                "flags": {
+                  "0": 552
+                },
+                "finitePeak": 24919.2421875,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190107_064107",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 10,
+          "fullMask": {
+            "name": "c4d_190107_064107_ood_N662_v1.fits.fz",
+            "sha256": "aad80338a853ddd87a62cee6ff3cce67bd1f369ff42b8de056dbc40441bd97db",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/24bc6f2bd77713b2cf51ff9d34b1655b/",
+            "md5": "24bc6f2bd77713b2cf51ff9d34b1655b"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 11,
+              "ccdnum": 11,
+              "chip": "S23",
+              "xy": [
+                567.585699908288,
+                1631.470275558117
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190107_064107_ooi_N662_v1-corrected-hdu11.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/8b0168b5070a84e6b7441fcf2cacda82/?hdus=0,11",
+            "sha256": "1bf5f1756bf7cf6c1a18b53f62de7f84e000d49c23973c0949a10517f8ef8e3a"
+          },
+          "measurement": {
+            "detectorXY": [
+              567.585699908288,
+              1631.470275558117
+            ],
+            "chip": "S23",
+            "ccdnum": 11,
+            "exposureNumber": 809572,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 11847.045172089,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 12,
+                "flags": {
+                  "0": 12
+                },
+                "finitePeak": 37063.05859375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 47,
+                "flags": {
+                  "0": 47
+                },
+                "finitePeak": 37063.05859375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 104,
+                "flags": {
+                  "0": 104
+                },
+                "finitePeak": 37063.05859375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 553,
+                "flags": {
+                  "0": 553
+                },
+                "finitePeak": 37063.05859375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190107_072237",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 10,
+          "fullMask": {
+            "name": "c4d_190107_072237_ood_N662_v1.fits.fz",
+            "sha256": "20916d3068ccb8747b617968ad8b826acc3d5a12a7c512037ff114d9d96c6e4a",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/ceea87aaff537ede4e65e274ba0f40ce/",
+            "md5": "ceea87aaff537ede4e65e274ba0f40ce"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 11,
+              "ccdnum": 11,
+              "chip": "S23",
+              "xy": [
+                1706.3503138732322,
+                1237.450121649493
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190107_072237_ooi_N662_v1-corrected-hdu11.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/6064a14286b506c2f10e3e825ad236e7/?hdus=0,11",
+            "sha256": "80b886dd01640d2826e289ac5eee200a0b87e424b25804ebd72d5031f3951995"
+          },
+          "measurement": {
+            "detectorXY": [
+              1706.3503138732322,
+              1237.450121649493
+            ],
+            "chip": "S23",
+            "ccdnum": 11,
+            "exposureNumber": 809575,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 11847.045172089,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 12,
+                "flags": {
+                  "0": 12
+                },
+                "finitePeak": 15828.4892578125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 48,
+                "flags": {
+                  "0": 48
+                },
+                "finitePeak": 15828.4892578125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 104,
+                "flags": {
+                  "0": 104
+                },
+                "finitePeak": 15828.4892578125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 551,
+                "flags": {
+                  "0": 551
+                },
+                "finitePeak": 15828.4892578125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190108_045443",
+          "exposureSeconds": 30.0,
+          "archiveHduIndexReportedBySia": 10,
+          "fullMask": {
+            "name": "c4d_190108_045443_ood_N662_v1.fits.fz",
+            "sha256": "b6593db924895af136c2db495ec7be6b3f85c1bcf4de1a1fdf314f5f61bf6633",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/579af2bf10ea61d016c91c29778001a9/",
+            "md5": "579af2bf10ea61d016c91c29778001a9"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 11,
+              "ccdnum": 11,
+              "chip": "S23",
+              "xy": [
+                1144.6657226916468,
+                1636.4675270006146
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190108_045443_ooi_N662_v1-corrected-hdu11.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/8b17c06212c6cffb8022e2d57f9bae3b/?hdus=0,11",
+            "sha256": "e464c018d28a363357cabb54312682741a6ba060d086e57f0f432e8de154e884"
+          },
+          "measurement": {
+            "detectorXY": [
+              1144.6657226916468,
+              1636.4675270006146
+            ],
+            "chip": "S23",
+            "ccdnum": 11,
+            "exposureNumber": 809827,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 11847.025415096,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 12,
+                "flags": {
+                  "0": 12
+                },
+                "finitePeak": 1238.6181640625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 48,
+                "flags": {
+                  "0": 48
+                },
+                "finitePeak": 1238.6181640625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 104,
+                "flags": {
+                  "0": 104
+                },
+                "finitePeak": 1238.6181640625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 550,
+                "flags": {
+                  "0": 550
+                },
+                "finitePeak": 1238.6181640625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190108_061756",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 10,
+          "fullMask": {
+            "name": "c4d_190108_061756_ood_N662_v1.fits.fz",
+            "sha256": "d229862740a3d2d58ab6881146c7216e32b8255dd56d460aebdb8f1d137f938f",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/4452f8c6118befc02046e310779f35ad/",
+            "md5": "4452f8c6118befc02046e310779f35ad"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 11,
+              "ccdnum": 11,
+              "chip": "S23",
+              "xy": [
+                647.8107408063661,
+                886.7513948583547
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190108_061756_ooi_N662_v1-corrected-hdu11.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/afda516d403d34cc636710a8493f4418/?hdus=0,11",
+            "sha256": "c7da4c74cd9e8b37166c54a108c32eba54e7d4634f9e389ed6f17eb1ee28b633"
+          },
+          "measurement": {
+            "detectorXY": [
+              647.8107408063661,
+              886.7513948583547
+            ],
+            "chip": "S23",
+            "ccdnum": 11,
+            "exposureNumber": 809845,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 11847.025415096,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 11,
+                "flags": {
+                  "0": 11
+                },
+                "finitePeak": 22779.033203125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 44,
+                "flags": {
+                  "0": 44
+                },
+                "finitePeak": 22779.033203125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 101,
+                "flags": {
+                  "0": 101
+                },
+                "finitePeak": 22779.033203125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 556,
+                "flags": {
+                  "0": 556
+                },
+                "finitePeak": 22779.033203125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190109_045215",
+          "exposureSeconds": 30.0,
+          "archiveHduIndexReportedBySia": 10,
+          "fullMask": {
+            "name": "c4d_190109_045215_ood_N662_v1.fits.fz",
+            "sha256": "50a59156b3a16b6329a45335bb3ea439c574bad04b0f999af2469fee9490dddb",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/759d158931c4eb392a92ea3c30bf5c8f/",
+            "md5": "759d158931c4eb392a92ea3c30bf5c8f"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 11,
+              "ccdnum": 11,
+              "chip": "S23",
+              "xy": [
+                582.4980848143605,
+                1599.643864085722
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190109_045215_ooi_N662_v1-corrected-hdu11.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/f7dbda5f622d670cb922e1e201184085/?hdus=0,11",
+            "sha256": "ada63519bca15fa1a01356189ba073e1e213f39e0b14f7509ca57f06670a167a"
+          },
+          "measurement": {
+            "detectorXY": [
+              582.4980848143605,
+              1599.643864085722
+            ],
+            "chip": "S23",
+            "ccdnum": 11,
+            "exposureNumber": 810100,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 11847.2794386003,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 12,
+                "flags": {
+                  "0": 12
+                },
+                "finitePeak": 3001.1806640625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 48,
+                "flags": {
+                  "0": 48
+                },
+                "finitePeak": 3001.1806640625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 104,
+                "flags": {
+                  "0": 104
+                },
+                "finitePeak": 3001.1806640625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 550,
+                "flags": {
+                  "0": 550
+                },
+                "finitePeak": 3001.1806640625,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_200217_045124",
+          "exposureSeconds": 30.0,
+          "archiveHduIndexReportedBySia": 10,
+          "fullMask": {
+            "name": "c4d_200217_045124_ood_N662_v1.fits.fz",
+            "sha256": "3518c4a5e04ec32e9aaebb0f96652ba9842f46944fb293c0158c670e3849c933",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/32dd7a87629e94bf0c111eb0a9593294/",
+            "md5": "32dd7a87629e94bf0c111eb0a9593294"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 11,
+              "ccdnum": 11,
+              "chip": "S23",
+              "xy": [
+                1144.9252175688907,
+                1653.4070244071381
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_200217_045124_ooi_N662_v1-corrected-hdu11.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/cf1db87168595b884e9331ded47d5b53/?hdus=0,11",
+            "sha256": "f586d04c35d63f14a39dbef0845adeec15d60d2457a77912d8255053902902d5"
+          },
+          "measurement": {
+            "detectorXY": [
+              1144.9252175688907,
+              1653.4070244071381
+            ],
+            "chip": "S23",
+            "ccdnum": 11,
+            "exposureNumber": 934580,
+            "pipelineVersion": "V4.8.2a",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 52236.8887015103,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 11,
+                "flags": {
+                  "0": 11
+                },
+                "finitePeak": 823.4786376953125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 45,
+                "flags": {
+                  "0": 45
+                },
+                "finitePeak": 823.4786376953125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 103,
+                "flags": {
+                  "0": 103
+                },
+                "finitePeak": 823.4786376953125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 557,
+                "flags": {
+                  "0": 557
+                },
+                "finitePeak": 823.4786376953125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "target": "LMC-SMP-71",
+      "positionDegrees": [
+        82.63841666666666,
+        -70.744
+      ],
+      "query": "https://astroarchive.noirlab.edu/api/sia/vohdu?POS=82.6384166667,-70.7440000000&SIZE=0.004&VERB=3&format=json",
+      "siaSha256": "6885dcf4c2e6a8f74c7a72728e90736c6348338325215705f102b366d6415b1a",
+      "unmatchedCandidates": [
+        {
+          "observation": "c4d_190109_045522",
+          "archiveHdu": 5,
+          "available": [
+            "ooi/req",
+            "ooi/vx"
+          ]
+        }
+      ],
+      "unsupportedArchiveNames": [],
+      "detectorMeasurements": [
+        {
+          "observation": "c4d_190105_052248",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 2,
+          "fullMask": {
+            "name": "c4d_190105_052248_ood_N662_v1.fits.fz",
+            "sha256": "215960217db4fb8368731930747ce390ee436dcf4de92f7edc5856e8c4cc7bef",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/3a6fed56b51b01147f2c3f832fcf33e6/",
+            "md5": "3a6fed56b51b01147f2c3f832fcf33e6"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 3,
+              "ccdnum": 3,
+              "chip": "S31",
+              "xy": [
+                1933.2670578976904,
+                331.79044775689204
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190105_052248_ooi_N662_v1-corrected-hdu03.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/ac01f3c4e5fa26269cc1ff09b88c77cc/?hdus=0,3",
+            "sha256": "f9b4ac019670f197109fa2943f82247de925cf3a6bd0402d5563dffbecaa5779"
+          },
+          "measurement": {
+            "detectorXY": [
+              1933.2670578976904,
+              331.79044775689204
+            ],
+            "chip": "S31",
+            "ccdnum": 3,
+            "exposureNumber": 809102,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 3,
+            "scienceHeaderSaturate": 10906.8203194591,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 12,
+                "flags": {
+                  "3": 6,
+                  "4": 6
+                },
+                "finitePeak": 53342.82421875,
+                "saturatedFlag3": 6,
+                "bleedFlag4": 6
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 45,
+                "flags": {
+                  "0": 1,
+                  "3": 19,
+                  "4": 25
+                },
+                "finitePeak": 54294.22265625,
+                "saturatedFlag3": 19,
+                "bleedFlag4": 25
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 102,
+                "flags": {
+                  "0": 20,
+                  "3": 24,
+                  "4": 58
+                },
+                "finitePeak": 54294.22265625,
+                "saturatedFlag3": 24,
+                "bleedFlag4": 58
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 559,
+                "flags": {
+                  "0": 468,
+                  "3": 24,
+                  "4": 67
+                },
+                "finitePeak": 54294.22265625,
+                "saturatedFlag3": 24,
+                "bleedFlag4": 67
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190105_062059",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 5,
+          "fullMask": {
+            "name": "c4d_190105_062059_ood_N662_v1.fits.fz",
+            "sha256": "e06ae5cfa78398188e390a58518be3d6336ff0c0fa141572cc657145a943417e",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/9ee2a34354c03c8c86bd1f25a3d5f949/",
+            "md5": "9ee2a34354c03c8c86bd1f25a3d5f949"
+          },
+          "detectorsContainingSource": [],
+          "failed": {
+            "type": "ValueError",
+            "detail": "Source has no unique detector in the full mask"
+          }
+        },
+        {
+          "observation": "c4d_190105_070229",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 5,
+          "fullMask": {
+            "name": "c4d_190105_070229_ood_N662_v1.fits.fz",
+            "sha256": "5acb22ea271d8de918595362b0f3b741c134bbfbd3f4d510b3d76494840eef1c",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/24f6944609e6a025dc0a5afbd282a321/",
+            "md5": "24f6944609e6a025dc0a5afbd282a321"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 6,
+              "ccdnum": 6,
+              "chip": "S27",
+              "xy": [
+                730.3073281168581,
+                2826.5368613320843
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190105_070229_ooi_N662_v1-corrected-hdu06.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/15ebd01ffcaebd6325e5e3ffaa803572/?hdus=0,6",
+            "sha256": "be8a1d52652309b7d9d2646f549b0ccff0cf9edcd9cf165b959b47bf0f1e0b41"
+          },
+          "measurement": {
+            "detectorXY": [
+              730.3073281168581,
+              2826.5368613320843
+            ],
+            "chip": "S27",
+            "ccdnum": 6,
+            "exposureNumber": 809108,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 3,
+            "scienceHeaderSaturate": 11913.2358189278,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 12,
+                "flags": {
+                  "3": 5,
+                  "4": 7
+                },
+                "finitePeak": 49912.6015625,
+                "saturatedFlag3": 5,
+                "bleedFlag4": 7
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 48,
+                "flags": {
+                  "0": 2,
+                  "3": 18,
+                  "4": 28
+                },
+                "finitePeak": 50395.734375,
+                "saturatedFlag3": 18,
+                "bleedFlag4": 28
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 104,
+                "flags": {
+                  "0": 22,
+                  "3": 20,
+                  "4": 62
+                },
+                "finitePeak": 50395.734375,
+                "saturatedFlag3": 20,
+                "bleedFlag4": 62
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 552,
+                "flags": {
+                  "0": 448,
+                  "3": 20,
+                  "4": 84
+                },
+                "finitePeak": 50395.734375,
+                "saturatedFlag3": 20,
+                "bleedFlag4": 84
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190105_074403",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 2,
+          "fullMask": {
+            "name": "c4d_190105_074403_ood_N662_v1.fits.fz",
+            "sha256": "14a70eee548dff9b31f1ca746faa5e564e919ed45bec31f17114845047db2dcb",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/af8c07d9a28844ac34e811f0416c2ac1/",
+            "md5": "af8c07d9a28844ac34e811f0416c2ac1"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 3,
+              "ccdnum": 3,
+              "chip": "S31",
+              "xy": [
+                1841.9548832798737,
+                1105.3764063400738
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190105_074403_ooi_N662_v1-corrected-hdu03.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/f71897dc056edf49b36f9960195f04d6/?hdus=0,3",
+            "sha256": "81ad7d2ba7a0b5f2fd01cb88f32a0a33e79b455bcf20a230197bffff5ae8bb96"
+          },
+          "measurement": {
+            "detectorXY": [
+              1841.9548832798737,
+              1105.3764063400738
+            ],
+            "chip": "S31",
+            "ccdnum": 3,
+            "exposureNumber": 809111,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 4,
+            "scienceHeaderSaturate": 10906.8203194591,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 11,
+                "flags": {
+                  "3": 3,
+                  "4": 8
+                },
+                "finitePeak": 52467.7109375,
+                "saturatedFlag3": 3,
+                "bleedFlag4": 8
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 45,
+                "flags": {
+                  "0": 4,
+                  "3": 14,
+                  "4": 27
+                },
+                "finitePeak": 52679.11328125,
+                "saturatedFlag3": 14,
+                "bleedFlag4": 27
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 102,
+                "flags": {
+                  "0": 29,
+                  "3": 15,
+                  "4": 58
+                },
+                "finitePeak": 52679.11328125,
+                "saturatedFlag3": 15,
+                "bleedFlag4": 58
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 559,
+                "flags": {
+                  "0": 468,
+                  "3": 15,
+                  "4": 76
+                },
+                "finitePeak": 52679.11328125,
+                "saturatedFlag3": 15,
+                "bleedFlag4": 76
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190105_082536",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 5,
+          "fullMask": {
+            "name": "c4d_190105_082536_ood_N662_v1.fits.fz",
+            "sha256": "1f3685a36ec6706eec043499f5eb650c40274cd42b097b0fd8cd4e6d498ce6ec",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/837df10432d77806f03d3aaf594b8e0e/",
+            "md5": "837df10432d77806f03d3aaf594b8e0e"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 6,
+              "ccdnum": 6,
+              "chip": "S27",
+              "xy": [
+                442.68259864956053,
+                3630.519548011806
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190105_082536_ooi_N662_v1-corrected-hdu06.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/9d44951985d58cbac7542108621f7e70/?hdus=0,6",
+            "sha256": "cc973a1adb8ca567970574e90b453852c71677706c09e3e6d36cfd93e007959c"
+          },
+          "measurement": {
+            "detectorXY": [
+              442.68259864956053,
+              3630.519548011806
+            ],
+            "chip": "S27",
+            "ccdnum": 6,
+            "exposureNumber": 809114,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 11913.2358189278,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 12,
+                "flags": {
+                  "0": 12
+                },
+                "finitePeak": 29746.796875,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 48,
+                "flags": {
+                  "0": 48
+                },
+                "finitePeak": 29746.796875,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 104,
+                "flags": {
+                  "0": 104
+                },
+                "finitePeak": 29746.796875,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 553,
+                "flags": {
+                  "0": 553
+                },
+                "finitePeak": 29746.796875,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190108_050102",
+          "exposureSeconds": 30.0,
+          "archiveHduIndexReportedBySia": 5,
+          "fullMask": {
+            "name": "c4d_190108_050102_ood_N662_v1.fits.fz",
+            "sha256": "1c4b6e0f2bc4debb6ed33b004936e11e2edeedb686a11a888d05fb409705f310",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/3e1e3220fbb00ebbeb5b65c3f658aeb2/",
+            "md5": "3e1e3220fbb00ebbeb5b65c3f658aeb2"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 6,
+              "ccdnum": 6,
+              "chip": "S27",
+              "xy": [
+                194.346313847087,
+                3280.405900161409
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190108_050102_ooi_N662_v1-corrected-hdu06.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/ba1850872ab69fbc996fe12773353526/?hdus=0,6",
+            "sha256": "5c73ed9f1b00661d2090e43cab0a36a22d6e394a0a7f8ccc31217c0bf91047c0"
+          },
+          "measurement": {
+            "detectorXY": [
+              194.346313847087,
+              3280.405900161409
+            ],
+            "chip": "S27",
+            "ccdnum": 6,
+            "exposureNumber": 809833,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 11915.0437717358,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 12,
+                "flags": {
+                  "0": 12
+                },
+                "finitePeak": 1753.4447021484375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 48,
+                "flags": {
+                  "0": 48
+                },
+                "finitePeak": 1793.0472412109375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 104,
+                "flags": {
+                  "0": 104
+                },
+                "finitePeak": 1793.0472412109375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 551,
+                "flags": {
+                  "0": 551
+                },
+                "finitePeak": 1793.0472412109375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190108_065924",
+          "exposureSeconds": 800.0,
+          "archiveHduIndexReportedBySia": 5,
+          "fullMask": {
+            "name": "c4d_190108_065924_ood_N662_v1.fits.fz",
+            "sha256": "64d191e6e0ca9644c2cf451633c813a703ee5271178372ecd67c2cb23f1ebe4f",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/ce6022d61bdd3b2546c8001efc402db2/",
+            "md5": "ce6022d61bdd3b2546c8001efc402db2"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 6,
+              "ccdnum": 6,
+              "chip": "S27",
+              "xy": [
+                180.93786592819924,
+                3339.9500846120177
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190108_065924_ooi_N662_v1-corrected-hdu06.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/e3dd5d0fdde18d84f7f3a9b5e927c43f/?hdus=0,6",
+            "sha256": "07cd6435f5958a82cdb466d7e4fd26946cf295be76536d960659109ee4d87abf"
+          },
+          "measurement": {
+            "detectorXY": [
+              180.93786592819924,
+              3339.9500846120177
+            ],
+            "chip": "S27",
+            "ccdnum": 6,
+            "exposureNumber": 809848,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 4,
+            "scienceHeaderSaturate": 11915.0437717358,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 9,
+                "flags": {
+                  "3": 1,
+                  "4": 8
+                },
+                "finitePeak": 46662.19921875,
+                "saturatedFlag3": 1,
+                "bleedFlag4": 8
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 45,
+                "flags": {
+                  "0": 6,
+                  "3": 3,
+                  "4": 36
+                },
+                "finitePeak": 49576.94140625,
+                "saturatedFlag3": 3,
+                "bleedFlag4": 36
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 100,
+                "flags": {
+                  "0": 40,
+                  "3": 3,
+                  "4": 57
+                },
+                "finitePeak": 49576.94140625,
+                "saturatedFlag3": 3,
+                "bleedFlag4": 57
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 557,
+                "flags": {
+                  "0": 494,
+                  "3": 3,
+                  "4": 60
+                },
+                "finitePeak": 49576.94140625,
+                "saturatedFlag3": 3,
+                "bleedFlag4": 60
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_190109_045823",
+          "exposureSeconds": 30.0,
+          "archiveHduIndexReportedBySia": 2,
+          "fullMask": {
+            "name": "c4d_190109_045823_ood_N662_v1.fits.fz",
+            "sha256": "83e7b82fea386450385f9d51993f9d85ca3199df55880506241659904e8d468d",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/0bf0be5da29d8bccc6675112e6d716bf/",
+            "md5": "0bf0be5da29d8bccc6675112e6d716bf"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 3,
+              "ccdnum": 3,
+              "chip": "S31",
+              "xy": [
+                1860.4838329675204,
+                1095.1987321387544
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_190109_045823_ooi_N662_v1-corrected-hdu03.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/ebe00fd9f132b2b9624409d79d615429/?hdus=0,3",
+            "sha256": "8cb5d58c49456feec1b7cd5738817834436b8efc9e45b882f5e0aa3df3daff37"
+          },
+          "measurement": {
+            "detectorXY": [
+              1860.4838329675204,
+              1095.1987321387544
+            ],
+            "chip": "S31",
+            "ccdnum": 3,
+            "exposureNumber": 810106,
+            "pipelineVersion": "V4.1",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 10907.4841807541,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 12,
+                "flags": {
+                  "0": 12
+                },
+                "finitePeak": 3282.747314453125,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 46,
+                "flags": {
+                  "0": 46
+                },
+                "finitePeak": 3298.022216796875,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 102,
+                "flags": {
+                  "0": 102
+                },
+                "finitePeak": 3298.022216796875,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 559,
+                "flags": {
+                  "0": 559
+                },
+                "finitePeak": 3298.022216796875,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        },
+        {
+          "observation": "c4d_200217_045720",
+          "exposureSeconds": 30.0,
+          "archiveHduIndexReportedBySia": 5,
+          "fullMask": {
+            "name": "c4d_200217_045720_ood_N662_v1.fits.fz",
+            "sha256": "3e9adb3fb1d889a2a8ac9bf0d72fc0068b877e8951c53fa77e2ab046fec3ff80",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/80934358b75d5ea18b3e539feae4ea0c/",
+            "md5": "80934358b75d5ea18b3e539feae4ea0c"
+          },
+          "detectorsContainingSource": [
+            {
+              "actualFitsHduIndex": 6,
+              "ccdnum": 6,
+              "chip": "S27",
+              "xy": [
+                169.3363663443124,
+                3287.9036432112944
+              ]
+            }
+          ],
+          "scienceDetector": {
+            "name": "c4d_200217_045720_ooi_N662_v1-corrected-hdu06.fits",
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/f9c8134904dd28745e794b053fb6123d/?hdus=0,6",
+            "sha256": "c10d41da24539e7d661d1acdbfb2e1797578f4614ad1fdef5e84f9852fe442cd"
+          },
+          "measurement": {
+            "detectorXY": [
+              169.3363663443124,
+              3287.9036432112944
+            ],
+            "chip": "S27",
+            "ccdnum": 6,
+            "exposureNumber": 934586,
+            "pipelineVersion": "V4.8.2a",
+            "maskAtNearestPixel": 0,
+            "scienceHeaderSaturate": 48585.7622937295,
+            "maskMetrics": [
+              {
+                "radiusArcsec": 0.5,
+                "totalPixels": 11,
+                "flags": {
+                  "0": 11
+                },
+                "finitePeak": 1589.2503662109375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1,
+                "totalPixels": 44,
+                "flags": {
+                  "0": 44
+                },
+                "finitePeak": 1589.2503662109375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 1.5,
+                "totalPixels": 102,
+                "flags": {
+                  "0": 102
+                },
+                "finitePeak": 1589.2503662109375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              },
+              {
+                "radiusArcsec": 3.5,
+                "totalPixels": 561,
+                "flags": {
+                  "0": 561
+                },
+                "finitePeak": 1589.2503662109375,
+                "saturatedFlag3": 0,
+                "bleedFlag4": 0
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "exactStackContributionListVerified": false,
+  "scientificClosure": false
+}

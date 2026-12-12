@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_M83_S12_CALIBRATION_RESIDUAL_V1",
+  "v315Sha256": "1c135b1a04392583d5fcf24386f415258b60ca0b7a80d6f32b1fecf6f0f55b5e",
+  "selection": "Three exact M83 RAW/InstCal exposures and four S12 sources. Reproduce v315 overscan, unit bias and master flat. Never edit InstCal.",
+  "fit": "Per visit and raw amplifier, fit InstCal = offset + scale * corrected RAW on fixed detector tiles (64x64; native x centers 256,768,1280,1792 and y centers 512,1536,2560,3584). Use only common finite DQ-zero unsaturated pixels. Mask a circle of radius 16 px around each held-out stellar aperture. Fit iteratively with an intercept and 4 times robust MAD rejection for up to three updates; require at least 500 points and nonzero predictor variance.",
+  "test": "Measure predicted and actual InstCal apertures using the frozen v298 aperture and background. Require the corrected RAW and InstCal baseline fluxes to replay v315 exactly. Compare relative flux and maximum and median contrast double differences. Report prediction failures and flag patches crossing the amplifier boundary.",
+  "limits": "The data pairs share the recorded photons. This tests a scalar model of reduction differences with stellar apertures excluded from fitting. Offset and scale are empirical for these visits and detector; the result does not calibrate absolute gain or identify other pipeline components."
+}

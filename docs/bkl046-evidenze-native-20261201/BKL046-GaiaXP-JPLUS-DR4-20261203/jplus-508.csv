@@ -1,0 +1,2 @@
+#SELECT TOP 32 tile_id,number,alpha_j2000,delta_j2000,class_star,mag_aper_cor_3_0,mag_err_aper_cor_3_0,flags,mask_flags,norm_wmap_val FROM jplus.MagABDualObj WHERE 1=CONTAINS(POINT('ICRS',alpha_j2000,delta_j2000),CIRCLE('ICRS',179.0496669035,29.3210824331,0.001388888889))
+"TILE_ID","NUMBER","ALPHA_J2000","DELTA_J2000","CLASS_STAR","MAG_APER_COR_3_0","MAG_ERR_APER_COR_3_0","FLAGS","MASK_FLAGS","NORM_WMAP_VAL"

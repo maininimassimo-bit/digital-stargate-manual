@@ -1,0 +1,47 @@
+{
+  "schema": "BKL051_F06_PREPARE_STAGED_NO_START_REPLAY_V1",
+  "host": "DSG-SHARED",
+  "requiredFreeBytes": 3376300032,
+  "freeBefore": 4187938816,
+  "freeAfter": 4185477120,
+  "compression": [
+    {
+      "kind": "Compressione NTFS di un disco di prova CALACS concluso",
+      "sha256": "DA79CBB81489CC6EFE08F26D0F34800DD680F82AE7304975756F067634780730",
+      "logicalBytes": 3221225472,
+      "freed": 2113576960,
+      "attributesAfter": "Archive, Compressed"
+    },
+    {
+      "kind": "Compressione NTFS di un disco di prova UVIS concluso",
+      "sha256": "DDB110214A201C313DE8FAF0F7FBF2F83A9C3CBD21EA50F103EED58D77E3A9ED",
+      "logicalBytes": 1073741824,
+      "freed": 1065320448,
+      "attributesAfter": "Archive, Compressed"
+    }
+  ],
+  "stageReport": {
+    "bootstrapModules": 125,
+    "reviewSubjectSha256": "0020a3cd3e8fe04d37517632adc20a3f8676c7ceff5c31e6f21453d9da731892",
+    "wrongSignedPlan": {
+      "rejected": true,
+      "reportedFault": "F06_PARENT_SIGNATURES_OR_SCOPE"
+    },
+    "exactSignedPlan": {
+      "staged": true,
+      "inputsHeld": 5,
+      "released": true
+    },
+    "commands": [
+      "STATUS",
+      "PREPARE",
+      "EXIT"
+    ],
+    "ephemeralKeys": true,
+    "syntheticCoordinatorRecords": true,
+    "nativeAdmissionRequested": false,
+    "pixInsightStarted": false
+  },
+  "canonicalR4BeforeAfterSha256": "DD924326222921E870FF0D2DFEB41D82F353358127F3F5000EA76C7ED24107A9",
+  "canonicalProcessInventoryUnchanged": true
+}

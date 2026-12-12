@@ -1,0 +1,14 @@
+{
+  "schema": "BKL046_DECAM_NGC2207_CALIBRATED_SIX_NIGHTS_V1",
+  "archiveZeroPoints": "d9a880a326ab2e595001225d860fdd48e393ac32d72f62ba618141f8894cb03d",
+  "fluxScale": "6511f10f3b38623048c3ed22d17a079402f62bf445b9f4e22a16e7d5a7cfbb5a",
+  "source444Plan": "363bf8742aa7a92e0107320d9ebcdcb340eb1325eba0607ecdc868f761843569",
+  "source444Code": "3a2783fa918bafe86933272ab2136f55397b66b62192382055ca60215212d08c",
+  "v443Result": "69a82aaae6d5efb3a8a31a4fd63d278e7ce478f73c59ec5c87cf2024d465dc09",
+  "v443Plan": "97e83727972fff76332fe31de3e2f95ec52c3ef5c3b32f8e92090ccbaa58ef7c",
+  "v443Code": "57f22350196670099f688fd9eaa5c26cad065f95e4dfa9d92460d9b9f71d9662",
+  "targetNight": "2022-01-22",
+  "treatment": "Only if all 16 v447 cells pass, take the published PS1 MAGZERO per band from the exact sky-subtracted target exposure. Apply it in the residual calculation to the native-grid F5 InstCal measurements. Leave all FITS unchanged. Reproduce v443 for the other five nights.",
+  "criterion": "Run the frozen held-CCD g-only and both-band checks and v443 temporal comparisons on all 590 common stars and six nights. Report CCD-night and programme results and original and recovered calibration provenance. Use no new fit or recut beyond the already declared medians.",
+  "limits": "Transferred header zero points for the verified aperture scale and selected CCDs; relative comparison against SkyMapper and temporal repeatability. This does not independently establish absolute passband calibration or PixInsight-native validation."
+}

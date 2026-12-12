@@ -1,0 +1,76 @@
+{
+  "status": "FROZEN_BEFORE_NATIVE_ZERO_MAD_BACKGROUND_ATTEMPTS",
+  "parentInput": {
+    "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\spcc-controlled-input-v1\\pixels-rgb.npy",
+    "sha256": "7132c60975b4ded3d9f5c04a9c007a853c0cf6bee98f2bbc514390782daeaabd"
+  },
+  "priorNeutralizationDisabledBaseline": [
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-spcc-gaussian-psf-20261014-v1\\input.xisf",
+      "sha256": "3f57857522ff9fccb11f290e602ebead39167385d941e86bad3b0eab3bc1d3f3"
+    },
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-spcc-gaussian-psf-20261014-v1\\output.xisf",
+      "sha256": "8934b5eab32ded2fbb072fd401fc84ad9eb05216eb24595869de144d458ddf58"
+    },
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-spcc-gaussian-psf-20261014-v1\\parameters.js",
+      "sha256": "20a74bc925541c889771b302a32b7f9e52025c4b672d5251d48ba57a30f4b3d9"
+    },
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-spcc-gaussian-psf-20261014-v1\\receipt.json",
+      "sha256": "ef5b1045e59b3aafd3d53dbb8a7f22310994a79a2d79479876db17ebd42b040f"
+    }
+  ],
+  "statisticsBeforeCalibration": [
+    {
+      "channel": 0,
+      "median": 0.019999999552965164,
+      "MAD": 0.0,
+      "strictMedianMADIntervalSupport": 0
+    },
+    {
+      "channel": 1,
+      "median": 0.019999999552965164,
+      "MAD": 0.0,
+      "strictMedianMADIntervalSupport": 0
+    },
+    {
+      "channel": 2,
+      "median": 0.019999999552965164,
+      "MAD": 0.0,
+      "strictMedianMADIntervalSupport": 0
+    }
+  ],
+  "plannedAttempts": [
+    {
+      "id": "zero-mad-apply",
+      "neutralizeBackground": true,
+      "applyCalibration": true
+    },
+    {
+      "id": "zero-mad-calculate-only",
+      "neutralizeBackground": true,
+      "applyCalibration": false
+    }
+  ],
+  "fixedParameters": {
+    "PSF": "Gaussian0",
+    "growth": 1.25,
+    "backgroundReferenceViewId": "",
+    "backgroundUseROI": false,
+    "backgroundLow": -2.8,
+    "backgroundHigh": 2.0
+  },
+  "purpose": "Probe installedzeroMAD background branch andapplyCalibration sideeffects;modeltheory hasemptystrictmedianMAD interval, nativebehavior notassumed.",
+  "newIndependentNoiseImages": 0,
+  "independentAstronomicalScenes": 0,
+  "baselineNativeRerunPlanned": false,
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "limits": [
+    "Same noiselesspoint-sampled Gaiafixture; no diffuse-sky preservation orreal-image uncertainty validation.",
+    "Apply versuscalculateonly isdistinctprocess branch; changesinoutput/readouts neednot proveinternalimplementationcause.",
+    "Ifrefused,retainreceipt andexactrollback/partialoutput state; terminal0 notsuccess."
+  ]
+}

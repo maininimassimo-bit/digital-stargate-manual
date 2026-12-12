@@ -1,0 +1,415 @@
+{
+  "exactHistoricalRuntime": false,
+  "graphSha256": "6e3847226f5bb89b5351bb99f482f379910c647ac28c22a27ae4c7841afe9255",
+  "historicalSerialSeconds": 7837.0,
+  "idealDependencyBoundSeconds": 3374.0,
+  "logSha256": "c2caec4efa2dd221b70891f1b3b0bd3e234b4c96b74d2f5f64e62d29a75a1b39",
+  "nativeRecipeExecuted": false,
+  "orderedCommands": [
+    {
+      "argv": [
+        "esorex",
+        "--time",
+        "--output-dir=/qc/muse_ph3/work/MUSE.2014-08-19T08:39:12.569.ab",
+        "--suppress-prefix",
+        "--no-checksum",
+        "--no-datamd5",
+        "--check-sof-exist",
+        "muse_scibasic",
+        "--nifu=-1",
+        "sof"
+      ],
+      "historicalTiming": {
+        "logLine": 553,
+        "seconds": 139.0
+      },
+      "id": "MUSE.2014-08-19T08:39:12.569",
+      "launcher": [
+        "/opt/likwid/bin/likwid-pin",
+        "-c",
+        "0-24"
+      ],
+      "logLine": 66,
+      "requiresStages": []
+    },
+    {
+      "argv": [
+        "esorex",
+        "--time",
+        "--output-dir=/qc/muse_ph3/work/MUSE.2014-08-19T08:39:12.569_sky.ab",
+        "--suppress-prefix",
+        "--no-checksum",
+        "--no-datamd5",
+        "--check-sof-exist",
+        "muse_create_sky",
+        "sof"
+      ],
+      "effectiveFromLog": {
+        "cosmicRejection": {
+          "logLine": 650,
+          "sigma": 15.0,
+          "statistic": "median"
+        },
+        "resampling": {
+          "fraction": [
+            0.6,
+            0.6,
+            0.6
+          ],
+          "ld": 1,
+          "logLine": 651,
+          "method": "drizzle"
+        }
+      },
+      "historicalTiming": {
+        "logLine": 669,
+        "seconds": 436.0
+      },
+      "id": "MUSE.2014-08-19T08:39:12.569_sky",
+      "launcher": [],
+      "logLine": 616,
+      "requiresStages": [
+        "MUSE.2014-08-19T08:39:12.569"
+      ]
+    },
+    {
+      "argv": [
+        "esorex",
+        "--time",
+        "--output-dir=/qc/muse_ph3/work/MUSE.2014-08-19T09:10:05.503.ab",
+        "--suppress-prefix",
+        "--no-checksum",
+        "--no-datamd5",
+        "--check-sof-exist",
+        "muse_scibasic",
+        "--nifu=-1",
+        "sof"
+      ],
+      "historicalTiming": {
+        "logLine": 1208,
+        "seconds": 225.0
+      },
+      "id": "MUSE.2014-08-19T09:10:05.503",
+      "launcher": [
+        "/opt/likwid/bin/likwid-pin",
+        "-c",
+        "0-24"
+      ],
+      "logLine": 721,
+      "requiresStages": [
+        "MUSE.2014-08-19T08:39:12.569_sky"
+      ]
+    },
+    {
+      "argv": [
+        "esorex",
+        "--time",
+        "--output-dir=/qc/muse_ph3/work/MUSE.2014-08-19T09:21:26.136.ab",
+        "--suppress-prefix",
+        "--no-checksum",
+        "--no-datamd5",
+        "--check-sof-exist",
+        "muse_scibasic",
+        "--nifu=-1",
+        "sof"
+      ],
+      "historicalTiming": {
+        "logLine": 1748,
+        "seconds": 201.0
+      },
+      "id": "MUSE.2014-08-19T09:21:26.136",
+      "launcher": [
+        "/opt/likwid/bin/likwid-pin",
+        "-c",
+        "0-24"
+      ],
+      "logLine": 1260,
+      "requiresStages": [
+        "MUSE.2014-08-19T08:39:12.569_sky"
+      ]
+    },
+    {
+      "argv": [
+        "esorex",
+        "--time",
+        "--output-dir=/qc/muse_ph3/work/MUSE.2014-08-19T09:32:45.366.ab",
+        "--suppress-prefix",
+        "--no-checksum",
+        "--no-datamd5",
+        "--check-sof-exist",
+        "muse_scibasic",
+        "--nifu=-1",
+        "sof"
+      ],
+      "historicalTiming": {
+        "logLine": 2288,
+        "seconds": 197.0
+      },
+      "id": "MUSE.2014-08-19T09:32:45.366",
+      "launcher": [
+        "/opt/likwid/bin/likwid-pin",
+        "-c",
+        "0-24"
+      ],
+      "logLine": 1800,
+      "requiresStages": [
+        "MUSE.2014-08-19T08:39:12.569_sky"
+      ]
+    },
+    {
+      "argv": [
+        "esorex",
+        "--time",
+        "--output-dir=/qc/muse_ph3/work/MUSE.2014-08-19T09:44:05.439.ab",
+        "--suppress-prefix",
+        "--no-checksum",
+        "--no-datamd5",
+        "--check-sof-exist",
+        "muse_scibasic",
+        "--nifu=-1",
+        "sof"
+      ],
+      "historicalTiming": {
+        "logLine": 2828,
+        "seconds": 199.0
+      },
+      "id": "MUSE.2014-08-19T09:44:05.439",
+      "launcher": [
+        "/opt/likwid/bin/likwid-pin",
+        "-c",
+        "0-24"
+      ],
+      "logLine": 2340,
+      "requiresStages": [
+        "MUSE.2014-08-19T08:39:12.569_sky"
+      ]
+    },
+    {
+      "argv": [
+        "esorex",
+        "--time",
+        "--output-dir=/qc/muse_ph3/work/MUSE.2014-08-19T09:10:05.503_pst.ab",
+        "--suppress-prefix",
+        "--no-checksum",
+        "--no-datamd5",
+        "--check-sof-exist",
+        "muse_scipost",
+        "--skymethod=subtract-model",
+        "--save=individual,stacked,cube,skymodel",
+        "--format=sdpCube",
+        "sof"
+      ],
+      "effectiveFromLog": {
+        "cosmicRejection": {
+          "logLine": 2942,
+          "sigma": 15.0,
+          "statistic": "median"
+        },
+        "resampling": {
+          "fraction": [
+            0.8,
+            0.8,
+            0.8
+          ],
+          "ld": 1,
+          "logLine": 2943,
+          "method": "drizzle"
+        }
+      },
+      "historicalTiming": {
+        "logLine": 2955,
+        "seconds": 1320.0
+      },
+      "id": "MUSE.2014-08-19T09:10:05.503_pst",
+      "launcher": [],
+      "logLine": 2896,
+      "requiresStages": [
+        "MUSE.2014-08-19T08:39:12.569_sky",
+        "MUSE.2014-08-19T09:10:05.503"
+      ]
+    },
+    {
+      "argv": [
+        "esorex",
+        "--time",
+        "--output-dir=/qc/muse_ph3/work/MUSE.2014-08-19T09:21:26.136_pst.ab",
+        "--suppress-prefix",
+        "--no-checksum",
+        "--no-datamd5",
+        "--check-sof-exist",
+        "muse_scipost",
+        "--skymethod=subtract-model",
+        "--save=individual,stacked,cube,skymodel",
+        "--format=sdpCube",
+        "sof"
+      ],
+      "effectiveFromLog": {
+        "cosmicRejection": {
+          "logLine": 3072,
+          "sigma": 15.0,
+          "statistic": "median"
+        },
+        "resampling": {
+          "fraction": [
+            0.8,
+            0.8,
+            0.8
+          ],
+          "ld": 1,
+          "logLine": 3073,
+          "method": "drizzle"
+        }
+      },
+      "historicalTiming": {
+        "logLine": 3085,
+        "seconds": 1250.0
+      },
+      "id": "MUSE.2014-08-19T09:21:26.136_pst",
+      "launcher": [],
+      "logLine": 3026,
+      "requiresStages": [
+        "MUSE.2014-08-19T08:39:12.569_sky",
+        "MUSE.2014-08-19T09:21:26.136"
+      ]
+    },
+    {
+      "argv": [
+        "esorex",
+        "--time",
+        "--output-dir=/qc/muse_ph3/work/MUSE.2014-08-19T09:32:45.366_pst.ab",
+        "--suppress-prefix",
+        "--no-checksum",
+        "--no-datamd5",
+        "--check-sof-exist",
+        "muse_scipost",
+        "--skymethod=subtract-model",
+        "--save=individual,stacked,cube,skymodel",
+        "--format=sdpCube",
+        "sof"
+      ],
+      "effectiveFromLog": {
+        "cosmicRejection": {
+          "logLine": 3202,
+          "sigma": 15.0,
+          "statistic": "median"
+        },
+        "resampling": {
+          "fraction": [
+            0.8,
+            0.8,
+            0.8
+          ],
+          "ld": 1,
+          "logLine": 3203,
+          "method": "drizzle"
+        }
+      },
+      "historicalTiming": {
+        "logLine": 3215,
+        "seconds": 1270.0
+      },
+      "id": "MUSE.2014-08-19T09:32:45.366_pst",
+      "launcher": [],
+      "logLine": 3156,
+      "requiresStages": [
+        "MUSE.2014-08-19T08:39:12.569_sky",
+        "MUSE.2014-08-19T09:32:45.366"
+      ]
+    },
+    {
+      "argv": [
+        "esorex",
+        "--time",
+        "--output-dir=/qc/muse_ph3/work/MUSE.2014-08-19T09:44:05.439_pst.ab",
+        "--suppress-prefix",
+        "--no-checksum",
+        "--no-datamd5",
+        "--check-sof-exist",
+        "muse_scipost",
+        "--skymethod=subtract-model",
+        "--save=individual,stacked,cube,skymodel",
+        "--format=sdpCube",
+        "sof"
+      ],
+      "effectiveFromLog": {
+        "cosmicRejection": {
+          "logLine": 3332,
+          "sigma": 15.0,
+          "statistic": "median"
+        },
+        "resampling": {
+          "fraction": [
+            0.8,
+            0.8,
+            0.8
+          ],
+          "ld": 1,
+          "logLine": 3333,
+          "method": "drizzle"
+        }
+      },
+      "historicalTiming": {
+        "logLine": 3345,
+        "seconds": 1420.0
+      },
+      "id": "MUSE.2014-08-19T09:44:05.439_pst",
+      "launcher": [],
+      "logLine": 3286,
+      "requiresStages": [
+        "MUSE.2014-08-19T08:39:12.569_sky",
+        "MUSE.2014-08-19T09:44:05.439"
+      ]
+    },
+    {
+      "argv": [
+        "esorex",
+        "--time",
+        "--output-dir=/qc/muse_ph3/work/MUSE.2014-08-19T09:10:05.503_tpl.ab",
+        "--suppress-prefix",
+        "--no-checksum",
+        "--no-datamd5",
+        "--check-sof-exist",
+        "muse_exp_combine",
+        "--format=sdpCube",
+        "--save=cube,combined",
+        "sof"
+      ],
+      "effectiveFromLog": {
+        "cosmicRejection": {
+          "logLine": 3437,
+          "sigma": 10.0,
+          "statistic": "median"
+        },
+        "resampling": {
+          "fraction": [
+            0.6,
+            0.6,
+            0.6
+          ],
+          "ld": 1,
+          "logLine": 3438,
+          "method": "drizzle"
+        }
+      },
+      "historicalTiming": {
+        "logLine": 3448,
+        "seconds": 1180.0
+      },
+      "id": "MUSE.2014-08-19T09:10:05.503_tpl",
+      "launcher": [
+        "/opt/likwid/bin/likwid-pin",
+        "-c",
+        "0-24"
+      ],
+      "logLine": 3392,
+      "requiresStages": [
+        "MUSE.2014-08-19T09:10:05.503_pst",
+        "MUSE.2014-08-19T09:21:26.136_pst",
+        "MUSE.2014-08-19T09:32:45.366_pst",
+        "MUSE.2014-08-19T09:44:05.439_pst"
+      ]
+    }
+  ],
+  "schema": "BKL046_A826_HISTORICAL_RUNTIME_PARAMETERS_V1",
+  "timingScope": "Historical recipe durations. Dependency-only bound ignores resources and scheduling overhead."
+}

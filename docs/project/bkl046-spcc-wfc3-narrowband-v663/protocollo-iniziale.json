@@ -1,0 +1,13 @@
+{
+  "schema": "BKL046-SPCC-WFC3-narrowband-v663",
+  "archive": "https://www.stsci.edu/files/live/sites/www/files/home/hst/instrumentation/wfc3/performance/throughputs/_documents/UVIS.zip",
+  "archiveSha256": "573fa11667da5501801d2d4cd92f3a7686e8069b4a37bd8c80acc759dc792e8e",
+  "filters": ["f502n", "f656n", "f673n"],
+  "chips": ["uvis1", "uvis2"],
+  "comparisonRangeNm": [336, 1020],
+  "denseStepNm": 0.2,
+  "photometry": "Integral of wavelength times throughput times FLAM, clipping both spectra to common coverage with no extrapolation",
+  "offRange": "Report missing geometric photon-kernel support across the entire tabulation. Does not bound missing stellar signal.",
+  "inputs": "Same nine Gaia DR3 and STIS NGSL v2 spectra as v660, no flux renormalization and no smoothing",
+  "limitedScope": "Reference-epoch STScI response and nine existing stars. No filter transfer to PixInsight, measured WFC3 counts, independent calibration guarantee or acceptance threshold."
+}

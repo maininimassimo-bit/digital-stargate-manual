@@ -1,0 +1,189 @@
+{
+  "schema": "BKL046-NGC1850-CTE-domain-v670",
+  "planSha256": "8b40d8bbd63711aac90f41933e00522e698f0c04469676d6267e973341e40a78",
+  "frames": [
+    {
+      "filter": "F656N",
+      "dataset": "ibch01ttq",
+      "scienceRows": 1024,
+      "rawRows": 1024,
+      "rawColumns": 1024,
+      "amplifier": "C",
+      "seconds": 155.0,
+      "mjd": 55391.55170465,
+      "darkTime": 158.723295,
+      "darkFile": "iref$55515589i_drk.fits",
+      "flatFile": "zcv2054di_pfl.fits",
+      "noPixelCteCorrectionRecorded": true
+    },
+    {
+      "filter": "F502N",
+      "dataset": "ibch01tvq",
+      "scienceRows": 1024,
+      "rawRows": 1024,
+      "rawColumns": 1024,
+      "amplifier": "C",
+      "seconds": 22.0,
+      "mjd": 55391.55651947,
+      "darkTime": 25.923296,
+      "darkFile": "iref$55515589i_drk.fits",
+      "flatFile": "zcv20544i_pfl.fits",
+      "noPixelCteCorrectionRecorded": true
+    },
+    {
+      "filter": "F673N",
+      "dataset": "ibch01u9q",
+      "scienceRows": 1024,
+      "rawRows": 1024,
+      "rawColumns": 1024,
+      "amplifier": "C",
+      "seconds": 21.0,
+      "mjd": 55391.57906576,
+      "darkTime": 24.707297,
+      "darkFile": "iref$55515589i_drk.fits",
+      "flatFile": "zcv2054hi_pfl.fits",
+      "noPixelCteCorrectionRecorded": true
+    }
+  ],
+  "measurements": {
+    "4661271072268077952": {
+      "F656N": {
+        "filter": "F656N",
+        "electrons3px": 8441.145092430115,
+        "parallelTransferRowsApprox": 1343.6723217435174,
+        "skyPlusDarkExpTime": 0.9546838998794556,
+        "skyPlusDarkDarkTime": 0.9597547054290771,
+        "monitorScenarios": [],
+        "withinMonitorFluxRange": true
+      },
+      "F502N": {
+        "filter": "F502N",
+        "electrons3px": 11343.264468036765,
+        "parallelTransferRowsApprox": 1343.100332588188,
+        "skyPlusDarkExpTime": -0.6562232375144958,
+        "skyPlusDarkDarkTime": -0.6513859033584595,
+        "monitorScenarios": [],
+        "withinMonitorFluxRange": true
+      },
+      "F673N": {
+        "filter": "F673N",
+        "electrons3px": 8548.933450447681,
+        "parallelTransferRowsApprox": 1343.219855507802,
+        "skyPlusDarkExpTime": -0.5195773839950562,
+        "skyPlusDarkDarkTime": -0.5170818567276001,
+        "monitorScenarios": [],
+        "withinMonitorFluxRange": true
+      }
+    },
+    "4661271076597871488": {
+      "F656N": {
+        "filter": "F656N",
+        "electrons3px": 1274.0839401907515,
+        "parallelTransferRowsApprox": 1419.2908830042913,
+        "skyPlusDarkExpTime": -2.157576322555542,
+        "skyPlusDarkDarkTime": -2.155832529067993,
+        "monitorScenarios": [],
+        "withinMonitorFluxRange": true
+      },
+      "F502N": {
+        "filter": "F502N",
+        "electrons3px": 1545.3575406249652,
+        "parallelTransferRowsApprox": 1418.6708146676656,
+        "skyPlusDarkExpTime": -3.6351852416992188,
+        "skyPlusDarkDarkTime": -3.6306467056274414,
+        "monitorScenarios": [],
+        "withinMonitorFluxRange": true
+      },
+      "F673N": {
+        "filter": "F673N",
+        "electrons3px": 1317.086348017613,
+        "parallelTransferRowsApprox": 1418.800830133169,
+        "skyPlusDarkExpTime": -2.279866933822632,
+        "skyPlusDarkDarkTime": -2.277402877807617,
+        "monitorScenarios": [],
+        "withinMonitorFluxRange": true
+      }
+    },
+    "4661271076629345152": {
+      "F656N": {
+        "filter": "F656N",
+        "electrons3px": 49831.48695902306,
+        "parallelTransferRowsApprox": 1431.0318146874313,
+        "skyPlusDarkExpTime": 13.268576622009277,
+        "skyPlusDarkDarkTime": 13.271187782287598,
+        "monitorScenarios": [],
+        "withinMonitorFluxRange": false
+      },
+      "F502N": {
+        "filter": "F502N",
+        "electrons3px": 58613.259357869734,
+        "parallelTransferRowsApprox": 1430.6988793966211,
+        "skyPlusDarkExpTime": 8.606998443603516,
+        "skyPlusDarkDarkTime": 8.611923217773438,
+        "monitorScenarios": [],
+        "withinMonitorFluxRange": false
+      },
+      "F673N": {
+        "filter": "F673N",
+        "electrons3px": 46537.36107474619,
+        "parallelTransferRowsApprox": 1430.7597318338728,
+        "skyPlusDarkExpTime": 10.232317924499512,
+        "skyPlusDarkDarkTime": 10.236623764038086,
+        "monitorScenarios": [],
+        "withinMonitorFluxRange": false
+      }
+    }
+  },
+  "necessaryDifferentialLosses": [
+    {
+      "sourceId": "4661271072268077952",
+      "numerator": "F502N",
+      "residual": 0.05291647315858494,
+      "requiredDifferentialLossMag": 0.055984800981001774,
+      "requiredLossFractionInLosingBandIfOtherLossless": 0.05025704745585735,
+      "losingBand": "F656N"
+    },
+    {
+      "sourceId": "4661271072268077952",
+      "numerator": "F673N",
+      "residual": 0.0651348397818039,
+      "requiredDifferentialLossMag": 0.06851147593063772,
+      "requiredLossFractionInLosingBandIfOtherLossless": 0.061151731545225796,
+      "losingBand": "F656N"
+    },
+    {
+      "sourceId": "4661271076597871488",
+      "numerator": "F502N",
+      "residual": 0.17386647890951457,
+      "requiredDifferentialLossMag": 0.17404675256311536,
+      "requiredLossFractionInLosingBandIfOtherLossless": 0.1481143571550242,
+      "losingBand": "F656N"
+    },
+    {
+      "sourceId": "4661271076597871488",
+      "numerator": "F673N",
+      "residual": 0.11944252774615838,
+      "requiredDifferentialLossMag": 0.12250450444948956,
+      "requiredLossFractionInLosingBandIfOtherLossless": 0.10669822236130266,
+      "losingBand": "F656N"
+    },
+    {
+      "sourceId": "4661271076629345152",
+      "numerator": "F502N",
+      "residual": -0.003230001852343678,
+      "requiredDifferentialLossMag": -0.003512605873098155,
+      "requiredLossFractionInLosingBandIfOtherLossless": 0.003230001852343678,
+      "losingBand": "F502N"
+    },
+    {
+      "sourceId": "4661271076629345152",
+      "numerator": "F673N",
+      "residual": 0.004666673848986003,
+      "requiredDifferentialLossMag": 0.005054990909258411,
+      "requiredLossFractionInLosingBandIfOtherLossless": 0.00464499716220057,
+      "losingBand": "F656N"
+    }
+  ],
+  "appliedCteCorrection": false,
+  "scientificClosures": 0
+}

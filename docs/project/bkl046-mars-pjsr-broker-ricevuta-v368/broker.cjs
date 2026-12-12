@@ -1,0 +1,108 @@
+'use strict';
+
+const crypto=require('node:crypto');
+const fs=require('node:fs');
+const path=require('node:path');
+const Module=require('node:module');
+
+const authorityPath=path.join(path.dirname(__dirname),'BKL046-MARS-PJSR-autorita-v360','autorita.cjs');
+const source=fs.readFileSync(authorityPath);
+const hash=raw=>crypto.createHash('sha256').update(raw).digest('hex');
+if(hash(source)!=='f2fb536930e021641864aa06259e29ec4be41bb8e164b6a44800cba4950f2271')
+    throw Error('PJSR_BROKER_AUTHORITY_PIN');
+const bundled=new Module(authorityPath,module);
+bundled.filename=authorityPath;
+bundled._compile(source.toString('utf8'),authorityPath);
+const {openAuthority,operation,canonical}=bundled.exports;
+const bytes=value=>Buffer.from(canonical(value));
+const hex32=/^[a-f0-9]{32}$/;
+const hex64=/^[a-f0-9]{64}$/;
+const markerIdentity=/^\d+:\d+:\d+$/;
+const keys=['operation','sessionNonce','enrollmentSha256','operatorGrantSha256','subjectSha256'];
+const schema='BKL046_MARS_PJSR_CLAIM_RECEIPT_V1';
+
+function need(ok,error){if(!ok)throw Error(error);}
+function fields(value,names,reason){
+    need(value!==null&&typeof value==='object'&&!Array.isArray(value)&&
+         Object.keys(value).sort().join(',')===[...names].sort().join(','),reason);
+}
+function proofScope(row){
+    fields(row,keys,'PJSR_BROKER_CLAIM_FIELDS');
+    need(row.operation===operation&&hex32.test(row.sessionNonce)&&
+         keys.slice(2).every(name=>hex64.test(row[name])),'PJSR_BROKER_CLAIM_SCOPE');
+    return {...row};
+}
+function decode(raw){
+    need(Buffer.isBuffer(raw)&&raw.length>0&&raw.length<=4096,'PJSR_BROKER_ENVELOPE');
+    const object=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(raw));
+    need(bytes(object).equals(raw),'PJSR_BROKER_NONCANONICAL');
+    return object;
+}
+function brokerPublic(key){
+    return key.export({type:'spki',format:'der'});
+}
+
+function makeBroker({authorityConfig,readLease,consumeMarker,privateKey,brokerPublicSha256}){
+    need(privateKey?.type==='private'&&privateKey.asymmetricKeyType==='ed25519'&&
+         typeof readLease==='function'&&typeof consumeMarker==='function','PJSR_BROKER_CONFIGURATION');
+    const publicDer=brokerPublic(crypto.createPublicKey(privateKey));
+    need(hash(publicDer)===brokerPublicSha256,'PJSR_BROKER_KEY_PIN');
+    const trust=JSON.parse(authorityConfig.trustRaw);
+    need(['arb','rq','deployment','operator'].every(role=>trust[role]!==publicDer.toString('base64')),
+         'PJSR_BROKER_ROLE_COLLISION');
+    return function consumeAcquire({request,permitRaw,challenge}){
+        need(request?.action==='ACQUIRE'&&typeof challenge==='string'&&hex32.test(challenge),
+             'PJSR_BROKER_REQUEST');
+        let used=null;
+        const state=openAuthority({...authorityConfig,readLease,verifyExit:()=>false,claimStore:{
+            claim(scope){
+                const bound=proofScope(scope);
+                const marker=consumeMarker(bound.sessionNonce);
+                need(marker?.sessionNonce===bound.sessionNonce&&markerIdentity.test(marker.markerIdentity),
+                     'PJSR_BROKER_MARKER');
+                used={...bound,markerIdentity:marker.markerIdentity};
+                return {recordSha256:hash(bytes(used)),sessionNonce:bound.sessionNonce};
+            }
+        }});
+        const permit=state.consume(request,permitRaw);
+        const issuedAtMs=Date.now();
+        const expiresAtMs=Math.min(permit.expiresUtcMs,issuedAtMs+15000);
+        need(used!==null&&issuedAtMs<expiresAtMs,'PJSR_BROKER_RECEIPT_EXPIRED');
+        const body={schema,action:'ACQUIRE_CONSUMED',...used,challenge,issuedAtMs,expiresAtMs};
+        const signature=crypto.sign(null,bytes(body),privateKey).toString('base64');
+        return bytes({body,signature});
+    };
+}
+
+function claimFromReceipt({receiptRaw,publicDer,brokerPublicSha256,challenge}){
+    need(Buffer.isBuffer(publicDer)&&hash(publicDer)===brokerPublicSha256&&
+         typeof challenge==='string'&&hex32.test(challenge),'PJSR_BROKER_RECEIPT_CONFIGURATION');
+    const key=crypto.createPublicKey({key:publicDer,type:'spki',format:'der'});
+    need(key.asymmetricKeyType==='ed25519'&&brokerPublic(key).equals(publicDer),'PJSR_BROKER_RECEIPT_KEY');
+    const envelope=decode(Buffer.from(receiptRaw));
+    fields(envelope,['body','signature'],'PJSR_BROKER_RECEIPT_FIELDS');
+    const {body,signature}=envelope;
+    fields(body,['schema','action',...keys,'markerIdentity','challenge','issuedAtMs','expiresAtMs'],
+           'PJSR_BROKER_RECEIPT_FIELDS');
+    need(typeof signature==='string','PJSR_BROKER_RECEIPT_SIGNATURE');
+    const sig=Buffer.from(signature,'base64');
+    need(sig.length===64&&sig.toString('base64')===signature&&crypto.verify(null,bytes(body),key,sig),
+         'PJSR_BROKER_RECEIPT_SIGNATURE');
+    need(body.schema===schema&&body.action==='ACQUIRE_CONSUMED'&&body.challenge===challenge&&
+         typeof body.markerIdentity==='string'&&markerIdentity.test(body.markerIdentity),'PJSR_BROKER_RECEIPT_SCOPE');
+    let consumed=false;
+    const recordSha256=hash(bytes(body));
+    return Object.freeze({claim(scope){
+        need(!consumed,'PJSR_BROKER_RECEIPT_ALREADY_USED');
+        consumed=true;
+        const expected=proofScope(scope);
+        need(keys.every(name=>expected[name]===body[name]),'PJSR_BROKER_RECEIPT_SCOPE');
+        const now=Date.now();
+        need(Number.isSafeInteger(body.issuedAtMs)&&Number.isSafeInteger(body.expiresAtMs)&&
+             0<body.issuedAtMs&&body.issuedAtMs<=now&&now<body.expiresAtMs&&body.expiresAtMs-body.issuedAtMs<=15000,
+             'PJSR_BROKER_RECEIPT_EXPIRED');
+        return Object.freeze({sessionNonce:expected.sessionNonce,recordSha256});
+    }});
+}
+
+module.exports={makeBroker,claimFromReceipt};

@@ -1,0 +1,2475 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_CFA_INTEGRATED_POINT_SOURCE_DEVELOPMENT",
+  "verification": {
+    "file": "Verifica-CFA-PSF-native-v1.json",
+    "sha256": "db3ee883562bfc21531bcc0beb37f6a22f7d0cc55fe74012237b5f6a88d58bcd"
+  },
+  "design": "FournoiselessGaussianPSFscenes:sigma.7/1.8inputpixels,centers(32,32)/(32.35,32.65); fluxesR/G/B5000/4000/3000electrons,background20. Exactpixelareaerfintegration, RGGB/GRBG encodings,3methods=24nativecalls.",
+  "measurementDomain": "Fixedphysical16x16aperture[24,40)^2. SuperPixel2x2area averagingtruth andareaweightedoutput. Centroiderrors reported separately relative tosamegridtruth andcontinuoussourcecenter, avoidingcoarsegridbiasconfusion.",
+  "findings": [
+    "Independentnumericalquadrature converges towarderftruth; finitefield andapertureintegrals verified separately.",
+    "Undersampled offphaseRGGBBilinear case gives fluxratiosR1.21237,G.98978,B.80807. Scopeis thisfixture, not universalbias.",
+    "VNGcan produce pixels belowknownbackground inthisnoiselessPSFfixture; counts use1e-4electron tolerance toexcludeFloat32rounding, not anacceptancethreshold.",
+    "All24nativeoutputs finite,savedandreopenedexactly; inputpixels unchanged. Geometry/finite checks do not establishphotometric/astrometricaccuracy."
+  ],
+  "metrics": [
+    {
+      "id": "s0_c0_RGGB_SuperPixel",
+      "channel": "R",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0000000206977129,
+      "nativeCentroid": [
+        32.7107348015575,
+        32.7107348015575
+      ],
+      "sameGridTruthCentroid": [
+        31.999999999999993,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.710734801557507,
+        0.7107348015574999
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.7107348015574999,
+        0.7107348015574999
+      ],
+      "aperturePixelRMSE": 85.71048226102313,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c0_RGGB_SuperPixel",
+      "channel": "G",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0000000524148347,
+      "nativeCentroid": [
+        32.0,
+        32.0
+      ],
+      "sameGridTruthCentroid": [
+        32.00000000000001,
+        32.00000000000001
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -7.105427357601002e-15,
+        -7.105427357601002e-15
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.0,
+        0.0
+      ],
+      "aperturePixelRMSE": 30.45310312460012,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c0_RGGB_SuperPixel",
+      "channel": "B",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0000000462929408,
+      "nativeCentroid": [
+        31.289265227188906,
+        31.289265227188906
+      ],
+      "sameGridTruthCentroid": [
+        32.00000000000001,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.7107347728111009,
+        -0.7107347728110938
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.7107347728110938,
+        -0.7107347728110938
+      ],
+      "aperturePixelRMSE": 51.42628865442783,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c0_RGGB_Bilinear",
+      "channel": "R",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0000000220946967,
+      "nativeCentroid": [
+        32.21073482348633,
+        32.21073482348633
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.21073482348632666,
+        0.21073482348632666
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.21073482348632666,
+        0.21073482348632666
+      ],
+      "aperturePixelRMSE": 58.72883573630648,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c0_RGGB_Bilinear",
+      "channel": "G",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0000000326242298,
+      "nativeCentroid": [
+        32.0,
+        32.0
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.00000000000001
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.0,
+        -7.105427357601002e-15
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.0,
+        0.0
+      ],
+      "aperturePixelRMSE": 28.97161513906176,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c0_RGGB_Bilinear",
+      "channel": "B",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0000000393080215,
+      "nativeCentroid": [
+        31.78926518479773,
+        31.78926518479773
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.21073481520226878,
+        -0.21073481520226878
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.21073481520226878,
+        -0.21073481520226878
+      ],
+      "aperturePixelRMSE": 35.237301434576,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c0_RGGB_VNG",
+      "channel": "R",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.029779975976795,
+      "nativeCentroid": [
+        32.14199184098278,
+        32.136512601309576
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.14199184098278295,
+        0.1365126013095761
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.14199184098278295,
+        0.1365126013095761
+      ],
+      "aperturePixelRMSE": 34.31061160598149,
+      "pixelsBelowKnownBackground": 13
+    },
+    {
+      "id": "s0_c0_RGGB_VNG",
+      "channel": "G",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0452807592507452,
+      "nativeCentroid": [
+        32.02687163779931,
+        32.01910771108081
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.00000000000001
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.026871637799310122,
+        0.01910771108079956
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.026871637799310122,
+        0.019107711080806666
+      ],
+      "aperturePixelRMSE": 11.815153187906837,
+      "pixelsBelowKnownBackground": 22
+    },
+    {
+      "id": "s0_c0_RGGB_VNG",
+      "channel": "B",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.2591542384649317,
+      "nativeCentroid": [
+        31.936523838355242,
+        31.936523838355242
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.06347616164475767,
+        -0.06347616164475767
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.06347616164475767,
+        -0.06347616164475767
+      ],
+      "aperturePixelRMSE": 14.202502744034497,
+      "pixelsBelowKnownBackground": 24
+    },
+    {
+      "id": "s0_c0_GRBG_SuperPixel",
+      "channel": "R",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0000000206977129,
+      "nativeCentroid": [
+        31.2892651984425,
+        32.7107348015575
+      ],
+      "sameGridTruthCentroid": [
+        31.999999999999993,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.7107348015574928,
+        0.7107348015574999
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.7107348015574999,
+        0.7107348015574999
+      ],
+      "aperturePixelRMSE": 85.71048226102313,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c0_GRBG_SuperPixel",
+      "channel": "G",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0000000524148347,
+      "nativeCentroid": [
+        32.0,
+        32.0
+      ],
+      "sameGridTruthCentroid": [
+        32.00000000000001,
+        32.00000000000001
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -7.105427357601002e-15,
+        -7.105427357601002e-15
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.0,
+        0.0
+      ],
+      "aperturePixelRMSE": 30.45310312460012,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c0_GRBG_SuperPixel",
+      "channel": "B",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0000000462929408,
+      "nativeCentroid": [
+        32.710734772811094,
+        31.289265227188906
+      ],
+      "sameGridTruthCentroid": [
+        32.00000000000001,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.7107347728110867,
+        -0.7107347728110938
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.7107347728110938,
+        -0.7107347728110938
+      ],
+      "aperturePixelRMSE": 51.42628865442783,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c0_GRBG_Bilinear",
+      "channel": "R",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0000000220946967,
+      "nativeCentroid": [
+        31.789265176513673,
+        32.21073482348633
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.21073482348632666,
+        0.21073482348632666
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.21073482348632666,
+        0.21073482348632666
+      ],
+      "aperturePixelRMSE": 58.72883573630648,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c0_GRBG_Bilinear",
+      "channel": "G",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0000000326242298,
+      "nativeCentroid": [
+        32.0,
+        32.0
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.00000000000001
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.0,
+        -7.105427357601002e-15
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.0,
+        0.0
+      ],
+      "aperturePixelRMSE": 28.97161513906176,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c0_GRBG_Bilinear",
+      "channel": "B",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0000000393080215,
+      "nativeCentroid": [
+        32.210734815202265,
+        31.78926518479773
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.21073481520226522,
+        -0.21073481520226878
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.21073481520226522,
+        -0.21073481520226878
+      ],
+      "aperturePixelRMSE": 35.237301434576,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c0_GRBG_VNG",
+      "channel": "R",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.029779975976795,
+      "nativeCentroid": [
+        31.858008159017217,
+        32.136512601309576
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.14199184098278295,
+        0.1365126013095761
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.14199184098278295,
+        0.1365126013095761
+      ],
+      "aperturePixelRMSE": 34.31061160598149,
+      "pixelsBelowKnownBackground": 13
+    },
+    {
+      "id": "s0_c0_GRBG_VNG",
+      "channel": "G",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0452807592507452,
+      "nativeCentroid": [
+        31.973128362200693,
+        32.01910771108081
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.00000000000001
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.02687163779930657,
+        0.01910771108079956
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.02687163779930657,
+        0.019107711080806666
+      ],
+      "aperturePixelRMSE": 11.815153187906837,
+      "pixelsBelowKnownBackground": 22
+    },
+    {
+      "id": "s0_c0_GRBG_VNG",
+      "channel": "B",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.2591542384649317,
+      "nativeCentroid": [
+        32.06347616164476,
+        31.936523838355242
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.06347616164475767,
+        -0.06347616164475767
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.06347616164475767,
+        -0.06347616164475767
+      ],
+      "aperturePixelRMSE": 14.202502744034497,
+      "pixelsBelowKnownBackground": 24
+    },
+    {
+      "id": "s0_c1_RGGB_SuperPixel",
+      "channel": "R",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.2123662924617529,
+      "nativeCentroid": [
+        32.93690398031751,
+        33.06309593944702
+      ],
+      "sameGridTruthCentroid": [
+        32.400553743022265,
+        32.70052129043456
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.5363502372952453,
+        0.3625746490124584
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.5869039803175085,
+        0.41309593944701817
+      ],
+      "aperturePixelRMSE": 88.17278979835807,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c1_RGGB_SuperPixel",
+      "channel": "G",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9897838675230739,
+      "nativeCentroid": [
+        32.340246563629954,
+        32.659753374945794
+      ],
+      "sameGridTruthCentroid": [
+        32.40055374302225,
+        32.70052129043455
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.06030717939229646,
+        -0.04076791548875747
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.009753436370047552,
+        0.009753374945795201
+      ],
+      "aperturePixelRMSE": 15.258997039802257,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c1_RGGB_SuperPixel",
+      "channel": "B",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.8080661362409595,
+      "nativeCentroid": [
+        31.743589131577195,
+        32.256410868422805
+      ],
+      "sameGridTruthCentroid": [
+        32.40055374302226,
+        32.700521290434565
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.656964611445062,
+        -0.4441104220117609
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.606410868422806,
+        -0.393589131577194
+      ],
+      "aperturePixelRMSE": 36.26566194549001,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c1_RGGB_Bilinear",
+      "channel": "R",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.2123662575371568,
+      "nativeCentroid": [
+        32.43690398588371,
+        32.56309597399856
+      ],
+      "sameGridTruthCentroid": [
+        32.35001622629386,
+        32.649983773706154
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.08688775958984962,
+        -0.08688779970759697
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.0869039858837084,
+        -0.08690402600144154
+      ],
+      "aperturePixelRMSE": 27.605468685740924,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c1_RGGB_Bilinear",
+      "channel": "G",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9897838809108364,
+      "nativeCentroid": [
+        32.34024656049801,
+        32.65975337807774
+      ],
+      "sameGridTruthCentroid": [
+        32.35001622629385,
+        32.64998377370616
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.009769665795843707,
+        0.009769604371577145
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.009753439501992034,
+        0.009753378077739683
+      ],
+      "aperturePixelRMSE": 39.45491998357091,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c1_RGGB_Bilinear",
+      "channel": "B",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.8080661432258788,
+      "nativeCentroid": [
+        32.24358909996294,
+        32.756410799720626
+      ],
+      "sameGridTruthCentroid": [
+        32.350016226293846,
+        32.649983773706154
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.10642712633090667,
+        0.1064270260144724
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.1064109000370621,
+        0.10641079972062784
+      ],
+      "aperturePixelRMSE": 49.59078606418283,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c1_RGGB_VNG",
+      "channel": "R",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.1598270314037804,
+      "nativeCentroid": [
+        32.36764192891759,
+        32.63235802914737
+      ],
+      "sameGridTruthCentroid": [
+        32.35001622629386,
+        32.649983773706154
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.01762570262373231,
+        -0.017625744558785073
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.017641928917591088,
+        -0.01764197085262964
+      ],
+      "aperturePixelRMSE": 15.836764512762835,
+      "pixelsBelowKnownBackground": 10
+    },
+    {
+      "id": "s0_c1_RGGB_VNG",
+      "channel": "G",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.1000408293027433,
+      "nativeCentroid": [
+        32.337541637502554,
+        32.662458307229734
+      ],
+      "sameGridTruthCentroid": [
+        32.35001622629385,
+        32.64998377370616
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.012474588791299368,
+        0.012474533523572973
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.012458362497447695,
+        0.01245830722973551
+      ],
+      "aperturePixelRMSE": 12.071623972364684,
+      "pixelsBelowKnownBackground": 15
+    },
+    {
+      "id": "s0_c1_RGGB_VNG",
+      "channel": "B",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.104978791320076,
+      "nativeCentroid": [
+        32.28694265890977,
+        32.713057267729255
+      ],
+      "sameGridTruthCentroid": [
+        32.350016226293846,
+        32.649983773706154
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.06307356738407321,
+        0.0630734940231008
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.06305734109022865,
+        0.06305726772925624
+      ],
+      "aperturePixelRMSE": 13.015076344202363,
+      "pixelsBelowKnownBackground": 12
+    },
+    {
+      "id": "s0_c1_GRBG_SuperPixel",
+      "channel": "R",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9897838833034038,
+      "nativeCentroid": [
+        31.743589163352112,
+        33.06309593548955
+      ],
+      "sameGridTruthCentroid": [
+        32.400553743022265,
+        32.70052129043456
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.6569645796701522,
+        0.36257464505499115
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.6064108366478891,
+        0.4130959354895509
+      ],
+      "aperturePixelRMSE": 63.855967206610636,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c1_GRBG_SuperPixel",
+      "channel": "G",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.010216223336756,
+      "nativeCentroid": [
+        32.45964113613528,
+        32.7404645441986
+      ],
+      "sameGridTruthCentroid": [
+        32.40055374302225,
+        32.70052129043455
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.059087393113031794,
+        0.039943253764050723
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.1096411361352807,
+        0.09046454419860339
+      ],
+      "aperturePixelRMSE": 15.25899886257871,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c1_GRBG_SuperPixel",
+      "channel": "B",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9897839033106965,
+      "nativeCentroid": [
+        32.93690392345623,
+        32.256410849028974
+      ],
+      "sameGridTruthCentroid": [
+        32.40055374302226,
+        32.700521290434565
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.5363501804339705,
+        -0.4441104414055914
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.5869039234562266,
+        -0.39358915097102454
+      ],
+      "aperturePixelRMSE": 29.627041269986726,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c1_GRBG_Bilinear",
+      "channel": "R",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9897838693335655,
+      "nativeCentroid": [
+        32.2435891252836,
+        32.56309595671558
+      ],
+      "sameGridTruthCentroid": [
+        32.35001622629386,
+        32.649983773706154
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.10642710101026154,
+        -0.08688781699057557
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.10641087471640276,
+        -0.08690404328442014
+      ],
+      "aperturePixelRMSE": 61.76767200307256,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c1_GRBG_Bilinear",
+      "channel": "G",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.010216197143309,
+      "nativeCentroid": [
+        32.35958825935576,
+        32.64041168046233
+      ],
+      "sameGridTruthCentroid": [
+        32.35001622629385,
+        32.64998377370616
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.009572033061907348,
+        -0.009572093243832569
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.009588259355759021,
+        -0.009588319537670031
+      ],
+      "aperturePixelRMSE": 17.49813562068565,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c1_GRBG_Bilinear",
+      "channel": "B",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9897838815798365,
+      "nativeCentroid": [
+        32.436903979486814,
+        32.75641081370901
+      ],
+      "sameGridTruthCentroid": [
+        32.350016226293846,
+        32.649983773706154
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.08688775319296838,
+        0.10642704000285619
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.08690397948681294,
+        0.10641081370901162
+      ],
+      "aperturePixelRMSE": 37.06060309392553,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s0_c1_GRBG_VNG",
+      "channel": "R",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0071177545227115,
+      "nativeCentroid": [
+        32.33090487031398,
+        32.58235846511288
+      ],
+      "sameGridTruthCentroid": [
+        32.35001622629386,
+        32.649983773706154
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.019111355979880784,
+        -0.06762530859327143
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.019095129686022005,
+        -0.067641534887116
+      ],
+      "aperturePixelRMSE": 25.28656506358829,
+      "pixelsBelowKnownBackground": 10
+    },
+    {
+      "id": "s0_c1_GRBG_VNG",
+      "channel": "G",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0599785190122204,
+      "nativeCentroid": [
+        32.35250957926391,
+        32.6254932008122
+      ],
+      "sameGridTruthCentroid": [
+        32.35001622629385,
+        32.64998377370616
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.0024933529700561508,
+        -0.02449057289395995
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.002509579263907824,
+        -0.024506799187797412
+      ],
+      "aperturePixelRMSE": 8.356316965701286,
+      "pixelsBelowKnownBackground": 24
+    },
+    {
+      "id": "s0_c1_GRBG_VNG",
+      "channel": "B",
+      "sigma": 0.7,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.2136279003446304,
+      "nativeCentroid": [
+        32.3976632610787,
+        32.64327688157231
+      ],
+      "sameGridTruthCentroid": [
+        32.350016226293846,
+        32.649983773706154
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.04764703478485188,
+        -0.006706892133841791
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.04766326107869645,
+        -0.006723118427686359
+      ],
+      "aperturePixelRMSE": 12.551160525617128,
+      "pixelsBelowKnownBackground": 12
+    },
+    {
+      "id": "s1_c0_RGGB_SuperPixel",
+      "channel": "R",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.000000003362724,
+      "nativeCentroid": [
+        32.49993641179514,
+        32.49993641179514
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        31.999999999999993
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.49993641179514015,
+        0.49993641179514725
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.49993641179514015,
+        0.49993641179514015
+      ],
+      "aperturePixelRMSE": 12.941378292390644,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c0_RGGB_SuperPixel",
+      "channel": "G",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.000000004346218,
+      "nativeCentroid": [
+        32.0,
+        32.0
+      ],
+      "sameGridTruthCentroid": [
+        32.00000000000001,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -7.105427357601002e-15,
+        0.0
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.0,
+        0.0
+      ],
+      "aperturePixelRMSE": 1.4111658223267847,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c0_RGGB_SuperPixel",
+      "channel": "B",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9999999935675218,
+      "nativeCentroid": [
+        31.50006357958253,
+        31.50006357958253
+      ],
+      "sameGridTruthCentroid": [
+        32.00000000000001,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.49993642041747677,
+        -0.49993642041746966
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.49993642041746966,
+        -0.49993642041746966
+      ],
+      "aperturePixelRMSE": 7.764826906583993,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c0_RGGB_Bilinear",
+      "channel": "R",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9999581713407245,
+      "nativeCentroid": [
+        32.00014713070561,
+        32.00014713070561
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.00014713070560645747,
+        0.00014713070560645747
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.00014713070560645747,
+        0.00014713070560645747
+      ],
+      "aperturePixelRMSE": 6.228900770471394,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c0_RGGB_Bilinear",
+      "channel": "G",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9999790794874979,
+      "nativeCentroid": [
+        32.0,
+        32.0
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.00000000000001
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.0,
+        -7.105427357601002e-15
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.0,
+        0.0
+      ],
+      "aperturePixelRMSE": 2.75232906563646,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c0_RGGB_Bilinear",
+      "channel": "B",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9999581717902509,
+      "nativeCentroid": [
+        31.99985287022584,
+        31.99985287022584
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.00000000000001
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.00014712977415953787,
+        -0.0001471297741666433
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.00014712977415953787,
+        -0.00014712977415953787
+      ],
+      "aperturePixelRMSE": 3.737340185619508,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c0_RGGB_VNG",
+      "channel": "R",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0015435803871624,
+      "nativeCentroid": [
+        32.00394555729347,
+        32.002335035848105
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.0039455572934699035,
+        0.002335035848105349
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.0039455572934699035,
+        0.002335035848105349
+      ],
+      "aperturePixelRMSE": 2.3978043242153673,
+      "pixelsBelowKnownBackground": 8
+    },
+    {
+      "id": "s1_c0_RGGB_VNG",
+      "channel": "G",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0315210845110037,
+      "nativeCentroid": [
+        32.003103523575405,
+        32.005253491258244
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.00000000000001
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.0031035235754046653,
+        0.005253491258237375
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.0031035235754046653,
+        0.00525349125824448
+      ],
+      "aperturePixelRMSE": 2.711887980186982,
+      "pixelsBelowKnownBackground": 40
+    },
+    {
+      "id": "s1_c0_RGGB_VNG",
+      "channel": "B",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0773935440380662,
+      "nativeCentroid": [
+        31.997026632685976,
+        31.99981356072003
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.00000000000001
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.002973367314023534,
+        -0.00018643927997885612
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.002973367314023534,
+        -0.0001864392799717507
+      ],
+      "aperturePixelRMSE": 3.2310523859805036,
+      "pixelsBelowKnownBackground": 38
+    },
+    {
+      "id": "s1_c0_GRBG_SuperPixel",
+      "channel": "R",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.000000003362724,
+      "nativeCentroid": [
+        31.500063588204863,
+        32.49993641179514
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        31.999999999999993
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.4999364117951366,
+        0.49993641179514725
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.4999364117951366,
+        0.49993641179514015
+      ],
+      "aperturePixelRMSE": 12.941378292390644,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c0_GRBG_SuperPixel",
+      "channel": "G",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.000000004346218,
+      "nativeCentroid": [
+        32.0,
+        32.0
+      ],
+      "sameGridTruthCentroid": [
+        32.00000000000001,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -7.105427357601002e-15,
+        0.0
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.0,
+        0.0
+      ],
+      "aperturePixelRMSE": 1.4111658223267847,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c0_GRBG_SuperPixel",
+      "channel": "B",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9999999935675218,
+      "nativeCentroid": [
+        32.49993642041747,
+        31.50006357958253
+      ],
+      "sameGridTruthCentroid": [
+        32.00000000000001,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.49993642041746256,
+        -0.49993642041746966
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.49993642041746966,
+        -0.49993642041746966
+      ],
+      "aperturePixelRMSE": 7.764826906583993,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c0_GRBG_Bilinear",
+      "channel": "R",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9999581713407245,
+      "nativeCentroid": [
+        31.999852869294394,
+        32.00014713070561
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.00014713070560645747,
+        0.00014713070560645747
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.00014713070560645747,
+        0.00014713070560645747
+      ],
+      "aperturePixelRMSE": 6.228900770471394,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c0_GRBG_Bilinear",
+      "channel": "G",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9999790794874979,
+      "nativeCentroid": [
+        32.0,
+        32.0
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.00000000000001
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.0,
+        -7.105427357601002e-15
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.0,
+        0.0
+      ],
+      "aperturePixelRMSE": 2.75232906563646,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c0_GRBG_Bilinear",
+      "channel": "B",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9999581717902509,
+      "nativeCentroid": [
+        32.00014712977416,
+        31.99985287022584
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.00000000000001
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.0001471297741630906,
+        -0.0001471297741666433
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.0001471297741630906,
+        -0.00014712977415953787
+      ],
+      "aperturePixelRMSE": 3.737340185619508,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c0_GRBG_VNG",
+      "channel": "R",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0015435803871624,
+      "nativeCentroid": [
+        31.99605444270653,
+        32.002335035848105
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.0
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.0039455572934699035,
+        0.002335035848105349
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.0039455572934699035,
+        0.002335035848105349
+      ],
+      "aperturePixelRMSE": 2.3978043242153673,
+      "pixelsBelowKnownBackground": 8
+    },
+    {
+      "id": "s1_c0_GRBG_VNG",
+      "channel": "G",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0315210845110037,
+      "nativeCentroid": [
+        31.9968964764246,
+        32.005253491258244
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.00000000000001
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.0031035235754011126,
+        0.005253491258237375
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.0031035235754011126,
+        0.00525349125824448
+      ],
+      "aperturePixelRMSE": 2.711887980186982,
+      "pixelsBelowKnownBackground": 40
+    },
+    {
+      "id": "s1_c0_GRBG_VNG",
+      "channel": "B",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32,
+        32
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0773935440380662,
+      "nativeCentroid": [
+        32.00297336731402,
+        31.99981356072003
+      ],
+      "sameGridTruthCentroid": [
+        32.0,
+        32.00000000000001
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.0029733673140199812,
+        -0.00018643927997885612
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.0029733673140199812,
+        -0.0001864392799717507
+      ],
+      "aperturePixelRMSE": 3.2310523859805036,
+      "pixelsBelowKnownBackground": 38
+    },
+    {
+      "id": "s1_c1_RGGB_SuperPixel",
+      "channel": "R",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9999744005101349,
+      "nativeCentroid": [
+        32.849840174839024,
+        33.149677124332804
+      ],
+      "sameGridTruthCentroid": [
+        32.349923909915006,
+        32.64982195810217
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.49991626492401764,
+        0.4998551662306312
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.4998401748390222,
+        0.49967712433280553
+      ],
+      "aperturePixelRMSE": 12.900415071311985,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c1_RGGB_SuperPixel",
+      "channel": "G",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0000000053891385,
+      "nativeCentroid": [
+        32.34993298096057,
+        32.64982567661565
+      ],
+      "sameGridTruthCentroid": [
+        32.34992390991499,
+        32.64982195810217
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        9.07104557512639e-06,
+        3.71851347580332e-06
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -6.70190394345127e-05,
+        -0.0001743233843498615
+      ],
+      "aperturePixelRMSE": 1.4013621062944732,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c1_RGGB_SuperPixel",
+      "channel": "B",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0000256425899052,
+      "nativeCentroid": [
+        31.85001518432849,
+        32.14998481567151
+      ],
+      "sameGridTruthCentroid": [
+        32.34992390991499,
+        32.64982195810217
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.4999087255865007,
+        -0.499837142430664
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.4999848156715103,
+        -0.5000151843284897
+      ],
+      "aperturePixelRMSE": 7.736415355895292,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c1_RGGB_Bilinear",
+      "channel": "R",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9999743911965792,
+      "nativeCentroid": [
+        32.34996609231467,
+        32.64979256937692
+      ],
+      "sameGridTruthCentroid": [
+        32.349927680443955,
+        32.6498309931846
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        3.841187071884633e-05,
+        -3.84238076804877e-05
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -3.3907685327960735e-05,
+        -0.00020743062307815308
+      ],
+      "aperturePixelRMSE": 6.148820888511886,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c1_RGGB_Bilinear",
+      "channel": "G",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9999644404131737,
+      "nativeCentroid": [
+        32.34985619390521,
+        32.649675257373715
+      ],
+      "sameGridTruthCentroid": [
+        32.34992768044395,
+        32.649830993184594
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -7.148653873656485e-05,
+        -0.00015573581087835464
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.00014380609479047735,
+        -0.00032474262628312545
+      ],
+      "aperturePixelRMSE": 2.752357517244364,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c1_RGGB_Bilinear",
+      "channel": "B",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.99988339665638,
+      "nativeCentroid": [
+        32.34960325839716,
+        32.64924644433359
+      ],
+      "sameGridTruthCentroid": [
+        32.34992768044396,
+        32.6498309931846
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.0003244220468019421,
+        -0.0005845488510090036
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.0003967416028416437,
+        -0.0007535556664066689
+      ],
+      "aperturePixelRMSE": 3.7847649123081983,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c1_RGGB_VNG",
+      "channel": "R",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0075520475911532,
+      "nativeCentroid": [
+        32.35023876818261,
+        32.65276989540384
+      ],
+      "sameGridTruthCentroid": [
+        32.349927680443955,
+        32.6498309931846
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.0003110877386518496,
+        0.002938902219241868
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.0002387681826050425,
+        0.0027698954038442025
+      ],
+      "aperturePixelRMSE": 2.1976884179768836,
+      "pixelsBelowKnownBackground": 2
+    },
+    {
+      "id": "s1_c1_RGGB_VNG",
+      "channel": "G",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.032129960462054,
+      "nativeCentroid": [
+        32.34592553781088,
+        32.65693834506501
+      ],
+      "sameGridTruthCentroid": [
+        32.34992768044395,
+        32.649830993184594
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.004002142633069639,
+        0.0071073518804141145
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.004074462189123551,
+        0.006938345065009344
+      ],
+      "aperturePixelRMSE": 2.756559616396428,
+      "pixelsBelowKnownBackground": 35
+    },
+    {
+      "id": "s1_c1_RGGB_VNG",
+      "channel": "B",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0793042912362223,
+      "nativeCentroid": [
+        32.34554888159813,
+        32.65438144646645
+      ],
+      "sameGridTruthCentroid": [
+        32.34992768044396,
+        32.6498309931846
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.004378798845834808,
+        0.004550453281851219
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.00445111840187451,
+        0.0043814464664535535
+      ],
+      "aperturePixelRMSE": 3.6190334078531157,
+      "pixelsBelowKnownBackground": 38
+    },
+    {
+      "id": "s1_c1_GRBG_SuperPixel",
+      "channel": "R",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9999894679802623,
+      "nativeCentroid": [
+        31.850015179796504,
+        33.14967713413401
+      ],
+      "sameGridTruthCentroid": [
+        32.349923909915006,
+        32.64982195810217
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.4999087301185021,
+        0.4998551760318364
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.49998482020349755,
+        0.4996771341340107
+      ],
+      "aperturePixelRMSE": 12.897209253720263,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c1_GRBG_SuperPixel",
+      "channel": "G",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0000000030607494,
+      "nativeCentroid": [
+        32.34991488786541,
+        32.64981818770169
+      ],
+      "sameGridTruthCentroid": [
+        32.34992390991499,
+        32.64982195810217
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -9.022049582085856e-06,
+        -3.7704004824945514e-06
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -8.511213459172495e-05,
+        -0.00018181229830815937
+      ],
+      "aperturePixelRMSE": 1.401361852758199,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c1_GRBG_SuperPixel",
+      "channel": "B",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0000105173757334,
+      "nativeCentroid": [
+        32.849840216008445,
+        32.14998492347795
+      ],
+      "sameGridTruthCentroid": [
+        32.34992390991499,
+        32.64982195810217
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        0.4999163060934535,
+        -0.49983703462422113
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        0.49984021600844386,
+        -0.5000150765220468
+      ],
+      "aperturePixelRMSE": 7.738313221447158,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c1_GRBG_Bilinear",
+      "channel": "R",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9999458083603523,
+      "nativeCentroid": [
+        32.34960323146114,
+        32.6497925498724
+      ],
+      "sameGridTruthCentroid": [
+        32.349927680443955,
+        32.6498309931846
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.00032444898281625,
+        -3.844331219937658e-05
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.0003967685388630571,
+        -0.00020745012759704196
+      ],
+      "aperturePixelRMSE": 6.228907324947846,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c1_GRBG_Bilinear",
+      "channel": "G",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9999644468162431,
+      "nativeCentroid": [
+        32.349856218733464,
+        32.64967520227833
+      ],
+      "sameGridTruthCentroid": [
+        32.34992768044395,
+        32.649830993184594
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -7.146171048333372e-05,
+        -0.0001557909062626095
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.0001437812665372462,
+        -0.0003247977216673803
+      ],
+      "aperturePixelRMSE": 2.7522979597149497,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c1_GRBG_Bilinear",
+      "channel": "B",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9999119628834329,
+      "nativeCentroid": [
+        32.34996609252417,
+        32.64924648689669
+      ],
+      "sameGridTruthCentroid": [
+        32.34992768044396,
+        32.6498309931846
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        3.8412080208161115e-05,
+        -0.0005845062879075158
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -3.390747583154052e-05,
+        -0.0007535131033051812
+      ],
+      "aperturePixelRMSE": 3.7373416549493266,
+      "pixelsBelowKnownBackground": 0
+    },
+    {
+      "id": "s1_c1_GRBG_VNG",
+      "channel": "R",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 0.9958916073956339,
+      "nativeCentroid": [
+        32.34995974632847,
+        32.648613917032726
+      ],
+      "sameGridTruthCentroid": [
+        32.349927680443955,
+        32.6498309931846
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        3.206588451831749e-05,
+        -0.0012170761518746076
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -4.0253671528489576e-05,
+        -0.001386082967272273
+      ],
+      "aperturePixelRMSE": 2.313035776063426,
+      "pixelsBelowKnownBackground": 5
+    },
+    {
+      "id": "s1_c1_GRBG_VNG",
+      "channel": "G",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0331604995598658,
+      "nativeCentroid": [
+        32.34974060297738,
+        32.64629077640044
+      ],
+      "sameGridTruthCentroid": [
+        32.34992768044395,
+        32.649830993184594
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.0001870774665704289,
+        -0.0035402167841525056
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.0002593970226243414,
+        -0.0037092235995572764
+      ],
+      "aperturePixelRMSE": 2.860623176877708,
+      "pixelsBelowKnownBackground": 45
+    },
+    {
+      "id": "s1_c1_GRBG_VNG",
+      "channel": "B",
+      "sigma": 1.8,
+      "continuousCenter": [
+        32.35,
+        32.65
+      ],
+      "physicalAperture": [
+        24,
+        40,
+        24,
+        40
+      ],
+      "channelFluxRatio": 1.0745498880088438,
+      "nativeCentroid": [
+        32.34474402714997,
+        32.6498970466227
+      ],
+      "sameGridTruthCentroid": [
+        32.34992768044396,
+        32.6498309931846
+      ],
+      "centroidErrorRelativeToSameGridTruth": [
+        -0.005183653293990176,
+        6.605343809695796e-05
+      ],
+      "centroidErrorRelativeToContinuousCenter": [
+        -0.0052559728500298775,
+        -0.00010295337730070742
+      ],
+      "aperturePixelRMSE": 3.410454862425624,
+      "pixelsBelowKnownBackground": 44
+    }
+  ],
+  "limits": [
+    "No randomnoise,empiricalPSF,wavelengthdependence,blending,saturation,calibrationuncertainty orrepresentativerealimages.",
+    "Twowidths/twophases/twopatterns are developmentcases, not generalmethodranking orcalibratedqualitygate.",
+    "Fixedaperture subtraction uses exactknownbackground; actualbackgroundestimationuncertainty not included.",
+    "No registration/dither/drizzle orindependentverificationpartition."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-CFA-PSF-native-v1.zip"
+}

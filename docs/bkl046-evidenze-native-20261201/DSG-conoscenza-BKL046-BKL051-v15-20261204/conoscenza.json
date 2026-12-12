@@ -1,0 +1,208 @@
+{
+  "schema": "DSG_KNOWLEDGE_BKL046_BKL051_V15",
+  "evidenceReadBackTip": "ff36d4fe71d7cb5e3367a70d8d8d1874892c1543",
+  "previousKnowledge": {
+    "path": "docs/bkl046-evidenze-native-20261201/DSG-conoscenza-GO9433-N11B-v14-20261204/conoscenza.json",
+    "sha256": "ce4f9fbf8ae08f9bedf8ed44178685910e8f261f823ae8c54fc284c6156254ab",
+    "gitBlob": "8a7368153f7b5310052d5f7a36dd60567de9c86b",
+    "bytes": 6822
+  },
+  "matrix": {
+    "sha256": "c53040aa257f3ff0021b586623329af281c99f78c5a2e7e987a73e3bc14c106d",
+    "counts": {
+      "criteria": 14521,
+      "ownerCriteriaOpen": 19,
+      "requirements": 4920,
+      "scientificAxesOpen": 25,
+      "scientificClosures": 0,
+      "scientificFamiliesOpen": 7
+    },
+    "openAxisIds": [
+      "CFA_DITHER_DRIZZLE/1",
+      "CFA_DITHER_DRIZZLE/2",
+      "CFA_DITHER_DRIZZLE/3",
+      "CFA_DITHER_DRIZZLE/4",
+      "DIFFUSE_BACKGROUND/1",
+      "DIFFUSE_BACKGROUND/2",
+      "DIFFUSE_BACKGROUND/3",
+      "FILTER_COLOR/1",
+      "FILTER_COLOR/2",
+      "FILTER_COLOR/3",
+      "FILTER_COLOR/4",
+      "NOISE_FLUX/1",
+      "NOISE_FLUX/2",
+      "NOISE_FLUX/3",
+      "PSF_PIXEL/1",
+      "PSF_PIXEL/2",
+      "PSF_PIXEL/3",
+      "PSF_PIXEL/4",
+      "SATURATION_BLEND/1",
+      "SATURATION_BLEND/2",
+      "SATURATION_BLEND/3",
+      "SATURATION_BLEND/4",
+      "VERSION_BACKEND/1",
+      "VERSION_BACKEND/2",
+      "VERSION_BACKEND/3"
+    ],
+    "openFinalCriterionIds": [
+      "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_01",
+      "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_02",
+      "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_03",
+      "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_04",
+      "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_05",
+      "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_06",
+      "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_07",
+      "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_08",
+      "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_09",
+      "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_10",
+      "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_01",
+      "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_02",
+      "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_03",
+      "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_04",
+      "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_05",
+      "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_06",
+      "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_07",
+      "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_08",
+      "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_09"
+    ]
+  },
+  "closureAudit": {
+    "path": "docs/project/bkl046-matrice-chiusura-riscontri-v2-20261204/matrice.json",
+    "sha256": "a00162762e0e93719015c692568597cefa5b799df45dacf428ae97fae77f5177",
+    "gitBlob": "ea34f4976aea0d88ed126531f17241d3cd4f393d",
+    "bytes": 42494
+  },
+  "scientificFindings": {
+    "saturationTransfer": {
+      "axis": "SATURATION_BLEND/1",
+      "reference": {
+        "path": "docs/project/bkl046-acs17656-dq4096-confronto-ngc288-20261204/riscontro.json",
+        "sha256": "70f94c24a7e71ecba0a7d0e358c840f2fe5aeae8bd59bdebca2bcc38ab854376",
+        "gitBlob": "8b5afc15978b6f2559df01e0627ca351b947034c",
+        "bytes": 2903
+      },
+      "recoveredInNGC288": 10,
+      "independentACS17656SupportedPixels": 303,
+      "expectedAperturePixels": 317,
+      "bit4096AlonePassed": false
+    },
+    "repeatedCompanions": {
+      "axis": "SATURATION_BLEND/2",
+      "reference": {
+        "path": "docs/project/bkl046-go9433-ripetizione-per-compagno-20261204/riscontro.json",
+        "sha256": "a19a89511fb93a68e4ef19ea4702e9752c4fe249d5188f416297f11c2f3b9db6",
+        "gitBlob": "cde45a17cab13242ed8a13e10f34628992060c30",
+        "bytes": 11560
+      },
+      "shortResolvedPassingOneDetectionEachVisit": 10,
+      "shortResolvedPassingTwoEachVisit": 8,
+      "independentFaintCompanionLostByTwoEachVisit": true,
+      "falseSplitRateQualified": false
+    },
+    "filterModels": {
+      "axis": "FILTER_COLOR/4",
+      "reference": {
+        "path": "docs/project/bkl046-ngc1850-muse-fattori-controlli-20261204/riscontro.json",
+        "sha256": "c297e7fef9972d60ab71e2299c8dbe5724373435cacd3f75d957624dc70ea847",
+        "gitBlob": "bdc2cfd574356bcc2ef7d4dba20956f86f2799e5",
+        "bytes": 28990
+      },
+      "pairedModelContrasts": 36,
+      "negativeContrasts": 36,
+      "moreExtremeThanAllControls": 4,
+      "independentSpectrum617Qualified": false
+    }
+  },
+  "priorScientificEvidence": {
+    "go9433": {
+      "control567IndependentDeep47TucSource": 497093,
+      "control567Deep47TucBands": [
+        "F606W",
+        "F814W"
+      ],
+      "registeredControlNuclei": 74,
+      "validLongObservations": 441,
+      "cataloguedNeighbours": 9,
+      "perExposureDiagnosticWindows": 54,
+      "frozenRelativeFluxThreshold": 0.02,
+      "cataloguedNeighboursAtFrozenThreshold": 1,
+      "exploredRelativeFluxThreshold": 0.01,
+      "cataloguedNeighboursAtExploredThreshold": 4,
+      "unassociatedOccurrencesAtExploredThreshold": 37,
+      "recurringUnassociatedNucleiAcrossVisits": 5,
+      "positivePeakBothIndependentBands": 1563,
+      "positivePeakOnlyF814W": 1011,
+      "individualClassificationComplete": false,
+      "falseSplitRateQualified": false,
+      "scientificClosures": 0
+    },
+    "n11b": {
+      "winFormsOriginalOcrUnexpectedDuplicateAcceptances": 2,
+      "correctedBindingVersion": 2,
+      "v2WinFormsCapturedPositive": 1,
+      "v2WinFormsCapturedOrSubstitutedRefusals": 5,
+      "completeTranscriptFixtureOnly": true,
+      "realQtTranscriptQualified": false,
+      "productionAdmissionRequested": false,
+      "authorizesClose": false
+    },
+    "doradus": {
+      "originalComparableCases": 44,
+      "contradictorySignsFullAnnulus": 44,
+      "contradictorySignsInnerAnnulus": 12,
+      "innerAnnulusCoveragePassed": 44,
+      "outerAnnulusCoveragePassed": 0,
+      "negativeStellarFits": 41.0,
+      "testedStellarFits": 44.0,
+      "repeatedStarsNegativeInBothTilesOutsideControls": 6,
+      "identifiedStarsExcludedByExtendedMask": 18,
+      "extendedMaskRemovedAnyPixel": false,
+      "maskCaseContrastsUnchanged": 44,
+      "minDistanceToUsedApertureArcsec": 41.195473791602026,
+      "minDistanceToUsedAnnulusArcsec": 39.105832916071684,
+      "maskReportLocalSha256": "e3afed0769ccb4ddb3c2f0130621fad9a8f28ab102d71f3dc30702bcfe8564d3",
+      "commonPsfQualified": false,
+      "scientificClosures": 0
+    }
+  },
+  "marsR4": {
+    "reservation": "fe07f35f-ab77-430a-87b7-a529f2187768",
+    "originalRecordsVerified": true,
+    "releasePresent": false,
+    "stoppedServiceVerified": true,
+    "bootstrapLeavesAbsentUnderReportedElevatedObservation": true,
+    "protectedAdministratorsReplicaQualified": true,
+    "transitionSubjectSha256": "b11dd36f2d582f1c4b68d01c6c6292f4cff3774774462ac3bac84b24be9b8532",
+    "productionTrustAttested": false,
+    "productionDeploymentApplied": false,
+    "productionAdmissionRequested": false
+  },
+  "localCapacityObservation": {
+    "sha256": "2e9547d4a69f0c2a4b84514544cf9ebe4f0d7d1ca86bf8130cd60141ae699df9",
+    "samples": 21,
+    "sampledMemoryThresholdsMet": true,
+    "provesPerformanceUnderPixInsightLoad": false
+  },
+  "f06": {
+    "scope": "APPROVED_TECHNICAL_FIXTURE_ONLY",
+    "arbReceiptSha256": "cd1c2d40c63acec62af1a87280024ccdb6eb731efc78b34b85b0c171f0b3fe99",
+    "rqReceiptSha256": "26747e9ada9ad880236de2e4834f00d7b383f0c298d2e34266b4453658980f20",
+    "archiveSha256": "a3f6b0c813c96619eb12f9b1ac4ede6dcb7fada9d5e2f26f0b7e893bb09eb17a",
+    "subjectSha256": "3a8e3c275a9f63f0fbcda3f1952e90a6b3ccdd52ff916818edb814b871970fd3",
+    "illumination": "SYNTHETIC_HEADERS_AND_MONITOR_ONLY",
+    "productionTrustAttested": false
+  },
+  "remainingF06Inputs": {
+    "path": "docs/project/bkl051-f06-dossier-ingressi-qualifica-20261204/riscontro.json",
+    "sha256": "23afc2dae6e487906f3dda7fad52aece83001a41d7c9187ad29124ef2200634c",
+    "gitBlob": "784737adfdcbb412723c736b683134dc6c149cd5",
+    "bytes": 3387
+  },
+  "delivery": {
+    "verifiedRemoteOriginals": 675,
+    "residualOriginalsArchivedOnH": 33,
+    "localPackageSha256": "449ce8c9bda4b31e17ac824d799c269b783f898a68759f728e654c074f008395",
+    "fullRemoteReconstruction": false,
+    "localPackageHashReverified": true
+  }
+}

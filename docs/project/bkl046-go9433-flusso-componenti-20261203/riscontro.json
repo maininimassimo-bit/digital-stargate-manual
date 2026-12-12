@@ -1,0 +1,4106 @@
+{
+  "schema": "BKL046_GO9433_PAIRED_COMPONENT_PHOTOMETRY_RESULT_V1",
+  "protocolSha256": "fee33dc2ed5478e387021facb8890a38290da297529bbda2faf22a19ee4dd99c",
+  "parentRowsReplayed": 66,
+  "summary": {
+    "primaryFullWell": {
+      "cases": 15,
+      "models": {
+        "maskedUnion": {
+          "valid": 15,
+          "shortStates": {
+            "MEASURED": 15
+          },
+          "longStates": {
+            "MEASURED": 15
+          },
+          "primary": {
+            "count": 15,
+            "medianSigned": 0.060805041500799906,
+            "p90Absolute": 0.126447729666283,
+            "within10Percent": 11
+          },
+          "companion": {
+            "count": 15,
+            "medianSigned": -0.015400748818743426,
+            "p90Absolute": 0.0430882857342149,
+            "within10Percent": 15
+          },
+          "contrast": {
+            "count": 15,
+            "medianSigned": -0.08565151649558667,
+            "p90Absolute": 0.11315779804444027,
+            "within10Percent": 10
+          }
+        },
+        "maskedWings": {
+          "valid": 15,
+          "shortStates": {
+            "MEASURED": 15
+          },
+          "longStates": {
+            "MEASURED": 15
+          },
+          "primary": {
+            "count": 15,
+            "medianSigned": -0.07756923923154435,
+            "p90Absolute": 0.24677426563941873,
+            "within10Percent": 7
+          },
+          "companion": {
+            "count": 15,
+            "medianSigned": -0.10492745143686122,
+            "p90Absolute": 0.5208248470639147,
+            "within10Percent": 3
+          },
+          "contrast": {
+            "count": 15,
+            "medianSigned": -0.13603294702712143,
+            "p90Absolute": 0.48810244192240493,
+            "within10Percent": 5
+          }
+        }
+      }
+    },
+    "other": {
+      "cases": 48,
+      "models": {
+        "maskedUnion": {
+          "valid": 48,
+          "shortStates": {
+            "MEASURED": 48
+          },
+          "longStates": {
+            "MEASURED": 48
+          },
+          "primary": {
+            "count": 48,
+            "medianSigned": 0.004903918401373941,
+            "p90Absolute": 0.046811512254225016,
+            "within10Percent": 48
+          },
+          "companion": {
+            "count": 48,
+            "medianSigned": 0.016185099379077306,
+            "p90Absolute": 0.08975215254827572,
+            "within10Percent": 44
+          },
+          "contrast": {
+            "count": 48,
+            "medianSigned": 0.005914010569424755,
+            "p90Absolute": 0.09050317847497036,
+            "within10Percent": 44
+          }
+        },
+        "maskedWings": {
+          "valid": 39,
+          "shortStates": {
+            "MEASURED": 40,
+            "NONPOSITIVE_OR_RANK": 8
+          },
+          "longStates": {
+            "MEASURED": 41,
+            "NONPOSITIVE_OR_RANK": 7
+          },
+          "primary": {
+            "count": 39,
+            "medianSigned": -0.01444067598791765,
+            "p90Absolute": 0.5339607927361767,
+            "within10Percent": 20
+          },
+          "companion": {
+            "count": 39,
+            "medianSigned": -0.07211886321686067,
+            "p90Absolute": 1.4001373070360243,
+            "within10Percent": 10
+          },
+          "contrast": {
+            "count": 39,
+            "medianSigned": -0.10488303003816735,
+            "p90Absolute": 0.9587985811684447,
+            "within10Percent": 8
+          }
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "exposure": "j6mf01b1q",
+      "pair": [
+        82,
+        85
+      ],
+      "primary": 85,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 181,
+            "fluxElectrons": [
+              11943.866017438311,
+              5818.087302511086
+            ],
+            "scaledCondition": 1.464490834338572,
+            "residualRms": 38.5896576765673
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 181,
+            "fluxElectrons": [
+              395764.9494421591,
+              198223.425005261
+            ],
+            "scaledCondition": 1.4643905841788558,
+            "residualRms": 1188.5636544114072
+          },
+          "componentRelativeOffset": [
+            -0.025428989672746205,
+            0.002064842329296379
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.028211214689025432
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 124,
+            "fluxElectrons": [
+              10965.119968263283,
+              6008.646426788411
+            ],
+            "scaledCondition": 3.685121512792522,
+            "residualRms": 5.718805321476009
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 124,
+            "fluxElectrons": [
+              342917.13908128144,
+              186555.2158724106
+            ],
+            "scaledCondition": 3.682682234519349,
+            "residualRms": 36.12887863605619
+          },
+          "componentRelativeOffset": [
+            -0.0801926255741251,
+            -0.08682959119843614
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.007215603841460472
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01b1q",
+      "pair": [
+        147,
+        148
+      ],
+      "primary": 148,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 153,
+            "fluxElectrons": [
+              10755.196263851338,
+              4586.712186699601
+            ],
+            "scaledCondition": 1.4895134393318799,
+            "residualRms": 42.31600747891515
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 153,
+            "fluxElectrons": [
+              355148.0213788673,
+              161641.56619318173
+            ],
+            "scaledCondition": 1.4903208665545151,
+            "residualRms": 1454.2837483938968
+          },
+          "componentRelativeOffset": [
+            -0.02879224290282989,
+            0.03650796432140169
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.06723608491287858
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 107,
+            "fluxElectrons": [
+              7565.921612750957,
+              5511.913973939532
+            ],
+            "scaledCondition": 3.6633578836241605,
+            "residualRms": 7.928389912611897
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 107,
+            "fluxElectrons": [
+              244785.0695712052,
+              198458.5064359307
+            ],
+            "scaledCondition": 3.653944021332963,
+            "residualRms": 149.2496021842331
+          },
+          "componentRelativeOffset": [
+            -0.04842248727401477,
+            0.05898149404580444
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.11286939832377807
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01b1q",
+      "pair": [
+        164,
+        165
+      ],
+      "primary": 165,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 166,
+            "fluxElectrons": [
+              4729.992965184032,
+              1969.7086610531915
+            ],
+            "scaledCondition": 1.4730236123787865,
+            "residualRms": 13.24049595287002
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 166,
+            "fluxElectrons": [
+              170051.7311746562,
+              72857.55251452503
+            ],
+            "scaledCondition": 1.4722417274648223,
+            "residualRms": 407.7008304381819
+          },
+          "componentRelativeOffset": [
+            0.057405696361823244,
+            0.08791174754641018
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.028849902444773923
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 112,
+            "fluxElectrons": [
+              3351.0227777690493,
+              5164.483033272723
+            ],
+            "scaledCondition": 4.20038285052766,
+            "residualRms": 10.094842147104265
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 112,
+            "fluxElectrons": [
+              149721.03077207686,
+              165476.7017645992
+            ],
+            "scaledCondition": 4.209382735274665,
+            "residualRms": 227.1239999655782
+          },
+          "componentRelativeOffset": [
+            0.31409423946744264,
+            -0.05760909944907433
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.28285896684788425
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01b1q",
+      "pair": [
+        357,
+        359
+      ],
+      "primary": 359,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 168,
+            "fluxElectrons": [
+              8241.485922229365,
+              1926.7601520360506
+            ],
+            "scaledCondition": 1.4838423163826595,
+            "residualRms": 20.637881338213237
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 168,
+            "fluxElectrons": [
+              280032.73301000573,
+              70275.14136991752
+            ],
+            "scaledCondition": 1.48421136352217,
+            "residualRms": 699.9858314965836
+          },
+          "componentRelativeOffset": [
+            -0.0006344813354346446,
+            0.07274168009986948
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.07342274679774374
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 115,
+            "fluxElectrons": [
+              6645.107841906655,
+              37.735330248744376
+            ],
+            "scaledCondition": 3.3367892290500527,
+            "residualRms": 5.801445454727934
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 115,
+            "fluxElectrons": [
+              210090.98243200875,
+              55430.28443121046
+            ],
+            "scaledCondition": 3.350167890137522,
+            "residualRms": 46.97408610380132
+          },
+          "componentRelativeOffset": [
+            -0.07012095377146732,
+            42.20360978754501
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 45.46153708137976
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01b1q",
+      "pair": [
+        616,
+        618
+      ],
+      "primary": 616,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 158,
+            "fluxElectrons": [
+              6242.015028602672,
+              6611.337466622317
+            ],
+            "scaledCondition": 1.5151984470176054,
+            "residualRms": 49.310678094977916
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 158,
+            "fluxElectrons": [
+              215452.383582695,
+              224312.2997939472
+            ],
+            "scaledCondition": 1.514550171648066,
+            "residualRms": 1658.6465679887474
+          },
+          "componentRelativeOffset": [
+            0.015190572630564336,
+            -0.002105002885975704
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.0170367771163632
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 106,
+            "fluxElectrons": [
+              4525.007036231701,
+              8737.805470425736
+            ],
+            "scaledCondition": 3.628319060143055,
+            "residualRms": 6.829100808416189
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 106,
+            "fluxElectrons": [
+              164534.18676676124,
+              247606.5298930245
+            ],
+            "scaledCondition": 3.6489310123563987,
+            "residualRms": 88.46713810707394
+          },
+          "componentRelativeOffset": [
+            0.06944381489573703,
+            -0.16654759350017534
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.220667420867659
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01b1q",
+      "pair": [
+        725,
+        727
+      ],
+      "primary": 725,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 178,
+            "fluxElectrons": [
+              10075.141059989384,
+              1350.3848257618768
+            ],
+            "scaledCondition": 1.55397499979307,
+            "residualRms": 14.611323352584572
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 178,
+            "fluxElectrons": [
+              336618.3563305286,
+              52094.37011648822
+            ],
+            "scaledCondition": 1.5517799832212813,
+            "residualRms": 486.024352343705
+          },
+          "componentRelativeOffset": [
+            -0.01732989810022545,
+            0.13463016403701977
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.1546399568313559
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 124,
+            "fluxElectrons": [
+              7525.122489809846,
+              1342.9660633378007
+            ],
+            "scaledCondition": 3.477721317990297,
+            "residualRms": 6.191393596080917
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 124,
+            "fluxElectrons": [
+              321574.13052308216,
+              61155.40878829821
+            ],
+            "scaledCondition": 3.4350398038610526,
+            "residualRms": 71.91218041265567
+          },
+          "componentRelativeOffset": [
+            0.25686494475687804,
+            0.3393402431205341
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.06561985733448061
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01b1q",
+      "pair": [
+        1083,
+        1086
+      ],
+      "primary": 1086,
+      "primaryCenterFullWell": true,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 175,
+            "fluxElectrons": [
+              15796.37444117806,
+              3728.041539285227
+            ],
+            "scaledCondition": 1.4955982565131083,
+            "residualRms": 31.75275312301295
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 175,
+            "fluxElectrons": [
+              598504.7084862568,
+              126653.26412056171
+            ],
+            "scaledCondition": 1.5024722548938998,
+            "residualRms": 1560.8906263713252
+          },
+          "componentRelativeOffset": [
+            0.11437467672788926,
+            -0.0007901027143220052
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.10334475634385987
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 120,
+            "fluxElectrons": [
+              15841.647713629227,
+              3218.768646822777
+            ],
+            "scaledCondition": 4.269490885650871,
+            "residualRms": 5.823658928524286
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 120,
+            "fluxElectrons": [
+              525943.079029044,
+              139983.88590618898
+            ],
+            "scaledCondition": 4.292274192345295,
+            "residualRms": 41.11765450041045
+          },
+          "componentRelativeOffset": [
+            -0.023528715653676535,
+            0.27911433428181986
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.30993543260014444
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01b1q",
+      "pair": [
+        1334,
+        1335
+      ],
+      "primary": 1335,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 138,
+            "fluxElectrons": [
+              8427.84140381559,
+              1907.5279269736125
+            ],
+            "scaledCondition": 1.5030783092760218,
+            "residualRms": 62.130607861930685
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 138,
+            "fluxElectrons": [
+              288652.8269492765,
+              67322.62156206458
+            ],
+            "scaledCondition": 1.5039480868233501,
+            "residualRms": 2092.9681971521663
+          },
+          "componentRelativeOffset": [
+            0.007350354751130217,
+            0.03803308814885642
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.030458850044587038
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 95,
+            "fluxElectrons": [
+              7512.73703440635,
+              1593.633037942644
+            ],
+            "scaledCondition": 3.885605844730424,
+            "residualRms": 6.403319723347087
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 95,
+            "fluxElectrons": [
+              256371.9619354242,
+              44976.39806059653
+            ],
+            "scaledCondition": 3.939777363769658,
+            "residualRms": 114.19956119214658
+          },
+          "componentRelativeOffset": [
+            0.0036757292445221967,
+            -0.16992481607677468
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.17296477364453944
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01b1q",
+      "pair": [
+        1459,
+        1466
+      ],
+      "primary": 1459,
+      "primaryCenterFullWell": true,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 165,
+            "fluxElectrons": [
+              10486.64120576735,
+              882.3944659250484
+            ],
+            "scaledCondition": 1.528007454741389,
+            "residualRms": 23.54636622518422
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 165,
+            "fluxElectrons": [
+              363987.79639243503,
+              28928.550087589927
+            ],
+            "scaledCondition": 1.5277849234658403,
+            "residualRms": 672.3496620138512
+          },
+          "componentRelativeOffset": [
+            0.020872480830104623,
+            -0.035760375529374056
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.05547495639556144
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 112,
+            "fluxElectrons": [
+              8122.492905575276,
+              441.37165134771897
+            ],
+            "scaledCondition": 3.7873778070648605,
+            "residualRms": 7.062993196009358
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 112,
+            "fluxElectrons": [
+              249879.08608333487,
+              5337.890344167797
+            ],
+            "scaledCondition": 3.8443406779647704,
+            "residualRms": 46.39097114237274
+          },
+          "componentRelativeOffset": [
+            -0.09518112601128259,
+            -0.6442980097405933
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.6068804481372454
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01b1q",
+      "pair": [
+        1512,
+        1514
+      ],
+      "primary": 1512,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 148,
+            "fluxElectrons": [
+              8185.357562982357,
+              1412.1766674205637
+            ],
+            "scaledCondition": 1.4977363337779723,
+            "residualRms": 82.9940823134171
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 148,
+            "fluxElectrons": [
+              271573.6256839596,
+              46977.467649737424
+            ],
+            "scaledCondition": 1.4977609217844319,
+            "residualRms": 2811.9085371786537
+          },
+          "componentRelativeOffset": [
+            -0.02417707259819013,
+            -0.021588263799863006
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.0026529493472959853
+        },
+        "maskedWings": {
+          "short": {
+            "state": "NONPOSITIVE_OR_RANK",
+            "pixels": 102,
+            "rank": 3
+          },
+          "long": {
+            "state": "NONPOSITIVE_OR_RANK",
+            "pixels": 102,
+            "rank": 3
+          }
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bbq",
+      "pair": [
+        82,
+        85
+      ],
+      "primary": 85,
+      "primaryCenterFullWell": true,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 160,
+            "fluxElectrons": [
+              12736.975722474433,
+              5854.917628344581
+            ],
+            "scaledCondition": 1.534572889947104,
+            "residualRms": 37.16557407420687
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 160,
+            "fluxElectrons": [
+              399507.6722910979,
+              207561.96731097606
+            ],
+            "scaledCondition": 1.5324946892683067,
+            "residualRms": 1406.351376143635
+          },
+          "componentRelativeOffset": [
+            -0.07747129996587687,
+            0.042672866119643826
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.13023352669795174
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 93,
+            "fluxElectrons": [
+              10693.45917156071,
+              6438.654068281728
+            ],
+            "scaledCondition": 4.419862641415399,
+            "residualRms": 5.575991417502012
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 93,
+            "fluxElectrons": [
+              335375.1730815516,
+              191139.4157091187
+            ],
+            "scaledCondition": 4.044400377780884,
+            "residualRms": 33.38013073142973
+          },
+          "componentRelativeOffset": [
+            -0.07756923923154435,
+            -0.12687535916078518
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.05345238041299172
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bbq",
+      "pair": [
+        147,
+        148
+      ],
+      "primary": 148,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 145,
+            "fluxElectrons": [
+              10752.134466151107,
+              4583.84769513853
+            ],
+            "scaledCondition": 1.5059188214259935,
+            "residualRms": 43.44812113932326
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 145,
+            "fluxElectrons": [
+              356756.1545034281,
+              173580.43189154164
+            ],
+            "scaledCondition": 1.5166558043356548,
+            "residualRms": 1579.8565822069563
+          },
+          "componentRelativeOffset": [
+            -0.024116736387290838,
+            0.113760133381825
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.14128418317032843
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 93,
+            "fluxElectrons": [
+              6348.925992103672,
+              6010.608003351102
+            ],
+            "scaledCondition": 4.167030112077881,
+            "residualRms": 8.023668943813071
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 93,
+            "fluxElectrons": [
+              219608.0871949846,
+              206135.72349907176
+            ],
+            "scaledCondition": 4.194836704445157,
+            "residualRms": 158.39237237236563
+          },
+          "componentRelativeOffset": [
+            0.017347090849868074,
+            0.008685875647074903
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.008513530220603305
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bbq",
+      "pair": [
+        164,
+        165
+      ],
+      "primary": 165,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 153,
+            "fluxElectrons": [
+              4717.782708556052,
+              1956.3788233699977
+            ],
+            "scaledCondition": 1.4952992649235204,
+            "residualRms": 16.153842618420935
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 153,
+            "fluxElectrons": [
+              168843.214292246,
+              71382.72027570772
+            ],
+            "scaledCondition": 1.4968673097860763,
+            "residualRms": 509.66243330004585
+          },
+          "componentRelativeOffset": [
+            0.05260822672952714,
+            0.07315196205120089
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.019516981532154087
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 94,
+            "fluxElectrons": [
+              3082.0470781666622,
+              6990.815875654821
+            ],
+            "scaledCondition": 4.604589622751321,
+            "residualRms": 15.188664381616567
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 94,
+            "fluxElectrons": [
+              184677.97093031905,
+              308335.2501572083
+            ],
+            "scaledCondition": 4.475799744694598,
+            "residualRms": 400.8260344692298
+          },
+          "componentRelativeOffset": [
+            0.7623692596523681,
+            0.2972282476691226
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.26392937202899003
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bbq",
+      "pair": [
+        357,
+        359
+      ],
+      "primary": 359,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 160,
+            "fluxElectrons": [
+              8243.816523340036,
+              1928.8967692375604
+            ],
+            "scaledCondition": 1.4959301096159885,
+            "residualRms": 21.10642424998191
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 160,
+            "fluxElectrons": [
+              279647.3572326938,
+              71108.79213034138
+            ],
+            "scaledCondition": 1.508637228988989,
+            "residualRms": 974.4667703798242
+          },
+          "componentRelativeOffset": [
+            -0.0022919301681113557,
+            0.08426490002561726
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.08675566812676294
+        },
+        "maskedWings": {
+          "short": {
+            "state": "NONPOSITIVE_OR_RANK",
+            "pixels": 103,
+            "rank": 3
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 103,
+            "fluxElectrons": [
+              228057.41787744357,
+              64821.02570376096
+            ],
+            "scaledCondition": 3.9460542277476165,
+            "residualRms": 41.06057529206521
+          }
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bbq",
+      "pair": [
+        616,
+        618
+      ],
+      "primary": 616,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 150,
+            "fluxElectrons": [
+              6240.427417164253,
+              6609.875929026489
+            ],
+            "scaledCondition": 1.531395416913227,
+            "residualRms": 50.5811827185131
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 150,
+            "fluxElectrons": [
+              211309.2297712885,
+              237848.41801531697
+            ],
+            "scaledCondition": 1.5482973880160733,
+            "residualRms": 1682.211074020209
+          },
+          "componentRelativeOffset": [
+            -0.004078257665474205,
+            0.05834690112907537
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.06268078719540715
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 92,
+            "fluxElectrons": [
+              5911.848338689083,
+              10702.289497368232
+            ],
+            "scaledCondition": 4.183747858625858,
+            "residualRms": 6.112391911900616
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 92,
+            "fluxElectrons": [
+              203265.71092228842,
+              200067.6419098941
+            ],
+            "scaledCondition": 4.159575048080389,
+            "residualRms": 61.78082279861268
+          },
+          "componentRelativeOffset": [
+            0.011257887536729738,
+            -0.4501791032132393
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.4563000164814134
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bbq",
+      "pair": [
+        725,
+        727
+      ],
+      "primary": 725,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 172,
+            "fluxElectrons": [
+              10081.139544549487,
+              1433.0982749645616
+            ],
+            "scaledCondition": 1.4977710353511815,
+            "residualRms": 14.902634793407653
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 172,
+            "fluxElectrons": [
+              338820.90146140347,
+              48402.11848949891
+            ],
+            "scaledCondition": 1.4999843261720296,
+            "residualRms": 503.86831051984933
+          },
+          "componentRelativeOffset": [
+            -0.011488672765605834,
+            -0.006633567879646529
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.004911531868372787
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 110,
+            "fluxElectrons": [
+              8444.204591993184,
+              2290.978855451848
+            ],
+            "scaledCondition": 3.776611979396045,
+            "residualRms": 6.203096992735793
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 110,
+            "fluxElectrons": [
+              273858.7745263169,
+              34236.526327602885
+            ],
+            "scaledCondition": 4.014667578697662,
+            "residualRms": 24.472170014192987
+          },
+          "componentRelativeOffset": [
+            -0.046130425754158266,
+            -0.5604688125785424
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.5392124884904058
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bbq",
+      "pair": [
+        1083,
+        1086
+      ],
+      "primary": 1086,
+      "primaryCenterFullWell": true,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 157,
+            "fluxElectrons": [
+              16898.378069013874,
+              3757.3184939903144
+            ],
+            "scaledCondition": 1.5152490853627472,
+            "residualRms": 42.73776147006595
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 157,
+            "fluxElectrons": [
+              651819.0870646994,
+              132517.06555751534
+            ],
+            "scaledCondition": 1.5388217904296988,
+            "residualRms": 3166.382647407162
+          },
+          "componentRelativeOffset": [
+            0.1344964316252122,
+            0.037325091797681065
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.08565151649558667
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 93,
+            "fluxElectrons": [
+              15641.81423605956,
+              3439.447042831777
+            ],
+            "scaledCondition": 4.248622388127208,
+            "residualRms": 5.942919604074695
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 93,
+            "fluxElectrons": [
+              474307.846706664,
+              109482.64588371551
+            ],
+            "scaledCondition": 4.040662988778086,
+            "residualRms": 47.8675561783415
+          },
+          "componentRelativeOffset": [
+            -0.10814496483852754,
+            -0.06378037515643376
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.04974417134289255
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bbq",
+      "pair": [
+        1334,
+        1335
+      ],
+      "primary": 1335,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 127,
+            "fluxElectrons": [
+              8423.272277148451,
+              1902.4928622174182
+            ],
+            "scaledCondition": 1.5285665009898222,
+            "residualRms": 64.70169349313667
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 127,
+            "fluxElectrons": [
+              304370.30939729954,
+              61922.71957143813
+            ],
+            "scaledCondition": 1.535515867706927,
+            "residualRms": 2145.8822624503105
+          },
+          "componentRelativeOffset": [
+            0.06277793580721691,
+            -0.042699978458400234
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.09924736928745415
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 79,
+            "fluxElectrons": [
+              9692.600079889946,
+              1489.193347223062
+            ],
+            "scaledCondition": 4.845591014715947,
+            "residualRms": 5.73082443194731
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 79,
+            "fluxElectrons": [
+              239354.69158812665,
+              144030.55292729806
+            ],
+            "scaledCondition": 4.742653275595314,
+            "residualRms": 132.60674084616574
+          },
+          "componentRelativeOffset": [
+            -0.2736888128867324,
+            1.844622386377945
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 2.9165339001371167
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bbq",
+      "pair": [
+        1459,
+        1466
+      ],
+      "primary": 1459,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 153,
+            "fluxElectrons": [
+              10229.194528153608,
+              878.1971356346096
+            ],
+            "scaledCondition": 1.4898305634785698,
+            "residualRms": 24.91042436603554
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 153,
+            "fluxElectrons": [
+              356580.2595299182,
+              28742.592879340522
+            ],
+            "scaledCondition": 1.498625039089015,
+            "residualRms": 879.7359641445372
+          },
+          "componentRelativeOffset": [
+            0.025266912579622547,
+            -0.03737971293513165
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.0611027477294982
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 90,
+            "fluxElectrons": [
+              8406.137093497427,
+              897.687635913871
+            ],
+            "scaledCondition": 4.621008818295084,
+            "residualRms": 6.834672939692834
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 90,
+            "fluxElectrons": [
+              281225.1071359972,
+              11597.58444259213
+            ],
+            "scaledCondition": 3.8439820222911365,
+            "residualRms": 43.83294443275319
+          },
+          "componentRelativeOffset": [
+            -0.016037141855704817,
+            -0.6200176864028358
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.6138245357006749
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bbq",
+      "pair": [
+        1512,
+        1514
+      ],
+      "primary": 1512,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 137,
+            "fluxElectrons": [
+              8169.786702740316,
+              1395.1501087335516
+            ],
+            "scaledCondition": 1.5208251386529332,
+            "residualRms": 86.08458522966541
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 137,
+            "fluxElectrons": [
+              275892.78803284565,
+              45770.04729852356
+            ],
+            "scaledCondition": 1.5273473420205315,
+            "residualRms": 1877.5157516456904
+          },
+          "componentRelativeOffset": [
+            -0.006767978048905388,
+            -0.0351017762932514
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.028526867457099647
+        },
+        "maskedWings": {
+          "short": {
+            "state": "NONPOSITIVE_OR_RANK",
+            "pixels": 83,
+            "rank": 3
+          },
+          "long": {
+            "state": "NONPOSITIVE_OR_RANK",
+            "pixels": 83,
+            "rank": 3
+          }
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bdq",
+      "pair": [
+        82,
+        85
+      ],
+      "primary": 85,
+      "primaryCenterFullWell": true,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 160,
+            "fluxElectrons": [
+              12736.975722474433,
+              5854.917628344581
+            ],
+            "scaledCondition": 1.534572889947104,
+            "residualRms": 37.16557407420687
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 160,
+            "fluxElectrons": [
+              405084.77387874614,
+              206606.83229337403
+            ],
+            "scaledCondition": 1.5351472087751157,
+            "residualRms": 1255.9708491236306
+          },
+          "componentRelativeOffset": [
+            -0.06459285823757255,
+            0.03787481289613459
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.10954339191877982
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 94,
+            "fluxElectrons": [
+              10781.919420012924,
+              6291.067483860177
+            ],
+            "scaledCondition": 4.44437638942732,
+            "residualRms": 5.6435896379999955
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 94,
+            "fluxElectrons": [
+              334564.7433900357,
+              184142.90418098596
+            ],
+            "scaledCondition": 4.0805541901044915,
+            "residualRms": 33.2836623898823
+          },
+          "componentRelativeOffset": [
+            -0.08734807522241306,
+            -0.13910194352170901
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.05670712666486555
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bdq",
+      "pair": [
+        147,
+        148
+      ],
+      "primary": 148,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 145,
+            "fluxElectrons": [
+              10752.134466151107,
+              4583.84769513853
+            ],
+            "scaledCondition": 1.5059188214259935,
+            "residualRms": 43.44812113932326
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 145,
+            "fluxElectrons": [
+              357484.8016938599,
+              172635.7117935635
+            ],
+            "scaledCondition": 1.5155415215894519,
+            "residualRms": 1513.3486159364122
+          },
+          "componentRelativeOffset": [
+            -0.022123569376028773,
+            0.10769843869154982
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.13275911352597047
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 93,
+            "fluxElectrons": [
+              6348.925992103672,
+              6010.608003351102
+            ],
+            "scaledCondition": 4.167030112077881,
+            "residualRms": 8.023668943813071
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 93,
+            "fluxElectrons": [
+              219057.7838450334,
+              197972.28626595982
+            ],
+            "scaledCondition": 4.2447944150160435,
+            "residualRms": 159.3150421367543
+          },
+          "componentRelativeOffset": [
+            0.014797778940144335,
+            -0.031260348588088016
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.04538650801575017
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bdq",
+      "pair": [
+        164,
+        165
+      ],
+      "primary": 165,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 157,
+            "fluxElectrons": [
+              4719.2919339316695,
+              1958.6770419692905
+            ],
+            "scaledCondition": 1.4890130571416902,
+            "residualRms": 16.00951665690117
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 157,
+            "fluxElectrons": [
+              167871.03394661887,
+              71253.94272956747
+            ],
+            "scaledCondition": 1.4911168973358988,
+            "residualRms": 483.4181890422679
+          },
+          "componentRelativeOffset": [
+            0.046212741337614105,
+            0.06995903511555679
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.02269738537841004
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 97,
+            "fluxElectrons": [
+              2325.877415278063,
+              7590.963885995781
+            ],
+            "scaledCondition": 4.623550613337517,
+            "residualRms": 14.94727987833845
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 97,
+            "fluxElectrons": [
+              178135.40673654122,
+              335531.45213680697
+            ],
+            "scaledCondition": 4.485244507309134,
+            "residualRms": 396.7828522321554
+          },
+          "componentRelativeOffset": [
+            1.2526022370338188,
+            0.30004203285393927
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.4228710193567914
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bdq",
+      "pair": [
+        357,
+        359
+      ],
+      "primary": 359,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 160,
+            "fluxElectrons": [
+              8243.816523340036,
+              1928.8967692375604
+            ],
+            "scaledCondition": 1.4959301096159885,
+            "residualRms": 21.10642424998191
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 160,
+            "fluxElectrons": [
+              281198.7819316824,
+              71031.78842031218
+            ],
+            "scaledCondition": 1.5086335842791645,
+            "residualRms": 931.3447267085871
+          },
+          "componentRelativeOffset": [
+            0.0032431442814906397,
+            0.08309074958015072
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.07958948511514219
+        },
+        "maskedWings": {
+          "short": {
+            "state": "NONPOSITIVE_OR_RANK",
+            "pixels": 103,
+            "rank": 3
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 103,
+            "fluxElectrons": [
+              233200.25182844224,
+              69500.10197313646
+            ],
+            "scaledCondition": 3.954724156470722,
+            "residualRms": 41.07958174756795
+          }
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bdq",
+      "pair": [
+        616,
+        618
+      ],
+      "primary": 616,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 150,
+            "fluxElectrons": [
+              6240.427417164253,
+              6609.875929026489
+            ],
+            "scaledCondition": 1.531395416913227,
+            "residualRms": 50.5811827185131
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 150,
+            "fluxElectrons": [
+              212725.16048795852,
+              238210.78839103904
+            ],
+            "scaledCondition": 1.550249883679959,
+            "residualRms": 1688.0401070982869
+          },
+          "componentRelativeOffset": [
+            0.002595166812468852,
+            0.0599593296135974
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.057215678570948336
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 92,
+            "fluxElectrons": [
+              5911.848338689083,
+              10702.289497368232
+            ],
+            "scaledCondition": 4.183747858625858,
+            "residualRms": 6.112391911900616
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 92,
+            "fluxElectrons": [
+              198100.2265795724,
+              197648.18325166465
+            ],
+            "scaledCondition": 4.141143046434579,
+            "residualRms": 53.19884906551235
+          },
+          "componentRelativeOffset": [
+            -0.01444067598791765,
+            -0.4568281990715557
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.44886950212467847
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bdq",
+      "pair": [
+        725,
+        727
+      ],
+      "primary": 725,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 172,
+            "fluxElectrons": [
+              10081.139544549487,
+              1433.0982749645616
+            ],
+            "scaledCondition": 1.4977710353511815,
+            "residualRms": 14.902634793407653
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 172,
+            "fluxElectrons": [
+              339250.2065844583,
+              47925.98074004123
+            ],
+            "scaledCondition": 1.500383967870488,
+            "residualRms": 486.82263913306525
+          },
+          "componentRelativeOffset": [
+            -0.01023617336208904,
+            -0.01640543886664081
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.006233068271961351
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 109,
+            "fluxElectrons": [
+              8650.553286994662,
+              2257.69020494683
+            ],
+            "scaledCondition": 3.7569947209408707,
+            "residualRms": 6.135575771477879
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 109,
+            "fluxElectrons": [
+              279381.78787052626,
+              39360.897478235805
+            ],
+            "scaledCondition": 4.054725581939677,
+            "residualRms": 31.59495680090442
+          },
+          "componentRelativeOffset": [
+            -0.05010568279946315,
+            -0.4872310413954719
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.4601831495152793
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bdq",
+      "pair": [
+        1083,
+        1086
+      ],
+      "primary": 1086,
+      "primaryCenterFullWell": true,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 160,
+            "fluxElectrons": [
+              16898.046734470292,
+              3756.953371416924
+            ],
+            "scaledCondition": 1.5099228488539456,
+            "residualRms": 42.33902470949282
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 160,
+            "fluxElectrons": [
+              659829.1486782051,
+              133325.7947545881
+            ],
+            "scaledCondition": 1.535988527463479,
+            "residualRms": 3127.4558761480125
+          },
+          "componentRelativeOffset": [
+            0.14846052753649097,
+            0.04375713959627481
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.09116846894582487
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 96,
+            "fluxElectrons": [
+              15791.711042141682,
+              3401.833059862153
+            ],
+            "scaledCondition": 4.279555555773979,
+            "residualRms": 5.9044080141313895
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 96,
+            "fluxElectrons": [
+              478479.56866559444,
+              109711.9519086989
+            ],
+            "scaledCondition": 4.080761110312155,
+            "residualRms": 60.02820401596544
+          },
+          "componentRelativeOffset": [
+            -0.10884080562203835,
+            -0.05144607093315512
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.06440458119151793
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bdq",
+      "pair": [
+        1334,
+        1335
+      ],
+      "primary": 1335,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 127,
+            "fluxElectrons": [
+              8423.272277148451,
+              1902.4928622174182
+            ],
+            "scaledCondition": 1.5285665009898222,
+            "residualRms": 64.70169349313667
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 127,
+            "fluxElectrons": [
+              303366.8010445695,
+              61240.134215439866
+            ],
+            "scaledCondition": 1.5359505044315045,
+            "residualRms": 2148.0449379496913
+          },
+          "componentRelativeOffset": [
+            0.05927395889898435,
+            -0.05325247002407285
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.10622976990769961
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 79,
+            "fluxElectrons": [
+              9692.600079889946,
+              1489.193347223062
+            ],
+            "scaledCondition": 4.845591014715947,
+            "residualRms": 5.73082443194731
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 79,
+            "fluxElectrons": [
+              255331.14068200364,
+              143787.14547283007
+            ],
+            "scaledCondition": 4.7420192065388935,
+            "residualRms": 125.84544520195416
+          },
+          "componentRelativeOffset": [
+            -0.22520898727631145,
+            1.8398150571001044
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 2.6652658722989853
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bdq",
+      "pair": [
+        1459,
+        1466
+      ],
+      "primary": 1459,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 155,
+            "fluxElectrons": [
+              10227.931225447177,
+              876.8648385936941
+            ],
+            "scaledCondition": 1.4863262846363743,
+            "residualRms": 24.77377071770908
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 155,
+            "fluxElectrons": [
+              356454.94930623967,
+              29185.627244520794
+            ],
+            "scaledCondition": 1.4952385523025464,
+            "residualRms": 852.179240794845
+          },
+          "componentRelativeOffset": [
+            0.02503320233109707,
+            -0.02105687954585045
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.044964477025847494
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 92,
+            "fluxElectrons": [
+              8378.59423172462,
+              896.3231969755768
+            ],
+            "scaledCondition": 4.650919082575825,
+            "residualRms": 6.8362709974162135
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 92,
+            "fluxElectrons": [
+              276748.26023041666,
+              4755.245244449969
+            ],
+            "scaledCondition": 3.873801814256893,
+            "residualRms": 31.278695156712423
+          },
+          "componentRelativeOffset": [
+            -0.028517853049929154,
+            -0.8439623623259419
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.839381878335148
+        }
+      }
+    },
+    {
+      "exposure": "j6mf01bdq",
+      "pair": [
+        1512,
+        1514
+      ],
+      "primary": 1512,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 137,
+            "fluxElectrons": [
+              8169.786702740316,
+              1395.1501087335516
+            ],
+            "scaledCondition": 1.5208251386529332,
+            "residualRms": 86.08458522966541
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 137,
+            "fluxElectrons": [
+              277160.74627782486,
+              45186.94555935594
+            ],
+            "scaledCondition": 1.5270369011608544,
+            "residualRms": 1846.417849393373
+          },
+          "componentRelativeOffset": [
+            -0.0022032457107032943,
+            -0.0473943970260533
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.04529093838107179
+        },
+        "maskedWings": {
+          "short": {
+            "state": "NONPOSITIVE_OR_RANK",
+            "pixels": 83,
+            "rank": 3
+          },
+          "long": {
+            "state": "NONPOSITIVE_OR_RANK",
+            "pixels": 83,
+            "rank": 3
+          }
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l4q",
+      "pair": [
+        82,
+        85
+      ],
+      "primary": 85,
+      "primaryCenterFullWell": true,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 178,
+            "fluxElectrons": [
+              11776.23639409817,
+              6159.085297087891
+            ],
+            "scaledCondition": 1.4894084705088457,
+            "residualRms": 15.989585765021424
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 178,
+            "fluxElectrons": [
+              397733.875550602,
+              206183.84623012363
+            ],
+            "scaledCondition": 1.4885750901594126,
+            "residualRms": 729.615554019466
+          },
+          "componentRelativeOffset": [
+            -0.006638897881189876,
+            -0.015400748818743426
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.008820408730384921
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 121,
+            "fluxElectrons": [
+              8121.202128482755,
+              6115.513643741781
+            ],
+            "scaledCondition": 3.913738809077632,
+            "residualRms": 6.591319026292809
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 121,
+            "fluxElectrons": [
+              318302.81854529143,
+              186110.1650178045
+            ],
+            "scaledCondition": 3.9116856796234734,
+            "residualRms": 47.569943898791166
+          },
+          "componentRelativeOffset": [
+            0.15276623536302814,
+            -0.10492745143686122
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.22354374971672963
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l4q",
+      "pair": [
+        147,
+        148
+      ],
+      "primary": 148,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 151,
+            "fluxElectrons": [
+              10229.996938389504,
+              4862.298517751279
+            ],
+            "scaledCondition": 1.4935430742387676,
+            "residualRms": 35.24314206002161
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 151,
+            "fluxElectrons": [
+              352075.739931134,
+              163605.10041072854
+            ],
+            "scaledCondition": 1.4936613526849978,
+            "residualRms": 1263.566544089323
+          },
+          "componentRelativeOffset": [
+            0.012235769362228366,
+            -0.010362136262250021
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.02232474519124772
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 105,
+            "fluxElectrons": [
+              7980.752894035956,
+              6648.786881097657
+            ],
+            "scaledCondition": 3.557660342190465,
+            "residualRms": 6.537825636745213
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 105,
+            "fluxElectrons": [
+              230203.14159562235,
+              168172.94501117864
+            ],
+            "scaledCondition": 3.542176851009503,
+            "residualRms": 124.75588982012961
+          },
+          "componentRelativeOffset": [
+            -0.15162382233070826,
+            -0.25606532785308755
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.12310754152633929
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l4q",
+      "pair": [
+        164,
+        165
+      ],
+      "primary": 165,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 160,
+            "fluxElectrons": [
+              5066.9063441402295,
+              2006.5454117895677
+            ],
+            "scaledCondition": 1.46540253119828,
+            "residualRms": 18.20043079760153
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 160,
+            "fluxElectrons": [
+              168430.46266755322,
+              68687.10577804831
+            ],
+            "scaledCondition": 1.4649035506225265,
+            "residualRms": 544.6108593054959
+          },
+          "componentRelativeOffset": [
+            -0.022315235210537132,
+            0.006809505332976862
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.02978950024836058
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 108,
+            "fluxElectrons": [
+              5167.895938323846,
+              8637.07775865291
+            ],
+            "scaledCondition": 3.8266901877231603,
+            "residualRms": 12.189955365601016
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 108,
+            "fluxElectrons": [
+              161273.09096314647,
+              265921.0276131738
+            ],
+            "scaledCondition": 3.8318796318775368,
+            "residualRms": 397.1664013234554
+          },
+          "componentRelativeOffset": [
+            -0.08215524046777256,
+            -0.0944614702965283
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.013407746463604098
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l4q",
+      "pair": [
+        357,
+        359
+      ],
+      "primary": 359,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 166,
+            "fluxElectrons": [
+              8356.824980365189,
+              1970.2955184517239
+            ],
+            "scaledCondition": 1.4794627881017843,
+            "residualRms": 29.676319321425698
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 166,
+            "fluxElectrons": [
+              286417.8600014794,
+              69655.65748844258
+            ],
+            "scaledCondition": 1.4814849201610676,
+            "residualRms": 765.7391627388679
+          },
+          "componentRelativeOffset": [
+            0.008044888545426732,
+            0.03979113249645372
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.031492887183660834
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 113,
+            "fluxElectrons": [
+              6075.28997357073,
+              1769.6250334808367
+            ],
+            "scaledCondition": 3.777331126295202,
+            "residualRms": 5.650822801791479
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 113,
+            "fluxElectrons": [
+              227585.3876438442,
+              59338.751805121654
+            ],
+            "scaledCondition": 3.8344224093363755,
+            "residualRms": 34.745034918237806
+          },
+          "componentRelativeOffset": [
+            0.10178903410326923,
+            -0.013769938256307346
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.10488303003816735
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l4q",
+      "pair": [
+        616,
+        618
+      ],
+      "primary": 618,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 166,
+            "fluxElectrons": [
+              7082.176318133862,
+              6315.946016243675
+            ],
+            "scaledCondition": 1.5302247480630664,
+            "residualRms": 19.73338342155313
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 166,
+            "fluxElectrons": [
+              243415.49416353836,
+              217981.28077684942
+            ],
+            "scaledCondition": 1.530142642626801,
+            "residualRms": 589.0608085446933
+          },
+          "componentRelativeOffset": [
+            0.010886896697669846,
+            0.015083745808922355
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.004151650520906491
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 115,
+            "fluxElectrons": [
+              5724.413001151247,
+              6808.802644320209
+            ],
+            "scaledCondition": 3.5090290629235676,
+            "residualRms": 7.262769622367007
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 115,
+            "fluxElectrons": [
+              207340.35977124164,
+              206214.4635695982
+            ],
+            "scaledCondition": 3.4920547884352313,
+            "residualRms": 70.73614717513522
+          },
+          "componentRelativeOffset": [
+            0.06530501457500093,
+            -0.10922204706312
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.1638282550540211
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l4q",
+      "pair": [
+        725,
+        727
+      ],
+      "primary": 725,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 165,
+            "fluxElectrons": [
+              9599.828307659536,
+              1334.5063031825362
+            ],
+            "scaledCondition": 1.4965972564572452,
+            "residualRms": 14.12358363415031
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 165,
+            "fluxElectrons": [
+              329970.33296399453,
+              47311.64797685962
+            ],
+            "scaledCondition": 1.4983245244094474,
+            "residualRms": 213.20520827964066
+          },
+          "componentRelativeOffset": [
+            0.0109566006837023,
+            0.04272198252224779
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.03142111324765362
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 109,
+            "fluxElectrons": [
+              11677.357185191533,
+              1480.660894254471
+            ],
+            "scaledCondition": 3.5507548726928673,
+            "residualRms": 6.828224549622015
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 109,
+            "fluxElectrons": [
+              293932.5279620852,
+              21372.814228726544
+            ],
+            "scaledCondition": 3.615346238447344,
+            "residualRms": 56.60606826841078
+          },
+          "componentRelativeOffset": [
+            -0.25967201184963684,
+            -0.5754516205316865
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.42654014671388296
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l4q",
+      "pair": [
+        1083,
+        1086
+      ],
+      "primary": 1086,
+      "primaryCenterFullWell": true,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 172,
+            "fluxElectrons": [
+              16931.25196392295,
+              4016.2950945933617
+            ],
+            "scaledCondition": 1.5691359582330127,
+            "residualRms": 17.419877873540848
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 172,
+            "fluxElectrons": [
+              635635.2305872058,
+              133354.9815160158
+            ],
+            "scaledCondition": 1.5717392744555478,
+            "residualRms": 1414.212411894289
+          },
+          "componentRelativeOffset": [
+            0.10418023904172813,
+            -0.02342700266563469
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.11556740212821393
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 119,
+            "fluxElectrons": [
+              13161.418991414204,
+              3495.4683119184733
+            ],
+            "scaledCondition": 3.7320282036136803,
+            "residualRms": 6.1046400143543105
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 119,
+            "fluxElectrons": [
+              479529.2712868575,
+              106531.52489617329
+            ],
+            "scaledCondition": 3.737373379240382,
+            "residualRms": 53.58907408141472
+          },
+          "componentRelativeOffset": [
+            0.0716019378968813,
+            -0.1036164930113731
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.1635107447193842
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l4q",
+      "pair": [
+        1334,
+        1335
+      ],
+      "primary": 1335,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 146,
+            "fluxElectrons": [
+              8585.420977473317,
+              1973.379653684539
+            ],
+            "scaledCondition": 1.5045979980873736,
+            "residualRms": 49.454474525020714
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 146,
+            "fluxElectrons": [
+              298025.43281060795,
+              65345.80494043863
+            ],
+            "scaledCondition": 1.50503579731699,
+            "residualRms": 1657.2349481360736
+          },
+          "componentRelativeOffset": [
+            0.020969609899550656,
+            -0.026069091248519083
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.046072577177588725
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 102,
+            "fluxElectrons": [
+              5809.378399229599,
+              778.2068018950116
+            ],
+            "scaledCondition": 3.998304801073393,
+            "residualRms": 7.724041589654908
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 102,
+            "fluxElectrons": [
+              249389.12151072992,
+              21649.10368397527
+            ],
+            "scaledCondition": 4.002037134278225,
+            "residualRms": 134.81187277505674
+          },
+          "componentRelativeOffset": [
+            0.262609122355157,
+            -0.1817877431862459
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.35196709549544924
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l4q",
+      "pair": [
+        1459,
+        1466
+      ],
+      "primary": 1459,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 167,
+            "fluxElectrons": [
+              10467.248015491406,
+              911.7656058985662
+            ],
+            "scaledCondition": 1.4898249572871498,
+            "residualRms": 22.797329290716572
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 167,
+            "fluxElectrons": [
+              347963.9201272927,
+              29637.572104175622
+            ],
+            "scaledCondition": 1.4899957088297304,
+            "residualRms": 576.5252304159674
+          },
+          "componentRelativeOffset": [
+            -0.022261349900773775,
+            -0.04395023069272075
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.022182697584621325
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 115,
+            "fluxElectrons": [
+              8527.977953263542,
+              1193.1302042647317
+            ],
+            "scaledCondition": 4.135565074743787,
+            "residualRms": 5.2544171875548
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 115,
+            "fluxElectrons": [
+              262409.23598462145,
+              5562.289165349657
+            ],
+            "scaledCondition": 4.132721086636114,
+            "residualRms": 40.65738310567772
+          },
+          "componentRelativeOffset": [
+            -0.09498843128733703,
+            -0.8628844198457287
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.8484930083829627
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l4q",
+      "pair": [
+        1512,
+        1514
+      ],
+      "primary": 1512,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 153,
+            "fluxElectrons": [
+              8068.836390938202,
+              1715.1270357881301
+            ],
+            "scaledCondition": 1.4873157450202517,
+            "residualRms": 102.87156221180354
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 153,
+            "fluxElectrons": [
+              272837.86481774045,
+              56533.69792149157
+            ],
+            "scaledCondition": 1.4887719408934936,
+            "residualRms": 3461.6754151992463
+          },
+          "componentRelativeOffset": [
+            -0.0054770360833087395,
+            -0.030534889530048348
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.025195852037498745
+        },
+        "maskedWings": {
+          "short": {
+            "state": "NONPOSITIVE_OR_RANK",
+            "pixels": 108,
+            "rank": 3
+          },
+          "long": {
+            "state": "NONPOSITIVE_OR_RANK",
+            "pixels": 108,
+            "rank": 3
+          }
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l4q",
+      "pair": [
+        1662,
+        1665
+      ],
+      "primary": 1662,
+      "primaryCenterFullWell": true,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 165,
+            "fluxElectrons": [
+              12569.343515391356,
+              3193.764464351886
+            ],
+            "scaledCondition": 1.5363396957633821,
+            "residualRms": 26.63645654734438
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 165,
+            "fluxElectrons": [
+              453343.1809624063,
+              108425.9195152791
+            ],
+            "scaledCondition": 1.5381820727374358,
+            "residualRms": 880.6287362632743
+          },
+          "componentRelativeOffset": [
+            0.060805041500799906,
+            -0.0014925432362861146
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.05872670500222077
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 114,
+            "fluxElectrons": [
+              9447.019071794783,
+              468.87697875690316
+            ],
+            "scaledCondition": 3.6513846566951464,
+            "residualRms": 5.900990148799971
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 114,
+            "fluxElectrons": [
+              266928.97135733464,
+              65868.21784728259
+            ],
+            "scaledCondition": 3.627364787338958,
+            "residualRms": 68.50262927872728
+          },
+          "componentRelativeOffset": [
+            -0.16895985505260547,
+            3.131788534502781
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 3.971827846853688
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l8q",
+      "pair": [
+        82,
+        85
+      ],
+      "primary": 85,
+      "primaryCenterFullWell": true,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 168,
+            "fluxElectrons": [
+              11781.142853937352,
+              6160.6253813157
+            ],
+            "scaledCondition": 1.5034897709857957,
+            "residualRms": 16.260688058841964
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 168,
+            "fluxElectrons": [
+              430636.34963150305,
+              201340.12803656547
+            ],
+            "scaledCondition": 1.5189232133526303,
+            "residualRms": 607.1548063259572
+          },
+          "componentRelativeOffset": [
+            0.07508882170364739,
+            -0.038771536145734364
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.1059078613327521
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 104,
+            "fluxElectrons": [
+              8059.336672500105,
+              6414.513584939246
+            ],
+            "scaledCondition": 4.0150729150648035,
+            "residualRms": 6.722676334504222
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 104,
+            "fluxElectrons": [
+              332392.5934044784,
+              195522.25850991425
+            ],
+            "scaledCondition": 4.502959613075674,
+            "residualRms": 44.448299198518725
+          },
+          "componentRelativeOffset": [
+            0.2130344151707746,
+            -0.10349326010340543
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.2609387428052635
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l8q",
+      "pair": [
+        147,
+        148
+      ],
+      "primary": 148,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 145,
+            "fluxElectrons": [
+              10229.652297256667,
+              4861.955529231964
+            ],
+            "scaledCondition": 1.5058005257966298,
+            "residualRms": 35.94256451528333
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 145,
+            "fluxElectrons": [
+              352770.8598057879,
+              168164.0508207959
+            ],
+            "scaledCondition": 1.5175254911943485,
+            "residualRms": 1369.8082861750972
+          },
+          "componentRelativeOffset": [
+            0.014268444537662406,
+            0.017286452949232256
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.0029755519141143605
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 93,
+            "fluxElectrons": [
+              7802.0855517565205,
+              6283.251794493547
+            ],
+            "scaledCondition": 3.5881825201390205,
+            "residualRms": 6.644813620449608
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 93,
+            "fluxElectrons": [
+              196771.7194248629,
+              191475.79643070878
+            ],
+            "scaledCondition": 4.161006590036398,
+            "residualRms": 137.9900351558995
+          },
+          "componentRelativeOffset": [
+            -0.25822352573498475,
+            -0.10370597014322502
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.2083074362055799
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l8q",
+      "pair": [
+        164,
+        165
+      ],
+      "primary": 165,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 145,
+            "fluxElectrons": [
+              5065.542708625892,
+              2005.0137563498517
+            ],
+            "scaledCondition": 1.4933680339863729,
+            "residualRms": 19.017774665326808
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 145,
+            "fluxElectrons": [
+              170374.05100273233,
+              70244.49766582112
+            ],
+            "scaledCondition": 1.5248783197502724,
+            "residualRms": 690.317213990899
+          },
+          "componentRelativeOffset": [
+            -0.010767100720057932,
+            0.03042417075044601
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.04163960933819211
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 81,
+            "fluxElectrons": [
+              3925.3388941968615,
+              6231.272017273819
+            ],
+            "scaledCondition": 4.107091164793216,
+            "residualRms": 11.9094432771211
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 81,
+            "fluxElectrons": [
+              273739.77358782163,
+              520819.2661576656
+            ],
+            "scaledCondition": 4.934256696828793,
+            "residualRms": 441.77584236319706
+          },
+          "componentRelativeOffset": [
+            1.051076360135223,
+            1.45828037486659
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.19853186485193608
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l8q",
+      "pair": [
+        357,
+        359
+      ],
+      "primary": 359,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 154,
+            "fluxElectrons": [
+              8360.747168936949,
+              1973.9370952765878
+            ],
+            "scaledCondition": 1.5016713481623762,
+            "residualRms": 30.75547338870853
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 154,
+            "fluxElectrons": [
+              289370.02160014876,
+              69814.17669386795
+            ],
+            "scaledCondition": 1.5081960661502816,
+            "residualRms": 549.737788105879
+          },
+          "componentRelativeOffset": [
+            0.01795722514616016,
+            0.04023483978714304
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.021884627458471195
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 91,
+            "fluxElectrons": [
+              7558.611785483213,
+              1298.43650750355
+            ],
+            "scaledCondition": 4.458079068495942,
+            "residualRms": 5.481712625434431
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 91,
+            "fluxElectrons": [
+              246118.1112764312,
+              57099.37703529931
+            ],
+            "scaledCondition": 4.179941925672076,
+            "residualRms": 27.993005445014184
+          },
+          "componentRelativeOffset": [
+            -0.04231515202023317,
+            0.29339666014442667
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.35054518495603526
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l8q",
+      "pair": [
+        616,
+        618
+      ],
+      "primary": 618,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 157,
+            "fluxElectrons": [
+              7087.424070983813,
+              6320.843967186619
+            ],
+            "scaledCondition": 1.5483542258014928,
+            "residualRms": 20.128304717140253
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 157,
+            "fluxElectrons": [
+              247077.52645644522,
+              219675.54273798814
+            ],
+            "scaledCondition": 1.547592718395446,
+            "residualRms": 664.8482184121596
+          },
+          "componentRelativeOffset": [
+            0.02533529805274526,
+            0.022180804998180426
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.003076547799101048
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 99,
+            "fluxElectrons": [
+              6378.510079947832,
+              7167.197249374529
+            ],
+            "scaledCondition": 3.6671644775210392,
+            "residualRms": 6.633613636346366
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 99,
+            "fluxElectrons": [
+              217373.7014186059,
+              197782.118686871
+            ],
+            "scaledCondition": 4.197524580152098,
+            "residualRms": 51.05183108677103
+          },
+          "componentRelativeOffset": [
+            0.0023256339234396517,
+            -0.1883687673927491
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.1902519449390382
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l8q",
+      "pair": [
+        725,
+        727
+      ],
+      "primary": 725,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 166,
+            "fluxElectrons": [
+              9597.622875191317,
+              1332.3797419155417
+            ],
+            "scaledCondition": 1.494606876437541,
+            "residualRms": 14.004205401378316
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 166,
+            "fluxElectrons": [
+              328461.3628222657,
+              48034.5889044167
+            ],
+            "scaledCondition": 1.4915609438218287,
+            "residualRms": 240.70836479944677
+          },
+          "componentRelativeOffset": [
+            0.006564692521257243,
+            0.060344871777588294
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.0534294314671635
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 103,
+            "fluxElectrons": [
+              11495.047969739677,
+              1324.9861785299956
+            ],
+            "scaledCondition": 3.4891653340286206,
+            "residualRms": 6.665297809217356
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 103,
+            "fluxElectrons": [
+              305554.9105064611,
+              46966.586865885765
+            ],
+            "scaledCondition": 4.308385181679174,
+            "residualRms": 30.27595257287626
+          },
+          "componentRelativeOffset": [
+            -0.21819298569256018,
+            0.04255442382831198
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.3335188924492498
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l8q",
+      "pair": [
+        1083,
+        1086
+      ],
+      "primary": 1086,
+      "primaryCenterFullWell": true,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 160,
+            "fluxElectrons": [
+              17459.013874227905,
+              4036.252276779707
+            ],
+            "scaledCondition": 1.5222764200262293,
+            "residualRms": 19.518348423304143
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 160,
+            "fluxElectrons": [
+              643854.0301252876,
+              135195.3492734334
+            ],
+            "scaledCondition": 1.5695837439660667,
+            "residualRms": 2033.9857832715186
+          },
+          "componentRelativeOffset": [
+            0.08464792888060502,
+            -0.01484507669766022
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.09172838755239732
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 98,
+            "fluxElectrons": [
+              13155.68313429596,
+              4008.329205121418
+            ],
+            "scaledCondition": 3.785938249044897,
+            "residualRms": 6.060160806046763
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 98,
+            "fluxElectrons": [
+              449729.1541536078,
+              95192.92652124025
+            ],
+            "scaledCondition": 4.434309996136791,
+            "residualRms": 46.41205656545651
+          },
+          "componentRelativeOffset": [
+            0.005445929969130292,
+            -0.30150648481422404
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.3052898277610796
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l8q",
+      "pair": [
+        1334,
+        1335
+      ],
+      "primary": 1335,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 133,
+            "fluxElectrons": [
+              8577.134510164273,
+              1964.3609558582596
+            ],
+            "scaledCondition": 1.5333884232022803,
+            "residualRms": 51.72721337505983
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 133,
+            "fluxElectrons": [
+              301078.03254982654,
+              65243.70679852591
+            ],
+            "scaledCondition": 1.5406549497781492,
+            "residualRms": 1701.61460662726
+          },
+          "componentRelativeOffset": [
+            0.032423618980400803,
+            -0.02312630111332581
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.05380535574010459
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 82,
+            "fluxElectrons": [
+              6290.347623788324,
+              1455.1876104733344
+            ],
+            "scaledCondition": 4.695921501205705,
+            "residualRms": 7.798258357766515
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 82,
+            "fluxElectrons": [
+              255907.76094165878,
+              58168.85446630024
+            ],
+            "scaledCondition": 4.7233514506671925,
+            "residualRms": 143.7608089220658
+          },
+          "componentRelativeOffset": [
+            0.19654736135112816,
+            0.17568940833480706
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.017431782217770753
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l8q",
+      "pair": [
+        1459,
+        1466
+      ],
+      "primary": 1459,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 155,
+            "fluxElectrons": [
+              10468.721829655098,
+              913.1572534539092
+            ],
+            "scaledCondition": 1.5127352312744407,
+            "residualRms": 23.616023436274258
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 155,
+            "fluxElectrons": [
+              347685.34512003005,
+              28457.40028845712
+            ],
+            "scaledCondition": 1.5133693406237925,
+            "residualRms": 737.847544859792
+          },
+          "componentRelativeOffset": [
+            -0.02318165209183598,
+            -0.08341924870067807
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.06166714286012298
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 95,
+            "fluxElectrons": [
+              8629.815987414393,
+              74.42561067452175
+            ],
+            "scaledCondition": 4.649620606641807,
+            "residualRms": 5.286323815597506
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 95,
+            "fluxElectrons": [
+              257121.04659436518,
+              5321.983420250144
+            ],
+            "scaledCondition": 4.358507897421412,
+            "residualRms": 38.511136732093256
+          },
+          "componentRelativeOffset": [
+            -0.12369119638326476,
+            1.1031594192694891
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 1.4000208723103649
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l8q",
+      "pair": [
+        1512,
+        1514
+      ],
+      "primary": 1512,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 141,
+            "fluxElectrons": [
+              8129.791457680534,
+              1776.0814145079557
+            ],
+            "scaledCondition": 1.5116305707597526,
+            "residualRms": 88.823326126771
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 141,
+            "fluxElectrons": [
+              263829.2756247951,
+              54707.60808136012
+            ],
+            "scaledCondition": 1.5085018125353127,
+            "residualRms": 3847.306977600496
+          },
+          "componentRelativeOffset": [
+            -0.04552476928925697,
+            -0.09404643088596187
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.05083595680170094
+        },
+        "maskedWings": {
+          "short": {
+            "state": "NONPOSITIVE_OR_RANK",
+            "pixels": 89,
+            "rank": 3
+          },
+          "long": {
+            "state": "NONPOSITIVE_OR_RANK",
+            "pixels": 89,
+            "rank": 3
+          }
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95l8q",
+      "pair": [
+        1662,
+        1665
+      ],
+      "primary": 1662,
+      "primaryCenterFullWell": true,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 156,
+            "fluxElectrons": [
+              12576.789962071809,
+              3198.2740960774763
+            ],
+            "scaledCondition": 1.5548453737391996,
+            "residualRms": 27.320365382724784
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 156,
+            "fluxElectrons": [
+              412649.37729543675,
+              104224.49332776229
+            ],
+            "scaledCondition": 1.5401241245935862,
+            "residualRms": 1389.1763151717125
+          },
+          "componentRelativeOffset": [
+            -0.034988544164019864,
+            -0.04153734725064928
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.006786243880344656
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 95,
+            "fluxElectrons": [
+              10559.599863337522,
+              1444.9003554885774
+            ],
+            "scaledCondition": 4.720600117131478,
+            "residualRms": 5.963609179244599
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 95,
+            "fluxElectrons": [
+              266653.93275380164,
+              36421.47680002499
+            ],
+            "scaledCondition": 4.077789438317911,
+            "residualRms": 70.7704009191768
+          },
+          "componentRelativeOffset": [
+            -0.25728599288286247,
+            -0.258620221239501
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.0017964227735752791
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95laq",
+      "pair": [
+        82,
+        85
+      ],
+      "primary": 85,
+      "primaryCenterFullWell": true,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 168,
+            "fluxElectrons": [
+              11781.142853937352,
+              6160.6253813157
+            ],
+            "scaledCondition": 1.5034897709857957,
+            "residualRms": 16.260688058841964
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 168,
+            "fluxElectrons": [
+              421236.6476584845,
+              201211.79987951042
+            ],
+            "scaledCondition": 1.5131791777044519,
+            "residualRms": 545.9510445758883
+          },
+          "componentRelativeOffset": [
+            0.05162235277415461,
+            -0.03938419433006235
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.0865391904842493
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 102,
+            "fluxElectrons": [
+              7820.5215690528785,
+              6245.83710802067
+            ],
+            "scaledCondition": 3.980408290478284,
+            "residualRms": 6.7166420519378764
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 102,
+            "fluxElectrons": [
+              352332.38963303907,
+              201317.29901675446
+            ],
+            "scaledCondition": 4.750111236347224,
+            "residualRms": 46.705066686358904
+          },
+          "componentRelativeOffset": [
+            0.32506729259020606,
+            -0.051993043126134064
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.2845593863986128
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95laq",
+      "pair": [
+        147,
+        148
+      ],
+      "primary": 148,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 144,
+            "fluxElectrons": [
+              10228.713240167293,
+              4860.858165955566
+            ],
+            "scaledCondition": 1.507671588524465,
+            "residualRms": 36.05105287344545
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 144,
+            "fluxElectrons": [
+              352567.1424430623,
+              168704.7203362151
+            ],
+            "scaledCondition": 1.5206544442863648,
+            "residualRms": 1351.5097245555362
+          },
+          "componentRelativeOffset": [
+            0.013775789103171343,
+            0.02078755847117253
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.006916489270476722
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 92,
+            "fluxElectrons": [
+              7915.919371338849,
+              6192.767234328225
+            ],
+            "scaledCondition": 3.569868921895545,
+            "residualRms": 6.565616348825844
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 92,
+            "fluxElectrons": [
+              397483.6028725787,
+              192259.62289723783
+            ],
+            "scaledCondition": 4.123126579731349,
+            "residualRms": 214.87287490060044
+          },
+          "componentRelativeOffset": [
+            0.47685867600712784,
+            -0.08688723843039181
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.38171960770253066
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95laq",
+      "pair": [
+        164,
+        165
+      ],
+      "primary": 165,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 143,
+            "fluxElectrons": [
+              5064.384990192525,
+              2003.9775761345802
+            ],
+            "scaledCondition": 1.497503334879555,
+            "residualRms": 19.132261561004373
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 143,
+            "fluxElectrons": [
+              171203.03549870872,
+              71217.030997193
+            ],
+            "scaledCondition": 1.5314551488909578,
+            "residualRms": 676.1581431349493
+          },
+          "componentRelativeOffset": [
+            -0.005726577507010888,
+            0.045230537350235966
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.05125060542147408
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 79,
+            "fluxElectrons": [
+              3621.3972394238103,
+              6136.1012872327665
+            ],
+            "scaledCondition": 4.1367789771258545,
+            "residualRms": 12.011810072371548
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 79,
+            "fluxElectrons": [
+              268035.05359158595,
+              497701.9511505808
+            ],
+            "scaledCondition": 5.018401679942991,
+            "residualRms": 436.0551723171375
+          },
+          "componentRelativeOffset": [
+            1.1768901360345088,
+            1.3856015400783828
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.09587594733837568
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95laq",
+      "pair": [
+        357,
+        359
+      ],
+      "primary": 359,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 154,
+            "fluxElectrons": [
+              8360.747168936949,
+              1973.9370952765878
+            ],
+            "scaledCondition": 1.5016713481623762,
+            "residualRms": 30.75547338870853
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 154,
+            "fluxElectrons": [
+              287986.4500907768,
+              69251.41173533103
+            ],
+            "scaledCondition": 1.5074233735385458,
+            "residualRms": 564.779059488273
+          },
+          "componentRelativeOffset": [
+            0.013090042959548853,
+            0.03184961282889276
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.018517179198150435
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 92,
+            "fluxElectrons": [
+              7786.628485929994,
+              1413.8244171105184
+            ],
+            "scaledCondition": 4.417722593241812,
+            "residualRms": 5.470986540390317
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 92,
+            "fluxElectrons": [
+              248060.86234674088,
+              65670.67191761485
+            ],
+            "scaledCondition": 4.100112830081026,
+            "residualRms": 27.323674983266173
+          },
+          "componentRelativeOffset": [
+            -0.06302095582652811,
+            0.3661458432480158
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.458032441326498
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95laq",
+      "pair": [
+        616,
+        618
+      ],
+      "primary": 618,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 157,
+            "fluxElectrons": [
+              7087.424070983813,
+              6320.843967186619
+            ],
+            "scaledCondition": 1.5483542258014928,
+            "residualRms": 20.128304717140253
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 157,
+            "fluxElectrons": [
+              244808.24624984467,
+              217857.3826325601
+            ],
+            "scaledCondition": 1.5481259939989593,
+            "residualRms": 643.798062094345
+          },
+          "componentRelativeOffset": [
+            0.015918119848113532,
+            0.013720653553835449
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.0021630348463581583
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 100,
+            "fluxElectrons": [
+              5889.642294405099,
+              6469.226598789701
+            ],
+            "scaledCondition": 3.4490548077872685,
+            "residualRms": 6.698384081810277
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 100,
+            "fluxElectrons": [
+              212967.90389214497,
+              190068.29343563927
+            ],
+            "scaledCondition": 3.905514396843639,
+            "residualRms": 44.66171505645238
+          },
+          "componentRelativeOffset": [
+            0.06352161405982715,
+            -0.13587136897886998
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.18748371486080628
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95laq",
+      "pair": [
+        725,
+        727
+      ],
+      "primary": 725,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 158,
+            "fluxElectrons": [
+              9600.109416472103,
+              1334.636614916043
+            ],
+            "scaledCondition": 1.5083320478277042,
+            "residualRms": 14.296870661701847
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 158,
+            "fluxElectrons": [
+              330037.3727967346,
+              47655.50186212887
+            ],
+            "scaledCondition": 1.504590228072844,
+            "residualRms": 209.23191146132604
+          },
+          "componentRelativeOffset": [
+            0.01113238732359223,
+            0.05019777821534133
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.03863528790246051
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 94,
+            "fluxElectrons": [
+              11614.933286092859,
+              1327.2272590069138
+            ],
+            "scaledCondition": 3.4561740816586894,
+            "residualRms": 6.733421146449296
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 94,
+            "fluxElectrons": [
+              308307.04664120957,
+              41871.31068713478
+            ],
+            "scaledCondition": 4.257255379404514,
+            "residualRms": 49.82648177184663
+          },
+          "componentRelativeOffset": [
+            -0.2192934656082659,
+            -0.07211886321686067
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.1885146286191548
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95laq",
+      "pair": [
+        1083,
+        1086
+      ],
+      "primary": 1086,
+      "primaryCenterFullWell": true,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 159,
+            "fluxElectrons": [
+              17460.47575808742,
+              4037.404821771904
+            ],
+            "scaledCondition": 1.5242139305620133,
+            "residualRms": 19.551574043015805
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 159,
+            "fluxElectrons": [
+              639066.0010981046,
+              133173.25736529924
+            ],
+            "scaledCondition": 1.5721781417466532,
+            "residualRms": 1947.3442208133588
+          },
+          "componentRelativeOffset": [
+            0.07649179302119324,
+            -0.02985687993875863
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.0987919031518879
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 96,
+            "fluxElectrons": [
+              13402.54306130783,
+              4135.015560989922
+            ],
+            "scaledCondition": 3.8496416333357764,
+            "residualRms": 6.057868670471111
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 96,
+            "fluxElectrons": [
+              477356.671270266,
+              104655.67813602115
+            ],
+            "scaledCondition": 4.598543196875483,
+            "residualRms": 51.45550837981488
+          },
+          "componentRelativeOffset": [
+            0.04755508204383041,
+            -0.2555993719805224
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.28939237584804023
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95laq",
+      "pair": [
+        1334,
+        1335
+      ],
+      "primary": 1335,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 133,
+            "fluxElectrons": [
+              8577.134510164273,
+              1964.3609558582596
+            ],
+            "scaledCondition": 1.5333884232022803,
+            "residualRms": 51.72721337505983
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 133,
+            "fluxElectrons": [
+              299642.9674811332,
+              65154.97465341129
+            ],
+            "scaledCondition": 1.5406683565214123,
+            "residualRms": 1673.6642521579945
+          },
+          "componentRelativeOffset": [
+            0.027502651950209067,
+            -0.024454859882617308
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.0505667909802574
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 82,
+            "fluxElectrons": [
+              6290.347623788324,
+              1455.1876104733344
+            ],
+            "scaledCondition": 4.695921501205705,
+            "residualRms": 7.798258357766515
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 82,
+            "fluxElectrons": [
+              264867.8377841826,
+              61419.49438636838
+            ],
+            "scaledCondition": 4.723639275038914,
+            "residualRms": 136.9724504685417
+          },
+          "componentRelativeOffset": [
+            0.2384419731595968,
+            0.24139025390584257
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": 0.0023806369697918495
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95laq",
+      "pair": [
+        1459,
+        1466
+      ],
+      "primary": 1459,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 155,
+            "fluxElectrons": [
+              10468.721829655098,
+              913.1572534539092
+            ],
+            "scaledCondition": 1.5127352312744407,
+            "residualRms": 23.616023436274258
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 155,
+            "fluxElectrons": [
+              345800.5317931359,
+              28880.332917931846
+            ],
+            "scaledCondition": 1.5133761091617546,
+            "residualRms": 766.5648967139953
+          },
+          "componentRelativeOffset": [
+            -0.028477015459700716,
+            -0.06979706595230595
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.04253121248815006
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 95,
+            "fluxElectrons": [
+              8629.815987414393,
+              74.42561067452175
+            ],
+            "scaledCondition": 4.649620606641807,
+            "residualRms": 5.286323815597506
+          },
+          "long": {
+            "state": "NONPOSITIVE_OR_RANK",
+            "pixels": 95,
+            "rank": 3
+          }
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95laq",
+      "pair": [
+        1512,
+        1514
+      ],
+      "primary": 1512,
+      "primaryCenterFullWell": false,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 141,
+            "fluxElectrons": [
+              8129.791457680534,
+              1776.0814145079557
+            ],
+            "scaledCondition": 1.5116305707597526,
+            "residualRms": 88.823326126771
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 141,
+            "fluxElectrons": [
+              263087.41789847525,
+              54000.64025071826
+            ],
+            "scaledCondition": 1.5095057948558253,
+            "residualRms": 3830.978347052066
+          },
+          "componentRelativeOffset": [
+            -0.04820864439298378,
+            -0.10575376103401546
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.060459801722334006
+        },
+        "maskedWings": {
+          "short": {
+            "state": "NONPOSITIVE_OR_RANK",
+            "pixels": 89,
+            "rank": 3
+          },
+          "long": {
+            "state": "NONPOSITIVE_OR_RANK",
+            "pixels": 89,
+            "rank": 3
+          }
+        }
+      }
+    },
+    {
+      "exposure": "j6mf95laq",
+      "pair": [
+        1662,
+        1665
+      ],
+      "primary": 1662,
+      "primaryCenterFullWell": true,
+      "measurements": {
+        "maskedUnion": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 156,
+            "fluxElectrons": [
+              12576.789962071809,
+              3198.2740960774763
+            ],
+            "scaledCondition": 1.5548453737391996,
+            "residualRms": 27.320365382724784
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 156,
+            "fluxElectrons": [
+              411329.37121001567,
+              104025.72671299952
+            ],
+            "scaledCondition": 1.5407105069220555,
+            "residualRms": 1333.5394166358658
+          },
+          "componentRelativeOffset": [
+            -0.038075477197951346,
+            -0.043365232143928956
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.0054991372197984445
+        },
+        "maskedWings": {
+          "short": {
+            "state": "MEASURED",
+            "pixels": 95,
+            "fluxElectrons": [
+              10559.599863337522,
+              1444.9003554885774
+            ],
+            "scaledCondition": 4.720600117131478,
+            "residualRms": 5.963609179244599
+          },
+          "long": {
+            "state": "MEASURED",
+            "pixels": 95,
+            "fluxElectrons": [
+              276088.9016066829,
+              32638.979108720272
+            ],
+            "scaledCondition": 4.094481215194297,
+            "residualRms": 68.02283235223884
+          },
+          "componentRelativeOffset": [
+            -0.23100667477425318,
+            -0.3356151030488972
+          ],
+          "longVsShortFluxRatioOfCompanionToPrimary": -0.13603294702712143
+        }
+      }
+    }
+  ],
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

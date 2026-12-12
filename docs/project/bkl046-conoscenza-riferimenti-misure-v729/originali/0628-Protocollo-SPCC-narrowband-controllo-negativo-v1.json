@@ -1,0 +1,38 @@
+{
+  "status": "FROZEN_NEGATIVE_CONTROL_BEFORE_NATIVE_NARROWBAND_CALCULATE_ONLY",
+  "inputInstrumentResponse": "Known broadband triangular400-700nm originalfixture; deliberately incompatible with requested nominal HOO3nm filters.",
+  "input": {
+    "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\spcc-controlled-input-v1\\pixels-rgb.npy",
+    "sha256": "7132c60975b4ded3d9f5c04a9c007a853c0cf6bee98f2bbc514390782daeaabd"
+  },
+  "constructorSource": {
+    "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-spcc-gaussian-noise-20261014-v1\\low-development-1\\constructor.js",
+    "sha256": "4f2dfded4549df813a2a896c75f95933e1878bc0c79a1374ec1960f94338806e"
+  },
+  "narrowbandMode": true,
+  "narrowbandOptimizeStars": false,
+  "nominalFilterCentersNm": [
+    656.3,
+    500.7,
+    500.7
+  ],
+  "nominalFilterBandwidthsNm": [
+    3,
+    3,
+    3
+  ],
+  "narrowbandIntegrationSteps": 10,
+  "whiteReference": "Existing explicit flat photon spectrum,not a newly selected factory PhotonFlux preset.",
+  "applyCalibration": false,
+  "neutralizeBackground": false,
+  "plannedNativeAttempts": 1,
+  "newIndependentNoiseImages": 0,
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "purpose": "Observe API/parameter/result behavior and whether instrument mismatch is diagnosed. No scientific narrowband accuracy, passbandshape or staroptimization conclusion.",
+  "limits": [
+    "Deliberatelyinvalid forwardresponse match; returnedfactors cannotlabelvalidcalibration.",
+    "Calculate-only doesnot exercise imageapplication/stellaroptimization sideeffects.",
+    "Catalogsamefixture reused; no independent astronomicaltruth ornewnoiseimage."
+  ]
+}

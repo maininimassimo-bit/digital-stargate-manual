@@ -1,0 +1,38 @@
+{
+  "schema": "BKL046_XDRZ_DQ_R4_REPLICA_BINDING_V1",
+  "coordinatorSha256": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335",
+  "operation": "BKL046_ORION_XDRZ_DQ_R4_REPLICA_001",
+  "cases": [
+    {
+      "case": "positive",
+      "receiptCustodyHeld": true,
+      "originalAcknowledged": true,
+      "releaseAfterObservedExit": true,
+      "numericalResult": "detector"
+    },
+    {
+      "case": "early_release",
+      "rejected": "ORIGINAL_PARENT_NOT_EXITED",
+      "reservationRetained": true,
+      "releaseReceiptAbsent": true
+    },
+    {
+      "case": "wrong_request",
+      "rejected": "ORIGINAL_RECEIPT_SCOPE",
+      "reservationRetained": true,
+      "releaseReceiptAbsent": true
+    },
+    {
+      "case": "wrong_receipt_digest",
+      "rejected": "ORIGINAL_RECEIPT_SCOPE",
+      "reservationRetained": true,
+      "releaseReceiptAbsent": true
+    }
+  ],
+  "canonicalRecordsByteIdentical": true,
+  "canonicalAdmission": false,
+  "scanner": "empty fixture result; canonical process inventory not used for replica admission",
+  "processWasNodeSimulation": true,
+  "graphicalObservationPerformed": false,
+  "nativeExecutions": 0
+}

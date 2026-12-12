@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_DIFFUSE_ADDITIVE_MULTIPLICATIVE_HELDOUT_V1",
+  "input": "Same six pinned DECam SCI/DQ exposures and S12 as v306. First frozen visit per field is the reference. Map reference to each later target through WCS with bilinear interpolation and require all four reference and target data samples finite with DQ zero.",
+  "tiles": "128x128 tiles at detector y=25%,50%,75%, reading x from left edge, center, and right edge; mirror right to make local x point inward. Exclude first 32 tile columns from fit. Require at least 50% coverage in train and held-out stripe. Preserve coverage failures.",
+  "truth": "Inject into the original target values an additive plane 20+8*x-6*y detector units or a fractional gain 0.03+0.02*x multiplying the original target values, or both. Local x,y are centered and scaled to roughly [-1,1]. Preserve DQ. Use same support and fit for before and after cases.",
+  "methods": "Ordinary least squares on valid training pixels. Compare an additive plane and a mixed model with an additive plane plus terms proportional to reference and x times reference; scale the reference by the training median absolute reference for conditioning. Refuse rank failure or condition number above 1e5.",
+  "endpoints": "On held-out stripe report RMSE of the change in predicted correction versus the injected truth, relative to RMS of truth. For mixed model also report relative RMSE of separated additive and multiplicative changes when present, and spurious component RMS normalized to total truth when absent. Diagnostic <=5% relative RMSE.",
+  "limits": "Before-after subtraction measures response to perturbation, not calibrated sensitivity in the original frames. Additive plane lies in the fit model by construction. Multiplicative truth uses the original target values, not the reference used to fit. Reused exposures and tiles do not constitute independent samples."
+}

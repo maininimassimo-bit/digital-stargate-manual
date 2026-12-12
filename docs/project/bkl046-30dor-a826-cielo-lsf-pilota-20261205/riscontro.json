@@ -1,0 +1,132 @@
+{
+  "candidateLsfHistoricalIdentityProved": false,
+  "fullSkyModelProved": false,
+  "ifu": [
+    23,
+    24
+  ],
+  "legacyLsfFallbackObserved": true,
+  "processExitCode": 0,
+  "products": {
+    "SKY_CONTINUUM.fits": {
+      "bytes": 89280,
+      "extensions": [
+        {
+          "name": "PRIMARY",
+          "naxis": 0,
+          "shapeFITS": []
+        },
+        {
+          "name": "CONTINUUM",
+          "naxis": 2,
+          "shapeFITS": [
+            16,
+            225
+          ]
+        }
+      ],
+      "sha256": "3ad80fa628a950e3303151b6514e653d8f2de05ea6f1af0c17e2ead9a843997f"
+    },
+    "SKY_IMAGE.fits": {
+      "bytes": 161280,
+      "extensions": [
+        {
+          "name": "PRIMARY",
+          "naxis": 0,
+          "shapeFITS": []
+        },
+        {
+          "name": "DATA",
+          "naxis": 2,
+          "shapeFITS": [
+            314,
+            29
+          ]
+        },
+        {
+          "name": "DQ",
+          "naxis": 2,
+          "shapeFITS": [
+            314,
+            29
+          ]
+        }
+      ],
+      "sha256": "9be68c020bd8ebfbf4f8cf43d4d31a52bb9b01773492a50b5c6f54f538b10285"
+    },
+    "SKY_LINES.fits": {
+      "bytes": 100800,
+      "extensions": [
+        {
+          "name": "PRIMARY",
+          "naxis": 0,
+          "shapeFITS": []
+        },
+        {
+          "name": "LINES",
+          "naxis": 2,
+          "shapeFITS": [
+            54,
+            216
+          ]
+        }
+      ],
+      "sha256": "e695df0daa259499e6243f43192253caa2d4c0a516b4b3b6e9ed946d205334e2"
+    },
+    "SKY_MASK.fits": {
+      "bytes": 92160,
+      "extensions": [
+        {
+          "name": "PRIMARY",
+          "naxis": 2,
+          "shapeFITS": [
+            314,
+            29
+          ]
+        }
+      ],
+      "maskValues": {
+        "0": 3375,
+        "1": 5731
+      },
+      "sha256": "4a7a25c0de4b73e89dd7342890df19c42e720fbcccc6455024e91cb770fba853"
+    },
+    "SKY_SPECTRUM.fits": {
+      "bytes": 100800,
+      "extensions": [
+        {
+          "name": "PRIMARY",
+          "naxis": 0,
+          "shapeFITS": []
+        },
+        {
+          "name": "",
+          "naxis": 2,
+          "shapeFITS": [
+            28,
+            225
+          ]
+        }
+      ],
+      "sha256": "ca7a958a6c60716e1a708d0d38eb90ee9e18dcec4b831ff60a9cea629ea43a29",
+      "wavelengthMinMaxAngstrom": [
+        6535.0,
+        6605.0
+      ],
+      "wavelengthRows": 225
+    }
+  },
+  "readBackTarBytes": 563200,
+  "readBackTarSha256": "0769b299d3cbbe81fed58418b30f83fdbda84e37a361e7c265028f30e17b5d26",
+  "reportedNumericalErrors": [
+    {
+      "code": 21,
+      "message": "The iterative process did not converge"
+    }
+  ],
+  "requestedWavelengthAngstrom": [
+    6535,
+    6605
+  ],
+  "verifiedDebianRecipeSha256": "aeb194aafc439c5c32ae86ae00b8001708f2faad4a25e4e5ee71aebd60980db4"
+}

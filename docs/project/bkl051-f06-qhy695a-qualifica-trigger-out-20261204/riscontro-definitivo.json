@@ -1,0 +1,132 @@
+{
+  "cameraConnected": false,
+  "nativeAdmissionRequested": false,
+  "physicalCalibrationVerified": false,
+  "pixInsightStarted": false,
+  "refusals": [
+    {
+      "case": "ASCOM property is not optical evidence",
+      "error": "F06_TRIGGER_REFERENCE_SOURCE"
+    },
+    {
+      "case": "other timestamp domain",
+      "error": "F06_TRIGGER_COUNTER_DOMAIN"
+    },
+    {
+      "case": "wrong polarity",
+      "error": "F06_TRIGGER_POLARITY"
+    },
+    {
+      "case": "wrong firmware",
+      "error": "F06_TRIGGER_CONFIGURATION"
+    },
+    {
+      "case": "reused training trial as holdout",
+      "error": "F06_TRIGGER_TRIAL_REUSE"
+    },
+    {
+      "case": "held-out latency changed",
+      "error": "F06_TRIGGER_HOLDOUT_OUTSIDE_CORRECTION"
+    },
+    {
+      "case": "optical estimate too broad",
+      "error": "F06_TRIGGER_EDGE_WIDTH"
+    },
+    {
+      "case": "unstable calibration group",
+      "error": "F06_TRIGGER_CORRECTION_TOO_UNCERTAIN"
+    },
+    {
+      "case": "missing independent validation group",
+      "error": "F06_TRIGGER_TOO_FEW_INDEPENDENT_TRIALS"
+    },
+    {
+      "case": "detached signed policy digest",
+      "error": "F06_TRIGGER_POLICY_PIN"
+    },
+    {
+      "case": "same trigger interval under a second trial ID",
+      "error": "F06_TRIGGER_REUSED_EDGE_INTERVAL"
+    }
+  ],
+  "result": {
+    "admissionRequested": false,
+    "counterHz": 1000000,
+    "declaredCalibrationConsistent": true,
+    "groups": [
+      {
+        "calibrationTrials": 3,
+        "connection": "remain_connected",
+        "correctionTicks": {
+          "end": [
+            -32,
+            10
+          ],
+          "start": [
+            0,
+            41
+          ]
+        },
+        "duration": "D1",
+        "verificationTrials": 3
+      },
+      {
+        "calibrationTrials": 3,
+        "connection": "reconnect",
+        "correctionTicks": {
+          "end": [
+            -34,
+            8
+          ],
+          "start": [
+            3,
+            44
+          ]
+        },
+        "duration": "D1",
+        "verificationTrials": 3
+      },
+      {
+        "calibrationTrials": 3,
+        "connection": "remain_connected",
+        "correctionTicks": {
+          "end": [
+            -36,
+            6
+          ],
+          "start": [
+            6,
+            47
+          ]
+        },
+        "duration": "D2",
+        "verificationTrials": 3
+      },
+      {
+        "calibrationTrials": 3,
+        "connection": "reconnect",
+        "correctionTicks": {
+          "end": [
+            -38,
+            4
+          ],
+          "start": [
+            9,
+            50
+          ]
+        },
+        "duration": "D2",
+        "verificationTrials": 3
+      }
+    ],
+    "hardwareAttestedHere": false,
+    "policySha256": "95630c5cb06e31c842c22fcacdf6cd0716c04ce5cb4df7982223e2f537576c9e",
+    "rawOpticalOriginAuthenticated": false,
+    "schema": "BKL051_F06_TRIGGER_OUT_CALIBRATION_CHECK_V1",
+    "trialsSha256": "fccfcf2e5868b0e3e5f6434e485a58e4b850e2a6459f95c7504d694c25b18e72"
+  },
+  "schema": "BKL051_F06_TRIGGER_OUT_SYNTHETIC_QUALIFICATION_V1",
+  "scientificClosures": 0,
+  "synthetic": true,
+  "trials": 24
+}

@@ -1,0 +1,136 @@
+{
+  "schema": "BKL046-WFC3-YCTE-missing-rows-v680",
+  "context": "hst_1377.pmap",
+  "selectors": [
+    {
+      "root": "ibch01ttq",
+      "observed": "2010-07-14 13:14:27",
+      "archiveSwitch": "OMIT",
+      "hypotheticalPerformReferences": {
+        "biacfile": {
+          "file": "zcv2057ni_bic.fits",
+          "useAfter": "2009-05-10 00:00:00"
+        },
+        "pctetab": {
+          "file": "54l1347ei_cte.fits",
+          "useAfter": "2009-05-10 00:00:00"
+        },
+        "drkcfile": {
+          "file": "5551543ci_dkc.fits",
+          "useAfter": "2010-07-14 12:12:23"
+        }
+      }
+    },
+    {
+      "root": "ibch01tvq",
+      "observed": "2010-07-14 13:21:23",
+      "archiveSwitch": "OMIT",
+      "hypotheticalPerformReferences": {
+        "biacfile": {
+          "file": "zcv2057ni_bic.fits",
+          "useAfter": "2009-05-10 00:00:00"
+        },
+        "pctetab": {
+          "file": "54l1347ei_cte.fits",
+          "useAfter": "2009-05-10 00:00:00"
+        },
+        "drkcfile": {
+          "file": "5551543ci_dkc.fits",
+          "useAfter": "2010-07-14 12:12:23"
+        }
+      }
+    },
+    {
+      "root": "ibch01u9q",
+      "observed": "2010-07-14 13:53:51",
+      "archiveSwitch": "OMIT",
+      "hypotheticalPerformReferences": {
+        "biacfile": {
+          "file": "zcv2057ni_bic.fits",
+          "useAfter": "2009-05-10 00:00:00"
+        },
+        "pctetab": {
+          "file": "54l1347ei_cte.fits",
+          "useAfter": "2009-05-10 00:00:00"
+        },
+        "drkcfile": {
+          "file": "5551543ci_dkc.fits",
+          "useAfter": "2010-07-14 12:12:23"
+        }
+      }
+    }
+  ],
+  "testedControlDataset": "icza01bbq",
+  "retainedRowsZeroBased": [
+    1027,
+    2050
+  ],
+  "fullColumnCorrectionFraction": {
+    "4661271072268077952": 0.02031032946520339,
+    "4661271076597871488": 0.05042366951354338
+  },
+  "boundaryScenarios": [
+    {
+      "fillElectrons": 0,
+      "apertures": [
+        {
+          "sourceId": "4661271072268077952",
+          "correctionFraction": 0.02030427837325588,
+          "changeFromFullColumnFraction": -6.051091947512077e-06
+        },
+        {
+          "sourceId": "4661271076597871488",
+          "correctionFraction": 0.050481314574254865,
+          "changeFromFullColumnFraction": 5.764506071148645e-05
+        }
+      ]
+    },
+    {
+      "fillElectrons": 1,
+      "apertures": [
+        {
+          "sourceId": "4661271072268077952",
+          "correctionFraction": 0.020319182597415386,
+          "changeFromFullColumnFraction": 8.853132211994463e-06
+        },
+        {
+          "sourceId": "4661271076597871488",
+          "correctionFraction": 0.04946429237510541,
+          "changeFromFullColumnFraction": -0.0009593771384379668
+        }
+      ]
+    },
+    {
+      "fillElectrons": 12,
+      "apertures": [
+        {
+          "sourceId": "4661271072268077952",
+          "correctionFraction": 0.020319182597415386,
+          "changeFromFullColumnFraction": 8.853132211994463e-06
+        },
+        {
+          "sourceId": "4661271076597871488",
+          "correctionFraction": 0.04946429237510541,
+          "changeFromFullColumnFraction": -0.0009593771384379668
+        }
+      ]
+    },
+    {
+      "fillElectrons": 25,
+      "apertures": [
+        {
+          "sourceId": "4661271072268077952",
+          "correctionFraction": 0.020319182597415386,
+          "changeFromFullColumnFraction": 8.853132211994463e-06
+        },
+        {
+          "sourceId": "4661271076597871488",
+          "correctionFraction": 0.04946429237510541,
+          "changeFromFullColumnFraction": -0.0009593771384379668
+        }
+      ]
+    }
+  ],
+  "original2010ImagesCorrected": false,
+  "scientificClosures": 0
+}

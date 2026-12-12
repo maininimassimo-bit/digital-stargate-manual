@@ -1,0 +1,612 @@
+{
+  "a826ExternalContinuumTotalAvailableFromQc1": true,
+  "a826ExternalModelProductsRecovered": false,
+  "derivedSkyCubeAncillaryCategories": [
+    "ANCILLARY.IMAGE.WHITELIGHT",
+    "ANCILLARY.README",
+    "ANCILLARY.PREVIEW"
+  ],
+  "derivedSkyCubeDataLinkSemantics": [
+    "#this",
+    "#cutout",
+    "#auxiliary",
+    "#auxiliary",
+    "#auxiliary",
+    "#progenitor",
+    "http://archive.eso.org/rdf/datalink/eso#data_documentation"
+  ],
+  "derivedSkyCubeObservation": {
+    "access_estsize": "2997457",
+    "dataproduct_type": "cube",
+    "dp_id": "ADP.2016-07-14T14:17:17.849",
+    "em_max": "9.349980000000001E-7",
+    "em_min": "4.59998E-7",
+    "obs_id": "200321643",
+    "s_dec": "-68.991657",
+    "s_ra": "84.57926",
+    "t_max": "56888.36403436",
+    "t_min": "56888.36056214",
+    "target_name": "SKY_for_30_Dor_A"
+  },
+  "externallyFittedSkyOffsetAngstrom": 0.031523,
+  "historicQc1Rows": {
+    "MUSE.2014-08-19T08:39:12.569.fits": {
+      "data_type": "DATACUBE_SKY",
+      "final_product": "unkn",
+      "mjd_obs": "56888.3605621",
+      "pipe_id": "muse/1.6.1",
+      "pipefile": "r.MUSE.2014-08-19T08:39:12.569_pst_0000.fits",
+      "sky_CONT_FLUX": "0.0",
+      "sky_NLINES": "44",
+      "sky_YN": "N",
+      "sky_file": "None"
+    },
+    "MUSE.2014-08-19T09:10:05.503.fits": {
+      "data_type": "DATACUBE_SINGLE",
+      "final_product": "r.MUSE.2014-08-19T09:10:05.503_tpl_0000.fits",
+      "mjd_obs": "56888.3820081",
+      "pipe_id": "muse/1.6.1",
+      "pipefile": "r.MUSE.2014-08-19T09:10:05.503_pst_0000.fits",
+      "sky_CONT_FLUX": "828632.891924",
+      "sky_NLINES": "44",
+      "sky_YN": "Y",
+      "sky_file": "r.MUSE.2014-08-19T08:39:12.569_sky_0002.fits"
+    },
+    "MUSE.2014-08-19T09:21:26.136.fits": {
+      "data_type": "DATACUBE_SINGLE",
+      "final_product": "r.MUSE.2014-08-19T09:10:05.503_tpl_0000.fits",
+      "mjd_obs": "56888.3898858",
+      "pipe_id": "muse/1.6.1",
+      "pipefile": "r.MUSE.2014-08-19T09:21:26.136_pst_0000.fits",
+      "sky_CONT_FLUX": "828632.891924",
+      "sky_NLINES": "44",
+      "sky_YN": "Y",
+      "sky_file": "r.MUSE.2014-08-19T08:39:12.569_sky_0002.fits"
+    },
+    "MUSE.2014-08-19T09:32:45.366.fits": {
+      "data_type": "DATACUBE_SINGLE",
+      "final_product": "r.MUSE.2014-08-19T09:10:05.503_tpl_0000.fits",
+      "mjd_obs": "56888.3977473",
+      "pipe_id": "muse/1.6.1",
+      "pipefile": "r.MUSE.2014-08-19T09:32:45.366_pst_0000.fits",
+      "sky_CONT_FLUX": "828632.891924",
+      "sky_NLINES": "44",
+      "sky_YN": "Y",
+      "sky_file": "r.MUSE.2014-08-19T08:39:12.569_sky_0002.fits"
+    },
+    "MUSE.2014-08-19T09:44:05.439.fits": {
+      "data_type": "DATACUBE_SINGLE",
+      "final_product": "r.MUSE.2014-08-19T09:10:05.503_tpl_0000.fits",
+      "mjd_obs": "56888.4056185",
+      "pipe_id": "muse/1.6.1",
+      "pipefile": "r.MUSE.2014-08-19T09:44:05.439_pst_0000.fits",
+      "sky_CONT_FLUX": "-999.0",
+      "sky_NLINES": "44",
+      "sky_YN": "Y",
+      "sky_file": "r.MUSE.2014-08-19T08:39:12.569_sky_0001.fits"
+    }
+  },
+  "nativeExecutions": 0,
+  "sameFieldOrPairedSpaxels": false,
+  "schema": "BKL046_A826_PUBLIC_STANDALONE_SKY_REFERENCE_V1",
+  "science": {
+    "centerAndControls": {
+      "-4:1": {
+        "faintQuartile": {
+          "median": -349.18730545043945,
+          "medianDiagonalNoiseScore": -20.789183818239692,
+          "medianTile": -347.4842071533203,
+          "pixels": 22666,
+          "positiveFraction": 0.0,
+          "q10": -644.1295509338379,
+          "q90": -189.54536056518555,
+          "tiles": 69,
+          "tilesPositive": 0
+        },
+        "full": {
+          "median": -742.8550720214844,
+          "medianDiagonalNoiseScore": -30.32461490356737,
+          "medianTile": -830.1260757446289,
+          "pixels": 90661,
+          "positiveFraction": 0.00034193313552685276,
+          "q10": -2951.204833984375,
+          "q90": -274.4500274658203,
+          "tiles": 184,
+          "tilesPositive": 0
+        }
+      },
+      "-4:2": {
+        "faintQuartile": {
+          "median": -4839.354274749756,
+          "medianDiagonalNoiseScore": -98.81368614139774,
+          "medianTile": -5226.833347320557,
+          "pixels": 22666,
+          "positiveFraction": 0.0,
+          "q10": -7811.873455047607,
+          "q90": -2472.5558338165283,
+          "tiles": 69,
+          "tilesPositive": 0
+        },
+        "full": {
+          "median": -11811.747924804688,
+          "medianDiagonalNoiseScore": -116.34030964871451,
+          "medianTile": -12318.027048110962,
+          "pixels": 90598,
+          "positiveFraction": 0.0003090575950903993,
+          "q10": -30405.62065887451,
+          "q90": -4130.330950927733,
+          "tiles": 184,
+          "tilesPositive": 0
+        }
+      },
+      "-5:1": {
+        "faintQuartile": {
+          "median": -15.913131713867188,
+          "medianDiagonalNoiseScore": -1.195066804918656,
+          "medianTile": -17.073198318481445,
+          "pixels": 22666,
+          "positiveFraction": 0.20846201358863495,
+          "q10": -60.52067184448242,
+          "q90": 8.664087295532227,
+          "tiles": 69,
+          "tilesPositive": 2
+        },
+        "full": {
+          "median": -40.44538879394531,
+          "medianDiagonalNoiseScore": -2.301220490453319,
+          "medianTile": -41.298906326293945,
+          "pixels": 90661,
+          "positiveFraction": 0.1119444965310332,
+          "q10": -215.73519897460938,
+          "q90": 1.6573486328125,
+          "tiles": 184,
+          "tilesPositive": 0
+        }
+      },
+      "-5:2": {
+        "faintQuartile": {
+          "median": -388.68394470214844,
+          "medianDiagonalNoiseScore": -24.792337378601307,
+          "medianTile": -385.5251884460449,
+          "pixels": 22666,
+          "positiveFraction": 4.4118944674843376e-05,
+          "q10": -775.3800601959229,
+          "q90": -195.63296031951904,
+          "tiles": 69,
+          "tilesPositive": 0
+        },
+        "full": {
+          "median": -839.432487487793,
+          "medianDiagonalNoiseScore": -36.898660725797214,
+          "medianTile": -932.9724063873291,
+          "pixels": 90661,
+          "positiveFraction": 0.0005184147538632929,
+          "q10": -3369.56103515625,
+          "q90": -293.46886253356934,
+          "tiles": 184,
+          "tilesPositive": 0
+        }
+      },
+      "0:1": {
+        "faintQuartile": {
+          "median": 15809.52099609375,
+          "medianDiagonalNoiseScore": 40.81696987026438,
+          "medianTile": 18497.49853515625,
+          "pixels": 22666,
+          "positiveFraction": 1.0,
+          "q10": 4543.64697265625,
+          "q90": 27402.0458984375,
+          "tiles": 69,
+          "tilesPositive": 69
+        },
+        "full": {
+          "median": 28332.4287109375,
+          "medianDiagonalNoiseScore": 40.40454720322992,
+          "medianTile": 29910.005859375,
+          "pixels": 89499,
+          "positiveFraction": 0.9637314383400932,
+          "q10": 7554.3654296875,
+          "q90": 58590.66718749999,
+          "tiles": 183,
+          "tilesPositive": 177
+        }
+      },
+      "0:2": {
+        "faintQuartile": {
+          "median": 38697.88751220703,
+          "medianDiagonalNoiseScore": 110.24491073779541,
+          "medianTile": 43700.907958984375,
+          "pixels": 22666,
+          "positiveFraction": 1.0,
+          "q10": 13026.454162597656,
+          "q90": 62131.66961669922,
+          "tiles": 69,
+          "tilesPositive": 69
+        },
+        "full": {
+          "median": 74380.42553710938,
+          "medianDiagonalNoiseScore": 109.55404256273881,
+          "medianTile": 79915.89270019531,
+          "pixels": 90598,
+          "positiveFraction": 0.9801099362016822,
+          "q10": 25503.53588867188,
+          "q90": 135947.43209228516,
+          "tiles": 184,
+          "tilesPositive": 181
+        }
+      },
+      "4:1": {
+        "faintQuartile": {
+          "median": -113.1075086593628,
+          "medianDiagonalNoiseScore": -8.909912110175084,
+          "medianTile": -112.59830474853516,
+          "pixels": 22666,
+          "positiveFraction": 0.000705903114797494,
+          "q10": -390.5800132751465,
+          "q90": -52.999900817871094,
+          "tiles": 69,
+          "tilesPositive": 0
+        },
+        "full": {
+          "median": -170.76885223388672,
+          "medianDiagonalNoiseScore": -9.060471635780678,
+          "medianTile": -189.40565872192383,
+          "pixels": 90661,
+          "positiveFraction": 0.0022060202292055017,
+          "q10": -373.5774230957031,
+          "q90": -75.68321228027344,
+          "tiles": 184,
+          "tilesPositive": 0
+        }
+      },
+      "4:2": {
+        "faintQuartile": {
+          "median": -1589.8157844543457,
+          "medianDiagonalNoiseScore": -64.99592164097524,
+          "medianTile": -1605.5157680511475,
+          "pixels": 22666,
+          "positiveFraction": 0.0,
+          "q10": -4539.235969543457,
+          "q90": -788.8194828033447,
+          "tiles": 69,
+          "tilesPositive": 0
+        },
+        "full": {
+          "median": -2845.299041748047,
+          "medianDiagonalNoiseScore": -76.73033007084486,
+          "medianTile": -3154.9555950164795,
+          "pixels": 90661,
+          "positiveFraction": 0.00019854182062849517,
+          "q10": -6128.82515335083,
+          "q90": -1217.7120971679688,
+          "tiles": 184,
+          "tilesPositive": 0
+        }
+      },
+      "5:1": {
+        "faintQuartile": {
+          "median": -17.305880546569824,
+          "medianDiagonalNoiseScore": -1.5617398206299278,
+          "medianTile": -15.326484680175781,
+          "pixels": 22666,
+          "positiveFraction": 0.09375275743404218,
+          "q10": -42.03416061401367,
+          "q90": -0.5093154907226562,
+          "tiles": 69,
+          "tilesPositive": 0
+        },
+        "full": {
+          "median": -19.414993286132812,
+          "medianDiagonalNoiseScore": -1.262378131591673,
+          "medianTile": -20.949756622314453,
+          "pixels": 90661,
+          "positiveFraction": 0.13250460506722847,
+          "q10": -51.1005859375,
+          "q90": 3.150115966796875,
+          "tiles": 184,
+          "tilesPositive": 1
+        }
+      },
+      "5:2": {
+        "faintQuartile": {
+          "median": -143.97228813171387,
+          "medianDiagonalNoiseScore": -11.618897832145795,
+          "medianTile": -138.5147476196289,
+          "pixels": 22666,
+          "positiveFraction": 0.00026471366804906027,
+          "q10": -461.41712951660156,
+          "q90": -71.2546157836914,
+          "tiles": 69,
+          "tilesPositive": 0
+        },
+        "full": {
+          "median": -210.59266662597656,
+          "medianDiagonalNoiseScore": -11.741964801419607,
+          "medianTile": -236.81823348999023,
+          "pixels": 90661,
+          "positiveFraction": 0.002294261038373722,
+          "q10": -458.5789489746094,
+          "q90": -96.27459716796875,
+          "tiles": 184,
+          "tilesPositive": 0
+        }
+      }
+    },
+    "channelAirAngstrom": 6568.73876953125,
+    "dimensions": [
+      30,
+      321,
+      319
+    ],
+    "id": "ADP.2016-07-14T14:17:17.826",
+    "pixelUnit": "10**(-20)*erg/s/cm**2/Angstrom",
+    "spectralStepAngstrom": 1.25
+  },
+  "scientificClosures": 0,
+  "sky": {
+    "centerAndControls": {
+      "-4:1": {
+        "faintQuartile": {
+          "median": 5.658819198608398,
+          "medianDiagonalNoiseScore": 0.30823939915372417,
+          "medianTile": 6.097928762435913,
+          "pixels": 22819,
+          "positiveFraction": 0.6130417634427451,
+          "q10": -22.364566040039062,
+          "q90": 31.798212242126464,
+          "tiles": 157,
+          "tilesPositive": 119
+        },
+        "full": {
+          "median": 2.155576705932617,
+          "medianDiagonalNoiseScore": 0.11472213307225818,
+          "medianTile": 2.984151065349579,
+          "pixels": 91274,
+          "positiveFraction": 0.542388851151478,
+          "q10": -26.935911321640006,
+          "q90": 28.147463539242743,
+          "tiles": 171,
+          "tilesPositive": 107
+        }
+      },
+      "-4:2": {
+        "faintQuartile": {
+          "median": 19.784969329833984,
+          "medianDiagonalNoiseScore": 0.8286984392205962,
+          "medianTile": 14.413490056991577,
+          "pixels": 22819,
+          "positiveFraction": 0.6220693281914195,
+          "q10": -79.58678016662597,
+          "q90": 84.06164417266845,
+          "tiles": 157,
+          "tilesPositive": 92
+        },
+        "full": {
+          "median": 11.869990110397339,
+          "medianDiagonalNoiseScore": 0.4899317598962854,
+          "medianTile": 6.824221968650818,
+          "pixels": 91275,
+          "positiveFraction": 0.5696850178033416,
+          "q10": -98.78633079528808,
+          "q90": 79.36791667938233,
+          "tiles": 171,
+          "tilesPositive": 94
+        }
+      },
+      "-5:1": {
+        "faintQuartile": {
+          "median": -4.374392986297607,
+          "medianDiagonalNoiseScore": -0.2445120647371178,
+          "medianTile": -4.451294183731079,
+          "pixels": 22819,
+          "positiveFraction": 0.39370699855383673,
+          "q10": -29.006746292114258,
+          "q90": 17.983405113220226,
+          "tiles": 157,
+          "tilesPositive": 3
+        },
+        "full": {
+          "median": -0.12600135803222656,
+          "medianDiagonalNoiseScore": -0.006565505374610503,
+          "medianTile": -0.07083843648433685,
+          "pixels": 91276,
+          "positiveFraction": 0.49700907138787853,
+          "q10": -24.40929102897644,
+          "q90": 24.515841156244278,
+          "tiles": 171,
+          "tilesPositive": 84
+        }
+      },
+      "-5:2": {
+        "faintQuartile": {
+          "median": -3.972480297088623,
+          "medianDiagonalNoiseScore": -0.22197340761450168,
+          "medianTile": -4.003125548362732,
+          "pixels": 22819,
+          "positiveFraction": 0.4333231079363688,
+          "q10": -38.004553556442254,
+          "q90": 25.610039806365968,
+          "tiles": 157,
+          "tilesPositive": 47
+        },
+        "full": {
+          "median": 2.371991515159607,
+          "medianDiagonalNoiseScore": 0.12695616329089682,
+          "medianTile": 3.390359789133072,
+          "pixels": 91274,
+          "positiveFraction": 0.5378968819159892,
+          "q10": -33.01716754436493,
+          "q90": 34.519667112827285,
+          "tiles": 171,
+          "tilesPositive": 107
+        }
+      },
+      "0:1": {
+        "faintQuartile": {
+          "median": -28.557085037231445,
+          "medianDiagonalNoiseScore": -0.29139277775341693,
+          "medianTile": -33.52096748352051,
+          "pixels": 22819,
+          "positiveFraction": 0.45549761163942326,
+          "q10": -256.41188049316406,
+          "q90": 393.0067474365235,
+          "tiles": 157,
+          "tilesPositive": 72
+        },
+        "full": {
+          "median": -9.640213012695312,
+          "medianDiagonalNoiseScore": -0.09861581246543412,
+          "medianTile": -10.927473068237305,
+          "pixels": 91275,
+          "positiveFraction": 0.4855436866611887,
+          "q10": -252.71356201171875,
+          "q90": 440.9592041015628,
+          "tiles": 171,
+          "tilesPositive": 82
+        }
+      },
+      "0:2": {
+        "faintQuartile": {
+          "median": -78.40494155883789,
+          "medianDiagonalNoiseScore": -0.8780239120702515,
+          "medianTile": -55.404642820358276,
+          "pixels": 22819,
+          "positiveFraction": 0.4412989175686928,
+          "q10": -521.5312812805175,
+          "q90": 782.6212959289553,
+          "tiles": 157,
+          "tilesPositive": 71
+        },
+        "full": {
+          "median": -28.66677713394165,
+          "medianDiagonalNoiseScore": -0.3254653117328762,
+          "medianTile": -23.807579040527344,
+          "pixels": 91272,
+          "positiveFraction": 0.47976378297835043,
+          "q10": -520.1066097259521,
+          "q90": 900.2338488578806,
+          "tiles": 171,
+          "tilesPositive": 80
+        }
+      },
+      "4:1": {
+        "faintQuartile": {
+          "median": 3.2940489053726196,
+          "medianDiagonalNoiseScore": 0.24516007623410577,
+          "medianTile": 3.1789295077323914,
+          "pixels": 22819,
+          "positiveFraction": 0.5882378719488146,
+          "q10": -16.43079307079315,
+          "q90": 23.35663366317749,
+          "tiles": 157,
+          "tilesPositive": 130
+        },
+        "full": {
+          "median": 1.0069594383239746,
+          "medianDiagonalNoiseScore": 0.07229935256171824,
+          "medianTile": 0.9940711855888367,
+          "pixels": 91275,
+          "positiveFraction": 0.5264311147630786,
+          "q10": -19.45842037796974,
+          "q90": 20.9798237323761,
+          "tiles": 171,
+          "tilesPositive": 106
+        }
+      },
+      "4:2": {
+        "faintQuartile": {
+          "median": 13.754399299621582,
+          "medianDiagonalNoiseScore": 0.712862749099104,
+          "medianTile": 11.587993621826172,
+          "pixels": 22819,
+          "positiveFraction": 0.6267584030851483,
+          "q10": -44.85555830001831,
+          "q90": 65.1471464395523,
+          "tiles": 157,
+          "tilesPositive": 99
+        },
+        "full": {
+          "median": 6.88115119934082,
+          "medianDiagonalNoiseScore": 0.3420605313351699,
+          "medianTile": 4.575295872986317,
+          "pixels": 91273,
+          "positiveFraction": 0.562838955660491,
+          "q10": -54.02830772399901,
+          "q90": 58.63666133880616,
+          "tiles": 171,
+          "tilesPositive": 94
+        }
+      },
+      "5:1": {
+        "faintQuartile": {
+          "median": -0.24383223056793213,
+          "medianDiagonalNoiseScore": -0.019550309434161386,
+          "medianTile": -0.1686934232711792,
+          "pixels": 22819,
+          "positiveFraction": 0.4926596257504711,
+          "q10": -19.72161817550659,
+          "q90": 18.433833837509177,
+          "tiles": 157,
+          "tilesPositive": 71
+        },
+        "full": {
+          "median": -0.05379176139831543,
+          "medianDiagonalNoiseScore": -0.0036585124872585907,
+          "medianTile": 0.03435778617858887,
+          "pixels": 91276,
+          "positiveFraction": 0.4984004557605504,
+          "q10": -19.73563325405121,
+          "q90": 19.70434880256653,
+          "tiles": 171,
+          "tilesPositive": 88
+        }
+      },
+      "5:2": {
+        "faintQuartile": {
+          "median": 1.0292556285858154,
+          "medianDiagonalNoiseScore": 0.07449261733469612,
+          "medianTile": 1.1844509840011597,
+          "pixels": 22819,
+          "positiveFraction": 0.5244313948902231,
+          "q10": -23.250371336936947,
+          "q90": 24.957609939575196,
+          "tiles": 157,
+          "tilesPositive": 99
+        },
+        "full": {
+          "median": 1.1473199725151062,
+          "medianDiagonalNoiseScore": 0.07580668653013903,
+          "medianTile": 0.974983811378479,
+          "pixels": 91275,
+          "positiveFraction": 0.5248534648041633,
+          "q10": -24.042698943614962,
+          "q90": 25.970271396636967,
+          "tiles": 171,
+          "tilesPositive": 104
+        }
+      }
+    },
+    "channelAirAngstrom": 6568.73974609375,
+    "dimensions": [
+      30,
+      309,
+      319
+    ],
+    "id": "ADP.2016-07-14T14:17:17.849",
+    "pixelUnit": "10**(-20)*erg/s/cm**2/Angstrom",
+    "spectralStepAngstrom": 1.25
+  },
+  "sourcePins": {
+    "A826.fits": "38cbce2f1540fe42cf1e6893e6c86f15710104b6b2add9faf02a966555cc6c7a",
+    "pipeline-A826.log": "c2caec4efa2dd221b70891f1b3b0bd3e234b4c96b74d2f5f64e62d29a75a1b39",
+    "qc1-sci-single-20140818-20.html": "cb28e828f01c0aca6faa0a7a753bbe1e69de77c186a8a6f24c7c5070ca30d7a2",
+    "sky-cube-6551-6587.fits": "e9bf16d21d0c6aa6364b2269252d37fd8c675fc87063314c0b1e61d006462498",
+    "sky-cube-datalink.xml": "64ae220c3a8e44b6fc3ac21a413a42a0d88ed5c66f8168eb53cb3904f911ef17",
+    "sky-cube-index.csv": "a8446f787ce0bbf50b3997f9305f005cb30f8777456b5779fe53eb243fa6b7bd",
+    "sky-cube-pipeline.log": "00627689b17ed901d35f18b2d180a0dd3c4d7c5a7e5b0a8e8a5d0d25a9849d1d",
+    "sky-cube-whitelight.fits": "1ccb18ef10b394f3cddea8c7ba51148164f6071289d4d7ad8f69d016df74fbc4"
+  },
+  "standaloneSkyCubeFitOffsetAngstrom": 0.031541,
+  "standaloneSkyCubeUsesOwnFit": true,
+  "variancesUsedForDescriptiveScoreOnly": true
+}

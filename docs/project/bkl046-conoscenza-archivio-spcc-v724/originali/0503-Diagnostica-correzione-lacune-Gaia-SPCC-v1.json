@@ -1,0 +1,54 @@
+{
+  "status": "CONFIRMED_MATRIX_TEXT_TO_CHARACTER_LIST_PREPARATION_ERROR_CORRECTION_PENDING",
+  "sourceMatrices": [
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Matrice-lacune-ripresa-v534.json",
+      "sha256": "0768f6567eba83c6867db0e091301634767703cfa58d10f6e76c1f56986295dd"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Matrice-lacune-ripresa-v539.json",
+      "sha256": "e5fa55b039a9f89b476de65fd205bbc0fe3993f97cb28287bec655f984b6055f"
+    }
+  ],
+  "cause": "prepare_gaia_spcc_cards_job_v535_v2.py used list(existingRemaining) whenexistingRemaining was a string.",
+  "fixes": [
+    {
+      "process": "Gaia",
+      "originalRemainingText": "20external database files now pinned by fullSHA256 with post-hash query repeatability. External content not bundled. Auto-magnitude/flags/limits, time/ephemerides and independent real-image astrometric accuracy remain pending; controlled JS cases do not replace native validation.",
+      "erroneousPrefixCharacterCount": 280,
+      "preservedSupplementalGaps": [
+        "Full module branches, flags, proper motion, parallax and independent catalog accuracy remain unvalidated.",
+        "Do not clip signed spectra or treat constructor defaults as configured catalog state.",
+        "No unique Gaia source IDs captured; normalized energy and photon outputs are different operators."
+      ],
+      "correctedRemaining": [
+        "20external database files now pinned by fullSHA256 with post-hash query repeatability. External content not bundled. Auto-magnitude/flags/limits, time/ephemerides and independent real-image astrometric accuracy remain pending; controlled JS cases do not replace native validation.",
+        "Full module branches, flags, proper motion, parallax and independent catalog accuracy remain unvalidated.",
+        "Do not clip signed spectra or treat constructor defaults as configured catalog state.",
+        "No unique Gaia source IDs captured; normalized energy and photon outputs are different operators."
+      ]
+    },
+    {
+      "process": "SpectrophotometricColorCalibration",
+      "originalRemainingText": "Individual parameter branches, preconditions and discriminatory scientific tests must be reviewed beyond recorded selected evidence.",
+      "erroneousPrefixCharacterCount": 132,
+      "preservedSupplementalGaps": [
+        "Independent reference/heldout stars excluded from calibration, noisy uncertainty/coverage and real instrument response remain unvalidated.",
+        "Native narrowband, background zero-MAD/support, PSF selection membership and outlier/systematic tests remain open.",
+        "Installed defaults differ from historical manual; pin actual curves, QE, white spectrum and native parameters."
+      ],
+      "correctedRemaining": [
+        "Individual parameter branches, preconditions and discriminatory scientific tests must be reviewed beyond recorded selected evidence.",
+        "Independent reference/heldout stars excluded from calibration, noisy uncertainty/coverage and real instrument response remain unvalidated.",
+        "Native narrowband, background zero-MAD/support, PSF selection membership and outlier/systematic tests remain open.",
+        "Installed defaults differ from historical manual; pin actual curves, QE, white spectrum and native parameters."
+      ]
+    }
+  ],
+  "originalTextsAndSupplementalGapsRecoverableExactly": true,
+  "nativeProcessFault": false,
+  "nativeExecutionsAdded": 0,
+  "noiseFieldsAdded": 0,
+  "knowledgeCorrectionPending": true,
+  "completeStudy": false
+}

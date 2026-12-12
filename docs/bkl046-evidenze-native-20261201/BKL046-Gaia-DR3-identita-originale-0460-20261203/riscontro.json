@@ -1,0 +1,55 @@
+{
+  "schema": "BKL046_GAIADR3_HISTORICAL_NATIVE_ROW_IDENTITY_V1",
+  "sourceArchiveMemberSha256": "49940c393d2c08f39ef8809bc7179b7d5ada2980b233c4791b0e64316784d568",
+  "endpoint": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "queries": [
+    {
+      "nativeRow": 0,
+      "adql": "SELECT TOP 32 source_id, ref_epoch, ra, dec, parallax, pmra, pmdec, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, has_xp_continuous, has_xp_sampled FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',179.85701776167,29.97226241889,0.000555555555556))",
+      "responseSha256": "7e757639fa4b7734917b1fe86383a37d3fac98f8ae5facf14e32a749e92f6907"
+    },
+    {
+      "nativeRow": 1,
+      "adql": "SELECT TOP 32 source_id, ref_epoch, ra, dec, parallax, pmra, pmdec, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, has_xp_continuous, has_xp_sampled FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',179.90423107389,30.01521853556,0.000555555555556))",
+      "responseSha256": "25362734a57bb98f069798846456226a49bf1cbc65d95984ce7df83589f7b56d"
+    }
+  ],
+  "matches": [
+    {
+      "nativeRow": 0,
+      "gaiaDr3SourceId": "4020213706885583488",
+      "alternatives": 1,
+      "angularSeparationArcsec": 3.47e-07,
+      "refEpoch": 2016.0,
+      "hasXPContinuous": true,
+      "hasXPSampled": true,
+      "nativeMinusESA": {
+        "parallaxMas": 1.697e-07,
+        "pmRAMasPerYr": -8.619e-07,
+        "pmDecMasPerYr": 9.877e-07,
+        "G": 0.0004731526,
+        "BP": -0.0004129466,
+        "RP": 0.0001785346
+      }
+    },
+    {
+      "nativeRow": 1,
+      "gaiaDr3SourceId": "4020214256641398016",
+      "alternatives": 1,
+      "angularSeparationArcsec": 1.95e-07,
+      "refEpoch": 2016.0,
+      "hasXPContinuous": true,
+      "hasXPSampled": true,
+      "nativeMinusESA": {
+        "parallaxMas": -4.1e-09,
+        "pmRAMasPerYr": 1.321e-07,
+        "pmDecMasPerYr": -2.205e-07,
+        "G": -0.0004478627,
+        "BP": -0.0002757864,
+        "RP": 0.0003375992
+      }
+    }
+  ],
+  "spectraRepublished": false,
+  "scientificClosures": 0
+}

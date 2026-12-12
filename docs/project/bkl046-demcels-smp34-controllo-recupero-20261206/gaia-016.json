@@ -1,0 +1,9 @@
+{
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&FORMAT=csv&LANG=ADQL&QUERY=SELECT+TOP+120000+source_id%2Cra%2Cdec%2Cphot_g_mean_mag%2Cpmra%2Cpmdec%2Cruwe%2Cduplicated_source+FROM+gaiadr3.gaia_source+WHERE+phot_g_mean_mag%3C20.6+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C77.5715833333%2C-68.8063888889%2C0.16%29%29+ORDER+BY+source_id&MAXREC=120000",
+  "catalogue": "Gaia DR3",
+  "coneRadiusDegrees": 0.16,
+  "name": "gaia-016.csv",
+  "rows": 76251,
+  "bytes": 8702297,
+  "sha256": "3705e2b34a9913239b78824fa2ab1e89686ab9b67b9408eb861d8190e6aa8c9c"
+}

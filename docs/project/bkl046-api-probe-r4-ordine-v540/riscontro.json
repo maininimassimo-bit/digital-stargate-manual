@@ -1,0 +1,52 @@
+{
+  "schema": "BKL046_API_PROBE_R4_GUARDIAN_ORDER_V1",
+  "exercisedDescriptorCount": 2,
+  "checkedSourceFiles": 8,
+  "negatives": [
+    {
+      "kind": "wrongProtocol",
+      "parentStarts": 0,
+      "authoritativeRegistryAccesses": 0
+    },
+    {
+      "kind": "refused",
+      "parentStarts": 0,
+      "authoritativeRegistryAccesses": 0
+    },
+    {
+      "kind": "malformed",
+      "parentStarts": 0,
+      "authoritativeRegistryAccesses": 0
+    },
+    {
+      "kind": "closed",
+      "parentStarts": 0,
+      "authoritativeRegistryAccesses": 0
+    },
+    {
+      "kind": "wrongPid",
+      "parentStarts": 1,
+      "simulatedBindingAccepted": false,
+      "authoritativeRegistryAccesses": 0
+    },
+    {
+      "kind": "mismatchedAck",
+      "parentStarts": 1,
+      "simulatedBindingAccepted": false,
+      "authoritativeRegistryAccesses": 0
+    }
+  ],
+  "positiveFixtureOrder": [
+    "guardian-captured",
+    "lease-ready",
+    "parent-start",
+    "original-retained",
+    "bind-request",
+    "bound-ack",
+    "active-read-memory"
+  ],
+  "actualChildStarts": 0,
+  "authoritativeRegistryAccesses": 0,
+  "admissionRequested": false,
+  "pixInsightStarted": false
+}

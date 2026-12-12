@@ -1,0 +1,82 @@
+{
+  "schema": "BKL046-BN-node-r4-scratch-v617",
+  "cases": [
+    {
+      "mode": "success",
+      "operation": "ae951ec68cc54de499220fd2e5dabc76",
+      "reservation": "cb6921e7-fccc-4a84-8ec9-10215d82b9c0",
+      "retained": false,
+      "released": true,
+      "releaseCommands": 1,
+      "droppedReleaseReplies": 0,
+      "launcherReportedRelease": true,
+      "releaseRecordSha256": "58659b0b39d4268f3199cf18b842a353955d96758fff9be13b1251dc57a8d3d9",
+      "readback": {
+        "operation": "ae951ec68cc54de499220fd2e5dabc76",
+        "reservation": "cb6921e7-fccc-4a84-8ec9-10215d82b9c0",
+        "status": "RELEASE_CONFIRMED",
+        "sha256": {
+          "acquired": "2cb125191df56a012fc80adcf4f838d983f002c1826e33a361c284b7f4ed10b3",
+          "original": "cac496fe69122c668c9b75ca8907dbd7a109b8d0d98dd1612609da08f887fd7f",
+          "released": "58659b0b39d4268f3199cf18b842a353955d96758fff9be13b1251dc57a8d3d9"
+        },
+        "otherReservationActive": false,
+        "kind": "fixture",
+        "requestSha256": "6fc3f8e41a9c3381829d88fa74d2688dce62648c62b6129fbfaaa11a22292451"
+      },
+      "guardianExitCode": 0,
+      "parentExitCode": 0,
+      "staged": {
+        "admission-binding.json": "b225a71dbb5b3aa3eea977433a84ee85434144e37e6e693f7055d296cae6609d",
+        "matrix.json": "eddda02d9a071707cc9da028b7fb3c52101e1c5587da615b98d69019cea10144",
+        "capture-entry.js": "c6c9b47f762327567f4441dd2ccba4be090573605365d030f2c90a89aab7f474"
+      },
+      "custodyCallbackValidatedWitness": true,
+      "witness": {
+        "pid": 2312,
+        "creationFiletime": "134406962657175969",
+        "exitFiletime": "134406962657615945",
+        "exitCode": 0
+      }
+    },
+    {
+      "mode": "altered-frame",
+      "operation": "e096275e9ee64af4b7408c72c11d4933",
+      "reservation": "3d53de97-9146-46f2-b4b2-4afc2508f34e",
+      "retained": true,
+      "released": false,
+      "releaseCommands": 0,
+      "droppedReleaseReplies": 0,
+      "launcherReportedRelease": false,
+      "releaseRecordSha256": null,
+      "readback": {
+        "operation": "e096275e9ee64af4b7408c72c11d4933",
+        "reservation": "3d53de97-9146-46f2-b4b2-4afc2508f34e",
+        "status": "RETAINED",
+        "sha256": {
+          "acquired": "6351976153939a29974d9ff2adc4d2ddf941339f2704eca22cb5db979ec09d6c",
+          "original": "0ae5d8792bbe095353146a0cac9c8ed8691cc3059a08fc2d5a088bb72abb4051",
+          "active": "6351976153939a29974d9ff2adc4d2ddf941339f2704eca22cb5db979ec09d6c"
+        },
+        "otherReservationActive": false,
+        "kind": "fixture",
+        "requestSha256": "f98f427c982e756a559652443b0ac4d6c216f64b4b91f54f32dc03f8c751f886"
+      },
+      "guardianExitCode": 1,
+      "parentExitCode": 1,
+      "staged": null,
+      "custodyCallbackValidatedWitness": false,
+      "witness": null
+    }
+  ],
+  "realNodeAndPython": true,
+  "adapterSha256": "6e3be4adc6ffd10ef50d864dd7828d528ea9ada625f1d226595cb9196c864a78",
+  "barrierSha256": "a2bd116e428581a9468280f5c5e4d199f663430ab7b020bd81639da4c6715177",
+  "harnessForcedGuardianEof": false,
+  "installedCoordinatorSourceUnmodified": true,
+  "fixtureCountSuppliedByHarness": true,
+  "productionRegistryAccessed": false,
+  "productionAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

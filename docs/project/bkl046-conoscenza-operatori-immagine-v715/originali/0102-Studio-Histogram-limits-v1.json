@@ -1,0 +1,326 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_HISTOGRAM_SIGNED_AND_DEGENERATE_CONTRACTS",
+  "verification": {
+    "file": "Verifica-Histogram-limits-v1.json",
+    "sha256": "526feba9de1a062a60a3a8d30897f7f1c43ef4c4fee62a73de9c59630c32dee2"
+  },
+  "findings": [
+    "Seven native monoFloat64 cases on signed/range ramp with exact boundary probes.21 execution/raw finite/scoped boundary checks pass; all products saved and independently inspected.",
+    "Identity preserves-0.2..1.2 exactly. Expansion-only[-0.1,1.2] maps affinely and retains negative output down to-0.0769231; unconditional clipping before every histogram operation would be an incorrect model for these paths.",
+    "MTF0.25 with default clip bounds clamps signed/upper values to0/1. Combined nontrivial clipping/MTF/expansion follows earlier formula.",
+    "Equal clipping points0.5/0.5 with neutral midtones produce constant0.5 for all4096 pixels, despite successful execution. This exact case is not generalized to all equal-point settings.",
+    "Midtones0 acts as0 forx<=0 and1 otherwise; midtones1 acts as0 forx<1 and1 otherwise in tested range. These extreme cases discard most intensity distinctions."
+  ],
+  "metrics": [
+    {
+      "case": "identity",
+      "parameters": [
+        0,
+        0.5,
+        1,
+        0,
+        1
+      ],
+      "oracleError": 0.0,
+      "minimum": -0.2,
+      "maximum": 1.2,
+      "negativeCount": 576,
+      "aboveOneCount": 587,
+      "uniqueInputValues": 4093,
+      "uniqueOutputValues": 4093,
+      "firstElevenInput": [
+        -0.2,
+        -1e-12,
+        0.0,
+        0.1,
+        0.5,
+        0.9,
+        1.0,
+        1.000000000001,
+        1.2,
+        0.499999999999,
+        0.500000000001
+      ],
+      "firstElevenOutput": [
+        -0.2,
+        -1e-12,
+        0.0,
+        0.1,
+        0.5,
+        0.9,
+        1.0,
+        1.000000000001,
+        1.2,
+        0.499999999999,
+        0.500000000001
+      ]
+    },
+    {
+      "case": "raise",
+      "parameters": [
+        0,
+        0.25,
+        1,
+        0,
+        1
+      ],
+      "oracleError": 0.0,
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "negativeCount": 0,
+      "aboveOneCount": 0,
+      "uniqueInputValues": 4093,
+      "uniqueOutputValues": 2931,
+      "firstElevenInput": [
+        -0.2,
+        -1e-12,
+        0.0,
+        0.1,
+        0.5,
+        0.9,
+        1.0,
+        1.000000000001,
+        1.2,
+        0.499999999999,
+        0.500000000001
+      ],
+      "firstElevenOutput": [
+        0.0,
+        0.0,
+        0.0,
+        0.25000000000000006,
+        0.75,
+        0.9642857142857144,
+        1.0,
+        1.0,
+        1.0,
+        0.74999999999925,
+        0.7500000000007498
+      ]
+    },
+    {
+      "case": "expand",
+      "parameters": [
+        0,
+        0.5,
+        1,
+        -0.1,
+        1.2
+      ],
+      "oracleError": 0.0,
+      "minimum": -0.07692307692307693,
+      "maximum": 1.0,
+      "negativeCount": 286,
+      "aboveOneCount": 0,
+      "uniqueInputValues": 4093,
+      "uniqueOutputValues": 4093,
+      "firstElevenInput": [
+        -0.2,
+        -1e-12,
+        0.0,
+        0.1,
+        0.5,
+        0.9,
+        1.0,
+        1.000000000001,
+        1.2,
+        0.499999999999,
+        0.500000000001
+      ],
+      "firstElevenOutput": [
+        -0.07692307692307693,
+        0.0769230769223077,
+        0.07692307692307693,
+        0.15384615384615385,
+        0.4615384615384615,
+        0.7692307692307692,
+        0.8461538461538461,
+        0.8461538461546155,
+        1.0,
+        0.4615384615376923,
+        0.4615384615392307
+      ]
+    },
+    {
+      "case": "combined",
+      "parameters": [
+        0.1,
+        0.25,
+        0.9,
+        -0.1,
+        1.2
+      ],
+      "oracleError": 0.0,
+      "minimum": 0.07692307692307693,
+      "maximum": 0.8461538461538461,
+      "negativeCount": 0,
+      "aboveOneCount": 0,
+      "uniqueInputValues": 4093,
+      "uniqueOutputValues": 2345,
+      "firstElevenInput": [
+        -0.2,
+        -1e-12,
+        0.0,
+        0.1,
+        0.5,
+        0.9,
+        1.0,
+        1.000000000001,
+        1.2,
+        0.499999999999,
+        0.500000000001
+      ],
+      "firstElevenOutput": [
+        0.07692307692307693,
+        0.07692307692307693,
+        0.07692307692307693,
+        0.07692307692307693,
+        0.6538461538461539,
+        0.8461538461538461,
+        0.8461538461538461,
+        0.8461538461538461,
+        0.8461538461538461,
+        0.6538461538454325,
+        0.6538461538468748
+      ]
+    },
+    {
+      "case": "equal",
+      "parameters": [
+        0.5,
+        0.5,
+        0.5,
+        0,
+        1
+      ],
+      "oracleError": 0.0,
+      "minimum": 0.5,
+      "maximum": 0.5,
+      "negativeCount": 0,
+      "aboveOneCount": 0,
+      "uniqueInputValues": 4093,
+      "uniqueOutputValues": 1,
+      "firstElevenInput": [
+        -0.2,
+        -1e-12,
+        0.0,
+        0.1,
+        0.5,
+        0.9,
+        1.0,
+        1.000000000001,
+        1.2,
+        0.499999999999,
+        0.500000000001
+      ],
+      "firstElevenOutput": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "case": "midzero",
+      "parameters": [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "oracleError": 0.0,
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "negativeCount": 0,
+      "aboveOneCount": 0,
+      "uniqueInputValues": 4093,
+      "uniqueOutputValues": 2,
+      "firstElevenInput": [
+        -0.2,
+        -1e-12,
+        0.0,
+        0.1,
+        0.5,
+        0.9,
+        1.0,
+        1.000000000001,
+        1.2,
+        0.499999999999,
+        0.500000000001
+      ],
+      "firstElevenOutput": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "case": "midone",
+      "parameters": [
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "oracleError": 0.0,
+      "minimum": -0.0,
+      "maximum": 1.0,
+      "negativeCount": 0,
+      "aboveOneCount": 0,
+      "uniqueInputValues": 4093,
+      "uniqueOutputValues": 2,
+      "firstElevenInput": [
+        -0.2,
+        -1e-12,
+        0.0,
+        0.1,
+        0.5,
+        0.9,
+        1.0,
+        1.000000000001,
+        1.2,
+        0.499999999999,
+        0.500000000001
+      ],
+      "firstElevenOutput": [
+        0.0,
+        0.0,
+        0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0,
+        1.0,
+        1.0,
+        -0.0,
+        -0.0
+      ]
+    }
+  ],
+  "limitations": [
+    "One monoFloat64 ramp, selected parameters only. Other coincident clip values or combined degenerate settings untested.",
+    "No general scientific admissibility of negative data, extreme parameters or clipping is established.",
+    "Earlier normalized-input formula remains scoped; these results extend documented branch behavior rather than retroactively changing prior evidence."
+  ],
+  "archive": "Prove-Histogram-limits-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

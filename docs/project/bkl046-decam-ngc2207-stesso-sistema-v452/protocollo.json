@@ -1,0 +1,29 @@
+{
+  "schema": "BKL046_DECAM_NGC2207_MATCHED_SYSTEM_PROTOCOL_V1",
+  "v451Code": "2b61fe62867baeb3ff664d8b85ca2f09bd9ac2f9475db32d4d82663d651dbe4b",
+  "v451Result": "5b333ed9fb247434ad5ba508c308f61528120801d5b2191adce2f701fd31c8d2",
+  "v448Code": "660899fc9103c2f2b052ff1cebd78cfa69a392e273a26cc1cd0fe2e034eb2cad",
+  "v448Result": "3c53eb684920524905944487b29762da7981c00c9fa5226c613a9059a9d7b4a3",
+  "v449Result": "1408bd304caaad015ee67f632d21e3b93f86758f0927a0d182331bc5461ff6d2",
+  "matchedStars": 303,
+  "nights": 6,
+  "folds": 24,
+  "training": "Same night, 3 other CCDs, all and only XP-matched stars",
+  "criterion": "g and g-r RMS strictly improve; r strictly improves for two-band model and is unchanged for g-only",
+  "transformation": "SkyMapper observed + DECam XP synthetic - DR4-figure SkyMapper XP synthetic, no fitted transformation parameters",
+  "holdouts": [
+    "CCD",
+    "stars of that CCD"
+  ],
+  "comparisons": [
+    "original catalogue fit on matched set",
+    "transported catalogue fit on matched set",
+    "historical g-only fit on all 590 stars"
+  ],
+  "endpoints": [
+    "original SkyMapper",
+    "transported SkyMapper to DECam",
+    "Gaia XP DECam"
+  ],
+  "decisionBoundary": "Descriptive RMS only. Gaia XP is shared with the transformation and DR4 zero-point calibration."
+}

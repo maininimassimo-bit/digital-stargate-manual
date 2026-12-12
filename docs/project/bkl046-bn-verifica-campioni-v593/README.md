@@ -1,0 +1,7 @@
+# BKL-046 · Verificatore offline delle soglie BackgroundNeutralization v593
+
+Il verificatore legge la matrice v592 tramite `--matrix`. Senza altri argomenti collauda le due previsioni con dati fittizi. Entrambe danno 16 casi indistinguibili e 8 che le separano. I test verificano il rifiuto di casi mancanti o duplicati, build o matrice errate, parametri alterati, pixel cambiati tra salvataggio e rilettura e valori non finiti. Il parser rifiuta anche le chiavi JSON duplicate. Un fallimento del processo, un campione al limite e un risultato incompatibile con entrambi i modelli restano risultati espliciti.
+
+Con `--capture` il JSON deve dichiarare lo schema `BKL046-BN-captured-pixels-v1`, la build riportata, l'impronta della matrice e i casi nell'ordine fissato. Le immagini sono array di canali, ciascuno con 64 campioni in ordine di riga. I campioni a 32 bit devono essere rappresentabili esattamente in binary32. Il caso contiene parametri riletti, riferimento e bersaglio prima della chiamata, valore di ritorno e, in caso di successo, bersaglio dopo la chiamata e pixel riletti dal file salvato. Il fondo implicito si calcola per ogni pixel usando il valore del fondo obiettivo letto dal processo.
+
+La classificazione riguarda il contenuto della cattura. L'autenticità del processo, la revisione indipendente del codice di acquisizione e l'ammissione R4 richiedono le evidenze del percorso nativo. Il collaudo di questo dossier usa esclusivamente dati fittizi. Nessuna chiamata a PixInsight o chiusura scientifica è attribuita al verificatore.

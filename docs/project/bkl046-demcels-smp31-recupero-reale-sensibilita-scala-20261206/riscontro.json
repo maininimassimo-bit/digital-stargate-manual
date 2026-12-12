@@ -1,0 +1,2519 @@
+{
+  "schema": "BKL046_SMP31_REAL_SATURATION_SCALE_SENSITIVITY_V1",
+  "recoveredProductSha256": "d3770944b4311f9144d6de31fbc603e53f7bfb417aadad129ee73ea9a724c1a7",
+  "stellarScopeSha256": "3fdf59d0a330855d8f0c3b8041788c74f0e879a7c81237d5e99e011b1b65617f",
+  "sameHeldStarScaleStressPreservesMatchedIdentity": true,
+  "geometryAndPSFFixed": true,
+  "nebulaUsedToFitScale": false,
+  "individualStarScalesUsedOnlyAsStress": true,
+  "intervalsAreNotConfidenceIntervals": true,
+  "absoluteLinearityQualified": false,
+  "scientificClosure": false,
+  "byRadius": {
+    "1.5": {
+      "nominalWithinFivePercent": 0,
+      "allSameHeldStarSensitivityCasesWithinFivePercent": 0,
+      "someSameHeldStarSensitivityCasesWithinFivePercent": 14,
+      "allCrossProductSensitivityCasesWithinFivePercent": 0,
+      "sameHeldStarMinimumCount": 6,
+      "sameHeldStarMaximumCount": 15
+    },
+    "2.5": {
+      "nominalWithinFivePercent": 14,
+      "allSameHeldStarSensitivityCasesWithinFivePercent": 0,
+      "someSameHeldStarSensitivityCasesWithinFivePercent": 17,
+      "allCrossProductSensitivityCasesWithinFivePercent": 0,
+      "sameHeldStarMinimumCount": 6,
+      "sameHeldStarMaximumCount": 15
+    },
+    "3.5": {
+      "nominalWithinFivePercent": 15,
+      "allSameHeldStarSensitivityCasesWithinFivePercent": 0,
+      "someSameHeldStarSensitivityCasesWithinFivePercent": 17,
+      "allCrossProductSensitivityCasesWithinFivePercent": 0,
+      "sameHeldStarMinimumCount": 6,
+      "sameHeldStarMaximumCount": 15
+    }
+  },
+  "cases": [
+    {
+      "long": "c4d_190108_071321",
+      "template": "c4d_190109_050035",
+      "shortHeldStars": 15,
+      "proxyHeldStars": 15,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "nominalFractionalDifference": 0.06905698937769134,
+          "filledComponentFractionOfIntegratedFlux": 0.979211204905694,
+          "sameHeldStarBothScales": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.11766439426015263,
+            "fractionalDifferenceMedian": 0.06716462639323417,
+            "fractionalDifferenceMax": 0.1084129498005808,
+            "withinFivePercent": 2
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.06576703898829384,
+            "4661418544263820800": 0.06355646710798668,
+            "4661418990939543040": 0.09478987245153125,
+            "4661419025299290496": 0.07774702359413665,
+            "4661419094018785664": 0.07788215566455103,
+            "4661430127829301248": 0.07776446345570909,
+            "4661430162189022336": 0.06579998906860207,
+            "4661430265268250368": 0.1084129498005808,
+            "4661430333987691392": 0.06209191342288389,
+            "4661430364012944640": 0.06906085040534826,
+            "4661430540146101504": 0.07186895615985422,
+            "4661430677585092480": -0.11766439426015263,
+            "4661430707610350080": 0.04659298161051195,
+            "4661430776329828864": 0.06716462639323417,
+            "4661430845049310720": -0.0068843348786196135
+          },
+          "shortScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.025405896691471086,
+            "fractionalDifferenceMedian": 0.06763816117630661,
+            "fractionalDifferenceMax": 0.11208584368545416,
+            "withinFivePercent": 2
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.03214369644675419,
+            "fractionalDifferenceMedian": 0.06681033090363053,
+            "fractionalDifferenceMax": 0.08970305039212856,
+            "withinFivePercent": 2
+          },
+          "crossProductScaleStress": {
+            "count": 225,
+            "fractionalDifferenceMin": -0.11766439426015263,
+            "fractionalDifferenceMedian": 0.06579998906860207,
+            "fractionalDifferenceMax": 0.1335628953395358,
+            "withinFivePercent": 61
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "nominalFractionalDifference": 0.030205279416622544,
+          "filledComponentFractionOfIntegratedFlux": 0.8705531283215213,
+          "sameHeldStarBothScales": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.1405853511327796,
+            "fractionalDifferenceMedian": 0.028533339906323674,
+            "fractionalDifferenceMax": 0.06354498974991718,
+            "withinFivePercent": 12
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.02607883311048731,
+            "4661418544263820800": 0.022783765826475122,
+            "4661418990939543040": 0.053362790485609546,
+            "4661419025299290496": 0.03985798447531108,
+            "4661419094018785664": 0.039584019527612924,
+            "4661430127829301248": 0.03740606274276548,
+            "4661430162189022336": 0.025883807216732224,
+            "4661430265268250368": 0.06354498974991718,
+            "4661430333987691392": 0.025073903204727133,
+            "4661430364012944640": 0.029968347097146797,
+            "4661430540146101504": 0.033496223945227666,
+            "4661430677585092480": -0.1405853511327796,
+            "4661430707610350080": 0.009607807636617505,
+            "4661430776329828864": 0.028533339906323674,
+            "4661430845049310720": -0.034608212497842405
+          },
+          "shortScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.05072350743383747,
+            "fractionalDifferenceMedian": 0.028989732762636056,
+            "fractionalDifferenceMax": 0.06706920686578832,
+            "withinFivePercent": 13
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.06731756721629267,
+            "fractionalDifferenceMedian": 0.028040269090680026,
+            "fractionalDifferenceMax": 0.050101020492701265,
+            "withinFivePercent": 13
+          },
+          "crossProductScaleStress": {
+            "count": 225,
+            "fractionalDifferenceMin": -0.1405853511327796,
+            "fractionalDifferenceMedian": 0.027528187879043875,
+            "fractionalDifferenceMax": 0.08767687902029375,
+            "withinFivePercent": 172
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nominalFractionalDifference": 0.01681952996805336,
+          "filledComponentFractionOfIntegratedFlux": 0.8361297941354024,
+          "sameHeldStarBothScales": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.1488924647567108,
+            "fractionalDifferenceMedian": 0.015216733915344394,
+            "fractionalDifferenceMax": 0.04829206948056264,
+            "withinFivePercent": 14
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.01244775157017508,
+            "4661418544263820800": 0.008831269169765621,
+            "4661418990939543040": 0.03916328248401868,
+            "4661419025299290496": 0.026746581249060375,
+            "4661419094018785664": 0.026349791934507705,
+            "4661430127829301248": 0.02355457680667694,
+            "4661430162189022336": 0.01218434881776198,
+            "4661430265268250368": 0.04829206948056264,
+            "4661430333987691392": 0.01224905370797047,
+            "4661430364012944640": 0.01651042689528537,
+            "4661430540146101504": 0.020249439237277622,
+            "4661430677585092480": -0.1488924647567108,
+            "4661430707610350080": -0.003181944431775774,
+            "4661430776329828864": 0.015216733915344394,
+            "4661430845049310720": -0.04453525923327972
+          },
+          "shortScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.059899226854803866,
+            "fractionalDifferenceMedian": 0.01566721777132729,
+            "fractionalDifferenceMax": 0.051765743739104364,
+            "withinFivePercent": 13
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.07943617465285568,
+            "fractionalDifferenceMedian": 0.014682650235455341,
+            "fractionalDifferenceMax": 0.03645676003622045,
+            "withinFivePercent": 14
+          },
+          "crossProductScaleStress": {
+            "count": 225,
+            "fractionalDifferenceMin": -0.1488924647567108,
+            "fractionalDifferenceMedian": 0.014143275180005466,
+            "fractionalDifferenceMax": 0.07207786922342763,
+            "withinFivePercent": 187
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190108_071321",
+      "template": "c4d_190109_050240",
+      "shortHeldStars": 10,
+      "proxyHeldStars": 15,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "nominalFractionalDifference": 0.056526143186460764,
+          "filledComponentFractionOfIntegratedFlux": 0.9789646410175142,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.0453003782034459,
+            "fractionalDifferenceMedian": 0.051804045725713066,
+            "fractionalDifferenceMax": 0.09354096563510605,
+            "withinFivePercent": 5
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.06249113071822632,
+            "4661418544263820800": 0.0385874362522971,
+            "4661418990939543040": 0.013016127167253977,
+            "4661430127829301248": 0.07383809848054912,
+            "4661430162189022336": 0.04029742457135255,
+            "4661430265268250368": 0.09354096563510605,
+            "4661430333987691392": 0.041116960733199814,
+            "4661430364012944640": 0.06545620551128928,
+            "4661430540146101504": 0.06353675730250674,
+            "4661430677585092480": -0.0453003782034459
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": 0.003261529838029187,
+            "fractionalDifferenceMedian": 0.05959626689731845,
+            "fractionalDifferenceMax": 0.09716457895202213,
+            "withinFivePercent": 2
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.04348832876808495,
+            "fractionalDifferenceMedian": 0.05430581869839157,
+            "fractionalDifferenceMax": 0.07693020343050194,
+            "withinFivePercent": 5
+          },
+          "crossProductScaleStress": {
+            "count": 150,
+            "fractionalDifferenceMin": -0.09171072691695725,
+            "fractionalDifferenceMedian": 0.058981567516246725,
+            "fractionalDifferenceMax": 0.11835346510589195,
+            "withinFivePercent": 51
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "nominalFractionalDifference": 0.019749107982761416,
+          "filledComponentFractionOfIntegratedFlux": 0.8692258227409118,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.07833683955135151,
+            "fractionalDifferenceMedian": 0.015466263929432955,
+            "fractionalDifferenceMax": 0.051093121306593714,
+            "withinFivePercent": 8
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.023553284894551885,
+            "4661418544263820800": 0.0016667789609750017,
+            "4661418990939543040": -0.01642736438326331,
+            "4661430127829301248": 0.03432626085907242,
+            "4661430162189022336": 0.004310128301117766,
+            "4661430265268250368": 0.051093121306593714,
+            "4661430333987691392": 0.007379242964314026,
+            "4661430364012944640": 0.02716190645557215,
+            "4661430540146101504": 0.02663898880510307,
+            "4661430677585092480": -0.07833683955135151
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.025898442628892737,
+            "fractionalDifferenceMedian": 0.022380191147838735,
+            "fractionalDifferenceMax": 0.05457607727383884,
+            "withinFivePercent": 9
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.07678392077260487,
+            "fractionalDifferenceMedian": 0.017606071645475785,
+            "fractionalDifferenceMax": 0.03944291524656829,
+            "withinFivePercent": 14
+          },
+          "crossProductScaleStress": {
+            "count": 150,
+            "fractionalDifferenceMin": -0.11811031407084527,
+            "fractionalDifferenceMedian": 0.021257948834372042,
+            "fractionalDifferenceMax": 0.07494247705616996,
+            "withinFivePercent": 127
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nominalFractionalDifference": 0.006907215042803561,
+          "filledComponentFractionOfIntegratedFlux": 0.8345166037012408,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.08988228865733694,
+            "fractionalDifferenceMedian": 0.0027641524130337936,
+            "fractionalDifferenceMax": 0.03648787336145021,
+            "withinFivePercent": 9
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.010053497088011287,
+            "4661418544263820800": -0.011187268993536836,
+            "4661418990939543040": -0.0269963743505357,
+            "4661430127829301248": 0.020634900765367226,
+            "4661430162189022336": -0.008267123755341,
+            "4661430265268250368": 0.03648787336145021,
+            "4661430333987691392": -0.0045251922619437,
+            "4661430364012944640": 0.013849892173513956,
+            "4661430540146101504": 0.013748838262263474,
+            "4661430677585092480": -0.08988228865733694
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.03636568083396474,
+            "fractionalDifferenceMedian": 0.009401425275771591,
+            "fractionalDifferenceMax": 0.03992243263153061,
+            "withinFivePercent": 10
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.08841015506599759,
+            "fractionalDifferenceMedian": 0.004791166366497013,
+            "fractionalDifferenceMax": 0.026353014475584136,
+            "withinFivePercent": 14
+          },
+          "crossProductScaleStress": {
+            "count": 150,
+            "fractionalDifferenceMin": -0.12758668677897333,
+            "fractionalDifferenceMedian": 0.00811181117555726,
+            "fractionalDifferenceMax": 0.060005835301102595,
+            "withinFivePercent": 136
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190108_071321",
+      "template": "c4d_200217_045222",
+      "shortHeldStars": 15,
+      "proxyHeldStars": 15,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "nominalFractionalDifference": 0.08094161431092917,
+          "filledComponentFractionOfIntegratedFlux": 0.9794397713973887,
+          "sameHeldStarBothScales": {
+            "count": 15,
+            "fractionalDifferenceMin": 0.01849496811511231,
+            "fractionalDifferenceMedian": 0.07568895453031543,
+            "fractionalDifferenceMax": 0.12933237415969878,
+            "withinFivePercent": 4
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.07525749814757443,
+            "4661418544263820800": 0.12933237415969878,
+            "4661418990939543040": 0.07568895453031543,
+            "4661419025299290496": 0.07245763368408631,
+            "4661419094018785664": 0.08164645049395691,
+            "4661430127829301248": 0.059152751290362904,
+            "4661430162189022336": 0.04959653093102445,
+            "4661430265268250368": 0.10987764101730524,
+            "4661430333987691392": 0.049881952133234764,
+            "4661430364012944640": 0.11832843600683507,
+            "4661430540146101504": 0.08697619017834168,
+            "4661430677585092480": 0.032190361565061165,
+            "4661430707610350080": 0.07697470305158194,
+            "4661430776329828864": 0.12331857343516095,
+            "4661430845049310720": 0.01849496811511231
+          },
+          "shortScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": 0.01629557267324655,
+            "fractionalDifferenceMedian": 0.07865523888292247,
+            "fractionalDifferenceMax": 0.15674490531228358,
+            "withinFivePercent": 2
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.021384111811611373,
+            "fractionalDifferenceMedian": 0.07866997990613434,
+            "fractionalDifferenceMax": 0.10181719600943029,
+            "withinFivePercent": 1
+          },
+          "crossProductScaleStress": {
+            "count": 225,
+            "fractionalDifferenceMin": -0.07991053231162437,
+            "fractionalDifferenceMedian": 0.07509275649608593,
+            "fractionalDifferenceMax": 0.17908443082917747,
+            "withinFivePercent": 52
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "nominalFractionalDifference": 0.0422200683243692,
+          "filledComponentFractionOfIntegratedFlux": 0.8720454012927045,
+          "sameHeldStarBothScales": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.01114038065268208,
+            "fractionalDifferenceMedian": 0.0374631226638793,
+            "fractionalDifferenceMax": 0.08105329304503317,
+            "withinFivePercent": 11
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.0360330780121183,
+            "4661418544263820800": 0.08105329304503317,
+            "4661418990939543040": 0.03882199910216855,
+            "4661419025299290496": 0.03714392151907764,
+            "4661419094018785664": 0.04464252090776477,
+            "4661430127829301248": 0.023256219225112007,
+            "4661430162189022336": 0.013781060664603828,
+            "4661430265268250368": 0.06668297627056541,
+            "4661430333987691392": 0.016392185727174047,
+            "4661430364012944640": 0.0740748885150897,
+            "4661430540146101504": 0.04828205569832189,
+            "4661430677585092480": -0.010448757690725952,
+            "4661430707610350080": 0.0374631226638793,
+            "4661430776329828864": 0.0785481799677954,
+            "4661430845049310720": -0.01114038065268208
+          },
+          "shortScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.013275779852015002,
+            "fractionalDifferenceMedian": 0.040257313290766206,
+            "fractionalDifferenceMax": 0.10729393552661537,
+            "withinFivePercent": 10
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.056440140385199844,
+            "fractionalDifferenceMedian": 0.040029808523813104,
+            "fractionalDifferenceMax": 0.06234784386383918,
+            "withinFivePercent": 10
+          },
+          "crossProductScaleStress": {
+            "count": 225,
+            "fractionalDifferenceMin": -0.1066825568440396,
+            "fractionalDifferenceMedian": 0.03714392151907764,
+            "fractionalDifferenceMax": 0.12867844391199768,
+            "withinFivePercent": 132
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nominalFractionalDifference": 0.028209547210202413,
+          "filledComponentFractionOfIntegratedFlux": 0.8379450704818793,
+          "sameHeldStarBothScales": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.025525517646018847,
+            "fractionalDifferenceMedian": 0.02417396020249063,
+            "fractionalDifferenceMax": 0.06406979953941327,
+            "withinFivePercent": 11
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.02188441591555712,
+            "4661418544263820800": 0.06406979953941327,
+            "4661418990939543040": 0.025379176989479557,
+            "4661419025299290496": 0.02417396020249063,
+            "4661419094018785664": 0.031145397655757856,
+            "4661430127829301248": 0.01014107760322669,
+            "4661430162189022336": 0.0007114514593919985,
+            "4661430265268250368": 0.051267075136567364,
+            "4661430333987691392": 0.0040192186080263426,
+            "4661430364012944640": 0.058322747267767205,
+            "4661430540146101504": 0.03426634716448351,
+            "4661430677585092480": -0.025525517646018847,
+            "4661430707610350080": 0.023224551451661357,
+            "4661430776329828864": 0.06262999606554787,
+            "4661430845049310720": -0.022288017588517395
+          },
+          "shortScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.024399343952311803,
+            "fractionalDifferenceMedian": 0.026348896921314147,
+            "fractionalDifferenceMax": 0.08989819797712051,
+            "withinFivePercent": 10
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.06912437640923608,
+            "fractionalDifferenceMedian": 0.026048730981224066,
+            "fractionalDifferenceMax": 0.04806674589863347,
+            "withinFivePercent": 14
+          },
+          "crossProductScaleStress": {
+            "count": 225,
+            "fractionalDifferenceMin": -0.11675312533517102,
+            "fractionalDifferenceMedian": 0.02333933509123498,
+            "fractionalDifferenceMax": 0.11094675284233824,
+            "withinFivePercent": 151
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190108_072715",
+      "template": "c4d_190109_050035",
+      "shortHeldStars": 10,
+      "proxyHeldStars": 10,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "nominalFractionalDifference": 0.08883600257903179,
+          "filledComponentFractionOfIntegratedFlux": 0.934507520076993,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.10185639936767765,
+            "fractionalDifferenceMedian": 0.07949658992883613,
+            "fractionalDifferenceMax": 0.11820533126215915,
+            "withinFivePercent": 0
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.07806931367786052,
+            "4661418544263820800": 0.07491838451365362,
+            "4661418990939543040": 0.10578503903973768,
+            "4661419025299290496": 0.09054993679814216,
+            "4661430127829301248": 0.08922127171739969,
+            "4661430162189022336": 0.07702251478437794,
+            "4661430265268250368": 0.11820533126215915,
+            "4661430333987691392": 0.07358395436020237,
+            "4661430364012944640": 0.08092386617981173,
+            "4661430677585092480": -0.10185639936767765
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.04053713443031226,
+            "fractionalDifferenceMedian": 0.083444721437681,
+            "fractionalDifferenceMax": 0.12662390875605434,
+            "withinFivePercent": 1
+          },
+          "proxyScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": 0.019248501372466142,
+            "fractionalDifferenceMedian": 0.08728104905724399,
+            "fractionalDifferenceMax": 0.11732767551947343,
+            "withinFivePercent": 1
+          },
+          "crossProductScaleStress": {
+            "count": 100,
+            "fractionalDifferenceMin": -0.10185639936767765,
+            "fractionalDifferenceMedian": 0.0796694813399359,
+            "fractionalDifferenceMax": 0.15610438135167803,
+            "withinFivePercent": 16
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "nominalFractionalDifference": 0.0615280841093071,
+          "filledComponentFractionOfIntegratedFlux": 0.7980116238321079,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.10713659598205816,
+            "fractionalDifferenceMedian": 0.05422538813121325,
+            "fractionalDifferenceMax": 0.084820094906366,
+            "withinFivePercent": 3
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.05316909241276302,
+            "4661418544263820800": 0.047758328948394935,
+            "4661418990939543040": 0.07664310177612799,
+            "4661419025299290496": 0.06701214629656094,
+            "4661430127829301248": 0.06197508692425968,
+            "4661430162189022336": 0.04986150369616649,
+            "4661430265268250368": 0.084820094906366,
+            "4661430333987691392": 0.048261322292252995,
+            "4661430364012944640": 0.05528168384966348,
+            "4661430677585092480": -0.10713659598205816
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.04617782771236434,
+            "fractionalDifferenceMedian": 0.05703972690750059,
+            "fractionalDifferenceMax": 0.09298732661290376,
+            "withinFivePercent": 3
+          },
+          "proxyScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.006314168221431826,
+            "fractionalDifferenceMedian": 0.06001212869549566,
+            "fractionalDifferenceMax": 0.08930518820753486,
+            "withinFivePercent": 3
+          },
+          "crossProductScaleStress": {
+            "count": 100,
+            "fractionalDifferenceMin": -0.10713659598205816,
+            "fractionalDifferenceMedian": 0.05350392942690463,
+            "fractionalDifferenceMax": 0.12158762763540976,
+            "withinFivePercent": 41
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nominalFractionalDifference": 0.05376076389024087,
+          "filledComponentFractionOfIntegratedFlux": 0.7614717574677955,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.10908703562785238,
+            "fractionalDifferenceMedian": 0.046990495976787505,
+            "fractionalDifferenceMax": 0.07546309368924908,
+            "withinFivePercent": 5
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.04603100143565686,
+            "4661418544263820800": 0.040038299271345945,
+            "4661418990939543040": 0.06839077116966807,
+            "4661419025299290496": 0.06021799755795754,
+            "4661430127829301248": 0.05422346880247497,
+            "4661430162189022336": 0.04213985443933432,
+            "4661430265268250368": 0.07546309368924908,
+            "4661430333987691392": 0.04101699651485191,
+            "4661430364012944640": 0.04794999051791815,
+            "4661430677585092480": -0.10908703562785238
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.04826143039055186,
+            "fractionalDifferenceMedian": 0.04950926048899351,
+            "fractionalDifferenceMax": 0.08355987980081925,
+            "withinFivePercent": 5
+          },
+          "proxyScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.013585079060356331,
+            "fractionalDifferenceMedian": 0.052255900892459906,
+            "fractionalDifferenceMax": 0.08133461979794143,
+            "withinFivePercent": 5
+          },
+          "crossProductScaleStress": {
+            "count": 100,
+            "fractionalDifferenceMin": -0.10908703562785238,
+            "fractionalDifferenceMedian": 0.04626765432411262,
+            "fractionalDifferenceMax": 0.11191349194584777,
+            "withinFivePercent": 56
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190108_072715",
+      "template": "c4d_190109_050240",
+      "shortHeldStars": 9,
+      "proxyHeldStars": 10,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "nominalFractionalDifference": 0.0767927103062489,
+          "filledComponentFractionOfIntegratedFlux": 0.933775025261758,
+          "sameHeldStarBothScales": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.03035306529217885,
+            "fractionalDifferenceMedian": 0.055240671566841426,
+            "fractionalDifferenceMax": 0.10584410707933434,
+            "withinFivePercent": 2
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.07683257937470112,
+            "4661418544263820800": 0.05272041399311944,
+            "4661418990939543040": 0.02876453899063125,
+            "4661430127829301248": 0.08737791840550613,
+            "4661430162189022336": 0.0543128203535419,
+            "4661430265268250368": 0.10584410707933434,
+            "4661430333987691392": 0.055240671566841426,
+            "4661430364012944640": 0.07937524143438979,
+            "4661430677585092480": -0.03035306529217885
+          },
+          "shortScaleOnly": {
+            "count": 9,
+            "fractionalDifferenceMin": 0.022141947175136956,
+            "fractionalDifferenceMedian": 0.06775406829675346,
+            "fractionalDifferenceMax": 0.11416962123254137,
+            "withinFivePercent": 2
+          },
+          "proxyScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": 0.007974895823467332,
+            "fractionalDifferenceMedian": 0.07525495566444762,
+            "fractionalDifferenceMax": 0.10496924529777107,
+            "withinFivePercent": 1
+          },
+          "crossProductScaleStress": {
+            "count": 90,
+            "fractionalDifferenceMin": -0.043183137423329465,
+            "fractionalDifferenceMedian": 0.0640606570013349,
+            "fractionalDifferenceMax": 0.1433242013282976,
+            "withinFivePercent": 28
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "nominalFractionalDifference": 0.05085680699809236,
+          "filledComponentFractionOfIntegratedFlux": 0.7959604652718001,
+          "sameHeldStarBothScales": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.04818770800690342,
+            "fractionalDifferenceMedian": 0.03235882482892549,
+            "fractionalDifferenceMax": 0.073865155501736,
+            "withinFivePercent": 5
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.05149465939860476,
+            "4661418544263820800": 0.028647861762575833,
+            "4661418990939543040": 0.011908009916821394,
+            "4661430127829301248": 0.05978872505004129,
+            "4661430162189022336": 0.030324097593850352,
+            "4661430265268250368": 0.073865155501736,
+            "4661430333987691392": 0.03235882482892549,
+            "4661430364012944640": 0.053345886480177906,
+            "4661430677585092480": -0.04818770800690342
+          },
+          "shortScaleOnly": {
+            "count": 9,
+            "fractionalDifferenceMin": 0.005393930697991323,
+            "fractionalDifferenceMedian": 0.043337741571453536,
+            "fractionalDifferenceMax": 0.08194991129464646,
+            "withinFivePercent": 6
+          },
+          "proxyScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.016303444088112462,
+            "fractionalDifferenceMedian": 0.04935609110601502,
+            "fractionalDifferenceMax": 0.07835467479573,
+            "withinFivePercent": 5
+          },
+          "crossProductScaleStress": {
+            "count": 90,
+            "fractionalDifferenceMin": -0.05886078828613972,
+            "fractionalDifferenceMedian": 0.03989308945073933,
+            "fractionalDifferenceMax": 0.1102613952440481,
+            "withinFivePercent": 61
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nominalFractionalDifference": 0.04365239457160053,
+          "filledComponentFractionOfIntegratedFlux": 0.7591614752502843,
+          "sameHeldStarBothScales": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.05324912270715265,
+            "fractionalDifferenceMedian": 0.025953466784941703,
+            "fractionalDifferenceMax": 0.06508602457419754,
+            "withinFivePercent": 6
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.04444470640756104,
+            "4661418544263820800": 0.02193608705640182,
+            "4661418990939543040": 0.007071583802700454,
+            "4661430127829301248": 0.05215225737571494,
+            "4661430162189022336": 0.023633232860605036,
+            "4661430265268250368": 0.06508602457419754,
+            "4661430333987691392": 0.025953466784941703,
+            "4661430364012944640": 0.046116122926272984,
+            "4661430677585092480": -0.05324912270715265
+          },
+          "shortScaleOnly": {
+            "count": 9,
+            "fractionalDifferenceMin": 0.0005886387013342986,
+            "fractionalDifferenceMedian": 0.036530117578654764,
+            "fractionalDifferenceMax": 0.07310468535577486,
+            "withinFivePercent": 7
+          },
+          "proxyScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.023047422567496145,
+            "fractionalDifferenceMedian": 0.04216196721374532,
+            "fractionalDifferenceMax": 0.0709617438392689,
+            "withinFivePercent": 8
+          },
+          "crossProductScaleStress": {
+            "count": 90,
+            "fractionalDifferenceMin": -0.06335897410535285,
+            "fractionalDifferenceMedian": 0.03323669192088996,
+            "fractionalDifferenceMax": 0.10118471545543462,
+            "withinFivePercent": 68
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190108_072715",
+      "template": "c4d_200217_045222",
+      "shortHeldStars": 10,
+      "proxyHeldStars": 10,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "nominalFractionalDifference": 0.08942560020253665,
+          "filledComponentFractionOfIntegratedFlux": 0.9345429646365048,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": 0.03943498893807762,
+            "fractionalDifferenceMedian": 0.0830040177159751,
+            "fractionalDifferenceMax": 0.1348340515462576,
+            "withinFivePercent": 1
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.08388392058916017,
+            "4661418544263820800": 0.1348340515462576,
+            "4661418990939543040": 0.0840305458404269,
+            "4661419025299290496": 0.08212411484279003,
+            "4661430127829301248": 0.0679900336349002,
+            "4661430162189022336": 0.05814292312444014,
+            "4661430265268250368": 0.11617199934653555,
+            "4661430333987691392": 0.05855564385765111,
+            "4661430364012944640": 0.12495776949634063,
+            "4661430677585092480": 0.03943498893807762
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": 0.054530126940600665,
+            "fractionalDifferenceMedian": 0.07836332174783345,
+            "fractionalDifferenceMax": 0.1510403515250196,
+            "withinFivePercent": 0
+          },
+          "proxyScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": 0.019800417816032034,
+            "fractionalDifferenceMedian": 0.08786980468351602,
+            "fractionalDifferenceMax": 0.11793270119882449,
+            "withinFivePercent": 1
+          },
+          "crossProductScaleStress": {
+            "count": 100,
+            "fractionalDifferenceMin": -0.012864885997091569,
+            "fractionalDifferenceMedian": 0.07782964318504959,
+            "fractionalDifferenceMax": 0.1811597314492901,
+            "withinFivePercent": 12
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "nominalFractionalDifference": 0.06244628790325035,
+          "filledComponentFractionOfIntegratedFlux": 0.7981861893564468,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": 0.010899796386652394,
+            "fractionalDifferenceMedian": 0.058695848932108885,
+            "fractionalDifferenceMax": 0.09808623968314234,
+            "withinFivePercent": 4
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.05843478571683325,
+            "4661418544263820800": 0.09808623968314234,
+            "4661418990939543040": 0.05895691214738452,
+            "4661419025299290496": 0.06042097187191886,
+            "4661430127829301248": 0.04471795500361653,
+            "4661430162189022336": 0.034558412537483374,
+            "4661430265268250368": 0.08356610399098563,
+            "4661430333987691392": 0.03616443482511045,
+            "4661430364012944640": 0.09238305286051807,
+            "4661430677585092480": 0.010899796386652394
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": 0.033380410565037266,
+            "fractionalDifferenceMedian": 0.05323206042359929,
+            "fractionalDifferenceMax": 0.11376775274543349,
+            "withinFivePercent": 4
+          },
+          "proxyScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.005454646825450826,
+            "fractionalDifferenceMedian": 0.06092902121370991,
+            "fractionalDifferenceMax": 0.09024741872554642,
+            "withinFivePercent": 3
+          },
+          "crossProductScaleStress": {
+            "count": 100,
+            "fractionalDifferenceMin": -0.032662924149013395,
+            "fractionalDifferenceMedian": 0.053352848017357624,
+            "fractionalDifferenceMax": 0.14291181711111411,
+            "withinFivePercent": 46
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nominalFractionalDifference": 0.054630413922091,
+          "filledComponentFractionOfIntegratedFlux": 0.7616684482620083,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": 0.002720397341866798,
+            "fractionalDifferenceMedian": 0.05132825842652977,
+            "fractionalDifferenceMax": 0.08771026634500867,
+            "withinFivePercent": 4
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.05101872143404518,
+            "4661418544263820800": 0.08771026634500867,
+            "4661418990939543040": 0.051637795419014365,
+            "4661419025299290496": 0.053974545494536175,
+            "4661430127829301248": 0.03787691060770326,
+            "4661430162189022336": 0.027644221760588117,
+            "4661430265268250368": 0.07427517460505895,
+            "4661430333987691392": 0.029558373895788526,
+            "4661430364012944640": 0.08309339095651924,
+            "4661430677585092480": 0.002720397341866798
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": 0.027098367005697233,
+            "fractionalDifferenceMedian": 0.0459024288585006,
+            "fractionalDifferenceMax": 0.10324360255601461,
+            "withinFivePercent": 6
+          },
+          "proxyScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.0127710083558773,
+            "fractionalDifferenceMedian": 0.053124308987621105,
+            "fractionalDifferenceMax": 0.08222702604305154,
+            "withinFivePercent": 4
+          },
+          "crossProductScaleStress": {
+            "count": 100,
+            "fractionalDifferenceMin": -0.0385434823490064,
+            "fractionalDifferenceMedian": 0.046192797779931793,
+            "fractionalDifferenceMax": 0.13211228050495039,
+            "withinFivePercent": 55
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_051942",
+      "template": "c4d_190109_050035",
+      "shortHeldStars": 15,
+      "proxyHeldStars": 15,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "nominalFractionalDifference": 0.07985111188452398,
+          "filledComponentFractionOfIntegratedFlux": 0.9710713995596914,
+          "sameHeldStarBothScales": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.12114473464319209,
+            "fractionalDifferenceMedian": 0.06406476393276339,
+            "fractionalDifferenceMax": 0.10536906576505278,
+            "withinFivePercent": 2
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.06379687460388794,
+            "4661418544263820800": 0.06060279497332788,
+            "4661418990939543040": 0.09055105174478562,
+            "4661419025299290496": 0.07471085347478912,
+            "4661419094018785664": 0.07429226881913831,
+            "4661430127829301248": 0.07379799872023085,
+            "4661430162189022336": 0.0626815533466869,
+            "4661430265268250368": 0.10536906576505278,
+            "4661430333987691392": 0.05885307733928902,
+            "4661430364012944640": 0.06613973415756469,
+            "4661430540146101504": 0.06948450481181623,
+            "4661430677585092480": -0.12114473464319209,
+            "4661430707610350080": 0.043807421525132506,
+            "4661430776329828864": 0.06406476393276339,
+            "4661430845049310720": -0.009952715974360538
+          },
+          "shortScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": 0.022655075316153184,
+            "fractionalDifferenceMedian": 0.0688435879992737,
+            "fractionalDifferenceMax": 0.12084794055214787,
+            "withinFivePercent": 4
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.08590332969550052,
+            "fractionalDifferenceMedian": 0.07054655049619485,
+            "fractionalDifferenceMax": 0.10422964558761061,
+            "withinFivePercent": 2
+          },
+          "crossProductScaleStress": {
+            "count": 225,
+            "fractionalDifferenceMin": -0.13431991787729158,
+            "fractionalDifferenceMedian": 0.05913355468815196,
+            "fractionalDifferenceMax": 0.14615201163570646,
+            "withinFivePercent": 79
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "nominalFractionalDifference": 0.014635019417963413,
+          "filledComponentFractionOfIntegratedFlux": 0.9210220483796634,
+          "sameHeldStarBothScales": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.17251530715158692,
+            "fractionalDifferenceMedian": 0.0013812638180978887,
+            "fractionalDifferenceMax": 0.03774310490860233,
+            "withinFivePercent": 13
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.0013812638180978887,
+            "4661418544263820800": -0.0036045811614199286,
+            "4661418990939543040": 0.022757037449961937,
+            "4661419025299290496": 0.010682203124992462,
+            "4661419094018785664": 0.009259399355973086,
+            "4661430127829301248": 0.007517951333685824,
+            "4661430162189022336": -0.0016061444347065246,
+            "4661430265268250368": 0.03774310490860233,
+            "4661430333987691392": -0.004528581054435654,
+            "4661430364012944640": 0.0022834409474690176,
+            "4661430540146101504": 0.006577114010829943,
+            "4661430677585092480": -0.17251530715158692,
+            "4661430707610350080": -0.01817706513480788,
+            "4661430776329828864": 0.00015993479237930153,
+            "4661430845049310720": -0.06706368197089863
+          },
+          "shortScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.036336874033061406,
+            "fractionalDifferenceMedian": 0.004825347834025884,
+            "fractionalDifferenceMax": 0.05117052271595979,
+            "withinFivePercent": 14
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.14110891527842162,
+            "fractionalDifferenceMedian": 0.005892393956896447,
+            "fractionalDifferenceMax": 0.03754124579026885,
+            "withinFivePercent": 14
+          },
+          "crossProductScaleStress": {
+            "count": 225,
+            "fractionalDifferenceMin": -0.18425675072527714,
+            "fractionalDifferenceMedian": -0.0039736498060795045,
+            "fractionalDifferenceMax": 0.07490156835150152,
+            "withinFivePercent": 193
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nominalFractionalDifference": -0.014451623716654538,
+          "filledComponentFractionOfIntegratedFlux": 0.9011134207821491,
+          "sameHeldStarBothScales": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.19557748033646483,
+            "fractionalDifferenceMedian": -0.026618012113941436,
+            "fractionalDifferenceMax": 0.007658356209777839,
+            "withinFivePercent": 13
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": -0.026618012113941436,
+            "4661418544263820800": -0.03222775665618838,
+            "4661418990939543040": -0.007308809726972121,
+            "4661419025299290496": -0.01795227051029613,
+            "4661419094018785664": -0.019732061065367623,
+            "4661430127829301248": -0.021917000995016034,
+            "4661430162189022336": -0.030269136566763777,
+            "4661430265268250368": 0.007658356209777839,
+            "4661430333987691392": -0.03284705912842978,
+            "4661430364012944640": -0.0262436740802221,
+            "4661430540146101504": -0.021628405198218847,
+            "4661430677585092480": -0.19557748033646483,
+            "4661430707610350080": -0.04591553167703044,
+            "4661430776329828864": -0.028373477395116198,
+            "4661430845049310720": -0.09277217163736917
+          },
+          "shortScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.06289208797115453,
+            "fractionalDifferenceMedian": -0.023774115261267714,
+            "fractionalDifferenceMax": 0.020269408242404197,
+            "withinFivePercent": 14
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.16573083152879142,
+            "fractionalDifferenceMedian": -0.022943623463076324,
+            "fractionalDifferenceMax": 0.007797947583333409,
+            "withinFivePercent": 14
+          },
+          "crossProductScaleStress": {
+            "count": 225,
+            "fractionalDifferenceMin": -0.20673580582174533,
+            "fractionalDifferenceMedian": -0.03232694668972891,
+            "fractionalDifferenceMax": 0.043302835611533474,
+            "withinFivePercent": 154
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_051942",
+      "template": "c4d_190109_050240",
+      "shortHeldStars": 10,
+      "proxyHeldStars": 15,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "nominalFractionalDifference": 0.05723522357324606,
+          "filledComponentFractionOfIntegratedFlux": 0.9704525722807927,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.0472605903464286,
+            "fractionalDifferenceMedian": 0.05191858399941107,
+            "fractionalDifferenceMax": 0.09335204765237703,
+            "withinFivePercent": 5
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.06316670041079564,
+            "4661418544263820800": 0.038466905762993386,
+            "4661418990939543040": 0.01219034598693991,
+            "4661430127829301248": 0.07255269811162779,
+            "4661430162189022336": 0.040021909403645806,
+            "4661430265268250368": 0.09335204765237703,
+            "4661430333987691392": 0.040670467588026504,
+            "4661430364012944640": 0.06519147388244728,
+            "4661430540146101504": 0.063857083705944,
+            "4661430677585092480": -0.0472605903464286
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": 0.04031027518712604,
+            "fractionalDifferenceMedian": 0.05977355110538962,
+            "fractionalDifferenceMax": 0.12550099379303026,
+            "withinFivePercent": 4
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.10504773578426174,
+            "fractionalDifferenceMedian": 0.04812553249511797,
+            "fractionalDifferenceMax": 0.0811031848563446,
+            "withinFivePercent": 9
+          },
+          "crossProductScaleStress": {
+            "count": 150,
+            "fractionalDifferenceMin": -0.11937474697548822,
+            "fractionalDifferenceMedian": 0.051231664174117175,
+            "fractionalDifferenceMax": 0.15091011140939936,
+            "withinFivePercent": 63
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "nominalFractionalDifference": -0.00550126682113905,
+          "filledComponentFractionOfIntegratedFlux": 0.9194229285544206,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.10665461215694727,
+            "fractionalDifferenceMedian": -0.009938021356244164,
+            "fractionalDifferenceMax": 0.02705295450624301,
+            "withinFivePercent": 9
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.0008382748924791183,
+            "4661418544263820800": -0.023313429346681014,
+            "4661418990939543040": -0.04705864413120675,
+            "4661430127829301248": 0.006426974092095028,
+            "4661430162189022336": -0.021781725231610927,
+            "4661430265268250368": 0.02705295450624301,
+            "4661430333987691392": -0.020714317604967447,
+            "4661430364012944640": 0.0014570297750184924,
+            "4661430540146101504": 0.0015806958207513766,
+            "4661430677585092480": -0.10665461215694727
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.02058472688313051,
+            "fractionalDifferenceMedian": -0.003239117414128745,
+            "fractionalDifferenceMax": 0.05533697003609306,
+            "withinFivePercent": 9
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.1581543320038249,
+            "fractionalDifferenceMedian": -0.014070387519018901,
+            "fractionalDifferenceMax": 0.016950366202757472,
+            "withinFivePercent": 14
+          },
+          "crossProductScaleStress": {
+            "count": 150,
+            "fractionalDifferenceMin": -0.17092251871733888,
+            "fractionalDifferenceMedian": -0.011408939665784545,
+            "fractionalDifferenceMax": 0.07916207667254338,
+            "withinFivePercent": 126
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nominalFractionalDifference": -0.033565025590158615,
+          "filledComponentFractionOfIntegratedFlux": 0.8991577186619512,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.13296700994611443,
+            "fractionalDifferenceMedian": -0.037658768237513296,
+            "fractionalDifferenceMax": -0.0024772359858528104,
+            "withinFivePercent": 7
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": -0.0271110651394999,
+            "4661418544263820800": -0.050935351997603684,
+            "4661418990939543040": -0.07363535182812653,
+            "4661430127829301248": -0.02293058148168281,
+            "4661430162189022336": -0.049420252375401486,
+            "4661430265268250368": -0.0024772359858528104,
+            "4661430333987691392": -0.04820647133552669,
+            "4661430364012944640": -0.027006012814852154,
+            "4661430540146101504": -0.026353702093045217,
+            "4661430677585092480": -0.13296700994611443
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.047899769164819195,
+            "fractionalDifferenceMedian": -0.031415165309838955,
+            "fractionalDifferenceMax": 0.024253307955237835,
+            "withinFivePercent": 10
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.18191037407727395,
+            "fractionalDifferenceMedian": -0.04189233427953132,
+            "fractionalDifferenceMax": -0.011746955176381468,
+            "withinFivePercent": 9
+          },
+          "crossProductScaleStress": {
+            "count": 150,
+            "fractionalDifferenceMin": -0.1940447704093743,
+            "fractionalDifferenceMedian": -0.03935404049029084,
+            "fractionalDifferenceMax": 0.04737667516176702,
+            "withinFivePercent": 94
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_055148",
+      "template": "c4d_190109_050035",
+      "shortHeldStars": 10,
+      "proxyHeldStars": 10,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "nominalFractionalDifference": 0.07957625696046056,
+          "filledComponentFractionOfIntegratedFlux": 0.9841526036554511,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.11880635349546842,
+            "fractionalDifferenceMedian": 0.06800031048906052,
+            "fractionalDifferenceMax": 0.10899973876630553,
+            "withinFivePercent": 0
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.06664646566246057,
+            "4661418544263820800": 0.06384875810955437,
+            "4661418990939543040": 0.09453845129574168,
+            "4661430127829301248": 0.07844608598903546,
+            "4661430162189022336": 0.06592335249329806,
+            "4661430265268250368": 0.10899973876630553,
+            "4661430333987691392": 0.06198987339725148,
+            "4661430364012944640": 0.06935415531566047,
+            "4661430540146101504": 0.07256180841947257,
+            "4661430677585092480": -0.11880635349546842
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": 0.03207597889236702,
+            "fractionalDifferenceMedian": 0.06691457497322328,
+            "fractionalDifferenceMax": 0.11779931525127552,
+            "withinFivePercent": 3
+          },
+          "proxyScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.0782502858252142,
+            "fractionalDifferenceMedian": 0.07832332903165262,
+            "fractionalDifferenceMax": 0.12119765858343778,
+            "withinFivePercent": 0
+          },
+          "crossProductScaleStress": {
+            "count": 100,
+            "fractionalDifferenceMin": -0.11880635349546842,
+            "fractionalDifferenceMedian": 0.06575154051950738,
+            "fractionalDifferenceMax": 0.1608943480792029,
+            "withinFivePercent": 29
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "nominalFractionalDifference": 0.01171779620901181,
+          "filledComponentFractionOfIntegratedFlux": 0.9433965011634734,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.17262120952509763,
+            "fractionalDifferenceMedian": 0.0019361832068243157,
+            "fractionalDifferenceMax": 0.03844910205894525,
+            "withinFivePercent": 9
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.0012026783721648115,
+            "4661418544263820800": -0.003391513936256696,
+            "4661418990939543040": 0.02428697571605487,
+            "4661430127829301248": 0.01167114400901359,
+            "4661430162189022336": -0.0014057131730838002,
+            "4661430265268250368": 0.03844910205894525,
+            "4661430333987691392": -0.004312656467077125,
+            "4661430364012944640": 0.0026696880414838198,
+            "4661430540146101504": 0.007031777123201577,
+            "4661430677585092480": -0.17262120952509763
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.030953322823604634,
+            "fractionalDifferenceMedian": 0.00034337565391512337,
+            "fractionalDifferenceMax": 0.0460548724631733,
+            "withinFivePercent": 10
+          },
+          "proxyScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.13618831141508203,
+            "fractionalDifferenceMedian": 0.01054362303248113,
+            "fractionalDifferenceMax": 0.05072301928022571,
+            "withinFivePercent": 8
+          },
+          "crossProductScaleStress": {
+            "count": 100,
+            "fractionalDifferenceMin": -0.17262120952509763,
+            "fractionalDifferenceMedian": -0.0015666726407928544,
+            "fractionalDifferenceMax": 0.08638390868062729,
+            "withinFivePercent": 75
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nominalFractionalDifference": -0.01761320947865508,
+          "filledComponentFractionOfIntegratedFlux": 0.9225605099279176,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.19582665529051435,
+            "fractionalDifferenceMedian": -0.026581710754960686,
+            "fractionalDifferenceMax": 0.007924784265205709,
+            "withinFivePercent": 9
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": -0.02702824835804163,
+            "4661418544263820800": -0.032468347224884675,
+            "4661418990939543040": -0.006129490243834801,
+            "4661430127829301248": -0.017155899152247356,
+            "4661430162189022336": -0.030519462434894784,
+            "4661430265268250368": 0.007924784265205709,
+            "4661430333987691392": -0.03295527827032185,
+            "4661430364012944640": -0.026135173151879743,
+            "4661430540146101504": -0.021226379498519465,
+            "4661430677585092480": -0.19582665529051435
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.058132119730480714,
+            "fractionalDifferenceMedian": -0.0284139369047674,
+            "fractionalDifferenceMax": 0.01499200319432381,
+            "withinFivePercent": 7
+          },
+          "proxyScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.16123132800122408,
+            "fractionalDifferenceMedian": -0.018753341858188666,
+            "fractionalDifferenceMax": 0.02026120179500257,
+            "withinFivePercent": 9
+          },
+          "crossProductScaleStress": {
+            "count": 100,
+            "fractionalDifferenceMin": -0.19582665529051435,
+            "fractionalDifferenceMedian": -0.030262075428470203,
+            "fractionalDifferenceMax": 0.05412345827837939,
+            "withinFivePercent": 68
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_055148",
+      "template": "c4d_190109_050240",
+      "shortHeldStars": 10,
+      "proxyHeldStars": 10,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "nominalFractionalDifference": 0.054449299479095936,
+          "filledComponentFractionOfIntegratedFlux": 0.9837749687569912,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.043505178810995915,
+            "fractionalDifferenceMedian": 0.05496294899087595,
+            "fractionalDifferenceMax": 0.0969989008594685,
+            "withinFivePercent": 5
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.06621559757942386,
+            "4661418544263820800": 0.04154979630996514,
+            "4661418990939543040": 0.015074416310112193,
+            "4661430127829301248": 0.07739210929372953,
+            "4661430162189022336": 0.0430922251360808,
+            "4661430265268250368": 0.0969989008594685,
+            "4661430333987691392": 0.04371030040232804,
+            "4661430364012944640": 0.06860046771854011,
+            "4661430540146101504": 0.06705072018224056,
+            "4661430677585092480": -0.043505178810995915
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": 0.027439375798143262,
+            "fractionalDifferenceMedian": 0.05898169517630958,
+            "fractionalDifferenceMax": 0.12027059296216147,
+            "withinFivePercent": 4
+          },
+          "proxyScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.09970385682328231,
+            "fractionalDifferenceMedian": 0.05322553323904444,
+            "fractionalDifferenceMax": 0.09510196991504238,
+            "withinFivePercent": 4
+          },
+          "crossProductScaleStress": {
+            "count": 100,
+            "fractionalDifferenceMin": -0.12276511745427887,
+            "fractionalDifferenceMedian": 0.0580179994988389,
+            "fractionalDifferenceMax": 0.1634609021000888,
+            "withinFivePercent": 36
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "nominalFractionalDifference": -0.011339513062545437,
+          "filledComponentFractionOfIntegratedFlux": 0.942076407566359,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.10541588433013738,
+            "fractionalDifferenceMedian": -0.01044416662912978,
+            "fractionalDifferenceMax": 0.027163600681751943,
+            "withinFivePercent": 9
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.0003254178954084086,
+            "4661418544263820800": -0.02390249559423785,
+            "4661418990939543040": -0.04756494314506443,
+            "4661430127829301248": 0.010228874236996921,
+            "4661430162189022336": -0.022395454993119568,
+            "4661430265268250368": 0.027163600681751943,
+            "4661430333987691392": -0.02121375115366797,
+            "4661430364012944640": 0.0015011287040387344,
+            "4661430540146101504": 0.0015904896523861733,
+            "4661430677585092480": -0.10541588433013738
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.03559082241371836,
+            "fractionalDifferenceMedian": -0.007270026178635258,
+            "fractionalDifferenceMax": 0.0477592303847687,
+            "withinFivePercent": 10
+          },
+          "proxyScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.15587480238195028,
+            "fractionalDifferenceMedian": -0.012486926529826137,
+            "fractionalDifferenceMax": 0.02677677092414399,
+            "withinFivePercent": 9
+          },
+          "crossProductScaleStress": {
+            "count": 100,
+            "fractionalDifferenceMin": -0.17658073891833204,
+            "fractionalDifferenceMedian": -0.008101697811036923,
+            "fractionalDifferenceMax": 0.0881539754996783,
+            "withinFivePercent": 80
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nominalFractionalDifference": -0.039516560540526435,
+          "filledComponentFractionOfIntegratedFlux": 0.9207945405551862,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.13201913322561876,
+            "fractionalDifferenceMedian": -0.03844158550119975,
+            "fractionalDifferenceMax": -0.002800862649406155,
+            "withinFivePercent": 6
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": -0.027870346668755097,
+            "4661418544263820800": -0.05195369185346599,
+            "4661418990939543040": -0.0743660528113832,
+            "4661430127829301248": -0.018534606596308234,
+            "4661430162189022336": -0.05045943286675847,
+            "4661430265268250368": -0.002800862649406155,
+            "4661430333987691392": -0.0490128243336444,
+            "4661430364012944640": -0.027253902119439455,
+            "4661430540146101504": -0.026402313792416754,
+            "4661430677585092480": -0.13201913322561876
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.06254446946552505,
+            "fractionalDifferenceMedian": -0.03565236615921863,
+            "fractionalDifferenceMax": 0.016600841698655833,
+            "withinFivePercent": 7
+          },
+          "proxyScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.17993256142552427,
+            "fractionalDifferenceMedian": -0.04063127246448506,
+            "fractionalDifferenceMax": -0.0024865992680218607,
+            "withinFivePercent": 6
+          },
+          "crossProductScaleStress": {
+            "count": 100,
+            "fractionalDifferenceMin": -0.1995939501720887,
+            "fractionalDifferenceMedian": -0.036424686143314566,
+            "fractionalDifferenceMax": 0.0557943230759943,
+            "withinFivePercent": 61
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_063328",
+      "template": "c4d_190109_050035",
+      "shortHeldStars": 14,
+      "proxyHeldStars": 14,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "nominalFractionalDifference": 0.07604681510902189,
+          "filledComponentFractionOfIntegratedFlux": 0.9910041428640934,
+          "sameHeldStarBothScales": {
+            "count": 14,
+            "fractionalDifferenceMin": -0.12208003950409008,
+            "fractionalDifferenceMedian": 0.06487339180071461,
+            "fractionalDifferenceMax": 0.10565216934803479,
+            "withinFivePercent": 2
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.06299213422363148,
+            "4661418544263820800": 0.06049582176604251,
+            "4661418990939543040": 0.09125292243616179,
+            "4661419025299290496": 0.07431241918347098,
+            "4661419094018785664": 0.07435423213468728,
+            "4661430127829301248": 0.07482313960242037,
+            "4661430162189022336": 0.06258996275269313,
+            "4661430265268250368": 0.10565216934803479,
+            "4661430364012944640": 0.06590671361923839,
+            "4661430540146101504": 0.06874127731145241,
+            "4661430677585092480": -0.12208003950409008,
+            "4661430707610350080": 0.04288004866290751,
+            "4661430776329828864": 0.06384006998219083,
+            "4661430845049310720": -0.011150190253253811
+          },
+          "shortScaleOnly": {
+            "count": 14,
+            "fractionalDifferenceMin": 0.012960773985693397,
+            "fractionalDifferenceMedian": 0.05856046501530954,
+            "fractionalDifferenceMax": 0.11759937889370176,
+            "withinFivePercent": 6
+          },
+          "proxyScaleOnly": {
+            "count": 14,
+            "fractionalDifferenceMin": -0.09899781559124843,
+            "fractionalDifferenceMedian": 0.07983591093857412,
+            "fractionalDifferenceMax": 0.11362695081192986,
+            "withinFivePercent": 1
+          },
+          "crossProductScaleStress": {
+            "count": 196,
+            "fractionalDifferenceMin": -0.15182141030823126,
+            "fractionalDifferenceMedian": 0.060840333051036644,
+            "fractionalDifferenceMax": 0.15663070702049486,
+            "withinFivePercent": 68
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "nominalFractionalDifference": 0.0060669489763287565,
+          "filledComponentFractionOfIntegratedFlux": 0.9612121308620409,
+          "sameHeldStarBothScales": {
+            "count": 14,
+            "fractionalDifferenceMin": -0.17852609962108057,
+            "fractionalDifferenceMedian": -0.0037762124768466188,
+            "fractionalDifferenceMax": 0.03333930559773246,
+            "withinFivePercent": 12
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": -0.004787073991412982,
+            "4661418544263820800": -0.008741433536950005,
+            "4661418990939543040": 0.019143739057163156,
+            "4661419025299290496": 0.005241990046213063,
+            "4661419094018785664": 0.004745788304020504,
+            "4661430127829301248": 0.005734244197280525,
+            "4661430162189022336": -0.006649029672729845,
+            "4661430265268250368": 0.03333930559773246,
+            "4661430364012944640": -0.0027653509622802552,
+            "4661430540146101504": 0.0004981389891045573,
+            "4661430677585092480": -0.17852609962108057,
+            "4661430707610350080": -0.025455728873630235,
+            "4661430776329828864": -0.005003610067678355,
+            "4661430845049310720": -0.07372829103163614
+          },
+          "shortScaleOnly": {
+            "count": 14,
+            "fractionalDifferenceMin": -0.05114315845603845,
+            "fractionalDifferenceMedian": -0.009790694801089017,
+            "fractionalDifferenceMax": 0.04374924122168511,
+            "withinFivePercent": 13
+          },
+          "proxyScaleOnly": {
+            "count": 14,
+            "fractionalDifferenceMin": -0.1575937905663709,
+            "fractionalDifferenceMedian": 0.00960962391118314,
+            "fractionalDifferenceMax": 0.04120308983736609,
+            "withinFivePercent": 13
+          },
+          "crossProductScaleStress": {
+            "count": 196,
+            "fractionalDifferenceMin": -0.20549731208889843,
+            "fractionalDifferenceMedian": -0.0074346228319266405,
+            "fractionalDifferenceMax": 0.08020140814803223,
+            "withinFivePercent": 150
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nominalFractionalDifference": -0.024956291422542076,
+          "filledComponentFractionOfIntegratedFlux": 0.9425388741932395,
+          "sameHeldStarBothScales": {
+            "count": 14,
+            "fractionalDifferenceMin": -0.2034630915022947,
+            "fractionalDifferenceMedian": -0.033888466455507416,
+            "fractionalDifferenceMax": 0.0012274677644035226,
+            "withinFivePercent": 11
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": -0.03465454097465048,
+            "4661418544263820800": -0.039471286516462256,
+            "4661418990939543040": -0.012975486246140866,
+            "4661419025299290496": -0.025271883974074427,
+            "4661419094018785664": -0.02607795512888733,
+            "4661430127829301248": -0.02478585021314006,
+            "4661430162189022336": -0.03736172915013081,
+            "4661430265268250368": 0.0012274677644035226,
+            "4661430364012944640": -0.03312239193636435,
+            "4661430540146101504": -0.029586998761663375,
+            "4661430677585092480": -0.2034630915022947,
+            "4661430707610350080": -0.055818488646630415,
+            "4661430776329828864": -0.03547752533135551,
+            "4661430845049310720": -0.10123945461425876
+          },
+          "shortScaleOnly": {
+            "count": 14,
+            "fractionalDifferenceMin": -0.07932512227017674,
+            "fractionalDifferenceMedian": -0.04002638289537669,
+            "fractionalDifferenceMax": 0.010854551538396429,
+            "withinFivePercent": 11
+          },
+          "proxyScaleOnly": {
+            "count": 14,
+            "fractionalDifferenceMin": -0.18357036237936264,
+            "fractionalDifferenceMedian": -0.021522858975248638,
+            "fractionalDifferenceMax": 0.009096385812411789,
+            "withinFivePercent": 12
+          },
+          "crossProductScaleStress": {
+            "count": 196,
+            "fractionalDifferenceMin": -0.2290948085927048,
+            "fractionalDifferenceMedian": -0.037617242957002694,
+            "fractionalDifferenceMax": 0.04615789586256147,
+            "withinFivePercent": 121
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_063328",
+      "template": "c4d_190109_050240",
+      "shortHeldStars": 9,
+      "proxyHeldStars": 14,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "nominalFractionalDifference": 0.06701127597865142,
+          "filledComponentFractionOfIntegratedFlux": 0.9909279652069378,
+          "sameHeldStarBothScales": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.04796352371278023,
+            "fractionalDifferenceMedian": 0.06092838667823175,
+            "fractionalDifferenceMax": 0.09192695472791956,
+            "withinFivePercent": 4
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.06092838667823175,
+            "4661418544263820800": 0.03651956151444913,
+            "4661418990939543040": 0.00993988140810842,
+            "4661430127829301248": 0.07211649258757502,
+            "4661430162189022336": 0.03807723262316398,
+            "4661430265268250368": 0.09192695472791956,
+            "4661430364012944640": 0.06351462084393411,
+            "4661430540146101504": 0.061577412000818565,
+            "4661430677585092480": -0.04796352371278023
+          },
+          "shortScaleOnly": {
+            "count": 9,
+            "fractionalDifferenceMin": 0.02575372510724394,
+            "fractionalDifferenceMedian": 0.05089009643842646,
+            "fractionalDifferenceMax": 0.13699593175650926,
+            "withinFivePercent": 4
+          },
+          "proxyScaleOnly": {
+            "count": 14,
+            "fractionalDifferenceMin": -0.10656350918325974,
+            "fractionalDifferenceMedian": 0.07076855486199274,
+            "fractionalDifferenceMax": 0.10427585218925817,
+            "withinFivePercent": 5
+          },
+          "crossProductScaleStress": {
+            "count": 126,
+            "fractionalDifferenceMin": -0.14110953723383945,
+            "fractionalDifferenceMedian": 0.05189463435778097,
+            "fractionalDifferenceMax": 0.1767046700837862,
+            "withinFivePercent": 50
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "nominalFractionalDifference": -0.002564592438323632,
+          "filledComponentFractionOfIntegratedFlux": 0.9608764709322728,
+          "sameHeldStarBothScales": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.11170356835288342,
+            "fractionalDifferenceMedian": -0.007093539624927314,
+            "fractionalDifferenceMax": 0.02044463712349165,
+            "withinFivePercent": 7
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": -0.007093539624927314,
+            "4661418544263820800": -0.03090956787142518,
+            "4661418990939543040": -0.0550097382620256,
+            "4661430127829301248": 0.002840101948171414,
+            "4661430162189022336": -0.029304285283081155,
+            "4661430265268250368": 0.02044463712349165,
+            "4661430364012944640": -0.005370731876515045,
+            "4661430540146101504": -0.006433670498583455,
+            "4661430677585092480": -0.11170356835288342
+          },
+          "shortScaleOnly": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.039962274907160866,
+            "fractionalDifferenceMedian": -0.017177547903071355,
+            "fractionalDifferenceMax": 0.06087261794357146,
+            "withinFivePercent": 8
+          },
+          "proxyScaleOnly": {
+            "count": 14,
+            "fractionalDifferenceMin": -0.16482120628863994,
+            "fractionalDifferenceMedian": 0.0009476881520490421,
+            "fractionalDifferenceMax": 0.032270098250534174,
+            "withinFivePercent": 12
+          },
+          "crossProductScaleStress": {
+            "count": 126,
+            "fractionalDifferenceMin": -0.19613526541982496,
+            "fractionalDifferenceMedian": -0.015794841236001778,
+            "fractionalDifferenceMax": 0.09792280608225346,
+            "withinFivePercent": 91
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nominalFractionalDifference": -0.03317549276588694,
+          "filledComponentFractionOfIntegratedFlux": 0.9420503837186112,
+          "sameHeldStarBothScales": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.13997381102102735,
+            "fractionalDifferenceMedian": -0.0368626955654795,
+            "fractionalDifferenceMax": -0.011043520008072849,
+            "withinFivePercent": 5
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": -0.0368626955654795,
+            "4661418544263820800": -0.06055433328408277,
+            "4661418990939543040": -0.08346167092677292,
+            "4661430127829301248": -0.027552668996189023,
+            "4661430162189022336": -0.05890772796554633,
+            "4661430265268250368": -0.011043520008072849,
+            "4661430364012944640": -0.03561465954199061,
+            "4661430540146101504": -0.03619079430368455,
+            "4661430677585092480": -0.13997381102102735
+          },
+          "shortScaleOnly": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.06871522334643698,
+            "fractionalDifferenceMedian": -0.047062462917993875,
+            "fractionalDifferenceMax": 0.027110097594769567,
+            "withinFivePercent": 5
+          },
+          "proxyScaleOnly": {
+            "count": 14,
+            "fractionalDifferenceMin": -0.19045251495903337,
+            "fractionalDifferenceMedian": -0.029771002685314907,
+            "fractionalDifferenceMax": 0.0005901349675812018,
+            "withinFivePercent": 9
+          },
+          "crossProductScaleStress": {
+            "count": 126,
+            "fractionalDifferenceMin": -0.22021086230670883,
+            "fractionalDifferenceMedian": -0.04544730049224871,
+            "fractionalDifferenceMax": 0.06298115478992306,
+            "withinFivePercent": 65
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_064720",
+      "template": "c4d_190109_050035",
+      "shortHeldStars": 6,
+      "proxyHeldStars": 6,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "nominalFractionalDifference": 0.0822500029212394,
+          "filledComponentFractionOfIntegratedFlux": 0.9880735035942356,
+          "sameHeldStarBothScales": {
+            "count": 6,
+            "fractionalDifferenceMin": -0.012052867140813439,
+            "fractionalDifferenceMedian": 0.06767207123546104,
+            "fractionalDifferenceMax": 0.0901587927186549,
+            "withinFivePercent": 1
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.062099579431688756,
+            "4661418544263820800": 0.059492689876565086,
+            "4661418990939543040": 0.0901587927186549,
+            "4661419025299290496": 0.073414131872926,
+            "4661419094018785664": 0.07324456303923332,
+            "4661430845049310720": -0.012052867140813439
+          },
+          "shortScaleOnly": {
+            "count": 6,
+            "fractionalDifferenceMin": 0.03609016083169525,
+            "fractionalDifferenceMedian": 0.07273002983149457,
+            "fractionalDifferenceMax": 0.12464458008991675,
+            "withinFivePercent": 2
+          },
+          "proxyScaleOnly": {
+            "count": 6,
+            "fractionalDifferenceMin": 0.03196210893905871,
+            "fractionalDifferenceMedian": 0.058079732478922175,
+            "fractionalDifferenceMax": 0.10225087183119075,
+            "withinFivePercent": 3
+          },
+          "crossProductScaleStress": {
+            "count": 36,
+            "fractionalDifferenceMin": -0.012052867140813439,
+            "fractionalDifferenceMedian": 0.0571429459481585,
+            "fractionalDifferenceMax": 0.14542893560476955,
+            "withinFivePercent": 14
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "nominalFractionalDifference": 0.0033883234395493123,
+          "filledComponentFractionOfIntegratedFlux": 0.9561428787905881,
+          "sameHeldStarBothScales": {
+            "count": 6,
+            "fractionalDifferenceMin": -0.08272411740577068,
+            "fractionalDifferenceMedian": -0.009617968776403585,
+            "fractionalDifferenceMax": 0.009489568716358754,
+            "withinFivePercent": 5
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": -0.014090791632305644,
+            "4661418544263820800": -0.018085513698825606,
+            "4661418990939543040": 0.009489568716358754,
+            "4661419025299290496": -0.004034596355428688,
+            "4661419094018785664": -0.005145145920501526,
+            "4661430845049310720": -0.08272411740577068
+          },
+          "shortScaleOnly": {
+            "count": 6,
+            "fractionalDifferenceMin": -0.03802492551031145,
+            "fractionalDifferenceMedian": -0.005152715647993078,
+            "fractionalDifferenceMax": 0.041423487749788546,
+            "withinFivePercent": 6
+          },
+          "proxyScaleOnly": {
+            "count": 6,
+            "fractionalDifferenceMin": -0.043235178982153344,
+            "fractionalDifferenceMedian": -0.01902070134283468,
+            "fractionalDifferenceMax": 0.021931763743287203,
+            "withinFivePercent": 6
+          },
+          "crossProductScaleStress": {
+            "count": 36,
+            "fractionalDifferenceMin": -0.08272411740577068,
+            "fractionalDifferenceMedian": -0.01916617487942429,
+            "fractionalDifferenceMax": 0.0606698491284019,
+            "withinFivePercent": 25
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nominalFractionalDifference": -0.02991176662957895,
+          "filledComponentFractionOfIntegratedFlux": 0.9396302023659386,
+          "sameHeldStarBothScales": {
+            "count": 6,
+            "fractionalDifferenceMin": -0.11250699441161505,
+            "fractionalDifferenceMedian": -0.042231735675580084,
+            "fractionalDifferenceMax": -0.02462860447971793,
+            "withinFivePercent": 4
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": -0.046209324706852906,
+            "4661418544263820800": -0.050860335138107615,
+            "4661418990939543040": -0.02462860447971793,
+            "4661419025299290496": -0.03670380462724698,
+            "4661419094018785664": -0.03825414664430726,
+            "4661430845049310720": -0.11250699441161505
+          },
+          "shortScaleOnly": {
+            "count": 6,
+            "fractionalDifferenceMin": -0.06925913309155252,
+            "fractionalDifferenceMedian": -0.03802673957822267,
+            "fractionalDifferenceMax": 0.00622602952276563,
+            "withinFivePercent": 3
+          },
+          "proxyScaleOnly": {
+            "count": 6,
+            "fractionalDifferenceMin": -0.07498794505546424,
+            "fractionalDifferenceMedian": -0.05157708877343037,
+            "fractionalDifferenceMax": -0.011983739339806898,
+            "withinFivePercent": 3
+          },
+          "crossProductScaleStress": {
+            "count": 36,
+            "fractionalDifferenceMin": -0.11250699441161505,
+            "fractionalDifferenceMedian": -0.051459306294122154,
+            "fractionalDifferenceMax": 0.024821912965539816,
+            "withinFivePercent": 17
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_071505",
+      "template": "c4d_190109_050035",
+      "shortHeldStars": 15,
+      "proxyHeldStars": 15,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "nominalFractionalDifference": 0.08189686605893898,
+          "filledComponentFractionOfIntegratedFlux": 0.980784031205451,
+          "sameHeldStarBothScales": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.12252282010315052,
+            "fractionalDifferenceMedian": 0.06294091240880584,
+            "fractionalDifferenceMax": 0.10432660534888583,
+            "withinFivePercent": 2
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.062313089305029656,
+            "4661418544263820800": 0.059278032868592234,
+            "4661418990939543040": 0.08988802649049776,
+            "4661419025299290496": 0.07380882836318658,
+            "4661419094018785664": 0.0733567979825418,
+            "4661430127829301248": 0.07395584538898903,
+            "4661430162189022336": 0.06166279312558087,
+            "4661430265268250368": 0.10432660534888583,
+            "4661430333987691392": 0.05776957139628558,
+            "4661430364012944640": 0.06494287933112108,
+            "4661430540146101504": 0.06799153674585035,
+            "4661430677585092480": -0.12252282010315052,
+            "4661430707610350080": 0.04264106487257213,
+            "4661430776329828864": 0.06294091240880584,
+            "4661430845049310720": -0.011524912296316248
+          },
+          "shortScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": 0.02304273763957232,
+            "fractionalDifferenceMedian": 0.06266049149818476,
+            "fractionalDifferenceMax": 0.11889855051832265,
+            "withinFivePercent": 5
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.09227988133966925,
+            "fractionalDifferenceMedian": 0.07691741008713615,
+            "fractionalDifferenceMax": 0.11281390577409933,
+            "withinFivePercent": 2
+          },
+          "crossProductScaleStress": {
+            "count": 225,
+            "fractionalDifferenceMin": -0.14165896552824242,
+            "fractionalDifferenceMedian": 0.058239055806403206,
+            "fractionalDifferenceMax": 0.15087297618573703,
+            "withinFivePercent": 81
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "nominalFractionalDifference": 0.011659974119065053,
+          "filledComponentFractionOfIntegratedFlux": 0.9328310590787834,
+          "sameHeldStarBothScales": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.17810609995143223,
+            "fractionalDifferenceMedian": -0.004885568008197172,
+            "fractionalDifferenceMax": 0.03166086888389419,
+            "withinFivePercent": 13
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": -0.004885568008197172,
+            "4661418544263820800": -0.01020621253486087,
+            "4661418990939543040": 0.017484551061757392,
+            "4661419025299290496": 0.005880261947313281,
+            "4661419094018785664": 0.0039022747836219285,
+            "4661430127829301248": 0.005181269297605207,
+            "4661430162189022336": -0.007192291934993045,
+            "4661430265268250368": 0.03166086888389419,
+            "4661430333987691392": -0.010025565090224675,
+            "4661430364012944640": -0.0036141774248307224,
+            "4661430540146101504": 0.00020409870585003098,
+            "4661430677585092480": -0.17810609995143223,
+            "4661430707610350080": -0.023701591373240016,
+            "4661430776329828864": -0.00557019494222355,
+            "4661430845049310720": -0.07309705089473995
+          },
+          "shortScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.040682620761101296,
+            "fractionalDifferenceMedian": -0.005448116470980424,
+            "fractionalDifferenceMax": 0.04456784705094874,
+            "withinFivePercent": 15
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.15120919510895592,
+            "fractionalDifferenceMedian": 0.007003785107342342,
+            "fractionalDifferenceMax": 0.04056987540384549,
+            "withinFivePercent": 14
+          },
+          "crossProductScaleStress": {
+            "count": 225,
+            "fractionalDifferenceMin": -0.19512505060883312,
+            "fractionalDifferenceMedian": -0.009806674126370596,
+            "fractionalDifferenceMax": 0.07441814667340307,
+            "withinFivePercent": 192
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nominalFractionalDifference": -0.019786508636232325,
+          "filledComponentFractionOfIntegratedFlux": 0.913499061136378,
+          "sameHeldStarBothScales": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.2031138007328025,
+            "fractionalDifferenceMedian": -0.03512759159859913,
+            "fractionalDifferenceMax": -0.0007872734604118525,
+            "withinFivePercent": 12
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": -0.03512759159859913,
+            "4661418544263820800": -0.04125259572734252,
+            "4661418990939543040": -0.014786634666584808,
+            "4661419025299290496": -0.024690002732228544,
+            "4661419094018785664": -0.02721402836826836,
+            "4661430127829301248": -0.025694002558648177,
+            "4661430162189022336": -0.03802612701810748,
+            "4661430265268250368": -0.0007872734604118525,
+            "4661430333987691392": -0.04045602728460029,
+            "4661430364012944640": -0.034359642202491214,
+            "4661430540146101504": -0.030282120079995645,
+            "4661430677585092480": -0.2031138007328025,
+            "4661430707610350080": -0.05352322793087394,
+            "4661430776329828864": -0.03628767757527096,
+            "4661430845049310720": -0.10089342593150907
+          },
+          "shortScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.06945105404568108,
+            "fractionalDifferenceMedian": -0.036019283184829054,
+            "fractionalDifferenceMax": 0.011437670319656368,
+            "withinFivePercent": 11
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.17759304550503763,
+            "fractionalDifferenceMedian": -0.024297964465652244,
+            "fractionalDifferenceMax": 0.008224756016214307,
+            "withinFivePercent": 12
+          },
+          "crossProductScaleStress": {
+            "count": 225,
+            "fractionalDifferenceMin": -0.21926199609225594,
+            "fractionalDifferenceMedian": -0.04022157446365926,
+            "fractionalDifferenceMax": 0.0403412188959571,
+            "withinFivePercent": 135
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_071505",
+      "template": "c4d_190109_050240",
+      "shortHeldStars": 10,
+      "proxyHeldStars": 15,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "nominalFractionalDifference": 0.06670002140239673,
+          "filledComponentFractionOfIntegratedFlux": 0.980510269054109,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.04342009139911107,
+            "fractionalDifferenceMedian": 0.05557222793170025,
+            "fractionalDifferenceMax": 0.0974272131568179,
+            "withinFivePercent": 5
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.06675182272753344,
+            "4661418544263820800": 0.04190348744573358,
+            "4661418990939543040": 0.01565753981542284,
+            "4661430127829301248": 0.07782829558543036,
+            "4661430162189022336": 0.04376703189969455,
+            "4661430265268250368": 0.0974272131568179,
+            "4661430333987691392": 0.044392633135867055,
+            "4661430364012944640": 0.06907413037925814,
+            "4661430540146101504": 0.06739135845628819,
+            "4661430677585092480": -0.04342009139911107
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": 0.042692204612810425,
+            "fractionalDifferenceMedian": 0.06371203109674528,
+            "fractionalDifferenceMax": 0.14013205609857793,
+            "withinFivePercent": 4
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.10503015548100092,
+            "fractionalDifferenceMedian": 0.06179050926835861,
+            "fractionalDifferenceMax": 0.09718278548137471,
+            "withinFivePercent": 4
+          },
+          "crossProductScaleStress": {
+            "count": 150,
+            "fractionalDifferenceMin": -0.12517290567160144,
+            "fractionalDifferenceMedian": 0.05978519287572359,
+            "fractionalDifferenceMax": 0.17271326523668318,
+            "withinFivePercent": 53
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "nominalFractionalDifference": -0.00461859747692317,
+          "filledComponentFractionOfIntegratedFlux": 0.9317325711915865,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.11023619020838393,
+            "fractionalDifferenceMedian": -0.014163542566525245,
+            "fractionalDifferenceMax": 0.022680615461301734,
+            "withinFivePercent": 8
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": -0.003700181919165546,
+            "4661418544263820800": -0.028357982905007573,
+            "4661418990939543040": -0.05116284800181237,
+            "4661430127829301248": 0.005833443552481388,
+            "4661430162189022336": -0.02581154309611322,
+            "4661430265268250368": 0.022680615461301734,
+            "4661430333987691392": -0.024626903213884943,
+            "4661430364012944640": -0.0027095746485559236,
+            "4661430540146101504": -0.0030935748861731227,
+            "4661430677585092480": -0.11023619020838393
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.025906801208480323,
+            "fractionalDifferenceMedian": -0.007268107298333493,
+            "fractionalDifferenceMax": 0.060495033168289636,
+            "withinFivePercent": 9
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.16486704679916153,
+            "fractionalDifferenceMedian": -0.0091998639770009,
+            "fractionalDifferenceMax": 0.023826115987901186,
+            "withinFivePercent": 14
+          },
+          "crossProductScaleStress": {
+            "count": 150,
+            "fractionalDifferenceMin": -0.18272801989511422,
+            "fractionalDifferenceMedian": -0.011184179679136375,
+            "fractionalDifferenceMax": 0.0908004791740904,
+            "withinFivePercent": 120
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nominalFractionalDifference": -0.035272586213635604,
+          "filledComponentFractionOfIntegratedFlux": 0.9121105235758014,
+          "sameHeldStarBothScales": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.1387526362210253,
+            "fractionalDifferenceMedian": -0.04419652525554291,
+            "fractionalDifferenceMax": -0.009349628494856765,
+            "withinFivePercent": 5
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": -0.03404322292602191,
+            "4661418544263820800": -0.05851510303772545,
+            "4661418990939543040": -0.0799601982372824,
+            "4661430127829301248": -0.025115996853481426,
+            "4661430162189022336": -0.05573225445199592,
+            "4661430265268250368": -0.009349628494856765,
+            "4661430333987691392": -0.0543498275850639,
+            "4661430364012944640": -0.033541797864887424,
+            "4661430540146101504": -0.033451464477794124,
+            "4661430677585092480": -0.1387526362210253
+          },
+          "shortScaleOnly": {
+            "count": 10,
+            "fractionalDifferenceMin": -0.05547067626176472,
+            "fractionalDifferenceMedian": -0.03778642151092365,
+            "fractionalDifferenceMax": 0.026506744335660803,
+            "withinFivePercent": 7
+          },
+          "proxyScaleOnly": {
+            "count": 15,
+            "fractionalDifferenceMin": -0.19058598837892693,
+            "fractionalDifferenceMedian": -0.039712767003916793,
+            "fractionalDifferenceMax": -0.007703862519124027,
+            "withinFivePercent": 10
+          },
+          "crossProductScaleStress": {
+            "count": 150,
+            "fractionalDifferenceMin": -0.20753234738076642,
+            "fractionalDifferenceMedian": -0.041582088515741966,
+            "fractionalDifferenceMax": 0.0558409172851706,
+            "withinFivePercent": 89
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_072858",
+      "template": "c4d_190109_050035",
+      "shortHeldStars": 9,
+      "proxyHeldStars": 9,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "nominalFractionalDifference": 0.06925139001836933,
+          "filledComponentFractionOfIntegratedFlux": 0.9842829488074839,
+          "sameHeldStarBothScales": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.12211875338289513,
+            "fractionalDifferenceMedian": 0.06560555340552154,
+            "fractionalDifferenceMax": 0.10505644553025562,
+            "withinFivePercent": 0
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.06282124525377286,
+            "4661418990939543040": 0.09048790028797082,
+            "4661430127829301248": 0.0746526450598457,
+            "4661430162189022336": 0.06218817130967169,
+            "4661430265268250368": 0.10505644553025562,
+            "4661430333987691392": 0.058151068615324375,
+            "4661430364012944640": 0.06560555340552154,
+            "4661430540146101504": 0.06843800810431366,
+            "4661430677585092480": -0.12211875338289513
+          },
+          "shortScaleOnly": {
+            "count": 9,
+            "fractionalDifferenceMin": 0.027406989949995797,
+            "fractionalDifferenceMedian": 0.048603538663438695,
+            "fractionalDifferenceMax": 0.11377703618784141,
+            "withinFivePercent": 5
+          },
+          "proxyScaleOnly": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.08940670730533484,
+            "fractionalDifferenceMedian": 0.0865881881749504,
+            "fractionalDifferenceMax": 0.1073381402314737,
+            "withinFivePercent": 1
+          },
+          "crossProductScaleStress": {
+            "count": 81,
+            "fractionalDifferenceMin": -0.12504213447876922,
+            "fractionalDifferenceMedian": 0.06400324201823104,
+            "fractionalDifferenceMax": 0.15344979057130725,
+            "withinFivePercent": 22
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "nominalFractionalDifference": -0.000584950432832132,
+          "filledComponentFractionOfIntegratedFlux": 0.9474911313872847,
+          "sameHeldStarBothScales": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.1783131859703373,
+            "fractionalDifferenceMedian": -0.003259575299805806,
+            "fractionalDifferenceMax": 0.032259081193432904,
+            "withinFivePercent": 8
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": -0.005082770897982591,
+            "4661418990939543040": 0.017741427076531258,
+            "4661430127829301248": 0.005605494790665633,
+            "4661430162189022336": -0.007229653904167854,
+            "4661430265268250368": 0.032259081193432904,
+            "4661430333987691392": -0.01055599713695754,
+            "4661430364012944640": -0.003259575299805806,
+            "4661430540146101504": -0.00018106556979058386,
+            "4661430677585092480": -0.1783131859703373
+          },
+          "shortScaleOnly": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.038234397208512516,
+            "fractionalDifferenceMedian": -0.019162828938662835,
+            "fractionalDifferenceMax": 0.039476944178421736,
+            "withinFivePercent": 9
+          },
+          "proxyScaleOnly": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.14888056330856414,
+            "fractionalDifferenceMedian": 0.015619524165698007,
+            "fractionalDifferenceMax": 0.0350142283079391,
+            "withinFivePercent": 8
+          },
+          "crossProductScaleStress": {
+            "count": 81,
+            "fractionalDifferenceMin": -0.18094349446548352,
+            "fractionalDifferenceMedian": -0.005082770897982591,
+            "fractionalDifferenceMax": 0.0765031281935058,
+            "withinFivePercent": 63
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nominalFractionalDifference": -0.03124548572094854,
+          "filledComponentFractionOfIntegratedFlux": 0.9290546788756799,
+          "sameHeldStarBothScales": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.20296615349057867,
+            "fractionalDifferenceMedian": -0.03348197408340847,
+            "fractionalDifferenceMax": 0.0002885856180026014,
+            "withinFivePercent": 8
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": -0.03487072759105225,
+            "4661418990939543040": -0.01422115033883431,
+            "4661430127829301248": -0.02469026900244764,
+            "4661430162189022336": -0.037707132339468874,
+            "4661430265268250368": 0.0002885856180026014,
+            "4661430333987691392": -0.04071426729288685,
+            "4661430364012944640": -0.03348197408340847,
+            "4661430540146101504": -0.030288533925221017,
+            "4661430677585092480": -0.20296615349057867
+          },
+          "shortScaleOnly": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.06702978971638429,
+            "fractionalDifferenceMedian": -0.04890302146121717,
+            "fractionalDifferenceMax": 0.006831754137148094,
+            "withinFivePercent": 5
+          },
+          "proxyScaleOnly": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.17499161450234113,
+            "fractionalDifferenceMedian": -0.015538139783297433,
+            "fractionalDifferenceMax": 0.0032615643026476793,
+            "withinFivePercent": 7
+          },
+          "crossProductScaleStress": {
+            "count": 81,
+            "fractionalDifferenceMin": -0.20546615725830708,
+            "fractionalDifferenceMedian": -0.03487072759105225,
+            "fractionalDifferenceMax": 0.042695116003607314,
+            "withinFivePercent": 54
+          }
+        }
+      ]
+    },
+    {
+      "long": "c4d_190109_072858",
+      "template": "c4d_190109_050240",
+      "shortHeldStars": 9,
+      "proxyHeldStars": 9,
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "nominalFractionalDifference": 0.07337236746772646,
+          "filledComponentFractionOfIntegratedFlux": 0.9843432909734441,
+          "sameHeldStarBothScales": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.04397968123343854,
+            "fractionalDifferenceMedian": 0.0658433410118211,
+            "fractionalDifferenceMax": 0.09665124485554344,
+            "withinFivePercent": 4
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": 0.0658433410118211,
+            "4661418990939543040": 0.01458630149273743,
+            "4661430127829301248": 0.07709076368302004,
+            "4661430162189022336": 0.04281451765984556,
+            "4661430265268250368": 0.09665124485554344,
+            "4661430333987691392": 0.04331431577845812,
+            "4661430364012944640": 0.0683151003373419,
+            "4661430540146101504": 0.06639962614827022,
+            "4661430677585092480": -0.04397968123343854
+          },
+          "shortScaleOnly": {
+            "count": 9,
+            "fractionalDifferenceMin": 0.030328386487732173,
+            "fractionalDifferenceMedian": 0.042855002910338724,
+            "fractionalDifferenceMax": 0.12259343762783148,
+            "withinFivePercent": 5
+          },
+          "proxyScaleOnly": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.08589721041829679,
+            "fractionalDifferenceMedian": 0.09077598298354994,
+            "fractionalDifferenceMax": 0.11160590695808859,
+            "withinFivePercent": 0
+          },
+          "crossProductScaleStress": {
+            "count": 81,
+            "fractionalDifferenceMin": -0.12255422179761899,
+            "fractionalDifferenceMedian": 0.06039932355943667,
+            "fractionalDifferenceMax": 0.16258023236004782,
+            "withinFivePercent": 22
+          }
+        },
+        {
+          "radiusArcsec": 2.5,
+          "nominalFractionalDifference": 0.002018423275506942,
+          "filledComponentFractionOfIntegratedFlux": 0.9476275562322033,
+          "sameHeldStarBothScales": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.10899205788568755,
+            "fractionalDifferenceMedian": -0.003459638694541356,
+            "fractionalDifferenceMax": 0.023568002980313363,
+            "withinFivePercent": 7
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": -0.003459638694541356,
+            "4661418990939543040": -0.05159432835804423,
+            "4661430127829301248": 0.00669145713606123,
+            "4661430162189022336": -0.025733738089209646,
+            "4661430265268250368": 0.023568002980313363,
+            "4661430333987691392": -0.024978389018577962,
+            "4661430364012944640": -0.001920563043148249,
+            "4661430540146101504": -0.0031117448493016564,
+            "4661430677585092480": -0.10899205788568755
+          },
+          "shortScaleOnly": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.03666534937579791,
+            "fractionalDifferenceMedian": -0.02540763643313504,
+            "fractionalDifferenceMax": 0.04625356706047379,
+            "withinFivePercent": 9
+          },
+          "proxyScaleOnly": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.1466634844631951,
+            "fractionalDifferenceMedian": 0.018265108868503743,
+            "fractionalDifferenceMax": 0.03771033422599657,
+            "withinFivePercent": 8
+          },
+          "crossProductScaleStress": {
+            "count": 81,
+            "fractionalDifferenceMin": -0.17960726573038466,
+            "fractionalDifferenceMedian": -0.009011722446183978,
+            "fractionalDifferenceMax": 0.08352113448212295,
+            "withinFivePercent": 64
+          }
+        },
+        {
+          "radiusArcsec": 3.5,
+          "nominalFractionalDifference": -0.02874474449337694,
+          "filledComponentFractionOfIntegratedFlux": 0.9292373454696912,
+          "sameHeldStarBothScales": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.137055699446328,
+            "fractionalDifferenceMedian": -0.03330186910805755,
+            "fractionalDifferenceMax": -0.007945027927624748,
+            "withinFivePercent": 5
+          },
+          "sameHeldStarCases": {
+            "4661418479875375360": -0.03330186910805755,
+            "4661418990939543040": -0.08009715110606808,
+            "4661430127829301248": -0.02363168924528225,
+            "4661430162189022336": -0.055268950096473146,
+            "4661430265268250368": -0.007945027927624748,
+            "4661430333987691392": -0.05439658958388727,
+            "4661430364012944640": -0.03218309106336936,
+            "4661430540146101504": -0.03304787684102484,
+            "4661430677585092480": -0.137055699446328
+          },
+          "shortScaleOnly": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.06551320715005993,
+            "fractionalDifferenceMedian": -0.054812885812141166,
+            "fractionalDifferenceMax": 0.0133002299467182,
+            "withinFivePercent": 4
+          },
+          "proxyScaleOnly": {
+            "count": 9,
+            "fractionalDifferenceMin": -0.172861939282978,
+            "fractionalDifferenceMedian": -0.012996851640090346,
+            "fractionalDifferenceMax": 0.005851381969465663,
+            "withinFivePercent": 8
+          },
+          "crossProductScaleStress": {
+            "count": 81,
+            "fractionalDifferenceMin": -0.20417460886697036,
+            "fractionalDifferenceMedian": -0.038911666794703925,
+            "fractionalDifferenceMax": 0.04939399901649599,
+            "withinFivePercent": 52
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "status": "POST_HOC_BACKGROUND_SUBTRACTION_GLOBAL_RESCALE_NUMERIC_HYPOTHESES",
+  "sourceReportSha256": "905a10313a4b58e998d2fbfe049f02a4a257c55e48d6e1aa3a6b7fc72b90f514",
+  "nativeBackgroundReference": [
+    0.019995463080704212,
+    0.012736449018120766,
+    0.015622317790985107
+  ],
+  "variants": [
+    {
+      "variant": "float64_subtraction",
+      "shiftedMin": -0.0014116531237959862,
+      "shiftedMax": 0.13388993125408888,
+      "globalScale": 7.390896452528539,
+      "differentPixels": 762045,
+      "maxDifference": 5.960464477539063e-08
+    },
+    {
+      "variant": "float32_subtraction",
+      "shiftedMin": -0.0014116531237959862,
+      "shiftedMax": 0.13388992846012115,
+      "globalScale": 7.390896605150008,
+      "differentPixels": 206,
+      "maxDifference": 5.960464477539063e-08
+    }
+  ],
+  "nativeExecutions": 0,
+  "newIndependentNoiseImages": 0,
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "limits": [
+    "Agreement withrecordedoutput isone-fixturnumericcompatibility,notnative implementationproof orfrozenheldout rule.",
+    "Globalrescaling changesabsolute pixelgain/variance; do notinterpret asadditionalphotons,betterSNR orphysical-skyvalidation."
+  ]
+}

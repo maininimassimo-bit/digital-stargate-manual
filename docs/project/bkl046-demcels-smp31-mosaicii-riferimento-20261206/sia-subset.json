@@ -1,0 +1,323 @@
+{
+  "schema": "BKL046_SMP31_INDEPENDENT_MOSAIC_II_ARCHIVE_CCD_V1",
+  "sourceQuerySha256": "75305186febbd9266bdebb8070a1e60a34cda959e44850b7774f90c9e90025a8",
+  "instrument": "Mosaic II",
+  "program": "2009B-0523",
+  "filter": "ha H-alpha c6009",
+  "candidateObservations": 3,
+  "sameBandpassAsDeMCELSN662": false,
+  "spatialReferenceQualified": false,
+  "scientificClosure": false,
+  "detectors": [
+    {
+      "archiveDateUtc": "2010-01-08 04:19:49.7+00",
+      "queriedHdu": 1,
+      "scienceImage": {
+        "file": "tu250144-hdu01.fits",
+        "subsetSha256": "8fa3f32943edf781c9843319823631a182632c368528b1e23c15da411b150e75",
+        "bytes": 33589440,
+        "parentArchiveMd5": "f1da4fc7d7aeebde90fc667a78be9c88",
+        "requestedHdu": 1,
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/f1da4fc7d7aeebde90fc667a78be9c88/?hdus=0,1",
+        "archiveType": "image",
+        "primaryHeader": {
+          "INSTRUME": "mosaic_2",
+          "PROPID": "2009B-0523",
+          "FILTER": "ha H-alpha c6009",
+          "DATE-OBS": "2010-01-08T04:17:19.7",
+          "EXPTIME": 300.0,
+          "OBSTYPE": "object"
+        },
+        "detectorHeader": {
+          "EXTNAME": "ccd1",
+          "CCDNAME": "SITe #98173FABR14-02 (NOAO 26)",
+          "IMAGEID": 1,
+          "SATURATE": 43000,
+          "BUNIT": "counts/s",
+          "NAXIS1": 2048,
+          "NAXIS2": 4096
+        },
+        "inheritedPrimaryWAT": [
+          "WAT1_001",
+          "WAT2_001"
+        ]
+      },
+      "dataQuality": {
+        "file": "tu250145-hdu01.fits",
+        "subsetSha256": "8dc8118ec5eefafb1cda7cec9a8dff80c2593b4930cf362afce396749759a4b3",
+        "bytes": 129600,
+        "parentArchiveMd5": "5d2d1cbd04f1acd9999a48afeabcb374",
+        "requestedHdu": 1,
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/5d2d1cbd04f1acd9999a48afeabcb374/?hdus=0,1",
+        "archiveType": "dqmask",
+        "primaryHeader": {
+          "INSTRUME": "mosaic_2",
+          "PROPID": "2009B-0523",
+          "FILTER": "ha H-alpha c6009",
+          "DATE-OBS": "2010-01-08T04:17:19.7",
+          "EXPTIME": 300.0,
+          "OBSTYPE": "object"
+        },
+        "detectorHeader": {
+          "EXTNAME": "ccd1",
+          "CCDNAME": "SITe #98173FABR14-02 (NOAO 26)",
+          "IMAGEID": 1,
+          "SATURATE": 43000,
+          "BUNIT": "counts/s",
+          "NAXIS1": 2048,
+          "NAXIS2": 4096
+        },
+        "inheritedPrimaryWAT": [
+          "WAT1_001",
+          "WAT2_001"
+        ]
+      },
+      "ccdShape": [
+        4096,
+        2048
+      ],
+      "targetPixelXY": [
+        4148.009762809702,
+        2508.127395356957
+      ],
+      "targetWithinDetector": false,
+      "pixelScaleArcsec": [
+        0.2692862151343134,
+        0.2695936512263949
+      ]
+    },
+    {
+      "archiveDateUtc": "2010-01-08 04:19:49.7+00",
+      "queriedHdu": 2,
+      "scienceImage": {
+        "file": "tu250144-hdu02.fits",
+        "subsetSha256": "91c747c026c9e17520bbe9dc568b234d715015bdbc09a1620a36bccdf49e4571",
+        "bytes": 33589440,
+        "parentArchiveMd5": "f1da4fc7d7aeebde90fc667a78be9c88",
+        "requestedHdu": 2,
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/f1da4fc7d7aeebde90fc667a78be9c88/?hdus=0,2",
+        "archiveType": "image",
+        "primaryHeader": {
+          "INSTRUME": "mosaic_2",
+          "PROPID": "2009B-0523",
+          "FILTER": "ha H-alpha c6009",
+          "DATE-OBS": "2010-01-08T04:17:19.7",
+          "EXPTIME": 300.0,
+          "OBSTYPE": "object"
+        },
+        "detectorHeader": {
+          "EXTNAME": "ccd2",
+          "CCDNAME": "SITe #98164FACR10-02 (NOAO 21)",
+          "IMAGEID": 2,
+          "SATURATE": 39000,
+          "BUNIT": "counts/s",
+          "NAXIS1": 2048,
+          "NAXIS2": 4096
+        },
+        "inheritedPrimaryWAT": [
+          "WAT1_001",
+          "WAT2_001"
+        ]
+      },
+      "dataQuality": {
+        "file": "tu250145-hdu02.fits",
+        "subsetSha256": "7d04f251c08f044ee1dc7c0689c81e9b91868e77f71ed1595dc68d31c22d4e7c",
+        "bytes": 95040,
+        "parentArchiveMd5": "5d2d1cbd04f1acd9999a48afeabcb374",
+        "requestedHdu": 2,
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/5d2d1cbd04f1acd9999a48afeabcb374/?hdus=0,2",
+        "archiveType": "dqmask",
+        "primaryHeader": {
+          "INSTRUME": "mosaic_2",
+          "PROPID": "2009B-0523",
+          "FILTER": "ha H-alpha c6009",
+          "DATE-OBS": "2010-01-08T04:17:19.7",
+          "EXPTIME": 300.0,
+          "OBSTYPE": "object"
+        },
+        "detectorHeader": {
+          "EXTNAME": "ccd2",
+          "CCDNAME": "SITe #98164FACR10-02 (NOAO 21)",
+          "IMAGEID": 2,
+          "SATURATE": 39000,
+          "BUNIT": "counts/s",
+          "NAXIS1": 2048,
+          "NAXIS2": 4096
+        },
+        "inheritedPrimaryWAT": [
+          "WAT1_001",
+          "WAT2_001"
+        ]
+      },
+      "ccdShape": [
+        4096,
+        2048
+      ],
+      "targetPixelXY": [
+        2046.660872078574,
+        2495.0098597209
+      ],
+      "targetWithinDetector": true,
+      "pixelScaleArcsec": [
+        0.2696521185736371,
+        0.26976049759228693
+      ],
+      "scienceMaskWcsMaxErrorPixel": 1.755307102803618e-10,
+      "exclusion": "Insufficient detector margin"
+    },
+    {
+      "archiveDateUtc": "2010-01-08 04:27:32+00",
+      "queriedHdu": 2,
+      "scienceImage": {
+        "file": "tu250154-hdu02.fits",
+        "subsetSha256": "893b2afc92d2daade8dec89ebbfb1aff8f460f1a0680c3618c79e5d931719e29",
+        "bytes": 33589440,
+        "parentArchiveMd5": "2cfb01286a2aad4f06002b0bc7d5ddc9",
+        "requestedHdu": 2,
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/2cfb01286a2aad4f06002b0bc7d5ddc9/?hdus=0,2",
+        "archiveType": "image",
+        "primaryHeader": {
+          "INSTRUME": "mosaic_2",
+          "PROPID": "2009B-0523",
+          "FILTER": "ha H-alpha c6009",
+          "DATE-OBS": "2010-01-08T04:25:02.0",
+          "EXPTIME": 300.0,
+          "OBSTYPE": "object"
+        },
+        "detectorHeader": {
+          "EXTNAME": "ccd2",
+          "CCDNAME": "SITe #98164FACR10-02 (NOAO 21)",
+          "IMAGEID": 2,
+          "SATURATE": 39000,
+          "BUNIT": "counts/s",
+          "NAXIS1": 2048,
+          "NAXIS2": 4096
+        },
+        "inheritedPrimaryWAT": [
+          "WAT1_001",
+          "WAT2_001"
+        ]
+      },
+      "dataQuality": {
+        "file": "tu250155-hdu02.fits",
+        "subsetSha256": "47497985ce8114fea0b8f68fe56c1b7b5ecdc9f6653658b663cba3910014b7bf",
+        "bytes": 95040,
+        "parentArchiveMd5": "16a457ee111c38f08ae269d82e5adeaf",
+        "requestedHdu": 2,
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/16a457ee111c38f08ae269d82e5adeaf/?hdus=0,2",
+        "archiveType": "dqmask",
+        "primaryHeader": {
+          "INSTRUME": "mosaic_2",
+          "PROPID": "2009B-0523",
+          "FILTER": "ha H-alpha c6009",
+          "DATE-OBS": "2010-01-08T04:25:02.0",
+          "EXPTIME": 300.0,
+          "OBSTYPE": "object"
+        },
+        "detectorHeader": {
+          "EXTNAME": "ccd2",
+          "CCDNAME": "SITe #98164FACR10-02 (NOAO 21)",
+          "IMAGEID": 2,
+          "SATURATE": 39000,
+          "BUNIT": "counts/s",
+          "NAXIS1": 2048,
+          "NAXIS2": 4096
+        },
+        "inheritedPrimaryWAT": [
+          "WAT1_001",
+          "WAT2_001"
+        ]
+      },
+      "ccdShape": [
+        4096,
+        2048
+      ],
+      "targetPixelXY": [
+        2299.8937816709195,
+        2349.565384359381
+      ],
+      "targetWithinDetector": false,
+      "pixelScaleArcsec": [
+        0.26965124751404634,
+        0.26976491763540333
+      ]
+    },
+    {
+      "archiveDateUtc": "2010-01-08 04:35:14.3+00",
+      "queriedHdu": 1,
+      "scienceImage": {
+        "file": "tu250160-hdu01.fits",
+        "subsetSha256": "33e822dee8dd7332b28b5853897770c939ca19fdec71428423f35f8f1f20a334",
+        "bytes": 33589440,
+        "parentArchiveMd5": "ad30729b68076bf9bf31ccad9715db69",
+        "requestedHdu": 1,
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/ad30729b68076bf9bf31ccad9715db69/?hdus=0,1",
+        "archiveType": "image",
+        "primaryHeader": {
+          "INSTRUME": "mosaic_2",
+          "PROPID": "2009B-0523",
+          "FILTER": "ha H-alpha c6009",
+          "DATE-OBS": "2010-01-08T04:32:44.3",
+          "EXPTIME": 300.0,
+          "OBSTYPE": "object"
+        },
+        "detectorHeader": {
+          "EXTNAME": "ccd1",
+          "CCDNAME": "SITe #98173FABR14-02 (NOAO 26)",
+          "IMAGEID": 1,
+          "SATURATE": 43000,
+          "BUNIT": "counts/s",
+          "NAXIS1": 2048,
+          "NAXIS2": 4096
+        },
+        "inheritedPrimaryWAT": [
+          "WAT1_001",
+          "WAT2_001"
+        ]
+      },
+      "dataQuality": {
+        "file": "tu250161-hdu01.fits",
+        "subsetSha256": "ec28123f2c625ca695fab9f21b04180a9ef4cf6711b22558f827bb3f4c17d577",
+        "bytes": 129600,
+        "parentArchiveMd5": "dc431bcbbe6db0defb309b26c1fb0393",
+        "requestedHdu": 1,
+        "url": "https://astroarchive.noirlab.edu/api/retrieve/dc431bcbbe6db0defb309b26c1fb0393/?hdus=0,1",
+        "archiveType": "dqmask",
+        "primaryHeader": {
+          "INSTRUME": "mosaic_2",
+          "PROPID": "2009B-0523",
+          "FILTER": "ha H-alpha c6009",
+          "DATE-OBS": "2010-01-08T04:32:44.3",
+          "EXPTIME": 300.0,
+          "OBSTYPE": "object"
+        },
+        "detectorHeader": {
+          "EXTNAME": "ccd1",
+          "CCDNAME": "SITe #98173FABR14-02 (NOAO 26)",
+          "IMAGEID": 1,
+          "SATURATE": 43000,
+          "BUNIT": "counts/s",
+          "NAXIS1": 2048,
+          "NAXIS2": 4096
+        },
+        "inheritedPrimaryWAT": [
+          "WAT1_001",
+          "WAT2_001"
+        ]
+      },
+      "ccdShape": [
+        4096,
+        2048
+      ],
+      "targetPixelXY": [
+        3932.923427211103,
+        2672.430574887622
+      ],
+      "targetWithinDetector": false,
+      "pixelScaleArcsec": [
+        0.2692905264419686,
+        0.2696019012126813
+      ]
+    }
+  ]
+}

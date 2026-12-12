@@ -1,0 +1,13 @@
+{
+  "schema": "BKL046_DECAM_S12_RAW_TO_INSTCAL_EDGE_CHECK_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "sourceCodeSha256": "f54563ccf731e16d0279ef46b1df2c4a88c46b21a3fb32078e2f53b4e41c19e2",
+  "sourceResultSha256": "0b87a4396d94e96438a007eb4511ef2e7d9fafc3f51e2efd6322bc598e904556",
+  "sourceAcquisitionSha256": "282fc5d677de9573f72e138ee031c707f6cc58cfa12e951213adfb9820238772",
+  "expectedGeometry": {"dx": 1, "dy": 1, "flipX": false, "flipY": false},
+  "bandsAlongArrayNormals": [[1, 16], [16, 64]],
+  "method": "Keep v523 same-exposure identity checks, DQ stencil, feature definition, strength quantile, candidate geometry and robust correlation. Test each side and two bands separately, excluding corners by 96 pixels. Sample the full normal axis and stride 2 along the side. The negative control is displaced 32 pixels along the side. Record inadequate support; do not lower score or separation thresholds.",
+  "minPoints": 100,
+  "minScore": 0.35,
+  "minMargin": 0.10
+}

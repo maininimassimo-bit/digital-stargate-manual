@@ -1,0 +1,36 @@
+{
+  "commit": "349e9a435d81de50b4c09bc4afb14548acc2c9ac",
+  "sources": {
+    "sampled_spectrum": {
+      "url": "https://raw.githubusercontent.com/gaia-dpci/GaiaXPy/349e9a435d81de50b4c09bc4afb14548acc2c9ac/src/gaiaxpy/spectrum/sampled_spectrum.py",
+      "file": "Source-GaiaXPy-sampled_spectrum-pinned-v1.py",
+      "sha256": "adc8127095ff301bf6ec99f0cb73cfc5968a678632401fbb05a02d54a8f84d59"
+    },
+    "absolute_sampled_spectrum": {
+      "url": "https://raw.githubusercontent.com/gaia-dpci/GaiaXPy/349e9a435d81de50b4c09bc4afb14548acc2c9ac/src/gaiaxpy/spectrum/absolute_sampled_spectrum.py",
+      "file": "Source-GaiaXPy-absolute_sampled_spectrum-pinned-v1.py",
+      "sha256": "4d009fa97e7ba8d73de8ac51d934ad6a820e958db75f787fee0f352d97b59ce8"
+    },
+    "calibration_absolute_sampled_spectrum": {
+      "url": "https://raw.githubusercontent.com/gaia-dpci/GaiaXPy/349e9a435d81de50b4c09bc4afb14548acc2c9ac/src/gaiaxpy/spectrum/calibration_absolute_sampled_spectrum.py",
+      "file": "Source-GaiaXPy-calibration_absolute_sampled_spectrum-pinned-v1.py",
+      "sha256": "3176e717d0fc41f2aad37ae11307234f247ef42a9e65c97f3c5ac88a8393939e"
+    }
+  },
+  "frozenBeforeNumericExecution": true,
+  "controls": "Deterministic artificial 2 coefficients x 3 samples per band; positive definite correlation, unequal standard deviations and nonconstant overlap weights.",
+  "tolerance": {
+    "rtol": 1e-12,
+    "atol": 1e-14
+  },
+  "questions": [
+    "Does downstream stdev cancel coefficient normalisation in marginal errors?",
+    "Does exported covariance agree with squared marginal errors and symmetry?"
+  ],
+  "limits": [
+    "No real basis/model files used.",
+    "No comparison with ESA sampled flux or NGSL.",
+    "No native PixInsight execution or scientific admission.",
+    "Cross-band independence is a conditional algebraic assumption."
+  ]
+}

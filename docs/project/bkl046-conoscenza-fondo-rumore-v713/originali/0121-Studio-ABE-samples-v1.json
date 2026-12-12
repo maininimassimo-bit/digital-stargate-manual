@@ -1,0 +1,391 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_DIAGNOSTIC_SAMPLE_RENDERING",
+  "verification": {
+    "file": "Verifica-ABE-samples-v1.json",
+    "sha256": "5ab4e8dbe9ed7edcdc6ebf5159521a9faff604169dec234dab93d3b09cc353bc"
+  },
+  "findings": [
+    "Eight native calls reuse two selected prior verification inputs across normal,draw-boxes,try-with-boxes and try-without-boxes configurations.48 checks pass;no new random fields and no new independent statistical confirmation.",
+    "Drawing sample boxes leaves model and corrected pixels bit-identical to normal processing. Normal outputs also match their immutable parent outputs. Inputs unchanged. Both try modes produce only the sample diagnostic image,including justTrySamples=true with writeSampleBoxes=false.",
+    "Sample images are UInt16 mono128square,agreeing with installed UI help rather than CLI text saying8-bit. This is a scoped documentation/runtime discrepancy,not an installed-code change.",
+    "Diagnostic renders retain14047/14161 pixels identical to quantized original and modify2337/2223 pixels. They contain3354/3377 distinct values,not a binary membership mask. Native logs report41/39 background samples.",
+    "Eight-connected rendered components match41/39 log counts;each is an11x11 border-plus-diagonals glyph with57 changed pixels. Four-connectivity yields574/546 fragments,so generic component counting would misinterpret the drawing. Centers retained as rendered geometry only.",
+    "Glyphs are not the individual accepted pixels within sample boxes. Local rejection,sampled numeric values and interpolation/extrapolation mechanism have not been reconstructed. Diagnostic counts alone do not explain the covariance behavior. Exact archive replay verifies all comparisons."
+  ],
+  "metrics": [
+    {
+      "replicate": 0,
+      "consoleBackgroundSamples": 41,
+      "sampleImageFormat": "UInt16",
+      "distinctSampleImageValues": 3354,
+      "sampleImageRange": [
+        0.19037155718318455,
+        0.7884031433585107
+      ],
+      "changedPixelsVsQuantizedOriginal": 2337,
+      "unchangedPixelsVsQuantizedOriginal": 14047,
+      "eightConnectedGlyphCount": 41,
+      "fourConnectedComponentCount": 574,
+      "glyphPixels": 57,
+      "glyphBoundingBox": [
+        11,
+        11
+      ],
+      "glyphCentersPixelIndexCoordinates": [
+        [
+          55.0,
+          7.0
+        ],
+        [
+          71.0,
+          7.0
+        ],
+        [
+          87.0,
+          7.0
+        ],
+        [
+          103.0,
+          7.0
+        ],
+        [
+          119.0,
+          7.0
+        ],
+        [
+          39.0,
+          23.0
+        ],
+        [
+          55.0,
+          23.0
+        ],
+        [
+          71.0,
+          23.0
+        ],
+        [
+          87.0,
+          23.0
+        ],
+        [
+          103.0,
+          23.0
+        ],
+        [
+          119.0,
+          23.0
+        ],
+        [
+          23.0,
+          39.0
+        ],
+        [
+          39.0,
+          39.0
+        ],
+        [
+          55.0,
+          39.0
+        ],
+        [
+          71.0,
+          39.0
+        ],
+        [
+          87.0,
+          39.0
+        ],
+        [
+          103.0,
+          39.0
+        ],
+        [
+          23.0,
+          55.0
+        ],
+        [
+          39.0,
+          55.0
+        ],
+        [
+          55.0,
+          55.0
+        ],
+        [
+          71.0,
+          55.0
+        ],
+        [
+          87.0,
+          55.0
+        ],
+        [
+          7.0,
+          71.0
+        ],
+        [
+          23.0,
+          71.0
+        ],
+        [
+          39.0,
+          71.0
+        ],
+        [
+          55.0,
+          71.0
+        ],
+        [
+          71.0,
+          71.0
+        ],
+        [
+          87.0,
+          71.0
+        ],
+        [
+          7.0,
+          87.0
+        ],
+        [
+          23.0,
+          87.0
+        ],
+        [
+          39.0,
+          87.0
+        ],
+        [
+          55.0,
+          87.0
+        ],
+        [
+          71.0,
+          87.0
+        ],
+        [
+          7.0,
+          103.0
+        ],
+        [
+          23.0,
+          103.0
+        ],
+        [
+          39.0,
+          103.0
+        ],
+        [
+          55.0,
+          103.0
+        ],
+        [
+          7.0,
+          119.0
+        ],
+        [
+          23.0,
+          119.0
+        ],
+        [
+          39.0,
+          119.0
+        ],
+        [
+          55.0,
+          119.0
+        ]
+      ],
+      "interpretation": "Glyph rendering is identified relative to quantized original for these two inputs. It is not a per-pixel accepted/rejected sample membership map;internal rejection and sample values are not recovered."
+    },
+    {
+      "replicate": 80,
+      "consoleBackgroundSamples": 39,
+      "sampleImageFormat": "UInt16",
+      "distinctSampleImageValues": 3377,
+      "sampleImageRange": [
+        0.1901579308766308,
+        0.7872129396505684
+      ],
+      "changedPixelsVsQuantizedOriginal": 2223,
+      "unchangedPixelsVsQuantizedOriginal": 14161,
+      "eightConnectedGlyphCount": 39,
+      "fourConnectedComponentCount": 546,
+      "glyphPixels": 57,
+      "glyphBoundingBox": [
+        11,
+        11
+      ],
+      "glyphCentersPixelIndexCoordinates": [
+        [
+          55.0,
+          7.0
+        ],
+        [
+          71.0,
+          7.0
+        ],
+        [
+          87.0,
+          7.0
+        ],
+        [
+          103.0,
+          7.0
+        ],
+        [
+          119.0,
+          7.0
+        ],
+        [
+          39.0,
+          23.0
+        ],
+        [
+          55.0,
+          23.0
+        ],
+        [
+          71.0,
+          23.0
+        ],
+        [
+          87.0,
+          23.0
+        ],
+        [
+          103.0,
+          23.0
+        ],
+        [
+          39.0,
+          39.0
+        ],
+        [
+          55.0,
+          39.0
+        ],
+        [
+          71.0,
+          39.0
+        ],
+        [
+          87.0,
+          39.0
+        ],
+        [
+          103.0,
+          39.0
+        ],
+        [
+          23.0,
+          55.0
+        ],
+        [
+          39.0,
+          55.0
+        ],
+        [
+          55.0,
+          55.0
+        ],
+        [
+          71.0,
+          55.0
+        ],
+        [
+          87.0,
+          55.0
+        ],
+        [
+          7.0,
+          71.0
+        ],
+        [
+          23.0,
+          71.0
+        ],
+        [
+          39.0,
+          71.0
+        ],
+        [
+          55.0,
+          71.0
+        ],
+        [
+          71.0,
+          71.0
+        ],
+        [
+          87.0,
+          71.0
+        ],
+        [
+          7.0,
+          87.0
+        ],
+        [
+          23.0,
+          87.0
+        ],
+        [
+          39.0,
+          87.0
+        ],
+        [
+          55.0,
+          87.0
+        ],
+        [
+          71.0,
+          87.0
+        ],
+        [
+          7.0,
+          103.0
+        ],
+        [
+          23.0,
+          103.0
+        ],
+        [
+          39.0,
+          103.0
+        ],
+        [
+          55.0,
+          103.0
+        ],
+        [
+          7.0,
+          119.0
+        ],
+        [
+          23.0,
+          119.0
+        ],
+        [
+          39.0,
+          119.0
+        ],
+        [
+          55.0,
+          119.0
+        ]
+      ],
+      "interpretation": "Glyph rendering is identified relative to quantized original for these two inputs. It is not a per-pixel accepted/rejected sample membership map;internal rejection and sample values are not recovered."
+    }
+  ],
+  "limitations": [
+    "Two deliberately reused noisy inputs and one parameter configuration except diagnostic flags. Not a scientific sample-map acceptance campaign.",
+    "Rendered-marker extraction depends on these glyphs,contrast and quantization;other formats,scenes,overlapping markers or zero contrast untested.",
+    "Original native body uses recorded absolute synthetic-source paths;portable native replay requires a new body with extracted input paths. Analysis replay is self-contained.",
+    "No pixel-level membership mask,full algorithm audit,uncertainty calibration,model training or portal activation."
+  ],
+  "archive": "Prove-ABE-samples-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

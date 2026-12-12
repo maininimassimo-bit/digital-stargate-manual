@@ -1,0 +1,4 @@
+SELECT dp_id,instrument,dp_tech,dp_type,ra,dec,object,prog_id,date_obs,obs_mode,ins_mode,gris_path,slit_path,lambda_min,lambda_max,access_url
+FROM dbo.raw WHERE dp_cat='SCIENCE' AND instrument='WFI'
+AND (CONTAINS(s_region,POINT('ICRS',77.168551866835,-68.765462845414))=1 OR CONTAINS(s_region,CIRCLE('ICRS',77.168551866835,-68.765462845414,0.25))=1)
+ORDER BY date_obs,dp_id

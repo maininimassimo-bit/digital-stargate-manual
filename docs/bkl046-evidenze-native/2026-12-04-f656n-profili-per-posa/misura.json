@@ -1,0 +1,593 @@
+{
+  "check30Dor": [
+    {
+      "exposures": [
+        "ib6wd2btq",
+        "ib6wd3fdq"
+      ],
+      "models": {
+        "gauss": {
+          "cleanCountChange": 0,
+          "cleanNominalCoveredChange": -3,
+          "cleanP90AbsLogRatioChange": 0.0018220929061963098
+        },
+        "moffat": {
+          "cleanCountChange": 0,
+          "cleanNominalCoveredChange": 0,
+          "cleanP90AbsLogRatioChange": 0.0010324385746026676
+        }
+      }
+    },
+    {
+      "exposures": [
+        "ib6wd5gdq",
+        "ib6wd7hdq"
+      ],
+      "models": {
+        "gauss": {
+          "cleanCountChange": 0,
+          "cleanNominalCoveredChange": 0,
+          "cleanP90AbsLogRatioChange": 0.003597589528271078
+        },
+        "moffat": {
+          "cleanCountChange": 0,
+          "cleanNominalCoveredChange": 1,
+          "cleanP90AbsLogRatioChange": 0.00168611171939001
+        }
+      }
+    }
+  ],
+  "diagnostic30Dor": {
+    "externalFieldQualified": false,
+    "nativeExecutions": 0,
+    "pairs": [
+      {
+        "cleanTrainingIndividually": [
+          77,
+          70
+        ],
+        "cleanTrainingPairs": 57,
+        "exposures": [
+          "ib6wd2btq",
+          "ib6wd3fdq"
+        ],
+        "geometric": 409,
+        "models": {
+          "gauss": {
+            "categories": {
+              "both": {
+                "stars": 2,
+                "status": "insufficient_support"
+              },
+              "clean": {
+                "medianLogRatio": -0.012258673871863537,
+                "p90AbsLogRatio": 0.16486854412355129,
+                "stars": 94,
+                "status": "observed_flux_ratio",
+                "withinNominal": 56
+              },
+              "left": {
+                "stars": 12,
+                "status": "insufficient_support"
+              },
+              "right": {
+                "stars": 4,
+                "status": "insufficient_support"
+              }
+            },
+            "cleanZeroPointPairs": 115,
+            "profileParameterDistanceFromPaired": [
+              0.013021079290822163,
+              0.02403157502777727
+            ],
+            "rejectedPairArmsByFirstCause": [
+              {
+                "accepted": 7,
+                "information": 2,
+                "other_core_defect": 3,
+                "snr": 1
+              },
+              {
+                "accepted": 4,
+                "grid_edge": 3,
+                "information": 4,
+                "other_core_defect": 2
+              }
+            ],
+            "separateProfileParameters": [
+              [
+                0.8499069995383186,
+                0.8681580033032391,
+                -0.028479143141077565
+              ],
+              [
+                0.8922514210583715,
+                0.8776068903708875,
+                -0.04357647222186807
+              ]
+            ],
+            "separateTrainingMedianRate": [
+              9.344690967641704,
+              11.094007925632564
+            ]
+          },
+          "moffat": {
+            "categories": {
+              "both": {
+                "stars": 2,
+                "status": "insufficient_support"
+              },
+              "clean": {
+                "medianLogRatio": -0.014422044270486597,
+                "p90AbsLogRatio": 0.1696708801507786,
+                "stars": 94,
+                "status": "observed_flux_ratio",
+                "withinNominal": 54
+              },
+              "left": {
+                "stars": 12,
+                "status": "insufficient_support"
+              },
+              "right": {
+                "stars": 4,
+                "status": "insufficient_support"
+              }
+            },
+            "cleanZeroPointPairs": 115,
+            "profileParameterDistanceFromPaired": [
+              0.015433827736326886,
+              0.027009817782367447
+            ],
+            "rejectedPairArmsByFirstCause": [
+              {
+                "accepted": 7,
+                "information": 2,
+                "other_core_defect": 3,
+                "snr": 1
+              },
+              {
+                "accepted": 4,
+                "grid_edge": 3,
+                "information": 4,
+                "other_core_defect": 2
+              }
+            ],
+            "separateProfileParameters": [
+              [
+                1.3965228538599481,
+                1.4184088101529881,
+                -0.035585922514216044
+              ],
+              [
+                1.4506756669345948,
+                1.4274440060794429,
+                -0.04556292898865907
+              ]
+            ],
+            "separateTrainingMedianRate": [
+              9.344690967641704,
+              11.094007925632564
+            ]
+          }
+        }
+      },
+      {
+        "cleanTrainingIndividually": [
+          73,
+          70
+        ],
+        "cleanTrainingPairs": 55,
+        "exposures": [
+          "ib6wd5gdq",
+          "ib6wd7hdq"
+        ],
+        "geometric": 408,
+        "models": {
+          "gauss": {
+            "categories": {
+              "both": {
+                "stars": 2,
+                "status": "insufficient_support"
+              },
+              "clean": {
+                "medianLogRatio": -0.0006741650687015176,
+                "p90AbsLogRatio": 0.1391967318695516,
+                "stars": 101,
+                "status": "observed_flux_ratio",
+                "withinNominal": 69
+              },
+              "left": {
+                "stars": 5,
+                "status": "insufficient_support"
+              },
+              "right": {
+                "stars": 5,
+                "status": "insufficient_support"
+              }
+            },
+            "cleanZeroPointPairs": 106,
+            "profileParameterDistanceFromPaired": [
+              0.010748426910866719,
+              0.009831824786009755
+            ],
+            "rejectedPairArmsByFirstCause": [
+              {
+                "accepted": 3,
+                "grid_edge": 2,
+                "information": 2,
+                "other_core_defect": 4,
+                "snr": 2
+              },
+              {
+                "accepted": 8,
+                "grid_edge": 1,
+                "other_core_defect": 2,
+                "snr": 2
+              }
+            ],
+            "separateProfileParameters": [
+              [
+                0.8772861356848077,
+                0.8650702751263109,
+                -0.0530398211664019
+              ],
+              [
+                0.8734591943355208,
+                0.8786894048308136,
+                -0.031533613033370295
+              ]
+            ],
+            "separateTrainingMedianRate": [
+              8.959641275981982,
+              11.787453078236
+            ]
+          },
+          "moffat": {
+            "categories": {
+              "both": {
+                "stars": 2,
+                "status": "insufficient_support"
+              },
+              "clean": {
+                "medianLogRatio": -0.0020243765849411077,
+                "p90AbsLogRatio": 0.14109284455271676,
+                "stars": 102,
+                "status": "observed_flux_ratio",
+                "withinNominal": 68
+              },
+              "left": {
+                "stars": 5,
+                "status": "insufficient_support"
+              },
+              "right": {
+                "stars": 5,
+                "status": "insufficient_support"
+              }
+            },
+            "cleanZeroPointPairs": 106,
+            "profileParameterDistanceFromPaired": [
+              0.014000336218511211,
+              0.00946691833285089
+            ],
+            "rejectedPairArmsByFirstCause": [
+              {
+                "accepted": 2,
+                "grid_edge": 2,
+                "information": 2,
+                "other_core_defect": 4,
+                "snr": 2
+              },
+              {
+                "accepted": 8,
+                "other_core_defect": 2,
+                "snr": 2
+              }
+            ],
+            "separateProfileParameters": [
+              [
+                1.4331345068686643,
+                1.4160912670034544,
+                -0.053170302077385725
+              ],
+              [
+                1.433448709053959,
+                1.4396660791517715,
+                -0.03661854296708676
+              ]
+            ],
+            "separateTrainingMedianRate": [
+              8.959641275981982,
+              11.787453078236
+            ]
+          }
+        }
+      }
+    ],
+    "protocolSha256": "180f343634a9a1edac9f9af508c6ec19e3d7d082623e92d73cbc20e8bc666d21",
+    "schema": "BKL046_F656N_GAIA_CROP_REAL_DQ_V1",
+    "scientificClosures": 0,
+    "sourceCodeSha256": "858f56fc686b9afd485d8335e1ab71d457ce482bb8d2b81d57e0d653a4ec28d5",
+    "uniqueGaiaAcrossPairsAndModels": {
+      "both": 4,
+      "clean": 120,
+      "left": 17,
+      "right": 9
+    }
+  },
+  "diagnosticNGC6440": {
+    "datasetDates": {
+      "icaj09g1q": "2014-05-25",
+      "icaj10iwq": "2014-05-27",
+      "icaj11orq": "2014-09-07",
+      "icaj14bwq": "2014-09-12"
+    },
+    "externalFieldQualified": false,
+    "externalFieldTested": true,
+    "nativeExecutions": 0,
+    "pairs": [
+      {
+        "cleanTrainingIndividually": [
+          27,
+          34
+        ],
+        "cleanTrainingPairs": 6,
+        "exposures": [
+          "icaj11orq",
+          "icaj14bwq"
+        ],
+        "geometric": 430,
+        "models": {
+          "gauss": {
+            "categories": {
+              "both": {
+                "stars": 8,
+                "status": "insufficient_support"
+              },
+              "clean": {
+                "stars": 4,
+                "status": "insufficient_support"
+              },
+              "left": {
+                "stars": 8,
+                "status": "insufficient_support"
+              },
+              "right": {
+                "stars": 4,
+                "status": "insufficient_support"
+              }
+            },
+            "cleanZeroPointPairs": 11,
+            "profileParameterDistanceFromPaired": null,
+            "rejectedPairArmsByFirstCause": [
+              {
+                "accepted": 23,
+                "information": 5,
+                "other_core_defect": 76
+              },
+              {
+                "accepted": 37,
+                "information": 11,
+                "other_core_defect": 56
+              }
+            ],
+            "separateProfileParameters": [
+              [
+                0.8416763432182598,
+                0.8489172089200433,
+                -0.057861829591889465
+              ],
+              [
+                0.835838603875963,
+                0.837505051464622,
+                -0.05786621608456084
+              ]
+            ],
+            "separateTrainingMedianRate": [
+              4.762593343748542,
+              3.8759158141355314
+            ]
+          },
+          "moffat": {
+            "categories": {
+              "both": {
+                "stars": 8,
+                "status": "insufficient_support"
+              },
+              "clean": {
+                "stars": 4,
+                "status": "insufficient_support"
+              },
+              "left": {
+                "stars": 8,
+                "status": "insufficient_support"
+              },
+              "right": {
+                "stars": 4,
+                "status": "insufficient_support"
+              }
+            },
+            "cleanZeroPointPairs": 11,
+            "profileParameterDistanceFromPaired": null,
+            "rejectedPairArmsByFirstCause": [
+              {
+                "accepted": 23,
+                "information": 5,
+                "other_core_defect": 76
+              },
+              {
+                "accepted": 37,
+                "information": 11,
+                "other_core_defect": 56
+              }
+            ],
+            "separateProfileParameters": [
+              [
+                1.389275516881504,
+                1.4053178185702433,
+                -0.05715800514862125
+              ],
+              [
+                1.3696190389760818,
+                1.3748908096029875,
+                -0.062071567274246314
+              ]
+            ],
+            "separateTrainingMedianRate": [
+              4.762593343748542,
+              3.8759158141355314
+            ]
+          }
+        },
+        "status": "profile_fitted"
+      },
+      {
+        "cleanTrainingIndividually": [
+          29,
+          38
+        ],
+        "cleanTrainingPairs": 8,
+        "exposures": [
+          "icaj09g1q",
+          "icaj10iwq"
+        ],
+        "geometric": 434,
+        "models": {
+          "gauss": {
+            "categories": {
+              "both": {
+                "stars": 7,
+                "status": "insufficient_support"
+              },
+              "clean": {
+                "stars": 6,
+                "status": "insufficient_support"
+              },
+              "left": {
+                "stars": 8,
+                "status": "insufficient_support"
+              },
+              "right": {
+                "stars": 9,
+                "status": "insufficient_support"
+              }
+            },
+            "cleanZeroPointPairs": 9,
+            "profileParameterDistanceFromPaired": null,
+            "rejectedPairArmsByFirstCause": [
+              {
+                "accepted": 33,
+                "information": 9,
+                "other_core_defect": 66
+              },
+              {
+                "accepted": 39,
+                "information": 9,
+                "other_core_defect": 60
+              }
+            ],
+            "separateProfileParameters": [
+              [
+                0.8164004180122709,
+                0.8307089273765755,
+                -0.0305447337508117
+              ],
+              [
+                0.8234347531839696,
+                0.8348681355993702,
+                -0.05574875720262916
+              ]
+            ],
+            "separateTrainingMedianRate": [
+              3.275933675273557,
+              4.034495695448779
+            ]
+          },
+          "moffat": {
+            "categories": {
+              "both": {
+                "stars": 7,
+                "status": "insufficient_support"
+              },
+              "clean": {
+                "stars": 6,
+                "status": "insufficient_support"
+              },
+              "left": {
+                "stars": 8,
+                "status": "insufficient_support"
+              },
+              "right": {
+                "stars": 9,
+                "status": "insufficient_support"
+              }
+            },
+            "cleanZeroPointPairs": 9,
+            "profileParameterDistanceFromPaired": null,
+            "rejectedPairArmsByFirstCause": [
+              {
+                "accepted": 33,
+                "information": 9,
+                "other_core_defect": 66
+              },
+              {
+                "accepted": 38,
+                "information": 10,
+                "other_core_defect": 60
+              }
+            ],
+            "separateProfileParameters": [
+              [
+                1.3289370649010412,
+                1.3678619314335931,
+                -0.02990525560982014
+              ],
+              [
+                1.3569394630812661,
+                1.3733000792733503,
+                -0.05894109506550686
+              ]
+            ],
+            "separateTrainingMedianRate": [
+              3.275933675273557,
+              4.034495695448779
+            ]
+          }
+        },
+        "status": "profile_fitted"
+      }
+    ],
+    "pins": {
+      "calibration": "751714c17aef3c4e50ce24eeb9214b1cd2238d8bfc68c0c9df04d070197babb5",
+      "extractor": "e7850ca28a838d15cc6f992a12a75a961e628b970549762214a74d6ed657adeb",
+      "gaia": "67a730380310ec8d789cea1548e79a796e31c6061f17fe2502f8dbe89823c509",
+      "manifest": "a246f6f19ae5b17c12a46d14ded09996b09267f7805cb85684b6129ccc0fa685",
+      "plan": "5a0e79d9b59f6dc5e2d3aeae54d2002ea92c5682f9419cc55473b30f845232af",
+      "protocol": "a4d3c8f671718133f44b0a037f0acd6e3a8408bd5e895a528a25757bb55e8d6d",
+      "targetCatalogue": "2af43348cecc078b1badbf2161b20a1f8826ae0a8699802b48672c22fd286206"
+    },
+    "protocolSha256": "180f343634a9a1edac9f9af508c6ec19e3d7d082623e92d73cbc20e8bc666d21",
+    "schema": "BKL046_F656N_GAIA_CROP_NGC6440_EXTERNAL_V1",
+    "scientificClosures": 0,
+    "selectedTargetGaia": 4464,
+    "sharedGaiaWith30Dor": 0,
+    "sourceCodeSha256": "858f56fc686b9afd485d8335e1ab71d457ce482bb8d2b81d57e0d653a4ec28d5",
+    "totalTargetGaia": 14956,
+    "uniqueGaiaAcrossPairsAndModels": {
+      "both": 15,
+      "clean": 10,
+      "left": 16,
+      "right": 13
+    }
+  },
+  "nativeExecutions": 0,
+  "pins": {
+    "media30": "95c3a46855c4cb0e9b5261c930e0b82a4818e3c6b8a7bdbac55e269e12f9bf92",
+    "mediaNGC": "7ec54f1253e5fe76122f566f83c20b2e3c1c26498be511109d7eed90faee2fd5",
+    "protocol": "bea177a45d771f74045a2575cb70039565c557c68addd74cc3e708fb8cb58e87",
+    "source30": "e7850ca28a838d15cc6f992a12a75a961e628b970549762214a74d6ed657adeb",
+    "sourceNGC": "cfe1b5086e62afb098707489ac533337489369c856fc2ca1f61ce5b878b3702d"
+  },
+  "schema": "BKL046_F656N_EXPOSURE_INDEPENDENT_PSF_V1",
+  "scientificClosures": 0,
+  "transferredIntervalsCalibratedForSeparateTraining": false
+}

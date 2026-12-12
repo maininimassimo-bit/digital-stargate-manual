@@ -1,0 +1,111 @@
+{
+  "date": "2026-10-13",
+  "status": "CONTROL_FLOW_TESTED_AND_EXTERNAL_DATABASE_CONTENT_PINNED",
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "qualifies": [
+    "Studio-dependencies-ASV-catalog-plot-v1.json",
+    "Studio-script-AstrometricSolutionVerifier-v1.json"
+  ],
+  "databaseIdentity": {
+    "file": "Identita-database-Gaia-v1.json",
+    "sha256": "df6f5b9dfa33f45d67b7cd54e88049adf72cfdeb9de21082c3b104a773af41fc",
+    "fileCount": 20,
+    "bytes": 67834893663,
+    "filesBundled": false
+  },
+  "nativeReplay": {
+    "folder": "pi-asv-local-gaia-20261013-v3",
+    "receiptSha256": "6b492f377c4d458b2243e06f4f7f57f2377df7db6780a40f6b7462526b9e31c7",
+    "caseCount": 2,
+    "sourceCount": 2,
+    "result": "Post-hash get-info and actual local catalog query equal previous receipt cases.",
+    "independence": "Repeated same2-source query is reproducibility evidence, not a new independent scientific field."
+  },
+  "controlledJavaScript": {
+    "receiptSha256": "98e041d834a0fdd6bf5da4707068fac2ad5d81261abef363383a18524ff731e4",
+    "nodeVersion": "v24.19.0",
+    "caseCount": 13,
+    "sources": [
+      {
+        "path": "src/scripts/AstrometricSolutionVerifier/AstrometricSolutionVerifier.js",
+        "sha256": "7af1eb86a7df29fa610f186385d6228a8cccb8a7b16858e6c10eb056a971abb9"
+      },
+      {
+        "path": "include/pjsr/astrometry/AstrometricResiduals.js",
+        "sha256": "e6ade17a22bd0ec87979fbac35d97108cfa80ea08b5794fd530203b1d0a2e759"
+      }
+    ],
+    "scope": "Exact installed JS evaluated with explicit Node VM doubles. Tests control flow, not native processes, GUI, settings writes or Gaia data accuracy.",
+    "cases": [
+      {
+        "id": "main_reset_exit",
+        "status": "PASS"
+      },
+      {
+        "id": "main_noninteractive",
+        "status": "PASS"
+      },
+      {
+        "id": "main_view_target",
+        "status": "PASS"
+      },
+      {
+        "id": "main_no_target",
+        "status": "PASS"
+      },
+      {
+        "id": "main_cancel",
+        "status": "PASS"
+      },
+      {
+        "id": "main_reset_dialog_cycle",
+        "status": "PASS"
+      },
+      {
+        "id": "main_failure_after_persistence",
+        "status": "PASS"
+      },
+      {
+        "id": "catalog_manual_DR2",
+        "status": "PASS"
+      },
+      {
+        "id": "catalog_missing",
+        "status": "PASS"
+      },
+      {
+        "id": "catalog_invalid",
+        "status": "PASS"
+      },
+      {
+        "id": "catalog_unhandled_release_fallback",
+        "status": "PASS"
+      },
+      {
+        "id": "catalog_auto_search_contract",
+        "status": "PASS"
+      },
+      {
+        "id": "catalog_initial_magnitude_exceeds_database_high",
+        "status": "PASS"
+      }
+    ]
+  },
+  "findings": [
+    "Main reset-and-exit removes settings before creating configuration; noninteractive/view-target paths skip dialog and interactive SaveSettings.",
+    "Main saves interactive settings and parameters before engine execution; injected engine failure leaves result0 after those simulated persistence calls. No actual settings were written by this harness.",
+    "Dialog reset cycle replaces configuration without repeating initial LoadSettings/LoadParameters; cancel exits without saving.",
+    "Gaia selection handles unavailable/invalid process and selects release-specific wrapper; unhandled release codes fall back toDR3 in controlled dispatch.",
+    "Automatic magnitude count query uses metadata.ra/dec rather than searchCenterCoordinates and area-derived circular radius; actual catalog Load separately uses transformed search center and SearchRadius. This difference is source/control-flow evidence, not a measured catalog-completeness error.",
+    "A controlled catalog database upper magnitude8 still receives initial automatic query magnitude20 for the tested field; initial guess is clamped7..20, not to database upper limit. Actual configured database upper limit25.59 does not trigger this fixture."
+  ],
+  "provenanceImprovement": "Earlier v209 explicitly lacked full external database content identity. This later report adds20full SHA256 digests, stable size/mtime during/after hashing and a repeated post-hash native query; previous report remains immutable.",
+  "limitations": [
+    "No native GUI/reset/settings workflow executed; Node doubles verify control flow only.",
+    "No independent epoch propagation, parallax, angular accuracy, real noisy image or workflow acceptance demonstrated.",
+    "67.8GB external database is identified but not copied into archives; loss/change of those files prevents exact replay until matching content is restored.",
+    "Filesystem metadata stability plus recorded hashes cannot rule out an adversarial concurrent modification preserving metadata."
+  ],
+  "archive": "Prove-ASV-controllo-provenienza-v1.zip"
+}

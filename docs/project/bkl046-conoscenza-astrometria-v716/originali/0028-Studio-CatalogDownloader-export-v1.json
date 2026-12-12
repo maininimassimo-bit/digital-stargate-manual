@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL_SOURCE_READ_SCOPED_CONTROLLED_EXPORT",
+  "source": {
+    "path": "include/pjsr/astrometry/CatalogDownloaderDialog.js",
+    "sha256": "7ee745a1a1a4ab67d8ada9b4917b2e5255838ba3a4292f72f291e240c20036a3"
+  },
+  "verification": {
+    "file": "Verifica-CatalogDownloader-export-v1.json",
+    "sha256": "be08c4c5830a8db4dbbdd8a49cea5070ce06b462918acd24bca1ae1431e8d770"
+  },
+  "findings": [
+    "Exact SaveCatalog method: controlled CSV names containing commas/leading quote roundtrip with Python csv reader. Embedded quote also accepted by this reader; universal CSV compliance not established.",
+    "Newline-containing name is not quoted and splits one object into two malformed records. No claim that current remote catalog names contain such data.",
+    "Null names become empty; nonfinite optional diameter/magnitude are omitted; diameter conversion degrees*60 verified for0.25deg.",
+    "Save dialog cancellation opens no file. Injected write exception leaves partial text without explicit close in method; no atomic staging or finally present."
+  ],
+  "sourceOnly": [
+    "Radius parseFloat is checked only by <=0 or >180; NaN bypasses these comparisons. Callback not executed in this increment.",
+    "CoordinatesEditor initialized from metadata inherits its previously demonstrated zero-coordinate constructor issue; downstream native downloader test still pending.",
+    "Catalog maxRecords is restored only after DoLoad returns, not in finally. Session-static last selections change before successful download/save.",
+    "Search is instantiated online-only with null initial object. Manual-only serialization defect is not established on this caller path."
+  ],
+  "scope": "Installed modern include, distinct from legacy src/scripts/AdP/CatalogDownloader.js. No matching matrix row; evidence added at supplemental level without claiming legacy source review.",
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-CatalogDownloader-export-v1.zip",
+  "remaining": [
+    "Native dialog lifecycle, local catalog failure injection, actual PJSR file behavior, downstream CSV import compatibility, online service integration and scientific catalog accuracy."
+  ]
+}

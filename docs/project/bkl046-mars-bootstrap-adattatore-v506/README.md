@@ -1,0 +1,5 @@
+# Adattatore per il primo avvio del bootstrap MARS
+
+L'adattatore lega il piano all'installazione v504, ai record R4 trattenuti e alla configurazione del boot 24. Verifica prima il risultato del deployment e acquisisce il lock di transizione. Il lock R4 viene rilasciato per il collaudo del servizio e ripreso per rileggere i record e le identità effettive prima della ricevuta terminale. Il marker e la ricevuta sono pubblicati in esclusiva e sincronizzati.
+
+Su DSG-Shared, la prima ispezione è stata fermata dalla comparazione con un dizionario di stato SCM incompleto. La versione qui archiviata verifica i campi necessari e ha raggiunto il callback di prontezza del supervisore sulla configurazione del bootstrap. Ha verificato 804 file, 866 descrittori e una directory di output vuota. Nessuna chiamata SCM di avvio è stata effettuata. Resta il punto di ingresso con le due approvazioni operative.

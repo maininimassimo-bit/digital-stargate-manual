@@ -1,0 +1,41 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL_CONTROL_SOURCE_READ_SELECTED_NATIVE_CONTRACTS",
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "sources": [
+    {
+      "path": "include/pjsr/controls/DateTimeEditor.js",
+      "sha256": "9202d412cfc433874a80df16264be5f7a126561d41f8737b1fe6afcf3b49f864",
+      "coverage": "FULL_SOURCE_READ"
+    },
+    {
+      "path": "doc/pjsr/objects/DateTimeEditor/DateTimeEditor.html",
+      "sha256": "2a4213cfa508ea9a51bc338692613d654ffe179c80f9df71b7fb8e82fb214dd4",
+      "coverage": "SELECTED_PROPERTIES_AND_EVENT_DESCRIPTIONS_READ",
+      "reviewedLines": [
+        129,
+        170
+      ]
+    }
+  ],
+  "verification": {
+    "file": "Verifica-DateTimeEditor-native-v1.json",
+    "sha256": "212cfb27e16a674ab53d21dcacc8e6c54ed2b507e93f435c701d5cd17accf915"
+  },
+  "findings": [
+    "Native control roundtrip for calendar2026-03-29 02:30 returns03:30 with offset-120minutes; JDshift approximately3600seconds. Local Date construction mediates this path. Does not prove same outcome in other timezones.",
+    "Requested calendar years42/99 return1942/1999; year100 andJ2000roundtrip in recordedcases. Native JS Date multiargument year convention is visible in source; no full historicalcalendar audit.",
+    "Date-only constructor clears time, but later JDsetter retains18:00 in recordedcase. This differs from documented JDproperty statement that time is ignored without timecontrols.",
+    "dateTime getter exposes mutable object: setFullYear changes JD while widgets remain at oldyear and no callback fires.",
+    "Direct month callback applied toJanuary31 rolls date toMarch3; direct callback does not simulate actualwidget value/event updates, so widgetdisplay outcome is not a nativeuserinteraction claim.",
+    "JDsetter rounds to integerseconds, including carry to nextday; fractional-second probes retained."
+  ],
+  "scope": "Hidden native Dialog/DateTimeEditor construction and direct properties/callbacks; no GUIinteraction automation, settingswrites, filesoutsideownedstudy or astronomyprocessing.",
+  "remaining": [
+    "Other timezones, BCE/leapcalendar conventions, dateTime setter and everywidget event/nativeinteraction, tooltip and invalidvalue behavior.",
+    "Propagation of time errors into catalogpositions/ephemerides not quantified.",
+    "Projection and online-search dependencies remain separate unfinished work."
+  ],
+  "archive": "Prove-DateTimeEditor-native-v1.zip"
+}

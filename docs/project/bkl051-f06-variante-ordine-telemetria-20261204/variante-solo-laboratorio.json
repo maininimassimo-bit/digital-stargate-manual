@@ -1,0 +1,534 @@
+{
+  "changes": [
+    {
+      "after": {
+        "priorDuration": "D2",
+        "targetDuration": "D2"
+      },
+      "before": {
+        "priorDuration": "D1",
+        "targetDuration": "D1"
+      },
+      "blockSequence": 1,
+      "session": 1
+    },
+    {
+      "after": {
+        "priorDuration": "D2",
+        "targetDuration": "D1"
+      },
+      "before": {
+        "priorDuration": "D1",
+        "targetDuration": "D2"
+      },
+      "blockSequence": 2,
+      "session": 1
+    },
+    {
+      "after": {
+        "priorDuration": "D1",
+        "targetDuration": "D2"
+      },
+      "before": {
+        "priorDuration": "D2",
+        "targetDuration": "D1"
+      },
+      "blockSequence": 5,
+      "session": 1
+    },
+    {
+      "after": {
+        "priorDuration": "D1",
+        "targetDuration": "D1"
+      },
+      "before": {
+        "priorDuration": "D2",
+        "targetDuration": "D2"
+      },
+      "blockSequence": 7,
+      "session": 1
+    },
+    {
+      "after": {
+        "priorDuration": "D1",
+        "targetDuration": "D2"
+      },
+      "before": {
+        "priorDuration": "D2",
+        "targetDuration": "D1"
+      },
+      "blockSequence": 1,
+      "session": 2
+    },
+    {
+      "after": {
+        "priorDuration": "D1",
+        "targetDuration": "D1"
+      },
+      "before": {
+        "priorDuration": "D2",
+        "targetDuration": "D2"
+      },
+      "blockSequence": 2,
+      "session": 2
+    },
+    {
+      "after": {
+        "priorDuration": "D2",
+        "targetDuration": "D1"
+      },
+      "before": {
+        "priorDuration": "D1",
+        "targetDuration": "D2"
+      },
+      "blockSequence": 6,
+      "session": 2
+    },
+    {
+      "after": {
+        "priorDuration": "D2",
+        "targetDuration": "D2"
+      },
+      "before": {
+        "priorDuration": "D1",
+        "targetDuration": "D1"
+      },
+      "blockSequence": 8,
+      "session": 2
+    }
+  ],
+  "imposesOrderAdjustmentForAnalysis": true,
+  "inputs": {
+    "audit": "688ce8e34c45c54ec3f9d62e7d0f0803129b43a85a8a8e28f011f7e27cf47a0d",
+    "bridge": "1b133f44afd2d62032549ac08095c01637939acf5d02753797b1b7f79bb9d4af",
+    "design": "e046eb411d3043e5d2ce1a5f615fbe6eff52e8d4eee00199ae06976555021333",
+    "fixture": "ccc64b17ebfde968c30aa29885fd5deaa7fc9fc25d9ede1bf3eb00eb780a9f38"
+  },
+  "operational": false,
+  "prospectiveDesign": {
+    "D1VsD2": "Select two supported durations on the actual camera; keep target duration fixed within a block",
+    "connectedBlocks": [
+      {
+        "block": 1,
+        "durationChange": "stay",
+        "framesAtTarget": 5,
+        "gap": "short",
+        "position": 1,
+        "priorDuration": "D2",
+        "retainEveryFrame": true,
+        "session": 1,
+        "targetDuration": "D2"
+      },
+      {
+        "block": 1,
+        "durationChange": "switch",
+        "framesAtTarget": 5,
+        "gap": "short",
+        "position": 2,
+        "priorDuration": "D2",
+        "retainEveryFrame": true,
+        "session": 1,
+        "targetDuration": "D1"
+      },
+      {
+        "block": 1,
+        "durationChange": "switch",
+        "framesAtTarget": 5,
+        "gap": "long",
+        "position": 3,
+        "priorDuration": "D1",
+        "retainEveryFrame": true,
+        "session": 1,
+        "targetDuration": "D2"
+      },
+      {
+        "block": 1,
+        "durationChange": "stay",
+        "framesAtTarget": 5,
+        "gap": "long",
+        "position": 4,
+        "priorDuration": "D1",
+        "retainEveryFrame": true,
+        "session": 1,
+        "targetDuration": "D1"
+      },
+      {
+        "block": 2,
+        "durationChange": "switch",
+        "framesAtTarget": 5,
+        "gap": "short",
+        "position": 1,
+        "priorDuration": "D1",
+        "retainEveryFrame": true,
+        "session": 1,
+        "targetDuration": "D2"
+      },
+      {
+        "block": 2,
+        "durationChange": "stay",
+        "framesAtTarget": 5,
+        "gap": "long",
+        "position": 2,
+        "priorDuration": "D2",
+        "retainEveryFrame": true,
+        "session": 1,
+        "targetDuration": "D2"
+      },
+      {
+        "block": 2,
+        "durationChange": "stay",
+        "framesAtTarget": 5,
+        "gap": "short",
+        "position": 3,
+        "priorDuration": "D1",
+        "retainEveryFrame": true,
+        "session": 1,
+        "targetDuration": "D1"
+      },
+      {
+        "block": 2,
+        "durationChange": "switch",
+        "framesAtTarget": 5,
+        "gap": "long",
+        "position": 4,
+        "priorDuration": "D2",
+        "retainEveryFrame": true,
+        "session": 1,
+        "targetDuration": "D1"
+      },
+      {
+        "block": 3,
+        "durationChange": "stay",
+        "framesAtTarget": 5,
+        "gap": "long",
+        "position": 1,
+        "priorDuration": "D1",
+        "retainEveryFrame": true,
+        "session": 1,
+        "targetDuration": "D1"
+      },
+      {
+        "block": 3,
+        "durationChange": "switch",
+        "framesAtTarget": 5,
+        "gap": "long",
+        "position": 2,
+        "priorDuration": "D1",
+        "retainEveryFrame": true,
+        "session": 1,
+        "targetDuration": "D2"
+      },
+      {
+        "block": 3,
+        "durationChange": "switch",
+        "framesAtTarget": 5,
+        "gap": "short",
+        "position": 3,
+        "priorDuration": "D1",
+        "retainEveryFrame": true,
+        "session": 1,
+        "targetDuration": "D2"
+      },
+      {
+        "block": 3,
+        "durationChange": "stay",
+        "framesAtTarget": 5,
+        "gap": "short",
+        "position": 4,
+        "priorDuration": "D1",
+        "retainEveryFrame": true,
+        "session": 1,
+        "targetDuration": "D1"
+      },
+      {
+        "block": 4,
+        "durationChange": "switch",
+        "framesAtTarget": 5,
+        "gap": "long",
+        "position": 1,
+        "priorDuration": "D2",
+        "retainEveryFrame": true,
+        "session": 1,
+        "targetDuration": "D1"
+      },
+      {
+        "block": 4,
+        "durationChange": "stay",
+        "framesAtTarget": 5,
+        "gap": "short",
+        "position": 2,
+        "priorDuration": "D2",
+        "retainEveryFrame": true,
+        "session": 1,
+        "targetDuration": "D2"
+      },
+      {
+        "block": 4,
+        "durationChange": "stay",
+        "framesAtTarget": 5,
+        "gap": "long",
+        "position": 3,
+        "priorDuration": "D2",
+        "retainEveryFrame": true,
+        "session": 1,
+        "targetDuration": "D2"
+      },
+      {
+        "block": 4,
+        "durationChange": "switch",
+        "framesAtTarget": 5,
+        "gap": "short",
+        "position": 4,
+        "priorDuration": "D2",
+        "retainEveryFrame": true,
+        "session": 1,
+        "targetDuration": "D1"
+      },
+      {
+        "block": 1,
+        "durationChange": "switch",
+        "framesAtTarget": 5,
+        "gap": "short",
+        "position": 1,
+        "priorDuration": "D1",
+        "retainEveryFrame": true,
+        "session": 2,
+        "targetDuration": "D2"
+      },
+      {
+        "block": 1,
+        "durationChange": "stay",
+        "framesAtTarget": 5,
+        "gap": "long",
+        "position": 2,
+        "priorDuration": "D1",
+        "retainEveryFrame": true,
+        "session": 2,
+        "targetDuration": "D1"
+      },
+      {
+        "block": 1,
+        "durationChange": "stay",
+        "framesAtTarget": 5,
+        "gap": "short",
+        "position": 3,
+        "priorDuration": "D2",
+        "retainEveryFrame": true,
+        "session": 2,
+        "targetDuration": "D2"
+      },
+      {
+        "block": 1,
+        "durationChange": "switch",
+        "framesAtTarget": 5,
+        "gap": "long",
+        "position": 4,
+        "priorDuration": "D2",
+        "retainEveryFrame": true,
+        "session": 2,
+        "targetDuration": "D1"
+      },
+      {
+        "block": 2,
+        "durationChange": "stay",
+        "framesAtTarget": 5,
+        "gap": "short",
+        "position": 1,
+        "priorDuration": "D1",
+        "retainEveryFrame": true,
+        "session": 2,
+        "targetDuration": "D1"
+      },
+      {
+        "block": 2,
+        "durationChange": "switch",
+        "framesAtTarget": 5,
+        "gap": "short",
+        "position": 2,
+        "priorDuration": "D2",
+        "retainEveryFrame": true,
+        "session": 2,
+        "targetDuration": "D1"
+      },
+      {
+        "block": 2,
+        "durationChange": "switch",
+        "framesAtTarget": 5,
+        "gap": "long",
+        "position": 3,
+        "priorDuration": "D1",
+        "retainEveryFrame": true,
+        "session": 2,
+        "targetDuration": "D2"
+      },
+      {
+        "block": 2,
+        "durationChange": "stay",
+        "framesAtTarget": 5,
+        "gap": "long",
+        "position": 4,
+        "priorDuration": "D2",
+        "retainEveryFrame": true,
+        "session": 2,
+        "targetDuration": "D2"
+      },
+      {
+        "block": 3,
+        "durationChange": "switch",
+        "framesAtTarget": 5,
+        "gap": "long",
+        "position": 1,
+        "priorDuration": "D2",
+        "retainEveryFrame": true,
+        "session": 2,
+        "targetDuration": "D1"
+      },
+      {
+        "block": 3,
+        "durationChange": "stay",
+        "framesAtTarget": 5,
+        "gap": "short",
+        "position": 2,
+        "priorDuration": "D2",
+        "retainEveryFrame": true,
+        "session": 2,
+        "targetDuration": "D2"
+      },
+      {
+        "block": 3,
+        "durationChange": "stay",
+        "framesAtTarget": 5,
+        "gap": "long",
+        "position": 3,
+        "priorDuration": "D2",
+        "retainEveryFrame": true,
+        "session": 2,
+        "targetDuration": "D2"
+      },
+      {
+        "block": 3,
+        "durationChange": "switch",
+        "framesAtTarget": 5,
+        "gap": "short",
+        "position": 4,
+        "priorDuration": "D2",
+        "retainEveryFrame": true,
+        "session": 2,
+        "targetDuration": "D1"
+      },
+      {
+        "block": 4,
+        "durationChange": "stay",
+        "framesAtTarget": 5,
+        "gap": "long",
+        "position": 1,
+        "priorDuration": "D1",
+        "retainEveryFrame": true,
+        "session": 2,
+        "targetDuration": "D1"
+      },
+      {
+        "block": 4,
+        "durationChange": "switch",
+        "framesAtTarget": 5,
+        "gap": "long",
+        "position": 2,
+        "priorDuration": "D1",
+        "retainEveryFrame": true,
+        "session": 2,
+        "targetDuration": "D2"
+      },
+      {
+        "block": 4,
+        "durationChange": "switch",
+        "framesAtTarget": 5,
+        "gap": "short",
+        "position": 3,
+        "priorDuration": "D1",
+        "retainEveryFrame": true,
+        "session": 2,
+        "targetDuration": "D2"
+      },
+      {
+        "block": 4,
+        "durationChange": "stay",
+        "framesAtTarget": 5,
+        "gap": "short",
+        "position": 4,
+        "priorDuration": "D1",
+        "retainEveryFrame": true,
+        "session": 2,
+        "targetDuration": "D1"
+      }
+    ],
+    "connectionControls": [
+      {
+        "arm": "reconnect",
+        "duration": "D1",
+        "framesAtTarget": 5,
+        "matchedElapsedTimeFromLastExposure": true,
+        "session": 1
+      },
+      {
+        "arm": "remain_connected",
+        "duration": "D1",
+        "framesAtTarget": 5,
+        "matchedElapsedTimeFromLastExposure": true,
+        "session": 1
+      },
+      {
+        "arm": "reconnect",
+        "duration": "D2",
+        "framesAtTarget": 5,
+        "matchedElapsedTimeFromLastExposure": true,
+        "session": 1
+      },
+      {
+        "arm": "remain_connected",
+        "duration": "D2",
+        "framesAtTarget": 5,
+        "matchedElapsedTimeFromLastExposure": true,
+        "session": 1
+      },
+      {
+        "arm": "remain_connected",
+        "duration": "D1",
+        "framesAtTarget": 5,
+        "matchedElapsedTimeFromLastExposure": true,
+        "session": 2
+      },
+      {
+        "arm": "reconnect",
+        "duration": "D1",
+        "framesAtTarget": 5,
+        "matchedElapsedTimeFromLastExposure": true,
+        "session": 2
+      },
+      {
+        "arm": "remain_connected",
+        "duration": "D2",
+        "framesAtTarget": 5,
+        "matchedElapsedTimeFromLastExposure": true,
+        "session": 2
+      },
+      {
+        "arm": "reconnect",
+        "duration": "D2",
+        "framesAtTarget": 5,
+        "matchedElapsedTimeFromLastExposure": true,
+        "session": 2
+      }
+    ],
+    "estimator": "First centered-row profile projection minus median of next four; compare matched blocks and repeat across sessions",
+    "operational": false,
+    "required": [
+      "camera serial and driver versions",
+      "timestamped connect/ready and exposure transitions",
+      "constant gain/offset/binning/temperature",
+      "recorded illumination monitor for flats",
+      "preserve all original frames without new exclusion"
+    ],
+    "shortVsLong": "Set physical idle intervals before collection; log actual elapsed time and connection state"
+  },
+  "schema": "BKL051_F06_ORDER_CORRECTED_LAB_DESIGN_V1"
+}

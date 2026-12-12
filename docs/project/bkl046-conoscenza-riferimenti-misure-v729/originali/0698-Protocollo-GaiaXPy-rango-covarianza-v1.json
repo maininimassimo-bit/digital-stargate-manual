@@ -1,0 +1,17 @@
+{
+  "status": "FROZEN_BEFORE_SINGULAR_VALUES",
+  "input": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\gaiaxpy-real-sampling-v1\\Matrici-GaiaXPy-campionamento-reale-v1.npz",
+  "inputSha256": "8c169c67b5220423de33c46475568d6942e3cc2d9a0e56669bf9fd7ecd11637f",
+  "relativeEigenvalueTolerance": 1e-12,
+  "algebraicRankUpperBound": 110,
+  "reason": "Two55-dimensional coefficient vectors linearly map to343 samples; independent-band formal covariance rank cannot exceed110.",
+  "tests": [
+    "Symmetric part used only for eigensolver diagnostic; original asymmetry retained.",
+    "Compare eigenvalue counts with fixed rank bound and PSD tolerance."
+  ],
+  "limits": [
+    "Conditional formal covariance only; missing systematics can add covariance directions.",
+    "No regularization, inversion or whitening admission.",
+    "No new independent data or native calls."
+  ]
+}

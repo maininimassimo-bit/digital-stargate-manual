@@ -1,0 +1,101 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_DIRECT_RGB_HUE_TOGGLE_EFFECT",
+  "verification": {
+    "file": "Verifica-HDRMT-direct-hue-v1.json",
+    "sha256": "63d3e7af1dd014c131ff63c5f2f1d2507e00a187425f6c7ace7fb1a5072944ad"
+  },
+  "findings": [
+    "Two additional native cases enable preserveHue in direct RGB mode, without and with automatic midtones. Inputs match previous hue-off cases exactly; both parent run directories hash-match their archives.",
+    "Unlike selected intensity/lightness cases, direct mode output changes when preserveHue is enabled: maximum pixel differences0.096762 and0.0709515.",
+    "Maximum geometric HSI hue error on measured pixels is5.80461 degrees without automatic midtones and7.80457 with them. Prior hue-off extrema exceeded154 degrees, but reporting supports differ due to changed dark output.",
+    "RGB ratios and channel sums are still altered. The option does not establish exact HSI hue, spectral color or photometric preservation in this fixture.",
+    "Both calls execute; finite products save/reopen exactly. No random fields introduced."
+  ],
+  "analysis": {
+    "checkCount": 6,
+    "checks": [
+      {
+        "id": "direct_hue_none_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "direct_hue_none_paired_input_identity",
+        "pass": true
+      },
+      {
+        "id": "direct_hue_none_finite_output",
+        "pass": true
+      },
+      {
+        "id": "direct_hue_auto_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "direct_hue_auto_paired_input_identity",
+        "pass": true
+      },
+      {
+        "id": "direct_hue_auto_finite_output",
+        "pass": true
+      }
+    ],
+    "metrics": [
+      {
+        "id": "direct_hue_none",
+        "hueToggleMaxPixelDifference": 0.09676187132703051,
+        "hueToggleExactEquality": false,
+        "measuredPixels": 16384,
+        "maxCircularHSIHueErrorDegrees": 5.804611110539396,
+        "maxRGBRatioError": 0.4,
+        "inputMedianPerChannel": [
+          0.021834793836199816,
+          0.01528435568533987,
+          0.008733917534479926
+        ],
+        "outputMedianPerChannel": [
+          0.0003120470788115394,
+          0.0002202471130518389,
+          0.00012825894135508914
+        ],
+        "sampleSumRatioPerChannel": [
+          0.05669420295081813,
+          0.04342534710282026,
+          0.013540828161777718
+        ]
+      },
+      {
+        "id": "direct_hue_auto",
+        "hueToggleMaxPixelDifference": 0.07095147787799772,
+        "hueToggleExactEquality": false,
+        "measuredPixels": 16384,
+        "maxCircularHSIHueErrorDegrees": 7.804566775586203,
+        "maxRGBRatioError": 0.46253510771565864,
+        "inputMedianPerChannel": [
+          0.021834793836199816,
+          0.01528435568533987,
+          0.008733917534479926
+        ],
+        "outputMedianPerChannel": [
+          0.026701655001358172,
+          0.01892971220107909,
+          0.01117959985170399
+        ],
+        "sampleSumRatioPerChannel": [
+          1.2570499899645873,
+          1.3162694253557325,
+          1.4836485259626588
+        ]
+      }
+    ],
+    "scope": "Single proportional RGB profile, geometric HSI hue on R>1e-5 only; no perceptual fidelity or general option semantics proof."
+  },
+  "limitations": [
+    "One proportional RGB color and point-sampled profile; comparisons do not imply general efficacy across colors, gamut, working spaces or scientific observations.",
+    "Hue metric is geometric HSI, not necessarily the internal preserveHue color model or a perceptual metric. Dark-pixel support uses R>1e-5.",
+    "Need multi-color/common-support validation, masks/deringing, preview/full and astronomical presentation assessment."
+  ],
+  "archive": "Prove-HDRMT-direct-hue-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

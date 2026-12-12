@@ -1,0 +1,7 @@
+# BKL-046 MARS · Verifica bidimensionale dell'oracolo sui campi ZTF
+
+La prova offline riprende le pose Orion e M20 e i riferimenti già congelati. Inietta una deformazione affine subpixel su entrambi gli assi, un guadagno spazialmente variabile e un fondo con due componenti oblique. Usa due kernel d'interpolazione e conserva la maschera DQ originale. Il confronto include l'identità, la sola deformazione, fondo e guadagno senza deformazione e la perturbazione combinata. Le due repliche hanno prodotto gli stessi byte.
+
+Con la perturbazione combinata, il peggior 95º percentile dell'errore sul guadagno scende da 1,711 a 0,088 punti percentuali in Orion e da 2,128 a 0,215 in M20 usando il modello con spostamento e curvatura. Il peggior settoriale arriva rispettivamente a 0,114 e 0,416 punti. I peggiori errori vettoriali P95 sono 0,00233 e 0,00392 pixel sull'intero insieme e 0,00280 e 0,00616 pixel considerando il settore peggiore. I settori con meno di cinque sorgenti sono esclusi dal P95 settoriale e restano leggibili nel conteggio di copertura.
+
+Con fondo e guadagno ma senza deformazione, il modello più semplice stima meglio il guadagno in entrambi i campi. Nel tentativo nativo va quindi distinta la misura della registrazione dalla scelta del modello fotometrico. Le cifre descrivono le perturbazioni iniettate su queste pose, senza fissare tolleranze native. Nessuna esecuzione PixInsight, richiesta R4 o chiusura scientifica.

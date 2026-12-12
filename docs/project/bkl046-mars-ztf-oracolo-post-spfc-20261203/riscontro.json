@@ -1,0 +1,125 @@
+{
+  "nativeExecutions": 0,
+  "protocolSha256": "7814303470796697113b4ea4bd1437c0171a6462eb07777daa120874a477f946",
+  "rejected": [
+    "RAW_IDENTITY",
+    "WRONG_STAGE",
+    "ALTERED_REFERENCE_PIN",
+    "ALIASED_PRODUCT"
+  ],
+  "results": {
+    "nativeProvenanceVerified": false,
+    "referenceStage": "POST_SPFC_BEFORE_MGC",
+    "results": {
+      "M20": {
+        "anchors": 311,
+        "backgroundDeltaDnP05P50P95": [
+          83.18958740234375,
+          83.64730834960938,
+          84.12137451171876
+        ],
+        "backgroundTiles": 2178,
+        "identityDnMaxError": 0.001953125,
+        "phasedBackground": {
+          "x": {
+            "boxes": 8702,
+            "p05p50p95Dn": [
+              83.18896484375,
+              83.65277099609375,
+              84.12084350585937
+            ]
+          },
+          "y": {
+            "boxes": 8549,
+            "p05p50p95Dn": [
+              83.184716796875,
+              83.640380859375,
+              84.12283935546876
+            ]
+          }
+        },
+        "pixelRegistration": {
+          "medianEstimatedGainPercent": 2.0000003997323885,
+          "medianEstimatedShiftPx": [
+            5.876073725323236e-10,
+            1.014289751578147e-09
+          ],
+          "p95DistanceFromZeroGainPp": 2.000005452323099,
+          "p95DistanceFromZeroShiftPx": 1.6752578142952264e-07
+        },
+        "proofFiles": {
+          "identity": "88c377c264c71d6c8c725cb77ee0b1f34062014f4a9833b30e4287a8d61683c3",
+          "treatment": "45ea0510a9e5b98af429e8b88e868a4c9274fed04f59729d37ea3b2bd259e960"
+        },
+        "stellarChangePercentP05P50P95": [
+          1.999905038263361,
+          1.9999973143737693,
+          2.000069068393495
+        ],
+        "wcsMaxErrorArcsec": [
+          0.0,
+          0.0
+        ]
+      },
+      "Orion": {
+        "anchors": 255,
+        "backgroundDeltaDnP05P50P95": [
+          72.966552734375,
+          73.0325927734375,
+          73.16959228515626
+        ],
+        "backgroundTiles": 2109,
+        "identityDnMaxError": 0.001953125,
+        "phasedBackground": {
+          "x": {
+            "boxes": 8459,
+            "p05p50p95Dn": [
+              72.9652099609375,
+              73.03070068359375,
+              73.16700439453125
+            ]
+          },
+          "y": {
+            "boxes": 8307,
+            "p05p50p95Dn": [
+              72.966552734375,
+              73.0316162109375,
+              73.16883544921875
+            ]
+          }
+        },
+        "pixelRegistration": {
+          "medianEstimatedGainPercent": 1.9999999554090617,
+          "medianEstimatedShiftPx": [
+            2.790766669961595e-09,
+            2.5837248616871982e-09
+          ],
+          "p95DistanceFromZeroGainPp": 2.00000216318167,
+          "p95DistanceFromZeroShiftPx": 6.984457895976074e-08
+        },
+        "proofFiles": {
+          "identity": "361d201710bb22d152c5501f1f99c3c29394e927da66c86567e93e20856f7054",
+          "treatment": "98208f814827f8f5cca181a29ef13f7754a7ab57fe47447e50fce1f975d68d0e"
+        },
+        "stellarChangePercentP05P50P95": [
+          1.9999846246701591,
+          2.000001214560121,
+          2.000017436597332
+        ],
+        "wcsMaxErrorArcsec": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "schema": "BKL046_ZTF_FITS_NUMERICAL_READBACK_v1",
+    "scientificClosures": 0,
+    "stageReferenceSha256": {
+      "M20": "015822c9854ddbf5cbdec38a979e3785f1373784555e14fd7022a2c02ccf7a75",
+      "Orion": "9d777ac4d5c2ebc43d673d6155544610479de0b6f0c7ebd29cdc638d2e0519a2"
+    }
+  },
+  "schema": "BKL046_ZTF_POST_SPFC_PAIRED_FIXTURE_V1",
+  "scientificClosures": 0,
+  "syntheticFITS": true
+}

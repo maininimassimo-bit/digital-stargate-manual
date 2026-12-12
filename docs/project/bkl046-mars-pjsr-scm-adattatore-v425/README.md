@@ -1,0 +1,7 @@
+# BKL-046 — Adattatore SCM limitato alla transizione v425
+
+L'adattatore candidato apre solo DSGMarsPjsrIssuer per la transizione. Verifica account virtuale, SID ristretto, privilegio richiesto, tipo, controllo errori e comando noto. Il nuovo comando usa un percorso locale fisso e un pin esadecimale a 64 caratteri. Il cambio di comando richiede stato Stopped e avvio Disabled. L'impostazione Demand richiede inoltre una qualifica esterna dell'installazione e rilegge l'esito. Le chiamate di modifica lasciano invariati tipo, credenziali, dipendenze e ogni altro campo. Non c'è un comando per avviare o arrestare il servizio. [ChangeServiceConfigW](https://learn.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-changeserviceconfigw)
+
+Il collaudo ha interrogato SCM in lettura su un servizio Windows esistente e confermato l'assenza del servizio MARS. Le tre modifiche previste sono state esercitate solo in memoria con i parametri Win32 del candidato. Sono stati respinti account, percorso, SID o privilegio difformi, processo in esecuzione, abilitazione prematura, installazione non qualificata e pin fuori formato. Le due repliche sono identiche.
+
+Serve integrare il blocco amministrativo e i riscontri autentici di fase prima di chiamare l'adattatore in produzione. Il doppio controllo prima e dopo l'operazione non la rende atomica rispetto a un altro amministratore. Il candidato non contiene un ingresso a riga di comando per modificare SCM. Nessun servizio MARS modificato, nessuna ammissione R4 e nessuna esecuzione PixInsight.

@@ -1,0 +1,144 @@
+{
+  "BKL046": {
+    "a826CalibrationProvenance": {
+      "geometryTableInterpretationFieldsMatch": true,
+      "historicalGeometryDigestMatched": false,
+      "official2014GeometryCopiesWithSameDataBlocks": 3,
+      "scibasicHistoricalBlockDigestsMatched": [
+        "MASTER_BIAS",
+        "MASTER_FLAT",
+        "TRACE_TABLE",
+        "TWILIGHT_CUBE",
+        "WAVECAL_TABLE"
+      ],
+      "scientificEquivalenceVerified": false,
+      "scipostHistoricalBlockDigestsMatched": [
+        "LSF_PROFILE",
+        "STD_RESPONSE",
+        "STD_TELLURIC"
+      ],
+      "scipostHistoricalCubeHeaders": 5,
+      "skyHistoricalDigestMatched": false,
+      "skyLsfMatchesOfficialKit": true
+    },
+    "a826IdealLsfProjection": {
+      "candidateMinusScienceRangePercentagePoints": [
+        -6.183315073309631,
+        9.090304381807524
+      ],
+      "maxAbsoluteScienceReweightingPercentagePoints": 2.220446049250313e-14,
+      "medianCandidateMinusSciencePercentagePoints": 0.04432385705577524,
+      "scienceMedianFraction": 0.4626626412653505,
+      "slices": 1152
+    },
+    "a826Sky": {
+      "converged": true,
+      "historicalLsfIdentityProved": false,
+      "ifuCount": 24,
+      "posesWithVerifiedInputs": 4,
+      "productsVerified": 5,
+      "scientificEquivalenceVerified": false
+    },
+    "gaiaXpy": {
+      "formalCovarianceRank": 92,
+      "ngslRatios": 36,
+      "ngslRatiosAboveFormalScaleInAllTestedConvolutions": 19,
+      "ngslReferenceUncertaintyPropagated": false,
+      "numericalMethods": [
+        "eigvalsh",
+        "svd"
+      ],
+      "publicRatioReplayExact": true,
+      "samples": 343,
+      "strictHistoricalRankReplay": false,
+      "syntheticReplaysExact": 2,
+      "systematicCovariancePresent": false
+    },
+    "marsDecamControls": {
+      "actualMgcOutcomeVerified": false,
+      "orderedControlCount": 2,
+      "planSha256": "51a346d4322520a77f3a1b817d71077914f68610396d025af1c7590fc68a6b34"
+    },
+    "publicOriginalsV571": {
+      "manifestObjectRecords": 26,
+      "total": 32,
+      "verified": 20
+    },
+    "scientificClosure": false
+  },
+  "BKL051": {
+    "candidateStageStorageObservation": {
+      "drive": "O:",
+      "estimateSatisfied": false,
+      "estimatedMinimumBytes": 3415130112,
+      "nativeScratchIncluded": false,
+      "observedFreeBytes": 3395330048
+    },
+    "canonicalAdmission": false,
+    "controlledProductionQualification": "PENDING",
+    "expiredQtWitnessRetained": true,
+    "historicalFlatPairs": 8,
+    "maxSpatialDarkAssignmentWidthPpm": 144.9326586203956,
+    "offlineCandidateRegressionCasesPassed": 16,
+    "qtTechnicalSubject": "3a8e3c275a9f63f0fbcda3f1952e90a6b3ccdd52ff916818edb814b871970fd3",
+    "qtWitnessSession": 2
+  },
+  "establishedScientificClosuresByTheseRecords": 0,
+  "evidence": [
+    {
+      "artifact": "docs/dsg-conoscenza-bkl046-bkl051-v47-20261205/conoscenza.json",
+      "gitBlob": "c7ea414d8217f873deac153fec56df80aa2c0291",
+      "sha256": "42883a37b09c3841dafc87b1f332921ccd3390c191afca943470b13a54c32bdd"
+    },
+    {
+      "artifact": "docs/project/bkl046-matrice-chiusura-riscontri-v18-20261205/matrice.json",
+      "gitBlob": "33fdc05e1be59b02639d202e63bb041455836f1c",
+      "sha256": "427867d18633839364e5dad75437fd6bdb97b913bfb04365b70bc25bc56e0c00"
+    },
+    {
+      "artifact": "docs/project/bkl046-gaiaxpy-riproduzione-pubblica-rapporti-20261205/riproduzione.json",
+      "gitBlob": "b5460abc9aa60edae95eab88aa3e4dbd3d38945c",
+      "sha256": "5082e8ce37f7db2f65ac40717ddb7acfcb12b4a970d50f59110616cd7cae387b"
+    },
+    {
+      "artifact": "docs/project/bkl046-ngsl-rapporti-scala-incertezza-formale-20261205/riscontro.json",
+      "gitBlob": "200bf6cd32d72bd11be8c2e0dc7a941a7ac34e6e",
+      "sha256": "b56502c615f99fd8b833305898bf39b822a5d3514b0fec950ed374b3f90e494b"
+    },
+    {
+      "artifact": "docs/project/bkl046-a826-lsf-kit-eso-20261205/riscontro.json",
+      "gitBlob": "95e88e1889f80fba2bcef74314745eaa6676ef8a",
+      "sha256": "81e5041a24e33771de55c6315f4f2c846d788e8b87fdaaa335028c10423e40c2"
+    },
+    {
+      "artifact": "docs/project/bkl046-a826-calibrazioni-provenienza-datamd5-20261205/riscontro.json",
+      "gitBlob": "571988912746dc7389450350691258d16a485097",
+      "sha256": "ad8a378e30798554d0230ca1efdad39765922eb487c1715a30a2300db8a40200"
+    },
+    {
+      "artifact": "docs/project/bkl046-a826-scibasic-datamd5-20261205/riscontro.json",
+      "gitBlob": "6ce6fbf887eda6393add158a053a21964f149cce",
+      "sha256": "9b4200d38a4ddc59b8319aed5d38bfd368f65636137bc3659fed96f72668f59b"
+    },
+    {
+      "artifact": "docs/project/bkl046-a826-geometria-eso-riscontro-storico-20261205/riscontro.json",
+      "gitBlob": "599b9890800cb9fc57ca826349c2a49bacac2c1a",
+      "sha256": "bc900f9513477a118c337bfa5a8aa2d58c3fd126bae26794f00287339e5b3217"
+    },
+    {
+      "artifact": "docs/project/bkl046-a826-geometria-contratto-tabella-20261205/riscontro-finale.json",
+      "gitBlob": "08f9530e96ba4450f6dcaba820c7fef10cc91fed",
+      "sha256": "776ac4ee87f3c43abd86f599fcfda2589cc63c06d2ff5e47541048956333e9cb"
+    },
+    {
+      "artifact": "docs/project/bkl051-f06-capacita-dieci-flat-o-20261205/riscontro-volume-staging.json",
+      "gitBlob": "7f971dbb356dfe97d730b530554ea472757d18b8",
+      "sha256": "550ab623d24a4c0ef4bab6dfd141271c307ebf244f42a2ecc048758d3af17677"
+    }
+  ],
+  "inputHeadCommit": "260f60ed3bba2a4655709e0c436629a8351b254d",
+  "openAxes": 25,
+  "openFamilies": 7,
+  "openOwnerCriteria": 19,
+  "schema": "DSG_BKL046_BKL051_PUBLIC_KNOWLEDGE_V48"
+}

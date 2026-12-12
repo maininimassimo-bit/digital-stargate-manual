@@ -1,0 +1,274 @@
+{
+  "schema": "BKL051_F06_MISSING_RESPONSE_RECOVERY_V1",
+  "frozenRosterSha256": "263ec43ff4c0ad7c6f3fc05097550a0823715240b1943913396b8b19305da807",
+  "syntheticClock": true,
+  "recoveryAssumedExactOriginalResponse": true,
+  "reacquisitionValidated": false,
+  "productionQualified": false,
+  "sessions": [
+    {
+      "session": 1,
+      "firstBlockIndicator": false,
+      "models": {
+        "unadjusted": {
+          "pairs": 276,
+          "lossCases": [],
+          "worstFiniteBeforeRecovery": 15.400482170922489,
+          "worstAfterBestRecovery": 2.326460050486077,
+          "worstAfterEitherRecovery": 3.6174514614529634,
+          "worstBestRecovery": [
+            "1:connected:1:2",
+            "1:connected:3:4"
+          ],
+          "directRefits": 2
+        },
+        "withinBlockQuadratic": {
+          "pairs": 276,
+          "lossCases": [],
+          "worstFiniteBeforeRecovery": 15.477109936945867,
+          "worstAfterBestRecovery": 2.705289373413649,
+          "worstAfterEitherRecovery": 3.564585650133027,
+          "worstBestRecovery": [
+            "1:connected:1:2",
+            "1:connected:3:3"
+          ],
+          "directRefits": 2
+        },
+        "allThreeTimeTerms": {
+          "pairs": 276,
+          "lossCases": [],
+          "worstFiniteBeforeRecovery": 586.9931461659487,
+          "worstAfterBestRecovery": 6.5924261386498975,
+          "worstAfterEitherRecovery": 46.81924237161361,
+          "worstBestRecovery": [
+            "1:supplement-336:4",
+            "1:connected:1:2"
+          ],
+          "directRefits": 2
+        }
+      }
+    },
+    {
+      "session": 1,
+      "firstBlockIndicator": true,
+      "models": {
+        "unadjusted": {
+          "pairs": 276,
+          "lossCases": [
+            {
+              "missingBlocks": [
+                "1:connected:4:2",
+                "1:supplement-minimax:3"
+              ],
+              "lostContrasts": [
+                "switch/long/D1",
+                "pause/stay/D1"
+              ],
+              "recoverFirst": "1:supplement-minimax:3",
+              "factorsAfterRecoveringEither": {
+                "1:connected:4:2": 2.0038761985823106,
+                "1:supplement-minimax:3": 1.9416558011829255
+              }
+            }
+          ],
+          "worstFiniteBeforeRecovery": 11.30301866072632,
+          "worstAfterBestRecovery": 2.936389400056106,
+          "worstAfterEitherRecovery": 3.4880731164170453,
+          "worstBestRecovery": [
+            "1:connected:2:4",
+            "1:connected:3:3"
+          ],
+          "directRefits": 4
+        },
+        "withinBlockQuadratic": {
+          "pairs": 276,
+          "lossCases": [
+            {
+              "missingBlocks": [
+                "1:connected:4:2",
+                "1:supplement-minimax:3"
+              ],
+              "lostContrasts": [
+                "switch/long/D1",
+                "pause/stay/D1"
+              ],
+              "recoverFirst": "1:connected:4:2",
+              "factorsAfterRecoveringEither": {
+                "1:connected:4:2": 1.9326140898347055,
+                "1:supplement-minimax:3": 2.0136685126999523
+              }
+            }
+          ],
+          "worstFiniteBeforeRecovery": 30.67955385216332,
+          "worstAfterBestRecovery": 3.124216180031624,
+          "worstAfterEitherRecovery": 4.066516124253947,
+          "worstBestRecovery": [
+            "1:connected:2:4",
+            "1:connected:3:3"
+          ],
+          "directRefits": 4
+        },
+        "allThreeTimeTerms": {
+          "pairs": 276,
+          "lossCases": [
+            {
+              "missingBlocks": [
+                "1:connected:4:2",
+                "1:supplement-minimax:3"
+              ],
+              "lostContrasts": [
+                "switch/long/D1",
+                "pause/stay/D1"
+              ],
+              "recoverFirst": "1:connected:4:2",
+              "factorsAfterRecoveringEither": {
+                "1:connected:4:2": 2.3797130128328434,
+                "1:supplement-minimax:3": 2.48564728272888
+              }
+            }
+          ],
+          "worstFiniteBeforeRecovery": 17831.852733476913,
+          "worstAfterBestRecovery": 22.17352655229924,
+          "worstAfterEitherRecovery": 41.178092652203674,
+          "worstBestRecovery": [
+            "1:supplement-336:4",
+            "1:connected:1:2"
+          ],
+          "directRefits": 4
+        }
+      }
+    },
+    {
+      "session": 2,
+      "firstBlockIndicator": false,
+      "models": {
+        "unadjusted": {
+          "pairs": 276,
+          "lossCases": [],
+          "worstFiniteBeforeRecovery": 7.773784509526928,
+          "worstAfterBestRecovery": 2.1907027386260287,
+          "worstAfterEitherRecovery": 2.3749183056700898,
+          "worstBestRecovery": [
+            "2:connected:3:3",
+            "2:connected:2:3"
+          ],
+          "directRefits": 2
+        },
+        "withinBlockQuadratic": {
+          "pairs": 276,
+          "lossCases": [],
+          "worstFiniteBeforeRecovery": 9.811028717116711,
+          "worstAfterBestRecovery": 2.418648289848024,
+          "worstAfterEitherRecovery": 2.4845093143476085,
+          "worstBestRecovery": [
+            "2:connected:3:3",
+            "2:connected:1:2"
+          ],
+          "directRefits": 2
+        },
+        "allThreeTimeTerms": {
+          "pairs": 276,
+          "lossCases": [],
+          "worstFiniteBeforeRecovery": 1064.289119443803,
+          "worstAfterBestRecovery": 4.979625536737495,
+          "worstAfterEitherRecovery": 13.66700239135619,
+          "worstBestRecovery": [
+            "2:supplement-336:1",
+            "2:connected:1:2"
+          ],
+          "directRefits": 2
+        }
+      }
+    },
+    {
+      "session": 2,
+      "firstBlockIndicator": true,
+      "models": {
+        "unadjusted": {
+          "pairs": 276,
+          "lossCases": [
+            {
+              "missingBlocks": [
+                "2:connected:3:2",
+                "2:supplement-minimax:4"
+              ],
+              "lostContrasts": [
+                "switch/short/D2",
+                "pause/switch/D2"
+              ],
+              "recoverFirst": "2:supplement-minimax:4",
+              "factorsAfterRecoveringEither": {
+                "2:connected:3:2": 2.336759274537886,
+                "2:supplement-minimax:4": 1.3618792099529273
+              }
+            }
+          ],
+          "worstFiniteBeforeRecovery": 12.16753738760396,
+          "worstAfterBestRecovery": 2.5843455479605324,
+          "worstAfterEitherRecovery": 3.020242905335034,
+          "worstBestRecovery": [
+            "2:connected:2:2",
+            "2:connected:3:3"
+          ],
+          "directRefits": 4
+        },
+        "withinBlockQuadratic": {
+          "pairs": 276,
+          "lossCases": [
+            {
+              "missingBlocks": [
+                "2:connected:3:2",
+                "2:supplement-minimax:4"
+              ],
+              "lostContrasts": [
+                "switch/short/D2",
+                "pause/switch/D2"
+              ],
+              "recoverFirst": "2:supplement-minimax:4",
+              "factorsAfterRecoveringEither": {
+                "2:connected:3:2": 2.340817545928985,
+                "2:supplement-minimax:4": 1.342421133498979
+              }
+            }
+          ],
+          "worstFiniteBeforeRecovery": 26.30999016570586,
+          "worstAfterBestRecovery": 2.573166926726102,
+          "worstAfterEitherRecovery": 3.5253269933537354,
+          "worstBestRecovery": [
+            "2:connected:2:2",
+            "2:connected:3:3"
+          ],
+          "directRefits": 4
+        },
+        "allThreeTimeTerms": {
+          "pairs": 276,
+          "lossCases": [
+            {
+              "missingBlocks": [
+                "2:connected:3:2",
+                "2:supplement-minimax:4"
+              ],
+              "lostContrasts": [
+                "switch/short/D2",
+                "pause/switch/D2"
+              ],
+              "recoverFirst": "2:connected:3:2",
+              "factorsAfterRecoveringEither": {
+                "2:connected:3:2": 1.2754679177933004,
+                "2:supplement-minimax:4": 1.5267335725434688
+              }
+            }
+          ],
+          "worstFiniteBeforeRecovery": 23172977.368327223,
+          "worstAfterBestRecovery": 11.14316600468679,
+          "worstAfterEitherRecovery": 167.84957852830834,
+          "worstBestRecovery": [
+            "2:supplement-336:4",
+            "2:connected:3:4"
+          ],
+          "directRefits": 4
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "build": 1706,
+  "producerNativeCalls": 1,
+  "integrationNativeCalls": 4,
+  "nativeCallsRepeatedForRecovery": 0,
+  "recoveredExistingRawOutput": true,
+  "rawPreSavePixelsUnavailable": true,
+  "rawAverageOracleMaxError": 7.083861719436868e-09,
+  "rawVsReferenceRMSE": 0.003983326166476749,
+  "rawXNMLVsNormalizedImagesMaxDifference": 1.1175870895385742e-08,
+  "frozenComparisonTolerance": 1e-06,
+  "checks": [
+    {
+      "caseID": "raw_with_xnml",
+      "requestedInputs": 4,
+      "consumedInputs": 4,
+      "completeInputSet": true,
+      "referenceRMSE": 1.350430716446224e-08,
+      "maximumReferenceError": 3.427267075695184e-08,
+      "geometry": {
+        "width": 256,
+        "height": 256,
+        "channels": 1,
+        "bits": 64
+      },
+      "pixelProofExact": true
+    },
+    {
+      "caseID": "normalized_no_norm",
+      "requestedInputs": 4,
+      "consumedInputs": 4,
+      "completeInputSet": true,
+      "referenceRMSE": 1.4585095288655784e-08,
+      "maximumReferenceError": 3.427267075695184e-08,
+      "geometry": {
+        "width": 256,
+        "height": 256,
+        "channels": 1,
+        "bits": 64
+      },
+      "pixelProofExact": true
+    },
+    {
+      "caseID": "raw_missing_combined_xnml",
+      "requestedInputs": 4,
+      "consumedInputs": 3,
+      "completeInputSet": false,
+      "referenceRMSE": 1.2696985768056286e-08,
+      "maximumReferenceError": 4.172325135387567e-08,
+      "geometry": {
+        "width": 256,
+        "height": 256,
+        "channels": 1,
+        "bits": 64
+      },
+      "pixelProofExact": true
+    }
+  ],
+  "taggedBigIntFieldsPreserved": 66,
+  "originalInputByteChecks": [
+    {
+      "name": "identity",
+      "sha256": "b1171e507acbee383315f78094a7bcebb13daae6d975e1ca26bde9f3089effb4",
+      "baselineSha256": "b1171e507acbee383315f78094a7bcebb13daae6d975e1ca26bde9f3089effb4"
+    },
+    {
+      "name": "additive",
+      "sha256": "202a11c1703bdba4e5f4b6f0a346cbd4a961eda0a523ed7151b9a5a5a2bb6dc9",
+      "baselineSha256": "202a11c1703bdba4e5f4b6f0a346cbd4a961eda0a523ed7151b9a5a5a2bb6dc9"
+    },
+    {
+      "name": "multiplicative",
+      "sha256": "faf533c2cad66cb78f23e765373a2dc562c5a67e37bada2663c6902774041dc8",
+      "baselineSha256": "faf533c2cad66cb78f23e765373a2dc562c5a67e37bada2663c6902774041dc8"
+    },
+    {
+      "name": "combined",
+      "sha256": "b3dd894824987f1d89f3b95f0050fee2dd367bc6381fd7b08fd80a65a1a04887",
+      "baselineSha256": "b3dd894824987f1d89f3b95f0050fee2dd367bc6381fd7b08fd80a65a1a04887"
+    }
+  ],
+  "exactNewIntegrationReopens": 3,
+  "missingDataCaseReturnsSuccessButDatasetIncomplete": true,
+  "missingDataOutputAdmission": false,
+  "limits": [
+    "One noiseless scene and correlated affine variants;zero independent noise fields",
+    "Raw first output recovered fromexistingXISF afterreceipt serialization failure;original per-processAPI scalar metadata unavailable",
+    "Nativeconsumer compatibility onlyforconstantaffine coefficient fields;spatial coefficient,geometry,RGB,drizzle,rejection anduncertainty domains untested",
+    "Successandclosepixelagreement do notestablish completeinput consumption orscientificworkflowadmission"
+  ],
+  "completeStudy": false,
+  "newIndependentNoiseFields": 0
+}

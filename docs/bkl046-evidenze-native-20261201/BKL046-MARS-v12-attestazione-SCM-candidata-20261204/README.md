@@ -1,0 +1,7 @@
+# BKL-046 MARS v12 · Candidata di revisione per l'emittente SCM
+
+Il servizio installato è un bootstrap monouso. Le verifiche del worker includono la prenotazione precedente anche nel sorgente che controlla gli originali R4. Per questo la sola modifica del JSON non sarebbe sufficiente. La candidata lega il boot 24, la prenotazione v12, le impronte dei tre record R4 e l'identità NTFS della directory di stato. Aggiorna i due JSON, il controllo degli originali e l'impronta di quel controllo nel workload. I quattro file esatti sono archiviati su H:. Il manifesto fissa anche le dipendenze installate che la candidata riusa.
+
+Due ricostruzioni producono gli stessi byte. Nella replica con copie degli originali l'esito positivo simula 60 diritti di scrittura respinti. I casi negativi respingono prenotazione storica, identità di directory difforme, diritto di scrittura consentito, originale alterato e ricevuta di rilascio presente. Il test di accesso sotto il vero token del servizio resta parte del commissioning.
+
+Le ricevute storiche restano preservate. La lettura amministrativa della directory di output del bootstrap non è terminata perché Windows ha restituito operazione annullata. Lo stato di quel percorso resta da accertare prima di qualsiasi deployment. Restano da qualificare la transizione protetta con i due lock, le revisioni ARB e RQ e l'osservazione della nuova ricevuta sotto il token reale del servizio. La candidata non è installata, il servizio è fermo e la prenotazione R4 resta trattenuta.

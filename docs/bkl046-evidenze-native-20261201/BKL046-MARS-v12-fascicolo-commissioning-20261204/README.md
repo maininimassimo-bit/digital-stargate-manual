@@ -1,0 +1,7 @@
+# BKL-046 MARS v12 · Fascicolo di revisione del commissioning SCM
+
+Il fascicolo raccoglie 24 elementi verificati, compreso il soggetto. Include i quattro file con byte esatti della candidata, i collaudi delle interruzioni su replica, la verifica della ricevuta e della prova di possesso, la catena SCM storica e il lettore amministrativo della cartella protetta. Il pacchetto completo resta su H:. Due riletture verificano l'indice, l'insieme dei membri e le impronte di ciascun elemento. [Soggetto di revisione](soggetto.json)
+
+Il lettore amministrativo acquisisce in sola lettura i lock di transizione e R4 nell'ordine previsto, verifica boot, configurazione SCM, stato fermo e impronte degli originali. Della cartella di output controlla soltanto la presenza e le identità dei due percorsi attesi. Il collaudo osserva su NTFS una cartella senza i due file, con un file e con entrambi. L'esecuzione con token ordinario è stata respinta all'ingresso.
+
+La lettura amministrativa sul percorso reale è ancora in sospeso. Questo soggetto identifica i componenti disponibili per la revisione e le condizioni per comporre l'ingresso di produzione. Non abilita deployment, avvio SCM, chiusura di PixInsight o riconciliazione. Le ricevute attuali sono di replica, mentre la catena storica è riferita alla prenotazione precedente.

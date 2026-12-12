@@ -1,0 +1,158 @@
+{
+  "status": "SCOPED_ENUM_MEMBER_RECONCILIATION_NOT_FULL_OBJECT_CLOSURE",
+  "sourceSha256": "35cb1368584f3fc97be937669ce3bf3cd4e779813809430be343548b883c2677",
+  "nativeReceiptSha256": "7e75236976ab6f97df9796ce8dee2a84a7c10e8f70b55e87fb9ae9ff03af6c9e",
+  "members": [
+    {
+      "name": "Auto",
+      "documentedType": "int",
+      "documentedValue": 999,
+      "nativeObservedValue": 999,
+      "definitionLine": 284,
+      "installedDescription": "Automatic selection of the function that best fits each source. PSF.fitSource(), PSF.fitSources() and PSF.fitStars() fit every source with Moffat functions of beta = 2.5, 4, 6 and 10 and with a Gaussian function, and keep the acceptable fit with the smallest PSF.mad value, so a source is still fitted when some of the functions fail on it. StarDetector does the same when StarDetector.fitPSF is enabled.",
+      "evidenceLevel": "INSTALLED_DEFINITION_AND_NATIVE_INTEGER_VALUE_MATCH",
+      "validatedDomain": "Enumeration identity only; fitting behavior/domain remains separately partial"
+    },
+    {
+      "name": "Default",
+      "documentedType": "int",
+      "documentedValue": 0,
+      "nativeObservedValue": 0,
+      "definitionLine": 292,
+      "installedDescription": "A synonym for Gaussian.",
+      "evidenceLevel": "INSTALLED_DEFINITION_AND_NATIVE_INTEGER_VALUE_MATCH",
+      "validatedDomain": "Enumeration identity only; fitting behavior/domain remains separately partial"
+    },
+    {
+      "name": "Gaussian",
+      "documentedType": "int",
+      "documentedValue": 0,
+      "nativeObservedValue": 0,
+      "definitionLine": 300,
+      "installedDescription": "A Gaussian function. This is the default function.",
+      "evidenceLevel": "INSTALLED_DEFINITION_AND_NATIVE_INTEGER_VALUE_MATCH",
+      "validatedDomain": "Enumeration identity only; fitting behavior/domain remains separately partial"
+    },
+    {
+      "name": "Invalid",
+      "documentedType": "int",
+      "documentedValue": -1,
+      "nativeObservedValue": -1,
+      "definitionLine": 308,
+      "installedDescription": "An invalid or unsupported function type.",
+      "evidenceLevel": "INSTALLED_DEFINITION_AND_NATIVE_INTEGER_VALUE_MATCH",
+      "validatedDomain": "Enumeration identity only; fitting behavior/domain remains separately partial"
+    },
+    {
+      "name": "Lorentzian",
+      "documentedType": "int",
+      "documentedValue": 8,
+      "nativeObservedValue": 8,
+      "definitionLine": 316,
+      "installedDescription": "A Lorentzian function, equivalent to a Moffat function with fixed beta = 1.",
+      "evidenceLevel": "INSTALLED_DEFINITION_AND_NATIVE_INTEGER_VALUE_MATCH",
+      "validatedDomain": "Enumeration identity only; fitting behavior/domain remains separately partial"
+    },
+    {
+      "name": "Moffat",
+      "documentedType": "int",
+      "documentedValue": 1,
+      "nativeObservedValue": 1,
+      "definitionLine": 324,
+      "installedDescription": "A Moffat function with a fitted beta parameter.",
+      "evidenceLevel": "INSTALLED_DEFINITION_AND_NATIVE_INTEGER_VALUE_MATCH",
+      "validatedDomain": "Enumeration identity only; fitting behavior/domain remains separately partial"
+    },
+    {
+      "name": "Moffat15",
+      "documentedType": "int",
+      "documentedValue": 7,
+      "nativeObservedValue": 7,
+      "definitionLine": 332,
+      "installedDescription": "A Moffat function with fixed beta = 1.5.",
+      "evidenceLevel": "INSTALLED_DEFINITION_AND_NATIVE_INTEGER_VALUE_MATCH",
+      "validatedDomain": "Enumeration identity only; fitting behavior/domain remains separately partial"
+    },
+    {
+      "name": "Moffat25",
+      "documentedType": "int",
+      "documentedValue": 6,
+      "nativeObservedValue": 6,
+      "definitionLine": 340,
+      "installedDescription": "A Moffat function with fixed beta = 2.5.",
+      "evidenceLevel": "INSTALLED_DEFINITION_AND_NATIVE_INTEGER_VALUE_MATCH",
+      "validatedDomain": "Enumeration identity only; fitting behavior/domain remains separately partial"
+    },
+    {
+      "name": "Moffat4",
+      "documentedType": "int",
+      "documentedValue": 5,
+      "nativeObservedValue": 5,
+      "definitionLine": 348,
+      "installedDescription": "A Moffat function with fixed beta = 4.",
+      "evidenceLevel": "INSTALLED_DEFINITION_AND_NATIVE_INTEGER_VALUE_MATCH",
+      "validatedDomain": "Enumeration identity only; fitting behavior/domain remains separately partial"
+    },
+    {
+      "name": "Moffat6",
+      "documentedType": "int",
+      "documentedValue": 4,
+      "nativeObservedValue": 4,
+      "definitionLine": 356,
+      "installedDescription": "A Moffat function with fixed beta = 6.",
+      "evidenceLevel": "INSTALLED_DEFINITION_AND_NATIVE_INTEGER_VALUE_MATCH",
+      "validatedDomain": "Enumeration identity only; fitting behavior/domain remains separately partial"
+    },
+    {
+      "name": "Moffat8",
+      "documentedType": "int",
+      "documentedValue": 3,
+      "nativeObservedValue": 3,
+      "definitionLine": 364,
+      "installedDescription": "A Moffat function with fixed beta = 8.",
+      "evidenceLevel": "INSTALLED_DEFINITION_AND_NATIVE_INTEGER_VALUE_MATCH",
+      "validatedDomain": "Enumeration identity only; fitting behavior/domain remains separately partial"
+    },
+    {
+      "name": "MoffatA",
+      "documentedType": "int",
+      "documentedValue": 2,
+      "nativeObservedValue": 2,
+      "definitionLine": 372,
+      "installedDescription": "A Moffat function with fixed beta = 10.",
+      "evidenceLevel": "INSTALLED_DEFINITION_AND_NATIVE_INTEGER_VALUE_MATCH",
+      "validatedDomain": "Enumeration identity only; fitting behavior/domain remains separately partial"
+    },
+    {
+      "name": "VariableShape",
+      "documentedType": "int",
+      "documentedValue": 9,
+      "nativeObservedValue": 9,
+      "definitionLine": 380,
+      "installedDescription": "A variable shape function, whose kurtosis is controlled by a fitted shape parameter: a Gaussian for a shape of 2, a peaked function for smaller values, and a flat-topped function for larger values.",
+      "evidenceLevel": "INSTALLED_DEFINITION_AND_NATIVE_INTEGER_VALUE_MATCH",
+      "validatedDomain": "Enumeration identity only; fitting behavior/domain remains separately partial"
+    }
+  ],
+  "originalClosureCriteria": [
+    "Review complete object definitions and source/documentation discrepancies.",
+    "Reconcile every member with explicit evidence level and declared domain."
+  ],
+  "indexBoundary": "13 constants are documented and reconciled here; indexed memberCount zero does not represent absence of constants. No modification to4920trackedentity universe.",
+  "criteriaEvaluation": [
+    {
+      "criterion": "Review complete object definitions and source/documentation discrepancies.",
+      "fullCompletionEstablished": false,
+      "reason": "All13documented enumdefinitions mapped to native integer observations; compiled fitting implementation and every documented behavioral statement are not verified by this enum-value audit."
+    },
+    {
+      "criterion": "Reconcile every member with explicit evidence level and declared domain.",
+      "fullCompletionEstablished": false,
+      "reason": "All13documented enumdefinitions mapped to native integer observations; compiled fitting implementation and every documented behavioral statement are not verified by this enum-value audit."
+    }
+  ],
+  "completeStudy": false,
+  "newIndependentNoiseFields": 0,
+  "activatedInPortal": false,
+  "modelTrainingPerformed": false
+}

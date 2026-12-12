@@ -1,0 +1,120 @@
+{
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V322",
+  "predecessor": {
+    "commit": "5e5b18360e3c9297ba635dd0c3b97c8d0f37ca4d",
+    "sha256": "fa7b24d5b7156acf29bffd1f555f4685ca7147659f0163245600c6883a9fcd4a",
+    "path": "docs/project/bkl046-decam-psf-campi-indipendenti-v321/conoscenza-v321.json"
+  },
+  "decam": {
+    "byteExactReplica": true,
+    "verifiedArchiveCopies": 2,
+    "measuredStamps": 93,
+    "partialAxes": [
+      "PSF_PIXEL/1",
+      "PSF_PIXEL/2",
+      "PSF_PIXEL/3"
+    ],
+    "heldOutIndependentScenes": false,
+    "archiveSha256": "fe60a426488406b4bff3a462064616d85994ee0802cff1063ebe09092a4902b0",
+    "nativeExecution": false,
+    "stage": "DECam_PSF_CONTIGUOUS_HOLDOUT",
+    "outcomes": {
+      "NGC1291": {
+        "majority": {
+          "checkerboard": {
+            "relativeSseFull": {
+              "moffat": 18
+            },
+            "relativeSseOuter": {
+              "moffat": 18
+            }
+          },
+          "contiguous": {
+            "relativeSseFull": {
+              "gaussian": 4,
+              "moffat": 14
+            },
+            "relativeSseOuter": {
+              "moffat": 18
+            }
+          }
+        },
+        "stats": {
+          "boundaryByModel": {
+            "gaussian": 0,
+            "moffat": 0
+          },
+          "relativeSseFull": {
+            "count": 54,
+            "medianGaussian": 0.02132259533583884,
+            "medianMoffat": 0.01693933098286142,
+            "moffatWins": 37
+          },
+          "relativeSseOuter": {
+            "count": 54,
+            "medianGaussian": 0.06876904410477526,
+            "medianMoffat": 0.050968719571993656,
+            "moffatWins": 47
+          },
+          "status": {
+            "OK": 54
+          }
+        },
+        "verificationSha256": "41acd51b11fcd4d4377039ebf3af641372149f904fdb5a57fd34c921a41a2380"
+      },
+      "NGC253": {
+        "majority": {
+          "checkerboard": {
+            "relativeSseFull": {
+              "moffat": 13
+            },
+            "relativeSseOuter": {
+              "moffat": 13
+            }
+          },
+          "contiguous": {
+            "relativeSseFull": {
+              "gaussian": 2,
+              "moffat": 11
+            },
+            "relativeSseOuter": {
+              "moffat": 13
+            }
+          }
+        },
+        "stats": {
+          "boundaryByModel": {
+            "gaussian": 0,
+            "moffat": 0
+          },
+          "relativeSseFull": {
+            "count": 39,
+            "medianGaussian": 0.03393062923672895,
+            "medianMoffat": 0.0210805261113045,
+            "moffatWins": 30
+          },
+          "relativeSseOuter": {
+            "count": 39,
+            "medianGaussian": 0.17777264194354808,
+            "medianMoffat": 0.08406373754886978,
+            "moffatWins": 37
+          },
+          "status": {
+            "OK": 39
+          }
+        },
+        "verificationSha256": "58848779fd50353ae156db31dac358b6b27721b5e30466340e5fe02c1cf19122"
+      }
+    },
+    "archiveMembersVerified": 6,
+    "distinctGaiaSources": 31
+  },
+  "mars": {
+    "r4Admission": false,
+    "nativeTrialInThisIncrement": false
+  },
+  "production": {
+    "incompleteFamilies": 7,
+    "scientificClosures": 0
+  }
+}

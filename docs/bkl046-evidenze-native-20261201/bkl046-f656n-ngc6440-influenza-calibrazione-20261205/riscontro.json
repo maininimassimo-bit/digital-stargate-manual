@@ -1,0 +1,129 @@
+{
+  "baselineSha256": "589b97911c804b83e95fb3900d5d5e9d574bdbbb049cbe941f355c63878588c9",
+  "independentConfirmation": false,
+  "models": {
+    "gauss": {
+      "results": {
+        "floor": {
+          "coverageCounts": [
+            21
+          ],
+          "intervalScoreRange": [
+            0.17602470893428054,
+            0.2568584657201452
+          ],
+          "medianHalfWidthRange": [
+            0.07914373935053319,
+            0.1218180716696374
+          ],
+          "omissionsChangingWidth": 1
+        },
+        "scalar": {
+          "coverageCounts": [
+            20,
+            21
+          ],
+          "intervalScoreRange": [
+            0.1815196147721965,
+            0.2943738112971048
+          ],
+          "medianHalfWidthRange": [
+            0.06818285104591486,
+            0.11481683102434209
+          ],
+          "omissionsChangingWidth": 1
+        }
+      },
+      "singleCalibrationPairRetained": [
+        {
+          "groups": 19,
+          "methods": {
+            "floor": {
+              "covered": 21,
+              "meanIntervalScore": 0.17602470893428054,
+              "medianHalfWidth": 0.07914373935053319,
+              "p90HalfWidth": 0.12478424485804261
+            },
+            "scalar": {
+              "covered": 19,
+              "meanIntervalScore": 0.16279274987744954,
+              "medianHalfWidth": 0.05234911850764961,
+              "p90HalfWidth": 0.1424999815826532
+            }
+          },
+          "rankAvailable": true
+        },
+        {
+          "groups": 17,
+          "rankAvailable": false
+        }
+      ],
+      "singleSourceOmissions": 30,
+      "testSources": 21
+    },
+    "moffat": {
+      "results": {
+        "floor": {
+          "coverageCounts": [
+            21
+          ],
+          "intervalScoreRange": [
+            0.14927775814365604,
+            0.21973093581893752
+          ],
+          "medianHalfWidthRange": [
+            0.06509388179155266,
+            0.10263787357958626
+          ],
+          "omissionsChangingWidth": 1
+        },
+        "scalar": {
+          "coverageCounts": [
+            19,
+            21
+          ],
+          "intervalScoreRange": [
+            0.17186215770844893,
+            0.25025388915820923
+          ],
+          "medianHalfWidthRange": [
+            0.059269754629032584,
+            0.09703266810722933
+          ],
+          "omissionsChangingWidth": 1
+        }
+      },
+      "singleCalibrationPairRetained": [
+        {
+          "groups": 19,
+          "methods": {
+            "floor": {
+              "covered": 21,
+              "meanIntervalScore": 0.1459549553665916,
+              "medianHalfWidth": 0.06330254790137398,
+              "p90HalfWidth": 0.11331171890407919
+            },
+            "scalar": {
+              "covered": 19,
+              "meanIntervalScore": 0.16055118464988255,
+              "medianHalfWidth": 0.04916860659497042,
+              "p90HalfWidth": 0.13549800279501717
+            }
+          },
+          "rankAvailable": true
+        },
+        {
+          "groups": 17,
+          "rankAvailable": false
+        }
+      ],
+      "singleSourceOmissions": 30,
+      "testSources": 21
+    }
+  },
+  "originalPilotReproduced": true,
+  "pixInsightStarted": false,
+  "schema": "BKL046_NGC6440_CALIBRATION_INFLUENCE_V1",
+  "scientificClosures": 0,
+  "testPairsChanged": false
+}

@@ -1,0 +1,126 @@
+{
+  "absoluteFluxVerified": false,
+  "apertureLedgerReproduced": true,
+  "nativeExecutions": 0,
+  "pamRule": "Center PAM value multiplied into each fitted amplitude",
+  "pins": {
+    "epsf": "1e3c0ce1d9bc89800f4f249c49d34a1b8852e34fad9f377804eb9b26d4ec978c",
+    "ledger": "20a3701dde7c3c507bd387912db3b4e718fe17c53100210fd277e454bc9350b3",
+    "model": "6a8d9af2f12d7961686a58c95584faea0132f277eee5592a87412577eca8a892",
+    "source": "823b4d65f2495b30b55ada5a48bc2f5e86de023abc869ac6be0f6a5d9e5e5783"
+  },
+  "schema": "BKL046_GO9433_SATURATED_CORE_WING_PHOTOMETRY_V1",
+  "scientificClosures": 0,
+  "sharedCohort": 64,
+  "variants": {
+    "fixed": "WCS and translation centers fixed",
+    "free": "Pinned ePSF position search"
+  },
+  "visits": {
+    "visit01": {
+      "fixed": {
+        "minimumSharedWingPixels": 82,
+        "refusals": 1,
+        "sameSourcesChargeAperture": {
+          "count": 63,
+          "medianSigned": 0.0041146009785268944,
+          "p90Absolute": 0.016849798219259946,
+          "within10Percent": 63,
+          "within5Percent": 63
+        },
+        "wingFit": {
+          "count": 63,
+          "medianSigned": -0.00509824774443246,
+          "p90Absolute": 0.1527245065333394,
+          "within10Percent": 45,
+          "within5Percent": 26
+        },
+        "wingMinusChargeAperture": {
+          "count": 63,
+          "medianSigned": -0.004548178166899675,
+          "p90Absolute": 0.15116852404978903,
+          "within10Percent": 43,
+          "within5Percent": 25
+        }
+      },
+      "free": {
+        "minimumSharedWingPixels": 82,
+        "refusals": 2,
+        "sameSourcesChargeAperture": {
+          "count": 62,
+          "medianSigned": 0.0036790869826204275,
+          "p90Absolute": 0.017057591680202495,
+          "within10Percent": 62,
+          "within5Percent": 62
+        },
+        "wingFit": {
+          "count": 62,
+          "medianSigned": -0.02922458346975948,
+          "p90Absolute": 0.22609449166683865,
+          "within10Percent": 35,
+          "within5Percent": 16
+        },
+        "wingMinusChargeAperture": {
+          "count": 62,
+          "medianSigned": -0.02622279759402324,
+          "p90Absolute": 0.22659845305197837,
+          "within10Percent": 33,
+          "within5Percent": 18
+        }
+      }
+    },
+    "visit95": {
+      "fixed": {
+        "minimumSharedWingPixels": 79,
+        "refusals": 0,
+        "sameSourcesChargeAperture": {
+          "count": 64,
+          "medianSigned": 0.007021703757094988,
+          "p90Absolute": 0.017837860754069946,
+          "within10Percent": 64,
+          "within5Percent": 64
+        },
+        "wingFit": {
+          "count": 64,
+          "medianSigned": 0.0011645792211822381,
+          "p90Absolute": 0.20531055182435776,
+          "within10Percent": 41,
+          "within5Percent": 22
+        },
+        "wingMinusChargeAperture": {
+          "count": 64,
+          "medianSigned": -0.0009180902369940735,
+          "p90Absolute": 0.20700827448786155,
+          "within10Percent": 37,
+          "within5Percent": 20
+        }
+      },
+      "free": {
+        "minimumSharedWingPixels": 79,
+        "refusals": 2,
+        "sameSourcesChargeAperture": {
+          "count": 62,
+          "medianSigned": 0.007436338482047167,
+          "p90Absolute": 0.017909601046356947,
+          "within10Percent": 62,
+          "within5Percent": 62
+        },
+        "wingFit": {
+          "count": 62,
+          "medianSigned": -0.025495419640091888,
+          "p90Absolute": 0.21739698696921453,
+          "within10Percent": 30,
+          "within5Percent": 16
+        },
+        "wingMinusChargeAperture": {
+          "count": 62,
+          "medianSigned": -0.041257931349642396,
+          "p90Absolute": 0.22445475855981945,
+          "within10Percent": 29,
+          "within5Percent": 14
+        }
+      }
+    }
+  },
+  "wingRule": "3 < radius <= 6 px, DQ zero in both exposures at each relative offset, minimum 32 pixels"
+}

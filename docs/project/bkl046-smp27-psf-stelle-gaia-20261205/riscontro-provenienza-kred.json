@@ -1,0 +1,109 @@
+{
+  "schema": "BKL046_SMP27_HISTORICAL_KRED_INPUT_PROVENANCE_V1",
+  "priorPsfEvidenceSha256": "a9e09f90f4c99c37513251c60bed5fb703264ebbf9c988652b0a8a231aad2a25",
+  "upstreamCommit": "c3165e39948c77dfaaf4bdd00d273bd1286d3265",
+  "sourceLineage": [
+    {
+      "source": "https://github.com/kslong/kred/blob/c3165e39948c77dfaaf4bdd00d273bd1286d3265/py_progs/SetupTile.py",
+      "gitBlob": "1b7e5c37d93215fa9847507be58d9aeb03897b3d",
+      "sha256": "4d9ad7bef7ae34836df1d74599818c497cfac4416b34d6c9086cf52242806f72",
+      "anchors": [
+        {
+          "pattern": "one_name=.*one\\['Root'\\].*one\\['EXTNAME'\\]",
+          "lines": [
+            147
+          ]
+        },
+        {
+          "pattern": "x\\['Filename'\\]=xfiles",
+          "lines": [
+            150
+          ]
+        }
+      ]
+    },
+    {
+      "source": "https://github.com/kslong/kred/blob/c3165e39948c77dfaaf4bdd00d273bd1286d3265/py_progs/SwarpSetup.py",
+      "gitBlob": "3a7197dce5a54dd386b17c77a2c1f2f54116e6a7",
+      "sha256": "893ffefd4823c8225e058ca7e09e51d8cff42aef3d88b3f4bf941d32b86732a2",
+      "anchors": [
+        {
+          "pattern": "filelist=.*\\.in",
+          "lines": [
+            368
+          ]
+        },
+        {
+          "pattern": "xname=.*one\\['Filename'\\]",
+          "lines": [
+            376,
+            378
+          ]
+        },
+        {
+          "pattern": "f\\.write\\('%s\\\\n' % xname\\)",
+          "lines": [
+            380
+          ]
+        }
+      ]
+    },
+    {
+      "source": "https://github.com/kslong/kred/blob/c3165e39948c77dfaaf4bdd00d273bd1286d3265/py_progs/Swarp.py",
+      "gitBlob": "acc5d7153af7ad21b3d48769a6125103518a9805",
+      "sha256": "362a4e5db519022c5ac77ae677eb1de9b1664ed5d7ac1976c183d6bf05100d69",
+      "anchors": [
+        {
+          "pattern": "inputs=.*\\.in",
+          "lines": [
+            62
+          ]
+        },
+        {
+          "pattern": "lines=f\\.readlines\\(\\)",
+          "lines": [
+            68
+          ]
+        },
+        {
+          "pattern": "shdr\\['N_EXP'\\]=len\\(lines\\)",
+          "lines": [
+            94
+          ]
+        }
+      ]
+    }
+  ],
+  "tiles": [
+    {
+      "name": "T16",
+      "productSha256": "850a1a2341f4d6dad54e2e959454fe25f75c10a13ca70a46596cc47201e57ec0",
+      "inputCcdFileCount": 8,
+      "generatedDate": "2024-06-13T11:02:35",
+      "dateObs": "2024-06-13T11:02:35",
+      "combination": "MEDIAN",
+      "resampling": "LANCZOS3"
+    },
+    {
+      "name": "T05",
+      "productSha256": "254bb5e82e9626302accd510f88d1ed9ecd399ffdfdf4f4ff6ba91dab9a74e9e",
+      "inputCcdFileCount": 17,
+      "generatedDate": "2024-06-15T14:06:18",
+      "dateObs": "2024-06-15T14:06:18",
+      "combination": "MEDIAN",
+      "resampling": "LANCZOS3"
+    }
+  ],
+  "historicalInputListNames": [
+    "LMC_c35_T16.N662.t030.in",
+    "LMC_c37_T05.N662.t030.in"
+  ],
+  "countsMeaning": "CCD input file lines, not unique DECam exposures",
+  "rawExposureOverlapDetermined": false,
+  "archiveLookup": {
+    "endpoint": "https://astroarchive.noirlab.edu/api/adv_search/find/?rectype=file&limit=10",
+    "status": "TIMEOUT_NO_RESPONSE",
+    "scope": "exact final product name lookup"
+  },
+  "scientificClosure": false
+}

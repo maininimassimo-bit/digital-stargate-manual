@@ -1,0 +1,7 @@
+# BKL-046 · Originali SPCC, coordinate e banda stretta v726
+
+Il lotto ripristina i byte di 28 rapporti della conoscenza storica v1.146. Il controllo dei valori JSON decodificati ha verificato che i riferimenti assoluti rimandino all'albero storico di Digital StarGate PixInsight. Gli SHA-256 sono verificati contro capsula e inventario v590. I rapporti custodiscono esiti, misure e riferimenti d'archivio. [Impronte](impronte.json)
+
+Il confronto fra lettore WCS e coordinate CSV misura consistenza numerica e lascia aperte l'identità delle sorgenti e l'appartenenza alle regressioni. I rapporti sul fondo distinguono MAD nulla e positiva, calcolo delle proprietà e applicazione ai pixel. Il controllo negativo in modalità banda stretta usa deliberatamente un ingresso con risposta diversa. I protocolli di quadratura e della funzione di risposta spettrale fissano modelli di prova e non attestano la risposta fisica di un filtro.
+
+Le ricevute riguardano la conoscenza v1.138–v1.142. I contratti di astensione sono candidati documentali. Per riprodurre le copie eseguire estrai.py con la capsula, l'inventario v590 e una directory vuota. Nessuna prova nativa nuova, nessuna attivazione e nessuna chiusura scientifica. [Lotto v725](../bkl046-conoscenza-spcc-rumore-v725/README.md)

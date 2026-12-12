@@ -1,0 +1,64 @@
+{
+  "date": "2026-10-13",
+  "status": "SELECTED_SOURCE_READING_NATIVE_PERSISTENCE_AND_SCIENCE_UNVALIDATED",
+  "source": {
+    "path": "C:\\Program Files\\PixInsight\\include\\pjsr\\astrometry\\AstrometricMetadata.js",
+    "sha256": "f17828e28adae24179a942a33c3b539aee9e3143f4f921e6ac1ee62287324c06",
+    "lines": 2228
+  },
+  "newReadRanges": [
+    [
+      1036,
+      1260
+    ]
+  ],
+  "priorSameSourceReadingThisSequence": [
+    [
+      856,
+      1035
+    ]
+  ],
+  "fullMethodsNowRead": {
+    "UpdateWCSKeywords": [
+      984,
+      1069
+    ],
+    "SaveKeywords": [
+      1071,
+      1084
+    ],
+    "ModifyProperty": [
+      1086,
+      1089
+    ],
+    "RemoveProperty": [
+      1091,
+      1094
+    ],
+    "SaveProperties": [
+      1096,
+      1220
+    ]
+  },
+  "partialMethodRead": {
+    "saveControlPoints": [
+      1222,
+      1260
+    ]
+  },
+  "findings": [
+    "SaveKeywords callsUpdateWCSKeywords without generateargument;sourcebranch clearslistedFITS WCSkeywords ratherthanregeneratingthem;astrometricproperties handledseparately.",
+    "ModifyProperty writesStorable|Permanent;SaveProperties focalmm converts tometers rounded6decimals;pixelX/Y bothsinglexpixsz rounded3.",
+    "SaveProperties centerRA/DEC derivefromConvert_I_RD atgeometricimagecenter,whilebasicRA/DEC keywordsusemetadata.ra/dec;distinguish scalarreference metadata fromfulltransform.",
+    "Cleanupcondition repeats startsWith AstrometricSolution prefix twice;legacy Transformation_ImageToProjection deletion repeated. PCL:AstrometricSolution:Generation fields arewritten bysaveControlPoints separately. Effectofpossible retainedgenerationmetadata requiresnative/core behavior verification.",
+    "SaveProperties conditionally writes times/site;nullfield cleanup notexplicitfor allpre-existing acquisitionhints;do not label intentionallypreservedhint asdefect withoutdomaintrace."
+  ],
+  "limits": [
+    "No newnative tests;include/runtime/core regeneration andreal filepersist effects notproved by sourcealone.",
+    "No fullfile reading claim. Recordedchain1..1260 and1664..1715;remaining1261..1663 and1716..2228,subject to exact prior sourcehash verification.",
+    "Usebothkeyword/property unitsandcoordinate conventions; scientificaccuracy/uncertainty unvalidated."
+  ],
+  "newIndependentNoiseFields": 0,
+  "activatedInPortal": false,
+  "completeStudy": false
+}

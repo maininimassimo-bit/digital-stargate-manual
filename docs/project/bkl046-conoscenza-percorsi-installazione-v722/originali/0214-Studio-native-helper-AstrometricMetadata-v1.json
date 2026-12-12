@@ -1,0 +1,285 @@
+{
+  "date": "2026-10-13",
+  "status": "SELECTED_ORIGINAL_METADATA_METHODS_NATIVE_PRIMITIVES_AND_CONTROLLED_DATA_MAPS",
+  "source": {
+    "path": "C:\\Program Files\\PixInsight\\include\\pjsr\\astrometry\\AstrometricMetadata.js",
+    "sha256": "f17828e28adae24179a942a33c3b539aee9e3143f4f921e6ac1ee62287324c06",
+    "fullSourceTextRead": true
+  },
+  "protocolSha256": "1b395ee1efd82cad2da296b0699ca19c1124a130565202ca2c0e90c6e86fc753",
+  "nativeCases": 7,
+  "semanticChecks": 17,
+  "checks": [
+    {
+      "check": "input_nativePoint_mutated_twice",
+      "passed": true
+    },
+    {
+      "check": "explicit_unscaled_keeps_point",
+      "passed": true
+    },
+    {
+      "check": "keyword_array_identity",
+      "passed": true
+    },
+    {
+      "check": "oldRAduplicates_replace_once",
+      "passed": true
+    },
+    {
+      "check": "newRAduplicates_retained",
+      "passed": true
+    },
+    {
+      "check": "XY_single_value_rounded3",
+      "passed": true
+    },
+    {
+      "check": "focal_mm_round3",
+      "passed": true
+    },
+    {
+      "check": "RA_DEC_zero_retained",
+      "passed": true
+    },
+    {
+      "check": "geodetic_zeros_serialized",
+      "passed": true
+    },
+    {
+      "check": "old_date_hint_retained_null_start",
+      "passed": true
+    },
+    {
+      "check": "PIXSIZE_alias_removed",
+      "passed": true
+    },
+    {
+      "check": "unknown_focal_removed",
+      "passed": true
+    },
+    {
+      "check": "unknown_other_hints_preserved",
+      "passed": true
+    },
+    {
+      "check": "Nweights_rejected_at_structure_gate",
+      "passed": true
+    },
+    {
+      "check": "4Nweights_constructed_spline",
+      "passed": true
+    },
+    {
+      "check": "4Nweights_firstN_retained",
+      "passed": true
+    },
+    {
+      "check": "arbitrary_unit_center_probe",
+      "passed": true
+    }
+  ],
+  "findings": [
+    "ScaledConvert_I_RD mutatesnativePoint8,12 into4,6 then2,3onreuse;explicitunscaled leavesunchanged. Identityprojection controlled; no celestialeffect measured.",
+    "UpdateBasicKeywords nativeFITSKeyword arrays writebothX/Y4.123 fromoneparameter,roundfocal825.123mm;zeroRA/DEC/location accepted. Existingdate/coordinate/pixelhints retainedwhennewfieldsunknown exceptfocalexplicitlyremoved.",
+    "Oldkeywordduplicates collapsed whenreplaced,newduplicate entries remain;arrayidentity retained.",
+    "Legacycoordinatevectors for4points:4weights rejectedbystructure gate;16weights passandnativeSpline constructs,controlPoints retainonlyfirst4weights. Actuallegacyfileformat/weightmeaning compatibilityunvalidated."
+  ],
+  "limitations": [
+    "No actualcelestialaccuracy,legacyfiledecode/persistence/scientificacceptance;Nversus4Nweightdimensions areprobeinputs,intendedlegacyformat notassumed.",
+    "Coordinateprojection identity double hasarbitraryunits;mutationcontract only.",
+    "Core spline/fitting result inlastcase recordedincludingfailure;no posthoc change.",
+    "No actualimage,keyword-fileencoding/WCSpersistence,observerplacement orcameraaspecttruth measurement.",
+    "No fullparameter/dependency/spline-science closure;four-point arbitraryunitmodel not astronomical groundtruth."
+  ],
+  "cases": [
+    {
+      "caseID": "scaled_point_reuse",
+      "status": "OBSERVED",
+      "data": {
+        "before": {
+          "x": 8,
+          "y": 12
+        },
+        "first": {
+          "x": 4,
+          "y": 6
+        },
+        "after1": {
+          "x": 4,
+          "y": 6
+        },
+        "second": {
+          "x": 2,
+          "y": 3
+        },
+        "after2": {
+          "x": 2,
+          "y": 3
+        }
+      }
+    },
+    {
+      "caseID": "unscaled_point_preserved",
+      "status": "OBSERVED",
+      "data": {
+        "point": {
+          "x": 8,
+          "y": 12
+        },
+        "output": {
+          "x": 8,
+          "y": 12
+        }
+      }
+    },
+    {
+      "caseID": "keyword_duplicates",
+      "status": "OBSERVED",
+      "data": {
+        "arrayIdentityRetained": true,
+        "oldDuplicates": [
+          {
+            "name": "RA",
+            "value": "9",
+            "comment": "new"
+          },
+          {
+            "name": "OBJECT",
+            "value": "'CONTROLLED'",
+            "comment": ""
+          }
+        ],
+        "newDuplicates": [
+          {
+            "name": "RA",
+            "value": "9",
+            "comment": "new1"
+          },
+          {
+            "name": "RA",
+            "value": "10",
+            "comment": "new2"
+          }
+        ]
+      }
+    },
+    {
+      "caseID": "basic_positive_and_zero_fields",
+      "status": "OBSERVED",
+      "data": {
+        "keywords": [
+          {
+            "name": "XPIXSZ",
+            "value": "4.123",
+            "comment": "Pixel size, X-axis (um)"
+          },
+          {
+            "name": "YPIXSZ",
+            "value": "4.123",
+            "comment": "Pixel size, Y-axis (um)"
+          },
+          {
+            "name": "FOCALLEN",
+            "value": "825.123",
+            "comment": "Focal Length (mm)"
+          },
+          {
+            "name": "RA",
+            "value": "0.0000000000000000",
+            "comment": "Right ascension of the center of the image (deg)"
+          },
+          {
+            "name": "DEC",
+            "value": "0.0000000000000000",
+            "comment": "Declination of the center of the image (deg)"
+          },
+          {
+            "name": "DATE-OBS",
+            "value": "'2020-01-01T00:00:00'",
+            "comment": ""
+          },
+          {
+            "name": "OBSGEO-L",
+            "value": "0.0000000",
+            "comment": "Geodetic longitude (deg)"
+          },
+          {
+            "name": "OBSGEO-B",
+            "value": "0.0000000",
+            "comment": "Geodetic latitude (deg)"
+          },
+          {
+            "name": "OBSGEO-H",
+            "value": "0",
+            "comment": "Geodetic elevation (m)"
+          }
+        ]
+      }
+    },
+    {
+      "caseID": "basic_unknown_fields_retained",
+      "status": "OBSERVED",
+      "data": {
+        "keywords": [
+          {
+            "name": "XPIXSZ",
+            "value": "4",
+            "comment": ""
+          },
+          {
+            "name": "YPIXSZ",
+            "value": "6",
+            "comment": ""
+          },
+          {
+            "name": "RA",
+            "value": "100",
+            "comment": ""
+          },
+          {
+            "name": "DEC",
+            "value": "20",
+            "comment": ""
+          },
+          {
+            "name": "DATE-OBS",
+            "value": "'2020-01-01T00:00:00'",
+            "comment": ""
+          }
+        ]
+      }
+    },
+    {
+      "caseID": "legacy_weights_4",
+      "status": "EXCEPTION",
+      "errorName": "Error",
+      "error": "Error: Invalid spline world transformation: invalid or corrupted control point structures."
+    },
+    {
+      "caseID": "legacy_weights_16",
+      "status": "OBSERVED",
+      "data": {
+        "inputWeights": 16,
+        "retainedWeights": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "pointCount": 4,
+        "splineConstructed": true,
+        "probe": {
+          "x": 0.49999999999999994,
+          "y": 0.4999999999999999
+        }
+      }
+    }
+  ],
+  "newIndependentNoiseFields": 0,
+  "realImageOperations": 0,
+  "realPreferenceOperations": 0,
+  "activatedInPortal": false,
+  "modelWeightsUpdated": false,
+  "completeStudy": false
+}

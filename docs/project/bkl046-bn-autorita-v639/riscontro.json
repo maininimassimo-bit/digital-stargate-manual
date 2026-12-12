@@ -1,0 +1,106 @@
+{
+  "schema": "BKL046-BN-candidate-authority-test-v639",
+  "cases": [
+    {
+      "mode": "valid",
+      "refused": false,
+      "replayRefused": true,
+      "queries": 1
+    },
+    {
+      "mode": "duplicate-role",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "wrong-trust-pin",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "review-order",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "wrong-matrix",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "wrong-arb-receipt",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "review-refused",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "wrong-review-key",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "expired-request",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "wrong-request-boot",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "wrong-request-session",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "wrong-operator",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "duplicate-json-field",
+      "refused": true,
+      "queries": 0
+    },
+    {
+      "mode": "wrong-challenge",
+      "refused": true,
+      "queries": 1
+    },
+    {
+      "mode": "wrong-peer-session",
+      "refused": true,
+      "queries": 1
+    },
+    {
+      "mode": "peer-not-ready",
+      "refused": true,
+      "queries": 1
+    },
+    {
+      "mode": "late-peer",
+      "refused": true,
+      "queries": 1
+    },
+    {
+      "mode": "wrong-peer-key",
+      "refused": true,
+      "queries": 1
+    },
+    {
+      "mode": "peer-query-timeout",
+      "refused": true,
+      "queries": 1
+    }
+  ],
+  "ephemeralKeys": true,
+  "actualPeerPresent": false,
+  "productionAuthorityInstalled": false,
+  "admissionRequested": false,
+  "pixInsightStarted": false
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_LINEAR_OPERATOR_AND_REOPEN_VERIFIED",
+  "verification": {
+    "file": "Verifica-noise-aperture-native-v1.json",
+    "sha256": "e5eb52940624abcb6c4a580f1f290efb9e22ff3df39ebcbf5b4ba90aeae93a6f"
+  },
+  "findings": [
+    "PixelMath implements overlapping2x2average on three1088x1088Float64mosaics containing4096tiles each; all16x16validpixels pertile compared to retainedNumPytruth.",
+    "Tilefinalrow/column excluded because neighboring tile could contribute; no boundary data used as independent aperture samples.",
+    "All three native outputs finite, saved asXISF and reopened pixel-exactly withno-normalize. Initial/currentHistory andexactPixelMathinstance archived.",
+    "Native aperture variances retain approximately3.5fold inflation against diagonal-onlypixelvariance, confirming covariance requirement for this operator."
+  ],
+  "scope": "Native PixelMath numerical integration check, not a comparison of denoisers or astrophysical workflows. Original development draws reused without newseeds; no calibration/verification partition.",
+  "priorEvidence": {
+    "file": "Studio-noise-aperture-dev-v1.json",
+    "sha256": "c814be27b296d72055a4712bf12484a698572c3172efd4c4abf09abe64fa1ad3"
+  },
+  "remaining": [
+    "Signal-bearing scenes, realistic detector andcalibrationeffects, treatmentcomparisons, calibrateduncertaintycoverage andheldoutverification."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-noise-aperture-native-v1.zip"
+}

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VOTABLE version="1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xmlns:stc="http://www.ivoa.net/xml/STC/v1.30" >
+<RESOURCE name="CASDA TAP Result" type='results'>
+<INFO name="QUERY_STATUS" value="OK">Successful query</INFO>
+<INFO name="Instrument" value="Instrument">Instrument from which data originated</INFO>
+<INFO name="Server" value="https://api.skymapper.nci.org.au/public/tap/">URL of the endpoint used</INFO>
+<INFO name="Service Short Name" value="Skymapper TAP Public Access">Short name for the TAP service</INFO>
+<INFO name="Service Title" value="Skymapper TAP service (Public Access)">TAP service title</INFO>
+<INFO name="Service Publisher" value="National Computational Infrastructure">Publisher for the TAP service</INFO>
+<INFO name="Further Information" value="http://skymapper.anu.edu.au">Link to further information on the service</INFO>
+<INFO name="Contact Person" value="skymapper@anu.edu.au">Skymapper Team</INFO>
+<INFO name="Copyright" value="Copyright (c) 2019, NCI, Australian National University">Copyright notice</INFO>
+<INFO name="Query" value="SELECT TOP 160 object_id,raj2000,dej2000,gaia_dr3_id1,gaia_dr3_dist1,self_dist1,g_psf,e_g_psf,g_flags,g_nimaflags,g_ngood,r_psf,e_r_psf,r_flags,r_nimaflags,r_ngood,flags_psf,class_star FROM dr4.master WHERE raj2000 BETWEEN 3.92950912 AND 4.31405034 AND dej2000 BETWEEN -39.71262083 AND -39.56632542 AND g_psf&gt;15.8 AND g_psf&lt;22 AND r_psf&gt;15.8 AND r_psf&lt;22 AND e_g_psf&gt;0 AND e_g_psf&lt;=0.05 AND e_r_psf&gt;0 AND e_r_psf&lt;=0.05 AND g_flags BETWEEN 0 AND 3 AND r_flags BETWEEN 0 AND 3 AND g_nimaflags=0 AND r_nimaflags=0 AND g_ngood&gt;=2 AND r_ngood&gt;=2 AND class_star&gt;=0.9 AND gaia_dr3_id1&gt;0 AND gaia_dr3_dist1 BETWEEN 0 AND 1 AND self_dist1&gt;=8 ORDER BY g_psf,object_id">Query submitted by the user</INFO>
+<INFO name="Execution Time" value="1401ms">Time taken to execute query</INFO>
+<INFO name="Datetime Requested" value="2026-12-02 03:27:44 UTC">Date and time that the request was received</INFO>
+<INFO name="Table Name" value="dr4.master">Name of the table queried</INFO>
+<INFO name="Table Description" value="SkyMapper Data Release 4 - MAIN TABLE: Primary table of mean astrometric, photometric and shape measurements per object, with cross-match information to external tables.">Description of the table queried</INFO>
+<INFO name="Table Long Description" value="SkyMapper Data Release 4 - MAIN TABLE: Primary table of mean astrometric, photometric and shape measurements per object, with cross-match information to external tables.">Long description of the table queried</INFO>
+<TABLE name="results">
+<FIELD name="object_id" ID="object_id" datatype="long" ucd="meta.id;meta.main" >
+ <DESCRIPTION>Global unique object ID in the master table.</DESCRIPTION>
+</FIELD>
+<FIELD name="raj2000" ID="raj2000" datatype="double" unit="deg" ucd="pos.eq.ra;meta.main;stat.mean" >
+ <DESCRIPTION>Mean ICRS Right Ascension of the object</DESCRIPTION>
+</FIELD>
+<FIELD name="dej2000" ID="dej2000" datatype="double" unit="deg" ucd="pos.eq.dec;meta.main;stat.mean" >
+ <DESCRIPTION>Mean ICRS Declination of the object</DESCRIPTION>
+</FIELD>
+<FIELD name="gaia_dr3_id1" ID="gaia_dr3_id1" datatype="long" ucd="meta.id.cross" >
+ <DESCRIPTION>Unique identifier (source_id) of closest Gaia DR3 source</DESCRIPTION>
+</FIELD>
+<FIELD name="gaia_dr3_dist1" ID="gaia_dr3_dist1" datatype="float" unit="arcsec" ucd="pos.angDistance" >
+ <DESCRIPTION>Distance on sky to closest Gaia DR3 source</DESCRIPTION>
+</FIELD>
+<FIELD name="self_dist1" ID="self_dist1" datatype="float" unit="arcsec" ucd="pos.angDistance" >
+ <DESCRIPTION>Distance on sky to closest SMSS DR4 source</DESCRIPTION>
+</FIELD>
+<FIELD name="g_psf" ID="g_psf" datatype="float" unit="mag" ucd="phot.mag;stat.mean" >
+ <DESCRIPTION>Weighted mean g-band PSF magnitude</DESCRIPTION>
+</FIELD>
+<FIELD name="e_g_psf" ID="e_g_psf" datatype="float" unit="mag" ucd="stat.error;phot.mag" >
+ <DESCRIPTION>Error in weighted mean g-band PSF magnitude</DESCRIPTION>
+</FIELD>
+<FIELD name="g_flags" ID="g_flags" datatype="short" ucd="meta.code" >
+ <DESCRIPTION>Bitwise OR of Source Extractor flags from g-band measurements in photometry table</DESCRIPTION>
+</FIELD>
+<FIELD name="g_nimaflags" ID="g_nimaflags" datatype="int" ucd="meta.code" >
+ <DESCRIPTION>Number of flagged pixels from bad or saturated or crosstalk-affected pixels masks from g-band measurements in photometry table</DESCRIPTION>
+</FIELD>
+<FIELD name="g_ngood" ID="g_ngood" datatype="short" ucd="meta.number" >
+ <DESCRIPTION>Number of g-band observations used</DESCRIPTION>
+</FIELD>
+<FIELD name="r_psf" ID="r_psf" datatype="float" unit="mag" ucd="phot.mag;stat.mean" >
+ <DESCRIPTION>Weighted mean r-band PSF magnitude</DESCRIPTION>
+</FIELD>
+<FIELD name="e_r_psf" ID="e_r_psf" datatype="float" unit="mag" ucd="stat.error;phot.mag" >
+ <DESCRIPTION>Error in weighted mean r-band PSF magnitude</DESCRIPTION>
+</FIELD>
+<FIELD name="r_flags" ID="r_flags" datatype="short" ucd="meta.code" >
+ <DESCRIPTION>Bitwise OR of Source Extractor flags from r-band measurements in photometry table</DESCRIPTION>
+</FIELD>
+<FIELD name="r_nimaflags" ID="r_nimaflags" datatype="int" ucd="meta.code" >
+ <DESCRIPTION>Number of flagged pixels from bad or saturated or crosstalk-affected pixels masks from r-band measurements in photometry table</DESCRIPTION>
+</FIELD>
+<FIELD name="r_ngood" ID="r_ngood" datatype="short" ucd="meta.number" >
+ <DESCRIPTION>Number of r-band observations used</DESCRIPTION>
+</FIELD>
+<FIELD name="flags_psf" ID="flags_psf" datatype="int" ucd="meta.code" >
+ <DESCRIPTION>Bitmask indicating whether photometry is likely biased by neighbours at &gt;1%; bits 0-5 correspond to filters z-u</DESCRIPTION>
+</FIELD>
+<FIELD name="class_star" ID="class_star" datatype="float" ucd="src.class.starGalaxy;stat.max" >
+ <DESCRIPTION>Maximum stellarity index from photometry table (between 0=no star and 1=star)</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+           <TR><TD>8981832</TD><TD>4.108799</TD><TD>-39.593846</TD><TD>4997902500025036672</TD><TD>0.08</TD><TD>15.0</TD><TD>19.0329</TD><TD>0.0113</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>18.7801</TD><TD>0.0119</TD><TD>0</TD><TD>0</TD><TD>8</TD><TD>0</TD><TD>0.962</TD></TR>
+           <TR><TD>8981869</TD><TD>4.224336</TD><TD>-39.567694</TD><TD>4997903118500336384</TD><TD>0.18</TD><TD>15.0</TD><TD>19.103</TD><TD>0.0122</TD><TD>0</TD><TD>0</TD><TD>5</TD><TD>18.8467</TD><TD>0.014</TD><TD>0</TD><TD>0</TD><TD>8</TD><TD>0</TD><TD>0.965</TD></TR>
+           <TR><TD>8981667</TD><TD>4.152099</TD><TD>-39.692695</TD><TD>4997900678958867328</TD><TD>0.04</TD><TD>15.0</TD><TD>19.4305</TD><TD>0.0287</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>18.5681</TD><TD>0.0142</TD><TD>0</TD><TD>0</TD><TD>10</TD><TD>0</TD><TD>0.978</TD></TR>
+           <TR><TD>8981812</TD><TD>4.2056</TD><TD>-39.643666</TD><TD>4997901194354958080</TD><TD>0.07</TD><TD>15.0</TD><TD>19.7228</TD><TD>0.0253</TD><TD>0</TD><TD>0</TD><TD>3</TD><TD>19.0999</TD><TD>0.0166</TD><TD>0</TD><TD>0</TD><TD>7</TD><TD>0</TD><TD>0.944</TD></TR>
+           <TR><TD>8981942</TD><TD>4.272054</TD><TD>-39.578325</TD><TD>4997903255939283968</TD><TD>0.01</TD><TD>15.0</TD><TD>19.7562</TD><TD>0.0169</TD><TD>0</TD><TD>0</TD><TD>4</TD><TD>18.8161</TD><TD>0.0113</TD><TD>0</TD><TD>0</TD><TD>7</TD><TD>0</TD><TD>0.977</TD></TR>
+           <TR><TD>8981772</TD><TD>4.025435</TD><TD>-39.662811</TD><TD>4997942941437069440</TD><TD>0.03</TD><TD>15.0</TD><TD>19.856</TD><TD>0.0389</TD><TD>0</TD><TD>0</TD><TD>3</TD><TD>19.356</TD><TD>0.0136</TD><TD>0</TD><TD>0</TD><TD>7</TD><TD>0</TD><TD>0.914</TD></TR>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-13",
+  "status": "SELECTED_SOURCE_READ_NATIVE_IMPORT_REACHABILITY_PENDING",
+  "sources": [
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-Helper.js",
+      "sha256": "f777ca36422a49adc67222c28495067bd338e6ac82394688c3975803c9f9b1d4",
+      "reviewedLines": [
+        [
+          1013,
+          1029
+        ],
+        [
+          1095,
+          1140
+        ]
+      ],
+      "fullFileRead": false
+    },
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-FileItem.js",
+      "sha256": "c85ce36cfe51b2b6f8ee5d7882e7d53a792a622acf019fb54aaa29a33d681099",
+      "reviewedLines": [
+        [
+          108,
+          163
+        ]
+      ],
+      "fullFileRead": false
+    },
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-Global.js",
+      "sha256": "0872b4108032866d2bee5d64aa148c47845b7cc92956ff6c68a1df0ff86848f6",
+      "reviewedLines": [
+        [
+          79,
+          79
+        ]
+      ],
+      "fullFileRead": false
+    }
+  ],
+  "findings": [
+    "FileItem.updateKeywords sanitizes path/header values and path takes precedence.",
+    "sanitizeKeywordValue replaces characters outside configured charset -():. a-zA-Z0-9 with hyphen.",
+    "The direct-method underscore-value collision fixture is not retained unchanged by this selected import path.",
+    "FileItem constructor accepts supplied keyword maps directly in selected lines;caller reachability still unverified."
+  ],
+  "limitations": [
+    "Only recorded source sections read;not full Helper,FileItem or Global.",
+    "No native sanitizer/import test in this increment.",
+    "Other ingress paths,keyword names and GUI constraints not verified."
+  ],
+  "completeStudy": false
+}

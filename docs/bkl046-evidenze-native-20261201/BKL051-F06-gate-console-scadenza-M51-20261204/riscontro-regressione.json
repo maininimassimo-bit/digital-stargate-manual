@@ -1,0 +1,54 @@
+{
+  "archiveSha256": "1da850cbe0255a162ae3ab73e924e441eec199629877ce882a7567c7f51a13d6",
+  "canonicalAdmission": false,
+  "cases": [
+    {
+      "count": 5,
+      "file": "rilascio.test.cjs",
+      "fixtureSha256": "c09938f7862d444b2df5b17f0039d8ff79cc38c04b21d5e84fd2751685d4b6d8",
+      "testNames": [
+        "permission is checked after exact parent exit with custody through receipt",
+        "custody loss before handoff never requests release",
+        "expired permission after waiting never requests release",
+        "loss after handoff leaves outcome unconfirmed",
+        "exit journaling failure prevents custody confirmation and release"
+      ]
+    },
+    {
+      "count": 3,
+      "file": "trasporto.test.cjs",
+      "fixtureSha256": "8b33286bce8ea821788cfb038ac5e30771d792f1ff8ec1a33851d8a7f43f16b7",
+      "testNames": [
+        "partial response fences the command while leaving the exact child alive",
+        "reply split across writes before deadline is assembled once",
+        "unsolicited extra frame in same chunk fences before response adoption"
+      ]
+    },
+    {
+      "count": 4,
+      "file": "custodia.test.cjs",
+      "fixtureSha256": "6fe1ea10addb88a8b97c8eb5896a2a56ff6d81166986334d4df99011689c430e",
+      "testNames": [
+        "holds all signed bytes and directories through fixture receipt readback",
+        "rejects bytes changed after the JS verification but before the hold",
+        "rejects deletion after the JS verification but before the hold",
+        "an open writer blocks acquisition"
+      ]
+    },
+    {
+      "count": 4,
+      "file": "scadenza.test.cjs",
+      "fixtureSha256": "5df2661fc923237b77ad389ad949a43dd78610c261d334485f5f5cb1f120c8fc",
+      "testNames": [
+        "monotonic check rejects a frame delivered after a loop stall",
+        "monotonic check rejects an early frame if journaling stalls beyond the deadline",
+        "a pending pre-send journal does not block the deadline or send a late command",
+        "an unfinished response journal never advances the parent"
+      ]
+    }
+  ],
+  "nativeTrialsStarted": false,
+  "passed": 16,
+  "schema": "BKL051_F06_CONSOLE_DEADLINE_REBOUND_REGRESSIONS_V1",
+  "subjectSha256": "158581e216ca82aaaddc44de75d31686de40ea1f9d4909b6c53003e85bbd9539"
+}

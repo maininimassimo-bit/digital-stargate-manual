@@ -1,0 +1,323 @@
+{
+  "date": "2026-10-13",
+  "status": "HELDOUT_REFERENCE_SUBSTUDY_ONLY",
+  "verification": {
+    "file": "Verifica-drizzle-interval-independent-v1.json",
+    "sha256": "119154ca11fa4e33dcacf2e5a6f4b2c8c1d9e9cdd094c25a24553a515de65808"
+  },
+  "findings": [
+    "296073 independent verification aperture trials under reserved VERIFY seeds and prespecified curved spatial expectation; calibration used affine fields and separate CAL seeds.",
+    "All nine case streams replay exactly; frozen widths, protocol and calibration files remain unchanged against their published archive.",
+    "Frozen calibrated95% intervals have observed coverage94.8536%-95.1546%; fixed Gaussian intervals94.9479%-95.1911%. These results do not establish superiority of empirical calibration.",
+    "Nominal95% lies inside all18 prespecified simultaneous Hoeffding bounds of approximately plus/minus1 percentage point. Bounds concern coverage probabilities conditional on frozen widths and this reference design; no workflow acceptance gate was set.",
+    "No excluded or replaced verification cases; no thresholds fitted to these verification outcomes."
+  ],
+  "results": {
+    "status": "INDEPENDENT_REFERENCE_VERIFICATION_EXECUTED",
+    "protocolSha256": "651573f6d6c917e1d814f4a048dad003f12272c9e794f78ffc222f2a41546f37",
+    "frozenWidthsSha256": "cb2c1315d0d7a23912e0243728c0e05eb40e5b6f34e6966a1152545c1bde9183",
+    "epsilon": 0.009999886928267707,
+    "cases": [
+      {
+        "id": "low_count_R",
+        "seed": 11641955799432879837,
+        "mean": 72.04421355986385,
+        "variance": 17.6635085815845,
+        "readVariance": 0.6006250000000001,
+        "replicates": 32897,
+        "meanZ": -0.005723986693999441,
+        "varianceZ": 0.9939332691248256,
+        "measures": {
+          "frozenCalibration": {
+            "width": 1.953064985757629,
+            "covered": 31266,
+            "coverage": 0.9504210110344409,
+            "simultaneousHoeffding95Bounds": [
+              0.9404211241061732,
+              0.9604208979627086
+            ],
+            "nominal95InsideBounds": true
+          },
+          "fixedGaussian": {
+            "width": 1.9599639845400536,
+            "covered": 31290,
+            "coverage": 0.9511505608414141,
+            "simultaneousHoeffding95Bounds": [
+              0.9411506739131464,
+              0.9611504477696818
+            ],
+            "nominal95InsideBounds": true
+          }
+        }
+      },
+      {
+        "id": "low_count_G",
+        "seed": 13849958849031868884,
+        "mean": 144.0884271197277,
+        "variance": 17.3631960815845,
+        "readVariance": 0.30031250000000004,
+        "replicates": 32897,
+        "meanZ": -0.011765923583766708,
+        "varianceZ": 1.0024494364613799,
+        "measures": {
+          "frozenCalibration": {
+            "width": 1.9524903695078164,
+            "covered": 31204,
+            "coverage": 0.9485363406997599,
+            "simultaneousHoeffding95Bounds": [
+              0.9385364537714922,
+              0.9585362276280276
+            ],
+            "nominal95InsideBounds": true
+          },
+          "fixedGaussian": {
+            "width": 1.9599639845400536,
+            "covered": 31241,
+            "coverage": 0.9496610633188437,
+            "simultaneousHoeffding95Bounds": [
+              0.939661176390576,
+              0.9596609502471114
+            ],
+            "nominal95InsideBounds": true
+          }
+        }
+      },
+      {
+        "id": "low_count_B",
+        "seed": 16163071685446589566,
+        "mean": 216.13264067959153,
+        "variance": 51.78927574475351,
+        "readVariance": 0.6006250000000001,
+        "replicates": 32897,
+        "meanZ": 0.0018194022611685411,
+        "varianceZ": 0.9996877245219036,
+        "measures": {
+          "frozenCalibration": {
+            "width": 1.9575913040296897,
+            "covered": 31252,
+            "coverage": 0.9499954403137064,
+            "simultaneousHoeffding95Bounds": [
+              0.9399955533854387,
+              0.9599953272419741
+            ],
+            "nominal95InsideBounds": true
+          },
+          "fixedGaussian": {
+            "width": 1.9599639845400536,
+            "covered": 31266,
+            "coverage": 0.9504210110344409,
+            "simultaneousHoeffding95Bounds": [
+              0.9404211241061732,
+              0.9604208979627086
+            ],
+            "nominal95InsideBounds": true
+          }
+        }
+      },
+      {
+        "id": "read_mixed_R",
+        "seed": 15591170948235550813,
+        "mean": 1440.884271197277,
+        "variance": 716.6482966316901,
+        "readVariance": 375.390625,
+        "replicates": 32897,
+        "meanZ": -0.006660231394796789,
+        "varianceZ": 1.0039409021962802,
+        "measures": {
+          "frozenCalibration": {
+            "width": 1.9539564376189291,
+            "covered": 31235,
+            "coverage": 0.9494786758671003,
+            "simultaneousHoeffding95Bounds": [
+              0.9394787889388326,
+              0.959478562795368
+            ],
+            "nominal95InsideBounds": true
+          },
+          "fixedGaussian": {
+            "width": 1.9599639845400536,
+            "covered": 31260,
+            "coverage": 0.9502386235826975,
+            "simultaneousHoeffding95Bounds": [
+              0.9402387366544298,
+              0.9602385105109652
+            ],
+            "nominal95InsideBounds": true
+          }
+        }
+      },
+      {
+        "id": "read_mixed_G",
+        "seed": 10119208474283838759,
+        "mean": 1801.1053389965964,
+        "variance": 400.98135726980627,
+        "readVariance": 187.6953125,
+        "replicates": 32897,
+        "meanZ": -5.6083672426712766e-05,
+        "varianceZ": 1.000296808046992,
+        "measures": {
+          "frozenCalibration": {
+            "width": 1.9622268766448308,
+            "covered": 31252,
+            "coverage": 0.9499954403137064,
+            "simultaneousHoeffding95Bounds": [
+              0.9399955533854387,
+              0.9599953272419741
+            ],
+            "nominal95InsideBounds": true
+          },
+          "fixedGaussian": {
+            "width": 1.9599639845400536,
+            "covered": 31246,
+            "coverage": 0.949813052861963,
+            "simultaneousHoeffding95Bounds": [
+              0.9398131659336953,
+              0.9598129397902307
+            ],
+            "nominal95InsideBounds": true
+          }
+        }
+      },
+      {
+        "id": "read_mixed_B",
+        "seed": 15497981317109517654,
+        "mean": 2161.3264067959153,
+        "variance": 887.2771324475351,
+        "readVariance": 375.390625,
+        "replicates": 32897,
+        "meanZ": -0.0027858074200567727,
+        "varianceZ": 0.9951352371762469,
+        "measures": {
+          "frozenCalibration": {
+            "width": 1.9738714968916278,
+            "covered": 31303,
+            "coverage": 0.9515457336535247,
+            "simultaneousHoeffding95Bounds": [
+              0.941545846725257,
+              0.9615456205817924
+            ],
+            "nominal95InsideBounds": true
+          },
+          "fixedGaussian": {
+            "width": 1.9599639845400536,
+            "covered": 31247,
+            "coverage": 0.949843450770587,
+            "simultaneousHoeffding95Bounds": [
+              0.9398435638423193,
+              0.9598433376988547
+            ],
+            "nominal95InsideBounds": true
+          }
+        }
+      },
+      {
+        "id": "shot_mixed_R",
+        "seed": 4785788825156155103,
+        "mean": 5763.537084789108,
+        "variance": 1500.1713115267603,
+        "readVariance": 135.140625,
+        "replicates": 32897,
+        "meanZ": 0.00038304332683506326,
+        "varianceZ": 1.0025349470806455,
+        "measures": {
+          "frozenCalibration": {
+            "width": 1.9573483717412488,
+            "covered": 31221,
+            "coverage": 0.949053105146366,
+            "simultaneousHoeffding95Bounds": [
+              0.9390532182180983,
+              0.9590529920746337
+            ],
+            "nominal95InsideBounds": true
+          },
+          "fixedGaussian": {
+            "width": 1.9599639845400536,
+            "covered": 31235,
+            "coverage": 0.9494786758671003,
+            "simultaneousHoeffding95Bounds": [
+              0.9394787889388326,
+              0.959478562795368
+            ],
+            "nominal95InsideBounds": true
+          }
+        }
+      },
+      {
+        "id": "shot_mixed_G",
+        "seed": 8493219214560088789,
+        "mean": 7204.421355986386,
+        "variance": 920.7144915792251,
+        "readVariance": 67.5703125,
+        "replicates": 32897,
+        "meanZ": -0.0049927296852131445,
+        "varianceZ": 0.994048596986076,
+        "measures": {
+          "frozenCalibration": {
+            "width": 1.9554996565452625,
+            "covered": 31293,
+            "coverage": 0.9512417545672858,
+            "simultaneousHoeffding95Bounds": [
+              0.9412418676390181,
+              0.9612416414955535
+            ],
+            "nominal95InsideBounds": true
+          },
+          "fixedGaussian": {
+            "width": 1.9599639845400536,
+            "covered": 31315,
+            "coverage": 0.9519105085570113,
+            "simultaneousHoeffding95Bounds": [
+              0.9419106216287436,
+              0.961910395485279
+            ],
+            "nominal95InsideBounds": true
+          }
+        }
+      },
+      {
+        "id": "shot_mixed_B",
+        "seed": 4068791167202766795,
+        "mean": 8645.305627183661,
+        "variance": 2182.6866547901404,
+        "readVariance": 135.140625,
+        "replicates": 32897,
+        "meanZ": 6.201057941256088e-05,
+        "varianceZ": 1.0014694803382371,
+        "measures": {
+          "frozenCalibration": {
+            "width": 1.9528951378001502,
+            "covered": 31239,
+            "coverage": 0.9496002675015959,
+            "simultaneousHoeffding95Bounds": [
+              0.9396003805733282,
+              0.9596001544298636
+            ],
+            "nominal95InsideBounds": true
+          },
+          "fixedGaussian": {
+            "width": 1.9599639845400536,
+            "covered": 31273,
+            "coverage": 0.950633796394808,
+            "simultaneousHoeffding95Bounds": [
+              0.9406339094665404,
+              0.9606336833230757
+            ],
+            "nominal95InsideBounds": true
+          }
+        }
+      }
+    ],
+    "scope": "Frozen methods, independent seeds and curved expectation family. No tuning; no scientific runtime admission. Hoeffding bounds conditional on frozen calibration and independent within-case trials."
+  },
+  "limits": [
+    "Exact grouped Poisson/Gaussian linear reference, not new native PixInsight execution or complete pixel-level simulation.",
+    "Truth mean and variance are known by construction; uncertainty estimation from real masters remains unvalidated.",
+    "No registration uncertainty, rejection, nonunit weights, detector calibration uncertainty or actual astronomical data.",
+    "No claim beyond the tested statistical sub-study; all seven campaign families and detailed software study remain incomplete."
+  ],
+  "archive": "Prove-drizzle-interval-independent-v1.zip",
+  "calibrationExecuted": "REFERENCE_SUBSTUDY_ONLY",
+  "verificationPartitionUsed": "REFERENCE_SUBSTUDY_ONLY",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

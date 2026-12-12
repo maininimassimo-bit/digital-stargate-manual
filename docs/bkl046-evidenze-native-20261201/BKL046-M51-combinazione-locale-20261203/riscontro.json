@@ -1,0 +1,105 @@
+{
+  "schema": "BKL046_M51_LOCAL_CENTROID_COADD_V1",
+  "inputs": {
+    "rawProgram": [
+      "BKL046-M51-fotometria-RAW-20261203/verifica.py",
+      "c5b556069050659f027a4ee5e17d353a9deabf2b13d3f5497c444e2cdc2f6fc8"
+    ],
+    "rawReport": [
+      "BKL046-M51-fotometria-RAW-20261203/riscontro.json",
+      "e912eb54b5e480d997e31d505dc701230f9d34728619f14f97f8411d291c6cfa"
+    ],
+    "bilinearProgram": [
+      "BKL046-M51-bilineare-20261203/verifica.py",
+      "a5228a3ed1cf6e1c27020b6f45764b650ed1abec064e744038e0c2494d9f2fed"
+    ],
+    "cameraProgram": [
+      "BKL046-M51-risposta-EOS6D-20261203/verifica.py",
+      "fd5310881095e52ece2b9c055f74d99ff85c3ba1f303c08a9875344f8b288d56"
+    ],
+    "split": [
+      "BKL046-M51-colore-GaiaXP-20261203/riscontro.json",
+      "21b425374b071bb126738ceb2bf9401820431274e1660c59c1c3ce64c15aa9f1"
+    ],
+    "xp": [
+      "BKL046-M51-GaiaXP-coorte-20261203/gavo.vot",
+      "cb345729459e3a437cfc12cf038dc8072c1c04e42cadd94b40279fea78e69dc1"
+    ]
+  },
+  "fitStars": 29,
+  "testStars": 29,
+  "registration": "per-star translation to frozen green centroid on a native-pixel grid",
+  "combination": "equal-weight mean of bilinear red and blue maps before aperture measurement",
+  "frozenDirectPhotometryReplayedExactly": true,
+  "controlsPassed": [
+    "shiftedAffineFieldBothParities",
+    "knownApertureColor"
+  ],
+  "subsets": {
+    "1": {
+      "fitZeroMag": -0.08604889218060538,
+      "testP90Mag": 0.07300067896009955,
+      "testMedianAbsMag": 0.023871892143098095,
+      "threeFrameMinusThisP90MagP05P95": [
+        -0.08430655253743055,
+        -0.007462011252752317
+      ]
+    },
+    "2": {
+      "fitZeroMag": -0.09504971122943146,
+      "testP90Mag": 0.06855653955232129,
+      "testMedianAbsMag": 0.024038625681780335,
+      "threeFrameMinusThisP90MagP05P95": [
+        -0.05807184994054941,
+        -0.002682485660678642
+      ]
+    },
+    "3": {
+      "fitZeroMag": -0.06074222702900223,
+      "testP90Mag": 0.10019937739269305,
+      "testMedianAbsMag": 0.016382899913709836,
+      "threeFrameMinusThisP90MagP05P95": [
+        -0.08491027785152731,
+        -0.027134719502997687
+      ]
+    },
+    "1+2": {
+      "fitZeroMag": -0.08863782249844307,
+      "testP90Mag": 0.049621005239245015,
+      "testMedianAbsMag": 0.018724221850550518,
+      "threeFrameMinusThisP90MagP05P95": [
+        -0.012467481111925891,
+        0.009222447041634503
+      ]
+    },
+    "1+3": {
+      "fitZeroMag": -0.07384466061332323,
+      "testP90Mag": 0.06977752693989533,
+      "testMedianAbsMag": 0.02874667284517335,
+      "threeFrameMinusThisP90MagP05P95": [
+        -0.04072778502114119,
+        -0.008966757753269147
+      ]
+    },
+    "2+3": {
+      "fitZeroMag": -0.07831102802343337,
+      "testP90Mag": 0.05673502261081138,
+      "testMedianAbsMag": 0.019193798312710994,
+      "threeFrameMinusThisP90MagP05P95": [
+        -0.02379825786157881,
+        0.0060584594639253204
+      ]
+    },
+    "1+2+3": {
+      "fitZeroMag": -0.08342987282017433,
+      "testP90Mag": 0.04313656894670866,
+      "testMedianAbsMag": 0.0182176418536949,
+      "threeFrameMinusThisP90MagP05P95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

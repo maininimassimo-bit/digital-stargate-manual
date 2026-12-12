@@ -1,0 +1,18 @@
+{
+  "status": "SCOPED_INTERPRETATION_SUPPLEMENT_NOT_REVISED_OUTCOMES",
+  "parentReportSha256": "5b4e7068740b2c83dffa9912f631d121f4043eea4db87c45464a237d7744bc57",
+  "finding": "The frozen diagonal comparator deliberately uses the same t7 multiplier as the aperture estimator. Its nominal95percent label is not an exact distributional guarantee: diagonal variance and aperture-mean statistic do not generally form a t7 pivot.",
+  "restriction": "Overcoverage of the white/Poisson/checkerboard diagonal comparator cannot be attributed solely to spatial covariance. The common-mode case retains severe observed undercoverage147/512 under this particular frozen comparator;do notgeneralize to all diagonalintervalmethods.",
+  "normalTheoryDomain": "The aperture estimator t7 interval has exact normal-theory form only for eight independent identically distributed Gaussian frame aperture totals. Poisson and mixed cases have empirical evidence here, not an exact t-distribution theorem.",
+  "evidence": "All20,480 arrays exactly regenerated;2560dataset metrics and coverage decisions independently recomputed. Wilson bounds marginal, not simultaneous.",
+  "sources": [
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm",
+      "scope": "Confidence interval for mean,normaltheory t assumptions"
+    }
+  ],
+  "newIndependentNoiseFields": 0,
+  "modelTrainingPerformed": false,
+  "activatedInPortal": false,
+  "completeStudy": false
+}

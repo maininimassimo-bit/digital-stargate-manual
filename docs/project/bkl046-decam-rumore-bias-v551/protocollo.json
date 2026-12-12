@@ -1,0 +1,7 @@
+{
+  "schema": "BKL046_DECAM_S12_RAW_BIAS_APERTURE_NOISE_V1",
+  "axis": "NOISE_FLUX/1",
+  "method": "Use the ten verified zero exposures per night already frozen in v536. Pair adjacent entries in HISTORY order without reuse. Subtract the per-row overscan separately for each amplifier. Difference the two active arrays and divide by sqrt(2). Evaluate fixed central windows of the two amplifiers, avoiding the seam and detector edge. Compute marginal variance, adjacent correlation, and empirical variance of non-overlapping 4, 8 and 16 pixel square aperture sums. Give the ratio to the independent-pixel prediction area times marginal variance.",
+  "controls": "Use the same observed pixels with one deterministic permutation per amplifier window to measure the reduction expected when spatial neighbors are removed. Measure all fifteen non-overlapping exposure pairs and report night-level summaries and the observed range without treating spatial apertures as independent instruments.",
+  "limits": "Read-noise and row-overscan term on zero frames, in ADU variance. The pair difference removes a common fixed bias pattern and may still include nonstationary changes. No photon-noise, physical gain inference, science-workflow or native validation."
+}

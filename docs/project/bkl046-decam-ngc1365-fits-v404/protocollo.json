@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_NGC1365_FITS_APERTURE_SUPPORT_PLAN_V1",
+  "selectedHduSha256": "b481c73f055dec1c2b8a50901e871722faf322ad4c36579672db0ce55016e7c0",
+  "rReceiptSha256": "95ac803ca984ea42d420e1dadf9475bc6199c393c9c20e026ef64e295cfbe9c9",
+  "fitsMinimumInteriorMargin": 24,
+  "gridFractions": [0.2, 0.4, 0.6, 0.8],
+  "testSupportRadius": 21,
+  "method": "Use the six public g SCI/DQ detector excerpts selected in v403 and verify existing r excerpts against the pinned receipt. Compare the exact exposure identity within each band. Read WCS and check round trips on 16 grid positions per CCD and r visit, then map those sky coordinates to the same CCD in both bands of all three nights. Count geometric positions and positions with finite SCI and a complete zero-valued 43 by 43 DQ tile. Do not equate this diagnostic grid with usable reference stars.",
+  "archive": "H physical, registered in DSG-Shared as U. The relatively full O volume retains lightweight evidence only."
+}

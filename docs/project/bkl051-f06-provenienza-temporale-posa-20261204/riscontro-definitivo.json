@@ -1,0 +1,84 @@
+{
+  "cameraAcquired": false,
+  "clockAndEdgeInputsAreSynthetic": true,
+  "nativeAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "refusals": [
+    {
+      "case": "ascom_getter_instead_of_physical_edge",
+      "error": "F06_CLOCK_SOURCE"
+    },
+    {
+      "case": "host_return_instead_of_exposure_start",
+      "error": "F06_CLOCK_START_OUTSIDE_TOLERANCE"
+    },
+    {
+      "case": "unbound_telemetry",
+      "error": "F06_CLOCK_TELEMETRY_PIN"
+    },
+    {
+      "case": "moved_clock_anchor",
+      "error": "F06_CLOCK_ANCHOR_INCONSISTENT"
+    },
+    {
+      "case": "outside_anchored_monotonic_span",
+      "error": "F06_CLOCK_EDGE_UNBRACKETED"
+    },
+    {
+      "case": "different_frame_hash",
+      "error": "F06_CLOCK_FRAME_BINDING"
+    },
+    {
+      "case": "different_clock_attestation",
+      "error": "F06_CLOCK_ATTESTATION_BINDING"
+    },
+    {
+      "case": "image_ready_before_measured_end",
+      "error": "F06_CLOCK_EDGE_HOST_ORDER"
+    },
+    {
+      "case": "wrong_capture_slot",
+      "error": "F06_CLOCK_SLOT_BINDING"
+    },
+    {
+      "case": "widened_tolerance_declared_by_witness",
+      "error": "F06_CLOCK_TOLERANCE_POLICY"
+    },
+    {
+      "case": "narrowed_drift_declared_by_witness",
+      "error": "F06_CLOCK_RATE_POLICY"
+    },
+    {
+      "case": "midpoint_plausible_but_full_edge_interval_too_wide",
+      "error": "F06_CLOCK_START_OUTSIDE_TOLERANCE"
+    }
+  ],
+  "result": {
+    "admissionRequested": false,
+    "checkedFrames": 240,
+    "cryptographicAttestationsVerified": false,
+    "declaredEvidenceConsistent": true,
+    "evidenceSha256": "7365f301b1733ffd223c8e1ba47f99d7573b7c8d0977c3f94970b4c50b628b07",
+    "monitorOriginAuthenticatedHere": false,
+    "schema": "BKL051_F06_EXPOSURE_EDGE_PREFLIGHT_V1",
+    "sessions": [
+      {
+        "checkedFrames": 120,
+        "checkedPriorToFirstGaps": 20,
+        "maxEdgeIntervalWidthMs": 0.127400292,
+        "maxPriorToFirstGapIntervalWidthMs": 0.254800584,
+        "session": 1
+      },
+      {
+        "checkedFrames": 120,
+        "checkedPriorToFirstGaps": 20,
+        "maxEdgeIntervalWidthMs": 0.127400292,
+        "maxPriorToFirstGapIntervalWidthMs": 0.254800576,
+        "session": 2
+      }
+    ],
+    "telemetrySha256": "db466f6dbdb97ac4fecb7fb7d742bf8095600044977c80b5f413460ef8ede590"
+  },
+  "schema": "BKL051_F06_EXPOSURE_EDGE_PREFLIGHT_TEST_V1",
+  "scientificClosures": 0
+}

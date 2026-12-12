@@ -1,0 +1,1684 @@
+{
+  "acquisitionRun": false,
+  "counterbalancedExampleIsAuthorizedPlan": false,
+  "designCsvSha256": "2aef6057de3920919efb55b785129359dfd6518a5b7473417cb9f76959cfa877",
+  "illustrativeDriftOnly": true,
+  "nativeAdmissionRequested": false,
+  "pinnedExistingEffectSha256": "8f951391ae0d026a402cf1983aa24e98debbbc369ab2293c0caedf723763ba37",
+  "pixInsightStarted": false,
+  "schema": "BKL051_F06_ORDER_ALIAS_EXACT_RANK_V1",
+  "sessions": [
+    {
+      "counterbalancedRank": {
+        "availableTreatmentCellDof": 6,
+        "extraDurationDof": 1,
+        "orderRank": 7,
+        "requiredTreatmentCellDof": 7
+      },
+      "counterbalancedTargetDurationOnlyFlips": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "driftLeakage": {
+        "absoluteLinear": {
+          "counterbalancedExample": [
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -0.5
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.5
+            },
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.5
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -0.5
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": -2.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 2.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": -1.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 1.0
+            },
+            {
+              "condition": {
+                "duration": "D1"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": -1.0
+            },
+            {
+              "condition": {
+                "duration": "D2"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": -1.0
+            }
+          ],
+          "frozen": [
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 4.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -4.0
+            },
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 4.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -4.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D1"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": -1.0
+            },
+            {
+              "condition": {
+                "duration": "D2"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": -1.0
+            }
+          ],
+          "fullyEstimableExample": [
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -0.5
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.5
+            },
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 4.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -4.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": -3.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 3.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": 1.5
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": -1.5
+            },
+            {
+              "condition": {
+                "duration": "D1"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": -1.0
+            },
+            {
+              "condition": {
+                "duration": "D2"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": -1.0
+            }
+          ]
+        },
+        "absoluteQuadratic": {
+          "counterbalancedExample": [
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 2.625
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -2.125
+            },
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 1.375
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -1.875
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": -0.25
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": -0.75
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": -1.5
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": -0.5
+            },
+            {
+              "condition": {
+                "duration": "D1"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": -1.125
+            },
+            {
+              "condition": {
+                "duration": "D2"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": -1.375
+            }
+          ],
+          "frozen": [
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.5
+            },
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -0.5
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": -1.5
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 0.5
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": -1.5
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": -0.5
+            },
+            {
+              "condition": {
+                "duration": "D1"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": -1.125
+            },
+            {
+              "condition": {
+                "duration": "D2"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": -1.375
+            }
+          ],
+          "fullyEstimableExample": [
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 2.625
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -2.125
+            },
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -0.5
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": 0.1875
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": -1.1875
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": -2.4375
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 0.4375
+            },
+            {
+              "condition": {
+                "duration": "D1"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": -1.125
+            },
+            {
+              "condition": {
+                "duration": "D2"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": -1.375
+            }
+          ]
+        },
+        "withinQuartetSymmetric": {
+          "counterbalancedExample": [
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D1"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": 2.0
+            },
+            {
+              "condition": {
+                "duration": "D2"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": -2.0
+            }
+          ],
+          "frozen": [
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D1"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": 2.0
+            },
+            {
+              "condition": {
+                "duration": "D2"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": -2.0
+            }
+          ],
+          "fullyEstimableExample": [
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": 1.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": -1.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": 1.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": -1.0
+            },
+            {
+              "condition": {
+                "duration": "D1"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": 2.0
+            },
+            {
+              "condition": {
+                "duration": "D2"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": -2.0
+            }
+          ]
+        }
+      },
+      "frozenAdjusted": {
+        "estimableConditionalContrasts": {
+          "pause": [
+            [
+              "stay",
+              "D1"
+            ],
+            [
+              "stay",
+              "D2"
+            ],
+            [
+              "switch",
+              "D1"
+            ],
+            [
+              "switch",
+              "D2"
+            ]
+          ],
+          "switch": []
+        }
+      },
+      "frozenRank": {
+        "availableTreatmentCellDof": 5,
+        "extraDurationDof": 0,
+        "orderRank": 7,
+        "requiredTreatmentCellDof": 7
+      },
+      "fullRankAdjusted": {
+        "cellCoefficientMaxErrorWithAdditiveOrderDrift": 2.398081733190338e-14,
+        "estimableConditionalContrasts": {
+          "pause": [
+            [
+              "stay",
+              "D1"
+            ],
+            [
+              "stay",
+              "D2"
+            ],
+            [
+              "switch",
+              "D1"
+            ],
+            [
+              "switch",
+              "D2"
+            ]
+          ],
+          "switch": [
+            [
+              "short",
+              "D1"
+            ],
+            [
+              "short",
+              "D2"
+            ],
+            [
+              "long",
+              "D1"
+            ],
+            [
+              "long",
+              "D2"
+            ]
+          ]
+        }
+      },
+      "fullyEstimableRank": {
+        "availableTreatmentCellDof": 7,
+        "extraDurationDof": 1,
+        "orderRank": 7,
+        "requiredTreatmentCellDof": 7
+      },
+      "illustrativeFullRankD2CountsByPosition": [
+        2,
+        3,
+        3,
+        0
+      ],
+      "illustrativeFullRankDurationFlips": [
+        1,
+        2,
+        5,
+        7
+      ],
+      "positiveControlSwitchRecovered": true,
+      "session": 1
+    },
+    {
+      "counterbalancedRank": {
+        "availableTreatmentCellDof": 6,
+        "extraDurationDof": 1,
+        "orderRank": 7,
+        "requiredTreatmentCellDof": 7
+      },
+      "counterbalancedTargetDurationOnlyFlips": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "driftLeakage": {
+        "absoluteLinear": {
+          "counterbalancedExample": [
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -0.5
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.5
+            },
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.5
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -0.5
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": -2.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 2.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": -1.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 1.0
+            },
+            {
+              "condition": {
+                "duration": "D1"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": 1.0
+            },
+            {
+              "condition": {
+                "duration": "D2"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": 1.0
+            }
+          ],
+          "frozen": [
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -4.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 4.0
+            },
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -4.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 4.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D1"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": 1.0
+            },
+            {
+              "condition": {
+                "duration": "D2"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": 1.0
+            }
+          ],
+          "fullyEstimableExample": [
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -1.5
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 1.5
+            },
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -1.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 1.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": -3.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 3.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": -2.5
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 2.5
+            },
+            {
+              "condition": {
+                "duration": "D1"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": 1.0
+            },
+            {
+              "condition": {
+                "duration": "D2"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": 1.0
+            }
+          ]
+        },
+        "absoluteQuadratic": {
+          "counterbalancedExample": [
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -2.125
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 2.625
+            },
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -1.875
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 1.375
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": -0.75
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": -0.25
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": -0.5
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": -1.5
+            },
+            {
+              "condition": {
+                "duration": "D1"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": 1.125
+            },
+            {
+              "condition": {
+                "duration": "D2"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": 1.375
+            }
+          ],
+          "frozen": [
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.5
+            },
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -0.5
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": -1.5
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 0.5
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": -1.5
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": -0.5
+            },
+            {
+              "condition": {
+                "duration": "D1"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": 1.125
+            },
+            {
+              "condition": {
+                "duration": "D2"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": 1.375
+            }
+          ],
+          "fullyEstimableExample": [
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -1.5625
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 2.0625
+            },
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -1.3125
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.8125
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": -0.1875
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": -0.8125
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0625
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": -2.0625
+            },
+            {
+              "condition": {
+                "duration": "D1"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": 1.125
+            },
+            {
+              "condition": {
+                "duration": "D2"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": 1.375
+            }
+          ]
+        },
+        "withinQuartetSymmetric": {
+          "counterbalancedExample": [
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D1"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": -2.0
+            },
+            {
+              "condition": {
+                "duration": "D2"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": 2.0
+            }
+          ],
+          "frozen": [
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 0.0
+            },
+            {
+              "condition": {
+                "duration": "D1"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": -2.0
+            },
+            {
+              "condition": {
+                "duration": "D2"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": 2.0
+            }
+          ],
+          "fullyEstimableExample": [
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -1.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "short"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 1.0
+            },
+            {
+              "condition": {
+                "duration": "D1",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": 1.0
+            },
+            {
+              "condition": {
+                "duration": "D2",
+                "gap": "long"
+              },
+              "contrast": "durationSwitchMatched",
+              "error": -1.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": -1.0
+            },
+            {
+              "condition": {
+                "change": "stay",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": 1.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D1"
+              },
+              "contrast": "idleMatched",
+              "error": 1.0
+            },
+            {
+              "condition": {
+                "change": "switch",
+                "duration": "D2"
+              },
+              "contrast": "idleMatched",
+              "error": -1.0
+            },
+            {
+              "condition": {
+                "duration": "D1"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": -2.0
+            },
+            {
+              "condition": {
+                "duration": "D2"
+              },
+              "contrast": "reconnectObservedTiming",
+              "error": 2.0
+            }
+          ]
+        }
+      },
+      "frozenAdjusted": {
+        "estimableConditionalContrasts": {
+          "pause": [
+            [
+              "stay",
+              "D1"
+            ],
+            [
+              "stay",
+              "D2"
+            ],
+            [
+              "switch",
+              "D1"
+            ],
+            [
+              "switch",
+              "D2"
+            ]
+          ],
+          "switch": []
+        }
+      },
+      "frozenRank": {
+        "availableTreatmentCellDof": 5,
+        "extraDurationDof": 0,
+        "orderRank": 7,
+        "requiredTreatmentCellDof": 7
+      },
+      "fullRankAdjusted": {
+        "cellCoefficientMaxErrorWithAdditiveOrderDrift": 1.3322676295501878e-14,
+        "estimableConditionalContrasts": {
+          "pause": [
+            [
+              "stay",
+              "D1"
+            ],
+            [
+              "stay",
+              "D2"
+            ],
+            [
+              "switch",
+              "D1"
+            ],
+            [
+              "switch",
+              "D2"
+            ]
+          ],
+          "switch": [
+            [
+              "short",
+              "D1"
+            ],
+            [
+              "short",
+              "D2"
+            ],
+            [
+              "long",
+              "D1"
+            ],
+            [
+              "long",
+              "D2"
+            ]
+          ]
+        }
+      },
+      "fullyEstimableRank": {
+        "availableTreatmentCellDof": 7,
+        "extraDurationDof": 1,
+        "orderRank": 7,
+        "requiredTreatmentCellDof": 7
+      },
+      "illustrativeFullRankD2CountsByPosition": [
+        1,
+        2,
+        4,
+        1
+      ],
+      "illustrativeFullRankDurationFlips": [
+        1,
+        2,
+        6,
+        8
+      ],
+      "positiveControlSwitchRecovered": true,
+      "session": 2
+    }
+  ]
+}

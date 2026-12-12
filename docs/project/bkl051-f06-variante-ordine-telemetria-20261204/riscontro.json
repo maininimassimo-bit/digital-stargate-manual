@@ -1,0 +1,55 @@
+{
+  "actualCameraAcquisition": false,
+  "candidateSha256": "caf2bdba2d8e59496ac706b870520e0ef46c820b2902f19498025457a819dd56",
+  "changedBlocks": 8,
+  "checkedByteStreams": 240,
+  "checkedHeaders": 240,
+  "checkedSourceFixtures": 5,
+  "deterministicHeaderLedgerSha256": "289dca323f9a7f3f8e646c3bcd365ea5a649e2dd94e2dab93201e32064d26983",
+  "inputs": {
+    "audit": "688ce8e34c45c54ec3f9d62e7d0f0803129b43a85a8a8e28f011f7e27cf47a0d",
+    "bridge": "1b133f44afd2d62032549ac08095c01637939acf5d02753797b1b7f79bb9d4af",
+    "design": "e046eb411d3043e5d2ce1a5f615fbe6eff52e8d4eee00199ae06976555021333",
+    "fixture": "ccc64b17ebfde968c30aa29885fd5deaa7fc9fc25d9ede1bf3eb00eb780a9f38"
+  },
+  "laboratoryCsvSha256": "72ec56e5d98e9722c119c410176c5145bf19f984d77395f2c12fb5893a78415c",
+  "maximumHeaderStartErrorMs": 0.0,
+  "nativeAdmissionRequested": false,
+  "negativeControls": [
+    {
+      "case": "unreviewed-design-at-frozen-entry",
+      "observed": "FROZEN_DESIGN_PIN"
+    },
+    {
+      "case": "legacy-roster-on-corrected-telemetry",
+      "observed": "FRAME_DURATION_OR_SETTINGS"
+    },
+    {
+      "case": "reordered-blocks",
+      "observed": "SESSION_BLOCK_ORDER"
+    },
+    {
+      "case": "clock-header-mismatch",
+      "observed": "HEADER_BRIDGE_CLOCK_ALIGNMENT"
+    },
+    {
+      "case": "wrong-XISF-byte-stream",
+      "observed": "ORIGINAL_DIGEST_OR_IDENTITY"
+    },
+    {
+      "case": "candidate-roster-at-frozen-identity-binder",
+      "observed": "CAPTURE_ROSTER_PIN"
+    },
+    {
+      "case": "swapped-source-log",
+      "observed": "SOURCE_HASH"
+    }
+  ],
+  "originalCsvSha256": "2aef6057de3920919efb55b785129359dfd6518a5b7473417cb9f76959cfa877",
+  "pixInsightStarted": false,
+  "productionPinsChanged": false,
+  "schema": "BKL051_F06_ORDER_CORRECTED_ROSTER_FIXTURE_V1",
+  "scope": "laboratory sparse XISF files only",
+  "slotsWithNewDurations": 48,
+  "sourceBinderSha256": "eb54a2daa010ff78e3250e45b8cdc5ce0d7240bcb3d8530974871a123bb25668"
+}

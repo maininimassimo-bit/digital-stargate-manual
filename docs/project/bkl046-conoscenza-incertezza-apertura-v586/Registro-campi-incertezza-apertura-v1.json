@@ -1,0 +1,31 @@
+{
+  "status": "VERIFIED_FIELD_ACCOUNTING_PENDING_CANONICAL_INTEGRATION",
+  "priorKnowledge": "Conoscenza-PixInsight-v1.122.json",
+  "priorKnowledgeSha256": "0eb1646e309fd848890f0ec135577e3cee963c0079ab2cf0f0fe58355f14198c",
+  "priorCounts": {
+    "development": 37632,
+    "verification": 21612,
+    "total": 59244,
+    "derivedTransposeImagesExcluded": 12,
+    "incrementEvidence": "Ripresa-20261012/Studio-astrometria-confronto-geometrie-v1.json",
+    "scope": "Independentnoise fields only;128newdevelopmentfields,0verification. Excludes dependentgrid/star measurements,deterministic scenes,derived transposes and aggregate trials. Campaign incomplete."
+  },
+  "newDevelopmentFields": 20480,
+  "newVerificationFields": 0,
+  "newCounts": {
+    "development": 58112,
+    "verification": 21612,
+    "total": 79724
+  },
+  "definition": "A field is one independently seeded8x8frame. 512datasets x8frames x5regimes. Different estimators,pixels,apertures and replay do not add fields.",
+  "sourceReport": {
+    "file": "Studio-incertezza-apertura-da-frame-v1.json",
+    "sha256": "5b4e7068740b2c83dffa9912f631d121f4043eea4db87c45464a237d7744bc57"
+  },
+  "replay": {
+    "file": "Verifica-riproduzione-incertezza-apertura-v1.json",
+    "sha256": "6c5b968344293d429df18ab0fa24d93e2f7ac77393bbf80045392c114bc8e50c"
+  },
+  "fieldRole": "Development frozen firstcampaign;separate heldout campaign notperformed.",
+  "completeStudy": false
+}

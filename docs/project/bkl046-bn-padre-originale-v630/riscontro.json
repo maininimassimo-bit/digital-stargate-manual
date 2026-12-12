@@ -1,0 +1,116 @@
+{
+  "schema": "BKL046-BN-original-parent-scratch-v630",
+  "cases": [
+    {
+      "mode": "success",
+      "operation": "d255cc7a34bc4eabadd821fbf2ed6595",
+      "reservation": "eb35c799-6eda-4c10-87e8-c45d3a6ffc64",
+      "retained": false,
+      "released": true,
+      "releaseCommands": 1,
+      "droppedReleaseReplies": 0,
+      "launcherReportedRelease": true,
+      "releaseRecordSha256": "7845a07262628489f651f196bd86e9f4b7532a5ecd7216825902b4d43e0277bd",
+      "observedChildExitCode": 0,
+      "readback": {
+        "operation": "d255cc7a34bc4eabadd821fbf2ed6595",
+        "reservation": "eb35c799-6eda-4c10-87e8-c45d3a6ffc64",
+        "status": "RELEASE_CONFIRMED",
+        "sha256": {
+          "acquired": "1033315fcb1ace80c8d46aaacc76fcad55e98903c966fe1278ef10ab9a7111dc",
+          "original": "f16cf2678611fc6f802fe3cdca8f928e79b0f8fc80ce0e59e3d483230557e014",
+          "released": "7845a07262628489f651f196bd86e9f4b7532a5ecd7216825902b4d43e0277bd"
+        },
+        "otherReservationActive": false,
+        "kind": "fixture",
+        "requestSha256": "d04d3e46e70115dc1ade6ac5911095c3d3f199435ef82ac6b2184f23a8608477"
+      },
+      "guardianExitCode": 0,
+      "parentExitCode": 0,
+      "staged": {
+        "admission-binding.json": "cb2d1c1c65069bbfc4ca12402a84e50921ddcc090a21dc60cf553eb0ac35c2c1",
+        "matrix.json": "eddda02d9a071707cc9da028b7fb3c52101e1c5587da615b98d69019cea10144",
+        "capture-entry.js": "72b14ce93b6fdea9c8f82ba2600de175d4ddcaba8a30fa02e88cba2a18790d52"
+      },
+      "custodyCallbackValidatedWitness": true,
+      "witness": {
+        "pid": 1512,
+        "creationFiletime": "134406984773596399",
+        "imageSha256": "c42d93504af87179011bdf7cbd81a1fd1e834ce8df36e49e34f12148e32c368d",
+        "parentPid": 2356,
+        "exitFiletime": "134406984774153433",
+        "exitCode": 0
+      }
+    },
+    {
+      "mode": "altered-frame",
+      "operation": "7e77059d07bd4a71a3c38801e57fc744",
+      "reservation": "4755ccdf-fb3a-4605-a240-337bbbba880a",
+      "retained": true,
+      "released": false,
+      "releaseCommands": 0,
+      "droppedReleaseReplies": 0,
+      "launcherReportedRelease": false,
+      "releaseRecordSha256": null,
+      "observedChildExitCode": null,
+      "readback": {
+        "operation": "7e77059d07bd4a71a3c38801e57fc744",
+        "reservation": "4755ccdf-fb3a-4605-a240-337bbbba880a",
+        "status": "RETAINED",
+        "sha256": {
+          "acquired": "d24cd077c42d610f30e9d0f26311ee4f71ad9ce921106075aae51536fe4143c4",
+          "original": "f311b6b368d843b892933a53e1aada0f7d885f36b39be276900c761456ecd8ea",
+          "active": "d24cd077c42d610f30e9d0f26311ee4f71ad9ce921106075aae51536fe4143c4"
+        },
+        "otherReservationActive": false,
+        "kind": "fixture",
+        "requestSha256": "326863a56b5dc65024eb47b961560135df97308b0a8c5c168d7c55c393ddbc30"
+      },
+      "guardianExitCode": 1,
+      "parentExitCode": 1,
+      "staged": null,
+      "custodyCallbackValidatedWitness": false,
+      "witness": null
+    },
+    {
+      "mode": "parent-failure",
+      "operation": "6e82863d8bb948b890a4f7976cb37835",
+      "reservation": "055d32d5-341d-473c-8737-bfa446e8961d",
+      "retained": true,
+      "released": false,
+      "releaseCommands": 0,
+      "droppedReleaseReplies": 0,
+      "launcherReportedRelease": false,
+      "releaseRecordSha256": null,
+      "observedChildExitCode": 37,
+      "readback": {
+        "operation": "6e82863d8bb948b890a4f7976cb37835",
+        "reservation": "055d32d5-341d-473c-8737-bfa446e8961d",
+        "status": "RETAINED",
+        "sha256": {
+          "acquired": "d2c5875362f251b6ffc6983967ab81e4782ce1d0abd4ffcc8ce475dc39bd1809",
+          "original": "12f43a028dec00968875a2c99fa7a602d89826d26571663cff17c2081c1787e4",
+          "active": "d2c5875362f251b6ffc6983967ab81e4782ce1d0abd4ffcc8ce475dc39bd1809"
+        },
+        "otherReservationActive": false,
+        "kind": "fixture",
+        "requestSha256": "dcd11f1b55230bf78df180f8901f10168b04b698ba0963b1ef273718ae0887d9"
+      },
+      "guardianExitCode": 1,
+      "parentExitCode": 1,
+      "staged": null,
+      "custodyCallbackValidatedWitness": false,
+      "witness": null
+    }
+  ],
+  "realNodeAndPython": true,
+  "adapterSha256": "6e3be4adc6ffd10ef50d864dd7828d528ea9ada625f1d226595cb9196c864a78",
+  "barrierSha256": "a2bd116e428581a9468280f5c5e4d199f663430ab7b020bd81639da4c6715177",
+  "harnessForcedGuardianEof": false,
+  "installedCoordinatorSourceUnmodified": true,
+  "fixtureCountSuppliedByHarness": true,
+  "productionRegistryAccessed": false,
+  "productionAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

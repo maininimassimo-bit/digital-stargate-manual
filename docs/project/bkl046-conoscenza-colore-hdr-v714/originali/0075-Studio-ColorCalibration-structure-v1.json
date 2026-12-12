@@ -1,0 +1,237 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_STRUCTURE_SENSITIVITY_WITH_RETAINED_FAILED_CHECKS",
+  "verification": {
+    "file": "Verifica-ColorCalibration-structure-v1.json",
+    "sha256": "a10a65854df6ebfb152f8d0307cf82eb87cc79cd6072d6081c52fb296b935178"
+  },
+  "findings": [
+    "Four RGB Float64 cases compare range versus structure selection on nine Gaussian point-sampled stars, with/without broad red component. Target pixels unchanged across cases; exact source formulas independently reconstructed. All calls execute and products/masks reopen exactly.",
+    "Structure mask selects225 pixels, including all117 samples within2 pixels of star centers, both with and without diffuse component. This selection does not remove diffuse signal at selected pixels.",
+    "No-diffuse factors approximately1/1.25/1.66667 in both modes. With diffuse component structure factors become1/1.65919/2.21226; maximum output changes G0.122758 and B0.163677 despite identical star mask.",
+    "Range-plus-diffuse factors approximately1/5.57305/7.43073 predict output above1. Two original checks fail: unrescaled factor oracle and strict in-range output. Observed output0..1 agrees with subsequent global minmax rescaling within1.68e-7; this diagnostic does not erase original failures.",
+    "22 of24 original checks pass. Detection of compact structure is not proof of a uncontaminated stellar white reference. No new random fields."
+  ],
+  "analysis": {
+    "checkCount": 24,
+    "checks": [
+      {
+        "id": "range_stars_background_mask_integrity",
+        "pass": true
+      },
+      {
+        "id": "range_stars_white_mask_integrity",
+        "pass": true
+      },
+      {
+        "id": "range_stars_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "range_stars_independent_fixture_reconstruction",
+        "pass": true
+      },
+      {
+        "id": "range_stars_selected_mask_factor_oracle",
+        "pass": true
+      },
+      {
+        "id": "range_stars_unclipped",
+        "pass": true
+      },
+      {
+        "id": "structure_stars_background_mask_integrity",
+        "pass": true
+      },
+      {
+        "id": "structure_stars_white_mask_integrity",
+        "pass": true
+      },
+      {
+        "id": "structure_stars_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "structure_stars_independent_fixture_reconstruction",
+        "pass": true
+      },
+      {
+        "id": "structure_stars_selected_mask_factor_oracle",
+        "pass": true
+      },
+      {
+        "id": "structure_stars_unclipped",
+        "pass": true
+      },
+      {
+        "id": "range_diffuse_background_mask_integrity",
+        "pass": true
+      },
+      {
+        "id": "range_diffuse_white_mask_integrity",
+        "pass": true
+      },
+      {
+        "id": "range_diffuse_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "range_diffuse_independent_fixture_reconstruction",
+        "pass": true
+      },
+      {
+        "id": "range_diffuse_selected_mask_factor_oracle",
+        "pass": false
+      },
+      {
+        "id": "range_diffuse_unclipped",
+        "pass": false
+      },
+      {
+        "id": "structure_diffuse_background_mask_integrity",
+        "pass": true
+      },
+      {
+        "id": "structure_diffuse_white_mask_integrity",
+        "pass": true
+      },
+      {
+        "id": "structure_diffuse_native_integrity",
+        "pass": true
+      },
+      {
+        "id": "structure_diffuse_independent_fixture_reconstruction",
+        "pass": true
+      },
+      {
+        "id": "structure_diffuse_selected_mask_factor_oracle",
+        "pass": true
+      },
+      {
+        "id": "structure_diffuse_unclipped",
+        "pass": true
+      }
+    ],
+    "metrics": [
+      {
+        "id": "range_stars",
+        "whiteSelectedPixels": 1881,
+        "selectedCorePixels": 117,
+        "totalCorePixels": 117,
+        "selectedOutsideTwoPixelCores": 1764,
+        "maskDerivedFactors": [
+          1.0,
+          1.2500000000000822,
+          1.6666666666668244
+        ],
+        "recoveredAppliedFactors": [
+          1.0,
+          1.249999871485111,
+          1.6666661176869149
+        ],
+        "maxMaskOracleError": 1.6379990408488254e-07,
+        "outputRange": [
+          0.12000000000000001,
+          0.5599998362001433
+        ]
+      },
+      {
+        "id": "structure_stars",
+        "whiteSelectedPixels": 225,
+        "selectedCorePixels": 117,
+        "totalCorePixels": 117,
+        "selectedOutsideTwoPixelCores": 108,
+        "maskDerivedFactors": [
+          1.0,
+          1.2500000000000013,
+          1.6666666666666656
+        ],
+        "recoveredAppliedFactors": [
+          1.0,
+          1.2499999454954773,
+          1.6666665805360639
+        ],
+        "maxMaskOracleError": 2.4945111087859573e-08,
+        "outputRange": [
+          0.12000000000000001,
+          0.5599999750548885
+        ]
+      },
+      {
+        "id": "range_diffuse",
+        "whiteSelectedPixels": 4096,
+        "selectedCorePixels": 117,
+        "totalCorePixels": 117,
+        "selectedOutsideTwoPixelCores": 3979,
+        "maskDerivedFactors": [
+          1.0,
+          5.573050088950601,
+          7.430733451928134
+        ],
+        "recoveredAppliedFactors": [
+          0.4609953581238129,
+          2.5691498758867923,
+          3.425532391705584
+        ],
+        "maxMaskOracleError": 1.28922003557844,
+        "outputRange": [
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "id": "structure_diffuse",
+        "whiteSelectedPixels": 225,
+        "selectedCorePixels": 117,
+        "totalCorePixels": 117,
+        "selectedOutsideTwoPixelCores": 108,
+        "maskDerivedFactors": [
+          1.0,
+          1.6591931886547793,
+          2.2122575848730355
+        ],
+        "recoveredAppliedFactors": [
+          1.0,
+          1.659193125340108,
+          2.2122574825900645
+        ],
+        "maxMaskOracleError": 2.9059127326647172e-08,
+        "outputRange": [
+          0.12000000000000001,
+          0.7236772464027832
+        ]
+      }
+    ],
+    "diffuseVersusStarsMaximumOutputChangePerChannel": {
+      "range": [
+        0.22780092837523744,
+        0.318865374331919,
+        0.44000016379985674
+      ],
+      "structure": [
+        0.0,
+        0.1227579543192363,
+        0.16367727134789467
+      ]
+    },
+    "scope": "Nine point-sampled Gaussian profiles, one diffuse red Gaussian; fixed3 structure/1 noise layers. Not a PSF-integrated, noisy or real-star validation."
+  },
+  "rangeDiagnostic": {
+    "hypothesis": "Global minmax rescaling after background-relative calibration",
+    "maxError": 1.6761137933141157e-07,
+    "predictedRawRange": [
+      0.12000000000000001,
+      2.2892200355795573
+    ],
+    "status": "SUPPORTED_FOR_THIS_CASE_NOT_GENERAL_IMPLEMENTATION_PROOF",
+    "originalFailedChecksRetained": true
+  },
+  "limitations": [
+    "One point-sampled star profile width/amplitude/color, one diffuse Gaussian and fixed3 structure/1 noise layers. No realistic detector, pixel-area integration, varied stellar population or noisy detection validation.",
+    "Mask-derived oracle checks application to selected samples, not correctness of the internal detection algorithm. Core radius2 is a reporting region, not truth that wings are false detections.",
+    "Global output rescaling is inferred from numerical agreement; a dedicated dynamic-range branch campaign remains necessary."
+  ],
+  "archive": "Prove-ColorCalibration-structure-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

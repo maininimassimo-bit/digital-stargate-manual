@@ -1,0 +1,9 @@
+# BKL-046 · ZTF r, controllo fotometrico su blocchi spaziali
+
+Il controllo usa il riscontro archiviato BKL046-MARS-ZTF-XP-fotometria-v1, vincolato dallo SHA-256 nel protocollo di esecuzione. Ricalcola i residui Gaia XP a partire da 255 sorgenti in Orion e 311 in M20. Riproduce ogni residuo della separazione a scacchiera, poi esclude a turno settori interi, quadranti e strisce contigue. La scala di ogni valutazione viene stimata solo nel complemento, separatamente per campo e metodo. Un settore M20 con tre sorgenti viene riportato senza stima per il controllo per settore.
+
+Con apertura di 7 pixel, il 90º percentile dei residui assoluti sui quadranti passa da 1,94% a 2,01% in Orion e da 9,95% a 11,79% in M20 rispetto alla scacchiera. Le mediane dei singoli settori vanno da −0,91% a +0,87% in Orion e da −9,02% a +10,17% in M20. L'apertura di 7 pixel ha il percentile più basso dei tre metodi nei cinque schemi in Orion. In M20 l'apertura di 3 pixel restituisce i valori più bassi, con 9,45% sui quadranti. Un guadagno del 2% iniettato sui soli campioni esclusi viene recuperato a scala fissa in ogni blocco valutabile.
+
+La differenza spaziale già presente in M20 può confondere un confronto fotometrico diretto fra i due campi. Per il futuro collaudo MARS, confrontare ciascuna posa con la sua copia di riferimento sulla stessa griglia, con le stesse sorgenti e la stessa scala. M20 rimane il controllo geometrico esterno a s08. L'analisi usa le pose archiviate, senza dati di visite indipendenti né soglie di accettazione scientifica. [Schermatura geometrica s08](../mars-ztf-rapporto-campo-20261203/README.md)
+
+Riproduzione con verifica.py, riscontro.json del fascicolo Gaia XP originario, directory delle dipendenze Python, protocollo.json e un nuovo percorso di output. La replica ha prodotto lo stesso SHA-256.

@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_M83_S12_APERTURE_BACKGROUND_RESIDUAL_DECOMPOSITION_V1",
+  "runnerSha256": "f9e0cb4d585a4a2102525d4a559ab399afc2e800228eb8bd82087bdbc0137ecc",
+  "resultSha256": "8838d9f718977ecba1734149934ee9b2d9655775c2a372047f67931dddb803ae",
+  "selection": "Exactly the 12 frozen stellar apertures in the v316 held-out comparison. Require the complete v316 report to replay byte for byte.",
+  "method": "Use the same fitted predicted InstCal and actual InstCal images, aperture weights and annular clipped medians. Decompose predicted minus actual flux as sum of weighted image differences minus aperture weight sum times the difference in background medians. Partition the image term into r3 and the remainder of r5 using nested fractional weights.",
+  "endpoints": "Require accounting closure to 1e-10 of actual flux. Report signed normalized terms per source and visit, median and maximum absolute magnitude of each fractional term, and whether terms cancel or reinforce.",
+  "limits": "Algebraic decomposition of the same pixels. A background term represents part of the estimator and does not by itself identify an instrumental or astrophysical cause. No refit or native execution."
+}

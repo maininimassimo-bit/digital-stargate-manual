@@ -1,0 +1,132 @@
+{
+  "schema": "BKL046-LN-scale-native-replay-v651",
+  "build": 1706,
+  "archiveSha256": "f8cb03a06017b652245b5744859019387a867c55efcf6d891bc79aeb20f2b992",
+  "historicalStudySha256": "2f9eb7563691446cb8674df05a96d3b0215aeaca3742c131daa8e3b83a9922a6",
+  "verifiedMembers": 37,
+  "xisfBitExact": 7,
+  "pairedApertures": 64,
+  "cases": {
+    "psf_scale_32": {
+      "method": "psf",
+      "scale": 32,
+      "localScaleCorrections": true,
+      "returned": true,
+      "toReference": {
+        "maxAbs": 0.007270456224449523,
+        "rmse": 0.001191494995321292
+      },
+      "aperture": {
+        "medianRatio": 1.0011626631629422,
+        "relativeRmse": 0.0024515782113500393,
+        "minRatio": 0.9939391553004747,
+        "maxRatio": 1.0034718608344841
+      },
+      "dimensionRejection": false,
+      "inputPreservedBitExact": false
+    },
+    "psf_scale_128": {
+      "method": "psf",
+      "scale": 128,
+      "localScaleCorrections": true,
+      "returned": true,
+      "toReference": {
+        "maxAbs": 0.010268617050479628,
+        "rmse": 0.0028646267520159537
+      },
+      "aperture": {
+        "medianRatio": 1.0024982633309771,
+        "relativeRmse": 0.004910220650963807,
+        "minRatio": 0.9879324461445275,
+        "maxRatio": 1.0072271149082863
+      },
+      "dimensionRejection": false,
+      "inputPreservedBitExact": false
+    },
+    "psf_scale_1024": {
+      "method": "psf",
+      "scale": 1024,
+      "localScaleCorrections": true,
+      "returned": false,
+      "toReference": {
+        "maxAbs": 0.061598039215686295,
+        "rmse": 0.009387968562770861
+      },
+      "aperture": {
+        "medianRatio": 0.6988235294117644,
+        "relativeRmse": 0.30370221369307826,
+        "minRatio": 0.6391176470588223,
+        "maxRatio": 0.7585294117647065
+      },
+      "dimensionRejection": true,
+      "inputPreservedBitExact": true
+    },
+    "multiscale_scale_32": {
+      "method": "multiscale",
+      "scale": 32,
+      "localScaleCorrections": false,
+      "returned": true,
+      "toReference": {
+        "maxAbs": 0.017844075421391103,
+        "rmse": 0.0015185372599854803
+      },
+      "aperture": {
+        "medianRatio": 1.0151318854095281,
+        "relativeRmse": 0.058397313459545436,
+        "minRatio": 0.927683613819097,
+        "maxRatio": 1.1016311129128162
+      },
+      "dimensionRejection": false,
+      "inputPreservedBitExact": false
+    },
+    "multiscale_scale_128": {
+      "method": "multiscale",
+      "scale": 128,
+      "localScaleCorrections": false,
+      "returned": true,
+      "toReference": {
+        "maxAbs": 0.02077792205230644,
+        "rmse": 0.003093640174424105
+      },
+      "aperture": {
+        "medianRatio": 1.0137640192182884,
+        "relativeRmse": 0.05793246336656852,
+        "minRatio": 0.9271523673874517,
+        "maxRatio": 1.1004358612069551
+      },
+      "dimensionRejection": false,
+      "inputPreservedBitExact": false
+    },
+    "multiscale_scale_1024": {
+      "method": "multiscale",
+      "scale": 1024,
+      "localScaleCorrections": false,
+      "returned": false,
+      "toReference": {
+        "maxAbs": 0.061598039215686295,
+        "rmse": 0.009387968562770861
+      },
+      "aperture": {
+        "medianRatio": 0.6988235294117644,
+        "relativeRmse": 0.30370221369307826,
+        "minRatio": 0.6391176470588223,
+        "maxRatio": 0.7585294117647065
+      },
+      "dimensionRejection": true,
+      "inputPreservedBitExact": true
+    }
+  },
+  "withinMethodRatios": {
+    "psf": {
+      "pixelRmseRatio128To32": 2.4042289420137215,
+      "apertureRmseRatio128To32": 2.002881502303709
+    },
+    "multiscale": {
+      "pixelRmseRatio128To32": 2.0372500931940816,
+      "apertureRmseRatio128To32": 0.9920398719489222
+    }
+  },
+  "newIndependentNoiseFields": 0,
+  "newNativeRuns": 0,
+  "scientificClosure": false
+}

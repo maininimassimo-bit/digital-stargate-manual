@@ -1,0 +1,70 @@
+{
+  "status": "VERIFIED_PHOTON_FRAME_INCREMENT_PUBLICATION_AND_KNOWLEDGE_RECONCILIATION_PENDING",
+  "parentKnowledge": {
+    "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.132.json",
+    "sha256": "03f26ef2c0f0b121d0666c083f89670b2f61053bd703be1a6cca69a87759defc"
+  },
+  "previousAccounting": {
+    "development": 70448,
+    "verification": 54572,
+    "total": 125020,
+    "derivedTransposeImagesExcluded": 12,
+    "incrementEvidence": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\study\\Registro-campi-LN-rumore-v1.json",
+    "scope": "240disjoint PCG64whiteGaussian noise realizations,48development+192verification;fixedpoint-sampledscene,noiselessreference reused;pairedmethodoutputs/stars/pixels excluded;not240independentastronomicalscenes."
+  },
+  "increment": {
+    "development": 64,
+    "verification": 256,
+    "total": 320
+  },
+  "prospectiveAccounting": {
+    "development": 70512,
+    "verification": 54828,
+    "total": 125340
+  },
+  "inputPairs": 240,
+  "targetNoiseFrames": 240,
+  "referenceNoiseFrames": 80,
+  "nativeAttempts": 480,
+  "nativeSuccessfulReturns": 480,
+  "nativeFalseReturns": 0,
+  "countingUnit": "Noisy image realization conditional on fixed expected-perpixel template/generator;not independent astronomicalscene",
+  "sharedMethodInputsNotCountedTwice": true,
+  "poissonAndReadWithinOneImageNotCountedSeparately": true,
+  "noiselessReferencesStarsPixelsMetricsReplaysExcluded": true,
+  "noiseArrayHashesUnique": 320,
+  "seedCoordinateTuplesUnique": 320,
+  "evidence": [
+    {
+      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Protocollo-LN-fotonico-v1.json",
+      "sha256": "24d52f3eb7d2ecf37fad8dc4465ecdf989a30eff2745c040c82c1ab172d2b44c"
+    },
+    {
+      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Indice-coppie-fotoniche-v1.json",
+      "sha256": "93dd4a8bb0789177f61a5af0ef851d9908828a037bd19d419dfdc6072fa57ba2"
+    },
+    {
+      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-dataset-fotonico-v1.json",
+      "sha256": "6607a2690172520433b382f58753f75f997d560c71eb7456adcbc94c710c7d55"
+    },
+    {
+      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LN-fotonico-v1.json",
+      "sha256": "e7e931d4fd7db3ee9f521fef7b73eef4a688da55177c57d9848baedfcec54960"
+    },
+    {
+      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LN-fotonico-v1.json",
+      "sha256": "e0b5f037b94ce0da2bcb4c34eb67392ad4a6c7f7ad8b7a73de72f4d0c15d60a0"
+    },
+    {
+      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-archivio-autonomo-LN-fotonico-v1.json",
+      "sha256": "f4ea6c6c6882de88907311fcbcafc0618ff5736b3af5f411ea3b8249ee056811"
+    }
+  ],
+  "limits": [
+    "Statisticalindependence relies ondeclared disjointPCG64 generation model,not merelybyte uniqueness",
+    "Expected-perpixel intensitytemplate fromone point-sampled morphology,not physicallyintegrated PSF/real-camera calibration",
+    "NormalPoisson/read intervals approximatecounterfactuals;no nativeuncertainty,allscene families orworkflowadmission"
+  ],
+  "scientificAdmission": false,
+  "completeStudy": false
+}

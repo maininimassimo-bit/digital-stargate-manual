@@ -1,0 +1,7 @@
+# BKL-046 · Riscontro congiunto della cattura e dell'uscita per Orione F658N
+
+Prima della chiusura il modulo ricalcola gli indirizzi fisici delle otto uscite dai riscontri di geometria e DQ legati alla prenotazione e all'identità del processo. Gli indirizzi nel pacchetto di cattura devono coincidere in ordine con quelli ricalcolati. Controlla entrambe le impronte di ingresso di ogni uscita e consegna al valutatore gli indirizzi logici, i campioni e i pesi. [Legame del testimone](../bkl046-orion-f658n-legame-testimone-r4-20261204/README.md)
+
+Dopo l'uscita il modulo confronta la stessa identità di processo e sessione, il codice zero sull'handle originale e la cronologia della chiusura. Rilegge le impronte del risultato precedente alla chiusura, della cattura e del testimone. Ripete la valutazione sui record R4 forniti dal chiamante e richiede lo stesso esito.
+
+Due repliche con otto uscite e 782 posizioni producono rapporti identici. I dodici rifiuti coprono indirizzo errato, fase o sidecar sostituiti, cambio di proiezione o processo, uscita non osservabile o con codice diverso da zero, ricevuta alterata e record R4 difformi. I riscontri di processo e i campioni di questo collaudo sono sintetici. Il modulo non decide la chiusura o il rilascio. Il launcher dovrà fornire le letture custodite, l'attestazione di provenienza e la chiusura sullo stesso handle nella sessione PixInsight realmente ammessa. [Riscontro](riscontro.json)

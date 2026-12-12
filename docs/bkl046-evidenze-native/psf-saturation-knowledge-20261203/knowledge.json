@@ -1,0 +1,113 @@
+{
+  "schema": "BKL046_PSF_SATURATION_KNOWLEDGE_INCREMENT_V1",
+  "milestone": "BKL-046",
+  "reopeningPullRequest": 586,
+  "predecessor": {
+    "version": "1.146",
+    "archiveSha256": "db6302eac7ddcccde46d9ecd75634e418cde8ca2fd0bfefa557fcf8eb9334217"
+  },
+  "previousSaturationIncrementSha256": "8c7133a61e6f518feb0d249dc0db9984ffce71b4b33c22c4f18dbcd9855130be",
+  "closureMatrixSha256": "c53040aa257f3ff0021b586623329af281c99f78c5a2e7e987a73e3bc14c106d",
+  "evidenceHead": "e968036a0cc94fc3ddb2ff48d6d4320777e198d4",
+  "nativeExecutionsNew": 0,
+  "scientificClosuresNew": 0,
+  "criteria": [
+    {
+      "id": "PSF_PIXEL/1",
+      "reports": [
+        "psf-residuo-selettore",
+        "go9433-maschere-epsf"
+      ],
+      "remaining": "Profilo e campionamento in altri campi e in PixInsight con incertezza del riferimento",
+      "state": "OPEN"
+    },
+    {
+      "id": "PSF_PIXEL/2",
+      "reports": [
+        "psf-rifiuti-limiti",
+        "ngc6341-coorte-posa-corta",
+        "ngc6341-dq-rifiuti"
+      ],
+      "remaining": "Ricerca cieca, identità indipendenti e tasso di mancate rilevazioni",
+      "state": "OPEN"
+    },
+    {
+      "id": "SATURATION_BLEND/1",
+      "reports": [
+        "ngc6341-dq-rifiuti",
+        "go9433-ali-sature",
+        "go9433-colonne-saturazione"
+      ],
+      "remaining": "Riferimento indipendente di flusso assoluto e verifica della saturazione A/D",
+      "state": "OPEN"
+    },
+    {
+      "id": "SATURATION_BLEND/4",
+      "reports": [
+        "ngc6341-flusso-mascherato",
+        "ngc6341-maschere-coorte-complementare",
+        "go9433-maschere-epsf",
+        "go9433-ali-sature",
+        "go9433-colonne-saturazione"
+      ],
+      "remaining": "Prova nativa su configurazioni separate e incertezza fuori campione",
+      "state": "OPEN"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "go9433-ali-sature",
+      "path": "docs/bkl046-evidenze-native/go9433-ali-sature-20261203/riscontro.json",
+      "sha256": "ec2750ea18e20edb8459e2c33e1b43424ffe29b6c32a568b98d5d395cfd1e7b1",
+      "bytes": 3953
+    },
+    {
+      "id": "go9433-colonne-saturazione",
+      "path": "docs/bkl046-evidenze-native/go9433-colonne-saturazione-20261203/riscontro.json",
+      "sha256": "ff3d363ed4c9726b2cc5ba81846bd871f2c8383eb228b418f2c54b21b1980465",
+      "bytes": 4476
+    },
+    {
+      "id": "go9433-maschere-epsf",
+      "path": "docs/bkl046-evidenze-native/go9433-maschere-epsf-20261203/riscontro.json",
+      "sha256": "7c4d624a96b0e1b3b06d6a703e2e2f0895d958fe0c1e9e67ffae8f909d72dca2",
+      "bytes": 2639
+    },
+    {
+      "id": "ngc6341-coorte-posa-corta",
+      "path": "docs/bkl046-evidenze-native/ngc6341-coorte-posa-corta-20261203/riscontro.json",
+      "sha256": "0228dc00e6b0d1fe80a6fa9dd34b9ac32ad4098e7891020a49f2f6496e50df7a",
+      "bytes": 7291
+    },
+    {
+      "id": "ngc6341-dq-rifiuti",
+      "path": "docs/bkl046-evidenze-native/ngc6341-dq-rifiuti-20261203/riscontro.json",
+      "sha256": "85345a767512d5d77d73d5117c4a7efb5493dd2ba451e5494a9c407551b693c9",
+      "bytes": 2111
+    },
+    {
+      "id": "ngc6341-flusso-mascherato",
+      "path": "docs/bkl046-evidenze-native/ngc6341-flusso-mascherato-20261203/riscontro.json",
+      "sha256": "ca7ef861d05af706ca9608092b09e59cc57b0a79014dfc7cee9e2675c138527e",
+      "bytes": 1350
+    },
+    {
+      "id": "ngc6341-maschere-coorte-complementare",
+      "path": "docs/bkl046-evidenze-native/ngc6341-maschere-coorte-complementare-20261203/riscontro.json",
+      "sha256": "7188dfc5ac1be605aece9f36159591f36a688097b48cdd5c709f27e0bb49be7b",
+      "bytes": 2030
+    },
+    {
+      "id": "psf-residuo-selettore",
+      "path": "docs/bkl046-evidenze-native/psf-residuo-selettore-20261203/riscontro.json",
+      "sha256": "694a5fd5d6de7e90b15fc440469027a9c72cb8a1a5201121e173c3750468cf70",
+      "bytes": 6126
+    },
+    {
+      "id": "psf-rifiuti-limiti",
+      "path": "docs/bkl046-evidenze-native/psf-rifiuti-limiti-20261203/riscontro.json",
+      "sha256": "ea23450a1a863d16c87b2d45c6cf83db669b54b32f9955ac58fe198194a8f991",
+      "bytes": 4617
+    }
+  ]
+}

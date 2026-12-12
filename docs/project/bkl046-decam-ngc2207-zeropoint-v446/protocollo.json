@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_DECAM_NGC2207_ARCHIVE_ZEROPOINT_V1",
+  "sourceSha256": "a1e1f01b10d2c678a67b8179b019442f8899ca3884d207c077685f096cad4bfb",
+  "archive": "https://astroarchive.noirlab.edu/api/",
+  "targetNight": "2022-01-22",
+  "controlNight": "2021-11-22",
+  "rule": "Query all public DECam products by exact raw exposure number. For alternate science reductions require matching EXPNUM, OBSID, DATE-OBS, filter and EXPTIME from actual FITS primary bytes. Preserve PHOTREF, MAGZERO, MAGZPT and flags. No transfer or invention of calibration. Any future transfer would require matched pixel reduction and photometric provenance."
+}

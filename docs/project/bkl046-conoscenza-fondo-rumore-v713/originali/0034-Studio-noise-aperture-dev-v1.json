@@ -1,0 +1,22 @@
+{
+  "date": "2026-10-13",
+  "status": "NOISE_FLUX_DEVELOPMENT_ANALYTIC_OPERATOR",
+  "verification": {
+    "file": "Verifica-noise-aperture-dev-v1.json",
+    "sha256": "fc4e0774ca6f1b59ac6cf5887e6a57bdf852156a56e42693e208494c6e400ab8"
+  },
+  "findings": [
+    "For independent input variancev, overlapping2x2mean gives outputpixelvariancev/4. An8x8outputaperture has variance(8-0.5)^2*v=56.25v, not64*v/4=16v. Analytical underestimation factor3.515625 if outputpixels assumed independent.",
+    "4096independent draws per ideal regime: shotlambda1/read0,shotlambda100/read3,shotlambda0/read3. Seeds frozen in development plan before draws; all draws retained.",
+    "Covariance matrix of64aperturepixels sums to measured aperturevariance; diagonal-only sum omits correlations. Three regimes are development illustrations, not calibrated acceptance."
+  ],
+  "implicationForWorkflowStudy": "Compare flux uncertainty at declared aperture/scale and account for correlations; lower pixel dispersion alone cannot rank candidate workflows.",
+  "scope": "Python/NumPy ideal detector and exact linear averaging operator. No nativeprocess, images of astronomical objects, model training or portalactivation.",
+  "remaining": [
+    "Transfer same frozen inputs/operator to nativeprocessing and verify pixelagreement.",
+    "Representative signal+noise scenes, field-dependent covariance, calibrationmaster uncertainty, calibrated sample sizes and heldoutscientificverification."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-noise-aperture-dev-v1.zip"
+}

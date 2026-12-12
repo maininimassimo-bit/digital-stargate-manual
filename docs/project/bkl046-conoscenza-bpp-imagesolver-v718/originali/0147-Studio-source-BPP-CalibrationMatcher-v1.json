@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL448LINE_SOURCE_READ_NATIVE_MATCHING_TESTS_PENDING",
+  "source": {
+    "relativePath": "src/scripts/BatchPreprocessing/BPP-CalibrationMatcher.js",
+    "sha256": "23bb209e17f0b4f7da0cbfa1376c3ecf776c083203d7dc907b4aedd9154a2c6e",
+    "lineCount": 448
+  },
+  "reviewedLines": [
+    1,
+    448
+  ],
+  "findings": [
+    "Un gruppo con master restituisce subito una selezione vuota; i dark grezzi non vengono calibrati da questo selettore.",
+    "Il bias viene mantenuto solo senza dark o con ottimizzazione del dark. Il commento attribuisce all’utente la responsabilità se il dark non contiene il bias: la composizione fisica del master non è dedotta dal selettore.",
+    "I gruppi compatibili sono prima filtrati per dimensioni e corrispondenza dei keyword; i conteggi sono ordinati come stringhe. Il sorgente dichiara corretta questa scelta solo assumendo conteggi non superiori a9.",
+    "Per il bias la selezione dei conteggi più alti precede il filtro sul binning e sulla disponibilità di master; occorre verificare il comportamento con candidati di binning diverso.",
+    "Per i dark dei light si considerano tutti i conteggi compatibili e si minimizza la distanza di esposizione; a pari distanza prevale il conteggio maggiore. Tempo ignoto viene sostituito con1e10,binning non positivo con1.",
+    "Per flat con bias presente si richiede dark entro FLAT_DARK_TOLERANCE con confronto strettamente inferiore. Override e forceNoDark/Flat sono rami separati.",
+    "I flat richiedono binning,filtro e statoCFA uguali; per un masterflat viene verificata anche la dimensione del file rispetto all’overscan corrente.",
+    "getCalibrationGroupsMatching non esclude per dimensioni un gruppo che non espone size; applicabilità dei dati reali da verificare."
+  ],
+  "limitations": [
+    "Nessuna nuova prova nativa o immagine scientifica elaborata da questa lettura.",
+    "Gruppi reali,keyword,override,tipi,provenienza fisica dei dark e diagnostica a monte restano da studiare.",
+    "I possibili casi limite sono ipotesi software,non difetti scientifici dimostrati."
+  ],
+  "activatedInPortal": false
+}

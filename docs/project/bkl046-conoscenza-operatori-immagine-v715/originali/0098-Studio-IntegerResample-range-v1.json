@@ -1,0 +1,177 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_NONFINITE_PRODUCT_FAILURES_RETAINED",
+  "verification": {
+    "file": "Verifica-IntegerResample-range-v1.json",
+    "sha256": "e70478c98cec7398853a93b62a10bc40700e38802d1c179ac207e51598b7ada3"
+  },
+  "findings": [
+    "Nine IntegerResample average2 calls with nine local RGBWS setups: negative/upper/both excursions, gamma off/2/2.2. Every process returns true and saves/reopens, but two products fail finiteness.",
+    "Negative input with actual power gamma2.200000047683716 yields1024 NaNs per32-square output in both negative and mixed-range fixtures. Raw Float64 XISF attachments independently decoded to confirm NaNs; JSON null and reopenExact are not treated as sufficient evidence.",
+    "Gamma2 yields finite outputs matching square/mean/square-root, so negative contributions lose sign in this tested path. Gamma-off preserves their signed contribution to the mean.",
+    "Input1.2 participates in power averaging without preclipping in the positive upper-range cases. Output examples are within0..1; this does not establish arbitrary output-range behavior.",
+    "36 checks:34 pass and2 finite-product requirements fail. Failures are retained as scientific restrictions, not silently converted into successful cases."
+  ],
+  "metrics": [
+    {
+      "case": "negative_off",
+      "inputBlock": [
+        -0.2,
+        0.1,
+        0.3,
+        0.5
+      ],
+      "gammaEnabled": false,
+      "actualGamma": 2,
+      "srgbGamma": false,
+      "nonfiniteCount": 0,
+      "nanCount": 0,
+      "finiteOutputValue": 0.175,
+      "rawPixelInspection": "Uncompressed Float64 XISF attachment independently decoded. JSON null alone was not treated as NaN proof."
+    },
+    {
+      "case": "negative_g2",
+      "inputBlock": [
+        -0.2,
+        0.1,
+        0.3,
+        0.5
+      ],
+      "gammaEnabled": true,
+      "actualGamma": 2,
+      "srgbGamma": false,
+      "nonfiniteCount": 0,
+      "nanCount": 0,
+      "finiteOutputValue": 0.3122498999199199,
+      "rawPixelInspection": "Uncompressed Float64 XISF attachment independently decoded. JSON null alone was not treated as NaN proof."
+    },
+    {
+      "case": "negative_g22",
+      "inputBlock": [
+        -0.2,
+        0.1,
+        0.3,
+        0.5
+      ],
+      "gammaEnabled": true,
+      "actualGamma": 2.200000047683716,
+      "srgbGamma": false,
+      "nonfiniteCount": 1024,
+      "nanCount": 1024,
+      "finiteOutputValue": null,
+      "rawPixelInspection": "Uncompressed Float64 XISF attachment independently decoded. JSON null alone was not treated as NaN proof."
+    },
+    {
+      "case": "upper_off",
+      "inputBlock": [
+        0.1,
+        0.3,
+        0.5,
+        1.2
+      ],
+      "gammaEnabled": false,
+      "actualGamma": 2,
+      "srgbGamma": false,
+      "nonfiniteCount": 0,
+      "nanCount": 0,
+      "finiteOutputValue": 0.525,
+      "rawPixelInspection": "Uncompressed Float64 XISF attachment independently decoded. JSON null alone was not treated as NaN proof."
+    },
+    {
+      "case": "upper_g2",
+      "inputBlock": [
+        0.1,
+        0.3,
+        0.5,
+        1.2
+      ],
+      "gammaEnabled": true,
+      "actualGamma": 2,
+      "srgbGamma": false,
+      "nonfiniteCount": 0,
+      "nanCount": 0,
+      "finiteOutputValue": 0.6689544080129826,
+      "rawPixelInspection": "Uncompressed Float64 XISF attachment independently decoded. JSON null alone was not treated as NaN proof."
+    },
+    {
+      "case": "upper_g22",
+      "inputBlock": [
+        0.1,
+        0.3,
+        0.5,
+        1.2
+      ],
+      "gammaEnabled": true,
+      "actualGamma": 2.200000047683716,
+      "srgbGamma": false,
+      "nonfiniteCount": 0,
+      "nanCount": 0,
+      "finiteOutputValue": 0.6935329745223984,
+      "rawPixelInspection": "Uncompressed Float64 XISF attachment independently decoded. JSON null alone was not treated as NaN proof."
+    },
+    {
+      "case": "both_off",
+      "inputBlock": [
+        -0.2,
+        0.1,
+        0.5,
+        1.2
+      ],
+      "gammaEnabled": false,
+      "actualGamma": 2,
+      "srgbGamma": false,
+      "nonfiniteCount": 0,
+      "nanCount": 0,
+      "finiteOutputValue": 0.4,
+      "rawPixelInspection": "Uncompressed Float64 XISF attachment independently decoded. JSON null alone was not treated as NaN proof."
+    },
+    {
+      "case": "both_g2",
+      "inputBlock": [
+        -0.2,
+        0.1,
+        0.5,
+        1.2
+      ],
+      "gammaEnabled": true,
+      "actualGamma": 2,
+      "srgbGamma": false,
+      "nonfiniteCount": 0,
+      "nanCount": 0,
+      "finiteOutputValue": 0.6595452979136459,
+      "rawPixelInspection": "Uncompressed Float64 XISF attachment independently decoded. JSON null alone was not treated as NaN proof."
+    },
+    {
+      "case": "both_g22",
+      "inputBlock": [
+        -0.2,
+        0.1,
+        0.5,
+        1.2
+      ],
+      "gammaEnabled": true,
+      "actualGamma": 2.200000047683716,
+      "srgbGamma": false,
+      "nonfiniteCount": 1024,
+      "nanCount": 1024,
+      "finiteOutputValue": null,
+      "rawPixelInspection": "Uncompressed Float64 XISF attachment independently decoded. JSON null alone was not treated as NaN proof."
+    }
+  ],
+  "executionAccounting": {
+    "integerResampleAttempts": 9,
+    "returnedTrue": 9,
+    "finiteProducts": 7,
+    "nonfiniteProducts": 2,
+    "localRGBWorkingSpaceSetupExecutions": 9,
+    "newNoiseFields": 0
+  },
+  "limitations": [
+    "Periodic four-value blocks, monoFloat64, average2 and power gamma only. sRGB, other processes, RGB/alpha and other data types untested.",
+    "No general mitigation by clipping or pedestal is established. Such changes would themselves change signal/units.",
+    "ReopenExact in original harness uses JSON comparison, which maps NaNs to null; raw-XISF decoding provides independent sample classification here."
+  ],
+  "archive": "Prove-IntegerResample-range-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

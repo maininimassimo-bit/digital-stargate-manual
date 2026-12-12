@@ -1,0 +1,52 @@
+{
+  "protocolSha256": "8a6bf91bb986d1dfbfbce91a828eed3bf75d4ea51acc538cc15bad40721d3a6c",
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+x.source_id%2Cx.original_ext_source_id%2Cx.angular_distance%2Cx.number_of_neighbours%2Cx.xm_flag%2Cg.ra%2Cg.dec%2Cg.ref_epoch%2Cg.pmra%2Cg.pmdec%2Cg.phot_g_mean_mag%2Cg.has_xp_sampled%2Cg.has_xp_continuous+FROM+gaiadr3.hipparcos2_best_neighbour+AS+x+JOIN+gaiadr3.gaia_source+AS+g+ON+g.source_id%3Dx.source_id+WHERE+x.original_ext_source_id%3D80822+ORDER+BY+x.source_id",
+  "nativeAttempts": 0,
+  "scientificAdmission": false,
+  "sourceIdentityIndependentlyValidated": false,
+  "calibrationHeldoutRoleEstablished": false,
+  "spectralFluxCompared": false,
+  "completeStudy": false,
+  "limits": [
+    "Official best-neighbour association is a catalog candidate, not proof of uniqueness or physical identity for a binary/variable source.",
+    "No source-level calibration participation or wavelength/velocity conventions established.",
+    "No epoch propagation from an equinox field."
+  ],
+  "status": "UNIQUE_CURATED_ASSOCIATION_CANDIDATE_NOT_PHYSICAL_VALIDATION",
+  "responseSha256": "8e95850038f64ba81e5833e3d0c331a1e6bda767d9d963558a98d2f19e327b04",
+  "headers": {
+    "Date": "Wed, 14 Oct 2026 14:34:41 GMT",
+    "Server": "Apache/2.4.62 (Red Hat Enterprise Linux) OpenSSL/3.5.5 mod_jk/1.2.50",
+    "Set-Cookie": "JSESSIONID=22DE1139613E614291587E804986FE17; Path=/tap-server; Secure; HttpOnly",
+    "Content-Disposition": "attachment;filename=\"64815500-c7dc-11f1-94ad-bc97e148b76b-O-result.csv\"",
+    "X-Content-Type-Options": "nosniff",
+    "X-XSS-Protection": "0",
+    "Cache-Control": "no-cache, no-store, max-age=0, must-revalidate",
+    "Pragma": "no-cache",
+    "Expires": "0",
+    "X-Frame-Options": "SAMEORIGIN",
+    "Connection": "close",
+    "Transfer-Encoding": "chunked",
+    "Content-Type": "text/csv"
+  },
+  "finalUrl": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+x.source_id%2Cx.original_ext_source_id%2Cx.angular_distance%2Cx.number_of_neighbours%2Cx.xm_flag%2Cg.ra%2Cg.dec%2Cg.ref_epoch%2Cg.pmra%2Cg.pmdec%2Cg.phot_g_mean_mag%2Cg.has_xp_sampled%2Cg.has_xp_continuous+FROM+gaiadr3.hipparcos2_best_neighbour+AS+x+JOIN+gaiadr3.gaia_source+AS+g+ON+g.source_id%3Dx.source_id+WHERE+x.original_ext_source_id%3D80822+ORDER+BY+x.source_id",
+  "rowCount": 1,
+  "rows": [
+    {
+      "source_id": "4458990005388621952",
+      "original_ext_source_id": "80822",
+      "angular_distance": "0.0011397223",
+      "number_of_neighbours": "1",
+      "xm_flag": "8",
+      "ra": "247.56943210074874",
+      "dec": "10.99746574073369",
+      "ref_epoch": "2016.0",
+      "pmra": "-109.0637556071629",
+      "pmdec": "-54.72785469958282",
+      "phot_g_mean_mag": "8.868412",
+      "has_xp_sampled": "true",
+      "has_xp_continuous": "true"
+    }
+  ],
+  "sourceIdStoredExactlyAsText": true
+}

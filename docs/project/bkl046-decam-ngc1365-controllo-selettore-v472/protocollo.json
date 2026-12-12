@@ -1,0 +1,25 @@
+{
+  "schema": "BKL046_DECAM_NGC1365_SELECTOR_TRANSFER_V1",
+  "field": "NGC1365",
+  "selectionRule": "Apply the unaltered v471 inner donor-only rule with its fixed tie order, using only transported SkyMapper on three donor CCDs. Refit on those CCDs. Evaluate against archived DES DR2 on the excluded CCD, with archived v454 catalog cuts and no evaluation weights changed. Keep all v454 nights, CCDs and tracing variants. Require exact replay of raw, historical g, transported g, and transported both RMS before evaluating selector.",
+  "inputs": {
+    "rule": {
+      "file": "U:/coordinatore-r4-bkl046/BKL046-DECam-NGC2207-diagnosi-offset-v471/analizza.py",
+      "sha256": "81e0bb9de8dac9f680f8da7f436be2750505785988fba4025259dce9df38dacc"
+    },
+    "replay": {
+      "file": "O:/BKL046-DECam-DES-indipendente-v454/verifica.py",
+      "sha256": "f93dddab98d689124dcf126187d4a597960967cd4f4e106814d6dc85a1851972"
+    },
+    "plan454": {
+      "file": "O:/BKL046-DECam-DES-indipendente-v454/protocollo.json",
+      "sha256": "6cb8a6bb3a665b5f566484ac4d2c6fe1499553acef034a78eb251a82424852e3"
+    },
+    "result454": {
+      "file": "O:/BKL046-DECam-DES-indipendente-v454/riscontro.json",
+      "sha256": "3ac3c3bd29f7250c6ba1928b4fa43d5c9e8ef98c69d8e42ce4bae72e0b870ab2"
+    }
+  },
+  "tieOrder": ["raw", "rOnly", "gOnly", "both"],
+  "scope": "External field relative to rule development; archived and previously scored exposures. Conditional evidence on this field only."
+}

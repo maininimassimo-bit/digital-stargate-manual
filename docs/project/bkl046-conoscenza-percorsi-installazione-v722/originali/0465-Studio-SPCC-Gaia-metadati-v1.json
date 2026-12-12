@@ -1,0 +1,122 @@
+{
+  "status": "TWO_NATIVE_CONSTRUCTORS_CAPTURED_NO_IMAGE_OR_CATALOG_EXECUTION",
+  "build": 1706,
+  "constructorPropertyCounts": {
+    "Gaia": 39,
+    "SpectrophotometricColorCalibration": 53
+  },
+  "getterExceptions": [],
+  "spccDefaults": {
+    "whiteReferenceName": "Average Spiral Galaxy",
+    "redFilterName": "Sony Color Sensor R-UVIRcut",
+    "greenFilterName": "Sony Color Sensor G-UVIRcut",
+    "blueFilterName": "Sony Color Sensor B-UVIRcut",
+    "deviceQECurveName": "Ideal QE curve",
+    "broadbandIntegrationStepSize": 0.5,
+    "narrowbandIntegrationSteps": 10,
+    "redFilterWavelength": 656.2999877929688,
+    "redFilterBandwidth": 3,
+    "greenFilterWavelength": 500.70001220703125,
+    "blueFilterWavelength": 500.70001220703125,
+    "psfGrowth": 1.25,
+    "psfMinSNR": 40,
+    "saturationRelative": true,
+    "neutralizeBackground": true,
+    "backgroundLow": -2.799999952316284,
+    "backgroundHigh": 2,
+    "catalogId": "GaiaDR3SP"
+  },
+  "curves": [
+    {
+      "parameter": "whiteReferenceSpectrum",
+      "samplePairs": 659,
+      "wavelengthFirst": 200.5,
+      "wavelengthLast": 2505.0,
+      "minimumValue": 0.049311,
+      "maximumValue": 0.6050616,
+      "serializedCurveSha256": "72ad4feccdd6395d8f039642e488937f80189e624860a3d6818defbb13430dc9"
+    },
+    {
+      "parameter": "redFilterTrCurve",
+      "samplePairs": 151,
+      "wavelengthFirst": 400.0,
+      "wavelengthLast": 700.0,
+      "minimumValue": 0.02,
+      "maximumValue": 0.897,
+      "serializedCurveSha256": "bd99beebee55b137ae070268eca00c69213976fa2e5a5b62481c9cca05290013"
+    },
+    {
+      "parameter": "greenFilterTrCurve",
+      "samplePairs": 151,
+      "wavelengthFirst": 400.0,
+      "wavelengthLast": 700.0,
+      "minimumValue": 0.041,
+      "maximumValue": 0.997,
+      "serializedCurveSha256": "710f9cff33d5ef6424a9ab627fd17db39f7017f893fd8968575f03c63f234e50"
+    },
+    {
+      "parameter": "blueFilterTrCurve",
+      "samplePairs": 151,
+      "wavelengthFirst": 400.0,
+      "wavelengthLast": 700.0,
+      "minimumValue": 0.02,
+      "maximumValue": 0.801,
+      "serializedCurveSha256": "bf7e85969d6edcfd555de349d0bf512fb304795a1b150777328db86dea346bd9"
+    },
+    {
+      "parameter": "deviceQECurve",
+      "samplePairs": 6,
+      "wavelengthFirst": 1.0,
+      "wavelengthLast": 2500.0,
+      "minimumValue": 1.0,
+      "maximumValue": 1.0,
+      "serializedCurveSha256": "704258503f125737749e8adca3a2ba5d09c08f3a369196da8a317894e93b7e34"
+    }
+  ],
+  "gaiaConstructor": {
+    "command": "search",
+    "dataRelease": 3,
+    "databaseFilePaths": [],
+    "isValid": false,
+    "databaseHasMeanSpectrumData": false,
+    "databaseSpectrumCount": 0,
+    "photonFluxUnits": false
+  },
+  "documentDiscrepancies": [
+    {
+      "topic": "Broadbandintegrationstep",
+      "installedConstructor": 0.5,
+      "manual2022": 0.1,
+      "conclusion": "Differentdefaultprovenance;no numerical integrationaccuracy/implementation established"
+    },
+    {
+      "topic": "PSFsamplinggrowth",
+      "installedConstructor": 1.25,
+      "manualDefaultFWTMRegionScale": 1.0,
+      "conclusion": "Current sampling/fluxsupportmustbepinned,tested,notinferredfromoldmanual"
+    }
+  ],
+  "moduleFilesObserved": [
+    {
+      "file": "C:\\Program Files\\PixInsight\\bin\\ColorCalibration-pxm.dll",
+      "sha256": "c09626ad59235bc05913ef81822cfe8c258561edeea25bcbbc7b4cc3cf1926fd",
+      "bindingToProcessNotIndependentlyProven": true
+    },
+    {
+      "file": "C:\\Program Files\\PixInsight\\bin\\Gaia-pxm.dll",
+      "sha256": "2ac4eccacf1ada0c9adcaeeb73c563ecf05571c60e6a142d50df12978e8a6a2a",
+      "bindingToProcessNotIndependentlyProven": true
+    }
+  ],
+  "limits": [
+    "Constructorproperties areinventory/defaults,notimage/catalognativevalidation",
+    "Gaiaemptyconstructorpaths/falseoutputfieldsdonotproveabsenceofconfigured/installedcatalogs;noGaiaexecutionoccurred",
+    "NoisybackgroundMAD0/fittedwhitefactor/integration/filterQE/referencedependentuncertainty remainuntested",
+    "No preferences/filter import/catalogquery/download,master orM27 changes"
+  ],
+  "imageExecutions": 0,
+  "globalExecutions": 0,
+  "newIndependentNoiseFields": 0,
+  "scientificAdmission": false,
+  "completeStudy": false
+}

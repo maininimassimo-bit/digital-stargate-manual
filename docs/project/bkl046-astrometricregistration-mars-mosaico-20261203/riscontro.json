@@ -1,0 +1,70 @@
+{
+  "schema": "BKL046_ASTROMETRIC_MARS_MOSAIC_PRECHECK_CONTRACT_V1",
+  "graphSha256": "1a4c193dd557cf7052d3a8fcf79df8c3ffc3801bd0328dbef85e987ea91eefc7",
+  "sourceSha256": "be6aef58f85ce86cd174bf6354529fc43a63acb598aae543f5cff7541284182a",
+  "cases": [
+    {
+      "test": "availabilityChecksSpfcMarsAndGaia",
+      "passed": true
+    },
+    {
+      "test": "missingSpfcSpectraStopsBeforeMars",
+      "passed": true
+    },
+    {
+      "test": "missingMarsDatabaseStopsWhenNoUserReference",
+      "passed": true
+    },
+    {
+      "test": "userReferenceSkipsMarsListButStillRequiresGaia",
+      "passed": true
+    },
+    {
+      "test": "missingCalibrationReturnsFalseAndDoesNotRunModel",
+      "passed": true
+    },
+    {
+      "test": "marsModelUsesFixedFactorsAndExplicitFallback",
+      "passed": true
+    },
+    {
+      "test": "userImageReferenceUsesCorrectViewOrFileBinding",
+      "passed": true
+    },
+    {
+      "test": "invalidModelThrowsAndCleansTemporaryFile",
+      "passed": true
+    },
+    {
+      "test": "mosaicReportsPartialFluxCalibration",
+      "passed": true
+    },
+    {
+      "test": "mosaicFailsOnUnusableMarsReference",
+      "passed": true
+    },
+    {
+      "test": "mosaicChecksCorrectedCopyAndSkipsMarsPreflightWithUserReference",
+      "passed": true
+    },
+    {
+      "test": "unknownMosaicFilterStopsBeforeModel",
+      "passed": true
+    }
+  ],
+  "genuineMethods": [
+    "Spectra",
+    "Channels",
+    "CheckAvailability",
+    "HasFluxCalibration",
+    "VerifyReferences",
+    "SetReference"
+  ],
+  "genuineMosaicPrecheckBlock": true,
+  "detectorDataRead": false,
+  "marsDatabaseRead": false,
+  "nativeMgcExecuted": false,
+  "mosaicComposed": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

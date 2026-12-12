@@ -1,0 +1,5 @@
+# BKL-046 · Autorità del launcher PJSR v360
+
+Il verificatore associa all'operazione senza dati due revisioni indipendenti, un'iscrizione dell'emittente e quattro autorizzazioni dell'operatore. Ogni firma è riferita ai byte canonici della richiesta, al piano e all'iscrizione. Il consumo su disco impedisce di riusare l'iscrizione dopo un riavvio del verificatore. Prima dell'avvio controlla eseguibile, argomenti, percorso dello script e impronte del registro. La chiusura è legata alla finestra e al frame. Il rilascio richiede la prova di uscita dello stesso processo e lo stesso registro.
+
+Due esecuzioni con chiavi Ed25519 temporanee e registro simulato hanno verificato l'ordine e i rifiuti. Il collaudo ha usato il digest del padre candidato come valore di prova del launcher. Per la produzione occorrono il manifest dell'intero launcher integrato, le relative firme e il collegamento al lettore canonico del registro e dell'esito. Nessuna ammissione canonica o esecuzione PixInsight è stata richiesta.

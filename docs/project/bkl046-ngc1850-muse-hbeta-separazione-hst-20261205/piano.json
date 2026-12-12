@@ -1,0 +1,13 @@
+{
+  "sourceId":"4661271076597871488",
+  "continuumSource":"Two frozen sidebands of the MUSE spectral profile plan, without using H-beta",
+  "psfBeta":[2.5,3.5],
+  "fitRadiusArcsec":[1.45,2.0],
+  "backgroundDegree":[1,2],
+  "models":["target_only","target_plus_three_HST_neighbours"],
+  "nearestRadialOffsetSensitivityArcsec":[-0.10,0.0,0.10],
+  "commonMask":"Same spatial mask for all channels in the two sidebands and the line-and-wings interval.",
+  "amplitudes":"Signed weighted least squares for a circular Moffat PSF, common centroid and width at all wavelengths. Use a continuum-only fit to establish the common PSF for each radius/beta/background design with the neighbours present.",
+  "wavelength":"Fit a linear continuum to the recovered target spectrum in the two prespecified sidebands. EW=sum(1-F/C) times bin width, positive for a net deficit.",
+  "limits":"The model assumes common PSF and fixed HST neighbour positions except for the nearest radial perturbation. Residual unknown stars and unresolved or structured emission remain possible."
+}

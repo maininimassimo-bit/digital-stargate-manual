@@ -1,0 +1,53 @@
+{
+  "date": "2026-10-13",
+  "status": "ORIGINAL_SOLVEIMAGE_METHOD_NATIVE_DETECTOR_NO_SOURCE_GATE_NOT_ASTROMETRIC_ACCURACY",
+  "nativeBuild": 1706,
+  "receipt": {
+    "status": "COMPLETED_DIAGNOSTICS",
+    "build": 1706,
+    "scope": "Exact original ImageSolver.solveImage method on controlled receiver;native StarDetector andowned all-zero grayscale ImageWindow;only early insufficient-source path,not full library orastrometric solution",
+    "cases": [
+      {
+        "caseID": "zero_gray_layers_3",
+        "status": "OBSERVED",
+        "returned": false,
+        "error": "Insufficient stars detected: found 0; at least 6 stars are required.",
+        "detectedStars": 0,
+        "starTreeCleared": true,
+        "postDetectionMetadataAccesses": 0,
+        "width": 256,
+        "height": 256,
+        "mean": 0
+      },
+      {
+        "caseID": "zero_gray_layers_5",
+        "status": "OBSERVED",
+        "returned": false,
+        "error": "Insufficient stars detected: found 0; at least 6 stars are required.",
+        "detectedStars": 0,
+        "starTreeCleared": true,
+        "postDetectionMetadataAccesses": 0,
+        "width": 256,
+        "height": 256,
+        "mean": 0
+      }
+    ],
+    "logicalDeterministicImageFixtures": 1,
+    "nativeMethodCalls": 2,
+    "independentNoiseFields": 0
+  },
+  "findings": [
+    "Exact original solveImage method1331..1676 executed on controlled receiver with native StarDetector andowned256x256 zero grayscale images.",
+    "Structure layers3 and5 both detect0 andthrow exact insufficient-stars message beforemetadata sentinel access;finally clears prior starTree inbothcases.",
+    "This confirms early no-source rejection,not PSF matching,catalogs,full solver initialization orscientific WCS accuracy.",
+    "Full1692line engine now read;entry only1..110 read. Support counts,reference system,projections,temporary CSV paths,persistence andoptional outputs remain scope-specific."
+  ],
+  "limitations": [
+    "Full ImageSolver library/constructor andpositive celestial solve notexecuted. Receiver andconfiguration controlled;post-detection metadata sentinel only witnesses thatread boundary.",
+    "One deterministic input design,two native image instances andcalls;zero independent sensor/noise fields.",
+    "No observational images,catalogqueries,calibration/integration,settings writes orGUI invoked in reached source path.",
+    "Source reading andnegative gate do notvalidate actual catalog matching,coordinate precision,distortion/uncertainty orworkflow ranking."
+  ],
+  "activatedInPortal": false,
+  "completeStudy": false
+}

@@ -1,0 +1,81 @@
+{
+  "admissionRequested": false,
+  "checkedCalibrationOpticalDurations": 24,
+  "checkedPhysicalDurations": 288,
+  "checkedPhysicalPauses": 48,
+  "correctedEdgeEvidenceSha256": "60d20eb9639822b3a248efa3c6478afaadd127ae3c9494c6031e9ce5e82ae7ad",
+  "evidence": {
+    "admissionRequested": false,
+    "associationsSha256": "79c9d2ef1a7fa31c9d0ca1b09cfe991a6eae75fe27f29643ac8162504c16cb2a",
+    "checkedRawTriggerEvents": 288,
+    "checkedXisfStreams": 288,
+    "frameTreatment": {
+      "firstAfterReconnect": 4,
+      "reconnectFollowingEnvelope": 16,
+      "remain": 268
+    },
+    "planSha256": "a202b8e172e011202f633066f0287da886dad03f60b5ed279c56abba4f4462b8",
+    "productionQualified": false,
+    "recorderExports": [
+      {
+        "matchedRawTriggerEvents": 144,
+        "recorderExportSha256": "de4e668db8477e806d51183889014bfb376382fee7327928b160e4ac00130784",
+        "session": 1
+      },
+      {
+        "matchedRawTriggerEvents": 144,
+        "recorderExportSha256": "051ef57e748c3d2f967abbb668ba34b4f929783144d2d26b65b5d7355df02f29",
+        "session": 2
+      }
+    ],
+    "rosterSha256": "a3bec284926083db7d0b52701453a8d70dec2a51132e95ef7ec8afb39d61ba7e",
+    "schema": "BKL051_F06_TRIGGER_ORIGINALS_REVIEW_288_V1",
+    "sourceRecords": [
+      {
+        "bytes": 14,
+        "file": "camera-attestation.original",
+        "sha256": "4459a4d61ad6f09810d9692c35ae22e03a6406899a54d2a29f2c3dd2b0dcddc2"
+      },
+      {
+        "bytes": 13,
+        "file": "session-1-acquisition.original",
+        "sha256": "a9b7bf4eed33ae847ce3c43bf6fdbbaf05cdcd17c1f08cb0fc591f8eac2c63d1"
+      },
+      {
+        "bytes": 15,
+        "file": "session-1-clock.original",
+        "sha256": "6a452aa53e18537a8b455276bb4457f7c1dbaaadbf7cb954f3bde4a8ada363d4"
+      },
+      {
+        "bytes": 13,
+        "file": "session-2-acquisition.original",
+        "sha256": "a0ae1e3e9377c134ee131c3394bb599b7404dfbf1bd5097b260d664ba256715b"
+      },
+      {
+        "bytes": 15,
+        "file": "session-2-clock.original",
+        "sha256": "c42c9c91db0a930fdf2fa27fecbda33562bde6193163a0322d98e78edf43a59c"
+      }
+    ],
+    "telemetrySha256": "12f68b454da3a86bc58a74c939b781985727c2e33fc64973e7ef8d666b96c059",
+    "triggerSha256": "f028bb4f304521638842327e6878e97c3fd1ce3e76a359db7b0b6de93dbd2eed"
+  },
+  "fixturePredecessors": {
+    "combined": "b733353f52e441f630ae69912b9ae8aabc37965838c471f148f82b1c9bb8b8b5",
+    "harness": "a075ec47030fdb42f4c2b3742195aa8aa48f56c1bcb555aba3e2b3b9e68f253e",
+    "limits": "078286c83abcba3ae49e7e700f9ac23dfb23b4013b9f45721916a83e3e30d4ba",
+    "originals": "caa2f83c14ca720d5d2a8eb21cb389ca02a86cb4b1ee8a919d131db31640804a",
+    "readback": "abab27e99499ca7e76da83b24685cfae5cde0bd6aec892b68153a209252935d2",
+    "trigger": "8875de468bf1a4f8841a1030cdc569984cd7e84ea51ebf99047a0ffc2b7b420f"
+  },
+  "limitRefusals": {
+    "calibration_label_at_wrong_duration": "F06_TRIGGER_LIMIT_CALIBRATION_DURATION",
+    "historical_candidate_roster": "F06_TRIGGER_BRIDGE_ROSTER_PIN",
+    "nominal_duration_exact_with_nonzero_uncertainty": "F06_CHAIN_PHYSICAL_DURATION",
+    "nominal_pause_on_boundary": "F06_CHAIN_PHYSICAL_PAUSE"
+  },
+  "maxPauseIntervalWidthMs": 0.103,
+  "productionQualified": false,
+  "schema": "BKL051_F06_TRIGGER_PHYSICAL_LIMITS_REVIEW_288_V1",
+  "syntheticFixture": true
+}

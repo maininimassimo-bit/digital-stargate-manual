@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_DECAM_S12_RAW_TO_INSTCAL_GEOMETRY_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "instcalReceiptSha256": "95be935b891b20aaa8f2c5ed5d400be6490ab5590ea91d4e60620ef389efeafe",
+  "method": "Match one preselected v519 reference exposure per observing program to its archived raw image. Verify same exposure and detector. Subtract the raw overscan per amplifier row. Compare five-point Laplacian features on a fixed stride-3 interior grid, keeping the strongest 10 percent of absolute InstCal features in each quadrant after DQ masking all five stencil pixels. Pearson correlation after clipping each vector at its 1st and 99th percentiles. Enumerate all crops and axis flips implied by the raw and InstCal array dimensions. Use a fixed 32-pixel displaced comparison as a negative control.",
+  "criterion": "At least 2000 selected points per quadrant. All quadrants and all three exposures must name the same geometry. For each quadrant the winner must have score at least 0.35 and margin at least 0.10 over the runner-up and its own fixed displaced alternative. Otherwise keep geometry unqualified.",
+  "limits": "Geometry diagnosis for these same-exposure images. No flat correction or assumption about the provenance of the applied pipeline calibration."
+}

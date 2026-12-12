@@ -1,0 +1,5 @@
+# BKL-046 · Riscontro di fine script e assenza di immagini v365
+
+Il testimone candidato controlla l'elenco delle finestre immagine prima della trasmissione e dopo la chiusura del canale. Il marcatore finale comprende prenotazione, richiesta, nonce, digest del frame e conteggio zero. Il collaudo ha usato il motore JavaScript Node con sostituti delle API PJSR. Un inventario assente, una finestra immagine presente o un errore del canale impediscono il marcatore.
+
+Il verificatore chiede due osservazioni fresche e concordi della stessa finestra dopo il marcatore. Richiede che console e finestra risultino disponibili e che nessun documento o dialogo sia osservato. Undici casi negativi sono stati respinti, fra cui marcatore ripetuto, errore successivo e lettura scaduta. Le osservazioni del desktop erano simulate. L'identificazione dei controlli UI Automation, la loro verifica su PixInsight e il binding del riscontro con il permesso di chiusura restano da integrare. Questa evidenza non abilita un avvio né una chiusura.

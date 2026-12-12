@@ -1,0 +1,5 @@
+# PixInsight 1719 · Metadati della console nella sessione interattiva
+
+Due letture identiche hanno esaminato la finestra principale e le finestre di primo livello del medesimo processo PixInsight già aperto per MARS. Il controllo cerca elementi denominati come console, TextPattern ed elementi in sola lettura. Non ha letto il testo né inviato input. Il record canonico della prenotazione è stato verificato prima e dopo.
+
+La finestra esaminata non espone il controllo atteso nello stato corrente. La prova non copre il pannello reso visibile da una sonda ammessa. L'API PJSR documentata nella build installata offre Console.show(false) per mostrare il pannello agganciato e beginLog, flush ed endLog per catturare un intervallo di output UTF-8. Il log PJSR aggiunge timestamp UTC e richiederà verifica del formato e vincolo al processo originale. Per la prossima prova il rapporto suggerisce di abilitare la console nel solo script candidato e verificare separatamente il canale grafico e quello del log.

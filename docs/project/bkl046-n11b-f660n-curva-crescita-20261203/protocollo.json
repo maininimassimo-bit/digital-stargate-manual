@@ -1,0 +1,66 @@
+{
+  "schema": "BKL046_N11B_F660N_APERTURE_CURVE_V1",
+  "fields": [
+    "4662155977299073920",
+    "4662155977262805504"
+  ],
+  "filters": [
+    "f660n"
+  ],
+  "configuration": {
+    "scaleArcsec": 0.05,
+    "phasePixels": 0.5,
+    "pixfrac": [
+      0.7,
+      1
+    ],
+    "alignment": [
+      "gaia",
+      "centered"
+    ]
+  },
+  "skyModels": [
+    {
+      "degree": 0,
+      "annulusArcsec": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "degree": 1,
+      "annulusArcsec": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "degree": 2,
+      "annulusArcsec": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "degree": 1,
+      "annulusArcsec": [
+        0.4,
+        0.6
+      ]
+    }
+  ],
+  "design": "On the same singleton drizzle, hold pixel support, nominal centres and sky models fixed as radius varies. Compare cumulative rates, differential annuli and .10 arcsec fractions for eight radii within each original visit.",
+  "metrics": "Cumulative and annular change as fractions of first-exposure .25 arcsec rate and within-visit differences in core/reference fractions. The .10/.25 results must replay the earlier result.",
+  "limits": "These are same-exposure image diagnostics. Detector calibration, subpixel sampling, noise, PSF and sky can all vary. No physical PSF model, significance estimate, native PixInsight claim or scientific closure.",
+  "sourceSha256": "54dc4bf571d2c3fd50d887c93aee12c1edb510d2690e28105c189bbc313e32e7",
+  "radiiArcsec": [
+    0.1,
+    0.125,
+    0.15,
+    0.175,
+    0.2,
+    0.225,
+    0.25,
+    0.275
+  ]
+}

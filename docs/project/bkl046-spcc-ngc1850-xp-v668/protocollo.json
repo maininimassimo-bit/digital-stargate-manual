@@ -1,0 +1,14 @@
+{
+  "schema": "BKL046-SPCC-NGC1850-XP-count-ratios-v668",
+  "measuredReportSha256": "2f1d3530cdb745aaea3554b26b4235b2543c02ee6dec77c98626d9fe7c880bcd",
+  "selection": "Exactly the three source IDs that passed all three filters in v667",
+  "filters": ["F502N", "F656N", "F673N"],
+  "chip": "uvis2",
+  "response": "STScI WFC3/UVIS2 reference date 2009-06-26; no time-dependent throughput correction",
+  "comparisonRangeNm": [336, 1019.6],
+  "denseStepNm": 0.2,
+  "ratios": "F502N/F656N and F673N/F656N, 3- and 5-pixel observed radii; no fitted scale",
+  "doubleRatios": "Compare the same ratios to the brightest eligible source in F656N. This removes a multiplicative factor common to all stars within each filter.",
+  "formalGaiaCovariance": "Default-grid coefficient propagation supplied by GaiaXPy, with BP/RP cross-covariance treated as zero by the package",
+  "notes": "Provisional ratios only. No absolute calibration, CTE, aperture loss, epoch throughput or instrumental PSF correction. No threshold or scientific closure."
+}

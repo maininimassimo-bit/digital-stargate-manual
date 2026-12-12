@@ -1,0 +1,104 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_SRGB_SIGNED_RANGE_CONTRACT",
+  "verification": {
+    "file": "Verifica-IntegerResample-srgb-v1.json",
+    "sha256": "0ee86c0e4c8b6837b699c97991c83240e7deaec931ae640ab6987c026b0124b8"
+  },
+  "findings": [
+    "Five native IntegerResample average2 calls with five local RGBWS sRGB setups, covering negative/upper/mixed/near-black/all-negative blocks.20 checks pass, including independent raw Float64 XISF pixel inspection.",
+    "All outputs finite and agree with explicit piecewise sRGB decode/average/encode within1.12e-16. Nominal gamma2.2 with sRGB transfer differs from power gamma2.2.",
+    "All-negative block[-0.2,-0.1,-0.05,-0.01] yields-0.09 and preserves1024 negative output samples; low branch is linear and is not clipped in this case.",
+    "Mixed and upper-range outputs follow piecewise model rather than ordinary arithmetic mean; this is not proof of physical flux conservation.",
+    "Prior power-gamma NaN failures remain unchanged. sRGB observation narrows the restriction and is not a recommended automatic workaround for linear astronomical data."
+  ],
+  "metrics": [
+    {
+      "case": "negative_srgb",
+      "inputBlock": [
+        -0.2,
+        0.1,
+        0.3,
+        0.5
+      ],
+      "outputValue": 0.2943153524300452,
+      "piecewiseExpected": 0.29431535243004525,
+      "oracleError": 5.551115123125783e-17,
+      "ordinaryMean": 0.175,
+      "outputNegativeCount": 0,
+      "nonfiniteCount": 0
+    },
+    {
+      "case": "upper_srgb",
+      "inputBlock": [
+        0.1,
+        0.3,
+        0.5,
+        1.2
+      ],
+      "outputValue": 0.7038809751168095,
+      "piecewiseExpected": 0.7038809751168096,
+      "oracleError": 1.1102230246251565e-16,
+      "ordinaryMean": 0.525,
+      "outputNegativeCount": 0,
+      "nonfiniteCount": 0
+    },
+    {
+      "case": "both_srgb",
+      "inputBlock": [
+        -0.2,
+        0.1,
+        0.5,
+        1.2
+      ],
+      "outputValue": 0.688191045402232,
+      "piecewiseExpected": 0.6881910454022321,
+      "oracleError": 1.1102230246251565e-16,
+      "ordinaryMean": 0.4,
+      "outputNegativeCount": 0,
+      "nonfiniteCount": 0
+    },
+    {
+      "case": "nearblack_srgb",
+      "inputBlock": [
+        0.001,
+        0.02,
+        0.1,
+        0.5
+      ],
+      "outputValue": 0.26343716081020746,
+      "piecewiseExpected": 0.2634371608102075,
+      "oracleError": 5.551115123125783e-17,
+      "ordinaryMean": 0.15525,
+      "outputNegativeCount": 0,
+      "nonfiniteCount": 0
+    },
+    {
+      "case": "allnegative_srgb",
+      "inputBlock": [
+        -0.2,
+        -0.1,
+        -0.05,
+        -0.01
+      ],
+      "outputValue": -0.09000000000000001,
+      "piecewiseExpected": -0.09000000000000001,
+      "oracleError": 0.0,
+      "ordinaryMean": -0.09000000000000001,
+      "outputNegativeCount": 1024,
+      "nonfiniteCount": 0
+    }
+  ],
+  "executionAccounting": {
+    "integerResampleCalls": 5,
+    "localRGBWorkingSpaceSetupCalls": 5,
+    "newNoiseFields": 0
+  },
+  "limitations": [
+    "MonoFloat64,average2,periodic four-value blocks and finite tested range. RGB/alpha, other formats/factors and extreme values remain untested.",
+    "Finite arithmetic is not evidence that sRGB correction is scientifically appropriate for a given master. Input encoding must be established independently."
+  ],
+  "archive": "Prove-IntegerResample-srgb-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

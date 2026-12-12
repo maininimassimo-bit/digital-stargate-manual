@@ -1,0 +1,270 @@
+{
+  "schema": "BKL046-BN-window-custody-v633",
+  "cases": [
+    {
+      "mode": "success",
+      "operation": "e2dbd997db624e9cae1368f66d2bd7ab",
+      "reservation": "1fa4f655-1f9b-4d39-8aa7-f5d2a92e7e66",
+      "retained": false,
+      "released": true,
+      "releaseCommands": 1,
+      "droppedReleaseReplies": 0,
+      "launcherReportedRelease": true,
+      "releaseRecordSha256": "8e35c1b8c00d86abb11e843c6f2736a6d64edbe6b3f24a6fa9accabe20d2fea1",
+      "observedChildExitCode": 0,
+      "readback": {
+        "operation": "e2dbd997db624e9cae1368f66d2bd7ab",
+        "reservation": "1fa4f655-1f9b-4d39-8aa7-f5d2a92e7e66",
+        "status": "RELEASE_CONFIRMED",
+        "sha256": {
+          "acquired": "80f03e6eb2621a3c07e47ef5471ef8c9684829ef5e53cc929a520645b2011b58",
+          "original": "0ede245b11e451b3f204b38948af78c623b2e533e72bca92f7adf2525b53296f",
+          "released": "8e35c1b8c00d86abb11e843c6f2736a6d64edbe6b3f24a6fa9accabe20d2fea1"
+        },
+        "otherReservationActive": false,
+        "kind": "fixture",
+        "requestSha256": "6264f294c46e923acf780ecddb4dfb3a463b84cc0427805feef5fcc6307bd8ce"
+      },
+      "guardianExitCode": 0,
+      "parentExitCode": 0,
+      "verifiedXisfCount": 24,
+      "staged": {
+        "admission-binding.json": "c19b071ee0a68a9fcb2bc929cc38ccf04194d5d6089c0d6afdcf354a112842d1",
+        "matrix.json": "eddda02d9a071707cc9da028b7fb3c52101e1c5587da615b98d69019cea10144",
+        "capture-entry.js": "7763beabbb174f1873d221b5a6085096af94ba5a56783d9b642eabba54551951"
+      },
+      "custodyCallbackValidatedWitness": true,
+      "witness": {
+        "pid": 6532,
+        "creationFiletime": "134406988759109780",
+        "imageSha256": "c42d93504af87179011bdf7cbd81a1fd1e834ce8df36e49e34f12148e32c368d",
+        "parentPid": 676,
+        "exitFiletime": "134406988759509797",
+        "exitCode": 0
+      }
+    },
+    {
+      "mode": "wrong-window",
+      "operation": "79839045c86c4c56ae4164226fbf3c77",
+      "reservation": "efadf9fb-adfe-4289-ab00-b4e4d9cc0b91",
+      "retained": true,
+      "released": false,
+      "releaseCommands": 0,
+      "droppedReleaseReplies": 0,
+      "launcherReportedRelease": false,
+      "releaseRecordSha256": null,
+      "observedChildExitCode": 0,
+      "readback": {
+        "operation": "79839045c86c4c56ae4164226fbf3c77",
+        "reservation": "efadf9fb-adfe-4289-ab00-b4e4d9cc0b91",
+        "status": "RETAINED",
+        "sha256": {
+          "acquired": "6b4c28b78bd60ce8f1e6a16da5f6ee626f62be37525ca3126d051e607d0c57f0",
+          "original": "815defd853edb7ea3e1f03d6ab8bb563b622d41b7952bfe5341589bcd717f872",
+          "active": "6b4c28b78bd60ce8f1e6a16da5f6ee626f62be37525ca3126d051e607d0c57f0"
+        },
+        "otherReservationActive": false,
+        "kind": "fixture",
+        "requestSha256": "acc5eedbbd73fc5226315f3ff3885fde28236fb4abff03a5fa96fe0d21bcee63"
+      },
+      "guardianExitCode": 1,
+      "parentExitCode": 0,
+      "verifiedXisfCount": 0,
+      "staged": {
+        "admission-binding.json": "6639ded47785c032c12e2ecd1dbc2f0d6226d2feb7a0842b9edd938836f8daa2",
+        "matrix.json": "eddda02d9a071707cc9da028b7fb3c52101e1c5587da615b98d69019cea10144",
+        "capture-entry.js": "b95267397d7d1b02e0370212d30ba216ad966ebecd8e4955eaa7a1960d62d1a6"
+      },
+      "custodyCallbackValidatedWitness": true,
+      "witness": {
+        "pid": 5700,
+        "creationFiletime": "134406988833308161",
+        "imageSha256": "c42d93504af87179011bdf7cbd81a1fd1e834ce8df36e49e34f12148e32c368d",
+        "parentPid": 1500,
+        "exitFiletime": "134406988833733458",
+        "exitCode": 0
+      }
+    },
+    {
+      "mode": "wrong-reservation",
+      "operation": "988ac2a3c227454b8a17491505beb01e",
+      "reservation": "29df526e-ba8d-4ec7-8541-d84a0490fee6",
+      "retained": true,
+      "released": false,
+      "releaseCommands": 0,
+      "droppedReleaseReplies": 0,
+      "launcherReportedRelease": false,
+      "releaseRecordSha256": null,
+      "observedChildExitCode": 0,
+      "readback": {
+        "operation": "988ac2a3c227454b8a17491505beb01e",
+        "reservation": "29df526e-ba8d-4ec7-8541-d84a0490fee6",
+        "status": "RETAINED",
+        "sha256": {
+          "acquired": "d24d0ade2ee258f81fb97a57f8f9b66b5889673e643748dd2946c5b2802b6372",
+          "original": "42f800a4a4b5351536e7b0172127005eebc07ad5c860c86693b46cbe4a6eddd9",
+          "active": "d24d0ade2ee258f81fb97a57f8f9b66b5889673e643748dd2946c5b2802b6372"
+        },
+        "otherReservationActive": false,
+        "kind": "fixture",
+        "requestSha256": "46ad06e1ad271e207eea38aebe3aa258d223124ec3a46757314e0ea414f61c66"
+      },
+      "guardianExitCode": 1,
+      "parentExitCode": 0,
+      "verifiedXisfCount": 0,
+      "staged": {
+        "admission-binding.json": "fba0b5b27e64dd26baa411e2bb2daa418aa38edda2122a6dd049497a6bc77f7a",
+        "matrix.json": "eddda02d9a071707cc9da028b7fb3c52101e1c5587da615b98d69019cea10144",
+        "capture-entry.js": "40c42416f15df58dc3180f07c033191dd654ca24c7ef786ade2a7673190cc4ff"
+      },
+      "custodyCallbackValidatedWitness": true,
+      "witness": {
+        "pid": 12840,
+        "creationFiletime": "134406988866729767",
+        "imageSha256": "c42d93504af87179011bdf7cbd81a1fd1e834ce8df36e49e34f12148e32c368d",
+        "parentPid": 6060,
+        "exitFiletime": "134406988867150074",
+        "exitCode": 0
+      }
+    },
+    {
+      "mode": "busy-window",
+      "operation": "7245a4c363f141f6814f77432a5de85f",
+      "reservation": "e9fd1e09-7fed-45a9-b2c1-3f63bfffac20",
+      "retained": true,
+      "released": false,
+      "releaseCommands": 0,
+      "droppedReleaseReplies": 0,
+      "launcherReportedRelease": false,
+      "releaseRecordSha256": null,
+      "observedChildExitCode": 0,
+      "readback": {
+        "operation": "7245a4c363f141f6814f77432a5de85f",
+        "reservation": "e9fd1e09-7fed-45a9-b2c1-3f63bfffac20",
+        "status": "RETAINED",
+        "sha256": {
+          "acquired": "20c0b0627ee8e8ac07cd0a127e1070ab089d17cd6387f884305a71c09a005c27",
+          "original": "3428a8f8fb9e1a5f734f52e0111d8212204ff60b4aedde31f7c09b4a7af0470c",
+          "active": "20c0b0627ee8e8ac07cd0a127e1070ab089d17cd6387f884305a71c09a005c27"
+        },
+        "otherReservationActive": false,
+        "kind": "fixture",
+        "requestSha256": "a87b594f1e6a45a60931b6d040e6604f560a0b8734bdc806810a3461dc6725ae"
+      },
+      "guardianExitCode": 1,
+      "parentExitCode": 0,
+      "verifiedXisfCount": 0,
+      "staged": {
+        "admission-binding.json": "a4c5578d45b6d3cb25d60d9a34714168c6e6732de0d5ff14d425a6c530e02a3c",
+        "matrix.json": "eddda02d9a071707cc9da028b7fb3c52101e1c5587da615b98d69019cea10144",
+        "capture-entry.js": "c1361ed7236107de5218b5c850c595e58e31522c2aed1e0037df9c906f9039eb"
+      },
+      "custodyCallbackValidatedWitness": true,
+      "witness": {
+        "pid": 11832,
+        "creationFiletime": "134406988901373526",
+        "imageSha256": "c42d93504af87179011bdf7cbd81a1fd1e834ce8df36e49e34f12148e32c368d",
+        "parentPid": 11232,
+        "exitFiletime": "134406988902012569",
+        "exitCode": 0
+      }
+    },
+    {
+      "mode": "early-disappearance",
+      "operation": "66cf05b584b64b8383fd8bea097bc131",
+      "reservation": "2249fd26-8639-4ff2-9a3d-58d7a4590246",
+      "retained": true,
+      "released": false,
+      "releaseCommands": 0,
+      "droppedReleaseReplies": 0,
+      "launcherReportedRelease": false,
+      "releaseRecordSha256": null,
+      "observedChildExitCode": 0,
+      "readback": {
+        "operation": "66cf05b584b64b8383fd8bea097bc131",
+        "reservation": "2249fd26-8639-4ff2-9a3d-58d7a4590246",
+        "status": "RETAINED",
+        "sha256": {
+          "acquired": "413f2a5dd89f38fdafe24a53c4dc1527379b0c3b128bd376a238454f54e0056d",
+          "original": "48f6c315dfdb80d7802947ac5bd8afcf191bf6a5366e126183bdc5b07a0ff642",
+          "active": "413f2a5dd89f38fdafe24a53c4dc1527379b0c3b128bd376a238454f54e0056d"
+        },
+        "otherReservationActive": false,
+        "kind": "fixture",
+        "requestSha256": "448153838cb3a0526121521a2363185048da01859b073bfceec845918c9a89c0"
+      },
+      "guardianExitCode": 1,
+      "parentExitCode": 0,
+      "verifiedXisfCount": 0,
+      "staged": {
+        "admission-binding.json": "b9cf771fddc9078f44d541b98af1ceee1155ce7cd8628490c7a4af43d75b25a3",
+        "matrix.json": "eddda02d9a071707cc9da028b7fb3c52101e1c5587da615b98d69019cea10144",
+        "capture-entry.js": "dc9df2be1fa16d6b7530823ab630a98f755558e88f2dcbc6d3c1ed3ffd9719c2"
+      },
+      "custodyCallbackValidatedWitness": true,
+      "witness": {
+        "pid": 4168,
+        "creationFiletime": "134406988933669615",
+        "imageSha256": "c42d93504af87179011bdf7cbd81a1fd1e834ce8df36e49e34f12148e32c368d",
+        "parentPid": 10652,
+        "exitFiletime": "134406988934191805",
+        "exitCode": 0
+      }
+    },
+    {
+      "mode": "lost-release-reply",
+      "operation": "164147f80e2c4108b9e7f2e30be9d2f8",
+      "reservation": "00fc822b-7304-40d2-858b-432a2baf8939",
+      "retained": false,
+      "released": true,
+      "releaseCommands": 1,
+      "droppedReleaseReplies": 1,
+      "launcherReportedRelease": false,
+      "releaseRecordSha256": "885baf84885be76c3e3dfb3c3f054facbb2fe784f92f190c38901c918d8a8c96",
+      "observedChildExitCode": 0,
+      "readback": {
+        "operation": "164147f80e2c4108b9e7f2e30be9d2f8",
+        "reservation": "00fc822b-7304-40d2-858b-432a2baf8939",
+        "status": "RELEASE_CONFIRMED",
+        "sha256": {
+          "acquired": "e57a4fc04b5b8cd4118975649c30cbd344b962fcd8ec2ce228d2f1a06d342be3",
+          "original": "5c66248fb5b6e45cb0b33f4e9d71582c303dfd570a51622bc52de82532acd26c",
+          "released": "885baf84885be76c3e3dfb3c3f054facbb2fe784f92f190c38901c918d8a8c96"
+        },
+        "otherReservationActive": false,
+        "kind": "fixture",
+        "requestSha256": "1b5a7608856d97184c1a4d8c70e84cd96fd4c5b523a50d20d70aeb70f487d678"
+      },
+      "guardianExitCode": 0,
+      "parentExitCode": 0,
+      "verifiedXisfCount": 24,
+      "staged": {
+        "admission-binding.json": "351b4d74c8b15799abca42486c4e534edd1dd0953a65aaa083ae815e64a10e0f",
+        "matrix.json": "eddda02d9a071707cc9da028b7fb3c52101e1c5587da615b98d69019cea10144",
+        "capture-entry.js": "0ac3ca04ce266f99d564b94b8ebdea1fec7a4e20b85fe816c827a09dc0793a61"
+      },
+      "custodyCallbackValidatedWitness": true,
+      "witness": {
+        "pid": 6076,
+        "creationFiletime": "134406988966022604",
+        "imageSha256": "c42d93504af87179011bdf7cbd81a1fd1e834ce8df36e49e34f12148e32c368d",
+        "parentPid": 5636,
+        "exitFiletime": "134406988966490197",
+        "exitCode": 0
+      }
+    }
+  ],
+  "realNodeAndPython": true,
+  "adapterSha256": "6e3be4adc6ffd10ef50d864dd7828d528ea9ada625f1d226595cb9196c864a78",
+  "barrierSha256": "a2bd116e428581a9468280f5c5e4d199f663430ab7b020bd81639da4c6715177",
+  "harnessForcedGuardianEof": false,
+  "installedCoordinatorSourceUnmodified": true,
+  "fixtureCountSuppliedByHarness": false,
+  "syntheticXisfInputs": true,
+  "liveWindowObservedInThisRun": false,
+  "productionRegistryAccessed": false,
+  "productionAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0,
+  "productionActiveSha256BeforeAfter": "8928901db1f608b24d46a610f5707625073d586c0977b2129ccfc5321fe64a5a"
+}

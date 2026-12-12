@@ -1,0 +1,7 @@
+# BKL-046 — Inizializzazione della custodia MARS v414
+
+La chiave Ed25519 nasce nel processo che la sigilla. Il file pubblicato contiene la chiave pubblica, il SID e il blob protetto con DPAPI CurrentUser. Dopo aver scritto e sincronizzato il file temporaneo, MoveFileExW lo pubblica nella stessa directory senza sostituire una destinazione esistente. Ogni lettura riapre il blob e verifica una firma su una sfida temporanea. In caso di conflitto viene verificato il file già pubblicato. [Protezione DPAPI](https://learn.microsoft.com/en-us/windows/win32/api/dpapi/nf-dpapi-cryptprotectdata) · [MoveFileExW](https://learn.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-movefileexw)
+
+Il collaudo ha usato il token interattivo sulla VM e un'area di prova NTFS. Due processi concorrenti hanno ottenuto la stessa chiave pubblica e uno solo ha creato il file finale. Un terzo processo ha verificato la riapertura. Il materiale temporaneo non pubblicato è stato ignorato. Un SID estraneo e un blob alterato con hash ricalcolato sono stati respinti. Il file alterato già presente non è stato sostituito. Le chiavi di prova e i file temporanei sono stati rimossi dopo il controllo. Le due repliche producono lo stesso riscontro.
+
+Il componente è candidato alla prova con il token SCM effettivo e una directory con DACL qualificata. Il test non dimostra recupero dopo interruzione elettrica o persistenza del profilo del servizio. Non è stato registrato un servizio, emesso materiale di produzione, richiesto l'accesso a R4 o avviato PixInsight.

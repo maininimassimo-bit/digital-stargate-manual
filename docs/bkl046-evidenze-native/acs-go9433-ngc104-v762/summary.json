@@ -1,0 +1,214 @@
+{
+  "pamSha256ByChip": {
+    "1": "025d0f14433531e68eb855f478d3728b6ed4a345dbfd2afb71277140baa31f9c",
+    "2": "e372a9f1e4409531422b3679b58073967584244de46fcfc27b1a190bf6b005a3"
+  },
+  "registration": {
+    "visit01": {
+      "1": {
+        "heldOut": 188,
+        "heldOutP90Px": 0.08582877991474976,
+        "trainingInliers": 371,
+        "translationPx": [
+          -0.045993045915906805,
+          -0.051749088273709276
+        ]
+      },
+      "2": {
+        "heldOut": 293,
+        "heldOutP90Px": 0.08608020764910389,
+        "trainingInliers": 572,
+        "translationPx": [
+          -0.04365280097476898,
+          0.0046839019374260715
+        ]
+      }
+    },
+    "visit95": {
+      "1": {
+        "heldOut": 189,
+        "heldOutP90Px": 0.09963321040470437,
+        "trainingInliers": 372,
+        "translationPx": [
+          -0.009454100854497938,
+          -0.053783312907739855
+        ]
+      },
+      "2": {
+        "heldOut": 290,
+        "heldOutP90Px": 0.08781179840371446,
+        "trainingInliers": 555,
+        "translationPx": [
+          -0.0377317716406651,
+          -0.005514215880339179
+        ]
+      }
+    }
+  },
+  "scientificClosures": 0,
+  "scope": "Two same-visit short/long pairs on NGC104. Fixed circular aperture plus contiguous full-well trail and one-pixel collar. Aperture sums are diagnostic. STScI time-averaged PAM applied by physical CCDCHIP to sky-subtracted native pixels. Conditional uncertainty propagates pixel ERR as independent and the common local-sky level with max of median asymptotic standard error and eight-sector jackknife. Short-frame secondary maxima are screened within an aperture buffered by two cardinal pixel steps. This test has no completeness guarantee for unresolved, faint or wing-only components. No calibration covariance or saturated-charge covariance modeled.",
+  "summary": {
+    "SATURATED_CORE": {
+      "count": 64,
+      "interVisitP90AbsoluteRatioDifference": 0.02278987542789338,
+      "visit01Median": 1.004268239983387,
+      "visit01P90AbsoluteDeviationFromOne": 0.01723837739621159,
+      "visit95Median": 1.007021703757095,
+      "visit95P90AbsoluteDeviationFromOne": 0.017837860754069946
+    },
+    "UNSATURATED_CONTROL": {
+      "count": 547,
+      "interVisitP90AbsoluteRatioDifference": 0.08176977863456543,
+      "visit01Median": 1.0092811397391945,
+      "visit01P90AbsoluteDeviationFromOne": 0.06881313053934486,
+      "visit95Median": 1.0110890921377906,
+      "visit95P90AbsoluteDeviationFromOne": 0.06880711531544909
+    },
+    "apertureSensitivity": {
+      "fixedCohortBaselineP90": 0.02322867100985749,
+      "fixedCohortCount": 59,
+      "variants": [
+        {
+          "bothVisitsRetained": 59,
+          "configuration": [
+            5,
+            1,
+            12,
+            18
+          ],
+          "p90AbsoluteSingleRatioChange": 0.0032511280120706807,
+          "p90InterVisitDifferenceMatchedBaseline": 0.02322867100985749,
+          "p90InterVisitDifferenceVariant": 0.02381343279934296,
+          "visit01Statuses": {
+            "OK": 59
+          },
+          "visit95Statuses": {
+            "OK": 59
+          }
+        },
+        {
+          "bothVisitsRetained": 59,
+          "configuration": [
+            5,
+            1,
+            15,
+            21
+          ],
+          "p90AbsoluteSingleRatioChange": 0.005359671147112021,
+          "p90InterVisitDifferenceMatchedBaseline": 0.02322867100985749,
+          "p90InterVisitDifferenceVariant": 0.023139578845527153,
+          "visit01Statuses": {
+            "OK": 59
+          },
+          "visit95Statuses": {
+            "OK": 59
+          }
+        },
+        {
+          "bothVisitsRetained": 33,
+          "configuration": [
+            6,
+            2,
+            12,
+            18
+          ],
+          "p90AbsoluteSingleRatioChange": 0.005858694905882422,
+          "p90InterVisitDifferenceMatchedBaseline": 0.0228109202114374,
+          "p90InterVisitDifferenceVariant": 0.02563736703227424,
+          "visit01Statuses": {
+            "DQ_MIXED": 9,
+            "OK": 50
+          },
+          "visit95Statuses": {
+            "DQ_MIXED": 18,
+            "OK": 41
+          }
+        },
+        {
+          "bothVisitsRetained": 22,
+          "configuration": [
+            7,
+            3,
+            15,
+            21
+          ],
+          "p90AbsoluteSingleRatioChange": 0.00791988715497971,
+          "p90InterVisitDifferenceMatchedBaseline": 0.024543485319519612,
+          "p90InterVisitDifferenceVariant": 0.023155876172207185,
+          "visit01Statuses": {
+            "DQ_MIXED": 17,
+            "OK": 42
+          },
+          "visit95Statuses": {
+            "DQ_MIXED": 25,
+            "OK": 34
+          }
+        }
+      ]
+    },
+    "conditionalPulls": {
+      "SATURATED_CORE": {
+        "count": 64,
+        "fractionAbsoluteInterVisitPullAbove3": 0.0,
+        "medianSigmaRatioVisit01": 0.009684544423508051,
+        "medianSigmaRatioVisit95": 0.009768611739759382,
+        "medianSignedInterVisitPull": -0.07842161445876293,
+        "p90AbsoluteInterVisitPull": 1.609231098441131
+      },
+      "UNSATURATED_CONTROL": {
+        "count": 547,
+        "fractionAbsoluteInterVisitPullAbove3": 0.005484460694698354,
+        "medianSigmaRatioVisit01": 0.028562960132147572,
+        "medianSigmaRatioVisit95": 0.028902478219390813,
+        "medianSignedInterVisitPull": -0.12122086793207916,
+        "p90AbsoluteInterVisitPull": 1.49553693312458
+      }
+    },
+    "crowdingSensitivity": [
+      {
+        "anyPeakInEitherVisit": 5,
+        "noPeakAboveCutoffInEitherVisit": 59,
+        "relativeFluxCutoff": 0.01,
+        "retainedInterVisitP90AbsoluteRatioDifference": 0.02322867100985749,
+        "unflaggedPeakInEitherVisit": 4
+      },
+      {
+        "anyPeakInEitherVisit": 5,
+        "noPeakAboveCutoffInEitherVisit": 59,
+        "relativeFluxCutoff": 0.02,
+        "retainedInterVisitP90AbsoluteRatioDifference": 0.02322867100985749,
+        "unflaggedPeakInEitherVisit": 4
+      },
+      {
+        "anyPeakInEitherVisit": 4,
+        "noPeakAboveCutoffInEitherVisit": 60,
+        "relativeFluxCutoff": 0.05,
+        "retainedInterVisitP90AbsoluteRatioDifference": 0.023040840394191468,
+        "unflaggedPeakInEitherVisit": 3
+      }
+    ],
+    "visit01": {
+      "BACKGROUND_OR_NONFINITE": 3,
+      "DQ_MIXED": 541,
+      "EDGE": 56,
+      "OFF_CORE_SATURATION": 1,
+      "SATURATED_CORE": 124,
+      "TRAIL_TOUCHES_WINDOW": 2,
+      "UNSATURATED_CONTROL": 955
+    },
+    "visit95": {
+      "DQ_MIXED": 592,
+      "EDGE": 59,
+      "OFF_CORE_SATURATION": 1,
+      "SATURATED_CORE": 115,
+      "TRAIL_TOUCHES_WINDOW": 2,
+      "UNSATURATED_CONTROL": 913
+    }
+  },
+  "ledgerSha256": "20a3701dde7c3c507bd387912db3b4e718fe17c53100210fd277e454bc9350b3",
+  "verification": {
+    "baselineSha256": "4d8edb3dc8ac871446fc1383db8514eb098f7b371a555e1d66fbdf76e8fd2b7c",
+    "baselineRowsIdentical": true,
+    "replayByteIdentical": true
+  }
+}

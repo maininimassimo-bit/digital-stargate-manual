@@ -1,0 +1,7 @@
+{
+  "schema": "BKL046_NGC6440_GAIA_MASK_SUPPORT_BOUND_V1",
+  "scope": "The twelve complete F656N UVIS2 exposures already archived in the three NGC 6440 program 13410 studies. No new photometric endpoints are measured in this screening.",
+  "ordering": "Test every chronological pair of distinct exposure dates. Use only the reference exposure's frozen Gaia position to assign detector blocks. The v710 catalogue and real-DQ Gaia crop policy retain their original pins.",
+  "upper_bound": "Apply the established core masks and annulus support, stopping before fitting the background or profiles. Count clean, left-only bit16, right-only bit16 and both-bit16 candidates by detector block. These counts retain cases that might later fail fitting, retained-information, centering or signal-to-noise cuts.",
+  "decision": "Report all sixty-six pairs. A pair cannot meet the existing method if fewer than 20 clean candidates remain for the block 0 zero point, or if fewer than 20 candidates remain for the requested block 2 class. A pair passing this necessary condition is a feasible candidate, not an independent scientific validation."
+}

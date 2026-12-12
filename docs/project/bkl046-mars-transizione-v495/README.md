@@ -1,0 +1,5 @@
+# Evidenza e verifica del bootstrap prima della transizione
+
+Il controllo collega il terminale v493, il risultato della sonda e il marker al nuovo tentativo bootstrap v494, al boot 24 e alla stessa prenotazione R4 trattenuta. Il futuro chiamante di produzione deve fornire le letture da handle sotto i lock applicabili. Il valore terminale atteso deriva dalla ricevuta del supervisore verificata in precedenza. Le ricevute ARB/RQ rilette riguardano il commissioning v493, mentre il deployment richiede un proprio riesame.
+
+Il collaudo ha usato le evidenze reali archiviate e ha esercitato sei rifiuti. Ha costruito un albero temporaneo su NTFS e il verificatore v431 ha confermato 804 file. Una corruzione a pari dimensione del JSON del worker è stata rilevata. Il collaudo non ha usato le ACL di produzione né eseguito lo scambio o modifiche SCM.

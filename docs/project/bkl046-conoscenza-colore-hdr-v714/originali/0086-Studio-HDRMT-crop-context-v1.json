@@ -1,0 +1,58 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_STANDALONE_CROP_CONTEXT_DEPENDENCE",
+  "verification": {
+    "file": "Verifica-HDRMT-crop-context-v1.json",
+    "sha256": "c02c144203bc1402aa729d426e193980a99710e90b128f54b9b50b3f10d233c5"
+  },
+  "findings": [
+    "Four mono Float64 native cases compare128-square full field and its64-square central crop using wavelet/median,3 layers,1 iteration, no midtones balance/mask/deringing. Shared input pixels are bitwise identical.",
+    "Both cropped outputs differ from central regions of full outputs. Maximum absolute differences0.0288895 wavelet and0.0180375 median persist in inner32-square regions, not only edge pixels.",
+    "Central sample sums are68.0758 versus114.271 for wavelet and32.2482 versus59.3566 for median (full-process region versus separately processed crop). These are descriptive normalized sums, not physical flux measurements.",
+    "All calls execute and finite products save/reopen exactly. Native preview processing was not exercised; do not substitute this evidence for preview/full equivalence. No new random fields."
+  ],
+  "metrics": [
+    {
+      "mode": "wavelet",
+      "maxAbsDifferenceFullCrop": 0.02888947098562665,
+      "rmsDifferenceFullCrop": 0.014032948843889483,
+      "maxAbsDifferenceInner32": 0.02888947098562665,
+      "centralInputSampleSum": 879.0819272811838,
+      "fullProcessedCentralSum": 68.07577184619447,
+      "separatelyProcessedCropSum": 114.27061647689196,
+      "fullProcessedCentralRange": [
+        0.0,
+        0.760245662988589
+      ],
+      "separatelyProcessedCropRange": [
+        0.0,
+        0.760245662988589
+      ]
+    },
+    {
+      "mode": "median",
+      "maxAbsDifferenceFullCrop": 0.0180375173085544,
+      "rmsDifferenceFullCrop": 0.008229166004608133,
+      "maxAbsDifferenceInner32": 0.0180375173085544,
+      "centralInputSampleSum": 879.0819272811838,
+      "fullProcessedCentralSum": 32.24818279671882,
+      "separatelyProcessedCropSum": 59.356560827441385,
+      "fullProcessedCentralRange": [
+        2.3558776603953925e-06,
+        0.760245662988589
+      ],
+      "separatelyProcessedCropRange": [
+        0.0,
+        0.760245662988589
+      ]
+    }
+  ],
+  "limitations": [
+    "One centered synthetic mono profile and one crop extent. Boundary treatment versus global normalization mechanisms are not isolated.",
+    "No padding-convergence study, off-center structures, noise, RGB, masks or automatic-midtones context audit.",
+    "A small standalone crop cannot be assumed equivalent to full-frame processing from these results; no astronomical quality ranking or general error bound."
+  ],
+  "archive": "Prove-HDRMT-crop-context-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

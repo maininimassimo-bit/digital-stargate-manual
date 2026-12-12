@@ -1,0 +1,106 @@
+{
+  "schema": "BKL046_SKY_SECTOR_MOFFAT_PROTOCOL_V1",
+  "premise": "Test diagnostico con PSF Moffat e contaminanti spaziali. Conserva lo stesso segnale della sorgente nei quattro stimatori.",
+  "reference": {
+    "historicalHuberSha256": "a06c356f565853797d89943b84227ec2e975608cbdb49d774719c2cc3d98adff",
+    "historicalPairedSha256": "c76b4b5ac494821bdbafa58ecb4eeba9862e6565b097b07c2170e6d5a79870af"
+  },
+  "gridSide": 41,
+  "apertureRadius": 5,
+  "skyAnnulus": [
+    8,
+    14
+  ],
+  "backgroundElectrons": 80,
+  "sourceTotalElectrons": 650,
+  "moffatBeta": 2.8,
+  "sourceFwhmPixels": 3,
+  "subpixelCentroid": [
+    0.31,
+    -0.27
+  ],
+  "datasetsPerRegime": 256,
+  "framesPerDataset": 8,
+  "seed": 461903337,
+  "readNoiseElectrons": 4,
+  "commonModeSigmaElectrons": 4,
+  "t7": 2.3646242515927725,
+  "minimumCoverage": 0.9,
+  "absoluteBiasLimitElectrons": 8,
+  "huber": {
+    "iterations": 8,
+    "k": 1.345
+  },
+  "sector": {
+    "count": 8,
+    "minimumPixelsPerSector": 12,
+    "minimumRemainingFraction": 0.6,
+    "positiveResidualThresholdSigma": 3,
+    "minimumMedianImprovementSigma": 0.1
+  },
+  "regimes": [
+    {
+      "id": "flat",
+      "sky": "full",
+      "dx": 0,
+      "dy": 0,
+      "curvature": 0,
+      "contamination": "none"
+    },
+    {
+      "id": "slope_half",
+      "sky": "half",
+      "dx": 1.1,
+      "dy": -0.35,
+      "curvature": 0,
+      "contamination": "none"
+    },
+    {
+      "id": "curvature_half",
+      "sky": "half",
+      "dx": 1.1,
+      "dy": -0.35,
+      "curvature": 0.04,
+      "contamination": "none"
+    },
+    {
+      "id": "point_in_annulus",
+      "sky": "full",
+      "dx": 0,
+      "dy": 0,
+      "curvature": 0,
+      "contamination": "point"
+    },
+    {
+      "id": "arc_with_slope",
+      "sky": "full",
+      "dx": 1.1,
+      "dy": -0.35,
+      "curvature": 0,
+      "contamination": "one_arc"
+    },
+    {
+      "id": "double_arc",
+      "sky": "full",
+      "dx": 1.1,
+      "dy": -0.35,
+      "curvature": 0,
+      "contamination": "two_arcs"
+    }
+  ],
+  "contamination": {
+    "pointPeak": 160,
+    "pointSigmaPixels": 1.25,
+    "pointXY": [
+      10,
+      4
+    ],
+    "arcElectrons": 42,
+    "arcRadialSpan": [
+      8,
+      14
+    ],
+    "arcSector": 0,
+    "oppositeSector": 4
+  }
+}

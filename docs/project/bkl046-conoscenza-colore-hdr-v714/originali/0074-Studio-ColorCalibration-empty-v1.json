@@ -1,0 +1,71 @@
+{
+  "date": "2026-10-13",
+  "status": "EMPTY_BACKGROUND_SUCCESS_RESTRICTION",
+  "verification": {
+    "file": "Verifica-ColorCalibration-empty-v1.json",
+    "sha256": "236a6d02481bc4b41431a23eed664bc135d9ff53431585e36e121895dcf832ef"
+  },
+  "findings": [
+    "Four RGB Float64 controls: valid range references, all-zero white reference, all-one background reference outside selection, uniform white reference with structure detection3 layers/noise1.",
+    "Empty white and no detected white structures returnfalse, log no significant white reference pixels for channel0 and leave target pixels exactly unchanged. Harness completion and exit0 are not process success.",
+    "Empty selected background returns true with background mask containing zero selected pixels. Native log reports zero background in all three channels; output agrees with calibration using background0 within4e-8.",
+    "The empty-background call modifies target by up to0.349091 relative to input. Reference validity is not implied by execution success or finite/reopenable output.",
+    "Original references unchanged; all outputs saved and reopened exactly; four emitted masks archived. No random fields generated."
+  ],
+  "metrics": [
+    {
+      "id": "control",
+      "executed": true,
+      "selectedMaskPixels": {
+        "background": 4096,
+        "white": 4096
+      },
+      "maxChangeFromInput": 0.3000000172108412,
+      "maxOracleError": 1.7210841418702216e-08,
+      "backgroundAssumption": [
+        0.02,
+        0.04,
+        0.06
+      ]
+    },
+    {
+      "id": "white_empty",
+      "executed": false,
+      "selectedMaskPixels": {},
+      "maxChangeFromInput": 0.0,
+      "maxOracleError": 0.0,
+      "backgroundAssumption": null
+    },
+    {
+      "id": "background_empty",
+      "executed": true,
+      "selectedMaskPixels": {
+        "background": 0,
+        "white": 4096
+      },
+      "maxChangeFromInput": 0.349090924854121,
+      "maxOracleError": 1.5763212068975463e-08,
+      "backgroundAssumption": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "structure_empty",
+      "executed": false,
+      "selectedMaskPixels": {},
+      "maxChangeFromInput": 0.0,
+      "maxOracleError": 0.0,
+      "backgroundAssumption": null
+    }
+  ],
+  "limitations": [
+    "Only one all-rejected background case and selected Float64 range/structure fixtures; no general fallback behavior or all error branches established.",
+    "Structure detection tested on a constant image only, not detection accuracy on stars or noise.",
+    "Adapter must verify usable reference samples and astrophysical suitability independently; no runtime activation or physical calibration admission."
+  ],
+  "archive": "Prove-ColorCalibration-empty-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

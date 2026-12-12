@@ -1,0 +1,5 @@
+# Candidata di revisione F06 M51
+
+L'ingresso Python F06 incorpora i byte canonici del materiale M51 CAL-SERIES-04. Il modulo di proiezione, l'indice dei 125 sorgenti Python, il manifest di bootstrap e i 24 componenti del launcher sono legati al nuovo soggetto di revisione. Node e Python ne calcolano la stessa impronta. Node rifiuta il soggetto storico, il bootstrap storico e variazioni di trust o ledger.
+
+Questa candidata è per revisione offline. Il trust è un segnaposto costruito affinché il verificatore dell'autorità lo respinga anche a impronta corretta. Per la versione di produzione serve un trust attestato, un nuovo congelamento con il suo hash, ARB e RQ sull'impronta risultante e la qualifica del canale operativo. La prenotazione R4 è un prerequisito distinto. L'assemblaggio e il collaudo non hanno avviato PixInsight né richiesto un'ammissione.

@@ -1,0 +1,15 @@
+{
+  "schema": "BKL046_M83_S12_OVERSCAN_ESTIMATOR_SENSITIVITY_V1",
+  "runnerSha256": "1ce2d05b03a5cd8e8f7e8e4cf0d89d9e92caad5e04e6d3e7be4397122b8934b3",
+  "resultSha256": "7d38e4db3e9fe77060a513356327da779cd11297a02f5f09125603622cedd454",
+  "selection": "The same three exact exposures, four S12 sources, DQ and raw saturation masks, validated geometry, aperture and background as v312.",
+  "estimators": {
+    "row_full": "Original median of full amplifier BIASSEC each row",
+    "row_near": "Median of the half of BIASSEC columns nearer to the data per row",
+    "row_far": "Median of the half farther from data per row",
+    "median_filtered_65": "Median of full row medians in a centered 65-row window with edge replication",
+    "amplifier_global": "Median across all BIASSEC samples for an amplifier and exposure"
+  },
+  "endpoints": "Require bit-exact replay of baseline v312. For each alternative compare fixed-cohort overscan-only and overscan-plus-master differences and report median and maximal change in raw-branch flux relative to baseline. Keep any incomplete variants explicit.",
+  "limits": "Alternative estimators are diagnostic and omit the master bias, crosstalk, nonlinearity and starflat. No modifications to InstCal or installed software. This test cannot substitute for a calibrated master bias."
+}

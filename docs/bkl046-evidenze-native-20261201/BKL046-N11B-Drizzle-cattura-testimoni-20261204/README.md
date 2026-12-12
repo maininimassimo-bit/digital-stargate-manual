@@ -1,0 +1,7 @@
+# Cattura congiunta dei testimoni Drizzle N11B
+
+Il corpo PJSR acquisisce campioni e pesi dalle due finestre attese per ogni integrazione. Le due integrazioni geometriche precedono i sei controlli DQ. La ricevuta unica compare solo dopo il completamento delle otto acquisizioni. Il montaggio lega i due archivi originali, le impronte delle copie con i percorsi effettivi e l’identificativo della richiesta di replica. Il valutatore rilegge una sola ricevuta per ricavare le due componenti e lega la componente DQ all’impronta della geometria corrispondente.
+
+Due verifiche su finestre simulate in Node hanno prodotto rapporti byte per byte identici. Le finestre non chiuse, l’ultima integrazione fallita, un XDRZ alterato, la sostituzione del contesto, la perdita di una variante e il riordino DQ sono tra gli undici casi respinti. La replica usa due identificativi di prova e rifiuta una ricevuta dichiarata nativa.
+
+Il prossimo passaggio è collegare l’acquisizione a una vera prenotazione R4, attestare PID, sessione e filetime del processo PixInsight e rileggere il risultato in custodia. Il collaudo di custodia Orion è il riferimento per questo passaggio. Per eseguire il collaudo offline usare collauda.py con eseguibile Node, runtime NumPy, directory temporanea e nuovo file di rapporto. Nessuna autorizzazione o esecuzione nativa deriva dal pacchetto.

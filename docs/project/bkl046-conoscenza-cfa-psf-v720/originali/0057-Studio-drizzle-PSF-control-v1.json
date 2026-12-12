@@ -1,0 +1,562 @@
+{
+  "date": "2026-10-13",
+  "status": "NOISELESS_MONO_PSF_DRIZZLE_DEVELOPMENT",
+  "verification": {
+    "file": "Verifica-drizzle-PSF-control-v1.json",
+    "sha256": "c5ad509388845dc78288d30ccb504c040e64f5f75872526d6ce232c4e5733e1f"
+  },
+  "design": {
+    "status": "DETERMINISTIC_DEVELOPMENT",
+    "size": 32,
+    "center": [
+      16.35,
+      16.65
+    ],
+    "sigmas": [
+      0.7,
+      1.8
+    ],
+    "totalFluxElectrons": 1000,
+    "backgroundElectronsPerUnitArea": 20,
+    "normalizationElectrons": 10000,
+    "modes": [
+      "repeated07",
+      "dithered07",
+      "repeated18",
+      "dithered18"
+    ],
+    "fixedAperture": [
+      8,
+      24,
+      8,
+      24
+    ],
+    "model": "Separable Gaussian integrated over physical source pixel area; exact known translations, no noise or CFA.",
+    "generatorSha256": "4e8800baec716a51324aa4d78d0c047ac2f588625636c737f98f22d17b9f34cb"
+  },
+  "findings": [
+    "Two Gaussian widths at one reference center, repeated or four known half-pixel shifts:16 encoded source inputs and24 drizzle cases. Deterministic inputs, not independent stochastic trials.",
+    "Independent Gaussian quadrature verifies source pixel integrals and output-grid truth; rectangle-overlap oracle verifies native output intensities, weights and coverage within recorded numerical tolerances.",
+    "48 native image/weight products saved, finite and reopened exactly.",
+    "At scale3/drop0.25, repeated exposures cover1/9 of aperture and yield approximately1/9 of full-aperture truth flux. Covered-only metrics must not conceal missing signal.",
+    "Fully covered cases have near-unit flux ratios in these noiseless fixtures; this is not a guarantee of profile fidelity, astrometric accuracy or resolution recovery.",
+    "Both continuous physical aperture and covered subset truth are retained; centroid residuals refer to the same covered truth grid, avoiding comparison to a differently sampled centroid."
+  ],
+  "metrics": [
+    {
+      "id": "repeated07_s2_d1",
+      "sigma": 0.7,
+      "nativeOracleMaxAbsError": 2.2034113734969996e-09,
+      "weightMaxAbsError": 0.0,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 1000.0008285231888,
+      "truthFullApertureFluxElectrons": 1000.0,
+      "truthCoveredApertureFluxElectrons": 1000.0,
+      "fluxRatioToFullApertureTruth": 1.0000008285231887,
+      "fluxRatioToCoveredApertureTruth": 1.0000008285231887,
+      "centroid": [
+        16.350015917670763,
+        16.649983243096532
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        1.591767076192241e-05,
+        -1.6756903466585982e-05
+      ],
+      "physicalFluxPerOutputPixelRMSE": 2.0027394160660013
+    },
+    {
+      "id": "repeated07_s2_d05",
+      "sigma": 0.7,
+      "nativeOracleMaxAbsError": 1.2029311487887773e-10,
+      "weightMaxAbsError": 0.0,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 1000.0001835823059,
+      "truthFullApertureFluxElectrons": 1000.0,
+      "truthCoveredApertureFluxElectrons": 1000.0,
+      "fluxRatioToFullApertureTruth": 1.0000001835823058,
+      "fluxRatioToCoveredApertureTruth": 1.0000001835823058,
+      "centroid": [
+        16.35001613293292,
+        16.649983623880175
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        1.6132932920243093e-05,
+        -1.637611982374665e-05
+      ],
+      "physicalFluxPerOutputPixelRMSE": 2.0027394160658005
+    },
+    {
+      "id": "repeated07_s2_d025",
+      "sigma": 0.7,
+      "nativeOracleMaxAbsError": 3.007327871971943e-11,
+      "weightMaxAbsError": 0.0,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 1000.0001835823059,
+      "truthFullApertureFluxElectrons": 1000.0,
+      "truthCoveredApertureFluxElectrons": 1000.0,
+      "fluxRatioToFullApertureTruth": 1.0000001835823058,
+      "fluxRatioToCoveredApertureTruth": 1.0000001835823058,
+      "centroid": [
+        16.35001613293292,
+        16.649983623880175
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        1.6132932920243093e-05,
+        -1.637611982374665e-05
+      ],
+      "physicalFluxPerOutputPixelRMSE": 2.0027394160658005
+    },
+    {
+      "id": "repeated07_s3_d1",
+      "sigma": 0.7,
+      "nativeOracleMaxAbsError": 4.811724595155109e-10,
+      "weightMaxAbsError": 5.960463955734241e-08,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 1000.0002084175745,
+      "truthFullApertureFluxElectrons": 999.9999999999993,
+      "truthCoveredApertureFluxElectrons": 999.9999999999993,
+      "fluxRatioToFullApertureTruth": 1.0000002084175752,
+      "fluxRatioToCoveredApertureTruth": 1.0000002084175752,
+      "centroid": [
+        16.3500161322599,
+        16.6499836245532
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        1.613225989416378e-05,
+        -1.637544680122005e-05
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.983848927503396
+    },
+    {
+      "id": "repeated07_s3_d05",
+      "sigma": 0.7,
+      "nativeOracleMaxAbsError": 1.2029311487887773e-10,
+      "weightMaxAbsError": 2.120525977034049e-14,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 1000.0001649558544,
+      "truthFullApertureFluxElectrons": 999.9999999999993,
+      "truthCoveredApertureFluxElectrons": 999.9999999999993,
+      "fluxRatioToFullApertureTruth": 1.0000001649558552,
+      "fluxRatioToCoveredApertureTruth": 1.0000001649558552,
+      "centroid": [
+        16.350016146437394,
+        16.649983610375696
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        1.614643738889754e-05,
+        -1.638962430661195e-05
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.9838489272734597
+    },
+    {
+      "id": "repeated07_s3_d025",
+      "sigma": 0.7,
+      "nativeOracleMaxAbsError": 3.007327871971943e-11,
+      "weightMaxAbsError": 0.0,
+      "apertureCoverageFraction": 0.1111111111111111,
+      "coveredApertureFluxElectrons": 111.11113150914512,
+      "truthFullApertureFluxElectrons": 999.9999999999993,
+      "truthCoveredApertureFluxElectrons": 111.12472439957813,
+      "fluxRatioToFullApertureTruth": 0.1111111315091452,
+      "fluxRatioToCoveredApertureTruth": 0.9998776789728259,
+      "centroid": [
+        16.350016132932915,
+        16.64998362388017
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        -0.00024874028131449677,
+        0.00024849709439678236
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.2975166437585854
+    },
+    {
+      "id": "dithered07_s2_d1",
+      "sigma": 0.7,
+      "nativeOracleMaxAbsError": 1.7378911643106676e-09,
+      "weightMaxAbsError": 0.0,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 1000.0007336447015,
+      "truthFullApertureFluxElectrons": 1000.0,
+      "truthCoveredApertureFluxElectrons": 1000.0,
+      "fluxRatioToFullApertureTruth": 1.0000007336447014,
+      "fluxRatioToCoveredApertureTruth": 1.0000007336447014,
+      "centroid": [
+        16.34999971109976,
+        16.649999456070297
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.8890024239558443e-07,
+        -5.439297012799216e-07
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.9347740409893756
+    },
+    {
+      "id": "dithered07_s2_d05",
+      "sigma": 0.7,
+      "nativeOracleMaxAbsError": 3.7277852679706847e-10,
+      "weightMaxAbsError": 0.0,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 1000.0001684483141,
+      "truthFullApertureFluxElectrons": 1000.0,
+      "truthCoveredApertureFluxElectrons": 1000.0,
+      "fluxRatioToFullApertureTruth": 1.000000168448314,
+      "fluxRatioToCoveredApertureTruth": 1.000000168448314,
+      "centroid": [
+        16.34999991866808,
+        16.649999815152988
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        -8.133192253012567e-08,
+        -1.8484701058696373e-07
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.9347740627418879
+    },
+    {
+      "id": "dithered07_s2_d025",
+      "sigma": 0.7,
+      "nativeOracleMaxAbsError": 9.319463169926712e-11,
+      "weightMaxAbsError": 0.0,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 1000.0001684483141,
+      "truthFullApertureFluxElectrons": 1000.0,
+      "truthCoveredApertureFluxElectrons": 1000.0,
+      "fluxRatioToFullApertureTruth": 1.000000168448314,
+      "fluxRatioToCoveredApertureTruth": 1.000000168448314,
+      "centroid": [
+        16.34999991866808,
+        16.649999815152988
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        -8.133192253012567e-08,
+        -1.8484701058696373e-07
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.9347740627418879
+    },
+    {
+      "id": "dithered07_s3_d1",
+      "sigma": 0.7,
+      "nativeOracleMaxAbsError": 4.665778340073867e-09,
+      "weightMaxAbsError": 5.96046526579741e-08,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 1000.0002919779056,
+      "truthFullApertureFluxElectrons": 999.9999999999993,
+      "truthCoveredApertureFluxElectrons": 999.9999999999993,
+      "fluxRatioToFullApertureTruth": 1.0000002919779063,
+      "fluxRatioToCoveredApertureTruth": 1.0000002919779063,
+      "centroid": [
+        16.349999914431866,
+        16.649999778913365
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        -8.556813924087692e-08,
+        -2.2108663699782483e-07
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.5653626061743927
+    },
+    {
+      "id": "dithered07_s3_d05",
+      "sigma": 0.7,
+      "nativeOracleMaxAbsError": 3.566738319624174e-10,
+      "weightMaxAbsError": 2.120525977034049e-14,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 1000.0001535730229,
+      "truthFullApertureFluxElectrons": 999.9999999999993,
+      "truthCoveredApertureFluxElectrons": 999.9999999999993,
+      "fluxRatioToFullApertureTruth": 1.0000001535730236,
+      "fluxRatioToCoveredApertureTruth": 1.0000001535730236,
+      "centroid": [
+        16.349999912814976,
+        16.64999983175295
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        -8.718502897409053e-08,
+        -1.6824705184603772e-07
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.3972390924057408
+    },
+    {
+      "id": "dithered07_s3_d025",
+      "sigma": 0.7,
+      "nativeOracleMaxAbsError": 3.4313342531927526e-11,
+      "weightMaxAbsError": 0.0,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 1000.0001732342773,
+      "truthFullApertureFluxElectrons": 999.9999999999993,
+      "truthCoveredApertureFluxElectrons": 999.9999999999993,
+      "fluxRatioToFullApertureTruth": 1.000000173234278,
+      "fluxRatioToCoveredApertureTruth": 1.000000173234278,
+      "centroid": [
+        16.349994509437554,
+        16.650005247375535
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        -5.490562450916059e-06,
+        5.247375533201648e-06
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.5804007084362725
+    },
+    {
+      "id": "repeated18_s2_d1",
+      "sigma": 1.8,
+      "nativeOracleMaxAbsError": 6.44560367753233e-10,
+      "weightMaxAbsError": 0.0,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 999.9652147479355,
+      "truthFullApertureFluxElectrons": 999.9645915754714,
+      "truthCoveredApertureFluxElectrons": 999.9645915754714,
+      "fluxRatioToFullApertureTruth": 1.0000006231945304,
+      "fluxRatioToCoveredApertureTruth": 1.0000006231945304,
+      "centroid": [
+        16.349927438583972,
+        16.64983062462021
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        -1.47412726292373e-06,
+        -3.26328533262199e-06
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.33551488461551626
+    },
+    {
+      "id": "repeated18_s2_d05",
+      "sigma": 1.8,
+      "nativeOracleMaxAbsError": 4.4724770111373435e-11,
+      "weightMaxAbsError": 0.0,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 999.9646233581007,
+      "truthFullApertureFluxElectrons": 999.9645915754714,
+      "truthCoveredApertureFluxElectrons": 999.9645915754714,
+      "fluxRatioToFullApertureTruth": 1.0000000317837545,
+      "fluxRatioToCoveredApertureTruth": 1.0000000317837545,
+      "centroid": [
+        16.349927633892882,
+        16.649831025235756
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        -1.2788183525458408e-06,
+        -2.862669788328276e-06
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.3355148846148909
+    },
+    {
+      "id": "repeated18_s2_d025",
+      "sigma": 1.8,
+      "nativeOracleMaxAbsError": 1.1181192527843359e-11,
+      "weightMaxAbsError": 0.0,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 999.9646233581007,
+      "truthFullApertureFluxElectrons": 999.9645915754714,
+      "truthCoveredApertureFluxElectrons": 999.9645915754714,
+      "fluxRatioToFullApertureTruth": 1.0000000317837545,
+      "fluxRatioToCoveredApertureTruth": 1.0000000317837545,
+      "centroid": [
+        16.349927633892882,
+        16.649831025235756
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        -1.2788183525458408e-06,
+        -2.862669788328276e-06
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.3355148846148909
+    },
+    {
+      "id": "repeated18_s3_d1",
+      "sigma": 1.8,
+      "nativeOracleMaxAbsError": 6.445603686205947e-10,
+      "weightMaxAbsError": 5.960463955734241e-08,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 999.9646823418637,
+      "truthFullApertureFluxElectrons": 999.9645915754713,
+      "truthCoveredApertureFluxElectrons": 999.9645915754713,
+      "fluxRatioToFullApertureTruth": 1.0000000907696065,
+      "fluxRatioToCoveredApertureTruth": 1.0000000907696065,
+      "centroid": [
+        16.349927601868867,
+        16.649831024159138
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        -1.5557349328787495e-06,
+        -3.436937284106989e-06
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.16258551225924636
+    },
+    {
+      "id": "repeated18_s3_d05",
+      "sigma": 1.8,
+      "nativeOracleMaxAbsError": 1.1087096345174796e-10,
+      "weightMaxAbsError": 2.120525977034049e-14,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 999.9645395390689,
+      "truthFullApertureFluxElectrons": 999.9645915754713,
+      "truthCoveredApertureFluxElectrons": 999.9645915754713,
+      "fluxRatioToFullApertureTruth": 0.9999999479617551,
+      "fluxRatioToCoveredApertureTruth": 0.9999999479617551,
+      "centroid": [
+        16.34992768185163,
+        16.649831079705894
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        -1.4757521711317168e-06,
+        -3.381390527579242e-06
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.16258551271594274
+    },
+    {
+      "id": "repeated18_s3_d025",
+      "sigma": 1.8,
+      "nativeOracleMaxAbsError": 1.1181192527843359e-11,
+      "weightMaxAbsError": 0.0,
+      "apertureCoverageFraction": 0.1111111111111111,
+      "coveredApertureFluxElectrons": 111.1071803731223,
+      "truthFullApertureFluxElectrons": 999.9645915754713,
+      "truthCoveredApertureFluxElectrons": 111.10790834664661,
+      "fluxRatioToFullApertureTruth": 0.11111111464263942,
+      "fluxRatioToCoveredApertureTruth": 0.999993448049422,
+      "centroid": [
+        16.34992763389288,
+        16.649831025235752
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        -1.3451766328387293e-05,
+        -2.9932479051808514e-05
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.01733327273291974
+    },
+    {
+      "id": "dithered18_s2_d1",
+      "sigma": 1.8,
+      "nativeOracleMaxAbsError": 6.344099282365456e-10,
+      "weightMaxAbsError": 0.0,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 999.9512396706268,
+      "truthFullApertureFluxElectrons": 999.9645915754714,
+      "truthCoveredApertureFluxElectrons": 999.9645915754714,
+      "fluxRatioToFullApertureTruth": 0.9999866476223687,
+      "fluxRatioToCoveredApertureTruth": 0.9999866476223687,
+      "centroid": [
+        16.34990133534168,
+        16.649773016036978
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.7577369554165898e-05,
+        -6.087186856618132e-05
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.06476055640025698
+    },
+    {
+      "id": "dithered18_s2_d05",
+      "sigma": 1.8,
+      "nativeOracleMaxAbsError": 1.4914228532725282e-10,
+      "weightMaxAbsError": 0.0,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 999.9508572462946,
+      "truthFullApertureFluxElectrons": 999.9645915754714,
+      "truthCoveredApertureFluxElectrons": 999.9645915754714,
+      "fluxRatioToFullApertureTruth": 0.999986265184495,
+      "fluxRatioToCoveredApertureTruth": 0.999986265184495,
+      "centroid": [
+        16.349901482401936,
+        16.649773236160573
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.7430309298637212e-05,
+        -6.0651744970385835e-05
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.06476054337880538
+    },
+    {
+      "id": "dithered18_s2_d025",
+      "sigma": 1.8,
+      "nativeOracleMaxAbsError": 3.7285571331813205e-11,
+      "weightMaxAbsError": 0.0,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 999.9508572462946,
+      "truthFullApertureFluxElectrons": 999.9645915754714,
+      "truthCoveredApertureFluxElectrons": 999.9645915754714,
+      "fluxRatioToFullApertureTruth": 0.999986265184495,
+      "fluxRatioToCoveredApertureTruth": 0.999986265184495,
+      "centroid": [
+        16.349901482401936,
+        16.649773236160573
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.7430309298637212e-05,
+        -6.0651744970385835e-05
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.06476054337880538
+    },
+    {
+      "id": "dithered18_s3_d1",
+      "sigma": 1.8,
+      "nativeOracleMaxAbsError": 1.7585647330703447e-09,
+      "weightMaxAbsError": 5.96046526579741e-08,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 999.9510464858678,
+      "truthFullApertureFluxElectrons": 999.9645915754713,
+      "truthCoveredApertureFluxElectrons": 999.9645915754713,
+      "fluxRatioToFullApertureTruth": 0.9999864544307692,
+      "fluxRatioToCoveredApertureTruth": 0.9999864544307692,
+      "centroid": [
+        16.34990118115316,
+        16.64977275339689
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.7976450638789174e-05,
+        -6.170769953328659e-05
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.05429003697431334
+    },
+    {
+      "id": "dithered18_s3_d05",
+      "sigma": 1.8,
+      "nativeOracleMaxAbsError": 1.2550467371093277e-10,
+      "weightMaxAbsError": 2.120525977034049e-14,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 999.950760104176,
+      "truthFullApertureFluxElectrons": 999.9645915754713,
+      "truthCoveredApertureFluxElectrons": 999.9645915754713,
+      "fluxRatioToFullApertureTruth": 0.9999861680389367,
+      "fluxRatioToCoveredApertureTruth": 0.9999861680389367,
+      "centroid": [
+        16.349901986573148,
+        16.649774525531903
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.7171030652084482e-05,
+        -5.9935564518553974e-05
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.03222828672904908
+    },
+    {
+      "id": "dithered18_s3_d025",
+      "sigma": 1.8,
+      "nativeOracleMaxAbsError": 1.4324731234093696e-11,
+      "weightMaxAbsError": 0.0,
+      "apertureCoverageFraction": 1.0,
+      "coveredApertureFluxElectrons": 999.9462517268128,
+      "truthFullApertureFluxElectrons": 999.9645915754713,
+      "truthCoveredApertureFluxElectrons": 999.9645915754713,
+      "fluxRatioToFullApertureTruth": 0.9999816595019333,
+      "fluxRatioToCoveredApertureTruth": 0.9999816595019333,
+      "centroid": [
+        16.349893450519303,
+        16.649755718476246
+      ],
+      "centroidErrorAgainstSameCoveredTruth": [
+        -3.570708449629478e-05,
+        -7.874262017537603e-05
+      ],
+      "physicalFluxPerOutputPixelRMSE": 0.08287566907294673
+    }
+  ],
+  "measurementDefinition": "Known background subtracted after explicit drop-area rescaling; output pixel area1/scale^2. Aperture[8,24)^2 in reference coordinates. Missing pixels excluded but full and covered truth reported separately.",
+  "limitations": [
+    "No noise, CFA, realistic PSF, estimated transform, rejection, calibration or held-out verification.",
+    "Rescaling is scoped to exact square-kernel unit-normalization controls. No universal photometric recipe.",
+    "Two widths and one phase do not establish a best workflow or measured resolution gain.",
+    "Explicit known-transform XDRZ derived from native template; not an estimated StarAlignment solution. Inherited CreationTime is historical.",
+    "Prior affine4e-8 comparison failure remains unresolved and is not invalidated by this experiment passing."
+  ],
+  "archive": "Prove-drizzle-PSF-control-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

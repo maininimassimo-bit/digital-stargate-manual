@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_DECAM_SKYMAPPER_TRANSFER_PLAN_V1",
+  "calibrationSha256": "b2b4012b1805cb4f798e13837ce0b34c6de1f8cd296131b3edd21c42ae675bd0",
+  "targetsSha256": "a91b0c60b1cb9d7e951a30613103be25aaf607c9d4b52a547a5f1ccc15426704",
+  "source": "Per-pair median offsets in g and r from v400. Recompute from the archived calibrator measurements and require exact agreement. Only the v392 held-out stars supply test metrics.",
+  "withinField": "For each target pair use the median of the offsets of all other pairs of the same field. Require two other pairs. Equal weight per pair; no source-level pooling or tuning. Pairs with one or zero donors are reported as insufficient.",
+  "acrossFields": "For each target pair use the median offsets of all pairs of the other field, with at least one pair. This is a stress test of extrapolation, using the same instrument and catalogue. Run both directions even if a field has one pair.",
+  "metrics": "Paired stellar residuals raw and corrected, median and RMS in g, r, and the g minus r residual. Use the difference of the independently fitted band offsets for the paired color. Strict improvement means adjusted RMS less than raw.",
+  "limitations": "Same SkyMapper reference and few exposures. Targets recur across visits and folds share donors. Do not treat folds or repeated stars as independent or infer a causal or generalizable correction."
+}

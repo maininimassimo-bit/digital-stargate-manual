@@ -1,0 +1,24 @@
+{
+  "status": "CONTROLLED_GENERATOR_BAND_SCOPE_AUDIT",
+  "inputs": [
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Studio-Gaia-campione-SPCC-v1.json",
+      "sha256": "2659d034914bfa1b67a9756a7ce815e6ed9ff91df53a8f9d8cb6dcf8aad9be19"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\spcc-controlled-input-v1\\truth.json",
+      "sha256": "5ab6d2ce633f6004c6cc249849df8f6c26c53f342f31d323b3811621df260e0d"
+    }
+  ],
+  "selectedRenderedStars": 320,
+  "selectedStarsWithNegativeCatalogSamples": 13,
+  "negativeSamplesInDeclaredNonzeroResponseSupport": 0,
+  "generatorResponsesSupportNm": [
+    400,
+    700
+  ],
+  "finding": "Negative Gaia samples in this query lie below400nm; the controlled generator uses zero response there. Positive integrated channel signals do not exercise native handling of negative flux within a passband.",
+  "nativeNegativeInBandSemanticsValidated": false,
+  "scientificAdmission": false,
+  "completeStudy": false
+}

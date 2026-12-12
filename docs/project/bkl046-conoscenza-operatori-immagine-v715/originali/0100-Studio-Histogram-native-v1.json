@@ -1,0 +1,259 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_HISTOGRAM_FORMULA_AND_CLIPPING",
+  "verification": {
+    "file": "Verifica-Histogram-native-v1.json",
+    "sha256": "2d140d061be84ef4bb7e78736b7c836af404ac3a7c5abf0b52f9efbb26cba983"
+  },
+  "findings": [
+    "Six native monoFloat64 cases:identity,MTF0.25/0.75,clipping0.1..0.9,range expansion-0.1..1.2,combined.24 integrity/raw finite pixel/independent formula/monotonicity checks pass.",
+    "Output matches clip and normalize, rational MTF, then range mapping: u=clip((x-c0)/(c1-c0),0,1);t=(m-1)*u/((2*m-1)*u-m);y=(t-r0)/(r1-r0). These cases are nondegenerate and normalized.",
+    "Identity preserves samples; MTF changes sums and distribution without adding resolution. No physical-flux preservation implied.",
+    "Clipping maps405 samples to lower endpoint and412 to upper; distinct sample values decrease4095 to3281. Combined range expansion moves these plateaus to0.0769231 and0.846154 while retaining identical lost distinctions.",
+    "Thus checking only exact0/1 samples after range expansion can miss earlier clipping. Preserve process history and compare pre/post signal, not just endpoint count."
+  ],
+  "metrics": [
+    {
+      "case": "identity",
+      "parameters": [
+        0,
+        0.5,
+        1,
+        0,
+        1
+      ],
+      "maxAbsFormulaError": 0.0,
+      "outputMin": 0.0,
+      "outputMax": 1.0,
+      "inputSum": 2051.2970085470088,
+      "outputSum": 2051.2970085470088,
+      "samplesAtOutputMin": 1,
+      "samplesAtOutputMax": 2,
+      "inputUniqueValues": 4095,
+      "outputUniqueValues": 4095,
+      "firstEightInput": [
+        0.0,
+        0.1,
+        0.25,
+        0.5,
+        0.75,
+        0.9,
+        1.0,
+        0.05
+      ],
+      "firstEightOutput": [
+        0.0,
+        0.1,
+        0.25,
+        0.5,
+        0.75,
+        0.9,
+        1.0,
+        0.05
+      ]
+    },
+    {
+      "case": "raise",
+      "parameters": [
+        0,
+        0.25,
+        1,
+        0,
+        1
+      ],
+      "maxAbsFormulaError": 0.0,
+      "outputMin": 0.0,
+      "outputMax": 1.0,
+      "inputSum": 2051.2970085470088,
+      "outputSum": 2772.6909386397983,
+      "samplesAtOutputMin": 1,
+      "samplesAtOutputMax": 2,
+      "inputUniqueValues": 4095,
+      "outputUniqueValues": 4095,
+      "firstEightInput": [
+        0.0,
+        0.1,
+        0.25,
+        0.5,
+        0.75,
+        0.9,
+        1.0,
+        0.05
+      ],
+      "firstEightOutput": [
+        0.0,
+        0.25000000000000006,
+        0.5,
+        0.75,
+        0.9,
+        0.9642857142857144,
+        1.0,
+        0.13636363636363638
+      ]
+    },
+    {
+      "case": "lower",
+      "parameters": [
+        0,
+        0.75,
+        1,
+        0,
+        1
+      ],
+      "maxAbsFormulaError": 0.0,
+      "outputMin": 0.0,
+      "outputMax": 1.0,
+      "inputSum": 2051.2970085470088,
+      "outputSum": 1329.6790422783283,
+      "samplesAtOutputMin": 1,
+      "samplesAtOutputMax": 2,
+      "inputUniqueValues": 4095,
+      "outputUniqueValues": 4095,
+      "firstEightInput": [
+        0.0,
+        0.1,
+        0.25,
+        0.5,
+        0.75,
+        0.9,
+        1.0,
+        0.05
+      ],
+      "firstEightOutput": [
+        0.0,
+        0.03571428571428572,
+        0.1,
+        0.25,
+        0.5,
+        0.75,
+        1.0,
+        0.017241379310344827
+      ]
+    },
+    {
+      "case": "clip",
+      "parameters": [
+        0.1,
+        0.5,
+        0.9,
+        0,
+        1
+      ],
+      "maxAbsFormulaError": 0.0,
+      "outputMin": 0.0,
+      "outputMax": 1.0,
+      "inputSum": 2051.2970085470088,
+      "outputSum": 2051.5,
+      "samplesAtOutputMin": 405,
+      "samplesAtOutputMax": 412,
+      "inputUniqueValues": 4095,
+      "outputUniqueValues": 3281,
+      "firstEightInput": [
+        0.0,
+        0.1,
+        0.25,
+        0.5,
+        0.75,
+        0.9,
+        1.0,
+        0.05
+      ],
+      "firstEightOutput": [
+        0.0,
+        0.0,
+        0.18749999999999997,
+        0.5,
+        0.8125,
+        1.0,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "case": "expand",
+      "parameters": [
+        0,
+        0.5,
+        1,
+        -0.1,
+        1.2
+      ],
+      "maxAbsFormulaError": 0.0,
+      "outputMin": 0.07692307692307693,
+      "outputMax": 0.8461538461538461,
+      "inputSum": 2051.2970085470088,
+      "outputSum": 1892.9976988823141,
+      "samplesAtOutputMin": 1,
+      "samplesAtOutputMax": 2,
+      "inputUniqueValues": 4095,
+      "outputUniqueValues": 4095,
+      "firstEightInput": [
+        0.0,
+        0.1,
+        0.25,
+        0.5,
+        0.75,
+        0.9,
+        1.0,
+        0.05
+      ],
+      "firstEightOutput": [
+        0.07692307692307693,
+        0.15384615384615385,
+        0.2692307692307692,
+        0.4615384615384615,
+        0.6538461538461539,
+        0.7692307692307692,
+        0.8461538461538461,
+        0.11538461538461539
+      ]
+    },
+    {
+      "case": "combined",
+      "parameters": [
+        0.1,
+        0.25,
+        0.9,
+        -0.1,
+        1.2
+      ],
+      "maxAbsFormulaError": 0.0,
+      "outputMin": 0.07692307692307693,
+      "outputMax": 0.8461538461538461,
+      "inputSum": 2051.2970085470088,
+      "outputSum": 2337.2286946129343,
+      "samplesAtOutputMin": 405,
+      "samplesAtOutputMax": 412,
+      "inputUniqueValues": 4095,
+      "outputUniqueValues": 3281,
+      "firstEightInput": [
+        0.0,
+        0.1,
+        0.25,
+        0.5,
+        0.75,
+        0.9,
+        1.0,
+        0.05
+      ],
+      "firstEightOutput": [
+        0.07692307692307693,
+        0.07692307692307693,
+        0.39160839160839156,
+        0.6538461538461539,
+        0.7912087912087913,
+        0.8461538461538461,
+        0.8461538461538461,
+        0.07692307692307693
+      ]
+    }
+  ],
+  "limitations": [
+    "Normalized monoFloat64 ramp and six configurations only. Equal clipping endpoints, extreme midtones, signed/upper-range input, RGB/alpha order, integer types and masks remain untested.",
+    "No noise, PSF/photometry or astronomical visual acceptance. Distinct-value count is a diagnostic on this fixture, not a universal clipping classifier.",
+    "STF/display behavior and UI predicted histograms not tested."
+  ],
+  "archive": "Prove-Histogram-native-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

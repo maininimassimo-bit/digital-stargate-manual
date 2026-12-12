@@ -1,0 +1,140 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_POSITION_UNITS_AND_CATALOG_PLACEMENT_WITH_RESOURCES_NOT_IMAGE_ASTROMETRIC_ACCURACY",
+  "nativeBuild": 1706,
+  "receipt": {
+    "status": "COMPLETED_DIAGNOSTICS",
+    "build": 1706,
+    "scope": "Native StarPosition andPosition units/catalog placement precheck;no image solver orobservational accuracy validation",
+    "cases": [
+      {
+        "ra": 173.1,
+        "dec": 20,
+        "alpha": 173.1,
+        "delta": 20,
+        "properMotionRA": 0,
+        "properMotionDec": 0,
+        "parallax": 0,
+        "radialVelocity": 0,
+        "caseID": "star_position_degree_units",
+        "status": "OBSERVED"
+      },
+      {
+        "ra": 350,
+        "dec": -20,
+        "caseID": "star_position_negative_ra",
+        "status": "OBSERVED"
+      },
+      {
+        "julian": 2460676.5,
+        "iso": 2460676.5,
+        "utc": "2025-01-01T00:00:00.000Z",
+        "tt": 2460676.500800741,
+        "caseID": "position_julian_vs_iso_utc",
+        "status": "OBSERVED"
+      },
+      {
+        "input": {
+          "ra": 173.1,
+          "dec": 20
+        },
+        "geometric": {
+          "ra": 173.1,
+          "dec": 20.000000000000004
+        },
+        "astrometric": {
+          "ra": 173.09999924359667,
+          "dec": 20.00000021798717
+        },
+        "geometricSeparationMas": 1.1539103231032405e-08,
+        "astrometricSeparationMas": 2.6764639102392893,
+        "caseID": "catalog_placement_173.1_20",
+        "status": "OBSERVED"
+      },
+      {
+        "input": {
+          "ra": 359.9,
+          "dec": -30
+        },
+        "geometric": {
+          "ra": 359.9,
+          "dec": -29.999999999999993
+        },
+        "astrometric": {
+          "ra": 359.9000018435755,
+          "dec": -29.99999956068127
+        },
+        "geometricSeparationMas": 2.290000462610264e-08,
+        "astrometricSeparationMas": 5.96132069857183,
+        "caseID": "catalog_placement_359.9_-30",
+        "status": "OBSERVED"
+      },
+      {
+        "input": {
+          "ra": 0.1,
+          "dec": 89
+        },
+        "geometric": {
+          "ra": 0.1,
+          "dec": 89.00000000000001
+        },
+        "astrometric": {
+          "ra": 0.10004268024496508,
+          "dec": 89.0000001564168
+        },
+        "geometricSeparationMas": 4.580005792634348e-08,
+        "astrometricSeparationMas": 2.740027824990207,
+        "caseID": "catalog_placement_0.1_89",
+        "status": "OBSERVED"
+      }
+    ],
+    "ephemerisResources": {
+      "fundamental": "C:/Program Files/PixInsight/rsc/eph/core-fundamental.xeph",
+      "deltaAT": "C:/Program Files/PixInsight/rsc/eph/core-deltaat.txt",
+      "deltaT": "C:/Program Files/PixInsight/rsc/eph/core-deltat.txt"
+    },
+    "actualAstrometricSolutions": 0,
+    "independentNoiseFields": 0
+  },
+  "resourceSnapshots": [
+    {
+      "role": "fundamental",
+      "originalPath": "C:/Program Files/PixInsight/rsc/eph/core-fundamental.xeph",
+      "file": "resources/fundamental-core-fundamental.xeph",
+      "size": 74751008,
+      "sha256": "bdc819b00b3920fd2494fcfb56916f31eaf2d36e2c8f4db71f8cd07f55ca5217"
+    },
+    {
+      "role": "deltaAT",
+      "originalPath": "C:/Program Files/PixInsight/rsc/eph/core-deltaat.txt",
+      "file": "resources/deltaAT-core-deltaat.txt",
+      "size": 2477,
+      "sha256": "a887a8fd1d1b340a045fe63936a1f4bb7a4c41b3bfa86954d3099704e9d77191"
+    },
+    {
+      "role": "deltaT",
+      "originalPath": "C:/Program Files/PixInsight/rsc/eph/core-deltat.txt",
+      "file": "resources/deltaT-core-deltat.txt",
+      "size": 44116,
+      "sha256": "4905c5b59384ff98f7ad5b0a898484aa6bfb3dc085eeebc7baafed195006e3fb"
+    }
+  ],
+  "findings": [
+    "Native StarPosition acceptsdegrees RA173.1/DEC20,default motions/parallax/radial velocity0;RA-10 normalizes350.",
+    "Native numericJulian2460676.5 andISO2025-01-01 UTC represent sameinstant;TT_JD differs byapproximately69.184seconds. Unixmilliseconds frommetadata decoder aredifferent units,not interchangeable numeric argument.",
+    "Withzero motions/parallax geometric positions agree withinput withinfloating roundoff;nativeastrometric positions differ2.6764639102392893,5.96132069857183,2.740027824990207mas inthree selected directions atoneUTCepoch.",
+    "CatalogICRS mapping invokesPosition.astrometric,not identity;positive fixture groundtruth muststate placement/epoch/model andwhether nativecorrection routine isshared withcatalog loader.",
+    "Second native run capturesactive fundamental/deltaAT/deltaT paths;resourcebytes archived andhashes verifiedbefore/aftercopy. Allsix native observations repeat exactly.",
+    "Selected localcatalog loader/schema source andposition docs nowintegrated;catalog import/fullImageSolver library stillpending."
+  ],
+  "limitations": [
+    "Six cases atoneepoch/three directions andonegeometric correction model;12executions includingprovenance repeat are notindependent scientific trials.",
+    "Native outputs areobservations ofinstalled model,not independent IAU/JPL/ephemeris physicalaccuracy validation.",
+    "No actual localcatalog import,pixelimage solution,solveraccuracy,coordinate uncertainty orproper-motion/parallax parametercampaign tested.",
+    "Position/EphemerisFile docs and4860line catalog source onlyrecorded sections read;StarPosition extracted text fullyread,not renderedlayout.",
+    "Resourcehashes establish reproducibility/integrity,not scientific validity. Native rerun requiresmatching active resourcehashes andbuild.",
+    "No images/noise fields,settingswrites orcatalognetwork requests generated by these NativePosition probes."
+  ],
+  "activatedInPortal": false,
+  "completeStudy": false
+}

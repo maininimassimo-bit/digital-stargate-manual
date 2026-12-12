@@ -1,0 +1,1351 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL_MANAGER_SOURCE_READ_SCOPED_NATIVE_QUEUE_POLICY_WITH_DOUBLES",
+  "activatedInPortal": false,
+  "analysis": {
+    "checks": [
+      {
+        "id": "empty_queue_order_and_no_execution",
+        "pass": true
+      },
+      {
+        "id": "calibration_without_masters_queue_order_and_no_execution",
+        "pass": true
+      },
+      {
+        "id": "overscan_only_queue_order_and_no_execution",
+        "pass": true
+      },
+      {
+        "id": "calibration_with_masters_queue_order_and_no_execution",
+        "pass": true
+      },
+      {
+        "id": "normal_full_queue_order_and_no_execution",
+        "pass": true
+      },
+      {
+        "id": "fast_integration_queue_order_and_no_execution",
+        "pass": true
+      },
+      {
+        "id": "combined_rgb_queue_order_and_no_execution",
+        "pass": true
+      },
+      {
+        "id": "reused_references_queue_order_and_no_execution",
+        "pass": true
+      },
+      {
+        "id": "frame_selection_only_queue_order_and_no_execution",
+        "pass": true
+      },
+      {
+        "id": "formula_weights_only_queue_order_and_no_execution",
+        "pass": true
+      },
+      {
+        "id": "psf_weights_no_integration_queue_order_and_no_execution",
+        "pass": true
+      },
+      {
+        "id": "reference_preparation_only_queue_order_and_no_execution",
+        "pass": true
+      },
+      {
+        "id": "inactive_post_queue_order_and_no_execution",
+        "pass": true
+      },
+      {
+        "id": "calibration_masters_present_queue_order_and_no_execution",
+        "pass": true
+      },
+      {
+        "id": "fast_constructor_not_queue",
+        "pass": true
+      },
+      {
+        "id": "run_missing_event_harmless_execution",
+        "pass": true
+      },
+      {
+        "id": "run_disabled_event_harmless_execution",
+        "pass": true
+      },
+      {
+        "id": "run_invalid_event_harmless_execution",
+        "pass": true
+      },
+      {
+        "id": "manager_missing_keeps_old",
+        "pass": true
+      },
+      {
+        "id": "run_disabled_event_no_event_script",
+        "pass": true
+      },
+      {
+        "id": "run_invalid_event_no_event_script",
+        "pass": true
+      },
+      {
+        "id": "save_failure_prevents_queue",
+        "pass": true
+      }
+    ],
+    "checkCount": 22,
+    "outcomes": [
+      {
+        "id": "empty",
+        "status": "OBSERVED",
+        "requiredSpace": {
+          "masterBias": {
+            "label": "Master bias",
+            "size": 0
+          },
+          "masterDark": {
+            "label": "Master darks",
+            "size": 0
+          },
+          "masterFlat": {
+            "label": "Master flats",
+            "size": 0
+          },
+          "calibrationFlat": {
+            "label": "Calibrated flats",
+            "size": 0
+          },
+          "calibrationLight": {
+            "label": "Calibrated lights",
+            "size": 0
+          },
+          "LPS": {
+            "label": "Linear pattern subtraction",
+            "size": 0
+          },
+          "cosmeticCorrection": {
+            "label": "Cosmetic correction",
+            "size": 0
+          },
+          "debayer": {
+            "label": "Debayer",
+            "size": 0
+          },
+          "imageWeighting": {
+            "label": "Image Weighting",
+            "size": 0
+          },
+          "registration": {
+            "label": "Registration",
+            "size": 0
+          },
+          "localNormalization": {
+            "label": "Local normalization",
+            "size": 0
+          },
+          "integration": {
+            "label": "Master lights",
+            "size": 0
+          },
+          "fastIntegration": {
+            "label": "Fast integration",
+            "size": 0
+          },
+          "recombination": {
+            "label": "Channel recombination",
+            "size": 0
+          }
+        },
+        "queuedDomainOperations": [],
+        "queueEntries": 0,
+        "constructed": [],
+        "spaceCalls": [],
+        "executed": [],
+        "logs": []
+      },
+      {
+        "id": "calibration_without_masters",
+        "status": "OBSERVED",
+        "requiredSpace": {
+          "masterBias": {
+            "label": "Master bias",
+            "size": 1
+          },
+          "masterDark": {
+            "label": "Master darks",
+            "size": 1
+          },
+          "masterFlat": {
+            "label": "Master flats",
+            "size": 1
+          },
+          "calibrationFlat": {
+            "label": "Calibrated flats",
+            "size": 0
+          },
+          "calibrationLight": {
+            "label": "Calibrated lights",
+            "size": 0
+          },
+          "LPS": {
+            "label": "Linear pattern subtraction",
+            "size": 0
+          },
+          "cosmeticCorrection": {
+            "label": "Cosmetic correction",
+            "size": 0
+          },
+          "debayer": {
+            "label": "Debayer",
+            "size": 0
+          },
+          "imageWeighting": {
+            "label": "Image Weighting",
+            "size": 0
+          },
+          "registration": {
+            "label": "Registration",
+            "size": 0
+          },
+          "localNormalization": {
+            "label": "Local normalization",
+            "size": 0
+          },
+          "integration": {
+            "label": "Master lights",
+            "size": 0
+          },
+          "fastIntegration": {
+            "label": "Fast integration",
+            "size": 0
+          },
+          "recombination": {
+            "label": "Channel recombination",
+            "size": 0
+          }
+        },
+        "queuedDomainOperations": [
+          "ImageIntegrationOperation:bias",
+          "ImageIntegrationOperation:dark",
+          "ImageIntegrationOperation:flat"
+        ],
+        "queueEntries": 11,
+        "constructed": [
+          "ImageIntegrationOperation:bias",
+          "ImageIntegrationOperation:dark",
+          "ImageIntegrationOperation:flat"
+        ],
+        "spaceCalls": [
+          "ImageIntegrationOperation:bias",
+          "ImageIntegrationOperation:dark",
+          "ImageIntegrationOperation:flat"
+        ],
+        "executed": [],
+        "logs": []
+      },
+      {
+        "id": "overscan_only",
+        "status": "OBSERVED",
+        "requiredSpace": {
+          "masterBias": {
+            "label": "Master bias",
+            "size": 1
+          },
+          "masterDark": {
+            "label": "Master darks",
+            "size": 1
+          },
+          "masterFlat": {
+            "label": "Master flats",
+            "size": 1
+          },
+          "calibrationFlat": {
+            "label": "Calibrated flats",
+            "size": 1
+          },
+          "calibrationLight": {
+            "label": "Calibrated lights",
+            "size": 0
+          },
+          "LPS": {
+            "label": "Linear pattern subtraction",
+            "size": 0
+          },
+          "cosmeticCorrection": {
+            "label": "Cosmetic correction",
+            "size": 0
+          },
+          "debayer": {
+            "label": "Debayer",
+            "size": 0
+          },
+          "imageWeighting": {
+            "label": "Image Weighting",
+            "size": 0
+          },
+          "registration": {
+            "label": "Registration",
+            "size": 0
+          },
+          "localNormalization": {
+            "label": "Local normalization",
+            "size": 0
+          },
+          "integration": {
+            "label": "Master lights",
+            "size": 0
+          },
+          "fastIntegration": {
+            "label": "Fast integration",
+            "size": 0
+          },
+          "recombination": {
+            "label": "Channel recombination",
+            "size": 0
+          }
+        },
+        "queuedDomainOperations": [
+          "ImageIntegrationOperation:bias",
+          "ImageIntegrationOperation:dark",
+          "calibrationOperation:flat",
+          "ImageIntegrationOperation:flat"
+        ],
+        "queueEntries": 12,
+        "constructed": [
+          "ImageIntegrationOperation:bias",
+          "ImageIntegrationOperation:dark",
+          "calibrationOperation:flat",
+          "ImageIntegrationOperation:flat"
+        ],
+        "spaceCalls": [
+          "ImageIntegrationOperation:bias",
+          "ImageIntegrationOperation:dark",
+          "calibrationOperation:flat",
+          "ImageIntegrationOperation:flat"
+        ],
+        "executed": [],
+        "logs": []
+      },
+      {
+        "id": "calibration_with_masters",
+        "status": "OBSERVED",
+        "requiredSpace": {
+          "masterBias": {
+            "label": "Master bias",
+            "size": 1
+          },
+          "masterDark": {
+            "label": "Master darks",
+            "size": 1
+          },
+          "masterFlat": {
+            "label": "Master flats",
+            "size": 1
+          },
+          "calibrationFlat": {
+            "label": "Calibrated flats",
+            "size": 1
+          },
+          "calibrationLight": {
+            "label": "Calibrated lights",
+            "size": 1
+          },
+          "LPS": {
+            "label": "Linear pattern subtraction",
+            "size": 0
+          },
+          "cosmeticCorrection": {
+            "label": "Cosmetic correction",
+            "size": 0
+          },
+          "debayer": {
+            "label": "Debayer",
+            "size": 0
+          },
+          "imageWeighting": {
+            "label": "Image Weighting",
+            "size": 0
+          },
+          "registration": {
+            "label": "Registration",
+            "size": 0
+          },
+          "localNormalization": {
+            "label": "Local normalization",
+            "size": 0
+          },
+          "integration": {
+            "label": "Master lights",
+            "size": 0
+          },
+          "fastIntegration": {
+            "label": "Fast integration",
+            "size": 0
+          },
+          "recombination": {
+            "label": "Channel recombination",
+            "size": 0
+          }
+        },
+        "queuedDomainOperations": [
+          "ImageIntegrationOperation:bias",
+          "ImageIntegrationOperation:dark",
+          "calibrationOperation:flat",
+          "ImageIntegrationOperation:flat",
+          "calibrationOperation:light"
+        ],
+        "queueEntries": 13,
+        "constructed": [
+          "ImageIntegrationOperation:bias",
+          "ImageIntegrationOperation:dark",
+          "calibrationOperation:flat",
+          "ImageIntegrationOperation:flat",
+          "calibrationOperation:light"
+        ],
+        "spaceCalls": [
+          "ImageIntegrationOperation:bias",
+          "ImageIntegrationOperation:dark",
+          "calibrationOperation:flat",
+          "ImageIntegrationOperation:flat",
+          "calibrationOperation:light"
+        ],
+        "executed": [],
+        "logs": []
+      },
+      {
+        "id": "normal_full",
+        "status": "OBSERVED",
+        "requiredSpace": {
+          "masterBias": {
+            "label": "Master bias",
+            "size": 0
+          },
+          "masterDark": {
+            "label": "Master darks",
+            "size": 0
+          },
+          "masterFlat": {
+            "label": "Master flats",
+            "size": 0
+          },
+          "calibrationFlat": {
+            "label": "Calibrated flats",
+            "size": 0
+          },
+          "calibrationLight": {
+            "label": "Calibrated lights",
+            "size": 1
+          },
+          "LPS": {
+            "label": "Linear pattern subtraction",
+            "size": 1
+          },
+          "cosmeticCorrection": {
+            "label": "Cosmetic correction",
+            "size": 1
+          },
+          "debayer": {
+            "label": "Debayer",
+            "size": 1
+          },
+          "imageWeighting": {
+            "label": "Image Weighting",
+            "size": 0
+          },
+          "registration": {
+            "label": "Registration",
+            "size": 1
+          },
+          "localNormalization": {
+            "label": "Local normalization",
+            "size": 2
+          },
+          "integration": {
+            "label": "Master lights",
+            "size": 3
+          },
+          "fastIntegration": {
+            "label": "Fast integration",
+            "size": 0
+          },
+          "recombination": {
+            "label": "Channel recombination",
+            "size": 0
+          }
+        },
+        "queuedDomainOperations": [
+          "calibrationOperation:light",
+          "LPSOperation",
+          "CosmeticCorrectionOperation:light",
+          "DebayerOperation:light",
+          "ReferenceFrameDataPreparationOperation",
+          "MeasurementOperation",
+          "CustomFormulaWeightsGenerationOperation",
+          "FrameSelectionOperation",
+          "BadFramesRejectionOperation",
+          "ReferenceFrameSelectionOperation",
+          "RegistrationOperation:post",
+          "LocalNormalizationReferenceFrameSelectionOperation:post",
+          "LocalNormalizationOperation:post",
+          "ImageIntegrationOperation:post",
+          "DrizzleIntegrationOperation:post",
+          "AutoCropOperation",
+          "PlateSolveOperation:post"
+        ],
+        "queueEntries": 37,
+        "constructed": [
+          "calibrationOperation:light",
+          "LPSOperation",
+          "CosmeticCorrectionOperation:light",
+          "DebayerOperation:light",
+          "ReferenceFrameDataPreparationOperation",
+          "MeasurementOperation",
+          "CustomFormulaWeightsGenerationOperation",
+          "FrameSelectionOperation",
+          "BadFramesRejectionOperation",
+          "ReferenceFrameSelectionOperation",
+          "RegistrationOperation:post",
+          "LocalNormalizationReferenceFrameSelectionOperation:post",
+          "LocalNormalizationOperation:post",
+          "ImageIntegrationOperation:post",
+          "DrizzleIntegrationOperation:post",
+          "AutoCropOperation",
+          "PlateSolveOperation:post"
+        ],
+        "spaceCalls": [
+          "calibrationOperation:light",
+          "LPSOperation",
+          "CosmeticCorrectionOperation:light",
+          "DebayerOperation:light",
+          "RegistrationOperation:post",
+          "LocalNormalizationReferenceFrameSelectionOperation:post",
+          "LocalNormalizationOperation:post",
+          "ImageIntegrationOperation:post",
+          "DrizzleIntegrationOperation:post",
+          "AutoCropOperation"
+        ],
+        "executed": [],
+        "logs": []
+      },
+      {
+        "id": "fast_integration",
+        "status": "OBSERVED",
+        "requiredSpace": {
+          "masterBias": {
+            "label": "Master bias",
+            "size": 0
+          },
+          "masterDark": {
+            "label": "Master darks",
+            "size": 0
+          },
+          "masterFlat": {
+            "label": "Master flats",
+            "size": 0
+          },
+          "calibrationFlat": {
+            "label": "Calibrated flats",
+            "size": 0
+          },
+          "calibrationLight": {
+            "label": "Calibrated lights",
+            "size": 0
+          },
+          "LPS": {
+            "label": "Linear pattern subtraction",
+            "size": 0
+          },
+          "cosmeticCorrection": {
+            "label": "Cosmetic correction",
+            "size": 0
+          },
+          "debayer": {
+            "label": "Debayer",
+            "size": 0
+          },
+          "imageWeighting": {
+            "label": "Image Weighting",
+            "size": 0
+          },
+          "registration": {
+            "label": "Registration",
+            "size": 0
+          },
+          "localNormalization": {
+            "label": "Local normalization",
+            "size": 0
+          },
+          "integration": {
+            "label": "Master lights",
+            "size": 2
+          },
+          "fastIntegration": {
+            "label": "Fast integration",
+            "size": 1
+          },
+          "recombination": {
+            "label": "Channel recombination",
+            "size": 0
+          }
+        },
+        "queuedDomainOperations": [
+          "ReferenceFrameDataPreparationOperation",
+          "MeasurementOperation",
+          "ReferenceFrameSelectionOperation",
+          "FastIntegrationOperation:post",
+          "DrizzleIntegrationOperation:post"
+        ],
+        "queueEntries": 9,
+        "constructed": [
+          "ReferenceFrameDataPreparationOperation",
+          "MeasurementOperation",
+          "ReferenceFrameSelectionOperation",
+          "FastIntegrationOperation:post",
+          "ImageIntegrationOperation:post",
+          "DrizzleIntegrationOperation:post"
+        ],
+        "spaceCalls": [
+          "FastIntegrationOperation:post",
+          "ImageIntegrationOperation:post",
+          "DrizzleIntegrationOperation:post"
+        ],
+        "executed": [],
+        "logs": []
+      },
+      {
+        "id": "combined_rgb",
+        "status": "OBSERVED",
+        "requiredSpace": {
+          "masterBias": {
+            "label": "Master bias",
+            "size": 0
+          },
+          "masterDark": {
+            "label": "Master darks",
+            "size": 0
+          },
+          "masterFlat": {
+            "label": "Master flats",
+            "size": 0
+          },
+          "calibrationFlat": {
+            "label": "Calibrated flats",
+            "size": 0
+          },
+          "calibrationLight": {
+            "label": "Calibrated lights",
+            "size": 0
+          },
+          "LPS": {
+            "label": "Linear pattern subtraction",
+            "size": 0
+          },
+          "cosmeticCorrection": {
+            "label": "Cosmetic correction",
+            "size": 0
+          },
+          "debayer": {
+            "label": "Debayer",
+            "size": 0
+          },
+          "imageWeighting": {
+            "label": "Image Weighting",
+            "size": 0
+          },
+          "registration": {
+            "label": "Registration",
+            "size": 0
+          },
+          "localNormalization": {
+            "label": "Local normalization",
+            "size": 0
+          },
+          "integration": {
+            "label": "Master lights",
+            "size": 1
+          },
+          "fastIntegration": {
+            "label": "Fast integration",
+            "size": 0
+          },
+          "recombination": {
+            "label": "Channel recombination",
+            "size": 1
+          }
+        },
+        "queuedDomainOperations": [
+          "MeasurementOperation",
+          "AutoCropOperation",
+          "RGBRecombinationOperation:post",
+          "PlateSolveOperation:post"
+        ],
+        "queueEntries": 10,
+        "constructed": [
+          "MeasurementOperation",
+          "AutoCropOperation",
+          "RGBRecombinationOperation:post",
+          "PlateSolveOperation:post"
+        ],
+        "spaceCalls": [
+          "AutoCropOperation",
+          "RGBRecombinationOperation:post"
+        ],
+        "executed": [],
+        "logs": []
+      },
+      {
+        "id": "reused_references",
+        "status": "OBSERVED",
+        "requiredSpace": {
+          "masterBias": {
+            "label": "Master bias",
+            "size": 0
+          },
+          "masterDark": {
+            "label": "Master darks",
+            "size": 0
+          },
+          "masterFlat": {
+            "label": "Master flats",
+            "size": 0
+          },
+          "calibrationFlat": {
+            "label": "Calibrated flats",
+            "size": 0
+          },
+          "calibrationLight": {
+            "label": "Calibrated lights",
+            "size": 0
+          },
+          "LPS": {
+            "label": "Linear pattern subtraction",
+            "size": 0
+          },
+          "cosmeticCorrection": {
+            "label": "Cosmetic correction",
+            "size": 0
+          },
+          "debayer": {
+            "label": "Debayer",
+            "size": 0
+          },
+          "imageWeighting": {
+            "label": "Image Weighting",
+            "size": 0
+          },
+          "registration": {
+            "label": "Registration",
+            "size": 1
+          },
+          "localNormalization": {
+            "label": "Local normalization",
+            "size": 1
+          },
+          "integration": {
+            "label": "Master lights",
+            "size": 1
+          },
+          "fastIntegration": {
+            "label": "Fast integration",
+            "size": 0
+          },
+          "recombination": {
+            "label": "Channel recombination",
+            "size": 0
+          }
+        },
+        "queuedDomainOperations": [
+          "MeasurementOperation",
+          "CustomFormulaWeightsGenerationOperation",
+          "FrameSelectionOperation",
+          "BadFramesRejectionOperation",
+          "RegistrationOperation:post",
+          "LocalNormalizationOperation:post",
+          "ImageIntegrationOperation:post"
+        ],
+        "queueEntries": 15,
+        "constructed": [
+          "MeasurementOperation",
+          "CustomFormulaWeightsGenerationOperation",
+          "FrameSelectionOperation",
+          "BadFramesRejectionOperation",
+          "RegistrationOperation:post",
+          "LocalNormalizationOperation:post",
+          "ImageIntegrationOperation:post"
+        ],
+        "spaceCalls": [
+          "RegistrationOperation:post",
+          "LocalNormalizationOperation:post",
+          "ImageIntegrationOperation:post"
+        ],
+        "executed": [],
+        "logs": []
+      },
+      {
+        "id": "frame_selection_only",
+        "status": "OBSERVED",
+        "requiredSpace": {
+          "masterBias": {
+            "label": "Master bias",
+            "size": 0
+          },
+          "masterDark": {
+            "label": "Master darks",
+            "size": 0
+          },
+          "masterFlat": {
+            "label": "Master flats",
+            "size": 0
+          },
+          "calibrationFlat": {
+            "label": "Calibrated flats",
+            "size": 0
+          },
+          "calibrationLight": {
+            "label": "Calibrated lights",
+            "size": 0
+          },
+          "LPS": {
+            "label": "Linear pattern subtraction",
+            "size": 0
+          },
+          "cosmeticCorrection": {
+            "label": "Cosmetic correction",
+            "size": 0
+          },
+          "debayer": {
+            "label": "Debayer",
+            "size": 0
+          },
+          "imageWeighting": {
+            "label": "Image Weighting",
+            "size": 0
+          },
+          "registration": {
+            "label": "Registration",
+            "size": 0
+          },
+          "localNormalization": {
+            "label": "Local normalization",
+            "size": 0
+          },
+          "integration": {
+            "label": "Master lights",
+            "size": 0
+          },
+          "fastIntegration": {
+            "label": "Fast integration",
+            "size": 0
+          },
+          "recombination": {
+            "label": "Channel recombination",
+            "size": 0
+          }
+        },
+        "queuedDomainOperations": [
+          "MeasurementOperation",
+          "FrameSelectionOperation"
+        ],
+        "queueEntries": 2,
+        "constructed": [
+          "MeasurementOperation",
+          "FrameSelectionOperation"
+        ],
+        "spaceCalls": [],
+        "executed": [],
+        "logs": []
+      },
+      {
+        "id": "formula_weights_only",
+        "status": "OBSERVED",
+        "requiredSpace": {
+          "masterBias": {
+            "label": "Master bias",
+            "size": 0
+          },
+          "masterDark": {
+            "label": "Master darks",
+            "size": 0
+          },
+          "masterFlat": {
+            "label": "Master flats",
+            "size": 0
+          },
+          "calibrationFlat": {
+            "label": "Calibrated flats",
+            "size": 0
+          },
+          "calibrationLight": {
+            "label": "Calibrated lights",
+            "size": 0
+          },
+          "LPS": {
+            "label": "Linear pattern subtraction",
+            "size": 0
+          },
+          "cosmeticCorrection": {
+            "label": "Cosmetic correction",
+            "size": 0
+          },
+          "debayer": {
+            "label": "Debayer",
+            "size": 0
+          },
+          "imageWeighting": {
+            "label": "Image Weighting",
+            "size": 0
+          },
+          "registration": {
+            "label": "Registration",
+            "size": 0
+          },
+          "localNormalization": {
+            "label": "Local normalization",
+            "size": 0
+          },
+          "integration": {
+            "label": "Master lights",
+            "size": 0
+          },
+          "fastIntegration": {
+            "label": "Fast integration",
+            "size": 0
+          },
+          "recombination": {
+            "label": "Channel recombination",
+            "size": 0
+          }
+        },
+        "queuedDomainOperations": [
+          "MeasurementOperation",
+          "CustomFormulaWeightsGenerationOperation"
+        ],
+        "queueEntries": 2,
+        "constructed": [
+          "MeasurementOperation",
+          "CustomFormulaWeightsGenerationOperation"
+        ],
+        "spaceCalls": [],
+        "executed": [],
+        "logs": []
+      },
+      {
+        "id": "psf_weights_no_integration",
+        "status": "OBSERVED",
+        "requiredSpace": {
+          "masterBias": {
+            "label": "Master bias",
+            "size": 0
+          },
+          "masterDark": {
+            "label": "Master darks",
+            "size": 0
+          },
+          "masterFlat": {
+            "label": "Master flats",
+            "size": 0
+          },
+          "calibrationFlat": {
+            "label": "Calibrated flats",
+            "size": 0
+          },
+          "calibrationLight": {
+            "label": "Calibrated lights",
+            "size": 0
+          },
+          "LPS": {
+            "label": "Linear pattern subtraction",
+            "size": 0
+          },
+          "cosmeticCorrection": {
+            "label": "Cosmetic correction",
+            "size": 0
+          },
+          "debayer": {
+            "label": "Debayer",
+            "size": 0
+          },
+          "imageWeighting": {
+            "label": "Image Weighting",
+            "size": 0
+          },
+          "registration": {
+            "label": "Registration",
+            "size": 0
+          },
+          "localNormalization": {
+            "label": "Local normalization",
+            "size": 0
+          },
+          "integration": {
+            "label": "Master lights",
+            "size": 0
+          },
+          "fastIntegration": {
+            "label": "Fast integration",
+            "size": 0
+          },
+          "recombination": {
+            "label": "Channel recombination",
+            "size": 0
+          }
+        },
+        "queuedDomainOperations": [],
+        "queueEntries": 0,
+        "constructed": [],
+        "spaceCalls": [],
+        "executed": [],
+        "logs": []
+      },
+      {
+        "id": "reference_preparation_only",
+        "status": "OBSERVED",
+        "requiredSpace": {
+          "masterBias": {
+            "label": "Master bias",
+            "size": 0
+          },
+          "masterDark": {
+            "label": "Master darks",
+            "size": 0
+          },
+          "masterFlat": {
+            "label": "Master flats",
+            "size": 0
+          },
+          "calibrationFlat": {
+            "label": "Calibrated flats",
+            "size": 0
+          },
+          "calibrationLight": {
+            "label": "Calibrated lights",
+            "size": 0
+          },
+          "LPS": {
+            "label": "Linear pattern subtraction",
+            "size": 0
+          },
+          "cosmeticCorrection": {
+            "label": "Cosmetic correction",
+            "size": 0
+          },
+          "debayer": {
+            "label": "Debayer",
+            "size": 0
+          },
+          "imageWeighting": {
+            "label": "Image Weighting",
+            "size": 0
+          },
+          "registration": {
+            "label": "Registration",
+            "size": 0
+          },
+          "localNormalization": {
+            "label": "Local normalization",
+            "size": 0
+          },
+          "integration": {
+            "label": "Master lights",
+            "size": 0
+          },
+          "fastIntegration": {
+            "label": "Fast integration",
+            "size": 0
+          },
+          "recombination": {
+            "label": "Channel recombination",
+            "size": 0
+          }
+        },
+        "queuedDomainOperations": [
+          "ReferenceFrameDataPreparationOperation"
+        ],
+        "queueEntries": 1,
+        "constructed": [
+          "ReferenceFrameDataPreparationOperation"
+        ],
+        "spaceCalls": [],
+        "executed": [],
+        "logs": []
+      },
+      {
+        "id": "inactive_post",
+        "status": "OBSERVED",
+        "requiredSpace": {
+          "masterBias": {
+            "label": "Master bias",
+            "size": 0
+          },
+          "masterDark": {
+            "label": "Master darks",
+            "size": 0
+          },
+          "masterFlat": {
+            "label": "Master flats",
+            "size": 0
+          },
+          "calibrationFlat": {
+            "label": "Calibrated flats",
+            "size": 0
+          },
+          "calibrationLight": {
+            "label": "Calibrated lights",
+            "size": 0
+          },
+          "LPS": {
+            "label": "Linear pattern subtraction",
+            "size": 0
+          },
+          "cosmeticCorrection": {
+            "label": "Cosmetic correction",
+            "size": 0
+          },
+          "debayer": {
+            "label": "Debayer",
+            "size": 0
+          },
+          "imageWeighting": {
+            "label": "Image Weighting",
+            "size": 0
+          },
+          "registration": {
+            "label": "Registration",
+            "size": 0
+          },
+          "localNormalization": {
+            "label": "Local normalization",
+            "size": 0
+          },
+          "integration": {
+            "label": "Master lights",
+            "size": 0
+          },
+          "fastIntegration": {
+            "label": "Fast integration",
+            "size": 0
+          },
+          "recombination": {
+            "label": "Channel recombination",
+            "size": 0
+          }
+        },
+        "queuedDomainOperations": [
+          "MeasurementOperation",
+          "FrameSelectionOperation"
+        ],
+        "queueEntries": 2,
+        "constructed": [
+          "MeasurementOperation",
+          "FrameSelectionOperation"
+        ],
+        "spaceCalls": [],
+        "executed": [],
+        "logs": []
+      },
+      {
+        "id": "calibration_masters_present",
+        "status": "OBSERVED",
+        "requiredSpace": {
+          "masterBias": {
+            "label": "Master bias",
+            "size": 0
+          },
+          "masterDark": {
+            "label": "Master darks",
+            "size": 0
+          },
+          "masterFlat": {
+            "label": "Master flats",
+            "size": 0
+          },
+          "calibrationFlat": {
+            "label": "Calibrated flats",
+            "size": 0
+          },
+          "calibrationLight": {
+            "label": "Calibrated lights",
+            "size": 1
+          },
+          "LPS": {
+            "label": "Linear pattern subtraction",
+            "size": 0
+          },
+          "cosmeticCorrection": {
+            "label": "Cosmetic correction",
+            "size": 0
+          },
+          "debayer": {
+            "label": "Debayer",
+            "size": 0
+          },
+          "imageWeighting": {
+            "label": "Image Weighting",
+            "size": 0
+          },
+          "registration": {
+            "label": "Registration",
+            "size": 0
+          },
+          "localNormalization": {
+            "label": "Local normalization",
+            "size": 0
+          },
+          "integration": {
+            "label": "Master lights",
+            "size": 0
+          },
+          "fastIntegration": {
+            "label": "Fast integration",
+            "size": 0
+          },
+          "recombination": {
+            "label": "Channel recombination",
+            "size": 0
+          }
+        },
+        "queuedDomainOperations": [
+          "calibrationOperation:light"
+        ],
+        "queueEntries": 3,
+        "constructed": [
+          "calibrationOperation:light"
+        ],
+        "spaceCalls": [
+          "calibrationOperation:light"
+        ],
+        "executed": [],
+        "logs": []
+      },
+      {
+        "id": "run_missing_event",
+        "status": "OBSERVED",
+        "threw": false,
+        "oldScriptRetained": true,
+        "scriptInstalled": true,
+        "eventState": {
+          "events": [
+            "pipeline start",
+            "pipeline end"
+          ]
+        },
+        "queueStatus": 0,
+        "operationStatuses": [
+          2
+        ],
+        "saves": 1,
+        "queuedDomainOperations": [],
+        "queueEntries": 1,
+        "constructed": [],
+        "spaceCalls": [],
+        "executed": [
+          "HARMLESS_CALLBACK"
+        ],
+        "logs": [
+          "Successfully installed the event script  old"
+        ]
+      },
+      {
+        "id": "run_disabled_event",
+        "status": "OBSERVED",
+        "threw": false,
+        "oldScriptRetained": false,
+        "scriptInstalled": false,
+        "eventState": {},
+        "queueStatus": 0,
+        "operationStatuses": [
+          2
+        ],
+        "saves": 1,
+        "queuedDomainOperations": [],
+        "queueEntries": 1,
+        "constructed": [],
+        "spaceCalls": [],
+        "executed": [
+          "HARMLESS_CALLBACK"
+        ],
+        "logs": [
+          "Successfully installed the event script  old"
+        ]
+      },
+      {
+        "id": "run_invalid_event",
+        "status": "OBSERVED",
+        "threw": false,
+        "oldScriptRetained": false,
+        "scriptInstalled": false,
+        "eventState": {},
+        "queueStatus": 0,
+        "operationStatuses": [
+          2
+        ],
+        "saves": 1,
+        "queuedDomainOperations": [],
+        "queueEntries": 1,
+        "constructed": [],
+        "spaceCalls": [],
+        "executed": [
+          "HARMLESS_CALLBACK"
+        ],
+        "logs": [
+          "Successfully installed the event script  old",
+          "** Warning: the event script invalid does not compile: SyntaxError: Function statements require a function name"
+        ]
+      },
+      {
+        "id": "run_save_failure",
+        "status": "OBSERVED",
+        "runError": "Error: injected configuration save",
+        "threw": true,
+        "oldScriptRetained": true,
+        "scriptInstalled": true,
+        "eventState": {},
+        "queueStatus": 0,
+        "operationStatuses": [
+          0
+        ],
+        "saves": 1,
+        "queuedDomainOperations": [],
+        "queueEntries": 1,
+        "constructed": [],
+        "spaceCalls": [],
+        "executed": [],
+        "logs": [
+          "Successfully installed the event script  old"
+        ]
+      }
+    ],
+    "nativeConstructionCases": 14,
+    "nativeRunPipelineCases": 4,
+    "realImagePipelineExecutions": 0,
+    "newIndependentNoiseFields": 0,
+    "limits": [
+      "Actual installedPipelineManager/OperationQueue definitions;symbols,groups,matcher,domainconstructors,space estimates,File/console andpersistence controlled.",
+      "Queue order is a softwarepolicy result,not proof of admissible realFrameGroup combinations orscientificcalibration.",
+      "Domainoperations wereconstructed asharmlessplaceholders andneverexecuted;three runPipelinecases executedonlymanualharmlesscallback,savefailure executednone.",
+      "Overscan gatecontrast doesnotdemonstrate actualimagecalibration defect.",
+      "Furtherbranches,realsettings/filesystem/groupmatching/domainprocesses andscientific postconditions remain unvalidated."
+    ]
+  },
+  "findings": [
+    "Quattordici casi di costruzione verificano ordine e condizioni di calibrazione, misura, riuso dei riferimenti, integrazione ordinaria/veloce, drizzle e RGB. Gruppi e costruttori delle operazioni sono sostituti controllati.",
+    "Quattro casi collegano i gestori installati PipelineManager e OperationQueue: percorso evento mancante conserva ed esegue il vecchio script; sintassi invalida esegue la coda senza script; opzione disabilitata rimuove il precedente; errore di salvataggio configurazione impedisce la chiamata alla coda.",
+    "Nel ramo veloce viene costruito un oggetto di integrazione ordinaria per stimare lo spazio, ma tale oggetto non viene accodato. Costruzione, stima, accodamento ed esecuzione sono contabilità distinte.",
+    "Nel caso simulato con solo overscan viene accodata la calibrazione dei flat, ma non quella dei light. Non è verificata la conseguenza su gruppi reali o immagini.",
+    "Ventidue controlli software superati; analisi riprodotta identica in un processo nuovo dall’archivio. Nessuna pipeline su immagini reali e nessun nuovo campo di rumore."
+  ],
+  "limitations": [
+    "Le classi installate del gestore e della coda sono invariate. Simboli, gruppi, abbinamento dei master, costruttori delle operazioni, stime di spazio, file, console e persistenza sono sostituti controllati.",
+    "L’ordine della coda è un risultato della logica software, non una prova di ammissibilità delle combinazioni reali o di correttezza della calibrazione scientifica.",
+    "Le operazioni di dominio sono segnaposto innocui e non vengono eseguite. Tre prove runPipeline eseguono soltanto un callback innocuo; la prova di errore nel salvataggio non esegue la coda.",
+    "Il confronto delle condizioni overscan non dimostra un difetto di calibrazione delle immagini.",
+    "Rami ulteriori, impostazioni reali, filesystem, raggruppamento, costruttori ed effetti scientifici restano da validare."
+  ],
+  "verification": "Verifica-BPP-Pipeline-construction-v1.json",
+  "evidenceArchive": "Prove-BPP-Pipeline-construction-v1.zip",
+  "previousReport": {
+    "file": "Studio-native-BPP-Pipeline-construction-v1.json",
+    "sha256": "9063a8d0e26e78c7cb2fe52d633f6fe0aabdee8aa50c10b41bb1edaeab6703b3",
+    "scope": "Revisione testuale per leggibilità; analisi e risultati identici."
+  }
+}

@@ -1,0 +1,7 @@
+# BKL-046 · Incertezze marginali dei fit MUSE nel confronto tra passabande
+
+Nei 40 confronti già valutati, il programma riproduce esattamente il valore nominale e stima sei derivate locali, una per flusso e una per velocità di ciascuna riga. Dimezzando il passo, il massimo scarto delle derivate per unità sigma è 8,24 × 10⁻¹² in frazione. Date le incertezze marginali condizionate del fit, la somma dei moduli dei contributi fornisce un limite superiore alla deviazione standard linearizzata per qualsiasi matrice di correlazione ammissibile.
+
+Il limite superiore varia da 0,0075 a 0,0805 punti percentuali. Nelle 64 combinazioni simultanee di perturbazioni di un sigma per ciascun confronto, il contributo differenziale [N II] resta positivo, tra +0,83% e +6,52%. Le combinazioni sono prove di sensibilità, senza copertura statistica assegnata. I limiti linearizzati assumono deviazioni marginali corrette e tengono fisse le assunzioni centrali delle passabande. PSF, calibrazione e sistematiche delle righe restano fuori dal risultato. Nessuna prova nativa è stata eseguita.
+
+Per riprodurre usare verifica.py con il percorso delle dipendenze Python, la cartella del confronto originario, la cartella con la curva DECam, la cartella del cubo ESO, la cartella HST, i rapporti dei refit e delle passabande e un nuovo output. [Scenari di passabanda](../30dor-muse-passabande-covarianza-20261203/README.md)

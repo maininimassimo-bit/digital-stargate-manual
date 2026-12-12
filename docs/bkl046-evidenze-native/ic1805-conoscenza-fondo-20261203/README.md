@@ -1,0 +1,5 @@
+# BKL-046 · Aggiornamento degli assi sul fondo diffuso
+
+I sei riscontri IC 1805 sono stati riletti byte per byte da H fisico e dal commit remoto fissato. I risultati tracciano DIFFUSE_BACKGROUND/1 e /3 con i criteri originari ancora aperti. Il buon supporto geometrico non ha protetto il segnale con le maschere stimate o combinate. La previsione dai fotogrammi precedenti mantiene la sottrazione indipendente dall’iniezione, ma né l’estrapolazione né la mediana delle tre pose hanno abbassato il residuo mediano rispetto all’ultima posa nei confronti eseguiti. [Maschere](../ic1805-maschera-mdw-veto-igaps-20261203/README.md) · [Pose precedenti](../ic1805-fondo-mediana-tre-pose-20261203/README.md)
+
+Per DIFFUSE_BACKGROUND/2 queste misure riguardano la stima del fondo. La validazione CFA, Variable15 e trasformazioni non identità resta aperta, insieme al modello spaziale e al rumore empirico nei domini previsti. Per /1 e /3 restano necessari campi indipendenti, criteri congelati, riferimento fotometrico con incertezza e replica nativa ammessa. Le sette famiglie, i 25 assi e i 19 criteri finali restano aperti.

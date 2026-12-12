@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_DECAM_S12_HOLDOUT_GEOMETRY_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "discovery": "Immediate BKL046-DECam directories containing FITS or input in the name, excluding v512. Only regular paired SCI/DQ FITS. Read SCI headers only.",
+  "eligible": "InstCal r on S12 with v512 geometry, outside proposal 2023A-248307. Directional pair from the same directory, proposal, UTC DATE-OBS calendar date and exposure time.",
+  "ranking": "At least 24 mapped edge block centers and 500 mapped center block centers. Sort by descending edge then center support, followed by lexicographic target then reference. Select one per distinct proposal and UTC date, up to three. No science pixel read or outcome-based substitutions in selection.",
+  "support": "16-pixel grid, 0-64 pixel target edge, 256-pixel center margin in both WCS-mapped arrays. Use full FITS distortion solution."
+}

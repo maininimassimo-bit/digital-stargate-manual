@@ -1,0 +1,1935 @@
+{
+  "enabledR": 13,
+  "nativeStarted": false,
+  "passed": 23,
+  "planSha256": "519cafe450f42eb15b2b55f5f48297c6cfb461cb4e7ad4c63573471a67dd803d",
+  "schema": "BKL046_DECAM_R_DECISION_RESULT_V1",
+  "scientificClosures": 0,
+  "totalFolds": 24,
+  "visits": [
+    {
+      "decisions": {
+        "apply_r": 0,
+        "insufficient_support": 0,
+        "skip_r": 4
+      },
+      "exposures": {
+        "g": 1162304,
+        "r": 1162303
+      },
+      "field": "NGC1365",
+      "folds": [
+        {
+          "adjustedRms": {
+            "g": 0.16142867214686665,
+            "pairedColor": 0.1835865181713997,
+            "r": 0.05832329966452013
+          },
+          "decision": "skip_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.08534740547436347,
+              "internalDonors": [
+                "S12",
+                "S4"
+              ],
+              "internalHeld": "N12",
+              "offset": -0.030016430983035747,
+              "rawRms": 0.08563898791104792,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.0749285010137731,
+              "internalDonors": [
+                "N12",
+                "S12"
+              ],
+              "internalHeld": "S4",
+              "offset": -0.02779433712869661,
+              "rawRms": 0.07404000160075563,
+              "strictlyImproved": false
+            },
+            {
+              "adjustedRms": 0.08363018852600006,
+              "internalDonors": [
+                "N12",
+                "S4"
+              ],
+              "internalHeld": "S12",
+              "offset": -0.017554061774973206,
+              "rawRms": 0.08389399188902305,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "N4",
+          "passes": true,
+          "rawRms": {
+            "g": 0.5939087357159473,
+            "pairedColor": 0.5977689733206899,
+            "r": 0.05832329966452013
+          },
+          "testStars": 36,
+          "trainedOffsets": {
+            "g": -0.5139984536877122,
+            "r": -0.027506912107725157
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.16142867214686665,
+                "pairedColor": 0.19401297161147057,
+                "r": 0.0632084029417655
+              },
+              "degradedBands": [
+                "r"
+              ],
+              "passes": false
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.16142867214686665,
+                "pairedColor": 0.1835865181713997,
+                "r": 0.05832329966452013
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        },
+        {
+          "adjustedRms": {
+            "g": 0.0939959213742003,
+            "pairedColor": 0.15886632126704914,
+            "r": 0.08563898791104792
+          },
+          "decision": "skip_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.06422455259388896,
+              "internalDonors": [
+                "S12",
+                "S4"
+              ],
+              "internalHeld": "N4",
+              "offset": -0.030016430983035747,
+              "rawRms": 0.05832329966452013,
+              "strictlyImproved": false
+            },
+            {
+              "adjustedRms": 0.07339364219162163,
+              "internalDonors": [
+                "N4",
+                "S12"
+              ],
+              "internalHeld": "S4",
+              "offset": -0.017625659380435366,
+              "rawRms": 0.07404000160075563,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.0833129618264463,
+              "internalDonors": [
+                "N4",
+                "S4"
+              ],
+              "internalHeld": "S12",
+              "offset": -0.008147623603136367,
+              "rawRms": 0.08389399188902305,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "N12",
+          "passes": true,
+          "rawRms": {
+            "g": 0.5434918620162313,
+            "pairedColor": 0.5436032925587442,
+            "r": 0.08563898791104792
+          },
+          "testStars": 20,
+          "trainedOffsets": {
+            "g": -0.5139984536877122,
+            "r": -0.017589860577704286
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.0939959213742003,
+                "pairedColor": 0.1604857998486113,
+                "r": 0.08417979709783208
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.0939959213742003,
+                "pairedColor": 0.15886632126704914,
+                "r": 0.08563898791104792
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        },
+        {
+          "adjustedRms": {
+            "g": 0.13334487221920538,
+            "pairedColor": 0.15537592044543372,
+            "r": 0.07404000160075563
+          },
+          "decision": "skip_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.06332057029828408,
+              "internalDonors": [
+                "N12",
+                "S12"
+              ],
+              "internalHeld": "N4",
+              "offset": -0.02779433712869661,
+              "rawRms": 0.05832329966452013,
+              "strictlyImproved": false
+            },
+            {
+              "adjustedRms": 0.08418054941357732,
+              "internalDonors": [
+                "N4",
+                "S12"
+              ],
+              "internalHeld": "N12",
+              "offset": -0.017625659380435366,
+              "rawRms": 0.08563898791104792,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.08331773160361844,
+              "internalDonors": [
+                "N12",
+                "N4"
+              ],
+              "internalHeld": "S12",
+              "offset": -0.00794773951394312,
+              "rawRms": 0.08389399188902305,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "S4",
+          "passes": true,
+          "rawRms": {
+            "g": 0.583201944998582,
+            "pairedColor": 0.5784671589298347,
+            "r": 0.07404000160075563
+          },
+          "testStars": 29,
+          "trainedOffsets": {
+            "g": -0.5149763814639599,
+            "r": -0.017625659380435366
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.13334487221920538,
+                "pairedColor": 0.1612518706872183,
+                "r": 0.07339364219162163
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.13334487221920538,
+                "pairedColor": 0.15537592044543372,
+                "r": 0.07404000160075563
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        },
+        {
+          "adjustedRms": {
+            "g": 0.09598921219505169,
+            "pairedColor": 0.15455467219476746,
+            "r": 0.08389399188902305
+          },
+          "decision": "skip_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.06004808152993909,
+              "internalDonors": [
+                "N12",
+                "S4"
+              ],
+              "internalHeld": "N4",
+              "offset": -0.017554061774973206,
+              "rawRms": 0.05832329966452013,
+              "strictlyImproved": false
+            },
+            {
+              "adjustedRms": 0.08451227376132407,
+              "internalDonors": [
+                "N4",
+                "S4"
+              ],
+              "internalHeld": "N12",
+              "offset": -0.008147623603136367,
+              "rawRms": 0.08563898791104792,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.07322591001440223,
+              "internalDonors": [
+                "N12",
+                "N4"
+              ],
+              "internalHeld": "S4",
+              "offset": -0.00794773951394312,
+              "rawRms": 0.07404000160075563,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "S12",
+          "passes": true,
+          "rawRms": {
+            "g": 0.5420152923310564,
+            "pairedColor": 0.5456441552971929,
+            "r": 0.08389399188902305
+          },
+          "testStars": 37,
+          "trainedOffsets": {
+            "g": -0.5343987496777096,
+            "r": -0.008147623603136367
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.09598921219505169,
+                "pairedColor": 0.15418986242513114,
+                "r": 0.0833129618264463
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.09598921219505169,
+                "pairedColor": 0.15455467219476746,
+                "r": 0.08389399188902305
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        }
+      ],
+      "passed": 4
+    },
+    {
+      "decisions": {
+        "apply_r": 1,
+        "insufficient_support": 0,
+        "skip_r": 3
+      },
+      "exposures": {
+        "g": 1163250,
+        "r": 1163249
+      },
+      "field": "NGC1365",
+      "folds": [
+        {
+          "adjustedRms": {
+            "g": 0.15656255718388934,
+            "pairedColor": 0.17614882338043047,
+            "r": 0.06374959904877363
+          },
+          "decision": "skip_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.07890788465145039,
+              "internalDonors": [
+                "S12",
+                "S4"
+              ],
+              "internalHeld": "N12",
+              "offset": -0.02836331164808925,
+              "rawRms": 0.0797016591443705,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.07302823740975768,
+              "internalDonors": [
+                "N12",
+                "S12"
+              ],
+              "internalHeld": "S4",
+              "offset": -0.02910437465622806,
+              "rawRms": 0.0742879708771521,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.07852430429453067,
+              "internalDonors": [
+                "N12",
+                "S4"
+              ],
+              "internalHeld": "S12",
+              "offset": -0.018701819499955974,
+              "rawRms": 0.07848162244808994,
+              "strictlyImproved": false
+            }
+          ],
+          "outerHeld": "N4",
+          "passes": true,
+          "rawRms": {
+            "g": 0.8688652820531995,
+            "pairedColor": 0.862989969284341,
+            "r": 0.06374959904877363
+          },
+          "testStars": 36,
+          "trainedOffsets": {
+            "g": -0.7995864743664498,
+            "r": -0.025707585281718792
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.15656255718388934,
+                "pairedColor": 0.18460996582297767,
+                "r": 0.06471655664480128
+              },
+              "degradedBands": [
+                "r"
+              ],
+              "passes": false
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.15656255718388934,
+                "pairedColor": 0.17614882338043047,
+                "r": 0.06374959904877363
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        },
+        {
+          "adjustedRms": {
+            "g": 0.08626150422148554,
+            "pairedColor": 0.1512180430627337,
+            "r": 0.0797016591443705
+          },
+          "decision": "skip_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.06539411749657638,
+              "internalDonors": [
+                "S12",
+                "S4"
+              ],
+              "internalHeld": "N4",
+              "offset": -0.02836331164808925,
+              "rawRms": 0.06374959904877363,
+              "strictlyImproved": false
+            },
+            {
+              "adjustedRms": 0.072441694511726,
+              "internalDonors": [
+                "N4",
+                "S12"
+              ],
+              "internalHeld": "S4",
+              "offset": -0.02435976605943324,
+              "rawRms": 0.0742879708771521,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.07914335591661273,
+              "internalDonors": [
+                "N4",
+                "S4"
+              ],
+              "internalHeld": "S12",
+              "offset": -0.022898607920442515,
+              "rawRms": 0.07848162244808994,
+              "strictlyImproved": false
+            }
+          ],
+          "outerHeld": "N12",
+          "passes": true,
+          "rawRms": {
+            "g": 0.824535284782134,
+            "pairedColor": 0.8179328149894598,
+            "r": 0.0797016591443705
+          },
+          "testStars": 20,
+          "trainedOffsets": {
+            "g": -0.8008680500434089,
+            "r": -0.024076343991460192
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.08626150422148554,
+                "pairedColor": 0.15358903769836088,
+                "r": 0.07837262862055719
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.08626150422148554,
+                "pairedColor": 0.1512180430627337,
+                "r": 0.0797016591443705
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        },
+        {
+          "adjustedRms": {
+            "g": 0.13000602853994236,
+            "pairedColor": 0.14826722267705553,
+            "r": 0.0742879708771521
+          },
+          "decision": "skip_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.06560112591363707,
+              "internalDonors": [
+                "N12",
+                "S12"
+              ],
+              "internalHeld": "N4",
+              "offset": -0.02910437465622806,
+              "rawRms": 0.06374959904877363,
+              "strictlyImproved": false
+            },
+            {
+              "adjustedRms": 0.07840089237781504,
+              "internalDonors": [
+                "N4",
+                "S12"
+              ],
+              "internalHeld": "N12",
+              "offset": -0.02435976605943324,
+              "rawRms": 0.0797016591443705,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.0786326746345735,
+              "internalDonors": [
+                "N12",
+                "N4"
+              ],
+              "internalHeld": "S12",
+              "offset": -0.019556998019870875,
+              "rawRms": 0.07848162244808994,
+              "strictlyImproved": false
+            }
+          ],
+          "outerHeld": "S4",
+          "passes": true,
+          "rawRms": {
+            "g": 0.8602054753043961,
+            "pairedColor": 0.8464581403477781,
+            "r": 0.0742879708771521
+          },
+          "testStars": 29,
+          "trainedOffsets": {
+            "g": -0.804484489451589,
+            "r": -0.023466231075545352
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.13000602853994236,
+                "pairedColor": 0.15464125260681866,
+                "r": 0.07236551771994135
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.13000602853994236,
+                "pairedColor": 0.14826722267705553,
+                "r": 0.0742879708771521
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        },
+        {
+          "adjustedRms": {
+            "g": 0.1004181333421361,
+            "pairedColor": 0.15264540199004492,
+            "r": 0.07875018308572496
+          },
+          "decision": "apply_r",
+          "degradedBands": [
+            "r"
+          ],
+          "internal": [
+            {
+              "adjustedRms": 0.06342995867223042,
+              "internalDonors": [
+                "N12",
+                "S4"
+              ],
+              "internalHeld": "N4",
+              "offset": -0.018701819499955974,
+              "rawRms": 0.06374959904877363,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.0782660660767279,
+              "internalDonors": [
+                "N4",
+                "S4"
+              ],
+              "internalHeld": "N12",
+              "offset": -0.022898607920442515,
+              "rawRms": 0.0797016591443705,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.07216150412204671,
+              "internalDonors": [
+                "N12",
+                "N4"
+              ],
+              "internalHeld": "S4",
+              "offset": -0.019556998019870875,
+              "rawRms": 0.0742879708771521,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "S12",
+          "passes": false,
+          "rawRms": {
+            "g": 0.8209103526548376,
+            "pairedColor": 0.8199599109236393,
+            "r": 0.07848162244808994
+          },
+          "testStars": 37,
+          "trainedOffsets": {
+            "g": -0.8242363932403016,
+            "r": -0.020412176539785776
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.1004181333421361,
+                "pairedColor": 0.15264540199004492,
+                "r": 0.07875018308572496
+              },
+              "degradedBands": [
+                "r"
+              ],
+              "passes": false
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.1004181333421361,
+                "pairedColor": 0.15376484269516486,
+                "r": 0.07848162244808994
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        }
+      ],
+      "passed": 3
+    },
+    {
+      "decisions": {
+        "apply_r": 4,
+        "insufficient_support": 0,
+        "skip_r": 0
+      },
+      "exposures": {
+        "g": 1168157,
+        "r": 1168156
+      },
+      "field": "NGC1365",
+      "folds": [
+        {
+          "adjustedRms": {
+            "g": 0.14893186929873548,
+            "pairedColor": 0.17557139825915474,
+            "r": 0.06034961022363975
+          },
+          "decision": "apply_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.0808265253170836,
+              "internalDonors": [
+                "S12",
+                "S4"
+              ],
+              "internalHeld": "N12",
+              "offset": 0.0063346028410080635,
+              "rawRms": 0.08149535952242823,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.07278229077439594,
+              "internalDonors": [
+                "N12",
+                "S12"
+              ],
+              "internalHeld": "S4",
+              "offset": 5.132528257689728e-05,
+              "rawRms": 0.07279493508050297,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.08136777784959724,
+              "internalDonors": [
+                "N12",
+                "S4"
+              ],
+              "internalHeld": "S12",
+              "offset": 0.015621586339378268,
+              "rawRms": 0.08398494709779304,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "N4",
+          "passes": true,
+          "rawRms": {
+            "g": 0.7226693272040221,
+            "pairedColor": 0.7437579220497016,
+            "r": 0.06172609983566138
+          },
+          "testStars": 36,
+          "trainedOffsets": {
+            "g": -0.6498131890038934,
+            "r": 0.0063346028410080635
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.14893186929873548,
+                "pairedColor": 0.17557139825915474,
+                "r": 0.06034961022363975
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.14893186929873548,
+                "pairedColor": 0.17819062963266272,
+                "r": 0.06172609983566138
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        },
+        {
+          "adjustedRms": {
+            "g": 0.09145358257740924,
+            "pairedColor": 0.16551191867688753,
+            "r": 0.0806464195299735
+          },
+          "decision": "apply_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.06034961022363975,
+              "internalDonors": [
+                "S12",
+                "S4"
+              ],
+              "internalHeld": "N4",
+              "offset": 0.0063346028410080635,
+              "rawRms": 0.06172609983566138,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.07085317108965722,
+              "internalDonors": [
+                "N4",
+                "S12"
+              ],
+              "internalHeld": "S4",
+              "offset": 0.011358769226472276,
+              "rawRms": 0.07279493508050297,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.08149077748272217,
+              "internalDonors": [
+                "N4",
+                "S4"
+              ],
+              "internalHeld": "S12",
+              "offset": 0.014144147911565597,
+              "rawRms": 0.08398494709779304,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "N12",
+          "passes": true,
+          "rawRms": {
+            "g": 0.6689643229958124,
+            "pairedColor": 0.6944370287179085,
+            "r": 0.08149535952242823
+          },
+          "testStars": 20,
+          "trainedOffsets": {
+            "g": -0.6706503076370254,
+            "r": 0.011421100047215305
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.09145358257740924,
+                "pairedColor": 0.16551191867688753,
+                "r": 0.0806464195299735
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.09145358257740924,
+                "pairedColor": 0.16538121662148364,
+                "r": 0.08149535952242823
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        },
+        {
+          "adjustedRms": {
+            "g": 0.13557910648002608,
+            "pairedColor": 0.16124618486241765,
+            "r": 0.07085317108965722
+          },
+          "decision": "apply_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.061712457582471784,
+              "internalDonors": [
+                "N12",
+                "S12"
+              ],
+              "internalHeld": "N4",
+              "offset": 5.132528257689728e-05,
+              "rawRms": 0.06172609983566138,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.08064668747734192,
+              "internalDonors": [
+                "N4",
+                "S12"
+              ],
+              "internalHeld": "N12",
+              "offset": 0.011358769226472276,
+              "rawRms": 0.08149535952242823,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.08155141723392328,
+              "internalDonors": [
+                "N12",
+                "N4"
+              ],
+              "internalHeld": "S12",
+              "offset": 0.013513078526672828,
+              "rawRms": 0.08398494709779304,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "S4",
+          "passes": true,
+          "rawRms": {
+            "g": 0.7108291883190686,
+            "pairedColor": 0.7333762210077256,
+            "r": 0.07279493508050297
+          },
+          "testStars": 29,
+          "trainedOffsets": {
+            "g": -0.666519184064331,
+            "r": 0.011358769226472276
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.13557910648002608,
+                "pairedColor": 0.16124618486241765,
+                "r": 0.07085317108965722
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.13557910648002608,
+                "pairedColor": 0.16433525902262755,
+                "r": 0.07279493508050297
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        },
+        {
+          "adjustedRms": {
+            "g": 0.08681011871109959,
+            "pairedColor": 0.14447980858204582,
+            "r": 0.08149077748272217
+          },
+          "decision": "apply_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.05950462235515617,
+              "internalDonors": [
+                "N12",
+                "S4"
+              ],
+              "internalHeld": "N4",
+              "offset": 0.015621586339378268,
+              "rawRms": 0.06172609983566138,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.08068173048491793,
+              "internalDonors": [
+                "N4",
+                "S4"
+              ],
+              "internalHeld": "N12",
+              "offset": 0.014144147911565597,
+              "rawRms": 0.08149535952242823,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.0706850838432191,
+              "internalDonors": [
+                "N12",
+                "N4"
+              ],
+              "internalHeld": "S4",
+              "offset": 0.013513078526672828,
+              "rawRms": 0.07279493508050297,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "S12",
+          "passes": true,
+          "rawRms": {
+            "g": 0.6809547766616145,
+            "pairedColor": 0.7118930589215907,
+            "r": 0.08398494709779304
+          },
+          "testStars": 37,
+          "trainedOffsets": {
+            "g": -0.6806929274600932,
+            "r": 0.014144147911565597
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.08681011871109959,
+                "pairedColor": 0.14447980858204582,
+                "r": 0.08149077748272217
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.08681011871109959,
+                "pairedColor": 0.14538898686465762,
+                "r": 0.08398494709779304
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        }
+      ],
+      "passed": 4
+    },
+    {
+      "decisions": {
+        "apply_r": 0,
+        "insufficient_support": 0,
+        "skip_r": 4
+      },
+      "exposures": {
+        "g": 733633,
+        "r": 733637
+      },
+      "field": "NGC5128",
+      "folds": [
+        {
+          "adjustedRms": {
+            "g": 0.0741721230578931,
+            "pairedColor": 0.11474900441127586,
+            "r": 0.06547580221936125
+          },
+          "decision": "skip_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.06553287303167031,
+              "internalDonors": [
+                "S12",
+                "S4"
+              ],
+              "internalHeld": "N12",
+              "offset": 0.028101095176618074,
+              "rawRms": 0.06196418947931799,
+              "strictlyImproved": false
+            },
+            {
+              "adjustedRms": 0.059568411936054236,
+              "internalDonors": [
+                "N12",
+                "S12"
+              ],
+              "internalHeld": "S4",
+              "offset": 0.016772369001911258,
+              "rawRms": 0.06343101121201619,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.06645990325241515,
+              "internalDonors": [
+                "N12",
+                "S4"
+              ],
+              "internalHeld": "S12",
+              "offset": 0.02493283890445852,
+              "rawRms": 0.06828738410978508,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "N4",
+          "passes": true,
+          "rawRms": {
+            "g": 0.3041978769178797,
+            "pairedColor": 0.339807091165631,
+            "r": 0.06547580221936125
+          },
+          "testStars": 148,
+          "trainedOffsets": {
+            "g": -0.3135870691349236,
+            "r": 0.023803284323488327
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.0741721230578931,
+                "pairedColor": 0.11590075881349661,
+                "r": 0.06078517361972162
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.0741721230578931,
+                "pairedColor": 0.11474900441127586,
+                "r": 0.06547580221936125
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        },
+        {
+          "adjustedRms": {
+            "g": 0.12871310464879027,
+            "pairedColor": 0.16078160561561847,
+            "r": 0.06196418947931799
+          },
+          "decision": "skip_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.060898914658141505,
+              "internalDonors": [
+                "S12",
+                "S4"
+              ],
+              "internalHeld": "N4",
+              "offset": 0.028101095176618074,
+              "rawRms": 0.06547580221936125,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.06028981040657537,
+              "internalDonors": [
+                "N4",
+                "S12"
+              ],
+              "internalHeld": "S4",
+              "offset": 0.03349635236968318,
+              "rawRms": 0.06343101121201619,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.06875711584110249,
+              "internalDonors": [
+                "N4",
+                "S4"
+              ],
+              "internalHeld": "S12",
+              "offset": 0.03656961303705408,
+              "rawRms": 0.06828738410978508,
+              "strictlyImproved": false
+            }
+          ],
+          "outerHeld": "N12",
+          "passes": true,
+          "rawRms": {
+            "g": 0.3134351220243631,
+            "pairedColor": 0.3335856026458069,
+            "r": 0.06196418947931799
+          },
+          "testStars": 138,
+          "trainedOffsets": {
+            "g": -0.31521578217514445,
+            "r": 0.032875927199299326
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.12871310464879027,
+                "pairedColor": 0.1684774427895275,
+                "r": 0.06729669972956219
+              },
+              "degradedBands": [
+                "r"
+              ],
+              "passes": false
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.12871310464879027,
+                "pairedColor": 0.16078160561561847,
+                "r": 0.06196418947931799
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        },
+        {
+          "adjustedRms": {
+            "g": 0.10042997237917053,
+            "pairedColor": 0.1278066646491951,
+            "r": 0.06343101121201619
+          },
+          "decision": "skip_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.06125231919329129,
+              "internalDonors": [
+                "N12",
+                "S12"
+              ],
+              "internalHeld": "N4",
+              "offset": 0.016772369001911258,
+              "rawRms": 0.06547580221936125,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.06754728540721774,
+              "internalDonors": [
+                "N4",
+                "S12"
+              ],
+              "internalHeld": "N12",
+              "offset": 0.03349635236968318,
+              "rawRms": 0.06196418947931799,
+              "strictlyImproved": false
+            },
+            {
+              "adjustedRms": 0.06713875189130372,
+              "internalDonors": [
+                "N12",
+                "N4"
+              ],
+              "internalHeld": "S12",
+              "offset": 0.029544125698173218,
+              "rawRms": 0.06828738410978508,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "S4",
+          "passes": true,
+          "rawRms": {
+            "g": 0.3098479590126255,
+            "pairedColor": 0.3414208986610045,
+            "r": 0.06343101121201619
+          },
+          "testStars": 140,
+          "trainedOffsets": {
+            "g": -0.31739605941214144,
+            "r": 0.028438625217601654
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.10042997237917053,
+                "pairedColor": 0.13110563560436392,
+                "r": 0.059579419930150763
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.10042997237917053,
+                "pairedColor": 0.1278066646491951,
+                "r": 0.06343101121201619
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        },
+        {
+          "adjustedRms": {
+            "g": 0.09951560196813478,
+            "pairedColor": 0.12859214190147078,
+            "r": 0.06828738410978508
+          },
+          "decision": "skip_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.060785657681576795,
+              "internalDonors": [
+                "N12",
+                "S4"
+              ],
+              "internalHeld": "N4",
+              "offset": 0.02493283890445852,
+              "rawRms": 0.06547580221936125,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.0688575719081793,
+              "internalDonors": [
+                "N4",
+                "S4"
+              ],
+              "internalHeld": "N12",
+              "offset": 0.03656961303705408,
+              "rawRms": 0.06196418947931799,
+              "strictlyImproved": false
+            },
+            {
+              "adjustedRms": 0.05969883372603597,
+              "internalDonors": [
+                "N12",
+                "N4"
+              ],
+              "internalHeld": "S4",
+              "offset": 0.029544125698173218,
+              "rawRms": 0.06343101121201619,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "S12",
+          "passes": true,
+          "rawRms": {
+            "g": 0.31117846882456335,
+            "pairedColor": 0.33819666021979194,
+            "r": 0.06828738410978508
+          },
+          "testStars": 144,
+          "trainedOffsets": {
+            "g": -0.3134897620559496,
+            "r": 0.02992734903822125
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.09951560196813478,
+                "pairedColor": 0.13218582514160349,
+                "r": 0.06720910004174872
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.09951560196813478,
+                "pairedColor": 0.12859214190147078,
+                "r": 0.06828738410978508
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        }
+      ],
+      "passed": 4
+    },
+    {
+      "decisions": {
+        "apply_r": 4,
+        "insufficient_support": 0,
+        "skip_r": 0
+      },
+      "exposures": {
+        "g": 580309,
+        "r": 580307
+      },
+      "field": "NGC55",
+      "folds": [
+        {
+          "adjustedRms": {
+            "g": 0.09416524065238467,
+            "pairedColor": 0.19273648211895497,
+            "r": 0.1045967742148898
+          },
+          "decision": "apply_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.08266527278469515,
+              "internalDonors": [
+                "S12",
+                "S4"
+              ],
+              "internalHeld": "N12",
+              "offset": -0.06420741650931738,
+              "rawRms": 0.0971568350146776,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.0929849447622025,
+              "internalDonors": [
+                "N12",
+                "S12"
+              ],
+              "internalHeld": "S4",
+              "offset": -0.054464744962940514,
+              "rawRms": 0.12881048824583538,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.07082052553274058,
+              "internalDonors": [
+                "N12",
+                "S4"
+              ],
+              "internalHeld": "S12",
+              "offset": -0.0543858207278749,
+              "rawRms": 0.09552807797516906,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "N4",
+          "passes": true,
+          "rawRms": {
+            "g": 0.8276849642681294,
+            "pairedColor": 0.8109847563524866,
+            "r": 0.1071484546607254
+          },
+          "testStars": 6,
+          "trainedOffsets": {
+            "g": -0.7855634964499156,
+            "r": -0.05655559409614597
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.09416524065238467,
+                "pairedColor": 0.19273648211895497,
+                "r": 0.1045967742148898
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.09416524065238467,
+                "pairedColor": 0.18284936545330233,
+                "r": 0.1071484546607254
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        },
+        {
+          "adjustedRms": {
+            "g": 0.10241601558561593,
+            "pairedColor": 0.17555572638325787,
+            "r": 0.08266527278469515
+          },
+          "decision": "apply_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.10657714074507998,
+              "internalDonors": [
+                "S12",
+                "S4"
+              ],
+              "internalHeld": "N4",
+              "offset": -0.06420741650931738,
+              "rawRms": 0.1071484546607254,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.09047534418756309,
+              "internalDonors": [
+                "N4",
+                "S12"
+              ],
+              "internalHeld": "S4",
+              "offset": -0.059813525380755905,
+              "rawRms": 0.12881048824583538,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.07172409092865076,
+              "internalDonors": [
+                "N4",
+                "S4"
+              ],
+              "internalHeld": "S12",
+              "offset": -0.0805038034177592,
+              "rawRms": 0.09552807797516906,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "N12",
+          "passes": true,
+          "rawRms": {
+            "g": 0.7882812115866099,
+            "pairedColor": 0.7502612952901021,
+            "r": 0.0971568350146776
+          },
+          "testStars": 18,
+          "trainedOffsets": {
+            "g": -0.8032698413920247,
+            "r": -0.06420741650931738
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.10241601558561593,
+                "pairedColor": 0.17555572638325787,
+                "r": 0.08266527278469515
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.10241601558561593,
+                "pairedColor": 0.19018658474022967,
+                "r": 0.0971568350146776
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        },
+        {
+          "adjustedRms": {
+            "g": 0.10396456183930863,
+            "pairedColor": 0.16812918048686554,
+            "r": 0.0929849447622025
+          },
+          "decision": "apply_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.1041469280549693,
+              "internalDonors": [
+                "N12",
+                "S12"
+              ],
+              "internalHeld": "N4",
+              "offset": -0.054464744962940514,
+              "rawRms": 0.1071484546607254,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.08215267722473833,
+              "internalDonors": [
+                "N4",
+                "S12"
+              ],
+              "internalHeld": "N12",
+              "offset": -0.059813525380755905,
+              "rawRms": 0.0971568350146776,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.07917548053272133,
+              "internalDonors": [
+                "N12",
+                "N4"
+              ],
+              "internalHeld": "S12",
+              "offset": -0.02802741567273692,
+              "rawRms": 0.09552807797516906,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "S4",
+          "passes": true,
+          "rawRms": {
+            "g": 0.8084385558768663,
+            "pairedColor": 0.7204460551897084,
+            "r": 0.12881048824583538
+          },
+          "testStars": 6,
+          "trainedOffsets": {
+            "g": -0.7940731786514448,
+            "r": -0.054464744962940514
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.10396456183930863,
+                "pairedColor": 0.16812918048686554,
+                "r": 0.0929849447622025
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.10396456183930863,
+                "pairedColor": 0.18808442165921432,
+                "r": 0.12881048824583538
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        },
+        {
+          "adjustedRms": {
+            "g": 0.09405768095715066,
+            "pairedColor": 0.14656465504194655,
+            "r": 0.07082052553274058
+          },
+          "decision": "apply_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.10413073171995882,
+              "internalDonors": [
+                "N12",
+                "S4"
+              ],
+              "internalHeld": "N4",
+              "offset": -0.0543858207278749,
+              "rawRms": 0.1071484546607254,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.08651050861584227,
+              "internalDonors": [
+                "N4",
+                "S4"
+              ],
+              "internalHeld": "N12",
+              "offset": -0.0805038034177592,
+              "rawRms": 0.0971568350146776,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.10845372689230708,
+              "internalDonors": [
+                "N12",
+                "N4"
+              ],
+              "internalHeld": "S4",
+              "offset": -0.02802741567273692,
+              "rawRms": 0.12881048824583538,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "S12",
+          "passes": true,
+          "rawRms": {
+            "g": 0.8100561578990805,
+            "pairedColor": 0.7543684487643713,
+            "r": 0.09552807797516906
+          },
+          "testStars": 38,
+          "trainedOffsets": {
+            "g": -0.7668888584451707,
+            "r": -0.0543858207278749
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.09405768095715066,
+                "pairedColor": 0.14656465504194655,
+                "r": 0.07082052553274058
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.09405768095715066,
+                "pairedColor": 0.14625708278014193,
+                "r": 0.09552807797516906
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        }
+      ],
+      "passed": 4
+    },
+    {
+      "decisions": {
+        "apply_r": 4,
+        "insufficient_support": 0,
+        "skip_r": 0
+      },
+      "exposures": {
+        "g": 466807,
+        "r": 466805
+      },
+      "field": "NGC300",
+      "folds": [
+        {
+          "adjustedRms": {
+            "g": 0.09676987802071703,
+            "pairedColor": 0.17126062559218755,
+            "r": 0.08686373426198754
+          },
+          "decision": "apply_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.07647653437143295,
+              "internalDonors": [
+                "S12",
+                "S4"
+              ],
+              "internalHeld": "N12",
+              "offset": -0.5388674591114757,
+              "rawRms": 0.5389134160210352,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.08718086615811868,
+              "internalDonors": [
+                "N12",
+                "S12"
+              ],
+              "internalHeld": "S4",
+              "offset": -0.5266136108190693,
+              "rawRms": 0.5495129695462382,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.06970948375970096,
+              "internalDonors": [
+                "N12",
+                "S4"
+              ],
+              "internalHeld": "S12",
+              "offset": -0.5250105069002533,
+              "rawRms": 0.5631016216186402,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "N4",
+          "passes": true,
+          "rawRms": {
+            "g": 1.3114121518316242,
+            "pairedColor": 1.8697209847828304,
+            "r": 0.560522314326348
+          },
+          "testStars": 26,
+          "trainedOffsets": {
+            "g": 1.3023247860375573,
+            "r": -0.5311321955778308
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.09676987802071703,
+                "pairedColor": 0.17126062559218755,
+                "r": 0.08686373426198754
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.09676987802071703,
+                "pairedColor": 0.5846690507925437,
+                "r": 0.560522314326348
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        },
+        {
+          "adjustedRms": {
+            "g": 0.10510632303146782,
+            "pairedColor": 0.1715125967248688,
+            "r": 0.07659275911127156
+          },
+          "decision": "apply_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.08513383559192829,
+              "internalDonors": [
+                "S12",
+                "S4"
+              ],
+              "internalHeld": "N4",
+              "offset": -0.5388674591114757,
+              "rawRms": 0.560522314326348,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.08570355089023948,
+              "internalDonors": [
+                "N4",
+                "S12"
+              ],
+              "internalHeld": "S4",
+              "offset": -0.5453272234154127,
+              "rawRms": 0.5495129695462382,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.06381499329612672,
+              "internalDonors": [
+                "N4",
+                "S4"
+              ],
+              "internalHeld": "S12",
+              "offset": -0.539188733408313,
+              "rawRms": 0.5631016216186402,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "N12",
+          "passes": true,
+          "rawRms": {
+            "g": 1.306187384630356,
+            "pairedColor": 1.8433971512877156,
+            "r": 0.5389134160210352
+          },
+          "testStars": 39,
+          "trainedOffsets": {
+            "g": 1.311073723365709,
+            "r": -0.5403235666597226
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.10510632303146782,
+                "pairedColor": 0.1715125967248688,
+                "r": 0.07659275911127156
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.10510632303146782,
+                "pairedColor": 0.5515019130679234,
+                "r": 0.5389134160210352
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        },
+        {
+          "adjustedRms": {
+            "g": 0.09066879907984375,
+            "pairedColor": 0.16420794085761475,
+            "r": 0.08574196722177524
+          },
+          "decision": "apply_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.08817304914236636,
+              "internalDonors": [
+                "N12",
+                "S12"
+              ],
+              "internalHeld": "N4",
+              "offset": -0.5266136108190693,
+              "rawRms": 0.560522314326348,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.07720043326697831,
+              "internalDonors": [
+                "N4",
+                "S12"
+              ],
+              "internalHeld": "N12",
+              "offset": -0.5453272234154127,
+              "rawRms": 0.5389134160210352,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.06477123544785295,
+              "internalDonors": [
+                "N12",
+                "N4"
+              ],
+              "internalHeld": "S12",
+              "offset": -0.5364018281298328,
+              "rawRms": 0.5631016216186402,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "S4",
+          "passes": true,
+          "rawRms": {
+            "g": 1.2988608176556073,
+            "pairedColor": 1.8458378789303174,
+            "r": 0.5495129695462382
+          },
+          "testStars": 43,
+          "trainedOffsets": {
+            "g": 1.306897230637155,
+            "r": -0.539188733408313
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.09066879907984375,
+                "pairedColor": 0.16420794085761475,
+                "r": 0.08574196722177524
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.09066879907984375,
+                "pairedColor": 0.5563683524836277,
+                "r": 0.5495129695462382
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        },
+        {
+          "adjustedRms": {
+            "g": 0.08124537465121022,
+            "pairedColor": 0.1299973960863316,
+            "r": 0.06497890757085033
+          },
+          "decision": "apply_r",
+          "degradedBands": [],
+          "internal": [
+            {
+              "adjustedRms": 0.08868826407297499,
+              "internalDonors": [
+                "N12",
+                "S4"
+              ],
+              "internalHeld": "N4",
+              "offset": -0.5250105069002533,
+              "rawRms": 0.560522314326348,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.0764998103499686,
+              "internalDonors": [
+                "N4",
+                "S4"
+              ],
+              "internalHeld": "N12",
+              "offset": -0.539188733408313,
+              "rawRms": 0.5389134160210352,
+              "strictlyImproved": true
+            },
+            {
+              "adjustedRms": 0.08590430368222245,
+              "internalDonors": [
+                "N12",
+                "N4"
+              ],
+              "internalHeld": "S4",
+              "offset": -0.5364018281298328,
+              "rawRms": 0.5495129695462382,
+              "strictlyImproved": true
+            }
+          ],
+          "outerHeld": "S12",
+          "passes": true,
+          "rawRms": {
+            "g": 1.3096497542548255,
+            "pairedColor": 1.8713485874365898,
+            "r": 0.5631016216186402
+          },
+          "testStars": 22,
+          "trainedOffsets": {
+            "g": 1.3070971979161214,
+            "r": -0.5358342553677282
+          },
+          "unconditional": {
+            "bothBands": {
+              "adjustedRms": {
+                "g": 0.08124537465121022,
+                "pairedColor": 0.1299973960863316,
+                "r": 0.06497890757085033
+              },
+              "degradedBands": [],
+              "passes": true
+            },
+            "gOnly": {
+              "adjustedRms": {
+                "g": 0.08124537465121022,
+                "pairedColor": 0.5742758181944727,
+                "r": 0.5631016216186402
+              },
+              "degradedBands": [],
+              "passes": true
+            }
+          }
+        }
+      ],
+      "passed": 4
+    }
+  ]
+}

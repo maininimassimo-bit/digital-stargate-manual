@@ -1,0 +1,9 @@
+# BKL-046 · Originali con fonti pubbliche v728
+
+Il lotto ripristina i byte di 21 rapporti della conoscenza storica v1.146. Le impronte sono verificate contro la capsula custodita su H: e l'inventario v590. Sono inclusi sei stati storici della scheda SPCC, inventari di sorgenti, riferimenti di spettroscopia, protocolli e ricevute di recupero. [Impronte](impronte.json)
+
+Gli indirizzi HTTPS nei JSON sono limitati alle risorse pubbliche citate nei rapporti e ai parametri delle interrogazioni di catalogo o inventario. Il controllo esclude credenziali nell'indirizzo, parametri estranei, percorsi esterni al progetto e riferimenti a profili locali. Sette prove di controllo hanno confermato i comportamenti di accettazione e rifiuto previsti.
+
+La ricevuta XP 686 è collegata alle risposte ESA verificate in v727. I dati Gaia DR3 sono della missione Gaia ESA ed elaborati dal consortium DPAC. L'associazione con il catalogo NGSL e la provenienza delle risposte lasciano aperte la verifica astrometrica indipendente, la risposta fisica nelle bande e l'incertezza del flusso. [Provenienza XP](../bkl046-conoscenza-covarianza-spettrale-v727/provenienza-xp.json) · [Credito e citazioni Gaia DR3](https://gea.esac.esa.int/archive/documentation/GDR3//Miscellaneous/sec_credit_and_citation_instructions/) · [Archivio NGSL](https://archive.stsci.edu/prepds/stisngsl/)
+
+Per riprodurre le copie eseguire estrai.py con la capsula, l'inventario v590 e una directory vuota. Nessuna prova nativa nuova, nessuna attivazione e nessuna chiusura scientifica. [Lotto v727](../bkl046-conoscenza-covarianza-spettrale-v727/README.md)

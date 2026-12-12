@@ -1,0 +1,63 @@
+{
+  "schema": "DSG_DBE_EXPLICIT_DATA_REPLAY_V1",
+  "build": 1706,
+  "attempts": 6,
+  "modelsCreated": 3,
+  "parameterRejections": 2,
+  "executionRejections": 1,
+  "checks": [
+    {
+      "caseID": "constant_normalized",
+      "status": "OBSERVED",
+      "error": null,
+      "maximumAbsoluteErrors": {
+        "x_over_size": 3.7470027081099033e-16,
+        "x_over_size_minus_one": 3.7470027081099033e-16,
+        "pixel_center_over_size": 3.7470027081099033e-16
+      }
+    },
+    {
+      "caseID": "constant_pixels",
+      "status": "EXCEPTION",
+      "error": "DynamicBackgroundExtraction.data(): Numeric parameter value out of range:                8. Valid range is from                0 to                1."
+    },
+    {
+      "caseID": "linear_normalized",
+      "status": "OBSERVED",
+      "error": null,
+      "maximumAbsoluteErrors": {
+        "x_over_size": 3.3306690738754696e-16,
+        "x_over_size_minus_one": 0.0009374999999999245,
+        "pixel_center_over_size": 0.0004687500000000039
+      }
+    },
+    {
+      "caseID": "linear_pixels",
+      "status": "EXCEPTION",
+      "error": "DynamicBackgroundExtraction.data(): Numeric parameter value out of range:                8. Valid range is from                0 to                1."
+    },
+    {
+      "caseID": "linear_normalized_offset",
+      "status": "OBSERVED",
+      "error": null,
+      "maximumAbsoluteErrors": {
+        "x_over_size": 3.3306690738754696e-16,
+        "x_over_size_minus_one": 0.0009375000000000633,
+        "pixel_center_over_size": 0.0004687500000003231
+      }
+    },
+    {
+      "caseID": "empty_data",
+      "status": "OBSERVED",
+      "error": "DynamicBackgroundExtraction: Cannot execute instance on view: DSG_DBE_empty_data\nReason: This DynamicBackgroundExtraction instance has less than three background samples defined."
+    }
+  ],
+  "additiveOffsetError": 6.661338147750939e-16,
+  "limits": [
+    "Controlled explicit data only; no image sample extraction validated",
+    "Coordinate convention supported only on these constant and linear 64x64 mono cases",
+    "No independent noisy fields, real background or workflow admission"
+  ],
+  "newIndependentNoiseFields": 0,
+  "completeStudy": false
+}

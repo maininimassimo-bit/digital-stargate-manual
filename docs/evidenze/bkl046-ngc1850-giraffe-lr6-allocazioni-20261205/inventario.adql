@@ -1,0 +1,1 @@
+SELECT instrument,dp_tech,COUNT(*) AS n FROM dbo.raw WHERE dp_cat='SCIENCE' AND CONTAINS(s_region,CIRCLE('ICRS',77.168554053375,-68.765457977402,0.25))=1 GROUP BY instrument,dp_tech ORDER BY instrument,dp_tech

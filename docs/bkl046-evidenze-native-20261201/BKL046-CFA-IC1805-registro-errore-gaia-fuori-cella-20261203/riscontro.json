@@ -1,0 +1,127 @@
+{
+  "schema": "BKL046_IC1805_GAIA_CROSS_TILE_CAUSAL_RESIDUAL_V1",
+  "pins": {
+    "vectors": "be03d95e8577283c2f09495ec56f5ee86576a6daa08eab5226e00c757f389cfd",
+    "forecast": "059c9d9eee740af0d5550c9d443394990bab907544b0dc69294bda56b3549b8c",
+    "catalogFit": "1670e598211ff0a4a87c217422a8f84905c62eab180f2c38cb7a7f40fcaf65aa",
+    "stars": "eb36f255976fbef04ea8dd3acc20201153f20bec4dff1b3fe80c723e8d7768ae",
+    "square": "94dce7c5556b8d17f81706e073b73d0999f8f01e7907733d77fd6d803a968d2b"
+  },
+  "controlThresholdsNativePixels": [
+    0.125,
+    0.25
+  ],
+  "rawScope": {
+    "all": {
+      "differential": {
+        "n": 1123,
+        "p90Px": 0.3797257377536818,
+        "withinRadialPoint30": 930,
+        "withinBothComponentsPoint125": 477,
+        "withinBothComponentsPoint25": 902
+      },
+      "detector": {
+        "n": 1123,
+        "p90Px": 0.3803832176422994,
+        "withinRadialPoint30": 932,
+        "withinBothComponentsPoint125": 475,
+        "withinBothComponentsPoint25": 898
+      }
+    },
+    "greenAgreementSelected": {
+      "differential": {
+        "n": 630,
+        "p90Px": 0.2727031833169002,
+        "withinRadialPoint30": 588,
+        "withinBothComponentsPoint125": 342,
+        "withinBothComponentsPoint25": 571
+      },
+      "detector": {
+        "n": 630,
+        "p90Px": 0.2682872745892582,
+        "withinRadialPoint30": 587,
+        "withinBothComponentsPoint125": 337,
+        "withinBothComponentsPoint25": 568
+      }
+    }
+  },
+  "previousSelectedForecastReproduced": true,
+  "combinedComparison": {
+    "all": {
+      "pairs": 792,
+      "stars": 40,
+      "poses": 30,
+      "maximumDesignCondition": 5.881825126020248,
+      "measures": {
+        "uncorrected": {
+          "n": 792,
+          "p90Px": 0.381314598263392,
+          "withinRadialPoint30": 659,
+          "withinBothComponentsPoint125": 327,
+          "withinBothComponentsPoint25": 637
+        },
+        "sameStarPriorMedian": {
+          "n": 792,
+          "p90Px": 0.31019040080262095,
+          "withinRadialPoint30": 704,
+          "withinBothComponentsPoint125": 398,
+          "withinBothComponentsPoint25": 688
+        },
+        "priorMedianAndOtherTileShift": {
+          "n": 792,
+          "p90Px": 0.3067307793353256,
+          "withinRadialPoint30": 705,
+          "withinBothComponentsPoint125": 397,
+          "withinBothComponentsPoint25": 684
+        },
+        "priorMedianAndOtherTileAffine": {
+          "n": 792,
+          "p90Px": 0.3145301738373844,
+          "withinRadialPoint30": 702,
+          "withinBothComponentsPoint125": 387,
+          "withinBothComponentsPoint25": 677
+        }
+      }
+    },
+    "greenAgreementSelected": {
+      "pairs": 135,
+      "stars": 25,
+      "poses": 12,
+      "maximumDesignCondition": 8.01263573852739,
+      "measures": {
+        "uncorrected": {
+          "n": 135,
+          "p90Px": 0.2709111763475408,
+          "withinRadialPoint30": 127,
+          "withinBothComponentsPoint125": 65,
+          "withinBothComponentsPoint25": 124
+        },
+        "sameStarPriorMedian": {
+          "n": 135,
+          "p90Px": 0.24067894836968576,
+          "withinRadialPoint30": 133,
+          "withinBothComponentsPoint125": 85,
+          "withinBothComponentsPoint25": 130
+        },
+        "priorMedianAndOtherTileShift": {
+          "n": 135,
+          "p90Px": 0.24693236267954516,
+          "withinRadialPoint30": 129,
+          "withinBothComponentsPoint125": 85,
+          "withinBothComponentsPoint25": 127
+        },
+        "priorMedianAndOtherTileAffine": {
+          "n": 135,
+          "p90Px": 0.2574968216539418,
+          "withinRadialPoint30": 125,
+          "withinBothComponentsPoint125": 74,
+          "withinBothComponentsPoint25": 122
+        }
+      }
+    }
+  },
+  "fitsUseOnlyEarlierHistoryAndOtherTilesOfTargetExposure": true,
+  "vectorMagnitudeIsNotPhotometricError": true,
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

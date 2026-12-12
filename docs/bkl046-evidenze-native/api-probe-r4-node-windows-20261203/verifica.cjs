@@ -1,0 +1,132 @@
+'use strict';
+const assert = require('node:assert/strict');
+const cp = require('node:child_process');
+const crypto = require('node:crypto');
+const fs = require('node:fs/promises');
+const sync = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const {createRequire} = require('node:module');
+
+const SEED_PIN = 'bd0715ce2bcef834b5e8dcdde8beafe2078c3c77e69f9fffad9d0b8d4bb5764b';
+const PROTOCOL = 'DSG_PARENT_IDENTITY_FD3_V2';
+const OPERATION = '9b1e54b83fc84f75b61d58d1d2c5bd89';
+
+function parent(python, helper, change) {
+  const raw = cp.execFileSync(python, ['-I', '-B', '-S', helper, 'stamp', String(process.pid)],
+    {encoding: 'utf8', windowsHide: true, timeout: 5000}).trim();
+  assert.match(raw, /^\d+$/);
+  const stamp = BigInt(raw) + BigInt(change);
+  sync.writeSync(3, String(process.pid) + ' ' + stamp + '\n');
+  sync.closeSync(3);
+  process.stdin.resume();
+}
+
+function load(seedPath) {
+  const bytes = sync.readFileSync(seedPath);
+  assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'), SEED_PIN);
+  const text = bytes.toString('utf8');
+  const anchor = "\nconst OP = '1'.repeat(32);";
+  const at = text.indexOf(anchor);
+  assert(at > 0 && at === text.lastIndexOf(anchor));
+  const localRequire = createRequire(seedPath);
+  return vm.runInThisContext('(function(require){' + text.slice(0, at) +
+    '\nreturn {OwnedCommonAdmission,staticBytes,registry,localRequire};\n})',
+    {filename: seedPath + ':pinned-prefix'})(localRequire);
+}
+
+async function trial(base, python, helper, scratch, name) {
+  const state = path.join(scratch, name);
+  await fs.mkdir(state);
+  const children = [];
+  let guardian, witness, guardError = '';
+  function launch(exe, args, identityPipe) {
+    const child = cp.spawn(exe, args, {windowsHide: true,
+      stdio: identityPipe ? ['pipe', 'pipe', 'pipe', 'pipe'] : ['pipe', 'pipe', 'pipe']});
+    const closed = new Promise(resolve => child.once('close', (code, signal) => resolve({code, signal})));
+    children.push({child, closed});
+    return child;
+  }
+  const active = path.join(state, 'active.json');
+  const read = file => {
+    if (base.staticBytes.has(file)) return base.staticBytes.get(file);
+    const prefix = base.registry + '/state/';
+    assert(file.startsWith(prefix), 'read outside authenticated fixture paths');
+    const leaf = file.slice(prefix.length);
+    assert(leaf === 'active.json' || /^[0-9a-f-]{36}-released\.json$/.test(leaf));
+    return sync.readFileSync(path.join(state, leaf));
+  };
+  const host = {crypto, fs: {readFileSync: read}, cp: {spawn(_exe, args) {
+    assert(args.includes('--guardian') && args.includes('--identity-v2'));
+    assert.equal(guardian, undefined);
+    guardian = launch(python, ['-I', '-B', '-S', helper, 'guardian', state, OPERATION], false);
+    guardian.stderr.setEncoding('utf8');
+    guardian.stderr.on('data', chunk => { guardError = (guardError + chunk).slice(-4096); });
+    return guardian;
+  }}, require: base.localRequire};
+  const admission = new base.OwnedCommonAdmission(host, OPERATION);
+  const start = () => admission.start(PROTOCOL, () => {
+    assert.equal(witness, undefined);
+    witness = launch(process.execPath, [__filename, 'parent', python, helper, name === 'wrongStamp' ? '1' : '0'], true);
+    witness.stderr.resume();
+    return witness;
+  }, child => assert.strictEqual(child, witness));
+  const close = child => children.find(row => row.child === child).closed;
+  try {
+    if (name === 'wrongStamp') {
+      await assert.rejects(start());
+      assert.deepEqual(await close(guardian), {code: 1, signal: null});
+      assert.match(guardError, /LAUNCH_HANDLE_IDENTITY_MISMATCH/);
+      assert.equal(admission.failed, true);
+      assert.equal(admission.releaseAttempted, false);
+      assert.strictEqual(admission.parent.child, witness);
+      const names = await fs.readdir(state);
+      assert(names.includes('active.json') && names.some(leaf => leaf.endsWith('-acquired.json')));
+      assert(!names.some(leaf => leaf.endsWith('-original.json') || leaf.endsWith('-released.json')));
+      return {name, alteredWindowsFiletimeRejected: true, reservationRetained: true};
+    }
+    const result = await start();
+    assert.strictEqual(result.child, witness);
+    assert.equal(result.identity.pid, witness.pid);
+    assert.equal(result.identity.callerPid, process.pid);
+    const original = await fs.readFile(path.join(state, admission.coordinationRecord.reservation + '-original.json'), 'utf8');
+    assert.equal(/"creationFiletime":\s*(\d+)/.exec(original)[1], result.identity.creationFiletime);
+    const transport = {child: witness, streams: [witness.stdin, witness.stdout, witness.stderr],
+      pending: null, failed: false, closed: null, custody() {assert.strictEqual(this.child, witness);},
+      lastResponse: {protocol: 'DSG_CAL_API_PARENT_RESPONSE_V1', scope: {operationRef: OPERATION},
+        command: 'exit', parentExit0Eligible: true, scientificAcceptance: false,
+        result: {state: 'COMPLETED_FILES_RELEASED', normalParentZeroEligible: true}}};
+    admission.attachTransport(transport);
+    witness.stdin.end();
+    transport.closed = await close(witness);
+    assert.deepEqual(transport.closed, {code: 0, signal: null});
+    assert.equal((await admission.release()).status, 'LEASE_RELEASED');
+    await assert.rejects(fs.stat(active), {code: 'ENOENT'});
+    const receipt = JSON.parse(admission.releaseRaw);
+    assert.equal(receipt.parentExitCode, 0);
+    return {name, sameNodeChild: true, sameWindowsFiletime: true, realReplicaRelease: true};
+  } finally {
+    for (const {child} of children) if (!child.stdin.destroyed) child.stdin.end();
+    let timer;
+    try {
+      await Promise.race([Promise.all(children.map(row => row.closed)), new Promise((_, reject) => {
+        timer = setTimeout(() => reject(new Error('Child did not exit after input closed')), 12000);
+      })]);
+    } finally {clearTimeout(timer);}
+    if (guardError && !guardError.includes('LAUNCH_HANDLE_IDENTITY_MISMATCH')) process.stderr.write(guardError);
+  }
+}
+
+async function main(seed, python, helper, scratch) {
+  const base = load(seed);
+  const cases = [];
+  for (const name of ['success', 'wrongStamp']) cases.push(await trial(base, python, helper, scratch, name));
+  console.log(JSON.stringify({schema: 'BKL046_API_PROBE_R4_NODE_WINDOWS_REPLICA_V1',
+    cases, seedSha256: SEED_PIN, parentCompletionRepresentedByFixture: true,
+    historicalClientBinding: 'BKL-051', canonicalAdmission: false, pixInsightStarted: false,
+    scientificClosures: 0}, null, 2));
+}
+
+const args = process.argv.slice(2);
+if (args[0] === 'parent') parent(...args.slice(1));
+else main(...args).catch(error => {console.error(error); process.exitCode = 1;});

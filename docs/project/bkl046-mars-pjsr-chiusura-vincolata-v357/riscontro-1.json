@@ -1,0 +1,94 @@
+{
+  "actualR4GuardianCodeUsed": true,
+  "canonicalRegistryUnchanged": true,
+  "cases": [
+    {
+      "case": "valid",
+      "closeIntentPresent": true,
+      "closeReplayRejected": true,
+      "exitCode": 0,
+      "isolatedReleaseObserved": true,
+      "ordinaryWitnessClose": true,
+      "originalRecordsPreserved": true,
+      "qtChildCreated": true,
+      "retained": false,
+      "scriptReadVerified": true
+    },
+    {
+      "case": "recordDrift",
+      "closeIntentPresent": false,
+      "closeReplayRejected": false,
+      "exitCode": 13,
+      "isolatedReleaseObserved": false,
+      "ordinaryWitnessClose": false,
+      "originalRecordsPreserved": true,
+      "qtChildCreated": false,
+      "retained": true,
+      "scriptReadVerified": false
+    },
+    {
+      "case": "wrongTitle",
+      "closeIntentPresent": false,
+      "closeReplayRejected": false,
+      "exitCode": 13,
+      "isolatedReleaseObserved": false,
+      "ordinaryWitnessClose": false,
+      "originalRecordsPreserved": true,
+      "qtChildCreated": true,
+      "retained": true,
+      "scriptReadVerified": false
+    },
+    {
+      "case": "wrongSource",
+      "closeIntentPresent": false,
+      "closeReplayRejected": false,
+      "exitCode": 13,
+      "isolatedReleaseObserved": false,
+      "ordinaryWitnessClose": false,
+      "originalRecordsPreserved": true,
+      "qtChildCreated": true,
+      "retained": true,
+      "scriptReadVerified": false
+    },
+    {
+      "case": "earlyRelease",
+      "closeIntentPresent": false,
+      "closeReplayRejected": false,
+      "exitCode": 13,
+      "isolatedReleaseObserved": false,
+      "ordinaryWitnessClose": false,
+      "originalRecordsPreserved": true,
+      "qtChildCreated": false,
+      "retained": true,
+      "scriptReadVerified": false
+    },
+    {
+      "case": "wrongFrame",
+      "closeIntentPresent": false,
+      "closeReplayRejected": false,
+      "exitCode": 13,
+      "isolatedReleaseObserved": false,
+      "ordinaryWitnessClose": false,
+      "originalRecordsPreserved": true,
+      "qtChildCreated": true,
+      "retained": true,
+      "scriptReadVerified": false
+    },
+    {
+      "case": "lostAfterIntent",
+      "closeIntentPresent": true,
+      "closeReplayRejected": false,
+      "exitCode": 13,
+      "isolatedReleaseObserved": false,
+      "ordinaryWitnessClose": false,
+      "originalRecordsPreserved": true,
+      "qtChildCreated": true,
+      "retained": true,
+      "scriptReadVerified": false
+    }
+  ],
+  "isolatedRegistry": true,
+  "nativePjsrVerified": false,
+  "pixInsightStarted": false,
+  "schema": "BKL046_MARS_PJSR_R4_BOUND_CLOSE_REPLAY_V1"
+}

@@ -1,0 +1,57 @@
+{
+  "status": "PINNED_REPOSITORY_DOMAIN_RECONCILIATION_NOT_PHYSICAL_VALIDATION",
+  "repositoryCommit": "c0a4f5eabec61744c231018951a04755d3df17b9",
+  "sourcesVerifiedAgainstGitBlobs": 18,
+  "configurationModels": [
+    {
+      "telescope": "Sky-Watcher Quattro 200P",
+      "nativeFocalLengthMm": 800,
+      "effectiveFocalLengthMm": 760,
+      "camera": "ToupTek 294MC PRO",
+      "cameraType": "OSC",
+      "pixelSizeUm": 4.63,
+      "baselineBinning": 1,
+      "declaredFilters": "L-PRO / L-Extreme",
+      "physicalRuntimeTruthEstablished": false
+    },
+    {
+      "telescope": "Celestron C8 XLT",
+      "nativeFocalLengthMm": 2032,
+      "effectiveFocalLengthMm": 1260,
+      "camera": "QHY695A",
+      "cameraType": "CCD mono",
+      "pixelSizeUm": 4.54,
+      "baselineBinning": 1,
+      "declaredFilters": "LRGB / SHO",
+      "physicalRuntimeTruthEstablished": false
+    }
+  ],
+  "profilesInSourceContract": [
+    "LRGB",
+    "OSC_RGB",
+    "OSC_CFA",
+    "SHO",
+    "HOO",
+    "MOSAIC_2_TO_16_PANELS"
+  ],
+  "scopeDifferencesPreserved": [
+    "Approved setup baseline is Observation Planner read-only context, not scientific acquisition certification.",
+    "Baseline C8/QHY BIN1 and chapter10 BIN2 preference are distinct declarations; neither overrides actual image metadata.",
+    "Chapter08/09 historical cross-camera configurations and Quattro/QHY SHO are planned/declared profiles, not promoted to current assignment.",
+    "M27 QHY/ZWO RGB/Optolong L-Pro metadata retained only as historical domain evidence; no M27 processing resumed."
+  ],
+  "openPhysicalPrerequisites": [
+    "Measured filter/QE curves, wavelength convention, incidence/temperature response.",
+    "Actual camera readout, gain/offset, binning and calibration-frame matching.",
+    "PSF variation/seeing, target identity and heldout reference independence.",
+    "Uncertainty calibration, multiple scene regimes and native positive narrowband forward model."
+  ],
+  "allSevenScientificFamiliesRemainOpen": true,
+  "scientificClosures": 0,
+  "nativeCallsAdded": 0,
+  "scientificAdmission": false,
+  "platformActivated": false,
+  "authorityMutation": false,
+  "sourcePrivacy": "Private local snapshot; no protected payload/digest or site value is authorized for public projection.",
+  "evidenceManifest": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\dsg-repository-domain-v1\\Manifest-fonti-dominio-repository-v2.json"
+}

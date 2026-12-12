@@ -1,0 +1,135 @@
+{
+  "cases": [
+    {
+      "mode": "valid",
+      "actions": [
+        "ACQUIRE",
+        "START_NATIVE",
+        "CLOSE_NATURAL",
+        "RELEASE"
+      ],
+      "fixtureReleased": true,
+      "releaseConfirmed": true,
+      "brokerCalls": 1,
+      "confirmations": 1,
+      "commitChecks": 2,
+      "retained": false
+    },
+    {
+      "mode": "modifiedAfterChannel",
+      "actions": [
+        "ACQUIRE",
+        "START_NATIVE",
+        "CLOSE_NATURAL"
+      ],
+      "fixtureReleased": false,
+      "releaseConfirmed": false,
+      "brokerCalls": 1,
+      "confirmations": 1,
+      "commitChecks": 2,
+      "retained": true
+    },
+    {
+      "mode": "modifiedTerminal",
+      "actions": [
+        "ACQUIRE",
+        "START_NATIVE",
+        "CLOSE_NATURAL"
+      ],
+      "fixtureReleased": false,
+      "releaseConfirmed": false,
+      "brokerCalls": 1,
+      "confirmations": 1,
+      "commitChecks": 2,
+      "retained": true
+    },
+    {
+      "mode": "invalidAcquire",
+      "actions": [
+        "ACQUIRE"
+      ],
+      "fixtureReleased": false,
+      "releaseConfirmed": false,
+      "brokerCalls": 1,
+      "confirmations": 1,
+      "commitChecks": 1,
+      "retained": false
+    },
+    {
+      "mode": "leaseDrift",
+      "actions": [
+        "ACQUIRE",
+        "START_NATIVE",
+        "CLOSE_NATURAL"
+      ],
+      "fixtureReleased": false,
+      "releaseConfirmed": false,
+      "brokerCalls": 1,
+      "confirmations": 1,
+      "commitChecks": 2,
+      "retained": true
+    },
+    {
+      "mode": "lostBrokerResponse",
+      "actions": [
+        "ACQUIRE"
+      ],
+      "fixtureReleased": false,
+      "releaseConfirmed": false,
+      "brokerCalls": 1,
+      "confirmations": 1,
+      "commitChecks": 1,
+      "retained": false
+    },
+    {
+      "mode": "lostReleaseResponse",
+      "actions": [
+        "ACQUIRE",
+        "START_NATIVE",
+        "CLOSE_NATURAL",
+        "RELEASE"
+      ],
+      "fixtureReleased": true,
+      "releaseConfirmed": false,
+      "brokerCalls": 1,
+      "confirmations": 1,
+      "commitChecks": 2,
+      "retained": false
+    },
+    {
+      "mode": "slowPreflight",
+      "actions": [
+        "ACQUIRE",
+        "START_NATIVE",
+        "CLOSE_NATURAL",
+        "RELEASE"
+      ],
+      "fixtureReleased": true,
+      "releaseConfirmed": true,
+      "brokerCalls": 1,
+      "confirmations": 1,
+      "commitChecks": 2,
+      "retained": false
+    },
+    {
+      "mode": "profileDrift",
+      "actions": [
+        "ACQUIRE"
+      ],
+      "fixtureReleased": false,
+      "releaseConfirmed": false,
+      "brokerCalls": 1,
+      "confirmations": 1,
+      "commitChecks": 2,
+      "retained": false
+    }
+  ],
+  "actualR4LogicWithIsolatedState": true,
+  "actualInheritedChannel": true,
+  "realNtfsMarkers": true,
+  "simulatedInterprocessBrokerTransport": true,
+  "simulatedPjsrProduct": true,
+  "usesIsolatedRegistryOnly": true,
+  "pixInsightStarted": false,
+  "canonicalAdmissionRequested": false
+}

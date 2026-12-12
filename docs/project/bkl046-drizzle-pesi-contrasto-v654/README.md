@@ -1,0 +1,9 @@
+# BKL-046 — Quote dei fotogrammi in DrizzleIntegration
+
+Rianalisi v654 dei risultati nativi archiviati della build 1706. Il banco contiene due campi sintetici monocanale da 64 × 64 pixel e quattro fotogrammi per campo. Un campo introduce quattro perturbazioni da 1/16, una per fotogramma, in quattro coordinate distinte. Sono stati verificati lo SHA-256 dello ZIP, il manifesto interno e gli hash binari di 131.072 campioni Float32 nelle immagini integrate e nelle mappe dei pesi di 16 esecuzioni.
+
+- Con il rigetto disattivato, il rapporto tra la differenza nelle immagini integrate e l'ampiezza della perturbazione, corretta con il fattore XNML ove attivo, ricostruisce le quote 1/4 per pesi uguali e 1/15, 2/15, 4/15 e 8/15 per pesi configurati. Errore assoluto massimo 2.384E-07.
+- Con il rigetto attivato, il calo della mappa misura la quota del fotogramma escluso. La media ricalcolata sui tre superstiti coincide entro 1.49E-08 con il valore registrato ai quattro siti.
+- Il modello di copertura include anche sei siti con flag distinti e il sito senza esposizioni superstiti. Errore assoluto massimo delle mappe 6.755E-08. In ognuno degli otto confronti, i due endpoint coincidono negli altri 4.092 pixel.
+
+Il verificatore usa esclusivamente la libreria standard di Python e accetta come unico argomento il percorso dell'archivio riportato in riscontro.json. L'esperimento usa geometria fissa, rifiuti forniti e coefficienti XNML sintetici e costanti. Restano da qualificare la stima di pesi, rifiuti e normalizzazione su dati osservativi e il comportamento nella build 1719. Nuove esecuzioni native e chiusure scientifiche registrate in questo incremento pari a zero.

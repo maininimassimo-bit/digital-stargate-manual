@@ -1,0 +1,1 @@
+SELECT source_id,ra,dec,phot_g_mean_mag,unreliable_g_photometry,phot_variable_flag FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',83.91450788977377,-4.856028767031091,0.0166666667)) ORDER BY source_id

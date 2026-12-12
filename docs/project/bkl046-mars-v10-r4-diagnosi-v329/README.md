@@ -1,0 +1,9 @@
+# BKL-046 · Qualifica MARS ammessa e interrotta (v329)
+
+Su DSG-Shared, R4 ha ammesso la qualifica MARS 25a0aece-51b0-4f6f-a1af-a5f70d541408 e ha registrato il processo padre. L'orchestratore ha poi restituito MARS_OUTCOME_PARENT_EXIT. Manca lo stderr originale del padre. L'ispezione sotto blocco esclusivo ha trovato le tre identità di processo assenti, nessun PixInsight rilevato, nessuna directory della prova nativa e nessuna ricevuta di rilascio ordinario.
+
+Su una replica separata, il codice padre installato raggiunge il permesso di avvio e poi va in timeout sul sottoprocesso dell'inventario R4 quando eredita lo standard input del canale di controllo. Nel laboratorio, assegnare DEVNULL al solo sottoprocesso d'inventario consente di arrivare alla chiamata che creerebbe il processo nativo. Il laboratorio interrompe esplicitamente quella chiamata. Il risultato rende il timeout una spiegazione riproducibile, compatibile con le evidenze della VM.
+
+La candidata incorpora l'adattamento nello stesso sorgente che il pacchetto vincola tramite SHA-256. Conserva le due letture R4 dell'inventario, il timeout, il rifiuto se gli inventari differiscono e il rifiuto se PixInsight è già presente. La replica raggiunge il limite precedente all'avvio. Nelle tre prove negative, con PixInsight già rilevato, inventari discordanti e timeout, la catena si ferma prima della creazione. L'ingresso scientifico separato richiede un proprio collaudo.
+
+La riconciliazione è stata provata in una copia dello stato. L'interruzione simulata dopo la ricevuta lascia il record attivo al suo posto. Il completamento conserva l'identità NTFS dell'originale e la ripetizione produce la stessa ricevuta. La candidata ha la modalità canonica disabilitata. Per il registro reale è stata eseguita solo l'ispezione sotto blocco. La prenotazione rimane trattenuta e il pacchetto corretto non è ancora installato.

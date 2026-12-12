@@ -1,0 +1,308 @@
+{
+  "date": "2026-10-13",
+  "status": "REFERENCE_INTERVAL_CALIBRATION_ONLY",
+  "verification": {
+    "file": "Verifica-drizzle-interval-calibration-v1.json",
+    "sha256": "90315380f4fcb3431658d0dcfa54c6ce4c761c5cfde471da72ae1717430358f2"
+  },
+  "protocol": {
+    "status": "FROZEN_BEFORE_CALIBRATION_DRAWS",
+    "scope": "Statistical reference sub-study only: fixed ideal RGGB linear operator previously checked natively. Does not validate new native regimes or operational estimated uncertainty.",
+    "runnerSha256": "13106c1a6685c109eb86613372856d0e7998d294c1d73008527a212fcdb5ad7c",
+    "numpyVersion": "2.3.5",
+    "regimes": [
+      {
+        "id": "low_count",
+        "baseElectrons": [
+          1,
+          2,
+          3
+        ],
+        "readNoise": 0.2
+      },
+      {
+        "id": "read_mixed",
+        "baseElectrons": [
+          20,
+          25,
+          30
+        ],
+        "readNoise": 5
+      },
+      {
+        "id": "shot_mixed",
+        "baseElectrons": [
+          80,
+          100,
+          120
+        ],
+        "readNoise": 3
+      }
+    ],
+    "seeds": {
+      "calibration": {
+        "low_count_R": 11790190028166223594,
+        "low_count_G": 1446828038802672225,
+        "low_count_B": 575822265026418106,
+        "read_mixed_R": 12464300540289012109,
+        "read_mixed_G": 12076449230121343470,
+        "read_mixed_B": 9889543922126774537,
+        "shot_mixed_R": 8495154116241583285,
+        "shot_mixed_G": 10442421902370708446,
+        "shot_mixed_B": 12911573329700610530
+      },
+      "verification": {
+        "low_count_R": 11641955799432879837,
+        "low_count_G": 13849958849031868884,
+        "low_count_B": 16163071685446589566,
+        "read_mixed_R": 15591170948235550813,
+        "read_mixed_G": 10119208474283838759,
+        "read_mixed_B": 15497981317109517654,
+        "shot_mixed_R": 4785788825156155103,
+        "shot_mixed_G": 8493219214560088789,
+        "shot_mixed_B": 4068791167202766795
+      }
+    },
+    "replicatesPerCase": 32897,
+    "nominalCoverage": 0.95,
+    "calibrationRule": "rank ceil((N+1)*0.95) of absolute standardized residual with exact design mean/variance; freeze one width per regime/channel.",
+    "verificationRule": "Apply frozen widths and fixedGaussian1.9599639845400536 to new independent spatial families, report both coverages and simultaneous Hoeffding bounds. No threshold tuning or replacing failures.",
+    "calibrationStructure": "lambda=base*(1+0.15*X+0.1*Y), X=(sourceCenterX-shiftX-8)/8 and similarlyY.",
+    "verificationStructure": "lambda=base*(0.6+0.9*exp(-0.5*((X-0.2)/0.35)^2-0.5*((Y+0.15)/0.55)^2)); distinct spatial family.",
+    "precisionPlanning": {
+      "familyComparisons": 18,
+      "familyFailureProbability": 0.05,
+      "absoluteCoverageError": 0.01,
+      "inequality": "2*K*exp(-2*N*epsilon^2)<=alpha",
+      "notAcceptanceGate": true
+    },
+    "geometry": "16 half-pixel phases over2x2 Bayer period, scale2, square drop1, physical aperture[4,12)^2, exact transforms.",
+    "simulation": "Group independent Poisson variables with equal aperture weights; draw aggregate independent Gaussian read noise. Exact reference distribution, not stored pixel-level sensor frames or native PixInsight outputs.",
+    "accounting": "Count aggregate aperture trials separately from31232 development sensor realizations. Calibration and verification remain separate.",
+    "completeStudy": false,
+    "activatedInPortal": false
+  },
+  "frozenWidths": {
+    "status": "CALIBRATION_WIDTHS_FROZEN_BEFORE_VERIFICATION",
+    "protocolSha256": "651573f6d6c917e1d814f4a048dad003f12272c9e794f78ffc222f2a41546f37",
+    "cases": [
+      {
+        "id": "low_count_R",
+        "seed": 11790190028166223594,
+        "mean": 64.0,
+        "variance": 15.61625,
+        "groupWeights": [
+          0.0625,
+          0.125,
+          0.25
+        ],
+        "groupRates": [
+          4.0,
+          60.0,
+          225.0
+        ],
+        "readVariance": 0.6006250000000001,
+        "rank": 31254,
+        "calibratedAbsoluteZQuantile": 1.953064985757629,
+        "replicates": 32897,
+        "meanZ": 0.009036767957468599,
+        "varianceZ": 0.9843517295223834
+      },
+      {
+        "id": "low_count_G",
+        "seed": 1446828038802672225,
+        "mean": 128.0,
+        "variance": 15.3159375,
+        "groupWeights": [
+          0.03125,
+          0.0625,
+          0.125
+        ],
+        "groupRates": [
+          16.0,
+          240.0,
+          900.0
+        ],
+        "readVariance": 0.30031250000000004,
+        "rank": 31254,
+        "calibratedAbsoluteZQuantile": 1.9524903695078164,
+        "replicates": 32897,
+        "meanZ": -0.0005635237401399139,
+        "varianceZ": 0.9927502512026473
+      },
+      {
+        "id": "low_count_B",
+        "seed": 575822265026418106,
+        "mean": 192.0,
+        "variance": 45.6475,
+        "groupWeights": [
+          0.0625,
+          0.125,
+          0.25
+        ],
+        "groupRates": [
+          12.0,
+          180.0,
+          675.0
+        ],
+        "readVariance": 0.6006250000000001,
+        "rank": 31254,
+        "calibratedAbsoluteZQuantile": 1.9575913040296897,
+        "replicates": 32897,
+        "meanZ": 0.0009319408598887243,
+        "varianceZ": 1.0044461741845827
+      },
+      {
+        "id": "read_mixed_R",
+        "seed": 12464300540289012109,
+        "mean": 1280.0,
+        "variance": 675.703125,
+        "groupWeights": [
+          0.0625,
+          0.125,
+          0.25
+        ],
+        "groupRates": [
+          80.0,
+          1200.0,
+          4500.0
+        ],
+        "readVariance": 375.390625,
+        "rank": 31254,
+        "calibratedAbsoluteZQuantile": 1.9539564376189291,
+        "replicates": 32897,
+        "meanZ": 0.007056799477397805,
+        "varianceZ": 0.9909318465422463
+      },
+      {
+        "id": "read_mixed_G",
+        "seed": 12076449230121343470,
+        "mean": 1600.0,
+        "variance": 375.390625,
+        "groupWeights": [
+          0.03125,
+          0.0625,
+          0.125
+        ],
+        "groupRates": [
+          200.0,
+          3000.0,
+          11250.0
+        ],
+        "readVariance": 187.6953125,
+        "rank": 31254,
+        "calibratedAbsoluteZQuantile": 1.9622268766448308,
+        "replicates": 32897,
+        "meanZ": 0.008849280704107499,
+        "varianceZ": 1.0010791296410273
+      },
+      {
+        "id": "read_mixed_B",
+        "seed": 9889543922126774537,
+        "mean": 1920.0,
+        "variance": 825.859375,
+        "groupWeights": [
+          0.0625,
+          0.125,
+          0.25
+        ],
+        "groupRates": [
+          120.0,
+          1800.0,
+          6750.0
+        ],
+        "readVariance": 375.390625,
+        "rank": 31254,
+        "calibratedAbsoluteZQuantile": 1.9738714968916278,
+        "replicates": 32897,
+        "meanZ": 0.0017731266882519139,
+        "varianceZ": 1.0068366245660414
+      },
+      {
+        "id": "shot_mixed_R",
+        "seed": 8495154116241583285,
+        "mean": 5120.0,
+        "variance": 1336.390625,
+        "groupWeights": [
+          0.0625,
+          0.125,
+          0.25
+        ],
+        "groupRates": [
+          320.0,
+          4800.0,
+          18000.0
+        ],
+        "readVariance": 135.140625,
+        "rank": 31254,
+        "calibratedAbsoluteZQuantile": 1.9573483717412488,
+        "replicates": 32897,
+        "meanZ": -0.00827906154985555,
+        "varianceZ": 0.9913392850613583
+      },
+      {
+        "id": "shot_mixed_G",
+        "seed": 10442421902370708446,
+        "mean": 6400.0,
+        "variance": 818.3515625,
+        "groupWeights": [
+          0.03125,
+          0.0625,
+          0.125
+        ],
+        "groupRates": [
+          800.0,
+          12000.0,
+          45000.0
+        ],
+        "readVariance": 67.5703125,
+        "rank": 31254,
+        "calibratedAbsoluteZQuantile": 1.9554996565452625,
+        "replicates": 32897,
+        "meanZ": 0.004620621318005138,
+        "varianceZ": 0.9927949023112095
+      },
+      {
+        "id": "shot_mixed_B",
+        "seed": 12911573329700610530,
+        "mean": 7680.0,
+        "variance": 1937.015625,
+        "groupWeights": [
+          0.0625,
+          0.125,
+          0.25
+        ],
+        "groupRates": [
+          480.0,
+          7200.0,
+          27000.0
+        ],
+        "readVariance": 135.140625,
+        "rank": 31254,
+        "calibratedAbsoluteZQuantile": 1.9528951378001502,
+        "replicates": 32897,
+        "meanZ": -0.007915518825911277,
+        "varianceZ": 1.0045247399878583
+      }
+    ],
+    "limits": "Marginal rank calibration applies under exchangeability; deliberately different verification spatial families have no automatic guarantee."
+  },
+  "findings": [
+    "Protocol, generator hash, integer seeds, sample size, calibration rule and verification family were saved before calibration draws.",
+    "Nine regime/channel cases each use32897 independent aggregate aperture trials; total296073 calibration trials. Equal-weight independent Poisson sums and aggregate Gaussian noise reproduce the specified linear reference distribution.",
+    "Operator aperture mean/variance agrees with the earlier native-checked flat-field case; all calibration draws and empirical rank widths replay exactly.",
+    "Widths are frozen before independent verification. Calibration uses an affine expectation field; verification is reserved for a distinct curved spatial field and separate seed namespace.",
+    "Hoeffding union-bound planning targets simultaneous absolute coverage-estimation precision0.01 with failure probability0.05 for18 prespecified verification comparisons; this is not a scientific workflow acceptance tolerance."
+  ],
+  "limits": [
+    "Reference statistical simulation only: no new native images and no practical image-derived uncertainty estimator validated.",
+    "Native operator agreement in prior development does not prove every new noise regime on the installed backend.",
+    "Rank-based calibration has exchangeability guarantees only within matching distributions; verification spatial-family change must be measured rather than assumed valid.",
+    "Overall seven-family study remains incomplete; calibration of this sub-study does not close the campaign or train IA weights."
+  ],
+  "archive": "Prove-drizzle-interval-calibration-v1.zip",
+  "calibrationExecuted": "REFERENCE_SUBSTUDY_ONLY",
+  "verificationPartitionUsed": false,
+  "completeStudy": false,
+  "activatedInPortal": false
+}

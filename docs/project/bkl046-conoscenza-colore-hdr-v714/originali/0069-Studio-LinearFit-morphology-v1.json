@@ -1,0 +1,103 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_IN_RANGE_MORPHOLOGY_SENSITIVITY_NOT_GENERAL_ROBUSTNESS",
+  "verification": {
+    "file": "Verifica-LinearFit-morphology-v1.json",
+    "sha256": "86acb6de5678d7127c4f7d6ca6cca24c58bb8e41192062fb61ad51423769d5ed"
+  },
+  "findings": [
+    "Six deterministic Float64 mono cases: clean control, reference-only0.1 structure in1/6/16/32 of64 rows, and swapped reference/target for16 rows. All4096 samples strictly inside selection range and accepted according to native logs. All calls execute, references unchanged, outputs reopen exactly.",
+    "Control recovers truth within6.89e-9. For1/6/16-row cases, unchanged-region maximum error remains below8.65e-6; this is measured sensitivity, not proof of an internal robust estimator or a universal safe fraction.",
+    "For32 rows (50% field), applied slope is1.3239173 instead of2, intercept0.0683141 instead of-0.1. The unchanged-region mean bias is0.0493062 and maximum absolute bias0.1006810 in normalized units.",
+    "All outputs remain strictly inside0..1 and fit a single applied affine mapping to numerical precision, separating this observation from the prior clipping study.",
+    "The swapped16-row case preserves an approximately0.05 signal contribution from the distinct structure; affine matching cannot make physically differing morphology identical. No random fields generated."
+  ],
+  "metrics": [
+    {
+      "id": "control",
+      "structurePixels": 0,
+      "structureFraction": 0.0,
+      "swapped": false,
+      "recoveredAppliedSlope": 2.000000033508536,
+      "recoveredAppliedIntercept": -0.10000000149011606,
+      "maxAppliedAffineResidual": 8.326672684688674e-17,
+      "unchangedRegionMeanBias": 4.3738776674309536e-09,
+      "unchangedRegionMaxAbsBias": 6.887017844903198e-09,
+      "wholeImageMeanBias": 4.3738776674309536e-09,
+      "referenceResidualRMS": 4.608375555729427e-09
+    },
+    {
+      "id": "rows1",
+      "structurePixels": 64,
+      "structureFraction": 0.015625,
+      "swapped": false,
+      "recoveredAppliedSlope": 2.0000245625372624,
+      "recoveredAppliedIntercept": -0.10000428929924965,
+      "maxAppliedAffineResidual": 2.7755575615628914e-17,
+      "unchangedRegionMeanBias": 2.1740944213651823e-08,
+      "unchangedRegionMaxAbsBias": 1.851335065916615e-06,
+      "wholeImageMeanBias": 9.144771258724874e-09,
+      "referenceResidualRMS": 0.012500098096655008
+    },
+    {
+      "id": "rows6",
+      "structurePixels": 384,
+      "structureFraction": 0.09375,
+      "swapped": false,
+      "recoveredAppliedSlope": 2.000053795432437,
+      "recoveredAppliedIntercept": -0.10000905394554133,
+      "maxAppliedAffineResidual": 5.551115123125783e-17,
+      "unchangedRegionMeanBias": 3.90016912889329e-07,
+      "unchangedRegionMaxAbsBias": 4.394912567984299e-06,
+      "wholeImageMeanBias": 3.602551351862051e-07,
+      "referenceResidualRMS": 0.030618599659308576
+    },
+    {
+      "id": "rows16",
+      "structurePixels": 1024,
+      "structureFraction": 0.25,
+      "swapped": false,
+      "recoveredAppliedSlope": 2.0000872213470715,
+      "recoveredAppliedIntercept": -0.10001316294074059,
+      "maxAppliedAffineResidual": 2.7755575615628914e-17,
+      "unchangedRegionMeanBias": 2.145523892858905e-06,
+      "unchangedRegionMaxAbsBias": 8.642396027269683e-06,
+      "wholeImageMeanBias": 2.1007949969249434e-06,
+      "referenceResidualRMS": 0.049999016873024923
+    },
+    {
+      "id": "rows32",
+      "structurePixels": 2048,
+      "structureFraction": 0.5,
+      "swapped": false,
+      "recoveredAppliedSlope": 1.3239173052301971,
+      "recoveredAppliedIntercept": 0.06831406801939013,
+      "maxAppliedAffineResidual": 5.551115123125783e-17,
+      "unchangedRegionMeanBias": 0.04930617828619279,
+      "unchangedRegionMaxAbsBias": 0.10068103360853549,
+      "wholeImageMeanBias": 0.04999959643467464,
+      "referenceResidualRMS": 0.0573420997867964
+    },
+    {
+      "id": "rows16_swap",
+      "structurePixels": 1024,
+      "structureFraction": 0.25,
+      "swapped": true,
+      "recoveredAppliedSlope": 0.4999703298859615,
+      "recoveredAppliedIntercept": 0.05000598728656766,
+      "maxAppliedAffineResidual": 5.551115123125783e-17,
+      "unchangedRegionMeanBias": -1.4606728281379564e-06,
+      "unchangedRegionMaxAbsBias": 5.880759047727224e-06,
+      "wholeImageMeanBias": 0.012497828005207092,
+      "referenceResidualRMS": 0.024997847183730278
+    }
+  ],
+  "limitations": [
+    "Single structure amplitude, deterministic intensity layout and four selected areas only. No breakdown point, universal25% tolerance or noise robustness inferred.",
+    "No real passband, PSF, background or detector validation; normalized bias is not an absolute physical flux measurement.",
+    "Applied coefficients recovered from output samples; native internal fitting objective and implementation remain unproven."
+  ],
+  "archive": "Prove-LinearFit-morphology-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

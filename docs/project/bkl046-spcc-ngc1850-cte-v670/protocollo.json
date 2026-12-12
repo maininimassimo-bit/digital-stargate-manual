@@ -1,0 +1,29 @@
+{
+  "schema": "BKL046-NGC1850-CTE-domain-v670",
+  "measuredSha256": "2f1d3530cdb745aaea3554b26b4235b2543c02ee6dec77c98626d9fe7c880bcd",
+  "residualSha256": "3fefffb50057c97444ceb8398f2193653dbfc57f1414feacc437226b973b2d41",
+  "helperSha256": "73037c69449ef84f5084d7b26b4d4f0dbac70f0f37381b8164f3f248ba2864bb",
+  "measurementPlanSha256": "b93bfa5587f8d1db3f3b2685d803d9b4f3d8c84d75d67073b97dcefc6b10bbc4",
+  "imageReceiptSha256": "df0fa293abbd1f63c9d1f3c1b3854f02ec129620350e900764a107be8c9702c9",
+  "files": {
+    "ibch01ttq-raw.header": "8a72cd74412be4152856a1bcb41e3abc8e816d4b194f615a449dd3f153a3a915",
+    "2024_FLT_coefficients.txt": "6ad28b4b1c24523e5d8ec0ea8371ba22d5ad11e17cc7172b4768d00f2750c2e8",
+    "zcv20544i_pfl.fits": "11b815452dc50b00e2c87e3e20ae49e30b107d727cd5710b69599776e6a865ae",
+    "55515589i_drk.fits": "0d2a1ba77ffa24fa4b1fe5680014b7b16d99e370f47add325bc76b8f7270712a",
+    "zcv2054hi_pfl.fits": "4cff9330f8705e70ab59455c4835b6752b6532e8b1b133c779e2a5eb620c72e4",
+    "zcv2054di_pfl.fits": "a506c6c7bf773b4e9c176554b3f92a3c3b5257395a81e7034b87350f19a627a2",
+    "ibch01u9q-raw.header": "0d273f6e43f2b14ebe28c5df79fa2bbfa8d3f9e5802d6d7021e9a0ffd9d0a16c",
+    "ibch01tvq-raw.header": "e4a508988a5cbf27bcbebb66d8c8104a018033a6dd602fa00b959933898e31dc",
+    "coeffs_f502n_f606w_ngc104_2011.txt": "eed1792dc082afe0575b05b21832f968b96d817924ad118d85feec465e005e1e"
+  },
+  "cteDateOriginMjd": 55400,
+  "referenceDetectorRows": 2051,
+  "fluxInDomainElectrons": [
+    300,
+    25000
+  ],
+  "detectorBackground": "Reconstruct local pre-flat electrons/pixel from FLT annulus, divide PHTRATIO, multiply PFLTFILE and add calibrated dark. Report EXPTIME and DARKTIME alternatives; no post-flash or charge injection.",
+  "scenario": "Evaluate FLT 2024 F502N polynomial only when flux and measured background are inside stated domains. Filters, background and exposure mismatch are documented; never treat as an applied correction.",
+  "geometricalCoordinate": "Approximate UVIS2 parallel transfer distance equals science zero-based y minus LTV2, increasing away from amplifier C.",
+  "scope": "Report required differential loss if the other filter is lossless. Do not alter archived products, infer cause, or close criteria."
+}

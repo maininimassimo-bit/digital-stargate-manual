@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "label": "exact runtime and absent handoff",
+      "denied": true,
+      "reachedPythonParent": true,
+      "expectedError": "F06_HANDOFF_FRAME"
+    },
+    {
+      "label": "wrong Python version",
+      "denied": true,
+      "reachedPythonParent": false,
+      "expectedError": "BOOTSTRAP_RUNTIME"
+    },
+    {
+      "label": "wrong Python path",
+      "denied": true,
+      "reachedPythonParent": false,
+      "expectedError": "BOOTSTRAP_RUNTIME"
+    },
+    {
+      "label": "wrong Python hash",
+      "denied": true,
+      "reachedPythonParent": false,
+      "expectedError": "BOOTSTRAP_PIN_MISMATCH"
+    }
+  ],
+  "pythonSha256": "c42d93504af87179011bdf7cbd81a1fd1e834ce8df36e49e34f12148e32c368d",
+  "bootstrapManifestSha256": "328e5051702ebab71bca25341017008495d7774d177528f00181e72c1f787dab",
+  "coordinatorSpawned": false,
+  "admissionRequested": false,
+  "pixInsightStarted": false,
+  "wrongFreezerPythonPinRejectedWithoutPackage": true,
+  "launcherTestsPassed": 34
+}

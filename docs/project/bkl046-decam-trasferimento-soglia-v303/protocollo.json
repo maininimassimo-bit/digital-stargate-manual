@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_DECAM_S12_HELD_OUT_FIELD_SCREEN_V1",
+  "recoverySha256": "2d141a720bcc408f432b0d4f44516e756e67a7a92a8461dc70c935bce5bdf664",
+  "target": 0.05,
+  "method": "Use constant-background recoveries for both FWHMs and all v301 flux levels. For each train/test split, set B to the largest absolute difference between recovered and known injected flux in valid training injections. Keep the two FWHMs pooled because a production FWHM bin is not assumed.",
+  "acceptance": "Accept a valid test recovery only if measured aperture flux M is at least (1 + 1/target) times B. With |M-F| <= B the sufficient inequality B/(M-B) <= target follows. Score against known F only after the decision.",
+  "splits": "Both between-field directions; further diagnostic, leave one entire visit out within each field. No threshold adjustment after test outcomes.",
+  "endpoints": "Report B, threshold, accepted fraction among valid, false-safe count, training-bound violations, by-level counts and the lowest tested level at which all valid injections are accepted. Invalid injections are reported separately.",
+  "limits": "Empirical maxima from a small, correlated pilot are not probability bounds on unseen fields. This is a feasibility test on existing simulations, not production qualification."
+}

@@ -1,0 +1,61 @@
+{
+  "date": "2026-10-13",
+  "status": "WCS_TIME_AND_OBSERVER_ZERO_COORDINATE_CONTRACT_SOURCE_PREPARED",
+  "sources": [
+    {
+      "relativePath": "include/pjsr/astrometry/AstrometricMetadata.js",
+      "sha256": "f17828e28adae24179a942a33c3b539aee9e3143f4f921e6ac1ee62287324c06",
+      "reviewedLines": [
+        [
+          1,
+          695
+        ]
+      ],
+      "fullFileRead": false
+    },
+    {
+      "relativePath": "include/pjsr/astrometry/AstronomicalCatalogs.js",
+      "sha256": "cbc26a79f26a63bda25b2eca10ec07d490959750cd225492c971f6d1ccf665ce",
+      "reviewedLines": [
+        [
+          186,
+          273
+        ],
+        [
+          962,
+          1190
+        ],
+        [
+          4752,
+          4860
+        ]
+      ],
+      "fullFileRead": false
+    },
+    {
+      "relativePath": "doc/pjsr/objects/ObserverPosition/ObserverPosition.html",
+      "sha256": "12990fc0360af3bd7a8cd67ea0652724e57ede3b47236aaea3a37fa3c233941b",
+      "review": "FULL_EXTRACTED_TEXT_READ_NOT_RENDERED_LAYOUT"
+    },
+    {
+      "relativePath": "doc/pjsr/objects/View/View.html",
+      "sha256": "e356ea5dbd65e7f406054cc3016a508f80bd2bf079ca0ce2049ca64bfa5abf2f",
+      "reviewedLines": [
+        [
+          614,
+          641
+        ]
+      ],
+      "fullFileRead": false
+    }
+  ],
+  "findings": [
+    "OriginalWCSKeywords class emitsJulianmidpoint basedonstart/end/exposure;NativeImageWindow/FITS/XISF propertyfixtures canverifycontract.",
+    "ObserverPosition docs acceptlongitude/latitude in degrees,includingzero;selectedCatalog.newPosition checks truthiness for bothaxes.",
+    "SourceAstrometricMetadata ExtractMetadata sets topocentric when bothaxesnonnull,includingzero;fullconsumer connection remains tovalidate."
+  ],
+  "limitations": [
+    "No fullAstrometricMetadata/Catalog dependency closure read;nativecontract checks areprerequisites,notcelestial accuracy."
+  ],
+  "activatedInPortal": false
+}

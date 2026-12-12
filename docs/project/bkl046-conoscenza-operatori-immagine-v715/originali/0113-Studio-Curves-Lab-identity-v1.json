@@ -1,0 +1,109 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_EXACT_IDENTITY_BRANCH_SENSITIVITY",
+  "verification": {
+    "file": "Verifica-Curves-Lab-identity-v1.json",
+    "sha256": "59fa7a576b35ea8fc7475472b1c1a244f9d13b4d03c2d39543c0396fea2d0137"
+  },
+  "findings": [
+    "Six native Float64 gamma1 palette cases with fixed nonidentity a and c and three-point b close to identity; six separate RGBWS setups.26 checks pass,including raw finite pixels,unchanged alpha and identical inputs.",
+    "Exact b identity and requested midpoint increase 2^-54 both store midpoint0.5 and produce bit-identical output omitting c. The adjacent representable values above and below0.5 activate c and change output by approximately0.6306964484. Requested plus/minus1e-12 changes behave similarly.",
+    "Source Curve::IsIdentity compares point coordinates exactly; Labc initializes c conditionally on nonidentity b. The source-conditional model matches all six outputs within3.45e-15. This supports selected branch behavior,not full source/binary equivalence.",
+    "Tiny b perturbation is not an admitted workaround. Preserve exact stored parameters and actual component-effect tests. The prior failed joint ac reference and scoped separate a-then-c evidence remain valid records.",
+    "Extracted-archive replay exactly reproduces the complete analysis. No new random fields or scientific admission."
+  ],
+  "metrics": [
+    {
+      "case": "identity",
+      "requestedDelta": 0,
+      "storedDelta": 0,
+      "storedMidpoint": [
+        0.5,
+        0.5
+      ],
+      "bExactlyNonidentity": false,
+      "sourceBranchMaxError": 3.4416913763379853e-15,
+      "differenceFromOmittingC": 3.4416913763379853e-15,
+      "differenceFromApplyingC": 0.6306964484008379,
+      "maxDifferenceFromIdentityBOutput": 0.0
+    },
+    {
+      "case": "half_up",
+      "requestedDelta": 5.551115123125783e-17,
+      "storedDelta": 0,
+      "storedMidpoint": [
+        0.5,
+        0.5
+      ],
+      "bExactlyNonidentity": false,
+      "sourceBranchMaxError": 3.4416913763379853e-15,
+      "differenceFromOmittingC": 3.4416913763379853e-15,
+      "differenceFromApplyingC": 0.6306964484008379,
+      "maxDifferenceFromIdentityBOutput": 0.0
+    },
+    {
+      "case": "ulp_up",
+      "requestedDelta": 1.1102230246251565e-16,
+      "storedDelta": 1.1102230246251565e-16,
+      "storedMidpoint": [
+        0.5,
+        0.5000000000000001
+      ],
+      "bExactlyNonidentity": true,
+      "sourceBranchMaxError": 3.219646771412954e-15,
+      "differenceFromOmittingC": 0.6306964484008384,
+      "differenceFromApplyingC": 3.219646771412954e-15,
+      "maxDifferenceFromIdentityBOutput": 0.6306964484008382
+    },
+    {
+      "case": "ulp_down",
+      "requestedDelta": -5.551115123125783e-17,
+      "storedDelta": -5.551115123125783e-17,
+      "storedMidpoint": [
+        0.5,
+        0.49999999999999994
+      ],
+      "bExactlyNonidentity": true,
+      "sourceBranchMaxError": 2.9976021664879227e-15,
+      "differenceFromOmittingC": 0.6306964484008387,
+      "differenceFromApplyingC": 2.9976021664879227e-15,
+      "maxDifferenceFromIdentityBOutput": 0.6306964484008378
+    },
+    {
+      "case": "plus_12",
+      "requestedDelta": 1e-12,
+      "storedDelta": 9.999778782798785e-13,
+      "storedMidpoint": [
+        0.5,
+        0.500000000001
+      ],
+      "bExactlyNonidentity": true,
+      "sourceBranchMaxError": 2.886579864025407e-15,
+      "differenceFromOmittingC": 0.6306964483996398,
+      "differenceFromApplyingC": 2.886579864025407e-15,
+      "maxDifferenceFromIdentityBOutput": 0.630696448401547
+    },
+    {
+      "case": "minus_12",
+      "requestedDelta": -1e-12,
+      "storedDelta": -9.999778782798785e-13,
+      "storedMidpoint": [
+        0.5,
+        0.499999999999
+      ],
+      "bExactlyNonidentity": true,
+      "sourceBranchMaxError": 2.886579864025407e-15,
+      "differenceFromOmittingC": 0.6306964484020376,
+      "differenceFromApplyingC": 2.886579864025407e-15,
+      "maxDifferenceFromIdentityBOutput": 0.6306964484001294
+    }
+  ],
+  "limitations": [
+    "Selected palette,Float64,gamma1 and linear curves only. Other sample formats,working spaces,masks,preview and wider component combinations remain untested.",
+    "Binary point representability is distinct from meaningful chromatic adjustment. These cases do not establish workflow quality on astronomical masters.",
+    "Study and scientific campaign remain incomplete; no model training or portal activation."
+  ],
+  "archive": "Prove-Curves-Lab-identity-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

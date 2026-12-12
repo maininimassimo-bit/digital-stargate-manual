@@ -1,0 +1,7 @@
+# BKL-046 · Trasferimento tra visite GO-9433 del flusso forzato
+
+Ogni flusso della terza componente e stimato come mediana di una sola visita e durata. Si applica poi alla visita opposta mantenendo fisso quel flusso e riottimizzando gli altri parametri lineari. Il residuo risultante viene confrontato con quello ottenuto imponendo flusso zero. Il calcolo usa la curvatura del fit pesato gia archiviato, verificata contro la differenza di chi quadro fra il modello libero e il modello nullo. Si ripete scambiando le visite e le durate. Le due repliche producono lo stesso rapporto.
+
+Nel modello con termini di centratura, le previsioni dal flusso delle pose da 10 s migliorano tutte e 12 le misure lunghe del controllo HSC e nessuna delle 24 misure lunghe dei quattro casi irrisolti. La riduzione mediana del residuo e del 24,40% per il controllo e il residuo cresce dello 0,30% negli irrisolti. Trasferendo solo fra pose lunghe, 15/24 misure irrisolte migliorano, ma in nessuna delle quattro occorrenze migliorano tutte le misure delle due visite. La riduzione mediana negli irrisolti e dello 0,024%, contro il 25,43% nel controllo.
+
+La verifica misura la trasferibilita di un flusso firmato, anche negativo. I fit restano condizionati all'astrometria e all'ePSF adottate. Le ripetizioni delle stesse sorgenti non consentono di stimare un tasso di falsi sdoppiamenti o di escludere un compagno debole. La discordanza fra pose corte e lunghe resta una limitazione empirica. Nessuna esecuzione PixInsight e nessuna chiusura scientifica.

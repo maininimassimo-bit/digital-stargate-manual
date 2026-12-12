@@ -1,0 +1,53 @@
+﻿{
+    "host":  "DSG-SHARED",
+    "from":  "2026-12-02T06:50:35.0000000Z",
+    "to":  "2026-12-02T08:04:24.0000000Z",
+    "security":  {
+                     "enabledNow":  true,
+                     "oldestUtc":  "2026-11-25T19:29:37.7809007Z",
+                     "filteredCount":  0,
+                     "countsById":  [
+
+                                    ],
+                     "matches":  [
+
+                                 ]
+                 },
+    "sysmon":  {
+                   "errorId":  "NoMatchingLogsFound,Microsoft.PowerShell.Commands.GetWinEventCommand",
+                   "error":  "Impossibile trovare un registro eventi corrispondente a \"Microsoft-Windows-Sysmon/Operational\" nel computer localhost."
+               },
+    "system":  {
+                   "enabledNow":  true,
+                   "oldestUtc":  "2026-11-18T23:35:17.1526723Z",
+                   "filteredCount":  6,
+                   "countsById":  [
+                                      {
+                                          "id":  7040,
+                                          "count":  5
+                                      },
+                                      {
+                                          "id":  7045,
+                                          "count":  1
+                                      }
+                                  ],
+                   "matches":  [
+                                   {
+                                       "record":  4355,
+                                       "id":  7040,
+                                       "utc":  "2026-12-02T06:50:41.0629823Z",
+                                       "issuer":  true,
+                                       "control":  false,
+                                       "transition":  false
+                                   },
+                                   {
+                                       "record":  4354,
+                                       "id":  7045,
+                                       "utc":  "2026-12-02T06:50:41.0544435Z",
+                                       "issuer":  true,
+                                       "control":  true,
+                                       "transition":  false
+                                   }
+                               ]
+               }
+}

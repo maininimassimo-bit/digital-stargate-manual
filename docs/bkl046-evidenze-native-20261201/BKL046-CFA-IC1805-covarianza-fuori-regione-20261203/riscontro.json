@@ -1,0 +1,5887 @@
+{
+  "schema": "BKL046_IC1805_CFA_HELD_OUT_APERTURE_COVARIANCE_V1",
+  "reconstructedExactRegionalBaseline": true,
+  "trainingAndTestTracksDisjoint": true,
+  "sourceReceiptSha256": "e538a58028adee50f3075e64a11c4ccd24e23b129978fe55b780f683f506e7c3",
+  "m8BilinearReceiptSha256": "218ffd7a24a87da24798e76ee6165f212b96029394a11cbcb89ff6425690b15b",
+  "rows": [
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 38.63811002855647,
+      "testMeanMinusTrainingAdu": -2.396099768033033,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 32.30919240177709,
+          "predictedToObservedRatio": 0.8362001241235186,
+          "absLogScaleError": 0.1788873116220864,
+          "fractionWithinNormal95": 0.8958333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 49.75302174593463,
+          "predictedToObservedRatio": 1.2876670652152347,
+          "absLogScaleError": 0.2528321045282062,
+          "fractionWithinNormal95": 0.9791666666666666
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 55.09043485185805,
+          "predictedToObservedRatio": 1.4258056310503302,
+          "absLogScaleError": 0.35473700909065364,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 59.90719047399508,
+      "testMeanMinusTrainingAdu": -8.66538772183995,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 70.35920741811769,
+          "predictedToObservedRatio": 1.1744701572786942,
+          "absLogScaleError": 0.1608171159210474,
+          "fractionWithinNormal95": 0.9583333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 104.24066376160476,
+          "predictedToObservedRatio": 1.7400359278550086,
+          "absLogScaleError": 0.5539057612058004,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 100.73112124332619,
+          "predictedToObservedRatio": 1.681452934886877,
+          "absLogScaleError": 0.5196582618492068,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 39.920048184409424,
+      "testMeanMinusTrainingAdu": -1.2153560546775697,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 33.227099188471016,
+          "predictedToObservedRatio": 0.832341159383863,
+          "absLogScaleError": 0.18351287487098913,
+          "fractionWithinNormal95": 0.9375
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 48.829536446146776,
+          "predictedToObservedRatio": 1.2231833043031473,
+          "absLogScaleError": 0.20145672634331457,
+          "fractionWithinNormal95": 0.9791666666666666
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 63.69855065258714,
+      "testMeanMinusTrainingAdu": -4.878003816278813,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 70.59621040328793,
+          "predictedToObservedRatio": 1.1082859763689246,
+          "absLogScaleError": 0.10281465643864865,
+          "fractionWithinNormal95": 0.9583333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 92.89945370166764,
+          "predictedToObservedRatio": 1.4584233510797235,
+          "absLogScaleError": 0.37735595569113645,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 41.23308536123337,
+      "testMeanMinusTrainingAdu": -0.5442535827481634,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 35.53404003934815,
+          "predictedToObservedRatio": 0.8617846500702718,
+          "absLogScaleError": 0.14874986543469074,
+          "fractionWithinNormal95": 0.9375
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 48.34737843257341,
+          "predictedToObservedRatio": 1.1725384605351112,
+          "absLogScaleError": 0.15917102296246,
+          "fractionWithinNormal95": 0.9791666666666666
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 65.0858242837504,
+      "testMeanMinusTrainingAdu": -3.7951239911227796,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 76.61735270684505,
+          "predictedToObservedRatio": 1.1771741934591073,
+          "absLogScaleError": 0.1631168151687523,
+          "fractionWithinNormal95": 0.9791666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 93.84808103780243,
+          "predictedToObservedRatio": 1.441912767804232,
+          "absLogScaleError": 0.365970543138498,
+          "fractionWithinNormal95": 0.9791666666666666
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 42.49326373882151,
+      "testMeanMinusTrainingAdu": -1.1888690128229764,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 31.297850701147,
+          "predictedToObservedRatio": 0.7365367577674089,
+          "absLogScaleError": 0.30579613561146435,
+          "fractionWithinNormal95": 0.84375
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 48.60267099978947,
+          "predictedToObservedRatio": 1.1437735472266501,
+          "absLogScaleError": 0.1343329251348171,
+          "fractionWithinNormal95": 0.96875
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 53.365995151271015,
+          "predictedToObservedRatio": 1.2558695297983493,
+          "absLogScaleError": 0.22782818510127573,
+          "fractionWithinNormal95": 0.96875
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 80.75144708576603,
+      "testMeanMinusTrainingAdu": 1.401982106772282,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 67.97057359400873,
+          "predictedToObservedRatio": 0.8417257652586367,
+          "absLogScaleError": 0.1723010122569496,
+          "fractionWithinNormal95": 0.90625
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 99.74612882782502,
+          "predictedToObservedRatio": 1.2352240415194635,
+          "absLogScaleError": 0.2112523637643288,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 97.31138739225565,
+          "predictedToObservedRatio": 1.2050729851181654,
+          "absLogScaleError": 0.18654013367120986,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 42.73720409251508,
+      "testMeanMinusTrainingAdu": -2.3580427713769434,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 32.21801921631534,
+          "predictedToObservedRatio": 0.7538635224375371,
+          "absLogScaleError": 0.2825439320822651,
+          "fractionWithinNormal95": 0.875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 47.90386777626129,
+          "predictedToObservedRatio": 1.1208938159024562,
+          "absLogScaleError": 0.11412641694739904,
+          "fractionWithinNormal95": 0.96875
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 84.11807414705237,
+      "testMeanMinusTrainingAdu": 1.8580216095326136,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 68.25367190066974,
+          "predictedToObservedRatio": 0.8114031686145238,
+          "absLogScaleError": 0.20899022309722318,
+          "fractionWithinNormal95": 0.90625
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 88.80513729785685,
+          "predictedToObservedRatio": 1.0557200482575329,
+          "absLogScaleError": 0.05422304432058057,
+          "fractionWithinNormal95": 0.96875
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 42.50452505190224,
+      "testMeanMinusTrainingAdu": -2.926916956620742,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 34.48412243450413,
+          "predictedToObservedRatio": 0.8113047350228145,
+          "absLogScaleError": 0.20911154325793643,
+          "fractionWithinNormal95": 0.90625
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 47.70659364531532,
+          "predictedToObservedRatio": 1.1223885830287679,
+          "absLogScaleError": 0.11545907782705246,
+          "fractionWithinNormal95": 0.96875
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 81.57083404858791,
+      "testMeanMinusTrainingAdu": 0.6513061941790879,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 74.08885242924667,
+          "predictedToObservedRatio": 0.9082762643460949,
+          "absLogScaleError": 0.09620669076951034,
+          "fractionWithinNormal95": 0.9375
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 90.25440972195695,
+          "predictedToObservedRatio": 1.1064544181097453,
+          "absLogScaleError": 0.1011606850013797,
+          "fractionWithinNormal95": 0.96875
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 52.5368418367516,
+      "testMeanMinusTrainingAdu": 1.7765561042565028,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 23.775561602038,
+          "predictedToObservedRatio": 0.4525502632213049,
+          "absLogScaleError": 0.7928564430688548,
+          "fractionWithinNormal95": 0.7666666666666667
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 43.38758134355836,
+          "predictedToObservedRatio": 0.8258505807862823,
+          "absLogScaleError": 0.19134141675648225,
+          "fractionWithinNormal95": 0.925
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 40.53973281707188,
+          "predictedToObservedRatio": 0.7716438864566986,
+          "absLogScaleError": 0.2592321223561148,
+          "fractionWithinNormal95": 0.9166666666666666
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 114.7953071756015,
+      "testMeanMinusTrainingAdu": 1.5242680298709672,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 51.19186249048067,
+          "predictedToObservedRatio": 0.4459403763968581,
+          "absLogScaleError": 0.8075700211075754,
+          "fractionWithinNormal95": 0.7833333333333333
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 79.46887470854546,
+          "predictedToObservedRatio": 0.6922658831948812,
+          "absLogScaleError": 0.36778517288965074,
+          "fractionWithinNormal95": 0.9333333333333333
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 73.28982085537889,
+          "predictedToObservedRatio": 0.6384391719364279,
+          "absLogScaleError": 0.44872887517941584,
+          "fractionWithinNormal95": 0.9083333333333333
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 52.363049582004216,
+      "testMeanMinusTrainingAdu": 2.3679594958167014,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 24.477390817468198,
+          "predictedToObservedRatio": 0.46745541011958985,
+          "absLogScaleError": 0.760451314225639,
+          "fractionWithinNormal95": 0.7166666666666667
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 42.327648960222476,
+          "predictedToObservedRatio": 0.8083495766214762,
+          "absLogScaleError": 0.21276066969110563,
+          "fractionWithinNormal95": 0.9166666666666666
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 103.26469062672491,
+      "testMeanMinusTrainingAdu": 2.197157534609439,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 52.08709942357391,
+          "predictedToObservedRatio": 0.5044037715839896,
+          "absLogScaleError": 0.6843781975521795,
+          "fractionWithinNormal95": 0.825
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 72.46091647549017,
+          "predictedToObservedRatio": 0.7017008043670764,
+          "absLogScaleError": 0.354248170412628,
+          "fractionWithinNormal95": 0.925
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 51.89533986246326,
+      "testMeanMinusTrainingAdu": 2.482011611458656,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 24.777486175648953,
+          "predictedToObservedRatio": 0.47745108214564197,
+          "absLogScaleError": 0.7392935700775674,
+          "fractionWithinNormal95": 0.7166666666666667
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 42.41774139728331,
+          "predictedToObservedRatio": 0.8173709144154724,
+          "absLogScaleError": 0.20166229153438828,
+          "fractionWithinNormal95": 0.925
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 106.18545536285126,
+      "testMeanMinusTrainingAdu": 2.360513388117772,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 52.9733503541852,
+          "predictedToObservedRatio": 0.49887576573615944,
+          "absLogScaleError": 0.6953981806885149,
+          "fractionWithinNormal95": 0.8416666666666667
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 71.00778100833425,
+          "predictedToObservedRatio": 0.6687147572677469,
+          "absLogScaleError": 0.4023976815732985,
+          "fractionWithinNormal95": 0.925
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 48.21677276108234,
+      "testMeanMinusTrainingAdu": 0.30813192379381915,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 32.20852164235385,
+          "predictedToObservedRatio": 0.6679941397560855,
+          "absLogScaleError": 0.40347587830420406,
+          "fractionWithinNormal95": 0.8214285714285714
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 47.81240852750582,
+          "predictedToObservedRatio": 0.9916136188628764,
+          "absLogScaleError": 0.008421744685003478,
+          "fractionWithinNormal95": 0.9107142857142857
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 54.91878104372424,
+          "predictedToObservedRatio": 1.1389974463004988,
+          "absLogScaleError": 0.1301484424085359,
+          "fractionWithinNormal95": 0.9464285714285714
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 93.28946399203785,
+      "testMeanMinusTrainingAdu": 4.606229377322512,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 69.06901791501824,
+          "predictedToObservedRatio": 0.740373188561928,
+          "absLogScaleError": 0.3006009110374312,
+          "fractionWithinNormal95": 0.8928571428571429
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 98.76886250810266,
+          "predictedToObservedRatio": 1.058735448587554,
+          "absLogScaleError": 0.05707522293459329,
+          "fractionWithinNormal95": 0.9464285714285714
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 98.88399646701565,
+          "predictedToObservedRatio": 1.0599696068084954,
+          "absLogScaleError": 0.058240234890728396,
+          "fractionWithinNormal95": 0.9464285714285714
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 44.784167795011626,
+      "testMeanMinusTrainingAdu": -0.8579047800533739,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 33.40316363839467,
+          "predictedToObservedRatio": 0.745869919728984,
+          "absLogScaleError": 0.29320406431913343,
+          "fractionWithinNormal95": 0.875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 47.98297890963832,
+          "predictedToObservedRatio": 1.0714272760246089,
+          "absLogScaleError": 0.06899166244252215,
+          "fractionWithinNormal95": 0.9464285714285714
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 73.61822881300546,
+      "testMeanMinusTrainingAdu": -0.04231426430608298,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 70.07120703998281,
+          "predictedToObservedRatio": 0.951818702647244,
+          "absLogScaleError": 0.04938070072221765,
+          "fractionWithinNormal95": 0.9285714285714286
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 91.88216551605966,
+          "predictedToObservedRatio": 1.2480898684678445,
+          "absLogScaleError": 0.22161427734490108,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 44.086260398692765,
+      "testMeanMinusTrainingAdu": -1.258255444981262,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 35.78053158395126,
+          "predictedToObservedRatio": 0.8116027819182462,
+          "absLogScaleError": 0.20874424334013925,
+          "fractionWithinNormal95": 0.8928571428571429
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 47.911577114520256,
+          "predictedToObservedRatio": 1.0867689089805612,
+          "absLogScaleError": 0.08320899030342792,
+          "fractionWithinNormal95": 0.9464285714285714
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 70.71179274031397,
+      "testMeanMinusTrainingAdu": -0.4733592291596338,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 76.19291998262449,
+          "predictedToObservedRatio": 1.0775136229743139,
+          "absLogScaleError": 0.07465618604745587,
+          "fractionWithinNormal95": 0.9464285714285714
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 93.71687487241768,
+          "predictedToObservedRatio": 1.3253358632355552,
+          "absLogScaleError": 0.2816659090043421,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 41.287202433330044,
+      "testMeanMinusTrainingAdu": -4.233020166237178,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 32.35635755261832,
+          "predictedToObservedRatio": 0.7836897548306132,
+          "absLogScaleError": 0.24374205782921837,
+          "fractionWithinNormal95": 0.8333333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 50.25820445499038,
+          "predictedToObservedRatio": 1.2172828744245041,
+          "absLogScaleError": 0.19662122284230005,
+          "fractionWithinNormal95": 0.9791666666666666
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 54.92510390060354,
+          "predictedToObservedRatio": 1.3303178869843695,
+          "absLogScaleError": 0.2854179264448634,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 64.12897950897265,
+      "testMeanMinusTrainingAdu": -11.973776392520877,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 70.27915447090558,
+          "predictedToObservedRatio": 1.0959032095789458,
+          "absLogScaleError": 0.09157887219808258,
+          "fractionWithinNormal95": 0.9375
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 104.69893765669538,
+          "predictedToObservedRatio": 1.6326306524501355,
+          "absLogScaleError": 0.4901926110947692,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 101.28573705821151,
+          "predictedToObservedRatio": 1.5794066556764723,
+          "absLogScaleError": 0.4570492421262015,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 41.86316655027566,
+      "testMeanMinusTrainingAdu": -3.2355057595638312,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 33.27122008250821,
+          "predictedToObservedRatio": 0.7947611904262203,
+          "absLogScaleError": 0.22971359885471915,
+          "fractionWithinNormal95": 0.8958333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 49.78657527422776,
+          "predictedToObservedRatio": 1.1892692162795775,
+          "absLogScaleError": 0.17333901451762213,
+          "fractionWithinNormal95": 0.9791666666666666
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 67.12994058819565,
+      "testMeanMinusTrainingAdu": -8.2367531375728,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 70.50991560688433,
+          "predictedToObservedRatio": 1.050349739461605,
+          "absLogScaleError": 0.049123193910399925,
+          "fractionWithinNormal95": 0.9375
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 94.91503094365753,
+          "predictedToObservedRatio": 1.4139001183675663,
+          "absLogScaleError": 0.3463519273327251,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 42.96691955675499,
+      "testMeanMinusTrainingAdu": -2.5018435159992767,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 35.57431318965039,
+          "predictedToObservedRatio": 0.8279465588092787,
+          "absLogScaleError": 0.18880666918070532,
+          "fractionWithinNormal95": 0.9166666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 49.50763704090455,
+          "predictedToObservedRatio": 1.1522268189487015,
+          "absLogScaleError": 0.14169643434164772,
+          "fractionWithinNormal95": 0.9791666666666666
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 69.22219523916172,
+      "testMeanMinusTrainingAdu": -6.974559265221405,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 76.46886897707213,
+          "predictedToObservedRatio": 1.1046871413550705,
+          "absLogScaleError": 0.0995621648854406,
+          "fractionWithinNormal95": 0.9791666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 95.96896095728016,
+          "predictedToObservedRatio": 1.386390024553667,
+          "absLogScaleError": 0.3267032641781883,
+          "fractionWithinNormal95": 0.9791666666666666
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 43.30083603248377,
+      "testMeanMinusTrainingAdu": -2.3121116720482897,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 31.40539062832212,
+          "predictedToObservedRatio": 0.7252837013299737,
+          "absLogScaleError": 0.3211923884908317,
+          "fractionWithinNormal95": 0.84375
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 49.454499140208625,
+          "predictedToObservedRatio": 1.14211418696647,
+          "absLogScaleError": 0.1328810948223944,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 53.31083205192385,
+          "predictedToObservedRatio": 1.2311732736968566,
+          "absLogScaleError": 0.20796759578324997,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 84.5353220858226,
+      "testMeanMinusTrainingAdu": -1.755293702621076,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 67.94594286234984,
+          "predictedToObservedRatio": 0.8037580171915503,
+          "absLogScaleError": 0.21845702874717776,
+          "fractionWithinNormal95": 0.875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 100.36631730006795,
+          "predictedToObservedRatio": 1.187270774199846,
+          "absLogScaleError": 0.1716572060407748,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 97.92313175562244,
+          "predictedToObservedRatio": 1.1583694169427563,
+          "absLogScaleError": 0.147013341180941,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 43.37739164419611,
+      "testMeanMinusTrainingAdu": -3.611527269471978,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 32.34605928014132,
+          "predictedToObservedRatio": 0.7456893569226221,
+          "absLogScaleError": 0.2934461771336496,
+          "fractionWithinNormal95": 0.875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 49.080044490976825,
+          "predictedToObservedRatio": 1.1314660156045535,
+          "absLogScaleError": 0.12351415082339115,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 87.27941813893081,
+      "testMeanMinusTrainingAdu": -1.407994217852794,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 68.26343439108491,
+          "predictedToObservedRatio": 0.7821252231817544,
+          "absLogScaleError": 0.24574041931060003,
+          "fractionWithinNormal95": 0.875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 90.91164168915859,
+          "predictedToObservedRatio": 1.0416160376372585,
+          "absLogScaleError": 0.04077338947081703,
+          "fractionWithinNormal95": 0.96875
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 43.13928567208548,
+      "testMeanMinusTrainingAdu": -4.493058036234386,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 34.59079438270766,
+          "predictedToObservedRatio": 0.8018397579793638,
+          "absLogScaleError": 0.22084649409715443,
+          "fractionWithinNormal95": 0.90625
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 49.031678643336626,
+          "predictedToObservedRatio": 1.1365899522778606,
+          "absLogScaleError": 0.12803250968507962,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 85.0480322602553,
+      "testMeanMinusTrainingAdu": -3.2075971850126095,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 74.0265255634584,
+          "predictedToObservedRatio": 0.8704084456290534,
+          "absLogScaleError": 0.13879269976915484,
+          "fractionWithinNormal95": 0.9375
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 92.52487030819753,
+          "predictedToObservedRatio": 1.0879131221409377,
+          "absLogScaleError": 0.08426129427208935,
+          "fractionWithinNormal95": 0.96875
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 53.53094456215002,
+      "testMeanMinusTrainingAdu": 2.127641770865602,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 24.029508049860894,
+          "predictedToObservedRatio": 0.4488900438131139,
+          "absLogScaleError": 0.8009773125154741,
+          "fractionWithinNormal95": 0.775
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 44.08617313879011,
+          "predictedToObservedRatio": 0.8235642673483106,
+          "absLogScaleError": 0.1941136906993854,
+          "fractionWithinNormal95": 0.925
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 40.79022875713638,
+          "predictedToObservedRatio": 0.7619934430594341,
+          "absLogScaleError": 0.27181732824139243,
+          "fractionWithinNormal95": 0.9166666666666666
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 115.59944290269918,
+      "testMeanMinusTrainingAdu": 3.211762883310744,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 51.33371547836043,
+          "predictedToObservedRatio": 0.4440654227163392,
+          "absLogScaleError": 0.811783378944407,
+          "fractionWithinNormal95": 0.7916666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 80.60441424512913,
+          "predictedToObservedRatio": 0.6972733797080182,
+          "absLogScaleError": 0.36057772172365915,
+          "fractionWithinNormal95": 0.925
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 73.98172683359063,
+          "predictedToObservedRatio": 0.6399834201265272,
+          "absLogScaleError": 0.44631300901628834,
+          "fractionWithinNormal95": 0.9166666666666666
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 53.98980077974311,
+      "testMeanMinusTrainingAdu": 2.970928523138115,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 24.746685419141684,
+          "predictedToObservedRatio": 0.4583585244201642,
+          "absLogScaleError": 0.7801035966886835,
+          "fractionWithinNormal95": 0.7083333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 42.89805779551406,
+          "predictedToObservedRatio": 0.7945585495031007,
+          "absLogScaleError": 0.22996860219876208,
+          "fractionWithinNormal95": 0.925
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 106.16973505096014,
+      "testMeanMinusTrainingAdu": 4.290993037135525,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 52.24920370272805,
+          "predictedToObservedRatio": 0.49212898268653577,
+          "absLogScaleError": 0.7090144369157559,
+          "fractionWithinNormal95": 0.7916666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 73.87373772955243,
+          "predictedToObservedRatio": 0.6958078749475447,
+          "absLogScaleError": 0.3626816984962854,
+          "fractionWithinNormal95": 0.925
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 53.536681500373064,
+      "testMeanMinusTrainingAdu": 3.4433633105183983,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 25.02168985539406,
+          "predictedToObservedRatio": 0.4673746887957503,
+          "absLogScaleError": 0.7606240115406567,
+          "fractionWithinNormal95": 0.7166666666666667
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 43.251279092203276,
+          "predictedToObservedRatio": 0.8078812111636371,
+          "absLogScaleError": 0.2133402471555242,
+          "fractionWithinNormal95": 0.9083333333333333
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 108.59268451005279,
+      "testMeanMinusTrainingAdu": 5.130279758111259,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 53.04883105068211,
+          "predictedToObservedRatio": 0.4885120143223939,
+          "absLogScaleError": 0.7163912134877248,
+          "fractionWithinNormal95": 0.8166666666666667
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 73.46534316890833,
+          "predictedToObservedRatio": 0.6765220281676285,
+          "absLogScaleError": 0.39079026993892757,
+          "fractionWithinNormal95": 0.925
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 47.37111453959089,
+      "testMeanMinusTrainingAdu": 2.152908580752456,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 32.22284185152498,
+          "predictedToObservedRatio": 0.6802213155570662,
+          "absLogScaleError": 0.3853370697094119,
+          "fractionWithinNormal95": 0.8214285714285714
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 49.11534924218458,
+          "predictedToObservedRatio": 1.0368206388966408,
+          "absLogScaleError": 0.0361589527609552,
+          "fractionWithinNormal95": 0.9464285714285714
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 54.69846022654388,
+          "predictedToObservedRatio": 1.1546796134768813,
+          "absLogScaleError": 0.14382291456466983,
+          "fractionWithinNormal95": 0.9642857142857143
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 91.07853310907424,
+      "testMeanMinusTrainingAdu": 7.117157009614729,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 68.97265982935666,
+          "predictedToObservedRatio": 0.757287776547258,
+          "absLogScaleError": 0.2780119438255073,
+          "fractionWithinNormal95": 0.8928571428571429
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 100.48948597314934,
+          "predictedToObservedRatio": 1.1033278923454408,
+          "absLogScaleError": 0.09833096929973638,
+          "fractionWithinNormal95": 0.9464285714285714
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 99.40282776984394,
+          "predictedToObservedRatio": 1.0913968898774495,
+          "absLogScaleError": 0.08745842610261145,
+          "fractionWithinNormal95": 0.9464285714285714
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 44.1735147516029,
+      "testMeanMinusTrainingAdu": 0.8665324529862861,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 33.40157937200737,
+          "predictedToObservedRatio": 0.7561449334478267,
+          "absLogScaleError": 0.2795222102669685,
+          "fractionWithinNormal95": 0.875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 49.5463922369674,
+          "predictedToObservedRatio": 1.1216311972361117,
+          "absLogScaleError": 0.11478405185083226,
+          "fractionWithinNormal95": 0.9642857142857143
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 72.23761552216014,
+      "testMeanMinusTrainingAdu": 1.9910035279503422,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 70.01270544000751,
+          "predictedToObservedRatio": 0.969200117334021,
+          "absLogScaleError": 0.03128416897701989,
+          "fractionWithinNormal95": 0.9285714285714286
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 94.89757216687553,
+          "predictedToObservedRatio": 1.3136863873609457,
+          "absLogScaleError": 0.27283722137900523,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 44.25991600236107,
+      "testMeanMinusTrainingAdu": 0.08829968212541228,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 35.766499583266416,
+          "predictedToObservedRatio": 0.808101388655108,
+          "absLogScaleError": 0.21306774732432784,
+          "fractionWithinNormal95": 0.8928571428571429
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 49.45073522736415,
+          "predictedToObservedRatio": 1.1172803677423648,
+          "absLogScaleError": 0.11089748925627291,
+          "fractionWithinNormal95": 0.9464285714285714
+        }
+      }
+    },
+    {
+      "parity": "B",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 71.11436356948784,
+      "testMeanMinusTrainingAdu": 0.7946330958718892,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 76.10659315631472,
+          "predictedToObservedRatio": 1.070200017777686,
+          "absLogScaleError": 0.06784556350662194,
+          "fractionWithinNormal95": 0.9642857142857143
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 96.55913574997386,
+          "predictedToObservedRatio": 1.3578007438064637,
+          "absLogScaleError": 0.30586629068792837,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 36.79858321439734,
+      "testMeanMinusTrainingAdu": 7.956395279571492,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 33.40427031273845,
+          "predictedToObservedRatio": 0.9077596851519306,
+          "absLogScaleError": 0.09677559934011427,
+          "fractionWithinNormal95": 0.9375
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 66.25405099643271,
+          "predictedToObservedRatio": 1.8004511372196255,
+          "absLogScaleError": 0.5880372652879,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 56.86142663217949,
+          "predictedToObservedRatio": 1.5452069526941086,
+          "absLogScaleError": 0.43515785134303775,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 57.44180494973784,
+      "testMeanMinusTrainingAdu": 19.056718618182998,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 73.25920319920301,
+          "predictedToObservedRatio": 1.275363879378539,
+          "absLogScaleError": 0.2432315334838256,
+          "fractionWithinNormal95": 0.9791666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 125.58330977122286,
+          "predictedToObservedRatio": 2.1862702587620553,
+          "absLogScaleError": 0.7821970137512202,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 91.65960496038834,
+          "predictedToObservedRatio": 1.5956950698292196,
+          "absLogScaleError": 0.467309421769272,
+          "fractionWithinNormal95": 0.9791666666666666
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 42.78619924833172,
+      "testMeanMinusTrainingAdu": 12.032684001489503,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 33.73431993130757,
+          "predictedToObservedRatio": 0.7884392753727221,
+          "absLogScaleError": 0.23769988838841127,
+          "fractionWithinNormal95": 0.8958333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 65.11667381242451,
+          "predictedToObservedRatio": 1.5219083479344915,
+          "absLogScaleError": 0.41996503944923164,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 69.032959642165,
+      "testMeanMinusTrainingAdu": 30.497504360728747,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 74.60887816968865,
+          "predictedToObservedRatio": 1.0807718306795282,
+          "absLogScaleError": 0.07767544392627591,
+          "fractionWithinNormal95": 0.9791666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 132.34332300453232,
+          "predictedToObservedRatio": 1.917103419736587,
+          "absLogScaleError": 0.6508154113493734,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 44.13852380341677,
+      "testMeanMinusTrainingAdu": 14.835410173360053,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 35.16158574687992,
+          "predictedToObservedRatio": 0.7966189785476708,
+          "absLogScaleError": 0.22737878407993867,
+          "fractionWithinNormal95": 0.8958333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 63.72461575216922,
+          "predictedToObservedRatio": 1.4437414363014174,
+          "absLogScaleError": 0.367237963704257,
+          "fractionWithinNormal95": 0.9791666666666666
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 71.05387830376611,
+      "testMeanMinusTrainingAdu": 35.715689608462576,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 77.30006318292493,
+          "predictedToObservedRatio": 1.0879077261969492,
+          "absLogScaleError": 0.08425633435639349,
+          "fractionWithinNormal95": 0.9791666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 126.58619617110392,
+          "predictedToObservedRatio": 1.781552241665525,
+          "absLogScaleError": 0.5774850301724029,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 45.20036128868758,
+      "testMeanMinusTrainingAdu": -6.971139017399498,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 32.693789618032774,
+          "predictedToObservedRatio": 0.7233081481190536,
+          "absLogScaleError": 0.32391993999050095,
+          "fractionWithinNormal95": 0.875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 63.88275173930188,
+          "predictedToObservedRatio": 1.4133239186141193,
+          "absLogScaleError": 0.34594431919563534,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 55.65203197941916,
+          "predictedToObservedRatio": 1.231229804203962,
+          "absLogScaleError": 0.20801351069265103,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 73.62538438255902,
+      "testMeanMinusTrainingAdu": -16.336291528310078,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 71.62750315601957,
+          "predictedToObservedRatio": 0.9728642336703003,
+          "absLogScaleError": 0.02751074027256862,
+          "fractionWithinNormal95": 0.9375
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 120.87795724379289,
+          "predictedToObservedRatio": 1.641797299362249,
+          "absLogScaleError": 0.49579155600574526,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 89.61807331875467,
+          "predictedToObservedRatio": 1.2172170518403993,
+          "absLogScaleError": 0.1965671480128776,
+          "fractionWithinNormal95": 0.96875
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 48.02544208484065,
+      "testMeanMinusTrainingAdu": -4.26676277223806,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 33.27686184548259,
+          "predictedToObservedRatio": 0.6929006876541907,
+          "absLogScaleError": 0.36686859792009685,
+          "fractionWithinNormal95": 0.8125
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 63.436548103658765,
+          "predictedToObservedRatio": 1.3208946206386443,
+          "absLogScaleError": 0.27830924994233636,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 78.14700958687334,
+      "testMeanMinusTrainingAdu": -13.80474781541147,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 73.37595863223774,
+          "predictedToObservedRatio": 0.9389477475867866,
+          "absLogScaleError": 0.06299544819465057,
+          "fractionWithinNormal95": 0.9375
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 128.65564559732178,
+          "predictedToObservedRatio": 1.6463284555284197,
+          "absLogScaleError": 0.4985476300565212,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 47.430113669221484,
+      "testMeanMinusTrainingAdu": -4.537399642208098,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 34.737746449098886,
+          "predictedToObservedRatio": 0.7323985493975534,
+          "absLogScaleError": 0.3114304467987709,
+          "fractionWithinNormal95": 0.8125
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 62.47603629620237,
+          "predictedToObservedRatio": 1.3172229932213835,
+          "absLogScaleError": 0.27552572750299004,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 78.40995334038139,
+      "testMeanMinusTrainingAdu": -12.422009824250148,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 75.97865183238854,
+          "predictedToObservedRatio": 0.9689924377656691,
+          "absLogScaleError": 0.03149847128521962,
+          "fractionWithinNormal95": 0.9375
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 123.64248829461638,
+          "predictedToObservedRatio": 1.5768723615722404,
+          "absLogScaleError": 0.45544336721146217,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 77.70831471912592,
+      "testMeanMinusTrainingAdu": -8.511590204090737,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 23.86809025102315,
+          "predictedToObservedRatio": 0.30714976045090614,
+          "absLogScaleError": 1.1804198312816496,
+          "fractionWithinNormal95": 0.625
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 43.16638846841781,
+          "predictedToObservedRatio": 0.5554925315835411,
+          "absLogScaleError": 0.5879001144869059,
+          "fractionWithinNormal95": 0.8833333333333333
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 40.62874746110662,
+          "predictedToObservedRatio": 0.5228365536938725,
+          "absLogScaleError": 0.6484863805984975,
+          "fractionWithinNormal95": 0.8583333333333333
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 150.99852276890422,
+      "testMeanMinusTrainingAdu": -7.0221876491775745,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 50.89328085211434,
+          "predictedToObservedRatio": 0.3370448923530463,
+          "absLogScaleError": 1.0875391457715622,
+          "fractionWithinNormal95": 0.7
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 72.90098635025146,
+          "predictedToObservedRatio": 0.48279271222952835,
+          "absLogScaleError": 0.7281678846748251,
+          "fractionWithinNormal95": 0.85
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 63.67606818434035,
+          "predictedToObservedRatio": 0.421699941275541,
+          "absLogScaleError": 0.8634612574861158,
+          "fractionWithinNormal95": 0.8
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 74.8565274966563,
+      "testMeanMinusTrainingAdu": -12.636424221571751,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 26.05652155214171,
+          "predictedToObservedRatio": 0.34808616460742997,
+          "absLogScaleError": 1.0553052304087092,
+          "fractionWithinNormal95": 0.6666666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 46.540233040470774,
+          "predictedToObservedRatio": 0.6217257812626914,
+          "absLogScaleError": 0.4752561495901573,
+          "fractionWithinNormal95": 0.9
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 158.95180789531742,
+      "testMeanMinusTrainingAdu": -21.509319274000468,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 55.036583565450776,
+          "predictedToObservedRatio": 0.3462469807307684,
+          "absLogScaleError": 1.0606029414297455,
+          "fractionWithinNormal95": 0.7333333333333333
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 79.33517154506904,
+          "predictedToObservedRatio": 0.49911462219616687,
+          "absLogScaleError": 0.6949195058085633,
+          "fractionWithinNormal95": 0.9
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 72.48259803358596,
+      "testMeanMinusTrainingAdu": -12.999081137883033,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 26.837508681114336,
+          "predictedToObservedRatio": 0.37026140631270904,
+          "absLogScaleError": 0.9935460192521487,
+          "fractionWithinNormal95": 0.7083333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 47.514106888278,
+          "predictedToObservedRatio": 0.6555243351826543,
+          "absLogScaleError": 0.42231985185626447,
+          "fractionWithinNormal95": 0.9083333333333333
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 149.16641042277087,
+      "testMeanMinusTrainingAdu": -22.57955926170402,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 57.195707353871796,
+          "predictedToObservedRatio": 0.38343556831438397,
+          "absLogScaleError": 0.9585836819004938,
+          "fractionWithinNormal95": 0.7583333333333333
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 82.71734012753556,
+          "predictedToObservedRatio": 0.5545306070790078,
+          "absLogScaleError": 0.5896332760973602,
+          "fractionWithinNormal95": 0.9166666666666666
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 46.76354950321248,
+      "testMeanMinusTrainingAdu": 9.771573762164163,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 33.072735172281135,
+          "predictedToObservedRatio": 0.7072332088480401,
+          "absLogScaleError": 0.34639481054847937,
+          "fractionWithinNormal95": 0.8392857142857143
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 65.3674291440749,
+          "predictedToObservedRatio": 1.3978286472797452,
+          "absLogScaleError": 0.33492006639927524,
+          "fractionWithinNormal95": 0.9821428571428571
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 56.29708078990812,
+          "predictedToObservedRatio": 1.2038667164484749,
+          "absLogScaleError": 0.18553864013467267,
+          "fractionWithinNormal95": 0.9464285714285714
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 82.82549547155993,
+      "testMeanMinusTrainingAdu": 3.6998536987112196,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 72.08257779147269,
+          "predictedToObservedRatio": 0.870294555813722,
+          "absLogScaleError": 0.13892355473453327,
+          "fractionWithinNormal95": 0.8928571428571429
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 123.92192227428198,
+          "predictedToObservedRatio": 1.496180874847087,
+          "absLogScaleError": 0.40291577789023547,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 90.18744835276513,
+          "predictedToObservedRatio": 1.0888851052359003,
+          "absLogScaleError": 0.08515433355091293,
+          "fractionWithinNormal95": 0.9107142857142857
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 48.784646088539816,
+      "testMeanMinusTrainingAdu": 10.417525158623413,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 33.40094772856392,
+          "predictedToObservedRatio": 0.684661064629723,
+          "absLogScaleError": 0.3788313593329148,
+          "fractionWithinNormal95": 0.8214285714285714
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 64.72828229686723,
+          "predictedToObservedRatio": 1.3268166828430226,
+          "absLogScaleError": 0.28278260175532205,
+          "fractionWithinNormal95": 0.9642857142857143
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 86.3732440066469,
+      "testMeanMinusTrainingAdu": 12.990842799557257,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 73.3891504379553,
+          "predictedToObservedRatio": 0.8496745871013898,
+          "absLogScaleError": 0.162901841503468,
+          "fractionWithinNormal95": 0.8928571428571429
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 132.01391481842793,
+          "predictedToObservedRatio": 1.528412141244443,
+          "absLogScaleError": 0.42422938032014174,
+          "fractionWithinNormal95": 0.9821428571428571
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 50.181783649635534,
+      "testMeanMinusTrainingAdu": 8.620745503104644,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 34.68993568461596,
+          "predictedToObservedRatio": 0.6912854259389783,
+          "absLogScaleError": 0.3692024783608031,
+          "fractionWithinNormal95": 0.8392857142857143
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 63.36412410398009,
+          "predictedToObservedRatio": 1.2626917477940285,
+          "absLogScaleError": 0.23324575007567788,
+          "fractionWithinNormal95": 0.9464285714285714
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 91.85659112100426,
+      "testMeanMinusTrainingAdu": 9.013743617887888,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 75.2716862169255,
+          "predictedToObservedRatio": 0.8194478512463936,
+          "absLogScaleError": 0.19912451766575193,
+          "fractionWithinNormal95": 0.8928571428571429
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 125.54189238777478,
+          "predictedToObservedRatio": 1.366716213346044,
+          "absLogScaleError": 0.31241093805284115,
+          "fractionWithinNormal95": 0.9642857142857143
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 38.68733457952123,
+      "testMeanMinusTrainingAdu": 1.3050811032424796,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 33.45472263280656,
+          "predictedToObservedRatio": 0.8647461241880307,
+          "absLogScaleError": 0.14531931317775873,
+          "fractionWithinNormal95": 0.9375
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 64.97180304352636,
+          "predictedToObservedRatio": 1.6794075826024617,
+          "absLogScaleError": 0.5184411018235029,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 57.070400767612355,
+          "predictedToObservedRatio": 1.4751701399925863,
+          "absLogScaleError": 0.38877333228709793,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 63.73996263309048,
+      "testMeanMinusTrainingAdu": 5.507717013214558,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 73.49262485702268,
+          "predictedToObservedRatio": 1.153007027633071,
+          "absLogScaleError": 0.14237333635340432,
+          "fractionWithinNormal95": 0.9791666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 122.67274184492327,
+          "predictedToObservedRatio": 1.9245813266485656,
+          "absLogScaleError": 0.6547084514346955,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 91.716186024963,
+          "predictedToObservedRatio": 1.4389118260535143,
+          "absLogScaleError": 0.36388715156888507,
+          "fractionWithinNormal95": 0.9791666666666666
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 44.33646760949022,
+      "testMeanMinusTrainingAdu": 5.381198260973257,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 33.73749088050898,
+          "predictedToObservedRatio": 0.7609422378360037,
+          "absLogScaleError": 0.27319782697625583,
+          "fractionWithinNormal95": 0.8958333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 63.99264311265793,
+          "predictedToObservedRatio": 1.4433410364645356,
+          "absLogScaleError": 0.3669605903744502,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 75.85773838614391,
+      "testMeanMinusTrainingAdu": 16.74527145471066,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 74.80964077213049,
+          "predictedToObservedRatio": 0.9861833790947179,
+          "absLogScaleError": 0.013912958817485254,
+          "fractionWithinNormal95": 0.9791666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 129.5959919996875,
+          "predictedToObservedRatio": 1.708408327967755,
+          "absLogScaleError": 0.5355621346910143,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 45.49554380946698,
+      "testMeanMinusTrainingAdu": 8.659060409553192,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 35.13665992875579,
+          "predictedToObservedRatio": 0.772309922833461,
+          "absLogScaleError": 0.25836935507114883,
+          "fractionWithinNormal95": 0.8958333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 62.510885044965335,
+          "predictedToObservedRatio": 1.3740001725610256,
+          "absLogScaleError": 0.3177263193904158,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 77.82298609515827,
+      "testMeanMinusTrainingAdu": 22.58326837357911,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 77.4847145647742,
+          "predictedToObservedRatio": 0.9956533211155576,
+          "absLogScaleError": 0.004356153157487436,
+          "fractionWithinNormal95": 0.9791666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 123.81396212134968,
+          "predictedToObservedRatio": 1.5909690482700807,
+          "absLogScaleError": 0.46434329490499315,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 46.852191528350566,
+      "testMeanMinusTrainingAdu": -3.7973826224900606,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 32.71272397996292,
+          "predictedToObservedRatio": 0.6982111810109936,
+          "absLogScaleError": 0.3592336703875866,
+          "fractionWithinNormal95": 0.8125
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 62.66772820754109,
+          "predictedToObservedRatio": 1.3375623671652679,
+          "absLogScaleError": 0.29084882835717096,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 55.804625500197965,
+          "predictedToObservedRatio": 1.1910782330519207,
+          "absLogScaleError": 0.17485897507727005,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 73.91048859982193,
+      "testMeanMinusTrainingAdu": -9.105358896342619,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 71.88619286621773,
+          "predictedToObservedRatio": 0.9726115227763616,
+          "absLogScaleError": 0.027770533687647248,
+          "fractionWithinNormal95": 0.9375
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 118.5776581159943,
+          "predictedToObservedRatio": 1.6043414184151392,
+          "absLogScaleError": 0.47271334116757285,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 89.71141594644484,
+          "predictedToObservedRatio": 1.213784642017114,
+          "absLogScaleError": 0.19374328152783346,
+          "fractionWithinNormal95": 0.96875
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 49.43072783906541,
+      "testMeanMinusTrainingAdu": -1.1254781709008168,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 33.24323353531728,
+          "predictedToObservedRatio": 0.6725216275096995,
+          "absLogScaleError": 0.3967210081575362,
+          "fractionWithinNormal95": 0.8125
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 62.2959304650202,
+          "predictedToObservedRatio": 1.2602673112125882,
+          "absLogScaleError": 0.23132385021840757,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 77.40372115174395,
+      "testMeanMinusTrainingAdu": -6.891171631442527,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 73.59074356041562,
+          "predictedToObservedRatio": 0.9507390919377986,
+          "absLogScaleError": 0.050515605352602196,
+          "fractionWithinNormal95": 0.9375
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 126.542879576402,
+          "predictedToObservedRatio": 1.634842326615339,
+          "absLogScaleError": 0.4915463633780421,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 49.011148865277065,
+      "testMeanMinusTrainingAdu": -1.6545328524257583,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 34.677972794222825,
+          "predictedToObservedRatio": 0.707552742531019,
+          "absLogScaleError": 0.3459431044962663,
+          "fractionWithinNormal95": 0.84375
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 61.17463010288696,
+          "predictedToObservedRatio": 1.2481778435972832,
+          "absLogScaleError": 0.22168476267710316,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 77.85668412292546,
+      "testMeanMinusTrainingAdu": -5.763519540159836,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 76.18569225810498,
+          "predictedToObservedRatio": 0.9785375927109585,
+          "absLogScaleError": 0.02169607417069164,
+          "fractionWithinNormal95": 0.9375
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 121.44475607187795,
+          "predictedToObservedRatio": 1.5598500943108835,
+          "absLogScaleError": 0.44458972325372076,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 75.50868028663278,
+      "testMeanMinusTrainingAdu": -7.5455652014113115,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 24.057981557265556,
+          "predictedToObservedRatio": 0.3186121312932616,
+          "absLogScaleError": 1.143780805353312,
+          "fractionWithinNormal95": 0.65
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 44.063321218306754,
+          "predictedToObservedRatio": 0.5835530570927915,
+          "absLogScaleError": 0.5386199023528314,
+          "fractionWithinNormal95": 0.9
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 41.04050313621714,
+          "predictedToObservedRatio": 0.5435203340917414,
+          "absLogScaleError": 0.6096881598884556,
+          "fractionWithinNormal95": 0.8916666666666667
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 147.13453116357644,
+      "testMeanMinusTrainingAdu": -4.539959688880617,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 50.91305813504499,
+          "predictedToObservedRatio": 0.34603065461528215,
+          "absLogScaleError": 1.0612279106949143,
+          "fractionWithinNormal95": 0.6916666666666667
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 73.51999267195328,
+          "predictedToObservedRatio": 0.49967870961723876,
+          "absLogScaleError": 0.6937899678689732,
+          "fractionWithinNormal95": 0.85
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 63.53768857892871,
+          "predictedToObservedRatio": 0.4318339690652961,
+          "absLogScaleError": 0.8397140954794333,
+          "fractionWithinNormal95": 0.7916666666666666
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 72.80401742539296,
+      "testMeanMinusTrainingAdu": -11.593164395711174,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 26.17049774587167,
+          "predictedToObservedRatio": 0.35946502227971544,
+          "absLogScaleError": 1.023138402021263,
+          "fractionWithinNormal95": 0.7083333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 47.28767014733199,
+          "predictedToObservedRatio": 0.6495200652325369,
+          "absLogScaleError": 0.43152154999603687,
+          "fractionWithinNormal95": 0.9083333333333333
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 155.38752334316771,
+      "testMeanMinusTrainingAdu": -18.447021032496615,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 54.98360688693973,
+          "predictedToObservedRatio": 0.35384827368353394,
+          "absLogScaleError": 1.0388870631396627,
+          "fractionWithinNormal95": 0.75
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 79.95370012361013,
+          "predictedToObservedRatio": 0.5145438861718343,
+          "absLogScaleError": 0.6644744286638647,
+          "fractionWithinNormal95": 0.9
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 70.22329816189547,
+      "testMeanMinusTrainingAdu": -12.06053015727578,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 26.881091556559763,
+          "predictedToObservedRatio": 0.3827944892959466,
+          "absLogScaleError": 0.960257015285572,
+          "fractionWithinNormal95": 0.7416666666666667
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 48.1497190448576,
+          "predictedToObservedRatio": 0.6856658730817712,
+          "absLogScaleError": 0.37736483538963966,
+          "fractionWithinNormal95": 0.925
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 145.44849893224742,
+      "testMeanMinusTrainingAdu": -19.744565227226847,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 57.08176518904397,
+          "predictedToObservedRatio": 0.39245344990211073,
+          "absLogScaleError": 0.9353373477686026,
+          "fractionWithinNormal95": 0.7833333333333333
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 83.24444374407882,
+          "predictedToObservedRatio": 0.5723293423801893,
+          "absLogScaleError": 0.558040679904301,
+          "fractionWithinNormal95": 0.925
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 46.68531749514838,
+      "testMeanMinusTrainingAdu": 12.261904731273969,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 33.016491429479125,
+          "predictedToObservedRatio": 0.7072135994986058,
+          "absLogScaleError": 0.3464225377833528,
+          "fractionWithinNormal95": 0.8392857142857143
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 64.10483856633401,
+          "predictedToObservedRatio": 1.3731263276295784,
+          "absLogScaleError": 0.3170901310235098,
+          "fractionWithinNormal95": 0.9821428571428571
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 56.32282229633715,
+          "predictedToObservedRatio": 1.2064354559051744,
+          "absLogScaleError": 0.18767010768150394,
+          "fractionWithinNormal95": 0.9464285714285714
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 81.47370426686058,
+      "testMeanMinusTrainingAdu": 7.533063217105482,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 72.3115047752815,
+          "predictedToObservedRatio": 0.8875440907710661,
+          "absLogScaleError": 0.11929707912451738,
+          "fractionWithinNormal95": 0.875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 121.5400270292106,
+          "predictedToObservedRatio": 1.4917699903654313,
+          "absLogScaleError": 0.3999633279439295,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 90.24219010570523,
+          "predictedToObservedRatio": 1.107623507704083,
+          "absLogScaleError": 0.10221673609096332,
+          "fractionWithinNormal95": 0.9107142857142857
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 48.84035235342913,
+      "testMeanMinusTrainingAdu": 12.816248841916643,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 33.279101670326106,
+          "predictedToObservedRatio": 0.6813853722738252,
+          "absLogScaleError": 0.3836272411506112,
+          "fractionWithinNormal95": 0.8214285714285714
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 63.515647472270345,
+          "predictedToObservedRatio": 1.3004748002767192,
+          "absLogScaleError": 0.26272942876898303,
+          "fractionWithinNormal95": 0.9642857142857143
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 85.04337570257024,
+      "testMeanMinusTrainingAdu": 16.363081366133343,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 73.58599927732698,
+          "predictedToObservedRatio": 0.8652760861079389,
+          "absLogScaleError": 0.14470664828440483,
+          "fractionWithinNormal95": 0.8928571428571429
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 129.71727516063433,
+          "predictedToObservedRatio": 1.525307222214533,
+          "absLogScaleError": 0.42219584695945794,
+          "fractionWithinNormal95": 0.9821428571428571
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 50.28432793136992,
+      "testMeanMinusTrainingAdu": 10.913882546781206,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 34.53433522826829,
+          "predictedToObservedRatio": 0.6867812825380135,
+          "absLogScaleError": 0.37573940347810314,
+          "fractionWithinNormal95": 0.8392857142857143
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 61.99379423745564,
+          "predictedToObservedRatio": 1.2328651249364866,
+          "absLogScaleError": 0.20934083047507868,
+          "fractionWithinNormal95": 0.9464285714285714
+        }
+      }
+    },
+    {
+      "parity": "G1",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 90.6961437882925,
+      "testMeanMinusTrainingAdu": 12.32793402949947,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 75.46032234636615,
+          "predictedToObservedRatio": 0.8320124670626508,
+          "absLogScaleError": 0.18390785382289282,
+          "fractionWithinNormal95": 0.8928571428571429
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 123.16518657996387,
+          "predictedToObservedRatio": 1.35799805190684,
+          "absLogScaleError": 0.3060115946044298,
+          "fractionWithinNormal95": 0.9642857142857143
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 55.15501067486504,
+      "testMeanMinusTrainingAdu": -7.698060925653965,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 31.806115739196205,
+          "predictedToObservedRatio": 0.5766677469557762,
+          "absLogScaleError": 0.550489006826461,
+          "fractionWithinNormal95": 0.8125
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 52.99752116140718,
+          "predictedToObservedRatio": 0.9608831638855786,
+          "absLogScaleError": 0.03990245504548326,
+          "fractionWithinNormal95": 0.8958333333333334
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 62.90708696629178,
+          "predictedToObservedRatio": 1.14055071690811,
+          "absLogScaleError": 0.1315112307655218,
+          "fractionWithinNormal95": 0.9375
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 92.89698663054143,
+      "testMeanMinusTrainingAdu": -14.916208025543984,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 71.47128128253303,
+          "predictedToObservedRatio": 0.7693605990340665,
+          "absLogScaleError": 0.26219549996473446,
+          "fractionWithinNormal95": 0.875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 101.45520245925654,
+          "predictedToObservedRatio": 1.09212587123791,
+          "absLogScaleError": 0.08812613738140035,
+          "fractionWithinNormal95": 0.9375
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 145.56485002185238,
+          "predictedToObservedRatio": 1.5669491046117046,
+          "absLogScaleError": 0.4491304833388857,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 56.77765680442349,
+      "testMeanMinusTrainingAdu": -5.173617993698725,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 32.904644805363674,
+          "predictedToObservedRatio": 0.5795350963268372,
+          "absLogScaleError": 0.5455290549182779,
+          "fractionWithinNormal95": 0.7708333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 51.896135117420286,
+          "predictedToObservedRatio": 0.9140238966920013,
+          "absLogScaleError": 0.08989856269252187,
+          "fractionWithinNormal95": 0.8958333333333334
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 95.85851461270796,
+      "testMeanMinusTrainingAdu": -12.40001114363523,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 72.80920030182573,
+          "predictedToObservedRatio": 0.759548597179842,
+          "absLogScaleError": 0.27503097323973313,
+          "fractionWithinNormal95": 0.8333333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 90.44179750718476,
+          "predictedToObservedRatio": 0.9434925825065402,
+          "absLogScaleError": 0.058166775882718055,
+          "fractionWithinNormal95": 0.9166666666666666
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 56.390472796137146,
+      "testMeanMinusTrainingAdu": -2.311288511755305,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 34.34046951836395,
+          "predictedToObservedRatio": 0.6089764425723407,
+          "absLogScaleError": 0.4959756941676373,
+          "fractionWithinNormal95": 0.7916666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 53.179520615017964,
+          "predictedToObservedRatio": 0.9430586050816169,
+          "absLogScaleError": 0.05862685079129567,
+          "fractionWithinNormal95": 0.8958333333333334
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 96.32914733627037,
+      "testMeanMinusTrainingAdu": -6.699369444853246,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 76.3411034808615,
+          "predictedToObservedRatio": 0.7925026390440928,
+          "absLogScaleError": 0.23255944321215405,
+          "fractionWithinNormal95": 0.8541666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 93.2008854425765,
+          "predictedToObservedRatio": 0.9675252820127892,
+          "absLogScaleError": 0.033013723140247433,
+          "fractionWithinNormal95": 0.9166666666666666
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 43.48276753000316,
+      "testMeanMinusTrainingAdu": 3.331882439408399,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 31.665765808173393,
+          "predictedToObservedRatio": 0.7282371294863874,
+          "absLogScaleError": 0.3171285565066103,
+          "fractionWithinNormal95": 0.875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 54.72201117556811,
+          "predictedToObservedRatio": 1.258475812005523,
+          "absLogScaleError": 0.22990131570692207,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 62.62949867512913,
+          "predictedToObservedRatio": 1.4403291748142457,
+          "absLogScaleError": 0.3648716810853725,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 75.06633435856003,
+      "testMeanMinusTrainingAdu": 11.000328442351705,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 70.35779798161101,
+          "predictedToObservedRatio": 0.9372749926157532,
+          "absLogScaleError": 0.06477855782060077,
+          "fractionWithinNormal95": 0.90625
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 103.02361885894442,
+          "predictedToObservedRatio": 1.3724343907196042,
+          "absLogScaleError": 0.3165860905045738,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 143.29702962193798,
+          "predictedToObservedRatio": 1.908938685316228,
+          "absLogScaleError": 0.6465474254830195,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 43.428161087639126,
+      "testMeanMinusTrainingAdu": 0.8268266647012306,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 32.75010024039602,
+          "predictedToObservedRatio": 0.7541212756926432,
+          "absLogScaleError": 0.2822020808143533,
+          "fractionWithinNormal95": 0.90625
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 54.0539019618283,
+          "predictedToObservedRatio": 1.2446739767024941,
+          "absLogScaleError": 0.2188736295213419,
+          "fractionWithinNormal95": 0.96875
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 77.36620857967242,
+      "testMeanMinusTrainingAdu": 8.580949676730254,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 71.72763749290561,
+          "predictedToObservedRatio": 0.9271184255984297,
+          "absLogScaleError": 0.07567397012118732,
+          "fractionWithinNormal95": 0.90625
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 93.35455951067365,
+          "predictedToObservedRatio": 1.2066580646062846,
+          "absLogScaleError": 0.18785460836483794,
+          "fractionWithinNormal95": 0.96875
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 43.11697339100897,
+      "testMeanMinusTrainingAdu": -0.7432402395405475,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 34.10271114931128,
+          "predictedToObservedRatio": 0.7909347170555947,
+          "absLogScaleError": 0.23453984678783965,
+          "fractionWithinNormal95": 0.875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 55.11605874868643,
+          "predictedToObservedRatio": 1.2782914572612276,
+          "absLogScaleError": 0.24552438727912868,
+          "fractionWithinNormal95": 0.96875
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 76.60302910275851,
+      "testMeanMinusTrainingAdu": 6.110644503653824,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 75.06357230406036,
+          "predictedToObservedRatio": 0.9799034474650726,
+          "absLogScaleError": 0.020301235166052353,
+          "fractionWithinNormal95": 0.9375
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 95.94956815478912,
+          "predictedToObservedRatio": 1.252555796795951,
+          "absLogScaleError": 0.22518610132471567,
+          "fractionWithinNormal95": 0.96875
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 57.16008872310813,
+      "testMeanMinusTrainingAdu": 5.147280119524248,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 25.54616538913419,
+          "predictedToObservedRatio": 0.446923123455661,
+          "absLogScaleError": 0.8053686824800643,
+          "fractionWithinNormal95": 0.6583333333333333
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 49.903792875330794,
+          "predictedToObservedRatio": 0.8730531038374013,
+          "absLogScaleError": 0.1357588958546351,
+          "fractionWithinNormal95": 0.9333333333333333
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 50.52596994134406,
+          "predictedToObservedRatio": 0.8839379201473826,
+          "absLogScaleError": 0.12336844488808156,
+          "fractionWithinNormal95": 0.9333333333333333
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 106.9116340707335,
+      "testMeanMinusTrainingAdu": -1.5557387294355705,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 53.96533271780671,
+          "predictedToObservedRatio": 0.5047657646136328,
+          "absLogScaleError": 0.6836607897585738,
+          "fractionWithinNormal95": 0.7666666666666667
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 93.67508949828904,
+          "predictedToObservedRatio": 0.8761917289217835,
+          "absLogScaleError": 0.1321703433618174,
+          "fractionWithinNormal95": 0.9666666666666667
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 109.91065813404838,
+          "predictedToObservedRatio": 1.0280514285407958,
+          "absLogScaleError": 0.027665193545046568,
+          "fractionWithinNormal95": 0.9833333333333333
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 56.064800739473455,
+      "testMeanMinusTrainingAdu": 7.3017054997079045,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 26.238198099365977,
+          "predictedToObservedRatio": 0.4679977053925832,
+          "absLogScaleError": 0.759291886083811,
+          "fractionWithinNormal95": 0.6916666666666667
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 49.6360932110766,
+          "predictedToObservedRatio": 0.8853343373452747,
+          "absLogScaleError": 0.12178992300493277,
+          "fractionWithinNormal95": 0.9166666666666666
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 93.97220268884604,
+      "testMeanMinusTrainingAdu": 8.75829409352461,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 55.379531140753876,
+          "predictedToObservedRatio": 0.5893182191772451,
+          "absLogScaleError": 0.5287889709739846,
+          "fractionWithinNormal95": 0.7666666666666667
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 89.24881070071496,
+          "predictedToObservedRatio": 0.9497362852739459,
+          "absLogScaleError": 0.05157092737249925,
+          "fractionWithinNormal95": 0.9416666666666667
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 58.55585851008831,
+      "testMeanMinusTrainingAdu": 6.767486942727422,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 26.195899758503224,
+          "predictedToObservedRatio": 0.447365992490573,
+          "absLogScaleError": 0.8043782442353882,
+          "fractionWithinNormal95": 0.7083333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 48.999331025171806,
+          "predictedToObservedRatio": 0.8367963901806672,
+          "absLogScaleError": 0.17817449951841802,
+          "fractionWithinNormal95": 0.9083333333333333
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 101.55373648018437,
+      "testMeanMinusTrainingAdu": 6.526085238619839,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 55.75610173140205,
+          "predictedToObservedRatio": 0.5490305296869252,
+          "absLogScaleError": 0.599601229388664,
+          "fractionWithinNormal95": 0.7666666666666667
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 86.32334725277339,
+          "predictedToObservedRatio": 0.8500263037551277,
+          "absLogScaleError": 0.1624879843823121,
+          "fractionWithinNormal95": 0.925
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 49.173390970636575,
+      "testMeanMinusTrainingAdu": -2.770455767373746,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 31.74224514901596,
+          "predictedToObservedRatio": 0.6455167016643318,
+          "absLogScaleError": 0.4377041950342994,
+          "fractionWithinNormal95": 0.8392857142857143
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 54.60549514599424,
+          "predictedToObservedRatio": 1.1104683664911659,
+          "absLogScaleError": 0.10478187812146171,
+          "fractionWithinNormal95": 0.9642857142857143
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 62.78076180279168,
+          "predictedToObservedRatio": 1.2767222386652288,
+          "absLogScaleError": 0.24429604255768333,
+          "fractionWithinNormal95": 0.9642857142857143
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 103.7405626353581,
+      "testMeanMinusTrainingAdu": 8.523457385414524,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 69.91913409652653,
+          "predictedToObservedRatio": 0.6739806717868702,
+          "absLogScaleError": 0.3945538453550993,
+          "fractionWithinNormal95": 0.8392857142857143
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 98.98656765285601,
+          "predictedToObservedRatio": 0.9541741931821587,
+          "absLogScaleError": 0.0469090317676915,
+          "fractionWithinNormal95": 0.9464285714285714
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 142.40360723610016,
+          "predictedToObservedRatio": 1.3726897523839383,
+          "absLogScaleError": 0.31677213794852077,
+          "fractionWithinNormal95": 0.9642857142857143
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 47.07513920470889,
+      "testMeanMinusTrainingAdu": -6.556886182028875,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 32.94046661875121,
+          "predictedToObservedRatio": 0.6997423093218639,
+          "absLogScaleError": 0.35704314125524017,
+          "fractionWithinNormal95": 0.8571428571428571
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 54.27861364181213,
+          "predictedToObservedRatio": 1.1530207782451483,
+          "absLogScaleError": 0.14238526215242747,
+          "fractionWithinNormal95": 0.9642857142857143
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 90.62797770256579,
+      "testMeanMinusTrainingAdu": -7.200169252774109,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 71.84792501504191,
+          "predictedToObservedRatio": 0.7927786411701848,
+          "absLogScaleError": 0.23221123733560015,
+          "fractionWithinNormal95": 0.8571428571428571
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 91.80128830752696,
+          "predictedToObservedRatio": 1.0129464502541576,
+          "absLogScaleError": 0.012863361336358918,
+          "fractionWithinNormal95": 0.9107142857142857
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 46.002377293047445,
+      "testMeanMinusTrainingAdu": -7.32517288990356,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 34.36774613732902,
+          "predictedToObservedRatio": 0.7470863063966735,
+          "absLogScaleError": 0.2915745631783003,
+          "fractionWithinNormal95": 0.8928571428571429
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 55.65200983828478,
+          "predictedToObservedRatio": 1.2097637798969954,
+          "absLogScaleError": 0.19042511732449163,
+          "fractionWithinNormal95": 0.9464285714285714
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 83.66444892455661,
+      "testMeanMinusTrainingAdu": -7.448241639201029,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 75.41008262340155,
+          "predictedToObservedRatio": 0.9013396202657316,
+          "absLogScaleError": 0.10387315536482673,
+          "fractionWithinNormal95": 0.9107142857142857
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 96.38049474473895,
+          "predictedToObservedRatio": 1.1519886401409143,
+          "absLogScaleError": 0.14148970123628996,
+          "fractionWithinNormal95": 0.9464285714285714
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 52.644061931841875,
+      "testMeanMinusTrainingAdu": -8.8002403709665,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 31.662254586465846,
+          "predictedToObservedRatio": 0.6014401895404439,
+          "absLogScaleError": 0.5084281840219256,
+          "fractionWithinNormal95": 0.8333333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 50.98340386199981,
+          "predictedToObservedRatio": 0.9684549784172788,
+          "absLogScaleError": 0.03205328310378837,
+          "fractionWithinNormal95": 0.8958333333333334
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 62.300028260901286,
+          "predictedToObservedRatio": 1.1834198573347354,
+          "absLogScaleError": 0.16840843102058445,
+          "fractionWithinNormal95": 0.9375
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 90.37788077936715,
+      "testMeanMinusTrainingAdu": -18.404638260382562,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 71.35586877300982,
+          "predictedToObservedRatio": 0.789528014572566,
+          "absLogScaleError": 0.23631996197352823,
+          "fractionWithinNormal95": 0.875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 97.54108197387761,
+          "predictedToObservedRatio": 1.0792583443287131,
+          "absLogScaleError": 0.07627408702301741,
+          "fractionWithinNormal95": 0.9375
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 144.23450339628553,
+          "predictedToObservedRatio": 1.595904906737021,
+          "absLogScaleError": 0.46744091500755025,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 53.627776680391946,
+      "testMeanMinusTrainingAdu": -6.360544611693176,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 32.709065185756785,
+          "predictedToObservedRatio": 0.609927675739656,
+          "absLogScaleError": 0.4944148932053093,
+          "fractionWithinNormal95": 0.8125
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 49.73605606359564,
+          "predictedToObservedRatio": 0.9274308789642729,
+          "absLogScaleError": 0.07533701130533829,
+          "fractionWithinNormal95": 0.875
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 92.67701854339845,
+      "testMeanMinusTrainingAdu": -16.23969627495457,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 72.71851670736932,
+          "predictedToObservedRatio": 0.784644541335962,
+          "absLogScaleError": 0.24252447733552057,
+          "fractionWithinNormal95": 0.8541666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 86.21285867708103,
+          "predictedToObservedRatio": 0.9302506709007864,
+          "absLogScaleError": 0.07230119055084246,
+          "fractionWithinNormal95": 0.9166666666666666
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 52.81077795177788,
+      "testMeanMinusTrainingAdu": -3.664969290780939,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 34.13947707162364,
+          "predictedToObservedRatio": 0.6464490468744236,
+          "absLogScaleError": 0.43626089768219206,
+          "fractionWithinNormal95": 0.8333333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 50.78275243298387,
+          "predictedToObservedRatio": 0.9615982646450347,
+          "absLogScaleError": 0.039158519856488355,
+          "fractionWithinNormal95": 0.9166666666666666
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 92.72490356196343,
+      "testMeanMinusTrainingAdu": -10.869007391390367,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 76.24318481229474,
+          "predictedToObservedRatio": 0.8222514328240333,
+          "absLogScaleError": 0.19570905134953506,
+          "fractionWithinNormal95": 0.8958333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 88.15556648659052,
+          "predictedToObservedRatio": 0.9507215764067152,
+          "absLogScaleError": 0.050534028590458774,
+          "fractionWithinNormal95": 0.9166666666666666
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 45.76251387622065,
+      "testMeanMinusTrainingAdu": 6.98027782542033,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 31.453048989075135,
+          "predictedToObservedRatio": 0.6873103403836153,
+          "absLogScaleError": 0.3749693560330573,
+          "fractionWithinNormal95": 0.8125
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 52.08857256784403,
+          "predictedToObservedRatio": 1.1382366954038894,
+          "absLogScaleError": 0.12948030652300915,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 61.88838623477245,
+          "predictedToObservedRatio": 1.3523816983081256,
+          "absLogScaleError": 0.30186725900945277,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 77.09502856643142,
+      "testMeanMinusTrainingAdu": 17.457331885071127,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 70.16688322132069,
+          "predictedToObservedRatio": 0.9101349921786348,
+          "absLogScaleError": 0.09416234741953923,
+          "fractionWithinNormal95": 0.875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 98.73142150418765,
+          "predictedToObservedRatio": 1.2806457606940573,
+          "absLogScaleError": 0.2473644512561453,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 141.83115881451363,
+          "predictedToObservedRatio": 1.839692668280163,
+          "absLogScaleError": 0.6095985295615393,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 44.95468628330139,
+      "testMeanMinusTrainingAdu": 4.798757712303709,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 32.49973486865766,
+          "predictedToObservedRatio": 0.7229443147227529,
+          "absLogScaleError": 0.3244230795367751,
+          "fractionWithinNormal95": 0.875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 51.240410579753956,
+          "predictedToObservedRatio": 1.1398235604813334,
+          "absLogScaleError": 0.13087347892045606,
+          "fractionWithinNormal95": 0.96875
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 77.05984641307691,
+      "testMeanMinusTrainingAdu": 16.008820044114316,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 71.5841598067214,
+          "predictedToObservedRatio": 0.9289424147434286,
+          "absLogScaleError": 0.07370852837216625,
+          "fractionWithinNormal95": 0.90625
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 88.87107246488286,
+          "predictedToObservedRatio": 1.1532734180197068,
+          "absLogScaleError": 0.1426043493581953,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 43.911435773577004,
+      "testMeanMinusTrainingAdu": 2.960895592071304,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 33.84949821968403,
+          "predictedToObservedRatio": 0.7708583794486724,
+          "absLogScaleError": 0.2602506065337913,
+          "fractionWithinNormal95": 0.875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 52.10439322493,
+          "predictedToObservedRatio": 1.1865791292637025,
+          "absLogScaleError": 0.1710744860004674,
+          "fractionWithinNormal95": 0.96875
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 74.9706074424689,
+      "testMeanMinusTrainingAdu": 13.09596435999065,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 74.93602573988125,
+          "predictedToObservedRatio": 0.9995387298600429,
+          "absLogScaleError": 0.0004613765577542828,
+          "fractionWithinNormal95": 0.9375
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 90.79492187369141,
+          "predictedToObservedRatio": 1.2110735789804798,
+          "absLogScaleError": 0.19150722158605255,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 54.13682596488071,
+      "testMeanMinusTrainingAdu": 4.032490655216364,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 25.364145933418683,
+          "predictedToObservedRatio": 0.4685192654233691,
+          "absLogScaleError": 0.7581780566478046,
+          "fractionWithinNormal95": 0.725
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 48.802799672394094,
+          "predictedToObservedRatio": 0.9014713885157052,
+          "absLogScaleError": 0.10372697448445,
+          "fractionWithinNormal95": 0.9333333333333333
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 49.90759594046931,
+          "predictedToObservedRatio": 0.9218788698998541,
+          "absLogScaleError": 0.08134144160529451,
+          "fractionWithinNormal95": 0.9333333333333333
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 101.20937605001988,
+      "testMeanMinusTrainingAdu": -1.9965000842430332,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 53.892500209829755,
+          "predictedToObservedRatio": 0.5324852529788832,
+          "absLogScaleError": 0.6302000757184106,
+          "fractionWithinNormal95": 0.8166666666666667
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 92.18962531240462,
+          "predictedToObservedRatio": 0.9108802851115542,
+          "absLogScaleError": 0.09334380077270191,
+          "fractionWithinNormal95": 0.9666666666666667
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 108.93509024851488,
+          "predictedToObservedRatio": 1.0763339771473028,
+          "absLogScaleError": 0.07356080126266794,
+          "fractionWithinNormal95": 0.9833333333333333
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 52.85666473065523,
+      "testMeanMinusTrainingAdu": 6.276634949379544,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 25.975225372659512,
+          "predictedToObservedRatio": 0.49142762800155804,
+          "absLogScaleError": 0.7104405974361205,
+          "fractionWithinNormal95": 0.6916666666666667
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 48.21408847736119,
+          "predictedToObservedRatio": 0.9121666817807841,
+          "absLogScaleError": 0.09193254049680491,
+          "fractionWithinNormal95": 0.9333333333333333
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 87.90688807980285,
+      "testMeanMinusTrainingAdu": 8.886922906025077,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 55.30567640030416,
+          "predictedToObservedRatio": 0.6291392814417119,
+          "absLogScaleError": 0.46340261365971736,
+          "fractionWithinNormal95": 0.8083333333333333
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 87.2590046342047,
+          "predictedToObservedRatio": 0.9926298898783676,
+          "absLogScaleError": 0.007397403569735548,
+          "fractionWithinNormal95": 0.95
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 55.241072527681375,
+      "testMeanMinusTrainingAdu": 5.890274447332509,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 25.91481762830608,
+          "predictedToObservedRatio": 0.4691222751933379,
+          "absLogScaleError": 0.75689182981808,
+          "fractionWithinNormal95": 0.7166666666666667
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 47.14722791135464,
+          "predictedToObservedRatio": 0.8534813998719721,
+          "absLogScaleError": 0.1584315297537401,
+          "fractionWithinNormal95": 0.925
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 94.78246285635663,
+      "testMeanMinusTrainingAdu": 6.910228733778418,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 55.728417977805215,
+          "predictedToObservedRatio": 0.587961277839572,
+          "absLogScaleError": 0.5310941872663143,
+          "fractionWithinNormal95": 0.8083333333333333
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 83.6785423062471,
+          "predictedToObservedRatio": 0.8828483643969287,
+          "absLogScaleError": 0.124601820874873,
+          "fractionWithinNormal95": 0.9416666666666667
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 47.28635734319453,
+      "testMeanMinusTrainingAdu": -2.4985070608941427,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 31.516700272097005,
+          "predictedToObservedRatio": 0.6665072558530013,
+          "absLogScaleError": 0.40570425292150397,
+          "fractionWithinNormal95": 0.8392857142857143
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 52.480173509373735,
+          "predictedToObservedRatio": 1.1098375188531349,
+          "absLogScaleError": 0.10421362519814088,
+          "fractionWithinNormal95": 0.9464285714285714
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 62.01362926572199,
+          "predictedToObservedRatio": 1.3114486450212264,
+          "absLogScaleError": 0.2711323621210059,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 100.80144895706383,
+      "testMeanMinusTrainingAdu": 8.142913822706781,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 69.66192381429576,
+          "predictedToObservedRatio": 0.6910805800417424,
+          "absLogScaleError": 0.3694988483494299,
+          "fractionWithinNormal95": 0.8571428571428571
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 95.23349391315837,
+          "predictedToObservedRatio": 0.9447631447611718,
+          "absLogScaleError": 0.056821023368333355,
+          "fractionWithinNormal95": 0.9285714285714286
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 140.81046394302086,
+          "predictedToObservedRatio": 1.3969091258102728,
+          "absLogScaleError": 0.3342620286316487,
+          "fractionWithinNormal95": 0.9642857142857143
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 45.5010505631393,
+      "testMeanMinusTrainingAdu": -6.547187522546651,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 32.65779896859271,
+          "predictedToObservedRatio": 0.7177372514350032,
+          "absLogScaleError": 0.33165172198474935,
+          "fractionWithinNormal95": 0.8392857142857143
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 51.755771235689565,
+          "predictedToObservedRatio": 1.1374632144783323,
+          "absLogScaleError": 0.12880053239990685,
+          "fractionWithinNormal95": 0.9464285714285714
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 87.93230685959485,
+      "testMeanMinusTrainingAdu": -8.718631811910202,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 71.6338331331026,
+          "predictedToObservedRatio": 0.8146474906826146,
+          "absLogScaleError": 0.20499978607775676,
+          "fractionWithinNormal95": 0.8571428571428571
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 87.50991792618436,
+          "predictedToObservedRatio": 0.9951964306579044,
+          "absLogScaleError": 0.004815143561225694,
+          "fractionWithinNormal95": 0.9107142857142857
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 44.281900952610094,
+      "testMeanMinusTrainingAdu": -7.2108861772568495,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 34.050027452159036,
+          "predictedToObservedRatio": 0.768937798957613,
+          "absLogScaleError": 0.2627451983687006,
+          "fractionWithinNormal95": 0.875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 52.82530212132545,
+          "predictedToObservedRatio": 1.1929321231682983,
+          "absLogScaleError": 0.1764142455778643,
+          "fractionWithinNormal95": 0.9285714285714286
+        }
+      }
+    },
+    {
+      "parity": "G2",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 80.65652032773141,
+      "testMeanMinusTrainingAdu": -8.761663899288866,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 75.1639663852039,
+          "predictedToObservedRatio": 0.9319019228673686,
+          "absLogScaleError": 0.07052770280885023,
+          "fractionWithinNormal95": 0.9107142857142857
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 91.2291806981137,
+          "predictedToObservedRatio": 1.1310825253485077,
+          "absLogScaleError": 0.12317516118159845,
+          "fractionWithinNormal95": 0.9285714285714286
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 40.58883571129967,
+      "testMeanMinusTrainingAdu": 0.2899385751437804,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 19.968372813820032,
+          "predictedToObservedRatio": 0.4919671250451997,
+          "absLogScaleError": 0.7093433837361405,
+          "fractionWithinNormal95": 0.7083333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 34.04343081223263,
+          "predictedToObservedRatio": 0.8387387865564017,
+          "absLogScaleError": 0.1758559600179225,
+          "fractionWithinNormal95": 0.8958333333333334
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 29.665928504792863,
+          "predictedToObservedRatio": 0.7308888758426263,
+          "absLogScaleError": 0.31349384741921194,
+          "fractionWithinNormal95": 0.8125
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 67.79829332132151,
+      "testMeanMinusTrainingAdu": 3.861508548699918,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 43.22920855190342,
+          "predictedToObservedRatio": 0.6376149963985672,
+          "absLogScaleError": 0.4500206317096892,
+          "fractionWithinNormal95": 0.75
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 58.106556651490266,
+          "predictedToObservedRatio": 0.8570504330559108,
+          "absLogScaleError": 0.15425851374256339,
+          "fractionWithinNormal95": 0.8958333333333334
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 53.34355672211469,
+          "predictedToObservedRatio": 0.7867979282206942,
+          "absLogScaleError": 0.23978382564216125,
+          "fractionWithinNormal95": 0.875
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 41.75487612365653,
+      "testMeanMinusTrainingAdu": -1.7456781319102768,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 21.005448249588653,
+          "predictedToObservedRatio": 0.503065754221885,
+          "absLogScaleError": 0.6870343933268733,
+          "fractionWithinNormal95": 0.6875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 34.906340072179866,
+          "predictedToObservedRatio": 0.8359823645220545,
+          "absLogScaleError": 0.17914776118925227,
+          "fractionWithinNormal95": 0.8958333333333334
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 72.53190963025024,
+      "testMeanMinusTrainingAdu": 1.806588216995749,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 46.10793211960555,
+          "predictedToObservedRatio": 0.6356916887291731,
+          "absLogScaleError": 0.45304159932821025,
+          "fractionWithinNormal95": 0.7916666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 60.55394727147572,
+          "predictedToObservedRatio": 0.8348594098813169,
+          "absLogScaleError": 0.1804919397069574,
+          "fractionWithinNormal95": 0.9166666666666666
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 42.49666877510485,
+      "testMeanMinusTrainingAdu": -3.452435745797422,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 21.006777901250096,
+          "predictedToObservedRatio": 0.4943158724374218,
+          "absLogScaleError": 0.7045805482452141,
+          "fractionWithinNormal95": 0.6666666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 35.4002951510941,
+          "predictedToObservedRatio": 0.8330134142615925,
+          "absLogScaleError": 0.18270553338962212,
+          "fractionWithinNormal95": 0.8958333333333334
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "E+",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 74.12010298737036,
+      "testMeanMinusTrainingAdu": -0.9498917483677296,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 46.46043804666696,
+          "predictedToObservedRatio": 0.6268264097607035,
+          "absLogScaleError": 0.467085635117468,
+          "fractionWithinNormal95": 0.8125
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 60.44667291906569,
+          "predictedToObservedRatio": 0.8155233260990673,
+          "absLogScaleError": 0.2039252538978062,
+          "fractionWithinNormal95": 0.8958333333333334
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 37.10291204979892,
+      "testMeanMinusTrainingAdu": -3.6997165979090436,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 19.89403681153599,
+          "predictedToObservedRatio": 0.5361853211099588,
+          "absLogScaleError": 0.6232754293290433,
+          "fractionWithinNormal95": 0.71875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 35.07063018814793,
+          "predictedToObservedRatio": 0.9452258124935506,
+          "absLogScaleError": 0.056331425013967436,
+          "fractionWithinNormal95": 0.96875
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 29.555491537812546,
+          "predictedToObservedRatio": 0.7965814515621753,
+          "absLogScaleError": 0.22742589301211474,
+          "fractionWithinNormal95": 0.84375
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 65.09319544063253,
+      "testMeanMinusTrainingAdu": -9.428243976953354,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 42.79364577975783,
+          "predictedToObservedRatio": 0.6574211865015486,
+          "absLogScaleError": 0.4194303905537223,
+          "fractionWithinNormal95": 0.78125
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 59.2059305611808,
+          "predictedToObservedRatio": 0.909556370069109,
+          "absLogScaleError": 0.09479830375920392,
+          "fractionWithinNormal95": 0.90625
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 52.806085224941825,
+          "predictedToObservedRatio": 0.8112381773161372,
+          "absLogScaleError": 0.2091935844861942,
+          "fractionWithinNormal95": 0.84375
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 37.83944120035194,
+      "testMeanMinusTrainingAdu": -5.663893474259339,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 21.003303213855673,
+          "predictedToObservedRatio": 0.5550637786284308,
+          "absLogScaleError": 0.5886722553904686,
+          "fractionWithinNormal95": 0.75
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 35.9993057247936,
+          "predictedToObservedRatio": 0.9513699088256825,
+          "absLogScaleError": 0.04985232379433436,
+          "fractionWithinNormal95": 0.96875
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 65.54100185391155,
+      "testMeanMinusTrainingAdu": -12.177200890248407,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 45.69930715829399,
+          "predictedToObservedRatio": 0.6972628715709296,
+          "absLogScaleError": 0.36059279216313916,
+          "fractionWithinNormal95": 0.75
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 62.428285297645196,
+          "predictedToObservedRatio": 0.9525073394025242,
+          "absLogScaleError": 0.048657466601493324,
+          "fractionWithinNormal95": 0.90625
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 38.093002012407304,
+      "testMeanMinusTrainingAdu": -3.6261062801547053,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 21.068946748102974,
+          "predictedToObservedRatio": 0.5530923170938481,
+          "absLogScaleError": 0.592230352705628,
+          "fractionWithinNormal95": 0.78125
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 36.64165326388568,
+          "predictedToObservedRatio": 0.9618998589806887,
+          "absLogScaleError": 0.03884493042853815,
+          "fractionWithinNormal95": 0.96875
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "E-",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 63.773952334386614,
+      "testMeanMinusTrainingAdu": -9.238683763944515,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 46.17832991176638,
+          "predictedToObservedRatio": 0.7240939007455438,
+          "absLogScaleError": 0.3228341978440172,
+          "fractionWithinNormal95": 0.78125
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 63.036377867397576,
+          "predictedToObservedRatio": 0.9884345498437715,
+          "absLogScaleError": 0.011632850153057296,
+          "fractionWithinNormal95": 0.90625
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 35.371364977187284,
+      "testMeanMinusTrainingAdu": -6.299327009351321,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 19.27267826350644,
+          "predictedToObservedRatio": 0.5448666817335528,
+          "absLogScaleError": 0.60721413491579,
+          "fractionWithinNormal95": 0.7083333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 35.05791407566717,
+          "predictedToObservedRatio": 0.9911382865286009,
+          "absLogScaleError": 0.008901211976992002,
+          "fractionWithinNormal95": 0.9583333333333334
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 28.632372842385895,
+          "predictedToObservedRatio": 0.8094788782070556,
+          "absLogScaleError": 0.21136459859886145,
+          "fractionWithinNormal95": 0.8833333333333333
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 58.76274164239262,
+      "testMeanMinusTrainingAdu": -10.789068259708683,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 39.309350920397144,
+          "predictedToObservedRatio": 0.6689502535402226,
+          "absLogScaleError": 0.4020455810503634,
+          "fractionWithinNormal95": 0.8
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 60.68719182877788,
+          "predictedToObservedRatio": 1.0327494962385642,
+          "absLogScaleError": 0.03222465950818765,
+          "fractionWithinNormal95": 0.9666666666666667
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 48.50656907155864,
+          "predictedToObservedRatio": 0.8254647029022387,
+          "absLogScaleError": 0.19180877498283544,
+          "fractionWithinNormal95": 0.875
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 36.27819813882652,
+      "testMeanMinusTrainingAdu": -5.473335097023293,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 20.458628468690627,
+          "predictedToObservedRatio": 0.563937282397576,
+          "absLogScaleError": 0.5728122350901523,
+          "fractionWithinNormal95": 0.725
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 36.081698563729226,
+          "predictedToObservedRatio": 0.9945835354240764,
+          "absLogScaleError": 0.005431186805864583,
+          "fractionWithinNormal95": 0.9583333333333334
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 61.28647801241721,
+      "testMeanMinusTrainingAdu": -10.273018832150672,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 41.90390874231202,
+          "predictedToObservedRatio": 0.6837382421261325,
+          "absLogScaleError": 0.3801801215530229,
+          "fractionWithinNormal95": 0.775
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 63.98590200305432,
+          "predictedToObservedRatio": 1.0440459964119684,
+          "absLogScaleError": 0.04310354635579781,
+          "fractionWithinNormal95": 0.9666666666666667
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 37.27965194045782,
+      "testMeanMinusTrainingAdu": -4.373928901133223,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 20.409941825231233,
+          "predictedToObservedRatio": 0.5474820917810475,
+          "absLogScaleError": 0.602425526902147,
+          "fractionWithinNormal95": 0.7166666666666667
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 36.32682941289555,
+          "predictedToObservedRatio": 0.9744412171797072,
+          "absLogScaleError": 0.025891082859850957,
+          "fractionWithinNormal95": 0.925
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "W+",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 62.71056294806655,
+      "testMeanMinusTrainingAdu": -7.983357841323574,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 41.882606029814625,
+          "predictedToObservedRatio": 0.667871632160271,
+          "absLogScaleError": 0.4036592913367607,
+          "fractionWithinNormal95": 0.7916666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 63.393875537015916,
+          "predictedToObservedRatio": 1.0108962917382076,
+          "absLogScaleError": 0.010837354893579799,
+          "fractionWithinNormal95": 0.95
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 27.735556469966916,
+      "testMeanMinusTrainingAdu": 11.288378449302687,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 20.08155075634845,
+          "predictedToObservedRatio": 0.7240363386288461,
+          "absLogScaleError": 0.32291369637966394,
+          "fractionWithinNormal95": 0.8035714285714286
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 36.79721742553224,
+          "predictedToObservedRatio": 1.3267163925619312,
+          "absLogScaleError": 0.2827070117564118,
+          "fractionWithinNormal95": 0.9642857142857143
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 29.83407083580162,
+          "predictedToObservedRatio": 1.075661520190051,
+          "absLogScaleError": 0.0729358399372646,
+          "fractionWithinNormal95": 0.9642857142857143
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 50.30275543048431,
+      "testMeanMinusTrainingAdu": 18.313030845984585,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 42.97565473524137,
+          "predictedToObservedRatio": 0.8543399733764366,
+          "absLogScaleError": 0.15742606912390533,
+          "fractionWithinNormal95": 0.8928571428571429
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 61.86744720419866,
+          "predictedToObservedRatio": 1.2299017553759282,
+          "absLogScaleError": 0.20693429251614684,
+          "fractionWithinNormal95": 0.9464285714285714
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 53.03067885887597,
+          "predictedToObservedRatio": 1.0542300994258953,
+          "absLogScaleError": 0.05281073694362264,
+          "fractionWithinNormal95": 0.9285714285714286
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 28.130169310383348,
+      "testMeanMinusTrainingAdu": 13.156470328205653,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 21.096553301974375,
+          "predictedToObservedRatio": 0.7499618316974459,
+          "absLogScaleError": 0.2877329648168475,
+          "fractionWithinNormal95": 0.8035714285714286
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 37.723334768096336,
+          "predictedToObservedRatio": 1.3410276472872837,
+          "absLogScaleError": 0.293436221005199,
+          "fractionWithinNormal95": 0.9642857142857143
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 53.32841364870158,
+      "testMeanMinusTrainingAdu": 21.152220228885174,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 45.73117407157838,
+          "predictedToObservedRatio": 0.8575386167087277,
+          "absLogScaleError": 0.15368906689338885,
+          "fractionWithinNormal95": 0.8928571428571429
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 64.59856970506364,
+          "predictedToObservedRatio": 1.2113349204535444,
+          "absLogScaleError": 0.19172299153083233,
+          "fractionWithinNormal95": 0.9642857142857143
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 28.098147027077477,
+      "testMeanMinusTrainingAdu": 11.771747140061125,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 21.267836601976857,
+          "predictedToObservedRatio": 0.7569124249183257,
+          "absLogScaleError": 0.27850771926690177,
+          "fractionWithinNormal95": 0.8214285714285714
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 38.51960961210541,
+          "predictedToObservedRatio": 1.3708950122221595,
+          "absLogScaleError": 0.31546382012948626,
+          "fractionWithinNormal95": 0.9642857142857143
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 0,
+      "heldOut": "W-",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 51.60505581319033,
+      "testMeanMinusTrainingAdu": 18.392411107683788,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 46.36974224920748,
+          "predictedToObservedRatio": 0.898550374929646,
+          "absLogScaleError": 0.10697250874344404,
+          "fractionWithinNormal95": 0.875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 65.48277139186234,
+          "predictedToObservedRatio": 1.2689216271543078,
+          "absLogScaleError": 0.23816742729337986,
+          "fractionWithinNormal95": 0.9821428571428571
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 41.67917409222166,
+      "testMeanMinusTrainingAdu": 0.4840649062113709,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 19.8265697423215,
+          "predictedToObservedRatio": 0.4756948805763792,
+          "absLogScaleError": 0.7429786374761449,
+          "fractionWithinNormal95": 0.6041666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 32.76012010806112,
+          "predictedToObservedRatio": 0.7860069404344304,
+          "absLogScaleError": 0.24078965652266543,
+          "fractionWithinNormal95": 0.875
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 30.087392333919592,
+          "predictedToObservedRatio": 0.7218807231483655,
+          "absLogScaleError": 0.32589535713251055,
+          "fractionWithinNormal95": 0.8541666666666666
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 69.01925533253181,
+      "testMeanMinusTrainingAdu": 3.9707132768804794,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 43.55314974592791,
+          "predictedToObservedRatio": 0.6310289720758461,
+          "absLogScaleError": 0.4604035029532113,
+          "fractionWithinNormal95": 0.7708333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 55.60973517208074,
+          "predictedToObservedRatio": 0.8057133462851116,
+          "absLogScaleError": 0.21602724950422034,
+          "fractionWithinNormal95": 0.8958333333333334
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 53.61960231264915,
+          "predictedToObservedRatio": 0.776878887700428,
+          "absLogScaleError": 0.2524708124491641,
+          "fractionWithinNormal95": 0.8958333333333334
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 42.75805415587665,
+      "testMeanMinusTrainingAdu": -2.5615233955704406,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 20.935536996823558,
+          "predictedToObservedRatio": 0.4896279171288291,
+          "absLogScaleError": 0.7141095291301439,
+          "fractionWithinNormal95": 0.6875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 33.88689475030278,
+          "predictedToObservedRatio": 0.7925265875469073,
+          "absLogScaleError": 0.2325292248383669,
+          "fractionWithinNormal95": 0.875
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 73.2971263628234,
+      "testMeanMinusTrainingAdu": 0.12544499179061575,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 46.476614182382924,
+          "predictedToObservedRatio": 0.6340850793020454,
+          "absLogScaleError": 0.45557213906546384,
+          "fractionWithinNormal95": 0.7916666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 58.75050415624551,
+          "predictedToObservedRatio": 0.8015389834715813,
+          "absLogScaleError": 0.221221669972367,
+          "fractionWithinNormal95": 0.875
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 43.42249550176709,
+      "testMeanMinusTrainingAdu": -4.538517874875523,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 20.980527461228167,
+          "predictedToObservedRatio": 0.4831718494938726,
+          "absLogScaleError": 0.7273828925564043,
+          "fractionWithinNormal95": 0.6666666666666666
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 34.66714195582036,
+          "predictedToObservedRatio": 0.7983682548694047,
+          "absLogScaleError": 0.22518531571048417,
+          "fractionWithinNormal95": 0.875
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "E+",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 208,
+      "testWindows": 48,
+      "trainTracks": 26,
+      "testTracks": 6,
+      "status": "MEASURED",
+      "observedStdAdu": 74.34915457438187,
+      "testMeanMinusTrainingAdu": -2.879585547425326,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 46.902294413508976,
+          "predictedToObservedRatio": 0.630838301820716,
+          "absLogScaleError": 0.46070570629983176,
+          "fractionWithinNormal95": 0.8125
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 59.39173711970304,
+          "predictedToObservedRatio": 0.7988219564794804,
+          "absLogScaleError": 0.224617190988638,
+          "fractionWithinNormal95": 0.875
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 33.350301641464235,
+      "testMeanMinusTrainingAdu": -4.028275880657816,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 19.86522029115821,
+          "predictedToObservedRatio": 0.5956533918259946,
+          "absLogScaleError": 0.518096338425783,
+          "fractionWithinNormal95": 0.78125
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 34.7237109140632,
+          "predictedToObservedRatio": 1.0411813148607751,
+          "absLogScaleError": 0.040355948203883614,
+          "fractionWithinNormal95": 1.0
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 30.146045658316353,
+          "predictedToObservedRatio": 0.90392122933113,
+          "absLogScaleError": 0.10101305808214854,
+          "fractionWithinNormal95": 0.875
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 58.50178446120237,
+      "testMeanMinusTrainingAdu": -11.840954514543732,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 43.128399116734016,
+          "predictedToObservedRatio": 0.7372151040168051,
+          "absLogScaleError": 0.30487556503931884,
+          "fractionWithinNormal95": 0.8125
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 58.17171038075775,
+          "predictedToObservedRatio": 0.9943578801316134,
+          "absLogScaleError": 0.005658096750688833,
+          "fractionWithinNormal95": 0.96875
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 53.096678943104486,
+          "predictedToObservedRatio": 0.9076078521727404,
+          "absLogScaleError": 0.0969428745352717,
+          "fractionWithinNormal95": 0.875
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 35.353229124917604,
+      "testMeanMinusTrainingAdu": -5.673045107570835,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 20.975801176350274,
+          "predictedToObservedRatio": 0.5933206582695482,
+          "absLogScaleError": 0.5220202870593503,
+          "fractionWithinNormal95": 0.71875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 35.70178978519774,
+          "predictedToObservedRatio": 1.0098593726487763,
+          "absLogScaleError": 0.009811086157863911,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 61.145670486449134,
+      "testMeanMinusTrainingAdu": -14.268696104775582,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 46.040348321863256,
+          "predictedToObservedRatio": 0.7529617053110332,
+          "absLogScaleError": 0.2837409086361083,
+          "fractionWithinNormal95": 0.8125
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 61.57095440929417,
+          "predictedToObservedRatio": 1.0069552581476604,
+          "absLogScaleError": 0.0069311819128621815,
+          "fractionWithinNormal95": 0.9375
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 36.19889250294699,
+      "testMeanMinusTrainingAdu": -3.7196486960301898,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 21.07975659890943,
+          "predictedToObservedRatio": 0.5823315339604189,
+          "absLogScaleError": 0.5407153474572796,
+          "fractionWithinNormal95": 0.6875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 36.50595559705118,
+          "predictedToObservedRatio": 1.0084826654317998,
+          "absLogScaleError": 0.008446889798168811,
+          "fractionWithinNormal95": 1.0
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "E-",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 224,
+      "testWindows": 32,
+      "trainTracks": 28,
+      "testTracks": 4,
+      "status": "MEASURED",
+      "observedStdAdu": 60.91369091142551,
+      "testMeanMinusTrainingAdu": -11.725534475883272,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 46.57951954896143,
+          "predictedToObservedRatio": 0.7646806301179915,
+          "absLogScaleError": 0.2682970092933184,
+          "fractionWithinNormal95": 0.8125
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 62.51179962980981,
+          "predictedToObservedRatio": 1.0262356244462039,
+          "absLogScaleError": 0.025897373838598504,
+          "fractionWithinNormal95": 0.96875
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 34.05784556645634,
+      "testMeanMinusTrainingAdu": -7.206982865183594,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 19.23740733653391,
+          "predictedToObservedRatio": 0.5648451044560752,
+          "absLogScaleError": 0.571203736827239,
+          "fractionWithinNormal95": 0.7333333333333333
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 34.69115905325097,
+          "predictedToObservedRatio": 1.0185952304457677,
+          "absLogScaleError": 0.018424452996936853,
+          "fractionWithinNormal95": 0.9416666666666667
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 29.193321363413343,
+          "predictedToObservedRatio": 0.8571687632574715,
+          "absLogScaleError": 0.15412045648360476,
+          "fractionWithinNormal95": 0.9083333333333333
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 56.518459368518435,
+      "testMeanMinusTrainingAdu": -11.811228986123702,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 39.84397248063415,
+          "predictedToObservedRatio": 0.7049727279513884,
+          "absLogScaleError": 0.34959616067500004,
+          "fractionWithinNormal95": 0.8166666666666667
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 59.355986030542304,
+          "predictedToObservedRatio": 1.0502053080308202,
+          "absLogScaleError": 0.048985676513572045,
+          "fractionWithinNormal95": 0.9583333333333334
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 49.05312179327487,
+          "predictedToObservedRatio": 0.8679132860546114,
+          "absLogScaleError": 0.14166347017095268,
+          "fractionWithinNormal95": 0.8916666666666667
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 34.87679378823871,
+      "testMeanMinusTrainingAdu": -6.1485341608389055,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 20.445107872842257,
+          "predictedToObservedRatio": 0.5862095007063648,
+          "absLogScaleError": 0.5340780435586795,
+          "fractionWithinNormal95": 0.7416666666666667
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 36.18120503604636,
+          "predictedToObservedRatio": 1.037400549366081,
+          "absLogScaleError": 0.03671811249554014,
+          "fractionWithinNormal95": 0.95
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 58.89446035530123,
+      "testMeanMinusTrainingAdu": -10.686975692310513,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 42.345203752901874,
+          "predictedToObservedRatio": 0.7190014731001824,
+          "absLogScaleError": 0.32989187244513307,
+          "fractionWithinNormal95": 0.8083333333333333
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 63.65142495630529,
+          "predictedToObservedRatio": 1.0807710024390413,
+          "absLogScaleError": 0.07767467758431483,
+          "fractionWithinNormal95": 0.9583333333333334
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 36.152250204140145,
+      "testMeanMinusTrainingAdu": -4.89780824261587,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 20.433373598868865,
+          "predictedToObservedRatio": 0.5652033686281813,
+          "absLogScaleError": 0.5705696681255107,
+          "fractionWithinNormal95": 0.7666666666666667
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 36.62995725781264,
+          "predictedToObservedRatio": 1.0132137571236932,
+          "absLogScaleError": 0.013127216948677287,
+          "fractionWithinNormal95": 0.95
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "W+",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 136,
+      "testWindows": 120,
+      "trainTracks": 17,
+      "testTracks": 15,
+      "status": "MEASURED",
+      "observedStdAdu": 61.06499369813493,
+      "testMeanMinusTrainingAdu": -8.32085576530638,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 42.29086458670531,
+          "predictedToObservedRatio": 0.6925549652189185,
+          "absLogScaleError": 0.3673676719131635,
+          "fractionWithinNormal95": 0.8333333333333334
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 63.37076420785709,
+          "predictedToObservedRatio": 1.037759285149858,
+          "absLogScaleError": 0.03706385529701869,
+          "fractionWithinNormal95": 0.925
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "bilinear",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 27.641464712843412,
+      "testMeanMinusTrainingAdu": 12.648190879351532,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 19.86355118784306,
+          "predictedToObservedRatio": 0.7186142772894956,
+          "absLogScaleError": 0.3304305362987312,
+          "fractionWithinNormal95": 0.7678571428571429
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 35.78209204643173,
+          "predictedToObservedRatio": 1.2945078134664054,
+          "absLogScaleError": 0.25813055608649266,
+          "fractionWithinNormal95": 0.9821428571428571
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 30.14351274581856,
+          "predictedToObservedRatio": 1.0905179251160517,
+          "absLogScaleError": 0.08665274404490306,
+          "fractionWithinNormal95": 0.9285714285714286
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "bilinear",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 48.698657685900216,
+      "testMeanMinusTrainingAdu": 21.249251576554784,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 42.99199028782705,
+          "predictedToObservedRatio": 0.8828167413796002,
+          "absLogScaleError": 0.12463764082422629,
+          "fractionWithinNormal95": 0.8571428571428571
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 59.918378489738586,
+          "predictedToObservedRatio": 1.2303907609980558,
+          "absLogScaleError": 0.20733181079928803,
+          "fractionWithinNormal95": 0.9642857142857143
+        },
+        "m8TransferredFactor": {
+          "predictedStdAdu": 52.928741900649605,
+          "predictedToObservedRatio": 1.0868624396596898,
+          "absLogScaleError": 0.08329504967982104,
+          "fractionWithinNormal95": 0.9642857142857143
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "drop1Matched",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 28.48433030991319,
+      "testMeanMinusTrainingAdu": 14.873456644404815,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 20.943497064227813,
+          "predictedToObservedRatio": 0.7352638042165591,
+          "absLogScaleError": 0.3075259268632661,
+          "fractionWithinNormal95": 0.7678571428571429
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 36.80611143951555,
+          "predictedToObservedRatio": 1.2921529500276223,
+          "absLogScaleError": 0.25630978072809046,
+          "fractionWithinNormal95": 0.9642857142857143
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "drop1Matched",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 53.308204568582376,
+      "testMeanMinusTrainingAdu": 24.5925905517412,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 45.78838506484396,
+          "predictedToObservedRatio": 0.858936920412242,
+          "absLogScaleError": 0.152059793440206,
+          "fractionWithinNormal95": 0.875
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 62.7764432427213,
+          "predictedToObservedRatio": 1.177613160127308,
+          "absLogScaleError": 0.1634896443098779,
+          "fractionWithinNormal95": 0.9642857142857143
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "drop07Matched",
+      "side": 3,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 28.709831518971328,
+      "testMeanMinusTrainingAdu": 13.56314596744577,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 21.156467535337875,
+          "predictedToObservedRatio": 0.7369067116035765,
+          "absLogScaleError": 0.3052939733614261,
+          "fractionWithinNormal95": 0.8035714285714286
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 37.831620400306576,
+          "predictedToObservedRatio": 1.3177235253124913,
+          "absLogScaleError": 0.2759056457241817,
+          "fractionWithinNormal95": 0.9642857142857143
+        }
+      }
+    },
+    {
+      "parity": "R",
+      "calibration": 1,
+      "heldOut": "W-",
+      "method": "drop07Matched",
+      "side": 5,
+      "trainWindows": 200,
+      "testWindows": 56,
+      "trainTracks": 25,
+      "testTracks": 7,
+      "status": "MEASURED",
+      "observedStdAdu": 52.03281836373484,
+      "testMeanMinusTrainingAdu": 22.19596243914517,
+      "predictions": {
+        "diagonal": {
+          "predictedStdAdu": 46.49285477760283,
+          "predictedToObservedRatio": 0.8935294346847608,
+          "absLogScaleError": 0.11257600179738726,
+          "fractionWithinNormal95": 0.8928571428571429
+        },
+        "trainingCovariance": {
+          "predictedStdAdu": 64.18548365523108,
+          "predictedToObservedRatio": 1.233557698269257,
+          "absLogScaleError": 0.2099024319526982,
+          "fractionWithinNormal95": 0.9821428571428571
+        }
+      }
+    }
+  ],
+  "summary": [
+    {
+      "method": "bilinear",
+      "side": 3,
+      "measuredFolds": 32,
+      "models": {
+        "diagonal": {
+          "medianAbsLogScaleError": 0.40459006561285404,
+          "medianFractionWithinNormal95": 0.8125,
+          "fractionOfFoldsWithLowerScaleErrorThanDiagonal": 0.0
+        },
+        "trainingCovariance": {
+          "medianAbsLogScaleError": 0.1835986883872024,
+          "medianFractionWithinNormal95": 0.9642857142857143,
+          "fractionOfFoldsWithLowerScaleErrorThanDiagonal": 0.875
+        },
+        "m8TransferredFactor": {
+          "medianAbsLogScaleError": 0.21939524580548808,
+          "medianFractionWithinNormal95": 0.9464285714285714,
+          "fractionOfFoldsWithLowerScaleErrorThanDiagonal": 0.84375
+        }
+      }
+    },
+    {
+      "method": "bilinear",
+      "side": 5,
+      "measuredFolds": 32,
+      "models": {
+        "diagonal": {
+          "medianAbsLogScaleError": 0.2701037218951209,
+          "medianFractionWithinNormal95": 0.875,
+          "fractionOfFoldsWithLowerScaleErrorThanDiagonal": 0.0
+        },
+        "trainingCovariance": {
+          "medianAbsLogScaleError": 0.20929208728180843,
+          "medianFractionWithinNormal95": 0.9654761904761905,
+          "fractionOfFoldsWithLowerScaleErrorThanDiagonal": 0.59375
+        },
+        "m8TransferredFactor": {
+          "medianAbsLogScaleError": 0.22448870506417773,
+          "medianFractionWithinNormal95": 0.9642857142857143,
+          "fractionOfFoldsWithLowerScaleErrorThanDiagonal": 0.65625
+        }
+      }
+    },
+    {
+      "method": "drop1Matched",
+      "side": 3,
+      "measuredFolds": 32,
+      "models": {
+        "diagonal": {
+          "medianAbsLogScaleError": 0.381229300241763,
+          "medianFractionWithinNormal95": 0.8125,
+          "fractionOfFoldsWithLowerScaleErrorThanDiagonal": 0.0
+        },
+        "trainingCovariance": {
+          "medianAbsLogScaleError": 0.17624338785343718,
+          "medianFractionWithinNormal95": 0.9642857142857143,
+          "fractionOfFoldsWithLowerScaleErrorThanDiagonal": 0.875
+        }
+      }
+    },
+    {
+      "method": "drop1Matched",
+      "side": 5,
+      "measuredFolds": 32,
+      "models": {
+        "diagonal": {
+          "medianAbsLogScaleError": 0.22060073021641166,
+          "medianFractionWithinNormal95": 0.8660714285714286,
+          "fractionOfFoldsWithLowerScaleErrorThanDiagonal": 0.0
+        },
+        "trainingCovariance": {
+          "medianAbsLogScaleError": 0.18978879994783515,
+          "medianFractionWithinNormal95": 0.9642857142857143,
+          "fractionOfFoldsWithLowerScaleErrorThanDiagonal": 0.5625
+        }
+      }
+    },
+    {
+      "method": "drop07Matched",
+      "side": 3,
+      "measuredFolds": 32,
+      "models": {
+        "diagonal": {
+          "medianAbsLogScaleError": 0.3575727914285347,
+          "medianFractionWithinNormal95": 0.8273809523809523,
+          "fractionOfFoldsWithLowerScaleErrorThanDiagonal": 0.0
+        },
+        "trainingCovariance": {
+          "medianAbsLogScaleError": 0.18044001645402008,
+          "medianFractionWithinNormal95": 0.9464285714285714,
+          "fractionOfFoldsWithLowerScaleErrorThanDiagonal": 0.84375
+        }
+      }
+    },
+    {
+      "method": "drop07Matched",
+      "side": 5,
+      "measuredFolds": 32,
+      "models": {
+        "diagonal": {
+          "medianAbsLogScaleError": 0.17351233449582254,
+          "medianFractionWithinNormal95": 0.8928571428571429,
+          "fractionOfFoldsWithLowerScaleErrorThanDiagonal": 0.0
+        },
+        "trainingCovariance": {
+          "medianAbsLogScaleError": 0.22490164615667685,
+          "medianFractionWithinNormal95": 0.9642857142857143,
+          "fractionOfFoldsWithLowerScaleErrorThanDiagonal": 0.46875
+        }
+      }
+    }
+  ],
+  "independentExposureSequenceOfM8": true,
+  "independentStarsWithinSameIC1805Exposures": false,
+  "nativePixInsightExecutions": 0,
+  "scientificClosures": 0
+}

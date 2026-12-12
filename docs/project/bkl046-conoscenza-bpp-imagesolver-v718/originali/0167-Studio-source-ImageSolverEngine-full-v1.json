@@ -1,0 +1,46 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL1692LINE_ENGINE_READ_SELECTED_NATIVE_EARLY_GATE_FULL_ASTROMETRY_PENDING",
+  "sources": [
+    {
+      "relativePath": "src/scripts/ImageSolver/ImageSolverEngine.js",
+      "sha256": "9ec0c2e0a25f7a04dcaddd347eff58b9fc711d3df5d6b012406ccba9e283b7e0",
+      "lineCount": 1692,
+      "reviewedLines": [
+        [
+          1,
+          1692
+        ]
+      ],
+      "fullFileRead": true
+    },
+    {
+      "relativePath": "src/scripts/ImageSolver/ImageSolver.js",
+      "sha256": "50c587378c8c204974f0791072d39eb0c7e453ce3f742f79fcb82383c84a27c7",
+      "reviewedLines": [
+        [
+          1,
+          110
+        ]
+      ],
+      "fullFileRead": false
+    }
+  ],
+  "findings": [
+    "Engine defines CatalogMode0local-text,1online,2automatic,3local-XPSD andIntersectionMode0never,1automatic,2always. Prior wrapper fixtures used explicitly controlled enum values,not actual enums.",
+    "Constructor creates SolverConfiguration andAstrometricMetadata;configuration creates catalog objects andpersistent structures. Dependencies remain toread/test.",
+    "initialize loads settings/parameters andextracts image metadata beforeorafter loads depending prioritizeSettings;migration compares dotted components as strings. Real persistence/domain behavior unverified.",
+    "Temporary star CSV paths include CoreApplication.instance withreference/target suffixes;source6.5 engine doesnot use wrapper obsolete STAR_CSV_FILE define in shownmethod.",
+    "Initial alignment tries normal/mirrored coordinates andoptional apparent/exhaustive paths;homography andspline fitting depend oncatalog/support gates.",
+    "Support gates arestage-specific:detected6,valid PSF/conflicts6,initial template3,predicted coords4,optimization valid matches4 plus external catalog minimum constant. Counts are not scientific accuracy proof.",
+    "PSF.signal used as ranking flux;numeric score numValid/(1+rms) andconvergence thresholds areinternal heuristics,not verified uncertainty ortruth-level astrometric error.",
+    "RA center isnormalized0..360;metadataDelta directly subtracts RA values beforecos(dec),so boundary behavior requires an explicit scientific test.",
+    "Successful solve mutates ownedwindow keywords/properties andregenerates astrometry;optional controls show images anddistortion model canwrite file/dialog."
+  ],
+  "limitations": [
+    "Full engine source reading doesnot prove astrometry includes,constructors,projection/catalog behavior orscientific accuracy.",
+    "Only no-source native early path currently proposed/probed;full engine library not instantiated yet.",
+    "Source algorithm comments/comparisons andheuristic thresholds arevendor implementation claims,not reproduced scientific efficacy."
+  ],
+  "activatedInPortal": false
+}

@@ -1,0 +1,315 @@
+{
+  "status": "EXHAUSTIVE_DOCUMENTARY_REQUIREMENT_AUDIT_NOT_SCIENTIFIC_VALIDATION",
+  "ledgerFile": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Registro-requisiti-chiusura-v22.json",
+  "ledgerSha256": "9372fc17ba09d48d37940bb188144510bc9f8148cecda4650d2403d39be236ca",
+  "matrix": "v568",
+  "matrixRows": 4920,
+  "allRowCriteriaHashesVerified": true,
+  "rowKinds": {
+    "process": 125,
+    "script_file": 368,
+    "pjsr_object": 239,
+    "pjsr_member": 4188
+  },
+  "documentaryFullClosuresEstablished": 0,
+  "scientificFamilies": [
+    {
+      "id": "PSF_PIXEL",
+      "status": "INCOMPLETE_AS_RECORDED_IN_CURRENT_KNOWLEDGE",
+      "axes": [
+        {
+          "axis": "Well sampled through undersampled Gaussian and Moffat profiles",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        },
+        {
+          "axis": "Ellipticity, orientation and subpixel phase",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        },
+        {
+          "axis": "Spatially variable PSF and chromatic widths",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        },
+        {
+          "axis": "Isolated versus confused point sources",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        }
+      ],
+      "measures": [
+        "Fixed-identity positional error",
+        "Aperture flux and encircled energy",
+        "Profile residual and wings",
+        "Fit failures and missed sources",
+        "Sensitivity to fit region/start",
+        "Reconvolution residual with declared forward operator"
+      ],
+      "controls": [
+        "No treatment",
+        "Noise-free pixel-integrated truth",
+        "Same source identities and apertures across candidates"
+      ]
+    },
+    {
+      "id": "NOISE_FLUX",
+      "status": "INCOMPLETE_AS_RECORDED_IN_CURRENT_KNOWLEDGE",
+      "axes": [
+        {
+          "axis": "Poisson-dominated, read-noise-dominated and mixed regimes",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        },
+        {
+          "axis": "Spatially varying exposure/noise",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        },
+        {
+          "axis": "Independent and resampled correlated noise",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        }
+      ],
+      "measures": [
+        "Bias and repeat variance of fixed-aperture flux",
+        "Interval coverage against truth",
+        "Autocovariance and noise power spectrum",
+        "Residual signal leakage",
+        "Empirical empty-aperture dispersion at several scales"
+      ],
+      "controls": [
+        "No treatment",
+        "Same noise realization across candidates",
+        "Distinct independent realizations for uncertainty"
+      ]
+    },
+    {
+      "id": "DIFFUSE_BACKGROUND",
+      "status": "INCOMPLETE_AS_RECORDED_IN_CURRENT_KNOWLEDGE",
+      "axes": [
+        {
+          "axis": "Analytic low-contrast filaments and broad diffuse components",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        },
+        {
+          "axis": "Additive gradients and multiplicative sensitivity variation separately",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        },
+        {
+          "axis": "Contaminated background samples and field edges",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        }
+      ],
+      "measures": [
+        "Diffuse integrated-flux bias",
+        "Morphological residual versus known truth",
+        "Held-out background bias",
+        "Signal in subtraction model",
+        "Boundary residual and uncertainty"
+      ],
+      "controls": [
+        "Known background only",
+        "Known signal without gradient",
+        "Omitted background correction"
+      ]
+    },
+    {
+      "id": "CFA_DITHER_DRIZZLE",
+      "status": "INCOMPLETE_AS_RECORDED_IN_CURRENT_KNOWLEDGE",
+      "axes": [
+        {
+          "axis": "Four Bayer patterns",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        },
+        {
+          "axis": "Subpixel dither diversity versus repeated identical offsets",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        },
+        {
+          "axis": "Coverage holes and varying weights",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        },
+        {
+          "axis": "Debayer/registration/drizzle alternatives at matched angular scale",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        }
+      ],
+      "measures": [
+        "Flux normalization",
+        "Encircled energy at common angular radii",
+        "Chromatic aliasing",
+        "Coverage-conditioned variance",
+        "Correlated noise and ringing"
+      ],
+      "controls": [
+        "Direct known RGB/channel truth",
+        "No dither control",
+        "Matched field and output scale"
+      ]
+    },
+    {
+      "id": "FILTER_COLOR",
+      "status": "INCOMPLETE_AS_RECORDED_IN_CURRENT_KNOWLEDGE",
+      "axes": [
+        {
+          "axis": "Broadband response and narrowband channel mappings",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        },
+        {
+          "axis": "Nominal versus perturbed filter/QE curves",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        },
+        {
+          "axis": "PSF mismatch between bands",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        },
+        {
+          "axis": "Background and stellar spectral variation",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        }
+      ],
+      "measures": [
+        "Independent-star residuals",
+        "Passband sensitivity",
+        "Line/diffuse-channel conservation",
+        "Color ratios on linear checkpoints",
+        "Gamut and clipping after presentation"
+      ],
+      "controls": [
+        "Known response generator",
+        "Response held out from calibration",
+        "Palette evaluated separately from photometry"
+      ]
+    },
+    {
+      "id": "SATURATION_BLEND",
+      "status": "INCOMPLETE_AS_RECORDED_IN_CURRENT_KNOWLEDGE",
+      "axes": [
+        {
+          "axis": "Unsaturated, detector-saturated and near-limit cores",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        },
+        {
+          "axis": "Close pairs and extended-plus-point overlap",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        },
+        {
+          "axis": "Channel-dependent saturation",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        },
+        {
+          "axis": "Mask transition and recomposition cases",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        }
+      ],
+      "measures": [
+        "Mask/core provenance",
+        "Recovered flux bias where identifiable",
+        "Ringing and false structure",
+        "Per-channel clipping location",
+        "Undetected/merged components"
+      ],
+      "controls": [
+        "Unsaturated truth retained only for verification",
+        "No treatment",
+        "Do not admit saturated truth as model input"
+      ]
+    },
+    {
+      "id": "VERSION_BACKEND",
+      "status": "INCOMPLETE_AS_RECORDED_IN_CURRENT_KNOWLEDGE",
+      "axes": [
+        {
+          "axis": "Knowledge versions on one exact input",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        },
+        {
+          "axis": "Model or adapter changes as separate experiments",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        },
+        {
+          "axis": "Repeated stochastic decision outcomes",
+          "criterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "status": "COMPLETION_NOT_PROVEN",
+          "explicitClosureEvidenceCount": 0
+        }
+      ],
+      "measures": [
+        "Paired scientific effects and regressions",
+        "Decision stability",
+        "Missing evidence handling",
+        "STOP/control preservation",
+        "Cost and latency with verified accounting"
+      ],
+      "controls": [
+        "Fixed model snapshot/settings, input, adapter, recipe and budget",
+        "Re-measure both outputs under one protocol",
+        "No retry of indeterminate provider consumption"
+      ]
+    }
+  ],
+  "crossCuttingCriteria": [
+    "Reconcile every knowledge card and inherited restriction with exact immutable reports.",
+    "Validate measurement adapters with uncertainty,failures and admissible input domains.",
+    "Compare candidate workflows under explicit scientific/presentation objectives with independent representative cases.",
+    "Maintain verified provenance,hashes,History,checkpoint and archive replay.",
+    "Preserve portal/M27/master/installed-script/migration constraints throughout."
+  ],
+  "priorityOrder": [
+    "Resolve current knowledge/matrix reconciliation debts before repeating tests.",
+    "Close measurement-domain and uncertainty prerequisites.",
+    "Complete missing scene-family/parameter coverage with frozen verification plans.",
+    "Evaluate representative workflow comparisons and abstention requirements.",
+    "Audit every explicit requirement against authoritative evidence."
+  ],
+  "limits": [
+    "Empty family closureEvidence arrays are a ledger state, not proof no scientific evidence exists elsewhere.",
+    "This audit verifies recorded requirements, not all manuals, source branches or scientific domains.",
+    "New same-catalogue covariance diagnostics do not close independent truth, actual passband or uncertainty coverage prerequisites."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false
+}

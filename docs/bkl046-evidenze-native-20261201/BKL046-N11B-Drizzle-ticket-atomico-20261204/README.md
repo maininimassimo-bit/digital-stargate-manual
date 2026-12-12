@@ -1,0 +1,7 @@
+# BKL-046 N11B · Pubblicazione atomica del ticket su Windows
+
+Lo script PJSR aspetta che compaia ticket.json e lo legge subito. Scrivere direttamente con creazione esclusiva rende il nome visibile prima che tutti i byte siano stati scritti. Il nuovo componente prepara il file nella stessa directory su O:, sincronizza e rilegge i byte, rivalida il contesto e pubblica il nome finale tramite rinomina Windows senza sostituzione.
+
+Il supervisore deve mantenere la custodia della directory e fornire il controllo dei record R4 e dell'handle originale. Il componente chiama quel controllo prima di scrivere, prima della rinomina e dopo la rilettura. Il limite temporale usa l'orologio monotono. Un errore dopo la rinomina viene riportato come pubblicazione incerta e il ticket resta disponibile per l'audit. La prenotazione deve restare trattenuta e il supervisore deve gestire l'esito senza ripetere la pubblicazione. Il componente è privo di azioni di chiusura o rilascio.
+
+Nella replica su DSG-Shared un processo Python separato ha atteso lo stesso nome finale e ha letto il ticket REPLICA completo mentre il file provvisorio restava invisibile a quel consumatore. Altri quattro casi confermano conservazione del file preesistente, rifiuto prima della rinomina, segnalazione di incertezza con conservazione del file dopo la rinomina e scadenza senza scrittura. I rapporti coincidono byte per byte. I controlli dell'handle e di R4 sono simulati in questo collaudo del trasporto. Nessun avvio di PixInsight o ammissione canonica.

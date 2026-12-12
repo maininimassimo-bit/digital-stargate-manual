@@ -1,0 +1,7 @@
+# BKL-046 MARS v12 · Scambio dei file dell'emittente in replica
+
+Il banco usa i quattro file esatti della candidata, i quattro originali installati e copie dei record R4 e delle ricevute storiche. Verifica le impronte prima di scrivere nella replica O:. La configurazione SCM è rappresentata da un file della replica. Due lock Windows vengono contesi da un altro processo. Il helper rifiuta percorsi esterni al perimetro di replica.
+
+Una copia immutabile dei file di partenza e un record d'intento precedono lo scambio. Sono stati provati sei arresti reali del processo, dopo l'intento e dopo ciascuna sostituzione. Per ogni scenario si interrompe anche il ripristino e lo si riprende fino alla rilettura di tutti i byte originali. Nel caso senza interruzioni il commit rilegge l'intera candidata e la ripetizione restituisce lo stesso esito. Le due serie di prove producono JSON identici.
+
+Un file attivo estraneo, un backup alterato, una candidata alterata o una ricevuta storica modificata impediscono il ripristino automatico. I confronti successivi attestano che il rifiuto lascia intatto lo stato rilevato. Le prove coprono arresti del processo sulla replica, senza simulare la perdita di alimentazione. Il servizio installato e R4 conservano il loro stato. Per il deployment restano da accertare la directory protetta, la transizione sotto i lock canonici, le revisioni e l'attestazione sotto il token reale del servizio.

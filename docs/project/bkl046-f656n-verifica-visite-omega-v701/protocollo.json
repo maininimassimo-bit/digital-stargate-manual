@@ -1,0 +1,41 @@
+{
+  "schema": "BKL046-F656N-Omega-external-validation-v701",
+  "calibrationReportSha256": "5f5638c53db0eacf93eadcbc870de2621d2876dd249167566ad7ecd51c0b1984",
+  "archiveSurveySha256": "55d8c32727e1929f9abf96a97ee50ed5414e2e184070d5a3859311f938a4bcb8",
+  "externalField": "Omega Centauri",
+  "apertureRadiusPixels": 3,
+  "chip": 2,
+  "verificationPairs": [
+    {
+      "name": "disjoint-visits",
+      "input": "icqx07chq",
+      "reference": "ifi403n5q",
+      "programs": [
+        14031,
+        17693
+      ],
+      "days": [
+        "2015-03-07",
+        "2026-01-17"
+      ]
+    },
+    {
+      "name": "within-July-visit",
+      "input": "ifmi02m9q",
+      "reference": "ifmi02mbq",
+      "programs": [
+        17974,
+        17974
+      ],
+      "days": [
+        "2026-07-29",
+        "2026-07-29"
+      ]
+    }
+  ],
+  "sourceSelection": "Reuse the v699 source selection, PAM, DQ and detector-plane compensated apertures with the pinned Omega Gaia cone. Use only common sources on the same CCD.",
+  "scaleTraining": "Freeze both NGC 1850 v700 scalar and relative-floor calibrations as separate comparators. Do not select one after looking at external coverage.",
+  "targetZeroPoint": "Use the v700 median on the target pair blocks assigned to estimation. Do not use the test blocks to modify it.",
+  "minPerEstimationAndTest": 20,
+  "endpoint": "Report covered count, median and P90 half-width, interval score, test blocks and counts. Keep insufficient-support outcomes without inference."
+}

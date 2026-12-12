@@ -1,0 +1,453 @@
+{
+  "date": "2026-10-13",
+  "status": "PAIRED_COMMON_SUPPORT_REANALYSIS_NOT_QUALITY_RANKING",
+  "verification": {
+    "file": "Verifica-HDRMT-common-support-v1.json",
+    "sha256": "689a257a36b9950618197e539981104406281bee7cefdda565a5c1940bbeba9b"
+  },
+  "findings": [
+    "Reanalyses eight distinct archived outputs of identical RGB inputs, with common reporting support and input-coordinate radial regions. No new native calls or random draws.",
+    "Intersection of output brightness/channel-span criteria contains1976 of16384 pixels;14408 excluded. Support is output-dependent and cannot represent whole-image or unconditional color quality.",
+    "On identical support, direct no-midtones geometric hue median/p95 errors are8.98459/51.4455 degrees without preserveHue and3.00205/3.24440 with it. Automatic direct errors6.15232/51.1060 versus0.30535/1.26177.",
+    "Intensity geometric hue remains near floating-point precision on this support, but earlier ratio/sum changes remain valid. No perceptual, photometric or workflow superiority claim.",
+    "Core, wings and outer-region counts and metrics retained, including exclusions. Thresholds are declared descriptive choices, not calibrated acceptance criteria."
+  ],
+  "analysis": {
+    "checks": [
+      {
+        "id": "none_direct_same_input",
+        "pass": true
+      },
+      {
+        "id": "none_direct_finite_output",
+        "pass": true
+      },
+      {
+        "id": "none_intensity_same_input",
+        "pass": true
+      },
+      {
+        "id": "none_intensity_finite_output",
+        "pass": true
+      },
+      {
+        "id": "none_lightness_same_input",
+        "pass": true
+      },
+      {
+        "id": "none_lightness_finite_output",
+        "pass": true
+      },
+      {
+        "id": "auto_direct_same_input",
+        "pass": true
+      },
+      {
+        "id": "auto_direct_finite_output",
+        "pass": true
+      },
+      {
+        "id": "auto_intensity_same_input",
+        "pass": true
+      },
+      {
+        "id": "auto_intensity_finite_output",
+        "pass": true
+      },
+      {
+        "id": "auto_lightness_same_input",
+        "pass": true
+      },
+      {
+        "id": "auto_lightness_finite_output",
+        "pass": true
+      },
+      {
+        "id": "none_direct_hue_same_input",
+        "pass": true
+      },
+      {
+        "id": "none_direct_hue_finite_output",
+        "pass": true
+      },
+      {
+        "id": "auto_direct_hue_same_input",
+        "pass": true
+      },
+      {
+        "id": "auto_direct_hue_finite_output",
+        "pass": true
+      }
+    ],
+    "checkCount": 16,
+    "selection": {
+      "commonPixels": 1976,
+      "totalPixels": 16384,
+      "criterion": "Intersection across eight distinct outputs of max(RGB)>0.001 and channel span>0.0001. Reporting support only; not a quality or acceptance gate.",
+      "regions": "Input-coordinate radii around63.5,63.5: core<=8, wings8..32, outer>32."
+    },
+    "metrics": [
+      {
+        "mode": "none_direct",
+        "region": "all",
+        "pixelsInRegion": 16384,
+        "commonMeasuredPixels": 1976,
+        "excludedPixels": 14408,
+        "hueAbsErrorDegrees": {
+          "median": 8.984591798428884,
+          "p95": 51.44548277039822,
+          "max": 89.37086597408482
+        }
+      },
+      {
+        "mode": "none_direct",
+        "region": "core_r_le8",
+        "pixelsInRegion": 208,
+        "commonMeasuredPixels": 208,
+        "excludedPixels": 0,
+        "hueAbsErrorDegrees": {
+          "median": 12.585106514473457,
+          "p95": 15.095130933073829,
+          "max": 15.588542051321333
+        }
+      },
+      {
+        "mode": "none_direct",
+        "region": "wings_r8_to32",
+        "pixelsInRegion": 3020,
+        "commonMeasuredPixels": 1768,
+        "excludedPixels": 1252,
+        "hueAbsErrorDegrees": {
+          "median": 8.411760821071967,
+          "p95": 54.164252541415706,
+          "max": 89.37086597408482
+        }
+      },
+      {
+        "mode": "none_direct",
+        "region": "outer_r_gt32",
+        "pixelsInRegion": 13156,
+        "commonMeasuredPixels": 0,
+        "excludedPixels": 13156,
+        "hueAbsErrorDegrees": null
+      },
+      {
+        "mode": "none_intensity",
+        "region": "all",
+        "pixelsInRegion": 16384,
+        "commonMeasuredPixels": 1976,
+        "excludedPixels": 14408,
+        "hueAbsErrorDegrees": {
+          "median": 6.3611093629270335e-15,
+          "p95": 1.2722218725854067e-14,
+          "max": 1.2722218725854067e-14
+        }
+      },
+      {
+        "mode": "none_intensity",
+        "region": "core_r_le8",
+        "pixelsInRegion": 208,
+        "commonMeasuredPixels": 208,
+        "excludedPixels": 0,
+        "hueAbsErrorDegrees": {
+          "median": 6.3611093629270335e-15,
+          "p95": 1.2722218725854067e-14,
+          "max": 1.2722218725854067e-14
+        }
+      },
+      {
+        "mode": "none_intensity",
+        "region": "wings_r8_to32",
+        "pixelsInRegion": 3020,
+        "commonMeasuredPixels": 1768,
+        "excludedPixels": 1252,
+        "hueAbsErrorDegrees": {
+          "median": 6.3611093629270335e-15,
+          "p95": 1.2722218725854067e-14,
+          "max": 1.2722218725854067e-14
+        }
+      },
+      {
+        "mode": "none_intensity",
+        "region": "outer_r_gt32",
+        "pixelsInRegion": 13156,
+        "commonMeasuredPixels": 0,
+        "excludedPixels": 13156,
+        "hueAbsErrorDegrees": null
+      },
+      {
+        "mode": "none_lightness",
+        "region": "all",
+        "pixelsInRegion": 16384,
+        "commonMeasuredPixels": 1976,
+        "excludedPixels": 14408,
+        "hueAbsErrorDegrees": {
+          "median": 29.99999999999998,
+          "p95": 29.999999999999996,
+          "max": 30.00000000000001
+        }
+      },
+      {
+        "mode": "none_lightness",
+        "region": "core_r_le8",
+        "pixelsInRegion": 208,
+        "commonMeasuredPixels": 208,
+        "excludedPixels": 0,
+        "hueAbsErrorDegrees": {
+          "median": 9.89421729594611,
+          "p95": 11.14973162602177,
+          "max": 11.190113127303842
+        }
+      },
+      {
+        "mode": "none_lightness",
+        "region": "wings_r8_to32",
+        "pixelsInRegion": 3020,
+        "commonMeasuredPixels": 1768,
+        "excludedPixels": 1252,
+        "hueAbsErrorDegrees": {
+          "median": 29.999999999999986,
+          "p95": 29.999999999999996,
+          "max": 30.00000000000001
+        }
+      },
+      {
+        "mode": "none_lightness",
+        "region": "outer_r_gt32",
+        "pixelsInRegion": 13156,
+        "commonMeasuredPixels": 0,
+        "excludedPixels": 13156,
+        "hueAbsErrorDegrees": null
+      },
+      {
+        "mode": "auto_direct",
+        "region": "all",
+        "pixelsInRegion": 16384,
+        "commonMeasuredPixels": 1976,
+        "excludedPixels": 14408,
+        "hueAbsErrorDegrees": {
+          "median": 6.152319224446841,
+          "p95": 51.10604895089473,
+          "max": 89.36040134184636
+        }
+      },
+      {
+        "mode": "auto_direct",
+        "region": "core_r_le8",
+        "pixelsInRegion": 208,
+        "commonMeasuredPixels": 208,
+        "excludedPixels": 0,
+        "hueAbsErrorDegrees": {
+          "median": 11.463425694618822,
+          "p95": 17.8751979936808,
+          "max": 18.3778034775841
+        }
+      },
+      {
+        "mode": "auto_direct",
+        "region": "wings_r8_to32",
+        "pixelsInRegion": 3020,
+        "commonMeasuredPixels": 1768,
+        "excludedPixels": 1252,
+        "hueAbsErrorDegrees": {
+          "median": 5.060439246748797,
+          "p95": 53.81524707026298,
+          "max": 89.36040134184636
+        }
+      },
+      {
+        "mode": "auto_direct",
+        "region": "outer_r_gt32",
+        "pixelsInRegion": 13156,
+        "commonMeasuredPixels": 0,
+        "excludedPixels": 13156,
+        "hueAbsErrorDegrees": null
+      },
+      {
+        "mode": "auto_intensity",
+        "region": "all",
+        "pixelsInRegion": 16384,
+        "commonMeasuredPixels": 1976,
+        "excludedPixels": 14408,
+        "hueAbsErrorDegrees": {
+          "median": 6.3611093629270335e-15,
+          "p95": 1.2722218725854067e-14,
+          "max": 2.5444437451708134e-14
+        }
+      },
+      {
+        "mode": "auto_intensity",
+        "region": "core_r_le8",
+        "pixelsInRegion": 208,
+        "commonMeasuredPixels": 208,
+        "excludedPixels": 0,
+        "hueAbsErrorDegrees": {
+          "median": 6.3611093629270335e-15,
+          "p95": 1.2722218725854067e-14,
+          "max": 1.2722218725854067e-14
+        }
+      },
+      {
+        "mode": "auto_intensity",
+        "region": "wings_r8_to32",
+        "pixelsInRegion": 3020,
+        "commonMeasuredPixels": 1768,
+        "excludedPixels": 1252,
+        "hueAbsErrorDegrees": {
+          "median": 6.3611093629270335e-15,
+          "p95": 1.2722218725854067e-14,
+          "max": 2.5444437451708134e-14
+        }
+      },
+      {
+        "mode": "auto_intensity",
+        "region": "outer_r_gt32",
+        "pixelsInRegion": 13156,
+        "commonMeasuredPixels": 0,
+        "excludedPixels": 13156,
+        "hueAbsErrorDegrees": null
+      },
+      {
+        "mode": "auto_lightness",
+        "region": "all",
+        "pixelsInRegion": 16384,
+        "commonMeasuredPixels": 1976,
+        "excludedPixels": 14408,
+        "hueAbsErrorDegrees": {
+          "median": 0.8767744291550367,
+          "p95": 4.886677476988476,
+          "max": 16.483496151273815
+        }
+      },
+      {
+        "mode": "auto_lightness",
+        "region": "core_r_le8",
+        "pixelsInRegion": 208,
+        "commonMeasuredPixels": 208,
+        "excludedPixels": 0,
+        "hueAbsErrorDegrees": {
+          "median": 0.9834873358034046,
+          "p95": 13.904917892224958,
+          "max": 16.483496151273815
+        }
+      },
+      {
+        "mode": "auto_lightness",
+        "region": "wings_r8_to32",
+        "pixelsInRegion": 3020,
+        "commonMeasuredPixels": 1768,
+        "excludedPixels": 1252,
+        "hueAbsErrorDegrees": {
+          "median": 0.8074847430102705,
+          "p95": 4.504592046799021,
+          "max": 5.79468671524282
+        }
+      },
+      {
+        "mode": "auto_lightness",
+        "region": "outer_r_gt32",
+        "pixelsInRegion": 13156,
+        "commonMeasuredPixels": 0,
+        "excludedPixels": 13156,
+        "hueAbsErrorDegrees": null
+      },
+      {
+        "mode": "none_direct_hue",
+        "region": "all",
+        "pixelsInRegion": 16384,
+        "commonMeasuredPixels": 1976,
+        "excludedPixels": 14408,
+        "hueAbsErrorDegrees": {
+          "median": 3.0020481858247274,
+          "p95": 3.244397653756354,
+          "max": 3.2635066284147407
+        }
+      },
+      {
+        "mode": "none_direct_hue",
+        "region": "core_r_le8",
+        "pixelsInRegion": 208,
+        "commonMeasuredPixels": 208,
+        "excludedPixels": 0,
+        "hueAbsErrorDegrees": {
+          "median": 0.5691332939079623,
+          "p95": 1.3257985594804842,
+          "max": 1.5055472886689576
+        }
+      },
+      {
+        "mode": "none_direct_hue",
+        "region": "wings_r8_to32",
+        "pixelsInRegion": 3020,
+        "commonMeasuredPixels": 1768,
+        "excludedPixels": 1252,
+        "hueAbsErrorDegrees": {
+          "median": 3.0263283074527485,
+          "p95": 3.244397654596644,
+          "max": 3.2635066284147407
+        }
+      },
+      {
+        "mode": "none_direct_hue",
+        "region": "outer_r_gt32",
+        "pixelsInRegion": 13156,
+        "commonMeasuredPixels": 0,
+        "excludedPixels": 13156,
+        "hueAbsErrorDegrees": null
+      },
+      {
+        "mode": "auto_direct_hue",
+        "region": "all",
+        "pixelsInRegion": 16384,
+        "commonMeasuredPixels": 1976,
+        "excludedPixels": 14408,
+        "hueAbsErrorDegrees": {
+          "median": 0.3053498597971267,
+          "p95": 1.2617738745663047,
+          "max": 7.804566775586203
+        }
+      },
+      {
+        "mode": "auto_direct_hue",
+        "region": "core_r_le8",
+        "pixelsInRegion": 208,
+        "commonMeasuredPixels": 208,
+        "excludedPixels": 0,
+        "hueAbsErrorDegrees": {
+          "median": 0.8579422520324477,
+          "p95": 6.494029741663489,
+          "max": 7.804566775586203
+        }
+      },
+      {
+        "mode": "auto_direct_hue",
+        "region": "wings_r8_to32",
+        "pixelsInRegion": 3020,
+        "commonMeasuredPixels": 1768,
+        "excludedPixels": 1252,
+        "hueAbsErrorDegrees": {
+          "median": 0.2926315666744441,
+          "p95": 1.2017998613964023,
+          "max": 1.3194770931238233
+        }
+      },
+      {
+        "mode": "auto_direct_hue",
+        "region": "outer_r_gt32",
+        "pixelsInRegion": 13156,
+        "commonMeasuredPixels": 0,
+        "excludedPixels": 13156,
+        "hueAbsErrorDegrees": null
+      }
+    ],
+    "scope": "Paired descriptive geometric HSI hue on common output support; excludes dark/near-achromatic outputs in any mode and is not a perceptual or physical calibration."
+  },
+  "limitations": [
+    "One proportional color and profile. Threshold sensitivity, multi-color and astronomical validation remain open.",
+    "Common output support avoids comparing different pixels but conditions on the algorithms and excludes most of the image; it cannot alone select best workflow.",
+    "HSI hue is a geometric metric; hue preservation can coexist with altered saturation and flux ratios."
+  ],
+  "archive": "Prove-HDRMT-common-support-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

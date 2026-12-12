@@ -1,0 +1,113 @@
+{
+  "schema": "BKL046_WFI_CALIBRATED_GAIN_ADDED_PHOTON_SENSITIVITY_V1",
+  "calibrationReportSha256": "d4e76e5c2d0b145f4e1b0f703311c48ff8d74420fbfbd837bd3337cfa1446113",
+  "previousSensitivitySha256": "33da7697f2a7873fa008105d54902cc7294863498749fd8ce33787745ab83133",
+  "poseGainQuartileScenariosElectronPerADU": [
+    [
+      1.8908805365908443,
+      1.8858507577581074,
+      1.8731937425061647,
+      1.8731937425061647
+    ],
+    [
+      1.897262846537193,
+      1.8997822559908752,
+      1.8892219165081143,
+      1.8892219165081143
+    ],
+    [
+      1.908823213931127,
+      1.9176630586625492,
+      1.9051160914734382,
+      1.9051160914734382
+    ]
+  ],
+  "boundsWithMeasuredGain": {
+    "2048": {
+      "scenarios": 54,
+      "lowerBoundRange": [
+        0.0,
+        0.0
+      ],
+      "scenariosMeeting95": 0
+    },
+    "4096": {
+      "scenarios": 54,
+      "lowerBoundRange": [
+        0.0,
+        0.9399895881839031
+      ],
+      "scenariosMeeting95": 0
+    },
+    "8192": {
+      "scenarios": 54,
+      "lowerBoundRange": [
+        0.0,
+        0.9998220043081735
+      ],
+      "scenariosMeeting95": 21
+    },
+    "16384": {
+      "scenarios": 54,
+      "lowerBoundRange": [
+        0.9982263958983946,
+        0.9999583943718264
+      ],
+      "scenariosMeeting95": 54
+    },
+    "32768": {
+      "scenarios": 54,
+      "lowerBoundRange": [
+        0.9998871693240639,
+        0.9999844904734272
+      ],
+      "scenariosMeeting95": 54
+    }
+  },
+  "previousBounds": {
+    "2048": {
+      "scenarios": 54,
+      "lowerBoundRange": [
+        0.0,
+        0.0
+      ],
+      "scenariosMeeting95": 0
+    },
+    "4096": {
+      "scenarios": 54,
+      "lowerBoundRange": [
+        0.0,
+        0.9536039160106405
+      ],
+      "scenariosMeeting95": 1
+    },
+    "8192": {
+      "scenarios": 54,
+      "lowerBoundRange": [
+        0.0,
+        0.999864344433917
+      ],
+      "scenariosMeeting95": 22
+    },
+    "16384": {
+      "scenarios": 54,
+      "lowerBoundRange": [
+        0.9977854808672264,
+        0.9999682921993994
+      ],
+      "scenariosMeeting95": 54
+    },
+    "32768": {
+      "scenarios": 54,
+      "lowerBoundRange": [
+        0.9998590615135716,
+        0.9999881802067543
+      ],
+      "scenariosMeeting95": 54
+    }
+  },
+  "geometryAndControlsUnchanged": true,
+  "conditionalOnAddedPhotonNoise": true,
+  "excludesCalibrationOfAbsoluteFlux": true,
+  "independentSpectrumQualified": false
+}

@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL_SOURCE_READ_SCOPED_NATIVE_CONTROLS",
+  "sources": [
+    {
+      "path": "C:\\Program Files\\PixInsight\\include\\pjsr\\astrometry\\UtilityControls.js",
+      "sha256": "0fba71e154c1cae3204859887fc4b4db5b86ab8f5cfb397f4019851ad201bbd8",
+      "coverage": "FULL_SOURCE_READ"
+    },
+    {
+      "path": "C:\\Program Files\\PixInsight\\include\\pjsr\\controls\\SimpleColorDialog.js",
+      "sha256": "5cf83ca22b66c7474bafe3c67d523619b1ae4fc205a0916925b4d1dbfc7c2e69",
+      "coverage": "FULL_SOURCE_READ"
+    }
+  ],
+  "verification": {
+    "file": "Verifica-color-font-native-v1.json",
+    "sha256": "fddea53b6f6a24d82c5ceb591d87b767436c0c8dd0470c5ea88376d5afd57a2c"
+  },
+  "findings": [
+    "FontControl native construction reparents size/bold/italic controls to FontControl. Earlier source-only parent suspicion refuted; four direct callbacks update the same font definition with intended callback scope. Missing configured face is retained in combo, not proof that it can be rendered.",
+    "TransparentColorControl RGB callback preserves alpha; alpha callback preserves RGB; each emits one callback in this controlled sequence.",
+    "SimpleColorDialog onExecute normalizes grayscale and disabled-alpha modes before saving cancel state. Direct Cancel return restores normalized color, not original arbitrary RGBA; ordinary mode restores original.",
+    "In grayscale mode red callback changes red only: accepted color is [99,10,10,40] after starting [10,20,30,40]. Painting code separately creates equal RGB from red for preview; actual rendering not tested. Consumers must not infer equal stored RGB from grayscale preview."
+  ],
+  "limits": [
+    "Hidden native controls, direct lifecycle/event callbacks; actual execute loop, GUI interaction, custom color modal path and paint output not exercised.",
+    "No claim that mode normalization violates documented contract; consequences for caller must be evaluated.",
+    "Font glyph filtering implementation read, not exhaustively validated against all installed fonts.",
+    "No scientific pixel data or master changes; these are presentation/configuration component tests."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-color-font-native-v1.zip"
+}

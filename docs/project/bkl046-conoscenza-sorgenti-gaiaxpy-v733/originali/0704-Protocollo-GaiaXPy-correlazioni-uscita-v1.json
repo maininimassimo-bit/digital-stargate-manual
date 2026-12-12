@@ -1,0 +1,53 @@
+{
+  "status": "FROZEN_BEFORE_CORRELATION_OUTPUT_DIAGNOSTIC",
+  "commit": "349e9a435d81de50b4c09bc4afb14548acc2c9ac",
+  "inputs": [
+    {
+      "file": "Source-GaiaXPy-generic-functions-pinned-v1.py",
+      "sha256": "0a7ceeec2a9d583df997beb618c680f9e01495adcf76637e623830c9fb04bc14"
+    },
+    {
+      "file": "Source-GaiaXPy-spectrum-utils-pinned-v1.py",
+      "sha256": "a96ed7d48ddde761c27b3eb78d4da40586f1e41329a4c8331025cbc2e9d95e36"
+    },
+    {
+      "file": "Source-GaiaXPy-absolute_sampled_spectrum-pinned-v1.py",
+      "sha256": "4d009fa97e7ba8d73de8ac51d934ad6a820e958db75f787fee0f352d97b59ce8"
+    },
+    {
+      "file": "Matrici-GaiaXPy-campionamento-reale-v1.npz",
+      "sha256": "8c169c67b5220423de33c46475568d6942e3cc2d9a0e56669bf9fd7ecd11637f"
+    },
+    {
+      "file": "Studio-GaiaXPy-campionamento-contratti-v1.json",
+      "sha256": "df784e2a3a69d1d0284fd9b5b3aebfa8f94a5db517386ec534d03707016c1d93"
+    },
+    {
+      "file": "Source-GaiaXPy-real-LICENSE",
+      "sha256": "33cb0b94c146fadf81b83beb1e67d7aa7944bc77ecdd5aa911ee1d94e1817e77"
+    }
+  ],
+  "functionsReviewed": [
+    "correlation_from_covariance",
+    "_list_to_array",
+    "AbsoluteSampledSpectrum.spectrum_to_dict"
+  ],
+  "numpyBranchOnly": true,
+  "PSDRelativeTolerance": 1e-12,
+  "correlationRangeTolerance": 1e-12,
+  "cases": [
+    "Artificial3sample control",
+    "Real343sample Gaia candidate"
+  ],
+  "questions": [
+    "What does the dictionary-output method actually provide?",
+    "Does lower-triangle reconstruction restore symmetry, range and PSD?",
+    "Does covariance reconstructed with output errors match conditional formal linear propagation?"
+  ],
+  "limits": [
+    "No pandas DataFrame, formatter, file writer or full GaiaXPy package executed.",
+    "No assertion about actual ESA sampled-product correlation output.",
+    "Conditional formal covariance assumes independent BP/RP and omits systematics.",
+    "Earlier raw stored covariance findings remain historical; do not call them observed whole-file export results."
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "admissionRequested": false,
+  "coverageRule": "RAW_DQ_ZERO_FOR_THIS_OFFLINE_EXERCISE",
+  "dnAtEncodedZero": -1024,
+  "fields": {
+    "M20": {
+      "coveredSamples": 8744264,
+      "encodedSamplesAtOrOutsideBoundaries": 0,
+      "encodingRange": [
+        0.007762870751321316,
+        0.018000364303588867
+      ],
+      "excludedByDq": 717496,
+      "fixtureModelAmplitudesDn": {
+        "131072": {
+          "clipCheck": {
+            "aboveOne": 42490,
+            "belowZero": 4204141,
+            "wouldClip": 4246631
+          },
+          "fixtureMedianDn": 76.50139392468554,
+          "insideDomainMaxAbsoluteErrorDn": 0.0039672224229434505,
+          "outputUnclippedRangeDn": [
+            -130139.23932873156,
+            132119.91785405943
+          ],
+          "preservedUncoveredSentinelCount": 717496
+        },
+        "512": {
+          "clipCheck": {
+            "aboveOne": 0,
+            "belowZero": 0,
+            "wouldClip": 0
+          },
+          "fixtureMedianDn": 0.2988335700183029,
+          "insideDomainMaxAbsoluteErrorDn": 0.00024062881198005925,
+          "outputUnclippedRangeDn": [
+            -499.636298523103,
+            1550.2269329096594
+          ],
+          "preservedUncoveredSentinelCount": 717496
+        },
+        "64": {
+          "clipCheck": {
+            "aboveOne": 0,
+            "belowZero": 0,
+            "wouldClip": 0
+          },
+          "fixtureMedianDn": 0.03735419625228786,
+          "insideDomainMaxAbsoluteErrorDn": 0.00023882117170614947,
+          "outputUnclippedRangeDn": [
+            -64.382112150403,
+            1332.63434893592
+          ],
+          "preservedUncoveredSentinelCount": 717496
+        }
+      },
+      "headroomDnLowHigh": [
+        1017.4950246810913,
+        128712.65625
+      ],
+      "rawDnRange": [
+        -6.504975318908691,
+        1335.34375
+      ],
+      "rawUsedDirectly": {
+        "aboveOne": 8742256,
+        "belowZero": 1484,
+        "wouldClip": 8743740
+      },
+      "rawZeroOnCovered": 0,
+      "roundtripMaxAbsoluteDn": 0.0001220703125,
+      "samplingStep": 1
+    },
+    "Orion": {
+      "coveredSamples": 8813808,
+      "encodedSamplesAtOrOutsideBoundaries": 0,
+      "encodingRange": [
+        0.007761982269585133,
+        0.012526623904705048
+      ],
+      "excludedByDq": 647952,
+      "fixtureModelAmplitudesDn": {
+        "131072": {
+          "clipCheck": {
+            "aboveOne": 25139,
+            "belowZero": 4261035,
+            "wouldClip": 4286174
+          },
+          "fixtureMedianDn": -256.95716720740893,
+          "insideDomainMaxAbsoluteErrorDn": 0.003967260374338366,
+          "outputUnclippedRangeDn": [
+            -130957.30907854892,
+            131240.50212645886
+          ],
+          "preservedUncoveredSentinelCount": 647952
+        },
+        "512": {
+          "clipCheck": {
+            "aboveOne": 0,
+            "belowZero": 0,
+            "wouldClip": 0
+          },
+          "fixtureMedianDn": -1.0037389344039411,
+          "insideDomainMaxAbsoluteErrorDn": 0.00012206971882733342,
+          "outputUnclippedRangeDn": [
+            -501.41783695999607,
+            943.5095060986711
+          ],
+          "preservedUncoveredSentinelCount": 647952
+        },
+        "64": {
+          "clipCheck": {
+            "aboveOne": 0,
+            "belowZero": 0,
+            "wouldClip": 0
+          },
+          "fixtureMedianDn": -0.12546736680049264,
+          "insideDomainMaxAbsoluteErrorDn": 0.0001220702187652023,
+          "outputUnclippedRangeDn": [
+            -65.09074989654599,
+            585.3714308104002
+          ],
+          "preservedUncoveredSentinelCount": 647952
+        }
+      },
+      "headroomDnLowHigh": [
+        1017.3785285949707,
+        129430.11041259766
+      ],
+      "rawDnRange": [
+        -6.621471405029297,
+        617.8895874023438
+      ],
+      "rawUsedDirectly": {
+        "aboveOne": 8811300,
+        "belowZero": 1846,
+        "wouldClip": 8813146
+      },
+      "rawZeroOnCovered": 0,
+      "roundtripMaxAbsoluteDn": 6.103515625e-05,
+      "samplingStep": 1
+    }
+  },
+  "gainDn": 131072,
+  "nativePreflightMustRecompute": [
+    "Same-stage mapping",
+    "actual zero-sentinel policy",
+    "signed model units and mask",
+    "actual clipping count"
+  ],
+  "numpyVersion": "2.3.5",
+  "pixInsightNativeExecuted": false,
+  "schema": "BKL046_MARS_MGC_DN_MAPPING_STUDY_V1",
+  "scientificClosures": 0,
+  "sourcePins": {
+    "installedWrapper": "be6aef58f85ce86cd174bf6354529fc43a63acb598aae543f5cff7541284182a",
+    "numericProtocol": "7814303470796697113b4ea4bd1437c0171a6462eb07777daa120874a477f946",
+    "subject": "4ed8b8d81306b071e700f0930575e7e0de1830f3b28c3963a3c4a3817c5a2994"
+  }
+}

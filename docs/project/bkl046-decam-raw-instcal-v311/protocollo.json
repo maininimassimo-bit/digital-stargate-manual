@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_DECAM_M83_RAW_INSTCAL_GEOMETRY_V1",
+  "masterToRawReceipt": "1ed742a3338de5569f259c572f1ef9a0091ea9f7d935d869a29cc712c1c49b9a",
+  "selection": "The three frozen M83 current InstCal visits. Find corresponding original RAW products by exact archive stem and verify EXPNUM, OBSID, DATE-OBS, FILTER, EXPTIME and S12 detector identity. Require at least two complete pairs; report any unavailable explicitly. The eligible raw active rectangle is read from the S12 DATASEC.",
+  "method": "Reuse the v310 four-neighbour Laplacian, 1st/99th winsorization, Pearson score and two disjoint detector y-band regions. Search every integer placement plus x/y reversals within raw DATASEC. Require same unique winner per band and exposure, minimum correlation 0.15 and lead over second 0.04.",
+  "composition": "If qualification passes, subtract the zero-based InstCal placement from the independently established master-to-active placement. Require overlap and compare the resulting geometry with, but do not infer it from, FITS LTV.",
+  "limits": "Geometry comparison of M83 S12 data pairs. The match in tested central patches does not qualify residual gain or extrapolation to other chips, fields or builds. Never apply the master to an already reduced exposure."
+}

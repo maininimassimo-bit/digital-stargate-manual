@@ -1,0 +1,7 @@
+# BKL-051 F06 M51 · Scadenza effettiva del gate della console
+
+Il gate precedente si affidava alla consegna del timer. La regressione sui byte esatti della candidata M51 mostra che una risposta successiva alla scadenza veniva accettata se il callback del timer era ancora in attesa. Il nuovo gate fissa una scadenza monotona alla richiesta e la verifica prima e dopo la convalida. Al limite o dopo il limite respinge la risposta, annulla il timer e rende definitiva la chiusura del gate. La lettura non valuta getter o proxy.
+
+Otto casi deterministici coprono il limite, il ritardo del timer, la scadenza durante la convalida, l’assenza di risposta e le decisioni tempestive. I test sono stati ripetuti. Il rilancio dei 16 casi archiviati, su trasporto, custodia, scadenze e rilascio, ha prodotto a sua volta rapporti identici.
+
+Il ricongelamento modifica un solo modulo del launcher e aggiorna le impronte collegate del bootstrap, del sorgente e del soggetto. Il relativo ZIP è stato riletto e archiviato sul K fisico. Node e Python calcolano la stessa impronta del nuovo soggetto. Il soggetto precedente viene respinto e il segnaposto di autorità resta deliberatamente invalido. La candidata resta offline. Per l’uso operativo servono il trust autentico, un nuovo congelamento con le relative revisioni e l’ammissione R4.

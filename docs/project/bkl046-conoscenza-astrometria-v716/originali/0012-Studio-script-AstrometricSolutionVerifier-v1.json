@@ -1,0 +1,102 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL_PRIMARY_SOURCE_READ_SCOPED_NATIVE_SYNTHETIC_TESTS_NOT_SCIENTIFIC_COMPLETION",
+  "installedBuild": 1706,
+  "scriptVersion": "1.0.0",
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "sources": [
+    {
+      "path": "src/scripts/AstrometricSolutionVerifier/AstrometricSolutionVerifier.js",
+      "sha256": "7af1eb86a7df29fa610f186385d6228a8cccb8a7b16858e6c10eb056a971abb9",
+      "coverage": "FULL_SOURCE_READ"
+    },
+    {
+      "path": "src/scripts/AstrometricSolutionVerifier/AstrometricSolutionVerifierEngine.js",
+      "sha256": "5c36ac05d9684c7cc8cbbecf623241d5e06ce4d295d1276c069b271229475ff4",
+      "coverage": "FULL_SOURCE_READ"
+    },
+    {
+      "path": "src/scripts/AstrometricSolutionVerifier/AstrometricSolutionVerifierDialog.js",
+      "sha256": "0d27b3e8de091cb3c7f68eb4699a9a41ec31bc435e644870a8818260794a88ee",
+      "coverage": "FULL_SOURCE_READ"
+    },
+    {
+      "path": "include/pjsr/astrometry/AstrometricResiduals.js",
+      "sha256": "e6ade17a22bd0ec87979fbac35d97108cfa80ea08b5794fd530203b1d0a2e759",
+      "coverage": "FULL_SOURCE_READ"
+    }
+  ],
+  "dependencyCoverage": "Include closure archived and hashed; this does not mean every dependency body was newly reviewed. AstrometricMetadata prior evidence retained; AstronomicalCatalogs and AstrometricPlot full semantic validation pending.",
+  "nativeRuns": [
+    {
+      "folder": "pi-asv-native-20261013-v1",
+      "receiptSha256": "243643627045eb3c37282b11c7f14c8c36f26ed5d525cf6cf2c9a5765907df1f",
+      "caseCount": 11,
+      "scope": "Native functions on synthetic data; controlled substitutions explicitly recorded per case. No Gaia query."
+    },
+    {
+      "folder": "pi-asv-output-20261013-v1",
+      "receiptSha256": "3d57261040d93b98f7c2392b2d797abbf0505105142700ec1e7dc618fa73c84b",
+      "caseCount": 3,
+      "scope": "Native functions on synthetic data; controlled substitutions explicitly recorded per case. No Gaia query."
+    }
+  ],
+  "verificationFiles": [
+    {
+      "file": "Verifica-ASV-native-v1.json",
+      "sha256": "e23ce635d12e43b1a5584b67e733c0bf10e32e954454b5a375a9544f064f2b66"
+    },
+    {
+      "file": "Verifica-ASV-output-v1.json",
+      "sha256": "403835d8ed3b6872a7fc14f59cea95de9e7d59749cfb384e4044982d8478432a"
+    }
+  ],
+  "scopeCheckCount": 48,
+  "measurementContract": {
+    "detection": "StarDetector then PSF.fitStars, default Gaussian unless autoPSF; requires6 detections and6 usable fits before matching. Conflicting source rejection uses BRQuadTree rectangle intersection, not a proven pure one-pixel Euclidean cutoff.",
+    "matching": "Mutual unique neighbors inside tolerance circle, inclusive boundary; ambiguity and blends rejected. Only one final match required.",
+    "coordinates": "Core imageToCelestial/celestialToImage used, not script-side spline. dra is wrapped difference times cos(catalogDec), ddec is declination difference; das is their local Euclidean norm in arcsec.",
+    "statistics": "Median, 1.4826 MAD of radial magnitudes, RMS, linearly interpolated90/99percentiles; scalar summaries unweighted by catalog/PSF uncertainty. Bias is componentwise median.",
+    "clipping": "One pass: threshold=median(das)+configuredMultiplier*1.4826MAD(das), exclude strictly greater. Zero MAD does not disable clipping. Both all/retained recorded.",
+    "grids": "Square cell size from longest dimension; partial edge cells; direct helper clamps positions to edge bins; empty cell stats NaN while empty global stats are zeros with n=0.",
+    "time": "Missing observation time falls back to J2000.0 and emits warning in measurement/report.",
+    "outputs": "CSV serializes all matched stars including rejected flags with4decimals for pixel residuals and9decimals for degree coordinates; maps use retained stars and normalized display values. Main may save settings/parameters and output methods write configured paths; study bypasses those settings operations."
+  },
+  "nativeFindings": {
+    "analyticCentroidMaximumErrorPixels": 0.0,
+    "FWHMExpectedPixels": 4.238676081055709,
+    "onePixelOffsetRecovered": true,
+    "fourPixelOffsetWithThreePixelTolerance": "No matches; error, not a measured four-pixel residual.",
+    "oneFinalMatchAccepted": true,
+    "zeroMADFixture": "15unit residuals and one10unit residual: multiplier5 retains15 and threshold1.",
+    "emptyMapPixels": "Missing cell rendered0 without interpolation; with interpolation selected missing-cell location inherits normalized1 from sole valid neighboring cell. Both cells still have counts1 and0.",
+    "histogramEndpoint": "Controlled200matches [1 repeated199,100], no clipping: displayed histogram counts199 because max100 maps to bin60 outside60bins.",
+    "sourcePixelsUnchanged": true
+  },
+  "scientificDecisionRequirements": [
+    "Require explicit number/fraction/spatial coverage of matches and rejected/unmatched/ambiguous/blended counts; successful measurement alone is not acceptance.",
+    "Persist all and retained residuals, matching tolerance, clipping and population definitions. Never rank workflows by retained RMS alone.",
+    "Keep missingness/count masks separate from normalized/interpolated diagnostic raster; use tabulated measurements for decisions.",
+    "Track observation-time availability and reference/catalog epoch; J2000 fallback is not evidence the image was observed then.",
+    "Use independent held-out or external astrometric references for absolute accuracy; reusing fitted stars/catalog can yield optimistic residuals.",
+    "Treat local angular norm and radial robust spread with their mathematical domain; do not infer global geodesic accuracy or Gaussian rejection probability.",
+    "Astrometric residuals alone do not assess flux, PSF preservation, noise, color or faint extended structure."
+  ],
+  "sourceOnlyFindings": [
+    "Main reset flags remove settings; normal interactive execution saves settings; all normal execution saves parameters before verify. This study does not invoke main.",
+    "Graph histogram range may also truncate large rejected residuals; radial-component plot circles use radial sigma and are not demonstrated confidence contours.",
+    "generateMap blends labels/grid/vectors into output image: diagnostic map is not a scientific residual field.",
+    "GUI validate checks target/solution and trims paths; it does not establish statistical adequacy or output-directory writability."
+  ],
+  "limitations": [
+    "Only one noiseless, isolated 16-star Gaussian field at one scale and TAN WCS: no noisy/crowded/nonuniform/saturated/star-color campaign.",
+    "Synthetic catalog positions were generated with the same native WCS: centroid and relative-offset checks are independent of PSF fitting, but absolute sky accuracy is not independently established.",
+    "Gaia selection, database release selection, automatic magnitude, proper motion, parallax, reference-frame conversion and real catalog accuracy are not executed or accepted.",
+    "Full main and dialog source read; GUI callbacks, settings, reset, interactive flow and original main execution not tested.",
+    "Plot histogram calculation tested with captured plot calls; AstrometricPlot implementation/visual rendering and all PNG/SVG export paths remain pending. Map raster tested at four points per mode; visual layout is not fully reviewed.",
+    "Colors/grayscale conversion, exceptions during image allocation/processing, invalid configuration values, nonfinite coordinates and malformed catalogs remain pending.",
+    "No portal activation, master edits, installed-code edits, trained model or accepted decision workflow."
+  ],
+  "archive": "Prove-AstrometricSolutionVerifier-v1.zip"
+}

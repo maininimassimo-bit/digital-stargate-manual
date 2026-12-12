@@ -1,0 +1,6 @@
+SELECT TOP 500 o.observationID,o.type,o.intent,a.uri,p.time_bounds_lower
+        FROM caom2.Observation AS o JOIN caom2.Plane AS p ON o.obsID=p.obsID
+        JOIN caom2.Artifact AS a ON p.planeID=a.planeID
+        WHERE o.collection='GEMINI' AND o.instrument_name='GMOS-S'
+        AND p.time_bounds_lower>=60583.8 AND p.time_bounds_lower<=60585.7
+        AND o.type='ARC' AND a.uri LIKE 'gemini:GEMINI/%.fits' ORDER BY p.time_bounds_lower

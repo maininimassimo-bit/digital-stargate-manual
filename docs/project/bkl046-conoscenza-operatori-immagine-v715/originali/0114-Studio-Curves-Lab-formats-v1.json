@@ -1,0 +1,161 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_LABC_FORMATS_AND_SPLIT_QUANTIZATION",
+  "verification": {
+    "file": "Verifica-Curves-Lab-formats-v1.json",
+    "sha256": "27f5277b96ffea3ac8693a69fa9e903acf5da7f188c0cc6c0511924c9a07c8f6"
+  },
+  "findings": [
+    "Fifteen native cases: a only,joint ac and separate a-then-c for UInt8,UInt16,UInt32,Float32,Float64.20 Curves calls plus15 separate local gamma1 RGBWS setups.100 checks pass,including persisted formats,raw finite pixels,unchanged alpha,save/reopen and paired identical inputs.",
+    "Joint ac with identity b is bit-identical to a alone in all five formats. Split intermediate is bit-identical to standalone a;split final differs from joint by more than0.1 in every format. The original component-effect failure is confirmed across selected sample formats,not resolved.",
+    "Every first and final stage matches the source-informed model on actual persisted stage input within half an integer code or half a Float32 ULP plus5e-14 arithmetic allowance;Float64 tolerance2e-12. This stage criterion is not an end-to-end composition error bound.",
+    "For separate ac,the difference from unquantized ac composition on the same stored input reaches0.00425891098 in UInt8,1.46513440e-5 in UInt16,2.46397292e-10 in UInt32,5.34250822e-8 in Float32 and3.10862447e-15 in Float64. Intermediate quantization must therefore be included in workflow comparison.",
+    "On the same ideal fixture,separate ac differs from Float64 by0.00528752968,2.06676618e-5,3.21693894e-10 and7.24694716e-8 respectively for UInt8,UInt16,UInt32,Float32;these differences include input,intermediate and output quantization. They are not universal error limits.",
+    "Extracted-archive replay exactly reproduces the full analysis. No new random fields,noise-quality comparisons or astronomical acceptance."
+  ],
+  "metrics": [
+    {
+      "case": "a_u8",
+      "format": "UInt8",
+      "firstStageMaxAbsError": 0.001959834818772363,
+      "finalStageMaxAbsError": 0.001959834818772363,
+      "maxDifferenceFromUnquantizedACCompositionOnStoredInput": 0.6322091922642972,
+      "scope": "Stage references use persisted input/intermediate; end-to-end selected-composition difference includes intermediate quantization.",
+      "maxDifferenceFromFloat64SameIdealFixture": 0.0038689959181628653
+    },
+    {
+      "case": "joint_u8",
+      "format": "UInt8",
+      "firstStageMaxAbsError": 0.001959834818772363,
+      "finalStageMaxAbsError": 0.001959834818772363,
+      "maxDifferenceFromUnquantizedACCompositionOnStoredInput": 0.6322091922642972,
+      "scope": "Stage references use persisted input/intermediate; end-to-end selected-composition difference includes intermediate quantization.",
+      "maxDifferenceFromFloat64SameIdealFixture": 0.0038689959181628653
+    },
+    {
+      "case": "split_u8",
+      "format": "UInt8",
+      "firstStageMaxAbsError": 0.001959834818772363,
+      "finalStageMaxAbsError": 0.0019602654526338636,
+      "maxDifferenceFromUnquantizedACCompositionOnStoredInput": 0.004258910973119534,
+      "scope": "Stage references use persisted input/intermediate; end-to-end selected-composition difference includes intermediate quantization.",
+      "maxDifferenceFromFloat64SameIdealFixture": 0.005287529679612435
+    },
+    {
+      "case": "a_u16",
+      "format": "UInt16",
+      "firstStageMaxAbsError": 7.628425169173281e-06,
+      "finalStageMaxAbsError": 7.628425169173281e-06,
+      "maxDifferenceFromUnquantizedACCompositionOnStoredInput": 0.6306985490965242,
+      "scope": "Stage references use persisted input/intermediate; end-to-end selected-composition difference includes intermediate quantization.",
+      "maxDifferenceFromFloat64SameIdealFixture": 1.4852878402527026e-05
+    },
+    {
+      "case": "joint_u16",
+      "format": "UInt16",
+      "firstStageMaxAbsError": 7.628425169173281e-06,
+      "finalStageMaxAbsError": 7.628425169173281e-06,
+      "maxDifferenceFromUnquantizedACCompositionOnStoredInput": 0.6306985490965242,
+      "scope": "Stage references use persisted input/intermediate; end-to-end selected-composition difference includes intermediate quantization.",
+      "maxDifferenceFromFloat64SameIdealFixture": 1.4852878402527026e-05
+    },
+    {
+      "case": "split_u16",
+      "format": "UInt16",
+      "firstStageMaxAbsError": 7.628425169173281e-06,
+      "finalStageMaxAbsError": 7.6283809428701055e-06,
+      "maxDifferenceFromUnquantizedACCompositionOnStoredInput": 1.4651343932359229e-05,
+      "scope": "Stage references use persisted input/intermediate; end-to-end selected-composition difference includes intermediate quantization.",
+      "maxDifferenceFromFloat64SameIdealFixture": 2.0667661781992308e-05
+    },
+    {
+      "case": "a_u32",
+      "format": "UInt32",
+      "firstStageMaxAbsError": 1.1639972319343883e-10,
+      "finalStageMaxAbsError": 1.1639972319343883e-10,
+      "maxDifferenceFromUnquantizedACCompositionOnStoredInput": 0.6306964484984567,
+      "scope": "Stage references use persisted input/intermediate; end-to-end selected-composition difference includes intermediate quantization.",
+      "maxDifferenceFromFloat64SameIdealFixture": 2.3120072523141744e-10
+    },
+    {
+      "case": "joint_u32",
+      "format": "UInt32",
+      "firstStageMaxAbsError": 1.1639972319343883e-10,
+      "finalStageMaxAbsError": 1.1639972319343883e-10,
+      "maxDifferenceFromUnquantizedACCompositionOnStoredInput": 0.6306964484984567,
+      "scope": "Stage references use persisted input/intermediate; end-to-end selected-composition difference includes intermediate quantization.",
+      "maxDifferenceFromFloat64SameIdealFixture": 2.3120072523141744e-10
+    },
+    {
+      "case": "split_u32",
+      "format": "UInt32",
+      "firstStageMaxAbsError": 1.1639972319343883e-10,
+      "finalStageMaxAbsError": 1.164023322175467e-10,
+      "maxDifferenceFromUnquantizedACCompositionOnStoredInput": 2.463972914590329e-10,
+      "scope": "Stage references use persisted input/intermediate; end-to-end selected-composition difference includes intermediate quantization.",
+      "maxDifferenceFromFloat64SameIdealFixture": 3.216938937455893e-10
+    },
+    {
+      "case": "a_f32",
+      "format": "Float32",
+      "firstStageMaxAbsError": 2.9769437914772823e-08,
+      "finalStageMaxAbsError": 2.9769437914772823e-08,
+      "maxDifferenceFromUnquantizedACCompositionOnStoredInput": 0.6306964263798978,
+      "scope": "Stage references use persisted input/intermediate; end-to-end selected-composition difference includes intermediate quantization.",
+      "maxDifferenceFromFloat64SameIdealFixture": 5.5799188714011905e-08
+    },
+    {
+      "case": "joint_f32",
+      "format": "Float32",
+      "firstStageMaxAbsError": 2.9769437914772823e-08,
+      "finalStageMaxAbsError": 2.9769437914772823e-08,
+      "maxDifferenceFromUnquantizedACCompositionOnStoredInput": 0.6306964263798978,
+      "scope": "Stage references use persisted input/intermediate; end-to-end selected-composition difference includes intermediate quantization.",
+      "maxDifferenceFromFloat64SameIdealFixture": 5.5799188714011905e-08
+    },
+    {
+      "case": "split_f32",
+      "format": "Float32",
+      "firstStageMaxAbsError": 2.9769437914772823e-08,
+      "finalStageMaxAbsError": 2.9721125893722444e-08,
+      "maxDifferenceFromUnquantizedACCompositionOnStoredInput": 5.3425082136016044e-08,
+      "scope": "Stage references use persisted input/intermediate; end-to-end selected-composition difference includes intermediate quantization.",
+      "maxDifferenceFromFloat64SameIdealFixture": 7.246947153483063e-08
+    },
+    {
+      "case": "a_f64",
+      "format": "Float64",
+      "firstStageMaxAbsError": 3.4416913763379853e-15,
+      "finalStageMaxAbsError": 3.4416913763379853e-15,
+      "maxDifferenceFromUnquantizedACCompositionOnStoredInput": 0.6306964484008379,
+      "scope": "Stage references use persisted input/intermediate; end-to-end selected-composition difference includes intermediate quantization.",
+      "maxDifferenceFromFloat64SameIdealFixture": 0.0
+    },
+    {
+      "case": "joint_f64",
+      "format": "Float64",
+      "firstStageMaxAbsError": 3.4416913763379853e-15,
+      "finalStageMaxAbsError": 3.4416913763379853e-15,
+      "maxDifferenceFromUnquantizedACCompositionOnStoredInput": 0.6306964484008379,
+      "scope": "Stage references use persisted input/intermediate; end-to-end selected-composition difference includes intermediate quantization.",
+      "maxDifferenceFromFloat64SameIdealFixture": 0.0
+    },
+    {
+      "case": "split_f64",
+      "format": "Float64",
+      "firstStageMaxAbsError": 3.4416913763379853e-15,
+      "finalStageMaxAbsError": 2.3314683517128287e-15,
+      "maxDifferenceFromUnquantizedACCompositionOnStoredInput": 3.1086244689504383e-15,
+      "scope": "Stage references use persisted input/intermediate; end-to-end selected-composition difference includes intermediate quantization.",
+      "maxDifferenceFromFloat64SameIdealFixture": 0.0
+    }
+  ],
+  "limitations": [
+    "One gamma1 RGB space,one palette and fixed linear a/c curves,b identity. No masks,other spaces/gamma,preview or broader Labc combinations validated.",
+    "Splitting changes intermediate storage/rounding;stage agreement does not establish equivalent behavior for arbitrary workflows or scientific superiority of a sample format.",
+    "Prior joint component-effect failure and near-identity sensitivity remain restrictions. No scientific admission,model training or portal activation."
+  ],
+  "archive": "Prove-Curves-Lab-formats-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

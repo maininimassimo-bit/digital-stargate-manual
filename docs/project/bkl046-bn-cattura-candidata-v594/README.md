@@ -1,0 +1,7 @@
+# BKL-046 · Cattura candidata BackgroundNeutralization v594
+
+La libreria prepara i 24 casi v592, rilegge gli input e i parametri, registra il valore restituito dal processo e rilegge i pixel dopo il salvataggio XISF. Scrive una ricevuta per caso e chiude le finestre che ha creato. Un errore di salvataggio interrompe la sequenza e conserva le ricevute già scritte. Un valore di ritorno falso viene registrato nel caso corrispondente e gli altri casi proseguono.
+
+Il collaudo Node usa un sostituto delle API PJSR. Per ciascuna delle ipotesi produce 24 casi e 48 scritture simulate. Il verificatore Python v593 classifica correttamente gli otto casi discriminanti per entrambe le ipotesi. Il collaudo conserva anche un fallimento simulato del processo, ferma un errore simulato di salvataggio al quarto caso e rifiuta build, impronta o casi duplicati prima di ogni chiamata al processo. Il rapporto distingue queste fixture da una cattura reale.
+
+Il file è una libreria candidata e non ha un punto di avvio autonomo. Il processo padre dovrà verificare l'impronta sui byte della matrice, preparare una directory esclusiva per la prenotazione, vincolare gli artefatti all'identità del processo e conservare l'esito anche in caso di interruzione. Restano necessari revisione indipendente del pacchetto completo, verifica delle API su PixInsight build 1719 e ammissione R4. Nessuna chiamata a PixInsight è stata eseguita.

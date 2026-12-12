@@ -1,0 +1,19 @@
+{
+  "status": "FROZEN_BEFORE_PUBLIC_GAIA_ASSOCIATION_QUERY",
+  "date": "2026-10-14",
+  "selectionRule": "First lexical NGSL FITS member with DATAQUAL good, abs(offset)<=.9 and an integer HIPP header; no flux or query-result selection.",
+  "NGSLMember": "h_stis_ngsl_bd+112998_v2.fits",
+  "NGSLTarget": "BD+112998",
+  "NGSLMemberSha256": "30938742e3f24ddb237227d0ce149b85efe785f1174517c0d60f7c957ef8b2d6",
+  "HipparcosIdentifier": 80822,
+  "officialSchemaSha256": "9f201de6cbc7a1a1cfd8409e83ced166b078ae737c8a9e8dd4dff03aa19ccc58",
+  "query": "SELECT x.source_id,x.original_ext_source_id,x.angular_distance,x.number_of_neighbours,x.xm_flag,g.ra,g.dec,g.ref_epoch,g.pmra,g.pmdec,g.phot_g_mean_mag,g.has_xp_sampled,g.has_xp_continuous FROM gaiadr3.hipparcos2_best_neighbour AS x JOIN gaiadr3.gaia_source AS g ON g.source_id=x.source_id WHERE x.original_ext_source_id=80822 ORDER BY x.source_id",
+  "plannedRequests": 1,
+  "expectedOutcome": "Capture all results; only one row permits UNIQUE_CURATED_ASSOCIATION_CANDIDATE, not independent physical identity or heldout certification. No angular-radius selection or threshold relaxation.",
+  "sourceIdRepresentation": "Decimal string; never float.",
+  "coordinateQualification": "FITS EQUINOX=2000 is not treated as a position epoch. Gaia ref_epoch is retained; no unverified coordinate propagation.",
+  "noSpectralFluxComparison": true,
+  "nativeAttempts": 0,
+  "scientificAdmission": false,
+  "completeStudy": false
+}

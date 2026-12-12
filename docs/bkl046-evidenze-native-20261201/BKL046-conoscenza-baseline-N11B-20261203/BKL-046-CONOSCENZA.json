@@ -1,0 +1,482 @@
+{
+  "schema": "BKL046_KNOWLEDGE_N11B_LEDGER_RECONCILIATION_V1",
+  "sources": {
+    "previousKnowledge": {
+      "commit": "0d656a40ea61b471f5003754c5097cf8e196e748",
+      "path": "docs/bkl046-evidenze-native-20261201/BKL046-conoscenza-MARS-ACS-20261203/BKL-046-CONOSCENZA-MARS-ACS.json",
+      "sha256": "2af520b6afd778cc5ee9f0d8457cb1613b09febd65e87a506aef8f022999ecbc",
+      "bytes": 21715
+    },
+    "diffusePam": {
+      "commit": "68714fd441706a9412b8b97cb5bbb4fa21771cbb",
+      "path": "docs/bkl046-evidenze-native-20261201/BKL046-N11B-FLC-PAM-diffuso-stelle-20261203/riscontro-diffuso.json",
+      "sha256": "0a1812666ca376f36be1fe105951ee7451357cdc6df27ec91a100b6c39214254",
+      "bytes": 61702
+    },
+    "stellarPam": {
+      "commit": "68714fd441706a9412b8b97cb5bbb4fa21771cbb",
+      "path": "docs/bkl046-evidenze-native-20261201/BKL046-N11B-FLC-PAM-diffuso-stelle-20261203/riscontro-stelle.json",
+      "sha256": "8b5f9149978f642fc0d2763937b6e226c7063e499d0a4880ffd5d2c318124dfe",
+      "bytes": 22194
+    },
+    "historicalExposure": {
+      "commit": "f4a98b377dc0118c566d8bed6455cd4fad18eabd",
+      "path": "docs/bkl046-evidenze-native-20261201/BKL046-N11B-HLA-esposizione-PSF-20261203/riscontro.json",
+      "sha256": "75caf583a2d601e4697b180c9713eda97f4b9449acea17b3a9af3a698b2d23d1",
+      "bytes": 15803
+    },
+    "modernGrid": {
+      "commit": "d0f5675adefbc287532ba982ad8c6c3b8445cdb4",
+      "path": "docs/bkl046-evidenze-native-20261201/BKL046-N11B-FLC-griglia-HLA-20261203/riscontro.json",
+      "sha256": "a9434aceaf625e76da912ac61afb13794c5cd50c939bd3359426d10112eb2a60",
+      "bytes": 33140
+    },
+    "marsV13ReviewSubject": {
+      "commit": "5e61a9f3732d33f080bfbdec756c057c8d8b5ef6",
+      "path": "docs/bkl046-evidenze-native-20261201/BKL046-MARS-v13-fascicolo-revisione-20261203/fascicolo.json",
+      "sha256": "e000f6fa6fc0f45ed0a014086a16f81344d708b16e2996241010d563efaab13e",
+      "bytes": 4411
+    }
+  },
+  "requirementCensus": {
+    "sourceSha256": "8af93351b8a02303e5bf5fe5978d0952aea6a5d9868f023abb38fdaeb2671f87",
+    "size": 3553176,
+    "exactIds": 4920,
+    "caseFoldedIds": 4916,
+    "caseFoldCollisions": [
+      [
+        "pjsr_member:Math#__method_MAD__",
+        "pjsr_member:Math#__method_mad__"
+      ],
+      [
+        "pjsr_member:Math#__method_stdDev__",
+        "pjsr_member:Math#__method_stddev__"
+      ],
+      [
+        "pjsr_member:Parameters#__method_getUInt__",
+        "pjsr_member:Parameters#__method_getUint__"
+      ],
+      [
+        "pjsr_member:RGBColorSystem#__property_Y__",
+        "pjsr_member:RGBColorSystem#__property_y__"
+      ]
+    ],
+    "typeCounts": {
+      "process": 125,
+      "script_file": 368,
+      "pjsr_object": 239,
+      "pjsr_member": 4188
+    },
+    "historicalDispositions": {
+      "COMPLETION_NOT_PROVEN_BY_THIS_AUDIT": 4887,
+      "PARTIAL_DOCUMENTARY_AND_NATIVE_EVIDENCE_FULL_COMPLETION_UNPROVEN": 26,
+      "REVIEW_COMPLETE_SCOPED_METADATA_CONTRACT_PENDING_ACTUAL_MATRIX_ATTESTATION": 6,
+      "REVIEW_COMPLETE_BY_JUSTIFIED_INTERNAL_API_EXCLUSION_PENDING_PROJECTED_MATRIX_ATTESTATION": 1
+    },
+    "linkedProcessRows": [
+      {
+        "id": "process:DrizzleIntegration",
+        "historicalDisposition": "COMPLETION_NOT_PROVEN_BY_THIS_AUDIT",
+        "rowSha256V600": "d8bae19cca214e4052620076dd05a6b6e29502cb7ccc55e8c14209e4a10c793e"
+      },
+      {
+        "id": "process:DynamicPSF",
+        "historicalDisposition": "COMPLETION_NOT_PROVEN_BY_THIS_AUDIT",
+        "rowSha256V600": "900baadba6fbeb369f54b09ad007cc44a19a8f2eeff93fc11fe7ec8bbff6380e"
+      },
+      {
+        "id": "process:MultiscaleGradientCorrection",
+        "historicalDisposition": "COMPLETION_NOT_PROVEN_BY_THIS_AUDIT",
+        "rowSha256V600": "b896fa6b33fb966c64cbf308a43a8d4916eaf0960c9edb6c630ea5f95ec4998d"
+      },
+      {
+        "id": "process:SpectrophotometricColorCalibration",
+        "historicalDisposition": "COMPLETION_NOT_PROVEN_BY_THIS_AUDIT",
+        "rowSha256V600": "cf61f13136d4906ec4daf4afd817949b98fba42bb3814a7bd74876b8bda5f375"
+      }
+    ]
+  },
+  "axes": [
+    {
+      "id": "CFA_DITHER_DRIZZLE/1",
+      "title": "Four Bayer patterns",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "CFA_DITHER_DRIZZLE/2",
+      "title": "Subpixel dither diversity versus repeated identical offsets",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "CFA_DITHER_DRIZZLE/3",
+      "title": "Coverage holes and varying weights",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "CFA_DITHER_DRIZZLE/4",
+      "title": "Debayer/registration/drizzle alternatives at matched angular scale",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "DIFFUSE_BACKGROUND/1",
+      "title": "Analytic low-contrast filaments and broad diffuse components",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "DIFFUSE_BACKGROUND/2",
+      "title": "Additive gradients and multiplicative sensitivity variation separately",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "DIFFUSE_BACKGROUND/3",
+      "title": "Contaminated background samples and field edges",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": {
+        "evidence": [
+          "spatial"
+        ],
+        "limit": "Il contrasto dipende dal supporto di apertura e fondo. Pubblicare le esclusioni e il controllo per quadrante."
+      }
+    },
+    {
+      "id": "FILTER_COLOR/1",
+      "title": "Broadband response and narrowband channel mappings",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": {
+        "evidence": [
+          "continuum"
+        ],
+        "limit": "Formula pubblicata in DN, con bande e larghezze nominali e confronto per tessera. Nessuna scala di flusso assoluta."
+      }
+    },
+    {
+      "id": "FILTER_COLOR/2",
+      "title": "Nominal versus perturbed filter/QE curves",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "FILTER_COLOR/3",
+      "title": "PSF mismatch between bands",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": {
+        "evidence": [
+          "stellar",
+          "psf"
+        ],
+        "limit": "Sensibilità empirica su cinque regioni-tessera. Conservare il cambio di segno N11F e l’esclusione N11C. Serve una PSF attendibile del prodotto finale."
+      }
+    },
+    {
+      "id": "FILTER_COLOR/4",
+      "title": "Background and stellar spectral variation",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "NOISE_FLUX/1",
+      "title": "Poisson-dominated, read-noise-dominated and mixed regimes",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "NOISE_FLUX/2",
+      "title": "Spatially varying exposure/noise",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "NOISE_FLUX/3",
+      "title": "Independent and resampled correlated noise",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "PSF_PIXEL/1",
+      "title": "Well sampled through undersampled Gaussian and Moffat profiles",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "PSF_PIXEL/2",
+      "title": "Ellipticity, orientation and subpixel phase",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "PSF_PIXEL/3",
+      "title": "Spatially variable PSF and chromatic widths",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "PSF_PIXEL/4",
+      "title": "Isolated versus confused point sources",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "SATURATION_BLEND/1",
+      "title": "Unsaturated, detector-saturated and near-limit cores",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "SATURATION_BLEND/2",
+      "title": "Close pairs and extended-plus-point overlap",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "SATURATION_BLEND/3",
+      "title": "Channel-dependent saturation",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "SATURATION_BLEND/4",
+      "title": "Mask transition and recomposition cases",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "VERSION_BACKEND/1",
+      "title": "Knowledge versions on one exact input",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": {
+        "evidence": [
+          "api",
+          "custody",
+          "recovery",
+          "decam"
+        ],
+        "limit": "Distinguere tracciamento del processo, disponibilità del registro, collaudo di replica e prova scientifica con PixInsight reale."
+      }
+    },
+    {
+      "id": "VERSION_BACKEND/2",
+      "title": "Model or adapter changes as separate experiments",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    },
+    {
+      "id": "VERSION_BACKEND/3",
+      "title": "Repeated stochastic decision outcomes",
+      "state": "OPEN",
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "recentEvidence": null
+    }
+  ],
+  "ownerCriteria": [
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_01",
+      "state": "NOT_YET_SATISFIED",
+      "requirement": "Intero dominio Digital StarGate / PixInsight + IA documentato dal repository e dai requisiti autorevoli, senza riduzione al solo lavoro già eseguito.",
+      "requiredToClose": "Riconciliare la matrice con l'intero dominio autorevole, incluse voci prive di risultati utilizzabili e fuori portata esplicite."
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_02",
+      "state": "NOT_YET_SATISFIED",
+      "requirement": "Conoscenza semantica dei processi e delle relative applicazioni, parametri, prerequisiti, ordine dei workflow, diramazioni, maschere, checkpoint e regole decisionali per l'IA.",
+      "requiredToClose": "Collegare ciascun processo e parametro a precondizioni, ordine dei passi, diramazioni, maschere e regola decisionale verificata."
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_03",
+      "state": "NOT_YET_SATISFIED",
+      "requirement": "Copertura esplicita dei4920requisiti, sette famiglie scientifiche e25assi: risultati, criteri, stato effettivo e limiti con evidenze corrispondenti alla portata delle affermazioni.",
+      "requiredToClose": "Rileggere la matrice completa con evidenze per requisito, criterio e asse. Registrare risultati ripetibili per le sette famiglie."
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_04",
+      "state": "NOT_YET_SATISFIED",
+      "requirement": "Versioni di software/moduli/modelli e dominio applicabile delle verifiche; separazione tra dati reali, simulazioni, controlli, compatibilità tecnica e validazione scientifica.",
+      "requiredToClose": "Eseguire prove native ammesse in versioni e ambienti fissati, poi separare esiti tecnici, simulati e scientifici nel file finale."
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_05",
+      "state": "NOT_YET_SATISFIED",
+      "requirement": "Risultati verificati, fallimenti, correzioni, prove respinte e limiti scientifici; nessuna trasformazione automatica di lettura, inventario o processo riuscito in validazione.",
+      "requiredToClose": "Registrare nello stesso schema i risultati negativi, le correzioni e i limiti ogni volta che una prova nativa o scientifica viene accettata o respinta."
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_06",
+      "state": "NOT_YET_SATISFIED",
+      "requirement": "Provenienza, impronte e riferimenti alle evidenze immutabili, distinguendo contenuto della conoscenza da dati binari e archivi di supporto.",
+      "requiredToClose": "Completare il collegamento di ciascuna asserzione finale a evidenze immutabili, con dati binari associati ma separati dalla semantica."
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_07",
+      "state": "NOT_YET_SATISFIED",
+      "requirement": "Gli incrementi intermedi non sostituiscono il file finale.",
+      "requiredToClose": "Congelare una versione finale ricostruibile a valle della chiusura dei criteri, conservando tutti gli incrementi intermedi."
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_08",
+      "state": "NOT_YET_SATISFIED",
+      "requirement": "Un inventario di file o una raccolta di rimandi agli archivi non costituisce da sola la conoscenza completa richiesta.",
+      "requiredToClose": "Rileggere il testo semantico, i protocolli, i metodi, le conclusioni e le regole della versione finale oltre agli inventari."
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_09",
+      "state": "NOT_YET_SATISFIED",
+      "requirement": "Non attestare completamento finale in presenza di requisiti mancanti, non verificati o ancora incompleti.",
+      "requiredToClose": "Confermare sul rendiconto finale che ogni requisito dichiarato completo ha evidenza della stessa portata e verificare tutte le eccezioni."
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_10",
+      "state": "NOT_YET_SATISFIED",
+      "requirement": "Conservare le versioni precedenti e tutti i vincoli su portale, master, installazione, migrazione e M27.",
+      "requiredToClose": "Verificare sul rilascio finale la conservazione delle versioni e il rispetto dei vincoli Owner per portale, master, installazione, migrazione e M27."
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_01",
+      "state": "NOT_YET_SATISFIED",
+      "requirement": "File di conoscenza finale e tutte le versioni storiche.",
+      "requiredToClose": "Fissare prima un perimetro di consegna autorizzato per v571 e verificare l'intero insieme di versioni storiche e la versione finale sul remoto."
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_02",
+      "state": "NOT_YET_SATISFIED",
+      "requirement": "Documentazione, requisiti, protocolli, script e logica di funzionamento della conoscenza e delle decisioni PixInsight/IA.",
+      "requiredToClose": "Trasferire documenti e implementazioni identificati nell'inventario complessivo e rileggerli dal remoto per il commit esatto."
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_03",
+      "state": "NOT_YET_SATISFIED",
+      "requirement": "Test, evidenze, risultati, ricevute, verifiche, fallimenti, prove respinte e correzioni, senza cancellazioni dello storico.",
+      "requiredToClose": "Fornire evidenze e ricevute complete, comprese prove respinte e correzioni, con disponibilità remota e verifica di recupero."
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_04",
+      "state": "NOT_YET_SATISFIED",
+      "requirement": "Archivi, consegne e tutti gli artefatti del lavoro Codex, con inventario completo e riferimenti alle rispettive dipendenze.",
+      "requiredToClose": "Identificare destinazione e platea autorizzata per gli archivi misti, quindi caricare e verificare inventario e dipendenze su GitHub."
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_05",
+      "state": "NOT_YET_SATISFIED",
+      "requirement": "Inventario completo con percorso storico, identificatore remoto, dimensione, SHA256, ruolo, versione e dipendenze di ogni artefatto.",
+      "requiredToClose": "Associare ciascun artefatto inventariato a ID remoto, percorso storico, ruolo, versione, dimensione, SHA-256 e dipendenze."
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_06",
+      "state": "NOT_YET_SATISFIED",
+      "requirement": "Contenuti effettivamente disponibili su GitHub: un manifest che rimanda soltanto ai file locali non soddisfa il passaggio completo.",
+      "requiredToClose": "Rileggere i contenuti integrali effettivamente disponibili sul remoto. Le tre riletture della bozza coprono tre soli documenti."
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_07",
+      "state": "NOT_YET_SATISFIED",
+      "requirement": "Verifica delle copie remote mediante riscaricamento o altra verifica equivalente documentata delle impronte e delle dimensioni; per archivi eventualmente suddivisi verificare anche la ricostruzione esatta.",
+      "requiredToClose": "Riscaricare tutte le copie remote attese, verificare dimensioni e SHA-256 e ricostruire gli archivi suddivisi se previsti."
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_08",
+      "state": "NOT_YET_SATISFIED",
+      "requirement": "Verifica di recupero dello storico e di almeno i percorsi di riproduzione richiesti dai protocolli, mantenendo esplicite le dipendenze esterne.",
+      "requiredToClose": "Recuperare le versioni storiche dal remoto e riprodurre i percorsi minimi fissati dai protocolli con dipendenze dichiarate."
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_09",
+      "state": "NOT_YET_SATISFIED",
+      "requirement": "Documentazione tecnica della struttura della conoscenza, dei criteri decisionali, delle regole di aggiornamento e della tracciabilità requisito→protocollo→test→risultato→decisione.",
+      "requiredToClose": "Pubblicare e verificare la documentazione tecnica della baseline finale e la tracciabilità completa dal requisito alla decisione."
+    }
+  ],
+  "scientificClosures": 0,
+  "acs": {
+    "previousScope": {
+      "target": "N11B",
+      "jointPsfAndGainScenarios": 2240,
+      "fixedGeometryContrastSignsPreserved": true,
+      "betweenVisitContrastDifferenceCanReverse": true,
+      "calibratedFluxValidated": false
+    },
+    "supersession": {
+      "historicalCommits": [
+        "3b07e8ca0f1be17f1ed3d3e2538e3980d4c8379d",
+        "a47e02923e1dffbffcbe58c0e672524ad08c8b37",
+        "5e20068e0fd021bddbe215564c42d03b8ec32d14"
+      ],
+      "field": "FLC diffuse photometry using local geometric pixel area, and quantitative derived scenarios",
+      "replacement": "diffusePam",
+      "correctedAreaConvention": "Divide flat-fielded diffuse signal by the fixed nominal pixel area. Apply PAM for stellar aperture sums."
+    },
+    "f660nSource": "4662155977262805504",
+    "historicalHlaRatio": 0.7081141939002497,
+    "reconstructedStrictCoverageCases": 4,
+    "reconstructedStrictRange": [
+      0.9905966807398834,
+      1.0012577109264142
+    ],
+    "nativeValidation": false,
+    "remainingEvidence": "Full historical reduction provenance and rejection masks, repeatable flux on more sources, empirical PSF and independent absolute validation."
+  },
+  "mars": {
+    "nativeQualificationAttempted": true,
+    "bootstrapMarkerObserved": true,
+    "consoleSelectorFailure": true,
+    "nativeScienceCompleted": false,
+    "reservationReadback": {
+      "schema": "BKL046_MARS_V12_RETAINED_RECOVERY_INSPECTION_V1",
+      "host": "DSG-SHARED",
+      "observedUtc": "2026-12-03T14:30:29.105294Z",
+      "reservation": "fe07f35f-ab77-430a-87b7-a529f2187768",
+      "operation": "BKL046_MARS_UI_QUALIFICATION_DSG_SHARED_1719_001",
+      "recordHashes": {
+        "active.json": "dd924326222921e870ff0d2dfeb41d82f353358127f3f5000ea76c7ed24107a9",
+        "fe07f35f-ab77-430a-87b7-a529f2187768-acquired.json": "dd924326222921e870ff0d2dfeb41d82f353358127f3f5000ea76c7ed24107a9",
+        "fe07f35f-ab77-430a-87b7-a529f2187768-original.json": "628532c6a7483fdfb55b38693c9e7f45abee9bf153ff23a75f9068f45f143ad4"
+      },
+      "hostLockExclusivelyOpened": true,
+      "pixInsightPid": 12004,
+      "pixInsightCreationFiletime": "134407791390663560",
+      "pixInsightSession": 2,
+      "pixInsightWindow": 66816,
+      "originalParentPid": 12200,
+      "ancestorPidsAbsent": [
+        3640,
+        12200,
+        684
+      ],
+      "completedReleasePresent": false,
+      "recoveryAuthorizedByInspection": false,
+      "windowInputSent": false,
+      "registryWritten": false
+    },
+    "v13ProtectedDeploymentReviewed": false,
+    "v13Admitted": false,
+    "decamReference": "Geometric footprints and declared atlas intervals"
+  },
+  "publicRawLedgerPublishedInThisUpdate": false
+}

@@ -1,0 +1,126 @@
+{
+  "schema": "BKL051_F06_EQUAL_DURATION_LAG_DOSE_TIMING_FIXTURE_V1",
+  "synthetic": true,
+  "actualTimingQualified": false,
+  "admissionRequested": false,
+  "scientificClosure": false,
+  "mirroredOriginalOrderConfoundedBothContrasts": true,
+  "permutedNominalBothContrasts": {
+    "middleMinusLow": {
+      "weights": [
+        "-1/8",
+        "3/8",
+        "-1/4",
+        "-1/4",
+        "3/8",
+        "-1/8",
+        "1/8",
+        "-3/8",
+        "1/4",
+        "1/4",
+        "-3/8",
+        "1/8"
+      ],
+      "unitPairNoiseVariance": "7/8",
+      "normalizedCubicDriftTransferBySession": [
+        "0",
+        "0"
+      ],
+      "normalizedSquareOfMeanTimeTransferBySession": [
+        "0",
+        "0"
+      ],
+      "fitsOffsetLinearAndAverageSquaredExposureTimeBySession": true
+    },
+    "highMinusMiddle": {
+      "weights": [
+        "3/16",
+        "-9/16",
+        "3/8",
+        "3/8",
+        "-9/16",
+        "3/16",
+        "1/16",
+        "-3/16",
+        "1/8",
+        "1/8",
+        "-3/16",
+        "1/16"
+      ],
+      "unitPairNoiseVariance": "35/32",
+      "normalizedCubicDriftTransferBySession": [
+        "0",
+        "0"
+      ],
+      "normalizedSquareOfMeanTimeTransferBySession": [
+        "0",
+        "0"
+      ],
+      "fitsOffsetLinearAndAverageSquaredExposureTimeBySession": true
+    }
+  },
+  "unequalWithinPairSpacingBothContrasts": {
+    "middleMinusLow": {
+      "weights": [
+        "-26097904707941/207380698527082",
+        "78293714123823/207380698527082",
+        "-26097904707941/103690349263541",
+        "-26097904707941/103690349263541",
+        "78293714123823/207380698527082",
+        "-26097904707941/207380698527082",
+        "12735189515059/103690349263541",
+        "-38827631712600/103690349263541",
+        "25998213893141/103690349263541",
+        "26197595522741/103690349263541",
+        "-38764812843000/103690349263541",
+        "12661445624659/103690349263541"
+      ],
+      "unitPairNoiseVariance": "91259394644551/103690349263541",
+      "normalizedCubicDriftTransferBySession": [
+        "0",
+        "6203435847840000/73098481829969235229"
+      ],
+      "normalizedSquareOfMeanTimeTransferBySession": [
+        "0",
+        "-102744120462900/821331256516508261"
+      ],
+      "fitsOffsetLinearAndAverageSquaredExposureTimeBySession": true
+    },
+    "highMinusMiddle": {
+      "weights": [
+        "19397932533900/103690349263541",
+        "-58193797601700/103690349263541",
+        "38795865067800/103690349263541",
+        "38795865067800/103690349263541",
+        "-58193797601700/103690349263541",
+        "19397932533900/103690349263541",
+        "12564724310359/207380698527082",
+        "-19341488136150/103690349263541",
+        "26456918348441/207380698527082",
+        "25740319907441/207380698527082",
+        "-19454376931650/103690349263541",
+        "12829767569359/207380698527082"
+      ],
+      "unitPairNoiseVariance": "112929043159541/103690349263541",
+      "normalizedCubicDriftTransferBySession": [
+        "0",
+        "85589005018702500/73098481829969235229"
+      ],
+      "normalizedSquareOfMeanTimeTransferBySession": [
+        "0",
+        "-57959101933950/821331256516508261"
+      ],
+      "fitsOffsetLinearAndAverageSquaredExposureTimeBySession": true
+    }
+  },
+  "sameTwoKnownContrastsRecoveredWithUnequalSpacing": true,
+  "sameTwoKnownContrastsRecoveredWithOnePairMissing": true,
+  "twoPairsMissingCanLoseContrast": true,
+  "validationRejections": {
+    "overlap": "EXPOSURE_TIME_OVERLAP_OR_REGRESSION",
+    "digestReuse": "FRAME_DIGEST_DIFFERS_OR_REUSED",
+    "changedDuration": "FRAME_DURATION_DIFFERS",
+    "changedOrder": "DOSE_ORDER_DIFFERS",
+    "sameTimingEvidence": "TIMING_RECEIPT_REUSED"
+  }
+}

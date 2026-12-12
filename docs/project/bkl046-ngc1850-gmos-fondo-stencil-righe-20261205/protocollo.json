@@ -1,0 +1,13 @@
+{
+  "schema": "BKL046_NGC1850_GMOS_COMMON_BACKGROUND_STENCIL_LEVERAGE_V1",
+  "extractorSha256": "682b864d0a41cd0369402f47897d6d8a71d11d2e6a586ca2edbcf298f76aa16f",
+  "priorStencilSha256": "ff862ce9f81035ca21c718387ce3f60a3c6cec4b909e9d8fa01c137f58b0eac5",
+  "barycentricInputsSha256": "401f9f62ab125215c449cedf474db7cf315d704ad1ae11378313ad470caf552e",
+  "priorComparatorSha256": "cfadb7fa682e278bac07f45ede127facb76772da2bdb864914b763e655f3b303",
+  "priorComparisonSha256": "ebdaf86aacacdad36cdcc8669ad1a1714d83005a6f55d082653e8acd783c7dc8",
+  "source": 617,
+  "skyRowsArcsec": [-1.6, -1.44, -1.28, 1.28, 1.44, 1.6],
+  "perturbations": "Keep the two original exposures and the full science aperture. Refit the same linear background after dropping each background row singly or both rows at the same absolute offset. Apply the same omission to both exposures.",
+  "endpoints": "Observed H-alpha total, core and both wing index differences between the two wavelength settings at 0, 1.5 and 2.5 Angstrom extra spectral smoothing. Preserve every complete result.",
+  "scope": "Sensitivity of the fixed narrow spatial stencil to its constituent rows. Resampled background rows are correlated; the range is not a statistical confidence interval."
+}

@@ -1,0 +1,7 @@
+# BKL-046 — Inventario processi R4 con avvii concorrenti
+
+Su DSG-Shared un testimone creato tra le rilevazioni ToolHelp e WTS ha provocato PROCESS_INVENTORIES_DIFFER in 8 prove su 8. Dopo la sua uscita la prima coppia fresca ha coinciso in tutte e otto le prove. Con testimoni brevi creati in parallelo, 18 coppie su 60 sono state rifiutate e 42 hanno coinciso. Il test dimostra una causa riproducibile di divergenza; il sottoprocesso del precedente episodio v735 non aveva restituito il motivo interno.
+
+La candidata ripete entrambe le letture dopo 50 ms soltanto quando le due rilevazioni differiscono, con al massimo tre coppie. La validazione richiede ancora l'accordo completo di una singola coppia e la visibilità della Sessione 0. I collaudi offline coprono l'accordo immediato, il recupero al secondo tentativo, il rifiuto dopo tre divergenze e il rifiuto immediato quando manca copertura. Due serie end-to-end con registro isolato hanno confermato il rilascio dopo l'uscita e il mantenimento della prenotazione di prova con FILETIME errato o rilascio anticipato.
+
+La candidata non è installata. La prova non ha chiesto ammissione al coordinatore operativo né avviato PixInsight. Un aggiornamento del coordinatore richiede una revisione delle nuove impronte e l'allineamento dei client.

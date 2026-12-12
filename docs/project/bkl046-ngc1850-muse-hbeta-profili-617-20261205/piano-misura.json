@@ -1,0 +1,20 @@
+{
+  "registration": {
+    "faintLimitG": 18.5,
+    "maximumReferences": 220,
+    "maximumShiftPixel": 20,
+    "matchRadiusPixel": 1.3,
+    "minimumHeldOutMatches": 12,
+    "maximumHeldOutMedianPixel": 0.9,
+    "minimumTrainingAdvantage": 5,
+    "targetPeakMaximumOffsetArcsec": 0.23
+  },
+  "aperturesPixel": [2,3],
+  "skyAnnuliPixel": [[5,8],[6,10]],
+  "minimumSkyPixelsPerChannel": 27,
+  "minimumContinuumSignalToNoise": 8,
+  "minimumFiniteCoreChannelsFraction": 1.0,
+  "signedEquivalentWidth": "sum(1 - spectrum / fitted continuum) times air wavelength increment; positive means deficit",
+  "model": "Fixed 2D translation fitted to continuum only. Excludes ten designated science/control targets from both training and validation. Local annular median after masking other continuum maxima.",
+  "scope": "Aperture profiles can mix stars and unresolved nebular signal. Their equivalent widths are observed profile diagnostics."
+}

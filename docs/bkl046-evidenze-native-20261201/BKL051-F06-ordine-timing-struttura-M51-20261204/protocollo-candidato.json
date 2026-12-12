@@ -1,0 +1,37 @@
+{
+  "schema": "BKL051_F06_FIRST_FRAME_CONTRAST_REVIEW_DRAFT_V1",
+  "operational": false,
+  "scopes": [
+    "bias at the shortest supported exposure",
+    "dark at the same duration as a paired flat",
+    "camera serial, readout mode, binning, gain, offset and temperature logged per session"
+  ],
+  "blocks": [
+    {
+      "label": "cold_connection",
+      "contrast": "first exposure after a deliberately logged connection versus later exposures at the same duration while connected"
+    },
+    {
+      "label": "connected_idle",
+      "contrast": "first exposure after a measured idle interval versus later exposures at the same duration without reconnecting"
+    },
+    {
+      "label": "duration_switch",
+      "contrast": "first exposure after a change of exposure duration versus later exposures at the same duration, interleaved with a no-switch control"
+    }
+  ],
+  "design": [
+    "freeze durations and idle intervals before collection",
+    "run each contrast in separate and repeated blocks at the same camera settings",
+    "reverse or balance the order of duration and no-switch blocks across the independent replication",
+    "record connection, detector readiness, exposure starts and ends, setting changes, sensor temperature and continuous acquisition order",
+    "archive every original frame, including first frames",
+    "compare centered row profiles and 64 by 64 pooled variance with the same estimator used on archived data",
+    "report order effects and between-session repeatability before proposing a correction"
+  ],
+  "ownerOrOperatorInputs": [
+    "physical camera and its serial attestation",
+    "availability of timestamped driver or acquisition telemetry",
+    "selected durations and logged idle intervals"
+  ]
+}

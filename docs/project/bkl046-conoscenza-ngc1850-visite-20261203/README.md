@@ -1,0 +1,18 @@
+# BKL-046 · Addendum alla conoscenza v1.146, colore di NGC 1850
+
+L’addendum aggiorna il dossier SPCC di NGC 1850. Le quattro visite MUSE consentono un confronto omogeneo del colore della coppia 617/61 e dei suoi limiti. L’indice associa 16 file di evidenza agli SHA-256 su H e ai blob della revisione GitHub che li contiene. [Addendum precedente](../bkl046-conoscenza-spcc-ngc1850-v694/README.md) · [Indice verificato](indice-verificato.json)
+
+## Evidenza per asse
+
+| Asse | Cosa si può usare | Evidenza che manca |
+| --- | --- | --- |
+| FILTER_COLOR/1 | Il doppio rapporto F673N/F502N usa le medesime risposte nominali e la stessa coppia in quattro visite. Il confronto HST/MUSE cambia segno tra alcuni modelli delle visite del 7 e 18 dicembre. I confronti sono definiti sulle finestre registrate. [Visite](../bkl046-ngc1850-muse-visite-estese-20261203/README.md) | Controlli esterni indipendenti e confronto SPCC ammesso su un dominio congelato. |
+| FILTER_COLOR/2 | La sostituzione delle finestre in F502N e F673N conserva il segno delle differenze temporali in 30 confronti appaiati. I contributi delle singole finestre sono piccoli rispetto alla dispersione di alcuni modelli. [Finestre](../bkl046-ngc1850-muse-finestre-coppia-20261203/README.md) | Risposta effettiva di filtro e rivelatore, incertezza della calibrazione relativa e confronto con il processo compilato. La prova sulle finestre riguarda la spettrofotometria sintetica. |
+| FILTER_COLOR/3 | Su tutti i 12 modelli il doppio rapporto è più basso il 7 dicembre e più alto il 20 dicembre rispetto al 6 febbraio. Il 18 dicembre il segno dipende dal modello. Raggio del fit e grado del fondo interagiscono. [Griglia](../bkl046-ngc1850-muse-fattori-estrazione-20261203/README.md) | PSF e fondo misurati indipendentemente e propagati sullo stesso endpoint. Servono verifiche su sorgenti e campi riservati. |
+| FILTER_COLOR/4 | Nessun controllo Gaia di luminosità comparabile passa in due o più delle quattro visite della coppia. I cinque controlli più luminosi delle visite precedenti sono descrittivi. Il catalogo degli autori identifica la sorgente 617, mentre la misura è ancora basata sulle estrazioni dal cubo ESO. [Controlli nelle quattro visite](../bkl046-ngc1850-muse-controlli-visite-estese-20261203/README.md) · [Controlli precedenti](../bkl046-ngc1850-controlli-colore-muse-v745/README.md) | Una serie o un riferimento spettrofotometrico con incertezza tracciabile. Lo spettro integrato degli autori, se recuperato, verifica il metodo di estrazione e può condividere le esposizioni MUSE. |
+
+## Regola d’uso
+
+Conservare la visita e il modello di estrazione insieme al risultato. Verificare identità astrometrica, supporto delle due sorgenti e copertura delle bande prima del rapporto. Per confrontare due visite appaiare i modelli, tenere anche gli scenari che cambiano segno e distinguere la dispersione fra modelli da un’incertezza misurata. Le quattro finestre osservative sono disgiunte. Eventuali confronti con il cubo combinato o con uno spettro ottenuto dagli stessi dati vanno trattati come dipendenti.
+
+La matrice di chiusura mantiene aperti i quattro assi di questa famiglia, sette famiglie complessive, 25 assi scientifici e 19 criteri finali dell’Owner. Il dossier aggiorna la tracciabilità delle evidenze e dei loro limiti nei criteri OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_03 e _05. Nessun criterio viene promosso. [Matrice di chiusura](../bkl046-matrice-chiusura-v697/matrice-v697.json)

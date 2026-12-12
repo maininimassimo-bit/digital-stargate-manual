@@ -1,0 +1,7 @@
+# BKL-046 · Finestra Variable15 e coordinatore R4 in replica
+
+Il coordinatore installato apre una prenotazione isolata e lega un processo WinForms originale in DSG-Shared. Lo storage usa il parser del bridge e verifica 80 volte la custodia con i record della replica e le identità Windows. Carica 35 blocchi della diagnostica simulata, li rilegge e sigilla il payload che contiene i 72 casi di prova.
+
+Il supervisore legge il marcatore dalla finestra del processo originale, acquisisce la schermata, verifica i sigilli e richiede una sola chiusura ordinaria. Osserva l’uscita a codice zero sullo stesso handle. R4 rilascia la prenotazione della replica. Console, frame, sigillo, ricevuta di rilascio, diagnostica e payload sono verificati e custoditi su H con le impronte del rapporto. Il primo tentativo si era interrotto per il tempo necessario a verificare tutti i frame; il secondo ha usato una nuova prenotazione e un intervallo compatibile con le 80 verifiche.
+
+Per riprodurre usare copie locali dei programmi e delle dipendenze Win32 già congelate, lo storage con diagnostica, il parser, il payload simulato, il verificatore dei record R4 di replica e una nuova directory. La cattura riguarda esclusivamente la finestra testimone. Restano da qualificare l’avvio effettivo PixInsight, il ticket del launcher e le revisioni. Il registro canonico è rimasto invariato. [Controlli sui sigilli](../variable15-supervisore-sigilli-20261203/README.md)

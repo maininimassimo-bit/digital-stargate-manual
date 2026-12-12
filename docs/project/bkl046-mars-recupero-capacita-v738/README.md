@@ -1,0 +1,7 @@
+# BKL-046 — Ordine di recupero MARS e capacità di DSG-Shared
+
+Il registro R4 è stato letto sotto blocco esclusivo. I tre SHA-256 coincidono con l'ispezione del pacchetto di recupero. Il custode è assente, la ricevuta ordinaria di rilascio è assente e il servizio MARS è arrestato. Il pacchetto di recupero per 4cbfc473 è stato ritrovato e riletto. Questa verifica attesta la sua identità e i riscontri di laboratorio, non un'autorizzazione di applicazione.
+
+Il bootstrap v507 vincola active.json a questa prenotazione e al boot 24. Riconciliare prima cambierebbe l'ingresso approvato. La sequenza resta il controllo elevato dei marker protetti e il bootstrap osservato secondo v507, quindi la riconciliazione verificata sotto lock e infine la richiesta di ammissione nativa. L'ultimo consenso elevato registrato è terminato prima della creazione del supervisore. La normale sessione Windows non ha il diritto SERVICE_START.
+
+Il volume O: dispone di 267 MiB. Il fisico H: montato come U: dispone di circa 3,53 TiB. Per ognuno dei tre ZIP ACS11677 già copiati su H: sono stati rilevati due hard link su O:, uno dei quali è ancora nel replay v67. Eliminare soltanto la voce di primo livello non recupererebbe i blocchi di dati. I file e il registro sono stati conservati.

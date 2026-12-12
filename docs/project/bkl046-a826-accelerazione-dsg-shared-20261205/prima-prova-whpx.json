@@ -1,0 +1,38 @@
+{
+  "accelerationBenchmarkedOnScience": false,
+  "compiledAccelerators": [
+    "tcg",
+    "whpx"
+  ],
+  "disksAttached": false,
+  "guestBooted": false,
+  "host": "DSG-Shared",
+  "probes": {
+    "tcg": {
+      "exitCode": 0,
+      "initialised": true,
+      "qmpStatus": {
+        "running": false,
+        "status": "prelaunch"
+      },
+      "quitConfirmed": true,
+      "seconds": 0.19,
+      "stderr": ""
+    },
+    "whpx": {
+      "exitCode": 1,
+      "initialised": false,
+      "qmpStatus": null,
+      "quitConfirmed": false,
+      "seconds": 0.207,
+      "stderr": "qemu-system-x86_64.exe: -accel whpx: WHPX: No accelerator found, hr=00000000\nqemu-system-x86_64.exe: -accel whpx: failed to initialize whpx: No space left on device"
+    }
+  },
+  "qemuSha256": "d394ff6fdf64affe5b4087b952684d52d22372d8ada2e4e8da0f411396aabcc8",
+  "whvGetCapability": {
+    "bytes": 4,
+    "hresult": "0x00000000",
+    "present": false,
+    "query": "HypervisorPresent"
+  }
+}

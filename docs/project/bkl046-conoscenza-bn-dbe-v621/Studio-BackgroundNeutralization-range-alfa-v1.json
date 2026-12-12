@@ -1,0 +1,331 @@
+{
+  "status": "SCOPED_POSTHOC_ALPHA_RANGE_INTERVENTION_ON_IDENTICAL_RGB",
+  "build": 1706,
+  "nativeCases": 15,
+  "successfulCalls": 15,
+  "exactSavedReopens": 15,
+  "outcomes": [
+    {
+      "caseID": "NO_ALPHA_TargetBackground",
+      "kind": "NO_ALPHA",
+      "mode": "TargetBackground",
+      "geometry": {
+        "channels": 3,
+        "nominalChannels": 3,
+        "bits": 64
+      },
+      "identicalNominalInputsToNoAlpha": true,
+      "maximumNominalOutputDifferenceToNoAlpha": 0.0,
+      "exactReopen": true
+    },
+    {
+      "caseID": "NO_ALPHA_Rescale",
+      "kind": "NO_ALPHA",
+      "mode": "Rescale",
+      "geometry": {
+        "channels": 3,
+        "nominalChannels": 3,
+        "bits": 64
+      },
+      "identicalNominalInputsToNoAlpha": true,
+      "maximumNominalOutputDifferenceToNoAlpha": 0.0,
+      "exactReopen": true
+    },
+    {
+      "caseID": "NO_ALPHA_RescaleAsNeeded",
+      "kind": "NO_ALPHA",
+      "mode": "RescaleAsNeeded",
+      "geometry": {
+        "channels": 3,
+        "nominalChannels": 3,
+        "bits": 64
+      },
+      "identicalNominalInputsToNoAlpha": true,
+      "maximumNominalOutputDifferenceToNoAlpha": 0.0,
+      "exactReopen": true
+    },
+    {
+      "caseID": "ALPHA_QUARTER_THREEQUARTER_TargetBackground",
+      "kind": "ALPHA_QUARTER_THREEQUARTER",
+      "mode": "TargetBackground",
+      "geometry": {
+        "channels": 4,
+        "nominalChannels": 3,
+        "bits": 64
+      },
+      "identicalNominalInputsToNoAlpha": true,
+      "maximumNominalOutputDifferenceToNoAlpha": 0.0,
+      "exactReopen": true,
+      "maximumAlphaDifference": 0.0,
+      "alphaBeforeRange": [
+        0.25,
+        0.75
+      ],
+      "alphaAfterRange": [
+        0.25,
+        0.75
+      ]
+    },
+    {
+      "caseID": "ALPHA_QUARTER_THREEQUARTER_Rescale",
+      "kind": "ALPHA_QUARTER_THREEQUARTER",
+      "mode": "Rescale",
+      "geometry": {
+        "channels": 4,
+        "nominalChannels": 3,
+        "bits": 64
+      },
+      "identicalNominalInputsToNoAlpha": true,
+      "maximumNominalOutputDifferenceToNoAlpha": 0.0,
+      "exactReopen": true,
+      "maximumAlphaDifference": 0.21907216236383298,
+      "alphaBeforeRange": [
+        0.25,
+        0.75
+      ],
+      "alphaAfterRange": [
+        0.4536082478471156,
+        0.969072162363833
+      ]
+    },
+    {
+      "caseID": "ALPHA_QUARTER_THREEQUARTER_RescaleAsNeeded",
+      "kind": "ALPHA_QUARTER_THREEQUARTER",
+      "mode": "RescaleAsNeeded",
+      "geometry": {
+        "channels": 4,
+        "nominalChannels": 3,
+        "bits": 64
+      },
+      "identicalNominalInputsToNoAlpha": true,
+      "maximumNominalOutputDifferenceToNoAlpha": 0.0,
+      "exactReopen": true,
+      "maximumAlphaDifference": 0.21907216236383298,
+      "alphaBeforeRange": [
+        0.25,
+        0.75
+      ],
+      "alphaAfterRange": [
+        0.4536082478471156,
+        0.969072162363833
+      ]
+    },
+    {
+      "caseID": "ALPHA_ZERO_TargetBackground",
+      "kind": "ALPHA_ZERO",
+      "mode": "TargetBackground",
+      "geometry": {
+        "channels": 4,
+        "nominalChannels": 3,
+        "bits": 64
+      },
+      "identicalNominalInputsToNoAlpha": true,
+      "maximumNominalOutputDifferenceToNoAlpha": 0.0,
+      "exactReopen": true,
+      "maximumAlphaDifference": 0.0,
+      "alphaBeforeRange": [
+        0.0,
+        0.0
+      ],
+      "alphaAfterRange": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "caseID": "ALPHA_ZERO_Rescale",
+      "kind": "ALPHA_ZERO",
+      "mode": "Rescale",
+      "geometry": {
+        "channels": 4,
+        "nominalChannels": 3,
+        "bits": 64
+      },
+      "identicalNominalInputsToNoAlpha": true,
+      "maximumNominalOutputDifferenceToNoAlpha": 0.0,
+      "exactReopen": true,
+      "maximumAlphaDifference": 0.19587629058875694,
+      "alphaBeforeRange": [
+        0.0,
+        0.0
+      ],
+      "alphaAfterRange": [
+        0.19587629058875694,
+        0.19587629058875694
+      ]
+    },
+    {
+      "caseID": "ALPHA_ZERO_RescaleAsNeeded",
+      "kind": "ALPHA_ZERO",
+      "mode": "RescaleAsNeeded",
+      "geometry": {
+        "channels": 4,
+        "nominalChannels": 3,
+        "bits": 64
+      },
+      "identicalNominalInputsToNoAlpha": true,
+      "maximumNominalOutputDifferenceToNoAlpha": 0.0,
+      "exactReopen": true,
+      "maximumAlphaDifference": 0.19587629058875694,
+      "alphaBeforeRange": [
+        0.0,
+        0.0
+      ],
+      "alphaAfterRange": [
+        0.19587629058875694,
+        0.19587629058875694
+      ]
+    },
+    {
+      "caseID": "ALPHA_ONE_TargetBackground",
+      "kind": "ALPHA_ONE",
+      "mode": "TargetBackground",
+      "geometry": {
+        "channels": 4,
+        "nominalChannels": 3,
+        "bits": 64
+      },
+      "identicalNominalInputsToNoAlpha": true,
+      "maximumNominalOutputDifferenceToNoAlpha": 0.0,
+      "exactReopen": true,
+      "maximumAlphaDifference": 0.0,
+      "alphaBeforeRange": [
+        1.0,
+        1.0
+      ],
+      "alphaAfterRange": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "caseID": "ALPHA_ONE_Rescale",
+      "kind": "ALPHA_ONE",
+      "mode": "Rescale",
+      "geometry": {
+        "channels": 4,
+        "nominalChannels": 3,
+        "bits": 64
+      },
+      "identicalNominalInputsToNoAlpha": true,
+      "maximumNominalOutputDifferenceToNoAlpha": 0.18487394686287706,
+      "exactReopen": true,
+      "maximumAlphaDifference": 1.1102230246251565e-16,
+      "alphaBeforeRange": [
+        1.0,
+        1.0
+      ],
+      "alphaAfterRange": [
+        0.9999999999999999,
+        0.9999999999999999
+      ]
+    },
+    {
+      "caseID": "ALPHA_ONE_RescaleAsNeeded",
+      "kind": "ALPHA_ONE",
+      "mode": "RescaleAsNeeded",
+      "geometry": {
+        "channels": 4,
+        "nominalChannels": 3,
+        "bits": 64
+      },
+      "identicalNominalInputsToNoAlpha": true,
+      "maximumNominalOutputDifferenceToNoAlpha": 0.18487394686287706,
+      "exactReopen": true,
+      "maximumAlphaDifference": 1.1102230246251565e-16,
+      "alphaBeforeRange": [
+        1.0,
+        1.0
+      ],
+      "alphaAfterRange": [
+        0.9999999999999999,
+        0.9999999999999999
+      ]
+    },
+    {
+      "caseID": "ALPHA_ZERO_ONE_TargetBackground",
+      "kind": "ALPHA_ZERO_ONE",
+      "mode": "TargetBackground",
+      "geometry": {
+        "channels": 4,
+        "nominalChannels": 3,
+        "bits": 64
+      },
+      "identicalNominalInputsToNoAlpha": true,
+      "maximumNominalOutputDifferenceToNoAlpha": 0.0,
+      "exactReopen": true,
+      "maximumAlphaDifference": 0.0,
+      "alphaBeforeRange": [
+        0.0,
+        1.0
+      ],
+      "alphaAfterRange": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "caseID": "ALPHA_ZERO_ONE_Rescale",
+      "kind": "ALPHA_ZERO_ONE",
+      "mode": "Rescale",
+      "geometry": {
+        "channels": 4,
+        "nominalChannels": 3,
+        "bits": 64
+      },
+      "identicalNominalInputsToNoAlpha": true,
+      "maximumNominalOutputDifferenceToNoAlpha": 0.18487394686287706,
+      "exactReopen": true,
+      "maximumAlphaDifference": 0.15966386765075363,
+      "alphaBeforeRange": [
+        0.0,
+        1.0
+      ],
+      "alphaAfterRange": [
+        0.15966386765075363,
+        0.9999999999999999
+      ]
+    },
+    {
+      "caseID": "ALPHA_ZERO_ONE_RescaleAsNeeded",
+      "kind": "ALPHA_ZERO_ONE",
+      "mode": "RescaleAsNeeded",
+      "geometry": {
+        "channels": 4,
+        "nominalChannels": 3,
+        "bits": 64
+      },
+      "identicalNominalInputsToNoAlpha": true,
+      "maximumNominalOutputDifferenceToNoAlpha": 0.18487394686287706,
+      "exactReopen": true,
+      "maximumAlphaDifference": 0.15966386765075363,
+      "alphaBeforeRange": [
+        0.0,
+        1.0
+      ],
+      "alphaAfterRange": [
+        0.15966386765075363,
+        0.9999999999999999
+      ]
+    }
+  ],
+  "nominalOutputChangedCases": 4,
+  "maximumNominalOutputDifference": 0.18487394686287706,
+  "findings": [
+    "SameRGBinput changesoutput whenonlyalpha isone orzero/one underRescale andRescaleAsNeeded;maximum nominaldifference0.184873946863. The RGBinvariance observedwithquarter/threequarter alpha doesnotgeneralize evenwithin thiscontrolledtemplate.",
+    "TargetBackground preservesalpha andnominalRGB acrossalltestedalphavariants;not a universalalpha-preservation guarantee.",
+    "Alpha-zero andquarter/threequarter variants preservepairednominalRGB herebutalpha itself changes inrescalingmodes. Auxiliarydata role/range andnominalsignal scale requireseparate provenance."
+  ],
+  "protocolSha256": "8e20c89b9310281c05cc7460444c1151aa974c8707e6249edc4c76d00ed681d4",
+  "receiptSha256": "f264f98e67cdc338d4a76edfc1752c66b724799be83eb5cb535147bd62dff0af",
+  "limits": [
+    "Posthoc mechanismfollowup,oneRGBtemplate,norandomfields orindependent scientificvalidation.",
+    "Alpha effect onrange/reference calculation notuniquely attributable withoutadditionalcontrols/backend audit.",
+    "No realcamera orcolorworkflowadmission."
+  ],
+  "newIndependentNoiseFields": 0,
+  "modelTrainingPerformed": false,
+  "activatedInPortal": false,
+  "completeStudy": false,
+  "canonicalIntegration": "PENDING"
+}

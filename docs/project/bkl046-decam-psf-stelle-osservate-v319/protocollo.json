@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_DECAM_S12_REAL_STAR_PROFILE_HOLDOUT_V1",
+  "helperSha256": "f57f720ca5720ad4c1febec72a1ba4743719a2fe2ee545633f9b3ab0e0aa0e63",
+  "centersSha256": "c20373458c4ea511a599bc37aa34e39f42f2e71111052a4b7ff25eb6ad701b01",
+  "selection": "All four frozen S12 stars in M83 and NGC1365, each in all three visits. No PSF-shape filtering. Use archived SCI/DQ and reject a stamp for flagged, saturated or nonfinite pixels in the fit circle or annulus.",
+  "fit": "Same clipped constant background in annulus 7-10 px. On pixels within 6 px of the fixed Gaia center alternate checkerboard halves between training and test. Fit positive amplitude and choose FWHM from 1 to 7 px at 0.5 px intervals, and each x/y center adjustment from [-0.75,-0.375,0,0.375,0.75] px. Fit Gaussian and Moffat; the latter also selects beta in [1.5,2.5,4]. Use 4-point pixel integration per axis, verify selected templates with 8-point integration.",
+  "endpoint": "Pool predictions only from the fold where the pixel was excluded. Report residual sum of squares normalized by held-out observed background-subtracted sum of squares, for the full circle and outer 3-6 px. Track grid-boundary winners and unavailable stamps without substituting models.",
+  "limits": "The background annulus is shared and the held-out pixels are spatially correlated. This tests circular models on these measured profiles. It does not give a PSF reference with independent absolute truth or validate native fitting."
+}

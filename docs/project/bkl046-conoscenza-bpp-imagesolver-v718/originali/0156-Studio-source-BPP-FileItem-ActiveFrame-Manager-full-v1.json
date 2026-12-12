@@ -1,0 +1,77 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL_THREE_SHORT_SOURCES_READ_SELECTED_STACKENGINE_DEPENDENCIES_NATIVE_POSTCONDITIONS_PENDING",
+  "sources": [
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-FileItem.js",
+      "sha256": "c85ce36cfe51b2b6f8ee5d7882e7d53a792a622acf019fb54aaa29a33d681099",
+      "lineCount": 251,
+      "fullFileRead": true,
+      "reviewedLines": [
+        [
+          1,
+          251
+        ]
+      ]
+    },
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-ActiveFrame.js",
+      "sha256": "5d8f85f0b6a65786ab9e19f2e921fd893bf1ff6694f351ea607333ccef81b27e",
+      "lineCount": 248,
+      "fullFileRead": true,
+      "reviewedLines": [
+        [
+          1,
+          248
+        ]
+      ]
+    },
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-FrameGroupsManager.js",
+      "sha256": "8af7cfa206d06901b3ea5db6938ee81eaffd35a730064cfd60448b986095b66e",
+      "lineCount": 551,
+      "fullFileRead": true,
+      "reviewedLines": [
+        [
+          1,
+          551
+        ]
+      ]
+    },
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-StackEngine.js",
+      "sha256": "e7e9bb5b25dcf2f8c53546f973cf3f74c9cf2d9225f4cd85502f76b9362caadb",
+      "lineCount": 1371,
+      "fullFileRead": false,
+      "reviewedLines": [
+        [
+          348,
+          553
+        ],
+        [
+          823,
+          1030
+        ]
+      ]
+    }
+  ],
+  "findings": [
+    "FileItem freezes createdWithSmartNamingEnabled from engine at construction;grouping update still uses path precedence independently of flag.",
+    "Processing state per associated ID uses current path undefined as failed;descriptor rejection and enabled flags are not directly tested by FrameGroup.activeFrames in the read implementation.",
+    "ActiveFrame synchronizes a selected associated version;dummy resolves metadata from original FileItem and initializes current path for custom associated ID;shallow metadata references need provenance qualification.",
+    "Manager.addFileItem calls installed findGroup and appendFileItem directly;the selected path does not explicitly regenerate cached group ID.",
+    "StackEngine.reconstructGroups resets memoization,collects unique raw file paths,orders masters first,reconstructs PRE,restores cached properties,reconstructs POST and restores again. Thus earlier direct stale-ID observation cannot establish final rebuild behavior.",
+    "Manager cache contains references to drizzle/fast/CC/filter settings;cache snapshot mutability is an open native hypothesis.",
+    "filePathIndex count guard cannot detect same-count replacement;invalidate is provided and required by documented caller contract.",
+    "getReferenceFrameFileItem returns first path match in code although comment describes undefined for multiple matches;actual caller uniqueness is not established.",
+    "getGroupByID rejects ambiguous duplicate IDs;property caching overwrites by ID. Reachability and cache effects require native fixtures."
+  ],
+  "limitations": [
+    "Full reading only FileItem251lines,ActiveFrame248lines,FrameGroupsManager551lines;StackEngine only recorded sections.",
+    "No native results for these newly read class connections yet;source assertions are hypotheses and implementation observations.",
+    "No file metadata decoded and no images processed;no scientific efficacy validated."
+  ],
+  "activatedInPortal": false,
+  "completeStudy": false,
+  "knowledgeConsolidationPending": true
+}

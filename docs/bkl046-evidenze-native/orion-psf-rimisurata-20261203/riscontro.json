@@ -1,0 +1,906 @@
+{
+  "schema": "BKL046_ORION_EMPIRICAL_CORE_POST_SMOOTHING_V1",
+  "sourceCoreReportSha256": "190fd26cdbb9fccf46fa3210500bacc52f383956f0dfe991bbaab7dbd25910b8",
+  "sensitivityReportSha256": "17031d437c9a0bfedc7431cd17373899532d1e6f8c3cd61cc1062f17d308d19a",
+  "fields": {
+    "center": {
+      "stars": 2,
+      "summary": {
+        "sharedCalibration": {
+          "3.8": {
+            "states": {
+              "MEASURED": 12
+            },
+            "fwhmMinMedianMaxArcsec": [
+              3.8626317090735323,
+              3.906515964456334,
+              3.9573209516686423
+            ],
+            "maxAbsOffsetArcsec": 0.15732095166864246
+          },
+          "4.5": {
+            "states": {
+              "MEASURED": 12
+            },
+            "fwhmMinMedianMaxArcsec": [
+              4.581889920860267,
+              4.632230951239007,
+              4.711186486249771
+            ],
+            "maxAbsOffsetArcsec": 0.21118648624977077
+          }
+        },
+        "heldOutStar": {
+          "3.8": {
+            "states": {
+              "MEASURED": 12
+            },
+            "fwhmMinMedianMaxArcsec": [
+              3.8475359980383597,
+              3.9024185890311474,
+              3.9794473614090315
+            ],
+            "maxAbsOffsetArcsec": 0.17944736140903172
+          },
+          "4.5": {
+            "states": {
+              "MEASURED": 12
+            },
+            "fwhmMinMedianMaxArcsec": [
+              4.582624094395534,
+              4.632779999382842,
+              4.729005723877756
+            ],
+            "maxAbsOffsetArcsec": 0.22900572387775586
+          }
+        }
+      },
+      "observations": [
+        {
+          "gaiaId": "3017374062013206912",
+          "magnitude": 16.095436096191406,
+          "exposures": {
+            "20151231124802-10": {
+              "camera": "SkyMapper",
+              "scaleArcsec": 0.49656894542497393,
+              "state": "MEASURED",
+              "fwhmArcsec": 2.793266494021269,
+              "offsetArcsec": 0.03615079306953628,
+              "rms": 0.023027495438085972,
+              "peakToBackground": 51.44602982435501,
+              "calibrationFwhmArcsec": {
+                "sharedCalibration": 2.7657706753126123,
+                "heldOutStar": 2.738274856603956
+              },
+              "smoothed": {
+                "sharedCalibration": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.9573209516686423,
+                    "offsetArcsec": 0.04040668140601452,
+                    "rms": 0.005374339214259092,
+                    "peakToBackground": 29.928662645046934,
+                    "offsetFromTargetArcsec": 0.15732095166864246
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.711186486249771,
+                    "offsetArcsec": 0.04118810695659496,
+                    "rms": 0.00298713915118152,
+                    "peakToBackground": 19.234472779839866,
+                    "offsetFromTargetArcsec": 0.21118648624977077
+                  }
+                },
+                "heldOutStar": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.9794473614090315,
+                    "offsetArcsec": 0.040491299845590405,
+                    "rms": 0.0052834702753707975,
+                    "peakToBackground": 29.365967543816243,
+                    "offsetFromTargetArcsec": 0.17944736140903172
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.729005723877756,
+                    "offsetArcsec": 0.04120211429537561,
+                    "rms": 0.0029489470904364382,
+                    "peakToBackground": 19.10828488882974,
+                    "offsetFromTargetArcsec": 0.22900572387775586
+                  }
+                }
+              }
+            },
+            "20161127150000-14": {
+              "camera": "SkyMapper",
+              "scaleArcsec": 0.49676658463540124,
+              "state": "MEASURED",
+              "fwhmArcsec": 3.1326076202012176,
+              "offsetArcsec": 0.013921417893942618,
+              "rms": 0.033577564065117686,
+              "peakToBackground": 33.52009271226921,
+              "calibrationFwhmArcsec": {
+                "sharedCalibration": 3.1158817787926933,
+                "heldOutStar": 3.0991559373841686
+              },
+              "smoothed": {
+                "sharedCalibration": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.883389819991397,
+                    "offsetArcsec": 0.016698552811875336,
+                    "rms": 0.015224490022538647,
+                    "peakToBackground": 34.79715953564269,
+                    "offsetFromTargetArcsec": 0.08338981999139738
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.631378932166566,
+                    "offsetArcsec": 0.013997374825353947,
+                    "rms": 0.012437757434809758,
+                    "peakToBackground": 20.740524080337675,
+                    "offsetFromTargetArcsec": 0.13137893216656593
+                  }
+                },
+                "heldOutStar": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.898101624704262,
+                    "offsetArcsec": 0.016555429765668293,
+                    "rms": 0.015138663166588491,
+                    "peakToBackground": 34.29725423838939,
+                    "offsetFromTargetArcsec": 0.09810162470426231
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.64361304147334,
+                    "offsetArcsec": 0.014018329919327414,
+                    "rms": 0.012408672188622821,
+                    "peakToBackground": 20.629157356892474,
+                    "offsetFromTargetArcsec": 0.14361304147333964
+                  }
+                }
+              }
+            },
+            "728257": {
+              "camera": "DECam",
+              "scaleArcsec": 0.2622691908049256,
+              "state": "MEASURED",
+              "fwhmArcsec": 1.515725359996894,
+              "offsetArcsec": 0.054783923927703725,
+              "rms": 0.009662626575289428,
+              "peakToBackground": 298.1531974357985,
+              "calibrationFwhmArcsec": {
+                "sharedCalibration": 1.52212718283165,
+                "heldOutStar": 1.5285290056664063
+              },
+              "smoothed": {
+                "sharedCalibration": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.9027001133930073,
+                    "offsetArcsec": 0.06021042067204602,
+                    "rms": 0.0012186936409187758,
+                    "peakToBackground": 34.0749373800287,
+                    "offsetFromTargetArcsec": 0.10270011339300744
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.601143710379727,
+                    "offsetArcsec": 0.06102655752191442,
+                    "rms": 0.0010731753259737454,
+                    "peakToBackground": 22.471251792257988,
+                    "offsetFromTargetArcsec": 0.10114371037972703
+                  }
+                },
+                "heldOutStar": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.900134570380981,
+                    "offsetArcsec": 0.06020693592969057,
+                    "rms": 0.0012199362713648427,
+                    "peakToBackground": 34.11043814227494,
+                    "offsetFromTargetArcsec": 0.10013457038098128
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.598978119995696,
+                    "offsetArcsec": 0.06102448002901708,
+                    "rms": 0.001073216303978898,
+                    "peakToBackground": 22.498474399337212,
+                    "offsetFromTargetArcsec": 0.09897811999569583
+                  }
+                }
+              }
+            },
+            "728258": {
+              "camera": "DECam",
+              "scaleArcsec": 0.26226627421668786,
+              "state": "MEASURED",
+              "fwhmArcsec": 1.4362010658072386,
+              "offsetArcsec": 0.03284136703089169,
+              "rms": 0.008773707611978949,
+              "peakToBackground": 350.8539546708315,
+              "calibrationFwhmArcsec": {
+                "sharedCalibration": 1.4385466454337055,
+                "heldOutStar": 1.4408922250601723
+              },
+              "smoothed": {
+                "sharedCalibration": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.905587653377828,
+                    "offsetArcsec": 0.02345375805103489,
+                    "rms": 0.0012880966775625086,
+                    "peakToBackground": 33.25316575549253,
+                    "offsetFromTargetArcsec": 0.10558765337782816
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.602503146064571,
+                    "offsetArcsec": 0.022668275308081,
+                    "rms": 0.0013467971778695787,
+                    "peakToBackground": 21.10416026656694,
+                    "offsetFromTargetArcsec": 0.10250314606457067
+                  }
+                },
+                "heldOutStar": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.904702607681313,
+                    "offsetArcsec": 0.023454736778326074,
+                    "rms": 0.0012882701027827333,
+                    "peakToBackground": 33.28421529722808,
+                    "offsetFromTargetArcsec": 0.10470260768131334
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.601755986298668,
+                    "offsetArcsec": 0.022669182084086546,
+                    "rms": 0.0013466117996873187,
+                    "peakToBackground": 21.112443317904024,
+                    "offsetFromTargetArcsec": 0.10175598629866833
+                  }
+                }
+              }
+            },
+            "819786": {
+              "camera": "DECam",
+              "scaleArcsec": 0.262266759563227,
+              "state": "MEASURED",
+              "fwhmArcsec": 1.9870088002986108,
+              "offsetArcsec": 0.02314309457750931,
+              "rms": 0.01436352122989303,
+              "peakToBackground": 174.3462450756179,
+              "calibrationFwhmArcsec": {
+                "sharedCalibration": 1.9854290934850571,
+                "heldOutStar": 1.9838493866715035
+              },
+              "smoothed": {
+                "sharedCalibration": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.955696702004489,
+                    "offsetArcsec": 0.011897168425124349,
+                    "rms": 0.0023898063887582174,
+                    "peakToBackground": 30.078436165987558,
+                    "offsetFromTargetArcsec": 0.15569670200448904
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.665940022124595,
+                    "offsetArcsec": 0.009424951584178729,
+                    "rms": 0.0016991665419265488,
+                    "peakToBackground": 20.10703151203105,
+                    "offsetFromTargetArcsec": 0.16594002212459458
+                  }
+                },
+                "heldOutStar": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.9565368398428027,
+                    "offsetArcsec": 0.011894216263371518,
+                    "rms": 0.002388541681349709,
+                    "peakToBackground": 30.063740948728157,
+                    "offsetFromTargetArcsec": 0.15653683984280287
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.666644914445945,
+                    "offsetArcsec": 0.009422475653545563,
+                    "rms": 0.0016987220482785387,
+                    "peakToBackground": 20.10137888658933,
+                    "offsetFromTargetArcsec": 0.16664491444594542
+                  }
+                }
+              }
+            },
+            "819787": {
+              "camera": "DECam",
+              "scaleArcsec": 0.26226749543315525,
+              "state": "MEASURED",
+              "fwhmArcsec": 1.8626754171503042,
+              "offsetArcsec": 0.030007310980558626,
+              "rms": 0.01563712054401066,
+              "peakToBackground": 208.39391519595722,
+              "calibrationFwhmArcsec": {
+                "sharedCalibration": 1.8635592022133678,
+                "heldOutStar": 1.8644429872764312
+              },
+              "smoothed": {
+                "sharedCalibration": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.9500581177463183,
+                    "offsetArcsec": 0.008178555319828772,
+                    "rms": 0.0029144644934526796,
+                    "peakToBackground": 31.016193897261893,
+                    "offsetFromTargetArcsec": 0.1500581177463185
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.657426442901754,
+                    "offsetArcsec": 0.011531112299989649,
+                    "rms": 0.0020451975299158997,
+                    "peakToBackground": 20.68010465109578,
+                    "offsetFromTargetArcsec": 0.15742644290175356
+                  }
+                },
+                "heldOutStar": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.9496187635581808,
+                    "offsetArcsec": 0.008177008255059966,
+                    "rms": 0.002915193086523278,
+                    "peakToBackground": 31.02520148947588,
+                    "offsetFromTargetArcsec": 0.14961876355818093
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.657057256834611,
+                    "offsetArcsec": 0.011529065085607082,
+                    "rms": 0.002045546235530896,
+                    "peakToBackground": 20.683127985742747,
+                    "offsetFromTargetArcsec": 0.15705725683461136
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "gaiaId": "3017374302534463488",
+          "magnitude": 16.197017669677734,
+          "exposures": {
+            "20151231124802-10": {
+              "camera": "SkyMapper",
+              "scaleArcsec": 0.49656894542497393,
+              "state": "MEASURED",
+              "fwhmArcsec": 2.738274856603956,
+              "offsetArcsec": 0.07963573370953152,
+              "rms": 0.023955574617842937,
+              "peakToBackground": 37.69166723039198,
+              "calibrationFwhmArcsec": {
+                "sharedCalibration": 2.7657706753126123,
+                "heldOutStar": 2.793266494021269
+              },
+              "smoothed": {
+                "sharedCalibration": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.9074442755348406,
+                    "offsetArcsec": 0.07982023435012821,
+                    "rms": 0.006834452806516658,
+                    "peakToBackground": 32.14705358770186,
+                    "offsetFromTargetArcsec": 0.10744427553484082
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.649858258744197,
+                    "offsetArcsec": 0.08445823771484326,
+                    "rms": 0.006791481068729311,
+                    "peakToBackground": 20.64124674000817,
+                    "offsetFromTargetArcsec": 0.14985825874419678
+                  }
+                },
+                "heldOutStar": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.8856541016362796,
+                    "offsetArcsec": 0.07970674703510625,
+                    "rms": 0.006867907423202138,
+                    "peakToBackground": 32.13075443180847,
+                    "offsetFromTargetArcsec": 0.08565410163627973
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.632114410378341,
+                    "offsetArcsec": 0.08432968017481517,
+                    "rms": 0.0067777981357205665,
+                    "peakToBackground": 20.803257296541595,
+                    "offsetFromTargetArcsec": 0.1321144103783407
+                  }
+                }
+              }
+            },
+            "20161127150000-14": {
+              "camera": "SkyMapper",
+              "scaleArcsec": 0.49676658463540124,
+              "state": "MEASURED",
+              "fwhmArcsec": 3.0991559373841686,
+              "offsetArcsec": 0.03167189053309963,
+              "rms": 0.039887505951728575,
+              "peakToBackground": 30.341645209325733,
+              "calibrationFwhmArcsec": {
+                "sharedCalibration": 3.1158817787926933,
+                "heldOutStar": 3.1326076202012176
+              },
+              "smoothed": {
+                "sharedCalibration": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.8626317090735323,
+                    "offsetArcsec": 0.03444595497957099,
+                    "rms": 0.016019954104980198,
+                    "peakToBackground": 33.370348591565296,
+                    "offsetFromTargetArcsec": 0.06263170907353244
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.614997775148541,
+                    "offsetArcsec": 0.04087363682325054,
+                    "rms": 0.014677166940290687,
+                    "peakToBackground": 19.723673373566413,
+                    "offsetFromTargetArcsec": 0.1149977751485407
+                  }
+                },
+                "heldOutStar": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.8475359980383597,
+                    "offsetArcsec": 0.03440621211824284,
+                    "rms": 0.016103114683411746,
+                    "peakToBackground": 34.310602755791145,
+                    "offsetFromTargetArcsec": 0.04753599803835984
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.602694379995626,
+                    "offsetArcsec": 0.04073077720433269,
+                    "rms": 0.014672966468604807,
+                    "peakToBackground": 19.789035886223992,
+                    "offsetFromTargetArcsec": 0.1026943799956257
+                  }
+                }
+              }
+            },
+            "728257": {
+              "camera": "DECam",
+              "scaleArcsec": 0.2622691908049256,
+              "state": "MEASURED",
+              "fwhmArcsec": 1.5285290056664063,
+              "offsetArcsec": 0.07356383071819177,
+              "rms": 0.009520352870709795,
+              "peakToBackground": 200.0544966211995,
+              "calibrationFwhmArcsec": {
+                "sharedCalibration": 1.52212718283165,
+                "heldOutStar": 1.515725359996894
+              },
+              "smoothed": {
+                "sharedCalibration": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.897527891810251,
+                    "offsetArcsec": 0.06184163161169165,
+                    "rms": 0.002658760686758547,
+                    "peakToBackground": 28.657869374171415,
+                    "offsetFromTargetArcsec": 0.09752789181025134
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.587009991080449,
+                    "offsetArcsec": 0.06386329247704116,
+                    "rms": 0.003805314248484092,
+                    "peakToBackground": 19.005307881145217,
+                    "offsetFromTargetArcsec": 0.08700999108044893
+                  }
+                },
+                "heldOutStar": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.900056672354513,
+                    "offsetArcsec": 0.06184593050750764,
+                    "rms": 0.0026617310673696165,
+                    "peakToBackground": 28.53377244502653,
+                    "offsetFromTargetArcsec": 0.10005667235451332
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.5891297476206665,
+                    "offsetArcsec": 0.06387245442120575,
+                    "rms": 0.003809663253572993,
+                    "peakToBackground": 18.9837015747133,
+                    "offsetFromTargetArcsec": 0.0891297476206665
+                  }
+                }
+              }
+            },
+            "728258": {
+              "camera": "DECam",
+              "scaleArcsec": 0.26226627421668786,
+              "state": "MEASURED",
+              "fwhmArcsec": 1.4408922250601723,
+              "offsetArcsec": 0.07032251772633365,
+              "rms": 0.008834736104713834,
+              "peakToBackground": 228.18807114229304,
+              "calibrationFwhmArcsec": {
+                "sharedCalibration": 1.4385466454337055,
+                "heldOutStar": 1.4362010658072386
+              },
+              "smoothed": {
+                "sharedCalibration": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.8934496294341447,
+                    "offsetArcsec": 0.06633316285408108,
+                    "rms": 0.0028997928632739614,
+                    "peakToBackground": 28.828614691618025,
+                    "offsetFromTargetArcsec": 0.09344962943414492
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.581889920860267,
+                    "offsetArcsec": 0.06898705478902528,
+                    "rms": 0.00406445323003449,
+                    "peakToBackground": 18.94427914853197,
+                    "offsetFromTargetArcsec": 0.08188992086026659
+                  }
+                },
+                "heldOutStar": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.8943248892573643,
+                    "offsetArcsec": 0.06633576874562877,
+                    "rms": 0.002900941050647693,
+                    "peakToBackground": 28.80520975895693,
+                    "offsetFromTargetArcsec": 0.09432488925736449
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.582624094395534,
+                    "offsetArcsec": 0.06899060134015457,
+                    "rms": 0.004065955340323554,
+                    "peakToBackground": 18.93823252664631,
+                    "offsetFromTargetArcsec": 0.08262409439553409
+                  }
+                }
+              }
+            },
+            "819786": {
+              "camera": "DECam",
+              "scaleArcsec": 0.262266759563227,
+              "state": "MEASURED",
+              "fwhmArcsec": 1.9838493866715035,
+              "offsetArcsec": 0.07595616612563907,
+              "rms": 0.013947956060142687,
+              "peakToBackground": 114.36696093645989,
+              "calibrationFwhmArcsec": {
+                "sharedCalibration": 1.9854290934850571,
+                "heldOutStar": 1.9870088002986108
+              },
+              "smoothed": {
+                "sharedCalibration": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.939546426054916,
+                    "offsetArcsec": 0.06943212699168518,
+                    "rms": 0.005060887973869772,
+                    "peakToBackground": 26.487817720935272,
+                    "offsetFromTargetArcsec": 0.13954642605491596
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.640296695520758,
+                    "offsetArcsec": 0.07070828292964643,
+                    "rms": 0.006231461994121581,
+                    "peakToBackground": 18.34433160813127,
+                    "offsetFromTargetArcsec": 0.14029669552075763
+                  }
+                },
+                "heldOutStar": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.9387135821108488,
+                    "offsetArcsec": 0.06943119577610551,
+                    "rms": 0.005060012154425778,
+                    "peakToBackground": 26.506323244059786,
+                    "offsetFromTargetArcsec": 0.13871358211084894
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.639603456244911,
+                    "offsetArcsec": 0.0707065445384834,
+                    "rms": 0.006229991501342476,
+                    "peakToBackground": 18.34967887320339,
+                    "offsetFromTargetArcsec": 0.13960345624491133
+                  }
+                }
+              }
+            },
+            "819787": {
+              "camera": "DECam",
+              "scaleArcsec": 0.26226749543315525,
+              "state": "MEASURED",
+              "fwhmArcsec": 1.8644429872764312,
+              "offsetArcsec": 0.07819453396522466,
+              "rms": 0.015741237068867493,
+              "peakToBackground": 140.60504594031454,
+              "calibrationFwhmArcsec": {
+                "sharedCalibration": 1.8635592022133678,
+                "heldOutStar": 1.8626754171503042
+              },
+              "smoothed": {
+                "sharedCalibration": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.935450372210331,
+                    "offsetArcsec": 0.05486337157976591,
+                    "rms": 0.0039715872437372565,
+                    "peakToBackground": 28.124598716205895,
+                    "offsetFromTargetArcsec": 0.13545037221033107
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.633082970311449,
+                    "offsetArcsec": 0.05382131537985266,
+                    "rms": 0.0044760092811896015,
+                    "peakToBackground": 19.547140049205538,
+                    "offsetFromTargetArcsec": 0.1330829703114489
+                  }
+                },
+                "heldOutStar": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.9358848408853984,
+                    "offsetArcsec": 0.054862440878124884,
+                    "rms": 0.003971484099506064,
+                    "peakToBackground": 28.108519179476467,
+                    "offsetFromTargetArcsec": 0.13588484088539854
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.633445588387342,
+                    "offsetArcsec": 0.05382093847640407,
+                    "rms": 0.00447654998790972,
+                    "peakToBackground": 19.544272004811745,
+                    "offsetFromTargetArcsec": 0.13344558838734244
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "outer20": {
+      "stars": 1,
+      "summary": {
+        "sharedCalibration": {
+          "3.8": {
+            "states": {
+              "MEASURED": 5,
+              "INSUFFICIENT_SUPPORT": 1
+            },
+            "fwhmMinMedianMaxArcsec": [
+              3.9995987540888303,
+              4.036746043058613,
+              4.042536739352822
+            ],
+            "maxAbsOffsetArcsec": 0.24253673935282194
+          },
+          "4.5": {
+            "states": {
+              "LOW_PEAK_TO_BACKGROUND": 1,
+              "INSUFFICIENT_SUPPORT": 1,
+              "MEASURED": 4
+            },
+            "fwhmMinMedianMaxArcsec": [
+              4.734213318602433,
+              4.784619823489342,
+              4.800259284172099
+            ],
+            "maxAbsOffsetArcsec": 0.3002592841720988
+          }
+        }
+      },
+      "observations": [
+        {
+          "gaiaId": "3017360146320763136",
+          "magnitude": 16.080486297607422,
+          "exposures": {
+            "20151231124802-13": {
+              "camera": "SkyMapper",
+              "scaleArcsec": 0.4975620778573535,
+              "state": "MEASURED",
+              "fwhmArcsec": 2.716860168857636,
+              "offsetArcsec": 0.11878152692973784,
+              "rms": 0.031374499041927205,
+              "peakToBackground": 18.76326400702504,
+              "calibrationFwhmArcsec": {
+                "sharedCalibration": 2.716860168857636
+              },
+              "smoothed": {
+                "sharedCalibration": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.036746043058613,
+                    "offsetArcsec": 0.10406720581339704,
+                    "rms": 0.017343935473672197,
+                    "peakToBackground": 11.410082532746578,
+                    "offsetFromTargetArcsec": 0.2367460430586128
+                  },
+                  "4.5": {
+                    "state": "LOW_PEAK_TO_BACKGROUND"
+                  }
+                }
+              }
+            },
+            "20161127150000-13": {
+              "camera": "SkyMapper",
+              "scaleArcsec": 0.49757851587887386,
+              "state": "MEASURED",
+              "fwhmArcsec": 3.128426762155915,
+              "offsetArcsec": 0.1676624062375003,
+              "rms": 0.054286997460686284,
+              "peakToBackground": 11.20805735386019,
+              "calibrationFwhmArcsec": {
+                "sharedCalibration": 3.128426762155915
+              },
+              "smoothed": {
+                "sharedCalibration": {
+                  "3.8": {
+                    "state": "INSUFFICIENT_SUPPORT"
+                  },
+                  "4.5": {
+                    "state": "INSUFFICIENT_SUPPORT"
+                  }
+                }
+              }
+            },
+            "728257": {
+              "camera": "DECam",
+              "scaleArcsec": 0.2622691908049256,
+              "state": "MEASURED",
+              "fwhmArcsec": 1.52933063484383,
+              "offsetArcsec": 0.027100324722380924,
+              "rms": 0.010809279828861026,
+              "peakToBackground": 111.4121303724379,
+              "calibrationFwhmArcsec": {
+                "sharedCalibration": 1.52933063484383
+              },
+              "smoothed": {
+                "sharedCalibration": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.0129255593751045,
+                    "offsetArcsec": 0.021260431583086093,
+                    "rms": 0.006749972857772712,
+                    "peakToBackground": 21.461373322215028,
+                    "offsetFromTargetArcsec": 0.2129255593751047
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.777906480807545,
+                    "offsetArcsec": 0.00790664649999513,
+                    "rms": 0.007755016326738654,
+                    "peakToBackground": 16.62970363637994,
+                    "offsetFromTargetArcsec": 0.27790648080754465
+                  }
+                }
+              }
+            },
+            "728258": {
+              "camera": "DECam",
+              "scaleArcsec": 0.26226627421668786,
+              "state": "MEASURED",
+              "fwhmArcsec": 1.4600334437829525,
+              "offsetArcsec": 0.026265886018940674,
+              "rms": 0.010625647235204561,
+              "peakToBackground": 120.73328158557301,
+              "calibrationFwhmArcsec": {
+                "sharedCalibration": 1.4600334437829525
+              },
+              "smoothed": {
+                "sharedCalibration": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 3.9995987540888303,
+                    "offsetArcsec": 0.005209449889809497,
+                    "rms": 0.007506176981067676,
+                    "peakToBackground": 18.099058839199753,
+                    "offsetFromTargetArcsec": 0.19959875408883043
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.734213318602433,
+                    "offsetArcsec": 0.015837597216940596,
+                    "rms": 0.009938730611853004,
+                    "peakToBackground": 13.63698085367394,
+                    "offsetFromTargetArcsec": 0.23421331860243289
+                  }
+                }
+              }
+            },
+            "819786": {
+              "camera": "DECam",
+              "scaleArcsec": 0.262266759563227,
+              "state": "MEASURED",
+              "fwhmArcsec": 2.0219111608093883,
+              "offsetArcsec": 0.0027034667338907623,
+              "rms": 0.01702239576563358,
+              "peakToBackground": 57.45548253045386,
+              "calibrationFwhmArcsec": {
+                "sharedCalibration": 2.0219111608093883
+              },
+              "smoothed": {
+                "sharedCalibration": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.042536739352822,
+                    "offsetArcsec": 0.026060698508983595,
+                    "rms": 0.010441425443011939,
+                    "peakToBackground": 16.8263341818846,
+                    "offsetFromTargetArcsec": 0.24253673935282194
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.800259284172099,
+                    "offsetArcsec": 0.03331799399939804,
+                    "rms": 0.01298338198732287,
+                    "peakToBackground": 12.546193382669836,
+                    "offsetFromTargetArcsec": 0.3002592841720988
+                  }
+                }
+              }
+            },
+            "819787": {
+              "camera": "DECam",
+              "scaleArcsec": 0.26226749543315525,
+              "state": "MEASURED",
+              "fwhmArcsec": 1.9090481942385369,
+              "offsetArcsec": 0.00309544036090443,
+              "rms": 0.017676941890968984,
+              "peakToBackground": 66.98745186350887,
+              "calibrationFwhmArcsec": {
+                "sharedCalibration": 1.9090481942385369
+              },
+              "smoothed": {
+                "sharedCalibration": {
+                  "3.8": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.038229221427534,
+                    "offsetArcsec": 0.033243428469912316,
+                    "rms": 0.009994743613184129,
+                    "peakToBackground": 17.405153723941442,
+                    "offsetFromTargetArcsec": 0.23822922142753455
+                  },
+                  "4.5": {
+                    "state": "MEASURED",
+                    "fwhmArcsec": 4.79133316617114,
+                    "offsetArcsec": 0.03949389656388388,
+                    "rms": 0.012324304824361055,
+                    "peakToBackground": 13.055545481918664,
+                    "offsetFromTargetArcsec": 0.2913331661711398
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "minKernelWeight": 0.99,
+  "scientificClosures": 0,
+  "pixInsightStarted": false
+}

@@ -1,0 +1,9 @@
+# BKL-046 · NGC 104 e dark ACS disgiunti
+
+Nei sei FITS delle due visite ACS 17656, 11.726 coordinate su 16.718 con bit DQ 4096 in entrambe le visite (70,14%) risultano marcate con bit 16 in entrambi i dark indipendenti. La quota per chip va dal 68,82% al 71,17%. Fra le coordinate con 4096 in una sola visita il valore varia dal 2,37% al 14,39%, a seconda del chip e della visita. Le mediane dei dark sono comprese fra 1,75 e 1,85 elettroni/s per le coordinate ricorrenti e fra 0,016 e 0,020 per quelle presenti in una sola visita.
+
+Filtrando le coordinate in cui 4096 era mai accompagnato da 8192, il tasso sui ricorrenti supera il 93% in entrambi i chip. La quota nella sola seconda visita resta alta, fra 82,92% e 84,27%. Questo risultato mostra che anche singole visite possono identificare coordinate calde. Le visite hanno tempi di posa diversi (400 s nella prima, 150 e 40 s nella seconda). Il confronto è descrittivo per questo campo e le due visite. Restano da verificare la generalizzazione e gli effetti sulla fotometria nativa.
+
+Il controllo ha verificato coordinate del rivelatore, checksum FITS ove presenti, intervalli PEDIGREE disgiunti e nessuna sovrapposizione fra gli ingressi raw elencati dai tre dark (16, 48, 52). Due esecuzioni hanno restituito il rapporto identico. Il dark centrale è identificato dall'intestazione originale del riferimento; i due dark di controllo sono stati acquisiti dal CRDS STScI. Nessun avvio PixInsight.
+
+Riproduzione con NumPy e Astropy passando la directory delle dipendenze, quella dei sei FLT, il rapporto di ricorrenza, la directory con i due dark completi e l'intestazione del riferimento centrale, e un percorso di output nuovo. [Riscontro di ricorrenza](../bkl046-acs17656-ricorrenza-dq-fra-visite-20261205/riscontro.json) · [Archivio CRDS HST](https://hst-crds.stsci.edu/)

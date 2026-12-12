@@ -1,0 +1,150 @@
+{
+  "archivePins": {
+    "corrected": {
+      "archiveSha256": "1da850cbe0255a162ae3ab73e924e441eec199629877ce882a7567c7f51a13d6",
+      "subjectSha256": "158581e216ca82aaaddc44de75d31686de40ea1f9d4909b6c53003e85bbd9539"
+    },
+    "historical": {
+      "archiveSha256": "2459a406a913812e5a1c5857fbf831f80e5275eaf725022cc8bc009b5bd44b87",
+      "subjectSha256": "713f174ba03cd23ba82a781fb5043845bf4509137a5740e3f24865fe862f8b9b"
+    }
+  },
+  "replay": {
+    "authorityAndR4AreFixtureDoubles": true,
+    "canonicalAdmission": false,
+    "cases": [
+      {
+        "authority": [
+          "ACQUIRE",
+          "PREPARE",
+          "START",
+          "CLOSE_NATURAL",
+          "RELEASE"
+        ],
+        "closeActions": 1,
+        "custodyCalls": 1,
+        "driver": [
+          "STATUS",
+          "PREPARE",
+          "START",
+          "TICK",
+          "AUDIT_HISTORY",
+          "RETAIN",
+          "CLOSE_NATURAL",
+          "RELEASE_FILES",
+          "EXIT"
+        ],
+        "phase": "COMPLETED",
+        "releaseCalls": 1,
+        "scenario": "timely"
+      },
+      {
+        "authority": [
+          "ACQUIRE",
+          "PREPARE",
+          "START"
+        ],
+        "closeActions": 0,
+        "custodyCalls": 0,
+        "driver": [
+          "STATUS",
+          "PREPARE",
+          "START",
+          "TICK",
+          "AUDIT_HISTORY",
+          "RETAIN"
+        ],
+        "phase": "STOPPED_NO_RETRY",
+        "releaseCalls": 0,
+        "scenario": "lateDelayedTimer"
+      },
+      {
+        "authority": [
+          "ACQUIRE",
+          "PREPARE",
+          "START"
+        ],
+        "closeActions": 0,
+        "custodyCalls": 0,
+        "driver": [
+          "STATUS",
+          "PREPARE",
+          "START",
+          "TICK",
+          "AUDIT_HISTORY",
+          "RETAIN"
+        ],
+        "phase": "STOPPED_NO_RETRY",
+        "releaseCalls": 0,
+        "scenario": "lateDeliveredTimer"
+      },
+      {
+        "authority": [
+          "ACQUIRE",
+          "PREPARE",
+          "START"
+        ],
+        "closeActions": 0,
+        "custodyCalls": 0,
+        "driver": [
+          "STATUS",
+          "PREPARE",
+          "START",
+          "TICK",
+          "AUDIT_HISTORY",
+          "RETAIN"
+        ],
+        "phase": "STOPPED_NO_RETRY",
+        "releaseCalls": 0,
+        "scenario": "differentWindow"
+      },
+      {
+        "authority": [
+          "ACQUIRE",
+          "PREPARE",
+          "START"
+        ],
+        "closeActions": 0,
+        "custodyCalls": 0,
+        "driver": [
+          "STATUS",
+          "PREPARE",
+          "START",
+          "TICK",
+          "AUDIT_HISTORY",
+          "RETAIN"
+        ],
+        "phase": "STOPPED_NO_RETRY",
+        "releaseCalls": 0,
+        "scenario": "negativeReview"
+      }
+    ],
+    "legacy": {
+      "authority": [
+        "ACQUIRE",
+        "PREPARE",
+        "START",
+        "CLOSE_NATURAL",
+        "RELEASE"
+      ],
+      "closeActions": 1,
+      "custodyCalls": 1,
+      "driver": [
+        "STATUS",
+        "PREPARE",
+        "START",
+        "TICK",
+        "AUDIT_HISTORY",
+        "RETAIN",
+        "CLOSE_NATURAL",
+        "RELEASE_FILES",
+        "EXIT"
+      ],
+      "phase": "COMPLETED",
+      "releaseCalls": 1,
+      "scenario": "legacyLate"
+    },
+    "nativeExecutions": 0
+  },
+  "schema": "BKL051_F06_CONSOLE_DEADLINE_LIFECYCLE_FIXTURE_V1"
+}

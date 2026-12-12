@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_DECAM_S12_FLAT_SCI_GEOMETRY_V1",
+  "flatAuditSha256": "29c3c9557b2e807b152564612698db6ad9758b1541db23aa3da4724a9ebe069d",
+  "scope": "Read exact v308 master-flat subsets and exact pinned DQ arrays. Test all translations placing the smaller flat footprint inside the larger DQ array, including x/y flips.",
+  "landmarks": "Flat pixels below 80% of the central flat median, excluding a 64-pixel flat border. For a field, target least significant DQ flag bit (mask value 1) must be set in all three visits at the candidate mapped pixel. Use a single shared mapping because the field visits have the same SCI/DQ geometry.",
+  "criterion": "Count exact overlaps separately on alternating 256-row flat bands. Require at least 20 low-response landmarks in each partition, same unique winner independently in both halves for each flat, at least 50% overlap in both halves and at least 25 percentage-point lead over the respective runner-up. Preserve failed or ambiguous products.",
+  "limits": "Association of shared detector defects, not independent flat photometric validation. A stable alignment of central defects does not validate illumination or geometry outside the tested footprint. Never reapply flat to InstCal."
+}

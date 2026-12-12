@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-13",
+  "status": "POSITION_UNIT_AND_CATALOG_PLACEMENT_PRECONDITIONS_SOURCE_REVIEWED_NATIVE_PRECHECK_PENDING",
+  "sources": [
+    {
+      "relativePath": "doc/pjsr/objects/StarPosition/StarPosition.html",
+      "sha256": "b9747c2b7a325f5225c54d4ff18ba73f18344cb601e9d75a053e6c1a4c435cd2",
+      "review": "FULL_EXTRACTED_TEXT_4219CHARACTERS_READ_NOT_VISUAL_LAYOUT"
+    },
+    {
+      "relativePath": "doc/pjsr/objects/Position/Position.html",
+      "sha256": "68aad01aab77e9fc762495a96ef5a7d8a7c5fb9c84488413e4205ab8f4e6ac56",
+      "review": "SELECTED_DESCRIPTION_INTRO_CONSTRUCTOR_JULIAN_ISO_AND_ASTROMETRIC_STAR_SECTIONS_NOT_FULL_DOCUMENT"
+    }
+  ],
+  "findings": [
+    "StarPosition RA/DEC degrees referred toICRS/J2000;motions mas/year,parallax arcsec,radial velocity km/s,default epochJ2000.0.",
+    "Position numeric time isJulian day;explicit UTC differs from defaultTT. A Unixmillisecond timestamp isnot interchangeable with this numeric argument.",
+    "Position.astrometric(StarPosition) includes space motion andsolar relativistic deflection;doesnot include annual aberration,precession/nutation. RawICRS catalogue coordinates cannot be assumed tobe resulting placed coordinates.",
+    "Selected catalog source constructs Position(observationTime,UTC) andStarPosition(alpha,delta),thenuses reference-system placement andinside-image filtering."
+  ],
+  "limitations": [
+    "Documentation assertions neednative checks andindependent physical validation;not scientific accuracy admission.",
+    "Position document onlyselected sections read;native ephemeris/resources andlibrary consumers require provenance verification."
+  ],
+  "activatedInPortal": false
+}

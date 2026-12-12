@@ -1,0 +1,9 @@
+# BKL-046 · Verifica preliminare MARS nel ramo mosaico di AstrometricRegistration
+
+La prova usa sei metodi e il blocco di verifica MARS del sorgente installato di PixInsight 1.9.6, verificato per SHA-256. Node esegue il flusso con risposte simulate di SPFC, Gaia, MGC e del filesystem. Gli scenari distinguono la disponibilità dei moduli e dei dati, la calibrazione di flusso del fotogramma e l’esito del modello MGC. [Flusso di registrazione su riferimento](../bkl046-astrometricregistration-contratto-wrapper-20261203/README.md)
+
+Dodici casi passano. In modalità MARS il controllo di disponibilità interroga SPFC, la configurazione dei database MARS e Gaia DR3/SP. Un’immagine di riferimento sostituisce la selezione del database MARS e lascia attivo il requisito Gaia. La verifica MARS sul fotogramma usa fattori di scala fissi e rispetta l’opzione esplicita per i mosaici di riferimento. Se una copia corretta del fotogramma è disponibile, il ramo mosaico verifica quella copia.
+
+I fotogrammi senza metadati di calibrazione di flusso sono distinti dai fallimenti del modello MARS. Nel caso provato, un fotogramma calibrato e uno senza metadati producono un avviso di copertura parziale, con un fotogramma verificato su due. Un errore del modello per un fotogramma calibrato ferma la verifica del gruppo e identifica il fotogramma. Il file temporaneo del modello viene ripulito anche in caso di errore.
+
+Due esecuzioni hanno prodotto lo stesso JSON. Passare a verifica.cjs la radice della copia PixInsight e riscontro.json dell’inventario delle dipendenze. Non vengono letti i database MARS né aperte immagini reali. Restano da verificare la disponibilità dei dati effettivi, la qualità della correzione e la composizione del mosaico su campi riservati in una prova ammessa da R4. Nessuna chiusura scientifica.

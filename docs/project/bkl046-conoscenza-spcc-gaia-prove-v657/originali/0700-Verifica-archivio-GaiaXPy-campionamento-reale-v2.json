@@ -1,0 +1,56 @@
+{
+  "status": "PASS_FOUR_OFFLINE_CHECKS",
+  "archiveSha256": "c77fccaa1b4e3f530e16bdc78670605b034e76368c43656adddf83fa46ee33fd",
+  "memberCount": 32,
+  "checks": [
+    {
+      "status": "OFFLINE_REPLAY_PASS",
+      "samples": 343,
+      "matrixShapes": [
+        343,
+        343
+      ],
+      "bandsIntegrated": 6,
+      "scientificAdmission": false
+    },
+    {
+      "status": "PASS_INDEPENDENT_ALGEBRA_NOT_SCIENTIFIC_VALIDATION",
+      "sourceId": "4458990005388621952",
+      "samplesVerified": 343,
+      "marginalVariancesVerified": 343,
+      "bandIntegralsAndCoefficientSpaceVariancesVerified": 6,
+      "methods": [
+        "Independent lower-triangle parser, scalar math.fsum coefficient propagation.",
+        "Closed local-coordinate polynomial integration, coefficient-space quadratic variances."
+      ],
+      "covarianceScalingAndMergeRestrictionsPreserved": true,
+      "scientificAdmission": false,
+      "verifierSha256": "a8d1e98acff8bf325101a0d74d1fc1a8332d1adc6802a41d03040010337fd298"
+    },
+    {
+      "status": "OFFLINE_REPLAY_PASS",
+      "sourceFilesVerified": 3,
+      "bands": 2,
+      "samplesPerBand": 3,
+      "resultsExactlyReproduced": true,
+      "scientificAdmission": false
+    },
+    {
+      "status": "FORMAL_COVARIANCE_RANK_DIAGNOSTIC_NOT_PHYSICAL_VALIDATION",
+      "samples": 343,
+      "algebraicRankUpperBound": 110,
+      "relativeEigenvalueTolerance": 1e-12,
+      "positiveEigenvaluesAboveTolerance": 92,
+      "nearZeroEigenvalues": 251,
+      "negativeEigenvaluesBelowTolerance": 0,
+      "minimumEigenvalueRelativeToScale": -8.6379725229868e-17,
+      "maximumOriginalAsymmetryRelativeToEntryScale": 1.8539329951041652e-16,
+      "fullInverseAdmitted": false,
+      "systematicCovarianceAbsent": true,
+      "scientificAdmission": false,
+      "nativeCallsAdded": 0
+    }
+  ],
+  "testedEnvironment": "Current Windows and bundled NumPy; no cross-platform execution claimed",
+  "scientificAdmission": false
+}

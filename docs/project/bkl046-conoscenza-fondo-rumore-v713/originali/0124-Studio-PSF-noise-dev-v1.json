@@ -1,0 +1,59 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_DEVELOPMENT_NOT_SCIENTIFIC_ADMISSION",
+  "findings": [
+    "Sixteen independent development sensor fields,Gaussian sigma2 at fixed subpixel center,source totals1000/10000electrons,eight fields each. Integrated expectation checked against independent16-node quadrature;stored shot/read draws replay exactly.",
+    "Fixed StarDetector settings detect zero sources in all8 low-flux fields and one in all8 high-flux fields. This is a selected detection boundary observation,not a calibrated sensitivity curve.",
+    "224 PSF.fitStars invocations comprise112 with empty detected-source lists and112 with one detected source. Reversed candidate order reuses the same16 fields;these are not224 independent fits or realizations.",
+    "All144 technical checks pass,including raw stored pixel equality,exact random-draw replay,metadata and source/history preservation,and112 forward/reverse mode comparisons.",
+    "Exact archive analysis replay verified. All low-flux non-detections retained;no exclusions/replacement and no trained selector."
+  ],
+  "detectionCounts": [
+    {
+      "fluxElectrons": 1000,
+      "fields": 8,
+      "detectionCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "fluxElectrons": 10000,
+      "fields": 8,
+      "detectionCounts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "newIndependentDevelopmentFields": 16,
+  "fitFunctionInvocations": 224,
+  "technicalChecks": 144,
+  "limitations": [
+    "Eight fields per regime are development only;no power,coverage or independent confirmation.",
+    "Empty detector lists still invoke fitStars but are not successful source fits.",
+    "Distances to injected center are descriptive;no matching radius or catalog acceptance calibrated.",
+    "Pixel integration is in acquisition coordinates;noise-independent field count differs from repeated fit calls.",
+    "No scientific acceptance threshold or calibrated detection probability. Current study does not validate DynamicPSF process;the calls use PJSR StarDetector and PSF.fitStars.",
+    "No real masters,portal activation or model training. Full runtime binaries not embedded;executable hash and native launcher retained."
+  ],
+  "verification": {
+    "file": "Verifica-PSF-noise-dev-v1.json",
+    "sha256": "e258b021059cf5a60cc39543d50230e07ca3628c08a8b4f15d17c6cdc2fba08f"
+  },
+  "archive": "Prove-PSF-noise-dev-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "BKL051_QHY695A_OFFICIAL_BETA_DRIVER_QUALIFICATION_V1",
+  "packageSource": "https://www.qhyccd.com/file/repository/publish/AllInOne/26.06.03/QHYCCD_Win_AllInOne.26.06.03.16.exe",
+  "packageSha256": "d86a0e8874b992f3cbdef1d9e14bf4aaf2a1b5f86cdfa3a7083f69e9eca56a89",
+  "driverContainerSha256": "442c59ad8665b233bd18e484de76e7f3a5cb1fc2269c8b60fa773e1ed22e1a37",
+  "catalogSha256": "efc43db770219354e105289eff097bfb059553b81f2ed6a0894c656a468356ae",
+  "signToolSha256": "0d0189af3356554a462c2a60d0d59f6006b68d743f5c0cc93c530b083706f075",
+  "relevantInfLines": [
+    "CatalogFile.NTamd64=QHYCamerasx64.cat",
+    "DriverVer=05/12/2026,26.05.12.1051",
+    "QHYCameras_FW=QHYCCD_1ST, USB\\VID_1618&PID_6952",
+    "QHYCameras_IO=QHYCCD_2ND, USB\\VID_1618&PID_6953",
+    "QHYCameras_FW=QHYCCD_1ST, USB\\VID_1618&PID_6952",
+    "QHYCameras_IO=QHYCCD_2ND, USB\\VID_1618&PID_6953",
+    "QHYCameras_FW=QHYCCD_1ST, USB\\VID_1618&PID_6952",
+    "QHYCameras_IO=QHYCCD_2ND, USB\\VID_1618&PID_6953"
+  ],
+  "tests": [
+    {
+      "file": "QHYCameras.inf",
+      "exit": 0,
+      "errors": [],
+      "sha256": "61ceec8e5d431505f88ba9d51530008ce4e136750efe760ec8cf1a99bd3779bd"
+    },
+    {
+      "file": "x86_64\\QHYCameras_FW.sys",
+      "exit": 0,
+      "errors": [],
+      "sha256": "7b38ccdc27c5b67c4c1adb64db201cef3d1f37ee822184ba28e15d2166f71173"
+    },
+    {
+      "file": "x86_64\\QHYCameras_IO.sys",
+      "exit": 0,
+      "errors": [],
+      "sha256": "8af838bc3cbb23f950fd06557622e72c1955a8294c2645fa4995eaccf1ead883"
+    },
+    {
+      "file": "x86_64\\WdfCoInstaller01009.dll",
+      "exit": 1,
+      "errors": [
+        "SignTool Error: File not found in the specified catalog."
+      ],
+      "sha256": "3025ac6f2ff263a1d46b91bd2acdd86fbeb7a0f1f9c8ccc2f2928548b43de04c"
+    }
+  ],
+  "installed": false,
+  "physicalDeviceObserved": false
+}

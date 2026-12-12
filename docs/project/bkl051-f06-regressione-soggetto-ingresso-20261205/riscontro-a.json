@@ -1,0 +1,60 @@
+{
+  "admissionRequested": false,
+  "archiveSha256": "a3f6b0c813c96619eb12f9b1ac4ede6dcb7fada9d5e2f26f0b7e893bb09eb17a",
+  "canonicalR4Contacted": false,
+  "casesPassed": 16,
+  "launcherModulesVerified": 24,
+  "nativeTrialsStarted": false,
+  "nodeSha256": "b29e0c4f4f9ebcd1aabc5824a0ac8993b407733c3531d6f486bcc0f39051c484",
+  "operationRef": "05664aa9514d4debb235d72284e00693",
+  "productionAuthority": false,
+  "pythonSha256": "c42d93504af87179011bdf7cbd81a1fd1e834ce8df36e49e34f12148e32c368d",
+  "results": [
+    {
+      "count": 5,
+      "file": "rilascio.test.cjs",
+      "fixtureSha256": "c09938f7862d444b2df5b17f0039d8ff79cc38c04b21d5e84fd2751685d4b6d8",
+      "testNames": [
+        "permission is checked after exact parent exit with custody through receipt",
+        "custody loss before handoff never requests release",
+        "expired permission after waiting never requests release",
+        "loss after handoff leaves outcome unconfirmed",
+        "exit journaling failure prevents custody confirmation and release"
+      ]
+    },
+    {
+      "count": 3,
+      "file": "trasporto.test.cjs",
+      "fixtureSha256": "8b33286bce8ea821788cfb038ac5e30771d792f1ff8ec1a33851d8a7f43f16b7",
+      "testNames": [
+        "partial response fences the command while leaving the exact child alive",
+        "reply split across writes before deadline is assembled once",
+        "unsolicited extra frame in same chunk fences before response adoption"
+      ]
+    },
+    {
+      "count": 4,
+      "file": "custodia.test.cjs",
+      "fixtureSha256": "6fe1ea10addb88a8b97c8eb5896a2a56ff6d81166986334d4df99011689c430e",
+      "testNames": [
+        "holds all signed bytes and directories through fixture receipt readback",
+        "rejects bytes changed after the JS verification but before the hold",
+        "rejects deletion after the JS verification but before the hold",
+        "an open writer blocks acquisition"
+      ]
+    },
+    {
+      "count": 4,
+      "file": "scadenza.test.cjs",
+      "fixtureSha256": "5df2661fc923237b77ad389ad949a43dd78610c261d334485f5f5cb1f120c8fc",
+      "testNames": [
+        "monotonic check rejects a frame delivered after a loop stall",
+        "monotonic check rejects an early frame if journaling stalls beyond the deadline",
+        "a pending pre-send journal does not block the deadline or send a late command",
+        "an unfinished response journal never advances the parent"
+      ]
+    }
+  ],
+  "schema": "BKL051_F06_M51_CANDIDATE_FIXTURE_REPLAY_V1",
+  "subjectSha256": "3a8e3c275a9f63f0fbcda3f1952e90a6b3ccdd52ff916818edb814b871970fd3"
+}

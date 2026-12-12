@@ -1,0 +1,7 @@
+# BKL-046 — Ripristino del verificatore MARS con O: indisponibile
+
+Dopo la rimozione imprevista del VHDX, O: non è presente in DSG-SHARED. U: è di nuovo leggibile. Dai pacchetti custoditi sono stati verificati per SHA-256 gli 800 file del manifesto v375, i 14 componenti del manifesto v465 e l'intero pacchetto v470. I relativi archivi e il verificatore v390 sono stati copiati anche in una cartella locale e riletti per impronta per rendere possibile l'ispezione indipendentemente da O: e dalle mappature SMB del token elevato.
+
+Il candidato legge dagli archivi il verificatore v390 e il manifesto v375 con le impronte già fissate. Sostituisce in memoria soltanto il reperimento del manifesto. Verifica nuovamente i byte prima di convertirli in JSON. La modalità Inspect ha confermato servizio e destinazione presenti, manifesto da 800 righe, risultato assente e impronta R4 invariata. Le esecuzioni dalle due radici producono lo stesso risultato. Le modalità di prova respingono impronta errata, membro assente, dimensione oltre il limite, struttura inattesa e manifesto alterato dopo la lettura. Il collaudo originario del verificatore continua a respingere scrittura R4 consentita, matrice incompleta e impronta attiva difforme.
+
+Il ripristino riguarda l'ingresso degli artefatti. Restano da integrare i controlli Before e After nel launcher a uso singolo e da rivedere il nuovo percorso con ARB e RQ. L'ispezione elevata e la prova del servizio in sessione 0 restano aperte. Nessuna registrazione, avvio di servizio, modifica al registro R4 o esecuzione PixInsight.

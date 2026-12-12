@@ -1,0 +1,1 @@
+SELECT TOP 250 dp_id,obs_id,target_name,instrument_name,s_ra,s_dec,s_fov,s_region,t_min,t_max,t_exptime,em_min,em_max,access_estsize,access_url FROM ivoa.ObsCore WHERE instrument_name='MUSE' AND dataproduct_type='cube' AND em_min<6.545E-7 AND em_max>6.600E-7 AND proposal_id='60.A-9351(A)' ORDER BY t_min,dp_id

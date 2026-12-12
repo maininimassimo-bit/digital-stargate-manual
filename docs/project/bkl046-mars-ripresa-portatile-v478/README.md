@@ -1,0 +1,7 @@
+# BKL-046 — Ripresa a uso singolo della sonda senza O:
+
+Su DSG-SHARED O: resta assente. I pacchetti originali v375, v390, v465 e v470 sono stati copiati da U: su C: e riletti per impronta. Il candidato lavora su questa copia locale. Il verificatore v477 mantiene i controlli del servizio e del registro R4 e legge il manifesto originale dal suo archivio.
+
+Il wrapper v478 richiede la custodia amministrativa v465 e verifica gli 800 file prima di chiamare il runner. Prima di ogni Resume richiede una nuova Inspect nello stesso ambito di custodia. Il runner v470 resta vincolato alla sua impronta. La sola sostituzione in memoria è il callback After, che esegue il verificatore v477 tramite Windows PowerShell 5.1 e i moduli di sistema locali. Le guardie di readiness, marcatore esclusivo e singolo invio di v470 restano in uso. Il callback richiede un timestamp esatto e valida l'impronta del verificatore prima di invocarlo.
+
+I collaudi offline verificano il rifiuto del token ordinario, cinque campi obbligatori dell'ispezione, runner alterato e argomenti difformi. La fixture fatta girare attraverso la stessa catena Python → Windows PowerShell 5.1 conferma che il figlio carica il verificatore. L'ispezione reale elevata e la ricevuta terminale in sessione 0 restano da ottenere dopo le revisioni indipendenti. Nessuna prova PixInsight è avvenuta. Il registro R4 continua a trattenere la prenotazione MARS con le stesse impronte.

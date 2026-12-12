@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_M83_S12_BIAS_SCALE_AND_PHOTOMETRIC_ABLATION_V1",
+  "biasReceiptSha256": "8aad7633bacaf377989c45ad3c5df09256fe63fcab9477d6654ce9b82091eae7",
+  "baselineRunnerSha256": "1ce2d05b03a5cd8e8f7e8e4cf0d89d9e92caad5e04e6d3e7be4397122b8934b3",
+  "baselineSha256": "7d38e4db3e9fe77060a513356327da779cd11297a02f5f09125603622cedd454",
+  "scale": "Compare the aligned master to both overscan-corrected raw zeros. Apply the 4-neighbour Laplacian. Use both disjoint detector y-band crops and central columns in each amplifier; remove the lowest and highest 1% in the master predictor before fitting the raw coefficient with intercept. A unit-scale diagnostic requires slopes in [0.80,1.20] and lower RMS when subtracting exactly one master, in all eight comparisons.",
+  "photometry": "Require bit-exact replay of v312. Use the same frozen raw science frames, geometry, DQ and apertures. Subtract the aligned master at unit scale from the raw overscan-corrected image, then measure before and after the flat. Preserve the baseline and compare all visit double differences and flux changes.",
+  "limits": "Raw zeros can have contributed to master construction. The scale criterion only tests consistency and 1 is a fixed diagnostic choice. If scale is unqualified, label raw photometry as hypothetical. No crosstalk, nonlinearity or starflat, and no new corrections to archived InstCal."
+}

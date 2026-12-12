@@ -1,0 +1,39 @@
+{
+  "schema": "BKL046_MARS_PJSR_OPERATOR_INTEGRATED_FIXTURE_V1",
+  "cases": [
+    {
+      "mode": "valid",
+      "actions": [
+        "ACQUIRE",
+        "START_NATIVE",
+        "CLOSE_NATURAL",
+        "RELEASE"
+      ],
+      "isolatedRelease": true
+    },
+    {
+      "mode": "modifiedAfterChannel",
+      "actions": [
+        "ACQUIRE",
+        "START_NATIVE",
+        "CLOSE_NATURAL"
+      ],
+      "isolatedRelease": false
+    },
+    {
+      "mode": "invalidAcquire",
+      "actions": [
+        "ACQUIRE"
+      ],
+      "isolatedRelease": false
+    }
+  ],
+  "actualR4WithIsolatedState": true,
+  "actualInheritedParentChannel": true,
+  "pjsrOutcomeSimulated": true,
+  "ephemeralEd25519Keys": true,
+  "canonicalPreflightRejectedOccupiedRegistry": true,
+  "canonicalUnchanged": true,
+  "admissionRequested": false,
+  "pixInsightStarted": false
+}

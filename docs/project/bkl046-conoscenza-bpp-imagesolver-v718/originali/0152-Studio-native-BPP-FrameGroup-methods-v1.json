@@ -1,0 +1,127 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_SOFTWARE_CONTRACTS_NOT_SCIENTIFIC_VALIDATION",
+  "sourceSha256": "6cffb0393606608e8eac19dbb026d3acd25752b28810feac413d990d4ed509f6",
+  "nativeBuild": 1706,
+  "receipt": {
+    "status": "COMPLETED_DIAGNOSTICS",
+    "build": 1706,
+    "scope": "Actual complete FrameGroup class loaded; prototype receivers, constructor NOT exercised; activeFrames controlled; zero images",
+    "cases": [
+      {
+        "id": "missing_descriptor",
+        "status": "OBSERVED",
+        "passes": true
+      },
+      {
+        "id": "missing_metric",
+        "status": "OBSERVED",
+        "passes": true
+      },
+      {
+        "id": "nan_metric",
+        "status": "OBSERVED",
+        "passes": true
+      },
+      {
+        "id": "nan_threshold",
+        "status": "OBSERVED",
+        "passes": true
+      },
+      {
+        "id": "equal_less",
+        "status": "OBSERVED",
+        "passes": false
+      },
+      {
+        "id": "below_less",
+        "status": "OBSERVED",
+        "passes": true
+      },
+      {
+        "id": "equal_greater",
+        "status": "OBSERVED",
+        "passes": false
+      },
+      {
+        "id": "above_greater",
+        "status": "OBSERVED",
+        "passes": true
+      },
+      {
+        "id": "psf_raw_only",
+        "status": "OBSERVED",
+        "passes": true
+      },
+      {
+        "id": "psf_normalized",
+        "status": "OBSERVED",
+        "passes": false
+      },
+      {
+        "id": "disabled",
+        "status": "OBSERVED",
+        "passes": true
+      },
+      {
+        "id": "keyword_delimiter_collision",
+        "status": "OBSERVED",
+        "idA": "3_1_L_100_mono_SESSION:A_FILTER:B_1_none_64x64",
+        "idB": "3_1_L_100_mono_SESSION:A_FILTER:B_1_none_64x64",
+        "equal": true
+      },
+      {
+        "id": "keyword_insertion_order",
+        "status": "OBSERVED",
+        "idA": "3_1_L_100_mono_SESSION:A_FILTER:B_1_none_64x64",
+        "idB": "3_1_L_100_mono_FILTER:B_SESSION:A_1_none_64x64",
+        "equal": false
+      },
+      {
+        "id": "post_geometry_wildcard",
+        "status": "OBSERVED",
+        "idA": "3_1_L_100_mono__2_none_*",
+        "idB": "3_1_L_100_mono__2_none_*",
+        "equal": true
+      },
+      {
+        "id": "pre_geometry_distinct",
+        "status": "OBSERVED",
+        "equal": false
+      },
+      {
+        "id": "auto_empty",
+        "status": "OBSERVED",
+        "accepted": true,
+        "best": 2,
+        "percentile": 2
+      },
+      {
+        "id": "total_vs_active",
+        "status": "OBSERVED",
+        "best": 2,
+        "percentile": 2,
+        "explicitAccepted": false,
+        "autoAccepted": true
+      }
+    ]
+  },
+  "findings": [
+    "Missing descriptor, missing or NaN metric, NaN threshold pass the selected filter cases.",
+    "Equality fails both strict comparisons; PSFSignalWeight uses normalized property, not raw property.",
+    "Distinct keyword maps SESSION=A_FILTER:B and SESSION=A,FILTER=B yield identical IDs on the controlled receivers.",
+    "Identical key/value maps with different insertion order yield different IDs.",
+    "POST registration-enabled geometry deliberately uses wildcard, while PRE geometries remain distinct.",
+    "AUTO accepts empty receiver; five active items out of twenty total select percentile but explicit percentile suitability fails."
+  ],
+  "limitations": [
+    "Actual entire installed class loaded unchanged in native PJSR, methods called on prototype receivers; constructor NOT exercised.",
+    "ImageType, BPP constants and engine controlled; activeFrames replaced by controlled arrays.",
+    "No GUI, FITS keyword extraction, real FileItem/ActiveFrame or scientific integration tested.",
+    "Delimiter collision reachability from real keyword import/settings remains open.",
+    "Vendor rejection efficacy statements not reproduced.",
+    "Zero images and zero new independent noise fields; no model training."
+  ],
+  "activatedInPortal": false,
+  "completeStudy": false
+}

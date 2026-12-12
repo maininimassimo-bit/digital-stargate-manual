@@ -1,0 +1,29 @@
+{
+  "status": "PUBLIC_SOURCE_FORMULA_COMPATIBLE_WITH_MATCHED_NATIVE_BRANCHES",
+  "sourceSha256": "491d95a6393273f83da4d32b4539a77926461bbc29157d8490eb3e4ab94ad550",
+  "commit": "5a3902196a7d7a701385a7113cbdce2976ae1a85",
+  "sourceUnitDeclaration": "W*m^-2*nm^-1 -> ph*s^-1*m^-2*nm^-1",
+  "sourceFormula": "f[j] = (SpectrumSample( SS, j, wide )*SS->fluxMul + SS->fluxMin) * (m_spectrumStart + j*m_spectrumStep)/1.602e-19/1.239979e-3;",
+  "analyticalFactorRelativeToExactSI": 999999.7478657959,
+  "comparisons": [
+    {
+      "sourceIndex": 0,
+      "samples": 343,
+      "maxRelativeErrorPublicFormulaVsNative": 8.644570637095228e-08
+    },
+    {
+      "sourceIndex": 1,
+      "samples": 343,
+      "maxRelativeErrorPublicFormulaVsNative": 9.88878267049742e-08
+    }
+  ],
+  "binarySourceIdentityProven": false,
+  "absoluteFluxValidated": false,
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "limits": [
+    "Public source constant with wavelength in nm yields approximately 1e6 times exact SI conversion.",
+    "Numerical compatibility on two sources does not prove installed binary provenance or universal catalog accuracy.",
+    "No native execution, independent catalog truth, uncertainty validation or SPCC calibration admission."
+  ]
+}

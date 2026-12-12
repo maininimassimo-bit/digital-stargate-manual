@@ -1,0 +1,72 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_PAINT_CALIBRATION_AND_TRUNCATION_SCOPED",
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "nativeBuild": 1706,
+  "engineSha256": "143b932f07a036220724a663f12c7908d0d2d28dad1e0fbfd77690653541ab13",
+  "verification": {
+    "file": "Verifica-CatalogStarGenerator-native-v1.json",
+    "sha256": "784ffaad6323ce393af3f5a0931192417f2312f4ce0b852119b5d07a3a5934aa"
+  },
+  "parentStudy": {
+    "file": "Studio-CatalogStarGenerator-engine-v1.json",
+    "sha256": "9106c80d6307e4e5ac82d17da9998ad461f055b925861c6e08c4687990bbced0"
+  },
+  "scope": "Exact installed paintStar and calibrateSaturation methods with native FMath/ImageIterator/ImageWindow; persistence base replaced by an empty class and constructor not invoked. Source read-only. Native image.truncate called separately as in renderer.",
+  "results": {
+    "paintCases": 18,
+    "reopenOperations": 36,
+    "nativeEqualsNodeSamples": true,
+    "defaultSupersamplingClippedCases": [
+      {
+        "id": "paint_7",
+        "sigma": 0.4,
+        "phase": 0.45,
+        "supersample": 3,
+        "centralCalibration": 0.6253701202611777,
+        "analyticCentralIntegral": 0.6253512628149707,
+        "calibrationError": 1.885744620699903e-05,
+        "saturationBefore": {
+          "maximum": 1.0252121116128494,
+          "sum": 1.607543463589129,
+          "aboveOne": 1
+        },
+        "saturationAfter": {
+          "maximum": 1,
+          "sum": 1.5823313519762796,
+          "aboveOne": 0
+        },
+        "sumLostToClipping": 0.02521211161284942
+      },
+      {
+        "id": "paint_16",
+        "sigma": 1.2,
+        "phase": 0.45,
+        "supersample": 3,
+        "centralCalibration": 0.9444062673214676,
+        "analyticCentralIntegral": 0.9444011110186789,
+        "calibrationError": 5.156302788744682e-06,
+        "saturationBefore": {
+          "maximum": 1.0044525975095233,
+          "sum": 9.580396864582447,
+          "aboveOne": 1
+        },
+        "saturationAfter": {
+          "maximum": 1,
+          "sum": 9.575944267072924,
+          "aboveOne": 0
+        },
+        "sumLostToClipping": 0.004452597509523315
+      }
+    ],
+    "interpretation": "100x100central calibration and3x3production sampling differ. For recorded phase0.45and sigma0.4/1.2cases, nominally calibrated peak exceeds1 and native truncate reduces sample sum. This is not physical detector saturation or a calibrated flux measurement."
+  },
+  "remaining": [
+    "Full render including catalog loading/noise/WCS/persistence and failure cleanup remains untested.",
+    "No FWHM/phase sweep covering general behavior, no Moffat native case, camera model, real field or independent scientific acceptance.",
+    "Saved files have harness-generated processing histories, not full original script/catalog provenance.",
+    "No noise distribution or random-seed behavior was executed here."
+  ],
+  "archive": "Prove-CatalogStarGenerator-native-v1.zip"
+}

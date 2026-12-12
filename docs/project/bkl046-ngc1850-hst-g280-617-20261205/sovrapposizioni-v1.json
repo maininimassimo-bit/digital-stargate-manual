@@ -1,0 +1,218 @@
+{
+  "schema": "BKL046_NGC1850_HST_G280_617_ORDER_OVERLAP_V1",
+  "inputPins": {
+    "ibch01vgq_flt.fits": "afc92dbdab0d8b471dcaabd0eef378459a83e4fffc3dd9a2763ae62330aafdca",
+    "ibch01vhq_flt.fits": "ffea8fd8f488375db5e2745837d70cf6af0c268ccbce790c3bc91aee44a197cb",
+    "incrocio-stsci.txt": "f8b03d606ffadadac8ed174e483c06e7bee8c7a6b95619a6c31e15a8be4c63d0",
+    "UVIS_G280_CCD1_V2.conf": "58e64a41fafd43bc05df28f89e6477a065a05fdcf296f9edc4257eae013337e8",
+    "WFC3.UVIS.G280.CCD1.m1.sens.2021.fits": "8b4557dcf89c1ce701403dbeab7cc9596cc087eb5aad635819bd97ed74d18bf3",
+    "WFC3.UVIS.G280.CCD1.p1.sens.2021.fits": "2b1806c83b5df0001cae514fe1c216b525563aa8eb62779bb9bb137519fe910c",
+    "WFC3.UVIS.G280.CCD1.p2.sens.2021.fits": "112ea850e05cc6b8f94c033f8f206b6ad4e2ec52f93866e5fdd498acb1eecbad",
+    "WFC3.UVIS.G280.CCD1.p3.sens.2021.fits": "b89566f8104b891cc921a15609845f98d49c64b78f35fa9d228df22c808e602e",
+    "WFC3.UVIS.G280.CCD1.p4.sens.2021.fits": "c817ff89cdbf538eb56dce87fcaf4e344bae4230bf545622e1af92d63e94239a",
+    "WFC3.UVIS.G280.CCD1.m2.sens.2021.fits": "14aa0a6f23f85f23202bbe07a06871658bb3c78f564d603ca81ad5aec6205aa4",
+    "WFC3.UVIS.G280.CCD1.m3.sens.2021.fits": "72b1eec8c86e71ff398a9e78e1acae4878268828ce589c349885c38651beb884",
+    "WFC3.UVIS.G280.CCD1.m4.sens.2021.fits": "7e5109f595a23db171dc6ff9556da16c6bd92e91a293c65ca648eba79bb32413",
+    "riscontro.json": "4367454e2789654fe5590e8b9526a227743dd205b03a766e08af0cd90f57b421"
+  },
+  "comparedCalibrations": 24,
+  "testedOrders": [
+    "+1",
+    "+2",
+    "+3",
+    "+4",
+    "-1",
+    "-2",
+    "-3",
+    "-4"
+  ],
+  "sources": 360,
+  "targetPeakElectron": 338.06413650512695,
+  "thresholdRelativeToEachOrderPeak": 0.01,
+  "searchRadiusPixels": 3,
+  "windows": {
+    "HbetaBlue": {
+      "xy": [
+        644.6794790598574,
+        232.7840155435164
+      ],
+      "coreDqCounts": {
+        "0": 3,
+        "256": 12
+      },
+      "traces": [
+        {
+          "order": "+1",
+          "rankF606W": 273,
+          "peakElectron": 454.47383975982666,
+          "xyDirect": [
+            723.0,
+            60.0
+          ],
+          "distancePixel": 0.4021853735458126,
+          "interloperVacuumAngstrom": 2646.171708657216,
+          "relativeToOrderPeakResponse": 0.8625777866098076
+        },
+        {
+          "order": "-2",
+          "rankF606W": 207,
+          "peakElectron": 621.7154121398926,
+          "xyDirect": [
+            90.0,
+            98.0
+          ],
+          "distancePixel": 0.7303254422532215,
+          "interloperVacuumAngstrom": 3326.427610819835,
+          "relativeToOrderPeakResponse": 0.9671779125868155
+        },
+        {
+          "order": "+2",
+          "rankF606W": 173,
+          "peakElectron": 739.4347276687622,
+          "xyDirect": [
+            901.0,
+            54.0
+          ],
+          "distancePixel": 2.0507481200439788,
+          "interloperVacuumAngstrom": 2641.7886921629492,
+          "relativeToOrderPeakResponse": 0.7883495818848778
+        }
+      ]
+    },
+    "Hbeta": {
+      "xy": [
+        645.9255352320993,
+        232.69561342350613
+      ],
+      "coreDqCounts": {
+        "0": 6,
+        "256": 9
+      },
+      "traces": [
+        {
+          "order": "+1",
+          "rankF606W": 273,
+          "peakElectron": 454.47383975982666,
+          "xyDirect": [
+            723.0,
+            60.0
+          ],
+          "distancePixel": 0.19479838651020906,
+          "interloperVacuumAngstrom": 2629.474971556037,
+          "relativeToOrderPeakResponse": 0.8763992057616152
+        },
+        {
+          "order": "-2",
+          "rankF606W": 207,
+          "peakElectron": 621.7154121398926,
+          "xyDirect": [
+            90.0,
+            98.0
+          ],
+          "distancePixel": 0.7099843058516501,
+          "interloperVacuumAngstrom": 3335.291381938504,
+          "relativeToOrderPeakResponse": 0.9687268228548895
+        },
+        {
+          "order": "+2",
+          "rankF606W": 173,
+          "peakElectron": 739.4347276687622,
+          "xyDirect": [
+            901.0,
+            54.0
+          ],
+          "distancePixel": 2.1606944246866338,
+          "interloperVacuumAngstrom": 2633.2048526317385,
+          "relativeToOrderPeakResponse": 0.7987470926731548
+        }
+      ]
+    },
+    "HbetaRed": {
+      "xy": [
+        646.9456925454938,
+        232.6233033207097
+      ],
+      "coreDqCounts": {
+        "0": 9,
+        "256": 6
+      },
+      "traces": [
+        {
+          "order": "+1",
+          "rankF606W": 273,
+          "peakElectron": 454.47383975982666,
+          "xyDirect": [
+            723.0,
+            60.0
+          ],
+          "distancePixel": 0.022256657683695915,
+          "interloperVacuumAngstrom": 2615.8491374170794,
+          "relativeToOrderPeakResponse": 0.8882180439038926
+        },
+        {
+          "order": "-2",
+          "rankF606W": 207,
+          "peakElectron": 621.7154121398926,
+          "xyDirect": [
+            90.0,
+            98.0
+          ],
+          "distancePixel": 0.6935024131906484,
+          "interloperVacuumAngstrom": 3342.5390032242217,
+          "relativeToOrderPeakResponse": 0.9699933170906124
+        },
+        {
+          "order": "+2",
+          "rankF606W": 173,
+          "peakElectron": 739.4347276687622,
+          "xyDirect": [
+            901.0,
+            54.0
+          ],
+          "distancePixel": 2.2514960214959947,
+          "interloperVacuumAngstrom": 2626.184648596145,
+          "relativeToOrderPeakResponse": 0.8072505889152025
+        }
+      ]
+    },
+    "Halpha": {
+      "xy": [
+        760.1432609685253,
+        224.82407539489728
+      ],
+      "coreDqCounts": {
+        "0": 15
+      },
+      "traces": [
+        {
+          "order": "+1",
+          "rankF606W": 173,
+          "peakElectron": 739.4347276687622,
+          "xyDirect": [
+            901.0,
+            54.0
+          ],
+          "distancePixel": 1.2606136139658561,
+          "interloperVacuumAngstrom": 3537.8736609273565,
+          "relativeToOrderPeakResponse": 0.6220802566437761
+        },
+        {
+          "order": "-2",
+          "rankF606W": 144,
+          "peakElectron": 923.1817765235901,
+          "xyDirect": [
+            351.0,
+            69.0
+          ],
+          "distancePixel": 1.9900252903541198,
+          "interloperVacuumAngstrom": 2226.118157029135,
+          "relativeToOrderPeakResponse": 0.6505541581675685
+        }
+      ]
+    }
+  },
+  "zerothOrderModelled": false,
+  "outsideDirectSubarrayModelled": false,
+  "contaminationFluxMeasured": false,
+  "spectrumQualified": false
+}

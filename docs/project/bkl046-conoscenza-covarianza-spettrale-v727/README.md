@@ -1,0 +1,9 @@
+# BKL-046 · Originali su riferimenti e covarianza spettrale v727
+
+Il lotto ripristina dieci rapporti della conoscenza storica v1.146. Otto contengono protocolli, ricevute o audit del progetto con riferimenti al solo archivio storico. Due documentano la covarianza dei coefficienti di una sorgente Gaia DR3 e un controllo della normalizzazione in un ramo GaiaXPy fissato. Le impronte sono verificate contro la copia della capsula custodita su H: e contro l'inventario v590. [Impronte](impronte.json)
+
+La catena dei rapporti collega la covarianza normalizzata al rapporto numerico precedente, la sua impronta alla ricevuta di acquisizione e la ricevuta al protocollo pubblico Gaia. Ho riletto le due risposte ZIP conservate e verificato SHA-256, dimensioni e CRC. I due rapporti usano quindi i prodotti ESA XP_SAMPLED e XP_CONTINUOUS della sorgente 4458990005388621952. Le matrici sono risultati numerici del progetto. Restano aperte la propagazione a bande fisiche, l'incertezza marginale completa e la verifica su una popolazione indipendente. [Provenienza XP](provenienza-xp.json)
+
+Credito per i dati alla missione Gaia dell'ESA e al Gaia Data Processing and Analysis Consortium. Per missione e rilascio, Gaia Collaboration et al. (2016), The Gaia mission, e Gaia Collaboration et al. (2023), Gaia DR3, Summary of the contents and survey properties. [Istruzioni ESA e riferimenti](https://gea.esac.esa.int/archive/documentation/GDR3//Miscellaneous/sec_credit_and_citation_instructions/)
+
+Per riprodurre le copie eseguire estrai.py con la capsula, l'inventario v590 e una directory vuota. Nessuna prova nativa nuova, nessuna attivazione e nessuna chiusura scientifica. [Lotto v726](../bkl046-conoscenza-spcc-banda-stretta-v726/README.md)

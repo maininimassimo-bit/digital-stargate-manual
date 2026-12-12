@@ -1,0 +1,281 @@
+{
+  "date": "2026-10-13",
+  "status": "SCIENTIFIC_TRANSFER_BLOCKED_BY_GLOBAL_OUTPUT_RESCALING",
+  "verification": {
+    "file": "Verifica-CFA-drizzle-native-bridge-v1.json",
+    "sha256": "c0799d5176d691204ca607048374493ba76c3c1347800e83b4bb0e5d2c5aef1c"
+  },
+  "design": {
+    "status": "NATIVE_ADAPTER_DEVELOPMENT_BRIDGE_NOT_HELDOUT_REFERENCE_REUSE",
+    "regimes": [
+      {
+        "id": "low_count",
+        "baseElectrons": [
+          1,
+          2,
+          3
+        ],
+        "readNoise": 0.2
+      },
+      {
+        "id": "read_mixed",
+        "baseElectrons": [
+          20,
+          25,
+          30
+        ],
+        "readNoise": 5
+      },
+      {
+        "id": "shot_mixed",
+        "baseElectrons": [
+          80,
+          100,
+          120
+        ],
+        "readNoise": 3
+      }
+    ],
+    "seeds": {
+      "low_count": 869768572434767558,
+      "read_mixed": 11129616244334337082,
+      "shot_mixed": 6561820398823593194
+    },
+    "numpyVersion": "2.3.5",
+    "datasetsPerRegime": 128,
+    "framesPerDataset": 16,
+    "newSensorFields": 6144,
+    "normalization": 1000,
+    "profile": "Same prespecified curved expectation family as reference verification, but new DEV pixel-level draws and native adapter checks.",
+    "referenceProtocolSha256": "651573f6d6c917e1d814f4a048dad003f12272c9e794f78ffc222f2a41546f37",
+    "generatorSha256": "0d19717b913da56782e62628bf40090d879094c3e4ad2cd51f90a206fab65682"
+  },
+  "findings": [
+    "Three native cases and six RGB image/weight products complete and reopen, but6 of75 checks fail: all low-count and read-mixed channel intensity oracles.",
+    "Native logs explicitly rescale output from ranges[-0.000380261365,0.00885780621] and[-0.000494827284,0.0578855239] to[0,1]. inputHints no-normalize does not disable this process output rescaling.",
+    "Global affine slopes inferred from logged extrema agree with observed output fits: about108.24775 and17.12905. This is large unit/offset change, not Float32 rounding.",
+    "Shot-mixed case has no negative input samples and agrees with the curved linear oracle within3.06e-5 electrons.",
+    "Global data-dependent extrema couple the packed tiles in rescaled cases; native sample means/variances are descriptive and cannot be treated as128 independent fixed-linear output trials.",
+    "Prior aggregate CAL/VERIFY remains valid for its stated linear reference distribution but is not transferable to these native out-of-range outputs. No retroactive threshold change or post-hoc correction applied."
+  ],
+  "metrics": [
+    {
+      "id": "low_count_s2_d1",
+      "channel": "R",
+      "inputNegativeSamples": 61939,
+      "outputChannelRange": [
+        0.0,
+        0.4941016137599945
+      ],
+      "nativeOracleErrorElectrons": 489.917331019839,
+      "diagnosticAffineSlope": 108.2477512878365,
+      "diagnosticAffineOffsetElectrons": 41.16243569103285,
+      "diagnosticAffineResidualElectrons": 5.064217361905321e-05,
+      "analyticMean": 72.04421355986385,
+      "analyticVariance": 17.663508581584505,
+      "nativeMean": 10428.90649954461,
+      "oracleSampleMean": 72.00621280891552,
+      "nativeVariance": 205727.539194728,
+      "oracleSampleVariance": 17.557176103752308,
+      "scope": "Post-hoc affine fit is diagnostic only; not an approved correction. Negative input count covers all colors in the regime."
+    },
+    {
+      "id": "low_count_s2_d1",
+      "channel": "G",
+      "inputNegativeSamples": 61939,
+      "outputChannelRange": [
+        0.0033727651461958885,
+        0.639154851436615
+      ],
+      "nativeOracleErrorElectrons": 633.6305568115381,
+      "diagnosticAffineSlope": 108.24775043353891,
+      "diagnosticAffineOffsetElectrons": 41.16243700866964,
+      "diagnosticAffineResidualElectrons": 7.937696454973775e-05,
+      "analyticMean": 144.0884271197277,
+      "analyticVariance": 17.3631960815845,
+      "nativeMean": 18194.226570689352,
+      "oracleSampleMean": 143.7427617647146,
+      "nativeVariance": 173319.0105057896,
+      "oracleSampleVariance": 14.791371671741107,
+      "scope": "Post-hoc affine fit is diagnostic only; not an approved correction. Negative input count covers all colors in the regime."
+    },
+    {
+      "id": "low_count_s2_d1",
+      "channel": "B",
+      "inputNegativeSamples": 61939,
+      "outputChannelRange": [
+        0.0173016507178545,
+        1.0
+      ],
+      "nativeOracleErrorElectrons": 991.1421945414653,
+      "diagnosticAffineSlope": 108.2477523518879,
+      "diagnosticAffineOffsetElectrons": 41.162433366832175,
+      "diagnosticAffineResidualElectrons": 0.0001210480060080954,
+      "analyticMean": 216.13264067959153,
+      "analyticVariance": 51.78927574475351,
+      "nativeMean": 26066.85246725101,
+      "oracleSampleMean": 216.47060768153727,
+      "nativeVariance": 529777.1765497437,
+      "oracleSampleVariance": 45.21218153322124,
+      "scope": "Post-hoc affine fit is diagnostic only; not an approved correction. Negative input count covers all colors in the regime."
+    },
+    {
+      "id": "read_mixed_s2_d1",
+      "channel": "R",
+      "inputNegativeSamples": 2090,
+      "outputChannelRange": [
+        0.0,
+        0.7474408149719238
+      ],
+      "nativeOracleErrorElectrons": 704.2997853558705,
+      "diagnosticAffineSlope": 17.12905091129759,
+      "diagnosticAffineOffsetElectrons": 8.47592600927671,
+      "diagnosticAffineResidualElectrons": 0.00010629599466938089,
+      "analyticMean": 1440.884271197277,
+      "analyticVariance": 716.6482966316901,
+      "nativeMean": 25285.74083442072,
+      "oracleSampleMean": 1444.5214564402654,
+      "nativeVariance": 191185.31803024057,
+      "oracleSampleVariance": 651.6102250779857,
+      "scope": "Post-hoc affine fit is diagnostic only; not an approved correction. Negative input count covers all colors in the regime."
+    },
+    {
+      "id": "read_mixed_s2_d1",
+      "channel": "G",
+      "inputNegativeSamples": 2090,
+      "outputChannelRange": [
+        0.008475922048091888,
+        0.8280346393585205
+      ],
+      "nativeOracleErrorElectrons": 780.1885127401175,
+      "diagnosticAffineSlope": 17.12905202446491,
+      "diagnosticAffineOffsetElectrons": 8.475898609007166,
+      "diagnosticAffineResidualElectrons": 0.0001162755339692012,
+      "analyticMean": 1801.1053389965964,
+      "analyticVariance": 400.98135726980627,
+      "nativeMean": 31462.311556126224,
+      "oracleSampleMean": 1805.1118065954752,
+      "nativeVariance": 112790.22017480806,
+      "oracleSampleVariance": 384.4189497194161,
+      "scope": "Post-hoc affine fit is diagnostic only; not an approved correction. Negative input count covers all colors in the regime."
+    },
+    {
+      "id": "read_mixed_s2_d1",
+      "channel": "B",
+      "inputNegativeSamples": 2090,
+      "outputChannelRange": [
+        0.05419963225722313,
+        1.0
+      ],
+      "nativeOracleErrorElectrons": 942.1144782922938,
+      "diagnosticAffineSlope": 17.12905171315659,
+      "diagnosticAffineOffsetElectrons": 8.475908567956726,
+      "diagnosticAffineResidualElectrons": 0.00011251556531988172,
+      "analyticMean": 2161.3264067959153,
+      "analyticVariance": 887.2771324475351,
+      "nativeMean": 37502.87190283416,
+      "oracleSampleMean": 2157.7618173746414,
+      "nativeVariance": 210113.55535979333,
+      "oracleSampleVariance": 716.1227335082043,
+      "scope": "Post-hoc affine fit is diagnostic only; not an approved correction. Negative input count covers all colors in the regime."
+    },
+    {
+      "id": "shot_mixed_s2_d1",
+      "channel": "R",
+      "inputNegativeSamples": 0,
+      "outputChannelRange": [
+        0.0,
+        0.1371740847826004
+      ],
+      "nativeOracleErrorElectrons": 2.4773629149876797e-05,
+      "diagnosticAffineSlope": 0.9999999967516717,
+      "diagnosticAffineOffsetElectrons": 3.85906046354076e-06,
+      "diagnosticAffineResidualElectrons": 2.1328082993932185e-05,
+      "analyticMean": 5763.537084789108,
+      "analyticVariance": 1500.1713115267603,
+      "nativeMean": 5762.014711799566,
+      "oracleSampleMean": 5762.014483536607,
+      "nativeVariance": 1592.026610657366,
+      "oracleSampleVariance": 1592.0265851680756,
+      "scope": "Post-hoc affine fit is diagnostic only; not an approved correction. Negative input count covers all colors in the regime."
+    },
+    {
+      "id": "shot_mixed_s2_d1",
+      "channel": "G",
+      "inputNegativeSamples": 0,
+      "outputChannelRange": [
+        0.0,
+        0.1626695692539215
+      ],
+      "nativeOracleErrorElectrons": 3.05294698250691e-05,
+      "diagnosticAffineSlope": 1.0000000735826151,
+      "diagnosticAffineOffsetElectrons": -2.7910017197876335e-06,
+      "diagnosticAffineResidualElectrons": 2.2580097379432118e-05,
+      "analyticMean": 7204.421355986386,
+      "analyticVariance": 920.7144915792251,
+      "nativeMean": 7204.9044774103095,
+      "oracleSampleMean": 7204.9041258787565,
+      "nativeVariance": 1025.5999131858732,
+      "oracleSampleVariance": 1025.6000406528217,
+      "scope": "Post-hoc affine fit is diagnostic only; not an approved correction. Negative input count covers all colors in the regime."
+    },
+    {
+      "id": "shot_mixed_s2_d1",
+      "channel": "B",
+      "inputNegativeSamples": 0,
+      "outputChannelRange": [
+        0.05377839505672455,
+        0.20310428738594055
+      ],
+      "nativeOracleErrorElectrons": 2.800027266403049e-05,
+      "diagnosticAffineSlope": 1.0000000782324916,
+      "diagnosticAffineOffsetElectrons": -3.4811431598332348e-06,
+      "diagnosticAffineResidualElectrons": 2.1997594132017184e-05,
+      "analyticMean": 8645.305627183661,
+      "analyticVariance": 2182.6866547901404,
+      "nativeMean": 8644.649202455184,
+      "oracleSampleMean": 8644.64874895594,
+      "nativeVariance": 2425.051337435988,
+      "oracleSampleVariance": 2425.0514914381997,
+      "scope": "Post-hoc affine fit is diagnostic only; not an approved correction. Negative input count covers all colors in the regime."
+    }
+  ],
+  "nativeRescaling": [
+    {
+      "regime": "low_count",
+      "printedNativeRawRange": [
+        -0.000380261365,
+        0.00885780621
+      ],
+      "predictedGlobalSlope": 108.24774682382642,
+      "predictedOffsetElectrons": 41.16243596540265,
+      "scope": "Native log range has limited printed precision; diagnostic fit is not a correction applied to outputs."
+    },
+    {
+      "regime": "read_mixed",
+      "printedNativeRawRange": [
+        -0.000494827284,
+        0.0578855239
+      ],
+      "predictedGlobalSlope": 17.129050780257465,
+      "predictedOffsetElectrons": 8.475921675092884,
+      "scope": "Native log range has limited printed precision; diagnostic fit is not a correction applied to outputs."
+    }
+  ],
+  "drawAccounting": {
+    "priorDevelopmentSensorFields": 31232,
+    "newDevelopmentSensorFields": 6144,
+    "totalDevelopmentSensorFields": 37376,
+    "newIndependentInputDatasets": 384,
+    "referenceCalibrationTrialsUnchanged": 296073,
+    "referenceVerificationTrialsUnchanged": 296073
+  },
+  "limitations": [
+    "One installed backend, RGGB and three curved expectation noise regimes; global-rescale handling or alternative adapter must be validated before uncertainty transfer.",
+    "Clipping negative samples would change their distribution and is not assumed to be an acceptable fix.",
+    "No scientific admission or uncertainty estimator for real masters established."
+  ],
+  "archive": "Prove-CFA-drizzle-native-bridge-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

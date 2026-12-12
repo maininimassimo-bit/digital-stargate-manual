@@ -1,0 +1,113 @@
+{
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V275",
+  "predecessor": {
+    "commit": "5351c7f328d1e8eee4d8378713916abe0629873e",
+    "path": "docs/project/bkl046-residual-evidence-v274/conoscenza-v274.json",
+    "sha256": "fba574822801cbcc50aabc0964c28ff92ed5b339dd286e591b64cc4890113f35"
+  },
+  "stream34": {
+    "reportSha256": "a034194f3dc7486f72e6ffc822579e2acce656858c3fa4772ff6393f7acce117",
+    "evidenceArchiveSha256": "8f354975a10755896c8738b6aa0712cd53ecfd4e9c750aee5aaf6d7ad52830fb",
+    "technicalLifecycleVerified": true,
+    "results": {
+      "reservation": "3a4525c1-52cd-4cc3-8f94-f3c771bdf81f",
+      "operation": "BKL046_NATIVE_STREAM_HASH_WITNESS_DSG_SHARED_004",
+      "nativePid": 11980,
+      "build": 1719,
+      "hashes": 8,
+      "totalBytes": 139469422,
+      "ramGiB": 10.086,
+      "commitGiB": 14.311,
+      "memorySamples": 52,
+      "nativeExit": 0,
+      "parentExit": 0,
+      "releaseUtc": "2026-12-01T19:58:24.155678+01:00",
+      "archiveSha256": "996e1dd1d034ffe2b9d0993031084646168000ed4c526696083b7711b3e463d2",
+      "archiveMembers": 246,
+      "scientificClosures": 0,
+      "completeStudy": false
+    }
+  },
+  "decam": {
+    "axes": [
+      "PSF_PIXEL/3",
+      "DIFFUSE_BACKGROUND/3"
+    ],
+    "sampleSha256": "7a109ae47efc37b6c0668582e3937e863b4b008b5e0b74538f642a859b60cdfd",
+    "bitExactReplica": true,
+    "results": {
+      "acquisitionSha256": "f9ee894ac95056b56e7c0aff87eef6af0eb04d4d194e4c0365c5b7704af30e0f",
+      "fields": [
+        {
+          "complete": true,
+          "detectors": [
+            "N27",
+            "N18",
+            "N31"
+          ],
+          "edgePixels": 120,
+          "field": "NGC1291",
+          "finiteAndUnmaskedAllThree": 904,
+          "gridPoints": 3721,
+          "insideAllThree": 906,
+          "visits": [
+            "c4d_160205_020003",
+            "c4d_171212_053832",
+            "c4d_181106_080357"
+          ]
+        },
+        {
+          "complete": true,
+          "detectors": [
+            "N15",
+            "N25",
+            "N25"
+          ],
+          "edgePixels": 120,
+          "field": "NGC253",
+          "finiteAndUnmaskedAllThree": 539,
+          "gridPoints": 3721,
+          "insideAllThree": 540,
+          "visits": [
+            "c4d_141213_012820",
+            "c4d_160903_080748",
+            "c4d_181129_022345"
+          ]
+        }
+      ],
+      "method": "61 x 61 fixed grid in first visit, full FITS WCS, nearest pixel, finite SCI and DQ=0 in all three visits",
+      "photometryEvaluated": false,
+      "schema": "BKL046_DECAM_PROSPECTIVE_90S_PIXEL_SUPPORT_V1",
+      "scientificClosures": 0
+    },
+    "chromaticOrPhotometricValidation": false
+  },
+  "mars": {
+    "package": "MARS-DR2-1.0.3-s08.xmars",
+    "bytes": 1759519553,
+    "sha256": "ac1e1ef999c63e82aa8c2b1630f229e61deb3d704fcd48cff06ad3f828620f19",
+    "qualifiedConsoleResults": 0,
+    "protectedConsoleTrustAnchorPresent": false,
+    "gaiaLauncherProductionTrustEnrolled": false,
+    "slot221Qualified": false,
+    "nativeAdmissionRequested": false,
+    "qualificationRuntime": {
+      "plannedPythonPresent": false,
+      "plannedNodePresent": false,
+      "plannedPythonSha256": "11d41654aaae8f8de156cd3a6b04326713d28419a267bb84581d8f7166e1b4c1",
+      "plannedNodeSha256": "66e43517e90be6151a17e2e739f001501a582214938477886281dd31113ffe54",
+      "activePythonSha256": "c42d93504af87179011bdf7cbd81a1fd1e834ce8df36e49e34f12148e32c368d",
+      "activeNodeSha256": "b29e0c4f4f9ebcd1aabc5824a0ac8993b407733c3531d6f486bcc0f39051c484",
+      "stagedQualificationSubjects": [
+        "d275ea9177289d7ad1a77d65bd687c1ca44f0188f9798a8d60686376f140ca35",
+        "818cd5cf0348575a440cdf7635790446981bf54fecd1116cad3dbc255f6e43d2"
+      ],
+      "runtimeRebindingRequired": true
+    }
+  },
+  "openScientificAxes": 25,
+  "openFamilies": 7,
+  "openOwnerCriteria": 19,
+  "newScientificClosures": 0,
+  "completeStudy": false
+}

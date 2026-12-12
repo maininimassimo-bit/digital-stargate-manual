@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_DECAM_S12_RAW_TO_MASTER_GEOMETRY_V1",
+  "masterSubsetSha256": "7fa3ecccd390acd04dc5dc65fa5c12e468d4927fdb38c993ae75fbdbe3e6d4c3",
+  "inputs": "Two raw 2014-07-15 r-band dome flats selected from the frozen NOIRLab query response, earliest and latest among the four returned raw candidates. S12 extraction only. Use reported DATASEC to identify the native active rectangle. Require identical DETSEC and physical detector ID across the two raw frames and the master.",
+  "search": "All integer placements nested inside the native active rectangle, with optional x/y reversals. Score the average within each of two disjoint detector y bands on four fixed 128x128 regions per band. High-pass with a four-neighbour Laplacian. Winsorize each local vector to 1st/99th percentiles and use Pearson correlation.",
+  "criterion": "Both raw inputs and both detector bands must independently give the same unique highest-scoring placement, with correlation at least 0.15 and lead over next placement at least 0.04. A pass supports central master-to-native geometry only.",
+  "limits": "Raw exposures may have contributed to master construction. They provide distinct readouts and raw geometry rather than an independent photometric calibration. The test does not provide validity beyond the footprint or qualify applying a flat again to InstCal."
+}

@@ -1,0 +1,9 @@
+# BKL-046 — Sensibilità al campionamento delle basi Gaia XP
+
+GaiaXPy 2.2.0 ricalcola gli stessi nove spettri della coorte v660. La prova verifica i 169 file del pacchetto contro la wheel fissata e usa gli stessi coefficienti DR3. Confronta la griglia standard di 343 punti con la valutazione personalizzata agli stessi nodi, poi con le griglie da 0,2 e 0,1 nm nel tratto 490–682 nm. La rivalutazione usa le basi inverse, la dispersione, la risposta tabulata e i pesi di fusione della configurazione locale. [Calibrazione esterna Gaia BP/RP](https://doi.org/10.1051/0004-6361/202243880) · [GaiaXPy 2.2.0](https://pypi.org/project/GaiaXPy/2.2.0/)
+
+Sulla stessa griglia, il massimo scarto relativo L2 è 3,06 × 10⁻⁶ fra i due percorsi. Passando da 0,2 a 0,1 nm, la variazione relativa massima degli integrali di finestra è 3,08 × 10⁻⁵. Rispetto alla griglia standard, la variazione massima dei quattro rapporti è 0,52%. Per il rapporto 500,7/656,3 nm a 3 nm, il massimo nella coorte passa dal 43,47% al 43,48%. Il campionamento più denso lascia quindi sostanzialmente invariato lo scarto più grande.
+
+Il ramo DataFrame emette una segnalazione pandas durante la normalizzazione. I nove flussi sulla griglia standard coincidono con quelli letti singolarmente dai CSV entro la tolleranza relativa verificata di 2 × 10⁻¹³. Due esecuzioni hanno prodotto lo stesso JSON.
+
+La versione installata espone la ricostruzione e la fotometria sintetica. Per la simulazione diretta da STIS occorrono il kernel LSF, la dispersione e la risposta usati dal modello diretto. La prova usa la ricostruzione inversa del pacchetto. Il reticolo denso conserva la risoluzione informativa di Gaia XP e lascia aperta la validazione della risposta effettiva. [API GaiaXPy](https://gaia-dpci.github.io/GaiaXPy-website/) · [Modello spettrofotometrico ESA](https://gea.esac.esa.int/archive/documentation/GEDR3/Data_processing/chap_cu5pho/cu5pho_sec_specProcessing/cu5pho_ssec_specExtCalib.html)

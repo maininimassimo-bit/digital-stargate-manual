@@ -1,0 +1,22 @@
+{
+  "schema": "BKL046_API_PROBE_R4_NODE_WINDOWS_REPLICA_V1",
+  "cases": [
+    {
+      "name": "success",
+      "sameNodeChild": true,
+      "sameWindowsFiletime": true,
+      "realReplicaRelease": true
+    },
+    {
+      "name": "wrongStamp",
+      "alteredWindowsFiletimeRejected": true,
+      "reservationRetained": true
+    }
+  ],
+  "seedSha256": "bd0715ce2bcef834b5e8dcdde8beafe2078c3c77e69f9fffad9d0b8d4bb5764b",
+  "parentCompletionRepresentedByFixture": true,
+  "historicalClientBinding": "BKL-051",
+  "canonicalAdmission": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

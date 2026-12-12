@@ -1,0 +1,112 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_RGB_ALPHA_ORDER_AND_RATIO_CONTRACT",
+  "verification": {
+    "file": "Verifica-Histogram-rgba-v1.json",
+    "sha256": "d474a27bfa37b9915e635fbbb3c053b7e4966bc96471802b467c1c4c22820adc"
+  },
+  "findings": [
+    "Five native Float64 RGB plus one alpha cases:combined only,red only,red+combined,alpha only,all+alpha.15 execution/raw-pixel/independent composition checks pass.",
+    "Individual RGB channel transformations precede combinedRGB/K. Independent model error<=4.45e-16; reverse order differs up to0.349525 in discriminating red+combined cases.",
+    "CombinedRGB/K leaves alpha unchanged. Alpha-only parameters leave RGB unchanged; alpha follows row4 independently in tested single-alpha image.",
+    "For proportional inputR:G:B=1:0.7:0.4, common MTF0.25 changesG/R up to0.875 andB/R up to0.666667. Applying identical nonlinear curves does not preserve channel ratios.",
+    "Where red clipping produces zero, ratio ranges are left unevaluated rather than divided by zero or replaced with finite values."
+  ],
+  "metrics": [
+    {
+      "case": "combined",
+      "maxAbsOracleError": 0.0,
+      "maxAbsReverseOrderError": 0.0,
+      "alphaUnchanged": true,
+      "perChannelMaxChange": [
+        0.26794919133844824,
+        0.26794919034555825,
+        0.2679491920537518,
+        0.0
+      ],
+      "GoverRRangeOnPositiveInputR": [
+        0.7001025290498973,
+        0.8749999999999999
+      ],
+      "BoverRRangeOnPositiveInputR": [
+        0.40011719322232536,
+        0.6666666666666667
+      ],
+      "ratioUndefinedReason": null
+    },
+    {
+      "case": "red",
+      "maxAbsOracleError": 2.220446049250313e-16,
+      "maxAbsReverseOrderError": 2.220446049250313e-16,
+      "alphaUnchanged": true,
+      "perChannelMaxChange": [
+        0.20060983868323312,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "GoverRRangeOnPositiveInputR": null,
+      "BoverRRangeOnPositiveInputR": null,
+      "ratioUndefinedReason": "Not evaluated if any selected output R is zero."
+    },
+    {
+      "case": "red_combined",
+      "maxAbsOracleError": 4.440892098500626e-16,
+      "maxAbsReverseOrderError": 0.34952490837518674,
+      "alphaUnchanged": true,
+      "perChannelMaxChange": [
+        0.4111893368160778,
+        0.26794919034555825,
+        0.2679491920537518,
+        0.0
+      ],
+      "GoverRRangeOnPositiveInputR": null,
+      "BoverRRangeOnPositiveInputR": null,
+      "ratioUndefinedReason": "Not evaluated if any selected output R is zero."
+    },
+    {
+      "case": "alpha",
+      "maxAbsOracleError": 0.0,
+      "maxAbsReverseOrderError": 0.0,
+      "alphaUnchanged": false,
+      "perChannelMaxChange": [
+        0.0,
+        0.0,
+        0.0,
+        0.20060984676770766
+      ],
+      "GoverRRangeOnPositiveInputR": [
+        0.6999999999999998,
+        0.7000000000000001
+      ],
+      "BoverRRangeOnPositiveInputR": [
+        0.39999999999999997,
+        0.4000000000000001
+      ],
+      "ratioUndefinedReason": null
+    },
+    {
+      "case": "all_alpha",
+      "maxAbsOracleError": 4.440892098500626e-16,
+      "maxAbsReverseOrderError": 0.34952490837518674,
+      "alphaUnchanged": false,
+      "perChannelMaxChange": [
+        0.4111893368160778,
+        0.17157287479298833,
+        0.06666666666666671,
+        0.20060984676770766
+      ],
+      "GoverRRangeOnPositiveInputR": null,
+      "BoverRRangeOnPositiveInputR": null,
+      "ratioUndefinedReason": "Not evaluated if any selected output R is zero."
+    }
+  ],
+  "limitations": [
+    "One proportional RGB ramp and one alpha; not perceptual color fidelity, physical photometry or visual acceptance.",
+    "Other working spaces, multiple/active alpha selection, integer formats, masks and nonlinear input histories untested.",
+    "All parameters nondegenerate. Extreme clipping/midtones and signed/upper-range inputs remain open."
+  ],
+  "archive": "Prove-Histogram-rgba-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

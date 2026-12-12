@@ -1,0 +1,202 @@
+{
+  "cameraAcquired": false,
+  "clockAndGapNeedPhysicalVerification": true,
+  "examplesAreOperational": false,
+  "frameBudget": {
+    "current": 240,
+    "fourPairsPerSession": 288,
+    "sixPairsPerSession": 336
+  },
+  "nativeAdmissionRequested": false,
+  "negativeControls": [
+    "F06_RECONNECT_RANK",
+    "F06_RECONNECT_RANK",
+    "F06_RECONNECT_RANK",
+    "F06_RECONNECT_RANK",
+    "F06_RECONNECT_RANK",
+    "F06_RECONNECT_RANK"
+  ],
+  "pairedResults": [
+    {
+      "fourPairExample": {
+        "linearPlusQuadraticUnadjusted": [
+          1.65,
+          -0.5000000000000001
+        ],
+        "linearRecovered": [
+          1.7999999999999998,
+          -0.6499999999999999
+        ],
+        "plan": [
+          [
+            "D1",
+            1
+          ],
+          [
+            "D1",
+            -1
+          ],
+          [
+            "D2",
+            -1
+          ],
+          [
+            "D2",
+            1
+          ]
+        ]
+      },
+      "frozen": {
+        "contrastsWithSlope": [
+          0.30000000000000004,
+          -2.15
+        ],
+        "estimableEffects": [
+          false,
+          false
+        ],
+        "rank": 2,
+        "slope": 1.5
+      },
+      "session": 1,
+      "sixPairExample": {
+        "columnNormalizedCondition": 3.9228551977552,
+        "maximumAbsoluteFitError": 3.552713678800501e-15,
+        "plan": [
+          [
+            "D2",
+            1
+          ],
+          [
+            "D1",
+            1
+          ],
+          [
+            "D1",
+            -1
+          ],
+          [
+            "D1",
+            -1
+          ],
+          [
+            "D2",
+            -1
+          ],
+          [
+            "D2",
+            1
+          ]
+        ],
+        "rank": 5,
+        "residualDegreesOfFreedom": 1,
+        "syntheticGapDifferencesMs": [
+          22,
+          -11,
+          6,
+          21,
+          -24,
+          8
+        ]
+      },
+      "truth": [
+        1.8,
+        -0.65
+      ]
+    },
+    {
+      "fourPairExample": {
+        "linearPlusQuadraticUnadjusted": [
+          2.71,
+          -1.5599999999999998
+        ],
+        "linearRecovered": [
+          2.8,
+          -1.65
+        ],
+        "plan": [
+          [
+            "D1",
+            -1
+          ],
+          [
+            "D1",
+            1
+          ],
+          [
+            "D2",
+            1
+          ],
+          [
+            "D2",
+            -1
+          ]
+        ]
+      },
+      "frozen": {
+        "contrastsWithSlope": [
+          2.55,
+          -1.9
+        ],
+        "estimableEffects": [
+          false,
+          false
+        ],
+        "rank": 2,
+        "slope": -0.25
+      },
+      "session": 2,
+      "sixPairExample": {
+        "columnNormalizedCondition": 3.9681502159979773,
+        "maximumAbsoluteFitError": 3.2751579226442118e-15,
+        "plan": [
+          [
+            "D2",
+            -1
+          ],
+          [
+            "D2",
+            1
+          ],
+          [
+            "D2",
+            1
+          ],
+          [
+            "D1",
+            1
+          ],
+          [
+            "D1",
+            1
+          ],
+          [
+            "D1",
+            -1
+          ]
+        ],
+        "rank": 5,
+        "residualDegreesOfFreedom": 1,
+        "syntheticGapDifferencesMs": [
+          10,
+          -23,
+          18,
+          3,
+          -16,
+          11
+        ]
+      },
+      "truth": [
+        2.8,
+        -1.65
+      ]
+    }
+  ],
+  "pins": {
+    "analysis": "8392a1764ee4e43f231872a40c61b3ec96110b78eb6dab5be5a8819dad7674e5",
+    "roster": "2aef6057de3920919efb55b785129359dfd6518a5b7473417cb9f76959cfa877"
+  },
+  "pixInsightStarted": false,
+  "schema": "BKL051_F06_RECONNECT_DRIFT_IDENTIFIABILITY_V1",
+  "scientificClosures": 0
+}

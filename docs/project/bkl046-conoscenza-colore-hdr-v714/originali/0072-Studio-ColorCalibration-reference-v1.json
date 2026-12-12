@@ -1,0 +1,180 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_REFERENCE_SENSITIVITY_AND_ROI_CONTROL_NOT_SKY_RECOGNITION",
+  "verification": {
+    "file": "Verifica-ColorCalibration-reference-v1.json",
+    "sha256": "de10020bcfb33143c48a9056220793124b550e40d9709d1c4dd69330d0cf8ee9"
+  },
+  "findings": [
+    "Five RGB Float64 cases use identical target pixels: clean control, reference-white red excess0.1 on upper half, clean lower-half white ROI, background-reference red excess0.02 on upper half, clean lower-half background ROI. All execute; references unchanged, outputs finite/unclipped and reopen exactly.",
+    "White contamination changes red factor from2 to1.6; target red change reaches0.12 with mean-0.08 in normalized units. Green and blue outputs are unchanged.",
+    "Background contamination changes estimated red background from0.02 to0.03 and red factor from2 to2.105263; maximum target red change0.0205263 with mean0.01. Green and blue outputs unchanged.",
+    "Both clean ROI outputs are bitwise identical to control. Mean-based independent reference predictions match all outputs within1.91e-8.",
+    "This isolates reference selection sensitivity, not an automatic algorithm for recognizing sky or representative white objects. No stochastic fields added."
+  ],
+  "metrics": [
+    {
+      "id": "control",
+      "backgroundEstimate": [
+        0.02,
+        0.04,
+        0.060000000000000026
+      ],
+      "whiteSignalEstimate": [
+        0.2000000000000001,
+        0.29999999999999993,
+        0.4
+      ],
+      "predictedFactors": [
+        1.9999999999999991,
+        1.3333333333333337,
+        1.0
+      ],
+      "maxOracleError": 1.7210841418702216e-08,
+      "maxAbsoluteChangeFromControlPerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "meanChangeFromControlPerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outputMin": 0.16,
+      "outputMax": 0.6200000172108412
+    },
+    {
+      "id": "white_contaminated",
+      "backgroundEstimate": [
+        0.02,
+        0.04,
+        0.060000000000000026
+      ],
+      "whiteSignalEstimate": [
+        0.25,
+        0.29999999999999993,
+        0.4
+      ],
+      "predictedFactors": [
+        1.6,
+        1.3333333333333337,
+        1.0
+      ],
+      "maxOracleError": 1.9043684296171648e-08,
+      "maxAbsoluteChangeFromControlPerChannel": [
+        0.1199999981671569,
+        0.0,
+        0.0
+      ],
+      "meanChangeFromControlPerChannel": [
+        -0.07999999883770922,
+        0.0,
+        0.0
+      ],
+      "outputMin": 0.16,
+      "outputMax": 0.5000000190436843
+    },
+    {
+      "id": "white_clean_roi",
+      "backgroundEstimate": [
+        0.02,
+        0.04,
+        0.060000000000000026
+      ],
+      "whiteSignalEstimate": [
+        0.2000000000000001,
+        0.29999999999999993,
+        0.4
+      ],
+      "predictedFactors": [
+        1.9999999999999991,
+        1.3333333333333337,
+        1.0
+      ],
+      "maxOracleError": 1.7210841418702216e-08,
+      "maxAbsoluteChangeFromControlPerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "meanChangeFromControlPerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outputMin": 0.16,
+      "outputMax": 0.6200000172108412
+    },
+    {
+      "id": "background_contaminated",
+      "backgroundEstimate": [
+        0.03,
+        0.04,
+        0.060000000000000026
+      ],
+      "whiteSignalEstimate": [
+        0.19000000000000009,
+        0.29999999999999993,
+        0.4
+      ],
+      "predictedFactors": [
+        2.105263157894736,
+        1.3333333333333337,
+        1.0
+      ],
+      "maxOracleError": 1.720052211773293e-08,
+      "maxAbsoluteChangeFromControlPerChannel": [
+        0.020526315779154425,
+        0.0,
+        0.0
+      ],
+      "meanChangeFromControlPerChannel": [
+        0.009999999901966119,
+        0.0,
+        0.0
+      ],
+      "outputMin": 0.16,
+      "outputMax": 0.6405263329899956
+    },
+    {
+      "id": "background_clean_roi",
+      "backgroundEstimate": [
+        0.02,
+        0.04,
+        0.060000000000000026
+      ],
+      "whiteSignalEstimate": [
+        0.2000000000000001,
+        0.29999999999999993,
+        0.4
+      ],
+      "predictedFactors": [
+        1.9999999999999991,
+        1.3333333333333337,
+        1.0
+      ],
+      "maxOracleError": 1.7210841418702216e-08,
+      "maxAbsoluteChangeFromControlPerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "meanChangeFromControlPerChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "outputMin": 0.16,
+      "outputMax": 0.6200000172108412
+    }
+  ],
+  "limitations": [
+    "Only two artificial contaminations, one rectangular ROI and range-selection mode. Correct ROI known by construction; real diffuse emission and representative stellar populations remain unvalidated.",
+    "Threshold endpoints, structure detection, masks/noise, range handling, integer formats and previews remain open.",
+    "A numerically correct calibration with a contaminated reference can be scientifically unsuitable. No absolute or spectral physical calibration established."
+  ],
+  "archive": "Prove-ColorCalibration-reference-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

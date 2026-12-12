@@ -1,0 +1,7 @@
+# BKL-046 — Provenienza dei master flat DECam r sul CCD S12
+
+Le sei pose puntano tramite FLATFIL a quattro master dome flat identificati anche nei metadati e negli header dell'archivio NOIRLab. Le tre pose di M83 condividono il master storico V3.1.1. Le tre pose NGC 1365 puntano ciascuna a un master V5.5 diverso. L'estrazione comprende l'HDU primario e S12, CCD numero 23.
+
+Negli estratti NGC 1365 sono validi CHECKSUM e DATASUM degli HDU memorizzati. Per M83 il DATASUM è valido in entrambi gli HDU, mentre i CHECKSUM risultano difformi. Una seconda acquisizione ha dato gli stessi byte. La discrepanza resta esplicita e limita la verifica di quel prodotto. Nei tre master NGC 1365, sui 7.571.520 pixel centrali comuni per coppia e dopo normalizzazione per mediana, le differenze assolute mediane sono circa 0,13%, con P99 circa 0,50–0,51%.
+
+I master costituiscono un riferimento strumentale distinto dalle scene scientifiche. Questi sono i prodotti già usati nella riduzione InstCal, perciò la loro dispersione non stima direttamente l'errore residuo sui pixel scientifici. Va qualificata la corrispondenza delle geometrie prima di usare i flat: gli estratti hanno 4088×2040 pixel e le pose scientifiche 4094×2046. Nessun flat è stato riapplicato. Replica del rapporto identica byte per byte. [Guida NOIRLab alla calibrazione DECam](https://www.ctio.noirlab.edu/noao/sites/default/files/DECam/DECamUG_v2.0.5-ARW.pdf#page=23)

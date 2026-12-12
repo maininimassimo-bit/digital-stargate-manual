@@ -1,0 +1,225 @@
+{
+  "calibrationDatasetTargets": {
+    "BIAS": 21,
+    "DARK": 147,
+    "EARTH-CALIB": 15,
+    "TUNGSTEN": 38
+  },
+  "chip": "UVIS2",
+  "gaiaCandidatesSharedWith30Dor": 0,
+  "gaiaEligible": 1646,
+  "gaiaSha256": "ed90c2956ab96f72d7e6ac29483f85beb4025c13c9f7ad0634e2c56aeece0ad8",
+  "gaiaSources": 3313,
+  "minimumSufficientPerGroup": 20,
+  "nativeExecutions": 0,
+  "pairs": [
+    {
+      "centreSeparationArcsec": 92.887,
+      "comparisons": [
+        {
+          "common": 11,
+          "counts": [
+            7,
+            1,
+            3
+          ],
+          "exposures": [
+            "icdh01stq",
+            "ifag01eyq"
+          ],
+          "forwardGrid": 377,
+          "minimum": 1,
+          "reverseGrid": 376
+        },
+        {
+          "common": 11,
+          "counts": [
+            7,
+            1,
+            3
+          ],
+          "exposures": [
+            "icdh01svq",
+            "ifag01eyq"
+          ],
+          "forwardGrid": 377,
+          "minimum": 1,
+          "reverseGrid": 375
+        }
+      ],
+      "datasets": [
+        "ICDH01030",
+        "IFAG01030"
+      ]
+    },
+    {
+      "centreSeparationArcsec": 196.666,
+      "comparisons": [
+        {
+          "common": 0,
+          "counts": [
+            0,
+            0,
+            0
+          ],
+          "exposures": [
+            "icdh01stq",
+            "ifag02j0q"
+          ],
+          "forwardGrid": 0,
+          "minimum": 0,
+          "reverseGrid": 0
+        },
+        {
+          "common": 0,
+          "counts": [
+            0,
+            0,
+            0
+          ],
+          "exposures": [
+            "icdh01stq",
+            "ifag02j3q"
+          ],
+          "forwardGrid": 0,
+          "minimum": 0,
+          "reverseGrid": 0
+        },
+        {
+          "common": 0,
+          "counts": [
+            0,
+            0,
+            0
+          ],
+          "exposures": [
+            "icdh01svq",
+            "ifag02j0q"
+          ],
+          "forwardGrid": 0,
+          "minimum": 0,
+          "reverseGrid": 0
+        },
+        {
+          "common": 0,
+          "counts": [
+            0,
+            0,
+            0
+          ],
+          "exposures": [
+            "icdh01svq",
+            "ifag02j3q"
+          ],
+          "forwardGrid": 0,
+          "minimum": 0,
+          "reverseGrid": 0
+        }
+      ],
+      "datasets": [
+        "ICDH01030",
+        "IFAG02030"
+      ]
+    }
+  ],
+  "pins": {
+    "calibrationGaia": "84ffb8a8f4b6ecc67a5c11d1408805eb71e2d5818d0f10f0bd434a4f822acb2d",
+    "catalogue": "f1052170fe1b68905dd13cb68b6270c1ab36672203784d5a4c492ef933bbc81a",
+    "geometry": "e71625077d68c11e5b01d69dbfa1ec88a83384da00a2352fa5358b9be80d5598",
+    "selector": "2af43348cecc078b1badbf2161b20a1f8826ae0a8699802b48672c22fd286206",
+    "split": "5add902b24675ee4077a90ba379e4436c70b2df4be1fc136f5f0a01f490e9659"
+  },
+  "productsSha256": "afe0ac3964b65e108f15f6132faf1bb145a8d5e6a28c7e6dc5a6461aedae8380",
+  "proprietaryFlcSkipped": {},
+  "schema": "BKL046_CARINA_F656N_TR14_PUBLIC_CROSS_PROGRAMMES_V1",
+  "scienceCandidatesConsidered": 12,
+  "scientificClosures": 0,
+  "scientificPixelsRead": false,
+  "screenRadiusArcsec": 240,
+  "verifiedExposures": {
+    "icdh01stq": {
+      "dataset": "ICDH01030",
+      "date": "2015-06-28",
+      "exptime": 520.0,
+      "mjd": 57201.58817358,
+      "program": 13390,
+      "sha256": "053d69d0a658f562f291ac3f49145a2e783a793a704e71324cc32b5e14be52f4",
+      "shape": [
+        4096,
+        2051
+      ],
+      "size": 169263360,
+      "url": "https://stpubdata.s3.amazonaws.com/hst/public/icdh/icdh01stq/icdh01stq_flc.fits"
+    },
+    "icdh01svq": {
+      "dataset": "ICDH01030",
+      "date": "2015-06-28",
+      "exptime": 520.0,
+      "mjd": 57201.59659951,
+      "program": 13390,
+      "sha256": "66fda1ef5e1b99c7bd98e3153014594002ec21f8190b927dbb9c2b2482ff4458",
+      "shape": [
+        4096,
+        2051
+      ],
+      "size": 169148160,
+      "url": "https://stpubdata.s3.amazonaws.com/hst/public/icdh/icdh01svq/icdh01svq_flc.fits"
+    },
+    "ifag01evq": {
+      "dataset": "IFAG01030",
+      "date": "2025-07-28",
+      "exptime": 101.582001,
+      "mjd": 60884.97991518,
+      "program": 17419,
+      "sha256": "46de9bb261850282e2b4ec1098628e99ba7e07556f4b29f322ba9124c3980f36",
+      "shape": [
+        4096,
+        2051
+      ],
+      "size": 168439680,
+      "url": "https://stpubdata.s3.amazonaws.com/hst/public/ifag/ifag01evq/ifag01evq_flc.fits"
+    },
+    "ifag01eyq": {
+      "dataset": "IFAG01030",
+      "date": "2025-07-28",
+      "exptime": 483.0,
+      "mjd": 60884.98709111,
+      "program": 17419,
+      "sha256": "b3861a56961bc1a59e9b79f9b338b7bf04ed33aa17366dc832f835671dfb4c65",
+      "shape": [
+        4096,
+        2051
+      ],
+      "size": 168439680,
+      "url": "https://stpubdata.s3.amazonaws.com/hst/public/ifag/ifag01eyq/ifag01eyq_flc.fits"
+    },
+    "ifag02j0q": {
+      "dataset": "IFAG02030",
+      "date": "2025-07-29",
+      "exptime": 483.0,
+      "mjd": 60885.69989222,
+      "program": 17419,
+      "sha256": "7ac41d69a9346625a0311bfa6cf7c6f2655f240612581e8ee35c0e6b55555159",
+      "shape": [
+        4096,
+        2051
+      ],
+      "size": 168675840,
+      "url": "https://stpubdata.s3.amazonaws.com/hst/public/ifag/ifag02j0q/ifag02j0q_flc.fits"
+    },
+    "ifag02j3q": {
+      "dataset": "IFAG02030",
+      "date": "2025-07-29",
+      "exptime": 483.0,
+      "mjd": 60885.70709111,
+      "program": 17419,
+      "sha256": "1d35444c6b2be2c2d016d0c887d6435f8fd0c0567da5e089036d32b25104c0e4",
+      "shape": [
+        4096,
+        2051
+      ],
+      "size": 168675840,
+      "url": "https://stpubdata.s3.amazonaws.com/hst/public/ifag/ifag02j3q/ifag02j3q_flc.fits"
+    }
+  }
+}

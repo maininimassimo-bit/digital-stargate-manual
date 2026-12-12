@@ -1,0 +1,29 @@
+{
+  "status": "CONDITIONAL_ADDITIVE_MULTIPLICATIVE_IDENTIFIABILITY_WITH_NATIVE_BRANCHES",
+  "exactRationalEqualityPixels": 4096,
+  "nativeInputRoundingMaximumDifference": 2.7755575615628914e-17,
+  "referenceBackgroundFraction": "829/6400",
+  "signalSeparationRMSE": 6.18336620582161e-05,
+  "twoWorldWorstRMSELowerBound": 3.091683102910805e-05,
+  "fluxTruthA": 2.56,
+  "fluxTruthM": 2.5603912581877744,
+  "nativeSubtractionRMSEAgainstA": 4.910083394161935e-17,
+  "nativeSubtractionRMSEAgainstM": 6.183366205821588e-05,
+  "nativeDivisionRMSEAgainstA": 6.183366205821621e-05,
+  "nativeDivisionRMSEAgainstM": 6.068191516974689e-17,
+  "parentReceiptSha256": "56b3aba9cb959d381a5f40be51aa9482103ff4de38c205aa5ae52766e607f445",
+  "parentInputSha256": "666816c57c60f4b84e1c968556e7d14cdea71ac4cf5cacd5fbee45fc110f1b17",
+  "physicalDefinitions": {
+    "A": "I=B+S; additive spatial sky, source S",
+    "M": "I=g*(B0+S/g); uniform pre-gain skyB0, gain g=B/B0, source S/g"
+  },
+  "workflowImplication": "Same ideal observed field and supplied background model can require different physical correction. Acquisition/flat/sky assumptions constrain the choice; knowledge and master metrics alone cannot identify the two worlds.",
+  "limits": [
+    "Conditional mathematical alternatives; not claims about real telescope or target",
+    "Common ideal field equality exact in rational arithmetic; native source rounding difference explicitly measured",
+    "Existing native outputs reused;zero new native executions or independent fields",
+    "No empirical prior, calibrated abstention policy or real master workflow admission"
+  ],
+  "completeStudy": false,
+  "newIndependentNoiseFields": 0
+}

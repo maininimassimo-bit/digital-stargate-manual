@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "status": "EVIDENCE_SUPPORTED_CANDIDATE_GATE_NOT_ACTIVATED",
+  "sourceReports": [
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Studio-SPCC-rumore-Gaussiano-v2.json",
+      "sha256": "2ce0799d38274aefd13ea27534e231dec07a92b3a8c3b4c59e2d0382ba9be770"
+    },
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Studio-SPCC-rumore-fallimenti-rollback-v1.json",
+      "sha256": "94ce95f6117da23a15877639c17616cf8d1276a6d7002e8db9ede0760f08957c"
+    }
+  ],
+  "rules": [
+    {
+      "id": "SPCC_FALSE_RETURN_ABSTAIN",
+      "trigger": "SPCC executeOn false, process exception, incomplete owned receipt or missing pixel/History verification",
+      "action": "Do not admit output as calibrated and do not continue workflow on success assumption; preserve input and evidence, report failure and require a separately validated alternative.",
+      "evidenceScope": "Eight false returns with insufficientsamples andexactoutputrollback oncurrent installedbuild.",
+      "activated": false
+    },
+    {
+      "id": "SPCC_SAMPLE_COUNT_NOT_FULL_ACCURACY",
+      "trigger": "SPCC native true with very few exported CSVrows",
+      "action": "Record exportedcounts, unknown finalrobustweights/membership, calibrationgain error evidence and applicable-domain uncertainty; native truealone doesnot authorize real-image workflow.",
+      "evidenceScope": "Eight low-noise true calls exporting5or6rows andknown-gainrelativeerrorsbelow.01 onone same-catalogsyntheticfield.",
+      "activated": false
+    }
+  ],
+  "forbiddenInferences": [
+    "Do not turn sigma .001 into real-master universalfailure threshold.",
+    "Do not assume >=5CSVrows sufficient, or CSVcount equals effective regressionmembership/weights.",
+    "Do not interpret unchangedfailed output or terminalexit0 as calibratedsuccess.",
+    "No inferred probabilities, modelweights orbestworkflow training from16same-sceneimages."
+  ],
+  "nativeAcceptanceTestPending": false,
+  "realMasterPolicyValidationPending": true,
+  "activatedInPortal": false,
+  "scientificAdmission": false,
+  "completeStudy": false
+}

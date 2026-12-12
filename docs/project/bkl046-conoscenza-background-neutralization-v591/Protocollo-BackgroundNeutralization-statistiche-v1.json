@@ -1,0 +1,45 @@
+{
+  "date": "2026-10-14",
+  "status": "FROZEN_POSTHOC_HYPOTHESIS_DISCRIMINATION_BEFORE_NATIVE_EXECUTION",
+  "parentReceiptSha256": "f592221d593102ac0bf1c5e16226362832aa96eaa5f6b99f414a4fb8072954dd",
+  "documentSha256": "796ea1ca37807a3f960c098019a0c8a28b28decbc523a5b3a5ea1d10f4b60005",
+  "nativeCases": 14,
+  "referenceGeometry": [
+    8,
+    8
+  ],
+  "targetGeometry": [
+    8,
+    8
+  ],
+  "channels": 3,
+  "bits": 64,
+  "targetBackground": 0.05,
+  "candidateModels": [
+    "Unweighted arithmeticmean ofdocumentedboundseligible referencepixels",
+    "Channel median ofdocumentedboundseligible referencepixels",
+    "ROI-coordinate dependence despiteuseROI=false",
+    "Zero-reference compatible fallback atempty bounds"
+  ],
+  "interventions": [
+    "High-value reference fraction straddleshalf",
+    "Samefraction reference withROIdisabled coordinates changed andenabled low/highROI controls",
+    "Exactbinary.25 sample equalslower/upper bound",
+    "Positive versusnegative residual forRescaleAsNeeded"
+  ],
+  "computationalTolerance": 1e-07,
+  "checks": [
+    "Capture all actualparameters,pixels,History andsaved/reopenedXISFproof.",
+    "Compare hypothesizedoffsets onlyforadditive no-clipping TargetBackground outputs;retain ambiguity.",
+    "No backendalgorithm universallyidentified byfinitefixtures."
+  ],
+  "limits": [
+    "Posthoc mechanism followup selectedfrominitialdevelopment anomaly;not independent scientificvalidation.",
+    "One deterministic two-levelRGBreference family,zero independentnoise fields.",
+    "Artificial independentreference/target brightness usedfornumeric contract isolation,not validreal-image colorcalibration.",
+    "Mode/threshold/reference API semantics only;no colorworkflowadmission."
+  ],
+  "newIndependentNoiseFields": 0,
+  "activatedInPortal": false,
+  "completeStudy": false
+}

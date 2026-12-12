@@ -1,0 +1,8 @@
+# BKL-046 · Aggiornamento del file di conoscenza Orion–M20
+
+Orion mostra anticorrelazione al centro e correlazione positiva in periferia anche su una seconda epoca SkyMapper comune da 100 s. Il risultato usa otto sottotessere, quattro esposizioni DECam, WCS e maschere verificate e il taglio Gaia. La sottrazione del piano testato fuori colonna rende positive entrambe le correlazioni. Il controllo da 5 s riproduce il cambio di segno centrale in tre zone. In M20 l'accordo periferico resta inferiore dopo il controllo del fondo lineare e cala anche la ripetibilità interna ai due strumenti. [Misure Orion](../orion-skymapper-epoche-comuni-mascherate-20261203/README.md) · [Misure M20](../decam-skymapper-gradienti-appaiati-20261203/README.md)
+
+La prova di sensibilità a 3,8″ conserva l'inversione grezza in Orion e il cambio di segno dopo il controllo del fondo. La rimisura su stelle escluse dalla calibrazione al centro restituisce un nucleo tra 3,85″ e 3,98″. In periferia una sola stella consente una misura interna e la PSF estesa resta aperta. [Prova di sensibilità](../orion-sensibilita-psf-20261203/README.md) · [Rimisura](../orion-psf-rimisurata-20261203/README.md)
+
+La matrice di riferimento conserva **7 famiglie incomplete, 25 assi aperti e 19 criteri finali aperti**. Il registro R4 conserva la prenotazione MARS e nessuna prova scientifica nativa è stata avviata in questa serie. Il passaggio completo su GitHub e le condizioni per la riconciliazione restano descritti nella versione precedente. [File di conoscenza precedente](../conoscenza-decam-operativa-20261203/README.md) · [Estensione strutturata](BKL-046-CONOSCENZA-ORION-M20-v1.json)
+

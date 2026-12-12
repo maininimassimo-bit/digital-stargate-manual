@@ -1,0 +1,1 @@
+SELECT TOP 10000 dp_id,dp_cat,dp_type,dp_tech,date_obs,filter_path,object,prog_id,access_url FROM dbo.raw WHERE instrument='WFI' AND date_obs>='2002-09-10T00:00:00' AND date_obs<'2002-10-10T00:00:00' AND dp_cat='CALIB' ORDER BY date_obs,dp_id

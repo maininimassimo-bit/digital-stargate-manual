@@ -1,0 +1,7 @@
+# BKL-046 — NGC6496, attribuzione delle scie escluse
+
+Il campione è quello fissato in v749. Le 32 sorgenti e le cinque pose da 340 s formano 160 combinazioni. La rilettura conserva tutte le 80 associazioni originali a scie prive di flag misti. Tra le altre 80, 54 hanno una scia verticale con associazione Gaia univoca ma flag misti. In 20 compare il bit di saturazione nel nucleo proiettato senza una scia verticale associata in modo univoco. Per le ultime sei manca copertura univoca del nucleo. [Protocollo](protocollo.json) · [Riscontro per sorgente e posa](riscontro.json)
+
+Tra le 54 combinazioni con scia a flag misti, il bit 4096 è presente in 50. Contando anche le scie miste a fini descrittivi, 14 sorgenti hanno una scia associata in tutte e cinque le pose, contro zero con il controllo originario. La differenza mostra quanto la selezione DQ cambi la ricorrenza apparente. La classificazione usa la stessa geometria di associazione e, in assenza di una scia associata, un disco di tre pixel attorno alla posizione Gaia registrata.
+
+Le scie con flag misti restano escluse dalla fotometria. I cinque FLC sono gli stessi originali custoditi e verificati su H:. Due elaborazioni hanno prodotto lo stesso JSON. Nessun recupero di flusso o avvio PixInsight. [Censimento originale](../bkl046-ngc6496-ricorrenza-saturazione-v749/README.md)

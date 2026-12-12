@@ -1,0 +1,7 @@
+# BKL-046 — NGC 1850, contributo del rumore HST al rapporto di colore
+
+Il verificatore rilegge i FITS del 2010 e riproduce i centri e i tassi in apertura v667, poi applica la mappa di area v669 sia a SCI sia a ERR. I pesi delle aperture e dell'anello approssimano la varianza della mediana del fondo con lo stesso modello diagonale v667. Le due stelle non condividono pixel né nelle aperture né negli anelli usati. La covarianza per sovrapposizione di pixel in questo modello è quindi nulla. [Protocollo](protocollo.json)
+
+La deviazione standard condizionale del log-doppio-rapporto F673N/F502N da ERR HST è 0,0441 a 3 pixel e 0,0530 a 5 pixel. A 3 pixel sale a 0,1166 combinandola in quadratura con il termine formale Gaia v743. Il residuo HST–Gaia registrato in v693 corrisponde a circa 0,41–0,44 deviazioni così definite. Il rapporto storico corretto v693 usa 3 pixel. [Riscontro](riscontro.json) · [Propagazione Gaia](../bkl046-ngc1850-covarianza-colore-v743/README.md)
+
+La prova usa una singola posa per banda. Assume indipendenza del rumore pixel tra bande e tra HST e Gaia, e fattori di correzione moltiplicativi fissati. La propagazione esclude le incertezze sistematiche, le correlazioni del rivelatore, l'incertezza delle correzioni CTE e della PSF locale. Il risultato non calibra gli intervalli su visite indipendenti e non valida SPCC. Due esecuzioni hanno prodotto lo stesso JSON. Nessuna prova PixInsight è stata avviata.

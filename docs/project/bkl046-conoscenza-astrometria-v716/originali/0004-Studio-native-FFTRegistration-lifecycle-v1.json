@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-13",
+  "installedBuild": 1706,
+  "activatedInPortal": false,
+  "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+  "evidenceArchive": "Prove-FFTRegistration-detailed-v1.zip",
+  "verification": "Verifica-FFTRegistration-20261013-v1.json",
+  "status": "CONTROLLED_FAILURES_AND_LIMITED_NATIVE_FILE_PIPELINE_VERIFIED",
+  "runs": [
+    "pi-fft-process-20261013",
+    "pi-fft-native-files-v2-20261013"
+  ],
+  "findings": [
+    "Controlled save failure after accumulation marks result false while its contribution remains in the mean. Channel mismatch can be registration-success with no integration contribution. Repeated Run keeps historical results.",
+    "Native 128x128 synthetic file pipeline registers, writes and reopens output. Registered target preserves the tested FITS keyword and string property, adds AlignmentMatrix, converts Float64 RGBA to Float32 RGB.",
+    "Registered output matches same-wrapper replay exactly; integrated pixels match independent Float32 arithmetic mean exactly. Replay does not independently validate the interpolation algorithm.",
+    "Integrated output omits tested custom FITS keyword and string property. Astrometric inheritance was disabled.",
+    "Native callback abort before first target creates an integration window with zero results. It must not be reported as a completed target batch.",
+    "Native OutputFilePath with overwrite false adds _1 for existing output; overwrite true with empty postfix computes exactly the input target path. Dangerous write was not executed."
+  ],
+  "limits": [
+    "Native disk-write failure, OS permissions, actual UI abort, WCS inheritance, multi-image formats, ICC and full metadata policies are untested.",
+    "First native file harness had TITLE scope error after processing; two exceptions and all partial files are preserved. Corrected run has three observed cases, no exception, terminal exit0.",
+    "No master input was used; generated fixture byte hashes are archived after execution, not claimed as pre/post master integrity proofs."
+  ]
+}

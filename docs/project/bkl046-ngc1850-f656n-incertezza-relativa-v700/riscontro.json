@@ -1,0 +1,82 @@
+{
+  "schema": "BKL046-F656N-relative-uncertainty-v700",
+  "reference": "2015-c",
+  "sharedVerificationSources": 18,
+  "withinPair": {
+    "2015-a": {
+      "zeroPoint": -0.006479688747938712,
+      "floorLogFlux": 0.017094634553189575,
+      "floorMultiplier": 2.2643452521205387,
+      "scalarMultiplier": 7.203446146832484,
+      "scalar": {
+        "n": 38,
+        "covered": 38,
+        "medianHalfWidthLogFlux": 0.22392121905906387,
+        "p90HalfWidthLogFlux": 0.43974830807262955,
+        "meanIntervalScoreLogFlux": 0.45158623394715625
+      },
+      "relativeFloor": {
+        "n": 38,
+        "covered": 38,
+        "medianHalfWidthLogFlux": 0.08032954320019982,
+        "p90HalfWidthLogFlux": 0.14355804354227944,
+        "meanIntervalScoreLogFlux": 0.16812250778507112
+      }
+    },
+    "2015-b": {
+      "zeroPoint": -0.031983117735533556,
+      "floorLogFlux": 0.018158746781712518,
+      "floorMultiplier": 4.429935770694037,
+      "scalarMultiplier": 7.57097446724545,
+      "scalar": {
+        "n": 37,
+        "covered": 36,
+        "medianHalfWidthLogFlux": 0.23407695707784443,
+        "p90HalfWidthLogFlux": 0.5418341052653896,
+        "meanIntervalScoreLogFlux": 0.5678866366071493
+      },
+      "relativeFloor": {
+        "n": 37,
+        "covered": 37,
+        "medianHalfWidthLogFlux": 0.15883917244081763,
+        "p90HalfWidthLogFlux": 0.32711174804612564,
+        "meanIntervalScoreLogFlux": 0.3674904878366664
+      }
+    }
+  },
+  "transfer": {
+    "2015-a_to_2015-b": {
+      "scalar": {
+        "n": 37,
+        "covered": 36,
+        "medianHalfWidthLogFlux": 0.2227138345030171,
+        "p90HalfWidthLogFlux": 0.5155311003467766,
+        "meanIntervalScoreLogFlux": 0.5430006642698639
+      },
+      "relativeFloor": {
+        "n": 37,
+        "covered": 34,
+        "medianHalfWidthLogFlux": 0.07999676993777355,
+        "p90HalfWidthLogFlux": 0.166624286820801,
+        "meanIntervalScoreLogFlux": 0.21062745901056185
+      }
+    },
+    "2015-b_to_2015-a": {
+      "scalar": {
+        "n": 38,
+        "covered": 38,
+        "medianHalfWidthLogFlux": 0.23534594381830837,
+        "p90HalfWidthLogFlux": 0.462184785527444,
+        "meanIntervalScoreLogFlux": 0.474626696345448
+      },
+      "relativeFloor": {
+        "n": 38,
+        "covered": 38,
+        "medianHalfWidthLogFlux": 0.15948075358129865,
+        "p90HalfWidthLogFlux": 0.282164814118339,
+        "meanIntervalScoreLogFlux": 0.33422335926593333
+      }
+    }
+  },
+  "scientificClosures": 0
+}
