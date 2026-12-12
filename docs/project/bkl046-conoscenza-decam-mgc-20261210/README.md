@@ -621,3 +621,18 @@ O: ospita le evidenze grafiche previste dal launcher. Al controllo il volume
 supera il massimo dichiarato per i soli due pacchetti grafici. La misura
 esclude il costo dei manifest, dei log e degli altri temporanei.
 [Revisioni e impronte delle evidenze](BKL051-F06-Scrittura-K-Roster-Revisioni-20261212.json).
+
+### Custodia e ripresa del testimone Windows BKL-051
+
+ARB e RQ hanno riprodotto i collaudi della candidata R4 a due operazioni.
+I tre pacchetti conservano le impronte del piano scientifico. Il padre Python
+originale respinge cinque messaggi di consegna invalidi prima della conferma.
+In replica, un padre di prova accetta la custodia tramite le funzioni del launcher
+e riprende un processo testimone Windows creato sospeso. Dopo entrambe le uscite
+con codice zero, la ricevuta lega richiesta, stato della ripresa e rilascio
+alla stessa prenotazione e registra due processi nel job e zero ancora attivi.
+
+Il collaudo usa un registro isolato, un padre di prova e un eseguibile testimone.
+Restano aperte la qualifica del launcher scientifico tramite SCM, l'ammissione
+R4 canonica e la validazione scientifica.
+[Sintesi, perimetro e impronte delle evidenze](BKL051-R4-Candidata-Due-Operazioni-Sintesi-Custodia-Ripresa-20261212.json).
