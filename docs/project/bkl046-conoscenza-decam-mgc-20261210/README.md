@@ -636,3 +636,23 @@ Il collaudo usa un registro isolato, un padre di prova e un eseguibile testimone
 Restano aperte la qualifica del launcher scientifico tramite SCM, l'ammissione
 R4 canonica e la validazione scientifica.
 [Sintesi, perimetro e impronte delle evidenze](BKL051-R4-Candidata-Due-Operazioni-Sintesi-Custodia-Ripresa-20261212.json).
+
+### Residui appaiati nelle visite indipendenti di 47 Tuc
+
+ARB e RQ hanno riprodotto il confronto delle 90 sorgenti selezionate con
+annuli comuni nelle visite 12385 e 12730. Le mediane per sorgente sono entro
+il 5% in entrambe le visite per 47 sorgenti con wings e 90 con fixed DQ256
+o trail. Richiedendo che ogni residuo sia entro la soglia, i conteggi sono
+3 e 89. Fixed DQ256 e trail coincidono sul campione. I due sforamenti
+comuni appartengono alla stessa sorgente nella visita 12730. Il confronto
+usa misure archiviate e conserva la natura descrittiva della soglia.
+
+### BKL-051 e configurazioni R4 miste
+
+Due istanze del verificatore di autorità nello stesso processo hanno
+accettato le rispettive configurazioni coerenti, respinto tutti i 30
+stati misti dei cinque file e respinto gli scambi di descrittore. ARB e
+RQ hanno ripetuto il collaudo con chiavi effimere. La prova copre il
+verificatore, mentre la concorrenza dei launcher protetti, SCM e
+l'ammissione canonica restano da qualificare.
+[Rapporto riepilogativo e impronte](BKL046-BKL051-47Tuc-Residui-e-Generazioni-R4-20261212.json).
