@@ -845,3 +845,9 @@ La replica ha invertito l'ordine delle due rappresentazioni in una seconda sessi
 Il verificatore storico ha ricalcolato il verdetto consultivo dalle misure dei 18 casi sintetici. Ha riprodotto il risultato atteso su tutte le 108 proposte della prima sessione e sulle 36 della replica. Le proposte del modello differiscono dal verdetto in 51 e 17 casi rispettivamente. In 18 e 6 risposte il modello aveva scelto REJECT, mentre la misura mancante richiedeva ABSTAIN. Il collaudo ha anche respinto un'impronta di evidenza alterata e una risposta legata a un seed diverso. Nessuna azione è stata autorizzata. La prova riusa casi noti e riguarda il comportamento consultivo su misure fissate. L'integrazione con le evidenze operative e le prove native restano aperte.
 
 [Riscontro del replay della guardia](BKL046-IA-Guardia-Conteggi-Percentuali-20261213.json)
+
+### ACS F606W con una stella esclusa alla volta
+
+La scelta della variante e il punto zero usano solo le altre stelle. Nel campione NGC 288, il P90 dei residui sulla stella esclusa peggiora da 8,41 a 8,55 a raggio 6 e da 6,64 a 6,84 a raggio 20, in unità 100 × log(rapporto). Mantenendo le stesse 37 stelle per entrambi i raggi, a raggio 6 passa da 7,23 a 7,44. Lo spostamento fisso di −30 Å riduce invece il P90 a 6,33 a raggio 20 sul campione già misurato. Il confronto riguarda un solo campo e riusa le misure nei diversi insiemi di addestramento. La correzione di passabanda e la calibrazione assoluta restano da qualificare.
+
+[Riscontro a stella esclusa](BKL046-NGC288-F606W-Passabanda-Stella-Esclusa-20261213.json)
