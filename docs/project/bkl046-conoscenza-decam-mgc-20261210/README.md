@@ -459,3 +459,7 @@ Il rendiconto collega questa verifica e gli altri tre riscontri N11B alle eviden
 ### BKL-046 - Coordinate del caso di controllo CALACS per WHPX
 
 Il verificatore affianca il confronto dei pixel con un controllo delle coordinate celesti. Ha riletto i FLT e FLC TCG di riferimento della posa da 10 s e verificato 81 coordinate per chip e prodotto. Un controllo sintetico ha rilevato una variazione del riferimento celeste. L’esito riguarda il verificatore. Per qualificare WHPX servono una nuova esecuzione, il confronto dei prodotti e il tempo a parete. [Riscontro del collaudo](CALACS-WHPX-Coordinate-Collaudo-riscontro.json)
+
+### BKL-046 - Esito del replay CALACS da 130 secondi
+
+Nel replay TCG di `j9l9abyqq`, CALACS ha raggiunto il limite di otto ore con la correzione dell’amplificatore D in corso. Il registro attesta il completamento di C e il codice 124 nel guest. QEMU è uscito regolarmente dopo 8 ore, 5 minuti e 37 secondi a parete. L’archivio di interruzione è stato riletto su H: e K:. Il replay ha prodotto zero FITS verificati. [Riscontro del replay](CALACS-Replay-Esteso-130s-Interruzione-20261212.json)
