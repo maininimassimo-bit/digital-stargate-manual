@@ -681,3 +681,20 @@ confermano i due sforamenti relativi alla prima posa breve per la stessa
 sorgente. Con la seconda posa breve entrambi rientrano nella soglia
 descrittiva. La causa della differenza resta da verificare.
 [Riscontri revisionati e impronte](BKL046-CFA-MARS-47Tuc-Verifiche-20261212.json).
+
+### BKL-051 e rumore nelle somme d'apertura QHY695A
+
+ARB e RQ hanno riprodotto il rapporto fra varianza delle somme di otto
+pixel e varianza attesa con pixel indipendenti. Al centro del sensore,
+le mediane orizzontale e verticale sono 0,7701 e 1,0016 per cinque coppie
+bias. Per 25 coppie flat su cinque filtri sono 1,0007 e 0,9991.
+Le due acquisizioni risalgono a sessioni diverse.
+
+Nello stesso campione bias, i sette lag spiegano la riduzione orizzontale
+al centro. Escludendo ogni volta una coppia intera, l'errore assoluto mediano
+orizzontale scende da 0,1763 con il solo primo lag a 0,00294 con sette.
+Il vantaggio non è uniforme in verticale. Sul frame intero l'errore massimo
+orizzontale dei sette lag arriva a 0,1971. I cinque confronti riusano
+quattro coppie della stessa sessione. Restano da verificare la
+ripetibilità fra sessioni, il gain e l'applicabilità ai dati scientifici.
+[Riscontri revisionati e impronte](BKL051-QHY695A-Rumore-Aperture-e-Predizione-20261212.json).
