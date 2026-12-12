@@ -1,0 +1,313 @@
+{
+  "schema": "BKL046_NGC288_F606W_THROUGHPUT_KNOWLEDGE_V1",
+  "syntheticStress": {
+    "schema": "BKL046_F606W_THROUGHPUT_PERTURBATION_V1",
+    "response": {
+      "url": "https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=HST%2FACS_WFC.F606W",
+      "sha256": "03711db8880801b8bbf5b5a7ff91fa6aedab503558d49cde9cffac8bd702fe66",
+      "nativeSamples": 2715,
+      "pivotAngstrom": 5921.883734588944,
+      "components": "Filter + CCD + Instrument"
+    },
+    "spectra": "Synthetic continuum shapes normalized near 6000 A; one adds a prescribed absorption feature. These are not Gaia source spectra.",
+    "responsePerturbations": "Stress-test amplitudes, not measured uncertainties or corrections for either ACS visit. Responses shifted by +/-30 A or multiplied by gray +/-3 percent or a linear tilt around the pivot.",
+    "photonRateWeighting": "Integral of F_lambda*throughput*wavelength; differential colors use the 6000 K reference.",
+    "maxGridRefinementChangePercentagePoints": 2.8283205777412945e-07,
+    "cases": {
+      "shift-30A": {
+        "pivotDeltaAngstrom": -30.20262332400307,
+        "spectra": {
+          "flatFnu": {
+            "rateChangePercent": 0.5193984790221595,
+            "after6000KNormalizationPercent": 0.6219892003161975
+          },
+          "blackbody3500K": {
+            "rateChangePercent": -1.3859922309639172,
+            "after6000KNormalizationPercent": -1.2853461632416519
+          },
+          "blackbody6000K": {
+            "rateChangePercent": -0.10195656248636054,
+            "after6000KNormalizationPercent": 0.0
+          },
+          "blackbody10000K": {
+            "rateChangePercent": 0.6521002236297369,
+            "after6000KNormalizationPercent": 0.7548263811470557
+          },
+          "blackbody6000KWithAbsorption": {
+            "rateChangePercent": -0.10479313955658043,
+            "after6000KNormalizationPercent": -0.0028394720983593302
+          }
+        }
+      },
+      "shift+30A": {
+        "pivotDeltaAngstrom": 30.200485636028134,
+        "spectra": {
+          "flatFnu": {
+            "rateChangePercent": -0.5139878828376077,
+            "after6000KNormalizationPercent": -0.6050730340762867
+          },
+          "blackbody3500K": {
+            "rateChangePercent": 1.3841812286084165,
+            "after6000KNormalizationPercent": 1.2913581946572439
+          },
+          "blackbody6000K": {
+            "rateChangePercent": 0.0916396379766038,
+            "after6000KNormalizationPercent": 0.0
+          },
+          "blackbody10000K": {
+            "rateChangePercent": -0.6504080944356283,
+            "after6000KNormalizationPercent": -0.7413683451446662
+          },
+          "blackbody6000KWithAbsorption": {
+            "rateChangePercent": 0.08225373707115846,
+            "after6000KNormalizationPercent": -0.009377307574731653
+          }
+        }
+      },
+      "gray-3%": {
+        "pivotDeltaAngstrom": 0.0,
+        "spectra": {
+          "flatFnu": {
+            "rateChangePercent": -2.9999999999999916,
+            "after6000KNormalizationPercent": 2.220446049250313e-14
+          },
+          "blackbody3500K": {
+            "rateChangePercent": -2.9999999999999916,
+            "after6000KNormalizationPercent": 2.220446049250313e-14
+          },
+          "blackbody6000K": {
+            "rateChangePercent": -3.0000000000000027,
+            "after6000KNormalizationPercent": 0.0
+          },
+          "blackbody10000K": {
+            "rateChangePercent": -3.000000000000025,
+            "after6000KNormalizationPercent": -2.220446049250313e-14
+          },
+          "blackbody6000KWithAbsorption": {
+            "rateChangePercent": -2.9999999999999805,
+            "after6000KNormalizationPercent": 2.220446049250313e-14
+          }
+        }
+      },
+      "tilt-3%At1000A": {
+        "pivotDeltaAngstrom": -13.514399606223378,
+        "spectra": {
+          "flatFnu": {
+            "rateChangePercent": 0.11489763194085789,
+            "after6000KNormalizationPercent": 0.2707105813110733
+          },
+          "blackbody3500K": {
+            "rateChangePercent": -0.7530164972941233,
+            "after6000KNormalizationPercent": -0.5985543185232478
+          },
+          "blackbody6000K": {
+            "rateChangePercent": -0.155392286009437,
+            "after6000KNormalizationPercent": 0.0
+          },
+          "blackbody10000K": {
+            "rateChangePercent": 0.181921553971498,
+            "after6000KNormalizationPercent": 0.3378388154392731
+          },
+          "blackbody6000KWithAbsorption": {
+            "rateChangePercent": -0.11931787562877716,
+            "after6000KNormalizationPercent": 0.03613055447519997
+          }
+        }
+      },
+      "gray+3%": {
+        "pivotDeltaAngstrom": 0.0,
+        "spectra": {
+          "flatFnu": {
+            "rateChangePercent": 3.0000000000000027,
+            "after6000KNormalizationPercent": 0.0
+          },
+          "blackbody3500K": {
+            "rateChangePercent": 3.000000000000025,
+            "after6000KNormalizationPercent": 2.220446049250313e-14
+          },
+          "blackbody6000K": {
+            "rateChangePercent": 3.0000000000000027,
+            "after6000KNormalizationPercent": 0.0
+          },
+          "blackbody10000K": {
+            "rateChangePercent": 2.9999999999999805,
+            "after6000KNormalizationPercent": -2.220446049250313e-14
+          },
+          "blackbody6000KWithAbsorption": {
+            "rateChangePercent": 3.000000000000025,
+            "after6000KNormalizationPercent": 2.220446049250313e-14
+          }
+        }
+      },
+      "tilt+3%At1000A": {
+        "pivotDeltaAngstrom": 13.514613446408475,
+        "spectra": {
+          "flatFnu": {
+            "rateChangePercent": -0.11489763194083569,
+            "after6000KNormalizationPercent": -0.2698705599179618
+          },
+          "blackbody3500K": {
+            "rateChangePercent": 0.7530164972941344,
+            "after6000KNormalizationPercent": 0.5966969901910701
+          },
+          "blackbody6000K": {
+            "rateChangePercent": 0.1553922860094481,
+            "after6000KNormalizationPercent": 0.0
+          },
+          "blackbody10000K": {
+            "rateChangePercent": -0.1819215539715091,
+            "after6000KNormalizationPercent": -0.3367904935339894
+          },
+          "blackbody6000KWithAbsorption": {
+            "rateChangePercent": 0.11931787562879936,
+            "after6000KNormalizationPercent": -0.03601844050257208
+          }
+        }
+      }
+    },
+    "absoluteFluxQualified": false,
+    "scientificClosures": 0
+  },
+  "observedSpectraStress": {
+    "schema": "BKL046_NGC288_F606W_OBSERVED_XP_PASSBAND_STRESS_V1",
+    "verifiedSpectra": 43,
+    "inputSha256": {
+      "HST-ACS_WFC.F606W.vot": "03711db8880801b8bbf5b5a7ff91fa6aedab503558d49cde9cffac8bd702fe66",
+      "gavo-xp.vot": "d5dfa1621a20a1659ef4e0b77cb59f2d829bf202d3db653861edb88a5f594251",
+      "riscontro.json": "1fff3c09d7b67f24192549a8ff00fe0a6ec56e16195c2dd4cd46e2f9ed3f9d42"
+    },
+    "spectrumProvider": "GAVO gdr3spec.spectra sampled from Gaia DR3 XP models; 400 to 800 nm on a 10 nm grid",
+    "scope": "Stress tests with assumed response deviations. Matched photometry uses ensemble median rate normalization. Sampled spectral errors are validated but covariance is not propagated. No visit-specific throughput error or absolute photometric calibration is inferred.",
+    "cases": {
+      "shift-30A": {
+        "maxAbsDifferentialPercent": 1.2699799123059963,
+        "p90AbsDifferentialPercent": 0.6467432629264014,
+        "maxInterpolationDifferencePercentagePoints": 0.03866664736940084
+      },
+      "shift+30A": {
+        "maxAbsDifferentialPercent": 1.226068951363335,
+        "p90AbsDifferentialPercent": 0.6259878962987612,
+        "maxInterpolationDifferencePercentagePoints": 0.03462101260021111
+      },
+      "tilt-3%At1000A": {
+        "maxAbsDifferentialPercent": 0.5707273149660796,
+        "p90AbsDifferentialPercent": 0.29057401803624494,
+        "maxInterpolationDifferencePercentagePoints": 0.0016714141577445218
+      },
+      "gray-3%": {
+        "maxAbsDifferentialPercent": 3.3306690738754696e-14,
+        "p90AbsDifferentialPercent": 2.220446049250313e-14,
+        "maxInterpolationDifferencePercentagePoints": 5.88418203051333e-13
+      },
+      "tilt+3%At1000A": {
+        "maxAbsDifferentialPercent": 0.568254936152679,
+        "p90AbsDifferentialPercent": 0.2893152574563663,
+        "maxInterpolationDifferencePercentagePoints": 0.0016643816663330924
+      },
+      "gray+3%": {
+        "maxAbsDifferentialPercent": 4.440892098500626e-14,
+        "p90AbsDifferentialPercent": 2.220446049250313e-14,
+        "maxInterpolationDifferencePercentagePoints": 4.551914400963142e-13
+      }
+    },
+    "scientificClosures": 0
+  },
+  "observedResidualComparison": {
+    "schema": "BKL046_NGC288_F606W_PASSBAND_VS_OBSERVED_RESIDUAL_V1",
+    "verifiedInputsSha256": {
+      "riscontro-colore-f606w.json": "842a86b4870f96e9a685e732efc263b5bbbe79c5ab36060e63bea5d0b3eb6d1e",
+      "riscontro-passabanda-osservata.json": "bc38a9c2224e95c91949b12a35ecf0ae453e0e04257f29d7dded27fc46211528"
+    },
+    "scope": "Matched per-source mosaic residuals, center at each radius, compare with predeclared perturbations using the same Gaia XP sources. Median removes zeropoint. No fit to infer throughput, no independent absolute calibration.",
+    "radii": {
+      "6": {
+        "sources": 43,
+        "nominalP90AbsPercentLogResidual": 8.330548457990472,
+        "cases": {
+          "shift-30A": {
+            "p90AbsPercentLogResidual": 8.573591756734807,
+            "deltaFromNominalPercentagePoints": 0.24304329874433428,
+            "maxPairedPassbandEffectPercentLog": 1.2619832998286564
+          },
+          "shift+30A": {
+            "p90AbsPercentLogResidual": 8.528696978859555,
+            "deltaFromNominalPercentagePoints": 0.19814852086908274,
+            "maxPairedPassbandEffectPercentLog": 1.2336471833360476
+          },
+          "tilt-3%At1000A": {
+            "p90AbsPercentLogResidual": 8.42772596762666,
+            "deltaFromNominalPercentagePoints": 0.09717750963618776,
+            "maxPairedPassbandEffectPercentLog": 0.5691048369820468
+          },
+          "gray-3%": {
+            "p90AbsPercentLogResidual": 8.33054845799049,
+            "deltaFromNominalPercentagePoints": 1.7763568394002505e-14,
+            "maxPairedPassbandEffectPercentLog": 3.33066907387547e-14
+          },
+          "tilt+3%At1000A": {
+            "p90AbsPercentLogResidual": 8.455845510360547,
+            "deltaFromNominalPercentagePoints": 0.12529705237007427,
+            "maxPairedPassbandEffectPercentLog": 0.5698756472786474
+          },
+          "gray+3%": {
+            "p90AbsPercentLogResidual": 8.330548457990478,
+            "deltaFromNominalPercentagePoints": 5.329070518200751e-15,
+            "maxPairedPassbandEffectPercentLog": 4.4408920985006274e-14
+          }
+        }
+      },
+      "20": {
+        "sources": 37,
+        "nominalP90AbsPercentLogResidual": 6.637351043680391,
+        "cases": {
+          "shift-30A": {
+            "p90AbsPercentLogResidual": 6.300321503612177,
+            "deltaFromNominalPercentagePoints": -0.3370295400682135,
+            "maxPairedPassbandEffectPercentLog": 1.258065685070018
+          },
+          "shift+30A": {
+            "p90AbsPercentLogResidual": 6.736241603504542,
+            "deltaFromNominalPercentagePoints": 0.0988905598241514,
+            "maxPairedPassbandEffectPercentLog": 1.2331745128422347
+          },
+          "tilt-3%At1000A": {
+            "p90AbsPercentLogResidual": 6.49212663052098,
+            "deltaFromNominalPercentagePoints": -0.14522441315941048,
+            "maxPairedPassbandEffectPercentLog": 0.5677686304960531
+          },
+          "gray-3%": {
+            "p90AbsPercentLogResidual": 6.637351043680388,
+            "deltaFromNominalPercentagePoints": -2.6645352591003757e-15,
+            "maxPairedPassbandEffectPercentLog": 2.2204460492503137e-14
+          },
+          "tilt+3%At1000A": {
+            "p90AbsPercentLogResidual": 6.772527218237132,
+            "deltaFromNominalPercentagePoints": 0.13517617455674102,
+            "maxPairedPassbandEffectPercentLog": 0.5685452114724194
+          },
+          "gray+3%": {
+            "p90AbsPercentLogResidual": 6.637351043680391,
+            "deltaFromNominalPercentagePoints": 0.0,
+            "maxPairedPassbandEffectPercentLog": 4.4408920985006274e-14
+          }
+        }
+      }
+    },
+    "scientificClosures": 0
+  },
+  "archivePins": {
+    "BKL046-NGC288-F606W-Sensibilita-Passabanda-20261211.zip": {
+      "archiveSha256": "7987a2c49d91c0644dd84ea7d1746004959d9dd8f39a7b19f488a611f86c69f4",
+      "reportSha256": "6dcf3035043f2d074d468e4d040d9eb91a074fe7a48e3a46af373d437e6e899e"
+    },
+    "BKL046-NGC288-GaiaXP-Passabanda-Osservata-20261211.zip": {
+      "archiveSha256": "13d6877b072dd4f128a28961e2b49b591e8ca0b4c128907cdcaf59ba0759d2e1",
+      "reportSha256": "bc38a9c2224e95c91949b12a35ecf0ae453e0e04257f29d7dded27fc46211528"
+    },
+    "BKL046-NGC288-F606W-Passabanda-Residui-20261211.zip": {
+      "archiveSha256": "8ba2c8827ae7af24ead5bea30791f83971235b5a7c8c34cf68dee8cf80fdabf0",
+      "reportSha256": "6cad66bf5e4987c4ef6869f01257a349e7b3ab3ba0c5389c964cb6d722851a2c"
+    }
+  },
+  "scientificClosures": 0
+}

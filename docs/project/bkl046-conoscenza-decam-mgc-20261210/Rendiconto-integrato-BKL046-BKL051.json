@@ -1,0 +1,3456 @@
+{
+  "BKL051": {
+    "acquisitionPlanSha256": "44a603b36406f68661aab68737109b2a62cebad40e0cf0ea3abe6a817de1a01e",
+    "evidence": [
+      {
+        "archiveSha256": "a2c8464beea6d461b79126e4ba0ab54ab51c0bfec29e16be6191395b5b476799",
+        "changesScientificClosure": false,
+        "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/fc35a0e95bd17a7ec1f15a066627623abed88115",
+        "githubSha256": "b904931f7f56f2c810e49dda1d09c80bcbdad7fd955c9711371bf400c86151fa",
+        "kind": "CAMPAIGN_PIXEL_INDEPENDENCE_FIXTURE",
+        "physicalCopies": [
+          "H",
+          "K"
+        ],
+        "reportSha256": "0b21121a0a80d48b2d19b6b58965d99b55ff26e90456a9bc20613a0dbf2e1576"
+      },
+      {
+        "archiveSha256": "d6eefc415b226bd771aa2bbdbaf0c06e6b55a0f266e7c494fed4660222544b38",
+        "changesScientificClosure": false,
+        "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/de9828867f4dc9484a4471fd9f8ab7e82f1b8017",
+        "githubSha256": "6fe0422ab0cb164be1d6a612701c39327068a7cfb4b163e0ae668c4e94a0d76d",
+        "kind": "HISTORICAL_SPATIAL_BIAS",
+        "physicalCopies": [
+          "H",
+          "K"
+        ],
+        "reportSha256": "9f979ff1b95b3c6bd6adfd878eb4bf379b83be578df2330d09c67fec9b2518b5"
+      },
+      {
+        "archiveSha256": "73c75d5fe61b4e237b3663e1608950007c8ad7139538355ca4cdbab65cd8623b",
+        "changesScientificClosure": false,
+        "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/c34f18d071d610b7c1ce58e5a42e3abe758f93fc",
+        "githubSha256": "f387cef9b0c23454eacd09302c5958c838ca14a5717522497d19dd22420fefe5",
+        "kind": "HISTORICAL_M51_BLUE_REFERENCE",
+        "physicalCopies": [
+          "H",
+          "K"
+        ],
+        "reportSha256": "a95b94c74e109d46274d36d45f65eaf6b67fcf17074656d0faad9293514b91c3"
+      }
+    ],
+    "historicalCoverageSha256": "025ea3e08e5dcff3e4647b9d62ed43e6817170f04ea05ba540330e4304957f92",
+    "historicalFramesReviewed": 80,
+    "historicalGroupsScientificallyQualified": 0,
+    "levels": 12,
+    "remaining": [
+      "First authenticated Eagle FITS and actual pilot",
+      "Two real dark-matched sessions",
+      "Physical gain, read noise and repeatability acceptance",
+      "R4-admitted native proof"
+    ],
+    "requestedFrames": 208,
+    "sessions": 2
+  },
+  "axesWithLatestEvidence": 25,
+  "baselineSha256": "43244404fa40de5407fdaef31a50eb946c82c758b3180bfedf8b1bdd3903ff2b",
+  "families": [
+    {
+      "id": "PSF_PIXEL",
+      "requirements": [
+        {
+          "axis": "Well sampled through undersampled Gaussian and Moffat profiles",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "analyticBelowTwoPixels": 2,
+              "analyticStamps": 20,
+              "archiveSha256": [
+                "2b1c2a9e87e198296ef48019ebabbb6ddc030d2eb59db81a70d2e97783464e58",
+                "59964cf9a579249c4aa43c10b03f33c39bab2c108b92380ab393d0fe95eee186"
+              ],
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/93f9ac06730eda5e51fbf50ad10cf845601aba86",
+              "empiricalHoldoutsBetterThanBothAnalyticProfiles": 40,
+              "kind": "ACS_NATIVE_PSF_ANALYTIC_AND_OFFICIAL_EPSF_HOLDOUT",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "repeatSourcesBelowTwoPixels": 0,
+              "scope": "F606W NGC 288 diagnostic on 20 native FLT stamps; two stamps passed below-two-pixel analytic criterion, no source repeated the criterion across both visits"
+            },
+            {
+              "archiveSha256": [
+                "e76e83d3b2a4420822b0fd44b3b05dac17ea63327ccd31f2761fa65b0cd28537",
+                "ae7fc18135e6c5a437555178bedcac58ef9ea5ad8b604c96caf183a04eaa2111"
+              ],
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/06ef31cec3c06892d0c8bf5a1ff77873bf5186d9",
+              "dilatedModelImprovesHoldout": 12,
+              "estimatedLongestChordsPixels": [
+                1.5037293303304216,
+                1.656645452148402
+              ],
+              "holdoutFolds": 40,
+              "kind": "ACS_EPSF_DILATION_WIDTH_TWO_VISITS",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "repeatedSourcesBelowTwoPixels": 10,
+              "scope": "Ten repeated stars, same official ePSF model shape; independent scale on each fold in each native FLT stamp",
+              "stamps": 20
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        },
+        {
+          "axis": "Ellipticity, orientation and subpixel phase",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/0c0536304367b11e68ebe3af3fbeacad3765c857",
+              "highLevelEvidence": "1693039c0e9ff982e861a464344ebb2671124dbffb2d4d4179e52badfadd1495",
+              "kind": "OFFLINE_DIAGNOSTIC_PUBLISHED_DRAFT",
+              "receiptSha256": "3731310cf35f3f7edbf85c1c5302f6d8c766414f5bca8b944427c45085c6bf81"
+            },
+            {
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/1652829c79f6b0df615cd60875fd8a88a36212c2",
+              "highLevelEvidence": [
+                {
+                  "archiveSha256": "eaf677f46aeb15f5fd4732f4cb031d184165acc25c7d8e0b2b344f5e339a4a73",
+                  "fullReportSha256": "1358c7a5004b16f08bce1487222f5d88982d0454dbc9906b3ad3e9dbd1be4641"
+                },
+                {
+                  "archiveSha256": "0ce7c2cfd2c41c7124fde25c3e7acee0d07a991fc0520e4a7f2729db5566ab64",
+                  "fullReportSha256": "525c7e6aa6c9cab0c7694efff2560307f50a298554356f8872d19a78f5440992"
+                }
+              ],
+              "kind": "OFFLINE_DIAGNOSTIC_PUBLISHED_DRAFT",
+              "receiptSha256": "db9c23023e30d8570ec640efbe004bc5b351123f627a2f4ffb30c0463ed5bd85"
+            },
+            {
+              "archiveSha256": "6d807ba8451304f188b806a2daab3f1f037edd9ea408cfe45a054524f3ffc715",
+              "evidence": {
+                "NGC1291": {
+                  "full": {
+                    "improved": 1,
+                    "medianDelta": 0.0,
+                    "starsImprovedOnMajority": 0,
+                    "unchanged": 50,
+                    "worsened": 3
+                  },
+                  "wings": {
+                    "improved": 1,
+                    "medianDelta": 0.0,
+                    "starsImprovedOnMajority": 0,
+                    "unchanged": 50,
+                    "worsened": 3
+                  }
+                },
+                "NGC253": {
+                  "full": {
+                    "improved": 15,
+                    "medianDelta": 0.0,
+                    "starsImprovedOnMajority": 5,
+                    "unchanged": 19,
+                    "worsened": 5
+                  },
+                  "wings": {
+                    "improved": 13,
+                    "medianDelta": 0.0,
+                    "starsImprovedOnMajority": 3,
+                    "unchanged": 19,
+                    "worsened": 7
+                  }
+                }
+              },
+              "kind": "OFFLINE_OBSERVED_STAR_HOLDOUT",
+              "reportSha256": "457a567622567e2d184b917c69012bdcd55b2c253ae50d67c4d6978333aef18e",
+              "verifiedPhysicalCopies": [
+                "H",
+                "K"
+              ]
+            },
+            {
+              "archiveSha256": [
+                "b4063d194009b2ff6ee9a91ed676ab1aa1cfa61af4c33ac8f613729943ffd89c"
+              ],
+              "bootstrapReplicates": 20000,
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/93f9ac06730eda5e51fbf50ad10cf845601aba86",
+              "kind": "DECAM_STAR_CLUSTER_PSF_ELLIPTICITY_SENSITIVITY",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "scope": "31 real stars in two fields, visits held fixed; 95% resampling intervals include zero for ellipticity benefit; all diagnostic widths above two pixels",
+              "stars": 31
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        },
+        {
+          "axis": "Spatially variable PSF and chromatic widths",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "archiveSha256": "4f4ae42aeffb8552622cac55da6d60b6f1f99e6288cc2e6c8ea147b1742943c5",
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/46871a2738bb12bf4d840972c9736fd4f47be01c",
+              "filter": "F606W",
+              "kind": "ARCHIVAL_SAME_LIBRARY_PSF_FIELD_CONTROLS",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "reportSha256": "899e0ecd3c01e44b841ed5dd8a721fd8b7ee398044785ee431da30537754415e",
+              "summary": [
+                {
+                  "control": "chipCenter",
+                  "exposure": "j9l9abyoq",
+                  "localBetterStars": 10,
+                  "medianLocalMinusControlRms": -0.568615783239787,
+                  "starsMeasured": 10,
+                  "starsSkipped": 0
+                },
+                {
+                  "control": "reflected",
+                  "exposure": "j9l9abyoq",
+                  "localBetterStars": 10,
+                  "medianLocalMinusControlRms": -1.2994940322858268,
+                  "starsMeasured": 10,
+                  "starsSkipped": 0
+                },
+                {
+                  "control": "chipCenter",
+                  "exposure": "j9l9ada9q",
+                  "localBetterStars": 10,
+                  "medianLocalMinusControlRms": -0.6004892401230495,
+                  "starsMeasured": 10,
+                  "starsSkipped": 0
+                },
+                {
+                  "control": "reflected",
+                  "exposure": "j9l9ada9q",
+                  "localBetterStars": 10,
+                  "medianLocalMinusControlRms": -1.4705145200801701,
+                  "starsMeasured": 10,
+                  "starsSkipped": 0
+                }
+              ]
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        },
+        {
+          "axis": "Isolated versus confused point sources",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "absoluteFluxQualified": false,
+              "archiveSha256": [
+                "0d5ad0315ef9fd98881e9f3e9df81f91d16e83500bc84bbb9a0f1e85cd3a3b5e",
+                "a5b5fd711ffffd5ad5bd3febbc0c15b2c09d7dbcb009b304f83fa9974501cdbd"
+              ],
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/7886b766b8e42fa5c35af0fd5a5d2a46c7a1c96a",
+              "confusedCohortQualified": false,
+              "kind": "MOSAIC_APERTURE_REPEATABILITY_ISOLATED_COHORT",
+              "outliersExceedingFivePercentAtLeastOnce": 3,
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "scope": "Gaia-catalog-isolated matched sky apertures, two associations in one field",
+              "summary": {
+                "comparisons": [
+                  {
+                    "annulus": [
+                      16,
+                      22
+                    ],
+                    "crossVisitByProduct": {
+                      "DRC": {
+                        "medianAbsolutePercent": 0.3803538361783218,
+                        "medianSignedPercent": 0.02323419456634629,
+                        "p90AbsolutePercent": 1.6461000904446716,
+                        "withinFivePercent": 93
+                      },
+                      "DRZ": {
+                        "medianAbsolutePercent": 0.34703310576490637,
+                        "medianSignedPercent": 0.01947801851753952,
+                        "p90AbsolutePercent": 1.5707564091625807,
+                        "withinFivePercent": 93
+                      }
+                    },
+                    "drcMinusDrzByVisit": {
+                      "j9l9ab010": {
+                        "medianAbsolutePercent": 0.3111796333909899,
+                        "medianSignedPercent": 0.3111796333909899,
+                        "p90AbsolutePercent": 0.49148815023118114,
+                        "withinFivePercent": 95
+                      },
+                      "j9l9ad010": {
+                        "medianAbsolutePercent": 0.32994437553833655,
+                        "medianSignedPercent": 0.32994437553833655,
+                        "p90AbsolutePercent": 0.515019801724287,
+                        "withinFivePercent": 95
+                      }
+                    },
+                    "isolatedSourceCount": 95,
+                    "radius": 6
+                  },
+                  {
+                    "annulus": [
+                      20,
+                      28
+                    ],
+                    "crossVisitByProduct": {
+                      "DRC": {
+                        "medianAbsolutePercent": 0.3825961573536014,
+                        "medianSignedPercent": 0.030113182246131104,
+                        "p90AbsolutePercent": 1.6343912487026795,
+                        "withinFivePercent": 93
+                      },
+                      "DRZ": {
+                        "medianAbsolutePercent": 0.3195335455674805,
+                        "medianSignedPercent": 0.027813747370052364,
+                        "p90AbsolutePercent": 1.5616283947265412,
+                        "withinFivePercent": 93
+                      }
+                    },
+                    "drcMinusDrzByVisit": {
+                      "j9l9ab010": {
+                        "medianAbsolutePercent": 0.30499128502942685,
+                        "medianSignedPercent": 0.30499128502942685,
+                        "p90AbsolutePercent": 0.48354256351709196,
+                        "withinFivePercent": 95
+                      },
+                      "j9l9ad010": {
+                        "medianAbsolutePercent": 0.32965650434218696,
+                        "medianSignedPercent": 0.32965650434218696,
+                        "p90AbsolutePercent": 0.5151451273028053,
+                        "withinFivePercent": 95
+                      }
+                    },
+                    "isolatedSourceCount": 95,
+                    "radius": 6
+                  },
+                  {
+                    "annulus": [
+                      16,
+                      22
+                    ],
+                    "crossVisitByProduct": {
+                      "DRC": {
+                        "medianAbsolutePercent": 0.3810723721229709,
+                        "medianSignedPercent": 0.11552085360714412,
+                        "p90AbsolutePercent": 1.717191326656498,
+                        "withinFivePercent": 93
+                      },
+                      "DRZ": {
+                        "medianAbsolutePercent": 0.37323208862190693,
+                        "medianSignedPercent": 0.0807085084516088,
+                        "p90AbsolutePercent": 1.7662152361064065,
+                        "withinFivePercent": 93
+                      }
+                    },
+                    "drcMinusDrzByVisit": {
+                      "j9l9ab010": {
+                        "medianAbsolutePercent": 0.21924153218899758,
+                        "medianSignedPercent": 0.21924153218899758,
+                        "p90AbsolutePercent": 0.35412038138542556,
+                        "withinFivePercent": 95
+                      },
+                      "j9l9ad010": {
+                        "medianAbsolutePercent": 0.24145003150343072,
+                        "medianSignedPercent": 0.24145003150343072,
+                        "p90AbsolutePercent": 0.42390680242063966,
+                        "withinFivePercent": 95
+                      }
+                    },
+                    "isolatedSourceCount": 95,
+                    "radius": 12
+                  },
+                  {
+                    "annulus": [
+                      20,
+                      28
+                    ],
+                    "crossVisitByProduct": {
+                      "DRC": {
+                        "medianAbsolutePercent": 0.4285134937041161,
+                        "medianSignedPercent": 0.06912130154376987,
+                        "p90AbsolutePercent": 1.7037119562408083,
+                        "withinFivePercent": 93
+                      },
+                      "DRZ": {
+                        "medianAbsolutePercent": 0.3340431169056531,
+                        "medianSignedPercent": 0.07386971552936848,
+                        "p90AbsolutePercent": 1.684698168501773,
+                        "withinFivePercent": 93
+                      }
+                    },
+                    "drcMinusDrzByVisit": {
+                      "j9l9ab010": {
+                        "medianAbsolutePercent": 0.1974926659244863,
+                        "medianSignedPercent": 0.1974926659244863,
+                        "p90AbsolutePercent": 0.34640479139869096,
+                        "withinFivePercent": 95
+                      },
+                      "j9l9ad010": {
+                        "medianAbsolutePercent": 0.23031437970945962,
+                        "medianSignedPercent": 0.23031437970945962,
+                        "p90AbsolutePercent": 0.3955441022405976,
+                        "withinFivePercent": 95
+                      }
+                    },
+                    "isolatedSourceCount": 95,
+                    "radius": 12
+                  }
+                ],
+                "pairedCatalogIsolatedSources": 95
+              }
+            },
+            {
+              "archiveSha256": "290185383062f6b9c83d1209eae8530617ec84deb4477136e6edfa22b634ee81",
+              "centroidsProvided": true,
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/e145a4f820d10315c3257148a9b79306e8b40e20",
+              "kind": "REAL_BACKGROUND_INJECTED_PAIR_FLUX",
+              "observedBlendsQualified": false,
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "realSkyStamps": 55,
+              "reportSha256": "9a4d331d29d2920080fa084c255025b380f4c447cdfc196acfb955143211f9b4",
+              "scope": "Moffat and Gaussian injections on backgrounds from two NGC 288 mosaics"
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        }
+      ],
+      "status": "INCOMPLETE_AS_RECORDED_IN_CURRENT_KNOWLEDGE"
+    },
+    {
+      "id": "NOISE_FLUX",
+      "requirements": [
+        {
+          "axis": "Poisson-dominated, read-noise-dominated and mixed regimes",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "archiveSha256": [
+                "7dbc96637c0899df721b7ea94911a32aef0263cb415947650a44875ae2643ffe",
+                "eeb1abde18be512276ecb27660645b49c3a8005d80099fdf78950b158417d7f7",
+                "4c8940f2ed3292cff76fec434b135f818f2ea53fec4a2f585bc8100a3cd152f7"
+              ],
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/a05e6a1291e1dffb3c5e82552db842de2b377f70",
+              "kind": "DECAM_S12_DARK_FLAT_AND_SHORT_SKY_NOISE_REGIMES",
+              "lagVarianceRanges": {
+                "g": {
+                  "ampExposures": 6,
+                  "nominalVarianceAdu2Range": [
+                    5.078945137130285,
+                    5.956364218804701
+                  ],
+                  "ratiosRangeByLag": {
+                    "1": {
+                      "xRatioToNominal": [
+                        0.9899388193911645,
+                        1.0193113623695909
+                      ],
+                      "yRatioToNominal": [
+                        0.9988183219239891,
+                        1.0393264131411455
+                      ]
+                    },
+                    "2": {
+                      "xRatioToNominal": [
+                        0.9865113608244801,
+                        1.008240058253565
+                      ],
+                      "yRatioToNominal": [
+                        1.0034225928400609,
+                        1.0411897682278661
+                      ]
+                    },
+                    "4": {
+                      "xRatioToNominal": [
+                        0.9916850647307441,
+                        1.0110119166676512
+                      ],
+                      "yRatioToNominal": [
+                        1.0152762513897,
+                        1.0392783882442482
+                      ]
+                    },
+                    "8": {
+                      "xRatioToNominal": [
+                        0.9956245686375589,
+                        1.0186436849370524
+                      ],
+                      "yRatioToNominal": [
+                        1.0127267809146954,
+                        1.0514161966548587
+                      ]
+                    }
+                  }
+                },
+                "r": {
+                  "ampExposures": 6,
+                  "nominalVarianceAdu2Range": [
+                    10.456603411390857,
+                    12.583020882970743
+                  ],
+                  "ratiosRangeByLag": {
+                    "1": {
+                      "xRatioToNominal": [
+                        1.0128700753245181,
+                        1.060969642484601
+                      ],
+                      "yRatioToNominal": [
+                        1.0137291033640246,
+                        1.0683919040909087
+                      ]
+                    },
+                    "2": {
+                      "xRatioToNominal": [
+                        1.0070230761535892,
+                        1.066055953258834
+                      ],
+                      "yRatioToNominal": [
+                        1.0126196902232647,
+                        1.0795574534751051
+                      ]
+                    },
+                    "4": {
+                      "xRatioToNominal": [
+                        1.010629543234898,
+                        1.0802410653831505
+                      ],
+                      "yRatioToNominal": [
+                        1.0186509885580106,
+                        1.0922176805692942
+                      ]
+                    },
+                    "8": {
+                      "xRatioToNominal": [
+                        1.0129406374509093,
+                        1.0924905612209046
+                      ],
+                      "yRatioToNominal": [
+                        1.0243003415279512,
+                        1.1138451643544356
+                      ]
+                    }
+                  }
+                },
+                "u": {
+                  "ampExposures": 14,
+                  "nominalVarianceAdu2Range": [
+                    2.756774518699584,
+                    2.9556140312578147
+                  ],
+                  "ratiosRangeByLag": {
+                    "1": {
+                      "xRatioToNominal": [
+                        0.923500905776458,
+                        1.0656952567619598
+                      ],
+                      "yRatioToNominal": [
+                        0.9621189650242976,
+                        1.0997138563249635
+                      ]
+                    },
+                    "2": {
+                      "xRatioToNominal": [
+                        0.9008480749336005,
+                        1.0341534093280367
+                      ],
+                      "yRatioToNominal": [
+                        0.9570224009813725,
+                        1.1000155079785003
+                      ]
+                    },
+                    "4": {
+                      "xRatioToNominal": [
+                        0.9064074815413677,
+                        1.0342056871845726
+                      ],
+                      "yRatioToNominal": [
+                        0.9664038518196959,
+                        1.1003435805343054
+                      ]
+                    },
+                    "8": {
+                      "xRatioToNominal": [
+                        0.906683627267327,
+                        1.0362564620209593
+                      ],
+                      "yRatioToNominal": [
+                        0.9640340345899984,
+                        1.0985160972948098
+                      ]
+                    }
+                  }
+                }
+              },
+              "mixedNominalFrames": 3,
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "scope": "Paired dark/flat aperture variance and within-frame differences on 13 short sky exposures. Nominal header classification only; no independent time-pair noise-component estimate in mixed regime.",
+              "shortSkyFrames": 13
+            }
+          ],
+          "incrementalOfflineControls": [
+            "N6_FLAT_NOISE"
+          ],
+          "status": "COMPLETION_NOT_PROVEN"
+        },
+        {
+          "axis": "Spatially varying exposure/noise",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "archiveSha256": "5dc009748d92b78f76ca84f5d85131d1dce5433887e7e28c1c1045018c014263",
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/f70971c3dbb4fd7d1c9232a8ed3c390174297312",
+              "kind": "NGC288_LOCAL_VARIANCE_VS_CONTEXT_EXPOSURE",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "productSummary": {
+                "j9l9ab010/DRC": {
+                  "400": {
+                    "medianRobustVarianceRatio": 1.2982885883335946,
+                    "medianWeightRatio": 0.7552197243718681,
+                    "nominalInverseExposureRatio": 1.325,
+                    "windows": 214
+                  },
+                  "520": {
+                    "medianRobustVarianceRatio": null,
+                    "medianWeightRatio": null,
+                    "nominalInverseExposureRatio": 1.0192307692307692,
+                    "windows": 0
+                  }
+                },
+                "j9l9ab010/DRZ": {
+                  "400": {
+                    "medianRobustVarianceRatio": 1.3019059366262506,
+                    "medianWeightRatio": 0.7552219673805327,
+                    "nominalInverseExposureRatio": 1.325,
+                    "windows": 214
+                  },
+                  "520": {
+                    "medianRobustVarianceRatio": null,
+                    "medianWeightRatio": null,
+                    "nominalInverseExposureRatio": 1.0192307692307692,
+                    "windows": 0
+                  }
+                },
+                "j9l9ad010/DRC": {
+                  "400": {
+                    "medianRobustVarianceRatio": 1.2604880603896804,
+                    "medianWeightRatio": 0.7552088650030799,
+                    "nominalInverseExposureRatio": 1.325,
+                    "windows": 239
+                  },
+                  "520": {
+                    "medianRobustVarianceRatio": null,
+                    "medianWeightRatio": null,
+                    "nominalInverseExposureRatio": 1.0192307692307692,
+                    "windows": 0
+                  }
+                },
+                "j9l9ad010/DRZ": {
+                  "400": {
+                    "medianRobustVarianceRatio": 1.2527962495627585,
+                    "medianWeightRatio": 0.7551951581612911,
+                    "nominalInverseExposureRatio": 1.325,
+                    "windows": 245
+                  },
+                  "520": {
+                    "medianRobustVarianceRatio": null,
+                    "medianWeightRatio": null,
+                    "nominalInverseExposureRatio": 1.0192307692307692,
+                    "windows": 0
+                  }
+                }
+              },
+              "scope": "Four published products, comparison within matched windows of same image between pixels with 400 s and 530 s constituent integrations. Work does not infer a complete drizzle variance model."
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        },
+        {
+          "axis": "Independent and resampled correlated noise",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "archiveSha256": "b0520acb21ab1146934820ba425f108fb3668643dc05ac6d7231d2205bf7f551",
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/38bc6b4806b7bfe684a628e4f793db3867ce51be",
+              "githubChecks": [
+                {
+                  "conclusion": "success",
+                  "head_sha": "38bc6b4806b7bfe684a628e4f793db3867ce51be",
+                  "id": 149778000902,
+                  "name": "F6 real forecast values + governed setup evidence + read-only portal"
+                },
+                {
+                  "conclusion": "success",
+                  "head_sha": "38bc6b4806b7bfe684a628e4f793db3867ce51be",
+                  "id": 149778001015,
+                  "name": "F4-C bounded acquisition evidence reconciliation"
+                },
+                {
+                  "conclusion": "success",
+                  "head_sha": "38bc6b4806b7bfe684a628e4f793db3867ce51be",
+                  "id": 149778001229,
+                  "name": "portal"
+                },
+                {
+                  "conclusion": "success",
+                  "head_sha": "38bc6b4806b7bfe684a628e4f793db3867ce51be",
+                  "id": 149778001502,
+                  "name": "build-word"
+                },
+                {
+                  "conclusion": "success",
+                  "head_sha": "38bc6b4806b7bfe684a628e4f793db3867ce51be",
+                  "id": 149778001557,
+                  "name": "F4-D sanitized read-only forecast projection"
+                },
+                {
+                  "conclusion": "success",
+                  "head_sha": "38bc6b4806b7bfe684a628e4f793db3867ce51be",
+                  "id": 149778002346,
+                  "name": "Validate MkDocs artifact"
+                }
+              ],
+              "kind": "ARCHIVAL_NATIVE_PIXEL_NOISE_SCREEN",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "reportSha256": "2a36f0ca33fc96571a125dab227081d5b42fe7d8f3b680f0e27e8bc9397bea43",
+              "resampledNoiseQualified": false,
+              "scope": "Two MAST detector exposures, DQ-zero common support, native pixels only",
+              "summary": [
+                {
+                  "axis": "x",
+                  "flcMedianMadSigma": 1.0233959124502685,
+                  "flcMinusFltMedianMadSigma": 0.046278577759259386,
+                  "fltMedianMadSigma": 1.0053782447414281,
+                  "lag": 1,
+                  "windows": 64
+                },
+                {
+                  "axis": "x",
+                  "flcMedianMadSigma": 1.0406415823314497,
+                  "flcMinusFltMedianMadSigma": 0.05065174591252332,
+                  "fltMedianMadSigma": 1.0217433573858736,
+                  "lag": 4,
+                  "windows": 64
+                },
+                {
+                  "axis": "y",
+                  "flcMedianMadSigma": 1.0129787580488783,
+                  "flcMinusFltMedianMadSigma": 0.013167899924871522,
+                  "fltMedianMadSigma": 1.006181906174054,
+                  "lag": 1,
+                  "windows": 64
+                },
+                {
+                  "axis": "y",
+                  "flcMedianMadSigma": 1.0323378603476774,
+                  "flcMinusFltMedianMadSigma": 0.03449784059357074,
+                  "fltMedianMadSigma": 1.0128129133998396,
+                  "lag": 4,
+                  "windows": 64
+                }
+              ]
+            },
+            {
+              "adjacentCorrelation": [
+                0.465,
+                0.522
+              ],
+              "adjacentCorrelationStricterSky": [
+                0.386,
+                0.444
+              ],
+              "archiveSha256": [
+                "1ab28c61290a94427de4bdf72a8268a506c382408b1aec151352fe10330ca429",
+                "5b901b6741031e676a33cff62e080c09f2adc51cd7ea0ef6f43b1d1d68358396"
+              ],
+              "calibratedUncertaintiesQualified": false,
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/380c73938f2ba75b1246a652b4ff2068bc34e043",
+              "kind": "ARCHIVAL_DRIZZLED_BACKGROUND_COVARIANCE",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "scope": "Two ACS associations with distinct exposures in the same NGC 288 field",
+              "windows": 125
+            },
+            {
+              "archiveSha256": "cebca86b2fe7495fa7fcdc71a19e710f029c35f284cc63ed3272ad1e2f88fb26",
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/34a5ad9185f1733d81918dd5ce5ed2c59ebf580d",
+              "interpolated": false,
+              "kind": "CROSS_VISIT_NEAREST_PIXEL_COVARIANCE_CONTROL",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "reportSha256": "2ac38cbc14934d54aa8e2924f4f6fc042c19ec05c4db730e6dd704781be78385",
+              "sameSkyField": true,
+              "scope": "Ten distinct exposures of one NGC 288 field",
+              "summary": {
+                "0.2": {
+                  "matchedSamples": 76291,
+                  "measuredWindows": 51,
+                  "variants": {
+                    "DRC": {
+                      "adjacent": [],
+                      "medianShuffledCorrelation": -0.002528698366735163,
+                      "medianZeroLagCorrelation": 0.22110896515760925
+                    },
+                    "DRZ": {
+                      "adjacent": [],
+                      "medianShuffledCorrelation": -0.0019642613765193076,
+                      "medianZeroLagCorrelation": 0.2325959438071639
+                    }
+                  }
+                },
+                "0.32": {
+                  "matchedSamples": 209505,
+                  "measuredWindows": 58,
+                  "variants": {
+                    "DRC": {
+                      "adjacent": [
+                        {
+                          "axis": "x",
+                          "medianCrossVisitCovariance": 0.0001298750966017289,
+                          "medianWithinVisitCovariance": 0.0003058824560703647,
+                          "windows": 58
+                        },
+                        {
+                          "axis": "y",
+                          "medianCrossVisitCovariance": 0.0001529977433181854,
+                          "medianWithinVisitCovariance": 0.00029641820332197564,
+                          "windows": 58
+                        }
+                      ],
+                      "medianShuffledCorrelation": 0.0006985748514818269,
+                      "medianZeroLagCorrelation": 0.23769461854417082
+                    },
+                    "DRZ": {
+                      "adjacent": [
+                        {
+                          "axis": "x",
+                          "medianCrossVisitCovariance": 0.0001305192407038664,
+                          "medianWithinVisitCovariance": 0.00033037767681683486,
+                          "windows": 58
+                        },
+                        {
+                          "axis": "y",
+                          "medianCrossVisitCovariance": 0.00015275131101391204,
+                          "medianWithinVisitCovariance": 0.0003074669882281183,
+                          "windows": 58
+                        }
+                      ],
+                      "medianShuffledCorrelation": -0.0006500085057196913,
+                      "medianZeroLagCorrelation": 0.24945562765500118
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        }
+      ],
+      "status": "INCOMPLETE_AS_RECORDED_IN_CURRENT_KNOWLEDGE"
+    },
+    {
+      "id": "DIFFUSE_BACKGROUND",
+      "requirements": [
+        {
+          "axis": "Analytic low-contrast filaments and broad diffuse components",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "archiveSha256": "d5171032b988b5afa7c3e558a131447f92cd58254d1ece4aa0c73240ccbaadbf",
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/72deaa38ab3a129e635fa332417fe4c094d14732",
+              "kind": "ARCHIVAL_FAINT_FEATURE_INJECTION_AND_BLANK_TRANSFER",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "reportSha256": "9359ffcedb124f49abc23765fb3fd41949b4f0b46e96abd7f6eabcdf0c73ca4b",
+              "summary": [
+                {
+                  "injectedAboveThreshold": 7,
+                  "medianRetainedFlux": 0.7121968757770223,
+                  "medianRetainedTemplateAmplitude": 0.8553143916056115,
+                  "model": "plane",
+                  "nullAboveThreshold": 2,
+                  "otherVisitEmpiricalThreshold": 0.4468958701829567,
+                  "peakInPixelSigma": 0.25,
+                  "shape": "filament",
+                  "stampAngleCases": 52,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "injectedAboveThreshold": 41,
+                  "medianRetainedFlux": 0.7151752369436719,
+                  "medianRetainedTemplateAmplitude": 0.8565795130236198,
+                  "model": "plane",
+                  "nullAboveThreshold": 2,
+                  "otherVisitEmpiricalThreshold": 0.4468958701829567,
+                  "peakInPixelSigma": 0.75,
+                  "shape": "filament",
+                  "stampAngleCases": 52,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "injectedAboveThreshold": 52,
+                  "medianRetainedFlux": 0.723522463034413,
+                  "medianRetainedTemplateAmplitude": 0.8610107773094451,
+                  "model": "plane",
+                  "nullAboveThreshold": 2,
+                  "otherVisitEmpiricalThreshold": 0.4468958701829567,
+                  "peakInPixelSigma": 1.5,
+                  "shape": "filament",
+                  "stampAngleCases": 52,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "injectedAboveThreshold": 10,
+                  "medianRetainedFlux": 0.42867290679528597,
+                  "medianRetainedTemplateAmplitude": 0.6699430796445263,
+                  "model": "quadratic",
+                  "nullAboveThreshold": 6,
+                  "otherVisitEmpiricalThreshold": 0.35753270387511277,
+                  "peakInPixelSigma": 0.25,
+                  "shape": "filament",
+                  "stampAngleCases": 52,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "injectedAboveThreshold": 44,
+                  "medianRetainedFlux": 0.4356481753320598,
+                  "medianRetainedTemplateAmplitude": 0.6725805118631072,
+                  "model": "quadratic",
+                  "nullAboveThreshold": 6,
+                  "otherVisitEmpiricalThreshold": 0.35753270387511277,
+                  "peakInPixelSigma": 0.75,
+                  "shape": "filament",
+                  "stampAngleCases": 52,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "injectedAboveThreshold": 52,
+                  "medianRetainedFlux": 0.44799913681119286,
+                  "medianRetainedTemplateAmplitude": 0.6791209183145168,
+                  "model": "quadratic",
+                  "nullAboveThreshold": 6,
+                  "otherVisitEmpiricalThreshold": 0.35753270387511277,
+                  "peakInPixelSigma": 1.5,
+                  "shape": "filament",
+                  "stampAngleCases": 52,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "injectedAboveThreshold": 13,
+                  "medianRetainedFlux": 0.009331452311394487,
+                  "medianRetainedTemplateAmplitude": 0.4358377057254971,
+                  "model": "plane",
+                  "nullAboveThreshold": 2,
+                  "otherVisitEmpiricalThreshold": 0.1733358135442609,
+                  "peakInPixelSigma": 0.25,
+                  "shape": "broad",
+                  "stampAngleCases": 52,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "injectedAboveThreshold": 46,
+                  "medianRetainedFlux": 0.011374693190456982,
+                  "medianRetainedTemplateAmplitude": 0.43588933676890274,
+                  "model": "plane",
+                  "nullAboveThreshold": 2,
+                  "otherVisitEmpiricalThreshold": 0.1733358135442609,
+                  "peakInPixelSigma": 0.75,
+                  "shape": "broad",
+                  "stampAngleCases": 52,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "injectedAboveThreshold": 52,
+                  "medianRetainedFlux": 0.017709652190780696,
+                  "medianRetainedTemplateAmplitude": 0.44208381407949837,
+                  "model": "plane",
+                  "nullAboveThreshold": 2,
+                  "otherVisitEmpiricalThreshold": 0.1733358135442609,
+                  "peakInPixelSigma": 1.5,
+                  "shape": "broad",
+                  "stampAngleCases": 52,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "injectedAboveThreshold": 7,
+                  "medianRetainedFlux": -0.016596455844092462,
+                  "medianRetainedTemplateAmplitude": 0.09608062621314672,
+                  "model": "quadratic",
+                  "nullAboveThreshold": 3,
+                  "otherVisitEmpiricalThreshold": 0.09097921374215946,
+                  "peakInPixelSigma": 0.25,
+                  "shape": "broad",
+                  "stampAngleCases": 52,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "injectedAboveThreshold": 28,
+                  "medianRetainedFlux": -0.0166301684989813,
+                  "medianRetainedTemplateAmplitude": 0.0966356211608772,
+                  "model": "quadratic",
+                  "nullAboveThreshold": 3,
+                  "otherVisitEmpiricalThreshold": 0.09097921374215946,
+                  "peakInPixelSigma": 0.75,
+                  "shape": "broad",
+                  "stampAngleCases": 52,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "injectedAboveThreshold": 50,
+                  "medianRetainedFlux": -0.013868573007715554,
+                  "medianRetainedTemplateAmplitude": 0.09740627327509249,
+                  "model": "quadratic",
+                  "nullAboveThreshold": 3,
+                  "otherVisitEmpiricalThreshold": 0.09097921374215946,
+                  "peakInPixelSigma": 1.5,
+                  "shape": "broad",
+                  "stampAngleCases": 52,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "injectedAboveThreshold": 9,
+                  "medianRetainedFlux": 0.7074827715709494,
+                  "medianRetainedTemplateAmplitude": 0.8548238384783631,
+                  "model": "plane",
+                  "nullAboveThreshold": 3,
+                  "otherVisitEmpiricalThreshold": 0.42184197920753774,
+                  "peakInPixelSigma": 0.25,
+                  "shape": "filament",
+                  "stampAngleCases": 58,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "injectedAboveThreshold": 32,
+                  "medianRetainedFlux": 0.7087689964554265,
+                  "medianRetainedTemplateAmplitude": 0.8544468636404374,
+                  "model": "plane",
+                  "nullAboveThreshold": 3,
+                  "otherVisitEmpiricalThreshold": 0.42184197920753774,
+                  "peakInPixelSigma": 0.75,
+                  "shape": "filament",
+                  "stampAngleCases": 58,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "injectedAboveThreshold": 58,
+                  "medianRetainedFlux": 0.7164944774549644,
+                  "medianRetainedTemplateAmplitude": 0.8570099094769317,
+                  "model": "plane",
+                  "nullAboveThreshold": 3,
+                  "otherVisitEmpiricalThreshold": 0.42184197920753774,
+                  "peakInPixelSigma": 1.5,
+                  "shape": "filament",
+                  "stampAngleCases": 58,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "injectedAboveThreshold": 4,
+                  "medianRetainedFlux": 0.42442520940517553,
+                  "medianRetainedTemplateAmplitude": 0.6668779256294723,
+                  "model": "quadratic",
+                  "nullAboveThreshold": 0,
+                  "otherVisitEmpiricalThreshold": 0.4713843701094389,
+                  "peakInPixelSigma": 0.25,
+                  "shape": "filament",
+                  "stampAngleCases": 58,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "injectedAboveThreshold": 27,
+                  "medianRetainedFlux": 0.42525581775524035,
+                  "medianRetainedTemplateAmplitude": 0.6696186744872048,
+                  "model": "quadratic",
+                  "nullAboveThreshold": 0,
+                  "otherVisitEmpiricalThreshold": 0.4713843701094389,
+                  "peakInPixelSigma": 0.75,
+                  "shape": "filament",
+                  "stampAngleCases": 58,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "injectedAboveThreshold": 57,
+                  "medianRetainedFlux": 0.4359983740227751,
+                  "medianRetainedTemplateAmplitude": 0.6757163404074804,
+                  "model": "quadratic",
+                  "nullAboveThreshold": 0,
+                  "otherVisitEmpiricalThreshold": 0.4713843701094389,
+                  "peakInPixelSigma": 1.5,
+                  "shape": "filament",
+                  "stampAngleCases": 58,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "injectedAboveThreshold": 17,
+                  "medianRetainedFlux": 0.010609439983980708,
+                  "medianRetainedTemplateAmplitude": 0.43715278460688745,
+                  "model": "plane",
+                  "nullAboveThreshold": 5,
+                  "otherVisitEmpiricalThreshold": 0.1173060530866844,
+                  "peakInPixelSigma": 0.25,
+                  "shape": "broad",
+                  "stampAngleCases": 58,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "injectedAboveThreshold": 47,
+                  "medianRetainedFlux": 0.010582351386682433,
+                  "medianRetainedTemplateAmplitude": 0.4373277079553163,
+                  "model": "plane",
+                  "nullAboveThreshold": 5,
+                  "otherVisitEmpiricalThreshold": 0.1173060530866844,
+                  "peakInPixelSigma": 0.75,
+                  "shape": "broad",
+                  "stampAngleCases": 58,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "injectedAboveThreshold": 58,
+                  "medianRetainedFlux": 0.014340017195681676,
+                  "medianRetainedTemplateAmplitude": 0.43943795566143096,
+                  "model": "plane",
+                  "nullAboveThreshold": 5,
+                  "otherVisitEmpiricalThreshold": 0.1173060530866844,
+                  "peakInPixelSigma": 1.5,
+                  "shape": "broad",
+                  "stampAngleCases": 58,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "injectedAboveThreshold": 3,
+                  "medianRetainedFlux": -0.01937221387063292,
+                  "medianRetainedTemplateAmplitude": 0.09693464277008469,
+                  "model": "quadratic",
+                  "nullAboveThreshold": 2,
+                  "otherVisitEmpiricalThreshold": 0.09657388252799443,
+                  "peakInPixelSigma": 0.25,
+                  "shape": "broad",
+                  "stampAngleCases": 58,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "injectedAboveThreshold": 15,
+                  "medianRetainedFlux": -0.01792032429950849,
+                  "medianRetainedTemplateAmplitude": 0.09662321097784549,
+                  "model": "quadratic",
+                  "nullAboveThreshold": 2,
+                  "otherVisitEmpiricalThreshold": 0.09657388252799443,
+                  "peakInPixelSigma": 0.75,
+                  "shape": "broad",
+                  "stampAngleCases": 58,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "injectedAboveThreshold": 54,
+                  "medianRetainedFlux": -0.017486720430073856,
+                  "medianRetainedTemplateAmplitude": 0.09758211442903944,
+                  "model": "quadratic",
+                  "nullAboveThreshold": 2,
+                  "otherVisitEmpiricalThreshold": 0.09657388252799443,
+                  "peakInPixelSigma": 1.5,
+                  "shape": "broad",
+                  "stampAngleCases": 58,
+                  "visit": "j9l9ad010"
+                }
+              ]
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        },
+        {
+          "axis": "Additive gradients and multiplicative sensitivity variation separately",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "archiveSha256": "bfebafb91695d08d9bd3cdf2ba6d65e85ea7b107f3279239428d1321e6e87b0d",
+              "cases": 40,
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/26c05658c7897a70756469df00e71edaf193ec04",
+              "exactCollinearity": [
+                {
+                  "condition": null,
+                  "design": "oneLevelRepeated",
+                  "exposure": "728257",
+                  "p95ErrorsAt30Adu": null,
+                  "rank": 1
+                },
+                {
+                  "condition": 200.005000125,
+                  "design": "narrowPair",
+                  "exposure": "728257",
+                  "p95ErrorsAt30Adu": [
+                    260.8795606289738,
+                    261.6434016871303
+                  ],
+                  "rank": 2
+                },
+                {
+                  "condition": 20.050124999218756,
+                  "design": "mediumPair",
+                  "exposure": "728257",
+                  "p95ErrorsAt30Adu": [
+                    25.088661406746617,
+                    25.806027584363513
+                  ],
+                  "rank": 2
+                },
+                {
+                  "condition": 8.12695264839553,
+                  "design": "widePair",
+                  "exposure": "728257",
+                  "p95ErrorsAt30Adu": [
+                    10.428523174256583,
+                    10.00958774104137
+                  ],
+                  "rank": 2
+                },
+                {
+                  "condition": 2.6180339887498953,
+                  "design": "darkAndFlat",
+                  "exposure": "728257",
+                  "p95ErrorsAt30Adu": [
+                    3.231567386655269,
+                    5.033542564207498
+                  ],
+                  "rank": 2
+                },
+                {
+                  "condition": null,
+                  "design": "oneLevelRepeated",
+                  "exposure": "819787",
+                  "p95ErrorsAt30Adu": null,
+                  "rank": 1
+                },
+                {
+                  "condition": 200.00500012500015,
+                  "design": "narrowPair",
+                  "exposure": "819787",
+                  "p95ErrorsAt30Adu": [
+                    291.2233340915898,
+                    289.9961815063115
+                  ],
+                  "rank": 2
+                },
+                {
+                  "condition": 20.050124999218756,
+                  "design": "mediumPair",
+                  "exposure": "819787",
+                  "p95ErrorsAt30Adu": [
+                    23.800367082190238,
+                    23.890778083223783
+                  ],
+                  "rank": 2
+                },
+                {
+                  "condition": 8.126952648395534,
+                  "design": "widePair",
+                  "exposure": "819787",
+                  "p95ErrorsAt30Adu": [
+                    10.299322962623753,
+                    10.110231009867677
+                  ],
+                  "rank": 2
+                },
+                {
+                  "condition": 2.6180339887498953,
+                  "design": "darkAndFlat",
+                  "exposure": "819787",
+                  "p95ErrorsAt30Adu": [
+                    3.963171133427724,
+                    5.135186219856182
+                  ],
+                  "rank": 2
+                }
+              ],
+              "kind": "DECam_COLLINEAR_SPATIAL_MAP_IDENTIFIABILITY_CONTROL",
+              "nativeExecutions": 0,
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "physicalGainQualified": false,
+              "scope": "Two backgrounds derived from fixed DECam residual grids, known spatial templates and simulated illumination/noise"
+            },
+            {
+              "archiveSha256": [
+                "1275ed35108cc9ea0ae47f4f6f47fe60e55353364232ac49d178eb1cc7ef6124",
+                "ae979481425ead876f46be01c3df05ee271a0edcd5dd2f8c0faa483a8c7484fd"
+              ],
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/fbc6512850c66b56f4cad55279bd3908b654691e",
+              "kind": "DECam_S12_LAMP_REFERENCE_HOLDOUT",
+              "maxAbsoluteLevelErrorPercent": {
+                "A": 2.768318086310728,
+                "B": 2.762143799012051
+              },
+              "medianAbsoluteLevelErrorPercent": {
+                "A": 0.10720768294310568,
+                "B": 0.10254638437446895
+              },
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "reportSha256": "1e57a05cf8dc1e43faebdc90473838ec0238853598dda8297cd2d7d730849fbb",
+              "scope": "Eight duration pairs, 16 holdout interpolations, one CCD and two nights; no absolute gain or native qualification"
+            }
+          ],
+          "incrementalOfflineControls": [
+            "MGC_ADDITIVE_MULTIPLICATIVE"
+          ],
+          "status": "COMPLETION_NOT_PROVEN"
+        },
+        {
+          "axis": "Contaminated background samples and field edges",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "absoluteFluxQualified": false,
+              "archiveSha256": "2fa39c031f7bd76dd1c9aa73b98363aabd22bb14db003e81f3023950b0616bb3",
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/e23d79d3c5e274d2a02903ba9f89a0696d576145",
+              "fieldEdgesQualified": false,
+              "gaiaSources": 43,
+              "kind": "ACS_F606W_WIDE_BACKGROUND_SENSITIVITY",
+              "localAnnulusPixels": [
+                16,
+                22
+              ],
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "scope": "Matched apertures with paired local-versus-wide background estimates on four mosaics, retaining common geometric support",
+              "summary": [
+                {
+                  "medianFarMinusLocalFluxPercent": {
+                    "constant": 0.19059313559672597,
+                    "plane": 0.16809313532208267
+                  },
+                  "medianFarRatioBounds": {
+                    "constant": [
+                      0.9654691669807807,
+                      0.9654691669807807
+                    ],
+                    "plane": [
+                      0.9644440578319583,
+                      0.9644440578319583
+                    ]
+                  },
+                  "medianLocalRatioBounds": [
+                    0.9636484007243644,
+                    0.9636484007243644
+                  ],
+                  "pairedSources": 43,
+                  "product": "DRZ",
+                  "radius": 6,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "medianFarMinusLocalFluxPercent": {
+                    "constant": 0.7199947000657115,
+                    "plane": 0.6474870467799887
+                  },
+                  "medianFarRatioBounds": {
+                    "constant": [
+                      0.9541069139221112,
+                      0.9864318476178329
+                    ],
+                    "plane": [
+                      0.9535687785658581,
+                      0.9858754803533352
+                    ]
+                  },
+                  "medianLocalRatioBounds": [
+                    0.9488768406324654,
+                    0.9810245805883192
+                  ],
+                  "pairedSources": 43,
+                  "product": "DRZ",
+                  "radius": 12,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "medianFarMinusLocalFluxPercent": {
+                    "constant": 0.18693437227533782,
+                    "plane": 0.16558281117453214
+                  },
+                  "medianFarRatioBounds": {
+                    "constant": [
+                      0.9671468066495295,
+                      0.9671468066495295
+                    ],
+                    "plane": [
+                      0.9669506250831301,
+                      0.9669506250831301
+                    ]
+                  },
+                  "medianLocalRatioBounds": [
+                    0.9652258236632962,
+                    0.9652258236632962
+                  ],
+                  "pairedSources": 43,
+                  "product": "DRC",
+                  "radius": 6,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "medianFarMinusLocalFluxPercent": {
+                    "constant": 0.7110805937376745,
+                    "plane": 0.6347271071252432
+                  },
+                  "medianFarRatioBounds": {
+                    "constant": [
+                      0.9547412579048048,
+                      0.9870876830360057
+                    ],
+                    "plane": [
+                      0.9542745326701421,
+                      0.9866051452524092
+                    ]
+                  },
+                  "medianLocalRatioBounds": [
+                    0.9494536864140886,
+                    0.9816209697789374
+                  ],
+                  "pairedSources": 43,
+                  "product": "DRC",
+                  "radius": 12,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "medianFarMinusLocalFluxPercent": {
+                    "constant": 0.19259651613300116,
+                    "plane": 0.17166433737358527
+                  },
+                  "medianFarRatioBounds": {
+                    "constant": [
+                      0.9637710913410306,
+                      0.9637710913410306
+                    ],
+                    "plane": [
+                      0.9637099779699551,
+                      0.9637099779699551
+                    ]
+                  },
+                  "medianLocalRatioBounds": [
+                    0.9614206525984808,
+                    0.9614206525984808
+                  ],
+                  "pairedSources": 43,
+                  "product": "DRZ",
+                  "radius": 6,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "medianFarMinusLocalFluxPercent": {
+                    "constant": 0.7148606860627961,
+                    "plane": 0.6419179220105349
+                  },
+                  "medianFarRatioBounds": {
+                    "constant": [
+                      0.9548505989436625,
+                      0.9872007285253603
+                    ],
+                    "plane": [
+                      0.9544753429474397,
+                      0.9868127589380087
+                    ]
+                  },
+                  "medianLocalRatioBounds": [
+                    0.9474743666404677,
+                    0.9795745910840244
+                  ],
+                  "pairedSources": 43,
+                  "product": "DRZ",
+                  "radius": 12,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "medianFarMinusLocalFluxPercent": {
+                    "constant": 0.18846868613565368,
+                    "plane": 0.1686508622274636
+                  },
+                  "medianFarRatioBounds": {
+                    "constant": [
+                      0.9679222149954387,
+                      0.9679222149954387
+                    ],
+                    "plane": [
+                      0.9677802366073096,
+                      0.9677802366073096
+                    ]
+                  },
+                  "medianLocalRatioBounds": [
+                    0.9659977977882609,
+                    0.9659977977882609
+                  ],
+                  "pairedSources": 43,
+                  "product": "DRC",
+                  "radius": 6,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "medianFarMinusLocalFluxPercent": {
+                    "constant": 0.703563711615118,
+                    "plane": 0.6397785137368944
+                  },
+                  "medianFarRatioBounds": {
+                    "constant": [
+                      0.9567640771591395,
+                      0.989179034964531
+                    ],
+                    "plane": [
+                      0.9562481832409252,
+                      0.9886456626731314
+                    ]
+                  },
+                  "medianLocalRatioBounds": [
+                    0.9504547229869758,
+                    0.9826559212521082
+                  ],
+                  "pairedSources": 43,
+                  "product": "DRC",
+                  "radius": 12,
+                  "visit": "j9l9ad010"
+                }
+              ],
+              "wideAnnulusPixels": [
+                120,
+                160
+              ]
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        }
+      ],
+      "status": "INCOMPLETE_AS_RECORDED_IN_CURRENT_KNOWLEDGE"
+    },
+    {
+      "id": "CFA_DITHER_DRIZZLE",
+      "requirements": [
+        {
+          "axis": "Four Bayer patterns",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "archiveSha256": "9d6d9d0d6c60b94c0aaf1d4aebd9a47e906cc3004f78880da1124145c27232be",
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/1fad79426cec8427bc219ad7cb4b5ece875f8b5b",
+              "kind": "ANALYTIC_FOUR_BAYER_MISSING_PHASE",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "reportSha256": "ed5e36a7c24898cd686547326c1d2a38e80399bea730a6e2c3762573af501325",
+              "summary": [
+                {
+                  "areaCorrectedFluxRange": [
+                    0.8004509642802867,
+                    1.1529518291148722
+                  ],
+                  "cases": 256,
+                  "maxAbsRedBlueBiasMag": 0.3961903699043376,
+                  "redBlueCoverage": 0.75,
+                  "retainedFluxRange": [
+                    0.600338223210215,
+                    0.8647138718361541
+                  ],
+                  "sigma": 0.55
+                },
+                {
+                  "areaCorrectedFluxRange": [
+                    0.9910799287048021,
+                    1.000510961045068
+                  ],
+                  "cases": 256,
+                  "maxAbsRedBlueBiasMag": 0.009541014703903452,
+                  "redBlueCoverage": 0.75,
+                  "retainedFluxRange": [
+                    0.7433099465286016,
+                    0.750383220783801
+                  ],
+                  "sigma": 1.1
+                }
+              ]
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        },
+        {
+          "axis": "Subpixel dither diversity versus repeated identical offsets",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "archiveSha256": "4747540aa13ca493305f72b376b7613950fe1af4be7ba6f10c0fcad7a7c476a8",
+              "changesScientificClosure": false,
+              "kind": "OBSERVED_WCS_SUBPIXEL_DIVERSITY_SCREEN",
+              "pairsUnderThresholdThroughout": 2,
+              "phaseThresholdPixels": 0.1,
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "repeatedPointingControlFraction": 0.0,
+              "reportSha256": "e2a9a6cbda6858900f131192fac1b0af1fcbb9022c480579cf15f21d95bca56a",
+              "sameChipPairCount": 20,
+              "scope": "Fixed pixel-center mesh of a single ACS/WFC association; archived FLT WCS with distortion"
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        },
+        {
+          "axis": "Coverage holes and varying weights",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "allFiveExposures": 928,
+              "archiveSha256": "4747540aa13ca493305f72b376b7613950fe1af4be7ba6f10c0fcad7a7c476a8",
+              "changesScientificClosure": false,
+              "coverageByChip": [
+                {
+                  "1": 0,
+                  "2": 17,
+                  "3": 17,
+                  "4": 62,
+                  "5": 465
+                },
+                {
+                  "1": 0,
+                  "2": 49,
+                  "3": 47,
+                  "4": 2,
+                  "5": 463
+                }
+              ],
+              "kind": "OBSERVED_WCS_GEOMETRIC_COVERAGE_GRID",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "referenceGridPoints": 1122,
+              "reportSha256": "e2a9a6cbda6858900f131192fac1b0af1fcbb9022c480579cf15f21d95bca56a",
+              "scienceWeightsMeasured": false,
+              "scope": "Fixed pixel-center mesh of a single ACS/WFC association; archived FLT WCS with distortion"
+            },
+            {
+              "archiveSha256": [
+                "36012832ca6cc69ca3a6a37e06a5b3c3dfcc2d4c844fbba398e32385ea04c59a"
+              ],
+              "associations": [
+                {
+                  "commonValidPixels": 18561631,
+                  "differentContextPixels": 7588,
+                  "differentPositiveWeightPixels": 329164,
+                  "id": "j9l9ab010"
+                },
+                {
+                  "commonValidPixels": 18560470,
+                  "differentContextPixels": 13744,
+                  "differentPositiveWeightPixels": 243406,
+                  "id": "j9l9ad010"
+                }
+              ],
+              "calibratedUncertaintiesQualified": false,
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/380c73938f2ba75b1246a652b4ff2068bc34e043",
+              "kind": "ARCHIVAL_DRIZZLED_VALID_SUPPORT_CONTEXT_AND_WEIGHTS",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "scope": "Full SCI, WHT and CTX arrays in two aligned DRZ/DRC pairs"
+            }
+          ],
+          "incrementalOfflineControls": [
+            "DRIZZLE_ACS_WEIGHTS"
+          ],
+          "status": "COMPLETION_NOT_PROVEN"
+        },
+        {
+          "axis": "Debayer/registration/drizzle alternatives at matched angular scale",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "alternativesCompared": false,
+              "archivesSha256": [
+                "c7470bfd4142bfe275c0bc71a269d8a651b21452830dee45a78e9928de8f6886",
+                "9454786ee2c920a5460309feacf2bacff8306c7b1a0483f05a30fdb0708194d1"
+              ],
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/f8c10a8b265fbccc75ef14894f81cb6680a1a51b",
+              "commonPlaneMetrics": {
+                "CTX": {
+                  "differentFiniteness": 0,
+                  "differentSamples": 0,
+                  "finitePairs": 19944580,
+                  "maxAbsoluteDifference": 0.0,
+                  "rmsDifference": 0.0
+                },
+                "SCI": {
+                  "differentFiniteness": 0,
+                  "differentSamples": 458,
+                  "finitePairs": 18570054,
+                  "maxAbsoluteDifference": 1.9073486328125e-06,
+                  "rmsDifference": 5.168239973737943e-10
+                },
+                "SCICommonPositiveWeight": {
+                  "differentFiniteness": 0,
+                  "differentSamples": 458,
+                  "finitePairs": 18561631,
+                  "maxAbsoluteDifference": 1.9073486328125e-06,
+                  "rmsDifference": 5.169412477055704e-10
+                },
+                "WHT": {
+                  "differentFiniteness": 0,
+                  "differentSamples": 144,
+                  "finitePairs": 19944580,
+                  "maxAbsoluteDifference": 6.103515625e-05,
+                  "rmsDifference": 1.3819720891411694e-07
+                }
+              },
+              "gaiaApertureMeasurements": 412,
+              "kind": "ARCHIVAL_DRZ_BASELINE_REPLAY",
+              "maximumAbsoluteApertureDifferencePercent": 7.954050573457762e-10,
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "scope": "One ACS/WFC association with archived FLT WCS"
+            },
+            {
+              "allMasksMatch": true,
+              "archiveSha256": "02661aa311e0bdadac2de7f9aea38b1d7344694e2ee6fdb6fddac594bcb8292d",
+              "association": "j9l9ad010",
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/f6fdd719ec935a9eca524a5208799f6b3cfb3211",
+              "diskSha256": "7289381c2e4593a685f2cb7b8ac100097ef1fc62c09ac4b7ffd38f0b25627f51",
+              "flaggedPixelsMatched": 434847,
+              "kind": "NGC288_SECOND_ASSOC_FLT_ASTRODRIZZLE_DQ",
+              "masksCompared": 10,
+              "otherDqBitsMatch": true,
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "pixelsCompared": 83886080,
+              "scope": "Independent NGC 288 association using exact published FLT and archived WCS; masks only, full DRZ comparison pending"
+            },
+            {
+              "archivesSha256": [
+                "0773920f9eef2dab4e28eed8b5b14afd4983e06a8a0955976caf10078b2ecaf3",
+                "ba0cc92d95b56ec1f33ae821889deb75aa55a60d09b0f827fb29fec9b2772aa6"
+              ],
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/bb507b3e610f11e679cda39788287957ecff542f",
+              "kind": "NGC288_RECURRENT_DQ4096_CROSS_FLAG_OVERLAP",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "recurrentPositions": 1797,
+              "sameOtherDqBitInAllTen": 1716,
+              "scope": "Ten FLT exposures from two visits in detector coordinates; archived DQ tags only",
+              "withHotPixelFlagInAnyExposure": 1706
+            },
+            {
+              "archiveSha256": [
+                "355a59b1f45ba81123a41639ef4ccdc3a355cd593e3a18f4f4dc7a69474b73c4",
+                "b2293ce513e4d950305fd4a8881b1eb6ce1b81e40b8852046d356d06fa4cff20"
+              ],
+              "association": "j9l9ad010",
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/52bf956bca18d54352c541b160591c3060de9d41",
+              "commonPositiveWeightPixels": 18560470,
+              "differentCtxSamples": 0,
+              "differentPositiveWeightPixels": 0,
+              "differentSciSamples": 514,
+              "finiteCtxSamples": 19944580,
+              "gaiaApertureMeasurements": 412,
+              "gaiaSources": 103,
+              "kind": "NGC288_SECOND_ASSOC_FLT_DRZ_REPLAY",
+              "maxSciDifferenceElectronsPerSecond": 7.62939453125e-06,
+              "maximumAbsoluteApertureDifferencePercent": 0.0,
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "scope": "Second independent association of the same field, WCS and FITS products; relative aperture agreement only"
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        }
+      ],
+      "status": "INCOMPLETE_AS_RECORDED_IN_CURRENT_KNOWLEDGE"
+    },
+    {
+      "id": "FILTER_COLOR",
+      "requirements": [
+        {
+          "axis": "Broadband response and narrowband channel mappings",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "archiveSha256": "7eb64e8889f717abb3d66c2092dc3c7ae52618782338de984f67abcb95743a55",
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/51126bba24311717711340b0c111949902396c29",
+              "gaiaRequested": 95,
+              "gaiaWithValidatedFlux": 43,
+              "independentAbsoluteFluxScaleQualified": false,
+              "kind": "ACS_BROADBAND_F606W_GAIA_CROSSCHECK",
+              "narrowbandQualified": false,
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "scope": "Public DRZ/DRC products from two ACS/WFC visits and matched Gaia DR3 GSPC flag 1",
+              "summary": [
+                {
+                  "annulus": [
+                    16,
+                    22
+                  ],
+                  "boundsIntersectFivePercent": 29,
+                  "entireBoundsWithinFivePercent": 29,
+                  "medianNominalEeRatioBounds": [
+                    0.9652258236632962,
+                    0.9652258236632962
+                  ],
+                  "medianUnadjustedRatio": 0.8522944022946906,
+                  "product": "DRC",
+                  "radius": 6,
+                  "sources": 43,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "annulus": [
+                    20,
+                    28
+                  ],
+                  "boundsIntersectFivePercent": 29,
+                  "entireBoundsWithinFivePercent": 29,
+                  "medianNominalEeRatioBounds": [
+                    0.9660014473565383,
+                    0.9660014473565383
+                  ],
+                  "medianUnadjustedRatio": 0.8529792780158233,
+                  "product": "DRC",
+                  "radius": 6,
+                  "sources": 43,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "annulus": [
+                    16,
+                    22
+                  ],
+                  "boundsIntersectFivePercent": 32,
+                  "entireBoundsWithinFivePercent": 20,
+                  "medianNominalEeRatioBounds": [
+                    0.9494536864140886,
+                    0.9816209697789374
+                  ],
+                  "medianUnadjustedRatio": 0.8981831873477277,
+                  "product": "DRC",
+                  "radius": 12,
+                  "sources": 43,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "annulus": [
+                    20,
+                    28
+                  ],
+                  "boundsIntersectFivePercent": 32,
+                  "entireBoundsWithinFivePercent": 21,
+                  "medianNominalEeRatioBounds": [
+                    0.951930768449128,
+                    0.9841819748118853
+                  ],
+                  "medianUnadjustedRatio": 0.9005265069528751,
+                  "product": "DRC",
+                  "radius": 12,
+                  "sources": 43,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "annulus": [
+                    16,
+                    22
+                  ],
+                  "boundsIntersectFivePercent": 28,
+                  "entireBoundsWithinFivePercent": 28,
+                  "medianNominalEeRatioBounds": [
+                    0.9636484007243644,
+                    0.9636484007243644
+                  ],
+                  "medianUnadjustedRatio": 0.8509015378396138,
+                  "product": "DRZ",
+                  "radius": 6,
+                  "sources": 43,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "annulus": [
+                    20,
+                    28
+                  ],
+                  "boundsIntersectFivePercent": 28,
+                  "entireBoundsWithinFivePercent": 28,
+                  "medianNominalEeRatioBounds": [
+                    0.9643571750513862,
+                    0.9643571750513862
+                  ],
+                  "medianUnadjustedRatio": 0.851527385570374,
+                  "product": "DRZ",
+                  "radius": 6,
+                  "sources": 43,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "annulus": [
+                    16,
+                    22
+                  ],
+                  "boundsIntersectFivePercent": 32,
+                  "entireBoundsWithinFivePercent": 19,
+                  "medianNominalEeRatioBounds": [
+                    0.9488768406324654,
+                    0.9810245805883192
+                  ],
+                  "medianUnadjustedRatio": 0.8976374912383122,
+                  "product": "DRZ",
+                  "radius": 12,
+                  "sources": 43,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "annulus": [
+                    20,
+                    28
+                  ],
+                  "boundsIntersectFivePercent": 32,
+                  "entireBoundsWithinFivePercent": 21,
+                  "medianNominalEeRatioBounds": [
+                    0.95137803957296,
+                    0.9836105196022077
+                  ],
+                  "medianUnadjustedRatio": 0.9000036254360201,
+                  "product": "DRZ",
+                  "radius": 12,
+                  "sources": 43,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "annulus": [
+                    16,
+                    22
+                  ],
+                  "boundsIntersectFivePercent": 30,
+                  "entireBoundsWithinFivePercent": 30,
+                  "medianNominalEeRatioBounds": [
+                    0.9659977977882609,
+                    0.9659977977882609
+                  ],
+                  "medianUnadjustedRatio": 0.8529760554470344,
+                  "product": "DRC",
+                  "radius": 6,
+                  "sources": 43,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "annulus": [
+                    20,
+                    28
+                  ],
+                  "boundsIntersectFivePercent": 30,
+                  "entireBoundsWithinFivePercent": 30,
+                  "medianNominalEeRatioBounds": [
+                    0.9668497719215594,
+                    0.9668497719215594
+                  ],
+                  "medianUnadjustedRatio": 0.853728348606737,
+                  "product": "DRC",
+                  "radius": 6,
+                  "sources": 43,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "annulus": [
+                    16,
+                    22
+                  ],
+                  "boundsIntersectFivePercent": 35,
+                  "entireBoundsWithinFivePercent": 22,
+                  "medianNominalEeRatioBounds": [
+                    0.9504547229869758,
+                    0.9826559212521082
+                  ],
+                  "medianUnadjustedRatio": 0.899130167945679,
+                  "product": "DRC",
+                  "radius": 12,
+                  "sources": 43,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "annulus": [
+                    20,
+                    28
+                  ],
+                  "boundsIntersectFivePercent": 35,
+                  "entireBoundsWithinFivePercent": 22,
+                  "medianNominalEeRatioBounds": [
+                    0.9525038407863209,
+                    0.9847744627146006
+                  ],
+                  "medianUnadjustedRatio": 0.9010686333838596,
+                  "product": "DRC",
+                  "radius": 12,
+                  "sources": 43,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "annulus": [
+                    16,
+                    22
+                  ],
+                  "boundsIntersectFivePercent": 27,
+                  "entireBoundsWithinFivePercent": 27,
+                  "medianNominalEeRatioBounds": [
+                    0.9614206525984808,
+                    0.9614206525984808
+                  ],
+                  "medianUnadjustedRatio": 0.8489344362444585,
+                  "product": "DRZ",
+                  "radius": 6,
+                  "sources": 43,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "annulus": [
+                    20,
+                    28
+                  ],
+                  "boundsIntersectFivePercent": 29,
+                  "entireBoundsWithinFivePercent": 29,
+                  "medianNominalEeRatioBounds": [
+                    0.9623414209272997,
+                    0.9623414209272997
+                  ],
+                  "medianUnadjustedRatio": 0.8497474746788056,
+                  "product": "DRZ",
+                  "radius": 6,
+                  "sources": 43,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "annulus": [
+                    16,
+                    22
+                  ],
+                  "boundsIntersectFivePercent": 34,
+                  "entireBoundsWithinFivePercent": 19,
+                  "medianNominalEeRatioBounds": [
+                    0.9474743666404677,
+                    0.9795745910840244
+                  ],
+                  "medianUnadjustedRatio": 0.8963107508418824,
+                  "product": "DRZ",
+                  "radius": 12,
+                  "sources": 43,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "annulus": [
+                    20,
+                    28
+                  ],
+                  "boundsIntersectFivePercent": 35,
+                  "entireBoundsWithinFivePercent": 20,
+                  "medianNominalEeRatioBounds": [
+                    0.949695449153266,
+                    0.9818709233868738
+                  ],
+                  "medianUnadjustedRatio": 0.8984118948989895,
+                  "product": "DRZ",
+                  "radius": 12,
+                  "sources": 43,
+                  "visit": "j9l9ad010"
+                }
+              ]
+            },
+            {
+              "absoluteFluxQualified": false,
+              "archiveSha256": "34233f236b8237c92c2d0d7218eb222a841d8e55af2de71a0eb5077b85c95fae",
+              "changesScientificClosure": false,
+              "cohort": 43,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/094c30d0c9e34184c3bb5314ccaffd3af09ff538",
+              "growthPlateauQualified": false,
+              "kind": "ACS_F606W_MOSAIC_GROWTH_CURVE",
+              "narrowbandQualified": false,
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "scope": "Matched Gaia apertures in four NGC 288 DRZ/DRC products using the same far background and radius-specific isolation",
+              "summary": [
+                {
+                  "matchedSources": 37,
+                  "medianChangeLargeVsF6Percent": 1.2119949159411059,
+                  "medianMeasuredF6OverLargeFlux": 0.9222264675961007,
+                  "medianNominalCorrectedF6ToGaia": 0.9692927930955851,
+                  "medianNominalCorrectedLargeToGaia": 0.9970445793137143,
+                  "nominalF6OverLargeFlux": 0.9334038054968288,
+                  "product": "DRZ",
+                  "radius": 20,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "matchedSources": 37,
+                  "medianChangeLargeVsF6Percent": 1.062922033934055,
+                  "medianMeasuredF6OverLargeFlux": 0.9235867979192391,
+                  "medianNominalCorrectedF6ToGaia": 0.9717035502033963,
+                  "medianNominalCorrectedLargeToGaia": 0.9995255733765083,
+                  "nominalF6OverLargeFlux": 0.9334038054968288,
+                  "product": "DRC",
+                  "radius": 20,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "matchedSources": 37,
+                  "medianChangeLargeVsF6Percent": 1.4742868788362173,
+                  "medianMeasuredF6OverLargeFlux": 0.9198426854788789,
+                  "medianNominalCorrectedF6ToGaia": 0.9737036743501692,
+                  "medianNominalCorrectedLargeToGaia": 0.9986799515796542,
+                  "nominalF6OverLargeFlux": 0.9334038054968288,
+                  "product": "DRZ",
+                  "radius": 20,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "matchedSources": 37,
+                  "medianChangeLargeVsF6Percent": 1.164710266468183,
+                  "medianMeasuredF6OverLargeFlux": 0.9226575186527398,
+                  "medianNominalCorrectedF6ToGaia": 0.9754110607008961,
+                  "medianNominalCorrectedLargeToGaia": 0.9992757077170493,
+                  "nominalF6OverLargeFlux": 0.9334038054968288,
+                  "product": "DRC",
+                  "radius": 20,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "matchedSources": 19,
+                  "medianChangeLargeVsF6Percent": 10.293730866657857,
+                  "medianMeasuredF6OverLargeFlux": 0.8219604457710625,
+                  "medianNominalCorrectedF6ToGaia": 0.9792497097185313,
+                  "medianNominalCorrectedLargeToGaia": 1.0572480992011517,
+                  "nominalF6OverLargeFlux": 0.9065708418891171,
+                  "product": "DRZ",
+                  "radius": 40,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "matchedSources": 19,
+                  "medianChangeLargeVsF6Percent": 10.221514147913414,
+                  "medianMeasuredF6OverLargeFlux": 0.8224989911429911,
+                  "medianNominalCorrectedF6ToGaia": 0.9824542065642834,
+                  "medianNominalCorrectedLargeToGaia": 1.0576368818771231,
+                  "nominalF6OverLargeFlux": 0.9065708418891171,
+                  "product": "DRC",
+                  "radius": 40,
+                  "visit": "j9l9ab010"
+                },
+                {
+                  "matchedSources": 19,
+                  "medianChangeLargeVsF6Percent": 10.313601390982008,
+                  "medianMeasuredF6OverLargeFlux": 0.821812388008237,
+                  "medianNominalCorrectedF6ToGaia": 0.9742771883267383,
+                  "medianNominalCorrectedLargeToGaia": 1.06801192551485,
+                  "nominalF6OverLargeFlux": 0.9065708418891171,
+                  "product": "DRZ",
+                  "radius": 40,
+                  "visit": "j9l9ad010"
+                },
+                {
+                  "matchedSources": 19,
+                  "medianChangeLargeVsF6Percent": 10.105656978425493,
+                  "medianMeasuredF6OverLargeFlux": 0.8233644544410229,
+                  "medianNominalCorrectedF6ToGaia": 0.974794679182776,
+                  "medianNominalCorrectedLargeToGaia": 1.0688947808741587,
+                  "nominalF6OverLargeFlux": 0.9065708418891171,
+                  "product": "DRC",
+                  "radius": 40,
+                  "visit": "j9l9ad010"
+                }
+              ]
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        },
+        {
+          "axis": "Nominal versus perturbed filter/QE curves",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "archiveSha256": [
+                "7987a2c49d91c0644dd84ea7d1746004959d9dd8f39a7b19f488a611f86c69f4",
+                "13d6877b072dd4f128a28961e2b49b591e8ca0b4c128907cdcaf59ba0759d2e1",
+                "8ba2c8827ae7af24ead5bea30791f83971235b5a7c8c34cf68dee8cf80fdabf0"
+              ],
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/45e72dafd4117afc0fef2cb3b72b9636b6f1d444",
+              "kind": "ACS_F606W_THROUGHPUT_STRESS_ON_SYNTHETIC_AND_OBSERVED_XP",
+              "measuredResiduals": {
+                "20": {
+                  "minimumP90DeltaPercentagePoints": -0.3370295400682135,
+                  "nominalP90AbsPercentLogResidual": 6.637351043680391,
+                  "sources": 37
+                },
+                "6": {
+                  "minimumP90DeltaPercentagePoints": 5.329070518200751e-15,
+                  "nominalP90AbsPercentLogResidual": 8.330548457990472,
+                  "sources": 43
+                }
+              },
+              "observedSpectra": 43,
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "scope": "Public SVO total ACS/WFC throughput stress by wavelength shift, gray factor and tilt. 43 Gaia XP spectra, same-field relative mosaic comparison only."
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        },
+        {
+          "axis": "PSF mismatch between bands",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "archiveSha256": "778ec1ddca4f3cb7db8aee700970d2d9ee4199098228871e2a9b9c93989201e9",
+              "assessment": {
+                "f658n": {
+                  "improvedByFivePercent": 6,
+                  "relativeChangeRangePercent": [
+                    -34.6989978451816,
+                    92.7355344632105
+                  ],
+                  "trials": 12,
+                  "worsened": 3
+                },
+                "f660n": {
+                  "improvedByFivePercent": 0,
+                  "relativeChangeRangePercent": [
+                    0.0,
+                    14.78153427192388
+                  ],
+                  "trials": 12,
+                  "worsened": 6
+                }
+              },
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/01b4001882ee7c0a289a2f367e5dc17ebe0a5784",
+              "kind": "N11B_ACS_CROSS_BAND_PSF_KERNEL_TRANSFER",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "scope": "Three real stars, two visits. Kernel trained on two sources in one visit and applied to a different source in the other visit, both F658N/F660N directions and both alignments. Diagnostic transfer only."
+            },
+            {
+              "archiveSha256": [
+                "0247e2caee4ed74e5ff7256f4cd4a6c862e2edaebf669ff3615779d593427821",
+                "cf137436921de4cb599d61c625aa03ebf4f284c4d45b2a5f104c9de419eca59b"
+              ],
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/803d6f7c1706242aff4152782763f85ce0bcd73f",
+              "fullRegionSummary": {
+                "3": {
+                  "baseline": [
+                    -3.5436694751569734e-15,
+                    -3.3435493748928354e-15
+                  ],
+                  "crossRangePerVisit": [
+                    [
+                      -3.6626087066069886e-15,
+                      -3.64746121537474e-15
+                    ],
+                    [
+                      -3.52792751035786e-15,
+                      -3.50624190091051e-15
+                    ]
+                  ],
+                  "equalRangePerVisit": [
+                    [
+                      -3.660836410775494e-15,
+                      -3.64401342845593e-15
+                    ],
+                    [
+                      -3.5213313566060748e-15,
+                      -3.509872591048568e-15
+                    ]
+                  ],
+                  "visitDifferenceCrossRange": [
+                    1.1953370501687996e-16,
+                    1.5636680569647859e-16
+                  ],
+                  "visitDifferenceEqualRange": [
+                    1.2268207184985543e-16,
+                    1.5096381972692603e-16
+                  ]
+                },
+                "5": {
+                  "baseline": [
+                    1.1493202568424228e-15,
+                    1.3108459746112331e-15
+                  ],
+                  "crossRangePerVisit": [
+                    [
+                      1.058778810104541e-15,
+                      1.0746695515062785e-15
+                    ],
+                    [
+                      9.947148200909437e-16,
+                      1.020225854503803e-15
+                    ]
+                  ],
+                  "equalRangePerVisit": [
+                    [
+                      1.060540175054282e-15,
+                      1.0780212355798324e-15
+                    ],
+                    [
+                      1.0034848441832089e-15,
+                      1.017287357341426e-15
+                    ]
+                  ],
+                  "visitDifferenceCrossRange": [
+                    -7.995473141533478e-17,
+                    -3.8552955600738155e-17
+                  ],
+                  "visitDifferenceEqualRange": [
+                    -7.453639139662349e-17,
+                    -4.3723303377007084e-17
+                  ]
+                }
+              },
+              "kind": "N11B_ACS_COMMON_PSF_CROSS_CONVOLUTION_AND_H_ALPHA_STRESS",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "scope": "N11B two visits; cross-convolution with opposite-band trained kernels versus equal convolution, propagated through the frozen H-alpha estimator on common support. Diagnostic, not a physical flux calibration."
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        },
+        {
+          "axis": "Background and stellar spectral variation",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "archiveSha256": "3ea01dcabb553829877e934de4240b7e6989b22aa6c85ee6410860fc6f5c2bb8",
+              "calibrationCorrectionQualified": false,
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/5466ddf3083762123c11471fa82cdeea781dd477",
+              "kind": "ACS_F606W_JOINT_GAIA_COLOR_MAGNITUDE_SENSITIVITY",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "scope": "One residual per source across four mosaics, applied to two radii in a single ACS field",
+              "summary": [
+                {
+                  "bootstrapDraws": 1200,
+                  "bootstrapSeed": 460606,
+                  "colorMagnitudePearsonR": 0.06554558844145618,
+                  "colorRange": [
+                    -0.14324951,
+                    0.987298
+                  ],
+                  "gRange": [
+                    16.539558,
+                    17.646202
+                  ],
+                  "jointHuberFit": {
+                    "brightnessPercentagePointsPerMag": {
+                      "estimate": -0.8006418912447921,
+                      "percentileBootstrapInterval": [
+                        -5.482634036001134,
+                        5.085247906351435
+                      ]
+                    },
+                    "colorPercentagePointsPerMag": {
+                      "estimate": 1.001149693520535,
+                      "percentileBootstrapInterval": [
+                        -4.197787958222805,
+                        9.514376977979365
+                      ]
+                    },
+                    "interceptPercent": {
+                      "estimate": -3.5929583069179505,
+                      "percentileBootstrapInterval": [
+                        -5.208180845536438,
+                        -2.3878704771790145
+                      ]
+                    }
+                  },
+                  "medianResidualPercent": -3.4897289744353133,
+                  "radius": 6,
+                  "sources": 43
+                },
+                {
+                  "bootstrapDraws": 1200,
+                  "bootstrapSeed": 460620,
+                  "colorMagnitudePearsonR": -0.013178488105648213,
+                  "colorRange": [
+                    -0.14324951,
+                    0.987298
+                  ],
+                  "gRange": [
+                    16.539558,
+                    17.646202
+                  ],
+                  "jointHuberFit": {
+                    "brightnessPercentagePointsPerMag": {
+                      "estimate": -2.3551368548452696,
+                      "percentileBootstrapInterval": [
+                        -6.558250663508038,
+                        0.5885538589904593
+                      ]
+                    },
+                    "colorPercentagePointsPerMag": {
+                      "estimate": 0.16435257466624165,
+                      "percentileBootstrapInterval": [
+                        -7.572683965439171,
+                        3.3267023471432937
+                      ]
+                    },
+                    "interceptPercent": {
+                      "estimate": 0.11429975597648873,
+                      "percentileBootstrapInterval": [
+                        -0.9380292507269169,
+                        1.3174172164122198
+                      ]
+                    }
+                  },
+                  "medianResidualPercent": -0.39875673809549594,
+                  "radius": 20,
+                  "sources": 37
+                }
+              ]
+            }
+          ],
+          "incrementalOfflineControls": [
+            "GAIA_BAYER_COVARIANCE"
+          ],
+          "status": "COMPLETION_NOT_PROVEN"
+        }
+      ],
+      "status": "INCOMPLETE_AS_RECORDED_IN_CURRENT_KNOWLEDGE"
+    },
+    {
+      "id": "SATURATION_BLEND",
+      "requirements": [
+        {
+          "axis": "Unsaturated, detector-saturated and near-limit cores",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/d0c656bae03c0c043750089bdde497794053ce1c",
+              "highLevelEvidence": "471ef467c9ccff91893df22780bfdeb20bca6347d977d6ede483bae98041104f",
+              "kind": "OFFLINE_DIAGNOSTIC_PUBLISHED_DRAFT",
+              "receiptSha256": "0b95f7296b194040945bab2f125b7665c436e3092c6aa394221d69248cb8b059"
+            },
+            {
+              "archiveSha256": "2573f563ebe5287ff62fe33bac548bf49ff0d74f084686a272b6a2aacaac4966",
+              "changesScientificClosure": false,
+              "gaiaAssociationsWithPrimaryMeasurement": 100,
+              "githubChecksPassed": 6,
+              "githubCommit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/c83539cbc6b19c797d0148e5e06324b5f8ee718d",
+              "kind": "ARCHIVAL_STRICT_DQ_PHOTOMETRY_WITH_GAIA",
+              "offsetControls": {
+                "matches": 0,
+                "trials": 512
+              },
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "primaryRadiusMeasures": [
+                {
+                  "exposure": "j9l9abyoq",
+                  "maximumAbsolutePct": 2.40128432012328,
+                  "measuredBothAnnuli": 52,
+                  "radius": 12,
+                  "selected": 64,
+                  "tiles": 64,
+                  "withinFivePctBoth": 52
+                },
+                {
+                  "exposure": "j9l9ada9q",
+                  "maximumAbsolutePct": 2.6255202499131625,
+                  "measuredBothAnnuli": 49,
+                  "radius": 12,
+                  "selected": 64,
+                  "tiles": 64,
+                  "withinFivePctBoth": 49
+                }
+              ],
+              "scope": "Two MAST exposure pairs, brightest eligible peak per tile",
+              "uniqueGaiaAssociations": 126
+            },
+            {
+              "archiveSha256": "2ae338ecd0adda998681f150c1e6ac515f23a89aad3e14f2684739f1863f3f26",
+              "changesScientificClosure": false,
+              "kind": "ARCHIVAL_REPEAT_PHOTOMETRY",
+              "metrics": {
+                "cteDifferenceRepeatPp": [
+                  {
+                    "count": 10,
+                    "maximumAbsolute": 0.7296046439825825,
+                    "medianAbsolute": 0.289339031490683,
+                    "sky": [
+                      16,
+                      22
+                    ]
+                  },
+                  {
+                    "count": 10,
+                    "maximumAbsolute": 0.9029269279201507,
+                    "medianAbsolute": 0.3113396613468313,
+                    "sky": [
+                      20,
+                      28
+                    ]
+                  }
+                ],
+                "repeatFlcPct": [
+                  {
+                    "count": 10,
+                    "maximumAbsolute": 2.847407023982501,
+                    "medianAbsolute": 1.0335034271823906,
+                    "sky": [
+                      16,
+                      22
+                    ]
+                  },
+                  {
+                    "count": 10,
+                    "maximumAbsolute": 2.1044048821032217,
+                    "medianAbsolute": 1.386314901347959,
+                    "sky": [
+                      20,
+                      28
+                    ]
+                  }
+                ],
+                "repeatFltPct": [
+                  {
+                    "count": 10,
+                    "maximumAbsolute": 2.7764477500661626,
+                    "medianAbsolute": 0.9921230645870847,
+                    "sky": [
+                      16,
+                      22
+                    ]
+                  },
+                  {
+                    "count": 10,
+                    "maximumAbsolute": 2.007740924059064,
+                    "medianAbsolute": 1.279848680365836,
+                    "sky": [
+                      20,
+                      28
+                    ]
+                  }
+                ]
+              },
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "repeatSources": 10,
+              "scope": "Relative flux only, selected Gaia sources with valid photometry in both exposures"
+            },
+            {
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/57532b7cde9b840ec5ca72e9ad511af7cf000336",
+              "kind": "ARCHIVAL_SATURATION_SHORT_LONG_COMMON_SUPPORT",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "summary": {
+                "commonSupportSummary": [
+                  {
+                    "association": "j9l9ab010",
+                    "diskAndTrailMedian": 1.0065880210383524,
+                    "diskMedian": 1.0065880210383524,
+                    "distinctGaia": 23,
+                    "measured": 37,
+                    "radius": 10,
+                    "saturated": false
+                  },
+                  {
+                    "association": "j9l9ab010",
+                    "diskAndTrailMedian": 1.011624664115769,
+                    "diskMedian": 1.011624664115769,
+                    "distinctGaia": 21,
+                    "measured": 41,
+                    "radius": 10,
+                    "saturated": true
+                  },
+                  {
+                    "association": "j9l9ab010",
+                    "diskAndTrailMedian": 1.006253655236373,
+                    "diskMedian": 1.006253655236373,
+                    "distinctGaia": 25,
+                    "measured": 54,
+                    "radius": 14,
+                    "saturated": false
+                  },
+                  {
+                    "association": "j9l9ab010",
+                    "diskAndTrailMedian": 1.0101016478101867,
+                    "diskMedian": 1.0101016478101867,
+                    "distinctGaia": 22,
+                    "measured": 55,
+                    "radius": 14,
+                    "saturated": true
+                  },
+                  {
+                    "association": "j9l9ad010",
+                    "diskAndTrailMedian": 1.0132690163045477,
+                    "diskMedian": 1.0132690163045477,
+                    "distinctGaia": 18,
+                    "measured": 26,
+                    "radius": 10,
+                    "saturated": false
+                  },
+                  {
+                    "association": "j9l9ad010",
+                    "diskAndTrailMedian": 1.0079305522480286,
+                    "diskMedian": 1.0079305522480286,
+                    "distinctGaia": 22,
+                    "measured": 37,
+                    "radius": 10,
+                    "saturated": true
+                  },
+                  {
+                    "association": "j9l9ad010",
+                    "diskAndTrailMedian": 1.0159456401341047,
+                    "diskMedian": 1.0159456401341047,
+                    "distinctGaia": 23,
+                    "measured": 38,
+                    "radius": 14,
+                    "saturated": false
+                  },
+                  {
+                    "association": "j9l9ad010",
+                    "diskAndTrailMedian": 1.0081592288919892,
+                    "diskMedian": 1.0081592288919892,
+                    "distinctGaia": 25,
+                    "measured": 51,
+                    "radius": 14,
+                    "saturated": true
+                  }
+                ],
+                "radius14Cases": 400,
+                "radius14Measured": 198,
+                "radius14Outliers": [
+                  {
+                    "adcFlagPixels": 0,
+                    "additionalDqPixels": 5,
+                    "association": "j9l9ab010",
+                    "chip": 1,
+                    "commonSupport": 0.9641693811074918,
+                    "diskAndTrailRatio": 0.9192736122749713,
+                    "diskRatio": 0.9192736122749713,
+                    "fullWellPixelsInDisk": 2,
+                    "gaia": "2342907653562973568",
+                    "long": "j9l9abysq_flt.fits",
+                    "longXY": [
+                      1758.1644046597398,
+                      629.8572682772326
+                    ],
+                    "radius": 14,
+                    "short": "j9l9abyoq_flt.fits",
+                    "shortElectrons": 53695.88920659271,
+                    "shortXY": [
+                      1676.0,
+                      719.0
+                    ],
+                    "status": "MEASURED",
+                    "trailAddedPixels": 0,
+                    "trailTouchesCutoutEdge": false
+                  },
+                  {
+                    "adcFlagPixels": 0,
+                    "additionalDqPixels": 9,
+                    "association": "j9l9ab010",
+                    "chip": 2,
+                    "commonSupport": 0.9543973941368078,
+                    "diskAndTrailRatio": 1.0734372139327488,
+                    "diskRatio": 1.0734372139327488,
+                    "fullWellPixelsInDisk": 1,
+                    "gaia": "2342907584841746560",
+                    "long": "j9l9abywq_flt.fits",
+                    "longXY": [
+                      2614.5028007401083,
+                      1604.990811017587
+                    ],
+                    "radius": 14,
+                    "short": "j9l9abyoq_flt.fits",
+                    "shortElectrons": 36701.01449545135,
+                    "shortXY": [
+                      2375.0,
+                      1864.0
+                    ],
+                    "status": "MEASURED",
+                    "trailAddedPixels": 0,
+                    "trailTouchesCutoutEdge": false
+                  },
+                  {
+                    "adcFlagPixels": 0,
+                    "additionalDqPixels": 1,
+                    "association": "j9l9ab010",
+                    "chip": 1,
+                    "commonSupport": 0.9527687296416938,
+                    "diskAndTrailRatio": 0.839090191460482,
+                    "diskRatio": 0.839090191460482,
+                    "fullWellPixelsInDisk": 2,
+                    "gaia": "2342907653562973568",
+                    "long": "j9l9abywq_flt.fits",
+                    "longXY": [
+                      1921.5770074898767,
+                      452.5266861526294
+                    ],
+                    "radius": 14,
+                    "short": "j9l9abyoq_flt.fits",
+                    "shortElectrons": 53792.842930794926,
+                    "shortXY": [
+                      1676.0,
+                      719.0
+                    ],
+                    "status": "MEASURED",
+                    "trailAddedPixels": 0,
+                    "trailTouchesCutoutEdge": false
+                  }
+                ],
+                "radius14SaturatedMeasured": 106,
+                "radius14SaturatedWithinFivePercent": 103,
+                "reports": [
+                  {
+                    "archive": "BKL046-NGC288-Coppie-Sature-20261211.zip",
+                    "archiveSha256": "c41a2efc6fde6bdf8d4743f1ec1e8af5243907aa33c05e93311bba36ba5d813e",
+                    "reportSha256": "365aee46783d7955092156b2f26a45a43788506411d013d0ad1b98cc9110f6c0"
+                  },
+                  {
+                    "archive": "BKL046-NGC288-Coppie-Sature-Supporto-20261211.zip",
+                    "archiveSha256": "bc0d82b749c917316dda7fe1984f7b48945d4e0e7cedfe35e784c16acb7be970",
+                    "reportSha256": "316a3a9c0dd7bbf54bb03552145af1837ef187b4dc9b9c4578799f558a6debbc"
+                  }
+                ],
+                "schema": "BKL046_NGC288_SATURATION_PAIRS_KNOWLEDGE_V1",
+                "scientificClosures": 0,
+                "strictSummary": [
+                  {
+                    "association": "j9l9ab010",
+                    "diskAndTrailMedian": 0.9957523424496041,
+                    "diskMedian": 0.9957523424496041,
+                    "distinctGaia": 1,
+                    "measured": 1,
+                    "radius": 10,
+                    "saturated": false
+                  },
+                  {
+                    "association": "j9l9ab010",
+                    "diskAndTrailMedian": 1.0011439390425034,
+                    "diskMedian": 1.0011439390425034,
+                    "distinctGaia": 1,
+                    "measured": 1,
+                    "radius": 10,
+                    "saturated": true
+                  },
+                  {
+                    "association": "j9l9ab010",
+                    "diskAndTrailMedian": null,
+                    "diskMedian": null,
+                    "distinctGaia": 0,
+                    "measured": 0,
+                    "radius": 14,
+                    "saturated": false
+                  },
+                  {
+                    "association": "j9l9ab010",
+                    "diskAndTrailMedian": null,
+                    "diskMedian": null,
+                    "distinctGaia": 0,
+                    "measured": 0,
+                    "radius": 14,
+                    "saturated": true
+                  },
+                  {
+                    "association": "j9l9ad010",
+                    "diskAndTrailMedian": 1.033189638453321,
+                    "diskMedian": 1.033189638453321,
+                    "distinctGaia": 1,
+                    "measured": 1,
+                    "radius": 10,
+                    "saturated": false
+                  },
+                  {
+                    "association": "j9l9ad010",
+                    "diskAndTrailMedian": 1.0114340895101992,
+                    "diskMedian": 1.0114340895101992,
+                    "distinctGaia": 2,
+                    "measured": 2,
+                    "radius": 10,
+                    "saturated": true
+                  },
+                  {
+                    "association": "j9l9ad010",
+                    "diskAndTrailMedian": null,
+                    "diskMedian": null,
+                    "distinctGaia": 0,
+                    "measured": 0,
+                    "radius": 14,
+                    "saturated": false
+                  },
+                  {
+                    "association": "j9l9ad010",
+                    "diskAndTrailMedian": null,
+                    "diskMedian": null,
+                    "distinctGaia": 0,
+                    "measured": 0,
+                    "radius": 14,
+                    "saturated": true
+                  }
+                ]
+              }
+            },
+            {
+              "archiveSha256": "8ecebc5843f4fba15f966b606cffaac9e915fd96eabdcf7014d6d071e5430dd4",
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/f721944f388aa5ddda0a43940441791aafa5f40f",
+              "githubSha256": "fe9b65a814fbe1d7928cbf764ede757d5e3c5f655625fe0675b6a3347217ff98",
+              "kind": "DQ256_GEOMETRY",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "reportSha256": "34ea96494bf912f9e39bebb3aef0e82ccfa701f0a72152283ebd6066d019ecc9",
+              "summary": {
+                "cases": 400,
+                "connected": {
+                  "boundaryFlaggedCases": 0,
+                  "maxRadius": 2.4547256410623444,
+                  "outside10": {
+                    "cases": 0,
+                    "uniqueSources": 0
+                  },
+                  "outside14": {
+                    "cases": 0,
+                    "uniqueSources": 0
+                  }
+                },
+                "coreSeeded": 186,
+                "coreSeededUniqueSources": 48,
+                "disk14FlaggedWithoutCore": 0,
+                "fullCutouts": 354,
+                "verticalBridge": {
+                  "boundaryFlaggedCases": 0,
+                  "maxRadius": 2.4547256410623444,
+                  "outside10": {
+                    "cases": 0,
+                    "uniqueSources": 0
+                  },
+                  "outside14": {
+                    "cases": 0,
+                    "uniqueSources": 0
+                  }
+                }
+              }
+            },
+            {
+              "archiveSha256": "0572758017672a1424a94e3cb42c4cc35a4ca80fd6fd6081ebe6138ca0d0a633",
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/f529a271db23606122d42e736a371dece657db4c",
+              "githubSha256": "e2d066c584074193f3240f520722ddd92ebb866a69eb96221105a7ee3d9813c3",
+              "kind": "RECIPROCAL_WCS_SUPPORT",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "reportSha256": "10a1ccd92b11c974a23f654c391cfed6113dd51cf9779a0c1afe33828ee4ec52",
+              "summary": [
+                {
+                  "changedPixelPairs": 0,
+                  "distinctSources": 46,
+                  "maximumRatioDifference": 0.0,
+                  "medianRatioDifference": 0.0,
+                  "priorMeasured": 92,
+                  "reciprocalMeasured": 82,
+                  "saturated": false,
+                  "withinFivePercent": 80
+                },
+                {
+                  "changedPixelPairs": 0,
+                  "distinctSources": 42,
+                  "maximumRatioDifference": 0.0,
+                  "medianRatioDifference": 0.0,
+                  "priorMeasured": 106,
+                  "reciprocalMeasured": 95,
+                  "saturated": true,
+                  "withinFivePercent": 94
+                }
+              ]
+            }
+          ],
+          "incrementalOfflineControls": [
+            "N6_LUT_RAW",
+            "N6_20S"
+          ],
+          "status": "COMPLETION_NOT_PROVEN"
+        },
+        {
+          "axis": "Close pairs and extended-plus-point overlap",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "archiveSha256": "290185383062f6b9c83d1209eae8530617ec84deb4477136e6edfa22b634ee81",
+              "backgroundStamps": 55,
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/e145a4f820d10315c3257148a9b79306e8b40e20",
+              "kind": "CLOSE_PAIR_INJECTIONS",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "reportSha256": "9a4d331d29d2920080fa084c255025b380f4c447cdfc196acfb955143211f9b4"
+            },
+            {
+              "archiveSha256": "6f02171a98317837ea7feb0c2eed71845ac290b7f73c2c9cfa36ba689165cfea",
+              "backgroundStamps": 55,
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/9fe7178518ff686a2e65830163cde0ee7a3c169c",
+              "kind": "EXTENDED_AND_POINT_INJECTIONS",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "reportSha256": "8f742bfdfdcadb4b3eb8ce9438b31fc730cbfbeb459902af6908ccc8a9fb69de"
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        },
+        {
+          "axis": "Channel-dependent saturation",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/2ea61b305a82ae008d1ddd998a176fab3e2d0bdb",
+              "kind": "RAW_CFA_WHITE_AND_EMPIRICAL_CEILING",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "summary": {
+                "empiricalThresholdSummary": [
+                  {
+                    "gaiaFootprintsAtLimit": 231,
+                    "marginAdu": 424,
+                    "phaseSampleCounts": [
+                      2971,
+                      5214,
+                      28623,
+                      27018
+                    ],
+                    "quadsAllPhases": 2415,
+                    "quadsMultiplePhases": 23642,
+                    "quadsOnePhase": 10305,
+                    "thresholdAdu": 15800
+                  },
+                  {
+                    "gaiaFootprintsAtLimit": 228,
+                    "marginAdu": 324,
+                    "phaseSampleCounts": [
+                      2707,
+                      5185,
+                      28424,
+                      23427
+                    ],
+                    "quadsAllPhases": 2164,
+                    "quadsMultiplePhases": 20821,
+                    "quadsOnePhase": 12399,
+                    "thresholdAdu": 15900
+                  },
+                  {
+                    "gaiaFootprintsAtLimit": 206,
+                    "marginAdu": 224,
+                    "phaseSampleCounts": [
+                      1461,
+                      4158,
+                      27152,
+                      3301
+                    ],
+                    "quadsAllPhases": 597,
+                    "quadsMultiplePhases": 4969,
+                    "quadsOnePhase": 24016,
+                    "thresholdAdu": 16000
+                  }
+                ],
+                "frameCount": 16,
+                "maximumCodeRange": [
+                  16003,
+                  16012
+                ],
+                "physicalClippingConfirmed": false,
+                "reports": [
+                  {
+                    "archive": "BKL046-M42-Limite-CFA-RAW-20261211.zip",
+                    "archiveSha256": "709ed6b5f42fb511dd898231f3d6e4ef7aca7bde7ee734bcd5ded05807c3368e",
+                    "reportSha256": "5df581a066f7168967ed202912ffcefdfedada495ee137d1f98340fff5210cde"
+                  },
+                  {
+                    "archive": "BKL046-M42-Coda-CFA-RAW-20261211.zip",
+                    "archiveSha256": "b03f195b20575f186fadb53c85e5a31dce8217d791186dbc2ed3f58a1844c254",
+                    "reportSha256": "0abf716aa02182c876661b84a559b94ad5aa4a2acb01a9057e15e8eb32359898"
+                  }
+                ],
+                "schema": "BKL046_M42_RAW_CFA_KNOWLEDGE_V1",
+                "scientificClosures": 0,
+                "whiteLimitSummary": [
+                  {
+                    "gaiaFootprintsAtLimit": 0,
+                    "marginAdu": 0,
+                    "phaseSampleCounts": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "quadsAllPhases": 0,
+                    "quadsMultiplePhases": 0,
+                    "quadsOnePhase": 0
+                  },
+                  {
+                    "gaiaFootprintsAtLimit": 0,
+                    "marginAdu": 16,
+                    "phaseSampleCounts": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "quadsAllPhases": 0,
+                    "quadsMultiplePhases": 0,
+                    "quadsOnePhase": 0
+                  },
+                  {
+                    "gaiaFootprintsAtLimit": 0,
+                    "marginAdu": 64,
+                    "phaseSampleCounts": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "quadsAllPhases": 0,
+                    "quadsMultiplePhases": 0,
+                    "quadsOnePhase": 0
+                  }
+                ]
+              }
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        },
+        {
+          "axis": "Mask transition and recomposition cases",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "archiveSha256": "40c16a90f08885c02952a1bdd80b1d258768817edd25c083de8701ad6e061b66",
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/83aa66c61ea21b297c4b9a088d540a1aa8341e79",
+              "fullDqMismatchAfterOverlay": 0,
+              "githubChecks": [
+                {
+                  "conclusion": "success",
+                  "head_sha": "83aa66c61ea21b297c4b9a088d540a1aa8341e79",
+                  "id": 149788758324,
+                  "name": "portal"
+                },
+                {
+                  "conclusion": "success",
+                  "head_sha": "83aa66c61ea21b297c4b9a088d540a1aa8341e79",
+                  "id": 149788758560,
+                  "name": "Validate MkDocs artifact"
+                },
+                {
+                  "conclusion": "success",
+                  "head_sha": "83aa66c61ea21b297c4b9a088d540a1aa8341e79",
+                  "id": 149788758564,
+                  "name": "F4-C bounded acquisition evidence reconciliation"
+                },
+                {
+                  "conclusion": "success",
+                  "head_sha": "83aa66c61ea21b297c4b9a088d540a1aa8341e79",
+                  "id": 149788758691,
+                  "name": "F4-D sanitized read-only forecast projection"
+                },
+                {
+                  "conclusion": "success",
+                  "head_sha": "83aa66c61ea21b297c4b9a088d540a1aa8341e79",
+                  "id": 149788758819,
+                  "name": "build-word"
+                },
+                {
+                  "conclusion": "success",
+                  "head_sha": "83aa66c61ea21b297c4b9a088d540a1aa8341e79",
+                  "id": 149788758892,
+                  "name": "F6 real forecast values + governed setup evidence + read-only portal"
+                }
+              ],
+              "kind": "CALACS_FLC_DQ4096_RECOMPOSITION",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "pixelsReconciled": 102874,
+              "reportSha256": "7fd913ec4989d21e4bd82b8c4b1b32218ecd22d3555d88e5e2408f1d78a25c27",
+              "scope": "Two ACS/WFC chips of exposure j9l9abyoq"
+            },
+            {
+              "archiveSha256": "400f6f928f5e39a03a50f8b96fb00c90d9353664733c7902eef5746d9072f30e",
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/e145a4f820d10315c3257148a9b79306e8b40e20",
+              "fullHistoricalPipelineRegenerated": false,
+              "kind": "ASTRODRIZZLE_FLT_DQ4096_REPLAY",
+              "matchedFlaggedPixels": 296406,
+              "matchedMasks": 10,
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "reconcilesCalacsShortFullDq": true,
+              "reportSha256": "e5d3001de2d585734a48848020b880cf742c74a1f5870ee97237f8690e98c739",
+              "scope": "Independent Linux replay on five MAST FLT with published WCS"
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        }
+      ],
+      "status": "INCOMPLETE_AS_RECORDED_IN_CURRENT_KNOWLEDGE"
+    },
+    {
+      "id": "VERSION_BACKEND",
+      "requirements": [
+        {
+          "axis": "Knowledge versions on one exact input",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "archiveSha256": "3bb9137f063677d2966739aeaa2688fb239e111c311222d2680452885331bafa",
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/dc661477d924a639c4e85240c75dc63fae1a2156",
+              "kind": "CONTROLLED_KNOWLEDGE_VERSION_ONLY",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "reportSha256": "8fd6eb199cae8cdc08264961ebdd216aca9960c1343ccad04204a253cc066496",
+              "summary": {
+                "415": {
+                  "correct": 21,
+                  "exact": 24,
+                  "requests": 24
+                },
+                "416": {
+                  "correct": 23,
+                  "exact": 24,
+                  "requests": 24
+                }
+              }
+            },
+            {
+              "archiveSha256": "ec287cc9d142f754127e8e514df8c5c8956e6b1d65928d23667bcd212b93eed4",
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/cf28d9d4d8e11979f7da552d04c85622a41becad",
+              "githubSha256": "c206f2f1a0d4932c00462f292c2306574ebdd66438f73a1f16f7062832db3f66",
+              "kind": "BALANCED_OPTION_ORDER",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "reportSha256": "29ed00c791de05f767171446a151da435dd309b1b27f413cffe540062e7c534f",
+              "summary": {
+                "415": {
+                  "allQuestions": {
+                    "correct": 65,
+                    "requests": 96
+                  },
+                  "answerLetterCounts": {
+                    "A": 16,
+                    "B": 41,
+                    "C": 27,
+                    "D": 12
+                  },
+                  "exact": 96,
+                  "groupsDifferentAcrossOrders": 17,
+                  "rotationZeroIdenticalToArchive": 24,
+                  "rotations": [
+                    21,
+                    15,
+                    12,
+                    17
+                  ],
+                  "versionDependentQuestions": {
+                    "correct": 32,
+                    "requests": 48
+                  }
+                },
+                "416": {
+                  "allQuestions": {
+                    "correct": 83,
+                    "requests": 96
+                  },
+                  "answerLetterCounts": {
+                    "A": 21,
+                    "B": 32,
+                    "C": 24,
+                    "D": 19
+                  },
+                  "exact": 96,
+                  "groupsDifferentAcrossOrders": 10,
+                  "rotationZeroIdenticalToArchive": 24,
+                  "rotations": [
+                    23,
+                    20,
+                    20,
+                    20
+                  ],
+                  "versionDependentQuestions": {
+                    "correct": 43,
+                    "requests": 48
+                  }
+                }
+              }
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        },
+        {
+          "axis": "Model or adapter changes as separate experiments",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "archiveSha256": "95dd2aa859f30df9543035dfe16c8ceb0012be7e0060c6f879621488c8534ccc",
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/2dffe2a2f87ca3cbfc209c0c07e9b023e7878c56",
+              "kind": "CONTROLLED_ADAPTER_ONLY_REGRESSION",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "reportSha256": "2bb702ed270644a12c1a0240a4df27560cd730d715f0d834f75629d1003179fd",
+              "summary": {
+                "composed": {
+                  "cases": 6,
+                  "firstErrorPreserved": 6,
+                  "streamErrors": 0
+                },
+                "installed": {
+                  "cases": 6,
+                  "firstErrorPreserved": 2,
+                  "streamErrors": 6
+                },
+                "standalone": {
+                  "cases": 6,
+                  "firstErrorPreserved": 6,
+                  "streamErrors": 0
+                }
+              }
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        },
+        {
+          "axis": "Repeated stochastic decision outcomes",
+          "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+          "closureEvidence": [],
+          "december11Evidence": [
+            {
+              "archiveSha256": "e0eefd991aaa9d115cb5d875abf8183bd99c8c6e3459fde354758b07f0e74867",
+              "changesScientificClosure": false,
+              "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/1fa27de84d36ed47efade93b90bdcf9c69bacddf",
+              "kind": "ARCHIVAL_PAIRED_STOCHASTIC_DECISION_REANALYSIS",
+              "physicalCopies": [
+                "H",
+                "K"
+              ],
+              "reportSha256": "9a8ca2e7c3de35c2b26aea045be95708e4145d3ee3a86fafd89fdc28aec94eae",
+              "summary": {
+                "accuracyCountDelta": {
+                  "denominator": 108,
+                  "difference": 0.19444444444444445,
+                  "interval95": [
+                    0.12962962962962962,
+                    0.26851851851851855
+                  ]
+                },
+                "layoutDisagreementDelta": {
+                  "denominator": 54,
+                  "difference": 0.14814814814814814,
+                  "interval95": [
+                    0.037037037037037035,
+                    0.25925925925925924
+                  ]
+                },
+                "seedInstabilityDelta": {
+                  "denominator": 18,
+                  "difference": 0.3333333333333333,
+                  "interval95": [
+                    0.16666666666666666,
+                    0.5
+                  ]
+                }
+              }
+            }
+          ],
+          "incrementalOfflineControls": [],
+          "status": "COMPLETION_NOT_PROVEN"
+        }
+      ],
+      "status": "INCOMPLETE_AS_RECORDED_IN_CURRENT_KNOWLEDGE"
+    }
+  ],
+  "historicalInventory": {
+    "countsByDisposition": {
+      "COMPLETION_NOT_PROVEN_BY_THIS_AUDIT": 4894,
+      "PARTIAL_DOCUMENTARY_AND_NATIVE_EVIDENCE_FULL_COMPLETION_UNPROVEN": 26
+    },
+    "file": "BKL046-v1146-registri-v1/tracciabilita-requisiti-verificata.json",
+    "requirements": 4920,
+    "sha256": "fff82e1b1d0abeb822ff290147e5c4c931d9e222ab051c72ee54e67874d12ed7"
+  },
+  "latestEvidenceEntries": 47,
+  "nativeAdmissionProven": false,
+  "reconciledPreviousSha256": "77292f445046d8d2a073581374c9569e787db4d18e4a6387ac8c26fb3ed51595",
+  "schema": "BKL046_SCIENTIFIC_REQUIREMENTS_DELTA_V1",
+  "scientificClosures": 0,
+  "sharedOperationalEvidence": [
+    {
+      "archiveSha256": "1cdedc68ffe2c02f0ee065f3c29c481c45765a346d8b2cf9027f40d2edfb2fe8",
+      "changesScientificClosure": false,
+      "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/d7120aa1109062218922c0c0f03ea1c0586242fa",
+      "githubSha256": "084f5ffe76cd70bce518cf094371e065e5b396305e4abce7455e853348eca580",
+      "kind": "R18_HKCU_PROCESS_EXIT_REPLICA",
+      "physicalCopies": [
+        "H",
+        "K"
+      ],
+      "reportSha256": "4df4766adaea3261d0dfe070a9280f892ae62ee785747c265545297cb4936d98"
+    },
+    {
+      "archiveSha256": "8201f34969dcb32b289467de6f0089bb92b60221ac2523ef6b1cd099e9d7ea47",
+      "changesScientificClosure": false,
+      "commit": "https://github.com/maininimassimo-bit/digital-stargate-manual/commit/492904762f8d4e4890d913853d0bc74561a35c33",
+      "githubSha256": "79b84ea5893a29f6627d44c68ec6894e7d78f4e635f3f113c48430384f2ebc23",
+      "kind": "R18_DESCRIPTOR_READBACK",
+      "physicalCopies": [
+        "H",
+        "K"
+      ],
+      "reportSha256": "498b6afc6ed14a7950882f3d617102d7c6051af9c2adfdfe09686dd9b5eef63e"
+    }
+  ],
+  "verifiedDraftChecksArchiveSha256": "8d76637ed97e66bb793c98ae605c0e4fb4594d2ad3bb5dd2f5d4ebd06bc74477",
+  "archive": "BKL046-051-Rendiconto-Evidenze-Integrato-20261211.zip",
+  "archiveSha256": "8bbed0bff7521a38a7f6852db04beb6949f3458fd25e0a5cb6658f6b4b04afc5",
+  "reportSha256": "cbdeaf7842ee3bd1c0b6f65021a3fa8f21967cacbeacb95567459633d4317303",
+  "testSourceSha256": "bdabb39e0e2de44e805d4f50623096a1d02cd0ffd93bca81a7650ce1a83b3aa6"
+}

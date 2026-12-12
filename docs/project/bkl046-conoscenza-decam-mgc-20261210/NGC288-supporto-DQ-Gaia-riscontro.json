@@ -1,0 +1,194 @@
+{
+  "schema": "BKL046_NGC288_STRICT_DQ_GAIA_KNOWLEDGE_V1",
+  "photometryReportSha256": "f0024c5e1cfc5b660f5b880eecdc6ce4c72505f494aba0db48e250e7e101234b",
+  "gaiaReportSha256": "e9beb564c5c3d0debe85b18cbfdda2ac258f89c9e8f4b552841e728a59ce537b",
+  "dualArchiveSha256": "2573f563ebe5287ff62fe33bac548bf49ff0d74f084686a272b6a2aacaac4966",
+  "photometry": [
+    {
+      "exposure": "j9l9abyoq",
+      "radius": 3,
+      "tiles": 64,
+      "selected": 64,
+      "measuredBothAnnuli": 54,
+      "withinFivePctBoth": 54,
+      "maximumAbsolutePct": 2.220863372331721
+    },
+    {
+      "exposure": "j9l9abyoq",
+      "radius": 6,
+      "tiles": 64,
+      "selected": 64,
+      "measuredBothAnnuli": 54,
+      "withinFivePctBoth": 54,
+      "maximumAbsolutePct": 1.9560732671528684
+    },
+    {
+      "exposure": "j9l9abyoq",
+      "radius": 9,
+      "tiles": 64,
+      "selected": 64,
+      "measuredBothAnnuli": 52,
+      "withinFivePctBoth": 52,
+      "maximumAbsolutePct": 2.040456278992694
+    },
+    {
+      "exposure": "j9l9abyoq",
+      "radius": 12,
+      "tiles": 64,
+      "selected": 64,
+      "measuredBothAnnuli": 52,
+      "withinFivePctBoth": 52,
+      "maximumAbsolutePct": 2.40128432012328
+    },
+    {
+      "exposure": "j9l9ada9q",
+      "radius": 3,
+      "tiles": 64,
+      "selected": 64,
+      "measuredBothAnnuli": 55,
+      "withinFivePctBoth": 55,
+      "maximumAbsolutePct": 3.2395053512754197
+    },
+    {
+      "exposure": "j9l9ada9q",
+      "radius": 6,
+      "tiles": 64,
+      "selected": 64,
+      "measuredBothAnnuli": 53,
+      "withinFivePctBoth": 53,
+      "maximumAbsolutePct": 3.1097775766361795
+    },
+    {
+      "exposure": "j9l9ada9q",
+      "radius": 9,
+      "tiles": 64,
+      "selected": 64,
+      "measuredBothAnnuli": 49,
+      "withinFivePctBoth": 49,
+      "maximumAbsolutePct": 2.5988059071791962
+    },
+    {
+      "exposure": "j9l9ada9q",
+      "radius": 12,
+      "tiles": 64,
+      "selected": 64,
+      "measuredBothAnnuli": 49,
+      "withinFivePctBoth": 49,
+      "maximumAbsolutePct": 2.6255202499131625
+    }
+  ],
+  "gaia": {
+    "schema": "BKL046_NGC288_GAIA_PEAK_MATCH_V1",
+    "peakReportSha256": "f0024c5e1cfc5b660f5b880eecdc6ce4c72505f494aba0db48e250e7e101234b",
+    "gaiaSha256": "206aacd0c61fb3fd8be1292ac4a674f7a0be0b6619a7f1135d3bd498ab3920ff",
+    "gaiaMatchRadiusPx": 2,
+    "secondNeighborMinimumPx": 4,
+    "targetExclusionPx": 8,
+    "peaks": 128,
+    "uniqueAgreements": 126,
+    "measurableUniqueAgreements": 100,
+    "offsetControlAgreements": 0,
+    "offsetControlTrials": 512,
+    "fits": [
+      {
+        "exposure": "j9l9abyoq",
+        "chip": 2,
+        "excludedNearTargets": 31,
+        "status": "PASS",
+        "train": 300,
+        "holdout": 312,
+        "holdoutP90Px": 0.37077563528265894,
+        "affineDeltaCoefficients": [
+          [
+            -0.06420872015467936,
+            0.08835972085170188
+          ],
+          [
+            0.13540932488818608,
+            0.029041169548350655
+          ],
+          [
+            0.05225686582188374,
+            -0.02127703495824832
+          ]
+        ]
+      },
+      {
+        "exposure": "j9l9abyoq",
+        "chip": 1,
+        "excludedNearTargets": 31,
+        "status": "PASS",
+        "train": 346,
+        "holdout": 335,
+        "holdoutP90Px": 0.39444266258388483,
+        "affineDeltaCoefficients": [
+          [
+            -0.05432407917732519,
+            0.05171392226651716
+          ],
+          [
+            0.07281975484219098,
+            0.0573838759803624
+          ],
+          [
+            0.10397903366362403,
+            -0.062233248937512045
+          ]
+        ]
+      },
+      {
+        "exposure": "j9l9ada9q",
+        "chip": 2,
+        "excludedNearTargets": 32,
+        "status": "PASS",
+        "train": 314,
+        "holdout": 328,
+        "holdoutP90Px": 0.36086903572663037,
+        "affineDeltaCoefficients": [
+          [
+            -0.08113613064295838,
+            0.06429892307340158
+          ],
+          [
+            0.13399976846126618,
+            -0.038210203172442544
+          ],
+          [
+            0.02032432850233179,
+            0.040841035597683595
+          ]
+        ]
+      },
+      {
+        "exposure": "j9l9ada9q",
+        "chip": 1,
+        "excludedNearTargets": 32,
+        "status": "PASS",
+        "train": 325,
+        "holdout": 337,
+        "holdoutP90Px": 0.40600085962419946,
+        "affineDeltaCoefficients": [
+          [
+            -0.05158782398576484,
+            0.03233786787961364
+          ],
+          [
+            0.07675326236563133,
+            -0.06558080466878427
+          ],
+          [
+            0.100779303844379,
+            0.06579994032979491
+          ]
+        ]
+      }
+    ],
+    "absoluteFluxQualified": false,
+    "scientificClosures": 0
+  },
+  "distinctGaiaSources": 111,
+  "distinctMeasurableGaiaSources": 90,
+  "absoluteFluxQualified": false,
+  "nativePixInsightEvidence": false,
+  "scientificClosures": 0
+}

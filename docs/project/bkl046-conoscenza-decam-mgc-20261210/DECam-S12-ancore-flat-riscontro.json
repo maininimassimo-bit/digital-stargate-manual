@@ -1,0 +1,528 @@
+{
+  "schema": "BKL046_DECAM_S12_LAMP_REFERENCE_KNOWLEDGE_V1",
+  "archivedEvidence": {
+    "BKL046-DECam-S12-Ancore-Riscontro-20261211.zip": {
+      "archiveSha256": "1275ed35108cc9ea0ae47f4f6f47fe60e55353364232ac49d178eb1cc7ef6124",
+      "reportSha256": "a44ed7ad3dc8ac4f25e8de0479b98f737c3c65bab0f77b4a3cab428b7ee95273"
+    },
+    "BKL046-DECam-S12-Ancore-Controllo-20261211.zip": {
+      "archiveSha256": "ae979481425ead876f46be01c3df05ee271a0edcd5dd2f8c0faa483a8c7484fd",
+      "reportSha256": "1e57a05cf8dc1e43faebdc90473838ec0238853598dda8297cd2d7d730849fbb"
+    }
+  },
+  "amplifiers": {
+    "A": {
+      "commonTiles": 10752,
+      "anchorChangeRangePercent": [
+        -0.5302695536897883,
+        3.2544707319782207
+      ],
+      "heldNightModels": [
+        {
+          "gainMedianPercent": 0.35672192458376384,
+          "gainOffsetMedianPercent": 0.5828611387440841,
+          "identityMedianPercent": 0.291682836097662,
+          "offsetInAnchorUnits": 0.007876063930732216,
+          "trainNight": "2014-07-13"
+        },
+        {
+          "gainMedianPercent": 0.523133449811608,
+          "gainOffsetMedianPercent": 0.3420704662350005,
+          "identityMedianPercent": 0.2696442806870092,
+          "offsetInAnchorUnits": -0.006557724246757512,
+          "trainNight": "2014-07-15"
+        }
+      ],
+      "anchorHoldout": {
+        "maxAbsoluteLevelErrorPercent": 2.768318086310728,
+        "medianAbsoluteLevelErrorPercent": 0.10720768294310568,
+        "medianSpatialAbsoluteP95Percent": 0.2102385695512849,
+        "tiles": 10752,
+        "trials": [
+          {
+            "after": "7055caa2f4ea084a5591d9713d71d2dc",
+            "before": "b9b7da8cff8dffdd0e107a21b633c100",
+            "gapsSeconds": [
+              137.743149,
+              121.810205
+            ],
+            "heldOut": "6b471e314e2bfc7cbf34f086e070c941",
+            "levelErrorPercent": 2.768318086310728,
+            "night": "2014-07-13",
+            "nominalActualAdu": 2250.75,
+            "spanSeconds": 259.553354,
+            "spatialAbsoluteP95Percent": 0.21540033888249696
+          },
+          {
+            "after": "64e5c9c90b2cc8c08f143081ce3aba51",
+            "before": "6b471e314e2bfc7cbf34f086e070c941",
+            "gapsSeconds": [
+              121.810205,
+              100.086862
+            ],
+            "heldOut": "7055caa2f4ea084a5591d9713d71d2dc",
+            "levelErrorPercent": -1.6403833502397713,
+            "night": "2014-07-13",
+            "nominalActualAdu": 2324.0,
+            "spanSeconds": 221.897067,
+            "spatialAbsoluteP95Percent": 0.21049592688194865
+          },
+          {
+            "after": "47d609fa387714486fc82bd7ea794d19",
+            "before": "3cbf30437e389fc2aeb68efe0de01d52",
+            "gapsSeconds": [
+              99.803812,
+              113.889743
+            ],
+            "heldOut": "7ce1a70c8d17b37d02d4dede9a970907",
+            "levelErrorPercent": -0.051955393736591304,
+            "night": "2014-07-13",
+            "nominalActualAdu": 2327.0,
+            "spanSeconds": 213.693555,
+            "spatialAbsoluteP95Percent": 0.21055882389583114
+          },
+          {
+            "after": "05a6585558145320bdf463000894b58f",
+            "before": "7ce1a70c8d17b37d02d4dede9a970907",
+            "gapsSeconds": [
+              113.889743,
+              98.224493
+            ],
+            "heldOut": "47d609fa387714486fc82bd7ea794d19",
+            "levelErrorPercent": 0.25405488862348946,
+            "night": "2014-07-13",
+            "nominalActualAdu": 2314.75,
+            "spanSeconds": 212.114236,
+            "spatialAbsoluteP95Percent": 0.20599448377657975
+          },
+          {
+            "after": "0b9c45a98e51f8b6d587074e0d75385f",
+            "before": "8d2fc9a23b7b1f20ddd4b108bcea2508",
+            "gapsSeconds": [
+              149.558833,
+              105.714213
+            ],
+            "heldOut": "e4cdeaa5b628cec1b727d396a091e3f8",
+            "levelErrorPercent": -0.03844970471900133,
+            "night": "2014-07-13",
+            "nominalActualAdu": 2303.0,
+            "spanSeconds": 255.273046,
+            "spatialAbsoluteP95Percent": 0.21059065963149257
+          },
+          {
+            "after": "ae7f265e9d4714ec4ba5b9b0bc65b2a9",
+            "before": "e4cdeaa5b628cec1b727d396a091e3f8",
+            "gapsSeconds": [
+              105.714213,
+              100.77444
+            ],
+            "heldOut": "0b9c45a98e51f8b6d587074e0d75385f",
+            "levelErrorPercent": 0.03043214293296792,
+            "night": "2014-07-13",
+            "nominalActualAdu": 2295.5,
+            "spanSeconds": 206.488653,
+            "spatialAbsoluteP95Percent": 0.21101981320339075
+          },
+          {
+            "after": "6001b99bad0b67854e9903f9c659e99a",
+            "before": "631e4e76cc8a6d5eb838bfbc44317904",
+            "gapsSeconds": [
+              137.86883,
+              101.26086
+            ],
+            "heldOut": "062224cdeb79277818405d8374cf029d",
+            "levelErrorPercent": 0.04383326635639673,
+            "night": "2014-07-13",
+            "nominalActualAdu": 2263.0,
+            "spanSeconds": 239.12969,
+            "spatialAbsoluteP95Percent": 0.21230370736409812
+          },
+          {
+            "after": "8f9e8ddc90f5c6866a7723e4eb45d68e",
+            "before": "062224cdeb79277818405d8374cf029d",
+            "gapsSeconds": [
+              101.26086,
+              107.886708
+            ],
+            "heldOut": "6001b99bad0b67854e9903f9c659e99a",
+            "levelErrorPercent": 0.37575125125610676,
+            "night": "2014-07-13",
+            "nominalActualAdu": 2251.0,
+            "spanSeconds": 209.147568,
+            "spatialAbsoluteP95Percent": 0.2092345996678994
+          },
+          {
+            "after": "b07a8ffec787445fbcf7b55722864e98",
+            "before": "27e5fa22e00afb4c5d9a05f0ac8a6a95",
+            "gapsSeconds": [
+              137.61161,
+              121.88244
+            ],
+            "heldOut": "036d0ef4105c1a7a5e8c1c92b32a2255",
+            "levelErrorPercent": -0.29207079455232376,
+            "night": "2014-07-15",
+            "nominalActualAdu": 2361.0,
+            "spanSeconds": 259.49405,
+            "spatialAbsoluteP95Percent": 0.20658350041406479
+          },
+          {
+            "after": "5df3bf5971f99df70fe0a8b9aae1d0d6",
+            "before": "036d0ef4105c1a7a5e8c1c92b32a2255",
+            "gapsSeconds": [
+              121.88244,
+              100.592246
+            ],
+            "heldOut": "b07a8ffec787445fbcf7b55722864e98",
+            "levelErrorPercent": -0.16928527763184764,
+            "night": "2014-07-15",
+            "nominalActualAdu": 2356.0,
+            "spanSeconds": 222.474686,
+            "spatialAbsoluteP95Percent": 0.20978513735214474
+          },
+          {
+            "after": "f44a7374fcb6c2196f288c435d8cf08a",
+            "before": "55bb5f23444651a4cb09283bd1afe257",
+            "gapsSeconds": [
+              99.087904,
+              114.099017
+            ],
+            "heldOut": "0f6a665a684f51f4921f615d0fa7a47c",
+            "levelErrorPercent": -0.01375075157866723,
+            "night": "2014-07-15",
+            "nominalActualAdu": 2356.0,
+            "spanSeconds": 213.186921,
+            "spatialAbsoluteP95Percent": 0.20846012014146806
+          },
+          {
+            "after": "baa709cff434df0c89b06add59529f31",
+            "before": "0f6a665a684f51f4921f615d0fa7a47c",
+            "gapsSeconds": [
+              114.099017,
+              98.415848
+            ],
+            "heldOut": "f44a7374fcb6c2196f288c435d8cf08a",
+            "levelErrorPercent": 0.047635083925379185,
+            "night": "2014-07-15",
+            "nominalActualAdu": 2353.0,
+            "spanSeconds": 212.514865,
+            "spatialAbsoluteP95Percent": 0.20598354720995243
+          },
+          {
+            "after": "a1b2256950e8c8795a16ee064af46365",
+            "before": "b9c0097a35d93ae6ff5bf0e2f5c4ee37",
+            "gapsSeconds": [
+              149.855763,
+              105.969687
+            ],
+            "heldOut": "36b270afa1dbe7eb90892119df949402",
+            "levelErrorPercent": 0.11844128823672584,
+            "night": "2014-07-15",
+            "nominalActualAdu": 2347.0,
+            "spanSeconds": 255.82545,
+            "spatialAbsoluteP95Percent": 0.2081996614792268
+          },
+          {
+            "after": "adca4e55488e94716cf87b59eb24fa6a",
+            "before": "36b270afa1dbe7eb90892119df949402",
+            "gapsSeconds": [
+              105.969687,
+              100.794102
+            ],
+            "heldOut": "a1b2256950e8c8795a16ee064af46365",
+            "levelErrorPercent": 0.019712400481353143,
+            "night": "2014-07-15",
+            "nominalActualAdu": 2346.0,
+            "spanSeconds": 206.763789,
+            "spatialAbsoluteP95Percent": 0.20998121222062113
+          },
+          {
+            "after": "5733d5af73366ed723d505a89b9557e8",
+            "before": "eaf1a39728ba975fd6ed65a4ea53fbd3",
+            "gapsSeconds": [
+              138.267155,
+              101.048869
+            ],
+            "heldOut": "fe4caed41019ff9c547eb49854222ce4",
+            "levelErrorPercent": 0.22405490043033716,
+            "night": "2014-07-15",
+            "nominalActualAdu": 2328.25,
+            "spanSeconds": 239.316024,
+            "spatialAbsoluteP95Percent": 0.2112700273817308
+          },
+          {
+            "after": "cc1b1ae723acd34e8b80099669d3260f",
+            "before": "fe4caed41019ff9c547eb49854222ce4",
+            "gapsSeconds": [
+              101.048869,
+              108.254735
+            ],
+            "heldOut": "5733d5af73366ed723d505a89b9557e8",
+            "levelErrorPercent": -0.09597407764948551,
+            "night": "2014-07-15",
+            "nominalActualAdu": 2335.0,
+            "spanSeconds": 209.303604,
+            "spatialAbsoluteP95Percent": 0.2111794653545201
+          }
+        ]
+      }
+    },
+    "B": {
+      "commonTiles": 10752,
+      "anchorChangeRangePercent": [
+        -0.5204872646733083,
+        3.2398397252432654
+      ],
+      "heldNightModels": [
+        {
+          "gainMedianPercent": 0.356671676257142,
+          "gainOffsetMedianPercent": 0.572765715450485,
+          "identityMedianPercent": 0.3774286468455512,
+          "offsetInAnchorUnits": 0.005495868436290433,
+          "trainNight": "2014-07-13"
+        },
+        {
+          "gainMedianPercent": 0.6674979425946748,
+          "gainOffsetMedianPercent": 0.48752467101305097,
+          "identityMedianPercent": 0.22465638227510132,
+          "offsetInAnchorUnits": -0.009082146244791568,
+          "trainNight": "2014-07-15"
+        }
+      ],
+      "anchorHoldout": {
+        "maxAbsoluteLevelErrorPercent": 2.762143799012051,
+        "medianAbsoluteLevelErrorPercent": 0.10254638437446895,
+        "medianSpatialAbsoluteP95Percent": 0.2110512335569833,
+        "tiles": 10752,
+        "trials": [
+          {
+            "after": "7055caa2f4ea084a5591d9713d71d2dc",
+            "before": "b9b7da8cff8dffdd0e107a21b633c100",
+            "gapsSeconds": [
+              137.743149,
+              121.810205
+            ],
+            "heldOut": "6b471e314e2bfc7cbf34f086e070c941",
+            "levelErrorPercent": 2.762143799012051,
+            "night": "2014-07-13",
+            "nominalActualAdu": 2183.75,
+            "spanSeconds": 259.553354,
+            "spatialAbsoluteP95Percent": 0.21505821395815358
+          },
+          {
+            "after": "64e5c9c90b2cc8c08f143081ce3aba51",
+            "before": "6b471e314e2bfc7cbf34f086e070c941",
+            "gapsSeconds": [
+              121.810205,
+              100.086862
+            ],
+            "heldOut": "7055caa2f4ea084a5591d9713d71d2dc",
+            "levelErrorPercent": -1.626123293159365,
+            "night": "2014-07-13",
+            "nominalActualAdu": 2254.5,
+            "spanSeconds": 221.897067,
+            "spatialAbsoluteP95Percent": 0.2102716953816001
+          },
+          {
+            "after": "47d609fa387714486fc82bd7ea794d19",
+            "before": "3cbf30437e389fc2aeb68efe0de01d52",
+            "gapsSeconds": [
+              99.803812,
+              113.889743
+            ],
+            "heldOut": "7ce1a70c8d17b37d02d4dede9a970907",
+            "levelErrorPercent": -0.04016617980898696,
+            "night": "2014-07-13",
+            "nominalActualAdu": 2257.5,
+            "spanSeconds": 213.693555,
+            "spatialAbsoluteP95Percent": 0.20841171586921492
+          },
+          {
+            "after": "05a6585558145320bdf463000894b58f",
+            "before": "7ce1a70c8d17b37d02d4dede9a970907",
+            "gapsSeconds": [
+              113.889743,
+              98.224493
+            ],
+            "heldOut": "47d609fa387714486fc82bd7ea794d19",
+            "levelErrorPercent": 0.25857208688837563,
+            "night": "2014-07-13",
+            "nominalActualAdu": 2245.75,
+            "spanSeconds": 212.114236,
+            "spatialAbsoluteP95Percent": 0.21364229365334886
+          },
+          {
+            "after": "0b9c45a98e51f8b6d587074e0d75385f",
+            "before": "8d2fc9a23b7b1f20ddd4b108bcea2508",
+            "gapsSeconds": [
+              149.558833,
+              105.714213
+            ],
+            "heldOut": "e4cdeaa5b628cec1b727d396a091e3f8",
+            "levelErrorPercent": -0.022167832271435817,
+            "night": "2014-07-13",
+            "nominalActualAdu": 2234.0,
+            "spanSeconds": 255.273046,
+            "spatialAbsoluteP95Percent": 0.21271542018280176
+          },
+          {
+            "after": "ae7f265e9d4714ec4ba5b9b0bc65b2a9",
+            "before": "e4cdeaa5b628cec1b727d396a091e3f8",
+            "gapsSeconds": [
+              105.714213,
+              100.77444
+            ],
+            "heldOut": "0b9c45a98e51f8b6d587074e0d75385f",
+            "levelErrorPercent": 0.03190530793608648,
+            "night": "2014-07-13",
+            "nominalActualAdu": 2227.0,
+            "spanSeconds": 206.488653,
+            "spatialAbsoluteP95Percent": 0.20954004880278096
+          },
+          {
+            "after": "6001b99bad0b67854e9903f9c659e99a",
+            "before": "631e4e76cc8a6d5eb838bfbc44317904",
+            "gapsSeconds": [
+              137.86883,
+              101.26086
+            ],
+            "heldOut": "062224cdeb79277818405d8374cf029d",
+            "levelErrorPercent": 0.05924547903257693,
+            "night": "2014-07-13",
+            "nominalActualAdu": 2195.25,
+            "spanSeconds": 239.12969,
+            "spatialAbsoluteP95Percent": 0.21273062981936874
+          },
+          {
+            "after": "8f9e8ddc90f5c6866a7723e4eb45d68e",
+            "before": "062224cdeb79277818405d8374cf029d",
+            "gapsSeconds": [
+              101.26086,
+              107.886708
+            ],
+            "heldOut": "6001b99bad0b67854e9903f9c659e99a",
+            "levelErrorPercent": 0.3731905313523409,
+            "night": "2014-07-13",
+            "nominalActualAdu": 2184.0,
+            "spanSeconds": 209.147568,
+            "spatialAbsoluteP95Percent": 0.21411836035397805
+          },
+          {
+            "after": "b07a8ffec787445fbcf7b55722864e98",
+            "before": "27e5fa22e00afb4c5d9a05f0ac8a6a95",
+            "gapsSeconds": [
+              137.61161,
+              121.88244
+            ],
+            "heldOut": "036d0ef4105c1a7a5e8c1c92b32a2255",
+            "levelErrorPercent": -0.27457852987312625,
+            "night": "2014-07-15",
+            "nominalActualAdu": 2290.0,
+            "spanSeconds": 259.49405,
+            "spatialAbsoluteP95Percent": 0.21264142717865142
+          },
+          {
+            "after": "5df3bf5971f99df70fe0a8b9aae1d0d6",
+            "before": "036d0ef4105c1a7a5e8c1c92b32a2255",
+            "gapsSeconds": [
+              121.88244,
+              100.592246
+            ],
+            "heldOut": "b07a8ffec787445fbcf7b55722864e98",
+            "levelErrorPercent": -0.1928750197171647,
+            "night": "2014-07-15",
+            "nominalActualAdu": 2286.0,
+            "spanSeconds": 222.474686,
+            "spatialAbsoluteP95Percent": 0.21095167840494472
+          },
+          {
+            "after": "f44a7374fcb6c2196f288c435d8cf08a",
+            "before": "55bb5f23444651a4cb09283bd1afe257",
+            "gapsSeconds": [
+              99.087904,
+              114.099017
+            ],
+            "heldOut": "0f6a665a684f51f4921f615d0fa7a47c",
+            "levelErrorPercent": -0.031423811527087064,
+            "night": "2014-07-15",
+            "nominalActualAdu": 2286.0,
+            "spanSeconds": 213.186921,
+            "spatialAbsoluteP95Percent": 0.21077281605638093
+          },
+          {
+            "after": "baa709cff434df0c89b06add59529f31",
+            "before": "0f6a665a684f51f4921f615d0fa7a47c",
+            "gapsSeconds": [
+              114.099017,
+              98.415848
+            ],
+            "heldOut": "f44a7374fcb6c2196f288c435d8cf08a",
+            "levelErrorPercent": 0.05601778937358581,
+            "night": "2014-07-15",
+            "nominalActualAdu": 2282.5,
+            "spanSeconds": 212.514865,
+            "spatialAbsoluteP95Percent": 0.21115078870902185
+          },
+          {
+            "after": "a1b2256950e8c8795a16ee064af46365",
+            "before": "b9c0097a35d93ae6ff5bf0e2f5c4ee37",
+            "gapsSeconds": [
+              149.855763,
+              105.969687
+            ],
+            "heldOut": "36b270afa1dbe7eb90892119df949402",
+            "levelErrorPercent": 0.11071258046473353,
+            "night": "2014-07-15",
+            "nominalActualAdu": 2277.0,
+            "spanSeconds": 255.82545,
+            "spatialAbsoluteP95Percent": 0.21153316196598984
+          },
+          {
+            "after": "adca4e55488e94716cf87b59eb24fa6a",
+            "before": "36b270afa1dbe7eb90892119df949402",
+            "gapsSeconds": [
+              105.969687,
+              100.794102
+            ],
+            "heldOut": "a1b2256950e8c8795a16ee064af46365",
+            "levelErrorPercent": 0.03213475972956292,
+            "night": "2014-07-15",
+            "nominalActualAdu": 2275.5,
+            "spanSeconds": 206.763789,
+            "spatialAbsoluteP95Percent": 0.2106426254170901
+          },
+          {
+            "after": "5733d5af73366ed723d505a89b9557e8",
+            "before": "eaf1a39728ba975fd6ed65a4ea53fbd3",
+            "gapsSeconds": [
+              138.267155,
+              101.048869
+            ],
+            "heldOut": "fe4caed41019ff9c547eb49854222ce4",
+            "levelErrorPercent": 0.20227080958803434,
+            "night": "2014-07-15",
+            "nominalActualAdu": 2259.0,
+            "spanSeconds": 239.316024,
+            "spatialAbsoluteP95Percent": 0.20980022704326415
+          },
+          {
+            "after": "cc1b1ae723acd34e8b80099669d3260f",
+            "before": "fe4caed41019ff9c547eb49854222ce4",
+            "gapsSeconds": [
+              101.048869,
+              108.254735
+            ],
+            "heldOut": "5733d5af73366ed723d505a89b9557e8",
+            "levelErrorPercent": -0.09438018828420436,
+            "night": "2014-07-15",
+            "nominalActualAdu": 2265.0,
+            "spanSeconds": 209.303604,
+            "spatialAbsoluteP95Percent": 0.20943414561952137
+          }
+        ]
+      }
+    }
+  },
+  "photometricGainQualified": false,
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

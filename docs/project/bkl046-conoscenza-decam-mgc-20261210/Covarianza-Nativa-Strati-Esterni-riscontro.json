@@ -1,0 +1,50 @@
+{
+  "schema": "BKL046_EXTERNAL_COVARIANCE_SPATIAL_TRANSFER_V1",
+  "archiveSha256": "fc709193ae72aaf6f57a16551f4a81d9e0059c32467a49c5f892df41c252a75e",
+  "verifiedPhysicalCopies": [
+    "H",
+    "K"
+  ],
+  "upstreamReportSha256": {
+    "NGC104": "b756eb968e570b94c33bcded28c8462e58832306703670deff66e6ee283a5016",
+    "N11B": "b84aca399affd527dc86daf1e81540ce3c1c53004594cba39658f03295870d36"
+  },
+  "summary": {
+    "NGC104": {
+      "exposures": 2,
+      "strata": 32,
+      "full": {
+        "improved": 26,
+        "worsened": 6,
+        "improvedForEveryWindowOmission": 22,
+        "worsenedForEveryWindowOmission": 2
+      },
+      "shrink": {
+        "improved": 30,
+        "worsened": 2,
+        "improvedForEveryWindowOmission": 27,
+        "worsenedForEveryWindowOmission": 1
+      }
+    },
+    "N11B": {
+      "exposures": 4,
+      "strata": 64,
+      "full": {
+        "improved": 5,
+        "worsened": 59,
+        "improvedForEveryWindowOmission": 1,
+        "worsenedForEveryWindowOmission": 52
+      },
+      "shrink": {
+        "improved": 13,
+        "worsened": 51,
+        "improvedForEveryWindowOmission": 5,
+        "worsenedForEveryWindowOmission": 46
+      }
+    }
+  },
+  "noTargetModelTuning": true,
+  "windowOmissionsAreConfidenceIntervals": false,
+  "absoluteNoiseQualified": false,
+  "scientificClosures": 0
+}

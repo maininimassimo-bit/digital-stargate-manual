@@ -1,0 +1,257 @@
+{
+  "archiveSha256": "d2a640dc92a1ff271c23b4c662a9a53ae0548df08ebf87e551876bf4a01a4c37",
+  "reportSha256": "c37f54f68986018ce80cd93125ba4e12789a970eda1b6d6b096f305d06332bbf",
+  "observation": {
+    "historicalRequirements": 4920,
+    "limits": {
+      "actualEagleFITSInThisDelta": 0,
+      "canonicalR18InstallationVerified": false,
+      "nativeAdmissionVerified": false,
+      "v571DistributionVerifiedByThisDelta": false
+    },
+    "openAxes": 25,
+    "openScientificFamilies": 7,
+    "reopeningPr": 586,
+    "reports": [
+      {
+        "archive": "BKL046-MGC-Osservatore-R18-Replica-20261211.zip",
+        "archiveCopiesVerified": 2,
+        "archiveSha256": "d816e7e009af4f0e679c323b143080f32066b61e55a976f094ce2d7c86c7943f",
+        "evidence": {
+          "exitedOriginalRejected": true,
+          "nodeProjectionMatched": true,
+          "rendererProjectionMatched": true
+        },
+        "githubCommit": "4aad62ede75d03089133d6f6848ae74e5b3753e7",
+        "reportSha256": "0bcb780d95af5fc9649372230e97842b256b9f8cb1fd3507914d0e5a3e9c0bf0",
+        "topic": "MGC"
+      },
+      {
+        "archive": "BKL046-MGC-Criteri-Pilota-Replica-20261211.zip",
+        "archiveCopiesVerified": 2,
+        "archiveSha256": "f3a076a90efedc8d16939f7b196a5083d3866b887a58679d2185314bcc6a6706",
+        "evidence": {
+          "alteredCriteriaRejected": 5,
+          "fixtureSignatureVerified": true
+        },
+        "githubCommit": "04c1ad59c0615264fc0519e8971f637559171f62",
+        "reportSha256": "131f0b2c32da8fef8b9161379e535eec99d86622aee40704d73aeec4c79175cf",
+        "topic": "MGC pilot criteria"
+      },
+      {
+        "archive": "BKL046-Drizzle-Passaggio-R18-Replica-20261211.zip",
+        "archiveCopiesVerified": 2,
+        "archiveSha256": "736f4cac48f0620822a6a9244794b4ce0bbf145610732a9525bd66845b848c8c",
+        "evidence": {
+          "cases": [
+            {
+              "layoutVerified": true,
+              "mode": "success",
+              "originalBound": true,
+              "releaseVerified": true
+            },
+            {
+              "layoutVerified": false,
+              "mode": "altered-layout",
+              "originalBound": true,
+              "releaseVerified": false,
+              "reservationRetained": true
+            },
+            {
+              "layoutVerified": false,
+              "mode": "drifted-authority",
+              "originalBound": true,
+              "releaseVerified": false,
+              "reservationRetained": true
+            }
+          ],
+          "replicaAuthoritiesOnly": true
+        },
+        "githubCommit": "04a99ee849e0593c36c91e739348965867960058",
+        "reportSha256": "f06f49bdb85a2c7d555685164aab0ceeacadf2666e801198d945bd272ef9b5f7",
+        "topic": "Drizzle layout"
+      },
+      {
+        "archive": "BKL046-051-R18-R2-Arresto-Pubblicazione-Replica-20261211.zip",
+        "archiveCopiesVerified": 2,
+        "archiveSha256": "6e46070ca1bee745fb71611d476605fc347da495eaae21b78e36a99e111e5244",
+        "evidence": {
+          "afterRenameExitsRecovered": 12,
+          "currentPublishedLast": true,
+          "unrenamedStagePreserved": true
+        },
+        "reportSha256": "8a3a8fbc13283bf36f088992e5f258c4c1f860f912aefb4cc07ee01a7b0d1fee",
+        "topic": "R18 publication recovery"
+      },
+      {
+        "archive": "BKL051-F06-M51-Piani-Pixel-Storici-20261211.zip",
+        "archiveCopiesVerified": 2,
+        "archiveSha256": "38909d45a641ce0e84fddbbc54cbde70742078558ca5e4c562398390faa9cb44",
+        "evidence": {
+          "actualEagleFITS": 0,
+          "archivedHistoricalFlatsVerified": 50,
+          "distinctExactPixelPlanes": 50
+        },
+        "reportSha256": "81f97c3e3fb1f1abf5c6052b7586975467a8545feb58ed68b015c498297bba94",
+        "topic": "BKL-051 F06 historical flats"
+      },
+      {
+        "archive": "BKL051-R18-R2-Custode-Trattenuta-Replica-20261211.zip",
+        "archiveCopiesVerified": 2,
+        "archiveSha256": "b73f36ce1448901b9c47ca5b0954371f725c083c2dd2df323a01a28dbdfdb9c4",
+        "evidence": {
+          "changedCurrentRefusedBeforeReservation": true,
+          "replacementRefused": true,
+          "sameReservationRetained": true
+        },
+        "reportSha256": "3cab208f4e8c32cef45c9ab7bdfea65260ca1a803cbfa3e1a1e90dc592528179",
+        "topic": "BKL-051 retained reservation"
+      },
+      {
+        "archive": "BKL051-R18-R2-Ricevuta-API-Probe-Replica-20261211.zip",
+        "archiveCopiesVerified": 2,
+        "archiveSha256": "13ecce89ef87d9f412194469e2d4379b9c92094317bc18049557ab0e74aef4da",
+        "evidence": {
+          "operationalReceiptVerified": false,
+          "results": [
+            {
+              "cases": [
+                {
+                  "mode": "valid",
+                  "receiptAccepted": true,
+                  "releaseCalls": 1,
+                  "retryRefused": true
+                },
+                {
+                  "mode": "parent-abnormal",
+                  "receiptAccepted": false,
+                  "releaseCalls": 0,
+                  "retryRefused": true
+                },
+                {
+                  "mode": "authority-changed",
+                  "receiptAccepted": false,
+                  "releaseCalls": 0,
+                  "retryRefused": true
+                },
+                {
+                  "mode": "active-changed",
+                  "receiptAccepted": false,
+                  "releaseCalls": 0,
+                  "retryRefused": true
+                },
+                {
+                  "mode": "receipt-missing",
+                  "receiptAccepted": false,
+                  "releaseCalls": 1,
+                  "retryRefused": true
+                },
+                {
+                  "mode": "intent-replaced",
+                  "receiptAccepted": false,
+                  "releaseCalls": 1,
+                  "retryRefused": true
+                },
+                {
+                  "mode": "returned-replaced",
+                  "receiptAccepted": false,
+                  "releaseCalls": 1,
+                  "retryRefused": true
+                },
+                {
+                  "mode": "job-not-drained",
+                  "receiptAccepted": false,
+                  "releaseCalls": 1,
+                  "retryRefused": true
+                },
+                {
+                  "mode": "job-count-altered",
+                  "receiptAccepted": false,
+                  "releaseCalls": 1,
+                  "retryRefused": true
+                },
+                {
+                  "mode": "reservation-altered",
+                  "receiptAccepted": false,
+                  "releaseCalls": 1,
+                  "retryRefused": true
+                }
+              ],
+              "operation": "b92df2f814e232d0fbe92034476025b9"
+            },
+            {
+              "cases": [
+                {
+                  "mode": "valid",
+                  "receiptAccepted": true,
+                  "releaseCalls": 1,
+                  "retryRefused": true
+                },
+                {
+                  "mode": "parent-abnormal",
+                  "receiptAccepted": false,
+                  "releaseCalls": 0,
+                  "retryRefused": true
+                },
+                {
+                  "mode": "authority-changed",
+                  "receiptAccepted": false,
+                  "releaseCalls": 0,
+                  "retryRefused": true
+                },
+                {
+                  "mode": "active-changed",
+                  "receiptAccepted": false,
+                  "releaseCalls": 0,
+                  "retryRefused": true
+                },
+                {
+                  "mode": "receipt-missing",
+                  "receiptAccepted": false,
+                  "releaseCalls": 1,
+                  "retryRefused": true
+                },
+                {
+                  "mode": "intent-replaced",
+                  "receiptAccepted": false,
+                  "releaseCalls": 1,
+                  "retryRefused": true
+                },
+                {
+                  "mode": "returned-replaced",
+                  "receiptAccepted": false,
+                  "releaseCalls": 1,
+                  "retryRefused": true
+                },
+                {
+                  "mode": "job-not-drained",
+                  "receiptAccepted": false,
+                  "releaseCalls": 1,
+                  "retryRefused": true
+                },
+                {
+                  "mode": "job-count-altered",
+                  "receiptAccepted": false,
+                  "releaseCalls": 1,
+                  "retryRefused": true
+                },
+                {
+                  "mode": "reservation-altered",
+                  "receiptAccepted": false,
+                  "releaseCalls": 1,
+                  "retryRefused": true
+                }
+              ],
+              "operation": "d2c625fa5d8a96196dd38310f60411a9"
+            }
+          ]
+        },
+        "reportSha256": "11f551dd9a6711b6e86939a99eb2c8aa9e890b61a50cb572ac4baa448b7bf8f5",
+        "topic": "BKL-051 API probe receipt"
+      }
+    ],
+    "schema": "DSG_BKL046_BKL051_OPERATIONAL_EVIDENCE_DELTA_V1",
+    "scientificClosures": 0,
+    "upstreamBaselineSha256": "77292f445046d8d2a073581374c9569e787db4d18e4a6387ac8c26fb3ed51595"
+  }
+}

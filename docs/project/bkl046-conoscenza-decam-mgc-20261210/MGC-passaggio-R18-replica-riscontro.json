@@ -1,0 +1,47 @@
+{
+  "archiveSha256": "3fbb6ef9108ebc1ee7855f57d0b9598b60a6a46e4d415998658f075dd4092045",
+  "reportSha256": "f767e66e29a691fa9b8d7ce6d39a7dc6501ccb85dedb26a82b7f525db1cec48c",
+  "measurement": {
+    "schema": "BKL046_MGC_R18_ISOLATED_HANDOFF_V1",
+    "r18DraftSubjectSha256": "e9aceb4a888cff4ba65bf8ebf786fa73c268f8eb602263e2861bfce14c989670",
+    "r18DraftPins": {
+      "coordinator.py": "ea7f6c0220ec87debb98a8f54afa9a976dee49614c6267f16c211a26e016487e",
+      "CURRENT.json": "86056b06c41091ae9ff3de76737df58fdd0d21073b1b771892488acc0ee8b7f9",
+      "MANIFEST-R4.json": "a687c35452a81680ce0ec8811a33da953017d9973553f1460d3a196495628c40"
+    },
+    "handoffSha256": "47b53041f6bfedf3bf5d6d684c72ef3beb0012b2004f9fc79d26f4668106c50b",
+    "planSha256": "a0329ebc8943be7c36f0248bb45d84f569885245339631deaa0872a2e18d241e",
+    "cases": [
+      {
+        "case": "success",
+        "release": true,
+        "receiptVerified": true,
+        "checkedAfterOriginalExit": true
+      },
+      {
+        "case": "altered",
+        "release": false,
+        "reason": "MGC_R4_RELEASE_COMPLETION",
+        "heldBeforeCleanup": true
+      },
+      {
+        "case": "wrong-request",
+        "release": false,
+        "reason": "MGC_HANDOFF_COMPLETION_BINDING",
+        "heldBeforeCleanup": true
+      },
+      {
+        "case": "multiple",
+        "release": false,
+        "reason": "MGC_HANDOFF_MULTIPLE_PACKETS",
+        "heldBeforeCleanup": true
+      }
+    ],
+    "isolatedRegistry": true,
+    "standInDossier": true,
+    "canonicalAdmissionRequested": false,
+    "productionR18Installed": false,
+    "pixInsightStarted": false,
+    "scientificClosures": 0
+  }
+}

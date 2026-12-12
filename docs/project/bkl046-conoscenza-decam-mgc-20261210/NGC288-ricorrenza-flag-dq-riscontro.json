@@ -1,0 +1,404 @@
+{
+  "schema": "BKL046_NGC288_DQ_RECURRENCE_KNOWLEDGE_V1",
+  "recurrence": {
+    "schema": "BKL046_NGC288_TWO_VISIT_DETECTOR_MASK_RECURRENCE_V1",
+    "associationArchiveSha256": {
+      "j9l9ab010": "400f6f928f5e39a03a50f8b96fb00c90d9353664733c7902eef5746d9072f30e",
+      "j9l9ad010": "02661aa311e0bdadac2de7f9aea38b1d7344694e2ee6fdb6fddac594bcb8292d"
+    },
+    "scope": "Detector coordinates on published WFC DQ bit 4096. Tile independence is a descriptive benchmark. Same target and mask algorithm; overlap alone does not identify detector defects or true cosmic rays.",
+    "chips": [
+      {
+        "chip": 1,
+        "comparedPixels": 8388608,
+        "rowsFirstVisitCounts0To5ColumnsSecond": [
+          [
+            8036769,
+            206913,
+            2667,
+            237,
+            224,
+            75
+          ],
+          [
+            133583,
+            4239,
+            299,
+            93,
+            50,
+            23
+          ],
+          [
+            1394,
+            234,
+            108,
+            84,
+            62,
+            11
+          ],
+          [
+            162,
+            70,
+            51,
+            81,
+            79,
+            36
+          ],
+          [
+            194,
+            48,
+            50,
+            69,
+            134,
+            74
+          ],
+          [
+            72,
+            24,
+            10,
+            35,
+            82,
+            272
+          ]
+        ],
+        "thresholds": [
+          {
+            "minimumMarkedExposuresPerVisit": 1,
+            "firstPixels": 141723,
+            "secondPixels": 216434,
+            "bothPixels": 6318,
+            "wholeChipIndependenceExpected": 3656.5870978832245,
+            "tileMarginalIndependenceExpected": 3806.6259765625,
+            "overTileExpectedRatio": 1.6597375310577132
+          },
+          {
+            "minimumMarkedExposuresPerVisit": 2,
+            "firstPixels": 3436,
+            "secondPixels": 4906,
+            "bothPixels": 1238,
+            "wholeChipIndependenceExpected": 2.0095129013061523,
+            "tileMarginalIndependenceExpected": 4.127685546875,
+            "overTileExpectedRatio": 299.9259478322588
+          },
+          {
+            "minimumMarkedExposuresPerVisit": 3,
+            "firstPixels": 1543,
+            "secondPixels": 1721,
+            "bothPixels": 862,
+            "wholeChipIndependenceExpected": 0.31656062602996826,
+            "tileMarginalIndependenceExpected": 1.285888671875,
+            "overTileExpectedRatio": 670.3535219289919
+          }
+        ]
+      },
+      {
+        "chip": 2,
+        "comparedPixels": 8388608,
+        "rowsFirstVisitCounts0To5ColumnsSecond": [
+          [
+            8054972,
+            193622,
+            2398,
+            212,
+            171,
+            56
+          ],
+          [
+            128586,
+            3828,
+            205,
+            88,
+            57,
+            15
+          ],
+          [
+            1203,
+            172,
+            111,
+            63,
+            41,
+            19
+          ],
+          [
+            173,
+            65,
+            74,
+            77,
+            73,
+            39
+          ],
+          [
+            404,
+            66,
+            43,
+            75,
+            136,
+            71
+          ],
+          [
+            919,
+            93,
+            17,
+            31,
+            84,
+            349
+          ]
+        ],
+        "thresholds": [
+          {
+            "minimumMarkedExposuresPerVisit": 1,
+            "firstPixels": 137177,
+            "secondPixels": 202351,
+            "bothPixels": 5892,
+            "wholeChipIndependenceExpected": 3308.9999111890793,
+            "tileMarginalIndependenceExpected": 3390.498046875,
+            "overTileExpectedRatio": 1.737797786207433
+          },
+          {
+            "minimumMarkedExposuresPerVisit": 2,
+            "firstPixels": 4398,
+            "secondPixels": 4505,
+            "bothPixels": 1303,
+            "wholeChipIndependenceExpected": 2.3618924617767334,
+            "tileMarginalIndependenceExpected": 4.704345703125,
+            "overTileExpectedRatio": 276.9779438476309
+          },
+          {
+            "minimumMarkedExposuresPerVisit": 3,
+            "firstPixels": 2789,
+            "secondPixels": 1657,
+            "bothPixels": 935,
+            "wholeChipIndependenceExpected": 0.5509105920791626,
+            "tileMarginalIndependenceExpected": 2.54931640625,
+            "overTileExpectedRatio": 366.76498755027774
+          }
+        ]
+      }
+    ],
+    "scientificClosures": 0
+  },
+  "crossFlagOverlap": {
+    "schema": "BKL046_NGC288_RECURRENCE_OTHER_DQ_V1",
+    "associationArchiveSha256": {
+      "j9l9ab010": "400f6f928f5e39a03a50f8b96fb00c90d9353664733c7902eef5746d9072f30e",
+      "j9l9ad010": "02661aa311e0bdadac2de7f9aea38b1d7344694e2ee6fdb6fddac594bcb8292d"
+    },
+    "scope": "Ten published FLT exposures, recurrence of DQ bit 4096 in at least 3 of 5 exposures of each association. Descriptive overlap with pre-existing DQ bits, not an independent detector defect catalogue.",
+    "flagDefinitionsSource": "https://www.stsci.edu/hst/instrumentation/acs/data-analysis/dq-flag-definitions",
+    "scientificClosures": 0,
+    "chips": [
+      {
+        "chip": 1,
+        "positions": 8388608,
+        "recurrent": 862,
+        "recurrentWithAnyOtherBit": 827,
+        "recurrentWithSameOtherBitAllTen": 817,
+        "bits": [
+          {
+            "bit": 1,
+            "pixelCountAny": 0,
+            "recurrentWithBitAny": 0,
+            "recurrentWithBitAll": 0
+          },
+          {
+            "bit": 2,
+            "pixelCountAny": 0,
+            "recurrentWithBitAny": 0,
+            "recurrentWithBitAll": 0
+          },
+          {
+            "bit": 4,
+            "pixelCountAny": 5128,
+            "recurrentWithBitAny": 6,
+            "recurrentWithBitAll": 6
+          },
+          {
+            "bit": 8,
+            "pixelCountAny": 0,
+            "recurrentWithBitAny": 0,
+            "recurrentWithBitAll": 0
+          },
+          {
+            "bit": 16,
+            "pixelCountAny": 38287,
+            "recurrentWithBitAny": 814,
+            "recurrentWithBitAll": 804
+          },
+          {
+            "bit": 32,
+            "pixelCountAny": 15338,
+            "recurrentWithBitAny": 534,
+            "recurrentWithBitAll": 403
+          },
+          {
+            "bit": 64,
+            "pixelCountAny": 44571,
+            "recurrentWithBitAny": 16,
+            "recurrentWithBitAll": 11
+          },
+          {
+            "bit": 128,
+            "pixelCountAny": 40571,
+            "recurrentWithBitAny": 31,
+            "recurrentWithBitAll": 14
+          },
+          {
+            "bit": 256,
+            "pixelCountAny": 27279,
+            "recurrentWithBitAny": 6,
+            "recurrentWithBitAll": 0
+          },
+          {
+            "bit": 512,
+            "pixelCountAny": 4169,
+            "recurrentWithBitAny": 66,
+            "recurrentWithBitAll": 59
+          },
+          {
+            "bit": 1024,
+            "pixelCountAny": 0,
+            "recurrentWithBitAny": 0,
+            "recurrentWithBitAll": 0
+          },
+          {
+            "bit": 2048,
+            "pixelCountAny": 0,
+            "recurrentWithBitAny": 0,
+            "recurrentWithBitAll": 0
+          },
+          {
+            "bit": 8192,
+            "pixelCountAny": 0,
+            "recurrentWithBitAny": 0,
+            "recurrentWithBitAll": 0
+          },
+          {
+            "bit": 16384,
+            "pixelCountAny": 0,
+            "recurrentWithBitAny": 0,
+            "recurrentWithBitAll": 0
+          },
+          {
+            "bit": 32768,
+            "pixelCountAny": 0,
+            "recurrentWithBitAny": 0,
+            "recurrentWithBitAll": 0
+          }
+        ]
+      },
+      {
+        "chip": 2,
+        "positions": 8388608,
+        "recurrent": 935,
+        "recurrentWithAnyOtherBit": 907,
+        "recurrentWithSameOtherBitAllTen": 899,
+        "bits": [
+          {
+            "bit": 1,
+            "pixelCountAny": 0,
+            "recurrentWithBitAny": 0,
+            "recurrentWithBitAll": 0
+          },
+          {
+            "bit": 2,
+            "pixelCountAny": 0,
+            "recurrentWithBitAny": 0,
+            "recurrentWithBitAll": 0
+          },
+          {
+            "bit": 4,
+            "pixelCountAny": 458,
+            "recurrentWithBitAny": 2,
+            "recurrentWithBitAll": 2
+          },
+          {
+            "bit": 8,
+            "pixelCountAny": 0,
+            "recurrentWithBitAny": 0,
+            "recurrentWithBitAll": 0
+          },
+          {
+            "bit": 16,
+            "pixelCountAny": 38884,
+            "recurrentWithBitAny": 892,
+            "recurrentWithBitAll": 882
+          },
+          {
+            "bit": 32,
+            "pixelCountAny": 13846,
+            "recurrentWithBitAny": 567,
+            "recurrentWithBitAll": 422
+          },
+          {
+            "bit": 64,
+            "pixelCountAny": 45486,
+            "recurrentWithBitAny": 17,
+            "recurrentWithBitAll": 14
+          },
+          {
+            "bit": 128,
+            "pixelCountAny": 49861,
+            "recurrentWithBitAny": 41,
+            "recurrentWithBitAll": 17
+          },
+          {
+            "bit": 256,
+            "pixelCountAny": 21157,
+            "recurrentWithBitAny": 12,
+            "recurrentWithBitAll": 0
+          },
+          {
+            "bit": 512,
+            "pixelCountAny": 4190,
+            "recurrentWithBitAny": 87,
+            "recurrentWithBitAll": 84
+          },
+          {
+            "bit": 1024,
+            "pixelCountAny": 0,
+            "recurrentWithBitAny": 0,
+            "recurrentWithBitAll": 0
+          },
+          {
+            "bit": 2048,
+            "pixelCountAny": 0,
+            "recurrentWithBitAny": 0,
+            "recurrentWithBitAll": 0
+          },
+          {
+            "bit": 8192,
+            "pixelCountAny": 0,
+            "recurrentWithBitAny": 0,
+            "recurrentWithBitAll": 0
+          },
+          {
+            "bit": 16384,
+            "pixelCountAny": 0,
+            "recurrentWithBitAny": 0,
+            "recurrentWithBitAll": 0
+          },
+          {
+            "bit": 32768,
+            "pixelCountAny": 0,
+            "recurrentWithBitAny": 0,
+            "recurrentWithBitAll": 0
+          }
+        ]
+      }
+    ]
+  },
+  "archivePins": {
+    "BKL046-NGC288-Maschere-Ricorrenza-20261211.zip": {
+      "archiveSha256": "0773920f9eef2dab4e28eed8b5b14afd4983e06a8a0955976caf10078b2ecaf3",
+      "reportSha256": "52a43ba208c92535ae6693d3eb5e32e620ea0880f7aeea140144b55c01c0878e"
+    },
+    "BKL046-NGC288-Maschere-Ricorrenza-DQ-20261211.zip": {
+      "archiveSha256": "ba0cc92d95b56ec1f33ae821889deb75aa55a60d09b0f827fb29fec9b2772aa6",
+      "reportSha256": "96be43ae60050bab28fe7328488a6783c78f511309b97005b6e3a1c637d743db"
+    }
+  },
+  "recurrentDetectorPositions": 1797,
+  "withHotPixelFlagAnyExposure": 1706,
+  "withSameOtherFlagAllExposures": 1716,
+  "scientificClosures": 0
+}

@@ -1,0 +1,569 @@
+{
+  "schema": "BKL046_N11B_ACS_CROSS_BAND_PSF_KERNEL_TRANSFER_V1",
+  "sourceProgramSha256": "53c8d285797c4093e0c3f1974a8d356ac330f64bfd39b6a1eeb491ff2531de1f",
+  "sourceReportSha256": "acd4fe9d8b4d1d7c6cd2dc477ad39f20cbd8090c71c47f202002021be67ee2a2",
+  "arrayPins": {
+    "immagini-4662155977262804480.npz": "4e3d45e388ccff4eb8e22ee5ef2638125d9908e1f840ae731210816be705e4f2",
+    "immagini-4662155977262805504.npz": "8135f016a88c8b708a2c56beb4391fcef04f75835910a921cc243c3a55515946",
+    "immagini-4662155977299073920.npz": "435c6d68e5e789171ccd749b76ef04df9377cd15ded306282a687eaf4148f186"
+  },
+  "scope": "Same three archived N11B stars. Train on two in one visit and test the third in the other visit. Both F658N/F660N directions and both alignments prespecified. Tests are overlapping and no physical flux correction is qualified.",
+  "summary": {
+    "f658n": {
+      "trials": 12,
+      "improvedByFivePercent": 6,
+      "worsened": 3,
+      "relativeChangeRangePercent": [
+        -34.6989978451816,
+        92.7355344632105
+      ]
+    },
+    "f660n": {
+      "trials": 12,
+      "improvedByFivePercent": 0,
+      "worsened": 6,
+      "relativeChangeRangePercent": [
+        0.0,
+        14.78153427192388
+      ]
+    }
+  },
+  "rows": [
+    {
+      "inputBand": "f658n",
+      "targetBand": "f660n",
+      "alignment": "gaia",
+      "learningVisit": "01",
+      "testVisit": "02",
+      "heldOutSourceId": "4662155977262804480",
+      "trainingSourceIds": [
+        "4662155977262805504",
+        "4662155977299073920"
+      ],
+      "kernelWeightByRing": [
+        0.6630085792150429,
+        0.33699142078495703,
+        8.229836711522528e-17,
+        3.179422870813742e-17
+      ],
+      "baselineResidual": 0.10619385146275548,
+      "transferredResidual": 0.20467328718380964,
+      "relativeChangePercent": 92.7355344632105,
+      "improvedByFivePercent": false
+    },
+    {
+      "inputBand": "f658n",
+      "targetBand": "f660n",
+      "alignment": "gaia",
+      "learningVisit": "01",
+      "testVisit": "02",
+      "heldOutSourceId": "4662155977262805504",
+      "trainingSourceIds": [
+        "4662155977262804480",
+        "4662155977299073920"
+      ],
+      "kernelWeightByRing": [
+        0.614950675598597,
+        0.3850493244014031,
+        3.558168918819019e-18,
+        0.0
+      ],
+      "baselineResidual": 0.1754254516794658,
+      "transferredResidual": 0.15111977589579195,
+      "relativeChangePercent": -13.85527330896359,
+      "improvedByFivePercent": true
+    },
+    {
+      "inputBand": "f658n",
+      "targetBand": "f660n",
+      "alignment": "gaia",
+      "learningVisit": "01",
+      "testVisit": "02",
+      "heldOutSourceId": "4662155977299073920",
+      "trainingSourceIds": [
+        "4662155977262804480",
+        "4662155977262805504"
+      ],
+      "kernelWeightByRing": [
+        0.7394780856004041,
+        0.26052191439959593,
+        3.285272124064912e-17,
+        2.541098841762901e-17
+      ],
+      "baselineResidual": 0.40549716180558576,
+      "transferredResidual": 0.3764926325012453,
+      "relativeChangePercent": -7.152831643799907,
+      "improvedByFivePercent": true
+    },
+    {
+      "inputBand": "f658n",
+      "targetBand": "f660n",
+      "alignment": "gaia",
+      "learningVisit": "02",
+      "testVisit": "01",
+      "heldOutSourceId": "4662155977262804480",
+      "trainingSourceIds": [
+        "4662155977262805504",
+        "4662155977299073920"
+      ],
+      "kernelWeightByRing": [
+        0.7164212977956566,
+        0.28357870220434334,
+        0.0,
+        3.64097112377261e-17
+      ],
+      "baselineResidual": 0.2103449155773487,
+      "transferredResidual": 0.1373573378537154,
+      "relativeChangePercent": -34.6989978451816,
+      "improvedByFivePercent": true
+    },
+    {
+      "inputBand": "f658n",
+      "targetBand": "f660n",
+      "alignment": "gaia",
+      "learningVisit": "02",
+      "testVisit": "01",
+      "heldOutSourceId": "4662155977262805504",
+      "trainingSourceIds": [
+        "4662155977262804480",
+        "4662155977299073920"
+      ],
+      "kernelWeightByRing": [
+        0.8549144169901368,
+        0.14508558300986313,
+        1.324662231563725e-17,
+        0.0
+      ],
+      "baselineResidual": 0.11979336389580042,
+      "transferredResidual": 0.11855780175387706,
+      "relativeChangePercent": -1.0314111748277455,
+      "improvedByFivePercent": false
+    },
+    {
+      "inputBand": "f658n",
+      "targetBand": "f660n",
+      "alignment": "gaia",
+      "learningVisit": "02",
+      "testVisit": "01",
+      "heldOutSourceId": "4662155977299073920",
+      "trainingSourceIds": [
+        "4662155977262804480",
+        "4662155977262805504"
+      ],
+      "kernelWeightByRing": [
+        0.8928115479509585,
+        0.10718845204904151,
+        4.5130880753327795e-17,
+        0.0
+      ],
+      "baselineResidual": 0.2302297692897262,
+      "transferredResidual": 0.19542281029218483,
+      "relativeChangePercent": -15.118357241517067,
+      "improvedByFivePercent": true
+    },
+    {
+      "inputBand": "f658n",
+      "targetBand": "f660n",
+      "alignment": "centered",
+      "learningVisit": "01",
+      "testVisit": "02",
+      "heldOutSourceId": "4662155977262804480",
+      "trainingSourceIds": [
+        "4662155977262805504",
+        "4662155977299073920"
+      ],
+      "kernelWeightByRing": [
+        0.7270682572108911,
+        0.27293174278910903,
+        0.0,
+        1.5612511283791264e-17
+      ],
+      "baselineResidual": 0.16784054499968848,
+      "transferredResidual": 0.11036195005900536,
+      "relativeChangePercent": -34.24595346779278,
+      "improvedByFivePercent": true
+    },
+    {
+      "inputBand": "f658n",
+      "targetBand": "f660n",
+      "alignment": "centered",
+      "learningVisit": "01",
+      "testVisit": "02",
+      "heldOutSourceId": "4662155977262805504",
+      "trainingSourceIds": [
+        "4662155977262804480",
+        "4662155977299073920"
+      ],
+      "kernelWeightByRing": [
+        0.6861296798027331,
+        0.31387032019726685,
+        3.026000358832331e-17,
+        0.0
+      ],
+      "baselineResidual": 0.11656262111998555,
+      "transferredResidual": 0.17936857849349241,
+      "relativeChangePercent": 53.881730498198536,
+      "improvedByFivePercent": false
+    },
+    {
+      "inputBand": "f658n",
+      "targetBand": "f660n",
+      "alignment": "centered",
+      "learningVisit": "01",
+      "testVisit": "02",
+      "heldOutSourceId": "4662155977299073920",
+      "trainingSourceIds": [
+        "4662155977262804480",
+        "4662155977262805504"
+      ],
+      "kernelWeightByRing": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baselineResidual": 0.2546841479598208,
+      "transferredResidual": 0.2546841479598208,
+      "relativeChangePercent": 0.0,
+      "improvedByFivePercent": false
+    },
+    {
+      "inputBand": "f658n",
+      "targetBand": "f660n",
+      "alignment": "centered",
+      "learningVisit": "02",
+      "testVisit": "01",
+      "heldOutSourceId": "4662155977262804480",
+      "trainingSourceIds": [
+        "4662155977262805504",
+        "4662155977299073920"
+      ],
+      "kernelWeightByRing": [
+        0.8271590999219861,
+        0.17284090007801378,
+        0.0,
+        0.0
+      ],
+      "baselineResidual": 0.10120411074291712,
+      "transferredResidual": 0.09709688439320222,
+      "relativeChangePercent": -4.058359210475404,
+      "improvedByFivePercent": false
+    },
+    {
+      "inputBand": "f658n",
+      "targetBand": "f660n",
+      "alignment": "centered",
+      "learningVisit": "02",
+      "testVisit": "01",
+      "heldOutSourceId": "4662155977262805504",
+      "trainingSourceIds": [
+        "4662155977262804480",
+        "4662155977299073920"
+      ],
+      "kernelWeightByRing": [
+        0.7224729715226299,
+        0.27752702847737015,
+        1.1299362472834827e-17,
+        0.0
+      ],
+      "baselineResidual": 0.14946945313231177,
+      "transferredResidual": 0.20142438638125737,
+      "relativeChangePercent": 34.759566025142675,
+      "improvedByFivePercent": false
+    },
+    {
+      "inputBand": "f658n",
+      "targetBand": "f660n",
+      "alignment": "centered",
+      "learningVisit": "02",
+      "testVisit": "01",
+      "heldOutSourceId": "4662155977299073920",
+      "trainingSourceIds": [
+        "4662155977262804480",
+        "4662155977262805504"
+      ],
+      "kernelWeightByRing": [
+        0.8568536864503065,
+        0.1431463135496935,
+        7.941780913456322e-18,
+        2.8541622190680904e-17
+      ],
+      "baselineResidual": 0.24465998373201933,
+      "transferredResidual": 0.1898054482894926,
+      "relativeChangePercent": -22.420722263518954,
+      "improvedByFivePercent": true
+    },
+    {
+      "inputBand": "f660n",
+      "targetBand": "f658n",
+      "alignment": "gaia",
+      "learningVisit": "01",
+      "testVisit": "02",
+      "heldOutSourceId": "4662155977262804480",
+      "trainingSourceIds": [
+        "4662155977262805504",
+        "4662155977299073920"
+      ],
+      "kernelWeightByRing": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baselineResidual": 0.10904632475012718,
+      "transferredResidual": 0.10904632475012718,
+      "relativeChangePercent": 0.0,
+      "improvedByFivePercent": false
+    },
+    {
+      "inputBand": "f660n",
+      "targetBand": "f658n",
+      "alignment": "gaia",
+      "learningVisit": "01",
+      "testVisit": "02",
+      "heldOutSourceId": "4662155977262805504",
+      "trainingSourceIds": [
+        "4662155977262804480",
+        "4662155977299073920"
+      ],
+      "kernelWeightByRing": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baselineResidual": 0.16869528744501452,
+      "transferredResidual": 0.16869528744501452,
+      "relativeChangePercent": 0.0,
+      "improvedByFivePercent": false
+    },
+    {
+      "inputBand": "f660n",
+      "targetBand": "f658n",
+      "alignment": "gaia",
+      "learningVisit": "01",
+      "testVisit": "02",
+      "heldOutSourceId": "4662155977299073920",
+      "trainingSourceIds": [
+        "4662155977262804480",
+        "4662155977262805504"
+      ],
+      "kernelWeightByRing": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baselineResidual": 0.3938857941801833,
+      "transferredResidual": 0.3938857941801833,
+      "relativeChangePercent": 0.0,
+      "improvedByFivePercent": false
+    },
+    {
+      "inputBand": "f660n",
+      "targetBand": "f658n",
+      "alignment": "gaia",
+      "learningVisit": "02",
+      "testVisit": "01",
+      "heldOutSourceId": "4662155977262804480",
+      "trainingSourceIds": [
+        "4662155977262805504",
+        "4662155977299073920"
+      ],
+      "kernelWeightByRing": [
+        0.8350333473901295,
+        0.16496665260987065,
+        0.0,
+        2.0801435118671108e-17
+      ],
+      "baselineResidual": 0.1951291278819608,
+      "transferredResidual": 0.223972206794339,
+      "relativeChangePercent": 14.78153427192388,
+      "improvedByFivePercent": false
+    },
+    {
+      "inputBand": "f660n",
+      "targetBand": "f658n",
+      "alignment": "gaia",
+      "learningVisit": "02",
+      "testVisit": "01",
+      "heldOutSourceId": "4662155977262805504",
+      "trainingSourceIds": [
+        "4662155977262804480",
+        "4662155977299073920"
+      ],
+      "kernelWeightByRing": [
+        0.7783127315435165,
+        0.2216872684564835,
+        6.529096733342872e-17,
+        2.699663409488906e-17
+      ],
+      "baselineResidual": 0.11926047148661827,
+      "transferredResidual": 0.12464028648112391,
+      "relativeChangePercent": 4.510979142916849,
+      "improvedByFivePercent": false
+    },
+    {
+      "inputBand": "f660n",
+      "targetBand": "f658n",
+      "alignment": "gaia",
+      "learningVisit": "02",
+      "testVisit": "01",
+      "heldOutSourceId": "4662155977299073920",
+      "trainingSourceIds": [
+        "4662155977262804480",
+        "4662155977262805504"
+      ],
+      "kernelWeightByRing": [
+        0.9828641434079433,
+        0.017135856592056836,
+        0.0,
+        1.0570971181733668e-18
+      ],
+      "baselineResidual": 0.20589941822104227,
+      "transferredResidual": 0.2080014388005422,
+      "relativeChangePercent": 1.0208968037215715,
+      "improvedByFivePercent": false
+    },
+    {
+      "inputBand": "f660n",
+      "targetBand": "f658n",
+      "alignment": "centered",
+      "learningVisit": "01",
+      "testVisit": "02",
+      "heldOutSourceId": "4662155977262804480",
+      "trainingSourceIds": [
+        "4662155977262805504",
+        "4662155977299073920"
+      ],
+      "kernelWeightByRing": [
+        0.9396317668185579,
+        0.06036823318144217,
+        0.0,
+        0.0
+      ],
+      "baselineResidual": 0.15986699386593767,
+      "transferredResidual": 0.17444926927421683,
+      "relativeChangePercent": 9.121504730681096,
+      "improvedByFivePercent": false
+    },
+    {
+      "inputBand": "f660n",
+      "targetBand": "f658n",
+      "alignment": "centered",
+      "learningVisit": "01",
+      "testVisit": "02",
+      "heldOutSourceId": "4662155977262805504",
+      "trainingSourceIds": [
+        "4662155977262804480",
+        "4662155977299073920"
+      ],
+      "kernelWeightByRing": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baselineResidual": 0.11820395649753432,
+      "transferredResidual": 0.11820395649753432,
+      "relativeChangePercent": 0.0,
+      "improvedByFivePercent": false
+    },
+    {
+      "inputBand": "f660n",
+      "targetBand": "f658n",
+      "alignment": "centered",
+      "learningVisit": "01",
+      "testVisit": "02",
+      "heldOutSourceId": "4662155977299073920",
+      "trainingSourceIds": [
+        "4662155977262804480",
+        "4662155977262805504"
+      ],
+      "kernelWeightByRing": [
+        0.8815894452898839,
+        0.06977366859901794,
+        0.04863688611109825,
+        0.0
+      ],
+      "baselineResidual": 0.23712298372111562,
+      "transferredResidual": 0.24545966512441778,
+      "relativeChangePercent": 3.5157626951536125,
+      "improvedByFivePercent": false
+    },
+    {
+      "inputBand": "f660n",
+      "targetBand": "f658n",
+      "alignment": "centered",
+      "learningVisit": "02",
+      "testVisit": "01",
+      "heldOutSourceId": "4662155977262804480",
+      "trainingSourceIds": [
+        "4662155977262805504",
+        "4662155977299073920"
+      ],
+      "kernelWeightByRing": [
+        0.9587261653325397,
+        0.041273834667460395,
+        0.0,
+        7.074419175467916e-18
+      ],
+      "baselineResidual": 0.09978833101741771,
+      "transferredResidual": 0.10332840276509073,
+      "relativeChangePercent": 3.5475808760195626,
+      "improvedByFivePercent": false
+    },
+    {
+      "inputBand": "f660n",
+      "targetBand": "f658n",
+      "alignment": "centered",
+      "learningVisit": "02",
+      "testVisit": "01",
+      "heldOutSourceId": "4662155977262805504",
+      "trainingSourceIds": [
+        "4662155977262804480",
+        "4662155977299073920"
+      ],
+      "kernelWeightByRing": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baselineResidual": 0.15705912021481888,
+      "transferredResidual": 0.15705912021481888,
+      "relativeChangePercent": 0.0,
+      "improvedByFivePercent": false
+    },
+    {
+      "inputBand": "f660n",
+      "targetBand": "f658n",
+      "alignment": "centered",
+      "learningVisit": "02",
+      "testVisit": "01",
+      "heldOutSourceId": "4662155977299073920",
+      "trainingSourceIds": [
+        "4662155977262804480",
+        "4662155977262805504"
+      ],
+      "kernelWeightByRing": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baselineResidual": 0.2174553192918972,
+      "transferredResidual": 0.2174553192918972,
+      "relativeChangePercent": 0.0,
+      "improvedByFivePercent": false
+    }
+  ],
+  "nativeExecutions": 0,
+  "scientificClosures": 0,
+  "archiveSha256": "778ec1ddca4f3cb7db8aee700970d2d9ee4199098228871e2a9b9c93989201e9",
+  "reportSha256": "5951054138fd216a0fdd84609b0a909796463a6fa9f7fd8d1601f823427118ed",
+  "physicalCopies": [
+    "H",
+    "K"
+  ]
+}
