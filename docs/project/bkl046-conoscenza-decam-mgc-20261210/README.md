@@ -785,3 +785,15 @@ Ricalcolando le mediane dopo ciascuna delle 16 omissioni ammissibili per GD153, 
 Il collaudo con FITS sintetici a pieno formato ha riprodotto il riuso dello stesso piano pixel in due file con impronte SHA-256 diverse. Dopo la rilettura di entrambe le copie archiviate, il nuovo controllo accetta il lotto con 24 piani UInt16 distinti e respinge quello con piani identici. Eseguire il controllo prima di usare le raccomandazioni del pilota, con l'impronta attestata della camera e quella dello ZIP custodito. Il primo lotto Eagle reale e la verifica della sua provenienza restano aperti.
 
 [Riscontro del collaudo](BKL051-QHY695A-Piani-Pixel-Pilota-20261212.json)
+
+### BKL-051 e calcolo delle durate dopo la verifica dei pixel
+
+Il nuovo comando calcola le durate comuni del pilota dopo aver riletto e ricalcolato entrambe le copie custodite e aver verificato l'unicità dei piani UInt16. Il calcolo usa lo stesso ZIP verificato e lega la proposta a manifesto, piano e impronta della camera. Nel collaudo ARB e RQ, 24 piani sintetici distinti hanno prodotto 12 durate proposte. Il lotto con due piani identici è stato respinto prima di calcolare le durate e di creare il risultato. L'uso sul primo lotto reale Eagle resta da verificare.
+
+[Riscontro del collaudo](BKL051-QHY695A-Durate-Pilota-Controllo-Vincolante-20261212.json)
+
+### BKL-046 e revoca dello scrittore CFA su replica NTFS
+
+La replica ha verificato che gli handle di scrittura già aperti impediscono la custodia esclusiva anche dopo la revoca dei permessi. Dopo la chiusura degli handle, la lettura era disponibile e la creazione risultava respinta per i due ruoli provati. Il riscontro ARB e RQ riguarda una replica temporanea. La qualifica dei ruoli operativi e la prova nativa della geometria restano aperte.
+
+[Riscontro della replica NTFS](BKL046-CFA-Square-Custodia-Revoca-Scrittore-Replica-20261212.json)
