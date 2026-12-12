@@ -26,3 +26,16 @@ Le revisioni ARB e RQ hanno approvato il collaudo in replica. Nei sei casi funzi
 Due processi distinti sono stati arrestati subito dopo la scrittura della ricevuta di avvio o chiusura. In entrambi i casi i byte riletti coincidevano con la risposta del verificatore. Un nuovo processo ha tentato una seconda pubblicazione, che è stata respinta, e ha riletto la ricevuta intatta.
 
 Il test usa lock NTFS e pubblicazione esclusiva su O:. L'attestazione, l'ammissione R4 e la grafica sono simulate. Restano da qualificare il recupero operativo, la tenuta in caso di perdita di alimentazione e gli import transitivi Python. [Riscontro della replica](Orion-Correction-Mandati-Arresto-Replica-riscontro.json)
+    
+## Qualifica del broker per il servizio SCM
+
+La revisione R7 ha rilevato che il servizio e l'osservatore tentavano di aprire il token l'uno dell'altro.
+R9 verifica sul canale locale l'identità del mittente e controlla la stessa proiezione R4 a due checkpoint.
+L'osservatore ha verificato identità, SHA-256 e DACL del file di replica a ogni passaggio.
+Il collaudo interattivo ha osservato tre volte la finestra e tre volte l'uscita e ha usato chiavi effimere.
+
+Nella replica il file era leggibile. Il codice Win32 5, richiesto per il token ristretto, è stato riprodotto mediante simulazione del risultato Win32.
+ARB ha approvato la candidata a condizione che la microprova d'identificazione riesca con il servizio reale in Sessione 0.
+Dopo tale verifica resta la revisione RQ del collaudo diagnostico. La qualifica di produzione e l'ammissione R4 restano aperte.
+[Riscontro SCM R9](Orion-Correction-SCM-R9-riscontro.json)
+
