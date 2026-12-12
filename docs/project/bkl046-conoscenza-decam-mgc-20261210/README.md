@@ -732,3 +732,23 @@ Il lotto preliminare da 20 copre i quattro schemi Bayer e i cinque
 stati di fase. Firma del piano, ammissione R4, verso delle coordinate
 e provenienza degli export di PixInsight restano da qualificare.
 [Riscontri revisionati e impronte](BKL046-CFA-Square-Mappe-Confronto-e-Roster-20261212.json).
+
+### CFA Square, preparazione del controllo geometrico
+
+ARB e RQ hanno verificato 1.536 coppie CFA/RGB con i relativi XDRZ.
+Nella replica dei casi 400 e 1633 sono stati riletti 21 file e 14
+riferimenti assoluti. Le 576 ipotesi geometriche coprono i versi delle
+traslazioni, gli orientamenti, due dimensioni del drop e i ritagli
+dichiarati. Nel modello l'ipotesi 536 riproduce le mappe canoniche.
+
+Il lettore FITS grezzo V2 verifica i parametri di scala prima di
+leggere i pixel, disattiva la riscalatura automatica e applica il
+ritaglio candidato in memoria. In replica, la verifica della
+provenienza ha riletto 40 file del lotto preliminare e 3.840 del
+lotto completo. Il controllo dei tentativi incompleti conserva
+file parziali e finestre da ispezionare.
+
+Restano da verificare la convenzione geometrica e gli export reali
+di PixInsight, con osservazioni del processo originale provenienti
+dal supervisore protetto e ammissione R4.
+[Riscontri revisionati e impronte](BKL046-CFA-Square-Preparazione-Controllo-Geometria-20261212.json).
