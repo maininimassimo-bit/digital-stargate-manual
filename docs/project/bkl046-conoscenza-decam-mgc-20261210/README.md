@@ -573,3 +573,20 @@ Le chiavi effimere del collaudo non conferiscono approvazione operativa.
 Restano da emettere le ricevute operative ARB e RQ per i nuovi descrittori.
 Il collaudo ha osservato zero chiamate di avvio e zero richieste di ammissione.
 [Riscontro riepilogativo e impronte degli archivi](BKL051-R4-Riallineamento-Pacchetto-Completo-20261212-Sintesi.json).
+
+### Revisioni indipendenti dei collaudi R4 su DSG-Shared
+
+Per 47 Tuc, ARB e RQ hanno riprodotto il rilascio dopo la verifica delle copie H: e K:,
+la trattenuta in caso di conflitto sulla seconda copia e il rifiuto esplicito di
+`RELEASE` dopo l'uscita 44. La verifica delle copie è applicata dal client.
+Il runtime numerico era emulato.
+
+Per BKL-051, entrambi i revisori hanno riprodotto i tre controlli del launcher fino a
+`root.check()`. Sulla baseline `fd6`, il bootstrap Python effettivo ha verificato
+i byte dei 33 file modulo originari e ha eseguito una callback diagnostica.
+Gli altri due descrittori condividono la stessa invocazione e le stesse impronte
+Python. `run_parent` non è stato invocato.
+
+Le approvazioni riguardano la replica. Restano aperte la qualifica del registro e
+della catena di produzione, l'ammissione R4 per la candidata e le rispettive prove
+scientifiche. [Sintesi e impronte delle evidenze](BKL046-BKL051-R4-Revisioni-Collaudi-Replica-20261212.json).
