@@ -1,0 +1,29 @@
+{
+  "schema": "BKL051_QHY695A_BIAS_MASTER_SENSITIVITY_REVIEWS_V1",
+  "archiveSha256": "af8351edc0079d91d2952c221dc756e256fe5d616db7cd5a791e8dfc6fbf22e0",
+  "reportSha256": "01bc4f98f8687f5a274e12426ed4a36fb56084c609475dee26754a425087e246",
+  "reviewedFiles": {
+    "protocollo-bias-righe-master-f06.json": "a13f5e55cb4462ea4aef8f4e5ac48dcf6be19872037ad0d3d06daf7c0ce385f2",
+    "misura-bias-righe-master-f06.py": "6a1d6234aaee12fc2882b6cbe48b4c8553221c673bea930fe7a95ac5e636dd3f",
+    "riscontro-bias-righe-master-f06.json": "01bc4f98f8687f5a274e12426ed4a36fb56084c609475dee26754a425087e246",
+    "BKL051-QHY695A-Bias-Influenza-Master.md": "53d18fde2ab7c12a1e25f86b261e3d8d1bff8fbb3d3f172bffaaf4baecff122b"
+  },
+  "reviews": [
+    {
+      "role": "ARB",
+      "decision": "APPROVED_OFFLINE",
+      "independentReplayIdentical": true,
+      "verifiedHoldoutFramesExcludedFromOwnMasters": true
+    },
+    {
+      "role": "RQ",
+      "decision": "APPROVED_OFFLINE",
+      "independentReplayIdentical": true,
+      "verifiedAbsoluteFirstQuarterRowRmsMedianLower": 6,
+      "verifiedAbsoluteFirstQuarterPixelRmsMedianHigher": 8
+    }
+  ],
+  "approvalScope": "Historical within-sequence five-frame master comparison",
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

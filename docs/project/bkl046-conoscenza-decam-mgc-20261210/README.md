@@ -915,3 +915,16 @@ Sul ritaglio Orion, dalle dimensioni dichiarate nelle dieci tessere e dalla loro
 Il DQ originale coincide pixel per pixel con gli zeri positivi codificati. Orion ha il 93,15% di pixel validi, ma da 34 a 40 finestre complete sono interamente marcate sulle quattro griglie da 87 o 90 pixel. Il controllo M20 ha il 92,42% di pixel validi e nessuna finestra completa interamente marcata. Il controllo M20 riguarda solo il FITS d'ingresso, già dimostrato esterno alla copertura dell'atlante. Nessun dato pixel dell'atlante è stato decodificato.
 
 [Riscontro e impronte degli ingressi](BKL046-MARS-ZTF-S08-Scala-e-Supporto-DQ-20261213.json)
+
+### Confronto spaziale ZTF, VPHAS+ e SHASSA sul centro catalografico di M20
+
+Su una posa ZTF r, 10.415 di 16.641 campioni soddisfano insieme i criteri DQ ZTF e confidenza VPHAS+ r. A pixel nativo SHASSA, VPHAS+ r riduce l'errore del piano spaziale in sette partizioni su sette. Aggiungere SHASSA dopo VPHAS+ r migliora quattro partizioni e peggiora le altre tre. Le due griglie 2 × 2 non raggiungono il supporto necessario per valutare le partizioni. La prova riguarda una sola posa e il supporto comune, con zero chiusure scientifiche.
+
+[Riscontro e impronte degli ingressi](BKL046-M20-ZTF-VPHAS-SHASSA-20261213.json)
+
+
+### Sensibilità dei master bias QHY695A allo scatto 0
+
+Il confronto su otto scatti di verifica esclusi dai rispettivi master usa la stessa sequenza storica. Nel primo quarto delle righe, la sostituzione dello scatto 1 con lo scatto 0 aumenta l’RMS di riga di +0,707 ADU con il master medio e +0,400 ADU con il master mediano, in mediana sugli otto scatti. L’aumento dell’RMS per pixel è rispettivamente +0,054 e +0,083 ADU. Il compromesso lascia aperta la selezione del master da usare sul pilota Eagle.
+
+[Riscontro e impronte degli ingressi](BKL051-QHY695A-Bias-Influenza-Master-20261213.json)
