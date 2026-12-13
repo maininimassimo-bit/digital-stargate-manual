@@ -907,3 +907,11 @@ Nella coppia storica con la maggiore varianza a pieno campo, il primo scatto con
 L'ordine dei file identifica il primo scatto del gruppo archiviato. Stato termico, avvio, reset e causa del profilo restano indeterminati. Nessun fotogramma è stato escluso dai rapporti storici.
 
 [Riscontro e impronte degli ingressi](BKL051-QHY695A-Bias-Profilo-Riga-Scatti-20261213.json)
+
+### Scala geometrica MARS S08 e supporto DQ dell'ingresso ZTF
+
+Sul ritaglio Orion, dalle dimensioni dichiarate nelle dieci tessere e dalla loro WCS risulta un passo geometrico stimato di 88,73–90,32 secondi d'arco per la griglia ridotta, pari a circa 35 intervalli attraverso il campo proiettato. La stima usa i metadati e non misura la risoluzione della correzione in PixInsight.
+
+Il DQ originale coincide pixel per pixel con gli zeri positivi codificati. Orion ha il 93,15% di pixel validi, ma da 34 a 40 finestre complete sono interamente marcate sulle quattro griglie da 87 o 90 pixel. Il controllo M20 ha il 92,42% di pixel validi e nessuna finestra completa interamente marcata. Il controllo M20 riguarda solo il FITS d'ingresso, già dimostrato esterno alla copertura dell'atlante. Nessun dato pixel dell'atlante è stato decodificato.
+
+[Riscontro e impronte degli ingressi](BKL046-MARS-ZTF-S08-Scala-e-Supporto-DQ-20261213.json)
