@@ -879,3 +879,17 @@ Sui tre FLT della stessa coorte iniziale, la maschera DQ d'archivio lascia **zer
 Nella prova separata, neutralizzando solo il bit 4096 in memoria nelle due pose da dieci secondi, si misurano 123 e 89 coppie, con **60 sorgenti comuni**. Sulle 60 sorgenti, le mediane dei rapporti normalizzati delle visite 01/A8 e 95/A8 sono 1,00894 e 1,01065. Fra le due pose da dieci secondi la mediana è 0,99858. Tutte le aperture recuperate nelle due pose lunghe contengono pixel originariamente marcati 4096. Il confronto misura la sensibilità al flag e lascia aperta la validazione della fotometria sui pixel marcati e del trasferimento di flusso.
 
 [Definizioni DQ di STScI](https://www.stsci.edu/hst/instrumentation/acs/data-analysis/dq-flag-definitions) · [Riscontro e impronte degli archivi](BKL046-GO9433-F606W-Trasferimento-DQ-Rendiconto-20261213.json)
+
+### Capacità di acquisizione F06 dopo la compressione NTFS
+
+Il piano QHY695A riserva 2.996.000.000 byte per le due sessioni e il pilota. La rilettura misura 3.461.373.952 byte liberi su O:, un margine di circa 0,43 GiB sul piano. H: e K: fisici hanno spazio per entrambe le sessioni. La verifica riguarda la capacità e non avvia acquisizioni.
+
+[Riscontro di capacità](BKL051-QHY695A-Capacita-Dopo-Compressione-20261213.json)
+
+### Verifica delle ali F606W su soli pixel con DQ zero
+
+Sulle 60 sorgenti preselezionate, una griglia angolare comune e la maschera DQ integrale rendono misurabili le ali in tutte e tre le esposizioni per 8 sorgenti. Il rapporto segnale-rumore condizionale esclude 51 sorgenti e una ulteriore sorgente ha supporto comune insufficiente. I rapporti individuali sono conservati. La soglia di almeno 10 sorgenti per calcolare i quantili compare nel codice archiviato e manca nel JSON del protocollo.
+
+Il controllo esclude il nucleo e rifiuta ogni campione con un pixel contribuente marcato. La selezione proviene dal confronto diagnostico precedente. PSF, incertezze correlate e trasferimento del flusso totale restano da qualificare.
+
+[Fotometria ACS di STScI](https://hst-docs.stsci.edu/acsdhb/chapter-5-acs-data-analysis/5-1-photometry) · [Riscontro e impronte degli ingressi](BKL046-GO9433-F606W-Trasferimento-Ali-DQIntegro-20261213.json)
