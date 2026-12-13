@@ -936,3 +936,11 @@ Le due esposizioni ZTF r da 30 s del 9 maggio e del 6 giugno 2025 usano lo stess
 I modelli sono stimati separatamente per ciascuna posa e confrontati sulle stesse partizioni. Restano aperti il trasferimento tra epoche, la verifica su rivelatori distinti e la calibrazione del fondo assoluto.
 
 [Riscontro e impronte degli ingressi](BKL046-M20-ZTF-VPHAS-Due-Epoche-20261213.json)
+
+### Ripetibilità del confronto M20 su due rivelatori ZTF
+
+Le quattro pose ZTF r da 30 s dei CCD 3 e 11 condividono 8.914 punti con scienza finita, DQ zero e confidenza VPHAS+ r sufficiente. Nelle sei partizioni valutabili a pixel SHASSA nativo, l'aggiunta di VPHAS+ r riduce l'errore in ogni posa, con riduzioni mediane del 69,4–69,9%. Dopo VPHAS+ r, SHASSA migliora due partizioni in tutte e quattro le pose e ne peggiora due in tutte. Le due griglie 2 × 2 restano prive di partizioni valutabili.
+
+Campo, date, CCD e quadrante cambiano insieme tra le due coppie. I modelli sono stimati separatamente. La verifica riguarda il supporto comune al centro di M20. Restano da qualificare il trasferimento dei coefficienti, la PSF, il fondo assoluto e il recupero dei pixel mascherati.
+
+[Riscontro e impronte degli ingressi](BKL046-M20-ZTF-Due-Rivelatori-20261213.json)
