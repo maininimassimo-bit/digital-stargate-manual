@@ -999,3 +999,11 @@ A banda intera CALOBS 019, ricalibrazione storica dei dati Oke, prevede F606W/F6
 Escludere gli intervalli segnalati dallo STIS storico mantiene il 94,73% del peso F606W e agisce solo sulle previsioni sintetiche, senza confrontare bande ridotte con i rapporti ACS misurati. Le versioni storiche condividono osservazioni o elementi della calibrazione. La scala assoluta resta aperta. [Provenienza CALOBS](https://www.stsci.edu/hst/instrumentation/reference-data-for-calibration-and-tools/astronomical-catalogs/calobs)
 
 [Riscontro e impronte degli ingressi](BKL046-G191B2B-CALOBS-20261213.json)
+
+### Contrasto locale e durata nei dark storici M51 F06
+
+Le coordinate sono selezionate sui primi 16 dark e verificate sui quattro rimanenti alle stesse durate. Per le 92 coordinate selezionate a 100 ADU, il modello con pendenza e intercetta riduce l'RMSE rispetto a un livello costante in 91 casi. L'RMSE mediano passa da 1.049,27 a 61,53 ADU. A 200 ADU migliora in tutte le 69 coordinate, con mediane da 1.698,14 a 78,30 ADU.
+
+Le soglie generano campioni sovrapposti. La prova verifica il contrasto alle durate già usate per la stima, in una sola giornata. Tempo della sequenza e temperatura possono covariare con la durata. Restano aperte la prova in una sessione indipendente, la calibrazione della corrente fisica di buio e la mappa difetti.
+
+[Riscontro e impronte degli ingressi](BKL051-F06-Dark-Contrasto-Durata-20261213.json)
