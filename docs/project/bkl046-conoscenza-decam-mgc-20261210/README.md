@@ -893,3 +893,9 @@ Sulle 60 sorgenti preselezionate, una griglia angolare comune e la maschera DQ i
 Il controllo esclude il nucleo e rifiuta ogni campione con un pixel contribuente marcato. La selezione proviene dal confronto diagnostico precedente. PSF, incertezze correlate e trasferimento del flusso totale restano da qualificare.
 
 [Fotometria ACS di STScI](https://hst-docs.stsci.edu/acsdhb/chapter-5-acs-data-analysis/5-1-photometry) · [Riscontro e impronte degli ingressi](BKL046-GO9433-F606W-Trasferimento-Ali-DQIntegro-20261213.json)
+
+### Varianza delle somme di pixel nei bias e nei flat storici QHY695A
+
+Su blocchi 32×32 a pieno campo, il rapporto tra varianza misurata e riferimento a pixel indipendenti varia da 0,98 a 1,05 nelle 25 coppie di flat per la prima origine della griglia. Nelle cinque coppie di bias lo stesso rapporto va da 0,80 a 28,65; l'origine spostata conferma l'eccezione (23,95). Le medie delle righe di blocchi spiegano il 97,7% e il 97,4% della dispersione di quella coppia nelle due griglie. Le coordinate della zona centrale nel riscontro sono relative al ritaglio. Per convertirle in coordinate del sensore occorre aggiungere 688 pixel in x e 540 in y. I risultati provengono da acquisizioni storiche distinte, senza dark appaiati. Non attribuiscono una causa al profilo spaziale e non qualificano gain o rumore di lettura.
+
+[Riscontro e impronte degli ingressi](BKL051-QHY695A-Varianza-Blocchi-Rendiconto-20261213.json)
