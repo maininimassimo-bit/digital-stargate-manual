@@ -1027,3 +1027,11 @@ Il verificatore sintetico distingue quattro trasformazioni FITS–XISF con confr
 Il prossimo ingresso resta il primo FITS reale di Eagle, seguito dal pilota. Le prove documentate qui riguardano il piano e il verificatore offline.
 
 [Riscontro, revisioni e impronte](BKL051-F06-Replica-Dark-Preparazione-20261213.json)
+
+### Collaudo del calcolo F06 sui dark di replica
+
+Il calcolo per singolo fotogramma usa le coordinate e i coefficienti congelati. La durata nominale seleziona la tabella e quella effettiva determina le previsioni con pendenza. ARB e RQ hanno riprodotto otto confronti sui quattro D5 storici, con quattro trasformazioni reversibili di orientamento e tre controlli negativi.
+
+Nei 20 XISF storici, gain 15, offset 132, modalità Normale, binning 1×1, geometria e temperatura impostata a −10 °C coincidono con il piano del pilota. Il sorgente della build N.I.N.A. 3.2.0.9001 indica l'ordine atteso dei campioni per gli stessi dati. Restano da verificare la provenienza e l'identità della camera, l'origine delle coordinate e il testimone FITS–XISF sulla stessa esposizione.
+
+[Riscontro offline e impronte](BKL051-F06-Replica-Dark-Misura-20261213.json)
