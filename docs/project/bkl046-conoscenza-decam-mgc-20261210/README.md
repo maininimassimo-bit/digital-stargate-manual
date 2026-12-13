@@ -857,3 +857,9 @@ La scelta della variante e il punto zero usano solo le altre stelle. Nel campion
 Sul campo 30 Doradus, applicando lo spostamento fisso di −30 Å a due stelle con spettro Gaia XP, il contrasto assoluto passa da 8,082 a 7,995 con interpolazione lineare e a 7,993 con PCHIP, in unità 100 × log(rapporto). La terza sorgente è priva di flusso GSPC e manca nella risposta XP. Le due stelle utili sono su CCD diversi nella stessa esposizione. La correzione CTE indipendente, le incertezze fra CCD e la covarianza spettrale restano da valutare. Il confronto non qualifica una correzione di passabanda.
 
 [Metadati degli spettri Gaia XP campionati](https://dc.zah.uni-heidelberg.de/tableinfo/gdr3spec.spectra) · [Riscontro del confronto](BKL046-GO9433-A8-F606W-Trasferimento-XP-20261213.json)
+
+### Verifica F606W separata per CCD su GO 9433 A8
+
+Nella stessa posa FLC, 219 nuove sorgenti superano i controlli dell’apertura a 5 pixel e hanno uno spettro Gaia XP utilizzabile. Sul CCD 1 (142 stelle) lo spostamento fisso di −30 Å aumenta il P90 assoluto da 12,141 a 12,159 con interpolazione lineare e a 12,171 con PCHIP. Sul CCD 2 (77 stelle) il P90 si riduce da 5,400 a 5,390 e 5,370 rispettivamente. Le cifre usano 100 × log(rapporto) e il punto zero mediano per ogni CCD e variante. La dispersione mediana mostra le stesse direzioni. L'effetto cambia segno fra CCD e resta piccolo sul P90. Un'unica esposizione e le incertezze non propagate lasciano aperta la qualifica della correzione.
+
+[Metadati degli spettri Gaia XP campionati](https://dc.zah.uni-heidelberg.de/tableinfo/gdr3spec.spectra) · [Riscontro del confronto](BKL046-GO9433-A8-F606W-Passabanda-Per-CCD-20261213.json)
