@@ -1107,3 +1107,11 @@ Con la prenotazione simulata e campioni a 64 bit, il binding restituisce il risu
 In entrambi i casi il binding non restituisce una ricevuta, rifiuta una seconda invocazione e chiude le risorse FITS e immagine. La prova copre il binding e il lettore simulato. Il decoder reale e il ciclo produttivo R4 restano da verificare.
 
 [Riscontro e impronte degli ingressi](BKL046-47Tuc-Rifiuto-Precisione-Binding-20261213.json)
+
+### Copertura nominale MARS S08 sul campo DECam Orion del pilota MGC
+
+Sul FITS esatto del pilota DECam, 561 centri campionati su una griglia 17×33 cadono entro due tile in ciascuna delle cinque bande dell'atlante. Le tile coincidono con quelle trovate sul campo ZTF Orion, anche se le impronte DECam e ZTF sono distinte. La distanza minima campionata dal bordo di una tile equivale a circa 179 intervalli nominali della griglia ridotta.
+
+Il controllo usa il WCS del FITS e i metadati geometrici dell'atlante. I risultati riguardano il campionamento e la geometria nominale. Servono ancora i pixel dell'atlante e la misura nativa per verificare il fondo e la correzione MGC.
+
+[Riscontro e impronte degli ingressi](BKL046-MARS-S08-DECam-Orion-Copertura-20261213.json)
