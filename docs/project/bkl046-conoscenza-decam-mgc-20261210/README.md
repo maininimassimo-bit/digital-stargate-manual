@@ -1115,3 +1115,11 @@ Sul FITS esatto del pilota DECam, 561 centri campionati su una griglia 17×33 ca
 Il controllo usa il WCS del FITS e i metadati geometrici dell'atlante. I risultati riguardano il campionamento e la geometria nominale. Servono ancora i pixel dell'atlante e la misura nativa per verificare il fondo e la correzione MGC.
 
 [Riscontro e impronte degli ingressi](BKL046-MARS-S08-DECam-Orion-Copertura-20261213.json)
+
+### Copertura geometrica continua MARS S08 sul pilota DECam Orion
+
+Il WCS TPV del FITS esatto definisce un limite superiore di 0,491° per il raggio della calotta che racchiude il campo, compresi i bordi esterni dei pixel. Il pixel di riferimento è esterno al rivelatore e il limite delle componenti affini è ricavato dai quattro vertici del rettangolo. La calotta è interamente contenuta in almeno due tile già individuate in ciascuna delle cinque bande, con margine angolare minimo verificato superiore a 4,31°.
+
+La dimostrazione riguarda i modelli geometrici dei metadati. I valori dei pixel dell'atlante e la risposta MGC restano da verificare nella prova nativa.
+
+[Riscontro e impronte degli ingressi](BKL046-MARS-S08-DECam-Orion-Copertura-Continua-20261213.json)
