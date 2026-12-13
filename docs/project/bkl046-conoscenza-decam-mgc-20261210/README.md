@@ -991,3 +991,11 @@ Le due scelte dell’anello di fondo delle misure ACS esistenti sono state rilet
 La scelta dello spettro cambia il segno del piccolo scarto osservato con DQ 256 conservato. L'esclusione conserva un deficit maggiore con entrambe le basi spettrali. Il controllo usa una singola stella e lascia aperta la scala assoluta. [Origine e avvertenze ESO](https://www.eso.org/sci/observing/tools/standards/spectra/okestandards_rev.html)
 
 [Riscontro e impronte degli ingressi](BKL046-G191B2B-ESO-Oke-20261213.json)
+
+### Sensibilità dei rapporti ACS di G191B2B alle versioni CALOBS
+
+A banda intera CALOBS 019, ricalibrazione storica dei dati Oke, prevede F606W/F660N a 1,65466, contro 1,66370 di ESO Oke e 1,62000 dello spettro storico STIS. IUE CALOBS 018 è fuori dal dominio ottico. Conservando DQ 256, gli scarti ACS sono da −0,83% a −0,81% contro CALOBS 019 e da +1,29% a +1,32% contro lo STIS storico. Escludendo DQ 256, lo scarto va da −15,33% a −13,00% fra i cinque riferimenti ottici.
+
+Escludere gli intervalli segnalati dallo STIS storico mantiene il 94,73% del peso F606W e agisce solo sulle previsioni sintetiche, senza confrontare bande ridotte con i rapporti ACS misurati. Le versioni storiche condividono osservazioni o elementi della calibrazione. La scala assoluta resta aperta. [Provenienza CALOBS](https://www.stsci.edu/hst/instrumentation/reference-data-for-calibration-and-tools/astronomical-catalogs/calobs)
+
+[Riscontro e impronte degli ingressi](BKL046-G191B2B-CALOBS-20261213.json)
