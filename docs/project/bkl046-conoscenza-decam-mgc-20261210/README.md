@@ -871,3 +871,11 @@ La registrazione assoluta a Gaia ha trovato da 3 a 5 associazioni iniziali per p
 Nei cataloghi HLA troncati la visita 02 contiene 1 riga con flag stellare 0 su 4 righe restituite. La visita 12 ne contiene 2 su 14. Nessuna corrispondenza reciproca fra le righe con flag 0 cade entro 0,3 secondi d'arco. Il catalogo è un controllo separato sulla scarsità di riferimenti. Le prove lasciano aperto il trasferimento fotometrico F606W dalle pose GO 9018 alla posa A8.
 
 [Riscontro e impronte degli archivi](BKL046-GO9018-Controllo-Repliche-Cinque-Secondi-20261213.json)
+
+### Trasferimento F606W da 1 a 10 secondi e sensibilità al flag 4096
+
+Sui tre FLT della stessa coorte iniziale, la maschera DQ d'archivio lascia **zero coppie qualificate** fra la posa A8 da un secondo e ciascuna posa da dieci secondi. Il flag 4096 è presente nel nucleo dei picchi respinti con un candidato unico. STScI documenta che il flag di AstroDrizzle per raggi cosmici e artefatti viene propagato ai FITS calibrati.
+
+Nella prova separata, neutralizzando solo il bit 4096 in memoria nelle due pose da dieci secondi, si misurano 123 e 89 coppie, con **60 sorgenti comuni**. Sulle 60 sorgenti, le mediane dei rapporti normalizzati delle visite 01/A8 e 95/A8 sono 1,00894 e 1,01065. Fra le due pose da dieci secondi la mediana è 0,99858. Tutte le aperture recuperate nelle due pose lunghe contengono pixel originariamente marcati 4096. Il confronto misura la sensibilità al flag e lascia aperta la validazione della fotometria sui pixel marcati e del trasferimento di flusso.
+
+[Definizioni DQ di STScI](https://www.stsci.edu/hst/instrumentation/acs/data-analysis/dq-flag-definitions) · [Riscontro e impronte degli archivi](BKL046-GO9433-F606W-Trasferimento-DQ-Rendiconto-20261213.json)
