@@ -1131,3 +1131,11 @@ Sul FITS DECam originale, prima di SPFC, il replay confronta cinque alternative 
 Il test dipende dalla forma e dai livelli sintetici e dalla codifica Float32. Il limite operativo resta da misurare sull'ingresso calibrato e sul modello effettivo della stessa invocazione PixInsight.
 
 [Riscontro e impronte degli ingressi](BKL046-MGC-Orion-Limiti-Discriminazione-20261213.json)
+
+### Custodia del primo FITS Eagle QHY695A
+
+Il collaudo con FITS sintetico a pieno formato ha verificato il salvataggio e la rilettura di due copie identiche. Una seconda esecuzione riusa le copie integre e può completare una sola destinazione mancante. Una copia difforme resta disponibile per l'ispezione e fa interrompere il trasferimento. Il file d'origine rimane intatto.
+
+La prova verifica l'importazione. Il primo scatto reale, la provenienza dell'identità della camera e la finestra effettiva di acquisizione restano da verificare prima del lotto pilota.
+
+[Riscontro e impronte degli ingressi](BKL051-QHY695A-Custodia-Primo-FITS-20261213.json)
