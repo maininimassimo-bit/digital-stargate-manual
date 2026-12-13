@@ -952,3 +952,11 @@ Sulle stesse sei partizioni spaziali, il coefficiente VPHAS+ r stimato sulla pos
 Le otto direzioni riusano quattro pose e lo stesso terreno. Il test applica il flusso relativo da MAGZP come diagnostica, senza correzioni di colore o PSF. Restano da qualificare il trasferimento dell'intero modello, il fondo assoluto e il risultato su altri bersagli.
 
 [Riscontro e impronte degli ingressi](BKL046-M20-ZTF-Trasferimento-20261213.json)
+
+### Residui ACS/F606W e colore sintetico XP su GO9433/A8
+
+La verifica su 219 stelle della stessa posa usa partizioni spaziali per ciascun CCD. Dopo posizione e magnitudine Gaia G, aggiungere un colore sintetico da due intervalli XP riduce l'RMSE in tre quadranti su quattro su entrambi i CCD. Le variazioni mediane sono −0,720 e −0,924 nelle unità 100 volte il logaritmo del rapporto HST/GSPC. In un quadrante di ciascun CCD l'errore aumenta, pur entro i range individuali di G e colore del training.
+
+Il predittore e la previsione GSPC condividono l'informazione Gaia XP. Il confronto non qualifica una correzione della risposta, una verifica indipendente della calibrazione o il trasferimento ad altre esposizioni.
+
+[Riscontro e impronte degli ingressi](BKL046-GO9433-A8-F606W-Colore-XP-20261213.json)
