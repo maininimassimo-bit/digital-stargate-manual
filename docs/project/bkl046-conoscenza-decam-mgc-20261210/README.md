@@ -1083,3 +1083,11 @@ Su 16 dark M51 il profilo centrato di riga è stimato su una parte delle colonne
 L'RMS descrive il profilo centrato calcolato con una media di riga troncata al 5% per coda. I due versi e le suddivisioni condividono le esposizioni e sono correlati. Restano da verificare il trasferimento tra acquisizioni indipendenti e l'impiego come correzione operativa.
 
 [Riscontro e impronte degli ingressi](BKL051-F06-Dark-Trasferimento-Righe-20261213.json)
+
+### Verifica del profilo di riga tra coppie distinte F06
+
+Il profilo di riga stimato su D1−D2 è stato applicato a D3−D4 della stessa durata e viceversa. Per ciascuna suddivisione delle colonne, tutti i 16 confronti peggiorano rispetto al profilo senza sottrazione e rispetto all'uso di colonne distinte della stessa coppia. L'aumento mediano dell'RMS è del 49,65% tra le metà del sensore e del 50,07% fra colonne alternate.
+
+Il risultato riguarda una sottrazione a coefficiente unitario su una sola sessione storica. Le misure condividono le stesse esposizioni. Il risultato esclude l'uso diretto del profilo osservato come correzione fra queste coppie e lascia aperta la replica indipendente.
+
+[Riscontro e impronte degli ingressi](BKL051-F06-Dark-Righe-Tra-Coppie-20261213.json)
