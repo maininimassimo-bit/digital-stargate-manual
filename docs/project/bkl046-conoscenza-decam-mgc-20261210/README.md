@@ -1035,3 +1035,15 @@ Il calcolo per singolo fotogramma usa le coordinate e i coefficienti congelati. 
 Nei 20 XISF storici, gain 15, offset 132, modalità Normale, binning 1×1, geometria e temperatura impostata a −10 °C coincidono con il piano del pilota. Il sorgente della build N.I.N.A. 3.2.0.9001 indica l'ordine atteso dei campioni per gli stessi dati. Restano da verificare la provenienza e l'identità della camera, l'origine delle coordinate e il testimone FITS–XISF sulla stessa esposizione.
 
 [Riscontro offline e impronte](BKL051-F06-Replica-Dark-Misura-20261213.json)
+
+### Lacune DQ di Orion alla scala di riferimento S08
+
+Su tutte le origini intere possibili, Orion contiene 291.058 finestre senza pixel DQ validi da 87×87 e 287.293 da 90×90. Il massimo quadrato vuoto è 509×509. Nel controllo M20 è 34×34 e nessuna finestra è vuota alle due larghezze. Le finestre sono sovrapposte, le larghezze derivano dai metadati e M20 è fuori dalla copertura S08 verificata. I conteggi descrivono gli ingressi ZTF. La griglia nativa e la risposta MGC restano da verificare.
+
+[Riscontro DQ, ingressi e revisioni](BKL046-MARS-ZTF-Lacune-DQ-Orion-20261213.json)
+
+### Confronto dell'identificativo Eagle con gli header storici F06
+
+Il collaudo su FITS sintetico e 20 header storici verificati su due copie distingue la corrispondenza storica dalla corrispondenza con un'impronta fornita separatamente. Il confronto non emette identificativi o impronte della camera. ARB e RQ hanno riprodotto tre esiti e tre rifiuti. L'autenticità della fonte esterna e il primo FITS reale Eagle restano da verificare.
+
+[Riscontro del confronto d'identità e revisioni](BKL051-F06-Eagle-Identita-Storica-20261213.json)
