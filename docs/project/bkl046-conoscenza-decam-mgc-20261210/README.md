@@ -1067,3 +1067,11 @@ Il massimo scarto locale osservato è +163,63 unità numeriche FITS. La finestra
 Entrambi i riscontri sono approvati offline da ARB e RQ. Il confronto riguarda la stessa immagine prima di SPFC e non misura il fondo fisico o la risposta MGC.
 
 [Grafico della finestra estrema](BKL046-MGC-DECam-Orion-Finestra-DQ-Estrema-R2-20261213.png) · [Riscontro e revisioni](BKL046-MGC-DECam-Orion-Effetto-DQ-20261213.json)
+
+### Riconciliazione delle revisioni storiche del rendiconto
+
+La verifica delle 87 revisioni fino al commit 67227530 ha confermato 72 coppie coerenti di archivi H e K. Quindici revisioni consecutive avevano ereditato il riferimento all'archivio SCM R6 e al suo predecessore. L'archivio SCM R6 corrisponde alla revisione che lo ha pubblicato per prima. Per le 15 revisioni successive sono stati conservati separatamente i file esatti di GitHub, le impronte e i predecessori del rendiconto. In 14 casi il predecessore è il padre Git diretto e nell'altro caso ci sono cinque commit intermedi.
+
+La riconciliazione mantiene i commit storici e registra la corrispondenza documentale con le due copie fisiche. Zero chiusure scientifiche derivano da questo controllo.
+
+[Riscontro e impronte degli snapshot](BKL046-BKL051-Riconciliazione-15-Revisioni-PR670-20261213.json)
