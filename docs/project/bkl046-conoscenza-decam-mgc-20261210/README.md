@@ -899,3 +899,11 @@ Il controllo esclude il nucleo e rifiuta ogni campione con un pixel contribuente
 Su blocchi 32×32 a pieno campo, il rapporto tra varianza misurata e riferimento a pixel indipendenti varia da 0,98 a 1,05 nelle 25 coppie di flat per la prima origine della griglia. Nelle cinque coppie di bias lo stesso rapporto va da 0,80 a 28,65; l'origine spostata conferma l'eccezione (23,95). Le medie delle righe di blocchi spiegano il 97,7% e il 97,4% della dispersione di quella coppia nelle due griglie. Le coordinate della zona centrale nel riscontro sono relative al ritaglio. Per convertirle in coordinate del sensore occorre aggiungere 688 pixel in x e 540 in y. I risultati provengono da acquisizioni storiche distinte, senza dark appaiati. Non attribuiscono una causa al profilo spaziale e non qualificano gain o rumore di lettura.
 
 [Riscontro e impronte degli ingressi](BKL051-QHY695A-Varianza-Blocchi-Rendiconto-20261213.json)
+
+### Verifica per scatto del profilo per riga nei bias QHY695A
+
+Nella coppia storica con la maggiore varianza a pieno campo, il primo scatto conservato si discosta dal profilo mediano degli altri otto di 3,88 ADU RMS, rispetto a 0,78 ADU del secondo. Spostando la griglia di 16 pixel si ottengono 3,47 e 0,77 ADU. Il confronto concorda con il segnale già individuato nelle coppie incrociate. Misura il profilo dei blocchi di righe dopo la centratura, con lo stesso riferimento per i due scatti.
+
+L'ordine dei file identifica il primo scatto del gruppo archiviato. Stato termico, avvio, reset e causa del profilo restano indeterminati. Nessun fotogramma è stato escluso dai rapporti storici.
+
+[Riscontro e impronte degli ingressi](BKL051-QHY695A-Bias-Profilo-Riga-Scatti-20261213.json)
