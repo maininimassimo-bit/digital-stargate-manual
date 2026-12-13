@@ -863,3 +863,11 @@ Sul campo 30 Doradus, applicando lo spostamento fisso di −30 Å a due stelle c
 Nella stessa posa FLC, 219 nuove sorgenti superano i controlli dell’apertura a 5 pixel e hanno uno spettro Gaia XP utilizzabile. Sul CCD 1 (142 stelle) lo spostamento fisso di −30 Å aumenta il P90 assoluto da 12,141 a 12,159 con interpolazione lineare e a 12,171 con PCHIP. Sul CCD 2 (77 stelle) il P90 si riduce da 5,400 a 5,390 e 5,370 rispettivamente. Le cifre usano 100 × log(rapporto) e il punto zero mediano per ogni CCD e variante. La dispersione mediana mostra le stesse direzioni. L'effetto cambia segno fra CCD e resta piccolo sul P90. Un'unica esposizione e le incertezze non propagate lasciano aperta la qualifica della correzione.
 
 [Metadati degli spettri Gaia XP campionati](https://dc.zah.uni-heidelberg.de/tableinfo/gdr3spec.spectra) · [Riscontro del confronto](BKL046-GO9433-A8-F606W-Passabanda-Per-CCD-20261213.json)
+
+### Verifica delle due pose GO 9018 da cinque secondi
+
+La registrazione assoluta a Gaia ha trovato da 3 a 5 associazioni iniziali per posa e CCD, contro le 24 richieste. Quella relativa dai picchi ha trovato 5 e 8 associazioni reciproche contro le 40 richieste dal codice prima dell'affinamento. La prova FFT sui tasselli ha trovato 5 tasselli di verifica affidabili sul CCD 1, con minimo 6. Sul CCD 2, nessuno dei 7 tasselli affidabili conferma la traslazione stimata entro un pixel.
+
+Nei cataloghi HLA troncati la visita 02 contiene 1 riga con flag stellare 0 su 4 righe restituite. La visita 12 ne contiene 2 su 14. Nessuna corrispondenza reciproca fra le righe con flag 0 cade entro 0,3 secondi d'arco. Il catalogo è un controllo separato sulla scarsità di riferimenti. Le prove lasciano aperto il trasferimento fotometrico F606W dalle pose GO 9018 alla posa A8.
+
+[Riscontro e impronte degli archivi](BKL046-GO9018-Controllo-Repliche-Cinque-Secondi-20261213.json)
