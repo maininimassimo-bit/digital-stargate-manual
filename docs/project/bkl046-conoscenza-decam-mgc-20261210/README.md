@@ -1091,3 +1091,11 @@ Il profilo di riga stimato su D1−D2 è stato applicato a D3−D4 della stessa 
 Il risultato riguarda una sottrazione a coefficiente unitario su una sola sessione storica. Le misure condividono le stesse esposizioni. Il risultato esclude l'uso diretto del profilo osservato come correzione fra queste coppie e lascia aperta la replica indipendente.
 
 [Riscontro e impronte degli ingressi](BKL051-F06-Dark-Righe-Tra-Coppie-20261213.json)
+
+### Precisione FITS nella prova fotometrica 47 Tuc su visite indipendenti
+
+Il kernel congelato, alimentato con i campioni FITS binari a 64 bit, riproduce le 30 ricette con errore assoluto massimo di 2,24×10⁻⁷ elettroni/s. Arrotondare i campioni normalizzati a 32 bit prima di ricostruire il flusso supera la tolleranza di 10⁻⁶ elettroni/s in tutte le 30 ricette. Lo scarto massimo simulato è 118,66 elettroni/s e riguarda il metodo che stima il nucleo dalle ali.
+
+Il kernel originale rifiuta l'ingresso simulato. Una copia diagnostica continua oltre la prima violazione solo per conteggiare tutte le ricette. Resta da verificare la precisione effettiva del decoder PixInsight durante la prova ammessa da R4.
+
+[Riscontro e impronte degli ingressi](BKL046-47Tuc-Precisione-Importazione-FITS-20261213.json)
