@@ -1099,3 +1099,11 @@ Il kernel congelato, alimentato con i campioni FITS binari a 64 bit, riproduce l
 Il kernel originale rifiuta l'ingresso simulato. Una copia diagnostica continua oltre la prima violazione solo per conteggiare tutte le ricette. Resta da verificare la precisione effettiva del decoder PixInsight durante la prova ammessa da R4.
 
 [Riscontro e impronte degli ingressi](BKL046-47Tuc-Precisione-Importazione-FITS-20261213.json)
+
+### Rifiuto del risultato a precisione ridotta nel binding 47 Tuc
+
+Con la prenotazione simulata e campioni a 64 bit, il binding restituisce il risultato delle 30 ricette. Un lettore simulato dichiara ancora 64 bit ma arrotonda i campioni a 32 bit. Se arrotonda anche i sei pixel di controllo, il controllo dei campioni rifiuta l'ingresso. Se conserva esattamente quei sei valori, il confronto numerico con il riferimento rifiuta comunque il risultato.
+
+In entrambi i casi il binding non restituisce una ricevuta, rifiuta una seconda invocazione e chiude le risorse FITS e immagine. La prova copre il binding e il lettore simulato. Il decoder reale e il ciclo produttivo R4 restano da verificare.
+
+[Riscontro e impronte degli ingressi](BKL046-47Tuc-Rifiuto-Precisione-Binding-20261213.json)
