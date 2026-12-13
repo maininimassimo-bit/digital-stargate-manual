@@ -1007,3 +1007,13 @@ Le coordinate sono selezionate sui primi 16 dark e verificate sui quattro rimane
 Le soglie generano campioni sovrapposti. La prova verifica il contrasto alle durate già usate per la stima, in una sola giornata. Tempo della sequenza e temperatura possono covariare con la durata. Restano aperte la prova in una sessione indipendente, la calibrazione della corrente fisica di buio e la mappa difetti.
 
 [Riscontro e impronte degli ingressi](BKL051-F06-Dark-Contrasto-Durata-20261213.json)
+
+### Previsione del contrasto nei dark M51 F06 a durata esclusa
+
+Per ciascuna delle quattro durate storiche, la selezione delle coordinate e la stima usano solo i dark delle altre tre. Il quinto dark della durata esclusa misura l'errore per tutte le coordinate selezionate, anche sotto soglia. Con soglia a 100 ADU, il modello affine migliora sul costante in 109/109, 90/92, 92/93 e 87/92 coordinate, dalla durata più breve alla più lunga. A 200 ADU i conteggi sono 77/77, 69/69, 69/69 e 66/69.
+
+Per la posa più lunga, 11,24528 s, alla soglia di 100 ADU l'errore assoluto mediano è 2.400,33 ADU per il costante, 223,31 per l'affine e 109,67 per la retta passante per l'origine. Per le due durate interne, lo stesso errore mediano con il modello affine è 38,27 e 43,54 ADU.
+
+Le acquisizioni appartengono alla stessa sequenza. Durata, ordine e temperatura possono covariare e le coordinate variano tra esclusioni. Restano aperte la scelta di un modello operativo, la misura della corrente fisica di buio e la mappa difetti su acquisizioni indipendenti.
+
+[Riscontro e impronte degli ingressi](BKL051-F06-Dark-Durata-Esclusa-20261213.json)
