@@ -975,3 +975,11 @@ La prova storica riguarda le condizioni di una giornata. Il seriale della camera
 I 20 dark di settembre e i 10 bias da 1 ms di ottobre dichiarano lo stesso identificativo e le stesse impostazioni di lettura. Su 89 coordinate del riferimento dark a 100 ADU, 4 restano persistenti nei bias. A 200 ADU, si ritrovano 2 coordinate su 66. Negli header mancano le schede di origine della sottofinestra, quindi il confronto usa le coordinate dell'array. Tipo di acquisizione, data e durata cambiano insieme. La verifica del seriale fisico e una seconda sessione con dark di pari durata restano necessarie.
 
 [Riscontro e impronte degli ingressi](BKL051-F06-M51-Dark-Bias-Persistenza-20261213.json)
+
+### Fotometria integrata di G191B2B F606W fra configurazioni ACS
+
+La coppia 9661 riproduce il risultato sul raggio primario di 20 pixel. Il confronto aggiunge quattro pose sature da due programmi diversi, con gain 2 e apertura WFC1-1K, rispetto all'unico riferimento pulito con gain 4 e WFC1-2K. Conservando i valori DQ 256 sul supporto comune, tre pose su quattro rientrano nella soglia diagnostica del 2% sui tassi in elettroni/s e quattro su quattro dopo il rapporto PHOTFLAM. Tutte riusano lo stesso riferimento.
+
+Il risultato riguarda il segnale registrato integrato nelle aperture. Gain, apertura, programma ed epoca variano insieme. L'incertezza ERR resta formale e il risultato non ricostruisce il singolo pixel saturo né qualifica una correzione fra configurazioni.
+
+[Riscontro e impronte degli ingressi](BKL046-G191B2B-F606W-Confronto-Configurazioni-20261213.json)
