@@ -1075,3 +1075,11 @@ La verifica delle 87 revisioni fino al commit 67227530 ha confermato 72 coppie c
 La riconciliazione mantiene i commit storici e registra la corrispondenza documentale con le due copie fisiche. Zero chiusure scientifiche derivano da questo controllo.
 
 [Riscontro e impronte degli snapshot](BKL046-BKL051-Riconciliazione-15-Revisioni-PR670-20261213.json)
+
+### Verifica del profilo di riga nei dark storici F06
+
+Su 16 dark M51 il profilo centrato di riga è stimato su una parte delle colonne e sottratto dal profilo misurato sulle altre, all'interno di otto differenze tra pose della stessa durata. In ciascuna suddivisione, metà del sensore oppure colonne alternate, l'RMS diminuisce in 14 confronti su 16. Le riduzioni mediane sono rispettivamente 9,96% e 9,74%. La coppia D1–D2 a 2,725 s peggiora in entrambi i versi e per entrambe le suddivisioni.
+
+L'RMS descrive il profilo centrato calcolato con una media di riga troncata al 5% per coda. I due versi e le suddivisioni condividono le esposizioni e sono correlati. Restano da verificare il trasferimento tra acquisizioni indipendenti e l'impiego come correzione operativa.
+
+[Riscontro e impronte degli ingressi](BKL051-F06-Dark-Trasferimento-Righe-20261213.json)
