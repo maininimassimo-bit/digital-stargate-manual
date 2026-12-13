@@ -1017,3 +1017,13 @@ Per la posa più lunga, 11,24528 s, alla soglia di 100 ADU l'errore assoluto med
 Le acquisizioni appartengono alla stessa sequenza. Durata, ordine e temperatura possono covariare e le coordinate variano tra esclusioni. Restano aperte la scelta di un modello operativo, la misura della corrente fisica di buio e la mappa difetti su acquisizioni indipendenti.
 
 [Riscontro e impronte degli ingressi](BKL051-F06-Dark-Durata-Esclusa-20261213.json)
+
+### Preparazione della replica indipendente dei dark QHY695A
+
+ARB e RQ hanno approvato la preparazione offline di 32 dark in due sessioni. Per ogni sessione le quattro durate sono bilanciate per posizione e transizione entro i blocchi. Le otto tabelle congelano 670 righe di coordinate e coefficienti stimate dai dark storici prima di raccogliere i nuovi FITS.
+
+Il verificatore sintetico distingue quattro trasformazioni FITS–XISF con confronto integrale di 5.944.320 campioni e respinge cinque casi invalidi. I 20 XISF storici riportano N.I.N.A. 3.2.0.9001. L'orientamento rimane da attestare con una coppia della stessa esposizione e con evidenza indipendente che la conversione rappresenti quella storica.
+
+Il prossimo ingresso resta il primo FITS reale di Eagle, seguito dal pilota. Le prove documentate qui riguardano il piano e il verificatore offline.
+
+[Riscontro, revisioni e impronte](BKL051-F06-Replica-Dark-Preparazione-20261213.json)
