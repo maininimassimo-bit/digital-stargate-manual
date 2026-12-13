@@ -1,0 +1,175 @@
+{
+  "baselineArchiveSha256": "9ceacc6767182382a5300484ff527d5ab554480c92b52080716acad0169a60d5",
+  "comparisons": [
+    {
+      "denominator": "F660N",
+      "mode": "retainFullWell",
+      "numerator": "F606W",
+      "observed": 1.6408753544636467,
+      "observedMinusEsoPercent": -1.371996526040642,
+      "sky": [
+        35,
+        48
+      ]
+    },
+    {
+      "denominator": "F660N",
+      "mode": "excludeFullWell",
+      "numerator": "F606W",
+      "observed": 1.4086285891626549,
+      "observedMinusEsoPercent": -15.331639903346005,
+      "sky": [
+        35,
+        48
+      ]
+    },
+    {
+      "denominator": "F660N",
+      "mode": "retainFullWell",
+      "numerator": "F658N",
+      "observed": 0.9926714688121674,
+      "observedMinusEsoPercent": 0.1526091077666214,
+      "sky": [
+        35,
+        48
+      ]
+    },
+    {
+      "denominator": "F660N",
+      "mode": "excludeFullWell",
+      "numerator": "F658N",
+      "observed": 0.9926714688121674,
+      "observedMinusEsoPercent": 0.1526091077666214,
+      "sky": [
+        35,
+        48
+      ]
+    },
+    {
+      "denominator": "F660N",
+      "mode": "retainFullWell",
+      "numerator": "F606W",
+      "observed": 1.641313719793426,
+      "observedMinusEsoPercent": -1.345647725596577,
+      "sky": [
+        42,
+        55
+      ]
+    },
+    {
+      "denominator": "F660N",
+      "mode": "excludeFullWell",
+      "numerator": "F606W",
+      "observed": 1.409389567498032,
+      "observedMinusEsoPercent": -15.285899820955839,
+      "sky": [
+        42,
+        55
+      ]
+    },
+    {
+      "denominator": "F660N",
+      "mode": "retainFullWell",
+      "numerator": "F658N",
+      "observed": 0.9928144482105821,
+      "observedMinusEsoPercent": 0.1670345851272348,
+      "sky": [
+        42,
+        55
+      ]
+    },
+    {
+      "denominator": "F660N",
+      "mode": "excludeFullWell",
+      "numerator": "F658N",
+      "observed": 0.9928144482105821,
+      "observedMinusEsoPercent": 0.1670345851272348,
+      "sky": [
+        42,
+        55
+      ]
+    }
+  ],
+  "controlsReplayed": true,
+  "esoPositiveTabulatedBinWidthsAngstrom": [
+    7.0,
+    13.0
+  ],
+  "esoSamples": 3751,
+  "esoTableSha256": "6e9d8e924098a16095ed05d044244c52313cce6330f3792ab78445b84dbf0675",
+  "esoTableUrl": "https://ftp.eso.org/pub/usg/standards/okestan/fg191b2b.dat",
+  "esoWavelengthAngstrom": [
+    3200.0,
+    9200.0
+  ],
+  "fullBandObservationComparisonAllowed": true,
+  "independentAbsoluteFluxQualified": false,
+  "nativeExecutions": 0,
+  "panels": {
+    "matchedCautionExcluded": {
+      "esoComparedToCalspecPercent": {
+        "g191b2b_mod_012.fits": {
+          "F606W": 2.330878194749153,
+          "F658N": 0.6933635625257395
+        },
+        "g191b2b_stiswfcnic_004.fits": {
+          "F606W": 2.4225345145204136,
+          "F658N": 0.5594361405105053
+        }
+      },
+      "predictions": {
+        "ESO_Oke": {
+          "F606W": 1.6450465821200917,
+          "F658N": 0.9911588701039521
+        },
+        "g191b2b_mod_012.fits": {
+          "F606W": 1.6075759449551006,
+          "F658N": 0.9843338578003605
+        },
+        "g191b2b_stiswfcnic_004.fits": {
+          "F606W": 1.6061373504547225,
+          "F658N": 0.9856448167818062
+        }
+      },
+      "responseWeightFraction": {
+        "F606W": 0.9554335325674066,
+        "F658N": 1.0,
+        "F660N": 1.0
+      }
+    },
+    "matchedFullBand": {
+      "esoComparedToCalspecPercent": {
+        "g191b2b_mod_012.fits": {
+          "F606W": 2.2772553288280095,
+          "F658N": 0.6933635625257395
+        },
+        "g191b2b_stiswfcnic_004.fits": {
+          "F606W": 2.37040422576702,
+          "F658N": 0.5594361405105053
+        }
+      },
+      "predictions": {
+        "ESO_Oke": {
+          "F606W": 1.6637012782043035,
+          "F658N": 0.9911588701039521
+        },
+        "g191b2b_mod_012.fits": {
+          "F606W": 1.6266581194962615,
+          "F658N": 0.9843338578003605
+        },
+        "g191b2b_stiswfcnic_004.fits": {
+          "F606W": 1.625177990442616,
+          "F658N": 0.9856448167818062
+        }
+      },
+      "responseWeightFraction": {
+        "F606W": 1.0,
+        "F658N": 1.0,
+        "F660N": 1.0
+      }
+    }
+  },
+  "planSha256": "dda93b6242140c12a52d00d6130df7f841798c3cc2f18dfe9537992358c0961c",
+  "schema": "BKL046_G191B2B_ESO_OKE_RELATIVE_BAND_CHECK_V1",
+  "scientificClosures": 0
+}

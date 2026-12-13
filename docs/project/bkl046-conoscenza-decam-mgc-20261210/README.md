@@ -983,3 +983,11 @@ La coppia 9661 riproduce il risultato sul raggio primario di 20 pixel. Il confro
 Il risultato riguarda il segnale registrato integrato nelle aperture. Gain, apertura, programma ed epoca variano insieme. L'incertezza ERR resta formale e il risultato non ricostruisce il singolo pixel saturo né qualifica una correzione fra configurazioni.
 
 [Riscontro e impronte degli ingressi](BKL046-G191B2B-F606W-Confronto-Configurazioni-20261213.json)
+
+### Rapporti ACS di G191B2B con lo spettro ottico Oke
+
+Le due scelte dell’anello di fondo delle misure ACS esistenti sono state rilette con una previsione da osservazioni ottiche Oke distribuite da ESO. Per F606W/F660N la previsione Oke è più alta del 2,28–2,37% rispetto ai due CALSPEC. Conservando i valori registrati DQ 256, gli scarti ACS rispetto a Oke vanno da −1,37% a −1,35%. Escludendoli, vanno da −15,33% a −15,29%. F658N/F660N rimane entro +0,17% da Oke.
+
+La scelta dello spettro cambia il segno del piccolo scarto osservato con DQ 256 conservato. L'esclusione conserva un deficit maggiore con entrambe le basi spettrali. Il controllo usa una singola stella e lascia aperta la scala assoluta. [Origine e avvertenze ESO](https://www.eso.org/sci/observing/tools/standards/spectra/okestandards_rev.html)
+
+[Riscontro e impronte degli ingressi](BKL046-G191B2B-ESO-Oke-20261213.json)
