@@ -960,3 +960,18 @@ La verifica su 219 stelle della stessa posa usa partizioni spaziali per ciascun 
 Il predittore e la previsione GSPC condividono l'informazione Gaia XP. Il confronto non qualifica una correzione della risposta, una verifica indipendente della calibrazione o il trasferimento ad altre esposizioni.
 
 [Riscontro e impronte degli ingressi](BKL046-GO9433-A8-F606W-Colore-XP-20261213.json)
+
+### Persistenza del contrasto locale nei dark M51 F06
+
+Dai 20 dark originali del 16 settembre 2026 si sono derivati quattro gruppi da cinque. Per durata, la selezione richiede il superamento della soglia locale in tre dei primi quattro dark. Il quinto verifica il superamento indipendentemente dalla selezione. Tutte le durate confermano 89 coordinate a 100 ADU e 66 a 200 ADU. Alla posa più lunga e soglia 100 ADU ci sono 343 conferme su 394 candidate e 178 superamenti non previsti fra 521 osservati. Lo spostamento ciclico di 53 colonne non produce sovrapposizioni e resta un controllo di posizione.
+
+La prova storica riguarda le condizioni di una giornata. Il seriale della camera e la ripetibilità in sessioni indipendenti restano da qualificare prima dell'uso di una mappa difetti o di una correzione.
+
+[Riscontro e impronte degli ingressi](BKL051-F06-M51-Dark-Persistenza-Pixel-20261213.json)
+
+
+### Confronto delle coordinate persistenti tra dark e bias QHY695A
+
+I 20 dark di settembre e i 10 bias da 1 ms di ottobre dichiarano lo stesso identificativo e le stesse impostazioni di lettura. Su 89 coordinate del riferimento dark a 100 ADU, 4 restano persistenti nei bias. A 200 ADU, si ritrovano 2 coordinate su 66. Negli header mancano le schede di origine della sottofinestra, quindi il confronto usa le coordinate dell'array. Tipo di acquisizione, data e durata cambiano insieme. La verifica del seriale fisico e una seconda sessione con dark di pari durata restano necessarie.
+
+[Riscontro e impronte degli ingressi](BKL051-F06-M51-Dark-Bias-Persistenza-20261213.json)
