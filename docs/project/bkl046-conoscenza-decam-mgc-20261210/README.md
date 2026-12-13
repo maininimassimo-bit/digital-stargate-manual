@@ -928,3 +928,11 @@ Su una posa ZTF r, 10.415 di 16.641 campioni soddisfano insieme i criteri DQ ZTF
 Il confronto su otto scatti di verifica esclusi dai rispettivi master usa la stessa sequenza storica. Nel primo quarto delle righe, la sostituzione dello scatto 1 con lo scatto 0 aumenta l’RMS di riga di +0,707 ADU con il master medio e +0,400 ADU con il master mediano, in mediana sugli otto scatti. L’aumento dell’RMS per pixel è rispettivamente +0,054 e +0,083 ADU. Il compromesso lascia aperta la selezione del master da usare sul pilota Eagle.
 
 [Riscontro e impronte degli ingressi](BKL051-QHY695A-Bias-Influenza-Master-20261213.json)
+
+### Ripetibilità del confronto al centro di M20 su due epoche ZTF
+
+Le due esposizioni ZTF r da 30 s del 9 maggio e del 6 giugno 2025 usano lo stesso rivelatore e quadrante. I filtri congiunti delle due pose e di VPHAS+ r lasciano 9.897 punti sui 16.641 pianificati. Nelle sette partizioni valutabili a pixel SHASSA nativo, l'aggiunta di VPHAS+ r riduce l'RMSE in entrambe le date. La riduzione mediana è 74,6% a maggio e 75,1% a giugno. SHASSA aggiunto dopo VPHAS+ r migliora le stesse tre partizioni e peggiora le altre quattro. Alle due griglie 2 × 2 manca supporto per la valutazione.
+
+I modelli sono stimati separatamente per ciascuna posa e confrontati sulle stesse partizioni. Restano aperti il trasferimento tra epoche, la verifica su rivelatori distinti e la calibrazione del fondo assoluto.
+
+[Riscontro e impronte degli ingressi](BKL046-M20-ZTF-VPHAS-Due-Epoche-20261213.json)
