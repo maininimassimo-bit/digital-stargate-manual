@@ -944,3 +944,11 @@ Le quattro pose ZTF r da 30 s dei CCD 3 e 11 condividono 8.914 punti con scienza
 Campo, date, CCD e quadrante cambiano insieme tra le due coppie. I modelli sono stimati separatamente. La verifica riguarda il supporto comune al centro di M20. Restano da qualificare il trasferimento dei coefficienti, la PSF, il fondo assoluto e il recupero dei pixel mascherati.
 
 [Riscontro e impronte degli ingressi](BKL046-M20-ZTF-Due-Rivelatori-20261213.json)
+
+### Trasferimento condizionato dei coefficienti morfologici su M20
+
+Sulle stesse sei partizioni spaziali, il coefficiente VPHAS+ r stimato sulla posa sorgente migliora il piano spaziale di riferimento in tutti i 48 confronti tra CCD 3 e CCD 11. Nella posa di destinazione si ristima il solo piano usando le celle di addestramento. Con la scala MAGZP la riduzione mediana dell'RMSE è 69,9%. Rispetto al trasferimento grezzo, la scala riduce l'errore in 24 confronti su 24 da CCD 3 a CCD 11 e in zero su 24 nella direzione inversa. Aggiungere SHASSA con MAGZP riduce l'errore rispetto al solo VPHAS+ r in 20 confronti su 48.
+
+Le otto direzioni riusano quattro pose e lo stesso terreno. Il test applica il flusso relativo da MAGZP come diagnostica, senza correzioni di colore o PSF. Restano da qualificare il trasferimento dell'intero modello, il fondo assoluto e il risultato su altri bersagli.
+
+[Riscontro e impronte degli ingressi](BKL046-M20-ZTF-Trasferimento-20261213.json)

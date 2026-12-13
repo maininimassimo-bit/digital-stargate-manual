@@ -1,0 +1,2244 @@
+{
+  "absoluteCalibrationQualified": false,
+  "baselineSha256": "8f01cc102d238c31ff422ae917090ea2fac1a9941214cad9d648a077a8b354c4",
+  "cases": 48,
+  "directedPairs": 8,
+  "exposures": [
+    [
+      1324,
+      3,
+      1,
+      "2025-05-09"
+    ],
+    [
+      1324,
+      3,
+      1,
+      "2025-06-06"
+    ],
+    [
+      282,
+      11,
+      2,
+      "2025-05-10",
+      "20250510418773"
+    ],
+    [
+      282,
+      11,
+      2,
+      "2025-06-02",
+      "20250602423542"
+    ]
+  ],
+  "fitsAreConditional": true,
+  "headers": [
+    {
+      "clrcoeff": 0.116525,
+      "exposureSeconds": 30.0,
+      "file": "1800-20250509-sci-retry.fits",
+      "magzp": 26.224141
+    },
+    {
+      "clrcoeff": 0.110144,
+      "exposureSeconds": 30.0,
+      "file": "retry-1200-20250606-sci.fits",
+      "magzp": 26.130991
+    },
+    {
+      "clrcoeff": 0.129936,
+      "exposureSeconds": 30.0,
+      "file": "ztf_20250510418773_000282_zr_c11_o_q2_sciimg.fits",
+      "magzp": 26.374525
+    },
+    {
+      "clrcoeff": 0.128399,
+      "exposureSeconds": 30.0,
+      "file": "ztf_20250602423542_000282_zr_c11_o_q2_sciimg.fits",
+      "magzp": 26.276531
+    }
+  ],
+  "nativeExecutions": 0,
+  "observations": [
+    {
+      "destination": 2,
+      "detector": 83,
+      "factor": 1.148559768924251,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.7658281514084099,
+            "transferMagzp": 0.7625091784671336,
+            "transferRaw": 0.6779548789774303
+          },
+          "rmse": {
+            "locallyRefit": 28.413312034558274,
+            "plane": 121.33530228098769,
+            "transferMagzp": 28.816020619650445,
+            "transferRaw": 39.07544210739076
+          },
+          "scaledPenaltyAgainstLocal": 0.01417323628454037,
+          "sourceCoefficientsPerTrainingStd": [
+            56.680203932546405
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.70933832001846,
+            "transferMagzp": 0.7390115869524299,
+            "transferRaw": 0.7953567634700343
+          },
+          "rmse": {
+            "locallyRefit": 35.26752280205986,
+            "plane": 121.33530228098769,
+            "transferMagzp": 31.667107988962197,
+            "transferRaw": 24.830448964123057
+          },
+          "scaledPenaltyAgainstLocal": -0.10208867896123885,
+          "sourceCoefficientsPerTrainingStd": [
+            53.124190164950434,
+            13.458118373369704
+          ]
+        }
+      },
+      "quadrant": 0,
+      "source": 0
+    },
+    {
+      "destination": 3,
+      "detector": 83,
+      "factor": 1.0494361009656104,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.7306819315120938,
+            "transferMagzp": 0.7480631654926007,
+            "transferRaw": 0.7187486233236947
+          },
+          "rmse": {
+            "locallyRefit": 30.533067399397126,
+            "plane": 113.37177475995533,
+            "transferMagzp": 28.562526055509018,
+            "transferRaw": 31.885967727473435
+          },
+          "scaledPenaltyAgainstLocal": -0.06453794235973209,
+          "sourceCoefficientsPerTrainingStd": [
+            56.680203932546405
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.7712070637726285,
+            "transferMagzp": 0.74502614296511,
+            "transferRaw": 0.769536350261135
+          },
+          "rmse": {
+            "locallyRefit": 25.93866123263839,
+            "plane": 113.37177475995533,
+            "transferMagzp": 28.906838689436597,
+            "transferRaw": 26.128072988551846
+          },
+          "scaledPenaltyAgainstLocal": 0.11443063426355171,
+          "sourceCoefficientsPerTrainingStd": [
+            53.124190164950434,
+            13.458118373369704
+          ]
+        }
+      },
+      "quadrant": 0,
+      "source": 0
+    },
+    {
+      "destination": 2,
+      "detector": 83,
+      "factor": 1.2514502805511256,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.7658281514084099,
+            "transferMagzp": 0.7638168916149839,
+            "transferRaw": 0.6278814874947458
+          },
+          "rmse": {
+            "locallyRefit": 28.413312034558274,
+            "plane": 121.33530228098769,
+            "transferMagzp": 28.657348849559213,
+            "transferRaw": 45.151112199176524
+          },
+          "scaledPenaltyAgainstLocal": 0.008588819730136477,
+          "sourceCoefficientsPerTrainingStd": [
+            52.135844673067155
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.70933832001846,
+            "transferMagzp": 0.7850998900906495,
+            "transferRaw": 0.7795314579269951
+          },
+          "rmse": {
+            "locallyRefit": 35.26752280205986,
+            "plane": 121.33530228098769,
+            "transferMagzp": 26.074969796068522,
+            "transferRaw": 26.750617195876707
+          },
+          "scaledPenaltyAgainstLocal": -0.2606520752133583,
+          "sourceCoefficientsPerTrainingStd": [
+            49.42513383066497,
+            10.258978107862601
+          ]
+        }
+      },
+      "quadrant": 0,
+      "source": 1
+    },
+    {
+      "destination": 3,
+      "detector": 83,
+      "factor": 1.1434468962846875,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.7306819315120938,
+            "transferMagzp": 0.7493932814430275,
+            "transferRaw": 0.6676757109267033
+          },
+          "rmse": {
+            "locallyRefit": 30.533067399397126,
+            "plane": 113.37177475995533,
+            "transferMagzp": 28.411728449572596,
+            "transferRaw": 37.67619444808008
+          },
+          "scaledPenaltyAgainstLocal": -0.06947677159571641,
+          "sourceCoefficientsPerTrainingStd": [
+            52.135844673067155
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.7712070637726285,
+            "transferMagzp": 0.7864604564708096,
+            "transferRaw": 0.7958325317077939
+          },
+          "rmse": {
+            "locallyRefit": 25.93866123263839,
+            "plane": 113.37177475995533,
+            "transferMagzp": 24.20935703133505,
+            "transferRaw": 23.14682822853431
+          },
+          "scaledPenaltyAgainstLocal": -0.06666898440877789,
+          "sourceCoefficientsPerTrainingStd": [
+            49.42513383066497,
+            10.258978107862601
+          ]
+        }
+      },
+      "quadrant": 0,
+      "source": 1
+    },
+    {
+      "destination": 0,
+      "detector": 83,
+      "factor": 0.8706556045721564,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.7540927026150633,
+            "transferMagzp": 0.7573031989413894,
+            "transferRaw": 0.8188245154823379
+          },
+          "rmse": {
+            "locallyRefit": 26.068684881602888,
+            "plane": 106.01021262413238,
+            "transferMagzp": 25.728339483420065,
+            "transferRaw": 19.206451635997563
+          },
+          "scaledPenaltyAgainstLocal": -0.013055717989940097,
+          "sourceCoefficientsPerTrainingStd": [
+            65.46961149223895
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.7021992490261979,
+            "transferMagzp": 0.673821337554503,
+            "transferRaw": 0.5437141650236454
+          },
+          "rmse": {
+            "locallyRefit": 31.569920930359054,
+            "plane": 106.01021262413238,
+            "transferMagzp": 34.57826935930224,
+            "transferRaw": 48.370958383223126
+          },
+          "scaledPenaltyAgainstLocal": 0.09529160480253918,
+          "sourceCoefficientsPerTrainingStd": [
+            61.024299436941405,
+            16.823763842513454
+          ]
+        }
+      },
+      "quadrant": 0,
+      "source": 2
+    },
+    {
+      "destination": 1,
+      "detector": 83,
+      "factor": 0.7990728960958884,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.7349283591662905,
+            "transferMagzp": 0.7369266054022241,
+            "transferRaw": 0.8218092632178821
+          },
+          "rmse": {
+            "locallyRefit": 26.638807443119425,
+            "plane": 100.49663313410076,
+            "transferMagzp": 26.43799042423521,
+            "transferRaw": 17.907569102287624
+          },
+          "scaledPenaltyAgainstLocal": -0.007538513851005235,
+          "sourceCoefficientsPerTrainingStd": [
+            65.46961149223895
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.7778474603814229,
+            "transferMagzp": 0.7152012680098165,
+            "transferRaw": 0.49452757770313505
+          },
+          "rmse": {
+            "locallyRefit": 22.325582273856924,
+            "plane": 100.49663313410076,
+            "transferMagzp": 28.621313685874558,
+            "transferRaw": 50.798276582973294
+          },
+          "scaledPenaltyAgainstLocal": 0.2819962917334471,
+          "sourceCoefficientsPerTrainingStd": [
+            61.024299436941405,
+            16.823763842513454
+          ]
+        }
+      },
+      "quadrant": 0,
+      "source": 2
+    },
+    {
+      "destination": 0,
+      "detector": 83,
+      "factor": 0.9528927002605274,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.7540927026150633,
+            "transferMagzp": 0.7374296006910008,
+            "transferRaw": 0.7650583877758481
+          },
+          "rmse": {
+            "locallyRefit": 26.068684881602888,
+            "plane": 106.01021262413238,
+            "transferMagzp": 27.835143859550346,
+            "transferRaw": 24.9062102661388
+          },
+          "scaledPenaltyAgainstLocal": 0.06776172200363195,
+          "sourceCoefficientsPerTrainingStd": [
+            57.7975117618018
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.7021992490261979,
+            "transferMagzp": 0.7303899568929595,
+            "transferRaw": 0.7024138775532849
+          },
+          "rmse": {
+            "locallyRefit": 31.569920930359054,
+            "plane": 106.01021262413238,
+            "transferMagzp": 28.58141799537886,
+            "transferRaw": 31.54716811456737
+          },
+          "scaledPenaltyAgainstLocal": -0.09466298447730082,
+          "sourceCoefficientsPerTrainingStd": [
+            54.33305088582713,
+            13.111626561641694
+          ]
+        }
+      },
+      "quadrant": 0,
+      "source": 3
+    },
+    {
+      "destination": 1,
+      "detector": 83,
+      "factor": 0.8745487029167875,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.7349283591662905,
+            "transferMagzp": 0.7166876641030971,
+            "transferRaw": 0.7902491282429733
+          },
+          "rmse": {
+            "locallyRefit": 26.638807443119425,
+            "plane": 100.49663313410076,
+            "transferMagzp": 28.471935882996174,
+            "transferRaw": 21.079256408523726
+          },
+          "scaledPenaltyAgainstLocal": 0.06881420813566597,
+          "sourceCoefficientsPerTrainingStd": [
+            57.7975117618018
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.7778474603814229,
+            "transferMagzp": 0.7634364400625371,
+            "transferRaw": 0.678423510584764
+          },
+          "rmse": {
+            "locallyRefit": 22.325582273856924,
+            "plane": 100.49663313410076,
+            "transferMagzp": 23.773841295932062,
+            "transferRaw": 32.31735448131501
+          },
+          "scaledPenaltyAgainstLocal": 0.0648699328111606,
+          "sourceCoefficientsPerTrainingStd": [
+            54.33305088582713,
+            13.111626561641694
+          ]
+        }
+      },
+      "quadrant": 0,
+      "source": 3
+    },
+    {
+      "destination": 2,
+      "detector": 83,
+      "factor": 1.148559768924251,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.8061304325161225,
+            "transferMagzp": 0.8114819872835275,
+            "transferRaw": 0.714430309186304
+          },
+          "rmse": {
+            "locallyRefit": 20.580060943510468,
+            "plane": 106.1541592659814,
+            "transferMagzp": 20.01197114641073,
+            "transferRaw": 30.314410440174147
+          },
+          "scaledPenaltyAgainstLocal": -0.02760389284847453,
+          "sourceCoefficientsPerTrainingStd": [
+            85.90867493022681
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.912850648285651,
+            "transferMagzp": 0.9045242173714639,
+            "transferRaw": 0.8085784214881134
+          },
+          "rmse": {
+            "locallyRefit": 9.251266161812037,
+            "plane": 106.1541592659814,
+            "transferMagzp": 10.135151435193842,
+            "transferRaw": 20.32019673229637
+          },
+          "scaledPenaltyAgainstLocal": 0.09554208666380859,
+          "sourceCoefficientsPerTrainingStd": [
+            80.10654745973665,
+            14.709471087871773
+          ]
+        }
+      },
+      "quadrant": 1,
+      "source": 0
+    },
+    {
+      "destination": 3,
+      "detector": 83,
+      "factor": 1.0494361009656104,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.832622797471162,
+            "transferMagzp": 0.8374534805085919,
+            "transferRaw": 0.8022981852225857
+          },
+          "rmse": {
+            "locallyRefit": 15.784726638436634,
+            "plane": 94.30631173153357,
+            "transferMagzp": 15.329162738032526,
+            "transferRaw": 18.64452897428875
+          },
+          "scaledPenaltyAgainstLocal": -0.02886105732707378,
+          "sourceCoefficientsPerTrainingStd": [
+            85.90867493022681
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.9356842557054195,
+            "transferMagzp": 0.9309950423429069,
+            "transferRaw": 0.9040209971441961
+          },
+          "rmse": {
+            "locallyRefit": 6.065380630690313,
+            "plane": 94.30631173153357,
+            "transferMagzp": 6.507603047831095,
+            "transferRaw": 9.051425763001193
+          },
+          "scaledPenaltyAgainstLocal": 0.07290926061641945,
+          "sourceCoefficientsPerTrainingStd": [
+            80.10654745973665,
+            14.709471087871773
+          ]
+        }
+      },
+      "quadrant": 1,
+      "source": 0
+    },
+    {
+      "destination": 2,
+      "detector": 83,
+      "factor": 1.2514502805511256,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.8061304325161225,
+            "transferMagzp": 0.824701906282811,
+            "transferRaw": 0.6700002779290525
+          },
+          "rmse": {
+            "locallyRefit": 20.580060943510468,
+            "plane": 106.1541592659814,
+            "transferMagzp": 18.608621759477412,
+            "transferRaw": 35.030843054448965
+          },
+          "scaledPenaltyAgainstLocal": -0.09579365141067342,
+          "sourceCoefficientsPerTrainingStd": [
+            80.35068400850162
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.912850648285651,
+            "transferMagzp": 0.9132893227347011,
+            "transferRaw": 0.7598631569078282
+          },
+          "rmse": {
+            "locallyRefit": 9.251266161812037,
+            "plane": 106.1541592659814,
+            "transferMagzp": 9.204699044481655,
+            "transferRaw": 25.491524687236392
+          },
+          "scaledPenaltyAgainstLocal": -0.0050335939444272615,
+          "sourceCoefficientsPerTrainingStd": [
+            74.88368212837719,
+            13.859865454875528
+          ]
+        }
+      },
+      "quadrant": 1,
+      "source": 1
+    },
+    {
+      "destination": 3,
+      "detector": 83,
+      "factor": 1.1434468962846875,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.832622797471162,
+            "transferMagzp": 0.8509239048463024,
+            "transferRaw": 0.7537913933417313
+          },
+          "rmse": {
+            "locallyRefit": 15.784726638436634,
+            "plane": 94.30631173153357,
+            "transferMagzp": 14.05881670128436,
+            "transferRaw": 23.219025610501216
+          },
+          "scaledPenaltyAgainstLocal": -0.10934050216299551,
+          "sourceCoefficientsPerTrainingStd": [
+            80.35068400850162
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.9356842557054195,
+            "transferMagzp": 0.9357347977351745,
+            "transferRaw": 0.8545079726291069
+          },
+          "rmse": {
+            "locallyRefit": 6.065380630690313,
+            "plane": 94.30631173153357,
+            "transferMagzp": 6.060614198276683,
+            "transferRaw": 13.72081648769226
+          },
+          "scaledPenaltyAgainstLocal": -0.0007858422585239611,
+          "sourceCoefficientsPerTrainingStd": [
+            74.88368212837719,
+            13.859865454875528
+          ]
+        }
+      },
+      "quadrant": 1,
+      "source": 1
+    },
+    {
+      "destination": 0,
+      "detector": 83,
+      "factor": 0.8706556045721564,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.8302728341662999,
+            "transferMagzp": 0.8246880935502053,
+            "transferRaw": 0.9102469515507399
+          },
+          "rmse": {
+            "locallyRefit": 15.438277310672449,
+            "plane": 90.9593772737535,
+            "transferMagzp": 15.946261839347853,
+            "transferRaw": 8.16388139536573
+          },
+          "scaledPenaltyAgainstLocal": 0.03290422360299461,
+          "sourceCoefficientsPerTrainingStd": [
+            97.92500438629402
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.92706357187589,
+            "transferMagzp": 0.9345988756764627,
+            "transferRaw": 0.8635410010375619
+          },
+          "rmse": {
+            "locallyRefit": 6.6342520827409315,
+            "plane": 90.9593772737535,
+            "transferMagzp": 5.948845541472285,
+            "transferRaw": 12.41222556902314
+          },
+          "scaledPenaltyAgainstLocal": -0.10331330988337595,
+          "sourceCoefficientsPerTrainingStd": [
+            90.00768004526054,
+            20.071888127252198
+          ]
+        }
+      },
+      "quadrant": 1,
+      "source": 2
+    },
+    {
+      "destination": 1,
+      "detector": 83,
+      "factor": 0.7990728960958884,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.8430763834578441,
+            "transferMagzp": 0.8241195015767045,
+            "transferRaw": 0.8893634980142097
+          },
+          "rmse": {
+            "locallyRefit": 13.063769018398544,
+            "plane": 83.2492221773967,
+            "transferMagzp": 14.641914689912197,
+            "transferRaw": 9.210402734745053
+          },
+          "scaledPenaltyAgainstLocal": 0.1208032436344404,
+          "sourceCoefficientsPerTrainingStd": [
+            97.92500438629402
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.9299838491009571,
+            "transferMagzp": 0.9302847935337074,
+            "transferRaw": 0.764294114272151
+          },
+          "rmse": {
+            "locallyRefit": 5.828790102200558,
+            "plane": 83.2492221773967,
+            "transferMagzp": 5.8037367122554775,
+            "transferRaw": 19.622331649477783
+          },
+          "scaledPenaltyAgainstLocal": -0.00429821446746248,
+          "sourceCoefficientsPerTrainingStd": [
+            90.00768004526054,
+            20.071888127252198
+          ]
+        }
+      },
+      "quadrant": 1,
+      "source": 2
+    },
+    {
+      "destination": 0,
+      "detector": 83,
+      "factor": 0.9528927002605274,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.8302728341662999,
+            "transferMagzp": 0.8253503980238496,
+            "transferRaw": 0.8602622643911775
+          },
+          "rmse": {
+            "locallyRefit": 15.438277310672449,
+            "plane": 90.9593772737535,
+            "transferMagzp": 15.886019036859553,
+            "transferRaw": 12.710457412622905
+          },
+          "scaledPenaltyAgainstLocal": 0.02900205231302455,
+          "sourceCoefficientsPerTrainingStd": [
+            89.55431733035067
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.92706357187589,
+            "transferMagzp": 0.9328386450978045,
+            "transferRaw": 0.9350708344182261
+          },
+          "rmse": {
+            "locallyRefit": 6.6342520827409315,
+            "plane": 90.9593772737535,
+            "transferMagzp": 6.108955018765263,
+            "transferRaw": 5.905916468222584
+          },
+          "scaledPenaltyAgainstLocal": -0.07917954539928229,
+          "sourceCoefficientsPerTrainingStd": [
+            82.58711225179839,
+            17.663159278639643
+          ]
+        }
+      },
+      "quadrant": 1,
+      "source": 3
+    },
+    {
+      "destination": 1,
+      "detector": 83,
+      "factor": 0.8745487029167875,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.8430763834578441,
+            "transferMagzp": 0.8247689594383296,
+            "transferRaw": 0.9043781994385469
+          },
+          "rmse": {
+            "locallyRefit": 13.063769018398544,
+            "plane": 83.2492221773967,
+            "transferMagzp": 14.587847828094914,
+            "transferRaw": 7.96044051994313
+          },
+          "scaledPenaltyAgainstLocal": 0.11666455580697366,
+          "sourceCoefficientsPerTrainingStd": [
+            89.55431733035067
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.9299838491009571,
+            "transferMagzp": 0.9287236611215179,
+            "transferRaw": 0.8662673166813984
+          },
+          "rmse": {
+            "locallyRefit": 5.828790102200558,
+            "plane": 83.2492221773967,
+            "transferMagzp": 5.9336997712861725,
+            "transferRaw": 11.133141865969696
+          },
+          "scaledPenaltyAgainstLocal": 0.01799853267078655,
+          "sourceCoefficientsPerTrainingStd": [
+            82.58711225179839,
+            17.663159278639643
+          ]
+        }
+      },
+      "quadrant": 1,
+      "source": 3
+    },
+    {
+      "destination": 2,
+      "detector": 83,
+      "factor": 1.148559768924251,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.7456154248134812,
+            "transferMagzp": 0.7477988166305651,
+            "transferRaw": 0.6666287792522869
+          },
+          "rmse": {
+            "locallyRefit": 35.30210421006593,
+            "plane": 138.7745470973697,
+            "transferMagzp": 34.99910499951402,
+            "transferRaw": 46.26344017456115
+          },
+          "scaledPenaltyAgainstLocal": -0.008583035411966033,
+          "sourceCoefficientsPerTrainingStd": [
+            92.46762628065626
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.6983066325701233,
+            "transferMagzp": 0.5675046810940767,
+            "transferRaw": 0.5077844280764082
+          },
+          "rmse": {
+            "locallyRefit": 41.86736042736148,
+            "plane": 138.7745470973697,
+            "transferMagzp": 60.01934200290198,
+            "transferRaw": 68.30699306796924
+          },
+          "scaledPenaltyAgainstLocal": 0.4335592545184117,
+          "sourceCoefficientsPerTrainingStd": [
+            100.22493210190078,
+            -18.29285103758125
+          ]
+        }
+      },
+      "quadrant": 2,
+      "source": 0
+    },
+    {
+      "destination": 3,
+      "detector": 83,
+      "factor": 1.0494361009656104,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.76054476191423,
+            "transferMagzp": 0.7536448828510787,
+            "transferRaw": 0.7262961565958324
+          },
+          "rmse": {
+            "locallyRefit": 30.00961540703976,
+            "plane": 125.3245309935157,
+            "transferMagzp": 30.874339514541187,
+            "transferRaw": 34.30180580574998
+          },
+          "scaledPenaltyAgainstLocal": 0.028814901349871302,
+          "sourceCoefficientsPerTrainingStd": [
+            92.46762628065626
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.6505783197192814,
+            "transferMagzp": 0.57056021461575,
+            "transferRaw": 0.5500366351817226
+          },
+          "rmse": {
+            "locallyRefit": 43.79110820014726,
+            "plane": 125.3245309935157,
+            "transferMagzp": 53.81933969323716,
+            "transferRaw": 56.391447660114814
+          },
+          "scaledPenaltyAgainstLocal": 0.22900154632433312,
+          "sourceCoefficientsPerTrainingStd": [
+            100.22493210190078,
+            -18.29285103758125
+          ]
+        }
+      },
+      "quadrant": 2,
+      "source": 0
+    },
+    {
+      "destination": 2,
+      "detector": 83,
+      "factor": 1.2514502805511256,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.7456154248134812,
+            "transferMagzp": 0.7526902709121968,
+            "transferRaw": 0.6218075027730103
+          },
+          "rmse": {
+            "locallyRefit": 35.30210421006593,
+            "plane": 138.7745470973697,
+            "transferMagzp": 34.32029564693308,
+            "transferRaw": 52.483492518298725
+          },
+          "scaledPenaltyAgainstLocal": -0.027811615910784515,
+          "sourceCoefficientsPerTrainingStd": [
+            85.61325070405601
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.6983066325701233,
+            "transferMagzp": 0.5879915845959295,
+            "transferRaw": 0.4885984501073486
+          },
+          "rmse": {
+            "locallyRefit": 41.86736042736148,
+            "plane": 138.7745470973697,
+            "transferMagzp": 57.17628124800484,
+            "transferRaw": 70.9695184712456
+          },
+          "scaledPenaltyAgainstLocal": 0.3656528776683652,
+          "sourceCoefficientsPerTrainingStd": [
+            92.14961688591401,
+            -15.413698473038746
+          ]
+        }
+      },
+      "quadrant": 2,
+      "source": 1
+    },
+    {
+      "destination": 3,
+      "detector": 83,
+      "factor": 1.1434468962846875,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.76054476191423,
+            "transferMagzp": 0.7584234162245775,
+            "transferRaw": 0.6809333392039625
+          },
+          "rmse": {
+            "locallyRefit": 30.00961540703976,
+            "plane": 125.3245309935157,
+            "transferMagzp": 30.27547206067058,
+            "transferRaw": 39.98687961993057
+          },
+          "scaledPenaltyAgainstLocal": 0.008859049008953734,
+          "sourceCoefficientsPerTrainingStd": [
+            85.61325070405601
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.6505783197192814,
+            "transferMagzp": 0.5912290041363482,
+            "transferRaw": 0.5319259498612774
+          },
+          "rmse": {
+            "locallyRefit": 43.79110820014726,
+            "plane": 125.3245309935157,
+            "transferMagzp": 51.22903334036451,
+            "transferRaw": 58.661160803870764
+          },
+          "scaledPenaltyAgainstLocal": 0.1698501235963752,
+          "sourceCoefficientsPerTrainingStd": [
+            92.14961688591401,
+            -15.413698473038746
+          ]
+        }
+      },
+      "quadrant": 2,
+      "source": 1
+    },
+    {
+      "destination": 0,
+      "detector": 83,
+      "factor": 0.8706556045721564,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.7588240452206861,
+            "transferMagzp": 0.7566122577475796,
+            "transferRaw": 0.8196057969411824
+          },
+          "rmse": {
+            "locallyRefit": 28.82515693112057,
+            "plane": 119.51919899103042,
+            "transferMagzp": 29.089507998244663,
+            "transferRaw": 21.560570652215173
+          },
+          "scaledPenaltyAgainstLocal": 0.009170845721873322,
+          "sourceCoefficientsPerTrainingStd": [
+            105.79312504810362
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.5754348803922604,
+            "transferMagzp": 0.7084060493979993,
+            "transferRaw": 0.7739788862404057
+          },
+          "rmse": {
+            "locallyRefit": 50.74368301504806,
+            "plane": 119.51919899103042,
+            "transferMagzp": 34.85107540658122,
+            "transferRaw": 27.01386247160728
+          },
+          "scaledPenaltyAgainstLocal": -0.31319381377488675,
+          "sourceCoefficientsPerTrainingStd": [
+            108.1927219218704,
+            -5.658597092027367
+          ]
+        }
+      },
+      "quadrant": 2,
+      "source": 2
+    },
+    {
+      "destination": 1,
+      "detector": 83,
+      "factor": 0.7990728960958884,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.7495096749162915,
+            "transferMagzp": 0.7420822089652482,
+            "transferRaw": 0.8275590984979643
+          },
+          "rmse": {
+            "locallyRefit": 28.201477478621793,
+            "plane": 112.58509672658,
+            "transferMagzp": 29.037699451153376,
+            "transferRaw": 19.41427557522535
+          },
+          "scaledPenaltyAgainstLocal": 0.02965170789954108,
+          "sourceCoefficientsPerTrainingStd": [
+            105.79312504810362
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.5849326651752913,
+            "transferMagzp": 0.6945947675510435,
+            "transferRaw": 0.7906664645953244
+          },
+          "rmse": {
+            "locallyRefit": 46.73039603928359,
+            "plane": 112.58509672658,
+            "transferMagzp": 34.38407763606942,
+            "transferRaw": 23.567836331652362
+          },
+          "scaledPenaltyAgainstLocal": -0.26420316217383055,
+          "sourceCoefficientsPerTrainingStd": [
+            108.1927219218704,
+            -5.658597092027367
+          ]
+        }
+      },
+      "quadrant": 2,
+      "source": 2
+    },
+    {
+      "destination": 0,
+      "detector": 83,
+      "factor": 0.9528927002605274,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.7588240452206861,
+            "transferMagzp": 0.7659760344475954,
+            "transferRaw": 0.7912506051416025
+          },
+          "rmse": {
+            "locallyRefit": 28.82515693112057,
+            "plane": 119.51919899103042,
+            "transferMagzp": 27.970356907527886,
+            "transferRaw": 24.94956046333799
+          },
+          "scaledPenaltyAgainstLocal": -0.029654652900425793,
+          "sourceCoefficientsPerTrainingStd": [
+            98.28107255553532
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.5754348803922604,
+            "transferMagzp": 0.6557027661040684,
+            "transferRaw": 0.6788608924673278
+          },
+          "rmse": {
+            "locallyRefit": 50.74368301504806,
+            "plane": 119.51919899103042,
+            "transferMagzp": 41.15012961006919,
+            "transferRaw": 38.382288896999356
+          },
+          "scaledPenaltyAgainstLocal": -0.18905906774906145,
+          "sourceCoefficientsPerTrainingStd": [
+            103.2571364040246,
+            -11.734279507792365
+          ]
+        }
+      },
+      "quadrant": 2,
+      "source": 3
+    },
+    {
+      "destination": 1,
+      "detector": 83,
+      "factor": 0.8745487029167875,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.7495096749162915,
+            "transferMagzp": 0.7518043254201074,
+            "transferRaw": 0.8165665261020084
+          },
+          "rmse": {
+            "locallyRefit": 28.201477478621793,
+            "plane": 112.58509672658,
+            "transferMagzp": 27.943134029695976,
+            "transferRaw": 20.65187540169797
+          },
+          "scaledPenaltyAgainstLocal": -0.009160635258264604,
+          "sourceCoefficientsPerTrainingStd": [
+            98.28107255553532
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.5849326651752913,
+            "transferMagzp": 0.6432222227636311,
+            "transferRaw": 0.7056621879768914
+          },
+          "rmse": {
+            "locallyRefit": 46.73039603928359,
+            "plane": 112.58509672658,
+            "transferMagzp": 40.167860560050805,
+            "transferRaw": 33.1380510369116
+          },
+          "scaledPenaltyAgainstLocal": -0.14043397949625835,
+          "sourceCoefficientsPerTrainingStd": [
+            103.2571364040246,
+            -11.734279507792365
+          ]
+        }
+      },
+      "quadrant": 2,
+      "source": 3
+    },
+    {
+      "destination": 2,
+      "detector": 83,
+      "factor": 1.148559768924251,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.6426140272248841,
+            "transferMagzp": 0.6442973033887184,
+            "transferRaw": 0.5676432796339399
+          },
+          "rmse": {
+            "locallyRefit": 23.99471328899959,
+            "plane": 67.13949375986897,
+            "transferMagzp": 23.881698979501707,
+            "transferRaw": 29.028211329054503
+          },
+          "scaledPenaltyAgainstLocal": -0.0047099670721924,
+          "sourceCoefficientsPerTrainingStd": [
+            77.51412347123761
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.855166999494565,
+            "transferMagzp": 0.8367936866098493,
+            "transferRaw": 0.7562246423274691
+          },
+          "rmse": {
+            "locallyRefit": 9.724014333657752,
+            "plane": 67.13949375986897,
+            "transferMagzp": 10.957589259429238,
+            "transferRaw": 16.366954105264714
+          },
+          "scaledPenaltyAgainstLocal": 0.12685860833233353,
+          "sourceCoefficientsPerTrainingStd": [
+            71.18217551964199,
+            16.928905719377475
+          ]
+        }
+      },
+      "quadrant": 3,
+      "source": 0
+    },
+    {
+      "destination": 3,
+      "detector": 83,
+      "factor": 1.0494361009656104,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.6618175841747556,
+            "transferMagzp": 0.6695058366856181,
+            "transferRaw": 0.6408513777443272
+          },
+          "rmse": {
+            "locallyRefit": 20.15544451661482,
+            "plane": 59.5993273849878,
+            "transferMagzp": 19.697229838201473,
+            "transferRaw": 21.405016317683163
+          },
+          "scaledPenaltyAgainstLocal": -0.02273403982907085,
+          "sourceCoefficientsPerTrainingStd": [
+            77.51412347123761
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.8639785435617778,
+            "transferMagzp": 0.8575240819069887,
+            "transferRaw": 0.8352853248007821
+          },
+          "rmse": {
+            "locallyRefit": 8.106787313644462,
+            "plane": 59.5993273849878,
+            "transferMagzp": 8.491468886902084,
+            "transferRaw": 9.816883852310117
+          },
+          "scaledPenaltyAgainstLocal": 0.04745179050277626,
+          "sourceCoefficientsPerTrainingStd": [
+            71.18217551964199,
+            16.928905719377475
+          ]
+        }
+      },
+      "quadrant": 3,
+      "source": 0
+    },
+    {
+      "destination": 2,
+      "detector": 83,
+      "factor": 1.2514502805511256,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.6426140272248841,
+            "transferMagzp": 0.6554093973539037,
+            "transferRaw": 0.5332060074811551
+          },
+          "rmse": {
+            "locallyRefit": 23.99471328899959,
+            "plane": 67.13949375986897,
+            "transferMagzp": 23.135638616067073,
+            "transferRaw": 31.340312347863307
+          },
+          "scaledPenaltyAgainstLocal": -0.0358026646363957,
+          "sourceCoefficientsPerTrainingStd": [
+            72.53380835311802
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.855166999494565,
+            "transferMagzp": 0.8461859907433263,
+            "transferRaw": 0.715701735637117
+          },
+          "rmse": {
+            "locallyRefit": 9.724014333657752,
+            "plane": 67.13949375986897,
+            "transferMagzp": 10.32699471466887,
+            "transferRaw": 19.08764154613336
+          },
+          "scaledPenaltyAgainstLocal": 0.06200940890471762,
+          "sourceCoefficientsPerTrainingStd": [
+            66.52365413724806,
+            16.06856765993198
+          ]
+        }
+      },
+      "quadrant": 3,
+      "source": 1
+    },
+    {
+      "destination": 3,
+      "detector": 83,
+      "factor": 1.1434468962846875,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.6618175841747556,
+            "transferMagzp": 0.68115848122276,
+            "transferRaw": 0.6025693580409296
+          },
+          "rmse": {
+            "locallyRefit": 20.15544451661482,
+            "plane": 59.5993273849878,
+            "transferMagzp": 19.002740061531465,
+            "transferRaw": 23.686598942944507
+          },
+          "scaledPenaltyAgainstLocal": -0.05719072353542698,
+          "sourceCoefficientsPerTrainingStd": [
+            72.53380835311802
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.8639785435617778,
+            "transferMagzp": 0.8643506069875321,
+            "transferRaw": 0.7977405527826869
+          },
+          "rmse": {
+            "locallyRefit": 8.106787313644462,
+            "plane": 59.5993273849878,
+            "transferMagzp": 8.084612583724951,
+            "transferRaw": 12.054527011411302
+          },
+          "scaledPenaltyAgainstLocal": -0.0027353289363085675,
+          "sourceCoefficientsPerTrainingStd": [
+            66.52365413724806,
+            16.06856765993198
+          ]
+        }
+      },
+      "quadrant": 3,
+      "source": 1
+    },
+    {
+      "destination": 0,
+      "detector": 83,
+      "factor": 0.8706556045721564,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.6433986369433827,
+            "transferMagzp": 0.6417463749163224,
+            "transferRaw": 0.7188585655896649
+          },
+          "rmse": {
+            "locallyRefit": 20.714710337629757,
+            "plane": 58.089262923935884,
+            "transferMagzp": 20.8106890209389,
+            "transferRaw": 16.331298702274427
+          },
+          "scaledPenaltyAgainstLocal": 0.004633358697504475,
+          "sourceCoefficientsPerTrainingStd": [
+            88.76769624615922
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.8210179339276322,
+            "transferMagzp": 0.8331919240777115,
+            "transferRaw": 0.787555550047609
+          },
+          "rmse": {
+            "locallyRefit": 10.396936294747034,
+            "plane": 58.089262923935884,
+            "transferMagzp": 9.689758180085674,
+            "transferRaw": 12.34074151001538
+          },
+          "scaledPenaltyAgainstLocal": -0.0680179328422601,
+          "sourceCoefficientsPerTrainingStd": [
+            79.61569496549855,
+            24.468515535552264
+          ]
+        }
+      },
+      "quadrant": 3,
+      "source": 2
+    },
+    {
+      "destination": 1,
+      "detector": 83,
+      "factor": 0.7990728960958884,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.6636470006701203,
+            "transferMagzp": 0.65098193964486,
+            "transferRaw": 0.7698678798976335
+          },
+          "rmse": {
+            "locallyRefit": 17.68947937906218,
+            "plane": 52.59200724924455,
+            "transferMagzp": 18.3555603603148,
+            "transferRaw": 12.103110128707677
+          },
+          "scaledPenaltyAgainstLocal": 0.037654074887077504,
+          "sourceCoefficientsPerTrainingStd": [
+            88.76769624615922
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.8444265029882235,
+            "transferMagzp": 0.8486172872724866,
+            "transferRaw": 0.7106241431094158
+          },
+          "rmse": {
+            "locallyRefit": 8.181922482633674,
+            "plane": 52.59200724924455,
+            "transferMagzp": 7.961520725175687,
+            "transferRaw": 15.218857163345957
+          },
+          "scaledPenaltyAgainstLocal": -0.02693764918034791,
+          "sourceCoefficientsPerTrainingStd": [
+            79.61569496549855,
+            24.468515535552264
+          ]
+        }
+      },
+      "quadrant": 3,
+      "source": 2
+    },
+    {
+      "destination": 0,
+      "detector": 83,
+      "factor": 0.9528927002605274,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.6433986369433827,
+            "transferMagzp": 0.6361980625736918,
+            "transferRaw": 0.6633081763511335
+          },
+          "rmse": {
+            "locallyRefit": 20.714710337629757,
+            "plane": 58.089262923935884,
+            "transferMagzp": 21.132986395394084,
+            "transferRaw": 19.558179868278465
+          },
+          "scaledPenaltyAgainstLocal": 0.020192223349823957,
+          "sourceCoefficientsPerTrainingStd": [
+            80.30716026120152
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.8210179339276322,
+            "transferMagzp": 0.8318108116882046,
+            "transferRaw": 0.8326094635033556
+          },
+          "rmse": {
+            "locallyRefit": 10.396936294747034,
+            "plane": 58.089262923935884,
+            "transferMagzp": 9.769985980807249,
+            "transferRaw": 9.723592885532257
+          },
+          "scaledPenaltyAgainstLocal": -0.0603014480579771,
+          "sourceCoefficientsPerTrainingStd": [
+            72.15212941937456,
+            21.803045336958945
+          ]
+        }
+      },
+      "quadrant": 3,
+      "source": 3
+    },
+    {
+      "destination": 1,
+      "detector": 83,
+      "factor": 0.8745487029167875,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.6636470006701203,
+            "transferMagzp": 0.6453769765281019,
+            "transferRaw": 0.7207008309960904
+          },
+          "rmse": {
+            "locallyRefit": 17.68947937906218,
+            "plane": 52.59200724924455,
+            "transferMagzp": 18.650336621183087,
+            "transferRaw": 14.688903920961593
+          },
+          "scaledPenaltyAgainstLocal": 0.054318005721423646,
+          "sourceCoefficientsPerTrainingStd": [
+            80.30716026120152
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.8444265029882235,
+            "transferMagzp": 0.8479795188898537,
+            "transferRaw": 0.804607352884519
+          },
+          "rmse": {
+            "locallyRefit": 8.181922482633674,
+            "plane": 52.59200724924455,
+            "transferMagzp": 7.995062244578459,
+            "transferRaw": 10.276091513546456
+          },
+          "scaledPenaltyAgainstLocal": -0.02283818240173141,
+          "sourceCoefficientsPerTrainingStd": [
+            72.15212941937456,
+            21.803045336958945
+          ]
+        }
+      },
+      "quadrant": 3,
+      "source": 3
+    },
+    {
+      "destination": 2,
+      "detector": 84,
+      "factor": 1.148559768924251,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.5049257145247645,
+            "transferMagzp": 0.4652728607579617,
+            "transferRaw": 0.4117572912671409
+          },
+          "rmse": {
+            "locallyRefit": 9.75342268931718,
+            "plane": 19.70092766978313,
+            "transferMagzp": 10.53462069327745,
+            "transferRaw": 11.588927057023364
+          },
+          "scaledPenaltyAgainstLocal": 0.08009475533300825,
+          "sourceCoefficientsPerTrainingStd": [
+            8.57387655763817
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.4850006045167061,
+            "transferMagzp": 0.4588198273581564,
+            "transferRaw": 0.4080019026896674
+          },
+          "rmse": {
+            "locallyRefit": 10.145965840398409,
+            "plane": 19.70092766978313,
+            "transferMagzp": 10.661751437537708,
+            "transferRaw": 11.662911695760098
+          },
+          "scaledPenaltyAgainstLocal": 0.05083652017490392,
+          "sourceCoefficientsPerTrainingStd": [
+            8.66490679688427,
+            0.44761170101704284
+          ]
+        }
+      },
+      "quadrant": 1,
+      "source": 0
+    },
+    {
+      "destination": 3,
+      "detector": 84,
+      "factor": 1.0494361009656104,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.37448561590930407,
+            "transferMagzp": 0.4255915720996789,
+            "transferRaw": 0.40735643621640427
+          },
+          "rmse": {
+            "locallyRefit": 12.591954920128256,
+            "plane": 20.13056012841824,
+            "transferMagzp": 11.563163396117607,
+            "transferRaw": 11.930246895465745
+          },
+          "scaledPenaltyAgainstLocal": -0.08170228773342603,
+          "sourceCoefficientsPerTrainingStd": [
+            8.57387655763817
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.37058710455679567,
+            "transferMagzp": 0.42059791142029157,
+            "transferRaw": 0.40317275923246254
+          },
+          "rmse": {
+            "locallyRefit": 12.670434137321248,
+            "plane": 20.13056012841824,
+            "transferMagzp": 11.663688582684932,
+            "transferRaw": 12.014466656548862
+          },
+          "scaledPenaltyAgainstLocal": -0.07945627937648236,
+          "sourceCoefficientsPerTrainingStd": [
+            8.66490679688427,
+            0.44761170101704284
+          ]
+        }
+      },
+      "quadrant": 1,
+      "source": 0
+    },
+    {
+      "destination": 2,
+      "detector": 84,
+      "factor": 1.2514502805511256,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.5049257145247645,
+            "transferMagzp": 0.45921934649824536,
+            "transferRaw": 0.37550978194205653
+          },
+          "rmse": {
+            "locallyRefit": 9.75342268931718,
+            "plane": 19.70092766978313,
+            "transferMagzp": 10.653880539856122,
+            "transferRaw": 12.30303661644664
+          },
+          "scaledPenaltyAgainstLocal": 0.09232224207048922,
+          "sourceCoefficientsPerTrainingStd": [
+            7.750334497746939
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.4850006045167061,
+            "transferMagzp": 0.3860429732684775,
+            "transferRaw": 0.33767184316450394
+          },
+          "rmse": {
+            "locallyRefit": 10.145965840398409,
+            "plane": 19.70092766978313,
+            "transferMagzp": 12.095522975992834,
+            "transferRaw": 13.048479111476885
+          },
+          "scaledPenaltyAgainstLocal": 0.19215096583824787,
+          "sourceCoefficientsPerTrainingStd": [
+            8.121653506833077,
+            1.8258408925813465
+          ]
+        }
+      },
+      "quadrant": 1,
+      "source": 1
+    },
+    {
+      "destination": 3,
+      "detector": 84,
+      "factor": 1.1434468962846875,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.37448561590930407,
+            "transferMagzp": 0.4197890958165956,
+            "transferRaw": 0.371126342239939
+          },
+          "rmse": {
+            "locallyRefit": 12.591954920128256,
+            "plane": 20.13056012841824,
+            "transferMagzp": 11.679970493827936,
+            "transferRaw": 12.659578980717221
+          },
+          "scaledPenaltyAgainstLocal": -0.07242596023295089,
+          "sourceCoefficientsPerTrainingStd": [
+            7.750334497746939
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.37058710455679567,
+            "transferMagzp": 0.3634906045980134,
+            "transferRaw": 0.332842316523969
+          },
+          "rmse": {
+            "locallyRefit": 12.670434137321248,
+            "plane": 20.13056012841824,
+            "transferMagzp": 12.813290656442831,
+            "transferRaw": 13.430257862350464
+          },
+          "scaledPenaltyAgainstLocal": 0.011274792763477093,
+          "sourceCoefficientsPerTrainingStd": [
+            8.121653506833077,
+            1.8258408925813465
+          ]
+        }
+      },
+      "quadrant": 1,
+      "source": 1
+    },
+    {
+      "destination": 0,
+      "detector": 84,
+      "factor": 0.8706556045721564,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.4245725593433818,
+            "transferMagzp": 0.46332365020776134,
+            "transferRaw": 0.5214301339934262
+          },
+          "rmse": {
+            "locallyRefit": 11.124693625493487,
+            "plane": 19.33292165003313,
+            "transferMagzp": 10.375521821959122,
+            "transferRaw": 9.252153723571944
+          },
+          "scaledPenaltyAgainstLocal": -0.06734314029265065,
+          "sourceCoefficientsPerTrainingStd": [
+            10.857500909854267
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.41748489055236193,
+            "transferMagzp": 0.4442279614938026,
+            "transferRaw": 0.4925495342959523
+          },
+          "rmse": {
+            "locallyRefit": 11.261718970911659,
+            "plane": 19.33292165003313,
+            "transferMagzp": 10.744697275719508,
+            "transferRaw": 9.810500094729178
+          },
+          "scaledPenaltyAgainstLocal": -0.045909660552495235,
+          "sourceCoefficientsPerTrainingStd": [
+            11.048868344157224,
+            0.940987341096938
+          ]
+        }
+      },
+      "quadrant": 1,
+      "source": 2
+    },
+    {
+      "destination": 1,
+      "detector": 84,
+      "factor": 0.7990728960958884,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.4318930359668425,
+            "transferMagzp": 0.4768525419204126,
+            "transferRaw": 0.5699919992569767
+          },
+          "rmse": {
+            "locallyRefit": 9.664224218000019,
+            "plane": 17.011275745311877,
+            "transferMagzp": 8.899405664850848,
+            "transferRaw": 7.314984673329843
+          },
+          "scaledPenaltyAgainstLocal": -0.07913915653205406,
+          "sourceCoefficientsPerTrainingStd": [
+            10.857500909854267
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.3725310603901909,
+            "transferMagzp": 0.4611630866732449,
+            "transferRaw": 0.5365124961800788
+          },
+          "rmse": {
+            "locallyRefit": 10.674047153320908,
+            "plane": 17.011275745311877,
+            "transferMagzp": 9.166303314354147,
+            "transferRaw": 7.884513731986972
+          },
+          "scaledPenaltyAgainstLocal": -0.14125324886705892,
+          "sourceCoefficientsPerTrainingStd": [
+            11.048868344157224,
+            0.940987341096938
+          ]
+        }
+      },
+      "quadrant": 1,
+      "source": 2
+    },
+    {
+      "destination": 0,
+      "detector": 84,
+      "factor": 0.9528927002605274,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.4245725593433818,
+            "transferMagzp": 0.3733499971313492,
+            "transferRaw": 0.3904771714023906
+          },
+          "rmse": {
+            "locallyRefit": 11.124693625493487,
+            "plane": 19.33292165003313,
+            "transferMagzp": 12.114975407452661,
+            "transferRaw": 11.783857089184155
+          },
+          "scaledPenaltyAgainstLocal": 0.08901654421204297,
+          "sourceCoefficientsPerTrainingStd": [
+            7.825776785160711
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.41748489055236193,
+            "transferMagzp": 0.3674450081576943,
+            "transferRaw": 0.3836629885114079
+          },
+          "rmse": {
+            "locallyRefit": 11.261718970911659,
+            "plane": 19.33292165003313,
+            "transferMagzp": 12.22913609662464,
+            "transferRaw": 11.915595153124519
+          },
+          "scaledPenaltyAgainstLocal": 0.08590314926271558,
+          "sourceCoefficientsPerTrainingStd": [
+            7.92448691340441,
+            0.48537506631525584
+          ]
+        }
+      },
+      "quadrant": 1,
+      "source": 3
+    },
+    {
+      "destination": 1,
+      "detector": 84,
+      "factor": 0.8745487029167875,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.4318930359668425,
+            "transferMagzp": 0.38570026071428964,
+            "transferRaw": 0.4356486079361366
+          },
+          "rmse": {
+            "locallyRefit": 9.664224218000019,
+            "plane": 17.011275745311877,
+            "transferMagzp": 10.450022255262414,
+            "transferRaw": 9.600337147648993
+          },
+          "scaledPenaltyAgainstLocal": 0.08130999649188753,
+          "sourceCoefficientsPerTrainingStd": [
+            7.825776785160711
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.3725310603901909,
+            "transferMagzp": 0.38190009272750025,
+            "transferRaw": 0.42926398600996696
+          },
+          "rmse": {
+            "locallyRefit": 10.674047153320908,
+            "plane": 17.011275745311877,
+            "transferMagzp": 10.514667960764195,
+            "transferRaw": 9.70894771176463
+          },
+          "scaledPenaltyAgainstLocal": -0.014931467911599716,
+          "sourceCoefficientsPerTrainingStd": [
+            7.92448691340441,
+            0.48537506631525584
+          ]
+        }
+      },
+      "quadrant": 1,
+      "source": 3
+    },
+    {
+      "destination": 2,
+      "detector": 84,
+      "factor": 1.148559768924251,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.5289494497817437,
+            "transferMagzp": 0.5394900394698274,
+            "transferRaw": 0.5107414842100517
+          },
+          "rmse": {
+            "locallyRefit": 5.818231048948427,
+            "plane": 12.351606523445545,
+            "transferMagzp": 5.688037832596129,
+            "transferRaw": 6.04312867528241
+          },
+          "scaledPenaltyAgainstLocal": -0.022376769718663536,
+          "sourceCoefficientsPerTrainingStd": [
+            12.686345673796101
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.09501468457744633,
+            "transferMagzp": 0.3540122675260614,
+            "transferRaw": 0.3830434762882925
+          },
+          "rmse": {
+            "locallyRefit": 11.178022525595638,
+            "plane": 12.351606523445545,
+            "transferMagzp": 7.978986290490895,
+            "transferRaw": 7.620404222959812
+          },
+          "scaledPenaltyAgainstLocal": -0.28618981825985157,
+          "sourceCoefficientsPerTrainingStd": [
+            11.713490668996052,
+            4.074644312668402
+          ]
+        }
+      },
+      "quadrant": 3,
+      "source": 0
+    },
+    {
+      "destination": 3,
+      "detector": 84,
+      "factor": 1.0494361009656104,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.5140115942502383,
+            "transferMagzp": 0.5364311688326537,
+            "transferRaw": 0.5309564721950526
+          },
+          "rmse": {
+            "locallyRefit": 5.297503033118243,
+            "plane": 10.900472049215841,
+            "transferMagzp": 5.053119087027316,
+            "transferRaw": 5.112795864703422
+          },
+          "scaledPenaltyAgainstLocal": -0.04613191244311132,
+          "sourceCoefficientsPerTrainingStd": [
+            12.686345673796101
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.20849339987238658,
+            "transferMagzp": 0.342898289484731,
+            "transferRaw": 0.35915561740652213
+          },
+          "rmse": {
+            "locallyRefit": 8.62779557146091,
+            "plane": 10.900472049215841,
+            "transferMagzp": 7.162718828963609,
+            "transferRaw": 6.985506280357188
+          },
+          "scaledPenaltyAgainstLocal": -0.16980893095607097,
+          "sourceCoefficientsPerTrainingStd": [
+            11.713490668996052,
+            4.074644312668402
+          ]
+        }
+      },
+      "quadrant": 3,
+      "source": 0
+    },
+    {
+      "destination": 2,
+      "detector": 84,
+      "factor": 1.2514502805511256,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.5289494497817437,
+            "transferMagzp": 0.48243378633721123,
+            "transferRaw": 0.40949433322076667
+          },
+          "rmse": {
+            "locallyRefit": 5.818231048948427,
+            "plane": 12.351606523445545,
+            "transferMagzp": 6.392774220992313,
+            "transferRaw": 7.293693645921939
+          },
+          "scaledPenaltyAgainstLocal": 0.09874877212855404,
+          "sourceCoefficientsPerTrainingStd": [
+            9.19092859656583
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.09501468457744633,
+            "transferMagzp": 0.18759592749322396,
+            "transferRaw": 0.2462967680260213
+          },
+          "rmse": {
+            "locallyRefit": 11.178022525595638,
+            "plane": 12.351606523445545,
+            "transferMagzp": 10.034495441648422,
+            "transferRaw": 9.309445756791787
+          },
+          "scaledPenaltyAgainstLocal": -0.10230137587652444,
+          "sourceCoefficientsPerTrainingStd": [
+            7.834096452785141,
+            5.682869852777246
+          ]
+        }
+      },
+      "quadrant": 3,
+      "source": 1
+    },
+    {
+      "destination": 3,
+      "detector": 84,
+      "factor": 1.1434468962846875,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.5140115942502383,
+            "transferMagzp": 0.48796075526864235,
+            "transferRaw": 0.446651816332047
+          },
+          "rmse": {
+            "locallyRefit": 5.297503033118243,
+            "plane": 10.900472049215841,
+            "transferMagzp": 5.581469475295754,
+            "transferRaw": 6.031756409556875
+          },
+          "scaledPenaltyAgainstLocal": 0.05360382814360776,
+          "sourceCoefficientsPerTrainingStd": [
+            9.19092859656583
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.20849339987238658,
+            "transferMagzp": 0.17671768417828237,
+            "transferRaw": 0.22486298355653167
+          },
+          "rmse": {
+            "locallyRefit": 8.62779557146091,
+            "plane": 10.900472049215841,
+            "transferMagzp": 8.97416587222832,
+            "transferRaw": 8.449359382054586
+          },
+          "scaledPenaltyAgainstLocal": 0.04014586320440161,
+          "sourceCoefficientsPerTrainingStd": [
+            7.834096452785141,
+            5.682869852777246
+          ]
+        }
+      },
+      "quadrant": 3,
+      "source": 1
+    },
+    {
+      "destination": 0,
+      "detector": 84,
+      "factor": 0.8706556045721564,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.507687869609719,
+            "transferMagzp": 0.4918189584369611,
+            "transferRaw": 0.5237099934876885
+          },
+          "rmse": {
+            "locallyRefit": 5.963634553749398,
+            "plane": 12.113523485642574,
+            "transferMagzp": 6.155862981932177,
+            "transferRaw": 5.76955017986374
+          },
+          "scaledPenaltyAgainstLocal": 0.0322334352399114,
+          "sourceCoefficientsPerTrainingStd": [
+            13.70318770548776
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.46264024327862197,
+            "transferMagzp": 0.2784584563112479,
+            "transferRaw": 0.2004058729743754
+          },
+          "rmse": {
+            "locallyRefit": 6.509320033283593,
+            "plane": 12.113523485642574,
+            "transferMagzp": 8.740410435340497,
+            "transferRaw": 9.685902236706776
+          },
+          "scaledPenaltyAgainstLocal": 0.3427532200980816,
+          "sourceCoefficientsPerTrainingStd": [
+            11.686372441538479,
+            8.447101371126502
+          ]
+        }
+      },
+      "quadrant": 3,
+      "source": 2
+    },
+    {
+      "destination": 1,
+      "detector": 84,
+      "factor": 0.7990728960958884,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.4005599868833879,
+            "transferMagzp": 0.4573543195771185,
+            "transferRaw": 0.5202317026416183
+          },
+          "rmse": {
+            "locallyRefit": 7.55354300287538,
+            "plane": 12.60099899505032,
+            "transferMagzp": 6.837877673677127,
+            "transferRaw": 6.045559832869971
+          },
+          "scaledPenaltyAgainstLocal": -0.09474564835678079,
+          "sourceCoefficientsPerTrainingStd": [
+            13.70318770548776
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.4414335702735338,
+            "transferMagzp": 0.4353453164373705,
+            "transferRaw": 0.3517459498442357
+          },
+          "rmse": {
+            "locallyRefit": 7.0384950196520455,
+            "plane": 12.60099899505032,
+            "transferMagzp": 7.1152131001231504,
+            "transferRaw": 8.168648634550086
+          },
+          "scaledPenaltyAgainstLocal": 0.010899784720583394,
+          "sourceCoefficientsPerTrainingStd": [
+            11.686372441538479,
+            8.447101371126502
+          ]
+        }
+      },
+      "quadrant": 3,
+      "source": 2
+    },
+    {
+      "destination": 0,
+      "detector": 84,
+      "factor": 0.9528927002605274,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.507687869609719,
+            "transferMagzp": 0.4697588685914109,
+            "transferRaw": 0.4840485932280767
+          },
+          "rmse": {
+            "locallyRefit": 5.963634553749398,
+            "plane": 12.113523485642574,
+            "transferMagzp": 6.423088398371634,
+            "transferRaw": 6.249989483382017
+          },
+          "scaledPenaltyAgainstLocal": 0.07704258879065162,
+          "sourceCoefficientsPerTrainingStd": [
+            11.606169350579739
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.46264024327862197,
+            "transferMagzp": 0.36275619826033645,
+            "transferRaw": 0.35207293768698267
+          },
+          "rmse": {
+            "locallyRefit": 6.509320033283593,
+            "plane": 12.113523485642574,
+            "transferMagzp": 7.719267758453575,
+            "transferRaw": 7.848679686312135
+          },
+          "scaledPenaltyAgainstLocal": 0.1858792806288907,
+          "sourceCoefficientsPerTrainingStd": [
+            10.143176291992997,
+            6.127507507523195
+          ]
+        }
+      },
+      "quadrant": 3,
+      "source": 3
+    },
+    {
+      "destination": 1,
+      "detector": 84,
+      "factor": 0.8745487029167875,
+      "models": {
+        "r": {
+          "againstPlane": {
+            "locallyRefit": 0.4005599868833879,
+            "transferMagzp": 0.4328539367320542,
+            "transferRaw": 0.47558259565009453
+          },
+          "rmse": {
+            "locallyRefit": 7.55354300287538,
+            "plane": 12.60099899505032,
+            "transferMagzp": 7.14660697328613,
+            "transferRaw": 6.608183185200056
+          },
+          "scaledPenaltyAgainstLocal": -0.05387353053187671,
+          "sourceCoefficientsPerTrainingStd": [
+            11.606169350579739
+          ]
+        },
+        "rAndShassa": {
+          "againstPlane": {
+            "locallyRefit": 0.4414335702735338,
+            "transferMagzp": 0.47454819004394067,
+            "transferRaw": 0.47245223294004535
+          },
+          "rmse": {
+            "locallyRefit": 7.0384950196520455,
+            "plane": 12.60099899505032,
+            "transferMagzp": 6.621217729203675,
+            "transferRaw": 6.647628882563529
+          },
+          "scaledPenaltyAgainstLocal": -0.0592850160841627,
+          "sourceCoefficientsPerTrainingStd": [
+            10.143176291992997,
+            6.127507507523195
+          ]
+        }
+      },
+      "quadrant": 3,
+      "source": 3
+    }
+  ],
+  "planSha256": "5293980d2fbaeba9aff937e81eacb017004578093854e668df47682f6037e087",
+  "sameTerrainFolds": 6,
+  "schema": "BKL046_M20_ZTF_CROSS_DETECTOR_MORPHOLOGY_TRANSFER_V1",
+  "scientificClosures": 0,
+  "summary": {
+    "r": {
+      "locallyRefit": {
+        "improved": 48,
+        "rangeAndMedian": [
+          0.37448561590930407,
+          0.697164466091107,
+          0.8430763834578441
+        ]
+      },
+      "scaledPenaltyAgainstLocal": [
+        -0.10934050216299551,
+        -3.830418734396268e-05,
+        0.1208032436344404
+      ],
+      "transferMagzp": {
+        "improved": 48,
+        "rangeAndMedian": [
+          0.3733499971313492,
+          0.6989230726629285,
+          0.8509239048463024
+        ]
+      },
+      "transferRaw": {
+        "improved": 48,
+        "rangeAndMedian": [
+          0.371126342239939,
+          0.6671522450894951,
+          0.9102469515507399
+        ]
+      }
+    },
+    "rAndShassa": {
+      "locallyRefit": {
+        "improved": 48,
+        "rangeAndMedian": [
+          0.09501468457744633,
+          0.7002529407981606,
+          0.9356842557054195
+        ]
+      },
+      "scaledPenaltyAgainstLocal": [
+        -0.31319381377488675,
+        -0.003516771701885524,
+        0.4335592545184117
+      ],
+      "transferMagzp": {
+        "improved": 48,
+        "rangeAndMedian": [
+          0.17671768417828237,
+          0.7015004084745214,
+          0.9357347977351745
+        ]
+      },
+      "transferRaw": {
+        "improved": 48,
+        "rangeAndMedian": [
+          0.2004058729743754,
+          0.6906373850103064,
+          0.9350708344182261
+        ]
+      }
+    }
+  }
+}
