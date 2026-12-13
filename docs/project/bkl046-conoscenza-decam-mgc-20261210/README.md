@@ -1123,3 +1123,11 @@ Il WCS TPV del FITS esatto definisce un limite superiore di 0,491° per il raggi
 La dimostrazione riguarda i modelli geometrici dei metadati. I valori dei pixel dell'atlante e la risposta MGC restano da verificare nella prova nativa.
 
 [Riscontro e impronte degli ingressi](BKL046-MARS-S08-DECam-Orion-Copertura-Continua-20261213.json)
+
+### Sensibilità dei cinque controlli numerici MGC sul FITS Orion d'ingresso
+
+Sul FITS DECam originale, prima di SPFC, il replay confronta cinque alternative con il risultato atteso dalla sottrazione di un modello sintetico a gradiente con curvatura. A un picco nominale di 10⁻⁶ nella scala numerica del FITS, la mancata correzione è distinguibile in 14 fasce e il segno opposto in 24, mentre la variazione di guadagno del modello dell'1% resta indistinguibile secondo le soglie del piano. Il primo livello provato che supera tutti e cinque i controlli è 10⁻⁴.
+
+Il test dipende dalla forma e dai livelli sintetici e dalla codifica Float32. Il limite operativo resta da misurare sull'ingresso calibrato e sul modello effettivo della stessa invocazione PixInsight.
+
+[Riscontro e impronte degli ingressi](BKL046-MGC-Orion-Limiti-Discriminazione-20261213.json)
