@@ -1057,3 +1057,13 @@ Il prodotto scientifico NOIRLab dell'esposizione 728257 è identico pixel per pi
 Le quattro verifiche hanno ricevuto ARB e RQ offline. Il pilota conserva l'ingresso congelato. L'impiego della maschera e la risposta MGC restano da verificare.
 
 [Riscontro, revisioni e impronte](BKL046-MGC-DECam-Orion-Custodia-DQ-e-Pesi-20261213.json)
+
+### Sensibilità delle mediane alla selezione DQ a Orione
+
+Tre selezioni di pixel sono state confrontate su due larghezze e due origini. Tutti i modelli quadratici sono valutati sulle stesse mediane DQ=0 delle celle escluse dalla stima. A griglia fissa lo scarto massimo di RMSE tra le tre selezioni e DQ=0 è 0,144 unità numeriche. Spostare l'origine cambia anche la copertura e la partizione delle celle.
+
+Il massimo scarto locale osservato è +163,63 unità numeriche FITS. La finestra da 128 pixel parte da x=1856, y=1088 sul CCD N5 e contiene 270 campioni DQ 3 (saturazione) e 366 DQ 4 (scie di carica). I cambiamenti dopo esclusione di un solo codice non sono additivi. Il FITS non dichiara BUNIT e le finestre estreme sono state selezionate a posteriori.
+
+Entrambi i riscontri sono approvati offline da ARB e RQ. Il confronto riguarda la stessa immagine prima di SPFC e non misura il fondo fisico o la risposta MGC.
+
+[Grafico della finestra estrema](BKL046-MGC-DECam-Orion-Finestra-DQ-Estrema-R2-20261213.png) · [Riscontro e revisioni](BKL046-MGC-DECam-Orion-Effetto-DQ-20261213.json)
