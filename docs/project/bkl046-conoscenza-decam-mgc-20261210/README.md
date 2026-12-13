@@ -1047,3 +1047,13 @@ Su tutte le origini intere possibili, Orion contiene 291.058 finestre senza pixe
 Il collaudo su FITS sintetico e 20 header storici verificati su due copie distingue la corrispondenza storica dalla corrispondenza con un'impronta fornita separatamente. Il confronto non emette identificativi o impronte della camera. ARB e RQ hanno riprodotto tre esiti e tre rifiuti. L'autenticità della fonte esterna e il primo FITS reale Eagle restano da verificare.
 
 [Riscontro del confronto d'identità e revisioni](BKL051-F06-Eagle-Identita-Storica-20261213.json)
+
+### Ingresso DECam del pilota MGC di Orione
+
+Il confronto WCS campionato non trasferisce al DECam la lacuna DQ del FITS ZTF. Il FITS DECam originale del pilota contiene 8.376.324 campioni finiti, tra cui 3.971.731 negativi prima della calibrazione. L'alternativa di taglio a zero resta da verificare sui risultati della prova nativa.
+
+Il prodotto scientifico NOIRLab dell'esposizione 728257 è identico pixel per pixel all'ingresso del pilota sul CCD N5. Immagine, DQ e pesi coincidono nei 1.089 punti WCS controllati. Nella mappa con dithering sottrattivo tutti i 73.509 pesi decodificati negativi sono entro l'intervallo compatibile con zero. Dei pixel con DQ diversa da zero, 33.218 conservano segno positivo oltre il limite di quantizzazione del peso.
+
+Le quattro verifiche hanno ricevuto ARB e RQ offline. Il pilota conserva l'ingresso congelato. L'impiego della maschera e la risposta MGC restano da verificare.
+
+[Riscontro, revisioni e impronte](BKL046-MGC-DECam-Orion-Custodia-DQ-e-Pesi-20261213.json)
