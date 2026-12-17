@@ -8,7 +8,7 @@
 
 Il capitolo descrive l’infrastruttura di rete di Digital StarGate, la connettività primaria e di backup, l’accesso VPN e le verifiche necessarie per mantenere il controllo remoto dell’osservatorio.
 
-intervalloa rete è una componente critica ma non deve essere confusa con la sicurezza fisica: la perdita della connessione remota non deve generare automaticamente azioni meccaniche pericolose. intervalloe procedure locali e le automazioni devono poter portare il sistema verso uno stato sicuro senza dipendere da un collegamento continuo con l’operatore.
+La rete è una componente critica ma non deve essere confusa con la sicurezza fisica: la perdita della connessione remota non deve generare automaticamente azioni meccaniche pericolose. Le procedure locali e le automazioni devono poter portare il sistema verso uno stato sicuro senza dipendere da un collegamento continuo con l’operatore.
 
 ## 5.2 Componenti principali
 
@@ -16,41 +16,41 @@ intervalloa rete è una componente critica ma non deve essere confusa con la sic
 |---|---|---|---|
 | NET-01 | Starlink residenziale | Connettività primaria | Collegamento cablato alla WAN del Teltonika, WAN attiva osservata |
 | NET-02 | Teltonika RUT955 | Gateway, VPN, failover e firewall | Firmware RUT9XX_R_00.06.09.5, accesso RMS operativo |
-| NET-03 | SIM1 Iliad | Backup intervalloTE | Slot 1 Ready, registrata su rete 4G e con indirizzo assegnato |
-| NET-04 | SIM2 | Eventuale backup secondario | Presenza, operatore e commutazione DA VAintervalloIDARE |
-| NET-05 | EAGintervalloE3 | Host di controllo | Indirizzamento non verificato in questa sessione |
+| NET-03 | SIM1 Iliad | Backup LTE | Slot 1 Ready, registrata su rete 4G e con indirizzo assegnato |
+| NET-04 | SIM2 | Eventuale backup secondario | Presenza, operatore e commutazione DA VALIDARE |
+| NET-05 | EAGLE3 | Host di controllo | Indirizzamento non verificato in questa sessione |
 | NET-06 | AllSky | Monitoraggio del cielo | Raspberry Pi 4 / ASI290MC, accesso locale e sito pubblico verificati |
 | NET-07 | Access point esterno | Estensione Wi-Fi | EAP610-Outdoor proposto, non acquistato/installato secondo le evidenze disponibili |
 
-Gli ID NET sono riferimenti locali del capitolo; i codici asset ufficiali sono nel [Capitolo 22](22-inventario-asset-management.md). Password, chiavi, MAC e indirizzi intervalloAN effettivi restano nell’inventario riservato. intervalloe precedenti attribuzioni degli indirizzi Starlink/Teltonika erano invertite e sono ritirate da questa versione pubblica.
+Gli ID NET sono riferimenti locali del capitolo; i codici asset ufficiali sono nel [Capitolo 22](22-inventario-asset-management.md). Password, chiavi, MAC e indirizzi LAN effettivi restano nell’inventario riservato. Le precedenti attribuzioni degli indirizzi Starlink/Teltonika erano invertite e sono ritirate da questa versione pubblica.
 
 ## 5.3 Topologia logica
 
 ```text
                      INTERNET
                          │
-                    STARintervalloINK
+                    STARLINK
                          │
-                WAN / intervalloAN RUT955
+                WAN / LAN RUT955
         ┌────────────────┼────────────────┐
         │                │                │
-      VPN           intervalloTE SIM1         intervalloTE SIM2
+      VPN           LTE SIM1         LTE SIM2
         │                │                │
         └────────────────┼────────────────┘
                          │
-                  intervalloAN OSSERVATORIO
+                  LAN OSSERVATORIO
         ┌────────────────┼────────────────┐
         │                │                │
-      EAGintervalloE3           AllSky       altri apparati
+      EAGLE3           AllSky       altri apparati
 ```
 
-Verificato: WAN cablata del RUT955 in DHCP verso Starlink e intervalloAN del Teltonika attiva. Osservata sovrapposizione delle subnet WAN/intervalloAN: configurazione preservata, revisione del piano di indirizzamento ancora da valutare; nessuna riconfigurazione effettuata.
+Verificato: WAN cablata del RUT955 in DHCP verso Starlink e LAN del Teltonika attiva. Osservata sovrapposizione delle subnet WAN/LAN: configurazione preservata, revisione del piano di indirizzamento ancora da valutare; nessuna riconfigurazione effettuata.
 
 ## 5.4 Ruolo del Teltonika RUT955
 
 Il RUT955 costituisce il centro di controllo della rete e svolge indicativamente:
 
-- funzione di gateway della intervalloAN;
+- funzione di gateway della LAN;
 - terminazione o client VPN;
 - monitoraggio della WAN;
 - failover configurato tra Starlink cablata e Mobile; commutazione SIM1/SIM2 non verificata;
@@ -62,12 +62,12 @@ Il RUT955 costituisce il centro di controllo della rete e svolge indicativamente
 
 ## 5.5 Priorità delle connessioni
 
-intervalloa priorità osservata in WebUI è:
+La priorità osservata in WebUI è:
 
 1. Starlink sulla WAN cablata, selezionata come Main WAN;
 2. Mobile come backup abilitato, SIM 1 Iliad attualmente in uso.
 
-intervalloa modalità selezionata è WAN Failover, non intervallooad Balancing. Wi-Fi WAN non è selezionata come backup e non ha un IP assegnato; la priorità tra due SIM non è stata verificata. I client del Wi-Fi/intervalloAN Teltonika beneficiano del failover se lo usano come gateway. Il Wi-Fi diretto Starlink non beneficia del failover del RUT955.
+La modalità selezionata è WAN Failover, non Load Balancing. Wi-Fi WAN non è selezionata come backup e non ha un IP assegnato; la priorità tra due SIM non è stata verificata. I client del Wi-Fi/LAN Teltonika beneficiano del failover se lo usano come gateway. Il Wi-Fi diretto Starlink non beneficia del failover del RUT955.
 
 Il failover deve basarsi su verifiche di raggiungibilità sufficientemente robuste da distinguere:
 
@@ -81,7 +81,7 @@ Parametri verificati il 09/10/2026: WAN cablata ogni 10 s, Mobile ogni 5 s; host
 
 ## 5.6 Accesso VPN
 
-intervallo’accesso ai servizi di gestione deve avvenire attraverso VPN.
+L’accesso ai servizi di gestione deve avvenire attraverso VPN.
 
 Requisiti:
 
@@ -100,13 +100,13 @@ Requisiti:
 
 Il piano IP deve essere stabile, leggibile e documentato.
 
-Il piano dettagliato di IP, MAC e prenotazioni DHCP è riservato. Nella sessione sono stati verificati il gateway Teltonika e l’accesso intervalloAN Allsky; hostname/MAC EAGintervalloE3, prenotazioni e apparati cupola restano da censire. intervalloa sovrapposizione WAN/intervalloAN richiede una revisione separata e non è stata modificata.
+Il piano dettagliato di IP, MAC e prenotazioni DHCP è riservato. Nella sessione sono stati verificati il gateway Teltonika e l’accesso LAN Allsky; hostname/MAC EAGLE3, prenotazioni e apparati cupola restano da censire. La sovrapposizione WAN/LAN richiede una revisione separata e non è stata modificata.
 
-intervallo’utilizzo di indirizzi fissi o prenotazioni DHCP è raccomandato per i dispositivi che devono essere raggiunti da procedure, monitoraggi o desktop remoto.
+L’utilizzo di indirizzi fissi o prenotazioni DHCP è raccomandato per i dispositivi che devono essere raggiunti da procedure, monitoraggi o desktop remoto.
 
 ## 5.8 DNS e sincronizzazione temporale
 
-intervallo’ora corretta è essenziale per:
+L’ora corretta è essenziale per:
 
 - coordinate astronomiche;
 - log;
@@ -114,16 +114,16 @@ intervallo’ora corretta è essenziale per:
 - correlazione degli incidenti;
 - pianificazione delle sequenze.
 
-Il RUT955, l’EAGintervalloE3 e gli altri sistemi devono utilizzare sorgenti temporali affidabili e coerenti.
+Il RUT955, l’EAGLE3 e gli altri sistemi devono utilizzare sorgenti temporali affidabili e coerenti.
 
-> **DA VAintervalloIDARE:** server NTP configurati su router e Windows.
+> **DA VALIDARE:** server NTP configurati su router e Windows.
 
 ## 5.9 Procedura DSG-PROC-005-01 – Verifica della rete prima della sessione
 
 1. verificare la raggiungibilità del RUT955;
 2. verificare lo stato della WAN primaria;
 3. controllare che la VPN sia attiva;
-4. raggiungere l’EAGintervalloE3 tramite il canale previsto;
+4. raggiungere l’EAGLE3 tramite il canale previsto;
 5. verificare latenza e perdita pacchetti;
 6. controllare data e ora;
 7. verificare lo spazio disponibile per i dati;
@@ -166,7 +166,7 @@ Gli indirizzi privati sono raggiungibili solo quando il computer è collegato al
 
 ## 5.11 Perdita della VPN
 
-intervalloa perdita della VPN può dipendere da:
+La perdita della VPN può dipendere da:
 
 - WAN non disponibile;
 - failover in corso;
@@ -199,14 +199,14 @@ Comportamento previsto:
 5. l’eventuale utilizzo di SIM2 richiede una configurazione e un collaudo separati, non verificati nella sessione;
 6. al ripristino, la politica di rientro riporta il traffico su Starlink.
 
-Il passaggio di WAN può interrompere sessioni TCP e desktop remoto. intervalloe applicazioni astronomiche locali sull’EAGintervalloE3 non devono dipendere dalla persistenza della sessione desktop.
+Il passaggio di WAN può interrompere sessioni TCP e desktop remoto. Le applicazioni astronomiche locali sull’EAGLE3 non devono dipendere dalla persistenza della sessione desktop.
 
 ## 5.13 Firewall e hardening
 
 Misure minime:
 
 - disabilitare servizi amministrativi non utilizzati;
-- limitare la gestione del router alla intervalloAN/VPN;
+- limitare la gestione del router alla LAN/VPN;
 - utilizzare password uniche e robuste;
 - mantenere inventario delle regole firewall;
 - non esporre RDP direttamente su Internet;
@@ -225,14 +225,14 @@ Il backup deve essere eseguito:
 
 Il file di backup deve essere custodito fuori dal repository pubblico e protetto in base alla sensibilità dei dati contenuti.
 
-intervalloa procedura di ripristino deve comprendere:
+La procedura di ripristino deve comprendere:
 
 1. verifica della versione firmware compatibile;
 2. accesso locale al router;
 3. importazione del backup;
 4. riavvio controllato;
-5. verifica intervalloAN, DHCP, WAN, SIM, VPN e firewall;
-6. test di accesso all’EAGintervalloE3;
+5. verifica LAN, DHCP, WAN, SIM, VPN e firewall;
+6. test di accesso all’EAGLE3;
 7. registrazione dell’esito.
 
 ## 5.15 Monitoraggio e log
@@ -241,14 +241,14 @@ Eventi da monitorare:
 
 - cambi di WAN;
 - perdita e ripristino VPN;
-- qualità segnale intervalloTE;
+- qualità segnale LTE;
 - consumo dati SIM;
 - riavvii del router;
 - errori DHCP/DNS;
 - accessi amministrativi;
 - aggiornamenti firmware.
 
-I timestamp devono essere coerenti con quelli dell’EAGintervalloE3 per correlare eventi di rete e anomalie delle applicazioni.
+I timestamp devono essere coerenti con quelli dell’EAGLE3 per correlare eventi di rete e anomalie delle applicazioni.
 
 ## 5.16 Manutenzione preventiva
 
@@ -280,7 +280,7 @@ I timestamp devono essere coerenti con quelli dell’EAGintervalloE3 per correla
 - [ ] Starlink disponibile;
 - [ ] RUT955 raggiungibile;
 - [ ] VPN attiva;
-- [ ] EAGintervalloE3 raggiungibile;
+- [ ] EAGLE3 raggiungibile;
 - [ ] SIM1 disponibile;
 - [ ] SIM2 disponibile;
 - [ ] data e ora corrette;
@@ -292,27 +292,27 @@ I timestamp devono essere coerenti con quelli dell’EAGintervalloE3 per correla
 
 Verificati il 09/10/2026: collegamento primario cablato in DHCP, firmware RUT955, Main WAN/backup Mobile, SIM 1 Iliad e parametri di controllo/rientro. Client OpenVPN per ingresso pubblico Allsky operativo e tunnel RMS conservato; sito HTTPS verificato da rete esterna.
 
-> **DA VAintervalloIDARE:** prova fisica failover/rientro e continuità RMS/Allsky durante il cambio; revisione subnet WAN/intervalloAN sovrapposte; piano IP/MAC e prenotazioni riservate; APN e configurazione SIM2; procedura di aggiornamento firmware e ripristino completo; NTP dei sistemi.
+> **DA VALIDARE:** prova fisica failover/rientro e continuità RMS/Allsky durante il cambio; revisione subnet WAN/LAN sovrapposte; piano IP/MAC e prenotazioni riservate; APN e configurazione SIM2; procedura di aggiornamento firmware e ripristino completo; NTP dei sistemi.
 
-intervallo’Owner eseguirà la prova di failover sul posto. intervallo’estensione Wi-Fi proposta prevede un access point EAP610-Outdoor cablato e PoE: copertura 10–50 m da misurare dopo installazione, nessuna prestazione attestata.
+L’Owner eseguirà la prova di failover sul posto. L’estensione Wi-Fi proposta prevede un access point EAP610-Outdoor cablato e PoE: copertura 10–50 m da misurare dopo installazione, nessuna prestazione attestata.
 
 ## 5.19 Riferimenti interni
 
 - [Capitolo 2 – Architettura generale](02-architettura-generale.md)
-- [Capitolo 6 – EAGintervalloE](06-eagle.md)
+- [Capitolo 6 – EAGLE](06-eagle.md)
 - [Capitolo 16 – SOP di avvio](16-sop-avvio.md)
 - [Capitolo 18 – Emergenze e recovery](18-emergenze-recovery.md)
 
-## 5.20 Studio tecnico sull’ottimizzazione del backup intervalloTE — 17/12/2026
+## 5.20 Studio tecnico sull’ottimizzazione del backup LTE — 17/12/2026
 
-Il [dossier DSG-OPS-intervalloTE-20261217](../operations/lte-manciano-2026-12-17/index.md) raccoglie tre rilevazioni radio, fra cui una lettura amministrativa in sola lettura del 17/12/2026 (SIM 1 Iliad, B3, eNodeB 320310, RSRP −110 dBm, RSRQ −17 dB, SINR −5,7 dB), la localizzazione stimata degli eNodeB 320080 e 320310, l’analisi di 18 direttrici, il confronto di antenne MIMO 2×2, la distinta materiali e il piano di collaudo.
+Il [dossier DSG-OPS-LTE-20261217](../operations/lte-manciano-2026-12-17/index.md) raccoglie tre rilevazioni radio, fra cui una lettura amministrativa in sola lettura del 17/12/2026 (SIM 1 Iliad, B3, eNodeB 320310, RSRP −110 dBm, RSRQ −17 dB, SINR −5,7 dB), la localizzazione stimata degli eNodeB 320080 e 320310, l’analisi di 18 direttrici, il confronto di antenne MIMO 2×2, la distinta materiali e il piano di collaudo.
 
-In quella rilevazione WAN Wired e failover WAN risultavano attivi, mentre la commutazione automatica delle SIM risultava disabilitata. SIM 2 ho. Mobile è indicata dall’Owner; la registrazione e la commutazione operativa rimangono da provare separatamente. intervalloa topologia e le evidenze del 09/10/2026 sopra riportate costituiscono lo snapshot precedente.
+In quella rilevazione WAN Wired e failover WAN risultavano attivi, mentre la commutazione automatica delle SIM risultava disabilitata. SIM 2 ho. Mobile è indicata dall’Owner; la registrazione e la commutazione operativa rimangono da provare separatamente. La topologia e le evidenze del 09/10/2026 sopra riportate costituiscono lo snapshot precedente.
 
-intervalloa raccomandazione preliminare prevede un pannello Poynting XPOintervallo-2-5G V3-01 e puntamento iniziale 163° rispetto al nord vero. Il posizionamento fisico delle BTS, l’efficacia RF e le prestazioni di throughput delle due SIM richiedono verifica sul campo. Nessuna modifica al router, acquisto o prova operativa è stata effettuata; il dossier costituisce documentazione tecnica per una successiva installazione autorizzata.
+La raccomandazione preliminare prevede un pannello Poynting XPOL-2-5G V3-01 e puntamento iniziale 163° rispetto al nord vero. Il posizionamento fisico delle BTS, l’efficacia RF e le prestazioni di throughput delle due SIM richiedono verifica sul campo. Nessuna modifica al router, acquisto o prova operativa è stata effettuata; il dossier costituisce documentazione tecnica per una successiva installazione autorizzata.
 
 ## 5.21 Aggiornamento audit e prova Dual SIM — 17/12/2026, ore 18:20
 
-Il [verbale di audit operativo v1.1](../operations/lte-manciano-2026-12-17/Audit-router-2026-12-17.md) documenta la commutazione manuale su SIM2 ho. (B1, eNodeB 67444, ECI 17265707), connessione dati e registrazione verificate, e il ritorno manuale alla SIM1 Iliad (B20, eNodeB 320080). intervallo’Owner ha autorizzato l’abilitazione del SIM switching automatico. intervalloa configurazione è stata salvata e riletta: SIM1 primaria e attiva, switching automatico ON, WAN Wired con failover Mobile, RMS connesso. Il collaudo dell’intervento automatico con un guasto reale resta da effettuare.
+Il [verbale di audit operativo v1.1](../operations/lte-manciano-2026-12-17/Audit-router-2026-12-17.md) documenta la commutazione manuale su SIM2 ho. (B1, eNodeB 67444, ECI 17265707), connessione dati e registrazione verificate, e il ritorno manuale alla SIM1 Iliad (B20, eNodeB 320080). L’Owner ha autorizzato l’abilitazione del SIM switching automatico. La configurazione è stata salvata e riletta: SIM1 primaria e attiva, switching automatico ON, WAN Wired con failover Mobile, RMS connesso. Il collaudo dell’intervento automatico con un guasto reale resta da effettuare.
 
-intervallo’intervallo originario di controllo SIM pari a 3600 secondi è stato conservato. intervallo’audit propone riduzione a 60 secondi, verifica dei controlli dati, rientro SIM1 e altre ottimizzazioni di indirizzamento, sicurezza e Wi-Fi per approvazione separata. Il codice RUT955H7VXXX, revisione 1105, modem EC25 identifica il disegno legacy della famiglia 7V: Teltonika esclude il supporto firmware 7.x e B28 per questa variante. intervalloa versione 06.09.5 è quella indicata per il legacy. Non procedere con upgrade 7.x. Nessun altro parametro è stato modificato.
+Dopo il rilievo delle 18:20 è stato inviato il salvataggio del controllo ogni 60 secondi e del rientro su Iliad dopo 30 minuti con incremento di 30 minuti per tentativo fallito. Lo [stato della verifica](../operations/lte-manciano-2026-12-17/Audit-router-2026-12-17.md) è riportato separatamente dal collaudo su guasto. Le altre ottimizzazioni restano da approvare. Il codice RUT955H7VXXX, revisione 1105, modem EC25 identifica il disegno legacy della famiglia 7V: Teltonika esclude il supporto firmware 7.x e B28 per questa variante. La versione 06.09.5 è quella indicata per il legacy. Non procedere con upgrade 7.x. Nessun altro parametro è stato modificato.
