@@ -1,7 +1,7 @@
 # Capitolo 5 – Infrastruttura di rete e accesso remoto
 
 **Codice documento:** DSG-TM-001-05  
-**Revisione:** 0.6 — audit di rete e Dual SIM del 17/12/2026
+**Revisione:** 0.7 — monitor WAN e SIM del 17/12/2026
 **Classificazione:** Engineering Documentation
 
 ## 5.1 Scopo
@@ -319,4 +319,8 @@ Alle 19:20 una nuova sessione ha confermato il controllo ogni 60 secondi e il ri
 
 ## 5.22 Verifica di rete del 17 dicembre 2026
 
-Il [Pacchetto A](../operations/lte-manciano-2026-12-17/Audit-router-2026-12-17.md) documenta la copia preventiva verificata, i backup RMS giornalieri, le regole di notifica, il DDNS e le dipendenze VPN. Due inoltri WAN condividono lo stesso criterio di ingresso. La rete Guest usa la LAN e il watchdog Wget è già attivo. Gli interventi del Pacchetto B sono proposte in attesa di approvazione.
+Il [Pacchetto A](../operations/lte-manciano-2026-12-17/Audit-router-2026-12-17.md) documenta la copia preventiva verificata, i backup RMS giornalieri, le regole di notifica, il DDNS e le dipendenze VPN. Due inoltri WAN condividono lo stesso criterio di ingresso. La rete Guest usa la LAN e il watchdog Wget è già attivo. Per gli interventi successivi si veda il §5.23.
+
+## 5.23 Monitor WAN e SIM dopo la fase B1 — 17 dicembre 2026
+
+Il [verbale B1](../operations/lte-manciano-2026-12-17/Audit-router-2026-12-17.md) aggiorna i parametri storici. Timeout WAN e LTE a 2 s, verifica ICMP delle SIM vincolata al modem, 10 SMS al mese per SIM e 221 sezioni eventi residue. Confermati i timer 60 s e 30/30 minuti. Il percorso ICMP è stato misurato con SIM1 attiva. Il collaudo del passaggio reale a SIM2 resta aperto. B04, B05 e B06 restano da approvare.

@@ -1,10 +1,40 @@
 # Audit operativo del router RUT955 e prova Dual SIM
 
-**DSG-OPS-LTE-20261217, aggiornamento v1.1 | 17 dicembre 2026, Europe/Rome**
+**DSG-OPS-LTE-20261217, aggiornamento v1.2 | 17 dicembre 2026, Europe/Rome**
+
+## Fase B1 — Verifiche del 17 dicembre 2026
+
+**Stato operativo dopo il pacchetto A.** Questa sezione aggiorna i valori storici riportati più avanti. B04, B05 e B06 restano esclusi.
+
+| Ora locale | Intervento | Riscontro |
+| --- | --- | --- |
+| 20:37 | Verifica iniziale | WAN cablata, RMS connesso, SIM1 pronta e OpenVPN connesso. |
+| 20:45 | B01 · Monitor WAN | Timeout ICMP da 1 a 2 s su Starlink e LTE. Intervalli 10 e 5 s e soglie 3/3 invariati. Conservata la destinazione originale perché manca conferma del comportamento con risposte discordanti. |
+| 20:51 | B03 · SMS | 10 SMS per mese su ciascuna SIM dal giorno 1, dopo conferma delle offerte. Commutazione per limite SMS disattivata. Nessun SMS di prova inviato. |
+| 20:53 | B03 · Eventi | Rimosse 589 copie esatte di regole complete di invio RMS per cambio SIM. Restano 176 sezioni RMS, 43 senza azione e 2 SMS. |
+| 20:57–20:59 | B02 · Verifica cellulare | ICMP echo verso 1.1.1.1 vincolato a wwan0 per entrambe le SIM, timeout 2 s. Sul profilo attivo Iliad osservate 3 richieste e 3 risposte LTE e zero pacchetti della prova su Ethernet. Confermati controllo 60 s e rientro 30 min con incremento 30 min. |
+
+### Continuità dei servizi
+
+Il primo tentativo WebUI ha perso il collegamento. La lettura SSH ha mostrato ancora 1 s. Dopo il salvataggio effettivo e la ricarica del monitor, la console SSH si è chiusa. RMS ha confermato una richiesta di aggiornamento alle 20:45:46. L’archivio successivo a B01 differiva dal precedente solo nel file multiwan. Il seguito è stato eseguito dal portale RMS.
+
+Il controllo di Starlink ha usato la rotta primaria cablata e ping vincolati all’interfaccia. Dopo le modifiche sono stati controllati lo stato RMS, i processi OpenVPN e il servizio Allsky pubblicato via VPN. Dopo i limiti SMS e la bonifica i ping sono riusciti in entrambi i casi (2 su 2), i processi VPN sono rimasti invariati e i contatori del tunnel sono aumentati. Le letture HTTPS hanno verificato la pagina e l’integrità dei JPEG. Fra le 20:38:39 e le 21:00:20, 126 campioni hanno restituito HTTP 200 per pagina e immagine, con 22 impronte JPEG differenti.
+
+Durante la prima prova B02 il controllo prudenziale ha ripristinato LCP perché il file della cattura cablata conteneva una riga anche in assenza di pacchetti. Il conteggio diretto ha mostrato 3 richieste e 3 risposte sul modem e nessun pacchetto sulla WAN cablata. La prova è stata ripetuta usando i contatori di cattura.
+
+La prova non ha interrotto deliberatamente Starlink e non ha forzato un cambio SIM. I campioni non escludono brevi interruzioni tra due letture. Restano da collaudare la SIM secondaria in esercizio e il failover reale.
+
+### B07 · Recupero e verifiche
+
+Copie AES-256-GCM su disco diverso dal sistema, con chiave separata su un terzo disco ad accesso ristretto. Verificati decifratura indipendente da DPAPI, SHA-256, integrità gzip e lettura tar. Le quattro copie verificate coprono il prima e dopo DDNS, B01 e la configurazione B1 finale. Il confronto fra la copia successiva al DDNS e quella finale mostra modifiche solo a multiwan, sim_switch ed events_reporting. I dischi sono nello stesso PC. Restano da qualificare la custodia fuori sede e il ripristino su hardware isolato.
+
+La bonifica B03 è stata provata su copia, ripetuta senza ulteriori variazioni e subordinata alla corrispondenza SHA-256 dei file di origine e destinazione. Il router ha riletto 221 sezioni UCI. Conservare le regole incomplete fino a quando ne sarà chiarita la provenienza. Monitorare eventuali rigenerazioni.
+
+Per annullare una singola modifica recuperare solo la configurazione interessata dal backup precedente, confrontare con lo stato in esercizio e verificare WAN, RMS, OpenVPN e Allsky dopo ogni salvataggio. I valori iniziali erano timeout 1 s, LCP echo, 2 SMS al mese su SIM1 e limite disattivato su SIM2. Ripristinare gli eventi solo se necessario, perché la copia iniziale contiene i duplicati.
 
 ## Pacchetto A — Verifica operativa del 17 dicembre 2026, dalle 20:02
 
-La verifica integra il rilievo delle 19:20. Sono state confrontate la WebUI legacy, le informazioni RMS, la configurazione esportata e le risposte DNS pubbliche. Il PDF v1.1 documenta lo stato precedente. Le proposte B richiedono approvazione.
+La verifica integra il rilievo delle 19:20. Sono state confrontate la WebUI legacy, le informazioni RMS, la configurazione esportata e le risposte DNS pubbliche. Il PDF v1.1 documenta lo stato precedente. Il piano seguente conserva la proposta originaria. Per lo stato eseguito consultare la fase B1 in apertura.
 
 ### Backup e continuità
 
@@ -46,7 +76,7 @@ Le 765 sezioni RMS presentano 13 combinazioni distinte delle opzioni analizzate.
 
 **GPS.** Ricevitore attivo, nessun fix anche dopo riavvio del servizio, prova GPS singolo e sincronizzazione UTC. Il modem risponde 516 e il servizio indica zero satelliti usati. Ripristinate le opzioni delle tre costellazioni. Prossimo controllo in sede con antenna compatibile e cavo corto di riferimento.
 
-### Pacchetto B — Proposte da approvare
+### Pacchetto B — Piano originale prima di B1
 
 | ID | Modifica proposta | Verifica e ritorno allo stato iniziale |
 | --- | --- | --- |
