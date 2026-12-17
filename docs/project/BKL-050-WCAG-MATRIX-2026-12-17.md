@@ -15,9 +15,9 @@ Riferimento normativo: [WCAG 2.2, W3C Recommendation](https://www.w3.org/TR/2024
 | 1.3.3 | A | Istruzioni comprensibili senza riferimenti sensoriali esclusivi | Manuale aperto |
 | 1.3.4 | AA | Uso portrait e landscape | Parziale: profili tablet e iPad emulati |
 | 1.3.5 | AA | Identificazione dello scopo dei campi dati personali | Form e applicabilità da verificare |
-| 1.4.1 | A | Stato e significato indipendenti dal colore | Manuale su stato, grafici e planner |
+| 1.4.1 | A | Stato e significato indipendenti dal colore | Parziale, cinque link sottolineati. Verifica manuale su stato, grafici e planner |
 | 1.4.2 | A | Controllo dell'audio automatico | Inventario e applicabilità aperti |
-| 1.4.3 | AA | Contrasto testo/sfondo nei temi e stati | Parziale: correzioni axe, gradienti incompleti |
+| 1.4.3 | AA | Contrasto testo/sfondo nei temi e stati | Parziale, Q5-COLOR-02 su 16 combinazioni, gradienti da verificare manualmente |
 | 1.4.4 | AA | Ridimensionamento del testo al 200% | Da verificare |
 | 1.4.5 | AA | Testo sostituibile rispetto a immagini di testo | Manuale immagini, grafici e brand |
 | 1.4.10 | AA | Reflow a 320 CSS px | Parziale: 8 casi iniziali PASS, matrice estesa |
@@ -57,7 +57,7 @@ Riferimento normativo: [WCAG 2.2, W3C Recommendation](https://www.w3.org/TR/2024
 | 3.3.4 | AA | Prevenzione errori con effetti rilevanti | Verificare applicabilità nei flussi autorizzati |
 | 3.3.7 | A | Evitare reinserimento ripetuto quando applicabile | Percorsi autenticati e form da qualificare |
 | 3.3.8 | AA | Autenticazione accessibile senza test cognitivo non assistito | Provider e percorsi autorizzati da qualificare |
-| 4.1.2 | A | Nome, ruolo e valore esposti | Parziale: gruppi ARIA, tema e nomi della barra compatta corretti, verifica assistiva aperta |
+| 4.1.2 | A | Nome, ruolo e valore esposti | Parziale: gruppi ARIA inclusi i filtri di ricerca, tema e nomi della barra compatta corretti, verifica assistiva aperta |
 | 4.1.3 | AA | Messaggi di stato comunicati senza spostare focus | Test DOM parziali, screen reader aperto |
 
 Il criterio 4.1.1 delle versioni precedenti è rimosso da WCAG 2.2; eventuali obblighi derivanti da altre versioni o EAA richiedono valutazione separata. Nessun N/A globale dedotto da assenza di violazioni automatiche. A ogni retest registrare URL, browser/AT, viewport, tema, stato, procedura, esito ed evidenza. La conformità può essere dichiarata solo coprendo i criteri applicabili e i requisiti di conformità W3C sul portale integrato.

@@ -39,6 +39,8 @@ PR #700 integrata e verificata (14/14 workflow push). Q5, Q6 e Q8, collegamento 
 
 PR #702 integrata e verificata (15/15 workflow push). Q5 e Q8, una sola area principale su home e roadmap, nomi accessibili nella barra compatta e navigazione nascosta esclusa dal percorso assistivo. Retest automatico locale su 12 combinazioni. Lettori di schermo e Q10 aperti.
 
+PR #704 integrata e verificata (15/15 workflow push). Q5 e Q8, ruoli dei gruppi nominati, cinque link sottolineati e contrasto su home, Stato, Analytics e piè di pagina. Test di navigazione 12/12. Restano aperti contrasto manuale, prove assistive e Q10.
+
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.
 
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
