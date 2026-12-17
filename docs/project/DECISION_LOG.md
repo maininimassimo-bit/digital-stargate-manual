@@ -965,3 +965,5 @@ Q7, 17 dicembre. Aggiungere i metadati della dashboard storica e della mappa LTE
 Q5, 17 dicembre. Mantenere i collegamenti di salto di Material e integrare le pagine prive di indice con una destinazione dopo la navigazione di sezione. La disponibilità asincrona dei risultati non deve spostare il focus. Mantenere la scorciatoia della ricerca nativa e il logo mobile.
 
 Q5, 18 dicembre. Usare il solo main del tema. Mantenere i nomi del logo e del pulsante Esplora anche quando il testo visibile viene nascosto. Allineare la visibilità delle aree di navigazione allo stato del menu e dei suoi rami.
+
+Q5, 18 dicembre. Usare campioni dello sfondo renderizzato per selezionare le correzioni. Ripetere le misure dubbie centrando il testo e controllando ogni riga prima di modificare i colori della roadmap.

@@ -586,3 +586,37 @@ body,
     transform: translateY(-2px);
   }
 }
+
+/* Q5: photographic and footer surfaces stay dark in both schemes. */
+[data-md-color-scheme] .dsg-enterprise-home .dsg-hero .dsg-pocket-install,
+[data-md-color-scheme] .dsg-enterprise-home .dsg-hero .dsg-pocket-install :is(strong,time) {
+  color: #eef7ff;
+}
+[data-md-color-scheme] .md-typeset .dsg-hero .dsg-pocket-install a:not(.md-button):not(.headerlink),
+[data-md-color-scheme] .md-footer .md-copyright a:not(.md-button):not(.headerlink) {
+  color: #a9eaff;
+  text-decoration: underline;
+}
+[data-md-color-scheme="default"] .dsg-enterprise-home :is(.dsg-section-kicker,.dsg-live-card > span),
+[data-md-color-scheme="default"] .dsg-enterprise-home .dsg-domain-card :is(.dsg-domain-card__meta,em) {
+  color: #00627b;
+}
+[data-md-color-scheme="default"] .dsg-enterprise-home .is-operations :is(.dsg-domain-card__meta,em) {
+  color: #944e00;
+}
+[data-md-color-scheme="default"] .dsg-enterprise-home .is-architecture :is(.dsg-domain-card__meta,em),
+[data-md-color-scheme="default"] .dsg-enterprise-home .dsg-home-refresh .dsg-data-freshness {
+  color: #08684d;
+}
+[data-md-color-scheme="default"] .dsg-enterprise-home .is-governance :is(.dsg-domain-card__meta,em) {
+  color: #475b70;
+}
+[data-md-color-scheme="slate"] .dsg-enterprise-home .is-governance :is(.dsg-domain-card__meta,em),
+[data-md-color-scheme="slate"] .md-typeset .dsg-home-refresh button.md-button:not(:hover):not(:focus),
+[data-md-color-scheme="slate"] .md-typeset [data-dsg-page="analytics/index.md"] .md-button:not(.md-button--primary):not(:hover):not(:focus) {
+  color: #c5e0fa;
+}
+.md-typeset .dsg-immersive-page [data-dsg-scene="observatory"] .dsg-scene__status {
+  background: #071529;
+  color: #eef7ff;
+}

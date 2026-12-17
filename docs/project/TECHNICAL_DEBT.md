@@ -458,3 +458,7 @@ La correzione dipende dalla struttura del template Material. La CI verifica le d
 ### BKL-050 Q5-NAV-03 — menu laterale
 
 La regola di visibilità segue il breakpoint e le caselle di controllo di Material. Ripetere le prove su cambi di tema o struttura. Il test copre una sottosezione della home e quattro percorsi, con verifica manuale ancora aperta.
+
+### BKL-050 Q5-COLOR-02 — verifica manuale del contrasto
+
+Restano 244 occorrenze escluse dal campionamento e 16 combinazioni con contrasto indeterminato per axe. Verificare anche immagini variabili, trasparenze, stati interattivi e dispositivi reali.

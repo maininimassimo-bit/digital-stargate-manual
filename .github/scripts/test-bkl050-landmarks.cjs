@@ -16,6 +16,15 @@ const axe = require.resolve('axe-core/axe.min.js');
       await page.goto(base + route, {waitUntil:'domcontentloaded'});
       await page.waitForFunction(() => document.querySelector('link[data-dsg-enterprise-navigation]')?.sheet != null);
       if (route === 'roadmap/') await page.waitForSelector('[data-roadmap-waves] details', {state:'attached'});
+      const references = page.locator('[data-dsg-page="status/index.md"] > p > a, .dsg-roadmap-source > a');
+      const count = route === 'status/' ? 4 : route === 'roadmap/' ? 1 : 0;
+      if (count) {
+        assert(await references.count() >= count, route);
+        assert(await references.evaluateAll(links => links.every(a => getComputedStyle(a).textDecorationLine.includes('underline'))), route);
+      }
+      for (const selector of !route ? ['.dsg-hero__trust','.dsg-showcase__media'] : route === 'roadmap/' ? ['.dsg-roadmap-legend'] : []) {
+        await page.waitForSelector(selector + '[role="group"][aria-label]', {state:'attached'});
+      }
       await page.addScriptTag({path:axe});
       const drawer = page.locator('.md-sidebar--primary');
       const drawerNav = drawer.getByRole('navigation');
@@ -34,8 +43,8 @@ const axe = require.resolve('axe-core/axe.min.js');
         const controls = [];
         for (const sel of nav.filter(Boolean)) controls.push((await page.locator(sel).first().ariaSnapshot()).split('\n')[0]);
         const rules = await page.evaluate(async () => {
-          const r = await axe.run({runOnly:{type:'rule',values:['landmark-main-is-top-level','landmark-no-duplicate-main','landmark-one-main','landmark-unique','button-name','link-name','label-content-name-mismatch']}});
-          return r.violations.map(v => [v.id,v.nodes.map(n => n.target.join(' ')).slice(0,4)]);
+          const r = await axe.run({runOnly:{type:'rule',values:['landmark-main-is-top-level','landmark-no-duplicate-main','landmark-one-main','landmark-unique','button-name','link-name','label-content-name-mismatch','aria-prohibited-attr','link-in-text-block']}});
+          return [...r.violations, ...r.incomplete.filter(v => ['aria-prohibited-attr','link-in-text-block'].includes(v.id))].map(v => [v.id,v.nodes.map(n => n.target.join(' ')).slice(0,4)]);
         });
         const row = {route, width, mains:byRole('main').length, navigation:byRole('navigation').length, sidebar:await drawerNav.count(), controls,rules};
         rows.push(row);

@@ -94,7 +94,7 @@
     const media = document.querySelector(".dsg-showcase__media");
     if (!media || media.dataset.dynamicSkyReady === "true") return;
     media.dataset.dynamicSkyReady = "true"; injectStyles(); media.classList.add("is-loading");
-    media.innerHTML = `<div id="dsg-latest-sky" class="dsg-showcase__sky is-loading"><div id="dsg-latest-sky-canvas" class="dsg-showcase__sky-canvas" aria-label="Vista astronomica interattiva"></div><div class="dsg-showcase__sky-shade" aria-hidden="true"></div><span class="dsg-showcase__sky-status">Caricamento survey</span></div>`;
+    media.innerHTML = `<div id="dsg-latest-sky" class="dsg-showcase__sky is-loading"><div id="dsg-latest-sky-canvas" class="dsg-showcase__sky-canvas" role="group" aria-label="Vista astronomica interattiva"></div><div class="dsg-showcase__sky-shade" aria-hidden="true"></div><span class="dsg-showcase__sky-status">Caricamento survey</span></div>`;
     const sky = media.querySelector("#dsg-latest-sky"), canvas = media.querySelector("#dsg-latest-sky-canvas"), status = media.querySelector(".dsg-showcase__sky-status");
     let imageKey = null, imageGeneration = 0;
     let viewer = null, renderedKey = null, loading = false, stopped = false;

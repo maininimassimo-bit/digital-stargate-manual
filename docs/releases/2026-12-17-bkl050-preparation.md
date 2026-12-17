@@ -77,3 +77,7 @@ PR #700 integrata e verificata (14/14 workflow push). Q5, Q6 e Q8, collegamento 
 ## Diciannovesimo incremento preparatorio, 18 dicembre 2026
 
 PR #702 integrata e verificata (15/15 workflow push). Q5 e Q8, una sola area principale su home e roadmap, nomi accessibili nella barra compatta e navigazione nascosta esclusa dal percorso assistivo. Retest automatico locale su 12 combinazioni. Lettori di schermo e Q10 aperti.
+
+## Ventesimo incremento preparatorio, 18 dicembre 2026
+
+PR #704 integrata e verificata (15/15 workflow push). Q5 e Q8, ruoli dei gruppi nominati, cinque link sottolineati e contrasto su home, Stato, Analytics e piè di pagina. Test di navigazione 12/12. Restano aperti contrasto manuale, prove assistive e Q10.
