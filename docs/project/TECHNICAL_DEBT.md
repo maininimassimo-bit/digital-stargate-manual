@@ -438,3 +438,7 @@ PR #691 integrata e verificata (15/15 workflow push). Q7 e Q8, otto descrizioni 
 ### BKL-050 Q7 — documenti tecnici
 
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti. Restano da rivedere anche le altre sezioni del sito. La presenza dei metadati non dimostra efficacia nei risultati di ricerca.
+
+### BKL-050 Q7 — reperibilità dei collaudi
+
+Le pagine statiche P4 e P6 sono escluse dal menu e presenti nella sitemap pubblica. Riesaminare la scelta di indicizzazione con la governance del portale. Non è evidenza di accesso ai servizi. Restano da esaminare le pagine indipendenti e i documenti senza sezioni idonee.

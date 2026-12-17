@@ -2,7 +2,37 @@
 import html
 import re
 
-FOLDERS = ('architecture/', 'project/')
+FOLDERS = ('architecture/', 'project/', 'chapters/', 'developer/', 'operations/',
+           'releases/', 'session-reports/', 'ui/')
+
+# Keep generated reports and retired views untouched on disk.
+EDITORIAL = {
+    'operations/lte-manciano-2026-12-17/index.md': (
+        'Consulta lo studio della connettività LTE a Manciano, le misure radio e i riferimenti all’audit del router e alla prova con due SIM.'),
+    'analytics/configuration-summary.md': (
+        'Consulta le configurazioni dello storico osservativo di Digital StarGate e identifica telescopio e strumentazione associati alle sessioni.'),
+    'analytics/dashboard.md': (
+        'Confronta indicatori aggregati, andamento mensile, oggetti osservati e configurazioni nella dashboard delle sessioni scientifiche di Digital StarGate.'),
+    'analytics/dashboard-integrated.md': (
+        'Scopri come lo storico consolidato alimenta la dashboard e accedi alle viste operative di Analytics e alla validazione delle sessioni.'),
+    'analytics/history-validation.md': (
+        'Esamina lo schema dello storico, il numero di sessioni controllate, gli errori e gli avvisi emersi dalla validazione dei dati.'),
+    'appendices/dati-da-validare.md': (
+        'Consulta l’elenco dei dati da confermare per il manuale, dai dispositivi e dalle alimentazioni alle versioni software e firmware.'),
+    'appendices/registro-revisioni.md': (
+        'Ripercorri le revisioni del manuale Digital StarGate per versione, data, contenuto aggiornato e stato della revisione.'),
+    'repository-analytics/index.md': (
+        'La vista Repository Analytics è stata ritirata. Trova i collegamenti al catalogo documentale, alla roadmap e ai registri di progetto.'),
+    'repository-intelligence/index.md': (
+        'La vista Repository Intelligence è stata ritirata. Consulta le fonti aggiornate per le decisioni, il backlog e la ricerca per dominio.'),
+    'scientific-platform/intelligence.md': (
+        'Esplora la ricostruzione storica della pipeline scientifica di Digital StarGate, le fasi di gestione dei dati e le evidenze disponibili.'),
+    'bkl042-advisory/index.md': (
+        'Esamina fonti e limiti delle raccomandazioni simulate dell’Observatory Assistant. La dimostrazione usa dati sintetici e non esegue azioni.'),
+    'scientific-photo-upload/index.md': (
+        'Aggiungi una foto e il relativo flusso di elaborazione da sessioni importate o storiche. Verifica l’anteprima prima di pubblicarla.'),
+}
+
 LIMIT = 170
 SKIP = {'purpose', 'scope', 'objective', 'scopo', 'obiettivo', 'status', 'stato',
         'introduction', 'introduzione', 'summary', 'indice', 'overview', 'sintesi'}
@@ -11,13 +41,15 @@ UNSUITABLE = re.compile(
     r'\b(?:\d{1,3}\.){3}\d{1,3}\b|[\x00-\x1f\u202a-\u202e\u2066-\u2069]', re.I)
 
 
-def clean(text, *, numbered=False):
+def clean(text, *, numbered=False, chapter=False):
     # TOC titles may contain inline markup. Reject it instead of copying HTML.
     text = html.unescape(text)
     if UNSUITABLE.search(text):
         return ''
     if numbered:
         text = re.sub(r'^\s*\d{1,2}(?:\.\d+)*[.)]\s+', '', text)
+        if chapter:
+            text = re.sub(r'^\s*\d{1,2}(?:\.\d+)+\s+', '', text)
     return ' '.join(text.split()).strip(' .:')
 
 
@@ -27,7 +59,7 @@ def summary(title, topics):
     return f'{title}. Il documento include {sections}.'
 
 
-def description(toc):
+def description(toc, *, chapter=False):
     roots = list(toc)
     if len(roots) != 1 or roots[0].level != 1:
         return None
@@ -38,7 +70,7 @@ def description(toc):
     for item in roots[0].children:
         if item.level != 2:
             continue
-        topic = clean(item.title, numbered=True)
+        topic = clean(item.title, numbered=True, chapter=chapter)
         if not 5 <= len(topic) <= 70 or topic.casefold() in SKIP:
             continue
         if topic.casefold() in title.casefold() or topic in topics:
@@ -54,8 +86,11 @@ def description(toc):
 
 
 def on_page_content(html, *, page, **kwargs):
-    if page.file.src_uri.startswith(FOLDERS) and 'description' not in page.meta:
-        text = description(page.toc)
+    if 'description' not in page.meta:
+        source = page.file.src_uri
+        text = EDITORIAL.get(source)
+        if text is None and source.startswith(FOLDERS):
+            text = description(page.toc, chapter=source.startswith('chapters/'))
         if text:
             page.meta['description'] = text
     return html
