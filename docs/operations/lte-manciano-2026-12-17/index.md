@@ -1,5 +1,7 @@
 # Digital StarGate | Studio connettività LTE
 
+**[Fattibilità WANplex W01–W10](WANplex.md)** · 18 dicembre 2026 · Confronto router, costi, consumi e prove proposte.
+
 **Osservatorio Manciano (GR) • 17 dicembre 2026 • Relazione tecnica v1.1**
 
 **[Audit v1.4 · HTTPS, L2TP e fasi B2-A, B1 e pacchetto A](Audit-router-2026-12-17.md)** — Backup, DDNS, notifiche, accessi, VPN e continuità operativa.
