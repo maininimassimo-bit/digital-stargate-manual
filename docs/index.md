@@ -7,7 +7,7 @@ hide:
 
 <link rel="stylesheet" href="./styles/enterprise-home.css?v=e23a6b72">
 
-<main class="dsg-enterprise-home">
+<div class="dsg-enterprise-home">
 
 <section class="dsg-hero dsg-hero--home" aria-labelledby="dsg-home-title">
   <!-- DSG:IMMERSIVE-SCENE -->
@@ -129,4 +129,4 @@ hide:
   <p>Fonti versionate su GitHub · Presentation boundary read-only</p>
 </footer>
 
-</main>
+</div>

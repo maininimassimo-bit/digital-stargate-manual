@@ -167,7 +167,7 @@
       navigation.className = 'dsg-enterprise-nav';
       navigation.setAttribute('aria-label', 'Navigazione principale');
       navigation.innerHTML = `
-        <a class="dsg-enterprise-nav__brand" tabindex="0" href="${href()}">
+        <a class="dsg-enterprise-nav__brand" aria-label="Digital StarGate Manciano Observatory · Home" tabindex="0" href="${href()}">
           <img src="${logoSource}" alt="" width="44" height="44">
           <div><strong>DIGITAL STARGATE</strong><small>MANCIANO OBSERVATORY</small></div>
         </a>
@@ -183,7 +183,7 @@
           <span class="dsg-enterprise-nav__current" data-dsg-current-package role="group" aria-label="Package corrente">…</span>
           <button class="dsg-enterprise-nav__action" type="button" data-dsg-search aria-label="Cerca" aria-expanded="false"><span>Cerca</span> ⌕</button>
           <button class="dsg-enterprise-nav__action" type="button" data-dsg-theme aria-label="Tema · Cambia tema"><span>Tema</span> ◐</button>
-          <button class="dsg-enterprise-nav__action" type="button" data-dsg-docs aria-haspopup="dialog" aria-controls="dsg-docs-dialog" aria-expanded="false"><span>Esplora</span> ☰</button>
+          <button class="dsg-enterprise-nav__action" type="button" data-dsg-docs aria-label="Esplora" aria-haspopup="dialog" aria-controls="dsg-docs-dialog" aria-expanded="false"><span>Esplora</span> ☰</button>
         </div>`;
       header.appendChild(navigation);
       document.body.insertAdjacentHTML('beforeend', drawerMarkup());
