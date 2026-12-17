@@ -1,0 +1,107 @@
+# Audit operativo del router RUT955 e prova Dual SIM
+
+**DSG-OPS-LTE-20261217, aggiornamento v1.1 | 17 dicembre 2026, Europe/Rome**
+
+## Esito e configurazione finale
+
+L’Owner ha autorizzato la commutazione temporanea su SIM2 e l’abilitazione della commutazione automatica delle SIM, chiedendo un audit generale in sola lettura per ogni altra impostazione. Il riscontro amministrativo finale alle 18:20 conferma SIM1 Iliad attiva e registrata in LTE, WAN Wired con failover WAN abilitato e RMS connesso. La configurazione ripristinata e riletta dopo il salvataggio mostra SIM1 primaria e **Enable automatic switching abilitato**.
+
+La SIM2 ho. si è registrata correttamente in LTE B1 con connessione dati attiva. La commutazione manuale a SIM2 e il ritorno manuale alla SIM1 sono verificati. L’effettivo intervento delle regole automatiche in presenza di un guasto, il failover con WAN primaria indisponibile e le prestazioni applicative LTE richiedono un collaudo dedicato con operatore locale. Nessuna prova di disconnessione della WAN, throughput, latenza o packet loss è stata eseguita.
+
+## 1. Cronologia e nuove misure
+
+- 18:06 circa: confermata SIM1 Iliad, WAN Wired operativa e connessione mobile LTE B20 attiva. Acquisita la baseline pre-intervento.
+- 18:07–18:08 circa: impostata temporaneamente SIM2 come primaria mantenendo inattiva la commutazione automatica. Il router ha riportato nuova registrazione operatore alle 18:08:25 e connessione dati alle 18:08:56. L’accesso WebUI tramite il link RMS iniziale non è stato più disponibile e l’Owner ha ripristinato la sessione. L’interruzione del link amministrativo non costituisce una misura della perdita della WAN primaria.
+- 18:13–18:14: SIM2 Ready e registrata in rete ho. (home), connessione dati Connected, WAN Wired e RMS Connected. Acquisita la lettura radio.
+- 18:15–18:16 circa: ripristinata la priorità SIM1 e abilitata la commutazione automatica. Dopo l’applicazione la pagina SIM Management è stata riaperta e ha mostrato entrambe le impostazioni salvate. Alle 18:16:24 il riepilogo confermava SIM1 Ready, Iliad LTE, WAN Wired, failover WAN attivo e RMS connesso. L’uptime non mostrava riavvio del router.
+- 18:16–18:20: audit in sola lettura; riscontro finale degli stessi stati alle 18:20:27. Nessuna altra configurazione modificata.
+
+| Rilevazione | SIM / operatore | Banda | ECI / eNodeB / cella locale | RSSI dBm | RSRP dBm | RSRQ dB | SINR dB |
+|---|---|---|---|---:|---:|---:|---:|
+| Utente 1 | non confermata | non confermata | 81940486 / 320080 / 6 | −67 | −109 | −17 | −13,1 |
+| Utente 2 | Iliad | B3 | 81999361 / 320310 / 1 | −75 | −110 | −17 | −6,3 |
+| 17:36 | SIM1 Iliad | B3 | 81999361 / 320310 / 1 | −75 | −110 | −17 | −5,7 |
+| 18:06 | SIM1 Iliad | B20 | 81940486 / 320080 / 6 | −67 | −110 | −17 | −11,3 |
+| 18:13 | SIM2 ho. | B1 | 17265707 / 67444 / 43 | −81 | −120 | −15 | −1,7 |
+| 18:16 | SIM1 Iliad | B20 | 81940486 / 320080 / 6 | −67 | −109 | −20 | −13,1 |
+
+Gli orari delle misure live sono riportati al minuto locale della consultazione. Le misure usano le antenne originali; PCI, EARFCN e MCC/MNC non erano disponibili nella pagina radio. L’associazione Iliad/320080/B20 è confermata nelle due nuove letture; la banda della prima rilevazione storica resta indeterminata. Confrontando i due campioni immediatamente precedenti e durante la commutazione, ho. mostra RSRP inferiore di 10 dB, SINR superiore di 9,6 dB e RSRQ superiore di 2 dB. Entrambe le reti restano sotto gli obiettivi progettuali RSRP, RSRQ e SINR. Il confronto proviene da due bande e celle diverse, senza misura di capacità o stabilità prolungata. La [registrazione Excel aggiornata](Registro-collaudo.xlsx) conserva i tre campioni precedenti e aggiunge i tre nuovi; i campi di velocità, latenza, jitter e perdita rimangono vuoti.
+
+## 2. SIM2 — localizzazione stimata e analisi DEM
+
+Interrogato lo stesso snapshot OpenCellID del 06/10/2026, filtrando MCC 222 e intervallo ECI 17265664–17265919. È presente un solo record pertinente, rete 222/10 Vodafone, ECI 17265695 (settore locale 31), coordinate 42.35950 N, 11.64470 E, TAC 33042, range 1000 m, un campione, changeable=1, timestamp 16/10/2025 11:58:12 UTC. Il settore 43 realmente ricevuto dalla SIM2 non compare nello snapshot. L’associazione di rete è coerente con il candidato Vodafone, ma l’MCC/MNC effettivo della sessione del modem non è esposto. La posizione fisica della BTS rimane a bassa affidabilità.
+
+| Punto | Distanza km | Azimut vero | Magnetico | Quota terreno m | Dislivello m | Elevazione° |
+|---|---:|---:|---:|---:|---:|---:|
+| 320080 stima Iliad | 15,805 | 161,91° | 157,93° | 40 | −113 | −0,334 |
+| 320310 stima Iliad | 20,695 | 163,96° | 159,98° | 2 | −151 | −0,360 |
+| 67444 stima Vodafone | 14,984 | 153,43° | 149,45° | 47 | −105 | −0,321 |
+
+Per 67444, quota terreno cupola 152 m e sito stimato 47 m da SRTM30m/OpenTopodata, 81 campioni. Distanza/azimut GeographicLib WGS84 e declinazione WMM2025 +3,978° Est. Scenario antenne +4 m e +25 m rispetto al terreno. LOS geometrica k=1 e LOS radio k=4/3 simulate libere con margine minimo campionato +4,0 m; margine minimo al 60% della prima zona di Fresnel B1 +4,0 m, B3 +4,0 m e B20 +2,2 m. FSPL B1 circa 122,40 dB, F1 massima circa 23,1 m. Queste grandezze descrivono il punto geografico stimato e le quote ipotetiche; vegetazione, edifici e posizione precisa delle antenne non sono determinati.
+
+La direttrice della stima ho./Vodafone è circa 8,5°–10,5° più a est delle due Iliad. Confermata la raccomandazione preliminare Poynting XPOL-2-5G V3-01. Includere il settore 153–164° vero nella prova comune delle due SIM, partendo da 158–163° vero e misurando con antenna installata a passi di 5° e 1°. La mappa contiene ora **19 direttrici** con la nuova stima distinta dagli altri siti e il PDF Fresnel comprende B1 per il nuovo punto.
+
+Fonti: [snapshot OpenCellID](https://huggingface.co/datasets/yuiseki/opencellid/resolve/main/parquet/2026-10-06/cell_towers.parquet), [schema OpenCellID](https://docs.opencellid.org/docs/downloads/database-format), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [OpenTopodata SRTM](https://www.opentopodata.org/datasets/srtm/), [ITU-R P.525](https://www.itu.int/rec/R-REC-P.525-5-202411-I/en).
+
+## 3. Identificazione hardware e vincolo di aggiornamento firmware
+
+| Parametro | Evidenza della WebUI |
+|---|---|
+| Modello | RUT955 LTE |
+| Codice prodotto | RUT955H7VXXX (codice parzialmente mascherato dalla WebUI) |
+| Revisione hardware | 1105 |
+| Modem | Quectel EC25 |
+| Firmware | RUT9XX_R_00.06.09.5 |
+| Bande FDD della variante H secondo scheda tecnica Teltonika | B1, B3, B5, B7, B8 e B20 |
+| B28 | Non supportata dalla variante H7V documentata |
+
+La notifica PCN Teltonika collega l’introduzione della B28 alla migrazione H7V→T03. Le bande B28 analizzate nella relazione iniziale restano scenari geografici per eventuale hardware futuro. Il modem è di generazione legacy e il prodotto è EOL. La versione 06.09.5 del 19/05/2023 è l’ultima indicata per RUT955 legacy nel catalogo del produttore. Il catalogo avverte esplicitamente che le versioni RUT9_R_00.07.00 e successive non sono supportate dai dispositivi con codice legacy della famiglia 7V. **Non installare il firmware 7.6.23 suggerito genericamente da RMS su questo router.** Prima di qualsiasi modifica firmware verificare per iscritto compatibilità e percorso di rollback con Teltonika. Valutare un sostituto industriale supportato con bande LTE necessarie, failover, RMS/VPN, I/O e compatibilità impiantistica.
+
+Fonti: [PCN Teltonika H7V→T03](https://wiki.teltonika-networks.com/images/a/a6/PCN_RUT955_20201106_EN.pdf), [datasheet Teltonika RUT955, pagina 10](https://poynting.tech/wp-content/uploads/resources/Partners/RUT955_Datasheet-v1.3.pdf#page=10), [catalogo firmware ufficiale](https://wiki.teltonika-networks.com/view/RUT955_Firmware_Downloads), [stato EOL](https://wiki.teltonika-networks.com/view/RUT955).
+
+## 4. Configurazione riletta e valutazione
+
+| Area | Configurazione osservata e stato | Valutazione |
+|---|---|---|
+| WAN primaria | Wired, DHCP, modalità WAN Failover; Mobile selezionata come backup; Wi-Fi WAN esclusa | Coerente con topologia Starlink primaria e LTE backup. Failover reale non provocato. |
+| Monitor WAN cablata | Intervallo 10 s, ICMP, timeout 1 s, 3 tentativi failover e 3 recovery | Coerente con baseline ottobre; dipendenza da unico host di controllo. |
+| Monitor WAN mobile | Intervallo 5 s, ICMP, timeout 1 s, 3 tentativi failover e 3 recovery | Idem; distinguerlo dal controllo delle due SIM. |
+| SIM | SIM1 primaria attiva, switching automatico ON, intervallo 3600 s | Abilitazione riletta. L’intervallo rende il rilevamento guasto molto lento. |
+| Trigger SIM1→SIM2 e SIM2→SIM1 | Limite dati, rete assente, rete negata, guasto dati ON; LCP echo; debole segnale, roaming, limite SMS OFF | Regole presenti in entrambe le direzioni. Rientro a tempo verso SIM1 OFF. Tempi da ottimizzare e collaudare. |
+| Dati mobili | QMI/NAT, MTU 1500, IPv4 only, modo servizio Automatic, selezione frequenze Automatic per entrambe; APN auto su SIM1, manuale su SIM2; Force LTE attivo con intervallo 300 s, reregister OFF | Entrambe hanno registrazione e connessione dati. Nessun band locking. |
+| Limiti dati mensili | Configurati 300 GB SIM1, 150 GB SIM2, avviso SMS abilitato | Valori del router da riconciliare con i piani dell’operatore. |
+| NTP | Client e server NTP attivi, Europe/Rome, intervallo 3660 s, quattro pool europei | Configurazione coerente, sincronizzazione dei client non misurata. |
+| VPN e gestione | Client OpenVPN attivo e Connected, server OpenVPN disabilitato, RMS connesso | Gestione operativa accessibile a fine verifica. |
+| Indirizzamento | WAN e LAN nella stessa sottorete IPv4 /24, già segnalata nella baseline del 09/10/2026 | Rischio di ambiguità routing, correzione pianificata con tecnico locale. |
+| Firewall e accesso | Policy predefinite input e forward Reject, output Accept. Accesso amministrativo remoto HTTP/HTTPS/SSH/CLI/Telnet non abilitato. Telnet disabilitato | Impostazioni di base favorevoli; revisionare servizi locali, inoltri e segmentazione. |
+| Inoltri e Wi-Fi | Tre regole di inoltro abilitate su sette, due con origine WAN e una VPN. Due AP attivi in modalità mista WPA/WPA2, entrambi elencati nella zona LAN | Verificare necessità, raggiungibilità effettiva, isolamento della rete ospiti e compatibilità WPA2-PSK/AES. |
+| Backup | In RMS risultano backup periodici, incluso il 17/12/2026 | Presenza verificata, contenuto/ripristino non verificati in questa sessione. |
+
+Non sono pubblicati indirizzi privati, SSID, nomi regole, target delle porte, credenziali, identificatori degli abbonati o token. L’audit descrive le opzioni osservate nella WebUI e RMS; non comprende scansioni esterne, test di penetrazione, verifica completa di tutte le regole o esportazione segreta della configurazione.
+
+### Tempi di commutazione SIM
+
+Con intervallo corrente di 3600 s la WebUI mostra, in entrambe le direzioni, questi tempi teorici: 60 minuti per limite dati, 240 minuti per rete assente, 120 minuti per rete negata e 120 minuti per guasto dati. Non sono tempi misurati. Il failover WAN, con propri controlli da 5/10 secondi, è una funzione diversa. Anche dopo aver abilitato la commutazione SIM, la configurazione originale non soddisfa un obiettivo di failover rapido tra operatori.
+
+Fonte: [SIM Management legacy WebUI](https://wiki.teltonika-networks.com/view/RUT955_Mobile_%28legacy_WebUI%29), [WAN legacy WebUI](https://wiki.teltonika-networks.com/view/RUT955_WAN_%28legacy_WebUI%29).
+
+## 5. Proposte per approvazione dell’Owner
+
+| Priorità | Azione proposta | Verifica e condizioni |
+|---|---|---|
+| P1 | Ridurre Check interval SIM da 3600 s a 60 s, conservando i trigger esistenti | Se i moltiplicatori esposti dalla WebUI restano invariati, attesi 1 / 4 / 2 / 2 minuti. Verificare nella pagina prima del salvataggio, collaudare con WAN primaria funzionante e recovery locale. Il default documentato è 30 s; 60 s è una proposta prudenziale per iniziare. |
+| P1 | Valutare il controllo ICMP per guasto dati sulle SIM QMI | LCP è attualmente selezionato. Confrontare con ICMP vincolato al percorso LTE e endpoint affidabile, verificare gli effetti sui falsi positivi e il rientro. Non cambiare finché non approvato. |
+| P1 | Pianificare sostituzione del RUT955 legacy EOL con router supportato | Scegliere modello compatibile con B1/3/7/8/20/28, MIMO, RMS, doppia SIM, VPN e requisiti I/O. Evitare firmware 7.x incompatibile. Migrazione e backup/rollback separati, prova su banco. |
+| P2 | Correggere sovrapposizione WAN/LAN | Piano di indirizzamento con inventario privato, DHCP/statici, DNS, accessi e configurazioni AllSky/EAGLE; presenza locale obbligatoria. |
+| P2 | Rivedere inoltri WAN/VPN e accessi amministrativi locali | Confermare necessità delle regole, limitare origine e percorso autorizzato, verificare compatibilità RMS, VPN e AllSky. Valutare HTTPS e redirect soltanto dopo test di accesso; valutare il drop dei pacchetti invalidi dopo analisi delle regole. |
+| P2 | Valutare isolamento rete ospiti e passaggio a WPA2-PSK/AES | Test compatibilità client, segmentazione e accesso ai soli servizi necessari. Intervento in finestra locale; nessuna variazione al Wi-Fi durante l'audit. |
+| P2 | Valutare criteri di rientro SIM1 e health check WAN | Rientro a tempo attualmente disabilitato. Evitare commutazioni pendolari su un modem singolo: stabilire timeout e criteri dopo test entrambe le SIM, con verifica dei servizi applicativi. Valutare host di monitoraggio ridondanti solo se la WebUI/firmware li supporta. |
+| P3 | Procedere con antenna MIMO, puntamento e collaudo della relazione | Verificare entrambe le SIM, includere 153–164° vero, throughput sul percorso LTE effettivo, latency/jitter/packet loss, failover WAN e SIM con operatore locale, monitor 24–48 h. |
+
+Mantenere al momento disabilitato il trigger On weak signal: RSSI −67 dBm associato a SINR −11,3/−13,1 dB dimostra l’inadeguatezza di una decisione basata sul solo RSSI. Rivalutare band locking o cell locking soltanto dopo i test con la nuova antenna. Le proposte non sono state applicate. L’attivazione della commutazione automatica e la selezione temporanea della SIM2 con ripristino SIM1 erano le sole modifiche autorizzate e sono state eseguite e verificate.
+
+## 6. Stato dei deliverable
+
+Il dossier [Studio connettività LTE](index.md) contiene i PDF v1.0 come fotografia iniziale, questo addendum con la situazione successiva, il registro Excel con sei letture complessive e gli allegati DEM, CSV, HTML/KML ora estesi a 19 punti. I calcoli continuano a distinguere coordinate stimate e siti fisici verificati dalla comunità. La raccomandazione di antenna e le proposte di ottimizzazione restano soggette alla decisione dell’Owner e al collaudo sul campo.
+
+Fonte di misura: Web UI Teltonika RUT955 consultata in sola lettura per le impostazioni di audit e mediante i due salvataggi autorizzati per la prova SIM. I manuali ufficiali del produttore sono riferimenti tecnici. Le osservazioni non attestano un audit di sicurezza esaustivo o la corretta configurazione di tutti i servizi e apparati dell’osservatorio.

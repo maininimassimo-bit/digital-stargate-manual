@@ -1,7 +1,7 @@
 # Capitolo 5 – Infrastruttura di rete e accesso remoto
 
 **Codice documento:** DSG-TM-001-05  
-**Revisione:** 0.4 — approfondimento LTE del 17/12/2026
+**Revisione:** 0.5 — audit Dual SIM del 17/12/2026
 **Classificazione:** Engineering Documentation
 
 ## 5.1 Scopo
@@ -310,3 +310,9 @@ Il [dossier DSG-OPS-LTE-20261217](../operations/lte-manciano-2026-12-17/index.md
 In quella rilevazione WAN Wired e failover WAN risultavano attivi, mentre la commutazione automatica delle SIM risultava disabilitata. SIM 2 ho. Mobile è indicata dall’Owner; la registrazione e la commutazione operativa rimangono da provare separatamente. La topologia e le evidenze del 09/10/2026 sopra riportate costituiscono lo snapshot precedente.
 
 La raccomandazione preliminare prevede un pannello Poynting XPOL-2-5G V3-01 e puntamento iniziale 163° rispetto al nord vero. Il posizionamento fisico delle BTS, l’efficacia RF e le prestazioni di throughput delle due SIM richiedono verifica sul campo. Nessuna modifica al router, acquisto o prova operativa è stata effettuata; il dossier costituisce documentazione tecnica per una successiva installazione autorizzata.
+
+## 5.21 Aggiornamento audit e prova Dual SIM — 17/12/2026, ore 18:20
+
+Il [verbale di audit operativo v1.1](../operations/lte-manciano-2026-12-17/Audit-router-2026-12-17.md) documenta la commutazione manuale su SIM2 ho. (B1, eNodeB 67444, ECI 17265707), connessione dati e registrazione verificate, e il ritorno manuale alla SIM1 Iliad (B20, eNodeB 320080). L’Owner ha autorizzato l’abilitazione del SIM switching automatico. La configurazione è stata salvata e riletta: SIM1 primaria e attiva, switching automatico ON, WAN Wired con failover Mobile, RMS connesso. Il collaudo dell’intervento automatico con un guasto reale resta da effettuare.
+
+L’intervallo originario di controllo SIM pari a 3600 secondi è stato conservato. L’audit propone riduzione a 60 secondi, verifica dei controlli dati, rientro SIM1 e altre ottimizzazioni di indirizzamento, sicurezza e Wi-Fi per approvazione separata. Il codice RUT955H7VXXX, revisione 1105, modem EC25 identifica il disegno legacy della famiglia 7V: Teltonika esclude il supporto firmware 7.x e B28 per questa variante. La versione 06.09.5 è quella indicata per il legacy. Non procedere con upgrade 7.x. Nessun altro parametro è stato modificato.
