@@ -40,9 +40,12 @@
 
   const loadRoadmap = async (root, events) => {
     try {
-      const response = await fetch(ROADMAP_URL, { cache: 'no-store' });
-      if (!response.ok) throw new Error(`Roadmap request failed: ${response.status}`);
-      const roadmap = await response.json();
+      const read = async () => {
+        const response = await fetch(ROADMAP_URL, { cache: 'no-store' });
+        if (!response.ok) throw new Error(`Roadmap request failed: ${response.status}`);
+        return response.json();
+      };
+      const roadmap = await (window.DSG?.initialRoadmap?.(ROADMAP_URL, 'page', read) ?? read());
       const architecture = roadmap.waves?.find((wave) => wave.id === 'architecture-program');
       const activeArchitecture = architecture?.items?.filter((item) => item.status === 'active') || [];
 

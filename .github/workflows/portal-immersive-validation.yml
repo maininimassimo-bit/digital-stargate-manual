@@ -11,6 +11,7 @@ on:
       - '.github/scripts/*immersive*'
       - '.github/scripts/test-bkl049-gallery-browser.cjs'
       - '.github/scripts/test-bkl050-search-cache.cjs'
+      - '.github/scripts/test-bkl050-roadmap-reads.cjs'
       - '.github/scripts/test-bkl050-drawer.cjs'
       - '.github/scripts/test-bkl050-security-policy.cjs'
       - '.github/workflows/portal-immersive-validation.yml'
@@ -55,6 +56,15 @@ jobs:
         run: node .github/scripts/test-bkl050-security-policy.cjs site "${{ runner.temp }}/bkl050-security-policy.json"
       - name: BKL-050 search index revalidation and result isolation
         run: node .github/scripts/test-bkl050-search-cache.cjs
+      - name: BKL-050 initial roadmap requests and refresh
+        env:
+          DSG_TEST_BASE_URL: http://127.0.0.1:8765/
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 --directory site > "$RUNNER_TEMP/roadmap-http.log" 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl --retry 5 --retry-connrefused --fail --silent "${DSG_TEST_BASE_URL}data/roadmap.json" -o /dev/null
+          node .github/scripts/test-bkl050-roadmap-reads.cjs
       - name: Navigation coverage
         run: python .github/scripts/verify-immersive-navigation.py
       - name: BKL-042 chat error messages (synthetic gateway)

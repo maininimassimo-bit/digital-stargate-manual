@@ -113,7 +113,7 @@
     return response.json();
   };
 
-  const hydrateHomeSnapshot = async (board) => {
+  const hydrateHomeSnapshot = async (board, initial = false) => {
     if (!board?.isConnected || board.dataset.homeSnapshotLoading === 'true') return;
     board.dataset.homeSnapshotLoading = 'true';
     const button = board.querySelector('[data-home-refresh]');
@@ -122,8 +122,10 @@
     const timeout = setTimeout(() => controller.abort(), 12000);
 
     try {
+      const read = () => fetchProjection('data/roadmap.json', controller.signal);
+      const shared = initial && window.DSG?.initialRoadmap;
       const [roadmap, catalog, latest] = await Promise.all([
-        fetchProjection('data/roadmap.json', controller.signal),
+        shared ? shared(new URL('data/roadmap.json', resolveSiteRoot()), 'page', read) : read(),
         fetchProjection('data/scientific-session-catalog.json', controller.signal),
         fetchProjection('data/realtime/latest-observation.json', controller.signal)
       ]);
@@ -219,7 +221,7 @@
       if (!board.isConnected) {clearInterval(timer);document.removeEventListener('visibilitychange',visible);return;}
       if (!document.hidden) refresh();
     },60000);
-    refresh();
+    hydrateHomeSnapshot(board, true);
   };
 
   initializeHome();

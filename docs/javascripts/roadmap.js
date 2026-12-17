@@ -117,9 +117,13 @@
     };
 
     try {
-      const response = await fetch(source, { cache: 'no-store' });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      render(await response.json());
+      const read = async () => {
+        const response = await fetch(source, { cache: 'no-store' });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json();
+      };
+      const roadmap = await (window.DSG?.initialRoadmap?.(source, 'page', read) ?? read());
+      render(roadmap);
       events?.emit('roadmap-ready', { source });
     } catch (error) {
       root.dataset.dsgRoadmapReady = 'error';

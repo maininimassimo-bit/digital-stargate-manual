@@ -172,7 +172,32 @@
     }
   });
 
+  // Pair the initial page and navigation reads once, even if one script
+  // starts after the other request finishes. Refreshes never use this path.
+  const initialReads = new WeakMap();
+  const initialRoadmap = (url, consumer, read) => {
+    const page = document.querySelector('main') || document.body;
+    const key = new URL(url, document.baseURI).href;
+    const entry = initialReads.get(page);
+    if (entry && entry.key === key && entry.consumer !== consumer) {
+      initialReads.delete(page);
+      clearTimeout(entry.timer);
+      return entry.result;
+    }
+    const result = read();
+    const current = { key, consumer, result };
+    const release = () => {
+      if (initialReads.get(page) === current) initialReads.delete(page);
+      clearTimeout(current.timer);
+    };
+    initialReads.set(page, current);
+    current.timer = setTimeout(release, 12000);
+    result.catch(release);
+    return result;
+  };
+
   window.DSG = Object.freeze({
+    initialRoadmap,
     version: '2.0.0-rc2',
     events,
     components

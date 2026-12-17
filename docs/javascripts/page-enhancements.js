@@ -133,9 +133,12 @@
     const label = navigation.querySelector('[data-dsg-current-package]');
     if (!label) return;
     try {
-      const response = await fetch(href('data/roadmap.json'), { cache: 'no-store' });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const roadmap = await response.json();
+      const read = async () => {
+        const response = await fetch(href('data/roadmap.json'), { cache: 'no-store' });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json();
+      };
+      const roadmap = await (window.DSG?.initialRoadmap?.(href('data/roadmap.json'), 'navigation', read) ?? read());
       label.textContent = roadmap.currentPackage || 'Roadmap';
       label.title = roadmap.nextMilestone || 'Package corrente';
     } catch {
