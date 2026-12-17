@@ -1,0 +1,64 @@
+{
+  "date": "2026-10-13",
+  "status": "DEVELOPMENT_GENERATOR_AND_FIRST_NATIVE_DIAGNOSTICS_EXECUTED_NOT_CALIBRATED",
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "parentPlan": {
+    "file": "Piano-campagna-scientifica-v3.json",
+    "sha256": "426fc8fdacbb2c8fd758d155cbb93e9064da1b29c06c167dcd5756be7ab6b384"
+  },
+  "scope": [
+    "Axis-aligned Gaussian radiance integrated over unit square pixels using erf differences; finite-field flux loss retained.",
+    "Ideal detector: expected photoelectrons*sensitivity+expected dark, fixed-lambda Poisson draw, independent Normal read noise, e-/ADU gain and bias. No quantization/clipping/nonlinearity.",
+    "Four CFA arrangements applied to spectral-channel expectations before any electron draw; only expectation/mapping tests here, no native CFA/drizzle processing.",
+    "Native64bit XISF import/save/exact reopen and metadata/history check, then native StarDetector and default PSF fits on17new64x64private development scenes."
+  ],
+  "developmentChecks": {
+    "generatorChecks": 55,
+    "retainedDrawDiagnosticChecks": 53,
+    "nativeTechnicalChecks": 143,
+    "PoissonCategories": 640,
+    "momentDrawsPerConfiguration": 262144,
+    "configurations": 10,
+    "predeclaredMomentTolerance": "6analytic standard errors, development contract only",
+    "laterDiagnostic": "Analytic Poisson PMF with conservative simultaneous Bernstein bounds; post-run development audit, not independent held-out validation."
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "RNG": "PCG64",
+    "nativeBuild": 1706,
+    "nativeExecutableSha256": "1a3317eda896317cebe840ca77b9fdbc382b55a587923a988906fdef29c75709",
+    "libraryClosureFullyAudited": false
+  },
+  "findings": {
+    "missingDetections": [
+      "pixel-integrated-s1.8-flux500-r0",
+      "pixel-integrated-s1.8-flux500-r1"
+    ],
+    "maximumNoiselessCentroidErrorPixels": 0.01849826519629124,
+    "fitValidityIsNotTruth": "In the recorded sigma0.4pixel, phase0.2noiseless scene a valid fit has approximately0.0185pixel positional error.",
+    "widthInterpretation": "Measured fit FWHM is compared descriptively with continuous optical Gaussian FWHM. Pixel integration and sampled fit model define different quantities; broadening is not automatically an implementation defect.",
+    "missingness": "Both sigma1.8pixel,500electron noisy cases were not detected under recorded settings. Fixed truth-coordinate aperture measurements remain recorded for these scenes. No false-negative rate inferred from2realizations.",
+    "serialization": "All17exactly reopen at64bits with no-normalize; seed strings and plan digest survive; input pixels and exported input/final processing histories remain unchanged by measurement."
+  },
+  "verificationFiles": [
+    {
+      "file": "Verifica-generatore-scientifico-dev-v1.json",
+      "sha256": "886d144deadfb7d7ca7b07e0f3f104cdd763dce8a4fe629550452873f0974b12"
+    },
+    {
+      "file": "Verifica-native-generatore-scientifico-dev-v1.json",
+      "sha256": "7d14a352f4b2cf83508e12c0cda40161b9dab637bf8d69190ac8ea0f6e114b32"
+    }
+  ],
+  "limitations": [
+    "Development seeds only; no calibration or held-out verification partition executed and no scientific acceptance thresholds set.",
+    "17single-source scenes do not represent full field geometry, crowding, Moffat/rotated/chromatic PSFs, diffuse structures or astronomical masters.",
+    "Moment and Poisson PMF tests do not prove RNG independence/quality or realistic camera noise.",
+    "Readout excludes ADC, saturation, full-well/nonlinearity, flat/dark master uncertainty and correlations.",
+    "No denoise/deconvolution/registration/drizzle/color candidates compared.",
+    "No provider calls, model training, portal activation or M27 processing."
+  ],
+  "archive": "Prove-generatore-campagna-scientifica-dev-v1.zip"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "BKL046_N11B_DRIZZLE_WEIGHTS_V1",
+  "fields": [
+    "4662155977262804480",
+    "4662155977262805504",
+    "4662155977299073920"
+  ],
+  "filters": [
+    "f658n",
+    "f660n"
+  ],
+  "inputs": "Eight archived ACS FLCs and original detector DQ-zero support.",
+  "weightModels": [
+    "equal valid pixels",
+    "one scalar per exposure from robust median background ERR variance in rate units",
+    "per-pixel inverse ERR variance in rate units"
+  ],
+  "geometry": "Exact archived drizzle Square, scales .025 and .05 arcsec, pixfrac .7 and 1, two grid phases, Gaia and core-centered alignment, both coverage rules.",
+  "matchedAnalysis": "Compare weight-model changes only when both configurations yield the same accepted support and positive context. Estimate alignment shifts at fixed weights and matched scale,pixfrac,phase,coverage. Keep all excluded configurations.",
+  "endpoint": "Visit 02 minus visit 01 of enclosed flux inside .10 arcsec normalized to .25 arcsec. The comparison treats the three stars as separate observational units, not all variants as independent. ERR variants are sensitivity tests, not certified HLA weights."
+}

@@ -1,0 +1,59 @@
+{
+  "schema": "BKL046_N11B_ACS_FLC_REPEAT_DIFFERENCE_V1",
+  "pairedProgramSha256": "4d7e514e421a1c867c6c56aac866e5169785480768f2ca4c6b259123b0569679",
+  "templateSha256": "c8b6e1eb503f64f80cfe44921da747c36053b36fd1adebfb4dd6c5ba814ea61f",
+  "pairedStudySha256": "5f619dfab4271b2aedaab62206c1ebc324f51dc251102812ca8322db0b0dd71d",
+  "manifestSha256": "a66a8e470d4a771faba4e5306c8c684994f6de2435550fe37e4d418618469bfd",
+  "pairs": {
+    "f658n/01": [
+      "j8dj01x9q_flc.fits",
+      "j8dj01xbq_flc.fits"
+    ],
+    "f658n/02": [
+      "j8dj02ekq_flc.fits",
+      "j8dj02eoq_flc.fits"
+    ],
+    "f660n/01": [
+      "j8dj01xgq_flc.fits",
+      "j8dj01xiq_flc.fits"
+    ],
+    "f660n/02": [
+      "j8dj02etq_flc.fits",
+      "j8dj02exq_flc.fits"
+    ]
+  },
+  "maximumWcsOffsetPixels": 0.1,
+  "lags": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "tilePixels": 64,
+  "clipMad": [
+    4,
+    6
+  ],
+  "seed": 4662155977,
+  "design": "Within each visit compare original count rates, normalized by count-rate ERR, on the same detector coordinates. Use lower-scatter windows frozen on the 348 s exposure; drop offsets over .10 pixels at the window centre. Detrend each input and the difference, use a joint mask, propagate ERR in quadrature for the test only and compare with independent Gaussian noise. No interpolated alignment."
+}

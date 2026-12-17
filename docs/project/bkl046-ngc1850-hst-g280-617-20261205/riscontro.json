@@ -1,0 +1,158 @@
+{
+  "schema": "BKL046_NGC1850_HST_G280_617_GEOMETRY_V1",
+  "pins": {
+    "ibch01vgq_flt.fits": "afc92dbdab0d8b471dcaabd0eef378459a83e4fffc3dd9a2763ae62330aafdca",
+    "ibch01vhq_flt.fits": "ffea8fd8f488375db5e2745837d70cf6af0c268ccbce790c3bc91aee44a197cb",
+    "incrocio-stsci.txt": "f8b03d606ffadadac8ed174e483c06e7bee8c7a6b95619a6c31e15a8be4c63d0",
+    "UVIS_G280_CCD1_V2.conf": "58e64a41fafd43bc05df28f89e6477a065a05fdcf296f9edc4257eae013337e8",
+    "WFC3.UVIS.G280.CCD1.m1.sens.2021.fits": "8b4557dcf89c1ce701403dbeab7cc9596cc087eb5aad635819bd97ed74d18bf3",
+    "WFC3.UVIS.G280.CCD1.p1.sens.2021.fits": "2b1806c83b5df0001cae514fe1c216b525563aa8eb62779bb9bb137519fe910c"
+  },
+  "directAndGrismStartDifferenceSeconds": 118.01635154988617,
+  "targetGaiaPositionInDirectXY": [
+    217.28995872851118,
+    94.60419284954988
+  ],
+  "targetPeakInDirectXY": [
+    217.10227042188185,
+    94.73644498043967
+  ],
+  "pixelOriginFullChip": [
+    1535.0,
+    -0.0
+  ],
+  "firstOrders": {
+    "+1": {
+      "HbetaBlue": {
+        "status": "OUTSIDE_SUBARRAY",
+        "wavelengthVacuumAngstrom": 4848.0,
+        "positionInGrismXY": [
+          -18.285846105846304,
+          267.69128202541947
+        ],
+        "sampleParameter": 0.43050546759250574,
+        "sensitivity": 470645540221091.8,
+        "hasNinePixelMargin": false,
+        "localDetectorIndicator": null
+      },
+      "Hbeta": {
+        "status": "OUTSIDE_SUBARRAY",
+        "wavelengthVacuumAngstrom": 4866.695,
+        "positionInGrismXY": [
+          -19.588011742548588,
+          267.73016107778074
+        ],
+        "sampleParameter": 0.4327899687095272,
+        "sensitivity": 469710568139469.6,
+        "hasNinePixelMargin": false,
+        "localDetectorIndicator": null
+      },
+      "HbetaRed": {
+        "status": "OUTSIDE_SUBARRAY",
+        "wavelengthVacuumAngstrom": 4882.0,
+        "positionInGrismXY": [
+          -20.654882821405863,
+          267.76221222312205
+        ],
+        "sampleParameter": 0.4346616723566455,
+        "sensitivity": 468768487846707.2,
+        "hasNinePixelMargin": false,
+        "localDetectorIndicator": null
+      },
+      "Halpha": {
+        "status": "OUTSIDE_SUBARRAY",
+        "wavelengthVacuumAngstrom": 6570.02,
+        "positionInGrismXY": [
+          -142.9535900023427,
+          272.3975153512075
+        ],
+        "sampleParameter": 0.6492208077617976,
+        "sensitivity": 326154113520133.7,
+        "hasNinePixelMargin": false,
+        "localDetectorIndicator": null
+      }
+    },
+    "-1": {
+      "HbetaBlue": {
+        "status": "ON_SUBARRAY",
+        "wavelengthVacuumAngstrom": 4848.0,
+        "positionInGrismXY": [
+          644.6794790598574,
+          232.7840155435164
+        ],
+        "sampleParameter": 0.35923128843268254,
+        "sensitivity": 250025071974809.6,
+        "hasNinePixelMargin": true,
+        "localDetectorIndicator": {
+          "validCorePixels": 3,
+          "validBackgroundPixels": 8,
+          "finiteSignedNetElectrons": 3269.7363891601562
+        }
+      },
+      "Hbeta": {
+        "status": "ON_SUBARRAY",
+        "wavelengthVacuumAngstrom": 4866.695,
+        "positionInGrismXY": [
+          645.9255352320993,
+          232.69561342350613
+        ],
+        "sampleParameter": 0.3614968451094862,
+        "sensitivity": 250254199725699.88,
+        "hasNinePixelMargin": true,
+        "localDetectorIndicator": {
+          "validCorePixels": 6,
+          "validBackgroundPixels": 16,
+          "finiteSignedNetElectrons": 6459.819030761719
+        }
+      },
+      "HbetaRed": {
+        "status": "ON_SUBARRAY",
+        "wavelengthVacuumAngstrom": 4882.0,
+        "positionInGrismXY": [
+          646.9456925454938,
+          232.6233033207097
+        ],
+        "sampleParameter": 0.3633516765883852,
+        "sensitivity": 250371246338867.2,
+        "hasNinePixelMargin": true,
+        "localDetectorIndicator": {
+          "validCorePixels": 9,
+          "validBackgroundPixels": 24,
+          "finiteSignedNetElectrons": 9649.962829589844
+        }
+      },
+      "Halpha": {
+        "status": "ON_SUBARRAY",
+        "wavelengthVacuumAngstrom": 6570.02,
+        "positionInGrismXY": [
+          760.1432609685253,
+          224.82407539489728
+        ],
+        "sampleParameter": 0.5691654373575338,
+        "sensitivity": 216372913456650.62,
+        "hasNinePixelMargin": true,
+        "localDetectorIndicator": {
+          "validCorePixels": 15,
+          "validBackgroundPixels": 40,
+          "finiteSignedNetElectrons": 807.8198699951172
+        }
+      }
+    }
+  },
+  "nearbyGeometricTraceIntersections": [
+    {
+      "targetOrder": "-1",
+      "otherOrder": "+1",
+      "sourcePositionInDirectXY": [
+        723.0,
+        60.0
+      ],
+      "approximateDistancePixel": 0.2081674304684252,
+      "approximateInterloperWavelengthVacuumAngstrom": 2630.4681659878147
+    }
+  ],
+  "directImageLocalPeaksConsidered": 360,
+  "higherOrderContaminationExcluded": false,
+  "wavelengthVerifiedWithCalibrationLines": false,
+  "independentSpectrumQualified": false
+}

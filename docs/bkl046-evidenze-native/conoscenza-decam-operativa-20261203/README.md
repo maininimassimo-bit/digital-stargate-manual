@@ -1,0 +1,10 @@
+# BKL-046 — file di conoscenza DECam, R4 e capacità operativa
+
+Questa estensione del file di conoscenza collega 14 rapporti riletti byte per byte su H:, O: e GitHub. Conserva la matrice di riferimento con sette famiglie incomplete, 25 assi aperti e 19 criteri finali dell’Owner aperti.
+
+- **DECam Orion–M20.** Il supervisore ha completato il flusso con artefatti simulati e un testimone Qt. Il codice R4 installato ha emesso il rilascio nel registro della replica dopo la chiusura ordinaria e l’uscita del testimone. I due casi di errore hanno mantenuto le relative prenotazioni. M20 rimane NEGATIVE_CAUSE_UNPROVEN. [Collaudo integrato](../mars-decam-flusso-chiusura-R4-20261203/README.md)
+- **Permessi e custodia.** Firma, verifica e consumo sono stati collaudati con un canale Node/Python, impronte vincolate all’esito e registro NTFS monouso. DPAPI ha protetto la chiave temporanea nell’account interattivo. Restano da qualificare il token del servizio e le osservazioni effettive. [Canale](../mars-decam-canale-scientifico-20261203/README.md) · [Firma](../mars-decam-firmatario-20261203/README.md) · [Custodia](../mars-decam-custodia-firmatario-20261203/README.md)
+- **Spazio e gate.** O: supera il budget parziale degli output dopo la compressione verificata di un singolo file di lavoro. Resta da misurare il picco nativo. R4 conserva la prenotazione MARS e la nuova attestazione di fiducia v334 è ancora mancante. [Capacità](../mars-decam-capacita-NTFS-20261203/README.md) · [Prerequisiti di riconciliazione](../mars-v334-prerequisiti-operativi-20261203/README.md)
+- **Consegna.** La ricostruzione verificata comprende 672 originali esatti da GitHub e 36 da archivio locale. La distribuzione di quei 36 originali resta aperta. [Stato precedente e ricostruzione](../conoscenza-cfa-mars-r4-20261203/README.md)
+
+Le evidenze integrate non aggiungono esecuzioni scientifiche native o chiusure scientifiche. Il [file di conoscenza strutturato](BKL-046-CONOSCENZA-DECAM-R4-v2.json) conserva i riferimenti, gli identificativi e gli SHA-256.

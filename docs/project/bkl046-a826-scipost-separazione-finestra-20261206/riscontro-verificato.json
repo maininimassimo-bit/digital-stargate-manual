@@ -1,0 +1,143 @@
+{
+  "schema": "BKL046_A826_SPLIT_SCIPOST_WINDOW_ANALYSIS_V1",
+  "inputs": {
+    "source": [
+      "BKL046-30Dor-A826-scipost-ingressi-20261205/cpl-plugin-muse_2.8.7+dfsg.orig.tar.xz",
+      "c74a958eb3c02b3e209dcecff63700db557d2f3fd186a64d9b3df4aa5054c658"
+    ],
+    "run": [
+      "BKL046-30Dor-A826-scipost-ingressi-20261205/ricetta-scipost.sh",
+      "816b6db40b6275b3e94ed5d3f8dd2f438c38fefd8946a76d7262a3c2b62347af"
+    ],
+    "historical": [
+      "BKL046-A826-scipost-default-storici-20261205/riscontro.json",
+      "946d9dad73440277544ed0f93b6c8d9cf153988446082e9aeca59cba8d5bacce"
+    ],
+    "budget": [
+      "BKL046-A826-scipost-griglia-memoria-20261206/riscontro.json",
+      "31fd7bd969b5c601a8c25029dc446c79bcb3b317e0284ff01b814771c0e77b91"
+    ],
+    "abi": [
+      "BKL046-A826-scipost-ABI-griglia-20261206/riscontro.json",
+      "bed21bd5adb97289a478510c90c97a60e04753ba47092046bdc4dccdeb1c91ba"
+    ],
+    "grid": [
+      "BKL046-30Dor-A826-finestra-combinazione-20261205/griglia-eso-verificata/ricevuta-griglia.json",
+      "454b768f2c71cfc9832ba82785a6f90c87fc3fb19e4f8eb9187a3996557e9a02"
+    ]
+  },
+  "lineOrder": {
+    "scipost": {
+      "pixtables[i] = muse_postproc_process_exposure": 250,
+      "if (strstr(aParams->save, \"individual\"))": 332,
+      "muse_wcs_position_celestial(bigpixtable": 389,
+      "if (strstr(aParams->save, \"cube\"))": 397,
+      "if (strstr(aParams->save, \"combined\"))": 417
+    },
+    "postproc": {
+      "pt = muse_pixtable_load_merge_channels(exposure": 1063,
+      "muse_dar_correct(pt,": 1115,
+      "/* run self calibration": 1167,
+      "/* prepare sky (lines and)": 1173,
+      "The SKYMETHOD_NONE here reflects the subtract-model option": 1297
+    },
+    "makeCube": {
+      "muse_pixtable_load_restricted_wavelength(fn": 53,
+      "if (wcstype == MUSE_PIXTABLE_WCS_NATSPH)": 67,
+      "muse_postproc_cube_load_output_wcs(aProcessing)": 83,
+      "muse_postproc_cube_resample_and_collapse(aProcessing": 87
+    },
+    "sizeOverride": {
+      "muse_resampling_compute_size(aPixtable,": 1958,
+      "muse_resampling_override_size(&xsize": 1959,
+      "muse_resampling_override_wcs(cube": 2061,
+      "for (i = 0; i < zsize; i++)": 2071
+    }
+  },
+  "proposedFullSpectrumReductionSave": [
+    "individual",
+    "skymodel"
+  ],
+  "candidateCubeRecipe": "muse_scipost_make_cube",
+  "requiredInputSofTags": [
+    "PIXTABLE_OBJECT",
+    "OUTPUT_WCS"
+  ],
+  "candidateCubeInput": "Spectrally cropped PIXTABLE_REDUCED in native coordinates, with no OFFSET_LIST",
+  "explicitOffsetHandlingRequiredForOtherStages": true,
+  "pose01SofSha256": "cf84803f4cd8eeb2d4e27ae30b679aef2f489b6bf3cefd2a1544392f9d57c15d",
+  "pose01HasNoOffsetList": true,
+  "originalCombinationInput": "PIXTABLE_REDUCED native coordinates",
+  "candidateSkyAndFluxStepsMustRemainFullSpectrum": true,
+  "commonEsoWcsSha256": "71eb59ca6b5ea8ea5d9edcdfd0464ee5f82684c2355c62d0bc92980ce542d4cb",
+  "commonGridIsNotPerExposureFullGrid": true,
+  "outputCentersAngstrom": [
+    "6562.48876953125",
+    "6563.73876953125",
+    "6564.98876953125",
+    "6566.23876953125",
+    "6567.48876953125",
+    "6568.73876953125",
+    "6569.98876953125",
+    "6571.23876953125",
+    "6572.48876953125",
+    "6573.73876953125",
+    "6574.98876953125"
+  ],
+  "coreIndices": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "existingCombinationCropSourceSha256": "12b9632615ac0586b52a81436042f4c7d99afadb13ffad99a40df56b78464fe8",
+  "existingCombinationInputAngstrom": [
+    "6563.11376953125",
+    "6574.36376953125"
+  ],
+  "proposedStandaloneInputAngstrom": [
+    "6559.36376953125",
+    "6578.11376953125"
+  ],
+  "proposalStillRequiresDirectInteriorCubeComparison": true,
+  "budget": [
+    {
+      "stage": "MUSE.2014-08-19T09:10:05.503_pst",
+      "wholeCubeAndGridBytes": 7493367420,
+      "wholePayloadWithRetainedTableGiB": 15.692197181284428,
+      "windowCubeAndGridBytes": 22527780,
+      "cubeGridAllocationReductionFactor": 332.62786745964314,
+      "inputTablePayloadStillPotentiallyLoadedGiB": 8.713454943150282
+    },
+    {
+      "stage": "MUSE.2014-08-19T09:21:26.136_pst",
+      "wholeCubeAndGridBytes": 7469877240,
+      "wholePayloadWithRetainedTableGiB": 15.670321002602577,
+      "windowCubeAndGridBytes": 22527780,
+      "cubeGridAllocationReductionFactor": 331.5851468719954,
+      "inputTablePayloadStillPotentiallyLoadedGiB": 8.713455699384212
+    },
+    {
+      "stage": "MUSE.2014-08-19T09:32:45.366_pst",
+      "wholeCubeAndGridBytes": 7469877240,
+      "wholePayloadWithRetainedTableGiB": 15.67031729966402,
+      "windowCubeAndGridBytes": 22527780,
+      "cubeGridAllocationReductionFactor": 331.5851468719954,
+      "inputTablePayloadStillPotentiallyLoadedGiB": 8.713451996445656
+    },
+    {
+      "stage": "MUSE.2014-08-19T09:44:05.439_pst",
+      "wholeCubeAndGridBytes": 7469877240,
+      "wholePayloadWithRetainedTableGiB": 15.670319255441427,
+      "windowCubeAndGridBytes": 22527780,
+      "cubeGridAllocationReductionFactor": 331.5851468719954,
+      "inputTablePayloadStillPotentiallyLoadedGiB": 8.713453952223063
+    }
+  ],
+  "wholeTableLoadPrecedesRestriction": true,
+  "globalPeakMemoryEstimated": false,
+  "runSpeedMeasured": false,
+  "candidateGuestExecuted": false,
+  "scientificEquivalenceVerified": false
+}

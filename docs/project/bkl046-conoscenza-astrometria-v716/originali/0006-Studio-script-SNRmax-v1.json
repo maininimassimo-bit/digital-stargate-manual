@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-13",
+  "installedBuild": 1706,
+  "activatedInPortal": false,
+  "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+  "evidenceArchive": "Prove-SNRmax-ImageBackgroundMean-v1.zip",
+  "verification": "Verifica-SNRmax-ImageBackgroundMean-v1.json",
+  "status": "FULL_SOURCE_READ_SELECTED_NATIVE_AND_CONTROLLED_CONTRACTS",
+  "source": {
+    "relativePath": "src/scripts/SNRmax.js",
+    "sha256": "4ebe966460e57a9a7a5f0d65cc4a3a113985b6438058a628b7ecd072fafd6d05"
+  },
+  "findings": [
+    "Metric is 10*log10(meanOfSquares/sigma^2), including DC/background signal. Same seeded noise with added .2 offset scores 26.11813244 versus 32.13029741 dB while estimated sigma is essentially unchanged.",
+    "Noise support fallback calls MRS levels4,3,2 then k-sigma. Recorded layers1 denotes fallback, not a one-layer MRS result. Sigma zero yields Infinity without validity rejection.",
+    "Maximum starts at 0 dB and maxFile lives in dialog scope. All nonpositive scores produce no new winner and may retain a previous filename. Selection is maximum over individual channels, including alpha, not a joint scientific image score.",
+    "Add-files nested loops reuse var i. With two existing entries, second new selection is skipped; duplicate selection produces repeated index1 until the study-only iteration guard returns. Full GUI hang was not executed.",
+    "ReadImageFile explicitly closes only success path. Controlled open/multi-image/read failures omit close; actual OS resource lifetime is unmeasured.",
+    "Original GUI summary contains legacy for each and boolean sort comparator, has no general exception-finally cleanup for disabled controls, and main enables console abort without restoring it. These paths are source findings, not GUI test results."
+  ],
+  "limits": [
+    "GUI was not launched. File-list loop instrumented with a 20-iteration bound; original source is archived.",
+    "FileFormat cleanup checks use controlled doubles, not real OS handle measurements.",
+    "Initial legacy bounded-loop harness returned no result after throwing; follow-up direct-return bound resolves the observation.",
+    "First full-main fixture attempted to mutate a view outside beginProcess and failed before execution; corrected fixture uses begin/endProcess.",
+    "No scientific sky/SNR calibration or universal frame ranking."
+  ]
+}

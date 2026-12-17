@@ -1,0 +1,1 @@
+SELECT TOP 1000 obs_id,obs_publisher_did,instrument_name,dataproduct_type,calib_level,s_ra,s_dec,s_region,em_min,em_max,t_min FROM ivoa.ObsCore WHERE obs_collection = 'GEMINI' AND s_ra BETWEEN 76.844 AND 77.493 AND s_dec BETWEEN -68.883 AND -68.648

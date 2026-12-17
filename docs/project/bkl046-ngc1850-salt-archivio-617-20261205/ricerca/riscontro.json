@@ -1,0 +1,3398 @@
+{
+  "schema": "BKL046_NGC1850_SALT_PUBLIC_SEARCH_V1",
+  "positionICRSDeg": [
+    77.168554053,
+    -68.765457977
+  ],
+  "gaiaSourceId": "4661271076597871488",
+  "archive": "https://ssda.saao.ac.za/api",
+  "publicCutoffUnixMs": 1796428800000,
+  "requestedColumns": [
+    "artifact.name",
+    "target.name",
+    "position.ra",
+    "position.dec",
+    "instrument.name",
+    "instrument_mode.instrument_mode",
+    "energy.min_wavelength",
+    "energy.max_wavelength",
+    "observation.data_release",
+    "observation_time.night",
+    "proposal.proposal_code",
+    "rss_grating.grating",
+    "hrs_mode.hrs_mode",
+    "observation_group.name",
+    "observation_time.exposure_time"
+  ],
+  "queries": {
+    "cone-05arcmin": {
+      "where": {
+        "AND": [
+          {
+            "WITHIN_RADIUS": {
+              "declination": -68.765457977,
+              "declinationColumn": "position.dec",
+              "radius": 0.08333333333333333,
+              "rightAscension": 77.168554053,
+              "rightAscensionColumn": "position.ra"
+            }
+          }
+        ]
+      },
+      "rows": 66,
+      "pages": [
+        {
+          "offset": 0,
+          "records": 66,
+          "sha256": "f3db4eb479c71d39046353db355298e5d262c90b9fddea1233f5264849e0297b"
+        }
+      ],
+      "notReleasedOrUndated": 0,
+      "public": [
+        {
+          "id": "113363",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120086.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.846145833333334e-7",
+            "4.947704545454547e-7"
+          ]
+        },
+        {
+          "id": "113365",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120087.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.846145833333334e-7",
+            "4.947704545454547e-7"
+          ]
+        },
+        {
+          "id": "113366",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120088.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.830565071584816e-7",
+            "4.836774772415186e-7"
+          ]
+        },
+        {
+          "id": "113367",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120089.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.847072739681758e-7",
+            "4.853307142318243e-7"
+          ]
+        },
+        {
+          "id": "113369",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120090.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.850570122968018e-7",
+            "4.856809759031983e-7"
+          ]
+        },
+        {
+          "id": "113370",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120091.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.875821250279865e-7",
+            "4.882098671720137e-7"
+          ]
+        },
+        {
+          "id": "113372",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120092.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.879568446658001e-7",
+            "4.885851475342e-7"
+          ]
+        },
+        {
+          "id": "113373",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120093.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.890820282126184e-7",
+            "4.897120147873817e-7"
+          ]
+        },
+        {
+          "id": "113374",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120094.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.879568485628843e-7",
+            "4.885851514371159e-7"
+          ]
+        },
+        {
+          "id": "113376",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120095.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.831830693293576e-7",
+            "4.834089228706425e-7"
+          ]
+        },
+        {
+          "id": "113377",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120096.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.83329786156666e-7",
+            "4.835562490433341e-7"
+          ]
+        },
+        {
+          "id": "113378",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120097.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.834764541853098e-7",
+            "4.837035262146903e-7"
+          ]
+        },
+        {
+          "id": "113380",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120098.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.836241455888096e-7",
+            "4.838518310111905e-7"
+          ]
+        },
+        {
+          "id": "113381",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120099.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.837728601675801e-7",
+            "4.8400116323242e-7"
+          ]
+        },
+        {
+          "id": "113382",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120100.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.839215260474788e-7",
+            "4.841504465525213e-7"
+          ]
+        },
+        {
+          "id": "113384",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120101.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.84070240726042e-7",
+            "4.842997788739581e-7"
+          ]
+        },
+        {
+          "id": "113385",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120102.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.842189066059407e-7",
+            "4.844490621940594e-7"
+          ]
+        },
+        {
+          "id": "113386",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120103.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.843685957609027e-7",
+            "4.845993730390975e-7"
+          ]
+        },
+        {
+          "id": "113388",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120104.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.845182849158648e-7",
+            "4.847496838841354e-7"
+          ]
+        },
+        {
+          "id": "113389",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120105.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.846690111593758e-7",
+            "4.849010084406244e-7"
+          ]
+        },
+        {
+          "id": "113390",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120106.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.848200218092287e-7",
+            "4.850519507907714e-7"
+          ]
+        },
+        {
+          "id": "113391",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120107.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.849710813701426e-7",
+            "4.852029420298576e-7"
+          ]
+        },
+        {
+          "id": "113393",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120108.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.851850946675414e-7",
+            "4.854168585324588e-7"
+          ]
+        },
+        {
+          "id": "113394",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120109.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.853331749547162e-7",
+            "4.855648718452839e-7"
+          ]
+        },
+        {
+          "id": "113395",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120110.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.854812065308754e-7",
+            "4.857128364691248e-7"
+          ]
+        },
+        {
+          "id": "113397",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120111.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.856292380070121e-7",
+            "4.858608009929881e-7"
+          ]
+        },
+        {
+          "id": "113398",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120112.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.857782463040489e-7",
+            "4.860097418959512e-7"
+          ]
+        },
+        {
+          "id": "113399",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120113.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.859262778802082e-7",
+            "4.86157706519792e-7"
+          ]
+        },
+        {
+          "id": "113400",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120114.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.860743093563448e-7",
+            "4.863056710436554e-7"
+          ]
+        },
+        {
+          "id": "113401",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120115.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.86222340932504e-7",
+            "4.864536356674961e-7"
+          ]
+        },
+        {
+          "id": "113403",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120116.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.863713980405791e-7",
+            "4.866026253594211e-7"
+          ]
+        },
+        {
+          "id": "113404",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120117.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.865194296167384e-7",
+            "4.867505899832617e-7"
+          ]
+        },
+        {
+          "id": "113405",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120118.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.86667461092875e-7",
+            "4.868985545071252e-7"
+          ]
+        },
+        {
+          "id": "113406",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120119.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.868154926690343e-7",
+            "4.870465191309659e-7"
+          ]
+        },
+        {
+          "id": "113407",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120120.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.869635241451708e-7",
+            "4.871944836548294e-7"
+          ]
+        },
+        {
+          "id": "113409",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120121.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.871115557213301e-7",
+            "4.8734244827867e-7"
+          ]
+        },
+        {
+          "id": "113410",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120122.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.872586103765665e-7",
+            "4.874894364234337e-7"
+          ]
+        },
+        {
+          "id": "113411",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120123.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.874066419527258e-7",
+            "4.876374010472744e-7"
+          ]
+        },
+        {
+          "id": "113413",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120124.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.875546734288624e-7",
+            "4.877853655711379e-7"
+          ]
+        },
+        {
+          "id": "113414",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120125.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.877016793730831e-7",
+            "4.87932305026917e-7"
+          ]
+        },
+        {
+          "id": "113415",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120126.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.878497108492197e-7",
+            "4.880802695507805e-7"
+          ]
+        },
+        {
+          "id": "113417",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120127.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.880617706048406e-7",
+            "4.882922333951595e-7"
+          ]
+        },
+        {
+          "id": "113418",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120128.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.882238189507806e-7",
+            "4.884542084492198e-7"
+          ]
+        },
+        {
+          "id": "113419",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120129.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.883848416647819e-7",
+            "4.886151583352184e-7"
+          ]
+        },
+        {
+          "id": "113420",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120130.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.885458643787832e-7",
+            "4.88776108221217e-7"
+          ]
+        },
+        {
+          "id": "113422",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120131.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.887069360038454e-7",
+            "4.889371069961548e-7"
+          ]
+        },
+        {
+          "id": "113423",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120132.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.888679587178467e-7",
+            "4.890980568821534e-7"
+          ]
+        },
+        {
+          "id": "113424",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120133.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.89028981431848e-7",
+            "4.892590067681521e-7"
+          ]
+        },
+        {
+          "id": "113426",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120134.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.891909117143938e-7",
+            "4.894211000856065e-7"
+          ]
+        },
+        {
+          "id": "113427",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120135.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.893517549790316e-7",
+            "4.895822294209686e-7"
+          ]
+        },
+        {
+          "id": "224030",
+          "target": "N103B",
+          "file": "S201811140013.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 2.895084,
+          "proposal": "2018-1-SCI-041",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "5.569319945230489e-7",
+            "6.842567781515934e-7"
+          ]
+        },
+        {
+          "id": "224032",
+          "target": "N103B",
+          "file": "S201811140014.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 2.895084,
+          "proposal": "2018-1-SCI-041",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "5.569319945230489e-7",
+            "6.842567781515934e-7"
+          ]
+        },
+        {
+          "id": "224097",
+          "target": "N103B",
+          "file": "P201811140049.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 2.895084,
+          "proposal": "2018-1-SCI-041",
+          "grating": "pg2300",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "226619",
+          "target": "N103B",
+          "file": "S201812020006.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 2.895084,
+          "proposal": "2018-1-SCI-041",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "5.569319945230489e-7",
+            "6.842567781515934e-7"
+          ]
+        },
+        {
+          "id": "226621",
+          "target": "N103B",
+          "file": "S201812020007.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 2.895084,
+          "proposal": "2018-1-SCI-041",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "5.569319945230489e-7",
+            "6.842567781515934e-7"
+          ]
+        },
+        {
+          "id": "226698",
+          "target": "N103B",
+          "file": "P201812020039.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 2.895084,
+          "proposal": "2018-1-SCI-041",
+          "grating": "pg2300",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "226701",
+          "target": "N103B",
+          "file": "P201812020040.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 2.895084,
+          "proposal": "2018-1-SCI-041",
+          "grating": "pg2300",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "226707",
+          "target": "N103B",
+          "file": "P201812020043.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 2.895084,
+          "proposal": "2018-1-SCI-041",
+          "grating": "pg2300",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "226709",
+          "target": "N103B",
+          "file": "P201812020044.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 2.895084,
+          "proposal": "2018-1-SCI-041",
+          "grating": "pg2300",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "157390",
+          "target": "N103B",
+          "file": "S201709100092.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 3.366376,
+          "proposal": "2017-1-MLT-007",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "5.569319945230489e-7",
+            "6.842567781515934e-7"
+          ]
+        },
+        {
+          "id": "157393",
+          "target": "N103B",
+          "file": "S201709100093.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 3.366376,
+          "proposal": "2017-1-MLT-007",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "5.569319945230489e-7",
+            "6.842567781515934e-7"
+          ]
+        },
+        {
+          "id": "157395",
+          "target": "N103B",
+          "file": "S201709100094.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 3.366376,
+          "proposal": "2017-1-MLT-007",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "5.569319945230489e-7",
+            "6.842567781515934e-7"
+          ]
+        },
+        {
+          "id": "157760",
+          "target": "N103B",
+          "file": "P201709100125.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 3.366376,
+          "proposal": "2017-1-MLT-007",
+          "grating": "pg0900",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "157764",
+          "target": "N103B",
+          "file": "P201709100126.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 3.366376,
+          "proposal": "2017-1-MLT-007",
+          "grating": "pg0900",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "157775",
+          "target": "N103B",
+          "file": "P201709100129.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 3.366376,
+          "proposal": "2017-1-MLT-007",
+          "grating": "pg0900",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "157780",
+          "target": "N103B",
+          "file": "P201709100130.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 3.366376,
+          "proposal": "2017-1-MLT-007",
+          "grating": "pg0900",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "cone-15arcmin": {
+      "where": {
+        "AND": [
+          {
+            "WITHIN_RADIUS": {
+              "declination": -68.765457977,
+              "declinationColumn": "position.dec",
+              "radius": 0.25,
+              "rightAscension": 77.168554053,
+              "rightAscensionColumn": "position.ra"
+            }
+          }
+        ]
+      },
+      "rows": 102,
+      "pages": [
+        {
+          "offset": 0,
+          "records": 102,
+          "sha256": "941d1209fa6289e982c0cb5554d030e384b03b314554722677abbc4e89605700"
+        }
+      ],
+      "notReleasedOrUndated": 0,
+      "public": [
+        {
+          "id": "113363",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120086.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.846145833333334e-7",
+            "4.947704545454547e-7"
+          ]
+        },
+        {
+          "id": "113365",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120087.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.846145833333334e-7",
+            "4.947704545454547e-7"
+          ]
+        },
+        {
+          "id": "113366",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120088.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.830565071584816e-7",
+            "4.836774772415186e-7"
+          ]
+        },
+        {
+          "id": "113367",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120089.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.847072739681758e-7",
+            "4.853307142318243e-7"
+          ]
+        },
+        {
+          "id": "113369",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120090.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.850570122968018e-7",
+            "4.856809759031983e-7"
+          ]
+        },
+        {
+          "id": "113370",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120091.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.875821250279865e-7",
+            "4.882098671720137e-7"
+          ]
+        },
+        {
+          "id": "113372",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120092.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.879568446658001e-7",
+            "4.885851475342e-7"
+          ]
+        },
+        {
+          "id": "113373",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120093.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.890820282126184e-7",
+            "4.897120147873817e-7"
+          ]
+        },
+        {
+          "id": "113374",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120094.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.879568485628843e-7",
+            "4.885851514371159e-7"
+          ]
+        },
+        {
+          "id": "113376",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120095.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.831830693293576e-7",
+            "4.834089228706425e-7"
+          ]
+        },
+        {
+          "id": "113377",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120096.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.83329786156666e-7",
+            "4.835562490433341e-7"
+          ]
+        },
+        {
+          "id": "113378",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120097.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.834764541853098e-7",
+            "4.837035262146903e-7"
+          ]
+        },
+        {
+          "id": "113380",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120098.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.836241455888096e-7",
+            "4.838518310111905e-7"
+          ]
+        },
+        {
+          "id": "113381",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120099.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.837728601675801e-7",
+            "4.8400116323242e-7"
+          ]
+        },
+        {
+          "id": "113382",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120100.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.839215260474788e-7",
+            "4.841504465525213e-7"
+          ]
+        },
+        {
+          "id": "113384",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120101.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.84070240726042e-7",
+            "4.842997788739581e-7"
+          ]
+        },
+        {
+          "id": "113385",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120102.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.842189066059407e-7",
+            "4.844490621940594e-7"
+          ]
+        },
+        {
+          "id": "113386",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120103.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.843685957609027e-7",
+            "4.845993730390975e-7"
+          ]
+        },
+        {
+          "id": "113388",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120104.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.845182849158648e-7",
+            "4.847496838841354e-7"
+          ]
+        },
+        {
+          "id": "113389",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120105.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.846690111593758e-7",
+            "4.849010084406244e-7"
+          ]
+        },
+        {
+          "id": "113390",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120106.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.848200218092287e-7",
+            "4.850519507907714e-7"
+          ]
+        },
+        {
+          "id": "113391",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120107.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.849710813701426e-7",
+            "4.852029420298576e-7"
+          ]
+        },
+        {
+          "id": "113393",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120108.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.851850946675414e-7",
+            "4.854168585324588e-7"
+          ]
+        },
+        {
+          "id": "113394",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120109.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.853331749547162e-7",
+            "4.855648718452839e-7"
+          ]
+        },
+        {
+          "id": "113395",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120110.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.854812065308754e-7",
+            "4.857128364691248e-7"
+          ]
+        },
+        {
+          "id": "113397",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120111.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.856292380070121e-7",
+            "4.858608009929881e-7"
+          ]
+        },
+        {
+          "id": "113398",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120112.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.857782463040489e-7",
+            "4.860097418959512e-7"
+          ]
+        },
+        {
+          "id": "113399",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120113.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.859262778802082e-7",
+            "4.86157706519792e-7"
+          ]
+        },
+        {
+          "id": "113400",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120114.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.860743093563448e-7",
+            "4.863056710436554e-7"
+          ]
+        },
+        {
+          "id": "113401",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120115.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.86222340932504e-7",
+            "4.864536356674961e-7"
+          ]
+        },
+        {
+          "id": "113403",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120116.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.863713980405791e-7",
+            "4.866026253594211e-7"
+          ]
+        },
+        {
+          "id": "113404",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120117.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.865194296167384e-7",
+            "4.867505899832617e-7"
+          ]
+        },
+        {
+          "id": "113405",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120118.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.86667461092875e-7",
+            "4.868985545071252e-7"
+          ]
+        },
+        {
+          "id": "113406",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120119.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.868154926690343e-7",
+            "4.870465191309659e-7"
+          ]
+        },
+        {
+          "id": "113407",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120120.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.869635241451708e-7",
+            "4.871944836548294e-7"
+          ]
+        },
+        {
+          "id": "113409",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120121.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.871115557213301e-7",
+            "4.8734244827867e-7"
+          ]
+        },
+        {
+          "id": "113410",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120122.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.872586103765665e-7",
+            "4.874894364234337e-7"
+          ]
+        },
+        {
+          "id": "113411",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120123.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.874066419527258e-7",
+            "4.876374010472744e-7"
+          ]
+        },
+        {
+          "id": "113413",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120124.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.875546734288624e-7",
+            "4.877853655711379e-7"
+          ]
+        },
+        {
+          "id": "113414",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120125.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.877016793730831e-7",
+            "4.87932305026917e-7"
+          ]
+        },
+        {
+          "id": "113415",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120126.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.878497108492197e-7",
+            "4.880802695507805e-7"
+          ]
+        },
+        {
+          "id": "113417",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120127.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.880617706048406e-7",
+            "4.882922333951595e-7"
+          ]
+        },
+        {
+          "id": "113418",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120128.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.882238189507806e-7",
+            "4.884542084492198e-7"
+          ]
+        },
+        {
+          "id": "113419",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120129.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.883848416647819e-7",
+            "4.886151583352184e-7"
+          ]
+        },
+        {
+          "id": "113420",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120130.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.885458643787832e-7",
+            "4.88776108221217e-7"
+          ]
+        },
+        {
+          "id": "113422",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120131.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.887069360038454e-7",
+            "4.889371069961548e-7"
+          ]
+        },
+        {
+          "id": "113423",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120132.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.888679587178467e-7",
+            "4.890980568821534e-7"
+          ]
+        },
+        {
+          "id": "113424",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120133.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.89028981431848e-7",
+            "4.892590067681521e-7"
+          ]
+        },
+        {
+          "id": "113426",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120134.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.891909117143938e-7",
+            "4.894211000856065e-7"
+          ]
+        },
+        {
+          "id": "113427",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120135.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.893517549790316e-7",
+            "4.895822294209686e-7"
+          ]
+        },
+        {
+          "id": "224030",
+          "target": "N103B",
+          "file": "S201811140013.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 2.895084,
+          "proposal": "2018-1-SCI-041",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "5.569319945230489e-7",
+            "6.842567781515934e-7"
+          ]
+        },
+        {
+          "id": "224032",
+          "target": "N103B",
+          "file": "S201811140014.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 2.895084,
+          "proposal": "2018-1-SCI-041",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "5.569319945230489e-7",
+            "6.842567781515934e-7"
+          ]
+        },
+        {
+          "id": "224097",
+          "target": "N103B",
+          "file": "P201811140049.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 2.895084,
+          "proposal": "2018-1-SCI-041",
+          "grating": "pg2300",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "226619",
+          "target": "N103B",
+          "file": "S201812020006.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 2.895084,
+          "proposal": "2018-1-SCI-041",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "5.569319945230489e-7",
+            "6.842567781515934e-7"
+          ]
+        },
+        {
+          "id": "226621",
+          "target": "N103B",
+          "file": "S201812020007.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 2.895084,
+          "proposal": "2018-1-SCI-041",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "5.569319945230489e-7",
+            "6.842567781515934e-7"
+          ]
+        },
+        {
+          "id": "226698",
+          "target": "N103B",
+          "file": "P201812020039.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 2.895084,
+          "proposal": "2018-1-SCI-041",
+          "grating": "pg2300",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "226701",
+          "target": "N103B",
+          "file": "P201812020040.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 2.895084,
+          "proposal": "2018-1-SCI-041",
+          "grating": "pg2300",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "226707",
+          "target": "N103B",
+          "file": "P201812020043.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 2.895084,
+          "proposal": "2018-1-SCI-041",
+          "grating": "pg2300",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "226709",
+          "target": "N103B",
+          "file": "P201812020044.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 2.895084,
+          "proposal": "2018-1-SCI-041",
+          "grating": "pg2300",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "157390",
+          "target": "N103B",
+          "file": "S201709100092.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 3.366376,
+          "proposal": "2017-1-MLT-007",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "5.569319945230489e-7",
+            "6.842567781515934e-7"
+          ]
+        },
+        {
+          "id": "157393",
+          "target": "N103B",
+          "file": "S201709100093.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 3.366376,
+          "proposal": "2017-1-MLT-007",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "5.569319945230489e-7",
+            "6.842567781515934e-7"
+          ]
+        },
+        {
+          "id": "157395",
+          "target": "N103B",
+          "file": "S201709100094.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 3.366376,
+          "proposal": "2017-1-MLT-007",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "5.569319945230489e-7",
+            "6.842567781515934e-7"
+          ]
+        },
+        {
+          "id": "157760",
+          "target": "N103B",
+          "file": "P201709100125.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 3.366376,
+          "proposal": "2017-1-MLT-007",
+          "grating": "pg0900",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "157764",
+          "target": "N103B",
+          "file": "P201709100126.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 3.366376,
+          "proposal": "2017-1-MLT-007",
+          "grating": "pg0900",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "157775",
+          "target": "N103B",
+          "file": "P201709100129.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 3.366376,
+          "proposal": "2017-1-MLT-007",
+          "grating": "pg0900",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "157780",
+          "target": "N103B",
+          "file": "P201709100130.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 3.366376,
+          "proposal": "2017-1-MLT-007",
+          "grating": "pg0900",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "330681",
+          "target": "SMP LMC 29",
+          "file": "P202111110053.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 6.577224,
+          "proposal": "2021-2-SCI-019",
+          "grating": "pg0900",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "330682",
+          "target": "SMP LMC 29",
+          "file": "P202111110054.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 6.577224,
+          "proposal": "2021-2-SCI-019",
+          "grating": "pg0900",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "330738",
+          "target": "SMP LMC 29",
+          "file": "S202111110008.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 6.577224,
+          "proposal": "2021-2-SCI-019",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "6.960199146514938e-7",
+            "8.395668033987696e-7"
+          ]
+        },
+        {
+          "id": "330739",
+          "target": "SMP LMC 29",
+          "file": "S202111110009.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 6.577224,
+          "proposal": "2021-2-SCI-019",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "6.960199146514938e-7",
+            "8.395668033987696e-7"
+          ]
+        },
+        {
+          "id": "330895",
+          "target": "SMP LMC 28",
+          "file": "P202111140081.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 7.02271,
+          "proposal": "2021-2-SCI-019",
+          "grating": "pg0900",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "330896",
+          "target": "SMP LMC 28",
+          "file": "P202111140082.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 7.02271,
+          "proposal": "2021-2-SCI-019",
+          "grating": "pg0900",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "330932",
+          "target": "SMP LMC 28",
+          "file": "S202111140016.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 7.02271,
+          "proposal": "2021-2-SCI-019",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "5.569319945230489e-7",
+            "6.842567781515934e-7"
+          ]
+        },
+        {
+          "id": "330933",
+          "target": "SMP LMC 28",
+          "file": "S202111140017.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 7.02271,
+          "proposal": "2021-2-SCI-019",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "5.569319945230489e-7",
+            "6.842567781515934e-7"
+          ]
+        },
+        {
+          "id": "163735",
+          "target": "BeCand-3",
+          "file": "P201401150004.fits",
+          "instrument": "RSS",
+          "mode": "Spectropolarimetry",
+          "distanceArcmin": 7.375028,
+          "proposal": "2013-2-RSA_OTH_UKSC-004",
+          "grating": "pg2300",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "163802",
+          "target": "BeCand-3",
+          "file": "S201401150003.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 7.375028,
+          "proposal": "2013-2-RSA_OTH_UKSC-004",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "7.202024647887325e-7",
+            "8.762128861908993e-7"
+          ]
+        },
+        {
+          "id": "163803",
+          "target": "BeCand-3",
+          "file": "S201401150004.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 7.375028,
+          "proposal": "2013-2-RSA_OTH_UKSC-004",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "7.202024647887325e-7",
+            "8.762128861908993e-7"
+          ]
+        },
+        {
+          "id": "110854",
+          "target": "LMC88b",
+          "file": "P201212170016.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 9.072901,
+          "proposal": "2012-2-AMNH-003",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "110855",
+          "target": "LMC88b",
+          "file": "P201212170017.fits",
+          "instrument": "RSS",
+          "mode": "Spectropolarimetry",
+          "distanceArcmin": 9.072901,
+          "proposal": "2012-2-AMNH-003",
+          "grating": "pg0300",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "110857",
+          "target": "LMC88b",
+          "file": "P201212170018.fits",
+          "instrument": "RSS",
+          "mode": "Spectropolarimetry",
+          "distanceArcmin": 9.072901,
+          "proposal": "2012-2-AMNH-003",
+          "grating": "pg0300",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "110859",
+          "target": "LMC88b",
+          "file": "P201212170019.fits",
+          "instrument": "RSS",
+          "mode": "Spectropolarimetry",
+          "distanceArcmin": 9.072901,
+          "proposal": "2012-2-AMNH-003",
+          "grating": "pg0300",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "110860",
+          "target": "LMC88b",
+          "file": "P201212170020.fits",
+          "instrument": "RSS",
+          "mode": "Spectropolarimetry",
+          "distanceArcmin": 9.072901,
+          "proposal": "2012-2-AMNH-003",
+          "grating": "pg0300",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "275038",
+          "target": "BAT99 20",
+          "file": "S201912150003.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 9.597387,
+          "proposal": "2019-2-SCI-006",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "6.960199146514938e-7",
+            "8.395668033987696e-7"
+          ]
+        },
+        {
+          "id": "275057",
+          "target": "BAT99 20",
+          "file": "H201912150018.fits",
+          "instrument": "HRS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 9.597387,
+          "proposal": "2019-2-SCI-006",
+          "grating": null,
+          "hrsMode": "Low Resolution",
+          "wavelengthMeters": [
+            "3.7e-7",
+            "5.550000000000001e-7"
+          ]
+        },
+        {
+          "id": "275064",
+          "target": "BAT99 20",
+          "file": "R201912150018.fits",
+          "instrument": "HRS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 9.597387,
+          "proposal": "2019-2-SCI-006",
+          "grating": null,
+          "hrsMode": "Low Resolution",
+          "wavelengthMeters": [
+            "5.550000000000001e-7",
+            "8.900000000000001e-7"
+          ]
+        },
+        {
+          "id": "355677",
+          "target": "LMC510-09",
+          "file": "P202301240048.fits",
+          "instrument": "RSS",
+          "mode": "Spectroscopy",
+          "distanceArcmin": 13.686146,
+          "proposal": "2022-2-SCI-016",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "355748",
+          "target": "LMC510-09",
+          "file": "S202301240003.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 13.686146,
+          "proposal": "2022-2-SCI-016",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "5.569319945230489e-7",
+            "6.842567781515934e-7"
+          ]
+        },
+        {
+          "id": "355749",
+          "target": "LMC510-09",
+          "file": "S202301240004.fits",
+          "instrument": "Salticam",
+          "mode": "Imaging",
+          "distanceArcmin": 13.686146,
+          "proposal": "2022-2-SCI-016",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "5.569319945230489e-7",
+            "6.842567781515934e-7"
+          ]
+        },
+        {
+          "id": "106761",
+          "target": "LMC_T4_Field",
+          "file": "P201210240042.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 13.864509,
+          "proposal": "2012-1-RSA-013",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "106762",
+          "target": "LMC_T4_Field",
+          "file": "P201210240043.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 13.864509,
+          "proposal": "2012-1-RSA-013",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "106764",
+          "target": "LMC_T4_Field",
+          "file": "P201210240044.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 13.864509,
+          "proposal": "2012-1-RSA-013",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "106765",
+          "target": "LMC_T4_Field",
+          "file": "P201210240045.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 13.864509,
+          "proposal": "2012-1-RSA-013",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "106767",
+          "target": "LMC_T4_Field",
+          "file": "P201210240046.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 13.864509,
+          "proposal": "2012-1-RSA-013",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "106769",
+          "target": "LMC_T4_Field",
+          "file": "P201210240047.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 13.864509,
+          "proposal": "2012-1-RSA-013",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "106770",
+          "target": "LMC_T4_Field",
+          "file": "P201210240048.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 13.864509,
+          "proposal": "2012-1-RSA-013",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "106772",
+          "target": "LMC_T4_Field",
+          "file": "P201210240049.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 13.864509,
+          "proposal": "2012-1-RSA-013",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "106773",
+          "target": "LMC_T4_Field",
+          "file": "P201210240050.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 13.864509,
+          "proposal": "2012-1-RSA-013",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "106774",
+          "target": "LMC_T4_Field",
+          "file": "P201210240051.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 13.864509,
+          "proposal": "2012-1-RSA-013",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "106775",
+          "target": "LMC_T4_Field",
+          "file": "P201210240052.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 13.864509,
+          "proposal": "2012-1-RSA-013",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "106776",
+          "target": "LMC_T4_Field",
+          "file": "P201210240053.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 13.864509,
+          "proposal": "2012-1-RSA-013",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "106777",
+          "target": "LMC_T4_Field",
+          "file": "P201210240054.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 13.864509,
+          "proposal": "2012-1-RSA-013",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        },
+        {
+          "id": "106778",
+          "target": "LMC_T4_Field",
+          "file": "P201210240055.fits",
+          "instrument": "RSS",
+          "mode": "MOS",
+          "distanceArcmin": 13.864509,
+          "proposal": "2012-1-RSA-013",
+          "grating": "pg2300",
+          "hrsMode": null,
+          "wavelengthMeters": [
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "name": {
+      "where": {
+        "AND": [
+          {
+            "OR": [
+              {
+                "CONTAINS": {
+                  "column": "target.name",
+                  "value": "NGC 1850"
+                }
+              },
+              {
+                "CONTAINS": {
+                  "column": "target.name",
+                  "value": "NGC1850"
+                }
+              },
+              {
+                "CONTAINS": {
+                  "column": "target.name",
+                  "value": "NGC-1850"
+                }
+              },
+              {
+                "CONTAINS": {
+                  "column": "target.name",
+                  "value": "NGC_1850"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "rows": 50,
+      "pages": [
+        {
+          "offset": 0,
+          "records": 50,
+          "sha256": "c7eb89de26100fcebe9350235abd76f4672402ded07e283f933e24214ec09e57"
+        }
+      ],
+      "notReleasedOrUndated": 0,
+      "public": [
+        {
+          "id": "113363",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120086.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.846145833333334e-7",
+            "4.947704545454547e-7"
+          ]
+        },
+        {
+          "id": "113365",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120087.fits",
+          "instrument": "RSS",
+          "mode": "Polarimetric Imaging",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.846145833333334e-7",
+            "4.947704545454547e-7"
+          ]
+        },
+        {
+          "id": "113366",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120088.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.830565071584816e-7",
+            "4.836774772415186e-7"
+          ]
+        },
+        {
+          "id": "113367",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120089.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.847072739681758e-7",
+            "4.853307142318243e-7"
+          ]
+        },
+        {
+          "id": "113369",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120090.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.850570122968018e-7",
+            "4.856809759031983e-7"
+          ]
+        },
+        {
+          "id": "113370",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120091.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.875821250279865e-7",
+            "4.882098671720137e-7"
+          ]
+        },
+        {
+          "id": "113372",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120092.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.879568446658001e-7",
+            "4.885851475342e-7"
+          ]
+        },
+        {
+          "id": "113373",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120093.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.890820282126184e-7",
+            "4.897120147873817e-7"
+          ]
+        },
+        {
+          "id": "113374",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120094.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.879568485628843e-7",
+            "4.885851514371159e-7"
+          ]
+        },
+        {
+          "id": "113376",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120095.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.831830693293576e-7",
+            "4.834089228706425e-7"
+          ]
+        },
+        {
+          "id": "113377",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120096.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.83329786156666e-7",
+            "4.835562490433341e-7"
+          ]
+        },
+        {
+          "id": "113378",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120097.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.834764541853098e-7",
+            "4.837035262146903e-7"
+          ]
+        },
+        {
+          "id": "113380",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120098.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.836241455888096e-7",
+            "4.838518310111905e-7"
+          ]
+        },
+        {
+          "id": "113381",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120099.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.837728601675801e-7",
+            "4.8400116323242e-7"
+          ]
+        },
+        {
+          "id": "113382",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120100.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.839215260474788e-7",
+            "4.841504465525213e-7"
+          ]
+        },
+        {
+          "id": "113384",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120101.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.84070240726042e-7",
+            "4.842997788739581e-7"
+          ]
+        },
+        {
+          "id": "113385",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120102.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.842189066059407e-7",
+            "4.844490621940594e-7"
+          ]
+        },
+        {
+          "id": "113386",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120103.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.843685957609027e-7",
+            "4.845993730390975e-7"
+          ]
+        },
+        {
+          "id": "113388",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120104.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.845182849158648e-7",
+            "4.847496838841354e-7"
+          ]
+        },
+        {
+          "id": "113389",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120105.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.846690111593758e-7",
+            "4.849010084406244e-7"
+          ]
+        },
+        {
+          "id": "113390",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120106.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.848200218092287e-7",
+            "4.850519507907714e-7"
+          ]
+        },
+        {
+          "id": "113391",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120107.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.849710813701426e-7",
+            "4.852029420298576e-7"
+          ]
+        },
+        {
+          "id": "113393",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120108.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.851850946675414e-7",
+            "4.854168585324588e-7"
+          ]
+        },
+        {
+          "id": "113394",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120109.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.853331749547162e-7",
+            "4.855648718452839e-7"
+          ]
+        },
+        {
+          "id": "113395",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120110.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.854812065308754e-7",
+            "4.857128364691248e-7"
+          ]
+        },
+        {
+          "id": "113397",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120111.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.856292380070121e-7",
+            "4.858608009929881e-7"
+          ]
+        },
+        {
+          "id": "113398",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120112.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.857782463040489e-7",
+            "4.860097418959512e-7"
+          ]
+        },
+        {
+          "id": "113399",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120113.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.859262778802082e-7",
+            "4.86157706519792e-7"
+          ]
+        },
+        {
+          "id": "113400",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120114.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.860743093563448e-7",
+            "4.863056710436554e-7"
+          ]
+        },
+        {
+          "id": "113401",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120115.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.86222340932504e-7",
+            "4.864536356674961e-7"
+          ]
+        },
+        {
+          "id": "113403",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120116.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.863713980405791e-7",
+            "4.866026253594211e-7"
+          ]
+        },
+        {
+          "id": "113404",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120117.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.865194296167384e-7",
+            "4.867505899832617e-7"
+          ]
+        },
+        {
+          "id": "113405",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120118.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.86667461092875e-7",
+            "4.868985545071252e-7"
+          ]
+        },
+        {
+          "id": "113406",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120119.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.868154926690343e-7",
+            "4.870465191309659e-7"
+          ]
+        },
+        {
+          "id": "113407",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120120.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.869635241451708e-7",
+            "4.871944836548294e-7"
+          ]
+        },
+        {
+          "id": "113409",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120121.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.871115557213301e-7",
+            "4.8734244827867e-7"
+          ]
+        },
+        {
+          "id": "113410",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120122.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.872586103765665e-7",
+            "4.874894364234337e-7"
+          ]
+        },
+        {
+          "id": "113411",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120123.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.874066419527258e-7",
+            "4.876374010472744e-7"
+          ]
+        },
+        {
+          "id": "113413",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120124.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.875546734288624e-7",
+            "4.877853655711379e-7"
+          ]
+        },
+        {
+          "id": "113414",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120125.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.877016793730831e-7",
+            "4.87932305026917e-7"
+          ]
+        },
+        {
+          "id": "113415",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120126.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.878497108492197e-7",
+            "4.880802695507805e-7"
+          ]
+        },
+        {
+          "id": "113417",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120127.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.880617706048406e-7",
+            "4.882922333951595e-7"
+          ]
+        },
+        {
+          "id": "113418",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120128.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.882238189507806e-7",
+            "4.884542084492198e-7"
+          ]
+        },
+        {
+          "id": "113419",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120129.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.883848416647819e-7",
+            "4.886151583352184e-7"
+          ]
+        },
+        {
+          "id": "113420",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120130.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.885458643787832e-7",
+            "4.88776108221217e-7"
+          ]
+        },
+        {
+          "id": "113422",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120131.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.887069360038454e-7",
+            "4.889371069961548e-7"
+          ]
+        },
+        {
+          "id": "113423",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120132.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.888679587178467e-7",
+            "4.890980568821534e-7"
+          ]
+        },
+        {
+          "id": "113424",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120133.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.89028981431848e-7",
+            "4.892590067681521e-7"
+          ]
+        },
+        {
+          "id": "113426",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120134.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.891909117143938e-7",
+            "4.894211000856065e-7"
+          ]
+        },
+        {
+          "id": "113427",
+          "target": "NGC 1850 Dark Moon",
+          "file": "P201301120135.fits",
+          "instrument": "RSS",
+          "mode": "Fabry Perot",
+          "distanceArcmin": 0.560641,
+          "proposal": "2012-2-UNC-001",
+          "grating": null,
+          "hrsMode": null,
+          "wavelengthMeters": [
+            "4.893517549790316e-7",
+            "4.895822294209686e-7"
+          ]
+        }
+      ]
+    }
+  },
+  "publicSpectraExamined": false,
+  "independentSpectrumQualified": false
+}

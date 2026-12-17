@@ -1,0 +1,50 @@
+{
+  "status": "VERIFIED_NATIVE_NEGATIVE_CONTROL_NOT_VALID_NARROWBAND_CALIBRATION",
+  "protocol": {
+    "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Protocollo-SPCC-narrowband-controllo-negativo-v1.json",
+    "sha256": "3d29213a513da6865494394135ef8f91a0e9cabe1522a764be73faae6e599590"
+  },
+  "nativeReturned": true,
+  "applyCalibration": false,
+  "narrowbandMode": true,
+  "narrowbandOptimizeStars": false,
+  "inputResponseMismatchDeliberate": true,
+  "inputOutputPixelsExactlyEqual": true,
+  "inputOutputReopensExact": true,
+  "CSVRows": 151,
+  "catalogueBG": {
+    "min": 1.0,
+    "max": 1.0,
+    "standardDeviation": 0.0,
+    "uniqueValues": [
+      1.0
+    ]
+  },
+  "imageBG": {
+    "min": 0.350733,
+    "max": 1.673159,
+    "standardDeviation": 0.13755378635278664
+  },
+  "printedFitAndFactors": [
+    "[2026-10-14 13:06:38] f_R : R/G = +0.314141*FR/FG + 0.324648, sigma = 0.026902",
+    "[2026-10-14 13:06:38] f_B : B/G = +0.000000*FB/FG + 0.676083, sigma = 0.000000",
+    "[2026-10-14 13:06:38] W_R : 1.0000",
+    "[2026-10-14 13:06:38] W_G : 0.6388",
+    "[2026-10-14 13:06:38] W_B : 0.9448"
+  ],
+  "instrumentResponseValidityEstablished": false,
+  "nativePassbandModelEstablished": false,
+  "starOptimizationBehaviorEstablished": false,
+  "nativeAttempts": 1,
+  "nativeTrueReturns": 1,
+  "newIndependentNoiseImages": 0,
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "limits": [
+    "Inputisoriginalbroadbandtriangularfixture,notan HOO/narrowband forwardmodel; no narrowbandaccuracy orvalidcalibration claim.",
+    "Equal nominalG/B bands makecatalogueB/G constant; printedzero slope/sigma doesnotestablish quality,membership orphysicalinstrumentmatch.",
+    "Printed sigma haslimiteddecimalprecision; notclaimedexactinternalzero.",
+    "Calculate-only doesnotexerciseappliedimage/staroptimization branch, andpixelsinheritparentstate.",
+    "Returnedtrue withselectedparameters isnot independentvalidation ofacquisitionmetadata/filterresponse."
+  ]
+}

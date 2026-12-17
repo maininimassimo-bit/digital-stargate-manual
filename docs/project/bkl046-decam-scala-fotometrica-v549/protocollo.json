@@ -1,0 +1,6 @@
+{
+  "schema": "BKL046_DECAM_PAIRWISE_PHOTOMETRIC_SCALE_V1",
+  "axis": "SATURATION_BLEND/3",
+  "method": "Keep v548 geometry, fixed anchor, aperture controls, DQ and sky annulus rule. Fit each of the two anchor-target reference pairs on its own matched controls, with the fixed 256-pixel spatial checkerboard used in v548. The primary detection rule is the v548 brightness percentile. An explicitly secondary sensitivity uses global median plus 8 robust background deviations, retaining at most 160 controls per pair and the same exclusion and spacing rules.",
+  "criterion": "For each pair and both aperture radii, require at least 15 matched controls per half and held P95 relative residual at most 5 percent in both directions. Report separately the candidate reference comparisons supported by qualifying scales and all exploratory comparisons. No reconstructed long-exposure flux, absolute photometric standard, colour or native claim."
+}

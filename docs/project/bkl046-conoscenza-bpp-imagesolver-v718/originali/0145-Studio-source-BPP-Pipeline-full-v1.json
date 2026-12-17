@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL894LINE_SOURCE_TEXT_READ_DOMAIN_BRANCH_TESTS_PENDING",
+  "source": {
+    "relativePath": "src/scripts/BatchPreprocessing/BPP-Pipeline.js",
+    "sha256": "bf0b0880f0f7cd918eda12216bf70d161c9529402463d9da3c90271fd5b02fd3",
+    "lineCount": 894
+  },
+  "reviewedLines": [
+    1,
+    894
+  ],
+  "findings": [
+    "Bias/dark generation selectsPREgroups withoutmaster. Flat calibration gate includes matchedbias/dark oroverscan;light calibration gate tests matchedbias/dark/flat butdoesnotexplicitlyincludeoverscan. Native/domain consequence remains untested.",
+    "Defaultlight order:calibration,LPS,cosmetic/debayer,referencepreparation,measurement/weights/selection,referenceselection,registration,LNreferenceselection,LN,integration,drizzle,autocrop,RGBrecombination,platesolve,subject toexplicitflags/groupguards.",
+    "Measurementtrigger combines weighting,referencechoice,LN andinteractiveframe-selection flags. Earlyreturn canoccuraftermeasurement/referencesteps whenno furtherprocessingneeded.",
+    "Fastintegration branch constructs ImageIntegrationOperation forspace estimate butqueues FastIntegrationOperation only;constructorcount isnotqueued/executedoperationcount.",
+    "Registration andLN skipcombinedRGB/fastintegration groups;drizzle hasseparateisDrizzleEnabledgate. LNreference reuse avoidsselectionoperationonlywhenexistingreferencevalid.",
+    "V8ProcessContainer shim canreturnemptytoSource;flushProcessContainer writesdescriptor aftercallingthatmethod. Source alone doesnotprovecomplete nativeprocesshistory.",
+    "runPipeline persistsrunningconfiguration,theninstalls/uninstallseventscript andrunsqueue;returnvalue ofinstallEventScript isnotcheckedhere. Prior missing-replacement retention concern therefore requiresintegrationverification."
+  ],
+  "limitations": [
+    "Reading wholemanager source doesnotvalidate dependencies,group semantics,constructors,actualimageprocesses orscientificcalibration.",
+    "Overscan gate contrast is recorded ascode fact,not a demonstrated scientific defect.",
+    "Existing15OperationQueue cases and10PipelineManager cases coverselectedsoftwarecontracts only.",
+    "No WBPP/FBPPdomainpipeline executed."
+  ],
+  "activatedInPortal": false
+}

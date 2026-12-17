@@ -1,0 +1,1292 @@
+{
+  "status": "SCOPED_NATIVE_RGB_REFERENCE_MODE_CONTROLS_WITH_RESTRICTIONS",
+  "build": 1706,
+  "nativeCases": 20,
+  "nativeProcessReturnsTrue": 20,
+  "pixelExactInitializations": 20,
+  "savedAndExactlyReopenedOutputs": 20,
+  "modeValues": {
+    "TargetBackground": 0,
+    "Rescale": 1,
+    "RescaleAsNeeded": 2,
+    "Truncate": 3
+  },
+  "outcomes": [
+    {
+      "caseID": 0,
+      "reference": "cleanSelfROI",
+      "mode": "TargetBackground",
+      "parameters": {
+        "backgroundReferenceViewId": "",
+        "backgroundLow": 0,
+        "backgroundHigh": 1,
+        "mode": 0,
+        "targetBackground": 0.05000000074505806,
+        "useROI": true,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "skyRGB": [
+        0.05000000342726707,
+        0.05000000432133676,
+        0.04999999776482583
+      ],
+      "sourceMinusSkyRGB": [
+        0.04000000000000002,
+        0.07999999999999997,
+        0.12000000000000002
+      ],
+      "contrastRelativeToInput": [
+        1.0000000000000004,
+        0.9999999999999997,
+        1.0000000000000002
+      ],
+      "zeroSamplesByChannel": [
+        4,
+        4,
+        4
+      ],
+      "unitSamplesByChannel": [
+        0,
+        0,
+        0
+      ],
+      "minByChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "maxByChannel": [
+        0.880000003427267,
+        0.8700000043213367,
+        0.8499999977648258
+      ],
+      "maxInputOutputDifference": 0.15000000223517418,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    },
+    {
+      "caseID": 1,
+      "reference": "cleanSelfROI",
+      "mode": "Rescale",
+      "parameters": {
+        "backgroundReferenceViewId": "",
+        "backgroundLow": 0,
+        "backgroundHigh": 1,
+        "mode": 1,
+        "targetBackground": 0.05000000074505806,
+        "useROI": true,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "skyRGB": [
+        0.18627451432124784,
+        0.1862745151977867,
+        0.18627450876983487
+      ],
+      "sourceMinusSkyRGB": [
+        0.039215686056807336,
+        0.07843137211361467,
+        0.11764705817042198
+      ],
+      "contrastRelativeToInput": [
+        0.9803921514201834,
+        0.9803921514201834,
+        0.9803921514201832
+      ],
+      "zeroSamplesByChannel": [
+        0,
+        0,
+        4
+      ],
+      "unitSamplesByChannel": [
+        4,
+        0,
+        0
+      ],
+      "minByChannel": [
+        0.07843137766502763,
+        0.03921569248475919,
+        0.0
+      ],
+      "maxByChannel": [
+        1.0,
+        0.9901960793623371,
+        0.9705882299059816
+      ],
+      "maxInputOutputDifference": 0.06843137766502763,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    },
+    {
+      "caseID": 2,
+      "reference": "cleanSelfROI",
+      "mode": "RescaleAsNeeded",
+      "parameters": {
+        "backgroundReferenceViewId": "",
+        "backgroundLow": 0,
+        "backgroundHigh": 1,
+        "mode": 2,
+        "targetBackground": 0.05000000074505806,
+        "useROI": true,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "skyRGB": [
+        0.18627451432124784,
+        0.1862745151977867,
+        0.18627450876983487
+      ],
+      "sourceMinusSkyRGB": [
+        0.039215686056807336,
+        0.07843137211361467,
+        0.11764705817042198
+      ],
+      "contrastRelativeToInput": [
+        0.9803921514201834,
+        0.9803921514201834,
+        0.9803921514201832
+      ],
+      "zeroSamplesByChannel": [
+        0,
+        0,
+        4
+      ],
+      "unitSamplesByChannel": [
+        4,
+        0,
+        0
+      ],
+      "minByChannel": [
+        0.07843137766502763,
+        0.03921569248475919,
+        0.0
+      ],
+      "maxByChannel": [
+        1.0,
+        0.9901960793623371,
+        0.9705882299059816
+      ],
+      "maxInputOutputDifference": 0.06843137766502763,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    },
+    {
+      "caseID": 3,
+      "reference": "cleanSelfROI",
+      "mode": "Truncate",
+      "parameters": {
+        "backgroundReferenceViewId": "",
+        "backgroundLow": 0,
+        "backgroundHigh": 1,
+        "mode": 3,
+        "targetBackground": 0.05000000074505806,
+        "useROI": true,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "skyRGB": [
+        2.682209010451686e-09,
+        3.5762786898541066e-09,
+        0.0
+      ],
+      "sourceMinusSkyRGB": [
+        0.04000000000000001,
+        0.07999999999999999,
+        0.1199999970197678
+      ],
+      "contrastRelativeToInput": [
+        1.0000000000000002,
+        0.9999999999999998,
+        0.9999999751647317
+      ],
+      "zeroSamplesByChannel": [
+        4,
+        4,
+        956
+      ],
+      "unitSamplesByChannel": [
+        0,
+        0,
+        0
+      ],
+      "minByChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "maxByChannel": [
+        0.830000002682209,
+        0.8200000035762787,
+        0.7999999970197678
+      ],
+      "maxInputOutputDifference": 0.20000000298023224,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    },
+    {
+      "caseID": 4,
+      "reference": "wholeSelf",
+      "mode": "TargetBackground",
+      "parameters": {
+        "backgroundReferenceViewId": "",
+        "backgroundLow": 0,
+        "backgroundHigh": 1,
+        "mode": 0,
+        "targetBackground": 0.05000000074505806,
+        "useROI": false,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "skyRGB": [
+        0.05000000342726707,
+        0.05000000432133676,
+        0.04999999776482583
+      ],
+      "sourceMinusSkyRGB": [
+        0.04000000000000002,
+        0.07999999999999997,
+        0.12000000000000002
+      ],
+      "contrastRelativeToInput": [
+        1.0000000000000004,
+        0.9999999999999997,
+        1.0000000000000002
+      ],
+      "zeroSamplesByChannel": [
+        4,
+        4,
+        4
+      ],
+      "unitSamplesByChannel": [
+        0,
+        0,
+        0
+      ],
+      "minByChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "maxByChannel": [
+        0.880000003427267,
+        0.8700000043213367,
+        0.8499999977648258
+      ],
+      "maxInputOutputDifference": 0.15000000223517418,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    },
+    {
+      "caseID": 5,
+      "reference": "wholeSelf",
+      "mode": "Rescale",
+      "parameters": {
+        "backgroundReferenceViewId": "",
+        "backgroundLow": 0,
+        "backgroundHigh": 1,
+        "mode": 1,
+        "targetBackground": 0.05000000074505806,
+        "useROI": false,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "skyRGB": [
+        0.18627451432124784,
+        0.1862745151977867,
+        0.18627450876983487
+      ],
+      "sourceMinusSkyRGB": [
+        0.039215686056807336,
+        0.07843137211361467,
+        0.11764705817042198
+      ],
+      "contrastRelativeToInput": [
+        0.9803921514201834,
+        0.9803921514201834,
+        0.9803921514201832
+      ],
+      "zeroSamplesByChannel": [
+        0,
+        0,
+        4
+      ],
+      "unitSamplesByChannel": [
+        4,
+        0,
+        0
+      ],
+      "minByChannel": [
+        0.07843137766502763,
+        0.03921569248475919,
+        0.0
+      ],
+      "maxByChannel": [
+        1.0,
+        0.9901960793623371,
+        0.9705882299059816
+      ],
+      "maxInputOutputDifference": 0.06843137766502763,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    },
+    {
+      "caseID": 6,
+      "reference": "wholeSelf",
+      "mode": "RescaleAsNeeded",
+      "parameters": {
+        "backgroundReferenceViewId": "",
+        "backgroundLow": 0,
+        "backgroundHigh": 1,
+        "mode": 2,
+        "targetBackground": 0.05000000074505806,
+        "useROI": false,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "skyRGB": [
+        0.18627451432124784,
+        0.1862745151977867,
+        0.18627450876983487
+      ],
+      "sourceMinusSkyRGB": [
+        0.039215686056807336,
+        0.07843137211361467,
+        0.11764705817042198
+      ],
+      "contrastRelativeToInput": [
+        0.9803921514201834,
+        0.9803921514201834,
+        0.9803921514201832
+      ],
+      "zeroSamplesByChannel": [
+        0,
+        0,
+        4
+      ],
+      "unitSamplesByChannel": [
+        4,
+        0,
+        0
+      ],
+      "minByChannel": [
+        0.07843137766502763,
+        0.03921569248475919,
+        0.0
+      ],
+      "maxByChannel": [
+        1.0,
+        0.9901960793623371,
+        0.9705882299059816
+      ],
+      "maxInputOutputDifference": 0.06843137766502763,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    },
+    {
+      "caseID": 7,
+      "reference": "wholeSelf",
+      "mode": "Truncate",
+      "parameters": {
+        "backgroundReferenceViewId": "",
+        "backgroundLow": 0,
+        "backgroundHigh": 1,
+        "mode": 3,
+        "targetBackground": 0.05000000074505806,
+        "useROI": false,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "skyRGB": [
+        2.682209010451686e-09,
+        3.5762786898541066e-09,
+        0.0
+      ],
+      "sourceMinusSkyRGB": [
+        0.04000000000000001,
+        0.07999999999999999,
+        0.1199999970197678
+      ],
+      "contrastRelativeToInput": [
+        1.0000000000000002,
+        0.9999999999999998,
+        0.9999999751647317
+      ],
+      "zeroSamplesByChannel": [
+        4,
+        4,
+        956
+      ],
+      "unitSamplesByChannel": [
+        0,
+        0,
+        0
+      ],
+      "minByChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "maxByChannel": [
+        0.830000002682209,
+        0.8200000035762787,
+        0.7999999970197678
+      ],
+      "maxInputOutputDifference": 0.20000000298023224,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    },
+    {
+      "caseID": 8,
+      "reference": "contaminatedSelfROI",
+      "mode": "TargetBackground",
+      "parameters": {
+        "backgroundReferenceViewId": "",
+        "backgroundLow": 0,
+        "backgroundHigh": 1,
+        "mode": 0,
+        "targetBackground": 0.05000000074505806,
+        "useROI": true,
+        "roi": [
+          12,
+          12,
+          20,
+          20
+        ]
+      },
+      "skyRGB": [
+        0.010000004321336742,
+        0.0,
+        0.0
+      ],
+      "sourceMinusSkyRGB": [
+        0.04000000000000002,
+        0.05000000610947608,
+        0.05000000789761544
+      ],
+      "contrastRelativeToInput": [
+        1.0000000000000004,
+        0.625000076368451,
+        0.4166667324801287
+      ],
+      "zeroSamplesByChannel": [
+        4,
+        956,
+        956
+      ],
+      "unitSamplesByChannel": [
+        0,
+        0,
+        0
+      ],
+      "minByChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "maxByChannel": [
+        0.8400000043213367,
+        0.7900000061094761,
+        0.7300000078976154
+      ],
+      "maxInputOutputDifference": 0.26999999210238457,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    },
+    {
+      "caseID": 9,
+      "reference": "contaminatedSelfROI",
+      "mode": "Rescale",
+      "parameters": {
+        "backgroundReferenceViewId": "",
+        "backgroundLow": 0,
+        "backgroundHigh": 1,
+        "mode": 1,
+        "targetBackground": 0.05000000074505806,
+        "useROI": true,
+        "roi": [
+          12,
+          12,
+          20,
+          20
+        ]
+      },
+      "skyRGB": [
+        0.24545454300139563,
+        0.2090909081451164,
+        0.17272727328883716
+      ],
+      "sourceMinusSkyRGB": [
+        0.03636363648186047,
+        0.07272727296372081,
+        0.10909090944558139
+      ],
+      "contrastRelativeToInput": [
+        0.9090909120465118,
+        0.90909091204651,
+        0.9090909120465116
+      ],
+      "zeroSamplesByChannel": [
+        0,
+        0,
+        4
+      ],
+      "unitSamplesByChannel": [
+        4,
+        0,
+        0
+      ],
+      "minByChannel": [
+        0.14545454267627936,
+        0.07272727133813968,
+        0.0
+      ],
+      "maxByChannel": [
+        1.0,
+        0.9545454560232557,
+        0.9000000029260462
+      ],
+      "maxInputOutputDifference": 0.13545454267627935,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    },
+    {
+      "caseID": 10,
+      "reference": "contaminatedSelfROI",
+      "mode": "RescaleAsNeeded",
+      "parameters": {
+        "backgroundReferenceViewId": "",
+        "backgroundLow": 0,
+        "backgroundHigh": 1,
+        "mode": 2,
+        "targetBackground": 0.05000000074505806,
+        "useROI": true,
+        "roi": [
+          12,
+          12,
+          20,
+          20
+        ]
+      },
+      "skyRGB": [
+        0.24545454300139563,
+        0.2090909081451164,
+        0.17272727328883716
+      ],
+      "sourceMinusSkyRGB": [
+        0.03636363648186047,
+        0.07272727296372081,
+        0.10909090944558139
+      ],
+      "contrastRelativeToInput": [
+        0.9090909120465118,
+        0.90909091204651,
+        0.9090909120465116
+      ],
+      "zeroSamplesByChannel": [
+        0,
+        0,
+        4
+      ],
+      "unitSamplesByChannel": [
+        4,
+        0,
+        0
+      ],
+      "minByChannel": [
+        0.14545454267627936,
+        0.07272727133813968,
+        0.0
+      ],
+      "maxByChannel": [
+        1.0,
+        0.9545454560232557,
+        0.9000000029260462
+      ],
+      "maxInputOutputDifference": 0.13545454267627935,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    },
+    {
+      "caseID": 11,
+      "reference": "contaminatedSelfROI",
+      "mode": "Truncate",
+      "parameters": {
+        "backgroundReferenceViewId": "",
+        "backgroundLow": 0,
+        "backgroundHigh": 1,
+        "mode": 3,
+        "targetBackground": 0.05000000074505806,
+        "useROI": true,
+        "roi": [
+          12,
+          12,
+          20,
+          20
+        ]
+      },
+      "skyRGB": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sourceMinusSkyRGB": [
+        3.5762786898541066e-09,
+        5.364418020903372e-09,
+        7.152557379708213e-09
+      ],
+      "contrastRelativeToInput": [
+        8.940696724635266e-08,
+        6.705522526129215e-08,
+        5.960464483090178e-08
+      ],
+      "zeroSamplesByChannel": [
+        956,
+        956,
+        956
+      ],
+      "unitSamplesByChannel": [
+        0,
+        0,
+        0
+      ],
+      "minByChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "maxByChannel": [
+        0.7900000035762786,
+        0.740000005364418,
+        0.6800000071525574
+      ],
+      "maxInputOutputDifference": 0.3199999928474426,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    },
+    {
+      "caseID": 12,
+      "reference": "emptyEligibleSelfROI",
+      "mode": "TargetBackground",
+      "parameters": {
+        "backgroundReferenceViewId": "",
+        "backgroundLow": 0.5,
+        "backgroundHigh": 0.6000000238418579,
+        "mode": 0,
+        "targetBackground": 0.05000000074505806,
+        "useROI": true,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "skyRGB": [
+        0.17000000074505806,
+        0.21000000074505804,
+        0.25000000074505807
+      ],
+      "sourceMinusSkyRGB": [
+        0.03999999999999998,
+        0.08000000000000002,
+        0.11999999999999994
+      ],
+      "contrastRelativeToInput": [
+        0.9999999999999994,
+        1.0000000000000002,
+        0.9999999999999996
+      ],
+      "zeroSamplesByChannel": [
+        0,
+        0,
+        0
+      ],
+      "unitSamplesByChannel": [
+        4,
+        4,
+        4
+      ],
+      "minByChannel": [
+        0.06000000074505806,
+        0.06000000074505806,
+        0.06000000074505806
+      ],
+      "maxByChannel": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "maxInputOutputDifference": 0.05000000074505806,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    },
+    {
+      "caseID": 13,
+      "reference": "emptyEligibleSelfROI",
+      "mode": "Rescale",
+      "parameters": {
+        "backgroundReferenceViewId": "",
+        "backgroundLow": 0.5,
+        "backgroundHigh": 0.6000000238418579,
+        "mode": 1,
+        "targetBackground": 0.05000000074505806,
+        "useROI": true,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "skyRGB": [
+        0.11111111111111113,
+        0.15151515151515152,
+        0.19191919191919193
+      ],
+      "sourceMinusSkyRGB": [
+        0.04040404040404039,
+        0.08080808080808077,
+        0.12121212121212122
+      ],
+      "contrastRelativeToInput": [
+        1.0101010101010097,
+        1.0101010101010097,
+        1.0101010101010102
+      ],
+      "zeroSamplesByChannel": [
+        4,
+        4,
+        4
+      ],
+      "unitSamplesByChannel": [
+        0,
+        0,
+        4
+      ],
+      "minByChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "maxByChannel": [
+        0.9494949494949495,
+        0.9797979797979798,
+        1.0
+      ],
+      "maxInputOutputDifference": 0.01,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    },
+    {
+      "caseID": 14,
+      "reference": "emptyEligibleSelfROI",
+      "mode": "RescaleAsNeeded",
+      "parameters": {
+        "backgroundReferenceViewId": "",
+        "backgroundLow": 0.5,
+        "backgroundHigh": 0.6000000238418579,
+        "mode": 2,
+        "targetBackground": 0.05000000074505806,
+        "useROI": true,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "skyRGB": [
+        0.12,
+        0.16,
+        0.19999999999999998
+      ],
+      "sourceMinusSkyRGB": [
+        0.04000000000000001,
+        0.07999999999999999,
+        0.12000000000000002
+      ],
+      "contrastRelativeToInput": [
+        1.0000000000000002,
+        0.9999999999999998,
+        1.0000000000000002
+      ],
+      "zeroSamplesByChannel": [
+        0,
+        0,
+        0
+      ],
+      "unitSamplesByChannel": [
+        0,
+        0,
+        4
+      ],
+      "minByChannel": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "maxByChannel": [
+        0.95,
+        0.98,
+        1.0
+      ],
+      "maxInputOutputDifference": 0.0,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    },
+    {
+      "caseID": 15,
+      "reference": "emptyEligibleSelfROI",
+      "mode": "Truncate",
+      "parameters": {
+        "backgroundReferenceViewId": "",
+        "backgroundLow": 0.5,
+        "backgroundHigh": 0.6000000238418579,
+        "mode": 3,
+        "targetBackground": 0.05000000074505806,
+        "useROI": true,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "skyRGB": [
+        0.12,
+        0.16,
+        0.19999999999999998
+      ],
+      "sourceMinusSkyRGB": [
+        0.04000000000000001,
+        0.07999999999999999,
+        0.12000000000000002
+      ],
+      "contrastRelativeToInput": [
+        1.0000000000000002,
+        0.9999999999999998,
+        1.0000000000000002
+      ],
+      "zeroSamplesByChannel": [
+        0,
+        0,
+        0
+      ],
+      "unitSamplesByChannel": [
+        0,
+        0,
+        4
+      ],
+      "minByChannel": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "maxByChannel": [
+        0.95,
+        0.98,
+        1.0
+      ],
+      "maxInputOutputDifference": 0.0,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    },
+    {
+      "caseID": 16,
+      "reference": "separateCleanReference",
+      "mode": "TargetBackground",
+      "parameters": {
+        "backgroundReferenceViewId": "DSG_BN_REF_16",
+        "backgroundLow": 0,
+        "backgroundHigh": 1,
+        "mode": 0,
+        "targetBackground": 0.05000000074505806,
+        "useROI": false,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "skyRGB": [
+        0.05000000342726707,
+        0.05000000432133676,
+        0.04999999776482583
+      ],
+      "sourceMinusSkyRGB": [
+        0.04000000000000002,
+        0.07999999999999997,
+        0.12000000000000002
+      ],
+      "contrastRelativeToInput": [
+        1.0000000000000004,
+        0.9999999999999997,
+        1.0000000000000002
+      ],
+      "zeroSamplesByChannel": [
+        4,
+        4,
+        4
+      ],
+      "unitSamplesByChannel": [
+        0,
+        0,
+        0
+      ],
+      "minByChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "maxByChannel": [
+        0.880000003427267,
+        0.8700000043213367,
+        0.8499999977648258
+      ],
+      "maxInputOutputDifference": 0.15000000223517418,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    },
+    {
+      "caseID": 17,
+      "reference": "separateCleanReference",
+      "mode": "Rescale",
+      "parameters": {
+        "backgroundReferenceViewId": "DSG_BN_REF_17",
+        "backgroundLow": 0,
+        "backgroundHigh": 1,
+        "mode": 1,
+        "targetBackground": 0.05000000074505806,
+        "useROI": false,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "skyRGB": [
+        0.18627451432124784,
+        0.1862745151977867,
+        0.18627450876983487
+      ],
+      "sourceMinusSkyRGB": [
+        0.039215686056807336,
+        0.07843137211361467,
+        0.11764705817042198
+      ],
+      "contrastRelativeToInput": [
+        0.9803921514201834,
+        0.9803921514201834,
+        0.9803921514201832
+      ],
+      "zeroSamplesByChannel": [
+        0,
+        0,
+        4
+      ],
+      "unitSamplesByChannel": [
+        4,
+        0,
+        0
+      ],
+      "minByChannel": [
+        0.07843137766502763,
+        0.03921569248475919,
+        0.0
+      ],
+      "maxByChannel": [
+        1.0,
+        0.9901960793623371,
+        0.9705882299059816
+      ],
+      "maxInputOutputDifference": 0.06843137766502763,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    },
+    {
+      "caseID": 18,
+      "reference": "separateCleanReference",
+      "mode": "RescaleAsNeeded",
+      "parameters": {
+        "backgroundReferenceViewId": "DSG_BN_REF_18",
+        "backgroundLow": 0,
+        "backgroundHigh": 1,
+        "mode": 2,
+        "targetBackground": 0.05000000074505806,
+        "useROI": false,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "skyRGB": [
+        0.18627451432124784,
+        0.1862745151977867,
+        0.18627450876983487
+      ],
+      "sourceMinusSkyRGB": [
+        0.039215686056807336,
+        0.07843137211361467,
+        0.11764705817042198
+      ],
+      "contrastRelativeToInput": [
+        0.9803921514201834,
+        0.9803921514201834,
+        0.9803921514201832
+      ],
+      "zeroSamplesByChannel": [
+        0,
+        0,
+        4
+      ],
+      "unitSamplesByChannel": [
+        4,
+        0,
+        0
+      ],
+      "minByChannel": [
+        0.07843137766502763,
+        0.03921569248475919,
+        0.0
+      ],
+      "maxByChannel": [
+        1.0,
+        0.9901960793623371,
+        0.9705882299059816
+      ],
+      "maxInputOutputDifference": 0.06843137766502763,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    },
+    {
+      "caseID": 19,
+      "reference": "separateCleanReference",
+      "mode": "Truncate",
+      "parameters": {
+        "backgroundReferenceViewId": "DSG_BN_REF_19",
+        "backgroundLow": 0,
+        "backgroundHigh": 1,
+        "mode": 3,
+        "targetBackground": 0.05000000074505806,
+        "useROI": false,
+        "roi": [
+          0,
+          0,
+          8,
+          8
+        ]
+      },
+      "skyRGB": [
+        2.682209010451686e-09,
+        3.5762786898541066e-09,
+        0.0
+      ],
+      "sourceMinusSkyRGB": [
+        0.04000000000000001,
+        0.07999999999999999,
+        0.1199999970197678
+      ],
+      "contrastRelativeToInput": [
+        1.0000000000000002,
+        0.9999999999999998,
+        0.9999999751647317
+      ],
+      "zeroSamplesByChannel": [
+        4,
+        4,
+        956
+      ],
+      "unitSamplesByChannel": [
+        0,
+        0,
+        0
+      ],
+      "minByChannel": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "maxByChannel": [
+        0.830000002682209,
+        0.8200000035762787,
+        0.7999999970197678
+      ],
+      "maxInputOutputDifference": 0.20000000298023224,
+      "inputHistoryIndex": 0,
+      "finalHistoryIndex": 1,
+      "reopenedPixelDifference": 0
+    }
+  ],
+  "emptyEligibleReferenceCases": [
+    {
+      "mode": "TargetBackground",
+      "documentedBoundsEligibleSamplesPerChannel": [
+        0,
+        0,
+        0
+      ],
+      "successfulReturn": true,
+      "pixelChange": 0.05000000074505806
+    },
+    {
+      "mode": "Rescale",
+      "documentedBoundsEligibleSamplesPerChannel": [
+        0,
+        0,
+        0
+      ],
+      "successfulReturn": true,
+      "pixelChange": 0.01
+    },
+    {
+      "mode": "RescaleAsNeeded",
+      "documentedBoundsEligibleSamplesPerChannel": [
+        0,
+        0,
+        0
+      ],
+      "successfulReturn": true,
+      "pixelChange": 0.0
+    },
+    {
+      "mode": "Truncate",
+      "documentedBoundsEligibleSamplesPerChannel": [
+        0,
+        0,
+        0
+      ],
+      "successfulReturn": true,
+      "pixelChange": 0.0
+    }
+  ],
+  "referenceComparisons": [
+    {
+      "mode": "TargetBackground",
+      "referenceComparedToClean": "wholeSelf",
+      "exactOutputEquality": true
+    },
+    {
+      "mode": "TargetBackground",
+      "referenceComparedToClean": "separateCleanReference",
+      "exactOutputEquality": true
+    },
+    {
+      "mode": "Rescale",
+      "referenceComparedToClean": "wholeSelf",
+      "exactOutputEquality": true
+    },
+    {
+      "mode": "Rescale",
+      "referenceComparedToClean": "separateCleanReference",
+      "exactOutputEquality": true
+    },
+    {
+      "mode": "RescaleAsNeeded",
+      "referenceComparedToClean": "wholeSelf",
+      "exactOutputEquality": true
+    },
+    {
+      "mode": "RescaleAsNeeded",
+      "referenceComparedToClean": "separateCleanReference",
+      "exactOutputEquality": true
+    },
+    {
+      "mode": "Truncate",
+      "referenceComparedToClean": "wholeSelf",
+      "exactOutputEquality": true
+    },
+    {
+      "mode": "Truncate",
+      "referenceComparedToClean": "separateCleanReference",
+      "exactOutputEquality": true
+    }
+  ],
+  "wholeReferenceUnweightedArithmeticHypothesis": {
+    "eligibleAllByDocumentedBounds": true,
+    "channelArithmeticMeans": [
+      0.12531250000000005,
+      0.1676171875,
+      0.20988281250000002
+    ],
+    "maximumHypothesisOutputDifference": 0.009882809519767832,
+    "hypothesisRejectedForThisFixture": true,
+    "internalEstimatorIdentified": false
+  },
+  "findings": [
+    "Four emptyeligible-reference cases stillreturntrue;TargetBackground andRescale modifyinput,RescaleAsNeeded andTruncate leave thisfixture unchanged. Compatible withzero-background fallback,but internalcause unproved.",
+    "CleanROI,wholeview andseparatecleanreference yield exactsame outputs foreachmode onthisfixture. Direct all-bound-eligible arithmeticmean model doesnotexplain wholeview TargetBackground;median/robustsampling/ROI implementation notisolated.",
+    "ContaminatedROI plusTruncate almosterases patchcontrast;TargetBackground clipschannels asymmetrically. Rescale modes alterglobal contrast scale;reference/mode provenance required."
+  ],
+  "protocolSha256": "29c58ecd364efe39ec99a3201969c2c32a9927ec14a21df93c87e9a057c4d6c6",
+  "receiptSha256": "f592221d593102ac0bf1c5e16226362832aa96eaa5f6b99f414a4fb8072954dd",
+  "limits": [
+    "One deterministic mathematical RGBfixture;zero independentnoise fields.",
+    "Processnumeric/reference/mode contracts only;no colorresponse calibration,realcamera,scientificworkflowadmission orimage-qualitypreference.",
+    "Document claim aboutneutralization asprecondition doesnotestablishuniversal necessity forallcolorcalibrationmethods.",
+    "Emptyeligible reference outcome notassumed;successalone doesnotprovevalidskymeasurement.",
+    "Wholeview equality doesnotprove wholeviewreference suitability or identify internalestimator.",
+    "One fixturecontainsdarkpixels;RescaleAsNeeded positive-only boundary cases untested.",
+    "Success,gray appearance andsaved/reopen integrity do notestablish validreference orscientificcolor calibration."
+  ],
+  "newIndependentNoiseFields": 0,
+  "modelTrainingPerformed": false,
+  "activatedInPortal": false,
+  "completeStudy": false,
+  "canonicalIntegration": "PENDING"
+}

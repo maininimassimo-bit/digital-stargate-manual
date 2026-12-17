@@ -1,0 +1,140 @@
+{
+  "schema": "BKL046_N11B_NEARBY_UVES_GIRAFFE_SPECTROSCOPIC_REFERENCE_V1",
+  "queries": {
+    "aperture": {
+      "rows": 0,
+      "sha256": "60e133ced9606543562a691b0c3e1bfa9b6115e6a36b4b762ae1043856a52525",
+      "instrumentNames": []
+    },
+    "vicinity": {
+      "rows": 115,
+      "sha256": "22afe5a5eae5dbe6c14c1216ca2f079ccf5170977cea22e61f4ce2617c7234cf",
+      "instrumentNames": [
+        "FEROS",
+        "GIRAFFE",
+        "UVES",
+        "XSHOOTER"
+      ]
+    },
+    "products": {
+      "rows": 3,
+      "sha256": "cfbdac7d559408a480c4c07a47bc5d4673e4a89ab3bfceabbf00a4b6074717c4",
+      "instrumentNames": [
+        "GIRAFFE",
+        "UVES"
+      ]
+    }
+  },
+  "spectrumSha256": "859eed2f05cd5725760cce59b277f366d45023fe5de3d952bd09420d44fac4a4",
+  "spectrumMetadata": {
+    "instrument": "GIRAFFE",
+    "productId": "ADP.2019-01-31T23:53:46.422",
+    "target": "t30",
+    "program": "072.C-0348(A)",
+    "wavelengthMedium": "air",
+    "spectralFrame": "HELIOCEN",
+    "fluxCalibration": "UNCALIBRATED",
+    "apertureArcsec": 1.2024
+  },
+  "scienceCenterDegrees": [
+    74.2,
+    -66.405
+  ],
+  "giraffeOffsetArcsec": 11.032859389778238,
+  "publicationSlitOffsetArcsec": 20.967092955010784,
+  "publicationSlitHalfDiagonalBoundArcsec": 4.981214711292819,
+  "matchedToScienceAperture": false,
+  "lineIntegrals": {
+    "NII6548": [
+      {
+        "halfWindowNm": 0.07,
+        "areaAduNm": 8.2725050518677,
+        "measurementErrorIgnoringContinuum": 0.10813630967453153,
+        "lineCentroidNm": 655.4640192128811,
+        "apparentVelocityKmPerS": 301.72187093695015
+      },
+      {
+        "halfWindowNm": 0.1,
+        "areaAduNm": 9.427400241977757,
+        "measurementErrorIgnoringContinuum": 0.12492524361696353,
+        "lineCentroidNm": 655.4551944926372,
+        "apparentVelocityKmPerS": 297.68160769360696
+      },
+      {
+        "halfWindowNm": 0.14,
+        "areaAduNm": 11.514112615818004,
+        "measurementErrorIgnoringContinuum": 0.14207332282296026,
+        "lineCentroidNm": 655.4358496851487,
+        "apparentVelocityKmPerS": 288.8248833458355
+      }
+    ],
+    "Halpha": [
+      {
+        "halfWindowNm": 0.07,
+        "areaAduNm": 685.3986135418295,
+        "measurementErrorIgnoringContinuum": 0.9840340933965944,
+        "lineCentroidNm": 656.934529820261,
+        "apparentVelocityKmPerS": 298.5357052731097
+      },
+      {
+        "halfWindowNm": 0.1,
+        "areaAduNm": 711.9142979919052,
+        "measurementErrorIgnoringContinuum": 1.0006309410929197,
+        "lineCentroidNm": 656.9348371387622,
+        "apparentVelocityKmPerS": 298.6760899084912
+      },
+      {
+        "halfWindowNm": 0.14,
+        "areaAduNm": 715.288336440706,
+        "measurementErrorIgnoringContinuum": 1.003604767460764,
+        "lineCentroidNm": 656.9350551379791,
+        "apparentVelocityKmPerS": 298.77567304604275
+      }
+    ],
+    "NII6583": [
+      {
+        "halfWindowNm": 0.07,
+        "areaAduNm": 24.97628846106009,
+        "measurementErrorIgnoringContinuum": 0.17517393219780253,
+        "lineCentroidNm": 659.0025016137582,
+        "apparentVelocityKmPerS": 299.40840277898377
+      },
+      {
+        "halfWindowNm": 0.1,
+        "areaAduNm": 25.943311439317213,
+        "measurementErrorIgnoringContinuum": 0.18646011527785974,
+        "lineCentroidNm": 659.0022352461649,
+        "apparentVelocityKmPerS": 299.28710620117926
+      },
+      {
+        "halfWindowNm": 0.14,
+        "areaAduNm": 26.18854139820302,
+        "measurementErrorIgnoringContinuum": 0.1970012865627011,
+        "lineCentroidNm": 659.002048116848,
+        "apparentVelocityKmPerS": 299.20189258536317
+      }
+    ]
+  },
+  "uncalibratedRatios": [
+    {
+      "halfWindowNm": 0.07,
+      "nii6583OverHalphaCountRatio": 0.03644052959487903,
+      "niiDoubletOverHalphaCountRatio": 0.04851015577798311,
+      "nii6583Over6548CountRatio": 3.0191928931395626
+    },
+    {
+      "halfWindowNm": 0.1,
+      "nii6583OverHalphaCountRatio": 0.03644162157228117,
+      "niiDoubletOverHalphaCountRatio": 0.049683946201200126,
+      "nii6583Over6548CountRatio": 2.7519051672165573
+    },
+    {
+      "halfWindowNm": 0.14,
+      "nii6583OverHalphaCountRatio": 0.0366125659597889,
+      "niiDoubletOverHalphaCountRatio": 0.05270972850141866,
+      "nii6583Over6548CountRatio": 2.274473272236837
+    }
+  ],
+  "physicalFluxQualified": false,
+  "nativeExecutions": 0
+}

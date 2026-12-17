@@ -1,0 +1,7 @@
+# BKL-046 — verifica sintetica del campionamento GaiaXPy
+
+Questo dossier trasferisce i due rapporti storici originali, protocollo e risultato, agli ordinali 673 e 682 della conoscenza v1.146. Il caso usa coefficienti artificiali, due bande e tre campioni per banda. I file sono stati riletti dal fascicolo storico e sono accompagnati dal programma originale e dalle tre sorgenti upstream fissate, con l’intero LICENSE BSD 3-Clause. La licenza riguarda i file upstream. [Licenza del commit GaiaXPy verificato](https://github.com/gaia-dpci/GaiaXPy/blob/349e9a435d81de50b4c09bc4afb14548acc2c9ac/LICENSE)
+
+Per ripetere la verifica usare Python 3.12 con NumPy 2.3.5 e avviare `verifica.py`. Il programma controlla gli SHA-256 prima del calcolo. Esegue soltanto la parte numerica del programma originale, senza scaricare o riscrivere gli ingressi. L’opzione `--verify-upstream` verifica anche che le sorgenti e la licenza coincidano con il commit remoto.
+
+Il ricalcolo riproduce esattamente i valori JSON storici. Nel caso artificiale, la covarianza restituita dal percorso `with_correlation=True` ha un’asimmetria massima di 3,0928428426 e uno scarto massimo di 3,9700282222 fra diagonale ed errori marginali al quadrato. La propagazione lineare con pesi applicati a entrambi gli assi produce una matrice simmetrica con diagonale coerente. L’evidenza riguarda quel percorso nel commit fissato e i coefficienti sintetici del protocollo. Le prove su dati del catalogo, sulla propagazione fisica e su PixInsight restano distinte.

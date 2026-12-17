@@ -1,0 +1,17 @@
+{
+  "schema": "BKL046_DECAM_NGC2207_SKYSUB_SCALE_V1",
+  "archiveZeroPoints": "d9a880a326ab2e595001225d860fdd48e393ac32d72f62ba618141f8894cb03d",
+  "photometryResult": "69a82aaae6d5efb3a8a31a4fd63d278e7ce478f73c59ec5c87cf2024d465dc09",
+  "photometryPlan": "97e83727972fff76332fe31de3e2f95ec52c3ef5c3b32f8e92090ccbaa58ef7c",
+  "fitsResult": "a1e1f01b10d2c678a67b8179b019442f8899ca3884d207c077685f096cad4bfb",
+  "hduParser": "ff150e55365866c63fe3c3bccaa87616d07bdb442dfa30a8e8c8e5cfe0bb1b86",
+  "downloader": "143458be18e54d76f8c6a085190264a6fdc54e46dcd7bff22e0119b13c7e717e",
+  "targetNight": "2022-01-22",
+  "controlNight": "2021-11-22",
+  "selection": "Compare the archive sky-subtracted science product with the exact native-grid InstCal exposure in each band and each of four detectors. Use the same frozen 590 stellar apertures and the common InstCal DQ mask, only after matching WCS and shape. Require both primary calibration values to match the already pinned v446 primary header. No resampled product.",
+  "geometryTolerancePixels": 0.01,
+  "medianMagnitudeTolerance": 0.005,
+  "p90AbsoluteMagnitudeTolerance": 0.01,
+  "minimumPairedFraction": 0.9,
+  "criterion": "Assess equivalence for all target and control CCD-band cells. Compare original and sky-subtracted F5 instrumental magnitudes with the same background annulus and saturation/DQ cuts. Report unit keywords and support. This is a relative aperture-scale check; an absent unit keyword is not evidence of physical unit identity."
+}

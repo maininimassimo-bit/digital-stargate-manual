@@ -1,0 +1,60 @@
+{
+  "actualR4GuardianCodeUsed": true,
+  "canonicalRegistryUnchanged": true,
+  "cases": [
+    {
+      "case": "valid",
+      "exitCode": 0,
+      "isolatedReleaseObserved": true,
+      "ordinaryWitnessClose": true,
+      "originalRecordsPreserved": true,
+      "qtChildCreated": true,
+      "retained": false,
+      "scriptReadVerified": true
+    },
+    {
+      "case": "recordDrift",
+      "exitCode": 13,
+      "isolatedReleaseObserved": false,
+      "ordinaryWitnessClose": false,
+      "originalRecordsPreserved": true,
+      "qtChildCreated": false,
+      "retained": true,
+      "scriptReadVerified": false
+    },
+    {
+      "case": "wrongTitle",
+      "exitCode": 13,
+      "isolatedReleaseObserved": false,
+      "ordinaryWitnessClose": false,
+      "originalRecordsPreserved": true,
+      "qtChildCreated": true,
+      "retained": true,
+      "scriptReadVerified": false
+    },
+    {
+      "case": "wrongSource",
+      "exitCode": 13,
+      "isolatedReleaseObserved": false,
+      "ordinaryWitnessClose": false,
+      "originalRecordsPreserved": true,
+      "qtChildCreated": true,
+      "retained": true,
+      "scriptReadVerified": false
+    },
+    {
+      "case": "earlyRelease",
+      "exitCode": 13,
+      "isolatedReleaseObserved": false,
+      "ordinaryWitnessClose": false,
+      "originalRecordsPreserved": true,
+      "qtChildCreated": false,
+      "retained": true,
+      "scriptReadVerified": false
+    }
+  ],
+  "isolatedRegistry": true,
+  "nativePjsrVerified": false,
+  "pixInsightStarted": false,
+  "schema": "BKL046_MARS_PJSR_R4_ENTRY_AND_CLOSE_REPLAY_V1"
+}

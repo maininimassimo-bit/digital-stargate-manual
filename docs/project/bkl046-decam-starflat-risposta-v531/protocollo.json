@@ -1,0 +1,7 @@
+{
+  "schema": "BKL046_DECAM_STARFLAT_HELD_RESPONSE_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "method": "Keep v528 response, cuts, regions and checkerboard splits. Compare inverse archived master alone with additional multiplication or division by the exact archived star flat under four full-array axis orientations. Block medians require at least 231 finite positive star-flat pixels. Use the same support for all hypotheses. Choose one star-flat hypothesis per pose and split by central training P95 only after independent scalar fit per amplifier and hypothesis; evaluate the chosen hypothesis and master-only on held central and 16-64-pixel blocks.",
+  "criterion": "Operational support requires the same hypothesis for all 12 training fits and at least 10 percent relative held P95 reduction in both regions for every fit. If unsupported report associations and avoid claiming geometric transfer or physical isolation.",
+  "limits": "Candidate models on fixed raw-to-InstCal response and existing pipeline outputs. They are not independent reprocessing of the pipeline and cannot determine the applied correction by themselves."
+}

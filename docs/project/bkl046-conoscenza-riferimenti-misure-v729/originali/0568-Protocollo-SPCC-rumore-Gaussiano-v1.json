@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "createdUtc": "2026-10-14T10:14:51.396971+00:00",
+  "status": "FROZEN_BEFORE_INPUT_AND_NATIVE_RESULTS",
+  "knowledgeParent": {
+    "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.137.json",
+    "sha256": "1f14f53d173317b30d9a46a4c8551995c1f2bbce9cf02f3642dc72e9552dd719"
+  },
+  "registryParentSha256": "eb35322f1680aca8dc161516b379e03222051dadb107c5eec8082e0acb4cc5f6",
+  "parentInputs": [
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\spcc-controlled-input-v1\\truth.json",
+      "sha256": "5ab6d2ce633f6004c6cc249849df8f6c26c53f342f31d323b3811621df260e0d"
+    },
+    {
+      "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\spcc-controlled-input-v1\\pixels-rgb.npy",
+      "sha256": "7132c60975b4ded3d9f5c04a9c007a853c0cf6bee98f2bbc514390782daeaabd"
+    }
+  ],
+  "nativeExecutableSha256": "1a3317eda896317cebe840ca77b9fdbc382b55a587923a988906fdef29c75709",
+  "cases": [
+    {
+      "id": "low-development-1",
+      "sigma": 0.0003,
+      "seed": 17060000,
+      "split": "development",
+      "regime": "low"
+    },
+    {
+      "id": "low-development-2",
+      "sigma": 0.0003,
+      "seed": 17060001,
+      "split": "development",
+      "regime": "low"
+    },
+    {
+      "id": "low-development-3",
+      "sigma": 0.0003,
+      "seed": 17060002,
+      "split": "development",
+      "regime": "low"
+    },
+    {
+      "id": "low-development-4",
+      "sigma": 0.0003,
+      "seed": 17060003,
+      "split": "development",
+      "regime": "low"
+    },
+    {
+      "id": "low-verification-1",
+      "sigma": 0.0003,
+      "seed": 17060100,
+      "split": "verification",
+      "regime": "low"
+    },
+    {
+      "id": "low-verification-2",
+      "sigma": 0.0003,
+      "seed": 17060101,
+      "split": "verification",
+      "regime": "low"
+    },
+    {
+      "id": "low-verification-3",
+      "sigma": 0.0003,
+      "seed": 17060102,
+      "split": "verification",
+      "regime": "low"
+    },
+    {
+      "id": "low-verification-4",
+      "sigma": 0.0003,
+      "seed": 17060103,
+      "split": "verification",
+      "regime": "low"
+    },
+    {
+      "id": "high-development-1",
+      "sigma": 0.001,
+      "seed": 17061000,
+      "split": "development",
+      "regime": "high"
+    },
+    {
+      "id": "high-development-2",
+      "sigma": 0.001,
+      "seed": 17061001,
+      "split": "development",
+      "regime": "high"
+    },
+    {
+      "id": "high-development-3",
+      "sigma": 0.001,
+      "seed": 17061002,
+      "split": "development",
+      "regime": "high"
+    },
+    {
+      "id": "high-development-4",
+      "sigma": 0.001,
+      "seed": 17061003,
+      "split": "development",
+      "regime": "high"
+    },
+    {
+      "id": "high-verification-1",
+      "sigma": 0.001,
+      "seed": 17061100,
+      "split": "verification",
+      "regime": "high"
+    },
+    {
+      "id": "high-verification-2",
+      "sigma": 0.001,
+      "seed": 17061101,
+      "split": "verification",
+      "regime": "high"
+    },
+    {
+      "id": "high-verification-3",
+      "sigma": 0.001,
+      "seed": 17061102,
+      "split": "verification",
+      "regime": "high"
+    },
+    {
+      "id": "high-verification-4",
+      "sigma": 0.001,
+      "seed": 17061103,
+      "split": "verification",
+      "regime": "high"
+    }
+  ],
+  "plannedImageCalls": 16,
+  "plannedNewIndependentNoiseImages": 16,
+  "independentAstronomicalScenes": 0,
+  "generator": "NumPy Generator(PCG64(seed)).normal(0,sigma,shape), independently across all channels and pixels; add to parent Float32 promoted toFloat64, then castFloat32. No clipping.",
+  "nativeParameters": "Gaussian0 growth1.25, original SPCC controlled response/configuration; neutralizeBackgroundfalse; no parameter tuning.",
+  "frozenPrimaryMetrics": [
+    "Native successful return and exact input/output reopen fraction on all planned attempts, failures retained.",
+    "Uniform gain estimates from all finite nonsaturated pixelpairs, comparedwith known [1,.7/1.1,.7/.9]; absolute relative error <=.01 is prespecified limited-domain criterion. Report each call and empirical success fractions without universal admission.",
+    "CSV inclusion counts and identity association; per-star R/G and B/G relative-error distributions on all exported identities and common identities separately. Missing identities never imputed as correct."
+  ],
+  "verificationRules": [
+    "Development and verification inputs fixed in advance. No tuning before verification. Any future tuning requires new independent verification seeds.",
+    "Count images once, not 3channels, source rows, CSVrows or repeated process calls.",
+    "Retain failed returns and all omitted-source counts. Report denominator16 total and8 heldout, 4heldout perregime.",
+    "No coverage or native uncertainty validation: this tests errors/selection under imposed independent Gaussiannoise, not pipeline variance estimates."
+  ],
+  "limits": [
+    "One same-catalog deterministic star scene, point-sampled sigma2 Gaussian; no external astronomicaltruth, pixel-integrated optics, blending, spatialPSF, saturation or narrowband.",
+    "Only two additive independent homoscedastic Gaussian regimes; no Poisson/read/referencecorrelation model in thisincrement.",
+    "Eight heldout images are insufficient for broad statisticalcalibration or workflow selection.",
+    "CSVmembership neednot equal finalrobust-regression weights."
+  ],
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "modelWeightsUpdated": false
+}

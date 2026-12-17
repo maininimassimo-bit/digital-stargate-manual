@@ -1,0 +1,7 @@
+# BKL-046 MARS · Lettore dei record R4 per Orion/M20
+
+Il nuovo lettore apre insieme i tre record di R4 con accesso in lettura e impedisce la scrittura concorrente durante lo snapshot. Verifica l'identità della directory, le impronte dei record, l'assenza del rilascio e le identità del custode e del padre tramite handle Windows. Il lettore rifiuta l'operazione grafica che risulta ancora trattenuta nel registro canonico.
+
+La catena di replica usa il lettore durante lo scambio sulla pipe e per fornire al firmatario i record di ammissione verificati. Solo il caso valido con uscita a zero ha rilasciato la prenotazione della replica. Sei prove dirette su una copia isolata hanno esercitato impronta alterata, directory estranea, PID del chiamante estraneo, ricevuta già presente, sostituzione del record con gli stessi byte e tentativo di apertura in scrittura durante la lettura.
+
+La prova usa record, handle e coordinatore R4 reali in una replica. Firme e osservazioni scientifiche sono fixture. Resta da qualificare il lettore sotto il token ristretto di SCM e integrarlo nel launcher operativo. Il registro canonico riletto era identico. Nessuna nuova prova PixInsight, ammissione canonica o chiusura scientifica.

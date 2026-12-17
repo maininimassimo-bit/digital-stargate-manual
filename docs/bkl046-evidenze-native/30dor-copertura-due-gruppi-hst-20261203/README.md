@@ -1,0 +1,7 @@
+# BKL-046 · Copertura di due gruppi di pose HST a 30 Doradus
+
+Gli header primari DATE-OBS ed EXPSTART delle otto pose F656N archiviate e verificate per SHA-256 identificano tutte le osservazioni come appartenenti al programma 11360 tra il 20 e il 27 ottobre 2009, comprese le quattro riservate del 25 ottobre. Sono due gruppi di lavoro nello stesso programma. Il confronto delle passabande usa EXPSTART ed EXPEND dell’header primario. [Metadati MAST](https://mast.stsci.edu/api/v0/_c_a_o_mfields.html)
+
+Il controllo considera entrambi i chip di ciascuna posa, i pixel DQ zero, la maschera stellare e le due tessere DeMCELS. Richiedendo per ciascun punto almeno due pose valide per gruppo, superano la soglia del 50% sia in apertura sia in anello 8, 3, 2 e 1 aperture su 12 per sfocature rispettivamente 0″, 1,5″, 2,5″ e 3,5″. A 2,5″ con una sola posa valida per gruppo se ne contano 3. La selezione delle pose può differire per pixel. Il conteggio misura esclusivamente il supporto e lascia aperta la replica con una selezione fissa, flussi confrontabili e PSF qualificata. La query MAST per nuove osservazioni non ha risposto entro il limite di tempo e la ricerca esterna non è esaustiva.
+
+Per riprodurre usare verifica.py con gli stessi argomenti del confronto delle aperture e un nuovo output. Lo script ricava il gruppo aggiuntivo dal manifest storico verificato. [Diagnosi di copertura](../30dor-copertura-contrasto-20261203/README.md)

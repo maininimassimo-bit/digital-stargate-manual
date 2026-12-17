@@ -1,0 +1,9 @@
+# BKL-046 — copertura delle calibrazioni di linearità WFI
+
+Due interrogazioni pubbliche ESO TAP coprono il periodo dal 10 settembre al 10 ottobre 2002, con fine esclusa. Le 1.492 righe di calibrazione coincidono tra la ricerca esplicita e il censimento di 2.239 righe grezze. L'ispezione dei campi di template, blocco osservativo, oggetto, filtro e file originale trova 16 corrispondenze, tutte bias di otto controlli giornalieri. Nel risultato non è identificata una sequenza beta-light o di linearità con quei campi. I CSV grezzi, le impronte e la replica byte per byte sono archiviati su H:.
+
+Le coppie di flat già verificate campionano medie locali da circa 4.630 a 19.750 ADU sopra il bias. Anche correggendo il piccolo scarto fra i tempi di esposizione, le differenze mediane entro coppia sono comprese fra 0,50% e 2,78% in valore assoluto. Nei chip 1 e 4 hanno sempre lo stesso segno entro coppia, e le mediane differiscono fra i due chip di meno di 0,020 punti percentuali. Questo è compatibile con una variazione comune di illuminazione o acquisizione. Il flusso incidente non è misurato indipendentemente da questi ingressi e rimane confuso con la risposta del rivelatore.
+
+L'ESO documenta un controllo dedicato con esposizioni beta-light e avverte che nel controllo pubblicato si combinano la risposta del CCD e l'errore dell'otturatore. Le flat contemporanee sostengono la misura di trasferimento già pubblicata, ma lasciano aperte la linearità specifica delle pose, soprattutto sopra il campo effettivamente campionato, e la calibrazione del flusso assoluto.
+
+[Procedura ESO del controllo WFI](https://www.ls.eso.org/sci/facilities/lasilla/instruments/wfi/tecdoc/WeeklyHealthCheck.html). [Manuale dello strumento, sezione 7.5](https://www.ls.eso.org/sci/facilities/lasilla/instruments/wfi/doc/2P2-MAN-ESO-90100-0001/2P2-MAN-ESO-90100-0001_v2.2.pdf#page=123).

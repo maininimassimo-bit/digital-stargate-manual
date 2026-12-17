@@ -1,0 +1,5 @@
+# BKL-046 · Avvio del modello completo del cielo A826
+
+Nel guest Linux, la verifica delle impronte ha accettato tutti i 29 file nell'ordine del manifesto, incluse le tabelle dei 24 IFU. Il registro attesta l'avvio di muse_create_sky con MUSE 2.8.7 e EsoRex 3.13.6. Il riscontro lega l'avvio alle impronte dell'archivio di ingresso e del seed ISO. La convergenza resta da verificare sulle uscite.
+
+Il confronto dei log separa griglia, reiezione cosmica, drizzle, soglie della maschera, rifrazione, numero di slice e convergenza. Nel collaudo con il pilota reale a due IFU, la reiezione cosmica e il drizzle coincidevano con la ricetta storica. La griglia, il numero di slice e l'esito del fit differivano. Il confronto in modalità completa ha respinto il pilota. Il log storico attesta una griglia 320 × 308 × 3801, la sottrazione su 1152 slice e un fit riuscito.

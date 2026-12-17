@@ -1,0 +1,153 @@
+{
+  "schema": "BKL046_VARIABLE15_PROJECTIVE_CFA_FIXTURE_V1",
+  "patterns": [
+    "RGGB",
+    "BGGR",
+    "GRBG",
+    "GBRG"
+  ],
+  "sourceGeometry": [
+    32,
+    32,
+    1
+  ],
+  "expectedOutputGeometry": [
+    64,
+    64,
+    3
+  ],
+  "outputScale": 2,
+  "dropShrink": 1,
+  "processOriginPx": [
+    0.5,
+    0.5
+  ],
+  "kernelGridSize": 16,
+  "geometricConditions": [
+    "translation",
+    "projective"
+  ],
+  "transforms": {
+    "translation": [
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "0",
+        "1",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "1",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "0",
+        "1",
+        "0",
+        "1",
+        "1",
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "projective": [
+      [
+        "1",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "1.012",
+        "0.031",
+        "1.21",
+        "-0.018",
+        "0.982",
+        "-0.93",
+        "0.0014",
+        "-0.0009",
+        "1"
+      ],
+      [
+        "1.012",
+        "0.031",
+        "0.66",
+        "-0.018",
+        "0.982",
+        "-0.26",
+        "0.0014",
+        "-0.0009",
+        "1"
+      ],
+      [
+        "0.997",
+        "-0.017",
+        "1",
+        "0.012",
+        "1.013",
+        "0.88",
+        "-0.0006",
+        "0.0008",
+        "1"
+      ]
+    ]
+  },
+  "kernels": [
+    [
+      "Square",
+      false
+    ],
+    [
+      "Variable15",
+      false
+    ],
+    [
+      "Variable15",
+      true
+    ]
+  ],
+  "scenes": [
+    "flat",
+    "blueImpulse",
+    "spatialGradient"
+  ],
+  "controls": {
+    "supportWeightGuard": 1e-7,
+    "singleColorLeakageAbsoluteTolerance": 0.000001,
+    "flatAbsoluteTolerance": 0.000001,
+    "geometryDiscriminatesDirectionAndOrigin": "Require the reviewed Square oracle before a native geometry claim",
+    "retainAllCases": true
+  },
+  "scope": "Finite technical fixture. No empirical noise, weighting, rejection, distortion spline or local normalization qualification.",
+  "requiresReviewedAbsolutePathBinding": true,
+  "gate": "Canonical R4 admission before PixInsight startup"
+}

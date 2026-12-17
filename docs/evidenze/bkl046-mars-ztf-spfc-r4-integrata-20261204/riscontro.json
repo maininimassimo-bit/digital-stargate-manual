@@ -1,0 +1,136 @@
+{
+  "actualOriginalParentExit": true,
+  "actualTerminalFramingAndReadback": true,
+  "canonicalAdmissionRequested": false,
+  "canonicalHistoricalOperationRejected": true,
+  "canonicalStateIdentical": true,
+  "cases": {
+    "alteredXISF": {
+      "exitCode": 0,
+      "m20ConsentSent": false,
+      "readerDirectNegative": 0,
+      "readerNegativeCases": 0,
+      "readerVerified": false,
+      "releaseReceiptVerified": false,
+      "replicaReservationRetained": true,
+      "signedFixturePermitConsumed": false,
+      "terminal": "ZTF_XISF_TREATMENT_PIXELS",
+      "verifiedSpfcArtifacts": [
+        "calibratedImage"
+      ]
+    },
+    "diagnosticMissing": {
+      "exitCode": 0,
+      "m20ConsentSent": true,
+      "readerDirectNegative": 0,
+      "readerNegativeCases": 0,
+      "readerVerified": false,
+      "releaseReceiptVerified": false,
+      "replicaReservationRetained": true,
+      "signedFixturePermitConsumed": false,
+      "terminal": "INCONCLUSIVE_MISSING_DIAGNOSTIC",
+      "verifiedSpfcArtifacts": [
+        "calibratedImage",
+        "before",
+        "after"
+      ]
+    },
+    "foreignTerminal": {
+      "exitCode": 0,
+      "m20ConsentSent": true,
+      "readerDirectNegative": 0,
+      "readerNegativeCases": 0,
+      "readerVerified": false,
+      "releaseReceiptVerified": false,
+      "replicaReservationRetained": true,
+      "signedFixturePermitConsumed": false,
+      "terminal": "M20_TERMINAL_CLAIM_SCOPE",
+      "verifiedSpfcArtifacts": [
+        "calibratedImage"
+      ]
+    },
+    "m20SpfcMissing": {
+      "exitCode": 0,
+      "m20ConsentSent": true,
+      "readerDirectNegative": 0,
+      "readerNegativeCases": 0,
+      "readerVerified": false,
+      "releaseReceiptVerified": false,
+      "replicaReservationRetained": true,
+      "signedFixturePermitConsumed": false,
+      "terminal": "SPFC_XISF_PROPERTY_SCOPE",
+      "verifiedSpfcArtifacts": [
+        "calibratedImage"
+      ]
+    },
+    "nonZeroExit": {
+      "exitCode": 17,
+      "m20ConsentSent": true,
+      "readerDirectNegative": 6,
+      "readerNegativeCases": 8,
+      "readerVerified": true,
+      "releaseReceiptVerified": false,
+      "replicaReservationRetained": true,
+      "signedFixturePermitConsumed": true,
+      "terminal": "NO_COVERAGE_EVIDENCE_READY_FOR_REVIEW",
+      "verifiedSpfcArtifacts": [
+        "calibratedImage",
+        "before",
+        "after"
+      ]
+    },
+    "normal": {
+      "exitCode": 0,
+      "m20ConsentSent": true,
+      "readerDirectNegative": 6,
+      "readerNegativeCases": 8,
+      "readerVerified": true,
+      "releaseReceiptVerified": true,
+      "replicaReservationRetained": false,
+      "signedFixturePermitConsumed": true,
+      "terminal": "NO_COVERAGE_EVIDENCE_READY_FOR_REVIEW",
+      "verifiedSpfcArtifacts": [
+        "calibratedImage",
+        "before",
+        "after"
+      ]
+    },
+    "orionSpfcMissing": {
+      "exitCode": 0,
+      "m20ConsentSent": false,
+      "readerDirectNegative": 0,
+      "readerNegativeCases": 0,
+      "readerVerified": false,
+      "releaseReceiptVerified": false,
+      "replicaReservationRetained": true,
+      "signedFixturePermitConsumed": false,
+      "terminal": "SPFC_XISF_PROPERTY_SCOPE",
+      "verifiedSpfcArtifacts": []
+    },
+    "receiptReadMissing": {
+      "exitCode": 0,
+      "m20ConsentSent": true,
+      "readerDirectNegative": 0,
+      "readerNegativeCases": 0,
+      "readerVerified": false,
+      "releaseReceiptVerified": false,
+      "replicaReservationRetained": true,
+      "signedFixturePermitConsumed": false,
+      "terminal": "ZTF_ORION_RECEIPT_TIMEOUT",
+      "verifiedSpfcArtifacts": [
+        "calibratedImage",
+        "before",
+        "after"
+      ]
+    }
+  },
+  "fixtureInventorySimulated": true,
+  "guardianHandleObserved": true,
+  "installedCoordinatorSha256": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335",
+  "nativeExecutions": 0,
+  "originalR4ReadProviderUsed": true,
+  "pinnedIntegratedChain": "d4b3158c86c403c7876e8a1ccd032fc4c94bb9e50ebcc316e786149a95bae853",
+  "replicaReservationBoundToPipe": true,
+  "schema": "BKL046_MARS_ZTF_R4_REPLICA_RELEASE_FIXTURE_V1",
+  "scientificClosures": 0
+}

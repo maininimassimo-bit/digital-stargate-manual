@@ -1,0 +1,7 @@
+# BKL-051 F06 · Collegamento tra gli header XISF e la telemetria
+
+Il controllo usa il lettore XISF già fissato. Oltre all’inventario dei blocchi, confronta configurazione della 695A-M, tipo DARK, geometria e profondità, durata, impronta dell’header e ora di inizio dell’esposizione. Richiede che il contenitore contenga interamente l’attachment UInt16 atteso. Verifica gli stream originali con SHA-256 e rilegge l’identità dei file per rilevare modifiche durante il controllo.
+
+Il tempo monotono è riferito all’inizio UTC della sessione registrata. Il piano dichiara headerTimeToleranceMs e ogni sessione espone l’impronta dell’attestazione di allineamento degli orologi. Il collegamento calcola lo scarto fra il tempo previsto e DATE-OBS. Accetta TIMESYS=UTC o la convenzione predefinita UTC per date recenti. L’attestazione della sincronizzazione e del seriale vanno verificate esternamente. [Standard FITS NASA, DATE-OBS](https://fits.gsfc.nasa.gov/standard21b/fits_standard21b.pdf#page=32)
+
+Per eseguire il controllo usare incrocia.py con il rapporto del disegno, il piano, il registro JSON, la cartella degli originali e una destinazione nuova. I casi di collaudo usano contenitori XISF completi a dati sintetici con file sparsi. Gli scarti del test non misurano il comportamento temporale del sensore reale. Nessuna prova PixInsight è stata eseguita.

@@ -1,0 +1,7 @@
+# Sensibilità del contrasto N11B all’origine della griglia Drizzle
+
+Il modello del testimone XDRZ colloca il centro del pixel rivelatore 16, alla scala 2, all’indice continuo 32,5. Il modello dell’oracolo N11B lo colloca invece su un campione della griglia. Se la prima convenzione fosse confermata in PixInsight, un semplice ritaglio di pixel interi lascerebbe uno scarto di mezzo pixel di uscita per asse, pari a 0,0125 arcsec. La replica PJSR precedente esercita un ritaglio intero e rimane un collaudo del percorso di acquisizione.
+
+Su otto casi, con i medesimi XISF, XDRZ e maschere DQ, lo studio riproduce l’oracolo a scarto zero e prova otto scarti frazionari per caso. Per i quattro scarti diagonali compatibili con l’ipotesi a due assi, 16 confronti su 32 superano 0,03 punti percentuali anche ricalcolando le aree di intersezione delle aperture. Con pixfrac 0,7 il segno del contrasto si inverte nei quattro casi; lo scarto massimo è 7,969 punti percentuali. Con pixfrac 1, tutti i casi diagonali rimangono entro la soglia.
+
+Il testimone nativo deve distinguere anche la fase subpixel, con un controllo asimmetrico a spostamento frazionario. Se conferma la convenzione a 32,5, occorre congelare un oracolo con le coordinate misurate oppure qualificare matrici che compensino la fase prima dell’integrazione. Un ritaglio seguito dal confronto con l’oracolo attuale non soddisfa il criterio. Le due ripetizioni offline hanno prodotto lo stesso rapporto. Nessuna prova nativa, ammissione o chiusura scientifica è attribuita a questo risultato.

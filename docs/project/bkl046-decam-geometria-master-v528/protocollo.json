@@ -1,0 +1,7 @@
+{
+  "schema": "BKL046_DECAM_S12_ARCHIVED_MASTER_ALIGNMENT_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "mode": "Score all four orientations and integer offsets 0 through 8 in both axes between each of three archived master flats and the two same-night raw dome exposures. Use raw overscan correction before computing five-point Laplacian features.",
+  "criterion": "Across each independent exposure and each of four interior quadrants, require the same best geometry as the historical S12 result dx=4, dy=4 without flips, correlation at least 0.30 and margin at least 0.10 over the runner-up. Separately report the same criterion for four peripheral strips at array distances 20 to 59 master pixels, excluding corners.",
+  "scope": "A correspondence test. Dome exposures may have contributed to the master, so do not treat scores as calibration independence. The verified model is integer cropping and orientation only."
+}

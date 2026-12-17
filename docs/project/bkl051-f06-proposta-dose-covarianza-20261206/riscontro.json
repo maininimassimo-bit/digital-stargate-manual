@@ -1,0 +1,36 @@
+{
+  "schema": "BKL051_F06_EQUAL_DURATION_LAG_DOSE_FIXTURE_V1",
+  "verifierSha256": "52c4e12ef61bfd0cf7a2ddc421893462f84859dfeb3960d7333c0b0c76481f6b",
+  "positiveRuns": {
+    "monotone": {
+      "horizontal1": "POSITIVE",
+      "horizontal2": "NEGATIVE",
+      "vertical1": "UNRESOLVED"
+    },
+    "dark-only": {
+      "horizontal1": "UNRESOLVED",
+      "horizontal2": "UNRESOLVED",
+      "vertical1": "UNRESOLVED"
+    },
+    "opposing": {
+      "horizontal1": "UNRESOLVED",
+      "horizontal2": "UNRESOLVED",
+      "vertical1": "UNRESOLVED"
+    }
+  },
+  "rejections": {
+    "ACQUISITION_SETTINGS_DIFFER": true,
+    "SOURCE_FRAME_REUSED": true,
+    "COUNTERBALANCED_DOSE_ORDER": true,
+    "MONITOR_BINDING_DIFFERS": true,
+    "MONITOR_ORIGINAL_REUSED": true,
+    "DARK_DOSE_NOT_ZERO": true,
+    "DOSE_BANDS_OVERLAP": true,
+    "INTERVAL_REVERSED": true,
+    "FINITE_VALUES_REQUIRED": true
+  },
+  "sourceFixturesSynthetic": true,
+  "endToEndSourceAuthenticationVerified": false,
+  "physicalGainQualified": false,
+  "admissionRequested": false
+}

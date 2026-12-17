@@ -1,0 +1,7 @@
+# BKL-046 · Calibrazioni Gemini e traccia grezza di NGC 1850
+
+Il CADC ha restituito otto calibrazioni della sequenza GS-2024B-Q-401-51. Per ciascuna configurazione B600 di 510 e 520 nm sono stati acquisiti due archi CuAr e due flat QH, prima e dopo le pose scientifiche. Le intestazioni concordano con strumento, rivelatore, fenditura da 2″ e lunghezza d'onda centrale delle rispettive pose. I FITS e le impronte sono conservati su H. [Calibrazioni GMOS](https://www2.gemini.edu/instrumentation/gmos/calibrations) · [Riduzione spettroscopica Gemini](https://www2.gemini.edu/instrumentation/gmos/data-reduction)
+
+La riduzione diagnostica dell'overscan trova una traccia brillante ripetibile in dieci amplificatori per ciascuna delle due esposizioni. La traccia cade in mediana 13,48 pixel binati oltre la riga nominale di Gaia 617, circa 2,15″. Questa differenza richiede una registrazione astrometrica dai dati. Sono stati acquisiti anche i quattro FITS dei due puntamenti adiacenti per misurare come cambia la traccia al variare della posizione della fenditura. Due riletture della traccia grezza producono lo stesso rapporto.
+
+Restano da verificare l'identificazione della traccia, la soluzione degli archi, la copertura di F656N e F673N e i requisiti fotometrici prima di usare queste esposizioni come confronto indipendente.

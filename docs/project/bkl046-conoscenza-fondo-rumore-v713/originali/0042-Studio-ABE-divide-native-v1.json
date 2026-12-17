@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_DIVISION_NUMERIC_CONTRACT_ONLY",
+  "verification": {
+    "file": "Verifica-ABE-divide-native-v1.json",
+    "sha256": "f1234226849fbd6c94f8b61f6778535823204e3a7a5501b4ce4682eb9d725e60"
+  },
+  "parent": {
+    "file": "Studio-ABE-diffuse-native-v1.json",
+    "sha256": "2dada840b0e2b5153a143fcf00211e1ba13407effc17a665e558c70b8ca35503"
+  },
+  "findings": [
+    "Six normalize=false outputs match minmax rescaling of input/model; all raw ratios extend above1. This does not establish the trigger rule for arbitrary image ranges.",
+    "Six normalize=true outputs match (input/model)*median(model), without further scaling in these cases.",
+    "All background models are positive and identical to previous model-only run. Inputs unchanged; both output products saved and reopened exactly."
+  ],
+  "limits": [
+    "The reused inputs describe additive backgrounds: these executions test a numeric contract, not scientific suitability of division or successful vignetting correction.",
+    "Six scene/degree combinations reused twice; no new independent statistical realizations.",
+    "No zero or negative model, RGB, integer formats, normalization trigger boundary, realistic multiplicative field or calibrated validation.",
+    "Prior subtraction findings are historical and are not extrapolated blindly to division."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-ABE-divide-native-v1.zip"
+}

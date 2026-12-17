@@ -1,0 +1,84 @@
+{
+  "date": "2026-10-13",
+  "installedBuild": 1706,
+  "activatedInPortal": false,
+  "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+  "evidenceArchive": "Prove-FFTRegistration-detailed-v1.zip",
+  "verification": "Verifica-FFTRegistration-20261013-v1.json",
+  "status": "SIX_SYNTHETIC_GEOMETRIES_AND_SELECTED_NATIVE_STATE_CONTRACTS_VERIFIED",
+  "run": "pi-fft-core-20261013",
+  "geometricResults": [
+    {
+      "id": "identity",
+      "valid": true,
+      "independentGridPoints": 25,
+      "rmsTruthErrorPixels": 0.0,
+      "maxTruthErrorPixels": 0.0,
+      "internalRmsPixels": 0,
+      "iterations": 0,
+      "quality": 44202.98404216694
+    },
+    {
+      "id": "translation_subpixel",
+      "valid": true,
+      "independentGridPoints": 25,
+      "rmsTruthErrorPixels": 0.0035978714117360726,
+      "maxTruthErrorPixels": 0.0035978714117401,
+      "internalRmsPixels": 0,
+      "iterations": 0,
+      "quality": 2015.520002118246
+    },
+    {
+      "id": "rigid",
+      "valid": true,
+      "independentGridPoints": 25,
+      "rmsTruthErrorPixels": 0.018618027333973778,
+      "maxTruthErrorPixels": 0.023247433698964107,
+      "internalRmsPixels": 0,
+      "iterations": 0,
+      "quality": 166.89059968731675
+    },
+    {
+      "id": "similarity",
+      "valid": true,
+      "independentGridPoints": 25,
+      "rmsTruthErrorPixels": 0.09147267485307226,
+      "maxTruthErrorPixels": 0.14582226890784097,
+      "internalRmsPixels": 0,
+      "iterations": 0,
+      "quality": 144.8422234067729
+    },
+    {
+      "id": "affine_refine_false",
+      "valid": true,
+      "independentGridPoints": 25,
+      "rmsTruthErrorPixels": 0.24393573341506875,
+      "maxTruthErrorPixels": 0.455461876929529,
+      "internalRmsPixels": 0.11618020600860621,
+      "iterations": 3,
+      "quality": 135.3043282005258
+    },
+    {
+      "id": "projective_refine_false",
+      "valid": true,
+      "independentGridPoints": 25,
+      "rmsTruthErrorPixels": 0.20529902700499747,
+      "maxTruthErrorPixels": 0.5298427050447622,
+      "internalRmsPixels": 0.08891664663784252,
+      "iterations": 3,
+      "quality": 180.8751328618471
+    }
+  ],
+  "findings": [
+    "Identity, subpixel translation, rigid, similarity, affine and projective return valid on the single analytic texture family. Every fitted matrix is compared to known truth at 25 points.",
+    "Projective internal residual 0.088916647 pixels coexists with 0.205299027 RMS truth error and 0.529842705 maximum truth error. Internal residual is not an independent spatial accuracy bound.",
+    "Affine and projective perform three refinement iterations despite refinement property false. Getter value does not expose this model-forced execution.",
+    "minQuality change preserves prepared reference; workingSize change invalidates it. Copy and assign preserve independent reference data in tested lifecycle.",
+    "Constant target returns invalid; unprepared reference throws. Recorded finite bounds and rounding are verified without nonfinite core calls.",
+    "Reference and target samples and measured reference ROI are unchanged in the six geometry cases."
+  ],
+  "limits": [
+    "One point-sampled noiseless 256x256 texture; no pixel-area integration, PSF variation, noise ensembles, held-out calibration, real data or universal acceptance threshold.",
+    "No accuracy comparison to vendor datasets or StarAlignment; no binary/source equivalence claim."
+  ]
+}

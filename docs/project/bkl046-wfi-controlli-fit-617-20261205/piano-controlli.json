@@ -1,0 +1,13 @@
+{
+  "fitCodeSha256": "32d45c8d9ca64414088b73a3964d377491af073536fda1beabda2cc38d584456",
+  "fitPlanSha256": "7d152b2c05501a484ad4546afccb7cc22d54c44bf489d51d203ebdf65f35f62b",
+  "fitResultSha256": "84f1d94498dcbad1400988a53de077d27ea05062bd631325991812712ada0726",
+  "skyGridIntegerOffsets": [-3, -2, -1, 0, 1, 2, 3],
+  "gridStepArcsec": 16,
+  "zeroOffsetRole": "science position; all 48 other fixed sky coordinates are controls",
+  "controlSelection": "Keep all nonoverlapping positions. No catalog, flux or visual masking of controls.",
+  "ranking": "Inclusive one-sided ranks with one added for the target. No probability interpreted from correlated astrophysical backgrounds.",
+  "transfer": "Each translated stamp uses the same three neighbour template offsets as the science stamp, even when no object is known at a translated position.",
+  "injectedAdU": [0, 2048, 4096, 8192, 16384, 32768],
+  "injection": "Exact linear amplitude shift for the fitted template with fixed weights. Compare each translated position to the maximum of the other 47 controls and zero. No added shot noise, no refit of masks, weights or model."
+}

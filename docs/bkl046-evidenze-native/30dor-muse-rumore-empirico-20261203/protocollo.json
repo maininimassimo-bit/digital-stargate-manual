@@ -1,0 +1,25 @@
+{
+  "schema": "BKL046_MUSE_VARIANCE_DIAGNOSTIC_PROTOCOL_V1",
+  "inputManifestSha256": "f5ae987a32d14a50a97465830be18be4b1fd1097edb6bbba9f3200a02916cc3e",
+  "priorReportSha256": "a7e6a4e3f35bfe8caf20e24a3b512e8798484a202551790875e00f65a7bf543d",
+  "airWindowsAngstrom": [
+    [
+      6490,
+      6535
+    ],
+    [
+      6600,
+      6645
+    ]
+  ],
+  "minChannels": 25,
+  "apertureWidth": 5,
+  "spectralTrend": "Affine weighted by STAT, independently by window and series",
+  "metrics": [
+    "weighted RMS with n-2 degrees of freedom",
+    "median absolute deviation scaled by 1.4826",
+    "lag-1 residual correlation",
+    "comparison to median single-spaxel scatter"
+  ],
+  "scope": "Empirical diagnostic outside the three fitted line cores. Other features and residual sky may remain. No noise rescaling or statistical independence assumed."
+}

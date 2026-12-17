@@ -1,0 +1,560 @@
+{
+  "schema": "BKL046_ESTIMATED_SKY_PAIRED_INTERVAL_AUDIT_V1",
+  "inventorySha256": "1302b484e16309447a0c08aa11573de037069ee4d576f6ba15f5de5eab73db19",
+  "archives": [
+    {
+      "ordinal": 292,
+      "sha256": "1b13ee2d8103240beccff6a996628bbce70d823fafa15b55e664b68ee2df42f4"
+    },
+    {
+      "ordinal": 293,
+      "sha256": "9468374c7187375826a78c912ea1ce880a261194e5c46079872aa0479b5c80b8"
+    },
+    {
+      "ordinal": 299,
+      "sha256": "34b22d9167ed89580aaa0d22a7b0fd55f7a13d39a2c6a06dd6678a7cf78795b1"
+    },
+    {
+      "ordinal": 300,
+      "sha256": "47a6282f7537aa74bb4c6b6762665ce7b8c24295a5c7374970ec68ef9d3a098c"
+    }
+  ],
+  "campaigns": {
+    "development": [
+      {
+        "regime": "FLAT_WHITE",
+        "datasets": 256,
+        "heldOut": false,
+        "meanFlux": 159.37435745388234,
+        "meanSeparateMinusJointVariance": 0.2275337176064145,
+        "medianSeparateToJointHalfWidth": 1.0110574271484376,
+        "knownFlux": {
+          "endpoint": 160,
+          "bias": -0.6256425461176695,
+          "counts": {
+            "both": 242,
+            "jointOnly": 1,
+            "separateOnly": 3,
+            "neither": 10
+          },
+          "jointFraction": 0.94921875,
+          "separateFraction": 0.95703125,
+          "jointMinusSeparate": -0.0078125,
+          "bootstrap95Band": [
+            -0.0234375,
+            0.0078125
+          ],
+          "exactMcNemarPUnadjusted": 0.625
+        },
+        "operatorExpectation": {
+          "endpoint": 160,
+          "bias": -0.6256425461176695,
+          "counts": {
+            "both": 242,
+            "jointOnly": 1,
+            "separateOnly": 3,
+            "neither": 10
+          },
+          "jointFraction": 0.94921875,
+          "separateFraction": 0.95703125,
+          "jointMinusSeparate": -0.0078125,
+          "bootstrap95Band": [
+            -0.0234375,
+            0.0078125
+          ],
+          "exactMcNemarPUnadjusted": 0.625
+        }
+      },
+      {
+        "regime": "FLAT_COMMON_PLUS_WHITE",
+        "datasets": 256,
+        "heldOut": false,
+        "meanFlux": 161.28748580106807,
+        "meanSeparateMinusJointVariance": 3253.347834989093,
+        "medianSeparateToJointHalfWidth": 4.881886806529545,
+        "knownFlux": {
+          "endpoint": 160,
+          "bias": 1.2874858010680845,
+          "counts": {
+            "both": 245,
+            "jointOnly": 0,
+            "separateOnly": 11,
+            "neither": 0
+          },
+          "jointFraction": 0.95703125,
+          "separateFraction": 1.0,
+          "jointMinusSeparate": -0.04296875,
+          "bootstrap95Band": [
+            -0.0703125,
+            -0.01953125
+          ],
+          "exactMcNemarPUnadjusted": 0.0009765625
+        },
+        "operatorExpectation": {
+          "endpoint": 160,
+          "bias": 1.2874858010680845,
+          "counts": {
+            "both": 245,
+            "jointOnly": 0,
+            "separateOnly": 11,
+            "neither": 0
+          },
+          "jointFraction": 0.95703125,
+          "separateFraction": 1.0,
+          "jointMinusSeparate": -0.04296875,
+          "bootstrap95Band": [
+            -0.0703125,
+            -0.01953125
+          ],
+          "exactMcNemarPUnadjusted": 0.0009765625
+        }
+      },
+      {
+        "regime": "POISSON_READ",
+        "datasets": 256,
+        "heldOut": false,
+        "meanFlux": 159.35751974351763,
+        "meanSeparateMinusJointVariance": -0.9756504904609304,
+        "medianSeparateToJointHalfWidth": 1.0064257341991116,
+        "knownFlux": {
+          "endpoint": 160,
+          "bias": -0.6424802564823971,
+          "counts": {
+            "both": 244,
+            "jointOnly": 2,
+            "separateOnly": 0,
+            "neither": 10
+          },
+          "jointFraction": 0.9609375,
+          "separateFraction": 0.953125,
+          "jointMinusSeparate": 0.0078125,
+          "bootstrap95Band": [
+            0.0,
+            0.01953125
+          ],
+          "exactMcNemarPUnadjusted": 0.5
+        },
+        "operatorExpectation": {
+          "endpoint": 160,
+          "bias": -0.6424802564823971,
+          "counts": {
+            "both": 244,
+            "jointOnly": 2,
+            "separateOnly": 0,
+            "neither": 10
+          },
+          "jointFraction": 0.9609375,
+          "separateFraction": 0.953125,
+          "jointMinusSeparate": 0.0078125,
+          "bootstrap95Band": [
+            0.0,
+            0.01953125
+          ],
+          "exactMcNemarPUnadjusted": 0.5
+        }
+      },
+      {
+        "regime": "GRADIENT_SYMMETRIC",
+        "datasets": 256,
+        "heldOut": false,
+        "meanFlux": 157.83661341155607,
+        "meanSeparateMinusJointVariance": -5.879248840900724,
+        "medianSeparateToJointHalfWidth": 0.9887623637045548,
+        "knownFlux": {
+          "endpoint": 160,
+          "bias": -2.163386588443935,
+          "counts": {
+            "both": 240,
+            "jointOnly": 3,
+            "separateOnly": 5,
+            "neither": 8
+          },
+          "jointFraction": 0.94921875,
+          "separateFraction": 0.95703125,
+          "jointMinusSeparate": -0.0078125,
+          "bootstrap95Band": [
+            -0.03125,
+            0.01171875
+          ],
+          "exactMcNemarPUnadjusted": 0.7265625
+        },
+        "operatorExpectation": {
+          "endpoint": 160,
+          "bias": -2.163386588443935,
+          "counts": {
+            "both": 240,
+            "jointOnly": 3,
+            "separateOnly": 5,
+            "neither": 8
+          },
+          "jointFraction": 0.94921875,
+          "separateFraction": 0.95703125,
+          "jointMinusSeparate": -0.0078125,
+          "bootstrap95Band": [
+            -0.03125,
+            0.01171875
+          ],
+          "exactMcNemarPUnadjusted": 0.7265625
+        }
+      },
+      {
+        "regime": "GRADIENT_ASYMMETRIC",
+        "datasets": 256,
+        "heldOut": false,
+        "meanFlux": 206.45080027058174,
+        "meanSeparateMinusJointVariance": -3.332162120763271,
+        "medianSeparateToJointHalfWidth": 0.9886625529754658,
+        "knownFlux": {
+          "endpoint": 160,
+          "bias": 46.45080027058172,
+          "counts": {
+            "both": 102,
+            "jointOnly": 14,
+            "separateOnly": 10,
+            "neither": 130
+          },
+          "jointFraction": 0.453125,
+          "separateFraction": 0.4375,
+          "jointMinusSeparate": 0.015625,
+          "bootstrap95Band": [
+            -0.0234375,
+            0.05078125
+          ],
+          "exactMcNemarPUnadjusted": 0.5412561893463135
+        },
+        "operatorExpectation": {
+          "endpoint": 208,
+          "bias": -1.5491997294182775,
+          "counts": {
+            "both": 238,
+            "jointOnly": 2,
+            "separateOnly": 6,
+            "neither": 10
+          },
+          "jointFraction": 0.9375,
+          "separateFraction": 0.953125,
+          "jointMinusSeparate": -0.015625,
+          "bootstrap95Band": [
+            -0.0390625,
+            0.00390625
+          ],
+          "exactMcNemarPUnadjusted": 0.2890625
+        }
+      },
+      {
+        "regime": "SKY_CONTAMINATED",
+        "datasets": 256,
+        "heldOut": false,
+        "meanFlux": 105.80291997154971,
+        "meanSeparateMinusJointVariance": -6.070112830565626,
+        "medianSeparateToJointHalfWidth": 0.9895110710917936,
+        "knownFlux": {
+          "endpoint": 160,
+          "bias": -54.19708002845029,
+          "counts": {
+            "both": 42,
+            "jointOnly": 3,
+            "separateOnly": 7,
+            "neither": 204
+          },
+          "jointFraction": 0.17578125,
+          "separateFraction": 0.19140625,
+          "jointMinusSeparate": -0.015625,
+          "bootstrap95Band": [
+            -0.0390625,
+            0.0078125
+          ],
+          "exactMcNemarPUnadjusted": 0.34375
+        },
+        "operatorExpectation": {
+          "endpoint": 106.66666666666666,
+          "bias": -0.8637466951169536,
+          "counts": {
+            "both": 244,
+            "jointOnly": 1,
+            "separateOnly": 3,
+            "neither": 8
+          },
+          "jointFraction": 0.95703125,
+          "separateFraction": 0.96484375,
+          "jointMinusSeparate": -0.0078125,
+          "bootstrap95Band": [
+            -0.0234375,
+            0.0078125
+          ],
+          "exactMcNemarPUnadjusted": 0.625
+        }
+      }
+    ],
+    "verification": [
+      {
+        "regime": "FLAT_WHITE",
+        "datasets": 256,
+        "heldOut": true,
+        "meanFlux": 161.33302034764273,
+        "meanSeparateMinusJointVariance": 5.185424836852052,
+        "medianSeparateToJointHalfWidth": 0.9992371070790715,
+        "knownFlux": {
+          "endpoint": 160,
+          "bias": 1.3330203476427112,
+          "counts": {
+            "both": 235,
+            "jointOnly": 4,
+            "separateOnly": 7,
+            "neither": 10
+          },
+          "jointFraction": 0.93359375,
+          "separateFraction": 0.9453125,
+          "jointMinusSeparate": -0.01171875,
+          "bootstrap95Band": [
+            -0.0390625,
+            0.01171875
+          ],
+          "exactMcNemarPUnadjusted": 0.548828125
+        },
+        "operatorExpectation": {
+          "endpoint": 160,
+          "bias": 1.3330203476427112,
+          "counts": {
+            "both": 235,
+            "jointOnly": 4,
+            "separateOnly": 7,
+            "neither": 10
+          },
+          "jointFraction": 0.93359375,
+          "separateFraction": 0.9453125,
+          "jointMinusSeparate": -0.01171875,
+          "bootstrap95Band": [
+            -0.0390625,
+            0.01171875
+          ],
+          "exactMcNemarPUnadjusted": 0.548828125
+        }
+      },
+      {
+        "regime": "FLAT_COMMON_PLUS_WHITE",
+        "datasets": 256,
+        "heldOut": true,
+        "meanFlux": 160.68801412492036,
+        "meanSeparateMinusJointVariance": 3239.5617761865856,
+        "medianSeparateToJointHalfWidth": 5.0122896432684625,
+        "knownFlux": {
+          "endpoint": 160,
+          "bias": 0.6880141249203425,
+          "counts": {
+            "both": 246,
+            "jointOnly": 0,
+            "separateOnly": 10,
+            "neither": 0
+          },
+          "jointFraction": 0.9609375,
+          "separateFraction": 1.0,
+          "jointMinusSeparate": -0.0390625,
+          "bootstrap95Band": [
+            -0.0625,
+            -0.015625
+          ],
+          "exactMcNemarPUnadjusted": 0.001953125
+        },
+        "operatorExpectation": {
+          "endpoint": 160,
+          "bias": 0.6880141249203425,
+          "counts": {
+            "both": 246,
+            "jointOnly": 0,
+            "separateOnly": 10,
+            "neither": 0
+          },
+          "jointFraction": 0.9609375,
+          "separateFraction": 1.0,
+          "jointMinusSeparate": -0.0390625,
+          "bootstrap95Band": [
+            -0.06640625,
+            -0.015625
+          ],
+          "exactMcNemarPUnadjusted": 0.001953125
+        }
+      },
+      {
+        "regime": "POISSON_READ",
+        "datasets": 256,
+        "heldOut": true,
+        "meanFlux": 160.26332166005812,
+        "meanSeparateMinusJointVariance": -6.277875100217326,
+        "medianSeparateToJointHalfWidth": 0.986820133906473,
+        "knownFlux": {
+          "endpoint": 160,
+          "bias": 0.26332166005811264,
+          "counts": {
+            "both": 247,
+            "jointOnly": 1,
+            "separateOnly": 3,
+            "neither": 5
+          },
+          "jointFraction": 0.96875,
+          "separateFraction": 0.9765625,
+          "jointMinusSeparate": -0.0078125,
+          "bootstrap95Band": [
+            -0.0234375,
+            0.0078125
+          ],
+          "exactMcNemarPUnadjusted": 0.625
+        },
+        "operatorExpectation": {
+          "endpoint": 160,
+          "bias": 0.26332166005811264,
+          "counts": {
+            "both": 247,
+            "jointOnly": 1,
+            "separateOnly": 3,
+            "neither": 5
+          },
+          "jointFraction": 0.96875,
+          "separateFraction": 0.9765625,
+          "jointMinusSeparate": -0.0078125,
+          "bootstrap95Band": [
+            -0.0234375,
+            0.0078125
+          ],
+          "exactMcNemarPUnadjusted": 0.625
+        }
+      },
+      {
+        "regime": "GRADIENT_SYMMETRIC",
+        "datasets": 256,
+        "heldOut": true,
+        "meanFlux": 159.1100993281261,
+        "meanSeparateMinusJointVariance": 3.062513314643581,
+        "medianSeparateToJointHalfWidth": 1.008050144575711,
+        "knownFlux": {
+          "endpoint": 160,
+          "bias": -0.8899006718739049,
+          "counts": {
+            "both": 239,
+            "jointOnly": 5,
+            "separateOnly": 7,
+            "neither": 5
+          },
+          "jointFraction": 0.953125,
+          "separateFraction": 0.9609375,
+          "jointMinusSeparate": -0.0078125,
+          "bootstrap95Band": [
+            -0.03515625,
+            0.01953125
+          ],
+          "exactMcNemarPUnadjusted": 0.7744140625
+        },
+        "operatorExpectation": {
+          "endpoint": 160,
+          "bias": -0.8899006718739049,
+          "counts": {
+            "both": 239,
+            "jointOnly": 5,
+            "separateOnly": 7,
+            "neither": 5
+          },
+          "jointFraction": 0.953125,
+          "separateFraction": 0.9609375,
+          "jointMinusSeparate": -0.0078125,
+          "bootstrap95Band": [
+            -0.03515625,
+            0.01953125
+          ],
+          "exactMcNemarPUnadjusted": 0.7744140625
+        }
+      },
+      {
+        "regime": "GRADIENT_ASYMMETRIC",
+        "datasets": 256,
+        "heldOut": true,
+        "meanFlux": 208.42308405728176,
+        "meanSeparateMinusJointVariance": 3.1385841745407523,
+        "medianSeparateToJointHalfWidth": 1.0144949000581085,
+        "knownFlux": {
+          "endpoint": 160,
+          "bias": 48.42308405728174,
+          "counts": {
+            "both": 96,
+            "jointOnly": 11,
+            "separateOnly": 18,
+            "neither": 131
+          },
+          "jointFraction": 0.41796875,
+          "separateFraction": 0.4453125,
+          "jointMinusSeparate": -0.02734375,
+          "bootstrap95Band": [
+            -0.0703125,
+            0.01171875
+          ],
+          "exactMcNemarPUnadjusted": 0.26493089646101
+        },
+        "operatorExpectation": {
+          "endpoint": 208,
+          "bias": 0.42308405728174325,
+          "counts": {
+            "both": 241,
+            "jointOnly": 0,
+            "separateOnly": 6,
+            "neither": 9
+          },
+          "jointFraction": 0.94140625,
+          "separateFraction": 0.96484375,
+          "jointMinusSeparate": -0.0234375,
+          "bootstrap95Band": [
+            -0.04296875,
+            -0.0078125
+          ],
+          "exactMcNemarPUnadjusted": 0.03125
+        }
+      },
+      {
+        "regime": "SKY_CONTAMINATED",
+        "datasets": 256,
+        "heldOut": true,
+        "meanFlux": 106.05271667962306,
+        "meanSeparateMinusJointVariance": 4.020534272903445,
+        "medianSeparateToJointHalfWidth": 1.021968901940376,
+        "knownFlux": {
+          "endpoint": 160,
+          "bias": -53.94728332037694,
+          "counts": {
+            "both": 36,
+            "jointOnly": 15,
+            "separateOnly": 6,
+            "neither": 199
+          },
+          "jointFraction": 0.19921875,
+          "separateFraction": 0.1640625,
+          "jointMinusSeparate": 0.03515625,
+          "bootstrap95Band": [
+            0.0,
+            0.0703125
+          ],
+          "exactMcNemarPUnadjusted": 0.0783538818359375
+        },
+        "operatorExpectation": {
+          "endpoint": 106.66666666666666,
+          "bias": -0.6139499870435987,
+          "counts": {
+            "both": 239,
+            "jointOnly": 0,
+            "separateOnly": 6,
+            "neither": 11
+          },
+          "jointFraction": 0.93359375,
+          "separateFraction": 0.95703125,
+          "jointMinusSeparate": -0.0234375,
+          "bootstrap95Band": [
+            -0.04296875,
+            -0.0078125
+          ],
+          "exactMcNemarPUnadjusted": 0.03125
+        }
+      }
+    ]
+  },
+  "bootstrapDraws": 20000,
+  "newIndependentFields": 0,
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

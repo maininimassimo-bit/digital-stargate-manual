@@ -1,0 +1,32 @@
+{
+  "status": "SCOPED_SPCC_COMPLETION_GAP_AUDIT",
+  "evidence": [
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Studio-SPCC-guadagni-controllati-v1.json",
+      "sha256": "9e3323f96925fd496f822b61ad2b70005bc8eb1fd9bc118d768f41976fc39dc9"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Protocollo-SPCC-nativo-controllato-v1.json",
+      "sha256": "911589c21aa2f9436c809672dd2ed405ad223556dc4b28a81fcc8ec00be695ca"
+    }
+  ],
+  "established": [
+    "One native process returned true on declared deterministic RGB fixture.",
+    "Declared multiplicative factors measured independently from decoded XISF pixels.",
+    "Input/output exact reopen and point-sampled input regeneration verified."
+  ],
+  "notEstablished": [
+    "No predeclared numerical scientific acceptance tolerance for gain recovery; reported errors are descriptive, not a validated pass/fail threshold.",
+    "No withheld-star subset excluded from fitting; all selected rendered stars were eligible for native selection.",
+    "No disjoint noise realizations, native uncertainty estimates or coverage validation.",
+    "No independent astronomical reference, real camera response or atmospheric throughput.",
+    "No native narrowband, CFA/drizzle or negative-in-passband validation."
+  ],
+  "postHocThresholdIntroduced": false,
+  "nativeCallCount": 1,
+  "independentNoiseFields": 0,
+  "fullScientificRequirementClosures": 0,
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "nextAction": "Freeze independent holdout construction and acceptance criteria before subsequent native outputs; keep current case as descriptive development evidence."
+}

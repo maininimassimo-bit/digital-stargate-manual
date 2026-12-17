@@ -1,0 +1,29 @@
+{
+  "schema": "BKL046_DECAM_DES_NGC1365_PROTOCOL_V1",
+  "endpoint": "https://datalab.noirlab.edu/query/query",
+  "dataSource": "https://datalab.noirlab.edu/data/dark-energy-survey",
+  "releasePaper": "https://arxiv.org/abs/2101.05765",
+  "releaseBefore": "2021-08-31",
+  "field": "NGC1365",
+  "v453Code": "dc12badac32d87801ad1492946e2ba6df8d5e7715fdc5073bf2aefdf81210010",
+  "v453Plan": "5473ade8e821881fc56adfe76a2269d48276ed907dde45d7faaa2120fdc9b041",
+  "v405Result": "fe0fd32d6179cf63b66da0dc819f3b6ac32871a2bf89b3e89e82725a03326bd4",
+  "v404Result": "44d0da8952a8927930c9e8133bfcf2528b09667c09fd68d1d740db23533d22ea",
+  "nExpected": 122,
+  "cuts": {
+    "separationArcsec": 1,
+    "mag": [
+      10,
+      25
+    ],
+    "maxMagError": 0.05,
+    "pointClasses": [
+      0,
+      1
+    ],
+    "maxFlags": 3,
+    "minStarsPerCcd": 3
+  },
+  "training": "Keep the v453 fit on the three other CCDs and on the original XP matched training stars. DES magnitudes, coverage and cuts used only on the held CCD. Compare raw, historical g-only, same-system g-only and same-system two-band; report each band and paired color.",
+  "scope": "DES DR2 calibrated to CALSPEC. Check all six target dates postdate the release. Same telescope and broad filter system; no exact contemporaneous passband equivalence asserted."
+}

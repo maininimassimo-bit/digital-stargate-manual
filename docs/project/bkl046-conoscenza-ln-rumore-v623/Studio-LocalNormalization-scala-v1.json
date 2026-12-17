@@ -1,0 +1,130 @@
+{
+  "build": 1706,
+  "attempts": 6,
+  "successfulReturns": 4,
+  "checks": [
+    {
+      "caseID": "psf_scale_32",
+      "method": "psf",
+      "noScale": false,
+      "scale": 32,
+      "localScaleCorrections": true,
+      "nativeReturned": true,
+      "processException": null,
+      "exactReopen": true,
+      "channels": [
+        {
+          "channel": 0,
+          "referenceRMSE": 0.001191494995321292,
+          "maximumReferenceError": 0.007270456224449523,
+          "pairedApertureMedianRatio": 1.0011626631629416,
+          "pairedApertureRelativeRMSE": 0.0024515782113500527
+        }
+      ]
+    },
+    {
+      "caseID": "psf_scale_128",
+      "method": "psf",
+      "noScale": false,
+      "scale": 128,
+      "localScaleCorrections": true,
+      "nativeReturned": true,
+      "processException": null,
+      "exactReopen": true,
+      "channels": [
+        {
+          "channel": 0,
+          "referenceRMSE": 0.0028646267520159537,
+          "maximumReferenceError": 0.010268617050479628,
+          "pairedApertureMedianRatio": 1.0024982633309767,
+          "pairedApertureRelativeRMSE": 0.004910220650963352
+        }
+      ]
+    },
+    {
+      "caseID": "psf_scale_1024",
+      "method": "psf",
+      "noScale": false,
+      "scale": 1024,
+      "localScaleCorrections": true,
+      "nativeReturned": false,
+      "processException": null,
+      "exactReopen": true,
+      "channels": [
+        {
+          "channel": 0,
+          "referenceRMSE": 0.009387968562770861,
+          "maximumReferenceError": 0.061598039215686295,
+          "pairedApertureMedianRatio": 0.6988235294117651,
+          "pairedApertureRelativeRMSE": 0.30370221369307837
+        }
+      ]
+    },
+    {
+      "caseID": "multiscale_scale_32",
+      "method": "multiscale",
+      "noScale": false,
+      "scale": 32,
+      "localScaleCorrections": false,
+      "nativeReturned": true,
+      "processException": null,
+      "exactReopen": true,
+      "channels": [
+        {
+          "channel": 0,
+          "referenceRMSE": 0.0015185372599854803,
+          "maximumReferenceError": 0.017844075421391103,
+          "pairedApertureMedianRatio": 1.0151318854095295,
+          "pairedApertureRelativeRMSE": 0.05839731345954545
+        }
+      ]
+    },
+    {
+      "caseID": "multiscale_scale_128",
+      "method": "multiscale",
+      "noScale": false,
+      "scale": 128,
+      "localScaleCorrections": false,
+      "nativeReturned": true,
+      "processException": null,
+      "exactReopen": true,
+      "channels": [
+        {
+          "channel": 0,
+          "referenceRMSE": 0.0030936401744241053,
+          "maximumReferenceError": 0.02077792205230644,
+          "pairedApertureMedianRatio": 1.0137640192182875,
+          "pairedApertureRelativeRMSE": 0.05793246336656853
+        }
+      ]
+    },
+    {
+      "caseID": "multiscale_scale_1024",
+      "method": "multiscale",
+      "noScale": false,
+      "scale": 1024,
+      "localScaleCorrections": false,
+      "nativeReturned": false,
+      "processException": null,
+      "exactReopen": true,
+      "channels": [
+        {
+          "channel": 0,
+          "referenceRMSE": 0.009387968562770861,
+          "maximumReferenceError": 0.061598039215686295,
+          "pairedApertureMedianRatio": 0.6988235294117651,
+          "pairedApertureRelativeRMSE": 0.30370221369307837
+        }
+      ]
+    }
+  ],
+  "newIndependentNoiseFields": 0,
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "limits": [
+    "One reused noiseless point-sampled starfield;not independent astronomical observations",
+    "Paired square aperture minus sky annulus is diagnostic,not total calibrated flux;between-method local-scale flag differs,within-method scale contrasts controlled",
+    "Aperture ratios are descriptive;no frozen held-out photometric acceptance gate",
+    "No RGB/alpha/CFA/drizzle/noise variance orreal-master workflow admission"
+  ]
+}

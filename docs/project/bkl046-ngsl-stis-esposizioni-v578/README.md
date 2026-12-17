@@ -1,0 +1,7 @@
+# BKL-046 · Esposizioni STIS di BY Boötis e saturazione v578
+
+Dal campo HISTORY del FITS NGSL v2 provengono due esposizioni G430L e due G750L del 28 settembre 2003. MAST ha restituito quattro prodotti RAW e quattro FLT, verificati per identità, configurazione e orario. Le richieste ai prodotti X1D e SX1 delle quattro esposizioni hanno restituito HTTP 404. Il prodotto FLT ha unità COUNTS e la fase X1DCORR risulta omessa. [Archivio NGSL](https://archive.stsci.edu/prepds/stisngsl/) · [Struttura dei prodotti STIS](https://hst-docs.stsci.edu/stisdhb/chapter-2-stis-data-structure/2-3-stis-file-structures)
+
+In una fascia di 11 righe centrata sulla traccia, il bit 256 di saturazione compare in 65 e 9 pixel nelle due esposizioni G430L, e in 844 e 682 pixel nelle due G750L. Il controllo esclude le colonne con qualunque flag DQ nella traccia, i bordi e le colonne con conteggi netti non positivi. Restano 343 colonne comuni nella coppia G430L e 168 nella coppia G750L, entrambe sotto il minimo di 500 fissato per la diagnostica. [Flag di qualità STIS](https://hst-docs.stsci.edu/stisdhb/files/148155858/148155859/1/1726172108906/stis_dhb.pdf#page=48)
+
+I flag documentano la saturazione nei dati FLT. L'effetto sullo spettro NGSL combinato e il suo contributo allo scarto Gaia–HST restano da misurare con un'estrazione in lunghezza d'onda e una calibrazione di flusso. Il rapporto di ripetibilità resta inconcludente per entrambe le coppie. I due riscontri sono stati riprodotti offline. I FITS originali sono conservati su H: fisico.

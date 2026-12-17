@@ -1,0 +1,182 @@
+{
+  "process": "SpectrophotometricColorCalibration",
+  "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.133.json",
+  "parentKnowledgeSha256": "0f358b627abd6d91f5bedfff44ea4f569479524d7ae983b5a18fcd01074e4f1c",
+  "priorCard": {
+    "id": "official_methodology:SpectrophotometricColorCalibration",
+    "name": "SpectrophotometricColorCalibration",
+    "kind": "official_methodology",
+    "source": {
+      "url": "https://pixinsight.com/doc/docs/SPCC/SPCC.html",
+      "authors": [
+        "Vicent Peris",
+        "Juan Conejero"
+      ],
+      "published": "2022-11-21",
+      "lastUpdated": "2022-12-13",
+      "accessed": "2026-10-12"
+    },
+    "studyStatus": "SELECTED_APPLICATION_SECTIONS_REVIEWED_VERSION_AND_NATIVE_REVIEW_PENDING",
+    "nativeValidation": "NOT_ESTABLISHED",
+    "applicationAnalysis": {
+      "purpose": "Bilanciare RGB usando spettri Gaia e risposta strumentale.",
+      "preconditions": [
+        "RGB lineare con soluzione astrometrica valida; curve dei tre canali, QE e bianco espliciti."
+      ],
+      "parameters": [
+        "Filtri/QE/bianco, fit e neutralizzazione opzionale."
+      ],
+      "risks": [
+        "OSC con QE gi\u00e0 inclusa nelle curve: evitare doppio conteggio. Controllare dispersione e riferimento bianco nei fit. Debayer pu\u00f2 alterare fotometria stellare; confrontare Bayer drizzle. Curve sostitutive e trasformazioni successive non certificano accuratezza."
+      ],
+      "testsPlanned": [
+        "Stelle con spettri noti, risposta controllata e astrometria coerente; perturbare curve, outlier, fondo e campionamento."
+      ],
+      "basis": "Articolo storico ufficiale; compatibilit\u00e0 della versione installata da verificare."
+    },
+    "reviewedSections": [
+      "4.6 Robust Linear Regression",
+      "6 The SpectrophotometricColorCalibration Tool",
+      "7.1 Monochrome Cameras",
+      "7.2 One-Shot Color Cameras"
+    ],
+    "unresolvedIssues": [
+      "Formule e narrowband da approfondire; nessun collaudo SPCC sintetico eseguito."
+    ],
+    "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY"
+  },
+  "newCard": {
+    "id": "official_methodology:SpectrophotometricColorCalibration",
+    "name": "SpectrophotometricColorCalibration",
+    "kind": "official_methodology",
+    "source": {
+      "url": "https://pixinsight.com/doc/docs/SPCC/SPCC.html",
+      "authors": [
+        "Vicent Peris",
+        "Juan Conejero"
+      ],
+      "published": "2022-11-21",
+      "lastUpdated": "2022-12-13",
+      "accessed": "2026-10-12"
+    },
+    "studyStatus": "SCOPED_SOURCE_AND_NATIVE_EVIDENCE_RECONCILED_FULL_SCIENTIFIC_STUDY_INCOMPLETE",
+    "nativeValidation": "CONTROLLED_NATIVE_COMPATIBILITY_NOT_GENERAL_SCIENTIFIC_ADMISSION",
+    "applicationAnalysis": {
+      "purpose": "Bilanciare RGB usando spettri Gaia e risposta strumentale.",
+      "preconditions": [
+        "RGB lineare con soluzione astrometrica valida; curve dei tre canali, QE e bianco espliciti."
+      ],
+      "parameters": [
+        "Filtri/QE/bianco, fit e neutralizzazione opzionale."
+      ],
+      "risks": [
+        "OSC con QE gi\u00e0 inclusa nelle curve: evitare doppio conteggio. Controllare dispersione e riferimento bianco nei fit. Debayer pu\u00f2 alterare fotometria stellare; confrontare Bayer drizzle. Curve sostitutive e trasformazioni successive non certificano accuratezza."
+      ],
+      "testsPlanned": [
+        "Stelle con spettri noti, risposta controllata e astrometria coerente; perturbare curve, outlier, fondo e campionamento."
+      ],
+      "basis": "Installed full visible manual,17visual equations,actual constructor defaults andone controllednative case; oldarticle/source identity retained."
+    },
+    "reviewedSections": [
+      "4.6 Robust Linear Regression",
+      "6 The SpectrophotometricColorCalibration Tool",
+      "7.1 Monochrome Cameras",
+      "7.2 One-Shot Color Cameras",
+      "Full installed visible text SPCC.html; seventeen principal formula diagrams"
+    ],
+    "unresolvedIssues": [
+      "Independent reference/heldout stars excluded from calibration, noisy uncertainty/coverage and real instrument response remain unvalidated.",
+      "Native narrowband, background zero-MAD/support, PSF selection membership and outlier/systematic tests remain open.",
+      "Installed defaults differ from historical manual; pin actual curves, QE, white spectrum and native parameters."
+    ],
+    "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+    "reconciliationHistory": [
+      {
+        "date": "2026-10-14",
+        "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.133.json",
+        "parentKnowledgeSha256": "0f358b627abd6d91f5bedfff44ea4f569479524d7ae983b5a18fcd01074e4f1c",
+        "card": {
+          "id": "official_methodology:SpectrophotometricColorCalibration",
+          "name": "SpectrophotometricColorCalibration",
+          "kind": "official_methodology",
+          "source": {
+            "url": "https://pixinsight.com/doc/docs/SPCC/SPCC.html",
+            "authors": [
+              "Vicent Peris",
+              "Juan Conejero"
+            ],
+            "published": "2022-11-21",
+            "lastUpdated": "2022-12-13",
+            "accessed": "2026-10-12"
+          },
+          "studyStatus": "SELECTED_APPLICATION_SECTIONS_REVIEWED_VERSION_AND_NATIVE_REVIEW_PENDING",
+          "nativeValidation": "NOT_ESTABLISHED",
+          "applicationAnalysis": {
+            "purpose": "Bilanciare RGB usando spettri Gaia e risposta strumentale.",
+            "preconditions": [
+              "RGB lineare con soluzione astrometrica valida; curve dei tre canali, QE e bianco espliciti."
+            ],
+            "parameters": [
+              "Filtri/QE/bianco, fit e neutralizzazione opzionale."
+            ],
+            "risks": [
+              "OSC con QE gi\u00e0 inclusa nelle curve: evitare doppio conteggio. Controllare dispersione e riferimento bianco nei fit. Debayer pu\u00f2 alterare fotometria stellare; confrontare Bayer drizzle. Curve sostitutive e trasformazioni successive non certificano accuratezza."
+            ],
+            "testsPlanned": [
+              "Stelle con spettri noti, risposta controllata e astrometria coerente; perturbare curve, outlier, fondo e campionamento."
+            ],
+            "basis": "Articolo storico ufficiale; compatibilit\u00e0 della versione installata da verificare."
+          },
+          "reviewedSections": [
+            "4.6 Robust Linear Regression",
+            "6 The SpectrophotometricColorCalibration Tool",
+            "7.1 Monochrome Cameras",
+            "7.2 One-Shot Color Cameras"
+          ],
+          "unresolvedIssues": [
+            "Formule e narrowband da approfondire; nessun collaudo SPCC sintetico eseguito."
+          ],
+          "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY"
+        }
+      }
+    ],
+    "laterEvidenceReconciliation": {
+      "date": "2026-10-14",
+      "status": "GAIA_SPCC_SCOPED_RECONCILIATION",
+      "evidence": [
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-SPCC-testo-installato-v1.json",
+          "sha256": "df789d4332f0e681cc1f0d6983ebb02d0b66ceb1eecfba610c97e80d38e59062"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-SPCC-formule-installate-v1.json",
+          "sha256": "98abe57a93ea9d37c3acadbbe3c98387739ee763dd3b35096af903116a186c77"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-SPCC-Gaia-metadati-v1.json",
+          "sha256": "def8531ea8fc18e3f4be3bc19841f2168fbe5b8fda0cee2b6f2ca0f90f832c67"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-SPCC-guadagni-controllati-v1.json",
+          "sha256": "9e3323f96925fd496f822b61ad2b70005bc8eb1fd9bc118d768f41976fc39dc9"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-SPCC-controllato-v1.json",
+          "sha256": "db84ab7b51687b30bc9bfdc7ba69eb77b51de70b613643a3f1964f4858d127b3"
+        }
+      ],
+      "findings": [
+        "Full installed visible text read;17principal equations visually reviewed; not all figures or implementation dependencies audited.",
+        "One native controlled1024x1024RGB call returnedtrue on320rendered stars with fits161/166/163; exactinput/output reopens and archive-only pixel reconstruction verified.",
+        "Known-gain relative corrections show green1.2165e-5 andblue4.1715e-5relative differences; samecatalog construction/calibration isinternal compatibility only."
+      ],
+      "remaining": [
+        "Independent reference/heldout stars excluded from calibration, noisy uncertainty/coverage and real instrument response remain unvalidated.",
+        "Native narrowband, background zero-MAD/support, PSF selection membership and outlier/systematic tests remain open.",
+        "Installed defaults differ from historical manual; pin actual curves, QE, white spectrum and native parameters."
+      ],
+      "completeStudy": false,
+      "scientificAdmission": false
+    }
+  }
+}

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xsi:noNamespaceSchemaLocation="xmlns:http://www.ivoa.net/xml/VOTable-1.2.xsd" version="1.2">
+<RESOURCE type="results">
+<DESCRIPTION>DALServer TAP Query</DESCRIPTION>
+<INFO name="QUERY_STATUS" value="OK"/>
+<INFO name="QUERY" value="SELECT TOP 32 targetid,mean_fiber_ra,mean_fiber_dec,survey,program,healpix,spectype,zwarn,tsnr2_bgs_b FROM desi_dr1.zpix WHERE mean_fiber_ra BETWEEN 180.80481976105176 AND 180.81281976105174 AND mean_fiber_dec BETWEEN 30.127759161029324 AND 30.133314716584877"/>
+<INFO name="TableRows" value="0"/>
+<TABLE>
+<FIELD ID="targetid" name="targetid" datatype="long">
+<DESCRIPTION>Unique DESI target ID</DESCRIPTION>
+</FIELD>
+<FIELD ID="mean_fiber_ra" name="mean_fiber_ra" datatype="double" ucd="pos.eq.ra;meta.main" unit="deg">
+<DESCRIPTION>Mean (over exposures) RA of actual fiber position</DESCRIPTION>
+</FIELD>
+<FIELD ID="mean_fiber_dec" name="mean_fiber_dec" datatype="double" ucd="pos.eq.dec;meta.main" unit="deg">
+<DESCRIPTION>Mean (over exposures) DEC of actual fiber position</DESCRIPTION>
+</FIELD>
+<FIELD ID="survey" name="survey" datatype="char" arraysize="7">
+<DESCRIPTION>Survey name</DESCRIPTION>
+</FIELD>
+<FIELD ID="program" name="program" datatype="char" arraysize="6">
+<DESCRIPTION>DESI program type - BRIGHT, DARK, or BACKUP</DESCRIPTION>
+</FIELD>
+<FIELD ID="healpix" name="healpix" datatype="int">
+<DESCRIPTION>HEALPixel containing this location at NSIDE=64 in the NESTED scheme</DESCRIPTION>
+</FIELD>
+<FIELD ID="spectype" name="spectype" datatype="char" arraysize="6">
+<DESCRIPTION>Spectype from Redrock file</DESCRIPTION>
+</FIELD>
+<FIELD ID="zwarn" name="zwarn" datatype="long">
+<DESCRIPTION>Redshift warning bitmask measured by Redrock</DESCRIPTION>
+</FIELD>
+<FIELD ID="tsnr2_bgs_b" name="tsnr2_bgs_b" datatype="float">
+<DESCRIPTION>BGS B template (S/N)^2</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

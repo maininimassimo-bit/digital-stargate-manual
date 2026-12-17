@@ -1,0 +1,9 @@
+# BKL-046 · NGC 1850, osservazioni indipendenti Gemini e SALT
+
+La ricerca pubblica nel CADC ha restituito 183 prodotti nel rettangolo attorno a Gaia 4661271076597871488. Di questi, 145 sono classificati come spettroscopici GMOS-S e si distribuiscono in nove gruppi osservativi. Il poligono di catalogo descrive l'inviluppo dello strumento. La copertura della fenditura e la banda effettiva richiedono le intestazioni e la calibrazione spettrale. [Archivio Gemini al CADC](https://www.cadc.hia.nrc.gc.ca/en/gemini/) · [Servizio TAP](https://www1.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/doc/tap/)
+
+Sei intestazioni della scansione del 28 dicembre 2024 attestano NGC 1850 come oggetto, grating B600 e fenditura nominale di 2″. La proiezione della sorgente 617 tramite il WCS dei 12 amplificatori colloca il bersaglio a circa 0,12″ dall'asse nominale nei file S20241228S0088 e S20241228S0089. Le coppie adiacenti risultano rispettivamente a circa 2,12″ e 1,88″ dall'asse. I due FITS grezzi, da 14.849.280 byte ciascuno, sono conservati su H con impronte e identità verificate. Servono ancora traccia dai pixel, soluzione in lunghezza d'onda con archi e controllo della copertura F656N e F673N. [Intestazioni FITS CADC](https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/doc/data/#hdrretrieval)
+
+Il cono SALT di 7′ contiene 70 record. I 50 record puntati su NGC 1850 sono 48 Fabry–Perot e due di imaging polarimetrico, con inviluppo dichiarato 4830,57–4947,70 Å. Questi record escludono Hα. Gli 11 spettri convenzionali sono puntati su N103B o SMP LMC 29 e le anteprime non hanno fornito le relative intestazioni. Il controllo su NGC 104 ha restituito 56 record. [Archivio SALT](https://ssda.saao.ac.za/)
+
+I riscontri della ricerca e della proiezione sono stati replicati. Lo spettro rosso indipendente della sorgente 617 resta da estrarre e verificare.

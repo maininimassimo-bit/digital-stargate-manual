@@ -1,0 +1,124 @@
+{
+  "schema": "BKL046-30Dor-repeatability-of-residuals-v703",
+  "sourceReportSha256": "5723b7de701886aaba316430133bc480ce94c5288aef1a7f7cf3cfde1b66cb07",
+  "calibrationSha256": "5f5638c53db0eacf93eadcbc870de2621d2876dd249167566ad7ecd51c0b1984",
+  "sameStars": 51,
+  "raw": {
+    "signedSpearman": -0.11466063348416289,
+    "absoluteSpearman": 0.22235294117647056,
+    "sameSign": 22,
+    "first": {
+      "medianAbsolute": 0.026295771502737857,
+      "p90Absolute": 0.23167299783970266,
+      "rms": 0.2331206245926456
+    },
+    "second": {
+      "medianAbsolute": 0.038393772451169456,
+      "p90Absolute": 0.19793527086757415,
+      "rms": 0.1640235977604647
+    },
+    "firstMinusSecond": {
+      "medianAbsolute": 0.054293216569135036,
+      "p90Absolute": 0.4488572267541855,
+      "rms": 0.3091603406565212
+    }
+  },
+  "standardized": {
+    "signedSpearman": -0.2106787330316742,
+    "absoluteSpearman": 0.049049773755656105,
+    "sameSign": 22,
+    "first": {
+      "medianAbsolute": 1.918367825101346,
+      "p90Absolute": 9.759369388309473,
+      "rms": 8.879941407262516
+    },
+    "second": {
+      "medianAbsolute": 1.7834285185231589,
+      "p90Absolute": 7.901166782002218,
+      "rms": 5.284021922561529
+    },
+    "firstMinusSecond": {
+      "medianAbsolute": 3.186829829721396,
+      "p90Absolute": 16.487408722713255,
+      "rms": 11.528490331548692
+    }
+  },
+  "excludeFiveLargestJointRawResiduals": {
+    "n": 46,
+    "signedSpearman": -0.022880049337033612,
+    "absoluteSpearman": 0.14535923527597902,
+    "sameSign": 21
+  },
+  "repeatedExclusions": {
+    "nominal": {
+      "firstMisses": 25,
+      "secondMisses": 20,
+      "both": 10,
+      "either": 35,
+      "iidMarginalExpectation": 9.803921568627452
+    },
+    "2015-a/scalar": {
+      "firstMisses": 7,
+      "secondMisses": 7,
+      "both": 1,
+      "either": 13,
+      "iidMarginalExpectation": 0.9607843137254902
+    },
+    "2015-a/relative": {
+      "firstMisses": 12,
+      "secondMisses": 12,
+      "both": 3,
+      "either": 21,
+      "iidMarginalExpectation": 2.823529411764706
+    },
+    "2015-b/scalar": {
+      "firstMisses": 7,
+      "secondMisses": 7,
+      "both": 1,
+      "either": 13,
+      "iidMarginalExpectation": 0.9607843137254902
+    },
+    "2015-b/relative": {
+      "firstMisses": 6,
+      "secondMisses": 7,
+      "both": 2,
+      "either": 11,
+      "iidMarginalExpectation": 0.8235294117647058
+    }
+  },
+  "uncertaintyHalves": {
+    "oct20-oct27": [
+      {
+        "count": 26,
+        "diagMedian": 0.015928395156191356,
+        "medianResidualAbs": 0.020616887641130427,
+        "nominalMisses": 14,
+        "p90StandardizedAbs": 10.16477576313142
+      },
+      {
+        "count": 25,
+        "diagMedian": 0.04639748997221198,
+        "medianResidualAbs": 0.06407514783494436,
+        "nominalMisses": 11,
+        "p90StandardizedAbs": 6.70741187533193
+      }
+    ],
+    "oct22-oct26": [
+      {
+        "count": 26,
+        "diagMedian": 0.0160583291138894,
+        "medianResidualAbs": 0.026330445298990878,
+        "nominalMisses": 11,
+        "p90StandardizedAbs": 7.968187967196485
+      },
+      {
+        "count": 25,
+        "diagMedian": 0.04255320703641604,
+        "medianResidualAbs": 0.06590173394610366,
+        "nominalMisses": 9,
+        "p90StandardizedAbs": 7.829488185818076
+      }
+    ]
+  },
+  "scientificClosures": 0
+}

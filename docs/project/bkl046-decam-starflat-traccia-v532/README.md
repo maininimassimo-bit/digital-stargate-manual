@@ -1,0 +1,7 @@
+# Traccia della correzione star flat nelle intestazioni InstCal
+
+Tutte le sei pose verificate riportano nell'HDU S12 il file STARFIL identificato in v530 e i due marcatori DESFLAT e DESSTAR. In cinque pose i marcatori hanno lo stesso secondo. Nella sesta DESSTAR è un secondo dopo DESFLAT. Le versioni delle pose sono V5.1, V5.2.1 e V5.2.3. Il riscontro include anche i file bias e BPM citati dalle intestazioni.
+
+Nel sorgente pubblico DES PixCorrect, StarFlatCorrect usa la routine comune di correzione e registra STARFIL sotto il marcatore DESSTAR. La routine divide i pixel per il flat. La documentazione NOIRLab descrive la divisione per la risposta star flat nelle immagini detrended. Questo riscontro documenta il passo registrato e offre un riferimento esplicito sull'operazione. Il sorgente consultato non è stato identificato come il binario effettivo delle tre versioni InstCal. I marcatori hanno risoluzione di un secondo e non bastano a ricostruire l'ordine interno dei passi che condividono il timestamp. L'allineamento e il contributo quantitativo restano aperti.
+
+[Sorgente StarFlatCorrect](https://github.com/DarkEnergySurvey/pixcorrect/blob/7a1df5edefa8cc13f984d509eaf89ceed1b30a42/python/pixcorrect/starflat_correct.py) · [Routine FlatCorrect](https://github.com/DarkEnergySurvey/pixcorrect/blob/7a1df5edefa8cc13f984d509eaf89ceed1b30a42/python/pixcorrect/flat_correct.py) · [Descrizione NOIRLab dei passi DES](https://noirlab.edu/science/sites/default/files/media/archives/presentations/scipresentation0167-en.pdf#page=5)

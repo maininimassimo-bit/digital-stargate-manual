@@ -1,0 +1,119 @@
+{
+  "accepted": {
+    "comparison": {
+      "addressing": "detector",
+      "authorizesAdmission": false,
+      "dqCaptureSha256": "a2668e215f318780dd152f131dcbbe1b10417ba60cb2fe0e054fe3bce53f198e",
+      "establishesNativeProvenance": false,
+      "geometry": [
+        {
+          "matrixDirection": 1,
+          "phaseDetectorPixels": [
+            0.0,
+            0.0
+          ],
+          "referenceCenterOutputIndex": [
+            14.0,
+            17.0
+          ],
+          "scale": 1,
+          "translationOutputPixels": [
+            -2,
+            1
+          ]
+        },
+        {
+          "matrixDirection": 1,
+          "phaseDetectorPixels": [
+            -0.25,
+            -0.25
+          ],
+          "referenceCenterOutputIndex": [
+            35.5,
+            31.5
+          ],
+          "scale": 2,
+          "translationOutputPixels": [
+            3,
+            -1
+          ]
+        }
+      ],
+      "geometryCaptureSha256": "3a62e0b52510eb2f023a7c54fd4821442768b40c2b6cff72c6fdf17adfe9b2bc",
+      "minimumModelSeparation": 0.4999999999999948,
+      "schema": "BKL046_N11B_GEOMETRY_DQ_NUMERIC_V1",
+      "supportsDetectorCoordinateModel": true
+    },
+    "normalCloseVerifiedByThisAdapter": false,
+    "normalCommonReleaseAuthorized": false,
+    "operation": "BKL046_N11B_COMBINED_WITNESS_NATIVE_001",
+    "precloseSha256": "295ac30e31e17f0161792388f141f6a0b5c4bb396af6f9c2d2f2bbd1122731aa",
+    "receiptSha256": "7f97ed5d4d61ec6f1fe51aabaa75a337642464ae045fc90a2c28e0266fe4f5c0",
+    "reservation": "c8715644-b8ae-4d18-823d-317e01801971",
+    "sameOriginalExitedZero": true,
+    "schema": "BKL046_N11B_R4_BOUND_NUMERICAL_V1",
+    "scientificClosures": 0
+  },
+  "admissionRequested": false,
+  "inputsSynthetic": true,
+  "nativeExecutions": 0,
+  "rejected": [
+    {
+      "case": "heldMarsReservation",
+      "error": "N11B_RESERVATION_SCOPE"
+    },
+    {
+      "case": "replicaReceipt",
+      "error": "N11B_RECEIPT_SCOPE"
+    },
+    {
+      "case": "receiptOtherSession",
+      "error": "N11B_RECEIPT_BINDING"
+    },
+    {
+      "case": "wrongOriginalFrame",
+      "error": "N11B_R4_FRAME"
+    },
+    {
+      "case": "differentStagePin",
+      "error": "N11B_STAGE_PIN"
+    },
+    {
+      "case": "differentReceiptPin",
+      "error": "N11B_RECEIPT_PIN"
+    },
+    {
+      "case": "wrongObservedSession",
+      "error": "N11B_NATIVE_RUNNING"
+    },
+    {
+      "case": "referenceAddressing",
+      "error": "N11B_DQ_UNSUPPORTED_FOR_SCIENCE"
+    },
+    {
+      "case": "differentExitPid",
+      "error": "N11B_NATIVE_IDENTITY_CHANGED"
+    },
+    {
+      "case": "differentExitCreationTime",
+      "error": "N11B_NATIVE_IDENTITY_CHANGED"
+    },
+    {
+      "case": "nonzeroExit",
+      "error": "N11B_EXIT_NOT_PROVEN"
+    },
+    {
+      "case": "exitBeforeObservation",
+      "error": "N11B_EXIT_NOT_PROVEN"
+    },
+    {
+      "case": "terminalAltered",
+      "error": "N11B_RECEIPT_CHANGED_AFTER_EXIT"
+    },
+    {
+      "case": "precloseComparisonAltered",
+      "error": "N11B_PRECLOSE_CHANGED"
+    }
+  ],
+  "schema": "BKL046_N11B_R4_ADAPTER_REHEARSAL_V1"
+}

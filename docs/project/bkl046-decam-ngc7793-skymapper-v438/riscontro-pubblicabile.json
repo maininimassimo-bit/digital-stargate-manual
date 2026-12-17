@@ -1,0 +1,318 @@
+{
+  "accepted": 69,
+  "acceptedIdOverlap": 0,
+  "catalogueOverlapExcluded": 0,
+  "catalogues": {
+    "N12": {
+      "catalogueQualified": 39,
+      "paired": 37,
+      "perBand": {
+        "g": {
+          "aperturesPassed": 38,
+          "headers": {
+            "BUNIT": null,
+            "EXPTIME": 50.0,
+            "MAGZERO": 28.201,
+            "MAGZPT": 23.954,
+            "PHOTFLAG": 0,
+            "PHOTREF": "Gaia-3"
+          },
+          "insideWcs": 39
+        },
+        "r": {
+          "aperturesPassed": 37,
+          "headers": {
+            "BUNIT": null,
+            "EXPTIME": 50.0,
+            "MAGZERO": 29.608,
+            "MAGZPT": 25.361,
+            "PHOTFLAG": 0,
+            "PHOTREF": "Gaia-3"
+          },
+          "insideWcs": 39
+        }
+      },
+      "querySha256": "f3d9a7a1b56215872811b433e1fac59afe8fda967421cb4d7a895ce062b1e802",
+      "replySha256": "9171c469dd41a60277db2068d232af6466d54139b6f05bc5921cb06c527ce901",
+      "rows": 41
+    },
+    "N4": {
+      "catalogueQualified": 19,
+      "paired": 19,
+      "perBand": {
+        "g": {
+          "aperturesPassed": 19,
+          "headers": {
+            "BUNIT": null,
+            "EXPTIME": 50.0,
+            "MAGZERO": 28.201,
+            "MAGZPT": 23.954,
+            "PHOTFLAG": 0,
+            "PHOTREF": "Gaia-3"
+          },
+          "insideWcs": 19
+        },
+        "r": {
+          "aperturesPassed": 19,
+          "headers": {
+            "BUNIT": null,
+            "EXPTIME": 50.0,
+            "MAGZERO": 29.608,
+            "MAGZPT": 25.361,
+            "PHOTFLAG": 0,
+            "PHOTREF": "Gaia-3"
+          },
+          "insideWcs": 19
+        }
+      },
+      "querySha256": "2796d7318d701d931864bc8f0344868091d61bedbb678976383da872af077cfb",
+      "replySha256": "457e89f55f682e8a84d768c833bc75d838c9871509d4db6c8895427f66361e91",
+      "rows": 20
+    },
+    "S12": {
+      "catalogueQualified": 7,
+      "paired": 7,
+      "perBand": {
+        "g": {
+          "aperturesPassed": 7,
+          "headers": {
+            "BUNIT": null,
+            "EXPTIME": 50.0,
+            "MAGZERO": 28.201,
+            "MAGZPT": 23.954,
+            "PHOTFLAG": 0,
+            "PHOTREF": "Gaia-3"
+          },
+          "insideWcs": 7
+        },
+        "r": {
+          "aperturesPassed": 7,
+          "headers": {
+            "BUNIT": null,
+            "EXPTIME": 50.0,
+            "MAGZERO": 29.608,
+            "MAGZPT": 25.361,
+            "PHOTFLAG": 0,
+            "PHOTREF": "Gaia-3"
+          },
+          "insideWcs": 7
+        }
+      },
+      "querySha256": "dc4ccbc41d5e10830eda9149bcee26b74c77a741af274e6894d37a4b11a731de",
+      "replySha256": "372cb1ef6e2d5407c8e0302fda7016397dad4529586e3ebef43bd1f0eeef6b74",
+      "rows": 7
+    },
+    "S4": {
+      "catalogueQualified": 6,
+      "paired": 6,
+      "perBand": {
+        "g": {
+          "aperturesPassed": 6,
+          "headers": {
+            "BUNIT": null,
+            "EXPTIME": 50.0,
+            "MAGZERO": 28.201,
+            "MAGZPT": 23.954,
+            "PHOTFLAG": 0,
+            "PHOTREF": "Gaia-3"
+          },
+          "insideWcs": 6
+        },
+        "r": {
+          "aperturesPassed": 6,
+          "headers": {
+            "BUNIT": null,
+            "EXPTIME": 50.0,
+            "MAGZERO": 29.608,
+            "MAGZPT": 25.361,
+            "PHOTFLAG": 0,
+            "PHOTREF": "Gaia-3"
+          },
+          "insideWcs": 6
+        }
+      },
+      "querySha256": "c1ab7e4472027dfe27e47b2bdad2aec7b4595a85becb06eb60fb73095ad4325c",
+      "replySha256": "a3ba252b92445560e7fc41b4b203207992a477b1dcded260351e523bc27c85ed",
+      "rows": 6
+    }
+  },
+  "exposures": {
+    "g": 1142130,
+    "r": 1142131
+  },
+  "field": "NGC7793",
+  "folds": [
+    {
+      "heldDetector": "N4",
+      "models": {
+        "bothBands": {
+          "adjustedRms": {
+            "g": 0.10793947654920483,
+            "pairedColor": 0.1805260858061618,
+            "r": 0.08097321149147005
+          },
+          "degradedBands": [
+            "r"
+          ],
+          "passes": false
+        },
+        "gOnly": {
+          "adjustedRms": {
+            "g": 0.10793947654920483,
+            "pairedColor": 0.18101536090958698,
+            "r": 0.07959119407180633
+          },
+          "degradedBands": [],
+          "passes": true
+        }
+      },
+      "rawRms": {
+        "g": 0.9094563857775516,
+        "pairedColor": 0.928098559726695,
+        "r": 0.07959119407180633
+      },
+      "status": "DESCRIPTIVE",
+      "testStars": 19,
+      "trainedOffsets": {
+        "g": -0.8947413858216251,
+        "r": 0.02395107797597973
+      },
+      "trainingStarsByCcd": {
+        "N12": 37,
+        "S12": 7,
+        "S4": 6
+      }
+    },
+    {
+      "heldDetector": "N12",
+      "models": {
+        "bothBands": {
+          "adjustedRms": {
+            "g": 0.13431796938178805,
+            "pairedColor": 0.16792939759600695,
+            "r": 0.07058493410517384
+          },
+          "degradedBands": [
+            "r"
+          ],
+          "passes": false
+        },
+        "gOnly": {
+          "adjustedRms": {
+            "g": 0.13431796938178805,
+            "pairedColor": 0.16719660113049578,
+            "r": 0.07001493471546055
+          },
+          "degradedBands": [],
+          "passes": true
+        }
+      },
+      "rawRms": {
+        "g": 0.9011563517381936,
+        "pairedColor": 0.9131394334333962,
+        "r": 0.07001493471546055
+      },
+      "status": "DESCRIPTIVE",
+      "testStars": 37,
+      "trainedOffsets": {
+        "g": -0.8957690136311012,
+        "r": 0.017725083225879956
+      },
+      "trainingStarsByCcd": {
+        "N4": 19,
+        "S12": 7,
+        "S4": 6
+      }
+    },
+    {
+      "heldDetector": "S4",
+      "models": {
+        "bothBands": {
+          "adjustedRms": {
+            "g": 0.1009781598066153,
+            "pairedColor": 0.17757248828552336,
+            "r": 0.08053836978586258
+          },
+          "degradedBands": [],
+          "passes": true
+        },
+        "gOnly": {
+          "adjustedRms": {
+            "g": 0.1009781598066153,
+            "pairedColor": 0.1819248291467142,
+            "r": 0.08610226372325658
+          },
+          "degradedBands": [],
+          "passes": true
+        }
+      },
+      "rawRms": {
+        "g": 0.918445863483717,
+        "pairedColor": 0.9612615093270135,
+        "r": 0.08610226372325658
+      },
+      "status": "DESCRIPTIVE",
+      "testStars": 6,
+      "trainedOffsets": {
+        "g": -0.8985487792563305,
+        "r": 0.022068259750973596
+      },
+      "trainingStarsByCcd": {
+        "N12": 37,
+        "N4": 19,
+        "S12": 7
+      }
+    },
+    {
+      "heldDetector": "S12",
+      "models": {
+        "bothBands": {
+          "adjustedRms": {
+            "g": 0.11478084809958686,
+            "pairedColor": 0.1774097899409591,
+            "r": 0.06448947041788632
+          },
+          "degradedBands": [
+            "r"
+          ],
+          "passes": false
+        },
+        "gOnly": {
+          "adjustedRms": {
+            "g": 0.11478084809958686,
+            "pairedColor": 0.17005224920579018,
+            "r": 0.05645878189908567
+          },
+          "degradedBands": [],
+          "passes": true
+        }
+      },
+      "rawRms": {
+        "g": 0.8738574588608478,
+        "pairedColor": 0.8751921359071924,
+        "r": 0.05645878189908567
+      },
+      "status": "DESCRIPTIVE",
+      "testStars": 7,
+      "trainedOffsets": {
+        "g": -0.8991196420240115,
+        "r": 0.024588677364731026
+      },
+      "trainingStarsByCcd": {
+        "N12": 37,
+        "N4": 19,
+        "S4": 6
+      }
+    }
+  ],
+  "nativeStarted": false,
+  "passedBothBands": 1,
+  "passedGOnly": 4,
+  "priorIdsCompared": 907,
+  "programme": "2022B-297190",
+  "protocolSha256": "81c53ef7731997052adb228f79d682907518f4dd9f1f73cd7ad76da666b5ec80",
+  "schema": "BKL046_DECAM_NGC7793_HELD_CCD_RESULT_V1",
+  "scientificClosures": 0,
+  "fullReportSha256": "a5d7530b5b216300840b49e2d035e711a6b8bd36c9d466967067c55a67944880",
+  "replayIdentical": true
+}

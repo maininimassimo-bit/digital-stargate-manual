@@ -1,0 +1,100 @@
+{
+  "schema": "BKL046_NATIVE_CAPACITY_VM_READBACK_V1",
+  "host": "DSG-SHARED",
+  "utc": "2026-12-03T06:30:34.8438349Z",
+  "drives": {
+    "C": {
+      "kind": "Fixed",
+      "sizeBytes": 211219902464,
+      "availableBytes": 104062582784
+    },
+    "O": {
+      "kind": "Fixed",
+      "sizeBytes": 343580585984,
+      "availableBytes": 230916096
+    },
+    "U": {
+      "kind": "Network",
+      "sizeBytes": 6001156681728,
+      "availableBytes": 3874999939072
+    }
+  },
+  "oDisk": {
+    "disk": 2,
+    "totalBytes": 343597383680,
+    "partitionBytes": 343580589568,
+    "bytesAfterPartition": 16896
+  },
+  "memory": [
+    {
+      "availableBytes": 11465891840,
+      "commitLimitBytes": 21473677312,
+      "committedBytes": 5339742208,
+      "availableCommitBytes": 16133935104
+    },
+    {
+      "availableBytes": 11462369280,
+      "commitLimitBytes": 21473677312,
+      "committedBytes": 5339066368,
+      "availableCommitBytes": 16134610944
+    },
+    {
+      "availableBytes": 11461959680,
+      "commitLimitBytes": 21473677312,
+      "committedBytes": 5339828224,
+      "availableCommitBytes": 16133849088
+    }
+  ],
+  "preflightThresholds": {
+    "minimumRamAvailable": 8589934592,
+    "minimumCommitAvailable": 12884901888,
+    "allObservedSamplesPassed": true
+  },
+  "fixture": {
+    "files": [
+      {
+        "name": "base.fits",
+        "bytes": 33566400,
+        "sha256": "5af2061a23243f0555449246871abf6d4c61b22628fa367f6a17994b4ddf2aca"
+      },
+      {
+        "name": "gradient-plus-broad-05.fits",
+        "bytes": 33566400,
+        "sha256": "5df633df4e5c4a812681a3c65a4d690f6aaf1a11a137acff615896d6a5781f6c"
+      },
+      {
+        "name": "gradient-plus-broad-20.fits",
+        "bytes": 33566400,
+        "sha256": "823f88d68476236342931c66de36e3697cda86300bea9b2b5083b4be0a0d14a5"
+      },
+      {
+        "name": "gradient-plus-filament-05.fits",
+        "bytes": 33566400,
+        "sha256": "fb88c2a761c52762ecb7469fbdc343a04e1f8fdd4a796d43bf6c0fad812fff53"
+      },
+      {
+        "name": "gradient-plus-filament-20.fits",
+        "bytes": 33566400,
+        "sha256": "99ec99bc11076aa5b709109808cb831ffbbab0f753f63cc3053263c7f9045dd0"
+      },
+      {
+        "name": "gradient.fits",
+        "bytes": 33566400,
+        "sha256": "54d557820a22c48766ea613c9065feab38ea63b688716ec5dec67ad4623d998f"
+      },
+      {
+        "name": "mask.fits",
+        "bytes": 8400960,
+        "sha256": "7489a1790dd8d40b67562d061df48c1bb960664764d1d119992dfc6c1d3581d6"
+      }
+    ],
+    "observedInputBytes": 209799360.0,
+    "sixSameFormatOutputsBytes": 201398400,
+    "oEstimatedRemainderBytes": 29517696,
+    "includesTemporaryOrModels": false
+  },
+  "decamV343OutputPinnedToO": true,
+  "capacitySufficientForFullNativeRunVerified": false,
+  "admissionRequested": false,
+  "pixInsightObserved": 0
+}

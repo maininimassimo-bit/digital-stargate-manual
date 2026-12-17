@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_DECAM_GR_COMMON_CCD_QUALIFICATION_V1",
+  "discoverySha256": "c91f301490f654f92d07f382b88a4603d678055a2197be8bbf5bc74c4324b1c8",
+  "apertureSha256": "ac1600bc424e82650673dea5005c9831e799d4a2feaa51f57b1290754fde17b8",
+  "gaiaSha256": "a525061d5c1edbc364d70d5e74e5a4baacbdfc77a4554202095042b4f5793e29",
+  "rInputSha256": "f9ee894ac95056b56e7c0aff87eef6af0eb04d4d194e4c0365c5b7704af30e0f",
+  "selection": "All four v323 g SCI/DQ candidates, and the same CCD used in each matched r visit v291. Use each field's strict Gaia IDs from v292 with the frozen sky coordinates, no new selection by photometric or PSF results.",
+  "validation": "Check FITS provenance, SCI/DQ frame and detector identity. Project through each band's WCS. Require at least 13-pixel edge margin, finite values, DQ zero and values below the smaller amplifier saturation limit in r<6 pixels and annulus 7<=r<10 pixels, in both bands.",
+  "limits": "Alternative CCDs are outside the same-detector comparison. Coverage and data validation only. Airmass, seeing and photometric estimators must be addressed in the chromatic comparison."
+}

@@ -1,0 +1,949 @@
+{
+  "date": "2026-10-13",
+  "status": "INPUT_REGIONS_AND_EXPLORATORY_SUPPORT_SENSITIVITY",
+  "verification": {
+    "file": "Verifica-HDRMT-support-sensitivity-v1.json",
+    "sha256": "09533391c9e6d1c523debf26ac6acde81bc968a81f79880a485ade2e9447e9a6"
+  },
+  "findings": [
+    "Eight archived outputs reanalysed on full input-defined radial regions, with separate counts for dim and numerically achromatic output. No new native calls or random draws.",
+    "Nine brightness/chroma reporting-threshold combinations yield common supports from1076 to15492 of16384 pixels; the earlier1976-pixel result is reproduced at its original thresholds.",
+    "Full-image geometric hue p95 errors for direct mode are about152 degrees without preserveHue and4.77/4.59 degrees with it (no/automatic midtones). These are conditional numeric hue metrics, not perceptual or physical color validation.",
+    "Intensity has four output pixels with channel span<=1e-12; their hue is explicitly undefined for this numerical report. No arbitrary zero-angle hue is assigned to them.",
+    "Region denominators, excluded/undefined counts, whole-region RGB changes and all nine threshold results retained. No favorable threshold chosen as an acceptance gate."
+  ],
+  "analysis": {
+    "checkCount": 9,
+    "checks": [
+      {
+        "id": "none_direct_same_input_finite_output",
+        "pass": true
+      },
+      {
+        "id": "none_intensity_same_input_finite_output",
+        "pass": true
+      },
+      {
+        "id": "none_lightness_same_input_finite_output",
+        "pass": true
+      },
+      {
+        "id": "auto_direct_same_input_finite_output",
+        "pass": true
+      },
+      {
+        "id": "auto_intensity_same_input_finite_output",
+        "pass": true
+      },
+      {
+        "id": "auto_lightness_same_input_finite_output",
+        "pass": true
+      },
+      {
+        "id": "none_direct_hue_same_input_finite_output",
+        "pass": true
+      },
+      {
+        "id": "auto_direct_hue_same_input_finite_output",
+        "pass": true
+      },
+      {
+        "id": "central_threshold_reproduces_previous_support",
+        "pass": true
+      }
+    ],
+    "inputRegionMetrics": [
+      {
+        "mode": "none_direct",
+        "region": "all",
+        "inputDefinedRegionPixels": 16384,
+        "numericallyChromaticOutputPixels": 16384,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 14408,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 1.344747586099771,
+          "p95": 152.21156577391332,
+          "max": 154.92331337525422
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.04803495262058074
+      },
+      {
+        "mode": "none_direct",
+        "region": "core_r_le8",
+        "inputDefinedRegionPixels": 208,
+        "numericallyChromaticOutputPixels": 208,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 12.585106514473457,
+          "p95": 15.095130933073829,
+          "max": 15.588542051321333
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.3387107776993804
+      },
+      {
+        "mode": "none_direct",
+        "region": "wings_r8_to32",
+        "inputDefinedRegionPixels": 3020,
+        "numericallyChromaticOutputPixels": 3020,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 1252,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 15.264789832113214,
+          "p95": 154.6192263231117,
+          "max": 154.92331337525422
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.15721367166857303
+      },
+      {
+        "mode": "none_direct",
+        "region": "outer_r_gt32",
+        "inputDefinedRegionPixels": 13156,
+        "numericallyChromaticOutputPixels": 13156,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 13156,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 0.5422106037392471,
+          "p95": 137.0328990760361,
+          "max": 153.14862432688653
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.01837697883361456
+      },
+      {
+        "mode": "none_intensity",
+        "region": "all",
+        "inputDefinedRegionPixels": 16384,
+        "numericallyChromaticOutputPixels": 16380,
+        "achromaticOrNumericallyUndefinedHuePixels": 4,
+        "outputMaxLE001Pixels": 14360,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 6.3611093629270335e-15,
+          "p95": 1.2722218725854067e-14,
+          "max": 2.5444437451708134e-14
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.04660233970497143
+      },
+      {
+        "mode": "none_intensity",
+        "region": "core_r_le8",
+        "inputDefinedRegionPixels": 208,
+        "numericallyChromaticOutputPixels": 208,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 6.3611093629270335e-15,
+          "p95": 1.2722218725854067e-14,
+          "max": 1.2722218725854067e-14
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.2918469583201839
+      },
+      {
+        "mode": "none_intensity",
+        "region": "wings_r8_to32",
+        "inputDefinedRegionPixels": 3020,
+        "numericallyChromaticOutputPixels": 3016,
+        "achromaticOrNumericallyUndefinedHuePixels": 4,
+        "outputMaxLE001Pixels": 1204,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 6.3611093629270335e-15,
+          "p95": 1.2722218725854067e-14,
+          "max": 1.90833280887811e-14
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.15301619135547692
+      },
+      {
+        "mode": "none_intensity",
+        "region": "outer_r_gt32",
+        "inputDefinedRegionPixels": 13156,
+        "numericallyChromaticOutputPixels": 13156,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 13156,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 6.3611093629270335e-15,
+          "p95": 1.2722218725854067e-14,
+          "max": 2.5444437451708134e-14
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.018297329621626123
+      },
+      {
+        "mode": "none_lightness",
+        "region": "all",
+        "inputDefinedRegionPixels": 16384,
+        "numericallyChromaticOutputPixels": 16384,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 29.999999999999993,
+          "p95": 29.999999999999996,
+          "max": 30.00000000000001
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.040428199568365325
+      },
+      {
+        "mode": "none_lightness",
+        "region": "core_r_le8",
+        "inputDefinedRegionPixels": 208,
+        "numericallyChromaticOutputPixels": 208,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 9.89421729594611,
+          "p95": 11.14973162602177,
+          "max": 11.190113127303842
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.2865351333258461
+      },
+      {
+        "mode": "none_lightness",
+        "region": "wings_r8_to32",
+        "inputDefinedRegionPixels": 3020,
+        "numericallyChromaticOutputPixels": 3020,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 29.999999999999993,
+          "p95": 29.999999999999996,
+          "max": 30.00000000000001
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.1296028781944442
+      },
+      {
+        "mode": "none_lightness",
+        "region": "outer_r_gt32",
+        "inputDefinedRegionPixels": 13156,
+        "numericallyChromaticOutputPixels": 13156,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 29.999999999999993,
+          "p95": 29.999999999999996,
+          "max": 30.00000000000001
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.01606686088849956
+      },
+      {
+        "mode": "auto_direct",
+        "region": "all",
+        "inputDefinedRegionPixels": 16384,
+        "numericallyChromaticOutputPixels": 16384,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 1.3770742681891017,
+          "p95": 152.16553531966997,
+          "max": 154.7746507814782
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.028803695395916845
+      },
+      {
+        "mode": "auto_direct",
+        "region": "core_r_le8",
+        "inputDefinedRegionPixels": 208,
+        "numericallyChromaticOutputPixels": 208,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 11.463425694618822,
+          "p95": 17.8751979936808,
+          "max": 18.3778034775841
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.34623570133847154
+      },
+      {
+        "mode": "auto_direct",
+        "region": "wings_r8_to32",
+        "inputDefinedRegionPixels": 3020,
+        "numericallyChromaticOutputPixels": 3020,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 15.868566279465286,
+          "p95": 154.49021080474978,
+          "max": 154.7746507814782
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.10604263388092375
+      },
+      {
+        "mode": "auto_direct",
+        "region": "outer_r_gt32",
+        "inputDefinedRegionPixels": 13156,
+        "numericallyChromaticOutputPixels": 13156,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 0.7964492452288822,
+          "p95": 137.1430546451126,
+          "max": 153.07744470232086
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.006054573211303574
+      },
+      {
+        "mode": "auto_intensity",
+        "region": "all",
+        "inputDefinedRegionPixels": 16384,
+        "numericallyChromaticOutputPixels": 16380,
+        "achromaticOrNumericallyUndefinedHuePixels": 4,
+        "outputMaxLE001Pixels": 268,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 6.3611093629270335e-15,
+          "p95": 1.2722218725854067e-14,
+          "max": 2.5444437451708134e-14
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.03409734855618979
+      },
+      {
+        "mode": "auto_intensity",
+        "region": "core_r_le8",
+        "inputDefinedRegionPixels": 208,
+        "numericallyChromaticOutputPixels": 208,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 6.3611093629270335e-15,
+          "p95": 1.2722218725854067e-14,
+          "max": 1.2722218725854067e-14
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.4183236035945443
+      },
+      {
+        "mode": "auto_intensity",
+        "region": "wings_r8_to32",
+        "inputDefinedRegionPixels": 3020,
+        "numericallyChromaticOutputPixels": 3016,
+        "achromaticOrNumericallyUndefinedHuePixels": 4,
+        "outputMaxLE001Pixels": 268,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 6.3611093629270335e-15,
+          "p95": 1.2722218725854067e-14,
+          "max": 2.5444437451708134e-14
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.13055774493013717
+      },
+      {
+        "mode": "auto_intensity",
+        "region": "outer_r_gt32",
+        "inputDefinedRegionPixels": 13156,
+        "numericallyChromaticOutputPixels": 13156,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 6.3611093629270335e-15,
+          "p95": 1.2722218725854067e-14,
+          "max": 1.90833280887811e-14
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.005879846420487536
+      },
+      {
+        "mode": "auto_lightness",
+        "region": "all",
+        "inputDefinedRegionPixels": 16384,
+        "numericallyChromaticOutputPixels": 16384,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 1.2727979346493133e-07,
+          "p95": 24.59542789929719,
+          "max": 30.000000000000004
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.02380680534710967
+      },
+      {
+        "mode": "auto_lightness",
+        "region": "core_r_le8",
+        "inputDefinedRegionPixels": 208,
+        "numericallyChromaticOutputPixels": 208,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 0.9834873358034046,
+          "p95": 13.904917892224958,
+          "max": 16.483496151273815
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.31373402007084084
+      },
+      {
+        "mode": "auto_lightness",
+        "region": "wings_r8_to32",
+        "inputDefinedRegionPixels": 3020,
+        "numericallyChromaticOutputPixels": 3020,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 1.0089617865392857,
+          "p95": 29.999999999999996,
+          "max": 30.000000000000004
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.09203890620613225
+      },
+      {
+        "mode": "auto_lightness",
+        "region": "outer_r_gt32",
+        "inputDefinedRegionPixels": 13156,
+        "numericallyChromaticOutputPixels": 13156,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 1.213234160463299e-07,
+          "p95": 3.223689538634668,
+          "max": 28.16249569419833
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.00356008862038541
+      },
+      {
+        "mode": "none_direct_hue",
+        "region": "all",
+        "inputDefinedRegionPixels": 16384,
+        "numericallyChromaticOutputPixels": 16384,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 14360,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 1.3241435690105346e-07,
+          "p95": 4.772522589379122,
+          "max": 5.804611110539396
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.048179735450236794
+      },
+      {
+        "mode": "none_direct_hue",
+        "region": "core_r_le8",
+        "inputDefinedRegionPixels": 208,
+        "numericallyChromaticOutputPixels": 208,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 0.5691332939079623,
+          "p95": 1.3257985594804842,
+          "max": 1.5055472886689576
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.3453928180178838
+      },
+      {
+        "mode": "none_direct_hue",
+        "region": "wings_r8_to32",
+        "inputDefinedRegionPixels": 3020,
+        "numericallyChromaticOutputPixels": 3020,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 1204,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 3.1901207390999935,
+          "p95": 5.6660021874559225,
+          "max": 5.804611110539396
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.1575500795186864
+      },
+      {
+        "mode": "none_direct_hue",
+        "region": "outer_r_gt32",
+        "inputDefinedRegionPixels": 13156,
+        "numericallyChromaticOutputPixels": 13156,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 13156,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 4.9918195059071055e-08,
+          "p95": 2.4127336002129205,
+          "max": 4.8084503030144505
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.0183744177046615
+      },
+      {
+        "mode": "auto_direct_hue",
+        "region": "all",
+        "inputDefinedRegionPixels": 16384,
+        "numericallyChromaticOutputPixels": 16384,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 1.592783745042939e-07,
+          "p95": 4.5870490593084705,
+          "max": 7.804566775586203
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.029346887668057504
+      },
+      {
+        "mode": "auto_direct_hue",
+        "region": "core_r_le8",
+        "inputDefinedRegionPixels": 208,
+        "numericallyChromaticOutputPixels": 208,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 0.8579422520324477,
+          "p95": 6.494029741663489,
+          "max": 7.804566775586203
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.3640041913855241
+      },
+      {
+        "mode": "auto_direct_hue",
+        "region": "wings_r8_to32",
+        "inputDefinedRegionPixels": 3020,
+        "numericallyChromaticOutputPixels": 3020,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 0.5049192095056413,
+          "p95": 5.51686758204986,
+          "max": 5.540336741556054
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.10825357042197768
+      },
+      {
+        "mode": "auto_direct_hue",
+        "region": "outer_r_gt32",
+        "inputDefinedRegionPixels": 13156,
+        "numericallyChromaticOutputPixels": 13156,
+        "achromaticOrNumericallyUndefinedHuePixels": 0,
+        "outputMaxLE001Pixels": 0,
+        "hueErrorDegreesOnDefinedSubset": {
+          "median": 7.571742338549645e-08,
+          "p95": 2.4127336386112987,
+          "max": 4.808450308776868
+        },
+        "meanAbsoluteRGBChangeOverEntireRegion": 0.005942592966775047
+      }
+    ],
+    "supportSensitivity": [
+      {
+        "brightnessThreshold": 0.0001,
+        "chromaSpanThreshold": 1e-05,
+        "commonPixels": 15492,
+        "excludedPixels": 892,
+        "metrics": {
+          "none_direct": {
+            "median": 1.0529195992369411,
+            "p95": 139.7716147145336,
+            "max": 152.60466311537573
+          },
+          "none_intensity": {
+            "median": 6.3611093629270335e-15,
+            "p95": 1.2722218725854067e-14,
+            "max": 2.5444437451708134e-14
+          },
+          "none_lightness": {
+            "median": 29.999999999999993,
+            "p95": 29.999999999999996,
+            "max": 30.00000000000001
+          },
+          "auto_direct": {
+            "median": 1.1364212778465663,
+            "p95": 140.03459123337404,
+            "max": 152.51306058969044
+          },
+          "auto_intensity": {
+            "median": 6.3611093629270335e-15,
+            "p95": 1.2722218725854067e-14,
+            "max": 2.5444437451708134e-14
+          },
+          "auto_lightness": {
+            "median": 1.2615930313397983e-07,
+            "p95": 5.575707163459124,
+            "max": 28.32973147167361
+          },
+          "none_direct_hue": {
+            "median": 9.840255790108218e-08,
+            "p95": 3.2603682672177965,
+            "max": 5.368200497048711
+          },
+          "auto_direct_hue": {
+            "median": 1.2477125182100488e-07,
+            "p95": 2.0369083761561018,
+            "max": 7.804566775586203
+          }
+        }
+      },
+      {
+        "brightnessThreshold": 0.0001,
+        "chromaSpanThreshold": 0.0001,
+        "commonPixels": 13888,
+        "excludedPixels": 2496,
+        "metrics": {
+          "none_direct": {
+            "median": 0.6400839724263845,
+            "p95": 130.5123724848954,
+            "max": 151.3202347178289
+          },
+          "none_intensity": {
+            "median": 6.3611093629270335e-15,
+            "p95": 1.2722218725854067e-14,
+            "max": 2.5444437451708134e-14
+          },
+          "none_lightness": {
+            "median": 29.999999999999993,
+            "p95": 29.999999999999996,
+            "max": 30.00000000000001
+          },
+          "auto_direct": {
+            "median": 0.839809428267159,
+            "p95": 130.6355040353723,
+            "max": 151.27482466573204
+          },
+          "auto_intensity": {
+            "median": 6.3611093629270335e-15,
+            "p95": 1.2722218725854067e-14,
+            "max": 2.5444437451708134e-14
+          },
+          "auto_lightness": {
+            "median": 1.2308324239602112e-07,
+            "p95": 3.9488270528838023,
+            "max": 22.683048870657597
+          },
+          "none_direct_hue": {
+            "median": 6.212198973295593e-08,
+            "p95": 3.2129404243356534,
+            "max": 4.903025829433287
+          },
+          "auto_direct_hue": {
+            "median": 8.804385388678919e-08,
+            "p95": 1.18068270843326,
+            "max": 7.804566775586203
+          }
+        }
+      },
+      {
+        "brightnessThreshold": 0.0001,
+        "chromaSpanThreshold": 0.001,
+        "commonPixels": 1664,
+        "excludedPixels": 14720,
+        "metrics": {
+          "none_direct": {
+            "median": 8.009088183761683,
+            "p95": 12.768238076908917,
+            "max": 15.588542051321333
+          },
+          "none_intensity": {
+            "median": 6.3611093629270335e-15,
+            "p95": 1.2722218725854067e-14,
+            "max": 1.2722218725854067e-14
+          },
+          "none_lightness": {
+            "median": 27.379226564297635,
+            "p95": 29.999999999999996,
+            "max": 30.000000000000004
+          },
+          "auto_direct": {
+            "median": 4.469227677354835,
+            "p95": 11.972757523035524,
+            "max": 18.3778034775841
+          },
+          "auto_intensity": {
+            "median": 6.3611093629270335e-15,
+            "p95": 1.2722218725854067e-14,
+            "max": 2.5444437451708134e-14
+          },
+          "auto_lightness": {
+            "median": 0.7864727839296725,
+            "p95": 1.0089325929873998,
+            "max": 16.483496151273815
+          },
+          "none_direct_hue": {
+            "median": 3.037766038358379,
+            "p95": 3.2445332610755777,
+            "max": 3.2635066284147407
+          },
+          "auto_direct_hue": {
+            "median": 0.29043177655306773,
+            "p95": 0.9400644996854425,
+            "max": 7.804566775586203
+          }
+        }
+      },
+      {
+        "brightnessThreshold": 0.001,
+        "chromaSpanThreshold": 1e-05,
+        "commonPixels": 1976,
+        "excludedPixels": 14408,
+        "metrics": {
+          "none_direct": {
+            "median": 8.984591798428884,
+            "p95": 51.44548277039822,
+            "max": 89.37086597408482
+          },
+          "none_intensity": {
+            "median": 6.3611093629270335e-15,
+            "p95": 1.2722218725854067e-14,
+            "max": 1.2722218725854067e-14
+          },
+          "none_lightness": {
+            "median": 29.99999999999998,
+            "p95": 29.999999999999996,
+            "max": 30.00000000000001
+          },
+          "auto_direct": {
+            "median": 6.152319224446841,
+            "p95": 51.10604895089473,
+            "max": 89.36040134184636
+          },
+          "auto_intensity": {
+            "median": 6.3611093629270335e-15,
+            "p95": 1.2722218725854067e-14,
+            "max": 2.5444437451708134e-14
+          },
+          "auto_lightness": {
+            "median": 0.8767744291550367,
+            "p95": 4.886677476988476,
+            "max": 16.483496151273815
+          },
+          "none_direct_hue": {
+            "median": 3.0020481858247274,
+            "p95": 3.244397653756354,
+            "max": 3.2635066284147407
+          },
+          "auto_direct_hue": {
+            "median": 0.3053498597971267,
+            "p95": 1.2617738745663047,
+            "max": 7.804566775586203
+          }
+        }
+      },
+      {
+        "brightnessThreshold": 0.001,
+        "chromaSpanThreshold": 0.0001,
+        "commonPixels": 1976,
+        "excludedPixels": 14408,
+        "metrics": {
+          "none_direct": {
+            "median": 8.984591798428884,
+            "p95": 51.44548277039822,
+            "max": 89.37086597408482
+          },
+          "none_intensity": {
+            "median": 6.3611093629270335e-15,
+            "p95": 1.2722218725854067e-14,
+            "max": 1.2722218725854067e-14
+          },
+          "none_lightness": {
+            "median": 29.99999999999998,
+            "p95": 29.999999999999996,
+            "max": 30.00000000000001
+          },
+          "auto_direct": {
+            "median": 6.152319224446841,
+            "p95": 51.10604895089473,
+            "max": 89.36040134184636
+          },
+          "auto_intensity": {
+            "median": 6.3611093629270335e-15,
+            "p95": 1.2722218725854067e-14,
+            "max": 2.5444437451708134e-14
+          },
+          "auto_lightness": {
+            "median": 0.8767744291550367,
+            "p95": 4.886677476988476,
+            "max": 16.483496151273815
+          },
+          "none_direct_hue": {
+            "median": 3.0020481858247274,
+            "p95": 3.244397653756354,
+            "max": 3.2635066284147407
+          },
+          "auto_direct_hue": {
+            "median": 0.3053498597971267,
+            "p95": 1.2617738745663047,
+            "max": 7.804566775586203
+          }
+        }
+      },
+      {
+        "brightnessThreshold": 0.001,
+        "chromaSpanThreshold": 0.001,
+        "commonPixels": 1664,
+        "excludedPixels": 14720,
+        "metrics": {
+          "none_direct": {
+            "median": 8.009088183761683,
+            "p95": 12.768238076908917,
+            "max": 15.588542051321333
+          },
+          "none_intensity": {
+            "median": 6.3611093629270335e-15,
+            "p95": 1.2722218725854067e-14,
+            "max": 1.2722218725854067e-14
+          },
+          "none_lightness": {
+            "median": 27.379226564297635,
+            "p95": 29.999999999999996,
+            "max": 30.000000000000004
+          },
+          "auto_direct": {
+            "median": 4.469227677354835,
+            "p95": 11.972757523035524,
+            "max": 18.3778034775841
+          },
+          "auto_intensity": {
+            "median": 6.3611093629270335e-15,
+            "p95": 1.2722218725854067e-14,
+            "max": 2.5444437451708134e-14
+          },
+          "auto_lightness": {
+            "median": 0.7864727839296725,
+            "p95": 1.0089325929873998,
+            "max": 16.483496151273815
+          },
+          "none_direct_hue": {
+            "median": 3.037766038358379,
+            "p95": 3.2445332610755777,
+            "max": 3.2635066284147407
+          },
+          "auto_direct_hue": {
+            "median": 0.29043177655306773,
+            "p95": 0.9400644996854425,
+            "max": 7.804566775586203
+          }
+        }
+      },
+      {
+        "brightnessThreshold": 0.01,
+        "chromaSpanThreshold": 1e-05,
+        "commonPixels": 1076,
+        "excludedPixels": 15308,
+        "metrics": {
+          "none_direct": {
+            "median": 9.856652561886074,
+            "p95": 13.14734005945178,
+            "max": 15.588542051321333
+          },
+          "none_intensity": {
+            "median": 6.3611093629270335e-15,
+            "p95": 1.2722218725854067e-14,
+            "max": 1.2722218725854067e-14
+          },
+          "none_lightness": {
+            "median": 18.49487291181982,
+            "p95": 29.999999999999993,
+            "max": 29.999999999999996
+          },
+          "auto_direct": {
+            "median": 6.997932856271756,
+            "p95": 13.27040719603396,
+            "max": 18.3778034775841
+          },
+          "auto_intensity": {
+            "median": 6.3611093629270335e-15,
+            "p95": 1.2722218725854067e-14,
+            "max": 2.5444437451708134e-14
+          },
+          "auto_lightness": {
+            "median": 0.9645383098048254,
+            "p95": 1.010314396260666,
+            "max": 16.483496151273815
+          },
+          "none_direct_hue": {
+            "median": 3.128987607106111,
+            "p95": 3.255625969721929,
+            "max": 3.2635066284147407
+          },
+          "auto_direct_hue": {
+            "median": 0.29549705430217016,
+            "p95": 1.0663846096781024,
+            "max": 7.804566775586203
+          }
+        }
+      },
+      {
+        "brightnessThreshold": 0.01,
+        "chromaSpanThreshold": 0.0001,
+        "commonPixels": 1076,
+        "excludedPixels": 15308,
+        "metrics": {
+          "none_direct": {
+            "median": 9.856652561886074,
+            "p95": 13.14734005945178,
+            "max": 15.588542051321333
+          },
+          "none_intensity": {
+            "median": 6.3611093629270335e-15,
+            "p95": 1.2722218725854067e-14,
+            "max": 1.2722218725854067e-14
+          },
+          "none_lightness": {
+            "median": 18.49487291181982,
+            "p95": 29.999999999999993,
+            "max": 29.999999999999996
+          },
+          "auto_direct": {
+            "median": 6.997932856271756,
+            "p95": 13.27040719603396,
+            "max": 18.3778034775841
+          },
+          "auto_intensity": {
+            "median": 6.3611093629270335e-15,
+            "p95": 1.2722218725854067e-14,
+            "max": 2.5444437451708134e-14
+          },
+          "auto_lightness": {
+            "median": 0.9645383098048254,
+            "p95": 1.010314396260666,
+            "max": 16.483496151273815
+          },
+          "none_direct_hue": {
+            "median": 3.128987607106111,
+            "p95": 3.255625969721929,
+            "max": 3.2635066284147407
+          },
+          "auto_direct_hue": {
+            "median": 0.29549705430217016,
+            "p95": 1.0663846096781024,
+            "max": 7.804566775586203
+          }
+        }
+      },
+      {
+        "brightnessThreshold": 0.01,
+        "chromaSpanThreshold": 0.001,
+        "commonPixels": 1076,
+        "excludedPixels": 15308,
+        "metrics": {
+          "none_direct": {
+            "median": 9.856652561886074,
+            "p95": 13.14734005945178,
+            "max": 15.588542051321333
+          },
+          "none_intensity": {
+            "median": 6.3611093629270335e-15,
+            "p95": 1.2722218725854067e-14,
+            "max": 1.2722218725854067e-14
+          },
+          "none_lightness": {
+            "median": 18.49487291181982,
+            "p95": 29.999999999999993,
+            "max": 29.999999999999996
+          },
+          "auto_direct": {
+            "median": 6.997932856271756,
+            "p95": 13.27040719603396,
+            "max": 18.3778034775841
+          },
+          "auto_intensity": {
+            "median": 6.3611093629270335e-15,
+            "p95": 1.2722218725854067e-14,
+            "max": 2.5444437451708134e-14
+          },
+          "auto_lightness": {
+            "median": 0.9645383098048254,
+            "p95": 1.010314396260666,
+            "max": 16.483496151273815
+          },
+          "none_direct_hue": {
+            "median": 3.128987607106111,
+            "p95": 3.255625969721929,
+            "max": 3.2635066284147407
+          },
+          "auto_direct_hue": {
+            "median": 0.29549705430217016,
+            "p95": 1.0663846096781024,
+            "max": 7.804566775586203
+          }
+        }
+      }
+    ],
+    "scope": "Input-coordinate regions retained in full; undefined/dim counts reported rather than silently discarded. Threshold grid is exploratory and not an acceptance gate, noise model or perceptual assessment."
+  },
+  "limitations": [
+    "One noiseless proportional color and profile; exploratory threshold grid is not calibrated for real noise or vision.",
+    "Input-defined spatial regions retain all positions, but hue summaries still require chromatic outputs and report that denominator explicitly.",
+    "RGB change from input can be intentional for presentation and is not itself a quality score. No best-workflow ranking established."
+  ],
+  "archive": "Prove-HDRMT-support-sensitivity-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

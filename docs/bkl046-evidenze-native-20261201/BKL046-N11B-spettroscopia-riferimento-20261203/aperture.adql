@@ -1,0 +1,1 @@
+SELECT TOP 200 obs_publisher_did, target_name, instrument_name, s_ra, s_dec, s_region, em_min, em_max, em_res_power, dataproduct_type, obs_collection FROM ivoa.ObsCore WHERE 1=INTERSECTS(s_region,CIRCLE('ICRS',74.2,-66.405,5.0/3600.0)) AND dataproduct_type IN ('cube','spectrum') AND em_min<=6.555E-7 AND em_max>=6.593E-7 ORDER BY s_dec

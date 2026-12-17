@@ -1,0 +1,39 @@
+{
+  "status": "FROZEN_NATIVE_ADAPTER_CHECK_ON_REUSED_DEVELOPMENT_INPUTS",
+  "selectedDatasetIndices": [
+    0,
+    1,
+    2
+  ],
+  "regimes": 5,
+  "framesPerDataset": 8,
+  "totalNativeImages": 120,
+  "imageGeometry": [
+    8,
+    8
+  ],
+  "channels": 1,
+  "bitsPerSample": 64,
+  "normalizationElectrons": 1000000,
+  "knownBackgroundElectrons": 100,
+  "aperture": "All64pixels",
+  "measurements": [
+    "Native Image.mean multiplied by64 and1e6 minus knownbackground6400",
+    "Pixelwise float64 load/read agreement and retained history index",
+    "Frame-aperture totals and mean/sample variance reconstructed fromnative readings"
+  ],
+  "tolerances": {
+    "absoluteFrameApertureElectrons": 1e-08,
+    "relativeVariance": 1e-10
+  },
+  "parentNpzsSha256": "1c40e4e442080e3ea260e2b7f523c55adb6d4e18074c957c6d2a17f08b8c4813",
+  "parentReportSha256": "5b4e7068740b2c83dffa9912f631d121f4043eea4db87c45464a237d7744bc57",
+  "limits": [
+    "120reused mathematical/synthetic frames,not independent new fields.",
+    "Native pixel storage/mean adapter only;no PixInsight integration,background fitting,uncertainty calibration or real camera validation.",
+    "Knownflatbackground providedonly for this controlled adapter test."
+  ],
+  "newIndependentNoiseFields": 0,
+  "activatedInPortal": false,
+  "completeStudy": false
+}

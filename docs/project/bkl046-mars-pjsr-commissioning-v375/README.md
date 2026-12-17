@@ -1,0 +1,7 @@
+# BKL-046 · Sonda con token ristretto v375
+
+L'installatore calcola l'impronta e analizza gli stessi byte del manifest. Registra il servizio come disabilitato, verifica il SID ristretto e il solo privilegio SeChangeNotifyPrivilege, pubblica la directory protetta e abilita l'avvio su richiesta. L'installatore non avvia il servizio. Un errore prima dell'abilitazione lascia il servizio disabilitato. [Configurazione del SID di servizio](https://learn.microsoft.com/en-us/windows/win32/api/winsvc/ns-winsvc-service_sid_info)
+
+La sonda richiede che il token effettivo contenga il SID di servizio e il SID write-restricted. Verifica la lettura del record per tipo, identità e impronta. La matrice dei diritti usa OPEN_EXISTING e chiude ogni handle senza usare i diritti richiesti. Tocca in sola lettura il registro, il lock e le directory antenate. La qualificazione fallisce se anche un solo accesso modificante è disponibile o non classificato. Il percorso della sonda fissa il runtime e il codice che esegue la prova DPAPI sintetica. Nessun sistema di controllo generale impedisce l'avvio di altre immagini eseguibili.
+
+Sulla VM il duplicato ristretto del token interattivo ha letto il record canonico e Windows ha negato tutti i diritti modificanti verificati. Il token interattivo ordinario aveva 34 aperture modificanti consentite. La prova non ha esercitato quelle aperture su dati o permessi. Registro e PixInsight sono rimasti intatti. Il token ristretto del servizio effettivo e la sua lettura in sessione 0 restano da verificare dopo revisione.

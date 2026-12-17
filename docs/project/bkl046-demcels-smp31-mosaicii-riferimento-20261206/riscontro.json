@@ -1,0 +1,602 @@
+{
+  "schema": "BKL046_SMP31_MOSAIC_II_FULL_MASK_GEOMETRY_V1",
+  "siaSha256": "75305186febbd9266bdebb8070a1e60a34cda959e44850b7774f90c9e90025a8",
+  "independentInstrumentAndEpoch": true,
+  "sameBandpassAsDeMCELS": false,
+  "scientificClosure": false,
+  "observations": [
+    {
+      "dateUtc": "2010-01-08 04:19:49.7+00",
+      "fullMask": {
+        "file": "tu250145.fits.gz",
+        "bytes": 91486,
+        "archiveMd5": "5d2d1cbd04f1acd9999a48afeabcb374",
+        "sha256": "b884f1359ed3342b08182eaa85e362cff5abfbe8315c16f6cbfa0141a6c12662"
+      },
+      "fullMaskDetectors": [
+        {
+          "index": 1,
+          "detector": "ccd1",
+          "xy": [
+            4148.009762809702,
+            2508.127395356957
+          ],
+          "inside": false,
+          "marginPixels": -2101.009762809702
+        },
+        {
+          "index": 2,
+          "detector": "ccd2",
+          "xy": [
+            2046.660872078574,
+            2495.0098597209
+          ],
+          "inside": true,
+          "marginPixels": 0.3391279214260976
+        },
+        {
+          "index": 3,
+          "detector": "ccd3",
+          "xy": [
+            -54.45221947887004,
+            2491.720157811237
+          ],
+          "inside": false,
+          "marginPixels": -54.45221947887004
+        },
+        {
+          "index": 4,
+          "detector": "ccd4",
+          "xy": [
+            -2144.329329299763,
+            2499.4595703089317
+          ],
+          "inside": false,
+          "marginPixels": -2144.329329299763
+        },
+        {
+          "index": 5,
+          "detector": "ccd5",
+          "xy": [
+            4148.036967732007,
+            -1621.7525902293974
+          ],
+          "inside": false,
+          "marginPixels": -2101.036967732007
+        },
+        {
+          "index": 6,
+          "detector": "ccd6",
+          "xy": [
+            2047.147489570108,
+            -1626.1807986599465
+          ],
+          "inside": false,
+          "marginPixels": -1626.1807986599465
+        },
+        {
+          "index": 7,
+          "detector": "ccd7",
+          "xy": [
+            -52.90286957827292,
+            -1633.8206159784454
+          ],
+          "inside": false,
+          "marginPixels": -1633.8206159784454
+        },
+        {
+          "index": 8,
+          "detector": "ccd8",
+          "xy": [
+            -2133.5057877386444,
+            -1633.3904740290827
+          ],
+          "inside": false,
+          "marginPixels": -2133.5057877386444
+        }
+      ],
+      "pairedDetectors": [
+        {
+          "hduIndex": 2,
+          "scienceImage": {
+            "file": "tu250144-hdu02.fits",
+            "subsetSha256": "91c747c026c9e17520bbe9dc568b234d715015bdbc09a1620a36bccdf49e4571",
+            "bytes": 33589440,
+            "parentArchiveMd5": "f1da4fc7d7aeebde90fc667a78be9c88",
+            "requestedHdu": 2,
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/f1da4fc7d7aeebde90fc667a78be9c88/?hdus=0,2",
+            "archiveType": "image",
+            "primaryHeader": {
+              "INSTRUME": "mosaic_2",
+              "PROPID": "2009B-0523",
+              "FILTER": "ha H-alpha c6009",
+              "DATE-OBS": "2010-01-08T04:17:19.7",
+              "EXPTIME": 300.0,
+              "OBSTYPE": "object"
+            },
+            "detectorHeader": {
+              "EXTNAME": "ccd2",
+              "CCDNAME": "SITe #98164FACR10-02 (NOAO 21)",
+              "IMAGEID": 2,
+              "SATURATE": 39000,
+              "BUNIT": "counts/s",
+              "NAXIS1": 2048,
+              "NAXIS2": 4096
+            },
+            "inheritedPrimaryWAT": [
+              "WAT1_001",
+              "WAT2_001"
+            ]
+          },
+          "dataQuality": {
+            "file": "tu250145-hdu02.fits",
+            "subsetSha256": "7d04f251c08f044ee1dc7c0689c81e9b91868e77f71ed1595dc68d31c22d4e7c",
+            "bytes": 95040,
+            "parentArchiveMd5": "5d2d1cbd04f1acd9999a48afeabcb374",
+            "requestedHdu": 2,
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/5d2d1cbd04f1acd9999a48afeabcb374/?hdus=0,2",
+            "archiveType": "dqmask",
+            "primaryHeader": {
+              "INSTRUME": "mosaic_2",
+              "PROPID": "2009B-0523",
+              "FILTER": "ha H-alpha c6009",
+              "DATE-OBS": "2010-01-08T04:17:19.7",
+              "EXPTIME": 300.0,
+              "OBSTYPE": "object"
+            },
+            "detectorHeader": {
+              "EXTNAME": "ccd2",
+              "CCDNAME": "SITe #98164FACR10-02 (NOAO 21)",
+              "IMAGEID": 2,
+              "SATURATE": 39000,
+              "BUNIT": "counts/s",
+              "NAXIS1": 2048,
+              "NAXIS2": 4096
+            },
+            "inheritedPrimaryWAT": [
+              "WAT1_001",
+              "WAT2_001"
+            ]
+          },
+          "ccdShape": [
+            4096,
+            2048
+          ],
+          "targetPixelXY": [
+            2046.660872078574,
+            2495.0098597209
+          ],
+          "targetWithinDetector": true,
+          "pixelScaleArcsec": [
+            0.2696521185736371,
+            0.26976049759228693
+          ],
+          "scienceMaskWcsMaxErrorPixel": 1.755307102803618e-10,
+          "exclusion": "Insufficient detector margin"
+        }
+      ]
+    },
+    {
+      "dateUtc": "2010-01-08 04:27:32+00",
+      "fullMask": {
+        "file": "tu250155.fits.gz",
+        "bytes": 91735,
+        "archiveMd5": "16a457ee111c38f08ae269d82e5adeaf",
+        "sha256": "aac3ce17abeb3dbe5ada415fd6b649b7f976c0dc7dc33a824b525d37854d0661"
+      },
+      "fullMaskDetectors": [
+        {
+          "index": 1,
+          "detector": "ccd1",
+          "xy": [
+            4402.186167917945,
+            2364.0529120018
+          ],
+          "inside": false,
+          "marginPixels": -2355.1861679179447
+        },
+        {
+          "index": 2,
+          "detector": "ccd2",
+          "xy": [
+            2299.8937816709195,
+            2349.565384359381
+          ],
+          "inside": false,
+          "marginPixels": -252.89378167091945
+        },
+        {
+          "index": 3,
+          "detector": "ccd3",
+          "xy": [
+            198.60495980493292,
+            2346.731808970747
+          ],
+          "inside": true,
+          "marginPixels": 198.60495980493292
+        },
+        {
+          "index": 4,
+          "detector": "ccd4",
+          "xy": [
+            -1891.8299386185554,
+            2353.4118539631563
+          ],
+          "inside": false,
+          "marginPixels": -1891.8299386185554
+        },
+        {
+          "index": 5,
+          "detector": "ccd5",
+          "xy": [
+            4401.544344810734,
+            -1765.7111754942675
+          ],
+          "inside": false,
+          "marginPixels": -2354.5443448107344
+        },
+        {
+          "index": 6,
+          "detector": "ccd6",
+          "xy": [
+            2299.916674068892,
+            -1771.119142663194
+          ],
+          "inside": false,
+          "marginPixels": -1771.119142663194
+        },
+        {
+          "index": 7,
+          "detector": "ccd7",
+          "xy": [
+            200.26892873194345,
+            -1779.0811731965346
+          ],
+          "inside": false,
+          "marginPixels": -1779.0811731965346
+        },
+        {
+          "index": 8,
+          "detector": "ccd8",
+          "xy": [
+            -1880.8016691197702,
+            -1778.8692533782403
+          ],
+          "inside": false,
+          "marginPixels": -1880.8016691197702
+        }
+      ],
+      "pairedDetectors": [
+        {
+          "hduIndex": 3,
+          "scienceImage": {
+            "file": "tu250154-hdu03.fits",
+            "subsetSha256": "af5b30a962af77297016fdba8a17ee8206528ed38cb674b758ee72b6dd804c2f",
+            "bytes": 33589440,
+            "parentArchiveMd5": "2cfb01286a2aad4f06002b0bc7d5ddc9",
+            "requestedHdu": 3,
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/2cfb01286a2aad4f06002b0bc7d5ddc9/?hdus=0,3",
+            "archiveType": "image",
+            "primaryHeader": {
+              "INSTRUME": "mosaic_2",
+              "PROPID": "2009B-0523",
+              "FILTER": "ha H-alpha c6009",
+              "DATE-OBS": "2010-01-08T04:25:02.0",
+              "EXPTIME": 300.0,
+              "OBSTYPE": "object"
+            },
+            "detectorHeader": {
+              "EXTNAME": "ccd3",
+              "CCDNAME": "SITe #98261FACR06-02 (NOAO 28)",
+              "IMAGEID": 3,
+              "SATURATE": 28000,
+              "BUNIT": "counts/s",
+              "NAXIS1": 2048,
+              "NAXIS2": 4096
+            },
+            "inheritedPrimaryWAT": [
+              "WAT1_001",
+              "WAT2_001"
+            ]
+          },
+          "dataQuality": {
+            "file": "tu250155-hdu03.fits",
+            "subsetSha256": "6ad15d573a20537358ae5a776f42eba2b480c085c990dec936bc7b124c71cdf6",
+            "bytes": 86400,
+            "parentArchiveMd5": "16a457ee111c38f08ae269d82e5adeaf",
+            "requestedHdu": 3,
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/16a457ee111c38f08ae269d82e5adeaf/?hdus=0,3",
+            "archiveType": "dqmask",
+            "primaryHeader": {
+              "INSTRUME": "mosaic_2",
+              "PROPID": "2009B-0523",
+              "FILTER": "ha H-alpha c6009",
+              "DATE-OBS": "2010-01-08T04:25:02.0",
+              "EXPTIME": 300.0,
+              "OBSTYPE": "object"
+            },
+            "detectorHeader": {
+              "EXTNAME": "ccd3",
+              "CCDNAME": "SITe #98261FACR06-02 (NOAO 28)",
+              "IMAGEID": 3,
+              "SATURATE": 28000,
+              "BUNIT": "counts/s",
+              "NAXIS1": 2048,
+              "NAXIS2": 4096
+            },
+            "inheritedPrimaryWAT": [
+              "WAT1_001",
+              "WAT2_001"
+            ]
+          },
+          "ccdShape": [
+            4096,
+            2048
+          ],
+          "targetPixelXY": [
+            198.60495980493292,
+            2346.731808970747
+          ],
+          "targetWithinDetector": true,
+          "pixelScaleArcsec": [
+            0.2697737112059109,
+            0.26979510688690955
+          ],
+          "scienceMaskWcsMaxErrorPixel": 2.734368529309298e-10,
+          "extNameAgreement": true,
+          "centerDq": 4,
+          "centerScience": 53.21224594116211,
+          "apertures": [
+            {
+              "radiusArcsec": 1.5,
+              "pixels": 97,
+              "finitePixels": 97,
+              "dqHistogram": {
+                "0": 60,
+                "4": 37
+              }
+            },
+            {
+              "radiusArcsec": 2.5,
+              "pixels": 270,
+              "finitePixels": 270,
+              "dqHistogram": {
+                "0": 233,
+                "4": 37
+              }
+            },
+            {
+              "radiusArcsec": 3.5,
+              "pixels": 536,
+              "finitePixels": 536,
+              "dqHistogram": {
+                "0": 499,
+                "4": 37
+              }
+            },
+            {
+              "radiusArcsec": 10.0,
+              "pixels": 4351,
+              "finitePixels": 4351,
+              "dqHistogram": {
+                "0": 4314,
+                "4": 37
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dateUtc": "2010-01-08 04:35:14.3+00",
+      "fullMask": {
+        "file": "tu250161.fits.gz",
+        "bytes": 90411,
+        "archiveMd5": "dc431bcbbe6db0defb309b26c1fb0393",
+        "sha256": "3d415737b054faa0866526135786c3bbfdf6758e8e53e540188efe52f53b60ba"
+      },
+      "fullMaskDetectors": [
+        {
+          "index": 1,
+          "detector": "ccd1",
+          "xy": [
+            3932.923427211103,
+            2672.430574887622
+          ],
+          "inside": false,
+          "marginPixels": -1885.923427211103
+        },
+        {
+          "index": 2,
+          "detector": "ccd2",
+          "xy": [
+            1831.6796940586166,
+            2660.178657249553
+          ],
+          "inside": true,
+          "marginPixels": 215.32030594138337
+        },
+        {
+          "index": 3,
+          "detector": "ccd3",
+          "xy": [
+            -269.1156701132394,
+            2656.4713899569306
+          ],
+          "inside": false,
+          "marginPixels": -269.1156701132394
+        },
+        {
+          "index": 4,
+          "detector": "ccd4",
+          "xy": [
+            -2358.2455115364646,
+            2665.2587758596833
+          ],
+          "inside": false,
+          "marginPixels": -2358.2455115364646
+        },
+        {
+          "index": 5,
+          "detector": "ccd5",
+          "xy": [
+            3933.117730068848,
+            -1457.376056995118
+          ],
+          "inside": false,
+          "marginPixels": -1886.1177300688478
+        },
+        {
+          "index": 6,
+          "detector": "ccd6",
+          "xy": [
+            1832.3197710651878,
+            -1461.798346575906
+          ],
+          "inside": false,
+          "marginPixels": -1461.798346575906
+        },
+        {
+          "index": 7,
+          "detector": "ccd7",
+          "xy": [
+            -267.7405518434813,
+            -1468.8817619493684
+          ],
+          "inside": false,
+          "marginPixels": -1468.8817619493684
+        },
+        {
+          "index": 8,
+          "detector": "ccd8",
+          "xy": [
+            -2348.1775955882513,
+            -1467.9583535294705
+          ],
+          "inside": false,
+          "marginPixels": -2348.1775955882513
+        }
+      ],
+      "pairedDetectors": [
+        {
+          "hduIndex": 2,
+          "scienceImage": {
+            "file": "tu250160-hdu02.fits",
+            "subsetSha256": "027532d7617b60671d1a20279fe651ac944a6069dad63d5defb40dc820abb26c",
+            "bytes": 33589440,
+            "parentArchiveMd5": "ad30729b68076bf9bf31ccad9715db69",
+            "requestedHdu": 2,
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/ad30729b68076bf9bf31ccad9715db69/?hdus=0,2",
+            "archiveType": "image",
+            "primaryHeader": {
+              "INSTRUME": "mosaic_2",
+              "PROPID": "2009B-0523",
+              "FILTER": "ha H-alpha c6009",
+              "DATE-OBS": "2010-01-08T04:32:44.3",
+              "EXPTIME": 300.0,
+              "OBSTYPE": "object"
+            },
+            "detectorHeader": {
+              "EXTNAME": "ccd2",
+              "CCDNAME": "SITe #98164FACR10-02 (NOAO 21)",
+              "IMAGEID": 2,
+              "SATURATE": 39000,
+              "BUNIT": "counts/s",
+              "NAXIS1": 2048,
+              "NAXIS2": 4096
+            },
+            "inheritedPrimaryWAT": [
+              "WAT1_001",
+              "WAT2_001"
+            ]
+          },
+          "dataQuality": {
+            "file": "tu250161-hdu02.fits",
+            "subsetSha256": "262e7e701f005908e2d9f4d549835bb2c9dc82b56296ffe9a416847c5b0d787c",
+            "bytes": 95040,
+            "parentArchiveMd5": "dc431bcbbe6db0defb309b26c1fb0393",
+            "requestedHdu": 2,
+            "url": "https://astroarchive.noirlab.edu/api/retrieve/dc431bcbbe6db0defb309b26c1fb0393/?hdus=0,2",
+            "archiveType": "dqmask",
+            "primaryHeader": {
+              "INSTRUME": "mosaic_2",
+              "PROPID": "2009B-0523",
+              "FILTER": "ha H-alpha c6009",
+              "DATE-OBS": "2010-01-08T04:32:44.3",
+              "EXPTIME": 300.0,
+              "OBSTYPE": "object"
+            },
+            "detectorHeader": {
+              "EXTNAME": "ccd2",
+              "CCDNAME": "SITe #98164FACR10-02 (NOAO 21)",
+              "IMAGEID": 2,
+              "SATURATE": 39000,
+              "BUNIT": "counts/s",
+              "NAXIS1": 2048,
+              "NAXIS2": 4096
+            },
+            "inheritedPrimaryWAT": [
+              "WAT1_001",
+              "WAT2_001"
+            ]
+          },
+          "ccdShape": [
+            4096,
+            2048
+          ],
+          "targetPixelXY": [
+            1831.6796940586166,
+            2660.178657249553
+          ],
+          "targetWithinDetector": true,
+          "pixelScaleArcsec": [
+            0.2696654858475869,
+            0.2697668957053451
+          ],
+          "scienceMaskWcsMaxErrorPixel": 4.2699208333884987e-10,
+          "extNameAgreement": true,
+          "centerDq": 4,
+          "centerScience": 84.83391571044922,
+          "apertures": [
+            {
+              "radiusArcsec": 1.5,
+              "pixels": 98,
+              "finitePixels": 98,
+              "dqHistogram": {
+                "0": 75,
+                "4": 23
+              }
+            },
+            {
+              "radiusArcsec": 2.5,
+              "pixels": 271,
+              "finitePixels": 271,
+              "dqHistogram": {
+                "0": 248,
+                "4": 23
+              }
+            },
+            {
+              "radiusArcsec": 3.5,
+              "pixels": 530,
+              "finitePixels": 530,
+              "dqHistogram": {
+                "0": 507,
+                "4": 23
+              }
+            },
+            {
+              "radiusArcsec": 10.0,
+              "pixels": 4342,
+              "finitePixels": 4342,
+              "dqHistogram": {
+                "0": 4319,
+                "4": 23
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

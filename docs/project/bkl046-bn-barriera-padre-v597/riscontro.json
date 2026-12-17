@@ -1,0 +1,94 @@
+{
+  "installedAdapterSha256": "2fe08ef35c126f97b9fce3e382070acf21070ebe8c76fcf5519dc393024464a2",
+  "results": [
+    {
+      "mode": "success",
+      "traces": [
+        "request-auth",
+        "guardian-start",
+        "guardian-reply",
+        "parent-start",
+        "guardian-bind",
+        "bound-record-read",
+        "parent-barrier",
+        "parent-exit",
+        "artifact-custody",
+        "release"
+      ],
+      "releaseCommands": 1
+    },
+    {
+      "mode": "unauthorized",
+      "traces": [
+        "request-auth"
+      ],
+      "releaseCommands": 0
+    },
+    {
+      "mode": "denied",
+      "traces": [
+        "request-auth",
+        "guardian-start",
+        "guardian-reply"
+      ],
+      "releaseCommands": 0
+    },
+    {
+      "mode": "bad-bind",
+      "traces": [
+        "request-auth",
+        "guardian-start",
+        "guardian-reply",
+        "parent-start",
+        "guardian-bind"
+      ],
+      "releaseCommands": 0
+    },
+    {
+      "mode": "bad-active",
+      "traces": [
+        "request-auth",
+        "guardian-start",
+        "guardian-reply",
+        "parent-start",
+        "guardian-bind",
+        "bound-record-read"
+      ],
+      "releaseCommands": 0
+    },
+    {
+      "mode": "parent-failure",
+      "traces": [
+        "request-auth",
+        "guardian-start",
+        "guardian-reply",
+        "parent-start",
+        "guardian-bind",
+        "bound-record-read",
+        "parent-barrier",
+        "parent-exit"
+      ],
+      "releaseCommands": 0
+    },
+    {
+      "mode": "partial-capture",
+      "traces": [
+        "request-auth",
+        "guardian-start",
+        "guardian-reply",
+        "parent-start",
+        "guardian-bind",
+        "bound-record-read",
+        "parent-barrier",
+        "parent-exit",
+        "artifact-custody"
+      ],
+      "releaseCommands": 0
+    }
+  ],
+  "exactAdapterExecutedWithMocks": true,
+  "realProcessSpawns": 0,
+  "realRegistryAccessesDuringReplay": 0,
+  "admissionRequested": false,
+  "nativeCalls": 0
+}

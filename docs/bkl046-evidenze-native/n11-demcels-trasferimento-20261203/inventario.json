@@ -1,0 +1,938 @@
+{
+  "N11F": {
+    "query": "https://datalab.noirlab.edu/sia/demcels_dr1?POS=74.14583333333333%2C-66.53444444444445&SIZE=0.02%2C0.02&FORMAT=image%2Ffits",
+    "sha256": "79975e4abbec01b330df108a7af5a37c976d15c2116bdc42ede48c384fa4ef1f",
+    "products": [
+      "LMC_c01_T11.N662.t030.dr01.fits",
+      "LMC_c01_T11.ha_sub_r.dr01.fits",
+      "LMC_c01_T11.r.t008.dr01.fits",
+      "LMC_c01_T11.r.t060.dr01.fits",
+      "LMC_c02_T01.r.t008.dr01.fits",
+      "LMC_c02_T01.r.t060.dr01.fits"
+    ],
+    "columns": [
+      {
+        "ID": "assoc_id",
+        "name": "assoc_id",
+        "datatype": "char",
+        "utype": "im:Association.ID",
+        "arraysize": "*"
+      },
+      {
+        "ID": "access_url",
+        "name": "access_url",
+        "datatype": "char",
+        "ucd": "VOX:Image_AccessReference",
+        "utype": "im:Access.Reference",
+        "arraysize": "*"
+      },
+      {
+        "ID": "access_format",
+        "name": "access_format",
+        "datatype": "char",
+        "ucd": "VOX:Image_Format",
+        "utype": "im:Access.Format",
+        "arraysize": "*"
+      },
+      {
+        "ID": "access_estsize",
+        "name": "access_estsize",
+        "datatype": "int",
+        "ucd": "VOX:Image_FileSize",
+        "utype": "im:Access.Size",
+        "unit": "bytes"
+      },
+      {
+        "ID": "calib_level",
+        "name": "calib_level",
+        "datatype": "long",
+        "utype": "im:Dataset.CalibLevel"
+      },
+      {
+        "ID": "im_naxes",
+        "name": "im_naxes",
+        "datatype": "int",
+        "ucd": "VOX:Image_Naxes",
+        "utype": "im:Image.Naxes"
+      },
+      {
+        "ID": "im_naxis",
+        "name": "im_naxis",
+        "datatype": "int",
+        "ucd": "VOX:Image_Naxis",
+        "utype": "im:Image.Naxis",
+        "arraysize": "*"
+      },
+      {
+        "ID": "im_scale",
+        "name": "im_scale",
+        "datatype": "double",
+        "ucd": "VOX:Image_Scale",
+        "utype": "im:Image.Scale",
+        "arraysize": "*",
+        "unit": "deg"
+      },
+      {
+        "ID": "obs_title",
+        "name": "obs_title",
+        "datatype": "char",
+        "ucd": "VOX:Image_Title",
+        "utype": "im:DataID.Title",
+        "arraysize": "*"
+      },
+      {
+        "ID": "obs_id",
+        "name": "obs_id",
+        "datatype": "char",
+        "utype": "im:DataID.ObservationID",
+        "arraysize": "*"
+      },
+      {
+        "ID": "instrument_name",
+        "name": "instrument_name",
+        "datatype": "char",
+        "ucd": "INST_ID",
+        "utype": "im:Provenance.ObsConfig.Instrument.name",
+        "arraysize": "*"
+      },
+      {
+        "ID": "obs_bandpass",
+        "name": "obs_bandpass",
+        "datatype": "char",
+        "ucd": "VOX:BandPass_ID",
+        "utype": "im:Provenance.ObsConfig.Bandpass",
+        "arraysize": "*"
+      },
+      {
+        "ID": "preview",
+        "name": "preview",
+        "datatype": "char",
+        "ucd": "meta.ref.url",
+        "utype": "im:Curation.Preview",
+        "arraysize": "*"
+      },
+      {
+        "ID": "s_ra",
+        "name": "s_ra",
+        "datatype": "double",
+        "ucd": "POS_EQ_RA_MAIN",
+        "utype": "im:Char.SpatialAxis.Coverage.Location.Coord.Position2D.Value2.C1",
+        "unit": "deg"
+      },
+      {
+        "ID": "s_dec",
+        "name": "s_dec",
+        "datatype": "double",
+        "ucd": "POS_EQ_DEC_MAIN",
+        "utype": "im:Char.SpatialAxis.Coverage.Location.Coord.Position2D.Value2.C2",
+        "unit": "deg"
+      },
+      {
+        "ID": "em_min",
+        "name": "em_min",
+        "datatype": "double",
+        "ucd": "VOX:BandPass_LoLimit",
+        "utype": "im:Char.SpectralAxis.Coverage.Bounds.Limits.LoLimit",
+        "unit": "m"
+      },
+      {
+        "ID": "em_max",
+        "name": "em_max",
+        "datatype": "double",
+        "ucd": "VOX:BandPass_HiLimit",
+        "utype": "im:Char.SpectralAxis.Coverage.Bounds.Limits.HiLimit",
+        "unit": "m"
+      },
+      {
+        "ID": "em_res_power",
+        "name": "em_res_power",
+        "datatype": "double",
+        "ucd": "spect.resolution",
+        "utype": "im:Char.SpectralAxis.Resolution.ResolPower.RefVal"
+      },
+      {
+        "ID": "object",
+        "name": "object",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "airmass",
+        "name": "airmass",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "project_code",
+        "name": "project_code",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "magzero",
+        "name": "magzero",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "prodtype",
+        "name": "prodtype",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "seeing",
+        "name": "seeing",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "fwhm",
+        "name": "fwhm",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "exptime",
+        "name": "exptime",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "photflag",
+        "name": "photflag",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "proctype",
+        "name": "proctype",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "date_obs",
+        "name": "date_obs",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "mjd_obs",
+        "name": "mjd_obs",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "elliptic",
+        "name": "elliptic",
+        "datatype": "char",
+        "arraysize": "*"
+      }
+    ]
+  },
+  "N11B": {
+    "query": "https://datalab.noirlab.edu/sia/demcels_dr1?POS=74.2%2C-66.405&SIZE=0.02%2C0.02&FORMAT=image%2Ffits",
+    "sha256": "f2c4688db189891e7f4009018d9a2fa7806054ebe97ec99e454a491b86dd8507",
+    "products": [
+      "LMC_c01_T11.N662.t030.dr01.fits",
+      "LMC_c01_T11.ha_sub_r.dr01.fits",
+      "LMC_c01_T11.r.t008.dr01.fits",
+      "LMC_c01_T11.r.t060.dr01.fits",
+      "LMC_c01_T12.N662.t030.dr01.fits",
+      "LMC_c01_T12.ha_sub_r.dr01.fits",
+      "LMC_c01_T12.r.t008.dr01.fits",
+      "LMC_c01_T12.r.t060.dr01.fits",
+      "LMC_c02_T01.r.t008.dr01.fits",
+      "LMC_c02_T01.r.t060.dr01.fits"
+    ],
+    "columns": [
+      {
+        "ID": "assoc_id",
+        "name": "assoc_id",
+        "datatype": "char",
+        "utype": "im:Association.ID",
+        "arraysize": "*"
+      },
+      {
+        "ID": "access_url",
+        "name": "access_url",
+        "datatype": "char",
+        "ucd": "VOX:Image_AccessReference",
+        "utype": "im:Access.Reference",
+        "arraysize": "*"
+      },
+      {
+        "ID": "access_format",
+        "name": "access_format",
+        "datatype": "char",
+        "ucd": "VOX:Image_Format",
+        "utype": "im:Access.Format",
+        "arraysize": "*"
+      },
+      {
+        "ID": "access_estsize",
+        "name": "access_estsize",
+        "datatype": "int",
+        "ucd": "VOX:Image_FileSize",
+        "utype": "im:Access.Size",
+        "unit": "bytes"
+      },
+      {
+        "ID": "calib_level",
+        "name": "calib_level",
+        "datatype": "long",
+        "utype": "im:Dataset.CalibLevel"
+      },
+      {
+        "ID": "im_naxes",
+        "name": "im_naxes",
+        "datatype": "int",
+        "ucd": "VOX:Image_Naxes",
+        "utype": "im:Image.Naxes"
+      },
+      {
+        "ID": "im_naxis",
+        "name": "im_naxis",
+        "datatype": "int",
+        "ucd": "VOX:Image_Naxis",
+        "utype": "im:Image.Naxis",
+        "arraysize": "*"
+      },
+      {
+        "ID": "im_scale",
+        "name": "im_scale",
+        "datatype": "double",
+        "ucd": "VOX:Image_Scale",
+        "utype": "im:Image.Scale",
+        "arraysize": "*",
+        "unit": "deg"
+      },
+      {
+        "ID": "obs_title",
+        "name": "obs_title",
+        "datatype": "char",
+        "ucd": "VOX:Image_Title",
+        "utype": "im:DataID.Title",
+        "arraysize": "*"
+      },
+      {
+        "ID": "obs_id",
+        "name": "obs_id",
+        "datatype": "char",
+        "utype": "im:DataID.ObservationID",
+        "arraysize": "*"
+      },
+      {
+        "ID": "instrument_name",
+        "name": "instrument_name",
+        "datatype": "char",
+        "ucd": "INST_ID",
+        "utype": "im:Provenance.ObsConfig.Instrument.name",
+        "arraysize": "*"
+      },
+      {
+        "ID": "obs_bandpass",
+        "name": "obs_bandpass",
+        "datatype": "char",
+        "ucd": "VOX:BandPass_ID",
+        "utype": "im:Provenance.ObsConfig.Bandpass",
+        "arraysize": "*"
+      },
+      {
+        "ID": "preview",
+        "name": "preview",
+        "datatype": "char",
+        "ucd": "meta.ref.url",
+        "utype": "im:Curation.Preview",
+        "arraysize": "*"
+      },
+      {
+        "ID": "s_ra",
+        "name": "s_ra",
+        "datatype": "double",
+        "ucd": "POS_EQ_RA_MAIN",
+        "utype": "im:Char.SpatialAxis.Coverage.Location.Coord.Position2D.Value2.C1",
+        "unit": "deg"
+      },
+      {
+        "ID": "s_dec",
+        "name": "s_dec",
+        "datatype": "double",
+        "ucd": "POS_EQ_DEC_MAIN",
+        "utype": "im:Char.SpatialAxis.Coverage.Location.Coord.Position2D.Value2.C2",
+        "unit": "deg"
+      },
+      {
+        "ID": "em_min",
+        "name": "em_min",
+        "datatype": "double",
+        "ucd": "VOX:BandPass_LoLimit",
+        "utype": "im:Char.SpectralAxis.Coverage.Bounds.Limits.LoLimit",
+        "unit": "m"
+      },
+      {
+        "ID": "em_max",
+        "name": "em_max",
+        "datatype": "double",
+        "ucd": "VOX:BandPass_HiLimit",
+        "utype": "im:Char.SpectralAxis.Coverage.Bounds.Limits.HiLimit",
+        "unit": "m"
+      },
+      {
+        "ID": "em_res_power",
+        "name": "em_res_power",
+        "datatype": "double",
+        "ucd": "spect.resolution",
+        "utype": "im:Char.SpectralAxis.Resolution.ResolPower.RefVal"
+      },
+      {
+        "ID": "object",
+        "name": "object",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "airmass",
+        "name": "airmass",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "project_code",
+        "name": "project_code",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "magzero",
+        "name": "magzero",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "prodtype",
+        "name": "prodtype",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "seeing",
+        "name": "seeing",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "fwhm",
+        "name": "fwhm",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "exptime",
+        "name": "exptime",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "photflag",
+        "name": "photflag",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "proctype",
+        "name": "proctype",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "date_obs",
+        "name": "date_obs",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "mjd_obs",
+        "name": "mjd_obs",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "elliptic",
+        "name": "elliptic",
+        "datatype": "char",
+        "arraysize": "*"
+      }
+    ]
+  },
+  "N11C": {
+    "query": "https://datalab.noirlab.edu/sia/demcels_dr1?POS=74.44166666666666%2C-66.46&SIZE=0.02%2C0.02&FORMAT=image%2Ffits",
+    "sha256": "3dfbad88cd1345254e89c518aa51af082a622a6b84732ac70fe7671479426a89",
+    "products": [
+      "LMC_c01_T11.N662.t030.dr01.fits",
+      "LMC_c01_T11.ha_sub_r.dr01.fits",
+      "LMC_c01_T11.r.t008.dr01.fits",
+      "LMC_c01_T11.r.t060.dr01.fits",
+      "LMC_c02_T05.r.t008.dr01.fits",
+      "LMC_c02_T05.r.t060.dr01.fits",
+      "LMC_c02_T06.r.t008.dr01.fits",
+      "LMC_c02_T06.r.t060.dr01.fits"
+    ],
+    "columns": [
+      {
+        "ID": "assoc_id",
+        "name": "assoc_id",
+        "datatype": "char",
+        "utype": "im:Association.ID",
+        "arraysize": "*"
+      },
+      {
+        "ID": "access_url",
+        "name": "access_url",
+        "datatype": "char",
+        "ucd": "VOX:Image_AccessReference",
+        "utype": "im:Access.Reference",
+        "arraysize": "*"
+      },
+      {
+        "ID": "access_format",
+        "name": "access_format",
+        "datatype": "char",
+        "ucd": "VOX:Image_Format",
+        "utype": "im:Access.Format",
+        "arraysize": "*"
+      },
+      {
+        "ID": "access_estsize",
+        "name": "access_estsize",
+        "datatype": "int",
+        "ucd": "VOX:Image_FileSize",
+        "utype": "im:Access.Size",
+        "unit": "bytes"
+      },
+      {
+        "ID": "calib_level",
+        "name": "calib_level",
+        "datatype": "long",
+        "utype": "im:Dataset.CalibLevel"
+      },
+      {
+        "ID": "im_naxes",
+        "name": "im_naxes",
+        "datatype": "int",
+        "ucd": "VOX:Image_Naxes",
+        "utype": "im:Image.Naxes"
+      },
+      {
+        "ID": "im_naxis",
+        "name": "im_naxis",
+        "datatype": "int",
+        "ucd": "VOX:Image_Naxis",
+        "utype": "im:Image.Naxis",
+        "arraysize": "*"
+      },
+      {
+        "ID": "im_scale",
+        "name": "im_scale",
+        "datatype": "double",
+        "ucd": "VOX:Image_Scale",
+        "utype": "im:Image.Scale",
+        "arraysize": "*",
+        "unit": "deg"
+      },
+      {
+        "ID": "obs_title",
+        "name": "obs_title",
+        "datatype": "char",
+        "ucd": "VOX:Image_Title",
+        "utype": "im:DataID.Title",
+        "arraysize": "*"
+      },
+      {
+        "ID": "obs_id",
+        "name": "obs_id",
+        "datatype": "char",
+        "utype": "im:DataID.ObservationID",
+        "arraysize": "*"
+      },
+      {
+        "ID": "instrument_name",
+        "name": "instrument_name",
+        "datatype": "char",
+        "ucd": "INST_ID",
+        "utype": "im:Provenance.ObsConfig.Instrument.name",
+        "arraysize": "*"
+      },
+      {
+        "ID": "obs_bandpass",
+        "name": "obs_bandpass",
+        "datatype": "char",
+        "ucd": "VOX:BandPass_ID",
+        "utype": "im:Provenance.ObsConfig.Bandpass",
+        "arraysize": "*"
+      },
+      {
+        "ID": "preview",
+        "name": "preview",
+        "datatype": "char",
+        "ucd": "meta.ref.url",
+        "utype": "im:Curation.Preview",
+        "arraysize": "*"
+      },
+      {
+        "ID": "s_ra",
+        "name": "s_ra",
+        "datatype": "double",
+        "ucd": "POS_EQ_RA_MAIN",
+        "utype": "im:Char.SpatialAxis.Coverage.Location.Coord.Position2D.Value2.C1",
+        "unit": "deg"
+      },
+      {
+        "ID": "s_dec",
+        "name": "s_dec",
+        "datatype": "double",
+        "ucd": "POS_EQ_DEC_MAIN",
+        "utype": "im:Char.SpatialAxis.Coverage.Location.Coord.Position2D.Value2.C2",
+        "unit": "deg"
+      },
+      {
+        "ID": "em_min",
+        "name": "em_min",
+        "datatype": "double",
+        "ucd": "VOX:BandPass_LoLimit",
+        "utype": "im:Char.SpectralAxis.Coverage.Bounds.Limits.LoLimit",
+        "unit": "m"
+      },
+      {
+        "ID": "em_max",
+        "name": "em_max",
+        "datatype": "double",
+        "ucd": "VOX:BandPass_HiLimit",
+        "utype": "im:Char.SpectralAxis.Coverage.Bounds.Limits.HiLimit",
+        "unit": "m"
+      },
+      {
+        "ID": "em_res_power",
+        "name": "em_res_power",
+        "datatype": "double",
+        "ucd": "spect.resolution",
+        "utype": "im:Char.SpectralAxis.Resolution.ResolPower.RefVal"
+      },
+      {
+        "ID": "object",
+        "name": "object",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "airmass",
+        "name": "airmass",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "project_code",
+        "name": "project_code",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "magzero",
+        "name": "magzero",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "prodtype",
+        "name": "prodtype",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "seeing",
+        "name": "seeing",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "fwhm",
+        "name": "fwhm",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "exptime",
+        "name": "exptime",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "photflag",
+        "name": "photflag",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "proctype",
+        "name": "proctype",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "date_obs",
+        "name": "date_obs",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "mjd_obs",
+        "name": "mjd_obs",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "elliptic",
+        "name": "elliptic",
+        "datatype": "char",
+        "arraysize": "*"
+      }
+    ]
+  },
+  "N11E": {
+    "query": "https://datalab.noirlab.edu/sia/demcels_dr1?POS=74.55%2C-66.36055555555555&SIZE=0.02%2C0.02&FORMAT=image%2Ffits",
+    "sha256": "3af9890f20e544d1f55be11874a0744b5e34910a477e16486b5fb56ed1057b13",
+    "products": [
+      "LMC_c01_T11.N662.t030.dr01.fits",
+      "LMC_c01_T11.ha_sub_r.dr01.fits",
+      "LMC_c01_T11.r.t008.dr01.fits",
+      "LMC_c01_T11.r.t060.dr01.fits",
+      "LMC_c01_T16.N662.t030.dr01.fits",
+      "LMC_c01_T16.ha_sub_r.dr01.fits",
+      "LMC_c01_T16.r.t008.dr01.fits",
+      "LMC_c01_T16.r.t060.dr01.fits",
+      "LMC_c02_T05.r.t008.dr01.fits",
+      "LMC_c02_T05.r.t060.dr01.fits",
+      "LMC_c02_T06.r.t008.dr01.fits",
+      "LMC_c02_T06.r.t060.dr01.fits"
+    ],
+    "columns": [
+      {
+        "ID": "assoc_id",
+        "name": "assoc_id",
+        "datatype": "char",
+        "utype": "im:Association.ID",
+        "arraysize": "*"
+      },
+      {
+        "ID": "access_url",
+        "name": "access_url",
+        "datatype": "char",
+        "ucd": "VOX:Image_AccessReference",
+        "utype": "im:Access.Reference",
+        "arraysize": "*"
+      },
+      {
+        "ID": "access_format",
+        "name": "access_format",
+        "datatype": "char",
+        "ucd": "VOX:Image_Format",
+        "utype": "im:Access.Format",
+        "arraysize": "*"
+      },
+      {
+        "ID": "access_estsize",
+        "name": "access_estsize",
+        "datatype": "int",
+        "ucd": "VOX:Image_FileSize",
+        "utype": "im:Access.Size",
+        "unit": "bytes"
+      },
+      {
+        "ID": "calib_level",
+        "name": "calib_level",
+        "datatype": "long",
+        "utype": "im:Dataset.CalibLevel"
+      },
+      {
+        "ID": "im_naxes",
+        "name": "im_naxes",
+        "datatype": "int",
+        "ucd": "VOX:Image_Naxes",
+        "utype": "im:Image.Naxes"
+      },
+      {
+        "ID": "im_naxis",
+        "name": "im_naxis",
+        "datatype": "int",
+        "ucd": "VOX:Image_Naxis",
+        "utype": "im:Image.Naxis",
+        "arraysize": "*"
+      },
+      {
+        "ID": "im_scale",
+        "name": "im_scale",
+        "datatype": "double",
+        "ucd": "VOX:Image_Scale",
+        "utype": "im:Image.Scale",
+        "arraysize": "*",
+        "unit": "deg"
+      },
+      {
+        "ID": "obs_title",
+        "name": "obs_title",
+        "datatype": "char",
+        "ucd": "VOX:Image_Title",
+        "utype": "im:DataID.Title",
+        "arraysize": "*"
+      },
+      {
+        "ID": "obs_id",
+        "name": "obs_id",
+        "datatype": "char",
+        "utype": "im:DataID.ObservationID",
+        "arraysize": "*"
+      },
+      {
+        "ID": "instrument_name",
+        "name": "instrument_name",
+        "datatype": "char",
+        "ucd": "INST_ID",
+        "utype": "im:Provenance.ObsConfig.Instrument.name",
+        "arraysize": "*"
+      },
+      {
+        "ID": "obs_bandpass",
+        "name": "obs_bandpass",
+        "datatype": "char",
+        "ucd": "VOX:BandPass_ID",
+        "utype": "im:Provenance.ObsConfig.Bandpass",
+        "arraysize": "*"
+      },
+      {
+        "ID": "preview",
+        "name": "preview",
+        "datatype": "char",
+        "ucd": "meta.ref.url",
+        "utype": "im:Curation.Preview",
+        "arraysize": "*"
+      },
+      {
+        "ID": "s_ra",
+        "name": "s_ra",
+        "datatype": "double",
+        "ucd": "POS_EQ_RA_MAIN",
+        "utype": "im:Char.SpatialAxis.Coverage.Location.Coord.Position2D.Value2.C1",
+        "unit": "deg"
+      },
+      {
+        "ID": "s_dec",
+        "name": "s_dec",
+        "datatype": "double",
+        "ucd": "POS_EQ_DEC_MAIN",
+        "utype": "im:Char.SpatialAxis.Coverage.Location.Coord.Position2D.Value2.C2",
+        "unit": "deg"
+      },
+      {
+        "ID": "em_min",
+        "name": "em_min",
+        "datatype": "double",
+        "ucd": "VOX:BandPass_LoLimit",
+        "utype": "im:Char.SpectralAxis.Coverage.Bounds.Limits.LoLimit",
+        "unit": "m"
+      },
+      {
+        "ID": "em_max",
+        "name": "em_max",
+        "datatype": "double",
+        "ucd": "VOX:BandPass_HiLimit",
+        "utype": "im:Char.SpectralAxis.Coverage.Bounds.Limits.HiLimit",
+        "unit": "m"
+      },
+      {
+        "ID": "em_res_power",
+        "name": "em_res_power",
+        "datatype": "double",
+        "ucd": "spect.resolution",
+        "utype": "im:Char.SpectralAxis.Resolution.ResolPower.RefVal"
+      },
+      {
+        "ID": "object",
+        "name": "object",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "airmass",
+        "name": "airmass",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "project_code",
+        "name": "project_code",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "magzero",
+        "name": "magzero",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "prodtype",
+        "name": "prodtype",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "seeing",
+        "name": "seeing",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "fwhm",
+        "name": "fwhm",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "exptime",
+        "name": "exptime",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "photflag",
+        "name": "photflag",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "proctype",
+        "name": "proctype",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "date_obs",
+        "name": "date_obs",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "mjd_obs",
+        "name": "mjd_obs",
+        "datatype": "char",
+        "arraysize": "*"
+      },
+      {
+        "ID": "elliptic",
+        "name": "elliptic",
+        "datatype": "char",
+        "arraysize": "*"
+      }
+    ]
+  }
+}

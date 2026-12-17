@@ -1,0 +1,23 @@
+{
+  "status": "FROZEN_BEFORE_NATIVE_EXECUTION",
+  "bodySha256": "d1047290dd9882a9d3115d50caf07fdf52ed3c8f746c8753765afad93b38b5eb",
+  "parentBodySha256": "840cea8b63ae83d01e9cf622dfafb04d26e5ef702c403c5465245f3de44c5fc6",
+  "query": {
+    "RA": 180,
+    "Dec": 30,
+    "radiusDeg": 2,
+    "Gmax": 15,
+    "sourceLimit": 4096,
+    "photonFluxUnits": true,
+    "normalizeSpectrum": false
+  },
+  "purpose": "Capture local spectral sample for controlled SPCC prerequisites and future heldout selection; source count alone is not calibration validation.",
+  "checks": [
+    "Native true/isValid and correct DR3SP metadata",
+    "Record excessCount; do not claim exhaustive selection when truncated",
+    "Finite nonnegative spectra and wavelength cardinality",
+    "Preserve catalog positions, flags, magnitudes and provenance; no inferred unique Gaia source IDs"
+  ],
+  "scientificAdmission": false,
+  "completeStudy": false
+}

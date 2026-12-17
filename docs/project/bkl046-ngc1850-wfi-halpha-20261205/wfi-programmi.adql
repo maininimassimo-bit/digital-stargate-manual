@@ -1,0 +1,4 @@
+SELECT dp_id,instrument,dp_cat,dp_tech,dp_type,ra,dec,object,prog_id,date_obs,obs_mode,ins_mode,gris_path,slit_path,lambda_min,lambda_max,access_url
+FROM dbo.raw WHERE instrument='WFI' AND
+(prog_id LIKE '%69.D-0275%' OR prog_id LIKE '%72.D-0245%')
+ORDER BY date_obs,dp_id

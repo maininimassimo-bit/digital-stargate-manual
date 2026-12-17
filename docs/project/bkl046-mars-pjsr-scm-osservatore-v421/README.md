@@ -1,0 +1,7 @@
+# BKL-046 — Osservatore indipendente del bootstrap SCM v421
+
+L'osservatore legge la configurazione SCM, aspetta un processo vivo del servizio esatto e apre un handle di sola interrogazione e sincronizzazione. Verifica PID, SID, immagine, sessione 0 e BootId. Conserva l'handle fino allo stato Stopped. Richiede lo stesso PID durante l'esecuzione, tre codici terminali zero e una seconda lettura SCM coerente. Senza campione vivo o con osservazione scaduta, il verificatore non può attestare il tentativo. Il componente non ha comandi per avviare, arrestare o riconfigurare servizi. [QueryServiceStatusEx](https://learn.microsoft.com/en-us/windows/win32/api/winsvc/nf-winsvc-queryservicestatusex)
+
+La fixture ha letto un servizio Windows in esecuzione e confermato l'assenza del servizio MARS. Su un processo di prova distinto ha letto immagine e token tramite handle e osservato la sua uscita con codice zero. I casi SCM simulati respingono uno stato già fermo senza campione vivo, PID cambiato, codici d'errore, boot differente, sessione interattiva e immagine inattesa. Repliche identiche. Il riscontro v420 può accettare soltanto l'identità di processo osservata, insieme alla ricevuta durevole.
+
+Resta da usare l'osservatore nel percorso revisionato dell'avvio SCM reale e proteggere il suo riscontro. Il test non qualifica i diritti di lettura sul token reale del servizio. R4 è rimasto intatto. Nessuna ammissione o esecuzione PixInsight.

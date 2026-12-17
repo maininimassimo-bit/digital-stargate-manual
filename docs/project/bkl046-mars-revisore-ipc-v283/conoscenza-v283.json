@@ -1,0 +1,85 @@
+{
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V283",
+  "predecessor": {
+    "commit": "08a28ac7f1b843c9251382a4349a32dca1479132",
+    "path": "docs/project/bkl046-mars-firma-doppia-v282/conoscenza-v282.json",
+    "sha256": "36bd6385e0d328b7d445598ac9f4e5ac7a3289405f41a7df7f6168beb00be73b"
+  },
+  "mars": {
+    "stage": "AUTHENTICATED_REVIEW_PROVIDER_WIRED_REPLAY_TESTED",
+    "archiveSha256": "a69670eca3914bfad4f53fc77f4e37f053f1dba575c3e42d272c163228b69741",
+    "archiveMembers": 35,
+    "verification": {
+      "schema": "BKL046_MARS_REVIEW_IPC_REPLAY_V7",
+      "rows": [
+        {
+          "mode": "valid",
+          "exit": 0,
+          "expected": "SIGNED_DECISION"
+        },
+        {
+          "mode": "wrongKey",
+          "exit": 1,
+          "expected": "MARS_REVIEW_IPC_SIGNATURE"
+        },
+        {
+          "mode": "foreignScope",
+          "exit": 1,
+          "expected": "MARS_REVIEW_IPC_SCOPE"
+        },
+        {
+          "mode": "silent",
+          "exit": 1,
+          "expected": "MARS_REVIEW_IPC_TIMEOUT"
+        }
+      ],
+      "negatives": {
+        "duplicateFrame": true,
+        "contradictoryAccessibility": true,
+        "foreignWindow": true,
+        "foreignConsole": true
+      },
+      "challengeChecks": 2,
+      "liveDesktopReview": false,
+      "replayedSignedFixture": true,
+      "officialAdmissionRequested": false,
+      "pixInsightStarted": false
+    },
+    "verificationSha256": "3945b733ebf36b8675802dd4672235751697a8d9c429949d8ebbdc3c03d165a1",
+    "archiveReadbackVerified": true,
+    "candidateVerification": {
+      "host": "DSG-SHARED",
+      "summarySha256": "eb5e4d61d13e283411e9bd504746827ff2ccc74e2af9f603fd8c4a9a51cb49d5",
+      "internalPins": 21,
+      "canonicalR4": true,
+      "runs": [
+        {
+          "sequence": 1,
+          "subjectSha256": "e65f1b0afd87a0aa4085fa6c539b52123e6a417bfd9a7773f8b6dae4f393750b",
+          "sourcePins": 76,
+          "installedPins": 8,
+          "crossConfigRejected": true
+        },
+        {
+          "sequence": 2,
+          "subjectSha256": "c93c214aa0fcc04d4ac60913804abc753cf0cacbf298f949d1ca81befd27fad0",
+          "sourcePins": 76,
+          "installedPins": 8,
+          "crossConfigRejected": true
+        }
+      ],
+      "liveReviewProviderQualified": false,
+      "nativeAdmissionRequested": false,
+      "pixInsightStarted": false
+    },
+    "v6Arb": "REJECTED_BOTH_SUBJECTS",
+    "v7Arb": "PENDING_LIVE_PROVIDER_TEST",
+    "qualifiedConsoleResults": 0,
+    "scientificGaiaSlot221Qualified": false
+  },
+  "newScientificClosures": 0,
+  "openScientificAxes": 25,
+  "openFamilies": 7,
+  "openOwnerCriteria": 19,
+  "completeStudy": false
+}

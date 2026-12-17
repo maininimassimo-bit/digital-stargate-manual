@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_DECAM_RAW_EDGE_COVERAGE_DIAGNOSIS_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "source": "BKL046-DECam-dome-flat-holdout-catalogo-v521",
+  "sourceCodeSha256": "412da1511e48bb6d86904318f466432c185f41c96984ecbe444fe1c1fd0de5dd",
+  "sourceProtocolSha256": "e865060b35fb3b760f7c1ae86308e9bd3498539f59ddade6e49fe6a88b826172",
+  "baselineSha256": "20de9778ffdd57eb21e1fb70b1a9fb39d47f3c6dd4d648247dfb4961e98a9d5b",
+  "method": "Replay v521 and attribute invalid pixels to nonfinite corrected signal, corrected signal at or below zero, or raw value at or above the 30000 ADU screen in that order. Partition the 0-64 pixel region into 16-pixel rings and nearest array sides, breaking ties in X-low, X-high, Y-low, Y-high order. Within each stratum retain the v521 80 percent coverage rule.",
+  "limits": "Post hoc coverage diagnosis on previously acquired frames. Array-side language is intentionally independent of sky orientation and InstCal crop. The original 0-64 aggregate remains unmeasured."
+}

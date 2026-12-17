@@ -1,0 +1,5 @@
+# Adattatore di custodia MARS per DSG-Shared
+
+L'adattatore vincola la bozza, i componenti e le letture di stato ai rispettivi SHA-256. Tiene il lock di transizione per l'intera operazione e controlla i record R4 prima della chiamata a SCM e dopo il collaudo. Durante la sonda libera il lock R4, perché la sonda deve misurare i permessi reali sul registro. Prima di pubblicare il terminale verifica con il lettore v488 il marker, il risultato e la ricevuta proposta. Dopo la pubblicazione li rilegge sotto custodia.
+
+Il collaudo esegue il writer e il lettore reali con adapter di Windows simulati. Verifica l'ordine osservatore, marker e chiamata SCM, la durata del lock di transizione, l'assenza del lock R4 durante la sonda e il rifiuto della chiamata se il boot cambia dopo il marker. Il percorso operativo è una funzione da integrare in un entry point che verifichi le approvazioni della versione e del piano esatti. Questo pacchetto non è un via libera all'esecuzione.

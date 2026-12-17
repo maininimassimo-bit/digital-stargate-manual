@@ -1,0 +1,186 @@
+{
+  "date": "2026-10-13",
+  "status": "FROZEN_BEFORE_NATIVE_DMath",
+  "sourceSha256": "a6a52f98e26ac58738dde0550762cc06ff3e6a5a7b5dc616831b0e183658642f",
+  "distanceCases": [
+    {
+      "id": "equator_0",
+      "a": [
+        0,
+        0
+      ],
+      "b": [
+        0,
+        0
+      ],
+      "truthDegrees": 0
+    },
+    {
+      "id": "equator_1",
+      "a": [
+        0,
+        0
+      ],
+      "b": [
+        1e-09,
+        0
+      ],
+      "truthDegrees": 1e-09
+    },
+    {
+      "id": "equator_2",
+      "a": [
+        0,
+        0
+      ],
+      "b": [
+        1e-07,
+        0
+      ],
+      "truthDegrees": 1e-07
+    },
+    {
+      "id": "equator_3",
+      "a": [
+        0,
+        0
+      ],
+      "b": [
+        1e-05,
+        0
+      ],
+      "truthDegrees": 1e-05
+    },
+    {
+      "id": "equator_4",
+      "a": [
+        0,
+        0
+      ],
+      "b": [
+        1,
+        0
+      ],
+      "truthDegrees": 1
+    },
+    {
+      "id": "equator_5",
+      "a": [
+        0,
+        0
+      ],
+      "b": [
+        90,
+        0
+      ],
+      "truthDegrees": 90
+    },
+    {
+      "id": "equator_6",
+      "a": [
+        0,
+        0
+      ],
+      "b": [
+        179.999999,
+        0
+      ],
+      "truthDegrees": 179.999999
+    },
+    {
+      "id": "equator_7",
+      "a": [
+        0,
+        0
+      ],
+      "b": [
+        180,
+        0
+      ],
+      "truthDegrees": 180
+    },
+    {
+      "id": "ra_wrap",
+      "a": [
+        359.999,
+        0
+      ],
+      "b": [
+        0.001,
+        0
+      ],
+      "truthDegrees": 0.002
+    }
+  ],
+  "frozenDistanceToleranceDegrees": 1e-10,
+  "methods": [
+    "Distance",
+    "DistanceFast"
+  ],
+  "parserCases": [
+    {
+      "id": "valid",
+      "text": "12 34 56.7",
+      "noSecs": false
+    },
+    {
+      "id": "negative",
+      "text": "-12:34:56.7",
+      "noSecs": false
+    },
+    {
+      "id": "trailing",
+      "text": "12 34 56.7 junk",
+      "noSecs": false
+    },
+    {
+      "id": "leading",
+      "text": "junk 12 34 56.7",
+      "noSecs": false
+    },
+    {
+      "id": "unescaped_decimal",
+      "text": "12 34 56x7",
+      "noSecs": false
+    },
+    {
+      "id": "empty_fields",
+      "text": "  :  : ",
+      "noSecs": false
+    },
+    {
+      "id": "bad_minutes",
+      "text": "12 60 00",
+      "noSecs": false
+    },
+    {
+      "id": "fractional_minutes",
+      "text": "12 34.5",
+      "noSecs": true
+    }
+  ],
+  "formatCases": [
+    {
+      "angle": 12.5,
+      "hours": false,
+      "separator": ":"
+    },
+    {
+      "angle": 12.5,
+      "hours": true,
+      "separator": ":"
+    },
+    {
+      "angle": 1.9999998611111112,
+      "hours": false,
+      "separator": ":"
+    }
+  ],
+  "parserAnalysis": "Record exact accepts/null/throws/nonfinite andvalues;strictfull-string/decimal validation desirable butnotassumed implemented. noSecs fractionalminute arithmetic reference12+34.5/60;formatseparator/hourflagobserved,not posthoc scientificadmission.",
+  "limits": [
+    "Analytic equator/wrap distances only;not allsky/polar distributions orindependent physicalastrometry.",
+    "No inputimages,nativepreferences/catalog/persistence orindependentnoise fields."
+  ],
+  "newIndependentNoiseFields": 0,
+  "activatedInPortal": false
+}

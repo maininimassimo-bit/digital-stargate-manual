@@ -1,0 +1,22 @@
+{
+  "schema": "BKL046_DECAM_S12_PAIRED_SOURCE_FLUX_V1",
+  "acquisitionSha256": "95be935b891b20aaa8f2c5ed5d400be6490ab5590ea91d4e60620ef389efeafe",
+  "weightSha256": "595b18540f6ce5eab0e9325fc9b2f2f0cc6e8fda2047f86a9f7d7fff6c99839b",
+  "selectionSha256": "1e6acbb494c92f636b04365e2307c379f98e62ec0fc6d8052760e0437a11c22b",
+  "radii": [
+    8,
+    12
+  ],
+  "annulus": [
+    18,
+    24
+  ],
+  "centralMargin": 128,
+  "peakThresholdMad": 12,
+  "minimumReferenceSignalToDiagonalNoise": 50,
+  "isolationRadius": 26,
+  "minimumFoldSources": 20,
+  "scaleTolerance": 0.1,
+  "splitStripeRows": 256,
+  "scope": "Fixed v518 pairs. Forced aperture centers from reference detector and exact WCS, no resampling. Use reference-detected isolated non-saturated sources, fit one relative throughput factor per aperture on even y stripes, assess odd-stripe flux differences over pipeline diagonal uncertainties. No source shot noise model inferred."
+}

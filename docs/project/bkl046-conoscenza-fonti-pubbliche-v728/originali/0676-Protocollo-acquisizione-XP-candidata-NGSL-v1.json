@@ -1,0 +1,55 @@
+{
+  "status": "FROZEN_BEFORE_PUBLIC_XP_ACQUISITION",
+  "date": "2026-10-14",
+  "sourceID": "4458990005388621952",
+  "candidate": "NGSL BD+112998 / HIP80822; curated association, independent identity/holdout not established.",
+  "endpoint": "https://gea.esac.esa.int/data-server/data",
+  "commonParameters": {
+    "ID": "4458990005388621952",
+    "RELEASE": "Gaia DR3",
+    "DATA_STRUCTURE": "DATAMODEL_STANDARD",
+    "FORMAT": "votable_plain",
+    "VALID_DATA": "false",
+    "USE_ZIP_ALWAYS": "true"
+  },
+  "retrievalTypes": [
+    "XP_SAMPLED",
+    "XP_CONTINUOUS"
+  ],
+  "plannedRequests": 2,
+  "automaticRetries": 0,
+  "checks": [
+    "Raw response hash, ZIP CRC and XML schema.",
+    "Metadata source ID must equal requested decimal string.",
+    "Retain signed samples, nonfinite values or errors as observed; no clipping/correction.",
+    "Describe grids, units, coefficient covariance fields; do not infer physical validity from availability."
+  ],
+  "xmFlagQualification": {
+    "observed": 8,
+    "meaning": "Five-parameter Gaia astrometric solution; other defined mask bits unset. Not identity or spectral quality proof."
+  },
+  "sources": [
+    {
+      "url": "https://gea.esac.esa.int/archive/documentation/GDR3/Gaia_archive/chap_datamodel/sec_dm_cross-matches/ssec_dm_hipparcos2_best_neighbour.html",
+      "file": "Source-ESA-Hipparcos2-best-neighbour-v1.html",
+      "sha256": "bd37a83a93f75cc7c6a234af7dd49aac57ade8b9269588fcdcddcb08a3373e58",
+      "bytes": 51215
+    },
+    {
+      "url": "https://raw.githubusercontent.com/astropy/astroquery/main/astroquery/gaia/core.py",
+      "file": "Source-Astroquery-Gaia-core-snapshot-v1.py",
+      "sha256": "8a733cd9e6831648ee1f9cc56dffbaa8bd791442845143806333b8a750f7fabd",
+      "bytes": 56795
+    }
+  ],
+  "scope": "Data acquisition and numeric/schema integrity only; no band integration or physical comparison.",
+  "scientificAdmission": false,
+  "nativeAttempts": 0,
+  "newIndependentNoiseImages": 0,
+  "completeStudy": false,
+  "limits": [
+    "Wavelength/velocity frames, target constancy, per-object calibration role and measured instrument passbands unresolved.",
+    "A supplied covariance is not automatically a validated full uncertainty model.",
+    "Client source snapshot does not establish service implementation or PixInsight binary equivalence."
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V277",
+  "predecessor": {
+    "commit": "d7d8a9b43bee107f40f07cf77a6609b2503700ff",
+    "path": "docs/project/bkl046-mars-console-runtime-v276/conoscenza-v276.json",
+    "sha256": "78b25d4d9767be4f81975eabe16e36bb22b53209e20b346c0a8ba8b2097721b2"
+  },
+  "mars": {
+    "stage": "OFFLINE_REVIEW_REJECTED_BY_DELEGATED_ARB",
+    "archiveSha256": "25bec20ca1ce924c7c2bb77d9ac88d2d1507d227a825a065076a72ae2a44207b",
+    "archiveMembers": 11,
+    "arbEvidenceSha256": "a6b88b72681a721e4dd9ead4796963ea259702ef27236ddbb8c000aaf92e6563",
+    "arb": "REJECTED_BOTH_SUBJECTS",
+    "rq": "NOT_DISPATCHED",
+    "blockingFindings": [
+      "PRE_CLOSE_EVIDENCE_BYTES_NOT_AVAILABLE_TO_SIGNER",
+      "IDLE_ENGINE_AND_NO_UNSAVED_DOCUMENTS_NOT_ENFORCED",
+      "PNG_AND_CONSOLE_SOURCE_BYTES_NOT_RETAINED_BEFORE_RELEASE"
+    ],
+    "qtFixtureSha256": "63acc076b7154bd2eef664bec2ad28d710bbe27cb36ab92578126b48854687e4",
+    "qtScenarios": [
+      "valid",
+      "foreign",
+      "wrongKey",
+      "dialog",
+      "preAcquireDenied"
+    ],
+    "preCloseExchangeFixtureSha256": "54af854f45295d5fad02dc027f35e89b3ab61e17c5c2747d0698e95319608941",
+    "preCloseExchangeFixture": {
+      "results": {
+        "duplicatePublicationRejected": true,
+        "incorrectConsoleRejectedBeforeWrite": true,
+        "completePacketAccepted": true,
+        "alteredReadyPinRejected": true,
+        "foreignReservationRejected": true,
+        "alteredConsoleRejected": true,
+        "alteredFrameRejected": true,
+        "incompletePublicationRejected": true
+      },
+      "scope": "Python to Node, synthetic evidence only",
+      "launcherIntegrated": false,
+      "admissionRequested": false,
+      "pixInsightStarted": false
+    },
+    "qualifiedConsoleResults": 0,
+    "scientificGaiaSlot221Qualified": false,
+    "nativeAdmissionRequested": false,
+    "pixInsightStarted": false
+  },
+  "newScientificClosures": 0,
+  "openScientificAxes": 25,
+  "openFamilies": 7,
+  "openOwnerCriteria": 19,
+  "completeStudy": false
+}

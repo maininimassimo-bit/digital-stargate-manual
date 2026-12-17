@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "ordinal": 217,
+      "originalSha256": "0b3af843c57eb8d029979ae048bfed0d540ded89cf0330681740c44ef95c243d",
+      "portableSha256": "bd963a142c13fa6faf733c5390f74923f9ebaca0c24e1414246adca82bb13bd1",
+      "file": "0217-portable-Protocollo-proprieta-astrometriche-persistenza-v1.json",
+      "replacedField": "/input/path"
+    },
+    {
+      "ordinal": 218,
+      "originalSha256": "1b5df3adbd4996c4c0eb5d379bfff5f4b98eec0bf67ce893423fd28f10741718",
+      "portableSha256": "91871fc18ed94d08590c6fa2088c4fa80aeac9bedf2bac5d2e719df8bcd8add8",
+      "file": "0218-portable-Studio-proprieta-astrometriche-persistenza-v1.json",
+      "replacedField": "/input/path"
+    }
+  ],
+  "protocolBindsOriginalBytes": true,
+  "inputSha256": "00e935510cee4fc0e2991d54f133eb6fb5870a8d0a6ad4a681512f4dfaec1bb8",
+  "pixelSamplesEachComparison": 262144,
+  "gridPointsEachStage": 81,
+  "reconciliation": [
+    {
+      "case": "baseline",
+      "checks": {
+        "exactPixels": true,
+        "geometryWithinFrozenThreshold": true
+      },
+      "maxGeometricDifferenceArcsec": 0.0,
+      "engineMarkerAfterSave": false,
+      "engineMarkerAfterReopen": false
+    },
+    {
+      "case": "seeded",
+      "checks": {
+        "exactPixels": true,
+        "geometryWithinFrozenThreshold": true,
+        "oldStandardRemoved": true,
+        "unrelatedRetained": true
+      },
+      "maxGeometricDifferenceArcsec": 0.0,
+      "engineMarkerAfterSave": true,
+      "engineMarkerAfterReopen": false
+    }
+  ],
+  "newNativeRuns": 0,
+  "newIndependentNoiseFields": 0,
+  "completeStudy": false
+}

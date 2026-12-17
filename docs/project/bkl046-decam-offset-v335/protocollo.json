@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_DECAM_MAGZERO_OFFSET_DIAGNOSTIC_V1",
+  "inputPins": {
+    "delve": "4835873bc9cc3ca2d35f194bea84f26fd3754555f9b08b070c6b5f45b8be5cd9",
+    "xp": "1fd2ea9673603f6bad6778b801ee5e41a0ead11fa354ecae003792a622bbd7c4",
+    "photometry": "6b0fefb8b9cbb4eadeb69cb7245115239f1cfd850a406453c62f4475fba27f76"
+  },
+  "estimators": ["fixed-0","fixed-1","fixed-2","centroid-0","centroid-1","centroid-2"],
+  "primary": "Use the already frozen DELVE associations. Keep each band only when the catalogue best exposure is independent of every test exposure in that band. Rebuild the fixed-0 offsets and verify against v328. For each eligible NGC 1291 g observation, subtract a median offset learned from the other g exposures of the same field excluding the test star from all training exposures. Report metrics before and after without selecting stars by residual.",
+  "controls": "Quantify the changes attributable to the six aperture estimators at constant header zero point. Repeat the leave-exposure-and-source-out diagnostic against Gaia XP on the shared exact subset with spectra, without fitting between the two reference systems. Report band-wise NGC 253 results and abstain from transfer where fewer than two training exposures exist.",
+  "limits": "Retrospective fixed-sample test. Training sets overlap; the corrected rows are not independent population replicates. No identification of physical cause, universal calibration, or scientific closure."
+}

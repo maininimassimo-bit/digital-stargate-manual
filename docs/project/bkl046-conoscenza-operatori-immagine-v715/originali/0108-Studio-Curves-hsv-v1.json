@@ -1,0 +1,490 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_HSVL_WITH_HUE_ENDPOINT_AND_GAMUT_LIMITS",
+  "verification": {
+    "file": "Verifica-Curves-hsv-v2.json",
+    "sha256": "2e983034061c7f6965813a4141851d3e2a33491e5d822312048838a6773d84ed"
+  },
+  "findings": [
+    "Six CurvesTransformation cases on16-color palette at256 scales,64x64 RGB+alpha Float64. Localgamma1 RGBWorkingSpace set separately in6 setup calls.21 checks pass; separately evaluated source-informed HSVL model matches saved pixels within4.89e-15.",
+    "S_zero,S_half,S_boost transform saturation before CIE L* restoration. The installed S paragraph refers to H; this reference is inconsistent with selected native S behavior and HSVTransformation source. No installed documentation was edited. H-only also uses HSVL in the studied native cases.",
+    "Restoring CIE L* after HSV changes means final HSV saturation is not generally the requested interpolated S. With S_half,final S differs by up to0.264290 and HSV hue shifts by up to3.120908 degrees on3072 chromatic samples. This does not establish perceptual hue error.",
+    "L* is preserved to about2.58e-16 on strictly in-gamut reference outputs,not universally after RGB clipping. H_invert preclipRGB reaches-0.051372..3.484859;543 pixels lie outside0..1 by more than1e-7; normalized L* changes up to0.0785018. S_boost changes L* up to0.00202007.",
+    "H_invert maps input hue0 to exactly1. In each of H_invert and H_and_s,256 chromatic red input samples become nearly achromatic(output saturation<=2.64e-8),consistent with HSV sector6 fallback rather than hue wrapping to0.",
+    "Initial diagnostic v1 retained: identity is now explicitly a bypass,strict and tolerance-qualified gamut counts separated,near-neutral hue excluded. Threshold sensitivity1e-6/1e-5/1e-4 yields identical chromatic support per case; S_zero has no valid hue samples.",
+    "Extracted archive replays current analysis exactly. All alpha pixels remain unchanged; no new independent noise fields."
+  ],
+  "metrics": [
+    {
+      "case": "identity",
+      "oracleMaxError": 0.0,
+      "pureHSVMaxError": 2.7755575615628914e-16,
+      "maxLightnessChange": 0.0,
+      "maxDifferenceFromRequestedSaturation": 0.0,
+      "mappedHueOneCount": 0,
+      "mappedHueOneMaxOutputRGBSpread": null,
+      "workspace": {
+        "gamma": "1",
+        "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+        "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+        "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+      },
+      "matrixNormalizedXYZ": [
+        [
+          0.4522318084412329,
+          0.39937269293313205,
+          0.14839549862563506
+        ],
+        [
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795
+        ],
+        [
+          0.016879267594883687,
+          0.11766376265955283,
+          0.8654569697455635
+        ]
+      ],
+      "diagnosticRevision": "Identity bypasses HSVL; near-neutral hue excluded with declared thresholds; strict and tolerance-qualified gamut counts separated.",
+      "preclipRange": [
+        0.0,
+        1.0
+      ],
+      "gamutDiagnostics": [
+        {
+          "numericalMargin": 0,
+          "outsidePixelCount": 0,
+          "maxAbsLightnessChangeInside": 0.0
+        },
+        {
+          "numericalMargin": 1e-12,
+          "outsidePixelCount": 0,
+          "maxAbsLightnessChangeInside": 0.0
+        },
+        {
+          "numericalMargin": 1e-07,
+          "outsidePixelCount": 0,
+          "maxAbsLightnessChangeInside": 0.0
+        }
+      ],
+      "hueDiagnostics": [
+        {
+          "saturationCutoff": 1e-06,
+          "supportCount": 3072,
+          "excludedCount": 1024,
+          "maxInputHueChangeDegrees": 0.0
+        },
+        {
+          "saturationCutoff": 1e-05,
+          "supportCount": 3072,
+          "excludedCount": 1024,
+          "maxInputHueChangeDegrees": 0.0
+        },
+        {
+          "saturationCutoff": 0.0001,
+          "supportCount": 3072,
+          "excludedCount": 1024,
+          "maxInputHueChangeDegrees": 0.0
+        }
+      ],
+      "mappedHueOneChromaticInputCount": 0,
+      "mappedHueOneChromaticOutputMaxSaturation": null,
+      "mappedHueOneChromaticOutputMaxRGBSpread": null
+    },
+    {
+      "case": "s_zero",
+      "oracleMaxError": 3.1086244689504383e-15,
+      "pureHSVMaxError": 0.9393790000390871,
+      "maxLightnessChange": 1.0764631408477499e-09,
+      "maxDifferenceFromRequestedSaturation": 4.0687005255725246e-08,
+      "mappedHueOneCount": 0,
+      "mappedHueOneMaxOutputRGBSpread": null,
+      "workspace": {
+        "gamma": "1",
+        "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+        "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+        "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+      },
+      "matrixNormalizedXYZ": [
+        [
+          0.4522318084412329,
+          0.39937269293313205,
+          0.14839549862563506
+        ],
+        [
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795
+        ],
+        [
+          0.016879267594883687,
+          0.11766376265955283,
+          0.8654569697455635
+        ]
+      ],
+      "diagnosticRevision": "Identity bypasses HSVL; near-neutral hue excluded with declared thresholds; strict and tolerance-qualified gamut counts separated.",
+      "preclipRange": [
+        0.0,
+        1.0000000120478498
+      ],
+      "gamutDiagnostics": [
+        {
+          "numericalMargin": 0,
+          "outsidePixelCount": 1,
+          "maxAbsLightnessChangeInside": 2.575717417130363e-16
+        },
+        {
+          "numericalMargin": 1e-12,
+          "outsidePixelCount": 1,
+          "maxAbsLightnessChangeInside": 2.575717417130363e-16
+        },
+        {
+          "numericalMargin": 1e-07,
+          "outsidePixelCount": 0,
+          "maxAbsLightnessChangeInside": 1.0764631408477499e-09
+        }
+      ],
+      "hueDiagnostics": [
+        {
+          "saturationCutoff": 1e-06,
+          "supportCount": 0,
+          "excludedCount": 4096,
+          "maxInputHueChangeDegrees": null
+        },
+        {
+          "saturationCutoff": 1e-05,
+          "supportCount": 0,
+          "excludedCount": 4096,
+          "maxInputHueChangeDegrees": null
+        },
+        {
+          "saturationCutoff": 0.0001,
+          "supportCount": 0,
+          "excludedCount": 4096,
+          "maxInputHueChangeDegrees": null
+        }
+      ],
+      "mappedHueOneChromaticInputCount": 0,
+      "mappedHueOneChromaticOutputMaxSaturation": null,
+      "mappedHueOneChromaticOutputMaxRGBSpread": null
+    },
+    {
+      "case": "s_half",
+      "oracleMaxError": 3.1086244689504383e-15,
+      "pureHSVMaxError": 0.8047894156906237,
+      "maxLightnessChange": 1.0764631408477499e-09,
+      "maxDifferenceFromRequestedSaturation": 0.26429009569953665,
+      "mappedHueOneCount": 0,
+      "mappedHueOneMaxOutputRGBSpread": null,
+      "workspace": {
+        "gamma": "1",
+        "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+        "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+        "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+      },
+      "matrixNormalizedXYZ": [
+        [
+          0.4522318084412329,
+          0.39937269293313205,
+          0.14839549862563506
+        ],
+        [
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795
+        ],
+        [
+          0.016879267594883687,
+          0.11766376265955283,
+          0.8654569697455635
+        ]
+      ],
+      "diagnosticRevision": "Identity bypasses HSVL; near-neutral hue excluded with declared thresholds; strict and tolerance-qualified gamut counts separated.",
+      "preclipRange": [
+        0.0,
+        1.0000000120478498
+      ],
+      "gamutDiagnostics": [
+        {
+          "numericalMargin": 0,
+          "outsidePixelCount": 1,
+          "maxAbsLightnessChangeInside": 2.575717417130363e-16
+        },
+        {
+          "numericalMargin": 1e-12,
+          "outsidePixelCount": 1,
+          "maxAbsLightnessChangeInside": 2.575717417130363e-16
+        },
+        {
+          "numericalMargin": 1e-07,
+          "outsidePixelCount": 0,
+          "maxAbsLightnessChangeInside": 1.0764631408477499e-09
+        }
+      ],
+      "hueDiagnostics": [
+        {
+          "saturationCutoff": 1e-06,
+          "supportCount": 3072,
+          "excludedCount": 1024,
+          "maxInputHueChangeDegrees": 3.1209077808931918
+        },
+        {
+          "saturationCutoff": 1e-05,
+          "supportCount": 3072,
+          "excludedCount": 1024,
+          "maxInputHueChangeDegrees": 3.1209077808931918
+        },
+        {
+          "saturationCutoff": 0.0001,
+          "supportCount": 3072,
+          "excludedCount": 1024,
+          "maxInputHueChangeDegrees": 3.1209077808931918
+        }
+      ],
+      "mappedHueOneChromaticInputCount": 0,
+      "mappedHueOneChromaticOutputMaxSaturation": null,
+      "mappedHueOneChromaticOutputMaxRGBSpread": null
+    },
+    {
+      "case": "s_boost",
+      "oracleMaxError": 3.1086244689504383e-15,
+      "pureHSVMaxError": 0.4176470588235295,
+      "maxLightnessChange": 0.0020200707427437425,
+      "maxDifferenceFromRequestedSaturation": 0.16222997848016563,
+      "mappedHueOneCount": 0,
+      "mappedHueOneMaxOutputRGBSpread": null,
+      "workspace": {
+        "gamma": "1",
+        "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+        "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+        "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+      },
+      "matrixNormalizedXYZ": [
+        [
+          0.4522318084412329,
+          0.39937269293313205,
+          0.14839549862563506
+        ],
+        [
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795
+        ],
+        [
+          0.016879267594883687,
+          0.11766376265955283,
+          0.8654569697455635
+        ]
+      ],
+      "diagnosticRevision": "Identity bypasses HSVL; near-neutral hue excluded with declared thresholds; strict and tolerance-qualified gamut counts separated.",
+      "preclipRange": [
+        -9.81994635407809e-16,
+        1.0304214764107706
+      ],
+      "gamutDiagnostics": [
+        {
+          "numericalMargin": 0,
+          "outsidePixelCount": 631,
+          "maxAbsLightnessChangeInside": 2.575717417130363e-16
+        },
+        {
+          "numericalMargin": 1e-12,
+          "outsidePixelCount": 12,
+          "maxAbsLightnessChangeInside": 3.8635761256955442e-16
+        },
+        {
+          "numericalMargin": 1e-07,
+          "outsidePixelCount": 11,
+          "maxAbsLightnessChangeInside": 1.0764631408477499e-09
+        }
+      ],
+      "hueDiagnostics": [
+        {
+          "saturationCutoff": 1e-06,
+          "supportCount": 3072,
+          "excludedCount": 1024,
+          "maxInputHueChangeDegrees": 4.740656789437514
+        },
+        {
+          "saturationCutoff": 1e-05,
+          "supportCount": 3072,
+          "excludedCount": 1024,
+          "maxInputHueChangeDegrees": 4.740656789437514
+        },
+        {
+          "saturationCutoff": 0.0001,
+          "supportCount": 3072,
+          "excludedCount": 1024,
+          "maxInputHueChangeDegrees": 4.740656789437514
+        }
+      ],
+      "mappedHueOneChromaticInputCount": 0,
+      "mappedHueOneChromaticOutputMaxSaturation": null,
+      "mappedHueOneChromaticOutputMaxRGBSpread": null
+    },
+    {
+      "case": "h_invert",
+      "oracleMaxError": 4.884981308350689e-15,
+      "pureHSVMaxError": 0.9106505339783978,
+      "maxLightnessChange": 0.0785018140056373,
+      "maxDifferenceFromRequestedSaturation": 0.999999982881424,
+      "mappedHueOneCount": 1280,
+      "mappedHueOneMaxOutputRGBSpread": 1.4276339777019587e-08,
+      "workspace": {
+        "gamma": "1",
+        "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+        "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+        "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+      },
+      "matrixNormalizedXYZ": [
+        [
+          0.4522318084412329,
+          0.39937269293313205,
+          0.14839549862563506
+        ],
+        [
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795
+        ],
+        [
+          0.016879267594883687,
+          0.11766376265955283,
+          0.8654569697455635
+        ]
+      ],
+      "diagnosticRevision": "Identity bypasses HSVL; near-neutral hue excluded with declared thresholds; strict and tolerance-qualified gamut counts separated.",
+      "preclipRange": [
+        -0.0513718304407843,
+        3.484858791946694
+      ],
+      "gamutDiagnostics": [
+        {
+          "numericalMargin": 0,
+          "outsidePixelCount": 544,
+          "maxAbsLightnessChangeInside": 2.575717417130363e-16
+        },
+        {
+          "numericalMargin": 1e-12,
+          "outsidePixelCount": 544,
+          "maxAbsLightnessChangeInside": 2.575717417130363e-16
+        },
+        {
+          "numericalMargin": 1e-07,
+          "outsidePixelCount": 543,
+          "maxAbsLightnessChangeInside": 1.0764631408477499e-09
+        }
+      ],
+      "hueDiagnostics": [
+        {
+          "saturationCutoff": 1e-06,
+          "supportCount": 2816,
+          "excludedCount": 1280,
+          "maxInputHueChangeDegrees": 179.9675502877797
+        },
+        {
+          "saturationCutoff": 1e-05,
+          "supportCount": 2816,
+          "excludedCount": 1280,
+          "maxInputHueChangeDegrees": 179.9675502877797
+        },
+        {
+          "saturationCutoff": 0.0001,
+          "supportCount": 2816,
+          "excludedCount": 1280,
+          "maxInputHueChangeDegrees": 179.9675502877797
+        }
+      ],
+      "mappedHueOneChromaticInputCount": 256,
+      "mappedHueOneChromaticOutputMaxSaturation": 2.6324189893495595e-08,
+      "mappedHueOneChromaticOutputMaxRGBSpread": 5.856895302081e-09
+    },
+    {
+      "case": "h_and_s",
+      "oracleMaxError": 3.1086244689504383e-15,
+      "pureHSVMaxError": 0.9173013982965862,
+      "maxLightnessChange": 0.00827869533698676,
+      "maxDifferenceFromRequestedSaturation": 0.499999982881424,
+      "mappedHueOneCount": 1280,
+      "mappedHueOneMaxOutputRGBSpread": 1.4276339777019587e-08,
+      "workspace": {
+        "gamma": "1",
+        "x": "0.6484310030937195:0.321152001619339:0.1558859944343567",
+        "y": "0.3308559954166412:0.5978710055351257:0.06604400277137756",
+        "Y": "0.2224909961223602:0.7168880105018616:0.0606210008263588"
+      },
+      "matrixNormalizedXYZ": [
+        [
+          0.4522318084412329,
+          0.39937269293313205,
+          0.14839549862563506
+        ],
+        [
+          0.22249099612236023,
+          0.7168880105018616,
+          0.060621000826358795
+        ],
+        [
+          0.016879267594883687,
+          0.11766376265955283,
+          0.8654569697455635
+        ]
+      ],
+      "diagnosticRevision": "Identity bypasses HSVL; near-neutral hue excluded with declared thresholds; strict and tolerance-qualified gamut counts separated.",
+      "preclipRange": [
+        0.0,
+        1.2806522473312354
+      ],
+      "gamutDiagnostics": [
+        {
+          "numericalMargin": 0,
+          "outsidePixelCount": 76,
+          "maxAbsLightnessChangeInside": 2.575717417130363e-16
+        },
+        {
+          "numericalMargin": 1e-12,
+          "outsidePixelCount": 76,
+          "maxAbsLightnessChangeInside": 2.575717417130363e-16
+        },
+        {
+          "numericalMargin": 1e-07,
+          "outsidePixelCount": 75,
+          "maxAbsLightnessChangeInside": 1.0764631408477499e-09
+        }
+      ],
+      "hueDiagnostics": [
+        {
+          "saturationCutoff": 1e-06,
+          "supportCount": 2816,
+          "excludedCount": 1280,
+          "maxInputHueChangeDegrees": 179.99999946716895
+        },
+        {
+          "saturationCutoff": 1e-05,
+          "supportCount": 2816,
+          "excludedCount": 1280,
+          "maxInputHueChangeDegrees": 179.99999946716895
+        },
+        {
+          "saturationCutoff": 0.0001,
+          "supportCount": 2816,
+          "excludedCount": 1280,
+          "maxInputHueChangeDegrees": 179.99999946716895
+        }
+      ],
+      "mappedHueOneChromaticInputCount": 256,
+      "mappedHueOneChromaticOutputMaxSaturation": 2.6324189893495595e-08,
+      "mappedHueOneChromaticOutputMaxRGBSpread": 5.856895302081e-09
+    }
+  ],
+  "limitations": [
+    "Only selected palette,linear gamma1 working space with archived actual primaries/weights,Float64 and chosen H/S curves. Other gamma/working spaces,integer types,masks,Lab/Lch compositions,UI inversion and broad parameter domains remain untested.",
+    "Reference sources guide equations; their presence does not prove whole-source equivalence to the installed binary. Float32 working-space coefficients and numerical near-neutrals explicitly retained.",
+    "HSV hue is undefined/unstable near neutral; numerical cutoffs are diagnostics,not calibrated scientific acceptance. L* preservation is not preservation of physical photon flux or astronomical color accuracy.",
+    "No native visual or real-catalog scientific acceptance. The untested scientific campaign remains incomplete."
+  ],
+  "archive": "Prove-Curves-hsv-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

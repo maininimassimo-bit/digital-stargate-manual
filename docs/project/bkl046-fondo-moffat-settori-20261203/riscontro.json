@@ -1,0 +1,380 @@
+{
+  "schema": "BKL046_SKY_SECTOR_MOFFAT_RESULTS_V1",
+  "protocolSha256": "975f1c2f2c7bd6facebdafd50b9233e19a83d0eac77195ccc7b6771e37cf46b5",
+  "numpyVersion": "2.3.5",
+  "knownApertureFluxElectrons": 600.1430775428927,
+  "datasetsPerRegime": 256,
+  "framesPerDataset": 8,
+  "newSyntheticFrames": 12288,
+  "regimes": [
+    {
+      "regime": "flat",
+      "skyPixels": 420,
+      "positiveContaminatedPixels": 0,
+      "selectedFramesBySector": {},
+      "unmodifiedFrames": 2048,
+      "methods": {
+        "mean": {
+          "biasElectrons": 0.5178602587815644,
+          "rmseElectrons": 36.979208573775814,
+          "coverage": 0.9453125,
+          "covered": 242,
+          "medianHalfWidth": 78.36430447693635,
+          "noiselessFluxElectrons": 597.9199095842923,
+          "passesDiagnostic": true
+        },
+        "median": {
+          "biasElectrons": 12.139571385564375,
+          "rmseElectrons": 39.901003500375396,
+          "coverage": 0.953125,
+          "covered": 244,
+          "medianHalfWidth": 82.352755341766,
+          "noiselessFluxElectrons": 598.7981988314741,
+          "passesDiagnostic": false,
+          "pairedMeanAbsErrorDeltaVsMean": 1.8725205171393462,
+          "pairedBootstrap95VsMean": [
+            0.1541897580842124,
+            3.5850923377205457
+          ]
+        },
+        "huberPlane": {
+          "biasElectrons": 6.481729473338451,
+          "rmseElectrons": 37.641445231936885,
+          "coverage": 0.95703125,
+          "covered": 245,
+          "medianHalfWidth": 78.89652829337933,
+          "noiselessFluxElectrons": 598.4444682107405,
+          "passesDiagnostic": true,
+          "pairedMeanAbsErrorDeltaVsMean": 0.5719839176884998,
+          "pairedBootstrap95VsMean": [
+            -0.21707008076167875,
+            1.3451101947230544
+          ]
+        },
+        "sectorGuardPlane": {
+          "biasElectrons": 6.481729473338451,
+          "rmseElectrons": 37.641445231936885,
+          "coverage": 0.95703125,
+          "covered": 245,
+          "medianHalfWidth": 78.89652829337933,
+          "noiselessFluxElectrons": 598.4444682107405,
+          "passesDiagnostic": true,
+          "pairedMeanAbsErrorDeltaVsMean": 0.5719839176884998,
+          "pairedBootstrap95VsMean": [
+            -0.21707008076167875,
+            1.3451101947230544
+          ]
+        }
+      }
+    },
+    {
+      "regime": "slope_half",
+      "skyPixels": 203,
+      "positiveContaminatedPixels": 0,
+      "selectedFramesBySector": {},
+      "unmodifiedFrames": 2048,
+      "methods": {
+        "mean": {
+          "biasElectrons": 655.6541271748247,
+          "rmseElectrons": 656.883836361376,
+          "coverage": 0.0,
+          "covered": 0,
+          "medianHalfWidth": 81.40809028945795,
+          "noiselessFluxElectrons": 1254.3571667701854,
+          "passesDiagnostic": false
+        },
+        "median": {
+          "biasElectrons": 682.8871344068775,
+          "rmseElectrons": 684.1625181843025,
+          "coverage": 0.0,
+          "covered": 0,
+          "medianHalfWidth": 90.00240777010004,
+          "noiselessFluxElectrons": 1327.9333786140196,
+          "passesDiagnostic": false,
+          "pairedMeanAbsErrorDeltaVsMean": 27.23300723205278,
+          "pairedBootstrap95VsMean": [
+            25.39014179353397,
+            29.112026925940302
+          ]
+        },
+        "huberPlane": {
+          "biasElectrons": 7.084927806362486,
+          "rmseElectrons": 55.38856699924946,
+          "coverage": 0.96875,
+          "covered": 248,
+          "medianHalfWidth": 126.80910973917467,
+          "noiselessFluxElectrons": 597.6136939989274,
+          "passesDiagnostic": true,
+          "pairedMeanAbsErrorDeltaVsMean": -610.5907483343,
+          "pairedBootstrap95VsMean": [
+            -616.6540785026664,
+            -604.3263954666612
+          ]
+        },
+        "sectorGuardPlane": {
+          "biasElectrons": 7.084927806362486,
+          "rmseElectrons": 55.38856699924946,
+          "coverage": 0.96875,
+          "covered": 248,
+          "medianHalfWidth": 126.80910973917467,
+          "noiselessFluxElectrons": 597.6136939989274,
+          "passesDiagnostic": true,
+          "pairedMeanAbsErrorDeltaVsMean": -610.5907483343,
+          "pairedBootstrap95VsMean": [
+            -616.6540785026664,
+            -604.3263954666612
+          ]
+        }
+      }
+    },
+    {
+      "regime": "curvature_half",
+      "skyPixels": 203,
+      "positiveContaminatedPixels": 0,
+      "selectedFramesBySector": {},
+      "unmodifiedFrames": 2048,
+      "methods": {
+        "mean": {
+          "biasElectrons": 278.702800278459,
+          "rmseElectrons": 281.10048854079713,
+          "coverage": 0.0,
+          "covered": 0,
+          "medianHalfWidth": 87.0863189746218,
+          "noiselessFluxElectrons": 880.3285953416143,
+          "passesDiagnostic": false
+        },
+        "median": {
+          "biasElectrons": 306.45311112893444,
+          "rmseElectrons": 308.8859463309286,
+          "coverage": 0.0,
+          "covered": 0,
+          "medianHalfWidth": 94.020129739993,
+          "noiselessFluxElectrons": 980.3603398590967,
+          "passesDiagnostic": false,
+          "pairedMeanAbsErrorDeltaVsMean": 27.750310850475408,
+          "pairedBootstrap95VsMean": [
+            25.75392716595408,
+            29.660067980786874
+          ]
+        },
+        "huberPlane": {
+          "biasElectrons": -283.3383730069669,
+          "rmseElectrons": 288.99248378577863,
+          "coverage": 0.0234375,
+          "covered": 6,
+          "medianHalfWidth": 128.5329262426623,
+          "noiselessFluxElectrons": 316.8554653236042,
+          "passesDiagnostic": false,
+          "pairedMeanAbsErrorDeltaVsMean": 4.635572728507855,
+          "pairedBootstrap95VsMean": [
+            -6.025933385623071,
+            15.254783201093787
+          ]
+        },
+        "sectorGuardPlane": {
+          "biasElectrons": -283.3383730069669,
+          "rmseElectrons": 288.99248378577863,
+          "coverage": 0.0234375,
+          "covered": 6,
+          "medianHalfWidth": 128.5329262426623,
+          "noiselessFluxElectrons": 316.8554653236042,
+          "passesDiagnostic": false,
+          "pairedMeanAbsErrorDeltaVsMean": 4.635572728507855,
+          "pairedBootstrap95VsMean": [
+            -6.025933385623071,
+            15.254783201093787
+          ]
+        }
+      }
+    },
+    {
+      "regime": "point_in_annulus",
+      "skyPixels": 420,
+      "positiveContaminatedPixels": 420,
+      "selectedFramesBySector": {},
+      "unmodifiedFrames": 2048,
+      "methods": {
+        "mean": {
+          "biasElectrons": -299.03715761333336,
+          "rmseElectrons": 301.13432567674846,
+          "coverage": 0.0,
+          "covered": 0,
+          "medianHalfWidth": 77.50584556619452,
+          "noiselessFluxElectrons": 298.6381306939775,
+          "passesDiagnostic": false
+        },
+        "median": {
+          "biasElectrons": -68.34412414359551,
+          "rmseElectrons": 77.376185226904,
+          "coverage": 0.65625,
+          "covered": 168,
+          "medianHalfWidth": 84.24064523793453,
+          "noiselessFluxElectrons": 598.4224937200124,
+          "passesDiagnostic": false,
+          "pairedMeanAbsErrorDeltaVsMean": -230.41641485366674,
+          "pairedBootstrap95VsMean": [
+            -231.77393451314248,
+            -229.04317164468904
+          ]
+        },
+        "huberPlane": {
+          "biasElectrons": -106.30163026548476,
+          "rmseElectrons": 112.04117495873697,
+          "coverage": 0.265625,
+          "covered": 68,
+          "medianHalfWidth": 79.40201666542893,
+          "noiselessFluxElectrons": 596.8361039415013,
+          "passesDiagnostic": false,
+          "pairedMeanAbsErrorDeltaVsMean": -192.73552734784863,
+          "pairedBootstrap95VsMean": [
+            -193.37832243236377,
+            -192.10289159230572
+          ]
+        },
+        "sectorGuardPlane": {
+          "biasElectrons": -106.30163026548476,
+          "rmseElectrons": 112.04117495873697,
+          "coverage": 0.265625,
+          "covered": 68,
+          "medianHalfWidth": 79.40201666542893,
+          "noiselessFluxElectrons": 598.3562070347816,
+          "passesDiagnostic": false,
+          "pairedMeanAbsErrorDeltaVsMean": -192.73552734784863,
+          "pairedBootstrap95VsMean": [
+            -193.37832243236377,
+            -192.10289159230572
+          ]
+        }
+      }
+    },
+    {
+      "regime": "arc_with_slope",
+      "skyPixels": 420,
+      "positiveContaminatedPixels": 54,
+      "selectedFramesBySector": {
+        "0": 692
+      },
+      "unmodifiedFrames": 1356,
+      "methods": {
+        "mean": {
+          "biasElectrons": -440.3659720277014,
+          "rmseElectrons": 441.84604284202265,
+          "coverage": 0.0,
+          "covered": 0,
+          "medianHalfWidth": 81.10019407905223,
+          "noiselessFluxElectrons": 160.51990958429178,
+          "passesDiagnostic": false
+        },
+        "median": {
+          "biasElectrons": -327.38767687798736,
+          "rmseElectrons": 329.9123069699666,
+          "coverage": 0.0,
+          "covered": 0,
+          "medianHalfWidth": 88.31325300451962,
+          "noiselessFluxElectrons": 200.0304170342497,
+          "passesDiagnostic": false,
+          "pairedMeanAbsErrorDeltaVsMean": -112.97829514971409,
+          "pairedBootstrap95VsMean": [
+            -115.16348008174826,
+            -110.79929679767604
+          ]
+        },
+        "huberPlane": {
+          "biasElectrons": -310.66641337076123,
+          "rmseElectrons": 312.8938677389145,
+          "coverage": 0.0,
+          "covered": 0,
+          "medianHalfWidth": 82.69253044296147,
+          "noiselessFluxElectrons": 595.124914642618,
+          "passesDiagnostic": false,
+          "pairedMeanAbsErrorDeltaVsMean": -129.69955865694016,
+          "pairedBootstrap95VsMean": [
+            -130.59523353447753,
+            -128.8124687717644
+          ]
+        },
+        "sectorGuardPlane": {
+          "biasElectrons": -204.32692790081904,
+          "rmseElectrons": 215.5748371778435,
+          "coverage": 0.27734375,
+          "covered": 71,
+          "medianHalfWidth": 151.66093888582122,
+          "noiselessFluxElectrons": 598.4268365064854,
+          "passesDiagnostic": false,
+          "pairedMeanAbsErrorDeltaVsMean": -235.9966796275018,
+          "pairedBootstrap95VsMean": [
+            -242.93229445273911,
+            -229.09887283569068
+          ]
+        }
+      }
+    },
+    {
+      "regime": "double_arc",
+      "skyPixels": 420,
+      "positiveContaminatedPixels": 108,
+      "selectedFramesBySector": {
+        "0": 154,
+        "4": 79
+      },
+      "unmodifiedFrames": 1815,
+      "methods": {
+        "mean": {
+          "biasElectrons": -875.9935054738746,
+          "rmseElectrons": 876.7883745502169,
+          "coverage": 0.0,
+          "covered": 0,
+          "medianHalfWidth": 76.34933192015319,
+          "noiselessFluxElectrons": -276.88009041570604,
+          "passesDiagnostic": false
+        },
+        "median": {
+          "biasElectrons": -473.2416677116586,
+          "rmseElectrons": 475.22760830839525,
+          "coverage": 0.0,
+          "covered": 0,
+          "medianHalfWidth": 90.98535828087668,
+          "noiselessFluxElectrons": 200.0304170342497,
+          "passesDiagnostic": false,
+          "pairedMeanAbsErrorDeltaVsMean": -402.751837762216,
+          "pairedBootstrap95VsMean": [
+            -405.26942198605377,
+            -400.203230498013
+          ]
+        },
+        "huberPlane": {
+          "biasElectrons": -595.1132585299149,
+          "rmseElectrons": 596.3782273915789,
+          "coverage": 0.0,
+          "covered": 0,
+          "medianHalfWidth": 82.12812757434587,
+          "noiselessFluxElectrons": 596.7172947410627,
+          "passesDiagnostic": false,
+          "pairedMeanAbsErrorDeltaVsMean": -280.88024694395966,
+          "pairedBootstrap95VsMean": [
+            -282.2954935993332,
+            -279.5025114460265
+          ]
+        },
+        "sectorGuardPlane": {
+          "biasElectrons": -557.4307783597255,
+          "rmseElectrons": 560.5228719429248,
+          "coverage": 0.0,
+          "covered": 0,
+          "medianHalfWidth": 114.15389219273042,
+          "noiselessFluxElectrons": 596.7172947410627,
+          "passesDiagnostic": false,
+          "pairedMeanAbsErrorDeltaVsMean": -318.56272711414897,
+          "pairedBootstrap95VsMean": [
+            -323.78144172277194,
+            -313.35932933672103
+          ]
+        }
+      }
+    }
+  ],
+  "constantOffsetControlPassed": true,
+  "observedFrames": 0,
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

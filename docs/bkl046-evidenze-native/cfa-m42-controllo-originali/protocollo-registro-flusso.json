@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_M42_REGISTER_FLUX_REPLAY_PLAN_V1",
+  "variants": ["dark_only", "flat_a", "flat_b"],
+  "design": "24 held-out Gaia stars and 16 held-out epoch predictions; flux references use the other 15 frames and gain uses the 20 preselected normalization stars in the target frame. Fit the registration-residual slope from normalization stars and the other 15 frames only.",
+  "feature": "per-star difference from the reference-epoch median of the astrometric separation, centered on the normalization stars in each epoch",
+  "metrics": ["absolute fractional flux P50, P90, P95", "change in P95 after prediction", "Spearman rank correlation of absolute residuals"],
+  "controls": ["cyclically reassign registration residuals among source IDs", "planted separable slope recovered on fixed measured offsets"],
+  "scope": "retrospective single field, accepted Gaia matches and comparative relative photometry; no causal or native claim"
+}

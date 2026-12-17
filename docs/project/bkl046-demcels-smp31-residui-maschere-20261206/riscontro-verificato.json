@@ -1,0 +1,399 @@
+{
+  "schema": "BKL046_DEMCELS_N662_SMP31_71_HELDOUT_RESIDUAL_NEIGHBORS_V1",
+  "acquisitionSha256": "b722e14806faf6282ffe1a4a6b764ac1e43f2016be0c71c193befe1436f4b0c9",
+  "pairedTransferSha256": "48caea4355f3c7e2eef694df428181241e9df55bb1eb8c65bb3eed53adb78208",
+  "helperSha256": "32c91786cfc2188b08e34a439da6e27d4d9a478eb6f705a763720ccf70136b26",
+  "gaiaLimitMagnitude": 20.6,
+  "astrophysicalCauseIdentified": false,
+  "individualExposureSaturationVerified": false,
+  "scientificClosure": false,
+  "pairs": [
+    {
+      "target": "LMC-SMP-31",
+      "tile": "LMC_c35_T15",
+      "imageStates": {
+        "short": {
+          "file": "LMC-SMP-31-LMC_c35_T15.N662.t030.dr01.fits",
+          "sha256": "1641ef484c01ad7306d814f2fb4e322d2a1bf28cdca310e0a32e75d3db614dda",
+          "shape": [
+            776,
+            776
+          ],
+          "hduNames": [
+            "PRIMARY"
+          ],
+          "headerFields": {
+            "EXPTIME": 30.0,
+            "GAIN": 3.578524539603,
+            "SATURATE": 47667.73321479,
+            "COMBINET": "MEDIAN",
+            "PROPID": "DeMCELS",
+            "DATE-OBS": "2024-06-13T10:58:00",
+            "BUNIT": null,
+            "WEIGHT": null
+          },
+          "coreRawMaximum": 17848.1953125,
+          "wingRawMaximum": 362.5083312988281,
+          "pixelsAboveHeaderSaturate": 0,
+          "singleExposureDataOrFlagsPresent": false
+        },
+        "long": {
+          "file": "LMC-SMP-31-LMC_c35_T15.N662.t800.dr01.fits",
+          "sha256": "4825fecb9f9fdf85191b9d682ddcc41709f15573e90bab6a9b70b69ec89107be",
+          "shape": [
+            776,
+            776
+          ],
+          "hduNames": [
+            "PRIMARY"
+          ],
+          "headerFields": {
+            "EXPTIME": 800.0,
+            "GAIN": 4.659483287993,
+            "SATURATE": 47688.93367678,
+            "COMBINET": "MEDIAN",
+            "PROPID": "DeMCELS",
+            "DATE-OBS": "2024-06-13T10:57:41",
+            "BUNIT": null,
+            "WEIGHT": null
+          },
+          "coreRawMaximum": 5886.19189453125,
+          "wingRawMaximum": 1169.94921875,
+          "pixelsAboveHeaderSaturate": 0,
+          "singleExposureDataOrFlagsPresent": false
+        }
+      },
+      "neighborsWithin7ArcsecAtCatalogueEpoch": [
+        {
+          "sourceId": "4661418926551947008",
+          "offsetArcsec": 0.15488977022333375,
+          "positionPropagatedByProperMotion": true
+        },
+        {
+          "sourceId": "4661418922294631680",
+          "offsetArcsec": 2.8474145230734864,
+          "positionPropagatedByProperMotion": true
+        },
+        {
+          "sourceId": "4661430673325153280",
+          "offsetArcsec": 3.9440795275677947,
+          "positionPropagatedByProperMotion": true
+        },
+        {
+          "sourceId": "4661430673325202432",
+          "offsetArcsec": 4.831880057313233,
+          "positionPropagatedByProperMotion": true
+        },
+        {
+          "sourceId": "4661418922294687744",
+          "offsetArcsec": 5.61554531290302,
+          "positionPropagatedByProperMotion": true
+        },
+        {
+          "sourceId": "4661430673325120256",
+          "offsetArcsec": 5.862784429086468,
+          "positionPropagatedByProperMotion": true
+        },
+        {
+          "sourceId": "4661418926551946624",
+          "offsetArcsec": 6.52043350276601,
+          "positionPropagatedByProperMotion": true
+        }
+      ],
+      "fullWingRmsRelativeToPeak": [
+        0.26573537789430773,
+        0.23033904334593466
+      ],
+      "modelMetricOrder": [
+        "aligned_unbroadened",
+        "stellar_broadening"
+      ],
+      "maskedWingSensitivity": [
+        {
+          "radiusArcsec": 0.6,
+          "wingPixelsMasked": 16,
+          "wingPixelsRetained": 413,
+          "maskedWingEnergyFraction": [
+            0.03605794839608451,
+            0.03589594962872341
+          ],
+          "remainingWingRmsRelativeToPeak": [
+            0.26590619796111953,
+            0.23050647679287756
+          ]
+        },
+        {
+          "radiusArcsec": 1.0,
+          "wingPixelsMasked": 45,
+          "wingPixelsRetained": 384,
+          "maskedWingEnergyFraction": [
+            0.10433851892111207,
+            0.10430142237284765
+          ],
+          "remainingWingRmsRelativeToPeak": [
+            0.26581798363130776,
+            0.23041541740989083
+          ]
+        },
+        {
+          "radiusArcsec": 1.3,
+          "wingPixelsMasked": 69,
+          "wingPixelsRetained": 360,
+          "maskedWingEnergyFraction": [
+            0.15912463666024246,
+            0.15923241445334385
+          ],
+          "remainingWingRmsRelativeToPeak": [
+            0.2660067068386606,
+            0.23055945367794292
+          ]
+        }
+      ],
+      "wingResidualBroadeningQuadrants": [
+        {
+          "east": -1,
+          "north": -1,
+          "wingResidualEnergyFraction": 0.2484697051082912
+        },
+        {
+          "east": -1,
+          "north": 1,
+          "wingResidualEnergyFraction": 0.24386102308937319
+        },
+        {
+          "east": 1,
+          "north": -1,
+          "wingResidualEnergyFraction": 0.2550471189532521
+        },
+        {
+          "east": 1,
+          "north": 1,
+          "wingResidualEnergyFraction": 0.2526221528490836
+        }
+      ],
+      "signedResidualAndIndependentBackground": [
+        {
+          "coreFittedBackgroundRelativeToPeak": 0.27218416449652616,
+          "freeBackground": {
+            "wingSignedMeanRelativeToPeak": -0.2654682288167358,
+            "wingCentredRmsRelativeToPeak": 0.011912621606336543,
+            "fractionWingSquaredErrorFromMean": 0.9979903707625327,
+            "coreRmsRelativeToPeak": 0.2652550677306285
+          },
+          "fixedIndependentAnnulusBackground": {
+            "coreScale": 0.5836803538524992,
+            "wingRmsRelativeToPeak": 0.011636087013836761,
+            "wingSignedMeanRelativeToPeak": 0.005095014864738349,
+            "coreRmsRelativeToPeak": 0.34578780481594845
+          }
+        },
+        {
+          "coreFittedBackgroundRelativeToPeak": 0.23582787097934668,
+          "freeBackground": {
+            "wingSignedMeanRelativeToPeak": -0.2300826147950558,
+            "wingCentredRmsRelativeToPeak": 0.010865783846108302,
+            "fractionWingSquaredErrorFromMean": 0.9977747080077786,
+            "coreRmsRelativeToPeak": 0.24955064777584657
+          },
+          "fixedIndependentAnnulusBackground": {
+            "coreScale": 0.6694497405549695,
+            "wingRmsRelativeToPeak": 0.010124177519036501,
+            "wingSignedMeanRelativeToPeak": 0.003958446788121461,
+            "coreRmsRelativeToPeak": 0.3098409636687743
+          }
+        }
+      ]
+    },
+    {
+      "target": "LMC-SMP-71",
+      "tile": "LMC_c43_T12",
+      "imageStates": {
+        "short": {
+          "file": "LMC-SMP-71-LMC_c43_T12.N662.t030.dr01.fits",
+          "sha256": "ed4aa38122293e51396b4e14378eaba1c4f31037ee2f6a3231255be3a70a3ec8",
+          "shape": [
+            775,
+            774
+          ],
+          "hduNames": [
+            "PRIMARY"
+          ],
+          "headerFields": {
+            "EXPTIME": 30.0,
+            "GAIN": 7.300235106005,
+            "SATURATE": 44785.04155247,
+            "COMBINET": "MEDIAN",
+            "PROPID": "DeMCELS",
+            "DATE-OBS": "2024-06-14T21:38:59",
+            "BUNIT": null,
+            "WEIGHT": null
+          },
+          "coreRawMaximum": 12211.703125,
+          "wingRawMaximum": 946.2144165039062,
+          "pixelsAboveHeaderSaturate": 0,
+          "singleExposureDataOrFlagsPresent": false
+        },
+        "long": {
+          "file": "LMC-SMP-71-LMC_c43_T12.N662.t800.dr01.fits",
+          "sha256": "c3777803dac63371bbbc13343b9058e1032609f1c4ee3aa7065c1a638b8a5ba2",
+          "shape": [
+            775,
+            774
+          ],
+          "hduNames": [
+            "PRIMARY"
+          ],
+          "headerFields": {
+            "EXPTIME": 800.0,
+            "GAIN": 5.894098270873,
+            "SATURATE": 44777.88370957,
+            "COMBINET": "MEDIAN",
+            "PROPID": "DeMCELS",
+            "DATE-OBS": "2024-06-14T21:38:35",
+            "BUNIT": null,
+            "WEIGHT": null
+          },
+          "coreRawMaximum": 5733.47021484375,
+          "wingRawMaximum": 1240.1298828125,
+          "pixelsAboveHeaderSaturate": 0,
+          "singleExposureDataOrFlagsPresent": false
+        }
+      },
+      "neighborsWithin7ArcsecAtCatalogueEpoch": [
+        {
+          "sourceId": "4657852935485995392",
+          "offsetArcsec": 0.5464233057401382,
+          "positionPropagatedByProperMotion": true
+        },
+        {
+          "sourceId": "4657852935485995264",
+          "offsetArcsec": 2.397654451503361,
+          "positionPropagatedByProperMotion": true
+        },
+        {
+          "sourceId": "4657852931403212288",
+          "offsetArcsec": 3.202484417237953,
+          "positionPropagatedByProperMotion": true
+        },
+        {
+          "sourceId": "4657852931403128832",
+          "offsetArcsec": 4.285307209360989,
+          "positionPropagatedByProperMotion": true
+        },
+        {
+          "sourceId": "4657852931403209856",
+          "offsetArcsec": 6.56754997741582,
+          "positionPropagatedByProperMotion": true
+        },
+        {
+          "sourceId": "4657852931138138496",
+          "offsetArcsec": 6.919288078867471,
+          "positionPropagatedByProperMotion": true
+        }
+      ],
+      "fullWingRmsRelativeToPeak": [
+        0.1002148157745981,
+        0.04781734799423699
+      ],
+      "modelMetricOrder": [
+        "aligned_unbroadened",
+        "stellar_broadening"
+      ],
+      "maskedWingSensitivity": [
+        {
+          "radiusArcsec": 0.6,
+          "wingPixelsMasked": 29,
+          "wingPixelsRetained": 400,
+          "maskedWingEnergyFraction": [
+            0.06871195529013557,
+            0.06603401294788636
+          ],
+          "remainingWingRmsRelativeToPeak": [
+            0.10015499111652272,
+            0.04785746238218038
+          ]
+        },
+        {
+          "radiusArcsec": 1.0,
+          "wingPixelsMasked": 72,
+          "wingPixelsRetained": 357,
+          "maskedWingEnergyFraction": [
+            0.17224952686349138,
+            0.169930495755466
+          ],
+          "remainingWingRmsRelativeToPeak": [
+            0.09994847896140335,
+            0.04775702374075512
+          ]
+        },
+        {
+          "radiusArcsec": 1.3,
+          "wingPixelsMasked": 114,
+          "wingPixelsRetained": 315,
+          "maskedWingEnergyFraction": [
+            0.2748368679185018,
+            0.27293914565827443
+          ],
+          "remainingWingRmsRelativeToPeak": [
+            0.09959170320418259,
+            0.047582169134084064
+          ]
+        }
+      ],
+      "wingResidualBroadeningQuadrants": [
+        {
+          "east": -1,
+          "north": -1,
+          "wingResidualEnergyFraction": 0.25374886739318286
+        },
+        {
+          "east": -1,
+          "north": 1,
+          "wingResidualEnergyFraction": 0.2382934671575357
+        },
+        {
+          "east": 1,
+          "north": -1,
+          "wingResidualEnergyFraction": 0.26650739643035887
+        },
+        {
+          "east": 1,
+          "north": 1,
+          "wingResidualEnergyFraction": 0.24145026901892266
+        }
+      ],
+      "signedResidualAndIndependentBackground": [
+        {
+          "coreFittedBackgroundRelativeToPeak": 0.10650128101679197,
+          "freeBackground": {
+            "wingSignedMeanRelativeToPeak": -0.09947951185547961,
+            "wingCentredRmsRelativeToPeak": 0.01211759141628948,
+            "fractionWingSquaredErrorFromMean": 0.9853792805189018,
+            "coreRmsRelativeToPeak": 0.12250647419346788
+          },
+          "fixedIndependentAnnulusBackground": {
+            "coreScale": 0.6830317478143662,
+            "wingRmsRelativeToPeak": 0.01212565069766877,
+            "wingSignedMeanRelativeToPeak": 0.006045011623647902,
+            "coreRmsRelativeToPeak": 0.1499791400637732
+          }
+        },
+        {
+          "coreFittedBackgroundRelativeToPeak": 0.05157329930478499,
+          "freeBackground": {
+            "wingSignedMeanRelativeToPeak": -0.04741666328154537,
+            "wingCentredRmsRelativeToPeak": 0.006177281962684513,
+            "fractionWingSquaredErrorFromMean": 0.9833112473269227,
+            "coreRmsRelativeToPeak": 0.08083994831542783
+          },
+          "fixedIndependentAnnulusBackground": {
+            "coreScale": 0.814512759100515,
+            "wingRmsRelativeToPeak": 0.006007059491616137,
+            "wingSignedMeanRelativeToPeak": 0.0034436813423202287,
+            "coreRmsRelativeToPeak": 0.08975281078860173
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema": "BKL051_F06_TRANSPORT_BOUNDARIES_V1",
+  "subjectPin": "0211ebfec1c87316fc9cb476bcebd6b1c10dd9d53f8a1f3394c5a19365c1608a",
+  "transportPin": "d1d4b6e35d3ac1ebf9345f8b89c06ede733b1c877b92964246946dd3eee2a425",
+  "exercisedCommand": "STATUS",
+  "syntheticChild": true,
+  "cases": [
+    {
+      "case": "fragmented",
+      "outcome": "ACCEPTED",
+      "childExit": 0,
+      "acceptedResponses": 1,
+      "journaledStdout": true
+    },
+    {
+      "case": "exit-after-final-line",
+      "outcome": "ACCEPTED",
+      "childExit": 0,
+      "acceptedResponses": 1,
+      "journaledStdout": true
+    },
+    {
+      "case": "exit-without-response",
+      "outcome": "ORIGINAL_PARENT_EXIT",
+      "childExit": 7,
+      "acceptedResponses": 0,
+      "journaledStdout": false
+    },
+    {
+      "case": "late",
+      "outcome": "ORIGINAL_PARENT_RESPONSE_TIMEOUT:STATUS",
+      "childExit": 0,
+      "acceptedResponses": 0,
+      "journaledStdout": true
+    },
+    {
+      "case": "oversized",
+      "outcome": "RESPONSE_TOO_LARGE",
+      "childExit": 0,
+      "acceptedResponses": 0,
+      "journaledStdout": true
+    },
+    {
+      "case": "duplicate",
+      "outcome": "UNSOLICITED_RESPONSE",
+      "childExit": 0,
+      "acceptedResponses": 0,
+      "journaledStdout": true
+    },
+    {
+      "case": "invalid-utf8",
+      "outcome": "ERR_ENCODING_INVALID_ENCODED_DATA",
+      "childExit": 0,
+      "acceptedResponses": 0,
+      "journaledStdout": true
+    },
+    {
+      "case": "journal-denied",
+      "outcome": "JOURNAL_DENIED",
+      "childExit": 0,
+      "acceptedResponses": 0,
+      "journaledStdout": false
+    }
+  ],
+  "admissionRequested": false,
+  "pixInsightStarted": false
+}

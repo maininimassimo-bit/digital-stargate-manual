@@ -1,0 +1,101 @@
+{
+  "schema": "BKL046_MARS_DECAM_LIFECYCLE_OFFLINE_RESULT_V1",
+  "manifestSha256": "ebcfd061f775a86bde230befa003487dde00ec4c5cd08c4473284e8c06694a01",
+  "descriptorSha256": "87de96a7244cae86df004de20f01e372c4c9ccc5421d292d11b8cec9c3fe5b32",
+  "entry": {
+    "descriptor": "87de96a7244cae86df004de20f01e372c4c9ccc5421d292d11b8cec9c3fe5b32",
+    "actualModulesPinned": 4,
+    "entryImportedOnly": true
+  },
+  "lifecycle": {
+    "admissionRequested": false,
+    "cases": [
+      {
+        "case": "valid",
+        "custodyReleased": true,
+        "phases": [
+          "PREPARE",
+          "ARM",
+          "START",
+          "READBACK",
+          "SUPERVISOR",
+          "CLOSE",
+          "EXIT_OBSERVED",
+          "RELEASE_ENTRY",
+          "RELEASE_INPUTS"
+        ]
+      },
+      {
+        "case": "unreviewed",
+        "custodyReleased": false,
+        "phases": []
+      },
+      {
+        "case": "denyClose",
+        "custodyReleased": false,
+        "phases": [
+          "PREPARE",
+          "ARM",
+          "START",
+          "READBACK",
+          "SUPERVISOR"
+        ]
+      },
+      {
+        "case": "windowStays",
+        "custodyReleased": false,
+        "phases": [
+          "PREPARE",
+          "ARM",
+          "START",
+          "READBACK",
+          "SUPERVISOR",
+          "CLOSE",
+          "EXIT_OBSERVED"
+        ]
+      },
+      {
+        "case": "exitChanges",
+        "custodyReleased": false,
+        "phases": [
+          "PREPARE",
+          "ARM",
+          "START",
+          "READBACK",
+          "SUPERVISOR",
+          "CLOSE",
+          "EXIT_OBSERVED"
+        ]
+      }
+    ],
+    "pixInsightStarted": false,
+    "stageBoundariesSimulated": true
+  },
+  "launcher": {
+    "deploymentBoundToReviewSubject": true,
+    "moduleCount": 9,
+    "changedDeploymentFenced": true,
+    "blankClassFenced": true,
+    "unpinnedProductionFenced": true,
+    "matchingTrustAccepted": true,
+    "replacementTrustRejected": true,
+    "copiedTrust": true,
+    "guardianStarts": 0,
+    "canonicalAdmissionRequested": false,
+    "pixInsightStarted": false
+  },
+  "custody": {
+    "actualGaiaFiles": 4,
+    "actualSettingsFiles": 2,
+    "admissionRequested": false,
+    "descriptor": "87de96a7244cae86df004de20f01e372c4c9ccc5421d292d11b8cec9c3fe5b32",
+    "exitSimulated": true,
+    "pixInsightStarted": false,
+    "profileBound": false,
+    "scopeChecks": 221,
+    "scopeSimulated": true,
+    "simultaneousCustodyVerified": true,
+    "slot": 221
+  },
+  "scientificClosures": 0
+}

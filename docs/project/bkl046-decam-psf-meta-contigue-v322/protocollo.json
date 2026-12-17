@@ -1,0 +1,11 @@
+{
+  "schema": "BKL046_DECAM_PSF_CONTIGUOUS_HOLDOUT_V1",
+  "runnerSha256": "5fbee0aff1355e29bd23dfe507316a4a70342553aa7f0e71f7bede78f301b851",
+  "baselineSha256": {
+    "NGC1291": "23da192b0f38de80e763a49089dc3b433e916b48084cab9c4a04838d2b065bd2",
+    "NGC253": "a7620412f3485e6a2840279e08c38d1ddfbf31ea93dfde2b5577c6c9e08d8f3d"
+  },
+  "method": "Use the same v321 science pixels, masks, fitting models, expanded parameter grid and outer ring background. Change the split only: negative x relative to the frozen Gaia center versus x >= 0. Fit each half independently and only predict the opposite half.",
+  "endpoints": "Retain v321 normalized SSE for full and outer apertures. Compare win counts and median SSE with checkerboard. Record complete three-visit source-level majority wins, ties and inconclusive sources separately.",
+  "limits": "Folds share the exposure and background ring. This challenges the checkerboard result with a more contiguous held-out region. Trials reuse sources and are descriptive."
+}

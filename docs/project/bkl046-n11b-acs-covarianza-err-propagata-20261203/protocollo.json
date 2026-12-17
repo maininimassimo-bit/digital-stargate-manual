@@ -1,0 +1,29 @@
+{
+  "schema": "BKL046_N11B_EXPOSURE_ERR_COVARIANCE_PROPAGATION_V1",
+  "fields": [
+    "4662155977299073920",
+    "4662155977262805504"
+  ],
+  "filters": [
+    "f660n"
+  ],
+  "configuration": {
+    "scaleArcsec": 0.05,
+    "phasePixels": 0.5,
+    "pixfrac": [
+      0.7,
+      1
+    ],
+    "alignment": [
+      "gaia",
+      "centered"
+    ]
+  },
+  "scope": "Four F660N rotation-free drizzle configurations that showed weight-dependent sign changes for the target, plus same geometries for the source with complete DQ coverage.",
+  "draws": 0,
+  "seed": 4662155977,
+  "design": "Exact linear response to each detector ERR-scaled impulse through the same Square Drizzle and aperture gradient. For each FLC CCD, add six lag coefficients measured in lower-scatter windows at clipping 4 and 6. Other nonzero lags are set to zero. Verify positive definiteness by embedding these finite stamps in a 128 by 128 periodic covariance and testing the spectrum. Model the exposures as mutually independent.",
+  "limits": "Sensitivity to two stationary lag models estimated across detector windows, conditioned on fixed centres, masks, and projection. Residual astronomical structure may affect the correlations. No calibrated absolute uncertainty, hypothesis test or scientific closure.",
+  "priorProgramSha256": "2af84f11577f5340045dc514ce81c4bd41771b6f76fdab8c06046a8b8ba22727",
+  "correlationsSha256": "494febd34d069f9685ccf3d4238ea13f01c7e10e5f67fb4cf026f0ceb7b0f192"
+}

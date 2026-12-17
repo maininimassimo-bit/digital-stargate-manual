@@ -1,0 +1,11 @@
+{
+  "schema": "BKL046_GO9433_CONTRAST_TRANSFER_V1",
+  "cohorts": "Full-well saturated primary cohort (15 observations), using clean-nucleus measurements as calibration donors. Any pair flagged full-well in any archived exposure is excluded from all donors. No fitting on the scored saturated cases.",
+  "designs": [
+    "exact same exposure, other stable pairs only",
+    "opposite visit, equal-weight donor medians per pair",
+    "uncorrected"
+  ],
+  "metric": "Log contrast offsets, back-transformed to fractional change. Pool by observation and report one median per saturated pair as a separate unit. Sensitivity repeats with each eligible donor pair omitted. Report paired exposure and pair counts, not significance.",
+  "limits": "Fixed centers and prior ePSF supports. Long versus short comparison, no absolute-flux or completeness inference."
+}

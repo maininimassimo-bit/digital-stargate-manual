@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-13",
+  "status": "CENTERED_KERNEL_AND_ESTIMATED_BACKGROUND_DEVELOPMENT",
+  "verification": {
+    "file": "Verifica-centered-background-dev-v1.json",
+    "sha256": "ff3bff18ec276482ee975b2cd213018ed946e49f9a115f575c6c409faace65ae"
+  },
+  "findings": [
+    "Centered separablekernel[1/8,3/4,1/8] has zerocentroid andper-axisvariance0.25matching earlier2x2mean, but differenthighermoments/transferfunction.",
+    "32comparisons:4sourceconfigurations x2apertures x2backgroundpolicies x2operators; sameprior4096draws each, zero newdraws.",
+    "Signedapertureweights propagate variance andcovariance ofbackgroundsubtraction; continuousshiftedrectangle integrals independentlyverifyexpectedflux.",
+    "For sigma1.8,total1000e,7x7aperture: centeredknownbackgroundbias-17.36e; rawannulusbackgroundbias-13.41e; centeredannulusbias-34.55e. Annulus contains sourcewings; backgroundestimate is not independent signal-free truth."
+  ],
+  "scope": "Analytic/NumPydevelopment only. Mean-estimatedsquareannulus13x13minus9x9=88pixels, exactdeclaredgeometry; no sourceadaptivebackgroundselection.",
+  "remaining": [
+    "Nativecenteredoperator comparison, realisticbackgroundgradients/contamination, robustbackgroundestimators, calibratedintervalcoverage andheldoutverification."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-centered-background-dev-v1.zip"
+}

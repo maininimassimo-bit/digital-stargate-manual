@@ -1,0 +1,62 @@
+{
+  "date": "2026-10-13",
+  "status": "FROZEN_BEFORE_FIXTURE_GENERATION_AND_NATIVE_SOLUTION",
+  "scope": "Deterministic geometric pilot,not independent celestial/observational accuracy orfullscientific campaign",
+  "image": {
+    "width": 512,
+    "height": 512,
+    "pixelConvention": "Pixel(i,j) spans[i,i+1]x[j,j+1]; continuouscoordinatesfromupperleftboundary",
+    "sourceCount": 40,
+    "placement": "8x5 grid starting(52,72),steps(57,88),deterministic offsets x=.19*((i*7)%11-5),y=.17*((i*5)%13-6)",
+    "gaussianSigmaPixels": 1.2,
+    "sourceFluxElectrons": "8000+1500*(i%7)",
+    "backgroundElectrons": 100,
+    "normalizationElectrons": 1000000,
+    "noise": "NONE",
+    "pixelModel": "Exactseparable Gaussian integrals overpixelareas viaerf;truncatecontribution at9px eachaxis"
+  },
+  "truth": {
+    "centerRADegrees": 173.1,
+    "centerDecDegrees": 20,
+    "scaleArcsecPerPixel": 1,
+    "projection": "Independent analytic inverseTAN;plane xi=-(x-256)/3600deg,eta=-(y-256)/3600deg",
+    "reference": "RawICRS/J2000.0 zero-motion/parallax inputs;catalogloader appliesnativeastrometricplacement. Thisphysical model mismatch isincluded inresiduals,not treated asindependent gravity validation."
+  },
+  "metadata": {
+    "dateObsUTC": "2025-01-01T00:00:00",
+    "exposureSeconds": 120,
+    "expectedObservationJD": 2460676.5006944444,
+    "pixelSizeMicron": 4,
+    "focalLengthMM": 825.0592249883855,
+    "site": "GEOCENTRIC"
+  },
+  "solver": {
+    "entryVersion": "6.5.0",
+    "catalogMode": "LocalText",
+    "autoMagnitude": false,
+    "magnitude": 20,
+    "variants": [
+      "linear",
+      "distortion_correction"
+    ],
+    "maxIterations": 20,
+    "disableControlImages": true,
+    "disableDistortionModelOutput": true,
+    "persistence": "Do notcall initialize/LoadSettings/SaveSettings;actualconstructor andExtractMetadata;runtimeparameters notpersisted;ownedCSVpaths."
+  },
+  "analysis": {
+    "grid": "9x9 points x,y=16+60*k k0..8",
+    "maxGridAngularResidualArcsec": 0.1,
+    "minValidMatchedStars": 30,
+    "maxInternalRMSPixels": 0.05,
+    "expectedSolutionCount": 2,
+    "failurePolicy": "Retain allattempts;do notrelax tolerances basedonresults. Scopedfailedcase isnot completion."
+  },
+  "limits": [
+    "One ideal deterministic field andtwo variants sharinginput,not independentsensor/noisetrials.",
+    "RawICRS input andnativeplacement differ;nativeephemerisphysics not independently validated.",
+    "No noise/blends/saturation/color/atmosphere/realcatalog/world-coordinate uncertainty campaign.",
+    "Full dependency source reading incomplete;library load provenance archivedwithout claimingallincludescodereview."
+  ],
+  "activatedInPortal": false
+}

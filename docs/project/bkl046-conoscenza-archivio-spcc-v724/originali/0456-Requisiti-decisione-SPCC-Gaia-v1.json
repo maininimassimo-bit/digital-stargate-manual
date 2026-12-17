@@ -1,0 +1,53 @@
+{
+  "status": "DRAFT_MEASUREMENT_DECISION_REQUIREMENTS_NOT_RUNTIME_POLICY",
+  "evidence": [
+    {
+      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Studio-SPCC-guadagni-controllati-v1.json",
+      "sha256": "9e3323f96925fd496f822b61ad2b70005bc8eb1fd9bc118d768f41976fc39dc9"
+    },
+    {
+      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Verifica-riproduzione-SPCC-controllato-v1.json",
+      "sha256": "db84ab7b51687b30bc9bfdc7ba69eb77b51de70b613643a3f1964f4858d127b3"
+    },
+    {
+      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Audit-SPCC-campioni-negativi-bande-v1.json",
+      "sha256": "bf02092cc5696dbcf79822342e301733bcfe956d41a0f633860777e7f023ee01"
+    },
+    {
+      "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Studio-Gaia-conversione-fonte-primaria-v1.json",
+      "sha256": "908d31c26649161e601e91d5f284ff285384823c67bf15a4d7082afae2e89a07"
+    }
+  ],
+  "rules": [
+    {
+      "id": "SPCC_RELATIVE_COLOR_NOT_ABSOLUTE_IRRADIANCE",
+      "requirement": "Separate relative color balance from absolute photon calibration; source-compatible common scale cancellation does not admit absolute flux."
+    },
+    {
+      "id": "SPCC_CATALOG_REUSE_NOT_INDEPENDENT_VALIDATION",
+      "requirement": "Declare when Gaia spectra construct and calibrate the same fixture; require independent instrument/catalog/reference evidence before astrophysical accuracy claims."
+    },
+    {
+      "id": "SPCC_NEGATIVE_SPECTRAL_SAMPLE_SCOPE",
+      "requirement": "Preserve signed spectra; record response-band overlap and quality evidence. A fixture with negatives outside response support does not validate negative-in-band behavior."
+    },
+    {
+      "id": "SPCC_NATIVE_SUBSET_NOT_ALL_RENDERED_STARS",
+      "requirement": "Record rendered, catalog-selected and fitted sample counts separately. No heldout claim unless withheld stars were excluded from fitting and evaluated independently."
+    },
+    {
+      "id": "SPCC_INPUT_AND_CALIBRATION_PROVENANCE",
+      "requirement": "Pin linearity, WCS/epoch, channel responses/QE, white spectrum, integration/PSF settings, native module identity, before/after History and exact reopened pixels."
+    }
+  ],
+  "requiredForGeneralWorkflowAdmission": [
+    "Independent real acquisition/instrument response validation",
+    "Noisy disjoint heldout realizations and measurement uncertainty/coverage",
+    "Outlier, background, sampling/CFA/drizzle and narrowband controlled comparisons",
+    "Validated abstention when prerequisites or measurement support are inadequate"
+  ],
+  "policyActivated": false,
+  "aiModelTrainingPerformed": false,
+  "scientificAdmission": false,
+  "completeStudy": false
+}

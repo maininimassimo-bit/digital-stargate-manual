@@ -1,0 +1,7 @@
+# BKL-046 · Sensibilita GO-9433 a errori di centratura dei profili
+
+Le 48 misure di fotometria forzata sono state ricalcolate sullo stesso insieme di pixel per ciascuna coppia di modelli. Il primo mantiene fissi i tre profili. Il secondo aggiunge quattro derivate locali dell'ePSF, due per ogni stella della coppia, valutate con passo centrale di 0,10 pixel. Il terzo profilo rimane a posizione fissa. Il dominio comune viene ridotto di 0,10 pixel per valutare tutte le derivate entro la griglia. Due repliche hanno prodotto lo stesso rapporto.
+
+Nelle 12 misure da 340 s del controllo con controparte HSC, la mediana del chi quadro ridotto nei due modelli passa da 190 a 48, con flusso mediano da 17,89 a 17,95 elettroni/s. Nelle 24 misure lunghe delle occorrenze irrisolte, passa da 1.092 a 1.045, con flusso da +2,40 a +2,56 elettroni/s. Le otto misure corte delle occorrenze irrisolte rimangono negative.
+
+Il rapporto derivata/ampiezza consente una lettura diagnostica degli spostamenti impliciti. Per le misure lunghe, entrambi rimangono entro 0,25 pixel in 3/24 casi irrisolti e 0/12 osservazioni di controllo. La riduzione del residuo viene quindi interpretata come sensibilita alla forma del profilo. Le derive di centratura fisiche e l'incertezza piena restano non qualificate. La significativita diagonale non consente una decisione sulla presenza di sorgenti deboli. Nessuna chiusura scientifica o esecuzione PixInsight.

@@ -1,0 +1,7 @@
+# BKL-046 MARS · Verifica terminale e rilascio R4 in replica
+
+Il padre confronta i prodotti Orion conservati sotto handle, trasmette il consenso M20 sullo stesso canale, rilegge gli artefatti terminali M20 e aspetta una conferma che includa l'impronta della propria ricevuta. Il chiamante PJSR assemblato restituisce quella stessa conferma. La decisione di rilascio richiede anche l'uscita a zero del padre originale, osservata tramite handle.
+
+Due esecuzioni con il coordinatore installato e un registro isolato hanno prodotto lo stesso esito. Solo il caso valido ha rilasciato la prenotazione della replica. Prodotto XISF alterato, dichiarazione estranea, diagnosi mancante, conferma di lettura mancante e codice 17 hanno mantenuto la prenotazione. Il registro canonico riletto è rimasto identico.
+
+I FITS codificati, la pipe Windows, l'identità di processo, gli handle dei file e il codice R4 sono reali. I prodotti XISF di prova, l'inventario iniziale e il motivo diagnostico sono simulati. La candidata PJSR ha superato un collaudo separato con host simulato. Ancora da collegare il launcher firmato e l'autorità di produzione. Nessuna nuova esecuzione PixInsight, ammissione canonica o chiusura scientifica.

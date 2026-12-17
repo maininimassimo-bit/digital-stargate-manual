@@ -1,0 +1,24 @@
+{
+  "schema": "BKL046_DECAM_S12_OVERSCAN_APERTURES_V1",
+  "acquisitionSha256": "f76f1d9f1308985c4d560593e5a21bbf61e97fde1872cd9e23c31c1e0886fb83",
+  "baselineSha256": "a8239b69fdb4aa4cb58382286d0781d4c2786c02fc7e65ed7100dff5bec2766f",
+  "loaderSha256": "f54563ccf731e16d0279ef46b1df2c4a88c46b21a3fb32078e2f53b4e41c19e2",
+  "windows": {
+    "rows": [
+      512,
+      3584
+    ],
+    "localColumns": [
+      256,
+      768
+    ]
+  },
+  "sides": [
+    4,
+    8,
+    16
+  ],
+  "overscanColumns": 50,
+  "relativeTolerance": 1e-10,
+  "scope": "Fixed, disjoint zero-exposure pairs from v551. Compare uncorrected and median-overscan-corrected aperture variances, decompose the change and compare the two contiguous overscan halves. Descriptive only."
+}

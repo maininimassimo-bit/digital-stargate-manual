@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_DECAM_CHROMATIC_PSF_OBSERVATION_DISCOVERY_V1",
+  "rInputSha256": "f9ee894ac95056b56e7c0aff87eef6af0eb04d4d194e4c0365c5b7704af30e0f",
+  "apertureSha256": "ac1600bc424e82650673dea5005c9831e799d4a2feaa51f57b1290754fde17b8",
+  "gaiaSha256": "a525061d5c1edbc364d70d5e74e5a4baacbdfc77a4554202095042b4f5793e29",
+  "search": "At each of the six frozen r visits, search InstCal DECam science and DQ products in the same archive calibration-date interval and within 20 minutes before or after archived r DATE-OBS. Include candidates whose pointing centers lie within a 0.6 degree box of the cohort median. Preserve no-results and incomplete pairs.",
+  "candidate": "A distinct exposure and filter, with unique matched SCI and DQ archive products of the same version, and center time no more than 20 minutes from r midpoint, shall be recorded. Candidate metadata are not evidence of common stellar footprint or identifiability of a chromatic effect.",
+  "nextQualification": "Verify candidate CCD WCS footprints for the exact Gaia source IDs and disjoint or overlapping visits, then use full FITS SCI/DQ and matched scale. Non-contemporaneous seeing and airmass remain confounders."
+}

@@ -1,0 +1,97 @@
+{
+  "schema": "BKL046_SATURATION_KNOWLEDGE_INCREMENT_V1",
+  "milestone": "BKL-046",
+  "reopeningPullRequest": 586,
+  "predecessor": {
+    "version": "1.146",
+    "archiveSha256": "db6302eac7ddcccde46d9ecd75634e418cde8ca2fd0bfefa557fcf8eb9334217"
+  },
+  "scientificClosuresNew": 0,
+  "nativeExecutionsNew": 0,
+  "criteria": [
+    {
+      "id": "SATURATION_BLEND/1",
+      "state": "OPEN",
+      "evidence": [
+        "matrix",
+        "rgb"
+      ],
+      "remaining": "Calibrazione del limite fisico e prova PixInsight"
+    },
+    {
+      "id": "SATURATION_BLEND/2",
+      "state": "OPEN",
+      "evidence": [
+        "injected",
+        "observed",
+        "observedScreen"
+      ],
+      "remaining": "Incertezza sulle coppie irrisolte e prova nativa con controlli osservati"
+    },
+    {
+      "id": "SATURATION_BLEND/3",
+      "state": "OPEN",
+      "evidence": [
+        "rgb",
+        "debayer"
+      ],
+      "remaining": "Debayer e normalizzazione effettivi in PixInsight"
+    },
+    {
+      "id": "SATURATION_BLEND/4",
+      "state": "OPEN",
+      "evidence": [
+        "repair",
+        "transfer",
+        "launcher"
+      ],
+      "remaining": "Prova nativa, risposta su strutture estese, generalizzazione"
+    }
+  ],
+  "evidence": {
+    "transfer": {
+      "path": "docs/bkl046-evidenze-native/saturation-repair-transfer-paired/report.json",
+      "sha256": "f238b0acc04ba1ffe8e3c0a97215e787325db88bf55bb5cfe1cf49cb4a4235ae",
+      "commit": "38c210e09389128a44026864d8bb248e9e11315d"
+    },
+    "matrix": {
+      "path": "docs/bkl046-evidenze-native/saturation-blend-coverage-v771/coverage.json",
+      "sha256": "4b04c4d20c098392b491494551fae9c4f5cde7dc508bc1a4cc9d1a5ab36a83fa",
+      "commit": "38c210e09389128a44026864d8bb248e9e11315d"
+    },
+    "repair": {
+      "path": "docs/bkl046-evidenze-native/cal9560-numerical-coverage/report.json",
+      "sha256": "578cea2b8e4dbff3649e3e378629b2e23f51e651af86aa4cd9c0e739fc481ea0",
+      "commit": "38c210e09389128a44026864d8bb248e9e11315d"
+    },
+    "observed": {
+      "path": "docs/bkl046-evidenze-native/go9433-observed-close-pairs/report.json",
+      "sha256": "6e3cd13ebe30b23492750acf5563446c0774264f620053311e998ddab45e9736",
+      "commit": "38c210e09389128a44026864d8bb248e9e11315d"
+    },
+    "debayer": {
+      "path": "docs/bkl046-evidenze-native/m8m20-pixinsight-debayer-protocol-v2/report.json",
+      "sha256": "d075943aafab084f4db7aed180370da2ead8d0e150d8d2b5d6bde133b3feced1",
+      "commit": "38c210e09389128a44026864d8bb248e9e11315d"
+    },
+    "launcher": {
+      "path": "docs/bkl046-evidenze-native/cal9560-replica-review/report.json",
+      "sha256": "1684e734eadf6e0417d3666b6a50073a057bf307d62b91d436d1d5535338253d",
+      "commit": "38c210e09389128a44026864d8bb248e9e11315d"
+    },
+    "injected": {
+      "path": "docs/bkl046-evidenze-native/go9433-close-pair-subpixel/report.json",
+      "sha256": "f2664e2d1571f5207d3217a3ad609660c76de9aa78a68928033b692d0ec46960",
+      "commit": "38c210e09389128a44026864d8bb248e9e11315d"
+    },
+    "rgb": {
+      "path": "docs/bkl046-evidenze-native/m8m20-rgb-normalization-lineage/report.json",
+      "sha256": "7354575ce15fc6d182c1553fb542ab34b19a5502d6ab04a25369125b2284d677",
+      "commit": "38c210e09389128a44026864d8bb248e9e11315d"
+    },
+    "observedScreen": {
+      "path": "docs/bkl046-evidenze-native/go9433-observed-close-pair-screen/report.json",
+      "sha256": "e0f80a932ae8c6f3233d2acb93fe8fd69535f43c4da5d4576eca990d5b415971"
+    }
+  }
+}

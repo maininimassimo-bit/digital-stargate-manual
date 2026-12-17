@@ -1,0 +1,39 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_RENDER_WITH_LOCAL_CATALOG_DOUBLE_AND_CONTROLLED_FAILURE",
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "verification": {
+    "file": "Verifica-CatalogStarGenerator-render-v1.json",
+    "sha256": "c79efcce64f3fbc78907a24f27d4772f40b4a887a40463aad62a5ea3b53cd23f"
+  },
+  "nativeBuild": 1706,
+  "scope": "Exact installed render/newMetadata/loadStars with native astrometric dependencies, Gaussian/Moffat, noise/background and file serialization. Engine constructor and initialize/main/settings bypassed; local catalog.Load double returns two positions derived from same syntheticWCS.",
+  "outcomes": [
+    "Four completed render cases and exact pixel reopen; native astrometric solution present before and after saving.",
+    "Gaussian andMoffat each render two local synthetic sources. This is not independently validated sky/camera truth.",
+    "Noise-only256x256samples retained; independent fsum mean/variance compared descriptively with source uniform model. Random seed not pinned.",
+    "No-stars/no-noise branch keeps constant background2.5118863582611084above1: truncate executes only within enabled stars/noise branches. This branch was invoked directly, not throughGUI.",
+    "Injected catalog failure occurs after target allocation/beginProcess and leaves one owned target open. Harness explicitly ends processing, saves partialXISF/history and closes it. No source cleanup demonstrated."
+  ],
+  "failedAttempts": [
+    {
+      "run": "pi-csg-render-20261013-v1",
+      "cause": "Harness missing SETTINGS_MODULE; all five cases failed before image allocation.",
+      "scientificEvidence": false
+    },
+    {
+      "run": "pi-csg-render-20261013-v2",
+      "cause": "Harness called hasAstrometricSolution as function instead of documented Boolean property. Four renders had returned before instrumentation failed; catch overwrote renderReturned=false, so that flag in v2 must not be interpreted as renderer failure. Noise realization not retained; controlled catalog failure partial image retained.",
+      "scientificEvidence": false
+    }
+  ],
+  "limitations": [
+    "Source/control dependencies archived but complete native binary closure external.",
+    "No nativeGUI, input image metadata-copy branch, high-dynamic-range64bitbranch or real catalog tested here.",
+    "No independent absolute WCS oracle; source positions generated with samemetadata.",
+    "Unseeded noise cannot be replayed bit-for-bit from parameters alone; retained pixels permit output audit.",
+    "No real master, M27, portal, model training or network/catalog request."
+  ],
+  "archive": "Prove-CatalogStarGenerator-render-v1.zip"
+}

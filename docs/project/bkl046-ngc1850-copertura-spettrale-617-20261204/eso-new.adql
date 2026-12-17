@@ -1,0 +1,6 @@
+SELECT TOP 250 obs_publisher_did, obs_collection, obs_id, target_name, instrument_name, dataproduct_type, s_ra,s_dec,s_fov,s_region,t_min,t_max,t_exptime,em_min,em_max,em_res_power,access_url,access_estsize,proposal_id
+FROM ivoa.ObsCore
+WHERE dataproduct_type IN ('cube','spectrum')
+AND em_min < 6.55E-7 AND em_max > 6.75E-7
+AND 1=INTERSECTS(s_region,CIRCLE('ICRS',77.16764207754,-68.75697328359,0.00055))
+ORDER BY t_min ASC,obs_publisher_did ASC

@@ -1,0 +1,80 @@
+{
+  "schema": "BKL046_MARS_UI_PRE_CLOSE_CHAIN_FIXTURE_V5",
+  "cases": [
+    {
+      "mode": "valid",
+      "reason": null,
+      "release": {
+        "reservation": "00786d06-463c-400e-ae8a-8581a7b15672",
+        "releaseSha256": "9ca10e8a9d0ed7ce45213326d2681a9b5f5da2216ce3f3f6181f47e67bc6e7f5"
+      },
+      "closed": true
+    },
+    {
+      "mode": "foreign",
+      "reason": "MARS_OUTCOME_CHANNEL_FENCED",
+      "release": null,
+      "closed": false
+    },
+    {
+      "mode": "wrongKey",
+      "reason": "MARS_OUTCOME_CHANNEL_FENCED",
+      "release": null,
+      "closed": false
+    },
+    {
+      "mode": "dialog",
+      "reason": "MARS_OUTCOME_MISSING",
+      "release": null,
+      "closed": false
+    },
+    {
+      "mode": "preAcquireDenied",
+      "reason": "MARS_FIXTURE_PREACQUIRE_DENIED",
+      "release": null,
+      "closed": false
+    },
+    {
+      "mode": "dirty",
+      "reason": "MARS_OUTCOME_CHANNEL_FENCED",
+      "release": null,
+      "closed": false
+    },
+    {
+      "mode": "busy",
+      "reason": "MARS_OUTCOME_CHANNEL_FENCED",
+      "release": null,
+      "closed": false
+    },
+    {
+      "mode": "expiredReview",
+      "reason": "MARS_OUTCOME_CHANNEL_FENCED",
+      "release": null,
+      "closed": false
+    },
+    {
+      "mode": "missingReview",
+      "reason": "MARS_OUTCOME_CHANNEL_FENCED",
+      "release": null,
+      "closed": false
+    },
+    {
+      "mode": "changedArchive",
+      "reason": "MARS_CLOSE_REVIEW_RELEASE_DRIFT",
+      "release": null,
+      "closed": true
+    },
+    {
+      "mode": "drift",
+      "reason": "MARS_OUTCOME_MISSING",
+      "release": null,
+      "closed": false
+    }
+  ],
+  "canonicalPinsVerified": true,
+  "canonicalAdmission": false,
+  "pixInsightStarted": false,
+  "fixtureOutcome": true,
+  "inventorySimulated": true,
+  "reviewFactsSimulated": true
+}

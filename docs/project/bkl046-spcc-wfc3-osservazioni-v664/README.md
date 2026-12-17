@@ -1,0 +1,7 @@
+# BKL-046 — Ricerca di osservazioni WFC3 per la coorte Gaia–STIS
+
+La ricerca v664 usa le posizioni J2000 Gaia DR3 delle nove sorgenti fissate in v575. HST Mission Search ha ricevuto un'unica richiesta con nove coni da 360 secondi d'arco e senza filtro strumentale. Il server ha restituito tutte le 128 righe dichiarate. Tutte le sorgenti hanno almeno un record STIS con lo stesso nome, per un totale di 63 record. [MAST HST Mission Search](https://outerspace.stsci.edu/spaces/MASTDOCS/pages/104958260/Mission%2BSearch%2BGuide)
+
+Il risultato contiene zero righe WFC3 e zero candidate F502N, F656N o F673N. La coorte è quindi priva di esposizioni WFC3 utilizzabili nel perimetro di questa ricerca. Il controllo si riferisce ai metadati e ai coni del catalogo. Non stabilisce l'assenza in ogni catalogo, in altre posizioni o per altre stelle. Un confronto di conteggi richiede una coorte distinta con esposizioni effettive e verifica del footprint, dell'identità astrometrica e dello stato dei pixel.
+
+Il servizio CAOM ha restituito sette risposte utilizzabili e due ricerche sono rimaste senza risposta dopo i tentativi. I conteggi finali derivano dall'endpoint dedicato HST, che ha restituito tutte e nove le posizioni. Le risposte originali sono conservate su H: con SHA-256 nel riscontro. Il replay offline produce lo stesso JSON. Nessuna osservazione è stata convertita in una misura fotometrica e nessuna chiusura scientifica è attribuita al censimento.

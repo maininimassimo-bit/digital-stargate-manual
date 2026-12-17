@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_DELVE_DR2_GR_CROSSCHECK_V1",
+  "gaia": "a525061d5c1edbc364d70d5e74e5a4baacbdfc77a4554202095042b4f5793e29",
+  "v325": "6b0fefb8b9cbb4eadeb69cb7245115239f1cfd850a406453c62f4475fba27f76",
+  "v327": "1fd2ea9673603f6bad6778b801ee5e41a0ead11fa354ecae003792a622bbd7c4",
+  "endpoint": "https://datalab.noirlab.edu/tap/sync",
+  "catalogue": "delve_dr2.objects",
+  "acquisition": "Search for all DELVE objects within 2.5 arcsec of the frozen v292 WCS sky coordinates of the 30 qualified Gaia sources, per field. Preserve raw VOTable and ADQL.",
+  "selection": "Accept exactly one DELVE object within the search radius and separation <=1.0 arcsec, distinct ID for each Gaia source. Both bands: PSF magnitude between 10 and 25, 0<error<=0.05, flags=0 and morphology class 0 or 1. Treat other sources as abstentions.",
+  "primary": "Per exposure pair compare F5 fixed-0 instrumental magnitudes plus MAGZERO with DELVE best-exposure PSF magnitudes. Require DELVE EXPNUM(g/r) distinct from every corresponding-band input exposure of that field for independent-image subset. No refit or color adjustment. Report matched residual magnitudes and catalogue exposure overlap. Triangulate against XP on common sources.",
+  "limits": "DELVE is a separate calibration pipeline, with potential calibration lineage shared through optical references. This is a fixed-sample comparison, not a population-wide closure."
+}

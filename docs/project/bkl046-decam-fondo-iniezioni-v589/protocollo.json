@@ -1,0 +1,22 @@
+{
+  "schema": "BKL046_DECAM_S12_BACKGROUND_INJECTIONS_V589",
+  "acquisitionSha256": "95be935b891b20aaa8f2c5ed5d400be6490ab5590ea91d4e60620ef389efeafe",
+  "estimatorSha256": "868c0f7151ee89f67e3fde5ada5df916e455eef8f50521af20cc128a9a26f9b9",
+  "estimatorKnobsSha256": "bf8506fe0a22e6e4c514b2678bc606924600a9aa296b3526090d684657d2d70e",
+  "areaIntegratorSha256": "85530d23e647459e1497c81db34ef39c3252cceb31a9043e0154ec172337a196",
+  "shapeYX": [4094, 2046],
+  "detsec": "[10245:12284,18437:22524]",
+  "regionYX": [[512, 3584], [256, 1792]],
+  "gridStride": 64,
+  "stampHalfSide": 12,
+  "apertureRadius": 4,
+  "skyRadii": [6, 10],
+  "asymmetricMaximumX": -3,
+  "moffat": {"alpha": 1.6, "beta": 2.5, "axisRatio": 0.85, "angleDegrees": 30, "phaseXY": [0.25, 0.5]},
+  "targetTotalOverLocalMadSigma": 100,
+  "neighborOffsetXY": [-8, 0],
+  "neighborToTargetTotalRatio": 2,
+  "scenarios": ["symmetric", "asymmetric", "asymmetricWithNeighbor"],
+  "diagnostics": {"medianAbsoluteRelativeLimit": 0.05, "pointwiseAbsoluteRelativeLimit": 0.10, "minimumWithinPointwiseLimit": 0.9},
+  "scope": "Pixel-integrated Moffat injection into archived DECam science cutouts. No simulated source shot noise. Recovery of known target aperture flux before any baseline subtraction is primary. Secondary paired subtraction checks implementation. Spatial samples may be dependent."
+}

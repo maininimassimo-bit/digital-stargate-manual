@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-13",
+  "status": "TEN_NATIVE_METADATA_BRANCHES",
+  "verification": {
+    "file": "Verifica-Debayer-metadata-native-v1.json",
+    "sha256": "078082002d850c930e0f0f1edd0514d7d66c4def77608316dfeb24be3841f4e7"
+  },
+  "findings": [
+    "Missing CFAmetadata returns executeOnfalse with no output. Invalid PCL:CFASourcePattern also returnsfalse despite valid BAYERPAT fallbackkeyword.",
+    "BAYERPAT RGGB with integeroffsets x/y/xy correctlyinterprets GRBG/GBRG/BGGR mosaics.",
+    "XBAYROFF1.9 yields output consistentwith integeroffset1; publicreference uses truncation. XBAYROFFbad completes withoutputconsistentwithzerooffset; reference catchesparseerror leavinginitialzero.",
+    "PCL:CFASourcePattern BGGR overridesconflictingFITS RGGB. PropertyRGGB withFITSxoffset1 yields unshiftedRGGBinterpretation, consistentwithpropertyprecedence bypassingFITSoffsets.",
+    "Eight returnedRGBimagesfinite,savedandreopenedexactly; all10inputs savedandpixelsunchanged."
+  ],
+  "workflowImplication": "Validate metadata type, integeroffsets, precedence and consistency with crop/acquisition provenance before debayer. A successfulAuto invocation does not certify physically correct CFAinterpretation.",
+  "limits": [
+    "Source interpretation identifies likely branches; selectedpublicsource is not provenidentical toinstalledbinary.",
+    "No consolelog assertion: malformedoffsetmayemitdiagnostic; do not claim silentfailure.",
+    "Tests on constructed in-memory monochromeviews; savedinputmetadata notindependently reopened/compared, batchfilepaths andrawformatsunverified.",
+    "Constantchannelprobe does not validate spatialinterpolation, calibration, dithering ordrizzle.",
+    "Twoexpectedfalse returns are evidence ofrejection, not successfulprocessing."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-Debayer-metadata-native-v1.zip"
+}

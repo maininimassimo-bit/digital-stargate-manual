@@ -1,0 +1,55 @@
+{
+  "schema": "BKL046_N11B_CORE_SKY_ATTRIBUTION_V1",
+  "fields": [
+    "4662155977299073920",
+    "4662155977262805504"
+  ],
+  "filters": [
+    "f660n"
+  ],
+  "configuration": {
+    "scaleArcsec": 0.05,
+    "phasePixels": 0.5,
+    "pixfrac": [
+      0.7,
+      1
+    ],
+    "alignment": [
+      "gaia",
+      "centered"
+    ]
+  },
+  "skyModels": [
+    {
+      "degree": 0,
+      "annulusArcsec": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "degree": 1,
+      "annulusArcsec": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "degree": 2,
+      "annulusArcsec": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "degree": 1,
+      "annulusArcsec": [
+        0.4,
+        0.6
+      ]
+    }
+  ],
+  "design": "Single exposure drizzle on the common support of all four exposures. Freeze the centre of each nominal (plane) profile while changing sky model or annular support. Compare numerator and denominator separately, with exact logarithmic decomposition of within-visit changes.",
+  "metrics": "Core/aperture fraction at .10/.25 arcsec; differential log numerator, denominator and ratio; extent of inferred sky residual effects; positive core second-moment trace under nominal plane.",
+  "limits": "These are same-exposure image diagnostics. Detector calibration, subpixel sampling, noise, PSF and sky can all vary. No physical PSF model, significance estimate, native PixInsight claim or scientific closure."
+}

@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_PREVIEW_FULL_FRAME_MISMATCH",
+  "verification": {
+    "file": "Verifica-HDRMT-preview-v1.json",
+    "sha256": "a4baa4082cfee6dccf41cec839f330af266ed89f96e69ab611213019411fd621"
+  },
+  "findings": [
+    "Two native PixInsight previews64x64 at parent rectangle32,32..96,96 are processed with wavelet/median3 layers,1 iteration, no midtones/mask/deringing. Parent128x128 pixels remain exactly unchanged.",
+    "Preview outputs equal prior separately processed crop outputs bitwise in both modes. Parent inputs and archived comparison evidence are verified unchanged.",
+    "Preview differs from full-frame processed central region by maximum0.0288895 wavelet and0.0180375 median; the same maxima occur within inner32-square region.",
+    "Preview pixels exported to separate64-square XISF reopen exactly; source preview initial/current History and process settings archived separately. Export image History does not substitute for source preview provenance.",
+    "No new random fields. This extends standalone-crop evidence to actual native previews in selected configurations."
+  ],
+  "metrics": [
+    {
+      "mode": "wavelet",
+      "previewVsFullMaxDifference": 0.02888947098562665,
+      "previewVsFullInner32MaxDifference": 0.02888947098562665,
+      "previewVsCropMaxDifference": 0.0
+    },
+    {
+      "mode": "median",
+      "previewVsFullMaxDifference": 0.0180375173085544,
+      "previewVsFullInner32MaxDifference": 0.0180375173085544,
+      "previewVsCropMaxDifference": 0.0
+    }
+  ],
+  "limitations": [
+    "One mono profile/rectangle and one scale setting. No general preview/full discrepancy bound or mechanism isolation.",
+    "Need context-padding convergence, varied positions/scales, RGB/noise and mask/midtones combinations before general adapter rules.",
+    "Preview success is not proof of full-frame equivalence or astronomical quality."
+  ],
+  "archive": "Prove-HDRMT-preview-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

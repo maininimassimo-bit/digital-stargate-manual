@@ -1,0 +1,7 @@
+# BKL-046 · Custodia protetta e registro anti-riuso v367
+
+Il verificatore legge proprietario, protezione DACL e l'insieme esatto delle ACE. La configurazione protetta prevede la lettura per l'operatore e un SID di servizio distinto per il registro. Sul registro il servizio ottiene la creazione di file nella directory. Le ACE ereditate dai file escludono la scrittura, l'eliminazione e la modifica della DACL per il servizio. Il flag Owner Rights riduce i diritti impliciti sui file creati. [SID di servizio](https://learn.microsoft.com/en-us/windows/win32/api/winsvc/ns-winsvc-service_sid_info)
+
+Il token ordinario di DSGSetup ha potuto leggere la DACL di una directory già protetta e ha ricevuto errore 5 per creazione, cancellazione e modifica dei permessi o del proprietario. Il verificatore ha respinto cinque descrittori di prova difformi. Due collaudi su uno spazio NTFS isolato hanno confermato che un solo processo su quattro può consumare lo stesso nome e che un processo successivo rifiuta anche un tentativo precedente incompleto. La prova non include un arresto improvviso del sistema.
+
+Il SID e il servizio PJSR di produzione restano da predisporre e collaudare. I test del marcatore usavano il token del collaudo, non il token del servizio. È ancora necessario qualificare l'identità di scrittura isolata, il rilascio del riscontro firmato e il collegamento al launcher. Il registro R4 canonico è rimasto invariato e PixInsight è rimasto chiuso.

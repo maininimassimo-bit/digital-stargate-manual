@@ -1,0 +1,175 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_INTEGER_RESAMPLE_CONTRACTS",
+  "verification": {
+    "file": "Verifica-IntegerResample-native-v2.json",
+    "sha256": "dd5f530a64672daadfbb25e5e719596d63776169cdee636ab1d0ba352e9ef3cd"
+  },
+  "documentation": {
+    "file": "C:\\Program Files\\PixInsight\\doc\\tools\\IntegerResample\\IntegerResample.html",
+    "sha256": "0e8c79445bdf7af05aaf446db2af6d3e17c5f4e7892771f8f1fa603bfe902b45",
+    "review": "Full textual document reread; illustrations not independently assessed."
+  },
+  "findings": [
+    "Ten native mono Float64 cases:65-square deterministic input, downsampling factors2/3 with Average/Median/Maximum/Minimum, upsampling2 and identity. Gamma correction disabled.30 integrity/input/independent operator checks pass.",
+    "Downsampled geometry32-square or21-square matches top-left complete blocks. Residual bottom/right samples discarded:129 forfactor2 and256 forfactor3.",
+    "Average output sample sum multiplied by factor squared equals retained input sum, not entire original sum. No implicit physical-flux preservation for discarded border or units established.",
+    "Native2-square Median equals average of two central order statistics. Upper-middle selection described by installed text differs by up to0.115151515.3-square odd median agrees with central order statistic.",
+    "Upsampling2 is exact pixel replication and multiplies raw sample sum by4. Identity leaves samples unchanged. Increased pixel count does not demonstrate new information."
+  ],
+  "metrics": [
+    {
+      "case": "d2_average",
+      "inputSum": 1901.0318181818184,
+      "outputSum": 460.73333333333335,
+      "outputShape": [
+        32,
+        32
+      ],
+      "factor": 2,
+      "retainedInputSum": 1842.9333333333334,
+      "discardedInputSampleCount": 129,
+      "discardedInputSum": 58.098484848484986,
+      "outputSumTimesArea": 1842.9333333333334,
+      "oracleError": 0.0
+    },
+    {
+      "case": "d2_median",
+      "inputSum": 1901.0318181818184,
+      "outputSum": 460.7939393939394,
+      "outputShape": [
+        32,
+        32
+      ],
+      "factor": 2,
+      "retainedInputSum": 1842.9333333333334,
+      "discardedInputSampleCount": 129,
+      "discardedInputSum": 58.098484848484986,
+      "outputSumTimesArea": 1843.1757575757576,
+      "errorConventionalMedian": 0.0,
+      "errorUpperOrderStatistic": 0.11515151515151523,
+      "oracleError": 0.0
+    },
+    {
+      "case": "d2_maximum",
+      "inputSum": 1901.0318181818184,
+      "outputSum": 771.3818181818183,
+      "outputShape": [
+        32,
+        32
+      ],
+      "factor": 2,
+      "retainedInputSum": 1842.9333333333334,
+      "discardedInputSampleCount": 129,
+      "discardedInputSum": 58.098484848484986,
+      "outputSumTimesArea": 3085.527272727273,
+      "oracleError": 0.0
+    },
+    {
+      "case": "d2_minimum",
+      "inputSum": 1901.0318181818184,
+      "outputSum": 149.96363636363637,
+      "outputShape": [
+        32,
+        32
+      ],
+      "factor": 2,
+      "retainedInputSum": 1842.9333333333334,
+      "discardedInputSampleCount": 129,
+      "discardedInputSum": 58.098484848484986,
+      "outputSumTimesArea": 599.8545454545455,
+      "oracleError": 0.0
+    },
+    {
+      "case": "d3_average",
+      "inputSum": 1901.0318181818184,
+      "outputSum": 198.40151515151516,
+      "outputShape": [
+        21,
+        21
+      ],
+      "factor": 3,
+      "retainedInputSum": 1785.6136363636365,
+      "discardedInputSampleCount": 256,
+      "discardedInputSum": 115.41818181818189,
+      "outputSumTimesArea": 1785.6136363636365,
+      "oracleError": 1.1102230246251565e-16
+    },
+    {
+      "case": "d3_median",
+      "inputSum": 1901.0318181818184,
+      "outputSum": 198.40151515151518,
+      "outputShape": [
+        21,
+        21
+      ],
+      "factor": 3,
+      "retainedInputSum": 1785.6136363636365,
+      "discardedInputSampleCount": 256,
+      "discardedInputSum": 115.41818181818189,
+      "outputSumTimesArea": 1785.6136363636365,
+      "errorConventionalMedian": 0.0,
+      "errorUpperOrderStatistic": 0.0,
+      "oracleError": 0.0
+    },
+    {
+      "case": "d3_maximum",
+      "inputSum": 1901.0318181818184,
+      "outputSum": 348.32878787878786,
+      "outputShape": [
+        21,
+        21
+      ],
+      "factor": 3,
+      "retainedInputSum": 1785.6136363636365,
+      "discardedInputSampleCount": 256,
+      "discardedInputSum": 115.41818181818189,
+      "outputSumTimesArea": 3134.959090909091,
+      "oracleError": 0.0
+    },
+    {
+      "case": "d3_minimum",
+      "inputSum": 1901.0318181818184,
+      "outputSum": 48.474242424242426,
+      "outputShape": [
+        21,
+        21
+      ],
+      "factor": 3,
+      "retainedInputSum": 1785.6136363636365,
+      "discardedInputSampleCount": 256,
+      "discardedInputSum": 115.41818181818189,
+      "outputSumTimesArea": 436.26818181818186,
+      "oracleError": 0.0
+    },
+    {
+      "case": "u2_average",
+      "inputSum": 1901.0318181818184,
+      "outputSum": 7604.1272727272735,
+      "outputShape": [
+        130,
+        130
+      ],
+      "oracleError": 0.0
+    },
+    {
+      "case": "identity_average",
+      "inputSum": 1901.0318181818184,
+      "outputSum": 1901.0318181818184,
+      "outputShape": [
+        65,
+        65
+      ],
+      "oracleError": 0.0
+    }
+  ],
+  "preparationHistory": "Initial preparer failed before publication because its document path contained an escaped tab. Corrected in preparer v2; prior preparer and verifier retained in archive. Native runs not repeated.",
+  "limitations": [
+    "One mono Float64 fixture, gamma disabled, factors1/2/3 only. RGB, integer formats, gamma, WCS/astrometry, print resolution and masks/previews remain untested.",
+    "No noise/covariance or PSF/aliasing study. Same sum in some nonlinear fixture cases is not proof of flux conservation.",
+    "Document/runtime discrepancy is scoped to even4-element blocks; verify broader factors/types before generalizing."
+  ],
+  "archive": "Prove-IntegerResample-native-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "BKL046_N11B_EXPOSURE_CENTRING_SENSITIVITY_V1",
+  "fields": [
+    "4662155977299073920",
+    "4662155977262805504"
+  ],
+  "filters": [
+    "f660n"
+  ],
+  "configuration": {
+    "scaleArcsec": 0.05,
+    "phasePixels": 0.5,
+    "pixfrac": [
+      0.7,
+      1
+    ],
+    "alignment": [
+      "gaia",
+      "centered"
+    ]
+  },
+  "skyModels": [
+    {
+      "degree": 0,
+      "annulusArcsec": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "degree": 1,
+      "annulusArcsec": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "degree": 2,
+      "annulusArcsec": [
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "degree": 1,
+      "annulusArcsec": [
+        0.4,
+        0.6
+      ]
+    }
+  ],
+  "design": "Replay the independent aperture centres, then assess shared centres at their midpoint, at either exposure centroid, and at the output frame origin. The origin is the Gaia reference only for the Gaia-aligned geometry. Use unchanged masks, support, aperture radii and four sky models.",
+  "metrics": "Core/aperture fraction at .10/.25 arcsec; differential log numerator, denominator and ratio; extent of inferred sky residual effects; positive core second-moment trace under nominal plane.",
+  "limits": "Sensitivity to fixed centring alternatives. The midpoint and single-exposure centroids are not independent reference astrometry. No absolute centroid calibration, significance estimate, native PixInsight claim or scientific closure.",
+  "programSha256": "54dc4bf571d2c3fd50d887c93aee12c1edb510d2690e28105c189bbc313e32e7",
+  "reportSha256": "04ba448aba0f4da79762efd3595bbd0acf26735ba07513189d6f2caaab5c0d96"
+}

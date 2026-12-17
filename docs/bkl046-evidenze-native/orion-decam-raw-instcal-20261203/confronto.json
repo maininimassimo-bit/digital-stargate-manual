@@ -1,0 +1,4409 @@
+{
+  "schema": "BKL046_ORION_RAW_INSTCAL_GRADIENT_MATCHED_V1",
+  "sourceManifestSha256": "b1a5ae8c9adc02991d124099ce19247f4d5b015d9ce461bdd41cd6eaf5202f05",
+  "order": [
+    "scalarOverscanTimesGain",
+    "rowOverscanTimesGain",
+    "InstCal"
+  ],
+  "fitsRegistration": [
+    {
+      "exposure": 728257,
+      "identity": {
+        "EXPNUM": 728257,
+        "OBSID": "ct4m20180309t003457",
+        "DATE-OBS": "2018-03-09T00:34:57.334861",
+        "FILTER": "r DECam SDSS c0002 6415.0 1480.0",
+        "EXPTIME": 150.0
+      },
+      "skySubKeyword": 1024.369,
+      "chips": {
+        "center": {
+          "ccd": "N5",
+          "rawSections": [
+            "[57:2104,1:4096]",
+            "[14337:16384,16385:20480]"
+          ],
+          "InstCalDetSec": "[14341:16380,16389:20476]",
+          "offsetDxDy": [
+            1,
+            1
+          ],
+          "topTwoPerRegistrationStamp": [
+            {
+              "y": 320,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9498761685157587,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.07630245256781873,
+                  2,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 1440,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9545402459505854,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.10918140977849897,
+                  0,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 2600,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9614573537096675,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.10021173507602303,
+                  0,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 3400,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9667463175934723,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.0886171171646109,
+                  2,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 320,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.925736107334743,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.08796357035226585,
+                  2,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 1440,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9187875509217809,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.10615453657410602,
+                  2,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 2600,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9620541954166935,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.10209107288345688,
+                  0,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 3400,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9675647050713889,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.10513525452417481,
+                  0,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            }
+          ],
+          "overscan": {
+            "A": {
+              "gain": 3.989,
+              "overscanMedian": 2047.0,
+              "rowMediansMinMax": [
+                0.0,
+                58168.0
+              ],
+              "rawSaturationLimit": 47455.0
+            },
+            "B": {
+              "gain": 4.18,
+              "overscanMedian": 1528.0,
+              "rowMediansMinMax": [
+                0.0,
+                59064.5
+              ],
+              "rawSaturationLimit": 44883.0
+            }
+          },
+          "jointValid": 426
+        },
+        "outer20": {
+          "ccd": "N17",
+          "rawSections": [
+            "[57:2104,1:4096]",
+            "[18433:20480,14336:18431]"
+          ],
+          "InstCalDetSec": "[18437:20476,14340:18427]",
+          "offsetDxDy": [
+            1,
+            1
+          ],
+          "topTwoPerRegistrationStamp": [
+            {
+              "y": 320,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.8823587151082488,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.09680733437846196,
+                  0,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 1440,
+              "x": 160,
+              "accepted": false,
+              "topTwo": [
+                [
+                  0.024537780173339567,
+                  0,
+                  2,
+                  true,
+                  true
+                ],
+                [
+                  0.01574916606538525,
+                  1,
+                  1,
+                  true,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 2600,
+              "x": 160,
+              "accepted": false,
+              "topTwo": [
+                [
+                  0.03450873469213959,
+                  0,
+                  0,
+                  true,
+                  true
+                ],
+                [
+                  0.02607480206859402,
+                  1,
+                  1,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 3400,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.6856317777773385,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.06849854381473115,
+                  0,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 320,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9296581043854694,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.08223515961956303,
+                  0,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 1440,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.8978614096437059,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.09827603737270504,
+                  0,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 2600,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.8883435978359466,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.11513497052917623,
+                  0,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 3400,
+              "x": 1400,
+              "accepted": false,
+              "topTwo": [
+                [
+                  0.017491523488544148,
+                  0,
+                  1,
+                  false,
+                  true
+                ],
+                [
+                  0.01669316201416903,
+                  0,
+                  0,
+                  true,
+                  true
+                ]
+              ]
+            }
+          ],
+          "overscan": {
+            "A": {
+              "gain": 4.026,
+              "overscanMedian": 2084.0,
+              "rowMediansMinMax": [
+                2075.0,
+                2329.0
+              ],
+              "rawSaturationLimit": 42916.0
+            },
+            "B": {
+              "gain": 4.26,
+              "overscanMedian": 1533.0,
+              "rowMediansMinMax": [
+                1521.0,
+                1736.0
+              ],
+              "rawSaturationLimit": 40511.0
+            }
+          },
+          "jointValid": 368
+        }
+      }
+    },
+    {
+      "exposure": 728258,
+      "identity": {
+        "EXPNUM": 728258,
+        "OBSID": "ct4m20180309t003756",
+        "DATE-OBS": "2018-03-09T00:37:56.063206",
+        "FILTER": "r DECam SDSS c0002 6415.0 1480.0",
+        "EXPTIME": 150.0
+      },
+      "skySubKeyword": 1033.053,
+      "chips": {
+        "center": {
+          "ccd": "N5",
+          "rawSections": [
+            "[57:2104,1:4096]",
+            "[14337:16384,16385:20480]"
+          ],
+          "InstCalDetSec": "[14341:16380,16389:20476]",
+          "offsetDxDy": [
+            1,
+            1
+          ],
+          "topTwoPerRegistrationStamp": [
+            {
+              "y": 320,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9415775416457159,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.11860067435123872,
+                  2,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 1440,
+              "x": 160,
+              "accepted": false,
+              "topTwo": [
+                [
+                  0.11247318042196881,
+                  0,
+                  2,
+                  false,
+                  false
+                ],
+                [
+                  0.06658256282291689,
+                  0,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 2600,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9586645218895982,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.10297271272277535,
+                  2,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 3400,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9633860218234791,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.09383446983582783,
+                  2,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 320,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.955695275318624,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.5296322404523047,
+                  2,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 1440,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9100303207435583,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.10134238758376125,
+                  2,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 2600,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9636345255988014,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.10783101239638394,
+                  2,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 3400,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9659207735871008,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.09661287599893653,
+                  0,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            }
+          ],
+          "overscan": {
+            "A": {
+              "gain": 3.989,
+              "overscanMedian": 2047.0,
+              "rowMediansMinMax": [
+                2044.0,
+                2294.0
+              ],
+              "rawSaturationLimit": 47455.0
+            },
+            "B": {
+              "gain": 4.18,
+              "overscanMedian": 1527.0,
+              "rowMediansMinMax": [
+                0.0,
+                1542.0
+              ],
+              "rawSaturationLimit": 44883.0
+            }
+          },
+          "jointValid": 440
+        },
+        "outer20": {
+          "ccd": "N17",
+          "rawSections": [
+            "[57:2104,1:4096]",
+            "[18433:20480,14336:18431]"
+          ],
+          "InstCalDetSec": "[18437:20476,14340:18427]",
+          "offsetDxDy": [
+            1,
+            1
+          ],
+          "topTwoPerRegistrationStamp": [
+            {
+              "y": 320,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.8763338392409389,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.07636684042497266,
+                  0,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 1440,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.8117083022149438,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.09686808940449679,
+                  2,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 2600,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.7453233070082788,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.0946046507275615,
+                  2,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 3400,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.758244017362644,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.09284354766992488,
+                  0,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 320,
+              "x": 1400,
+              "accepted": false,
+              "topTwo": [
+                [
+                  0.9993369535858998,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.9877078331612292,
+                  1,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 1440,
+              "x": 1400,
+              "accepted": false,
+              "topTwo": [
+                [
+                  0.028393780016814366,
+                  1,
+                  2,
+                  false,
+                  true
+                ],
+                [
+                  0.024110048029212055,
+                  2,
+                  2,
+                  true,
+                  true
+                ]
+              ]
+            },
+            {
+              "y": 2600,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9035375863671248,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.09906283828537508,
+                  0,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 3400,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.8960341276568947,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.08953491315787765,
+                  2,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            }
+          ],
+          "overscan": {
+            "A": {
+              "gain": 4.026,
+              "overscanMedian": 2084.0,
+              "rowMediansMinMax": [
+                2074.0,
+                2329.0
+              ],
+              "rawSaturationLimit": 42916.0
+            },
+            "B": {
+              "gain": 4.26,
+              "overscanMedian": 1533.0,
+              "rowMediansMinMax": [
+                1521.0,
+                1736.0
+              ],
+              "rawSaturationLimit": 40511.0
+            }
+          },
+          "jointValid": 229
+        }
+      }
+    },
+    {
+      "exposure": 819786,
+      "identity": {
+        "EXPNUM": 819786,
+        "OBSID": "ct4m20190205t020031",
+        "DATE-OBS": "2019-02-05T02:00:31.102426",
+        "FILTER": "r DECam SDSS c0002 6415.0 1480.0",
+        "EXPTIME": 150.0
+      },
+      "skySubKeyword": 1059.645,
+      "chips": {
+        "center": {
+          "ccd": "N5",
+          "rawSections": [
+            "[57:2104,1:4096]",
+            "[14337:16384,16385:20480]"
+          ],
+          "InstCalDetSec": "[14341:16380,16389:20476]",
+          "offsetDxDy": [
+            1,
+            1
+          ],
+          "topTwoPerRegistrationStamp": [
+            {
+              "y": 320,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.952246126992178,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.09443714564879155,
+                  0,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 1440,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9602367684531654,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.10494601971763624,
+                  2,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 2600,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.966982071113657,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.12044536814623304,
+                  2,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 3400,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9715332283721629,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.07838965457671437,
+                  2,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 320,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.923186946406225,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.11162930725146394,
+                  2,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 1440,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9204544442291289,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.1413567773528177,
+                  0,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 2600,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9646595232898346,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.10060588307300464,
+                  2,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 3400,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9703013977241074,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.11624434351847746,
+                  0,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            }
+          ],
+          "overscan": {
+            "A": {
+              "gain": 3.989,
+              "overscanMedian": 2049.0,
+              "rowMediansMinMax": [
+                0.0,
+                58234.5
+              ],
+              "rawSaturationLimit": 47455.0
+            },
+            "B": {
+              "gain": 4.18,
+              "overscanMedian": 1534.0,
+              "rowMediansMinMax": [
+                0.0,
+                59150.0
+              ],
+              "rawSaturationLimit": 44883.0
+            }
+          },
+          "jointValid": 439
+        },
+        "outer20": {
+          "ccd": "N17",
+          "rawSections": [
+            "[57:2104,1:4096]",
+            "[18433:20480,14336:18431]"
+          ],
+          "InstCalDetSec": "[18437:20476,14340:18427]",
+          "offsetDxDy": [
+            1,
+            1
+          ],
+          "topTwoPerRegistrationStamp": [
+            {
+              "y": 320,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.869996115424711,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.08960805092709284,
+                  0,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 1440,
+              "x": 160,
+              "accepted": false,
+              "topTwo": [
+                [
+                  0.02687605665121239,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.014433183746081765,
+                  1,
+                  1,
+                  true,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 2600,
+              "x": 160,
+              "accepted": false,
+              "topTwo": [
+                [
+                  0.04612781890891021,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.02193504995156317,
+                  0,
+                  1,
+                  true,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 3400,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.6439458833878797,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.07890206704107536,
+                  2,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 320,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9237048329373367,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.10079898833645544,
+                  2,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 1440,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.8893323972816088,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.10991937954908435,
+                  2,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 2600,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.875959138333799,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.09239655184101853,
+                  0,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 3400,
+              "x": 1400,
+              "accepted": false,
+              "topTwo": [
+                [
+                  0.02196055195883293,
+                  0,
+                  1,
+                  true,
+                  true
+                ],
+                [
+                  0.019490667784382215,
+                  2,
+                  2,
+                  true,
+                  true
+                ]
+              ]
+            }
+          ],
+          "overscan": {
+            "A": {
+              "gain": 4.026,
+              "overscanMedian": 2038.0,
+              "rowMediansMinMax": [
+                1838.5,
+                2277.0
+              ],
+              "rawSaturationLimit": 42916.0
+            },
+            "B": {
+              "gain": 4.26,
+              "overscanMedian": 1531.0,
+              "rowMediansMinMax": [
+                1522.0,
+                1730.0
+              ],
+              "rawSaturationLimit": 40511.0
+            }
+          },
+          "jointValid": 371
+        }
+      }
+    },
+    {
+      "exposure": 819787,
+      "identity": {
+        "EXPNUM": 819787,
+        "OBSID": "ct4m20190205t020329",
+        "DATE-OBS": "2019-02-05T02:03:29.166034",
+        "FILTER": "r DECam SDSS c0002 6415.0 1480.0",
+        "EXPTIME": 150.0
+      },
+      "skySubKeyword": 1077.358,
+      "chips": {
+        "center": {
+          "ccd": "N5",
+          "rawSections": [
+            "[57:2104,1:4096]",
+            "[14337:16384,16385:20480]"
+          ],
+          "InstCalDetSec": "[14341:16380,16389:20476]",
+          "offsetDxDy": [
+            1,
+            1
+          ],
+          "topTwoPerRegistrationStamp": [
+            {
+              "y": 320,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9424041154612262,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.11942295281956149,
+                  2,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 1440,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9438106015569212,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.4462274242596038,
+                  2,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 2600,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9636147502797614,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.10538085849464596,
+                  2,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 3400,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9666397614494918,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.10875189350871486,
+                  0,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 320,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9259211094694497,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.4248756857965264,
+                  2,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 1440,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.906652875424648,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.08883295796668676,
+                  2,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 2600,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9660463249107002,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.09846782227097564,
+                  0,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 3400,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.9705627834764748,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.10571136023115243,
+                  2,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            }
+          ],
+          "overscan": {
+            "A": {
+              "gain": 3.989,
+              "overscanMedian": 2050.0,
+              "rowMediansMinMax": [
+                2047.0,
+                2295.5
+              ],
+              "rawSaturationLimit": 47455.0
+            },
+            "B": {
+              "gain": 4.18,
+              "overscanMedian": 1533.0,
+              "rowMediansMinMax": [
+                0.0,
+                1547.0
+              ],
+              "rawSaturationLimit": 44883.0
+            }
+          },
+          "jointValid": 440
+        },
+        "outer20": {
+          "ccd": "N17",
+          "rawSections": [
+            "[57:2104,1:4096]",
+            "[18433:20480,14336:18431]"
+          ],
+          "InstCalDetSec": "[18437:20476,14340:18427]",
+          "offsetDxDy": [
+            1,
+            1
+          ],
+          "topTwoPerRegistrationStamp": [
+            {
+              "y": 320,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.8673537150171922,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.08910395803762036,
+                  2,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 1440,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.7829709806399453,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.10331735689119824,
+                  0,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 2600,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.7235672680537281,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.08239645937387423,
+                  0,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 3400,
+              "x": 160,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.7388922437563638,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.09238659035282225,
+                  0,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 320,
+              "x": 1400,
+              "accepted": false,
+              "topTwo": [
+                [
+                  0.9990256519722672,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.9724399452522174,
+                  1,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 1440,
+              "x": 1400,
+              "accepted": false,
+              "topTwo": [
+                [
+                  0.020095930594241005,
+                  2,
+                  0,
+                  false,
+                  true
+                ],
+                [
+                  0.012905531712495194,
+                  1,
+                  0,
+                  false,
+                  true
+                ]
+              ]
+            },
+            {
+              "y": 2600,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.8947015312989606,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.10162727252342478,
+                  0,
+                  2,
+                  false,
+                  false
+                ]
+              ]
+            },
+            {
+              "y": 3400,
+              "x": 1400,
+              "accepted": true,
+              "topTwo": [
+                [
+                  0.8880761466640427,
+                  1,
+                  1,
+                  false,
+                  false
+                ],
+                [
+                  0.08742891952187035,
+                  0,
+                  0,
+                  false,
+                  false
+                ]
+              ]
+            }
+          ],
+          "overscan": {
+            "A": {
+              "gain": 4.026,
+              "overscanMedian": 2038.0,
+              "rowMediansMinMax": [
+                2030.0,
+                2277.0
+              ],
+              "rawSaturationLimit": 42916.0
+            },
+            "B": {
+              "gain": 4.26,
+              "overscanMedian": 1531.0,
+              "rowMediansMinMax": [
+                1522.0,
+                1730.0
+              ],
+              "rawSaturationLimit": 40511.0
+            }
+          },
+          "jointValid": 228
+        }
+      }
+    }
+  ],
+  "fields": {
+    "center": {
+      "728257": {
+        "all": {
+          "points": 402,
+          "tiles": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                5231.358686257279,
+                5227.17868625728,
+                -1386.8675854917378
+              ],
+              24
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                4125.680182538006,
+                4117.320182538006,
+                -1174.9425524022004
+              ],
+              23
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                4006.4122713732754,
+                4001.7339714436052,
+                -638.783628419024
+              ],
+              23
+            ],
+            [
+              [
+                0,
+                3
+              ],
+              [
+                3916.244354834963,
+                3912.2553548349624,
+                -140.59143844178305
+              ],
+              22
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                4872.023643915091,
+                4867.843643915092,
+                -1290.6134032320037
+              ],
+              25
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                4013.498819838987,
+                4009.0633989988705,
+                -961.6073150224827
+              ],
+              25
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3529.6952725478645,
+                3525.7062725478645,
+                -589.6405135433566
+              ],
+              19
+            ],
+            [
+              [
+                1,
+                3
+              ],
+              [
+                3576.7810443408184,
+                3572.7920443408184,
+                -120.28170598034501
+              ],
+              23
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                4408.223167017991,
+                4406.33737923461,
+                -1163.7819822618678
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                3924.3369425691926,
+                3932.5800829331574,
+                -762.6483048597402
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3417.036454741009,
+                3419.030954741009,
+                -429.68706778563205
+              ],
+              18
+            ],
+            [
+              [
+                2,
+                3
+              ],
+              [
+                3528.408162189968,
+                3524.1834340087216,
+                9.811101367455604
+              ],
+              22
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                4057.1231159841464,
+                4067.7961716957852,
+                -973.5780256818518
+              ],
+              24
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                3487.7191875941294,
+                3497.027358331268,
+                -673.6109719667991
+              ],
+              23
+            ],
+            [
+              [
+                3,
+                2
+              ],
+              [
+                3234.7891621186072,
+                3240.7726621186075,
+                -303.4137919920242
+              ],
+              22
+            ],
+            [
+              [
+                3,
+                3
+              ],
+              [
+                3266.144882105287,
+                3274.1228821052864,
+                52.6226850296774
+              ],
+              22
+            ]
+          ],
+          "metrics": {
+            "positionAnglesDeg": [
+              216.24719237032537,
+              215.71872725540481,
+              17.73826897295341
+            ],
+            "angleDifferenceToInstCalDeg": [
+              161.49107660262803,
+              162.01954171754858
+            ],
+            "rankCorrelationToInstCal": [
+              -0.8529411764705882,
+              -0.8529411764705882
+            ]
+          }
+        },
+        "ampA": {
+          "points": 198,
+          "tiles": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                4006.4122713732754,
+                4001.7339714436052,
+                -638.783628419024
+              ],
+              23
+            ],
+            [
+              [
+                0,
+                3
+              ],
+              [
+                3916.244354834963,
+                3912.2553548349624,
+                -140.59143844178305
+              ],
+              22
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3529.6952725478645,
+                3525.7062725478645,
+                -589.6405135433566
+              ],
+              19
+            ],
+            [
+              [
+                1,
+                3
+              ],
+              [
+                3576.7810443408184,
+                3572.7920443408184,
+                -120.28170598034501
+              ],
+              23
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3417.036454741009,
+                3419.030954741009,
+                -429.68706778563205
+              ],
+              18
+            ],
+            [
+              [
+                2,
+                3
+              ],
+              [
+                3528.408162189968,
+                3524.1834340087216,
+                9.811101367455604
+              ],
+              22
+            ],
+            [
+              [
+                3,
+                2
+              ],
+              [
+                3234.7891621186072,
+                3240.7726621186075,
+                -294.52351010424434
+              ],
+              20
+            ],
+            [
+              [
+                3,
+                3
+              ],
+              [
+                3266.144882105287,
+                3274.1228821052864,
+                52.6226850296774
+              ],
+              22
+            ]
+          ],
+          "metrics": {
+            "positionAnglesDeg": [
+              276.4223528266019,
+              276.3002808110268,
+              12.238166803745303
+            ],
+            "angleDifferenceToInstCalDeg": [
+              95.81581397714336,
+              95.93788599271846
+            ],
+            "rankCorrelationToInstCal": [
+              -0.38095238095238104,
+              -0.38095238095238104
+            ]
+          }
+        },
+        "ampB": {
+          "points": 204,
+          "tiles": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                5231.358686257279,
+                5227.17868625728,
+                -1386.8675854917378
+              ],
+              24
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                4125.680182538006,
+                4117.320182538006,
+                -1174.9425524022004
+              ],
+              23
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                4872.023643915091,
+                4867.843643915092,
+                -1290.6134032320037
+              ],
+              25
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                4013.498819838987,
+                4009.0633989988705,
+                -961.6073150224827
+              ],
+              25
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                4408.223167017991,
+                4406.33737923461,
+                -1163.7819822618678
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                3924.3369425691926,
+                3932.5800829331574,
+                -762.6483048597402
+              ],
+              24
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                4057.1231159841464,
+                4067.7961716957852,
+                -973.5780256818518
+              ],
+              24
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                3487.7191875941294,
+                3497.027358331268,
+                -673.6109719667991
+              ],
+              23
+            ]
+          ],
+          "metrics": {
+            "positionAnglesDeg": [
+              201.65251170607684,
+              201.3102203740897,
+              26.3029805383268
+            ],
+            "angleDifferenceToInstCalDeg": [
+              -175.34953116775003,
+              -175.0072398357629
+            ],
+            "rankCorrelationToInstCal": [
+              -0.9761904761904763,
+              -0.9761904761904763
+            ]
+          }
+        }
+      },
+      "728258": {
+        "all": {
+          "points": 402,
+          "tiles": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                5177.428423234582,
+                5169.003659321587,
+                -1422.309995556193
+              ],
+              24
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                4132.939790382377,
+                4129.41136186773,
+                -1214.3810446202044
+              ],
+              23
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                4053.375787789273,
+                4049.3867877892735,
+                -669.4008236506686
+              ],
+              23
+            ],
+            [
+              [
+                0,
+                3
+              ],
+              [
+                3969.5932221093162,
+                3966.7969163374614,
+                -198.06330814740107
+              ],
+              22
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                4822.197057960747,
+                4813.837057960747,
+                -1319.060662304872
+              ],
+              25
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                3984.042438402972,
+                3980.0534384029725,
+                -977.0064547341916
+              ],
+              25
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3540.88631231534,
+                3536.89731231534,
+                -603.0261846121991
+              ],
+              19
+            ],
+            [
+              [
+                1,
+                3
+              ],
+              [
+                3569.38048947032,
+                3565.39148947032,
+                -160.40213562020602
+              ],
+              23
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                4378.0933022170175,
+                4373.7018178634735,
+                -1169.387946067293
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                3975.321463986239,
+                3970.3875878594963,
+                -774.4464055739388
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3420.972076473926,
+                3416.9830764739263,
+                -431.2016481588204
+              ],
+              18
+            ],
+            [
+              [
+                2,
+                3
+              ],
+              [
+                3497.6812497209876,
+                3493.692249720988,
+                -34.251487801471036
+              ],
+              22
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                4019.9968931869166,
+                4022.7802918557695,
+                -959.2557817212746
+              ],
+              24
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                3538.183357857755,
+                3531.165682660363,
+                -659.1003507089713
+              ],
+              23
+            ],
+            [
+              [
+                3,
+                2
+              ],
+              [
+                3269.022748236239,
+                3263.165582066419,
+                -320.9522917897642
+              ],
+              22
+            ],
+            [
+              [
+                3,
+                3
+              ],
+              [
+                3238.672277924832,
+                3233.1629275911405,
+                37.48615123333357
+              ],
+              22
+            ]
+          ],
+          "metrics": {
+            "positionAnglesDeg": [
+              217.3000429505052,
+              217.28320581821177,
+              19.81599935966925
+            ],
+            "angleDifferenceToInstCalDeg": [
+              162.51595640916406,
+              162.53279354145747
+            ],
+            "rankCorrelationToInstCal": [
+              -0.8823529411764707,
+              -0.8823529411764707
+            ]
+          }
+        },
+        "ampA": {
+          "points": 321,
+          "tiles": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                4132.939790382377,
+                4129.41136186773,
+                -1214.3810446202044
+              ],
+              23
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                4053.375787789273,
+                4049.3867877892735,
+                -669.4008236506686
+              ],
+              23
+            ],
+            [
+              [
+                0,
+                3
+              ],
+              [
+                3969.5932221093162,
+                3966.7969163374614,
+                -198.06330814740107
+              ],
+              22
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                3984.042438402972,
+                3980.0534384029725,
+                -977.0064547341916
+              ],
+              25
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3540.88631231534,
+                3536.89731231534,
+                -603.0261846121991
+              ],
+              19
+            ],
+            [
+              [
+                1,
+                3
+              ],
+              [
+                3569.38048947032,
+                3565.39148947032,
+                -160.40213562020602
+              ],
+              23
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                3975.321463986239,
+                3970.3875878594963,
+                -774.4464055739388
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3420.972076473926,
+                3416.9830764739263,
+                -431.2016481588204
+              ],
+              18
+            ],
+            [
+              [
+                2,
+                3
+              ],
+              [
+                3497.6812497209876,
+                3493.692249720988,
+                -34.251487801471036
+              ],
+              22
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                3538.183357857755,
+                3531.165682660363,
+                -659.1003507089713
+              ],
+              23
+            ],
+            [
+              [
+                3,
+                2
+              ],
+              [
+                3269.022748236239,
+                3263.165582066419,
+                -320.9522917897642
+              ],
+              22
+            ],
+            [
+              [
+                3,
+                3
+              ],
+              [
+                3238.672277924832,
+                3233.1629275911405,
+                37.48615123333357
+              ],
+              22
+            ]
+          ],
+          "metrics": {
+            "positionAnglesDeg": [
+              232.110645613153,
+              232.28263292379577,
+              17.72231810127564
+            ],
+            "angleDifferenceToInstCalDeg": [
+              145.61167248812262,
+              145.43968517747987
+            ],
+            "rankCorrelationToInstCal": [
+              -0.7552447552447553,
+              -0.7552447552447553
+            ]
+          }
+        },
+        "ampB": {
+          "points": 81,
+          "tiles": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                5400.326177029904,
+                5391.9661770299035,
+                -1425.7461516328856
+              ],
+              19
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                4917.45842712834,
+                4909.09842712834,
+                -1326.9674296647383
+              ],
+              20
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                4413.531994802236,
+                4409.178376251686,
+                -1223.34547690837
+              ],
+              20
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                4144.48388793832,
+                4140.303887938319,
+                -986.9640683451455
+              ],
+              19
+            ]
+          ],
+          "metrics": null
+        }
+      },
+      "819786": {
+        "all": {
+          "points": 402,
+          "tiles": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                5115.589807189897,
+                5109.319807189898,
+                -2062.626008323697
+              ],
+              24
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                3987.8749146917553,
+                3981.225281617582,
+                -1815.6868484980694
+              ],
+              23
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                3769.1536510466776,
+                3761.1756510466776,
+                -1209.2188499263216
+              ],
+              23
+            ],
+            [
+              [
+                0,
+                3
+              ],
+              [
+                3753.63591482787,
+                3746.6088481167926,
+                -636.0714505930146
+              ],
+              22
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                4686.740578189598,
+                4682.560578189597,
+                -1938.6763717209753
+              ],
+              25
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                3719.937764371794,
+                3717.256197044091,
+                -1564.7366820851917
+              ],
+              25
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3217.2148641266704,
+                3209.2368641266703,
+                -1150.719261277337
+              ],
+              19
+            ],
+            [
+              [
+                1,
+                3
+              ],
+              [
+                3249.239218712687,
+                3241.261218712687,
+                -618.128050135608
+              ],
+              23
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                4236.76685070929,
+                4243.570657021425,
+                -1801.3622644776929
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                3670.407220116749,
+                3680.700140711322,
+                -1346.923527539055
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3093.7837177608853,
+                3091.8711024495933,
+                -958.1468826660357
+              ],
+              18
+            ],
+            [
+              [
+                2,
+                3
+              ],
+              [
+                3200.9531222440983,
+                3195.546661998672,
+                -475.57375688437924
+              ],
+              22
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                3791.523333258624,
+                3803.956189333761,
+                -1579.367960909607
+              ],
+              24
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                3165.2161139503464,
+                3174.5567527495855,
+                -1226.2251860793024
+              ],
+              23
+            ],
+            [
+              [
+                3,
+                2
+              ],
+              [
+                2848.2072222956895,
+                2857.5215549877157,
+                -822.3893154084841
+              ],
+              22
+            ],
+            [
+              [
+                3,
+                3
+              ],
+              [
+                2870.938174842252,
+                2874.9271748422525,
+                -416.7027208744848
+              ],
+              22
+            ]
+          ],
+          "metrics": {
+            "positionAnglesDeg": [
+              218.25326332473733,
+              217.59254547423885,
+              18.101965026057062
+            ],
+            "angleDifferenceToInstCalDeg": [
+              159.84870170131973,
+              160.5094195518182
+            ],
+            "rankCorrelationToInstCal": [
+              -0.8058823529411765,
+              -0.8058823529411765
+            ]
+          }
+        },
+        "ampA": {
+          "points": 195,
+          "tiles": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                3739.8465922974206,
+                3732.221675505961,
+                -1180.4935156837792
+              ],
+              20
+            ],
+            [
+              [
+                0,
+                3
+              ],
+              [
+                3753.63591482787,
+                3746.6088481167926,
+                -636.0714505930146
+              ],
+              22
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3217.2148641266704,
+                3209.2368641266703,
+                -1150.719261277337
+              ],
+              19
+            ],
+            [
+              [
+                1,
+                3
+              ],
+              [
+                3249.239218712687,
+                3241.261218712687,
+                -618.128050135608
+              ],
+              23
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3093.7837177608853,
+                3091.8711024495933,
+                -958.1468826660357
+              ],
+              18
+            ],
+            [
+              [
+                2,
+                3
+              ],
+              [
+                3200.9531222440983,
+                3195.546661998672,
+                -475.57375688437924
+              ],
+              22
+            ],
+            [
+              [
+                3,
+                2
+              ],
+              [
+                2856.761385390841,
+                2862.6542331938654,
+                -821.0222608290715
+              ],
+              20
+            ],
+            [
+              [
+                3,
+                3
+              ],
+              [
+                2870.938174842252,
+                2874.9271748422525,
+                -416.7027208744848
+              ],
+              22
+            ]
+          ],
+          "metrics": {
+            "positionAnglesDeg": [
+              278.68888926399075,
+              278.5700402847206,
+              11.913112406475982
+            ],
+            "angleDifferenceToInstCalDeg": [
+              93.22422314248524,
+              93.34307212175537
+            ],
+            "rankCorrelationToInstCal": [
+              -0.28571428571428575,
+              -0.28571428571428575
+            ]
+          }
+        },
+        "ampB": {
+          "points": 207,
+          "tiles": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                5115.589807189897,
+                5109.319807189898,
+                -2062.626008323697
+              ],
+              24
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                3987.8749146917553,
+                3981.225281617582,
+                -1815.6868484980694
+              ],
+              23
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                4686.740578189598,
+                4682.560578189597,
+                -1938.6763717209753
+              ],
+              25
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                3719.937764371794,
+                3717.256197044091,
+                -1564.7366820851917
+              ],
+              25
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                4236.76685070929,
+                4243.570657021425,
+                -1801.3622644776929
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                3670.407220116749,
+                3680.700140711322,
+                -1346.923527539055
+              ],
+              24
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                3791.523333258624,
+                3803.956189333761,
+                -1579.367960909607
+              ],
+              24
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                3165.2161139503464,
+                3174.5567527495855,
+                -1226.2251860793024
+              ],
+              23
+            ]
+          ],
+          "metrics": {
+            "positionAnglesDeg": [
+              202.89075359329814,
+              202.52023795792184,
+              26.578754303191555
+            ],
+            "angleDifferenceToInstCalDeg": [
+              -176.3119992901066,
+              -175.9414836547303
+            ],
+            "rankCorrelationToInstCal": [
+              -0.9761904761904763,
+              -0.9761904761904763
+            ]
+          }
+        }
+      },
+      "819787": {
+        "all": {
+          "points": 402,
+          "tiles": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                5145.19510689333,
+                5136.83510689333,
+                -2140.7743282528595
+              ],
+              24
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                3988.2019199568804,
+                3985.218452575562,
+                -1899.327862885528
+              ],
+              23
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                3820.1968658949745,
+                3817.6114177676636,
+                -1272.8352878104686
+              ],
+              23
+            ],
+            [
+              [
+                0,
+                3
+              ],
+              [
+                3698.407197587018,
+                3695.4071831629462,
+                -681.7680139847357
+              ],
+              22
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                4779.380247008778,
+                4774.126058560331,
+                -1998.1840213226953
+              ],
+              25
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                3738.8110238786894,
+                3733.8566110314027,
+                -1631.417367301397
+              ],
+              25
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3205.1433328842486,
+                3201.154332884248,
+                -1177.096580559952
+              ],
+              19
+            ],
+            [
+              [
+                1,
+                3
+              ],
+              [
+                3277.765388377986,
+                3272.4935282352108,
+                -668.8607595897279
+              ],
+              23
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                4279.763503892744,
+                4275.583503892745,
+                -1830.046338123881
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                3707.6499634795236,
+                3703.660963479523,
+                -1378.9185453679743
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3092.663156261973,
+                3088.6741562619736,
+                -992.02179353468
+              ],
+              18
+            ],
+            [
+              [
+                2,
+                3
+              ],
+              [
+                3238.1641516241975,
+                3234.1751516241975,
+                -483.0408755738906
+              ],
+              22
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                3783.5324218612823,
+                3785.933516629838,
+                -1610.5606229004898
+              ],
+              24
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                3180.3720495302846,
+                3175.4648431507107,
+                -1254.547672809549
+              ],
+              23
+            ],
+            [
+              [
+                3,
+                2
+              ],
+              [
+                2910.9924448503307,
+                2905.008944850331,
+                -827.7125059740932
+              ],
+              22
+            ],
+            [
+              [
+                3,
+                3
+              ],
+              [
+                2870.494017758814,
+                2872.488517758814,
+                -422.063327498106
+              ],
+              22
+            ]
+          ],
+          "metrics": {
+            "positionAnglesDeg": [
+              217.27574893257173,
+              217.225129906312,
+              19.796662012288294
+            ],
+            "angleDifferenceToInstCalDeg": [
+              162.5209130797166,
+              162.5715321059763
+            ],
+            "rankCorrelationToInstCal": [
+              -0.85,
+              -0.85
+            ]
+          }
+        },
+        "ampA": {
+          "points": 321,
+          "tiles": [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                3988.2019199568804,
+                3985.218452575562,
+                -1899.327862885528
+              ],
+              23
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                3820.1968658949745,
+                3817.6114177676636,
+                -1272.8352878104686
+              ],
+              23
+            ],
+            [
+              [
+                0,
+                3
+              ],
+              [
+                3698.407197587018,
+                3695.4071831629462,
+                -681.7680139847357
+              ],
+              22
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                3738.8110238786894,
+                3733.8566110314027,
+                -1631.417367301397
+              ],
+              25
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                3205.1433328842486,
+                3201.154332884248,
+                -1177.096580559952
+              ],
+              19
+            ],
+            [
+              [
+                1,
+                3
+              ],
+              [
+                3277.765388377986,
+                3272.4935282352108,
+                -668.8607595897279
+              ],
+              23
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                3707.6499634795236,
+                3703.660963479523,
+                -1378.9185453679743
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                2
+              ],
+              [
+                3092.663156261973,
+                3088.6741562619736,
+                -992.02179353468
+              ],
+              18
+            ],
+            [
+              [
+                2,
+                3
+              ],
+              [
+                3238.1641516241975,
+                3234.1751516241975,
+                -483.0408755738906
+              ],
+              22
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                3180.3720495302846,
+                3175.4648431507107,
+                -1254.547672809549
+              ],
+              23
+            ],
+            [
+              [
+                3,
+                2
+              ],
+              [
+                2910.9924448503307,
+                2905.008944850331,
+                -827.7125059740932
+              ],
+              22
+            ],
+            [
+              [
+                3,
+                3
+              ],
+              [
+                2870.494017758814,
+                2872.488517758814,
+                -422.063327498106
+              ],
+              22
+            ]
+          ],
+          "metrics": {
+            "positionAnglesDeg": [
+              233.72232422895706,
+              233.83538161280802,
+              17.680970162720698
+            ],
+            "angleDifferenceToInstCalDeg": [
+              143.95864593376365,
+              143.8455885499127
+            ],
+            "rankCorrelationToInstCal": [
+              -0.6783216783216784,
+              -0.6783216783216784
+            ]
+          }
+        },
+        "ampB": {
+          "points": 81,
+          "tiles": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                5557.021717632542,
+                5548.661717632542,
+                -2145.8868551102296
+              ],
+              19
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                4830.294771915783,
+                4824.237204121129,
+                -2036.2856125691003
+              ],
+              20
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                4293.876339338138,
+                4288.215887055082,
+                -1906.6621997765992
+              ],
+              20
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                3954.5870824572676,
+                3950.9287696342517,
+                -1628.4718145671031
+              ],
+              19
+            ]
+          ],
+          "metrics": null
+        }
+      }
+    },
+    "outer20": {
+      "728257": {
+        "all": {
+          "points": 203,
+          "tiles": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                21985.980687390067,
+                21961.37869114145,
+                -5274.866451071125
+              ],
+              25
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                26272.760370442607,
+                26248.604370442605,
+                -4968.18237021345
+              ],
+              20
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                21420.053117416457,
+                21397.222271533938,
+                -5995.097824608603
+              ],
+              21
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                26387.198247533997,
+                26363.842570912595,
+                -5146.55265245139
+              ],
+              20
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                19664.318128846106,
+                19642.474951915203,
+                -6449.739803820319
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                23209.18036351,
+                23185.02436351,
+                -6179.50836241349
+              ],
+              25
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                18931.57205035843,
+                18907.41605035843,
+                -6722.097989806847
+              ],
+              19
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                23756.764392907473,
+                23732.608392907474,
+                -5991.779932049684
+              ],
+              23
+            ]
+          ],
+          "metrics": {
+            "positionAnglesDeg": [
+              346.19960506127563,
+              346.1987391073486,
+              320.45366297300325
+            ],
+            "angleDifferenceToInstCalDeg": [
+              -25.745942088272386,
+              -25.745076134345368
+            ],
+            "rankCorrelationToInstCal": [
+              0.8571428571428572,
+              0.8571428571428572
+            ]
+          }
+        },
+        "ampA": {
+          "points": 203,
+          "tiles": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                21985.980687390067,
+                21961.37869114145,
+                -5274.866451071125
+              ],
+              25
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                26272.760370442607,
+                26248.604370442605,
+                -4968.18237021345
+              ],
+              20
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                21420.053117416457,
+                21397.222271533938,
+                -5995.097824608603
+              ],
+              21
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                26387.198247533997,
+                26363.842570912595,
+                -5146.55265245139
+              ],
+              20
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                19664.318128846106,
+                19642.474951915203,
+                -6449.739803820319
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                23209.18036351,
+                23185.02436351,
+                -6179.50836241349
+              ],
+              25
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                18931.57205035843,
+                18907.41605035843,
+                -6722.097989806847
+              ],
+              19
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                23756.764392907473,
+                23732.608392907474,
+                -5991.779932049684
+              ],
+              23
+            ]
+          ],
+          "metrics": {
+            "positionAnglesDeg": [
+              346.19960506127563,
+              346.1987391073486,
+              320.45366297300325
+            ],
+            "angleDifferenceToInstCalDeg": [
+              -25.745942088272386,
+              -25.745076134345368
+            ],
+            "rankCorrelationToInstCal": [
+              0.8571428571428572,
+              0.8571428571428572
+            ]
+          }
+        },
+        "ampB": {
+          "points": 0,
+          "tiles": [],
+          "metrics": null
+        }
+      },
+      "728258": {
+        "all": {
+          "points": 203,
+          "tiles": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                22103.673327481014,
+                22080.16873926711,
+                -5692.890585709911
+              ],
+              25
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                26195.58455018986,
+                26173.36244633325,
+                -5364.346569110517
+              ],
+              20
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                21152.02438860271,
+                21131.89438860271,
+                -6458.318813417112
+              ],
+              21
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                26479.971512283526,
+                26458.20679192921,
+                -5578.031341181448
+              ],
+              20
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                19570.0636881007,
+                19547.14036909147,
+                -6957.591285071206
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                23361.970337162747,
+                23339.97158424418,
+                -6606.948393289104
+              ],
+              25
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                19010.895091514667,
+                18986.739091514668,
+                -7196.468834953838
+              ],
+              19
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                23875.973307940818,
+                23855.21622256007,
+                -6467.054905563912
+              ],
+              23
+            ]
+          ],
+          "metrics": {
+            "positionAnglesDeg": [
+              346.9577042849963,
+              346.9601181687498,
+              320.76036437957436
+            ],
+            "angleDifferenceToInstCalDeg": [
+              -26.197339905421927,
+              -26.199753789175418
+            ],
+            "rankCorrelationToInstCal": [
+              0.7857142857142858,
+              0.7857142857142858
+            ]
+          }
+        },
+        "ampA": {
+          "points": 203,
+          "tiles": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                22103.673327481014,
+                22080.16873926711,
+                -5692.890585709911
+              ],
+              25
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                26195.58455018986,
+                26173.36244633325,
+                -5364.346569110517
+              ],
+              20
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                21152.02438860271,
+                21131.89438860271,
+                -6458.318813417112
+              ],
+              21
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                26479.971512283526,
+                26458.20679192921,
+                -5578.031341181448
+              ],
+              20
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                19570.0636881007,
+                19547.14036909147,
+                -6957.591285071206
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                23361.970337162747,
+                23339.97158424418,
+                -6606.948393289104
+              ],
+              25
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                19010.895091514667,
+                18986.739091514668,
+                -7196.468834953838
+              ],
+              19
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                23875.973307940818,
+                23855.21622256007,
+                -6467.054905563912
+              ],
+              23
+            ]
+          ],
+          "metrics": {
+            "positionAnglesDeg": [
+              346.9577042849963,
+              346.9601181687498,
+              320.76036437957436
+            ],
+            "angleDifferenceToInstCalDeg": [
+              -26.197339905421927,
+              -26.199753789175418
+            ],
+            "rankCorrelationToInstCal": [
+              0.7857142857142858,
+              0.7857142857142858
+            ]
+          }
+        },
+        "ampB": {
+          "points": 0,
+          "tiles": [],
+          "metrics": null
+        }
+      },
+      "819786": {
+        "all": {
+          "points": 203,
+          "tiles": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                25465.657605235687,
+                25443.34845149117,
+                -6418.8286135829185
+              ],
+              25
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                30354.380834747117,
+                30332.237834747117,
+                -6031.668268780913
+              ],
+              20
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                24597.874047575908,
+                24576.267160709496,
+                -7206.608134873779
+              ],
+              21
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                30626.716661888942,
+                30604.98964865675,
+                -6159.622179524271
+              ],
+              20
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                22604.386918349977,
+                22580.589684576866,
+                -7780.293331641735
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                26904.780632104445,
+                26884.650632104444,
+                -7387.400873536895
+              ],
+              25
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                21561.469181912005,
+                21536.30181401452,
+                -8065.51640740924
+              ],
+              19
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                27742.028439322745,
+                27717.018205501867,
+                -7135.838246203482
+              ],
+              23
+            ]
+          ],
+          "metrics": {
+            "positionAnglesDeg": [
+              346.7136598326343,
+              346.7069658517817,
+              323.8922002214232
+            ],
+            "angleDifferenceToInstCalDeg": [
+              -22.821459611211083,
+              -22.814765630358522
+            ],
+            "rankCorrelationToInstCal": [
+              0.8571428571428572,
+              0.8571428571428572
+            ]
+          }
+        },
+        "ampA": {
+          "points": 203,
+          "tiles": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                25465.657605235687,
+                25443.34845149117,
+                -6418.8286135829185
+              ],
+              25
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                30354.380834747117,
+                30332.237834747117,
+                -6031.668268780913
+              ],
+              20
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                24597.874047575908,
+                24576.267160709496,
+                -7206.608134873779
+              ],
+              21
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                30626.716661888942,
+                30604.98964865675,
+                -6159.622179524271
+              ],
+              20
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                22604.386918349977,
+                22580.589684576866,
+                -7780.293331641735
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                26904.780632104445,
+                26884.650632104444,
+                -7387.400873536895
+              ],
+              25
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                21561.469181912005,
+                21536.30181401452,
+                -8065.51640740924
+              ],
+              19
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                27742.028439322745,
+                27717.018205501867,
+                -7135.838246203482
+              ],
+              23
+            ]
+          ],
+          "metrics": {
+            "positionAnglesDeg": [
+              346.7136598326343,
+              346.7069658517817,
+              323.8922002214232
+            ],
+            "angleDifferenceToInstCalDeg": [
+              -22.821459611211083,
+              -22.814765630358522
+            ],
+            "rankCorrelationToInstCal": [
+              0.8571428571428572,
+              0.8571428571428572
+            ]
+          }
+        },
+        "ampB": {
+          "points": 0,
+          "tiles": [],
+          "metrics": null
+        }
+      },
+      "819787": {
+        "all": {
+          "points": 203,
+          "tiles": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                25469.060902027904,
+                25446.365114029177,
+                -6807.378608531229
+              ],
+              25
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                30445.371318880065,
+                30423.367465034575,
+                -6412.472589386937
+              ],
+              20
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                24515.759347320738,
+                24492.807979151203,
+                -7674.38707036918
+              ],
+              21
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                30855.719504572306,
+                30833.57650457231,
+                -6619.948907895321
+              ],
+              20
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                22458.739954109093,
+                22437.86221252528,
+                -8324.231220044274
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                27046.189468192166,
+                27026.82458976766,
+                -7861.734434403433
+              ],
+              25
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                21666.938096181933,
+                21643.976370333738,
+                -8599.739634422833
+              ],
+              19
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                27770.75001613409,
+                27747.624943094765,
+                -7697.184301478207
+              ],
+              23
+            ]
+          ],
+          "metrics": {
+            "positionAnglesDeg": [
+              347.05311068879513,
+              347.05507187027746,
+              321.6762693859096
+            ],
+            "angleDifferenceToInstCalDeg": [
+              -25.37684130288551,
+              -25.37880248436784
+            ],
+            "rankCorrelationToInstCal": [
+              0.7857142857142858,
+              0.7857142857142858
+            ]
+          }
+        },
+        "ampA": {
+          "points": 203,
+          "tiles": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                25469.060902027904,
+                25446.365114029177,
+                -6807.378608531229
+              ],
+              25
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              [
+                30445.371318880065,
+                30423.367465034575,
+                -6412.472589386937
+              ],
+              20
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                24515.759347320738,
+                24492.807979151203,
+                -7674.38707036918
+              ],
+              21
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                30855.719504572306,
+                30833.57650457231,
+                -6619.948907895321
+              ],
+              20
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                22458.739954109093,
+                22437.86221252528,
+                -8324.231220044274
+              ],
+              24
+            ],
+            [
+              [
+                2,
+                1
+              ],
+              [
+                27046.189468192166,
+                27026.82458976766,
+                -7861.734434403433
+              ],
+              25
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                21666.938096181933,
+                21643.976370333738,
+                -8599.739634422833
+              ],
+              19
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                27770.75001613409,
+                27747.624943094765,
+                -7697.184301478207
+              ],
+              23
+            ]
+          ],
+          "metrics": {
+            "positionAnglesDeg": [
+              347.05311068879513,
+              347.05507187027746,
+              321.6762693859096
+            ],
+            "angleDifferenceToInstCalDeg": [
+              -25.37684130288551,
+              -25.37880248436784
+            ],
+            "rankCorrelationToInstCal": [
+              0.7857142857142858,
+              0.7857142857142858
+            ]
+          }
+        },
+        "ampB": {
+          "points": 0,
+          "tiles": [],
+          "metrics": null
+        }
+      }
+    }
+  },
+  "flatApplied": false,
+  "photometricCalibrationApplied": false,
+  "scientificClosures": 0,
+  "pixInsightStarted": false
+}

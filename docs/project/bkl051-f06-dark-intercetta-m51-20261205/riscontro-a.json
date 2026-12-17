@@ -1,0 +1,69 @@
+{
+  "byDuration": [
+    {
+      "filter": "L-Pro",
+      "nominalFrameVarianceADU2": 368.39161147965723,
+      "nominalWithinRowsADU2": 367.8028564102498,
+      "seconds": 1.66636
+    },
+    {
+      "filter": "Blu",
+      "nominalFrameVarianceADU2": 368.4026599107742,
+      "nominalWithinRowsADU2": 368.04795479326106,
+      "seconds": 2.32587
+    },
+    {
+      "filter": "Green",
+      "nominalFrameVarianceADU2": 368.19523083862134,
+      "nominalWithinRowsADU2": 367.86619316404114,
+      "seconds": 2.725
+    },
+    {
+      "filter": "Red",
+      "nominalFrameVarianceADU2": 370.7243285091768,
+      "nominalWithinRowsADU2": 370.3664061306934,
+      "seconds": 11.24528
+    }
+  ],
+  "combinationCount": 50625,
+  "controlledCalibration": false,
+  "darkFilesVerified": 20,
+  "disjointAssignmentsPerDuration": 15,
+  "models": {
+    "frame": {
+      "interceptEnvelopeADU2": [
+        362.72569722808913,
+        368.08528460169674
+      ],
+      "interceptNominalADU2": 367.7525504384534,
+      "slopeEnvelopeADU2PerSecond": [
+        0.23091739762014807,
+        2.412747882287351
+      ],
+      "sqrtInterceptEnvelopeADU": [
+        19.045358941959826,
+        19.185548848070432
+      ]
+    },
+    "withinRows": {
+      "interceptEnvelopeADU2": [
+        362.2357903347665,
+        367.53612318422887
+      ],
+      "interceptNominalADU2": 367.30150795564236,
+      "slopeEnvelopeADU2PerSecond": [
+        0.24997709082885003,
+        2.4315203744925102
+      ],
+      "sqrtInterceptEnvelopeADU": [
+        19.032493014178844,
+        19.1712316553796
+      ]
+    }
+  },
+  "physicalGainQualified": false,
+  "receiptSHA256": "7797116fa5195d6543194c58433363f62028dbb15d299f15f6b3c5bc52d63ab5",
+  "schema": "BKL051_F06_M51_DARK_ZERO_TIME_SENSITIVITY_V1",
+  "scope": "Ordinary least squares on four historical durations, with exact finite pairing extrema; no sampling interval and no verified zero-second exposure.",
+  "sourceSHA256": "00307d090fbab4e3e1c5a78fcf3df1281b5a1ee93aaffbfb8da04d775a234206"
+}

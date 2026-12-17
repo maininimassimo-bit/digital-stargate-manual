@@ -1,0 +1,36 @@
+{
+  "schema": "BKL046_N11B_ORIGINAL_WINDOW_REHEARSAL_V1",
+  "runsIdentical": true,
+  "cases": [
+    {
+      "case": "positive",
+      "sameHandleExitZero": true,
+      "matchingDecoySurvived": true,
+      "reservationReleasedAfterExit": true,
+      "framePixels": [
+        860,
+        165
+      ],
+      "closeActions": 1
+    },
+    {
+      "case": "wrongMarker",
+      "wrongReceiptRejected": true,
+      "matchingDecoyRejected": true,
+      "reservationRetained": true,
+      "closeActions": 0
+    }
+  ],
+  "rejectedTranscripts": {
+    "wrongOrder": "N11B_CONSOLE_MARKER_BINDING",
+    "duplicate": "N11B_CONSOLE_MARKER_BINDING",
+    "malformed": "N11B_CONSOLE_MARKER_SHAPE",
+    "missingWait": "N11B_CONSOLE_MARKER_BINDING"
+  },
+  "evidenceZipSha256": "0e65cc6247557da3b4902f5e54062be4164ad47c1b17fd49da70025894322928",
+  "actualWinForms": true,
+  "drizzleWindowsSimulated": true,
+  "nativeExecutions": 0,
+  "canonicalAdmission": false,
+  "canonicalRecordsByteIdentical": true
+}

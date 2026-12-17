@@ -1,0 +1,26 @@
+{
+  "schema": "BKL051_F06_PARENT_TRANSPORT_JOURNAL_LIMIT_TEST_V1",
+  "node": "v24.22.3",
+  "installedOriginalSha256": "d1d4b6e35d3ac1ebf9345f8b89c06ede733b1c877b92964246946dd3eee2a425",
+  "candidateSha256": "e9f5614625fcf9414fe389ba9c27b66a89dd8587aecf09568ea8595bd72d071e",
+  "defaultProposalBytes": 67108864,
+  "exitReserveBytes": 512,
+  "tests": [
+    "space is booked before queuing child streams and the exit receipt has a separate reserve",
+    "a command that does not fit is refused before delivery",
+    "a response crossing the remaining budget cannot update the protocol state",
+    "a journal at the exact limit is preserved and the next byte is refused",
+    "an existing journal is refused with its bytes intact",
+    "monotonic check rejects a frame delivered after a loop stall",
+    "monotonic check rejects an early frame if journaling stalls beyond the deadline",
+    "a pending pre-send journal does not block the deadline or send a late command",
+    "an unfinished response journal never advances the parent",
+    "partial response fences the command while leaving the exact child alive",
+    "reply split across writes before deadline is assembled once",
+    "unsolicited extra frame in same chunk fences before response adoption"
+  ],
+  "repeatIdentical": true,
+  "candidateInstalled": false,
+  "nativeAdmission": false,
+  "productionQualified": false
+}

@@ -1,0 +1,642 @@
+{
+  "completeIfuCoverage": true,
+  "fourPoseRollupSha256": "2fe33819177677fa98df9e66f6a35ac771bea1279b78757b1b2a04c40054acf7",
+  "ifus": 24,
+  "physicalSkyModelVerified": false,
+  "readReports": {
+    "IFU-01.json": "f4b2d0c93b57d47564d1d82a6ae29bdbee1ab08a9032c7ee1ec2429e4d067b3d",
+    "IFU-02.json": "398c456f9590bd63570097cb4100db76f0c2e28b39e7d468d9e585f3a98ef606",
+    "IFU-03.json": "f05e44a4f5111c2ba25823f7ffbad77129b27bcc492801018386b1d051c370d9",
+    "IFU-04.json": "c2e03cf91de3b8bed5a51985867e1e9769e3b1bdaebb64373eba57a0544708fb",
+    "IFU-05.json": "d0753757f7362fa2576dcc12b2dbaba6d338ff3a4135153ff0c4211e5babbb9e",
+    "IFU-06.json": "35da7cc0a43a2a773b3f1a347d72e12b45ffc91d8746adab3ee7c0cf7b37bab9",
+    "IFU-07.json": "f07c7a55ae13f54678e12f2e9555565b9f084203170b518c8ade640d099f47ef",
+    "IFU-08.json": "00ce242a07e8e43abf0bae23441b4ab3fdf920ca5b1b10830f12f02bf35f252c",
+    "IFU-09.json": "bd7557c8da4672e5d585b077c1944780c07f05d89d0a4ed3b0699f9eca668d51",
+    "IFU-10.json": "4d598b4dbae098e9cedf4fb6110210c59228239d2ad11680708dae104af3744a",
+    "IFU-11.json": "7262a98a918e30fe4fbec2c10217555c74f8703b1300f84f52484bd33211dd1d",
+    "IFU-12.json": "652cedbe3dbdaf181984ed09f64ace289d1d5fee33255d89a771c77a9726682e",
+    "IFU-13.json": "afb7d9b9596439f885b5732ab7b2ab6abef6a4fa4cfb845b012f8746a77af4f5",
+    "IFU-14.json": "0db8cfdbe3ffaba0da7a85a709693cb1a82d283424b55bb2ce20919ce342bbfa",
+    "IFU-15.json": "73bb6c86755e11ab11a20ef9a7d3b3dfa6a1297860a94ffd81ef37ecfa5728d6",
+    "IFU-16.json": "c3cbab3cb24d15cea55378e23cd5942bdd4e904c355b58129d49199d13c2a741",
+    "IFU-17.json": "8da37af8c71b52cf000513db35fb8463c54cbab3af83155ed0ed399b787f5e68",
+    "IFU-18.json": "0a68586a05f68695e58ad47870a6965d110747a9c7b846240ac69ac76866b78e",
+    "IFU-19.json": "4b1739709ec85adea0d21b6c96988812c10f0355bf4bd1d7b01905114528b670",
+    "IFU-20.json": "3f668bbc55397224cfcf81f733607ecbf7ec133d3158db10f986d642bf87a606",
+    "IFU-21.json": "f860cf3ca45b7380b820ea8cde840e405f4ab2e35f816519d3317d3d1f1b065f",
+    "IFU-22.json": "1a44064250d81e0beac94e05ea6d187589e519ae4cbfbe0ed0ce5c5da730b753",
+    "IFU-23.json": "785c2a366faba0218839df0fe5dc6ad976e8e1086feca49d733739ff7119c8ff",
+    "IFU-24.json": "70da05e5f9d380fb8a8749d5becf2daefd87f75fdc1822e1aa0157e7eec943d1"
+  },
+  "result": {
+    "narrowerCore": {
+      "contrasts": {
+        "pose1MinusSky": {
+          "candidateAllMedian": 20.261660156250002,
+          "candidateSharedMedian": 20.261660156250002,
+          "nominalAllMedian": 20.288754259745282,
+          "nominalSharedMedian": 19.966007709503174,
+          "pairedDifferenceMedian": 0.1553420511881516,
+          "pairedIFUMedianMaximum": 1.1582547505696645,
+          "pairedIFUMedianMinimum": -0.265990066528321,
+          "positiveSharedSlices": 1040
+        },
+        "pose2MinusPose1": {
+          "candidateAllMedian": 0.25780242919921825,
+          "candidateSharedMedian": 0.25780242919921825,
+          "nominalAllMedian": 0.226186523437498,
+          "nominalSharedMedian": 0.23714340209960838,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.229079589843745,
+          "pairedIFUMedianMinimum": -0.6173616536458368,
+          "positiveSharedSlices": 575
+        },
+        "pose2MinusSky": {
+          "candidateAllMedian": 20.126315123240158,
+          "candidateSharedMedian": 20.126315123240158,
+          "nominalAllMedian": 20.02100382486979,
+          "nominalSharedMedian": 19.650813725789387,
+          "pairedDifferenceMedian": 0.0980469767252572,
+          "pairedIFUMedianMaximum": 0.6371038818359374,
+          "pairedIFUMedianMinimum": -0.16151102701823028,
+          "positiveSharedSlices": 1040
+        },
+        "pose3MinusPose1": {
+          "candidateAllMedian": 0.4211543782552063,
+          "candidateSharedMedian": 0.4211543782552063,
+          "nominalAllMedian": 0.4614326985677053,
+          "nominalSharedMedian": 0.46537556966145743,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.3492089843750006,
+          "pairedIFUMedianMinimum": -1.2210457356770874,
+          "positiveSharedSlices": 578
+        },
+        "pose3MinusPose2": {
+          "candidateAllMedian": 0.20262100219726698,
+          "candidateSharedMedian": 0.20262100219726698,
+          "nominalAllMedian": 0.17475646972656733,
+          "nominalSharedMedian": 0.15935526529948163,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.3788557942708337,
+          "pairedIFUMedianMinimum": -0.1525594075520793,
+          "positiveSharedSlices": 564
+        },
+        "pose3MinusSky": {
+          "candidateAllMedian": 20.40208397547404,
+          "candidateSharedMedian": 20.40208397547404,
+          "nominalAllMedian": 20.439791831970215,
+          "nominalSharedMedian": 20.077808698018394,
+          "pairedDifferenceMedian": 0.12147028605143717,
+          "pairedIFUMedianMaximum": 0.448846130371094,
+          "pairedIFUMedianMinimum": -0.4678868103027378,
+          "positiveSharedSlices": 1041
+        },
+        "pose4MinusPose1": {
+          "candidateAllMedian": 0.7246597290039052,
+          "candidateSharedMedian": 0.7246597290039052,
+          "nominalAllMedian": 0.8692602539062513,
+          "nominalSharedMedian": 0.8356819661458275,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.4604870605468747,
+          "pairedIFUMedianMinimum": -1.5569954427083275,
+          "positiveSharedSlices": 594
+        },
+        "pose4MinusPose2": {
+          "candidateAllMedian": 0.4655785115559894,
+          "candidateSharedMedian": 0.4655785115559894,
+          "nominalAllMedian": 0.6661515299479177,
+          "nominalSharedMedian": 0.6255322265625018,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.458448079427086,
+          "pairedIFUMedianMinimum": -0.4222916666666734,
+          "positiveSharedSlices": 582
+        },
+        "pose4MinusPose3": {
+          "candidateAllMedian": 0.27510904947916615,
+          "candidateSharedMedian": 0.27510904947916615,
+          "nominalAllMedian": 0.39617177327474096,
+          "nominalSharedMedian": 0.37271586100260556,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.09459309895833456,
+          "pairedIFUMedianMinimum": -0.7216162109374977,
+          "positiveSharedSlices": 575
+        },
+        "pose4MinusSky": {
+          "candidateAllMedian": 20.503355687459305,
+          "candidateSharedMedian": 20.503355687459305,
+          "nominalAllMedian": 20.711404387156172,
+          "nominalSharedMedian": 20.36771856943766,
+          "pairedDifferenceMedian": 0.09676900227864849,
+          "pairedIFUMedianMaximum": 0.42448394775390597,
+          "pairedIFUMedianMinimum": -0.31832931518554375,
+          "positiveSharedSlices": 1040
+        }
+      },
+      "ifusAlsoNominal": 24,
+      "slices": 1047,
+      "slicesAlsoNominal": 1047
+    },
+    "nominal": {
+      "contrasts": {
+        "pose1MinusSky": {
+          "candidateAllMedian": 20.288754259745282,
+          "candidateSharedMedian": 20.288754259745282,
+          "nominalAllMedian": 20.288754259745282,
+          "nominalSharedMedian": 20.288754259745282,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.0,
+          "pairedIFUMedianMinimum": 0.0,
+          "positiveSharedSlices": 1085
+        },
+        "pose2MinusPose1": {
+          "candidateAllMedian": 0.226186523437498,
+          "candidateSharedMedian": 0.226186523437498,
+          "nominalAllMedian": 0.226186523437498,
+          "nominalSharedMedian": 0.226186523437498,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.0,
+          "pairedIFUMedianMinimum": 0.0,
+          "positiveSharedSlices": 592
+        },
+        "pose2MinusSky": {
+          "candidateAllMedian": 20.02100382486979,
+          "candidateSharedMedian": 20.02100382486979,
+          "nominalAllMedian": 20.02100382486979,
+          "nominalSharedMedian": 20.02100382486979,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.0,
+          "pairedIFUMedianMinimum": 0.0,
+          "positiveSharedSlices": 1084
+        },
+        "pose3MinusPose1": {
+          "candidateAllMedian": 0.4614326985677053,
+          "candidateSharedMedian": 0.4614326985677053,
+          "nominalAllMedian": 0.4614326985677053,
+          "nominalSharedMedian": 0.4614326985677053,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.0,
+          "pairedIFUMedianMinimum": 0.0,
+          "positiveSharedSlices": 604
+        },
+        "pose3MinusPose2": {
+          "candidateAllMedian": 0.17475646972656733,
+          "candidateSharedMedian": 0.17475646972656733,
+          "nominalAllMedian": 0.17475646972656733,
+          "nominalSharedMedian": 0.17475646972656733,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.0,
+          "pairedIFUMedianMinimum": 0.0,
+          "positiveSharedSlices": 587
+        },
+        "pose3MinusSky": {
+          "candidateAllMedian": 20.439791831970215,
+          "candidateSharedMedian": 20.439791831970215,
+          "nominalAllMedian": 20.439791831970215,
+          "nominalSharedMedian": 20.439791831970215,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.0,
+          "pairedIFUMedianMinimum": 0.0,
+          "positiveSharedSlices": 1084
+        },
+        "pose4MinusPose1": {
+          "candidateAllMedian": 0.8692602539062513,
+          "candidateSharedMedian": 0.8692602539062513,
+          "nominalAllMedian": 0.8692602539062513,
+          "nominalSharedMedian": 0.8692602539062513,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.0,
+          "pairedIFUMedianMinimum": 0.0,
+          "positiveSharedSlices": 627
+        },
+        "pose4MinusPose2": {
+          "candidateAllMedian": 0.6661515299479177,
+          "candidateSharedMedian": 0.6661515299479177,
+          "nominalAllMedian": 0.6661515299479177,
+          "nominalSharedMedian": 0.6661515299479177,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.0,
+          "pairedIFUMedianMinimum": 0.0,
+          "positiveSharedSlices": 627
+        },
+        "pose4MinusPose3": {
+          "candidateAllMedian": 0.39617177327474096,
+          "candidateSharedMedian": 0.39617177327474096,
+          "nominalAllMedian": 0.39617177327474096,
+          "nominalSharedMedian": 0.39617177327474096,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.0,
+          "pairedIFUMedianMinimum": 0.0,
+          "positiveSharedSlices": 635
+        },
+        "pose4MinusSky": {
+          "candidateAllMedian": 20.711404387156172,
+          "candidateSharedMedian": 20.711404387156172,
+          "nominalAllMedian": 20.711404387156172,
+          "nominalSharedMedian": 20.711404387156172,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.0,
+          "pairedIFUMedianMinimum": 0.0,
+          "positiveSharedSlices": 1084
+        }
+      },
+      "ifusAlsoNominal": 24,
+      "slices": 1087,
+      "slicesAlsoNominal": 1087
+    },
+    "sidebandsFarther": {
+      "contrasts": {
+        "pose1MinusSky": {
+          "candidateAllMedian": 27.873940203984574,
+          "candidateSharedMedian": 27.856513770421344,
+          "nominalAllMedian": 20.288754259745282,
+          "nominalSharedMedian": 20.288754259745282,
+          "pairedDifferenceMedian": 5.563124872843424,
+          "pairedIFUMedianMaximum": 9.722039559682209,
+          "pairedIFUMedianMinimum": 2.890671091079711,
+          "positiveSharedSlices": 1086
+        },
+        "pose2MinusPose1": {
+          "candidateAllMedian": 0.34773665110269825,
+          "candidateSharedMedian": 0.3474205271402937,
+          "nominalAllMedian": 0.226186523437498,
+          "nominalSharedMedian": 0.226186523437498,
+          "pairedDifferenceMedian": 0.04654154459635418,
+          "pairedIFUMedianMaximum": 0.5831446584065798,
+          "pairedIFUMedianMinimum": -0.2737150955200196,
+          "positiveSharedSlices": 592
+        },
+        "pose2MinusSky": {
+          "candidateAllMedian": 27.904438972473145,
+          "candidateSharedMedian": 27.80824589093526,
+          "nominalAllMedian": 20.02100382486979,
+          "nominalSharedMedian": 20.02100382486979,
+          "pairedDifferenceMedian": 5.64707677523295,
+          "pairedIFUMedianMaximum": 9.961366227467863,
+          "pairedIFUMedianMinimum": 2.8869998772939054,
+          "positiveSharedSlices": 1085
+        },
+        "pose3MinusPose1": {
+          "candidateAllMedian": 0.6769612884521461,
+          "candidateSharedMedian": 0.6594028727213548,
+          "nominalAllMedian": 0.4614326985677053,
+          "nominalSharedMedian": 0.4614326985677053,
+          "pairedDifferenceMedian": 0.17830495198567675,
+          "pairedIFUMedianMaximum": 1.3286754353841097,
+          "pairedIFUMedianMinimum": -0.41350649515787996,
+          "positiveSharedSlices": 615
+        },
+        "pose3MinusPose2": {
+          "candidateAllMedian": 0.33846989949543893,
+          "candidateSharedMedian": 0.32816253662109673,
+          "nominalAllMedian": 0.17475646972656733,
+          "nominalSharedMedian": 0.17475646972656733,
+          "pairedDifferenceMedian": 0.11128336588541998,
+          "pairedIFUMedianMaximum": 0.7943233744303342,
+          "pairedIFUMedianMinimum": -0.2950418090820319,
+          "positiveSharedSlices": 606
+        },
+        "pose3MinusSky": {
+          "candidateAllMedian": 27.829553874333698,
+          "candidateSharedMedian": 27.789160753885906,
+          "nominalAllMedian": 20.439791831970215,
+          "nominalSharedMedian": 20.439791831970215,
+          "pairedDifferenceMedian": 5.893351319630938,
+          "pairedIFUMedianMaximum": 10.195340970357261,
+          "pairedIFUMedianMinimum": 2.569273131688436,
+          "positiveSharedSlices": 1086
+        },
+        "pose4MinusPose1": {
+          "candidateAllMedian": 1.2186035919189449,
+          "candidateSharedMedian": 1.2118694051106775,
+          "nominalAllMedian": 0.8692602539062513,
+          "nominalSharedMedian": 0.8692602539062513,
+          "pairedDifferenceMedian": 0.2638795725504579,
+          "pairedIFUMedianMaximum": 1.9198567962646447,
+          "pairedIFUMedianMinimum": -0.6613373184204114,
+          "positiveSharedSlices": 631
+        },
+        "pose4MinusPose2": {
+          "candidateAllMedian": 0.8276242065429713,
+          "candidateSharedMedian": 0.7813970947265645,
+          "nominalAllMedian": 0.6661515299479177,
+          "nominalSharedMedian": 0.6661515299479177,
+          "pairedDifferenceMedian": 0.20922932942708172,
+          "pairedIFUMedianMaximum": 0.9866942342122442,
+          "pairedIFUMedianMinimum": -0.23549461364745383,
+          "positiveSharedSlices": 627
+        },
+        "pose4MinusPose3": {
+          "candidateAllMedian": 0.5440361531575579,
+          "candidateSharedMedian": 0.5328781127929698,
+          "nominalAllMedian": 0.39617177327474096,
+          "nominalSharedMedian": 0.39617177327474096,
+          "pairedDifferenceMedian": 0.113236185709642,
+          "pairedIFUMedianMaximum": 0.6423993174235054,
+          "pairedIFUMedianMinimum": -0.4089926656087268,
+          "positiveSharedSlices": 653
+        },
+        "pose4MinusSky": {
+          "candidateAllMedian": 28.303401095072434,
+          "candidateSharedMedian": 28.182742042541502,
+          "nominalAllMedian": 20.711404387156172,
+          "nominalSharedMedian": 20.711404387156172,
+          "pairedDifferenceMedian": 5.9499372673034685,
+          "pairedIFUMedianMaximum": 10.683650582631426,
+          "pairedIFUMedianMinimum": 2.194324146906534,
+          "positiveSharedSlices": 1086
+        }
+      },
+      "ifusAlsoNominal": 24,
+      "slices": 1092,
+      "slicesAlsoNominal": 1087
+    },
+    "sidebandsNearer": {
+      "contrasts": {
+        "pose1MinusSky": {
+          "candidateAllMedian": 15.705385278066,
+          "candidateSharedMedian": 15.77044326146444,
+          "nominalAllMedian": 20.288754259745282,
+          "nominalSharedMedian": 20.24521843592326,
+          "pairedDifferenceMedian": -3.0700298627217606,
+          "pairedIFUMedianMaximum": -1.2665549214680993,
+          "pairedIFUMedianMinimum": -4.970370696385701,
+          "positiveSharedSlices": 1072
+        },
+        "pose2MinusPose1": {
+          "candidateAllMedian": 0.14272206624348982,
+          "candidateSharedMedian": 0.14272206624348982,
+          "nominalAllMedian": 0.226186523437498,
+          "nominalSharedMedian": 0.23437085469563357,
+          "pairedDifferenceMedian": -0.04566452026367074,
+          "pairedIFUMedianMaximum": 0.15697982788085874,
+          "pairedIFUMedianMinimum": -0.2715865071614587,
+          "positiveSharedSlices": 571
+        },
+        "pose2MinusSky": {
+          "candidateAllMedian": 15.766299498875934,
+          "candidateSharedMedian": 15.76944160461426,
+          "nominalAllMedian": 20.02100382486979,
+          "nominalSharedMedian": 20.051174608866376,
+          "pairedDifferenceMedian": -3.0737214851379386,
+          "pairedIFUMedianMaximum": -1.5014564387003584,
+          "pairedIFUMedianMinimum": -5.212964855829878,
+          "positiveSharedSlices": 1070
+        },
+        "pose3MinusPose1": {
+          "candidateAllMedian": 0.3664492797851562,
+          "candidateSharedMedian": 0.35556620279947815,
+          "nominalAllMedian": 0.4614326985677053,
+          "nominalSharedMedian": 0.46427734375000007,
+          "pairedDifferenceMedian": -0.08156626383463372,
+          "pairedIFUMedianMaximum": 0.33418469746907764,
+          "pairedIFUMedianMinimum": -0.4207610193888378,
+          "positiveSharedSlices": 593
+        },
+        "pose3MinusPose2": {
+          "candidateAllMedian": 0.2190294392903649,
+          "candidateSharedMedian": 0.21770955403645997,
+          "nominalAllMedian": 0.17475646972656733,
+          "nominalSharedMedian": 0.1993530273437507,
+          "pairedDifferenceMedian": 0.0063554382324242376,
+          "pairedIFUMedianMaximum": 0.3491235351562505,
+          "pairedIFUMedianMinimum": -0.3623091634114566,
+          "positiveSharedSlices": 607
+        },
+        "pose3MinusSky": {
+          "candidateAllMedian": 16.132656981150312,
+          "candidateSharedMedian": 16.216180394490564,
+          "nominalAllMedian": 20.439791831970215,
+          "nominalSharedMedian": 20.51777307510376,
+          "pairedDifferenceMedian": -3.072701609929399,
+          "pairedIFUMedianMaximum": -1.5323331451416013,
+          "pairedIFUMedianMinimum": -5.107448813120525,
+          "positiveSharedSlices": 1074
+        },
+        "pose4MinusPose1": {
+          "candidateAllMedian": 0.6553576660156271,
+          "candidateSharedMedian": 0.6341958618164059,
+          "nominalAllMedian": 0.8692602539062513,
+          "nominalSharedMedian": 0.9048770141601583,
+          "pairedDifferenceMedian": -0.12110951741535914,
+          "pairedIFUMedianMaximum": 0.5721959177653018,
+          "pairedIFUMedianMinimum": -0.8009558614095069,
+          "positiveSharedSlices": 623
+        },
+        "pose4MinusPose2": {
+          "candidateAllMedian": 0.6171098836263016,
+          "candidateSharedMedian": 0.6097155761718751,
+          "nominalAllMedian": 0.6661515299479177,
+          "nominalSharedMedian": 0.6846804300944012,
+          "pairedDifferenceMedian": -0.05966542561848964,
+          "pairedIFUMedianMaximum": 0.3742700195312514,
+          "pairedIFUMedianMinimum": -0.667273508707682,
+          "positiveSharedSlices": 623
+        },
+        "pose4MinusPose3": {
+          "candidateAllMedian": 0.38231536865234084,
+          "candidateSharedMedian": 0.38231536865234084,
+          "nominalAllMedian": 0.39617177327474096,
+          "nominalSharedMedian": 0.41867111206054375,
+          "pairedDifferenceMedian": -0.01035690307616921,
+          "pairedIFUMedianMaximum": 0.14990681966145303,
+          "pairedIFUMedianMinimum": -0.2753597768147795,
+          "positiveSharedSlices": 629
+        },
+        "pose4MinusSky": {
+          "candidateAllMedian": 16.61271449406942,
+          "candidateSharedMedian": 16.619550724029544,
+          "nominalAllMedian": 20.711404387156172,
+          "nominalSharedMedian": 20.814515994389858,
+          "pairedDifferenceMedian": -3.2656721274058,
+          "pairedIFUMedianMaximum": -1.5393884976704912,
+          "pairedIFUMedianMinimum": -5.276590134302772,
+          "positiveSharedSlices": 1072
+        }
+      },
+      "ifusAlsoNominal": 24,
+      "slices": 1080,
+      "slicesAlsoNominal": 1076
+    },
+    "widerCore": {
+      "contrasts": {
+        "pose1MinusSky": {
+          "candidateAllMedian": 19.583416411081952,
+          "candidateSharedMedian": 19.652323392232255,
+          "nominalAllMedian": 20.288754259745282,
+          "nominalSharedMedian": 20.288754259745282,
+          "pairedDifferenceMedian": -0.2659290568033832,
+          "pairedIFUMedianMaximum": 0.005099970499675033,
+          "pairedIFUMedianMinimum": -0.7310109965006477,
+          "positiveSharedSlices": 1086
+        },
+        "pose2MinusPose1": {
+          "candidateAllMedian": 0.24132385253906108,
+          "candidateSharedMedian": 0.23156443277994931,
+          "nominalAllMedian": 0.226186523437498,
+          "nominalSharedMedian": 0.226186523437498,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.11846191406250384,
+          "pairedIFUMedianMinimum": -0.13049438476562347,
+          "positiveSharedSlices": 601
+        },
+        "pose2MinusSky": {
+          "candidateAllMedian": 19.38633902867635,
+          "candidateSharedMedian": 19.38633902867635,
+          "nominalAllMedian": 20.02100382486979,
+          "nominalSharedMedian": 20.02100382486979,
+          "pairedDifferenceMedian": -0.26348073323568144,
+          "pairedIFUMedianMaximum": 0.0,
+          "pairedIFUMedianMinimum": -0.7316280364990231,
+          "positiveSharedSlices": 1086
+        },
+        "pose3MinusPose1": {
+          "candidateAllMedian": 0.5651631673177082,
+          "candidateSharedMedian": 0.5456571451822931,
+          "nominalAllMedian": 0.4614326985677053,
+          "nominalSharedMedian": 0.4614326985677053,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.11094930013020932,
+          "pairedIFUMedianMinimum": -0.2555900065104204,
+          "positiveSharedSlices": 616
+        },
+        "pose3MinusPose2": {
+          "candidateAllMedian": 0.29924397786458456,
+          "candidateSharedMedian": 0.28932668050129706,
+          "nominalAllMedian": 0.17475646972656733,
+          "nominalSharedMedian": 0.17475646972656733,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.16722900390625028,
+          "pairedIFUMedianMinimum": -0.1359240722656252,
+          "positiveSharedSlices": 610
+        },
+        "pose3MinusSky": {
+          "candidateAllMedian": 19.790142555236812,
+          "candidateSharedMedian": 19.790142555236812,
+          "nominalAllMedian": 20.439791831970215,
+          "nominalSharedMedian": 20.439791831970215,
+          "pairedDifferenceMedian": -0.23365030924479235,
+          "pairedIFUMedianMaximum": -0.011112543741860659,
+          "pairedIFUMedianMinimum": -0.5508343251546233,
+          "positiveSharedSlices": 1085
+        },
+        "pose4MinusPose1": {
+          "candidateAllMedian": 0.9312390136718705,
+          "candidateSharedMedian": 0.9312390136718705,
+          "nominalAllMedian": 0.8692602539062513,
+          "nominalSharedMedian": 0.8692602539062513,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.21867431640625057,
+          "pairedIFUMedianMinimum": -0.40945719401041725,
+          "positiveSharedSlices": 632
+        },
+        "pose4MinusPose2": {
+          "candidateAllMedian": 0.5978374735514294,
+          "candidateSharedMedian": 0.5869217936197906,
+          "nominalAllMedian": 0.6661515299479177,
+          "nominalSharedMedian": 0.6661515299479177,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.13573160807291806,
+          "pairedIFUMedianMinimum": -0.38164957682291956,
+          "positiveSharedSlices": 621
+        },
+        "pose4MinusPose3": {
+          "candidateAllMedian": 0.3443456522623709,
+          "candidateSharedMedian": 0.3404870605468737,
+          "nominalAllMedian": 0.39617177327474096,
+          "nominalSharedMedian": 0.39617177327474096,
+          "pairedDifferenceMedian": 0.0,
+          "pairedIFUMedianMaximum": 0.12940063476562536,
+          "pairedIFUMedianMinimum": -0.2295186360677075,
+          "positiveSharedSlices": 630
+        },
+        "pose4MinusSky": {
+          "candidateAllMedian": 20.057801367441815,
+          "candidateSharedMedian": 20.045203475952146,
+          "nominalAllMedian": 20.711404387156172,
+          "nominalSharedMedian": 20.711404387156172,
+          "pairedDifferenceMedian": -0.26353271484375185,
+          "pairedIFUMedianMaximum": 0.0009607442220052054,
+          "pairedIFUMedianMinimum": -0.6581328328450518,
+          "positiveSharedSlices": 1085
+        }
+      },
+      "ifusAlsoNominal": 24,
+      "slices": 1101,
+      "slicesAlsoNominal": 1087
+    }
+  },
+  "scientificClosure": false,
+  "spectralBandsAngstromRelativeToOH": {
+    "narrowerCore": [
+      [
+        -2.5,
+        -1.25
+      ],
+      [
+        -0.45,
+        0.45
+      ],
+      [
+        1.25,
+        2.5
+      ]
+    ],
+    "nominal": [
+      [
+        -2.5,
+        -1.25
+      ],
+      [
+        -0.625,
+        0.625
+      ],
+      [
+        1.25,
+        2.5
+      ]
+    ],
+    "sidebandsFarther": [
+      [
+        -3.0,
+        -1.75
+      ],
+      [
+        -0.625,
+        0.625
+      ],
+      [
+        1.75,
+        3.0
+      ]
+    ],
+    "sidebandsNearer": [
+      [
+        -2.25,
+        -1.0
+      ],
+      [
+        -0.625,
+        0.625
+      ],
+      [
+        1.0,
+        2.25
+      ]
+    ],
+    "widerCore": [
+      [
+        -2.5,
+        -1.25
+      ],
+      [
+        -0.825,
+        0.825
+      ],
+      [
+        1.25,
+        2.5
+      ]
+    ]
+  }
+}

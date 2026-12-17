@@ -1,0 +1,32 @@
+{
+  "status": "PASS_THREE_ARCHIVE_SPCC_EXPORT_PIXEL_CSV_APERTURE_REPLAY",
+  "archives": {
+    "control": "6b9c449057a806699af90734e677889a9d82eac00facf5b61c3a193583909fc0",
+    "auto": "1544eead190b6dbbabe1eff818be3d6a722deabbf51508baef585bc24f78355d",
+    "gaussian": "bad1d480d0afe887945a007adbf1139752be4d9749721e7a53b75fadc88560df"
+  },
+  "filesVerified": 90,
+  "summaries": {
+    "auto": {
+      "rows": 151,
+      "uniqueRoundedCoordinateAssociations": 151,
+      "nativeInputAndOutputPixelsMatchControl": true
+    },
+    "gaussian": {
+      "rows": 151,
+      "uniqueRoundedCoordinateAssociations": 151,
+      "nativeInputAndOutputPixelsMatchControl": true
+    }
+  },
+  "apertureCasesReproduced": 151,
+  "sourcePathsAccessed": false,
+  "nativeExecutions": 0,
+  "verifierSha256": "6ec8e3e222d1320423e3eafe9f4d1abe24282c0a25bd5f549bb67e4d33bb63a8",
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "limits": [
+    "Rounded-coordinate association is not a unique Gaia source ID.",
+    "CSV export rows do not expose robust-fit weights or all accepted/rejected measurement memberships.",
+    "Noiseless known-background aperture is a diagnostic oracle, not an admitted real-image flux estimator."
+  ]
+}

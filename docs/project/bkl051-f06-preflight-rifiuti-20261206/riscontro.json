@@ -1,0 +1,151 @@
+{
+  "schema": "BKL051_F06_INSTALLED_RUNTIME_PREFLIGHT_FIXTURE_V1",
+  "sourceSha256": "88d40a163b7751141eff48f2c3dc8bccbe275ea2a7818b5519b1e3884e5b6c4e",
+  "nodeExecutableSha256": "b29e0c4f4f9ebcd1aabc5824a0ac8993b407733c3531d6f486bcc0f39051c484",
+  "results": [
+    {
+      "name": "correct inventory",
+      "expected": null,
+      "calls": [
+        "read-node",
+        "read-python",
+        "verify-installed",
+        "inventory-child"
+      ]
+    },
+    {
+      "name": "other host",
+      "expected": "F06_RUN_RUNTIME",
+      "calls": []
+    },
+    {
+      "name": "changed Node",
+      "expected": "F06_RUN_RUNTIME",
+      "calls": [
+        "read-node"
+      ]
+    },
+    {
+      "name": "changed Python",
+      "expected": "F06_RUN_RUNTIME",
+      "calls": [
+        "read-node",
+        "read-python"
+      ]
+    },
+    {
+      "name": "altered installed coordinator",
+      "expected": "INSTALLED_PIN_MISMATCH",
+      "calls": [
+        "read-node",
+        "read-python",
+        "verify-installed"
+      ]
+    },
+    {
+      "name": "child unavailable",
+      "expected": "ETIMEDOUT",
+      "calls": [
+        "read-node",
+        "read-python",
+        "verify-installed",
+        "inventory-child"
+      ]
+    },
+    {
+      "name": "child rejected Python process identity",
+      "expected": "PARENT_CHANGED",
+      "calls": [
+        "read-node",
+        "read-python",
+        "verify-installed",
+        "inventory-child"
+      ]
+    },
+    {
+      "name": "child rejected missing Windows session zero",
+      "expected": "SESSION_ZERO_MISSING",
+      "calls": [
+        "read-node",
+        "read-python",
+        "verify-installed",
+        "inventory-child"
+      ]
+    },
+    {
+      "name": "invalid child JSON",
+      "expected": "SyntaxError",
+      "calls": [
+        "read-node",
+        "read-python",
+        "verify-installed",
+        "inventory-child"
+      ]
+    },
+    {
+      "name": "foreign parent reported",
+      "expected": "F06_RUN_PROCESS_INVENTORY",
+      "calls": [
+        "read-node",
+        "read-python",
+        "verify-installed",
+        "inventory-child"
+      ]
+    },
+    {
+      "name": "foreign desktop",
+      "expected": "F06_RUN_PROCESS_INVENTORY",
+      "calls": [
+        "read-node",
+        "read-python",
+        "verify-installed",
+        "inventory-child"
+      ]
+    },
+    {
+      "name": "no session zero rows",
+      "expected": "F06_RUN_PROCESS_INVENTORY",
+      "calls": [
+        "read-node",
+        "read-python",
+        "verify-installed",
+        "inventory-child"
+      ]
+    },
+    {
+      "name": "session zero count supplied as text",
+      "expected": "F06_RUN_PROCESS_INVENTORY",
+      "calls": [
+        "read-node",
+        "read-python",
+        "verify-installed",
+        "inventory-child"
+      ]
+    },
+    {
+      "name": "PixInsight already open",
+      "expected": "F06_RUN_PROCESS_INVENTORY",
+      "calls": [
+        "read-node",
+        "read-python",
+        "verify-installed",
+        "inventory-child"
+      ]
+    },
+    {
+      "name": "PixInsight count missing",
+      "expected": "F06_RUN_PROCESS_INVENTORY",
+      "calls": [
+        "read-node",
+        "read-python",
+        "verify-installed",
+        "inventory-child"
+      ]
+    }
+  ],
+  "windowsInventorySimulated": true,
+  "installedCoordinatorVerifierSimulated": true,
+  "productionPreflightPassed": false,
+  "canonicalAdmissionRequested": false,
+  "pixInsightStarted": false
+}

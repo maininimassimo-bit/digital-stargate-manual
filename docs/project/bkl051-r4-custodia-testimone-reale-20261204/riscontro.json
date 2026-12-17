@@ -1,0 +1,101 @@
+{
+  "schema": "BKL051_R4_EARLY_CHILD_REAL_NODE_WITNESS_V1",
+  "finding": "ARB-APIOP-R4-001",
+  "descriptorSha256": "d9e1ebaf520a473a0e1773aac63609f09746857ac33072a2f43e50f1bc91345a",
+  "commonSourceSha256": "582b2ee102342daff70b32f2dcc082be2fbe8f71324d8fe3f3cd5cff0c1f66f1",
+  "cases": [
+    {
+      "role": "guardian",
+      "scenario": "valid",
+      "originalRetained": true,
+      "firstFailurePreserved": null,
+      "moduleObservedClose": true,
+      "witnessExitCode": 0,
+      "custodyRefused": false
+    },
+    {
+      "role": "guardian",
+      "scenario": "missing-pid",
+      "originalRetained": true,
+      "firstFailurePreserved": true,
+      "moduleObservedClose": true,
+      "witnessExitCode": 37,
+      "custodyRefused": true
+    },
+    {
+      "role": "guardian",
+      "scenario": "throwing-pid",
+      "originalRetained": true,
+      "firstFailurePreserved": true,
+      "moduleObservedClose": true,
+      "witnessExitCode": 37,
+      "custodyRefused": true
+    },
+    {
+      "role": "guardian",
+      "scenario": "missing-stream",
+      "originalRetained": true,
+      "firstFailurePreserved": true,
+      "moduleObservedClose": true,
+      "witnessExitCode": 37,
+      "custodyRefused": true
+    },
+    {
+      "role": "guardian",
+      "scenario": "partial-close-listener",
+      "originalRetained": true,
+      "firstFailurePreserved": true,
+      "moduleObservedClose": false,
+      "witnessExitCode": 37,
+      "custodyRefused": true
+    },
+    {
+      "role": "parent",
+      "scenario": "valid",
+      "originalRetained": true,
+      "firstFailurePreserved": null,
+      "moduleObservedClose": true,
+      "witnessExitCode": 0,
+      "custodyRefused": false
+    },
+    {
+      "role": "parent",
+      "scenario": "missing-pid",
+      "originalRetained": true,
+      "firstFailurePreserved": true,
+      "moduleObservedClose": true,
+      "witnessExitCode": 37,
+      "custodyRefused": true
+    },
+    {
+      "role": "parent",
+      "scenario": "throwing-pid",
+      "originalRetained": true,
+      "firstFailurePreserved": true,
+      "moduleObservedClose": true,
+      "witnessExitCode": 37,
+      "custodyRefused": true
+    },
+    {
+      "role": "parent",
+      "scenario": "missing-stream",
+      "originalRetained": true,
+      "firstFailurePreserved": true,
+      "moduleObservedClose": true,
+      "witnessExitCode": 37,
+      "custodyRefused": true
+    },
+    {
+      "role": "parent",
+      "scenario": "partial-close-listener",
+      "originalRetained": true,
+      "firstFailurePreserved": true,
+      "moduleObservedClose": false,
+      "witnessExitCode": 37,
+      "custodyRefused": true
+    }
+  ],
+  "internalSpawns": 0,
+  "r4AdmissionRequested": false,
+  "pixInsightStarted": false
+}

@@ -1,0 +1,38 @@
+{
+  "date": "2026-10-14",
+  "status": "MEASURED_EXECUTION_DOMAIN_LIMIT_NOT_FULL_PROCESS_VALIDATION",
+  "observedDomain": {
+    "explicitDataCampaignAttempts": 38,
+    "models": 35,
+    "sampleBindingFollowupAttempts": 24,
+    "sampleBindingFollowupModels": 4,
+    "sampleTableAssignmentRejections": 16,
+    "sampleOnlyExecutionRejections": 4,
+    "combinedAttempts": 62,
+    "combinedModels": 39,
+    "combinedAssignmentRejections": 18,
+    "combinedExecutionRejections": 5,
+    "newIndependentNoiseFields": 0
+  },
+  "separateClaims": [
+    {
+      "claim": "Interpolation from supplied execution data",
+      "evidence": "35 earlier models and4 followup models with exact XISF reopen and numerical replay",
+      "scope": "Constant/linear/quadratic and contamination fixtures only"
+    },
+    {
+      "claim": "Image-based sample extraction",
+      "evidence": "Not established; changing target pixels leaves supplied-data models identical, sample table alone fails execution",
+      "scope": "Cannot infer sample rejection, tolerance, shadows relaxation or physical placement"
+    }
+  ],
+  "nextNecessaryEvidence": [
+    "Native sample recomputation from image pixels with traceable sample outputs",
+    "Known astronomical signal and sky decomposition; demonstrate contamination bias",
+    "Frozen independent verification scene/noise families and uncertainty coverage",
+    "Representative master workflow comparisons and abstention validation"
+  ],
+  "knowledgeState": "Current consolidated1.127;1.128 planned integrates earlier38-attempt DBE scope;later24-attempt binding followup not yet consolidated",
+  "completeStudy": false,
+  "scientificAdmission": false
+}

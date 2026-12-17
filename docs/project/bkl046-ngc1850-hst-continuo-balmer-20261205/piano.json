@@ -1,0 +1,24 @@
+{
+  "program": 11923,
+  "source": "Gaia DR3 4661271076597871488",
+  "bands": {
+    "F467M": "ibch01usq",
+    "F469N": "ibch01u2q",
+    "F475W": "ibch01ubq",
+    "F487N": "ibch01tuq",
+    "F502N": "ibch01tvq",
+    "F547M": "ibch01unq",
+    "F645N": "ibch01u6q",
+    "F656N": "ibch01ttq",
+    "F657N": "ibch01u1q",
+    "F658N": "ibch01v0q",
+    "F665N": "ibch01u8q",
+    "F689M": "ibch01ulq"
+  },
+  "circlesPixel": [1.55,3,5,8,10],
+  "skyInnerOuterPixel": [12,16],
+  "center": "brightest valid pixel within two pixels of propagated Gaia WCS coordinate",
+  "betacontinuumPairs": [["F467M","F547M"],["F469N","F547M"],["F475W","F547M"]],
+  "redcontinuumPairs": [["F645N","F689M"],["F645N","F665N"]],
+  "modelling": "Linear interpolation between pivot wavelengths of PHOTFLAM-scaled aperture counts per second. No EE, PAM, CTE, intrinsic stellar absorption, spectral response integral or contemporaneous SALT equivalence is assumed. The red series can include line blends."
+}

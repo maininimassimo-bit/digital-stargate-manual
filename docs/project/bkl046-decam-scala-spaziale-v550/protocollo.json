@@ -1,0 +1,6 @@
+{
+  "schema": "BKL046_DECAM_HELD_SPATIAL_PHOTOMETRIC_SCALE_V1",
+  "axis": "SATURATION_BLEND/3",
+  "method": "Keep all v549 background-selected control rows, positions and 256-pixel spatial splits. Compare the original scalar median log-ratio and an affine log-ratio surface in anchor detector x and y. Fit both using training-only measurements. Fit the surface by least squares with exactly three subsequent training residual clips at 4 robust standard deviations. Score the same held controls for both models, independently for 8 and 12 pixel apertures. Include the paired growth diagnostic log(ratio8/ratio12).",
+  "criterion": "At least 15 controls on each half. Both aperture radii and both split directions of a pair must have held relative P95 at most 5 percent. No inference of physical PSF, calibrated saturated flux, independent replication or native closure."
+}

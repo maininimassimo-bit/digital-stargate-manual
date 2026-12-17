@@ -1,0 +1,6 @@
+{
+  "schema": "BKL046_DECAM_ARCHIVED_MASTER_INSTCAL_RESPONSE_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "method": "Keep v526 response estimator, band definitions, matched support, minimum coverage and fit splits. Add the archived master cited by each InstCal header as a competing inverse-flat predictor. Use v528 geometry to pad each positive, finite master by four pixels per side with missing values and aggregate to the fixed raw-detector grid, requiring 90% positive finite coverage per block. Fit a scalar per amplifier on the same central blocks for each model.",
+  "criterion": "Compare held P95 for the archived master, same-night dome, rotated dome and constant predictor over center and 16-64 pixels. Do not equate any remaining residual with the star flat alone. The result is a prediction of the effective raw-to-InstCal response, not an intervention or native scientific closure."
+}

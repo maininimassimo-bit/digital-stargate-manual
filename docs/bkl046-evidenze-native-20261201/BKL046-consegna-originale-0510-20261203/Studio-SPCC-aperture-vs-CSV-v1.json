@@ -1,0 +1,4443 @@
+{
+  "status": "POST_HOC_FIXED_APERTURE_VS_NATIVE_CSV_DIAGNOSTIC",
+  "inputs": [
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\spcc-controlled-input-v1\\pixels-rgb.npy",
+      "sha256": "7132c60975b4ded3d9f5c04a9c007a853c0cf6bee98f2bbc514390782daeaabd"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\spcc-controlled-input-v1\\truth.json",
+      "sha256": "5ab6d2ce633f6004c6cc249849df8f6c26c53f342f31d323b3811621df260e0d"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-spcc-text-export-20261014-v1\\SPCC-data.csv",
+      "sha256": "5c65428c002164fba213d741a69b4d3e7353077fb1a394778990073a0d2104a0"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Studio-SPCC-esportazione-residui-v1.json",
+      "sha256": "04689624cdc33bd9cb975356613379a295cf35afdff619cbeafa4ea61d6ec871"
+    }
+  ],
+  "aperture": "9x9 pixels centered on int(generator_x),int(generator_y); subtract81times knownFloat32background .02; same aperture for allchannels",
+  "cases": [
+    {
+      "csvRowIndex": 0,
+      "generatorSourceRowIndex": 143,
+      "fixedApertureFlux": [
+        0.03119468316435814,
+        0.04418137110769749,
+        0.026654627174139023
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7060595428777668,
+          "fixedApertureRatio": 0.7060596441952263,
+          "nativeCSVImageRatio": 0.611723,
+          "nativeCSVCatalogRatio": 1.109502,
+          "apertureVsGeneratorRelativeDeviation": 1.4349704691163367e-07,
+          "nativeImageVsApertureRelativeDeviation": -0.13361002143487766,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.8150884254719557e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6032999387346536,
+          "fixedApertureRatio": 0.603300135461281,
+          "nativeCSVImageRatio": 1.673159,
+          "nativeCSVCatalogRatio": 0.737407,
+          "apertureVsGeneratorRelativeDeviation": 3.2608428224278896e-07,
+          "nativeImageVsApertureRelativeDeviation": 1.7733443134746008,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.4800710598046365e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 1,
+      "generatorSourceRowIndex": 356,
+      "fixedApertureFlux": [
+        0.00962899625301361,
+        0.014595219865441322,
+        0.009650370106101036
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6597354716326714,
+          "fixedApertureRatio": 0.6597362932375705,
+          "nativeCSVImageRatio": 0.659736,
+          "nativeCSVCatalogRatio": 1.036718,
+          "apertureVsGeneratorRelativeDeviation": 1.245355046641805e-06,
+          "nativeImageVsApertureRelativeDeviation": -4.4447694258487047e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -8.84486174546062e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.6612003193306881,
+          "fixedApertureRatio": 0.6612007352456032,
+          "nativeCSVImageRatio": 0.6612,
+          "nativeCSVCatalogRatio": 0.808172,
+          "apertureVsGeneratorRelativeDeviation": 6.290301182154678e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.1119854591568057e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.736391080362168e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 2,
+      "generatorSourceRowIndex": 337,
+      "fixedApertureFlux": [
+        0.010723447427153587,
+        0.014969879761338234,
+        0.008677979931235313
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7163336673424188,
+          "fixedApertureRatio": 0.7163349070343478,
+          "nativeCSVImageRatio": 0.716334,
+          "nativeCSVCatalogRatio": 1.125654,
+          "apertureVsGeneratorRelativeDeviation": 1.730606818517444e-06,
+          "nativeImageVsApertureRelativeDeviation": -1.2662154794673697e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.1718861654852475e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5796946496264308,
+          "fixedApertureRatio": 0.5796960342759323,
+          "nativeCSVImageRatio": 0.579695,
+          "nativeCSVCatalogRatio": 0.70855,
+          "apertureVsGeneratorRelativeDeviation": 2.388584235513136e-06,
+          "nativeImageVsApertureRelativeDeviation": -1.7841694115450224e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.843523450581699e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 3,
+      "generatorSourceRowIndex": 345,
+      "fixedApertureFlux": [
+        0.010420920327305794,
+        0.015165779739618301,
+        0.009585095569491386
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6871328718336116,
+          "fixedApertureRatio": 0.6871338306518272,
+          "nativeCSVImageRatio": 0.687133,
+          "nativeCSVCatalogRatio": 1.079766,
+          "apertureVsGeneratorRelativeDeviation": 1.3953898219121186e-06,
+          "nativeImageVsApertureRelativeDeviation": -1.2088646929031555e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.3175984099556004e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6320204885069888,
+          "fixedApertureRatio": 0.6320212830502725,
+          "nativeCSVImageRatio": 0.63202,
+          "nativeCSVCatalogRatio": 0.772471,
+          "apertureVsGeneratorRelativeDeviation": 1.2571479852674372e-06,
+          "nativeImageVsApertureRelativeDeviation": -2.0300744719703445e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 1.9600088303484142e-06
+        }
+      }
+    },
+    {
+      "csvRowIndex": 4,
+      "generatorSourceRowIndex": 348,
+      "fixedApertureFlux": [
+        0.010240355506539345,
+        0.015489529818296432,
+        0.010248268023133278
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6611139872782147,
+          "fixedApertureRatio": 0.6611146772475498,
+          "nativeCSVImageRatio": 0.661114,
+          "nativeCSVCatalogRatio": 1.038879,
+          "apertureVsGeneratorRelativeDeviation": 1.0436465547325469e-06,
+          "nativeImageVsApertureRelativeDeviation": -1.0244025328010053e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.3869161102353367e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6616246623278781,
+          "fixedApertureRatio": 0.6616255072525113,
+          "nativeCSVImageRatio": 0.661625,
+          "nativeCSVCatalogRatio": 0.80869,
+          "apertureVsGeneratorRelativeDeviation": 1.2770452515464825e-06,
+          "nativeImageVsApertureRelativeDeviation": -7.666761722147086e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.654031103989986e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 5,
+      "generatorSourceRowIndex": 332,
+      "fixedApertureFlux": [
+        0.01116853952407837,
+        0.016069402918219566,
+        0.009980699047446251
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6950185256582719,
+          "fixedApertureRatio": 0.6950189488008559,
+          "nativeCSVImageRatio": 0.695018,
+          "nativeCSVCatalogRatio": 1.092176,
+          "apertureVsGeneratorRelativeDeviation": 6.088220216859952e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.3651438677264593e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.6909099889737007e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.6210988809888197,
+          "fixedApertureRatio": 0.6210995578516539,
+          "nativeCSVImageRatio": 0.6211,
+          "nativeCSVCatalogRatio": 0.759156,
+          "apertureVsGeneratorRelativeDeviation": 1.0897827300571095e-06,
+          "nativeImageVsApertureRelativeDeviation": 7.118799885130755e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.62975794945919e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 6,
+      "generatorSourceRowIndex": 335,
+      "fixedApertureFlux": [
+        0.012422429397702217,
+        0.016253884881734848,
+        0.01025203987956047
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7642732435027805,
+          "fixedApertureRatio": 0.7642744788762351,
+          "nativeCSVImageRatio": 0.764267,
+          "nativeCSVCatalogRatio": 1.201031,
+          "apertureVsGeneratorRelativeDeviation": 1.6164028573406597e-06,
+          "nativeImageVsApertureRelativeDeviation": -9.785589394684102e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 2.513635383327717e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6307433802943477,
+          "fixedApertureRatio": 0.6307439700819528,
+          "nativeCSVImageRatio": 0.630744,
+          "nativeCSVCatalogRatio": 0.770961,
+          "apertureVsGeneratorRelativeDeviation": 9.350674514685409e-07,
+          "nativeImageVsApertureRelativeDeviation": 4.743295001219394e-08,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 6.800298546916217e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 7,
+      "generatorSourceRowIndex": 328,
+      "fixedApertureFlux": [
+        0.011316418647766113,
+        0.01639382727444172,
+        0.010263117030262947
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6902842650981553,
+          "fixedApertureRatio": 0.6902853408373175,
+          "nativeCSVImageRatio": 0.690285,
+          "nativeCSVCatalogRatio": 1.084718,
+          "apertureVsGeneratorRelativeDeviation": 1.5584002368562722e-06,
+          "nativeImageVsApertureRelativeDeviation": -4.937629373147345e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.3290450801894949e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6260347807219603,
+          "fixedApertureRatio": 0.6260354497124254,
+          "nativeCSVImageRatio": 0.626035,
+          "nativeCSVCatalogRatio": 0.765237,
+          "apertureVsGeneratorRelativeDeviation": 1.0686154918726487e-06,
+          "nativeImageVsApertureRelativeDeviation": -7.183497765517188e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 0.00010897042806634616
+        }
+      }
+    },
+    {
+      "csvRowIndex": 8,
+      "generatorSourceRowIndex": 304,
+      "fixedApertureFlux": [
+        0.012683305889368057,
+        0.01656966097652912,
+        0.009241307154297829
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7654526637133119,
+          "fixedApertureRatio": 0.7654535543807399,
+          "nativeCSVImageRatio": 0.765453,
+          "nativeCSVCatalogRatio": 1.202843,
+          "apertureVsGeneratorRelativeDeviation": 1.1635826357991874e-06,
+          "nativeImageVsApertureRelativeDeviation": -7.242513104799286e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -9.299410798302432e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.5577225633062506,
+          "fixedApertureRatio": 0.5577245767060723,
+          "nativeCSVImageRatio": 0.557724,
+          "nativeCSVCatalogRatio": 0.681714,
+          "apertureVsGeneratorRelativeDeviation": 3.6100383133952363e-06,
+          "nativeImageVsApertureRelativeDeviation": -1.0340338160164109e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 7.788226011862243e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 9,
+      "generatorSourceRowIndex": 334,
+      "fixedApertureFlux": [
+        0.010850271210074425,
+        0.0167711079120636,
+        0.011338779702782631
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.646962090205436,
+          "fixedApertureRatio": 0.6469621009515856,
+          "nativeCSVImageRatio": 0.646962,
+          "nativeCSVCatalogRatio": 1.016646,
+          "apertureVsGeneratorRelativeDeviation": 1.6610168795949676e-08,
+          "nativeImageVsApertureRelativeDeviation": -1.5603941161401735e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -8.57044172242194e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.6760895598040908,
+          "fixedApertureRatio": 0.6760900807648225,
+          "nativeCSVImageRatio": 0.676083,
+          "nativeCSVCatalogRatio": 0.826368,
+          "apertureVsGeneratorRelativeDeviation": 7.705498836774183e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.0473108575159706e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.394820590114534e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 10,
+      "generatorSourceRowIndex": 294,
+      "fixedApertureFlux": [
+        0.013226665556430817,
+        0.017205815762281418,
+        0.009527282789349556
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7687317058183188,
+          "fixedApertureRatio": 0.7687322553706699,
+          "nativeCSVImageRatio": 0.768909,
+          "nativeCSVCatalogRatio": 1.208008,
+          "apertureVsGeneratorRelativeDeviation": 7.148818592650485e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.00022991701999663938,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 8.55718633285818e-07
+        },
+        "21": {
+          "generatorKnownRatio": 0.5537234258531256,
+          "fixedApertureRatio": 0.5537245615657039,
+          "nativeCSVImageRatio": 0.554514,
+          "nativeCSVCatalogRatio": 0.67683,
+          "apertureVsGeneratorRelativeDeviation": 2.0510466511858283e-06,
+          "nativeImageVsApertureRelativeDeviation": 0.0014256879486505003,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 8.41108479430197e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 11,
+      "generatorSourceRowIndex": 317,
+      "fixedApertureFlux": [
+        0.011473516002297401,
+        0.017268644645810127,
+        0.011602208018302917
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6644131578996688,
+          "fixedApertureRatio": 0.6644132320529977,
+          "nativeCSVImageRatio": 0.664413,
+          "nativeCSVCatalogRatio": 1.044077,
+          "apertureVsGeneratorRelativeDeviation": 1.1160725521541792e-07,
+          "nativeImageVsApertureRelativeDeviation": -3.492600485488495e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -7.849574116258751e-07
+        },
+        "21": {
+          "generatorKnownRatio": 0.6718652483357611,
+          "fixedApertureRatio": 0.6718655839106602,
+          "nativeCSVImageRatio": 0.671865,
+          "nativeCSVCatalogRatio": 0.821204,
+          "apertureVsGeneratorRelativeDeviation": 4.994675641967206e-07,
+          "nativeImageVsApertureRelativeDeviation": -8.690885113793456e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.3064412830418064e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 12,
+      "generatorSourceRowIndex": 312,
+      "fixedApertureFlux": [
+        0.011628024280071259,
+        0.017465122044086456,
+        0.011560365557670593
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6657843297744185,
+          "fixedApertureRatio": 0.6657854580528632,
+          "nativeCSVImageRatio": 0.665785,
+          "nativeCSVCatalogRatio": 1.046213,
+          "apertureVsGeneratorRelativeDeviation": 1.6946605592149666e-06,
+          "nativeImageVsApertureRelativeDeviation": -6.879886871313801e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.8655716204296624e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6619106438283846,
+          "fixedApertureRatio": 0.6619115244937459,
+          "nativeCSVImageRatio": 0.661911,
+          "nativeCSVCatalogRatio": 0.809038,
+          "apertureVsGeneratorRelativeDeviation": 1.3304898018873246e-06,
+          "nativeImageVsApertureRelativeDeviation": -7.923925274821997e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.4625343424531394e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 13,
+      "generatorSourceRowIndex": 311,
+      "fixedApertureFlux": [
+        0.01194523274898529,
+        0.01750587858259678,
+        0.011020608246326447
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6823543888566425,
+          "fixedApertureRatio": 0.6823555123283258,
+          "nativeCSVImageRatio": 0.682355,
+          "nativeCSVCatalogRatio": 1.072263,
+          "apertureVsGeneratorRelativeDeviation": 1.6464636289903467e-06,
+          "nativeImageVsApertureRelativeDeviation": -7.508231655295461e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -7.630988451023946e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.6295367096236165,
+          "fixedApertureRatio": 0.6295375690130988,
+          "nativeCSVImageRatio": 0.629537,
+          "nativeCSVCatalogRatio": 0.76948,
+          "apertureVsGeneratorRelativeDeviation": 1.365114169038506e-06,
+          "nativeImageVsApertureRelativeDeviation": -9.038588429932659e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 6.0101071709617315e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 14,
+      "generatorSourceRowIndex": 310,
+      "fixedApertureFlux": [
+        0.011792756617069244,
+        0.017987193539738655,
+        0.01211758702993393
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.65561883055958,
+          "fixedApertureRatio": 0.6556195990784112,
+          "nativeCSVImageRatio": 0.655619,
+          "nativeCSVCatalogRatio": 1.030244,
+          "apertureVsGeneratorRelativeDeviation": 1.1722037185357692e-06,
+          "nativeImageVsApertureRelativeDeviation": -9.137591555630209e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.3746368075384652e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6736782273324095,
+          "fixedApertureRatio": 0.6736785815509712,
+          "nativeCSVImageRatio": 0.673678,
+          "nativeCSVCatalogRatio": 0.82342,
+          "apertureVsGeneratorRelativeDeviation": 5.257978472616998e-07,
+          "nativeImageVsApertureRelativeDeviation": -8.632469357117145e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.311464091433237e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 15,
+      "generatorSourceRowIndex": 324,
+      "fixedApertureFlux": [
+        0.010616904124617577,
+        0.01797015592455864,
+        0.01419362798333168
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.5908065688384013,
+          "fixedApertureRatio": 0.590807568347704,
+          "nativeCSVImageRatio": 0.590807,
+          "nativeCSVCatalogRatio": 0.928382,
+          "apertureVsGeneratorRelativeDeviation": 1.6917708016706001e-06,
+          "nativeImageVsApertureRelativeDeviation": -9.6198446741802e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -3.050640396806692e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7898438832497874,
+          "fixedApertureRatio": 0.7898444533769556,
+          "nativeCSVImageRatio": 0.789844,
+          "nativeCSVCatalogRatio": 0.965399,
+          "apertureVsGeneratorRelativeDeviation": 7.218226036886932e-07,
+          "nativeImageVsApertureRelativeDeviation": -5.740078995453146e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.548276022136143e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 16,
+      "generatorSourceRowIndex": 280,
+      "fixedApertureFlux": [
+        0.014278523623943329,
+        0.018018566071987152,
+        0.00985756702721119
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7924334329552023,
+          "fixedApertureRatio": 0.7924339576688991,
+          "nativeCSVImageRatio": 0.792434,
+          "nativeCSVCatalogRatio": 1.245242,
+          "apertureVsGeneratorRelativeDeviation": 6.621549204499644e-07,
+          "nativeImageVsApertureRelativeDeviation": 5.341908981826293e-08,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -8.462139778897537e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.5470773850443656,
+          "fixedApertureRatio": 0.54707832953125,
+          "nativeCSVImageRatio": 0.547078,
+          "nativeCSVCatalogRatio": 0.668698,
+          "apertureVsGeneratorRelativeDeviation": 1.7264228246993696e-06,
+          "nativeImageVsApertureRelativeDeviation": -6.023474743432899e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 7.158111676752732e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 17,
+      "generatorSourceRowIndex": 309,
+      "fixedApertureFlux": [
+        0.011673878878355026,
+        0.018035221844911575,
+        0.012501955032348633
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6472814189740127,
+          "fixedApertureRatio": 0.6472822446400166,
+          "nativeCSVImageRatio": 0.647282,
+          "nativeCSVCatalogRatio": 1.017158,
+          "apertureVsGeneratorRelativeDeviation": 1.2755904614802915e-06,
+          "nativeImageVsApertureRelativeDeviation": -3.779495244549125e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 1.4594306636528387e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.6931961712234623,
+          "fixedApertureRatio": 0.6931966315610313,
+          "nativeCSVImageRatio": 0.693196,
+          "nativeCSVCatalogRatio": 0.847297,
+          "apertureVsGeneratorRelativeDeviation": 6.640797916013241e-07,
+          "nativeImageVsApertureRelativeDeviation": -9.110849685800559e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 6.755486899900909e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 18,
+      "generatorSourceRowIndex": 288,
+      "fixedApertureFlux": [
+        0.012918636202812195,
+        0.018484119325876236,
+        0.011515239253640175
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6989036834753125,
+          "fixedApertureRatio": 0.6989046096844427,
+          "nativeCSVImageRatio": 0.698904,
+          "nativeCSVCatalogRatio": 1.098264,
+          "apertureVsGeneratorRelativeDeviation": 1.3252314332579118e-06,
+          "nativeImageVsApertureRelativeDeviation": -8.723428551737911e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.2034201906208075e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6229794435402106,
+          "fixedApertureRatio": 0.6229801404451979,
+          "nativeCSVImageRatio": 0.62298,
+          "nativeCSVCatalogRatio": 0.76148,
+          "apertureVsGeneratorRelativeDeviation": 1.1186644992555728e-06,
+          "nativeImageVsApertureRelativeDeviation": -2.2544089095521969e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 7.969343032909748e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 19,
+      "generatorSourceRowIndex": 303,
+      "fixedApertureFlux": [
+        0.012275740504264832,
+        0.018543388694524765,
+        0.01225833036005497
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6620001992715348,
+          "fixedApertureRatio": 0.6620009269335676,
+          "nativeCSVImageRatio": 0.661992,
+          "nativeCSVCatalogRatio": 1.040274,
+          "apertureVsGeneratorRelativeDeviation": 1.099187029840465e-06,
+          "nativeImageVsApertureRelativeDeviation": -1.3484775027272633e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.1561653603497923e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.661061791348209,
+          "fixedApertureRatio": 0.6610620400614501,
+          "nativeCSVImageRatio": 0.66107,
+          "nativeCSVCatalogRatio": 0.808017,
+          "apertureVsGeneratorRelativeDeviation": 3.7623297011180057e-07,
+          "nativeImageVsApertureRelativeDeviation": 1.2041136939533459e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 6.508746106970165e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 20,
+      "generatorSourceRowIndex": 308,
+      "fixedApertureFlux": [
+        0.009631836786866188,
+        0.02054041251540184,
+        0.022568602114915848
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.46891925878015545,
+          "fixedApertureRatio": 0.4689212925808543,
+          "nativeCSVImageRatio": 0.474187,
+          "nativeCSVCatalogRatio": 0.736863,
+          "apertureVsGeneratorRelativeDeviation": 4.337208721505448e-06,
+          "nativeImageVsApertureRelativeDeviation": 0.011229405664571646,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.3734983617563756e-05
+        },
+        "21": {
+          "generatorKnownRatio": 1.0987430183603744,
+          "fixedApertureRatio": 1.098741424885854,
+          "nativeCSVImageRatio": 1.125307,
+          "nativeCSVCatalogRatio": 1.342951,
+          "apertureVsGeneratorRelativeDeviation": -1.4502704396290866e-06,
+          "nativeImageVsApertureRelativeDeviation": 0.02417818652546555,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.192061121715106e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 21,
+      "generatorSourceRowIndex": 298,
+      "fixedApertureFlux": [
+        0.012132657691836357,
+        0.01898128353059292,
+        0.013457268476486206
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6391908011758953,
+          "fixedApertureRatio": 0.6391905833070589,
+          "nativeCSVImageRatio": 0.639191,
+          "nativeCSVCatalogRatio": 1.004427,
+          "apertureVsGeneratorRelativeDeviation": -3.4085101974223875e-07,
+          "nativeImageVsApertureRelativeDeviation": 6.519071962252099e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.561817544770694e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7089751253669628,
+          "fixedApertureRatio": 0.7089756841151743,
+          "nativeCSVImageRatio": 0.708975,
+          "nativeCSVCatalogRatio": 0.866574,
+          "apertureVsGeneratorRelativeDeviation": 7.881069328252721e-07,
+          "nativeImageVsApertureRelativeDeviation": -9.649346086604282e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.637086647758416e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 22,
+      "generatorSourceRowIndex": 302,
+      "fixedApertureFlux": [
+        0.01173313520848751,
+        0.0189056433737278,
+        0.014052828773856163
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6206150023650917,
+          "fixedApertureRatio": 0.6206154943551112,
+          "nativeCSVImageRatio": 0.620615,
+          "nativeCSVCatalogRatio": 0.975244,
+          "apertureVsGeneratorRelativeDeviation": 7.927459335643761e-07,
+          "nativeImageVsApertureRelativeDeviation": -7.965561860112658e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -8.353299958741012e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.7433135858126054,
+          "fixedApertureRatio": 0.7433139669493956,
+          "nativeCSVImageRatio": 0.743314,
+          "nativeCSVCatalogRatio": 0.908519,
+          "apertureVsGeneratorRelativeDeviation": 5.127536983895453e-07,
+          "nativeImageVsApertureRelativeDeviation": 4.446385504230932e-08,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 2.709685455259958e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 23,
+      "generatorSourceRowIndex": 290,
+      "fixedApertureFlux": [
+        0.01264261081814766,
+        0.019306965172290802,
+        0.01303195022046566
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6548203796216278,
+          "fixedApertureRatio": 0.6548212370679691,
+          "nativeCSVImageRatio": 0.654821,
+          "nativeCSVCatalogRatio": 1.029001,
+          "apertureVsGeneratorRelativeDeviation": 1.3094374702316003e-06,
+          "nativeImageVsApertureRelativeDeviation": -3.620346373800487e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.3845314810477802e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.6749865039356635,
+          "fixedApertureRatio": 0.6749869854827836,
+          "nativeCSVImageRatio": 0.674987,
+          "nativeCSVCatalogRatio": 0.82503,
+          "apertureVsGeneratorRelativeDeviation": 7.134174049294728e-07,
+          "nativeImageVsApertureRelativeDeviation": 2.1507402081510918e-08,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.635893260103053e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 24,
+      "generatorSourceRowIndex": 289,
+      "fixedApertureFlux": [
+        0.012610547244548798,
+        0.0195726677775383,
+        0.013430975377559662
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6442932654382949,
+          "fixedApertureRatio": 0.6442937359321416,
+          "nativeCSVImageRatio": 0.644294,
+          "nativeCSVCatalogRatio": 1.01245,
+          "apertureVsGeneratorRelativeDeviation": 7.302479660964423e-07,
+          "nativeImageVsApertureRelativeDeviation": 4.0985631821754964e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.0712205608220948e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6862102667402519,
+          "fixedApertureRatio": 0.6862107674955339,
+          "nativeCSVImageRatio": 0.68621,
+          "nativeCSVCatalogRatio": 0.838743,
+          "apertureVsGeneratorRelativeDeviation": 7.297402944139719e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.1184545190001671e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.955622011082461e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 25,
+      "generatorSourceRowIndex": 245,
+      "fixedApertureFlux": [
+        0.017004352062940598,
+        0.021102163940668106,
+        0.011386668309569359
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.8058104492549208,
+          "fixedApertureRatio": 0.8058108216176729,
+          "nativeCSVImageRatio": 0.826696,
+          "nativeCSVCatalogRatio": 1.266244,
+          "apertureVsGeneratorRelativeDeviation": 4.620971996160961e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.025918215320563487,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.3346546699776205e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5395960014992882,
+          "fixedApertureRatio": 0.5395971873588264,
+          "nativeCSVImageRatio": 0.543526,
+          "nativeCSVCatalogRatio": 0.659545,
+          "apertureVsGeneratorRelativeDeviation": 2.1976803663559252e-06,
+          "nativeImageVsApertureRelativeDeviation": 0.007281010229878815,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.879541981590464e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 26,
+      "generatorSourceRowIndex": 259,
+      "fixedApertureFlux": [
+        0.015594879165291786,
+        0.01988784410059452,
+        0.010888515040278435
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7841407019495354,
+          "fixedApertureRatio": 0.7841412616878668,
+          "nativeCSVImageRatio": 0.784141,
+          "nativeCSVCatalogRatio": 1.232202,
+          "apertureVsGeneratorRelativeDeviation": 7.138238455883794e-07,
+          "nativeImageVsApertureRelativeDeviation": -3.3372541352605367e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.55029511411664e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5474948187105526,
+          "fixedApertureRatio": 0.5474959973139037,
+          "nativeCSVImageRatio": 0.547495,
+          "nativeCSVCatalogRatio": 0.669213,
+          "apertureVsGeneratorRelativeDeviation": 2.152720557146992e-06,
+          "nativeImageVsApertureRelativeDeviation": -1.821591223860608e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 7.870463588655063e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 27,
+      "generatorSourceRowIndex": 287,
+      "fixedApertureFlux": [
+        0.012282481417059898,
+        0.02037331648170948,
+        0.01564444787800312
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6028699756587963,
+          "fixedApertureRatio": 0.6028709870622548,
+          "nativeCSVImageRatio": 0.60287,
+          "nativeCSVCatalogRatio": 0.947352,
+          "apertureVsGeneratorRelativeDeviation": 1.6776477504976128e-06,
+          "nativeImageVsApertureRelativeDeviation": -1.6372694590094383e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.594377365077282e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7678891014428777,
+          "fixedApertureRatio": 0.7678891108400643,
+          "nativeCSVImageRatio": 0.767889,
+          "nativeCSVCatalogRatio": 0.93858,
+          "apertureVsGeneratorRelativeDeviation": 1.2237687085914217e-08,
+          "nativeImageVsApertureRelativeDeviation": -1.443438416570686e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.207713735999597e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 28,
+      "generatorSourceRowIndex": 284,
+      "fixedApertureFlux": [
+        0.012407688423991203,
+        0.02072463184595108,
+        0.016116518527269363
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.5986923098523276,
+          "fixedApertureRatio": 0.5986928267879105,
+          "nativeCSVImageRatio": 0.598692,
+          "nativeCSVCatalogRatio": 0.940803,
+          "apertureVsGeneratorRelativeDeviation": 8.634411605701331e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.3809885027749047e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 8.490663436777623e-07
+        },
+        "21": {
+          "generatorKnownRatio": 0.7776502422081851,
+          "fixedApertureRatio": 0.7776504136269136,
+          "nativeCSVImageRatio": 0.77765,
+          "nativeCSVCatalogRatio": 0.950499,
+          "apertureVsGeneratorRelativeDeviation": 2.2043165315288604e-07,
+          "nativeImageVsApertureRelativeDeviation": -5.318931313169628e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.9552217880656215e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 29,
+      "generatorSourceRowIndex": 274,
+      "fixedApertureFlux": [
+        0.013803096488118172,
+        0.021051092073321342,
+        0.014439968392252922
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6556944813242459,
+          "fixedApertureRatio": 0.6556950318796636,
+          "nativeCSVImageRatio": 0.65571,
+          "nativeCSVCatalogRatio": 1.030347,
+          "apertureVsGeneratorRelativeDeviation": 8.396523585307847e-07,
+          "nativeImageVsApertureRelativeDeviation": 2.2827869068153817e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.9156395893292775e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6859479685859345,
+          "fixedApertureRatio": 0.6859486596684982,
+          "nativeCSVImageRatio": 0.685933,
+          "nativeCSVCatalogRatio": 0.838375,
+          "apertureVsGeneratorRelativeDeviation": 1.007485400217334e-06,
+          "nativeImageVsApertureRelativeDeviation": -2.2829213640718216e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -6.978324846862449e-06
+        }
+      }
+    },
+    {
+      "csvRowIndex": 30,
+      "generatorSourceRowIndex": 277,
+      "fixedApertureFlux": [
+        0.013401471078395844,
+        0.02170567400753498,
+        0.015987616032361984
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6174172232621764,
+          "fixedApertureRatio": 0.6174178730291264,
+          "nativeCSVImageRatio": 0.617417,
+          "nativeCSVCatalogRatio": 0.970232,
+          "apertureVsGeneratorRelativeDeviation": 1.0523952451713114e-06,
+          "nativeImageVsApertureRelativeDeviation": -1.4140004113150084e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.086308040525012e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.7365628303853414,
+          "fixedApertureRatio": 0.7365639061386433,
+          "nativeCSVImageRatio": 0.736564,
+          "nativeCSVCatalogRatio": 0.900292,
+          "apertureVsGeneratorRelativeDeviation": 1.4605044640347842e-06,
+          "nativeImageVsApertureRelativeDeviation": 1.274313823351747e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.3919458823603605e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 31,
+      "generatorSourceRowIndex": 223,
+      "fixedApertureFlux": [
+        0.01831320859491825,
+        0.02597237192094326,
+        0.015686053782701492
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7051032349104044,
+          "fixedApertureRatio": 0.7051034326268478,
+          "nativeCSVImageRatio": 0.689391,
+          "nativeCSVCatalogRatio": 1.108006,
+          "apertureVsGeneratorRelativeDeviation": 2.804077952056616e-07,
+          "nativeImageVsApertureRelativeDeviation": -0.022283869145710344,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.2065804347538567e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6039513699291615,
+          "fixedApertureRatio": 0.6039515308978298,
+          "nativeCSVImageRatio": 0.612469,
+          "nativeCSVCatalogRatio": 0.738199,
+          "apertureVsGeneratorRelativeDeviation": 2.6652587648001713e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.014102901750258301,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.906035868734726e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 32,
+      "generatorSourceRowIndex": 271,
+      "fixedApertureFlux": [
+        0.014522083103656769,
+        0.021959533914923668,
+        0.014672953635454178
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6613108782140303,
+          "fixedApertureRatio": 0.6613110806412691,
+          "nativeCSVImageRatio": 0.661311,
+          "nativeCSVCatalogRatio": 1.039204,
+          "apertureVsGeneratorRelativeDeviation": 3.060999680393195e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.2194150600386422e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 1.146434499776916e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.6681810590254614,
+          "fixedApertureRatio": 0.6681814692561603,
+          "nativeCSVImageRatio": 0.668181,
+          "nativeCSVCatalogRatio": 0.816722,
+          "apertureVsGeneratorRelativeDeviation": 6.139514032721394e-07,
+          "nativeImageVsApertureRelativeDeviation": -7.02288497689274e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 6.889133268228598e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 33,
+      "generatorSourceRowIndex": 264,
+      "fixedApertureFlux": [
+        0.014055551961064339,
+        0.021974770352244377,
+        0.01605956256389618
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6396215411479484,
+          "fixedApertureRatio": 0.6396222456827079,
+          "nativeCSVImageRatio": 0.639622,
+          "nativeCSVCatalogRatio": 1.005113,
+          "apertureVsGeneratorRelativeDeviation": 1.1014869170100638e-06,
+          "nativeImageVsApertureRelativeDeviation": -3.841059461606733e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -6.531224038264227e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.7308175304312141,
+          "fixedApertureRatio": 0.7308182204623561,
+          "nativeCSVImageRatio": 0.730818,
+          "nativeCSVCatalogRatio": 0.893261,
+          "apertureVsGeneratorRelativeDeviation": 9.441907360407953e-07,
+          "nativeImageVsApertureRelativeDeviation": -3.016651062281994e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.430471129479585e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 34,
+      "generatorSourceRowIndex": 233,
+      "fixedApertureFlux": [
+        0.018956344574689865,
+        0.022124217823147774,
+        0.010998507961630821
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.8568143226106852,
+          "fixedApertureRatio": 0.8568142262121702,
+          "nativeCSVImageRatio": 0.857422,
+          "nativeCSVCatalogRatio": 1.346419,
+          "apertureVsGeneratorRelativeDeviation": -1.1250805742601955e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.0007093413825733919,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.6046501973020497e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.497124858647323,
+          "fixedApertureRatio": 0.497125279164603,
+          "nativeCSVImageRatio": 0.498183,
+          "nativeCSVCatalogRatio": 0.607664,
+          "apertureVsGeneratorRelativeDeviation": 8.458987168502574e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.002127674611869468,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 0.00011018905081994212
+        }
+      }
+    },
+    {
+      "csvRowIndex": 35,
+      "generatorSourceRowIndex": 247,
+      "fixedApertureFlux": [
+        0.016711514443159103,
+        0.02205083891749382,
+        0.012446224689483643
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7578629899880582,
+          "fixedApertureRatio": 0.757862977716516,
+          "nativeCSVImageRatio": 0.757862,
+          "nativeCSVCatalogRatio": 1.190902,
+          "apertureVsGeneratorRelativeDeviation": -1.6192296503625414e-08,
+          "nativeImageVsApertureRelativeDeviation": -1.2900966859241692e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.1458648259642388e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5644326542071048,
+          "fixedApertureRatio": 0.5644331599379446,
+          "nativeCSVImageRatio": 0.564433,
+          "nativeCSVCatalogRatio": 0.68991,
+          "apertureVsGeneratorRelativeDeviation": 8.959985502432488e-07,
+          "nativeImageVsApertureRelativeDeviation": -2.8336029134212737e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 6.938644393006399e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 36,
+      "generatorSourceRowIndex": 255,
+      "fixedApertureFlux": [
+        0.014885911718010902,
+        0.022893622517585754,
+        0.015419835224747658
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6502206782381394,
+          "fixedApertureRatio": 0.6502208947743537,
+          "nativeCSVImageRatio": 0.657229,
+          "nativeCSVCatalogRatio": 1.021755,
+          "apertureVsGeneratorRelativeDeviation": 3.330195754713827e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.010778037559187048,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.991779998045118e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6735424801496639,
+          "fixedApertureRatio": 0.6735428267371361,
+          "nativeCSVImageRatio": 0.676012,
+          "nativeCSVCatalogRatio": 0.823262,
+          "apertureVsGeneratorRelativeDeviation": 5.145740356038431e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.003665948422055587,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.273587246978906e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 37,
+      "generatorSourceRowIndex": 254,
+      "fixedApertureFlux": [
+        0.014705190435051918,
+        0.023233380168676376,
+        0.016534823924303055
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6329330207596587,
+          "fixedApertureRatio": 0.632933749987774,
+          "nativeCSVImageRatio": 0.632908,
+          "nativeCSVCatalogRatio": 0.9946,
+          "apertureVsGeneratorRelativeDeviation": 1.1521410501202922e-06,
+          "nativeImageVsApertureRelativeDeviation": -4.0683543537478606e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -9.081580827019486e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.7116833317776334,
+          "fixedApertureRatio": 0.7116839566287292,
+          "nativeCSVImageRatio": 0.710707,
+          "nativeCSVCatalogRatio": 0.869878,
+          "apertureVsGeneratorRelativeDeviation": 8.779903475364392e-07,
+          "nativeImageVsApertureRelativeDeviation": -0.0013727394296719764,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.9223941556597595e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 38,
+      "generatorSourceRowIndex": 252,
+      "fixedApertureFlux": [
+        0.015202447772026062,
+        0.023430880159139633,
+        0.016353437677025795
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6488201900980423,
+          "fixedApertureRatio": 0.6488210288633172,
+          "nativeCSVImageRatio": 0.648904,
+          "nativeCSVCatalogRatio": 1.019552,
+          "apertureVsGeneratorRelativeDeviation": 1.2927545840479837e-06,
+          "nativeImageVsApertureRelativeDeviation": 0.00012787985128692725,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.2150846172186434e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6979429739470842,
+          "fixedApertureRatio": 0.6979438060352523,
+          "nativeCSVImageRatio": 0.696468,
+          "nativeCSVCatalogRatio": 0.85309,
+          "apertureVsGeneratorRelativeDeviation": 1.1922007945308621e-06,
+          "nativeImageVsApertureRelativeDeviation": -0.0021145055267928203,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.695784201131815e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 39,
+      "generatorSourceRowIndex": 226,
+      "fixedApertureFlux": [
+        0.018659699708223343,
+        0.024240629747509956,
+        0.013410115614533424
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7697694901575522,
+          "fixedApertureRatio": 0.7697695935535711,
+          "nativeCSVImageRatio": 0.769401,
+          "nativeCSVCatalogRatio": 1.209621,
+          "apertureVsGeneratorRelativeDeviation": 1.3432075474106853e-07,
+          "nativeImageVsApertureRelativeDeviation": -0.0004788362084680031,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.3863859077978269e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5532073612364938,
+          "fixedApertureRatio": 0.5532082191846083,
+          "nativeCSVImageRatio": 0.553173,
+          "nativeCSVCatalogRatio": 0.676199,
+          "apertureVsGeneratorRelativeDeviation": 1.5508617103865419e-06,
+          "nativeImageVsApertureRelativeDeviation": -6.366352376352413e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 8.381312231597882e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 40,
+      "generatorSourceRowIndex": 216,
+      "fixedApertureFlux": [
+        0.019320767372846603,
+        0.024925000965595245,
+        0.013484727591276169
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7751560560921837,
+          "fixedApertureRatio": 0.7751561333745046,
+          "nativeCSVImageRatio": 0.77693,
+          "nativeCSVCatalogRatio": 1.218081,
+          "apertureVsGeneratorRelativeDeviation": 9.969904812834329e-08,
+          "nativeImageVsApertureRelativeDeviation": 0.002288399135504715,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.754684959553998e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5410116472195299,
+          "fixedApertureRatio": 0.5410121191124349,
+          "nativeCSVImageRatio": 0.545165,
+          "nativeCSVCatalogRatio": 0.661281,
+          "apertureVsGeneratorRelativeDeviation": 8.722416742212857e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.007676132827446169,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 6.736211641356071e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 41,
+      "generatorSourceRowIndex": 248,
+      "fixedApertureFlux": [
+        0.015199335291981697,
+        0.0249643474817276,
+        0.018946925178170204
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6088411942503952,
+          "fixedApertureRatio": 0.6088416812458926,
+          "nativeCSVImageRatio": 0.608841,
+          "nativeCSVCatalogRatio": 0.956738,
+          "apertureVsGeneratorRelativeDeviation": 7.998727780123005e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.1189212459905562e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.3010819894243575e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7589587864972671,
+          "fixedApertureRatio": 0.7589593596242887,
+          "nativeCSVImageRatio": 0.758959,
+          "nativeCSVCatalogRatio": 0.927645,
+          "apertureVsGeneratorRelativeDeviation": 7.551490697199625e-07,
+          "nativeImageVsApertureRelativeDeviation": -4.738386636393699e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.094532986969156e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 42,
+      "generatorSourceRowIndex": 243,
+      "fixedApertureFlux": [
+        0.015635693445801735,
+        0.02531471848487854,
+        0.018547166138887405
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6176514282982742,
+          "fixedApertureRatio": 0.617652274313915,
+          "nativeCSVImageRatio": 0.617631,
+          "nativeCSVCatalogRatio": 0.970579,
+          "apertureVsGeneratorRelativeDeviation": 1.3697299188208945e-06,
+          "nativeImageVsApertureRelativeDeviation": -3.4443836442799025e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.6589421837465146e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7326631655484606,
+          "fixedApertureRatio": 0.7326633377324083,
+          "nativeCSVImageRatio": 0.732681,
+          "nativeCSVCatalogRatio": 0.895509,
+          "apertureVsGeneratorRelativeDeviation": 2.350110608340117e-07,
+          "nativeImageVsApertureRelativeDeviation": 2.410693518029028e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.550918204231479e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 43,
+      "generatorSourceRowIndex": 242,
+      "fixedApertureFlux": [
+        0.015682507306337357,
+        0.025357825681567192,
+        0.01837460696697235
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6184479344871243,
+          "fixedApertureRatio": 0.6184484231129129,
+          "nativeCSVImageRatio": 0.618448,
+          "nativeCSVCatalogRatio": 0.971822,
+          "apertureVsGeneratorRelativeDeviation": 7.900839527064107e-07,
+          "nativeImageVsApertureRelativeDeviation": -6.841523029210705e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.547129364360856e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7246129670721733,
+          "fixedApertureRatio": 0.7246128748463241,
+          "nativeCSVImageRatio": 0.724613,
+          "nativeCSVCatalogRatio": 0.885662,
+          "apertureVsGeneratorRelativeDeviation": -1.2727601261808275e-07,
+          "nativeImageVsApertureRelativeDeviation": 1.7271798524731707e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 2.7019089171576027e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 44,
+      "generatorSourceRowIndex": 222,
+      "fixedApertureFlux": [
+        0.018406415358185768,
+        0.025595901533961296,
+        0.014720398932695389
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7191152490877937,
+          "fixedApertureRatio": 0.7191157277177234,
+          "nativeCSVImageRatio": 0.719116,
+          "nativeCSVCatalogRatio": 1.130021,
+          "apertureVsGeneratorRelativeDeviation": 6.655816717771046e-07,
+          "nativeImageVsApertureRelativeDeviation": 3.786348512502258e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.526370152082901e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5751072611688073,
+          "fixedApertureRatio": 0.5751076559332746,
+          "nativeCSVImageRatio": 0.575107,
+          "nativeCSVCatalogRatio": 0.702918,
+          "apertureVsGeneratorRelativeDeviation": 6.864188544231098e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.1405399803487981e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 1.2982106859293907e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 45,
+      "generatorSourceRowIndex": 100,
+      "fixedApertureFlux": [
+        0.046165404841303825,
+        0.06411432102322578,
+        0.03826515935361385
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7200485881629359,
+          "fixedApertureRatio": 0.720048252941494,
+          "nativeCSVImageRatio": 0.809492,
+          "nativeCSVCatalogRatio": 1.131494,
+          "apertureVsGeneratorRelativeDeviation": -4.655539187492508e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.12421910155759175,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -9.654625276689366e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.596826080144776,
+          "fixedApertureRatio": 0.5968270230882127,
+          "nativeCSVImageRatio": 0.45009,
+          "nativeCSVCatalogRatio": 0.729506,
+          "apertureVsGeneratorRelativeDeviation": 1.5799300132623983e-06,
+          "nativeImageVsApertureRelativeDeviation": -0.24586189534270564,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 7.115190033091245e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 46,
+      "generatorSourceRowIndex": 220,
+      "fixedApertureFlux": [
+        0.01891235262155533,
+        0.026034289970993996,
+        0.015350285917520523
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7264402669082105,
+          "fixedApertureRatio": 0.7264401158098206,
+          "nativeCSVImageRatio": 0.727433,
+          "nativeCSVCatalogRatio": 1.141538,
+          "apertureVsGeneratorRelativeDeviation": -2.079983679736941e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.0013667805075336936,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -9.628019338459026e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.5896170518025385,
+          "fixedApertureRatio": 0.58961799744195,
+          "nativeCSVImageRatio": 0.588178,
+          "nativeCSVCatalogRatio": 0.720678,
+          "apertureVsGeneratorRelativeDeviation": 1.6038196462009324e-06,
+          "nativeImageVsApertureRelativeDeviation": -0.002442254897573326,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.847987521805486e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 47,
+      "generatorSourceRowIndex": 238,
+      "fixedApertureFlux": [
+        0.016826748847961426,
+        0.025822298601269722,
+        0.017537398263812065
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.651635607081072,
+          "fixedApertureRatio": 0.6516363669938364,
+          "nativeCSVImageRatio": 0.651636,
+          "nativeCSVCatalogRatio": 1.023984,
+          "apertureVsGeneratorRelativeDeviation": 1.1661621250880216e-06,
+          "nativeImageVsApertureRelativeDeviation": -5.631880831691305e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.4464008393666461e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6791566487534508,
+          "fixedApertureRatio": 0.6791571321597886,
+          "nativeCSVImageRatio": 0.679157,
+          "nativeCSVCatalogRatio": 0.83013,
+          "apertureVsGeneratorRelativeDeviation": 7.117744318385633e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.9459383149289522e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.981532227727904e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 48,
+      "generatorSourceRowIndex": 231,
+      "fixedApertureFlux": [
+        0.0173308327794075,
+        0.02656719461083412,
+        0.018214011564850807
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6523393117140969,
+          "fixedApertureRatio": 0.652339587723725,
+          "nativeCSVImageRatio": 0.652339,
+          "nativeCSVCatalogRatio": 1.025089,
+          "apertureVsGeneratorRelativeDeviation": 4.231074584026828e-07,
+          "nativeImageVsApertureRelativeDeviation": -9.009475065990813e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.5249851656684577e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6855826746164779,
+          "fixedApertureRatio": 0.6855827960631989,
+          "nativeCSVImageRatio": 0.685583,
+          "nativeCSVCatalogRatio": 0.837971,
+          "apertureVsGeneratorRelativeDeviation": 1.771438011832771e-07,
+          "nativeImageVsApertureRelativeDeviation": 2.9746487562043455e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.370260257102743e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 49,
+      "generatorSourceRowIndex": 224,
+      "fixedApertureFlux": [
+        0.01737343706190586,
+        0.027436701580882072,
+        0.01951580122113228
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6332182357982906,
+          "fixedApertureRatio": 0.6332188660028906,
+          "nativeCSVImageRatio": 0.633218,
+          "nativeCSVCatalogRatio": 0.995047,
+          "apertureVsGeneratorRelativeDeviation": 9.952407626911963e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.3676201660040022e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.0278487250547919e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7113019752356334,
+          "fixedApertureRatio": 0.7113027476572079,
+          "nativeCSVImageRatio": 0.711302,
+          "nativeCSVCatalogRatio": 0.869398,
+          "apertureVsGeneratorRelativeDeviation": 1.0859263734896984e-06,
+          "nativeImageVsApertureRelativeDeviation": -1.0511096862897418e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.326453296437215e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 50,
+      "generatorSourceRowIndex": 219,
+      "fixedApertureFlux": [
+        0.018047360703349113,
+        0.02768712304532528,
+        0.019098347052931786
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6518320449465651,
+          "fixedApertureRatio": 0.6518322858537752,
+          "nativeCSVImageRatio": 0.651832,
+          "nativeCSVCatalogRatio": 1.024308,
+          "apertureVsGeneratorRelativeDeviation": 3.695847909934713e-07,
+          "nativeImageVsApertureRelativeDeviation": -4.38538841018854e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.889139784136631e-07
+        },
+        "21": {
+          "generatorKnownRatio": 0.6897912631169323,
+          "fixedApertureRatio": 0.6897916775848031,
+          "nativeCSVImageRatio": 0.689791,
+          "nativeCSVCatalogRatio": 0.843118,
+          "apertureVsGeneratorRelativeDeviation": 6.008598441020752e-07,
+          "nativeImageVsApertureRelativeDeviation": -9.823035346245845e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.719553091869777e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 51,
+      "generatorSourceRowIndex": 212,
+      "fixedApertureFlux": [
+        0.019058294594287872,
+        0.028090700507164,
+        0.017881497740745544
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6784550551219073,
+          "fixedApertureRatio": 0.678455654369581,
+          "nativeCSVImageRatio": 0.678047,
+          "nativeCSVCatalogRatio": 1.066149,
+          "apertureVsGeneratorRelativeDeviation": 8.832533109348617e-07,
+          "nativeImageVsApertureRelativeDeviation": -0.000602330258358208,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.010536101801577e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.6365626488600876,
+          "fixedApertureRatio": 0.636562898678344,
+          "nativeCSVImageRatio": 0.636819,
+          "nativeCSVCatalogRatio": 0.778069,
+          "apertureVsGeneratorRelativeDeviation": 3.9244881366862217e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.00040231895730613587,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 6.167536045631472e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 52,
+      "generatorSourceRowIndex": 133,
+      "fixedApertureFlux": [
+        0.030825937166810036,
+        0.028554707765579224,
+        0.010015109553933144
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 1.079539949264064,
+          "fixedApertureRatio": 1.0795395778474268,
+          "nativeCSVImageRatio": 1.07954,
+          "nativeCSVCatalogRatio": 1.696438,
+          "apertureVsGeneratorRelativeDeviation": -3.4405085003186286e-07,
+          "nativeImageVsApertureRelativeDeviation": 3.9104872273654223e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 1.0657578163764114e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.35073332046919253,
+          "fixedApertureRatio": 0.3507340938717532,
+          "nativeCSVImageRatio": 0.350733,
+          "nativeCSVCatalogRatio": 0.428704,
+          "apertureVsGeneratorRelativeDeviation": 2.2051014703095007e-06,
+          "nativeImageVsApertureRelativeDeviation": -3.118806447099942e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 6.984712086333111e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 53,
+      "generatorSourceRowIndex": 215,
+      "fixedApertureFlux": [
+        0.018063338473439217,
+        0.0291534923017025,
+        0.021452205255627632
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6195941108663717,
+          "fixedApertureRatio": 0.6195943280656073,
+          "nativeCSVImageRatio": 0.619594,
+          "nativeCSVCatalogRatio": 0.973641,
+          "apertureVsGeneratorRelativeDeviation": 3.505508392454004e-07,
+          "nativeImageVsApertureRelativeDeviation": -5.294845231151868e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -7.074944012086526e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.7358364079589957,
+          "fixedApertureRatio": 0.7358365520543442,
+          "nativeCSVImageRatio": 0.735836,
+          "nativeCSVCatalogRatio": 0.899384,
+          "apertureVsGeneratorRelativeDeviation": 1.9582524979355753e-07,
+          "nativeImageVsApertureRelativeDeviation": -7.502404475445701e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.1567348923289273e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 54,
+      "generatorSourceRowIndex": 207,
+      "fixedApertureFlux": [
+        0.019536960870027542,
+        0.02954421564936638,
+        0.019529318436980247
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.661278506285526,
+          "fixedApertureRatio": 0.6612787119446355,
+          "nativeCSVImageRatio": 0.66104,
+          "nativeCSVCatalogRatio": 1.03913,
+          "apertureVsGeneratorRelativeDeviation": 3.110022592789363e-07,
+          "nativeImageVsApertureRelativeDeviation": -0.0003609853762470694,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.1111877745672025e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6610195009126131,
+          "fixedApertureRatio": 0.661020034133114,
+          "nativeCSVImageRatio": 0.661466,
+          "nativeCSVCatalogRatio": 0.807951,
+          "apertureVsGeneratorRelativeDeviation": 8.066637977588442e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.00067466316277498,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.7377224365874326e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 55,
+      "generatorSourceRowIndex": 208,
+      "fixedApertureFlux": [
+        0.018784653395414352,
+        0.029600560665130615,
+        0.021080223843455315
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6346043220925862,
+          "fixedApertureRatio": 0.6346046484701429,
+          "nativeCSVImageRatio": 0.634538,
+          "nativeCSVCatalogRatio": 0.997213,
+          "apertureVsGeneratorRelativeDeviation": 5.14300872556106e-07,
+          "nativeImageVsApertureRelativeDeviation": -0.00010502360848363423,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.242528611917649e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.712155960232309,
+          "fixedApertureRatio": 0.7121562352123879,
+          "nativeCSVImageRatio": 0.71221,
+          "nativeCSVCatalogRatio": 0.870454,
+          "apertureVsGeneratorRelativeDeviation": 3.861233974777889e-07,
+          "nativeImageVsApertureRelativeDeviation": 7.549577600207691e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.728757913685655e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 56,
+      "generatorSourceRowIndex": 198,
+      "fixedApertureFlux": [
+        0.020090674981474876,
+        0.031476933509111404,
+        0.022133659571409225
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6382663142044727,
+          "fixedApertureRatio": 0.6382665889502664,
+          "nativeCSVImageRatio": 0.638267,
+          "nativeCSVCatalogRatio": 1.002982,
+          "apertureVsGeneratorRelativeDeviation": 4.3045635922389636e-07,
+          "nativeImageVsApertureRelativeDeviation": 6.440094793003226e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -7.898704800557432e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.7031705723568604,
+          "fixedApertureRatio": 0.7031707699545241,
+          "nativeCSVImageRatio": 0.703171,
+          "nativeCSVCatalogRatio": 0.859481,
+          "apertureVsGeneratorRelativeDeviation": 2.810095749428143e-07,
+          "nativeImageVsApertureRelativeDeviation": 3.271544917193836e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.852764248781561e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 57,
+      "generatorSourceRowIndex": 190,
+      "fixedApertureFlux": [
+        0.022261474281549454,
+        0.03154606930911541,
+        0.01909072883427143
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7056809644552118,
+          "fixedApertureRatio": 0.7056813976857927,
+          "nativeCSVImageRatio": 0.705681,
+          "nativeCSVCatalogRatio": 1.108912,
+          "apertureVsGeneratorRelativeDeviation": 6.139184742792736e-07,
+          "nativeImageVsApertureRelativeDeviation": -5.635486410859869e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.3733866190968058e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6051695472962016,
+          "fixedApertureRatio": 0.605169812035982,
+          "nativeCSVImageRatio": 0.60517,
+          "nativeCSVCatalogRatio": 0.739705,
+          "apertureVsGeneratorRelativeDeviation": 4.3746381739317997e-07,
+          "nativeImageVsApertureRelativeDeviation": 3.105971486672132e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 7.21029704402465e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 58,
+      "generatorSourceRowIndex": 192,
+      "fixedApertureFlux": [
+        0.021659521386027336,
+        0.03196375630795956,
+        0.020335085690021515
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6776271621589286,
+          "fixedApertureRatio": 0.6776275346785109,
+          "nativeCSVImageRatio": 0.677627,
+          "nativeCSVCatalogRatio": 1.064847,
+          "apertureVsGeneratorRelativeDeviation": 5.497412192134732e-07,
+          "nativeImageVsApertureRelativeDeviation": -7.890448417979812e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.053751286425822e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.6361913472785908,
+          "fixedApertureRatio": 0.6361919886417639,
+          "nativeCSVImageRatio": 0.636192,
+          "nativeCSVCatalogRatio": 0.777629,
+          "apertureVsGeneratorRelativeDeviation": 1.0081293557728799e-06,
+          "nativeImageVsApertureRelativeDeviation": 1.785347247817981e-08,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 7.947579377565184e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 59,
+      "generatorSourceRowIndex": 196,
+      "fixedApertureFlux": [
+        0.01983807235956192,
+        0.03190712630748749,
+        0.02355746179819107
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6217437519720626,
+          "fixedApertureRatio": 0.6217442513745469,
+          "nativeCSVImageRatio": 0.621744,
+          "nativeCSVCatalogRatio": 0.977006,
+          "apertureVsGeneratorRelativeDeviation": 8.032287943660066e-07,
+          "nativeImageVsApertureRelativeDeviation": -4.043053818403308e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.036379606795702e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7383132194692921,
+          "fixedApertureRatio": 0.7383134905716331,
+          "nativeCSVImageRatio": 0.738313,
+          "nativeCSVCatalogRatio": 0.902407,
+          "apertureVsGeneratorRelativeDeviation": 3.671915034253459e-07,
+          "nativeImageVsApertureRelativeDeviation": -6.644489628504502e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 2.6791516372970392e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 60,
+      "generatorSourceRowIndex": 193,
+      "fixedApertureFlux": [
+        0.019980967044830322,
+        0.032324688509106636,
+        0.024211369454860687
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.618132674325455,
+          "fixedApertureRatio": 0.6181333205794453,
+          "nativeCSVImageRatio": 0.618133,
+          "nativeCSVCatalogRatio": 0.971334,
+          "apertureVsGeneratorRelativeDeviation": 1.045493980500467e-06,
+          "nativeImageVsApertureRelativeDeviation": -5.186250838784545e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.7856946052607903e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7490050711797923,
+          "fixedApertureRatio": 0.7490054992498928,
+          "nativeCSVImageRatio": 0.749006,
+          "nativeCSVCatalogRatio": 0.915468,
+          "apertureVsGeneratorRelativeDeviation": 5.715182940235763e-07,
+          "nativeImageVsApertureRelativeDeviation": 6.685533118222509e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 1.8960549169610985e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 61,
+      "generatorSourceRowIndex": 191,
+      "fixedApertureFlux": [
+        0.021064860746264458,
+        0.032513078302145004,
+        0.022264588624238968
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.647888211439404,
+          "fixedApertureRatio": 0.6478888449290492,
+          "nativeCSVImageRatio": 0.647889,
+          "nativeCSVCatalogRatio": 1.018091,
+          "apertureVsGeneratorRelativeDeviation": 9.777761564855325e-07,
+          "nativeImageVsApertureRelativeDeviation": 2.3934807957814996e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.8707749422253173e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6847883508962606,
+          "fixedApertureRatio": 0.6847887000219876,
+          "nativeCSVImageRatio": 0.684789,
+          "nativeCSVCatalogRatio": 0.837002,
+          "apertureVsGeneratorRelativeDeviation": 5.098301198991351e-07,
+          "nativeImageVsApertureRelativeDeviation": 4.380592326658217e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.5951841202374055e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 62,
+      "generatorSourceRowIndex": 185,
+      "fixedApertureFlux": [
+        0.02244950830936432,
+        0.03321162424981594,
+        0.021914586424827576
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6759527380183323,
+          "fixedApertureRatio": 0.6759533391230853,
+          "nativeCSVImageRatio": 0.675953,
+          "nativeCSVCatalogRatio": 1.062194,
+          "apertureVsGeneratorRelativeDeviation": 8.892703871055119e-07,
+          "nativeImageVsApertureRelativeDeviation": -5.01695998300633e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.6423714368940523e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.659846519111693,
+          "fixedApertureRatio": 0.6598468734918627,
+          "nativeCSVImageRatio": 0.659847,
+          "nativeCSVCatalogRatio": 0.806522,
+          "apertureVsGeneratorRelativeDeviation": 5.370645437263732e-07,
+          "nativeImageVsApertureRelativeDeviation": 1.917234775383747e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.322033370824819e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 63,
+      "generatorSourceRowIndex": 184,
+      "fixedApertureFlux": [
+        0.023285921663045883,
+        0.0344157088547945,
+        0.021990418434143066
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6766068914352196,
+          "fixedApertureRatio": 0.6766073528019716,
+          "nativeCSVImageRatio": 0.676607,
+          "nativeCSVCatalogRatio": 1.063247,
+          "apertureVsGeneratorRelativeDeviation": 6.818830222687922e-07,
+          "nativeImageVsApertureRelativeDeviation": -5.214279303888958e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 7.1471892597596565e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.6389643401626757,
+          "fixedApertureRatio": 0.6389645649004132,
+          "nativeCSVImageRatio": 0.638964,
+          "nativeCSVCatalogRatio": 0.781008,
+          "apertureVsGeneratorRelativeDeviation": 3.517218778448239e-07,
+          "nativeImageVsApertureRelativeDeviation": -8.840872315341031e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 6.605265617642964e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 64,
+      "generatorSourceRowIndex": 181,
+      "fixedApertureFlux": [
+        0.023288661614060402,
+        0.03641732037067413,
+        0.02458248659968376
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6394938728316539,
+          "fixedApertureRatio": 0.6394941027241016,
+          "nativeCSVImageRatio": 0.633433,
+          "nativeCSVCatalogRatio": 1.004905,
+          "apertureVsGeneratorRelativeDeviation": 3.594912436621911e-07,
+          "nativeImageVsApertureRelativeDeviation": -0.009477965001213673,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.3874771958022336e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6750213083760032,
+          "fixedApertureRatio": 0.6750218398682447,
+          "nativeCSVImageRatio": 0.682869,
+          "nativeCSVCatalogRatio": 0.825069,
+          "apertureVsGeneratorRelativeDeviation": 7.873710576866699e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.01162504628485328,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.206675554569884e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 65,
+      "generatorSourceRowIndex": 179,
+      "fixedApertureFlux": [
+        0.023687342181801796,
+        0.035491157323122025,
+        0.02350924350321293
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6674146295305359,
+          "fixedApertureRatio": 0.6674153216854893,
+          "nativeCSVImageRatio": 0.667415,
+          "nativeCSVCatalogRatio": 1.048772,
+          "apertureVsGeneratorRelativeDeviation": 1.0370688967586972e-06,
+          "nativeImageVsApertureRelativeDeviation": -4.81986971112569e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.137485985642673e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.662396945232862,
+          "fixedApertureRatio": 0.6623972075403967,
+          "nativeCSVImageRatio": 0.662397,
+          "nativeCSVCatalogRatio": 0.809635,
+          "apertureVsGeneratorRelativeDeviation": 3.9599750056851235e-07,
+          "nativeImageVsApertureRelativeDeviation": -3.1331713701288066e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.784311129824026e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 66,
+      "generatorSourceRowIndex": 173,
+      "fixedApertureFlux": [
+        0.024809014052152634,
+        0.03588748350739479,
+        0.02253713645040989
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6912995795050363,
+          "fixedApertureRatio": 0.6912999081432003,
+          "nativeCSVImageRatio": 0.691311,
+          "nativeCSVCatalogRatio": 1.086304,
+          "apertureVsGeneratorRelativeDeviation": 4.75391818133275e-07,
+          "nativeImageVsApertureRelativeDeviation": 1.6044927344971427e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.2010527886751063e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6279938971408254,
+          "fixedApertureRatio": 0.6279943380751677,
+          "nativeCSVImageRatio": 0.627982,
+          "nativeCSVCatalogRatio": 0.767581,
+          "apertureVsGeneratorRelativeDeviation": 7.021315719946131e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.9646793640637483e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.286831626099108e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 67,
+      "generatorSourceRowIndex": 177,
+      "fixedApertureFlux": [
+        0.024188794195652008,
+        0.036198219284415245,
+        0.023738080635666847
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6682311829339999,
+          "fixedApertureRatio": 0.668231605692997,
+          "nativeCSVImageRatio": 0.668229,
+          "nativeCSVCatalogRatio": 1.050068,
+          "apertureVsGeneratorRelativeDeviation": 6.326538000145376e-07,
+          "nativeImageVsApertureRelativeDeviation": -3.8993860435043715e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -9.116642660011998e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.655779736685039,
+          "fixedApertureRatio": 0.6557803423741074,
+          "nativeCSVImageRatio": 0.655785,
+          "nativeCSVCatalogRatio": 0.801542,
+          "apertureVsGeneratorRelativeDeviation": 9.23616626957724e-07,
+          "nativeImageVsApertureRelativeDeviation": 7.102417671767114e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.1712517971470575e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 68,
+      "generatorSourceRowIndex": 169,
+      "fixedApertureFlux": [
+        0.025949811562895775,
+        0.036208055913448334,
+        0.02089311182498932
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7166858115137051,
+          "fixedApertureRatio": 0.7166861326365093,
+          "nativeCSVImageRatio": 0.716686,
+          "nativeCSVCatalogRatio": 1.126204,
+          "apertureVsGeneratorRelativeDeviation": 4.480663617911773e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.8506917209837326e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.4704890571759499e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5770289944354909,
+          "fixedApertureRatio": 0.5770293736546411,
+          "nativeCSVImageRatio": 0.577029,
+          "nativeCSVCatalogRatio": 0.705299,
+          "apertureVsGeneratorRelativeDeviation": 6.571925394993627e-07,
+          "nativeImageVsApertureRelativeDeviation": -6.475487352997078e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.861706543930367e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 69,
+      "generatorSourceRowIndex": 162,
+      "fixedApertureFlux": [
+        0.02794414572417736,
+        0.03683331236243248,
+        0.019460953772068024
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7586648585357294,
+          "fixedApertureRatio": 0.7586650217393569,
+          "nativeCSVImageRatio": 0.758665,
+          "nativeCSVCatalogRatio": 1.19216,
+          "apertureVsGeneratorRelativeDeviation": 2.1511952952302238e-07,
+          "nativeImageVsApertureRelativeDeviation": -2.8654750461321044e-08,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.3179943368867306e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5283516501990582,
+          "fixedApertureRatio": 0.5283519869344386,
+          "nativeCSVImageRatio": 0.528352,
+          "nativeCSVCatalogRatio": 0.645794,
+          "apertureVsGeneratorRelativeDeviation": 6.373319367813934e-07,
+          "nativeImageVsApertureRelativeDeviation": 2.4728896041992243e-08,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.7806970681962824e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 70,
+      "generatorSourceRowIndex": 159,
+      "fixedApertureFlux": [
+        0.02932412177324295,
+        0.03777176886796951,
+        0.020219001919031143
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7763500247592394,
+          "fixedApertureRatio": 0.776350238606639,
+          "nativeCSVImageRatio": 0.776969,
+          "nativeCSVCatalogRatio": 1.219964,
+          "apertureVsGeneratorRelativeDeviation": 2.754522996362141e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.0007970132069148317,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.1975895170546202e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5352935357156893,
+          "fixedApertureRatio": 0.5352940178604363,
+          "nativeCSVImageRatio": 0.534546,
+          "nativeCSVCatalogRatio": 0.654296,
+          "apertureVsGeneratorRelativeDeviation": 9.007109460501539e-07,
+          "nativeImageVsApertureRelativeDeviation": -0.0013973962635079884,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 7.389439767613304e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 71,
+      "generatorSourceRowIndex": 170,
+      "fixedApertureFlux": [
+        0.024975161999464035,
+        0.03817998990416527,
+        0.02585245668888092
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6541421276172821,
+          "fixedApertureRatio": 0.6541427083179862,
+          "nativeCSVImageRatio": 0.654143,
+          "nativeCSVCatalogRatio": 1.027929,
+          "apertureVsGeneratorRelativeDeviation": 8.877286441499876e-07,
+          "nativeImageVsApertureRelativeDeviation": 4.4589966408103976e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -8.394587986293445e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.6771202220835301,
+          "fixedApertureRatio": 0.6771205742529683,
+          "nativeCSVImageRatio": 0.67712,
+          "nativeCSVCatalogRatio": 0.82763,
+          "apertureVsGeneratorRelativeDeviation": 5.200988344444823e-07,
+          "nativeImageVsApertureRelativeDeviation": -8.480808146860142e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.666246444506861e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 72,
+      "generatorSourceRowIndex": 106,
+      "fixedApertureFlux": [
+        0.041258517652750015,
+        0.03907764330506325,
+        0.01448887214064598
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 1.055808752162535,
+          "fixedApertureRatio": 1.0558087480010392,
+          "nativeCSVImageRatio": 1.055809,
+          "nativeCSVCatalogRatio": 1.659166,
+          "apertureVsGeneratorRelativeDeviation": -3.941524218120662e-09,
+          "nativeImageVsApertureRelativeDeviation": 2.38678606656606e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 2.2880022849225412e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.37077084200811083,
+          "fixedApertureRatio": 0.37077139037114537,
+          "nativeCSVImageRatio": 0.370771,
+          "nativeCSVCatalogRatio": 0.453213,
+          "apertureVsGeneratorRelativeDeviation": 1.478981010327729e-06,
+          "nativeImageVsApertureRelativeDeviation": -1.0528621018357498e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 0.00010732870823915164
+        }
+      }
+    },
+    {
+      "csvRowIndex": 73,
+      "generatorSourceRowIndex": 134,
+      "fixedApertureFlux": [
+        0.03420409560203552,
+        0.04532915726304054,
+        0.025495804846286774
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7545712824366382,
+          "fixedApertureRatio": 0.754571619400568,
+          "nativeCSVImageRatio": 0.722707,
+          "nativeCSVCatalogRatio": 1.18573,
+          "apertureVsGeneratorRelativeDeviation": 4.4656341646742703e-07,
+          "nativeImageVsApertureRelativeDeviation": -0.04222875414514171,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.097600525252652e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5624589816144109,
+          "fixedApertureRatio": 0.5624592731415053,
+          "nativeCSVImageRatio": 0.582181,
+          "nativeCSVCatalogRatio": 0.687487,
+          "apertureVsGeneratorRelativeDeviation": 5.183081859261307e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.035063386453463075,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.401642243407778e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 74,
+      "generatorSourceRowIndex": 168,
+      "fixedApertureFlux": [
+        0.02516021579504013,
+        0.03993252106010914,
+        0.028288792818784714
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6300680757329726,
+          "fixedApertureRatio": 0.6300683034053188,
+          "nativeCSVImageRatio": 0.630068,
+          "nativeCSVCatalogRatio": 0.9901,
+          "apertureVsGeneratorRelativeDeviation": 3.613456307505203e-07,
+          "nativeImageVsApertureRelativeDeviation": -4.815435361571474e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -7.045856642129422e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.7084145693907244,
+          "fixedApertureRatio": 0.708414897626987,
+          "nativeCSVImageRatio": 0.708415,
+          "nativeCSVCatalogRatio": 0.865869,
+          "apertureVsGeneratorRelativeDeviation": 4.633392318709184e-07,
+          "nativeImageVsApertureRelativeDeviation": 1.44509966437667e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.3459696584969834e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 75,
+      "generatorSourceRowIndex": 163,
+      "fixedApertureFlux": [
+        0.026685310527682304,
+        0.039903489872813225,
+        0.025717301294207573
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6687460167027721,
+          "fixedApertureRatio": 0.6687462829125469,
+          "nativeCSVImageRatio": 0.668746,
+          "nativeCSVCatalogRatio": 1.050875,
+          "apertureVsGeneratorRelativeDeviation": 3.980730622910045e-07,
+          "nativeImageVsApertureRelativeDeviation": -4.2304915059965253e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.1036086872251438e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6444873047761812,
+          "fixedApertureRatio": 0.6444875216723616,
+          "nativeCSVImageRatio": 0.644488,
+          "nativeCSVCatalogRatio": 0.787742,
+          "apertureVsGeneratorRelativeDeviation": 3.365406560096318e-07,
+          "nativeImageVsApertureRelativeDeviation": 7.421829317788564e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.4806223158389e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 76,
+      "generatorSourceRowIndex": 166,
+      "fixedApertureFlux": [
+        0.025196537375450134,
+        0.04086413234472275,
+        0.030215810984373093
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6165926578212795,
+          "fixedApertureRatio": 0.6165929858218083,
+          "nativeCSVImageRatio": 0.616955,
+          "nativeCSVCatalogRatio": 0.968918,
+          "apertureVsGeneratorRelativeDeviation": 5.31956591887095e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.0005871201692462247,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.374651966790097e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7394212807929071,
+          "fixedApertureRatio": 0.7394213274731429,
+          "nativeCSVImageRatio": 0.738637,
+          "nativeCSVCatalogRatio": 0.903768,
+          "apertureVsGeneratorRelativeDeviation": 6.313077127728661e-08,
+          "nativeImageVsApertureRelativeDeviation": -0.0010607314720326722,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.416815595458367e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 77,
+      "generatorSourceRowIndex": 175,
+      "fixedApertureFlux": [
+        0.026130614802241325,
+        0.04029178060591221,
+        0.028088079765439034
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6485340872271111,
+          "fixedApertureRatio": 0.6485346244143664,
+          "nativeCSVImageRatio": 0.648534,
+          "nativeCSVCatalogRatio": 1.019121,
+          "apertureVsGeneratorRelativeDeviation": 8.283099774963887e-07,
+          "nativeImageVsApertureRelativeDeviation": -9.628080642754e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -3.9192582408364984e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.6971165714057067,
+          "fixedApertureRatio": 0.6971168646073074,
+          "nativeCSVImageRatio": 0.697117,
+          "nativeCSVCatalogRatio": 0.852059,
+          "apertureVsGeneratorRelativeDeviation": 4.2059192484344976e-07,
+          "nativeImageVsApertureRelativeDeviation": 1.942180709590957e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.243419164378203e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 78,
+      "generatorSourceRowIndex": 164,
+      "fixedApertureFlux": [
+        0.025513440370559692,
+        0.04108306020498276,
+        0.03051280789077282
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6210207405687173,
+          "fixedApertureRatio": 0.6210209327947117,
+          "nativeCSVImageRatio": 0.623186,
+          "nativeCSVCatalogRatio": 0.975888,
+          "apertureVsGeneratorRelativeDeviation": 3.0953232621477866e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.003486303103415578,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.7780486365470693e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.7427100114087656,
+          "fixedApertureRatio": 0.7427102007136283,
+          "nativeCSVImageRatio": 0.744606,
+          "nativeCSVCatalogRatio": 0.907783,
+          "apertureVsGeneratorRelativeDeviation": 2.5488395172246214e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.002552542410956704,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 2.8993881123318133e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 79,
+      "generatorSourceRowIndex": 152,
+      "fixedApertureFlux": [
+        0.03049849532544613,
+        0.04070746898651123,
+        0.021757828071713448
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7492109400644315,
+          "fixedApertureRatio": 0.7492112893472219,
+          "nativeCSVImageRatio": 0.749221,
+          "nativeCSVCatalogRatio": 1.177318,
+          "apertureVsGeneratorRelativeDeviation": 4.6620086791016035e-07,
+          "nativeImageVsApertureRelativeDeviation": 1.2961167185077116e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.1447280878207344e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5344919541020834,
+          "fixedApertureRatio": 0.5344922839325406,
+          "nativeCSVImageRatio": 0.534478,
+          "nativeCSVCatalogRatio": 0.653305,
+          "apertureVsGeneratorRelativeDeviation": 6.170915289871459e-07,
+          "nativeImageVsApertureRelativeDeviation": -2.6724300742908547e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.672419380053917e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 80,
+      "generatorSourceRowIndex": 165,
+      "fixedApertureFlux": [
+        0.025814393535256386,
+        0.04084088280797005,
+        0.028881702572107315
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6320720310778877,
+          "fixedApertureRatio": 0.6320723686760938,
+          "nativeCSVImageRatio": 0.632076,
+          "nativeCSVCatalogRatio": 0.993242,
+          "apertureVsGeneratorRelativeDeviation": 5.341135023151367e-07,
+          "nativeImageVsApertureRelativeDeviation": 5.745107816812478e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.414422464107723e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.707175988015105,
+          "fixedApertureRatio": 0.7071762554180412,
+          "nativeCSVImageRatio": 0.707166,
+          "nativeCSVCatalogRatio": 0.864363,
+          "apertureVsGeneratorRelativeDeviation": 3.781278503645069e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.4501926447141322e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.2567754697575566e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 81,
+      "generatorSourceRowIndex": 150,
+      "fixedApertureFlux": [
+        0.03083024173974991,
+        0.041631339117884636,
+        0.023956667631864548
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7405533511271054,
+          "fixedApertureRatio": 0.7405536884713222,
+          "nativeCSVImageRatio": 0.740554,
+          "nativeCSVCatalogRatio": 1.163711,
+          "apertureVsGeneratorRelativeDeviation": 4.5552993088726623e-07,
+          "nativeImageVsApertureRelativeDeviation": 4.2066994287992543e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.3486524268246924e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5754475177531252,
+          "fixedApertureRatio": 0.5754479231145575,
+          "nativeCSVImageRatio": 0.575448,
+          "nativeCSVCatalogRatio": 0.703378,
+          "apertureVsGeneratorRelativeDeviation": 7.044281533641339e-07,
+          "nativeImageVsApertureRelativeDeviation": 1.3360973150078337e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 7.572046906334506e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 82,
+      "generatorSourceRowIndex": 158,
+      "fixedApertureFlux": [
+        0.028848610818386078,
+        0.04174864664673805,
+        0.02576371841132641
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6910067648230729,
+          "fixedApertureRatio": 0.6910070897026337,
+          "nativeCSVImageRatio": 0.691007,
+          "nativeCSVCatalogRatio": 1.085862,
+          "apertureVsGeneratorRelativeDeviation": 4.701539513263242e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.2981434627246102e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -5.316755448903088e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.6171147178789306,
+          "fixedApertureRatio": 0.6171150559521049,
+          "nativeCSVImageRatio": 0.617115,
+          "nativeCSVCatalogRatio": 0.75429,
+          "apertureVsGeneratorRelativeDeviation": 5.478287334881315e-07,
+          "nativeImageVsApertureRelativeDeviation": -9.066721740058625e-08,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.1280185865199e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 83,
+      "generatorSourceRowIndex": 136,
+      "fixedApertureFlux": [
+        0.03336460702121258,
+        0.043325260281562805,
+        0.022173326462507248
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7700958578430055,
+          "fixedApertureRatio": 0.7700959395138588,
+          "nativeCSVImageRatio": 0.767274,
+          "nativeCSVCatalogRatio": 1.21013,
+          "apertureVsGeneratorRelativeDeviation": 1.0605284073150756e-07,
+          "nativeImageVsApertureRelativeDeviation": -0.003664399939103946,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.7050566036291848e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5117870805688243,
+          "fixedApertureRatio": 0.5117874957566769,
+          "nativeCSVImageRatio": 0.511594,
+          "nativeCSVCatalogRatio": 0.625535,
+          "apertureVsGeneratorRelativeDeviation": 8.112511402647016e-07,
+          "nativeImageVsApertureRelativeDeviation": -0.00037807832016456544,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 2.7908222152372986e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 84,
+      "generatorSourceRowIndex": 157,
+      "fixedApertureFlux": [
+        0.02721010521054268,
+        0.04451034404337406,
+        0.033055512234568596
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6113206784928593,
+          "fixedApertureRatio": 0.611320936635026,
+          "nativeCSVImageRatio": 0.611321,
+          "nativeCSVCatalogRatio": 0.960631,
+          "apertureVsGeneratorRelativeDeviation": 4.2226964613867324e-07,
+          "nativeImageVsApertureRelativeDeviation": 1.0365255009858743e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.6426941826797048e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7426478400585275,
+          "fixedApertureRatio": 0.7426478708490085,
+          "nativeCSVImageRatio": 0.742648,
+          "nativeCSVCatalogRatio": 0.907703,
+          "apertureVsGeneratorRelativeDeviation": 4.1460406219329116e-08,
+          "nativeImageVsApertureRelativeDeviation": 1.73906095302101e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 2.457537688660416e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 85,
+      "generatorSourceRowIndex": 147,
+      "fixedApertureFlux": [
+        0.029746755957603455,
+        0.04514053091406822,
+        0.030011873692274094
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6589809624905889,
+          "fixedApertureRatio": 0.6589810831917522,
+          "nativeCSVImageRatio": 0.658981,
+          "nativeCSVCatalogRatio": 1.035521,
+          "apertureVsGeneratorRelativeDeviation": 1.831633540394506e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.2624300493868645e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.9808462494497192e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6648540674223823,
+          "fixedApertureRatio": 0.6648542470492029,
+          "nativeCSVImageRatio": 0.664854,
+          "nativeCSVCatalogRatio": 0.812626,
+          "apertureVsGeneratorRelativeDeviation": 2.701748089695144e-07,
+          "nativeImageVsApertureRelativeDeviation": -3.715840036777607e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.271508816982127e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 86,
+      "generatorSourceRowIndex": 155,
+      "fixedApertureFlux": [
+        0.027330877259373665,
+        0.04522722773253918,
+        0.034664254635572433
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6043012067176478,
+          "fixedApertureRatio": 0.6043014049191919,
+          "nativeCSVImageRatio": 0.604301,
+          "nativeCSVCatalogRatio": 0.949602,
+          "apertureVsGeneratorRelativeDeviation": 3.279846902959349e-07,
+          "nativeImageVsApertureRelativeDeviation": -6.700616425048267e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.4934438928415616e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7664462806852937,
+          "fixedApertureRatio": 0.76644659364414,
+          "nativeCSVImageRatio": 0.766446,
+          "nativeCSVCatalogRatio": 0.936815,
+          "apertureVsGeneratorRelativeDeviation": 4.0832456771333625e-07,
+          "nativeImageVsApertureRelativeDeviation": -7.745407768489088e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.051797586075324e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 87,
+      "generatorSourceRowIndex": 140,
+      "fixedApertureFlux": [
+        0.0307939276099205,
+        0.046576278284192085,
+        0.030645569786429405
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6611501422214657,
+          "fixedApertureRatio": 0.6611504556466873,
+          "nativeCSVImageRatio": 0.663566,
+          "nativeCSVCatalogRatio": 1.038941,
+          "apertureVsGeneratorRelativeDeviation": 4.7406058256704853e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.0036535471354246507,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -8.877702383114361e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.6579650450991326,
+          "fixedApertureRatio": 0.6579651899072079,
+          "nativeCSVImageRatio": 0.658526,
+          "nativeCSVCatalogRatio": 0.804226,
+          "apertureVsGeneratorRelativeDeviation": 2.200847544209239e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.0008523400650894963,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.782345162819169e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 88,
+      "generatorSourceRowIndex": 137,
+      "fixedApertureFlux": [
+        0.03075694851577282,
+        0.04773692041635513,
+        0.033327676355838776
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6443008888222005,
+          "fixedApertureRatio": 0.6443010618932844,
+          "nativeCSVImageRatio": 0.644301,
+          "nativeCSVCatalogRatio": 1.012464,
+          "apertureVsGeneratorRelativeDeviation": 2.686184155109572e-07,
+          "nativeImageVsApertureRelativeDeviation": -9.606267636907972e-08,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -8.716571752942492e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.6981526729648372,
+          "fixedApertureRatio": 0.698153045172566,
+          "nativeCSVImageRatio": 0.698152,
+          "nativeCSVCatalogRatio": 0.85333,
+          "apertureVsGeneratorRelativeDeviation": 5.331322836532593e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.4970536521552447e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.7839781005910567e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 89,
+      "generatorSourceRowIndex": 128,
+      "fixedApertureFlux": [
+        0.03453410603106022,
+        0.048485931009054184,
+        0.028618814423680305
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7122499873417979,
+          "fixedApertureRatio": 0.7122500344401219,
+          "nativeCSVImageRatio": 0.712282,
+          "nativeCSVCatalogRatio": 1.119233,
+          "apertureVsGeneratorRelativeDeviation": 6.612611413991942e-08,
+          "nativeImageVsApertureRelativeDeviation": 4.4879688778420856e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.5170970597888633e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5902495054585449,
+          "fixedApertureRatio": 0.5902498689431389,
+          "nativeCSVImageRatio": 0.590181,
+          "nativeCSVCatalogRatio": 0.721443,
+          "apertureVsGeneratorRelativeDeviation": 6.158151606427964e-07,
+          "nativeImageVsApertureRelativeDeviation": -0.0001166776085224086,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.7340134632302124e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 90,
+      "generatorSourceRowIndex": 124,
+      "fixedApertureFlux": [
+        0.03619532473385334,
+        0.050011804327368736,
+        0.028009865432977676
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7237354501638024,
+          "fixedApertureRatio": 0.7237356304308663,
+          "nativeCSVImageRatio": 0.723736,
+          "nativeCSVCatalogRatio": 1.137285,
+          "apertureVsGeneratorRelativeDeviation": 2.4907867079981827e-07,
+          "nativeImageVsApertureRelativeDeviation": 5.106410658761718e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.1926985174270932e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5600647842396238,
+          "fixedApertureRatio": 0.5600650848273715,
+          "nativeCSVImageRatio": 0.560065,
+          "nativeCSVCatalogRatio": 0.684555,
+          "apertureVsGeneratorRelativeDeviation": 5.367017461566093e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.514598458873806e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.5834529420751835e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 91,
+      "generatorSourceRowIndex": 114,
+      "fixedApertureFlux": [
+        0.03968986123800278,
+        0.05026025138795376,
+        0.027154751121997833
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7896867025328549,
+          "fixedApertureRatio": 0.7896868826150666,
+          "nativeCSVImageRatio": 0.789666,
+          "nativeCSVCatalogRatio": 1.24092,
+          "apertureVsGeneratorRelativeDeviation": 2.2804260368936013e-07,
+          "nativeImageVsApertureRelativeDeviation": -2.644417113462083e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.309240292168834e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5402825429009217,
+          "fixedApertureRatio": 0.5402828352845488,
+          "nativeCSVImageRatio": 0.5403,
+          "nativeCSVCatalogRatio": 0.660398,
+          "apertureVsGeneratorRelativeDeviation": 5.411680072953118e-07,
+          "nativeImageVsApertureRelativeDeviation": 3.1769870020292856e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 7.976097558737294e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 92,
+      "generatorSourceRowIndex": 116,
+      "fixedApertureFlux": [
+        0.038096049800515175,
+        0.05091671086847782,
+        0.028842981904745102
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7482031388103776,
+          "fixedApertureRatio": 0.7482032745383044,
+          "nativeCSVImageRatio": 0.748203,
+          "nativeCSVCatalogRatio": 1.175735,
+          "apertureVsGeneratorRelativeDeviation": 1.814051822091045e-07,
+          "nativeImageVsApertureRelativeDeviation": -3.6693010274646554e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.0877808385933996e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5664733662736303,
+          "fixedApertureRatio": 0.5664737845940003,
+          "nativeCSVImageRatio": 0.566474,
+          "nativeCSVCatalogRatio": 0.692391,
+          "apertureVsGeneratorRelativeDeviation": 7.384643214702891e-07,
+          "nativeImageVsApertureRelativeDeviation": 3.8025766690985563e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.006590033262981e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 93,
+      "generatorSourceRowIndex": 135,
+      "fixedApertureFlux": [
+        0.030707739293575287,
+        0.05116586945950985,
+        0.03998750448226929
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6001601691488337,
+          "fixedApertureRatio": 0.6001606074118584,
+          "nativeCSVImageRatio": 0.60016,
+          "nativeCSVCatalogRatio": 0.943097,
+          "apertureVsGeneratorRelativeDeviation": 7.302434370526356e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.0120821840597927e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.255129144639433e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7815267310226445,
+          "fixedApertureRatio": 0.7815269222369695,
+          "nativeCSVImageRatio": 0.781527,
+          "nativeCSVCatalogRatio": 0.95523,
+          "apertureVsGeneratorRelativeDeviation": 2.4466767101216647e-07,
+          "nativeImageVsApertureRelativeDeviation": 9.95014097782132e-08,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.2100193349648976e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 94,
+      "generatorSourceRowIndex": 129,
+      "fixedApertureFlux": [
+        0.03289244323968887,
+        0.05123661085963249,
+        0.035632021725177765
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6419712620637982,
+          "fixedApertureRatio": 0.6419714865567672,
+          "nativeCSVImageRatio": 0.642064,
+          "nativeCSVCatalogRatio": 1.008813,
+          "apertureVsGeneratorRelativeDeviation": 3.496931750834875e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.0001441083368500795,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 1.0078755061648792e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.6954404208134466,
+          "fixedApertureRatio": 0.6954406454165174,
+          "nativeCSVImageRatio": 0.695429,
+          "nativeCSVCatalogRatio": 0.850018,
+          "apertureVsGeneratorRelativeDeviation": 3.229652232317193e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.6745378047966497e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.148725464125924e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 95,
+      "generatorSourceRowIndex": 115,
+      "fixedApertureFlux": [
+        0.03873347118496895,
+        0.051272789016366005,
+        0.029004588723182678
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7554389754179082,
+          "fixedApertureRatio": 0.7554391311267548,
+          "nativeCSVImageRatio": 0.755439,
+          "nativeCSVCatalogRatio": 1.187106,
+          "apertureVsGeneratorRelativeDeviation": 2.0611704143469467e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.735768633270851e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.0436989715922884e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5656912946218067,
+          "fixedApertureRatio": 0.5656916520364158,
+          "nativeCSVImageRatio": 0.565692,
+          "nativeCSVCatalogRatio": 0.691458,
+          "apertureVsGeneratorRelativeDeviation": 6.318191785315008e-07,
+          "nativeImageVsApertureRelativeDeviation": 6.151117537545048e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 8.320618507751121e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 96,
+      "generatorSourceRowIndex": 131,
+      "fixedApertureFlux": [
+        0.032300444319844246,
+        0.051535461097955704,
+        0.03721696883440018
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6267613162000517,
+          "fixedApertureRatio": 0.6267615275324573,
+          "nativeCSVImageRatio": 0.626761,
+          "nativeCSVCatalogRatio": 0.984901,
+          "apertureVsGeneratorRelativeDeviation": 3.3718163527929335e-07,
+          "nativeImageVsApertureRelativeDeviation": -8.416797044885627e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -9.78742898039009e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.7221621131824532,
+          "fixedApertureRatio": 0.7221623333040575,
+          "nativeCSVImageRatio": 0.722162,
+          "nativeCSVCatalogRatio": 0.88267,
+          "apertureVsGeneratorRelativeDeviation": 3.048091286039778e-07,
+          "nativeImageVsApertureRelativeDeviation": -4.6153619792654865e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.106265433028277e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 97,
+      "generatorSourceRowIndex": 145,
+      "fixedApertureFlux": [
+        0.023409787565469742,
+        0.05153542198240757,
+        0.057797474786639214
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.45424619416651363,
+          "fixedApertureRatio": 0.4542465485867379,
+          "nativeCSVImageRatio": 0.454246,
+          "nativeCSVCatalogRatio": 0.713814,
+          "apertureVsGeneratorRelativeDeviation": 7.802381809529635e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.2076849887909802e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.028501840722896e-06
+        },
+        "21": {
+          "generatorKnownRatio": 1.1215097186861291,
+          "fixedApertureRatio": 1.1215096833081002,
+          "nativeCSVImageRatio": 1.12151,
+          "nativeCSVCatalogRatio": 1.370778,
+          "apertureVsGeneratorRelativeDeviation": -3.154500438640184e-08,
+          "nativeImageVsApertureRelativeDeviation": 2.8237999583069495e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.202618480124819e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 98,
+      "generatorSourceRowIndex": 105,
+      "fixedApertureFlux": [
+        0.043874382972717285,
+        0.05523831956088543,
+        0.029856747016310692
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7942742656238908,
+          "fixedApertureRatio": 0.7942743972208921,
+          "nativeCSVImageRatio": 0.794274,
+          "nativeCSVCatalogRatio": 1.248118,
+          "apertureVsGeneratorRelativeDeviation": 1.65682066066708e-07,
+          "nativeImageVsApertureRelativeDeviation": -5.001053710040892e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.1852065127947462e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5405076760252634,
+          "fixedApertureRatio": 0.540507880284114,
+          "nativeCSVImageRatio": 0.540508,
+          "nativeCSVCatalogRatio": 0.660664,
+          "apertureVsGeneratorRelativeDeviation": 3.7790184981290054e-07,
+          "nativeImageVsApertureRelativeDeviation": 2.2148777167885214e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 6.585790283519799e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 99,
+      "generatorSourceRowIndex": 123,
+      "fixedApertureFlux": [
+        0.03413207456469536,
+        0.056217899546027184,
+        0.04255154728889465
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6071386278536728,
+          "fixedApertureRatio": 0.6071389155468262,
+          "nativeCSVImageRatio": 0.605952,
+          "nativeCSVCatalogRatio": 0.954064,
+          "apertureVsGeneratorRelativeDeviation": 4.7385084767093133e-07,
+          "nativeImageVsApertureRelativeDeviation": -0.0019549324156846737,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.151547556976773e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7569038024384183,
+          "fixedApertureRatio": 0.7569038977355691,
+          "nativeCSVImageRatio": 0.758186,
+          "nativeCSVCatalogRatio": 0.925147,
+          "apertureVsGeneratorRelativeDeviation": 1.2590391351707808e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.001693877212505468,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.578138849953284e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 100,
+      "generatorSourceRowIndex": 94,
+      "fixedApertureFlux": [
+        0.050427597016096115,
+        0.06191714480519295,
+        0.03386269882321358
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.8144367288394657,
+          "fixedApertureRatio": 0.8144367311308384,
+          "nativeCSVImageRatio": 0.821498,
+          "nativeCSVCatalogRatio": 1.279811,
+          "apertureVsGeneratorRelativeDeviation": 2.8134445884120396e-09,
+          "nativeImageVsApertureRelativeDeviation": 0.008670125743662327,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.4177923066460707e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5469029514822493,
+          "fixedApertureRatio": 0.5469034292481383,
+          "nativeCSVImageRatio": 0.543306,
+          "nativeCSVCatalogRatio": 0.668482,
+          "apertureVsGeneratorRelativeDeviation": 8.735844041485308e-07,
+          "nativeImageVsApertureRelativeDeviation": -0.006577814392357939,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 6.740994808862588e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 101,
+      "generatorSourceRowIndex": 119,
+      "fixedApertureFlux": [
+        0.03497717343270779,
+        0.05842064321041107,
+        0.04875200800597668
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.5987123366026854,
+          "fixedApertureRatio": 0.5987125699169732,
+          "nativeCSVImageRatio": 0.59869,
+          "nativeCSVCatalogRatio": 0.940825,
+          "apertureVsGeneratorRelativeDeviation": 3.89693469715624e-07,
+          "nativeImageVsApertureRelativeDeviation": -3.7697416268134276e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -9.21714908797e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.8344996157212066,
+          "fixedApertureRatio": 0.8344996789985469,
+          "nativeCSVImageRatio": 0.834548,
+          "nativeCSVCatalogRatio": 1.019986,
+          "apertureVsGeneratorRelativeDeviation": 7.582668604122489e-08,
+          "nativeImageVsApertureRelativeDeviation": 5.790415822692907e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.1203468696293655e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 102,
+      "generatorSourceRowIndex": 102,
+      "fixedApertureFlux": [
+        0.04338005557656288,
+        0.06043999455869198,
+        0.035726552829146385
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7177374614927972,
+          "fixedApertureRatio": 0.7177375824287582,
+          "nativeCSVImageRatio": 0.717737,
+          "nativeCSVCatalogRatio": 1.127859,
+          "apertureVsGeneratorRelativeDeviation": 1.6849609707492164e-07,
+          "nativeImageVsApertureRelativeDeviation": -8.114786970159216e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.2549083510338122e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5911075469146722,
+          "fixedApertureRatio": 0.5911078101513245,
+          "nativeCSVImageRatio": 0.591108,
+          "nativeCSVCatalogRatio": 0.722514,
+          "apertureVsGeneratorRelativeDeviation": 4.453278490412771e-07,
+          "nativeImageVsApertureRelativeDeviation": 3.21174364881216e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 6.81284943091498e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 103,
+      "generatorSourceRowIndex": 103,
+      "fixedApertureFlux": [
+        0.04224892519414425,
+        0.06106056086719036,
+        0.03732461854815483
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6919181705315212,
+          "fixedApertureRatio": 0.6919183937081365,
+          "nativeCSVImageRatio": 0.691918,
+          "nativeCSVCatalogRatio": 1.087298,
+          "apertureVsGeneratorRelativeDeviation": 3.225477012147593e-07,
+          "nativeImageVsApertureRelativeDeviation": -5.690094959653891e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.8231066416518615e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.6112720129594067,
+          "fixedApertureRatio": 0.6112721209577106,
+          "nativeCSVImageRatio": 0.611272,
+          "nativeCSVCatalogRatio": 0.747161,
+          "apertureVsGeneratorRelativeDeviation": 1.766779789136308e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.978786637879537e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 6.794437543056198e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 104,
+      "generatorSourceRowIndex": 108,
+      "fixedApertureFlux": [
+        0.03869065083563328,
+        0.06342410854995251,
+        0.047653673216700554
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6100305536524702,
+          "fixedApertureRatio": 0.6100306605832815,
+          "nativeCSVImageRatio": 0.609982,
+          "nativeCSVCatalogRatio": 0.958609,
+          "apertureVsGeneratorRelativeDeviation": 1.752876321869934e-07,
+          "nativeImageVsApertureRelativeDeviation": -7.976743863158386e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.0892178303856248e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7513492764610468,
+          "fixedApertureRatio": 0.7513495152898958,
+          "nativeCSVImageRatio": 0.751406,
+          "nativeCSVCatalogRatio": 0.918332,
+          "apertureVsGeneratorRelativeDeviation": 3.178666121428364e-07,
+          "nativeImageVsApertureRelativeDeviation": 7.517767557541077e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 1.7660219972848168e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 105,
+      "generatorSourceRowIndex": 109,
+      "fixedApertureFlux": [
+        0.03766993246972561,
+        0.0640574861317873,
+        0.05072474665939808
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.5880643601097308,
+          "fixedApertureRatio": 0.5880644830836192,
+          "nativeCSVImageRatio": 0.588065,
+          "nativeCSVCatalogRatio": 0.924084,
+          "apertureVsGeneratorRelativeDeviation": 2.0911637688136864e-07,
+          "nativeImageVsApertureRelativeDeviation": 8.790130938685081e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.8544848176760276e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7918629573643472,
+          "fixedApertureRatio": 0.7918628988193606,
+          "nativeCSVImageRatio": 0.791863,
+          "nativeCSVCatalogRatio": 0.967865,
+          "apertureVsGeneratorRelativeDeviation": -7.393323064874835e-08,
+          "nativeImageVsApertureRelativeDeviation": 1.2777545155273629e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.3576630843690225e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 106,
+      "generatorSourceRowIndex": 98,
+      "fixedApertureFlux": [
+        0.04338210076093674,
+        0.07018446363508701,
+        0.05235391855239868
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6181151599420043,
+          "fixedApertureRatio": 0.6181154419943292,
+          "nativeCSVImageRatio": 0.618116,
+          "nativeCSVCatalogRatio": 0.971308,
+          "apertureVsGeneratorRelativeDeviation": 4.563103175314609e-07,
+          "nativeImageVsApertureRelativeDeviation": 9.027531637784136e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.6289898009391734e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7459471833174286,
+          "fixedApertureRatio": 0.7459474054629038,
+          "nativeCSVImageRatio": 0.745948,
+          "nativeCSVCatalogRatio": 0.911748,
+          "apertureVsGeneratorRelativeDeviation": 2.978032227485272e-07,
+          "nativeImageVsApertureRelativeDeviation": 7.970228086406905e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.814351316555609e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 107,
+      "generatorSourceRowIndex": 92,
+      "fixedApertureFlux": [
+        0.046096816658973694,
+        0.07057504542171955,
+        0.04777475818991661
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6531600645552463,
+          "fixedApertureRatio": 0.6531602832633437,
+          "nativeCSVImageRatio": 0.65316,
+          "nativeCSVCatalogRatio": 1.026376,
+          "apertureVsGeneratorRelativeDeviation": 3.348460955177046e-07,
+          "nativeImageVsApertureRelativeDeviation": -4.336812127192502e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.791432072750787e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6769353187173391,
+          "fixedApertureRatio": 0.6769355641847575,
+          "nativeCSVImageRatio": 0.676935,
+          "nativeCSVCatalogRatio": 0.827402,
+          "apertureVsGeneratorRelativeDeviation": 3.6261576497054193e-07,
+          "nativeImageVsApertureRelativeDeviation": -8.334393809539264e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.424944171965706e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 108,
+      "generatorSourceRowIndex": 95,
+      "fixedApertureFlux": [
+        0.04308992996811867,
+        0.07164820097386837,
+        0.055152932181954384
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6014095380837953,
+          "fixedApertureRatio": 0.6014097965116317,
+          "nativeCSVImageRatio": 0.60141,
+          "nativeCSVCatalogRatio": 0.945051,
+          "apertureVsGeneratorRelativeDeviation": 4.297035880451716e-07,
+          "nativeImageVsApertureRelativeDeviation": 3.383522673150452e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.235943039308186e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7697740038189507,
+          "fixedApertureRatio": 0.7697741385309848,
+          "nativeCSVImageRatio": 0.769774,
+          "nativeCSVCatalogRatio": 0.940869,
+          "apertureVsGeneratorRelativeDeviation": 1.7500205706788563e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.7996315782031758e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.625125273121199e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 109,
+      "generatorSourceRowIndex": 84,
+      "fixedApertureFlux": [
+        0.051940180361270905,
+        0.07312352024018764,
+        0.044753553345799446
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7103072136370953,
+          "fixedApertureRatio": 0.7103074385733049,
+          "nativeCSVImageRatio": 0.710307,
+          "nativeCSVCatalogRatio": 1.116194,
+          "apertureVsGeneratorRelativeDeviation": 3.166745392579884e-07,
+          "nativeImageVsApertureRelativeDeviation": -6.174415204673878e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.732493469714825e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.61202668318275,
+          "fixedApertureRatio": 0.6120267897223516,
+          "nativeCSVImageRatio": 0.612027,
+          "nativeCSVCatalogRatio": 0.748049,
+          "apertureVsGeneratorRelativeDeviation": 1.7407672658897866e-07,
+          "nativeImageVsApertureRelativeDeviation": 3.4357588907241166e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 2.190709442784211e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 110,
+      "generatorSourceRowIndex": 74,
+      "fixedApertureFlux": [
+        0.06080704182386398,
+        0.07926158234477043,
+        0.0421419870108366
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.76716909218091,
+          "fixedApertureRatio": 0.7671691634841044,
+          "nativeCSVImageRatio": 0.735061,
+          "nativeCSVCatalogRatio": 1.205532,
+          "apertureVsGeneratorRelativeDeviation": 9.294325731268316e-08,
+          "nativeImageVsApertureRelativeDeviation": -0.04185278164503503,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.6117578652385944e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5316821879180375,
+          "fixedApertureRatio": 0.5316823833711549,
+          "nativeCSVImageRatio": 0.532956,
+          "nativeCSVCatalogRatio": 0.649843,
+          "apertureVsGeneratorRelativeDeviation": 3.676126865137519e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.0023954463579733964,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 1.4180190461621223e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 111,
+      "generatorSourceRowIndex": 87,
+      "fixedApertureFlux": [
+        0.04573304019868374,
+        0.07888247445225716,
+        0.06362112425267696
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.5797614293863901,
+          "fixedApertureRatio": 0.5797617343553696,
+          "nativeCSVImageRatio": 0.579762,
+          "nativeCSVCatalogRatio": 0.911044,
+          "apertureVsGeneratorRelativeDeviation": 5.260249544836171e-07,
+          "nativeImageVsApertureRelativeDeviation": 4.5819621186105053e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.0619297534208982e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.8065305576886445,
+          "fixedApertureRatio": 0.8065305341198826,
+          "nativeCSVImageRatio": 0.806528,
+          "nativeCSVCatalogRatio": 0.98578,
+          "apertureVsGeneratorRelativeDeviation": -2.922240405212051e-08,
+          "nativeImageVsApertureRelativeDeviation": -3.1420011709082374e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 2.072461913416035e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 112,
+      "generatorSourceRowIndex": 71,
+      "fixedApertureFlux": [
+        0.06301330961287022,
+        0.08041090331971645,
+        0.04392050579190254
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.783641407803229,
+          "fixedApertureRatio": 0.7836413597087347,
+          "nativeCSVImageRatio": 0.783641,
+          "nativeCSVCatalogRatio": 1.231419,
+          "apertureVsGeneratorRelativeDeviation": -6.137308949938358e-08,
+          "nativeImageVsApertureRelativeDeviation": -4.5902214096393834e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.4209402215747957e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.546200654765452,
+          "fixedApertureRatio": 0.546200875486663,
+          "nativeCSVImageRatio": 0.546201,
+          "nativeCSVCatalogRatio": 0.66763,
+          "apertureVsGeneratorRelativeDeviation": 4.0410279456004616e-07,
+          "nativeImageVsApertureRelativeDeviation": 2.2796253662527022e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 7.702756653293896e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 113,
+      "generatorSourceRowIndex": 79,
+      "fixedApertureFlux": [
+        0.0565655454993248,
+        0.08095772378146648,
+        0.04950240068137646
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6987046413380525,
+          "fixedApertureRatio": 0.698704741897329,
+          "nativeCSVImageRatio": 0.698705,
+          "nativeCSVCatalogRatio": 1.097948,
+          "apertureVsGeneratorRelativeDeviation": 1.4392243952165984e-07,
+          "nativeImageVsApertureRelativeDeviation": 3.6940163061771614e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.4969873179726534e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6114596727702314,
+          "fixedApertureRatio": 0.6114598875704674,
+          "nativeCSVImageRatio": 0.61146,
+          "nativeCSVCatalogRatio": 0.747377,
+          "apertureVsGeneratorRelativeDeviation": 3.512909283465149e-07,
+          "nativeImageVsApertureRelativeDeviation": 1.838706591428263e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.004411313436208e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 114,
+      "generatorSourceRowIndex": 83,
+      "fixedApertureFlux": [
+        0.05014975182712078,
+        0.08169885165989399,
+        0.06095748767256737
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6138365388196455,
+          "fixedApertureRatio": 0.6138366795642407,
+          "nativeCSVImageRatio": 0.613828,
+          "nativeCSVCatalogRatio": 0.96458,
+          "apertureVsGeneratorRelativeDeviation": 2.2928676668421133e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.4139859232265017e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.1019367850039217e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7461241130141167,
+          "fixedApertureRatio": 0.7461241674035846,
+          "nativeCSVImageRatio": 0.745523,
+          "nativeCSVCatalogRatio": 0.911966,
+          "apertureVsGeneratorRelativeDeviation": 7.289600589821532e-08,
+          "nativeImageVsApertureRelativeDeviation": -0.0008057203208904351,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.005631953440947e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 115,
+      "generatorSourceRowIndex": 75,
+      "fixedApertureFlux": [
+        0.0595316756516695,
+        0.08350169472396374,
+        0.04945121891796589
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7129397032046243,
+          "fixedApertureRatio": 0.7129397295284452,
+          "nativeCSVImageRatio": 0.71294,
+          "nativeCSVCatalogRatio": 1.120312,
+          "apertureVsGeneratorRelativeDeviation": 3.692292738222136e-08,
+          "nativeImageVsApertureRelativeDeviation": 3.7937506291996215e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.94757323007666e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.5922178353950783,
+          "fixedApertureRatio": 0.5922181469662331,
+          "nativeCSVImageRatio": 0.592218,
+          "nativeCSVCatalogRatio": 0.723855,
+          "apertureVsGeneratorRelativeDeviation": 5.261090365582533e-07,
+          "nativeImageVsApertureRelativeDeviation": -2.481623263550503e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.5869278664234514e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 116,
+      "generatorSourceRowIndex": 81,
+      "fixedApertureFlux": [
+        0.0532059408724308,
+        0.08466684073209763,
+        0.060617752373218536
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6284150871480659,
+          "fixedApertureRatio": 0.628415332524155,
+          "nativeCSVImageRatio": 0.628415,
+          "nativeCSVCatalogRatio": 0.987492,
+          "apertureVsGeneratorRelativeDeviation": 3.9046817001953116e-07,
+          "nativeImageVsApertureRelativeDeviation": -5.29147106798078e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.764303291373892e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7159560879232411,
+          "fixedApertureRatio": 0.7159562332675777,
+          "nativeCSVImageRatio": 0.715956,
+          "nativeCSVCatalogRatio": 0.875091,
+          "apertureVsGeneratorRelativeDeviation": 2.03007334054206e-07,
+          "nativeImageVsApertureRelativeDeviation": -3.2581262210396034e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.835085945569361e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 117,
+      "generatorSourceRowIndex": 73,
+      "fixedApertureFlux": [
+        0.06019048951566219,
+        0.0861660223454237,
+        0.052733514457941055
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.69854063975056,
+          "fixedApertureRatio": 0.6985408851109504,
+          "nativeCSVImageRatio": 0.698494,
+          "nativeCSVCatalogRatio": 1.09768,
+          "apertureVsGeneratorRelativeDeviation": 3.5124712338685526e-07,
+          "nativeImageVsApertureRelativeDeviation": -6.71186353580211e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.4341299498020774e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6119986743760872,
+          "fixedApertureRatio": 0.6119989413755473,
+          "nativeCSVImageRatio": 0.611959,
+          "nativeCSVCatalogRatio": 0.748036,
+          "apertureVsGeneratorRelativeDeviation": 4.362745726904649e-07,
+          "nativeImageVsApertureRelativeDeviation": -6.526379842675123e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.02945033316049e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 118,
+      "generatorSourceRowIndex": 78,
+      "fixedApertureFlux": [
+        0.05397755093872547,
+        0.08672229573130608,
+        0.06248721480369568
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6224181639971077,
+          "fixedApertureRatio": 0.6224183813810177,
+          "nativeCSVImageRatio": 0.622419,
+          "nativeCSVCatalogRatio": 0.978067,
+          "apertureVsGeneratorRelativeDeviation": 3.492570148644347e-07,
+          "nativeImageVsApertureRelativeDeviation": 9.938957472588328e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.910495310530891e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.72054358712674,
+          "fixedApertureRatio": 0.7205438264376837,
+          "nativeCSVImageRatio": 0.720544,
+          "nativeCSVCatalogRatio": 0.880714,
+          "apertureVsGeneratorRelativeDeviation": 3.3212556171946517e-07,
+          "nativeImageVsApertureRelativeDeviation": 2.408768349226875e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.633898096801815e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 119,
+      "generatorSourceRowIndex": 77,
+      "fixedApertureFlux": [
+        0.05275485850870609,
+        0.08738704025745392,
+        0.06781287118792534
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6036918250120739,
+          "fixedApertureRatio": 0.6036920160390284,
+          "nativeCSVImageRatio": 0.603672,
+          "nativeCSVCatalogRatio": 0.948651,
+          "apertureVsGeneratorRelativeDeviation": 3.164312429859706e-07,
+          "nativeImageVsApertureRelativeDeviation": -3.315604397058358e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -7.992508551657451e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.7760058894056161,
+          "fixedApertureRatio": 0.7760060414924175,
+          "nativeCSVImageRatio": 0.776054,
+          "nativeCSVCatalogRatio": 0.948487,
+          "apertureVsGeneratorRelativeDeviation": 1.9598665867981424e-07,
+          "nativeImageVsApertureRelativeDeviation": 6.180171934011547e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.7279067848450254e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 120,
+      "generatorSourceRowIndex": 72,
+      "fixedApertureFlux": [
+        0.059103382751345634,
+        0.09053019993007183,
+        0.06124267913401127
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.65285803155902,
+          "fixedApertureRatio": 0.6528581931443741,
+          "nativeCSVImageRatio": 0.652858,
+          "nativeCSVCatalogRatio": 1.025908,
+          "apertureVsGeneratorRelativeDeviation": 2.475045819405608e-07,
+          "nativeImageVsApertureRelativeDeviation": -2.9584429828144465e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.1466665205683846e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6764889340817817,
+          "fixedApertureRatio": 0.6764889416053085,
+          "nativeCSVImageRatio": 0.676489,
+          "nativeCSVCatalogRatio": 0.826856,
+          "apertureVsGeneratorRelativeDeviation": 1.1121433551863902e-08,
+          "nativeImageVsApertureRelativeDeviation": 8.632024561805451e-08,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.3772146552489843e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 121,
+      "generatorSourceRowIndex": 65,
+      "fixedApertureFlux": [
+        0.06503928266465664,
+        0.09608369134366512,
+        0.06181873753666878
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.676902329255628,
+          "fixedApertureRatio": 0.6769024145005929,
+          "nativeCSVImageRatio": 0.676901,
+          "nativeCSVCatalogRatio": 1.06369,
+          "apertureVsGeneratorRelativeDeviation": 1.2593392151316607e-07,
+          "nativeImageVsApertureRelativeDeviation": -2.089666933602352e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.2842165872384292e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.643384163984292,
+          "fixedApertureRatio": 0.6433842900098419,
+          "nativeCSVImageRatio": 0.643386,
+          "nativeCSVCatalogRatio": 0.786394,
+          "apertureVsGeneratorRelativeDeviation": 1.958791604472765e-07,
+          "nativeImageVsApertureRelativeDeviation": 2.6578052723102985e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.524317602183636e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 122,
+      "generatorSourceRowIndex": 69,
+      "fixedApertureFlux": [
+        0.05787407420575619,
+        0.09685984998941422,
+        0.07562404684722424
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.5975030675448525,
+          "fixedApertureRatio": 0.5975032401152927,
+          "nativeCSVImageRatio": 0.59752,
+          "nativeCSVCatalogRatio": 0.938926,
+          "apertureVsGeneratorRelativeDeviation": 2.8881933755720013e-07,
+          "nativeImageVsApertureRelativeDeviation": 2.8049864138290914e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -7.872609772974215e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.7807573445995831,
+          "fixedApertureRatio": 0.7807574227658742,
+          "nativeCSVImageRatio": 0.78076,
+          "nativeCSVCatalogRatio": 0.954296,
+          "apertureVsGeneratorRelativeDeviation": 1.0011598572390312e-07,
+          "nativeImageVsApertureRelativeDeviation": 3.3009409203810236e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.879792391670023e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 123,
+      "generatorSourceRowIndex": 66,
+      "fixedApertureFlux": [
+        0.06133031100034714,
+        0.09901005402207375,
+        0.07195019349455833
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.619435018962461,
+          "fixedApertureRatio": 0.6194351836902734,
+          "nativeCSVImageRatio": 0.619435,
+          "nativeCSVCatalogRatio": 0.973391,
+          "apertureVsGeneratorRelativeDeviation": 2.6593235347149857e-07,
+          "nativeImageVsApertureRelativeDeviation": -2.965447850611369e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -7.075155085911611e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.726695715614075,
+          "fixedApertureRatio": 0.7266958310972887,
+          "nativeCSVImageRatio": 0.726696,
+          "nativeCSVCatalogRatio": 0.888227,
+          "apertureVsGeneratorRelativeDeviation": 1.5891550098068308e-07,
+          "nativeImageVsApertureRelativeDeviation": 2.324255954366805e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.880475189938949e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 124,
+      "generatorSourceRowIndex": 64,
+      "fixedApertureFlux": [
+        0.06407472677528858,
+        0.1011852715164423,
+        0.07094762846827507
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6332414874935642,
+          "fixedApertureRatio": 0.6332416350227081,
+          "nativeCSVImageRatio": 0.632937,
+          "nativeCSVCatalogRatio": 0.995086,
+          "apertureVsGeneratorRelativeDeviation": 2.329745394380467e-07,
+          "nativeImageVsApertureRelativeDeviation": -0.00048107232035876635,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -7.804351288553946e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.701165473703639,
+          "fixedApertureRatio": 0.701165568911344,
+          "nativeCSVImageRatio": 0.701661,
+          "nativeCSVCatalogRatio": 0.857024,
+          "apertureVsGeneratorRelativeDeviation": 1.3578493018862048e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.0007065821692089358,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.1315763774484324e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 125,
+      "generatorSourceRowIndex": 59,
+      "fixedApertureFlux": [
+        0.07040485367178917,
+        0.11788327991962433,
+        0.09163634665310383
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.5972420007896738,
+          "fixedApertureRatio": 0.5972420662183212,
+          "nativeCSVImageRatio": 0.597885,
+          "nativeCSVCatalogRatio": 0.938508,
+          "apertureVsGeneratorRelativeDeviation": 1.0955131646284144e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.001076504516417831,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.613609440986874e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7773480203957979,
+          "fixedApertureRatio": 0.7773481253285768,
+          "nativeCSVImageRatio": 0.777772,
+          "nativeCSVCatalogRatio": 0.950127,
+          "apertureVsGeneratorRelativeDeviation": 1.3498815998325142e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.0005452829403094217,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.681229910879047e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 126,
+      "generatorSourceRowIndex": 58,
+      "fixedApertureFlux": [
+        0.07587458193302155,
+        0.11974227614700794,
+        0.08400300517678261
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6336489491694439,
+          "fixedApertureRatio": 0.6336490701067858,
+          "nativeCSVImageRatio": 0.633649,
+          "nativeCSVCatalogRatio": 0.995711,
+          "apertureVsGeneratorRelativeDeviation": 1.9085858515843768e-07,
+          "nativeImageVsApertureRelativeDeviation": -1.1063976756986449e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -2.3161787280678858e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7015315798078432,
+          "fixedApertureRatio": 0.701531721959685,
+          "nativeCSVImageRatio": 0.701532,
+          "nativeCSVCatalogRatio": 0.857467,
+          "apertureVsGeneratorRelativeDeviation": 2.0263070954484874e-07,
+          "nativeImageVsApertureRelativeDeviation": 3.9633320381149417e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.608385993787323e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 127,
+      "generatorSourceRowIndex": 57,
+      "fixedApertureFlux": [
+        0.0770881436765194,
+        0.12160171195864677,
+        0.08560716360807419
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6339394742734268,
+          "fixedApertureRatio": 0.6339396249843493,
+          "nativeCSVImageRatio": 0.63394,
+          "nativeCSVCatalogRatio": 0.996182,
+          "apertureVsGeneratorRelativeDeviation": 2.377370846851079e-07,
+          "nativeImageVsApertureRelativeDeviation": 5.915636691611326e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -8.635325057126941e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.7039962861363257,
+          "fixedApertureRatio": 0.7039963683832569,
+          "nativeCSVImageRatio": 0.703996,
+          "nativeCSVCatalogRatio": 0.860487,
+          "apertureVsGeneratorRelativeDeviation": 1.1682864342610344e-07,
+          "nativeImageVsApertureRelativeDeviation": -5.232743710559262e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.473330790395359e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 128,
+      "generatorSourceRowIndex": 54,
+      "fixedApertureFlux": [
+        0.07684316672384739,
+        0.12679342553019524,
+        0.09748740121722221
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6060499601711254,
+          "fixedApertureRatio": 0.6060500881849553,
+          "nativeCSVImageRatio": 0.606058,
+          "nativeCSVCatalogRatio": 0.952347,
+          "apertureVsGeneratorRelativeDeviation": 2.112265296005944e-07,
+          "nativeImageVsApertureRelativeDeviation": 1.3054721381910994e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.8084600026058162e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7688679249019749,
+          "fixedApertureRatio": 0.7688679504443712,
+          "nativeCSVImageRatio": 0.768865,
+          "nativeCSVCatalogRatio": 0.939752,
+          "apertureVsGeneratorRelativeDeviation": 3.3220785455867485e-08,
+          "nativeImageVsApertureRelativeDeviation": -3.837387641758561e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 2.6109943431107396e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 129,
+      "generatorSourceRowIndex": 45,
+      "fixedApertureFlux": [
+        0.09028729796409607,
+        0.1436341218650341,
+        0.10185671038925648
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6285921404855004,
+          "fixedApertureRatio": 0.6285922647888263,
+          "nativeCSVImageRatio": 0.628592,
+          "nativeCSVCatalogRatio": 0.987774,
+          "apertureVsGeneratorRelativeDeviation": 1.9774877535461144e-07,
+          "nativeImageVsApertureRelativeDeviation": -4.21240987424909e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.3818085665584512e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7091400134768366,
+          "fixedApertureRatio": 0.7091400641204616,
+          "nativeCSVImageRatio": 0.70914,
+          "nativeCSVCatalogRatio": 0.866752,
+          "apertureVsGeneratorRelativeDeviation": 7.141555125045329e-08,
+          "nativeImageVsApertureRelativeDeviation": -9.042002402370741e-08,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 2.9209740667335282e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 130,
+      "generatorSourceRowIndex": 43,
+      "fixedApertureFlux": [
+        0.09691282734274864,
+        0.1474807821214199,
+        0.09862959198653698
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6571215941615234,
+          "fixedApertureRatio": 0.6571217344301916,
+          "nativeCSVImageRatio": 0.657122,
+          "nativeCSVCatalogRatio": 1.03261,
+          "apertureVsGeneratorRelativeDeviation": 2.1345922807114448e-07,
+          "nativeImageVsApertureRelativeDeviation": 4.041409595867407e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -9.343196333166937e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.668762261028661,
+          "fixedApertureRatio": 0.6687623334227772,
+          "nativeCSVImageRatio": 0.668762,
+          "nativeCSVCatalogRatio": 0.817422,
+          "apertureVsGeneratorRelativeDeviation": 1.0825089935551091e-07,
+          "nativeImageVsApertureRelativeDeviation": -4.985669207480115e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.615919938328773e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 131,
+      "generatorSourceRowIndex": 36,
+      "fixedApertureFlux": [
+        0.11099566891789436,
+        0.16113280318677425,
+        0.10395961999893188
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6888457299297627,
+          "fixedApertureRatio": 0.68884588812891,
+          "nativeCSVImageRatio": 0.690169,
+          "nativeCSVCatalogRatio": 1.082461,
+          "apertureVsGeneratorRelativeDeviation": 2.2965831170118634e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.0019207661595890269,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.0033811119636304e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6451796240863449,
+          "fixedApertureRatio": 0.6451797395867862,
+          "nativeCSVImageRatio": 0.644263,
+          "nativeCSVCatalogRatio": 0.788584,
+          "apertureVsGeneratorRelativeDeviation": 1.7902059679109072e-07,
+          "nativeImageVsApertureRelativeDeviation": -0.001420905726787547,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.9472453554179054e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 132,
+      "generatorSourceRowIndex": 40,
+      "fixedApertureFlux": [
+        0.10059960931539536,
+        0.1572987399995327,
+        0.10943690501153469
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6395448224656461,
+          "fixedApertureRatio": 0.6395449150812919,
+          "nativeCSVImageRatio": 0.639542,
+          "nativeCSVCatalogRatio": 1.004982,
+          "apertureVsGeneratorRelativeDeviation": 1.4481494092777325e-07,
+          "nativeImageVsApertureRelativeDeviation": -4.558055615833112e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.692213784876273e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6957264431178374,
+          "fixedApertureRatio": 0.6957265201988255,
+          "nativeCSVImageRatio": 0.69575,
+          "nativeCSVCatalogRatio": 0.850368,
+          "apertureVsGeneratorRelativeDeviation": 1.107920921672445e-07,
+          "nativeImageVsApertureRelativeDeviation": 3.3748607380479356e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.196081101670579e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 133,
+      "generatorSourceRowIndex": 34,
+      "fixedApertureFlux": [
+        0.11623589135706425,
+        0.17607692442834377,
+        0.11701934970915318
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6601425829888703,
+          "fixedApertureRatio": 0.6601426719284138,
+          "nativeCSVImageRatio": 0.658776,
+          "nativeCSVCatalogRatio": 1.037359,
+          "apertureVsGeneratorRelativeDeviation": 1.3472777826706306e-07,
+          "nativeImageVsApertureRelativeDeviation": -0.0020702675141744953,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -7.630979207862154e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.6645921010210794,
+          "fixedApertureRatio": 0.664592195082186,
+          "nativeCSVImageRatio": 0.665517,
+          "nativeCSVCatalogRatio": 0.812329,
+          "apertureVsGeneratorRelativeDeviation": 1.4153208649503313e-07,
+          "nativeImageVsApertureRelativeDeviation": 0.0013915374340194298,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 6.126639283898783e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 134,
+      "generatorSourceRowIndex": 37,
+      "fixedApertureFlux": [
+        0.10626566968858242,
+        0.17351975291967392,
+        0.13048131205141544
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.612412455518395,
+          "fixedApertureRatio": 0.6124125230732383,
+          "nativeCSVImageRatio": 0.612412,
+          "nativeCSVCatalogRatio": 0.962351,
+          "apertureVsGeneratorRelativeDeviation": 1.1030938829037495e-07,
+          "nativeImageVsApertureRelativeDeviation": -8.541191087729771e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.187712651462558e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.751968024775349,
+          "fixedApertureRatio": 0.7519680604421912,
+          "nativeCSVImageRatio": 0.751969,
+          "nativeCSVCatalogRatio": 0.919113,
+          "apertureVsGeneratorRelativeDeviation": 4.743132819839957e-08,
+          "nativeImageVsApertureRelativeDeviation": 1.249465048092091e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.457726670814566e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 135,
+      "generatorSourceRowIndex": 33,
+      "fixedApertureFlux": [
+        0.10940762050449848,
+        0.18404924124479294,
+        0.1441618949174881
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.5944474684895219,
+          "fixedApertureRatio": 0.5944475498216367,
+          "nativeCSVImageRatio": 0.594448,
+          "nativeCSVCatalogRatio": 0.934114,
+          "apertureVsGeneratorRelativeDeviation": 1.368196840267899e-07,
+          "nativeImageVsApertureRelativeDeviation": 7.573054399134804e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.898682716050537e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7832789607932575,
+          "fixedApertureRatio": 0.7832789417792109,
+          "nativeCSVImageRatio": 0.783279,
+          "nativeCSVCatalogRatio": 0.957382,
+          "apertureVsGeneratorRelativeDeviation": -2.4274936061274843e-08,
+          "nativeImageVsApertureRelativeDeviation": 7.432957271902296e-08,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 4.2877011855235736e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 136,
+      "generatorSourceRowIndex": 29,
+      "fixedApertureFlux": [
+        0.14402998983860016,
+        0.19932203367352486,
+        0.11675398238003254
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7225994059764625,
+          "fixedApertureRatio": 0.7225994396309989,
+          "nativeCSVImageRatio": 0.722599,
+          "nativeCSVCatalogRatio": 1.135502,
+          "apertureVsGeneratorRelativeDeviation": 4.6574265111232194e-08,
+          "nativeImageVsApertureRelativeDeviation": -6.084020756080832e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -9.99745947904973e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.5857555179450847,
+          "fixedApertureRatio": 0.5857555245059719,
+          "nativeCSVImageRatio": 0.585756,
+          "nativeCSVCatalogRatio": 0.715964,
+          "apertureVsGeneratorRelativeDeviation": 1.120072612437184e-08,
+          "nativeImageVsApertureRelativeDeviation": 8.117619181291502e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.6694860953276915e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 137,
+      "generatorSourceRowIndex": 27,
+      "fixedApertureFlux": [
+        0.13602160848677158,
+        0.219591761007905,
+        0.16449865698814392
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6194294130606387,
+          "fixedApertureRatio": 0.6194294715905803,
+          "nativeCSVImageRatio": 0.619708,
+          "nativeCSVCatalogRatio": 0.973375,
+          "apertureVsGeneratorRelativeDeviation": 9.44900908628199e-08,
+          "nativeImageVsApertureRelativeDeviation": 0.00044965314405298606,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.4462527925473978e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7491112291097564,
+          "fixedApertureRatio": 0.7491112427584302,
+          "nativeCSVImageRatio": 0.749657,
+          "nativeCSVCatalogRatio": 0.915608,
+          "apertureVsGeneratorRelativeDeviation": 1.8219822761622595e-08,
+          "nativeImageVsApertureRelativeDeviation": 0.0007285396486109708,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.015449666743386e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 138,
+      "generatorSourceRowIndex": 26,
+      "fixedApertureFlux": [
+        0.1550889015197754,
+        0.23784639313817024,
+        0.16376832500100136
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6520548525253445,
+          "fixedApertureRatio": 0.6520548807720654,
+          "nativeCSVImageRatio": 0.652055,
+          "nativeCSVCatalogRatio": 1.024647,
+          "apertureVsGeneratorRelativeDeviation": 4.331954728264975e-08,
+          "nativeImageVsApertureRelativeDeviation": 1.828495395095331e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.0369704676604918e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6885465367111299,
+          "fixedApertureRatio": 0.6885465986691028,
+          "nativeCSVImageRatio": 0.688547,
+          "nativeCSVCatalogRatio": 0.841601,
+          "apertureVsGeneratorRelativeDeviation": 8.998371159307794e-08,
+          "nativeImageVsApertureRelativeDeviation": 5.828667195562076e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 5.2428776533997024e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 139,
+      "generatorSourceRowIndex": 21,
+      "fixedApertureFlux": [
+        0.21019490621984005,
+        0.33108008094131947,
+        0.23657796531915665
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6348763150456895,
+          "fixedApertureRatio": 0.6348763284768404,
+          "nativeCSVImageRatio": 0.634876,
+          "nativeCSVCatalogRatio": 0.997646,
+          "apertureVsGeneratorRelativeDeviation": 2.1155539320361072e-08,
+          "nativeImageVsApertureRelativeDeviation": -5.173871282515563e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.682009834069742e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7145641677180203,
+          "fixedApertureRatio": 0.7145641762757925,
+          "nativeCSVImageRatio": 0.714564,
+          "nativeCSVCatalogRatio": 0.873387,
+          "apertureVsGeneratorRelativeDeviation": 1.1976212244135809e-08,
+          "nativeImageVsApertureRelativeDeviation": -2.466899382547183e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.5260539894776954e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 140,
+      "generatorSourceRowIndex": 19,
+      "fixedApertureFlux": [
+        0.2323196828365326,
+        0.3645716514438391,
+        0.2640190105885267
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6372400733072129,
+          "fixedApertureRatio": 0.6372401197856729,
+          "nativeCSVImageRatio": 0.63724,
+          "nativeCSVCatalogRatio": 1.001363,
+          "apertureVsGeneratorRelativeDeviation": 7.29371267826906e-08,
+          "nativeImageVsApertureRelativeDeviation": -1.8797572387541095e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.4238444180025844e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7241895678558757,
+          "fixedApertureRatio": 0.7241896333489273,
+          "nativeCSVImageRatio": 0.72419,
+          "nativeCSVCatalogRatio": 0.885175,
+          "apertureVsGeneratorRelativeDeviation": 9.043633664163053e-08,
+          "nativeImageVsApertureRelativeDeviation": 5.062915233722265e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 6.14798323412824e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 141,
+      "generatorSourceRowIndex": 13,
+      "fixedApertureFlux": [
+        0.4057478792965412,
+        0.3895023316144943,
+        0.1571612898260355
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 1.0417085019179377,
+          "fixedApertureRatio": 1.041708473514674,
+          "nativeCSVImageRatio": 1.044819,
+          "nativeCSVCatalogRatio": 1.636983,
+          "apertureVsGeneratorRelativeDeviation": -2.726603809399819e-08,
+          "nativeImageVsApertureRelativeDeviation": 0.002985985584653239,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 7.634215811735956e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.4034925054081039,
+          "fixedApertureRatio": 0.4034925520846026,
+          "nativeCSVImageRatio": 0.401534,
+          "nativeCSVCatalogRatio": 0.493204,
+          "apertureVsGeneratorRelativeDeviation": 1.156812037272914e-07,
+          "nativeImageVsApertureRelativeDeviation": -0.004853998108475532,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 9.427695912989087e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 142,
+      "generatorSourceRowIndex": 17,
+      "fixedApertureFlux": [
+        0.2566231470555067,
+        0.42489651404321194,
+        0.33126746118068695
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6039662055737895,
+          "fixedApertureRatio": 0.6039662331270813,
+          "nativeCSVImageRatio": 0.603966,
+          "nativeCSVCatalogRatio": 0.94908,
+          "apertureVsGeneratorRelativeDeviation": 4.5620585309436024e-08,
+          "nativeImageVsApertureRelativeDeviation": -3.8599356799728923e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.0274703671098173e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7796426848832338,
+          "fixedApertureRatio": 0.7796426900009753,
+          "nativeCSVImageRatio": 0.779644,
+          "nativeCSVCatalogRatio": 0.952913,
+          "apertureVsGeneratorRelativeDeviation": 6.564214061199891e-09,
+          "nativeImageVsApertureRelativeDeviation": 1.680255637070971e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 1.719508964415084e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 143,
+      "generatorSourceRowIndex": 15,
+      "fixedApertureFlux": [
+        0.3938642218708992,
+        0.476781003177166,
+        0.22418450564146042
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.8260904021245458,
+          "fixedApertureRatio": 0.8260904256802868,
+          "nativeCSVImageRatio": 0.82609,
+          "nativeCSVCatalogRatio": 1.298141,
+          "apertureVsGeneratorRelativeDeviation": 2.8514725469719338e-08,
+          "nativeImageVsApertureRelativeDeviation": -5.152950253162203e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -8.169224783305395e-07
+        },
+        "21": {
+          "generatorKnownRatio": 0.47020430850072825,
+          "fixedApertureRatio": 0.4702043582851312,
+          "nativeCSVImageRatio": 0.470204,
+          "nativeCSVCatalogRatio": 0.574739,
+          "apertureVsGeneratorRelativeDeviation": 1.0587823640051397e-07,
+          "nativeImageVsApertureRelativeDeviation": -7.61977478225262e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 7.803309882192799e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 144,
+      "generatorSourceRowIndex": 12,
+      "fixedApertureFlux": [
+        0.35800731740891933,
+        0.7122344337403774,
+        0.7155587412416935
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.5026537528048167,
+          "fixedApertureRatio": 0.5026537618081796,
+          "nativeCSVImageRatio": 0.502654,
+          "nativeCSVCatalogRatio": 0.78987,
+          "apertureVsGeneratorRelativeDeviation": 1.791165948894502e-08,
+          "nativeImageVsApertureRelativeDeviation": 4.7386857238151947e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -1.8317480412699538e-05
+        },
+        "21": {
+          "generatorKnownRatio": 1.0046674355838892,
+          "fixedApertureRatio": 1.004667434406194,
+          "nativeCSVImageRatio": 1.004667,
+          "nativeCSVCatalogRatio": 1.227973,
+          "apertureVsGeneratorRelativeDeviation": -1.1722237625022558e-09,
+          "nativeImageVsApertureRelativeDeviation": -4.323880512524525e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.757087465539044e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 145,
+      "generatorSourceRowIndex": 9,
+      "fixedApertureFlux": [
+        0.5069343410432339,
+        0.7701794281601906,
+        0.5338664092123508
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.658202897950897,
+          "fixedApertureRatio": 0.6582029102675486,
+          "nativeCSVImageRatio": 0.658212,
+          "nativeCSVCatalogRatio": 1.034333,
+          "apertureVsGeneratorRelativeDeviation": 1.8712545291066363e-08,
+          "nativeImageVsApertureRelativeDeviation": 1.3809924431562592e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 1.3690520111575566e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.6931714838112306,
+          "fixedApertureRatio": 0.6931714736754969,
+          "nativeCSVImageRatio": 0.693164,
+          "nativeCSVCatalogRatio": 0.847266,
+          "apertureVsGeneratorRelativeDeviation": -1.4622260069430126e-08,
+          "nativeImageVsApertureRelativeDeviation": -1.0781856698893755e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 6.658172397955298e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 146,
+      "generatorSourceRowIndex": 7,
+      "fixedApertureFlux": [
+        0.7063357718288898,
+        1.1583590731024742,
+        0.9113417379558086
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6097727135253952,
+          "fixedApertureRatio": 0.6097727278442994,
+          "nativeCSVImageRatio": 0.609013,
+          "nativeCSVCatalogRatio": 0.958226,
+          "apertureVsGeneratorRelativeDeviation": 2.348236294302808e-08,
+          "nativeImageVsApertureRelativeDeviation": -0.0012459196838552344,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 1.2247666418829795e-05
+        },
+        "21": {
+          "generatorKnownRatio": 0.7867523540560041,
+          "fixedApertureRatio": 0.7867523629913216,
+          "nativeCSVImageRatio": 0.788061,
+          "nativeCSVCatalogRatio": 0.961645,
+          "apertureVsGeneratorRelativeDeviation": 1.1357217388763274e-08,
+          "nativeImageVsApertureRelativeDeviation": 0.0016633404235391058,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 6.113803054086375e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 147,
+      "generatorSourceRowIndex": 6,
+      "fixedApertureFlux": [
+        0.9130131416022778,
+        1.7221184261143208,
+        1.6345737781375647
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.5301685959522339,
+          "fixedApertureRatio": 0.5301686154432149,
+          "nativeCSVImageRatio": 0.530169,
+          "nativeCSVCatalogRatio": 0.833116,
+          "apertureVsGeneratorRelativeDeviation": 3.676374116245995e-08,
+          "nativeImageVsApertureRelativeDeviation": 7.253480758251385e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": -7.297074055889752e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.9491645449978656,
+          "fixedApertureRatio": 0.9491645599691502,
+          "nativeCSVImageRatio": 0.949165,
+          "nativeCSVCatalogRatio": 1.16013,
+          "apertureVsGeneratorRelativeDeviation": 1.5773118144934983e-08,
+          "nativeImageVsApertureRelativeDeviation": 4.6359806127327374e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.44805645970947e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 148,
+      "generatorSourceRowIndex": 4,
+      "fixedApertureFlux": [
+        1.2048013601452112,
+        1.9781441148370504,
+        1.5425313394516706
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.6090564103570617,
+          "fixedApertureRatio": 0.6090564135891872,
+          "nativeCSVImageRatio": 0.609056,
+          "nativeCSVCatalogRatio": 0.957097,
+          "apertureVsGeneratorRelativeDeviation": 5.306775241464834e-09,
+          "nativeImageVsApertureRelativeDeviation": -6.790654820676423e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 8.729758976366853e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.7797871374111814,
+          "fixedApertureRatio": 0.779787138804463,
+          "nativeCSVImageRatio": 0.779787,
+          "nativeCSVCatalogRatio": 0.953146,
+          "apertureVsGeneratorRelativeDeviation": 1.7867460844200878e-09,
+          "nativeImageVsApertureRelativeDeviation": -1.7800301665982232e-07,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 7.64181129528918e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 149,
+      "generatorSourceRowIndex": 1,
+      "fixedApertureFlux": [
+        2.888193391263485,
+        3.2953250519931316,
+        1.410035490989685
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.876451742815002,
+          "fixedApertureRatio": 0.876451744727459,
+          "nativeCSVImageRatio": 0.876418,
+          "nativeCSVCatalogRatio": 1.377293,
+          "apertureVsGeneratorRelativeDeviation": 2.1820447670961585e-09,
+          "nativeImageVsApertureRelativeDeviation": -3.850152351458913e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 8.487635788867465e-06
+        },
+        "21": {
+          "generatorKnownRatio": 0.4278896458195631,
+          "fixedApertureRatio": 0.4278896523840174,
+          "nativeCSVImageRatio": 0.427888,
+          "nativeCSVCatalogRatio": 0.523012,
+          "apertureVsGeneratorRelativeDeviation": 1.5341465653406772e-08,
+          "nativeImageVsApertureRelativeDeviation": -3.861705951901939e-06,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 6.838976271539288e-05
+        }
+      }
+    },
+    {
+      "csvRowIndex": 150,
+      "generatorSourceRowIndex": 0,
+      "fixedApertureFlux": [
+        3.336794089525938,
+        4.335150236263871,
+        2.241496028378606
+      ],
+      "ratios": {
+        "01": {
+          "generatorKnownRatio": 0.7697066769127017,
+          "fixedApertureRatio": 0.769706678585991,
+          "nativeCSVImageRatio": 0.769783,
+          "nativeCSVCatalogRatio": 1.20954,
+          "apertureVsGeneratorRelativeDeviation": 2.173931035187593e-09,
+          "nativeImageVsApertureRelativeDeviation": 9.915649185909814e-05,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 7.740800345157339e-07
+        },
+        "21": {
+          "generatorKnownRatio": 0.51705152363694,
+          "fixedApertureRatio": 0.5170515221429505,
+          "nativeCSVImageRatio": 0.51695,
+          "nativeCSVCatalogRatio": 0.631976,
+          "apertureVsGeneratorRelativeDeviation": -2.8894402426260513e-09,
+          "nativeImageVsApertureRelativeDeviation": -0.00019634821406133707,
+          "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": 3.819559450057852e-05
+        }
+      }
+    }
+  ],
+  "summary": {
+    "01": {
+      "apertureVsGeneratorRelativeDeviation": {
+        "maxAbsolute": 4.337208721505448e-06,
+        "median": 3.496931750834875e-07
+      },
+      "nativeImageVsApertureRelativeDeviation": {
+        "maxAbsolute": 0.13361002143487766,
+        "median": -4.336812127192502e-07
+      },
+      "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": {
+        "maxAbsolute": 3.050640396806692e-05,
+        "median": -1.1975895170546202e-05
+      }
+    },
+    "21": {
+      "apertureVsGeneratorRelativeDeviation": {
+        "maxAbsolute": 3.6100383133952363e-06,
+        "median": 4.0410279456004616e-07
+      },
+      "nativeImageVsApertureRelativeDeviation": {
+        "maxAbsolute": 1.7733443134746008,
+        "median": -1.443438416570686e-07
+      },
+      "nativeCatalogVsGeneratorSpectralRatioRelativeDeviation": {
+        "maxAbsolute": 0.00011018905081994212,
+        "median": 4.736391080362168e-05
+      }
+    }
+  },
+  "nativeExecutions": 0,
+  "independentNoiseFieldsAdded": 0,
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "limits": [
+    "Post hoc diagnostic on noiseless point-sampled generator; no frozen heldout acceptance or physical absolute flux validation.",
+    "Ratios compared on same source identities with rounded-coordinate association; no unique Gaia source IDs.",
+    "Native CSV deviations do not identify PSF model, support, background or fitting failure cause.",
+    "Known background/aperture is an oracle diagnostic, not an admitted real-image measurement adapter."
+  ]
+}

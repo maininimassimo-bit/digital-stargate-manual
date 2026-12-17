@@ -1,0 +1,24 @@
+{
+  "schema": "BKL046_XDRZ_DQ_GUI_REPLICA_V1",
+  "runsIdentical": true,
+  "cases": [
+    {
+      "case": "positive",
+      "originalWindowCaptured": true,
+      "receiptMarkerMatched": true,
+      "normalExitOnOriginalHandle": true,
+      "foreignWindowSurvived": true,
+      "reservationReleasedAfterExit": true
+    },
+    {
+      "case": "foreign_marker",
+      "foreignMarkerRejected": true,
+      "closeSent": false,
+      "reservationRetained": true
+    }
+  ],
+  "scope": "WinForms real window and Node numerical simulation; isolated R4, no actual PJSR execution",
+  "canonicalRecordsByteIdentical": true,
+  "canonicalAdmission": false,
+  "nativeExecutions": 0
+}

@@ -1,0 +1,9 @@
+# BKL-046 · Ingressi PixInsight per il confronto Drizzle di N11B
+
+Il pacchetto fissa due pose F660N, due fasi e pixfrac 0,7 e 1, per un totale di otto confronti. Ogni confronto definisce una ricostruzione di riferimento, una con mappa traslata verso il centro misurato e l'apertura fisica equivalente sulla prima griglia. Il piano conserva le matrici in entrambe le direzioni, il centro dell'apertura, la scala di conversione XISF e la normalizzazione rispetto al rivelatore.
+
+Le due pose sono codificate in XISF Float32 con un piedistallo di 0,5. I 31 fotositi esclusi dalle maschere DQ sono rappresentati con il bit di esclusione 0x04 nei file XDRZ monocromatici, con la stessa convenzione di prova del testimone di Orione. Per ogni posa affianchiamo al ritaglio quieto un controllo con una perturbazione limitata ai fotositi esclusi. Il motore offline produce lo stesso risultato dopo aver applicato la maschera ai due ingressi.
+
+Rispetto al WCS completo, l'approssimazione affine cambia il contrasto di al massimo 0,00324 punti percentuali. La codifica Float32 cambia il contrasto di al massimo 0,0000086 punti percentuali. Le due ricostruzioni del pacchetto controllano tutti i 22 membri e riproducono gli stessi risultati. Lo ZIP è archiviato su H: con SHA-256 38927ba9095fc6787806bfea3a01e0bc6a3d834ff8ad1b7ba50f161e8191039c.
+
+Le matrici XDRZ sono candidate per la convenzione di PixInsight 1.9.6 build 1719. Prima del confronto scientifico la prova nativa deve verificare con il testimone sintetico direzione, origine, supporto dei pixel e normalizzazione dei pesi. Il pacchetto contiene ingressi e oracoli numerici per la revisione. Non avvia PixInsight e non richiede ammissione.

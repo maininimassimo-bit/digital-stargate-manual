@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_CFA_CONSTANT_FIELD_CONTRACT_NOT_GENERAL_VALIDATION",
+  "verification": {
+    "file": "Verifica-Debayer-constant-native-v1.json",
+    "sha256": "811cc2f3891fe4678ed137d565f9632a35e1c729a2c857d073e66d399e70d9a0"
+  },
+  "design": "64x64 monochrome Float64 mosaic, values R=.125 G=.25 B=.5 exactly binary representable; RGGB/BGGR/GBRG/GRBG x SuperPixel/Bilinear/VNG plus RGGB input intentionally interpreted as BGGR under Bilinear. FBDD and noise/signal evaluation disabled.",
+  "findings": [
+    "Twelve correct-pattern cases return exact constant RGB channels at every output pixel including borders.",
+    "SuperPixel returns32x32, Bilinear andVNG64x64; all returnedRGB products are32bit despite64bit input. These exactly representable values do not measure general quantization error.",
+    "Wrong-pattern control returns exact R/B swap; finite samples, successful save and exact reopen do not detect this physical interpretation error.",
+    "Input samples unchanged; process exports and History saved."
+  ],
+  "limitations": [
+    "One constant spectral scene in four CFA encodings, not13independent scenes.",
+    "No spatial frequency, edges, noise, spectral cross-talk, CFAauto metadata/crop offsets, odddimensions, raw camera calibration or drizzle tested.",
+    "No detector fullwell/QE/filter forward model. Constants are analytic channel-sampling fixtures, not astronomical image synthesis.",
+    "Partial publicsource reading does not validate installedalgorithm or fullmethod implementations."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-Debayer-constant-native-v1.zip"
+}

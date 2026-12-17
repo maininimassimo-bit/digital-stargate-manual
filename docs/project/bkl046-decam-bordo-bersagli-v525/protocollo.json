@@ -1,0 +1,28 @@
+{
+  "schema": "BKL046_DECAM_S12_RAW_TO_INSTCAL_EDGE_TARGET_CONTROL_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "sourceCodeSha256": "f54563ccf731e16d0279ef46b1df2c4a88c46b21a3fb32078e2f53b4e41c19e2",
+  "sourceResultSha256": "0b87a4396d94e96438a007eb4511ef2e7d9fafc3f51e2efd6322bc598e904556",
+  "sourceAcquisitionSha256": "0b6e458418324b60f82adde32ccd98b24cd9a6851b21321bd895718f0713524d",
+  "expectedGeometry": {
+    "dx": 1,
+    "dy": 1,
+    "flipX": false,
+    "flipY": false
+  },
+  "bandsAlongArrayNormals": [
+    [
+      1,
+      16
+    ],
+    [
+      16,
+      64
+    ]
+  ],
+  "method": "Apply the same full-tangent v524 edge estimator and pass criteria unchanged to the three fixed v519 target exposures. Now test the counterpart of each previously verified reference image. Preserve limitations for corners and the external pixel.",
+  "minPoints": 100,
+  "minScore": 0.35,
+  "minMargin": 0.1,
+  "instcalReceiptSha256": "95be935b891b20aaa8f2c5ed5d400be6490ab5590ea91d4e60620ef389efeafe"
+}

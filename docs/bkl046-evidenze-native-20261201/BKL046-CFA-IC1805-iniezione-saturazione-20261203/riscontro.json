@@ -1,0 +1,5442 @@
+{
+  "schema": "BKL046_IC1805_CFA_ADAPTIVE_SATURATION_MASK_INJECTION_V1",
+  "baselineMatched": true,
+  "rawThresholdAdu": 15700,
+  "sigmaPixels": 0.7,
+  "apertureRadiusPixels": 8,
+  "calibration": "A",
+  "fixedMaskUsesCounterfactualUnclippedSamples": true,
+  "simulatesBlooming": false,
+  "summary": [
+    {
+      "peak": 500.0,
+      "cases": 128,
+      "measured": 128,
+      "newlyMaskedCases": 0,
+      "newlyMaskedSamples": 0,
+      "measuredChangedMask": 0,
+      "methods": {
+        "bilinear": {
+          "fixedMedian": 0.9997662740825822,
+          "recomputedMedian": 0.9997662740825822,
+          "medianDifferencePoints": 0.0
+        },
+        "drop1Matched": {
+          "fixedMedian": 0.9994626161807239,
+          "recomputedMedian": 0.9994626161807239,
+          "medianDifferencePoints": 0.0
+        },
+        "drop07Matched": {
+          "fixedMedian": 0.9992123186488852,
+          "recomputedMedian": 0.9992123186488852,
+          "medianDifferencePoints": 0.0
+        }
+      }
+    },
+    {
+      "peak": 30000.0,
+      "cases": 128,
+      "measured": 128,
+      "newlyMaskedCases": 128,
+      "newlyMaskedSamples": 2285,
+      "measuredChangedMask": 128,
+      "methods": {
+        "bilinear": {
+          "fixedMedian": 0.9997662740825826,
+          "recomputedMedian": 0.8522460533056003,
+          "medianDifferencePoints": -15.473370488494698
+        },
+        "drop1Matched": {
+          "fixedMedian": 0.9994626161807227,
+          "recomputedMedian": 0.7323446048955841,
+          "medianDifferencePoints": -26.627805157516903
+        },
+        "drop07Matched": {
+          "fixedMedian": 0.9992123186488853,
+          "recomputedMedian": 0.7506885966147954,
+          "medianDifferencePoints": -24.595583935575416
+        }
+      }
+    }
+  ],
+  "rows": [
+    {
+      "star": 39,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0093966585402792,
+          "drop1Matched": 1.0120630435828848,
+          "drop07Matched": 1.0139609130390876
+        },
+        "recomputed": {
+          "bilinear": 1.0093966585402792,
+          "drop1Matched": 1.0120630435828848,
+          "drop07Matched": 1.0139609130390876
+        }
+      }
+    },
+    {
+      "star": 39,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 17,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0093966585402796,
+          "drop1Matched": 1.0120630435828848,
+          "drop07Matched": 1.0139609130390876
+        },
+        "recomputed": {
+          "bilinear": 0.8532013069126871,
+          "drop1Matched": 0.7558211622171189,
+          "drop07Matched": 0.7686198240790666
+        }
+      }
+    },
+    {
+      "star": 39,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9913819568448473,
+          "drop1Matched": 0.9884750218976485,
+          "drop07Matched": 0.9863283322211243
+        },
+        "recomputed": {
+          "bilinear": 0.9913819568448473,
+          "drop1Matched": 0.9884750218976485,
+          "drop07Matched": 0.9863283322211243
+        }
+      }
+    },
+    {
+      "star": 39,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 15,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.991381956844848,
+          "drop1Matched": 0.9884750218976478,
+          "drop07Matched": 0.9863283322211241
+        },
+        "recomputed": {
+          "bilinear": 0.883787903141581,
+          "drop1Matched": 0.8034061153986736,
+          "drop07Matched": 0.8234694593458076
+        }
+      }
+    },
+    {
+      "star": 39,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0053632139227235,
+          "drop1Matched": 1.0081138028227574,
+          "drop07Matched": 1.0101300029018991
+        },
+        "recomputed": {
+          "bilinear": 1.0053632139227235,
+          "drop1Matched": 1.0081138028227574,
+          "drop07Matched": 1.0101300029018991
+        }
+      }
+    },
+    {
+      "star": 39,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 19,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.005363213922722,
+          "drop1Matched": 1.0081138028227556,
+          "drop07Matched": 1.0101300029018998
+        },
+        "recomputed": {
+          "bilinear": 0.8879096010303359,
+          "drop1Matched": 0.7578765419126399,
+          "drop07Matched": 0.7712174748316551
+        }
+      }
+    },
+    {
+      "star": 39,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9938581706921464,
+          "drop1Matched": 0.9913481316911508,
+          "drop07Matched": 0.9895807518277333
+        },
+        "recomputed": {
+          "bilinear": 0.9938581706921464,
+          "drop1Matched": 0.9913481316911508,
+          "drop07Matched": 0.9895807518277333
+        }
+      }
+    },
+    {
+      "star": 39,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 18,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9938581706921485,
+          "drop1Matched": 0.9913481316911507,
+          "drop07Matched": 0.989580751827733
+        },
+        "recomputed": {
+          "bilinear": 0.8384544649805621,
+          "drop1Matched": 0.7259646325878591,
+          "drop07Matched": 0.7494513895874209
+        }
+      }
+    },
+    {
+      "star": 45,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9925525828127101,
+          "drop1Matched": 0.9999301076468051,
+          "drop07Matched": 1.0053247191689285
+        },
+        "recomputed": {
+          "bilinear": 0.9925525828127101,
+          "drop1Matched": 0.9999301076468051,
+          "drop07Matched": 1.0053247191689285
+        }
+      }
+    },
+    {
+      "star": 45,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 24,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9925525828127116,
+          "drop1Matched": 0.9999301076468052,
+          "drop07Matched": 1.0053247191689278
+        },
+        "recomputed": {
+          "bilinear": 0.7988961093945837,
+          "drop1Matched": 0.6459805815745105,
+          "drop07Matched": 0.6689993758880924
+        }
+      }
+    },
+    {
+      "star": 45,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0270071487449628,
+          "drop1Matched": 1.0194011101860383,
+          "drop07Matched": 1.0149185292592202
+        },
+        "recomputed": {
+          "bilinear": 1.0270071487449628,
+          "drop1Matched": 1.0194011101860383,
+          "drop07Matched": 1.0149185292592202
+        }
+      }
+    },
+    {
+      "star": 45,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 28,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0270071487449617,
+          "drop1Matched": 1.0194011101860376,
+          "drop07Matched": 1.014918529259227
+        },
+        "recomputed": {
+          "bilinear": 0.7306307609122972,
+          "drop1Matched": 0.5573709001198062,
+          "drop07Matched": 0.5902471120463337
+        }
+      }
+    },
+    {
+      "star": 45,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9735417138267869,
+          "drop1Matched": 0.980920717672566,
+          "drop07Matched": 0.9852764696890098
+        },
+        "recomputed": {
+          "bilinear": 0.9735417138267869,
+          "drop1Matched": 0.980920717672566,
+          "drop07Matched": 0.9852764696890098
+        }
+      }
+    },
+    {
+      "star": 45,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 25,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.973541713826791,
+          "drop1Matched": 0.9809207176725617,
+          "drop07Matched": 0.9852764696890184
+        },
+        "recomputed": {
+          "bilinear": 0.7368123420698147,
+          "drop1Matched": 0.608154432438519,
+          "drop07Matched": 0.6252967912065005
+        }
+      }
+    },
+    {
+      "star": 45,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0068985546155402,
+          "drop1Matched": 0.9997480644875417,
+          "drop07Matched": 0.9944802818699019
+        },
+        "recomputed": {
+          "bilinear": 1.0068985546155402,
+          "drop1Matched": 0.9997480644875417,
+          "drop07Matched": 0.9944802818699019
+        }
+      }
+    },
+    {
+      "star": 45,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 35,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0068985546155336,
+          "drop1Matched": 0.9997480644875402,
+          "drop07Matched": 0.9944802818698983
+        },
+        "recomputed": {
+          "bilinear": 0.6106603159407009,
+          "drop1Matched": 0.46527687311871585,
+          "drop07Matched": 0.506145647232001
+        }
+      }
+    },
+    {
+      "star": 46,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0134866775422156,
+          "drop1Matched": 1.0160633024605454,
+          "drop07Matched": 1.0172064777848642
+        },
+        "recomputed": {
+          "bilinear": 1.0134866775422156,
+          "drop1Matched": 1.0160633024605454,
+          "drop07Matched": 1.0172064777848642
+        }
+      }
+    },
+    {
+      "star": 46,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 21,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0134866775422153,
+          "drop1Matched": 1.0160633024605426,
+          "drop07Matched": 1.0172064777848635
+        },
+        "recomputed": {
+          "bilinear": 0.8152740957459732,
+          "drop1Matched": 0.6693498366545055,
+          "drop07Matched": 0.7130051678475593
+        }
+      }
+    },
+    {
+      "star": 46,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9742748273035671,
+          "drop1Matched": 0.9728994609000561,
+          "drop07Matched": 0.9717105738189485
+        },
+        "recomputed": {
+          "bilinear": 0.9742748273035671,
+          "drop1Matched": 0.9728994609000561,
+          "drop07Matched": 0.9717105738189485
+        }
+      }
+    },
+    {
+      "star": 46,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 19,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9742748273035685,
+          "drop1Matched": 0.9728994609000563,
+          "drop07Matched": 0.9717105738189488
+        },
+        "recomputed": {
+          "bilinear": 0.7902093207110703,
+          "drop1Matched": 0.6597699863142614,
+          "drop07Matched": 0.6915344001150451
+        }
+      }
+    },
+    {
+      "star": 46,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0271507865417977,
+          "drop1Matched": 1.0286580796998794,
+          "drop07Matched": 1.0300128732733524
+        },
+        "recomputed": {
+          "bilinear": 1.0271507865417977,
+          "drop1Matched": 1.0286580796998794,
+          "drop07Matched": 1.0300128732733524
+        }
+      }
+    },
+    {
+      "star": 46,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 24,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0271507865417957,
+          "drop1Matched": 1.028658079699882,
+          "drop07Matched": 1.0300128732733516
+        },
+        "recomputed": {
+          "bilinear": 0.7818244973657716,
+          "drop1Matched": 0.5964441384190913,
+          "drop07Matched": 0.6280564601028752
+        }
+      }
+    },
+    {
+      "star": 46,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9850877086124169,
+          "drop1Matched": 0.9823791569347003,
+          "drop07Matched": 0.9810700751147731
+        },
+        "recomputed": {
+          "bilinear": 0.9850877086124169,
+          "drop1Matched": 0.9823791569347003,
+          "drop07Matched": 0.9810700751147731
+        }
+      }
+    },
+    {
+      "star": 46,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 21,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9850877086124195,
+          "drop1Matched": 0.9823791569346979,
+          "drop07Matched": 0.9810700751147741
+        },
+        "recomputed": {
+          "bilinear": 0.8157885153591893,
+          "drop1Matched": 0.664794947568544,
+          "drop07Matched": 0.7070349670726364
+        }
+      }
+    },
+    {
+      "star": 47,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0079218437918989,
+          "drop1Matched": 1.0073888196319383,
+          "drop07Matched": 1.007726795080089
+        },
+        "recomputed": {
+          "bilinear": 1.0079218437918989,
+          "drop1Matched": 1.0073888196319383,
+          "drop07Matched": 1.007726795080089
+        }
+      }
+    },
+    {
+      "star": 47,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 18,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.007921843791899,
+          "drop1Matched": 1.0073888196319394,
+          "drop07Matched": 1.0077267950800892
+        },
+        "recomputed": {
+          "bilinear": 0.880923213836335,
+          "drop1Matched": 0.7799626968449117,
+          "drop07Matched": 0.8061778440317408
+        }
+      }
+    },
+    {
+      "star": 47,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9599494806747092,
+          "drop1Matched": 0.9582186322759624,
+          "drop07Matched": 0.9586517562790883
+        },
+        "recomputed": {
+          "bilinear": 0.9599494806747092,
+          "drop1Matched": 0.9582186322759624,
+          "drop07Matched": 0.9586517562790883
+        }
+      }
+    },
+    {
+      "star": 47,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 14,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9599494806747085,
+          "drop1Matched": 0.9582186322759632,
+          "drop07Matched": 0.9586517562790884
+        },
+        "recomputed": {
+          "bilinear": 0.8529377447444147,
+          "drop1Matched": 0.7786283493038939,
+          "drop07Matched": 0.7979701126610032
+        }
+      }
+    },
+    {
+      "star": 47,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.041792182126189,
+          "drop1Matched": 1.043655872111704,
+          "drop07Matched": 1.0432187523272909
+        },
+        "recomputed": {
+          "bilinear": 1.041792182126189,
+          "drop1Matched": 1.043655872111704,
+          "drop07Matched": 1.0432187523272909
+        }
+      }
+    },
+    {
+      "star": 47,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 24,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0417921821261902,
+          "drop1Matched": 1.0436558721117037,
+          "drop07Matched": 1.0432187523272907
+        },
+        "recomputed": {
+          "bilinear": 0.8407848386503582,
+          "drop1Matched": 0.6889353036638044,
+          "drop07Matched": 0.7233656228598253
+        }
+      }
+    },
+    {
+      "star": 47,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9903364934072005,
+          "drop1Matched": 0.990736675973601,
+          "drop07Matched": 0.9904026963025265
+        },
+        "recomputed": {
+          "bilinear": 0.9903364934072005,
+          "drop1Matched": 0.990736675973601,
+          "drop07Matched": 0.9904026963025265
+        }
+      }
+    },
+    {
+      "star": 47,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 21,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9903364934072013,
+          "drop1Matched": 0.9907366759736007,
+          "drop07Matched": 0.990402696302527
+        },
+        "recomputed": {
+          "bilinear": 0.8425924141664642,
+          "drop1Matched": 0.7203225618381635,
+          "drop07Matched": 0.7480036085088962
+        }
+      }
+    },
+    {
+      "star": 48,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0283651950709611,
+          "drop1Matched": 1.0201791188735194,
+          "drop07Matched": 1.0170161725107818
+        },
+        "recomputed": {
+          "bilinear": 1.0283651950709611,
+          "drop1Matched": 1.0201791188735194,
+          "drop07Matched": 1.0170161725107818
+        }
+      }
+    },
+    {
+      "star": 48,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 17,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0283651950709611,
+          "drop1Matched": 1.0201791188735194,
+          "drop07Matched": 1.0170161725107814
+        },
+        "recomputed": {
+          "bilinear": 0.8708222427265553,
+          "drop1Matched": 0.7572773663734141,
+          "drop07Matched": 0.7785766742746113
+        }
+      }
+    },
+    {
+      "star": 48,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.961735199656111,
+          "drop1Matched": 0.9577937773722193,
+          "drop07Matched": 0.957875541767159
+        },
+        "recomputed": {
+          "bilinear": 0.961735199656111,
+          "drop1Matched": 0.9577937773722193,
+          "drop07Matched": 0.957875541767159
+        }
+      }
+    },
+    {
+      "star": 48,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 10,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9617351996561105,
+          "drop1Matched": 0.9577937773722196,
+          "drop07Matched": 0.9578755417671595
+        },
+        "recomputed": {
+          "bilinear": 0.8656150907869367,
+          "drop1Matched": 0.8082967751090908,
+          "drop07Matched": 0.8251681709663735
+        }
+      }
+    },
+    {
+      "star": 48,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.039380995002596,
+          "drop1Matched": 1.0436959658970435,
+          "drop07Matched": 1.0438993684314632
+        },
+        "recomputed": {
+          "bilinear": 1.039380995002596,
+          "drop1Matched": 1.0436959658970435,
+          "drop07Matched": 1.0438993684314632
+        }
+      }
+    },
+    {
+      "star": 48,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 18,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0393809950025965,
+          "drop1Matched": 1.043695965897042,
+          "drop07Matched": 1.0438993684314632
+        },
+        "recomputed": {
+          "bilinear": 0.8675543068417679,
+          "drop1Matched": 0.7354129929628437,
+          "drop07Matched": 0.7583649996709052
+        }
+      }
+    },
+    {
+      "star": 48,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9705186102703292,
+          "drop1Matched": 0.978331137850241,
+          "drop07Matched": 0.9812089172791477
+        },
+        "recomputed": {
+          "bilinear": 0.9705186102703292,
+          "drop1Matched": 0.978331137850241,
+          "drop07Matched": 0.9812089172791477
+        }
+      }
+    },
+    {
+      "star": 48,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 14,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.970518610270329,
+          "drop1Matched": 0.9783311378502414,
+          "drop07Matched": 0.9812089172791478
+        },
+        "recomputed": {
+          "bilinear": 0.8590218353711673,
+          "drop1Matched": 0.7732759430848851,
+          "drop07Matched": 0.7978996858817383
+        }
+      }
+    },
+    {
+      "star": 53,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9676524155670151,
+          "drop1Matched": 0.9722544866309035,
+          "drop07Matched": 0.9784446635522692
+        },
+        "recomputed": {
+          "bilinear": 0.9676524155670151,
+          "drop1Matched": 0.9722544866309035,
+          "drop07Matched": 0.9784446635522692
+        }
+      }
+    },
+    {
+      "star": 53,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 10,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9676524155670148,
+          "drop1Matched": 0.9722544866309034,
+          "drop07Matched": 0.9784446635522691
+        },
+        "recomputed": {
+          "bilinear": 0.8724629360265782,
+          "drop1Matched": 0.8084271285562514,
+          "drop07Matched": 0.820872708144636
+        }
+      }
+    },
+    {
+      "star": 53,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.99897256756307,
+          "drop1Matched": 0.9972677883977067,
+          "drop07Matched": 0.9957467024355134
+        },
+        "recomputed": {
+          "bilinear": 0.99897256756307,
+          "drop1Matched": 0.9972677883977067,
+          "drop07Matched": 0.9957467024355134
+        }
+      }
+    },
+    {
+      "star": 53,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 17,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9989725675630702,
+          "drop1Matched": 0.9972677883977062,
+          "drop07Matched": 0.9957467024355134
+        },
+        "recomputed": {
+          "bilinear": 0.8314166405238859,
+          "drop1Matched": 0.7281332849442256,
+          "drop07Matched": 0.7504189864868096
+        }
+      }
+    },
+    {
+      "star": 53,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0015635882038596,
+          "drop1Matched": 1.0033466835379061,
+          "drop07Matched": 1.0049842376786724
+        },
+        "recomputed": {
+          "bilinear": 1.0015635882038596,
+          "drop1Matched": 1.0033466835379061,
+          "drop07Matched": 1.0049842376786724
+        }
+      }
+    },
+    {
+      "star": 53,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 15,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0015635882038607,
+          "drop1Matched": 1.003346683537906,
+          "drop07Matched": 1.0049842376786726
+        },
+        "recomputed": {
+          "bilinear": 0.8461900855112116,
+          "drop1Matched": 0.7448092091082936,
+          "drop07Matched": 0.7828569289452728
+        }
+      }
+    },
+    {
+      "star": 53,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0318114286660534,
+          "drop1Matched": 1.0271310414275037,
+          "drop07Matched": 1.020824396324326
+        },
+        "recomputed": {
+          "bilinear": 1.0318114286660534,
+          "drop1Matched": 1.0271310414275037,
+          "drop07Matched": 1.020824396324326
+        }
+      }
+    },
+    {
+      "star": 53,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 16,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.031811428666054,
+          "drop1Matched": 1.027131041427503,
+          "drop07Matched": 1.0208243963243264
+        },
+        "recomputed": {
+          "bilinear": 0.8724087287850567,
+          "drop1Matched": 0.7544117510268595,
+          "drop07Matched": 0.7786530295763994
+        }
+      }
+    },
+    {
+      "star": 54,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0325874919124223,
+          "drop1Matched": 1.0287479014025007,
+          "drop07Matched": 1.024987939806118
+        },
+        "recomputed": {
+          "bilinear": 1.0325874919124223,
+          "drop1Matched": 1.0287479014025007,
+          "drop07Matched": 1.024987939806118
+        }
+      }
+    },
+    {
+      "star": 54,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 17,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0325874919124225,
+          "drop1Matched": 1.0287479014025005,
+          "drop07Matched": 1.0249879398061175
+        },
+        "recomputed": {
+          "bilinear": 0.8790655381192265,
+          "drop1Matched": 0.7745497683532617,
+          "drop07Matched": 0.8018803085295971
+        }
+      }
+    },
+    {
+      "star": 54,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.001663662882786,
+          "drop1Matched": 1.009140085383627,
+          "drop07Matched": 1.0162615618256607
+        },
+        "recomputed": {
+          "bilinear": 1.001663662882786,
+          "drop1Matched": 1.009140085383627,
+          "drop07Matched": 1.0162615618256607
+        }
+      }
+    },
+    {
+      "star": 54,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 17,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0016636628827862,
+          "drop1Matched": 1.0091400853836265,
+          "drop07Matched": 1.0162615618256612
+        },
+        "recomputed": {
+          "bilinear": 0.844709009275022,
+          "drop1Matched": 0.7286451239798272,
+          "drop07Matched": 0.7282850001517281
+        }
+      }
+    },
+    {
+      "star": 54,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0002463605988472,
+          "drop1Matched": 0.9928517548857788,
+          "drop07Matched": 0.9858353391721588
+        },
+        "recomputed": {
+          "bilinear": 1.0002463605988472,
+          "drop1Matched": 0.9928517548857788,
+          "drop07Matched": 0.9858353391721588
+        }
+      }
+    },
+    {
+      "star": 54,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 16,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0002463605988465,
+          "drop1Matched": 0.992851754885779,
+          "drop07Matched": 0.985835339172159
+        },
+        "recomputed": {
+          "bilinear": 0.8445443172090854,
+          "drop1Matched": 0.7544941157291346,
+          "drop07Matched": 0.7792217026690087
+        }
+      }
+    },
+    {
+      "star": 54,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.963668426888334,
+          "drop1Matched": 0.9692833268595917,
+          "drop07Matched": 0.9729192967057957
+        },
+        "recomputed": {
+          "bilinear": 0.963668426888334,
+          "drop1Matched": 0.9692833268595917,
+          "drop07Matched": 0.9729192967057957
+        }
+      }
+    },
+    {
+      "star": 54,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 14,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9636684268883333,
+          "drop1Matched": 0.9692833268595917,
+          "drop07Matched": 0.9729192967057951
+        },
+        "recomputed": {
+          "bilinear": 0.8538062080625378,
+          "drop1Matched": 0.7608850073734795,
+          "drop07Matched": 0.7694764918908104
+        }
+      }
+    },
+    {
+      "star": 103,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0390282738217669,
+          "drop1Matched": 1.0305370619397602,
+          "drop07Matched": 1.025911491129444
+        },
+        "recomputed": {
+          "bilinear": 1.0390282738217669,
+          "drop1Matched": 1.0305370619397602,
+          "drop07Matched": 1.025911491129444
+        }
+      }
+    },
+    {
+      "star": 103,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 23,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.039028273821768,
+          "drop1Matched": 1.0305370619397598,
+          "drop07Matched": 1.0259114911294442
+        },
+        "recomputed": {
+          "bilinear": 0.8507698394193287,
+          "drop1Matched": 0.694922681080734,
+          "drop07Matched": 0.7268861734950212
+        }
+      }
+    },
+    {
+      "star": 103,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9786684611003348,
+          "drop1Matched": 0.9890665713263933,
+          "drop07Matched": 0.9930948899608015
+        },
+        "recomputed": {
+          "bilinear": 0.9786684611003348,
+          "drop1Matched": 0.9890665713263933,
+          "drop07Matched": 0.9930948899608015
+        }
+      }
+    },
+    {
+      "star": 103,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 16,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9786684611003332,
+          "drop1Matched": 0.9890665713263906,
+          "drop07Matched": 0.9930948899608028
+        },
+        "recomputed": {
+          "bilinear": 0.8453895525068693,
+          "drop1Matched": 0.7308615209193673,
+          "drop07Matched": 0.7469240358399849
+        }
+      }
+    },
+    {
+      "star": 103,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.022939980411593,
+          "drop1Matched": 1.0127162160808685,
+          "drop07Matched": 1.0086769198212724
+        },
+        "recomputed": {
+          "bilinear": 1.022939980411593,
+          "drop1Matched": 1.0127162160808685,
+          "drop07Matched": 1.0086769198212724
+        }
+      }
+    },
+    {
+      "star": 103,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 18,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0229399804115928,
+          "drop1Matched": 1.0127162160808694,
+          "drop07Matched": 1.008676919821272
+        },
+        "recomputed": {
+          "bilinear": 0.8509850463997244,
+          "drop1Matched": 0.7336243254623654,
+          "drop07Matched": 0.7509920536434186
+        }
+      }
+    },
+    {
+      "star": 103,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9593632846663027,
+          "drop1Matched": 0.9676801506453999,
+          "drop07Matched": 0.9723166990726133
+        },
+        "recomputed": {
+          "bilinear": 0.9593632846663027,
+          "drop1Matched": 0.9676801506453999,
+          "drop07Matched": 0.9723166990726133
+        }
+      }
+    },
+    {
+      "star": 103,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 11,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9593632846663046,
+          "drop1Matched": 0.9676801506453996,
+          "drop07Matched": 0.9723166990726144
+        },
+        "recomputed": {
+          "bilinear": 0.877901043566505,
+          "drop1Matched": 0.8030262588201558,
+          "drop07Matched": 0.8066543263192091
+        }
+      }
+    },
+    {
+      "star": 104,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9650698589925613,
+          "drop1Matched": 0.969854050498372,
+          "drop07Matched": 0.9725668444260146
+        },
+        "recomputed": {
+          "bilinear": 0.9650698589925613,
+          "drop1Matched": 0.969854050498372,
+          "drop07Matched": 0.9725668444260146
+        }
+      }
+    },
+    {
+      "star": 104,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 13,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9650698589925617,
+          "drop1Matched": 0.9698540504983727,
+          "drop07Matched": 0.9725668444260138
+        },
+        "recomputed": {
+          "bilinear": 0.853135342045674,
+          "drop1Matched": 0.7672088911588316,
+          "drop07Matched": 0.7825429094301137
+        }
+      }
+    },
+    {
+      "star": 104,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0222641744701693,
+          "drop1Matched": 1.0207036359319615,
+          "drop07Matched": 1.0210331738046103
+        },
+        "recomputed": {
+          "bilinear": 1.0222641744701693,
+          "drop1Matched": 1.0207036359319615,
+          "drop07Matched": 1.0210331738046103
+        }
+      }
+    },
+    {
+      "star": 104,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 20,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0222641744701693,
+          "drop1Matched": 1.0207036359319617,
+          "drop07Matched": 1.02103317380461
+        },
+        "recomputed": {
+          "bilinear": 0.8687765030893347,
+          "drop1Matched": 0.733098841532192,
+          "drop07Matched": 0.7509582067427811
+        }
+      }
+    },
+    {
+      "star": 104,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9763049506503738,
+          "drop1Matched": 0.9779860021206295,
+          "drop07Matched": 0.9777741229180985
+        },
+        "recomputed": {
+          "bilinear": 0.9763049506503738,
+          "drop1Matched": 0.9779860021206295,
+          "drop07Matched": 0.9777741229180985
+        }
+      }
+    },
+    {
+      "star": 104,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 14,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9763049506503739,
+          "drop1Matched": 0.977986002120631,
+          "drop07Matched": 0.9777741229180982
+        },
+        "recomputed": {
+          "bilinear": 0.8669357451701823,
+          "drop1Matched": 0.7753593137504214,
+          "drop07Matched": 0.7928197541528722
+        }
+      }
+    },
+    {
+      "star": 104,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0363610158868934,
+          "drop1Matched": 1.0314563114442514,
+          "drop07Matched": 1.0286258588420012
+        },
+        "recomputed": {
+          "bilinear": 1.0363610158868934,
+          "drop1Matched": 1.0314563114442514,
+          "drop07Matched": 1.0286258588420012
+        }
+      }
+    },
+    {
+      "star": 104,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 22,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0363610158868946,
+          "drop1Matched": 1.0314563114442512,
+          "drop07Matched": 1.0286258588420014
+        },
+        "recomputed": {
+          "bilinear": 0.8363637023298954,
+          "drop1Matched": 0.6774017070002045,
+          "drop07Matched": 0.7011586230082792
+        }
+      }
+    },
+    {
+      "star": 105,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0354831545871879,
+          "drop1Matched": 1.0303170516557159,
+          "drop07Matched": 1.0287958338999426
+        },
+        "recomputed": {
+          "bilinear": 1.0354831545871879,
+          "drop1Matched": 1.0303170516557159,
+          "drop07Matched": 1.0287958338999426
+        }
+      }
+    },
+    {
+      "star": 105,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 20,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0354831545871879,
+          "drop1Matched": 1.030317051655716,
+          "drop07Matched": 1.0287958338999428
+        },
+        "recomputed": {
+          "bilinear": 0.8710340128834168,
+          "drop1Matched": 0.7315903682589762,
+          "drop07Matched": 0.7451519101516106
+        }
+      }
+    },
+    {
+      "star": 105,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.978879651855797,
+          "drop1Matched": 0.9848857522885204,
+          "drop07Matched": 0.9860302853228494
+        },
+        "recomputed": {
+          "bilinear": 0.978879651855797,
+          "drop1Matched": 0.9848857522885204,
+          "drop07Matched": 0.9860302853228494
+        }
+      }
+    },
+    {
+      "star": 105,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 14,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.978879651855797,
+          "drop1Matched": 0.9848857522885195,
+          "drop07Matched": 0.9860302853228491
+        },
+        "recomputed": {
+          "bilinear": 0.864463874883215,
+          "drop1Matched": 0.7675943809832292,
+          "drop07Matched": 0.7873098069458128
+        }
+      }
+    },
+    {
+      "star": 105,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0218185366416868,
+          "drop1Matched": 1.015961760142649,
+          "drop07Matched": 1.0147510080424476
+        },
+        "recomputed": {
+          "bilinear": 1.0218185366416868,
+          "drop1Matched": 1.015961760142649,
+          "drop07Matched": 1.0147510080424476
+        }
+      }
+    },
+    {
+      "star": 105,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 19,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.021818536641687,
+          "drop1Matched": 1.0159617601426494,
+          "drop07Matched": 1.0147510080424478
+        },
+        "recomputed": {
+          "bilinear": 0.856133662196976,
+          "drop1Matched": 0.7223495391417444,
+          "drop07Matched": 0.7367182675156939
+        }
+      }
+    },
+    {
+      "star": 105,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9638186569153272,
+          "drop1Matched": 0.9688354359059657,
+          "drop07Matched": 0.9704228727219188
+        },
+        "recomputed": {
+          "bilinear": 0.9638186569153272,
+          "drop1Matched": 0.9688354359059657,
+          "drop07Matched": 0.9704228727219188
+        }
+      }
+    },
+    {
+      "star": 105,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 14,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9638186569153268,
+          "drop1Matched": 0.9688354359059665,
+          "drop07Matched": 0.970422872721919
+        },
+        "recomputed": {
+          "bilinear": 0.8590574839551887,
+          "drop1Matched": 0.759654983622848,
+          "drop07Matched": 0.7714977141859487
+        }
+      }
+    },
+    {
+      "star": 107,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.013104767846699,
+          "drop1Matched": 1.008418586022929,
+          "drop07Matched": 1.0061899534232401
+        },
+        "recomputed": {
+          "bilinear": 1.013104767846699,
+          "drop1Matched": 1.008418586022929,
+          "drop07Matched": 1.0061899534232401
+        }
+      }
+    },
+    {
+      "star": 107,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 13,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.013104767846699,
+          "drop1Matched": 1.008418586022929,
+          "drop07Matched": 1.0061899534232404
+        },
+        "recomputed": {
+          "bilinear": 0.8765751484504256,
+          "drop1Matched": 0.7581076843193287,
+          "drop07Matched": 0.7767806909403695
+        }
+      }
+    },
+    {
+      "star": 107,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9734293931805675,
+          "drop1Matched": 0.9760119876350314,
+          "drop07Matched": 0.982333886571328
+        },
+        "recomputed": {
+          "bilinear": 0.9734293931805675,
+          "drop1Matched": 0.9760119876350314,
+          "drop07Matched": 0.982333886571328
+        }
+      }
+    },
+    {
+      "star": 107,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 13,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9734293931805675,
+          "drop1Matched": 0.9760119876350314,
+          "drop07Matched": 0.9823338865713284
+        },
+        "recomputed": {
+          "bilinear": 0.8184001151591161,
+          "drop1Matched": 0.713154614541629,
+          "drop07Matched": 0.7311681279407575
+        }
+      }
+    },
+    {
+      "star": 107,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0281104216316566,
+          "drop1Matched": 1.0258326279448946,
+          "drop07Matched": 1.0197235170158805
+        },
+        "recomputed": {
+          "bilinear": 1.0281104216316566,
+          "drop1Matched": 1.0258326279448946,
+          "drop07Matched": 1.0197235170158805
+        }
+      }
+    },
+    {
+      "star": 107,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 14,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0281104216316572,
+          "drop1Matched": 1.0258326279448946,
+          "drop07Matched": 1.0197235170158807
+        },
+        "recomputed": {
+          "bilinear": 0.8724300012676894,
+          "drop1Matched": 0.6976419984277878,
+          "drop07Matched": 0.7097793166433658
+        }
+      }
+    },
+    {
+      "star": 107,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9853554173410748,
+          "drop1Matched": 0.9897367983902676,
+          "drop07Matched": 0.991752642972314
+        },
+        "recomputed": {
+          "bilinear": 0.9853554173410748,
+          "drop1Matched": 0.9897367983902676,
+          "drop07Matched": 0.991752642972314
+        }
+      }
+    },
+    {
+      "star": 107,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 13,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9853554173410745,
+          "drop1Matched": 0.989736798390268,
+          "drop07Matched": 0.9917526429723139
+        },
+        "recomputed": {
+          "bilinear": 0.8512930696301501,
+          "drop1Matched": 0.707772093752326,
+          "drop07Matched": 0.7117056001656746
+        }
+      }
+    },
+    {
+      "star": 113,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.982517857714255,
+          "drop1Matched": 0.9857845816014885,
+          "drop07Matched": 0.9876052114314784
+        },
+        "recomputed": {
+          "bilinear": 0.982517857714255,
+          "drop1Matched": 0.9857845816014885,
+          "drop07Matched": 0.9876052114314784
+        }
+      }
+    },
+    {
+      "star": 113,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 20,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9825178577142556,
+          "drop1Matched": 0.9857845816014899,
+          "drop07Matched": 0.9876052114314788
+        },
+        "recomputed": {
+          "bilinear": 0.8056035508086375,
+          "drop1Matched": 0.6722656451109443,
+          "drop07Matched": 0.6948276373745897
+        }
+      }
+    },
+    {
+      "star": 113,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.02847821882861,
+          "drop1Matched": 1.0237733649620229,
+          "drop07Matched": 1.0217084157426872
+        },
+        "recomputed": {
+          "bilinear": 1.02847821882861,
+          "drop1Matched": 1.0237733649620229,
+          "drop07Matched": 1.0217084157426872
+        }
+      }
+    },
+    {
+      "star": 113,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 20,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.02847821882861,
+          "drop1Matched": 1.0237733649620202,
+          "drop07Matched": 1.0217084157426857
+        },
+        "recomputed": {
+          "bilinear": 0.8311933817717236,
+          "drop1Matched": 0.6890283392178571,
+          "drop07Matched": 0.7085189168656858
+        }
+      }
+    },
+    {
+      "star": 113,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9718651210067314,
+          "drop1Matched": 0.9765927608284438,
+          "drop07Matched": 0.9786991966138194
+        },
+        "recomputed": {
+          "bilinear": 0.9718651210067314,
+          "drop1Matched": 0.9765927608284438,
+          "drop07Matched": 0.9786991966138194
+        }
+      }
+    },
+    {
+      "star": 113,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 15,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9718651210067314,
+          "drop1Matched": 0.9765927608284456,
+          "drop07Matched": 0.9786991966138177
+        },
+        "recomputed": {
+          "bilinear": 0.8548105036256026,
+          "drop1Matched": 0.7499811940887171,
+          "drop07Matched": 0.764300408901091
+        }
+      }
+    },
+    {
+      "star": 113,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0171388024503982,
+          "drop1Matched": 1.0138492926008156,
+          "drop07Matched": 1.0119871761992842
+        },
+        "recomputed": {
+          "bilinear": 1.0171388024503982,
+          "drop1Matched": 1.0138492926008156,
+          "drop07Matched": 1.0119871761992842
+        }
+      }
+    },
+    {
+      "star": 113,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 19,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0171388024504013,
+          "drop1Matched": 1.013849292600814,
+          "drop07Matched": 1.0119871761992867
+        },
+        "recomputed": {
+          "bilinear": 0.8522869884218757,
+          "drop1Matched": 0.7109424011157622,
+          "drop07Matched": 0.7322554401784824
+        }
+      }
+    },
+    {
+      "star": 114,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9910066821738018,
+          "drop1Matched": 0.9884492513416506,
+          "drop07Matched": 0.9855537886012325
+        },
+        "recomputed": {
+          "bilinear": 0.9910066821738018,
+          "drop1Matched": 0.9884492513416506,
+          "drop07Matched": 0.9855537886012325
+        }
+      }
+    },
+    {
+      "star": 114,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 13,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9910066821738016,
+          "drop1Matched": 0.9884492513416501,
+          "drop07Matched": 0.9855537886012325
+        },
+        "recomputed": {
+          "bilinear": 0.8631585244142705,
+          "drop1Matched": 0.7738628808866342,
+          "drop07Matched": 0.8010840119703553
+        }
+      }
+    },
+    {
+      "star": 114,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9551833863584874,
+          "drop1Matched": 0.9622602533967601,
+          "drop07Matched": 0.965250871195012
+        },
+        "recomputed": {
+          "bilinear": 0.9551833863584874,
+          "drop1Matched": 0.9622602533967601,
+          "drop07Matched": 0.965250871195012
+        }
+      }
+    },
+    {
+      "star": 114,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 9,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9551833863584877,
+          "drop1Matched": 0.9622602533967606,
+          "drop07Matched": 0.9652508711950121
+        },
+        "recomputed": {
+          "bilinear": 0.8673255363671509,
+          "drop1Matched": 0.7930617576461474,
+          "drop07Matched": 0.8040920388707048
+        }
+      }
+    },
+    {
+      "star": 114,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.046018919848746,
+          "drop1Matched": 1.0387242069713634,
+          "drop07Matched": 1.0356882008928157
+        },
+        "recomputed": {
+          "bilinear": 1.046018919848746,
+          "drop1Matched": 1.0387242069713634,
+          "drop07Matched": 1.0356882008928157
+        }
+      }
+    },
+    {
+      "star": 114,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 20,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0460189198487462,
+          "drop1Matched": 1.0387242069713631,
+          "drop07Matched": 1.0356882008928159
+        },
+        "recomputed": {
+          "bilinear": 0.8274797950359485,
+          "drop1Matched": 0.6699962092187712,
+          "drop07Matched": 0.7021362473604802
+        }
+      }
+    },
+    {
+      "star": 114,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0052169556613844,
+          "drop1Matched": 1.010665172333797,
+          "drop07Matched": 1.0135928074788634
+        },
+        "recomputed": {
+          "bilinear": 1.0052169556613844,
+          "drop1Matched": 1.010665172333797,
+          "drop07Matched": 1.0135928074788634
+        }
+      }
+    },
+    {
+      "star": 114,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 15,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0052169556613841,
+          "drop1Matched": 1.0106651723337972,
+          "drop07Matched": 1.0135928074788632
+        },
+        "recomputed": {
+          "bilinear": 0.8706980526254988,
+          "drop1Matched": 0.7348983037800867,
+          "drop07Matched": 0.7455181947420289
+        }
+      }
+    },
+    {
+      "star": 116,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.964994457256173,
+          "drop1Matched": 0.9793955650724476,
+          "drop07Matched": 0.9866634649465529
+        },
+        "recomputed": {
+          "bilinear": 0.964994457256173,
+          "drop1Matched": 0.9793955650724476,
+          "drop07Matched": 0.9866634649465529
+        }
+      }
+    },
+    {
+      "star": 116,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 10,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9649944572561728,
+          "drop1Matched": 0.9793955650724478,
+          "drop07Matched": 0.9866634649465529
+        },
+        "recomputed": {
+          "bilinear": 0.8716971145087209,
+          "drop1Matched": 0.7978235843135829,
+          "drop07Matched": 0.8062748697097464
+        }
+      }
+    },
+    {
+      "star": 116,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0467392480433442,
+          "drop1Matched": 1.0379952137504447,
+          "drop07Matched": 1.0316544419473164
+        },
+        "recomputed": {
+          "bilinear": 1.0467392480433442,
+          "drop1Matched": 1.0379952137504447,
+          "drop07Matched": 1.0316544419473164
+        }
+      }
+    },
+    {
+      "star": 116,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 17,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0467392480433442,
+          "drop1Matched": 1.0379952137504447,
+          "drop07Matched": 1.0316544419473164
+        },
+        "recomputed": {
+          "bilinear": 0.8709698377773697,
+          "drop1Matched": 0.7399922348824247,
+          "drop07Matched": 0.7816932466725813
+        }
+      }
+    },
+    {
+      "star": 116,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9524851864386824,
+          "drop1Matched": 0.9609795503525439,
+          "drop07Matched": 0.9668862965958223
+        },
+        "recomputed": {
+          "bilinear": 0.9524851864386824,
+          "drop1Matched": 0.9609795503525439,
+          "drop07Matched": 0.9668862965958223
+        }
+      }
+    },
+    {
+      "star": 116,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 9,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9524851864386821,
+          "drop1Matched": 0.9609795503525435,
+          "drop07Matched": 0.9668862965958228
+        },
+        "recomputed": {
+          "bilinear": 0.8775897716356137,
+          "drop1Matched": 0.8108079614602162,
+          "drop07Matched": 0.8205301363790949
+        }
+      }
+    },
+    {
+      "star": 116,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0357811082618003,
+          "drop1Matched": 1.0216296708182084,
+          "drop07Matched": 1.0147957964988925
+        },
+        "recomputed": {
+          "bilinear": 1.0357811082618003,
+          "drop1Matched": 1.0216296708182084,
+          "drop07Matched": 1.0147957964988925
+        }
+      }
+    },
+    {
+      "star": 116,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 18,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0357811082618,
+          "drop1Matched": 1.0216296708182082,
+          "drop07Matched": 1.014795796498892
+        },
+        "recomputed": {
+          "bilinear": 0.8329276338521093,
+          "drop1Matched": 0.6791450544313603,
+          "drop07Matched": 0.7061374168956908
+        }
+      }
+    },
+    {
+      "star": 123,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9610928933580108,
+          "drop1Matched": 0.9661221154140677,
+          "drop07Matched": 0.9692043499834889
+        },
+        "recomputed": {
+          "bilinear": 0.9610928933580108,
+          "drop1Matched": 0.9661221154140677,
+          "drop07Matched": 0.9692043499834889
+        }
+      }
+    },
+    {
+      "star": 123,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 28,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9610928933580103,
+          "drop1Matched": 0.9661221154140653,
+          "drop07Matched": 0.9692043499834863
+        },
+        "recomputed": {
+          "bilinear": 0.7867621431370929,
+          "drop1Matched": 0.5942457619031353,
+          "drop07Matched": 0.6241307546032698
+        }
+      }
+    },
+    {
+      "star": 123,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.999584660462402,
+          "drop1Matched": 0.993258999540646,
+          "drop07Matched": 0.9882914070155671
+        },
+        "recomputed": {
+          "bilinear": 0.999584660462402,
+          "drop1Matched": 0.993258999540646,
+          "drop07Matched": 0.9882914070155671
+        }
+      }
+    },
+    {
+      "star": 123,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 35,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.999584660462401,
+          "drop1Matched": 0.9932589995406443,
+          "drop07Matched": 0.9882914070155665
+        },
+        "recomputed": {
+          "bilinear": 0.7093773387545481,
+          "drop1Matched": 0.5338817254841778,
+          "drop07Matched": 0.5610377157307785
+        }
+      }
+    },
+    {
+      "star": 123,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9995609600094615,
+          "drop1Matched": 1.0062469187870209,
+          "drop07Matched": 1.0116317391542495
+        },
+        "recomputed": {
+          "bilinear": 0.9995609600094615,
+          "drop1Matched": 1.0062469187870209,
+          "drop07Matched": 1.0116317391542495
+        }
+      }
+    },
+    {
+      "star": 123,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 35,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9995609600094576,
+          "drop1Matched": 1.0062469187870176,
+          "drop07Matched": 1.0116317391542455
+        },
+        "recomputed": {
+          "bilinear": 0.725759646709838,
+          "drop1Matched": 0.5152749836639678,
+          "drop07Matched": 0.550227249328482
+        }
+      }
+    },
+    {
+      "star": 123,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0397614861701332,
+          "drop1Matched": 1.034371966250727,
+          "drop07Matched": 1.030872503834224
+        },
+        "recomputed": {
+          "bilinear": 1.0397614861701332,
+          "drop1Matched": 1.034371966250727,
+          "drop07Matched": 1.030872503834224
+        }
+      }
+    },
+    {
+      "star": 123,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 41,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0397614861701294,
+          "drop1Matched": 1.0343719662507322,
+          "drop07Matched": 1.0308725038342277
+        },
+        "recomputed": {
+          "bilinear": 0.6983832843867063,
+          "drop1Matched": 0.38101058454807446,
+          "drop07Matched": 0.41305788284257805
+        }
+      }
+    },
+    {
+      "star": 124,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.984814559454872,
+          "drop1Matched": 0.9807038443079271,
+          "drop07Matched": 0.9785323580478448
+        },
+        "recomputed": {
+          "bilinear": 0.984814559454872,
+          "drop1Matched": 0.9807038443079271,
+          "drop07Matched": 0.9785323580478448
+        }
+      }
+    },
+    {
+      "star": 124,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 21,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9848145594548721,
+          "drop1Matched": 0.9807038443079262,
+          "drop07Matched": 0.978532358047844
+        },
+        "recomputed": {
+          "bilinear": 0.7917669693298192,
+          "drop1Matched": 0.6748430165608323,
+          "drop07Matched": 0.695714360199766
+        }
+      }
+    },
+    {
+      "star": 124,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9416334811257285,
+          "drop1Matched": 0.9487045964333083,
+          "drop07Matched": 0.9531063117488444
+        },
+        "recomputed": {
+          "bilinear": 0.9416334811257285,
+          "drop1Matched": 0.9487045964333083,
+          "drop07Matched": 0.9531063117488444
+        }
+      }
+    },
+    {
+      "star": 124,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 19,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9416334811257279,
+          "drop1Matched": 0.9487045964333077,
+          "drop07Matched": 0.9531063117488444
+        },
+        "recomputed": {
+          "bilinear": 0.8164926134624984,
+          "drop1Matched": 0.7078682486591024,
+          "drop07Matched": 0.7207548345872199
+        }
+      }
+    },
+    {
+      "star": 124,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.058467603596353,
+          "drop1Matched": 1.0508388093583834,
+          "drop07Matched": 1.0460981772263445
+        },
+        "recomputed": {
+          "bilinear": 1.058467603596353,
+          "drop1Matched": 1.0508388093583834,
+          "drop07Matched": 1.0460981772263445
+        }
+      }
+    },
+    {
+      "star": 124,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 29,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0584676035963532,
+          "drop1Matched": 1.05083880935838,
+          "drop07Matched": 1.0460981772263431
+        },
+        "recomputed": {
+          "bilinear": 0.7568794800703847,
+          "drop1Matched": 0.5483035640237387,
+          "drop07Matched": 0.5851953000098908
+        }
+      }
+    },
+    {
+      "star": 124,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0150843558230487,
+          "drop1Matched": 1.0197527498946695,
+          "drop07Matched": 1.0222631529659396
+        },
+        "recomputed": {
+          "bilinear": 1.0150843558230487,
+          "drop1Matched": 1.0197527498946695,
+          "drop07Matched": 1.0222631529659396
+        }
+      }
+    },
+    {
+      "star": 124,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 26,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0150843558230451,
+          "drop1Matched": 1.0197527498946655,
+          "drop07Matched": 1.0222631529659385
+        },
+        "recomputed": {
+          "bilinear": 0.8336172347014156,
+          "drop1Matched": 0.622794351032712,
+          "drop07Matched": 0.6565782181299429
+        }
+      }
+    },
+    {
+      "star": 126,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0217845574618738,
+          "drop1Matched": 1.0228434208570412,
+          "drop07Matched": 1.0243077110782706
+        },
+        "recomputed": {
+          "bilinear": 1.0217845574618738,
+          "drop1Matched": 1.0228434208570412,
+          "drop07Matched": 1.0243077110782706
+        }
+      }
+    },
+    {
+      "star": 126,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 17,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.021784557461874,
+          "drop1Matched": 1.0228434208570412,
+          "drop07Matched": 1.0243077110782708
+        },
+        "recomputed": {
+          "bilinear": 0.8614007243756217,
+          "drop1Matched": 0.7359904046458574,
+          "drop07Matched": 0.7551631917622555
+        }
+      }
+    },
+    {
+      "star": 126,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0079542666764054,
+          "drop1Matched": 1.0132820300235779,
+          "drop07Matched": 1.0175483150458269
+        },
+        "recomputed": {
+          "bilinear": 1.0079542666764054,
+          "drop1Matched": 1.0132820300235779,
+          "drop07Matched": 1.0175483150458269
+        }
+      }
+    },
+    {
+      "star": 126,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 14,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.007954266676406,
+          "drop1Matched": 1.013282030023577,
+          "drop07Matched": 1.0175483150458267
+        },
+        "recomputed": {
+          "bilinear": 0.8873581385550231,
+          "drop1Matched": 0.7822836941551792,
+          "drop07Matched": 0.7995216182224005
+        }
+      }
+    },
+    {
+      "star": 126,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9910350055242172,
+          "drop1Matched": 0.9858647426940176,
+          "drop07Matched": 0.9818578779766308
+        },
+        "recomputed": {
+          "bilinear": 0.9910350055242172,
+          "drop1Matched": 0.9858647426940176,
+          "drop07Matched": 0.9818578779766308
+        }
+      }
+    },
+    {
+      "star": 126,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 17,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9910350055242167,
+          "drop1Matched": 0.9858647426940177,
+          "drop07Matched": 0.9818578779766313
+        },
+        "recomputed": {
+          "bilinear": 0.8503767201353118,
+          "drop1Matched": 0.7280752272301926,
+          "drop07Matched": 0.7465499111603349
+        }
+      }
+    },
+    {
+      "star": 126,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9792261703375361,
+          "drop1Matched": 0.9780098064195222,
+          "drop07Matched": 0.97628609588734
+        },
+        "recomputed": {
+          "bilinear": 0.9792261703375361,
+          "drop1Matched": 0.9780098064195222,
+          "drop07Matched": 0.97628609588734
+        }
+      }
+    },
+    {
+      "star": 126,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 13,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9792261703375363,
+          "drop1Matched": 0.9780098064195222,
+          "drop07Matched": 0.9762860958873403
+        },
+        "recomputed": {
+          "bilinear": 0.8615140614572611,
+          "drop1Matched": 0.7733916856486845,
+          "drop07Matched": 0.7920976419982726
+        }
+      }
+    },
+    {
+      "star": 127,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9865969042211781,
+          "drop1Matched": 0.9894235209185078,
+          "drop07Matched": 0.9930201812099864
+        },
+        "recomputed": {
+          "bilinear": 0.9865969042211781,
+          "drop1Matched": 0.9894235209185078,
+          "drop07Matched": 0.9930201812099864
+        }
+      }
+    },
+    {
+      "star": 127,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 7,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9865969042211783,
+          "drop1Matched": 0.9894235209185077,
+          "drop07Matched": 0.9930201812099865
+        },
+        "recomputed": {
+          "bilinear": 0.9034137483019848,
+          "drop1Matched": 0.8206579540301999,
+          "drop07Matched": 0.8364713050076574
+        }
+      }
+    },
+    {
+      "star": 127,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0466991000843189,
+          "drop1Matched": 1.034516139568224,
+          "drop07Matched": 1.0290574803833294
+        },
+        "recomputed": {
+          "bilinear": 1.0466991000843189,
+          "drop1Matched": 1.034516139568224,
+          "drop07Matched": 1.0290574803833294
+        }
+      }
+    },
+    {
+      "star": 127,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 12,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.046699100084319,
+          "drop1Matched": 1.034516139568224,
+          "drop07Matched": 1.0290574803833294
+        },
+        "recomputed": {
+          "bilinear": 0.7879593715953085,
+          "drop1Matched": 0.6706430263642901,
+          "drop07Matched": 0.7208225880981822
+        }
+      }
+    },
+    {
+      "star": 127,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9593728569993605,
+          "drop1Matched": 0.9709567933214915,
+          "drop07Matched": 0.9758386663450789
+        },
+        "recomputed": {
+          "bilinear": 0.9593728569993605,
+          "drop1Matched": 0.9709567933214915,
+          "drop07Matched": 0.9758386663450789
+        }
+      }
+    },
+    {
+      "star": 127,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 6,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9593728569993609,
+          "drop1Matched": 0.9709567933214925,
+          "drop07Matched": 0.9758386663450788
+        },
+        "recomputed": {
+          "bilinear": 0.8446361947018831,
+          "drop1Matched": 0.783713698350472,
+          "drop07Matched": 0.8026469977617672
+        }
+      }
+    },
+    {
+      "star": 127,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0073311386951393,
+          "drop1Matched": 1.0051035461848747,
+          "drop07Matched": 1.0020836720505308
+        },
+        "recomputed": {
+          "bilinear": 1.0073311386951393,
+          "drop1Matched": 1.0051035461848747,
+          "drop07Matched": 1.0020836720505308
+        }
+      }
+    },
+    {
+      "star": 127,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 11,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0073311386951396,
+          "drop1Matched": 1.0051035461848747,
+          "drop07Matched": 1.0020836720505308
+        },
+        "recomputed": {
+          "bilinear": 0.8969332281996668,
+          "drop1Matched": 0.7466151528732495,
+          "drop07Matched": 0.7534593582967122
+        }
+      }
+    },
+    {
+      "star": 175,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9678452937901918,
+          "drop1Matched": 0.9757537218577002,
+          "drop07Matched": 0.981283333403696
+        },
+        "recomputed": {
+          "bilinear": 0.9678452937901918,
+          "drop1Matched": 0.9757537218577002,
+          "drop07Matched": 0.981283333403696
+        }
+      }
+    },
+    {
+      "star": 175,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 19,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9678452937901896,
+          "drop1Matched": 0.9757537218577006,
+          "drop07Matched": 0.9812833334036942
+        },
+        "recomputed": {
+          "bilinear": 0.8391014836354589,
+          "drop1Matched": 0.7210036313628423,
+          "drop07Matched": 0.7367109307293799
+        }
+      }
+    },
+    {
+      "star": 175,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.003045052425801,
+          "drop1Matched": 0.9999817954949726,
+          "drop07Matched": 0.9978280359943958
+        },
+        "recomputed": {
+          "bilinear": 1.003045052425801,
+          "drop1Matched": 0.9999817954949726,
+          "drop07Matched": 0.9978280359943958
+        }
+      }
+    },
+    {
+      "star": 175,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 24,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0030450524258023,
+          "drop1Matched": 0.9999817954949745,
+          "drop07Matched": 0.9978280359943935
+        },
+        "recomputed": {
+          "bilinear": 0.8061971941112239,
+          "drop1Matched": 0.6892625775483604,
+          "drop07Matched": 0.713409941169826
+        }
+      }
+    },
+    {
+      "star": 175,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9957803576360587,
+          "drop1Matched": 0.9991771678739059,
+          "drop07Matched": 1.0015698939444375
+        },
+        "recomputed": {
+          "bilinear": 0.9957803576360587,
+          "drop1Matched": 0.9991771678739059,
+          "drop07Matched": 1.0015698939444375
+        }
+      }
+    },
+    {
+      "star": 175,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 25,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.995780357636059,
+          "drop1Matched": 0.9991771678739053,
+          "drop07Matched": 1.0015698939444337
+        },
+        "recomputed": {
+          "bilinear": 0.8143006039801762,
+          "drop1Matched": 0.6791855864751838,
+          "drop07Matched": 0.6967898537652385
+        }
+      }
+    },
+    {
+      "star": 175,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0333292961479472,
+          "drop1Matched": 1.0250873147669968,
+          "drop07Matched": 1.0193187366454517
+        },
+        "recomputed": {
+          "bilinear": 1.0333292961479472,
+          "drop1Matched": 1.0250873147669968,
+          "drop07Matched": 1.0193187366454517
+        }
+      }
+    },
+    {
+      "star": 175,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 29,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0333292961479477,
+          "drop1Matched": 1.0250873147670012,
+          "drop07Matched": 1.0193187366454513
+        },
+        "recomputed": {
+          "bilinear": 0.7578154543535303,
+          "drop1Matched": 0.5975477758473197,
+          "drop07Matched": 0.6341418630679795
+        }
+      }
+    },
+    {
+      "star": 176,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0222321125292964,
+          "drop1Matched": 1.016150464099562,
+          "drop07Matched": 1.0112133410816146
+        },
+        "recomputed": {
+          "bilinear": 1.0222321125292964,
+          "drop1Matched": 1.016150464099562,
+          "drop07Matched": 1.0112133410816146
+        }
+      }
+    },
+    {
+      "star": 176,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 24,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0222321125292975,
+          "drop1Matched": 1.0161504640995604,
+          "drop07Matched": 1.0112133410816146
+        },
+        "recomputed": {
+          "bilinear": 0.7649687574008371,
+          "drop1Matched": 0.6229663587227804,
+          "drop07Matched": 0.6579305691284704
+        }
+      }
+    },
+    {
+      "star": 176,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9738285846344447,
+          "drop1Matched": 0.9808346311557306,
+          "drop07Matched": 0.9854739277024881
+        },
+        "recomputed": {
+          "bilinear": 0.9738285846344447,
+          "drop1Matched": 0.9808346311557306,
+          "drop07Matched": 0.9854739277024881
+        }
+      }
+    },
+    {
+      "star": 176,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 21,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.973828584634442,
+          "drop1Matched": 0.9808346311557312,
+          "drop07Matched": 0.985473927702489
+        },
+        "recomputed": {
+          "bilinear": 0.8383419231555943,
+          "drop1Matched": 0.71190941985918,
+          "drop07Matched": 0.7312884928996195
+        }
+      }
+    },
+    {
+      "star": 176,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0238221383536068,
+          "drop1Matched": 1.0164939518345633,
+          "drop07Matched": 1.011687301756074
+        },
+        "recomputed": {
+          "bilinear": 1.0238221383536068,
+          "drop1Matched": 1.0164939518345633,
+          "drop07Matched": 1.011687301756074
+        }
+      }
+    },
+    {
+      "star": 176,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 25,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0238221383536072,
+          "drop1Matched": 1.0164939518345624,
+          "drop07Matched": 1.0116873017560712
+        },
+        "recomputed": {
+          "bilinear": 0.8054849469097718,
+          "drop1Matched": 0.662857912969657,
+          "drop07Matched": 0.6915510813083446
+        }
+      }
+    },
+    {
+      "star": 176,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9801171644826523,
+          "drop1Matched": 0.9865209529030109,
+          "drop07Matched": 0.9916254294476464
+        },
+        "recomputed": {
+          "bilinear": 0.9801171644826523,
+          "drop1Matched": 0.9865209529030109,
+          "drop07Matched": 0.9916254294476464
+        }
+      }
+    },
+    {
+      "star": 176,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 22,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9801171644826508,
+          "drop1Matched": 0.9865209529030068,
+          "drop07Matched": 0.9916254294476463
+        },
+        "recomputed": {
+          "bilinear": 0.7954593182117746,
+          "drop1Matched": 0.6446437183740187,
+          "drop07Matched": 0.6571862628660886
+        }
+      }
+    },
+    {
+      "star": 177,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0095868709777505,
+          "drop1Matched": 1.0104276878441971,
+          "drop07Matched": 1.0106831381996273
+        },
+        "recomputed": {
+          "bilinear": 1.0095868709777505,
+          "drop1Matched": 1.0104276878441971,
+          "drop07Matched": 1.0106831381996273
+        }
+      }
+    },
+    {
+      "star": 177,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 24,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.00958687097775,
+          "drop1Matched": 1.010427687844198,
+          "drop07Matched": 1.0106831381996288
+        },
+        "recomputed": {
+          "bilinear": 0.8121647729604666,
+          "drop1Matched": 0.667365593532336,
+          "drop07Matched": 0.6965380993324279
+        }
+      }
+    },
+    {
+      "star": 177,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0146733595759287,
+          "drop1Matched": 1.008919090105267,
+          "drop07Matched": 1.004800015421069
+        },
+        "recomputed": {
+          "bilinear": 1.0146733595759287,
+          "drop1Matched": 1.008919090105267,
+          "drop07Matched": 1.004800015421069
+        }
+      }
+    },
+    {
+      "star": 177,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 23,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.014673359575928,
+          "drop1Matched": 1.0089190901052685,
+          "drop07Matched": 1.0048000154210688
+        },
+        "recomputed": {
+          "bilinear": 0.8337690203114603,
+          "drop1Matched": 0.6987953403585516,
+          "drop07Matched": 0.728206914460676
+        }
+      }
+    },
+    {
+      "star": 177,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9824496117755254,
+          "drop1Matched": 0.9924862777611977,
+          "drop07Matched": 0.9968787526352834
+        },
+        "recomputed": {
+          "bilinear": 0.9824496117755254,
+          "drop1Matched": 0.9924862777611977,
+          "drop07Matched": 0.9968787526352834
+        }
+      }
+    },
+    {
+      "star": 177,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 19,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9824496117755253,
+          "drop1Matched": 0.9924862777611994,
+          "drop07Matched": 0.9968787526352846
+        },
+        "recomputed": {
+          "bilinear": 0.851740625750657,
+          "drop1Matched": 0.7440785730721902,
+          "drop07Matched": 0.7612494784433085
+        }
+      }
+    },
+    {
+      "star": 177,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.990947253078615,
+          "drop1Matched": 0.9902184335177077,
+          "drop07Matched": 0.9899953514664033
+        },
+        "recomputed": {
+          "bilinear": 0.990947253078615,
+          "drop1Matched": 0.9902184335177077,
+          "drop07Matched": 0.9899953514664033
+        }
+      }
+    },
+    {
+      "star": 177,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 20,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9909472530786133,
+          "drop1Matched": 0.9902184335177077,
+          "drop07Matched": 0.9899953514664052
+        },
+        "recomputed": {
+          "bilinear": 0.8414251703841092,
+          "drop1Matched": 0.7167272349836528,
+          "drop07Matched": 0.7354801689142195
+        }
+      }
+    },
+    {
+      "star": 178,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0028428934196107,
+          "drop1Matched": 1.0014105809675033,
+          "drop07Matched": 1.0000280241158108
+        },
+        "recomputed": {
+          "bilinear": 1.0028428934196107,
+          "drop1Matched": 1.0014105809675033,
+          "drop07Matched": 1.0000280241158108
+        }
+      }
+    },
+    {
+      "star": 178,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 18,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.002842893419611,
+          "drop1Matched": 1.0014105809675033,
+          "drop07Matched": 1.000028024115811
+        },
+        "recomputed": {
+          "bilinear": 0.8655378121282304,
+          "drop1Matched": 0.755025779671826,
+          "drop07Matched": 0.78306097701938
+        }
+      }
+    },
+    {
+      "star": 178,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0072063441210053,
+          "drop1Matched": 1.0108349604552485,
+          "drop07Matched": 1.0125445469287622
+        },
+        "recomputed": {
+          "bilinear": 1.0072063441210053,
+          "drop1Matched": 1.0108349604552485,
+          "drop07Matched": 1.0125445469287622
+        }
+      }
+    },
+    {
+      "star": 178,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 16,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0072063441210064,
+          "drop1Matched": 1.0108349604552476,
+          "drop07Matched": 1.0125445469287617
+        },
+        "recomputed": {
+          "bilinear": 0.8614782402609836,
+          "drop1Matched": 0.7459258700977094,
+          "drop07Matched": 0.7626497638049614
+        }
+      }
+    },
+    {
+      "star": 178,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9947142520534151,
+          "drop1Matched": 0.9912333716145454,
+          "drop07Matched": 0.9896027189216061
+        },
+        "recomputed": {
+          "bilinear": 0.9947142520534151,
+          "drop1Matched": 0.9912333716145454,
+          "drop07Matched": 0.9896027189216061
+        }
+      }
+    },
+    {
+      "star": 178,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 15,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.994714252053415,
+          "drop1Matched": 0.9912333716145438,
+          "drop07Matched": 0.9896027189216067
+        },
+        "recomputed": {
+          "bilinear": 0.8581457919098323,
+          "drop1Matched": 0.7609409579103382,
+          "drop07Matched": 0.7827209226061906
+        }
+      }
+    },
+    {
+      "star": 178,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9952365104059664,
+          "drop1Matched": 0.9965210869612332,
+          "drop07Matched": 0.997824710031465
+        },
+        "recomputed": {
+          "bilinear": 0.9952365104059664,
+          "drop1Matched": 0.9965210869612332,
+          "drop07Matched": 0.997824710031465
+        }
+      }
+    },
+    {
+      "star": 178,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 17,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9952365104059674,
+          "drop1Matched": 0.9965210869612329,
+          "drop07Matched": 0.9978247100314632
+        },
+        "recomputed": {
+          "bilinear": 0.8659937304770747,
+          "drop1Matched": 0.7617489596268923,
+          "drop07Matched": 0.7849438036308318
+        }
+      }
+    },
+    {
+      "star": 179,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9981802881421122,
+          "drop1Matched": 0.9985319375461937,
+          "drop07Matched": 0.9996333272083374
+        },
+        "recomputed": {
+          "bilinear": 0.9981802881421122,
+          "drop1Matched": 0.9985319375461937,
+          "drop07Matched": 0.9996333272083374
+        }
+      }
+    },
+    {
+      "star": 179,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 12,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9981802881421128,
+          "drop1Matched": 0.9985319375461941,
+          "drop07Matched": 0.9996333272083376
+        },
+        "recomputed": {
+          "bilinear": 0.881828009413584,
+          "drop1Matched": 0.7894516476290399,
+          "drop07Matched": 0.8052224481168283
+        }
+      }
+    },
+    {
+      "star": 179,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0070377508967392,
+          "drop1Matched": 1.009097779363688,
+          "drop07Matched": 1.0092680478061988
+        },
+        "recomputed": {
+          "bilinear": 1.0070377508967392,
+          "drop1Matched": 1.009097779363688,
+          "drop07Matched": 1.0092680478061988
+        }
+      }
+    },
+    {
+      "star": 179,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 13,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0070377508967396,
+          "drop1Matched": 1.0090977793636893,
+          "drop07Matched": 1.0092680478061984
+        },
+        "recomputed": {
+          "bilinear": 0.8564836988281233,
+          "drop1Matched": 0.744015169591045,
+          "drop07Matched": 0.7562638530058341
+        }
+      }
+    },
+    {
+      "star": 179,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9951575881124103,
+          "drop1Matched": 0.993298176978302,
+          "drop07Matched": 0.9935298138550657
+        },
+        "recomputed": {
+          "bilinear": 0.9951575881124103,
+          "drop1Matched": 0.993298176978302,
+          "drop07Matched": 0.9935298138550657
+        }
+      }
+    },
+    {
+      "star": 179,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 11,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9951575881124116,
+          "drop1Matched": 0.9932981769783021,
+          "drop07Matched": 0.9935298138550664
+        },
+        "recomputed": {
+          "bilinear": 0.8694773245344466,
+          "drop1Matched": 0.7738751242516416,
+          "drop07Matched": 0.7920511120231186
+        }
+      }
+    },
+    {
+      "star": 179,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9996243728487356,
+          "drop1Matched": 0.9990721061058065,
+          "drop07Matched": 0.9975688111198922
+        },
+        "recomputed": {
+          "bilinear": 0.9996243728487356,
+          "drop1Matched": 0.9990721061058065,
+          "drop07Matched": 0.9975688111198922
+        }
+      }
+    },
+    {
+      "star": 179,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 12,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9996243728487361,
+          "drop1Matched": 0.9990721061058068,
+          "drop07Matched": 0.9975688111198925
+        },
+        "recomputed": {
+          "bilinear": 0.8776378087385296,
+          "drop1Matched": 0.7772724621725337,
+          "drop07Matched": 0.7978510338585644
+        }
+      }
+    },
+    {
+      "star": 185,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9933153892007499,
+          "drop1Matched": 0.9925495776258915,
+          "drop07Matched": 0.9918303643203746
+        },
+        "recomputed": {
+          "bilinear": 0.9933153892007499,
+          "drop1Matched": 0.9925495776258915,
+          "drop07Matched": 0.9918303643203746
+        }
+      }
+    },
+    {
+      "star": 185,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 28,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9933153892007518,
+          "drop1Matched": 0.9925495776258946,
+          "drop07Matched": 0.9918303643203765
+        },
+        "recomputed": {
+          "bilinear": 0.7052583442987569,
+          "drop1Matched": 0.5237235838988493,
+          "drop07Matched": 0.5435029321245259
+        }
+      }
+    },
+    {
+      "star": 185,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9980029053448258,
+          "drop1Matched": 0.9941657284365131,
+          "drop07Matched": 0.9928758668257016
+        },
+        "recomputed": {
+          "bilinear": 0.9980029053448258,
+          "drop1Matched": 0.9941657284365131,
+          "drop07Matched": 0.9928758668257016
+        }
+      }
+    },
+    {
+      "star": 185,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 28,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9980029053448268,
+          "drop1Matched": 0.9941657284365114,
+          "drop07Matched": 0.9928758668257025
+        },
+        "recomputed": {
+          "bilinear": 0.7553880659193968,
+          "drop1Matched": 0.5584947593976907,
+          "drop07Matched": 0.5675441200832981
+        }
+      }
+    },
+    {
+      "star": 185,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0003768015871044,
+          "drop1Matched": 1.0042651996005587,
+          "drop07Matched": 1.0054960498244532
+        },
+        "recomputed": {
+          "bilinear": 1.0003768015871044,
+          "drop1Matched": 1.0042651996005587,
+          "drop07Matched": 1.0054960498244532
+        }
+      }
+    },
+    {
+      "star": 185,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 28,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0003768015871062,
+          "drop1Matched": 1.0042651996005616,
+          "drop07Matched": 1.0054960498244516
+        },
+        "recomputed": {
+          "bilinear": 0.7506712844639354,
+          "drop1Matched": 0.5734913093893729,
+          "drop07Matched": 0.606734716714105
+        }
+      }
+    },
+    {
+      "star": 185,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0083049038673124,
+          "drop1Matched": 1.0090194943299158,
+          "drop07Matched": 1.0097977190147522
+        },
+        "recomputed": {
+          "bilinear": 1.0083049038673124,
+          "drop1Matched": 1.0090194943299158,
+          "drop07Matched": 1.0097977190147522
+        }
+      }
+    },
+    {
+      "star": 185,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 27,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0083049038673126,
+          "drop1Matched": 1.0090194943299207,
+          "drop07Matched": 1.0097977190147547
+        },
+        "recomputed": {
+          "bilinear": 0.7723533583698075,
+          "drop1Matched": 0.575608696359174,
+          "drop07Matched": 0.6063670194652504
+        }
+      }
+    },
+    {
+      "star": 186,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9829629557333871,
+          "drop1Matched": 0.9857292361228835,
+          "drop07Matched": 0.9879879694444654
+        },
+        "recomputed": {
+          "bilinear": 0.9829629557333871,
+          "drop1Matched": 0.9857292361228835,
+          "drop07Matched": 0.9879879694444654
+        }
+      }
+    },
+    {
+      "star": 186,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 17,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9829629557333874,
+          "drop1Matched": 0.9857292361228835,
+          "drop07Matched": 0.987987969444466
+        },
+        "recomputed": {
+          "bilinear": 0.8714290841582242,
+          "drop1Matched": 0.7654168465164268,
+          "drop07Matched": 0.7826981761094074
+        }
+      }
+    },
+    {
+      "star": 186,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9999081753164288,
+          "drop1Matched": 0.9948765962488362,
+          "drop07Matched": 0.9919037639123288
+        },
+        "recomputed": {
+          "bilinear": 0.9999081753164288,
+          "drop1Matched": 0.9948765962488362,
+          "drop07Matched": 0.9919037639123288
+        }
+      }
+    },
+    {
+      "star": 186,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 24,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.999908175316429,
+          "drop1Matched": 0.994876596248835,
+          "drop07Matched": 0.9919037639123282
+        },
+        "recomputed": {
+          "bilinear": 0.727891454142364,
+          "drop1Matched": 0.5896271659495208,
+          "drop07Matched": 0.6120517746819858
+        }
+      }
+    },
+    {
+      "star": 186,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.002916033524859,
+          "drop1Matched": 1.0081603888500634,
+          "drop07Matched": 1.011311259780257
+        },
+        "recomputed": {
+          "bilinear": 1.002916033524859,
+          "drop1Matched": 1.0081603888500634,
+          "drop07Matched": 1.011311259780257
+        }
+      }
+    },
+    {
+      "star": 186,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 22,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.00291603352486,
+          "drop1Matched": 1.0081603888500659,
+          "drop07Matched": 1.0113112597802552
+        },
+        "recomputed": {
+          "bilinear": 0.8224222173216484,
+          "drop1Matched": 0.6695289133377706,
+          "drop07Matched": 0.6950572733037371
+        }
+      }
+    },
+    {
+      "star": 186,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.014212835425322,
+          "drop1Matched": 1.0112337787719352,
+          "drop07Matched": 1.0087970068517165
+        },
+        "recomputed": {
+          "bilinear": 1.014212835425322,
+          "drop1Matched": 1.0112337787719352,
+          "drop07Matched": 1.0087970068517165
+        }
+      }
+    },
+    {
+      "star": 186,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 25,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0142128354253224,
+          "drop1Matched": 1.0112337787719319,
+          "drop07Matched": 1.0087970068517145
+        },
+        "recomputed": {
+          "bilinear": 0.8126284016672028,
+          "drop1Matched": 0.6511396959312244,
+          "drop07Matched": 0.687240799450705
+        }
+      }
+    },
+    {
+      "star": 187,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9874382654957569,
+          "drop1Matched": 0.9802703516526303,
+          "drop07Matched": 0.9746668255269078
+        },
+        "recomputed": {
+          "bilinear": 0.9874382654957569,
+          "drop1Matched": 0.9802703516526303,
+          "drop07Matched": 0.9746668255269078
+        }
+      }
+    },
+    {
+      "star": 187,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 14,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9874382654957572,
+          "drop1Matched": 0.9802703516526304,
+          "drop07Matched": 0.9746668255269075
+        },
+        "recomputed": {
+          "bilinear": 0.8195849118238178,
+          "drop1Matched": 0.722667971296735,
+          "drop07Matched": 0.7532375218714545
+        }
+      }
+    },
+    {
+      "star": 187,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9450712824538525,
+          "drop1Matched": 0.9501852228727825,
+          "drop07Matched": 0.953240276875506
+        },
+        "recomputed": {
+          "bilinear": 0.9450712824538525,
+          "drop1Matched": 0.9501852228727825,
+          "drop07Matched": 0.953240276875506
+        }
+      }
+    },
+    {
+      "star": 187,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 8,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9450712824538529,
+          "drop1Matched": 0.9501852228727824,
+          "drop07Matched": 0.9532402768755067
+        },
+        "recomputed": {
+          "bilinear": 0.8708646008543942,
+          "drop1Matched": 0.8123417522303908,
+          "drop07Matched": 0.8207141495936345
+        }
+      }
+    },
+    {
+      "star": 187,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0537812609580954,
+          "drop1Matched": 1.0483082150357859,
+          "drop07Matched": 1.0451463524539277
+        },
+        "recomputed": {
+          "bilinear": 1.0537812609580954,
+          "drop1Matched": 1.0483082150357859,
+          "drop07Matched": 1.0451463524539277
+        }
+      }
+    },
+    {
+      "star": 187,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 19,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0537812609580965,
+          "drop1Matched": 1.0483082150357859,
+          "drop07Matched": 1.0451463524539282
+        },
+        "recomputed": {
+          "bilinear": 0.8669180240748314,
+          "drop1Matched": 0.6985662692953115,
+          "drop07Matched": 0.7174902569587506
+        }
+      }
+    },
+    {
+      "star": 187,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0137091910922897,
+          "drop1Matched": 1.0212362104310397,
+          "drop07Matched": 1.026946545131241
+        },
+        "recomputed": {
+          "bilinear": 1.0137091910922897,
+          "drop1Matched": 1.0212362104310397,
+          "drop07Matched": 1.026946545131241
+        }
+      }
+    },
+    {
+      "star": 187,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 13,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0137091910922897,
+          "drop1Matched": 1.021236210431039,
+          "drop07Matched": 1.0269465451312412
+        },
+        "recomputed": {
+          "bilinear": 0.8781223338282313,
+          "drop1Matched": 0.766702544889358,
+          "drop07Matched": 0.7870392038513669
+        }
+      }
+    },
+    {
+      "star": 188,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9850868350289834,
+          "drop1Matched": 0.9843868158236154,
+          "drop07Matched": 0.983976990081756
+        },
+        "recomputed": {
+          "bilinear": 0.9850868350289834,
+          "drop1Matched": 0.9843868158236154,
+          "drop07Matched": 0.983976990081756
+        }
+      }
+    },
+    {
+      "star": 188,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 12,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.985086835028984,
+          "drop1Matched": 0.9843868158236156,
+          "drop07Matched": 0.9839769900817562
+        },
+        "recomputed": {
+          "bilinear": 0.874194388796948,
+          "drop1Matched": 0.7893126652407684,
+          "drop07Matched": 0.8116975501248919
+        }
+      }
+    },
+    {
+      "star": 188,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9802226902538701,
+          "drop1Matched": 0.982669453118116,
+          "drop07Matched": 0.9836835749548053
+        },
+        "recomputed": {
+          "bilinear": 0.9802226902538701,
+          "drop1Matched": 0.982669453118116,
+          "drop07Matched": 0.9836835749548053
+        }
+      }
+    },
+    {
+      "star": 188,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 13,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9802226902538694,
+          "drop1Matched": 0.9826694531181156,
+          "drop07Matched": 0.9836835749548053
+        },
+        "recomputed": {
+          "bilinear": 0.8257845585054269,
+          "drop1Matched": 0.7248149939686777,
+          "drop07Matched": 0.7453903358809315
+        }
+      }
+    },
+    {
+      "star": 188,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0227974800115158,
+          "drop1Matched": 1.0201317068473466,
+          "drop07Matched": 1.0189663340326818
+        },
+        "recomputed": {
+          "bilinear": 1.0227974800115158,
+          "drop1Matched": 1.0201317068473466,
+          "drop07Matched": 1.0189663340326818
+        }
+      }
+    },
+    {
+      "star": 188,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 13,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0227974800115154,
+          "drop1Matched": 1.0201317068473466,
+          "drop07Matched": 1.0189663340326816
+        },
+        "recomputed": {
+          "bilinear": 0.8625939318601027,
+          "drop1Matched": 0.7647760570259533,
+          "drop07Matched": 0.7823961506412836
+        }
+      }
+    },
+    {
+      "star": 188,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0118929947056294,
+          "drop1Matched": 1.012812024203488,
+          "drop07Matched": 1.0133731009180167
+        },
+        "recomputed": {
+          "bilinear": 1.0118929947056294,
+          "drop1Matched": 1.012812024203488,
+          "drop07Matched": 1.0133731009180167
+        }
+      }
+    },
+    {
+      "star": 188,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 14,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0118929947056285,
+          "drop1Matched": 1.0128120242034875,
+          "drop07Matched": 1.0133731009180162
+        },
+        "recomputed": {
+          "bilinear": 0.878761873570734,
+          "drop1Matched": 0.7659916186143237,
+          "drop07Matched": 0.7873891078161672
+        }
+      }
+    },
+    {
+      "star": 189,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9929191016479948,
+          "drop1Matched": 0.9977368926780434,
+          "drop07Matched": 1.0011131938164808
+        },
+        "recomputed": {
+          "bilinear": 0.9929191016479948,
+          "drop1Matched": 0.9977368926780434,
+          "drop07Matched": 1.0011131938164808
+        }
+      }
+    },
+    {
+      "star": 189,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 21,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9929191016479957,
+          "drop1Matched": 0.997736892678044,
+          "drop07Matched": 1.0011131938164812
+        },
+        "recomputed": {
+          "bilinear": 0.8485579304818619,
+          "drop1Matched": 0.7304129559027501,
+          "drop07Matched": 0.7500807177600687
+        }
+      }
+    },
+    {
+      "star": 189,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0064721737028375,
+          "drop1Matched": 1.0048440580138966,
+          "drop07Matched": 1.0041753830841094
+        },
+        "recomputed": {
+          "bilinear": 1.0064721737028375,
+          "drop1Matched": 1.0048440580138966,
+          "drop07Matched": 1.0041753830841094
+        }
+      }
+    },
+    {
+      "star": 189,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 19,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0064721737028373,
+          "drop1Matched": 1.0048440580138966,
+          "drop07Matched": 1.00417538308411
+        },
+        "recomputed": {
+          "bilinear": 0.8686911627479584,
+          "drop1Matched": 0.7686942606921315,
+          "drop07Matched": 0.7951844263056908
+        }
+      }
+    },
+    {
+      "star": 189,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9933593391910169,
+          "drop1Matched": 0.9951775302976593,
+          "drop07Matched": 0.9959201130018677
+        },
+        "recomputed": {
+          "bilinear": 0.9933593391910169,
+          "drop1Matched": 0.9951775302976593,
+          "drop07Matched": 0.9959201130018677
+        }
+      }
+    },
+    {
+      "star": 189,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 22,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9933593391910165,
+          "drop1Matched": 0.99517753029766,
+          "drop07Matched": 0.9959201130018679
+        },
+        "recomputed": {
+          "bilinear": 0.8487869709637416,
+          "drop1Matched": 0.7280049262506134,
+          "drop07Matched": 0.7501792884111774
+        }
+      }
+    },
+    {
+      "star": 189,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.007249385458149,
+          "drop1Matched": 1.0022415190060516,
+          "drop07Matched": 0.9987913100894329
+        },
+        "recomputed": {
+          "bilinear": 1.007249385458149,
+          "drop1Matched": 1.0022415190060516,
+          "drop07Matched": 0.9987913100894329
+        }
+      }
+    },
+    {
+      "star": 189,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 20,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0072493854581497,
+          "drop1Matched": 1.002241519006051,
+          "drop07Matched": 0.9987913100894328
+        },
+        "recomputed": {
+          "bilinear": 0.8662524483610484,
+          "drop1Matched": 0.7583504023192124,
+          "drop07Matched": 0.7853054505990444
+        }
+      }
+    },
+    {
+      "star": 195,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9933507145992051,
+          "drop1Matched": 0.9950238735794771,
+          "drop07Matched": 0.9937921901044033
+        },
+        "recomputed": {
+          "bilinear": 0.9933507145992051,
+          "drop1Matched": 0.9950238735794771,
+          "drop07Matched": 0.9937921901044033
+        }
+      }
+    },
+    {
+      "star": 195,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 14,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9933507145992052,
+          "drop1Matched": 0.9950238735794765,
+          "drop07Matched": 0.9937921901044029
+        },
+        "recomputed": {
+          "bilinear": 0.8684981284440605,
+          "drop1Matched": 0.7718437435992798,
+          "drop07Matched": 0.7875070744746782
+        }
+      }
+    },
+    {
+      "star": 195,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9957031219002236,
+          "drop1Matched": 0.9907127243196552,
+          "drop07Matched": 0.9868314277748891
+        },
+        "recomputed": {
+          "bilinear": 0.9957031219002236,
+          "drop1Matched": 0.9907127243196552,
+          "drop07Matched": 0.9868314277748891
+        }
+      }
+    },
+    {
+      "star": 195,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 14,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9957031219002247,
+          "drop1Matched": 0.9907127243196553,
+          "drop07Matched": 0.9868314277748889
+        },
+        "recomputed": {
+          "bilinear": 0.8678692189180635,
+          "drop1Matched": 0.7737230987521186,
+          "drop07Matched": 0.7964248133773479
+        }
+      }
+    },
+    {
+      "star": 195,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0047935556087189,
+          "drop1Matched": 1.010025254147365,
+          "drop07Matched": 1.0140217292434353
+        },
+        "recomputed": {
+          "bilinear": 1.0047935556087189,
+          "drop1Matched": 1.010025254147365,
+          "drop07Matched": 1.0140217292434353
+        }
+      }
+    },
+    {
+      "star": 195,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 18,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0047935556087184,
+          "drop1Matched": 1.0100252541473644,
+          "drop07Matched": 1.014021729243435
+        },
+        "recomputed": {
+          "bilinear": 0.837267611059801,
+          "drop1Matched": 0.7038706415177087,
+          "drop07Matched": 0.7159926772981812
+        }
+      }
+    },
+    {
+      "star": 195,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0061526078918508,
+          "drop1Matched": 1.004238147947988,
+          "drop07Matched": 1.0053546528671669
+        },
+        "recomputed": {
+          "bilinear": 1.0061526078918508,
+          "drop1Matched": 1.004238147947988,
+          "drop07Matched": 1.0053546528671669
+        }
+      }
+    },
+    {
+      "star": 195,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 16,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0061526078918506,
+          "drop1Matched": 1.0042381479479883,
+          "drop07Matched": 1.0053546528671662
+        },
+        "recomputed": {
+          "bilinear": 0.8534280601076889,
+          "drop1Matched": 0.7495260070096689,
+          "drop07Matched": 0.7708586919167703
+        }
+      }
+    },
+    {
+      "star": 196,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.069609396176708,
+          "drop1Matched": 1.0596824744250064,
+          "drop07Matched": 1.0504553249606685
+        },
+        "recomputed": {
+          "bilinear": 1.069609396176708,
+          "drop1Matched": 1.0596824744250064,
+          "drop07Matched": 1.0504553249606685
+        }
+      }
+    },
+    {
+      "star": 196,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 17,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0696093961767077,
+          "drop1Matched": 1.0596824744250057,
+          "drop07Matched": 1.0504553249606685
+        },
+        "recomputed": {
+          "bilinear": 0.852205118189325,
+          "drop1Matched": 0.6886196644454818,
+          "drop07Matched": 0.7227852248472041
+        }
+      }
+    },
+    {
+      "star": 196,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0402700348721634,
+          "drop1Matched": 1.0352519181213444,
+          "drop07Matched": 1.0302223336902279
+        },
+        "recomputed": {
+          "bilinear": 1.0402700348721634,
+          "drop1Matched": 1.0352519181213444,
+          "drop07Matched": 1.0302223336902279
+        }
+      }
+    },
+    {
+      "star": 196,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 15,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0402700348721632,
+          "drop1Matched": 1.035251918121345,
+          "drop07Matched": 1.0302223336902276
+        },
+        "recomputed": {
+          "bilinear": 0.8821047610465711,
+          "drop1Matched": 0.7035460622493499,
+          "drop07Matched": 0.6980767123223692
+        }
+      }
+    },
+    {
+      "star": 196,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.957545628336591,
+          "drop1Matched": 0.9629490612662592,
+          "drop07Matched": 0.9682625096879014
+        },
+        "recomputed": {
+          "bilinear": 0.957545628336591,
+          "drop1Matched": 0.9629490612662592,
+          "drop07Matched": 0.9682625096879014
+        }
+      }
+    },
+    {
+      "star": 196,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 6,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9575456283365908,
+          "drop1Matched": 0.9629490612662598,
+          "drop07Matched": 0.9682625096879017
+        },
+        "recomputed": {
+          "bilinear": 0.8920136400603496,
+          "drop1Matched": 0.8393517907575399,
+          "drop07Matched": 0.8473494998422748
+        }
+      }
+    },
+    {
+      "star": 196,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9325749406145367,
+          "drop1Matched": 0.9421165461797303,
+          "drop07Matched": 0.9510598316486835
+        },
+        "recomputed": {
+          "bilinear": 0.9325749406145367,
+          "drop1Matched": 0.9421165461797303,
+          "drop07Matched": 0.9510598316486835
+        }
+      }
+    },
+    {
+      "star": 196,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 5,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9325749406145369,
+          "drop1Matched": 0.9421165461797302,
+          "drop07Matched": 0.9510598316486834
+        },
+        "recomputed": {
+          "bilinear": 0.870204670051456,
+          "drop1Matched": 0.8202035992352716,
+          "drop07Matched": 0.8240205493830681
+        }
+      }
+    },
+    {
+      "star": 198,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9869386982530772,
+          "drop1Matched": 0.986175457818852,
+          "drop07Matched": 0.9856935348201225
+        },
+        "recomputed": {
+          "bilinear": 0.9869386982530772,
+          "drop1Matched": 0.986175457818852,
+          "drop07Matched": 0.9856935348201225
+        }
+      }
+    },
+    {
+      "star": 198,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 13,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9869386982530771,
+          "drop1Matched": 0.9861754578188523,
+          "drop07Matched": 0.9856935348201225
+        },
+        "recomputed": {
+          "bilinear": 0.8831606686522833,
+          "drop1Matched": 0.7796767451492663,
+          "drop07Matched": 0.7957688412575955
+        }
+      }
+    },
+    {
+      "star": 198,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0267060464394964,
+          "drop1Matched": 1.013389019620629,
+          "drop07Matched": 1.0060831909159915
+        },
+        "recomputed": {
+          "bilinear": 1.0267060464394964,
+          "drop1Matched": 1.013389019620629,
+          "drop07Matched": 1.0060831909159915
+        }
+      }
+    },
+    {
+      "star": 198,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 17,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.026706046439496,
+          "drop1Matched": 1.0133890196206288,
+          "drop07Matched": 1.0060831909159915
+        },
+        "recomputed": {
+          "bilinear": 0.831688509565186,
+          "drop1Matched": 0.714428268877457,
+          "drop07Matched": 0.7440704897399489
+        }
+      }
+    },
+    {
+      "star": 198,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9755106032708807,
+          "drop1Matched": 0.988225983700523,
+          "drop07Matched": 0.9952855849297638
+        },
+        "recomputed": {
+          "bilinear": 0.9755106032708807,
+          "drop1Matched": 0.988225983700523,
+          "drop07Matched": 0.9952855849297638
+        }
+      }
+    },
+    {
+      "star": 198,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 13,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9755106032708806,
+          "drop1Matched": 0.9882259837005227,
+          "drop07Matched": 0.9952855849297636
+        },
+        "recomputed": {
+          "bilinear": 0.8457742332164068,
+          "drop1Matched": 0.743466276097928,
+          "drop07Matched": 0.7518199290721425
+        }
+      }
+    },
+    {
+      "star": 198,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.010844652036544,
+          "drop1Matched": 1.0122095388532086,
+          "drop07Matched": 1.012937689322982
+        },
+        "recomputed": {
+          "bilinear": 1.010844652036544,
+          "drop1Matched": 1.0122095388532086,
+          "drop07Matched": 1.012937689322982
+        }
+      }
+    },
+    {
+      "star": 198,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 15,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0108446520365442,
+          "drop1Matched": 1.0122095388532082,
+          "drop07Matched": 1.0129376893229816
+        },
+        "recomputed": {
+          "bilinear": 0.8697139787378749,
+          "drop1Matched": 0.7626220253772388,
+          "drop07Matched": 0.7824330932797641
+        }
+      }
+    },
+    {
+      "star": 199,
+      "parity": "R",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.965849172087904,
+          "drop1Matched": 0.9666322689123931,
+          "drop07Matched": 0.9673115951323343
+        },
+        "recomputed": {
+          "bilinear": 0.965849172087904,
+          "drop1Matched": 0.9666322689123931,
+          "drop07Matched": 0.9673115951323343
+        }
+      }
+    },
+    {
+      "star": 199,
+      "parity": "R",
+      "peak": 30000.0,
+      "maskedSamples": 8,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.965849172087904,
+          "drop1Matched": 0.9666322689123931,
+          "drop07Matched": 0.9673115951323339
+        },
+        "recomputed": {
+          "bilinear": 0.8792513653688231,
+          "drop1Matched": 0.8057899658602784,
+          "drop07Matched": 0.8173611886684554
+        }
+      }
+    },
+    {
+      "star": 199,
+      "parity": "G1",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9691626516407301,
+          "drop1Matched": 0.9782092178117796,
+          "drop07Matched": 0.9851712248059805
+        },
+        "recomputed": {
+          "bilinear": 0.9691626516407301,
+          "drop1Matched": 0.9782092178117796,
+          "drop07Matched": 0.9851712248059805
+        }
+      }
+    },
+    {
+      "star": 199,
+      "parity": "G1",
+      "peak": 30000.0,
+      "maskedSamples": 10,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 0.9691626516407299,
+          "drop1Matched": 0.9782092178117797,
+          "drop07Matched": 0.9851712248059807
+        },
+        "recomputed": {
+          "bilinear": 0.8663765620417876,
+          "drop1Matched": 0.7791702052116007,
+          "drop07Matched": 0.7920243609346087
+        }
+      }
+    },
+    {
+      "star": 199,
+      "parity": "G2",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0305367495165225,
+          "drop1Matched": 1.0209171567821036,
+          "drop07Matched": 1.0135997286419383
+        },
+        "recomputed": {
+          "bilinear": 1.0305367495165225,
+          "drop1Matched": 1.0209171567821036,
+          "drop07Matched": 1.0135997286419383
+        }
+      }
+    },
+    {
+      "star": 199,
+      "parity": "G2",
+      "peak": 30000.0,
+      "maskedSamples": 14,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0305367495165223,
+          "drop1Matched": 1.0209171567821036,
+          "drop07Matched": 1.013599728641938
+        },
+        "recomputed": {
+          "bilinear": 0.8737967779577277,
+          "drop1Matched": 0.7515763648298494,
+          "drop07Matched": 0.7899583788187857
+        }
+      }
+    },
+    {
+      "star": 199,
+      "parity": "B",
+      "peak": 500.0,
+      "maskedSamples": 0,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.034451426754842,
+          "drop1Matched": 1.0342413564871984,
+          "drop07Matched": 1.0339174514114007
+        },
+        "recomputed": {
+          "bilinear": 1.034451426754842,
+          "drop1Matched": 1.0342413564871984,
+          "drop07Matched": 1.0339174514114007
+        }
+      }
+    },
+    {
+      "star": 199,
+      "parity": "B",
+      "peak": 30000.0,
+      "maskedSamples": 17,
+      "apertureCoverage": 1.0,
+      "backgroundCoverage": 1.0,
+      "status": "MEASURED",
+      "fractions": {
+        "fixed": {
+          "bilinear": 1.0344514267548424,
+          "drop1Matched": 1.0342413564871984,
+          "drop07Matched": 1.0339174514114007
+        },
+        "recomputed": {
+          "bilinear": 0.8370408310230909,
+          "drop1Matched": 0.6687490093110595,
+          "drop07Matched": 0.6889369502455942
+        }
+      }
+    }
+  ],
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

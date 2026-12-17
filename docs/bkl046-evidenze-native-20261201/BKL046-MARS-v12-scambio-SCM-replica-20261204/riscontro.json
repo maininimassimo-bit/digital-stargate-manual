@@ -1,0 +1,49 @@
+{
+  "candidateManifestSha256": "85d24cdb6ae122e5dc9c040ca7a9c8c57dc59d1214eb5e3037363829c71f6b79",
+  "canonicalRegistryChanged": false,
+  "guardRejections": {
+    "backup-tampered": "REPLICA_BACKUP_MISMATCH",
+    "candidate-tampered": "REPLICA_CANDIDATE_PIN",
+    "foreign-live-file": "REPLICA_UNRECOGNIZED_ACTIVE",
+    "historical-receipt-changed": "REPLICA_PRESERVED_RECORD"
+  },
+  "historicalRecordsPreserved": true,
+  "idempotentCommit": true,
+  "interruptionScenarios": [
+    {
+      "applyInterruptedAfter": 0,
+      "resumedToOriginal": true,
+      "rollbackInterruptedAfter": 3
+    },
+    {
+      "applyInterruptedAfter": 1,
+      "resumedToOriginal": true,
+      "rollbackInterruptedAfter": 3
+    },
+    {
+      "applyInterruptedAfter": 2,
+      "resumedToOriginal": true,
+      "rollbackInterruptedAfter": 3
+    },
+    {
+      "applyInterruptedAfter": 3,
+      "resumedToOriginal": true,
+      "rollbackInterruptedAfter": 3
+    },
+    {
+      "applyInterruptedAfter": 4,
+      "resumedToOriginal": true,
+      "rollbackInterruptedAfter": 3
+    },
+    {
+      "applyInterruptedAfter": 5,
+      "resumedToOriginal": true,
+      "rollbackInterruptedAfter": 3
+    }
+  ],
+  "locksContendedFromSeparateProcess": 2,
+  "pixInsightStarted": false,
+  "realServiceChanged": false,
+  "schema": "BKL046_MARS_V12_SCM_SWAP_REPLICA_V1",
+  "scmWasEmulated": true
+}

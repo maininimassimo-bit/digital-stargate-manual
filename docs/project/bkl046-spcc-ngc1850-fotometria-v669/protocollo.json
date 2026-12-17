@@ -1,0 +1,14 @@
+{
+  "schema": "BKL046-SPCC-NGC1850-photometric-corrections-v669",
+  "measuredReportSha256": "2f1d3530cdb745aaea3554b26b4235b2543c02ee6dec77c98626d9fe7c880bcd",
+  "predictionReportSha256": "e0ce03aa222658dcf28d9399737d2ea2f5194caec46ba8592cfe7c63ef67a468",
+  "fitsReceiptSha256": "df0fa293abbd1f63c9d1f3c1b3854f02ec129620350e900764a107be8c9702c9",
+  "imphttabSha256": "f67dea9e0eb9ddb8a871525036599114613e3bcbd2f2c763f64b68823b452c90",
+  "pamSha256": "a5738b6cad94ac6fa69aa38c8f610808454464762be9a84d9bac795a3f974b14",
+  "eeTableSha256": "57dfa01d79a27d4dd16bb69ee03ecc7bd104c7b2df1ab8ca0b7f8ef450f311e2",
+  "selection": "Exactly the three source IDs in v668; no refitted centroid or source exclusions after corrections",
+  "calwf3Scaling": "Undo FLUXCORR by dividing SCI and ERR rates by recorded PHTRATIO before comparison with the native UVIS2 response",
+  "aperture": "Apply the UVIS2 standard encircled-energy fractions at nominal 0.12 and 0.20 arcsec for 3 and 5 pixels",
+  "epoch": "Interpolate PHTFLAM2 in the exact IMPHTTAB at EXPSTART. Transfer reference response from MJD 55008 using same-table scalar sensitivity ratio.",
+  "scope": "No correction for CTE, local PSF, blending or spectral change of throughput. Separate PAM, FLUXCORR, aperture and scalar epoch effects."
+}

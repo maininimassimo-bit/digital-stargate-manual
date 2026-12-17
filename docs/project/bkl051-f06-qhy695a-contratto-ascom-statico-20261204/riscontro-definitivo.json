@@ -1,0 +1,2792 @@
+{
+  "schema": "BKL051_F06_QHY695A_ASCOM_STATIC_CONTRACT_V1",
+  "assemblies": [
+    {
+      "assembly": "ASCOM.QHYCCD.Camera.dll",
+      "assemblySha256": "eb2664577b8f8f3a4cfb038feb0d961ecb80b9bb239f110fb66223b7da74c328",
+      "interfaces": [
+        "ASCOM.DeviceInterface.ICameraV3"
+      ],
+      "clrFlags": "ILOnly, StrongNameSigned",
+      "references": [
+        {
+          "name": "mscorlib",
+          "version": "2.0.0.0"
+        },
+        {
+          "name": "System.Windows.Forms",
+          "version": "2.0.0.0"
+        },
+        {
+          "name": "ASCOM.DeviceInterfaces",
+          "version": "6.0.0.0"
+        },
+        {
+          "name": "System",
+          "version": "2.0.0.0"
+        },
+        {
+          "name": "System.Drawing",
+          "version": "2.0.0.0"
+        },
+        {
+          "name": "ASCOM.Utilities",
+          "version": "6.0.0.0"
+        },
+        {
+          "name": "ASCOM.Exceptions",
+          "version": "6.0.0.0"
+        }
+      ],
+      "nativeDll": "qhyccd1.dll",
+      "nativeSha256": "c84866c9cd7c0d5213d407d0dc65fc156408aa4b71bf513ce0d7b71f3418fbbc",
+      "nativeMachine": "Amd64",
+      "nativeNamedExports": 328,
+      "qhyPInvokeNames": [
+        "CancelQHYCCDExposing",
+        "CancelQHYCCDExposingAndReadout",
+        "CloseQHYCCD",
+        "ControlQHYCCDGuide",
+        "ControlQHYCCDShutter",
+        "ControlQHYCCDTemp",
+        "ExpQHYCCDSingleFrame",
+        "GetQHYCCDCFWStatus",
+        "GetQHYCCDChipInfo",
+        "GetQHYCCDEffectiveArea",
+        "GetQHYCCDFWVersion",
+        "GetQHYCCDId",
+        "GetQHYCCDMemLength",
+        "GetQHYCCDNumberOfReadModes",
+        "GetQHYCCDOverScanArea",
+        "GetQHYCCDParam",
+        "GetQHYCCDParamMinMaxStep",
+        "GetQHYCCDReadMode",
+        "GetQHYCCDReadModeName",
+        "GetQHYCCDReadModeResolution",
+        "GetQHYCCDSDKVersion",
+        "GetQHYCCDSingleFrame",
+        "InitQHYCCD",
+        "InitQHYCCDResource",
+        "IsQHYCCDControlAvailable",
+        "OpenQHYCCD",
+        "ReleaseQHYCCDResource",
+        "ScanQHYCCD",
+        "SendOrder2QHYCCDCFW",
+        "SetQHYCCDBinMode",
+        "SetQHYCCDParam",
+        "SetQHYCCDReadMode",
+        "SetQHYCCDResolution",
+        "SetQHYCCDStreamMode"
+      ],
+      "missingQhyPInvokeNames": [],
+      "sdkControlIds": {
+        "CONTROL_GAIN": 6,
+        "CONTROL_OFFSET": 7,
+        "CONTROL_EXPOSURE": 8,
+        "CONTROL_CURTEMP": 14,
+        "CONTROL_CURPWM": 15,
+        "CONTROL_COOLER": 18
+      },
+      "cameraMethods": {
+        "get_Connected": {
+          "calls": [
+            "Boolean.ToString",
+            "Camera.get_IsConnected",
+            "Log.LogMessage"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [],
+          "strings": [
+            "Connected Get"
+          ],
+          "throwOpcode": false
+        },
+        "set_Connected": {
+          "calls": [
+            "Boolean.ToString",
+            "Camera.CanQueryCFWStatus",
+            "Camera.create_aTimer",
+            "Camera.create_caaCommandTimer",
+            "Camera.create_cfwPosQueryTimer",
+            "Camera.create_ddrStatusTimer",
+            "Camera.get_IsConnected",
+            "Camera.start_aTimer",
+            "Camera.start_caaCommandTimer",
+            "Camera.stop_aTimer",
+            "Camera.stop_caaCommandTimer",
+            "Camera.stop_cfwPosQueryTimer",
+            "Camera.stop_ddrStatusTimer",
+            "Camera.syncCaaSequenceFromSharedMemory",
+            "Control.get_IsDisposed",
+            "Control.Hide",
+            "DDRStatusInfo..ctor",
+            "DDRStatusInfo.ClearMsg",
+            "DriverException..ctor",
+            "IntPtr.op_Inequality",
+            "libqhyccd.CancelQHYCCDExposingAndReadout",
+            "libqhyccd.CloseQHYCCD",
+            "libqhyccd.GetQHYCCDChipInfo",
+            "libqhyccd.GetQHYCCDEffectiveArea",
+            "libqhyccd.InitQHYCCD",
+            "libqhyccd.InitQHYCCDResource",
+            "libqhyccd.IsQHYCCDControlAvailable",
+            "libqhyccd.OpenQHYCCD",
+            "libqhyccd.ScanQHYCCD",
+            "libqhyccd.SetQHYCCDBinMode",
+            "libqhyccd.SetQHYCCDParam",
+            "libqhyccd.SetQHYCCDReadMode",
+            "libqhyccd.SetQHYCCDStreamMode",
+            "Log.LogMessage",
+            "MessageBox.Show",
+            "Object.ToString",
+            "ShareMemCAARotator.close_rotator",
+            "ShareMemCAARotator.init_rotator",
+            "ShareMemCAARotator.set_camera_connected",
+            "ShareMemCFW.close_filter",
+            "ShareMemCFW.init_filter",
+            "ShareMemCFW.set_filter_canQueryPos",
+            "String.Concat",
+            "Thread.Sleep",
+            "Trace.WriteLine",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            -2147483648,
+            0,
+            1,
+            2,
+            10,
+            13,
+            36,
+            50
+          ],
+          "fields": [
+            "caaRotator",
+            "caaSequenceInitialized",
+            "cameraState",
+            "camhandle",
+            "camid",
+            "canDelRowNoise",
+            "canSetQHY5IIGuidePortOnOff",
+            "canSetTransferBits",
+            "ccdbpp",
+            "ccdchiph",
+            "ccdchipw",
+            "ccdimageh",
+            "ccdimagew",
+            "ccdpixelh",
+            "ccdpixelw",
+            "cfw",
+            "connectedState",
+            "curbits",
+            "curCamId",
+            "curCCDimageH",
+            "curCCDimageW",
+            "currentFrameIndex",
+            "currentReadMode",
+            "ddrStatusDialog",
+            "ddrStatusLoggerEnabled",
+            "delRowNoise",
+            "effectiveSizeX",
+            "effectiveSizeY",
+            "effectiveStartX",
+            "effectiveStartY",
+            "gnss_on",
+            "ImgData",
+            "isQHYCCDResouceInitialized",
+            "lastCaaCommandSequence",
+            "qhy5iiGuidePortOnOff",
+            "removeOverscan",
+            "roisizex",
+            "roisizey"
+          ],
+          "strings": [
+            " 0 ",
+            " failure",
+            "ASCom---Connected  set end2",
+            "ASCOM|Driver.cs|Connected|Call libqhyccd.SetQHYCCDReadMode failur",
+            "ASCOM|Driver.cs|Connected|SetQHYCCDReadMode failur",
+            "ASCOM|Driver.cs|Connected|SetQHYCCDReadMode Success.Mode =",
+            "CancelQHYCCDExposingAndReadout",
+            "CancelQHYCCDExposingAndReadout failure",
+            "CloseQHYCCD",
+            "CloseQHYCCD failure",
+            "connect ",
+            "Connect Set",
+            "Connected Get",
+            "Connected Set",
+            "Connected to camera ",
+            "DelRowNoise ",
+            "Disconnecting camera done! ",
+            "Get QHYCCD Chip Info failed",
+            "Get QHYCCD effective area failed",
+            "GNSS  CAM_GPS",
+            "Init QHYCCD failed.",
+            "Init QHYCCD Resource failed, please contact the author",
+            "InitQHYCCD success",
+            "InitQHYCCDResource Success",
+            "MaxFrameLength is 0, Please contact the developer.",
+            "new DDRStatusInfo",
+            "new ImgData failed",
+            "NO  CAM_GPS",
+            "Not found QHYCCD device. Please check the usblink or the power",
+            "OpenQHYCCD",
+            "QHY5II Guide Mode ",
+            "Reset Bin before close",
+            "reset status",
+            "ScanQHYCCD",
+            "SetQHYCCDReadMode",
+            "SetQHYCCDReadMode success",
+            "start aTimer",
+            "transferBits "
+          ],
+          "throwOpcode": true
+        },
+        "AbortExposure": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "InvalidOperationException..ctor",
+            "libqhyccd.CancelQHYCCDExposingAndReadout",
+            "Log.LogMessage",
+            "NotConnectedException..ctor"
+          ],
+          "int32Constants": [
+            0,
+            1,
+            2
+          ],
+          "fields": [
+            "cameraState",
+            "camhandle",
+            "canAbortExposure",
+            "forceStop"
+          ],
+          "strings": [
+            "AbortExposure",
+            "called AbortExposure",
+            "no camera connected",
+            "not support AbortExposure"
+          ],
+          "throwOpcode": true
+        },
+        "get_BinX": {
+          "calls": [
+            "Log.LogMessage",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "binx"
+          ],
+          "strings": [
+            "BinX Get"
+          ],
+          "throwOpcode": false
+        },
+        "set_BinX": {
+          "calls": [
+            "Int16.ToString",
+            "InvalidValueException..ctor",
+            "Log.LogMessage",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "fields": [
+            "binx",
+            "canSetBin11",
+            "canSetBin22",
+            "canSetBin33",
+            "canSetBin44",
+            "curbinmode",
+            "maxBinX"
+          ],
+          "strings": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "BinX",
+            "BinX Set"
+          ],
+          "throwOpcode": true
+        },
+        "get_BinY": {
+          "calls": [
+            "Log.LogMessage",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "biny"
+          ],
+          "strings": [
+            "BinY Get"
+          ],
+          "throwOpcode": false
+        },
+        "set_BinY": {
+          "calls": [
+            "Int16.ToString",
+            "InvalidValueException..ctor",
+            "Log.LogMessage",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "fields": [
+            "biny",
+            "canSetBin11",
+            "canSetBin22",
+            "canSetBin33",
+            "canSetBin44",
+            "curbinmode",
+            "maxBinY"
+          ],
+          "strings": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "BinY",
+            "BinY Set"
+          ],
+          "throwOpcode": true
+        },
+        "get_CCDTemperature": {
+          "calls": [
+            "Camera.get_CanSetCCDTemperature",
+            "InvalidValueException..ctor",
+            "libqhyccd.ControlQHYCCDTemp",
+            "libqhyccd.GetQHYCCDParam"
+          ],
+          "int32Constants": [
+            14
+          ],
+          "fields": [
+            "camhandle",
+            "ccdSetTemperature",
+            "ccdTemperature",
+            "coolerOnState"
+          ],
+          "strings": [
+            "value of CCDTemperature is invalid."
+          ],
+          "throwOpcode": true
+        },
+        "get_CanSetCCDTemperature": {
+          "calls": [
+            "Boolean.ToString",
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "hasCooler"
+          ],
+          "strings": [
+            "CanSetCCDTemperature Get",
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "get_CoolerOn": {
+          "calls": [
+            "Boolean.ToString",
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "coolerOnState",
+            "hasCooler"
+          ],
+          "strings": [
+            "CoolerOn",
+            "CoolerOn Get",
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "set_CoolerOn": {
+          "calls": [
+            "Boolean.ToString",
+            "Camera.get_IsConnected",
+            "libqhyccd.SetQHYCCDParam",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0,
+            1,
+            16
+          ],
+          "fields": [
+            "camhandle",
+            "coolerOnState",
+            "hasCooler"
+          ],
+          "strings": [
+            "CoolerOn",
+            "CoolerOn Set",
+            "no camera connected",
+            "SetQHYCCDParam stop cooler"
+          ],
+          "throwOpcode": true
+        },
+        "get_Gain": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "canSetGain",
+            "curgain"
+          ],
+          "strings": [
+            "Gain",
+            "Gain Get",
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "set_Gain": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Int16.ToString",
+            "InvalidValueException..ctor",
+            "libqhyccd.SetQHYCCDParam",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0,
+            6
+          ],
+          "fields": [
+            "camhandle",
+            "canSetGain",
+            "curgain",
+            "gainmax",
+            "gainmin"
+          ],
+          "strings": [
+            "Gain",
+            "Gain Set",
+            "gain value out of range.",
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "get_GainMax": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "canSetGain",
+            "gainmax"
+          ],
+          "strings": [
+            "GainMax",
+            "GainMax Get",
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "get_GainMin": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "canSetGain",
+            "gainmin"
+          ],
+          "strings": [
+            "GainMin",
+            "GainMin Get",
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "get_Offset": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "canSetOffset",
+            "curoffset"
+          ],
+          "strings": [
+            "no camera connected",
+            "Offset",
+            "Offset Get"
+          ],
+          "throwOpcode": true
+        },
+        "set_Offset": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Int32.ToString",
+            "InvalidValueException..ctor",
+            "libqhyccd.SetQHYCCDParam",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0,
+            7
+          ],
+          "fields": [
+            "camhandle",
+            "canSetOffset",
+            "curoffset",
+            "offsetmax",
+            "offsetmin"
+          ],
+          "strings": [
+            "no camera connected",
+            "Offset",
+            "Offset Set",
+            "offset value out of range."
+          ],
+          "throwOpcode": true
+        },
+        "get_OffsetMax": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "canSetOffset",
+            "offsetmax"
+          ],
+          "strings": [
+            "no camera connected",
+            "OffsetMax",
+            "OffsetMax Get"
+          ],
+          "throwOpcode": true
+        },
+        "get_OffsetMin": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "canSetOffset",
+            "offsetmin"
+          ],
+          "strings": [
+            "no camera connected",
+            "OffsetMin",
+            "OffsetMin Get"
+          ],
+          "throwOpcode": true
+        },
+        "get_ImageArray": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "InvalidOperationException..ctor",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "String.Concat",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "fields": [
+            "cameraImageArray",
+            "cameraImageReady",
+            "curCCDimageH",
+            "curCCDimageW",
+            "roisizex",
+            "roisizey"
+          ],
+          "strings": [
+            ",curCCDimageH ",
+            ",roisizex ",
+            ",roisizey ",
+            "Can not show image with wrong size.",
+            "curCCDimageW ",
+            "ImageArray Get",
+            "no camera connected",
+            "The image size getted from QHYCCD was not equals to NumX,NumY, can not display the Image data",
+            "Throwing InvalidOperationException because of a call to ImageArray before the first image has been taken!"
+          ],
+          "throwOpcode": true
+        },
+        "get_ImageReady": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "NotConnectedException..ctor"
+          ],
+          "int32Constants": [],
+          "fields": [
+            "cameraImageReady"
+          ],
+          "strings": [
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "get_LastExposureDuration": {
+          "calls": [
+            "Double.ToString",
+            "InvalidOperationException..ctor",
+            "Log.LogMessage"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "cameraImageReady",
+            "cameraLastExposureDuration"
+          ],
+          "strings": [
+            "Call to LastExposureDuration before the first image has been taken!",
+            "LastExposureDuration Get",
+            "Throwing InvalidOperationException because of a call to LastExposureDuration before the first image has been taken!"
+          ],
+          "throwOpcode": true
+        },
+        "get_LastExposureStartTime": {
+          "calls": [
+            "DateTime.get_UtcNow",
+            "DateTime.ToString",
+            "InvalidOperationException..ctor"
+          ],
+          "int32Constants": [],
+          "fields": [
+            "cameraImageReady"
+          ],
+          "strings": [
+            "Call to LastExposureStartTime before the first image has been taken!",
+            "yyyy-MM-ddTHH:mm:ss"
+          ],
+          "throwOpcode": true
+        },
+        "get_SensorName": {
+          "calls": [
+            "Log.LogMessage"
+          ],
+          "int32Constants": [
+            0,
+            1
+          ],
+          "fields": [
+            "sensorName"
+          ],
+          "strings": [
+            "get {0}",
+            "SensorName"
+          ],
+          "throwOpcode": false
+        },
+        "get_SetCCDTemperature": {
+          "calls": [
+            "Camera.get_CanSetCCDTemperature",
+            "Camera.get_IsConnected",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "ccdSetTemperature"
+          ],
+          "strings": [
+            "no camera Connected",
+            "SetCCDTemperature"
+          ],
+          "throwOpcode": true
+        },
+        "set_SetCCDTemperature": {
+          "calls": [
+            "Camera.get_CanSetCCDTemperature",
+            "Camera.get_IsConnected",
+            "Convert.ToString",
+            "Double.ToString",
+            "InvalidValueException..ctor",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0,
+            1
+          ],
+          "fields": [
+            "ccdSetTemperature"
+          ],
+          "strings": [
+            "[-50,50]",
+            "no camera Connected",
+            "Not implemented",
+            "SetCCDTemperature",
+            "SetCCDTemperature Set"
+          ],
+          "throwOpcode": true
+        },
+        "StartExposure": {
+          "calls": [
+            "<>c__DisplayClass4..ctor",
+            "Boolean.ToString",
+            "Camera.get_CanAsymmetricBin",
+            "Camera.get_IsConnected",
+            "CultureInfo.get_InvariantCulture",
+            "DateTime.get_Now",
+            "Double.ToString",
+            "GC.Collect",
+            "GC.WaitForPendingFinalizers",
+            "InvalidOperationException..ctor",
+            "InvalidValueException..ctor",
+            "libqhyccd.ControlQHYCCDShutter",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "String.Concat",
+            "String.Format",
+            "Thread..ctor",
+            "Thread.Start",
+            "ThreadStart..ctor",
+            "TypeSpecification..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0,
+            1,
+            2
+          ],
+          "fields": [
+            "<>4__this",
+            "binx",
+            "biny",
+            "cameraImageArray",
+            "cameraImageReady",
+            "cameraLightOrDarkMode",
+            "cameraState",
+            "camhandle",
+            "ccdimageh",
+            "ccdimagew",
+            "Duration",
+            "expmax",
+            "expmin",
+            "exposureStart",
+            "forceStop",
+            "maxBinX",
+            "maxBinY",
+            "oneFrameThread",
+            "roisizex",
+            "roisizey",
+            "roistartx",
+            "roistarty"
+          ],
+          "strings": [
+            " ",
+            "{0:#.######} to {1:#.##}",
+            "0 to {0}",
+            "1 to {0}",
+            "ControlQHYCCDShutter 0",
+            "ControlQHYCCDShutter 1",
+            "Incorrect BinX {0}",
+            "Incorrect BinY {0}",
+            "Incorrect exposure Duration {0:#.######}",
+            "Incorrect Num X {0}",
+            "Incorrect Num Y {0}",
+            "Incorrect Start X {0}",
+            "Incorrect Start Y {0}",
+            "no camera connected",
+            "StartExposure",
+            "StartExposure BinX",
+            "StartExposure BinY",
+            "StartExposure Duration",
+            "StartExposure NumX",
+            "StartExposure NumY",
+            "StartExposure StartX",
+            "StartExposure StartY",
+            "the binning must be equal on the X and Y axes when CanAsymmetricBin is false"
+          ],
+          "throwOpcode": true
+        },
+        "StopExposure": {
+          "calls": [
+            "Camera.CheckConnected",
+            "Camera.get_CanStopExposure",
+            "InvalidOperationException..ctor",
+            "libqhyccd.CancelQHYCCDExposingAndReadout",
+            "Log.LogMessage",
+            "MethodNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0,
+            1
+          ],
+          "fields": [
+            "cameraState",
+            "camhandle",
+            "forceStop"
+          ],
+          "strings": [
+            "called stop exposure",
+            "Can't stop exposure when not connected",
+            "Not exposing",
+            "Not implemented",
+            "state {0}",
+            "StopExposure",
+            "StopExposure not possible if not exposing"
+          ],
+          "throwOpcode": true
+        }
+      },
+      "cameraExposureWorkers": {
+        "<StartExposure>b__2": {
+          "calls": [
+            "Camera.GetOneFrame"
+          ],
+          "int32Constants": [],
+          "fields": [
+            "<>4__this",
+            "Duration"
+          ],
+          "strings": [],
+          "throwOpcode": false
+        }
+      }
+    },
+    {
+      "assembly": "ASCOM.QHYCCD_CAM2.Camera.dll",
+      "assemblySha256": "74d36783be10957b67bad8c46d6de966b20fc2ed3fe5f61627828a127252975c",
+      "interfaces": [
+        "ASCOM.DeviceInterface.ICameraV3"
+      ],
+      "clrFlags": "ILOnly, StrongNameSigned",
+      "references": [
+        {
+          "name": "System.Windows.Forms",
+          "version": "2.0.0.0"
+        },
+        {
+          "name": "mscorlib",
+          "version": "2.0.0.0"
+        },
+        {
+          "name": "System",
+          "version": "2.0.0.0"
+        },
+        {
+          "name": "ASCOM.DeviceInterfaces",
+          "version": "6.0.0.0"
+        },
+        {
+          "name": "System.Drawing",
+          "version": "2.0.0.0"
+        },
+        {
+          "name": "ASCOM.Utilities",
+          "version": "6.0.0.0"
+        },
+        {
+          "name": "ASCOM.Exceptions",
+          "version": "6.0.0.0"
+        }
+      ],
+      "nativeDll": "qhyccd2.dll",
+      "nativeSha256": "c84866c9cd7c0d5213d407d0dc65fc156408aa4b71bf513ce0d7b71f3418fbbc",
+      "nativeMachine": "Amd64",
+      "nativeNamedExports": 328,
+      "qhyPInvokeNames": [
+        "CancelQHYCCDExposing",
+        "CancelQHYCCDExposingAndReadout",
+        "CloseQHYCCD",
+        "ControlQHYCCDGuide",
+        "ControlQHYCCDShutter",
+        "ControlQHYCCDTemp",
+        "ExpQHYCCDSingleFrame",
+        "GetQHYCCDCFWStatus",
+        "GetQHYCCDChipInfo",
+        "GetQHYCCDEffectiveArea",
+        "GetQHYCCDFWVersion",
+        "GetQHYCCDId",
+        "GetQHYCCDMemLength",
+        "GetQHYCCDNumberOfReadModes",
+        "GetQHYCCDOverScanArea",
+        "GetQHYCCDParam",
+        "GetQHYCCDParamMinMaxStep",
+        "GetQHYCCDReadMode",
+        "GetQHYCCDReadModeName",
+        "GetQHYCCDReadModeResolution",
+        "GetQHYCCDSDKVersion",
+        "GetQHYCCDSingleFrame",
+        "InitQHYCCD",
+        "InitQHYCCDResource",
+        "IsQHYCCDControlAvailable",
+        "OpenQHYCCD",
+        "ReleaseQHYCCDResource",
+        "ScanQHYCCD",
+        "SendOrder2QHYCCDCFW",
+        "SetQHYCCDBinMode",
+        "SetQHYCCDParam",
+        "SetQHYCCDReadMode",
+        "SetQHYCCDResolution",
+        "SetQHYCCDStreamMode"
+      ],
+      "missingQhyPInvokeNames": [],
+      "sdkControlIds": {
+        "CONTROL_GAIN": 6,
+        "CONTROL_OFFSET": 7,
+        "CONTROL_EXPOSURE": 8,
+        "CONTROL_CURTEMP": 14,
+        "CONTROL_CURPWM": 15,
+        "CONTROL_COOLER": 18
+      },
+      "cameraMethods": {
+        "get_Connected": {
+          "calls": [
+            "Boolean.ToString",
+            "Camera.get_IsConnected",
+            "Log.LogMessage"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [],
+          "strings": [
+            "Connected Get"
+          ],
+          "throwOpcode": false
+        },
+        "set_Connected": {
+          "calls": [
+            "Boolean.ToString",
+            "Camera.CanQueryCFWStatus",
+            "Camera.create_aTimer",
+            "Camera.create_caaCommandTimer",
+            "Camera.create_cfwPosQueryTimer",
+            "Camera.create_ddrStatusTimer",
+            "Camera.get_IsConnected",
+            "Camera.start_aTimer",
+            "Camera.start_caaCommandTimer",
+            "Camera.stop_aTimer",
+            "Camera.stop_caaCommandTimer",
+            "Camera.stop_cfwPosQueryTimer",
+            "Camera.stop_ddrStatusTimer",
+            "Camera.syncCaaSequenceFromSharedMemory",
+            "Control.get_IsDisposed",
+            "Control.Hide",
+            "DDRStatusInfo..ctor",
+            "DDRStatusInfo.ClearMsg",
+            "DriverException..ctor",
+            "IntPtr.op_Inequality",
+            "libqhyccd.CancelQHYCCDExposingAndReadout",
+            "libqhyccd.CloseQHYCCD",
+            "libqhyccd.GetQHYCCDChipInfo",
+            "libqhyccd.GetQHYCCDEffectiveArea",
+            "libqhyccd.InitQHYCCD",
+            "libqhyccd.InitQHYCCDResource",
+            "libqhyccd.IsQHYCCDControlAvailable",
+            "libqhyccd.OpenQHYCCD",
+            "libqhyccd.ScanQHYCCD",
+            "libqhyccd.SetQHYCCDBinMode",
+            "libqhyccd.SetQHYCCDParam",
+            "libqhyccd.SetQHYCCDReadMode",
+            "libqhyccd.SetQHYCCDStreamMode",
+            "Log.LogMessage",
+            "MessageBox.Show",
+            "Object.ToString",
+            "ShareMemCAARotator.close_rotator",
+            "ShareMemCAARotator.init_rotator",
+            "ShareMemCAARotator.set_camera_connected",
+            "ShareMemCFW.close_filter",
+            "ShareMemCFW.init_filter",
+            "ShareMemCFW.set_filter_canQueryPos",
+            "String.Concat",
+            "Thread.Sleep",
+            "Trace.WriteLine",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            -2147483648,
+            0,
+            1,
+            2,
+            10,
+            13,
+            36,
+            50
+          ],
+          "fields": [
+            "caaRotator",
+            "caaSequenceInitialized",
+            "cameraState",
+            "camhandle",
+            "camid",
+            "canDelRowNoise",
+            "canSetQHY5IIGuidePortOnOff",
+            "canSetTransferBits",
+            "ccdbpp",
+            "ccdchiph",
+            "ccdchipw",
+            "ccdimageh",
+            "ccdimagew",
+            "ccdpixelh",
+            "ccdpixelw",
+            "cfw",
+            "connectedState",
+            "curbits",
+            "curCamId",
+            "curCCDimageH",
+            "curCCDimageW",
+            "currentFrameIndex",
+            "currentReadMode",
+            "ddrStatusDialog",
+            "ddrStatusLoggerEnabled",
+            "delRowNoise",
+            "effectiveSizeX",
+            "effectiveSizeY",
+            "effectiveStartX",
+            "effectiveStartY",
+            "gnss_on",
+            "ImgData",
+            "isQHYCCDResouceInitialized",
+            "lastCaaCommandSequence",
+            "qhy5iiGuidePortOnOff",
+            "removeOverscan",
+            "roisizex",
+            "roisizey"
+          ],
+          "strings": [
+            " 0 ",
+            " failure",
+            "ASCom---Connected  set end2",
+            "ASCOM|Driver.cs|Connected|Call libqhyccd.SetQHYCCDReadMode failur",
+            "ASCOM|Driver.cs|Connected|SetQHYCCDReadMode failur",
+            "ASCOM|Driver.cs|Connected|SetQHYCCDReadMode Success.Mode =",
+            "CancelQHYCCDExposingAndReadout",
+            "CancelQHYCCDExposingAndReadout failure",
+            "CloseQHYCCD",
+            "CloseQHYCCD failure",
+            "connect ",
+            "Connect Set",
+            "Connected Get",
+            "Connected Set",
+            "Connected to camera ",
+            "DelRowNoise ",
+            "Disconnecting camera done! ",
+            "Get QHYCCD Chip Info failed",
+            "Get QHYCCD effective area failed",
+            "GNSS  CAM_GPS",
+            "Init QHYCCD failed.",
+            "Init QHYCCD Resource failed, please contact the author",
+            "InitQHYCCD success",
+            "InitQHYCCDResource Success",
+            "MaxFrameLength is 0, Please contact the developer.",
+            "new DDRStatusInfo",
+            "new ImgData failed",
+            "NO  CAM_GPS",
+            "Not found QHYCCD device. Please check the usblink or the power",
+            "OpenQHYCCD",
+            "QHY5II Guide Mode ",
+            "Reset Bin before close",
+            "reset status",
+            "ScanQHYCCD",
+            "SetQHYCCDReadMode",
+            "SetQHYCCDReadMode success",
+            "start aTimer",
+            "transferBits "
+          ],
+          "throwOpcode": true
+        },
+        "AbortExposure": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "InvalidOperationException..ctor",
+            "libqhyccd.CancelQHYCCDExposingAndReadout",
+            "Log.LogMessage",
+            "NotConnectedException..ctor"
+          ],
+          "int32Constants": [
+            0,
+            1,
+            2
+          ],
+          "fields": [
+            "cameraState",
+            "camhandle",
+            "canAbortExposure",
+            "forceStop"
+          ],
+          "strings": [
+            "AbortExposure",
+            "called AbortExposure",
+            "no camera connected",
+            "not support AbortExposure"
+          ],
+          "throwOpcode": true
+        },
+        "get_BinX": {
+          "calls": [
+            "Log.LogMessage",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "binx"
+          ],
+          "strings": [
+            "BinX Get"
+          ],
+          "throwOpcode": false
+        },
+        "set_BinX": {
+          "calls": [
+            "Int16.ToString",
+            "InvalidValueException..ctor",
+            "Log.LogMessage",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "fields": [
+            "binx",
+            "canSetBin11",
+            "canSetBin22",
+            "canSetBin33",
+            "canSetBin44",
+            "curbinmode",
+            "maxBinX"
+          ],
+          "strings": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "BinX",
+            "BinX Set"
+          ],
+          "throwOpcode": true
+        },
+        "get_BinY": {
+          "calls": [
+            "Log.LogMessage",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "biny"
+          ],
+          "strings": [
+            "BinY Get"
+          ],
+          "throwOpcode": false
+        },
+        "set_BinY": {
+          "calls": [
+            "Int16.ToString",
+            "InvalidValueException..ctor",
+            "Log.LogMessage",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "fields": [
+            "biny",
+            "canSetBin11",
+            "canSetBin22",
+            "canSetBin33",
+            "canSetBin44",
+            "curbinmode",
+            "maxBinY"
+          ],
+          "strings": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "BinY",
+            "BinY Set"
+          ],
+          "throwOpcode": true
+        },
+        "get_CCDTemperature": {
+          "calls": [
+            "Camera.get_CanSetCCDTemperature",
+            "InvalidValueException..ctor",
+            "libqhyccd.ControlQHYCCDTemp",
+            "libqhyccd.GetQHYCCDParam"
+          ],
+          "int32Constants": [
+            14
+          ],
+          "fields": [
+            "camhandle",
+            "ccdSetTemperature",
+            "ccdTemperature",
+            "coolerOnState"
+          ],
+          "strings": [
+            "value of CCDTemperature is invalid."
+          ],
+          "throwOpcode": true
+        },
+        "get_CanSetCCDTemperature": {
+          "calls": [
+            "Boolean.ToString",
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "hasCooler"
+          ],
+          "strings": [
+            "CanSetCCDTemperature Get",
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "get_CoolerOn": {
+          "calls": [
+            "Boolean.ToString",
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "coolerOnState",
+            "hasCooler"
+          ],
+          "strings": [
+            "CoolerOn",
+            "CoolerOn Get",
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "set_CoolerOn": {
+          "calls": [
+            "Boolean.ToString",
+            "Camera.get_IsConnected",
+            "libqhyccd.SetQHYCCDParam",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0,
+            1,
+            16
+          ],
+          "fields": [
+            "camhandle",
+            "coolerOnState",
+            "hasCooler"
+          ],
+          "strings": [
+            "CoolerOn",
+            "CoolerOn Set",
+            "no camera connected",
+            "SetQHYCCDParam stop cooler"
+          ],
+          "throwOpcode": true
+        },
+        "get_Gain": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "canSetGain",
+            "curgain"
+          ],
+          "strings": [
+            "Gain",
+            "Gain Get",
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "set_Gain": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Int16.ToString",
+            "InvalidValueException..ctor",
+            "libqhyccd.SetQHYCCDParam",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0,
+            6
+          ],
+          "fields": [
+            "camhandle",
+            "canSetGain",
+            "curgain",
+            "gainmax",
+            "gainmin"
+          ],
+          "strings": [
+            "Gain",
+            "Gain Set",
+            "gain value out of range.",
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "get_GainMax": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "canSetGain",
+            "gainmax"
+          ],
+          "strings": [
+            "GainMax",
+            "GainMax Get",
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "get_GainMin": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "canSetGain",
+            "gainmin"
+          ],
+          "strings": [
+            "GainMin",
+            "GainMin Get",
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "get_Offset": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "canSetOffset",
+            "curoffset"
+          ],
+          "strings": [
+            "no camera connected",
+            "Offset",
+            "Offset Get"
+          ],
+          "throwOpcode": true
+        },
+        "set_Offset": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Int32.ToString",
+            "InvalidValueException..ctor",
+            "libqhyccd.SetQHYCCDParam",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0,
+            7
+          ],
+          "fields": [
+            "camhandle",
+            "canSetOffset",
+            "curoffset",
+            "offsetmax",
+            "offsetmin"
+          ],
+          "strings": [
+            "no camera connected",
+            "Offset",
+            "Offset Set",
+            "offset value out of range."
+          ],
+          "throwOpcode": true
+        },
+        "get_OffsetMax": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "canSetOffset",
+            "offsetmax"
+          ],
+          "strings": [
+            "no camera connected",
+            "OffsetMax",
+            "OffsetMax Get"
+          ],
+          "throwOpcode": true
+        },
+        "get_OffsetMin": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "canSetOffset",
+            "offsetmin"
+          ],
+          "strings": [
+            "no camera connected",
+            "OffsetMin",
+            "OffsetMin Get"
+          ],
+          "throwOpcode": true
+        },
+        "get_ImageArray": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "InvalidOperationException..ctor",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "String.Concat",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "fields": [
+            "cameraImageArray",
+            "cameraImageReady",
+            "curCCDimageH",
+            "curCCDimageW",
+            "roisizex",
+            "roisizey"
+          ],
+          "strings": [
+            ",curCCDimageH ",
+            ",roisizex ",
+            ",roisizey ",
+            "Can not show image with wrong size.",
+            "curCCDimageW ",
+            "ImageArray Get",
+            "no camera connected",
+            "The image size getted from QHYCCD was not equals to NumX,NumY, can not display the Image data",
+            "Throwing InvalidOperationException because of a call to ImageArray before the first image has been taken!"
+          ],
+          "throwOpcode": true
+        },
+        "get_ImageReady": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "NotConnectedException..ctor"
+          ],
+          "int32Constants": [],
+          "fields": [
+            "cameraImageReady"
+          ],
+          "strings": [
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "get_LastExposureDuration": {
+          "calls": [
+            "Double.ToString",
+            "InvalidOperationException..ctor",
+            "Log.LogMessage"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "cameraImageReady",
+            "cameraLastExposureDuration"
+          ],
+          "strings": [
+            "Call to LastExposureDuration before the first image has been taken!",
+            "LastExposureDuration Get",
+            "Throwing InvalidOperationException because of a call to LastExposureDuration before the first image has been taken!"
+          ],
+          "throwOpcode": true
+        },
+        "get_LastExposureStartTime": {
+          "calls": [
+            "DateTime.get_UtcNow",
+            "DateTime.ToString",
+            "InvalidOperationException..ctor"
+          ],
+          "int32Constants": [],
+          "fields": [
+            "cameraImageReady"
+          ],
+          "strings": [
+            "Call to LastExposureStartTime before the first image has been taken!",
+            "yyyy-MM-ddTHH:mm:ss"
+          ],
+          "throwOpcode": true
+        },
+        "get_SensorName": {
+          "calls": [
+            "Log.LogMessage"
+          ],
+          "int32Constants": [
+            0,
+            1
+          ],
+          "fields": [
+            "sensorName"
+          ],
+          "strings": [
+            "get {0}",
+            "SensorName"
+          ],
+          "throwOpcode": false
+        },
+        "get_SetCCDTemperature": {
+          "calls": [
+            "Camera.get_CanSetCCDTemperature",
+            "Camera.get_IsConnected",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "ccdSetTemperature"
+          ],
+          "strings": [
+            "no camera Connected",
+            "SetCCDTemperature"
+          ],
+          "throwOpcode": true
+        },
+        "set_SetCCDTemperature": {
+          "calls": [
+            "Camera.get_CanSetCCDTemperature",
+            "Camera.get_IsConnected",
+            "Convert.ToString",
+            "Double.ToString",
+            "InvalidValueException..ctor",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0,
+            1
+          ],
+          "fields": [
+            "ccdSetTemperature"
+          ],
+          "strings": [
+            "[-50,50]",
+            "no camera Connected",
+            "Not implemented",
+            "SetCCDTemperature",
+            "SetCCDTemperature Set"
+          ],
+          "throwOpcode": true
+        },
+        "StartExposure": {
+          "calls": [
+            "<>c__DisplayClass4..ctor",
+            "Boolean.ToString",
+            "Camera.get_CanAsymmetricBin",
+            "Camera.get_IsConnected",
+            "CultureInfo.get_InvariantCulture",
+            "DateTime.get_Now",
+            "Double.ToString",
+            "GC.Collect",
+            "GC.WaitForPendingFinalizers",
+            "InvalidOperationException..ctor",
+            "InvalidValueException..ctor",
+            "libqhyccd.ControlQHYCCDShutter",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "String.Concat",
+            "String.Format",
+            "Thread..ctor",
+            "Thread.Start",
+            "ThreadStart..ctor",
+            "TypeSpecification..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0,
+            1,
+            2
+          ],
+          "fields": [
+            "<>4__this",
+            "binx",
+            "biny",
+            "cameraImageArray",
+            "cameraImageReady",
+            "cameraLightOrDarkMode",
+            "cameraState",
+            "camhandle",
+            "ccdimageh",
+            "ccdimagew",
+            "Duration",
+            "expmax",
+            "expmin",
+            "exposureStart",
+            "forceStop",
+            "maxBinX",
+            "maxBinY",
+            "oneFrameThread",
+            "roisizex",
+            "roisizey",
+            "roistartx",
+            "roistarty"
+          ],
+          "strings": [
+            " ",
+            "{0:#.######} to {1:#.##}",
+            "0 to {0}",
+            "1 to {0}",
+            "ControlQHYCCDShutter 0",
+            "ControlQHYCCDShutter 1",
+            "Incorrect BinX {0}",
+            "Incorrect BinY {0}",
+            "Incorrect exposure Duration {0:#.######}",
+            "Incorrect Num X {0}",
+            "Incorrect Num Y {0}",
+            "Incorrect Start X {0}",
+            "Incorrect Start Y {0}",
+            "no camera connected",
+            "StartExposure",
+            "StartExposure BinX",
+            "StartExposure BinY",
+            "StartExposure Duration",
+            "StartExposure NumX",
+            "StartExposure NumY",
+            "StartExposure StartX",
+            "StartExposure StartY",
+            "the binning must be equal on the X and Y axes when CanAsymmetricBin is false"
+          ],
+          "throwOpcode": true
+        },
+        "StopExposure": {
+          "calls": [
+            "Camera.CheckConnected",
+            "Camera.get_CanStopExposure",
+            "InvalidOperationException..ctor",
+            "libqhyccd.CancelQHYCCDExposingAndReadout",
+            "Log.LogMessage",
+            "MethodNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0,
+            1
+          ],
+          "fields": [
+            "cameraState",
+            "camhandle",
+            "forceStop"
+          ],
+          "strings": [
+            "called stop exposure",
+            "Can't stop exposure when not connected",
+            "Not exposing",
+            "Not implemented",
+            "state {0}",
+            "StopExposure",
+            "StopExposure not possible if not exposing"
+          ],
+          "throwOpcode": true
+        }
+      },
+      "cameraExposureWorkers": {
+        "<StartExposure>b__2": {
+          "calls": [
+            "Camera.GetOneFrame"
+          ],
+          "int32Constants": [],
+          "fields": [
+            "<>4__this",
+            "Duration"
+          ],
+          "strings": [],
+          "throwOpcode": false
+        }
+      }
+    },
+    {
+      "assembly": "ASCOM.QHYCCD_GUIDER.Camera.dll",
+      "assemblySha256": "3566f252eb741f3da087d5bef7b46deca7fbb6e11f7c4d74e3cf44d56437e3ce",
+      "interfaces": [
+        "ASCOM.DeviceInterface.ICameraV3"
+      ],
+      "clrFlags": "ILOnly, StrongNameSigned",
+      "references": [
+        {
+          "name": "mscorlib",
+          "version": "2.0.0.0"
+        },
+        {
+          "name": "System.Windows.Forms",
+          "version": "2.0.0.0"
+        },
+        {
+          "name": "ASCOM.DeviceInterfaces",
+          "version": "6.0.0.0"
+        },
+        {
+          "name": "System",
+          "version": "2.0.0.0"
+        },
+        {
+          "name": "ASCOM.Utilities",
+          "version": "6.0.0.0"
+        },
+        {
+          "name": "System.Drawing",
+          "version": "2.0.0.0"
+        },
+        {
+          "name": "ASCOM.Exceptions",
+          "version": "6.0.0.0"
+        }
+      ],
+      "nativeDll": "qhyccdguider.dll",
+      "nativeSha256": "c84866c9cd7c0d5213d407d0dc65fc156408aa4b71bf513ce0d7b71f3418fbbc",
+      "nativeMachine": "Amd64",
+      "nativeNamedExports": 328,
+      "qhyPInvokeNames": [
+        "CancelQHYCCDExposing",
+        "CancelQHYCCDExposingAndReadout",
+        "CloseQHYCCD",
+        "ControlQHYCCDGuide",
+        "ControlQHYCCDShutter",
+        "ControlQHYCCDTemp",
+        "ExpQHYCCDSingleFrame",
+        "GetQHYCCDCFWStatus",
+        "GetQHYCCDChipInfo",
+        "GetQHYCCDEffectiveArea",
+        "GetQHYCCDFWVersion",
+        "GetQHYCCDId",
+        "GetQHYCCDMemLength",
+        "GetQHYCCDNumberOfReadModes",
+        "GetQHYCCDOverScanArea",
+        "GetQHYCCDParam",
+        "GetQHYCCDParamMinMaxStep",
+        "GetQHYCCDReadMode",
+        "GetQHYCCDReadModeName",
+        "GetQHYCCDReadModeResolution",
+        "GetQHYCCDSDKVersion",
+        "GetQHYCCDSingleFrame",
+        "InitQHYCCD",
+        "InitQHYCCDResource",
+        "IsQHYCCDControlAvailable",
+        "OpenQHYCCD",
+        "ReleaseQHYCCDResource",
+        "ScanQHYCCD",
+        "SendOrder2QHYCCDCFW",
+        "SetQHYCCDBinMode",
+        "SetQHYCCDParam",
+        "SetQHYCCDReadMode",
+        "SetQHYCCDResolution",
+        "SetQHYCCDStreamMode"
+      ],
+      "missingQhyPInvokeNames": [],
+      "sdkControlIds": {
+        "CONTROL_GAIN": 6,
+        "CONTROL_OFFSET": 7,
+        "CONTROL_EXPOSURE": 8,
+        "CONTROL_CURTEMP": 14,
+        "CONTROL_CURPWM": 15,
+        "CONTROL_COOLER": 18
+      },
+      "cameraMethods": {
+        "get_Connected": {
+          "calls": [
+            "Boolean.ToString",
+            "Camera.get_IsConnected",
+            "Log.LogMessage"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [],
+          "strings": [
+            "Connected Get"
+          ],
+          "throwOpcode": false
+        },
+        "set_Connected": {
+          "calls": [
+            "Boolean.ToString",
+            "Camera.CanQueryCFWStatus",
+            "Camera.create_aTimer",
+            "Camera.create_caaCommandTimer",
+            "Camera.create_cfwPosQueryTimer",
+            "Camera.create_ddrStatusTimer",
+            "Camera.get_IsConnected",
+            "Camera.start_aTimer",
+            "Camera.start_caaCommandTimer",
+            "Camera.stop_aTimer",
+            "Camera.stop_caaCommandTimer",
+            "Camera.stop_cfwPosQueryTimer",
+            "Camera.stop_ddrStatusTimer",
+            "Camera.syncCaaSequenceFromSharedMemory",
+            "Control.get_IsDisposed",
+            "Control.Hide",
+            "DDRStatusInfo..ctor",
+            "DDRStatusInfo.ClearMsg",
+            "DriverException..ctor",
+            "IntPtr.op_Inequality",
+            "libqhyccd.CancelQHYCCDExposingAndReadout",
+            "libqhyccd.CloseQHYCCD",
+            "libqhyccd.GetQHYCCDChipInfo",
+            "libqhyccd.GetQHYCCDEffectiveArea",
+            "libqhyccd.InitQHYCCD",
+            "libqhyccd.InitQHYCCDResource",
+            "libqhyccd.IsQHYCCDControlAvailable",
+            "libqhyccd.OpenQHYCCD",
+            "libqhyccd.ScanQHYCCD",
+            "libqhyccd.SetQHYCCDBinMode",
+            "libqhyccd.SetQHYCCDParam",
+            "libqhyccd.SetQHYCCDReadMode",
+            "libqhyccd.SetQHYCCDStreamMode",
+            "Log.LogMessage",
+            "MessageBox.Show",
+            "Object.ToString",
+            "ShareMemCAARotator.close_rotator",
+            "ShareMemCAARotator.init_rotator",
+            "ShareMemCAARotator.set_camera_connected",
+            "ShareMemCFW.close_filter",
+            "ShareMemCFW.init_filter",
+            "ShareMemCFW.set_filter_canQueryPos",
+            "String.Concat",
+            "Thread.Sleep",
+            "Trace.WriteLine",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            -2147483648,
+            0,
+            1,
+            2,
+            10,
+            13,
+            36,
+            50
+          ],
+          "fields": [
+            "caaRotator",
+            "caaSequenceInitialized",
+            "cameraState",
+            "camhandle",
+            "camid",
+            "canDelRowNoise",
+            "canSetQHY5IIGuidePortOnOff",
+            "canSetTransferBits",
+            "ccdbpp",
+            "ccdchiph",
+            "ccdchipw",
+            "ccdimageh",
+            "ccdimagew",
+            "ccdpixelh",
+            "ccdpixelw",
+            "cfw",
+            "connectedState",
+            "curbits",
+            "curCamId",
+            "curCCDimageH",
+            "curCCDimageW",
+            "currentFrameIndex",
+            "currentReadMode",
+            "ddrStatusDialog",
+            "ddrStatusLoggerEnabled",
+            "delRowNoise",
+            "effectiveSizeX",
+            "effectiveSizeY",
+            "effectiveStartX",
+            "effectiveStartY",
+            "gnss_on",
+            "ImgData",
+            "isQHYCCDResouceInitialized",
+            "lastCaaCommandSequence",
+            "qhy5iiGuidePortOnOff",
+            "removeOverscan",
+            "roisizex",
+            "roisizey"
+          ],
+          "strings": [
+            " 0 ",
+            " failure",
+            "ASCom---Connected  set end2",
+            "ASCOM|Driver.cs|Connected|Call libqhyccd.SetQHYCCDReadMode failur",
+            "ASCOM|Driver.cs|Connected|SetQHYCCDReadMode failur",
+            "ASCOM|Driver.cs|Connected|SetQHYCCDReadMode Success.Mode =",
+            "CancelQHYCCDExposingAndReadout",
+            "CancelQHYCCDExposingAndReadout failure",
+            "CloseQHYCCD",
+            "CloseQHYCCD failure",
+            "connect ",
+            "Connect Set",
+            "Connected Get",
+            "Connected Set",
+            "Connected to camera ",
+            "DelRowNoise ",
+            "Disconnecting camera done! ",
+            "Get QHYCCD Chip Info failed",
+            "Get QHYCCD effective area failed",
+            "GNSS  CAM_GPS",
+            "Init QHYCCD failed.",
+            "Init QHYCCD Resource failed, please contact the author",
+            "InitQHYCCD success",
+            "InitQHYCCDResource Success",
+            "MaxFrameLength is 0, Please contact the developer.",
+            "new DDRStatusInfo",
+            "new ImgData failed",
+            "NO  CAM_GPS",
+            "Not found QHYCCD device. Please check the usblink or the power",
+            "OpenQHYCCD",
+            "QHY5II Guide Mode ",
+            "Reset Bin before close",
+            "reset status",
+            "ScanQHYCCD",
+            "SetQHYCCDReadMode",
+            "SetQHYCCDReadMode success",
+            "start aTimer",
+            "transferBits "
+          ],
+          "throwOpcode": true
+        },
+        "AbortExposure": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "InvalidOperationException..ctor",
+            "libqhyccd.CancelQHYCCDExposingAndReadout",
+            "Log.LogMessage",
+            "NotConnectedException..ctor"
+          ],
+          "int32Constants": [
+            0,
+            1,
+            2
+          ],
+          "fields": [
+            "cameraState",
+            "camhandle",
+            "canAbortExposure",
+            "forceStop"
+          ],
+          "strings": [
+            "AbortExposure",
+            "called AbortExposure",
+            "no camera connected",
+            "not support AbortExposure"
+          ],
+          "throwOpcode": true
+        },
+        "get_BinX": {
+          "calls": [
+            "Log.LogMessage",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "binx"
+          ],
+          "strings": [
+            "BinX Get"
+          ],
+          "throwOpcode": false
+        },
+        "set_BinX": {
+          "calls": [
+            "Int16.ToString",
+            "InvalidValueException..ctor",
+            "Log.LogMessage",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "fields": [
+            "binx",
+            "canSetBin11",
+            "canSetBin22",
+            "canSetBin33",
+            "canSetBin44",
+            "curbinmode",
+            "maxBinX"
+          ],
+          "strings": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "BinX",
+            "BinX Set"
+          ],
+          "throwOpcode": true
+        },
+        "get_BinY": {
+          "calls": [
+            "Log.LogMessage",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "biny"
+          ],
+          "strings": [
+            "BinY Get"
+          ],
+          "throwOpcode": false
+        },
+        "set_BinY": {
+          "calls": [
+            "Int16.ToString",
+            "InvalidValueException..ctor",
+            "Log.LogMessage",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "fields": [
+            "biny",
+            "canSetBin11",
+            "canSetBin22",
+            "canSetBin33",
+            "canSetBin44",
+            "curbinmode",
+            "maxBinY"
+          ],
+          "strings": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "BinY",
+            "BinY Set"
+          ],
+          "throwOpcode": true
+        },
+        "get_CCDTemperature": {
+          "calls": [
+            "Camera.get_CanSetCCDTemperature",
+            "InvalidValueException..ctor",
+            "libqhyccd.ControlQHYCCDTemp",
+            "libqhyccd.GetQHYCCDParam"
+          ],
+          "int32Constants": [
+            14
+          ],
+          "fields": [
+            "camhandle",
+            "ccdSetTemperature",
+            "ccdTemperature",
+            "coolerOnState"
+          ],
+          "strings": [
+            "value of CCDTemperature is invalid."
+          ],
+          "throwOpcode": true
+        },
+        "get_CanSetCCDTemperature": {
+          "calls": [
+            "Boolean.ToString",
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "hasCooler"
+          ],
+          "strings": [
+            "CanSetCCDTemperature Get",
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "get_CoolerOn": {
+          "calls": [
+            "Boolean.ToString",
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "coolerOnState",
+            "hasCooler"
+          ],
+          "strings": [
+            "CoolerOn",
+            "CoolerOn Get",
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "set_CoolerOn": {
+          "calls": [
+            "Boolean.ToString",
+            "Camera.get_IsConnected",
+            "libqhyccd.SetQHYCCDParam",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0,
+            1,
+            16
+          ],
+          "fields": [
+            "camhandle",
+            "coolerOnState",
+            "hasCooler"
+          ],
+          "strings": [
+            "CoolerOn",
+            "CoolerOn Set",
+            "no camera connected",
+            "SetQHYCCDParam stop cooler"
+          ],
+          "throwOpcode": true
+        },
+        "get_Gain": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "canSetGain",
+            "curgain"
+          ],
+          "strings": [
+            "Gain",
+            "Gain Get",
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "set_Gain": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Int16.ToString",
+            "InvalidValueException..ctor",
+            "libqhyccd.SetQHYCCDParam",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0,
+            6
+          ],
+          "fields": [
+            "camhandle",
+            "canSetGain",
+            "curgain",
+            "gainmax",
+            "gainmin"
+          ],
+          "strings": [
+            "Gain",
+            "Gain Set",
+            "gain value out of range.",
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "get_GainMax": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "canSetGain",
+            "gainmax"
+          ],
+          "strings": [
+            "GainMax",
+            "GainMax Get",
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "get_GainMin": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "canSetGain",
+            "gainmin"
+          ],
+          "strings": [
+            "GainMin",
+            "GainMin Get",
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "get_Offset": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "canSetOffset",
+            "curoffset"
+          ],
+          "strings": [
+            "no camera connected",
+            "Offset",
+            "Offset Get"
+          ],
+          "throwOpcode": true
+        },
+        "set_Offset": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Int32.ToString",
+            "InvalidValueException..ctor",
+            "libqhyccd.SetQHYCCDParam",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0,
+            7
+          ],
+          "fields": [
+            "camhandle",
+            "canSetOffset",
+            "curoffset",
+            "offsetmax",
+            "offsetmin"
+          ],
+          "strings": [
+            "no camera connected",
+            "Offset",
+            "Offset Set",
+            "offset value out of range."
+          ],
+          "throwOpcode": true
+        },
+        "get_OffsetMax": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "canSetOffset",
+            "offsetmax"
+          ],
+          "strings": [
+            "no camera connected",
+            "OffsetMax",
+            "OffsetMax Get"
+          ],
+          "throwOpcode": true
+        },
+        "get_OffsetMin": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "canSetOffset",
+            "offsetmin"
+          ],
+          "strings": [
+            "no camera connected",
+            "OffsetMin",
+            "OffsetMin Get"
+          ],
+          "throwOpcode": true
+        },
+        "get_ImageArray": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "InvalidOperationException..ctor",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "String.Concat",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "fields": [
+            "cameraImageArray",
+            "cameraImageReady",
+            "curCCDimageH",
+            "curCCDimageW",
+            "roisizex",
+            "roisizey"
+          ],
+          "strings": [
+            ",curCCDimageH ",
+            ",roisizex ",
+            ",roisizey ",
+            "Can not show image with wrong size.",
+            "curCCDimageW ",
+            "ImageArray Get",
+            "no camera connected",
+            "The image size getted from QHYCCD was not equals to NumX,NumY, can not display the Image data",
+            "Throwing InvalidOperationException because of a call to ImageArray before the first image has been taken!"
+          ],
+          "throwOpcode": true
+        },
+        "get_ImageReady": {
+          "calls": [
+            "Camera.get_IsConnected",
+            "NotConnectedException..ctor"
+          ],
+          "int32Constants": [],
+          "fields": [
+            "cameraImageReady"
+          ],
+          "strings": [
+            "no camera connected"
+          ],
+          "throwOpcode": true
+        },
+        "get_LastExposureDuration": {
+          "calls": [
+            "Double.ToString",
+            "InvalidOperationException..ctor",
+            "Log.LogMessage"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "cameraImageReady",
+            "cameraLastExposureDuration"
+          ],
+          "strings": [
+            "Call to LastExposureDuration before the first image has been taken!",
+            "LastExposureDuration Get",
+            "Throwing InvalidOperationException because of a call to LastExposureDuration before the first image has been taken!"
+          ],
+          "throwOpcode": true
+        },
+        "get_LastExposureStartTime": {
+          "calls": [
+            "DateTime.get_UtcNow",
+            "DateTime.ToString",
+            "InvalidOperationException..ctor"
+          ],
+          "int32Constants": [],
+          "fields": [
+            "cameraImageReady"
+          ],
+          "strings": [
+            "Call to LastExposureStartTime before the first image has been taken!",
+            "yyyy-MM-ddTHH:mm:ss"
+          ],
+          "throwOpcode": true
+        },
+        "get_SensorName": {
+          "calls": [
+            "Log.LogMessage"
+          ],
+          "int32Constants": [
+            0,
+            1
+          ],
+          "fields": [
+            "sensorName"
+          ],
+          "strings": [
+            "get {0}",
+            "SensorName"
+          ],
+          "throwOpcode": false
+        },
+        "get_SetCCDTemperature": {
+          "calls": [
+            "Camera.get_CanSetCCDTemperature",
+            "Camera.get_IsConnected",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0
+          ],
+          "fields": [
+            "ccdSetTemperature"
+          ],
+          "strings": [
+            "no camera Connected",
+            "SetCCDTemperature"
+          ],
+          "throwOpcode": true
+        },
+        "set_SetCCDTemperature": {
+          "calls": [
+            "Camera.get_CanSetCCDTemperature",
+            "Camera.get_IsConnected",
+            "Convert.ToString",
+            "Double.ToString",
+            "InvalidValueException..ctor",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "PropertyNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0,
+            1
+          ],
+          "fields": [
+            "ccdSetTemperature"
+          ],
+          "strings": [
+            "[-50,50]",
+            "no camera Connected",
+            "Not implemented",
+            "SetCCDTemperature",
+            "SetCCDTemperature Set"
+          ],
+          "throwOpcode": true
+        },
+        "StartExposure": {
+          "calls": [
+            "<>c__DisplayClass4..ctor",
+            "Boolean.ToString",
+            "Camera.get_CanAsymmetricBin",
+            "Camera.get_IsConnected",
+            "CultureInfo.get_InvariantCulture",
+            "DateTime.get_Now",
+            "Double.ToString",
+            "GC.Collect",
+            "GC.WaitForPendingFinalizers",
+            "InvalidOperationException..ctor",
+            "InvalidValueException..ctor",
+            "libqhyccd.ControlQHYCCDShutter",
+            "Log.LogMessage",
+            "NotConnectedException..ctor",
+            "String.Concat",
+            "String.Format",
+            "Thread..ctor",
+            "Thread.Start",
+            "ThreadStart..ctor",
+            "TypeSpecification..ctor",
+            "UInt32.ToString"
+          ],
+          "int32Constants": [
+            0,
+            1,
+            2
+          ],
+          "fields": [
+            "<>4__this",
+            "binx",
+            "biny",
+            "cameraImageArray",
+            "cameraImageReady",
+            "cameraLightOrDarkMode",
+            "cameraState",
+            "camhandle",
+            "ccdimageh",
+            "ccdimagew",
+            "Duration",
+            "expmax",
+            "expmin",
+            "exposureStart",
+            "forceStop",
+            "maxBinX",
+            "maxBinY",
+            "oneFrameThread",
+            "roisizex",
+            "roisizey",
+            "roistartx",
+            "roistarty"
+          ],
+          "strings": [
+            " ",
+            "{0:#.######} to {1:#.##}",
+            "0 to {0}",
+            "1 to {0}",
+            "ControlQHYCCDShutter 0",
+            "ControlQHYCCDShutter 1",
+            "Incorrect BinX {0}",
+            "Incorrect BinY {0}",
+            "Incorrect exposure Duration {0:#.######}",
+            "Incorrect Num X {0}",
+            "Incorrect Num Y {0}",
+            "Incorrect Start X {0}",
+            "Incorrect Start Y {0}",
+            "no camera connected",
+            "StartExposure",
+            "StartExposure BinX",
+            "StartExposure BinY",
+            "StartExposure Duration",
+            "StartExposure NumX",
+            "StartExposure NumY",
+            "StartExposure StartX",
+            "StartExposure StartY",
+            "the binning must be equal on the X and Y axes when CanAsymmetricBin is false"
+          ],
+          "throwOpcode": true
+        },
+        "StopExposure": {
+          "calls": [
+            "Camera.CheckConnected",
+            "Camera.get_CanStopExposure",
+            "InvalidOperationException..ctor",
+            "libqhyccd.CancelQHYCCDExposingAndReadout",
+            "Log.LogMessage",
+            "MethodNotImplementedException..ctor"
+          ],
+          "int32Constants": [
+            0,
+            1
+          ],
+          "fields": [
+            "cameraState",
+            "camhandle",
+            "forceStop"
+          ],
+          "strings": [
+            "called stop exposure",
+            "Can't stop exposure when not connected",
+            "Not exposing",
+            "Not implemented",
+            "state {0}",
+            "StopExposure",
+            "StopExposure not possible if not exposing"
+          ],
+          "throwOpcode": true
+        }
+      },
+      "cameraExposureWorkers": {
+        "<StartExposure>b__2": {
+          "calls": [
+            "Camera.GetOneFrame"
+          ],
+          "int32Constants": [],
+          "fields": [
+            "<>4__this",
+            "Duration"
+          ],
+          "strings": [],
+          "throwOpcode": false
+        }
+      }
+    }
+  ],
+  "inspectedMetadataOnly": true,
+  "interfaceRegistrationVerified": false,
+  "hardwareControlsVerified": false,
+  "exposureStartPropertyClockSource": "host_utc_read_at_getter",
+  "exposureStartPropertyFormat": "yyyy-MM-ddTHH:mm:ss",
+  "frameTimeProvenanceVerified": false,
+  "cameraAcquired": false,
+  "nativeAdmissionRequested": false,
+  "scientificClosures": 0
+}

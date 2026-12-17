@@ -1,0 +1,7 @@
+# BKL-046 · Verifica del wrapper FeatureRegistration
+
+La prova carica in Node il file FeatureRegistrationEngine.js originale di PixInsight 1.9.6, dopo averne controllato l’impronta contro l’inventario della copia installata. Fornisce risposte controllate al posto del motore di registrazione e della spline. Il nodo verificato comprende il passaggio dei parametri e la costruzione del risultato, fino alla chiamata delle primitive native simulate. [Inventario delle dipendenze](../bkl046-semantica-script-installati-v602-20261203/README.md)
+
+Sono passati sette casi. Il wrapper inoltra parametri, riferimento e bersaglio. Un risultato non valido conserva il messaggio e non costruisce la spline. Con distorsione disponibile, 15 punti non bastano mentre 16 attivano la spline, se permessa. Il wrapper segnala il modello effettivo quando differisce da quello richiesto. Con il rilevamento dei livelli, il valore di levigatura usato come ripiego è zero. Un valore esplicito restituito dal motore ha precedenza.
+
+Due esecuzioni hanno prodotto il medesimo JSON. Per riprodurre usare verifica.cjs con Node, la radice della copia installata e riscontro.json dell’inventario delle dipendenze. Lo script installato viene letto e non viene modificato. La prova non avvia PixInsight e non verifica il rilevatore, la spline numerica, il ricampionamento o la conservazione del flusso su immagini reali. Nessuna chiusura scientifica.

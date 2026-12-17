@@ -1,0 +1,1 @@
+{"rows":3205,"sha256":"6768a871e92c1a74e1517e90ca42f0f445bf1e8f9f7e3d19f335357c9e62b46f","query":"SELECT TOP 4000 source_id,ra,dec,pmra,pmdec,phot_g_mean_mag FROM gaia.dr3lite WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',84.120053,-5.190157,2.1)) AND phot_g_mean_mag < 14 ORDER BY phot_g_mean_mag ASC,source_id ASC","source":"https://dc.g-vo.org/tap/sync"}

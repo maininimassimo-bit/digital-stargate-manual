@@ -1,0 +1,729 @@
+{
+  "schema": "BKL046_SMP31_TEMPLATE_DISPERSION_SHARED_RESIDUAL_V1",
+  "evidenceSha256": "d3770944b4311f9144d6de31fbc603e53f7bfb417aadad129ee73ea9a724c1a7",
+  "implementationSha256": "619e86929c7d6b487ecbb646e101954207f4de3ed7b55790a677ec71adc3bd9c",
+  "matchedApertureSums": 51,
+  "longReference": "c4d_190108_080340",
+  "identicalReferenceForAllTemplatesWithinLong": true,
+  "decompositionSeparatesPhysicalBiasFromNoise": false,
+  "variationIsNotAnUncertaintyInterval": true,
+  "sameExposureTruthAvailable": false,
+  "scientificClosure": false,
+  "summary": {
+    "1.5": {
+      "longFrames": 7,
+      "dependentPairs": 11,
+      "commonSquaredResidualShareRange": [
+        0.9514159262333082,
+        0.985662868707688
+      ],
+      "commonSquaredResidualShareMedian": 0.9697636079866923,
+      "absolutePairwisePixelDifferenceRange": [
+        0.018494656685770616,
+        0.035531730475272236
+      ],
+      "allTemplatesHaveCommonShareOverHalf": true
+    },
+    "2.5": {
+      "longFrames": 7,
+      "dependentPairs": 11,
+      "commonSquaredResidualShareRange": [
+        0.9536937507389229,
+        0.98728382746844
+      ],
+      "commonSquaredResidualShareMedian": 0.9708846209706629,
+      "absolutePairwisePixelDifferenceRange": [
+        0.01629655443463031,
+        0.03468571819842801
+      ],
+      "allTemplatesHaveCommonShareOverHalf": true
+    },
+    "3.5": {
+      "longFrames": 7,
+      "dependentPairs": 11,
+      "commonSquaredResidualShareRange": [
+        0.9544142344826324,
+        0.9878921493614071
+      ],
+      "commonSquaredResidualShareMedian": 0.9709610208138849,
+      "absolutePairwisePixelDifferenceRange": [
+        0.015436683308492585,
+        0.032989117330067395
+      ],
+      "allTemplatesHaveCommonShareOverHalf": true
+    }
+  },
+  "cases": [
+    {
+      "long": "c4d_190108_071321",
+      "templates": [
+        "c4d_190109_050035",
+        "c4d_190109_050240",
+        "c4d_200217_045222"
+      ],
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0,
+          "commonShareOfSquaredResidual": 0.9514159262333082,
+          "templateDispersionShareOfSquaredResidual": 0.048584073766691854,
+          "commonRmsRelativeToReference": 0.08268748029025556,
+          "templateRmsRelativeToReference": 0.018685361879907304,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.07776663378735608,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.07832018064923042,
+          "apertureAreaFractionWithSameResidualSign": 0.8708414872798436,
+          "referenceEnergyFractionWithSameResidualSign": 0.9799392261155816,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": 0.012530846191230526,
+              "fractionalAbsolutePixelDifference": 0.023259522224626607,
+              "rmsDifferenceRelativeToReference": 0.025177634021657208
+            },
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_200217_045222"
+              ],
+              "fractionalSignedFluxDifference": -0.01188462493323793,
+              "fractionalAbsolutePixelDifference": 0.03171170830416181,
+              "rmsDifferenceRelativeToReference": 0.03277050803857582
+            },
+            {
+              "templates": [
+                "c4d_190109_050240",
+                "c4d_200217_045222"
+              ],
+              "fractionalSignedFluxDifference": -0.024415471124468457,
+              "fractionalAbsolutePixelDifference": 0.02698134131923775,
+              "rmsDifferenceRelativeToReference": 0.03787433544252577
+            }
+          ]
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 1.0,
+          "commonShareOfSquaredResidual": 0.9536937507389229,
+          "templateDispersionShareOfSquaredResidual": 0.04630624926107722,
+          "commonRmsRelativeToReference": 0.08468900387304122,
+          "templateRmsRelativeToReference": 0.018661319944297986,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.08821913098856059,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.0888235001891574,
+          "apertureAreaFractionWithSameResidualSign": 0.9330042313117066,
+          "referenceEnergyFractionWithSameResidualSign": 0.9760130296270975,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": 0.010456171433861182,
+              "fractionalAbsolutePixelDifference": 0.021004573498445554,
+              "rmsDifferenceRelativeToReference": 0.025135523453047124
+            },
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_200217_045222"
+              ],
+              "fractionalSignedFluxDifference": -0.01201478890774667,
+              "fractionalAbsolutePixelDifference": 0.029366725744425674,
+              "rmsDifferenceRelativeToReference": 0.032965738594408954
+            },
+            {
+              "templates": [
+                "c4d_190109_050240",
+                "c4d_200217_045222"
+              ],
+              "fractionalSignedFluxDifference": -0.022470960341607848,
+              "fractionalAbsolutePixelDifference": 0.024547856905489888,
+              "rmsDifferenceRelativeToReference": 0.03762538103777152
+            }
+          ]
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 1.0,
+          "commonShareOfSquaredResidual": 0.9544142344826324,
+          "templateDispersionShareOfSquaredResidual": 0.04558576551736773,
+          "commonRmsRelativeToReference": 0.08532119777688615,
+          "templateRmsRelativeToReference": 0.018646748608708213,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.0954450301467635,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.09601795451648883,
+          "apertureAreaFractionWithSameResidualSign": 0.9658027357811375,
+          "referenceEnergyFractionWithSameResidualSign": 0.976050474756377,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": 0.00991231492524993,
+              "fractionalAbsolutePixelDifference": 0.019911952031718888,
+              "rmsDifferenceRelativeToReference": 0.02511589680675523
+            },
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_200217_045222"
+              ],
+              "fractionalSignedFluxDifference": -0.01139001724214896,
+              "fractionalAbsolutePixelDifference": 0.027839168830677302,
+              "rmsDifferenceRelativeToReference": 0.032939997905683784
+            },
+            {
+              "templates": [
+                "c4d_190109_050240",
+                "c4d_200217_045222"
+              ],
+              "fractionalSignedFluxDifference": -0.02130233216739889,
+              "fractionalAbsolutePixelDifference": 0.023271169516608316,
+              "rmsDifferenceRelativeToReference": 0.03759600203017903
+            }
+          ]
+        }
+      ],
+      "dispersionEstimableFromAvailableTemplates": true
+    },
+    {
+      "long": "c4d_190108_072715",
+      "templates": [
+        "c4d_190109_050035",
+        "c4d_190109_050240",
+        "c4d_200217_045222"
+      ],
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0,
+          "commonShareOfSquaredResidual": 0.9713560013377259,
+          "templateDispersionShareOfSquaredResidual": 0.02864399866227374,
+          "commonRmsRelativeToReference": 0.10242756297872935,
+          "templateRmsRelativeToReference": 0.017589133628794867,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.0880369745116582,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.08883252127990693,
+          "apertureAreaFractionWithSameResidualSign": 0.8618935837245695,
+          "referenceEnergyFractionWithSameResidualSign": 0.9774571448504494,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": 0.012043292272782951,
+              "fractionalAbsolutePixelDifference": 0.026861388982048713,
+              "rmsDifferenceRelativeToReference": 0.030327234155367422
+            },
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_200217_045222"
+              ],
+              "fractionalSignedFluxDifference": -0.0005895976235050118,
+              "fractionalAbsolutePixelDifference": 0.03355464982145722,
+              "rmsDifferenceRelativeToReference": 0.036116669225412096
+            },
+            {
+              "templates": [
+                "c4d_190109_050240",
+                "c4d_200217_045222"
+              ],
+              "fractionalSignedFluxDifference": -0.012632889896287962,
+              "fractionalAbsolutePixelDifference": 0.018494656685770616,
+              "rmsDifferenceRelativeToReference": 0.02366946701664634
+            }
+          ]
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 0.9999999999999998,
+          "commonShareOfSquaredResidual": 0.9708846209706629,
+          "templateDispersionShareOfSquaredResidual": 0.02911537902933706,
+          "commonRmsRelativeToReference": 0.10129385265726934,
+          "templateRmsRelativeToReference": 0.017541248569354122,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.08304497618765391,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.0838871917841823,
+          "apertureAreaFractionWithSameResidualSign": 0.922611509779091,
+          "referenceEnergyFractionWithSameResidualSign": 0.9719678866973547,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": 0.010671277111214473,
+              "fractionalAbsolutePixelDifference": 0.02362637820560914,
+              "rmsDifferenceRelativeToReference": 0.030390792081742623
+            },
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_200217_045222"
+              ],
+              "fractionalSignedFluxDifference": -0.0009182037939432252,
+              "fractionalAbsolutePixelDifference": 0.029274295059464113,
+              "rmsDifferenceRelativeToReference": 0.03596247635524693
+            },
+            {
+              "templates": [
+                "c4d_190109_050240",
+                "c4d_200217_045222"
+              ],
+              "fractionalSignedFluxDifference": -0.011589480905157696,
+              "fractionalAbsolutePixelDifference": 0.01629655443463031,
+              "rmsDifferenceRelativeToReference": 0.023502311873290417
+            }
+          ]
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 0.9999999999999998,
+          "commonShareOfSquaredResidual": 0.9709610208138849,
+          "templateDispersionShareOfSquaredResidual": 0.029038979186114904,
+          "commonRmsRelativeToReference": 0.10134635198359249,
+          "templateRmsRelativeToReference": 0.017526608898452235,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.08407143012674502,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.08486919891057795,
+          "apertureAreaFractionWithSameResidualSign": 0.9605338691159586,
+          "referenceEnergyFractionWithSameResidualSign": 0.972014657782992,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": 0.010108369318640668,
+              "fractionalAbsolutePixelDifference": 0.02237978538439702,
+              "rmsDifferenceRelativeToReference": 0.030365428484579834
+            },
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_200217_045222"
+              ],
+              "fractionalSignedFluxDifference": -0.0008696500318499779,
+              "fractionalAbsolutePixelDifference": 0.027729484787610652,
+              "rmsDifferenceRelativeToReference": 0.03593246248436264
+            },
+            {
+              "templates": [
+                "c4d_190109_050240",
+                "c4d_200217_045222"
+              ],
+              "fractionalSignedFluxDifference": -0.010978019350490647,
+              "fractionalAbsolutePixelDifference": 0.015436683308492585,
+              "rmsDifferenceRelativeToReference": 0.023482697206059697
+            }
+          ]
+        }
+      ],
+      "dispersionEstimableFromAvailableTemplates": true
+    },
+    {
+      "long": "c4d_190109_051942",
+      "templates": [
+        "c4d_190109_050035",
+        "c4d_190109_050240"
+      ],
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0000000000000002,
+          "commonShareOfSquaredResidual": 0.9535844445844531,
+          "templateDispersionShareOfSquaredResidual": 0.046415555415547004,
+          "commonRmsRelativeToReference": 0.08577886950815687,
+          "templateRmsRelativeToReference": 0.0189248530160058,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.0823260306217086,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.0828399112387886,
+          "apertureAreaFractionWithSameResidualSign": 0.9281530652089026,
+          "referenceEnergyFractionWithSameResidualSign": 0.9861328832747326,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": 0.022615888311278004,
+              "fractionalAbsolutePixelDifference": 0.03372234720471983,
+              "rmsDifferenceRelativeToReference": 0.037849706032011605
+            }
+          ]
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 1.0,
+          "commonShareOfSquaredResidual": 0.9607269621703464,
+          "templateDispersionShareOfSquaredResidual": 0.039273037829653745,
+          "commonRmsRelativeToReference": 0.09426627055944134,
+          "templateRmsRelativeToReference": 0.019059152451414794,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.11772689334512731,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.11830708802776899,
+          "apertureAreaFractionWithSameResidualSign": 0.9578355586788475,
+          "referenceEnergyFractionWithSameResidualSign": 0.982393910885759,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": 0.020136286239102658,
+              "fractionalAbsolutePixelDifference": 0.032079163395101425,
+              "rmsDifferenceRelativeToReference": 0.038118304902829594
+            }
+          ]
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 0.9999999999999998,
+          "commonShareOfSquaredResidual": 0.9625785827374097,
+          "templateDispersionShareOfSquaredResidual": 0.03742141726258987,
+          "commonRmsRelativeToReference": 0.09659164304639306,
+          "templateRmsRelativeToReference": 0.0190450260977848,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.14001078806969555,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.14056113509590665,
+          "apertureAreaFractionWithSameResidualSign": 0.9784869128719972,
+          "referenceEnergyFractionWithSameResidualSign": 0.9824205869135151,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": 0.019113401873504056,
+              "fractionalAbsolutePixelDifference": 0.030526837027119714,
+              "rmsDifferenceRelativeToReference": 0.038090052195569615
+            }
+          ]
+        }
+      ],
+      "dispersionEstimableFromAvailableTemplates": true
+    },
+    {
+      "long": "c4d_190109_055148",
+      "templates": [
+        "c4d_190109_050035",
+        "c4d_190109_050240"
+      ],
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0,
+          "commonShareOfSquaredResidual": 0.9577841691716651,
+          "templateDispersionShareOfSquaredResidual": 0.04221583082833461,
+          "commonRmsRelativeToReference": 0.08743863721587324,
+          "templateRmsRelativeToReference": 0.018357233133820778,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.08138892539550395,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.08219008753227786,
+          "apertureAreaFractionWithSameResidualSign": 0.8729476153244721,
+          "referenceEnergyFractionWithSameResidualSign": 0.9766942227177422,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": 0.025126957481364454,
+              "fractionalAbsolutePixelDifference": 0.035531730475272236,
+              "rmsDifferenceRelativeToReference": 0.03671446626764155
+            }
+          ]
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 1.0000000000000002,
+          "commonShareOfSquaredResidual": 0.9649281217818704,
+          "templateDispersionShareOfSquaredResidual": 0.035071878218129786,
+          "commonRmsRelativeToReference": 0.09700710017437529,
+          "templateRmsRelativeToReference": 0.018494200127450316,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.11983015632978314,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.12069243503005421,
+          "apertureAreaFractionWithSameResidualSign": 0.9435745521230072,
+          "referenceEnergyFractionWithSameResidualSign": 0.9743367138202358,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": 0.02305730927155756,
+              "fractionalAbsolutePixelDifference": 0.03468571819842801,
+              "rmsDifferenceRelativeToReference": 0.03698840025490064
+            }
+          ]
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 1.0,
+          "commonShareOfSquaredResidual": 0.9666624775225556,
+          "templateDispersionShareOfSquaredResidual": 0.033337522477443995,
+          "commonRmsRelativeToReference": 0.0995108760833548,
+          "templateRmsRelativeToReference": 0.01847990694181799,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.14232122444443088,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.143138506916744,
+          "apertureAreaFractionWithSameResidualSign": 0.9712105945012236,
+          "referenceEnergyFractionWithSameResidualSign": 0.9743772159457809,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": 0.021903351061871492,
+              "fractionalAbsolutePixelDifference": 0.032989117330067395,
+              "rmsDifferenceRelativeToReference": 0.03695981388363598
+            }
+          ]
+        }
+      ],
+      "dispersionEstimableFromAvailableTemplates": true
+    },
+    {
+      "long": "c4d_190109_063328",
+      "templates": [
+        "c4d_190109_050035",
+        "c4d_190109_050240"
+      ],
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0,
+          "commonShareOfSquaredResidual": 0.9784042443352781,
+          "templateDispersionShareOfSquaredResidual": 0.021595755664721817,
+          "commonRmsRelativeToReference": 0.08773476948189127,
+          "templateRmsRelativeToReference": 0.013034572077451415,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.08352845815838368,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.08433590446908167,
+          "apertureAreaFractionWithSameResidualSign": 0.9211764705882354,
+          "referenceEnergyFractionWithSameResidualSign": 0.987676356695762,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": 0.009035539130370657,
+              "fractionalAbsolutePixelDifference": 0.025716884639406586,
+              "rmsDifferenceRelativeToReference": 0.026069144154902822
+            }
+          ]
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 0.9999999999999998,
+          "commonShareOfSquaredResidual": 0.9813377159241987,
+          "templateDispersionShareOfSquaredResidual": 0.01866228407580096,
+          "commonRmsRelativeToReference": 0.09814155183913673,
+          "templateRmsRelativeToReference": 0.013533996929022319,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.12368764303423596,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.1244249738354111,
+          "apertureAreaFractionWithSameResidualSign": 0.9647141848976711,
+          "referenceEnergyFractionWithSameResidualSign": 0.9859309189031242,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": 0.00863154141465217,
+              "fractionalAbsolutePixelDifference": 0.027784002128011125,
+              "rmsDifferenceRelativeToReference": 0.027067993858044637
+            }
+          ]
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 0.9999999999999998,
+          "commonShareOfSquaredResidual": 0.9823761548956987,
+          "templateDispersionShareOfSquaredResidual": 0.017623845104301705,
+          "commonRmsRelativeToReference": 0.1009729808251264,
+          "templateRmsRelativeToReference": 0.013524356328286219,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.14797161432759742,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.1486705434990276,
+          "apertureAreaFractionWithSameResidualSign": 0.982000143998848,
+          "referenceEnergyFractionWithSameResidualSign": 0.985952948773879,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": 0.00821920134334486,
+              "fractionalAbsolutePixelDifference": 0.02655370091520773,
+              "rmsDifferenceRelativeToReference": 0.027048712656572434
+            }
+          ]
+        }
+      ],
+      "dispersionEstimableFromAvailableTemplates": true
+    },
+    {
+      "long": "c4d_190109_064720",
+      "templates": [
+        "c4d_190109_050035"
+      ],
+      "radii": [],
+      "dispersionEstimableFromAvailableTemplates": false
+    },
+    {
+      "long": "c4d_190109_071505",
+      "templates": [
+        "c4d_190109_050035",
+        "c4d_190109_050240"
+      ],
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0,
+          "commonShareOfSquaredResidual": 0.9697636079866923,
+          "templateDispersionShareOfSquaredResidual": 0.03023639201330786,
+          "commonRmsRelativeToReference": 0.09605395540136336,
+          "templateRmsRelativeToReference": 0.01696083759942192,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.0899244291322885,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.09046745970139235,
+          "apertureAreaFractionWithSameResidualSign": 0.8956453511180855,
+          "referenceEnergyFractionWithSameResidualSign": 0.9776765578716612,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": 0.01519684465654224,
+              "fractionalAbsolutePixelDifference": 0.02945352759634486,
+              "rmsDifferenceRelativeToReference": 0.03392167519884384
+            }
+          ]
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 1.0,
+          "commonShareOfSquaredResidual": 0.9736475430170299,
+          "templateDispersionShareOfSquaredResidual": 0.026352456982970562,
+          "commonRmsRelativeToReference": 0.1059885708722978,
+          "templateRmsRelativeToReference": 0.01743687710547006,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.1293765773604681,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.13008683628177486,
+          "apertureAreaFractionWithSameResidualSign": 0.9506346967559942,
+          "referenceEnergyFractionWithSameResidualSign": 0.9751583874973916,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": 0.016278571595988348,
+              "fractionalAbsolutePixelDifference": 0.030440123951196683,
+              "rmsDifferenceRelativeToReference": 0.03487375421094011
+            }
+          ]
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 1.0,
+          "commonShareOfSquaredResidual": 0.9749360573063256,
+          "templateDispersionShareOfSquaredResidual": 0.025063942693674547,
+          "commonRmsRelativeToReference": 0.10866735700139768,
+          "templateRmsRelativeToReference": 0.017423513347271005,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.15351942020567658,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.15419276311215335,
+          "apertureAreaFractionWithSameResidualSign": 0.9748165203626421,
+          "referenceEnergyFractionWithSameResidualSign": 0.9751971663228601,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": 0.01548607757740324,
+              "fractionalAbsolutePixelDifference": 0.028943137384034895,
+              "rmsDifferenceRelativeToReference": 0.034847026694542
+            }
+          ]
+        }
+      ],
+      "dispersionEstimableFromAvailableTemplates": true
+    },
+    {
+      "long": "c4d_190109_072858",
+      "templates": [
+        "c4d_190109_050035",
+        "c4d_190109_050240"
+      ],
+      "radii": [
+        {
+          "radiusArcsec": 1.5,
+          "supportFraction": 1.0000000000000002,
+          "commonShareOfSquaredResidual": 0.985662868707688,
+          "templateDispersionShareOfSquaredResidual": 0.01433713129231193,
+          "commonRmsRelativeToReference": 0.09409318623916489,
+          "templateRmsRelativeToReference": 0.011348151055901383,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.0879974505679473,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.08834052651687359,
+          "apertureAreaFractionWithSameResidualSign": 0.939984411535464,
+          "referenceEnergyFractionWithSameResidualSign": 0.9888816277199315,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": -0.004120977449356933,
+              "fractionalAbsolutePixelDifference": 0.021012634756302283,
+              "rmsDifferenceRelativeToReference": 0.022696302111802766
+            }
+          ]
+        },
+        {
+          "radiusArcsec": 2.5,
+          "supportFraction": 1.0,
+          "commonShareOfSquaredResidual": 0.98728382746844,
+          "templateDispersionShareOfSquaredResidual": 0.012716172531559124,
+          "commonRmsRelativeToReference": 0.10375537994318842,
+          "templateRmsRelativeToReference": 0.011775187180317413,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.1279555964012042,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.12835490819332596,
+          "apertureAreaFractionWithSameResidualSign": 0.97191800056164,
+          "referenceEnergyFractionWithSameResidualSign": 0.9869617852595814,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": -0.002603373708338734,
+              "fractionalAbsolutePixelDifference": 0.02240713916220046,
+              "rmsDifferenceRelativeToReference": 0.023550374360634826
+            }
+          ]
+        },
+        {
+          "radiusArcsec": 3.5,
+          "supportFraction": 0.9999999999999998,
+          "commonShareOfSquaredResidual": 0.9878921493614071,
+          "templateDispersionShareOfSquaredResidual": 0.012107850638592151,
+          "commonRmsRelativeToReference": 0.10628610986286707,
+          "templateRmsRelativeToReference": 0.011766716020598785,
+          "absoluteMeanResidualRelativeToReferenceFlux": 0.15198642376294572,
+          "meanOfAbsoluteResidualRelativeToReferenceFlux": 0.1523650021800309,
+          "apertureAreaFractionWithSameResidualSign": 0.9856641100996344,
+          "referenceEnergyFractionWithSameResidualSign": 0.9869823217146095,
+          "pairs": [
+            {
+              "templates": [
+                "c4d_190109_050035",
+                "c4d_190109_050240"
+              ],
+              "fractionalSignedFluxDifference": -0.0025007412275715357,
+              "fractionalAbsolutePixelDifference": 0.02140919169208994,
+              "rmsDifferenceRelativeToReference": 0.02353343204119757
+            }
+          ]
+        }
+      ],
+      "dispersionEstimableFromAvailableTemplates": true
+    }
+  ]
+}

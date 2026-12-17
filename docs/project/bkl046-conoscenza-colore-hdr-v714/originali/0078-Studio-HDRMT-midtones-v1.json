@@ -1,0 +1,145 @@
+{
+  "date": "2026-10-13",
+  "status": "SELECTED_MEDIAN_RECOVERY_NOT_INTEGRATED_SIGNAL_PRESERVATION",
+  "verification": {
+    "file": "Verifica-HDRMT-midtones-v1.json",
+    "sha256": "4af42404015b3c6b7684877a62d619ad235afb9d8ec758c1ba4e244a2b37df69"
+  },
+  "findings": [
+    "Eight mono Float64 native cases reuse identical constant/profile inputs from prior no-balance study. Wavelet/median modes each use automatic and manual0.5 midtones balance;3 layers,1 iteration, masks and deringing off.",
+    "Manual0.5 outputs equal no-balance outputs exactly in all four comparisons.",
+    "Automatic profile output medians recover input median within3.3e-15. Sample-sum ratios nevertheless become1.0533015 wavelet and2.8885841 median. Maximum pixel differences from input0.333176 and0.805198.",
+    "Constant0.2 fields still map tozero with automatic or manual0.5 balance. Automatic recovery is not a universal invariant, including this degenerate field.",
+    "All calls execute, finite products save/reopen exactly; original parent files match archived hashes. No new stochastic fields."
+  ],
+  "metrics": [
+    {
+      "id": "constant_wavelet_auto",
+      "inputMedian": 0.2,
+      "outputMedian": 0.0,
+      "noBalanceMedian": 0.0,
+      "inputSampleSum": 3276.8000000000006,
+      "outputSampleSum": 0.0,
+      "sampleSumRatio": 0.0,
+      "outputRange": [
+        0.0,
+        0.0
+      ],
+      "maxDifferenceFromNoBalance": 0.0,
+      "maxDifferenceFromInput": 0.2
+    },
+    {
+      "id": "constant_median_auto",
+      "inputMedian": 0.2,
+      "outputMedian": 0.0,
+      "noBalanceMedian": 0.0,
+      "inputSampleSum": 3276.8000000000006,
+      "outputSampleSum": 0.0,
+      "sampleSumRatio": 0.0,
+      "outputRange": [
+        0.0,
+        0.0
+      ],
+      "maxDifferenceFromNoBalance": 0.0,
+      "maxDifferenceFromInput": 0.2
+    },
+    {
+      "id": "profile_wavelet_auto",
+      "inputMedian": 0.021834793836199816,
+      "outputMedian": 0.0218347938361966,
+      "noBalanceMedian": 0.00030929237185448814,
+      "inputSampleSum": 1179.6463865526116,
+      "outputSampleSum": 1242.5233093974507,
+      "sampleSumRatio": 1.05330150082398,
+      "outputRange": [
+        0.0,
+        0.9956480386261743
+      ],
+      "maxDifferenceFromNoBalance": 0.7892529681780951,
+      "maxDifferenceFromInput": 0.33317610421349414
+    },
+    {
+      "id": "profile_median_auto",
+      "inputMedian": 0.021834793836199816,
+      "outputMedian": 0.021834793836199816,
+      "noBalanceMedian": 1.8853560392582615e-06,
+      "inputSampleSum": 1179.6463865526116,
+      "outputSampleSum": 3407.5078307811195,
+      "sampleSumRatio": 2.8885841296383665,
+      "outputRange": [
+        0.0,
+        0.9999733646588745
+      ],
+      "maxDifferenceFromNoBalance": 0.9817868220697223,
+      "maxDifferenceFromInput": 0.8051982960684425
+    },
+    {
+      "id": "constant_wavelet_manual",
+      "inputMedian": 0.2,
+      "outputMedian": 0.0,
+      "noBalanceMedian": 0.0,
+      "inputSampleSum": 3276.8000000000006,
+      "outputSampleSum": 0.0,
+      "sampleSumRatio": 0.0,
+      "outputRange": [
+        0.0,
+        0.0
+      ],
+      "maxDifferenceFromNoBalance": 0.0,
+      "maxDifferenceFromInput": 0.2
+    },
+    {
+      "id": "constant_median_manual",
+      "inputMedian": 0.2,
+      "outputMedian": 0.0,
+      "noBalanceMedian": 0.0,
+      "inputSampleSum": 3276.8000000000006,
+      "outputSampleSum": 0.0,
+      "sampleSumRatio": 0.0,
+      "outputRange": [
+        0.0,
+        0.0
+      ],
+      "maxDifferenceFromNoBalance": 0.0,
+      "maxDifferenceFromInput": 0.2
+    },
+    {
+      "id": "profile_wavelet_manual",
+      "inputMedian": 0.021834793836199816,
+      "outputMedian": 0.00030929237185448814,
+      "noBalanceMedian": 0.00030929237185448814,
+      "inputSampleSum": 1179.6463865526116,
+      "outputSampleSum": 71.72652662323028,
+      "sampleSumRatio": 0.06080341315912751,
+      "outputRange": [
+        0.0,
+        0.760245662988589
+      ],
+      "maxDifferenceFromNoBalance": 0.0,
+      "maxDifferenceFromInput": 0.48189184051832146
+    },
+    {
+      "id": "profile_median_manual",
+      "inputMedian": 0.021834793836199816,
+      "outputMedian": 1.8853560392582615e-06,
+      "noBalanceMedian": 1.8853560392582615e-06,
+      "inputSampleSum": 1179.6463865526116,
+      "outputSampleSum": 32.31363848736141,
+      "sampleSumRatio": 0.027392648217059782,
+      "outputRange": [
+        0.0,
+        0.760245662988589
+      ],
+      "maxDifferenceFromNoBalance": 0.0,
+      "maxDifferenceFromInput": 0.5518528836104397
+    }
+  ],
+  "limitations": [
+    "One nonconstant profile and one constant field, fixed mono parameters. No RGB/hue, noise, independent astrophysical validation or complete HDRMT formula oracle.",
+    "Sample sum and median are descriptive normalized-image metrics, not calibrated flux or sufficient measures of presentation quality.",
+    "No automatic workflow acceptance based on median restoration alone."
+  ],
+  "archive": "Prove-HDRMT-midtones-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

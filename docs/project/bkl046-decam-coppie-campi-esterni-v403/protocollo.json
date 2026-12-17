@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_DECAM_EXTERNAL_CANDIDATES_PLAN_V1",
+  "rCatalogueSha256": "9a37de1d31da4db85fccbd216a94fb48897d3e21f8f38c6b2dd2a28f14ebf3ab",
+  "endpoint": "https://astroarchive.noirlab.edu/api/adv_search/find/?rectype=file&limit=250",
+  "rVisits": {
+    "M83": ["c4d_140715_225255", "c4d_140715_225601", "c4d_140715_225826"],
+    "NGC1365": ["c4d_230105_021035", "c4d_230108_013439", "c4d_230129_034118"]
+  },
+  "method": "For each pre-existing public r pair search InstCal products from the same programme within 20 minutes of dateobs_center, in a 0.6 degree box around the r pointing. Keep all public g pairs with one SCI and one DQ record of identical version, exposure, midpoint, filter and pointing. Require the exact r anchors to be returned as positive controls. No selection by residual or MAGZERO.",
+  "releaseCutoff": "2026-12-01",
+  "scope": "Candidate acquisition only. CCD footprints, header calibration metadata, DQ and SkyMapper coverage must pass independently before photometry."
+}

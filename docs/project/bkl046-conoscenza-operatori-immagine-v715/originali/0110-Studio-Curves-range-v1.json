@@ -1,0 +1,566 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_SIGNED_AND_UPPER_RANGE_BRANCHES",
+  "verification": {
+    "file": "Verifica-Curves-range-v1.json",
+    "sha256": "682185c36e47330225e230c17faad790f72f4d0d2da14262e7fbd8bb79cf08dd"
+  },
+  "findings": [
+    "Eight monoFloat64 cases on64x64 ramp including577 negative and587 above-one samples,range-0.2..1.2.35 checks pass;source-informed domain model matches persisted pixels within5.56e-16.",
+    "Identity curves in Linear and Akima modes preserve signed and upper-range samples exactly through bypass. Identity success therefore does not establish the out-of-range behavior of a nonidentity curve.",
+    "Selected linear and contrast-cubic curves extrapolate then clamp. Four-point Akima matches cubic bitwise,including out-of-domain samples;the selected mode name alone is insufficient to identify numerical behavior.",
+    "For the five-point shelf with CubicSpline,negative input samples map to values up to0.11988684. This is consistent with spline extrapolation followed by output clamping;negative input is not universally clipped to zero before evaluation.",
+    "For the same five-point shelf with Akima,all577 negative and587 upper-range samples become zero. Input1 maps to1,while1+1e-12 and1.2 map to0. Upper-range values are not merely saturated to white.",
+    "All outputs remain finite and saved/reopened successfully. These integrity properties do not imply preservation of signal ordering,sign or physical flux. Extracted-archive analysis reproduces every result exactly."
+  ],
+  "metrics": [
+    {
+      "case": "identity_linear",
+      "model": "identity_bypass",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "mode": 1,
+      "oracleMaxError": 0.0,
+      "inputBelowZero": 577,
+      "inputAboveOne": 587,
+      "negativeInputOutputRange": [
+        -0.2,
+        -1e-12
+      ],
+      "upperInputOutputRange": [
+        1.000000000001,
+        1.2
+      ],
+      "rawReferenceRange": [
+        -0.2,
+        1.2
+      ],
+      "outputRange": [
+        -0.2,
+        1.2
+      ],
+      "firstTenInputs": [
+        -0.2,
+        -1e-12,
+        0.0,
+        0.2,
+        0.4,
+        0.5,
+        0.8,
+        1.0,
+        1.000000000001,
+        1.2
+      ],
+      "firstTenOutputs": [
+        -0.2,
+        -1e-12,
+        0.0,
+        0.2,
+        0.4,
+        0.5,
+        0.8,
+        1.0,
+        1.000000000001,
+        1.2
+      ],
+      "outputZeroCount": 2,
+      "outputOneCount": 2
+    },
+    {
+      "case": "identity_akima",
+      "model": "identity_bypass",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "mode": 2,
+      "oracleMaxError": 0.0,
+      "inputBelowZero": 577,
+      "inputAboveOne": 587,
+      "negativeInputOutputRange": [
+        -0.2,
+        -1e-12
+      ],
+      "upperInputOutputRange": [
+        1.000000000001,
+        1.2
+      ],
+      "rawReferenceRange": [
+        -0.2,
+        1.2
+      ],
+      "outputRange": [
+        -0.2,
+        1.2
+      ],
+      "firstTenInputs": [
+        -0.2,
+        -1e-12,
+        0.0,
+        0.2,
+        0.4,
+        0.5,
+        0.8,
+        1.0,
+        1.000000000001,
+        1.2
+      ],
+      "firstTenOutputs": [
+        -0.2,
+        -1e-12,
+        0.0,
+        0.2,
+        0.4,
+        0.5,
+        0.8,
+        1.0,
+        1.000000000001,
+        1.2
+      ],
+      "outputZeroCount": 2,
+      "outputOneCount": 2
+    },
+    {
+      "case": "contrast_linear",
+      "model": "linear_extrapolation_then_clamp",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.25,
+          0.1
+        ],
+        [
+          0.75,
+          0.9
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "mode": 1,
+      "oracleMaxError": 0.0,
+      "inputBelowZero": 577,
+      "inputAboveOne": 587,
+      "negativeInputOutputRange": [
+        0.0,
+        0.0
+      ],
+      "upperInputOutputRange": [
+        1.0,
+        1.0
+      ],
+      "rawReferenceRange": [
+        -0.08000000000000002,
+        1.08
+      ],
+      "outputRange": [
+        0.0,
+        1.0
+      ],
+      "firstTenInputs": [
+        -0.2,
+        -1e-12,
+        0.0,
+        0.2,
+        0.4,
+        0.5,
+        0.8,
+        1.0,
+        1.000000000001,
+        1.2
+      ],
+      "firstTenOutputs": [
+        0.0,
+        0.0,
+        0.0,
+        0.08000000000000002,
+        0.3400000000000001,
+        0.5,
+        0.92,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "outputZeroCount": 579,
+      "outputOneCount": 589
+    },
+    {
+      "case": "contrast_cubic",
+      "model": "natural_cubic_extrapolation_then_clamp",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.25,
+          0.1
+        ],
+        [
+          0.75,
+          0.9
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "mode": 0,
+      "oracleMaxError": 2.220446049250313e-16,
+      "inputBelowZero": 577,
+      "inputAboveOne": 587,
+      "negativeInputOutputRange": [
+        0.0,
+        0.0
+      ],
+      "upperInputOutputRange": [
+        1.0,
+        1.0
+      ],
+      "rawReferenceRange": [
+        -0.05840000000000002,
+        1.0584
+      ],
+      "outputRange": [
+        0.0,
+        1.0
+      ],
+      "firstTenInputs": [
+        -0.2,
+        -1e-12,
+        0.0,
+        0.2,
+        0.4,
+        0.5,
+        0.8,
+        1.0,
+        1.000000000001,
+        1.2
+      ],
+      "firstTenOutputs": [
+        0.0,
+        0.0,
+        0.0,
+        0.05840000000000002,
+        0.3148,
+        0.5,
+        0.9416000000000001,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "outputZeroCount": 579,
+      "outputOneCount": 589
+    },
+    {
+      "case": "contrast_akima",
+      "model": "natural_cubic_extrapolation_then_clamp",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.25,
+          0.1
+        ],
+        [
+          0.75,
+          0.9
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "mode": 2,
+      "oracleMaxError": 2.220446049250313e-16,
+      "inputBelowZero": 577,
+      "inputAboveOne": 587,
+      "negativeInputOutputRange": [
+        0.0,
+        0.0
+      ],
+      "upperInputOutputRange": [
+        1.0,
+        1.0
+      ],
+      "rawReferenceRange": [
+        -0.05840000000000002,
+        1.0584
+      ],
+      "outputRange": [
+        0.0,
+        1.0
+      ],
+      "firstTenInputs": [
+        -0.2,
+        -1e-12,
+        0.0,
+        0.2,
+        0.4,
+        0.5,
+        0.8,
+        1.0,
+        1.000000000001,
+        1.2
+      ],
+      "firstTenOutputs": [
+        0.0,
+        0.0,
+        0.0,
+        0.05840000000000002,
+        0.3148,
+        0.5,
+        0.9416000000000001,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "outputZeroCount": 579,
+      "outputOneCount": 589
+    },
+    {
+      "case": "shelf_linear",
+      "model": "linear_extrapolation_then_clamp",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.2,
+          0
+        ],
+        [
+          0.4,
+          1
+        ],
+        [
+          0.8,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "mode": 1,
+      "oracleMaxError": 0.0,
+      "inputBelowZero": 577,
+      "inputAboveOne": 587,
+      "negativeInputOutputRange": [
+        0.0,
+        0.0
+      ],
+      "upperInputOutputRange": [
+        1.0,
+        1.0
+      ],
+      "rawReferenceRange": [
+        0.0,
+        1.0
+      ],
+      "outputRange": [
+        0.0,
+        1.0
+      ],
+      "firstTenInputs": [
+        -0.2,
+        -1e-12,
+        0.0,
+        0.2,
+        0.4,
+        0.5,
+        0.8,
+        1.0,
+        1.000000000001,
+        1.2
+      ],
+      "firstTenOutputs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "outputZeroCount": 1165,
+      "outputOneCount": 2346
+    },
+    {
+      "case": "shelf_cubic",
+      "model": "natural_cubic_extrapolation_then_clamp",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.2,
+          0
+        ],
+        [
+          0.4,
+          1
+        ],
+        [
+          0.8,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "mode": 0,
+      "oracleMaxError": 2.220446049250313e-16,
+      "inputBelowZero": 577,
+      "inputAboveOne": 587,
+      "negativeInputOutputRange": [
+        0.0,
+        0.11988684251950796
+      ],
+      "upperInputOutputRange": [
+        1.0,
+        1.0
+      ],
+      "rawReferenceRange": [
+        -0.119886842519508,
+        1.2690255374005999
+      ],
+      "outputRange": [
+        0.0,
+        1.0
+      ],
+      "firstTenInputs": [
+        -0.2,
+        -1e-12,
+        0.0,
+        0.2,
+        0.4,
+        0.5,
+        0.8,
+        1.0,
+        1.000000000001,
+        1.2
+      ],
+      "firstTenOutputs": [
+        0.0,
+        1.5573770491803281e-12,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "outputZeroCount": 589,
+      "outputOneCount": 1762
+    },
+    {
+      "case": "shelf_akima",
+      "model": "Akima_zero_outside_domain_then_clamp",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.2,
+          0
+        ],
+        [
+          0.4,
+          1
+        ],
+        [
+          0.8,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "mode": 2,
+      "oracleMaxError": 5.551115123125783e-16,
+      "inputBelowZero": 577,
+      "inputAboveOne": 587,
+      "negativeInputOutputRange": [
+        0.0,
+        0.0
+      ],
+      "upperInputOutputRange": [
+        0.0,
+        0.0
+      ],
+      "rawReferenceRange": [
+        -0.12499963474322448,
+        1.0
+      ],
+      "outputRange": [
+        0.0,
+        1.0
+      ],
+      "firstTenInputs": [
+        -0.2,
+        -1e-12,
+        0.0,
+        0.2,
+        0.4,
+        0.5,
+        0.8,
+        1.0,
+        1.000000000001,
+        1.2
+      ],
+      "firstTenOutputs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "outputZeroCount": 1752,
+      "outputOneCount": 1760
+    }
+  ],
+  "limitations": [
+    "Selected identity,contrast and shelf curves;one finite monoFloat64 signed ramp. No NaN/Inf,invalid control points,integer/RGB formats,mask or broad domain proof.",
+    "Public source-informed models do not prove complete source/binary equivalence. No noise/photometry or astronomical visual acceptance;no new random fields.",
+    "No automatic clipping,pedestal or input normalization mitigation is validated by this study. Scientific campaign remains incomplete."
+  ],
+  "archive": "Prove-Curves-range-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

@@ -1,0 +1,1020 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_PIXEL_INTEGRATED_CFA_PSF_DEVELOPMENT",
+  "verification": {
+    "file": "Verifica-CFA-drizzle-PSF-v1.json",
+    "sha256": "92e04035dca3eacddc3d94975be4d5e29b3c204187c6091b89181b0ec568e264"
+  },
+  "design": {
+    "status": "DETERMINISTIC_DEVELOPMENT",
+    "size": 32,
+    "pattern": "RGGB",
+    "center": [
+      16.35,
+      16.65
+    ],
+    "sigmas": {
+      "narrow": 0.7,
+      "broad": 1.8
+    },
+    "fluxes": [
+      1000,
+      800,
+      600
+    ],
+    "background": 20,
+    "normalization": 10000,
+    "shifts": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.5,
+        0.0
+      ],
+      [
+        0.0,
+        0.5
+      ],
+      [
+        0.5,
+        0.5
+      ],
+      [
+        1.0,
+        0.5
+      ],
+      [
+        1.5,
+        0.5
+      ],
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.5,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.5,
+        1.0
+      ],
+      [
+        0.0,
+        1.5
+      ],
+      [
+        0.5,
+        1.5
+      ],
+      [
+        1.0,
+        1.5
+      ],
+      [
+        1.5,
+        1.5
+      ]
+    ],
+    "aperture": [
+      8,
+      24,
+      8,
+      24
+    ],
+    "generatorSha256": "6b9b86aa5f2a1912fa55ea2019f7953b046e06a1d02fdfeef2a10abb2b8168fe"
+  },
+  "findings": [
+    "Two Gaussian widths, one source center, RGGB and16 known shifts on a4x4 half-pixel phase grid:32 input encodings and12 native drizzle cases. No stochastic draws.",
+    "24 image/weight products contain3 channels, are finite and reopened exactly. Independent quadrature verifies source integrals and target truth.",
+    "Per-channel-max weight normalization hypothesis fails24 comparisons, with errors up to0.5. Global-max normalization across channels matches all36 channel maps within1.2e-7. Both hypotheses and original analyzer retained; this resolves the ambiguity of the earlier constant four-shift fixture only in tested settings.",
+    "All36 channel apertures[8,24)^2 are fully covered, although outer-field coverage still differs. Coverage cannot be generalized to arbitrary shifts or CFA layouts.",
+    "For narrow sigma0.7, scale2/drop1, R second moments are about0.63585 versus ideal same-grid0.510833 input-pixel squared, despite flux ratio approximately1.0000007. Flux conservation and profile fidelity are separate measurements.",
+    "Native overlap intensity and coverage predictions pass; no universal optical resolution, photometric acceptance or method ranking established."
+  ],
+  "metrics": [
+    {
+      "id": "narrow_s2_d1",
+      "channel": "R",
+      "sigma": 0.7,
+      "nativeOracleError": 1.7378911608412206e-09,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 0.9384765625,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 1.000000734226778,
+      "fluxRatioToCoveredTruth": 1.000000734226778,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.9245090615859226e-07,
+        -5.528936739551682e-07
+      ],
+      "secondMoments": [
+        0.6358501311828758,
+        0.6358503594657163
+      ],
+      "truthSecondMoments": [
+        0.5108333333333334,
+        0.5108333333333333
+      ],
+      "profileFluxRMSE": 0.9347740785865362
+    },
+    {
+      "id": "narrow_s2_d1",
+      "channel": "G",
+      "sigma": 0.7,
+      "nativeOracleError": 2.032367524273937e-09,
+      "weightOracleError": 0.0,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 0.9990234375,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 1.0000009306473656,
+      "fluxRatioToCoveredTruth": 1.0000009306473656,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -3.782237172345049e-07,
+        -6.711808495651894e-07
+      ],
+      "secondMoments": [
+        0.6358542976725549,
+        0.6358546375956486
+      ],
+      "truthSecondMoments": [
+        0.510833333333333,
+        0.5108333333333333
+      ],
+      "profileFluxRMSE": 0.7478190805975847
+    },
+    {
+      "id": "narrow_s2_d1",
+      "channel": "B",
+      "sigma": 0.7,
+      "nativeOracleError": 1.2120631980722107e-09,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 1.0,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 1.0000012230904152,
+      "fluxRatioToCoveredTruth": 1.0000012230904152,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -4.701496898462665e-07,
+        -9.300261218925243e-07
+      ],
+      "secondMoments": [
+        0.635861289578703,
+        0.6358617518313046
+      ],
+      "truthSecondMoments": [
+        0.5108333333333333,
+        0.5108333333333334
+      ],
+      "profileFluxRMSE": 0.5608643933774557
+    },
+    {
+      "id": "narrow_s2_d05",
+      "channel": "R",
+      "sigma": 0.7,
+      "nativeOracleError": 3.7277852679706847e-10,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 0.9384765625,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 1.000000177179463,
+      "fluxRatioToCoveredTruth": 1.000000177179463,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -8.860787659159541e-08,
+        -1.752427465362416e-07
+      ],
+      "secondMoments": [
+        0.6358381298064875,
+        0.6358381469705037
+      ],
+      "truthSecondMoments": [
+        0.5108333333333334,
+        0.5108333333333333
+      ],
+      "profileFluxRMSE": 0.9347740690798648
+    },
+    {
+      "id": "narrow_s2_d05",
+      "channel": "G",
+      "sigma": 0.7,
+      "nativeOracleError": 3.2534800201156067e-10,
+      "weightOracleError": 0.0,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 0.9990234375,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 1.0000002285174558,
+      "fluxRatioToCoveredTruth": 1.0000002285174558,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -6.46302815709987e-08,
+        -2.3207737953612195e-07
+      ],
+      "secondMoments": [
+        0.6358393348871197,
+        0.6358394209889866
+      ],
+      "truthSecondMoments": [
+        0.510833333333333,
+        0.5108333333333333
+      ],
+      "profileFluxRMSE": 0.7478192611730418
+    },
+    {
+      "id": "narrow_s2_d05",
+      "channel": "B",
+      "sigma": 0.7,
+      "nativeOracleError": 2.1876776085116845e-10,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 1.0,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 1.0000003140807772,
+      "fluxRatioToCoveredTruth": 1.0000003140807772,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -1.3332189041648235e-07,
+        -3.4038354712606633e-07
+      ],
+      "secondMoments": [
+        0.635841291355718,
+        0.6358414155198946
+      ],
+      "truthSecondMoments": [
+        0.5108333333333333,
+        0.5108333333333334
+      ],
+      "profileFluxRMSE": 0.5608644486830882
+    },
+    {
+      "id": "narrow_s2_d025",
+      "channel": "R",
+      "sigma": 0.7,
+      "nativeOracleError": 9.319463169926712e-11,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 0.9384765625,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 1.000000177179463,
+      "fluxRatioToCoveredTruth": 1.000000177179463,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -8.860787659159541e-08,
+        -1.752427465362416e-07
+      ],
+      "secondMoments": [
+        0.6358381298064875,
+        0.6358381469705037
+      ],
+      "truthSecondMoments": [
+        0.5108333333333334,
+        0.5108333333333333
+      ],
+      "profileFluxRMSE": 0.9347740690798648
+    },
+    {
+      "id": "narrow_s2_d025",
+      "channel": "G",
+      "sigma": 0.7,
+      "nativeOracleError": 8.133700050289017e-11,
+      "weightOracleError": 0.0,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 0.9990234375,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 1.0000002285174558,
+      "fluxRatioToCoveredTruth": 1.0000002285174558,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -6.46302815709987e-08,
+        -2.3207737953612195e-07
+      ],
+      "secondMoments": [
+        0.6358393348871197,
+        0.6358394209889866
+      ],
+      "truthSecondMoments": [
+        0.510833333333333,
+        0.5108333333333333
+      ],
+      "profileFluxRMSE": 0.7478192611730418
+    },
+    {
+      "id": "narrow_s2_d025",
+      "channel": "B",
+      "sigma": 0.7,
+      "nativeOracleError": 5.469194021279211e-11,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 1.0,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 1.0000003140807772,
+      "fluxRatioToCoveredTruth": 1.0000003140807772,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -1.3332189041648235e-07,
+        -3.4038354712606633e-07
+      ],
+      "secondMoments": [
+        0.635841291355718,
+        0.6358414155198946
+      ],
+      "truthSecondMoments": [
+        0.5108333333333333,
+        0.5108333333333334
+      ],
+      "profileFluxRMSE": 0.5608644486830882
+    },
+    {
+      "id": "narrow_s3_d1",
+      "channel": "R",
+      "sigma": 0.7,
+      "nativeOracleError": 4.665778343543314e-09,
+      "weightOracleError": 0.5000000298023224,
+      "globalWeightOracleError": 5.960465543353166e-08,
+      "wholeFieldCoverage": 0.9384765625,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 1.000000250327091,
+      "fluxRatioToCoveredTruth": 1.000000250327091,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -8.483084457111545e-08,
+        -2.1587382903476282e-07
+      ],
+      "secondMoments": [
+        0.661301810811989,
+        0.66130193163626
+      ],
+      "truthSecondMoments": [
+        0.49925925925925924,
+        0.499259259259259
+      ],
+      "profileFluxRMSE": 0.5653626059442903
+    },
+    {
+      "id": "narrow_s3_d1",
+      "channel": "G",
+      "sigma": 0.7,
+      "nativeOracleError": 3.5295249223299408e-09,
+      "weightOracleError": 1.1920928943975895e-07,
+      "globalWeightOracleError": 1.1920928943975895e-07,
+      "wholeFieldCoverage": 0.9990234375,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 1.0000005096119522,
+      "fluxRatioToCoveredTruth": 1.0000005096119522,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -1.453017297592396e-07,
+        -2.9266714562936613e-07
+      ],
+      "secondMoments": [
+        0.6613051142383733,
+        0.6613052800145912
+      ],
+      "truthSecondMoments": [
+        0.49925925925925907,
+        0.4992592592592589
+      ],
+      "profileFluxRMSE": 0.45229003160985043
+    },
+    {
+      "id": "narrow_s3_d1",
+      "channel": "B",
+      "sigma": 0.7,
+      "nativeOracleError": 2.185539164575867e-09,
+      "weightOracleError": 0.5000000298023224,
+      "globalWeightOracleError": 5.960465543353166e-08,
+      "wholeFieldCoverage": 1.0,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 1.000000432975315,
+      "fluxRatioToCoveredTruth": 1.000000432975315,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -1.3197088577499017e-07,
+        -2.658669586708129e-07
+      ],
+      "secondMoments": [
+        0.6613055274559012,
+        0.6613056053192871
+      ],
+      "truthSecondMoments": [
+        0.49925925925925907,
+        0.49925925925925896
+      ],
+      "profileFluxRMSE": 0.3392175788757834
+    },
+    {
+      "id": "narrow_s3_d05",
+      "channel": "R",
+      "sigma": 0.7,
+      "nativeOracleError": 3.7088684163785746e-10,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 5.960465537802051e-08,
+      "wholeFieldCoverage": 0.9384765625,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 1.000000147881608,
+      "fluxRatioToCoveredTruth": 1.000000147881608,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -8.18299277227652e-08,
+        -1.694629503390388e-07
+      ],
+      "secondMoments": [
+        0.6057453300394955,
+        0.6057454244562062
+      ],
+      "truthSecondMoments": [
+        0.49925925925925924,
+        0.499259259259259
+      ],
+      "profileFluxRMSE": 0.39723906874391884
+    },
+    {
+      "id": "narrow_s3_d05",
+      "channel": "G",
+      "sigma": 0.7,
+      "nativeOracleError": 5.411498801149994e-10,
+      "weightOracleError": 5.960465537802051e-08,
+      "globalWeightOracleError": 5.960465537802051e-08,
+      "wholeFieldCoverage": 0.9990234375,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 1.0000001878529376,
+      "fluxRatioToCoveredTruth": 1.0000001878529376,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -9.709182791084459e-08,
+        -2.2834239743474427e-07
+      ],
+      "secondMoments": [
+        0.605746520387791,
+        0.6057466353725198
+      ],
+      "truthSecondMoments": [
+        0.49925925925925907,
+        0.4992592592592589
+      ],
+      "profileFluxRMSE": 0.31779131697746615
+    },
+    {
+      "id": "narrow_s3_d05",
+      "channel": "B",
+      "sigma": 0.7,
+      "nativeOracleError": 3.9439123321327596e-10,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 5.960465537802051e-08,
+      "wholeFieldCoverage": 1.0,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 1.0000002182537213,
+      "fluxRatioToCoveredTruth": 1.0000002182537213,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -1.1387623644054656e-07,
+        -2.792188418254682e-07
+      ],
+      "secondMoments": [
+        0.6057483178039036,
+        0.6057484273485438
+      ],
+      "truthSecondMoments": [
+        0.49925925925925907,
+        0.49925925925925896
+      ],
+      "profileFluxRMSE": 0.23834349446697933
+    },
+    {
+      "id": "narrow_s3_d025",
+      "channel": "R",
+      "sigma": 0.7,
+      "nativeOracleError": 3.4313342531927526e-11,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 0.9184027777777778,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 1.000000173234278,
+      "fluxRatioToCoveredTruth": 1.000000173234278,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -5.490562450916059e-06,
+        5.247375533201648e-06
+      ],
+      "secondMoments": [
+        0.5918820074925085,
+        0.5918820804511922
+      ],
+      "truthSecondMoments": [
+        0.49925925925925924,
+        0.499259259259259
+      ],
+      "profileFluxRMSE": 0.5804007084362725
+    },
+    {
+      "id": "narrow_s3_d025",
+      "channel": "G",
+      "sigma": 0.7,
+      "nativeOracleError": 5.238619152185542e-11,
+      "weightOracleError": 0.0,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 0.9782986111111112,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 1.000000232478811,
+      "fluxRatioToCoveredTruth": 1.000000232478811,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -5.502631232445765e-06,
+        5.198647613724461e-06
+      ],
+      "secondMoments": [
+        0.5918832403582835,
+        0.591883331556622
+      ],
+      "truthSecondMoments": [
+        0.49925925925925907,
+        0.4992592592592589
+      ],
+      "profileFluxRMSE": 0.46432056095968893
+    },
+    {
+      "id": "narrow_s3_d025",
+      "channel": "B",
+      "sigma": 0.7,
+      "nativeOracleError": 4.9522670252794e-11,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 0.9792751736111112,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 1.0000003053496287,
+      "fluxRatioToCoveredTruth": 1.0000003053496287,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -5.528351191941283e-06,
+        5.123039727550349e-06
+      ],
+      "secondMoments": [
+        0.5918851743434151,
+        0.5918852959411702
+      ],
+      "truthSecondMoments": [
+        0.49925925925925907,
+        0.49925925925925896
+      ],
+      "profileFluxRMSE": 0.3482404244711149
+    },
+    {
+      "id": "broad_s2_d1",
+      "channel": "R",
+      "sigma": 1.8,
+      "nativeOracleError": 6.344099282365456e-10,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 0.9384765625,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 0.9999866394730076,
+      "fluxRatioToCoveredTruth": 0.9999866394730076,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.7617593811868346e-05,
+        -6.087908851881707e-05
+      ],
+      "secondMoments": [
+        3.3847147701716054,
+        3.3839923505163383
+      ],
+      "truthSecondMoments": [
+        3.260038976134069,
+        3.2594921954324683
+      ],
+      "profileFluxRMSE": 0.06476054983262894
+    },
+    {
+      "id": "broad_s2_d1",
+      "channel": "G",
+      "sigma": 1.8,
+      "nativeOracleError": 7.519965396912687e-10,
+      "weightOracleError": 0.0,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 0.9990234375,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 0.999986667819978,
+      "fluxRatioToCoveredTruth": 0.999986667819978,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.7668005262881934e-05,
+        -6.087003978194616e-05
+      ],
+      "secondMoments": [
+        3.3847153376523273,
+        3.3839926783917273
+      ],
+      "truthSecondMoments": [
+        3.260038976134069,
+        3.2594921954324687
+      ],
+      "profileFluxRMSE": 0.05180837464819064
+    },
+    {
+      "id": "broad_s2_d1",
+      "channel": "B",
+      "sigma": 1.8,
+      "nativeOracleError": 6.358609975359863e-10,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 1.0,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 0.9999869042465254,
+      "fluxRatioToCoveredTruth": 0.9999869042465254,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.7648196947893666e-05,
+        -6.105089091690274e-05
+      ],
+      "secondMoments": [
+        3.3847191929118963,
+        3.383997333472384
+      ],
+      "truthSecondMoments": [
+        3.260038976134069,
+        3.2594921954324683
+      ],
+      "profileFluxRMSE": 0.038856281842098675
+    },
+    {
+      "id": "broad_s2_d05",
+      "channel": "R",
+      "sigma": 1.8,
+      "nativeOracleError": 1.236648613373026e-10,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 0.9384765625,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 0.99998625994562,
+      "fluxRatioToCoveredTruth": 0.99998625994562,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.747169749639511e-05,
+        -6.0641792160254226e-05
+      ],
+      "secondMoments": [
+        3.384707871359455,
+        3.3839856633661083
+      ],
+      "truthSecondMoments": [
+        3.260038976134069,
+        3.2594921954324683
+      ],
+      "profileFluxRMSE": 0.06476055643954037
+    },
+    {
+      "id": "broad_s2_d05",
+      "channel": "G",
+      "sigma": 1.8,
+      "nativeOracleError": 1.476205741847425e-10,
+      "weightOracleError": 0.0,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 0.9990234375,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 0.9999862770872189,
+      "fluxRatioToCoveredTruth": 0.9999862770872189,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.7493266763656266e-05,
+        -6.0539929290115424e-05
+      ],
+      "secondMoments": [
+        3.384708152814714,
+        3.3839858374112053
+      ],
+      "truthSecondMoments": [
+        3.260038976134069,
+        3.2594921954324687
+      ],
+      "profileFluxRMSE": 0.05180844697790589
+    },
+    {
+      "id": "broad_s2_d05",
+      "channel": "B",
+      "sigma": 1.8,
+      "nativeOracleError": 1.1345245186020203e-10,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 1.0,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 0.999986288193634,
+      "fluxRatioToCoveredTruth": 0.999986288193634,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.7444520956265706e-05,
+        -6.0690610723668215e-05
+      ],
+      "secondMoments": [
+        3.3847082575205425,
+        3.3839860897775624
+      ],
+      "truthSecondMoments": [
+        3.260038976134069,
+        3.2594921954324683
+      ],
+      "profileFluxRMSE": 0.038856298899003196
+    },
+    {
+      "id": "broad_s2_d025",
+      "channel": "R",
+      "sigma": 1.8,
+      "nativeOracleError": 3.091621533432565e-11,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 0.9384765625,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 0.99998625994562,
+      "fluxRatioToCoveredTruth": 0.99998625994562,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.747169749639511e-05,
+        -6.0641792160254226e-05
+      ],
+      "secondMoments": [
+        3.384707871359455,
+        3.3839856633661083
+      ],
+      "truthSecondMoments": [
+        3.260038976134069,
+        3.2594921954324683
+      ],
+      "profileFluxRMSE": 0.06476055643954037
+    },
+    {
+      "id": "broad_s2_d025",
+      "channel": "G",
+      "sigma": 1.8,
+      "nativeOracleError": 3.6905143546185626e-11,
+      "weightOracleError": 0.0,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 0.9990234375,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 0.9999862770872189,
+      "fluxRatioToCoveredTruth": 0.9999862770872189,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.7493266763656266e-05,
+        -6.0539929290115424e-05
+      ],
+      "secondMoments": [
+        3.384708152814714,
+        3.3839858374112053
+      ],
+      "truthSecondMoments": [
+        3.260038976134069,
+        3.2594921954324687
+      ],
+      "profileFluxRMSE": 0.05180844697790589
+    },
+    {
+      "id": "broad_s2_d025",
+      "channel": "B",
+      "sigma": 1.8,
+      "nativeOracleError": 2.8363112965050508e-11,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 1.0,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 0.999986288193634,
+      "fluxRatioToCoveredTruth": 0.999986288193634,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.7444520956265706e-05,
+        -6.0690610723668215e-05
+      ],
+      "secondMoments": [
+        3.3847082575205425,
+        3.3839860897775624
+      ],
+      "truthSecondMoments": [
+        3.260038976134069,
+        3.2594921954324683
+      ],
+      "profileFluxRMSE": 0.038856298899003196
+    },
+    {
+      "id": "broad_s3_d1",
+      "channel": "R",
+      "sigma": 1.8,
+      "nativeOracleError": 1.7585647330703447e-09,
+      "weightOracleError": 0.5000000298023224,
+      "globalWeightOracleError": 5.960465543353166e-08,
+      "wholeFieldCoverage": 0.9384765625,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 0.9999864202810657,
+      "fluxRatioToCoveredTruth": 0.9999864202810657,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.7954497870297246e-05,
+        -6.170681042050319e-05
+      ],
+      "secondMoments": [
+        3.410168738620908,
+        3.4094435655462885
+      ],
+      "truthSecondMoments": [
+        3.2484703578194045,
+        3.247927359949856
+      ],
+      "profileFluxRMSE": 0.05429004659567681
+    },
+    {
+      "id": "broad_s3_d1",
+      "channel": "G",
+      "sigma": 1.8,
+      "nativeOracleError": 1.565549153856316e-09,
+      "weightOracleError": 1.1920928943975895e-07,
+      "globalWeightOracleError": 1.1920928943975895e-07,
+      "wholeFieldCoverage": 0.9990234375,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 0.9999868025916542,
+      "fluxRatioToCoveredTruth": 0.9999868025916542,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.7962568260875287e-05,
+        -6.198813918700807e-05
+      ],
+      "secondMoments": [
+        3.4101745550896267,
+        3.4094498223894525
+      ],
+      "truthSecondMoments": [
+        3.248470357819405,
+        3.247927359949856
+      ],
+      "profileFluxRMSE": 0.04343202476113548
+    },
+    {
+      "id": "broad_s3_d1",
+      "channel": "B",
+      "sigma": 1.8,
+      "nativeOracleError": 9.536439892973703e-10,
+      "weightOracleError": 0.5000000298023224,
+      "globalWeightOracleError": 5.960465543353166e-08,
+      "wholeFieldCoverage": 1.0,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 0.9999865161817121,
+      "fluxRatioToCoveredTruth": 0.9999865161817121,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.7926365312680446e-05,
+        -6.18166419137367e-05
+      ],
+      "secondMoments": [
+        3.41017074497863,
+        3.4094456820712464
+      ],
+      "truthSecondMoments": [
+        3.248470357819405,
+        3.247927359949856
+      ],
+      "profileFluxRMSE": 0.032574030142818455
+    },
+    {
+      "id": "broad_s3_d05",
+      "channel": "R",
+      "sigma": 1.8,
+      "nativeOracleError": 1.8250050125637185e-10,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 5.960465537802051e-08,
+      "wholeFieldCoverage": 0.9384765625,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 0.999986130267295,
+      "fluxRatioToCoveredTruth": 0.999986130267295,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.7147465559096418e-05,
+        -5.9907571614559174e-05
+      ],
+      "secondMoments": [
+        3.3546256304005233,
+        3.353911593957241
+      ],
+      "truthSecondMoments": [
+        3.2484703578194045,
+        3.247927359949856
+      ],
+      "profileFluxRMSE": 0.03222828558838603
+    },
+    {
+      "id": "broad_s3_d05",
+      "channel": "G",
+      "sigma": 1.8,
+      "nativeOracleError": 1.5249774078067435e-10,
+      "weightOracleError": 5.960465537802051e-08,
+      "globalWeightOracleError": 5.960465537802051e-08,
+      "wholeFieldCoverage": 0.9990234375,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 0.9999861655185854,
+      "fluxRatioToCoveredTruth": 0.9999861655185854,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.7236886069204047e-05,
+        -5.9990207795124206e-05
+      ],
+      "secondMoments": [
+        3.3546263881051193,
+        3.353912350804797
+      ],
+      "truthSecondMoments": [
+        3.248470357819405,
+        3.247927359949856
+      ],
+      "profileFluxRMSE": 0.025782624136701914
+    },
+    {
+      "id": "broad_s3_d05",
+      "channel": "B",
+      "sigma": 1.8,
+      "nativeOracleError": 1.5473086765853405e-10,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 5.960465537802051e-08,
+      "wholeFieldCoverage": 1.0,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 0.9999861065577422,
+      "fluxRatioToCoveredTruth": 0.9999861065577422,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -2.720337348449675e-05,
+        -5.984555399507485e-05
+      ],
+      "secondMoments": [
+        3.354625145185532,
+        3.3539108900792334
+      ],
+      "truthSecondMoments": [
+        3.248470357819405,
+        3.247927359949856
+      ],
+      "profileFluxRMSE": 0.01933696699512477
+    },
+    {
+      "id": "broad_s3_d025",
+      "channel": "R",
+      "sigma": 1.8,
+      "nativeOracleError": 1.4324731234093696e-11,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 0.9184027777777778,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 0.9999816595019333,
+      "fluxRatioToCoveredTruth": 0.9999816595019333,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -3.570708449629478e-05,
+        -7.874262017537603e-05
+      ],
+      "secondMoments": [
+        3.3406414313664192,
+        3.3398779477601725
+      ],
+      "truthSecondMoments": [
+        3.2484703578194045,
+        3.247927359949856
+      ],
+      "profileFluxRMSE": 0.08287566907294673
+    },
+    {
+      "id": "broad_s3_d025",
+      "channel": "G",
+      "sigma": 1.8,
+      "nativeOracleError": 1.4507726292002643e-11,
+      "weightOracleError": 0.0,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 0.9782986111111112,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 0.9999816542651281,
+      "fluxRatioToCoveredTruth": 0.9999816542651281,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -3.570080010106835e-05,
+        -7.876598365186283e-05
+      ],
+      "secondMoments": [
+        3.3406415548321706,
+        3.3398779891742603
+      ],
+      "truthSecondMoments": [
+        3.248470357819405,
+        3.247927359949856
+      ],
+      "profileFluxRMSE": 0.06630053444616442
+    },
+    {
+      "id": "broad_s3_d025",
+      "channel": "B",
+      "sigma": 1.8,
+      "nativeOracleError": 1.4173168064526842e-11,
+      "weightOracleError": 0.5,
+      "globalWeightOracleError": 0.0,
+      "wholeFieldCoverage": 0.9792751736111112,
+      "apertureCoverage": 1.0,
+      "fluxRatioToFullTruth": 0.9999816744263887,
+      "fluxRatioToCoveredTruth": 0.9999816744263887,
+      "centroidErrorAgainstSameCoveredTruth": [
+        -3.568067151960008e-05,
+        -7.880493728507076e-05
+      ],
+      "secondMoments": [
+        3.3406416743464296,
+        3.3398781367042503
+      ],
+      "truthSecondMoments": [
+        3.248470357819405,
+        3.247927359949856
+      ],
+      "profileFluxRMSE": 0.04972540001488638
+    }
+  ],
+  "limitations": [
+    "No noise, realistic optical PSF, estimated registration, calibration uncertainty, other CFA patterns, rejection or independent verification.",
+    "256 comparisons include24 rejected hypothesis checks: this is not256 passes and not24 native process failures.",
+    "Known background and declared drop-area and output-pixel-area rescaling used; not a universal correction recipe.",
+    "Prior affine numerical discrepancy remains separately open."
+  ],
+  "archive": "Prove-CFA-drizzle-PSF-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

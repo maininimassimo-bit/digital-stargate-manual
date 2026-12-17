@@ -1,0 +1,61 @@
+{
+  "date": "2026-10-13",
+  "status": "FROZEN_DEVELOPMENT_FOLLOWUP_AFTER_FIVE_MATCHING_POINT_CONTROL_FAILURES",
+  "sourceSha256": "29e217064763534e26a6d8560056fbddbf27115c0da490da2a5ffba95fbc0bac",
+  "sourceRangesRead": [
+    {
+      "startLine": 722,
+      "endLine": 779
+    },
+    {
+      "startLine": 806,
+      "endLine": 817
+    }
+  ],
+  "parentNativeReceiptSha256": "7e75236976ab6f97df9796ce8dee2a84a7c10e8f70b55e87fb9ae9ff03af6c9e",
+  "caseIDs": [
+    "moffat_00",
+    "moffat_04",
+    "moffat_10",
+    "moffat_11",
+    "moffat_23",
+    "moffat_33",
+    "moffat_35"
+  ],
+  "selection": "Five recordedfailurecases plus fixedbeta1.5/2.5 positivecontrols selected fromdevelopment;not independentverification.",
+  "startPoints": [
+    "detectorPositionPlusHalfPixelHypothesis",
+    "knownMathematicalCenterOracle"
+  ],
+  "regions": [
+    "recordedDetectorRectangle",
+    "radius2",
+    "radius4",
+    "radius8",
+    "radius12"
+  ],
+  "mode": "MatchingfixedMoffat15/25 forcontrols;freeMoffat forbeta4.5",
+  "circular": false,
+  "tolerance": 1e-08,
+  "growth": 1,
+  "computationalTolerances": {
+    "centerPixels": 0.001,
+    "widthRelative": 0.001,
+    "betaRelative": 0.001
+  },
+  "checks": [
+    "Captureall70fitSource outcomes andnativePSFstatus,includingfailures.",
+    "Recordactualstartpoints/rectangles;duplicatepoints retained asdependentconditions.",
+    "Compare baselineManualEstimatedPoint/DetectorRect againstpriorfitStars asan equivalencehypothesis,notassumed.",
+    "Per-caseexactpixelpreservation;noisy/camera/physicalworkflowadmission notclaimed."
+  ],
+  "limits": [
+    "Same7mathematicalpointfixtures;zero independentnoise fields.",
+    "Oraclecenter usedonlyforverification andnot proposedas operationalmeasurement input.",
+    "Manualrectangle/startchanges do notisolatemethod/backend differencesunlessbaselineequivalence isobserved.",
+    "No internaloptimizercause,globaloptimality oruniversalgeometry/uncertaintyclaim."
+  ],
+  "newIndependentNoiseFields": 0,
+  "activatedInPortal": false,
+  "completeStudy": false
+}

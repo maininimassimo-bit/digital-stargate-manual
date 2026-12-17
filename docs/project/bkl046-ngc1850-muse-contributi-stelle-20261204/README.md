@@ -1,0 +1,9 @@
+# BKL-046 · NGC 1850, contributi relativi delle stelle 617 e 61
+
+Per ciascuna visita e ciascun modello si calcola la variazione logaritmica di F673N/F656N separatamente per le stelle 617 e 61. Si sottrae la mediana delle variazioni dei controlli, usando lo stesso gruppo di stelle per entrambe. Il calcolo usa quattro controlli idonei in tutti i confronti, le sole due stelle entro 0,5 magnitudini dalla 617 e tutti e quattro i gruppi ottenuti escludendo una stella alla volta. I tre confronti con febbraio riproducono le misure archiviate della coppia e dei controlli. [Confronto con cinque controlli](../bkl046-ngc1850-muse-cinque-controlli-20261204/README.md)
+
+Per il 18 dicembre rispetto al 6 febbraio, la variazione della coppia è compresa fra −8,96% e −4,67% nei cinque modelli. Con i quattro controlli fissi, la 617 varia fra −2,18% e +1,29%, mentre la 61 varia fra +3,34% e +11,26%. La variazione logaritmica della 61 ha ampiezza maggiore in tutti i cinque modelli e in tutti e sei i gruppi di controllo, per 30 confronti descrittivi. Il risultato attribuisce il contributo relativo alla misura della 61 rispetto ai controlli dello stesso strumento. Un’interpretazione fisica richiede una misura indipendente anche della 61.
+
+Il confronto fra le sole visite di dicembre conserva il minimo della coppia il 18 dicembre. Rispetto al 7 dicembre il rapporto della coppia è più basso in tutti i modelli, con differenze fra +1,10% e +2,13% espresse come 7/18. Rispetto al 20 dicembre è più basso fra −4,99% e −1,47%, espresso come 18/20. L'attribuzione fra le stelle cambia con il gruppo in altri confronti, in particolare il 20 dicembre rispetto a febbraio. Le variazioni riportate sono intervalli fra modelli, senza inferenza statistica.
+
+Due esecuzioni hanno prodotto lo stesso JSON. Il verificatore accetta la radice dell'archivio coordinatore. La misura è offline, con zero chiusure scientifiche e zero avvii di PixInsight.

@@ -1,0 +1,7 @@
+# Compensazione subpixel per Drizzle N11B
+
+Il protocollo sceglie un ritaglio di 55 × 55 sulla finestra fisica di 66 × 66. Dalla geometria inferita calcola la differenza tra la coordinata effettiva del pixel centrale catturato e la coordinata 16 del piano. Compone la matrice inversa XDRZ con la traslazione opposta a tale differenza. La rilettura verifica che la composizione sposti la matrice diretta della quantità attesa e conservi gli altri campi XML, compresi tutti i byte della maschera DQ. Gli XDRZ di origine restano il riferimento delle impronte.
+
+La replica usa gli otto casi del piano, le quattro fasi geometriche simulate e le finestre fisiche complete. Il ritaglio è valido in tutte le traslazioni intere ammesse. Dopo compensazione i 32 confronti riproducono l’oracolo, senza differenze nei campioni, nei pesi normalizzati o nel contrasto. Quando serve correggere la fase, sia la matrice originale sia la correzione di segno opposto superano almeno una delle tolleranze in 24 confronti su 24. La perturbazione DQ continua a essere esclusa nel modello STScI.
+
+Per ripetere il collaudo eseguire compensa.py con il percorso di un nuovo rapporto JSON. La prova in PixInsight deve prima acquisire la geometria e il DQ nello stesso contesto ammesso da R4. Se la geometria misurata è supportata e il DQ agisce sul rivelatore, il descrittore deve legare le impronte delle copie con matrici corrette alle impronte dei rispettivi originali. La coincidenza numerica osservata qui appartiene al modello offline.

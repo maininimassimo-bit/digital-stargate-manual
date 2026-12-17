@@ -1,0 +1,7 @@
+# BKL-051 M51 · Sensibilità all'abbinamento e alla scala spaziale
+
+Il collaudo rilegge i dieci XISF L-Pro e le impronte del materiale F06. Confronta le 45 coppie possibili e tutte le 945 partizioni dei dieci flat in cinque coppie disgiunte. Le misure usano uno stesso rettangolo centrale di 2.752 × 2.112 pixel con blocchi di lato 1, 4, 16 e 64 pixel. L'abbinamento adiacente proposto resta quello da usare nella prova F06.
+
+Il ritardo medio delle coppie adiacenti è il più basso, 7,89 secondi, contro una mediana di 29,38 secondi tra gli abbinamenti. La varianza residua media cambia poco tra le partizioni, da 262.554 a 262.963 ADU². Sui blocchi da 64 pixel il rapporto osservato fra varianza della somma e varianza attesa con pixel indipendenti varia invece da 0,999 a 1,065. L'abbinamento adiacente dà 1,032. Per i blocchi da 4 pixel le partizioni variano fra 1,0018 e 1,0058.
+
+Le diverse partizioni riusano i medesimi dieci flat. Ranghi e distribuzioni descrivono la sensibilità in questa serie, senza fornire significatività o un campione di 945 prove indipendenti. Il risultato non qualifica guadagno, rumore di lettura o applicabilità temporale. Le due repliche sono identiche. Nessuna nuova prova PixInsight, ammissione R4 o chiusura scientifica.

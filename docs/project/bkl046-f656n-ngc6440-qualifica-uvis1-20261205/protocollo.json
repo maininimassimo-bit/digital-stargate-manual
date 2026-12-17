@@ -1,0 +1,19 @@
+{
+  "schema": "BKL046_NGC6440_UVIS1_FROZEN_PHOTOMETRIC_FEASIBILITY_V1",
+  "chip": 1,
+  "pairScreenSha256": "df5e05bead72a0ac79930247b4ca9a276314517e4217fec7930c3bc38a5d5809",
+  "pairSelection": "Retain all and only UVIS1 pairs with at least 20 clean sources in each of the three pre-fit groups.",
+  "pairs": [
+    ["icaj04upq", "icaj05cqq"],
+    ["icaj04uuq", "icaj05cqq"],
+    ["icaj11omq", "icaj12j0q"],
+    ["icaj12j0q", "icaj13u4q"],
+    ["icaj12j5q", "icaj13u4q"],
+    ["icaj13u4q", "icaj14bwq"]
+  ],
+  "pamSha256": "308c90ce013750b1857450386e2002a092d3d69342351e3fa80e4115ee5d62cc",
+  "pamSource": "https://www.stsci.edu/files/live/sites/www/files/home/hst/instrumentation/wfc3/data-analysis/pixel-area-maps/_documents/UVIS1wfc3_map.fits",
+  "method": "Reuse Gaia positions, DQ crop, PAM, fractional aperture, profile models, spatial split and numerical thresholds from the frozen UVIS2 pipeline, fitting separate profiles for each exposure on UVIS1.",
+  "control": "Preserve every failed pair and all model-specific failures. No pooling with UVIS2, no selection based on measured flux, no change of thresholds.",
+  "scope": "Observational feasibility before external interval coverage or model selection. Distinct visits do not imply independent Gaia IDs."
+}

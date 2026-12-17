@@ -1,0 +1,9 @@
+# BKL-046 N11B · Marker visivi distinti per inizio e fine
+
+La candidata V2 genera due codici numerici con ruoli distinti. WAIT lega l'inizio alla prenotazione e all'impronta dello script. DONE lega la fine anche all'impronta della ricevuta. I marker testuali completi restano obbligatori nel registro. Il supervisore candidato controlla l'ordine dei due marker nel testo completo, lega la lettura visiva al digest della cattura e all'identità della finestra originale e richiede due sole righe fisiche, entrambe riconoscibili. Rilegge infine testo e ricevuta. L'esito del controllo non conferisce autorità di chiusura.
+
+I due casi archiviati in cui il vecchio OCR accettava un duplicato contenevano tre righe fisiche. Il nuovo controllo di cardinalità li respinge anche se il riconoscitore omette il terzo codice. Il collaudo del binding ha respinto 12 casi, fra cui duplicato nel testo, riga in eccesso non riconosciuta, inversione, ricevuta diversa e cattura di altra finestra. Il collaudo della candidata ha ripetuto 16 integrazioni simulate e 19 rifiuti. Node e Python hanno ricalcolato indipendentemente i marker emessi. Le due serie di rapporti coincidono byte per byte.
+
+La candidata usa un parser di cattura di fiducia come dipendenza. La verifica con la console Qt reale dovrà ancora provare che il parser conta ogni riga fisica nel riquadro effettivo, associa la lettura alla cattura originale e preserva l'ordine. Per ora la qualifica riguarda il binding e le repliche. Nessuna modifica agli script PixInsight installati, nessuna ammissione canonica e nessun nuovo avvio PixInsight.
+
+SHA-256 della candidata PJSR 6C4394C0B6D340EE55F5E885EFA8A10BFD1F7EFD5FD071528F75C9AD36253606. SHA-256 dei rapporti 7A985F1EC8C9F895C23D42DC2439C1252A72A13FC9E6D54A3FBE6D11680679C1 ed E827627596E00B2ACF5BCE75626C99520DB42E31AD69A3A6BE4CA250C07EDA8F.

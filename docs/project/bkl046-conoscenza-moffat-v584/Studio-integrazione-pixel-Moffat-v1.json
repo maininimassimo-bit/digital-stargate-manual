@@ -1,0 +1,3044 @@
+{
+  "date": "2026-10-13",
+  "status": "DEVELOPMENT_NUMERICAL_CHECKS_FAILED",
+  "protocolSha256": "c68ae1bf0727e888e507710c2e10ecb194ffdbbfa8349223e011c3839e3e5a92",
+  "scriptSha256": "edbb2387fe9bd3f03f3693e12d8f6401cfadee622c04ed773cb6bfbe4de4e099",
+  "arraySha256": "5072c68eedb0cd04723cbc090ba1df7ee72204a74fb7a4f47c009c667289b6d0",
+  "cases": [
+    {
+      "case": {
+        "id": "moffat_00",
+        "alpha": 0.35,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 0.5938254271795813,
+          "finiteFieldSumDifferenceElectrons": 0.5939645919679606
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 1.75565237441333e-05,
+          "finiteFieldSumDifferenceElectrons": 1.7556541934027337e-05
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 2.4556356947869062e-11,
+          "finiteFieldSumDifferenceElectrons": 1.6370904631912708e-11
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 4.4565240386873484e-11,
+          "finiteFieldSumDifferenceElectrons": 3.092281986027956e-11
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 4683.909361201046,
+          "simpson256": 4683.909360708696,
+          "simpson512": 4683.909361170306,
+          "methodDifferenceElectrons": 3.07400114252232e-08,
+          "simpsonRefinementDifferenceElectrons": 4.6160948841134086e-07
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 598.0842023983741,
+          "simpson256": 598.0842025273546,
+          "simpson512": 598.0842024064334,
+          "methodDifferenceElectrons": 8.05925992608536e-09,
+          "simpsonRefinementDifferenceElectrons": 1.2092118595319334e-07
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.11404809538499691,
+          "simpson256": 0.11404809538499677,
+          "simpson512": 0.11404809538499688,
+          "methodDifferenceElectrons": 2.7755575615628914e-17,
+          "simpsonRefinementDifferenceElectrons": 1.1102230246251565e-16
+        }
+      ],
+      "finiteFieldFraction": 0.974799373879015,
+      "radialEnclosure": [
+        0.9720109695503256,
+        0.9802048895882673
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_01",
+        "alpha": 0.35,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 2.6363322027682443,
+          "finiteFieldSumDifferenceElectrons": 2.6368244718141796
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 0.00046188352644094266,
+          "finiteFieldSumDifferenceElectrons": 0.00046188356282073073
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 2.000888343900442e-11,
+          "finiteFieldSumDifferenceElectrons": 9.094947017729282e-12
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 5.911715561524034e-11,
+          "finiteFieldSumDifferenceElectrons": 4.3655745685100555e-11
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 5523.501158403913,
+          "simpson256": 5523.501157560143,
+          "simpson512": 5523.501158351218,
+          "methodDifferenceElectrons": 5.269521352602169e-08,
+          "simpsonRefinementDifferenceElectrons": 7.910748536232859e-07
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 493.9930064505445,
+          "simpson256": 493.9930066779391,
+          "simpson512": 493.9930064647542,
+          "methodDifferenceElectrons": 1.4209717846824788e-08,
+          "simpsonRefinementDifferenceElectrons": 2.1318487597454805e-07
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.18993397014462055,
+          "simpson256": 0.18993397014461935,
+          "simpson512": 0.18993397014462043,
+          "methodDifferenceElectrons": 1.1102230246251565e-16,
+          "simpsonRefinementDifferenceElectrons": 1.0824674490095276e-15
+        }
+      ],
+      "finiteFieldFraction": 0.9798372873887365,
+      "radialEnclosure": [
+        0.9720109695503256,
+        0.9881214441973956
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_02",
+        "alpha": 0.35,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 0.05324934197642506,
+          "finiteFieldSumDifferenceElectrons": 0.10682101910970232
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 4.951739356329199e-07,
+          "finiteFieldSumDifferenceElectrons": 9.903578757075593e-07
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 3.751665644813329e-12,
+          "finiteFieldSumDifferenceElectrons": 1.2732925824820995e-11
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 5.6843418860808015e-12,
+          "finiteFieldSumDifferenceElectrons": 1.6370904631912708e-11
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 2557.3695485334024,
+          "simpson256": 2557.369548712946,
+          "simpson512": 2557.369548544625,
+          "methodDifferenceElectrons": 1.1222709872527048e-08,
+          "simpsonRefinementDifferenceElectrons": 1.683210939518176e-07
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 891.1815886368435,
+          "simpson256": 891.1815884080049,
+          "simpson512": 891.1815886225351,
+          "methodDifferenceElectrons": 1.430839802196715e-08,
+          "simpsonRefinementDifferenceElectrons": 2.1453013232530793e-07
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.10397104869463053,
+          "simpson256": 0.10397104869463042,
+          "simpson512": 0.10397104869463052,
+          "methodDifferenceElectrons": 1.3877787807814457e-17,
+          "simpsonRefinementDifferenceElectrons": 9.71445146547012e-17
+        }
+      ],
+      "finiteFieldFraction": 0.9747678710054896,
+      "radialEnclosure": [
+        0.9708457313843272,
+        0.9807821354296139
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_03",
+        "alpha": 0.35,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 0.7616686974911318,
+          "finiteFieldSumDifferenceElectrons": 0.31031440449260117
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 8.078127893895726e-05,
+          "finiteFieldSumDifferenceElectrons": 1.184388565889094e-05
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 8.185452315956354e-12,
+          "finiteFieldSumDifferenceElectrons": 1.6370904631912708e-11
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 1.1368683772161603e-11,
+          "finiteFieldSumDifferenceElectrons": 2.546585164964199e-11
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 3160.99456518468,
+          "simpson256": 3160.9945651203498,
+          "simpson512": 3160.9945651806647,
+          "methodDifferenceElectrons": 4.015419108327478e-09,
+          "simpsonRefinementDifferenceElectrons": 6.031496013747528e-08
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 507.5981621846218,
+          "simpson256": 507.59816218376477,
+          "simpson512": 507.5981621845593,
+          "methodDifferenceElectrons": 6.247091732802801e-11,
+          "simpsonRefinementDifferenceElectrons": 7.945573088363744e-10
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.17311283388000223,
+          "simpson256": 0.1731128338800013,
+          "simpson512": 0.17311283388000215,
+          "methodDifferenceElectrons": 8.326672684688674e-17,
+          "simpsonRefinementDifferenceElectrons": 8.604228440844963e-16
+        }
+      ],
+      "finiteFieldFraction": 0.9798140193009416,
+      "radialEnclosure": [
+        0.9708457313843272,
+        0.9884679182648073
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_04",
+        "alpha": 0.35,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 6.372699157556781,
+          "finiteFieldSumDifferenceElectrons": 6.373295672594395
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 0.0003498954956739908,
+          "finiteFieldSumDifferenceElectrons": 0.00034989557025255635
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 5.4569682106375694e-11,
+          "finiteFieldSumDifferenceElectrons": 4.547473508864641e-11
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 1.0913936421275139e-10,
+          "finiteFieldSumDifferenceElectrons": 9.458744898438454e-11
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 8474.633813266726,
+          "simpson256": 8474.633811179005,
+          "simpson512": 8474.633813136312,
+          "methodDifferenceElectrons": 1.3041426427662373e-07,
+          "simpsonRefinementDifferenceElectrons": 1.957307176780887e-06
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 305.34558894379796,
+          "simpson256": 305.3455894650135,
+          "simpson512": 305.3455889763725,
+          "methodDifferenceElectrons": 3.257451908211806e-08,
+          "simpsonRefinementDifferenceElectrons": 4.88641035190085e-07
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.00014580566804071155,
+          "simpson256": 0.00014580566804071163,
+          "simpson512": 0.00014580566804071153,
+          "methodDifferenceElectrons": 2.710505431213761e-20,
+          "simpsonRefinementDifferenceElectrons": 1.0842021724855044e-19
+        }
+      ],
+      "finiteFieldFraction": 0.9999835468560133,
+      "radialEnclosure": [
+        0.9999780737902759,
+        0.9999922433573225
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": false,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_05",
+        "alpha": 0.35,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 23.938424867339563,
+          "finiteFieldSumDifferenceElectrons": 23.94003224045082
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 0.007906217319032294,
+          "finiteFieldSumDifferenceElectrons": 0.007906217622803524
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 3.3287506084889174e-10,
+          "finiteFieldSumDifferenceElectrons": 3.41970007866621e-10
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 1.3096723705530167e-10,
+          "finiteFieldSumDifferenceElectrons": 1.1823431123048067e-10
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 9060.226509237042,
+          "simpson256": 9060.226506853136,
+          "simpson512": 9060.22650908812,
+          "methodDifferenceElectrons": 1.4892248145770282e-07,
+          "simpsonRefinementDifferenceElectrons": 2.234983185189776e-06
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 178.32248651959128,
+          "simpson256": 178.322487133383,
+          "simpson512": 178.32248655795405,
+          "methodDifferenceElectrons": 3.836277073787642e-08,
+          "simpsonRefinementDifferenceElectrons": 5.754289418291592e-07
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.00024269861170764652,
+          "simpson256": 0.0002426986117076424,
+          "simpson512": 0.0002426986117076462,
+          "methodDifferenceElectrons": 3.2526065174565133e-19,
+          "simpsonRefinementDifferenceElectrons": 3.7947076036992655e-18
+        }
+      ],
+      "finiteFieldFraction": 0.9999912572667446,
+      "radialEnclosure": [
+        0.9999780737902759,
+        0.9999983239347314
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": false,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_06",
+        "alpha": 0.35,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 0.4325972649057803,
+          "finiteFieldSumDifferenceElectrons": 0.868199358748825
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 6.472238965216093e-06,
+          "finiteFieldSumDifferenceElectrons": 1.2944763511768542e-05
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 9.094947017729282e-12,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-11
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 1.4551915228366852e-11,
+          "finiteFieldSumDifferenceElectrons": 5.638867150992155e-11
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 4119.418651222613,
+          "simpson256": 4119.418651422142,
+          "simpson512": 4119.41865123509,
+          "methodDifferenceElectrons": 1.247644831892103e-08,
+          "simpsonRefinementDifferenceElectrons": 1.8705213733483106e-07
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 716.458876575479,
+          "simpson256": 716.4588762997508,
+          "simpson512": 716.4588765582195,
+          "methodDifferenceElectrons": 1.725959464238258e-08,
+          "simpsonRefinementDifferenceElectrons": 2.5846861717582215e-07
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.00012496183569788447,
+          "simpson256": 0.00012496183569788455,
+          "simpson512": 0.00012496183569788447,
+          "methodDifferenceElectrons": 0.0,
+          "simpsonRefinementDifferenceElectrons": 8.131516293641283e-20
+        }
+      ],
+      "finiteFieldFraction": 0.9999834405145346,
+      "radialEnclosure": [
+        0.9999752197061151,
+        0.999992902336826
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_07",
+        "alpha": 0.35,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 6.401234064564051,
+          "finiteFieldSumDifferenceElectrons": 1.364975981276075
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 0.0012524950302577054,
+          "finiteFieldSumDifferenceElectrons": 0.0004121438796573784
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 7.185008144006133e-11,
+          "finiteFieldSumDifferenceElectrons": 3.8198777474462986e-11
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 3.637978807091713e-11,
+          "finiteFieldSumDifferenceElectrons": 7.639755494892597e-11
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 4637.931249961223,
+          "simpson256": 4637.931248836456,
+          "simpson512": 4637.931249890922,
+          "methodDifferenceElectrons": 7.030121196294203e-08,
+          "simpsonRefinementDifferenceElectrons": 1.0544663382461295e-06
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 248.69725798126842,
+          "simpson256": 248.69725902504706,
+          "simpson512": 248.6972580464884,
+          "methodDifferenceElectrons": 6.52199787509744e-08,
+          "simpsonRefinementDifferenceElectrons": 9.78558659880946e-07
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.00020792533003591312,
+          "simpson256": 0.00020792533003591,
+          "simpson512": 0.00020792533003591288,
+          "methodDifferenceElectrons": 2.439454888092385e-19,
+          "simpsonRefinementDifferenceElectrons": 2.8731357570865868e-18
+        }
+      ],
+      "finiteFieldFraction": 0.9999912025678556,
+      "radialEnclosure": [
+        0.9999752197061151,
+        0.9999984663610298
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": false,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_08",
+        "alpha": 0.35,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 69.55973463162445,
+          "finiteFieldSumDifferenceElectrons": 69.5607993300946
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 0.011262738513323711,
+          "finiteFieldSumDifferenceElectrons": 0.011262738877121592
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 1.0913936421275139e-11,
+          "finiteFieldSumDifferenceElectrons": 7.275957614183426e-12
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 1.6370904631912708e-10,
+          "finiteFieldSumDifferenceElectrons": 1.6007106751203537e-10
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 9867.787998820633,
+          "simpson256": 9867.787996267174,
+          "simpson512": 9867.787998661111,
+          "methodDifferenceElectrons": 1.5952173271216452e-07,
+          "simpsonRefinementDifferenceElectrons": 2.3939373932080343e-06
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 31.602931483709142,
+          "simpson256": 31.60293211917949,
+          "simpson512": 31.60293152343302,
+          "methodDifferenceElectrons": 3.972387929707111e-08,
+          "simpsonRefinementDifferenceElectrons": 5.957464672690094e-07
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 6.200002711211786e-11,
+          "simpson256": 6.200002711212031e-11,
+          "simpson512": 6.200002711211799e-11,
+          "methodDifferenceElectrons": 1.2924697071141057e-25,
+          "simpsonRefinementDifferenceElectrons": 2.3264454728053903e-24
+        }
+      ],
+      "finiteFieldFraction": 0.9999999999923294,
+      "radialEnclosure": [
+        0.999999999986544,
+        0.9999999999988091
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": false,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_09",
+        "alpha": 0.35,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 195.1222773902682,
+          "finiteFieldSumDifferenceElectrons": 195.12379833809064
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 0.19055175003268232,
+          "finiteFieldSumDifferenceElectrons": 0.1905517516006512
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 3.276545612607151e-08,
+          "finiteFieldSumDifferenceElectrons": 3.276727511547506e-08
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 1.7826096154749393e-10,
+          "finiteFieldSumDifferenceElectrons": 1.7644197214394808e-10
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 9953.636954689846,
+          "simpson256": 9953.636953142259,
+          "simpson512": 9953.636954593196,
+          "methodDifferenceElectrons": 9.665018296800554e-08,
+          "simpsonRefinementDifferenceElectrons": 1.4509369066217914e-06
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 10.511866873041456,
+          "simpson256": 10.511867262185236,
+          "simpson512": 10.511866897369739,
+          "methodDifferenceElectrons": 2.4328283387831107e-08,
+          "simpsonRefinementDifferenceElectrons": 3.64815496922688e-07
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 1.0309696061189819e-10,
+          "simpson256": 1.0309696061189375e-10,
+          "simpson512": 1.030969606118979e-10,
+          "methodDifferenceElectrons": 2.8434333556510326e-25,
+          "simpsonRefinementDifferenceElectrons": 4.1488277598362794e-24
+        }
+      ],
+      "finiteFieldFraction": 0.9999999999980881,
+      "radialEnclosure": [
+        0.999999999986544,
+        0.9999999999999666
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": false,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_10",
+        "alpha": 0.35,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 1.6627256460860735,
+          "finiteFieldSumDifferenceElectrons": 3.33338810386158
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 2.4258189114334527e-05,
+          "finiteFieldSumDifferenceElectrons": 4.850724872085266e-05
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 2.546585164964199e-11,
+          "finiteFieldSumDifferenceElectrons": 6.730260793119669e-11
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 4.729372449219227e-11,
+          "finiteFieldSumDifferenceElectrons": 1.1823431123048067e-10
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 4745.923894502635,
+          "simpson256": 4745.923892253118,
+          "simpson512": 4745.923894362087,
+          "methodDifferenceElectrons": 1.4054876373847947e-07,
+          "simpsonRefinementDifferenceElectrons": 2.10896905628033e-06
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 251.4961917967832,
+          "simpson256": 251.49619402665542,
+          "simpson512": 251.49619193606264,
+          "methodDifferenceElectrons": 1.3927945019531762e-07,
+          "simpsonRefinementDifferenceElectrons": 2.0905927726744267e-06
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 4.69528144040462e-11,
+          "simpson256": 4.6952814404047847e-11,
+          "simpson512": 4.6952814404046296e-11,
+          "methodDifferenceElectrons": 9.693522803355793e-26,
+          "simpsonRefinementDifferenceElectrons": 1.5509636485369269e-24
+        }
+      ],
+      "finiteFieldFraction": 0.9999999999921294,
+      "radialEnclosure": [
+        0.9999999999820974,
+        0.9999999999990319
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": false,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_11",
+        "alpha": 0.35,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 49.93496882388081,
+          "finiteFieldSumDifferenceElectrons": 9.750735707006243
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 0.02220730402859772,
+          "finiteFieldSumDifferenceElectrons": 0.018865913305489812
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 5.260517355054617e-09,
+          "finiteFieldSumDifferenceElectrons": 4.602043190971017e-10
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 7.73070496506989e-11,
+          "finiteFieldSumDifferenceElectrons": 1.6552803572267294e-10
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 4956.98181333044,
+          "simpson256": 4956.981809730456,
+          "simpson512": 4956.981813105341,
+          "methodDifferenceElectrons": 2.2509902919409797e-07,
+          "simpsonRefinementDifferenceElectrons": 3.374884727236349e-06
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 41.81214000778519,
+          "simpson256": 41.81214359479205,
+          "simpson512": 41.812140232022394,
+          "methodDifferenceElectrons": 2.2423720480446718e-07,
+          "simpsonRefinementDifferenceElectrons": 3.3627696538474083e-06
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 7.802295656899808e-11,
+          "simpson256": 7.802295656899514e-11,
+          "simpson512": 7.802295656899787e-11,
+          "methodDifferenceElectrons": 2.1971985020939798e-25,
+          "simpsonRefinementDifferenceElectrons": 2.727111082010763e-24
+        }
+      ],
+      "finiteFieldFraction": 0.9999999999980566,
+      "radialEnclosure": [
+        0.9999999999820974,
+        0.9999999999999729
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": false,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_12",
+        "alpha": 0.8,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 2.2864746597406338e-05,
+          "finiteFieldSumDifferenceElectrons": 2.3409556888509542e-05
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 5.229594535194337e-12,
+          "finiteFieldSumDifferenceElectrons": 0.0
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 3.865352482534945e-12,
+          "finiteFieldSumDifferenceElectrons": 0.0
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 7.275957614183426e-12,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 1812.6510863641797,
+          "simpson256": 1812.6510864299166,
+          "simpson512": 1812.6510863682934,
+          "methodDifferenceElectrons": 4.1136445361189544e-09,
+          "simpsonRefinementDifferenceElectrons": 6.162326826597564e-08
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 642.6527618195896,
+          "simpson256": 642.6527618090066,
+          "simpson512": 642.6527618189278,
+          "methodDifferenceElectrons": 6.617710823775269e-10,
+          "simpsonRefinementDifferenceElectrons": 9.921222954289988e-09
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.25997899544790765,
+          "simpson256": 0.25997899544790726,
+          "simpson512": 0.2599789954479076,
+          "methodDifferenceElectrons": 5.551115123125783e-17,
+          "simpsonRefinementDifferenceElectrons": 3.3306690738754696e-16
+        }
+      ],
+      "finiteFieldFraction": 0.942477835293212,
+      "radialEnclosure": [
+        0.9361306707162979,
+        0.9547914358956363
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_13",
+        "alpha": 0.8,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 0.0003402834390726639,
+          "finiteFieldSumDifferenceElectrons": 0.00034286626032553613
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 1.3642420526593924e-12,
+          "finiteFieldSumDifferenceElectrons": 9.094947017729282e-12
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 8.185452315956354e-12,
+          "finiteFieldSumDifferenceElectrons": 0.0
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 1.4551915228366852e-11,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 2520.481136238216,
+          "simpson256": 2520.4811363149865,
+          "simpson512": 2520.481136243025,
+          "methodDifferenceElectrons": 4.808953235624358e-09,
+          "simpsonRefinementDifferenceElectrons": 7.196149454102851e-08
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 640.890055122158,
+          "simpson256": 640.8900551089488,
+          "simpson512": 640.890055121331,
+          "methodDifferenceElectrons": 8.26958057587035e-10,
+          "simpsonRefinementDifferenceElectrons": 1.238220193044981e-08
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.43296567584893353,
+          "simpson256": 0.43296567584893086,
+          "simpson512": 0.4329656758489333,
+          "methodDifferenceElectrons": 2.220446049250313e-16,
+          "simpsonRefinementDifferenceElectrons": 2.4424906541753444e-15
+        }
+      ],
+      "finiteFieldFraction": 0.9539559483343363,
+      "radialEnclosure": [
+        0.9361306707162979,
+        0.9728571037161042
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_14",
+        "alpha": 0.8,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 1.9337262529006694e-06,
+          "finiteFieldSumDifferenceElectrons": 3.823784936685115e-06
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 1.3642420526593924e-12,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 9.094947017729282e-13,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 1.8189894035458565e-12,
+          "finiteFieldSumDifferenceElectrons": 1.8189894035458565e-12
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 1270.8171745812638,
+          "simpson256": 1270.817174600911,
+          "simpson512": 1270.817174582493,
+          "methodDifferenceElectrons": 1.2291820894461125e-09,
+          "simpsonRefinementDifferenceElectrons": 1.8417949831928127e-08
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 768.2302659782024,
+          "simpson256": 768.2302659525508,
+          "simpson512": 768.2302659765988,
+          "methodDifferenceElectrons": 1.603552846063394e-09,
+          "simpsonRefinementDifferenceElectrons": 2.4048063096415717e-08
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.23704607224027432,
+          "simpson256": 0.23704607224027402,
+          "simpson512": 0.23704607224027427,
+          "methodDifferenceElectrons": 5.551115123125783e-17,
+          "simpsonRefinementDifferenceElectrons": 2.498001805406602e-16
+        }
+      ],
+      "finiteFieldFraction": 0.9424063395218425,
+      "radialEnclosure": [
+        0.933480989476226,
+        0.9561076797992112
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_15",
+        "alpha": 0.8,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 9.790729427550104e-05,
+          "finiteFieldSumDifferenceElectrons": 1.9445669749984518e-06
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 9.094947017729282e-12,
+          "finiteFieldSumDifferenceElectrons": 1.8189894035458565e-12
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 2.5011104298755527e-12,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 4.547473508864641e-12,
+          "finiteFieldSumDifferenceElectrons": 1.8189894035458565e-12
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 1777.6800460893755,
+          "simpson256": 1777.680046156583,
+          "simpson512": 1777.6800460935792,
+          "methodDifferenceElectrons": 4.203684511594474e-09,
+          "simpsonRefinementDifferenceElectrons": 6.300388122326694e-08
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 600.9100477222705,
+          "simpson256": 600.910047640079,
+          "simpson512": 600.9100477171316,
+          "methodDifferenceElectrons": 5.138872438692488e-09,
+          "simpsonRefinementDifferenceElectrons": 7.705261850787792e-08
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.39468473683809907,
+          "simpson256": 0.3946847368380969,
+          "simpson512": 0.3946847368380989,
+          "methodDifferenceElectrons": 1.6653345369377348e-16,
+          "simpsonRefinementDifferenceElectrons": 1.9984014443252818e-15
+        }
+      ],
+      "finiteFieldFraction": 0.9539030272816306,
+      "radialEnclosure": [
+        0.933480989476226,
+        0.9736483573064709
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_16",
+        "alpha": 0.8,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 0.00035517213927960256,
+          "finiteFieldSumDifferenceElectrons": 0.0003607476992328884
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 2.000888343900442e-11,
+          "finiteFieldSumDifferenceElectrons": 5.4569682106375694e-12
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 1.546140993013978e-11,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 2.8194335754960775e-11,
+          "finiteFieldSumDifferenceElectrons": 1.0913936421275139e-11
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 4492.422080394926,
+          "simpson256": 4492.422080561445,
+          "simpson512": 4492.422080405354,
+          "methodDifferenceElectrons": 1.0428266250528395e-08,
+          "simpsonRefinementDifferenceElectrons": 1.5609111869707704e-07
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 886.7137483507584,
+          "simpson256": 886.7137483230576,
+          "simpson512": 886.713748349025,
+          "methodDifferenceElectrons": 1.7333832147414796e-09,
+          "simpsonRefinementDifferenceElectrons": 2.596732429083204e-08
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.0017333453899882544,
+          "simpson256": 0.001733345389988255,
+          "simpson512": 0.001733345389988254,
+          "methodDifferenceElectrons": 4.336808689942018e-19,
+          "simpsonRefinementDifferenceElectrons": 1.0842021724855044e-18
+        }
+      ],
+      "finiteFieldFraction": 0.9998043574368815,
+      "radialEnclosure": [
+        0.9997394584056245,
+        0.9999076020916307
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_17",
+        "alpha": 0.8,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 0.004918166909192223,
+          "finiteFieldSumDifferenceElectrons": 0.004959267023878056
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 2.219167072325945e-10,
+          "finiteFieldSumDifferenceElectrons": 2.4010660126805305e-10
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 2.7284841053187847e-11,
+          "finiteFieldSumDifferenceElectrons": 1.2732925824820995e-11
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 4.729372449219227e-11,
+          "finiteFieldSumDifferenceElectrons": 2.3646862246096134e-11
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 5738.964666555126,
+          "simpson256": 5738.964666496329,
+          "simpson512": 5738.964666551488,
+          "methodDifferenceElectrons": 3.637978807091713e-09,
+          "simpsonRefinementDifferenceElectrons": 5.515903467312455e-08
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 694.245122178617,
+          "simpson256": 694.2451222149526,
+          "simpson512": 694.2451221808836,
+          "methodDifferenceElectrons": 2.2666881704935804e-09,
+          "simpsonRefinementDifferenceElectrons": 3.406898940738756e-08
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.0028852203433210673,
+          "simpson256": 0.002885220343321018,
+          "simpson512": 0.002885220343321064,
+          "methodDifferenceElectrons": 3.469446951953614e-18,
+          "simpsonRefinementDifferenceElectrons": 4.597017211338539e-17
+        }
+      ],
+      "finiteFieldFraction": 0.9998958996031267,
+      "radialEnclosure": [
+        0.9997394584056245,
+        0.9999800028289421
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_18",
+        "alpha": 0.8,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 2.281106662849197e-05,
+          "finiteFieldSumDifferenceElectrons": 4.665525375457946e-05
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 3.183231456205249e-12,
+          "finiteFieldSumDifferenceElectrons": 7.275957614183426e-12
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 2.7284841053187847e-12,
+          "finiteFieldSumDifferenceElectrons": 7.275957614183426e-12
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 4.092726157978177e-12,
+          "finiteFieldSumDifferenceElectrons": 5.4569682106375694e-12
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 2694.2716873674963,
+          "simpson256": 2694.2716874511816,
+          "simpson512": 2694.271687372729,
+          "methodDifferenceElectrons": 5.232777766650543e-09,
+          "simpsonRefinementDifferenceElectrons": 7.84525582275819e-08
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 1218.297865490289,
+          "simpson256": 1218.2978653593646,
+          "simpson512": 1218.2978654821038,
+          "methodDifferenceElectrons": 8.185224942280911e-09,
+          "simpsonRefinementDifferenceElectrons": 1.2273926586203743e-07
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.0014859535009685537,
+          "simpson256": 0.0014859535009685545,
+          "simpson512": 0.0014859535009685535,
+          "methodDifferenceElectrons": 2.168404344971009e-19,
+          "simpsonRefinementDifferenceElectrons": 1.0842021724855044e-18
+        }
+      ],
+      "finiteFieldFraction": 0.9998031004654593,
+      "radialEnclosure": [
+        0.9997056680950276,
+        0.9999154398749904
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_19",
+        "alpha": 0.8,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 0.0011751527563319542,
+          "finiteFieldSumDifferenceElectrons": 0.00040577754407422617
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 1.6780177247710526e-10,
+          "finiteFieldSumDifferenceElectrons": 1.4551915228366852e-11
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 5.9117155615240335e-12,
+          "finiteFieldSumDifferenceElectrons": 1.0913936421275139e-11
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 1.000444171950221e-11,
+          "finiteFieldSumDifferenceElectrons": 1.4551915228366852e-11
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 3500.022646247248,
+          "simpson256": 3500.0226464605935,
+          "simpson512": 3500.0226462605883,
+          "methodDifferenceElectrons": 1.3340468285605311e-08,
+          "simpsonRefinementDifferenceElectrons": 2.000051608774811e-07
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 685.8079078846655,
+          "simpson256": 685.8079075914325,
+          "simpson512": 685.8079078663327,
+          "methodDifferenceElectrons": 1.8332798390474636e-08,
+          "simpsonRefinementDifferenceElectrons": 2.749002305790782e-07
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.002472500735531808,
+          "simpson256": 0.0024725007355317708,
+          "simpson512": 0.0024725007355318055,
+          "methodDifferenceElectrons": 2.6020852139652106e-18,
+          "simpsonRefinementDifferenceElectrons": 3.469446951953614e-17
+        }
+      ],
+      "finiteFieldFraction": 0.9998952510371523,
+      "radialEnclosure": [
+        0.9997056680950276,
+        0.9999817011802344
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_20",
+        "alpha": 0.8,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 0.0077479170004153275,
+          "finiteFieldSumDifferenceElectrons": 0.00781346772055258
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 4.18367562815547e-11,
+          "finiteFieldSumDifferenceElectrons": 6.366462912410498e-11
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 4.001776687800884e-11,
+          "finiteFieldSumDifferenceElectrons": 2.1827872842550278e-11
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 7.275957614183426e-11,
+          "finiteFieldSumDifferenceElectrons": 4.729372449219227e-11
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 7475.047475896396,
+          "simpson256": 7475.047475524848,
+          "simpson512": 7475.047475873231,
+          "methodDifferenceElectrons": 2.3164830054156482e-08,
+          "simpsonRefinementDifferenceElectrons": 3.4838285500882193e-07
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 547.3514479964099,
+          "simpson256": 547.3514480970175,
+          "simpson512": 547.3514480026926,
+          "methodDifferenceElectrons": 6.282675713009667e-09,
+          "simpsonRefinementDifferenceElectrons": 9.432494607608533e-08
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 2.0045555888084217e-08,
+          "simpson256": 2.0045555888084995e-08,
+          "simpson512": 2.0045555888084254e-08,
+          "methodDifferenceElectrons": 3.639594695233322e-23,
+          "simpsonRefinementDifferenceElectrons": 7.411538288475128e-22
+        }
+      ],
+      "finiteFieldFraction": 0.9999999975289636,
+      "radialEnclosure": [
+        0.9999999956644271,
+        0.9999999996140376
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_21",
+        "alpha": 0.8,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 0.09370369087082508,
+          "finiteFieldSumDifferenceElectrons": 0.09423916683044808
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 1.5030309441499412e-08,
+          "finiteFieldSumDifferenceElectrons": 1.5037585399113595e-08
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 5.638867150992155e-11,
+          "finiteFieldSumDifferenceElectrons": 3.8198777474462986e-11
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 1.0186340659856796e-10,
+          "finiteFieldSumDifferenceElectrons": 7.639755494892597e-11
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 8542.79610823541,
+          "simpson256": 8542.796106556481,
+          "simpson512": 8542.79610813056,
+          "methodDifferenceElectrons": 1.0485018719919026e-07,
+          "simpsonRefinementDifferenceElectrons": 1.5740788512630388e-06
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 303.0965181052329,
+          "simpson256": 303.09651856220427,
+          "simpson512": 303.09651813378673,
+          "methodDifferenceElectrons": 2.8553813535836525e-08,
+          "simpsonRefinementDifferenceElectrons": 4.284175361135567e-07
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 3.333295697081927e-08,
+          "simpson256": 3.333295697081783e-08,
+          "simpson512": 3.333295697081918e-08,
+          "methodDifferenceElectrons": 9.26442286059391e-23,
+          "simpsonRefinementDifferenceElectrons": 1.3499587596865412e-21
+        }
+      ],
+      "finiteFieldFraction": 0.9999999993847385,
+      "radialEnclosure": [
+        0.9999999956644271,
+        0.9999999999891459
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": false,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_22",
+        "alpha": 0.8,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 4.5769640109938337e-05,
+          "finiteFieldSumDifferenceElectrons": 0.00015907974011497572
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 8.640199666842818e-12,
+          "finiteFieldSumDifferenceElectrons": 5.4569682106375694e-12
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 7.275957614183426e-12,
+          "finiteFieldSumDifferenceElectrons": 1.8189894035458565e-11
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 1.0913936421275139e-11,
+          "finiteFieldSumDifferenceElectrons": 2.1827872842550278e-11
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 3767.4539198669067,
+          "simpson256": 3767.453920201531,
+          "simpson512": 3767.45391988782,
+          "methodDifferenceElectrons": 2.09133759199176e-08,
+          "simpsonRefinementDifferenceElectrons": 3.1371109798783436e-07
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 1058.8254533919765,
+          "simpson256": 1058.8254529308733,
+          "simpson512": 1058.825453363151,
+          "methodDifferenceElectrons": 2.8825525077991188e-08,
+          "simpsonRefinementDifferenceElectrons": 4.322776021581376e-07
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 1.5187966036047806e-08,
+          "simpson256": 1.518796603604833e-08,
+          "simpson512": 1.518796603604783e-08,
+          "methodDifferenceElectrons": 2.3161057151484775e-23,
+          "simpsonRefinementDifferenceElectrons": 4.996170899820287e-22
+        }
+      ],
+      "finiteFieldFraction": 0.9999999974587505,
+      "radialEnclosure": [
+        0.9999999942373736,
+        0.9999999996861517
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_23",
+        "alpha": 0.8,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 0.018325935098346235,
+          "finiteFieldSumDifferenceElectrons": 0.02043259621495963
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 8.712959242984653e-09,
+          "finiteFieldSumDifferenceElectrons": 9.822542779147625e-10
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 1.1823431123048067e-11,
+          "finiteFieldSumDifferenceElectrons": 2.546585164964199e-11
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 1.9554136088117957e-11,
+          "finiteFieldSumDifferenceElectrons": 4.18367562815547e-11
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 4494.2033823139545,
+          "simpson256": 4494.2033826678735,
+          "simpson512": 4494.203382336081,
+          "methodDifferenceElectrons": 2.2126187104731798e-08,
+          "simpsonRefinementDifferenceElectrons": 3.3179276215378195e-07
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 402.20317162810227,
+          "simpson256": 402.2031711117986,
+          "simpson512": 402.20317159582106,
+          "methodDifferenceElectrons": 3.228120704079629e-08,
+          "simpsonRefinementDifferenceElectrons": 4.840224505642254e-07
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 2.5238441806744043e-08,
+          "simpson256": 2.5238441806743086e-08,
+          "simpson512": 2.523844180674398e-08,
+          "methodDifferenceElectrons": 6.28657265540301e-23,
+          "simpsonRefinementDifferenceElectrons": 8.933550615572699e-22
+        }
+      ],
+      "finiteFieldFraction": 0.9999999993672752,
+      "radialEnclosure": [
+        0.9999999942373736,
+        0.9999999999911763
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_24",
+        "alpha": 1.6,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 4.049525159643963e-10,
+          "finiteFieldSumDifferenceElectrons": 4.3655745685100555e-10
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 6.821210263296962e-13,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 3.410605131648481e-13,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 9.094947017729282e-13,
+          "finiteFieldSumDifferenceElectrons": 0.0
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 567.1375599278724,
+          "simpson256": 567.1375599336429,
+          "simpson512": 567.1375599282336,
+          "methodDifferenceElectrons": 3.6118308344157413e-10,
+          "simpsonRefinementDifferenceElectrons": 5.409333425632212e-09
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 370.38203464497695,
+          "simpson256": 370.3820346447271,
+          "simpson512": 370.3820346449614,
+          "methodDifferenceElectrons": 1.5575096767861396e-11,
+          "simpsonRefinementDifferenceElectrons": 2.3425172912538983e-10
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.5148010065178569,
+          "simpson256": 0.5148010065178562,
+          "simpson512": 0.5148010065178568,
+          "methodDifferenceElectrons": 1.1102230246251565e-16,
+          "simpsonRefinementDifferenceElectrons": 5.551115123125783e-16
+        }
+      ],
+      "finiteFieldFraction": 0.885538005098213,
+      "radialEnclosure": [
+        0.8730358645345951,
+        0.9098587972966414
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_25",
+        "alpha": 1.6,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 1.6933995539147872e-08,
+          "finiteFieldSumDifferenceElectrons": 1.1148586054332554e-08
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 1.3642420526593924e-12,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 1.0231815394945443e-12,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 1.9326762412674725e-12,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 881.7153160811323,
+          "simpson256": 881.7153161003889,
+          "simpson512": 881.7153160823372,
+          "methodDifferenceElectrons": 1.2048531061736867e-09,
+          "simpsonRefinementDifferenceElectrons": 1.80517645276268e-08
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 459.7610367344802,
+          "simpson256": 459.7610367305714,
+          "simpson512": 459.76103673423574,
+          "methodDifferenceElectrons": 2.4442670110147446e-10,
+          "simpsonRefinementDifferenceElectrons": 3.664354153443128e-09
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.8573473160289966,
+          "simpson256": 0.8573473160289914,
+          "simpson512": 0.8573473160289962,
+          "methodDifferenceElectrons": 4.440892098500626e-16,
+          "simpsonRefinementDifferenceElectrons": 4.773959005888173e-15
+        }
+      ],
+      "finiteFieldFraction": 0.9082225282252734,
+      "radialEnclosure": [
+        0.8730358645345951,
+        0.945774099682789
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_26",
+        "alpha": 1.6,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 6.014033715473488e-11,
+          "finiteFieldSumDifferenceElectrons": 7.457856554538012e-11
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 2.8421709430404007e-13,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 2.2737367544323206e-13,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 4.547473508864641e-13,
+          "finiteFieldSumDifferenceElectrons": 1.8189894035458565e-12
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 491.4742212897577,
+          "simpson256": 491.474221292101,
+          "simpson512": 491.47422128990445,
+          "methodDifferenceElectrons": 1.467697074986063e-10,
+          "simpsonRefinementDifferenceElectrons": 2.1965433916193433e-09
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 398.62850766659597,
+          "simpson256": 398.6285076663586,
+          "simpson512": 398.62850766658124,
+          "methodDifferenceElectrons": 1.4722445484949276e-11,
+          "simpsonRefinementDifferenceElectrons": 2.22655671677785e-10
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.469668998281944,
+          "simpson256": 0.4696689982819435,
+          "simpson512": 0.46966899828194386,
+          "methodDifferenceElectrons": 1.1102230246251565e-16,
+          "simpsonRefinementDifferenceElectrons": 3.885780586188048e-16
+        }
+      ],
+      "finiteFieldFraction": 0.8853987141835864,
+      "radialEnclosure": [
+        0.867836279908982,
+        0.9124679456132821
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_27",
+        "alpha": 1.6,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 3.1436684366781265e-09,
+          "finiteFieldSumDifferenceElectrons": 8.149072527885437e-10
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 9.094947017729282e-13,
+          "finiteFieldSumDifferenceElectrons": 1.8189894035458565e-12
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 6.821210263296962e-13,
+          "finiteFieldSumDifferenceElectrons": 0.0
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 1.3642420526593924e-12,
+          "finiteFieldSumDifferenceElectrons": 0.0
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 755.6897374664131,
+          "simpson256": 755.6897374765301,
+          "simpson512": 755.6897374670464,
+          "methodDifferenceElectrons": 6.332356861094013e-10,
+          "simpsonRefinementDifferenceElectrons": 9.48375600273721e-09
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 430.61495213187584,
+          "simpson256": 430.6149521242399,
+          "simpson512": 430.61495213139847,
+          "methodDifferenceElectrons": 4.773710315930657e-10,
+          "simpsonRefinementDifferenceElectrons": 7.158575954235857e-09
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.7820096955102601,
+          "simpson256": 0.7820096955102558,
+          "simpson512": 0.7820096955102598,
+          "methodDifferenceElectrons": 3.3306690738754696e-16,
+          "simpsonRefinementDifferenceElectrons": 3.9968028886505635e-15
+        }
+      ],
+      "finiteFieldFraction": 0.9081186064543486,
+      "radialEnclosure": [
+        0.867836279908982,
+        0.94735152544952
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_28",
+        "alpha": 1.6,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 7.1981958171818405e-09,
+          "finiteFieldSumDifferenceElectrons": 7.683411240577698e-09
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 2.0463630789890885e-12,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 1.5916157281026244e-12,
+          "finiteFieldSumDifferenceElectrons": 5.4569682106375694e-12
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 3.410605131648481e-12,
+          "finiteFieldSumDifferenceElectrons": 1.8189894035458565e-12
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 1603.2409073517022,
+          "simpson256": 1603.2409073849408,
+          "simpson512": 1603.240907353782,
+          "methodDifferenceElectrons": 2.0797870092792436e-09,
+          "simpsonRefinementDifferenceElectrons": 3.1158833735389635e-08
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 809.6559992579954,
+          "simpson256": 809.6559992544286,
+          "simpson512": 809.6559992577726,
+          "methodDifferenceElectrons": 2.2282620193436742e-10,
+          "simpsonRefinementDifferenceElectrons": 3.343984644743614e-09
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.013638042182294242,
+          "simpson256": 0.013638042182294249,
+          "simpson512": 0.01363804218229424,
+          "methodDifferenceElectrons": 1.734723475976807e-18,
+          "simpsonRefinementDifferenceElectrons": 8.673617379884035e-18
+        }
+      ],
+      "finiteFieldFraction": 0.9984592473569502,
+      "radialEnclosure": [
+        0.9979533518872147,
+        0.9992675633881781
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_29",
+        "alpha": 1.6,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 2.639708327478729e-07,
+          "finiteFieldSumDifferenceElectrons": 1.9514300220180303e-07
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 6.366462912410498e-12,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 4.547473508864641e-12,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 8.185452315956354e-12,
+          "finiteFieldSumDifferenceElectrons": 1.8189894035458565e-12
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 2393.2634372485536,
+          "simpson256": 2393.263437342725,
+          "simpson512": 2393.263437254445,
+          "methodDifferenceElectrons": 5.891251930734143e-09,
+          "simpsonRefinementDifferenceElectrons": 8.828010322758928e-08
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 862.4383088335912,
+          "simpson256": 862.4383088124773,
+          "simpson512": 862.438308832271,
+          "methodDifferenceElectrons": 1.320245246461127e-09,
+          "simpsonRefinementDifferenceElectrons": 1.9793674255197402e-08
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.022701238482140708,
+          "simpson256": 0.022701238482140326,
+          "simpson512": 0.02270123848214068,
+          "methodDifferenceElectrons": 2.7755575615628914e-17,
+          "simpsonRefinementDifferenceElectrons": 3.5388358909926865e-16
+        }
+      ],
+      "finiteFieldFraction": 0.999176074216481,
+      "radialEnclosure": [
+        0.9979533518872147,
+        0.9998405515454827
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_30",
+        "alpha": 1.6,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 8.012648322619498e-10,
+          "finiteFieldSumDifferenceElectrons": 8.913048077374697e-10
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 9.094947017729282e-13,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 9.094947017729282e-13,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 1.8189894035458565e-12,
+          "finiteFieldSumDifferenceElectrons": 0.0
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 1278.4420366702407,
+          "simpson256": 1278.4420366809265,
+          "simpson512": 1278.4420366709098,
+          "methodDifferenceElectrons": 6.69160726829432e-10,
+          "simpsonRefinementDifferenceElectrons": 1.0016719897976145e-08
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 913.3369647525735,
+          "simpson256": 913.3369647481458,
+          "simpson512": 913.3369647522969,
+          "methodDifferenceElectrons": 2.766000761766918e-10,
+          "simpsonRefinementDifferenceElectrons": 4.151161192567088e-09
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.011703158938278665,
+          "simpson256": 0.011703158938278668,
+          "simpson512": 0.011703158938278661,
+          "methodDifferenceElectrons": 3.469446951953614e-18,
+          "simpsonRefinementDifferenceElectrons": 6.938893903907228e-18
+        }
+      ],
+      "finiteFieldFraction": 0.9984495633807883,
+      "radialEnclosure": [
+        0.9976914634045237,
+        0.9993293416060577
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_31",
+        "alpha": 1.6,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 6.093341653468087e-08,
+          "finiteFieldSumDifferenceElectrons": 1.3726094039157033e-08
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 3.410605131648481e-12,
+          "finiteFieldSumDifferenceElectrons": 0.0
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 2.2737367544323206e-12,
+          "finiteFieldSumDifferenceElectrons": 1.8189894035458565e-12
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 5.002220859751105e-12,
+          "finiteFieldSumDifferenceElectrons": 0.0
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 1881.3122386272312,
+          "simpson256": 1881.312238671491,
+          "simpson512": 1881.3122386300004,
+          "methodDifferenceElectrons": 2.7691839932231233e-09,
+          "simpsonRefinementDifferenceElectrons": 4.14906935475301e-08
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 790.2470597563013,
+          "simpson256": 790.2470597156839,
+          "simpson512": 790.2470597537614,
+          "methodDifferenceElectrons": 2.5398776415386237e-09,
+          "simpsonRefinementDifferenceElectrons": 3.807747361861402e-08
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 0.019473264168531068,
+          "simpson256": 0.019473264168530784,
+          "simpson512": 0.019473264168531047,
+          "methodDifferenceElectrons": 2.0816681711721685e-17,
+          "simpsonRefinementDifferenceElectrons": 2.636779683484747e-16
+        }
+      ],
+      "finiteFieldFraction": 0.9991710201906542,
+      "radialEnclosure": [
+        0.9976914634045237,
+        0.9998540657007486
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_32",
+        "alpha": 1.6,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 2.029551069426816e-07,
+          "finiteFieldSumDifferenceElectrons": 2.2905624064151198e-07
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 9.094947017729282e-12,
+          "finiteFieldSumDifferenceElectrons": 0.0
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 7.275957614183426e-12,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 1.3642420526593924e-11,
+          "finiteFieldSumDifferenceElectrons": 1.8189894035458565e-12
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 3335.7127172141736,
+          "simpson256": 3335.7127173600675,
+          "simpson512": 3335.712717223301,
+          "methodDifferenceElectrons": 9.127234079642221e-09,
+          "simpsonRefinementDifferenceElectrons": 1.3676663002115674e-07
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 1066.609755761686,
+          "simpson256": 1066.6097557379453,
+          "simpson512": 1066.6097557602016,
+          "methodDifferenceElectrons": 1.4845227269688621e-09,
+          "simpsonRefinementDifferenceElectrons": 2.2256244847085327e-08
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 2.489984841454918e-06,
+          "simpson256": 2.4899848414550107e-06,
+          "simpson512": 2.4899848414549226e-06,
+          "methodDifferenceElectrons": 4.658681209898652e-21,
+          "simpsonRefinementDifferenceElectrons": 8.809142651444724e-20
+        }
+      ],
+      "finiteFieldFraction": 0.9999996956000612,
+      "radialEnclosure": [
+        0.999999468176629,
+        0.9999999516425447
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_33",
+        "alpha": 1.6,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 5.9946178225800395e-06,
+          "finiteFieldSumDifferenceElectrons": 5.1745610107900575e-06
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 2.000888343900442e-11,
+          "finiteFieldSumDifferenceElectrons": 1.8189894035458565e-12
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 1.546140993013978e-11,
+          "finiteFieldSumDifferenceElectrons": 1.8189894035458565e-12
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 2.7284841053187847e-11,
+          "finiteFieldSumDifferenceElectrons": 7.275957614183426e-12
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 4644.346147005903,
+          "simpson256": 4644.346147296756,
+          "simpson512": 4644.3461470241,
+          "methodDifferenceElectrons": 1.8197169993072748e-08,
+          "simpsonRefinementDifferenceElectrons": 2.726555976551026e-07
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 904.2697825781124,
+          "simpson256": 904.2697825145887,
+          "simpson512": 904.2697825741393,
+          "methodDifferenceElectrons": 3.973127604695037e-09,
+          "simpsonRefinementDifferenceElectrons": 5.955064352747286e-08
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 4.140558238306715e-06,
+          "simpson256": 4.140558238306536e-06,
+          "simpson512": 4.140558238306703e-06,
+          "methodDifferenceElectrons": 1.1858461261560205e-20,
+          "simpsonRefinementDifferenceElectrons": 1.6686549060909717e-19
+        }
+      ],
+      "finiteFieldFraction": 0.9999999232995067,
+      "radialEnclosure": [
+        0.999999468176629,
+        0.999999998621371
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_34",
+        "alpha": 1.6,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 1.2668806448346004e-08,
+          "finiteFieldSumDifferenceElectrons": 1.3216777006164193e-08
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 2.7284841053187847e-12,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 1.8189894035458565e-12,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 4.547473508864641e-12,
+          "finiteFieldSumDifferenceElectrons": 0.0
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 2312.9210260307464,
+          "simpson256": 2312.9210260625878,
+          "simpson512": 2312.921026032739,
+          "methodDifferenceElectrons": 1.9927028915844858e-09,
+          "simpsonRefinementDifferenceElectrons": 2.984870661748573e-08
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 1319.308906377266,
+          "simpson256": 1319.3089063427217,
+          "simpson512": 1319.3089063751067,
+          "methodDifferenceElectrons": 2.159367795684375e-09,
+          "simpsonRefinementDifferenceElectrons": 3.2385059967054985e-08
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 1.8899808225432452e-06,
+          "simpson256": 1.8899808225433073e-06,
+          "simpson512": 1.8899808225432478e-06,
+          "methodDifferenceElectrons": 2.541098841762901e-21,
+          "simpsonRefinementDifferenceElectrons": 5.95040645446146e-20
+        }
+      ],
+      "finiteFieldFraction": 0.9999996871477593,
+      "radialEnclosure": [
+        0.9999992956544397,
+        0.9999999606295978
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    },
+    {
+      "case": {
+        "id": "moffat_35",
+        "alpha": 1.6,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "comparisons": [
+        {
+          "order": 8,
+          "maxPixelDifferenceElectrons": 1.6681542547303252e-06,
+          "finiteFieldSumDifferenceElectrons": 5.096298991702497e-07
+        },
+        {
+          "order": 16,
+          "maxPixelDifferenceElectrons": 7.73070496506989e-12,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 32,
+          "maxPixelDifferenceElectrons": 5.9117155615240335e-12,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        },
+        {
+          "order": 64,
+          "maxPixelDifferenceElectrons": 1.0459189070388675e-11,
+          "finiteFieldSumDifferenceElectrons": 3.637978807091713e-12
+        }
+      ],
+      "selectedPixels": [
+        {
+          "pixel": [
+            12,
+            12
+          ],
+          "gauss128": 3178.2983284804773,
+          "simpson256": 3178.2983286090757,
+          "simpson512": 3178.2983284885217,
+          "methodDifferenceElectrons": 8.04448063718155e-09,
+          "simpsonRefinementDifferenceElectrons": 1.2055397746735252e-07
+        },
+        {
+          "pixel": [
+            12,
+            13
+          ],
+          "gauss128": 833.1507108614783,
+          "simpson256": 833.1507107103797,
+          "simpson512": 833.1507108520304,
+          "methodDifferenceElectrons": 9.447830962017179e-09,
+          "simpsonRefinementDifferenceElectrons": 1.416507302565151e-07
+        },
+        {
+          "pixel": [
+            0,
+            0
+          ],
+          "gauss128": 3.140712797390232e-06,
+          "simpson256": 3.1407127973901133e-06,
+          "simpson512": 3.140712797390224e-06,
+          "methodDifferenceElectrons": 8.046812998915853e-21,
+          "simpsonRefinementDifferenceElectrons": 1.105377996166862e-19
+        }
+      ],
+      "finiteFieldFraction": 0.9999999211561422,
+      "radialEnclosure": [
+        0.9999992956544397,
+        0.9999999988787549
+      ],
+      "checks": {
+        "finiteNonnegative": true,
+        "candidatePixelTolerance": true,
+        "candidateFieldSumTolerance": true,
+        "selectedMethodTolerance": true,
+        "selectedSimpsonRefinementTolerance": true,
+        "radialIntegralEnclosure": true
+      }
+    }
+  ],
+  "caseCount": 36,
+  "checkCount": 216,
+  "failures": [
+    {
+      "caseID": "moffat_04",
+      "check": "selectedSimpsonRefinementTolerance"
+    },
+    {
+      "caseID": "moffat_05",
+      "check": "selectedSimpsonRefinementTolerance"
+    },
+    {
+      "caseID": "moffat_07",
+      "check": "selectedSimpsonRefinementTolerance"
+    },
+    {
+      "caseID": "moffat_08",
+      "check": "selectedSimpsonRefinementTolerance"
+    },
+    {
+      "caseID": "moffat_09",
+      "check": "selectedSimpsonRefinementTolerance"
+    },
+    {
+      "caseID": "moffat_10",
+      "check": "selectedSimpsonRefinementTolerance"
+    },
+    {
+      "caseID": "moffat_11",
+      "check": "selectedSimpsonRefinementTolerance"
+    },
+    {
+      "caseID": "moffat_21",
+      "check": "selectedSimpsonRefinementTolerance"
+    }
+  ],
+  "newIndependentNoiseFields": 0,
+  "nativeProcessingExecuted": false,
+  "activatedInPortal": false,
+  "modelTrainingPerformed": false,
+  "completeStudy": false,
+  "limits": [
+    "Convergence and cross-method agreement do not certify absolute error mathematically.",
+    "Defined analytic profiles, not measured instrumental PSF or arbitrary wings.",
+    "No noise fields, native processing, calibration/verification partition, model training or workflow admission.",
+    "Failed lower-order cases are retained; no retrospective tolerance change."
+  ]
+}

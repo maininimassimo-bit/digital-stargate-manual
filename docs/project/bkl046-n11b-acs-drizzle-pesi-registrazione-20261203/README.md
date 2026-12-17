@@ -1,0 +1,11 @@
+# BKL-046 · N11B ACS · Pesi e registrazione nel drizzle controllato
+
+Il controllo usa gli otto FLC archiviati, tre sorgenti Gaia e due bande. Riproduce il risultato a pesi uniformi e confronta due alternative. La prima usa un peso per esposizione, ricavato dalla mediana della varianza ERR in anello di fondo. La seconda usa l'inverso della varianza ERR di ogni pixel. Le varianze sono in unità di tasso, i pixel DQ ammessi sono quelli originali, e il confronto stretto richiede entrambe le esposizioni per visita. Per le configurazioni confrontate, le mappe di contesto coincidono byte per byte fra i tre pesi.
+
+Delle 57 configurazioni a copertura stretta, quattro cambiano segno passando dai pesi uniformi ai pesi di fondo per esposizione. Riguardano la sorgente 4662155977299073920 in F660N, tutte alla scala di 0,05″ e con fase di mezzo pixel. Considerando le otto configurazioni valide per quella sorgente e banda, la differenza visita 02 meno 01 passa da +1,24–+4,46 a −0,92–+2,57 punti percentuali. La metrica è la frazione di flusso entro 0,10″ rispetto al flusso entro 0,25″.
+
+Sulla sorgente con copertura completa 4662155977262805504, la differenza resta positiva in entrambe le bande con tutti e tre i pesi. In F658N, il peso ERR per pixel cambia l'esito fino a 3,16 punti percentuali a registrazione fissa. Il cambio di centratura a pesi uniformi arriva a 0,73 punti sulla stessa sorgente. Su 4662155977299073920 in F658N, il cambio di centratura con pesi ERR per pixel arriva a 5,73 punti. La sensibilità ai pesi e alla centratura dipende quindi dalla sorgente e dalla configurazione.
+
+Questi pesi sono alternative di prova sui FLC. Non ricostruiscono la pipeline HLA né qualificano una prescrizione per PixInsight. Le configurazioni condividono le stesse pose e non costituiscono campioni indipendenti. Nessuna prova nativa e nessuna chiusura scientifica. [Controllo precedente sulla copertura DQ](../../bkl046-evidenze-native-20261201/BKL046-N11B-ACS-drizzle-copertura-DQ-20261203/README.md)
+
+Riproduzione con verifica-v2.py, radice H: dell'archivio coordinatore, dipendenze Astropy/NumPy, motore drizzle con impronta fissata, directory scratch locale, protocollo.json e un nuovo output. I valori riportati sono stati riprodotti nella seconda esecuzione, che aggiunge le impronte delle mappe di contesto.

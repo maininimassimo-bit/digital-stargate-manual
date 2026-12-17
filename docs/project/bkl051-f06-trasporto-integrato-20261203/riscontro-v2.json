@@ -1,0 +1,53 @@
+{
+  "results": {
+    "idleExit": {
+      "commands": [
+        "STATUS",
+        "EXIT"
+      ],
+      "driverExitCommitted": true,
+      "parentExitCode": 0
+    },
+    "wrongGrantPlan": {
+      "commands": [
+        "STATUS",
+        "PREPARE",
+        "EXIT"
+      ],
+      "rejectedReason": "F06_PARENT_SIGNATURES_OR_SCOPE",
+      "parentExitCode": 1,
+      "stagingCreated": false,
+      "driverExitCommitted": false
+    },
+    "wrongRqChain": {
+      "commands": [
+        "STATUS",
+        "PREPARE",
+        "EXIT"
+      ],
+      "rejectedReason": "F06_PARENT_SIGNATURES_OR_SCOPE",
+      "parentExitCode": 1,
+      "stagingCreated": false,
+      "driverExitCommitted": false
+    },
+    "correctGrantWithAlteredPlan": {
+      "commands": [
+        "STATUS",
+        "PREPARE",
+        "EXIT"
+      ],
+      "rejectedReason": "BOOTSTRAP_PIN_MISMATCH",
+      "parentExitCode": 1,
+      "stagingCreated": false,
+      "driverExitCommitted": false
+    }
+  },
+  "integratedModules": 125,
+  "fixtureSubjectSha256": "4c2f12c4348f3b19b2493c1fa2ea3aa54494ccf8714cd0751c8969fa273f64c8",
+  "ephemeralTrust": true,
+  "isolatedObserver": true,
+  "canonicalRegistryUnchanged": true,
+  "scientificInputsRead": false,
+  "admissionRequested": false,
+  "pixInsightStarted": false
+}

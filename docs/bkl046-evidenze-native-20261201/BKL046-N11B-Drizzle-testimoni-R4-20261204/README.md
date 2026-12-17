@@ -1,0 +1,9 @@
+# Custodia R4 dei testimoni Drizzle N11B in replica
+
+Il collaudo esegue il codice del coordinatore installato su DSG-Shared, verificato per SHA-256, su cinque registri isolati. Per questi registri il controllo delle istanze PixInsight riceve una lista di prova vuota. La prenotazione precede la creazione del processo Node originale. Il custode conferma PID, filetime e PID del chiamante. Il processo originale esegue in Node il corpo delle otto acquisizioni simulate e attende la conferma del chiamante.
+
+Il chiamante custodisce con handle Windows il piano, il corpo PJSR, i campioni simulati, gli asset e la ricevuta. La copia numerica viene riletta dallo stesso file protetto dalla scrittura. Il limite di lettura del singolo oggetto per questa replica è un milione di byte per includere le acquisizioni congiunte. Il codice installato non viene modificato.
+
+La replica positiva rilascia soltanto dopo l’uscita a zero del processo originale e la rilettura della ricevuta. Rilascio anticipato, richiesta sostituita, impronta della ricevuta diversa e piano diverso trattengono ciascuno la prenotazione e lasciano assente la ricevuta di rilascio. Due sequenze hanno prodotto lo stesso rapporto. In entrambe la rilettura dei tre record del registro canonico ha ottenuto le medesime impronte prima e dopo.
+
+Per il collaudo usare collauda.py con una directory di prova su O, il coordinatore installato, Node verificato, la directory del runtime NumPy e un nuovo percorso per il rapporto. Il processo era Node e il corpo PJSR operava su finestre simulate. La qualifica grafica e le acquisizioni native restano soggette alla revisione del launcher e all’ammissione R4.

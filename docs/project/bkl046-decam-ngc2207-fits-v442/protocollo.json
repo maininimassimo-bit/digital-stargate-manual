@@ -1,0 +1,28 @@
+{
+  "schema": "BKL046_DECAM_NGC2207_FITS_V1",
+  "hduResult": "fe676eececc67e45d6073535d9a2aff13d9ab4df88268f912ff4079a90888cf5",
+  "downloadCode": "143458be18e54d76f8c6a085190264a6fdc54e46dcd7bff22e0119b13c7e717e",
+  "geometryCode": "78ec899d9374229d27d1751005b90c1f98fdbfe06a370800306a82118a60d77d",
+  "field": "NGC2207",
+  "ccds": [
+    "N4",
+    "N12",
+    "S4",
+    "S12"
+  ],
+  "expectedPairs": 6,
+  "minIntraNightOverlap": 0.5,
+  "pixelMargin": 24,
+  "gridFractions": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "criterion": "Use exact frozen SCI/DQ products and selected HDUs. Verify header pair identity, detector shape, archive and local pins, and available FITS checksums. Compute the v409 within-night WCS bounding-box gate. For each frozen r anchor also project its 9 by 9 grid into all 12 SCI frames with the 24 pixel margin; retain per-night counts and full common support, without interpreting pixel values. No replacement of visits."
+}

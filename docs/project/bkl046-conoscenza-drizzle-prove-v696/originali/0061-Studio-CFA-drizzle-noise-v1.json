@@ -1,0 +1,211 @@
+{
+  "date": "2026-10-13",
+  "status": "STOCHASTIC_DEVELOPMENT_NOT_CALIBRATION_OR_HELDOUT_VALIDATION",
+  "verification": {
+    "file": "Verifica-CFA-drizzle-noise-v1.json",
+    "sha256": "09c6b80a684288fc8bd3d5acc1d50e16227dfcdbc47868c0f5449ee90d598393"
+  },
+  "design": {
+    "status": "DEVELOPMENT_NOT_CALIBRATION_OR_VERIFICATION",
+    "seed": 12608777767500965680,
+    "rng": "NumPyPCG64",
+    "numpyVersion": "2.3.5",
+    "replicateDatasets": 128,
+    "independentFramesPerDataset": 16,
+    "independent16x16SensorRealizations": 2048,
+    "tileSize": 16,
+    "tileRows": 16,
+    "tileColumns": 8,
+    "pattern": "RGGB",
+    "channelExpectedElectrons": [
+      80,
+      100,
+      120
+    ],
+    "readNoiseElectrons": 3,
+    "normalizationElectrons": 1000,
+    "shifts": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.5,
+        0.0
+      ],
+      [
+        0.0,
+        0.5
+      ],
+      [
+        0.5,
+        0.5
+      ],
+      [
+        1.0,
+        0.5
+      ],
+      [
+        1.5,
+        0.5
+      ],
+      [
+        0.0,
+        1.0
+      ],
+      [
+        0.5,
+        1.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        1.5,
+        1.0
+      ],
+      [
+        0.0,
+        1.5
+      ],
+      [
+        0.5,
+        1.5
+      ],
+      [
+        1.0,
+        1.5
+      ],
+      [
+        1.5,
+        1.5
+      ]
+    ],
+    "aperture": [
+      4,
+      12,
+      4,
+      12
+    ],
+    "scale": 2,
+    "drops": [
+      1,
+      0.5
+    ],
+    "generatorSha256": "3789b5122390c4bc60160bfbb9c1df5a9198c9c77b415348bac52a93424aeb6c",
+    "limits": "No PSF, estimated registration, nonunit weights, rejection, calibration uncertainty or real data. Apertures exclude tile boundaries."
+  },
+  "findings": [
+    "128 independent datasets, each containing16 independent16x16 sensor realizations;2048 new sensor fields. Two native drizzle calls reuse the same draws for drops1 and0.5 at scale2.",
+    "Poisson means80/100/120 electrons plus independent3-electron Gaussian read noise. Packed tiles share no source support for measured physical apertures[4,12)^2; outside-tile overlap excluded explicitly.",
+    "Independent linear overlap operator matches196608 native aperture samples across channels/drops within2.62e-5 electrons. All four RGB image/weight products saved, finite and reopened exactly.",
+    "Analytic aperture variance includes source-weight cross terms. True variance divided by diagonal-only approximation is3.75390625 for all tested channels/drops; not a universal correction factor.",
+    "Empirical means and variances satisfy the declared6SE development diagnostics for128 datasets. The finite sample does not establish calibrated interval coverage or scientific acceptance.",
+    "Drop1 and0.5 have the same interior normalized linear operator in this phase/scale configuration; they are not independent noise experiments."
+  ],
+  "metrics": [
+    {
+      "id": "noise_s2_d1",
+      "channel": "R",
+      "nativeOracleMaxErrorElectrons": 1.4223763116660848e-05,
+      "analyticApertureMean": 5120.0,
+      "empiricalApertureMean": 5115.991721570026,
+      "analyticApertureVariance": 1336.390625,
+      "empiricalApertureVariance": 1329.563505880203,
+      "diagonalOnlyApertureVariance": 356.0,
+      "trueVarianceOverDiagonalOnly": 3.75390625,
+      "meanDeviationSE": -1.2404982509766171,
+      "varianceDeviationSE": -0.04070864160092743
+    },
+    {
+      "id": "noise_s2_d1",
+      "channel": "G",
+      "nativeOracleMaxErrorElectrons": 2.0351396329942872e-05,
+      "analyticApertureMean": 6400.0,
+      "empiricalApertureMean": 6402.9364759189775,
+      "analyticApertureVariance": 818.3515625,
+      "empiricalApertureVariance": 893.8216247058526,
+      "diagonalOnlyApertureVariance": 218.0,
+      "trueVarianceOverDiagonalOnly": 3.75390625,
+      "meanDeviationSE": 1.1613455777509598,
+      "varianceDeviationSE": 0.7348858036314805
+    },
+    {
+      "id": "noise_s2_d1",
+      "channel": "B",
+      "nativeOracleMaxErrorElectrons": 2.6188307487018392e-05,
+      "analyticApertureMean": 7680.0,
+      "empiricalApertureMean": 7689.318760167225,
+      "analyticApertureVariance": 1937.015625,
+      "empiricalApertureVariance": 1478.8176878751062,
+      "diagonalOnlyApertureVariance": 516.0,
+      "trueVarianceOverDiagonalOnly": 3.75390625,
+      "meanDeviationSE": 2.3955021085518133,
+      "varianceDeviationSE": -1.884967165038197
+    },
+    {
+      "id": "noise_s2_d05",
+      "channel": "R",
+      "nativeOracleMaxErrorElectrons": 1.1620638431963926e-05,
+      "analyticApertureMean": 5120.0,
+      "empiricalApertureMean": 5115.991433398449,
+      "analyticApertureVariance": 1336.390625,
+      "empiricalApertureVariance": 1329.5638607751666,
+      "diagonalOnlyApertureVariance": 356.0,
+      "trueVarianceOverDiagonalOnly": 3.75390625,
+      "meanDeviationSE": -1.2405874354840876,
+      "varianceDeviationSE": -0.0407065254386589
+    },
+    {
+      "id": "noise_s2_d05",
+      "channel": "G",
+      "nativeOracleMaxErrorElectrons": 1.7562062708975645e-05,
+      "analyticApertureMean": 6400.0,
+      "empiricalApertureMean": 6402.936255428358,
+      "analyticApertureVariance": 818.3515625,
+      "empiricalApertureVariance": 893.8219051302319,
+      "diagonalOnlyApertureVariance": 218.0,
+      "trueVarianceOverDiagonalOnly": 3.75390625,
+      "meanDeviationSE": 1.1612583760122077,
+      "varianceDeviationSE": 0.7348885342492819
+    },
+    {
+      "id": "noise_s2_d05",
+      "channel": "B",
+      "nativeOracleMaxErrorElectrons": 1.9700335798233937e-05,
+      "analyticApertureMean": 7680.0,
+      "empiricalApertureMean": 7689.318493125029,
+      "analyticApertureVariance": 1937.015625,
+      "empiricalApertureVariance": 1478.8170486921995,
+      "diagonalOnlyApertureVariance": 516.0,
+      "trueVarianceOverDiagonalOnly": 3.75390625,
+      "meanDeviationSE": 2.3954334620652675,
+      "varianceDeviationSE": -1.884969794554164
+    }
+  ],
+  "drawAccounting": {
+    "priorIndependentSensorRealizations": 29184,
+    "newIndependentSensorRealizations": 2048,
+    "newIndependent16FrameDatasets": 128,
+    "totalDocumentedSensorRealizations": 31232,
+    "calibrationExecuted": false,
+    "verificationPartitionUsed": false
+  },
+  "limitations": [
+    "Only flat-channel RGGB, one noise regime, fixed exact transforms and unit normalization; no PSF/noise coupling, estimated background, rejection, nonunit weights or registration uncertainty.",
+    "6SE diagnostics and numerical oracle tolerances are development checks, not calibrated quality gates.",
+    "No held-out astronomical validation, platform activation or model training."
+  ],
+  "archive": "Prove-CFA-drizzle-noise-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

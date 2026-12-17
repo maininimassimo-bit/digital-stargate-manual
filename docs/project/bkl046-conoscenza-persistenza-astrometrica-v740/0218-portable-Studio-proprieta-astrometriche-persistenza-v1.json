@@ -1,0 +1,170 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_ORIGINAL_METADATA_PROPERTY_AND_NATIVE_XISF_PERSISTENCE_ANALYZED",
+  "protocolSha256": "0b3af843c57eb8d029979ae048bfed0d540ded89cf0330681740c44ef95c243d",
+  "input": {
+    "path": "solved-linear.xisf",
+    "sha256": "00e935510cee4fc0e2991d54f133eb6fb5870a8d0a6ad4a681512f4dfaec1bb8",
+    "scope": "Owned prior ideal/noiseless synthetic solvedlinear image;not usermaster."
+  },
+  "nativeCases": 2,
+  "gridPointsEachStage": 81,
+  "pixelSamplesEachComparison": 262144,
+  "results": [
+    {
+      "caseID": "baseline",
+      "maxGeometricDifferencesArcsec": {
+        "afterGrid": 0.0,
+        "reopenedGrid": 0.0
+      },
+      "frozenThresholdArcsec": 1e-06,
+      "criteria": {
+        "exactPixels": true,
+        "geometryWithinFrozenThreshold": true
+      },
+      "admittedWithinFrozenScope": true,
+      "propertiesBeforeSave": {
+        "AstrometricSolution:StudyOldMarker": {
+          "exists": false,
+          "value": null
+        },
+        "PCL:AstrometricSolution:Generation:Engine": {
+          "exists": false,
+          "value": null
+        },
+        "StudyBKL046:KeepMarker": {
+          "exists": false,
+          "value": null
+        }
+      },
+      "propertiesAfterOriginalSaveProperties": {
+        "AstrometricSolution:StudyOldMarker": {
+          "exists": false,
+          "value": null
+        },
+        "PCL:AstrometricSolution:Generation:Engine": {
+          "exists": false,
+          "value": null
+        },
+        "StudyBKL046:KeepMarker": {
+          "exists": false,
+          "value": null
+        }
+      },
+      "propertiesAfterRegenerateSaveReopen": {
+        "AstrometricSolution:StudyOldMarker": {
+          "exists": false,
+          "value": null
+        },
+        "PCL:AstrometricSolution:Generation:Engine": {
+          "exists": false,
+          "value": null
+        },
+        "StudyBKL046:KeepMarker": {
+          "exists": false,
+          "value": null
+        }
+      },
+      "pixelComparisons": {
+        "afterPixels": {
+          "samples": 262144,
+          "otherSamples": 262144,
+          "different": 0
+        },
+        "reopenedPixels": {
+          "samples": 262144,
+          "otherSamples": 262144,
+          "different": 0
+        }
+      }
+    },
+    {
+      "caseID": "seeded",
+      "maxGeometricDifferencesArcsec": {
+        "afterGrid": 0.0,
+        "reopenedGrid": 0.0
+      },
+      "frozenThresholdArcsec": 1e-06,
+      "criteria": {
+        "exactPixels": true,
+        "geometryWithinFrozenThreshold": true,
+        "oldStandardRemoved": true,
+        "unrelatedRetained": true
+      },
+      "admittedWithinFrozenScope": true,
+      "propertiesBeforeSave": {
+        "AstrometricSolution:StudyOldMarker": {
+          "exists": true,
+          "value": "old_standard"
+        },
+        "PCL:AstrometricSolution:Generation:Engine": {
+          "exists": true,
+          "value": "Recursive"
+        },
+        "StudyBKL046:KeepMarker": {
+          "exists": true,
+          "value": "keep_unrelated"
+        }
+      },
+      "propertiesAfterOriginalSaveProperties": {
+        "AstrometricSolution:StudyOldMarker": {
+          "exists": false,
+          "value": null
+        },
+        "PCL:AstrometricSolution:Generation:Engine": {
+          "exists": true,
+          "value": "Recursive"
+        },
+        "StudyBKL046:KeepMarker": {
+          "exists": true,
+          "value": "keep_unrelated"
+        }
+      },
+      "propertiesAfterRegenerateSaveReopen": {
+        "AstrometricSolution:StudyOldMarker": {
+          "exists": false,
+          "value": null
+        },
+        "PCL:AstrometricSolution:Generation:Engine": {
+          "exists": false,
+          "value": null
+        },
+        "StudyBKL046:KeepMarker": {
+          "exists": true,
+          "value": "keep_unrelated"
+        }
+      },
+      "pixelComparisons": {
+        "afterPixels": {
+          "samples": 262144,
+          "otherSamples": 262144,
+          "different": 0
+        },
+        "reopenedPixels": {
+          "samples": 262144,
+          "otherSamples": 262144,
+          "different": 0
+        }
+      }
+    }
+  ],
+  "allFrozenCriteriaPassed": true,
+  "findings": [
+    "OriginalSaveProperties removesoldstandard AstrometricSolution marker butretainsPCLgeneration EngineRecursive inmemory immediatelyaftercall.",
+    "Aftercompoundnative regenerate/saveXISF/reopen,PCLgeneration markerabsent;unrelatedStorablePermanent markerpreserved. No attribution toindividualregenerate/format stages becauseintermediatesnotcaptured.",
+    "All262144pixelvalues unchanged atpostrewrite andreopen foreacharm;geometry differencescompared with1e-6arcsec frozenlimit.",
+    "Sourcecleanup concern doesnotestablish retainedincorrectfinalastrometry;thiscontrolledlinear compoundpath preserves pixels/geometricmap."
+  ],
+  "limitations": [
+    "Sameprevious idealfield,0newindependentnoise fields;not alllegacy/distortion/format/propertymigration cases.",
+    "CreationTimeandother provenance timestamps expectedchange;not pixel/scientificaccuracy evidence.",
+    "No camera-aspect orphysicalcelestialaccuracy claim.",
+    "Singleprevious noiselessidealfield;linear solutiononly,not actualdistortion/legacy migration,otherformats/propertysets.",
+    "PCLmarker intermediatepersistence andfinalabsence do notprove fullcleanup orindividualstage causality.",
+    "No new independentnoise fields ormeasurement uncertainty/absolute celestialaccuracy validation."
+  ],
+  "newIndependentNoiseFields": 0,
+  "modelWeightsUpdated": false,
+  "activatedInPortal": false,
+  "completeStudy": false
+}

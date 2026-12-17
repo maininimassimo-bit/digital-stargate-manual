@@ -1,0 +1,23 @@
+{
+  "schema": "BKL046_DECAM_NGC2207_PROSPECTIVE_R_PROTOCOL_V1",
+  "discovery": "fba44df57c0cac146658ca41edaec74810fcbd80711f0b1738b4c2d2b20c4642",
+  "priorFits": "a1e1f01b10d2c678a67b8179b019442f8899ca3884d207c077685f096cad4bfb",
+  "hduCode": "ff150e55365866c63fe3c3bccaa87616d07bdb442dfa30a8e8c8e5cfe0bb1b86",
+  "fitsCode": "df7ba0adb0ab419c19a3108ee25d5077fd8120be7929ce9a1059637909e24740",
+  "fitsPlan": "0fd4c8a1acf97b0027b47ce09b7a1e115e65f2f7641de1ead9c985198d5b00aa",
+  "v456Result": "cbfc008aa10c6012d204bf84b4a7407098c6edcd946d8e92e44940b61bfba8ee",
+  "selection": "First two ranked nights from v441 programme 2023A-237157 not in v442. Rank only by the already archived metadata and never replace a failed pair.",
+  "chosenOrder": [
+    "2024-05-03",
+    "2023-12-20"
+  ],
+  "detectors": [
+    "N4",
+    "N12",
+    "S4",
+    "S12"
+  ],
+  "preregisteredEvaluation": "Apply the four fixed earlier methods to measurements in the unchanged v455 catalogue. Compare raw, g only, r only and both with the transferred-SkyMapper offsets by held CCD, use DELVE only for scoring. Primary criterion r-only improves r and g-r against raw while preserving g on every eligible fold. Require at least 3 qualified donor stars per training detector and 3 matched held stars, retain missing/failed folds. Use unchanged apertures/DQ and all five DR4 tracing variants. Compare both for context. Repeated stars, fresh exposures within the same field.",
+  "missingZeroPoint": "Require valid original MAGZERO at primary or detector and MAGZPT/EXPTIME consistency where available. If absent record and stop absolute evaluation of that band pending separately verified same-exposure scale. Never copy a zero point from another exposure.",
+  "archive": "U:/coordinatore-r4-bkl046/BKL046-DECam-NGC2207-FITS-prospettica-v457"
+}

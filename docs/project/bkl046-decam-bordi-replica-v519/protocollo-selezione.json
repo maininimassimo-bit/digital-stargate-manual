@@ -1,0 +1,18 @@
+{
+  "schema": "BKL046_DECAM_S12_HOLDOUT_NOIRLAB_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "source": "https://astroarchive.noirlab.edu/api/adv_search/find/?rectype=hdu&limit=3000",
+  "boxes": {
+    "campo-053": [[52.4, 54.4], [-36.95, -35.2]],
+    "campo-094": [[93.2, 95.1], [-22.3, -20.5]],
+    "campo-287": [[285.8, 289.1], [-64.75, -63.0]]
+  },
+  "dates": ["2013-01-01", "2025-12-31"],
+  "publicReleaseThrough": "2026-12-02",
+  "excludedProposal": "2023A-248307",
+  "minExposureSeconds": 30,
+  "minEdgeBlocks": 24,
+  "minCenterBlocks": 500,
+  "maxSelections": 3,
+  "ranking": "Same calendar date, proposal and exposure duration within a pair; distinct proposal and date across selections. Descending approximate edge support then center support, followed by lexicographic target then reference. Duplicated products for one visit are ineligible unless the archive identity is unique. TAN without TPV is a screen; SCI and DQ must be verified separately."
+}

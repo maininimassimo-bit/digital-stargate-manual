@@ -1,0 +1,202 @@
+{
+  "schema": "BKL046_M51_DIRECT_RAW_STELLAR_NOISE_BUDGET_V1",
+  "inputs": {
+    "flat": [
+      "BKL046-M51-flat-bias-20261203/riscontro.json",
+      "5632a49c03e67ddb470b5d3dffe0126553a07c2581c89dc886106f60517ae770"
+    ],
+    "direct": [
+      "BKL046-M51-fotometria-RAW-20261203/riscontro.json",
+      "e912eb54b5e480d997e31d505dc701230f9d34728619f14f97f8411d291c6cfa"
+    ],
+    "split": [
+      "BKL046-M51-colore-GaiaXP-20261203/riscontro.json",
+      "21b425374b071bb126738ceb2bf9401820431274e1660c59c1c3ce64c15aa9f1"
+    ]
+  },
+  "starsTraining": 29,
+  "starsHeldOut": 29,
+  "ringSamplesUsedForConservativeMedianVariance": 40,
+  "relativeFrameZerosFitOnlyOnTrainingStars": true,
+  "models": {
+    "p10Bound": {
+      "gainElectronsPerDnRedThenBlue": [
+        0.7470394836631771,
+        0.7479545705061835
+      ],
+      "pairs": [
+        {
+          "frames": [
+            1,
+            2
+          ],
+          "trainingZeroShiftMag": -0.0012968027380200198,
+          "medianExpectedBackgroundAndTotalStdMag": [
+            0.03743016155042762,
+            0.05063966942157533
+          ],
+          "heldOutP90AbsoluteChangeMag": 0.15628720129879048,
+          "heldOutP90AbsoluteNormalizedSkyAndTotal": [
+            2.359112566473197,
+            1.8870547318545947
+          ],
+          "heldOutMadStdNormalizedTotal": 1.250852730195632
+        },
+        {
+          "frames": [
+            1,
+            3
+          ],
+          "trainingZeroShiftMag": 0.010059147132886082,
+          "medianExpectedBackgroundAndTotalStdMag": [
+            0.038392239630896594,
+            0.051550563140156234
+          ],
+          "heldOutP90AbsoluteChangeMag": 0.10648081949087762,
+          "heldOutP90AbsoluteNormalizedSkyAndTotal": [
+            3.0612994430771967,
+            2.049555393687239
+          ],
+          "heldOutMadStdNormalizedTotal": 1.2427258843800582
+        },
+        {
+          "frames": [
+            2,
+            3
+          ],
+          "trainingZeroShiftMag": 0.028808940813501535,
+          "medianExpectedBackgroundAndTotalStdMag": [
+            0.03931690238072108,
+            0.05283181943771259
+          ],
+          "heldOutP90AbsoluteChangeMag": 0.16732539639491803,
+          "heldOutP90AbsoluteNormalizedSkyAndTotal": [
+            2.3501614941709534,
+            1.970565818270164
+          ],
+          "heldOutMadStdNormalizedTotal": 0.9527317530845963
+        }
+      ]
+    },
+    "central": {
+      "gainElectronsPerDnRedThenBlue": [
+        0.7761974549968802,
+        0.7760485542749145
+      ],
+      "pairs": [
+        {
+          "frames": [
+            1,
+            2
+          ],
+          "trainingZeroShiftMag": -0.0012968027380200198,
+          "medianExpectedBackgroundAndTotalStdMag": [
+            0.03743016155042762,
+            0.050212236448481995
+          ],
+          "heldOutP90AbsoluteChangeMag": 0.15628720129879048,
+          "heldOutP90AbsoluteNormalizedSkyAndTotal": [
+            2.359112566473197,
+            1.9048526125041951
+          ],
+          "heldOutMadStdNormalizedTotal": 1.2635095856122487
+        },
+        {
+          "frames": [
+            1,
+            3
+          ],
+          "trainingZeroShiftMag": 0.010059147132886082,
+          "medianExpectedBackgroundAndTotalStdMag": [
+            0.038392239630896594,
+            0.05112026394910922
+          ],
+          "heldOutP90AbsoluteChangeMag": 0.10648081949087762,
+          "heldOutP90AbsoluteNormalizedSkyAndTotal": [
+            3.0612994430771967,
+            2.070818326303934
+          ],
+          "heldOutMadStdNormalizedTotal": 1.2517601575518822
+        },
+        {
+          "frames": [
+            2,
+            3
+          ],
+          "trainingZeroShiftMag": 0.028808940813501535,
+          "medianExpectedBackgroundAndTotalStdMag": [
+            0.03931690238072108,
+            0.052394050305460134
+          ],
+          "heldOutP90AbsoluteChangeMag": 0.16732539639491803,
+          "heldOutP90AbsoluteNormalizedSkyAndTotal": [
+            2.3501614941709534,
+            1.9790579753823485
+          ],
+          "heldOutMadStdNormalizedTotal": 0.9580296150674105
+        }
+      ]
+    },
+    "p90Bound": {
+      "gainElectronsPerDnRedThenBlue": [
+        0.8040263479578618,
+        0.8050556258531969
+      ],
+      "pairs": [
+        {
+          "frames": [
+            1,
+            2
+          ],
+          "trainingZeroShiftMag": -0.0012968027380200198,
+          "medianExpectedBackgroundAndTotalStdMag": [
+            0.03743016155042762,
+            0.04981865667005292
+          ],
+          "heldOutP90AbsoluteChangeMag": 0.15628720129879048,
+          "heldOutP90AbsoluteNormalizedSkyAndTotal": [
+            2.359112566473197,
+            1.921713343485895
+          ],
+          "heldOutMadStdNormalizedTotal": 1.2754189646120653
+        },
+        {
+          "frames": [
+            1,
+            3
+          ],
+          "trainingZeroShiftMag": 0.010059147132886082,
+          "medianExpectedBackgroundAndTotalStdMag": [
+            0.038392239630896594,
+            0.05072257012955915
+          ],
+          "heldOutP90AbsoluteChangeMag": 0.10648081949087762,
+          "heldOutP90AbsoluteNormalizedSkyAndTotal": [
+            3.0612994430771967,
+            2.0908547382865064
+          ],
+          "heldOutMadStdNormalizedTotal": 1.260209077124237
+        },
+        {
+          "frames": [
+            2,
+            3
+          ],
+          "trainingZeroShiftMag": 0.028808940813501535,
+          "medianExpectedBackgroundAndTotalStdMag": [
+            0.03931690238072108,
+            0.0519894736772209
+          ],
+          "heldOutP90AbsoluteChangeMag": 0.16732539639491803,
+          "heldOutP90AbsoluteNormalizedSkyAndTotal": [
+            2.3501614941709534,
+            1.986992076812608
+          ],
+          "heldOutMadStdNormalizedTotal": 0.9629952395805863
+        }
+      ]
+    }
+  },
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

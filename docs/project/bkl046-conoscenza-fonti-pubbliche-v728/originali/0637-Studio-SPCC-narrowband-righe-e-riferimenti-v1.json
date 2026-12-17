@@ -1,0 +1,41 @@
+{
+  "status": "INSTALLED_NARROWBAND_DOC_SOURCE_QUALIFICATION_NOT_NATIVE_VALIDATION",
+  "installedDocument": {
+    "path": "C:\\Program Files\\PixInsight\\doc\\docs\\SPCC\\SPCC.html",
+    "sha256": "89e311329ca397dd7c1202022fe49103dfb36ecb411ed5f33d6bb69f0a50af63"
+  },
+  "officialReference": {
+    "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Source-SDSS-righe-aria-vuoto-v1.json",
+    "sha256": "60d8f3a1d048b42fc3ce0cdf3b46b8ed171e9088247b76759f576e558af79b2a",
+    "url": "https://classic.sdss.org/dr3/products/spectra/vacwavelength.php"
+  },
+  "installedManualSulfurLineEntryNm": 674.2,
+  "standardSulfurDoubletNmAir": [
+    671.644,
+    673.082
+  ],
+  "standardSulfurDoubletNmVacuum": [
+    671.829,
+    673.268
+  ],
+  "interpretation": "The installedmanual674.2entry isnot one ofthese standardrest-frame doublet wavelengths. A measuredfiltercenter maydiffer andmustnotbe overwritten withatomiclinenames; specifyair/vacuum frame,passbandshape,redshift/velocity andinstrument/angle/temperature applicability. No filtercenter ordocument correction performed.",
+  "installedConstructorHOO": {
+    "redFilterWavelength": 656.3,
+    "greenFilterWavelength": 500.7,
+    "blueFilterWavelength": 500.7,
+    "bandwidthNm": 3,
+    "narrowbandIntegrationSteps": 10,
+    "narrowbandOptimizeStars": false
+  },
+  "manualDoesNotDocumentNarrowbandOptimizeStarsInVisibleText": true,
+  "photometricVsPresentation": "Photon Flux checkpoint forHOO/SHO mustbe preservedseparately fromassignedpalette ColorCalibration/SCNR/curves; manualrecommendations notvalidatedbythissourcecomparison.",
+  "nativeNarrowbandAttemptsAdded": 0,
+  "newIndependentNoiseImages": 0,
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "limits": [
+    "Atomic-table transcription isnot freshNIST wavelengthmeasurement orobservedtarget velocity/calibration.",
+    "No native narrowband/optimizeStar branch orGaia BP/RP small-passband accuracy validated.",
+    "Manualtable/constructor parameters aredifferent evidence scopes,not measuredinstrument response."
+  ]
+}

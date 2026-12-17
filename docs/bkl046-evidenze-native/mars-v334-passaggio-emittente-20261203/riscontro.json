@@ -1,0 +1,34 @@
+{
+  "schema": "BKL046_MARS_V334_UNSIGNED_ISSUER_HANDOFF_V1",
+  "host": "DSG-SHARED",
+  "reservation": "4cbfc473-7bd6-4314-a58c-92728127a9e8",
+  "operation": "BKL046_MARS_UI_QUALIFICATION_DSG_SHARED_1719_001",
+  "action": "RECONCILE_INTERRUPTED",
+  "activeSha256": "8928901db1f608b24d46a610f5707625073d586c0977b2129ccfc5321fe64a5a",
+  "signedInputs": {
+    "avvia-riconciliazione.py": "05ed4030138d6a911c96d30684a0bc9c7aee6d3241e7db9d56ef5a58b693cbf1",
+    "riconcilia.py": "8444463c89e04ac69c8813e69bd19ce307837f8eda65f81e1006ac3863dcddb6",
+    "verifica-protetta.cjs": "fd25c319f3fade9ca10f1629d079103bc3b541be8dd089ff5e21119e6a5c549d",
+    "verifica-autorizzazione.cjs": "bbfc4a2e3c64e07c2d897830a207a08bba45e5763789dbd159d36531fdda8b38",
+    "ispezione-registro.json": "eab7ac2ac479b0a557ed9154357c8faab2372452f229d6240dfdeb76e51be17c",
+    "arb.json": "d8f815843628262726f3075fd7c169313554cc1f9d02100be8acf0c7867d1e31",
+    "rq.json": "6d8416554f9e8d9f49dd4374d437cc88376b28310266e4ca5c348a43aa810017",
+    "subject.json": "91665a21979ff73ca417c3358ebb1d7138233a82d9901038207911ead1ceeef2"
+  },
+  "assembler": {
+    "function": "assemble",
+    "sha256": "c671727672aadc43430de7b7f07fe097ce82a040ae5af1c2f3e4256d5acdde68",
+    "minTtlSeconds": 60,
+    "maxTtlSeconds": 3600
+  },
+  "installer": {
+    "sha256": "dad2f16ee7d36d7eddf400c357df1214408065ffde1e10efaf4356672ef79b92",
+    "firstMode": "Inspect",
+    "expectedTrustSha256Source": "AUTHENTICATED_ISSUER_ATTESTATION"
+  },
+  "result": {
+    "authorizationIssued": false,
+    "canonicalReconciliationApplied": false,
+    "nativeAdmissionRequested": false
+  }
+}

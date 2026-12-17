@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_DECAM_COLOR_ZERO_POINT_DECOMPOSITION_V1",
+  "v395": "df7e1e3d846c20e975a6e7291c772497513a2fc8cdbf40789f9fd1e7c427d1f7",
+  "v324": "81eac87a32c3d9ce676b2e1756bf0a78144ddba7f8f0c0021b8a4e0f26bf4ff1",
+  "v327": "1fd2ea9673603f6bad6778b801ee5e41a0ead11fa354ecae003792a622bbd7c4",
+  "gInputs": "5ebb98365112ed56e91efdfbbb81c0ce68c57476ee07a25f62aa9e91b88ebd53",
+  "rInputs": "f9ee894ac95056b56e7c0aff87eef6af0eb04d4d194e4c0365c5b7704af30e0f",
+  "method": "Reread the eight pinned SCI headers. Verify v327 EXPNUM, MAGZERO, MAGZPT and EXPTIME identities. For each v395 radius-12 comparison on its matched aperture subset, decompose the observed NGC253 minus NGC1291 color contrast into the constant difference of header g-r zero points and its remainder. This is algebra, not a recalibration or causal attribution. Compare MAGZERO and MAGZPT with explicit exposure normalization. As a sensitivity calculation only, enumerate both amplifiers in each band and the largest contrast change if the same ADU-to-electron or inverse conversion were applied in every exposure. Do not assign units to frames missing BUNIT, infer a per-band mismatch, or use these gain values to edit photometry."
+}

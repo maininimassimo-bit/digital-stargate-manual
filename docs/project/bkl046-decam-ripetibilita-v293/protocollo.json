@@ -1,0 +1,11 @@
+{
+  "schema": "BKL046_DECAM_REPEATABILITY_V1",
+  "apertureSha256": "ac1600bc424e82650673dea5005c9831e799d4a2feaa51f57b1290754fde17b8",
+  "gaiaSha256": "a525061d5c1edbc364d70d5e74e5a4baacbdfc77a4554202095042b4f5793e29",
+  "selection": "All strict Gaia matches with three valid aperture measurements. Join by field, reference pixel and exact frozen sky coordinates.",
+  "pairs": [[0, 1], [0, 2], [1, 2]],
+  "methods": ["r3", "r5", "r5_alternate_background"],
+  "estimator": "For each visit pair and source, delta magnitude = -2.5 log10(F_second/F_first). Subtract median delta magnitude of the other strict sources in that field.",
+  "endpoints": ["signedMedianRawMag", "medianAbsoluteResidualMag", "p90AbsoluteResidualMag"],
+  "scope": "Internal repeatability of a fixed pilot on different visits and detectors. No absolute calibration or independent validation field."
+}

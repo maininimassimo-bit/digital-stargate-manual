@@ -1,0 +1,42 @@
+{
+  "canonicalActiveSha256": "8928901db1f608b24d46a610f5707625073d586c0977b2129ccfc5321fe64a5a",
+  "cases": [
+    {
+      "case": "success",
+      "mutations": [
+        "disable",
+        "point",
+        "enable"
+      ],
+      "outcome": "BOOTSTRAP_DEMAND_STOPPED",
+      "serviceStart": 3
+    },
+    {
+      "case": "receipt_mismatch",
+      "mutations": [],
+      "outcome": "REFUSED_BEFORE_MUTATION",
+      "serviceStart": 3
+    },
+    {
+      "case": "installed_readback_failed",
+      "mutations": [
+        "disable",
+        "point"
+      ],
+      "outcome": "DISABLED",
+      "serviceStart": 4
+    },
+    {
+      "case": "r4_drift_before_demand",
+      "mutations": [
+        "disable",
+        "point"
+      ],
+      "outcome": "UNCONFIRMED",
+      "serviceStart": 4
+    }
+  ],
+  "host": "DSG-SHARED",
+  "scmMutationsSimulated": true,
+  "windowsProbeServicePresent": false
+}

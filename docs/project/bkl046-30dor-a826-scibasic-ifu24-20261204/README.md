@@ -1,0 +1,11 @@
+# BKL-046 · Calibrazione della posa cielo A826 per l'IFU 24
+
+La prima ricetta del grafo A826 è stata eseguita sulla posa cielo ESO MUSE.2014-08-19T08:39:12.569 e sulla relativa illuminazione. Sono stati usati i master bias, flat, geometria, traccia e dispersione identificati nel log storico. Il file LSF del kit resta un candidato storico. Le copie di prova contengono l'header primario e gli HDU dell'IFU 24 copiati byte per byte. I tredici ingressi conservano ordine e ruoli SOF e sono stati verificati nel guest con SHA-256 prima dell'avvio. Gli ingressi non specifici di canale sono rimasti integrali.
+
+EsoRex 3.13.6 con MUSE 2.8.7 ha eseguito muse_scibasic con nifu 24 e un thread OpenMP. Il guest Debian 12 era isolato in DSG-Shared, con 2,5 GiB di RAM e due CPU emulate. La ricetta è terminata con codice zero in 288 s. Il massimo VmHWM osservato durante i campioni è 1.395.332 KiB (circa 1,33 GiB). Durante l'elaborazione il guest Windows disponeva ancora di 6,99 GiB di RAM libera e 9,25 GiB di margine di commit. Questi valori sono un riscontro per questa configurazione e non una misura dei 24 IFU elaborati insieme.
+
+I due prodotti trasferiti sono stati riletti con gli stessi SHA-256 del guest. La tabella contiene 13.900.773 righe, tutte con lunghezza d'onda e flusso finiti e varianza finita non negativa. Di queste, 8.566 hanno un valore DQ diverso da zero. Nella finestra già usata per lo studio del ricampionamento, 6563,73877–6574,98877 Å, un margine di 3,125 Å lascia 51.084 righe contro 79.533 con il margine di riferimento da 8 Å. Questo è un conteggio della tabella reale a monte del modello del cielo. Il confronto di equivalenza sul cubo A826 richiede i passaggi successivi. Due letture della tabella hanno prodotto lo stesso profilo JSON.
+
+Il pilota riguarda la calibrazione di un IFU della posa cielo con il runtime disponibile. Restano aperti gli altri canali, la qualifica del profilo LSF esatto, la generazione del modello del cielo, le quattro pose scientifiche e il confronto con A826. Il test non ha utilizzato PixInsight.
+
+[Protocollo di riduzione](../bkl046-30dor-a826-protocollo-replica-20261204/README.md) · [Confronto spettrale con la fixture AIP](../bkl046-30dor-a826-finestra-eso-nativa-20261204/README.md)

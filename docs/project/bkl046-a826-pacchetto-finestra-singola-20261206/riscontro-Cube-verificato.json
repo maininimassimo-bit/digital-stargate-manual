@@ -1,0 +1,106 @@
+{
+  "schema": "BKL046_A826_WINDOW_PACKAGE_SYNTHETIC_QUALIFICATION_V1",
+  "packageBuilderSha256": "712788f891b7345d297445f117156920fc41195f2eac9d1dd37fb54204716bff",
+  "fixtureSynthetic": true,
+  "receiverFixture": {
+    "checkedMembers": 5,
+    "rejections": {
+      "PACKAGE_RECEIPT_DIGEST_DIFFERS": true,
+      "PACKAGE_STAGE_DIFFERS": true,
+      "INCOMPLETE_OR_UNEXPECTED_INPUTS": true,
+      "PACKAGE_MEMBER_DIGEST_DIFFERS": true,
+      "PACKAGE_RECIPE_OPTIONS_DIFFERS": true
+    },
+    "receiverSha256": "1782aff9c3be0f61c6238514a8ad60cf40690fa6bad97f6b4b48c4504cfe6c22",
+    "installedRuntimeChecked": false
+  },
+  "deterministicSciencePayloads": true,
+  "fitsChecksumTimestampsPreserved": true,
+  "accepted": {
+    "schema": "BKL046_A826_POSE_WINDOW_PACKAGE_V1",
+    "pose": 1,
+    "stage": "MUSE.2014-08-19T09:10:05.503_pst",
+    "fullComparisonSha256": "a46a319446900ac9a8be49480bde24d5fbed0dc330e648a10e48b07d37e76a89",
+    "archiveReceiptSha256": "40df062618599d06f32504481e7d275e7a75a8bfa51a9dac9dbce6f67155177d",
+    "fullCubeSha256": "6c2e398373c1ce5bfa1124d480a7129ca63f0777ca3637e1328d0cd3e85e6c97",
+    "reducedTableSha256": "fd83ec532d68b81820fc8514f017d7b5d89fddd1d837a7f3e776f1b2c84264ff",
+    "frozenCutScriptSha256": "191debad4853902a959cedb161e45a4b701c0a1e5d431ec721c87baf23ecda14",
+    "windowTableRows": 19,
+    "sofSha256": "5ab69be285ddd668e560d7285cd320a6d7e49cb66aabac98425f6913ca7490b9",
+    "recipe": "muse_scipost_make_cube",
+    "recipeOptions": [
+      "--resample=drizzle",
+      "--crtype=median",
+      "--crsigma=15",
+      "--rc=1.25",
+      "--ld=1",
+      "--dlambda=1.25",
+      "--pixfrac=0.8,0.8",
+      "--format=Cube",
+      "--lambdamin=6559.36376953125",
+      "--lambdamax=6578.11376953125"
+    ],
+    "recipeExecuted": false,
+    "scientificEquivalenceVerified": false,
+    "wcs": {
+      "selectedFullZeroBasedPlanes": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "coreZeroBasedPlanes": [
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "centersAngstrom": [
+        "6562.48876953125",
+        "6563.73876953125",
+        "6564.98876953125",
+        "6566.23876953125",
+        "6567.48876953125",
+        "6568.73876953125",
+        "6569.98876953125",
+        "6571.23876953125",
+        "6572.48876953125",
+        "6573.73876953125",
+        "6574.98876953125"
+      ],
+      "inputWindowAngstrom": [
+        "6559.36376953125",
+        "6578.11376953125"
+      ],
+      "commonWcsShapeZYX": [
+        11,
+        9,
+        8
+      ],
+      "verifiedWorldCoordinateCount": 99,
+      "maxWorldDeltaDegDegMetre": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "rejected": {
+    "wrong-pose": true,
+    "wrong-receipt": true,
+    "wrong-comparison": true,
+    "wrong-cube-link": true,
+    "wrong-table": true
+  },
+  "regeneratedCubeUsed": false,
+  "nativeRecipeExecuted": false,
+  "scientificClosure": false
+}

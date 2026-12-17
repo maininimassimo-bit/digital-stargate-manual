@@ -1,0 +1,870 @@
+{
+  "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.130.json",
+  "parentKnowledgeSha256": "77ad727c92f9a8532af6fcc69ee456af648553d3bd2cf9740fdf209819b4f60a",
+  "priorCard": {
+    "id": "embedded_help:ImageIntegration",
+    "name": "ImageIntegration",
+    "kind": "embedded_module_help",
+    "source": {
+      "relativePath": "bin/ImageIntegration-pxm.dll",
+      "sha256": "9403b53189107696aec5cce430fde5f84baa3d5f3731c46c55c5e7d47145e58f",
+      "embeddedHelpStringCount": 138,
+      "nativeMetadataFile": "Riferimento-processi-installati-v1.json",
+      "nativeMetadataSha256": "4503667d5c137778aedc4406e9c61b6de99182f63fc8c5985e1d8404e15bbe85"
+    },
+    "studyStatus": "SCOPED_NATIVE_NORMALIZATION_CONSUMER_AND_COMPLETENESS_CONTRACTS_NOT_COMPLETE",
+    "reviewedSections": [
+      "Selected embedded help strings: weighting, rejection, ESD and Winsorization; native metadata enums"
+    ],
+    "unresolvedIssues": [
+      "Embedded strings may include related tools and old branches: no automatic parameter binding or scientific admission.",
+      "Current qualification: selected noiseless CFA PSF and mono drizzle controls now executed; realistic PSF/noise, CFA drizzle, full parameter branches, calibrated uncertainty and held-out astronomical validation remain incomplete. Earlier pending statements are retained as historical debt, not a claim that these selected controls were never executed.",
+      "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+      "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+      "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+      "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+    ],
+    "nativeValidation": "MONO_NOISELESS_REGISTERED_FIELD_CONTRACTS_NOT_PHOTOMETRIC_OR_UNCERTAINTY_ADMISSION",
+    "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+    "applicationAnalysis": {
+      "purpose": "Combinare frame con normalizzazione, pesi e reiezione controllati.",
+      "preconditions": [
+        "Frames/metadata/normalization datasets coerenti e riferimenti esatti."
+      ],
+      "parameters": [
+        "Combination, weighting, rejection, XNML/weights, support counts/maps."
+      ],
+      "risks": [
+        "Statistiche stimate dopo interpolazione non ricostruiscono distribuzione raw. PSF Scale SNR richiede XNML stesso reference. Min/max reietta senza inferenza statistica; ESD richiede ipotesi di distribuzione e budget outliers.",
+        "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+        "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+        "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+        "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+      ],
+      "testsPlanned": [
+        "Rumore/outliers/gradienti e qualit\u00e0 variabile; bias di flusso, copertura e maschere di reiezione; dati master bias/flat/light separati."
+      ],
+      "basis": "Installed source identity andall prior evidence preserved;selected native normalization/consumer/error/precision contracts added with limits. Not full scientific admission."
+    },
+    "reconciliationHistory": [
+      {
+        "parentKnowledge": "Conoscenza-PixInsight-v1.26.json",
+        "parentSha256": "3657c61a3ef8fc4bbe04e3ccc79a6702cb80643934601024e6ed3f7f9d5f8294",
+        "card": {
+          "id": "embedded_help:ImageIntegration",
+          "name": "ImageIntegration",
+          "kind": "embedded_module_help",
+          "source": {
+            "relativePath": "bin/ImageIntegration-pxm.dll",
+            "sha256": "9403b53189107696aec5cce430fde5f84baa3d5f3731c46c55c5e7d47145e58f",
+            "embeddedHelpStringCount": 138,
+            "nativeMetadataFile": "Riferimento-processi-installati-v1.json",
+            "nativeMetadataSha256": "4503667d5c137778aedc4406e9c61b6de99182f63fc8c5985e1d8404e15bbe85"
+          },
+          "studyStatus": "SELECTED_EMBEDDED_UI_HELP_TEXT_REVIEWED_NOT_ALGORITHM_AUDIT",
+          "reviewedSections": [
+            "Selected embedded help strings: weighting, rejection, ESD and Winsorization; native metadata enums"
+          ],
+          "unresolvedIssues": [
+            "Embedded strings may include related tools and old branches: no automatic parameter binding or scientific admission."
+          ],
+          "nativeValidation": "METADATA_CAPTURE_ONLY_NO_IMAGE_EXECUTION",
+          "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+          "applicationAnalysis": {
+            "purpose": "Combinare frame con normalizzazione, pesi e reiezione controllati.",
+            "preconditions": [
+              "Frames/metadata/normalization datasets coerenti e riferimenti esatti."
+            ],
+            "parameters": [
+              "Combination, weighting, rejection, XNML/weights, support counts/maps."
+            ],
+            "risks": [
+              "Statistiche stimate dopo interpolazione non ricostruiscono distribuzione raw. PSF Scale SNR richiede XNML stesso reference. Min/max reietta senza inferenza statistica; ESD richiede ipotesi di distribuzione e budget outliers."
+            ],
+            "testsPlanned": [
+              "Rumore/outliers/gradienti e qualit\u00e0 variabile; bias di flusso, copertura e maschere di reiezione; dati master bias/flat/light separati."
+            ],
+            "basis": "Selected local module UI-help strings plus captured process metadata; image behavior not verified."
+          }
+        }
+      },
+      {
+        "date": "2026-10-14",
+        "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.129.json",
+        "parentSha256": "ee980a819e4fddc8737a8b0160a11bf57bede99a5660bb9f9529e6d4c9bfa19e",
+        "card": {
+          "id": "embedded_help:ImageIntegration",
+          "name": "ImageIntegration",
+          "kind": "embedded_module_help",
+          "source": {
+            "relativePath": "bin/ImageIntegration-pxm.dll",
+            "sha256": "9403b53189107696aec5cce430fde5f84baa3d5f3731c46c55c5e7d47145e58f",
+            "embeddedHelpStringCount": 138,
+            "nativeMetadataFile": "Riferimento-processi-installati-v1.json",
+            "nativeMetadataSha256": "4503667d5c137778aedc4406e9c61b6de99182f63fc8c5985e1d8404e15bbe85"
+          },
+          "studyStatus": "SCOPED_NATIVE_DEVELOPMENT_EVIDENCE_NOT_COMPLETE",
+          "reviewedSections": [
+            "Selected embedded help strings: weighting, rejection, ESD and Winsorization; native metadata enums"
+          ],
+          "unresolvedIssues": [
+            "Embedded strings may include related tools and old branches: no automatic parameter binding or scientific admission.",
+            "Current qualification: selected noiseless CFA PSF and mono drizzle controls now executed; realistic PSF/noise, CFA drizzle, full parameter branches, calibrated uncertainty and held-out astronomical validation remain incomplete. Earlier pending statements are retained as historical debt, not a claim that these selected controls were never executed."
+          ],
+          "nativeValidation": "CONTROLLED_NUMERIC_COMPARISONS_NOT_GENERAL_SCIENTIFIC_ADMISSION",
+          "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+          "applicationAnalysis": {
+            "purpose": "Combinare frame con normalizzazione, pesi e reiezione controllati.",
+            "preconditions": [
+              "Frames/metadata/normalization datasets coerenti e riferimenti esatti."
+            ],
+            "parameters": [
+              "Combination, weighting, rejection, XNML/weights, support counts/maps."
+            ],
+            "risks": [
+              "Statistiche stimate dopo interpolazione non ricostruiscono distribuzione raw. PSF Scale SNR richiede XNML stesso reference. Min/max reietta senza inferenza statistica; ESD richiede ipotesi di distribuzione e budget outliers."
+            ],
+            "testsPlanned": [
+              "Rumore/outliers/gradienti e qualit\u00e0 variabile; bias di flusso, copertura e maschere di reiezione; dati master bias/flat/light separati."
+            ],
+            "basis": "Original source and full prior card preserved; current evidence reconciliation qualifies earlier pending statements with scoped native results."
+          },
+          "reconciliationHistory": [
+            {
+              "parentKnowledge": "Conoscenza-PixInsight-v1.26.json",
+              "parentSha256": "3657c61a3ef8fc4bbe04e3ccc79a6702cb80643934601024e6ed3f7f9d5f8294",
+              "card": {
+                "id": "embedded_help:ImageIntegration",
+                "name": "ImageIntegration",
+                "kind": "embedded_module_help",
+                "source": {
+                  "relativePath": "bin/ImageIntegration-pxm.dll",
+                  "sha256": "9403b53189107696aec5cce430fde5f84baa3d5f3731c46c55c5e7d47145e58f",
+                  "embeddedHelpStringCount": 138,
+                  "nativeMetadataFile": "Riferimento-processi-installati-v1.json",
+                  "nativeMetadataSha256": "4503667d5c137778aedc4406e9c61b6de99182f63fc8c5985e1d8404e15bbe85"
+                },
+                "studyStatus": "SELECTED_EMBEDDED_UI_HELP_TEXT_REVIEWED_NOT_ALGORITHM_AUDIT",
+                "reviewedSections": [
+                  "Selected embedded help strings: weighting, rejection, ESD and Winsorization; native metadata enums"
+                ],
+                "unresolvedIssues": [
+                  "Embedded strings may include related tools and old branches: no automatic parameter binding or scientific admission."
+                ],
+                "nativeValidation": "METADATA_CAPTURE_ONLY_NO_IMAGE_EXECUTION",
+                "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+                "applicationAnalysis": {
+                  "purpose": "Combinare frame con normalizzazione, pesi e reiezione controllati.",
+                  "preconditions": [
+                    "Frames/metadata/normalization datasets coerenti e riferimenti esatti."
+                  ],
+                  "parameters": [
+                    "Combination, weighting, rejection, XNML/weights, support counts/maps."
+                  ],
+                  "risks": [
+                    "Statistiche stimate dopo interpolazione non ricostruiscono distribuzione raw. PSF Scale SNR richiede XNML stesso reference. Min/max reietta senza inferenza statistica; ESD richiede ipotesi di distribuzione e budget outliers."
+                  ],
+                  "testsPlanned": [
+                    "Rumore/outliers/gradienti e qualit\u00e0 variabile; bias di flusso, copertura e maschere di reiezione; dati master bias/flat/light separati."
+                  ],
+                  "basis": "Selected local module UI-help strings plus captured process metadata; image behavior not verified."
+                }
+              }
+            }
+          ],
+          "currentEvidenceReconciliation": {
+            "date": "2026-10-13",
+            "evidence": [
+              {
+                "filename": "Ripresa-20261012/Studio-CFA-PSF-native-v1.json",
+                "sha256": "50abbc1a16fbb7c1b112706ca8d0fdeda5e6b855c72ed43c1e0a2faad983230c"
+              },
+              {
+                "filename": "Ripresa-20261012/Studio-drizzle-alignment-fixture-v1.json",
+                "sha256": "3c62b93b04610cf2657aeed01755ff0c636a030f1bc489ab14998e3ed29ae59f"
+              },
+              {
+                "filename": "Ripresa-20261012/Studio-drizzle-pipeline-native-v1.json",
+                "sha256": "e1d56f64d40a362cc00b55ad0a0325b6803d219dc06ebab602fc13af774f45db"
+              },
+              {
+                "filename": "Ripresa-20261012/Studio-drizzle-constant-control-v1.json",
+                "sha256": "650de7cc39b6932deb8a816a831c9918ac612e855eff3538adfca4bbbe94decc"
+              }
+            ],
+            "findings": [
+              "Native integration updates owned XDRZ copies and preserves parent files.",
+              "NoNormalization does not imply unit ScaleFactors in generated XDRZ: observed factors1,6.28547,1.25196,8.30377 in this fixture. Downstream drizzle normalization must be traced."
+            ],
+            "completeStudy": false
+          }
+        }
+      }
+    ],
+    "currentEvidenceReconciliation": {
+      "date": "2026-10-14",
+      "evidence": [
+        {
+          "filename": "Ripresa-20261012/Studio-CFA-PSF-native-v1.json",
+          "sha256": "50abbc1a16fbb7c1b112706ca8d0fdeda5e6b855c72ed43c1e0a2faad983230c"
+        },
+        {
+          "filename": "Ripresa-20261012/Studio-drizzle-alignment-fixture-v1.json",
+          "sha256": "3c62b93b04610cf2657aeed01755ff0c636a030f1bc489ab14998e3ed29ae59f"
+        },
+        {
+          "filename": "Ripresa-20261012/Studio-drizzle-pipeline-native-v1.json",
+          "sha256": "e1d56f64d40a362cc00b55ad0a0325b6803d219dc06ebab602fc13af774f45db"
+        },
+        {
+          "filename": "Ripresa-20261012/Studio-drizzle-constant-control-v1.json",
+          "sha256": "650de7cc39b6932deb8a816a831c9918ac612e855eff3538adfca4bbbe94decc"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-consumatore-v1.json",
+          "sha256": "f2e3db10c0edff6b6355602a0646529295075c079a8483fa00463b58f730b65c"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-consumatore-v1.json",
+          "sha256": "94c28865d8ee7d7545379378952042180e735bae69e2732cb8ab9885fb8094df"
+        }
+      ],
+      "findings": [
+        "Native integration updates owned XDRZ copies and preserves parent files.",
+        "NoNormalization does not imply unit ScaleFactors in generated XDRZ: observed factors1,6.28547,1.25196,8.30377 in this fixture. Downstream drizzle normalization must be traced.",
+        "Fourconsumer integrations:3directreturnscaptured;firstrawoutput recoveredafter incomplete receipt. Completednativecalls not rerun.",
+        "Raw+XNML andalready-normalized/no-normalization meansdifferatmost1.1176e-8 underfrozen1e-6 criterion. Onecommonfield,not independently acquiredframes.",
+        "MissingcombinedXNMLwarnsand consumes3of4inputs while returningtrue;inputsetincompleteness isnot detectable frompixelcloseness alone.",
+        "66observedBigInt uint64counterfields preservedbydecimal tagging. Initialexit0/RUNNINGreceipt not admitted ascomplete;defaultJSONrefusal reproduced.",
+        "Raw64bitmean differs7.0839e-9 fromFloat64inputoracle butequals Float32input-rounding/Float64mean over65536pixels;posthoccompatibility,not backendaudit."
+      ],
+      "completeStudy": false,
+      "limitations": [
+        "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+        "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+        "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+        "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+      ],
+      "additionalLocalNormalizationAccounting": {
+        "additionalIntegrationCalls": 4,
+        "directCapturedSuccessfulReturns": 3,
+        "existingOutputRecovered": 1,
+        "missingInputSuccessCasesNotAdmitted": 1,
+        "exactNewIntegrationReopens": 3,
+        "originalInputByteChecks": 4,
+        "taggedBigIntFields": 66,
+        "newIndependentNoiseFields": 0
+      },
+      "nativeCaseAccountingScope": "Prior scoped counts retained;newcase accounting stated separately without inferring olderaggregate.",
+      "newIndependentNoiseFields": 0
+    }
+  },
+  "newCard": {
+    "id": "embedded_help:ImageIntegration",
+    "name": "ImageIntegration",
+    "kind": "embedded_module_help",
+    "source": {
+      "relativePath": "bin/ImageIntegration-pxm.dll",
+      "sha256": "9403b53189107696aec5cce430fde5f84baa3d5f3731c46c55c5e7d47145e58f",
+      "embeddedHelpStringCount": 138,
+      "nativeMetadataFile": "Riferimento-processi-installati-v1.json",
+      "nativeMetadataSha256": "4503667d5c137778aedc4406e9c61b6de99182f63fc8c5985e1d8404e15bbe85"
+    },
+    "studyStatus": "SCOPED_NATIVE_NORMALIZATION_CONSUMER_AND_COMPLETENESS_CONTRACTS_NOT_COMPLETE",
+    "reviewedSections": [
+      "Selected embedded help strings: weighting, rejection, ESD and Winsorization; native metadata enums"
+    ],
+    "unresolvedIssues": [
+      "Embedded strings may include related tools and old branches: no automatic parameter binding or scientific admission.",
+      "Current qualification: selected noiseless CFA PSF and mono drizzle controls now executed; realistic PSF/noise, CFA drizzle, full parameter branches, calibrated uncertainty and held-out astronomical validation remain incomplete. Earlier pending statements are retained as historical debt, not a claim that these selected controls were never executed.",
+      "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+      "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+      "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+      "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains.",
+      "Spatial andRGB additions use one reused noiseless point-sampled field. Experimental local-scale improvement and affine channel recovery do not validate noise uncertainty, physical color calibration, alpha/CFA/drizzle orreal-master workflow selection."
+    ],
+    "nativeValidation": "MONO_NOISELESS_REGISTERED_FIELD_CONTRACTS_NOT_PHOTOMETRIC_OR_UNCERTAINTY_ADMISSION",
+    "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+    "applicationAnalysis": {
+      "purpose": "Combinare frame con normalizzazione, pesi e reiezione controllati.",
+      "preconditions": [
+        "Frames/metadata/normalization datasets coerenti e riferimenti esatti."
+      ],
+      "parameters": [
+        "Combination, weighting, rejection, XNML/weights, support counts/maps."
+      ],
+      "risks": [
+        "Statistiche stimate dopo interpolazione non ricostruiscono distribuzione raw. PSF Scale SNR richiede XNML stesso reference. Min/max reietta senza inferenza statistica; ESD richiede ipotesi di distribuzione e budget outliers.",
+        "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+        "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+        "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+        "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+      ],
+      "testsPlanned": [
+        "Rumore/outliers/gradienti e qualit\u00e0 variabile; bias di flusso, copertura e maschere di reiezione; dati master bias/flat/light separati."
+      ],
+      "basis": "Installed source identity andall prior evidence preserved;selected native normalization/consumer/error/precision contracts added with limits. Not full scientific admission."
+    },
+    "reconciliationHistory": [
+      {
+        "parentKnowledge": "Conoscenza-PixInsight-v1.26.json",
+        "parentSha256": "3657c61a3ef8fc4bbe04e3ccc79a6702cb80643934601024e6ed3f7f9d5f8294",
+        "card": {
+          "id": "embedded_help:ImageIntegration",
+          "name": "ImageIntegration",
+          "kind": "embedded_module_help",
+          "source": {
+            "relativePath": "bin/ImageIntegration-pxm.dll",
+            "sha256": "9403b53189107696aec5cce430fde5f84baa3d5f3731c46c55c5e7d47145e58f",
+            "embeddedHelpStringCount": 138,
+            "nativeMetadataFile": "Riferimento-processi-installati-v1.json",
+            "nativeMetadataSha256": "4503667d5c137778aedc4406e9c61b6de99182f63fc8c5985e1d8404e15bbe85"
+          },
+          "studyStatus": "SELECTED_EMBEDDED_UI_HELP_TEXT_REVIEWED_NOT_ALGORITHM_AUDIT",
+          "reviewedSections": [
+            "Selected embedded help strings: weighting, rejection, ESD and Winsorization; native metadata enums"
+          ],
+          "unresolvedIssues": [
+            "Embedded strings may include related tools and old branches: no automatic parameter binding or scientific admission."
+          ],
+          "nativeValidation": "METADATA_CAPTURE_ONLY_NO_IMAGE_EXECUTION",
+          "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+          "applicationAnalysis": {
+            "purpose": "Combinare frame con normalizzazione, pesi e reiezione controllati.",
+            "preconditions": [
+              "Frames/metadata/normalization datasets coerenti e riferimenti esatti."
+            ],
+            "parameters": [
+              "Combination, weighting, rejection, XNML/weights, support counts/maps."
+            ],
+            "risks": [
+              "Statistiche stimate dopo interpolazione non ricostruiscono distribuzione raw. PSF Scale SNR richiede XNML stesso reference. Min/max reietta senza inferenza statistica; ESD richiede ipotesi di distribuzione e budget outliers."
+            ],
+            "testsPlanned": [
+              "Rumore/outliers/gradienti e qualit\u00e0 variabile; bias di flusso, copertura e maschere di reiezione; dati master bias/flat/light separati."
+            ],
+            "basis": "Selected local module UI-help strings plus captured process metadata; image behavior not verified."
+          }
+        }
+      },
+      {
+        "date": "2026-10-14",
+        "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.129.json",
+        "parentSha256": "ee980a819e4fddc8737a8b0160a11bf57bede99a5660bb9f9529e6d4c9bfa19e",
+        "card": {
+          "id": "embedded_help:ImageIntegration",
+          "name": "ImageIntegration",
+          "kind": "embedded_module_help",
+          "source": {
+            "relativePath": "bin/ImageIntegration-pxm.dll",
+            "sha256": "9403b53189107696aec5cce430fde5f84baa3d5f3731c46c55c5e7d47145e58f",
+            "embeddedHelpStringCount": 138,
+            "nativeMetadataFile": "Riferimento-processi-installati-v1.json",
+            "nativeMetadataSha256": "4503667d5c137778aedc4406e9c61b6de99182f63fc8c5985e1d8404e15bbe85"
+          },
+          "studyStatus": "SCOPED_NATIVE_DEVELOPMENT_EVIDENCE_NOT_COMPLETE",
+          "reviewedSections": [
+            "Selected embedded help strings: weighting, rejection, ESD and Winsorization; native metadata enums"
+          ],
+          "unresolvedIssues": [
+            "Embedded strings may include related tools and old branches: no automatic parameter binding or scientific admission.",
+            "Current qualification: selected noiseless CFA PSF and mono drizzle controls now executed; realistic PSF/noise, CFA drizzle, full parameter branches, calibrated uncertainty and held-out astronomical validation remain incomplete. Earlier pending statements are retained as historical debt, not a claim that these selected controls were never executed."
+          ],
+          "nativeValidation": "CONTROLLED_NUMERIC_COMPARISONS_NOT_GENERAL_SCIENTIFIC_ADMISSION",
+          "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+          "applicationAnalysis": {
+            "purpose": "Combinare frame con normalizzazione, pesi e reiezione controllati.",
+            "preconditions": [
+              "Frames/metadata/normalization datasets coerenti e riferimenti esatti."
+            ],
+            "parameters": [
+              "Combination, weighting, rejection, XNML/weights, support counts/maps."
+            ],
+            "risks": [
+              "Statistiche stimate dopo interpolazione non ricostruiscono distribuzione raw. PSF Scale SNR richiede XNML stesso reference. Min/max reietta senza inferenza statistica; ESD richiede ipotesi di distribuzione e budget outliers."
+            ],
+            "testsPlanned": [
+              "Rumore/outliers/gradienti e qualit\u00e0 variabile; bias di flusso, copertura e maschere di reiezione; dati master bias/flat/light separati."
+            ],
+            "basis": "Original source and full prior card preserved; current evidence reconciliation qualifies earlier pending statements with scoped native results."
+          },
+          "reconciliationHistory": [
+            {
+              "parentKnowledge": "Conoscenza-PixInsight-v1.26.json",
+              "parentSha256": "3657c61a3ef8fc4bbe04e3ccc79a6702cb80643934601024e6ed3f7f9d5f8294",
+              "card": {
+                "id": "embedded_help:ImageIntegration",
+                "name": "ImageIntegration",
+                "kind": "embedded_module_help",
+                "source": {
+                  "relativePath": "bin/ImageIntegration-pxm.dll",
+                  "sha256": "9403b53189107696aec5cce430fde5f84baa3d5f3731c46c55c5e7d47145e58f",
+                  "embeddedHelpStringCount": 138,
+                  "nativeMetadataFile": "Riferimento-processi-installati-v1.json",
+                  "nativeMetadataSha256": "4503667d5c137778aedc4406e9c61b6de99182f63fc8c5985e1d8404e15bbe85"
+                },
+                "studyStatus": "SELECTED_EMBEDDED_UI_HELP_TEXT_REVIEWED_NOT_ALGORITHM_AUDIT",
+                "reviewedSections": [
+                  "Selected embedded help strings: weighting, rejection, ESD and Winsorization; native metadata enums"
+                ],
+                "unresolvedIssues": [
+                  "Embedded strings may include related tools and old branches: no automatic parameter binding or scientific admission."
+                ],
+                "nativeValidation": "METADATA_CAPTURE_ONLY_NO_IMAGE_EXECUTION",
+                "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+                "applicationAnalysis": {
+                  "purpose": "Combinare frame con normalizzazione, pesi e reiezione controllati.",
+                  "preconditions": [
+                    "Frames/metadata/normalization datasets coerenti e riferimenti esatti."
+                  ],
+                  "parameters": [
+                    "Combination, weighting, rejection, XNML/weights, support counts/maps."
+                  ],
+                  "risks": [
+                    "Statistiche stimate dopo interpolazione non ricostruiscono distribuzione raw. PSF Scale SNR richiede XNML stesso reference. Min/max reietta senza inferenza statistica; ESD richiede ipotesi di distribuzione e budget outliers."
+                  ],
+                  "testsPlanned": [
+                    "Rumore/outliers/gradienti e qualit\u00e0 variabile; bias di flusso, copertura e maschere di reiezione; dati master bias/flat/light separati."
+                  ],
+                  "basis": "Selected local module UI-help strings plus captured process metadata; image behavior not verified."
+                }
+              }
+            }
+          ],
+          "currentEvidenceReconciliation": {
+            "date": "2026-10-13",
+            "evidence": [
+              {
+                "filename": "Ripresa-20261012/Studio-CFA-PSF-native-v1.json",
+                "sha256": "50abbc1a16fbb7c1b112706ca8d0fdeda5e6b855c72ed43c1e0a2faad983230c"
+              },
+              {
+                "filename": "Ripresa-20261012/Studio-drizzle-alignment-fixture-v1.json",
+                "sha256": "3c62b93b04610cf2657aeed01755ff0c636a030f1bc489ab14998e3ed29ae59f"
+              },
+              {
+                "filename": "Ripresa-20261012/Studio-drizzle-pipeline-native-v1.json",
+                "sha256": "e1d56f64d40a362cc00b55ad0a0325b6803d219dc06ebab602fc13af774f45db"
+              },
+              {
+                "filename": "Ripresa-20261012/Studio-drizzle-constant-control-v1.json",
+                "sha256": "650de7cc39b6932deb8a816a831c9918ac612e855eff3538adfca4bbbe94decc"
+              }
+            ],
+            "findings": [
+              "Native integration updates owned XDRZ copies and preserves parent files.",
+              "NoNormalization does not imply unit ScaleFactors in generated XDRZ: observed factors1,6.28547,1.25196,8.30377 in this fixture. Downstream drizzle normalization must be traced."
+            ],
+            "completeStudy": false
+          }
+        }
+      },
+      {
+        "card": {
+          "id": "embedded_help:ImageIntegration",
+          "name": "ImageIntegration",
+          "kind": "embedded_module_help",
+          "source": {
+            "relativePath": "bin/ImageIntegration-pxm.dll",
+            "sha256": "9403b53189107696aec5cce430fde5f84baa3d5f3731c46c55c5e7d47145e58f",
+            "embeddedHelpStringCount": 138,
+            "nativeMetadataFile": "Riferimento-processi-installati-v1.json",
+            "nativeMetadataSha256": "4503667d5c137778aedc4406e9c61b6de99182f63fc8c5985e1d8404e15bbe85"
+          },
+          "studyStatus": "SCOPED_NATIVE_NORMALIZATION_CONSUMER_AND_COMPLETENESS_CONTRACTS_NOT_COMPLETE",
+          "reviewedSections": [
+            "Selected embedded help strings: weighting, rejection, ESD and Winsorization; native metadata enums"
+          ],
+          "unresolvedIssues": [
+            "Embedded strings may include related tools and old branches: no automatic parameter binding or scientific admission.",
+            "Current qualification: selected noiseless CFA PSF and mono drizzle controls now executed; realistic PSF/noise, CFA drizzle, full parameter branches, calibrated uncertainty and held-out astronomical validation remain incomplete. Earlier pending statements are retained as historical debt, not a claim that these selected controls were never executed.",
+            "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+            "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+            "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+            "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+          ],
+          "nativeValidation": "MONO_NOISELESS_REGISTERED_FIELD_CONTRACTS_NOT_PHOTOMETRIC_OR_UNCERTAINTY_ADMISSION",
+          "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+          "applicationAnalysis": {
+            "purpose": "Combinare frame con normalizzazione, pesi e reiezione controllati.",
+            "preconditions": [
+              "Frames/metadata/normalization datasets coerenti e riferimenti esatti."
+            ],
+            "parameters": [
+              "Combination, weighting, rejection, XNML/weights, support counts/maps."
+            ],
+            "risks": [
+              "Statistiche stimate dopo interpolazione non ricostruiscono distribuzione raw. PSF Scale SNR richiede XNML stesso reference. Min/max reietta senza inferenza statistica; ESD richiede ipotesi di distribuzione e budget outliers.",
+              "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+              "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+              "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+              "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+            ],
+            "testsPlanned": [
+              "Rumore/outliers/gradienti e qualit\u00e0 variabile; bias di flusso, copertura e maschere di reiezione; dati master bias/flat/light separati."
+            ],
+            "basis": "Installed source identity andall prior evidence preserved;selected native normalization/consumer/error/precision contracts added with limits. Not full scientific admission."
+          },
+          "reconciliationHistory": [
+            {
+              "parentKnowledge": "Conoscenza-PixInsight-v1.26.json",
+              "parentSha256": "3657c61a3ef8fc4bbe04e3ccc79a6702cb80643934601024e6ed3f7f9d5f8294",
+              "card": {
+                "id": "embedded_help:ImageIntegration",
+                "name": "ImageIntegration",
+                "kind": "embedded_module_help",
+                "source": {
+                  "relativePath": "bin/ImageIntegration-pxm.dll",
+                  "sha256": "9403b53189107696aec5cce430fde5f84baa3d5f3731c46c55c5e7d47145e58f",
+                  "embeddedHelpStringCount": 138,
+                  "nativeMetadataFile": "Riferimento-processi-installati-v1.json",
+                  "nativeMetadataSha256": "4503667d5c137778aedc4406e9c61b6de99182f63fc8c5985e1d8404e15bbe85"
+                },
+                "studyStatus": "SELECTED_EMBEDDED_UI_HELP_TEXT_REVIEWED_NOT_ALGORITHM_AUDIT",
+                "reviewedSections": [
+                  "Selected embedded help strings: weighting, rejection, ESD and Winsorization; native metadata enums"
+                ],
+                "unresolvedIssues": [
+                  "Embedded strings may include related tools and old branches: no automatic parameter binding or scientific admission."
+                ],
+                "nativeValidation": "METADATA_CAPTURE_ONLY_NO_IMAGE_EXECUTION",
+                "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+                "applicationAnalysis": {
+                  "purpose": "Combinare frame con normalizzazione, pesi e reiezione controllati.",
+                  "preconditions": [
+                    "Frames/metadata/normalization datasets coerenti e riferimenti esatti."
+                  ],
+                  "parameters": [
+                    "Combination, weighting, rejection, XNML/weights, support counts/maps."
+                  ],
+                  "risks": [
+                    "Statistiche stimate dopo interpolazione non ricostruiscono distribuzione raw. PSF Scale SNR richiede XNML stesso reference. Min/max reietta senza inferenza statistica; ESD richiede ipotesi di distribuzione e budget outliers."
+                  ],
+                  "testsPlanned": [
+                    "Rumore/outliers/gradienti e qualit\u00e0 variabile; bias di flusso, copertura e maschere di reiezione; dati master bias/flat/light separati."
+                  ],
+                  "basis": "Selected local module UI-help strings plus captured process metadata; image behavior not verified."
+                }
+              }
+            },
+            {
+              "date": "2026-10-14",
+              "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.129.json",
+              "parentSha256": "ee980a819e4fddc8737a8b0160a11bf57bede99a5660bb9f9529e6d4c9bfa19e",
+              "card": {
+                "id": "embedded_help:ImageIntegration",
+                "name": "ImageIntegration",
+                "kind": "embedded_module_help",
+                "source": {
+                  "relativePath": "bin/ImageIntegration-pxm.dll",
+                  "sha256": "9403b53189107696aec5cce430fde5f84baa3d5f3731c46c55c5e7d47145e58f",
+                  "embeddedHelpStringCount": 138,
+                  "nativeMetadataFile": "Riferimento-processi-installati-v1.json",
+                  "nativeMetadataSha256": "4503667d5c137778aedc4406e9c61b6de99182f63fc8c5985e1d8404e15bbe85"
+                },
+                "studyStatus": "SCOPED_NATIVE_DEVELOPMENT_EVIDENCE_NOT_COMPLETE",
+                "reviewedSections": [
+                  "Selected embedded help strings: weighting, rejection, ESD and Winsorization; native metadata enums"
+                ],
+                "unresolvedIssues": [
+                  "Embedded strings may include related tools and old branches: no automatic parameter binding or scientific admission.",
+                  "Current qualification: selected noiseless CFA PSF and mono drizzle controls now executed; realistic PSF/noise, CFA drizzle, full parameter branches, calibrated uncertainty and held-out astronomical validation remain incomplete. Earlier pending statements are retained as historical debt, not a claim that these selected controls were never executed."
+                ],
+                "nativeValidation": "CONTROLLED_NUMERIC_COMPARISONS_NOT_GENERAL_SCIENTIFIC_ADMISSION",
+                "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+                "applicationAnalysis": {
+                  "purpose": "Combinare frame con normalizzazione, pesi e reiezione controllati.",
+                  "preconditions": [
+                    "Frames/metadata/normalization datasets coerenti e riferimenti esatti."
+                  ],
+                  "parameters": [
+                    "Combination, weighting, rejection, XNML/weights, support counts/maps."
+                  ],
+                  "risks": [
+                    "Statistiche stimate dopo interpolazione non ricostruiscono distribuzione raw. PSF Scale SNR richiede XNML stesso reference. Min/max reietta senza inferenza statistica; ESD richiede ipotesi di distribuzione e budget outliers."
+                  ],
+                  "testsPlanned": [
+                    "Rumore/outliers/gradienti e qualit\u00e0 variabile; bias di flusso, copertura e maschere di reiezione; dati master bias/flat/light separati."
+                  ],
+                  "basis": "Original source and full prior card preserved; current evidence reconciliation qualifies earlier pending statements with scoped native results."
+                },
+                "reconciliationHistory": [
+                  {
+                    "parentKnowledge": "Conoscenza-PixInsight-v1.26.json",
+                    "parentSha256": "3657c61a3ef8fc4bbe04e3ccc79a6702cb80643934601024e6ed3f7f9d5f8294",
+                    "card": {
+                      "id": "embedded_help:ImageIntegration",
+                      "name": "ImageIntegration",
+                      "kind": "embedded_module_help",
+                      "source": {
+                        "relativePath": "bin/ImageIntegration-pxm.dll",
+                        "sha256": "9403b53189107696aec5cce430fde5f84baa3d5f3731c46c55c5e7d47145e58f",
+                        "embeddedHelpStringCount": 138,
+                        "nativeMetadataFile": "Riferimento-processi-installati-v1.json",
+                        "nativeMetadataSha256": "4503667d5c137778aedc4406e9c61b6de99182f63fc8c5985e1d8404e15bbe85"
+                      },
+                      "studyStatus": "SELECTED_EMBEDDED_UI_HELP_TEXT_REVIEWED_NOT_ALGORITHM_AUDIT",
+                      "reviewedSections": [
+                        "Selected embedded help strings: weighting, rejection, ESD and Winsorization; native metadata enums"
+                      ],
+                      "unresolvedIssues": [
+                        "Embedded strings may include related tools and old branches: no automatic parameter binding or scientific admission."
+                      ],
+                      "nativeValidation": "METADATA_CAPTURE_ONLY_NO_IMAGE_EXECUTION",
+                      "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+                      "applicationAnalysis": {
+                        "purpose": "Combinare frame con normalizzazione, pesi e reiezione controllati.",
+                        "preconditions": [
+                          "Frames/metadata/normalization datasets coerenti e riferimenti esatti."
+                        ],
+                        "parameters": [
+                          "Combination, weighting, rejection, XNML/weights, support counts/maps."
+                        ],
+                        "risks": [
+                          "Statistiche stimate dopo interpolazione non ricostruiscono distribuzione raw. PSF Scale SNR richiede XNML stesso reference. Min/max reietta senza inferenza statistica; ESD richiede ipotesi di distribuzione e budget outliers."
+                        ],
+                        "testsPlanned": [
+                          "Rumore/outliers/gradienti e qualit\u00e0 variabile; bias di flusso, copertura e maschere di reiezione; dati master bias/flat/light separati."
+                        ],
+                        "basis": "Selected local module UI-help strings plus captured process metadata; image behavior not verified."
+                      }
+                    }
+                  }
+                ],
+                "currentEvidenceReconciliation": {
+                  "date": "2026-10-13",
+                  "evidence": [
+                    {
+                      "filename": "Ripresa-20261012/Studio-CFA-PSF-native-v1.json",
+                      "sha256": "50abbc1a16fbb7c1b112706ca8d0fdeda5e6b855c72ed43c1e0a2faad983230c"
+                    },
+                    {
+                      "filename": "Ripresa-20261012/Studio-drizzle-alignment-fixture-v1.json",
+                      "sha256": "3c62b93b04610cf2657aeed01755ff0c636a030f1bc489ab14998e3ed29ae59f"
+                    },
+                    {
+                      "filename": "Ripresa-20261012/Studio-drizzle-pipeline-native-v1.json",
+                      "sha256": "e1d56f64d40a362cc00b55ad0a0325b6803d219dc06ebab602fc13af774f45db"
+                    },
+                    {
+                      "filename": "Ripresa-20261012/Studio-drizzle-constant-control-v1.json",
+                      "sha256": "650de7cc39b6932deb8a816a831c9918ac612e855eff3538adfca4bbbe94decc"
+                    }
+                  ],
+                  "findings": [
+                    "Native integration updates owned XDRZ copies and preserves parent files.",
+                    "NoNormalization does not imply unit ScaleFactors in generated XDRZ: observed factors1,6.28547,1.25196,8.30377 in this fixture. Downstream drizzle normalization must be traced."
+                  ],
+                  "completeStudy": false
+                }
+              }
+            }
+          ],
+          "currentEvidenceReconciliation": {
+            "date": "2026-10-14",
+            "evidence": [
+              {
+                "filename": "Ripresa-20261012/Studio-CFA-PSF-native-v1.json",
+                "sha256": "50abbc1a16fbb7c1b112706ca8d0fdeda5e6b855c72ed43c1e0a2faad983230c"
+              },
+              {
+                "filename": "Ripresa-20261012/Studio-drizzle-alignment-fixture-v1.json",
+                "sha256": "3c62b93b04610cf2657aeed01755ff0c636a030f1bc489ab14998e3ed29ae59f"
+              },
+              {
+                "filename": "Ripresa-20261012/Studio-drizzle-pipeline-native-v1.json",
+                "sha256": "e1d56f64d40a362cc00b55ad0a0325b6803d219dc06ebab602fc13af774f45db"
+              },
+              {
+                "filename": "Ripresa-20261012/Studio-drizzle-constant-control-v1.json",
+                "sha256": "650de7cc39b6932deb8a816a831c9918ac612e855eff3538adfca4bbbe94decc"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-consumatore-v1.json",
+                "sha256": "f2e3db10c0edff6b6355602a0646529295075c079a8483fa00463b58f730b65c"
+              },
+              {
+                "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-consumatore-v1.json",
+                "sha256": "94c28865d8ee7d7545379378952042180e735bae69e2732cb8ab9885fb8094df"
+              }
+            ],
+            "findings": [
+              "Native integration updates owned XDRZ copies and preserves parent files.",
+              "NoNormalization does not imply unit ScaleFactors in generated XDRZ: observed factors1,6.28547,1.25196,8.30377 in this fixture. Downstream drizzle normalization must be traced.",
+              "Fourconsumer integrations:3directreturnscaptured;firstrawoutput recoveredafter incomplete receipt. Completednativecalls not rerun.",
+              "Raw+XNML andalready-normalized/no-normalization meansdifferatmost1.1176e-8 underfrozen1e-6 criterion. Onecommonfield,not independently acquiredframes.",
+              "MissingcombinedXNMLwarnsand consumes3of4inputs while returningtrue;inputsetincompleteness isnot detectable frompixelcloseness alone.",
+              "66observedBigInt uint64counterfields preservedbydecimal tagging. Initialexit0/RUNNINGreceipt not admitted ascomplete;defaultJSONrefusal reproduced.",
+              "Raw64bitmean differs7.0839e-9 fromFloat64inputoracle butequals Float32input-rounding/Float64mean over65536pixels;posthoccompatibility,not backendaudit."
+            ],
+            "completeStudy": false,
+            "limitations": [
+              "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+              "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+              "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+              "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+            ],
+            "additionalLocalNormalizationAccounting": {
+              "additionalIntegrationCalls": 4,
+              "directCapturedSuccessfulReturns": 3,
+              "existingOutputRecovered": 1,
+              "missingInputSuccessCasesNotAdmitted": 1,
+              "exactNewIntegrationReopens": 3,
+              "originalInputByteChecks": 4,
+              "taggedBigIntFields": 66,
+              "newIndependentNoiseFields": 0
+            },
+            "nativeCaseAccountingScope": "Prior scoped counts retained;newcase accounting stated separately without inferring olderaggregate.",
+            "newIndependentNoiseFields": 0
+          }
+        },
+        "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.130.json",
+        "parentKnowledgeSha256": "77ad727c92f9a8532af6fcc69ee456af648553d3bd2cf9740fdf209819b4f60a",
+        "scope": "Spatial multiscale/PSF andRGB channel contract additions only;no fullclosure."
+      }
+    ],
+    "currentEvidenceReconciliation": {
+      "date": "2026-10-14",
+      "evidence": [
+        {
+          "filename": "Ripresa-20261012/Studio-CFA-PSF-native-v1.json",
+          "sha256": "50abbc1a16fbb7c1b112706ca8d0fdeda5e6b855c72ed43c1e0a2faad983230c"
+        },
+        {
+          "filename": "Ripresa-20261012/Studio-drizzle-alignment-fixture-v1.json",
+          "sha256": "3c62b93b04610cf2657aeed01755ff0c636a030f1bc489ab14998e3ed29ae59f"
+        },
+        {
+          "filename": "Ripresa-20261012/Studio-drizzle-pipeline-native-v1.json",
+          "sha256": "e1d56f64d40a362cc00b55ad0a0325b6803d219dc06ebab602fc13af774f45db"
+        },
+        {
+          "filename": "Ripresa-20261012/Studio-drizzle-constant-control-v1.json",
+          "sha256": "650de7cc39b6932deb8a816a831c9918ac612e855eff3538adfca4bbbe94decc"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-consumatore-v1.json",
+          "sha256": "f2e3db10c0edff6b6355602a0646529295075c079a8483fa00463b58f730b65c"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-consumatore-v1.json",
+          "sha256": "94c28865d8ee7d7545379378952042180e735bae69e2732cb8ab9885fb8094df"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-spaziale-v1.json",
+          "sha256": "a1de28af0f12d6cb0a520679f02506ae545ead0f7bb15fe49604addf53f180d0"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-spaziale-PSF-v1.json",
+          "sha256": "587740651c5f583b9a5186311a27b7e4f8ad6bf3513ab5062eeaf4740d6cbe46"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-LocalNormalization-RGB-v1.json",
+          "sha256": "76cc4e0f58c02549c5d2cb62c74f4f873f861b0b1263c174229d68be4106f006"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-spaziale-v1.json",
+          "sha256": "632440c0f75e9a4f7d865db2321b53ec7e8ee11260aa34bb431dc2a148a6145b"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-spaziale-PSF-v1.json",
+          "sha256": "8228127b8211b04f1754fd058e97dcad14e49b87164fa42dc48820d94f5904aa"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-LocalNormalization-RGB-v1.json",
+          "sha256": "486cdd2559dfb36650c0074632ec00d6d32a14459a5940ecfee404b16ec21508"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-archivio-autonomo-spaziale-PSF-v1.json",
+          "sha256": "bf69975a0244eecef6c3358f01ff3020b7a7ed1f6a1c9e571c7db21e67e9cb82"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-archivio-autonomo-spaziale-multiscala-v1.json",
+          "sha256": "4e921a4552239e7275bc1e84f8efe4b97cf6a65b2ec2ec6f39cf2e6a6054e8b5"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Diagnostica-flussi-spaziali-LN-v1.json",
+          "sha256": "2a03b712a3146f5bbeb777a2ce94753215290ea85aad11e74e29d963bb2fea6d"
+        }
+      ],
+      "findings": [
+        "Native integration updates owned XDRZ copies and preserves parent files.",
+        "NoNormalization does not imply unit ScaleFactors in generated XDRZ: observed factors1,6.28547,1.25196,8.30377 in this fixture. Downstream drizzle normalization must be traced.",
+        "Fourconsumer integrations:3directreturnscaptured;firstrawoutput recoveredafter incomplete receipt. Completednativecalls not rerun.",
+        "Raw+XNML andalready-normalized/no-normalization meansdifferatmost1.1176e-8 underfrozen1e-6 criterion. Onecommonfield,not independently acquiredframes.",
+        "MissingcombinedXNMLwarnsand consumes3of4inputs while returningtrue;inputsetincompleteness isnot detectable frompixelcloseness alone.",
+        "66observedBigInt uint64counterfields preservedbydecimal tagging. Initialexit0/RUNNINGreceipt not admitted ascomplete;defaultJSONrefusal reproduced.",
+        "Raw64bitmean differs7.0839e-9 fromFloat64inputoracle butequals Float32input-rounding/Float64mean over65536pixels;posthoccompatibility,not backendaudit."
+      ],
+      "completeStudy": false,
+      "limitations": [
+        "One noiseless mono development field with correlated affine variants;no independent astronomical/noise validation.",
+        "Constant-affine XNMLconsumer only;spatialcoefficient,geometry,RGB,drizzle,rejection andweighting/uncertainty coverage incomplete.",
+        "Outputpixelintegrity andnative boolean success are not scientificadmission orcomplete datasetconsumption.",
+        "Metadata precision andfloat modelcompatibility do not establish exactinternalalgorithm oruniversalnumericdomains."
+      ],
+      "additionalLocalNormalizationAccounting": {
+        "additionalIntegrationCalls": 12,
+        "directCapturedSuccessfulReturns": 11,
+        "existingOutputRecovered": 1,
+        "missingInputSuccessCasesNotAdmitted": 1,
+        "exactNewIntegrationReopens": 11,
+        "originalInputByteChecks": 12,
+        "taggedBigIntFields": 258,
+        "newIndependentNoiseFields": 0
+      },
+      "nativeCaseAccountingScope": "Prior scoped counts retained;newcase accounting stated separately without inferring olderaggregate.",
+      "newIndependentNoiseFields": 0,
+      "spatialAndRGBAdditionalAccounting": {
+        "additionalIntegrationCalls": 8,
+        "exactOutputReopenProofs": 8,
+        "additionalOriginalByteChecks": 8,
+        "newIndependentNoiseFields": 0
+      },
+      "priorAdditionalAccountingBeforeSpatialRGB": {
+        "additionalIntegrationCalls": 4,
+        "directCapturedSuccessfulReturns": 3,
+        "existingOutputRecovered": 1,
+        "missingInputSuccessCasesNotAdmitted": 1,
+        "exactNewIntegrationReopens": 3,
+        "originalInputByteChecks": 4,
+        "taggedBigIntFields": 66,
+        "newIndependentNoiseFields": 0
+      },
+      "spatialAndRGBEvidenceScope": {
+        "multiscale": [
+          {
+            "configuration": "local_scale_off",
+            "maximumXNMLVsNormalizedDifference": 1.4901161193847656e-08,
+            "frozenTolerance": 1e-06,
+            "withinFrozenTolerance": true
+          },
+          {
+            "configuration": "local_scale_on",
+            "maximumXNMLVsNormalizedDifference": 1.4901161193847656e-08,
+            "frozenTolerance": 1e-06,
+            "withinFrozenTolerance": true
+          }
+        ],
+        "psf": [
+          {
+            "configuration": "local_scale_off",
+            "maximumXNMLVsNormalizedDifference": 2.2351741790771484e-08,
+            "frozenTolerance": 1e-06,
+            "withinFrozenTolerance": true
+          },
+          {
+            "configuration": "local_scale_on",
+            "maximumXNMLVsNormalizedDifference": 1.4901161193847656e-08,
+            "frozenTolerance": 1e-06,
+            "withinFrozenTolerance": true
+          }
+        ],
+        "rgbNativeSuccesses": 4,
+        "referenceRecoveryOrConsumerAgreementIsNotScientificAdmission": true
+      }
+    }
+  },
+  "newIndependentNoiseFields": 0,
+  "completeStudy": false
+}

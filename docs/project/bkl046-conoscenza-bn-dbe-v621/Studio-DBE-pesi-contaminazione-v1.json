@@ -1,0 +1,169 @@
+{
+  "build": 1706,
+  "attempts": 12,
+  "successfulModels": 12,
+  "checks": [
+    {
+      "caseID": "clean_s0_weighted",
+      "skyRMSE": 8.078463069587685e-17,
+      "maximumSkyError": 3.7470027081099033e-16,
+      "contaminatedCoordinateValue": 0.12000000000000004,
+      "modelMin": 0.12000000000000001,
+      "modelMax": 0.12000000000000037
+    },
+    {
+      "caseID": "clean_s0_ignored",
+      "skyRMSE": 8.078463069587685e-17,
+      "maximumSkyError": 3.7470027081099033e-16,
+      "contaminatedCoordinateValue": 0.12000000000000004,
+      "modelMin": 0.12000000000000001,
+      "modelMax": 0.12000000000000037
+    },
+    {
+      "caseID": "clean_s025_weighted",
+      "skyRMSE": 8.489434553867243e-17,
+      "maximumSkyError": 3.7470027081099033e-16,
+      "contaminatedCoordinateValue": 0.12000000000000005,
+      "modelMin": 0.12000000000000001,
+      "modelMax": 0.12000000000000037
+    },
+    {
+      "caseID": "clean_s025_ignored",
+      "skyRMSE": 7.669349133316679e-17,
+      "maximumSkyError": 2.914335439641036e-16,
+      "contaminatedCoordinateValue": 0.12000000000000004,
+      "modelMin": 0.12000000000000002,
+      "modelMax": 0.12000000000000029
+    },
+    {
+      "caseID": "clean_s1_weighted",
+      "skyRMSE": 7.232107994282685e-17,
+      "maximumSkyError": 3.191891195797325e-16,
+      "contaminatedCoordinateValue": 0.12000000000000004,
+      "modelMin": 0.12000000000000001,
+      "modelMax": 0.12000000000000031
+    },
+    {
+      "caseID": "clean_s1_ignored",
+      "skyRMSE": 7.329816123423752e-17,
+      "maximumSkyError": 2.3592239273284576e-16,
+      "contaminatedCoordinateValue": 0.12000000000000005,
+      "modelMin": 0.12000000000000001,
+      "modelMax": 0.12000000000000023
+    },
+    {
+      "caseID": "contaminated_s0_weighted",
+      "skyRMSE": 0.017026109979673118,
+      "maximumSkyError": 0.08000000000000002,
+      "contaminatedCoordinateValue": 0.2,
+      "modelMin": 0.09797351430599503,
+      "modelMax": 0.2
+    },
+    {
+      "caseID": "contaminated_s0_ignored",
+      "skyRMSE": 0.017026109979673118,
+      "maximumSkyError": 0.08000000000000002,
+      "contaminatedCoordinateValue": 0.2,
+      "modelMin": 0.09797351430599503,
+      "modelMax": 0.2
+    },
+    {
+      "caseID": "contaminated_s025_weighted",
+      "skyRMSE": 0.0012826803354116794,
+      "maximumSkyError": 0.005838363021220816,
+      "contaminatedCoordinateValue": 0.1258383630212208,
+      "modelMin": 0.11817475184075858,
+      "modelMax": 0.1258383630212208
+    },
+    {
+      "caseID": "contaminated_s025_ignored",
+      "skyRMSE": 0.010993559951241778,
+      "maximumSkyError": 0.04197348860356909,
+      "contaminatedCoordinateValue": 0.16197348860356908,
+      "modelMin": 0.10451220730824806,
+      "modelMax": 0.16197348860356908
+    },
+    {
+      "caseID": "contaminated_s1_weighted",
+      "skyRMSE": 0.0004179041083485282,
+      "maximumSkyError": 0.0017725129006745943,
+      "contaminatedCoordinateValue": 0.12177251290067459,
+      "modelMin": 0.11935350545811661,
+      "modelMax": 0.12177251290067459
+    },
+    {
+      "caseID": "contaminated_s1_ignored",
+      "skyRMSE": 0.007874071043773594,
+      "maximumSkyError": 0.02359270862970278,
+      "contaminatedCoordinateValue": 0.14359270862970278,
+      "modelMin": 0.11545641003224222,
+      "modelMax": 0.14359270862970278
+    }
+  ],
+  "contaminationPairs": [
+    {
+      "smoothingLabel": "s0",
+      "weightMode": "weighted",
+      "maximumPairedChange": 0.07999999999999997,
+      "RMSPairedChange": 0.017026109979673115,
+      "changeAtContaminatedPoint": 0.07999999999999997
+    },
+    {
+      "smoothingLabel": "s0",
+      "weightMode": "ignored",
+      "maximumPairedChange": 0.07999999999999997,
+      "RMSPairedChange": 0.017026109979673115,
+      "changeAtContaminatedPoint": 0.07999999999999997
+    },
+    {
+      "smoothingLabel": "s025",
+      "weightMode": "weighted",
+      "maximumPairedChange": 0.0058383630212207605,
+      "RMSPairedChange": 0.001282680335411675,
+      "changeAtContaminatedPoint": 0.0058383630212207605
+    },
+    {
+      "smoothingLabel": "s025",
+      "weightMode": "ignored",
+      "maximumPairedChange": 0.041973488603569045,
+      "RMSPairedChange": 0.01099355995124176,
+      "changeAtContaminatedPoint": 0.041973488603569045
+    },
+    {
+      "smoothingLabel": "s1",
+      "weightMode": "weighted",
+      "maximumPairedChange": 0.0017725129006745527,
+      "RMSPairedChange": 0.00041790410834852354,
+      "changeAtContaminatedPoint": 0.0017725129006745527
+    },
+    {
+      "smoothingLabel": "s1",
+      "weightMode": "ignored",
+      "maximumPairedChange": 0.023592708629702724,
+      "RMSPairedChange": 0.007874071043773552,
+      "changeAtContaminatedPoint": 0.023592708629702724
+    }
+  ],
+  "weightComparisons": [
+    {
+      "smoothingLabel": "s0",
+      "maximumWeightedVsIgnoredDifference": 0.0
+    },
+    {
+      "smoothingLabel": "s025",
+      "maximumWeightedVsIgnoredDifference": 0.03613512558234827
+    },
+    {
+      "smoothingLabel": "s1",
+      "maximumWeightedVsIgnoredDifference": 0.021820195729028186
+    }
+  ],
+  "limits": [
+    "One deterministic explicit-data grid; not native image sample extraction",
+    "Weight .05 has not been calibrated as probability or inverse variance",
+    "Lower model error in this fixture does not select a workflow for real masters",
+    "No noise fields or uncertainty coverage tested"
+  ],
+  "newIndependentNoiseFields": 0,
+  "completeStudy": false
+}

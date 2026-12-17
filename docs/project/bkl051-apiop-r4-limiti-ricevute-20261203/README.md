@@ -1,0 +1,7 @@
+# BKL-051 · Perimetro scientifico delle due ricevute API-probe R4
+
+La verifica rilegge le due operazioni storiche con rilascio ordinario R4. Per ciascuna abbina la ricevuta acquisita, il file di ingresso, l’osservazione terminale e le quattro prove grafiche ai rispettivi byte nell’archivio permanente. Controlla il legame con la stessa operazione e prenotazione e rilegge la ricevuta canonica di rilascio con uscita zero del parent. Le copie grafiche di lavoro e quelle conservate come prova coincidono. [Tracciabilità dei sei descrittori](../bkl051-apiop-r4-tracciabilita-20261203/README.md)
+
+Le due operazioni usano PixInsight 1.9.6 build 1719 e file di ingresso distinti. Tolti i dati che identificano la singola operazione, le ricevute riportano lo stesso risultato. Il contratto API ha superato la prova su quattro campioni sintetici per ingresso, con controllo SHA-256 e lettura tramite getter di TypedArray. Le ricevute non attestano un’ammissione scientifica F06 e non registrano pixel astronomici, gain fisico, read noise, controlli qualificati o significatività. Il rilascio R4 attesta la chiusura operativa delle due sonde.
+
+Il verificatore ha prodotto due riscontri uguali. Il registro attivo è rimasto invariato. La rilettura non invoca il codice archiviato, PixInsight o il coordinatore. Per riprodurre usare verifica.py con la radice del runtime storico, la cartella state canonica, il riscontro dettagliato del dossier dei sei descrittori e una directory di uscita vuota. Nessuna chiusura scientifica deriva dal controllo.

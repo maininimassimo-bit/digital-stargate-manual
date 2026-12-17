@@ -1,0 +1,16 @@
+{
+  "schema": "BKL046_GO9433_LOCAL_REGISTRATION_V1",
+  "cohort": "Native archived long and short HST ACS/WFC F606W exposures, two visits and 11 frozen close pairs",
+  "reference": "Repeat exact archived DQ-free 5×5 centroid extraction and deterministic original training/held-out partition before changing any model.",
+  "exclusion": "Exclude all close-pair source ordinals and any registration anchor within 12 pixels of a close-pair centre in predicted long coordinates, from training and scoring. Reject training offsets 1 pixel or more from the training chip median.",
+  "models": [
+    "global chip median",
+    "coordinate-wise median of 24 nearest remaining training anchors in the same chip"
+  ],
+  "metrics": [
+    "per exposure and chip count and P90 held-out radial error",
+    "per pair shift of the local forecast relative to the global fit",
+    "distance to farthest of the 24 local donors"
+  ],
+  "limits": "This is a held-out centroid prediction test on archived observational controls. Derived target shifts are not direct astrometric measurements or scientific acceptance of saturated contrast."
+}

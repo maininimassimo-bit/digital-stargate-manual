@@ -1,0 +1,145 @@
+{
+  "date": "2026-10-13",
+  "status": "FROZEN_BEFORE_NATIVE_WCS_PARSER_CALLER_CHAIN",
+  "sourceSha256": "f17828e28adae24179a942a33c3b539aee9e3143f4f921e6ac1ee62287324c06",
+  "cases": [
+    {
+      "id": "valid_sexagesimal",
+      "keywords": [
+        [
+          "RA",
+          "'12 34 56.7'"
+        ],
+        [
+          "DEC",
+          "'-12 34 56.7'"
+        ]
+      ]
+    },
+    {
+      "id": "leading_RA_with_fallback",
+      "keywords": [
+        [
+          "RA",
+          "'junk 12 34 56.7'"
+        ],
+        [
+          "OBJCTRA",
+          "'01 00 00'"
+        ],
+        [
+          "DEC",
+          "20"
+        ]
+      ]
+    },
+    {
+      "id": "scalar_RA_nan_with_fallback",
+      "keywords": [
+        [
+          "RA",
+          "'junk'"
+        ],
+        [
+          "OBJCTRA",
+          "'01 00 00'"
+        ],
+        [
+          "DEC",
+          "20"
+        ]
+      ]
+    },
+    {
+      "id": "trailing_RA_with_fallback",
+      "keywords": [
+        [
+          "RA",
+          "'12 34 56.7 junk'"
+        ],
+        [
+          "OBJCTRA",
+          "'01 00 00'"
+        ],
+        [
+          "DEC",
+          "20"
+        ]
+      ]
+    },
+    {
+      "id": "empty_DEC_with_fallback",
+      "keywords": [
+        [
+          "RA",
+          "15"
+        ],
+        [
+          "DEC",
+          "'  :  : '"
+        ],
+        [
+          "OBJCTDEC",
+          "'+01 00 00'"
+        ]
+      ]
+    },
+    {
+      "id": "alias_only_valid",
+      "keywords": [
+        [
+          "OBJCTRA",
+          "'01 00 00'"
+        ],
+        [
+          "OBJCTDEC",
+          "'+01 00 00'"
+        ]
+      ]
+    },
+    {
+      "id": "scalar_RA_outside_interval",
+      "keywords": [
+        [
+          "RA",
+          "360.1"
+        ],
+        [
+          "DEC",
+          "20"
+        ]
+      ]
+    },
+    {
+      "id": "XISF_property_precedence",
+      "keywords": [
+        [
+          "RA",
+          "'junk'"
+        ],
+        [
+          "OBJCTRA",
+          "'01 00 00'"
+        ],
+        [
+          "DEC",
+          "20"
+        ]
+      ],
+      "propertyRA": 42
+    }
+  ],
+  "capture": "ActualnativeFITSKeyword/window/WCSKeywords.Read andAstrometricMetadata.ExtractMetadata;finite/null/NaN explicitlytagged. Allownedsynthetic16x16mono zeros,never saved orsolved.",
+  "expectedHypotheses": [
+    "PrimaryRA nonfinite mayblockvalidalias fallback because !==null;recordnotassume recovery.",
+    "ValidsexagesimalRA hoursmultiplied15;DECdegrees;aliasonly fallbackworks.",
+    "NativeXISF RAproperty42 dominatesmalformedFITShints."
+  ],
+  "limits": [
+    "No actualFITS/XISFdecode,settings,astrometricnumericalsolve orcamera/celestialaccuracy.",
+    "Malformedinput handling measured;solver/UIcalleradmission remainsseparate.",
+    "No independentnoise fields;windows aredeterministicsoftwarefixtures."
+  ],
+  "activatedInPortal": false,
+  "newIndependentNoiseFields": 0
+}

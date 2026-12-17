@@ -1,0 +1,494 @@
+{
+  "schema": "BKL046_N11B_T30_FLAT_FIELD_EXPOSURE_COMPARISON_V1",
+  "fiberDiameterArcsec": 1.2024,
+  "annulusArcsec": [
+    1.4,
+    2.1
+  ],
+  "exposures": {
+    "j8dj01x9q_flc.fits": {
+      "visit": "01",
+      "filter": "f658n",
+      "exposureSeconds": 348.0,
+      "chip": 2,
+      "photflam": 1.9722966e-18,
+      "detectorAreaArcsec2": 0.0024896317052809144,
+      "newCalVersion": "10.4.1 (08-Aug-2025)",
+      "oldHlaProvenance": {
+        "mdrizsky": 0.8168856203556167,
+        "calVersion": "8.3.5 (21-Oct-2016)"
+      }
+    },
+    "j8dj01xbq_flc.fits": {
+      "visit": "01",
+      "filter": "f658n",
+      "exposureSeconds": 465.0,
+      "chip": 2,
+      "photflam": 1.9722966e-18,
+      "detectorAreaArcsec2": 0.0024896121466962775,
+      "newCalVersion": "10.4.1 (08-Aug-2025)",
+      "oldHlaProvenance": {
+        "mdrizsky": 0.0,
+        "calVersion": "8.3.5 (21-Oct-2016)"
+      }
+    },
+    "j8dj01xgq_flc.fits": {
+      "visit": "01",
+      "filter": "f660n",
+      "exposureSeconds": 348.0,
+      "chip": 2,
+      "photflam": 5.1559805e-18,
+      "detectorAreaArcsec2": 0.002488919739719919,
+      "newCalVersion": "10.4.1 (08-Aug-2025)",
+      "oldHlaProvenance": {
+        "mdrizsky": 0.01834893599152589,
+        "calVersion": "8.3.5 (21-Oct-2016)"
+      }
+    },
+    "j8dj01xiq_flc.fits": {
+      "visit": "01",
+      "filter": "f660n",
+      "exposureSeconds": 465.0,
+      "chip": 2,
+      "photflam": 5.1559805e-18,
+      "detectorAreaArcsec2": 0.0024889224370128376,
+      "newCalVersion": "10.4.1 (08-Aug-2025)",
+      "oldHlaProvenance": {
+        "mdrizsky": 0.0,
+        "calVersion": "8.3.5 (21-Oct-2016)"
+      }
+    },
+    "j8dj02ekq_flc.fits": {
+      "visit": "02",
+      "filter": "f658n",
+      "exposureSeconds": 348.0,
+      "chip": 2,
+      "photflam": 1.9687056e-18,
+      "detectorAreaArcsec2": 0.002337158280077485,
+      "newCalVersion": "10.4.1 (08-Aug-2025)",
+      "oldHlaProvenance": {
+        "mdrizsky": 0.5176477432251044,
+        "calVersion": "8.3.5 (21-Oct-2016)"
+      }
+    },
+    "j8dj02eoq_flc.fits": {
+      "visit": "02",
+      "filter": "f658n",
+      "exposureSeconds": 465.0,
+      "chip": 2,
+      "photflam": 1.9687058e-18,
+      "detectorAreaArcsec2": 0.0023371491417600305,
+      "newCalVersion": "10.4.1 (08-Aug-2025)",
+      "oldHlaProvenance": {
+        "mdrizsky": 0.0,
+        "calVersion": "8.3.5 (21-Oct-2016)"
+      }
+    },
+    "j8dj02etq_flc.fits": {
+      "visit": "02",
+      "filter": "f660n",
+      "exposureSeconds": 348.0,
+      "chip": 2,
+      "photflam": 5.1465871e-18,
+      "detectorAreaArcsec2": 0.002336838701024495,
+      "newCalVersion": "10.4.1 (08-Aug-2025)",
+      "oldHlaProvenance": {
+        "mdrizsky": 0.0,
+        "calVersion": "8.3.5 (21-Oct-2016)"
+      }
+    },
+    "j8dj02exq_flc.fits": {
+      "visit": "02",
+      "filter": "f660n",
+      "exposureSeconds": 465.0,
+      "chip": 2,
+      "photflam": 5.1465871e-18,
+      "detectorAreaArcsec2": 0.002336811594560884,
+      "newCalVersion": "10.4.1 (08-Aug-2025)",
+      "oldHlaProvenance": {
+        "mdrizsky": 0.1993727311491992,
+        "calVersion": "8.3.5 (21-Oct-2016)"
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "filter": "f658n",
+      "seeing": 0.6,
+      "supportThreshold": 0.95,
+      "coverage": [
+        0.981859410430839,
+        0.9138491547464239
+      ],
+      "exposureValues": {
+        "j8dj01x9q_flc.fits": {
+          "apertureMean": 5.243624013310164e-16,
+          "annularMedian": 5.028814470503348e-16,
+          "contrast": 2.1480954280681553e-17
+        },
+        "j8dj01xbq_flc.fits": {
+          "apertureMean": 5.183657629142901e-16,
+          "annularMedian": 4.986254269694757e-16,
+          "contrast": 1.9740335944814407e-17
+        },
+        "j8dj02ekq_flc.fits": {
+          "apertureMean": 5.545069525292593e-16,
+          "annularMedian": 5.301721338095301e-16,
+          "contrast": 2.43348187197292e-17
+        },
+        "j8dj02eoq_flc.fits": {
+          "apertureMean": 5.548681287910054e-16,
+          "annularMedian": 5.328778806612692e-16,
+          "contrast": 2.1990248129736166e-17
+        }
+      },
+      "visitMeans": {
+        "01": {
+          "apertureMean": 5.213640821226532e-16,
+          "annularMedian": 5.007534370099052e-16,
+          "contrast": 2.061064511274798e-17
+        },
+        "02": {
+          "apertureMean": 5.546875406601324e-16,
+          "annularMedian": 5.315250072353997e-16,
+          "contrast": 2.3162533424732684e-17
+        }
+      },
+      "visit02DividedBy01": {
+        "apertureMean": 1.0639159076739768,
+        "annularMedian": 1.0614505422254061,
+        "contrast": 1.1238140920880892
+      },
+      "status": "MEASURED"
+    },
+    {
+      "filter": "f658n",
+      "seeing": 0.6,
+      "supportThreshold": 0.98,
+      "coverage": [
+        0.3197278911564626,
+        0.29843953185955785
+      ],
+      "status": "INCOMPLETE_COMMON_SUPPORT"
+    },
+    {
+      "filter": "f658n",
+      "seeing": 0.6,
+      "supportThreshold": 0.995,
+      "coverage": [
+        0.0,
+        0.0
+      ],
+      "status": "INCOMPLETE_COMMON_SUPPORT"
+    },
+    {
+      "filter": "f658n",
+      "seeing": 1.0,
+      "supportThreshold": 0.95,
+      "coverage": [
+        1.0,
+        1.0
+      ],
+      "exposureValues": {
+        "j8dj01x9q_flc.fits": {
+          "apertureMean": 5.237247042860441e-16,
+          "annularMedian": 5.027245581179496e-16,
+          "contrast": 2.1000146168094465e-17
+        },
+        "j8dj01xbq_flc.fits": {
+          "apertureMean": 5.181521218187e-16,
+          "annularMedian": 4.98778202025847e-16,
+          "contrast": 1.9373919792853056e-17
+        },
+        "j8dj02ekq_flc.fits": {
+          "apertureMean": 5.530224601118334e-16,
+          "annularMedian": 5.30240074451811e-16,
+          "contrast": 2.278238566002238e-17
+        },
+        "j8dj02eoq_flc.fits": {
+          "apertureMean": 5.539984143584595e-16,
+          "annularMedian": 5.33114162384537e-16,
+          "contrast": 2.0884251973922447e-17
+        }
+      },
+      "visitMeans": {
+        "01": {
+          "apertureMean": 5.209384130523721e-16,
+          "annularMedian": 5.007513800718983e-16,
+          "contrast": 2.018703298047376e-17
+        },
+        "02": {
+          "apertureMean": 5.535104372351464e-16,
+          "annularMedian": 5.316771184181741e-16,
+          "contrast": 2.1833318816972413e-17
+        }
+      },
+      "visit02DividedBy01": {
+        "apertureMean": 1.0625256716853009,
+        "annularMedian": 1.0617586682274054,
+        "contrast": 1.081551649422233
+      },
+      "status": "MEASURED"
+    },
+    {
+      "filter": "f658n",
+      "seeing": 1.0,
+      "supportThreshold": 0.98,
+      "coverage": [
+        0.3242630385487528,
+        0.2662548764629389
+      ],
+      "status": "INCOMPLETE_COMMON_SUPPORT"
+    },
+    {
+      "filter": "f658n",
+      "seeing": 1.0,
+      "supportThreshold": 0.995,
+      "coverage": [
+        0.0,
+        0.0
+      ],
+      "status": "INCOMPLETE_COMMON_SUPPORT"
+    },
+    {
+      "filter": "f658n",
+      "seeing": 1.4,
+      "supportThreshold": 0.95,
+      "coverage": [
+        1.0,
+        1.0
+      ],
+      "exposureValues": {
+        "j8dj01x9q_flc.fits": {
+          "apertureMean": 5.217351700230392e-16,
+          "annularMedian": 5.031909684179164e-16,
+          "contrast": 1.854420160512283e-17
+        },
+        "j8dj01xbq_flc.fits": {
+          "apertureMean": 5.165183407401134e-16,
+          "annularMedian": 4.987208698443822e-16,
+          "contrast": 1.779747089573122e-17
+        },
+        "j8dj02ekq_flc.fits": {
+          "apertureMean": 5.50662902842322e-16,
+          "annularMedian": 5.305674081760064e-16,
+          "contrast": 2.0095494666315578e-17
+        },
+        "j8dj02eoq_flc.fits": {
+          "apertureMean": 5.520831143365641e-16,
+          "annularMedian": 5.329250032897171e-16,
+          "contrast": 1.9158111046846963e-17
+        }
+      },
+      "visitMeans": {
+        "01": {
+          "apertureMean": 5.191267553815764e-16,
+          "annularMedian": 5.009559191311493e-16,
+          "contrast": 1.8170836250427025e-17
+        },
+        "02": {
+          "apertureMean": 5.51373008589443e-16,
+          "annularMedian": 5.317462057328617e-16,
+          "contrast": 1.962680285658127e-17
+        }
+      },
+      "visit02DividedBy01": {
+        "apertureMean": 1.062116338396322,
+        "annularMedian": 1.0614630657625819,
+        "contrast": 1.0801265602798016
+      },
+      "status": "MEASURED"
+    },
+    {
+      "filter": "f658n",
+      "seeing": 1.4,
+      "supportThreshold": 0.98,
+      "coverage": [
+        0.7074829931972789,
+        0.3198959687906372
+      ],
+      "status": "INCOMPLETE_COMMON_SUPPORT"
+    },
+    {
+      "filter": "f658n",
+      "seeing": 1.4,
+      "supportThreshold": 0.995,
+      "coverage": [
+        0.0,
+        0.0
+      ],
+      "status": "INCOMPLETE_COMMON_SUPPORT"
+    },
+    {
+      "filter": "f660n",
+      "seeing": 0.6,
+      "supportThreshold": 0.95,
+      "coverage": [
+        0.8956916099773242,
+        0.7526007802340702
+      ],
+      "status": "INCOMPLETE_COMMON_SUPPORT"
+    },
+    {
+      "filter": "f660n",
+      "seeing": 0.6,
+      "supportThreshold": 0.98,
+      "coverage": [
+        0.07256235827664399,
+        0.12808842652795838
+      ],
+      "status": "INCOMPLETE_COMMON_SUPPORT"
+    },
+    {
+      "filter": "f660n",
+      "seeing": 0.6,
+      "supportThreshold": 0.995,
+      "coverage": [
+        0.0,
+        0.0
+      ],
+      "status": "INCOMPLETE_COMMON_SUPPORT"
+    },
+    {
+      "filter": "f660n",
+      "seeing": 1.0,
+      "supportThreshold": 0.95,
+      "coverage": [
+        1.0,
+        0.9687906371911573
+      ],
+      "exposureValues": {
+        "j8dj01xgq_flc.fits": {
+          "apertureMean": 8.975378070495124e-17,
+          "annularMedian": 8.102647444043584e-17,
+          "contrast": 8.727306264515398e-18
+        },
+        "j8dj01xiq_flc.fits": {
+          "apertureMean": 9.41793403986528e-17,
+          "annularMedian": 8.551521731402592e-17,
+          "contrast": 8.664123084626874e-18
+        },
+        "j8dj02etq_flc.fits": {
+          "apertureMean": 1.7756948212932823e-16,
+          "annularMedian": 1.6193212713811298e-16,
+          "contrast": 1.5637354991215247e-17
+        },
+        "j8dj02exq_flc.fits": {
+          "apertureMean": 1.798167767989026e-16,
+          "annularMedian": 1.6312089901362613e-16,
+          "contrast": 1.6695877785276467e-17
+        }
+      },
+      "visitMeans": {
+        "01": {
+          "apertureMean": 9.196656055180201e-17,
+          "annularMedian": 8.327084587723088e-17,
+          "contrast": 8.695714674571136e-18
+        },
+        "02": {
+          "apertureMean": 1.7869312946411543e-16,
+          "annularMedian": 1.6252651307586956e-16,
+          "contrast": 1.6166616388245857e-17
+        }
+      },
+      "visit02DividedBy01": {
+        "apertureMean": 1.9430228595258048,
+        "annularMedian": 1.9517816993895807,
+        "contrast": 1.8591475218847584
+      },
+      "status": "MEASURED"
+    },
+    {
+      "filter": "f660n",
+      "seeing": 1.0,
+      "supportThreshold": 0.98,
+      "coverage": [
+        0.0,
+        0.028283485045513652
+      ],
+      "status": "INCOMPLETE_COMMON_SUPPORT"
+    },
+    {
+      "filter": "f660n",
+      "seeing": 1.0,
+      "supportThreshold": 0.995,
+      "coverage": [
+        0.0,
+        0.0
+      ],
+      "status": "INCOMPLETE_COMMON_SUPPORT"
+    },
+    {
+      "filter": "f660n",
+      "seeing": 1.4,
+      "supportThreshold": 0.95,
+      "coverage": [
+        1.0,
+        1.0
+      ],
+      "exposureValues": {
+        "j8dj01xgq_flc.fits": {
+          "apertureMean": 8.972142717714733e-17,
+          "annularMedian": 8.145587329546354e-17,
+          "contrast": 8.265553881683795e-18
+        },
+        "j8dj01xiq_flc.fits": {
+          "apertureMean": 9.371654308992846e-17,
+          "annularMedian": 8.489921645266562e-17,
+          "contrast": 8.81732663726284e-18
+        },
+        "j8dj02etq_flc.fits": {
+          "apertureMean": 1.7705183159173e-16,
+          "annularMedian": 1.6167839656552293e-16,
+          "contrast": 1.5373435026207083e-17
+        },
+        "j8dj02exq_flc.fits": {
+          "apertureMean": 1.7867328384907253e-16,
+          "annularMedian": 1.6227176831193657e-16,
+          "contrast": 1.640151553713596e-17
+        }
+      },
+      "visitMeans": {
+        "01": {
+          "apertureMean": 9.171898513353789e-17,
+          "annularMedian": 8.317754487406457e-17,
+          "contrast": 8.541440259473317e-18
+        },
+        "02": {
+          "apertureMean": 1.7786255772040126e-16,
+          "annularMedian": 1.6197508243872973e-16,
+          "contrast": 1.5887475281671522e-17
+        }
+      },
+      "visit02DividedBy01": {
+        "apertureMean": 1.9392120122289074,
+        "annularMedian": 1.9473414691906215,
+        "contrast": 1.860046408923918
+      },
+      "status": "MEASURED"
+    },
+    {
+      "filter": "f660n",
+      "seeing": 1.4,
+      "supportThreshold": 0.98,
+      "coverage": [
+        0.0,
+        0.003250975292587776
+      ],
+      "status": "INCOMPLETE_COMMON_SUPPORT"
+    },
+    {
+      "filter": "f660n",
+      "seeing": 1.4,
+      "supportThreshold": 0.995,
+      "coverage": [
+        0.0,
+        0.0
+      ],
+      "status": "INCOMPLETE_COMMON_SUPPORT"
+    }
+  ],
+  "currentFLCRecalibrated": true,
+  "calibrationOriginEstablished": false,
+  "nativeExecutions": 0
+}

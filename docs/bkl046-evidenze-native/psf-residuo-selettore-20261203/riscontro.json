@@ -1,0 +1,211 @@
+{
+  "adaptiveRule": "Minimum of the larger of the two per-exposure chi2PerPixel values",
+  "fixedModel": "MoffatPoint",
+  "heldout": {
+    "local": {
+      "byChip": {
+        "1": {
+          "adaptive": {
+            "medianSignedLog": 0.0040455133695860915,
+            "p90AbsLog": 0.045745888124517534
+          },
+          "adaptiveHigherAbsError": 41,
+          "adaptiveLowerAbsError": 96,
+          "count": 395,
+          "fixed": {
+            "medianSignedLog": 0.011803701095761185,
+            "p90AbsLog": 0.05025944530088152
+          },
+          "sameAbsError": 258,
+          "selectedModels": {
+            "MoffatEllipticIntegrated": 137,
+            "MoffatPoint": 258
+          }
+        },
+        "2": {
+          "adaptive": {
+            "medianSignedLog": -0.014267658702130996,
+            "p90AbsLog": 0.048594424347781696
+          },
+          "adaptiveHigherAbsError": 47,
+          "adaptiveLowerAbsError": 172,
+          "count": 341,
+          "fixed": {
+            "medianSignedLog": -0.017587131342520688,
+            "p90AbsLog": 0.05362917375553958
+          },
+          "sameAbsError": 122,
+          "selectedModels": {
+            "MoffatEllipticIntegrated": 219,
+            "MoffatPoint": 122
+          }
+        }
+      },
+      "combined": {
+        "adaptive": {
+          "medianSignedLog": -0.00258824544499418,
+          "p90AbsLog": 0.047245761226870436
+        },
+        "adaptiveHigherAbsError": 88,
+        "adaptiveLowerAbsError": 268,
+        "count": 736,
+        "fixed": {
+          "medianSignedLog": -0.001196478697361174,
+          "p90AbsLog": 0.05158006186058684
+        },
+        "sameAbsError": 380,
+        "selectedModels": {
+          "MoffatEllipticIntegrated": 356,
+          "MoffatPoint": 380
+        }
+      }
+    },
+    "transfer": {
+      "byChip": {
+        "1": {
+          "adaptive": {
+            "medianSignedLog": -0.02141739193208086,
+            "p90AbsLog": 0.058613230315889435
+          },
+          "adaptiveHigherAbsError": 6,
+          "adaptiveLowerAbsError": 6,
+          "count": 395,
+          "fixed": {
+            "medianSignedLog": -0.021264531950286814,
+            "p90AbsLog": 0.05912351968331358
+          },
+          "sameAbsError": 383,
+          "selectedModels": {
+            "MoffatEllipticIntegrated": 11,
+            "MoffatIntegrated": 1,
+            "MoffatPoint": 383
+          }
+        },
+        "2": {
+          "adaptive": {
+            "medianSignedLog": -0.05161539275708009,
+            "p90AbsLog": 0.08640602069753438
+          },
+          "adaptiveHigherAbsError": 9,
+          "adaptiveLowerAbsError": 5,
+          "count": 341,
+          "fixed": {
+            "medianSignedLog": -0.05041613945935922,
+            "p90AbsLog": 0.08640602069753438
+          },
+          "sameAbsError": 327,
+          "selectedModels": {
+            "MoffatEllipticIntegrated": 12,
+            "MoffatIntegrated": 2,
+            "MoffatPoint": 327
+          }
+        }
+      },
+      "combined": {
+        "adaptive": {
+          "medianSignedLog": -0.03327647806060522,
+          "p90AbsLog": 0.07629676513205721
+        },
+        "adaptiveHigherAbsError": 15,
+        "adaptiveLowerAbsError": 11,
+        "count": 736,
+        "fixed": {
+          "medianSignedLog": -0.033059222184145434,
+          "p90AbsLog": 0.07629676513205721
+        },
+        "sameAbsError": 710,
+        "selectedModels": {
+          "MoffatEllipticIntegrated": 23,
+          "MoffatIntegrated": 3,
+          "MoffatPoint": 710
+        }
+      }
+    }
+  },
+  "heldoutRefusals": {
+    "LONG_CENTROID": 242,
+    "SUPPORT_OR_SATURATION": 5
+  },
+  "newNativeRuns": 0,
+  "schema": "BKL046_PSF_FIT_RESIDUAL_SELECTOR_V1",
+  "scientificClosures": 0,
+  "sourceSha256": {
+    "riscontro.json": "926907987b9009af9a790977defbdd9710b53581413875ea161ac866a4e9096f",
+    "selezione.json": "6c815a33ea37508cc85ed57588f5998229e95479c8e41b24ceb1081b6fc08048",
+    "verifica-campo.json": "7f094328aee738a929a1c208eb90eeab37fbe78c6b46ed6204bcd7f393ac8c7b"
+  },
+  "tieRule": "Lexical model name",
+  "training": {
+    "byChip": {
+      "1": {
+        "adaptive": {
+          "medianSignedLog": 0.005323722449473219,
+          "p90AbsLog": 0.0708695281270212
+        },
+        "adaptiveHigherAbsError": 57,
+        "adaptiveLowerAbsError": 132,
+        "count": 383,
+        "fixed": {
+          "medianSignedLog": 0.00880724682727933,
+          "p90AbsLog": 0.07235011452422152
+        },
+        "sameAbsError": 194,
+        "selectedModels": {
+          "GaussianIntegrated": 1,
+          "GaussianPoint": 1,
+          "MoffatEllipticIntegrated": 155,
+          "MoffatIntegrated": 32,
+          "MoffatPoint": 194
+        }
+      },
+      "2": {
+        "adaptive": {
+          "medianSignedLog": -0.006720653957127631,
+          "p90AbsLog": 0.06894614892298344
+        },
+        "adaptiveHigherAbsError": 27,
+        "adaptiveLowerAbsError": 51,
+        "count": 294,
+        "fixed": {
+          "medianSignedLog": -0.006558085222468543,
+          "p90AbsLog": 0.06894614892298344
+        },
+        "sameAbsError": 216,
+        "selectedModels": {
+          "GaussianPoint": 3,
+          "MoffatEllipticIntegrated": 73,
+          "MoffatIntegrated": 2,
+          "MoffatPoint": 216
+        }
+      }
+    },
+    "combined": {
+      "adaptive": {
+        "medianSignedLog": 0.0004074684719441383,
+        "p90AbsLog": 0.07076453613199944
+      },
+      "adaptiveHigherAbsError": 84,
+      "adaptiveLowerAbsError": 183,
+      "count": 677,
+      "fixed": {
+        "medianSignedLog": 0.001800091942433808,
+        "p90AbsLog": 0.07103037367897524
+      },
+      "sameAbsError": 410,
+      "selectedModels": {
+        "GaussianIntegrated": 1,
+        "GaussianPoint": 4,
+        "MoffatEllipticIntegrated": 228,
+        "MoffatIntegrated": 34,
+        "MoffatPoint": 410
+      }
+    }
+  },
+  "trainingScores": {
+    "GaussianIntegrated": 0.08767608629823717,
+    "GaussianPoint": 0.08494541801599925,
+    "MoffatEllipticIntegrated": 0.07193491790257833,
+    "MoffatIntegrated": 0.07247779720509724,
+    "MoffatPoint": 0.07064813172360249
+  }
+}

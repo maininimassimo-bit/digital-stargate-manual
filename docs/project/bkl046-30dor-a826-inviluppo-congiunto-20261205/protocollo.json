@@ -1,0 +1,9 @@
+{
+  "schema": "BKL046_A826_JOINT_CENTRAL_CHANNEL_ENVELOPE_V1",
+  "sourceSha256": "75cdc34d2cc6b85d5fb39d704eb4d53a44d6d311f735145a51db57d32aa84977",
+  "priorReportSha256": "c6b700ec69889d584ebdd1867013614fcecbcaefc3fb3b91b6ad1fbfde53eeb1",
+  "geometry": "Reuse the archived final grid, four prior exposures, both spatial samplers and frozen apertures.",
+  "tolerance": 0.05,
+  "conditions": "Test both side distances on the same spaxel and require one common central value. Within each channel allow an independent convex mix of valid archival exposures. As a secondary check, require the central flux of the final cube to be reproduced unaltered within the same numerical tolerance.",
+  "scope": "Necessary convex compatibility on already reconstructed archival voxels. No estimates of the actual drizzle weights or causal attribution."
+}

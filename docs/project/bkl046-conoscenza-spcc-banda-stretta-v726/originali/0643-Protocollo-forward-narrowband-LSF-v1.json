@@ -1,0 +1,41 @@
+{
+  "status": "FROZEN_BEFORE_SYNTHETIC_LSF_EXPERIMENT",
+  "sourceQualification": {
+    "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\spcc-narrowband-forward-quadrature-v1\\Source-Gaia-XPSP-Appendix-B-v1.json",
+    "sha256": "c140afebfff2db21a497be01eea35211187904f2f8a461c3701a59382729a7e5"
+  },
+  "purpose": "Distinguish exact quadrature from conservation of narrow spectral feature flux using a fully declared synthetic convolution model. No SPCC native execution.",
+  "continuumPhotonDensity": 1.0,
+  "lineIntegratedFluxCases": [
+    1.0,
+    -0.2
+  ],
+  "lineIntrinsicSigmaNm": 0.2,
+  "lineOffsetsNm": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "passbandCenterRelativeNm": 0.0,
+  "passbandWidthNm": 3.0,
+  "assumedGaussianLSFFWHMNm": 8.4,
+  "LSFQualification": "8.4 nm is the Halpha FWHM used in the cited primary paper experiment; Gaussian shape is our toy assumption. Not a per-source measured Gaia or PixInsight LSF.",
+  "oracle": "Analytic Gaussian integral via erf; convolved sigma is sqrt(intrinsic_sigma^2 + lsf_sigma^2). Constant continuum over infinite domain stays 1.",
+  "independentNumerics": "Composite Simpson on [-1.5,1.5], 10000 subintervals, direct density integration.",
+  "toleranceAbsoluteFlux": 1e-10,
+  "preregisteredChecks": [
+    "All densities nonnegative for all specified emission/absorption cases.",
+    "Numeric integral agrees with analytic Gaussian CDF within tolerance.",
+    "Continuum passband flux exactly 3 in analytic model.",
+    "Convolution preserves total line area over infinite domain; finite narrow band can lose line area."
+  ],
+  "nativeAttempts": 0,
+  "newIndependentNoiseImages": 0,
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "limits": [
+    "Artificial line and Gaussian LSF; not physical validation of the 673 catalog stars.",
+    "No prediction of actual SPCC color gains or internal implementation.",
+    "Do not extrapolate a toy attenuation factor to nebular emission ratios or all HOO calibration."
+  ]
+}

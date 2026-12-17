@@ -1,0 +1,32 @@
+{
+  "host": "DSG-SHARED",
+  "cases": [
+    {
+      "sequence": 1,
+      "case": "valid",
+      "signatures": 4,
+      "installRefused": true
+    },
+    {
+      "sequence": 1,
+      "case": "wrongSigner",
+      "refused": true,
+      "repinnedPublication": true
+    },
+    {
+      "sequence": 2,
+      "case": "valid",
+      "signatures": 4,
+      "installRefused": true
+    },
+    {
+      "sequence": 2,
+      "case": "wrongSigner",
+      "refused": true,
+      "repinnedPublication": true
+    }
+  ],
+  "protectedTargetExists": false,
+  "installationPerformed": false,
+  "admissionRequested": false
+}

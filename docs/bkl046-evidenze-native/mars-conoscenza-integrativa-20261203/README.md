@@ -1,0 +1,7 @@
+# BKL-046 · Aggiornamento del file di conoscenza MARS
+
+Il manifest lega 14 riscontri a un commit preciso. Ogni riscontro è stato riletto e confrontato byte per byte con la copia sul disco H fisico. Questo aggiornamento scientifico lascia aperte le sette famiglie.
+
+- **Riconciliazione v334.** La disposizione storica è autentica e scaduta. Le firme ARB e RQ del soggetto conservato restano verificabili. Il registro su DSG-Shared trattiene la stessa prenotazione, con record di acquisizione e del processo originale riletti e senza ricevuta di rilascio. Serve un nuovo emittente attestato per la disposizione MARS, poi l’installazione protetta. [Passaggio all’emittente](../mars-v334-passaggio-emittente-20261203/README.md)
+- **Qualifica nativa sequenza 1.** La candidata v12 è già revisionata per la sola prova senza dati. Il sorgente del testimone passa alla direttiva v8. Restano da osservare il marker della console, l’uscita del processo originale e il rilascio ordinario R4 con la prenotazione della nuova prova. [Candidata v12](../mars-v12-motore-20261203/README.md)
+- **Testimone FITS.** Il verificatore offline distingue checksum, pixel, WCS e legame alla ricevuta. La candidata per aggiungere le card assenti preserva tutte le altre card e i blocchi dati. Il fascicolo di prova è stato conservato e riletto su H fisico e O su K. La catena nativa e il comportamento del writer richiedono ancora un collaudo ammesso da R4. [Fascicolo sui volumi di progetto](../mars-fits-archivio-doppio-volume-20261203/README.md)

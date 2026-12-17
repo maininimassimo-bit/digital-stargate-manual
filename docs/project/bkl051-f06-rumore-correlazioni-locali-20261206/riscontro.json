@@ -1,0 +1,4695 @@
+{
+  "schema": "BKL051_F06_FLAT_LOCAL_COVARIANCE_V1",
+  "axesReportSha256": "80d218df02c905bb1bcdea41118c1d153b251f913cdca9d8d163746f43f1b2e0",
+  "headerReaderSha256": "15899b4e72417c2b2a4fd192328e99d8e9aa9b55fbbe61bbc1a447974f603754",
+  "verifiedFileCount": 56,
+  "pairCount": 28,
+  "method": "Scaled differences, centered with full row and column means removed",
+  "whiteReferenceAccountsForProjection": true,
+  "pairsAreHistoricalOnly": true,
+  "matchDarksUsed": false,
+  "physicalGainQualified": false,
+  "canonicalAdmission": false,
+  "filters": [
+    {
+      "filter": "Blu",
+      "groups": [
+        {
+          "date": "2026-03-22",
+          "exposureSeconds": "2.52041",
+          "cases": [
+            {
+              "inputRefs": [
+                "CAL-021",
+                "CAL-023"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 237268.681673812,
+              "lag": {
+                "0,1": {
+                  "observed": 0.003865630030124717,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.00422913421042279,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.0012122617747532748,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0008487575944552014,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0016141325801636377,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0012506283998655644,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.000653813198794756,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0002903090184966826,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.00016003802350349065,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.00020346615679458276,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.0007928883157815554,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0003297109188385262,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.0005117659054664891,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -4.85885085234599e-05,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.0011710575162539448,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0007078801193109157,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.0005422807501048048,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -7.910335316177561e-05,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.0007821699130081367,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00031899251606510757,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": -0.000576666855218645,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.0005768352221386534,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": -0.0007400950124623293,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.0007402633793823377,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0018701404962922,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0026983783245684
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0041288624134885,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0049589663900955
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 0.9995737784790496,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0020548786434824
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 0.9993194921572803,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.0017999522150702
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9947670780983406,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 1.000538166069782
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9943631656927518,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 1.0001318389646607
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9917738531057668,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 1.0041448895301341
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9986056071035815,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 1.0110612808310324
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-022",
+                "CAL-020"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 236755.8659028922,
+              "lag": {
+                "0,1": {
+                  "observed": 0.00364801128729122,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.004011515467589293,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.001377583996302207,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0010140798160041334,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0012595767736196545,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0008960725933215811,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.0008399997975043124,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.000476495617206239,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.0012332434170162557,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0008697392367181823,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.0007070922952990467,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00024391489835601753,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.0007515581010614967,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0002883807041184675,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.0002913918863434472,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00017178551059958197,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.0004051607624810178,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 5.801663446201139e-05,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.0004149756746042846,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 4.8201722338744586e-05,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": 0.0002466465064715379,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.0002464781395515295,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": -8.807257131685746e-05,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -8.824093823686584e-05,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0016372912707736,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0024653366045049
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.005220538253522,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0060515447083764
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 0.9995299952110174,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0020109866984561
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 1.0021856709510368,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.0046732452921687
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 1.0003797072253358,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 1.0061833565643135
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9996894930286524,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 1.0054890663209965
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 1.0001436471943512,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 1.0126190854712278
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.988424781087113,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 1.0007534686988893
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-024",
+                "CAL-025"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 236964.8001813712,
+              "lag": {
+                "0,1": {
+                  "observed": 0.00368906485726219,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.004052569037560264,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.0021430252691467806,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.001779521088848707,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0013045200350064049,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0009410158547083315,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.0008245121219778937,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0004610079416798203,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.0008686477179626873,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0005051435376646139,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -9.21207484424089e-06,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0004539653220987883,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.000246973270963279,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00021620412597975018,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.00016990916071963748,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0002932682362233917,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.0003382335591476996,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00012494383779532956,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": 0.00011863305170024162,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0005818104486432709,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": 0.0003790103019714479,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.00037884193505143953,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": -6.0727636857953285e-05,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -6.0896003777961655e-05,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0037701577742446,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0045999663312215
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.004703472607065,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0055340516085662
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 0.9999344976464445,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0024164931728854
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 1.002954890948365,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.0054443746082824
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9964278979614656,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 1.0022086210904688
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9963880972233414,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 1.0021685178817195
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9833990199661307,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 0.9956655916826476
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9872117423086213,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 0.9995252996075532
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-026",
+                "CAL-027"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 236765.62041053572,
+              "lag": {
+                "0,1": {
+                  "observed": 0.003512396105337986,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0038759002856360593,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.002221148547389185,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0018576443670911113,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0010311771884582873,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0006676730081602139,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": 0.00019534636638775322,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0005588505466858267,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.0003137255245131965,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 4.977865578487692e-05,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.0006464171818027495,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00018323978485972037,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.0001908563610953133,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00027232103584771587,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": 0.00010412582169114957,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0005673032186341787,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.00018443434476788514,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.000278743052175144,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": 4.129916407309677e-05,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0005044765610161259,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": 0.0007969209198971762,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.0007967525529771678,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": -0.00016618138433174536,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.00016634975125175372,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0026388385346332,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0034677118392732
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0042465941898804,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0050767954942503
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 1.0036953793445214,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0061867099739836
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 1.0006327614278356,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.0031164812158684
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 1.0013147124682888,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 1.0071237861901494
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.996929884826165,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 1.0027134485974127
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9881830457639226,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 1.0005092917269567
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9903081094623926,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 1.002660287953448
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-028",
+                "CAL-029"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 237020.0759174732,
+              "lag": {
+                "0,1": {
+                  "observed": 0.0037764539215935796,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.004139958101891653,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.0018199816551427567,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0014564774748446834,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0018160512381346498,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0014525470578365765,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.0005163315460061196,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.00015282736570804622,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -8.91809699177557e-05,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0002743232103803177,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.0002930545892335295,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0001701228077094997,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.00013127242715853165,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00033190496978449755,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.0005437150641525568,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -8.053766720952764e-05,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.0005712397571478056,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0001080623602047764,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.0007608392693037944,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0002976618723607652,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": 0.00037838042686113546,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.0003782120599411271,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": 0.000525262914961617,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.0005250945480416086,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0047779045283547,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.005608546181308
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0039160825595195,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0047460106330035
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 1.0048326708044286,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0073268243711155
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 1.0016722937258153,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.0041585937880888
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9965319301228597,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 1.0023132567888802
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.998706078073838,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 1.0044999462075836
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9926614916285814,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 1.0050436001420777
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9959384226745699,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 1.0083608284343843
+                }
+              }
+            }
+          ],
+          "lagExcessRange": {
+            "0,1": [
+              0.0038759002856360593,
+              0.004052569037560264,
+              0.00422913421042279
+            ],
+            "0,2": [
+              -0.0018576443670911113,
+              -0.0014564774748446834,
+              -0.0008487575944552014
+            ],
+            "0,4": [
+              -0.0014525470578365765,
+              -0.0009410158547083315,
+              -0.0006676730081602139
+            ],
+            "0,8": [
+              -0.000476495617206239,
+              -0.0002903090184966826,
+              0.0005588505466858267
+            ],
+            "0,16": [
+              -0.0008697392367181823,
+              4.977865578487692e-05,
+              0.0002743232103803177
+            ],
+            "1,0": [
+              -0.0003297109188385262,
+              -0.00018323978485972037,
+              0.0004539653220987883
+            ],
+            "2,0": [
+              -0.0002883807041184675,
+              0.00021620412597975018,
+              0.00033190496978449755
+            ],
+            "4,0": [
+              -0.0007078801193109157,
+              0.00017178551059958197,
+              0.0005673032186341787
+            ],
+            "8,0": [
+              -0.0001080623602047764,
+              5.801663446201139e-05,
+              0.000278743052175144
+            ],
+            "16,0": [
+              -0.00031899251606510757,
+              4.8201722338744586e-05,
+              0.0005818104486432709
+            ],
+            "1,1": [
+              -0.0005768352221386534,
+              0.0003782120599411271,
+              0.0007967525529771678
+            ],
+            "2,2": [
+              -0.0007402633793823377,
+              -8.824093823686584e-05,
+              0.0005250945480416086
+            ]
+          },
+          "normalizedBlockVarianceRange": {
+            "2,0": [
+              1.0024653366045049,
+              1.0034677118392732,
+              1.005608546181308
+            ],
+            "2,1": [
+              1.0047460106330035,
+              1.0050767954942503,
+              1.0060515447083764
+            ],
+            "4,0": [
+              1.0020109866984561,
+              1.0024164931728854,
+              1.0073268243711155
+            ],
+            "4,2": [
+              1.0017999522150702,
+              1.0041585937880888,
+              1.0054443746082824
+            ],
+            "8,0": [
+              1.000538166069782,
+              1.0023132567888802,
+              1.0071237861901494
+            ],
+            "8,4": [
+              1.0001318389646607,
+              1.0027134485974127,
+              1.0054890663209965
+            ],
+            "16,0": [
+              0.9956655916826476,
+              1.0041448895301341,
+              1.0126190854712278
+            ],
+            "16,8": [
+              0.9995252996075532,
+              1.002660287953448,
+              1.0110612808310324
+            ]
+          }
+        },
+        {
+          "date": "2026-09-16",
+          "exposureSeconds": "2.32587",
+          "cases": [
+            {
+              "inputRefs": [
+                "CAL-062",
+                "CAL-063"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 237122.3659969403,
+              "lag": {
+                "0,1": {
+                  "observed": 0.004068509188845599,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0044320133691436725,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.0020856333309823747,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0017221291506843012,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0007016992947801377,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.00033819511448206425,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.0002145666511995516,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0001489375290985218,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.00024190538016304248,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.00012159880013503093,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -8.494394401377678e-05,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0003782334529292524,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.0002231949031250892,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00023998249381793998,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.0003686969533434647,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 9.448044359956445e-05,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.00034164747872683524,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00012152991821619394,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.0005660551384396162,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00010287774149658703,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": 0.00016111585095984114,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.00016094748403983278,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": 0.00019988525085638025,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.0001997168839363719,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0031126586156744,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0039419236234894
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0058183572301203,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0066498578963536
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 1.000929525373882,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0034139907164696
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 0.9995196064090115,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.0020005631802271
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9928109737989627,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 0.9985707135359866
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9937334058455126,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 0.9994984256446021
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9845745421740781,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 0.9968557769390376
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9799775880156969,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 0.9922009132300844
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-064",
+                "CAL-060"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 237330.57708825744,
+              "lag": {
+                "0,1": {
+                  "observed": 0.002521238148385115,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0028847423286831883,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.002245840603893019,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0018823364235949457,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0013121572707721141,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0009486530904740407,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.0006344396171445048,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.00027093543684643135,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": 0.00018672961060877446,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0005502337909068478,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": 0.00032166777132822425,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0007848451682712534,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.0015000843585111115,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0010369069615680823,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.000959277941198092,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0004961005442550629,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.00032637823190765443,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00013679916503537475,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.00019002423708741742,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00027315315985561176,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": -0.00021154098150433963,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.000211709348424348,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": 4.4319887855216024e-05,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 4.4151520935207654e-05,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0026844961196193,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0035134071690104
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0033702179821065,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0041996947944292
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 1.0004571514933864,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0029404443293142
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 0.999830440424992,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.0023121687326055
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9939066812153866,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 0.9996727776403532
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9937766004448567,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 0.9995418708320003
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9821243225024856,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 0.9943749940934815
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9743705963696896,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 0.9865239852067541
+                }
+              }
+            }
+          ],
+          "lagExcessRange": {
+            "0,1": [
+              0.0028847423286831883,
+              0.0036583778489134304,
+              0.0044320133691436725
+            ],
+            "0,2": [
+              -0.0018823364235949457,
+              -0.0018022327871396234,
+              -0.0017221291506843012
+            ],
+            "0,4": [
+              -0.0009486530904740407,
+              -0.0006434241024780525,
+              -0.00033819511448206425
+            ],
+            "0,8": [
+              -0.00027093543684643135,
+              -6.099895387395477e-05,
+              0.0001489375290985218
+            ],
+            "0,16": [
+              0.00012159880013503093,
+              0.0003359162955209394,
+              0.0005502337909068478
+            ],
+            "1,0": [
+              0.0003782334529292524,
+              0.0005815393106002529,
+              0.0007848451682712534
+            ],
+            "2,0": [
+              -0.0010369069615680823,
+              -0.00039846223387507115,
+              0.00023998249381793998
+            ],
+            "4,0": [
+              -0.0004961005442550629,
+              -0.0002008100503277492,
+              9.448044359956445e-05
+            ],
+            "8,0": [
+              0.00012152991821619394,
+              0.00012916454162578434,
+              0.00013679916503537475
+            ],
+            "16,0": [
+              -0.00010287774149658703,
+              8.513770917951236e-05,
+              0.00027315315985561176
+            ],
+            "1,1": [
+              -0.000211709348424348,
+              -2.5380932192257608e-05,
+              0.00016094748403983278
+            ],
+            "2,2": [
+              4.4151520935207654e-05,
+              0.00012193420243578977,
+              0.0001997168839363719
+            ]
+          },
+          "normalizedBlockVarianceRange": {
+            "2,0": [
+              1.0035134071690104,
+              1.00372766539625,
+              1.0039419236234894
+            ],
+            "2,1": [
+              1.0041996947944292,
+              1.0054247763453914,
+              1.0066498578963536
+            ],
+            "4,0": [
+              1.0029404443293142,
+              1.003177217522892,
+              1.0034139907164696
+            ],
+            "4,2": [
+              1.0020005631802271,
+              1.0021563659564163,
+              1.0023121687326055
+            ],
+            "8,0": [
+              0.9985707135359866,
+              0.9991217455881699,
+              0.9996727776403532
+            ],
+            "8,4": [
+              0.9994984256446021,
+              0.9995201482383012,
+              0.9995418708320003
+            ],
+            "16,0": [
+              0.9943749940934815,
+              0.9956153855162595,
+              0.9968557769390376
+            ],
+            "16,8": [
+              0.9865239852067541,
+              0.9893624492184192,
+              0.9922009132300844
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "filter": "Green",
+      "groups": [
+        {
+          "date": "2026-03-22",
+          "exposureSeconds": "2.80102",
+          "cases": [
+            {
+              "inputRefs": [
+                "CAL-030",
+                "CAL-031"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 239252.52073529418,
+              "lag": {
+                "0,1": {
+                  "observed": 0.0035286870281298513,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.003892191208427925,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.0026812983010466164,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.002317794120748543,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.001305167143261846,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0009416629629637726,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.00047876617684471887,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.00011526199654664546,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.001029101826032898,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0006655976457348246,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": 2.8689911601802474e-05,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0004918673085448316,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.00010573093767188441,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00035744645927114475,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": 0.0006238091989629184,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0010869865959059477,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.000476128401467419,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -1.2951004524389847e-05,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -8.630230565622018e-05,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.000376875091286809,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": -5.8078624218507337e-05,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -5.8246991138515706e-05,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": -3.456493865319148e-05,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -3.473330557319985e-05,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0036083588227305,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.004438033621841
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0046348398974334,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.005465362160913
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 1.0056725958346786,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0081688342280943
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 0.9996467387734063,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.002128011106116
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9997340960494463,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 1.005533999909735
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 1.0027519263313736,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 1.008569265946677
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9994522397088244,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 1.011919053613158
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9965432894565966,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 1.0089732397597544
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-034",
+                "CAL-037"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 239518.31358302617,
+              "lag": {
+                "0,1": {
+                  "observed": 0.0034869306592010484,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.003850434839499122,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.0014967278235646904,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.001133223643266617,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0015522557144928978,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0011887515341948243,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.0011356921918863915,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0007721880115883181,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.0004901918139865358,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.00012668763368846238,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.0010547590346783404,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0005915816377353113,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.00043541621574922664,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 2.7761181193802537e-05,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.0009241342309553993,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0004609568340123701,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.0014477533854873419,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0009845759885443127,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.00011929643933871584,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0003438809576043133,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": -0.00019864240441037358,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.00019881077133038195,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": -0.00015518108523686702,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.00015534945215687538,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0014998022132087,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0023277338858636
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0036576883139214,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0044874027752897
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 1.0022797308462577,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.004767547612314
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 0.9970189494520308,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 0.9994936992196319
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 1.0020493228941394,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 1.0078626584190749
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9913099061650855,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 0.9970608663345414
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9993158245800887,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 1.011780936890333
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9916295121314559,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 1.003998172565324
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-038",
+                "CAL-039"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 239370.23340104625,
+              "lag": {
+                "0,1": {
+                  "observed": 0.002915334949581784,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0032788391298798577,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.00221067767466264,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0018471734943645663,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0015714188972923717,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0012079147169942982,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.0006479243470555908,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.00028442016675751737,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -9.203110931976988e-05,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0002714730709783035,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": 0.00029701340208424925,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0007601907990272784,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.00046497405767036056,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -1.7966607273313894e-06,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.0008278026702619913,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0003646252733189621,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.0009646634030478224,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0005014860061047932,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": 0.0004920253060669194,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0009552027030099486,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": 3.844519207353423e-05,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 3.827682515352586e-05,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": 7.199260512084e-05,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 7.182423820083163e-05,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0032374710289451,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0040668392181584
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0036128536457114,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.004442531042677
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 1.0015944617104593,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.00408057753017
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 1.0020372037152028,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.004524409538507
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9912214484851924,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 0.9969719666761675
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9941095700936857,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 0.9998767721625125
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9971256273255695,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 1.0095634198895556
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9666359002556882,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 0.9786928137169971
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-035",
+                "CAL-032"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 239425.88521646734,
+              "lag": {
+                "0,1": {
+                  "observed": 0.003737524009475775,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.004101028189773848,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.0019114234478682626,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0015479192675701891,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0005835083855707554,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.00022000420527268198,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.0008157931696939184,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.000452288989395845,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.00020165554762595006,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.00016184863267212335,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.00033811946330888736,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00012505793363414182,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.0007536359068830377,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00029045850994000857,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.0015571033874586374,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0010939259905156083,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.0007040225044970155,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00024084510755398628,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.0006793667285454921,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00021618933160246292,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": 0.0001519166120586799,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.00015174824513867154,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": -0.0006459439285744913,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.0006461122954944998,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0034718896367905,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0043014516179443
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.003938840482187,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0047687873694335
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 1.0015256945275381,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0040116396562278
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 1.0014504540404217,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.003936203463502
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9944816939966169,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 1.0002511263274636
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9952935656207273,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 1.0010676364912017
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9845583544706682,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 0.9968393873159381
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9754286831243205,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 0.9875952695473962
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-036",
+                "CAL-033"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 239790.0118712637,
+              "lag": {
+                "0,1": {
+                  "observed": 0.003312995540449647,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0036764997207477204,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.002286895742584144,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0019233915622860706,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0005480399094912285,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.00018453572919315507,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.00032623082629299637,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 3.7273354005077036e-05,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.00046561051898490023,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.00010210633868682682,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.0009765043786674886,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0005133269817244595,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.0008592831653296605,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00039610576838663134,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.001204537793532756,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0007413603965897269,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.000924627182991852,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0004614497860488229,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.0005699418496918173,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00010676445274878808,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": 0.0007634321526128473,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.0007632637856928388,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": 0.0002599992943927506,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.0002598309274727422,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0016549452493106,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0024830051774412
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0045438228186279,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0053742698391364
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 0.9998508798927995,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0023326678667548
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 0.998584349745493,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.0010629850701485
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9907157199359734,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 0.9964633041698329
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9909335082624257,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 0.9966822848066271
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9732619586292901,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 0.9854020842264206
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.976491500916436,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 0.9886713439360661
+                }
+              }
+            }
+          ],
+          "lagExcessRange": {
+            "0,1": [
+              0.0032788391298798577,
+              0.003850434839499122,
+              0.004101028189773848
+            ],
+            "0,2": [
+              -0.002317794120748543,
+              -0.0018471734943645663,
+              -0.001133223643266617
+            ],
+            "0,4": [
+              -0.0012079147169942982,
+              -0.0009416629629637726,
+              -0.00018453572919315507
+            ],
+            "0,8": [
+              -0.0007721880115883181,
+              -0.00028442016675751737,
+              3.7273354005077036e-05
+            ],
+            "0,16": [
+              -0.0006655976457348246,
+              -0.00010210633868682682,
+              0.0002714730709783035
+            ],
+            "1,0": [
+              -0.0005915816377353113,
+              0.00012505793363414182,
+              0.0007601907990272784
+            ],
+            "2,0": [
+              -0.00039610576838663134,
+              -1.7966607273313894e-06,
+              0.00035744645927114475
+            ],
+            "4,0": [
+              -0.0010939259905156083,
+              -0.0004609568340123701,
+              0.0010869865959059477
+            ],
+            "8,0": [
+              -0.0009845759885443127,
+              -0.0004614497860488229,
+              -1.2951004524389847e-05
+            ],
+            "16,0": [
+              -0.00021618933160246292,
+              0.0003438809576043133,
+              0.0009552027030099486
+            ],
+            "1,1": [
+              -0.00019881077133038195,
+              3.827682515352586e-05,
+              0.0007632637856928388
+            ],
+            "2,2": [
+              -0.0006461122954944998,
+              -3.473330557319985e-05,
+              0.0002598309274727422
+            ]
+          },
+          "normalizedBlockVarianceRange": {
+            "2,0": [
+              1.0023277338858636,
+              1.0040668392181584,
+              1.004438033621841
+            ],
+            "2,1": [
+              1.004442531042677,
+              1.0047687873694335,
+              1.005465362160913
+            ],
+            "4,0": [
+              1.0023326678667548,
+              1.00408057753017,
+              1.0081688342280943
+            ],
+            "4,2": [
+              0.9994936992196319,
+              1.002128011106116,
+              1.004524409538507
+            ],
+            "8,0": [
+              0.9964633041698329,
+              1.0002511263274636,
+              1.0078626584190749
+            ],
+            "8,4": [
+              0.9966822848066271,
+              0.9998767721625125,
+              1.008569265946677
+            ],
+            "16,0": [
+              0.9854020842264206,
+              1.0095634198895556,
+              1.011919053613158
+            ],
+            "16,8": [
+              0.9786928137169971,
+              0.9886713439360661,
+              1.0089732397597544
+            ]
+          }
+        },
+        {
+          "date": "2026-09-16",
+          "exposureSeconds": "2.725",
+          "cases": [
+            {
+              "inputRefs": [
+                "CAL-069",
+                "CAL-065"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 245166.3576154702,
+              "lag": {
+                "0,1": {
+                  "observed": 0.003215749624829676,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0035792538051277493,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.0014029090092882877,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0010394048289902144,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0011279111582741432,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0007644069779760698,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.00042127338420916324,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -5.776920391108983e-05,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.0006293676752676717,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.00026586349496959827,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.0005351538565583342,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -7.197645961530498e-05,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": 0.00030654016661779286,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.000769717563560822,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.0003248305340185362,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00013834686292449295,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.0002771712039780245,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00018600619296500466,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.0007396203535172137,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00027644295657418456,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": 0.0004487266391847672,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.00044855827226475886,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": -0.00027987299925845313,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.0002800413661784615,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0016849583380478,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0025130430777527
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0039951397709699,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.004825133200314
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 1.0011043517164244,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0035892510056368
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 1.0021782872043017,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.0046658432178728
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9973825594049162,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 1.0031688209511975
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9991572322693664,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 1.0049537177176293
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 1.0134294533101422,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 1.02607061403561
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9862095936436184,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 0.9985106510760275
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-066",
+                "CAL-067"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 244722.68308786026,
+              "lag": {
+                "0,1": {
+                  "observed": 0.0034118251825241315,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.003775329362822205,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.002495637785156568,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0021321336048584945,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0018942558569053183,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.001530751676607245,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.0006940044120705684,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.00033050023177249503,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": 0.0006601390582594771,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0010236432385575505,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.0006714612083317027,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00020828381138867356,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": 0.00015099385413862494,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0006141712510816541,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.0009697184065572459,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0005065410096142168,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.0003387220506544895,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00012445534628853966,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.00043217046093218744,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 3.100693601084173e-05,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": 0.00011526258054228771,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.00011509421362227934,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": 0.00038276136605082725,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.0003825929991308189,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0017043513607222,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0025324521324799
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0035566410263237,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0043862719528405
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 1.0029102239242536,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0053996056738188
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 1.0021647586277562,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.004652281061382
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 1.000263903767786,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 1.0060668812792017
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9983491306498787,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 1.0041409279978841
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9850702020487765,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 0.9973576194997836
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9854770662574791,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 0.9977689868273939
+                }
+              }
+            }
+          ],
+          "lagExcessRange": {
+            "0,1": [
+              0.0035792538051277493,
+              0.003677291583974977,
+              0.003775329362822205
+            ],
+            "0,2": [
+              -0.0021321336048584945,
+              -0.0015857692169243545,
+              -0.0010394048289902144
+            ],
+            "0,4": [
+              -0.001530751676607245,
+              -0.0011475793272916575,
+              -0.0007644069779760698
+            ],
+            "0,8": [
+              -0.00033050023177249503,
+              -0.00019413471784179243,
+              -5.776920391108983e-05
+            ],
+            "0,16": [
+              -0.00026586349496959827,
+              0.00037888987179397613,
+              0.0010236432385575505
+            ],
+            "1,0": [
+              -0.00020828381138867356,
+              -0.00014013013550198927,
+              -7.197645961530498e-05
+            ],
+            "2,0": [
+              0.0006141712510816541,
+              0.000691944407321238,
+              0.000769717563560822
+            ],
+            "4,0": [
+              -0.0005065410096142168,
+              -0.0001840970733448619,
+              0.00013834686292449295
+            ],
+            "8,0": [
+              0.00012445534628853966,
+              0.00015523076962677216,
+              0.00018600619296500466
+            ],
+            "16,0": [
+              -0.00027644295657418456,
+              -0.00012271801028167142,
+              3.100693601084173e-05
+            ],
+            "1,1": [
+              0.00011509421362227934,
+              0.0002818262429435191,
+              0.00044855827226475886
+            ],
+            "2,2": [
+              -0.0002800413661784615,
+              5.12758164761787e-05,
+              0.0003825929991308189
+            ]
+          },
+          "normalizedBlockVarianceRange": {
+            "2,0": [
+              1.0025130430777527,
+              1.0025227476051164,
+              1.0025324521324799
+            ],
+            "2,1": [
+              1.0043862719528405,
+              1.004605702576577,
+              1.004825133200314
+            ],
+            "4,0": [
+              1.0035892510056368,
+              1.004494428339728,
+              1.0053996056738188
+            ],
+            "4,2": [
+              1.004652281061382,
+              1.0046590621396274,
+              1.0046658432178728
+            ],
+            "8,0": [
+              1.0031688209511975,
+              1.0046178511151997,
+              1.0060668812792017
+            ],
+            "8,4": [
+              1.0041409279978841,
+              1.0045473228577566,
+              1.0049537177176293
+            ],
+            "16,0": [
+              0.9973576194997836,
+              1.0117141167676968,
+              1.02607061403561
+            ],
+            "16,8": [
+              0.9977689868273939,
+              0.9981398189517108,
+              0.9985106510760275
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "filter": "L-Pro",
+      "groups": [
+        {
+          "date": "2026-03-22",
+          "exposureSeconds": "2.0",
+          "cases": [
+            {
+              "inputRefs": [
+                "CAL-010",
+                "CAL-011"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 262530.6795584252,
+              "lag": {
+                "0,1": {
+                  "observed": 0.003320271564877708,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0036837757451757816,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.0022533097324000514,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.001889805552101978,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.001509521611900829,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0011460174316027557,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.0003158809821457277,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 4.7623198152345716e-05,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.00044379571656844545,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -8.029153627037204e-05,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -2.6901651437496877e-05,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00043627574550553227,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.00028932007191293923,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00017385732503008995,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.0009697812347702965,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0005066038378272673,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.000644947028603206,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00018176963166017677,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.0001601139977387768,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00030306339920425235,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": -0.0002890285208050294,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.00028919688772503777,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": 0.00047358603440126435,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.000473417667481256,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0036840495107922,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0045137868827738
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0017873946352347,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0026155629422413
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 1.0010043265290094,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0034889775398914
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 1.0009749249313615,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.003459494020254
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9928627222290507,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 0.9986227621818227
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9957786396624432,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 1.0015555246291712
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9959004101822075,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 1.0083229198206953
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9818502397362879,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 0.9940969226593352
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-012",
+                "CAL-013"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 262794.84371565556,
+              "lag": {
+                "0,1": {
+                  "observed": 0.0037112588517752626,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.004074763032073336,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.002175354526332585,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0018118503460345116,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0010060647512939753,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0006425605709959018,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.0006952454773819061,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.00033174129708383267,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": 0.0002481213886107867,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0006116255689088601,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.00027131447957605274,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00019186291736697644,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.0005197820439644244,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -5.660464702139526e-05,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.0007593955674846222,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.000296218170541593,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": 7.655567954327986e-05,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0005397330764863091,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.0008099331899764326,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0003467557930334034,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": 1.2800651740065673e-05,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 1.2632284820057302e-05,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": -0.00027180072419655135,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.0002719690911165597,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0029283225344534,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.003757435153142
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0039397212149184,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0047696688302585
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 1.0002220180746195,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.002704727272224
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 1.0026971290651192,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.0051859729215895
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9973760078804115,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 1.0031622314183741
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 1.001941649924845,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 1.0077542888231363
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9914843274511946,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 1.0038517524349022
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9820009485969872,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 0.9942495113216132
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-014",
+                "CAL-015"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 262461.3052742367,
+              "lag": {
+                "0,1": {
+                  "observed": 0.0028961145233767594,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.003259618703674833,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.0019531378852850104,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.001589633704986937,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.000698985342250733,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0003354811619526596,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.0008089066272376303,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0004454024469395569,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": 7.685306891114626e-05,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.00044035724920921967,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.0005490523065711909,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -8.587490962816175e-05,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.0008507502609699842,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.000387572864026955,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.001196298888939328,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0007331214919962987,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": 0.00019866694501581914,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0006618443419588484,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.0002720555007532601,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00019112189618976908,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": 0.00020799778271189207,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.0002078294157918837,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": -0.0002628123251193508,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.00026298069203935915,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0007638565480117,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0015911798204211
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0026829350544315,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0035118436963604
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 0.9958112974109306,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 0.9982830585024527
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 1.0002123715363362,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.0026950478539445
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9886242943782361,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 0.994359745318639
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9908259363715723,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 0.9965740888509321
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9714637366175297,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 0.9835814318290064
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9688809462533616,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 0.9809658623217571
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-016",
+                "CAL-017"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 262279.52940037183,
+              "lag": {
+                "0,1": {
+                  "observed": 0.004033706525001299,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.004397210705299372,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.0025391723057673183,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0021756681254692448,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0017829405527356441,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0014194363724375708,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.001189783744898264,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0008262795646001906,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.0003944378267451886,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -3.093364644711521e-05,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.0005790299239995737,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00011585252705654451,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.0004909778174559245,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -2.7800420512895363e-05,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.000676542679464569,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00021336528252153977,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.0004070991625051964,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 5.6078234437832795e-05,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.0006454495586987349,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00018227216175570576,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": 8.637715998002088e-05,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 8.62087930600125e-05,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": 3.956580021053778e-05,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 3.939743329052941e-05,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0045187017839803,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0053491291561507
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0019770876304162,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.002805412754855
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 1.0074427328068858,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0099433649601492
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 1.0031704841770488,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.005660502971522
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 1.0030454490136536,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 1.0088645635109665
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 1.000452289696221,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 1.0062562882578228
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 1.002675444319848,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 1.015182463339008
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9872101585819686,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 0.9995236961269732
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-018",
+                "CAL-019"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 262490.7636035819,
+              "lag": {
+                "0,1": {
+                  "observed": 0.003593311122993205,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.003956815303291278,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.0019418876072777327,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0015783834269796591,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0015537924501962288,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0011902882698981553,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.0008810296086031699,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0005175254283050965,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.0009837628165133682,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0006202586362152948,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.0005219124951147101,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -5.8735098171680935e-05,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.001000540771655407,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0005373633747123778,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.00039484415909000467,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 6.83332378530245e-05,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.0005653644228751848,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00010218702593215562,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -4.798433155047172e-05,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0004151930653925575,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": 0.000332105132283723,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.00033193676536371464,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": -0.000993014697640903,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.0009931830645609112,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0034952559755899,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0043248372735043
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0027750488994782,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0036040336910648
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 1.0013327182284146,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0038181843594176
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 1.0023254344647141,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.004813355719737
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9950657160735391,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 1.0008385365772128
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9969261078752727,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 1.0027096497350134
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9873751552718457,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 0.9996913238944931
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9738300720712082,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 0.9859767189129787
+                }
+              }
+            }
+          ],
+          "lagExcessRange": {
+            "0,1": [
+              0.003259618703674833,
+              0.003956815303291278,
+              0.004397210705299372
+            ],
+            "0,2": [
+              -0.0021756681254692448,
+              -0.0018118503460345116,
+              -0.0015783834269796591
+            ],
+            "0,4": [
+              -0.0014194363724375708,
+              -0.0011460174316027557,
+              -0.0003354811619526596
+            ],
+            "0,8": [
+              -0.0008262795646001906,
+              -0.0004454024469395569,
+              4.7623198152345716e-05
+            ],
+            "0,16": [
+              -0.0006202586362152948,
+              -3.093364644711521e-05,
+              0.0006116255689088601
+            ],
+            "1,0": [
+              -0.00011585252705654451,
+              -5.8735098171680935e-05,
+              0.00043627574550553227
+            ],
+            "2,0": [
+              -0.0005373633747123778,
+              -5.660464702139526e-05,
+              0.00017385732503008995
+            ],
+            "4,0": [
+              -0.0007331214919962987,
+              -0.000296218170541593,
+              6.83332378530245e-05
+            ],
+            "8,0": [
+              -0.00018176963166017677,
+              5.6078234437832795e-05,
+              0.0006618443419588484
+            ],
+            "16,0": [
+              -0.0003467557930334034,
+              0.00019112189618976908,
+              0.0004151930653925575
+            ],
+            "1,1": [
+              -0.00028919688772503777,
+              8.62087930600125e-05,
+              0.00033193676536371464
+            ],
+            "2,2": [
+              -0.0009931830645609112,
+              -0.00026298069203935915,
+              0.000473417667481256
+            ]
+          },
+          "normalizedBlockVarianceRange": {
+            "2,0": [
+              1.0015911798204211,
+              1.0043248372735043,
+              1.0053491291561507
+            ],
+            "2,1": [
+              1.0026155629422413,
+              1.0035118436963604,
+              1.0047696688302585
+            ],
+            "4,0": [
+              0.9982830585024527,
+              1.0034889775398914,
+              1.0099433649601492
+            ],
+            "4,2": [
+              1.0026950478539445,
+              1.004813355719737,
+              1.005660502971522
+            ],
+            "8,0": [
+              0.994359745318639,
+              1.0008385365772128,
+              1.0088645635109665
+            ],
+            "8,4": [
+              0.9965740888509321,
+              1.0027096497350134,
+              1.0077542888231363
+            ],
+            "16,0": [
+              0.9835814318290064,
+              1.0038517524349022,
+              1.015182463339008
+            ],
+            "16,8": [
+              0.9809658623217571,
+              0.9940969226593352,
+              0.9995236961269732
+            ]
+          }
+        },
+        {
+          "date": "2026-09-16",
+          "exposureSeconds": "1.66636",
+          "cases": [
+            {
+              "inputRefs": [
+                "CAL-050",
+                "CAL-051"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 242957.10665446523,
+              "lag": {
+                "0,1": {
+                  "observed": 0.0031116702969183965,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.00347517447721647,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.0016898917296830835,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0013263875493850102,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.00102106380886783,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0006575596285697565,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.0004285730029340195,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -6.506882263594607e-05,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.0009389281363353871,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0005754239560373137,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.0006270834185421475,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00016390602159911834,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -6.643870940510659e-05,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0003967386875379226,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.0011923034250771098,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0007291260281340806,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": 0.0004959557440993035,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0009591331410423327,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -4.8676125505610136e-05,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00041450127143741904,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": -0.00016263588913498518,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.00016280425605499354,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": -0.00010924117426901687,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.00010940954118902524,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0024851937409098,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.003313940028659
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0031054795825205,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0039347375380745
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 0.9989063965598777,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.001385840176865
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 1.001791558041476,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.0042781541355728
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9914093207280021,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 0.9971609288497404
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.991727894981916,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 0.9974812800611019
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9798747715665101,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 0.9920973830544088
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.998147462180318,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 1.010597421435866
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-052",
+                "CAL-053"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 242955.85652937222,
+              "lag": {
+                "0,1": {
+                  "observed": 0.0036202892100396554,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0039837933903377285,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.001373366903572415,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0010098627232743417,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0005182624348008491,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0001547582545027757,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.0008826250751913977,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0005191208948933242,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.0008845368677350277,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0005210326874369543,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.0004626262351867307,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 5.511617562984619e-07,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.0006704080889486367,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00020723069200560753,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": 0.00017442865783467773,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0006376060547777069,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.0005379096108678893,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -7.473221392486013e-05,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": 0.00020346905718551429,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0006666464541285435,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": -0.00018979851791140138,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.00018996688483140974,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": 0.0002728161781397023,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.00027264781121969395,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0037444032468883,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0045741905128087
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0021830854402705,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0030115808611797
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 1.0026320850977057,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.005120776462726
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 1.0025482166273534,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.0050366908609385
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9978242863307928,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 1.0036131105321968
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 1.0028893654450826,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 1.0087075023961776
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9932189082642645,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 1.0056079697958122
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9929254349335435,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 1.0053102594981593
+                }
+              }
+            }
+          ],
+          "lagExcessRange": {
+            "0,1": [
+              0.00347517447721647,
+              0.0037294839337770995,
+              0.0039837933903377285
+            ],
+            "0,2": [
+              -0.0013263875493850102,
+              -0.001168125136329676,
+              -0.0010098627232743417
+            ],
+            "0,4": [
+              -0.0006575596285697565,
+              -0.0004061589415362661,
+              -0.0001547582545027757
+            ],
+            "0,8": [
+              -0.0005191208948933242,
+              -0.00029209485876463515,
+              -6.506882263594607e-05
+            ],
+            "0,16": [
+              -0.0005754239560373137,
+              -0.000548228321737134,
+              -0.0005210326874369543
+            ],
+            "1,0": [
+              -0.00016390602159911834,
+              -8.167742992140994e-05,
+              5.511617562984619e-07
+            ],
+            "2,0": [
+              -0.00020723069200560753,
+              9.475399776615753e-05,
+              0.0003967386875379226
+            ],
+            "4,0": [
+              -0.0007291260281340806,
+              -4.575998667818689e-05,
+              0.0006376060547777069
+            ],
+            "8,0": [
+              -7.473221392486013e-05,
+              0.0004422004635587363,
+              0.0009591331410423327
+            ],
+            "16,0": [
+              0.00041450127143741904,
+              0.0005405738627829813,
+              0.0006666464541285435
+            ],
+            "1,1": [
+              -0.00018996688483140974,
+              -0.00017638557044320164,
+              -0.00016280425605499354
+            ],
+            "2,2": [
+              -0.00010940954118902524,
+              8.161913501533435e-05,
+              0.00027264781121969395
+            ]
+          },
+          "normalizedBlockVarianceRange": {
+            "2,0": [
+              1.003313940028659,
+              1.0039440652707339,
+              1.0045741905128087
+            ],
+            "2,1": [
+              1.0030115808611797,
+              1.003473159199627,
+              1.0039347375380745
+            ],
+            "4,0": [
+              1.001385840176865,
+              1.0032533083197954,
+              1.005120776462726
+            ],
+            "4,2": [
+              1.0042781541355728,
+              1.0046574224982556,
+              1.0050366908609385
+            ],
+            "8,0": [
+              0.9971609288497404,
+              1.0003870196909685,
+              1.0036131105321968
+            ],
+            "8,4": [
+              0.9974812800611019,
+              1.0030943912286396,
+              1.0087075023961776
+            ],
+            "16,0": [
+              0.9920973830544088,
+              0.9988526764251104,
+              1.0056079697958122
+            ],
+            "16,8": [
+              1.0053102594981593,
+              1.0079538404670125,
+              1.010597421435866
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "filter": "Red",
+      "groups": [
+        {
+          "date": "2026-03-22",
+          "exposureSeconds": "15.0",
+          "cases": [
+            {
+              "inputRefs": [
+                "CAL-001",
+                "CAL-002"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 270054.698473713,
+              "lag": {
+                "0,1": {
+                  "observed": 0.0028843151359825956,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.003247819316280669,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.0013918953551574147,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0010283911748593414,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0013492869248463808,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0009857827445483073,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.001145363780837369,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0007818596005392957,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.00024207163049598803,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.00012143254980208538,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.0003626971862427214,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0001004802107003078,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.00031602884651841037,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0001471485504246188,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.0007060373422631605,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0002428599453201313,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.0017100620767459213,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0012468846798028921,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.0009651913632399298,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0005020139662969006,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": 0.000510894792196746,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.0005107264252767376,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": 0.00027782445482654186,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.0002776560879065335,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0028840293482422,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.003713105350117
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0022353129963328,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0030638515932762
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 1.0004208559013594,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0029040586458888
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 1.0029647065174605,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.0054542145410847
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 1.0000014285199441,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 1.005802883295255
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9954000967359025,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 1.0011747856332889
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9902841220893372,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 1.0026365761356664
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9956133676531532,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 1.0080317189802053
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-003",
+                "CAL-004"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 270184.2685636929,
+              "lag": {
+                "0,1": {
+                  "observed": 0.0033900943904418106,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.003753598570739884,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.0025642555926229,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0022007514123248265,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0015884330849603345,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.001224928904662261,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.00030689614898051583,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 5.660803131755758e-05,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.0004927198746499375,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0001292156943518641,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.0007764717695085853,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0003132943725655561,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.0004685926463957578,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -5.415249452728644e-06,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": 6.098618304656235e-05,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0005241635799895915,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": 0.00024119175486659244,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0007043691518096216,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.0005276988018206121,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -6.452140487758296e-05,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": -0.00017231175395676266,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.00017248012087677102,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": -0.0004870206323697655,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.00048718899928977387,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0027957933748528,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.003624796432772
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.003859902014825,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0046897836443758
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 0.999661947707483,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0021432667218815
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 1.0004365288506274,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.0029197615601295
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9839321244577965,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 0.9896403540254942
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9852301896789376,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 0.990945879135233
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9698208275642761,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 0.981918029709036
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9736253859248528,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 0.9857694797027937
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-005",
+                "CAL-006"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 270435.19772167713,
+              "lag": {
+                "0,1": {
+                  "observed": 0.0032441771346936074,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.003607681314991681,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.0023058086664491336,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0019423044861510601,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0006138495124962611,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0002503453321981877,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.0006983968578170372,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.00033489267751896383,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.0008051977060805362,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.00044169352578246276,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.0006188624425914757,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00015568504564844653,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.001073243723334623,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0006100663263915939,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.00037697217639345295,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 8.620522054957622e-05,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.0002853058867088181,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00017787151023421107,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.000645666858727752,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00018248946178472285,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": -5.644008218624113e-05,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -5.66084491062495e-05,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": -0.0003859302010763825,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.00038609856799639084,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.001291166688974,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0021189258843524
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.003605826287156,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.00443549787467
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 0.9966849521735672,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 0.999158881814347
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 0.999049344254135,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.0015291337645287
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9912063116538629,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 0.9969567420293209
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9941147589150268,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 0.9998819910861501
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9904744051169577,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 1.0028292326865031
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 1.0046779166816242,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 1.0172093307277137
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-007",
+                "CAL-008"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 270147.0510351919,
+              "lag": {
+                "0,1": {
+                  "observed": 0.003165235602015606,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0035287397823136795,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.002031519311885112,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0016680151315870387,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0016574471581882633,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.00129394297789019,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.0007795391376371766,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0004160349573391032,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -9.545346274664848e-05,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.00026805071755142495,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.000382276460736532,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 8.090093620649716e-05,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": 0.00025564337962072305,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0007188207765637522,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.000652819044435709,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00018964164749267986,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.0009126257468990958,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0004494483499560666,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.0004979556323455875,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -3.47782354025583e-05,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": 0.00031257047109697797,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.0003124021041769696,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": -0.0002987785708801998,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.00029894693780020817,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0040614169765614,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.004891466315132
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0019775777194107,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0028059032490013
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 1.0007749734990186,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0032590552194163
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 0.9992405609401266,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.0017208250788605
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9926415829319104,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 0.9984003399568836
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9908116005162785,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 0.9965596698279706
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9752292714656228,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 0.9873939366275746
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9755601468295022,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 0.98772837300806
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-009",
+                "CAL-000"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 270180.3670624884,
+              "lag": {
+                "0,1": {
+                  "observed": 0.002779521467044919,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0031430256473429924,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.0020631203865732655,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.001699616206275192,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0011114778356371127,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0007479736553390393,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.00023054870411454628,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.00013295547618352713,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": 0.00021666977453948212,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0005801739548375555,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.0006103672169012959,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0001471898199582667,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.00023417278424719355,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.00022900461269583563,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.0005457347790710867,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -8.255738212805752e-05,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -9.005494874707285e-05,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": 0.0003731224481959563,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.0005906486875224211,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00012747129057939191,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": 0.00034540824806628904,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.0003452398811462807,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": 0.0003736945927114329,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.0003735262257914245,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0009285398567893,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0017559992715395
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.005012642653935,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.005843477243434
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 1.000796063094844,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.003280197162953
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 1.0017917014513396,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.0042782979014009
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 1.0062112952622544,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 1.0120487762471673
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 1.0004266270708642,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 1.0062304767539616
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 1.014378388197841,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 1.0270313856016233
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9911586407931494,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 1.0035214280176985
+                }
+              }
+            }
+          ],
+          "lagExcessRange": {
+            "0,1": [
+              0.0031430256473429924,
+              0.0035287397823136795,
+              0.003753598570739884
+            ],
+            "0,2": [
+              -0.0022007514123248265,
+              -0.001699616206275192,
+              -0.0010283911748593414
+            ],
+            "0,4": [
+              -0.00129394297789019,
+              -0.0009857827445483073,
+              -0.0002503453321981877
+            ],
+            "0,8": [
+              -0.0007818596005392957,
+              -0.00033489267751896383,
+              0.00013295547618352713
+            ],
+            "0,16": [
+              -0.00044169352578246276,
+              0.00012143254980208538,
+              0.0005801739548375555
+            ],
+            "1,0": [
+              -0.0003132943725655561,
+              -0.0001471898199582667,
+              0.0001004802107003078
+            ],
+            "2,0": [
+              -0.0006100663263915939,
+              0.0001471485504246188,
+              0.0007188207765637522
+            ],
+            "4,0": [
+              -0.0002428599453201313,
+              -8.255738212805752e-05,
+              0.0005241635799895915
+            ],
+            "8,0": [
+              -0.0012468846798028921,
+              0.00017787151023421107,
+              0.0007043691518096216
+            ],
+            "16,0": [
+              -0.0005020139662969006,
+              -0.00012747129057939191,
+              -3.47782354025583e-05
+            ],
+            "1,1": [
+              -0.00017248012087677102,
+              0.0003124021041769696,
+              0.0005107264252767376
+            ],
+            "2,2": [
+              -0.00048718899928977387,
+              -0.00029894693780020817,
+              0.0003735262257914245
+            ]
+          },
+          "normalizedBlockVarianceRange": {
+            "2,0": [
+              1.0017559992715395,
+              1.003624796432772,
+              1.004891466315132
+            ],
+            "2,1": [
+              1.0028059032490013,
+              1.00443549787467,
+              1.005843477243434
+            ],
+            "4,0": [
+              0.999158881814347,
+              1.0029040586458888,
+              1.003280197162953
+            ],
+            "4,2": [
+              1.0015291337645287,
+              1.0029197615601295,
+              1.0054542145410847
+            ],
+            "8,0": [
+              0.9896403540254942,
+              0.9984003399568836,
+              1.0120487762471673
+            ],
+            "8,4": [
+              0.990945879135233,
+              0.9998819910861501,
+              1.0062304767539616
+            ],
+            "16,0": [
+              0.981918029709036,
+              1.0026365761356664,
+              1.0270313856016233
+            ],
+            "16,8": [
+              0.9857694797027937,
+              1.0035214280176985,
+              1.0172093307277137
+            ]
+          }
+        },
+        {
+          "date": "2026-09-16",
+          "exposureSeconds": "11.24528",
+          "cases": [
+            {
+              "inputRefs": [
+                "CAL-055",
+                "CAL-056"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 226423.1171176291,
+              "lag": {
+                "0,1": {
+                  "observed": 0.003367855250624294,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0037313594309223677,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.0021851184818639188,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0018216143015658453,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.0017426557026341183,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.001379151522336045,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.0005261012110077881,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.00016259703070971472,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.0002899759595487981,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 7.352822074927531e-05,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.000978251870191481,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0005150744732484518,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.0006000567288420924,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00013687933189906326,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.0006575733438141936,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00019439594687116447,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.0007464506201573926,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00028327322321436345,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.00048247413819243665,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -1.9296741249407476e-05,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": 7.815190262761884e-05,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 7.798353570761046e-05,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": -0.00021814570543528104,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.0002183140723552894,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0018755902956777,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0027038326292586
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.001855982299629,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.002684207307419
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 0.9980654652713323,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0005428215638987
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 0.9968604442944923,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 0.9993348006286465
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 0.9906677358413764,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 0.9964150416980787
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9915072700455162,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 0.9972593751967868
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9780659110187839,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 0.990265959419692
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 0.9832518500509769,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 0.9955160153521009
+                }
+              }
+            },
+            {
+              "inputRefs": [
+                "CAL-057",
+                "CAL-058"
+              ],
+              "shape": [
+                2160,
+                2752
+              ],
+              "interactionVariance": 226176.3458387974,
+              "lag": {
+                "0,1": {
+                  "observed": 0.0033102046638527377,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.0036737088441508112,
+                  "pixelPairs": 5942160
+                },
+                "0,2": {
+                  "observed": -0.002045697149192715,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0016821929688946415,
+                  "pixelPairs": 5940000
+                },
+                "0,4": {
+                  "observed": -0.000650933385132509,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0002874292048344356,
+                  "pixelPairs": 5935680
+                },
+                "0,8": {
+                  "observed": -0.00014893270653369277,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": 0.00021457147376438063,
+                  "pixelPairs": 5927040
+                },
+                "0,16": {
+                  "observed": -0.0005326569120353106,
+                  "projectedIidReference": -0.0003635041802980734,
+                  "excess": -0.0001691527317372372,
+                  "pixelPairs": 5909760
+                },
+                "1,0": {
+                  "observed": -0.000544942564762488,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -8.176516781945888e-05,
+                  "pixelPairs": 5941568
+                },
+                "2,0": {
+                  "observed": -0.0007471389465111521,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0002839615495681229,
+                  "pixelPairs": 5938816
+                },
+                "4,0": {
+                  "observed": -0.0010635813694621346,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0006004039725191054,
+                  "pixelPairs": 5933312
+                },
+                "8,0": {
+                  "observed": -0.0007124662419257206,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.0002492888449826914,
+                  "pixelPairs": 5922304
+                },
+                "16,0": {
+                  "observed": -0.0006096745978657465,
+                  "projectedIidReference": -0.0004631773969430292,
+                  "excess": -0.00014649720092271736,
+                  "pixelPairs": 5900288
+                },
+                "1,1": {
+                  "observed": 0.000268274195856623,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": 0.00026810582893661464,
+                  "pixelPairs": 5939409
+                },
+                "2,2": {
+                  "observed": -0.00014101103530800483,
+                  "projectedIidReference": 1.683669200083712e-07,
+                  "excess": -0.0001411794022280132,
+                  "pixelPairs": 5934500
+                }
+              },
+              "blocks": {
+                "2,0": {
+                  "blockCount": 1486080,
+                  "rawFactor": 1.0029845750117792,
+                  "projectedIidReference": 0.9991739910563532,
+                  "normalizedVarianceFactor": 1.0038137341339293
+                },
+                "2,1": {
+                  "blockCount": 1483625,
+                  "rawFactor": 1.0033628731025432,
+                  "projectedIidReference": 0.9991739921684675,
+                  "normalizedVarianceFactor": 1.0041923438429226
+                },
+                "4,0": {
+                  "blockCount": 371520,
+                  "rawFactor": 1.0020283084491202,
+                  "projectedIidReference": 0.9975239877402807,
+                  "normalizedVarianceFactor": 1.0045155011450333
+                },
+                "4,2": {
+                  "blockCount": 370293,
+                  "rawFactor": 1.0013506901220732,
+                  "projectedIidReference": 0.9975239966299605,
+                  "normalizedVarianceFactor": 1.0038361919162255
+                },
+                "8,0": {
+                  "blockCount": 92880,
+                  "rawFactor": 1.0023591909438285,
+                  "projectedIidReference": 0.9942320161617514,
+                  "normalizedVarianceFactor": 1.0081743241516725
+                },
+                "8,4": {
+                  "blockCount": 92267,
+                  "rawFactor": 0.9945476216641194,
+                  "projectedIidReference": 0.9942320871637477,
+                  "normalizedVarianceFactor": 1.0003173650342263
+                },
+                "16,0": {
+                  "blockCount": 23220,
+                  "rawFactor": 0.9904230856907639,
+                  "projectedIidReference": 0.9876800284965289,
+                  "normalizedVarianceFactor": 1.0027772731199298
+                },
+                "16,8": {
+                  "blockCount": 22914,
+                  "rawFactor": 1.0013270341480438,
+                  "projectedIidReference": 0.9876805946745254,
+                  "normalizedVarianceFactor": 1.0138166524148582
+                }
+              }
+            }
+          ],
+          "lagExcessRange": {
+            "0,1": [
+              0.0036737088441508112,
+              0.0037025341375365893,
+              0.0037313594309223677
+            ],
+            "0,2": [
+              -0.0018216143015658453,
+              -0.0017519036352302434,
+              -0.0016821929688946415
+            ],
+            "0,4": [
+              -0.001379151522336045,
+              -0.0008332903635852402,
+              -0.0002874292048344356
+            ],
+            "0,8": [
+              -0.00016259703070971472,
+              2.5987221527332957e-05,
+              0.00021457147376438063
+            ],
+            "0,16": [
+              -0.0001691527317372372,
+              -4.781225549398095e-05,
+              7.352822074927531e-05
+            ],
+            "1,0": [
+              -0.0005150744732484518,
+              -0.00029841982053395536,
+              -8.176516781945888e-05
+            ],
+            "2,0": [
+              -0.0002839615495681229,
+              -0.00021042044073359308,
+              -0.00013687933189906326
+            ],
+            "4,0": [
+              -0.0006004039725191054,
+              -0.00039739995969513493,
+              -0.00019439594687116447
+            ],
+            "8,0": [
+              -0.00028327322321436345,
+              -0.00026628103409852744,
+              -0.0002492888449826914
+            ],
+            "16,0": [
+              -0.00014649720092271736,
+              -8.289697108606242e-05,
+              -1.9296741249407476e-05
+            ],
+            "1,1": [
+              7.798353570761046e-05,
+              0.00017304468232211257,
+              0.00026810582893661464
+            ],
+            "2,2": [
+              -0.0002183140723552894,
+              -0.00017974673729165128,
+              -0.0001411794022280132
+            ]
+          },
+          "normalizedBlockVarianceRange": {
+            "2,0": [
+              1.0027038326292586,
+              1.003258783381594,
+              1.0038137341339293
+            ],
+            "2,1": [
+              1.002684207307419,
+              1.0034382755751707,
+              1.0041923438429226
+            ],
+            "4,0": [
+              1.0005428215638987,
+              1.002529161354466,
+              1.0045155011450333
+            ],
+            "4,2": [
+              0.9993348006286465,
+              1.001585496272436,
+              1.0038361919162255
+            ],
+            "8,0": [
+              0.9964150416980787,
+              1.0022946829248756,
+              1.0081743241516725
+            ],
+            "8,4": [
+              0.9972593751967868,
+              0.9987883701155065,
+              1.0003173650342263
+            ],
+            "16,0": [
+              0.990265959419692,
+              0.996521616269811,
+              1.0027772731199298
+            ],
+            "16,8": [
+              0.9955160153521009,
+              1.0046663338834796,
+              1.0138166524148582
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

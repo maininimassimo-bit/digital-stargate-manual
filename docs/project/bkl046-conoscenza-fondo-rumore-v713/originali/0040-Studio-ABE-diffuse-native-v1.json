@@ -1,0 +1,33 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_MODEL_RESPONSE_DIAGNOSTIC",
+  "verification": {
+    "file": "Verifica-ABE-diffuse-native-v1.json",
+    "sha256": "3d5f58a02a4b38505dc45f330a4d3fb1ec2cd356a7c53692fa2b66b2ec3c4dcc"
+  },
+  "design": "128x128 Float64, point-sampled broad Gaussian amplitude .02 sigma30, flat .2 or linear .2+.03*x/128+.02*y/128; gradient-only control; polynomial degrees1 and4; model downsample1; other defaults in native process exports. No noise.",
+  "pairedResponse": [
+    {
+      "degree": 1,
+      "incrementalModelFluxRelativeToInjectedSignal": 0.9978160713130957,
+      "central64IncrementalFraction": 0.45779201338683223
+    },
+    {
+      "degree": 4,
+      "incrementalModelFluxRelativeToInjectedSignal": 1.0291199669059812,
+      "central64IncrementalFraction": 0.9496229916914738
+    }
+  ],
+  "interpretation": "Incremental fitted model includes part of the injected diffuse signal. Ratios are scene-specific diagnostic responses, not calibrated acceptance thresholds. Input-model is evaluated in Python as hypothetical unnormalized subtraction; native correction was not executed.",
+  "preservedDiagnosticFailure": "v1 used default model downsample2, assumed128 geometry and incorrectly compared ImageWindow wrapper identity, including input among products. v1 retained; no quantitative scientific result accepted from it. v2 records actual dimensions and excludes input by id.",
+  "limitations": [
+    "Only six noiseless synthetic cases; no independent calibration/verification split.",
+    "Point-sampled surface, not pixel-integrated photon model.",
+    "No sample acceptance maps, masks or implementation audit; do not infer internal algorithm from output.",
+    "Degree comparison changes model flexibility, not a universal best workflow.",
+    "Native subtraction/division, normalized correction, uncertainty, stars, edges and representative real scenes remain unverified."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-ABE-diffuse-native-v1.zip"
+}

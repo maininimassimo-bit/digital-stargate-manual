@@ -1,0 +1,64 @@
+{
+  "schema": "bkl046-saturation-blend-evidence-coverage-v1",
+  "reopeningPullRequest": 586,
+  "matrixV697Sha256": "c53040aa257f3ff0021b586623329af281c99f78c5a2e7e987a73e3bc14c106d",
+  "evidenceVerifiedByteForByte": [
+    {
+      "path": "docs/bkl046-evidenze-native/acs-go9433-ngc104-v763/summary.json",
+      "commit": "37005ad84319a406faa07283b6b8f6f23e65e702",
+      "sha256": "c257d93634c204ce3f729f146606bad7beacf179da7443ecaf98e31cda9ae3c1"
+    },
+    {
+      "path": "docs/bkl046-evidenze-native/acs-cal9560-ngc104-v767/raw-crosscheck.json",
+      "commit": "980b8b30429bcd0a02468219f98e98b79c0ed172",
+      "sha256": "c69c0b9da163e305816efef780434544b1f062630c70bb128cda07edc9d9960b"
+    },
+    {
+      "path": "docs/bkl046-evidenze-native/acs-cal9560-ngc104-v769/summary.json",
+      "commit": "6df8eac35217ef12a04e786198e238d5f6065b91",
+      "sha256": "32edf500272d89a94c9b845c3da24b1c87cfdbf13b6036a7e7a2cea8be1b1e83"
+    },
+    {
+      "path": "docs/bkl046-evidenze-native/acs-cal9560-ngc104-v770/summary.json",
+      "commit": "9676a2bd73f222de4bf8078fe6fad38c42896093",
+      "sha256": "287aec85d95c05b2bcf499ec69c69765789cf70b68a16754e27bcc1a9483a87e"
+    }
+  ],
+  "criterionCoverage": [
+    {
+      "id": "SATURATION_BLEND/1",
+      "unchangedCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "state": "OPEN",
+      "observed": "Actual unsaturated-reference and high-signal column observations, detector-domain mapping and ADC screening. Same-visit 2+2 repeats for CAL-9560 and separate-visit replication for GO-9433.",
+      "remaining": "Applicable detector reference and frozen intended-domain acceptance, independent samples, full uncertainty coverage, and a native replay."
+    },
+    {
+      "id": "SATURATION_BLEND/2",
+      "unchangedCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "state": "OPEN",
+      "observed": "A short-frame neighbourhood screen in GO-9433, with archived failures and aperture sensitivity.",
+      "remaining": "Representative native close-pair and extended controls with known multiplicity, false splits and missed sources, and unresolved-neighbour uncertainty."
+    },
+    {
+      "id": "SATURATION_BLEND/3",
+      "unchangedCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "state": "OPEN",
+      "observed": "Raw-to-calibrated CCD samples and point-source aperture sums in two single filters.",
+      "remaining": "RGB channel-specific clipping lineage and calibrated recovery controls for normalized products."
+    },
+    {
+      "id": "SATURATION_BLEND/4",
+      "unchangedCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "state": "OPEN",
+      "observed": "Real long-frame aperture-sum conservation using a common aperture with a short-frame reference in two domains.",
+      "remaining": "Native replacement or adaptive blending validation, quantitative boundary gradient and false-structure endpoints, and real long-frame controls for extended structures."
+    }
+  ],
+  "counts": {
+    "GO9433AllSixLongFrames": 27,
+    "CAL9560RepeatedRawColumnPairs": 7,
+    "CAL9560AllEightApertures": 4
+  },
+  "criteriaPromoted": 0,
+  "scientificClosures": 0
+}

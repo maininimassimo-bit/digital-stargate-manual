@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_F656N_MASKED_CENTRE_GRID_V1",
+  "control": "The four frozen v708 UVIS2 exposures, split 1 training and split 2 score. Same 117 unique Gaia identities as the fixed-centre check.",
+  "search": "Quarter-pixel grid at radius at most 1.85 pixels from projected Gaia position. Use weighted profile amplitude and centroid selected jointly on remaining samples. Full grid fit and fixed grid centre are paired controls.",
+  "masks": ["every single sample", "every unordered horizontal or vertical adjacent pair"],
+  "strata": ["less than 80%", "80% to less than 95%", "at least 95%"],
+  "invariants": "Support and annular plane are fixed from the matched intact stamp. No masked science or ERR values enter the partial fit. Information is evaluated at the full-grid centre. Summarize worst absolute log shift and centre shift per source/exposure, failures, and edge solutions. Preserve unqualified state."
+}

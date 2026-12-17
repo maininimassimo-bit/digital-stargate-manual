@@ -1,0 +1,7 @@
+# BKL-046 · Copertura G191B2B nei metadati StarDICE DR0
+
+Sono stati scaricati e verificati i 26 riepiloghi NPY delle directory datate presenti nell'indice pubblico. Nei 24 riepiloghi con le colonne richieste, 16 contengono una denominazione compatibile con G191B2B e 14.963 righe associate al bersaglio, incluso il grism. I due riepiloghi del 25 gennaio e del 13 febbraio 2023 non hanno il campo del bersaglio. Le 11 notti citate nelle note di rilascio riguardano il sottoinsieme con copertura estesa in massa d'aria, mentre il censimento conta ogni notte con almeno una riga di metadati. [Indice e note DR0](https://supernovae.in2p3.fr/stardice/stardiceot1/data_releases/DR0/)
+
+I riepiloghi consentono di scegliere cataloghi per un confronto fotometrico su un altro rivelatore. Per un confronto assoluto con ACS servono ancora le misure stellari qualificate, le curve applicabili e la catena di scala assoluta indipendente, con le relative incertezze. Il lavoro StarDICE III documenta la caratterizzazione delle bande, con simulazioni dell'incertezza dopo il trasferimento tramite LED. [StarDICE III](https://doi.org/10.1093/rasti/rzaf010)
+
+Per ripetere, ricostruire la directory dei riepiloghi con gli URL e gli SHA-256 di sources.json, aggiungere l'indice con l'impronta in riscontro.json e passare a verifica.py quella directory e un nuovo output. I due replay hanno prodotto lo stesso JSON. L'archivio fonti su H: ha SHA-256 0b680a1b1e35e5f22de266d9847b96104298e480f577b77952be2e3985739250. Nessuna prova nativa o chiusura scientifica.

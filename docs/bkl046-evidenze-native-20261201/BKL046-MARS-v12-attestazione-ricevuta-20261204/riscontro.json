@@ -1,0 +1,31 @@
+{
+  "schema": "BKL046_MARS_V12_SCM_RECEIPT_KEY_LAB_V1",
+  "receiptRefusals": {
+    "alteredHash": "R4_SCOPE",
+    "alteredManifest": "CANDIDATE_PIN",
+    "differentBoot": "PROCESS_SCOPE",
+    "exitNotZero": "SCM_PROCESS_OR_TIME",
+    "foreignConfig": "CONFIG_OR_RECEIPT_PIN",
+    "oldWitness": "SCM_PROCESS_OR_TIME",
+    "oneTickIdentityMismatch": "REGISTRY_UINT64_MISMATCH",
+    "otherPid": "SCM_PROCESS_OR_TIME",
+    "processSession": "PROCESS_SCOPE",
+    "processTimeline": "SCM_PROCESS_OR_TIME",
+    "releasePresent": "R4_SCOPE",
+    "roundedIdentityNumber": "UINT64_DECIMAL",
+    "unattestedPin": "AUTHENTICATED_WITNESS_PIN"
+  },
+  "proofRefusals": {
+    "nonceReplay": "ISSUER_SIGNATURE",
+    "foreignWitness": "CHALLENGE_SCOPE",
+    "expired": "CHALLENGE_EXPIRED_OR_FUTURE",
+    "anotherKey": "ISSUER_PUBLIC_PIN",
+    "signatureAltered": "ISSUER_SIGNATURE",
+    "challengeUnauthenticated": "CHALLENGE_PIN"
+  },
+  "exactUint64IdentityChecks": true,
+  "syntheticWitness": true,
+  "ephemeralKey": true,
+  "realServiceTokenVerified": false,
+  "authorizesRecovery": false
+}

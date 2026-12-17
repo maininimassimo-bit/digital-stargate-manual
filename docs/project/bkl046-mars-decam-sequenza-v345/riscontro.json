@@ -1,0 +1,95 @@
+{
+  "canonicalAdmissionRequested": false,
+  "cases": [
+    {
+      "authenticated": [
+        "Orion",
+        "M20"
+      ],
+      "case": "valid",
+      "outcome": "NEGATIVE_COVERAGE_DIAGNOSTIC_PASS",
+      "requests": [
+        "Orion",
+        "M20"
+      ]
+    },
+    {
+      "authenticated": [
+        "Orion",
+        "M20"
+      ],
+      "case": "nativeLexiconUnverified",
+      "outcome": "NEGATIVE_CAUSE_UNPROVEN",
+      "requests": [
+        "Orion",
+        "M20"
+      ]
+    },
+    {
+      "authenticated": [
+        "Orion"
+      ],
+      "case": "badModel",
+      "outcome": "NO_VALID_POSITIVE",
+      "requests": [
+        "Orion"
+      ]
+    },
+    {
+      "authenticated": [],
+      "case": "wrongDescriptor",
+      "outcome": "DECAM_INTEGRATION_DESCRIPTOR",
+      "requests": []
+    },
+    {
+      "authenticated": [],
+      "case": "badNonce",
+      "outcome": "DECAM_MAILBOX_REPLY_BINDING",
+      "requests": [
+        "Orion"
+      ]
+    },
+    {
+      "authenticated": [
+        "Orion"
+      ],
+      "case": "badAuthenticator",
+      "outcome": "DECAM_MAILBOX_PRODUCER",
+      "requests": [
+        "Orion"
+      ]
+    },
+    {
+      "authenticated": [
+        "Orion"
+      ],
+      "case": "badArtifact",
+      "outcome": "DECAM_MAILBOX_ARTIFACT_BYTES",
+      "requests": [
+        "Orion"
+      ]
+    },
+    {
+      "authenticated": [
+        "Orion"
+      ],
+      "case": "lostAdmission",
+      "outcome": "DECAM_MAILBOX_ADMISSION",
+      "requests": [
+        "Orion"
+      ]
+    },
+    {
+      "authenticated": [],
+      "case": "collision",
+      "outcome": "DECAM_MAILBOX_COLLISION",
+      "requests": []
+    }
+  ],
+  "descriptorSha256": "87de96a7244cae86df004de20f01e372c4c9ccc5421d292d11b8cec9c3fe5b32",
+  "pixInsightStarted": false,
+  "producerSimulated": true,
+  "schema": "BKL046_MARS_DECAM_SEQUENCE_MAILBOX_FIXTURE_V1",
+  "scientificClosures": 0,
+  "win32TransportUsed": true
+}

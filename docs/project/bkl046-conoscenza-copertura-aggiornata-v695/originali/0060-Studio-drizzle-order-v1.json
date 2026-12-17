@@ -1,0 +1,110 @@
+{
+  "date": "2026-10-13",
+  "status": "NUMERIC_ORDER_SENSITIVITY_NOT_GENERAL_BACKEND_VALIDATION",
+  "verification": {
+    "file": "Verifica-drizzle-order-v1.json",
+    "sha256": "ed3430198245cd5623fcf9a581eca8d17218fa715fb323f506944b441802d286"
+  },
+  "findings": [
+    "Five native repetitions reuse exactly the same four affine source files and XDRZ; only input ordering changes. All parent native files verified unchanged against immutable archive.",
+    "Three canonical-order replays reproduce original image and weight pixels bitwise, including original max oracle error4.47034836e-8 and failure of4e-8 tolerance.",
+    "Reversed order changes4218 image pixels and reduces max oracle error to1.49011612e-8; cyclic order changes2540 pixels and gives2.98023224e-8. Weight maps also change in low bits.",
+    "Order dependence is observed, consistent with finite-precision accumulation, but internal arithmetic precision/order is not established from source or instrumentation.",
+    "Reordering to pass a tolerance is not accepted as a scientific fix; original discrepancy and all results remain preserved."
+  ],
+  "metrics": [
+    {
+      "id": "order_0",
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "maxOracleError": 4.4703483609298544e-08,
+      "withinOriginal4e8Tolerance": false,
+      "pixelsDifferentFromOriginal": 0,
+      "maxDifferenceFromOriginal": 0.0,
+      "weightsBitwiseEqualOriginal": true,
+      "weightMaxDifferenceFromOriginal": 0.0,
+      "weightOracleMaxError": 5.96046526579741e-08,
+      "maxOracleErrorFloat32ULPs": 3.000000001862645
+    },
+    {
+      "id": "order_1",
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "maxOracleError": 4.4703483609298544e-08,
+      "withinOriginal4e8Tolerance": false,
+      "pixelsDifferentFromOriginal": 0,
+      "maxDifferenceFromOriginal": 0.0,
+      "weightsBitwiseEqualOriginal": true,
+      "weightMaxDifferenceFromOriginal": 0.0,
+      "weightOracleMaxError": 5.96046526579741e-08,
+      "maxOracleErrorFloat32ULPs": 3.000000001862645
+    },
+    {
+      "id": "order_2",
+      "order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "maxOracleError": 1.4901161221603232e-08,
+      "withinOriginal4e8Tolerance": true,
+      "pixelsDifferentFromOriginal": 4218,
+      "maxDifferenceFromOriginal": 4.470348358154297e-08,
+      "weightsBitwiseEqualOriginal": false,
+      "weightMaxDifferenceFromOriginal": 1.1920928955078125e-07,
+      "weightOracleMaxError": 1.1920928955078125e-07,
+      "maxOracleErrorFloat32ULPs": 1.0000000018626451
+    },
+    {
+      "id": "order_3",
+      "order": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "maxOracleError": 2.980232241545089e-08,
+      "withinOriginal4e8Tolerance": true,
+      "pixelsDifferentFromOriginal": 2540,
+      "maxDifferenceFromOriginal": 4.470348358154297e-08,
+      "weightsBitwiseEqualOriginal": false,
+      "weightMaxDifferenceFromOriginal": 1.1920928955078125e-07,
+      "weightOracleMaxError": 5.96046526579741e-08,
+      "maxOracleErrorFloat32ULPs": 2.000000001862645
+    },
+    {
+      "id": "order_4",
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "maxOracleError": 4.4703483609298544e-08,
+      "withinOriginal4e8Tolerance": false,
+      "pixelsDifferentFromOriginal": 0,
+      "maxDifferenceFromOriginal": 0.0,
+      "weightsBitwiseEqualOriginal": true,
+      "weightMaxDifferenceFromOriginal": 0.0,
+      "weightOracleMaxError": 5.96046526579741e-08,
+      "maxOracleErrorFloat32ULPs": 3.000000001862645
+    }
+  ],
+  "limitations": [
+    "One fixed affine fixture, one installed version/backend and five calls; no universal numerical bound or cross-platform determinism claim.",
+    "No new independent scenes or stochastic draws. No astronomical quality threshold calibrated.",
+    "Low-bit agreement is separate from interpolation truth, covariance and scientific workflow suitability."
+  ],
+  "archive": "Prove-drizzle-order-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

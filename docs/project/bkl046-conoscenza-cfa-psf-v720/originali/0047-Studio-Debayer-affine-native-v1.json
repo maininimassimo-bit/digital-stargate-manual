@@ -1,0 +1,291 @@
+{
+  "date": "2026-10-13",
+  "status": "DEVELOPMENT_AFFINE_CFA_GEOMETRY_CONTRACT",
+  "verification": {
+    "file": "Verifica-Debayer-affine-native-v1.json",
+    "sha256": "62d8abbd4a15a22c95642a1c89b94273b322e3723aa87f140f32056e886641d9"
+  },
+  "design": "One continuous affine RGB field with distinct slopes, sampled underfourBayerpatterns andthree methods,12nativecalls. Affine pixel-area means equal center values; constants/slopes exactly binary representable. No noise.",
+  "findings": [
+    "Bilinear exact at all interior pixels; full output matches affine truth with coordinates clamped1pixel at edges in allfourpatterns.",
+    "VNG exact in tested interior; full output matches affine truth with coordinates clamped2pixels. This empirical equality on affine scenes does not identify the general VNG boundary operator.",
+    "SuperPixel exactly selects R/B samples at distinct CFA positions and averages twoG samples. Compared with common2x2area mean, R/B bias depends on pattern and gradient.",
+    "All12outputs saved/reopenedexactly andinputs unchanged. Mean bias of fullsize methods iszero here despite nonzero boundaryerror; scalar globalmean conceals spatialerror."
+  ],
+  "estimand": "SuperPixel comparison uses channel-specific area mean over the same2x2footprint, not rawsum across different pixelcounts. Sample values are surface-intensity fixtures, not integrated source flux in electrons.",
+  "metrics": [
+    {
+      "id": "RGGB_RGGB_SuperPixel",
+      "comparisonTruthDomain": "2x2block mean at common center",
+      "geometry": [
+        32,
+        32,
+        3
+      ],
+      "channelMeanBias": [
+        -0.000732421875,
+        0.0,
+        0.0003662109375
+      ],
+      "channelRMSE": [
+        0.000732421875,
+        0.0,
+        0.0003662109375
+      ],
+      "maxAbsoluteError": 0.000732421875,
+      "empiricalBoundaryClampWidth": null,
+      "fullReferenceMaxDifference": 0.0
+    },
+    {
+      "id": "RGGB_RGGB_Bilinear",
+      "comparisonTruthDomain": "original pixel-area mean",
+      "geometry": [
+        64,
+        64,
+        3
+      ],
+      "channelMeanBias": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "channelRMSE": [
+        0.00019301011109426145,
+        9.650505554713072e-05,
+        0.00017794652999405825
+      ],
+      "maxAbsoluteError": 0.00146484375,
+      "empiricalBoundaryClampWidth": 1,
+      "fullReferenceMaxDifference": 0.0
+    },
+    {
+      "id": "RGGB_RGGB_VNG",
+      "comparisonTruthDomain": "original pixel-area mean",
+      "geometry": [
+        64,
+        64,
+        3
+      ],
+      "channelMeanBias": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "channelRMSE": [
+        0.0004315837287515549,
+        0.00021579186437577745,
+        0.0003979005374269195
+      ],
+      "maxAbsoluteError": 0.0029296875,
+      "empiricalBoundaryClampWidth": 2,
+      "fullReferenceMaxDifference": 0.0
+    },
+    {
+      "id": "BGGR_BGGR_SuperPixel",
+      "comparisonTruthDomain": "2x2block mean at common center",
+      "geometry": [
+        32,
+        32,
+        3
+      ],
+      "channelMeanBias": [
+        0.000732421875,
+        0.0,
+        -0.0003662109375
+      ],
+      "channelRMSE": [
+        0.000732421875,
+        0.0,
+        0.0003662109375
+      ],
+      "maxAbsoluteError": 0.000732421875,
+      "empiricalBoundaryClampWidth": null,
+      "fullReferenceMaxDifference": 0.0
+    },
+    {
+      "id": "BGGR_BGGR_Bilinear",
+      "comparisonTruthDomain": "original pixel-area mean",
+      "geometry": [
+        64,
+        64,
+        3
+      ],
+      "channelMeanBias": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "channelRMSE": [
+        0.00019301011109426145,
+        9.650505554713072e-05,
+        0.00017794652999405825
+      ],
+      "maxAbsoluteError": 0.00146484375,
+      "empiricalBoundaryClampWidth": 1,
+      "fullReferenceMaxDifference": 0.0
+    },
+    {
+      "id": "BGGR_BGGR_VNG",
+      "comparisonTruthDomain": "original pixel-area mean",
+      "geometry": [
+        64,
+        64,
+        3
+      ],
+      "channelMeanBias": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "channelRMSE": [
+        0.0004315837287515549,
+        0.00021579186437577745,
+        0.0003979005374269195
+      ],
+      "maxAbsoluteError": 0.0029296875,
+      "empiricalBoundaryClampWidth": 2,
+      "fullReferenceMaxDifference": 0.0
+    },
+    {
+      "id": "GBRG_GBRG_SuperPixel",
+      "comparisonTruthDomain": "2x2block mean at common center",
+      "geometry": [
+        32,
+        32,
+        3
+      ],
+      "channelMeanBias": [
+        -0.000244140625,
+        0.0,
+        -0.0006103515625
+      ],
+      "channelRMSE": [
+        0.000244140625,
+        0.0,
+        0.0006103515625
+      ],
+      "maxAbsoluteError": 0.0006103515625,
+      "empiricalBoundaryClampWidth": null,
+      "fullReferenceMaxDifference": 0.0
+    },
+    {
+      "id": "GBRG_GBRG_Bilinear",
+      "comparisonTruthDomain": "original pixel-area mean",
+      "geometry": [
+        64,
+        64,
+        3
+      ],
+      "channelMeanBias": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "channelRMSE": [
+        0.00019301011109426145,
+        9.650505554713072e-05,
+        0.00017794652999405825
+      ],
+      "maxAbsoluteError": 0.00146484375,
+      "empiricalBoundaryClampWidth": 1,
+      "fullReferenceMaxDifference": 0.0
+    },
+    {
+      "id": "GBRG_GBRG_VNG",
+      "comparisonTruthDomain": "original pixel-area mean",
+      "geometry": [
+        64,
+        64,
+        3
+      ],
+      "channelMeanBias": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "channelRMSE": [
+        0.0004315837287515549,
+        0.00021579186437577745,
+        0.0003979005374269195
+      ],
+      "maxAbsoluteError": 0.0029296875,
+      "empiricalBoundaryClampWidth": 2,
+      "fullReferenceMaxDifference": 0.0
+    },
+    {
+      "id": "GRBG_GRBG_SuperPixel",
+      "comparisonTruthDomain": "2x2block mean at common center",
+      "geometry": [
+        32,
+        32,
+        3
+      ],
+      "channelMeanBias": [
+        0.000244140625,
+        0.0,
+        0.0006103515625
+      ],
+      "channelRMSE": [
+        0.000244140625,
+        0.0,
+        0.0006103515625
+      ],
+      "maxAbsoluteError": 0.0006103515625,
+      "empiricalBoundaryClampWidth": null,
+      "fullReferenceMaxDifference": 0.0
+    },
+    {
+      "id": "GRBG_GRBG_Bilinear",
+      "comparisonTruthDomain": "original pixel-area mean",
+      "geometry": [
+        64,
+        64,
+        3
+      ],
+      "channelMeanBias": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "channelRMSE": [
+        0.00019301011109426145,
+        9.650505554713072e-05,
+        0.00017794652999405825
+      ],
+      "maxAbsoluteError": 0.00146484375,
+      "empiricalBoundaryClampWidth": 1,
+      "fullReferenceMaxDifference": 0.0
+    },
+    {
+      "id": "GRBG_GRBG_VNG",
+      "comparisonTruthDomain": "original pixel-area mean",
+      "geometry": [
+        64,
+        64,
+        3
+      ],
+      "channelMeanBias": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "channelRMSE": [
+        0.0004315837287515549,
+        0.00021579186437577745,
+        0.0003979005374269195
+      ],
+      "maxAbsoluteError": 0.0029296875,
+      "empiricalBoundaryClampWidth": 2,
+      "fullReferenceMaxDifference": 0.0
+    }
+  ],
+  "limits": [
+    "One affine scene, fourencodings; no highfrequency/PSF/noise/spectralresponse validation.",
+    "No registration/drizzle, oddgeometry, metadatapattern offsets or Auto mode tested.",
+    "VNG general implementation not audited; affine reproduction is a limited contract.",
+    "No calibrated decision thresholds or independentheldoutverification."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-Debayer-affine-native-v1.zip"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "BKL046_NGC1850_EMMI_FORCED_APERTURE_PLAN_V1",
+  "gaiaSource": "4661271076597871488",
+  "apertureRadiiArcsec": [
+    1.0,
+    1.5,
+    2.0
+  ],
+  "skyAnnuliArcsec": [
+    [
+      3.5,
+      5.5
+    ],
+    [
+      5.5,
+      7.5
+    ]
+  ],
+  "controlRadiiArcsec": [
+    14.0,
+    24.0,
+    34.0
+  ],
+  "controlSteps": 24,
+  "minControlSeparationFromCatalogStarsArcsec": 3.0,
+  "controlCatalogMagnitudeLimit": 18.5,
+  "nSubpixelsPerAxis": 8,
+  "oneSidedEmpiricalComparison": "(1 + count of controls >= source)/(1 + count of controls), descriptive only",
+  "rule": "Keep all six designs per frame. A positive diagnostic requires all designs greater than control median, empirical upper tail at most .05 and at least 20 controls. Inspect local centroid and nearby sources before attribution.",
+  "detectorUnits": "raw ADU per exposure",
+  "calibratedPhotometry": false
+}

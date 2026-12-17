@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-13",
+  "status": "SELECTED_CATALOG_POLICY_NATIVE_EVIDENCE",
+  "source": {
+    "path": "include/pjsr/astrometry/AstronomicalCatalogs.js",
+    "sha256": "cbc26a79f26a63bda25b2eca10ec07d490959750cd225492c971f6d1ccf665ce",
+    "coverage": "Full CatalogRecord constructor and previously reviewed LocalFileCatalog.Load; whole catalog file not audited."
+  },
+  "verification": {
+    "file": "Verifica-catalog-policy-native-v1.json",
+    "sha256": "ea7c614feba84dc039b9752a3636081c9ecede02d2b7ded214b84395410dcee8"
+  },
+  "findings": [
+    "CatalogRecord with axisRatio2,posAngle0 falls back to axisRatio1,posAnglenull due to truthiness.45and90degree controls preserved; native CSV load shows same behavior.",
+    "magMax12 admits magnitude11,12 andmissing; excludes13 andNaN. Missing magnitude is explicitly allowed, not a successful photometric measurement.",
+    "Undefined limit or Catalog.NullMag admits malformed magnitude abc asNaN; JSON value becomesnull but explicit defined/finite flags retain distinction.",
+    "Injected boundary predicate false excludes allfive records; this tests control flow, not real image-footprint geometry."
+  ],
+  "sourceOnlyCallerObservation": "CatalogStarGeneratorEngine.loadStars calls catalog.Load without checking returned boolean and then checks only objects===null. Prior native stale-object finding could propagate; downstream native reproduction remains pending.",
+  "limits": [
+    "No scientific completeness, photometric calibration or independent astrometric accuracy established.",
+    "All five records share position; this is a component policy fixture, not representative catalog sampling.",
+    "Actual rendering impact of axisRatio/posAngle and downstream handling of missing magnitude remain to be tested."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-catalog-policy-native-v1.zip"
+}

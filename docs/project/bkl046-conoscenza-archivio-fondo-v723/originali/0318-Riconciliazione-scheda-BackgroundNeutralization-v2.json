@@ -1,0 +1,189 @@
+{
+  "status": "FORTY_NATIVE_CASE_CARD_RECONCILIATION_PENDING_PUBLICATION",
+  "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.126.json",
+  "parentKnowledgeSha256": "776d4e2db6c8721f2f51b67cb952924ed74e11971a5e13fe82a452fe43ade618",
+  "cardID": "process_documentation:BackgroundNeutralization",
+  "priorCard": {
+    "id": "process_documentation:BackgroundNeutralization",
+    "name": "BackgroundNeutralization",
+    "kind": "process_documentation",
+    "source": {
+      "relativePath": "doc/tools/BackgroundNeutralization/BackgroundNeutralization.html",
+      "sha256": "796ea1ca37807a3f960c098019a0c8a28b28decbc523a5b3a5ea1d10f4b60005"
+    },
+    "studyStatus": "TEXT_APPLICATION_REVIEWED_VISUAL_EXAMPLES_AND_NATIVE_TESTS_PENDING",
+    "applicationAnalysis": {
+      "purpose": "Uniformare il riferimento cromatico del fondo tramite trasformazioni per canale.",
+      "preconditions": [
+        "Riferimento realmente rappresentativo del fondo; ROI e limiti espliciti."
+      ],
+      "parameters": [
+        "Riferimento, limiti di inclusione, ROI, target background/rescale/rescale as needed/truncate."
+      ],
+      "risks": [
+        "Nebulosit\u00e0 nel riferimento pu\u00f2 alterare il colore. Truncate e target possono tagliare dati; rescale modifica tutti i campioni. Il prerequisito descritto nel manuale non autorizza neutralizzazione universale per ogni metodo di calibrazione."
+      ],
+      "testsPlanned": [
+        "Fondo noto con offset RGB; emissione diffusa contaminante; modalit\u00e0 con/senza rescale; mappa dei nuovi campioni ai limiti."
+      ],
+      "basis": "Installed documentation text read; scientific cautions and test proposals are study interpretations, not measured results."
+    },
+    "nativeValidation": "NOT_ESTABLISHED",
+    "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY"
+  },
+  "newCard": {
+    "id": "process_documentation:BackgroundNeutralization",
+    "name": "BackgroundNeutralization",
+    "kind": "process_documentation",
+    "source": {
+      "relativePath": "doc/tools/BackgroundNeutralization/BackgroundNeutralization.html",
+      "sha256": "796ea1ca37807a3f960c098019a0c8a28b28decbc523a5b3a5ea1d10f4b60005"
+    },
+    "studyStatus": "SCOPED_NATIVE_REFERENCE_MODE_CONTRACTS_WITH_RESTRICTIONS_NOT_COMPLETE",
+    "applicationAnalysis": {
+      "purpose": "Uniformare il riferimento cromatico del fondo tramite trasformazioni per canale.",
+      "preconditions": [
+        "Riferimento realmente rappresentativo del fondo; ROI e limiti espliciti.",
+        "Reference validity and usable samples must be established independently ofsuccessfulprocess return."
+      ],
+      "parameters": [
+        "Riferimento, limiti di inclusione, ROI, target background/rescale/rescale as needed/truncate."
+      ],
+      "risks": [
+        "Nebulosit\u00e0 nel riferimento pu\u00f2 alterare il colore. Truncate e target possono tagliare dati; rescale modifica tutti i campioni. Il prerequisito descritto nel manuale non autorizza neutralizzazione universale per ogni metodo di calibrazione.",
+        "Emptybounds-eligible reference can stillreturntrue andmodifytarget ontestedmodes.",
+        "ContaminatedROI plusclipping canerase oralter channelpatchcontrast;rescale changesglobalcontrastscale.",
+        "Wholeview results do notidentify backendstatistics;do not assume naivearithmeticmean oruniversallysafewholeviewreference.",
+        "Exactquarter equality atupperbound yieldszero-compatible referenceoffset inselectedcontrols;do notassume inclusiveeligibility fromdocumentation wording."
+      ],
+      "testsPlanned": [
+        "Fondo noto con offset RGB; emissione diffusa contaminante; modalit\u00e0 con/senza rescale; mappa dei nuovi campioni ai limiti."
+      ],
+      "basis": "Installedtext and40nativeRGBnumericcontrols:initial20reference/modecases,14posthocstatistics/ROIcases,6exactbinarythresholdcases. Median-compatibleoffsets inselectedfixtures;upper-equalitybehavior differsfrominclusivewording. No backendalgorithm orrealcolorworkflowadmission."
+    },
+    "nativeValidation": "FORTY_DETERMINISTIC_RGB_CALLS_ONLY_NOT_COLOR_SCIENTIFIC_ADMISSION",
+    "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+    "reconciliationHistory": [
+      {
+        "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.126.json",
+        "parentSha256": "776d4e2db6c8721f2f51b67cb952924ed74e11971a5e13fe82a452fe43ade618",
+        "card": {
+          "id": "process_documentation:BackgroundNeutralization",
+          "name": "BackgroundNeutralization",
+          "kind": "process_documentation",
+          "source": {
+            "relativePath": "doc/tools/BackgroundNeutralization/BackgroundNeutralization.html",
+            "sha256": "796ea1ca37807a3f960c098019a0c8a28b28decbc523a5b3a5ea1d10f4b60005"
+          },
+          "studyStatus": "TEXT_APPLICATION_REVIEWED_VISUAL_EXAMPLES_AND_NATIVE_TESTS_PENDING",
+          "applicationAnalysis": {
+            "purpose": "Uniformare il riferimento cromatico del fondo tramite trasformazioni per canale.",
+            "preconditions": [
+              "Riferimento realmente rappresentativo del fondo; ROI e limiti espliciti."
+            ],
+            "parameters": [
+              "Riferimento, limiti di inclusione, ROI, target background/rescale/rescale as needed/truncate."
+            ],
+            "risks": [
+              "Nebulosit\u00e0 nel riferimento pu\u00f2 alterare il colore. Truncate e target possono tagliare dati; rescale modifica tutti i campioni. Il prerequisito descritto nel manuale non autorizza neutralizzazione universale per ogni metodo di calibrazione."
+            ],
+            "testsPlanned": [
+              "Fondo noto con offset RGB; emissione diffusa contaminante; modalit\u00e0 con/senza rescale; mappa dei nuovi campioni ai limiti."
+            ],
+            "basis": "Installed documentation text read; scientific cautions and test proposals are study interpretations, not measured results."
+          },
+          "nativeValidation": "NOT_ESTABLISHED",
+          "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY"
+        }
+      }
+    ],
+    "currentEvidenceReconciliation": {
+      "date": "2026-10-14",
+      "evidence": [
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-BackgroundNeutralization-RGB-v1.json",
+          "sha256": "466212587d3f9d7743b761e5f88568731ce44d73e3391dacf7614fc2c9dad3ac"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-BackgroundNeutralization-RGB-v1.json",
+          "sha256": "fe31c2081672d83ad935986b3891cefa6fe0d7611f0cdd0cc64034e57ed6733b"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-BackgroundNeutralization-RGB-v1.json",
+          "sha256": "6c6ddd8fa94ce547c3d17775fcd11a90ad236f9d3ea6fd90f6a5a5f430fa7b6b"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-BackgroundNeutralization-statistiche-v1.json",
+          "sha256": "479a34e3a938a7dd60eabb2ae8d8a004c506f2bbc88a161f9e207cb11b201434"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-BackgroundNeutralization-soglie-v1.json",
+          "sha256": "9e8045f058e7d675468878d5f613f40101d85865f348e113cfd6eb0d56982a62"
+        }
+      ],
+      "findings": [
+        "Four emptyeligible-reference cases stillreturntrue;TargetBackground andRescale modifyinput,RescaleAsNeeded andTruncate leave thisfixture unchanged. Compatible withzero-background fallback,but internalcause unproved.",
+        "CleanROI,wholeview andseparatecleanreference yield exactsame outputs foreachmode onthisfixture. Direct all-bound-eligible arithmeticmean model doesnotexplain wholeview TargetBackground;median/robustsampling/ROI implementation notisolated.",
+        "ContaminatedROI plusTruncate almosterases patchcontrast;TargetBackground clipschannels asymmetrically. Rescale modes alterglobal contrast scale;reference/mode provenance required.",
+        "Sixhighfraction cases agreewithchannelmedian offsets,not generalbackend proof. Five disagreewithunweightedarithmeticmean.",
+        "DisabledROIcoordinates do notchangeoutput here;enabled low/highROIs do. This separatesinitialROI-ignored hypothesis forselectedfixtures.",
+        "RescaleAsNeeded positive fixture matchesunscaled mediansubtraction;negative fixture matchesglobalminmax model withinfrozen computationaltolerance.",
+        "Samegray quarter reference ismeasured asquarter withwidebounds andupper-above/lower-below controls;grayreference alone doesnotexplain earlierzero-compatible response.",
+        "Upper equality,upper-below andlower equality yieldzerobackground-compatible additiveoffset despite successfulprocessreturn;both bounds behaveexclusively inthese numericcontrols.",
+        "Installeddocument upperbound description rejectsvalues abovebound,which wouldinclude equality. This exactbinary equality fixture instead giveszeroreference-compatible behavior;no pixelmembership/backend audit oruniversalformatclaim."
+      ],
+      "limitations": [
+        "One deterministic mathematical RGBfixture;zero independentnoise fields.",
+        "Processnumeric/reference/mode contracts only;no colorresponse calibration,realcamera,scientificworkflowadmission orimage-qualitypreference.",
+        "Document claim aboutneutralization asprecondition doesnotestablishuniversal necessity forallcolorcalibrationmethods.",
+        "Emptyeligible reference outcome notassumed;successalone doesnotprovevalidskymeasurement.",
+        "Wholeview equality doesnotprove wholeviewreference suitability or identify internalestimator.",
+        "Initial darkpixel-only modecontrols followedbyonepositive andonenegative8x8fixture;bothselected branches matchnumeric hypotheses,not exhaustiveconditionalrescale/formatcoverage.",
+        "Success,gray appearance andsaved/reopen integrity do notestablish validreference orscientificcolor calibration.",
+        "Posthoc mechanism followup selectedfrominitialdevelopment anomaly;not independent scientificvalidation.",
+        "One deterministic two-levelRGBreference family,zero independentnoise fields.",
+        "Artificial independentreference/target brightness usedfornumeric contract isolation,not validreal-image colorcalibration.",
+        "Mode/threshold/reference API semantics only;no colorworkflowadmission.",
+        "Posthoc mechanismfollowup,notindependent sciencevalidation.",
+        "Exactbinaryquarter reference/bounds,no generalized formats/thresholdranges claim.",
+        "No pixelmembership orbackendsource audit;observedoffset compatibility only."
+      ],
+      "nativeCases": 40,
+      "savedReopenedPixelProofs": 40,
+      "newIndependentNoiseFields": 0,
+      "completeStudy": false
+    },
+    "unresolvedIssues": [
+      "One deterministic mathematical RGBfixture;zero independentnoise fields.",
+      "Processnumeric/reference/mode contracts only;no colorresponse calibration,realcamera,scientificworkflowadmission orimage-qualitypreference.",
+      "Document claim aboutneutralization asprecondition doesnotestablishuniversal necessity forallcolorcalibrationmethods.",
+      "Emptyeligible reference outcome notassumed;successalone doesnotprovevalidskymeasurement.",
+      "Wholeview equality doesnotprove wholeviewreference suitability or identify internalestimator.",
+      "Initial darkpixel-only modecontrols followedbyonepositive andonenegative8x8fixture;bothselected branches matchnumeric hypotheses,not exhaustiveconditionalrescale/formatcoverage.",
+      "Success,gray appearance andsaved/reopen integrity do notestablish validreference orscientificcolor calibration.",
+      "Posthoc mechanism followup selectedfrominitialdevelopment anomaly;not independent scientificvalidation.",
+      "One deterministic two-levelRGBreference family,zero independentnoise fields.",
+      "Artificial independentreference/target brightness usedfornumeric contract isolation,not validreal-image colorcalibration.",
+      "Mode/threshold/reference API semantics only;no colorworkflowadmission.",
+      "Posthoc mechanismfollowup,notindependent sciencevalidation.",
+      "Exactbinaryquarter reference/bounds,no generalized formats/thresholdranges claim.",
+      "No pixelmembership orbackendsource audit;observedoffset compatibility only."
+    ],
+    "scopedEvidenceTransitionHistory": [
+      {
+        "priorReconciliationFile": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Riconciliazione-scheda-BackgroundNeutralization-v1.json",
+        "sha256": "51285b64bca4296ca355d2756460952be0e211b8277813447dc0307f46a06750",
+        "nativeCasesPreviouslyRecorded": 20,
+        "priorLimitationsPreservedInImmutableReport": true
+      }
+    ]
+  },
+  "sourceIdentityPreserved": true,
+  "fullClosureEstablished": false,
+  "newIndependentNoiseFields": 0,
+  "completeStudy": false,
+  "previousReconciliation": {
+    "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Riconciliazione-scheda-BackgroundNeutralization-v1.json",
+    "sha256": "51285b64bca4296ca355d2756460952be0e211b8277813447dc0307f46a06750"
+  }
+}

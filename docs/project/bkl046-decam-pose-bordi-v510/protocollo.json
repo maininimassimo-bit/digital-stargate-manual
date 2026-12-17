@@ -1,0 +1,19 @@
+{
+  "schema": "BKL046_DECAM_S12_ARCHIVED_SCIENCE_EDGE_TRANSFER_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "field": "NGC1365",
+  "scienceShapeYX": [4094, 2046],
+  "scienceDetsec": "[10245:12284,18437:22524]",
+  "edgeDefinition": "Distance of block center from the actual science image array boundary, not a master-flat pixel registration.",
+  "bandsPixels": [0, 64, 128, 256],
+  "priorCodeSha256": "dea829b89933a46f08c4cec582057ae3c9346937d7fde090fd6d473b55de9fcc",
+  "priorProtocolSha256": "4a3d22e9cc945880fe7d24757c73f987275b677a599f99331303077ef4ec0122",
+  "v509Sha256": "dd57a60ca73a1884bd4fc5a0b691c534a748b29c8e7dab58b571871489c0683b",
+  "sampleOffsets": [-6, -2, 2, 6],
+  "blockPixels": 16,
+  "checkerboardPixels": 256,
+  "minSamples": 12,
+  "minBlocks": 24,
+  "method": "Use the three frozen InstCal NGC1365 r visits and detector S12. Compare all six ordered pairs. Map 16 regular sample positions per target block to reference pixels through FITS WCS and nearest-neighbour sampling. Require both DQ masks to be zero. Take paired medians with at least 12 valid samples. Training uses both detectors at least 256 pixels from an edge and half of a 256-pixel checkerboard. Fit counterpart slope and a target-coordinate additive plane with three four-MAD training-residual clipping passes. Evaluate the held center and the three target bands, with the reference block center at least 256 pixels from its edge. Record support and P95 absolute residual divided by median absolute target training signal.",
+  "limits": "Diagnostic on the same three processed dithered visits, in ordered pairs and repeated splits. The nearest-neighbour mapping and sky, PSF and source mismatch can affect residuals. No inference about the absolute flat or its causal contribution and no new detector calibration. No native run."
+}

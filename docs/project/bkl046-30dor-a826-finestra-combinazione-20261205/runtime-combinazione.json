@@ -1,0 +1,32 @@
+{
+  "candidateDefaults": {
+    "crsigma": "10.",
+    "crtype": "median",
+    "format": "Cube",
+    "ld": "1",
+    "pixfrac": "0.6,0.6",
+    "resample": "drizzle",
+    "save": "cube",
+    "weight": "exptime"
+  },
+  "candidatePlugin": "/usr/lib/x86_64-linux-gnu/cpl/plugins/muse-2.8.7/muse_exp_combine.so",
+  "combineExecuted": false,
+  "compiledDependencies": [
+    "muse_xcombine_weights",
+    "muse_xcombine_tables",
+    "muse_postproc_cube_load_output_wcs"
+  ],
+  "guestPluginIdentityVerified": false,
+  "historicalArguments": [
+    "--format=sdpCube",
+    "--save=cube,combined"
+  ],
+  "historicalParametersSha256": "f02364c8dbcd3b26d72a8028dceee6ad59f37a4f2a4e6bd408b912a9f0d50720",
+  "packageSha256": "4133d6873d3613913382d65bda1389aac4234ad701a57d42f06884cf278cc77a",
+  "patchArchiveSha256": "0d21c37beee4c100d8ad4fbe03e2bf96808ac41b70a59e10eaf1892ca133943c",
+  "pluginBytes": 487112,
+  "pluginSha256": "a3ec0729ffacc9ff3221ce2c647484a55d0340920e25d24387704a5d964ceee3",
+  "scientificEquivalenceVerified": false,
+  "scope": "archived Debian AMD64 module and historical parameters",
+  "sourceSha256": "c74a958eb3c02b3e209dcecff63700db557d2f3fd186a64d9b3df4aa5054c658"
+}

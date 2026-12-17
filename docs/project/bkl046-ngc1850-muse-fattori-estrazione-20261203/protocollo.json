@@ -1,0 +1,21 @@
+{
+  "schema": "BKL046_NGC1850_MUSE_PAIRED_EXTRACTION_FACTORS_V1",
+  "extractionScriptSha256": "b947b684dd19b0bbdceade8c2d60c52a40244cce0a9f4dd24baf8e98a86027eb",
+  "latestReportSha256": "1b15e5c6c36203dcca47feb28052237910966f9f0503e63b76cac7a5cdf73ce5",
+  "historicalV687ReportSha256": "52d504c9a1c62c1d271004a34ae4ceecf91e4ac6084a266b7161a84883eb3e2d",
+  "radiusArcsec": [
+    0.8,
+    1.05,
+    1.25
+  ],
+  "moffatBeta": [
+    2.5,
+    3.5
+  ],
+  "backgroundDegree": [
+    1,
+    2
+  ],
+  "comparison": "Same instrument data, frozen input PSF solver, no per-visit model choice. For each factor compare adjacent levels while holding the others fixed and require eligibility in the visit and reference for both stars.",
+  "diagnostic": "Log double colour ratio in visit minus reference. Report contrasts holding each other factor fixed, interactions where eligible and full support."
+}

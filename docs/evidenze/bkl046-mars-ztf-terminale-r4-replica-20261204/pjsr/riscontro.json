@@ -1,0 +1,33 @@
+{
+  "schema": "BKL046_MARS_ZTF_PJSR_DRIVER_FIXTURE_V1",
+  "driverSha256": "2fcda624f421f39eab04b3e9f0165d03651be6bc0ea8eaba44f349bee01f86ae",
+  "bundleSha256": "0cce69bd54cca1c27548999f1e7faa5df144c24246f6cfcf9687f519ddded9ad",
+  "combinedSha256": "95d1db441562a8c775a644a16445b801cc9ef0049ee7b698d66a3a2b7ea4c038",
+  "successfulSequence": [
+    "Gaia",
+    "SPFC:Orion",
+    "MGC:Orion",
+    "apply:Orion",
+    "SPFC:M20",
+    "MGC:M20"
+  ],
+  "negativeCases": [
+    "held",
+    "inputChanged",
+    "wrongModelReference",
+    "orionUnheld",
+    "changedStart",
+    "lostM20",
+    "closeAlsoFails",
+    "badTerminalAck",
+    "badCustody",
+    "falseAttempt"
+  ],
+  "terminalClaimSentOnOriginalChannel": true,
+  "terminalReadbackSent": true,
+  "noDiagnosticRemainedInconclusive": true,
+  "realComponentSequenceAndProtocol": true,
+  "nativeHostSimulated": true,
+  "nativeExecutions": 0,
+  "admissionRequested": false
+}

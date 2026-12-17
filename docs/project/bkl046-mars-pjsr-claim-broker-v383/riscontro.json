@@ -1,0 +1,20 @@
+{
+  "schema": "BKL046_MARS_PJSR_SIGNED_CLAIM_BROKER_FIXTURE_V1",
+  "checks": [
+    "broker_and_operator_both_verify_acquire",
+    "occupied_registry_leaves_no_claim",
+    "expired_operator_permit_leaves_no_claim",
+    "lost_reply_burns_nonce_across_new_authority",
+    "changed_receipt_is_rejected",
+    "receipt_cannot_switch_challenges_or_keys",
+    "already_signed_receipt_cannot_outlive_deadline",
+    "remote_client_no_local_claim",
+    "remote_client_no_retry",
+    "remotely_consumed_nonce_stays_rejected"
+  ],
+  "realNtfsMarker": true,
+  "ephemeralBrokerKey": true,
+  "configuredServiceInstalled": false,
+  "canonicalUnchanged": true,
+  "pixInsightStarted": false
+}

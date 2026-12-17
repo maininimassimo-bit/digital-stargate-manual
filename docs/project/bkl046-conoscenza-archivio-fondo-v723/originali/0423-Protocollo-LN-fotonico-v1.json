@@ -1,0 +1,74 @@
+{
+  "status": "FROZEN_PHOTON_READ_REFERENCE_NOISE_BEFORE_NATIVE_EXECUTION",
+  "parent": {
+    "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\local-normalization-affine-protocol-v1\\input.json",
+    "sha256": "876319fff6825b31026da04ec37fe878102124ceb59bba3932676cfeaadc1031"
+  },
+  "geometry": [
+    256,
+    256,
+    1
+  ],
+  "gain": 0.7,
+  "extraPhotonBackgroundIntensity": 0.03,
+  "targetPhotonScale": 100000,
+  "referencePhotonScale": 200000,
+  "regimes": [
+    {
+      "id": "target_poisson",
+      "readNoiseElectrons": 0,
+      "referenceNoisy": false
+    },
+    {
+      "id": "target_poisson_read",
+      "readNoiseElectrons": 5,
+      "referenceNoisy": false
+    },
+    {
+      "id": "target_and_reference_poisson_read",
+      "readNoiseElectrons": 5,
+      "referenceNoisy": true
+    }
+  ],
+  "developmentPairsPerRegime": 16,
+  "verificationPairsPerRegime": 64,
+  "totalPairs": 240,
+  "independentNoiseFrames": 320,
+  "plannedNativeCalls": 480,
+  "candidateMethods": [
+    "psf",
+    "multiscale"
+  ],
+  "fixedParameters": {
+    "scale": 64,
+    "localScaleCorrections": false,
+    "noScale": false,
+    "saturationRelative": false,
+    "saturationThreshold": 0.75,
+    "truncate": false
+  },
+  "knownOracle": {
+    "trueApertureFlux": 2.8183757075315903,
+    "targetScalarVariance": "sum(w^2*(meanTarget/targetPhotonScale+(readNoiseElectrons/targetPhotonScale)^2))/gain^2",
+    "referenceScalarVariance": "sum(w^2*(truth/referencePhotonScale+(readNoiseElectrons/referencePhotonScale)^2)) when reference noisy else0",
+    "normalApproximationIntervalZ": 1.959963984540054
+  },
+  "endpoints": [
+    "Directreturn/failure andexactsave/reopen withreference/input preservation",
+    "Normalizedflux versusnoiseless synthetictruth",
+    "Normalizedflux versusactualreference measurement separately",
+    "Known-gain target-only oracle andtarget-minus-reference contrast oracle;normalinterval approximateforPoisson,notnativevariance estimator",
+    "Failures retained inintended denominators"
+  ],
+  "splitPolicy": "PCG64 SeedSequence[20261014,10+splitIndex,regimeIndex,pairIndex,0target/1reference];disjoint frompriorGaussian draws",
+  "countingUnit": "Noisy input image realization:240targets+80noisyreferences;Poisson+read componentswithin oneimage notcounted separately;two methods shareeachpair",
+  "limits": [
+    "Expected-perpixel template inherited frompoint-sampledGaussian morphology;notphysicallyintegrated opticalPSF ornewastronomicalscenes",
+    ".03 isadditionalphotonbackground,not a noiseless electronicbias;mean subtraction doesnotremove its shotnoise",
+    "Normal95interval isapproximatecounterfactual forPoisson/read,notexactadaptiveLN uncertainty;oracle coverage mustbeverified",
+    "Known fluxgain andphoton scales aregenerator parameters,not validatedmaster measurements",
+    "No scientific/runtime/portal admission orIAweighttraining;field accountingpendingexecution/replay"
+  ],
+  "scientificAdmission": false,
+  "completeStudy": false
+}

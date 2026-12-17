@@ -1,0 +1,15 @@
+{
+  "schema": "BKL046_DECAM_XP_GR_HEADER_ZEROPOINT_V1",
+  "v325": "6b0fefb8b9cbb4eadeb69cb7245115239f1cfd850a406453c62f4475fba27f76",
+  "gAcq": "5ebb98365112ed56e91efdfbbb81c0ce68c57476ee07a25f62aa9e91b88ebd53",
+  "rAcq": "f9ee894ac95056b56e7c0aff87eef6af0eb04d4d194e4c0365c5b7704af30e0f",
+  "coverage": "1aabce42b4d3641fe608afb18a4ba7020e07c2b937ad58803d70b7ff61b1ac37",
+  "xp": "137017d420ac7c71067d0c0aae5270785de274c1052ee302e66b76e32ec98a7f",
+  "band": "6c89073305262e76513b502e02473cd37ff9237e5c229544a80dc3743b80f1c7",
+  "capsule": "b206e8ec180be461948fe5a55027e1677a52377cf838481ab3bb2666067c55e4",
+  "model": "3dc0f2c73852eaa3082e21f21451a96bb20572fb4da9df4ffe721b0b2459ac88",
+  "runner": "9ea9614e2a4b30b3744c7c38dce8ac714db502539a16bf88f57bb1b9736b6e4c",
+  "primary": "For all v325 F(5) fixed-0 measurements with frozen Gaia XP coefficients, compare instrumental g-r plus primary MAGZERO(g)-MAGZERO(r) against DECam g/r synthetic AB from the DES DR1 mean focal-plane passbands. Use no measured target stars to fit an offset. Check MAGZERO-MAGZPT against 2.5 log10(EXPTIME) to within 0.002 mag in each accepted exposure. Retain all PHOTFLAG/PHOTREF states as metadata. Record absolute g and r residuals and uncentered color residual. Compare no-reference-atmosphere response as sensitivity.",
+  "covariance": "Propagate the g-r gradient jointly in each arm with shared XP coefficients, using their published covariance. Report BP/RP independent sigma and upper bound in the presence of unknown cross-arm covariance. This excludes DECam measurement error and zero-point systematics.",
+  "limits": "The frozen XP cohort has six NGC1291 stars and none in NGC253. If the calibration headers use Gaia, the catalogue comparison can share a calibration dependency. Non-photometric nights and small apertures preclude qualifying absolute accuracy. No scientific closure."
+}

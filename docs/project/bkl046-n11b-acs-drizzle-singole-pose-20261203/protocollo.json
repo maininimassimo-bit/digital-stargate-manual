@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_N11B_EXPOSURE_PAIRING_V1",
+  "fields": [
+    "4662155977262804480",
+    "4662155977262805504",
+    "4662155977299073920"
+  ],
+  "scope": "All 57 configurations passing both-exposure support under every archived weight model.",
+  "design": "Drizzle each FLC individually with the exact archived geometry. Score four singleton Visit02-minus-Visit01 pairings, the uniform coadd and the per-exposure background ERR coadd using the intersection of detector coverage of all four mapped exposures. Compare the signed difference with the original per-visit support readback.",
+  "endpoint": "Enclosed fraction inside .10 arcsec normalized to .25 arcsec. Score whether singleton pairings span zero, whether weighting change persists on common support, and preserve failures and fewer replicates.",
+  "limits": "Pairs and configurations share data. Interpolated drizzle outputs and support do not establish physical independence, a true PSF change, native qualification or HLA reconstruction."
+}

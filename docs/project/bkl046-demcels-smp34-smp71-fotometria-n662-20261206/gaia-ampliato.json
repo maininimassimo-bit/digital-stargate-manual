@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_SMP34_GAIA_CATALOG_EXPANSION_V1",
+  "target": "LMC-SMP-34",
+  "coneRadiusDegrees": 0.1,
+  "name": "LMC-SMP-34-gaia-ampliato.csv",
+  "sha256": "ed471bf59365933b276185550549876b774df3f3e50089d4c01b9c5c21983937",
+  "bytes": 3444815,
+  "rows": 30206,
+  "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&FORMAT=csv&LANG=ADQL&QUERY=SELECT+TOP+40000+source_id%2Cra%2Cdec%2Cphot_g_mean_mag%2Cpmra%2Cpmdec%2Cruwe%2Cduplicated_source+FROM+gaiadr3.gaia_source+WHERE+phot_g_mean_mag%3C20.6+AND+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C77.5715833333%2C-68.8063888889%2C0.10%29%29+ORDER+BY+source_id&MAXREC=40000"
+}

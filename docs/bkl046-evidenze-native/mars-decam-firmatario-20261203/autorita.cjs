@@ -1,0 +1,240 @@
+'use strict';
+
+const crypto = require('node:crypto');
+const operation = 'BKL046_MARS_DECAM_REFERENCE_DIAGNOSTIC_001';
+const roles = ['arb','rq','deployment','operator'];
+const actions = ['ACQUIRE','START_NATIVE','CLOSE_NATURAL','RELEASE'];
+const pin = /^[a-f0-9]{64}$/;
+const uuid4 = /^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/;
+const hash = raw => crypto.createHash('sha256').update(raw).digest('hex');
+
+function canonical(value) {
+    if (Array.isArray(value)) return '[' + value.map(canonical).join(',') + ']';
+    if (value !== null && typeof value === 'object') return '{' + Object.keys(value).sort()
+        .map(k => JSON.stringify(k) + ':' + canonical(value[k])).join(',') + '}';
+    return JSON.stringify(value);
+}
+
+function decode(raw) {
+    if (!Buffer.isBuffer(raw) || !raw.length || raw.length > 65536) throw Error('MARS_AUTH_BYTES');
+    const result = JSON.parse(raw.toString('utf8'));
+    if (!Buffer.from(canonical(result)).equals(raw)) throw Error('MARS_AUTH_NONCANONICAL');
+    return result;
+}
+
+function fields(body, keys) {
+    if (!body || typeof body !== 'object' || Array.isArray(body) ||
+        Object.keys(body).sort().join(',') !== [...keys].sort().join(',')) throw Error('MARS_AUTH_FIELDS');
+}
+
+function link(body, expected, reason) {
+    if (Object.entries(expected).some(([k,v])=>body[k]!==v)) throw Error(reason);
+}
+
+function pub(encoded) {
+    if (typeof encoded !== 'string') throw Error('MARS_AUTH_KEY');
+    const key = crypto.createPublicKey({key:Buffer.from(encoded,'base64'),type:'spki',format:'der'});
+    if (key.asymmetricKeyType!=='ed25519' ||
+        key.export({type:'spki',format:'der'}).toString('base64')!==encoded) throw Error('MARS_AUTH_KEY');
+    return key;
+}
+
+function signed(raw,key) {
+    const envelope=decode(raw);
+    fields(envelope,['body','signature']);
+    const sig=Buffer.from(envelope.signature,'base64');
+    if (sig.length!==64 || sig.toString('base64')!==envelope.signature ||
+        !crypto.verify(null,Buffer.from(canonical(envelope.body)),key,sig)) throw Error('MARS_AUTH_SIGNATURE');
+    return envelope.body;
+}
+
+function atTime(body, now, reason) {
+    if (![body.notBeforeMs,body.expiresAtMs,now].every(Number.isSafeInteger) ||
+        body.notBeforeMs<=0 || now<body.notBeforeMs || now>=body.expiresAtMs) throw Error(reason);
+}
+
+function verifyChain({trustRaw,trustSha256,subjectRaw,subjectSha256,arbRaw,rqRaw,enrollmentRaw,ownerRaw,
+                      installedLauncherSha256,installedPixInsightSha256,installedR4ManifestSha256,installedEvidenceSha256}) {
+    if (![trustSha256,subjectSha256,installedLauncherSha256,installedPixInsightSha256,installedR4ManifestSha256,
+        installedEvidenceSha256].every(value=>typeof value==='string'&&pin.test(value))) throw Error('MARS_AUTH_CONFIG');
+    const trust=decode(trustRaw);
+    if (hash(trustRaw)!==trustSha256) throw Error('MARS_AUTH_TRUST_PIN');
+    fields(trust,['schema',...roles]);
+    if (trust.schema!=='DECAM_SCIENCE_ROLE_TRUST_V1'||new Set(roles.map(role=>trust[role])).size!==roles.length)
+        throw Error('MARS_AUTH_INDEPENDENT_ROLES');
+    const keys=Object.fromEntries(roles.map(role=>[role,pub(trust[role])]));
+
+    const subject=decode(subjectRaw);
+    if (hash(subjectRaw)!==subjectSha256) throw Error('MARS_AUTH_SUBJECT_PIN');
+    fields(subject,['schema','operation','host','launcherComplete','launcherSha256','pixInsightSha256','r4ManifestSha256','descriptorSha256','slot','evidenceSha256']);
+    const program={launcherSha256:installedLauncherSha256,pixInsightSha256:installedPixInsightSha256,
+        r4ManifestSha256:installedR4ManifestSha256,evidenceSha256:installedEvidenceSha256,
+        descriptorSha256:'87de96a7244cae86df004de20f01e372c4c9ccc5421d292d11b8cec9c3fe5b32',slot:221};
+    link(subject,{schema:'DECAM_SCIENCE_NATIVE_LAUNCHER_SUBJECT_V1',operation,host:'DSG-SHARED',launcherComplete:true,
+        ...program},'MARS_AUTH_SUBJECT_SCOPE');
+    const reviewFields=['schema','operation','decision','role','subjectSha256'];
+    const arb=signed(arbRaw,keys.arb),rq=signed(rqRaw,keys.rq);
+    fields(arb,reviewFields);
+    fields(rq,[...reviewFields,'arbSha256']);
+    const review={schema:'DECAM_SCIENCE_REVIEW_V1',operation,decision:'APPROVED',subjectSha256};
+    const arbSha256=hash(arbRaw),rqSha256=hash(rqRaw);
+    link(arb,{...review,role:'ARB'},'MARS_AUTH_ARB_SCOPE');
+    link(rq,{...review,role:'RQ',arbSha256},'MARS_AUTH_RQ_SCOPE');
+
+    const enrollment=signed(enrollmentRaw,keys.deployment);
+    const common={operation,host:'DSG-SHARED',subjectSha256,arbSha256,rqSha256,...program};
+    fields(enrollment,['schema',...Object.keys(common),'notBeforeMs','expiresAtMs','sessionNonce','operatorPublic']);
+    link(enrollment,{schema:'DECAM_SCIENCE_NATIVE_ENROLLMENT_V1',operatorPublic:trust.operator,...common},
+        'MARS_AUTH_ENROLLMENT_SCOPE');
+    if (typeof enrollment.sessionNonce!=='string'||!/^[a-f0-9]{32}$/.test(enrollment.sessionNonce))
+        throw Error('MARS_AUTH_ENROLLMENT_NONCE');
+    const owner=signed(ownerRaw,keys.operator);
+    fields(owner,['schema','enrollmentSha256','operation','sessionNonce','actions','notBeforeMs','expiresAtMs','maxStarts']);
+    link(owner,{schema:'DECAM_SCIENCE_OPERATOR_GRANT_V1',enrollmentSha256:hash(enrollmentRaw),operation,
+        sessionNonce:enrollment.sessionNonce,maxStarts:1},'MARS_AUTH_OWNER_SCOPE');
+    if (canonical(owner.actions)!==canonical(actions)||!(owner.notBeforeMs>=enrollment.notBeforeMs)||
+        !(owner.expiresAtMs<=enrollment.expiresAtMs)) throw Error('MARS_AUTH_OWNER_ACTIONS');
+
+    return Object.freeze({keys:Object.freeze(keys),program:Object.freeze(program),enrollment:Object.freeze(enrollment),
+        owner:Object.freeze(owner),subjectSha256,operatorGrantSha256:hash(ownerRaw),enrollmentSha256:hash(enrollmentRaw)});
+}
+
+function openAuthority(options) {
+    const {readReservation,claimStore,readOriginal,readTerminal,verifyExit}=options;
+    if ([readReservation,readOriginal,readTerminal,verifyExit,claimStore?.claim].some(fn=>typeof fn!=='function'))
+        throw Error('MARS_AUTH_CONFIG');
+    const {keys,program,enrollment,owner,subjectSha256,operatorGrantSha256,enrollmentSha256}=verifyChain(options);
+
+    let next=0, failed=false, usage=null, startProof=null, closeProof=null, binding=null, baseline=null;
+    function validTime(){
+        const now=Date.now();
+        atTime(enrollment,now,'MARS_AUTH_ENROLLMENT_TIME');
+        atTime(owner,now,'MARS_AUTH_OWNER_TIME');
+    }
+    function live(expected){
+        const row=readReservation();
+        if(!uuid4.test(expected)||row?.reservation!==expected||row?.operation!==operation||
+           !Number.isSafeInteger(row?.session)||row.session<1||!Number.isSafeInteger(row?.originalParentPid)||
+           row.originalParentPid<1||![row.activeSha256,row.originalSha256].every(x=>pin.test(x)))
+            throw Error('MARS_AUTH_RESERVATION');
+        const state=canonical(Object.fromEntries(['reservation','operation','session','originalParentPid','activeSha256','originalSha256']
+            .map(key=>[key,row[key]])));
+        if(baseline!==null && state!==baseline)throw Error('MARS_AUTH_RESERVATION_DRIFT');
+        baseline=state;
+        return row;
+    }
+    function guarded(action){
+        if(failed)throw Error('MARS_AUTH_FENCED');
+        try{validTime();return action();}catch(e){failed=true;throw e;}
+    }
+    function permit(packet,request){
+        const body=signed(packet,keys.operator);
+        fields(body,['schema',...Object.keys(request),'sessionNonce','operatorGrantSha256','notBeforeMs','expiresAtMs']);
+        link(body,{schema:'DECAM_SCIENCE_ACTION_PERMIT_V1',...request,sessionNonce:enrollment.sessionNonce,
+                   operatorGrantSha256},'MARS_AUTH_ACTION_PACKET_SCOPE');
+        if(body.notBeforeMs<owner.notBeforeMs||body.expiresAtMs>owner.expiresAtMs)
+            throw Error('MARS_AUTH_ACTION_PACKET_TIME');
+        atTime(body,Date.now(),'MARS_AUTH_ACTION_PACKET_TIME');
+        live(request.reservation);
+        return body.expiresAtMs;
+    }
+    validTime();
+    function acquire(){return guarded(()=>{
+        if(next!==0)throw Error('MARS_AUTH_ORDER');
+        const claim=claimStore.claim(Object.freeze({operation,sessionNonce:enrollment.sessionNonce,
+             enrollmentSha256,operatorGrantSha256,subjectSha256}));
+        if(claim?.sessionNonce!==enrollment.sessionNonce||!pin.test(claim?.recordSha256))
+            throw Error('MARS_AUTH_CLAIM_UNCONFIRMED');
+        validTime();
+        usage=claim.recordSha256;next=1;
+        return Object.freeze({action:'ACQUIRE',claimSha256:usage,sessionNonce:enrollment.sessionNonce});
+    });}
+    function equals(left,right){return canonical(left)===canonical(right);}
+    function awaiting(phase){if(next!==phase) throw Error('MARS_AUTH_ORDER');}
+    function current(proof){
+        if(Date.now()>=proof.expiresMs) throw Error('MARS_AUTH_PERMIT_EXPIRED');
+        live(proof.reservation);
+    }
+
+    function start(request,packet){return guarded(()=>{
+        awaiting(1);
+        fields(request,['action','operation','reservation','session','slot','bindingSha256','entrySha256']);
+        link(request,{action:'START_NATIVE',operation,slot:program.slot},'MARS_AUTH_START_SCOPE');
+        if(![request.bindingSha256,request.entrySha256].every(x=>pin.test(x))||live(request.reservation).session!==request.session)
+            throw Error('MARS_AUTH_START_SCOPE');
+        const expiresMs=permit(packet,request);
+        startProof=Object.freeze({...request,expiresMs});
+        next=2;
+        return startProof;
+    });}
+    function consumeStart(seen,request){return guarded(()=>{
+        awaiting(2);
+        if(!equals(seen,startProof)||!equals({...request,expiresMs:startProof.expiresMs},startProof)||
+           Object.hasOwn(request,'expiresMs')) throw Error('MARS_AUTH_START_CONSUMPTION');
+        current(startProof);
+        next=3;
+        return true;
+    });}
+    function assertRunning(expected){return guarded(()=>{
+        awaiting(3);
+        if(expected!==startProof.reservation) throw Error('MARS_AUTH_START_LOST');
+        current(startProof);
+        return true;
+    });}
+
+    function observeClose(request){
+        const original=readOriginal();
+        const terminal=readTerminal();
+        link(original,{pid:request.pid,hwnd:request.hwnd,session:request.session,
+            creationFiletime:request.creationFiletime,originalHandleVerified:true},
+            'MARS_AUTH_CLOSE_ORIGINAL');
+        link(terminal,{receiptSha256:request.terminalSha256,descriptorSha256:request.descriptorSha256,
+            bindingSha256:request.bindingSha256,operation,reservation:request.reservation,
+            request:request.request,nonce:request.nonce,slot:request.slot,session:request.session},
+            'MARS_AUTH_CLOSE_TERMINAL');
+        live(request.reservation);
+    }
+    function close(request,packet){return guarded(()=>{
+        awaiting(3);
+        current(startProof);
+        fields(request,['action','operation','reservation','request','nonce','bindingSha256','descriptorSha256',
+                        'slot','terminalSha256','frameSha256','pid','hwnd','session','creationFiletime']);
+        link(request,{action:'CLOSE_NATURAL',operation,reservation:startProof.reservation,slot:program.slot,
+            session:startProof.session,bindingSha256:startProof.bindingSha256,
+            descriptorSha256:program.descriptorSha256},'MARS_AUTH_CLOSE_SCOPE');
+        if(![request.terminalSha256,request.frameSha256].every(x=>pin.test(x))||
+           !/^[A-Za-z0-9_-]{1,128}$/.test(request.request)||!/^[a-f0-9]{32}$/.test(request.nonce)||
+           !/^[1-9][0-9]{0,19}$/.test(request.creationFiletime)||
+           ![request.pid,request.hwnd].every(x=>Number.isSafeInteger(x)&&x>0)) throw Error('MARS_AUTH_CLOSE_SCOPE');
+        observeClose(request);
+        const expiresMs=permit(packet,request);
+        binding=Object.freeze({...request});
+        closeProof=Object.freeze({...binding,expiresMs});
+        next=4;
+        return closeProof;
+    });}
+    function consumeClose(seen,request){return guarded(()=>{
+        awaiting(4);
+        if(!equals(seen,closeProof)||!equals(request,binding)) throw Error('MARS_AUTH_CLOSE_CONSUMPTION');
+        current(closeProof);
+        observeClose(binding);
+        current(closeProof);
+        next=5;
+        return true;
+    });}
+    function release(proof){return guarded(()=>{
+        awaiting(5);
+        fields(proof,['reservation','terminalSha256','frameSha256','pid','creationFiletime',
+                     'exitCode','windowGone','originalHandleVerified']);
+        link(proof,{reservation:closeProof.reservation,terminalSha256:closeProof.terminalSha256,
+            frameSha256:closeProof.frameSha256,pid:closeProof.pid,creationFiletime:closeProof.creationFiletime,
+            exitCode:0,windowGone:true,originalHandleVerified:true},'MARS_AUTH_RELEASE_EXIT');
+        if(verifyExit(Object.freeze({...proof}))!==true) throw Error('MARS_AUTH_EXIT_UNVERIFIED');
+        live(proof.reservation);
+        next=6;
+        return Object.freeze({action:'RELEASE',reservation:proof.reservation,claimSha256:usage});
+    });}
+    return Object.freeze({acquire,start,consumeStart,assertRunning,close,consumeClose,release});
+}
+
+module.exports={openAuthority,verifyChain};

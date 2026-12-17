@@ -1,0 +1,7 @@
+# BKL-046 · Storage Variable15 con replica R4 reale
+
+Il collaudo carica per impronta il coordinatore installato e usa la stessa funzione serve su due registri isolati. Ogni prenotazione lega un processo originale Python creato dal chiamante. Il verificatore rilegge i record attivo, acquisizione e originale e controlla per entrambi i processi la parentela Windows, l’esistenza dell’handle e l’istante di creazione.
+
+Con l’originale ancora attivo, lo storage ha scritto e riletto il payload simulato. Nel secondo scenario, l’originale è uscito tra la risoluzione del piano e il sigillo. R4 conservava ancora il record attivo, ma il controllo del processo ha respinto il sigillo. Il coordinatore ha potuto rilasciare entrambe le prenotazioni di prova dopo aver osservato l’uscita reale del rispettivo originale. Il test iniziale si era fermato in attesa della chiusura del canale Node. Il collaudo pubblicato chiude lo stdin del client dopo il comando finale.
+
+Per riprodurre usare copie locali dei tre programmi con coordinatore, Node, directory dei programmi, adattatore storage, parser del bridge, payload simulato verificato, una nuova directory di lavoro e un nuovo output. Il verificatore qui consegnato è limitato ai registri di replica. Restano da integrare l’autorità del launcher in produzione e il provider PJSR. Nessuna scrittura sul registro canonico, nessuna ammissione canonica e nessuna esecuzione PixInsight. [Storage del bridge](../variable15-storage-bridge-20261203/README.md)

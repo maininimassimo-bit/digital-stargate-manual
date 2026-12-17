@@ -1,0 +1,200 @@
+{
+  "schema": "BKL046-SPCC-NGC1850-photometric-corrections-v669",
+  "planSha256": "225784c1bc40a92d8de61a6e881207de332f5e62ab3de7dd4237d9cad303d5b5",
+  "filterCalibrations": {
+    "F656N": {
+      "dataset": "ibch01ttq",
+      "mjd": 55391.55170465,
+      "referencePhtflam2": 1.66e-17,
+      "epochPhtflam2": 1.660420330635233e-17,
+      "tableOverHeaderPhtflam2": 1.0000000184502882,
+      "countTransfer": 0.9997468528736503,
+      "fluxcorrScale": 0.9685828925984,
+      "pamOffset": [
+        1019,
+        1027
+      ]
+    },
+    "F502N": {
+      "dataset": "ibch01tvq",
+      "mjd": 55391.55651947,
+      "referencePhtflam2": 5.112e-18,
+      "epochPhtflam2": 5.119145710499715e-18,
+      "tableOverHeaderPhtflam2": 0.9999999825165587,
+      "countTransfer": 0.9986041205107605,
+      "fluxcorrScale": 1.004449758702,
+      "pamOffset": [
+        1019,
+        1027
+      ]
+    },
+    "F673N": {
+      "dataset": "ibch01u9q",
+      "mjd": 55391.57906576,
+      "referencePhtflam2": 2.2447e-18,
+      "epochPhtflam2": 2.2447e-18,
+      "tableOverHeaderPhtflam2": 1.0,
+      "countTransfer": 1.0,
+      "fluxcorrScale": 1.023185132071,
+      "pamOffset": [
+        1019,
+        1027
+      ]
+    }
+  },
+  "eeFractions": {
+    "F502N": {
+      "3": 0.76092,
+      "5": 0.84992
+    },
+    "F656N": {
+      "3": 0.73362,
+      "5": 0.83243
+    },
+    "F673N": {
+      "3": 0.73588,
+      "5": 0.83916
+    }
+  },
+  "anchor": "4661271076629345152",
+  "results": [
+    {
+      "sourceId": "4661271072268077952",
+      "ratios": [
+        {
+          "numerator": "F502N",
+          "radiusPixels": 3,
+          "rawResidual": 0.13123558879608055,
+          "pamResidual": 0.13124452345548354,
+          "inverseFluxcorrResidual": 0.0908500731589943,
+          "apertureResidual": 0.05171296676510195,
+          "correctedResidual": 0.05291647315858494,
+          "correctedDoubleRatioResidual": 0.05632841589862081
+        },
+        {
+          "numerator": "F502N",
+          "radiusPixels": 5,
+          "rawResidual": 0.12334016456097174,
+          "pamResidual": 0.12334847740799182,
+          "inverseFluxcorrResidual": 0.08323597892032075,
+          "apertureResidual": 0.06094470765794724,
+          "correctedResidual": 0.062158778206802046,
+          "correctedDoubleRatioResidual": 0.06104798078560458
+        },
+        {
+          "numerator": "F673N",
+          "radiusPixels": 3,
+          "rawResidual": 0.1289236051692213,
+          "pamResidual": 0.12893206488670805,
+          "inverseFluxcorrResidual": 0.06868664397204682,
+          "apertureResidual": 0.06540454388048733,
+          "correctedResidual": 0.0651348397818039,
+          "correctedDoubleRatioResidual": 0.060187291473656535
+        },
+        {
+          "numerator": "F673N",
+          "radiusPixels": 5,
+          "rawResidual": 0.1397339111876812,
+          "pamResidual": 0.13974291902058344,
+          "inverseFluxcorrResidual": 0.07892057724593426,
+          "apertureResidual": 0.070267715473608,
+          "correctedResidual": 0.06999678027701095,
+          "correctedDoubleRatioResidual": 0.06752035643339882
+        }
+      ]
+    },
+    {
+      "sourceId": "4661271076597871488",
+      "ratios": [
+        {
+          "numerator": "F502N",
+          "radiusPixels": 3,
+          "rawResidual": 0.26119118562976995,
+          "pamResidual": 0.2611921832230222,
+          "inverseFluxcorrResidual": 0.2161575652397174,
+          "apertureResidual": 0.17252472403296193,
+          "correctedResidual": 0.17386647890951457,
+          "correctedDoubleRatioResidual": 0.17767035634194928
+        },
+        {
+          "numerator": "F502N",
+          "radiusPixels": 5,
+          "rawResidual": 0.24316488085839505,
+          "pamResidual": 0.24315087889356146,
+          "inverseFluxcorrResidual": 0.1987604793404103,
+          "apertureResidual": 0.17409189784607682,
+          "correctedResidual": 0.17543544608618333,
+          "correctedDoubleRatioResidual": 0.17420618480332606
+        },
+        {
+          "numerator": "F673N",
+          "radiusPixels": 3,
+          "rawResidual": 0.18648488070783276,
+          "pamResidual": 0.18649256147639925,
+          "inverseFluxcorrResidual": 0.12317542663584202,
+          "apertureResidual": 0.11972598316109484,
+          "correctedResidual": 0.11944252774615838,
+          "correctedDoubleRatioResidual": 0.11424272038153083
+        },
+        {
+          "numerator": "F673N",
+          "radiusPixels": 5,
+          "rawResidual": 0.12808334789421583,
+          "pamResidual": 0.1280860934328516,
+          "inverseFluxcorrResidual": 0.06788581775580416,
+          "apertureResidual": 0.05932145392352339,
+          "correctedResidual": 0.05905328974158208,
+          "correctedDoubleRatioResidual": 0.0566021937507204
+        }
+      ]
+    },
+    {
+      "sourceId": "4661271076629345152",
+      "ratios": [
+        {
+          "numerator": "F502N",
+          "radiusPixels": 3,
+          "rawResidual": 0.07091483489250461,
+          "pamResidual": 0.07092122717642813,
+          "inverseFluxcorrResidual": 0.03268079958921266,
+          "apertureResidual": -0.004369331605637572,
+          "correctedResidual": -0.003230001852343678,
+          "correctedDoubleRatioResidual": 0.0
+        },
+        {
+          "numerator": "F502N",
+          "radiusPixels": 5,
+          "rawResidual": 0.058709556471388646,
+          "pamResidual": 0.058716003187960775,
+          "inverseFluxcorrResidual": 0.020911399424452082,
+          "apertureResidual": -9.733125129840481e-05,
+          "correctedResidual": 0.0010468870789188678,
+          "correctedDoubleRatioResidual": 0.0
+        },
+        {
+          "numerator": "F673N",
+          "radiusPixels": 3,
+          "rawResidual": 0.06483549238400377,
+          "pamResidual": 0.06484210286797198,
+          "inverseFluxcorrResidual": 0.00801684057783425,
+          "apertureResidual": 0.004921066729236978,
+          "correctedResidual": 0.004666673848986003,
+          "correctedDoubleRatioResidual": 0.0
+        },
+        {
+          "numerator": "F673N",
+          "radiusPixels": 5,
+          "rawResidual": 0.06764657001216112,
+          "pamResidual": 0.06765450621333469,
+          "inverseFluxcorrResidual": 0.01067916011515102,
+          "apertureResidual": 0.0025735893687202083,
+          "correctedResidual": 0.0023197907456171674,
+          "correctedDoubleRatioResidual": 0.0
+        }
+      ]
+    }
+  ],
+  "correctedForCTE": false,
+  "independentPhotometricCalibrationValidated": false,
+  "scientificClosures": 0
+}

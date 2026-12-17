@@ -1,0 +1,648 @@
+{
+  "process": "Gaia",
+  "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.133.json",
+  "parentKnowledgeSha256": "0f358b627abd6d91f5bedfff44ea4f569479524d7ae983b5a18fcd01074e4f1c",
+  "priorCard": {
+    "id": "interface_policy:Gaia",
+    "name": "Gaia",
+    "kind": "interface_application_policy",
+    "source": {
+      "filename": "Riferimento-processi-installati-v1.json",
+      "sha256": "4503667d5c137778aedc4406e9c61b6de99182f63fc8c5985e1d8404e15bbe85",
+      "objectId": "Gaia",
+      "publicPCLSources": [
+        "src/modules/processes/Gaia/GaiaProcess.cpp"
+      ]
+    },
+    "studyStatus": "DOCUMENTATION_AND_LATER_SCOPED_EVIDENCE_RECONCILED_NOT_COMPLETE",
+    "reviewedSections": [
+      "Captured property/constant interface; available PCL process-definition catalog; purpose and restrictions are explicit scientific interpretations."
+    ],
+    "unresolvedIssues": [
+      "Revisione completa del modulo, epoche/proper motion/parallassi, spettri, passband e accuratezza esterna restano aperti.",
+      "La query locale riuscita non certificaSPCC o calibrazione fotometrica; stato e contenuto dei database vanno verificati per ogni replay."
+    ],
+    "nativeValidation": "SCOPED_NATIVE_EVIDENCE_RECORDED_NOT_SCIENTIFIC_ACCEPTANCE",
+    "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+    "applicationAnalysis": {
+      "purpose": "Interrogare cataloghi astrometrici/spettrofotometrici.",
+      "preconditions": [
+        "Stato/input e uso coerenti con famiglia MEASUREMENT; originale e genitore preservati."
+      ],
+      "parameters": [
+        "centerDec",
+        "centerRA",
+        "command",
+        "countIO",
+        "dataRelease",
+        "databaseFilePaths",
+        "databaseHasMeanSpectrumData",
+        "databaseMagnitudeHigh",
+        "databaseMagnitudeLow",
+        "databaseSpectrumBits",
+        "databaseSpectrumCount",
+        "databaseSpectrumStart",
+        "databaseSpectrumStep",
+        "excessCount",
+        "excessLimit",
+        "exclusionFlags",
+        "generateBinaryOutput",
+        "generateTextOutput",
+        "inclusionFlags",
+        "isValid",
+        "magnitudeHigh",
+        "magnitudeLow",
+        "normalizeSpectrum",
+        "outputDataRelease",
+        "outputFilePath",
+        "photonFluxUnits",
+        "radius",
+        "rejectCount",
+        "requiredFlags",
+        "sortBy",
+        "sourceLimit",
+        "sources",
+        "textFormat",
+        "textHeaders",
+        "timeDecode",
+        "timeIO",
+        "timeTotal",
+        "timeUncompress",
+        "verbosity"
+      ],
+      "risks": [
+        "Epoca/proper motion, quality flags, banda e spettro valido; presenza nel catalogo non prova detection.",
+        "Revisione completa del modulo, epoche/proper motion/parallassi, spettri, passband e accuratezza esterna restano aperti.",
+        "La query locale riuscita non certificaSPCC o calibrazione fotometrica; stato e contenuto dei database vanno verificati per ogni replay."
+      ],
+      "testsPlanned": [
+        "Fixture con propriet\u00e0 note; controllo senza trattamento; verificare campioni/metadata cambiati e invarianti specifici del processo."
+      ],
+      "basis": "Original documentation/interface interpretation retained, qualified by the explicit laterEvidenceReconciliation below. testsPlanned remains historical planning, not a list of wholly unexecuted or fully completed tests."
+    },
+    "implementationStudy": {
+      "process": "Gaia",
+      "source": {
+        "relativePath": "src/modules/processes/Gaia/GaiaInstance.cpp",
+        "sha256": "542dcba27a6acb0b35caa70f66f8257139ad134413c3bd567ac720b5163b3043",
+        "commit": "5a3902196a7d7a701385a7113cbdce2976ae1a85"
+      },
+      "evidenceLevel": "SELECTED_IMPLEMENTATION_PATHS_REVIEWED_NOT_FULL_MODULE_AUDIT",
+      "findings": [
+        "Contesto globale, comandi search/get-info/configure, con informazioni sulla disponibilit\u00e0 degli spettri medi. La disponibilit\u00e0 della release e dei dati spettrali deve essere verificata.",
+        "Risultati di ricerca e propriet\u00e0 spettrali non certificano da soli la calibrazione SPCC: epoca, passband e selezione delle sorgenti restano essenziali."
+      ],
+      "syntheticTestsPlanned": [
+        "Query note e release, epoche diverse, disponibilit\u00e0 spettri, errori database."
+      ],
+      "nativeValidation": "SCOPED_LOCAL_QUERY_EXECUTED_SEE_LATER_EVIDENCE_NOT_FULL_MODULE_VALIDATION",
+      "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+      "historicalNativeValidation": "NOT_EXECUTED"
+    },
+    "historicalStudyState": {
+      "studyStatus": "INTERFACE_POLICY_AND_SELECTED_IMPLEMENTATION_PATHS_REVIEWED_FULL_DEPENDENCIES_AND_NATIVE_TESTS_PENDING",
+      "nativeValidation": "METADATA_CAPTURE_ONLY_NO_IMAGE_EXECUTION",
+      "unresolvedIssues": [
+        "Not a complete process manual or implementation review. Verify detailed semantics, defaults, dependencies and limitations before adapter admission."
+      ],
+      "applicationAnalysis": {
+        "purpose": "Interrogare cataloghi astrometrici/spettrofotometrici.",
+        "preconditions": [
+          "Stato/input e uso coerenti con famiglia MEASUREMENT; originale e genitore preservati."
+        ],
+        "parameters": [
+          "centerDec",
+          "centerRA",
+          "command",
+          "countIO",
+          "dataRelease",
+          "databaseFilePaths",
+          "databaseHasMeanSpectrumData",
+          "databaseMagnitudeHigh",
+          "databaseMagnitudeLow",
+          "databaseSpectrumBits",
+          "databaseSpectrumCount",
+          "databaseSpectrumStart",
+          "databaseSpectrumStep",
+          "excessCount",
+          "excessLimit",
+          "exclusionFlags",
+          "generateBinaryOutput",
+          "generateTextOutput",
+          "inclusionFlags",
+          "isValid",
+          "magnitudeHigh",
+          "magnitudeLow",
+          "normalizeSpectrum",
+          "outputDataRelease",
+          "outputFilePath",
+          "photonFluxUnits",
+          "radius",
+          "rejectCount",
+          "requiredFlags",
+          "sortBy",
+          "sourceLimit",
+          "sources",
+          "textFormat",
+          "textHeaders",
+          "timeDecode",
+          "timeIO",
+          "timeTotal",
+          "timeUncompress",
+          "verbosity"
+        ],
+        "risks": [
+          "Epoca/proper motion, quality flags, banda e spettro valido; presenza nel catalogo non prova detection."
+        ],
+        "testsPlanned": [
+          "Fixture con propriet\u00e0 note; controllo senza trattamento; verificare campioni/metadata cambiati e invarianti specifici del processo."
+        ],
+        "basis": "Available named interface plus scientific/engineering interpretation, not empirical proof."
+      },
+      "implementationStudy": {
+        "process": "Gaia",
+        "source": {
+          "relativePath": "src/modules/processes/Gaia/GaiaInstance.cpp",
+          "sha256": "542dcba27a6acb0b35caa70f66f8257139ad134413c3bd567ac720b5163b3043",
+          "commit": "5a3902196a7d7a701385a7113cbdce2976ae1a85"
+        },
+        "evidenceLevel": "SELECTED_IMPLEMENTATION_PATHS_REVIEWED_NOT_FULL_MODULE_AUDIT",
+        "findings": [
+          "Contesto globale, comandi search/get-info/configure, con informazioni sulla disponibilit\u00e0 degli spettri medi. La disponibilit\u00e0 della release e dei dati spettrali deve essere verificata.",
+          "Risultati di ricerca e propriet\u00e0 spettrali non certificano da soli la calibrazione SPCC: epoca, passband e selezione delle sorgenti restano essenziali."
+        ],
+        "syntheticTestsPlanned": [
+          "Query note e release, epoche diverse, disponibilit\u00e0 spettri, errori database."
+        ],
+        "nativeValidation": "NOT_EXECUTED",
+        "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY"
+      }
+    },
+    "laterEvidenceReconciliation": {
+      "date": "2026-10-13",
+      "status": "FOUR_CARD_SCOPED_RECONCILIATION",
+      "evidence": [
+        {
+          "filename": "Ripresa-20261012/Studio-dependencies-ASV-catalog-plot-v1.json",
+          "sha256": "871d516611613f4f966b201032e3040930f3610c3681fa9cd7d83ceb4067ad83"
+        },
+        {
+          "filename": "Ripresa-20261012/Studio-ASV-controllo-provenienza-Gaia-v1.json",
+          "sha256": "71eb40ca9680769894e1452004d7368fd2cd24ab38b1763711b182a50ace589c"
+        },
+        {
+          "filename": "Ripresa-20261012/Identita-database-Gaia-v1.json",
+          "sha256": "df6f5b9dfa33f45d67b7cd54e88049adf72cfdeb9de21082c3b104a773af41fc"
+        }
+      ],
+      "findings": [
+        "Get-info e query effettiva al catalogo locale eseguiti; query di2sorgenti ripetuta dopo hashing con risultati uguali. Ripetizione non equivale a nuovo campo scientifico indipendente.",
+        "Identificati20fileXPSD esterni conSHA256 completo per67834893663byte; i dati non sono inclusi negli archivi e restano dipendenza esterna per il replay.",
+        "Lettura del wrapper evidenzia gestione di parallasse negativa, proper motion e coordinateosservatore zero; questi risultati non sono una validazione astronomica della propagazione o degli spettri."
+      ],
+      "remaining": [
+        "Revisione completa del modulo, epoche/proper motion/parallassi, spettri, passband e accuratezza esterna restano aperti.",
+        "La query locale riuscita non certificaSPCC o calibrazione fotometrica; stato e contenuto dei database vanno verificati per ogni replay."
+      ],
+      "completeStudy": false,
+      "newNativeExecutions": 0
+    }
+  },
+  "newCard": {
+    "id": "interface_policy:Gaia",
+    "name": "Gaia",
+    "kind": "interface_application_policy",
+    "source": {
+      "filename": "Riferimento-processi-installati-v1.json",
+      "sha256": "4503667d5c137778aedc4406e9c61b6de99182f63fc8c5985e1d8404e15bbe85",
+      "objectId": "Gaia",
+      "publicPCLSources": [
+        "src/modules/processes/Gaia/GaiaProcess.cpp"
+      ]
+    },
+    "studyStatus": "SCOPED_SOURCE_AND_NATIVE_EVIDENCE_RECONCILED_FULL_SCIENTIFIC_STUDY_INCOMPLETE",
+    "reviewedSections": [
+      "Captured property/constant interface; available PCL process-definition catalog; purpose and restrictions are explicit scientific interpretations."
+    ],
+    "unresolvedIssues": [
+      "Full module branches, flags, proper motion, parallax and independent catalog accuracy remain unvalidated.",
+      "Do not clip signed spectra or treat constructor defaults as configured catalog state.",
+      "No unique Gaia source IDs captured; normalized energy and photon outputs are different operators."
+    ],
+    "nativeValidation": "CONTROLLED_NATIVE_COMPATIBILITY_NOT_GENERAL_SCIENTIFIC_ADMISSION",
+    "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+    "applicationAnalysis": {
+      "purpose": "Interrogare cataloghi astrometrici/spettrofotometrici.",
+      "preconditions": [
+        "Stato/input e uso coerenti con famiglia MEASUREMENT; originale e genitore preservati."
+      ],
+      "parameters": [
+        "centerDec",
+        "centerRA",
+        "command",
+        "countIO",
+        "dataRelease",
+        "databaseFilePaths",
+        "databaseHasMeanSpectrumData",
+        "databaseMagnitudeHigh",
+        "databaseMagnitudeLow",
+        "databaseSpectrumBits",
+        "databaseSpectrumCount",
+        "databaseSpectrumStart",
+        "databaseSpectrumStep",
+        "excessCount",
+        "excessLimit",
+        "exclusionFlags",
+        "generateBinaryOutput",
+        "generateTextOutput",
+        "inclusionFlags",
+        "isValid",
+        "magnitudeHigh",
+        "magnitudeLow",
+        "normalizeSpectrum",
+        "outputDataRelease",
+        "outputFilePath",
+        "photonFluxUnits",
+        "radius",
+        "rejectCount",
+        "requiredFlags",
+        "sortBy",
+        "sourceLimit",
+        "sources",
+        "textFormat",
+        "textHeaders",
+        "timeDecode",
+        "timeIO",
+        "timeTotal",
+        "timeUncompress",
+        "verbosity"
+      ],
+      "risks": [
+        "Epoca/proper motion, quality flags, banda e spettro valido; presenza nel catalogo non prova detection.",
+        "Revisione completa del modulo, epoche/proper motion/parallassi, spettri, passband e accuratezza esterna restano aperti.",
+        "La query locale riuscita non certificaSPCC o calibrazione fotometrica; stato e contenuto dei database vanno verificati per ogni replay."
+      ],
+      "testsPlanned": [
+        "Fixture con propriet\u00e0 note; controllo senza trattamento; verificare campioni/metadata cambiati e invarianti specifici del processo."
+      ],
+      "basis": "Original documentation/interface interpretation retained, qualified by the explicit laterEvidenceReconciliation below. testsPlanned remains historical planning, not a list of wholly unexecuted or fully completed tests."
+    },
+    "implementationStudy": {
+      "process": "Gaia",
+      "source": {
+        "relativePath": "src/modules/processes/Gaia/GaiaInstance.cpp",
+        "sha256": "542dcba27a6acb0b35caa70f66f8257139ad134413c3bd567ac720b5163b3043",
+        "commit": "5a3902196a7d7a701385a7113cbdce2976ae1a85"
+      },
+      "evidenceLevel": "SELECTED_IMPLEMENTATION_PATHS_REVIEWED_NOT_FULL_MODULE_AUDIT",
+      "findings": [
+        "Contesto globale, comandi search/get-info/configure, con informazioni sulla disponibilit\u00e0 degli spettri medi. La disponibilit\u00e0 della release e dei dati spettrali deve essere verificata.",
+        "Risultati di ricerca e propriet\u00e0 spettrali non certificano da soli la calibrazione SPCC: epoca, passband e selezione delle sorgenti restano essenziali."
+      ],
+      "syntheticTestsPlanned": [
+        "Query note e release, epoche diverse, disponibilit\u00e0 spettri, errori database."
+      ],
+      "nativeValidation": "SCOPED_LOCAL_QUERY_EXECUTED_SEE_LATER_EVIDENCE_NOT_FULL_MODULE_VALIDATION",
+      "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+      "historicalNativeValidation": "NOT_EXECUTED"
+    },
+    "historicalStudyState": {
+      "studyStatus": "INTERFACE_POLICY_AND_SELECTED_IMPLEMENTATION_PATHS_REVIEWED_FULL_DEPENDENCIES_AND_NATIVE_TESTS_PENDING",
+      "nativeValidation": "METADATA_CAPTURE_ONLY_NO_IMAGE_EXECUTION",
+      "unresolvedIssues": [
+        "Not a complete process manual or implementation review. Verify detailed semantics, defaults, dependencies and limitations before adapter admission."
+      ],
+      "applicationAnalysis": {
+        "purpose": "Interrogare cataloghi astrometrici/spettrofotometrici.",
+        "preconditions": [
+          "Stato/input e uso coerenti con famiglia MEASUREMENT; originale e genitore preservati."
+        ],
+        "parameters": [
+          "centerDec",
+          "centerRA",
+          "command",
+          "countIO",
+          "dataRelease",
+          "databaseFilePaths",
+          "databaseHasMeanSpectrumData",
+          "databaseMagnitudeHigh",
+          "databaseMagnitudeLow",
+          "databaseSpectrumBits",
+          "databaseSpectrumCount",
+          "databaseSpectrumStart",
+          "databaseSpectrumStep",
+          "excessCount",
+          "excessLimit",
+          "exclusionFlags",
+          "generateBinaryOutput",
+          "generateTextOutput",
+          "inclusionFlags",
+          "isValid",
+          "magnitudeHigh",
+          "magnitudeLow",
+          "normalizeSpectrum",
+          "outputDataRelease",
+          "outputFilePath",
+          "photonFluxUnits",
+          "radius",
+          "rejectCount",
+          "requiredFlags",
+          "sortBy",
+          "sourceLimit",
+          "sources",
+          "textFormat",
+          "textHeaders",
+          "timeDecode",
+          "timeIO",
+          "timeTotal",
+          "timeUncompress",
+          "verbosity"
+        ],
+        "risks": [
+          "Epoca/proper motion, quality flags, banda e spettro valido; presenza nel catalogo non prova detection."
+        ],
+        "testsPlanned": [
+          "Fixture con propriet\u00e0 note; controllo senza trattamento; verificare campioni/metadata cambiati e invarianti specifici del processo."
+        ],
+        "basis": "Available named interface plus scientific/engineering interpretation, not empirical proof."
+      },
+      "implementationStudy": {
+        "process": "Gaia",
+        "source": {
+          "relativePath": "src/modules/processes/Gaia/GaiaInstance.cpp",
+          "sha256": "542dcba27a6acb0b35caa70f66f8257139ad134413c3bd567ac720b5163b3043",
+          "commit": "5a3902196a7d7a701385a7113cbdce2976ae1a85"
+        },
+        "evidenceLevel": "SELECTED_IMPLEMENTATION_PATHS_REVIEWED_NOT_FULL_MODULE_AUDIT",
+        "findings": [
+          "Contesto globale, comandi search/get-info/configure, con informazioni sulla disponibilit\u00e0 degli spettri medi. La disponibilit\u00e0 della release e dei dati spettrali deve essere verificata.",
+          "Risultati di ricerca e propriet\u00e0 spettrali non certificano da soli la calibrazione SPCC: epoca, passband e selezione delle sorgenti restano essenziali."
+        ],
+        "syntheticTestsPlanned": [
+          "Query note e release, epoche diverse, disponibilit\u00e0 spettri, errori database."
+        ],
+        "nativeValidation": "NOT_EXECUTED",
+        "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY"
+      }
+    },
+    "laterEvidenceReconciliation": {
+      "date": "2026-10-14",
+      "status": "GAIA_SPCC_SCOPED_RECONCILIATION",
+      "evidence": [
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-Gaia-conversione-fonte-primaria-v1.json",
+          "sha256": "908d31c26649161e601e91d5f284ff285384823c67bf15a4d7082afae2e89a07"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-Gaia-confronto-unita-v1.json",
+          "sha256": "856e02212ba6ede2fffa6d9521fb0d6a2e19b8e84301d2c0fcaacb9fbf147a13"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-Gaia-normalizzazione-nativa-v1.json",
+          "sha256": "ced8900963eb1d3d52bcdf4733112da38f0f660b0a48c66701608d07b29d17b8"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-Gaia-normalizzazione-v1.json",
+          "sha256": "79d739294e3de5b7a6b4b6b8a62118f9f1ed9f08c7bcb86e35c96b53716615ff"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Studio-Gaia-campione-SPCC-v1.json",
+          "sha256": "2659d034914bfa1b67a9756a7ce815e6ed9ff91df53a8f9d8cb6dcf8aad9be19"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-riproduzione-Gaia-campione-SPCC-v1.json",
+          "sha256": "c008cdfb2ae116874f5eaa1d675be03b9da4b7d3dd0cb51c94fa05f2f6a36af1"
+        },
+        {
+          "filename": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\mirror\\Verifica-rappresentazione-sorgente-Gaia-v1.json",
+          "sha256": "702384fff763330447db3ad25af9b11e0b180ec670a4e3da332011124c5d1a16"
+        }
+      ],
+      "findings": [
+        "Get-info, paired photon/energy and normalized queries verified; enlarged local sample673spectra finite with65negative values on33sources retained.",
+        "Public conversion formula numerically compatible with factor999999.7478657959 relative to exactSI; binary source identity and absolute units admission remain unresolved.",
+        "Historical/public GaiaInstance.cpp contents coincide after CRLF/LF normalization; original raw hashes retained."
+      ],
+      "remaining": [
+        "Full module branches, flags, proper motion, parallax and independent catalog accuracy remain unvalidated.",
+        "Do not clip signed spectra or treat constructor defaults as configured catalog state.",
+        "No unique Gaia source IDs captured; normalized energy and photon outputs are different operators."
+      ],
+      "completeStudy": false,
+      "scientificAdmission": false
+    },
+    "reconciliationHistory": [
+      {
+        "date": "2026-10-14",
+        "parentKnowledge": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\knowledge\\Conoscenza-PixInsight-v1.133.json",
+        "parentKnowledgeSha256": "0f358b627abd6d91f5bedfff44ea4f569479524d7ae983b5a18fcd01074e4f1c",
+        "card": {
+          "id": "interface_policy:Gaia",
+          "name": "Gaia",
+          "kind": "interface_application_policy",
+          "source": {
+            "filename": "Riferimento-processi-installati-v1.json",
+            "sha256": "4503667d5c137778aedc4406e9c61b6de99182f63fc8c5985e1d8404e15bbe85",
+            "objectId": "Gaia",
+            "publicPCLSources": [
+              "src/modules/processes/Gaia/GaiaProcess.cpp"
+            ]
+          },
+          "studyStatus": "DOCUMENTATION_AND_LATER_SCOPED_EVIDENCE_RECONCILED_NOT_COMPLETE",
+          "reviewedSections": [
+            "Captured property/constant interface; available PCL process-definition catalog; purpose and restrictions are explicit scientific interpretations."
+          ],
+          "unresolvedIssues": [
+            "Revisione completa del modulo, epoche/proper motion/parallassi, spettri, passband e accuratezza esterna restano aperti.",
+            "La query locale riuscita non certificaSPCC o calibrazione fotometrica; stato e contenuto dei database vanno verificati per ogni replay."
+          ],
+          "nativeValidation": "SCOPED_NATIVE_EVIDENCE_RECORDED_NOT_SCIENTIFIC_ACCEPTANCE",
+          "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+          "applicationAnalysis": {
+            "purpose": "Interrogare cataloghi astrometrici/spettrofotometrici.",
+            "preconditions": [
+              "Stato/input e uso coerenti con famiglia MEASUREMENT; originale e genitore preservati."
+            ],
+            "parameters": [
+              "centerDec",
+              "centerRA",
+              "command",
+              "countIO",
+              "dataRelease",
+              "databaseFilePaths",
+              "databaseHasMeanSpectrumData",
+              "databaseMagnitudeHigh",
+              "databaseMagnitudeLow",
+              "databaseSpectrumBits",
+              "databaseSpectrumCount",
+              "databaseSpectrumStart",
+              "databaseSpectrumStep",
+              "excessCount",
+              "excessLimit",
+              "exclusionFlags",
+              "generateBinaryOutput",
+              "generateTextOutput",
+              "inclusionFlags",
+              "isValid",
+              "magnitudeHigh",
+              "magnitudeLow",
+              "normalizeSpectrum",
+              "outputDataRelease",
+              "outputFilePath",
+              "photonFluxUnits",
+              "radius",
+              "rejectCount",
+              "requiredFlags",
+              "sortBy",
+              "sourceLimit",
+              "sources",
+              "textFormat",
+              "textHeaders",
+              "timeDecode",
+              "timeIO",
+              "timeTotal",
+              "timeUncompress",
+              "verbosity"
+            ],
+            "risks": [
+              "Epoca/proper motion, quality flags, banda e spettro valido; presenza nel catalogo non prova detection.",
+              "Revisione completa del modulo, epoche/proper motion/parallassi, spettri, passband e accuratezza esterna restano aperti.",
+              "La query locale riuscita non certificaSPCC o calibrazione fotometrica; stato e contenuto dei database vanno verificati per ogni replay."
+            ],
+            "testsPlanned": [
+              "Fixture con propriet\u00e0 note; controllo senza trattamento; verificare campioni/metadata cambiati e invarianti specifici del processo."
+            ],
+            "basis": "Original documentation/interface interpretation retained, qualified by the explicit laterEvidenceReconciliation below. testsPlanned remains historical planning, not a list of wholly unexecuted or fully completed tests."
+          },
+          "implementationStudy": {
+            "process": "Gaia",
+            "source": {
+              "relativePath": "src/modules/processes/Gaia/GaiaInstance.cpp",
+              "sha256": "542dcba27a6acb0b35caa70f66f8257139ad134413c3bd567ac720b5163b3043",
+              "commit": "5a3902196a7d7a701385a7113cbdce2976ae1a85"
+            },
+            "evidenceLevel": "SELECTED_IMPLEMENTATION_PATHS_REVIEWED_NOT_FULL_MODULE_AUDIT",
+            "findings": [
+              "Contesto globale, comandi search/get-info/configure, con informazioni sulla disponibilit\u00e0 degli spettri medi. La disponibilit\u00e0 della release e dei dati spettrali deve essere verificata.",
+              "Risultati di ricerca e propriet\u00e0 spettrali non certificano da soli la calibrazione SPCC: epoca, passband e selezione delle sorgenti restano essenziali."
+            ],
+            "syntheticTestsPlanned": [
+              "Query note e release, epoche diverse, disponibilit\u00e0 spettri, errori database."
+            ],
+            "nativeValidation": "SCOPED_LOCAL_QUERY_EXECUTED_SEE_LATER_EVIDENCE_NOT_FULL_MODULE_VALIDATION",
+            "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY",
+            "historicalNativeValidation": "NOT_EXECUTED"
+          },
+          "historicalStudyState": {
+            "studyStatus": "INTERFACE_POLICY_AND_SELECTED_IMPLEMENTATION_PATHS_REVIEWED_FULL_DEPENDENCIES_AND_NATIVE_TESTS_PENDING",
+            "nativeValidation": "METADATA_CAPTURE_ONLY_NO_IMAGE_EXECUTION",
+            "unresolvedIssues": [
+              "Not a complete process manual or implementation review. Verify detailed semantics, defaults, dependencies and limitations before adapter admission."
+            ],
+            "applicationAnalysis": {
+              "purpose": "Interrogare cataloghi astrometrici/spettrofotometrici.",
+              "preconditions": [
+                "Stato/input e uso coerenti con famiglia MEASUREMENT; originale e genitore preservati."
+              ],
+              "parameters": [
+                "centerDec",
+                "centerRA",
+                "command",
+                "countIO",
+                "dataRelease",
+                "databaseFilePaths",
+                "databaseHasMeanSpectrumData",
+                "databaseMagnitudeHigh",
+                "databaseMagnitudeLow",
+                "databaseSpectrumBits",
+                "databaseSpectrumCount",
+                "databaseSpectrumStart",
+                "databaseSpectrumStep",
+                "excessCount",
+                "excessLimit",
+                "exclusionFlags",
+                "generateBinaryOutput",
+                "generateTextOutput",
+                "inclusionFlags",
+                "isValid",
+                "magnitudeHigh",
+                "magnitudeLow",
+                "normalizeSpectrum",
+                "outputDataRelease",
+                "outputFilePath",
+                "photonFluxUnits",
+                "radius",
+                "rejectCount",
+                "requiredFlags",
+                "sortBy",
+                "sourceLimit",
+                "sources",
+                "textFormat",
+                "textHeaders",
+                "timeDecode",
+                "timeIO",
+                "timeTotal",
+                "timeUncompress",
+                "verbosity"
+              ],
+              "risks": [
+                "Epoca/proper motion, quality flags, banda e spettro valido; presenza nel catalogo non prova detection."
+              ],
+              "testsPlanned": [
+                "Fixture con propriet\u00e0 note; controllo senza trattamento; verificare campioni/metadata cambiati e invarianti specifici del processo."
+              ],
+              "basis": "Available named interface plus scientific/engineering interpretation, not empirical proof."
+            },
+            "implementationStudy": {
+              "process": "Gaia",
+              "source": {
+                "relativePath": "src/modules/processes/Gaia/GaiaInstance.cpp",
+                "sha256": "542dcba27a6acb0b35caa70f66f8257139ad134413c3bd567ac720b5163b3043",
+                "commit": "5a3902196a7d7a701385a7113cbdce2976ae1a85"
+              },
+              "evidenceLevel": "SELECTED_IMPLEMENTATION_PATHS_REVIEWED_NOT_FULL_MODULE_AUDIT",
+              "findings": [
+                "Contesto globale, comandi search/get-info/configure, con informazioni sulla disponibilit\u00e0 degli spettri medi. La disponibilit\u00e0 della release e dei dati spettrali deve essere verificata.",
+                "Risultati di ricerca e propriet\u00e0 spettrali non certificano da soli la calibrazione SPCC: epoca, passband e selezione delle sorgenti restano essenziali."
+              ],
+              "syntheticTestsPlanned": [
+                "Query note e release, epoche diverse, disponibilit\u00e0 spettri, errori database."
+              ],
+              "nativeValidation": "NOT_EXECUTED",
+              "runtimeEligibility": "NOT_ADMITTED_BY_THIS_STUDY"
+            }
+          },
+          "laterEvidenceReconciliation": {
+            "date": "2026-10-13",
+            "status": "FOUR_CARD_SCOPED_RECONCILIATION",
+            "evidence": [
+              {
+                "filename": "Ripresa-20261012/Studio-dependencies-ASV-catalog-plot-v1.json",
+                "sha256": "871d516611613f4f966b201032e3040930f3610c3681fa9cd7d83ceb4067ad83"
+              },
+              {
+                "filename": "Ripresa-20261012/Studio-ASV-controllo-provenienza-Gaia-v1.json",
+                "sha256": "71eb40ca9680769894e1452004d7368fd2cd24ab38b1763711b182a50ace589c"
+              },
+              {
+                "filename": "Ripresa-20261012/Identita-database-Gaia-v1.json",
+                "sha256": "df6f5b9dfa33f45d67b7cd54e88049adf72cfdeb9de21082c3b104a773af41fc"
+              }
+            ],
+            "findings": [
+              "Get-info e query effettiva al catalogo locale eseguiti; query di2sorgenti ripetuta dopo hashing con risultati uguali. Ripetizione non equivale a nuovo campo scientifico indipendente.",
+              "Identificati20fileXPSD esterni conSHA256 completo per67834893663byte; i dati non sono inclusi negli archivi e restano dipendenza esterna per il replay.",
+              "Lettura del wrapper evidenzia gestione di parallasse negativa, proper motion e coordinateosservatore zero; questi risultati non sono una validazione astronomica della propagazione o degli spettri."
+            ],
+            "remaining": [
+              "Revisione completa del modulo, epoche/proper motion/parallassi, spettri, passband e accuratezza esterna restano aperti.",
+              "La query locale riuscita non certificaSPCC o calibrazione fotometrica; stato e contenuto dei database vanno verificati per ogni replay."
+            ],
+            "completeStudy": false,
+            "newNativeExecutions": 0
+          }
+        }
+      }
+    ]
+  }
+}

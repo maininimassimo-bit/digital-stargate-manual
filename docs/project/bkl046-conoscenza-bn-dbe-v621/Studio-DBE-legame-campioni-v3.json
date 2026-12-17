@@ -1,0 +1,111 @@
+{
+  "build": 1706,
+  "attempts": 8,
+  "modelsGenerated": 4,
+  "checks": [
+    {
+      "caseID": "normalized_t02_samples_only",
+      "status": "OBSERVED",
+      "assignmentError": null,
+      "executionError": "DynamicBackgroundExtraction: Cannot execute instance on view: DSG_DBE_normalized_t02_samples_only\nReason: This DynamicBackgroundExtraction instance has less than three background samples defined.",
+      "executeReturned": null,
+      "modelExists": false
+    },
+    {
+      "caseID": "normalized_t02_data_and_samples",
+      "status": "OBSERVED",
+      "assignmentError": null,
+      "executionError": null,
+      "executeReturned": true,
+      "modelExists": true,
+      "hypothesisMaximumErrors": {
+        "explicitData012": 3.7470027081099033e-16,
+        "sampleCached018": 0.059999999999999984,
+        "targetLevel": 0.08
+      }
+    },
+    {
+      "caseID": "normalized_t03_samples_only",
+      "status": "OBSERVED",
+      "assignmentError": null,
+      "executionError": "DynamicBackgroundExtraction: Cannot execute instance on view: DSG_DBE_normalized_t03_samples_only\nReason: This DynamicBackgroundExtraction instance has less than three background samples defined.",
+      "executeReturned": null,
+      "modelExists": false
+    },
+    {
+      "caseID": "normalized_t03_data_and_samples",
+      "status": "OBSERVED",
+      "assignmentError": null,
+      "executionError": null,
+      "executeReturned": true,
+      "modelExists": true,
+      "hypothesisMaximumErrors": {
+        "explicitData012": 3.7470027081099033e-16,
+        "sampleCached018": 0.059999999999999984,
+        "targetLevel": 0.18
+      }
+    },
+    {
+      "caseID": "pixels_t02_samples_only",
+      "status": "OBSERVED",
+      "assignmentError": null,
+      "executionError": "DynamicBackgroundExtraction: Cannot execute instance on view: DSG_DBE_pixels_t02_samples_only\nReason: This DynamicBackgroundExtraction instance has less than three background samples defined.",
+      "executeReturned": null,
+      "modelExists": false
+    },
+    {
+      "caseID": "pixels_t02_data_and_samples",
+      "status": "OBSERVED",
+      "assignmentError": null,
+      "executionError": null,
+      "executeReturned": true,
+      "modelExists": true,
+      "hypothesisMaximumErrors": {
+        "explicitData012": 3.7470027081099033e-16,
+        "sampleCached018": 0.059999999999999984,
+        "targetLevel": 0.08
+      }
+    },
+    {
+      "caseID": "pixels_t03_samples_only",
+      "status": "OBSERVED",
+      "assignmentError": null,
+      "executionError": "DynamicBackgroundExtraction: Cannot execute instance on view: DSG_DBE_pixels_t03_samples_only\nReason: This DynamicBackgroundExtraction instance has less than three background samples defined.",
+      "executeReturned": null,
+      "modelExists": false
+    },
+    {
+      "caseID": "pixels_t03_data_and_samples",
+      "status": "OBSERVED",
+      "assignmentError": null,
+      "executionError": null,
+      "executeReturned": true,
+      "modelExists": true,
+      "hypothesisMaximumErrors": {
+        "explicitData012": 3.7470027081099033e-16,
+        "sampleCached018": 0.059999999999999984,
+        "targetLevel": 0.18
+      }
+    }
+  ],
+  "pairedTargetInterventions": [
+    {
+      "encoding": "normalized",
+      "mode": "data_and_samples",
+      "targetLevelChangePairedModelDifference": 0.0
+    },
+    {
+      "encoding": "pixels",
+      "mode": "data_and_samples",
+      "targetLevelChangePairedModelDifference": 0.0
+    }
+  ],
+  "limits": [
+    "Fixed samples contain deliberate cached .18 vs data .12 vs target .2/.3 mismatch",
+    "Sampling extraction mechanism is not inferred from successful execution",
+    "Coordinate acceptance is distinct from physical sample placement and native sky validity",
+    "No independent noise fields, real master or workflow admission"
+  ],
+  "newIndependentNoiseFields": 0,
+  "completeStudy": false
+}

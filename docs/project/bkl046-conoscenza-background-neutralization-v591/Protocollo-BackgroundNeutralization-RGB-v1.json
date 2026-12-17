@@ -1,0 +1,66 @@
+{
+  "date": "2026-10-14",
+  "status": "FROZEN_NATIVE_RGB_REFERENCE_MODE_CONTRACT_CONTROLS",
+  "sourceRelativePath": "doc/tools/BackgroundNeutralization/BackgroundNeutralization.html",
+  "sourceSha256": "796ea1ca37807a3f960c098019a0c8a28b28decbc523a5b3a5ea1d10f4b60005",
+  "sourceReadingScope": "Full installed document text including allsixparameter sections;HTML example rendering andcompiledimplementation notaudited.",
+  "geometry": [
+    32,
+    32
+  ],
+  "channels": 3,
+  "bitsPerSample": 64,
+  "cases": 20,
+  "referenceConditions": [
+    "cleanSelfROI",
+    "wholeSelf",
+    "contaminatedSelfROI",
+    "emptyEligibleSelfROI",
+    "separateCleanReference"
+  ],
+  "workingModes": [
+    "TargetBackground",
+    "Rescale",
+    "RescaleAsNeeded",
+    "Truncate"
+  ],
+  "targetBackground": 0.05,
+  "defaultBounds": [
+    0,
+    1
+  ],
+  "emptyReferenceBounds": [
+    0.5,
+    0.6
+  ],
+  "cleanROI": [
+    0,
+    0,
+    8,
+    8
+  ],
+  "contaminatedROI": [
+    12,
+    12,
+    20,
+    20
+  ],
+  "checks": [
+    "Record actualprocess parameters andnative modeenumvalues.",
+    "Fresh exactsame syntheticinput foreach condition/mode;original arrays immutable.",
+    "Retain executeOnreturn,exceptions,allbefore/afterpixels,geometry,History andsavedXISF/reopen pixelproof.",
+    "Measure skyRGBmeans,source-minus-skycontrast,bright/dark clipping andoutputrange perchannel.",
+    "Check no userreferenceimages orinstalledscripts/masterfiles used."
+  ],
+  "computationalPixelTolerance": 1e-07,
+  "limits": [
+    "One deterministic mathematical RGBfixture;zero independentnoise fields.",
+    "Processnumeric/reference/mode contracts only;no colorresponse calibration,realcamera,scientificworkflowadmission orimage-qualitypreference.",
+    "Document claim aboutneutralization asprecondition doesnotestablishuniversal necessity forallcolorcalibrationmethods.",
+    "Emptyeligible reference outcome notassumed;successalone doesnotprovevalidskymeasurement."
+  ],
+  "newIndependentNoiseFields": 0,
+  "modelTrainingPerformed": false,
+  "activatedInPortal": false,
+  "completeStudy": false
+}

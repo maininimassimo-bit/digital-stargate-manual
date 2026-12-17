@@ -1,0 +1,9 @@
+# BKL-051 F06 · Verifica delle revisioni disponibili sul runtime corrente
+
+Il verificatore ha ricalcolato il soggetto del pacchetto di collaudo con Python corrente. Il loader del launcher ha verificato tutti i 24 moduli e accettato il soggetto ricalcolato. Il modulo che integra la policy è stato riletto con l’impronta dell’indice Python e contiene il pin di fiducia del collaudo. Il soggetto qui riportato identifica solo questa configurazione di collaudo.
+
+La revisione tecnica RQ v10 identifica un soggetto differente e dichiara che il suo documento è privo di firma operativa. Il loader respinge quel soggetto con F06_PACKAGE_SUBJECT. Il verificatore delle firme respinge i byte originali con F06_AUTHORITY_CANONICAL e il documento ricodificato in JSON canonico con F06_AUTHORITY_FIELDS, perché manca la busta firmata. Per interrogare il parser è stata usata una chiave pubblica effimera. Non sono state emesse firme né concessioni. Le due revisioni tecniche ARB precedenti, verificate per impronta, esprimono un rifiuto operativo o riportano rilievi bloccanti.
+
+Il prossimo soggetto deve includere il bootstrap ricalcolato dopo l’introduzione del documento di fiducia attestato e il fissaggio del registro dei consensi di produzione. ARB e RQ devono firmare in sequenza quel soggetto e la stessa operazione. Il grant Owner deve riferire entrambe le ricevute. La necessità di ammissione R4 resta invariata. [Prerequisiti verificati](https://github.com/maininimassimo-bit/digital-stargate-manual/commit/5b0467d694fc4c1378945202a129039cdf8e85f0)
+
+Codice e rapporto sono archiviati su K. La verifica ha prodotto due riscontri identici senza invocare il launcher, il custode o PixInsight. Per riprodurre usare verifica.cjs con il Node fissato per il launcher e, nell’ordine, la cartella del runtime riallineato, RQ-tecnica-v10.json, ARB-tecnica-v3.md e ARB-tecnica-rilievi-v1.md.

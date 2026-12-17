@@ -1,0 +1,67 @@
+{
+  "schema": "BKL046_API_PROBE_R4_EARLY_CHILD_REGRESSION_V1",
+  "finding": "ARB-APIOP-R4-001",
+  "sourceSha256": "582b2ee102342daff70b32f2dcc082be2fbe8f71324d8fe3f3cd5cff0c1f66f1",
+  "exactDescriptorsVerified": 2,
+  "cases": [
+    {
+      "role": "guardian",
+      "kind": "noHandle",
+      "childRetained": true,
+      "errorObserved": true,
+      "closeObserved": true,
+      "originalFailurePreserved": true,
+      "custodyRejected": true
+    },
+    {
+      "role": "guardian",
+      "kind": "missingStream",
+      "childRetained": true,
+      "errorObserved": true,
+      "closeObserved": true,
+      "originalFailurePreserved": true,
+      "custodyRejected": true
+    },
+    {
+      "role": "guardian",
+      "kind": "pidGetter",
+      "childRetained": true,
+      "errorObserved": true,
+      "closeObserved": true,
+      "originalFailurePreserved": true,
+      "custodyRejected": true
+    },
+    {
+      "role": "parent",
+      "kind": "noHandle",
+      "childRetained": true,
+      "errorObserved": true,
+      "closeObserved": true,
+      "originalFailurePreserved": true,
+      "custodyRejected": true
+    },
+    {
+      "role": "parent",
+      "kind": "missingStream",
+      "childRetained": true,
+      "errorObserved": true,
+      "closeObserved": true,
+      "originalFailurePreserved": true,
+      "custodyRejected": true
+    },
+    {
+      "role": "parent",
+      "kind": "pidGetter",
+      "childRetained": true,
+      "errorObserved": true,
+      "closeObserved": true,
+      "originalFailurePreserved": true,
+      "custodyRejected": true
+    }
+  ],
+  "unexpectedGuardianExitStopsCustody": true,
+  "actualChildStarts": 0,
+  "nativeStarts": 0,
+  "productionAdmissionRequested": false,
+  "sharedStateAccesses": 0
+}

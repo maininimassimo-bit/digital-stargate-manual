@@ -1,0 +1,61 @@
+{
+  "schema": "BKL046_KNOWLEDGE_ADDENDUM_V339",
+  "predecessor": {
+    "sha256": "8237fb5066fb2299cfd91abe0c041d4034e3b61d1102ba1b5eaedc2a185228a7",
+    "path": "docs/project/bkl046-decam-controlli-incrociati-v338/conoscenza-v338.json",
+    "commit": "65570c54abbbbcf902860bf295b8aa2559ee4f4e"
+  },
+  "decam": {
+    "populationClosure": false,
+    "fields": [
+      {
+        "field": "NGC1291",
+        "accepted": 4,
+        "returned": 9,
+        "residuals": {
+          "514178": {
+            "decamMinusDelveMedian": -1.3420448647745449,
+            "decamMinusSkyMapperMedian": -1.180463825345834,
+            "n": 4
+          },
+          "704234": {
+            "decamMinusDelveMedian": -1.2866256241061738,
+            "decamMinusSkyMapperMedian": -1.1311423564363174,
+            "n": 4
+          },
+          "791385": {
+            "decamMinusDelveMedian": -1.3193560629841343,
+            "decamMinusSkyMapperMedian": -1.1633505196618046,
+            "n": 4
+          }
+        },
+        "querySha256": "c3973b0e9ffddba27673cf03d251285af446a8afff27e621c88d1e87ddf5d65e",
+        "replySha256": "2fad3456a8e5b77349ed1f13da9731a698ffa615b87394f4c6cf03c434fd1caf"
+      },
+      {
+        "field": "NGC253",
+        "accepted": 4,
+        "returned": 9,
+        "residuals": {
+          "570482": {
+            "decamMinusDelveMedian": 0.04740998667483254,
+            "decamMinusSkyMapperMedian": 0.2582177000287569,
+            "n": 4
+          }
+        },
+        "querySha256": "6dbd05f001b6e97d81fdadb05fae72c26f7246330f7c404b1c71ffbc79aaee8a",
+        "replySha256": "c8cba977c6fcd83bf1d37b4a0ff8ce67ebdfc39a91148a534dc99ed7375e9900"
+      }
+    ],
+    "transformedBands": false,
+    "commonCatalogue": "SkyMapper DR4",
+    "independentInstrument": true,
+    "replicaByteIdentical": true,
+    "independentCalibrationLineageProven": false,
+    "resultSha256": "2d5f59b666a7bcc201294e77db72469b8fd091b4f3bb384f7c417aa2e9cd644c"
+  },
+  "production": {
+    "scientificClosures": 0,
+    "incompleteFamilies": 7
+  }
+}

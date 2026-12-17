@@ -1,0 +1,7 @@
+# BKL-046 · Controllo astrometrico indipendente della seconda visita ACS
+
+La traslazione Gaia–ACS è stimata dai picchi F550M rilevati direttamente nella visita 02. Il primo fit trova cinque sorgenti di stima e quattro escluse. Il secondo trova quattro sorgenti di stima e cinque escluse. Le stime concordano entro 0,17 pixel. Nessuno degli otto cataloghi ruotati di controllo abbina sorgenti escluse dal rispettivo fit.
+
+Lo spostamento stimato direttamente è circa −16,00 e −10,45 pixel nel riferimento comune, a 0,35 pixel dallo spostamento ottenuto applicando al fit assoluto della visita 01 la precedente traslazione relativa. Rimisurando solo le otto sorgenti escluse dai fit e confermate in entrambe le visite, i due metodi mantengono le stesse tre sorgenti accettate in tutte le immagini. Il fit indipendente porta da sei a sette le coppie F658N, con differenza mediana di larghezza di −0,0196″ nella visita 02.
+
+L'accordo riguarda le traslazioni locali del ritaglio. Restano da verificare la saturazione delle tre sorgenti e la PSF empirica. Per riprodurre, usare verifica.py e poi verifica-psf.py con una directory nuova, i runtime Astropy/NumPy e SciPy e la radice dell'archivio. Dati ESA/Gaia elaborati dal Data Processing and Analysis Consortium. [Documentazione Gaia DR3](https://gea.esac.esa.int/archive/documentation/GDR3/).

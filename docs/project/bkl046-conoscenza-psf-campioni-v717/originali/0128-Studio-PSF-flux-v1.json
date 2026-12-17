@@ -1,0 +1,167 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_POSITIVE_FLUX_AND_BACKGROUND_DIAGNOSTIC",
+  "findings": [
+    "40new fit calls reuse8 detected development fields across Gaussian,Moffat25,4,6,A. All previous recorded fit parameters remain identical. No new random fields;8 low-flux parent non-detections retained separately.",
+    "Adaptive support and10%Winsor MAD plus positive-only flux reconstruct all40 fits;176 technical checks pass and extracted archive replay is exact.",
+    "Mean native flux/known finite-region source:Gaussian1.287793,Moffat25 1.425001,Moffat4 1.352502,Moffat6 1.324719,MoffatA1.307483. These are descriptive errors in one regime,not calibrated universal bias factors.",
+    "Signed fitted-background ratios are1.008878,1.231358,1.118082,1.072286,1.043089 respectively. Removing positive-only accumulation does not eliminate model-dependent background errors.",
+    "Oracle signed-known-background ratio averages0.994243 across the same fields. For Gaussian,the omitted negative contributions average2789.15electrons;this exactly explains the difference between positive-only and signed fitted-background sums.",
+    "No native flux value or fitted-background signed sum is admitted as an unbiased calibrated photometric estimator. Native numerical reconstruction and physical measurement validity are separate."
+  ],
+  "metrics": [
+    {
+      "mode": "Gaussian",
+      "fields": 8,
+      "nativeFluxToTruth": {
+        "mean": 1.2877927366585151,
+        "sampleSD": 0.01564852416273913,
+        "min": 1.2623208456586068,
+        "max": 1.3088660052942684
+      },
+      "signedFittedFluxToTruth": {
+        "mean": 1.0088780970304447,
+        "sampleSD": 0.010431260708745543,
+        "min": 0.9893490441148047,
+        "max": 1.0246674584311581
+      },
+      "signedKnownFluxToTruth": {
+        "mean": 0.9942431385991243,
+        "sampleSD": 0.03175892999588563,
+        "min": 0.9442619020087706,
+        "max": 1.0353736191757181
+      },
+      "discardedNegativeMagnitudeElectrons": {
+        "mean": 2789.1463961649447,
+        "sampleSD": 138.81148683060965,
+        "min": 2548.107312034758,
+        "max": 2943.1379179639966
+      }
+    },
+    {
+      "mode": "Moffat25",
+      "fields": 8,
+      "nativeFluxToTruth": {
+        "mean": 1.4250008018800782,
+        "sampleSD": 0.015598397832702176,
+        "min": 1.4019231644294194,
+        "max": 1.44125338623386
+      },
+      "signedFittedFluxToTruth": {
+        "mean": 1.2313583901475098,
+        "sampleSD": 0.015613765754235108,
+        "min": 1.2034692915933085,
+        "max": 1.2578799117879347
+      },
+      "signedKnownFluxToTruth": {
+        "mean": 0.9942431385991243,
+        "sampleSD": 0.03175892999588563,
+        "min": 0.9442619020087706,
+        "max": 1.0353736191757181
+      },
+      "discardedNegativeMagnitudeElectrons": {
+        "mean": 1936.4241172453153,
+        "sampleSD": 124.65078203045546,
+        "min": 1725.5091642811508,
+        "max": 2062.7509299903845
+      }
+    },
+    {
+      "mode": "Moffat4",
+      "fields": 8,
+      "nativeFluxToTruth": {
+        "mean": 1.3525020210226244,
+        "sampleSD": 0.01537308267462354,
+        "min": 1.3284184858802397,
+        "max": 1.3707971519978943
+      },
+      "signedFittedFluxToTruth": {
+        "mean": 1.1180817826297649,
+        "sampleSD": 0.012966712736269932,
+        "min": 1.0940641056672997,
+        "max": 1.139182969022629
+      },
+      "signedKnownFluxToTruth": {
+        "mean": 0.9942431385991243,
+        "sampleSD": 0.03175892999588563,
+        "min": 0.9442619020087706,
+        "max": 1.0353736191757181
+      },
+      "discardedNegativeMagnitudeElectrons": {
+        "mean": 2344.2023838313035,
+        "sampleSD": 135.47878054898493,
+        "min": 2111.2232312628344,
+        "max": 2480.0059191073537
+      }
+    },
+    {
+      "mode": "Moffat6",
+      "fields": 8,
+      "nativeFluxToTruth": {
+        "mean": 1.324719158570058,
+        "sampleSD": 0.015450500360738762,
+        "min": 1.2999063459952185,
+        "max": 1.3441731130221295
+      },
+      "signedFittedFluxToTruth": {
+        "mean": 1.0722859258978776,
+        "sampleSD": 0.011867418090435275,
+        "min": 1.0499977484023875,
+        "max": 1.0910628941451974
+      },
+      "signedKnownFluxToTruth": {
+        "mean": 0.9942431385991243,
+        "sampleSD": 0.03175892999588563,
+        "min": 0.9442619020087706,
+        "max": 1.0353736191757181
+      },
+      "discardedNegativeMagnitudeElectrons": {
+        "mean": 2524.33232661703,
+        "sampleSD": 137.7516785821035,
+        "min": 2286.0364060398288,
+        "max": 2666.9299957234616
+      }
+    },
+    {
+      "mode": "MoffatA",
+      "fields": 8,
+      "nativeFluxToTruth": {
+        "mean": 1.3074831649079082,
+        "sampleSD": 0.015542570312897356,
+        "min": 1.282310737942419,
+        "max": 1.3277098305119877
+      },
+      "signedFittedFluxToTruth": {
+        "mean": 1.043089246402411,
+        "sampleSD": 0.011186020082860909,
+        "min": 1.021986776480528,
+        "max": 1.0604116251388984
+      },
+      "signedKnownFluxToTruth": {
+        "mean": 0.9942431385991243,
+        "sampleSD": 0.03175892999588563,
+        "min": 0.9442619020087706,
+        "max": 1.0353736191757181
+      },
+      "discardedNegativeMagnitudeElectrons": {
+        "mean": 2643.9391849452363,
+        "sampleSD": 138.37689756004437,
+        "min": 2403.7495647969527,
+        "max": 2791.803681217925
+      }
+    }
+  ],
+  "limitations": [
+    "Selected detected high-flux Gaussian-source fields only;parent low-flux non-detections retained,not silently excluded from original campaign.",
+    "Five models share each field;40calls are not40independent realizations. Eight fields do not calibrate population bias or uncertainty.",
+    "Known background and truth provide an oracle diagnostic,not an estimator available on real masters. Signed fitted-background sum may also be biased.",
+    "Interior regions,Float64,no saturation or blends;other regimes remain open. Technical reconstruction tolerance does not establish photometric acceptance."
+  ],
+  "verification": {
+    "file": "Verifica-PSF-flux-v1.json",
+    "sha256": "5971af62348b14ea709881d64daf5fda39258bd3c303b4c89f4161bb173f77a2"
+  },
+  "archive": "Prove-PSF-flux-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

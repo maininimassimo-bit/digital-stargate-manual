@@ -1,0 +1,7 @@
+# BKL-046 — NGC6496, traccia RAW–FLT–FLC del bit DQ 4096
+
+I 30 picchi respinti nella posa breve A9 sono stati ricercati nei tre prodotti della medesima acquisizione j9l9a9j8q. Il FLT e il FLC hanno la stessa griglia. La traslazione intera dei riquadri verso il RAW è verificata dalle intestazioni del chip. Il FLT riporta PCTECORR=PERFORM, il FLC PCTECORR=COMPLETE. Entrambi riportano la stessa versione CALACS. [Protocollo](protocollo.json) · [Controllo dei nuclei](../bkl046-ngc6496-supporto-posa-breve-v750/README.md)
+
+Per tutti e 30 i picchi il massimo RAW nel disco di 3 pixel cade esattamente sul pixel corrispondente al picco FLT. Il flag al picco coincide fra FLT e FLC in tutti e 30 i casi. Le maschere DQ dell'intero disco coincidono in 24 casi. Il massimo esiste già nel dato acquisito e l'esclusione al picco persiste in entrambi i prodotti calibrati. [Esiti per sorgente](riscontro.json)
+
+Il confronto riusa una sola acquisizione. Il massimo locale non identifica la causa fisica del flag e non fornisce un riferimento fotometrico indipendente. I tre FITS sono stati letti senza alterazioni. L'originale FLC appena acquisito è custodito su H:. Due elaborazioni hanno prodotto lo stesso JSON. Nessun recupero di flusso o avvio PixInsight. [Impronta FLC](acquisizione.json)

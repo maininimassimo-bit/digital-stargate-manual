@@ -1,0 +1,79 @@
+{
+  "status": "SCOPED_NATIVE_SPCC_GAIN_RECOVERY_NOT_INDEPENDENT_PHOTOMETRIC_VALIDATION",
+  "inputs": [
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-spcc-controlled-20261014-v1\\receipt.json",
+      "sha256": "2d4a3fa23e3a66ee8207e71b09ecb2713f09b1b3738ba4cf732411508931ea8b"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\spcc-controlled-input-v1\\truth.json",
+      "sha256": "5ab6d2ce633f6004c6cc249849df8f6c26c53f342f31d323b3811621df260e0d"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-spcc-controlled-20261014-v1\\parameters.js",
+      "sha256": "9c16426d9b74120af3d7674eb175f7e9974e7864e3b39c742972cbb92a7041e0"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-spcc-controlled-20261014-v1\\console.log",
+      "sha256": "7af5fc3272a6c5345b0efa42ba83ffc4afafed256bf80e786484a085e31da0a8"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-spcc-controlled-20261014-v1\\history-before.js",
+      "sha256": "4981ec2682091298c1cced74b8b2f84c45fe81c8cb53cb04ea6bece82e64c7d8"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-spcc-controlled-20261014-v1\\history-after.js",
+      "sha256": "704828c0a2c8762121d16a02542665a86b2463090b6c19b48ea8e62ed7fabeeb"
+    }
+  ],
+  "imageCalls": 1,
+  "nativeReturned": true,
+  "selectedRenderedStars": 320,
+  "nativeFittedStarsByChannel": [
+    161,
+    166,
+    163
+  ],
+  "metrics": [
+    {
+      "channel": 0,
+      "pixelInferredFactor": 1.0,
+      "idealKnownGainFactor": 1.0,
+      "factorRelativeErrorVsIdeal": 0.0,
+      "maximumPixelResidualToUniformMultiplication": 0.0,
+      "min": 0.019999999552965164,
+      "max": 0.15379658341407776,
+      "outOfRangeSamples": 0
+    },
+    {
+      "channel": 1,
+      "pixelInferredFactor": 0.6363713779158477,
+      "idealKnownGainFactor": 0.6363636363636362,
+      "factorRelativeErrorVsIdeal": 1.2165296332300457e-05,
+      "maximumPixelResidualToUniformMultiplication": 4.994986466111406e-09,
+      "min": 0.012727427296340466,
+      "max": 0.12334659695625305,
+      "outOfRangeSamples": 0
+    },
+    {
+      "channel": 2,
+      "pixelInferredFactor": 0.777810222793468,
+      "idealKnownGainFactor": 0.7777777777777777,
+      "factorRelativeErrorVsIdeal": 4.1715020173249684e-05,
+      "maximumPixelResidualToUniformMultiplication": 4.3000418642469285e-09,
+      "min": 0.01555620413273573,
+      "max": 0.08546426147222519,
+      "outOfRangeSamples": 0
+    }
+  ],
+  "allInputAndOutputReopensExact": true,
+  "heldoutStarsExcludedFromCalibration": false,
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "limits": [
+    "Gaia spectra used both to construct input and calibrate output; no independent astronomical truth.",
+    "Noiseless point-sampled Gaussian morphology and linear interpolation generator differ from native PSF/support and Akima integration; residual cannot be attributed to one cause.",
+    "Native fits use a subset of rendered stars; memberships and heldout performance are not captured.",
+    "No native uncertainty model, real-master workflow validation or absolute photon irradiance admission."
+  ]
+}

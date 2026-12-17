@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_DECAM_DOME_FLAT_TO_INSTCAL_RESPONSE_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "resolvedGeometry": {"dx": 1, "dy": 1, "flipX": false, "flipY": false},
+  "primaryBand": "16-64",
+  "method": "Estimate the local raw-to-InstCal scaling on matched exposures from 16x16 detector blocks, using the median of ratios of five-point Laplacian features with absolute raw contrast at least 5 ADU, DQ-zero stencil, and at least 32 finite positive ratios. Compare predictions from a constant, an inverse dome flat from the same night, and its rotation by 180 degrees within each amplifier as a spatial placebo. Train one independent scalar per model and amp in central checkerboard tiles; evaluate the other central checkerboard tiles and the 16-64-pixel edge on matched support. Require at least 80% nominal coverage per band and report missing otherwise. Edge evaluation excludes corners using a 96-pixel tangent margin.",
+  "acceptance": "This is predictive for this limited band if P95 falls relative to both controls on each exposure. No conclusion for the excluded 0-16 interval, the absolute physical flat, or pipeline causality."
+}

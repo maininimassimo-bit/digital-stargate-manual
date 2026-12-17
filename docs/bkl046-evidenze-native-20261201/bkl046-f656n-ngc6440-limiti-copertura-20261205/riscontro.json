@@ -1,0 +1,57 @@
+{
+  "finiteSampleRank": {
+    "calibrationGroups": 30,
+    "requiredRank": 30,
+    "smallestGroupsWithThresholdBelowMaximum": 39,
+    "targetCoverage": 0.95
+  },
+  "identicalSourceOrVisitPoolingAllowed": false,
+  "independenceEstablished": false,
+  "independentCaseCountsForLowerBound95Percent": {
+    "0": 59,
+    "1": 93,
+    "2": 124,
+    "3": 153
+  },
+  "models": {
+    "gauss": {
+      "floor": {
+        "covered": 21,
+        "n": 21,
+        "oneSided95LowerUnderIndependence": 0.867054089
+      },
+      "nominal": {
+        "covered": 16,
+        "n": 21,
+        "oneSided95LowerUnderIndependence": 0.563023684
+      },
+      "scalar": {
+        "covered": 21,
+        "n": 21,
+        "oneSided95LowerUnderIndependence": 0.867054089
+      }
+    },
+    "moffat": {
+      "floor": {
+        "covered": 21,
+        "n": 21,
+        "oneSided95LowerUnderIndependence": 0.867054089
+      },
+      "nominal": {
+        "covered": 17,
+        "n": 21,
+        "oneSided95LowerUnderIndependence": 0.615591892
+      },
+      "scalar": {
+        "covered": 21,
+        "n": 21,
+        "oneSided95LowerUnderIndependence": 0.867054089
+      }
+    }
+  },
+  "pilotSha256": "589b97911c804b83e95fb3900d5d5e9d574bdbbb049cbe941f355c63878588c9",
+  "productionSelected": false,
+  "schema": "BKL046_NGC6440_PILOT_COVERAGE_PLANNING_V1",
+  "scientificClosures": 0,
+  "targetIsPlanningScenario": true
+}

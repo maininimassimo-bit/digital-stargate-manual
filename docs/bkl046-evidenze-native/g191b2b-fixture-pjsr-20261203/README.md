@@ -1,0 +1,9 @@
+# BKL-046 · G191B2B · Fixture PJSR per la fotometria F606W al full well
+
+La fixture deriva dai due FITS verificati della visita ACS 9661. Conserva due ritagli PAM di 111 × 111 pixel e una maschera codificata, in 12 piani Float32 little-endian da 64 × 64. La registrazione congelata e i conteggi della fotometria originale coincidono. La differenza relativa massima del tasso dopo la codifica è 1,051 × 10⁻⁵ rispetto al calcolo sui dati originari.
+
+Il valutatore ricostruisce i ritagli tramite Image/File, verifica conteggi e impronte e ripete quattro casi. Incrocia due anelli di fondo con mantenimento o esclusione dei 14 pixel full well nella sola posa lunga. Verifica sia i tassi sia il rapporto atteso e restituisce lo scarto dalla scala CALSPEC. Il foglio di confronto conserva gli scarti con DQ 256 inclusi, circa −1,13% e −1,01% tra posa lunga e breve, e gli scarti con DQ 256 esclusi, circa −57,63% e −57,51%.
+
+Il collaudo emula le API PJSR con lo stesso adattatore del fascicolo CAL-9560. Rifiuta ingresso allo storage fallito, piano corto, piano alterato, manifest alterato, immagine incompleta e rilascio incerto. Un rilascio incerto resta in custodia. Il codice non avvia PixInsight e non sigilla esiti di propria iniziativa. La prova reale richiede ancora l'integrazione con il supervisore, le revisioni e l'ammissione R4.
+
+Per riprodurre la fixture passare a prepara.py la directory delle dipendenze Python, la directory del fascicolo di osservazione, quella del recupero 9661, il rapporto CALSPEC F606W e un nuovo ZIP. Due generazioni producono lo stesso SHA-256. Per ripetere l'emulazione estrarre lo ZIP in una directory vuota e passare a collauda.cjs i percorsi di adattatore.js, valuta.js e della directory estratta. [Verifica della scala CALSPEC](../g191b2b-calspec-flusso-20261203/README.md)

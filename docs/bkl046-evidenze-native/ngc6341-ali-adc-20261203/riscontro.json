@@ -1,0 +1,164 @@
+{
+  "absoluteFluxVerified": false,
+  "baselineReproduced": true,
+  "groups": {
+    "with4096": {
+      "fixed": {
+        "candidateSources": 184,
+        "longOverFiveSeconds": {
+          "count": 183,
+          "medianSigned": 0.3065770980495144,
+          "p90Absolute": 1.1288112853940144,
+          "within10Percent": 59,
+          "within5Percent": 37
+        },
+        "longOverSubsecond": {
+          "count": 183,
+          "medianSigned": 0.1881871949169256,
+          "p90Absolute": 0.902893856342064,
+          "within10Percent": 39,
+          "within5Percent": 17
+        },
+        "minimumSharedWingPixels": 30,
+        "refusals": 1,
+        "subsecondOverFiveSecondsCore": {
+          "count": 183,
+          "medianSigned": -0.03678733520564448,
+          "p90Absolute": 0.05975286330397434,
+          "within10Percent": 182,
+          "within5Percent": 141
+        },
+        "subsecondOverFiveSecondsWing": {
+          "count": 183,
+          "medianSigned": 0.122384299962353,
+          "p90Absolute": 0.3439561664054788,
+          "within10Percent": 63,
+          "within5Percent": 29
+        },
+        "validAllThree": 183,
+        "within10PercentOfBoth": 25,
+        "withinBothShortRates": 29
+      },
+      "free": {
+        "candidateSources": 184,
+        "longOverFiveSeconds": {
+          "count": 158,
+          "medianSigned": 0.15573654430360517,
+          "p90Absolute": 0.8200389831055681,
+          "within10Percent": 55,
+          "within5Percent": 37
+        },
+        "longOverSubsecond": {
+          "count": 158,
+          "medianSigned": 0.12047169448960893,
+          "p90Absolute": 0.7884021994540145,
+          "within10Percent": 27,
+          "within5Percent": 17
+        },
+        "minimumSharedWingPixels": 30,
+        "refusals": 26,
+        "subsecondOverFiveSecondsCore": {
+          "count": 158,
+          "medianSigned": -0.03737726165139593,
+          "p90Absolute": 0.06158415395769271,
+          "within10Percent": 157,
+          "within5Percent": 121
+        },
+        "subsecondOverFiveSecondsWing": {
+          "count": 158,
+          "medianSigned": 0.10519275605856604,
+          "p90Absolute": 0.3891593564952619,
+          "within10Percent": 48,
+          "within5Percent": 27
+        },
+        "validAllThree": 158,
+        "within10PercentOfBoth": 13,
+        "withinBothShortRates": 40
+      }
+    },
+    "without4096": {
+      "fixed": {
+        "candidateSources": 123,
+        "longOverFiveSeconds": {
+          "count": 123,
+          "medianSigned": -0.03162688384960821,
+          "p90Absolute": 0.3175122035073912,
+          "within10Percent": 77,
+          "within5Percent": 48
+        },
+        "longOverSubsecond": {
+          "count": 123,
+          "medianSigned": -0.0988824796012352,
+          "p90Absolute": 0.5997421057799479,
+          "within10Percent": 33,
+          "within5Percent": 14
+        },
+        "minimumSharedWingPixels": 52,
+        "refusals": 0,
+        "subsecondOverFiveSecondsCore": {
+          "count": 123,
+          "medianSigned": -0.03595998567871117,
+          "p90Absolute": 0.07673298558663937,
+          "within10Percent": 118,
+          "within5Percent": 84
+        },
+        "subsecondOverFiveSecondsWing": {
+          "count": 123,
+          "medianSigned": 0.10139244148210125,
+          "p90Absolute": 0.4691235593304287,
+          "within10Percent": 44,
+          "within5Percent": 22
+        },
+        "validAllThree": 123,
+        "within10PercentOfBoth": 22,
+        "withinBothShortRates": 30
+      },
+      "free": {
+        "candidateSources": 123,
+        "longOverFiveSeconds": {
+          "count": 93,
+          "medianSigned": -0.017343634193224045,
+          "p90Absolute": 0.24173597652871,
+          "within10Percent": 61,
+          "within5Percent": 40
+        },
+        "longOverSubsecond": {
+          "count": 93,
+          "medianSigned": -0.05064433818372405,
+          "p90Absolute": 0.5788486383352868,
+          "within10Percent": 19,
+          "within5Percent": 10
+        },
+        "minimumSharedWingPixels": 52,
+        "refusals": 30,
+        "subsecondOverFiveSecondsCore": {
+          "count": 93,
+          "medianSigned": -0.032739902252777564,
+          "p90Absolute": 0.07276731685733602,
+          "within10Percent": 91,
+          "within5Percent": 68
+        },
+        "subsecondOverFiveSecondsWing": {
+          "count": 93,
+          "medianSigned": 0.054850624022342975,
+          "p90Absolute": 0.6246440286375516,
+          "within10Percent": 21,
+          "within5Percent": 13
+        },
+        "validAllThree": 93,
+        "within10PercentOfBoth": 15,
+        "withinBothShortRates": 43
+      }
+    }
+  },
+  "minimumPixels": 32,
+  "nativeExecutions": 0,
+  "pamCorrectionUsed": false,
+  "radialRule": "3 < radius <= 6 px; DQ zero at the same integer offsets in all three exposures",
+  "receiptSha256": "8545ed660133be076c75c5455843ef680a50091c1d1cef9a424c7d14a79aaf71",
+  "schema": "BKL046_NGC6341_ADC_WINGS_TWO_REFERENCES_V1",
+  "scientificClosures": 0,
+  "sourceSha256": "abc86098b098385ecc991f6481ce8a86c04837ec7694bf22e44e265a0b162d69",
+  "validShortCorePairs": 307,
+  "wingFitCodeSha256": "bb196c0ed5dfd053263172dd8294936671baf11afcc591f1af845a3e0f06a3d8"
+}

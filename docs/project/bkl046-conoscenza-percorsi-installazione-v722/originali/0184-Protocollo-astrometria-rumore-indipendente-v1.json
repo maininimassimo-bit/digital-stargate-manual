@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "DSG_ASTROMETRY_INDEPENDENT_NOISE_PROTOCOL_V1",
+  "date": "2026-10-13",
+  "status": "FROZEN_BEFORE_GENERATION_AND_NATIVE_EXECUTION",
+  "purpose": "First scoped astrometric development experiment with independent photon/read-noise realizations; no general observational admission.",
+  "frozenInputs": [
+    {
+      "file": "astrometry-positive-pilot-inputs-v1\\pixels.json",
+      "sha256": "a5af06030b1f7f15e9e49ce3c420a6b944dcdd98720c7678f686fa7cdbe1ee84"
+    },
+    {
+      "file": "astrometry-positive-pilot-inputs-v1\\truth.json",
+      "sha256": "06c7e822bb34be048d8e4252c96bf3f3074a08e8a30144b26b61269c73ff358a"
+    },
+    {
+      "file": "astrometry-positive-pilot-inputs-v1\\catalog.csv",
+      "sha256": "97fce6bc8942efff00058386f90bbee13e91c4bc21fbf22551e98f3dd6906205"
+    },
+    {
+      "file": "astrometry_seed_variants_native_v1.js",
+      "sha256": "eb8ed7a41265049527422d5a174602cf9989d4b388542eb76d6c8826e332d527"
+    }
+  ],
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "rng": "PCG64",
+    "pixInsightBuild": 1706,
+    "imageSolverVersion": "6.5.0"
+  },
+  "sensorModel": {
+    "templateUnit": "Normalized ideal pixel value multiplied by1e6 gives expected electrons including background100e",
+    "poissonMean": "Each template pixel expected electrons, no negative means",
+    "readNoiseSigmaElectrons": 5,
+    "sampleFormula": "(Poisson(template*1e6)+Normal(0,5))/1e6",
+    "storage": "float32 samples, negative values retained; no clipping or extra pedestal",
+    "gainElectronsPerADU": 1,
+    "noiseComponentsIndependent": true
+  },
+  "fieldGeneration": {
+    "fieldCount": 64,
+    "fieldSeeds": [
+      90173000,
+      90173001,
+      90173002,
+      90173003,
+      90173004,
+      90173005,
+      90173006,
+      90173007,
+      90173008,
+      90173009,
+      90173010,
+      90173011,
+      90173012,
+      90173013,
+      90173014,
+      90173015,
+      90173016,
+      90173017,
+      90173018,
+      90173019,
+      90173020,
+      90173021,
+      90173022,
+      90173023,
+      90173024,
+      90173025,
+      90173026,
+      90173027,
+      90173028,
+      90173029,
+      90173030,
+      90173031,
+      90173032,
+      90173033,
+      90173034,
+      90173035,
+      90173036,
+      90173037,
+      90173038,
+      90173039,
+      90173040,
+      90173041,
+      90173042,
+      90173043,
+      90173044,
+      90173045,
+      90173046,
+      90173047,
+      90173048,
+      90173049,
+      90173050,
+      90173051,
+      90173052,
+      90173053,
+      90173054,
+      90173055,
+      90173056,
+      90173057,
+      90173058,
+      90173059,
+      90173060,
+      90173061,
+      90173062,
+      90173063
+    ],
+    "drawOrder": "For each field separate default Generator(PCG64(seed)); full-array poisson draw then full-array normal draw; template existing row-major order.",
+    "classification": "Independent development sensor fields, not held-out verification; count only after generation/native evidence reconciled."
+  },
+  "nativeCases": {
+    "variants": [
+      "linear"
+    ],
+    "initialMap": {
+      "centerEastArcsec": 60,
+      "centerNorthArcsec": 30,
+      "scaleFactor": 0.9
+    },
+    "input": "Owned ImageWindow.setSamples, same pixel convention as prior positive pilot",
+    "catalog": "Same immutable raw ICRS synthetic catalog; native solar deflection placement mismatch explicitly retained",
+    "guards": "No settings/parameters persistence, own starsCSV adapter, own windows/output paths; installed sources immutable."
+  },
+  "frozenPerFieldCriteria": {
+    "maxRawGridResidualArcsec": 0.1,
+    "minValidMatches": 30,
+    "maxInternalRMSPixels": 0.05,
+    "gridPoints": 81
+  },
+  "requiredCapture": [
+    "All native success/exception outcomes, detection/matching counts and original matchTrace",
+    "Raw TAN truth residual at all81 grid points for every solved field",
+    "Initial map and effective metadata; saved solution provenance",
+    "Field seed,input hashes and sample moments; all source closure hashes",
+    "Results failing any criterion recorded without relaxing thresholds"
+  ],
+  "analysisPlan": {
+    "outcome": "Report solved count, scoped admission count, per-field maximum and RMS grid residual, internal RMS separately, and failures.",
+    "dependencyAccounting": "81 points and matched stars within a field dependent; no multiplication of independent field count.",
+    "statistics": "Development descriptive distributions only; no claim of verified95percent coverage, convergence rate, uncertainty estimator, or observational accuracy.",
+    "replay": "Exact hashes and analysis recomputation from immutable archive; second native run only if designated and recorded separately."
+  },
+  "limits": [
+    "Poisson plus independent Gaussian read noise is a declared simplified sensor model; no correlated noise, calibration uncertainty, CFA, saturation, background gradients or distortion.",
+    "Same fixed geometry and catalog; no blind solve and no external celestial truth.",
+    "Operational workflow decision and seven-family scientific campaign remain incomplete."
+  ],
+  "activatedInPortal": false,
+  "modelWeightsUpdated": false
+}

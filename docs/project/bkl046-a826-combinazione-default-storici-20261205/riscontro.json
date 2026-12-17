@@ -1,0 +1,81 @@
+{
+  "schema": "BKL046_A826_EXP_COMBINE_HISTORICAL_PARAMETERS_V1",
+  "historicalPrimaryHeaderSha256": "46ac6c7d70d5d045fb633ded4f8e88e74387b2977af02309233dae10ce8e9ed7",
+  "recipeXmlSha256": "bc2b735e37e8b2cc6e6d89310e8b755404c856ed4e8f20ea56d3e542fb6cde8c",
+  "candidateSourceHashes": {
+    "prepara-ingressi-combinazione.py": "12b9632615ac0586b52a81436042f4c7d99afadb13ffad99a40df56b78464fe8",
+    "esegui-combinazioni-guest.py": "b4d3abfa7fb45b16c5e744e9c8e7a0d09dce34dcf8f521cedc3f4d9a0c653b77"
+  },
+  "historicalParameters": {
+    "save": "cube,combined",
+    "resample": "drizzle",
+    "dx": "0",
+    "dy": "0",
+    "dlambda": "0",
+    "crtype": "median",
+    "crsigma": "10",
+    "rc": "1.25",
+    "pixfrac": "0.6",
+    "ld": "1",
+    "format": "sdpCube",
+    "weight": "exptime",
+    "filter": "white",
+    "lambdamin": "4000",
+    "lambdamax": "10000"
+  },
+  "declaredModernDefaults": {
+    "save": "cube",
+    "resample": "drizzle",
+    "dx": "0.0",
+    "dy": "0.0",
+    "dlambda": "0.0",
+    "crtype": "median",
+    "crsigma": "10.",
+    "rc": "1.25",
+    "pixfrac": "0.6,0.6",
+    "ld": "1",
+    "format": "Cube",
+    "weight": "exptime",
+    "filter": "white",
+    "lambdamin": "4000.",
+    "lambdamax": "10000.",
+    "source": null
+  },
+  "explicitCandidateOptions": {
+    "format": "sdpCube",
+    "save": "cube,combined",
+    "weight": "exptime",
+    "resample": "drizzle",
+    "pixfrac": "0.6",
+    "ld": "1",
+    "crtype": "median",
+    "crsigma": "10"
+  },
+  "sharedParametersMatching": [
+    "save",
+    "resample",
+    "dx",
+    "dy",
+    "dlambda",
+    "crtype",
+    "crsigma",
+    "rc",
+    "pixfrac",
+    "ld",
+    "format",
+    "weight",
+    "filter",
+    "lambdamin",
+    "lambdamax"
+  ],
+  "sharedParametersDiffering": [],
+  "modernOnly": [
+    "source"
+  ],
+  "historicalWeightsEvidenceSha256": "08cd6d3321572c5085236dec593debe52d8f7da8d47ba68530ccbf833b6851e3",
+  "candidateFixedOutputWcsEvidenceSha256": "454b768f2c71cfc9832ba82785a6f90c87fc3fb19e4f8eb9187a3996557e9a02",
+  "candidateAddsFixedOutputWcsForWindow": true,
+  "historicalSofContainsOffsetList": false,
+  "modernEffectiveLogVerified": false,
+  "scientificClosuresAdded": 0
+}

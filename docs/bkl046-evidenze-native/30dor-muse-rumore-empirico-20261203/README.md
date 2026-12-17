@@ -1,0 +1,7 @@
+# BKL-046 · Riscontro empirico sulla varianza MUSE
+
+Nelle sei aperture MUSE già fissate per 30 Dor A, sono state valutate due finestre spettrali esterne ai tre nuclei di riga. Tutte le 12 coppie apertura–finestra hanno 36 canali validi. Dopo aver sottratto un andamento affine, il residuo RMS normalizzato per la radice della somma delle varianze STAT vale 1,26–2,79. La MAD riscalata vale 1,08–2,14. L’RMS normalizzato della somma è 1,33–2,57 volte la mediana dei singoli spaxel. La correlazione empirica a un canale vale da +0,24 a +0,58.
+
+La dispersione osservata supera quella indicata dalla sola STAT sommata. Il confronto include possibili residui del cielo e strutture spettrali. I rapporti misurati non stimano separatamente la covarianza e non costituiscono fattori di correzione per i flussi delle righe. Le incertezze del fit Hα/[N II] restano condizionate al modello precedente e non abilitano una calibrazione tra strumenti. Nessuna prova PixInsight è stata eseguita.
+
+Per riprodurre usare verifica.py con il percorso delle dipendenze Python, la cartella del cubo ESO con manifest e rapporto precedenti, protocollo.json e un nuovo percorso di uscita. Il programma rilegge per intero il cubo da 3,11 GB per verificarne lo SHA-256 prima del calcolo. [Fit delle righe](../30dor-muse-cubo-eso-20261203/README.md) · [File di conoscenza sul fondo diffuso](../30dor-conoscenza-fondo-20261203/README.md)

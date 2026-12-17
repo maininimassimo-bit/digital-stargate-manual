@@ -1,0 +1,908 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_BOUNDARY_CANDIDATE_DISCRIMINATION",
+  "verification": {
+    "file": "Verifica-Morphology-boundary-v1.json",
+    "sha256": "4b33d3af9efc3b0a4dc136d2117fdf43baa26491eda647fc83b8c4dad0cbe17a"
+  },
+  "findings": [
+    "48 archived3-square noise cases reanalyzed over all pixels;3 new5-square full-strength erosion/dilation/median calls reuse exactly one archived input. No new random fields.",
+    "Five candidates compared: nearest edge, symmetric reflection including edge, reflection excluding edge, periodic wrap and zero constant. All candidates and errors retained.",
+    "For5-square median, symmetric reflection agrees exactly; nearest edge differs0.00960690115, reflect0.00769366169, wrap0.00891054287, zero0.10562550145. This is discriminating evidence for the selected median case.",
+    "For erosion/dilation, multiple candidates remain indistinguishable. Min/max operators ignore multiplicity in these symmetric neighborhoods; do not claim unique boundary identification from their equality.",
+    "For3-square radius1, nearest edge and symmetric reflection coincide; full-image candidate errors stay within5.56e-17. Larger radius was needed to distinguish them for median.",
+    "54 native-integrity/reused-input checks pass; candidate comparisons are reported separately rather than counted as additional scientific validation."
+  ],
+  "metrics": [
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r0_identity",
+      "operator": "identity",
+      "maxAbsErrors": {
+        "edge": 0.0,
+        "symmetric": 0.0,
+        "reflect": 0.0,
+        "wrap": 0.0,
+        "constant": 0.0
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect",
+        "wrap",
+        "constant"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r0_erosion",
+      "operator": "erosion",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 2.7755575615628914e-17,
+        "wrap": 0.0056314563563565345,
+        "constant": 0.0258047682392247
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r0_selection",
+      "operator": "selection",
+      "maxAbsErrors": {
+        "edge": 5.551115123125783e-17,
+        "symmetric": 5.551115123125783e-17,
+        "reflect": 0.0037429152925561038,
+        "wrap": 0.0036500646436549294,
+        "constant": 0.026803172402484032
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r1_identity",
+      "operator": "identity",
+      "maxAbsErrors": {
+        "edge": 0.0,
+        "symmetric": 0.0,
+        "reflect": 0.0,
+        "wrap": 0.0,
+        "constant": 0.0
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect",
+        "wrap",
+        "constant"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r1_erosion",
+      "operator": "erosion",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 2.7755575615628914e-17,
+        "wrap": 0.004861560072968979,
+        "constant": 0.02604533202300134
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r1_selection",
+      "operator": "selection",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 0.005570911494936576,
+        "wrap": 0.005570911494936576,
+        "constant": 0.030308996485168466
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r2_identity",
+      "operator": "identity",
+      "maxAbsErrors": {
+        "edge": 0.0,
+        "symmetric": 0.0,
+        "reflect": 0.0,
+        "wrap": 0.0,
+        "constant": 0.0
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect",
+        "wrap",
+        "constant"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r2_erosion",
+      "operator": "erosion",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 2.7755575615628914e-17,
+        "wrap": 0.004528786017667111,
+        "constant": 0.02528491225059358
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r2_selection",
+      "operator": "selection",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 0.005252755673528994,
+        "wrap": 0.004414531355391368,
+        "constant": 0.02578528055759051
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r3_identity",
+      "operator": "identity",
+      "maxAbsErrors": {
+        "edge": 0.0,
+        "symmetric": 0.0,
+        "reflect": 0.0,
+        "wrap": 0.0,
+        "constant": 0.0
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect",
+        "wrap",
+        "constant"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r3_erosion",
+      "operator": "erosion",
+      "maxAbsErrors": {
+        "edge": 5.551115123125783e-17,
+        "symmetric": 5.551115123125783e-17,
+        "reflect": 5.551115123125783e-17,
+        "wrap": 0.006492035030202001,
+        "constant": 0.02707771285472617
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r3_selection",
+      "operator": "selection",
+      "maxAbsErrors": {
+        "edge": 5.551115123125783e-17,
+        "symmetric": 5.551115123125783e-17,
+        "reflect": 0.004724880243464041,
+        "wrap": 0.005389466796257694,
+        "constant": 0.028543320314756787
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r4_identity",
+      "operator": "identity",
+      "maxAbsErrors": {
+        "edge": 0.0,
+        "symmetric": 0.0,
+        "reflect": 0.0,
+        "wrap": 0.0,
+        "constant": 0.0
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect",
+        "wrap",
+        "constant"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r4_erosion",
+      "operator": "erosion",
+      "maxAbsErrors": {
+        "edge": 1.3877787807814457e-17,
+        "symmetric": 1.3877787807814457e-17,
+        "reflect": 1.3877787807814457e-17,
+        "wrap": 0.005916856015624125,
+        "constant": 0.025722696617081486
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r4_selection",
+      "operator": "selection",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 0.005223612783271561,
+        "wrap": 0.004106743754686462,
+        "constant": 0.026873066603594384
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r5_identity",
+      "operator": "identity",
+      "maxAbsErrors": {
+        "edge": 0.0,
+        "symmetric": 0.0,
+        "reflect": 0.0,
+        "wrap": 0.0,
+        "constant": 0.0
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect",
+        "wrap",
+        "constant"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r5_erosion",
+      "operator": "erosion",
+      "maxAbsErrors": {
+        "edge": 5.551115123125783e-17,
+        "symmetric": 5.551115123125783e-17,
+        "reflect": 5.551115123125783e-17,
+        "wrap": 0.006558545842059504,
+        "constant": 0.025891115584394234
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r5_selection",
+      "operator": "selection",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 0.006331053098906081,
+        "wrap": 0.005028939369185581,
+        "constant": 0.02601865956361503
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r6_identity",
+      "operator": "identity",
+      "maxAbsErrors": {
+        "edge": 0.0,
+        "symmetric": 0.0,
+        "reflect": 0.0,
+        "wrap": 0.0,
+        "constant": 0.0
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect",
+        "wrap",
+        "constant"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r6_erosion",
+      "operator": "erosion",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 2.7755575615628914e-17,
+        "wrap": 0.0057568297114173606,
+        "constant": 0.026374297691843768
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r6_selection",
+      "operator": "selection",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 0.0047686358753909475,
+        "wrap": 0.006223229109186948,
+        "constant": 0.029233671789522797
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r7_identity",
+      "operator": "identity",
+      "maxAbsErrors": {
+        "edge": 0.0,
+        "symmetric": 0.0,
+        "reflect": 0.0,
+        "wrap": 0.0,
+        "constant": 0.0
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect",
+        "wrap",
+        "constant"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r7_erosion",
+      "operator": "erosion",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 2.7755575615628914e-17,
+        "wrap": 0.005115614057108128,
+        "constant": 0.02606373270320672
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s0p7_r7_selection",
+      "operator": "selection",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 0.004868178890131691,
+        "wrap": 0.0040311812781260725,
+        "constant": 0.0264987547634815
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r0_identity",
+      "operator": "identity",
+      "maxAbsErrors": {
+        "edge": 0.0,
+        "symmetric": 0.0,
+        "reflect": 0.0,
+        "wrap": 0.0,
+        "constant": 0.0
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect",
+        "wrap",
+        "constant"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r0_erosion",
+      "operator": "erosion",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 2.7755575615628914e-17,
+        "wrap": 0.00753980571923045,
+        "constant": 0.026090887189601925
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r0_selection",
+      "operator": "selection",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 0.004222513666767971,
+        "wrap": 0.003803677767840921,
+        "constant": 0.02907553075527905
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r1_identity",
+      "operator": "identity",
+      "maxAbsErrors": {
+        "edge": 0.0,
+        "symmetric": 0.0,
+        "reflect": 0.0,
+        "wrap": 0.0,
+        "constant": 0.0
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect",
+        "wrap",
+        "constant"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r1_erosion",
+      "operator": "erosion",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 2.7755575615628914e-17,
+        "wrap": 0.008384281032870852,
+        "constant": 0.02548452844704091
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r1_selection",
+      "operator": "selection",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 0.006391329053532624,
+        "wrap": 0.005728785409121362,
+        "constant": 0.027348975834788306
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r2_identity",
+      "operator": "identity",
+      "maxAbsErrors": {
+        "edge": 0.0,
+        "symmetric": 0.0,
+        "reflect": 0.0,
+        "wrap": 0.0,
+        "constant": 0.0
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect",
+        "wrap",
+        "constant"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r2_erosion",
+      "operator": "erosion",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 2.7755575615628914e-17,
+        "wrap": 0.004779571428401672,
+        "constant": 0.025427490956590332
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r2_selection",
+      "operator": "selection",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 0.004524744000199241,
+        "wrap": 0.0033326588521820633,
+        "constant": 0.026644570111233917
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r3_identity",
+      "operator": "identity",
+      "maxAbsErrors": {
+        "edge": 0.0,
+        "symmetric": 0.0,
+        "reflect": 0.0,
+        "wrap": 0.0,
+        "constant": 0.0
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect",
+        "wrap",
+        "constant"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r3_erosion",
+      "operator": "erosion",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 2.7755575615628914e-17,
+        "wrap": 0.0051488547648768646,
+        "constant": 0.025894492367848604
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r3_selection",
+      "operator": "selection",
+      "maxAbsErrors": {
+        "edge": 1.3877787807814457e-17,
+        "symmetric": 1.3877787807814457e-17,
+        "reflect": 0.0046685985747199205,
+        "wrap": 0.004838202472387185,
+        "constant": 0.02766976188720681
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r4_identity",
+      "operator": "identity",
+      "maxAbsErrors": {
+        "edge": 0.0,
+        "symmetric": 0.0,
+        "reflect": 0.0,
+        "wrap": 0.0,
+        "constant": 0.0
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect",
+        "wrap",
+        "constant"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r4_erosion",
+      "operator": "erosion",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 2.7755575615628914e-17,
+        "wrap": 0.0055249541042028255,
+        "constant": 0.024496130804042324
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r4_selection",
+      "operator": "selection",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 0.004945142065704691,
+        "wrap": 0.005066419473188075,
+        "constant": 0.0272979853688452
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r5_identity",
+      "operator": "identity",
+      "maxAbsErrors": {
+        "edge": 0.0,
+        "symmetric": 0.0,
+        "reflect": 0.0,
+        "wrap": 0.0,
+        "constant": 0.0
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect",
+        "wrap",
+        "constant"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r5_erosion",
+      "operator": "erosion",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 2.7755575615628914e-17,
+        "wrap": 0.004970562595315517,
+        "constant": 0.026694299071542513
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r5_selection",
+      "operator": "selection",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 0.0051842906464360655,
+        "wrap": 0.0034527417075749106,
+        "constant": 0.02887244062852619
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r6_identity",
+      "operator": "identity",
+      "maxAbsErrors": {
+        "edge": 0.0,
+        "symmetric": 0.0,
+        "reflect": 0.0,
+        "wrap": 0.0,
+        "constant": 0.0
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect",
+        "wrap",
+        "constant"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r6_erosion",
+      "operator": "erosion",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 2.7755575615628914e-17,
+        "wrap": 0.005710464693136935,
+        "constant": 0.025792522356137604
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r6_selection",
+      "operator": "selection",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 0.005880423456761985,
+        "wrap": 0.006792743682762295,
+        "constant": 0.026821863673902657
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r7_identity",
+      "operator": "identity",
+      "maxAbsErrors": {
+        "edge": 0.0,
+        "symmetric": 0.0,
+        "reflect": 0.0,
+        "wrap": 0.0,
+        "constant": 0.0
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect",
+        "wrap",
+        "constant"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r7_erosion",
+      "operator": "erosion",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 2.7755575615628914e-17,
+        "wrap": 0.006692521349850669,
+        "constant": 0.025136944542120718
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect"
+      ]
+    },
+    {
+      "kernelSize": 3,
+      "case": "s1p8_r7_selection",
+      "operator": "selection",
+      "maxAbsErrors": {
+        "edge": 2.7755575615628914e-17,
+        "symmetric": 2.7755575615628914e-17,
+        "reflect": 0.005316116778519758,
+        "wrap": 0.005040505506047024,
+        "constant": 0.02583465665349896
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric"
+      ]
+    },
+    {
+      "kernelSize": 5,
+      "case": "erosion",
+      "operator": "erosion",
+      "maxAbsErrors": {
+        "edge": 0.0,
+        "symmetric": 0.0,
+        "reflect": 0.0,
+        "wrap": 0.018894187715653307,
+        "constant": 0.09591611411687515
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect"
+      ]
+    },
+    {
+      "kernelSize": 5,
+      "case": "dilation",
+      "operator": "dilation",
+      "maxAbsErrors": {
+        "edge": 0.0,
+        "symmetric": 0.0,
+        "reflect": 0.0,
+        "wrap": 0.024980216998515645,
+        "constant": 0.0
+      },
+      "matchingCandidates": [
+        "edge",
+        "symmetric",
+        "reflect",
+        "constant"
+      ]
+    },
+    {
+      "kernelSize": 5,
+      "case": "median",
+      "operator": "median",
+      "maxAbsErrors": {
+        "edge": 0.00960690115155162,
+        "symmetric": 0.0,
+        "reflect": 0.0076936616875722535,
+        "wrap": 0.008910542871848781,
+        "constant": 0.10562550144831313
+      },
+      "matchingCandidates": [
+        "symmetric"
+      ]
+    }
+  ],
+  "limitations": [
+    "One5-square noisy mono input and full symmetric structures; no asymmetric/multiway masks, interlacing or threshold branches.",
+    "Candidate equality on recorded cases is not proof of all boundary implementation paths. Some min/max candidates are mathematically nondiscriminatory here.",
+    "No change to prior sensor-field count37408 or scientific admission."
+  ],
+  "archive": "Prove-Morphology-boundary-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

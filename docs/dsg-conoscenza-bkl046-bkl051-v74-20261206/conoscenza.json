@@ -1,0 +1,1643 @@
+{
+  "BKL046": {
+    "a826CalibrationProvenance": {
+      "geometryTableInterpretationFieldsMatch": true,
+      "historicalGeometryDigestMatched": false,
+      "official2014GeometryCopiesWithSameDataBlocks": 3,
+      "scibasicHistoricalBlockDigestsMatched": [
+        "MASTER_BIAS",
+        "MASTER_FLAT",
+        "TRACE_TABLE",
+        "TWILIGHT_CUBE",
+        "WAVECAL_TABLE"
+      ],
+      "scientificEquivalenceVerified": false,
+      "scipostHistoricalBlockDigestsMatched": [
+        "LSF_PROFILE",
+        "STD_RESPONSE",
+        "STD_TELLURIC"
+      ],
+      "scipostHistoricalCubeHeaders": 5,
+      "skyHistoricalDigestMatched": false,
+      "skyLsfMatchesOfficialKit": true
+    },
+    "a826IdealLsfProjection": {
+      "candidateMinusScienceRangePercentagePoints": [
+        -6.183315073309631,
+        9.090304381807524
+      ],
+      "maxAbsoluteScienceReweightingPercentagePoints": 2.220446049250313e-14,
+      "medianCandidateMinusSciencePercentagePoints": 0.04432385705577524,
+      "scienceMedianFraction": 0.4626626412653505,
+      "slices": 1152
+    },
+    "a826Sky": {
+      "converged": true,
+      "historicalLsfIdentityProved": false,
+      "ifuCount": 24,
+      "posesWithVerifiedInputs": 4,
+      "productsVerified": 5,
+      "scientificEquivalenceVerified": false
+    },
+    "gaiaXpy": {
+      "formalCovarianceRank": 92,
+      "ngslRatios": 36,
+      "ngslRatiosAboveFormalScaleInAllTestedConvolutions": 19,
+      "ngslReferenceUncertaintyPropagated": false,
+      "numericalMethods": [
+        "eigvalsh",
+        "svd"
+      ],
+      "publicRatioReplayExact": true,
+      "samples": 343,
+      "strictHistoricalRankReplay": false,
+      "syntheticReplaysExact": 2,
+      "systematicCovariancePresent": false
+    },
+    "marsDecamControls": {
+      "actualMgcOutcomeVerified": false,
+      "orderedControlCount": 2,
+      "planSha256": "51a346d4322520a77f3a1b817d71077914f68610396d025af1c7590fc68a6b34"
+    },
+    "publicOriginalsV571": {
+      "manifestObjectRecords": 26,
+      "total": 32,
+      "verified": 20
+    },
+    "scientificClosure": false,
+    "demcelsSignedResidualTransfer": {
+      "30DoradusDistinctGaiaStars": 29,
+      "30DoradusSharedGaiaStars": 15,
+      "30DoradusTileHeldOutImprovement": {
+        "LMC_c45_T09": 0.7118781664481465,
+        "LMC_c47_T08": 0.3934892015025739
+      },
+      "n11DistinctGaiaStars": 5,
+      "n11PositiveTileMeasurements": 8,
+      "n11SingleTileChoices": 8,
+      "n11ChoicesImprovingHeldOutError": 0,
+      "commonPhysicalPsfVerified": false,
+      "publicReplayReports": 4,
+      "publicReplayFits": 14,
+      "sourceArchiveNeededForReplay": false,
+      "stellarFormulaScope": {
+        "dorTileMeasurements": 44,
+        "n11TileMeasurements": 8,
+        "n11DistinctStars": 5,
+        "formulaImprovementTransfersAcrossFields": false
+      }
+    },
+    "a826EffectiveFourPoseVerifier": {
+      "historicalParametersPerExposure": 25,
+      "syntheticFixtureVerified": true,
+      "realArchiveComparedInThisEvidence": false
+    },
+    "smp27DifferentialKernel": {
+      "stisDetectorPositionAngleDeg": 173.612,
+      "stisObservedCrossDispersionFwhmArcsec": [
+        0.38145089841682434,
+        0.410171960261288
+      ],
+      "differentialKernelFwhmArcsecByTile": {
+        "LMC_c35_T16": [
+          1.08
+        ],
+        "LMC_c37_T05": [
+          0.89,
+          0.9
+        ]
+      },
+      "transferredKernelsWorsenCoreAndWings": true,
+      "measurementsFromOneObject": true,
+      "twoDimensionalPsfQualified": false
+    },
+    "smp27StellarPsfControl": {
+      "pairedStars": 3,
+      "catalogSources": 299,
+      "candidateStars": 15,
+      "t16MinusT05Arcsec": [
+        0.02301397286963347,
+        0.16012666488198923
+      ],
+      "gaussianBothAxesFailedStars": 1,
+      "ccdInputFileLineCounts": [
+        8,
+        17
+      ],
+      "rawExposureOverlapDetermined": false,
+      "durationComparisonSeconds": [
+        30,
+        800
+      ],
+      "t800MinusT030Arcsec": [
+        -0.013528540568137348,
+        0.10238453660698066
+      ],
+      "widerInBothWindows": 2,
+      "narrowerInBothWindows": 1,
+      "durationCausalityEstablished": false
+    },
+    "ngc1850Source617IndependentReference": {
+      "gaiaId": "4661271076597871488",
+      "emmiHistoricalFramesVerified": 11,
+      "directEmmiImagesRegistered": 4,
+      "emmiHeldOutValidationCounts": [
+        43,
+        45,
+        45,
+        50
+      ],
+      "onSkySlitletAssignmentVerified": false,
+      "emmiForcedPhotometryControls": 14,
+      "emmiForcedPhotometryPassed": false,
+      "wfiFramesRegistered": 4,
+      "wfiForcedTraceDesigns": 24,
+      "wfiMinimumEmpiricalUpperTailRank": 0.47368421052631576,
+      "wfiReferenceResolutionNm": 4.4,
+      "haToNiiSeparationNm": [
+        1.4750999999999976,
+        2.064899999999966
+      ],
+      "independentSpectrumQualified": false,
+      "wfiCrowdingAndJointFit": {
+        "empiricalInjectionReportSha256": "73248c6ba4b78c016ba2fa32da74d382ea62816925615b5324dd3680c4fa7964",
+        "fixedNeighboursPerPose": 3,
+        "sharedAmplitudeRangeADU": [
+          -8758.9243156,
+          -422.775532
+        ],
+        "positiveSharedModels": 0,
+        "sharedModels": 18,
+        "positiveLeaveOnePoseOutModels": 0,
+        "leaveOnePoseOutModels": 72,
+        "positiveModelsByPose": [
+          0,
+          12,
+          0,
+          0
+        ],
+        "poseOrder": [
+          "WFI.2002-09-25T06:07:05.435",
+          "WFI.2002-09-25T05:14:19.947",
+          "WFI.2002-09-26T04:59:37.346",
+          "WFI.2002-09-26T05:11:18.137"
+        ],
+        "geometricVarianceInflationRange": [
+          1.3220963,
+          6.5854079
+        ],
+        "independentSpectrumQualified": false
+      },
+      "wfiSpatialControls": {
+        "controlsPerPose": 48,
+        "nonoverlappingWithinPose": true,
+        "exactSciencePositionReplayModels": 18,
+        "targetLowerRankNumeratorRange": [
+          1,
+          7
+        ],
+        "rankDenominator": 49,
+        "analyticalTemplateInjectionsADU": {
+          "0": {
+            "controlExceedanceCountRange": [
+              1,
+              1
+            ],
+            "targetExceedanceModels": 0
+          },
+          "2048": {
+            "controlExceedanceCountRange": [
+              1,
+              6
+            ],
+            "targetExceedanceModels": 0
+          },
+          "4096": {
+            "controlExceedanceCountRange": [
+              1,
+              44
+            ],
+            "targetExceedanceModels": 1
+          },
+          "8192": {
+            "controlExceedanceCountRange": [
+              44,
+              48
+            ],
+            "targetExceedanceModels": 8
+          },
+          "16384": {
+            "controlExceedanceCountRange": [
+              48,
+              48
+            ],
+            "targetExceedanceModels": 18
+          },
+          "32768": {
+            "controlExceedanceCountRange": [
+              48,
+              48
+            ],
+            "targetExceedanceModels": 18
+          }
+        },
+        "empiricalRanksInterpretedAsProbability": false,
+        "statisticalDetectionLimitQualified": false,
+        "independentSpectrumQualified": false
+      },
+      "saltAndHstBalmer": {
+        "saltFabryPerotRecords": 48,
+        "saltCandidateBothConventions": "P201301120117.fits",
+        "saltScienceFitsRead": false,
+        "hstF487NNetElectrons": 1050.979481548071,
+        "hstF487NDiagonalSNR": 31.166695951484925,
+        "correctedF487NContrastRange": [
+          -0.1887709107377665,
+          -0.04310590124874215
+        ],
+        "controlsWithNegativeFivePixelContrast": 9,
+        "controlMedianFivePixelContrast": -0.09844172309406818,
+        "scientificLineFluxQualified": false
+      },
+      "hstGrismAndMuseHbeta": {
+        "grism": {
+          "exposure": "ibch01vhq_flt.fits",
+          "hBetaSaturatedCorePixels": 9,
+          "corePixels": 15,
+          "hBetaOverlappingTraces": 3,
+          "hAlphaOverlappingTraces": 2,
+          "hBetaNearestTracePixels": 0.19479838651020906,
+          "independentSpectrumQualified": false
+        },
+        "muse": {
+          "earlier": {
+            "narrowResidualCount": 504,
+            "positiveNarrowResiduals": 0,
+            "narrowResidualRangeAngstrom": [
+              -0.9493822567794804,
+              -0.09619662963382256
+            ],
+            "projectedHstF487NContrastRange": [
+              -0.0948959530507227,
+              -0.0905242668489227
+            ],
+            "heldOutRegistrationMatches": 77,
+            "heldOutMedianArcsec": 0.09762985334375689
+          },
+          "later": {
+            "narrowResidualCount": 504,
+            "positiveNarrowResiduals": 0,
+            "narrowResidualRangeAngstrom": [
+              -0.714022301825275,
+              -0.22325277807783941
+            ],
+            "projectedHstF487NContrastRange": [
+              -0.09341300320399848,
+              -0.09071269110466967
+            ],
+            "heldOutRegistrationMatches": 86,
+            "heldOutMedianArcsec": 0.10746533822423131
+          }
+        },
+        "maxDeblendingShiftFraction": 0.007221472328333825,
+        "calibratedBalmerLineFluxQualified": false,
+        "variabilityQualified": false
+      },
+      "museHbetaSensitivity": {
+        "profileCountsPositiveAndTotal": {
+          "0": [
+            0,
+            1008
+          ],
+          "0.5": [
+            717,
+            1008
+          ],
+          "0.75": [
+            987,
+            1008
+          ],
+          "1.0": [
+            1008,
+            1008
+          ]
+        },
+        "cubeCountsPositiveAndTotal": {
+          "earlier": {
+            "0": [
+              0,
+              16
+            ],
+            "10000": [
+              0,
+              16
+            ],
+            "30000": [
+              11,
+              16
+            ],
+            "45000": [
+              16,
+              16
+            ]
+          },
+          "later": {
+            "0": [
+              0,
+              16
+            ],
+            "10000": [
+              0,
+              16
+            ],
+            "30000": [
+              16,
+              16
+            ],
+            "45000": [
+              16,
+              16
+            ]
+          }
+        },
+        "cubeCountUnits": "Integrated multiples of 1e-20 erg s^-1 cm^-2",
+        "cubeCountsForMatchedSpectralTemplate": true,
+        "sidebandDispersionRelativeToDiagonalStat": {
+          "earlier": [
+            0.914330662028773,
+            1.6703437677972877
+          ],
+          "later": [
+            1.0636885116985706,
+            1.997122101390759
+          ]
+        },
+        "lineFluxLimitQualified": false,
+        "variabilityQualified": false
+      }
+    },
+    "v600ReadbackStorage": {
+      "assetCount": 81,
+      "plannedBytes": 27582310714,
+      "largestAssetBytes": 1073741824,
+      "archiveVolumeHardLinkVerified": true,
+      "actualGitHubReadback": false
+    },
+    "demcelsIndependentNebulaeComparison": {
+      "archiveStisTargets": 29,
+      "associatedDeMcelsTargets": 13,
+      "pixelSupportVerifiedProducts": 14,
+      "geometricCandidatesChecked": 18,
+      "differentialComparisons": {
+        "SMP27": {
+          "HalphaOnly": {
+            "widthArcsec": [
+              1.07,
+              1.09
+            ],
+            "localWingRms": [
+              0.02117829399386594,
+              0.03373090326820124
+            ],
+            "transferredWingRms": [
+              0.026730007379750037,
+              0.04726287172641521
+            ],
+            "transferredWorsenedWingCount": 4
+          },
+          "filter_air": {
+            "widthArcsec": [
+              1.09,
+              1.09
+            ],
+            "localWingRms": [
+              0.03087116358047282,
+              0.03998906213216208
+            ],
+            "transferredWingRms": [
+              0.019628347787040746,
+              0.032281783803320016
+            ],
+            "transferredWorsenedWingCount": 0
+          }
+        },
+        "SMP30": {
+          "HalphaOnly": {
+            "widthArcsec": [
+              1.23,
+              1.23
+            ],
+            "localWingRms": [
+              0.003672010404307078,
+              0.0117345086235313
+            ],
+            "transferredWingRms": [
+              0.051281587104559934,
+              0.05754473231504191
+            ],
+            "transferredWorsenedWingCount": 8
+          },
+          "filter_air": {
+            "widthArcsec": [
+              1.11,
+              1.13
+            ],
+            "localWingRms": [
+              0.009901350895943328,
+              0.01960893089544212
+            ],
+            "transferredWingRms": [
+              0.022048070463899446,
+              0.026709999682388314
+            ],
+            "transferredWorsenedWingCount": 8
+          }
+        }
+      },
+      "publicReplayReports": 9,
+      "publicDataAndCalibrationInputs": 34,
+      "wfpc2CompositeAncestors": 22,
+      "independent2dRedLineReferenceQualified": false,
+      "absolutePsfQualified": false
+    },
+    "marsZtfRepeatability": {
+      "archiveReplayExactReports": {
+        "ripetibilita.json": "ecf46fc604f097d31f9ba460a436e4af03e2543dc63173c417ce28089f5ca054",
+        "fondo.json": "e88f0f8d26ce807f08c8a4635ec8c3f3b0dbf56d6587a426f3198f9c88405da4",
+        "fondo-sintesi.json": "8d3902f65bbda8f5431aa5df229fa0cdac9bdebd7dd976ff2e50909f81c72d61",
+        "gradienti.json": "9cf9d7d947813ce93fd6447b90d58ac9179aeacccbfd299a7a8fac418062fbed"
+      },
+      "publicInputsVerifiedFromLocalCopies": 16,
+      "cleanPublicReacquisitionVerified": true,
+      "outOfSectorCommonSamples": {
+        "Orion": {
+          "stars": 131,
+          "supportedSectorsPerEpoch": 10,
+          "registrationP95Pixels": [
+            0.6172575919123344,
+            0.6514463968052
+          ],
+          "fluxR3P90Fraction": [
+            0.017106175075008,
+            0.03455666466356555
+          ],
+          "fluxR7P90Fraction": [
+            0.011337301832622604,
+            0.016676611305251554
+          ]
+        },
+        "M20": {
+          "stars": 16,
+          "supportedSectorsPerEpoch": 2,
+          "registrationP95Pixels": [
+            0.5336676928328351,
+            0.5605269186352975
+          ],
+          "fluxR3P90Fraction": [
+            0.020095806535986138,
+            0.0520342922263306
+          ],
+          "fluxR7P90Fraction": [
+            0.02813572775608897,
+            0.03492023810572381
+          ]
+        }
+      },
+      "nativePixInsightExecution": false,
+      "scientificAcceptanceThresholdsEstablished": false,
+      "publicDownloadInputs": 16,
+      "githubBlobInputs": 11,
+      "publicEvidence": [
+        {
+          "path": "docs/project/bkl046-mars-ztf-epoche-riproduzione-pubblica-20261206/riscontro.json",
+          "gitBlob": "012491925a8928113af56a723ecd21614e2f29f8",
+          "length": 10594,
+          "sha256": "8aefcb66e2f503840ea4052d73acbdc086aa35fb90e3e08728ecf6db6cafb1a3"
+        },
+        {
+          "path": "docs/project/bkl046-mars-ztf-epoche-riproduzione-pubblica-20261206/acquisizioni.json",
+          "gitBlob": "2afec7a233ffa038d87fc2fd0ec933da2c4e08a2",
+          "length": 8643,
+          "sha256": "0b53b4150f5f733d92e1c464445cf7e5644d2b35de99d274b29748d963bd56f5"
+        }
+      ]
+    },
+    "marsZtfPsfKernelControl": {
+      "sampleSupportByField": {
+        "Orion": {
+          "previousSupport": [
+            45,
+            115,
+            0
+          ],
+          "compactSupport": [
+            106,
+            115,
+            116
+          ]
+        },
+        "M20": {
+          "previousSupport": [
+            2,
+            4,
+            3
+          ],
+          "compactSupport": [
+            8,
+            11,
+            9
+          ]
+        }
+      },
+      "empiricalPsfQualified": false,
+      "evidence": [
+        {
+          "path": "docs/project/bkl046-mars-ztf-seeing-appaiato-20261206/riscontro.json",
+          "gitBlob": "703b8f795b02e751e71dcc45371f80b1c8082715",
+          "length": 34117,
+          "sha256": "3c56dcb10a758600abbacee1296ef4e2d21904ced017086b30fae84bd26ca165"
+        },
+        {
+          "path": "docs/project/bkl046-mars-ztf-kernel-varianza-discreta-20261206/riscontro.json",
+          "gitBlob": "b73e6aff74a0c1dbce81fdf9168bede9e441a85d",
+          "length": 135816,
+          "sha256": "3afdaf696e7e2ee39f8cfaecfd8e04bbdce50fa16ffd8f165a3fdedcacf21e6b"
+        }
+      ]
+    },
+    "marsZtfEmpiricalPsfControl": {
+      "directionMismatchEpochs": 2,
+      "orionHoldoutComparisons": 6,
+      "m20HoldoutComparisons": 0,
+      "orionMomentResidualImprovedAgainstBoth": 6,
+      "fluxP90ImprovementCounts": {
+        "3": {
+          "unconvolved": 2,
+          "header": 3
+        },
+        "7": {
+          "unconvolved": 4,
+          "header": 4
+        }
+      },
+      "fluxP90ContextualDeltas": {
+        "3": {
+          "unconvolved": [
+            -0.00019287152341318503,
+            0.0068991557849268775
+          ],
+          "header": [
+            -0.00038370995690708773,
+            0.006642610617098189
+          ]
+        },
+        "7": {
+          "unconvolved": [
+            -0.0015676270991200059,
+            0.0006595193245993794
+          ],
+          "header": [
+            -0.0013215217473579455,
+            0.0006196441183897033
+          ]
+        }
+      },
+      "absolutePsfQualified": false,
+      "nativePixInsightExecution": false,
+      "evidence": [
+        {
+          "path": "docs/project/bkl046-mars-ztf-momenti-stellari-20261206/riscontro.json",
+          "gitBlob": "06d4731f96fbd72cb9c1b4aa9c2c99eb0e26a177",
+          "length": 365767,
+          "sha256": "231d408c9a2f47809581bbbde2a7b2d14a9fe50809be6dba49c29d844b1a7f7b"
+        },
+        {
+          "path": "docs/project/bkl046-mars-ztf-kernel-empirico-20261206/riscontro.json",
+          "gitBlob": "b30b5e43761630af4629be9e91f3b2bf9d65ca5e",
+          "length": 97592,
+          "sha256": "fb50b49495cd4a25ff7af9939ce5e1d0ee5c612d7d91a4f292aebae2a7a48343"
+        }
+      ]
+    },
+    "marsZtfEmpiricalPsfIndependentNights": {
+      "newExposures": 8,
+      "publicInputs": 16,
+      "pairStates": {
+        "Orion": [
+          "COMPLETE",
+          "COMPLETE"
+        ],
+        "M20": [
+          "INSUFFICIENT_SHARED_PHOTOMETRIC_SUPPORT",
+          "OUTSIDE_COMPACT_KERNEL_VARIANCE_DOMAIN"
+        ]
+      },
+      "oldReferenceSciencePixelsUsed": false,
+      "kernelMomentResidualImprovedAgainstBoth": 4,
+      "apertureP90ImprovementCounts": {
+        "3": {
+          "unconvolved": 0,
+          "header": 1
+        },
+        "7": {
+          "unconvolved": 3,
+          "header": 2
+        }
+      },
+      "absolutePsfQualified": false,
+      "nativePixInsightExecution": false,
+      "evidence": [
+        {
+          "path": "docs/project/bkl046-mars-ztf-notti-indipendenti-20261206/piano.json",
+          "gitBlob": "cccf64f0995969c9bbb423440e69d438809ae6b6",
+          "length": 9066,
+          "sha256": "36fd123799d56c0bdc699738fdcc2517337fc092166049e72c86053c37864cb6"
+        },
+        {
+          "path": "docs/project/bkl046-mars-ztf-notti-indipendenti-20261206/acquisizione-v3.json",
+          "gitBlob": "ad29f587e4b497f2bbf4731ba7cbf3f671ff904f",
+          "length": 11385,
+          "sha256": "89d7b856c9d2c24017503382e4aa2102ae81da54da2e4b3d4f5131100e70254a"
+        },
+        {
+          "path": "docs/project/bkl046-mars-ztf-notti-indipendenti-20261206/riscontro.json",
+          "gitBlob": "5696d0cc41479f6fa497124c768f0783af2d42e8",
+          "length": 332331,
+          "sha256": "9a8328322bfe1db17a3a8766b88b96d2b2d4a0d9d7371a09b0180bc3f5df6486"
+        }
+      ]
+    },
+    "marsZtfM20CoverageAndKernelControl": {
+      "imagesUnchangedOnCommonSupport": true,
+      "pairs": [
+        {
+          "pair": [
+            "20180619292442",
+            "20180622292558"
+          ],
+          "pairedStars1000": 17,
+          "pairedStars1800": 65,
+          "radiusOneState": "COMPLETE",
+          "radiusTwoState": "INSUFFICIENT_SHARED_PHOTOMETRIC_SUPPORT",
+          "radiusTwoTestStars": [
+            4,
+            7
+          ]
+        },
+        {
+          "pair": [
+            "20180708267083",
+            "20180709251007"
+          ],
+          "pairedStars1000": 16,
+          "pairedStars1800": 61,
+          "radiusOneState": "OUTSIDE_COMPACT_KERNEL_VARIANCE_DOMAIN",
+          "radiusTwoState": "INSUFFICIENT_SHARED_PHOTOMETRIC_SUPPORT",
+          "radiusTwoTestStars": [
+            2,
+            5
+          ]
+        }
+      ],
+      "independentNewExposures": false,
+      "nativePixInsightExecution": false,
+      "evidence": [
+        {
+          "path": "docs/project/bkl046-mars-ztf-m20-copertura-1800-20261206/riscontro.json",
+          "gitBlob": "bdd171f2c5a55b81b5710e26f936e6b591c99caf",
+          "length": 118209,
+          "sha256": "279331b0f3d271ad9eb5a8d2ec51d94fc10eeffb9c653868155792d621fd66a5"
+        },
+        {
+          "path": "docs/project/bkl046-mars-ztf-m20-kernel-esteso-20261206/riscontro.json",
+          "gitBlob": "474558dea4047dc13fbb4a0dc62879b59cbbdad9",
+          "length": 7982,
+          "sha256": "7321a65014d7305ccb6fdd301f33788dbcfe2cbc48e443b2ed003eded630c9c3"
+        }
+      ]
+    },
+    "marsZtfM20SkySupportAndCatalogControl": {
+      "measurements": [
+        {
+          "exposures": [
+            "20180619292442",
+            "20180622292558"
+          ],
+          "skyExclusionsGuardTwo": 54,
+          "sourceDetectionBitOnePresent": 54,
+          "extendedAnnulusTestCounts": {
+            "12-18": [
+              1,
+              5
+            ],
+            "16-24": [
+              2,
+              2
+            ]
+          },
+          "catalogMatchesOutsideGuard": 39,
+          "catalogZeroPointP90Mag": [
+            0.030194302340898815,
+            0.022522441569743992
+          ],
+          "catalogOtherSectorsP90Mag": [
+            0.03300046920776367,
+            0.03359956741333008
+          ]
+        },
+        {
+          "exposures": [
+            "20180708267083",
+            "20180709251007"
+          ],
+          "skyExclusionsGuardTwo": 54,
+          "sourceDetectionBitOnePresent": 54,
+          "extendedAnnulusTestCounts": {
+            "12-18": [
+              1,
+              5
+            ],
+            "16-24": [
+              2,
+              2
+            ]
+          },
+          "catalogMatchesOutsideGuard": 50,
+          "catalogZeroPointP90Mag": [
+            0.06966453059856334,
+            0.06226439937297741
+          ],
+          "catalogOtherSectorsP90Mag": [
+            0.045799636840820314,
+            0.052400398254394534
+          ]
+        }
+      ],
+      "alternativeCatalogUsesSameExposures": true,
+      "maskUnchanged": true,
+      "nativePixInsightExecution": false,
+      "evidence": [
+        {
+          "path": "docs/project/bkl046-mars-ztf-m20-flag-supporto-20261206/riscontro.json",
+          "gitBlob": "ad2c94613cd412ee89a41640ef589f1db444dded",
+          "length": 24418,
+          "sha256": "e59eb117923212423f63e56d26bc6c4eb80922bfbc8bd6ebe575dda79816b3bd"
+        },
+        {
+          "path": "docs/project/bkl046-mars-ztf-m20-anelli-estesi-20261206/riscontro.json",
+          "gitBlob": "d2a1ed4e54a39919944878acaa520e1b23ba6703",
+          "length": 18698,
+          "sha256": "0e8c34f69c9c5d95021955d4ca9da996713bf372db6aec7b5a3549ba685d8634"
+        },
+        {
+          "path": "docs/project/bkl046-mars-ztf-m20-cataloghi-psf-20261206/acquisizione.json",
+          "gitBlob": "86b16a83357acc1e9b21718923c51aa0d7a25933",
+          "length": 3097,
+          "sha256": "cf7ae8ea442742ca8c2141fb8322bb571c443ba85dc0aea4958444ed812227f1"
+        },
+        {
+          "path": "docs/project/bkl046-mars-ztf-m20-cataloghi-psf-20261206/riscontro.json",
+          "gitBlob": "5c9246a0e30eb7a21c4cb4742d8fbcf120762b33",
+          "length": 242896,
+          "sha256": "8148a5c881fed26de1fcccfe1afbcea0ac07d623e90fed41c36d9ca4dfa91da9"
+        }
+      ]
+    },
+    "a826ScipostFixedWidthInputPayload": {
+      "evidence": {
+        "path": "docs/project/bkl046-a826-payload-memoria-scipost-20261206/riscontro.json",
+        "gitBlob": "8245b270869b3578d0f0a7f648b02e92c834eb4e",
+        "length": 13544,
+        "sha256": "cc6a23ff6c61a7537096d33740487920ef7b4dba5f93d8483f2c80442ee50889"
+      },
+      "stagedPoses": [
+        {
+          "stage": "MUSE.2014-08-19T09:10:05.503_pst",
+          "rows": 334142893,
+          "fixedWidthColumnBytes": 9356001004
+        },
+        {
+          "stage": "MUSE.2014-08-19T09:21:26.136_pst",
+          "rows": 334142922,
+          "fixedWidthColumnBytes": 9356001816
+        },
+        {
+          "stage": "MUSE.2014-08-19T09:32:45.366_pst",
+          "rows": 334142780,
+          "fixedWidthColumnBytes": 9355997840
+        },
+        {
+          "stage": "MUSE.2014-08-19T09:44:05.439_pst",
+          "rows": 334142855,
+          "fixedWidthColumnBytes": 9355999940
+        }
+      ],
+      "verifiedHeaderCount": 96,
+      "estimatedRuntimePeakRam": false,
+      "operationCompleted": false,
+      "scientificClosure": false
+    },
+    "publicReadbackAnonymous": {
+      "evidence": {
+        "path": "docs/project/bkl046-rilettura-dipendenze-v59-v68-20261206/riproduzione.json",
+        "gitBlob": "ce9c0105c9f622bff45b43a3bc1656f9fc0b9206",
+        "length": 435,
+        "sha256": "059ea3dad1027fa0e17e606b0b75e03cbfab03d2c6063a1316a396063275cb3f"
+      },
+      "rootDocuments": 18,
+      "dependencyReferences": 167,
+      "historicOriginalsExhaustivelyRead": false,
+      "standaloneScientificReplay": false
+    },
+    "ngc1850G280LocalIdentifiability": {
+      "evidence": {
+        "path": "docs/project/bkl046-ngc1850-g280-informazione-locale-20261206/riscontro.json",
+        "gitBlob": "0032272a5dcc016bf687d6c4c03131a89f500e4c",
+        "length": 20983,
+        "sha256": "0550eb3de8947d0220bdf6b7c28bc9b4e630eea2f8e37bf84975905d25d2b901"
+      },
+      "casesPerLine": 27,
+      "retainedInformationRanges": {
+        "Hbeta": [
+          1.7071717632552448e-06,
+          0.022691536659362337
+        ],
+        "Halpha": [
+          0.024229258842335535,
+          0.5654770270479763
+        ]
+      },
+      "extractedLineFlux": false,
+      "independentSpectrumQualified": false
+    },
+    "iaConfirmatoryJointDesign": {
+      "evidence": {
+        "path": "docs/project/bkl046-ia-test-congiuntivo-20261206/riscontro.json",
+        "gitBlob": "b37ab80aad853f7da2e38670bb8cbc5ef9341aa0",
+        "length": 2223,
+        "sha256": "b02b819aff5a4d62f4817328dbd8fedfecaf277f991a63d1401d6e221aed7f4c"
+      },
+      "illustrativePowerDesign": true,
+      "eligibleIndependentEvaluationUnitsEstablished": 0,
+      "confirmatoryApproval": false
+    },
+    "ngc1850IndependentArchiveCoverage": {
+      "evidence": [
+        {
+          "path": "docs/project/bkl046-ngc1850-cosmos-archivio-617-20261206/riscontro-astrometria.json",
+          "gitBlob": "4204c725ebd6b7de8e7e6afa513aa317a13b997a",
+          "length": 2210,
+          "sha256": "3856a97b6a1e0847313c1656324136d326d1dd768e2e8d69ee139d15d2785b03"
+        },
+        {
+          "path": "docs/project/bkl046-ngc1850-cosmos-archivio-617-20261206/riscontro-fenditura.json",
+          "gitBlob": "ab8ecf67df7877342e7b93bdd346ae7c2a3747ad",
+          "length": 3327,
+          "sha256": "c98c43f0ae242cfc566dd80ead4e0bbc7718864a13a4e31a207d597ca8c99d90"
+        },
+        {
+          "path": "docs/project/bkl046-ngc1850-hst-spettri-617-20261206/riscontro.json",
+          "gitBlob": "fad6d74a982e9cc4c084f86850c4d9307282e4d2",
+          "length": 8845,
+          "sha256": "5552ad0c1e7fd8327f39b00c7afe51c1fc722e736d815928d740a8dfbf316907"
+        }
+      ],
+      "cosmosTargetToSlitPixels": [
+        592.7380484595249,
+        595.054143491054
+      ],
+      "hstInternalCalibrations": 13,
+      "independentTargetSpectrumQualified": false
+    },
+    "ngc1850WfiAddedPhotonNoise": {
+      "evidence": {
+        "path": "docs/project/bkl046-ngc1850-wfi-rumore-fotonico-iniezioni-20261206/riscontro.json",
+        "gitBlob": "482648d48182730102ecc5f4e31a485425acd5e5",
+        "length": 79529,
+        "sha256": "33da7697f2a7873fa008105d54902cc7294863498749fd8ce33787745ab83133"
+      },
+      "conditionalCasesAt16384ADU": 54,
+      "minimumBound": 0.9977854808672264,
+      "calibratedPhysicalFluxLimit": false
+    },
+    "ngc1850WfiMeasuredGainAndMaskCut": {
+      "evidence": [
+        {
+          "path": "docs/project/bkl046-ngc1850-wfi-guadagno-calibrazioni-20261206/riscontro-conferma.json",
+          "gitBlob": "9afb7c8c7c8bfa4d9a97db0199000922e318408b",
+          "length": 50951,
+          "sha256": "d4e76e5c2d0b145f4e1b0f703311c48ff8d74420fbfbd837bd3337cfa1446113"
+        },
+        {
+          "path": "docs/project/bkl046-ngc1850-wfi-guadagno-calibrazioni-20261206/riscontro-iniezioni.json",
+          "gitBlob": "e2efa0d447610941da4a6a3d1cfe2948bf235076",
+          "length": 2432,
+          "sha256": "16d8ef07b50ddb4fe754100757857a6c9b716c756513cc0e4c406d4593dc8e8d"
+        },
+        {
+          "path": "docs/project/bkl046-ngc1850-wfi-clip-iniezioni-20261206/riscontro-finale.json",
+          "gitBlob": "15b1233d97dbccf082442837609a60e698938fd7",
+          "length": 100000,
+          "sha256": "366e6394d7221cbd87f6103c5f3757c6c98371c112f16161e2d2cfbae0871949"
+        }
+      ],
+      "gains": [
+        {
+          "nightSeptember2002": 25,
+          "chip": 1,
+          "pairMediansElectronPerADU": [
+            1.8974041459194153,
+            1.902160366062335
+          ]
+        },
+        {
+          "nightSeptember2002": 25,
+          "chip": 4,
+          "pairMediansElectronPerADU": [
+            1.8964109616389786,
+            1.8981147314354074
+          ]
+        },
+        {
+          "nightSeptember2002": 26,
+          "chip": 1,
+          "pairMediansElectronPerADU": [
+            1.883138611133679,
+            1.8953052218825497
+          ]
+        },
+        {
+          "nightSeptember2002": 26,
+          "chip": 4,
+          "pairMediansElectronPerADU": [
+            1.8832828700841246,
+            1.8993464586959314
+          ]
+        }
+      ],
+      "fixedTargetThresholdAndBackground": true,
+      "maskCutADU": 65000,
+      "conditionalRecovery": {
+        "2048": {
+          "scenarios": 54,
+          "atLeast95": 0,
+          "lowerBoundRange": [
+            -0.0,
+            -0.0
+          ],
+          "worstCombinedFailureLogBound": 0.0,
+          "worstMaskCrossingLogBound": -683104.0200338709,
+          "minimumMeanHeadroomADU": 63490.99991005044
+        },
+        "4096": {
+          "scenarios": 54,
+          "atLeast95": 3,
+          "lowerBoundRange": [
+            -0.0,
+            0.9996447232347425
+          ],
+          "worstCombinedFailureLogBound": 0.0,
+          "worstMaskCrossingLogBound": -599782.2840520855,
+          "minimumMeanHeadroomADU": 63490.99982010088
+        },
+        "8192": {
+          "scenarios": 54,
+          "atLeast95": 24,
+          "lowerBoundRange": [
+            -0.0,
+            1.0
+          ],
+          "worstCombinedFailureLogBound": 0.0,
+          "worstMaskCrossingLogBound": -516613.1407489877,
+          "minimumMeanHeadroomADU": 63490.99964020176
+        },
+        "16384": {
+          "scenarios": 54,
+          "atLeast95": 54,
+          "lowerBoundRange": [
+            1.0,
+            1.0
+          ],
+          "worstCombinedFailureLogBound": -290.00508549982936,
+          "worstMaskCrossingLogBound": -433749.1828032652,
+          "minimumMeanHeadroomADU": 63490.999280403514
+        },
+        "32768": {
+          "scenarios": 54,
+          "atLeast95": 54,
+          "lowerBoundRange": [
+            1.0,
+            1.0
+          ],
+          "worstCombinedFailureLogBound": -4776.512954763345,
+          "worstMaskCrossingLogBound": -351495.5955722934,
+          "minimumMeanHeadroomADU": 62986.62021412902
+        }
+      },
+      "physicalNonlinearityQualified": false,
+      "absoluteFluxQualified": false,
+      "independentTargetSpectrumQualified": false
+    },
+    "ngc1850VerifiedUvesExclusions": {
+      "evidence": [
+        {
+          "path": "docs/project/bkl046-ngc1850-flames-allocazioni-residue-20261206/riscontro.json",
+          "gitBlob": "61fec0153a2973a2a06c105e32b93f510bea54cf",
+          "length": 11378,
+          "sha256": "3b358320516ecdfdfd65aa9593c0ddad50c35052f27ce6bb36feb96d7a5a700e"
+        },
+        {
+          "path": "docs/project/bkl046-ngc1850-uves-fenditura-114-20261206/riscontro.json",
+          "gitBlob": "a4d4b18f6f7ea5fd3a532e51aa1e7c3230529d0f",
+          "length": 7489,
+          "sha256": "97e71e5134d3dfc4a8a355e05d82ebb37a679e01b3fcc4d00f2868a3c9e323dd"
+        }
+      ],
+      "directFibreTables": 21,
+      "nominalUvesRows": 95,
+      "slitHeaderRecords": 16,
+      "futureFlamesPublicMetadataRows": 6,
+      "independentSpectrumQualified": false
+    },
+    "ngc1850WfiLinearityIdentifiability": {
+      "evidence": {
+        "path": "docs/project/bkl046-ngc1850-wfi-linearita-20261206/riscontro.json",
+        "gitBlob": "978a4938184504d2f508538efeac28fe77b553d7",
+        "length": 5753,
+        "sha256": "e949a58af4336f67776ecf03934fbce874634bb32882d175406ee4fd451a31e3"
+      },
+      "archiveRawRows": 2239,
+      "healthBiasRows": 16,
+      "identifiedPhysicalLinearity": false
+    },
+    "a826ResamplingStorageScenario": {
+      "evidence": [
+        {
+          "path": "docs/project/bkl046-a826-scipost-griglia-memoria-20261206/riscontro.json",
+          "gitBlob": "c149e729c53e45e48af7cb970b69fe7867c70fea",
+          "length": 4133,
+          "sha256": "31fd7bd969b5c601a8c25029dc446c79bcb3b317e0284ff01b814771c0e77b91"
+        },
+        {
+          "path": "docs/project/bkl046-a826-scipost-abi-griglia-20261206/riscontro.json",
+          "gitBlob": "505f6951f344f45bab58ccb25369d36ebc9a8087",
+          "length": 3459,
+          "sha256": "bed21bd5adb97289a478510c90c97a60e04753ba47092046bdc4dccdeb1c91ba"
+        }
+      ],
+      "compiledIndexBytes": 8,
+      "explicitAllocationGiBRange": [
+        15.67031729966402,
+        15.692197181284428
+      ],
+      "conditionalOnHistoricalGeometry": true,
+      "newRunMemoryMeasured": false
+    },
+    "publicReadbackAnonymousV69ToV71": {
+      "evidence": {
+        "path": "docs/project/bkl046-rilettura-dipendenze-v69-v71-20261206/riproduzione.json",
+        "gitBlob": "4b4cafe5bbff33584d77aee841d295bc229dd2e7",
+        "length": 434,
+        "sha256": "be1ea2d879db696e80f7fe3e93f1ed2e404bcefae963205d98891b7faab1c3bc"
+      },
+      "sixRootDocuments": true,
+      "verifiedPins": 173
+    },
+    "publicReadbackAnonymousV72": {
+      "evidence": {
+        "path": "docs/project/bkl046-rilettura-dipendenze-v72-20261206/riscontro.json",
+        "gitBlob": "b0c987ffbaae7b284fd900816ef9eea48485bbc9",
+        "length": 61174,
+        "sha256": "fe8fd1d0831e52a1c59fff581a8a959727a36bacd4d1cb039e62b439761b0191"
+      },
+      "verifiedPins": 176
+    },
+    "demcelsIndependentNebularReference": {
+      "evidence": [
+        {
+          "path": "docs/project/bkl046-demcels-nebulose-impronte-indipendenti-20261206/riscontro-locale.json",
+          "gitBlob": "8dc772be6b53cb1677175b3b48c1ef3653087513",
+          "length": 21630,
+          "sha256": "3d4c25f8b9866eb4f2238d4c7f4d59ebaafdb181f56397ae495a75e266a5dfd0"
+        },
+        {
+          "path": "docs/project/bkl046-demcels-nebulose-impronte-indipendenti-20261206/riscontro-smp79.json",
+          "gitBlob": "2b9180367fc50aae4b553c66290f4c1d0e920071",
+          "length": 3096,
+          "sha256": "88a4bb1289dcfc65704a6ae59c97d4bc96a6952aed4b2da8dc0ac7c6fad159fd"
+        },
+        {
+          "path": "docs/project/bkl046-demcels-nebulose-controlli-profilo-20261206/riscontro.json",
+          "gitBlob": "86ffa54778ba9a6f94c0d80ae4c483b6c9eb3c82",
+          "length": 16750,
+          "sha256": "41be087c70695309bc5abbb22d06c1325788260b1c5891d21d09a8bf199b1943"
+        },
+        {
+          "path": "docs/project/bkl046-demcels-nebulose-confronto-proiettato-20261206/sintesi.json",
+          "gitBlob": "e4a21e8cfef1170ef39abeec7cc23e297178e230",
+          "length": 5146,
+          "sha256": "79fc5900dd90a9fd2bc8f26b54223cefcdc33d8ab31ceb0e9b2d83b59c6a6696"
+        },
+        {
+          "path": "docs/project/bkl046-demcels-nebulose-gaia-veduta-20261206/confronto.json",
+          "gitBlob": "d2aa36d29658e29df40954c3ce49dac114f3993a",
+          "length": 3752,
+          "sha256": "9f1beb0386cb5c202b1f8b46d073db37ffdd8ac237b0bdf808a8c583da59cd5c"
+        },
+        {
+          "path": "docs/project/bkl046-demcels-n662-trasferimento-stellare-2d-20261206/riscontro-verificato.json",
+          "gitBlob": "44212f163b8b61882717c0d82c040579d7470571",
+          "length": 70836,
+          "sha256": "48caea4355f3c7e2eef694df428181241e9df55bb1eb8c65bb3eed53adb78208"
+        }
+      ],
+      "footprintTargets": 12,
+      "usableStisProfiles": 8,
+      "Smp79MismatchedStisFits": 5,
+      "distinctPairedGaiaSources": 37,
+      "stellarKernelWingImprovementPairs": 6,
+      "absoluteTwoDimensionalPsfQualified": false
+    },
+    "smp31DetectorSaturationAndRelativeFlux": {
+      "evidence": [
+        {
+          "path": "docs/project/bkl046-demcels-smp31-residui-maschere-20261206/riscontro-verificato.json",
+          "gitBlob": "ed27abaa1636abe1efde54cc1552d8bb2e129c7e",
+          "length": 12748,
+          "sha256": "4f70b3109d4f353bfaa4a7610f3060ba5ce6ba7cb983d2c2b1307fca0c1b8fe1"
+        },
+        {
+          "path": "docs/project/bkl046-demcels-smp31-pose-individuali-20261206/sintesi.json",
+          "gitBlob": "53bef8b5506c837ca91f6a4a1a2cfe4ff3b9ebb2",
+          "length": 1766,
+          "sha256": "b992d38729c664981802ef35a745df7442796d644fda5c1dcf96ae8a540c6633"
+        },
+        {
+          "path": "docs/project/bkl046-demcels-smp31-fotometria-breve-20261206/sintesi.json",
+          "gitBlob": "ea99d9454dad06a7e9fe89d1a93384dcfdad63d2",
+          "length": 2393,
+          "sha256": "6bcc92b72f4bc011adf3277bef3db3f5eceaa912686cec7164ab41e3198e8300"
+        }
+      ],
+      "saturatedCentral800sPoses": 8,
+      "shortPosesWithCentralFlagZero": 6,
+      "allChecked800sPixelsWithin1ArcsecSaturatedOrBleed": true,
+      "relativeFluxApertureArcsec": 2.5,
+      "observedRelativeRange": 0.01612013872896379,
+      "absoluteFluxCalibrated": false,
+      "stackExactInputJoinVerified": false
+    },
+    "publicReadbackAnonymousV73": {
+      "evidence": {
+        "path": "docs/project/bkl046-rilettura-dipendenze-v73-20261206/riscontro.json",
+        "gitBlob": "cf8af1eaff830289d7cb253341e1aa2836ee91b3",
+        "length": 63196,
+        "sha256": "6ee061b6a4d65293c9212395de436fe8cd48894c1226b0d987d6166d07b3a4a6"
+      },
+      "verifiedPins": 182
+    }
+  },
+  "BKL051": {
+    "candidateStageStorageObservation": {
+      "operation": "05664aa9514d4debb235d72284e00693",
+      "drive": "O:",
+      "observedFreeBytes": 5948092416,
+      "estimatedMinimumBytes": 3415130112,
+      "estimateSatisfied": true,
+      "boundedGraphicsPayloadBytes": 35127296,
+      "remainingAfterFlatEstimateAndGraphPayloadBytes": 2497835008,
+      "nativeScratchIncluded": false,
+      "nativeScratchMeasured": false,
+      "wholeTransportLogBoundVerified": false,
+      "openFileAllocationObserverCollaudedWithFixture": true
+    },
+    "canonicalAdmission": false,
+    "controlledProductionQualification": "PENDING",
+    "expiredQtWitnessRetained": true,
+    "historicalFlatPairs": 8,
+    "maxSpatialDarkAssignmentWidthPpm": 144.9326586203956,
+    "offlineCandidateRegressionCasesPassed": 16,
+    "qtTechnicalSubject": "3a8e3c275a9f63f0fbcda3f1952e90a6b3ccdd52ff916818edb814b871970fd3",
+    "qtWitnessSession": 2,
+    "temporaryStorageConfiguration": {
+      "observedUserTempDrive": "C:",
+      "configuredSwapDrive": "C:",
+      "observedFreeBytes": 41049202688,
+      "activeF06ProcessEnvironmentVerified": false
+    },
+    "volumeRecovery": {
+      "bytesReclaimed": 2552770560,
+      "archivalImageCompressed": true,
+      "sameDigestAsArchivedCopy": true,
+      "filesRemoved": 0,
+      "originalAclVerified": true
+    },
+    "qhy695aDriverQualification": {
+      "rejectedStableKernelPolicy": true,
+      "betaVersion": "26.05.12.1051",
+      "betaInfAcceptedBySetupApi": true,
+      "stableAndAlteredInfRejectedBySetupApi": true,
+      "betaCoreKernelFilesVerified": true,
+      "betaCoInstallerInCatalog": false,
+      "infVerifWhqlPassed": true,
+      "infVerifWindowsDriverIsolationPassed": false,
+      "cameraFirmwarePhaseObserved": false,
+      "cameraIoPhaseObserved": false,
+      "driverInstalled": false
+    },
+    "ascomNetFx3Prerequisites": {
+      "netFx3StateAtProbe": 2,
+      "netFx3InstallAttempted": false,
+      "connectorVariants": 3,
+      "clr2References": {
+        "mscorlib": "2.0.0.0",
+        "System.Windows.Forms": "2.0.0.0",
+        "ASCOM.DeviceInterfaces": "6.0.0.0",
+        "ASCOM.Utilities": "6.0.0.0",
+        "ASCOM.Exceptions": "6.0.0.0"
+      },
+      "comActivationVerified": false
+    },
+    "nativeReadinessReadback": {
+      "activeOtherReservation": "fe07f35f-ab77-430a-87b7-a529f2187768",
+      "releaseReceiptPresent": false,
+      "pixInsightCount": 1,
+      "presentQhyPnpCount": 0,
+      "checkedGeneralCommentPrs": [
+        648,
+        659
+      ],
+      "potentialAuthorizationSearchScope": "General comments on the stated PRs only",
+      "admissionRequested": false
+    },
+    "vmEmbeddedPreflightFixtures": {
+      "nodeCases": 15,
+      "embeddedPythonCases": 11,
+      "actualChildProcessBindingExercised": true,
+      "productionPreflightPassed": false,
+      "canonicalAdmissionRequested": false,
+      "evidence": [
+        {
+          "path": "docs/project/bkl051-f06-preflight-rifiuti-20261206/riscontro.json",
+          "gitBlob": "8eef5075b72f88ccca87a8046b74103a5c827e0a",
+          "length": 3447,
+          "sha256": "3c7595118a56dc83a35eb86eb8bcc479934ea666b32ae651bf37dfb4446daaf6"
+        },
+        {
+          "path": "docs/project/bkl051-f06-preflight-rifiuti-20261206/riscontro-python.json",
+          "gitBlob": "eaad26d30d571e7f4264818cd1d1524a1cb8d697",
+          "length": 1852,
+          "sha256": "35edeb77297531d620c55ff35819bb77fe5d41e6b14c44e9ed49c55b7c1ccd68"
+        }
+      ]
+    },
+    "f06HistoricalSpatialModeTransfer": {
+      "archiveFlatCount": 16,
+      "archiveDarkCount": 20,
+      "assignmentsPerFilter": 120,
+      "bidirectionalImprovementCounts": {
+        "Blu": {
+          "full": 2,
+          "rows": 48,
+          "columns": 0,
+          "additive": 14,
+          "interaction": 0,
+          "fullCentred": 2
+        },
+        "Green": {
+          "full": 0,
+          "rows": 0,
+          "columns": 0,
+          "additive": 0,
+          "interaction": 0,
+          "fullCentred": 0
+        },
+        "L-Pro": {
+          "full": 0,
+          "rows": 0,
+          "columns": 0,
+          "additive": 0,
+          "interaction": 0,
+          "fullCentred": 0
+        },
+        "Red": {
+          "full": 2,
+          "rows": 3,
+          "columns": 10,
+          "additive": 2,
+          "interaction": 0,
+          "fullCentred": 2
+        }
+      },
+      "physicalMonitorUsed": false,
+      "evidence": [
+        {
+          "path": "docs/project/bkl051-f06-profilo-trasferimento-disgiunto-20261206/riscontro.json",
+          "gitBlob": "d89f48f92bf7c0c107f0de915d8a24bd9fd574c9",
+          "length": 99197,
+          "sha256": "a0a2845825775faca8b769af2464a394d60fa6c847e5a06221a6ed48d3cd5c5d"
+        },
+        {
+          "path": "docs/project/bkl051-f06-profilo-modi-spaziali-20261206/riscontro.json",
+          "gitBlob": "638ccac967e6d004a88a534e6299c4e25ea88639",
+          "length": 8200,
+          "sha256": "26390fdd936aeecbb6c2d5bb02164cd4c54f172111905172832a3efe9b146cba"
+        }
+      ]
+    },
+    "f06SyntheticTimeAndResponseLoss": {
+      "casesWithTwoMissingPerDesign": 1104,
+      "unadjustedMaximum": 15.400482170922489,
+      "allTimeTermsMaximum": 23172977.368327223,
+      "worstUnadjustedQuadraticProjection": 0.029674230508515736,
+      "partialModels": {
+        "elapsedLinear": {
+          "maximumFactorVsSameCompleteModel": 378.73209271071653,
+          "maximumResidualDriftProjection": 0.3551262039098029
+        },
+        "elapsedLinearAndQuadratic": {
+          "maximumFactorVsSameCompleteModel": 1529.8522356712097,
+          "maximumResidualDriftProjection": 0.6836331800566193
+        },
+        "withinBlockQuadratic": {
+          "maximumFactorVsSameCompleteModel": 30.67955385216332,
+          "maximumResidualDriftProjection": 0.14223796577193035
+        }
+      },
+      "evidence": [
+        {
+          "path": "docs/project/bkl051-f06-proiezione-deriva-temporale-336-20261206/riscontro.json",
+          "gitBlob": "d0596fae4f1a3fd44712f2a581ef224304810d1e",
+          "length": 11954,
+          "sha256": "0749da2c8b34823daa861be4ac3fbef9b0237ff9c395084a049350057f261d8e"
+        },
+        {
+          "path": "docs/project/bkl051-f06-contrasti-aggiustati-tempo-336-20261206/riscontro.json",
+          "gitBlob": "b5b5d47b0bb358146f7c1452d6a60b178bce0fa7",
+          "length": 45644,
+          "sha256": "5251b70b7375b70ce31ac1d49fbaba10cc0f5042c7bf06d8e33d60e2d53c1331"
+        },
+        {
+          "path": "docs/project/bkl051-f06-contrasti-tempo-esclusioni-336-20261206/riscontro.json",
+          "gitBlob": "2517933243d21ab2a923a8e0e1df7a6a841ce14c",
+          "length": 6079,
+          "sha256": "05058520f071c1af1ffbec70da728fb147e955e9ebe423e6baa0ad16839cc67b"
+        },
+        {
+          "path": "docs/project/bkl051-f06-contrasti-tempo-modelli-parziali-336-20261206/riscontro.json",
+          "gitBlob": "04b97c0a09f52a200bc17da32c5a06146085f93e",
+          "length": 21098,
+          "sha256": "8c127e8718fbede4a8a4513d581addbb23ea81d0c8430da3efd710746712459b"
+        }
+      ],
+      "frozenPlanChanged": false,
+      "physicalTimesVerified": false,
+      "productionQualified": false
+    },
+    "f06ExactResponseRecovery": {
+      "offlineConcept": {
+        "path": "docs/project/bkl051-f06-recupero-risposte-336-20261206/riscontro.json",
+        "gitBlob": "c98595735d4b8768d2ea21ece1346c2035ee4077",
+        "length": 8556,
+        "sha256": "56541dfa4b3c58a10da7ce81bce89cb311af1fbd89f7dfbf2172542326f30802"
+      },
+      "historicalMailbox": {
+        "path": "docs/project/bkl051-f06-ripristino-risposte-storiche-20261206/riscontro.json",
+        "gitBlob": "dc53362fcd998de94f4274a2cb587efe9db44241",
+        "length": 2706,
+        "sha256": "cb159536630397ac3d871d301bb563834d7a47d63c99416c7dc70414231c4dd1"
+      },
+      "originalMessages": 15,
+      "membershipChecked": 1188,
+      "syntheticScenarioComparisons": 3312,
+      "futurePhysicalRosterAcquired": false
+    },
+    "f06HistoricalByteReconstruction": {
+      "evidence": [
+        {
+          "path": "docs/project/bkl051-f06-ricostruzione-storica-20261206/riscontro-ripristino.json",
+          "gitBlob": "aea59a5ab0444d7f72b03c99c08d8c6824b2caf8",
+          "length": 309,
+          "sha256": "33a625413d7ad060fa11ddd9b558f36e91e5786b137c3e0f2e1a98dc5732c578"
+        },
+        {
+          "path": "docs/project/bkl051-f06-ricostruzione-storica-20261206/supplemento/riscontro-ripristino-pubblico.json",
+          "gitBlob": "7f90416ebfa0620fe0fa73278264d7ade7a40f58",
+          "length": 353,
+          "sha256": "68b8cf1f8c4d5b5a9096988b8db9bb920efc809c311914501f9023f52869f88b"
+        },
+        {
+          "path": "docs/project/bkl051-f06-ricostruzione-storica-20261206/ricerca-estesa/riscontro.json",
+          "gitBlob": "04b5908135dfef163e0ad5dbf7ece4170c70d903",
+          "length": 298,
+          "sha256": "42405b30499871ae16be018d532cc348d0209a638a76cd4e1248a39849995f0b"
+        },
+        {
+          "path": "docs/project/bkl051-f06-originale-specifica-xisf-20261206/riscontro-specifica.json",
+          "gitBlob": "d50394f902978b14997639eef8e2890f3d39f243",
+          "length": 639,
+          "sha256": "6c2ecdecfc632f42d42c8d4e642d55a6c942b750c12a7192312853ed4589587d"
+        }
+      ],
+      "stagedObjects": 2725,
+      "expectedObjects": 2749,
+      "missingObjects": 24,
+      "historicAliasesMapped": 10969,
+      "historicAliasesExpected": 10995,
+      "nativeReplay": false,
+      "additionalSearches": [
+        {
+          "path": "docs/project/bkl051-f06-ricerca-residui-oggetti-git-20261206/riscontro.json",
+          "gitBlob": "8ca28a7111d2ee171b673cd48f79b0f2bc606afa",
+          "length": 545,
+          "sha256": "bb8dd8358c7674809adb1aa443842210a7069f3f42eea41ab92cf99b2651ad07"
+        },
+        {
+          "path": "docs/project/bkl051-serie00-01-welford-ordine-rq-20261206/ricerca-condivisioni-blu06.json",
+          "gitBlob": "8cc36c18a5733d76d18f52f1f1b9a14b400b08ef",
+          "length": 1664,
+          "sha256": "a5837f42070234ad7634af8ca3d617f3abb8716b222c697a8c48efd548e7ae9d"
+        },
+        {
+          "path": "docs/project/bkl051-f06-h-copertura-unc-esteso-20261206/copertura-finale.json",
+          "gitBlob": "bb18563a409cebe86d83085556110d392266e5d0",
+          "length": 1003,
+          "sha256": "5ec1fcf2ed82f1d73e2cc0041319dbe624693b4a476f18dc45748079658834a9"
+        }
+      ],
+      "exactGitBlobMatches": 0,
+      "shareRootsWithIncompleteSearch": 0,
+      "countsAreVerifiedSnapshot": true,
+      "recoveredHistoricXisfSpecification": {
+        "path": "docs/project/bkl051-f06-originale-specifica-xisf-20261206/riscontro-specifica.json",
+        "gitBlob": "d50394f902978b14997639eef8e2890f3d39f243",
+        "length": 639,
+        "sha256": "6c2ecdecfc632f42d42c8d4e642d55a6c942b750c12a7192312853ed4589587d"
+      },
+      "searchScope": "File ordinari accessibili nei perimetri H e J esaminati.",
+      "hExtendedUncReadErrors": 0,
+      "inspectedNestedArchivesInFinalShareScan": false
+    },
+    "historicalNumericMapReproduction": {
+      "evidence": [
+        {
+          "path": "docs/project/bkl051-serie02-09-replay-mappe-20261206/riscontro.json",
+          "gitBlob": "3443f443e7725c5fcabc7937c1795b9ee3740145",
+          "length": 25375,
+          "sha256": "372a215cd501c7775ca28ad8b5e07b70dbb85d580f81fc57119864e504b28f0d"
+        },
+        {
+          "path": "docs/project/bkl051-serie00-01-ricerca-mappe-20261206/riferimenti.json",
+          "gitBlob": "77e1d7ac80e502dceef2f1d0a97185e329c6229c",
+          "length": 4890,
+          "sha256": "d5a9141a77211252b7082eacb20f9116e769a669e493ee5de4a64f1bdfca0f7b"
+        },
+        {
+          "path": "docs/project/bkl051-serie00-01-ricerca-mappe-20261206/ricerca-mappe.json",
+          "gitBlob": "2665847fdef17700e0772d9b6eb3cd45db3a0056",
+          "length": 1009,
+          "sha256": "ce4f5217c8d6494beb3b280258b50d6c8d188275530d7e5023d77397abd9a67d"
+        }
+      ],
+      "archivedSeriesCompared": 8,
+      "exactArchivedMapValues": 95109120,
+      "earlySeriesReferenceValues": 23777280,
+      "earlyNativeMapsAvailable": false,
+      "nativeOperationReplay": false,
+      "physicalVarianceQualified": false,
+      "earlyHistoricalReviewOrderEvidence": {
+        "path": "docs/project/bkl051-serie00-01-welford-ordine-rq-20261206/riscontro.json",
+        "gitBlob": "e24fe2de61604bcc0fd73bde3b0290a5765199fb",
+        "length": 8755,
+        "sha256": "77687f8a4425b46a2162262523298c6e6c559f02e331f86acb95707bca1ed34e"
+      },
+      "earlyRecreatedPayloadValues": 23777280,
+      "earlyDocumentedMaximumMetricsExactlyReproduced": 8
+    },
+    "f06StorageCandidate288": {
+      "evidence": [
+        {
+          "path": "docs/project/bkl051-f06-capacita-candidata-288-20261206/riscontro.json",
+          "gitBlob": "85d48bd5dcba7d844ef07ca026e750f8841a07f5",
+          "length": 1503,
+          "sha256": "4280e4fdb21d20b85747688bd165257c28b8f3ade76d55b970ffbc32108d4709"
+        },
+        {
+          "path": "docs/project/bkl051-f06-prova-copia-runtime-su-k-20261206/riscontro.json",
+          "gitBlob": "e4ce99de56f4bc564c6259b8bb99e137324b0b97",
+          "length": 655,
+          "sha256": "d6f1c2a70393cb2c859a25602d6e724e2e79370258a236f297c9a8b7fedbcfa8"
+        }
+      ],
+      "historicalFrameBytes": 11895808,
+      "physicalKCopyWithPinnedNodeVerified": true,
+      "sameDestinationOverwriteRefused": true,
+      "campaignBytesScenario": 3425992704,
+      "localTwoCopiesFitUnderScenario": false,
+      "actualCandidateCaptureQualified": false
+    },
+    "f06HistoricalTwoDateRelativeNoise": {
+      "evidence": {
+        "path": "docs/project/bkl051-f06-rumore-trasferimento-date-20261206/riscontro.json",
+        "gitBlob": "07872622227607708f36b81aa7e2665aa35e6e41",
+        "length": 47277,
+        "sha256": "d49c4f49e0c47a096454b4cfd936780ef4e7404922f71349916e949bdfe38cbd"
+      },
+      "independentFlatPairs": 28,
+      "comparedFilters": 4,
+      "physicalGainQualified": false
+    }
+  },
+  "establishedScientificClosuresByTheseRecords": 0,
+  "evidence": [
+    {
+      "path": "docs/project/bkl046-matrice-chiusura-riscontri-v35-20261206/matrice.json",
+      "gitBlob": "433b12525f206bc1f11a399d37b9ec239229eaa7",
+      "length": 161247,
+      "sha256": "f94436065304bc35db9e2de95cb363276ae3d0c5dc6b46c10651341fc88a7ea8"
+    },
+    {
+      "path": "docs/dsg-conoscenza-bkl046-bkl051-v73-20261206/conoscenza.json",
+      "gitBlob": "eb8813d7f82eb9d59786cb259ee8f102a3d1fd67",
+      "length": 51350,
+      "sha256": "2508aa9669b84e90c07fc3a746bfc905f0e706b25f47d0e7067480bb732e3d09"
+    },
+    {
+      "path": "docs/project/bkl046-demcels-nebulose-impronte-indipendenti-20261206/riscontro-locale.json",
+      "gitBlob": "8dc772be6b53cb1677175b3b48c1ef3653087513",
+      "length": 21630,
+      "sha256": "3d4c25f8b9866eb4f2238d4c7f4d59ebaafdb181f56397ae495a75e266a5dfd0"
+    },
+    {
+      "path": "docs/project/bkl046-demcels-nebulose-impronte-indipendenti-20261206/riscontro-smp79.json",
+      "gitBlob": "2b9180367fc50aae4b553c66290f4c1d0e920071",
+      "length": 3096,
+      "sha256": "88a4bb1289dcfc65704a6ae59c97d4bc96a6952aed4b2da8dc0ac7c6fad159fd"
+    },
+    {
+      "path": "docs/project/bkl046-demcels-nebulose-controlli-profilo-20261206/riscontro.json",
+      "gitBlob": "86ffa54778ba9a6f94c0d80ae4c483b6c9eb3c82",
+      "length": 16750,
+      "sha256": "41be087c70695309bc5abbb22d06c1325788260b1c5891d21d09a8bf199b1943"
+    },
+    {
+      "path": "docs/project/bkl046-demcels-nebulose-confronto-proiettato-20261206/sintesi.json",
+      "gitBlob": "e4a21e8cfef1170ef39abeec7cc23e297178e230",
+      "length": 5146,
+      "sha256": "79fc5900dd90a9fd2bc8f26b54223cefcdc33d8ab31ceb0e9b2d83b59c6a6696"
+    },
+    {
+      "path": "docs/project/bkl046-demcels-nebulose-gaia-veduta-20261206/confronto.json",
+      "gitBlob": "d2aa36d29658e29df40954c3ce49dac114f3993a",
+      "length": 3752,
+      "sha256": "9f1beb0386cb5c202b1f8b46d073db37ffdd8ac237b0bdf808a8c583da59cd5c"
+    },
+    {
+      "path": "docs/project/bkl046-demcels-n662-trasferimento-stellare-2d-20261206/riscontro-verificato.json",
+      "gitBlob": "44212f163b8b61882717c0d82c040579d7470571",
+      "length": 70836,
+      "sha256": "48caea4355f3c7e2eef694df428181241e9df55bb1eb8c65bb3eed53adb78208"
+    },
+    {
+      "path": "docs/project/bkl046-demcels-smp31-residui-maschere-20261206/riscontro-verificato.json",
+      "gitBlob": "ed27abaa1636abe1efde54cc1552d8bb2e129c7e",
+      "length": 12748,
+      "sha256": "4f70b3109d4f353bfaa4a7610f3060ba5ce6ba7cb983d2c2b1307fca0c1b8fe1"
+    },
+    {
+      "path": "docs/project/bkl046-demcels-smp31-pose-individuali-20261206/sintesi.json",
+      "gitBlob": "53bef8b5506c837ca91f6a4a1a2cfe4ff3b9ebb2",
+      "length": 1766,
+      "sha256": "b992d38729c664981802ef35a745df7442796d644fda5c1dcf96ae8a540c6633"
+    },
+    {
+      "path": "docs/project/bkl046-demcels-smp31-fotometria-breve-20261206/sintesi.json",
+      "gitBlob": "ea99d9454dad06a7e9fe89d1a93384dcfdad63d2",
+      "length": 2393,
+      "sha256": "6bcc92b72f4bc011adf3277bef3db3f5eceaa912686cec7164ab41e3198e8300"
+    },
+    {
+      "path": "docs/project/bkl051-f06-h-copertura-unc-esteso-20261206/copertura-finale.json",
+      "gitBlob": "bb18563a409cebe86d83085556110d392266e5d0",
+      "length": 1003,
+      "sha256": "5ec1fcf2ed82f1d73e2cc0041319dbe624693b4a476f18dc45748079658834a9"
+    },
+    {
+      "path": "docs/project/bkl046-rilettura-dipendenze-v73-20261206/riscontro.json",
+      "gitBlob": "cf8af1eaff830289d7cb253341e1aa2836ee91b3",
+      "length": 63196,
+      "sha256": "6ee061b6a4d65293c9212395de436fe8cd48894c1226b0d987d6166d07b3a4a6"
+    }
+  ],
+  "inputHeadCommit": "3e22d925ae5448703a49e9543634b54bfea369f9",
+  "openAxes": 25,
+  "openFamilies": 7,
+  "openOwnerCriteria": 19,
+  "schema": "DSG_BKL046_BKL051_PUBLIC_KNOWLEDGE_V74",
+  "annexedClosureMatrix": {
+    "path": "docs/project/bkl046-matrice-chiusura-riscontri-v35-20261206/matrice.json",
+    "gitBlob": "433b12525f206bc1f11a399d37b9ec239229eaa7",
+    "length": 161247,
+    "sha256": "f94436065304bc35db9e2de95cb363276ae3d0c5dc6b46c10651341fc88a7ea8"
+  }
+}

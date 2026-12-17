@@ -1,0 +1,7 @@
+{
+  "schema": "BKL046_DECAM_S12_BIAS_EFFECT_HELD_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "method": "Predict the InstCal Laplacian samples as an amplifier scalar times the local raw Laplacian divided by the verified archived dome master block median. Compare no additive subtraction, subtracting the exact unit-weight master bias in active raw coordinates, and subtracting the same bias after 180-degree rotation within each amplifier. Use only samples common to all variants, with a five-point DQ-zero stencil, sign agreement, absolute raw Laplacian >=5 ADU and overscan-corrected active center from 0 to 30000 ADU. The sampling grid is fixed at four-pixel spacing.",
+  "fit": "Fit the median measured-to-predicted ratio separately per amp and model on one central 256-pixel checkerboard half. Reuse it for held center and 16-64-pixel edge without corners. Report P95 of absolute fractional prediction error for contrast [5,50) and [50,+inf) ADU. Require at least 100 matched samples per held stratum.",
+  "limits": "The nominal coefficient assumes the archived bias values are raw-signal units. This is a fixed-model comparison on six existing exposures and does not reproduce the full pipeline or establish photometric validity."
+}

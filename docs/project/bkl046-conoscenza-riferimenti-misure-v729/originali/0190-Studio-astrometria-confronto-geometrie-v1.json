@@ -1,0 +1,5984 @@
+{
+  "schemaVersion": "DSG_ASTROMETRY_GEOMETRY_COMPARISON_V1",
+  "date": "2026-10-13",
+  "status": "SCOPED_DEVELOPMENT_ANALYZED_WITH_NON_ADMITTED_SOLUTIONS",
+  "protocolSha256": "fee25c720d7299a69545788bba6d14071e9e620c06620fa66a0cf3ae82f7ece5",
+  "metrics": {
+    "nativeAttempts": 128,
+    "nativeSolved": 127,
+    "scopedAdmitted": 108,
+    "scopedRejected": 20,
+    "newIndependentDevelopmentSensorFields": 128,
+    "newIndependentVerificationSensorFields": 0,
+    "gridPointsPerField": 81,
+    "dependentGridMeasurements": 10287,
+    "cohorts": {
+      "regular": {
+        "fields": 64,
+        "nativeSolved": 63,
+        "admitted": 44,
+        "rejected": 20,
+        "nativeExceptions": 1,
+        "rawResidualRangeArcsec": [
+          0.012888019743694322,
+          697.6248907466003
+        ],
+        "rejectedDiagnostics": [
+          {
+            "caseID": "regular_000_linear",
+            "maxRawGridResidualArcsec": 697.5253159555783,
+            "absoluteOrientationDegrees": 179.99826699641963
+          },
+          {
+            "caseID": "regular_001_linear",
+            "maxRawGridResidualArcsec": 697.4713486949113,
+            "absoluteOrientationDegrees": 179.99788630229648
+          },
+          {
+            "caseID": "regular_002_linear",
+            "maxRawGridResidualArcsec": 697.4772286966614,
+            "absoluteOrientationDegrees": 179.99528680359288
+          },
+          {
+            "caseID": "regular_005_linear",
+            "maxRawGridResidualArcsec": 697.4888804823668,
+            "absoluteOrientationDegrees": 179.99915120905834
+          },
+          {
+            "caseID": "regular_009_linear",
+            "maxRawGridResidualArcsec": 697.4725421662237,
+            "absoluteOrientationDegrees": 179.9981919771022
+          },
+          {
+            "caseID": "regular_011_linear",
+            "maxRawGridResidualArcsec": 697.5341914277221,
+            "absoluteOrientationDegrees": 179.99488071906816
+          },
+          {
+            "caseID": "regular_014_linear",
+            "maxRawGridResidualArcsec": 697.6248907466003,
+            "absoluteOrientationDegrees": 179.99153662857637
+          },
+          {
+            "caseID": "regular_015_linear",
+            "maxRawGridResidualArcsec": 697.4973685761692,
+            "absoluteOrientationDegrees": 179.99804837974602
+          },
+          {
+            "caseID": "regular_021_linear",
+            "maxRawGridResidualArcsec": 697.6165057806843,
+            "absoluteOrientationDegrees": 179.99546861657407
+          },
+          {
+            "caseID": "regular_022_linear",
+            "maxRawGridResidualArcsec": 697.49615827078,
+            "absoluteOrientationDegrees": 179.99676425766364
+          },
+          {
+            "caseID": "regular_024_linear",
+            "maxRawGridResidualArcsec": 697.277422833014,
+            "absoluteOrientationDegrees": 179.96678639619495
+          },
+          {
+            "caseID": "regular_032_linear",
+            "maxRawGridResidualArcsec": 697.5418990818922,
+            "absoluteOrientationDegrees": 179.99835176985212
+          },
+          {
+            "caseID": "regular_034_linear",
+            "maxRawGridResidualArcsec": 697.4638301477955,
+            "absoluteOrientationDegrees": 179.99921970540876
+          },
+          {
+            "caseID": "regular_037_linear",
+            "maxRawGridResidualArcsec": 697.5193881906679,
+            "absoluteOrientationDegrees": 179.9976853831231
+          },
+          {
+            "caseID": "regular_045_linear",
+            "maxRawGridResidualArcsec": 697.4748577319515,
+            "absoluteOrientationDegrees": 179.99654487935504
+          },
+          {
+            "caseID": "regular_048_linear",
+            "maxRawGridResidualArcsec": 697.5341154595008,
+            "absoluteOrientationDegrees": 179.9973175048552
+          },
+          {
+            "caseID": "regular_050_linear",
+            "maxRawGridResidualArcsec": 697.5559718753694,
+            "absoluteOrientationDegrees": 179.9990547958909
+          },
+          {
+            "caseID": "regular_056_linear",
+            "maxRawGridResidualArcsec": null,
+            "absoluteOrientationDegrees": null
+          },
+          {
+            "caseID": "regular_057_linear",
+            "maxRawGridResidualArcsec": 697.4986497677024,
+            "absoluteOrientationDegrees": 179.99729044282688
+          },
+          {
+            "caseID": "regular_059_linear",
+            "maxRawGridResidualArcsec": 697.5659889948764,
+            "absoluteOrientationDegrees": 179.99398498967665
+          }
+        ]
+      },
+      "perturbed": {
+        "fields": 64,
+        "nativeSolved": 64,
+        "admitted": 64,
+        "rejected": 0,
+        "nativeExceptions": 0,
+        "rawResidualRangeArcsec": [
+          0.007657069134842597,
+          0.047223526721443275
+        ],
+        "rejectedDiagnostics": []
+      }
+    },
+    "frozenPrimaryTest": {
+      "name": "One-sided Fisher exact regular rejection greater than perturbed",
+      "alpha": 0.05,
+      "pValue": 1.6396679895431426e-07,
+      "rejectNull": true,
+      "scope": "Conditional independent noise fields on these two fixed geometries only; not a general geometry population or internal causal mechanism."
+    }
+  },
+  "results": [
+    {
+      "caseID": "regular_000_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200000,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.9075374198589496,
+      "internalScore": 19.397,
+      "maxRawGridResidualArcsec": 697.5253159555783,
+      "rmsRawGridResidualArcsec": 438.58729596675096,
+      "criteria": {
+        "rawTruth": false,
+        "validMatches": true,
+        "internalRMS": false
+      },
+      "admitted": false,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          -1.0001730580723127,
+          -3.025185285713724e-05
+        ],
+        [
+          -7.610054077766826e-05,
+          -1.0000141771446702
+        ],
+        [
+          503.0380708144482,
+          495.90325091902423
+        ]
+      ],
+      "diagnosticOrientationDegrees": -179.99826699641963,
+      "diagnosticDeterminant": 1.00018723536827,
+      "diagnosticFitRMSPixels": 0.32752248271612827
+    },
+    {
+      "caseID": "regular_001_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200001,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.8947157229112175,
+      "internalScore": 20.584,
+      "maxRawGridResidualArcsec": 697.4713486949113,
+      "rmsRawGridResidualArcsec": 438.59243290452,
+      "criteria": {
+        "rawTruth": false,
+        "validMatches": true,
+        "internalRMS": false
+      },
+      "admitted": false,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          -1.000131737951509,
+          -3.689584427813719e-05
+        ],
+        [
+          -2.189535364527373e-05,
+          -1.000106669835743
+        ],
+        [
+          502.99683219891745,
+          495.95034604395664
+        ]
+      ],
+      "diagnosticOrientationDegrees": -179.99788630229648,
+      "diagnosticDeterminant": 1.00023842103187,
+      "diagnosticFitRMSPixels": 0.3110630422313284
+    },
+    {
+      "caseID": "regular_002_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200002,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.8928666483540569,
+      "internalScore": 20.604,
+      "maxRawGridResidualArcsec": 697.4772286966614,
+      "rmsRawGridResidualArcsec": 438.59257919427404,
+      "criteria": {
+        "rawTruth": false,
+        "validMatches": true,
+        "internalRMS": false
+      },
+      "admitted": false,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          -1.000118691347624,
+          -8.227055942782286e-05
+        ],
+        [
+          -1.206180457646866e-05,
+          -1.0001226213312724
+        ],
+        [
+          503.00003596916054,
+          495.96558086338524
+        ]
+      ],
+      "diagnosticOrientationDegrees": -179.99528680359288,
+      "diagnosticDeterminant": 1.0002413262406562,
+      "diagnosticFitRMSPixels": 0.3080912915444984
+    },
+    {
+      "caseID": "regular_003_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200003,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.019405854475130782,
+      "internalScore": 38.258,
+      "maxRawGridResidualArcsec": 0.018230458978062275,
+      "rmsRawGridResidualArcsec": 0.0076717697992663,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000015752203921,
+          -1.0739673350378176e-05
+        ],
+        [
+          -1.2029209153655603e-05,
+          1.0000241843182518
+        ],
+        [
+          0.0008383400374050852,
+          -0.0027457587906038394
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0006153369870107664,
+      "diagnosticDeterminant": 1.00002575944755,
+      "diagnosticFitRMSPixels": 0.005886950764414241
+    },
+    {
+      "caseID": "regular_004_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200004,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.01975222996823803,
+      "internalScore": 37.264,
+      "maxRawGridResidualArcsec": 0.014419220092123613,
+      "rmsRawGridResidualArcsec": 0.00580105046660073,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000154078515986,
+          1.3263648849434617e-06
+        ],
+        [
+          5.035690420127418e-06,
+          1.0000259610700455
+        ],
+        [
+          -0.005785607541910842,
+          -0.008259601599174621
+        ]
+      ],
+      "diagnosticOrientationDegrees": 7.59939390982348e-05,
+      "diagnosticDeterminant": 1.0000413693149692,
+      "diagnosticFitRMSPixels": 0.0030332301473980413
+    },
+    {
+      "caseID": "regular_005_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200005,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.9062494275810685,
+      "internalScore": 19.934,
+      "maxRawGridResidualArcsec": 697.4888804823668,
+      "rmsRawGridResidualArcsec": 438.59801074755626,
+      "criteria": {
+        "rawTruth": false,
+        "validMatches": true,
+        "internalRMS": false
+      },
+      "admitted": false,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          -1.0001616526056163,
+          -1.481659134766317e-05
+        ],
+        [
+          -4.1179308132965886e-05,
+          -1.0001272682420663
+        ],
+        [
+          503.0156940238792,
+          495.945066224541
+        ]
+      ],
+      "diagnosticOrientationDegrees": -179.99915120905834,
+      "diagnosticDeterminant": 1.0002889408107885,
+      "diagnosticFitRMSPixels": 0.3092332743607311
+    },
+    {
+      "caseID": "regular_006_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200006,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.022064797430384538,
+      "internalScore": 38.158,
+      "maxRawGridResidualArcsec": 0.026330257411753818,
+      "rmsRawGridResidualArcsec": 0.009148024502354196,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999803212054724,
+          -2.6847550034423975e-05
+        ],
+        [
+          -1.9804563575334325e-05,
+          0.9999758828811531
+        ],
+        [
+          0.01536909212822018,
+          0.013585665099235499
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0015382815783963081,
+      "diagnosticDeterminant": 0.9999562040295173,
+      "diagnosticFitRMSPixels": 0.002397685441774462
+    },
+    {
+      "caseID": "regular_007_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200007,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.021068845017996874,
+      "internalScore": 39.175,
+      "maxRawGridResidualArcsec": 0.014631872128328597,
+      "rmsRawGridResidualArcsec": 0.006048880950615226,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999845958935412,
+          -1.910072971554764e-05
+        ],
+        [
+          -2.2305294604517956e-05,
+          1.000006681740304
+        ],
+        [
+          0.010277940726678864,
+          0.0019757845986454626
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0010944080565661143,
+      "diagnosticDeterminant": 0.9999912771048716,
+      "diagnosticFitRMSPixels": 0.0026995937442737842
+    },
+    {
+      "caseID": "regular_008_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200008,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.021415055528570606,
+      "internalScore": 39.161,
+      "maxRawGridResidualArcsec": 0.028804222256924687,
+      "rmsRawGridResidualArcsec": 0.009269602251586477,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000183008461752,
+          7.144469316849732e-06
+        ],
+        [
+          3.7510069780112137e-06,
+          0.9999997606380568
+        ],
+        [
+          -0.005145174184962265,
+          0.0009359756791532409
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0004093404474326778,
+      "diagnosticDeterminant": 1.0000180614530525,
+      "diagnosticFitRMSPixels": 0.008292383426992674
+    },
+    {
+      "caseID": "regular_009_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200009,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.8999699431910089,
+      "internalScore": 20.527,
+      "maxRawGridResidualArcsec": 697.4725421662237,
+      "rmsRawGridResidualArcsec": 438.5902475144072,
+      "criteria": {
+        "rawTruth": false,
+        "validMatches": true,
+        "internalRMS": false
+      },
+      "admitted": false,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          -1.0001051281761815,
+          -3.155926994799604e-05
+        ],
+        [
+          1.0459834214548991e-05,
+          -1.000112281460293
+        ],
+        [
+          502.98137770854726,
+          495.9475898657489
+        ]
+      ],
+      "diagnosticOrientationDegrees": -179.9981919771022,
+      "diagnosticDeterminant": 1.0002174217705242,
+      "diagnosticFitRMSPixels": 0.313502926245082
+    },
+    {
+      "caseID": "regular_010_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200010,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.022072675948480155,
+      "internalScore": 39.136,
+      "maxRawGridResidualArcsec": 0.016121953704783896,
+      "rmsRawGridResidualArcsec": 0.007935358516919533,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000074640522094,
+          1.920173050903482e-05
+        ],
+        [
+          9.82740965787153e-06,
+          1.0000128233831542
+        ],
+        [
+          -0.0010763349728091852,
+          -0.004512125002257041
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0011001699056544577,
+      "diagnosticDeterminant": 1.0000202873423747,
+      "diagnosticFitRMSPixels": 0.004659012953265419
+    },
+    {
+      "caseID": "regular_011_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200011,
+      "status": "SOLVED",
+      "validMatches": 35,
+      "internalRMSPixels": 0.9307090054657969,
+      "internalScore": 18.128,
+      "maxRawGridResidualArcsec": 697.5341914277221,
+      "rmsRawGridResidualArcsec": 438.57906688096966,
+      "criteria": {
+        "rawTruth": false,
+        "validMatches": true,
+        "internalRMS": false
+      },
+      "admitted": false,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          -1.0001537883023517,
+          8.936204855775501e-05
+        ],
+        [
+          -3.1346124751197024e-05,
+          -0.9999567589535122
+        ],
+        [
+          503.0202365539723,
+          495.85481170368126
+        ]
+      ],
+      "diagnosticOrientationDegrees": 179.99488071906816,
+      "diagnosticDeterminant": 1.0001105434070507,
+      "diagnosticFitRMSPixels": 0.352873104506591
+    },
+    {
+      "caseID": "regular_012_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200012,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.024215105410207022,
+      "internalScore": 38.078,
+      "maxRawGridResidualArcsec": 0.031347575154776326,
+      "rmsRawGridResidualArcsec": 0.010321561119755076,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.000020870583282,
+          2.4344755519536076e-06
+        ],
+        [
+          3.333878260036042e-06,
+          1.0000377049443316
+        ],
+        [
+          -0.00430620335266303,
+          -0.014598902947443534
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.00013948226337825352,
+      "diagnosticDeterminant": 1.0000585763064216,
+      "diagnosticFitRMSPixels": 0.006268120999864659
+    },
+    {
+      "caseID": "regular_013_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200013,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.024614777237797515,
+      "internalScore": 38.063,
+      "maxRawGridResidualArcsec": 0.019716474919333992,
+      "rmsRawGridResidualArcsec": 0.009922169656828187,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.000025502112723,
+          -2.86596588374632e-06
+        ],
+        [
+          4.826429012024854e-05,
+          1.0000027441711816
+        ],
+        [
+          -0.014637521631221556,
+          -0.0013207929396428174
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.00016420356182895245,
+      "diagnosticDeterminant": 1.0000282464922106,
+      "diagnosticFitRMSPixels": 0.0025873736993164715
+    },
+    {
+      "caseID": "regular_014_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200014,
+      "status": "SOLVED",
+      "validMatches": 36,
+      "internalRMSPixels": 0.9274425179339707,
+      "internalScore": 18.678,
+      "maxRawGridResidualArcsec": 697.6248907466003,
+      "rmsRawGridResidualArcsec": 438.621011468532,
+      "criteria": {
+        "rawTruth": false,
+        "validMatches": true,
+        "internalRMS": false
+      },
+      "admitted": false,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          -1.000156159789759,
+          -0.00014773676517611194
+        ],
+        [
+          3.2715643766279e-05,
+          -1.0003352928670441
+        ],
+        [
+          502.99511600511266,
+          496.0105216435
+        ]
+      ],
+      "diagnosticOrientationDegrees": -179.99153662857637,
+      "diagnosticDeterminant": 1.0004915098493703,
+      "diagnosticFitRMSPixels": 0.34497043413181294
+    },
+    {
+      "caseID": "regular_015_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200015,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.9052267584722724,
+      "internalScore": 19.945,
+      "maxRawGridResidualArcsec": 697.4973685761692,
+      "rmsRawGridResidualArcsec": 438.59075427528745,
+      "criteria": {
+        "rawTruth": false,
+        "validMatches": true,
+        "internalRMS": false
+      },
+      "admitted": false,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          -1.0001119523396187,
+          -3.406601253671203e-05
+        ],
+        [
+          2.8798086499914888e-06,
+          -1.0001110156218644
+        ],
+        [
+          502.9935383253477,
+          495.94616935603125
+        ]
+      ],
+      "diagnosticOrientationDegrees": -179.99804837974602,
+      "diagnosticDeterminant": 1.0002229804880454,
+      "diagnosticFitRMSPixels": 0.32621038877884545
+    },
+    {
+      "caseID": "regular_016_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200016,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.02391159708805454,
+      "internalScore": 39.066,
+      "maxRawGridResidualArcsec": 0.0199041132394811,
+      "rmsRawGridResidualArcsec": 0.009395764641457128,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999748490199131,
+          1.0020560518259034e-05
+        ],
+        [
+          3.0366576808143794e-05,
+          0.9999671407533647
+        ],
+        [
+          -0.000999148170996275,
+          0.0032104347329744744
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0005741502664743689,
+      "diagnosticDeterminant": 0.9999419902954299,
+      "diagnosticFitRMSPixels": 0.003947351789396704
+    },
+    {
+      "caseID": "regular_017_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200017,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.021882200802766236,
+      "internalScore": 37.186,
+      "maxRawGridResidualArcsec": 0.03552496896465203,
+      "rmsRawGridResidualArcsec": 0.0165875523479749,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000004820955661,
+          -3.3749486028452495e-05
+        ],
+        [
+          5.1127593759562744e-05,
+          0.9999826837809108
+        ],
+        [
+          -0.006656555315827826,
+          0.004695112503495857
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0019337021772026408,
+      "diagnosticDeterminant": 0.9999831675936589,
+      "diagnosticFitRMSPixels": 0.008044331768810975
+    },
+    {
+      "caseID": "regular_018_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200018,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.024035974411407392,
+      "internalScore": 39.061,
+      "maxRawGridResidualArcsec": 0.0380843410608398,
+      "rmsRawGridResidualArcsec": 0.015557225015190562,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999585129542451,
+          1.4054345153768962e-05
+        ],
+        [
+          -2.1316106184863783e-05,
+          1.0000391379355227
+        ],
+        [
+          0.018738394545232077,
+          -0.01792555062848492
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0008052880701010901,
+      "diagnosticDeterminant": 0.9999976495656344,
+      "diagnosticFitRMSPixels": 0.011075649098704999
+    },
+    {
+      "caseID": "regular_019_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200019,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.02218106659246279,
+      "internalScore": 39.132,
+      "maxRawGridResidualArcsec": 0.013126249223137633,
+      "rmsRawGridResidualArcsec": 0.006843842970903201,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000173910680006,
+          6.539248201061749e-07
+        ],
+        [
+          1.5021069531094914e-05,
+          0.9999754304742724
+        ],
+        [
+          -0.006328778949508764,
+          0.0024773149089892203
+        ]
+      ],
+      "diagnosticOrientationDegrees": 3.746648072881598e-05,
+      "diagnosticDeterminant": 0.9999928211051601,
+      "diagnosticFitRMSPixels": 0.0015823079388761403
+    },
+    {
+      "caseID": "regular_020_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200020,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.02794109390394506,
+      "internalScore": 38.913,
+      "maxRawGridResidualArcsec": 0.01681552038942883,
+      "rmsRawGridResidualArcsec": 0.008644291959701862,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999724238419037,
+          -2.5558404859722426e-05
+        ],
+        [
+          2.294209004656222e-06,
+          1.0000278548382957
+        ],
+        [
+          0.009043821994568449,
+          0.002647570445900433
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0014644291125585972,
+      "diagnosticDeterminant": 1.0000002779707062,
+      "diagnosticFitRMSPixels": 0.0022285536463592763
+    },
+    {
+      "caseID": "regular_021_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200021,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.9098932639872561,
+      "internalScore": 19.373,
+      "maxRawGridResidualArcsec": 697.6165057806843,
+      "rmsRawGridResidualArcsec": 438.5970276787303,
+      "criteria": {
+        "rawTruth": false,
+        "validMatches": true,
+        "internalRMS": false
+      },
+      "admitted": false,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          -1.0001423875882782,
+          -7.909882170452366e-05
+        ],
+        [
+          -4.464824007488488e-05,
+          -1.0001271778389609
+        ],
+        [
+          503.0064620046589,
+          495.9343550136687
+        ]
+      ],
+      "diagnosticOrientationDegrees": -179.99546861657407,
+      "diagnosticDeterminant": 1.0002695800041619,
+      "diagnosticFitRMSPixels": 0.3511310581618851
+    },
+    {
+      "caseID": "regular_022_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200022,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.9013576227255763,
+      "internalScore": 20.512,
+      "maxRawGridResidualArcsec": 697.49615827078,
+      "rmsRawGridResidualArcsec": 438.59423837232396,
+      "criteria": {
+        "rawTruth": false,
+        "validMatches": true,
+        "internalRMS": false
+      },
+      "admitted": false,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          -1.0001446228425328,
+          -5.6482525058068556e-05
+        ],
+        [
+          -6.544738687175311e-05,
+          -1.000110819014864
+        ],
+        [
+          503.01106532407493,
+          495.9581411841948
+        ]
+      ],
+      "diagnosticOrientationDegrees": -179.99676425766364,
+      "diagnosticDeterminant": 1.000255454187724,
+      "diagnosticFitRMSPixels": 0.31047484945287496
+    },
+    {
+      "caseID": "regular_023_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200023,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.019838302815967702,
+      "internalScore": 36.28,
+      "maxRawGridResidualArcsec": 0.020375409902246348,
+      "rmsRawGridResidualArcsec": 0.01014371668175483,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000583488542578,
+          -6.617797898100532e-06
+        ],
+        [
+          1.09405937906212e-05,
+          1.0000109518250446
+        ],
+        [
+          -0.014920507313743883,
+          -0.002840820296078888
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.000379149766271719,
+      "diagnosticDeterminant": 1.0000693013907314,
+      "diagnosticFitRMSPixels": 0.0018564649222427034
+    },
+    {
+      "caseID": "regular_024_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200024,
+      "status": "SOLVED",
+      "validMatches": 36,
+      "internalRMSPixels": 0.8779512098980088,
+      "internalScore": 19.17,
+      "maxRawGridResidualArcsec": 697.277422833014,
+      "rmsRawGridResidualArcsec": 438.649042104184,
+      "criteria": {
+        "rawTruth": false,
+        "validMatches": true,
+        "internalRMS": false
+      },
+      "admitted": false,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          -1.0001418110531703,
+          -0.0005797690137798825
+        ],
+        [
+          -8.396442431313211e-05,
+          -1.000637690860223
+        ],
+        [
+          503.0516473841678,
+          496.2746680613181
+        ]
+      ],
+      "diagnosticOrientationDegrees": -179.96678639619495,
+      "diagnosticDeterminant": 1.0007795436650344,
+      "diagnosticFitRMSPixels": 0.19254348362018633
+    },
+    {
+      "caseID": "regular_025_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200025,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.023749468962762536,
+      "internalScore": 37.118,
+      "maxRawGridResidualArcsec": 0.02224369071892608,
+      "rmsRawGridResidualArcsec": 0.009959771644199034,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000384569163707,
+          -2.741999673545614e-05
+        ],
+        [
+          1.9648709498538427e-05,
+          1.0000029003082556
+        ],
+        [
+          -0.010261403991502818,
+          0.005685837573753069
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0015709896713920158,
+      "diagnosticDeterminant": 1.0000413578749308,
+      "diagnosticFitRMSPixels": 0.003815175894710611
+    },
+    {
+      "caseID": "regular_026_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200026,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.02080074534241466,
+      "internalScore": 37.226,
+      "maxRawGridResidualArcsec": 0.022648917499258802,
+      "rmsRawGridResidualArcsec": 0.010021871295049087,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999896833416942,
+          1.8182755519634935e-05
+        ],
+        [
+          -2.686981122615891e-06,
+          0.9999815282978787
+        ],
+        [
+          0.008875333343058355,
+          -0.006561178827666393
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0010418058990339524,
+      "diagnosticDeterminant": 0.999971211878996,
+      "diagnosticFitRMSPixels": 0.0026075054700877317
+    },
+    {
+      "caseID": "regular_027_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200027,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.02178060645569221,
+      "internalScore": 38.169,
+      "maxRawGridResidualArcsec": 0.02208030228116181,
+      "rmsRawGridResidualArcsec": 0.0069751451939706575,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.999992334751947,
+          -6.171381649746541e-06
+        ],
+        [
+          3.74935588364384e-06,
+          0.9999799287846525
+        ],
+        [
+          -0.0012865429247027195,
+          0.008746737005329882
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.00035359683269790436,
+      "diagnosticDeterminant": 0.9999722637135892,
+      "diagnosticFitRMSPixels": 0.005193054789033117
+    },
+    {
+      "caseID": "regular_028_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200028,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.02002473360491654,
+      "internalScore": 37.254,
+      "maxRawGridResidualArcsec": 0.030082953401746933,
+      "rmsRawGridResidualArcsec": 0.010022459506832915,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000223422265297,
+          1.4494988677763904e-05
+        ],
+        [
+          1.5912545856204163e-05,
+          0.9999863498156676
+        ],
+        [
+          -0.006342914835605043,
+          0.0014173508377102162
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0008304831204256182,
+      "diagnosticDeterminant": 1.0000086915065696,
+      "diagnosticFitRMSPixels": 0.00763577589972456
+    },
+    {
+      "caseID": "regular_029_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200029,
+      "status": "SOLVED",
+      "validMatches": 32,
+      "internalRMSPixels": 0.01843423527721461,
+      "internalScore": 31.421,
+      "maxRawGridResidualArcsec": 0.030337366224339392,
+      "rmsRawGridResidualArcsec": 0.011953759406899698,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999852749188544,
+          2.827975927993451e-05
+        ],
+        [
+          -4.2061447083444074e-05,
+          1.0000005904864286
+        ],
+        [
+          0.012205960218409459,
+          -0.006088764197413745
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0016203347115143238,
+      "diagnosticDeterminant": 0.9999858665860757,
+      "diagnosticFitRMSPixels": 0.00830036009248645
+    },
+    {
+      "caseID": "regular_030_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200030,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.026852787080813262,
+      "internalScore": 37.98,
+      "maxRawGridResidualArcsec": 0.02630136834024867,
+      "rmsRawGridResidualArcsec": 0.01037338897387657,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.999981998292627,
+          -9.691169567636773e-06
+        ],
+        [
+          7.582229553834276e-06,
+          0.9999937615568357
+        ],
+        [
+          0.0017495473904894847,
+          0.005586652563546449
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0005552731106178754,
+      "diagnosticDeterminant": 0.999975760035246,
+      "diagnosticFitRMSPixels": 0.00959915069290325
+    },
+    {
+      "caseID": "regular_031_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200031,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.023614913095779434,
+      "internalScore": 38.1,
+      "maxRawGridResidualArcsec": 0.02145117387958136,
+      "rmsRawGridResidualArcsec": 0.008210921827898288,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999999390711747,
+          2.8616230232305695e-05
+        ],
+        [
+          -1.1237935894503783e-05,
+          1.0000064113724063
+        ],
+        [
+          0.005588629864380272,
+          -0.008594404762252624
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0016395893173364918,
+      "diagnosticDeterminant": 1.0000063507647778,
+      "diagnosticFitRMSPixels": 0.006028307459040629
+    },
+    {
+      "caseID": "regular_032_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200032,
+      "status": "SOLVED",
+      "validMatches": 34,
+      "internalRMSPixels": 0.9466145151100805,
+      "internalScore": 17.466,
+      "maxRawGridResidualArcsec": 697.5418990818922,
+      "rmsRawGridResidualArcsec": 438.6064649006577,
+      "criteria": {
+        "rawTruth": false,
+        "validMatches": true,
+        "internalRMS": false
+      },
+      "admitted": false,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          -1.0001397187396097,
+          -2.8771062214210166e-05
+        ],
+        [
+          0.00011496709303426833,
+          -1.0002255412860128
+        ],
+        [
+          503.00699720824394,
+          495.9511624975358
+        ]
+      ],
+      "diagnosticOrientationDegrees": -179.99835176985212,
+      "diagnosticDeterminant": 1.0003652948456923,
+      "diagnosticFitRMSPixels": 0.3443388705396968
+    },
+    {
+      "caseID": "regular_033_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200033,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.02278409183794265,
+      "internalScore": 36.176,
+      "maxRawGridResidualArcsec": 0.022827313555423345,
+      "rmsRawGridResidualArcsec": 0.009919738977734785,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000228145674877,
+          1.3026235583061726e-05
+        ],
+        [
+          2.085068045924401e-05,
+          0.9999830673820431
+        ],
+        [
+          -0.0038335384252162186,
+          0.0013573196361814335
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0007463312945846713,
+      "diagnosticDeterminant": 1.0000058812916146,
+      "diagnosticFitRMSPixels": 0.003232430309011205
+    },
+    {
+      "caseID": "regular_034_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200034,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.8970861290948513,
+      "internalScore": 20.558,
+      "maxRawGridResidualArcsec": 697.4638301477955,
+      "rmsRawGridResidualArcsec": 438.5890681412889,
+      "criteria": {
+        "rawTruth": false,
+        "validMatches": true,
+        "internalRMS": false
+      },
+      "admitted": false,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          -1.0001301368622797,
+          -1.3620482049385543e-05
+        ],
+        [
+          -4.119014812564714e-06,
+          -1.0000773365446418
+        ],
+        [
+          502.9914868337561,
+          495.9364849277736
+        ]
+      ],
+      "diagnosticOrientationDegrees": -179.99921970540876,
+      "diagnosticDeterminant": 1.000207483415154,
+      "diagnosticFitRMSPixels": 0.3090532266725397
+    },
+    {
+      "caseID": "regular_035_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200035,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.02301966164636918,
+      "internalScore": 39.1,
+      "maxRawGridResidualArcsec": 0.032158668112606065,
+      "rmsRawGridResidualArcsec": 0.014233502108723652,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000105626393465,
+          2.1919027710335577e-05
+        ],
+        [
+          -4.823510427840012e-05,
+          1.000001266740074
+        ],
+        [
+          0.014547460031340385,
+          -0.0027144972450989656
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.001255854513493111,
+      "diagnosticDeterminant": 1.0000118304500671,
+      "diagnosticFitRMSPixels": 0.009904023230841818
+    },
+    {
+      "caseID": "regular_036_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200036,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.023840860948407754,
+      "internalScore": 38.092,
+      "maxRawGridResidualArcsec": 0.013248350798030753,
+      "rmsRawGridResidualArcsec": 0.007243799463881666,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999911254999592,
+          -1.3370523703048735e-05
+        ],
+        [
+          -7.870634015481338e-06,
+          1.0000038866142882
+        ],
+        [
+          0.008449903737801072,
+          0.00387094508394343
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0007660813766078779,
+      "diagnosticDeterminant": 0.9999950119745211,
+      "diagnosticFitRMSPixels": 0.005002853172089583
+    },
+    {
+      "caseID": "regular_037_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200037,
+      "status": "SOLVED",
+      "validMatches": 36,
+      "internalRMSPixels": 0.9255231214774803,
+      "internalScore": 18.696,
+      "maxRawGridResidualArcsec": 697.5193881906679,
+      "rmsRawGridResidualArcsec": 438.5891782077162,
+      "criteria": {
+        "rawTruth": false,
+        "validMatches": true,
+        "internalRMS": false
+      },
+      "admitted": false,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          -1.000157295607709,
+          4.040403982440489e-05
+        ],
+        [
+          -6.976092896482378e-05,
+          -1.0000479960742201
+        ],
+        [
+          503.02855225832235,
+          495.89867655246616
+        ]
+      ],
+      "diagnosticOrientationDegrees": 179.9976853831231,
+      "diagnosticDeterminant": 1.0002053020501243,
+      "diagnosticFitRMSPixels": 0.33422210601913493
+    },
+    {
+      "caseID": "regular_038_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200038,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.023302802489992707,
+      "internalScore": 39.089,
+      "maxRawGridResidualArcsec": 0.023713036804167614,
+      "rmsRawGridResidualArcsec": 0.011891634351930809,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000012014370108,
+          2.553297061733291e-05
+        ],
+        [
+          4.4776222649173966e-05,
+          0.9999488344237072
+        ],
+        [
+          -0.01373378490165984,
+          0.00529209117486535
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0014629296968689239,
+      "diagnosticDeterminant": 0.9999500346559758,
+      "diagnosticFitRMSPixels": 0.0030519793920835863
+    },
+    {
+      "caseID": "regular_039_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200039,
+      "status": "SOLVED",
+      "validMatches": 36,
+      "internalRMSPixels": 0.02232934488130135,
+      "internalScore": 35.214,
+      "maxRawGridResidualArcsec": 0.017123096503509964,
+      "rmsRawGridResidualArcsec": 0.009474587069407915,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.999980380795925,
+          -3.619184522549464e-06
+        ],
+        [
+          3.2115120713544805e-05,
+          0.999976058193407
+        ],
+        [
+          0.000440608428855063,
+          0.008036498395519159
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.00020736806681667032,
+      "diagnosticDeterminant": 0.9999564395752817,
+      "diagnosticFitRMSPixels": 0.005243755345047036
+    },
+    {
+      "caseID": "regular_040_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200040,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.024627664798607323,
+      "internalScore": 39.039,
+      "maxRawGridResidualArcsec": 0.013842677296440205,
+      "rmsRawGridResidualArcsec": 0.006717084496705687,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.999971438743574,
+          -2.7287495099388273e-06
+        ],
+        [
+          1.6726491664036255e-05,
+          0.9999868700656764
+        ],
+        [
+          0.0058851727986304605,
+          0.0043214212718734385
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.00015635029582838987,
+      "diagnosticDeterminant": 0.9999583092299003,
+      "diagnosticFitRMSPixels": 0.002507688030018669
+    },
+    {
+      "caseID": "regular_041_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200041,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.02648937923798132,
+      "internalScore": 36.045,
+      "maxRawGridResidualArcsec": 0.018945043347661148,
+      "rmsRawGridResidualArcsec": 0.009212751756284172,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999662700378181,
+          -2.2496590611492045e-05
+        ],
+        [
+          1.5317855392820624e-06,
+          1.0000070367154759
+        ],
+        [
+          0.008843888136012779,
+          0.00670409911377407
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0012890031732829526,
+      "diagnosticDeterminant": 0.9999733065504057,
+      "diagnosticFitRMSPixels": 0.006022874909594325
+    },
+    {
+      "caseID": "regular_042_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200042,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.02280339910646615,
+      "internalScore": 37.153,
+      "maxRawGridResidualArcsec": 0.034096715024128116,
+      "rmsRawGridResidualArcsec": 0.014183364163914962,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999778646785445,
+          1.7522002870309407e-05
+        ],
+        [
+          -1.5315966928307243e-05,
+          1.0000107248240169
+        ],
+        [
+          0.019248887790786488,
+          -0.011219554642218198
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0010039590359380843,
+      "diagnosticDeterminant": 0.9999885895335305,
+      "diagnosticFitRMSPixels": 0.008025040724061976
+    },
+    {
+      "caseID": "regular_043_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200043,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.02367419437041392,
+      "internalScore": 37.121,
+      "maxRawGridResidualArcsec": 0.04651178080785098,
+      "rmsRawGridResidualArcsec": 0.018079506721104855,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000292328762765,
+          7.24670410587519e-06
+        ],
+        [
+          1.2134723846374242e-05,
+          0.9999557503817268
+        ],
+        [
+          -0.0067852882956213525,
+          0.0035514872560692733
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0004151934233415302,
+      "diagnosticDeterminant": 0.999984981876523,
+      "diagnosticFitRMSPixels": 0.014319042929015592
+    },
+    {
+      "caseID": "regular_044_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200044,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.021524787438761836,
+      "internalScore": 39.157,
+      "maxRawGridResidualArcsec": 0.019919648106142274,
+      "rmsRawGridResidualArcsec": 0.010133516725258163,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000115475552256,
+          4.014510665068018e-06
+        ],
+        [
+          4.403999208303763e-05,
+          1.0000304279340515
+        ],
+        [
+          -0.010323438728974461,
+          -0.012146184076449752
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0002300118618427418,
+      "diagnosticDeterminant": 1.0000419756638463,
+      "diagnosticFitRMSPixels": 0.0019965097633892486
+    },
+    {
+      "caseID": "regular_045_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200045,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.8940436987049073,
+      "internalScore": 20.591,
+      "maxRawGridResidualArcsec": 697.4748577319515,
+      "rmsRawGridResidualArcsec": 438.5917531460155,
+      "criteria": {
+        "rawTruth": false,
+        "validMatches": true,
+        "internalRMS": false
+      },
+      "admitted": false,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          -1.0001654519218057,
+          -6.0313208666907683e-05
+        ],
+        [
+          -1.9570103612975842e-05,
+          -1.0000695540768816
+        ],
+        [
+          503.01175644398495,
+          495.95130145709584
+        ]
+      ],
+      "diagnosticOrientationDegrees": -179.99654487935504,
+      "diagnosticDeterminant": 1.0002350163262073,
+      "diagnosticFitRMSPixels": 0.3082182958166496
+    },
+    {
+      "caseID": "regular_046_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200046,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.021062080182899096,
+      "internalScore": 37.216,
+      "maxRawGridResidualArcsec": 0.018984758221049426,
+      "rmsRawGridResidualArcsec": 0.007217170094945973,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999915874762569,
+          -1.5419186001096035e-05
+        ],
+        [
+          -2.5664103963682495e-05,
+          0.999986653127602
+        ],
+        [
+          0.00788790807336252,
+          0.005604294405702448
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0008834617134626294,
+      "diagnosticDeterminant": 0.9999782403204203,
+      "diagnosticFitRMSPixels": 0.004561246743208997
+    },
+    {
+      "caseID": "regular_047_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200047,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.022288148235752918,
+      "internalScore": 36.193,
+      "maxRawGridResidualArcsec": 0.025666726953266057,
+      "rmsRawGridResidualArcsec": 0.012076174820984014,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999894701055412,
+          1.839561932205421e-05
+        ],
+        [
+          3.9336105327697225e-05,
+          1.0000521325830791
+        ],
+        [
+          -0.00278218429936916,
+          -0.016883041148663964
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.00105400244709865,
+      "diagnosticDeterminant": 1.0000416014160578,
+      "diagnosticFitRMSPixels": 0.003197828173082147
+    },
+    {
+      "caseID": "regular_048_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200048,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.9159196440257438,
+      "internalScore": 19.312,
+      "maxRawGridResidualArcsec": 697.5341154595008,
+      "rmsRawGridResidualArcsec": 438.5746836831857,
+      "criteria": {
+        "rawTruth": false,
+        "validMatches": true,
+        "internalRMS": false
+      },
+      "admitted": false,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          -1.0001178753180602,
+          4.6823891210501646e-05
+        ],
+        [
+          -2.8245490512945892e-05,
+          -0.9999514609811337
+        ],
+        [
+          503.00614739430995,
+          495.86293971046666
+        ]
+      ],
+      "diagnosticOrientationDegrees": 179.9973175048552,
+      "diagnosticDeterminant": 1.0000693319002054,
+      "diagnosticFitRMSPixels": 0.3420993358998025
+    },
+    {
+      "caseID": "regular_049_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200049,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.022215131543194242,
+      "internalScore": 39.131,
+      "maxRawGridResidualArcsec": 0.02030939145709502,
+      "rmsRawGridResidualArcsec": 0.007830855696690923,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999839202724935,
+          9.673979231639316e-07
+        ],
+        [
+          1.9160017621071153e-05,
+          0.9999894620338192
+        ],
+        [
+          0.005039237173243086,
+          0.0007064335125097098
+        ]
+      ],
+      "diagnosticOrientationDegrees": 5.542870938554004e-05,
+      "diagnosticDeterminant": 0.999973382457225,
+      "diagnosticFitRMSPixels": 0.00257205587894413
+    },
+    {
+      "caseID": "regular_050_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200050,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.9153518696267116,
+      "internalScore": 19.318,
+      "maxRawGridResidualArcsec": 697.5559718753694,
+      "rmsRawGridResidualArcsec": 438.58247986999464,
+      "criteria": {
+        "rawTruth": false,
+        "validMatches": true,
+        "internalRMS": false
+      },
+      "admitted": false,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          -1.0001698948621534,
+          -1.6499726551443224e-05
+        ],
+        [
+          -7.682301975520112e-05,
+          -0.9999738804478158
+        ],
+        [
+          503.03494012551863,
+          495.8927655591929
+        ]
+      ],
+      "diagnosticOrientationDegrees": -179.9990547958909,
+      "diagnosticDeterminant": 1.0001437696048325,
+      "diagnosticFitRMSPixels": 0.3429528482572172
+    },
+    {
+      "caseID": "regular_051_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200051,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.019503071208208028,
+      "internalScore": 39.235,
+      "maxRawGridResidualArcsec": 0.016160576769527656,
+      "rmsRawGridResidualArcsec": 0.009528169507650397,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.000035093838677,
+          6.631207183197731e-06
+        ],
+        [
+          3.2495449361652184e-06,
+          0.9999962796253343
+        ],
+        [
+          -0.006391950524248675,
+          -0.004030795579896442
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.00037992685157685796,
+      "diagnosticDeterminant": 1.0000313733119008,
+      "diagnosticFitRMSPixels": 0.0060883964585990765
+    },
+    {
+      "caseID": "regular_052_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200052,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.021839029477364547,
+      "internalScore": 37.188,
+      "maxRawGridResidualArcsec": 0.032389112954334366,
+      "rmsRawGridResidualArcsec": 0.011364454816452211,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000003480575992,
+          1.9232749268520974e-05
+        ],
+        [
+          2.2543880850047495e-05,
+          0.9999850421976548
+        ],
+        [
+          0.0013818199896937203,
+          -0.00393042461518649
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0011019549778398985,
+      "diagnosticDeterminant": 0.9999853898164671,
+      "diagnosticFitRMSPixels": 0.006497055768185713
+    },
+    {
+      "caseID": "regular_053_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200053,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.019431840377046265,
+      "internalScore": 37.276,
+      "maxRawGridResidualArcsec": 0.012888019743694322,
+      "rmsRawGridResidualArcsec": 0.005896393180477072,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999984330209285,
+          -3.248052696884794e-06
+        ],
+        [
+          -5.1760444656680565e-06,
+          1.000012228937513
+        ],
+        [
+          0.00484196742711601,
+          -0.001153580387897056
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.00018610000278173868,
+      "diagnosticDeterminant": 1.000010661922467,
+      "diagnosticFitRMSPixels": 0.004382139933365768
+    },
+    {
+      "caseID": "regular_054_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200054,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.019904111993426662,
+      "internalScore": 38.239,
+      "maxRawGridResidualArcsec": 0.021146194941143014,
+      "rmsRawGridResidualArcsec": 0.008556821372665823,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000077386124528,
+          -3.66230851864511e-06
+        ],
+        [
+          1.2413299132964394e-06,
+          0.9999884497839288
+        ],
+        [
+          -0.001948348586829857,
+          0.0037182594982088975
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.00020983319757443946,
+      "diagnosticDeterminant": 0.9999961883115451,
+      "diagnosticFitRMSPixels": 0.008250309276941361
+    },
+    {
+      "caseID": "regular_055_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200055,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.023662910038306836,
+      "internalScore": 38.098,
+      "maxRawGridResidualArcsec": 0.018614015314250085,
+      "rmsRawGridResidualArcsec": 0.009032514917948998,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000003948002045,
+          -1.732235271042779e-06
+        ],
+        [
+          -2.9789872693866332e-05,
+          0.9999732539573669
+        ],
+        [
+          0.012550401870004833,
+          0.004621479210923772
+        ]
+      ],
+      "diagnosticOrientationDegrees": -9.924973097053811e-05,
+      "diagnosticDeterminant": 0.9999736486954091,
+      "diagnosticFitRMSPixels": 0.003266078593075653
+    },
+    {
+      "caseID": "regular_056_linear",
+      "cohort": "regular",
+      "status": "FAILED",
+      "admitted": false,
+      "error": "Error: Found too few stars. The limit magnitude could be too low, or the catalog server could be malfunctioning."
+    },
+    {
+      "caseID": "regular_057_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200057,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.9076809851519024,
+      "internalScore": 19.919,
+      "maxRawGridResidualArcsec": 697.4986497677024,
+      "rmsRawGridResidualArcsec": 438.59418730816054,
+      "criteria": {
+        "rawTruth": false,
+        "validMatches": true,
+        "internalRMS": false
+      },
+      "admitted": false,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          -1.000136921643324,
+          -4.729716909705786e-05
+        ],
+        [
+          -2.2372215829236097e-05,
+          -1.0001194565164113
+        ],
+        [
+          503.00951515131015,
+          495.95593507145463
+        ]
+      ],
+      "diagnosticOrientationDegrees": -179.99729044282688,
+      "diagnosticDeterminant": 1.0002563934577753,
+      "diagnosticFitRMSPixels": 0.319834700493772
+    },
+    {
+      "caseID": "regular_058_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200058,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.024884720808864228,
+      "internalScore": 36.102,
+      "maxRawGridResidualArcsec": 0.0264577080364803,
+      "rmsRawGridResidualArcsec": 0.013275393894999364,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.00004809314777,
+          -2.4754704137261543e-05
+        ],
+        [
+          2.7452444139697012e-05,
+          0.999969493735102
+        ],
+        [
+          -0.014837346670563762,
+          0.016867224349952574
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0014182718607122595,
+      "diagnosticDeterminant": 1.0000175860953069,
+      "diagnosticFitRMSPixels": 0.006158290569474178
+    },
+    {
+      "caseID": "regular_059_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200059,
+      "status": "SOLVED",
+      "validMatches": 34,
+      "internalRMSPixels": 0.9431194180345074,
+      "internalScore": 17.498,
+      "maxRawGridResidualArcsec": 697.5659889948764,
+      "rmsRawGridResidualArcsec": 438.55697935891146,
+      "criteria": {
+        "rawTruth": false,
+        "validMatches": true,
+        "internalRMS": false
+      },
+      "admitted": false,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          -1.0001428056725947,
+          0.00010499672705709742
+        ],
+        [
+          -5.7912929488201925e-05,
+          -0.9997618609388512
+        ],
+        [
+          503.0348622090406,
+          495.78337145082264
+        ]
+      ],
+      "diagnosticOrientationDegrees": 179.99398498967665,
+      "diagnosticDeterminant": 0.9999046386845052,
+      "diagnosticFitRMSPixels": 0.37442452905342266
+    },
+    {
+      "caseID": "regular_060_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200060,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.02083763471854179,
+      "internalScore": 37.224,
+      "maxRawGridResidualArcsec": 0.01896200058635775,
+      "rmsRawGridResidualArcsec": 0.008052775555828642,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999875050739302,
+          2.1295619198989827e-05
+        ],
+        [
+          -8.453147569796488e-06,
+          1.0000072994018145
+        ],
+        [
+          0.007355068270802615,
+          -0.009402700576197376
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.001220164347898752,
+      "diagnosticDeterminant": 0.9999948045645544,
+      "diagnosticFitRMSPixels": 0.006238334911635104
+    },
+    {
+      "caseID": "regular_061_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200061,
+      "status": "SOLVED",
+      "validMatches": 34,
+      "internalRMSPixels": 0.01969633854240369,
+      "internalScore": 33.343,
+      "maxRawGridResidualArcsec": 0.021995878341855273,
+      "rmsRawGridResidualArcsec": 0.0088525671822608,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999940390829296,
+          2.4954258851466952e-05
+        ],
+        [
+          3.6528037232592985e-05,
+          1.0000085431028451
+        ],
+        [
+          -0.006806151456485541,
+          -0.007642210028540327
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0014297822355825844,
+      "diagnosticDeterminant": 1.00000258122332,
+      "diagnosticFitRMSPixels": 0.0051852014494497296
+    },
+    {
+      "caseID": "regular_062_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200062,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.026253059900569448,
+      "internalScore": 38.002,
+      "maxRawGridResidualArcsec": 0.021215599399309722,
+      "rmsRawGridResidualArcsec": 0.011737614882443102,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000162593958986,
+          2.6839837662089637e-05
+        ],
+        [
+          2.138415395948548e-05,
+          0.9999706226754185
+        ],
+        [
+          -0.0015378553362050112,
+          -0.0023280856773366834
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.001537784417039112,
+      "diagnosticDeterminant": 0.9999868810197122,
+      "diagnosticFitRMSPixels": 0.0028269929565309273
+    },
+    {
+      "caseID": "regular_063_linear",
+      "cohort": "regular",
+      "fieldSeed": 90200063,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.023825648741423688,
+      "internalScore": 38.092,
+      "maxRawGridResidualArcsec": 0.02278400433615094,
+      "rmsRawGridResidualArcsec": 0.009061619570409797,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.000027904085017,
+          1.0898461841535201e-05
+        ],
+        [
+          -4.0825963974451535e-05,
+          0.999985811563853
+        ],
+        [
+          0.004398305525872132,
+          -0.0016387966883728271
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.000624418442854305,
+      "diagnosticDeterminant": 1.000013715697895,
+      "diagnosticFitRMSPixels": 0.0028977933143394326
+    },
+    {
+      "caseID": "perturbed_000_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210000,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.024319250672033266,
+      "internalScore": 37.098,
+      "maxRawGridResidualArcsec": 0.016915601284331245,
+      "rmsRawGridResidualArcsec": 0.009265192948091526,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000136889307198,
+          -3.3396690031171535e-05
+        ],
+        [
+          -2.854020099528185e-05,
+          0.9999705954291354
+        ],
+        [
+          0.003086151952345538,
+          0.013448634630358714
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.001913463194516277,
+      "diagnosticDeterminant": 0.9999842830041897,
+      "diagnosticFitRMSPixels": 0.0026186206783460914
+    },
+    {
+      "caseID": "perturbed_001_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210001,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.02386949218656691,
+      "internalScore": 37.114,
+      "maxRawGridResidualArcsec": 0.025155463984285573,
+      "rmsRawGridResidualArcsec": 0.011030870402587519,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.000009176242577,
+          -1.818398724062596e-05
+        ],
+        [
+          1.9514120517794766e-05,
+          0.9999720651077841
+        ],
+        [
+          -0.002685118695767324,
+          0.01052270554640503
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0010418561631678923,
+      "diagnosticDeterminant": 0.9999812414488682,
+      "diagnosticFitRMSPixels": 0.007777914828431354
+    },
+    {
+      "caseID": "perturbed_002_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210002,
+      "status": "SOLVED",
+      "validMatches": 35,
+      "internalRMSPixels": 0.025170271573435325,
+      "internalScore": 34.141,
+      "maxRawGridResidualArcsec": 0.023330350190072714,
+      "rmsRawGridResidualArcsec": 0.011303338271814397,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000042293587796,
+          -3.100041518247642e-05
+        ],
+        [
+          1.1429897225093031e-05,
+          0.9999578051399172
+        ],
+        [
+          -0.000849130045079937,
+          0.014450895837452148
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0017761854404147077,
+      "diagnosticDeterminant": 0.9999620346745711,
+      "diagnosticFitRMSPixels": 0.005481261064012541
+    },
+    {
+      "caseID": "perturbed_003_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210003,
+      "status": "SOLVED",
+      "validMatches": 36,
+      "internalRMSPixels": 0.023163706665665296,
+      "internalScore": 35.185,
+      "maxRawGridResidualArcsec": 0.02311479191098918,
+      "rmsRawGridResidualArcsec": 0.008908696585438343,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999605214758925,
+          -1.0551194379201053e-05
+        ],
+        [
+          -4.782343965532268e-06,
+          0.9999886586465144
+        ],
+        [
+          0.01296608732242937,
+          0.0033197218353182454
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0006045627739739881,
+      "diagnosticDeterminant": 0.9999491805196874,
+      "diagnosticFitRMSPixels": 0.0052685517591812
+    },
+    {
+      "caseID": "perturbed_004_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210004,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.02074657971742719,
+      "internalScore": 39.187,
+      "maxRawGridResidualArcsec": 0.030841728859512436,
+      "rmsRawGridResidualArcsec": 0.013414349380469065,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000206079573128,
+          1.8663391250408301e-06
+        ],
+        [
+          1.618740059355398e-06,
+          1.000004212861222
+        ],
+        [
+          0.005518698415632062,
+          0.0014623593755329085
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.00010693115137225133,
+      "diagnosticDeterminant": 1.0000248209023321,
+      "diagnosticFitRMSPixels": 0.005867912737591736
+    },
+    {
+      "caseID": "perturbed_005_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210005,
+      "status": "SOLVED",
+      "validMatches": 36,
+      "internalRMSPixels": 0.023513383396203118,
+      "internalScore": 35.173,
+      "maxRawGridResidualArcsec": 0.01452426964432586,
+      "rmsRawGridResidualArcsec": 0.009031612384762496,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000155300305444,
+          -8.731349996904764e-06
+        ],
+        [
+          8.407008820643622e-06,
+          0.9999645756582924
+        ],
+        [
+          0.0001313421351128632,
+          0.011744302378823668
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0005002617351814674,
+      "diagnosticDeterminant": 0.9999801052121003,
+      "diagnosticFitRMSPixels": 0.0016633682325959318
+    },
+    {
+      "caseID": "perturbed_006_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210006,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.020421921936483442,
+      "internalScore": 36.26,
+      "maxRawGridResidualArcsec": 0.015946384046382038,
+      "rmsRawGridResidualArcsec": 0.006619146561147199,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999810134507979,
+          -1.335599580218982e-05
+        ],
+        [
+          -2.258698304272969e-05,
+          1.0000077706041424
+        ],
+        [
+          0.01399621639578471,
+          0.00028240028082953143
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0007652567201987875,
+      "diagnosticDeterminant": 0.9999887836057317,
+      "diagnosticFitRMSPixels": 0.0021506036756443777
+    },
+    {
+      "caseID": "perturbed_007_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210007,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.02530709313572309,
+      "internalScore": 36.087,
+      "maxRawGridResidualArcsec": 0.015459975938451581,
+      "rmsRawGridResidualArcsec": 0.006863954256794116,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999959986784429,
+          5.069605088739139e-06
+        ],
+        [
+          7.900492258322011e-06,
+          1.0000034910744187
+        ],
+        [
+          0.00455024291689102,
+          -0.00034374716818875387
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0002904681376367302,
+      "diagnosticDeterminant": 0.9999994896988402,
+      "diagnosticFitRMSPixels": 0.003181660676039886
+    },
+    {
+      "caseID": "perturbed_008_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210008,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.019981659618535732,
+      "internalScore": 38.236,
+      "maxRawGridResidualArcsec": 0.045357501237367696,
+      "rmsRawGridResidualArcsec": 0.013680021307604573,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999618528059538,
+          2.6144454292672632e-05
+        ],
+        [
+          2.4211269498721437e-05,
+          1.000001122627462
+        ],
+        [
+          0.004047282047874137,
+          -0.0033791148571915637
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0014980240337150008,
+      "diagnosticDeterminant": 0.9999629747576004,
+      "diagnosticFitRMSPixels": 0.010417098720135808
+    },
+    {
+      "caseID": "perturbed_009_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210009,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.021860832816642955,
+      "internalScore": 38.166,
+      "maxRawGridResidualArcsec": 0.016850123871963985,
+      "rmsRawGridResidualArcsec": 0.007116265282518694,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000157221376467,
+          1.0538248361848128e-05
+        ],
+        [
+          -1.1771810612769503e-05,
+          1.0000167364576
+        ],
+        [
+          0.003887160132990165,
+          -0.008488305036226718
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0006037876617394733,
+      "diagnosticDeterminant": 1.0000324589824339,
+      "diagnosticFitRMSPixels": 0.0023942486522800033
+    },
+    {
+      "caseID": "perturbed_010_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210010,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.024947751434386083,
+      "internalScore": 37.075,
+      "maxRawGridResidualArcsec": 0.02550727939263961,
+      "rmsRawGridResidualArcsec": 0.01243920073622899,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.000031123905919,
+          2.8603171115784925e-06
+        ],
+        [
+          5.080543276535423e-05,
+          0.9999877745391651
+        ],
+        [
+          -0.014780551737272876,
+          -0.002446698668690365
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0001638789980075348,
+      "diagnosticDeterminant": 1.0000188979192604,
+      "diagnosticFitRMSPixels": 0.0019823069360104745
+    },
+    {
+      "caseID": "perturbed_011_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210011,
+      "status": "SOLVED",
+      "validMatches": 33,
+      "internalRMSPixels": 0.02084515495433691,
+      "internalScore": 32.326,
+      "maxRawGridResidualArcsec": 0.019825982430261384,
+      "rmsRawGridResidualArcsec": 0.007531684469658602,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000020523084405,
+          -3.2651117133707284e-06
+        ],
+        [
+          1.1230275246993379e-05,
+          0.9999663610776681
+        ],
+        [
+          -0.001437528940453544,
+          0.010934518988987039
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0001870767368750408,
+      "diagnosticDeterminant": 0.9999684133537393,
+      "diagnosticFitRMSPixels": 0.004485609301869007
+    },
+    {
+      "caseID": "perturbed_012_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210012,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.024517623888048467,
+      "internalScore": 39.043,
+      "maxRawGridResidualArcsec": 0.033686062992840014,
+      "rmsRawGridResidualArcsec": 0.01094300040235756,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999622357909091,
+          -1.6284448962760071e-06
+        ],
+        [
+          -1.1085298711564157e-06,
+          0.9999746430388594
+        ],
+        [
+          0.011803074957293835,
+          0.002946638067492754
+        ]
+      ],
+      "diagnosticOrientationDegrees": -9.330654337396535e-05,
+      "diagnosticDeterminant": 0.999936879785549,
+      "diagnosticFitRMSPixels": 0.007132654169096885
+    },
+    {
+      "caseID": "perturbed_013_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210013,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.023947907262565547,
+      "internalScore": 37.111,
+      "maxRawGridResidualArcsec": 0.047223526721443275,
+      "rmsRawGridResidualArcsec": 0.013124813491955902,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000243387161551,
+          -1.7247556886354524e-05
+        ],
+        [
+          -1.1637140758033944e-05,
+          1.00001648718744
+        ],
+        [
+          0.0009036256275921518,
+          -0.001657033885828281
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0009881881651706678,
+      "diagnosticDeterminant": 1.0000408261041598,
+      "diagnosticFitRMSPixels": 0.01097434372500635
+    },
+    {
+      "caseID": "perturbed_014_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210014,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.022045374147862458,
+      "internalScore": 39.137,
+      "maxRawGridResidualArcsec": 0.03044376433032624,
+      "rmsRawGridResidualArcsec": 0.013157202318781251,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999812466261362,
+          3.803900278540612e-05
+        ],
+        [
+          -3.498016812535926e-05,
+          0.9999489627925289
+        ],
+        [
+          0.01459835733200449,
+          -0.0008523021768390869
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0021795151887020817,
+      "diagnosticDeterminant": 0.9999302117063956,
+      "diagnosticFitRMSPixels": 0.0044589103441237754
+    },
+    {
+      "caseID": "perturbed_015_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210015,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.024160047359753963,
+      "internalScore": 39.056,
+      "maxRawGridResidualArcsec": 0.02233724639810807,
+      "rmsRawGridResidualArcsec": 0.009009551656276834,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000264448538476,
+          -3.186191436832131e-05
+        ],
+        [
+          -2.695157422950943e-05,
+          0.9999889380252089
+        ],
+        [
+          0.0018436361513696348,
+          0.009958352848844837
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0018255049446828642,
+      "diagnosticDeterminant": 1.0000153817277955,
+      "diagnosticFitRMSPixels": 0.003956649567105485
+    },
+    {
+      "caseID": "perturbed_016_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210016,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.023217922693205845,
+      "internalScore": 39.092,
+      "maxRawGridResidualArcsec": 0.016878413341940818,
+      "rmsRawGridResidualArcsec": 0.007109062332756655,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.000026449952593,
+          1.9544528020469533e-05
+        ],
+        [
+          -1.8144602764678873e-05,
+          1.0000039132608332
+        ],
+        [
+          -0.0017673854001960692,
+          -0.007318950741555065
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0011197893496302912,
+      "diagnosticDeterminant": 1.0000303636715595,
+      "diagnosticFitRMSPixels": 0.0038022526684039393
+    },
+    {
+      "caseID": "perturbed_017_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210017,
+      "status": "SOLVED",
+      "validMatches": 36,
+      "internalRMSPixels": 0.02183017464965532,
+      "internalScore": 35.231,
+      "maxRawGridResidualArcsec": 0.02770083437559189,
+      "rmsRawGridResidualArcsec": 0.012667720576369935,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.00000190233004,
+          -7.175755907901573e-05
+        ],
+        [
+          -1.378974004910086e-05,
+          0.9999987980946794
+        ],
+        [
+          0.0014730493765347263,
+          0.017091853397241594
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.004111397455096662,
+      "diagnosticDeterminant": 1.0000006994329147,
+      "diagnosticFitRMSPixels": 0.005217924458093395
+    },
+    {
+      "caseID": "perturbed_018_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210018,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.01957020969641154,
+      "internalScore": 36.29,
+      "maxRawGridResidualArcsec": 0.02619109556102649,
+      "rmsRawGridResidualArcsec": 0.010285162074167378,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.000030886854065,
+          -2.8225256782627352e-05
+        ],
+        [
+          5.980469207956778e-06,
+          0.9999862326731852
+        ],
+        [
+          -0.0063947163053558655,
+          0.00764143179491503
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0016171381405783712,
+      "diagnosticDeterminant": 1.0000171192708212,
+      "diagnosticFitRMSPixels": 0.006279804021799188
+    },
+    {
+      "caseID": "perturbed_019_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210019,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.026651652065404752,
+      "internalScore": 36.039,
+      "maxRawGridResidualArcsec": 0.02141280740739569,
+      "rmsRawGridResidualArcsec": 0.01047906333606825,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999507850712632,
+          -2.0545163094164913e-05
+        ],
+        [
+          7.531672025882533e-06,
+          1.0000279523785287
+        ],
+        [
+          0.012541051995858818,
+          -0.005420660079379361
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0011772090707984739,
+      "diagnosticDeterminant": 0.9999787362288571,
+      "diagnosticFitRMSPixels": 0.002348937508716262
+    },
+    {
+      "caseID": "perturbed_020_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210020,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.023156988863299737,
+      "internalScore": 39.095,
+      "maxRawGridResidualArcsec": 0.02623260141942718,
+      "rmsRawGridResidualArcsec": 0.011603794146963407,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000110832860092,
+          2.3829744584156198e-05
+        ],
+        [
+          -4.678162384046966e-06,
+          1.0000020913496064
+        ],
+        [
+          0.006962826306018394,
+          -0.007408475583859195
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0013653286589604232,
+      "diagnosticDeterminant": 1.000013174770274,
+      "diagnosticFitRMSPixels": 0.0065452831316507795
+    },
+    {
+      "caseID": "perturbed_021_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210021,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.020909098309815754,
+      "internalScore": 39.181,
+      "maxRawGridResidualArcsec": 0.019165283251159945,
+      "rmsRawGridResidualArcsec": 0.007567461686417595,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000299635817986,
+          5.181687129179727e-07
+        ],
+        [
+          3.112834559751024e-05,
+          0.9999908164754788
+        ],
+        [
+          -0.015022650972792146,
+          0.002566683184423095
+        ]
+      ],
+      "diagnosticOrientationDegrees": 2.9687990767383363e-05,
+      "diagnosticDeterminant": 1.0000207797659766,
+      "diagnosticFitRMSPixels": 0.00315138309828729
+    },
+    {
+      "caseID": "perturbed_022_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210022,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.022580807764139076,
+      "internalScore": 36.183,
+      "maxRawGridResidualArcsec": 0.02516955856240476,
+      "rmsRawGridResidualArcsec": 0.01190616510903957,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999557887500053,
+          2.0829861457016063e-05
+        ],
+        [
+          8.773201457476344e-06,
+          1.0000326953600926
+        ],
+        [
+          0.012151283033949068,
+          -0.01038088956593453
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.001193515915987155,
+      "diagnosticDeterminant": 0.9999884824818507,
+      "diagnosticFitRMSPixels": 0.00603455208456006
+    },
+    {
+      "caseID": "perturbed_023_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210023,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.023745702036761355,
+      "internalScore": 39.072,
+      "maxRawGridResidualArcsec": 0.022131948380527657,
+      "rmsRawGridResidualArcsec": 0.008677276059604442,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999851919027838,
+          -2.0935573692004148e-06
+        ],
+        [
+          1.2122865502468635e-05,
+          1.0000005781956662
+        ],
+        [
+          0.0033964201012904554,
+          0.0036067747103015373
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.00011995377771072219,
+      "diagnosticDeterminant": 0.999985770115268,
+      "diagnosticFitRMSPixels": 0.006978013124968023
+    },
+    {
+      "caseID": "perturbed_024_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210024,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.020532502494210434,
+      "internalScore": 39.195,
+      "maxRawGridResidualArcsec": 0.03641948359225932,
+      "rmsRawGridResidualArcsec": 0.011769262903641964,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999859308683647,
+          1.8906250033824736e-06
+        ],
+        [
+          3.180850674293492e-05,
+          0.9999844212601459
+        ],
+        [
+          0.0020575477995549546,
+          0.0007246426009191961
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0001083263573933754,
+      "diagnosticDeterminant": 0.999970352287552,
+      "diagnosticFitRMSPixels": 0.007232007413857288
+    },
+    {
+      "caseID": "perturbed_025_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210025,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.01996666845458651,
+      "internalScore": 38.237,
+      "maxRawGridResidualArcsec": 0.022854455745219084,
+      "rmsRawGridResidualArcsec": 0.007775457947469734,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000106071246693,
+          2.438090128493471e-05
+        ],
+        [
+          5.134936191458877e-06,
+          1.000013831146013
+        ],
+        [
+          3.288169758144203e-05,
+          -0.006154753815889459
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0013969079268985282,
+      "diagnosticDeterminant": 1.0000244382921966,
+      "diagnosticFitRMSPixels": 0.002932850351117582
+    },
+    {
+      "caseID": "perturbed_026_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210026,
+      "status": "SOLVED",
+      "validMatches": 35,
+      "internalRMSPixels": 0.021056046074776635,
+      "internalScore": 34.278,
+      "maxRawGridResidualArcsec": 0.020854607651456115,
+      "rmsRawGridResidualArcsec": 0.007603753042315152,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000201269762428,
+          -5.513103924838484e-06
+        ],
+        [
+          -1.6452393503121646e-05,
+          0.9999857512812352
+        ],
+        [
+          0.002572303180553254,
+          0.004956692178965128
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.000315871229374325,
+      "diagnosticDeterminant": 1.0000058778799907,
+      "diagnosticFitRMSPixels": 0.004862598532686653
+    },
+    {
+      "caseID": "perturbed_027_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210027,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.027723129570619634,
+      "internalScore": 36.002,
+      "maxRawGridResidualArcsec": 0.025485462070296224,
+      "rmsRawGridResidualArcsec": 0.01070462671510615,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000179648334666,
+          4.984258494660694e-05
+        ],
+        [
+          8.194634138729302e-06,
+          0.9999806206862122
+        ],
+        [
+          -0.004521149373694387,
+          -0.007696748106972594
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.002855718452591677,
+      "diagnosticDeterminant": 0.9999985847630909,
+      "diagnosticFitRMSPixels": 0.0056437467684836064
+    },
+    {
+      "caseID": "perturbed_028_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210028,
+      "status": "SOLVED",
+      "validMatches": 36,
+      "internalRMSPixels": 0.020961430077451694,
+      "internalScore": 35.261,
+      "maxRawGridResidualArcsec": 0.03538306402289727,
+      "rmsRawGridResidualArcsec": 0.011279008086980265,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999875507398444,
+          -7.793692393791017e-06
+        ],
+        [
+          -1.0396859280040273e-05,
+          0.9999637004751984
+        ],
+        [
+          0.008510785019349923,
+          0.01488208983869821
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.00044655124021095757,
+      "diagnosticDeterminant": 0.999951251585915,
+      "diagnosticFitRMSPixels": 0.008235008277446708
+    },
+    {
+      "caseID": "perturbed_029_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210029,
+      "status": "SOLVED",
+      "validMatches": 35,
+      "internalRMSPixels": 0.021316895481243034,
+      "internalScore": 34.269,
+      "maxRawGridResidualArcsec": 0.017326538589342782,
+      "rmsRawGridResidualArcsec": 0.0070882103854721205,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999892991245336,
+          1.2716536821119966e-05
+        ],
+        [
+          1.1941426105932094e-05,
+          1.000030548223267
+        ],
+        [
+          0.001532714521053482,
+          -0.01200745225359362
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0007286116866165291,
+      "diagnosticDeterminant": 1.0000198468690542,
+      "diagnosticFitRMSPixels": 0.0036746416434531794
+    },
+    {
+      "caseID": "perturbed_030_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210030,
+      "status": "SOLVED",
+      "validMatches": 36,
+      "internalRMSPixels": 0.021071606521633635,
+      "internalScore": 35.257,
+      "maxRawGridResidualArcsec": 0.027956890324864855,
+      "rmsRawGridResidualArcsec": 0.011376483423198493,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999496438272525,
+          1.3099087970416782e-05
+        ],
+        [
+          -3.092131488143516e-05,
+          1.0000196863925215
+        ],
+        [
+          0.02317817005217548,
+          -0.009411091507256037
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0007505602514742189,
+      "diagnosticDeterminant": 0.9999693296334835,
+      "diagnosticFitRMSPixels": 0.005053883629160903
+    },
+    {
+      "caseID": "perturbed_031_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210031,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.02329278623675864,
+      "internalScore": 36.158,
+      "maxRawGridResidualArcsec": 0.016490613767844185,
+      "rmsRawGridResidualArcsec": 0.008440101523071338,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999976537644952,
+          -4.140817116375144e-05
+        ],
+        [
+          -3.121595181860479e-05,
+          1.000006477805957
+        ],
+        [
+          0.009403399968063176,
+          0.007513646394457182
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0023725190101706074,
+      "diagnosticDeterminant": 1.0000041302626583,
+      "diagnosticFitRMSPixels": 0.0016909669280524909
+    },
+    {
+      "caseID": "perturbed_032_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210032,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.024301438559153832,
+      "internalScore": 36.122,
+      "maxRawGridResidualArcsec": 0.00831231663466015,
+      "rmsRawGridResidualArcsec": 0.005325696408881102,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000087166536729,
+          3.0591924460440374e-06
+        ],
+        [
+          -9.75249121026917e-06,
+          0.9999923700807778
+        ],
+        [
+          0.004364204437884079,
+          -0.0012425475156367148
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.00017527728804466277,
+      "diagnosticDeterminant": 1.000001086697778,
+      "diagnosticFitRMSPixels": 0.00011033990585188896
+    },
+    {
+      "caseID": "perturbed_033_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210033,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.02340528569677596,
+      "internalScore": 36.154,
+      "maxRawGridResidualArcsec": 0.016997220456299762,
+      "rmsRawGridResidualArcsec": 0.007186148208231757,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999792180749026,
+          -1.3587016801512496e-05
+        ],
+        [
+          2.0645310164885593e-05,
+          0.999980837990329
+        ],
+        [
+          0.003426148722483516,
+          0.009942771307503788
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0007784948974747468,
+      "diagnosticDeterminant": 0.9999600567439633,
+      "diagnosticFitRMSPixels": 0.0019678607908940712
+    },
+    {
+      "caseID": "perturbed_034_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210034,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.019899482471712745,
+      "internalScore": 36.278,
+      "maxRawGridResidualArcsec": 0.025229092164460985,
+      "rmsRawGridResidualArcsec": 0.010502889179465777,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.000012663093819,
+          -1.2971229985773235e-05
+        ],
+        [
+          2.0870441303008122e-05,
+          1.000041446011199
+        ],
+        [
+          -0.00734816068133167,
+          -0.010120224801534529
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0007431873221858786,
+      "diagnosticDeterminant": 1.0000541099005682,
+      "diagnosticFitRMSPixels": 0.0064189213215596645
+    },
+    {
+      "caseID": "perturbed_035_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210035,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.024633904394641724,
+      "internalScore": 36.11,
+      "maxRawGridResidualArcsec": 0.03522997053702704,
+      "rmsRawGridResidualArcsec": 0.01083462560927742,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000180833407075,
+          3.5150825073091365e-05
+        ],
+        [
+          -2.2946614308115332e-06,
+          1.000020025669766
+        ],
+        [
+          -0.0031298719600866332,
+          -0.019448090425475795
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0020139575031816142,
+      "diagnosticDeterminant": 1.0000381094532638,
+      "diagnosticFitRMSPixels": 0.006400871538537655
+    },
+    {
+      "caseID": "perturbed_036_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210036,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.018721678675681263,
+      "internalScore": 37.302,
+      "maxRawGridResidualArcsec": 0.0368234838785533,
+      "rmsRawGridResidualArcsec": 0.012146459116927614,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000137335867443,
+          -1.810482668655185e-05
+        ],
+        [
+          -3.601296135921835e-05,
+          1.0000122596430803
+        ],
+        [
+          0.006409240627358033,
+          -0.000996204265396346
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0010373159117738509,
+      "diagnosticDeterminant": 1.000025992746185,
+      "diagnosticFitRMSPixels": 0.009679820211645138
+    },
+    {
+      "caseID": "perturbed_037_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210037,
+      "status": "SOLVED",
+      "validMatches": 36,
+      "internalRMSPixels": 0.02082011067144684,
+      "internalScore": 35.266,
+      "maxRawGridResidualArcsec": 0.023168561530087457,
+      "rmsRawGridResidualArcsec": 0.012071302418896005,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000231817956087,
+          -7.183408423968174e-06
+        ],
+        [
+          2.267430813206198e-05,
+          0.9999930481456412
+        ],
+        [
+          -0.004607087699654565,
+          -0.0024607269954115838
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0004115694442862834,
+      "diagnosticDeterminant": 1.0000162299429722,
+      "diagnosticFitRMSPixels": 0.005500628486626445
+    },
+    {
+      "caseID": "perturbed_038_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210038,
+      "status": "SOLVED",
+      "validMatches": 36,
+      "internalRMSPixels": 0.024537436403725518,
+      "internalScore": 35.138,
+      "maxRawGridResidualArcsec": 0.0356108090145132,
+      "rmsRawGridResidualArcsec": 0.012158553540152285,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999960225290345,
+          4.063920187042494e-05
+        ],
+        [
+          1.3164318374482036e-05,
+          1.000026810822118
+        ],
+        [
+          0.0031557172685658342,
+          -0.01533591995053148
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.002328464010071645,
+      "diagnosticDeterminant": 1.0000228327095257,
+      "diagnosticFitRMSPixels": 0.007234658346639847
+    },
+    {
+      "caseID": "perturbed_039_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210039,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.026755951818030758,
+      "internalScore": 37.01,
+      "maxRawGridResidualArcsec": 0.027119899514856223,
+      "rmsRawGridResidualArcsec": 0.010886566028215435,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999693567381952,
+          4.388494469947013e-05
+        ],
+        [
+          -1.4309886634349864e-05,
+          1.0000065428811373
+        ],
+        [
+          0.011646571408213336,
+          -0.0145553445162552
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0025144991662866475,
+      "diagnosticDeterminant": 0.9999759000468259,
+      "diagnosticFitRMSPixels": 0.006410161006407418
+    },
+    {
+      "caseID": "perturbed_040_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210040,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.026305397445830464,
+      "internalScore": 38.975,
+      "maxRawGridResidualArcsec": 0.020497169116062006,
+      "rmsRawGridResidualArcsec": 0.0063444871553466255,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000020479348977,
+          -1.1662054324249425e-05
+        ],
+        [
+          -1.9643239374557138e-05,
+          0.9999888830653152
+        ],
+        [
+          0.005426729222320461,
+          0.005550006744267006
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0006681851248018564,
+      "diagnosticDeterminant": 0.9999909307483655,
+      "diagnosticFitRMSPixels": 0.004871485472059227
+    },
+    {
+      "caseID": "perturbed_041_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210041,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.020432471396131857,
+      "internalScore": 39.199,
+      "maxRawGridResidualArcsec": 0.016802565600181077,
+      "rmsRawGridResidualArcsec": 0.00658628839327298,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000007881556314,
+          -3.3901782426183617e-07
+        ],
+        [
+          1.4696250424333508e-05,
+          1.0000083009360872
+        ],
+        [
+          0.0011926696147394778,
+          -0.0017938466940846
+        ]
+      ],
+      "diagnosticOrientationDegrees": -1.9424275200558426e-05,
+      "diagnosticDeterminant": 1.0000090891032434,
+      "diagnosticFitRMSPixels": 0.003142185021736773
+    },
+    {
+      "caseID": "perturbed_042_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210042,
+      "status": "SOLVED",
+      "validMatches": 36,
+      "internalRMSPixels": 0.024248350599387188,
+      "internalScore": 35.148,
+      "maxRawGridResidualArcsec": 0.03085616407208631,
+      "rmsRawGridResidualArcsec": 0.013888719001452925,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999830351655912,
+          -2.3640721146757644e-06
+        ],
+        [
+          -2.139563069542058e-05,
+          1.000006994993403
+        ],
+        [
+          0.016702207353126924,
+          0.005143125627180844
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0001354536525840227,
+      "diagnosticDeterminant": 0.9999900299897443,
+      "diagnosticFitRMSPixels": 0.009288816777096663
+    },
+    {
+      "caseID": "perturbed_043_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210043,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.02297644501598727,
+      "internalScore": 39.102,
+      "maxRawGridResidualArcsec": 0.03499685920153184,
+      "rmsRawGridResidualArcsec": 0.011689508570941524,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000394657398675,
+          6.782008690747859e-06
+        ],
+        [
+          3.6304918037815896e-05,
+          1.0000291543443671
+        ],
+        [
+          -0.01858967507368089,
+          -0.010510620728680725
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0003885651395842199,
+      "diagnosticDeterminant": 1.000068620988612,
+      "diagnosticFitRMSPixels": 0.006614888440687698
+    },
+    {
+      "caseID": "perturbed_044_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210044,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.02171734431280663,
+      "internalScore": 37.192,
+      "maxRawGridResidualArcsec": 0.02079071481859774,
+      "rmsRawGridResidualArcsec": 0.012066993106538167,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000203335121092,
+          -6.955546563990807e-07
+        ],
+        [
+          -3.215784361703863e-05,
+          0.9999617608519153
+        ],
+        [
+          0.009731825739002994,
+          0.006487267079617493
+        ]
+      ],
+      "diagnosticOrientationDegrees": -3.9851535910645025e-05,
+      "diagnosticDeterminant": 0.9999820935641208,
+      "diagnosticFitRMSPixels": 0.004324427049090848
+    },
+    {
+      "caseID": "perturbed_045_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210045,
+      "status": "SOLVED",
+      "validMatches": 35,
+      "internalRMSPixels": 0.02576814509982377,
+      "internalScore": 34.121,
+      "maxRawGridResidualArcsec": 0.028450862871158483,
+      "rmsRawGridResidualArcsec": 0.011154829544509992,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000158915031874,
+          3.226896133863546e-05
+        ],
+        [
+          -2.687098717109731e-05,
+          1.0000374817410802
+        ],
+        [
+          0.007204485953518058,
+          -0.018153213152185283
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0018488459123922097,
+      "diagnosticDeterminant": 1.0000533747070077,
+      "diagnosticFitRMSPixels": 0.004789491383403806
+    },
+    {
+      "caseID": "perturbed_046_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210046,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.022754516723397254,
+      "internalScore": 36.177,
+      "maxRawGridResidualArcsec": 0.014008992671326279,
+      "rmsRawGridResidualArcsec": 0.006328045910229852,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999815401579765,
+          -1.0329909069633427e-05
+        ],
+        [
+          -2.6733796530629266e-05,
+          1.0000116655973315
+        ],
+        [
+          0.01168341900614884,
+          0.00018288039622726395
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0005918711182701951,
+      "diagnosticDeterminant": 0.9999932052638051,
+      "diagnosticFitRMSPixels": 0.0029321932192449066
+    },
+    {
+      "caseID": "perturbed_047_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210047,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.022780106483343728,
+      "internalScore": 37.154,
+      "maxRawGridResidualArcsec": 0.021154526572031127,
+      "rmsRawGridResidualArcsec": 0.0078474374875285,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999612198279573,
+          -2.6528184841003254e-08
+        ],
+        [
+          1.721937903461637e-05,
+          1.0000086015813916
+        ],
+        [
+          0.007521667787504672,
+          -0.0011445718009577338
+        ]
+      ],
+      "diagnosticOrientationDegrees": -1.520011975858346e-06,
+      "diagnosticDeterminant": 0.9999698210762348,
+      "diagnosticFitRMSPixels": 0.003388896889741173
+    },
+    {
+      "caseID": "perturbed_048_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210048,
+      "status": "SOLVED",
+      "validMatches": 35,
+      "internalRMSPixels": 0.0233981400453115,
+      "internalScore": 34.2,
+      "maxRawGridResidualArcsec": 0.027695983425373917,
+      "rmsRawGridResidualArcsec": 0.011020365303054105,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999992605285676,
+          -3.263954945589805e-05
+        ],
+        [
+          -2.977836740011022e-05,
+          1.0000019564307372
+        ],
+        [
+          0.00276809664725488,
+          0.007764354521725608
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.00187010981126016,
+      "diagnosticDeterminant": 1.0000012159859055,
+      "diagnosticFitRMSPixels": 0.007002761506783228
+    },
+    {
+      "caseID": "perturbed_049_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210049,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.02043685519733089,
+      "internalScore": 38.219,
+      "maxRawGridResidualArcsec": 0.01916721485136268,
+      "rmsRawGridResidualArcsec": 0.009022581813160869,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000140991443374,
+          2.9856928908610862e-05
+        ],
+        [
+          5.279773989351589e-07,
+          1.0000053867265177
+        ],
+        [
+          8.09226335153383e-06,
+          -0.011242970422767815
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0017106518964492374,
+      "diagnosticDeterminant": 1.0000194859310394,
+      "diagnosticFitRMSPixels": 0.0059603258124905694
+    },
+    {
+      "caseID": "perturbed_050_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210050,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.022056043699369535,
+      "internalScore": 37.18,
+      "maxRawGridResidualArcsec": 0.022674036462917078,
+      "rmsRawGridResidualArcsec": 0.011092107588701008,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999702213468697,
+          -2.7843375648599084e-05
+        ],
+        [
+          4.285291943041043e-05,
+          0.9999930038276756
+        ],
+        [
+          0.0004837250304417091,
+          0.007974096651955026
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0015953554191854254,
+      "diagnosticDeterminant": 0.9999632265760519,
+      "diagnosticFitRMSPixels": 0.004725639549032778
+    },
+    {
+      "caseID": "perturbed_051_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210051,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.020859471671002112,
+      "internalScore": 37.224,
+      "maxRawGridResidualArcsec": 0.022903543940566623,
+      "rmsRawGridResidualArcsec": 0.009095264763122026,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.000000994394759,
+          -5.276182622898057e-06
+        ],
+        [
+          -1.2813126288630794e-05,
+          1.0000141659273925
+        ],
+        [
+          0.006145429046754229,
+          -0.009327661899615118
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0003023026956213021,
+      "diagnosticDeterminant": 1.0000151602686336,
+      "diagnosticFitRMSPixels": 0.003716632333143844
+    },
+    {
+      "caseID": "perturbed_052_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210052,
+      "status": "SOLVED",
+      "validMatches": 36,
+      "internalRMSPixels": 0.023345824278399593,
+      "internalScore": 35.179,
+      "maxRawGridResidualArcsec": 0.02404392253822323,
+      "rmsRawGridResidualArcsec": 0.008393454353585256,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999861114916855,
+          3.488862952948472e-08
+        ],
+        [
+          3.191645603813619e-05,
+          0.9999882268415551
+        ],
+        [
+          -0.0024773614015412286,
+          0.00402579425809751
+        ]
+      ],
+      "diagnosticOrientationDegrees": 1.9989989881490367e-06,
+      "diagnosticDeterminant": 0.9999743384956387,
+      "diagnosticFitRMSPixels": 0.005695106202869262
+    },
+    {
+      "caseID": "perturbed_053_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210053,
+      "status": "SOLVED",
+      "validMatches": 39,
+      "internalRMSPixels": 0.02648818635565766,
+      "internalScore": 37.994,
+      "maxRawGridResidualArcsec": 0.0256791769221477,
+      "rmsRawGridResidualArcsec": 0.010157318225372263,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000134007391819,
+          -2.2529246955785476e-05
+        ],
+        [
+          -3.2072935930492755e-05,
+          0.9999928400857949
+        ],
+        [
+          0.008153404685267512,
+          0.011486224054507846
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0012908134681014589,
+      "diagnosticDeterminant": 1.0000062400064496,
+      "diagnosticFitRMSPixels": 0.0058551394005650625
+    },
+    {
+      "caseID": "perturbed_054_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210054,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.0221162958696642,
+      "internalScore": 37.178,
+      "maxRawGridResidualArcsec": 0.007657069134842597,
+      "rmsRawGridResidualArcsec": 0.003973632033248221,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000006041036362,
+          5.617168790427132e-06
+        ],
+        [
+          2.7083456599948484e-06,
+          0.9999817130690954
+        ],
+        [
+          -0.0008419441683098475,
+          0.0020673402730581893
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0003218398700760596,
+      "diagnosticDeterminant": 0.9999823171464712,
+      "diagnosticFitRMSPixels": 0.0023320696505801605
+    },
+    {
+      "caseID": "perturbed_055_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210055,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.02551209351895528,
+      "internalScore": 36.08,
+      "maxRawGridResidualArcsec": 0.033102277326675825,
+      "rmsRawGridResidualArcsec": 0.01230801017547497,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000030782749492,
+          -5.1684596102245935e-05
+        ],
+        [
+          -4.5086904614665e-06,
+          0.9999997018254954
+        ],
+        [
+          0.007167315588561104,
+          0.013160563362280948
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0029613001041642398,
+      "diagnosticDeterminant": 1.0000027798664968,
+      "diagnosticFitRMSPixels": 0.006354682734803657
+    },
+    {
+      "caseID": "perturbed_056_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210056,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.0217287095524828,
+      "internalScore": 39.149,
+      "maxRawGridResidualArcsec": 0.019347367050744645,
+      "rmsRawGridResidualArcsec": 0.007497577463053947,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000034504152642,
+          2.22836117595139e-05
+        ],
+        [
+          1.4916384840957676e-05,
+          0.9999738718731468
+        ],
+        [
+          -0.004897006186030227,
+          -0.0026469856587910414
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0012767525005905932,
+      "diagnosticDeterminant": 0.9999773218658672,
+      "diagnosticFitRMSPixels": 0.0030104598461819674
+    },
+    {
+      "caseID": "perturbed_057_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210057,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.02136320035154614,
+      "internalScore": 37.205,
+      "maxRawGridResidualArcsec": 0.018395971519108382,
+      "rmsRawGridResidualArcsec": 0.010178399208119353,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000338739674204,
+          -2.0658693182568706e-05
+        ],
+        [
+          2.68157672972368e-05,
+          0.9999923343301556
+        ],
+        [
+          -0.010089111444325482,
+          0.005085495015558104
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.001183615835684241,
+      "diagnosticDeterminant": 1.000026208591888,
+      "diagnosticFitRMSPixels": 0.003575729326069121
+    },
+    {
+      "caseID": "perturbed_058_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210058,
+      "status": "SOLVED",
+      "validMatches": 37,
+      "internalRMSPixels": 0.021482153881203767,
+      "internalScore": 36.222,
+      "maxRawGridResidualArcsec": 0.024204948110839796,
+      "rmsRawGridResidualArcsec": 0.010973456953809508,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000031823402995,
+          4.2246024954922496e-05
+        ],
+        [
+          -2.4074250765650785e-06,
+          1.0000011899430197
+        ],
+        [
+          0.004681013482694852,
+          -0.010625457596473917
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0024205112267910115,
+      "diagnosticDeterminant": 1.0000043723888101,
+      "diagnosticFitRMSPixels": 0.007287987150008116
+    },
+    {
+      "caseID": "perturbed_059_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210059,
+      "status": "SOLVED",
+      "validMatches": 31,
+      "internalRMSPixels": 0.02193187363263031,
+      "internalScore": 30.335,
+      "maxRawGridResidualArcsec": 0.02091797267820578,
+      "rmsRawGridResidualArcsec": 0.008415602885646242,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.00000832497101,
+          -3.224802896891622e-05
+        ],
+        [
+          -3.0761705914755845e-06,
+          0.9999903882703358
+        ],
+        [
+          0.0020090022261090262,
+          0.013028055894030499
+        ]
+      ],
+      "diagnosticOrientationDegrees": -0.0018476605751733134,
+      "diagnosticDeterminant": 0.9999987130621281,
+      "diagnosticFitRMSPixels": 0.005017042112325724
+    },
+    {
+      "caseID": "perturbed_060_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210060,
+      "status": "SOLVED",
+      "validMatches": 38,
+      "internalRMSPixels": 0.0234036334226461,
+      "internalScore": 37.131,
+      "maxRawGridResidualArcsec": 0.0427837847245471,
+      "rmsRawGridResidualArcsec": 0.01713677910123673,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999861810014092,
+          4.398812148699208e-05
+        ],
+        [
+          2.7245018053011127e-05,
+          0.9999960151415259
+        ],
+        [
+          0.010168856832480835,
+          -0.01320631025435483
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.00252036853725702,
+      "diagnosticDeterminant": 0.9999821949995447,
+      "diagnosticFitRMSPixels": 0.005526004547195562
+    },
+    {
+      "caseID": "perturbed_061_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210061,
+      "status": "SOLVED",
+      "validMatches": 36,
+      "internalRMSPixels": 0.019520947855303877,
+      "internalScore": 35.311,
+      "maxRawGridResidualArcsec": 0.01462996281245558,
+      "rmsRawGridResidualArcsec": 0.006091205197644659,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999995764794448,
+          1.7326789407516897e-05
+        ],
+        [
+          1.0605554699955625e-05,
+          1.0000170549209062
+        ],
+        [
+          -0.001848174390722413,
+          -0.007051731783382937
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0009927523259143673,
+      "diagnosticDeterminant": 1.0000166312093677,
+      "diagnosticFitRMSPixels": 0.004071281917044651
+    },
+    {
+      "caseID": "perturbed_062_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210062,
+      "status": "SOLVED",
+      "validMatches": 35,
+      "internalRMSPixels": 0.022848931683678658,
+      "internalScore": 34.218,
+      "maxRawGridResidualArcsec": 0.02162538755037748,
+      "rmsRawGridResidualArcsec": 0.008205241334731224,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          1.0000012084021455,
+          1.048823734082413e-05
+        ],
+        [
+          4.3816440245537144e-05,
+          0.9999877850765061
+        ],
+        [
+          -0.009003418484711647,
+          -0.0004941891983963713
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.0006009310079723822,
+      "diagnosticDeterminant": 0.9999889930043339,
+      "diagnosticFitRMSPixels": 0.0027841086793681563
+    },
+    {
+      "caseID": "perturbed_063_linear",
+      "cohort": "perturbed",
+      "fieldSeed": 90210063,
+      "status": "SOLVED",
+      "validMatches": 40,
+      "internalRMSPixels": 0.028073389217564478,
+      "internalScore": 38.908,
+      "maxRawGridResidualArcsec": 0.016339933338240367,
+      "rmsRawGridResidualArcsec": 0.00808411345739659,
+      "criteria": {
+        "rawTruth": true,
+        "validMatches": true,
+        "internalRMS": true
+      },
+      "admitted": true,
+      "diagnosticAffineMappingToIndependentTruthPixels": [
+        [
+          0.9999775872149982,
+          7.254490587984862e-06
+        ],
+        [
+          -1.0348000553895483e-05,
+          1.0000159200204506
+        ],
+        [
+          0.00887700886704447,
+          -0.006171079493897121
+        ]
+      ],
+      "diagnosticOrientationDegrees": 0.00041566100932245525,
+      "diagnosticDeterminant": 0.9999935069537061,
+      "diagnosticFitRMSPixels": 0.006563853093962339
+    }
+  ],
+  "findings": [
+    "All128attempts classified with frozencriteria; exceptions and geometric/quality nonadmission retained.",
+    "Twofixed geometries and disjoint independentnoise cohorts; no inheritedfield counted again.",
+    "Affineorientation diagnostics characterize returnedmaps; internal cause remains unproven.",
+    "Exactconditional one-sided Fisher test specified beforedata; interpretation restrictedto these geometries andsensormodel.",
+    "Native return,matches andscores are not substitutes for geometric/quality admission."
+  ],
+  "limitations": [
+    "Two fixed synthetic geometries; effect of this intervention is not a validated population rate or internal root cause.",
+    "Poisson plus independent Gaussian readnoise only;no real masters,noise covariance,CFA,distortion,saturation,gradients orexternalobservationaltruth.",
+    "RawICRS/TAN versusnativecatalogplacement GR modelmismatch retained.",
+    "Fullmatrix/sevenfamilycampaign andworkflowdecision validation remain incomplete.",
+    "Fixed reference seed and two synthetic geometries/catalogs; no blind solution or external observed celestial validation.",
+    "No held-out verification cohort, uncertainty coverage or general probability claim.",
+    "Last matchTrace is internal instrumentation; independent raw grid is primary admission evidence.",
+    "Independent photon/read-noise fields do not establish performance for correlated noise, real distortions, gradients, saturation or sparse fields."
+  ],
+  "artifacts": [
+    {
+      "file": "analyze_astrometry_geometry_comparison_v1.py",
+      "bytes": 7840,
+      "sha256": "79e5edb9bea32a445b9e2f21f49e2b57bc1c21e7d8bb96b51353b612b8b2ae13"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/fields-manifest.json",
+      "bytes": 55126,
+      "sha256": "d18fcf5e38d1307f456964962564599a9ef0cca52ae4e019ba938581ea6e01dc"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/catalog.csv",
+      "bytes": 2372,
+      "sha256": "4b834977dbcad69e8bd75d08ba4187c6d583d176da4dfa7ad69a7a8fac143516"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-000.json",
+      "bytes": 5856012,
+      "sha256": "884051d0a974343bfe1b322c1fff0ba1fd49c0446ef50019f217bf53c3fab5c4"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-001.json",
+      "bytes": 5856836,
+      "sha256": "1521317433484b2c4e23091aa38d2c3e30b64a796cfaac8daac27a643922e770"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-002.json",
+      "bytes": 5856869,
+      "sha256": "9e8094bf755e768e2a5232960f45c0d0111286db04f81da6227fbdeb6fba6861"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-003.json",
+      "bytes": 5857087,
+      "sha256": "f40be75a361b8ab778559e426ffe46ec75fe2c5d3a1ca5a86ece241ec94b162e"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-004.json",
+      "bytes": 5856711,
+      "sha256": "9d3701e5f2cfcbfa8c7c8704587be8535abd599abc5b949c74d3b85acccef0f2"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-005.json",
+      "bytes": 5857283,
+      "sha256": "2210761d318d40420584f6ca70895f49145d2cffaf35a2814f3578a86b873e0f"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-006.json",
+      "bytes": 5856567,
+      "sha256": "066f72b43d6a95c7c754152c4a9a0c1881847d2d0da369c5827a55c29c68a7ad"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-007.json",
+      "bytes": 5857211,
+      "sha256": "1e3eac73dd56e3899301b3056f0b3e73d4430ad60b9ee7310f2bfb4639a10542"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-008.json",
+      "bytes": 5857274,
+      "sha256": "0b40073836b4fa703ad125ae5ac6af4e73055af5a7a6300c53659f30d917ffbd"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-009.json",
+      "bytes": 5856611,
+      "sha256": "e5e6367cc5f423e7b41d1ea33ed27d4ec1ccb1cb5c99c3f11ace7d19d86ee56e"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-010.json",
+      "bytes": 5857009,
+      "sha256": "be0eccd56ef284cdb726afdd5340f16ec33bc3c39376d1579c52c0bd03ce0519"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-011.json",
+      "bytes": 5856736,
+      "sha256": "647c037132c8339f76ab72ec9550c5434ee4c345dca9497dca40cd36c1ecbc19"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-012.json",
+      "bytes": 5856720,
+      "sha256": "97e9efef5857a5440ffab626de6fc6571817f578976505c7a87dff086ab5fd6f"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-013.json",
+      "bytes": 5857002,
+      "sha256": "74b6ba7b08b6908cce5c61703059024883ae9aec763ddb691489cd4ab73872dc"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-014.json",
+      "bytes": 5856905,
+      "sha256": "a89893789f9d98cdcd6cb0159a6603db04fcd43c17957ab76847473300c960ce"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-015.json",
+      "bytes": 5856478,
+      "sha256": "81be5d7eb0785bc45eae5f4a99d559c99b0ddc434850eb92577b26a7fc49a3a3"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-016.json",
+      "bytes": 5857319,
+      "sha256": "41568cc23efb9e4c382ef4c4801fc6383cff90f7ea72acbbddfc48c222de0b03"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-017.json",
+      "bytes": 5856702,
+      "sha256": "9114684becdad234627c9b010375da34a8b6e49d5ddf76625f373ac38e9c4136"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-018.json",
+      "bytes": 5856377,
+      "sha256": "9659304a6087d3a97ebc28b59956993489f377db3f408b987a3e25c5e2da6148"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-019.json",
+      "bytes": 5856611,
+      "sha256": "a13528e55de23262971d9de02b7a15f8f90b27ba94f5c422796e028d3049b021"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-020.json",
+      "bytes": 5857006,
+      "sha256": "3253e9b47237b1192fbc84452ad02de4c9eb8cd7117aa477e4b3b85ed9ef4b77"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-021.json",
+      "bytes": 5856816,
+      "sha256": "7c0d84ddf8184860011f9b86022f153a51bd136196128ef45415c42e85df240e"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-022.json",
+      "bytes": 5856594,
+      "sha256": "6d652b5818d56885d530a38444d3360dc279fedd527af5a34eeb21643b5cb732"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-023.json",
+      "bytes": 5857050,
+      "sha256": "96c700acedb73d63baa6ee2d767f53309e9ef40a38549022cae135a5f62c0f2d"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-024.json",
+      "bytes": 5856276,
+      "sha256": "74999a2ef29322dd031fc85d947950fbb46cd12213a7054c70fe64be0ffeb071"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-025.json",
+      "bytes": 5856713,
+      "sha256": "53ab9797699c4e2e1220481abf9fd8c03ebeea236919d33fce5ccc32ae20aec8"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-026.json",
+      "bytes": 5856728,
+      "sha256": "13a896e65338d112ba5babcf9583151d27d1b5d1bb3e2852bdb3e806f3e0199c"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-027.json",
+      "bytes": 5857127,
+      "sha256": "e3e628263581e5fcb4c27d727a15cb1b34049d56a50067e109a8f5f59a36b37c"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-028.json",
+      "bytes": 5857095,
+      "sha256": "7889b396e19f1d55caf258f21d0efb82d40a28ef59e5a13eaa25b53c9f906600"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-029.json",
+      "bytes": 5857334,
+      "sha256": "9eaec7518c63a40e944ab1103cc9479df5b8ec49f5ba9504ac215bb87c9deab2"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-030.json",
+      "bytes": 5856872,
+      "sha256": "8c35471c860d877c4a321d19d680fb4087eecb9f02d7d8fe937de749f56305e5"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-031.json",
+      "bytes": 5856661,
+      "sha256": "d5b6f2b313d5d5a3911cb008ca7cfce48982b458a6f47a9d4c0b81d51933271c"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-032.json",
+      "bytes": 5855960,
+      "sha256": "e7c6d9fe06361acef771037abb730c07560be193adebf94525f779294da3f901"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-033.json",
+      "bytes": 5857036,
+      "sha256": "4e0b32da9c3114a90e439160463b18e451645f99fc505f5caa05fa7120012a6c"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-034.json",
+      "bytes": 5856645,
+      "sha256": "e9baab0954d627102b8714ce1feeacf9565eb3deb138d573a315db1462af1ad1"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-035.json",
+      "bytes": 5856781,
+      "sha256": "830991695f26f26075f38a081ca23d07d0084134c798384c6e1265e096a130c3"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-036.json",
+      "bytes": 5856479,
+      "sha256": "efefc54f5733fc5ed5e0c96aa8517298850a95897931a407c7e59e5e82a02b06"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-037.json",
+      "bytes": 5856627,
+      "sha256": "60389b43eb0a0f782928150b024a7366eb9fa732decb2b37288bfdf668e2d75e"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-038.json",
+      "bytes": 5856738,
+      "sha256": "d0fab33b48254a1ecc47ddf73b377f38bed7332d9b40432641e6ed70aa45a673"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-039.json",
+      "bytes": 5856788,
+      "sha256": "4d2307d83d46a7a9622dc6565adf80548b2ae182b17ce22d780ddbc89e042e80"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-040.json",
+      "bytes": 5856918,
+      "sha256": "c190e9dd6a015641df84bd03e6538e1e9780a3e9148ad25fe9b0fe131510705e"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-041.json",
+      "bytes": 5856937,
+      "sha256": "16049bc70804df7297800366c9e3bf07fe5ee461588725cff1ba140bc1344e7f"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-042.json",
+      "bytes": 5856983,
+      "sha256": "ae16cd0d8a5e33c6d1ec156a0fff10e0c6861ec0703fa10729d4ba6171ac6ba0"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-043.json",
+      "bytes": 5856434,
+      "sha256": "e2910c8fe406af4f53cc6b6a6d2a277b34fa31831dad49c89a591db4ca1e37d5"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-044.json",
+      "bytes": 5856812,
+      "sha256": "3cea0abba143aa328690ac8152a0214a548ec19bb2c30a6f90fe8d25a64b5866"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-045.json",
+      "bytes": 5857102,
+      "sha256": "378ebed90d67470f880b0e065f9c7b31625e4a0b662cb58c8fce75b147bff7fb"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-046.json",
+      "bytes": 5856791,
+      "sha256": "6ce1ff69a5a625d36b409c22e5c703b5b3ec7d5d47cfb51ca7576429920d7192"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-047.json",
+      "bytes": 5856241,
+      "sha256": "64137d9ff61273ac0725201759dd8e207bb9b71ce0d412d302df13b38fec4cf7"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-048.json",
+      "bytes": 5857375,
+      "sha256": "0987ea346632034362934455d9f0f1d27c8f3ddfa557618a48f669744a252e3c"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-049.json",
+      "bytes": 5857067,
+      "sha256": "321792e8083f05f5aa22211176337048eb4520852b7f195f75bf1452fc5d294e"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-050.json",
+      "bytes": 5857005,
+      "sha256": "0f11aa66936df2c754157b77f9858d4db22f0424d15e0b8db833d49f657e85b6"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-051.json",
+      "bytes": 5856473,
+      "sha256": "602c67197c2e4c4359b2b6017d015041d64eba426bab4d6a1c67cb9a216a1433"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-052.json",
+      "bytes": 5856810,
+      "sha256": "efedbc4ed4fd03c274711095671edcc65016dc36b4255be9e69dfcdbc8445149"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-053.json",
+      "bytes": 5857051,
+      "sha256": "63a12b970942e8ed2aae547338985e99522361f1111626f4847ac81e21fd6aea"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-054.json",
+      "bytes": 5857078,
+      "sha256": "a043c53386b8880b1c07b7a379665b1866a46bbe1ad2b3d018b8b1dd75061f1a"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-055.json",
+      "bytes": 5856348,
+      "sha256": "0613c1a9a60b62759d97bdcf8075bf86edeb9de592e4cc73cf5748e49b5bc555"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-056.json",
+      "bytes": 5857037,
+      "sha256": "952638687593cb94292601e2661ad19a0e9964cde318e83f3bce6c622158b204"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-057.json",
+      "bytes": 5856451,
+      "sha256": "322aa0622218cf0d87a342851da1f1d1b500d0a34b4e5b735af2c7b86c5aae29"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-058.json",
+      "bytes": 5857016,
+      "sha256": "c4780c891562f0ac7c88fc02581cb80c506dda940a6d12b621d5d0cca75da013"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-059.json",
+      "bytes": 5856705,
+      "sha256": "4c69b0ef93e591d85911e86c76d2c6d6f9fd70842baf765153edbe5ffe5a5d2a"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-060.json",
+      "bytes": 5856710,
+      "sha256": "46856421df57e39a6fae4cad6c48819825b7e56db2557b27be935f2f7568602e"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-061.json",
+      "bytes": 5856652,
+      "sha256": "d46b4896d29bb83113e66cc8380d4c68529f3dacacf3ae32468cf2b66dadda1e"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-062.json",
+      "bytes": 5856355,
+      "sha256": "0fccf9927ce8c3faca924dd99400f4948f2592aeb961a31adaf809c33e4c4f75"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/field-063.json",
+      "bytes": 5857455,
+      "sha256": "6bed32a3f5675678b214eb742690d3cf2ef9d39f82b1cbb44fad4ac0bfc9a0c6"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/template.json",
+      "bytes": 5773394,
+      "sha256": "1b569964ef2d6d8261c69e317400a3338073e51e6a173151de76c3367c6671cd"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/perturbed/truth.json",
+      "bytes": 17554,
+      "sha256": "d18422c0b1783261ef2009c79c18c65df0d34e48ca5d966379836215f12fe77b"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/catalog.csv",
+      "bytes": 2413,
+      "sha256": "97fce6bc8942efff00058386f90bbee13e91c4bc21fbf22551e98f3dd6906205"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-000.json",
+      "bytes": 5856651,
+      "sha256": "9e88f08b6d1ec2c06aae2c90cc2245dc6f6c60e2c71b7885988eedee2ec3f4a5"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-001.json",
+      "bytes": 5857062,
+      "sha256": "d2bf6655a0ad7c635b72fb2349b791d9cbedfa8b33c7ea9e89623223c85e006e"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-002.json",
+      "bytes": 5856890,
+      "sha256": "42f6b40140341e374af5f6a5c79525221aa1383e37dbdcd3c1ec5d0110ec4379"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-003.json",
+      "bytes": 5856842,
+      "sha256": "cbf4d39d23e00b09377e48f0ffc5a94088b125069fb1a7b3cb0a677262f09066"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-004.json",
+      "bytes": 5857243,
+      "sha256": "c5ce43686aca3a0187d4faa874a83bcaadf9904c25405df3a46641e1cd0a1d97"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-005.json",
+      "bytes": 5856424,
+      "sha256": "29c263cad2d7741196b8a8ebbe3925ba6b45ccf01f7cf6853f220c0024da15bc"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-006.json",
+      "bytes": 5856544,
+      "sha256": "bfb54eae50f080182d1c0c2c35d1837cc935dc62f85f4abf82d5b6bdf172a822"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-007.json",
+      "bytes": 5856857,
+      "sha256": "a12b4d98044db2e9b0e3f43f43039b66602c1101c67ca31504b9a593ab62cedc"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-008.json",
+      "bytes": 5856662,
+      "sha256": "ae3e197d1753b0169aa2379161591a782bbdd84afb67c7899b2c2cc960e659da"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-009.json",
+      "bytes": 5856564,
+      "sha256": "fcec83b87dcf3214ae5c57783ae140a603d41edb96615de36e05eb8915cb2709"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-010.json",
+      "bytes": 5856612,
+      "sha256": "2ef90233980449b103160d40dd33ce109525b410e954e69bf03e0b1edc0e105b"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-011.json",
+      "bytes": 5856796,
+      "sha256": "ca76df056d051018b65f48230ff2ecb106dcc13897b8d9b88393c161c683bf80"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-012.json",
+      "bytes": 5856878,
+      "sha256": "837bcdf118e6ee78beb1a262dc087fa938ce73a35dd4306862aced2749b62631"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-013.json",
+      "bytes": 5857028,
+      "sha256": "86b36b8524eed8e5f117948247b09d3588c71ae330544ecb38c3477bee978e4b"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-014.json",
+      "bytes": 5856706,
+      "sha256": "f53c45132ab643dbb160b27788465c998216b66095a2e133430b06e787d718de"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-015.json",
+      "bytes": 5856552,
+      "sha256": "c2267e18922bb736636ffe6cdbbe3c78695546d4e3e5fb318bad1657005c8b22"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-016.json",
+      "bytes": 5856762,
+      "sha256": "40427252519bea3dfa96e2f21b3d7aa832c9168cb4af25bdb878feb89b28e95c"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-017.json",
+      "bytes": 5856470,
+      "sha256": "a0a132583d548fd46bde194a593f99c3681746277e8f8327e775c555e90c0b23"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-018.json",
+      "bytes": 5856465,
+      "sha256": "828d495f63043b12bad1750e1439eedc7547da4a0a2c232b70487c0f46ded07f"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-019.json",
+      "bytes": 5857065,
+      "sha256": "e933aff04bd2fee98240104911674fc427786f21b26082272fc02354e359db8d"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-020.json",
+      "bytes": 5856280,
+      "sha256": "6969c4b2c55ab126630c8532fbd2e866d2b8b5c18793d015f5e9d810bd0a6774"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-021.json",
+      "bytes": 5857263,
+      "sha256": "48e890299bdfe8cfaccdd2dc54ec44e04795bac424fbaf39c9c21b84711e1e1b"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-022.json",
+      "bytes": 5856611,
+      "sha256": "5d29980a019c061892a45a7e00d94dabc177e13445ab2acf3450a09ceb8f147a"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-023.json",
+      "bytes": 5856782,
+      "sha256": "0115198c16c139f60069130b77cfbeca684a350d0dc3e5be435cfbcf15f94086"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-024.json",
+      "bytes": 5856671,
+      "sha256": "d90bc2de3eedd01051ce7b61cdba36f41bfba790c00c381722fb3cccff2197ea"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-025.json",
+      "bytes": 5856775,
+      "sha256": "2c4f115b762048f80ce5c6c88336133768b874563903c4a49bc4317523718949"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-026.json",
+      "bytes": 5856677,
+      "sha256": "e97935a97466e63f2a729efd7088243884742a53029a9761e94134555b60c0b5"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-027.json",
+      "bytes": 5857206,
+      "sha256": "bc4536d7474d13865aec27548e19ce59a311ed7c98b7a014ebfa927afb3ecc34"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-028.json",
+      "bytes": 5857014,
+      "sha256": "d761e68b0baec576cbe3d22c71e6de8728d292a479d792ea34e49e3c7b82d27a"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-029.json",
+      "bytes": 5857324,
+      "sha256": "bb5e336b75729727c2c5b5b4186c6a9e28194d08362ba820d7b35376eb6e3f48"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-030.json",
+      "bytes": 5857009,
+      "sha256": "e33ba89b29a3783d6f2a6170d8c5c0f0e4b10c6929f938e395e5b0572f73e812"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-031.json",
+      "bytes": 5856351,
+      "sha256": "391b986b4df96cb1c2f7d805880ce5c80df6feae43a815b74d248b9d62f22931"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-032.json",
+      "bytes": 5856399,
+      "sha256": "145c2991e807661aea3fc607f41d7a27b99aaa5e35d83dc6c7bee2269778f8e0"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-033.json",
+      "bytes": 5856573,
+      "sha256": "9b6660c9769ea97050c3c5ef91711491213ac891e14d3ee0148c67751aa1a322"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-034.json",
+      "bytes": 5856555,
+      "sha256": "8b4dea60e994a07c22c472679fda91bfc1fd9e27975a2c82f6a75ed1eab119c4"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-035.json",
+      "bytes": 5857069,
+      "sha256": "dfa4065b9f563efd3354bf8b4c5b51edf97f416e1b751b149b53617b35f52447"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-036.json",
+      "bytes": 5856806,
+      "sha256": "1b2eba9523079c969f06a89079f02daf481021bb013dd09160688bd2158e3556"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-037.json",
+      "bytes": 5857261,
+      "sha256": "61a7eb79282c95c27300f5cef5708cea2fd8ebb21442d07b578f0a4f79ce8926"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-038.json",
+      "bytes": 5856881,
+      "sha256": "409f5a32a6db94859b20893a8eb4b81b40e135ec8a630d1ecabf2b1829076ee3"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-039.json",
+      "bytes": 5856474,
+      "sha256": "8122d1a6ab3acc749118fd1a4b9b3eddb6d954c333c8567074e2e425e706521d"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-040.json",
+      "bytes": 5856089,
+      "sha256": "b7f11c10e32030eea2d8063269acac5f833e609e6413b0d2f1a5055161ec62da"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-041.json",
+      "bytes": 5857222,
+      "sha256": "c0f6ea54ac4579ca362052aa5c8899b11c2f11ee422b9b44eeebb7797d311109"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-042.json",
+      "bytes": 5856793,
+      "sha256": "88c3bd91242f3523b16dc2da8f79527f02a9452af87e2caee06a8c77e41df7da"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-043.json",
+      "bytes": 5857170,
+      "sha256": "9b8017e770f1f0589af8044c9ad9f75446bc13fbf58a617ac511e882c5e4c256"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-044.json",
+      "bytes": 5856840,
+      "sha256": "e58e56851003d03c1a77f0e4ac481de53bae7b403005eb2810a3f70e5962ea28"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-045.json",
+      "bytes": 5857206,
+      "sha256": "68fde1466926b0d324719eb6c6f01a9dc0525947490949555d5e51f8bb316d43"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-046.json",
+      "bytes": 5856820,
+      "sha256": "838a8c940f4ec0cf9451694f039a3889e169cfc0dec1869cd37b8cc16a042431"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-047.json",
+      "bytes": 5857204,
+      "sha256": "f1a7eaeb9c653f90cc5b1222f7248388729e1a60568c5e682863366e43ec577d"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-048.json",
+      "bytes": 5856115,
+      "sha256": "62afbb33574ec9b8291975b932b4b5d86005b8171c9b8e1b07d0c6363885d46e"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-049.json",
+      "bytes": 5856656,
+      "sha256": "93723be32f57133bef6079bd1067808d5a5eabd9b0e24a241989f2d82e9037f1"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-050.json",
+      "bytes": 5856774,
+      "sha256": "fce0b3ba59675a9fcf276fea4651537d68c6a0921c430cd328bdd801ee161ab7"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-051.json",
+      "bytes": 5856753,
+      "sha256": "2550600e4f88f1de6828f1690939f80128980e5bb8a4a3ae5650b67cbf0bc9cf"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-052.json",
+      "bytes": 5856883,
+      "sha256": "4d3e9ccaa411f16d6415c587919d8131a7b6ff119e8861f24f619864aeb99178"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-053.json",
+      "bytes": 5857143,
+      "sha256": "d327fdf7cc96cc560142265a1655baf007a7296fdce9e209cce61a0313f33e07"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-054.json",
+      "bytes": 5856999,
+      "sha256": "7312ac941c516d9d568bd29ee1127b31f69208bcf164918f4efbe09fe6d052bf"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-055.json",
+      "bytes": 5857047,
+      "sha256": "446b132077fb70d01908f6ccea39c9ff6b629d975341195937611d54d81bc515"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-056.json",
+      "bytes": 5856745,
+      "sha256": "0a2e3f58519ebbbeba2fe641377711e6ccfa1870f36588a0a3fae89d2d8d4a2f"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-057.json",
+      "bytes": 5856296,
+      "sha256": "d842e3ba1d488c6d9d30057145aa6712e1e91c4cb3b20faa0f7a6411a56b72b1"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-058.json",
+      "bytes": 5856842,
+      "sha256": "10609a4436ceb67ec59497958d9a9bef3bf369e91af60cac4fd63454f6f502ca"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-059.json",
+      "bytes": 5856881,
+      "sha256": "c97c73b64300268bafa602df4e31cf75e636ae5d7eca9019ec12e37106f329a0"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-060.json",
+      "bytes": 5857040,
+      "sha256": "fd94a47568c55cf2a4b84326dda31b6ffe5f2872665833244645034cff030d39"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-061.json",
+      "bytes": 5857103,
+      "sha256": "39b99abd2e288664b555e47813e92d63c8a6a6b3f5d459459e231e1a624b0190"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-062.json",
+      "bytes": 5856525,
+      "sha256": "a6628253dc0f1de925cf329f0ca9376165084ce73037bf0bbf9a8c4bcbce0a88"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/field-063.json",
+      "bytes": 5856997,
+      "sha256": "02fa68f5246c045b3d48e1ae7f82f49071cc6bd9cb8b23abde66c36a35b0302c"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/template.json",
+      "bytes": 5773327,
+      "sha256": "a5af06030b1f7f15e9e49ce3c420a6b944dcdd98720c7678f686fa7cdbe1ee84"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/regular/truth.json",
+      "bytes": 16611,
+      "sha256": "890f351ab86affabf12a8061f21bc777063f195466fbc91179ef3fb7446d380f"
+    },
+    {
+      "file": "astrometry-geometry-comparison-inputs-v1/Verifica-rigenerazione-confronto-geometrie-v1.json",
+      "bytes": 298,
+      "sha256": "ce1e9d02526fcde213b2021c27e092ae67e6cd9bda58407372dc5513c8e49137"
+    },
+    {
+      "file": "astrometry-geometry-comparison-protocol-v1/Protocollo-astrometria-confronto-geometrie-v1.json",
+      "bytes": 7190,
+      "sha256": "fee25c720d7299a69545788bba6d14071e9e620c06620fa66a0cf3ae82f7ece5"
+    },
+    {
+      "file": "astrometry-positive-pilot-inputs-v1/catalog.csv",
+      "bytes": 2413,
+      "sha256": "97fce6bc8942efff00058386f90bbee13e91c4bc21fbf22551e98f3dd6906205"
+    },
+    {
+      "file": "astrometry-positive-pilot-inputs-v1/ideal-field.fits",
+      "bytes": 1054080,
+      "sha256": "dc41e01859acf027626068310234b8441bf2c0c28cda525324ffb1ea8e43e2cb"
+    },
+    {
+      "file": "astrometry-positive-pilot-inputs-v1/pixels.json",
+      "bytes": 5773327,
+      "sha256": "a5af06030b1f7f15e9e49ce3c420a6b944dcdd98720c7678f686fa7cdbe1ee84"
+    },
+    {
+      "file": "astrometry-positive-pilot-inputs-v1/sample-transmission.json",
+      "bytes": 514,
+      "sha256": "1b9322d12438008c23fd25178cd07a5dbb5ec0686a02d3c32cb591125ca6630f"
+    },
+    {
+      "file": "astrometry-positive-pilot-inputs-v1/truth.json",
+      "bytes": 17337,
+      "sha256": "06c7e822bb34be048d8e4252c96bf3f3074a08e8a30144b26b61269c73ff358a"
+    },
+    {
+      "file": "astrometry_geometry_comparison_native_v1.js",
+      "bytes": 4429,
+      "sha256": "1b0ffdc8b6ef65b431b45cbced6ff90e6b5a9b6fb58d2f7264ddd7cba308da2e"
+    },
+    {
+      "file": "astrometry_geometry_comparison_parsecheck_v1.js",
+      "bytes": 4261,
+      "sha256": "e7e635f0dadcf959ab59f9b1cf94f3a4d11d45b1ee25a11593a61c900dae9671"
+    },
+    {
+      "file": "generate_astrometry_geometry_comparison_v1.py",
+      "bytes": 4517,
+      "sha256": "6037dc05b4fbccd103f89c61cdaf8655bf10bde498806d1019b5e45302860029"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/launch.json",
+      "bytes": 2836,
+      "sha256": "f82acb3e4dff9654cbbcd99e6b070b265df443b1c98c63ca282202ba97c24bc5"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_000-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "a874fd69e1328ebf39f22ec0421e83f58e7a56819719a1f400070cca73bbf79e"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_001-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "fabd75cbc0faa83beb8bad2c3c7c6c8f655c3228f212cd0e21e5c0eb84389608"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_002-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "c4d50d46b02ddf652622c90528d8f02c5eb2a1c5016480bd93b544d828fd7a27"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_003-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "1bbc9685b20f503a086f89ad7d43250d79c9f102ebead816f6099346db3daff0"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_004-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "3fa314f6ee131e8f91ca0ef85538a28f2c37e5c905b656e0067cbff47ee5f063"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_005-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "5f82ee1d5e7f8d77ea344b5b9392dfe98d0e252f5318b0881fc50a99f238362f"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_006-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "d611016f2801e9856a76d73215caeb4e4a774f58a67eb54f34890860b469a4b3"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_007-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "a79c35445d06c6011dd67ed4ea12e7967a96ac7960e0a8f904a6ca32211064b6"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_008-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "4d45fe813f25e6b2b8c753ca8f852b3611e4f1d9c5e2028f9721686edde78f1b"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_009-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "27bdad4a1b47a853d7f3620dbe64908e4be2cac32a79186bda62ec2d7178481d"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_010-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "54868d6e2c56ce8a224b98693c86e2317a82c2c172217c78818e4b71991b85ae"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_011-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "8b72e07e382c958e8639405bd6b88ba88fbcb2779163b597cf767503b56fe5fd"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_012-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "77d13dbd4885b44a7fde686e5432610173ae2a622fcc855ae59689297ab1c167"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_013-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "08f6a74c5d2d8cbca5271a68f1162db3631f3fd55d65735622afd3a16f870dcb"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_014-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "d02f8beb3853e447d0d24e403c10fbefdf05022c603189f06c978324a36d40ac"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_015-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "67605f2e060c1321fa34fbcf8b3f9e8443a2d2fac9203ce3fb55f89abfb3e828"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_016-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "060c5f98ba335335a8e7cb2e9fad43971df34618219e97f8683dc3ff344bd6aa"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_017-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "72b37cd840dc60a26d8b36b339a4fe5d208dab479ec7f305143d709fa18275f9"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_018-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "f1f79c58b4b3b0a81d5d60a65c28705083282c9766d4239969fe77da26019c37"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_019-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "6ffdb14bd1872087b15d01704807bb0149bbaa7791e533f387f5c2a7fbf62d9d"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_020-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "fdd128aa9261778c4b0d3cda798deeaaab34a096f4e0dc2452ec3f4f19dcdacd"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_021-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "2be633cc97cc7e546a761f5fe5ad2c0fd44254df72a08c08e5e3c7e37b608675"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_022-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "a5191b5e2b707bd89697969d2662bdbde8c4fcdb2e1c3b1fc3891cf983f2e2f1"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_023-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "ab41cd8a6c2c4731ab55ff577651bfc8b86f610484bd790e05bced73436de40c"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_024-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "d9e3c2397d0d73d61f656bd8fe5f634848490873aad2844fe0ebbdc171346b2d"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_025-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "1bb9126c06c5d9cb482a49ec96b32e67cba1736614fc67d092509d238f697095"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_026-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "0a3bc174fb70ca4d06fe718c0e866d30d4523416db46cf925385893cb688d674"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_027-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "6e90f7ffd32942df4f61ad42766d695842dbe5ed80c6fb67f306f3a0a5c6e515"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_028-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "7f58845dfc77b236f160d4bc4a93ca4a0deb8a5337706506c44278b7e7c3087b"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_029-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "f7cb2adde17ad004c4ab4b797ade1d56c57c6b9b1eb6d397ca4cc2180e9c1f3a"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_030-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "e5ce11e5b7bb7e3ce38e955e8e14955a5793641e4977fa1e21d25e1b90bc79a6"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_031-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "fd76638cb6feb3503939e7e462db44e6290932f9432f88eff052f0a86f2a7af1"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_032-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "522549971e28dfcd47c6ddeaa9a5c26f36a4642b7497b638ed2fbd04db87862b"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_033-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "c3ff972b569b3cc162467429c2e473351aefe45d8dce8677bfcd975452847916"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_034-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "6d567849b813c044657d3d26597df6746f509cdda44cbbeed23b4bf999565118"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_035-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "2297adbd5fdcd63f33c2e7dc0d9526cfe49259ef9988cc16d61016826fb7f76d"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_036-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "393cdcab6ffc43931a5f6d2fa5ea57ac04245b106d5b474224ed7a1b9fd59d1f"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_037-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "6752ec0b3782d937a3dc0fedeb3b1c2c4e52b59acef7958c329250e557400e82"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_038-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "8be925f7c2900c3e0c3d2813b87a312a459964f32102931099b4c5c45a318dc7"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_039-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "38c2a932d9d2ee3b88904371313bbf0bdf156d9a467dd22fe14324aee28b8638"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_040-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "24f722d388fce5040452a7256d5ac41772f712373af85ee3e44af64917ad71aa"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_041-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "d7eaf8521b32fdb7add070ce99da8f858d8fc03f19d792873e583fa38e56f235"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_042-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "565b6f6145f448819eea1c77b55bd6b6eacd1944292c6c3bc9300fe70a0bfa79"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_043-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "f723df7f549cae60e0bc6bd59daf1f1ee0c1ea928f5826113c53793f9f9992be"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_044-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "f99c764965169d25e63a955c45bef44edfed6b204150c753839ecb341dfd44a6"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_045-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "d17f4ddaeb6949fc35798e0ba9758c63af9377e3ec9e5c07c46d4ab8991c8057"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_046-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "dd23b5a0334a2e4aa37dbd316ffb765038c69e044b6168ba240bf7b1a066b8b4"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_047-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "775da7a7087c6c21e6a59a7b1bb749619a200e356a6c72231ba32532dd01d987"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_048-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "b121f3f8758e6f1b7c2a837535a4d8c59e4897895f5b47ce88f8432050273b56"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_049-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "d89eec2d4bb3ee86f447c55a606ed050ae3530369b238ed4d644affc864ff7a0"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_050-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "669c1604d1c35c8990864d8d781c93b287a7dd76f62050f1ba3d5fd22dd25afc"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_051-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "e3a9ed902871c89658bbfc362e2bbcb7e9a34a56eac9e28064b25ed7bd1032dc"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_052-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "7bc8405643a2f441c2fb426e5d736b0c0ba284af02fdd470b328d4e2346c7b32"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_053-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "9f364ec4a833a2eaf45d7ee275c16ca5902c27890eec3419d6b62a81166b74e6"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_054-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "4bcbdc720025032de495624af862b9e30ecf1e3dd74ee60beaf95237c04846b3"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_055-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "7ed341e27b1ba4af4e14f3e8007515c6613542f33c30c61f7d1601b3d3307769"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_056-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "0a69a4c7578acd32539ca805e2ddb15454834fe6ea82e72e1fa8cabbb933bb8c"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_057-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "9721c8297589322007438faeca802de96ecefbd9b62a8a7db6dce3d7befb3a3f"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_058-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "7acd98c7676389460dd7cc999d00683c91d2854be3a76db096f6191f8f6987db"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_059-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "b157156ead5b575d1f5b5bc4d91c0f00dbd50f4ebc4ce681485ec1bdb739ee70"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_060-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "8886d84bff89cb205fcba9bf8f70763ade8a77096e6862102ce741ec14319b47"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_061-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "b0cee5aa93c3a52d12896c4c0efadf099df29803b1c642970cfdf053bad3e283"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_062-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "38133390039e1021d4a710e8f0f0d320f4b72614235d49956cfb94ad63a50f48"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/perturbed_063-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "931e54c3b3bfb61be4b225ff37a76dbb8952b4d8feaedd63680758dc7a53cc50"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/probe.js",
+      "bytes": 4569,
+      "sha256": "93e5c2ea2d8b7ab060c8c8b5ab7e3d9010b58ce1f89e93d9868f18de01483985"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/receipt.json",
+      "bytes": 1586389,
+      "sha256": "e96b7097eadd4bf8a9a16db398e2bd4651f379331bd379d6867dd951d5778b8a"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_000-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "95380c0dd49177b99b35af4000cfe494c5e855174d81ca620ecd9d8f4058dde6"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_001-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "1dedb59f29dcf10732807651a8c662480c785b5f6d2bba90f7a62759cae9d866"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_002-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "17eb1fbcba8cf493a99cec1029aca3e10f5235af7c2adc13031ab32219e41bec"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_003-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "11e20212ecfe718b0f051fa3ea5da13fbb3c3563e114d5a26234f12cd59753b5"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_004-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "a91676605f0d8fb0057ce33e5f5be36e0d626fc0218c8a9caf491d43c5e58aab"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_005-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "6fa4e79b3ca6333236016c375264626ac74b3a7bc75bc88b4994224e68c5077c"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_006-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "e2fa4d05e4ee2f260a773f2e0a7b9b96f7bb9c0c7e8514b8686d9ba57badee3d"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_007-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "1a02c2aac9da65359d236aeae8b2aaae82b52798329b8bcb803fcc720b6d7827"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_008-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "0823b53ff6670d690b78426442525af2424739481818839b5adab34e35951fb1"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_009-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "17df34dae3b0627a3ff1a85ded7498ba38e951a1420e0c923ab46eebb15d456c"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_010-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "2a4cd8c54111c666915743a586aab5470a049ce89b4d2512e12a68812da04220"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_011-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "bd4aa15a646dce3906ecb85ca4ae14fabf4648a017c3be0773856569b670ec4a"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_012-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "f64bb6c0436eb002b5e2840cafbf2691cec2e1fef9eae1164d411540496c832f"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_013-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "3e95a36b6ddebb94c4506900ff875056f2be12e5b3b10a47090beb9763f78556"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_014-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "1723fc88d5a4ce41d2fb8fa610ded55ab84dd9c1f88f61d9f07a4b7ffab2b907"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_015-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "4794eff805ac82d5325967113e04079dc103117c15cdcfa4ffd226c9672f6b47"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_016-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "3f75ab3d2f82c12537a2ef683151d99e95bdcd1c645cf2a1693771bd078c224e"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_017-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "12378319d6051fdf53d30d507fbad397175a2d87b0727323e1f0e764702643d4"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_018-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "e18d66e1a7ae706117ee710d4954f8cdb936048a113e6ee28745ed6a34cf8920"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_019-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "6ac0755f5eb492b9a83df8b90db760c092621268cf03a0d8a3bba3b2225a344d"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_020-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "81ab712a2b2fb5576f870af4e29a59446eff982b19e45612023efebd5ce6e113"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_021-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "032dd964abfd370190a57ef7a9130babd3e34efc508bd89d75e74ab3ecb86312"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_022-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "5a91f217a07b47293a9a238819c6d8576c7649014cac55d48faa8942593aaaba"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_023-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "675dc9df1c17c1e12d604a48eb59d822356fcd27c62061aea5cdd15e584c31d6"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_024-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "cc40eb77c95ac374c5e33e085bd35002fc881b4b4fcfd16fc31bed16ff8fee1e"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_025-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "098ecc98f836fa2aaa33c892c1300b8b23595e9fbd2377440e8554e28f3dcabb"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_026-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "97d680d14e0dc66934dad5cc4135f3c22a00bfad4a539461f1067d4894dd86a5"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_027-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "8af52a4466633cce2e563534d4606dfc1f21cbd3f767e955f0df6086e96f16a4"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_028-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "7de93c5775a1a523d7cf156d8829541488aba0a9443285d71163cd9d9dd2f0c4"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_029-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "687caf1c491b11f0c8e5599777fdb910cd5d17426f11a850725facadcc6aec4c"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_030-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "ac67c0137db82c5d4a6bada5629b0cb987e9cec1eb7905730ee31dbcbf90ba94"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_031-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "d36ea06c5fe16613cc7370c58c7b9bf066d9f786d2e73a026cca77ccf675ae81"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_032-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "fc2a65e8452dac2392f6ff03479b20e64f09fadf02efad1d879aef1224921e02"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_033-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "795ed32dc1287e5cf27037a7db0ede0b6ab348439df9077217839d15f2bb4ef7"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_034-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "b4bd3a9d1f8e2b5ab7eeb58cac530a50c7be20b47d1963fded4fd1583f34209f"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_035-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "d2d2da89d81dcc3d827a318ff56ba0e2ed1664fc0bb5dc6bbf3bf524910f4cda"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_036-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "a3ed5991c70daedd83c42803bcfcf34033de49e11225f7040b22040fc6004ae7"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_037-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "91f9dfa836497abcca13c206b53136ceef7d8923b9aac713cb7cd46ca3c564cb"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_038-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "fa194cf373c328eaa246d8fe748660164ae4f69ddc78e2e03df5349b3723caf3"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_039-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "ef3db62c9877623945f8c4389597edfe2d776ae68c52cc3d3446fb3f9f77205f"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_040-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "4a8f5debd8052af9756a6d7ed1bc3237b683424a61766737424f4e9be5b6f7fd"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_041-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "4059edc79546ef29dd1e672225a19a44775175bad05d0933c0324b2dcb5a4fae"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_042-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "0c67cfda1fa00f5820337f9246ecfa4716d3b04acae996d0774c921bb6484c9a"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_043-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "fe86b53d5c073988f691b34bc1ab011e4a55408fabd1f42fa48283371c7c2520"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_044-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "ba0a87a54cae3e65d804df047e338171ee0a371fc8a96af19a58821c81488f25"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_045-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "59a03798d7e5975b9f8168166c12648b323d6c4cd98a8ae4d4d743f4b3ec3907"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_046-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "1dd8f32b5ceab49ac7799a35602ba822492da88e2141e984938044ab53a23a17"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_047-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "633393145799041a9cfeecae30bfa1b6bf27d1283f636e720139309f0510be58"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_048-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "77a7ca0f4a97a98dbc0879917f23c512d4e1183823b1b07b814acaf835ca1b1a"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_049-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "8ba06e614d7d59014335201113999f3af5b70927a96381aa91034caf6a510b42"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_050-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "2833f97e15a05009c25a5eaf6979fb5a5dbebeb84998f0bb66a47cdcccb8c118"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_051-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "14decfd3dff6bbb9ff30b76a81b222bb70d24941f0777b85eae67f2e39fd94d6"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_052-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "cebc9d0dab6cd554a2a7a4ecce1188ee83a8cc2f559e9ce93df2b451cec2d9ed"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_053-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "4f7ba46e22f5614016da7d17435a19039148db0c5430b6ae374de2419a7e4ca2"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_054-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "921ce80c870974f9a72034aa121c509f9667bbc7aa46149ae249aedbcd054cfa"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_055-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "1580533171ff9ed42d0de540bb9c44eb5cad71e14dd266ad67a59896fe1b788e"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_057-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "c1ce00f338246bdd049462fe7a49622c4a006a2928b45de46b59d23112e07342"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_058-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "4ea2da5d52b202f8f8f77372bf368c47b0575ecec85901b8061a3deca7bc56a2"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_059-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "f7d5947299bca160173c4751cf8cf8ab9f11940ad91544d3c62708e872fc9367"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_060-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "d27caeaa6c48609f295cc6358a5396149068715a8c5cf894aa53fac4f00b9fe3"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_061-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "51c232dc52777d1ec4142b73fe019c6ba3b5acace28dcf2aeeceda9e6ad59c89"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_062-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "5141b91e46fff56cdc63be400b612289c1024d0a3d711462b04e73223a17800b"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/regular_063-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "e346c0ef4b3cd042e0ad48c066a48615cbfc85eaf786da2ce16c46bacb816598"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/sources/include/pjsr/astrometry/AstrometricMetadata.js",
+      "bytes": 84885,
+      "sha256": "f17828e28adae24179a942a33c3b539aee9e3143f4f921e6ac1ee62287324c06"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/sources/include/pjsr/astrometry/AstronomicalCatalogs.js",
+      "bytes": 166146,
+      "sha256": "cbc26a79f26a63bda25b2eca10ec07d490959750cd225492c971f6d1ccf665ce"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/sources/include/pjsr/astrometry/CatalogDownloaderDialog.js",
+      "bytes": 17871,
+      "sha256": "7ee745a1a1a4ab67d8ada9b4917b2e5255838ba3a4292f72f291e240c20036a3"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/sources/include/pjsr/astrometry/DMath.js",
+      "bytes": 5466,
+      "sha256": "a6a52f98e26ac58738dde0550762cc06ff3e6a5a7b5dc616831b0e183658642f"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/sources/include/pjsr/astrometry/ProjectionConfigurationDialog.js",
+      "bytes": 4942,
+      "sha256": "f06dd93b0e367d5b624e86bd1e130d1984321cb73fe3783f9f74eeebc078b353"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/sources/include/pjsr/astrometry/Projections.js",
+      "bytes": 24159,
+      "sha256": "a995f094abcd800f38276747c7da7fd3f00ba2dcdd8838844e58539d38e0bc31"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/sources/include/pjsr/astrometry/SearchCoordinatesDialog.js",
+      "bytes": 22266,
+      "sha256": "ed4fd119828941ff8dad1c819d0f8103196b8ad7c801936d4794fca5603e19dc"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/sources/include/pjsr/astrometry/UtilityControls.js",
+      "bytes": 16429,
+      "sha256": "0fba71e154c1cae3204859887fc4b4db5b86ab8f5cfb397f4019851ad201bbd8"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/sources/include/pjsr/astrometry/VizierMirrorDialog.js",
+      "bytes": 6113,
+      "sha256": "3a795b5de5e175287fa8f9ec1bae7219447e12c455ffd5260fe2c410a677ad39"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/sources/include/pjsr/controls/DateTimeEditor.js",
+      "bytes": 9537,
+      "sha256": "9202d412cfc433874a80df16264be5f7a126561d41f8737b1fe6afcf3b49f864"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/sources/include/pjsr/controls/GeodeticCoordinatesEditor.js",
+      "bytes": 11901,
+      "sha256": "b7cbd6ecb4a2c9bd6d3cd49ef1f5b3f3a553ac8beffa1d46248720c19cfd2279"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/sources/include/pjsr/controls/SimpleColorDialog.js",
+      "bytes": 7666,
+      "sha256": "5cf83ca22b66c7474bafe3c67d523619b1ae4fc205a0916925b4d1dbfc7c2e69"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/sources/include/pjsr/utility/PersistentObject.js",
+      "bytes": 8838,
+      "sha256": "23fbb88a7b7a700f1ec31e6f0a2e055b5acee02c086642edffb37910a3a60203"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/sources/src/scripts/ImageSolver/ImageSolver.js",
+      "bytes": 7152,
+      "sha256": "50c587378c8c204974f0791072d39eb0c7e453ce3f742f79fcb82383c84a27c7"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/sources/src/scripts/ImageSolver/ImageSolverDialog.js",
+      "bytes": 104746,
+      "sha256": "c6fecff6cdb48e85c43b5f1cf04728328cb8ed4cd23ec1f7b4f0c48869015d25"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/sources/src/scripts/ImageSolver/ImageSolverEngine.js",
+      "bytes": 70381,
+      "sha256": "9ec0c2e0a25f7a04dcaddd347eff58b9fc711d3df5d6b012406ccba9e283b7e0"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/stars-reference.csv",
+      "bytes": 977,
+      "sha256": "6e9c489f1b68f4c5fecff81b7e0b7caca99011cc2fa05186f68fe8c87e7638ca"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/stars-target.csv",
+      "bytes": 1114,
+      "sha256": "1b17b0fb2219a6de2514e57f6c09f62c2ad4fade2a9451f7aac35aa9112faf32"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/stderr.log",
+      "bytes": 534,
+      "sha256": "136a31a18b8de09524a5fb2c44b6904e1f937adc60155cac15f800439ba76966"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "pi-astrometry-geometry-comparison-20261013-v1/terminal.json",
+      "bytes": 38,
+      "sha256": "c4a2acdc83b0ab2d7eb74f70be3cafa2e2f0b82a34b2d4e0a869faf60c11f973"
+    }
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "modelWeightsUpdated": false
+}

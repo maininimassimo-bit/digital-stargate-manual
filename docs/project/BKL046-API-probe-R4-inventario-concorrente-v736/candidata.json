@@ -1,0 +1,30 @@
+{
+  "baseSha256": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335",
+  "candidateSha256": "f6cdfb983ba09d905e9dd57e9f01d159f45a07822d1e7b556cdaf636ff0a5a2a",
+  "maxFreshPairs": 3,
+  "delayMs": 50,
+  "cases": [
+    {
+      "case": "first_match",
+      "attempts": 1,
+      "refusal": null
+    },
+    {
+      "case": "recover_on_second",
+      "attempts": 2,
+      "refusal": null
+    },
+    {
+      "case": "all_mismatch",
+      "attempts": 3,
+      "refusal": "PROCESS_INVENTORIES_DIFFER"
+    },
+    {
+      "case": "coverage_failure",
+      "attempts": 1,
+      "refusal": "INSUFFICIENT_PROCESS_COVERAGE"
+    }
+  ],
+  "installed": false,
+  "nativeAdmissionRequested": false
+}

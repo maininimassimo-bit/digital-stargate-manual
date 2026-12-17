@@ -1,0 +1,50 @@
+{
+  "admissionRequested": false,
+  "associationsSha256": "5ca12ee01675b050e6d514f6855755a8f9c3c67a62a06d5fdf789e6f76c8fa21",
+  "authenticatedExternalAttestations": false,
+  "checkedPhysicalPauses": 48,
+  "checkedXisf": 288,
+  "evidenceSha256": "a7aef42f56a35ed24d92142bc9eadd7a41f534a6dbb6f460df338ae667620461",
+  "fixtureOnly": true,
+  "maxPauseIntervalWidthMs": 0.04,
+  "monitorRecords": [
+    {
+      "bytes": 49156,
+      "file": "session-1-monitor.original",
+      "sha256": "eacf59dbe3581c47f4b5df0461375850ce688f82ed7b9e50da35c74033e098f9"
+    },
+    {
+      "bytes": 49156,
+      "file": "session-2-monitor.original",
+      "sha256": "9d86d497ce446de1833b7cfbd2d8550bd503ff22570ab4d1b4ad95be569e5166"
+    }
+  ],
+  "productionQualified": false,
+  "refusals": {
+    "central_pause_on_limit": "F06_CHAIN_PHYSICAL_PAUSE",
+    "monitor_bytes_altered": "SOURCE_HASH"
+  },
+  "rosterSha256": "19de610a4a0ce8e9e785bf09089d729a62102e01b19f7b4381fc18451f688fbb",
+  "schema": "BKL051_F06_CHAIN_REVIEW_288_V1",
+  "sourceRefusals": {
+    "different_anchor": "F06_MONITOR_ANCHOR_MISMATCH",
+    "different_configuration": "F06_MONITOR_CONFIGURATION_PIN",
+    "different_edge": "F06_MONITOR_EVENT_MISMATCH",
+    "missing_event": "F06_MONITOR_EVENT_COUNT"
+  },
+  "sourceSessions": [
+    {
+      "monitorSha256": "eacf59dbe3581c47f4b5df0461375850ce688f82ed7b9e50da35c74033e098f9",
+      "session": 1,
+      "verifiedAnchors": 2,
+      "verifiedFramePairs": 144
+    },
+    {
+      "monitorSha256": "9d86d497ce446de1833b7cfbd2d8550bd503ff22570ab4d1b4ad95be569e5166",
+      "session": 2,
+      "verifiedAnchors": 2,
+      "verifiedFramePairs": 144
+    }
+  ],
+  "telemetrySha256": "bb9cfacfd8f0ba8fb445d0873c92105066021d64108d206601a908ee944eceb8"
+}

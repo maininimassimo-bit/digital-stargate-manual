@@ -1,0 +1,18 @@
+{
+  "schema": "BKL046_GO9433_CONTRAST_INDEPENDENT_CENTERS_V1",
+  "cohorts": [
+    "15 observations of four saturated-primary pairs",
+    "48 other measured observations"
+  ],
+  "inputs": [
+    "exact frozen geometry controls",
+    "component photometry on fixed common DQ-zero support"
+  ],
+  "arm": [
+    "archived original global registration",
+    "global registration after excluding all 11 close pairs and nearby controls",
+    "local registration from the same donor set, 24 nearest training anchors"
+  ],
+  "fixed": "Unchanged short exposures, DQ support, PAM weights and ePSF model. Move both long-exposure stars together using only the signed control-star shift; no choice based on contrast recovery.",
+  "metrics": "P90 absolute long/short contrast mismatch, count within 10 percent for description, and median per distinct pair. Record failures separately. No absolute calibration or inferred scientific closure."
+}

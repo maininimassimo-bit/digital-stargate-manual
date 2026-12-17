@@ -1,0 +1,172 @@
+{
+  "status": "VERIFIED_TWO_NATIVE_ZERO_MAD_BRANCH_OUTCOMES_NOT_SCIENTIFIC_NEUTRALITY",
+  "protocol": {
+    "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Protocollo-SPCC-fondo-MAD-zero-v1.json",
+    "sha256": "4b8e6001fcebf9f710520aad8de96780da7f56682d2f9f5992968b138e558e4f"
+  },
+  "parentBaseline": {
+    "output": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-spcc-gaussian-psf-20261014-v1\\output.xisf",
+    "sha256": "8934b5eab32ded2fbb072fd401fc84ad9eb05216eb24595869de144d458ddf58"
+  },
+  "cases": [
+    {
+      "id": "zero-mad-apply",
+      "nativeReturned": true,
+      "applyCalibration": true,
+      "neutralizeBackground": true,
+      "exactInputOutputReopens": true,
+      "inputEqualsFrozenPixels": true,
+      "channelStatistics": [
+        {
+          "channel": 0,
+          "inputMedian": 0.019999999552965164,
+          "inputMAD": 0.0,
+          "outputMedian": 0.019999999552965164,
+          "outputMAD": 0.0,
+          "differentPixels": 0,
+          "maximumDifference": 0.0,
+          "outputOutside01": 0
+        },
+        {
+          "channel": 1,
+          "inputMedian": 0.019999999552965164,
+          "inputMAD": 0.0,
+          "outputMedian": 0.012727427296340466,
+          "outputMAD": 0.0,
+          "differentPixels": 1048576,
+          "maximumDifference": 0.07048141956329346,
+          "outputOutside01": 0
+        },
+        {
+          "channel": 2,
+          "inputMedian": 0.019999999552965164,
+          "inputMAD": 0.0,
+          "outputMedian": 0.01555620413273573,
+          "outputMAD": 0.0,
+          "differentPixels": 1048576,
+          "maximumDifference": 0.024413779377937317,
+          "outputOutside01": 0
+        }
+      ],
+      "calibrationPropertiesBefore": {},
+      "calibrationPropertiesAfter": {
+        "PCL:SPCC:BackgroundReference": {
+          "attributes": {
+            "id": "PCL:SPCC:BackgroundReference",
+            "type": "F64Vector",
+            "length": "3",
+            "location": "inline:base64"
+          },
+          "text": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+        },
+        "PCL:SPCC:WhiteBalanceFactors": {
+          "attributes": {
+            "id": "PCL:SPCC:WhiteBalanceFactors",
+            "type": "F64Vector",
+            "length": "3",
+            "location": "inline:base64"
+          },
+          "text": "AAAAAAAA8D/vyCR9J13kP9cxWz/S4+g/"
+        },
+        "PCL:Signature:ColorCalibration": {
+          "attributes": {
+            "id": "PCL:Signature:ColorCalibration",
+            "type": "String"
+          },
+          "text": "process=SpectrophotometricColorCalibration,version=1.9.7,timestamp=2026-10-14T11:12:06.321Z"
+        }
+      },
+      "backgroundConsoleEvidence": [
+        "[2026-10-14 11:12:06] Evaluating background reference: done",
+        "[2026-10-14 11:12:06] * Background reference:",
+        "[2026-10-14 11:12:06] B_R : 0.00000000",
+        "[2026-10-14 11:12:06] B_G : 0.00000000",
+        "[2026-10-14 11:12:06] B_B : 0.00000000",
+        "[2026-10-14 11:12:06] Applying background neutralization: done"
+      ],
+      "CSVRows": 151,
+      "outputEqualsInput": false,
+      "outputEqualsNeutralizationDisabledBaseline": true
+    },
+    {
+      "id": "zero-mad-calculate-only",
+      "nativeReturned": true,
+      "applyCalibration": false,
+      "neutralizeBackground": true,
+      "exactInputOutputReopens": true,
+      "inputEqualsFrozenPixels": true,
+      "channelStatistics": [
+        {
+          "channel": 0,
+          "inputMedian": 0.019999999552965164,
+          "inputMAD": 0.0,
+          "outputMedian": 0.019999999552965164,
+          "outputMAD": 0.0,
+          "differentPixels": 0,
+          "maximumDifference": 0.0,
+          "outputOutside01": 0
+        },
+        {
+          "channel": 1,
+          "inputMedian": 0.019999999552965164,
+          "inputMAD": 0.0,
+          "outputMedian": 0.019999999552965164,
+          "outputMAD": 0.0,
+          "differentPixels": 0,
+          "maximumDifference": 0.0,
+          "outputOutside01": 0
+        },
+        {
+          "channel": 2,
+          "inputMedian": 0.019999999552965164,
+          "inputMAD": 0.0,
+          "outputMedian": 0.019999999552965164,
+          "outputMAD": 0.0,
+          "differentPixels": 0,
+          "maximumDifference": 0.0,
+          "outputOutside01": 0
+        }
+      ],
+      "calibrationPropertiesBefore": {},
+      "calibrationPropertiesAfter": {
+        "PCL:SPCC:WhiteBalanceFactors": {
+          "attributes": {
+            "id": "PCL:SPCC:WhiteBalanceFactors",
+            "type": "F64Vector",
+            "length": "3",
+            "location": "inline:base64"
+          },
+          "text": "AAAAAAAA8D/vyCR9J13kP9cxWz/S4+g/"
+        },
+        "PCL:Signature:ColorCalibration": {
+          "attributes": {
+            "id": "PCL:Signature:ColorCalibration",
+            "type": "String"
+          },
+          "text": "process=SpectrophotometricColorCalibration,version=1.9.7,timestamp=2026-10-14T11:12:10.587Z"
+        }
+      },
+      "backgroundConsoleEvidence": [],
+      "CSVRows": 151,
+      "outputEqualsInput": true,
+      "outputEqualsNeutralizationDisabledBaseline": false
+    }
+  ],
+  "appliedOutputExactlyEqualsBNDisabledBaseline": true,
+  "appliedBackgroundMedianChannelSpan": 0.007272572256624699,
+  "calculateOnlyPixelsExactlyUnchanged": true,
+  "nativeAttempts": 2,
+  "nativeTrueReturns": 2,
+  "exactInputOutputReopenPairs": 2,
+  "newIndependentNoiseImages": 0,
+  "independentAstronomicalScenes": 0,
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "limits": [
+    "Constant-background point-sampled same-catalog fixture only; no physical-sky/diffuse-signal preservation ornoise-uncertainty admission.",
+    "Native true withBNenabled doesnot establish neutralbackground:printed B_R/B_G/B_B zero andoutput exactlyequalsBN-disabled baseline withunequalchannelmedians.",
+    "Calculate-only true emitsphotometricresults butpixelsremainunchanged; logdoesnot enterbackgroundapplication branch.",
+    "Strictmedian/MAD reference support iszero underdocumentedmathematicalmodel; no nativeinternal supportcount/default fallback orimplementationcause established.",
+    "Newattempts reuseoneexistingnoiselessfield,not two independentimages."
+  ]
+}

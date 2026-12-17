@@ -1,0 +1,49 @@
+{
+  "date": "2026-10-13",
+  "status": "SELECTED_SOURCE_READING_NOT_FULL_FILE_OR_NATIVE_VALIDATION",
+  "source": {
+    "path": "C:\\Program Files\\PixInsight\\include\\pjsr\\astrometry\\AstrometricMetadata.js",
+    "sha256": "f17828e28adae24179a942a33c3b539aee9e3143f4f921e6ac1ee62287324c06",
+    "lines": 2228
+  },
+  "newReadRanges": [
+    [
+      856,
+      1035
+    ]
+  ],
+  "fullMethodsReadThisChunk": {
+    "SearchRadius": [
+      858,
+      872
+    ],
+    "modifyKeywords": [
+      886,
+      920
+    ],
+    "UpdateBasicKeywords": [
+      922,
+      982
+    ]
+  },
+  "partialMethodRead": {
+    "UpdateWCSKeywords": [
+      984,
+      1035
+    ]
+  },
+  "findings": [
+    "modifyKeywords mutates providedarray in place;oldduplicate names replacedonce/removed;newKeywords entries stillappend iftheirreplacedflagfalse.",
+    "UpdateBasicKeywords writesXPIXSZ andYPIXSZ fromsingle xpixsz with3decimals;needs camera/pixel-axis domain verification.",
+    "Nonpositivefocal removesFOCALLEN;absent/nonpositivexpixsz andnullRA/DEC/time/site do notexplicitly removealloldcorresponding keywords inthismethod. Possible staleinformation retained; native/concretepipeline effects untested.",
+    "SearchRadius usesunscaled center/corner DistanceI,max timesgrowthFactor;falsycornerdistance fallback180. Withoutref_I_G maxdimension*resolution fallback.",
+    "WCS keywordcleanup sourcepart read;generationmethod remainsincomplete inthischunk."
+  ],
+  "limitations": [
+    "No newnativeexecution fromthisreading;fullmetadata source/includes stillincomplete.",
+    "Do not infer squarepixel validity,stale-WCS error orscientificaccuracy solelyfrom thissource."
+  ],
+  "newIndependentNoiseFields": 0,
+  "activatedInPortal": false,
+  "completeStudy": false
+}

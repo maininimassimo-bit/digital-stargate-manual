@@ -1,0 +1,5 @@
+# BKL-046 · Trasporto locale della ricevuta firmata v369
+
+Il canale usa una named pipe Win32 locale con una sola istanza, limite di messaggio e scadenza. La configurazione candidata separa il SID del servizio dai diritti di lettura e scrittura del client. Il client richiede diritti specifici e un livello di impersonazione Identification. I due endpoint verificano il PID osservato dal kernel. Il client conferma la ricezione solo dopo la verifica della firma e della richiesta. [Sicurezza delle named pipe](https://learn.microsoft.com/en-us/windows/win32/ipc/named-pipe-security-and-access-rights)
+
+In due esecuzioni con processi distinti e marcatore NTFS la ricevuta valida è stata verificata. Un PID difforme su ciascun lato ha impedito il consumo nel registro di prova. Una ricevuta alterata è stata respinta dopo il consumo, che è rimasto registrato. Il flag Win32 di rifiuto dei client remoti era attivo. I test hanno usato connessioni locali e il token di prova. Il SID del servizio, il server installato e la custodia della chiave restano da qualificare. Il registro R4 canonico è rimasto invariato e PixInsight è rimasto chiuso.

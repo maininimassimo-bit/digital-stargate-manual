@@ -1,0 +1,7 @@
+# BKL-046 · NGC 1850 · Geometria in pixel delle maschere EMMI
+
+I FITS header registrati dall'archivio riportano le coordinate X/Y centrali degli slitlet. MOS2 elenca 31 aperture, condivise da due pose scientifiche e dalla relativa illuminazione senza grism. MOS3 ne elenca 46, condivise da una posa scientifica e da due illuminazioni senza grism. Per ciascuna maschera coincidono i centri in pixel, le dimensioni nominali del punzone e la finestra del rivelatore nei record correlati. I due mascheramenti sono distinti.
+
+Quattro header di immagini dirette documentano fenditura e grism in posizione libera. Tre immagini del 1993, inclusa la posa R ONTT.1993-01-04T02:39:15.000, hanno finestra di rivelatore identica a MOS2 e MOS3. L'immagine R del 1996 ha finestra identica alla posa RILD ONTT.1996-01-24T07:35:25.000. L'identità della finestra permette di confrontare le coordinate nei FITS ma non dimostra l'identità della trasformazione verso il cielo. Il piano di confronto richiede una registrazione Gaia delle immagini dirette con verifica su stelle tenute fuori dalla stima e un controllo dei centri misurati nelle illuminazioni prima di assegnare la sorgente 617 a uno slitlet.
+
+Due repliche del verificatore hanno prodotto lo stesso JSON. Il download degli originali bidimensionali non ha ancora prodotto file utilizzabili. Nessuna attribuzione astrometrica e nessuno spettro estratto. [Acquisizione EMMI MOS](https://www.ls.eso.org/sci/facilities/lasilla/instruments/emmi/emmiMOS.html)

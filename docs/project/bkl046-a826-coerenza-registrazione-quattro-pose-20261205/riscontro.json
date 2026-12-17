@@ -1,0 +1,372 @@
+{
+  "schema": "BKL046_A826_RELATIVE_REGISTRATION_GRAPH_CLOSURE_V1",
+  "sourceSha256": "b005b1a46b670b4b5861ad689e10f778139762e8e8c21df11a98501fe574db11",
+  "pairwiseEdgesPerFit": 6,
+  "triangleChecksPerFit": 4,
+  "gauge": "pose01 fixed to zero",
+  "fit": "ordinary least squares for a common translation per pose; diagnostic only",
+  "checks": [
+    {
+      "method": "anchored",
+      "channel": 0,
+      "fitSplit": "fitPixels",
+      "offsetsFromPose01Pixels": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.25000000000000006,
+          -0.4999999999999999
+        ],
+        [
+          0.12500000000000017,
+          -0.25
+        ],
+        [
+          0.37500000000000006,
+          0.25
+        ]
+      ],
+      "triangleClosuresPixels": [
+        [
+          -0.25,
+          -0.5
+        ],
+        [
+          0.25,
+          0.5
+        ],
+        [
+          0.25,
+          2.5
+        ],
+        [
+          -0.25,
+          1.5
+        ]
+      ],
+      "maxTriangleClosurePixels": 2.5124689052802225,
+      "maxResidualOnSameSplitPixels": 1.0,
+      "maxResidualOnOtherSplitPixels": 1.0,
+      "maxResidualOnOtherWavelengthPixels": 2.0
+    },
+    {
+      "method": "anchored",
+      "channel": 0,
+      "fitSplit": "holdoutOptimumPixels",
+      "offsetsFromPose01Pixels": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.12499999999999999,
+          0.2500000000000001
+        ],
+        [
+          0.2500000000000001,
+          0.2500000000000002
+        ],
+        [
+          0.375,
+          1.6653345369377348e-16
+        ]
+      ],
+      "triangleClosuresPixels": [
+        [
+          0.25,
+          -0.5
+        ],
+        [
+          0.25,
+          1.5
+        ],
+        [
+          0.25,
+          0.5
+        ],
+        [
+          0.25,
+          -1.5
+        ]
+      ],
+      "maxTriangleClosurePixels": 1.5206906325745548,
+      "maxResidualOnSameSplitPixels": 0.75,
+      "maxResidualOnOtherSplitPixels": 1.7544586059522749,
+      "maxResidualOnOtherWavelengthPixels": 0.9013878188659973
+    },
+    {
+      "method": "anchored",
+      "channel": 4,
+      "fitSplit": "fitPixels",
+      "offsetsFromPose01Pixels": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.3125,
+          0.2500000000000003
+        ],
+        [
+          0.1875000000000001,
+          0.5000000000000006
+        ],
+        [
+          0.4999999999999999,
+          0.7500000000000002
+        ]
+      ],
+      "triangleClosuresPixels": [
+        [
+          -0.25,
+          2.5
+        ],
+        [
+          0.0,
+          2.5
+        ],
+        [
+          0.0,
+          2.5
+        ],
+        [
+          -0.25,
+          2.5
+        ]
+      ],
+      "maxTriangleClosurePixels": 2.5124689052802225,
+      "maxResidualOnSameSplitPixels": 1.256234452640111,
+      "maxResidualOnOtherSplitPixels": 1.2747548783981966,
+      "maxResidualOnOtherWavelengthPixels": 1.2747548783981966
+    },
+    {
+      "method": "anchored",
+      "channel": 4,
+      "fitSplit": "holdoutOptimumPixels",
+      "offsetsFromPose01Pixels": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.06249999999999997,
+          0.2500000000000001
+        ],
+        [
+          -2.0816681711721685e-17,
+          0.2500000000000002
+        ],
+        [
+          -0.06250000000000003,
+          1.6653345369377348e-16
+        ]
+      ],
+      "triangleClosuresPixels": [
+        [
+          -0.5,
+          -0.5
+        ],
+        [
+          -0.75,
+          1.5
+        ],
+        [
+          -0.5,
+          0.5
+        ],
+        [
+          -0.25,
+          -1.5
+        ]
+      ],
+      "maxTriangleClosurePixels": 1.6770509831248424,
+      "maxResidualOnSameSplitPixels": 0.7603453162872774,
+      "maxResidualOnOtherSplitPixels": 1.7776828316659865,
+      "maxResidualOnOtherWavelengthPixels": 0.8385254915624212
+    },
+    {
+      "method": "symmetric",
+      "channel": 0,
+      "fitSplit": "fitPixels",
+      "offsetsFromPose01Pixels": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.3125,
+          -0.9999999999999998
+        ],
+        [
+          0.1875000000000001,
+          -4.092354867073838e-17
+        ],
+        [
+          0.4999999999999999,
+          7.683338573054471e-17
+        ]
+      ],
+      "triangleClosuresPixels": [
+        [
+          -0.25,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          3.0
+        ],
+        [
+          -0.25,
+          1.0
+        ]
+      ],
+      "maxTriangleClosurePixels": 3.0,
+      "maxResidualOnSameSplitPixels": 1.0019512213675874,
+      "maxResidualOnOtherSplitPixels": 2.0039024427351744,
+      "maxResidualOnOtherWavelengthPixels": 2.000976324197765
+    },
+    {
+      "method": "symmetric",
+      "channel": 0,
+      "fitSplit": "holdoutOptimumPixels",
+      "offsetsFromPose01Pixels": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.3125,
+          0.625
+        ],
+        [
+          0.1875000000000001,
+          0.5625
+        ],
+        [
+          0.4999999999999999,
+          0.06250000000000006
+        ]
+      ],
+      "triangleClosuresPixels": [
+        [
+          -0.25,
+          -1.0
+        ],
+        [
+          0.0,
+          2.5
+        ],
+        [
+          0.0,
+          0.75
+        ],
+        [
+          -0.25,
+          -2.75
+        ]
+      ],
+      "maxTriangleClosurePixels": 2.7613402542968153,
+      "maxResidualOnSameSplitPixels": 1.31398725260179,
+      "maxResidualOnOtherSplitPixels": 1.626201478907211,
+      "maxResidualOnOtherWavelengthPixels": 1.5637495003996005
+    },
+    {
+      "method": "symmetric",
+      "channel": 4,
+      "fitSplit": "fitPixels",
+      "offsetsFromPose01Pixels": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.24999999999999997,
+          2.1231675272976369e-16
+        ],
+        [
+          0.1875000000000001,
+          0.43750000000000033
+        ],
+        [
+          0.5625,
+          0.5625000000000003
+        ]
+      ],
+      "triangleClosuresPixels": [
+        [
+          -0.25,
+          1.0
+        ],
+        [
+          0.25,
+          3.0
+        ],
+        [
+          0.0,
+          3.25
+        ],
+        [
+          -0.5,
+          1.25
+        ]
+      ],
+      "maxTriangleClosurePixels": 3.25,
+      "maxResidualOnSameSplitPixels": 1.563749500399601,
+      "maxResidualOnOtherSplitPixels": 1.3491895715576818,
+      "maxResidualOnOtherWavelengthPixels": 1.563749500399601
+    },
+    {
+      "method": "symmetric",
+      "channel": 4,
+      "fitSplit": "holdoutOptimumPixels",
+      "offsetsFromPose01Pixels": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.25000000000000006,
+          0.06250000000000024
+        ],
+        [
+          0.12500000000000017,
+          0.5625000000000003
+        ],
+        [
+          0.37500000000000006,
+          0.6250000000000002
+        ]
+      ],
+      "triangleClosuresPixels": [
+        [
+          -0.25,
+          1.0
+        ],
+        [
+          0.25,
+          2.75
+        ],
+        [
+          0.25,
+          2.75
+        ],
+        [
+          -0.25,
+          1.0
+        ]
+      ],
+      "maxTriangleClosurePixels": 2.7613402542968153,
+      "maxResidualOnSameSplitPixels": 1.3806701271484079,
+      "maxResidualOnOtherSplitPixels": 1.6298006013006625,
+      "maxResidualOnOtherWavelengthPixels": 1.505199322349037
+    }
+  ],
+  "nativeRegistrationAuthorized": false,
+  "scientificClosuresAdded": 0
+}

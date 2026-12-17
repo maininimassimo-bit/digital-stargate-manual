@@ -1,0 +1,41 @@
+{
+  "date": "2026-10-13",
+  "status": "SELECTED_FULL_METADATA_READER_SOURCE_READ_NATIVE_FORMAT_DECODE_PENDING",
+  "reviewedSections": {
+    "BPP-Helper.js": [
+      [
+        549,
+        1013
+      ]
+    ],
+    "ImageType.jsh": "FULL_FILE",
+    "BPP-Global.js": [
+      [
+        105,
+        105
+      ]
+    ]
+  },
+  "sources": [
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-Helper.js",
+      "sha256": "f777ca36422a49adc67222c28495067bd338e6ac82394688c3975803c9f9b1d4"
+    },
+    {
+      "relativePath": "include/pjsr/ImageType.jsh",
+      "sha256": "c2b9120f79e1e132392fd1d237ee10185c5e65bbb7768d9465d575c2990a3fca"
+    }
+  ],
+  "findings": [
+    "Original readFileInfos opens FileFormatInstance,decodes native geometry,FITS keywords andXISF properties,then closes file.",
+    "Numeric RA/DEC processed after OBJCTRA/OBJCTDEC;XISF properties processed after FITS keywords.",
+    "DATE-OBS appends Z when missing;XISF Date uses getTime milliseconds.",
+    "PixelSize positive FITS XPIXSZ in microns andfocal length FOCALLEN mm;XISF telescope focal length multiplied1000.",
+    "Source enum image types are verified from ImageType.jsh;full StackEngine loaded prototype calls planned,constructor dependencies not yetvalidated."
+  ],
+  "limitations": [
+    "Only selected Helper sections read;native format decode not scientific metadata truth.",
+    "Overscan andsmart path extraction must remain explicit controlled dependencies in first native fixtures."
+  ],
+  "activatedInPortal": false
+}

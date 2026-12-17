@@ -1,0 +1,141 @@
+{
+  "schema": "BKL046-BN-native-review-dossier-v615",
+  "milestone": "BKL-046",
+  "state": "CANDIDATE_COMPOSITION_AND_REVIEW_REQUIRED",
+  "host": "DSG-SHARED",
+  "scope": "First bounded BackgroundNeutralization build 1719 capture",
+  "measure": {
+    "caseCount": 24,
+    "discriminatorCaseIds": [
+      "32-gray-upper_equal",
+      "32-rgb-upper_above",
+      "32-rgb-upper_equal",
+      "32-rgb-upper_below",
+      "64-gray-upper_equal",
+      "64-rgb-upper_above",
+      "64-rgb-upper_equal",
+      "64-rgb-upper_below"
+    ],
+    "remainingControlCount": 16,
+    "modelAgreementRequiredAcrossDiscriminators": true,
+    "scientificClosureRequiresIndependentNativeRepeat": true
+  },
+  "runtime": {
+    "pixInsightVersion": "1.9.6",
+    "targetBuild": 1719,
+    "targetBuildMustBeReadAtRuntime": true,
+    "pixInsightSha256": "76d2339130b58be3d112b66cafc578d9f859d80c96842b2ba2dfbbdcdc8b2943",
+    "pythonSha256": "c42d93504af87179011bdf7cbd81a1fd1e834ce8df36e49e34f12148e32c368d",
+    "nodeSha256": "b29e0c4f4f9ebcd1aabc5824a0ac8993b407733c3531d6f486bcc0f39051c484"
+  },
+  "canonicalR4": {
+    "CURRENT.json": "da446f4272522fd192f6de3dab61fb63b22a0f4f8491772ae4475ca0cb2518dd",
+    "MANIFEST-R4.json": "61d38f0160ba2650cea167e7e1a5fbe5af1d4b448ddc085f2f8845f36e7a4150",
+    "coordinator.py": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335",
+    "original-parent-adapter.cjs": "2fe08ef35c126f97b9fce3e382070acf21070ebe8c76fcf5519dc393024464a2",
+    "ARB-R4.md": "2b606209643ceba56301bdbab9b6c259108a4eaa7d746355b59a6e936a148917",
+    "RQ-R4.md": "d22a9eae87e9ed19284b2dc867c5b5012b428f2457c71478c3c94da5ea818abb"
+  },
+  "candidateParts": {
+    "matrix": {
+      "file": "BKL046-BN-passaggio-build-v592/matrice-prova.json",
+      "sha256": "eddda02d9a071707cc9da028b7fb3c52101e1c5587da615b98d69019cea10144"
+    },
+    "classifier": {
+      "file": "BKL046-BN-verifica-campioni-v593/verifica.py",
+      "sha256": "f455520f5b92d5576a2a11fef5ce8a2dc64f261d9d8dcf1da3bb27440ba1d9cf"
+    },
+    "pjsrLibrary": {
+      "file": "BKL046-BN-cattura-candidata-v594/cattura.js",
+      "sha256": "24f115479aed2812437d5148824090f680d482b6a95a98b62fd4defe5f034ee2"
+    },
+    "artifactBinder": {
+      "file": "BKL046-BN-custodia-candidata-v595/riconcilia.py",
+      "sha256": "aba06ad6ae7b458f044f038a51909d0fc420907166d228a23d98f49a68d4c769"
+    },
+    "finalReconciler": {
+      "file": "BKL046-BN-riconciliazione-R4-v596/riconcilia.py",
+      "sha256": "dd7eac2b8430771464d5eaa31cade25a2f244f8792aa9f1fe48b9727b70a39e0"
+    },
+    "win32": {
+      "file": "BKL046-BN-testimone-Win32-v598/osserva.py",
+      "sha256": "7716189c5c9d59af1338ea76454f8f4090759fee799d7ba0cb8543f0a1ab0df3"
+    },
+    "adapterCandidate": {
+      "file": "BKL046-BN-chiusura-custode-v601/adattatore.cjs",
+      "sha256": "6e3be4adc6ffd10ef50d864dd7828d528ea9ada625f1d226595cb9196c864a78"
+    },
+    "releaseReader": {
+      "file": "BKL046-BN-rilettura-rilascio-v603/rileggi.py",
+      "sha256": "508b485bc363e82aaaf8ac51fade633a35dd67297a487a8e42bf9106f2c292d7"
+    },
+    "barrier": {
+      "file": "BKL046-BN-dossier-R4-v604/barriera.cjs",
+      "sha256": "a2bd116e428581a9468280f5c5e4d199f663430ab7b020bd81639da4c6715177"
+    },
+    "archiver": {
+      "file": "BKL046-BN-dossier-R4-v604/archivia.py",
+      "sha256": "fd1fc79633a19b70288415cf1eb77f9fc863a4a1ea726abe6ca0805e924410d5"
+    },
+    "xisfReader": {
+      "file": "BKL046-BN-XISF-v606/verifica-xisf.py",
+      "sha256": "e3ea95e48c4fddb1119adbfed42d496f1e228cc56e61e3339b05b8b7774f4955"
+    },
+    "xisfDependencies": {
+      "file": "BKL046-BN-XISF-v606/pacchetti.json",
+      "sha256": "50cce8794c6203589d777a9788e1115b353ba68e25e8de714dea58bd01f63d57"
+    },
+    "custody": {
+      "file": "BKL046-BN-XISF-R4-v607/sigilla.py",
+      "sha256": "89940308ea713a57dcf6d8d8a8031c9afb6e610ce54c5d3eb310524e581995ee"
+    },
+    "entry": {
+      "file": "BKL046-BN-ingresso-PJSR-v609/ingresso.js",
+      "sha256": "e68f7038c3521ebd602f9e5f8df0f94415445d67b14b0472637b3c7111a36dbc"
+    },
+    "normalize": {
+      "file": "BKL046-BN-reperti-PJSR-v610/normalizza.py",
+      "sha256": "0b924c16c409ba8907334de94a95dda17041b5a15da6bce4c872b72b6431a7e6"
+    },
+    "terminalParser": {
+      "file": "BKL046-BN-testimone-UI-v612/terminale.cjs",
+      "sha256": "ec51d6773811f06c2564d451b9de23470005c19016ecd3fc1719d7e1d3e99841"
+    },
+    "terminalObserver": {
+      "file": "BKL046-BN-accessibilita-v613/osserva.cjs",
+      "sha256": "eac95821fec1989f90d5ad78eb22d9a8a58f605975fcc294ce1af3ffe0b2c763"
+    },
+    "stageGenerator": {
+      "file": "BKL046-BN-capacita-v614/genera.py",
+      "sha256": "7bffaa06e00d71c6bdfa121c052a1184bba6b5add45f3b05c906b23cf147b54e"
+    },
+    "stageReceipt": {
+      "file": "BKL046-BN-capacita-v614/riscontro.json",
+      "sha256": "098d26d744416edd4139a4432c7d0f324ce4f0391b1a2259528097ba67d16dc6"
+    }
+  },
+  "storage": {
+    "root": "//172.30.246.1/DSG-H-Codex$/coordinatore-r4-bkl046/BKL046-BN-native",
+    "perImageMaxBytes": 8388608,
+    "minFreeBytesBeforeAdmission": 1073741824,
+    "sameOperationAndReservationRequired": true,
+    "pixInsightUncWriteRequiresNativeObservation": true
+  },
+  "gates": {
+    "retainedOperation": "BKL046_MARS_UI_QUALIFICATION_DSG_SHARED_1719_001",
+    "retainedReservation": "4cbfc473-7bd6-4314-a58c-92728127a9e8",
+    "releaseReceiptPresent": false,
+    "currentActiveSha256": "8928901db1f608b24d46a610f5707625073d586c0977b2129ccfc5321fe64a5a",
+    "qualifiedIntegratedLauncher": false,
+    "arbApprovedForThisPlan": false,
+    "rqApprovedForThisPlan": false,
+    "admissionRequested": false
+  },
+  "closeAndRelease": {
+    "normalCloseRequiresVerifiedIdleOriginalWindow": true,
+    "releaseRequiresOriginalParentAndChildExitAndCompleteVerifiedCustody": true,
+    "uncertainOutcomeRequiresReadbackWithoutRetry": true
+  },
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

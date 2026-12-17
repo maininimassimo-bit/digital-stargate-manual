@@ -1,0 +1,38 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL_WRAPPER_READ_SELECTED_LIBRARY_ENTRY_READ_NATIVE_CONTROLLED_CONTRACTS_PENDING",
+  "sources": [
+    {
+      "relativePath": "src/scripts/BatchPreprocessing/BPP-Solver.js",
+      "sha256": "733613e2d0175a827cde440f1b7329523c9c6e321d97a86820c122fac8974c5d",
+      "reviewedLines": [
+        [
+          1,
+          273
+        ]
+      ],
+      "fullFileRead": true
+    },
+    {
+      "relativePath": "src/scripts/ImageSolver/ImageSolver.js",
+      "sha256": "50c587378c8c204974f0791072d39eb0c7e453ce3f742f79fcb82383c84a27c7",
+      "reviewedLines": [
+        [
+          1,
+          110
+        ]
+      ],
+      "fullFileRead": false
+    }
+  ],
+  "findings": [
+    "Installed included entry declares ImageSolver6.5.0,min core1.9.5;wrapper resetConfiguration comment refers to6.3.1/core1.9.2. This isversion context,not proof of incompatible defaults.",
+    "Wrapper consumes engine time andimage metadata,not FileItem timestamp directly.",
+    "Actual wrapper methods can be called with controlled ImageSolver/WCS/persistence callbacks to study error andmetadata propagation without catalogs,GUI orreal settings writes."
+  ],
+  "limitations": [
+    "Included astrometry dependencies andfull6.5.0 implementation notread orvalidated here.",
+    "Controlled solver success/failure isnot native astrometric solution orscientific efficacy."
+  ],
+  "activatedInPortal": false
+}

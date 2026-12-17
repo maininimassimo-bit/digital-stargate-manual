@@ -1,0 +1,10 @@
+# Nuova identità per il collaudo MARS
+
+Il servizio installato vincola percorso, SID, manifest e configurazione e scrive un solo risultato nel percorso protetto. L'identità aggiuntiva appartiene quindi al nuovo tentativo amministrativo. Il servizio installato e l'intento storico restano identici. Il supervisore deve legare il risultato al nuovo tentativo attraverso il marker, il boot, il PID e l'istante di creazione del processo osservato.
+
+1. Un nuovo runner revisionato acquisisce il lock esclusivo di transizione e verifica il boot, le identità NTFS, i file installati, il descrittore SCM completo e lo stato fermo con PID zero. Verifica sotto il lock R4 i tre record attesi e l'assenza del rilascio, con le stesse regole del pacchetto in produzione.
+2. Il runner conserva l'impronta dell'intento storico e riferisce l'incertezza del boot precedente. Il nuovo identificativo va legato a un piano revisionato. Il file di risultato e i due marker devono essere assenti. Accesso negato, stato incerto o cambio di boot bloccano la procedura.
+3. Il runner crea in esclusiva **lo stesso percorso** protetto del marker pre-dispatch usato dal launcher precedente, con uno schema che conserva sia l'identità storica sia la nuova identità. Il percorso condiviso fa fallire anche i launcher precedenti. Il runner sincronizza il contenuto su disco, rilegge i byte e riconferma i vincoli prima della chiamata a SCM.
+4. La ricevuta del supervisore deve permettere di verificare la relazione tra nuovo identificativo, hash del marker, prenotazione, PID con ora di creazione, boot, risultato e uscita. Un esito interrotto o incerto conserva il marker e richiede riconciliazione. Il servizio di commissioning non richiede ammissione e non avvia PixInsight. La prova PixInsight resta soggetta alla futura ammissione R4.
+
+Il contratto allegato si limita a costruire un record offline a partire dalle ricevute v484 e v485. Mancano ancora il runner, le prove di arresto e concorrenza del nuovo schema, ARB e RQ.

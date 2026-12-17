@@ -1,0 +1,11 @@
+{
+  "schema": "BKL046_ORION_F658N_DRIZZLE_CENTRE_SENSITIVITY_V1",
+  "referenceSha256": "29c5be58a7aaa95e6244fe18da242a25818b155fcf05d7c44511345284c85949",
+  "registrationSha256": "197fc2c15f6666a703b4c0436f647797283ff3cdfb534a1b682c7161bc51ac80",
+  "phases": [0.0, 0.5],
+  "subdivisions": [48, 96],
+  "perturbations": "Reapply each leave-one-out residual vector from the other 16 sources in the same short-exposure pair with each sign. Recompute the coherent aperture and reconstruction displacement on the frozen quiet crop. Hold DQ, pixel scale, pixfrac and radius fixed.",
+  "controls": "Replicate the two packaged zero-perturbation values. Evaluate omission of the full offset as a negative control.",
+  "margin": "An opposite-sign phase pair is retained only when each magnitude exceeds twice the absolute change from 48 to 96 subdivisions.",
+  "scope": "Empirical directional sensitivity at one source; no new native execution and no statistical confidence guarantee."
+}

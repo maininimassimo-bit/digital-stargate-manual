@@ -1,0 +1,85 @@
+{
+  "schema": "BKL046_SMP34_TRANSFERRED_SMP31_MASK_RECOVERY_V1",
+  "inputs": {
+    "recovery": "a11449d2b9f89b57c6c9e2e72f5ebd82e8a8b92409d08fe0cf0995fe7606a446",
+    "selection": "4fbe79b5ad929cde3eb059a369f4be95fdced0f74c9b3ab8ed8d453520df78d4",
+    "selected": "97491cb14aa712f379055c7b2de9b9f504d939782d563de13061d85b0228e424",
+    "catalog": "ed471bf59365933b276185550549876b774df3f3e50089d4c01b9c5c21983937",
+    "controlDetectors": "91ef1fd9ccb4f83b5c64d1a363eded6c3ed70d64826c164d82b2dffe5d0dd0ad",
+    "alignment": "a1d2291f4d3842d8df9482be58537d276b05df064673e51c5de091f22f92fd0f",
+    "wings": "964e7b5ef4b3d3cfdac3278ad7fbdf8fd75e61e9bf795add88677c55458d0eb5",
+    "detectors": "532194c15c22f6fb48262a9f007b8957b798ec124f6f72f791a784d4d07c6bbd",
+    "photometry": "5784037834a7fc4d08176d0a069cfe2aa2fde1db09f61f43cc6b9a42ab7ecb6a",
+    "stamp": "a4e877c8ba7cee9e41cc4821007fa85b3c0e5787ac5ea809a390c897045fd220",
+    "kernel": "32c91786cfc2188b08e34a439da6e27d4d9a478eb6f705a763720ccf70136b26",
+    "stellarPsf": "bc39fce232626a7355280a559153f7f62620de3816b93e0cffa470f3fd199282"
+  },
+  "trainingGaiaIds": [
+    "4658267382694698112",
+    "4658267859472068224",
+    "4658268379127894144",
+    "4658269130782707072",
+    "4658269302581503104",
+    "4658269440020328192",
+    "4658269611695774976",
+    "4661269908398525824",
+    "4661270148886218112"
+  ],
+  "holdoutGaiaIds": [
+    "4658267137924045056",
+    "4658267343952842368",
+    "4658267378322241920",
+    "4658269165142466432",
+    "4658269474380451840",
+    "4658269577341550080",
+    "4661269633520720640",
+    "4661271828211000064"
+  ],
+  "controlLongExposures": [
+    "c4d_190107_051806",
+    "c4d_190107_055937",
+    "c4d_190107_064107",
+    "c4d_190107_072237",
+    "c4d_190108_061756"
+  ],
+  "templateShortExposures": [
+    "c4d_190108_045443",
+    "c4d_190109_045215",
+    "c4d_200217_045124"
+  ],
+  "skyTransfer": "Local spherical east/north offsets about each nebula",
+  "commonFwhmArcsec": 1.6168384901969337,
+  "trainingPsfCounts": {
+    "c4d_190109_045215": 6,
+    "c4d_190107_051806": 4,
+    "c4d_190107_055937": 4,
+    "c4d_190107_064107": 5
+  },
+  "omittedExposures": {
+    "c4d_190108_045443": "Insufficient independent PSF stars",
+    "c4d_200217_045124": "Insufficient independent PSF stars",
+    "c4d_190107_072237": "Insufficient independent PSF stars",
+    "c4d_190108_061756": "Insufficient independent PSF stars"
+  },
+  "omittedPairs": [
+    {
+      "long": "c4d_190107_051806",
+      "short": "c4d_190109_045215",
+      "reason": "Insufficient independent stellar photometric coverage"
+    },
+    {
+      "long": "c4d_190107_055937",
+      "short": "c4d_190109_045215",
+      "reason": "Insufficient independent stellar photometric coverage"
+    },
+    {
+      "long": "c4d_190107_064107",
+      "short": "c4d_190109_045215",
+      "reason": "Insufficient independent stellar photometric coverage"
+    }
+  ],
+  "stellarCalibrations": [],
+  "trulySaturatedFluxRecovered": false,
+  "scientificClosure": false,
+  "cases": []
+}

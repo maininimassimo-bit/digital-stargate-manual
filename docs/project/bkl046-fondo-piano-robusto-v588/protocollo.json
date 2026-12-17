@@ -1,0 +1,21 @@
+{
+  "schema": "BKL046_ESTIMATED_BACKGROUND_MODEL_COMPARISON_V588",
+  "historicalReplaySha256": "7c698127e32edcbed7468038f831963ae96218cebf3070ea470aadd82a4b07e1",
+  "fixtureSha256": "1be879bd856def48bbe703975d23c14a7c38618147e099253b7020ac37ce43b5",
+  "freshSeed": 461588202,
+  "datasetsPerRegime": 256,
+  "framesPerDataset": 8,
+  "studentT7": 2.3646242515927725,
+  "huberIterations": 8,
+  "huberTuning": 1.345,
+  "madConsistencyFactor": 1.4826,
+  "scaleFloorElectrons": 0.00000001,
+  "methods": ["mean", "planeLeastSquares", "planeHuber"],
+  "extraRegimes": [
+    {"id":"GRADIENT_Y_ASYMMETRIC","sky":"asymmetric","whiteVariance":100,"gradientElectronsPerPixelY":0.5},
+    {"id":"GRADIENT_X_CONTAMINATED","sky":"symmetric","whiteVariance":100,"gradientElectronsPerPixelX":0.5,"contaminatedSkyPixels":8,"contaminatingSignalElectrons":20}
+  ],
+  "diagnosticBiasLimitElectrons": 8,
+  "diagnosticMinimumEmpiricalCoverage": 0.9,
+  "limits": "Synthetic linear-operator fixture with paired measures; no astrophysical PSF, no claim of exact t calibration for nonlinear or non-Gaussian estimators, no native calls or scientific closure."
+}

@@ -1,0 +1,93 @@
+{
+  "endpointStatus": {
+    "M20_NO_COVERAGE": {
+      "offlineEvidence": [
+        "atlas",
+        "dq",
+        "r4"
+      ],
+      "requiredNative": "Explicit native coverage diagnostic and independently captured unchanged before and after snapshots.",
+      "status": "PENDING"
+    },
+    "ORION_BACKGROUND": {
+      "offlineEvidence": [
+        "criteria",
+        "background",
+        "atlas"
+      ],
+      "requiredNative": "Native background by scale, phase and sector on common valid pixels, linked to the MGC model.",
+      "status": "PENDING"
+    },
+    "ORION_PIXEL_REGISTRATION": {
+      "offlineEvidence": [
+        "registration"
+      ],
+      "requiredNative": "Pixel-derived shift on the exact native pair with reviewed bounds and spatial diagnostics.",
+      "status": "PENDING"
+    },
+    "ORION_SAME_STAGE": {
+      "offlineEvidence": [
+        "subject",
+        "dq",
+        "r4"
+      ],
+      "requiredNative": "Persisted baseline and treatment from the admitted native operation, post-SPFC and with pinned DQ metadata.",
+      "status": "PENDING"
+    },
+    "ORION_STELLAR_FLUX": {
+      "offlineEvidence": [
+        "registration",
+        "photometry"
+      ],
+      "requiredNative": "Native paired rates and gain, common support and separately measured sky, with reviewed tolerances.",
+      "status": "PENDING"
+    },
+    "R4_LINEAGE": {
+      "offlineEvidence": [
+        "r4",
+        "scm"
+      ],
+      "requiredNative": "Qualified service token and exact operation with observed normal original-process exit and reread canonical release.",
+      "status": "PENDING"
+    }
+  },
+  "evidenceSha256": {
+    "atlas": "3135dfbdd7076d177ce1fb5dfd88ad2dffac85be373f26f153dc2fac1641f7fd",
+    "background": "f665f2f6f89dd3aad61463ff3dab50f5615b5736b3e4f4794dd9afed9f35760d",
+    "criteria": "c8e244f89bedd2fdc142a3cc108442d776c6a4a8a905f64cbc05cb0be9251e81",
+    "dq": "4389b8face40f47b9900ef0a5895a5ab3eca22ecc10b6e9fb06d330fcf194b12",
+    "photometry": "9cc226fbe4a857ca3d89ca1962edde7d0133ad9611cff46745893daddf4f41e2",
+    "r4": "5f7d77ccb516389b044a4458bbdc24d1c0e3c43fa225294b9b383aab05c7f551",
+    "registration": "b4bc9d2cf5e72431fc1413e64a7b382f3c17232c88e6ad35b1ad7b969a8c27e1",
+    "scm": "cbec68b0a92626c6dc54ac64ee986482e35bc905ddd799e4e8cfa86f962469a3",
+    "subject": "8384d2c0dffe4d43bcd2c2f54f4cd86e45baa353acf6897e38056f142d877758"
+  },
+  "fields": {
+    "M20": {
+      "additionalCentresCoveredInR": 0,
+      "additionalCentresTested": 713246,
+      "candidateFitsSha256": "5cf7a3e8aca79c738e49d74ad757ed25e344ffbf565b240b63553c8352e6153e",
+      "dqSha256": "6b6d4eb86e746543d13822e69c6bddb0688815dde748189aa263cc0ce9265753",
+      "fixtures": 20,
+      "stars": 311,
+      "worstFixtureGainP95Pp": 0.3178938377597921,
+      "worstFixtureShiftP95Px": 0.007774484845154962
+    },
+    "Orion": {
+      "additionalCentresCoveredInR": 234113,
+      "additionalCentresTested": 234113,
+      "candidateFitsSha256": "73ea70c80087f660f6e6dd6c5ba338b43d1be25bc29be5f0a48349c4665177e2",
+      "dqSha256": "2320b273d3f6dfaadccdfdf33ffdcabfed81103a3ac113e30443ca0164f36f21",
+      "fixtures": 20,
+      "stars": 255,
+      "worstFixtureGainP95Pp": 0.13790484491746713,
+      "worstFixtureShiftP95Px": 0.005365549830674007
+    }
+  },
+  "mutationControls": 5,
+  "nativeAcceptanceLimitsApproved": false,
+  "nativeLaunchAuthority": false,
+  "schema": "BKL046_MARS_V2_SCIENCE_REVIEW_SUPPLEMENT_V1",
+  "scientificClosures": 0,
+  "unsignedReviewSupplement": true
+}

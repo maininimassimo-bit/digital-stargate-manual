@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_DECAM_EDGE_SPATIAL_DELETE_BLOCK_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "inputs": {
+    "misura.py": "2b4bc499dc8d4a0e8e3148469b4757aacc6db0444780a2497a2bcc6c2672176a",
+    "acquisizione.json": "ccb15336291af258db43822da9e29f1c74b138fd6c91b32c3457bcec1cac9ae1",
+    "riscontro.json": "aab68dd30cd5df7ff58c117ab2614ac95b3c76aa12dccdab2dfb83853eaa6e5a"
+  },
+  "method": "Keep v512 fits and DQ unchanged. For each frozen direction and fit half omit each of four equal contiguous target Y strips in turn from both edge and center evaluation. Compare P95(abs(residual)) in target 0-64 pixels with held center. Replay exact baseline. Record retained support and effect sign as sensitivity, not confidence or replication.",
+  "edgeBand": "0-64",
+  "strips": 4
+}

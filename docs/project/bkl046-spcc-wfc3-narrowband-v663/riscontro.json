@@ -1,0 +1,751 @@
+{
+  "schema": "BKL046-SPCC-WFC3-narrowband-v663",
+  "planSha256": "c62ed02aab398b91c74c2b4d9de23036a94c12d0fb0544a2763435b22a729c66",
+  "comparisonRangeNm": [
+    336,
+    1019.6
+  ],
+  "sourceCount": 9,
+  "filterReceipts": [
+    {
+      "chip": "uvis1",
+      "filter": "f502n",
+      "member": "wfc3_uvis1_f502n.txt",
+      "samples": 10456,
+      "sha256": "7a9117d195dc54c252463cf33839367a16203f2d5b8be4089895cabab5dea049",
+      "photonKernelFractionOutsideComparisonRange": 1.320593238651746e-05
+    },
+    {
+      "chip": "uvis1",
+      "filter": "f656n",
+      "member": "wfc3_uvis1_f656n.txt",
+      "samples": 10410,
+      "sha256": "668892898fa708ffae67070172a123a9ecae0d238bf2f23110027efa9dae2035",
+      "photonKernelFractionOutsideComparisonRange": 1.0426100617411116e-05
+    },
+    {
+      "chip": "uvis1",
+      "filter": "f673n",
+      "member": "wfc3_uvis1_f673n.txt",
+      "samples": 10530,
+      "sha256": "638f1ae0e86fd9376bcd52a1ead56bad0432e98b377aa9325fded735139ee697",
+      "photonKernelFractionOutsideComparisonRange": 1.9128204059581932e-06
+    },
+    {
+      "chip": "uvis2",
+      "filter": "f502n",
+      "member": "wfc3_uvis2_f502n.txt",
+      "samples": 10456,
+      "sha256": "5dd5a2d0b3973e496302c56fab8baae641ec59963635474275e26fc9b07f6acb",
+      "photonKernelFractionOutsideComparisonRange": 1.3587172096207745e-05
+    },
+    {
+      "chip": "uvis2",
+      "filter": "f656n",
+      "member": "wfc3_uvis2_f656n.txt",
+      "samples": 10410,
+      "sha256": "8b9274e985268cdc807409fcbeaca9d61659ca45177e9c01c514994d4aae59c3",
+      "photonKernelFractionOutsideComparisonRange": 1.0780229014240028e-05
+    },
+    {
+      "chip": "uvis2",
+      "filter": "f673n",
+      "member": "wfc3_uvis2_f673n.txt",
+      "samples": 10530,
+      "sha256": "b04df78e9e358fd386ee989a5017997215cfcee627e31e677418df3dbe30e37d",
+      "photonKernelFractionOutsideComparisonRange": 1.9888348411489787e-06
+    }
+  ],
+  "bandSummary": [
+    {
+      "chip": "uvis1",
+      "filter": "f502n",
+      "medianAbsoluteResidual": 0.00620215898851062,
+      "maxAbsoluteResidual": 0.19218337787676498,
+      "maxAbsDenseVsDefault": 0.0007695998752199618
+    },
+    {
+      "chip": "uvis1",
+      "filter": "f656n",
+      "medianAbsoluteResidual": 0.06350824049649095,
+      "maxAbsoluteResidual": 0.24915751580400824,
+      "maxAbsDenseVsDefault": 0.003718686471898769
+    },
+    {
+      "chip": "uvis1",
+      "filter": "f673n",
+      "medianAbsoluteResidual": 0.004721934763752156,
+      "maxAbsoluteResidual": 0.07122455497064373,
+      "maxAbsDenseVsDefault": 0.0017653644999253704
+    },
+    {
+      "chip": "uvis2",
+      "filter": "f502n",
+      "medianAbsoluteResidual": 0.0062030832611419395,
+      "maxAbsoluteResidual": 0.19218567994237112,
+      "maxAbsDenseVsDefault": 0.0007696045024512266
+    },
+    {
+      "chip": "uvis2",
+      "filter": "f656n",
+      "medianAbsoluteResidual": 0.06350935868424323,
+      "maxAbsoluteResidual": 0.24915467495123655,
+      "maxAbsDenseVsDefault": 0.0037186300453213583
+    },
+    {
+      "chip": "uvis2",
+      "filter": "f673n",
+      "medianAbsoluteResidual": 0.004715182415596431,
+      "maxAbsoluteResidual": 0.07123855752963038,
+      "maxAbsDenseVsDefault": 0.0017660987045411414
+    }
+  ],
+  "colorSummary": [
+    {
+      "chip": "uvis1",
+      "numerator": "f502n",
+      "worstTarget": "HD123657",
+      "medianAbsoluteResidual": 0.051171325431215164,
+      "maxAbsoluteResidual": 0.27303135962329605
+    },
+    {
+      "chip": "uvis1",
+      "numerator": "f673n",
+      "worstTarget": "HD205811",
+      "medianAbsoluteResidual": 0.04679414739442278,
+      "maxAbsoluteResidual": 0.20133852224806137
+    },
+    {
+      "chip": "uvis2",
+      "numerator": "f502n",
+      "worstTarget": "HD123657",
+      "medianAbsoluteResidual": 0.051169756655457754,
+      "maxAbsoluteResidual": 0.27303533783035605
+    },
+    {
+      "chip": "uvis2",
+      "numerator": "f673n",
+      "worstTarget": "HD205811",
+      "medianAbsoluteResidual": 0.046799374434755014,
+      "maxAbsoluteResidual": 0.2013439840601845
+    }
+  ],
+  "targets": [
+    {
+      "sourceId": "2701125861831057792",
+      "target": "HD205811",
+      "bands": [
+        {
+          "chip": "uvis1",
+          "filter": "f502n",
+          "denseGaiaRelativeToStis": 0.000856302561016653,
+          "denseRelativeToDefaultGaia": 0.0007695998752199618
+        },
+        {
+          "chip": "uvis1",
+          "filter": "f656n",
+          "denseGaiaRelativeToStis": 0.24915751580400824,
+          "denseRelativeToDefaultGaia": -0.003718686471898769
+        },
+        {
+          "chip": "uvis1",
+          "filter": "f673n",
+          "denseGaiaRelativeToStis": -0.0023460124830301243,
+          "denseRelativeToDefaultGaia": -0.00025134067215260014
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f502n",
+          "denseGaiaRelativeToStis": 0.0008567271775148377,
+          "denseRelativeToDefaultGaia": 0.0007696045024512266
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f656n",
+          "denseGaiaRelativeToStis": 0.24915467495123655,
+          "denseRelativeToDefaultGaia": -0.0037186300453213583
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f673n",
+          "denseGaiaRelativeToStis": -0.002355104010850151,
+          "denseRelativeToDefaultGaia": -0.0002518834237408285
+        }
+      ],
+      "colors": [
+        {
+          "chip": "uvis1",
+          "numerator": "f502n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.1987749423924131
+        },
+        {
+          "chip": "uvis1",
+          "numerator": "f673n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.20133852224806137
+        },
+        {
+          "chip": "uvis2",
+          "numerator": "f502n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.19877278030714218
+        },
+        {
+          "chip": "uvis2",
+          "numerator": "f673n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.2013439840601845
+        }
+      ]
+    },
+    {
+      "sourceId": "1521592327541035520",
+      "target": "HD109995",
+      "bands": [
+        {
+          "chip": "uvis1",
+          "filter": "f502n",
+          "denseGaiaRelativeToStis": -0.002389818981564318,
+          "denseRelativeToDefaultGaia": 0.0006964875678263649
+        },
+        {
+          "chip": "uvis1",
+          "filter": "f656n",
+          "denseGaiaRelativeToStis": 0.21947667189360298,
+          "denseRelativeToDefaultGaia": -0.0028139811552102545
+        },
+        {
+          "chip": "uvis1",
+          "filter": "f673n",
+          "denseGaiaRelativeToStis": -0.0031733234128338283,
+          "denseRelativeToDefaultGaia": -0.0001675765804993734
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f502n",
+          "denseGaiaRelativeToStis": -0.002389517368464933,
+          "denseRelativeToDefaultGaia": 0.0006964919842871176
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f656n",
+          "denseGaiaRelativeToStis": 0.21947333759767074,
+          "denseRelativeToDefaultGaia": -0.0028139347099169765
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f673n",
+          "denseGaiaRelativeToStis": -0.0031810478695868394,
+          "denseRelativeToDefaultGaia": -0.00016808650174593431
+        }
+      ],
+      "colors": [
+        {
+          "chip": "uvis1",
+          "numerator": "f502n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.18193582213479575
+        },
+        {
+          "chip": "uvis1",
+          "numerator": "f673n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.18257831448362682
+        },
+        {
+          "chip": "uvis2",
+          "numerator": "f502n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.1819333380450937
+        },
+        {
+          "chip": "uvis2",
+          "numerator": "f673n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.18258241373762274
+        }
+      ]
+    },
+    {
+      "sourceId": "3871997546595984000",
+      "target": "HD093329",
+      "bands": [
+        {
+          "chip": "uvis1",
+          "filter": "f502n",
+          "denseGaiaRelativeToStis": -0.016676661411810567,
+          "denseRelativeToDefaultGaia": 0.0005824371038549714
+        },
+        {
+          "chip": "uvis1",
+          "filter": "f656n",
+          "denseGaiaRelativeToStis": 0.235114863015073,
+          "denseRelativeToDefaultGaia": -0.002299839255853753
+        },
+        {
+          "chip": "uvis1",
+          "filter": "f673n",
+          "denseGaiaRelativeToStis": -6.050190841200287e-05,
+          "denseRelativeToDefaultGaia": -0.00026035837414195573
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f502n",
+          "denseGaiaRelativeToStis": -0.016676323866105736,
+          "denseRelativeToDefaultGaia": 0.0005824419507931555
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f656n",
+          "denseGaiaRelativeToStis": 0.2351129398441123,
+          "denseRelativeToDefaultGaia": -0.0022997536797614293
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f673n",
+          "denseGaiaRelativeToStis": -6.0190296036211066e-05,
+          "denseRelativeToDefaultGaia": -0.0002605489144819062
+        }
+      ],
+      "colors": [
+        {
+          "chip": "uvis1",
+          "numerator": "f502n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.2038608164848963
+        },
+        {
+          "chip": "uvis1",
+          "numerator": "f673n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.19040768754850212
+        },
+        {
+          "chip": "uvis2",
+          "numerator": "f502n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.2038593035402877
+        },
+        {
+          "chip": "uvis2",
+          "numerator": "f673n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.19040617465300824
+        }
+      ]
+    },
+    {
+      "sourceId": "2804091414920169344",
+      "target": "HD006229",
+      "bands": [
+        {
+          "chip": "uvis1",
+          "filter": "f502n",
+          "denseGaiaRelativeToStis": 0.00010819181000298883,
+          "denseRelativeToDefaultGaia": 0.00034263006444756883
+        },
+        {
+          "chip": "uvis1",
+          "filter": "f656n",
+          "denseGaiaRelativeToStis": 0.05404507538152048,
+          "denseRelativeToDefaultGaia": -0.0008375560616998845
+        },
+        {
+          "chip": "uvis1",
+          "filter": "f673n",
+          "denseGaiaRelativeToStis": 0.004721934763752156,
+          "denseRelativeToDefaultGaia": -0.00016555755309488607
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f502n",
+          "denseGaiaRelativeToStis": 0.00010860825656733297,
+          "denseRelativeToDefaultGaia": 0.00034263487375563173
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f656n",
+          "denseGaiaRelativeToStis": 0.05404377155103468,
+          "denseRelativeToDefaultGaia": -0.0008375320479790949
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f673n",
+          "denseGaiaRelativeToStis": 0.004715182415596431,
+          "denseRelativeToDefaultGaia": -0.00016595563738364127
+        }
+      ],
+      "colors": [
+        {
+          "chip": "uvis1",
+          "numerator": "f502n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.051171325431215164
+        },
+        {
+          "chip": "uvis1",
+          "numerator": "f673n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.04679414739442278
+        },
+        {
+          "chip": "uvis2",
+          "numerator": "f502n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.051169756655457754
+        },
+        {
+          "chip": "uvis2",
+          "numerator": "f673n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.046799374434755014
+        }
+      ]
+    },
+    {
+      "sourceId": "425940947659705600",
+      "target": "HD005395",
+      "bands": [
+        {
+          "chip": "uvis1",
+          "filter": "f502n",
+          "denseGaiaRelativeToStis": 0.007473444543406371,
+          "denseRelativeToDefaultGaia": 0.00020677764811205535
+        },
+        {
+          "chip": "uvis1",
+          "filter": "f656n",
+          "denseGaiaRelativeToStis": 0.05304542767514597,
+          "denseRelativeToDefaultGaia": -0.00031715802767484647
+        },
+        {
+          "chip": "uvis1",
+          "filter": "f673n",
+          "denseGaiaRelativeToStis": 0.012924881846818836,
+          "denseRelativeToDefaultGaia": -0.00017682697843768302
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f502n",
+          "denseGaiaRelativeToStis": 0.007473981178564237,
+          "denseRelativeToDefaultGaia": 0.00020678200380985778
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f656n",
+          "denseGaiaRelativeToStis": 0.05304421249447433,
+          "denseRelativeToDefaultGaia": -0.0003171484572965788
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f673n",
+          "denseGaiaRelativeToStis": 0.012920298757345794,
+          "denseRelativeToDefaultGaia": -0.00017711882566184833
+        }
+      ],
+      "colors": [
+        {
+          "chip": "uvis1",
+          "numerator": "f502n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.0432763695981766
+        },
+        {
+          "chip": "uvis1",
+          "numerator": "f673n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.038099539463271825
+        },
+        {
+          "chip": "uvis2",
+          "numerator": "f502n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.04327475596486341
+        },
+        {
+          "chip": "uvis2",
+          "numerator": "f673n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.03810278168860748
+        }
+      ]
+    },
+    {
+      "sourceId": "544027809281308544",
+      "target": "HD020039",
+      "bands": [
+        {
+          "chip": "uvis1",
+          "filter": "f502n",
+          "denseGaiaRelativeToStis": 0.00425185325474664,
+          "denseRelativeToDefaultGaia": 0.00036286191791345956
+        },
+        {
+          "chip": "uvis1",
+          "filter": "f656n",
+          "denseGaiaRelativeToStis": 0.05623352651813507,
+          "denseRelativeToDefaultGaia": -0.0008327923257509529
+        },
+        {
+          "chip": "uvis1",
+          "filter": "f673n",
+          "denseGaiaRelativeToStis": -0.0017675494425188898,
+          "denseRelativeToDefaultGaia": -0.00020447019003022593
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f502n",
+          "denseGaiaRelativeToStis": 0.0042522141795180435,
+          "denseRelativeToDefaultGaia": 0.0003628666688453297
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f656n",
+          "denseGaiaRelativeToStis": 0.05623272286947545,
+          "denseRelativeToDefaultGaia": -0.0008327563327129583
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f673n",
+          "denseGaiaRelativeToStis": -0.0017735014052688847,
+          "denseRelativeToDefaultGaia": -0.00020486892557902703
+        }
+      ],
+      "colors": [
+        {
+          "chip": "uvis1",
+          "numerator": "f502n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.049214186028297746
+        },
+        {
+          "chip": "uvis1",
+          "numerator": "f673n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.05491311770026275
+        },
+        {
+          "chip": "uvis2",
+          "numerator": "f502n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.049213120900800655
+        },
+        {
+          "chip": "uvis2",
+          "numerator": "f673n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.05491803370488124
+        }
+      ]
+    },
+    {
+      "sourceId": "3010244175773318144",
+      "target": "HD037828",
+      "bands": [
+        {
+          "chip": "uvis1",
+          "filter": "f502n",
+          "denseGaiaRelativeToStis": 0.014412572985144312,
+          "denseRelativeToDefaultGaia": 0.0001439476871625267
+        },
+        {
+          "chip": "uvis1",
+          "filter": "f656n",
+          "denseGaiaRelativeToStis": 0.06840098493041835,
+          "denseRelativeToDefaultGaia": -0.0005088673510849073
+        },
+        {
+          "chip": "uvis1",
+          "filter": "f673n",
+          "denseGaiaRelativeToStis": 0.02860314470734182,
+          "denseRelativeToDefaultGaia": -0.0001664747004836986
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f502n",
+          "denseGaiaRelativeToStis": 0.01441302298050795,
+          "denseRelativeToDefaultGaia": 0.00014395166180358743
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f656n",
+          "denseGaiaRelativeToStis": 0.06840045886035506,
+          "denseRelativeToDefaultGaia": -0.000508836218620079
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f673n",
+          "denseGaiaRelativeToStis": 0.028599635965080195,
+          "denseRelativeToDefaultGaia": -0.00016674315708842258
+        }
+      ],
+      "colors": [
+        {
+          "chip": "uvis1",
+          "numerator": "f502n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.05053197507936602
+        },
+        {
+          "chip": "uvis1",
+          "numerator": "f673n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.03724990971032138
+        },
+        {
+          "chip": "uvis2",
+          "numerator": "f502n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.05053108638443926
+        },
+        {
+          "chip": "uvis2",
+          "numerator": "f673n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.037252719769261144
+        }
+      ]
+    },
+    {
+      "sourceId": "2237963804179250176",
+      "target": "HD191277",
+      "bands": [
+        {
+          "chip": "uvis1",
+          "filter": "f502n",
+          "denseGaiaRelativeToStis": 0.00620215898851062,
+          "denseRelativeToDefaultGaia": 0.0005387918692345561
+        },
+        {
+          "chip": "uvis1",
+          "filter": "f656n",
+          "denseGaiaRelativeToStis": 0.051076127785585346,
+          "denseRelativeToDefaultGaia": -0.0001866320924530651
+        },
+        {
+          "chip": "uvis1",
+          "filter": "f673n",
+          "denseGaiaRelativeToStis": 0.012056008903242432,
+          "denseRelativeToDefaultGaia": -0.00013447668251387324
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f502n",
+          "denseGaiaRelativeToStis": 0.0062030832611419395,
+          "denseRelativeToDefaultGaia": 0.0005387976757094126
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f656n",
+          "denseGaiaRelativeToStis": 0.05107552313279062,
+          "denseRelativeToDefaultGaia": -0.0001866312171104889
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f673n",
+          "denseGaiaRelativeToStis": 0.01205597299358585,
+          "denseRelativeToDefaultGaia": -0.0001347413571373135
+        }
+      ],
+      "colors": [
+        {
+          "chip": "uvis1",
+          "numerator": "f502n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.0426933574179974
+        },
+        {
+          "chip": "uvis1",
+          "numerator": "f673n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.0371239702347258
+        },
+        {
+          "chip": "uvis2",
+          "numerator": "f502n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.04269192734876348
+        },
+        {
+          "chip": "uvis2",
+          "numerator": "f673n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.037123450485179954
+        }
+      ]
+    },
+    {
+      "sourceId": "1505343882144388864",
+      "target": "HD123657",
+      "bands": [
+        {
+          "chip": "uvis1",
+          "filter": "f502n",
+          "denseGaiaRelativeToStis": 0.19218337787676498,
+          "denseRelativeToDefaultGaia": 0.0007582471163978255
+        },
+        {
+          "chip": "uvis1",
+          "filter": "f656n",
+          "denseGaiaRelativeToStis": -0.06350824049649095,
+          "denseRelativeToDefaultGaia": 0.0006740600928716312
+        },
+        {
+          "chip": "uvis1",
+          "filter": "f673n",
+          "denseGaiaRelativeToStis": -0.07122455497064373,
+          "denseRelativeToDefaultGaia": -0.0017653644999253704
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f502n",
+          "denseGaiaRelativeToStis": 0.19218567994237112,
+          "denseRelativeToDefaultGaia": 0.0007582535766732512
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f656n",
+          "denseGaiaRelativeToStis": -0.06350935868424323,
+          "denseRelativeToDefaultGaia": 0.0006740729622245478
+        },
+        {
+          "chip": "uvis2",
+          "filter": "f673n",
+          "denseGaiaRelativeToStis": -0.07123855752963038,
+          "denseRelativeToDefaultGaia": -0.0017660987045411414
+        }
+      ],
+      "colors": [
+        {
+          "chip": "uvis1",
+          "numerator": "f502n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": 0.27303135962329605
+        },
+        {
+          "chip": "uvis1",
+          "numerator": "f673n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.008239596767240842
+        },
+        {
+          "chip": "uvis2",
+          "numerator": "f502n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": 0.27303533783035605
+        },
+        {
+          "chip": "uvis2",
+          "numerator": "f673n",
+          "denominator": "f656n",
+          "denseGaiaRelativeToStis": -0.008253364747487169
+        }
+      ]
+    }
+  ],
+  "absoluteCalibrationValidated": false,
+  "scientificClosures": 0,
+  "pixInsightExecutions": 0,
+  "packageFilesVerified": 169
+}

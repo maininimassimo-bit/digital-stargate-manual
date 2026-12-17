@@ -1,0 +1,7 @@
+# BKL-046 MARS · Rilettura indipendente del riferimento mono dopo SPFC
+
+Il riferimento prima di MGC deve contenere i pixel del FITS codificato e le sette proprietà SPFC attese. La copia priva delle proprietà viene respinta anche quando i pixel sono identici. Il verificatore lega l'impronta del FITS e quella dello XISF alla ricevuta del processo originale e controlla i tipi, i valori e la posizione delle proprietà nell'unica immagine XISF.
+
+Il collaudo ha usato i FITS codificati reali di Orion e M20 con proprietà SPFC sintetiche. Tre forme non compresse hanno restituito le sette proprietà per campo. Dodici casi per campo sono stati respinti, inclusi proprietà assenti o duplicate, ambito di processo estraneo, checksum errato e blocco vettoriale sovrapposto ai pixel. Il controllo Orion ha verificato anche 9.461.760 campioni e 1.089 posizioni WCS con trattamento MGC simulato.
+
+Resta da verificare la serializzazione effettiva di PixInsight e collegare l'attestazione all'avvio autorizzato. Il profilo collaudato è monolitico e usa proprietà non compresse. Nessuna esecuzione nativa, ammissione R4 o chiusura scientifica. [Presentazione MGC di PixInsight](https://www.youtube.com/watch?v=BHE3J069NCo)

@@ -1,0 +1,207 @@
+{
+  "schema": "BKL051_F06_QHY695A_AMD64_SIGNED_CATALOG_COVERAGE_V1",
+  "sdk": {
+    "signTool": {
+      "name": "signtool.exe",
+      "bytes": 543184,
+      "sha256": "0d0189af3356554a462c2a60d0d59f6006b68d743f5c0cc93c530b083706f075",
+      "authenticode": "Valid",
+      "publisher": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+    },
+    "packageSha256": "4c2e0d85f3490e7f7c065c35b4c47fe913b1bc9627e9711ae349b2cdc7edc791",
+    "version": "10.0.26100.9457"
+  },
+  "catalog": {
+    "signature": {
+      "name": "QHYCamerasx64.cat",
+      "bytes": 26270,
+      "sha256": "efc43db770219354e105289eff097bfb059553b81f2ed6a0894c656a468356ae",
+      "authenticode": "Valid",
+      "publisher": "CN=Microsoft Windows Hardware Compatibility Publisher, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+    },
+    "kernelVerification": {
+      "exit": 0,
+      "missingMember": false
+    }
+  },
+  "coveredMembers": [
+    {
+      "path": "QHYCameras.inf",
+      "signature": {
+        "name": "QHYCameras.inf",
+        "bytes": 29490,
+        "sha256": "61ceec8e5d431505f88ba9d51530008ce4e136750efe760ec8cf1a99bd3779bd",
+        "authenticode": "UnknownError",
+        "publisher": null
+      },
+      "catalogVerification": {
+        "exit": 0,
+        "missingMember": false
+      }
+    },
+    {
+      "path": "x86_64\\QHYCameras_FW.sys",
+      "signature": {
+        "name": "QHYCameras_FW.sys",
+        "bytes": 11765960,
+        "sha256": "7b38ccdc27c5b67c4c1adb64db201cef3d1f37ee822184ba28e15d2166f71173",
+        "authenticode": "Valid",
+        "publisher": "CN=Microsoft Windows Hardware Compatibility Publisher, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+      },
+      "catalogVerification": {
+        "exit": 0,
+        "missingMember": false
+      }
+    },
+    {
+      "path": "x86_64\\QHYCameras_IO.sys",
+      "signature": {
+        "name": "QHYCameras_IO.sys",
+        "bytes": 85072,
+        "sha256": "8af838bc3cbb23f950fd06557622e72c1955a8294c2645fa4995eaccf1ead883",
+        "authenticode": "Valid",
+        "publisher": "CN=Cypress Semiconductor Corporation, OU=Manufacturing, O=Cypress Semiconductor Corporation, L=San Jose, S=California, C=US"
+      },
+      "catalogVerification": {
+        "exit": 0,
+        "missingMember": false
+      }
+    }
+  ],
+  "vendorFilesOutsideCatalog": [
+    {
+      "path": "x86_64\\WdfCoInstaller01009.dll",
+      "signature": {
+        "name": "WdfCoInstaller01009.dll",
+        "bytes": 1732048,
+        "sha256": "3025ac6f2ff263a1d46b91bd2acdd86fbeb7a0f1f9c8ccc2f2928548b43de04c",
+        "authenticode": "Valid",
+        "publisher": "CN=Microsoft Windows Component Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+      },
+      "catalogVerification": {
+        "exit": 1,
+        "missingMember": true
+      }
+    },
+    {
+      "path": "DrvInst.dll",
+      "signature": {
+        "name": "DrvInst.dll",
+        "bytes": 22920,
+        "sha256": "50e80a9e0b8aa515443247eb817b905b670d96a78f971a1bea8928ebd9f336bb",
+        "authenticode": "Valid",
+        "publisher": "CN=\"Light Speed Vision (Beijing) Co.,Ltd.\", O=\"Light Speed Vision (Beijing) Co.,Ltd.\", L=Beijing, S=Beijing, C=CN"
+      },
+      "catalogVerification": {
+        "exit": 1,
+        "missingMember": true
+      }
+    },
+    {
+      "path": "DrvUninst.exe",
+      "signature": {
+        "name": "DrvUninst.exe",
+        "bytes": 302592,
+        "sha256": "ae78c600616deb1b3652c6b0a4c85dfb41e4f01f18e040f59821456457101163",
+        "authenticode": "NotSigned",
+        "publisher": null
+      },
+      "catalogVerification": {
+        "exit": 1,
+        "missingMember": true
+      }
+    }
+  ],
+  "coInstaller": {
+    "registeredByAmd64Arms": [
+      "1ST",
+      "2ND"
+    ],
+    "copiedByAmd64CoInstallerInfSection": false,
+    "alreadyInSystem32": false
+  },
+  "ascomInstaller": {
+    "name": "QHYCCD-ASCOM-Platform6.5-V26.06.03.14.exe",
+    "bytes": 3393056,
+    "sha256": "bea5868ed618537dd908617e8b69065072b3afce97c8c726bf1fb1bce22d1830",
+    "authenticode": "NotSigned",
+    "publisher": null
+  },
+  "ascomInspectedLibraries": [
+    {
+      "path": "ASCOM.QHYCCD.Camera.dll",
+      "signature": {
+        "name": "ASCOM.QHYCCD.Camera.dll",
+        "bytes": 435200,
+        "sha256": "eb2664577b8f8f3a4cfb038feb0d961ecb80b9bb239f110fb66223b7da74c328",
+        "authenticode": "NotSigned",
+        "publisher": null
+      }
+    },
+    {
+      "path": "ASCOM.QHYCCD_CAM2.Camera.dll",
+      "signature": {
+        "name": "ASCOM.QHYCCD_CAM2.Camera.dll",
+        "bytes": 435200,
+        "sha256": "74d36783be10957b67bad8c46d6de966b20fc2ed3fe5f61627828a127252975c",
+        "authenticode": "NotSigned",
+        "publisher": null
+      }
+    },
+    {
+      "path": "ASCOM.QHYCCD_GUIDER.Camera.dll",
+      "signature": {
+        "name": "ASCOM.QHYCCD_GUIDER.Camera.dll",
+        "bytes": 435200,
+        "sha256": "3566f252eb741f3da087d5bef7b46deca7fbb6e11f7c4d74e3cf44d56437e3ce",
+        "authenticode": "NotSigned",
+        "publisher": null
+      }
+    },
+    {
+      "path": "x64\\qhyccd1.dll",
+      "signature": {
+        "name": "qhyccd1.dll",
+        "bytes": 6097408,
+        "sha256": "c84866c9cd7c0d5213d407d0dc65fc156408aa4b71bf513ce0d7b71f3418fbbc",
+        "authenticode": "NotSigned",
+        "publisher": null
+      }
+    },
+    {
+      "path": "x64\\qhyccd2.dll",
+      "signature": {
+        "name": "qhyccd2.dll",
+        "bytes": 6097408,
+        "sha256": "c84866c9cd7c0d5213d407d0dc65fc156408aa4b71bf513ce0d7b71f3418fbbc",
+        "authenticode": "NotSigned",
+        "publisher": null
+      }
+    },
+    {
+      "path": "x64\\qhyccdguider.dll",
+      "signature": {
+        "name": "qhyccdguider.dll",
+        "bytes": 6097408,
+        "sha256": "c84866c9cd7c0d5213d407d0dc65fc156408aa4b71bf513ce0d7b71f3418fbbc",
+        "authenticode": "NotSigned",
+        "publisher": null
+      }
+    }
+  ],
+  "negativeControls": {
+    "alteredInf": {
+      "exit": 1,
+      "missingMember": true
+    },
+    "alteredFirmware": {
+      "exit": 1,
+      "missingMember": true
+    }
+  },
+  "usbDevicesPresent": 0,
+  "driverStoreChanged": false,
+  "ascomRegistered": false,
+  "admissionRequested": false,
+  "pixInsightStarted": false
+}

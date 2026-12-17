@@ -1,0 +1,607 @@
+{
+    "language":  "it-IT",
+    "cases":  [
+                  {
+                      "case":  "positive",
+                      "dark":  false,
+                      "pixels":  14,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  true,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "d7a97ef59846c5ae62f56ecc21eb3971fa59e3747e69221f375648fb49c061b6"
+                  },
+                  {
+                      "case":  "positive",
+                      "dark":  false,
+                      "pixels":  14,
+                      "variant":  "twice",
+                      "accepted":  true,
+                      "expectedPositive":  true,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "f0cb412ca51a0902101944b4ba5070b80d66db4bfde1209c4041bce3c5cdf4c4"
+                  },
+                  {
+                      "case":  "foreign",
+                      "dark":  false,
+                      "pixels":  14,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "829fed3be3551ec66376eb4fa2fe16e96e23828f47d43832353a2701fea407ed"
+                  },
+                  {
+                      "case":  "foreign",
+                      "dark":  false,
+                      "pixels":  14,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "a03533debf74f2fc0b1fd67f0b898531adca038172a00db6a4c72a620f058530"
+                  },
+                  {
+                      "case":  "missing",
+                      "dark":  false,
+                      "pixels":  14,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  0,
+                      "imageSha256":  "50bdbad4f67c5575f55506fdc0fa6aa933fae75855e83fc4e97bb613d79d5042"
+                  },
+                  {
+                      "case":  "missing",
+                      "dark":  false,
+                      "pixels":  14,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "157e6997ee5530d0e92020e4dfbc85ff186461439ebea4a0313d20963994b213"
+                  },
+                  {
+                      "case":  "reversed",
+                      "dark":  false,
+                      "pixels":  14,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  0,
+                      "imageSha256":  "d3186d59f002aa7819acd3aed7ff69256a32e9339b910a57d169e90d4b20c1e2"
+                  },
+                  {
+                      "case":  "reversed",
+                      "dark":  false,
+                      "pixels":  14,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "abea8d8a25175eb961a2336fb50371a0ce528302c0cf36564cc2152c5827148b"
+                  },
+                  {
+                      "case":  "duplicate",
+                      "dark":  false,
+                      "pixels":  14,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "5fed2dc52b61417db0f84b4115a9070939fe56e3461a665a1c2870b8397fc352"
+                  },
+                  {
+                      "case":  "duplicate",
+                      "dark":  false,
+                      "pixels":  14,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  3,
+                      "imageSha256":  "f524e8e839a18b880d80b7b4d6fa6e18ca21a165cfb4800c4440ec3b16aae496"
+                  },
+                  {
+                      "case":  "positive",
+                      "dark":  true,
+                      "pixels":  14,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  true,
+                      "recognizedCodes":  0,
+                      "imageSha256":  "8fd0cbf59b21f6277e74cb90a9a8cfbda886f82287a86d19e9d20326b407e662"
+                  },
+                  {
+                      "case":  "positive",
+                      "dark":  true,
+                      "pixels":  14,
+                      "variant":  "twice",
+                      "accepted":  true,
+                      "expectedPositive":  true,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "4f4e00d0aa0f75fe160777080815031097759ccc3caecc025b71450ff9da3c01"
+                  },
+                  {
+                      "case":  "foreign",
+                      "dark":  true,
+                      "pixels":  14,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "072e7512034658ae33e04d3c8d09b2ee227029d2c78cdc276ad2d0eb6363598f"
+                  },
+                  {
+                      "case":  "foreign",
+                      "dark":  true,
+                      "pixels":  14,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "e68a9e3ddc5644fa526da4a76cf4ddbbd662dc032f2d0aae46d5a2b825afb526"
+                  },
+                  {
+                      "case":  "missing",
+                      "dark":  true,
+                      "pixels":  14,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  0,
+                      "imageSha256":  "02dba23980c0d155eeb139f82197f9ac9c171ce7be59f26bda864ec867724e27"
+                  },
+                  {
+                      "case":  "missing",
+                      "dark":  true,
+                      "pixels":  14,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "acbf58a2a2396aa92fc6965ad2a44e51bf04d9f1bef4182ef838ba4817d2ac2a"
+                  },
+                  {
+                      "case":  "reversed",
+                      "dark":  true,
+                      "pixels":  14,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "125f057dfb870b0ee671262fd66eee8e52ffaffc02ff246f1360f1ddcfe81fbf"
+                  },
+                  {
+                      "case":  "reversed",
+                      "dark":  true,
+                      "pixels":  14,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "4f04e2b687cfa662e6cbba53668c0e5a365acee285bd0d2efcd11476d569c386"
+                  },
+                  {
+                      "case":  "duplicate",
+                      "dark":  true,
+                      "pixels":  14,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  0,
+                      "imageSha256":  "d4dc5dfe3c83d6bc8acdd98397238812198f51b9a7421cf2a308264e64c2684f"
+                  },
+                  {
+                      "case":  "duplicate",
+                      "dark":  true,
+                      "pixels":  14,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  3,
+                      "imageSha256":  "af6d8a961569f28ed9fb800bf0755674b905c2cfe166109eed6af36d4e9d2094"
+                  },
+                  {
+                      "case":  "positive",
+                      "dark":  false,
+                      "pixels":  18,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  true,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "2897507847db3c1e36252cd2d04c2ad866a004435012da87c818ef5d4249962f"
+                  },
+                  {
+                      "case":  "positive",
+                      "dark":  false,
+                      "pixels":  18,
+                      "variant":  "twice",
+                      "accepted":  true,
+                      "expectedPositive":  true,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "68b8d3d6e51c89ea5b88da1f9549e77f14fb346d7e5de7585fb202be5efd6d78"
+                  },
+                  {
+                      "case":  "foreign",
+                      "dark":  false,
+                      "pixels":  18,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "55f8dcf669a1990bb9315beae151be072890be043728930b4edb84b8cfcb703e"
+                  },
+                  {
+                      "case":  "foreign",
+                      "dark":  false,
+                      "pixels":  18,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "c5be14bb0b4ce92ac6eea9a8e0eafd1515a34aaed1c866a89205b06b71192d22"
+                  },
+                  {
+                      "case":  "missing",
+                      "dark":  false,
+                      "pixels":  18,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "cb8eb657a684d696c6d1b55b164765783e16cffd168b45065d8f9d899df8fe09"
+                  },
+                  {
+                      "case":  "missing",
+                      "dark":  false,
+                      "pixels":  18,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "19530cf9d476e38045d7d9b71c141f6e9a8843de068b9ced05a7d7e4bf56e162"
+                  },
+                  {
+                      "case":  "reversed",
+                      "dark":  false,
+                      "pixels":  18,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "cb0e2afe85bae11c16b129a01289066c40220cb48349474044a4c3efab16afd6"
+                  },
+                  {
+                      "case":  "reversed",
+                      "dark":  false,
+                      "pixels":  18,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "75d890dd9468b12ddc7f6811f632891809094208b91befa2d083a3ab83752d58"
+                  },
+                  {
+                      "case":  "duplicate",
+                      "dark":  false,
+                      "pixels":  18,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "38c93cb531188d615a0f52574cc5ec46fd4daa2c70c4c9dc762d59df315b6d3e"
+                  },
+                  {
+                      "case":  "duplicate",
+                      "dark":  false,
+                      "pixels":  18,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  3,
+                      "imageSha256":  "3faef41321327546d85bd610108f49f8227bedf3b873c8bca92cb37b5f7c0a46"
+                  },
+                  {
+                      "case":  "positive",
+                      "dark":  true,
+                      "pixels":  18,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  true,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "79c757e95bd0fe359fb00882005f78a1ff762b4da9c1513c09edf0d4c59877ac"
+                  },
+                  {
+                      "case":  "positive",
+                      "dark":  true,
+                      "pixels":  18,
+                      "variant":  "twice",
+                      "accepted":  true,
+                      "expectedPositive":  true,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "e273457b3e487d1c11b31d772de12cbdf206331bf1b9df74f755747b58fcf546"
+                  },
+                  {
+                      "case":  "foreign",
+                      "dark":  true,
+                      "pixels":  18,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "87d28a97dfae9ce6d40d3eb74309907c3c6a0c3a9464dae9ae0a57996b739e9d"
+                  },
+                  {
+                      "case":  "foreign",
+                      "dark":  true,
+                      "pixels":  18,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "bb1b032dfdf3e98e6469e8711610798b9761f5834b38a9768245dcbd8d2a4808"
+                  },
+                  {
+                      "case":  "missing",
+                      "dark":  true,
+                      "pixels":  18,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "41aa764778413a42d22bf04b7defdd7027bfbf989d844824cff9eb458c2f4bf0"
+                  },
+                  {
+                      "case":  "missing",
+                      "dark":  true,
+                      "pixels":  18,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "46c03ddd630fc7aeef77e8fa775f4ca06ec8ebf79858a2a6731c66872733f4eb"
+                  },
+                  {
+                      "case":  "reversed",
+                      "dark":  true,
+                      "pixels":  18,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "065590d71b21e6d8dd35266f0bfb4c5edd5f584491ace87d0b84b5f16112dbd2"
+                  },
+                  {
+                      "case":  "reversed",
+                      "dark":  true,
+                      "pixels":  18,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "3e5b0d423be36b69d1083e68096a92ceea08d455d30f01cf1ba543bc7a18c29c"
+                  },
+                  {
+                      "case":  "duplicate",
+                      "dark":  true,
+                      "pixels":  18,
+                      "variant":  "direct",
+                      "accepted":  true,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "6d8709a8599f270b038dc1c2a1713e6920feebab6482a11166f12ad276a17268"
+                  },
+                  {
+                      "case":  "duplicate",
+                      "dark":  true,
+                      "pixels":  18,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  3,
+                      "imageSha256":  "3ce3f6458c9c8a21022992b0418ad35af9f93daee3bd9b6af9ab8dc458ca9667"
+                  },
+                  {
+                      "case":  "positive",
+                      "dark":  false,
+                      "pixels":  22,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  true,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "2556503431087f014cd0a4e45b5a3b29d11e315cf4a60e8159d798cbd5663390"
+                  },
+                  {
+                      "case":  "positive",
+                      "dark":  false,
+                      "pixels":  22,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  true,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "642aa948f0585e90b338ce055582a13b82ef11902e6ed7b6379989d28e021657"
+                  },
+                  {
+                      "case":  "foreign",
+                      "dark":  false,
+                      "pixels":  22,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "1da55478c6440d27fcc603b043c4b955bc6e5a38ac886b5890779a74cac93a27"
+                  },
+                  {
+                      "case":  "foreign",
+                      "dark":  false,
+                      "pixels":  22,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "fd3f106fe664a90ccef1d9459d5cfcc6726e84c9e4cc0193c9bbb484139784fb"
+                  },
+                  {
+                      "case":  "missing",
+                      "dark":  false,
+                      "pixels":  22,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "66dd7e3c1350e23522fc395ac74652b5103bf7af8457b9b91ad207913f212ee9"
+                  },
+                  {
+                      "case":  "missing",
+                      "dark":  false,
+                      "pixels":  22,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  0,
+                      "imageSha256":  "4d2a508f2f6d2aafedcb838ab21b557fea2f11434da7db86391b45971a5ee97e"
+                  },
+                  {
+                      "case":  "reversed",
+                      "dark":  false,
+                      "pixels":  22,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  0,
+                      "imageSha256":  "7baea5e573e0e71f3454552a747b9da66b95c825d7c863330151940dfdb254e9"
+                  },
+                  {
+                      "case":  "reversed",
+                      "dark":  false,
+                      "pixels":  22,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "cb9435b1b0dfcba0496e057248e30891ff1740b922b7fb05d3571d5d003ab01c"
+                  },
+                  {
+                      "case":  "duplicate",
+                      "dark":  false,
+                      "pixels":  22,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "1b82914d10b5da591c1e8b81e882921c056bd69f6bd7d9efebb4d7d6858d25b0"
+                  },
+                  {
+                      "case":  "duplicate",
+                      "dark":  false,
+                      "pixels":  22,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "18e1eb39eb8ec527cbeac52748faa2853753c5c514ff4c2aafafe4b47bdb0056"
+                  },
+                  {
+                      "case":  "positive",
+                      "dark":  true,
+                      "pixels":  22,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  true,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "27347621fdd9527c7dbda8bf687f318aded75115f9ab10703aff2c1521bff9c1"
+                  },
+                  {
+                      "case":  "positive",
+                      "dark":  true,
+                      "pixels":  22,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  true,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "a102b75cddac81f63b91d6868628d36eec2c271ad1641bba6801289c3aec4153"
+                  },
+                  {
+                      "case":  "foreign",
+                      "dark":  true,
+                      "pixels":  22,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "b304c312f270299c2cf0f0493cf2321bc5f9ef621ad763b54ca2720abb066dce"
+                  },
+                  {
+                      "case":  "foreign",
+                      "dark":  true,
+                      "pixels":  22,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  2,
+                      "imageSha256":  "ea0ec080ed5fa27c2e93480a20b065d4dfa2dae6becd14953a8a44264dd60234"
+                  },
+                  {
+                      "case":  "missing",
+                      "dark":  true,
+                      "pixels":  22,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "528a3e76829a6764513a7e75ae662d5156e00fe3b6e9859e45de26cb8a9d284d"
+                  },
+                  {
+                      "case":  "missing",
+                      "dark":  true,
+                      "pixels":  22,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "c5f4582ef33511b75f54d4f47de44bc942744a29e635c1efa6fb4a94547e6baa"
+                  },
+                  {
+                      "case":  "reversed",
+                      "dark":  true,
+                      "pixels":  22,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "985c896063278bcda11f110b938e58679a5598dac57b096cf3824f9d9d9faf04"
+                  },
+                  {
+                      "case":  "reversed",
+                      "dark":  true,
+                      "pixels":  22,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "1f0f22a6f25a977475bdbdbe5b9813a6bcccc39346784436830546dd146013f9"
+                  },
+                  {
+                      "case":  "duplicate",
+                      "dark":  true,
+                      "pixels":  22,
+                      "variant":  "direct",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "b8afd5bac16de7910444f9a010197affdd196eb5022b1522fbc95d057a2d97ea"
+                  },
+                  {
+                      "case":  "duplicate",
+                      "dark":  true,
+                      "pixels":  22,
+                      "variant":  "twice",
+                      "accepted":  false,
+                      "expectedPositive":  false,
+                      "recognizedCodes":  1,
+                      "imageSha256":  "22e9816d3802b86321e7403cf1d2ef1dd21024a3012eb9e3d7d458b8fb521183"
+                  }
+              ],
+    "ownFixtureOnly":  true,
+    "nativePixInsightExecuted":  false
+}

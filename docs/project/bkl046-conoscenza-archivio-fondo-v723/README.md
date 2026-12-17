@@ -1,0 +1,7 @@
+# BKL-046 · Originali sul fondo e sulla normalizzazione v723
+
+Il lotto ripristina i byte di 36 rapporti della conoscenza storica v1.146. Il controllo dei valori JSON decodificati ha verificato che i riferimenti assoluti puntino al solo albero storico di Digital StarGate PixInsight, nei rami lavoro, studio, replica e conoscenza. I riferimenti sono nomi di artefatti. I relativi file sorgente e dati non sono inclusi. [Impronte](impronte.json)
+
+I rapporti conservano i registri dei campi di sviluppo e verifica, le schede di BackgroundNeutralization, DBE, ImageIntegration e LocalNormalization, i rigetti delle tabelle dei campioni, il controllo dei prodotti XNML e le ricevute di riconciliazione del registro. I registri distinguono i nuovi frame dalle ripetizioni, dalle sorgenti nello stesso campo e dalle riletture. Le verifiche XNML qui documentate comprendono la struttura e i metadati dei prodotti del ramo esaminato. La validazione scientifica e l'estensione delle conclusioni ai consumatori e agli altri ingressi restano circoscritte dalle prove citate.
+
+Per riprodurre le copie eseguire estrai.py con la capsula, l'inventario v590 e una directory vuota. Nessuna prova nativa nuova e nessuna chiusura scientifica. [Lotto v722](../bkl046-conoscenza-percorsi-installazione-v722/README.md)

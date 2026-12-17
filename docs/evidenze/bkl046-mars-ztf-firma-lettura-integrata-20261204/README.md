@@ -1,0 +1,7 @@
+# BKL-046 MARS · Firmatario e lettore terminale M20 in replica R4
+
+Il verificatore dei permessi usa direttamente il lettore della trascrizione del padre originale. Il collegamento consente una sola associazione al tentativo. Il collaudo ha usato il descrittore Orion/M20, la stessa prenotazione R4 della replica e il transcript generato sulla pipe reale. Ha respinto la chiusura prima dell'associazione e dopo la sostituzione del transcript, anche a permesso già emesso.
+
+Un permesso di chiusura firmato con chiavi di prova è stato consumato nei due casi con trascrizione valida. Il firmatario ha respinto una dichiarazione di uscita priva di riscontro indipendente. Il coordinatore R4 della replica ha poi rilasciato la prenotazione solo con uscita a zero del padre, osservata tramite handle. Con codice 17 la prenotazione è stata trattenuta. Gli altri quattro casi non hanno consumato un permesso.
+
+La firma, la finestra, il modello, la diagnosi e l'inventario iniziale sono di prova. Il collegamento del servizio operativo alla sorgente autenticata e la qualifica del launcher nativo rimangono da eseguire. Il registro canonico riletto era identico. Nessuna nuova prova PixInsight, ammissione canonica o chiusura scientifica.

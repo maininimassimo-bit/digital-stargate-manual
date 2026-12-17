@@ -1,0 +1,7 @@
+# BKL-051 F06 · Chiusura del timer alla ricezione di una revisione console irregolare
+
+Il ramo di rigetto del gate di revisione nella candidata v10 respingeva la promessa e tratteneva il timer fino alla scadenza, fino a 60 secondi. Il comportamento si riproduce con un'impronta console malformata e con una proprietà accessor. La riapertura del gate era già respinta.
+
+Una candidata separata riusa la stessa transizione di fallimento già usata per errori esterni e scadenza. In tutti e sei i casi del controllo mirato il timer è cancellato o consumato. I rifiuti continuano a impedire la riapertura e a lasciare assente un'evidenza accettata. Passano anche le tre suite preesistenti di archivio grafico, legame con il supervisore e supervisore nativo in fixture. I test che importano moduli CommonJS sono stati eseguiti da una replica su O:, perché dal percorso UNC il resolver Node ha restituito ERR_INVALID_PACKAGE_CONFIG tentando di leggere package.json al livello del server. I file e le ricevute sono archiviati sul K: fisico.
+
+Il manifest è stato riletto dal loader sui 24 membri. L'unico membro diverso è console-review-gate.cjs. Il soggetto precedente è respinto con questo nuovo manifest, come previsto. Il riscontro di soggetto usa il bootstrap di collaudo. Il soggetto di produzione richiede un bootstrap e una fiducia attestati, oltre a nuove revisioni per la modifica. Nessuna installazione, ammissione o esecuzione PixInsight è stata richiesta.

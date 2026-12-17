@@ -1,0 +1,30 @@
+{
+  "schema": "BKL046_MARS_V12_RECOVERY_AUTHORIZATION_FIXTURE_V1",
+  "reservation": "fe07f35f-ab77-430a-87b7-a529f2187768",
+  "requestSha256": "3032fe8ef24187e615529fa93a34b18a51eea333d3497b0a3c313b2eb169497c",
+  "verifierSha256": "048da8db40e54ea60506506007dc7a5c05e39076f0870863950a49ac94d0dbda",
+  "scenariosAccepted": [
+    "CLOSE_SIGNATURE_ONLY",
+    "RECONCILIATION_SIGNATURE_AND_SAME_HANDLE_FIXTURE"
+  ],
+  "refused": [
+    "untrusted_pin",
+    "other_reservation",
+    "other_window",
+    "program_changed",
+    "rq_reviews_other_arb",
+    "wrong_arb_signing_key",
+    "expired_close",
+    "duplicate_close",
+    "nonzero_exit",
+    "other_handle",
+    "altered_attempt",
+    "close_grant_for_reconciliation",
+    "reconcile_grant_for_close",
+    "unbound_exit_grant"
+  ],
+  "productionKeysUsed": false,
+  "verifiedAuthenticNativeExit": false,
+  "canonicalRegistryWritten": false,
+  "pixInsightInputSent": false
+}

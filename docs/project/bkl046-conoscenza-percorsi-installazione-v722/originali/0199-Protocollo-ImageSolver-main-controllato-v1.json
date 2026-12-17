@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "DSG_IMAGE_SOLVER_ENTRY_MAIN_PROTOCOL_V1",
+  "date": "2026-10-13",
+  "status": "FROZEN_BEFORE_NATIVE_CONTROLLED_EXECUTION",
+  "source": {
+    "path": "C:\\Program Files\\PixInsight\\src\\scripts\\ImageSolver\\ImageSolver.js",
+    "sha256": "50c587378c8c204974f0791072d39eb0c7e453ce3f742f79fcb82383c84a27c7",
+    "lines": 215,
+    "readRangesThisTurn": [
+      [
+        1,
+        110
+      ],
+      [
+        111,
+        215
+      ]
+    ],
+    "functionExtraction": "Original function main from function main() to just before standalone main(); call; no branch edits."
+  },
+  "nativeRuntime": "PixInsight1.9.5 build1706 PJSR,V8; originalmain body executed,not full originalentry/startup/numericalsolver.",
+  "cases": [
+    "reset_exit",
+    "reset_then_view",
+    "view_solve_throw",
+    "view_print_throw",
+    "active_success",
+    "empty_noninteractive",
+    "batch_success",
+    "batch_empty_open",
+    "batch_open_throw",
+    "batch_solve_throw",
+    "batch_save_throw",
+    "batch_print_throw",
+    "batch_close_throw",
+    "view_metadata_parameters_throw",
+    "view_config_parameters_throw",
+    "reset_both",
+    "interactive_cancel",
+    "interactive_reset_accept",
+    "interactive_empty_accepted"
+  ],
+  "controlledDependencies": [
+    "Parameters andSettings:lexical doubles, no native preference access or writes.",
+    "ImageSolver constructor/config/metadata/numericalsolve/save:lexical doubles and traced failures.",
+    "ImageWindow/MessageBox/ImageSolverDialog/console/Runtime:lexical doubles;no actual images,dialogs or resets."
+  ],
+  "expectedDiscriminatoryContracts": [
+    "Reset exit returns beforeconstructor;bothresetflags remove onlyonce dueearlyreturn.",
+    "View/active parameter saves before solve;view metadata settings aftersolve beforeprint/resultcounter.",
+    "Batch opened window solver/save/print failures captured and closed;nextfile continues unlesscleanup itself throws.",
+    "Injected ImageWindow.open throw leavesnullfileWindow;original unconditionalforceClose raisesTypeError and aborts remainingfiles.",
+    "Empty open returns continue withoutclosingnull andlaterfilescontinue.",
+    "Batch close failure occursoutsidecatch afterresultcounter increment;laterfilesstop.",
+    "Interactive canceled/reset/accepted transitions andpre-processing settings saves recorded withdialogdoubles only."
+  ],
+  "limits": [
+    "Injected open/close exceptions are controlled preconditions,not proof that actualnativeImageWindow.open/forceClose produce them foranyrealformat.",
+    "No settingspersistence,nativefiledecode,numericalastrometry,GUIorcelestialaccuracy validation.",
+    "Runtime resultcounts source control completion,not independentgeometric/scientificadmission.",
+    "Include/dependency fullreading stillincomplete;full215lineentryreading doesnotclose fullscript orworkflowstudy."
+  ],
+  "newIndependentNoiseFields": 0,
+  "modelWeightsUpdated": false,
+  "activatedInPortal": false
+}

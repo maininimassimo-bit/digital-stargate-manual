@@ -1,0 +1,7 @@
+# BKL-046 MARS v12 · Congruenza della ricevuta SCM
+
+Il verificatore separa la lettura del servizio dalla verifica semantica dei quattro record. La catena collega intento, dispatch, ricevuta terminale e risultato tramite le impronte registrate. Il confronto esige che boot, immagine del servizio e prenotazione coincidano con il riscontro corrente, che il processo osservato sia nella sessione 0 e che le date abbiano l'ordine previsto. Controlla inoltre che il risultato della sonda riporti scritture R4 respinte, nessuna ammissione e nessun avvio PixInsight.
+
+Il caso sintetico coerente è stato accettato come prova della logica di collegamento. Dieci casi divergenti sono stati respinti, inclusi boot precedente, record terminale assente, errore SCM, cronologia impossibile e avvio nativo inatteso. La corrispondenza dei record non attesta da sola il token dell'emittente o la custodia del canale da cui provengono.
+
+Le due letture in sola lettura di DSG-Shared coincidono. Il servizio è fermo. Il boot attuale è 24, mentre la revisione precedente è legata al boot 23. La configurazione d'avvio attuale e il worker non coincidono con la revisione e con la prenotazione corrente. Il token ordinario riceve accesso negato sui record protetti di dispatch e terminale. Nessuna ricevuta protetta è stata convalidata. Il controllo non avvia il servizio, non richiede ammissione e non modifica il registro.

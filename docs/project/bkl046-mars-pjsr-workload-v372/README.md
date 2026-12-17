@@ -1,0 +1,5 @@
+# BKL-046 · Carico del servizio broker v372
+
+Il carico candidato apre il canale Win32 nel contesto del servizio. Prima della firma verifica che il PID riferito dal kernel appartenga al SID interattivo autorizzato. Il messaggio canonico deve dichiarare lo stesso PID e chiedere la sola acquisizione. Il processo di firma controlla il contesto protetto, la configurazione fissata, il runtime e l'identità della directory del registro R4 prima di interpretare l'assenza di active.json. La chiave viene recuperata dal blob DPAPI e il consumo è demandato al marcatore NTFS.
+
+Due prove hanno utilizzato named pipe locali e chiavi temporanee. Un PID dichiarato diverso dal PID osservato ha impedito il consumo. È stato inoltre verificato il token Win32 di un vero processo testimone. I due endpoint del collaudo usavano token ordinari. Restano da qualificare installazione, risoluzione dei SID, lettura del registro dalla sessione 0 e accesso del servizio al runtime protetto. PixInsight è rimasto chiuso e il registro canonico R4 è rimasto invariato.

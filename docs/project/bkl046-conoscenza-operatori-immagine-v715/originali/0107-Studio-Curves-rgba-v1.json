@@ -1,0 +1,195 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_RGB_ORDER_AND_ALPHA_SELECTION",
+  "verification": {
+    "file": "Verifica-Curves-rgba-v1.json",
+    "sha256": "1d7b59655a5ab7351a5e8c0fc6f8e600063319f9cc0c89f2e8180d8067e0d6be"
+  },
+  "findings": [
+    "Seven normalized RGB Float64 ramp cases with one/two alpha channels:combined,red,red+combined,alpha,all+alpha and two multi-alpha variants.24 checks pass; persisted-pixel oracle errors<=3.34e-16.",
+    "Selected per-channel R/G/B curves precede the commonRGB/K curve. Reverse composition differs up to0.214286 for red+combined and0.24 for all-channel cases. Order is discriminated,not inferred from similar commuting curves.",
+    "CommonRGB/K leaves alpha unchanged; alpha-only leaves RGB unchanged. In both two-alpha cases the first alpha changes and the second remains bit-identical. No override of active-channel selection was tested.",
+    "InputRGB ratios1:0.7:0.4 do not remain fixed under the common selected curve:G/R ranges0.7..0.890909,B/R0.4..0.7 on4095 positive-R samples. Identical channel curves do not guarantee preservation of RGB ratios.",
+    "Extracted-archive analyzer replay exactly reproduces all24 checks and metrics; archive members remain unchanged."
+  ],
+  "metrics": [
+    {
+      "case": "combined",
+      "channels": 4,
+      "maxAbsOracleError": 1.1102230246251565e-16,
+      "maxAbsReverseOrderError": 1.1102230246251565e-16,
+      "firstAlphaUnchanged": true,
+      "secondAlphaUnchanged": null,
+      "perChannelMaxChange": [
+        0.29999999999999993,
+        0.2999999999999999,
+        0.29999999999999993,
+        0.0
+      ],
+      "ratioSupportCount": 4095,
+      "ratioExcludedZeroOutputR": 0,
+      "GoverRRange": [
+        0.6999999999999998,
+        0.8909090909090908
+      ],
+      "BoverRRange": [
+        0.3999999999999999,
+        0.7
+      ]
+    },
+    {
+      "case": "red",
+      "channels": 4,
+      "maxAbsOracleError": 1.1102230246251565e-16,
+      "maxAbsReverseOrderError": 1.1102230246251565e-16,
+      "firstAlphaUnchanged": true,
+      "secondAlphaUnchanged": null,
+      "perChannelMaxChange": [
+        0.19996511425082852,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ratioSupportCount": 4095,
+      "ratioExcludedZeroOutputR": 0,
+      "GoverRRange": [
+        0.7,
+        2.1
+      ],
+      "BoverRRange": [
+        0.4,
+        1.2
+      ]
+    },
+    {
+      "case": "red_combined",
+      "channels": 4,
+      "maxAbsOracleError": 3.3306690738754696e-16,
+      "maxAbsReverseOrderError": 0.21428571428571436,
+      "firstAlphaUnchanged": true,
+      "secondAlphaUnchanged": null,
+      "perChannelMaxChange": [
+        0.16666666666666663,
+        0.2999999999999999,
+        0.29999999999999993,
+        0.0
+      ],
+      "ratioSupportCount": 4095,
+      "ratioExcludedZeroOutputR": 0,
+      "GoverRRange": [
+        0.85,
+        2.1000000000000005
+      ],
+      "BoverRRange": [
+        0.5333333333333334,
+        1.2000000000000002
+      ]
+    },
+    {
+      "case": "alpha",
+      "channels": 4,
+      "maxAbsOracleError": 0.0,
+      "maxAbsReverseOrderError": 0.0,
+      "firstAlphaUnchanged": false,
+      "secondAlphaUnchanged": null,
+      "perChannelMaxChange": [
+        0.0,
+        0.0,
+        0.0,
+        0.24996336996336999
+      ],
+      "ratioSupportCount": 4095,
+      "ratioExcludedZeroOutputR": 0,
+      "GoverRRange": [
+        0.6999999999999998,
+        0.7000000000000001
+      ],
+      "BoverRRange": [
+        0.39999999999999997,
+        0.4000000000000001
+      ]
+    },
+    {
+      "case": "all_alpha",
+      "channels": 4,
+      "maxAbsOracleError": 3.3306690738754696e-16,
+      "maxAbsReverseOrderError": 0.24,
+      "firstAlphaUnchanged": false,
+      "secondAlphaUnchanged": null,
+      "perChannelMaxChange": [
+        0.16666666666666663,
+        0.41425641025641025,
+        0.12,
+        0.24996336996336999
+      ],
+      "ratioSupportCount": 4095,
+      "ratioExcludedZeroOutputR": 0,
+      "GoverRRange": [
+        0.9099999999999999,
+        2.9400000000000004
+      ],
+      "BoverRRange": [
+        0.21333333333333337,
+        0.48000000000000015
+      ]
+    },
+    {
+      "case": "alpha_multi",
+      "channels": 5,
+      "maxAbsOracleError": 0.0,
+      "maxAbsReverseOrderError": 0.0,
+      "firstAlphaUnchanged": false,
+      "secondAlphaUnchanged": true,
+      "perChannelMaxChange": [
+        0.0,
+        0.0,
+        0.0,
+        0.24996336996336999,
+        0.0
+      ],
+      "ratioSupportCount": 4095,
+      "ratioExcludedZeroOutputR": 0,
+      "GoverRRange": [
+        0.6999999999999998,
+        0.7000000000000001
+      ],
+      "BoverRRange": [
+        0.39999999999999997,
+        0.4000000000000001
+      ]
+    },
+    {
+      "case": "all_alpha_multi",
+      "channels": 5,
+      "maxAbsOracleError": 3.3306690738754696e-16,
+      "maxAbsReverseOrderError": 0.24,
+      "firstAlphaUnchanged": false,
+      "secondAlphaUnchanged": true,
+      "perChannelMaxChange": [
+        0.16666666666666663,
+        0.41425641025641025,
+        0.12,
+        0.24996336996336999,
+        0.0
+      ],
+      "ratioSupportCount": 4095,
+      "ratioExcludedZeroOutputR": 0,
+      "GoverRRange": [
+        0.9099999999999999,
+        2.9400000000000004
+      ],
+      "BoverRRange": [
+        0.21333333333333337,
+        0.48000000000000015
+      ]
+    }
+  ],
+  "limitations": [
+    "Only64x64 proportional RGB ramps,one/two alpha channels and selected piecewise-linear-interpolated control points. Alpha-selection overrides,more alpha channels,integer formats,masks and signed/out-of-range samples remain untested.",
+    "RGB ratios are algebraic diagnostics,not perceptual color fidelity,physical photometry or scientific stretch acceptance. No new independent noise fields.",
+    "HSV/S and Lab/Lch interactions,UI inversion and astronomical visual acceptance remain open."
+  ],
+  "archive": "Prove-Curves-rgba-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

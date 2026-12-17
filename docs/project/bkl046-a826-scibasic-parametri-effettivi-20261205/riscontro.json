@@ -1,0 +1,719 @@
+{
+  "schema": "BKL046_A826_SCIBASIC_EFFECTIVE_PARAMETERS_SAMPLE_V1",
+  "historicSourceCubes": [
+    "S.MUSE.2016-07-13T13:44:52.373",
+    "S.MUSE.2016-07-13T13:46:47.630",
+    "S.MUSE.2016-07-13T13:49:19.553",
+    "S.MUSE.2016-07-13T13:50:35.526"
+  ],
+  "historicalParameters": {
+    "nifu": "-1",
+    "overscan": "vpoly",
+    "ovscreject": "dcr",
+    "ovscsigma": "30",
+    "ovscignore": "3",
+    "crop": "true",
+    "cr": "none",
+    "xbox": "15",
+    "ybox": "40",
+    "passes": "2",
+    "thres": "5.8",
+    "combine": "none",
+    "nlow": "1",
+    "nhigh": "1",
+    "nkeep": "1",
+    "lsigma": "3",
+    "hsigma": "3",
+    "scale": "true",
+    "saveimage": "true",
+    "skylines": "5577.339,6300.304",
+    "skyhalfwidth": "5",
+    "skybinsize": "0.1",
+    "skyreject": "15.,15.,1",
+    "resample": "false",
+    "dlambda": "1.25",
+    "merge": "false"
+  },
+  "verifiedModernPrimaryHeaders": 96,
+  "comparedParametersExcludingNifu": 25,
+  "nifuTreatment": "Historical combined selection -1; regenerated products ran individually at nifu 1 to 24 for each exposure.",
+  "observedNonNifuDifferences": {},
+  "witnesses": [
+    {
+      "pose": 1,
+      "ifu": 1,
+      "headerSha256": "cb73d5a9f7a864edfdc8becd2459d8321b6738facf3bfa94d822555db646fb06",
+      "archivedProductSha256": "9d10f993ddd8e77d574f8eadd91ff434017c8d651a05993eb829b7a00676d0ef",
+      "localReceiptSha256": "22c9c8e8208948c57b31e4d980ffcb73b718eddebde96f96d74625ff283d12ec"
+    },
+    {
+      "pose": 1,
+      "ifu": 2,
+      "headerSha256": "6f24b8443721d10b48e7eec8ac0d1fbf74f1ebbf6d773cd9f146d294c81cb11c",
+      "archivedProductSha256": "952edc1e6625b69dfb63f3c750f9eda7d24c46d2c0a000bc3b66d4995ef5453e",
+      "localReceiptSha256": "5faf6fa2977449442707fad83ac04371e736113555539914e593ff895b33f65f"
+    },
+    {
+      "pose": 1,
+      "ifu": 3,
+      "headerSha256": "61a0eb0d25eee9e1f3e5864d213a1aa41bcfa4fb9c7746108426d745f4f9fccd",
+      "archivedProductSha256": "a2790873c8dd27efcfa4c4084a4e750ed03b5573eb6a431368d862684adc131e",
+      "localReceiptSha256": "ea18b4d80427283d355cb14a62be227700030e792aa4e9e1f428dc2b2c9d3902"
+    },
+    {
+      "pose": 1,
+      "ifu": 4,
+      "headerSha256": "8eb5033f1bb1501459dc638d3a56bf36fefd6482b4477a59ff8d697274fe0b93",
+      "archivedProductSha256": "7ad79bd174cf21af1bf263f7321681aa727dea12a35cfc4677940c3b2fb8aff8",
+      "localReceiptSha256": "f70922cb56ed83790586c5f4224035b980ff59f15a39451c5772306199ffeb05"
+    },
+    {
+      "pose": 1,
+      "ifu": 5,
+      "headerSha256": "abb0b37c69b38c2436735117312a8db9b2d6e0cd3e831c504ebaf826417a3168",
+      "archivedProductSha256": "0eb93e61c946aa76a3e6e80ebbc6ada6e4e38acc91388199b8ed5fbf1bbee0a4",
+      "localReceiptSha256": "980d4094bb03af5235872c00962f69bf6e3dcbde5e175be5c2fb40bab8958c7e"
+    },
+    {
+      "pose": 1,
+      "ifu": 6,
+      "headerSha256": "049ed3af937a4c982e25d6ae2bf2c9484b24c5806ea1c7069d856e4450485112",
+      "archivedProductSha256": "ccbb0d8e412ed7239a00a79a3555939acfcaec65b01a5a853289a22443cd25cd",
+      "localReceiptSha256": "0ed518289267cbcfb2f96102a4509363f6c54123d7713e941be3dc3734f63fc7"
+    },
+    {
+      "pose": 1,
+      "ifu": 7,
+      "headerSha256": "915f34e4511ac20087372936a2c8f13fe76c83e24e9efd129070c1944ab621ca",
+      "archivedProductSha256": "9f525d46d399bb6d30c0e1b00463e21468944876d6aa801f1b4266be4e0c2f96",
+      "localReceiptSha256": "56c2f86e00c394ef7f6f324b10f5af9ab426741868cb8687412a874347c94fa5"
+    },
+    {
+      "pose": 1,
+      "ifu": 8,
+      "headerSha256": "4592f8385ecdb018cf0a58f71042aae61b0d8a2770b1af68f0061132614a6dc0",
+      "archivedProductSha256": "2ec552933103c94891b2e757b1e388449efd930ed6d420e6f9fad9497c28216e",
+      "localReceiptSha256": "58d942a6f676618ee7a9de6b3e578b7a50f3b744f5008d7d54ce1f9ef0563271"
+    },
+    {
+      "pose": 1,
+      "ifu": 9,
+      "headerSha256": "8acfb9266a40dabac6823854d3d2b5d30449656474285a6f1b49f3b775fac13d",
+      "archivedProductSha256": "92e482030ca59990ecf0db2c943f829fd2bf0da3507d9b6a1459e1b4b1edd111",
+      "localReceiptSha256": "2398af243c6a0ba334389e1eabbf4733cfcfdabdf952724d1081b3d7c844907f"
+    },
+    {
+      "pose": 1,
+      "ifu": 10,
+      "headerSha256": "2e045711d24e129a3561f2f75f435270032e9a37bb93a970c852f90ac92dbfe0",
+      "archivedProductSha256": "50b16d9b8afbbe0ed6515ad4d6d2dd809e5cbaca9473500cf9df8d22b07f738e",
+      "localReceiptSha256": "2aa9f2a611065b5ead740aad76bc490332153263005047e08e2e55e036c974ae"
+    },
+    {
+      "pose": 1,
+      "ifu": 11,
+      "headerSha256": "27fae0c101726c28acc0a370e023804bbc8a00bdb6e20b400dff21ad111cde94",
+      "archivedProductSha256": "b39d28db43a299c3a0aae62c949bb9dcf402c00a83533dd8ca9aec3d488020e7",
+      "localReceiptSha256": "ff781f0b9fa9882a57cda5d3458db866e8201136483481d41e3bf7776a393ce9"
+    },
+    {
+      "pose": 1,
+      "ifu": 12,
+      "headerSha256": "39ad6995f97d574715d2a6adfb694181af7048d1a0eb048e146f42636522f72f",
+      "archivedProductSha256": "3bd8fc0ad11df73151a46f1ca87d9948db67623127da9e03cf42b96af1d19619",
+      "localReceiptSha256": "1eaf1cd20988ab022a2fdf56eaccbc4e308a874578a996941e06e16743c39385"
+    },
+    {
+      "pose": 1,
+      "ifu": 13,
+      "headerSha256": "5ec07224b598779b329ff797e9f6ca733f4e5c0473036ff6b6020d6b15cc6ec7",
+      "archivedProductSha256": "089f15d4b28fa79e1da65a12420a417caa6664c22fa460babda4a8aeb87befa1",
+      "localReceiptSha256": "f00f2792666d8a4c52dbb13fdab71e6797fd37781e4238b73f3dd9b57234af77"
+    },
+    {
+      "pose": 1,
+      "ifu": 14,
+      "headerSha256": "2db42decee20dfed57aeefca005603ad4e33d3dd13bf25a8f3b81cdbbb532203",
+      "archivedProductSha256": "afd8cb166c420a45f3297d1e0d89d456b1ee2adac72b31e45860240ba9bf2ba1",
+      "localReceiptSha256": "fa6aeb216dd0df16279efea4cbfcf5a2f12a288ff0b42c3e6b49f9360febfa93"
+    },
+    {
+      "pose": 1,
+      "ifu": 15,
+      "headerSha256": "231e4ba76c6a9b54be8a20b4a4f5b7edbb707a72ccfcb189f64964bddf073a34",
+      "archivedProductSha256": "e92a5f3a7115ff5d8863b0f79806a7df91115933c98014986bd69549c3bb4e06",
+      "localReceiptSha256": "efbeef94fcdf84f69c526427d196242989d727dcb58ae2ca2f03b55df97e8d66"
+    },
+    {
+      "pose": 1,
+      "ifu": 16,
+      "headerSha256": "1e54710d04ce5d17ee51be52232a36a4f015fa35120bc8b5ecf0e09b79f8cb5c",
+      "archivedProductSha256": "ae7c5d584886076a68566822a42e32e05b66ddba1f86bc32bd2872b4ffc395f7",
+      "localReceiptSha256": "086178975a015dc0675a4bf348a39c350e2762cc52237300add64b4f69e3078d"
+    },
+    {
+      "pose": 1,
+      "ifu": 17,
+      "headerSha256": "c0d3bcc4cbcc06797711ba982c1de9d7e773ad8f781df514eb9c882d3c663fb4",
+      "archivedProductSha256": "977189f8b54b0b81ece49ef2b16d37da685c7b20c05923f56e2a17f68e1adce3",
+      "localReceiptSha256": "ba141ca53cff1cef0f0d37cae77d583c1d5881574f7a8166988919ba8cc0e3a5"
+    },
+    {
+      "pose": 1,
+      "ifu": 18,
+      "headerSha256": "f863cc52e3bd277ec54940c1fe77dc42bd1531ba7e04e972ee8e7c2102ce8761",
+      "archivedProductSha256": "45e9fdcb3d0bea9922492f6a1e6ba53ddf46759a7d8d0dd172243c8e975c6d41",
+      "localReceiptSha256": "971483c59131cb576b84d5a39bf8dfc62369fb01085d7b7e181697234341164b"
+    },
+    {
+      "pose": 1,
+      "ifu": 19,
+      "headerSha256": "b27fbd08ccc5f40d078994fc698e9cd29d5377327d8e4a7f18c915db9816e942",
+      "archivedProductSha256": "f34bc4cf784fe9bc5d4b15c6e402dbb98e87053b4faea681e0a61af5faedaca5",
+      "localReceiptSha256": "75d50cd7e035d16b2160988d02b6dddd10f9f72b571795f621b9e140f1303d26"
+    },
+    {
+      "pose": 1,
+      "ifu": 20,
+      "headerSha256": "96e4cfcae3ac84da9dd559d062ea1f1bdc0880c6fc74601db5ea779b466a15be",
+      "archivedProductSha256": "d05954876ebb26b93fc8f6c9b9ca2da49bfe359aba3767d940e3ad6af2fb9dfb",
+      "localReceiptSha256": "3cdf1509d5013996e2191804ef4f6a952b0d2ea84c4af0d70258efe93d8feed2"
+    },
+    {
+      "pose": 1,
+      "ifu": 21,
+      "headerSha256": "3957b019df6b4f0d86e8e44a0a81d62613fe61088405d0e4f4939e360107c91b",
+      "archivedProductSha256": "f1141698b90eb79c3207e076db224a15e0285c62f68c24ea57975fab5bf91ce3",
+      "localReceiptSha256": "f470d1a6606c8cc8e70f87a53baa5b2ace2bda514ed9e9cd95b785bacec4e85e"
+    },
+    {
+      "pose": 1,
+      "ifu": 22,
+      "headerSha256": "eca8c9a5f8949b7ad138a791b64f910224836c4c93b02a31a946abc421b56e15",
+      "archivedProductSha256": "d3c1f6085452ba176f3a8a4a4aba8f017718400b29254cd339517782d31ec4eb",
+      "localReceiptSha256": "4b9f7dd32d20b8a50409fbdc2c125a8d5d0eecd301bc2350ccbae03625e94135"
+    },
+    {
+      "pose": 1,
+      "ifu": 23,
+      "headerSha256": "0db1186396e2d9ed2dac2a321491dcccfe32fa496b84feb280468c6ef39386c1",
+      "archivedProductSha256": "19e3a03b0107dfd09acdcbf68052eb2be412b9a8a7a75c119b1c64e6d052770d",
+      "localReceiptSha256": "89a04c3d33f3f690f06ed70a5a11fb6107f2c92dccc97dbb9626dd60193d638f"
+    },
+    {
+      "pose": 1,
+      "ifu": 24,
+      "headerSha256": "4b43914aae851fe080f39dd98ee1db903a9a2872ef66a387be92665ee2b95a85",
+      "archivedProductSha256": "e5915ebc5fce5586d1d7c8744ef7b2386abd8a56ba342ae14d292c41f1c80c39",
+      "localReceiptSha256": "1e8eac4b1d7cf264a510ea0b0803256b2b52da9af2520ebc7be34c801b3f7345"
+    },
+    {
+      "pose": 2,
+      "ifu": 1,
+      "headerSha256": "f35e32b7056b66b52b92e74e9c79a4a2225e0a05b52fd6e21581f53f62d9eb3c",
+      "archivedProductSha256": "7610e8a083044c0e19ee74af907e660f25bb0ee178facda592662d5daa46f04b",
+      "localReceiptSha256": "f7238f5699ef53d85142394eadab0d9c8c7e1586efe68c69f6780e083297ec54"
+    },
+    {
+      "pose": 2,
+      "ifu": 2,
+      "headerSha256": "df1e6ddd8a9d552bfd874f25777c93083bfa3fab827555cf90314d9503869a8b",
+      "archivedProductSha256": "e5711979cb71eb1373ad3ab0f977618b2e96b4659a33986bcd11b943ec304714",
+      "localReceiptSha256": "fc2deca62f4e0fa720a9fadaa9f6de1bf012cb9079cf5c607f402aca2395385f"
+    },
+    {
+      "pose": 2,
+      "ifu": 3,
+      "headerSha256": "556ac7675aeaff535743350ee9937325d9a6d5ef63dbba89a9dbf24e797dc6ef",
+      "archivedProductSha256": "0da8566a937e399906065e2c9f136c8d688447b80b36c0f917d1e08ca775c7d0",
+      "localReceiptSha256": "498d88474241b69eab19a009774915efafef2f10f81b93192747f98d40e0801f"
+    },
+    {
+      "pose": 2,
+      "ifu": 4,
+      "headerSha256": "3a364b4ecc7b672128b18321c3650f09f85f3c0cd05caf963a35b20db52d92d7",
+      "archivedProductSha256": "a67441ce38f898645790daa610782886de872131de291d0af526b9fe634bb566",
+      "localReceiptSha256": "7a32765c2c3782b7c6e6c751b9c614cba10c30c7416c84443fe967cff132b39c"
+    },
+    {
+      "pose": 2,
+      "ifu": 5,
+      "headerSha256": "2a31f3d2388ff7a2aec679f6eecb03f0687a4f265043946e6ed6dfee53398e32",
+      "archivedProductSha256": "3518e2caaaf54affea126a0c77b147b8273dc987bd40ea88a6efe91d972db6dc",
+      "localReceiptSha256": "bfc6b947495339263f11e0b5dfb221a32aba688ed742afc05089ea2c28b6636b"
+    },
+    {
+      "pose": 2,
+      "ifu": 6,
+      "headerSha256": "5424244f577ee5f090bc829eb8b478d2480ae1e07560ab202d5e3a5ef66d27c2",
+      "archivedProductSha256": "ce727ce3e8fdd52ffd424f89eacf9ac73fea466f8b9c7af6789243d8192bbb2a",
+      "localReceiptSha256": "a09fc4bd1dc53b8cbdeaa90365dca5833fce36e2bb3980a8bb73061203e7a8f2"
+    },
+    {
+      "pose": 2,
+      "ifu": 7,
+      "headerSha256": "18d845dd65217fa73d3f6165b46ba93557375d306044964f578ea41625d5d38b",
+      "archivedProductSha256": "b8d8f2fc1f85e7c27c6e28a8f1900772ffd9377d4ca94eaa07128bfd02a6c24f",
+      "localReceiptSha256": "21d498ca8fdbb62697d00d54765d06e802fa5ff6e381c9403d9e97b3a1e2a153"
+    },
+    {
+      "pose": 2,
+      "ifu": 8,
+      "headerSha256": "2d7822d4c9b4c46f1d4b7330d604d110baff123071206e3064193a2c9b554355",
+      "archivedProductSha256": "f2d44f7ed89886f0704978e40b8406eca9c59bac6d7e889a05c0b1dd57930212",
+      "localReceiptSha256": "38fac11a1d8ed1a3d3d303838dbab17ef0611c2d572ee34b19571f08578238d3"
+    },
+    {
+      "pose": 2,
+      "ifu": 9,
+      "headerSha256": "882a20cd08ef5ea4fab88b018f2c1400ca87d2b4b30bed00b27fcbd1a73cab24",
+      "archivedProductSha256": "56570182ac3ae5f2b2a4691b33316dab50abaa56f25ac73cf1fc8142b7ba405a",
+      "localReceiptSha256": "3f747cfd939ab45b520e3cdf1ae26a9b75d419aef16412c83eaed2478a0e3cc7"
+    },
+    {
+      "pose": 2,
+      "ifu": 10,
+      "headerSha256": "a9ee8889265b78e7806a0fe01016ce78e6d15b69f2bc75f7ba4171c30f8d0841",
+      "archivedProductSha256": "1f4dc0617854e8df71194275b3fe078fc2afaeb0c6569e3f52a570c569669b24",
+      "localReceiptSha256": "456d23f61f75cec51de471aeffefa0d2c7e8c3a26b6220ae3de7e5741f80d5ea"
+    },
+    {
+      "pose": 2,
+      "ifu": 11,
+      "headerSha256": "19e8d379ee8bdafbda89f135245126c3cd3a2fd024cebaca9ff9d58cf4c30b4f",
+      "archivedProductSha256": "a69e98b2c2aa61c1deb76796ec03f90a81e910a960ba269a59b5d3507fa6c0a3",
+      "localReceiptSha256": "fa4dfb35059d59ff18365b94afd19488e31ab74c662363a895a7295fb8445260"
+    },
+    {
+      "pose": 2,
+      "ifu": 12,
+      "headerSha256": "b06ff4bb8036b79052f0d98640598b9de9ed054308babf52905cfde4b90f9f74",
+      "archivedProductSha256": "ae645605c6f711cc622f9476c71482c67ace9ca5a2bc959f5b1466a73a407656",
+      "localReceiptSha256": "33f6f462b50bd8f593f3e2d13ad24b71b272ed88ba764671a6f9d28a8182075f"
+    },
+    {
+      "pose": 2,
+      "ifu": 13,
+      "headerSha256": "546c87d97d9516f05a6341f585c22a4e1991d978d69c44e8de865524e1e827bc",
+      "archivedProductSha256": "043e8a0baef7a03b504a8cd6c5927e0b932da8a0f329d5f145c32ffd0d014163",
+      "localReceiptSha256": "be34f2d4a25567389f77057596591b9fabdf8f199d8e511d51b1eeebf56396c6"
+    },
+    {
+      "pose": 2,
+      "ifu": 14,
+      "headerSha256": "42bd835f999f0a9269c490de30dec7f58769260382b0776877aee91bd11d9ac6",
+      "archivedProductSha256": "d87b261a03eac994c9061ece6121efa69baa38fe3d8d1ab36b17ed4867cbefde",
+      "localReceiptSha256": "e17d034b3cb2b3f04d6a72afe8e31b925f87cde4e1e6f3a56ec851c533fe1749"
+    },
+    {
+      "pose": 2,
+      "ifu": 15,
+      "headerSha256": "d788231ee859c72390cd9a32af21cf100c8e49b38039a385bd8e31637791b31e",
+      "archivedProductSha256": "b2430e52382fed36d2e80c87912f35a1dd787f61262f0380eb09b386d19ba2b8",
+      "localReceiptSha256": "65128266bcbb43afbe3b3832d8fe82d6fbb2748b1a5bfc4f782f51d567d6bd92"
+    },
+    {
+      "pose": 2,
+      "ifu": 16,
+      "headerSha256": "c511ac45f90e109b996b0dabe0ccc7fb8f34c9faa78b6c0f15d57e70dc8d4cad",
+      "archivedProductSha256": "55ea601835221faf17d11d1add74c5224c6c871b8e849e4ff7710be2e6ef1a58",
+      "localReceiptSha256": "95d792be7c9c28daa8d1401b4bb3c482dcf429cec2ce149df1ee21c881afec57"
+    },
+    {
+      "pose": 2,
+      "ifu": 17,
+      "headerSha256": "d64bff9afcafc36ec0c27d1603b45c4fb034ce9144f796d707aa8e3096d05c8f",
+      "archivedProductSha256": "dab0ef012cd23d024de8d88e7cbe1ed2a8119b738ef31379848be6a59e82a0f7",
+      "localReceiptSha256": "b72e45cb3fe33292664f8f2449dd2b80c5c8397cd36064f7531a46cb62bc28f8"
+    },
+    {
+      "pose": 2,
+      "ifu": 18,
+      "headerSha256": "f3b5c4ef3aa5c22dc92e3dbba3ef780b9797a5cf58bfbf7b5b3aa5658e2afdf2",
+      "archivedProductSha256": "a8ef36c57dbf2859435d09f72cbb6855ffd1bdfb684a5abb5d596fafb7d1615c",
+      "localReceiptSha256": "0f9be47b5c30aca0f847c9b2fd83553ca482653d59ed263a4c4619a396077294"
+    },
+    {
+      "pose": 2,
+      "ifu": 19,
+      "headerSha256": "024c755dd199e44d1c793b6ab82275785b03d2d40b399913df0efc83bede42dc",
+      "archivedProductSha256": "865419ae866d0a87c40983b8682dd151b58b8620a3816cf464e9b0a4c73a061c",
+      "localReceiptSha256": "9e0b138c7de41bf349eb6f6820ead1509d740b98fefa8c31921519d40c136366"
+    },
+    {
+      "pose": 2,
+      "ifu": 20,
+      "headerSha256": "e3c0f99388231cf1f3293dde4d5b527e9ef26528a34fa0124d5fc290c602741a",
+      "archivedProductSha256": "e1e8775b205b5312f7dcc4999b0299d4b8ce22c9c34bb9155ea241a24ef523a1",
+      "localReceiptSha256": "471d752ea5db218717aa61ce1c74299d00d184a4c857ff44b7884bc42717c1a1"
+    },
+    {
+      "pose": 2,
+      "ifu": 21,
+      "headerSha256": "cd4544d2c16a1910a21ac0db521acdd1985f71345b8b863850ecd7b292b3698b",
+      "archivedProductSha256": "100c4edb6551d943be2693757be8f297bf4cb19c43f2bbd687c5a8bd70e52123",
+      "localReceiptSha256": "1905285783af4d91d66598aef6529360f99d9f1be323a0a6f7d2acc421269c28"
+    },
+    {
+      "pose": 2,
+      "ifu": 22,
+      "headerSha256": "ced539cb028f1fb83669f7e55653ffc5ef0fb1c583e05c0afded2bd7585a8b19",
+      "archivedProductSha256": "fc186cd5d1d3f500c164fdb3b83801a8ad8eaa78a47437f60dc39f85383b2811",
+      "localReceiptSha256": "041ba8ec08c07cba887a3748fc8bc67da97404f2007a237395076294188b1289"
+    },
+    {
+      "pose": 2,
+      "ifu": 23,
+      "headerSha256": "a04a1dad7e431381b883cdd53ddb6b3ffc79616ccb123ad7eb5890d3417396f1",
+      "archivedProductSha256": "041dedb4cb8404b484c50f7a6abc93cea972b87715bc760a4c2dcb7f35b499da",
+      "localReceiptSha256": "65811a7719ac1d631f28f828705af5db67fc786fd8b7f9a6a49c87cd5b9b9b40"
+    },
+    {
+      "pose": 2,
+      "ifu": 24,
+      "headerSha256": "4610fd0530ddd4511822d12f1083ca5f4354082e3b1e1a32f24fa622cf6e53da",
+      "archivedProductSha256": "72ee4f6773c42c7e99d05221a8194ea7abfbd1f359aba69e01c4c5585c943c92",
+      "localReceiptSha256": "49edd1b166dbe916bf570af8b92b83935c0ebe1560a7afb02899ab36640c0c19"
+    },
+    {
+      "pose": 3,
+      "ifu": 1,
+      "headerSha256": "c41580f9cf176e3dc4946add48c969d1b12845e38caf07e37db5d8c638ed8e94",
+      "archivedProductSha256": "58870bbf4a9b28477b9ca836d3ec553809fc6cd6fba478b65135921abf337d75",
+      "localReceiptSha256": "859af3d076d66937bb19c10e913de6a0fb5906e557a6bc5ffd3d4fa2f896f75a"
+    },
+    {
+      "pose": 3,
+      "ifu": 2,
+      "headerSha256": "715e821dd14323812687e88ec7a60b5e92da081877ad20196322ba0dd1e82fab",
+      "archivedProductSha256": "6e3bf1c234adc32fe227197ea20ff2e92cceab913274281bf6ccd9330ccb7cbd",
+      "localReceiptSha256": "0ebdca9bce7a51b705ef8d2d738979885dd3fef6ed8433ecc86939efeb0ad1e5"
+    },
+    {
+      "pose": 3,
+      "ifu": 3,
+      "headerSha256": "bc965cfeddf3a00342dd8f21fdc48d84ff426599e41b28a9a85ae6d017e25fd3",
+      "archivedProductSha256": "4793c928e3debf8d919cb2c791a25c7975ba6ae26cfe71c109ebc8233521546c",
+      "localReceiptSha256": "e35703ec3cc564a21e7b924e87f7d437d279707644bdd685eb92180ad6c225be"
+    },
+    {
+      "pose": 3,
+      "ifu": 4,
+      "headerSha256": "4d338030b5230864de87231e1a907258d737a9d130bd5dffb57d5867826246c0",
+      "archivedProductSha256": "4bd016cf9503e1b97391a912eadef78ed417e3a88b9c973d4f9da600d3dc6067",
+      "localReceiptSha256": "30a991bd5ef709b69bee41f07bed7b9404fd934effac47150192470f50742285"
+    },
+    {
+      "pose": 3,
+      "ifu": 5,
+      "headerSha256": "9a05f11eaa8ddf0f30d073f2174e06449654b612faab15e6159385a6c8038bc9",
+      "archivedProductSha256": "27c518fb7a496b2a07557eeb3329ddd76a61af7fcc3e83fd098b665bae17e71a",
+      "localReceiptSha256": "70b5bb20e383e186568ad1ee542002b3eaf9a5b762801e88ba258c27308b517f"
+    },
+    {
+      "pose": 3,
+      "ifu": 6,
+      "headerSha256": "69125baf7798d07ad06d4a511e3364ba79172153a83cf4b06bb0689b515da190",
+      "archivedProductSha256": "5efe80bda7f18c3331296ef73f4db8c35020a9b7c8d5170f95ef84be59e6601a",
+      "localReceiptSha256": "cff2bbaef6cd3895fe4c5a6fcc208f913bc25d5219f073ec789518ff486440b4"
+    },
+    {
+      "pose": 3,
+      "ifu": 7,
+      "headerSha256": "82c0abca932ef72ca49f8c86672539aed31965ba65be22d580dee698387c73fd",
+      "archivedProductSha256": "f8fd5be9108eaf46f355e0b5f8c6ba53ebbe7f1f54d4ae48b194fd3a2189150c",
+      "localReceiptSha256": "a0c5e86551210057da4ca3068f96bba446b39cc1321239c82a4b9b8e25675d19"
+    },
+    {
+      "pose": 3,
+      "ifu": 8,
+      "headerSha256": "7a34402c3c8ed5e3a17966a79bef13d04467487395468a72b264864f2e99a348",
+      "archivedProductSha256": "a8767744502c16338990bd0aadc194ff20fca19ae7d9114873aba1c1f2786131",
+      "localReceiptSha256": "666a37795e77f27ca2df98dcfbf2bc73f6378d48e392867a1e63f0bb42d01203"
+    },
+    {
+      "pose": 3,
+      "ifu": 9,
+      "headerSha256": "1b98d326d6741329f7b791cf96ed8dfa27b5c684170ec0079c562d4db5c6081e",
+      "archivedProductSha256": "a77ea085c3c25a210a489bc09ad242d4abf8e78cb3be869c068c9ea163722939",
+      "localReceiptSha256": "cecd3e3fe889c105c4716d92a740e7b0f4e16b08ae24505123590acf69186a82"
+    },
+    {
+      "pose": 3,
+      "ifu": 10,
+      "headerSha256": "3d188508299093a809845ffc88339bc96f4b42d30a28b8cbfcfbe6cf9be497ba",
+      "archivedProductSha256": "48e5ab9784441a9523c1a6882c43f74b9bfbc7ba8fa81cd5e4dc92f859d7fa25",
+      "localReceiptSha256": "82d7a6a7e3c3d83aa220705468fb35c76fb1af2e2a97ae4c0b2b1f897fcb1a1b"
+    },
+    {
+      "pose": 3,
+      "ifu": 11,
+      "headerSha256": "78767678de203c0007dd3ddd4da47e156d1a2aef1b241fe2f0dbe67ba19b4df5",
+      "archivedProductSha256": "8581b275a369129a9369ca285e4a1442193de8d34fa35394c6827062cafea38e",
+      "localReceiptSha256": "f463402756614bc14e0e44b779e580e26f733bc96311a925f1825a57009ef487"
+    },
+    {
+      "pose": 3,
+      "ifu": 12,
+      "headerSha256": "446f70c2ca655ce01d77088b729f2fef84b59bb466dd3f585cef1e790e8fb472",
+      "archivedProductSha256": "379356dfe8f37f1b0a08a12f726688f1efc290b25e17895739526b915bacd5e3",
+      "localReceiptSha256": "c43b1d4fa16c5a01da448f2eb8f226fe09db875c0e0bfd0817218f5eea58782e"
+    },
+    {
+      "pose": 3,
+      "ifu": 13,
+      "headerSha256": "6f421dcc3718ac322dfe6908f01cc4fb0cd3d60e65e5cae9685e1ac308752b33",
+      "archivedProductSha256": "86600fbe5464f85d4e082dd6b98a725b8f327ac7483b720b76b7f8e98edb83df",
+      "localReceiptSha256": "eca11f88fdae639654835b0d1d3bf20ef060dc9b839e778109bd5e1c45b17de4"
+    },
+    {
+      "pose": 3,
+      "ifu": 14,
+      "headerSha256": "77584a92945200f221ee16f7280f63a4e1f85fd47dc92da7238b7213d59dd555",
+      "archivedProductSha256": "50a1ac64e2d73cebf1cea6bd2c3ddea2d2376038443fe019486122f3a636bd16",
+      "localReceiptSha256": "9a4d2ae8700af8c74ff9b6006a390249f9ebc45e58d331396d25472feae97f60"
+    },
+    {
+      "pose": 3,
+      "ifu": 15,
+      "headerSha256": "d280392e9c19bb17122fd8ac963a70494e3aed902f184fdd0d4ca28284dd989f",
+      "archivedProductSha256": "c68f6ed78f26b1fb95f51b1f23f9b64c14ea7d71c2678c7c86c762f7f07fa299",
+      "localReceiptSha256": "28ae600456a87adf54ced7521d4fcfedf29faf2784f3ec40c6ba692d7b102e5f"
+    },
+    {
+      "pose": 3,
+      "ifu": 16,
+      "headerSha256": "b386b70becf77cc334308f0eca7e405433cde72b11be92358e2773d2aee88f72",
+      "archivedProductSha256": "0999e491e03e59e0bf97b0e07a3303aa2e1e85e9beadc706da5a3c8ae9f8e727",
+      "localReceiptSha256": "1015cb61e1a7d9208425ad6bf9b9c3ab6eb29f711b7df7ee1dde20e667d3b544"
+    },
+    {
+      "pose": 3,
+      "ifu": 17,
+      "headerSha256": "f0b7d6bdf6446619f1952a1188987cab52109ddd2dfbc077b92053fa8e6720bc",
+      "archivedProductSha256": "0e24684e0da66afce72549470b7d8f1814a8b6de902b4abf61e994e65a7f6267",
+      "localReceiptSha256": "a0b4bf1ff36afe68b99a93704720924e516c054892d7b632d2d555935b91d4c6"
+    },
+    {
+      "pose": 3,
+      "ifu": 18,
+      "headerSha256": "9659b8d7b88740bb750324e5906215733dac0f610ae572479fa6e716ba089250",
+      "archivedProductSha256": "5a1fe1df621e70bc5476e52e6d87d1e203f6dc55febb2c7a6753cd36f69837a1",
+      "localReceiptSha256": "ea9ead623d51150eb09c592ffca2a7a0c349f1a99c313b0e885a79896544c15b"
+    },
+    {
+      "pose": 3,
+      "ifu": 19,
+      "headerSha256": "fd4109c7fc85580ef527d5929af2b11494fe1fab2ac532861813404508614f81",
+      "archivedProductSha256": "13ba839e2f4069b1f0c02372542e387bfde431eaa368c3d59995239d55122064",
+      "localReceiptSha256": "acf050d3ad9371efb8a681a4c420605bce39ce7d7681f4750bfce99e1967c57a"
+    },
+    {
+      "pose": 3,
+      "ifu": 20,
+      "headerSha256": "935879ab396ab729b3562e338d68512a38e70410f6470f214873b127b85a114f",
+      "archivedProductSha256": "5fed070f59ed43de06dfc9dbd52aa083f8722db599f1ce43e2f2eb41a8f541a5",
+      "localReceiptSha256": "8000bae2f27613e37cc8c7a01c8738828d6639f4516d654ee36a9222706ef82f"
+    },
+    {
+      "pose": 3,
+      "ifu": 21,
+      "headerSha256": "102eb9de82f9cb6d41faafcdb6c1dcec3b60fea634f61fc9cf156124e246eb53",
+      "archivedProductSha256": "ed4f4e7bda57e75d4755588c003a7b4fd58898c6529bcbd7fe4cc19ea7deed47",
+      "localReceiptSha256": "bc486853715f3bb19e8f2b0c2b5f2558e8adb9e04540425724fc9cadcd6c4d39"
+    },
+    {
+      "pose": 3,
+      "ifu": 22,
+      "headerSha256": "5b0c3ecd4c424209e702729f8afa54b0c109ed8fb99d1d6bfd9d8ee64fe719a6",
+      "archivedProductSha256": "915c5a01795d26ba762750963b95a3567463234b1c22463c375bc1dee60b3130",
+      "localReceiptSha256": "e4da8003b38a5db4814522b5e47252dfbaa26fc6df043539b65d0607a4c75582"
+    },
+    {
+      "pose": 3,
+      "ifu": 23,
+      "headerSha256": "84ef87110c98a82dac8f18735738050b90588f42b82cee520e981c91ee0fea45",
+      "archivedProductSha256": "a35d95fb22dc6207e9a668448e6411dd5ff7309950ffe36a06cc5cd56cb8394e",
+      "localReceiptSha256": "6a306c2b3720a615487def550fb7c340d8fd8af7d848e433bc1960a6700ace1a"
+    },
+    {
+      "pose": 3,
+      "ifu": 24,
+      "headerSha256": "ccc4783c018e632d486190706b1f0148326ce5a165e1c2007626deb02f2f78b5",
+      "archivedProductSha256": "cd84940e7b17281d5b1b3306393f114c1ef6789aa3934aa98226a854e0eb5be2",
+      "localReceiptSha256": "19e6bc05f1e25c54d8f221efcd5057328f10291b5fad119557278549299a4c08"
+    },
+    {
+      "pose": 4,
+      "ifu": 1,
+      "headerSha256": "0673f1d0aab839ea9c27bef5d880115c27171ace8ffefc5cc7b3d57a6b0cf686",
+      "archivedProductSha256": "670f9aecc88968c3e1fd544c5914a0477237a5e88542b05111526b03ee71dae7",
+      "localReceiptSha256": "5914c408325fd682b55dca899d86aac0397e8ff17ec6a91d28eda71a8dd5a0cf"
+    },
+    {
+      "pose": 4,
+      "ifu": 2,
+      "headerSha256": "58eff17a0b24cdbf65b9f3130aaab7686cc1f73afc05d605af1cf783805e3880",
+      "archivedProductSha256": "c242e18e300b37500f7be28dc46282074f9ca1dea27a856a4499a7affcbe7087",
+      "localReceiptSha256": "6987b808a62cf97064fe493128a0a630bef9a46cd803d9011cf255f9747b8526"
+    },
+    {
+      "pose": 4,
+      "ifu": 3,
+      "headerSha256": "6343995a4afa21523da4c81e6e73fb79a00f12cdccd58f18aa363bec9802562e",
+      "archivedProductSha256": "cbe2856ee6d77ff3690d9e61f7da72284862f878f695aa7e10f2f4fc449de576",
+      "localReceiptSha256": "3119b339c9b327c6aa45fb0ff9943f22f010626d5e773ac6421b96554164d2ec"
+    },
+    {
+      "pose": 4,
+      "ifu": 4,
+      "headerSha256": "de04383b5d66a3777b346fa23cb52a7c19287af593bc10c7a496f51cc3de432c",
+      "archivedProductSha256": "fc9e675cd5e6f2371fb12463f5d3588434cbd41b248a044d66524c3a4e43b444",
+      "localReceiptSha256": "f957aa73c74de8dc1eafbf89503eab9b96ce47ece011733015613028051775e6"
+    },
+    {
+      "pose": 4,
+      "ifu": 5,
+      "headerSha256": "ed71c00fa47acb79f5bdc3d01339f0f18a006f83b5b7c88a38f8cf1c27fb1654",
+      "archivedProductSha256": "4ded3e6aea4422640b7cd7c4d14d89a8770146f90dc83b0a25f9d6df5311f689",
+      "localReceiptSha256": "e5fd64f8fe92cf3e5ea31eef17da4ad75a6366a0c897c435adab63504176fb58"
+    },
+    {
+      "pose": 4,
+      "ifu": 6,
+      "headerSha256": "1e399a7e6b593ddeef16b17f1e8b5b3b62dd8756f03a3ceb881eb7ebe7ec5b85",
+      "archivedProductSha256": "7ac2bb6bd7494d7cb02742ce4c34ed2d8d9e3ae07326e05feec8a473f63e3ad0",
+      "localReceiptSha256": "9494ed47f38974bfdc50c328d58b135f6bfddcb5d3819614048e87763f410c8c"
+    },
+    {
+      "pose": 4,
+      "ifu": 7,
+      "headerSha256": "8a3a6fb1b88332c95e0fc5f0c4f9a3d37f7eef59eb6d7fb9b6dace048b650d4e",
+      "archivedProductSha256": "23c3feb6eb51734cc395be6025bcb31fc6087cfd78e57d4b65562b6443ae4375",
+      "localReceiptSha256": "ec9dac2cc68da1b7983db58008fbdd7bf9b52f4146e370ec00ecb1c944b6881c"
+    },
+    {
+      "pose": 4,
+      "ifu": 8,
+      "headerSha256": "c6c3943419d80368f1c6d23595a4e08934065545a2a626369d7028470340ade8",
+      "archivedProductSha256": "2131bf7c177717659b473acbd199735d612bae56a38ea8672b463eb5996f2c18",
+      "localReceiptSha256": "c6952687b54cbe8ec99df060526a175cd209ca2122217b506c509557dda9d927"
+    },
+    {
+      "pose": 4,
+      "ifu": 9,
+      "headerSha256": "49f3d4b1df37a101d2f0b981c5155c7ff2a30d76438bdec0d88d1bfb75b5c544",
+      "archivedProductSha256": "9cd7da94a8ef0d8c5dd00ff6c117d96c6edec23abbb1777ef6708e5c729ca8b0",
+      "localReceiptSha256": "096d22e57d56b39f3451497de6be2264f4f89e43be8a6062607f3290e46fba81"
+    },
+    {
+      "pose": 4,
+      "ifu": 10,
+      "headerSha256": "cc53237acd280c7320fc8a342e3e20d25d65760cd652234a34026781b7d7785a",
+      "archivedProductSha256": "d52bcb4f1ba3a88063d2ff0e683521bca39e546e11f62ca6b8e6e9a356387981",
+      "localReceiptSha256": "8459cd3194f9dd150055721358240ea642dab8466625d79c7ddcb07d771585d6"
+    },
+    {
+      "pose": 4,
+      "ifu": 11,
+      "headerSha256": "b332d6e8854cb896ffccfcd1029ffcf0a9704ef606a5c2fe0e27f272dbf83cd0",
+      "archivedProductSha256": "42168ebe357a85086326873619f8a7ee1c55448fbac8deacd29918e76c7ad047",
+      "localReceiptSha256": "073bee930f34e8691946f2aab3ea7bd64f26685fe873b9bec23701d0dbbae4c1"
+    },
+    {
+      "pose": 4,
+      "ifu": 12,
+      "headerSha256": "1d864c3953e8bb29142c141135f88a43466c841222df88e313b4369df0bca3f2",
+      "archivedProductSha256": "32408b00f287bbc9ddb7ca81f04337b4f0b63f1f9ed9fcfeb7513a57f7fda5b0",
+      "localReceiptSha256": "1dee074f8fe4ed87e7de3a84b432f6dc653c572ef1564ffcd00fe9053d49b0fd"
+    },
+    {
+      "pose": 4,
+      "ifu": 13,
+      "headerSha256": "736755c2937f6da4861aad095711c3a6b14793869ce9f53c28b90f5639f816ce",
+      "archivedProductSha256": "40c6b0662e4ddd6b237c42fe8ec5291c02ef00227d6dd11210c7fee6df903e3b",
+      "localReceiptSha256": "91518c5d8661ffdbd9305887e35bb3a50c65c6eb07fcc1eeee6d4d3683473356"
+    },
+    {
+      "pose": 4,
+      "ifu": 14,
+      "headerSha256": "62b5f411feeb107adacb04c8ce6c5733cc52d8f510dc5bed440a3a05494212c2",
+      "archivedProductSha256": "1a66ad1213260d1c6a77d5fcc977b31382ba7e2e4e0f808f183dcdd1efd75c1f",
+      "localReceiptSha256": "5333534e1c31d5bb0b7b15c47bf6ac62c491f151fa3eac41ff3ff554cf21a080"
+    },
+    {
+      "pose": 4,
+      "ifu": 15,
+      "headerSha256": "6a328770df2c84bd60d79908af1e764e00d844884caa6cca7b75edb135b6ce27",
+      "archivedProductSha256": "257fe53730574d505582f6dfed09f3d2a05bced0ac526b6111e1f500db002363",
+      "localReceiptSha256": "60167ac6e75f98951803f83646d75c3178dd5f5ee65435d8162d7f6bcb737f31"
+    },
+    {
+      "pose": 4,
+      "ifu": 16,
+      "headerSha256": "a93123900e4a9846c040c2f2042cf4993a6f15bbb524a3bba272ec908ca469fb",
+      "archivedProductSha256": "45ecb25b590ac2838b6e1f65b1ec6432319ed1ce46ec683844484ee7f0498b84",
+      "localReceiptSha256": "e74f655ba2f43546bc0cbbf39e7aa6def6dbd5ba35ad8c30d031073f0b1a681b"
+    },
+    {
+      "pose": 4,
+      "ifu": 17,
+      "headerSha256": "0d5a287becbea29d9fd76cb058c3d164bee17fe4c7f75719125793e857178e61",
+      "archivedProductSha256": "ac659524aba9b950de72a27ce58bbd3feea221e476ba9654873cd108542467ba",
+      "localReceiptSha256": "810635145220f4e4ac1e0dd8a94aa8dc8456f5b7e8df401c4bcb38e9acad8c68"
+    },
+    {
+      "pose": 4,
+      "ifu": 18,
+      "headerSha256": "866d0a1a8ae7f77434fb1d650732874963359db79c67a15ed85f72812a8f670a",
+      "archivedProductSha256": "08a83ba16bd814c862ef9ef76b6f151fe8babb5cb22eed02e3a53c1926ada1ad",
+      "localReceiptSha256": "804e3c93af6877852cee5270f215d4ae47bce1239b5e583e333f2b55eeb19b21"
+    },
+    {
+      "pose": 4,
+      "ifu": 19,
+      "headerSha256": "7c947313cae8ec071fdd22eeba7b2f4d9b606a699b3955fda824ffadb1ff6ed5",
+      "archivedProductSha256": "91cb443f6dc1bd780567ccc701f5315ab437b5128b041fdcf37d5111bb387e01",
+      "localReceiptSha256": "f710cb5add565221a2b1b4c7f940d95cdba22c4e1115b5ffa117a2b39354933f"
+    },
+    {
+      "pose": 4,
+      "ifu": 20,
+      "headerSha256": "71b6d8e7903d511d576c9c2c39e930865efc9ed39dff7189ff43d0a3c37b706e",
+      "archivedProductSha256": "f9b7ed2f8c655a8bf5b0a3af0c499de856541e5634b2ec359891f909836fb66d",
+      "localReceiptSha256": "64aba3e21346bc0b4d99eab6623bad03ba9995f3eead8e3aa948aed02fb6e3c3"
+    },
+    {
+      "pose": 4,
+      "ifu": 21,
+      "headerSha256": "6d8ba5743fd4fb09ab44ebc41afd5941b9ae64915fdf14bbf20bdce46a51691e",
+      "archivedProductSha256": "0a09ec496d13a2f0a9e41a5d905fe1531f1b622d18a08016de722ca51ce89fd9",
+      "localReceiptSha256": "a821e68ecdcdd7daf0a07984e0c3851fa94013dff6e587b72cf838ad947521e0"
+    },
+    {
+      "pose": 4,
+      "ifu": 22,
+      "headerSha256": "03210eeef3705a141577baf48f5b804f64bd74ccc4c2264723a487bcd38be7ce",
+      "archivedProductSha256": "032c9c2288ec8639bdf543352b8512fee18858fd35c38cdac25ca04127ca4ba3",
+      "localReceiptSha256": "e9eb00a6ac626ba8ce650c255adb7d9a2a23fd9ecda95e4a7e37b79029e522dd"
+    },
+    {
+      "pose": 4,
+      "ifu": 23,
+      "headerSha256": "1c3878c097b954bd1d3f0c82d7c38178adf6d425997b7776abcbb8b7b645ca46",
+      "archivedProductSha256": "ed73eee70427ae02bd974e804c144ebf4f9cd577ef82424a34d0d2f5335c5a09",
+      "localReceiptSha256": "65d3751b2527af79a7abc719e5b6c5e297f8c304b7e15184b4a645d821fe1b67"
+    },
+    {
+      "pose": 4,
+      "ifu": 24,
+      "headerSha256": "9a0a05266b45f26ac27ae497ae2721a18096d224f00f32796c4a2cc97efc2447",
+      "archivedProductSha256": "15c209508590cebfe03531e76dd82f5bdddb4a9f82849c0aa5637a105dbe4e1b",
+      "localReceiptSha256": "5a133b9eee83e38403f667182334c4915a8bc72042126b4182746600a5ad677e"
+    }
+  ],
+  "productHashesTakenFromPreviouslyVerifiedArchiveReceipts": true,
+  "independentFullProductRehashExecuted": false,
+  "pixelEquivalenceProved": false,
+  "scientificClosuresAdded": 0
+}

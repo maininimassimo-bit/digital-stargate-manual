@@ -1,0 +1,7 @@
+# BKL-046 — Genealogia dei registri v8–v22
+
+Sono stati riletti i 15 registri originali della capsula custodita su H:. Il controllo ha verificato ogni SHA-256 e i 14 collegamenti consecutivi v8–v22. Il riferimento del padre di v8 è registrato separatamente perché il suo originale non fa parte di questo lotto. Tutte le revisioni contengono gli stessi 4.920 identificativi e conservano aperte le sette famiglie.
+
+Nel tratto verificato le revisioni modificano uno o due stati documentali o note residue a passaggio. I criteri di chiusura e gli esiti di disposizione restano identici per tutti i requisiti. Il passaggio v21–v22 modifica soltanto lo stato documentale o le note residue di SpectrophotometricColorCalibration. [Riscontro per revisione](riscontro.json)
+
+L'indice v22 contiene gli identificativi e le impronte dei cinque valori JSON indicati in fields. Le impronte sono SHA-256 del JSON UTF-8 con chiavi ordinate, senza spazi di formattazione. L'indice permette il confronto per requisito senza pubblicare i percorsi dei profili Windows contenuti negli originali. Gli originali restano in custodia su H:. Nessuna nuova prova nativa e nessuna chiusura scientifica. [Indice v22](indice-v22.json)

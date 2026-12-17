@@ -1,0 +1,107 @@
+{
+  "cases": {
+    "complete": {
+      "dataSupported": 11368,
+      "dqDifferent": null,
+      "fluxDifferentOnCommon": 0,
+      "maskDifferent": 0,
+      "maxAbsoluteFluxDifference": 0.0,
+      "outputBytes": 348480,
+      "sha256": "6adc39aab00c3db37d07f39875b5e586faafc611bf6c47252aefc3195d35a3d5",
+      "varianceDifferentOnCommon": 0
+    },
+    "kernel": {
+      "dataSupported": 11368,
+      "dqDifferent": null,
+      "fluxDifferentOnCommon": 12,
+      "maskDifferent": 0,
+      "maxAbsoluteFluxDifference": 0.008665096014738083,
+      "outputBytes": 348480,
+      "sha256": "aae17464ba5d257292fca2e26a629164ff5ff93ec06390dc60ecea8c3a920ed2",
+      "varianceDifferentOnCommon": 12
+    },
+    "reference": {
+      "dataSupported": 11368,
+      "dqDifferent": null,
+      "fluxDifferentOnCommon": 0,
+      "maskDifferent": 0,
+      "maxAbsoluteFluxDifference": 0.0,
+      "outputBytes": 348480,
+      "sha256": "4bc80913736c86eb765ac991bb29ee8cf4a5ab715cab10e0f83f7bdea51a9e31",
+      "varianceDifferentOnCommon": 0
+    },
+    "unpadded": {
+      "dataSupported": 11014,
+      "dqDifferent": null,
+      "fluxDifferentOnCommon": 1867,
+      "maskDifferent": 354,
+      "maxAbsoluteFluxDifference": 0.04583987593650818,
+      "outputBytes": 348480,
+      "sha256": "d2d012511c39719d78d04078945c0f6113fb37f12745c6456a04d9b98d82d185",
+      "varianceDifferentOnCommon": 1867
+    }
+  },
+  "coreVoxels": 23730,
+  "gridVoxels": 37968,
+  "inputs": {
+    "corePlanesZeroBased": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "gridShapeZYX": [
+      16,
+      21,
+      113
+    ],
+    "marginAngstrom": {
+      "complete": 3.125,
+      "kernel": 1.875,
+      "reference": 8.0,
+      "unpadded": 0.0
+    },
+    "referenceFixtureSha256": "8eeb40f445d09f8b512055d5ac08e15f1405e20d1ccaee1cb9d1b29c9f1c537c",
+    "rows": {
+      "complete": 14563,
+      "kernel": 12484,
+      "reference": 22708,
+      "unpadded": 9328
+    },
+    "stepAngstrom": 1.25,
+    "syntheticTAN": true
+  },
+  "measuredHistorical161": false,
+  "nativeEsoRex": "3.13.6",
+  "nativeMuse": "2.8.7",
+  "originalA826PixelTablesUsed": false,
+  "verifiedWcs": {
+    "CD1_1": -5.5555555555555e-05,
+    "CD1_2": 0.0,
+    "CD1_3": 0.0,
+    "CD2_1": 0.0,
+    "CD2_2": 5.55555555555555e-05,
+    "CD2_3": 0.0,
+    "CD3_1": 0.0,
+    "CD3_2": 0.0,
+    "CD3_3": 1.25,
+    "CRPIX1": 57.0,
+    "CRPIX2": 11.0,
+    "CRPIX3": 4.0,
+    "CRVAL1": 80.0,
+    "CRVAL2": 0.0,
+    "CRVAL3": 6563.73876953125,
+    "CTYPE1": "RA---TAN",
+    "CTYPE2": "DEC--TAN",
+    "CTYPE3": "AWAV",
+    "CUNIT1": "deg",
+    "CUNIT2": "deg",
+    "CUNIT3": "Angstrom"
+  }
+}

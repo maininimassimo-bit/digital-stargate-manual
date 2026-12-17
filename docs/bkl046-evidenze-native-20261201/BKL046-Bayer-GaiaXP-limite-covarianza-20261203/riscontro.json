@@ -1,0 +1,150 @@
+{
+  "schema": "BKL046_GAIA_XP_BAYER_COLOR_COVARIANCE_ENVELOPE_V1",
+  "inputPins": {
+    "program": "ed303b9c005d07928b290d351613d344b37c7cb6f07b37c4a5ef3a29ba5d3e6e",
+    "baseline": "829812223d0e6076ec419f77c425574ae54436fd4cb76440162845ac15699ab9",
+    "spectra": "bdf8a4418e4f53bfba2c54035d7619585f83875317e179fee55f85812d6a8560",
+    "optical": "f74d3f6dbfe4e23a6a0dc6211a91b2e0e2de1733b3a6f4bde764fe571795d372",
+    "siril": "a0ffded89e6e3aea6931fc1faa2a792edd561e49919fa9f64e1060449380a11e",
+    "prior": "a7f6cf854bd974f6eda3f37efbb3908897f1fdae394b52cab12273452aaeca08"
+  },
+  "opticalComparisonExactlyReplayed": true,
+  "heldOutStarsOnly": true,
+  "usesMarginalErrorsAndLinearPropagation": true,
+  "actualWavelengthCovarianceAvailable": false,
+  "calibrationZeroHeldFixed": true,
+  "fields": {
+    "IC1805": {
+      "stockCanon400to720": {
+        "testStars": 9,
+        "medianUpperBound": 0.01150605889774162,
+        "p90DiagonalSigmaMag": 0.003884399088954518,
+        "p90SameSignCovarianceSigmaMag": 0.0062727099319428515,
+        "p90AnyCovarianceUpperSigmaMag": 0.015490321775599138,
+        "p90FinitePerturbationColorChangeMag": 0.015534275396211194,
+        "maximumSingleBandPerturbationFraction": 0.011383995260131976,
+        "maximumNonlinearMinusLinearStressMag": 5.375235671673667e-05,
+        "methods": {
+          "drop1": {
+            "p90AbsoluteObservedResidual": [
+              0.07113647191096434,
+              0.07120745530520632
+            ],
+            "countResidualAboveThreeTimesPerSourceLinearUpperBound": [
+              3,
+              3
+            ]
+          },
+          "drop07": {
+            "p90AbsoluteObservedResidual": [
+              0.06867371807830301,
+              0.06913520876314792
+            ],
+            "countResidualAboveThreeTimesPerSourceLinearUpperBound": [
+              3,
+              3
+            ]
+          },
+          "bilinearByParity": {
+            "p90AbsoluteObservedResidual": [
+              0.07422945412720258,
+              0.07419235759103988
+            ],
+            "countResidualAboveThreeTimesPerSourceLinearUpperBound": [
+              3,
+              3
+            ]
+          }
+        }
+      }
+    },
+    "M8M20": {
+      "pixSony_UVIR_LPro": {
+        "testStars": 19,
+        "medianUpperBound": 0.021965087491010574,
+        "p90DiagonalSigmaMag": 0.007518548861963433,
+        "p90SameSignCovarianceSigmaMag": 0.009041664479169209,
+        "p90AnyCovarianceUpperSigmaMag": 0.028187837120461638,
+        "p90FinitePerturbationColorChangeMag": 0.028236142509874426,
+        "maximumSingleBandPerturbationFraction": 0.04075203925253419,
+        "maximumNonlinearMinusLinearStressMag": 0.00038133913083702314,
+        "methods": {
+          "drop1": {
+            "p90AbsoluteObservedResidual": [
+              0.15164692066081706,
+              0.14558200981988315
+            ],
+            "countResidualAboveThreeTimesPerSourceLinearUpperBound": [
+              6,
+              6
+            ]
+          },
+          "drop07": {
+            "p90AbsoluteObservedResidual": [
+              0.15662569767103973,
+              0.15567952729765241
+            ],
+            "countResidualAboveThreeTimesPerSourceLinearUpperBound": [
+              6,
+              6
+            ]
+          },
+          "bilinearByParity": {
+            "p90AbsoluteObservedResidual": [
+              0.1259062857220313,
+              0.12204941795695286
+            ],
+            "countResidualAboveThreeTimesPerSourceLinearUpperBound": [
+              4,
+              5
+            ]
+          }
+        }
+      },
+      "sirilIMX571_LPro": {
+        "testStars": 19,
+        "medianUpperBound": 0.02345774980611076,
+        "p90DiagonalSigmaMag": 0.00797965808473239,
+        "p90SameSignCovarianceSigmaMag": 0.009625305103078886,
+        "p90AnyCovarianceUpperSigmaMag": 0.030007103759229676,
+        "p90FinitePerturbationColorChangeMag": 0.030060552911905167,
+        "maximumSingleBandPerturbationFraction": 0.04170566866589269,
+        "maximumNonlinearMinusLinearStressMag": 0.0001404348299939781,
+        "methods": {
+          "drop1": {
+            "p90AbsoluteObservedResidual": [
+              0.12390125034572531,
+              0.11773319479100072
+            ],
+            "countResidualAboveThreeTimesPerSourceLinearUpperBound": [
+              4,
+              5
+            ]
+          },
+          "drop07": {
+            "p90AbsoluteObservedResidual": [
+              0.12720514510349487,
+              0.12625897473010753
+            ],
+            "countResidualAboveThreeTimesPerSourceLinearUpperBound": [
+              4,
+              5
+            ]
+          },
+          "bilinearByParity": {
+            "p90AbsoluteObservedResidual": [
+              0.1034841696559852,
+              0.11094901292261738
+            ],
+            "countResidualAboveThreeTimesPerSourceLinearUpperBound": [
+              4,
+              4
+            ]
+          }
+        }
+      }
+    }
+  },
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

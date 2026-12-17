@@ -1,0 +1,96 @@
+{
+  "sourceId": "4458990005388621952",
+  "commit": "349e9a435d81de50b4c09bc4afb14548acc2c9ac",
+  "models": {
+    "bp": "v375wi",
+    "rp": "v142r"
+  },
+  "coefficientCounts": {
+    "bp": 55,
+    "rp": 55
+  },
+  "truncation": false,
+  "sampledCompatibilityRtol": 0.0001,
+  "algebraicRtol": 1e-12,
+  "comparisonFrozenBeforePredictions": true,
+  "modelSolutionId": "4545469030156206114",
+  "catalogSolutionId": "4545469030156206080",
+  "solutionIdMismatchKnownBeforeExecution": true,
+  "hypotheticalBandCentersNm": [
+    500.7,
+    656.3,
+    672.4
+  ],
+  "hypotheticalWidthsNm": [
+    3.0,
+    9.0
+  ],
+  "inputs": [
+    {
+      "file": "Inventario-sorgenti-GaiaXPy-campionamento-reale-v1.json",
+      "sha256": "777fbea0c0b271dcb91d2e01aa741ca78f70ac2c788cc4101d1af55f29689e46"
+    },
+    {
+      "file": "Source-ESA-XP_CONTINUOUS-4458990005388621952-v1.zip",
+      "sha256": "a8851494610614b3fbb5606b2f6795186331466834a2cdc1f0b12fb51b961a03"
+    },
+    {
+      "file": "Source-ESA-XP_SAMPLED-4458990005388621952-v1.zip",
+      "sha256": "e189c2332c157891702c40c213dc7bc60ed73cb5e9f8fc6e37f6a4bac25a35b3"
+    },
+    {
+      "file": "Source-GaiaXPy-calibration_absolute_sampled_spectrum-pinned-v1.py",
+      "sha256": "3176e717d0fc41f2aad37ae11307234f247ef42a9e65c97f3c5ac88a8393939e"
+    },
+    {
+      "file": "Source-GaiaXPy-pinned-tree-v1.json",
+      "sha256": "f313cc7feaa56ad186a64a6e670fd986c20c05e717c94b89fb79387f2425376f"
+    },
+    {
+      "file": "Source-GaiaXPy-real-calibrator.py",
+      "sha256": "2e7ddfd3865b8033abd681d74fb4f38adba2edf71377ce93475a8a21de923a09"
+    },
+    {
+      "file": "Source-GaiaXPy-real-config.ini",
+      "sha256": "f6f2d2000e0818dd388f36550c727ad48882225f9f62c733d594d60c7bc6d72e"
+    },
+    {
+      "file": "Source-GaiaXPy-real-config.py",
+      "sha256": "5882d32eac41f1eacb11e0f71008d2ef3f459879575ff0e5368c508bb48e7d18"
+    },
+    {
+      "file": "Source-GaiaXPy-real-LICENSE",
+      "sha256": "33cb0b94c146fadf81b83beb1e67d7aa7944bc77ecdd5aa911ee1d94e1817e77"
+    },
+    {
+      "file": "Source-GaiaXPy-real-sampled_basis_functions.py",
+      "sha256": "f6812ae5ab5fdee087a2e3bfd77254f40c656fd93b50a4fba037c04e7798654c"
+    },
+    {
+      "file": "Source-GaiaXPy-real-satellite.py",
+      "sha256": "571ee95f6fbe08ccde29cfd2adc2a28a864bcee31c2868dfdcc1e91efb897634"
+    },
+    {
+      "file": "Source-GaiaXPy-real-xml_utils.py",
+      "sha256": "e870e32e3514e57e13a7ce66f94707601c551314a0744480f827e1b18d017561"
+    },
+    {
+      "file": "Source-GaiaXPy-real-XpFilter_v375wiv142r.xml",
+      "sha256": "3dc0f2c73852eaa3082e21f21451a96bb20572fb4da9df4ffe721b0b2459ac88"
+    },
+    {
+      "file": "Source-GaiaXPy-sampled_spectrum-pinned-v1.py",
+      "sha256": "adc8127095ff301bf6ec99f0cb73cfc5968a678632401fbb05a02d54a8f84d59"
+    }
+  ],
+  "analysisSource": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\analyze_gaiaxpy_real_sampling_v1.py",
+  "analysisSha256": "c3e24802b104369b911052a610098740331241046e8ec9f44a5a1ad30c5c3083",
+  "limits": [
+    "Basis-ID mapping to this model not independently established; model and catalogue solution IDs differ.",
+    "Same Gaia catalogue product comparison cannot establish independent physical truth.",
+    "Conditional formal covariance assumes absent BP/RP cross-covariance; systematics and model uncertainty omitted.",
+    "Hypothetical rectangular bands and linear interpolation do not restore Gaia spectral resolution.",
+    "No NGSL physical comparison, measured filter transmission, uncertainty coverage or native PixInsight equivalence.",
+    "Pinned source with_correlation merge is examined without full package execution."
+  ]
+}

@@ -1,0 +1,583 @@
+{
+  "date": "2026-10-13",
+  "installedBuild": 1706,
+  "activatedInPortal": false,
+  "status": "SCOPED_POSTHOC_NATIVE_INTERVENTION",
+  "analysis": {
+    "checkCount": 26,
+    "checks": [
+      {
+        "id": "sep0_finite_integrated_flux",
+        "pass": true
+      },
+      {
+        "id": "sep2_finite_integrated_flux",
+        "pass": true
+      },
+      {
+        "id": "sep4_finite_integrated_flux",
+        "pass": true
+      },
+      {
+        "id": "sep8_finite_integrated_flux",
+        "pass": true
+      },
+      {
+        "id": "sep16_finite_integrated_flux",
+        "pass": true
+      },
+      {
+        "id": "coincident_single_source_identity",
+        "pass": true
+      },
+      {
+        "id": "sep0_independent_quadrature",
+        "pass": true
+      },
+      {
+        "id": "sep0_raw_pixels",
+        "pass": true
+      },
+      {
+        "id": "sep0_native_preservation",
+        "pass": true
+      },
+      {
+        "id": "sep0_outcomes_preserved",
+        "pass": true
+      },
+      {
+        "id": "sep2_independent_quadrature",
+        "pass": true
+      },
+      {
+        "id": "sep2_raw_pixels",
+        "pass": true
+      },
+      {
+        "id": "sep2_native_preservation",
+        "pass": true
+      },
+      {
+        "id": "sep2_outcomes_preserved",
+        "pass": true
+      },
+      {
+        "id": "sep4_independent_quadrature",
+        "pass": true
+      },
+      {
+        "id": "sep4_raw_pixels",
+        "pass": true
+      },
+      {
+        "id": "sep4_native_preservation",
+        "pass": true
+      },
+      {
+        "id": "sep4_outcomes_preserved",
+        "pass": true
+      },
+      {
+        "id": "sep8_independent_quadrature",
+        "pass": true
+      },
+      {
+        "id": "sep8_raw_pixels",
+        "pass": true
+      },
+      {
+        "id": "sep8_native_preservation",
+        "pass": true
+      },
+      {
+        "id": "sep8_outcomes_preserved",
+        "pass": true
+      },
+      {
+        "id": "sep16_independent_quadrature",
+        "pass": true
+      },
+      {
+        "id": "sep16_raw_pixels",
+        "pass": true
+      },
+      {
+        "id": "sep16_native_preservation",
+        "pass": true
+      },
+      {
+        "id": "sep16_outcomes_preserved",
+        "pass": true
+      }
+    ],
+    "metrics": [
+      {
+        "case": "sep0",
+        "separationPixels": 0,
+        "truthCenters": [
+          [
+            32.5,
+            32.5
+          ],
+          [
+            32.5,
+            32.5
+          ]
+        ],
+        "trueComponentFluxElectrons": [
+          6000,
+          4000
+        ],
+        "detected": 1,
+        "modes": [
+          {
+            "mode": "Auto",
+            "fits": [
+              {
+                "valid": true,
+                "function": "Gaussian",
+                "centroid": [
+                  32.5,
+                  32.5
+                ],
+                "distanceToEachTrueComponentPixels": [
+                  0.0,
+                  0.0
+                ],
+                "fwhm": [
+                  2.9078096283327617,
+                  2.9078096283327617
+                ],
+                "nativeFluxElectrons": 10002.731127363979,
+                "nativeSignalElectrons": 9918.446315542482,
+                "nativeMad": 1.3781319947256429e-07
+              }
+            ],
+            "sumNativeFluxElectrons": 10002.731127363979,
+            "sumNativeFluxOverTotalTruth": 1.000273112736398
+          },
+          {
+            "mode": "Gaussian",
+            "fits": [
+              {
+                "valid": true,
+                "function": "Gaussian",
+                "centroid": [
+                  32.5,
+                  32.5
+                ],
+                "distanceToEachTrueComponentPixels": [
+                  0.0,
+                  0.0
+                ],
+                "fwhm": [
+                  2.9078096283327617,
+                  2.9078096283327617
+                ],
+                "nativeFluxElectrons": 10002.731127363979,
+                "nativeSignalElectrons": 9918.446315542482,
+                "nativeMad": 1.3781319947256429e-07
+              }
+            ],
+            "sumNativeFluxElectrons": 10002.731127363979,
+            "sumNativeFluxOverTotalTruth": 1.000273112736398
+          }
+        ]
+      },
+      {
+        "case": "sep2",
+        "separationPixels": 2,
+        "truthCenters": [
+          [
+            31.5,
+            32.5
+          ],
+          [
+            33.5,
+            32.5
+          ]
+        ],
+        "trueComponentFluxElectrons": [
+          6000,
+          4000
+        ],
+        "detected": 1,
+        "modes": [
+          {
+            "mode": "Auto",
+            "fits": [
+              {
+                "valid": true,
+                "function": "Gaussian",
+                "centroid": [
+                  32.24265120276419,
+                  32.5
+                ],
+                "distanceToEachTrueComponentPixels": [
+                  0.7426512027641934,
+                  1.2573487972358066
+                ],
+                "fwhm": [
+                  3.888179395973186,
+                  2.9107694696798165
+                ],
+                "nativeFluxElectrons": 10147.850290039814,
+                "nativeSignalElectrons": 9921.275223294233,
+                "nativeMad": 9.326024375282746e-06
+              }
+            ],
+            "sumNativeFluxElectrons": 10147.850290039814,
+            "sumNativeFluxOverTotalTruth": 1.0147850290039815
+          },
+          {
+            "mode": "Gaussian",
+            "fits": [
+              {
+                "valid": true,
+                "function": "Gaussian",
+                "centroid": [
+                  32.24265120276419,
+                  32.5
+                ],
+                "distanceToEachTrueComponentPixels": [
+                  0.7426512027641934,
+                  1.2573487972358066
+                ],
+                "fwhm": [
+                  3.888179395973186,
+                  2.9107694696798165
+                ],
+                "nativeFluxElectrons": 10147.850290039814,
+                "nativeSignalElectrons": 9921.275223294233,
+                "nativeMad": 9.326024375282746e-06
+              }
+            ],
+            "sumNativeFluxElectrons": 10147.850290039814,
+            "sumNativeFluxOverTotalTruth": 1.0147850290039815
+          }
+        ]
+      },
+      {
+        "case": "sep4",
+        "separationPixels": 4,
+        "truthCenters": [
+          [
+            30.5,
+            32.5
+          ],
+          [
+            34.5,
+            32.5
+          ]
+        ],
+        "trueComponentFluxElectrons": [
+          6000,
+          4000
+        ],
+        "detected": 1,
+        "modes": [
+          {
+            "mode": "Auto",
+            "fits": [
+              {
+                "valid": true,
+                "function": "Gaussian",
+                "centroid": [
+                  31.81827772788334,
+                  32.5
+                ],
+                "distanceToEachTrueComponentPixels": [
+                  1.3182777278833413,
+                  2.6817222721166587
+                ],
+                "fwhm": [
+                  6.41709230430416,
+                  2.919473039795508
+                ],
+                "nativeFluxElectrons": 10525.702704891733,
+                "nativeSignalElectrons": 10021.382147684035,
+                "nativeMad": 3.187310762799837e-05
+              }
+            ],
+            "sumNativeFluxElectrons": 10525.702704891733,
+            "sumNativeFluxOverTotalTruth": 1.0525702704891733
+          },
+          {
+            "mode": "Gaussian",
+            "fits": [
+              {
+                "valid": true,
+                "function": "Gaussian",
+                "centroid": [
+                  31.81827772788334,
+                  32.5
+                ],
+                "distanceToEachTrueComponentPixels": [
+                  1.3182777278833413,
+                  2.6817222721166587
+                ],
+                "fwhm": [
+                  6.41709230430416,
+                  2.919473039795508
+                ],
+                "nativeFluxElectrons": 10525.702704891733,
+                "nativeSignalElectrons": 10021.382147684035,
+                "nativeMad": 3.187310762799837e-05
+              }
+            ],
+            "sumNativeFluxElectrons": 10525.702704891733,
+            "sumNativeFluxOverTotalTruth": 1.0525702704891733
+          }
+        ]
+      },
+      {
+        "case": "sep8",
+        "separationPixels": 8,
+        "truthCenters": [
+          [
+            28.5,
+            32.5
+          ],
+          [
+            36.5,
+            32.5
+          ]
+        ],
+        "trueComponentFluxElectrons": [
+          6000,
+          4000
+        ],
+        "detected": 2,
+        "modes": [
+          {
+            "mode": "Auto",
+            "fits": [
+              {
+                "valid": true,
+                "function": "Gaussian",
+                "centroid": [
+                  28.500104035865462,
+                  32.5
+                ],
+                "distanceToEachTrueComponentPixels": [
+                  0.00010403586546203769,
+                  7.999895964134538
+                ],
+                "fwhm": [
+                  2.815912159326965,
+                  2.8151426215976265
+                ],
+                "nativeFluxElectrons": 7867.377301879148,
+                "nativeSignalElectrons": 5493.300859249011,
+                "nativeMad": 9.607712064077196e-05
+              },
+              {
+                "valid": true,
+                "function": "Gaussian",
+                "centroid": [
+                  36.499841816670845,
+                  32.5
+                ],
+                "distanceToEachTrueComponentPixels": [
+                  7.999841816670845,
+                  0.00015818332915529254
+                ],
+                "fwhm": [
+                  2.712696116347886,
+                  2.7115693687016575
+                ],
+                "nativeFluxElectrons": 6907.048269080257,
+                "nativeSignalElectrons": 3343.7827130543665,
+                "nativeMad": 0.0001444144471521118
+              }
+            ],
+            "sumNativeFluxElectrons": 14774.425570959405,
+            "sumNativeFluxOverTotalTruth": 1.4774425570959406
+          },
+          {
+            "mode": "Gaussian",
+            "fits": [
+              {
+                "valid": true,
+                "function": "Gaussian",
+                "centroid": [
+                  28.500104035865462,
+                  32.5
+                ],
+                "distanceToEachTrueComponentPixels": [
+                  0.00010403586546203769,
+                  7.999895964134538
+                ],
+                "fwhm": [
+                  2.815912159326965,
+                  2.8151426215976265
+                ],
+                "nativeFluxElectrons": 7867.377301879148,
+                "nativeSignalElectrons": 5493.300859249011,
+                "nativeMad": 9.607712064077196e-05
+              },
+              {
+                "valid": true,
+                "function": "Gaussian",
+                "centroid": [
+                  36.499841816670845,
+                  32.5
+                ],
+                "distanceToEachTrueComponentPixels": [
+                  7.999841816670845,
+                  0.00015818332915529254
+                ],
+                "fwhm": [
+                  2.712696116347886,
+                  2.7115693687016575
+                ],
+                "nativeFluxElectrons": 6907.048269080257,
+                "nativeSignalElectrons": 3343.7827130543665,
+                "nativeMad": 0.0001444144471521118
+              }
+            ],
+            "sumNativeFluxElectrons": 14774.425570959405,
+            "sumNativeFluxOverTotalTruth": 1.4774425570959406
+          }
+        ]
+      },
+      {
+        "case": "sep16",
+        "separationPixels": 16,
+        "truthCenters": [
+          [
+            24.5,
+            32.5
+          ],
+          [
+            40.5,
+            32.5
+          ]
+        ],
+        "trueComponentFluxElectrons": [
+          6000,
+          4000
+        ],
+        "detected": 2,
+        "modes": [
+          {
+            "mode": "Auto",
+            "fits": [
+              {
+                "valid": true,
+                "function": "Gaussian",
+                "centroid": [
+                  24.5,
+                  32.5
+                ],
+                "distanceToEachTrueComponentPixels": [
+                  0.0,
+                  16.0
+                ],
+                "fwhm": [
+                  2.9078096283023815,
+                  2.907809628302381
+                ],
+                "nativeFluxElectrons": 6001.638676292967,
+                "nativeSignalElectrons": 5951.067789178138,
+                "nativeMad": 8.268792745363182e-08
+              },
+              {
+                "valid": true,
+                "function": "Gaussian",
+                "centroid": [
+                  40.5,
+                  32.5
+                ],
+                "distanceToEachTrueComponentPixels": [
+                  16.0,
+                  0.0
+                ],
+                "fwhm": [
+                  2.9078096282644057,
+                  2.9078096282644057
+                ],
+                "nativeFluxElectrons": 4001.09245075743,
+                "nativeSignalElectrons": 3967.378525995962,
+                "nativeMad": 5.512529144358413e-08
+              }
+            ],
+            "sumNativeFluxElectrons": 10002.731127050396,
+            "sumNativeFluxOverTotalTruth": 1.0002731127050397
+          },
+          {
+            "mode": "Gaussian",
+            "fits": [
+              {
+                "valid": true,
+                "function": "Gaussian",
+                "centroid": [
+                  24.5,
+                  32.5
+                ],
+                "distanceToEachTrueComponentPixels": [
+                  0.0,
+                  16.0
+                ],
+                "fwhm": [
+                  2.9078096283023815,
+                  2.907809628302381
+                ],
+                "nativeFluxElectrons": 6001.638676292967,
+                "nativeSignalElectrons": 5951.067789178138,
+                "nativeMad": 8.268792745363182e-08
+              },
+              {
+                "valid": true,
+                "function": "Gaussian",
+                "centroid": [
+                  40.5,
+                  32.5
+                ],
+                "distanceToEachTrueComponentPixels": [
+                  16.0,
+                  0.0
+                ],
+                "fwhm": [
+                  2.9078096282644057,
+                  2.9078096282644057
+                ],
+                "nativeFluxElectrons": 4001.09245075743,
+                "nativeSignalElectrons": 3967.378525995962,
+                "nativeMad": 5.512529144358413e-08
+              }
+            ],
+            "sumNativeFluxElectrons": 10002.731127050396,
+            "sumNativeFluxOverTotalTruth": 1.0002731127050397
+          }
+        ]
+      }
+    ],
+    "newNativeFitInvocations": 10,
+    "emptyListFitInvocations": 0,
+    "noiselessScenes": 5,
+    "newIndependentNoiseFields": 0,
+    "limits": [
+      "Fixed detector settings including allowClusteredSources=false; no general resolution threshold.",
+      "No automatic identity assignment: all centroid distances retained. Outputs may be sorted by signal.",
+      "Summed native flux can count overlapping sampling regions and is not validated system photometry.",
+      "Coincident identical profiles are observationally equivalent to one summed source.",
+      "No noise, saturation, real astronomical validation or calibrated deblending."
+    ]
+  },
+  "findings": [
+    "With clustered sources allowed,changing only maxDistortion from0.6 to1 changes separation4 from zero detections to one merged detection at(31.81827772788334,32.5).",
+    "At separation4 Auto and Gaussian return the same single Gaussian fit with native flux10525.702704891733 electrons for10000 true total electrons. Two physical components are not resolved.",
+    "All detection snapshots and full fit records for separations0,2,8,16 remain exactly unchanged;the separation8 flux excess persists.",
+    "Reference source geometric coverage criterion is consistent with this intervention,but internal binary branch tracing was not performed."
+  ],
+  "limitations": [
+    "Five reused noiseless scenes,zero new independent noise fields;not independent verification.",
+    "Relaxing geometric rejection can admit a merged source;more detections are not automatically better component measurements.",
+    "No generic resolution threshold or workflow admission.",
+    "Public PCL source is a pinned reference,not proof of installed binary equivalence."
+  ],
+  "evidenceArchive": "Prove-PSF-blend-distortion-v1.zip",
+  "verification": "Verifica-PSF-blend-distortion-v1.json"
+}

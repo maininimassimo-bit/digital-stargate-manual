@@ -1,0 +1,13 @@
+{
+  "schema": "BKL046_DECAM_HELD_CCD_PROSPECTIVE_PLAN_V1",
+  "fields": ["NGC55", "NGC300"],
+  "searchResultSha256": "c85cc6d98520170ea76eebdafe22eedb86cf08a15f6287d4239700b0d3f610ec",
+  "hduParserSha256": "ff150e55365866c63fe3c3bccaa87616d07bdb442dfa30a8e8c8e5cfe0bb1b86",
+  "hduTemplateSha256": "179adb25dcc71b1b2a69035611ba31dbeb3b1e3721e081fa1e67152476d9da07",
+  "photometryTemplateSha256": "f9080f7839019c3d42cadf5f813c3cbc32bf8a9aa59e1b9e01549b6e339553fd",
+  "estimatorSha256": "fd9895bf628e524bcc690eaf3f567baf95bd10410e4ea7328dbad9b61408855d",
+  "detectors": ["N4", "N12", "S4", "S12"],
+  "inputs": "Use the frozen closest-time pair from v407 for each field. Require the v409 SCI/DQ and WCS geometry gates, including at least 50 percent overlap of the lesser inner WCS box per fixed CCD. Use v405/v409 SkyMapper and fixed aperture cuts unchanged. Exclude ambiguous duplicate IDs.",
+  "criterion": "For each field rotate through the four held-out CCDs. Run the fixed v410 estimator on the paired residuals, with at least three eligible stars on each donor CCD and on the held detector. The selected g-only model must strictly improve g and g-r against raw and produce identical r in all eight folds. Report the two-band comparator without reselecting a model.",
+  "limits": "New fields selected from archive metadata. One 90 s pair per field, in one common observing programme, so this does not establish repeatability over observing programmes, catalogue independence or closure."
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_DECAM_NGC2207_CATALOGUE_DECOMPOSITION_V1",
+  "v449Result": "1408bd304caaad015ee67f632d21e3b93f86758f0927a0d182331bc5461ff6d2",
+  "v449Plan": "3f9b69bee66d385df3b99731e9585bdad9551f7db945617bf90fb83a066b17db",
+  "v449Code": "128b6964e04cd4e4ae1073f49c53644bf982ead35023a7eee9f2adbe9bf5a4e5",
+  "v393Code": "570ab84f700cf66eda7b691b4a80db017c1358163cab74034bc921eac862b462",
+  "v393Plan": "9eee890927110001de8f4e2a564c84e8bd3b06193d30e38bafaf0bd95abc1bae",
+  "v443Result": "69a82aaae6d5efb3a8a31a4fd63d278e7ce478f73c59ec5c87cf2024d465dc09",
+  "cohort": "Use the exact 303 XP-qualified stars in v449, the frozen SkyMapper DR4 PSF magnitudes and both v327 DECam response curves.",
+  "identity": "For each star, Gaia-XP DECam minus measured SkyMapper equals synthetic DECam minus synthetic SkyMapper plus synthetic SkyMapper minus measured SkyMapper. Calculate g, r and g-r per CCD and pooled. Keep both DECam curves; do not fit any color term or zero point.",
+  "limits": "Use the pinned legacy nominal SVO SkyMapper curves as a sensitivity probe. They are not a claim about exact DR4 passbands. SkyMapper DR4 is itself calibrated using Gaia XP. The post-bandpass residual can include bandpass, PSF, catalogue construction and stellar crossmatch effects. No causal attribution or absolute/native qualification."
+}

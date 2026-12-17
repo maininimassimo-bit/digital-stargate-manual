@@ -1,0 +1,332 @@
+from concurrent.futures import ThreadPoolExecutor
+from contextlib import ExitStack
+from hashlib import sha256
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+from tempfile import mkdtemp
+from threading import Event
+from time import monotonic
+from uuid import uuid4
+import xml.etree.ElementTree as ET
+
+def pinned(relative,pin,name):
+    path=Path("O:/")/relative
+    raw=path.read_bytes()
+    assert sha256(raw).hexdigest()==pin
+    module=type(sys)(name)
+    module.__file__=str(path)
+    sys.modules[name]=module
+    exec(compile(raw,str(path),"exec"),module.__dict__)
+    return module.__dict__
+
+qt=pinned("BKL046-MARS-DECam-Qt-bifase-20261203/collauda.py",
+          "5d12feb5f6eeaead1afa803918b76c0e6ed9716c8fc20e15bc8ece3cf70d1474","qt_fixture")
+LocalPipe=pinned("BKL046-MARS-DECam-attesta-mailbox-20261203/pipe_locale.py",
+                "5e05286da8fc0c27782b04a3c18153adadbee86e0f273ee30dd28a0598e06a2d","pipe_candidate")["LocalPipe"]
+peer=pinned("BKL046-MARS-DECam-SPFC-pipe-20261203/attesta.py",
+            "59d53120920a94e058340020b2aed63a28b6609a1e5a06b98240b3053cb82587","peer_candidate")
+Duplex=pinned("BKL046-MARS-DECam-consenso-pipe-20261203/duplex.py",
+              "f40d86a5807d55c04c9ad7c6d295e6427d81202a6eb964f14c6c1473088c4e63","duplex")
+Parent=pinned("BKL046-MARS-DECam-produttore-ponte-v347/accettazione-padre.py",
+             "87d4d1ba79ac89340a31d23a76b547e8e00b70eaf67c02df5eaa038071c34bac","accettazione_padre")["ParentAcceptance"]
+integration=pinned("BKL046-MARS-DECam-sequenza-integrata-v345/integra.py",
+                   "52a50360cb27b9b55bea42fcb68060d7995a210795fc3a66c96f779b765c22e6","integration")
+
+custody_code=pinned("BKL046-MARS-DECam-identita-NTFS-20261203/custodia_output.py","34055c22e78753f2c496ca80ef7aeb5fea26be1ca7b1b4d71c6992f935277d90","custodia_output")
+ledger_code=pinned("BKL046-MARS-DECam-identita-NTFS-20261203/identita_artefatti.py","a134784805a431bae57458282e81362fd70315785b38995562fad550ba09c10c","identita_artefatti")
+spfc=pinned("BKL046-MARS-DECam-identita-NTFS-20261203/spfc_pipe.py","1e260c51636ea6d967e9258d43395caf476b281c0b585d3ec335dbf0f6787991","spfc_pipe")
+publisher=pinned("BKL046-MARS-DECam-identita-NTFS-20261203/reply_upload.py","03aff93207908fa4dce568f8318345dd1122bb9a3e8fcc927928281177e491dd","reply_upload")
+transport=pinned("BKL046-MARS-DECam-pubblicazione-padre-20261203/trasporto.py","ec283e1392950fd36274cc7db7cf259d16616a4798950565f86a6efc58772f07","trasporto")
+windows=pinned("BKL046-MARS-DECam-Gaia-preflight-comune-v1/custodia_gaia.py",
+               "8af29ef24395b2a8c3d053a9000eb4d4a4a86425ff953c50e9bce74f3ea1797d","windows_io")
+safe_path,api=windows["load_windows_io"](Path("O:/BKL051-F06-bootstrap-compose-v1/package"))
+import test_sequenza as fixture
+from trasporto import encode
+verifier=pinned("BKL046-MARS-DECam-profilo-XSPD-20261203/verifica.py",
+                "bc6d42c7ad354aa4f347223deef067c3c4655a1f250bd7c3b7de4a506741c88e","verifica")
+pinned("BKL046-MARS-DECam-profilo-pipe-20261203/profilo_padre.py",
+       "6ca20d92be784e430435a15f742f44e9de827f24448c25ff2ef40b65120ccda2","profilo_padre")
+sys.path.insert(0,str(Path(__file__).parent))
+from padre import AdmittedDecamParent
+profile=Path("O:/BKL046-MARS-DECam-profilo-Gaia-XSPD-20261203")
+settings=(profile/"settings-candidata.json").read_bytes()
+settings_digest="55c171780d681dc0d0fa22be3b07ce30d022340a682757ce6b536c09e59fa7dd"
+assert sha256(settings).hexdigest()==settings_digest
+factory=verifier["pinned"](r"C:/Program Files/PixInsight/library/filters.xspd",verifier["FACTORY"])
+curve=verifier["implementation"]()
+csv=verifier["source_csv"]()
+fragment=(profile/"decam-fragment.xspd").read_bytes()
+gaia_digest=sha256(encode(json.loads(settings)["gaiaDr3Sp"])).hexdigest()
+xml=ET.fromstring(factory)
+xml.append(next(ET.fromstring(fragment).iter(curve["FILTER"])))
+after=ET.tostring(xml)
+xml.remove(next(entry for entry in xml if entry.tag==curve["FILTER"]))
+mutated=ET.tostring(xml)
+def hash_of(data): return sha256(data).hexdigest()
+def ref(data): return dict(byteLength=len(data),sha256=hash_of(data))
+def rebind(model,before_digest,after_digest):
+    if model is None: return
+    if "scope" in model:
+        model["scope"]["settingsSha256"]=settings_digest
+    if "filterExports" in model:
+        model["filterExports"]=dict(baselineCatalogSha256=before_digest,readbackCatalogSha256=after_digest)
+    if "configuredGaiaSha256" in model: model["configuredGaiaSha256"]=gaia_digest
+
+child_code=qt["QFILE_CLIENT"].split("for line in sys.stdin.buffer:")[0]+r"""
+import json
+from hashlib import sha256
+for item in json.loads(sys.stdin.buffer.readline()):
+    frame=bytes.fromhex(item)
+    assert pipe.write(frame)==len(frame) and pipe.flush()
+    n=int(bytes(pipe.read(4)),16)
+    assert 0<n<=2048
+    out=json.loads(bytes(pipe.read(n)))
+    assert out["requestSha256"]==sha256(frame).hexdigest() and out["proof"]
+for row in sys.stdin.buffer:
+    if row==b"finish\n": break
+    claim,proof,header,raw,ack,frame,expected=json.loads(row)
+    def send(text):
+        data=bytes.fromhex(text)
+        assert pipe.write(data)==len(data) and pipe.flush()
+    def read_exact(expected):
+        size=int(bytes(pipe.read(4)),16)
+        assert 0<size<=2048 and bytes(pipe.read(size))==bytes.fromhex(expected)
+    send(claim)
+    read_exact(proof)
+    send(header)
+    for start in range(0,len(raw),4096):
+        send(raw[start:start+4096])
+    read_exact(ack)
+    send(frame)
+    if expected is not None:
+        size=int(bytes(pipe.read(4)),16)
+        assert 0<size<=2048
+        assert bytes(pipe.read(size))==bytes.fromhex(expected)
+        print("ORION_ACCEPTANCE_READ",flush=True)
+pipe.close()
+"""
+
+
+from contextlib import contextmanager
+from time import time_ns
+
+cycle=pinned("BKL046-MARS-DECam-ciclo-padre-20261203/ciclo.py","0884aba9be4b2b3c4ff0456b7f59750cef274fa9a3db250ae704477a2528508c","cycle")
+bind=pinned("BKL046-MARS-DECam-vincolo-tentativo-20261203/lega.py","3c98444416f0acc6edb114b3bbe1fe6375d37cc357e95a3664081b409257f408","bind")
+render=pinned("BKL046-MARS-DECam-assemblaggio-profilo-20261203/assembla.py","55aa3f0b60e656797c2a3762f1f94366a53b796a07fb19131ae2cceac22f800f","render")
+launch=pinned("BKL046-MARS-DECam-avvio-monouso-20261203/avvio.py","18015c02b4eb04319869ef5d156faa408d1149c4d6b4491348e59cee17afd2c0","launch")
+preferences=pinned("BKL046-MARS-DECam-Gaia-preferenze-v1/custodia_preferenze.py","a42f265700132f4d679cdbcc598a2c37065c737596854e8e5ada3babb07f7bde","preferences")
+open_locks,_=preferences["load_windows_locks"](Path("O:/BKL051-F06-bootstrap-compose-v1/package"))
+pinned("BKL046-Stream34-candidata-local-v11/h002_fresh_header_owned_operation_failure_candidate_h_v1.py","e2773a96326a128a190a373af1400755506e8f93e5fff48261b3f62bedb34716","h002_fresh_header_owned_operation_failure_candidate_h_v1")
+OriginalChildCustody=pinned("BKL046-Stream34-candidata-local-v11/h002_fresh_header_original_child_custody_candidate_h_v2.py","869a3d227b51921ba34d46e0d59588055d0a0228188bd5a6a379ffefe3a7dac6","original_child")["OriginalChildCustody"]
+plan=(Path("O:/BKL046-MARS-DECam-ingressi-piano-20261203")/"piano-candidato.json").read_bytes()
+with qt["identity"](os.getpid()) as current:
+    parent_identity=current.observe()
+
+def produce(case,directory,slots,stop,args,initial,proofs,base,descriptor,proc):
+    for n,field in enumerate(slots,1):
+        req=directory/f"stage-{n}-request.json"
+        deadline=monotonic()+5
+        while not req.exists():
+            if stop.wait(.01): return
+            assert monotonic()<deadline
+        wire=req.read_bytes()
+        slot=json.loads(wire)["scope"]
+        row=args["acquire"](slot)
+        calibration=json.loads(row["calibration"])
+        for model in (row["record"],row["modelReadback"],calibration,calibration["xisfReadback"]):
+            rebind(model,hash_of(initial),hash_of(after))
+        row["calibration"]=encode(calibration)
+        row["record"]["terminalDiagnostic"]=None
+        row["record"]["scope"]["spfcReceiptSha256"]=hash_of(row["calibration"])
+        if row["modelReadback"]:
+            row["modelReadback"]["scope"]=row["record"]["scope"]
+        pins={}
+        proofs[field]=row["formatReadback"]
+        for key in ("calibration","calibratedImage","console","model"):
+            data=row.pop(key)
+            if data:
+                artifact=directory/f"stage-{n}-{custody_code['ARTIFACTS'][key][0]}"
+                with artifact.open("xb") as f:
+                    f.write(b"x"+data[1:] if case=="badArtifact" and n==1 and key=="console" else data)
+                pins[key]=dict(byteLength=len(data),sha256=sha256(data).hexdigest())
+        for key in ("startUtc","endUtc"):
+            row[key]=row[key].isoformat()
+        reply=encode(dict(schema="BKL046_DECAM_STAGE_REPLY_V1",scope=slot,nonce=base["nonce"],
+                     descriptorSha256=descriptor,sequence=n,requestSha256=sha256(wire).hexdigest(),
+                     artifacts=pins,evidence=row))
+        pin=sha256(reply).hexdigest()
+        frame=peer["encode"](dict(base,field=field,invocation=slots[field],sequence=n,replySha256=pin,
+                           schema="BKL046_DECAM_ORIGINAL_OUTPUT_FRAME_V1"))
+        expected=peer["encode"](dict(base,replySha256=pin,decision="MODEL_REVIEWED",stage=1,nextStage=2)) if n==1 else None
+        claim=encode(dict(slot,nonce=base["nonce"],descriptorSha256=descriptor,
+                          schema="BKL046_DECAM_SPFC_CUSTODY_REQUEST_V1",
+                          byteLength=pins["calibratedImage"]["byteLength"],xisfSha256=pins["calibratedImage"]["sha256"]))
+        proof=encode(dict(schema="BKL046_DECAM_SPFC_CUSTODY_PROOF_V1",claimSha256=sha256(claim).hexdigest(),
+                          proof=proofs[field]))
+        header=encode(dict(slot,sequence=n,nonce=base["nonce"],descriptorSha256=descriptor,
+                          schema="BKL046_DECAM_REPLY_UPLOAD_V1",byteLength=len(reply),replySha256=pin))
+        ack=encode(dict(schema="BKL046_DECAM_REPLY_PUBLISHED_V1",sequence=n,replySha256=pin))
+        qt["transmit"](proc,encode([data.hex() for data in (claim,proof,header,reply,ack,frame)]+
+                                   [expected.hex() if expected is not None else None]))
+
+
+def run(case,root):
+    reservation=str(uuid4())
+    directory=root/reservation
+    full=dict(reservation=reservation,operation=bind["OPERATION"],session=parent_identity["session"],
+              originalParentPid=os.getpid(),originalParentFiletime=parent_identity["creationFiletime"])
+    request="fixture-"+uuid4().hex
+    scope=dict(operation=full["operation"],reservation=reservation,session=full["session"],request=request)
+    ack=dict(status="ORIGINAL_BOUND",pid=full["originalParentPid"],creationFiletime=full["originalParentFiletime"],callerPid=102)
+    grant=dict(milestone="BKL-046",reservation=reservation,operation=full["operation"],guardianPid=100,
+               r4ManifestSha256=bind["R4_MANIFEST"],activeSha256="a"*64,originalSha256="b"*64)
+    slots={field:field+"-fixture" for field in ("Orion","M20")}
+    fixture.BASE=scope
+    fixture.SLOTS=slots
+    args,_=fixture.make("noApprovedCause")
+    stop=Event()
+    proofs={}
+    endpoint=None
+    worker=None
+    calls=[]
+    initial=mutated if case=="bad-baseline" else factory
+
+    class WitnessOwner(OriginalChildCustody):
+        def launch(self,args,**kwargs):
+            assert calls==["issue","consume"] and endpoint is not None
+            assert json.dumps(endpoint).encode() in (directory/"decam-startup.js").read_bytes()
+            return super().launch([sys.executable,"-I","-S","-B","-u","-c",child_code,
+                                   str(qt["RUNTIME"]),endpoint],stdin=subprocess.PIPE,**kwargs)
+    owner=WitnessOwner()
+    starter=launch["DecamNativeStart"](owner,check_image=lambda path,pin:path.is_file() and pin==launch["PI_HASH"],
+                                     open_locks=open_locks,scan_pixinsight=lambda:False)
+
+    @contextmanager
+    def observe_parent(**bound):
+        assert bound==dict(scope=full,ack=ack,grant=grant,guardian_pid=100)
+        yield lambda candidate:candidate==full
+
+    def open_pipe(address):
+        nonlocal endpoint
+        endpoint=address
+        return LocalPipe(address)
+
+    def issue(seen,report):
+        assert seen==full and endpoint is not None
+        calls.append("issue")
+        return dict(action="START_NATIVE",operation=full["operation"],reservation=reservation,
+                    session=full["session"],slot=221,bindingSha256=report["bindingSha256"],
+                    entrySha256=report["startupSha256"],expiresMs=time_ns()//1000000+5000)
+
+    def consume(actual,expected):
+        calls.append("consume")
+        return all(actual[key]==value for key,value in expected.items())
+
+    def verify_product(slot,data):
+        proof=proofs[slot["field"]]
+        assert sha256(data).hexdigest()==proof["xisfSha256"]
+        return proof
+
+    def make_parent(connection,original_peer,**kwargs):
+        nonlocal worker
+        assert kwargs["scope"]==scope and kwargs["invocations"]==slots
+        descriptor=kwargs["descriptor_sha256"]
+        base=dict(scope,nonce=kwargs["nonce"],descriptorSha256=descriptor)
+        proc=owner.child
+        for name,value in {"filters-before.xspd":initial,"filters-after.xspd":after}.items():
+            (directory/name).write_bytes(value)
+        common=dict(base,slot=221)
+        frames=[
+            dict(common,schema="BKL046_DECAM_PROFILE_BEFORE_V1",before=ref(initial),fragment=ref(fragment),
+                 configuredGaiaSha256=gaia_digest),
+            dict(common,schema="BKL046_DECAM_PROFILE_AFTER_V1",after=ref(after),baselineCatalogSha256=hash_of(initial)),
+            dict(common,schema="BKL046_DECAM_PROFILE_CONFIRM_V1",settingsSha256=settings_digest,
+                 configuredGaiaSha256=gaia_digest,baselineCatalogSha256=hash_of(initial),
+                 readbackCatalogSha256="0"*64 if case=="bad-confirmation" else hash_of(after)),
+        ]
+        qt["transmit"](proc,encode([encode(row).hex() for row in frames]))
+        worker=pool.submit(produce,case,directory,slots,stop,args,initial,proofs,base,descriptor,proc)
+        class ReceiptWitness(AdmittedDecamParent):
+            def run(self,**limits):
+                try:
+                    outcome=super().run(**limits)
+                except ValueError:
+                    try:
+                        self.close_receipt()
+                    except ValueError as exc:
+                        assert str(exc)=="DECAM_TERMINAL_UNSEALED"
+                    else:
+                        raise AssertionError("Profile failure exposed a close receipt")
+                    raise
+                report=self.close_receipt()
+                observed=report["observed"]
+                assert observed["scope"]==scope and observed["outcome"]==outcome and observed["slot"]==221
+                assert report["receiptSha256"]==hash_of((directory/"decam-terminal.json").read_bytes())
+                for index,row in enumerate(observed["stages"],1):
+                    assert row["field"]==list(slots)[index-1]
+                    for kind in ("request","reply"):
+                        assert row[kind+"Sha256"]==hash_of((directory/f"stage-{index}-{kind}.json").read_bytes())
+                mutations={"same-bytes-new-reply":("stage-2-reply.json","DECAM_TERMINAL_STAGE_DRIFT"),
+                           "same-bytes-new-receipt":("decam-terminal.json","DECAM_TERMINAL_RECEIPT_DRIFT")}
+                if case in mutations:
+                    name,error=mutations[case]
+                    original=directory/name
+                    substitute=directory/(name+".substitute")
+                    substitute.write_bytes(original.read_bytes())
+                    assert substitute.stat().st_ino!=original.stat().st_ino
+                    substitute.replace(original)
+                    try:
+                        self.close_receipt()
+                    except ValueError as exc:
+                        assert str(exc)==error,exc
+                    else:
+                        raise AssertionError("Terminal evidence substitution accepted")
+                return outcome
+        return ReceiptWitness(connection,original_peer,**kwargs)
+
+    attempt=cycle["DecamAttempt"](owner=owner,starter=starter,open_pipe=open_pipe,open_original=qt["identity"],
+             make_peer=peer["OriginalPeer"],make_parent=make_parent,observe_parent=observe_parent,assemble=bind["assemble"])
+    with ThreadPoolExecutor(max_workers=1) as pool:
+        try:
+            try:
+                result=attempt.run(scope=full,ack=ack,grant=grant,guardian_pid=100,
+                        storage_root=root.as_posix(),request=request,invocations=slots,plan_raw=plan,
+                        settings_raw=settings,fragment=fragment,render=render["render_script"],
+                        read=lambda path:(Path("O:/")/path).read_bytes(),issue_start=issue,consume_start=consume,
+                        check_custody=lambda:True,check_capacity=lambda path:path.exists(),
+                        parent_inputs=dict(fragment_sha256=hash_of(fragment),factory=factory,csv=csv,curve=curve,
+                                           verify_product=verify_product,safe_path=safe_path,api=api),
+                        profile_seconds=8,stage_seconds=5)
+            except ValueError as exc:
+                result=str(exc)
+            finally:
+                stop.set()
+                if worker: worker.result(timeout=6)
+            requests=[field for n,field in enumerate(slots,1) if (directory/f"stage-{n}-request.json").exists()]
+            expected={"valid":("NEGATIVE_CAUSE_UNPROVEN",["Orion","M20"]),
+                      "bad-baseline":("DECAM_PROFILE_BASELINE_CHANGED",[]),
+                      "bad-confirmation":("DECAM_PROFILE_PIPE_MESSAGE",[]),"same-bytes-new-reply":("NEGATIVE_CAUSE_UNPROVEN",["Orion","M20"]),"same-bytes-new-receipt":("NEGATIVE_CAUSE_UNPROVEN",["Orion","M20"])}
+            assert (result,requests)==expected[case],(case,result,requests)
+            if case in ("valid","same-bytes-new-reply","same-bytes-new-receipt"):
+                qt["transmit"](owner.child,b"finish")
+                assert owner.child.wait(timeout=5)==0
+                assert (directory/"native-stdout.log").read_bytes().splitlines()==[b"ORION_ACCEPTANCE_READ"]
+        finally:
+            if owner.child:
+                qt["stop"](owner.child)
+                owner.child.stdin.close()
+                code=attempt.release_artifacts_after_exit()
+        return dict(case=case,outcome=result,requests=requests,originalExitCode=code,closeReceiptAccepted=case=="valid",
+                    sameBytesSubstitutionRejected=case.startswith("same-bytes-"))
+
+before=qt["STATE"].read_bytes()
+from tempfile import TemporaryDirectory
+with TemporaryDirectory(prefix="BKL046-flusso-padre-",dir="O:/") as folder:
+    cases=[run(case,Path(folder)) for case in ("valid","bad-baseline","bad-confirmation","same-bytes-new-reply","same-bytes-new-receipt")]
+assert qt["STATE"].read_bytes()==before
+print(json.dumps(dict(cases=cases,activeSha256=sha256(before).hexdigest(),realQt=True,
+                      originalChildCustody=True,actualScientificSupervisor=True,scientificProductsSimulated=True,
+                      fixtureAdmission=True,nativePixInsight=False,terminalReceiptTested=True),sort_keys=True))

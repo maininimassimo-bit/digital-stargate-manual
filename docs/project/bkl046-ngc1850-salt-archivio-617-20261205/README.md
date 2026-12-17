@@ -1,0 +1,11 @@
+# NGC 1850, osservazioni SALT e sorgente 617
+
+La ricerca pubblica nell'archivio SALT ha restituito 66 record entro 5 minuti d'arco e 102 entro 15 minuti d'arco dalla posizione ICRS di Gaia EDR3 4661271076597871488. La ricerca per nome ha trovato 50 record pubblici di NGC 1850, tutti a circa 33,64 secondi d'arco dalla posizione di 617. [Archivio SALT](https://ssda.saao.ac.za/) ? [Catalogo della sorgente](https://vizier.cfa.harvard.edu/viz-bin/VizieR-3?-source=J%2FMNRAS%2F518%2F1505)
+
+Il programma 2012-2-UNC-001 comprende 48 impostazioni Fabry-Perot distinte e due immagini polarimetriche. L'inviluppo delle bande Fabry-Perot riportate nell'archivio va da 483,057 a 489,712 nm, con i filtri PI04820 e PI04895. Per uno scarto Doppler illustrativo di 247,1 km/s, H-beta cade nelle bande nominali di 113403 e 113404 se si usa la coordinata in aria, e di 113404 e 113405 se si usa la coordinata nel vuoto. Il file 113404 e dunque un candidato comune alle due convenzioni. La soluzione spettrale dipendente dalla posizione, il WCS, l'epoca e la contaminazione devono essere verificati nei FITS prima di attribuire una riga a 617. Nessuna delle bande nominali comprende H-alfa. [Modalita Fabry-Perot SALT RSS](https://pysalt.salt.ac.za/proposal_calls/2013-1.2/ProposalCall.html) ? [Filtri RSS nel servizio SVO](https://svo2.cab.inta-csic.es/svo/theory/fps3/index.php?asttype=astro&gname=SALT&mode=browse) ? [Righe dell'idrogeno NIST](https://physics.nist.gov/PhysRefData/Handbook/Tables/hydrogentable2.htm)
+
+Altri nove record RSS sono puntati sul vicino N103B, a 2,90 o 3,37 minuti d'arco da 617. Le bande, l'angolo e l'estensione effettiva della fenditura sono sconosciuti. Gli angoli teorici verso 617 sono circa 35,90 e 39,10 gradi modulo 180 per le due posizioni centrali. Sono indicazioni di geometria per leggere le intestazioni, senza attribuzione di una copertura.
+
+L'interfaccia di anteprima non ha restituito intestazioni dei campioni provati. L'archivio richiede un account per creare la richiesta di scaricamento dei dati, anche se la ricerca dei metadati e pubblica. Nessun FITS scaricato. Due analisi delle risposte archiviate coincidono per SHA-256 1e75f3856e284abc78b9edb361a796e3a840492c7a615095d5be6779c797af42.
+
+    python -I -S -B analizza.py DIRECTORY_EVIDENZE nuovo-riscontro.json

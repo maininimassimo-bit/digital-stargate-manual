@@ -1,0 +1,15 @@
+{
+  "schema": "BKL046_DECAM_XP_MATCHED_PASSBAND_V1",
+  "endpoint": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+  "catalogue": "gaiadr3.xp_continuous_mean_spectrum",
+  "v435PlanSha256": "cf9c107393f6968dfc5d23ae81045ceee1cb1cce20c3439280caaae581101d26",
+  "v435CodeSha256": "306366b8fb5293cff96964ef7256d8b8aa94c9cfc134e4ae73198692d08e8535",
+  "v435ResultSha256": "a0dcf2279798517f4482f3283ef2922a2a750b4bd431a6bcc40e674cbd531a4d",
+  "gspcCsvSha256": "8cb0fd721685e10ee6daf7d6ef253e3ed08908961fa58e388668a265618a7ec3",
+  "v327PlanSha256": "ac44bb98e6066d4e8597268d0e49116053578b699a6060b4563039d44ff4f2c7",
+  "v327CodeSha256": "af7c3381572df0270b45acd1f8a3d2056c03d9dcc43b6c7071816626c583fc5b",
+  "expectedGspcIds": 185,
+  "selection": "Request all flag-qualified GSPC IDs from v435. Require exact identity, 55 finite coefficients and uncertainties per arm, positive-definite covariance and positive integrated flux. Record rejects. No selection using observed residuals.",
+  "testing": "Reconstruct DECam observed magnitudes as in v435. Substitute Gaia-XP synthetic DECam magnitude for the alternate reference, using the existing v327 reference and instrument-only passbands. Use unchanged SkyMapper g-only fit on the three other CCDs. Score g, paired g-r and unchanged r, with a minimum of three distinct stars per held CCD.",
+  "calibrationLimits": "Mean focal-plane passbands, model atmosphere, no detector-specific or contemporaneous transmission, same stellar cohort and repeated exposures. Compare against a separately measured spectral reference, not an absolute calibration certificate. Report covariance upper bound as XP-only."
+}

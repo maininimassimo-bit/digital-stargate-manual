@@ -1,0 +1,50 @@
+{
+  "status": "PINNED_DICTIONARY_OUTPUT_PATH_DIAGNOSTIC_NOT_FULL_PACKAGE_OR_PHYSICAL_VALIDATION",
+  "cases": [
+    {
+      "case": "artificial3",
+      "samples": 3,
+      "outputKeys": [
+        "source_id",
+        "flux",
+        "flux_error",
+        "correlation"
+      ],
+      "packedCorrelationLength": 3,
+      "unpackedCorrelationExactlySymmetric": true,
+      "reconstructedVarianceDiagonalMatchesOutputErrors": true,
+      "maximumAbsoluteOffDiagonalCorrelation": 1.2465083200316256,
+      "offDiagonalCorrelationsOutsideUnitRange": 1,
+      "negativeCorrelationEigenvaluesBelowTolerance": 1,
+      "minimumCorrelationEigenvalueRelativeToScale": -0.08118360796922243,
+      "reconstructedCovarianceMaxDifferenceRelativeToPhysicalMaxEntry": 0.7359596086476649
+    },
+    {
+      "case": "candidate343",
+      "samples": 343,
+      "outputKeys": [
+        "source_id",
+        "flux",
+        "flux_error",
+        "correlation"
+      ],
+      "packedCorrelationLength": 58653,
+      "unpackedCorrelationExactlySymmetric": true,
+      "reconstructedVarianceDiagonalMatchesOutputErrors": true,
+      "maximumAbsoluteOffDiagonalCorrelation": 0.9817806129466649,
+      "offDiagonalCorrelationsOutsideUnitRange": 0,
+      "negativeCorrelationEigenvaluesBelowTolerance": 1,
+      "minimumCorrelationEigenvalueRelativeToScale": -0.003010269801257802,
+      "reconstructedCovarianceMaxDifferenceRelativeToPhysicalMaxEntry": 0.0074075491771357855
+    }
+  ],
+  "correction": "Earlier wording exported covariance is qualified: preceding diagnostics observed the stored internal covariance. The reviewed dictionary method returns a lower triangle of correlations; unpacking it is symmetric by construction, which alone does not establish PSD or agreement with formal linear propagation.",
+  "limits": [
+    "No pandas DataFrame, formatter, file writer or full GaiaXPy package executed.",
+    "No assertion about actual ESA sampled-product correlation output.",
+    "Conditional formal covariance assumes independent BP/RP and omits systematics.",
+    "Earlier raw stored covariance findings remain historical; do not call them observed whole-file export results."
+  ],
+  "scientificAdmission": false,
+  "nativeCallsAdded": 0
+}

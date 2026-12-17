@@ -1,0 +1,80 @@
+{
+  "centerAngstrom": 6568.78,
+  "closure": {
+    "residualAttribution": false,
+    "scientificEquivalence": false
+  },
+  "components": [
+    {
+      "analyticGroup": 3,
+      "flux": 32.812188693803066,
+      "name": "OH(1601)X -X (06-01)P22(03.5f)",
+      "wavelengthAngstrom": 6568.773999999999
+    },
+    {
+      "analyticGroup": 3,
+      "flux": 32.81224863592685,
+      "name": "OH(1601)X -X (06-01)P22(03.5e)",
+      "wavelengthAngstrom": 6568.786
+    }
+  ],
+  "inputSHA256": {
+    "SKY_CONTINUUM.fits": "ea37217ea1450a1984a9a26b0f00256576f0d50393341b0933d9854d54a7cb5f",
+    "SKY_LINES.fits": "475ba033ee381964e250f2f6b6ebf795fc6d2f4efa789ce54feaacad6723fe69",
+    "SKY_SPECTRUM.fits": "1e3107dd9445b830bc2b00f0ff6e87e34755ad8fd5177d206a7bcfdf4fa70035"
+  },
+  "lineFluxUnit": "10**(-20)*erg/(s cm^2 arcsec^2)",
+  "regions": {
+    "blue": {
+      "medianSpectrumMinusContinuum": 3.946124879390794,
+      "offsetIntervalAngstrom": [
+        -5,
+        -2.5
+      ],
+      "sampleCentersAngstrom": [
+        6564.0625,
+        6564.375,
+        6564.6875,
+        6565.0,
+        6565.3125,
+        6565.625,
+        6565.9375,
+        6566.25
+      ]
+    },
+    "core": {
+      "medianSpectrumMinusContinuum": 15.9809612646809,
+      "offsetIntervalAngstrom": [
+        -0.625,
+        0.625
+      ],
+      "sampleCentersAngstrom": [
+        6568.4375,
+        6568.75,
+        6569.0625,
+        6569.375
+      ]
+    },
+    "red": {
+      "medianSpectrumMinusContinuum": 2.654774308092584,
+      "offsetIntervalAngstrom": [
+        2.5,
+        5
+      ],
+      "sampleCentersAngstrom": [
+        6571.5625,
+        6571.875,
+        6572.1875,
+        6572.5,
+        6572.8125,
+        6573.125,
+        6573.4375,
+        6573.75
+      ]
+    }
+  },
+  "sampleSpacingAngstrom": 0.3125,
+  "scope": "Native sky model products. Spectrum-minus-continuum median diagnostics and analytic line flux are separate quantities.",
+  "spectralFluxDensityUnit": "10**(-20)*erg/s/cm**2/Angstrom",
+  "sumAnalyticLineFlux": 65.62443732972991
+}

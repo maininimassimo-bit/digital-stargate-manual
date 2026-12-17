@@ -1,0 +1,36 @@
+{
+  "schema": "BKL046_ZTF_PAIRED_BACKGROUND_GAIN_V1",
+  "fields": [
+    "Orion",
+    "M20"
+  ],
+  "periodPixels": [
+    64,
+    128,
+    512
+  ],
+  "directions": [
+    "x",
+    "y"
+  ],
+  "phasesDeg": [
+    0,
+    90
+  ],
+  "amplitudeDn": 64,
+  "gains": [
+    0,
+    0.02
+  ],
+  "localBackgroundDegrees": [
+    0,
+    2,
+    4
+  ],
+  "perturbationControl": {
+    "axis": "x",
+    "shiftPixels": 0.1
+  },
+  "mask": "Same frozen Gaia XP anchor positions; only original pixels with no bits other than 1 and 11. Polynomial along neither preferred axis, using all monomials up to the degree. Compare median-annulus aperture estimator with least squares on paired pixel differences.",
+  "metric": "Per-star difference between recovered and known gain, reported in percentage points as P95 absolute and median. Frozen diagnostics only; no native threshold inferred."
+}

@@ -1,0 +1,44 @@
+{
+  "canonicalAdmission": false,
+  "canonicalRecordsByteIdentical": true,
+  "cases": [
+    {
+      "case": "positive",
+      "numericalResult": "detector",
+      "originalAcknowledged": true,
+      "receiptCustodyHeld": true,
+      "releaseAfterObservedExit": true
+    },
+    {
+      "case": "earlyRelease",
+      "rejected": "ORIGINAL_PARENT_NOT_EXITED",
+      "releaseReceiptAbsent": true,
+      "reservationRetained": true
+    },
+    {
+      "case": "wrongRequest",
+      "rejected": "ORIGINAL_RECEIPT_SCOPE",
+      "releaseReceiptAbsent": true,
+      "reservationRetained": true
+    },
+    {
+      "case": "wrongDigest",
+      "rejected": "ORIGINAL_RECEIPT_SCOPE",
+      "releaseReceiptAbsent": true,
+      "reservationRetained": true
+    },
+    {
+      "case": "foreignRunBinding",
+      "rejected": "N11B_REPLICA_SCOPE",
+      "releaseReceiptAbsent": true,
+      "reservationRetained": true
+    }
+  ],
+  "coordinatorSha256": "d09aab4e9e1d20841503dbd6f4a520b7a2d4b738eeb06adecd339f7cf59b2335",
+  "graphicalObservationPerformed": false,
+  "nativeExecutions": 0,
+  "operation": "BKL046_N11B_COMBINED_WITNESS_R4_REPLICA_001",
+  "originalProcessWasNode": true,
+  "scannerFixtureOnly": true,
+  "schema": "BKL046_N11B_COMBINED_WITNESS_R4_REPLICA_V1"
+}

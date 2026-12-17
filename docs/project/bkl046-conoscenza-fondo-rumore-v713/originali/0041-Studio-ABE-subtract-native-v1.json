@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_SUBTRACTION_AND_NORMALIZATION_DIAGNOSTIC",
+  "verification": {
+    "file": "Verifica-ABE-subtract-native-v1.json",
+    "sha256": "be3bf0631ad5805aa920a75af5808b20668b4294c1407b38925dbde7e9233a58"
+  },
+  "parent": {
+    "file": "Studio-ABE-diffuse-native-v1.json",
+    "sha256": "2dada840b0e2b5153a143fcf00211e1ba13407effc17a665e558c70b8ca35503"
+  },
+  "findings": [
+    "Six normalize=false outputs equal min-max rescaling of input-model, within1e-14. All tested raw residuals have negative minima. No claim that rescaling always occurs for other ranges.",
+    "Six normalize=true outputs equal input-model+median(model), within1e-14; model median differs from input median in diffuse scenes.",
+    "Models exactly match prior model-only run. Both products saved and reopened exactly, inputs unchanged.",
+    "Gradient-only residual span about1.1e-8 (degree1) becomes unit output span without normalization; visual contrast of this output is not evidence of sky structure.",
+    "Embedded GUI help describes initial image median; CLI help describes model median. The tested native subtraction agrees with model median. This is a scoped documentation/runtime distinction, not an implementation audit."
+  ],
+  "limits": [
+    "Same six noiseless synthetic scenes reused; twelve executions are not twelve independent scientific scenes.",
+    "No division, RGB, nonnegative-only residual case, clipping trigger boundary or integer format examined.",
+    "No acceptance thresholds or calibrated uncertainty, representative validation, model training or portal activation.",
+    "Prior model-response fractions remain model measurements; do not reinterpret as direct native-output flux fractions."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-ABE-subtract-native-v1.zip"
+}

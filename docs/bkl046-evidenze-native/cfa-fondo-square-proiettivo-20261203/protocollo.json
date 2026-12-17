@@ -1,0 +1,58 @@
+{
+  "schema": "BKL046_CFA_SQUARE_PROJECTIVE_BACKGROUND_PROTOCOL_V1",
+  "oracleSource": "713f1271c3c56f709cc23d55b1cbe13565b8b04c39e11bc907af3e205f5687c8",
+  "originalProtocol": "6e396ee387f9b3a8fb5fe58ab76b5d5c9d15da5156cecbbf931638e67fd0c2bd",
+  "patterns": [
+    "RGGB",
+    "BGGR",
+    "GRBG",
+    "GBRG"
+  ],
+  "identities": {
+    "phases": [
+      "identity",
+      "translation",
+      "projective",
+      "projectivePlusOffset"
+    ],
+    "projectivePlusOffset": [
+      "1.012",
+      "0.031",
+      "0.66",
+      "-0.018",
+      "0.982",
+      "-0.26",
+      "0.0014",
+      "-0.0009",
+      "1"
+    ]
+  },
+  "outputCenters": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "outputPixelWidth": "1/2",
+  "exposureGains": [
+    "1",
+    "9/8",
+    "7/8",
+    "5/4"
+  ],
+  "exposureWeights": [
+    "1",
+    "3/2",
+    "3/4",
+    "5/4"
+  ],
+  "background": "small exposure-specific affine pedestal at input pixel centers",
+  "noise": "independent raw samples with specified heteroscedastic variance, not an empirical error model",
+  "endpoints": [
+    "exact matched area before CFA separation",
+    "compare input model subtraction to output-center model subtraction on fixed support",
+    "propagate aperture variance including output cross-terms"
+  ],
+  "scientificClaims": false
+}

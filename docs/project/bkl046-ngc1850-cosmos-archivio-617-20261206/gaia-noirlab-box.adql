@@ -1,0 +1,1 @@
+SELECT TOP 2500 source_id,ra,dec,pmra,pmdec,phot_g_mean_mag FROM gaia_dr3.gaia_source WHERE ra BETWEEN 76.70 AND 77.48 AND dec BETWEEN -68.89 AND -68.59 AND phot_g_mean_mag<17 ORDER BY phot_g_mean_mag

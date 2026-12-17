@@ -1,0 +1,959 @@
+{
+  "schema": "BKL046_DEMCELS_STIS_EIGHT_NEW_CONTROLS_V1",
+  "censusSha256": "35667e77aa68fc200b9d67d7e5bf875bf70385c39f1d48d0b9a8d6bfc70a44a2",
+  "helperSha256": "3657ec4129ba97e075577be729536d0246a9a2129bd48b06c8cb2637e64a06f5",
+  "selectedControlTargets": 8,
+  "report": [
+    {
+      "target": "LMC-J-41",
+      "hstTargetJ2000": [
+        "05:26:09.51",
+        "-69:00:58.4"
+      ],
+      "orderedStisInputs": [
+        "o5bm50010_crj.fits",
+        "o5bm50020_crj.fits"
+      ],
+      "hst": [
+        {
+          "file": "o5bm50010_crj.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm50010_crj.fits",
+          "bytes": 10535040,
+          "sha256": "1fb12514952b14467464481443bcb2425cb3bf7c36adc6cfb150a1a3e1172ccd",
+          "opticalElement": "MIRVIS",
+          "secondsBySci": [
+            300.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 0.9887517617537043,
+            "apertureWithin5Arcsec": true,
+            "positionXY": [
+              534.4236888739717,
+              519.7768587177578
+            ],
+            "insideImageWithMargin": true
+          }
+        },
+        {
+          "file": "o5bm50020_crj.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm50020_crj.fits",
+          "bytes": 10537920,
+          "sha256": "385e84d48b9c7aa4267fa5570e78caa9beeab0f60664361f00629a983a15f27c",
+          "opticalElement": "G750M",
+          "secondsBySci": [
+            1780.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 0.9887517617537043,
+            "apertureWithin5Arcsec": true
+          }
+        }
+      ],
+      "demcelsTiles": {
+        "LMC_c41_T12": [
+          {
+            "file": "LMC-J-41-LMC_c41_T12.N662.t030.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c41_T12.N662.t030.dr01.fits&extn=0&POS=81.539625000,-69.016222222&SIZE=0.017,0.017",
+            "bytes": 221760,
+            "sha256": "1d3f0c17eef584a45d98128df5d2b70866cf93278ddf3cc64574455829a71e44",
+            "tile": "LMC_c41_T12",
+            "positionXY": [
+              113.11742253475165,
+              113.57351061803604
+            ],
+            "centerHasMargin": true,
+            "seconds": 30.0
+          },
+          {
+            "file": "LMC-J-41-LMC_c41_T12.N662.t800.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c41_T12.N662.t800.dr01.fits&extn=0&POS=81.539625000,-69.016222222&SIZE=0.017,0.017",
+            "bytes": 221760,
+            "sha256": "46cbf060cc5d71882e736ceafd24298e5d064fc4264070a5c9bb5f6e820bba4a",
+            "tile": "LMC_c41_T12",
+            "positionXY": [
+              113.11742253475165,
+              113.57351061803604
+            ],
+            "centerHasMargin": true,
+            "seconds": 800.0
+          },
+          {
+            "file": "LMC-J-41-LMC_c41_T12.ha_sub_r.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c41_T12.ha_sub_r.dr01.fits&extn=0&POS=81.539625000,-69.016222222&SIZE=0.017,0.017",
+            "bytes": 221760,
+            "sha256": "cbc7eb659b63e511419aea975649ee1a2cc787a3ca961ad8f81f04031937ba40",
+            "tile": "LMC_c41_T12",
+            "positionXY": [
+              113.11742253475165,
+              113.57351061803604
+            ],
+            "centerHasMargin": true,
+            "seconds": 800.0
+          }
+        ]
+      },
+      "sourceFailures": []
+    },
+    {
+      "target": "LMC-SMP-16",
+      "hstTargetJ2000": [
+        "05:02:01.91",
+        "-69:48:54.4"
+      ],
+      "orderedStisInputs": [
+        "o5bm27010_crj.fits",
+        "o5bm27020_crj.fits"
+      ],
+      "hst": [
+        {
+          "file": "o5bm27010_crj.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm27010_crj.fits",
+          "bytes": 10535040,
+          "sha256": "046f64488dceb8eb166c79dc36ccf7b41f7eb648a7ee07f031d1f6351bfdfdfb",
+          "opticalElement": "MIRVIS",
+          "secondsBySci": [
+            300.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 0.20658859954528208,
+            "apertureWithin5Arcsec": true,
+            "positionXY": [
+              518.4532225666649,
+              518.3417390231426
+            ],
+            "insideImageWithMargin": true
+          }
+        },
+        {
+          "file": "o5bm27020_crj.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm27020_crj.fits",
+          "bytes": 10537920,
+          "sha256": "57b963badceebb77435c4a8a994f0d9174374685637a5a578458e7cd646f7491",
+          "opticalElement": "G750M",
+          "secondsBySci": [
+            1500.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 0.20658859954528208,
+            "apertureWithin5Arcsec": true
+          }
+        }
+      ],
+      "demcelsTiles": {
+        "LMC_c32_T16": [
+          {
+            "file": "LMC-SMP-16-LMC_c32_T16.N662.t030.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c32_T16.N662.t030.dr01.fits&extn=0&POS=75.507958333,-69.815111111&SIZE=0.017,0.017",
+            "bytes": 221760,
+            "sha256": "a663d9979a413fb774ebef29c4d44ae949c6f1cf8b5d4a889e4ac750ca841c10",
+            "tile": "LMC_c32_T16",
+            "positionXY": [
+              113.45809122216565,
+              112.64901943861122
+            ],
+            "centerHasMargin": true,
+            "seconds": 30.0
+          },
+          {
+            "file": "LMC-SMP-16-LMC_c32_T16.N662.t800.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c32_T16.N662.t800.dr01.fits&extn=0&POS=75.507958333,-69.815111111&SIZE=0.017,0.017",
+            "bytes": 221760,
+            "sha256": "57d66b3f2780ba37f5b1b01486b8282409b6a48d5ee42e43faf8505d3a7ef266",
+            "tile": "LMC_c32_T16",
+            "positionXY": [
+              113.45809122216565,
+              112.64901943861122
+            ],
+            "centerHasMargin": true,
+            "seconds": 800.0
+          },
+          {
+            "file": "LMC-SMP-16-LMC_c32_T16.ha_sub_r.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c32_T16.ha_sub_r.dr01.fits&extn=0&POS=75.507958333,-69.815111111&SIZE=0.017,0.017",
+            "bytes": 221760,
+            "sha256": "3d7c240ea6cc4f230d2ecc0d7519431ac0004c150b6133d9dd66b8161b4d083d",
+            "tile": "LMC_c32_T16",
+            "positionXY": [
+              113.45809122216565,
+              112.64901943861122
+            ],
+            "centerHasMargin": true,
+            "seconds": 800.0
+          }
+        ],
+        "LMC_c36_T01": [
+          {
+            "file": "LMC-SMP-16-LMC_c36_T01.N662.t030.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c36_T01.N662.t030.dr01.fits&extn=0&POS=75.507958333,-69.815111111&SIZE=0.017,0.017",
+            "bytes": 224640,
+            "sha256": "c182a311745098a9bce0c056af910011896f826406dd89a65b3028fe583dbecb",
+            "tile": "LMC_c36_T01",
+            "positionXY": [
+              113.44459149456293,
+              113.52693895449033
+            ],
+            "centerHasMargin": true,
+            "seconds": 30.0
+          },
+          {
+            "file": "LMC-SMP-16-LMC_c36_T01.N662.t800.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c36_T01.N662.t800.dr01.fits&extn=0&POS=75.507958333,-69.815111111&SIZE=0.017,0.017",
+            "bytes": 224640,
+            "sha256": "fc11c41bfd57ef71ccdb511c1b7bff464496b017182150efbf507c8c0aea998a",
+            "tile": "LMC_c36_T01",
+            "positionXY": [
+              113.44459149456293,
+              113.52693895449033
+            ],
+            "centerHasMargin": true,
+            "seconds": 800.0
+          },
+          {
+            "file": "LMC-SMP-16-LMC_c36_T01.ha_sub_r.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c36_T01.ha_sub_r.dr01.fits&extn=0&POS=75.507958333,-69.815111111&SIZE=0.017,0.017",
+            "bytes": 224640,
+            "sha256": "0f48cbf585a3969c719e330032fc5ddd84688fb60195e238229b64031545792f",
+            "tile": "LMC_c36_T01",
+            "positionXY": [
+              113.44459149456293,
+              113.52693895449033
+            ],
+            "centerHasMargin": true,
+            "seconds": 800.0
+          }
+        ]
+      },
+      "sourceFailures": []
+    },
+    {
+      "target": "LMC-SMP-31",
+      "hstTargetJ2000": [
+        "05:09:20.23",
+        "-67:47:25.2"
+      ],
+      "orderedStisInputs": [
+        "o5bm33010_crj.fits",
+        "o5bm33020_crj.fits",
+        "o5bm33q9q_flt.fits"
+      ],
+      "hst": [
+        {
+          "file": "o5bm33010_crj.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm33010_crj.fits",
+          "bytes": 10535040,
+          "sha256": "d71331f6069a1f2379b7d8cfefd3fc6d3d7d919e6f8a5a90502a44398a90d877",
+          "opticalElement": "MIRVIS",
+          "secondsBySci": [
+            120.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 0.2625518625466324,
+            "apertureWithin5Arcsec": true,
+            "positionXY": [
+              516.8440687850946,
+              510.70960743251874
+            ],
+            "insideImageWithMargin": true
+          }
+        },
+        {
+          "file": "o5bm33020_crj.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm33020_crj.fits",
+          "bytes": 10537920,
+          "sha256": "e35e88621a0ee35439bbba875b580cc05ea44278f0499d083947ccb97994d424",
+          "opticalElement": "G750M",
+          "secondsBySci": [
+            210.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 0.2625518625466324,
+            "apertureWithin5Arcsec": true
+          }
+        },
+        {
+          "file": "o5bm33q9q_flt.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm33q9q_flt.fits",
+          "bytes": 10537920,
+          "sha256": "6875ae95ba6fb9dd8e14b177adb5f46a7b96a0c4c7df70dc755fb9663307846d",
+          "opticalElement": "G750M",
+          "secondsBySci": [
+            26.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 0.2625518625466324,
+            "apertureWithin5Arcsec": true
+          }
+        }
+      ],
+      "demcelsTiles": {
+        "LMC_c35_T15": [
+          {
+            "file": "LMC-SMP-31-LMC_c35_T15.N662.t030.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c35_T15.N662.t030.dr01.fits&extn=0&POS=77.334291667,-67.790333333&SIZE=0.017,0.017",
+            "bytes": 224640,
+            "sha256": "26554927b615bb5027332adc01d292d4d8980ad8e2f71771d2f48cea50f985dc",
+            "tile": "LMC_c35_T15",
+            "positionXY": [
+              113.77590732346471,
+              113.49715938159352
+            ],
+            "centerHasMargin": true,
+            "seconds": 30.0
+          },
+          {
+            "file": "LMC-SMP-31-LMC_c35_T15.N662.t800.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c35_T15.N662.t800.dr01.fits&extn=0&POS=77.334291667,-67.790333333&SIZE=0.017,0.017",
+            "bytes": 224640,
+            "sha256": "3b7d65a995d5b2fa5a3f2ce08d30fe1e14111cc682cf0e19c48b0f3797e7dff2",
+            "tile": "LMC_c35_T15",
+            "positionXY": [
+              113.77590732346471,
+              113.49715938159352
+            ],
+            "centerHasMargin": true,
+            "seconds": 800.0
+          },
+          {
+            "file": "LMC-SMP-31-LMC_c35_T15.ha_sub_r.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c35_T15.ha_sub_r.dr01.fits&extn=0&POS=77.334291667,-67.790333333&SIZE=0.017,0.017",
+            "bytes": 224640,
+            "sha256": "524aaf1b7ce467d9ce8caf60224e0adef5566e24235aacf795ce6619513f0696",
+            "tile": "LMC_c35_T15",
+            "positionXY": [
+              113.77590732346471,
+              113.49715938159352
+            ],
+            "centerHasMargin": true,
+            "seconds": 800.0
+          }
+        ]
+      },
+      "sourceFailures": []
+    },
+    {
+      "target": "LMC-SMP-34",
+      "hstTargetJ2000": [
+        "05:10:17.18",
+        "-68:48:23.0"
+      ],
+      "orderedStisInputs": [
+        "o5bm08010_crj.fits",
+        "o5bm08020_crj.fits",
+        "o5bm08cbq_flt.fits"
+      ],
+      "hst": [
+        {
+          "file": "o5bm08010_crj.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm08010_crj.fits",
+          "bytes": 10535040,
+          "sha256": "fcb6aa7cbf2e9aaa159970408d3c180b2b4d1249fe94f3145b8e18d3da74a223",
+          "opticalElement": "MIRVIS",
+          "secondsBySci": [
+            120.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 0.10000000404922554,
+            "apertureWithin5Arcsec": true,
+            "positionXY": [
+              517.0971768150133,
+              516.6421865083253
+            ],
+            "insideImageWithMargin": true
+          }
+        },
+        {
+          "file": "o5bm08020_crj.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm08020_crj.fits",
+          "bytes": 10537920,
+          "sha256": "d8a9b433d8cff1ae6e3453f8b5afddc6a2636f8872b7b88619fb80b9dbb027a4",
+          "opticalElement": "G750M",
+          "secondsBySci": [
+            200.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 0.10000000404922554,
+            "apertureWithin5Arcsec": true
+          }
+        },
+        {
+          "file": "o5bm08cbq_flt.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm08cbq_flt.fits",
+          "bytes": 10537920,
+          "sha256": "87fd1b4db46ba31581e69a526dcc4581677697e1647f67e3f10482cab3f9113d",
+          "opticalElement": "G750M",
+          "secondsBySci": [
+            25.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 0.10000000404922554,
+            "apertureWithin5Arcsec": true
+          }
+        }
+      ],
+      "demcelsTiles": {
+        "LMC_c36_T11": [
+          {
+            "file": "LMC-SMP-34-LMC_c36_T11.N662.t030.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c36_T11.N662.t030.dr01.fits&extn=0&POS=77.571583333,-68.806388889&SIZE=0.017,0.017",
+            "bytes": 221760,
+            "sha256": "e674ed16c8dde311a71192a08ddaee273eae9d19a35842a5996ac207e3824fc1",
+            "tile": "LMC_c36_T11",
+            "positionXY": [
+              113.06018435193324,
+              113.29639175204193
+            ],
+            "centerHasMargin": true,
+            "seconds": 30.0
+          },
+          {
+            "file": "LMC-SMP-34-LMC_c36_T11.N662.t800.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c36_T11.N662.t800.dr01.fits&extn=0&POS=77.571583333,-68.806388889&SIZE=0.017,0.017",
+            "bytes": 221760,
+            "sha256": "c852abe8ef85c75d21ccf928996e1f2ca169dbef8ddc44f34669c782e68dab5a",
+            "tile": "LMC_c36_T11",
+            "positionXY": [
+              113.06018435193324,
+              113.29639175204193
+            ],
+            "centerHasMargin": true,
+            "seconds": 800.0
+          },
+          {
+            "file": "LMC-SMP-34-LMC_c36_T11.ha_sub_r.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c36_T11.ha_sub_r.dr01.fits&extn=0&POS=77.571583333,-68.806388889&SIZE=0.017,0.017",
+            "bytes": 221760,
+            "sha256": "f0c6f48d5ca72db41498d9537d5c7e1da1044e461d9c30aa7224ef8d57ea3bda",
+            "tile": "LMC_c36_T11",
+            "positionXY": [
+              113.06018435193324,
+              113.29639175204193
+            ],
+            "centerHasMargin": true,
+            "seconds": 800.0
+          }
+        ],
+        "LMC_c36_T12": [
+          {
+            "file": "LMC-SMP-34-LMC_c36_T12.N662.t030.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c36_T12.N662.t030.dr01.fits&extn=0&POS=77.571583333,-68.806388889&SIZE=0.017,0.017",
+            "bytes": 221760,
+            "sha256": "ac9e30296b006aad91dd8e3702aa976ea272fb61f78bc8261b8c8b3d9d2ac2b6",
+            "tile": "LMC_c36_T12",
+            "positionXY": [
+              113.19208807941868,
+              113.33634226640447
+            ],
+            "centerHasMargin": true,
+            "seconds": 30.0
+          },
+          {
+            "file": "LMC-SMP-34-LMC_c36_T12.N662.t800.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c36_T12.N662.t800.dr01.fits&extn=0&POS=77.571583333,-68.806388889&SIZE=0.017,0.017",
+            "bytes": 221760,
+            "sha256": "045c3b6bff243a9d717de9ed71518c20adebf66c458596bdb43b96c6b9df6bb9",
+            "tile": "LMC_c36_T12",
+            "positionXY": [
+              113.19208807941868,
+              113.33634226640447
+            ],
+            "centerHasMargin": true,
+            "seconds": 800.0
+          },
+          {
+            "file": "LMC-SMP-34-LMC_c36_T12.ha_sub_r.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c36_T12.ha_sub_r.dr01.fits&extn=0&POS=77.571583333,-68.806388889&SIZE=0.017,0.017",
+            "bytes": 221760,
+            "sha256": "468ecf90bd7faa7d08845a76f04ab80ee3d39ec26748be1e0ee4e22bd6473768",
+            "tile": "LMC_c36_T12",
+            "positionXY": [
+              113.19208807941868,
+              113.33634226640447
+            ],
+            "centerHasMargin": true,
+            "seconds": 800.0
+          }
+        ]
+      },
+      "sourceFailures": []
+    },
+    {
+      "target": "LMC-SMP-53",
+      "hstTargetJ2000": [
+        "05:21:32.93",
+        "-67:00:05.5"
+      ],
+      "orderedStisInputs": [
+        "o5bm11010_crj.fits",
+        "o5bm11020_crj.fits",
+        "o5bm11zdq_flt.fits"
+      ],
+      "hst": [
+        {
+          "file": "o5bm11010_crj.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm11010_crj.fits",
+          "bytes": 10535040,
+          "sha256": "f1be857e42308cbc41c010b2127328e838f6d72e0fcb14bc59a0668c9f931214",
+          "opticalElement": "MIRVIS",
+          "secondsBySci": [
+            120.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 0.4072330054613049,
+            "apertureWithin5Arcsec": true,
+            "positionXY": [
+              522.8109508781491,
+              518.7018415726636
+            ],
+            "insideImageWithMargin": true
+          }
+        },
+        {
+          "file": "o5bm11020_crj.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm11020_crj.fits",
+          "bytes": 10537920,
+          "sha256": "d626b50fd1b422a7df15329ced93fbe465d3589554b05b5ca2f7373c7aa1f29a",
+          "opticalElement": "G750M",
+          "secondsBySci": [
+            106.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 0.4072330054613049,
+            "apertureWithin5Arcsec": true
+          }
+        },
+        {
+          "file": "o5bm11zdq_flt.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm11zdq_flt.fits",
+          "bytes": 10537920,
+          "sha256": "2fd4be4c1956c49a4cd0087a4308cc38beeb3ab421e37033db38c48cbaa159ef",
+          "opticalElement": "G750M",
+          "secondsBySci": [
+            13.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 0.4072330054613049,
+            "apertureWithin5Arcsec": true
+          }
+        }
+      ],
+      "demcelsTiles": {
+        "LMC_c42_T01": [
+          {
+            "file": "LMC-SMP-53-LMC_c42_T01.N662.t030.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c42_T01.N662.t030.dr01.fits&extn=0&POS=80.387208333,-67.001527778&SIZE=0.017,0.017",
+            "bytes": 224640,
+            "sha256": "1feaa2dd251863a118233ff8888292b9bfc587343d61daed13582c607de06394",
+            "tile": "LMC_c42_T01",
+            "positionXY": [
+              113.58485955681071,
+              113.28869314136364
+            ],
+            "centerHasMargin": true,
+            "seconds": 30.0
+          },
+          {
+            "file": "LMC-SMP-53-LMC_c42_T01.N662.t800.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c42_T01.N662.t800.dr01.fits&extn=0&POS=80.387208333,-67.001527778&SIZE=0.017,0.017",
+            "bytes": 224640,
+            "sha256": "2f7958c5363ab4c6678683e7c73858c0c837fbd94d74f5f2da2e418e70f98335",
+            "tile": "LMC_c42_T01",
+            "positionXY": [
+              113.58485955681071,
+              113.28869314136364
+            ],
+            "centerHasMargin": true,
+            "seconds": 800.0
+          },
+          {
+            "file": "LMC-SMP-53-LMC_c42_T01.ha_sub_r.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c42_T01.ha_sub_r.dr01.fits&extn=0&POS=80.387208333,-67.001527778&SIZE=0.017,0.017",
+            "bytes": 224640,
+            "sha256": "76a00a15aa5d4f95f6cbaae4e508e2eb5d932484098f5f4482a32d9c9fdfd456",
+            "tile": "LMC_c42_T01",
+            "positionXY": [
+              113.58485955681071,
+              113.28869314136364
+            ],
+            "centerHasMargin": true,
+            "seconds": 800.0
+          }
+        ]
+      },
+      "sourceFailures": []
+    },
+    {
+      "target": "LMC-SMP-71",
+      "hstTargetJ2000": [
+        "05:30:33.22",
+        "-70:44:38.4"
+      ],
+      "orderedStisInputs": [
+        "o5bm13010_crj.fits",
+        "o5bm13020_crj.fits",
+        "o5bm13gcq_flt.fits"
+      ],
+      "hst": [
+        {
+          "file": "o5bm13010_crj.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm13010_crj.fits",
+          "bytes": 10535040,
+          "sha256": "ea93a6c94c0d8a99c256953dc25ab064aeca70b8d927a2f21e9eec4692aa30de",
+          "opticalElement": "MIRVIS",
+          "secondsBySci": [
+            120.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 0.1406716601319613,
+            "apertureWithin5Arcsec": true,
+            "positionXY": [
+              514.4046507038613,
+              518.2616092518184
+            ],
+            "insideImageWithMargin": true
+          }
+        },
+        {
+          "file": "o5bm13020_crj.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm13020_crj.fits",
+          "bytes": 10537920,
+          "sha256": "1384856477cfb571de14a015a405b33e36e1a1c83baae0a20d5e245080338c73",
+          "opticalElement": "G750M",
+          "secondsBySci": [
+            180.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 0.1406716601319613,
+            "apertureWithin5Arcsec": true
+          }
+        },
+        {
+          "file": "o5bm13gcq_flt.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm13gcq_flt.fits",
+          "bytes": 10537920,
+          "sha256": "720e4183fda95496b8bf1aa3ab22563a0ed39135680d17fbf5b9b5e3dadca8be",
+          "opticalElement": "G750M",
+          "secondsBySci": [
+            22.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 0.1406716601319613,
+            "apertureWithin5Arcsec": true
+          }
+        }
+      ],
+      "demcelsTiles": {
+        "LMC_c43_T12": [
+          {
+            "file": "LMC-SMP-71-LMC_c43_T12.N662.t030.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c43_T12.N662.t030.dr01.fits&extn=0&POS=82.638416667,-70.744000000&SIZE=0.017,0.017",
+            "bytes": 221760,
+            "sha256": "40d8dd96c52a60a38ab6445dde568617dfe8b5863a6bbfd0ce8cd455ac4458b0",
+            "tile": "LMC_c43_T12",
+            "positionXY": [
+              113.37248863840625,
+              112.9045196810057
+            ],
+            "centerHasMargin": true,
+            "seconds": 30.0
+          },
+          {
+            "file": "LMC-SMP-71-LMC_c43_T12.N662.t800.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c43_T12.N662.t800.dr01.fits&extn=0&POS=82.638416667,-70.744000000&SIZE=0.017,0.017",
+            "bytes": 221760,
+            "sha256": "20d4ca188f862f7860401222fa1d862ec555b7fa0f78a66f9f7a960780e65a50",
+            "tile": "LMC_c43_T12",
+            "positionXY": [
+              113.37248863840625,
+              112.9045196810057
+            ],
+            "centerHasMargin": true,
+            "seconds": 800.0
+          },
+          {
+            "file": "LMC-SMP-71-LMC_c43_T12.ha_sub_r.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c43_T12.ha_sub_r.dr01.fits&extn=0&POS=82.638416667,-70.744000000&SIZE=0.017,0.017",
+            "bytes": 221760,
+            "sha256": "d55c5167f0eaef930fbbe02736735445f5edc3af5502ada22548c9836a45cb39",
+            "tile": "LMC_c43_T12",
+            "positionXY": [
+              113.37248863840625,
+              112.9045196810057
+            ],
+            "centerHasMargin": true,
+            "seconds": 800.0
+          }
+        ]
+      },
+      "sourceFailures": []
+    },
+    {
+      "target": "LMC-SMP-80",
+      "hstTargetJ2000": [
+        "05:34:38.87",
+        "-70:19:56.9"
+      ],
+      "orderedStisInputs": [
+        "o5bm42010_crj.fits",
+        "o5bm42020_crj.fits",
+        "o5bm42ktq_flt.fits"
+      ],
+      "hst": [
+        {
+          "file": "o5bm42010_crj.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm42010_crj.fits",
+          "bytes": 10535040,
+          "sha256": "82357573323a506a451dbcc7ede984574cf168e60e12f9756ae5cb8e65721645",
+          "opticalElement": "MIRVIS",
+          "secondsBySci": [
+            120.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 1.4000000119990634,
+            "apertureWithin5Arcsec": true,
+            "positionXY": [
+              538.8543158295167,
+              530.1489828859353
+            ],
+            "insideImageWithMargin": true
+          }
+        },
+        {
+          "file": "o5bm42020_crj.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm42020_crj.fits",
+          "bytes": 10537920,
+          "sha256": "d32a2de7664e9771fb153c110e208958303d8361d1179d1b4705892b2b753e44",
+          "opticalElement": "G750M",
+          "secondsBySci": [
+            360.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 1.4000000119990634,
+            "apertureWithin5Arcsec": true
+          }
+        },
+        {
+          "file": "o5bm42ktq_flt.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm42ktq_flt.fits",
+          "bytes": 10537920,
+          "sha256": "4595d8e18aab6273d93f57a6d6afc96f24e95b849be6e8c60993f8fbe3b266b0",
+          "opticalElement": "G750M",
+          "secondsBySci": [
+            45.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 1.4000000119990634,
+            "apertureWithin5Arcsec": true
+          }
+        }
+      ],
+      "demcelsTiles": {
+        "LMC_c47_T01": [
+          {
+            "file": "LMC-SMP-80-LMC_c47_T01.N662.t030.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c47_T01.N662.t030.dr01.fits&extn=0&POS=83.661958333,-70.332472222&SIZE=0.017,0.017",
+            "bytes": 158400,
+            "sha256": "7a7860382a7fb3cfcfcce941ee6461b1e4a097187c237f4bc4a29e7fd6a017bc",
+            "tile": "LMC_c47_T01",
+            "positionXY": [
+              113.28808485579634,
+              113.54054273446127
+            ],
+            "centerHasMargin": true,
+            "seconds": 30.0
+          },
+          {
+            "file": "LMC-SMP-80-LMC_c47_T01.N662.t800.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c47_T01.N662.t800.dr01.fits&extn=0&POS=83.661958333,-70.332472222&SIZE=0.017,0.017",
+            "bytes": 158400,
+            "sha256": "dee413c08c8723460c26fb7a4e27e3052ece07082a7cc1aa0f52b057a6e6cce9",
+            "tile": "LMC_c47_T01",
+            "positionXY": [
+              113.28808485579634,
+              113.54054273446127
+            ],
+            "centerHasMargin": true,
+            "seconds": 800.0
+          },
+          {
+            "file": "LMC-SMP-80-LMC_c47_T01.ha_sub_r.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c47_T01.ha_sub_r.dr01.fits&extn=0&POS=83.661958333,-70.332472222&SIZE=0.017,0.017",
+            "bytes": 158400,
+            "sha256": "a61ed4ae6aa12bf16a20e0f3cc87d5a1a377c8fc5b4b917aa8deb245628173e3",
+            "tile": "LMC_c47_T01",
+            "positionXY": [
+              113.28808485579634,
+              113.54054273446127
+            ],
+            "centerHasMargin": true,
+            "seconds": 800.0
+          }
+        ]
+      },
+      "sourceFailures": []
+    },
+    {
+      "target": "LMC-SMP-93",
+      "hstTargetJ2000": [
+        "05:49:38.80",
+        "-69:10:00.1"
+      ],
+      "orderedStisInputs": [
+        "o5bm45010_crj.fits",
+        "o5bm45020_crj.fits",
+        "o5bm45lfq_flt.fits"
+      ],
+      "hst": [
+        {
+          "file": "o5bm45010_crj.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm45010_crj.fits",
+          "bytes": 10535040,
+          "sha256": "8d5bb87f3834fe17d9332a366a3b34873032ec6b16c8925f36186f25474033a3",
+          "opticalElement": "MIRVIS",
+          "secondsBySci": [
+            120.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 1.7207985121511387,
+            "apertureWithin5Arcsec": true,
+            "positionXY": [
+              516.9152951035616,
+              481.8153120267831
+            ],
+            "insideImageWithMargin": true
+          }
+        },
+        {
+          "file": "o5bm45020_crj.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm45020_crj.fits",
+          "bytes": 10537920,
+          "sha256": "64bf74f06b8a637bb6b4ebc46f8a3ba1d9813ba7446d4e115b76202ea61c760c",
+          "opticalElement": "G750M",
+          "secondsBySci": [
+            580.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 1.7207985121511387,
+            "apertureWithin5Arcsec": true
+          }
+        },
+        {
+          "file": "o5bm45lfq_flt.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fo5bm45lfq_flt.fits",
+          "bytes": 10537920,
+          "sha256": "86eb149ebdcea85b4070d49f0471c4e9ae1fb07f3da8d73b609511af5ff910c0",
+          "opticalElement": "G750M",
+          "secondsBySci": [
+            72.0
+          ],
+          "aperture": "50CCD",
+          "tile": null,
+          "pointing": {
+            "catalogueToApertureArcsec": 1.7207985121511387,
+            "apertureWithin5Arcsec": true
+          }
+        }
+      ],
+      "demcelsTiles": {
+        "LMC_c50_T05": [
+          {
+            "file": "LMC-SMP-93-LMC_c50_T05.N662.t030.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c50_T05.N662.t030.dr01.fits&extn=0&POS=87.411666667,-69.166694444&SIZE=0.017,0.017",
+            "bytes": 221760,
+            "sha256": "cd2049c07ee885b6d4b8316a90ff02abd4a082c653fe856f8475a90b1fe45cbc",
+            "tile": "LMC_c50_T05",
+            "positionXY": [
+              113.71814266089565,
+              113.13841730219258
+            ],
+            "centerHasMargin": true,
+            "seconds": 30.0
+          },
+          {
+            "file": "LMC-SMP-93-LMC_c50_T05.ha_sub_r.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c50_T05.ha_sub_r.dr01.fits&extn=0&POS=87.411666667,-69.166694444&SIZE=0.017,0.017",
+            "bytes": 221760,
+            "sha256": "cf4826d2f741bc109e248a642804e1624e84aba31e90d7e6a975690486c29190",
+            "tile": "LMC_c50_T05",
+            "positionXY": [
+              113.71814266089565,
+              113.13841730219258
+            ],
+            "centerHasMargin": true,
+            "seconds": 30.0
+          }
+        ],
+        "LMC_c50_T06": [
+          {
+            "file": "LMC-SMP-93-LMC_c50_T06.N662.t030.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c50_T06.N662.t030.dr01.fits&extn=0&POS=87.411666667,-69.166694444&SIZE=0.017,0.017",
+            "bytes": 204480,
+            "sha256": "12b018854af54e9b05c82aa892af1c1f93e5523393f79d7d3b4a7c564721a366",
+            "tile": "LMC_c50_T06",
+            "positionXY": [
+              113.3816095550759,
+              93.21570917037661
+            ],
+            "centerHasMargin": true,
+            "seconds": 30.0
+          },
+          {
+            "file": "LMC-SMP-93-LMC_c50_T06.ha_sub_r.dr01.fits",
+            "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c50_T06.ha_sub_r.dr01.fits&extn=0&POS=87.411666667,-69.166694444&SIZE=0.017,0.017",
+            "bytes": 204480,
+            "sha256": "35a6aaa5f2d1cb66f36fda203cfe3374eea116a7063da1ab71657a99b8df2d45",
+            "tile": "LMC_c50_T06",
+            "positionXY": [
+              113.3816095550759,
+              93.21570917037661
+            ],
+            "centerHasMargin": true,
+            "seconds": 30.0
+          }
+        ]
+      },
+      "sourceFailures": []
+    }
+  ]
+}

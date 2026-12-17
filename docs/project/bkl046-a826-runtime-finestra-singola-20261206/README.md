@@ -1,0 +1,5 @@
+# MUSE A826, modulo e ricezione della finestra OH
+
+Il pacchetto Debian amd64 fissato fornisce muse_scipost_make_cube e libmuse 43. Il modulo contiene i riferimenti compilati alla restrizione della tabella, al posizionamento celeste e al ricampionamento con OUTPUT_WCS. Le dichiarazioni del sorgente e le patch Debian conservate mostrano che la ricetta espone Cube, xCube, Euro3D e xEuro3D. Il valore sdpCube, usato dalla ricetta integrale, non è disponibile qui. Il preparatore aggiornato usa Cube e il comparatore resta vincolato a DATA, STAT, campionamento e griglia. L'uguaglianza numerica è ancora da verificare su dati rigenerati.
+
+Il ricevitore valida le cinque impronte e i ruoli SOF, controlla il perimetro di 11 canali e il margine di 3,125 Å, quindi richiede le opzioni esatte del modulo separato. Il ramo di verifica installata controlla il modulo, la libreria effettivamente risolta e le versioni Debian. Il collaudo del pacchetto respinge anche un manifesto con impronta ricalcolata che tenta di usare sdpCube. Il collaudo è sintetico e il ramo installato non è stato eseguito. Nessuna ricetta è stata lanciata.

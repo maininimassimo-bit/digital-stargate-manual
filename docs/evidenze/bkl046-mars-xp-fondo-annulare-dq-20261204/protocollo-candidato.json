@@ -1,0 +1,40 @@
+{
+  "schema": "BKL046_MARS_XP_ANNULAR_DQ_REVIEW_CANDIDATE_V1",
+  "status": "REVIEW_DRAFT",
+  "comparisonEvidenceSha256": "2b8138ea245ab2e9d0893bb3c8e8278f4f3e0b63c9864dad7e4745ecf082495a",
+  "sourceAperture": {
+    "radiiPx": [
+      3,
+      7
+    ],
+    "finite": true,
+    "acceptedZTFSourceBits": [
+      1,
+      11
+    ],
+    "otherFlagsRejected": true,
+    "completeApertureRequired": true
+  },
+  "skyAnnulus": {
+    "innerPx": 8,
+    "outerPx": 12,
+    "estimator": "median",
+    "primaryDQ": "zeroWithFiniteSamples",
+    "referenceSensitivityDQ": "allowZTFSourceBits1And11",
+    "minimumFractionForReview": 0.75,
+    "offlineSensitivityFractions": [
+      0.5,
+      0.9
+    ]
+  },
+  "pairing": {
+    "sameSourceIds": true,
+    "sameRegisteredPixelSupport": true,
+    "keepReferenceFluxScale": true,
+    "reportExclusionsBySector": true
+  },
+  "interpretation": {
+    "scientificThresholdsApproved": false,
+    "newNativeEvidenceAvailable": false
+  }
+}

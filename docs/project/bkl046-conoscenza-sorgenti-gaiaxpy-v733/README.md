@@ -1,0 +1,7 @@
+# BKL-046 · Originali sugli inventari GaiaXPy e SPCC v733
+
+Il lotto ripristina i byte di otto rapporti della conoscenza storica v1.146. Include inventari, protocolli di campionamento e covarianza e verifiche sulla provenienza di SPCC. I riferimenti assoluti sono circoscritti all'installazione standard e all'albero storico del progetto. Tre nomi di file di licenza sono metadati degli inventari. [Impronte](impronte.json)
+
+L'inventario GaiaXPy di 461 voci coincide come valore JSON con l'albero pubblico fissato. Il confronto non ha richiesto la copia dei file sorgente. L'inventario delle 17 formule SPCC registra nomi, impronte e stato della revisione visiva. I rapporti mantengono distinti versione osservata, attribuzione al modulo effettivamente caricato e validazione scientifica. [Rilettura](riscontro.json) · [Albero pubblico GaiaXPy](https://api.github.com/repos/gaia-dpci/GaiaXPy/git/trees/349e9a435d81de50b4c09bc4afb14548acc2c9ac?recursive=1)
+
+Per riprodurre le copie eseguire estrai.py con la capsula custodita su H:, l'inventario v590 e una nuova directory. Nessuna prova nativa nuova, nessuna attivazione e nessuna chiusura scientifica. [Custodia al commit v731](../bkl046-conoscenza-custodia-residui-v732/README.md)

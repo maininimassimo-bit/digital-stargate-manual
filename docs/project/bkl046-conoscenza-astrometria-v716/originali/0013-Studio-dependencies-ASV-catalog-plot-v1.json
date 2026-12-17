@@ -1,0 +1,79 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_DEPENDENCY_STUDY_AND_LOCAL_GAIA_QUERY",
+  "installedBuild": 1706,
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "sources": [
+    {
+      "path": "include/pjsr/astrometry/AstrometricPlot.js",
+      "sha256": "7ab3ad70da1539e68e6525b9e43a828d8f7b4bd1747ffefade0e47d7624bf02d",
+      "coverage": "FULL_SOURCE_READ"
+    },
+    {
+      "path": "include/pjsr/astrometry/AstronomicalCatalogs.js",
+      "sha256": "cbc26a79f26a63bda25b2eca10ec07d490959750cd225492c971f6d1ccf665ce",
+      "coverage": "SELECTED CatalogRegistry/CatalogRecord/Catalog base lines1-245 and GaiaXPSDCatalogBase+DR2/EDR3/DR3/SP lines4234-4483; remaining catalog classes NOT reviewed here"
+    },
+    {
+      "path": "doc/pjsr/objects/Position/Position.html",
+      "sha256": "68aad01aab77e9fc762495a96ef5a7d8a7c5fb9c84488413e4205ab8f4e6ac56",
+      "coverage": "SELECTED isTopocentric and observer contract; not full manual review"
+    }
+  ],
+  "nativeRuns": [
+    {
+      "folder": "pi-asv-dependencies-20261013-v1",
+      "receiptSha256": "dc5788fdbe848aa7ab001aed1dc9d150676386fb06959a57dfb207ff0a9021ad",
+      "caseCount": 5
+    },
+    {
+      "folder": "pi-asv-local-gaia-20261013-v1",
+      "receiptSha256": "d49eb5baa5ec234cad2d579b44207b79921ea3a606cce0304529a09a8b88192e",
+      "caseCount": 1
+    },
+    {
+      "folder": "pi-asv-local-gaia-20261013-v2",
+      "receiptSha256": "6b492f377c4d458b2243e06f4f7f57f2377df7db6780a40f6b7462526b9e31c7",
+      "caseCount": 2
+    }
+  ],
+  "verification": {
+    "file": "Verifica-ASV-dependencies-v1.json",
+    "sha256": "ccb9f6c2c41147a12e5d0c8fb0ae203bf9563c97ea4e9b582c1743b2cce380a4",
+    "checks": 29
+  },
+  "findings": [
+    "Catalog.newPosition checks longitude/latitude by truthiness: exact0 in either coordinate drops requested topocentric observer. Direct native Position assignment accepts all5tested coordinate pairs. Angular effect not quantified here.",
+    "Catalog.placeFunctionForReferenceSystem maps unknown identifier to astrometric place; direct dispatch case does not prove unknown frame accepted by every upstream WCS consumer. TRUE/MEAN/APPARENT/GAPPT share apparent function.",
+    "AstrometricPlot binnedMedian emits only bins with at least5samples; excludes x==upper bound. min/max empty inputs return infinities, serialized null in JSON with separate boolean flags.",
+    "Plot primary source fully read: scatter clips point centers, polyline clamps vertices to rectangle; these diagnostics are not residual data or confidence regions.",
+    "Native generateGraphs produced PNG andSVG for200analytic residuals; PNG visually reviewed. SVG structurally checked, not rendered independently.",
+    "Gaia local get-info succeeded; manual-magnitude DR3 selection and actual GaiaXPSDCatalogBase.Load completed in two runs, returning identical2source and2transformed record tables for radius0.105degrees atRA180/Dec30, epochJD2457389.",
+    "Gaia loader clamps negative catalog parallax to0, uses pmRA*cosDec and pmDec, leaves StarPosition radial velocity at default, and rounds selected magnitude through3decimal formatted labels. Code observations; no full external astrophysical validation."
+  ],
+  "reproducibility": {
+    "rawCatalogRowsArchived": true,
+    "transformedRowsArchived": true,
+    "queryConfigurationArchived": true,
+    "installedSourceClosurePinned": true,
+    "externalDatabaseContentPinned": false,
+    "databaseMetadata": "Verifica-ASV-dependencies-v1.json",
+    "limitation": "20external XPSD files listed with sizes/mtime, not copied or fully hashed. Archived returned rows make the observed result inspectable; exact future database-query replay is not guaranteed. Version strings/file names are not content identity."
+  },
+  "sourceOnlyLimits": [
+    "Catalog search expansion1.05 is fixed; proper-motion displacement outside initial search cone remains a completeness question, not resolved by the2source query.",
+    "Catalog correction uses native Position; ephemerides, time-scale transformations, radial velocity defaults and frame accuracy not independently validated.",
+    "Gaia autoMagnitude, HQselection, search truncation/limits, database failures and crowded/noisy real-image matching remain pending."
+  ],
+  "scientificLimits": [
+    "No real astronomical master was processed. Local catalog retrieval is a functional test, not Gaia accuracy validation or ASV acceptance on real fields.",
+    "Primary Catalog base selected sections read; remaining166KB catalog library not claimed fully reviewed.",
+    "Coordinate-zero finding is a native state discrepancy; no physical error bound claimed.",
+    "AstrometricPlot is diagnostic; full layout acrossfonts/sizes/languages and PNG/SVG equality remain unproved."
+  ],
+  "executionNotes": [
+    "Initial inline generator command for v2 failed PowerShell parsing; subsequent launch failed before process creation because body was absent. A saved exclusive generator then produced v2. Both successful native query runs preserved; no prior evidence overwritten."
+  ],
+  "archive": "Prove-ASV-dependencies-catalog-plot-v1.zip"
+}

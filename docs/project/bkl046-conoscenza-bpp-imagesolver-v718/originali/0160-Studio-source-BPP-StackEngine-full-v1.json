@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL1371LINE_SOURCE_READ_DEPENDENCY_CONSTRUCTORS_FILE_IO_AND_SCIENCE_PENDING",
+  "source": {
+    "relativePath": "src/scripts/BatchPreprocessing/BPP-StackEngine.js",
+    "sha256": "e7e9bb5b25dcf2f8c53546f973cf3f74c9cf2d9225f4cd85502f76b9362caadb",
+    "lineCount": 1371
+  },
+  "reviewedLines": [
+    [
+      1,
+      1371
+    ]
+  ],
+  "findings": [
+    "Constructor allocates group/operation/cache/logger/domain managers;full dependency constructors remain unverified.",
+    "getSortedGroupsOfType sorts geometry,master,binning,filter/exposure/keywords then groups linked channels under parents;unmatched linked groups are not returned by final parent loop. Reachability is an open test hypothesis.",
+    "checkFile validates nonempty/existing paths and manager path-index duplicate guard;standalone manager duplicate probes bypass this gate.",
+    "addFile trims path,may search alternate root after failed check,reads metadata,applies overrides,rejects nonpositive dimensions and non-XISF master extension.",
+    "FileItem creation then keyword update and manager insertion occur after checks;real decoder/path extraction and GUI import not tested.",
+    "addFile solverParams timestamp key differs from FileItem default observationTimestamp key in read source;consumer contracts require verification before classifying impact.",
+    "Filter defaults initialize all six filters disabled;scientific admission requires explicit effective configuration.",
+    "Entire source now read;prior native evidence covers selected methods and classes with controlled environments only."
+  ],
+  "limitations": [
+    "Full reading is not full constructor/dependency/error/GUI/file/native validation.",
+    "Installed defaults,FileInfo decoder and solver timestamp consumers not verified.",
+    "No real image processed by this reading."
+  ],
+  "knowledgeConsolidationPending": true,
+  "activatedInPortal": false
+}

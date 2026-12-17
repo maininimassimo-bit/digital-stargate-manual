@@ -1,0 +1,329 @@
+{
+  "schema": "BKL046_M51_FULL_FRAME_BILINEAR_DECODER_LIMIT_EXCLUSION_V1",
+  "inputPins": {
+    "coverage": "445d2a6d52a25dd930c8513f359b87f2c5fb6b4f15ac004ba2d26fe591713612",
+    "acquisition": "95e4253dd93eca3ab2b8565bd12fe598967cd0e7fa290011bca8438db73fde36",
+    "wheel": "fb91f8fb21b56037ecc3c062ce2de4d97fdc7d4ecb1d2738280461d74c593562"
+  },
+  "shapeYX": [
+    3670,
+    5496
+  ],
+  "sameGeometricSupportAsPredecessor": true,
+  "rule": "Reject a channel contribution if any positive-weight RAW sample meets or exceeds the decoder limit",
+  "frames": [
+    {
+      "sha256": "4299380189d1d2a8c3c3855bc94796cec5c6fb2a193d6d7df884e14e0024f06f",
+      "redLimitDN": 12507,
+      "blueLimitDN": 12507,
+      "redSamplesAtOrAboveLimit": 53,
+      "blueSamplesAtOrAboveLimit": 97
+    },
+    {
+      "sha256": "33057a51122668ad3b3cbb5f1714046e95b5151b3c2f44904d4b45804b2b6a52",
+      "redLimitDN": 12507,
+      "blueLimitDN": 12507,
+      "redSamplesAtOrAboveLimit": 67,
+      "blueSamplesAtOrAboveLimit": 101
+    },
+    {
+      "sha256": "cbbe4f2816fbcd26acb1d45bbff0d91a3c0d08e96197cd267acb37d93649d7c3",
+      "redLimitDN": 12507,
+      "blueLimitDN": 12507,
+      "redSamplesAtOrAboveLimit": 61,
+      "blueSamplesAtOrAboveLimit": 95
+    }
+  ],
+  "results": {
+    "similarity": {
+      "geometryHistogram": {
+        "red": [
+          4080,
+          2307593,
+          1277480,
+          16581167
+        ],
+        "blue": [
+          5658,
+          2307238,
+          1276206,
+          16581218
+        ],
+        "bothInSamePose": [
+          9737,
+          2307027,
+          1280598,
+          16572958
+        ]
+      },
+      "acceptedHistogram": {
+        "red": [
+          4306,
+          2307699,
+          1277827,
+          16580488
+        ],
+        "blue": [
+          6071,
+          2307346,
+          1276535,
+          16580368
+        ],
+        "bothInSamePose": [
+          10166,
+          2307148,
+          1281189,
+          16571817
+        ]
+      },
+      "pixelsChangingContributionCount": {
+        "red": 688,
+        "blue": 850,
+        "bothInSamePose": 1150
+      },
+      "transitionRowsGeometricColumnsAccepted": {
+        "red": [
+          [
+            4080,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2307593,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            1277471,
+            0
+          ],
+          [
+            226,
+            97,
+            356,
+            16580488
+          ]
+        ],
+        "blue": [
+          [
+            5658,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2307238,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1276206,
+            0
+          ],
+          [
+            413,
+            108,
+            329,
+            16580368
+          ]
+        ],
+        "bothInSamePose": [
+          [
+            9737,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2307027,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            1280589,
+            0
+          ],
+          [
+            429,
+            112,
+            600,
+            16571817
+          ]
+        ]
+      },
+      "perFrameLostRedBlueBoth": [
+        [
+          301,
+          520,
+          579
+        ],
+        [
+          492,
+          664,
+          808
+        ],
+        [
+          444,
+          600,
+          733
+        ]
+      ]
+    },
+    "affine": {
+      "geometryHistogram": {
+        "red": [
+          4080,
+          2308266,
+          1277502,
+          16580472
+        ],
+        "blue": [
+          5658,
+          2307910,
+          1276230,
+          16580522
+        ],
+        "bothInSamePose": [
+          9737,
+          2307699,
+          1280621,
+          16572263
+        ]
+      },
+      "acceptedHistogram": {
+        "red": [
+          4306,
+          2308378,
+          1277837,
+          16579799
+        ],
+        "blue": [
+          6069,
+          2308030,
+          1276541,
+          16579680
+        ],
+        "bothInSamePose": [
+          10164,
+          2307832,
+          1281194,
+          16571130
+        ]
+      },
+      "pixelsChangingContributionCount": {
+        "red": 682,
+        "blue": 842,
+        "bothInSamePose": 1142
+      },
+      "transitionRowsGeometricColumnsAccepted": {
+        "red": [
+          [
+            4080,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2308266,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            1277493,
+            0
+          ],
+          [
+            226,
+            103,
+            344,
+            16579799
+          ]
+        ],
+        "blue": [
+          [
+            5658,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2307910,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1276230,
+            0
+          ],
+          [
+            411,
+            120,
+            311,
+            16579680
+          ]
+        ],
+        "bothInSamePose": [
+          [
+            9737,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2307699,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            1280612,
+            0
+          ],
+          [
+            427,
+            124,
+            582,
+            16571130
+          ]
+        ]
+      },
+      "perFrameLostRedBlueBoth": [
+        [
+          301,
+          520,
+          579
+        ],
+        [
+          492,
+          664,
+          808
+        ],
+        [
+          444,
+          600,
+          733
+        ]
+      ]
+    }
+  },
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

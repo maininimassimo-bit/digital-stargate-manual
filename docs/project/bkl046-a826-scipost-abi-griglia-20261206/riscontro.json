@@ -1,0 +1,136 @@
+{
+  "schema": "BKL046_A826_DEBIAN_PIXEL_GRID_ABI_V1",
+  "pluginDependencies": [
+    "libmuse.so.43",
+    "libcpldrs.so.26",
+    "libcext.so.0",
+    "libgsl.so.27",
+    "libcplcore.so.26",
+    "libcplui.so.26",
+    "libgomp.so.1",
+    "libm.so.6",
+    "libc.so.6"
+  ],
+  "packageSha256": "4133d6873d3613913382d65bda1389aac4234ad701a57d42f06884cf278cc77a",
+  "pluginSha256": "a7ea7cbd63cb8e4b6c261f4ff870df7806f4eccc8696a1055844b8e021c7167a",
+  "librarySha256": "0e2e6a2768616cac5e30cef0a31507a05915e56bdaaa88dbb96a1e4be8a67a57",
+  "wheelSha256": "761c3deae00b22ac697081cdae1383bb90659dd0d79387a09cf5bdbb22b17064",
+  "priorReportSha256": "31fd7bd969b5c601a8c25029dc446c79bcb3b317e0284ff01b814771c0e77b91",
+  "caller": {
+    "address": "0x64719",
+    "bytes": "e822f6ffff",
+    "opcode": "call",
+    "operands": "0x63d40"
+  },
+  "allocationInstructions": [
+    {
+      "address": "0x63d42",
+      "bytes": "4989f6",
+      "opcode": "mov",
+      "operands": "r14, rsi"
+    },
+    {
+      "address": "0x63d4c",
+      "bytes": "4989d5",
+      "opcode": "mov",
+      "operands": "r13, rdx"
+    },
+    {
+      "address": "0x63d51",
+      "bytes": "4989fc",
+      "opcode": "mov",
+      "operands": "r12, rdi"
+    },
+    {
+      "address": "0x63d62",
+      "bytes": "4c89e7",
+      "opcode": "mov",
+      "operands": "rdi, r12"
+    },
+    {
+      "address": "0x63d65",
+      "bytes": "be08000000",
+      "opcode": "mov",
+      "operands": "esi, 8"
+    },
+    {
+      "address": "0x63d6a",
+      "bytes": "490faffe",
+      "opcode": "imul",
+      "operands": "rdi, r14"
+    },
+    {
+      "address": "0x63d7d",
+      "bytes": "490faffd",
+      "opcode": "imul",
+      "operands": "rdi, r13"
+    },
+    {
+      "address": "0x63d81",
+      "bytes": "e8caccfbff",
+      "opcode": "call",
+      "operands": "0x20a50",
+      "import": "cpl_calloc"
+    },
+    {
+      "address": "0x63d92",
+      "bytes": "488903",
+      "opcode": "mov",
+      "operands": "qword ptr [rbx], rax"
+    }
+  ],
+  "compiledIndexBytes": 8,
+  "historicalGeometryCases": [
+    {
+      "historicalExposure": "MUSE.2014-08-19T09:10:05.503_pst",
+      "historicalDimensions": [
+        319,
+        309,
+        3801
+      ],
+      "gridBytes": 2997346968,
+      "explicitPayloadBytes": 16849368424,
+      "explicitPayloadGiB": 15.692197181284428,
+      "aboveConfiguredGuestRamGiB": 8.192197181284428
+    },
+    {
+      "historicalExposure": "MUSE.2014-08-19T09:21:26.136_pst",
+      "historicalDimensions": [
+        318,
+        309,
+        3801
+      ],
+      "gridBytes": 2987950896,
+      "explicitPayloadBytes": 16825879056,
+      "explicitPayloadGiB": 15.670321002602577,
+      "aboveConfiguredGuestRamGiB": 8.170321002602577
+    },
+    {
+      "historicalExposure": "MUSE.2014-08-19T09:32:45.366_pst",
+      "historicalDimensions": [
+        318,
+        309,
+        3801
+      ],
+      "gridBytes": 2987950896,
+      "explicitPayloadBytes": 16825875080,
+      "explicitPayloadGiB": 15.67031729966402,
+      "aboveConfiguredGuestRamGiB": 8.17031729966402
+    },
+    {
+      "historicalExposure": "MUSE.2014-08-19T09:44:05.439_pst",
+      "historicalDimensions": [
+        318,
+        309,
+        3801
+      ],
+      "gridBytes": 2987950896,
+      "explicitPayloadBytes": 16825877180,
+      "explicitPayloadGiB": 15.670319255441427,
+      "aboveConfiguredGuestRamGiB": 8.170319255441427
+    }
+  ],
+  "liveMappedLibraryRead": false,
+  "measuredLiveRss": false,
+  "scientificClosure": false
+}

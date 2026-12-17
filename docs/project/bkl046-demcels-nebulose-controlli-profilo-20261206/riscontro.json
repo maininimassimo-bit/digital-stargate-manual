@@ -1,0 +1,584 @@
+{
+  "schema": "BKL046_DEMCELS_STIS_EIGHT_SPATIAL_CONTROLS_V1",
+  "acquisitionSha256": "f9c79e81407ee7b37f48ad9a35169fac00feafd65e65ac8a2a5b194fc59e296e",
+  "profileHelperSha256": "14441db64169e67a9246e20b346dc17cc1d5e2f7fb3cfc231a6c106a1e1fb50c",
+  "continuumWindowsNominalAngstrom": [
+    [
+      6530,
+      6540
+    ],
+    [
+      6600,
+      6610
+    ]
+  ],
+  "targets": 8,
+  "targetsWithUsableProfile": 8,
+  "fullTwoDimensionalResponse": false,
+  "absolutePsfQualified": false,
+  "scientificClosure": false,
+  "controls": [
+    {
+      "target": "LMC-J-41",
+      "directCentreRow": 520,
+      "directAxisAngle": 212.89363104953495,
+      "sameWavelengthSpatialScaleForPair": false,
+      "profiles": [
+        {
+          "file": "o5bm50020_crj.fits",
+          "seconds": 1780.0,
+          "minContinuumColumns": 30,
+          "sharedDqCoverage": false,
+          "windows": [
+            {
+              "windowAngstrom": [
+                6556,
+                6575
+              ],
+              "validColumns": 31,
+              "fwhmWithContinuumArcsec": 0.11765615682901981,
+              "fwhmAfterContinuumArcsec": 0.4398533392206581
+            },
+            {
+              "windowAngstrom": [
+                6557,
+                6572
+              ],
+              "validColumns": 24,
+              "fwhmWithContinuumArcsec": 0.1189551741443482,
+              "fwhmAfterContinuumArcsec": 0.07821540420450934
+            },
+            {
+              "windowAngstrom": [
+                6555,
+                6577
+              ],
+              "validColumns": 37,
+              "fwhmWithContinuumArcsec": 0.11708458250146873,
+              "fwhmAfterContinuumArcsec": 0.5067323730935278
+            }
+          ]
+        }
+      ],
+      "failures": []
+    },
+    {
+      "target": "LMC-SMP-16",
+      "directCentreRow": 518,
+      "directAxisAngle": 214.44364036267595,
+      "sameWavelengthSpatialScaleForPair": false,
+      "profiles": [
+        {
+          "file": "o5bm27020_crj.fits",
+          "seconds": 1500.0,
+          "minContinuumColumns": 30,
+          "sharedDqCoverage": false,
+          "windows": [
+            {
+              "windowAngstrom": [
+                6556,
+                6575
+              ],
+              "validColumns": 30,
+              "fwhmWithContinuumArcsec": 1.029284775332713,
+              "fwhmAfterContinuumArcsec": 1.0063506406034939
+            },
+            {
+              "windowAngstrom": [
+                6557,
+                6572
+              ],
+              "validColumns": 24,
+              "fwhmWithContinuumArcsec": 0.8697683356360038,
+              "fwhmAfterContinuumArcsec": 0.8637575974189081
+            },
+            {
+              "windowAngstrom": [
+                6555,
+                6577
+              ],
+              "validColumns": 36,
+              "fwhmWithContinuumArcsec": 1.0804413179467398,
+              "fwhmAfterContinuumArcsec": 1.072652494323934
+            }
+          ]
+        }
+      ],
+      "failures": []
+    },
+    {
+      "target": "LMC-SMP-31",
+      "directCentreRow": 511,
+      "directAxisAngle": 203.98352790253313,
+      "sameWavelengthSpatialScaleForPair": true,
+      "profiles": [
+        {
+          "file": "o5bm33020_crj.fits",
+          "seconds": 210.0,
+          "minContinuumColumns": 30,
+          "sharedDqCoverage": true,
+          "windows": [
+            {
+              "windowAngstrom": [
+                6556,
+                6575
+              ],
+              "validColumns": 30,
+              "fwhmWithContinuumArcsec": 0.1362538547825154,
+              "fwhmAfterContinuumArcsec": 0.13606606655359899
+            },
+            {
+              "windowAngstrom": [
+                6557,
+                6572
+              ],
+              "validColumns": 24,
+              "fwhmWithContinuumArcsec": 0.13846182344452276,
+              "fwhmAfterContinuumArcsec": 0.1383120655345377
+            },
+            {
+              "windowAngstrom": [
+                6555,
+                6577
+              ],
+              "validColumns": 36,
+              "fwhmWithContinuumArcsec": 0.13706693994564165,
+              "fwhmAfterContinuumArcsec": 0.1368451690003077
+            }
+          ]
+        },
+        {
+          "file": "o5bm33q9q_flt.fits",
+          "seconds": 26.0,
+          "minContinuumColumns": 30,
+          "sharedDqCoverage": true,
+          "windows": [
+            {
+              "windowAngstrom": [
+                6556,
+                6575
+              ],
+              "validColumns": 30,
+              "fwhmWithContinuumArcsec": 0.1378702801325794,
+              "fwhmAfterContinuumArcsec": 0.13773322244002864
+            },
+            {
+              "windowAngstrom": [
+                6557,
+                6572
+              ],
+              "validColumns": 24,
+              "fwhmWithContinuumArcsec": 0.14023498101049509,
+              "fwhmAfterContinuumArcsec": 0.14012030510569995
+            },
+            {
+              "windowAngstrom": [
+                6555,
+                6577
+              ],
+              "validColumns": 36,
+              "fwhmWithContinuumArcsec": 0.13864810578497755,
+              "fwhmAfterContinuumArcsec": 0.13848623889543774
+            }
+          ]
+        }
+      ],
+      "failures": []
+    },
+    {
+      "target": "LMC-SMP-34",
+      "directCentreRow": 517,
+      "directAxisAngle": 240.41934934701663,
+      "sameWavelengthSpatialScaleForPair": true,
+      "profiles": [
+        {
+          "file": "o5bm08020_crj.fits",
+          "seconds": 200.0,
+          "minContinuumColumns": 31,
+          "sharedDqCoverage": true,
+          "windows": [
+            {
+              "windowAngstrom": [
+                6556,
+                6575
+              ],
+              "validColumns": 31,
+              "fwhmWithContinuumArcsec": 0.2578585985191824,
+              "fwhmAfterContinuumArcsec": 0.26168065960904924
+            },
+            {
+              "windowAngstrom": [
+                6557,
+                6572
+              ],
+              "validColumns": 24,
+              "fwhmWithContinuumArcsec": 0.2612832508627879,
+              "fwhmAfterContinuumArcsec": 0.2642308425849504
+            },
+            {
+              "windowAngstrom": [
+                6555,
+                6577
+              ],
+              "validColumns": 36,
+              "fwhmWithContinuumArcsec": 0.2565894833548317,
+              "fwhmAfterContinuumArcsec": 0.2611232922590965
+            }
+          ]
+        },
+        {
+          "file": "o5bm08cbq_flt.fits",
+          "seconds": 25.0,
+          "minContinuumColumns": 31,
+          "sharedDqCoverage": true,
+          "windows": [
+            {
+              "windowAngstrom": [
+                6556,
+                6575
+              ],
+              "validColumns": 31,
+              "fwhmWithContinuumArcsec": 0.2604136885106269,
+              "fwhmAfterContinuumArcsec": 0.21636930807547314
+            },
+            {
+              "windowAngstrom": [
+                6557,
+                6572
+              ],
+              "validColumns": 24,
+              "fwhmWithContinuumArcsec": 0.26344043207148365,
+              "fwhmAfterContinuumArcsec": 0.22236416250347266
+            },
+            {
+              "windowAngstrom": [
+                6555,
+                6577
+              ],
+              "validColumns": 36,
+              "fwhmWithContinuumArcsec": 0.25956720415176177,
+              "fwhmAfterContinuumArcsec": 0.21394957724739436
+            }
+          ]
+        }
+      ],
+      "failures": []
+    },
+    {
+      "target": "LMC-SMP-53",
+      "directCentreRow": 519,
+      "directAxisAngle": 231.06034194404063,
+      "sameWavelengthSpatialScaleForPair": true,
+      "profiles": [
+        {
+          "file": "o5bm11020_crj.fits",
+          "seconds": 106.0,
+          "minContinuumColumns": 31,
+          "sharedDqCoverage": true,
+          "windows": [
+            {
+              "windowAngstrom": [
+                6556,
+                6575
+              ],
+              "validColumns": 31,
+              "fwhmWithContinuumArcsec": 0.2626390060032878,
+              "fwhmAfterContinuumArcsec": 0.2635620036804288
+            },
+            {
+              "windowAngstrom": [
+                6557,
+                6572
+              ],
+              "validColumns": 24,
+              "fwhmWithContinuumArcsec": 0.2685982152445975,
+              "fwhmAfterContinuumArcsec": 0.2695698269546087
+            },
+            {
+              "windowAngstrom": [
+                6555,
+                6577
+              ],
+              "validColumns": 36,
+              "fwhmWithContinuumArcsec": 0.25927844676626377,
+              "fwhmAfterContinuumArcsec": 0.26007942771105996
+            }
+          ]
+        },
+        {
+          "file": "o5bm11zdq_flt.fits",
+          "seconds": 13.0,
+          "minContinuumColumns": 31,
+          "sharedDqCoverage": true,
+          "windows": [
+            {
+              "windowAngstrom": [
+                6556,
+                6575
+              ],
+              "validColumns": 31,
+              "fwhmWithContinuumArcsec": 0.26053287897633953,
+              "fwhmAfterContinuumArcsec": 0.2555889646885331
+            },
+            {
+              "windowAngstrom": [
+                6557,
+                6572
+              ],
+              "validColumns": 24,
+              "fwhmWithContinuumArcsec": 0.26605346800815716,
+              "fwhmAfterContinuumArcsec": 0.2601071947108139
+            },
+            {
+              "windowAngstrom": [
+                6555,
+                6577
+              ],
+              "validColumns": 36,
+              "fwhmWithContinuumArcsec": 0.2555437622186672,
+              "fwhmAfterContinuumArcsec": 0.25085556562413985
+            }
+          ]
+        }
+      ],
+      "failures": []
+    },
+    {
+      "target": "LMC-SMP-71",
+      "directCentreRow": 518,
+      "directAxisAngle": 203.99783638907243,
+      "sameWavelengthSpatialScaleForPair": true,
+      "profiles": [
+        {
+          "file": "o5bm13020_crj.fits",
+          "seconds": 180.0,
+          "minContinuumColumns": 31,
+          "sharedDqCoverage": true,
+          "windows": [
+            {
+              "windowAngstrom": [
+                6556,
+                6575
+              ],
+              "validColumns": 31,
+              "fwhmWithContinuumArcsec": 0.28277228470342225,
+              "fwhmAfterContinuumArcsec": 0.2835616116497587
+            },
+            {
+              "windowAngstrom": [
+                6557,
+                6572
+              ],
+              "validColumns": 24,
+              "fwhmWithContinuumArcsec": 0.28298864258239986,
+              "fwhmAfterContinuumArcsec": 0.2836072330257895
+            },
+            {
+              "windowAngstrom": [
+                6555,
+                6577
+              ],
+              "validColumns": 37,
+              "fwhmWithContinuumArcsec": 0.2761730951868604,
+              "fwhmAfterContinuumArcsec": 0.2771198292249061
+            }
+          ]
+        },
+        {
+          "file": "o5bm13gcq_flt.fits",
+          "seconds": 22.0,
+          "minContinuumColumns": 31,
+          "sharedDqCoverage": true,
+          "windows": [
+            {
+              "windowAngstrom": [
+                6556,
+                6575
+              ],
+              "validColumns": 31,
+              "fwhmWithContinuumArcsec": 0.2829448204419784,
+              "fwhmAfterContinuumArcsec": 0.2845751310178463
+            },
+            {
+              "windowAngstrom": [
+                6557,
+                6572
+              ],
+              "validColumns": 24,
+              "fwhmWithContinuumArcsec": 0.2806737160607858,
+              "fwhmAfterContinuumArcsec": 0.28193098857564636
+            },
+            {
+              "windowAngstrom": [
+                6555,
+                6577
+              ],
+              "validColumns": 37,
+              "fwhmWithContinuumArcsec": 0.2757793975341545,
+              "fwhmAfterContinuumArcsec": 0.2779556759282051
+            }
+          ]
+        }
+      ],
+      "failures": []
+    },
+    {
+      "target": "LMC-SMP-80",
+      "directCentreRow": 530,
+      "directAxisAngle": 238.3222546296479,
+      "sameWavelengthSpatialScaleForPair": true,
+      "profiles": [
+        {
+          "file": "o5bm42020_crj.fits",
+          "seconds": 360.0,
+          "minContinuumColumns": 31,
+          "sharedDqCoverage": true,
+          "windows": [
+            {
+              "windowAngstrom": [
+                6556,
+                6575
+              ],
+              "validColumns": 31,
+              "fwhmWithContinuumArcsec": 0.2075914816259297,
+              "fwhmAfterContinuumArcsec": 0.2798037744571859
+            },
+            {
+              "windowAngstrom": [
+                6557,
+                6572
+              ],
+              "validColumns": 24,
+              "fwhmWithContinuumArcsec": 0.20366843556282088,
+              "fwhmAfterContinuumArcsec": 0.22921769954263702
+            },
+            {
+              "windowAngstrom": [
+                6555,
+                6577
+              ],
+              "validColumns": 37,
+              "fwhmWithContinuumArcsec": 0.2369074173369335,
+              "fwhmAfterContinuumArcsec": 0.1694721132444435
+            }
+          ]
+        },
+        {
+          "file": "o5bm42ktq_flt.fits",
+          "seconds": 45.0,
+          "minContinuumColumns": 31,
+          "sharedDqCoverage": true,
+          "windows": [
+            {
+              "windowAngstrom": [
+                6556,
+                6575
+              ],
+              "validColumns": 31,
+              "fwhmWithContinuumArcsec": 0.29943645720110573,
+              "fwhmAfterContinuumArcsec": 0.07871352587749374
+            },
+            {
+              "windowAngstrom": [
+                6557,
+                6572
+              ],
+              "validColumns": 24,
+              "fwhmWithContinuumArcsec": 0.14424124302454552,
+              "fwhmAfterContinuumArcsec": 0.05841051913785119
+            },
+            {
+              "windowAngstrom": [
+                6555,
+                6577
+              ],
+              "validColumns": 37,
+              "fwhmWithContinuumArcsec": 0.16627172891313255,
+              "fwhmAfterContinuumArcsec": 0.16469476705850683
+            }
+          ]
+        }
+      ],
+      "failures": []
+    },
+    {
+      "target": "LMC-SMP-93",
+      "directCentreRow": 482,
+      "directAxisAngle": 186.3279882493394,
+      "sameWavelengthSpatialScaleForPair": true,
+      "profiles": [
+        {
+          "file": "o5bm45020_crj.fits",
+          "seconds": 580.0,
+          "minContinuumColumns": 28,
+          "sharedDqCoverage": true,
+          "windows": [
+            {
+              "windowAngstrom": [
+                6556,
+                6575
+              ],
+              "validColumns": 29,
+              "fwhmWithContinuumArcsec": 0.6070195407305168,
+              "fwhmAfterContinuumArcsec": 0.4296585073085967
+            },
+            {
+              "windowAngstrom": [
+                6557,
+                6572
+              ],
+              "validColumns": 23,
+              "fwhmWithContinuumArcsec": 0.705707818902682,
+              "fwhmAfterContinuumArcsec": 0.5126034050586077
+            },
+            {
+              "windowAngstrom": [
+                6555,
+                6577
+              ],
+              "validColumns": 35,
+              "fwhmWithContinuumArcsec": 0.4301979295467962,
+              "fwhmAfterContinuumArcsec": 0.3553275491387546
+            }
+          ]
+        },
+        {
+          "file": "o5bm45lfq_flt.fits",
+          "seconds": 72.0,
+          "minContinuumColumns": 28,
+          "sharedDqCoverage": true,
+          "windows": [
+            {
+              "windowAngstrom": [
+                6556,
+                6575
+              ],
+              "validColumns": 29,
+              "fwhmWithContinuumArcsec": 1.317635062563881,
+              "fwhmAfterContinuumArcsec": 0.5494709552747274
+            },
+            {
+              "windowAngstrom": [
+                6557,
+                6572
+              ],
+              "validColumns": 23,
+              "fwhmWithContinuumArcsec": 1.1661227758146446,
+              "fwhmAfterContinuumArcsec": 1.052635247511317
+            },
+            {
+              "windowAngstrom": [
+                6555,
+                6577
+              ],
+              "validColumns": 35,
+              "fwhmWithContinuumArcsec": 0.44199022745278765,
+              "fwhmAfterContinuumArcsec": 0.32912745229866375
+            }
+          ]
+        }
+      ],
+      "failures": []
+    }
+  ]
+}

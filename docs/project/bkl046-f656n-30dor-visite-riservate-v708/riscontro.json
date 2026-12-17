@@ -1,0 +1,149 @@
+{
+  "schema": "BKL046-F656N-30Dor-reserved-exposures-v708",
+  "protocolSha256": "9569f46c4f6ca9939f87819694738f62985ebf90f45f564265162cfd8c48ea2a",
+  "profileSha256": "5add902b24675ee4077a90ba379e4436c70b2df4be1fc136f5f0a01f490e9659",
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "astropy": "7.2.0"
+  },
+  "headers": {
+    "ib6wd2btq": {
+      "time": "00:10:01",
+      "seconds": 1360.0
+    },
+    "ib6wd3fdq": {
+      "time": "14:15:30",
+      "seconds": 1345.0
+    },
+    "ib6wd5gdq": {
+      "time": "17:39:03",
+      "seconds": 1345.0
+    },
+    "ib6wd7hdq": {
+      "time": "21:00:19",
+      "seconds": 1345.0
+    }
+  },
+  "results": [
+    {
+      "exposures": [
+        "ib6wd2btq",
+        "ib6wd3fdq"
+      ],
+      "status": "evaluated",
+      "profileTraining": 62,
+      "estimation": 118,
+      "verification": 92,
+      "fits": [
+        {
+          "gauss": [
+            0.8479627730266047,
+            0.8566633023330803,
+            -0.03581125948460761
+          ],
+          "moffat": [
+            1.392245856238562,
+            1.4029857017296292,
+            -0.039299710147208976
+          ]
+        },
+        {
+          "gauss": [
+            0.8790407964260182,
+            0.8805403137850016,
+            -0.05912499077165885
+          ],
+          "moffat": [
+            1.4347417849691686,
+            1.433300823618625,
+            -0.059348997359072515
+          ]
+        }
+      ],
+      "models": {
+        "aperture": {
+          "medianAbsLogFlux": 0.049525148347529295,
+          "p90AbsLogFlux": 0.3184212806703897,
+          "covered": 41,
+          "medianHalfWidthLogFlux": 0.04622857924027246
+        },
+        "gauss": {
+          "medianAbsLogFlux": 0.029215017895512584,
+          "p90AbsLogFlux": 0.15099153886437336,
+          "covered": 54,
+          "medianHalfWidthLogFlux": 0.03958533107794471
+        },
+        "moffat": {
+          "medianAbsLogFlux": 0.03027765144961395,
+          "p90AbsLogFlux": 0.1550166196816086,
+          "covered": 55,
+          "medianHalfWidthLogFlux": 0.03891509923075516
+        }
+      }
+    },
+    {
+      "exposures": [
+        "ib6wd5gdq",
+        "ib6wd7hdq"
+      ],
+      "status": "evaluated",
+      "profileTraining": 60,
+      "estimation": 104,
+      "verification": 101,
+      "fits": [
+        {
+          "gauss": [
+            0.875970171374092,
+            0.8714902806196013,
+            -0.04133453941250135
+          ],
+          "moffat": [
+            1.4338216803435224,
+            1.4279234562649736,
+            -0.04369580405215912
+          ]
+        },
+        {
+          "gauss": [
+            0.8794307159816351,
+            0.877428291017937,
+            -0.036288394225111605
+          ],
+          "moffat": [
+            1.4427886987056557,
+            1.4400476669645963,
+            -0.04053142696014134
+          ]
+        }
+      ],
+      "models": {
+        "aperture": {
+          "medianAbsLogFlux": 0.0351076673464069,
+          "p90AbsLogFlux": 0.2767432521928744,
+          "covered": 52,
+          "medianHalfWidthLogFlux": 0.04770879750192297
+        },
+        "gauss": {
+          "medianAbsLogFlux": 0.02493967767487638,
+          "p90AbsLogFlux": 0.145086603852535,
+          "covered": 67,
+          "medianHalfWidthLogFlux": 0.040758893981254686
+        },
+        "moffat": {
+          "medianAbsLogFlux": 0.023457860494540066,
+          "p90AbsLogFlux": 0.13162445336880282,
+          "covered": 65,
+          "medianHalfWidthLogFlux": 0.04015941610680754
+        }
+      }
+    }
+  ],
+  "sharedVerificationStars": 76,
+  "lowerP90InBothPairs": {
+    "gauss": true,
+    "moffat": true
+  },
+  "scientificClosures": 0
+}

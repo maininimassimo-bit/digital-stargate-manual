@@ -1,0 +1,347 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_DMath_PRECISION_AND_PARSER_CONTRACTS_WITH_FROZEN_DISTANCE_FAILURES",
+  "sourceSha256": "a6a52f98e26ac58738dde0550762cc06ff3e6a5a7b5dc616831b0e183658642f",
+  "protocolSha256": "f2b0d3ff90c540120c7fd270996f539a019146e5da814ee6a6db296258a185c6",
+  "nativeCases": 20,
+  "distanceToleranceDegrees": 1e-10,
+  "distanceMetrics": {
+    "Distance": {
+      "cases": 9,
+      "withinFrozenTolerance": 9,
+      "maxAbsoluteErrorDegrees": 1.6624288751154737e-14,
+      "failedCases": []
+    },
+    "DistanceFast": {
+      "cases": 9,
+      "withinFrozenTolerance": 5,
+      "maxAbsoluteErrorDegrees": 1.4622634125771583e-07,
+      "failedCases": [
+        "equator_1",
+        "equator_2",
+        "equator_3",
+        "equator_6"
+      ]
+    }
+  },
+  "distanceResults": [
+    {
+      "method": "Distance",
+      "cases": [
+        {
+          "caseID": "equator_0",
+          "truthDegrees": 0,
+          "valueDegrees": 0,
+          "absoluteErrorDegrees": 0,
+          "withinFrozenTolerance": true
+        },
+        {
+          "caseID": "equator_1",
+          "truthDegrees": 1e-09,
+          "valueDegrees": 1e-09,
+          "absoluteErrorDegrees": 0.0,
+          "withinFrozenTolerance": true
+        },
+        {
+          "caseID": "equator_2",
+          "truthDegrees": 1e-07,
+          "valueDegrees": 1e-07,
+          "absoluteErrorDegrees": 0.0,
+          "withinFrozenTolerance": true
+        },
+        {
+          "caseID": "equator_3",
+          "truthDegrees": 1e-05,
+          "valueDegrees": 1e-05,
+          "absoluteErrorDegrees": 0.0,
+          "withinFrozenTolerance": true
+        },
+        {
+          "caseID": "equator_4",
+          "truthDegrees": 1,
+          "valueDegrees": 1,
+          "absoluteErrorDegrees": 0,
+          "withinFrozenTolerance": true
+        },
+        {
+          "caseID": "equator_5",
+          "truthDegrees": 90,
+          "valueDegrees": 90,
+          "absoluteErrorDegrees": 0,
+          "withinFrozenTolerance": true
+        },
+        {
+          "caseID": "equator_6",
+          "truthDegrees": 179.999999,
+          "valueDegrees": 179.999999,
+          "absoluteErrorDegrees": 0.0,
+          "withinFrozenTolerance": true
+        },
+        {
+          "caseID": "equator_7",
+          "truthDegrees": 180,
+          "valueDegrees": 180,
+          "absoluteErrorDegrees": 0,
+          "withinFrozenTolerance": true
+        },
+        {
+          "caseID": "ra_wrap",
+          "truthDegrees": 0.002,
+          "valueDegrees": 0.0019999999999833758,
+          "absoluteErrorDegrees": 1.6624288751154737e-14,
+          "withinFrozenTolerance": true
+        }
+      ]
+    },
+    {
+      "method": "DistanceFast",
+      "cases": [
+        {
+          "caseID": "equator_0",
+          "truthDegrees": 0,
+          "valueDegrees": 0,
+          "absoluteErrorDegrees": 0,
+          "withinFrozenTolerance": true
+        },
+        {
+          "caseID": "equator_1",
+          "truthDegrees": 1e-09,
+          "valueDegrees": 0,
+          "absoluteErrorDegrees": 1e-09,
+          "withinFrozenTolerance": false
+        },
+        {
+          "caseID": "equator_2",
+          "truthDegrees": 1e-07,
+          "valueDegrees": 0,
+          "absoluteErrorDegrees": 1e-07,
+          "withinFrozenTolerance": false
+        },
+        {
+          "caseID": "equator_3",
+          "truthDegrees": 1e-05,
+          "valueDegrees": 9.993164321055812e-06,
+          "absoluteErrorDegrees": 6.835678944189022e-09,
+          "withinFrozenTolerance": false
+        },
+        {
+          "caseID": "equator_4",
+          "truthDegrees": 1,
+          "valueDegrees": 0.9999999999999002,
+          "absoluteErrorDegrees": 9.980904991380157e-14,
+          "withinFrozenTolerance": true
+        },
+        {
+          "caseID": "equator_5",
+          "truthDegrees": 90,
+          "valueDegrees": 90,
+          "absoluteErrorDegrees": 0,
+          "withinFrozenTolerance": true
+        },
+        {
+          "caseID": "equator_6",
+          "truthDegrees": 179.999999,
+          "valueDegrees": 179.99999914622634,
+          "absoluteErrorDegrees": 1.4622634125771583e-07,
+          "withinFrozenTolerance": false
+        },
+        {
+          "caseID": "equator_7",
+          "truthDegrees": 180,
+          "valueDegrees": 180,
+          "absoluteErrorDegrees": 0,
+          "withinFrozenTolerance": true
+        },
+        {
+          "caseID": "ra_wrap",
+          "truthDegrees": 0.002,
+          "valueDegrees": 0.002000000074275952,
+          "absoluteErrorDegrees": 7.427595214229421e-11,
+          "withinFrozenTolerance": true
+        }
+      ]
+    }
+  ],
+  "parserAndFormatResults": [
+    {
+      "caseID": "valid",
+      "status": "OBSERVED",
+      "kind": "parser",
+      "returned": "OBJECT",
+      "fields": {
+        "deg": 12,
+        "min": 34,
+        "sec": 56.7,
+        "sign": 1
+      },
+      "value": 12.582416666666667,
+      "finite": true
+    },
+    {
+      "caseID": "negative",
+      "status": "OBSERVED",
+      "kind": "parser",
+      "returned": "OBJECT",
+      "fields": {
+        "deg": 12,
+        "min": 34,
+        "sec": 56.7,
+        "sign": -1
+      },
+      "value": -12.582416666666667,
+      "finite": true
+    },
+    {
+      "caseID": "trailing",
+      "status": "OBSERVED",
+      "kind": "parser",
+      "returned": "OBJECT",
+      "fields": {
+        "deg": 12,
+        "min": 34,
+        "sec": 56.7,
+        "sign": 1
+      },
+      "value": 12.582416666666667,
+      "finite": true
+    },
+    {
+      "caseID": "leading",
+      "status": "OBSERVED",
+      "kind": "parser",
+      "returned": "OBJECT",
+      "fields": {
+        "deg": null,
+        "min": 12,
+        "sec": 34,
+        "sign": 1
+      },
+      "value": null,
+      "finite": false
+    },
+    {
+      "caseID": "unescaped_decimal",
+      "status": "OBSERVED",
+      "kind": "parser",
+      "returned": "OBJECT",
+      "fields": {
+        "deg": 12,
+        "min": 34,
+        "sec": 56,
+        "sign": 1
+      },
+      "value": 12.582222222222223,
+      "finite": true
+    },
+    {
+      "caseID": "empty_fields",
+      "status": "OBSERVED",
+      "kind": "parser",
+      "returned": "OBJECT",
+      "fields": {
+        "deg": null,
+        "min": null,
+        "sec": null,
+        "sign": 1
+      },
+      "value": null,
+      "finite": false
+    },
+    {
+      "caseID": "bad_minutes",
+      "status": "EXCEPTION",
+      "kind": "parser",
+      "error": "Error: Invalid coordinate (minutes): '0'. Expected a value in [0,60)."
+    },
+    {
+      "caseID": "fractional_minutes",
+      "status": "OBSERVED",
+      "kind": "parser",
+      "returned": "OBJECT",
+      "fields": {
+        "deg": 12,
+        "min": 34,
+        "sec": 0,
+        "sign": 1
+      },
+      "value": 12.566666666666666,
+      "finite": true
+    },
+    {
+      "caseID": "format_0",
+      "status": "OBSERVED",
+      "kind": "format",
+      "input": {
+        "angle": 12.5,
+        "hours": false,
+        "separator": ":"
+      },
+      "fields": {
+        "deg": 12,
+        "min": 30,
+        "sec": 0,
+        "sign": 1
+      },
+      "value": 12.5,
+      "text": "+12 30 00.00"
+    },
+    {
+      "caseID": "format_1",
+      "status": "OBSERVED",
+      "kind": "format",
+      "input": {
+        "angle": 12.5,
+        "hours": true,
+        "separator": ":"
+      },
+      "fields": {
+        "deg": 12,
+        "min": 30,
+        "sec": 0,
+        "sign": 1
+      },
+      "value": 12.5,
+      "text": "12 30 00.000"
+    },
+    {
+      "caseID": "format_2",
+      "status": "OBSERVED",
+      "kind": "format",
+      "input": {
+        "angle": 1.9999998611111112,
+        "hours": false,
+        "separator": ":"
+      },
+      "fields": {
+        "deg": 2,
+        "min": 0,
+        "sec": 0,
+        "sign": 1
+      },
+      "value": 2,
+      "text": "+02 00 00.00"
+    }
+  ],
+  "fractionalMinuteReference": {
+    "truthDegrees": 12.575,
+    "returnedDegrees": 12.566666666666666,
+    "errorArcsec": -29.999999999998295
+  },
+  "findings": [
+    "Distance meetsfrozen1e-10degree limit inall9equator/wrap cases;DistanceFast fails4of9. Bound iscomputationalprobe criterion,notoperational scientifictolerance.",
+    "Tinypositive distances1e-9 and1e-7degrees collapsezero inDistanceFast;near-antipodal and1e-5degree errors exceedfixedbound. Do notassume allsky accuracy from equatoronly.",
+    "DMSparser acceptedtrailingtext/malformeddecimal andreturnednonfiniteobjects forleading/emptycomponents;null/exception/OBJECT alone notvaliditygate.",
+    "noSecs fractionalminute input12 34.5 returns12+34/60,losing30arcsec relativeexplicit arithmeticreference;intendedacceptedgrammar stillrequirescaller review.",
+    "ToString separator ignoredinprobes;hours flag altersdisplayprecision/sign butnotangle conversion. FromAngle carrynear59.999seconds observed."
+  ],
+  "limitations": [
+    "Analytic equator/wrap distances only;not allsky/polar distributions orindependent physicalastrometry.",
+    "No inputimages,nativepreferences/catalog/persistence orindependentnoise fields.",
+    "Parser/format support requirements cannot be inferredsolelyfrom acceptedmalformedtext;validatefullgrammar,units,ranges andfinite values atadapter.",
+    "No sourcecaller impact,imageWCS/celestialphysicalaccuracy,polar/latitude/NaNdomain campaign ornativeFMath implementation closure."
+  ],
+  "newIndependentNoiseFields": 0,
+  "activatedInPortal": false,
+  "modelWeightsUpdated": false,
+  "completeStudy": false
+}

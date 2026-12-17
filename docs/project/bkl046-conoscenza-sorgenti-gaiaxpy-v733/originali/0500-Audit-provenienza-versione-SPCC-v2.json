@@ -1,0 +1,46 @@
+{
+  "status": "LOCAL_NATIVE_VERSION_PROVENANCE_AUDIT_WITH_BINDING_LIMITS",
+  "coreHeader": "PixInsight Core1.9.5Lockhart x64",
+  "nativeReceiptBuild": 1706,
+  "nativeExecutableSha256": "1a3317eda896317cebe840ca77b9fdbc382b55a587923a988906fdef29c75709",
+  "candidateModuleFilesCurrentlyObserved": [
+    {
+      "path": "C:\\Program Files\\PixInsight\\bin\\ColorCalibration-pxm.dll",
+      "sha256": "c09626ad59235bc05913ef81822cfe8c258561edeea25bcbbc7b4cc3cf1926fd",
+      "loadedProcessBindingIndependentlyProven": false
+    },
+    {
+      "path": "C:\\Program Files\\PixInsight\\bin\\Gaia-pxm.dll",
+      "sha256": "2ac4eccacf1ada0c9adcaeeb73c563ecf05571c60e6a142d50df12978e8a6a2a",
+      "loadedProcessBindingIndependentlyProven": false
+    }
+  ],
+  "databaseVersionsInLog": [
+    "GaiaDR3SP 1.0.0"
+  ],
+  "sourceEvidence": [
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-spcc-controlled-20261014-v1\\console.log",
+      "sha256": "7af5fc3272a6c5345b0efa42ba83ffc4afafed256bf80e786484a085e31da0a8"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-spcc-controlled-20261014-v1\\receipt.json",
+      "sha256": "2d4a3fa23e3a66ee8207e71b09ecb2713f09b1b3738ba4cf732411508931ea8b"
+    },
+    {
+      "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\pi-spcc-controlled-20261014-v1\\launch.json",
+      "sha256": "37ade6ac63dc99761114d280afa5dad3c6d119ee91543a8b74bbf3d1ebe669e1"
+    }
+  ],
+  "limits": [
+    "Core/version and binary hashes do not independently prove public source to loaded module equivalence.",
+    "No separate SPCC module semantic version is inferred from the core version or Gaia database version."
+  ],
+  "scientificAdmission": false,
+  "completeStudy": false,
+  "previousAudit": {
+    "file": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Audit-provenienza-versione-SPCC-v1.json",
+    "sha256": "64b977b96d21b474c8045d376908b73a477dfe2db3ec0a076a15ea8b99ccf944"
+  },
+  "correction": "v1 regex failed to extract existing database version lines; exact line parsing corrected, no native rerun."
+}

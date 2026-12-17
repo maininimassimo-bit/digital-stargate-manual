@@ -1,0 +1,33 @@
+{
+  "fixtureOnly": true,
+  "monitorSha256": "ef0e3e1f3126506120d98fc869617990060294f58346c4b9677cf0d20f0e0fab",
+  "nativeQemuLaunched": false,
+  "realReceiptsModified": false,
+  "scenarios": [
+    {
+      "downstreamInvoked": true,
+      "scenario": "success"
+    },
+    {
+      "downstreamInvoked": false,
+      "scenario": "changedReceipt"
+    },
+    {
+      "downstreamInvoked": false,
+      "scenario": "oom"
+    },
+    {
+      "downstreamInvoked": false,
+      "scenario": "partialComparison"
+    },
+    {
+      "downstreamInvoked": false,
+      "scenario": "missingComparison"
+    }
+  ],
+  "schema": "BKL046_A826_COMBINE_HANDOFF_ORCHESTRATION_FIXTURE_V1",
+  "substituted": [
+    "downstream pins and executables",
+    "waiting clock"
+  ]
+}

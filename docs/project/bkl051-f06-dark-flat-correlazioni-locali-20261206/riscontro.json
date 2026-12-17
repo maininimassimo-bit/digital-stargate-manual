@@ -1,0 +1,956 @@
+{
+  "schema": "BKL051_F06_DARK_FLAT_LOCAL_COVARIANCE_V1",
+  "inputs": {
+    "localReport": "bff66f9f559fab8fcafa5ecba4b827e41758785bb0a17989d722dc716ef4e4eb",
+    "localHelper": "badc321101de5c8ca2b4de1b3660dc9f34bcb09bcf42a1ed5eb4b19ff61d1d60",
+    "axisReport": "80d218df02c905bb1bcdea41118c1d153b251f913cdca9d8d163746f43f1b2e0",
+    "darkHelper": "00307d090fbab4e3e1c5a78fcf3df1281b5a1ee93aaffbfb8da04d775a234206",
+    "darkReport": "7797116fa5195d6543194c58433363f62028dbb15d299f15f6b3c5bc52d63ab5"
+  },
+  "verifiedDarkFrames": 20,
+  "septemberFlatPairs": 8,
+  "assignmentsPerFilter": 15,
+  "adjustment": "Reweight only under independent equal-covariance additive-noise model",
+  "instrumentSerialAttested": false,
+  "controlledIlluminationUsed": false,
+  "physicalGainQualified": false,
+  "scientificClosure": false,
+  "filters": [
+    {
+      "filter": "Blu",
+      "exposureSeconds": "2.32587",
+      "maxNearestFlatToDarkSeconds": 158.733267,
+      "darkFiles": [
+        "782afb2246f454facd8d29579824ae7b5085f8a9c8becc16d9d979233ef60bec",
+        "7a9b609e8b4fccb1f756ebc10aed71db63e2ddc48851e772fd631c4086d4e83e",
+        "9b080691fa413ae4db6dd22ad78a4b9a00fe084f433c12e5f3e07d9c6f8a1a65",
+        "a21b652f3e5f8a1035244ff1b71108e24dce73c8b1bc22086457307164bddb9f",
+        "b59e921fe3ccd464139a3a1dd12f5bd88b4ad7d1616c7fbac46a8b81c19d623f"
+      ],
+      "byDarkPair": {
+        "D1,D2": {
+          "pixelVarianceADU2": 735.6367732298966,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.068431704352594,
+            "0,2": -42.96185650413564,
+            "0,4": -19.429146224123524,
+            "1,0": -1.7747189710267437,
+            "1,1": 0.15065735733980348
+          }
+        },
+        "D1,D3": {
+          "pixelVarianceADU2": 734.4723882595288,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.249017074660944,
+            "0,2": -42.86514623282245,
+            "0,4": -19.64250702205976,
+            "1,0": -2.4833664920278418,
+            "1,1": -0.41535666644350633
+          }
+        },
+        "D1,D4": {
+          "pixelVarianceADU2": 735.1901709139023,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.113913877272186,
+            "0,2": -42.640653115866435,
+            "0,4": -19.739979038117223,
+            "1,0": -1.6778242010360596,
+            "1,1": 0.2414716134084243
+          }
+        },
+        "D1,D5": {
+          "pixelVarianceADU2": 735.1949035680485,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.427978692411163,
+            "0,2": -43.31242638174334,
+            "0,4": -19.580022959492883,
+            "1,0": -1.9202644988085606,
+            "1,1": -0.5457462833974087
+          }
+        },
+        "D2,D3": {
+          "pixelVarianceADU2": 736.2561799610681,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.047578524906683,
+            "0,2": -42.697853926139885,
+            "0,4": -19.1645270853953,
+            "1,0": -1.9346295355734897,
+            "1,1": -0.2568556506705849
+          }
+        },
+        "D2,D4": {
+          "pixelVarianceADU2": 735.3122249310154,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.113128677853176,
+            "0,2": -43.30241455806245,
+            "0,4": -19.31970580807305,
+            "1,0": -1.7662392627716117,
+            "1,1": 0.11179862323953091
+          }
+        },
+        "D2,D5": {
+          "pixelVarianceADU2": 736.0372229351821,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.05896828296216,
+            "0,2": -43.10617856836572,
+            "0,4": -19.078804570332725,
+            "1,0": -2.11595181617297,
+            "1,1": 0.08926257866837019
+          }
+        },
+        "D3,D4": {
+          "pixelVarianceADU2": 735.3258345059193,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.473776714227593,
+            "0,2": -42.65001954861993,
+            "0,4": -19.404005185861738,
+            "1,0": -2.4447465842351197,
+            "1,1": -0.27641528466745646
+          }
+        },
+        "D3,D5": {
+          "pixelVarianceADU2": 735.1264820221234,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.455243585755355,
+            "0,2": -42.90638312133938,
+            "0,4": -18.753297844894835,
+            "1,0": -1.4852838226446352,
+            "1,1": -0.0241972375145528
+          }
+        },
+        "D4,D5": {
+          "pixelVarianceADU2": 735.1323279361754,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.275375982771997,
+            "0,2": -43.25976065370057,
+            "0,4": -19.464387272198394,
+            "1,0": -1.507158248453202,
+            "1,1": 0.04500374056379741
+          }
+        }
+      },
+      "nominal": {
+        "pixelVarianceADU2": 735.4813038679079,
+        "lagExcessCovarianceADU2": {
+          "0,1": -20.271104209290094,
+          "0,2": -42.80593802637779,
+          "0,4": -19.41657570499263,
+          "1,0": -2.109732777630932,
+          "1,1": -0.06287896366382649
+        }
+      },
+      "flatComparisons": [
+        {
+          "flatInputRefs": [
+            "CAL-062",
+            "CAL-063"
+          ],
+          "q": 0.9994264558950888,
+          "byLag": {
+            "0,1": {
+              "flatCovarianceADU2": 1050.9293194258394,
+              "projectedDarkCovarianceADU2": -20.25948117108947,
+              "darkFractionOfFlat": -0.019277681949303647,
+              "projectedDarkMinMaxADU2": [
+                -20.439151586659534,
+                -20.06923231029283
+              ]
+            },
+            "0,2": {
+              "flatCovarianceADU2": -408.3552700658341,
+              "projectedDarkCovarianceADU2": -42.78139397353502,
+              "darkFractionOfFlat": 0.10476513249513812,
+              "projectedDarkMinMaxADU2": [
+                -43.28258887724296,
+                -42.64478784027129
+              ]
+            },
+            "0,4": {
+              "flatCovarianceADU2": -80.19361222379426,
+              "projectedDarkCovarianceADU2": -19.405442636028337,
+              "darkFractionOfFlat": 0.24198239857152293,
+              "projectedDarkMinMaxADU2": [
+                -19.54223559886814,
+                -19.025586684138904
+              ]
+            },
+            "1,0": {
+              "flatCovarianceADU2": 89.68759616982528,
+              "projectedDarkCovarianceADU2": -2.1085230998346787,
+              "darkFractionOfFlat": -0.023509640015796023,
+              "projectedDarkMinMaxADU2": [
+                -2.2983405763889717,
+                -1.5806471809886
+              ]
+            },
+            "1,1": {
+              "flatCovarianceADU2": 38.16424179649162,
+              "projectedDarkCovarianceADU2": -0.06284291014700102,
+              "darkFractionOfFlat": -0.0016466437478859614,
+              "projectedDarkMinMaxADU2": [
+                -0.41084507868520426,
+                0.16527227791430613
+              ]
+            }
+          }
+        },
+        {
+          "flatInputRefs": [
+            "CAL-064",
+            "CAL-060"
+          ],
+          "q": 1.0009748221722854,
+          "byLag": {
+            "0,1": {
+              "flatCovarianceADU2": 684.6374464422196,
+              "projectedDarkCovarianceADU2": -20.290874562724913,
+              "darkFractionOfFlat": -0.02963740103344957,
+              "projectedDarkMinMaxADU2": [
+                -20.470823389359587,
+                -20.100330898870645
+              ]
+            },
+            "0,2": {
+              "flatCovarianceADU2": -446.735914532613,
+              "projectedDarkCovarianceADU2": -42.84768654264769,
+              "darkFractionOfFlat": 0.09591278683621415,
+              "projectedDarkMinMaxADU2": [
+                -43.34965808065169,
+                -42.710868729242456
+              ]
+            },
+            "0,4": {
+              "flatCovarianceADU2": -225.14434754321366,
+              "projectedDarkCovarianceADU2": -19.435512639074677,
+              "darkFractionOfFlat": 0.08632467504139438,
+              "projectedDarkMinMaxADU2": [
+                -19.57251757156065,
+                -19.055068075534138
+              ]
+            },
+            "1,0": {
+              "flatCovarianceADU2": 186.26772537532827,
+              "projectedDarkCovarianceADU2": -2.111790394336768,
+              "darkFractionOfFlat": -0.011337392938478871,
+              "projectedDarkMinMaxADU2": [
+                -2.3019020054905805,
+                -1.5830964972159596
+              ]
+            },
+            "1,1": {
+              "flatCovarianceADU2": -50.245093383905484,
+              "projectedDarkCovarianceADU2": -0.06294028934803264,
+              "darkFractionOfFlat": 0.0012526653869886861,
+              "projectedDarkMinMaxADU2": [
+                -0.4114817100158755,
+                0.1655283781225607
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "filter": "Green",
+      "exposureSeconds": "2.725",
+      "maxNearestFlatToDarkSeconds": 184.548538,
+      "darkFiles": [
+        "2cc7b050621f773798ad2417c2b73149eabc1174c9bea2455f70c8455822b959",
+        "35fdff58aa03f97b2b547f58f9c0d850e11be5cc38922ed8e2697a287a878100",
+        "9a8b6b85a5cab3fc50235cac5111249a03665ad821894cf749c4b7144021d3f8",
+        "2d938b6302025bc2efe8637efe4d46f96c19f477d6c974ce1b5f45337b8b6304",
+        "5292075bfc49e01a43596f364e5f2cfc76a3f7c98e21b7ae816070e356cdf30f"
+      ],
+      "byDarkPair": {
+        "D1,D2": {
+          "pixelVarianceADU2": 735.1450371592044,
+          "lagExcessCovarianceADU2": {
+            "0,1": -19.971048330902995,
+            "0,2": -42.91958487205099,
+            "0,4": -19.221265642226246,
+            "1,0": -1.5661117978047698,
+            "1,1": 0.27577428732701126
+          }
+        },
+        "D1,D3": {
+          "pixelVarianceADU2": 735.4275267047068,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.1267386235745,
+            "0,2": -42.53321784418371,
+            "0,4": -19.561580824371966,
+            "1,0": -1.5301183965900926,
+            "1,1": -0.08253856555937418
+          }
+        },
+        "D1,D4": {
+          "pixelVarianceADU2": 735.5061744497343,
+          "lagExcessCovarianceADU2": {
+            "0,1": -19.67895107819658,
+            "0,2": -43.02096953327575,
+            "0,4": -18.76766951799964,
+            "1,0": -1.6907639927003015,
+            "1,1": 0.6503003164549607
+          }
+        },
+        "D1,D5": {
+          "pixelVarianceADU2": 734.5229453155551,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.006106121212397,
+            "0,2": -42.99543982199111,
+            "0,4": -19.12998066531238,
+            "1,0": -2.2491162587619042,
+            "1,1": 0.09917984571004275
+          }
+        },
+        "D2,D3": {
+          "pixelVarianceADU2": 734.5425096872804,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.263160917208992,
+            "0,2": -42.81536000328921,
+            "0,4": -19.40945084229135,
+            "1,0": -1.3954401267033383,
+            "1,1": 0.2597474195132053
+          }
+        },
+        "D2,D4": {
+          "pixelVarianceADU2": 735.2517825423005,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.036346203437706,
+            "0,2": -42.82125328804171,
+            "0,4": -18.90044815307666,
+            "1,0": -1.6480584902690871,
+            "1,1": 0.0636423652328351
+          }
+        },
+        "D2,D5": {
+          "pixelVarianceADU2": 735.3334254932489,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.11302904531412,
+            "0,2": -43.12102531151956,
+            "0,4": -19.114881330360056,
+            "1,0": -1.997119900970699,
+            "1,1": -0.1131651809293557
+          }
+        },
+        "D3,D4": {
+          "pixelVarianceADU2": 735.122087163722,
+          "lagExcessCovarianceADU2": {
+            "0,1": -19.794919480148334,
+            "0,2": -42.58415004106786,
+            "0,4": -18.927286055551736,
+            "1,0": -1.8574068337597516,
+            "1,1": 0.30006954380225487
+          }
+        },
+        "D3,D5": {
+          "pixelVarianceADU2": 734.8945953075308,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.16912617715134,
+            "0,2": -43.033142586686296,
+            "0,4": -19.470208936236215,
+            "1,0": -2.0590313576829717,
+            "1,1": -0.3216262818931302
+          }
+        },
+        "D4,D5": {
+          "pixelVarianceADU2": 735.1029933342359,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.405378718338117,
+            "0,2": -43.12854462542968,
+            "0,4": -18.838185980961757,
+            "1,0": -1.9024101244146394,
+            "1,1": 0.2168665481619999
+          }
+        }
+      },
+      "nominal": {
+        "pixelVarianceADU2": 735.1335621614633,
+        "lagExcessCovarianceADU2": {
+          "0,1": -19.882983905525663,
+          "0,2": -42.751867456559424,
+          "0,4": -19.07427584888899,
+          "1,0": -1.7117593157822606,
+          "1,1": 0.2879219155646331
+        }
+      },
+      "flatComparisons": [
+        {
+          "flatInputRefs": [
+            "CAL-069",
+            "CAL-065"
+          ],
+          "q": 1.000406624997619,
+          "byLag": {
+            "0,1": {
+              "flatCovarianceADU2": 877.5124707624467,
+              "projectedDarkCovarianceADU2": -19.891070467573844,
+              "darkFractionOfFlat": -0.022667564428219503,
+              "projectedDarkMinMaxADU2": [
+                -20.342539921263413,
+                -19.891070467573844
+              ]
+            },
+            "0,2": {
+              "flatCovarianceADU2": -254.8270531424545,
+              "projectedDarkCovarianceADU2": -42.76925496894216,
+              "darkFractionOfFlat": 0.16783639900679267,
+              "projectedDarkMinMaxADU2": [
+                -43.08851472738508,
+                -42.69459272513321
+              ]
+            },
+            "0,4": {
+              "flatCovarianceADU2": -187.40684299919187,
+              "projectedDarkCovarianceADU2": -19.082033503168102,
+              "darkFractionOfFlat": 0.10182143404043356,
+              "projectedDarkMinMaxADU2": [
+                -19.35360534896012,
+                -18.948978986166175
+              ]
+            },
+            "1,0": {
+              "flatCovarianceADU2": -17.646203469358454,
+              "projectedDarkCovarianceADU2": -1.7124555014244356,
+              "darkFractionOfFlat": 0.09704384880283225,
+              "projectedDarkMinMaxADU2": [
+                -2.054096623479311,
+                -1.5437296511444196
+              ]
+            },
+            "1,1": {
+              "flatCovarianceADU2": 109.97137928919071,
+              "projectedDarkCovarianceADU2": 0.2880390156159286,
+              "darkFractionOfFlat": 0.0026192179954247466,
+              "projectedDarkMinMaxADU2": [
+                -0.1290444203489124,
+                0.4552089296810265
+              ]
+            }
+          }
+        },
+        {
+          "flatInputRefs": [
+            "CAL-066",
+            "CAL-067"
+          ],
+          "q": 0.999250482237309,
+          "byLag": {
+            "0,1": {
+              "flatCovarianceADU2": 923.9085757830794,
+              "projectedDarkCovarianceADU2": -19.86808684081347,
+              "darkFractionOfFlat": -0.021504386214809,
+              "projectedDarkMinMaxADU2": [
+                -20.31903463301507,
+                -19.86808684081347
+              ]
+            },
+            "0,2": {
+              "flatCovarianceADU2": -521.781368704605,
+              "projectedDarkCovarianceADU2": -42.719836181017804,
+              "darkFractionOfFlat": 0.08187305784235982,
+              "projectedDarkMinMaxADU2": [
+                -43.03872704291795,
+                -42.64526020753541
+              ]
+            },
+            "0,4": {
+              "flatCovarianceADU2": -374.6095944207992,
+              "projectedDarkCovarianceADU2": -19.059984698073336,
+              "darkFractionOfFlat": 0.05087959566957391,
+              "projectedDarkMinMaxADU2": [
+                -19.331242749494532,
+                -18.927083922186675
+              ]
+            },
+            "1,0": {
+              "flatCovarianceADU2": -50.971764591931695,
+              "projectedDarkCovarianceADU2": -1.7104768025830308,
+              "darkFractionOfFlat": 0.03355733936772088,
+              "projectedDarkMinMaxADU2": [
+                -2.051723166997884,
+                -1.5419459107379558
+              ]
+            },
+            "1,1": {
+              "flatCovarianceADU2": 28.166160027199037,
+              "projectedDarkCovarianceADU2": 0.2877061938485866,
+              "darkFractionOfFlat": 0.010214604815521859,
+              "projectedDarkMinMaxADU2": [
+                -0.1288953127984845,
+                0.4546829473235242
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "filter": "L-Pro",
+      "exposureSeconds": "1.66636",
+      "maxNearestFlatToDarkSeconds": 238.657002,
+      "darkFiles": [
+        "843384dc4ebdd284362edfa7547c079906103d9e25024fc45826649e9e2a0379",
+        "42e2a666fd573c873f1c8162719ef042c61f446441faf5e748cbae3161b26f66",
+        "6d2d7f1fa967eae33478aa9bb5b37f9a8c2e9d7b5cdf2797907db05493693554",
+        "3eaa121edea17c622a1f0549281c8b47a4b088ea3a6852fedfa35e7f5c290f17",
+        "c0477ad4b9ba5c9d83693ba964f9d009c2e973647f987166cd9681f9034ebb0c"
+      ],
+      "byDarkPair": {
+        "D1,D2": {
+          "pixelVarianceADU2": 734.1908871563204,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.547287565342533,
+            "0,2": -42.86539026108497,
+            "0,4": -19.000541102727517,
+            "1,0": -1.6163515780701114,
+            "1,1": -0.4491993215925164
+          }
+        },
+        "D1,D3": {
+          "pixelVarianceADU2": 734.6753706751218,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.461440614350135,
+            "0,2": -42.82532705713328,
+            "0,4": -19.39474661094268,
+            "1,0": -1.9000892998286596,
+            "1,1": -0.0418076476809628
+          }
+        },
+        "D1,D4": {
+          "pixelVarianceADU2": 734.9161422873544,
+          "lagExcessCovarianceADU2": {
+            "0,1": -21.56703418293794,
+            "0,2": -42.88506010777433,
+            "0,4": -19.114798650127145,
+            "1,0": -1.39249941855694,
+            "1,1": -0.13359146066935948
+          }
+        },
+        "D1,D5": {
+          "pixelVarianceADU2": 735.3440629958667,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.311254606600144,
+            "0,2": -43.35804454257198,
+            "0,4": -18.42289311750876,
+            "1,0": -1.7809898503044763,
+            "1,1": -0.16227802457494725
+          }
+        },
+        "D2,D3": {
+          "pixelVarianceADU2": 734.9208142562976,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.579503008267316,
+            "0,2": -42.79689977710485,
+            "0,4": -19.11815125068465,
+            "1,0": -1.752296568283524,
+            "1,1": -0.4931220671830647
+          }
+        },
+        "D2,D4": {
+          "pixelVarianceADU2": 734.5379422106142,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.525262363705124,
+            "0,2": -42.767850947214065,
+            "0,4": -18.84967379854691,
+            "1,0": -1.8233534301005112,
+            "1,1": -0.5848928793253374
+          }
+        },
+        "D2,D5": {
+          "pixelVarianceADU2": 734.7137118605816,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.022670774394868,
+            "0,2": -43.04793699534,
+            "0,4": -18.85289009581409,
+            "1,0": -2.2807689642461786,
+            "1,1": -0.7640769581157301
+          }
+        },
+        "D3,D4": {
+          "pixelVarianceADU2": 735.7863705905345,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.755878687077356,
+            "0,2": -43.08427638534621,
+            "0,4": -19.26311050091887,
+            "1,0": -2.385097213789611,
+            "1,1": -0.12057026066574586
+          }
+        },
+        "D3,D5": {
+          "pixelVarianceADU2": 735.2847253233147,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.17304277544634,
+            "0,2": -42.98383838878112,
+            "0,4": -19.281968031235852,
+            "1,0": -2.177914846151624,
+            "1,1": 0.013643603304948062
+          }
+        },
+        "D4,D5": {
+          "pixelVarianceADU2": 735.4357892873279,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.865249552867503,
+            "0,2": -43.04260612973723,
+            "0,4": -18.902301507304355,
+            "1,0": -2.168277941275577,
+            "1,1": -0.05997937529985193
+          }
+        }
+      },
+      "nominal": {
+        "pixelVarianceADU2": 734.9886288734274,
+        "lagExcessCovarianceADU2": {
+          "0,1": -20.651583126209943,
+          "0,2": -42.97483332321559,
+          "0,4": -19.131825801823194,
+          "1,0": -2.0007243959298613,
+          "1,1": -0.2848847911291311
+        }
+      },
+      "flatComparisons": [
+        {
+          "flatInputRefs": [
+            "CAL-050",
+            "CAL-051"
+          ],
+          "q": 1.0000930052200607,
+          "byLag": {
+            "0,1": {
+              "flatCovarianceADU2": 844.3181940661235,
+              "projectedDarkCovarianceADU2": -20.653503920560997,
+              "darkFractionOfFlat": -0.024461753952140345,
+              "projectedDarkMinMaxADU2": [
+                -21.07522861072734,
+                -20.243938398763436
+              ]
+            },
+            "0,2": {
+              "flatCovarianceADU2": -322.2552270887849,
+              "projectedDarkCovarianceADU2": -42.97883039291142,
+              "darkFractionOfFlat": 0.13336891625056643,
+              "projectedDarkMinMaxADU2": [
+                -43.225180444430215,
+                -42.8005694934463
+              ]
+            },
+            "0,4": {
+              "flatCovarianceADU2": -159.75875793422063,
+              "projectedDarkCovarianceADU2": -19.133605244236925,
+              "darkFractionOfFlat": 0.11976561092265772,
+              "projectedDarkMinMaxADU2": [
+                -19.20016897358164,
+                -18.638016810273616
+              ]
+            },
+            "1,0": {
+              "flatCovarianceADU2": -39.82212607177546,
+              "projectedDarkCovarianceADU2": -2.0009104823956894,
+              "darkFractionOfFlat": 0.050246199281003864,
+              "projectedDarkMinMaxADU2": [
+                -2.333150074063128,
+                -1.5725442414422315
+              ]
+            },
+            "1,1": {
+              "flatCovarianceADU2": -39.55444434799483,
+              "projectedDarkCovarianceADU2": -0.2849112881339446,
+              "darkFractionOfFlat": 0.007203015813528622,
+              "projectedDarkMinMaxADU2": [
+                -0.44887595525816154,
+                -0.0508982450727569
+              ]
+            }
+          }
+        },
+        {
+          "flatInputRefs": [
+            "CAL-052",
+            "CAL-053"
+          ],
+          "q": 0.9997789410976767,
+          "byLag": {
+            "0,1": {
+              "flatCovarianceADU2": 967.8857725602127,
+              "projectedDarkCovarianceADU2": -20.647018414503677,
+              "darkFractionOfFlat": -0.021332081739241823,
+              "projectedDarkMinMaxADU2": [
+                -21.068610676872634,
+                -20.237581502344597
+              ]
+            },
+            "0,2": {
+              "flatCovarianceADU2": -245.3520216351592,
+              "projectedDarkCovarianceADU2": -42.96533440376005,
+              "darkFractionOfFlat": 0.17511709957560453,
+              "projectedDarkMinMaxADU2": [
+                -43.21160709771485,
+                -42.787129480856954
+              ]
+            },
+            "0,4": {
+              "flatCovarianceADU2": -37.599417952443225,
+              "projectedDarkCovarianceADU2": -19.127597008869834,
+              "darkFractionOfFlat": 0.5087205613944062,
+              "projectedDarkMinMaxADU2": [
+                -19.194139836217893,
+                -18.632164197013207
+              ]
+            },
+            "1,0": {
+              "flatCovarianceADU2": 0.13390795406067882,
+              "projectedDarkCovarianceADU2": -2.0002821668757838,
+              "darkFractionOfFlat": -14.937739740011107,
+              "projectedDarkMinMaxADU2": [
+                -2.3324174303918084,
+                -1.5720504392650076
+              ]
+            },
+            "1,1": {
+              "flatCovarianceADU2": -46.15355945211772,
+              "projectedDarkCovarianceADU2": -0.2848218217706535,
+              "darkFractionOfFlat": 0.006171177806256603,
+              "projectedDarkMinMaxADU2": [
+                -0.4487350015614906,
+                -0.050882262270129514
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "filter": "Red",
+      "exposureSeconds": "11.24528",
+      "maxNearestFlatToDarkSeconds": 93.646627,
+      "darkFiles": [
+        "0928dfc2482071067dc9803bc7836d77517abdca3880c4500fb896f607b07126",
+        "295b2eb46607f3d3a6abd942b3757039c9ba2f40d0207d0ffce3942ee478b350",
+        "0ac30a8254306537a5392d5f4664688179c66f40cdc80ac5ea890f7bfaf0fe8f",
+        "4f4bf12548681ab4d578c6edc0d154542870b5591ab78680786f07a551451a34",
+        "db18864b46c76323639c6ad2ac2f053e9ddcc8f4263277d1ff2ea07035ed7fba"
+      ],
+      "byDarkPair": {
+        "D1,D2": {
+          "pixelVarianceADU2": 735.1500607511505,
+          "lagExcessCovarianceADU2": {
+            "0,1": -20.389320804570225,
+            "0,2": -42.93855093385486,
+            "0,4": -19.086913260710094,
+            "1,0": -1.439306273536134,
+            "1,1": -0.9513276115942514
+          }
+        },
+        "D1,D3": {
+          "pixelVarianceADU2": 744.1179148888821,
+          "lagExcessCovarianceADU2": {
+            "0,1": -17.966417692290875,
+            "0,2": -42.25425637619422,
+            "0,4": -18.851118305610164,
+            "1,0": 1.340135590770975,
+            "1,1": 0.08548939706525435
+          }
+        },
+        "D1,D4": {
+          "pixelVarianceADU2": 749.1404146946195,
+          "lagExcessCovarianceADU2": {
+            "0,1": -18.810683567395202,
+            "0,2": -42.532851059515195,
+            "0,4": -18.955905044318197,
+            "1,0": -0.13136633433225126,
+            "1,1": -0.3517971871608288
+          }
+        },
+        "D1,D5": {
+          "pixelVarianceADU2": 810.63854627868,
+          "lagExcessCovarianceADU2": {
+            "0,1": -19.737701608663723,
+            "0,2": -42.84658942296206,
+            "0,4": -18.98192996499624,
+            "1,0": 30.208231185243115,
+            "1,1": -0.3712643652865971
+          }
+        },
+        "D2,D3": {
+          "pixelVarianceADU2": 742.5923582451496,
+          "lagExcessCovarianceADU2": {
+            "0,1": -18.285950735167877,
+            "0,2": -42.25413657348035,
+            "0,4": -19.661841310816193,
+            "1,0": 1.7512824007423633,
+            "1,1": 0.1708684155554086
+          }
+        },
+        "D2,D4": {
+          "pixelVarianceADU2": 746.5582566457524,
+          "lagExcessCovarianceADU2": {
+            "0,1": -18.874324957235512,
+            "0,2": -42.463063296651924,
+            "0,4": -19.211397629659775,
+            "1,0": 0.2988278056350565,
+            "1,1": 0.2649321509493414
+          }
+        },
+        "D2,D5": {
+          "pixelVarianceADU2": 808.4319326782315,
+          "lagExcessCovarianceADU2": {
+            "0,1": -19.908632256295988,
+            "0,2": -42.827995792868265,
+            "0,4": -19.53532598082585,
+            "1,0": 30.41719564188772,
+            "1,1": -0.6267308882102437
+          }
+        },
+        "D3,D4": {
+          "pixelVarianceADU2": 745.1081620128631,
+          "lagExcessCovarianceADU2": {
+            "0,1": -17.275061681415565,
+            "0,2": -42.50740440775017,
+            "0,4": -19.224513445329904,
+            "1,0": 2.479687521040147,
+            "1,1": 1.103371648852717
+          }
+        },
+        "D3,D5": {
+          "pixelVarianceADU2": 808.4517415952005,
+          "lagExcessCovarianceADU2": {
+            "0,1": -17.858086062391425,
+            "0,2": -42.18707478837713,
+            "0,4": -19.1433226733071,
+            "1,0": 32.61163056147825,
+            "1,1": 0.4455872809632793
+          }
+        },
+        "D4,D5": {
+          "pixelVarianceADU2": 810.8472597109709,
+          "lagExcessCovarianceADU2": {
+            "0,1": -17.86213779853914,
+            "0,2": -42.66263456715914,
+            "0,4": -19.099079804891684,
+            "1,0": 31.4394780985537,
+            "1,1": 0.33207851704902536
+          }
+        }
+      },
+      "nominal": {
+        "pixelVarianceADU2": 740.1291113820068,
+        "lagExcessCovarianceADU2": {
+          "0,1": -18.832191242992895,
+          "0,2": -42.72297767080252,
+          "0,4": -19.155713353019998,
+          "1,0": 0.5201906237520064,
+          "1,1": 0.0760220186292328
+        }
+      },
+      "flatComparisons": [
+        {
+          "flatInputRefs": [
+            "CAL-055",
+            "CAL-056"
+          ],
+          "q": 1.0004075396616614,
+          "byLag": {
+            "0,1": {
+              "flatCovarianceADU2": 844.8658913057335,
+              "projectedDarkCovarianceADU2": -18.83986767174632,
+              "darkFractionOfFlat": -0.022299240465998047,
+              "projectedDarkMinMaxADU2": [
+                -19.367549347989875,
+                -17.92158001178472
+              ]
+            },
+            "0,2": {
+              "flatCovarianceADU2": -412.4555189600867,
+              "projectedDarkCovarianceADU2": -42.74039252656691,
+              "darkFractionOfFlat": 0.10362424688685738,
+              "projectedDarkMinMaxADU2": [
+                -42.8180392439402,
+                -42.342321701687126
+              ]
+            },
+            "0,4": {
+              "flatCovarianceADU2": -312.2717341320486,
+              "projectedDarkCovarianceADU2": -19.163521656731344,
+              "darkFractionOfFlat": 0.061368095674736195,
+              "projectedDarkMinMaxADU2": [
+                -19.388360473629074,
+                -18.98283373647348
+              ]
+            },
+            "1,0": {
+              "flatCovarianceADU2": -116.62474816110479,
+              "projectedDarkCovarianceADU2": 0.5204026652616697,
+              "darkFractionOfFlat": -0.004462197547837688,
+              "projectedDarkMinMaxADU2": [
+                0.5204026652616697,
+                16.60214490345165
+              ]
+            },
+            "1,1": {
+              "flatCovarianceADU2": 17.65727226832616,
+              "projectedDarkCovarianceADU2": 0.07605300693017818,
+              "darkFractionOfFlat": 0.004307177562561746,
+              "projectedDarkMinMaxADU2": [
+                -0.4894634728165013,
+                0.36620285355904614
+              ]
+            }
+          }
+        },
+        {
+          "flatInputRefs": [
+            "CAL-057",
+            "CAL-058"
+          ],
+          "q": 0.9999369760815595,
+          "byLag": {
+            "0,1": {
+              "flatCovarianceADU2": 830.9059022641898,
+              "projectedDarkCovarianceADU2": -18.831004401908807,
+              "darkFractionOfFlat": -0.02266322137151147,
+              "projectedDarkMinMaxADU2": [
+                -19.35843782879274,
+                -17.913148753013342
+              ]
+            },
+            "0,2": {
+              "flatCovarianceADU2": -380.4721946942888,
+              "projectedDarkCovarianceADU2": -42.7202851861904,
+              "darkFractionOfFlat": 0.11228227918341405,
+              "projectedDarkMinMaxADU2": [
+                -42.79789537444257,
+                -42.322401634873096
+              ]
+            },
+            "0,4": {
+              "flatCovarianceADU2": -65.00967630036583,
+              "projectedDarkCovarianceADU2": -19.15450612294735,
+              "darkFractionOfFlat": 0.294640847532409,
+              "projectedDarkMinMaxADU2": [
+                -19.37923916377813,
+                -18.973903207840348
+              ]
+            },
+            "1,0": {
+              "flatCovarianceADU2": -18.493343763205793,
+              "projectedDarkCovarianceADU2": 0.5201578403336639,
+              "darkFractionOfFlat": -0.028126759930162854,
+              "projectedDarkMinMaxADU2": [
+                0.5201578403336639,
+                16.59433437671523
+              ]
+            },
+            "1,1": {
+              "flatCovarianceADU2": 60.63918648576529,
+              "projectedDarkCovarianceADU2": 0.0760172275747113,
+              "darkFractionOfFlat": 0.001253599066546777,
+              "projectedDarkMinMaxADU2": [
+                -0.4892332033204112,
+                0.3660305723751805
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "BKL046_F656N_SINGLE_MISSING_PIXEL_CALIBRATION_V1",
+  "control": "Four fixed 30 Dor UVIS2 exposures from v708, with v707 profile training on block 1 and score on block 2. NGC 6440 remains unused.",
+  "intervention": "Remove each aperture sample in turn after centering. Use only remaining samples and keep background propagated. The complete-stamp flux is a paired comparator.",
+  "strata": ["retained diagonal profile information below 0.8", "0.8 to below 0.95", "at least 0.95"],
+  "metrics": "Worst absolute log shift per paired source and exposure, median and P90 per stratum, nonpositive fits retained as failures, count above the nominal paired 1.96 sigma range. No universal mask threshold selected."
+}

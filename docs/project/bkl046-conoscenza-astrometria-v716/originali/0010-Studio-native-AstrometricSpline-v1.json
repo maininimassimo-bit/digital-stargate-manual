@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_SYNTHETIC_GEOMETRY_SELECTED_MODELS_NOT_SCIENTIFIC_WORKFLOW_VALIDATION",
+  "build": 1706,
+  "verification": "Verifica-AstrometricSpline-v1.json",
+  "archive": "Prove-AstrometricSpline-v1.zip",
+  "activatedInPortal": false,
+  "completeStudy": false,
+  "findings": [
+    "12 native fits: affine and analytic smooth distortion, dense/DDM/recursive thin-plate paths, smoothing0/.005,81 exact training points and64 held-out points per fit. Affine errors below1e-10pixel; distortion zero-smoothing training residual below1.5e-17deg coexists with held-out0.010885 equivalent pixel and inverse up to0.012813pixel.",
+    "Three distorted solutions at smoothing.005 saved toXISF and reopened with81 control points and native astrometric solution. Reconstructed script evaluations differ by less3e-14deg at64 points. This is finite-point reproducibility, not global equivalence.",
+    "Native ImageWindow coordinate conversions on those reopened files differ from script spline evaluation by about1.608e-5projection-degrees (0.01608 equivalentpixel). Max known-truth native forward error0.01971 equivalentpixel; inverse0.022015pixel. Internal approximation or generation differences are unresolved; hasAstrometricSolution does not prove agreement.",
+    "Outlier fixture uses289 regular control points and one injected (.020,-.015)projection-degree error at(64,64);256 independent midpoint queries. Dense andDDM with simplifiers false/true produce identical observed outputs, max error6.87025/6.55865 equivalentpixel respectively.",
+    "Recursive simplifier rejects3 points and reduces max error in this fixture from6.87025 to0.017723 equivalentpixel. It rejected more than the one injected bad point; no general outlier-selection correctness or best-engine claim.",
+    "All21 recorded cases finished without exception; every native run has terminalexit0 and completedreceipt. Source closure and generated XISF files archived; no real master or installed script modified."
+  ],
+  "limits": [
+    "Two deterministic coordinate maps, no stellar localization noise, uneven sampling, catalog uncertainty or physical flux/PSF/noise measurements.",
+    "Recursive objects exercised at81/289 points, below1600 maximum patch length; deep multilevel recursion not established.",
+    "No inference that dense/DDM simplification never works: only one289-point case at maxSplinePoints1000 and smoothing.005.",
+    "Native-core versus script discrepancy is measured, not causally explained. Missing local public PCL path was not used as an implementation source.",
+    "No calibrated threshold, universal model preference or scientific acceptance. Seven-family workflow campaign and broad semantic coverage remain incomplete."
+  ]
+}

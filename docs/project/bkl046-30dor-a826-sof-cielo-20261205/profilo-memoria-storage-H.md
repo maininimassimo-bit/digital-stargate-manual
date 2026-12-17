@@ -1,0 +1,5 @@
+## Scelta della memoria e spazio di lavoro su H
+
+Il launcher alternativo mantiene il disco di avvio locale e colloca su H i dischi dedicati di lavoro e swap da 18 e 48 GiB. La ricetta riceve gli stessi dispositivi guest e conserva i parametri del confronto completo. Il launcher richiede 66 GiB liberi su H e 2 GiB su C.
+
+La selezione sceglie la RAM guest più alta tra 4,5 e 7,5 GiB che lascia almeno 1 GiB di RAM fisica e 1,5 GiB di commit a Windows. I cinque test coprono profilo preferito, scelta ridotta, soglia minima e rifiuto con margine fisico o commit insufficiente. Con entrambi i lotti in corso il caso reale risultava rifiutato. La selezione va ripetuta a lotto del cielo terminato. Il profilo inferiore resta una configurazione per la prova controllata e la ricetta completa deve ancora misurarne picco e swap.

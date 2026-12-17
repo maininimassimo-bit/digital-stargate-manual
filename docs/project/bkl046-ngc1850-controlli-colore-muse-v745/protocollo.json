@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "BKL046-SPCC-NGC1850-MUSE-righe-v689/riscontro.json": "e5137ad1bc54d14526f775698bffe39ca45adb4286e2b63201cf56c97dc035a3",
+    "BKL046-SPCC-NGC1850-MUSE-cromatico-v693/riscontro.json": "128bceb72a8d27cc8169bc45caba6b754bc645a9220e745959aa426f2c212a05",
+    "BKL046-SPCC-NGC1850-MUSE-controlli-v688/controlli.json": "7ad7c3aa2587f9ab6ac4a2fe071d3f9919726d62086320259bb5204275674c8c"
+  },
+  "color": "F673N/F502N",
+  "method": [
+    "reproduce target v693 under equal log-weights",
+    "controls-only held-out contrasts versus their other four controls",
+    "symmetric rank across the six stars with matching leave-one-out normalization",
+    "sensitivity to each one-control drop"
+  ],
+  "scientificAdmission": false
+}

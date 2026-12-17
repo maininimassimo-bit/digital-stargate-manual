@@ -1,0 +1,50 @@
+{
+  "schema": "BKL046_ZTF_PAIRED_REGISTRATION_V1",
+  "fields": [
+    "Orion",
+    "M20"
+  ],
+  "shiftsPixels": [
+    [
+      0,
+      0
+    ],
+    [
+      0.02,
+      0
+    ],
+    [
+      -0.1,
+      0
+    ],
+    [
+      0,
+      0.1
+    ],
+    [
+      0.07,
+      -0.07
+    ]
+  ],
+  "injectionKernels": [
+    "bilinear",
+    "cubicKeys"
+  ],
+  "gains": [
+    0,
+    0.02
+  ],
+  "background": {
+    "amplitudeDn": 64,
+    "periodPixels": 64,
+    "orientation": "x",
+    "phaseDeg": 90
+  },
+  "mask": "Same frozen Gaia XP anchor positions. Fit a 25×25 patch exclusively where the original 5×5 stencil is finite and DQ contains only bits 1 and 11. Use exactly the same support for all models and cases.",
+  "models": [
+    "gain and quadratic background",
+    "gain, two central first derivatives and quadratic background",
+    "gain, two central first derivatives, three central second derivatives and quadratic background"
+  ],
+  "metrics": "P95 absolute gain error in percentage points and P95 absolute shift error in pixels. All cases declare identical WCS by construction: only the array samples are perturbed."
+}

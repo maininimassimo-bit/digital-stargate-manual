@@ -1,0 +1,35 @@
+{
+  "authorizationIssued": false,
+  "capsuleSha256": "9ef9b59c026b4b2f2c77ef7fad0ebdb0111955de694f56736871eafc997ef32b",
+  "componentCount": 20,
+  "dossierSha256": "4b8623c735ec82e06045a4218c69b4cef7a31ccf84b508c4dfe4ebe5e0140e84",
+  "productionSubjectFrozen": false,
+  "remainingGates": [
+    {
+      "evidenceRequired": "One exact production composition pinning closure guard, reconciliation, witnesses and authorized paths; lab-only programs are excluded from execution.",
+      "gate": "PRODUCTION_EXECUTOR_EXACT_SUBJECT",
+      "status": "MISSING"
+    },
+    {
+      "evidenceRequired": "Attested keys and fresh issuer SCM receipt for this operation under the verified process identity.",
+      "gate": "OPERATIONAL_TRUST_AND_ISSUER",
+      "status": "UNVERIFIED"
+    },
+    {
+      "evidenceRequired": "ARB signature on exact program subject and RQ signature binding that ARB receipt.",
+      "gate": "INDEPENDENT_APPROVALS",
+      "status": "ABSENT"
+    },
+    {
+      "evidenceRequired": "One explicit CLOSE mandate for the original instance and separate RECONCILE mandate binding the guarded attempt and same-handle zero exit.",
+      "gate": "ORIGINAL_CLOSE_AND_RECONCILE_MANDATES",
+      "status": "ABSENT"
+    },
+    {
+      "evidenceRequired": "Verified absence, original object identities, exclusive R4 lock, and administrative receipt read back without a fabricated ordinary release.",
+      "gate": "CANONICAL_DISPOSITION",
+      "status": "NOT_EXECUTED"
+    }
+  ],
+  "schema": "BKL046_MARS_V12_CONSOLIDATED_REVIEW_READBACK_V1"
+}

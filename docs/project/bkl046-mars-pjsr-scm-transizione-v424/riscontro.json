@@ -1,0 +1,91 @@
+{
+  "actualNtfsTreeExchange": true,
+  "admitted": false,
+  "cases": [
+    {
+      "mutations": [
+        "disable",
+        "exchangeTree",
+        "repoint",
+        "enableDemand"
+      ],
+      "outcome": "BOOTSTRAP_DEMAND_STOPPED",
+      "scenario": "success"
+    },
+    {
+      "mutations": [],
+      "outcome": "REFUSED_BEFORE_MUTATION",
+      "scenario": "wrongProbeReceipt"
+    },
+    {
+      "mutations": [],
+      "outcome": "REFUSED_BEFORE_MUTATION",
+      "scenario": "invalidStage"
+    },
+    {
+      "mutations": [
+        "disable"
+      ],
+      "outcome": "DISABLED",
+      "scenario": "lostDisableResponse"
+    },
+    {
+      "mutations": [
+        "disable"
+      ],
+      "outcome": "DISABLED",
+      "scenario": "racedServiceStart"
+    },
+    {
+      "mutations": [
+        "disable",
+        "exchangeTree"
+      ],
+      "outcome": "DISABLED",
+      "scenario": "betweenTreeRenames"
+    },
+    {
+      "mutations": [
+        "disable",
+        "exchangeTree",
+        "repoint"
+      ],
+      "outcome": "DISABLED",
+      "scenario": "lostRepointResponse"
+    },
+    {
+      "mutations": [
+        "disable",
+        "exchangeTree",
+        "repoint"
+      ],
+      "outcome": "DISABLED",
+      "scenario": "installedAclMismatch"
+    },
+    {
+      "mutations": [
+        "disable",
+        "exchangeTree",
+        "repoint",
+        "enableDemand",
+        "disable"
+      ],
+      "outcome": "DISABLED",
+      "scenario": "lostDemandResponse"
+    },
+    {
+      "mutations": [
+        "disable",
+        "exchangeTree",
+        "repoint"
+      ],
+      "outcome": "UNCONFIRMED",
+      "scenario": "unrecognizedConfiguration"
+    }
+  ],
+  "originalProbeTreePreserved": true,
+  "pixInsightStarted": false,
+  "productionServiceChanged": false,
+  "schema": "BKL046_MARS_PJSR_TRANSITION_FIXTURE_V1",
+  "scmMutatorSimulated": true
+}

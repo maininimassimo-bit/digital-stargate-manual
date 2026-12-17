@@ -1,0 +1,433 @@
+{
+  "BKL046": {
+    "a826CalibrationProvenance": {
+      "geometryTableInterpretationFieldsMatch": true,
+      "historicalGeometryDigestMatched": false,
+      "official2014GeometryCopiesWithSameDataBlocks": 3,
+      "scibasicHistoricalBlockDigestsMatched": [
+        "MASTER_BIAS",
+        "MASTER_FLAT",
+        "TRACE_TABLE",
+        "TWILIGHT_CUBE",
+        "WAVECAL_TABLE"
+      ],
+      "scientificEquivalenceVerified": false,
+      "scipostHistoricalBlockDigestsMatched": [
+        "LSF_PROFILE",
+        "STD_RESPONSE",
+        "STD_TELLURIC"
+      ],
+      "scipostHistoricalCubeHeaders": 5,
+      "skyHistoricalDigestMatched": false,
+      "skyLsfMatchesOfficialKit": true
+    },
+    "a826IdealLsfProjection": {
+      "candidateMinusScienceRangePercentagePoints": [
+        -6.183315073309631,
+        9.090304381807524
+      ],
+      "maxAbsoluteScienceReweightingPercentagePoints": 2.220446049250313e-14,
+      "medianCandidateMinusSciencePercentagePoints": 0.04432385705577524,
+      "scienceMedianFraction": 0.4626626412653505,
+      "slices": 1152
+    },
+    "a826Sky": {
+      "converged": true,
+      "historicalLsfIdentityProved": false,
+      "ifuCount": 24,
+      "posesWithVerifiedInputs": 4,
+      "productsVerified": 5,
+      "scientificEquivalenceVerified": false
+    },
+    "gaiaXpy": {
+      "formalCovarianceRank": 92,
+      "ngslRatios": 36,
+      "ngslRatiosAboveFormalScaleInAllTestedConvolutions": 19,
+      "ngslReferenceUncertaintyPropagated": false,
+      "numericalMethods": [
+        "eigvalsh",
+        "svd"
+      ],
+      "publicRatioReplayExact": true,
+      "samples": 343,
+      "strictHistoricalRankReplay": false,
+      "syntheticReplaysExact": 2,
+      "systematicCovariancePresent": false
+    },
+    "marsDecamControls": {
+      "actualMgcOutcomeVerified": false,
+      "orderedControlCount": 2,
+      "planSha256": "51a346d4322520a77f3a1b817d71077914f68610396d025af1c7590fc68a6b34"
+    },
+    "publicOriginalsV571": {
+      "manifestObjectRecords": 26,
+      "total": 32,
+      "verified": 20
+    },
+    "scientificClosure": false,
+    "demcelsSignedResidualTransfer": {
+      "30DoradusDistinctGaiaStars": 29,
+      "30DoradusSharedGaiaStars": 15,
+      "30DoradusTileHeldOutImprovement": {
+        "LMC_c45_T09": 0.7118781664481465,
+        "LMC_c47_T08": 0.3934892015025739
+      },
+      "n11DistinctGaiaStars": 5,
+      "n11PositiveTileMeasurements": 8,
+      "n11SingleTileChoices": 8,
+      "n11ChoicesImprovingHeldOutError": 0,
+      "commonPhysicalPsfVerified": false,
+      "publicReplayReports": 4,
+      "publicReplayFits": 14,
+      "sourceArchiveNeededForReplay": false,
+      "stellarFormulaScope": {
+        "dorTileMeasurements": 44,
+        "n11TileMeasurements": 8,
+        "n11DistinctStars": 5,
+        "formulaImprovementTransfersAcrossFields": false
+      }
+    },
+    "a826EffectiveFourPoseVerifier": {
+      "historicalParametersPerExposure": 25,
+      "syntheticFixtureVerified": true,
+      "realArchiveComparedInThisEvidence": false
+    },
+    "smp27DifferentialKernel": {
+      "stisDetectorPositionAngleDeg": 173.612,
+      "stisObservedCrossDispersionFwhmArcsec": [
+        0.38145089841682434,
+        0.410171960261288
+      ],
+      "differentialKernelFwhmArcsecByTile": {
+        "LMC_c35_T16": [
+          1.08
+        ],
+        "LMC_c37_T05": [
+          0.89,
+          0.9
+        ]
+      },
+      "transferredKernelsWorsenCoreAndWings": true,
+      "measurementsFromOneObject": true,
+      "twoDimensionalPsfQualified": false
+    },
+    "smp27StellarPsfControl": {
+      "pairedStars": 3,
+      "catalogSources": 299,
+      "candidateStars": 15,
+      "t16MinusT05Arcsec": [
+        0.02301397286963347,
+        0.16012666488198923
+      ],
+      "gaussianBothAxesFailedStars": 1,
+      "ccdInputFileLineCounts": [
+        8,
+        17
+      ],
+      "rawExposureOverlapDetermined": false,
+      "durationComparisonSeconds": [
+        30,
+        800
+      ],
+      "t800MinusT030Arcsec": [
+        -0.013528540568137348,
+        0.10238453660698066
+      ],
+      "widerInBothWindows": 2,
+      "narrowerInBothWindows": 1,
+      "durationCausalityEstablished": false
+    },
+    "ngc1850Source617IndependentReference": {
+      "gaiaId": "4661271076597871488",
+      "emmiHistoricalFramesVerified": 11,
+      "directEmmiImagesRegistered": 4,
+      "emmiHeldOutValidationCounts": [
+        43,
+        45,
+        45,
+        50
+      ],
+      "onSkySlitletAssignmentVerified": false,
+      "emmiForcedPhotometryControls": 14,
+      "emmiForcedPhotometryPassed": false,
+      "wfiFramesRegistered": 4,
+      "wfiForcedTraceDesigns": 24,
+      "wfiMinimumEmpiricalUpperTailRank": 0.47368421052631576,
+      "wfiReferenceResolutionNm": 4.4,
+      "haToNiiSeparationNm": [
+        1.4750999999999976,
+        2.064899999999966
+      ],
+      "independentSpectrumQualified": false,
+      "wfiCrowdingAndJointFit": {
+        "empiricalInjectionReportSha256": "73248c6ba4b78c016ba2fa32da74d382ea62816925615b5324dd3680c4fa7964",
+        "fixedNeighboursPerPose": 3,
+        "sharedAmplitudeRangeADU": [
+          -8758.9243156,
+          -422.775532
+        ],
+        "positiveSharedModels": 0,
+        "sharedModels": 18,
+        "positiveLeaveOnePoseOutModels": 0,
+        "leaveOnePoseOutModels": 72,
+        "positiveModelsByPose": [
+          0,
+          12,
+          0,
+          0
+        ],
+        "poseOrder": [
+          "WFI.2002-09-25T06:07:05.435",
+          "WFI.2002-09-25T05:14:19.947",
+          "WFI.2002-09-26T04:59:37.346",
+          "WFI.2002-09-26T05:11:18.137"
+        ],
+        "geometricVarianceInflationRange": [
+          1.3220963,
+          6.5854079
+        ],
+        "independentSpectrumQualified": false
+      },
+      "wfiSpatialControls": {
+        "controlsPerPose": 48,
+        "nonoverlappingWithinPose": true,
+        "exactSciencePositionReplayModels": 18,
+        "targetLowerRankNumeratorRange": [
+          1,
+          7
+        ],
+        "rankDenominator": 49,
+        "analyticalTemplateInjectionsADU": {
+          "0": {
+            "controlExceedanceCountRange": [
+              1,
+              1
+            ],
+            "targetExceedanceModels": 0
+          },
+          "2048": {
+            "controlExceedanceCountRange": [
+              1,
+              6
+            ],
+            "targetExceedanceModels": 0
+          },
+          "4096": {
+            "controlExceedanceCountRange": [
+              1,
+              44
+            ],
+            "targetExceedanceModels": 1
+          },
+          "8192": {
+            "controlExceedanceCountRange": [
+              44,
+              48
+            ],
+            "targetExceedanceModels": 8
+          },
+          "16384": {
+            "controlExceedanceCountRange": [
+              48,
+              48
+            ],
+            "targetExceedanceModels": 18
+          },
+          "32768": {
+            "controlExceedanceCountRange": [
+              48,
+              48
+            ],
+            "targetExceedanceModels": 18
+          }
+        },
+        "empiricalRanksInterpretedAsProbability": false,
+        "statisticalDetectionLimitQualified": false,
+        "independentSpectrumQualified": false
+      },
+      "saltAndHstBalmer": {
+        "saltFabryPerotRecords": 48,
+        "saltCandidateBothConventions": "P201301120117.fits",
+        "saltScienceFitsRead": false,
+        "hstF487NNetElectrons": 1050.979481548071,
+        "hstF487NDiagonalSNR": 31.166695951484925,
+        "correctedF487NContrastRange": [
+          -0.1887709107377665,
+          -0.04310590124874215
+        ],
+        "controlsWithNegativeFivePixelContrast": 9,
+        "controlMedianFivePixelContrast": -0.09844172309406818,
+        "scientificLineFluxQualified": false
+      },
+      "hstGrismAndMuseHbeta": {
+        "grism": {
+          "exposure": "ibch01vhq_flt.fits",
+          "hBetaSaturatedCorePixels": 9,
+          "corePixels": 15,
+          "hBetaOverlappingTraces": 3,
+          "hAlphaOverlappingTraces": 2,
+          "hBetaNearestTracePixels": 0.19479838651020906,
+          "independentSpectrumQualified": false
+        },
+        "muse": {
+          "earlier": {
+            "narrowResidualCount": 504,
+            "positiveNarrowResiduals": 0,
+            "narrowResidualRangeAngstrom": [
+              -0.9493822567794804,
+              -0.09619662963382256
+            ],
+            "projectedHstF487NContrastRange": [
+              -0.0948959530507227,
+              -0.0905242668489227
+            ],
+            "heldOutRegistrationMatches": 77,
+            "heldOutMedianArcsec": 0.09762985334375689
+          },
+          "later": {
+            "narrowResidualCount": 504,
+            "positiveNarrowResiduals": 0,
+            "narrowResidualRangeAngstrom": [
+              -0.714022301825275,
+              -0.22325277807783941
+            ],
+            "projectedHstF487NContrastRange": [
+              -0.09341300320399848,
+              -0.09071269110466967
+            ],
+            "heldOutRegistrationMatches": 86,
+            "heldOutMedianArcsec": 0.10746533822423131
+          }
+        },
+        "maxDeblendingShiftFraction": 0.007221472328333825,
+        "calibratedBalmerLineFluxQualified": false,
+        "variabilityQualified": false
+      }
+    },
+    "v600ReadbackStorage": {
+      "assetCount": 81,
+      "plannedBytes": 27582310714,
+      "largestAssetBytes": 1073741824,
+      "archiveVolumeHardLinkVerified": true,
+      "actualGitHubReadback": false
+    }
+  },
+  "BKL051": {
+    "candidateStageStorageObservation": {
+      "operation": "05664aa9514d4debb235d72284e00693",
+      "drive": "O:",
+      "observedFreeBytes": 5948092416,
+      "estimatedMinimumBytes": 3415130112,
+      "estimateSatisfied": true,
+      "boundedGraphicsPayloadBytes": 35127296,
+      "remainingAfterFlatEstimateAndGraphPayloadBytes": 2497835008,
+      "nativeScratchIncluded": false,
+      "nativeScratchMeasured": false,
+      "wholeTransportLogBoundVerified": false,
+      "openFileAllocationObserverCollaudedWithFixture": true
+    },
+    "canonicalAdmission": false,
+    "controlledProductionQualification": "PENDING",
+    "expiredQtWitnessRetained": true,
+    "historicalFlatPairs": 8,
+    "maxSpatialDarkAssignmentWidthPpm": 144.9326586203956,
+    "offlineCandidateRegressionCasesPassed": 16,
+    "qtTechnicalSubject": "3a8e3c275a9f63f0fbcda3f1952e90a6b3ccdd52ff916818edb814b871970fd3",
+    "qtWitnessSession": 2,
+    "temporaryStorageConfiguration": {
+      "observedUserTempDrive": "C:",
+      "configuredSwapDrive": "C:",
+      "observedFreeBytes": 41049202688,
+      "activeF06ProcessEnvironmentVerified": false
+    },
+    "volumeRecovery": {
+      "bytesReclaimed": 2552770560,
+      "archivalImageCompressed": true,
+      "sameDigestAsArchivedCopy": true,
+      "filesRemoved": 0,
+      "originalAclVerified": true
+    },
+    "qhy695aDriverQualification": {
+      "rejectedStableKernelPolicy": true,
+      "betaVersion": "26.05.12.1051",
+      "betaInfAcceptedBySetupApi": true,
+      "stableAndAlteredInfRejectedBySetupApi": true,
+      "betaCoreKernelFilesVerified": true,
+      "betaCoInstallerInCatalog": false,
+      "infVerifWhqlPassed": true,
+      "infVerifWindowsDriverIsolationPassed": false,
+      "cameraFirmwarePhaseObserved": false,
+      "cameraIoPhaseObserved": false,
+      "driverInstalled": false
+    },
+    "ascomNetFx3Prerequisites": {
+      "netFx3StateAtProbe": 2,
+      "netFx3InstallAttempted": false,
+      "connectorVariants": 3,
+      "clr2References": {
+        "mscorlib": "2.0.0.0",
+        "System.Windows.Forms": "2.0.0.0",
+        "ASCOM.DeviceInterfaces": "6.0.0.0",
+        "ASCOM.Utilities": "6.0.0.0",
+        "ASCOM.Exceptions": "6.0.0.0"
+      },
+      "comActivationVerified": false
+    }
+  },
+  "establishedScientificClosuresByTheseRecords": 0,
+  "evidence": [
+    {
+      "path": "docs/dsg-conoscenza-bkl046-bkl051-v56-20261205/conoscenza.json",
+      "gitBlob": "8b66d84383377b6570ba31c99a89c8affe37aa51",
+      "length": 12906,
+      "sha256": "9deea7f6aac0b95af1fab1b51ab52b1ae979d7b180f84bf5110a564c3cec61bb"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-hst-g280-617-20261205/riscontro.json",
+      "gitBlob": "8d0970e41d3fa8ff41b6f3ec85640bd4186208bf",
+      "length": 5038,
+      "sha256": "4367454e2789654fe5590e8b9526a227743dd205b03a766e08af0cd90f57b421"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-hst-g280-617-20261205/sovrapposizioni-v1.json",
+      "gitBlob": "fed12f16409b2a95edc97a5aa7f81d2479382c09",
+      "length": 6560,
+      "sha256": "492d5ef7ec2f926330d8bb06b755d074baa6f22c755c670fe29fba9ef20608d1"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-muse-hbeta-profili-617-20261205/riscontro.json",
+      "gitBlob": "f4cce3e5c5ea73851db029253f638acd4a2d045f",
+      "length": 239834,
+      "sha256": "d43b829331a2895fd759bcf5a00a3b919d785049a4c7b16a4ffc426edcf39f11"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-hbeta-muse-hst-proiezione-20261205/riscontro.json",
+      "gitBlob": "4a84f5a04a25825a511348b7bef45e0ff5691e1e",
+      "length": 661000,
+      "sha256": "815578e71f42a59bde84113e3c4edcd3c4ccfb9bdf6eec9ccf3af1c4f58336c6"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-muse-hbeta-separazione-hst-20261205/riscontro.json",
+      "gitBlob": "b01327c4cb5fd28d6f9c924c88110935fd632bf8",
+      "length": 211621,
+      "sha256": "4a21026fbb7c648aefc342064f5f04aef1dfd7c3e9781766247264fc30a54883"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-muse-hbeta-separazione-hst-20261205/proiezione.json",
+      "gitBlob": "14bb4d02e176506952ef41963a667037e3ac02b3",
+      "length": 268303,
+      "sha256": "d163c886f914b55f20b83a76663b9afaaf631dda217c0dc07650951c6437bad6"
+    },
+    {
+      "path": "docs/project/bkl046-ngc1850-muse-hbeta-residuo-stretto-20261205/riscontro-compatto.json",
+      "gitBlob": "0295ad523b84c786ca097ea519e96d635fab5e5f",
+      "length": 787961,
+      "sha256": "d5098e943f0c309b37a997550f141985b6b40c296a2ba44ed56cfd29591820c7"
+    }
+  ],
+  "inputHeadCommit": "38407420334d44b8b3c158879b6fa5b2e2d40b21",
+  "openAxes": 25,
+  "openFamilies": 7,
+  "openOwnerCriteria": 19,
+  "schema": "DSG_BKL046_BKL051_PUBLIC_KNOWLEDGE_V57"
+}

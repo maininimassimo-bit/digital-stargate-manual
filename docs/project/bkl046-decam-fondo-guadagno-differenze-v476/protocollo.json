@@ -1,0 +1,17 @@
+{
+  "schema": "BKL046_DIFFUSE_GAIN_SECOND_DIFFERENCE_CONTROL_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "codeSha256": "bd230e5e6e881e5c97522d6b0011bc2e4d71b252f4c81af28189207d55b01301",
+  "referenceSha256": "5dcb859aa3fe8d630d9715210ca1e8a266f6548f66eed229d4a8e3c89aead6db",
+  "protocolSha256": "0f7f8e7e500279642862708cc7eca05a719c1ac5dcbb0e903ed31a4108df6909",
+  "method": "Replay v307 before analyzing additional controls. Compare the original joint fit, a two-stage fit using only vertical second differences on fully valid training triples to estimate gain, and both fits when supplied with the exact unperturbed target as an oracle. Vertical second differences remove any additive plane and commute with the frozen gain depending on x only. Fit the additive plane on training residuals in original space, then score both terms and total on the unchanged withheld stripe. Retain all original support failures and flag reduced second-difference support or unstable rank.",
+  "support": "At least 50% of all possible vertical training triples, each of the three original samples valid. No extension into the withheld stripe. The v307 train and test mask is unchanged.",
+  "criterion": "For the mixed injection report counts for total relative RMSE <=5%, each component <=5%, and both component errors <=5%. Treat the exact-target oracle as a numerical positive control only.",
+  "scope": "Retrospective diagnostic on the same six exposures and known digital injections; no physical detector recovery, native confirmation or scientific closure.",
+  "sourceArchive": "BKL046-DECam-additivo-moltiplicativo-v307.zip",
+  "photometryArchive": "BKL046-DECam-controlli-fotometria-v1.zip",
+  "photometryCodeSha256": "2803d0e80166f278dbfbefc24b328e5fe1b4268df8293f9681cbabbfefecbffa",
+  "pairsSha256": "6fbe70add204ae59227ff40582a84be48b3d583bed6be35339dcbeba5e7e2853",
+  "fitsIndexSha256": "95ac803ca984ea42d420e1dadf9475bc6199c393c9c20e026ef64e295cfbe9c9",
+  "fitsFolder": "BKL046-DECam-controlli-indipendenti-FITS-v1"
+}

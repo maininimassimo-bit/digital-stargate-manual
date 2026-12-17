@@ -1,0 +1,82 @@
+{
+  "schema": "BKL051_QHY695A_KERNEL_POLICY_V1",
+  "windowsBuild": 26300,
+  "sdkVersion": "10.0.26100.9457",
+  "toolSha256": "0d0189af3356554a462c2a60d0d59f6006b68d743f5c0cc93c530b083706f075",
+  "catalogSha256": "d677f66d532256a9ec9ce3c9ec85f3ad201f5c5ed190405f3f489ed5f342a5df",
+  "catalogTests": [
+    {
+      "policy": "/pa",
+      "file": "QHY695A.inf",
+      "exit": 0,
+      "errors": []
+    },
+    {
+      "policy": "/pa",
+      "file": "x86_64\\QHY695A_FW.sys",
+      "exit": 1,
+      "errors": [
+        "SignTool Error: File not found in the specified catalog.",
+        "SignTool Error: File not valid: \\\\172.30.246.1\\DSG-K-Work$\\BKL051-QHY695A-pacchetto-driver-20261205\\ispezione-statica\\driver-windows10\\catalogo-695a\\app\\driver\\x86_64\\QHY695A_FW.sys"
+      ]
+    },
+    {
+      "policy": "/pa",
+      "file": "x86_64\\QHY695A_IO.sys",
+      "exit": 1,
+      "errors": [
+        "SignTool Error: File not found in the specified catalog.",
+        "SignTool Error: File not valid: \\\\172.30.246.1\\DSG-K-Work$\\BKL051-QHY695A-pacchetto-driver-20261205\\ispezione-statica\\driver-windows10\\catalogo-695a\\app\\driver\\x86_64\\QHY695A_IO.sys"
+      ]
+    },
+    {
+      "policy": "/kp",
+      "file": "QHY695A.inf",
+      "exit": 1,
+      "errors": [
+        "SignTool Error: The signing certificate is not valid for the requested usage.",
+        "SignTool Error: File not valid: \\\\172.30.246.1\\DSG-K-Work$\\BKL051-QHY695A-pacchetto-driver-20261205\\ispezione-statica\\driver-windows10\\catalogo-695a\\app\\driver\\QHY695A.inf"
+      ]
+    },
+    {
+      "policy": "/kp",
+      "file": "x86_64\\QHY695A_FW.sys",
+      "exit": 1,
+      "errors": [
+        "SignTool Error: File not found in the specified catalog.",
+        "SignTool Error: File not valid: \\\\172.30.246.1\\DSG-K-Work$\\BKL051-QHY695A-pacchetto-driver-20261205\\ispezione-statica\\driver-windows10\\catalogo-695a\\app\\driver\\x86_64\\QHY695A_FW.sys"
+      ]
+    },
+    {
+      "policy": "/kp",
+      "file": "x86_64\\QHY695A_IO.sys",
+      "exit": 1,
+      "errors": [
+        "SignTool Error: File not found in the specified catalog.",
+        "SignTool Error: File not valid: \\\\172.30.246.1\\DSG-K-Work$\\BKL051-QHY695A-pacchetto-driver-20261205\\ispezione-statica\\driver-windows10\\catalogo-695a\\app\\driver\\x86_64\\QHY695A_IO.sys"
+      ]
+    }
+  ],
+  "catalogKernelPolicyExit": 1,
+  "embeddedAmd64Tests": [
+    {
+      "file": "app\\driver\\x86_64\\QHY695A_FW.sys",
+      "sha256": "f6db209daa0e91cb2b4822ba2fb1b7394a416722830797857f7b1c522226b3d9",
+      "exit": 1,
+      "errors": [
+        "SignTool Error: The signing certificate is not valid for the requested usage."
+      ]
+    },
+    {
+      "file": "app\\driver\\x86_64\\QHY695A_IO.sys",
+      "sha256": "100adea7e26bda29fec1bd95f8e95554d74cdf2ed8fc1c49d75289836a0c9723",
+      "exit": 1,
+      "errors": [
+        "SignTool Error: The signing certificate is not valid for the requested usage."
+      ]
+    }
+  ],
+  "driverInstalled": false,
+  "pixInsightStarted": false,
+  "disposition": "REJECT_CANDIDATE_DRIVER"
+}

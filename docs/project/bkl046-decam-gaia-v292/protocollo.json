@@ -1,0 +1,16 @@
+{
+  "schema": "BKL046_DECAM_GAIA_CROSSMATCH_PILOT_PLAN_V1",
+  "matchedSampleSha256": "ac1600bc424e82650673dea5005c9831e799d4a2feaa51f57b1290754fde17b8",
+  "referenceAcquisitionSha256": "f9ee894ac95056b56e7c0aff87eef6af0eb04d4d194e4c0365c5b7704af30e0f",
+  "catalog": "gaiadr3.gaia_source",
+  "tap": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "boundingMarginDeg": 0.02,
+  "maxRows": 100000,
+  "matchingRadiusArcsec": 1.0,
+  "isolationRadiusArcsec": 2.0,
+  "controlOffsetArcsec": 20,
+  "controlPositionAnglesDeg": [0, 90, 180, 270],
+  "epoch": "First DECam exposure MJD-OBS in the field. Apply Gaia proper motion when available, otherwise leave the catalog coordinate and flag it.",
+  "flags": "Unique matches cannot reuse a Gaia source in the same field. A strict subset requires a five- or six-parameter solution with RUWE at most 1.4 and non-null G, BP, and RP.",
+  "scope": "Catalog association and selection pilot. No absolute calibration, XP synthesis, or scientific closure."
+}

@@ -1,0 +1,495 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_CFA_DRIZZLE_NUMERIC_DEVELOPMENT",
+  "verification": {
+    "file": "Verifica-CFA-drizzle-constant-v1.json",
+    "sha256": "55ef2730b7a43674397f34d5bd796fcb07906c883b6c224541600cc1ae018c3c"
+  },
+  "findings": [
+    "Explicit RGGB pattern alone does not replace a missing CFA source path: initial12 calls returnedfalse without products. All evidence retained.",
+    "Native Debayer with explicit cfaSourceFilePath, followed by StarAlignment, produced XDRZ CFASourceImage with pattern RGGB and original source path in all4 geometry fixtures. This fixture is point-sampled and used only to inspect metadata propagation.",
+    "Corrected controlled XDRZ uses the observed CFASourceImage element, three-channel reference geometry and unit normalization vectors; known shifts are constructed, not estimated.",
+    "12 corrected cases produced24 RGB image/weight products; all3 channels saved, finite and reopened exactly.144 checks passed.",
+    "Independent CFA-masked rectangle overlaps predict channel coverage exactly and weights within6e-8. Covered intensities equal channel constant times drop squared in these cases.",
+    "At scale2/drop1 four half-pixel shifts cover approximately53.93%R,86.69%G,56.25%B across the full field. Four mono-oriented shifts do not imply complete color coverage.",
+    "Per-channel and global maximum normalization predictions coincide in these fixtures; this test does not discriminate between those normalization implementations."
+  ],
+  "metrics": [
+    {
+      "id": "repeated_s2_d1",
+      "channel": "R",
+      "coveredPixels": 1024,
+      "totalPixels": 4096,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.125,
+        0.125
+      ]
+    },
+    {
+      "id": "repeated_s2_d1",
+      "channel": "G",
+      "coveredPixels": 2048,
+      "totalPixels": 4096,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "id": "repeated_s2_d1",
+      "channel": "B",
+      "coveredPixels": 1024,
+      "totalPixels": 4096,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "repeated_s2_d05",
+      "channel": "R",
+      "coveredPixels": 1024,
+      "totalPixels": 4096,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.03125,
+        0.03125
+      ]
+    },
+    {
+      "id": "repeated_s2_d05",
+      "channel": "G",
+      "coveredPixels": 2048,
+      "totalPixels": 4096,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.0625,
+        0.0625
+      ]
+    },
+    {
+      "id": "repeated_s2_d05",
+      "channel": "B",
+      "coveredPixels": 1024,
+      "totalPixels": 4096,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.125,
+        0.125
+      ]
+    },
+    {
+      "id": "repeated_s2_d025",
+      "channel": "R",
+      "coveredPixels": 1024,
+      "totalPixels": 4096,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.0078125,
+        0.0078125
+      ]
+    },
+    {
+      "id": "repeated_s2_d025",
+      "channel": "G",
+      "coveredPixels": 2048,
+      "totalPixels": 4096,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.015625,
+        0.015625
+      ]
+    },
+    {
+      "id": "repeated_s2_d025",
+      "channel": "B",
+      "coveredPixels": 1024,
+      "totalPixels": 4096,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.03125,
+        0.03125
+      ]
+    },
+    {
+      "id": "repeated_s3_d1",
+      "channel": "R",
+      "coveredPixels": 2304,
+      "totalPixels": 9216,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 5.960463955734241e-08,
+      "weightGlobalNormError": 5.960463955734241e-08,
+      "coveredIntensityRange": [
+        0.125,
+        0.125
+      ]
+    },
+    {
+      "id": "repeated_s3_d1",
+      "channel": "G",
+      "coveredPixels": 4608,
+      "totalPixels": 9216,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 5.960463955734241e-08,
+      "weightGlobalNormError": 5.960463955734241e-08,
+      "coveredIntensityRange": [
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "id": "repeated_s3_d1",
+      "channel": "B",
+      "coveredPixels": 2304,
+      "totalPixels": 9216,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 5.960463955734241e-08,
+      "weightGlobalNormError": 5.960463955734241e-08,
+      "coveredIntensityRange": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "repeated_s3_d05",
+      "channel": "R",
+      "coveredPixels": 2304,
+      "totalPixels": 9216,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 2.120525977034049e-14,
+      "weightGlobalNormError": 2.120525977034049e-14,
+      "coveredIntensityRange": [
+        0.03125,
+        0.03125
+      ]
+    },
+    {
+      "id": "repeated_s3_d05",
+      "channel": "G",
+      "coveredPixels": 4608,
+      "totalPixels": 9216,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 2.120525977034049e-14,
+      "weightGlobalNormError": 2.120525977034049e-14,
+      "coveredIntensityRange": [
+        0.0625,
+        0.0625
+      ]
+    },
+    {
+      "id": "repeated_s3_d05",
+      "channel": "B",
+      "coveredPixels": 2304,
+      "totalPixels": 9216,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 2.120525977034049e-14,
+      "weightGlobalNormError": 2.120525977034049e-14,
+      "coveredIntensityRange": [
+        0.125,
+        0.125
+      ]
+    },
+    {
+      "id": "repeated_s3_d025",
+      "channel": "R",
+      "coveredPixels": 256,
+      "totalPixels": 9216,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.0078125,
+        0.0078125
+      ]
+    },
+    {
+      "id": "repeated_s3_d025",
+      "channel": "G",
+      "coveredPixels": 512,
+      "totalPixels": 9216,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.015625,
+        0.015625
+      ]
+    },
+    {
+      "id": "repeated_s3_d025",
+      "channel": "B",
+      "coveredPixels": 256,
+      "totalPixels": 9216,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.03125,
+        0.03125
+      ]
+    },
+    {
+      "id": "dithered_s2_d1",
+      "channel": "R",
+      "coveredPixels": 2209,
+      "totalPixels": 4096,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.125,
+        0.125
+      ]
+    },
+    {
+      "id": "dithered_s2_d1",
+      "channel": "G",
+      "coveredPixels": 3551,
+      "totalPixels": 4096,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "id": "dithered_s2_d1",
+      "channel": "B",
+      "coveredPixels": 2304,
+      "totalPixels": 4096,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "dithered_s2_d05",
+      "channel": "R",
+      "coveredPixels": 2209,
+      "totalPixels": 4096,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.03125,
+        0.03125
+      ]
+    },
+    {
+      "id": "dithered_s2_d05",
+      "channel": "G",
+      "coveredPixels": 3551,
+      "totalPixels": 4096,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.0625,
+        0.0625
+      ]
+    },
+    {
+      "id": "dithered_s2_d05",
+      "channel": "B",
+      "coveredPixels": 2304,
+      "totalPixels": 4096,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.125,
+        0.125
+      ]
+    },
+    {
+      "id": "dithered_s2_d025",
+      "channel": "R",
+      "coveredPixels": 2209,
+      "totalPixels": 4096,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.0078125,
+        0.0078125
+      ]
+    },
+    {
+      "id": "dithered_s2_d025",
+      "channel": "G",
+      "coveredPixels": 3551,
+      "totalPixels": 4096,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.015625,
+        0.015625
+      ]
+    },
+    {
+      "id": "dithered_s2_d025",
+      "channel": "B",
+      "coveredPixels": 2304,
+      "totalPixels": 4096,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.03125,
+        0.03125
+      ]
+    },
+    {
+      "id": "dithered_s3_d1",
+      "channel": "R",
+      "coveredPixels": 6084,
+      "totalPixels": 9216,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 5.96046528800187e-08,
+      "weightGlobalNormError": 5.96046528800187e-08,
+      "coveredIntensityRange": [
+        0.125,
+        0.125
+      ]
+    },
+    {
+      "id": "dithered_s3_d1",
+      "channel": "G",
+      "coveredPixels": 8636,
+      "totalPixels": 9216,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 5.96046528800187e-08,
+      "weightGlobalNormError": 5.96046528800187e-08,
+      "coveredIntensityRange": [
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "id": "dithered_s3_d1",
+      "channel": "B",
+      "coveredPixels": 6400,
+      "totalPixels": 9216,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 5.96046528800187e-08,
+      "weightGlobalNormError": 5.96046528800187e-08,
+      "coveredIntensityRange": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "dithered_s3_d05",
+      "channel": "R",
+      "coveredPixels": 3969,
+      "totalPixels": 9216,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 2.120525977034049e-14,
+      "weightGlobalNormError": 2.120525977034049e-14,
+      "coveredIntensityRange": [
+        0.03125,
+        0.03125
+      ]
+    },
+    {
+      "id": "dithered_s3_d05",
+      "channel": "G",
+      "coveredPixels": 7103,
+      "totalPixels": 9216,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 2.120525977034049e-14,
+      "weightGlobalNormError": 2.120525977034049e-14,
+      "coveredIntensityRange": [
+        0.0625,
+        0.0625
+      ]
+    },
+    {
+      "id": "dithered_s3_d05",
+      "channel": "B",
+      "coveredPixels": 4096,
+      "totalPixels": 9216,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 2.120525977034049e-14,
+      "weightGlobalNormError": 2.120525977034049e-14,
+      "coveredIntensityRange": [
+        0.125,
+        0.125
+      ]
+    },
+    {
+      "id": "dithered_s3_d025",
+      "channel": "R",
+      "coveredPixels": 2209,
+      "totalPixels": 9216,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.0078125,
+        0.0078125
+      ]
+    },
+    {
+      "id": "dithered_s3_d025",
+      "channel": "G",
+      "coveredPixels": 4512,
+      "totalPixels": 9216,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.015625,
+        0.015625
+      ]
+    },
+    {
+      "id": "dithered_s3_d025",
+      "channel": "B",
+      "coveredPixels": 2304,
+      "totalPixels": 9216,
+      "intensityError": 0.0,
+      "weightPerChannelNormError": 0.0,
+      "weightGlobalNormError": 0.0,
+      "coveredIntensityRange": [
+        0.03125,
+        0.03125
+      ]
+    }
+  ],
+  "limitations": [
+    "Only RGGB, constant colors, square kernel, unit normalization and known translation; no CFA PSF, noise, raw metadata Auto selection, calibrated photometry or held-out validation.",
+    "Native metadata fixture proves recorded path propagation, not full scientific equivalence of Debayer/StarAlignment/CFA drizzle workflows.",
+    "Inherited template creation timestamp is historical; owned launchers and receipts carry experiment provenance."
+  ],
+  "archive": "Prove-CFA-drizzle-constant-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

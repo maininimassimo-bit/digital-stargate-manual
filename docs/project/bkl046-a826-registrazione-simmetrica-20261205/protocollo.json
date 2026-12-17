@@ -1,0 +1,11 @@
+{
+  "channels": [0,4],
+  "windowPixels": 2,
+  "stepPixels": 0.25,
+  "fitTiles": "zero-parity 32-pixel checkerboard on the common historical A826 WCS",
+  "holdoutTiles": "one-parity 32-pixel checkerboard",
+  "minimumPixelsPerSplit": 1000,
+  "metric": "Pearson correlation of signed log1p flux over the same six-neighbor-range-eroded support in both methods",
+  "methods": ["anchored reference resampling", "symmetric half-shifts"],
+  "limits": "Archival resampled cubes on two fixed wavelengths; diagnostic relative translation only."
+}

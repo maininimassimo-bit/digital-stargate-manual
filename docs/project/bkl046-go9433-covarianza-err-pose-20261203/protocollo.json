@@ -1,0 +1,56 @@
+{
+  "schema": "BKL046_GO9433_ACS_FLT_ERR_COVARIANCE_V1",
+  "templateSha256": "c8b6e1eb503f64f80cfe44921da747c36053b36fd1adebfb4dd6c5ba814ea61f",
+  "inputManifests": {
+    "bkl046-ngc104-go9433-fits-v756": "e8103c9c4ab3853cafda50e0d336be7c58e60b9cc0ab27c325caf0a208f0dc31",
+    "bkl046-ngc104-go9433-repeat-v763": "8897587526d724727d63845d8d83214304420c274e99a07bea9f43be7dd981f7"
+  },
+  "seconds": {
+    "j6mf01b0q": 10,
+    "j6mf01b1q": 340,
+    "j6mf01bbq": 340,
+    "j6mf01bdq": 340,
+    "j6mf95l3q": 10,
+    "j6mf95l4q": 340,
+    "j6mf95l8q": 340,
+    "j6mf95laq": 340
+  },
+  "samePointingLong": [
+    "j6mf01b1q_flt.fits",
+    "j6mf95l4q_flt.fits"
+  ],
+  "lags": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "tilePixels": 64,
+  "clipMad": [
+    4,
+    6
+  ],
+  "seed": 4662155977,
+  "pairing": "Within a visit and CCD use the 32 lowest-scatter detector windows from the short exposure and intersect with the admissible windows of each long exposure. Unresampled detector coordinates, not registration on sky. Report direct and offset comparisons separately.",
+  "limit": "Comparison on archival FLT in another field and filter, with possible stellar/background structure. No causal separation of exposure time, regime, photon shot noise, calibration, or detector read chain."
+}

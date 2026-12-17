@@ -1,0 +1,39 @@
+{
+  "date": "2026-10-13",
+  "status": "POSTHOC_PAIRED_METRIC_COMPARISON_NOT_SCIENTIFIC_ADMISSION",
+  "findings": [
+    "All16 original fields retained:eight high-flux detections analyzed and eight low-flux non-detections reported explicitly with missing position errors. No new calls or random fields.",
+    "Auto matches the minimum native MAD among the recorded candidate pool in8/8 detected fields,but minimum true-position error in2/8. Candidate oracle comparisons cannot become an operational decision rule without known source truth.",
+    "Auto selects Gaussian in5 cases and Moffat10 in3. Against Gaussian position error is smaller in2,equal in5,larger in1. Mean errors0.0442500563 versus0.0441750923pixel are descriptive;no population superiority claim.",
+    "All48 bookkeeping/finite-metric/order/identity checks pass;exact extracted analysis replay. Default and Gaussian outputs exactly match in the8 detected cases.",
+    "Native MAD reconstruction,broader phase/profile/noise calibration and independent verification remain open. A low fitting residual alone is insufficient to certify astrometric accuracy."
+  ],
+  "summary": {
+    "autoFunctions": {
+      "Moffat10": 3,
+      "Gaussian": 5
+    },
+    "autoMinimumMadCount": 8,
+    "autoMinimumPositionCount": 2,
+    "autoVersusGaussianPosition": {
+      "better": 2,
+      "equal": 5,
+      "worse": 1
+    },
+    "meanAutoPositionErrorPixels": 0.04425005625467633,
+    "meanGaussianPositionErrorPixels": 0.04417509233644006
+  },
+  "limitations": [
+    "Posthoc reuse of eight detected high-flux fields;all eight low-flux non-detections retained separately.",
+    "Candidate-position optimum is an oracle per-field comparison,not implementable with unknown astronomical truth.",
+    "Native MAD is not independently reconstructed here. MoffatA has its own internal candidates;recorded pool is not an exhaustive algorithm audit.",
+    "Gaussian generating irradiance is pixel integrated;fitted point-profile family need not match that sampling model exactly. No universal model winner or noise-robust scientific admission."
+  ],
+  "verification": {
+    "file": "Verifica-PSF-noise-selection-v1.json",
+    "sha256": "8e1065053ecdccadb3ba9bb8ed38f30cd6f1f6bd09de2ff1d610cea308ab81eb"
+  },
+  "archive": "Prove-PSF-noise-selection-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

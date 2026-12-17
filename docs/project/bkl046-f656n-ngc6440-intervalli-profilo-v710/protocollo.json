@@ -1,0 +1,21 @@
+{
+  "schema": "BKL046_F656N_PSF_EXTERNAL_V710",
+  "program": 13410,
+  "pairs": [
+    [
+      "icaj01ozq",
+      "icaj02ffq"
+    ],
+    [
+      "icaj03n0q",
+      "icaj04upq"
+    ]
+  ],
+  "catalogue": {
+    "ra": 267.22,
+    "dec": -20.36,
+    "radius": 0.065
+  },
+  "selection": "First four visits in time from census 13410, first F656N single calibrated exposure by root name per visit. Use v709 profile and zero-point splits, Gaia magnitude 14-20, RUWE <=1.4, no neighbor within 0.7 arcsec and 2.5 mag. Minimum 20 in each split. No retuning.",
+  "transfer": "Read both frozen models from v709 and report the diagonal, scalar and floor coverage, median interval half-width and interval score. Separate the two pairs. Temporal separation and common Gaia stars between verification pairs are reported."
+}

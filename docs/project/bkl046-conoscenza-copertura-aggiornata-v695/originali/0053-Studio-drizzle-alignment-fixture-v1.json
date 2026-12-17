@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-13",
+  "status": "DRIZZLE_PIPELINE_PREREQUISITE_NATIVE_GEOMETRY_DIAGNOSTIC",
+  "verification": {
+    "file": "Verifica-drizzle-alignment-fixture-v1.json",
+    "sha256": "4b5a488db81e08a529be0a43dd924123c80f047cbd0281a7def0e080e42aed0f"
+  },
+  "findings": [
+    "NativeStarAlignment generatesfourXDRZ1.1files withsource/registeredpaths,referencegeometry,origin andhomography. Registration-onlyfiles do not yetconstitutecompletedintegrationdata.",
+    "Referenceframe transform isidentity tonumericalprecision; otherknownhalf-pixelshifts showmappingresidualsabout.046-.058pixelRMS,upto.12421pixelmax at25knownsourcepositions. Successfulregistration doesnotestablishexactgeometry.",
+    "NativePJSRtypeofDrizzleData isundefined inisolatedprobe. No inventedJavaScriptserializer used; nativeStarAlignment producesactualformat.",
+    "Installeddocumentationdescribes StarAlignment followedbyImageIntegration updatingXDRZ, thenDrizzleIntegration consuming originalsourcepixels. Dependencypaths mustbe retained."
+  ],
+  "design": "Four256x256monochromepoint-sampledGaussianstarfields,25sources,sigma1.2,knownshifts(0,0),(.5,0),(0,.5),(.5,.5); deterministicbackgroundvariation. Geometryfixture not pixelintegratedphoton model.",
+  "nextRequirements": [
+    "Preserve registration-onlyXDRZ before integrationupdates.",
+    "Compare measuredregistrationtransform with separatelydeclaredknowntruthtransform withoutrelabellingoneasother.",
+    "Verify normalization/weight/rejectionfields andnativeoutput/weightmaps beforephotometricdrizzleclaims."
+  ],
+  "limits": [
+    "NoImageIntegration orDrizzleIntegration executed inthisincrement.",
+    "RegisteredXISF filesexist andhash recorded butnot independentlyreopened orpixelcomparedyet.",
+    "Matrixresidualmetric usesdeclaredorigin/convention; nofullregistrationalgorithm audit orcausaldiagnosis ofresidual.",
+    "Documentationformulas/images notvisuallyreviewed; HTMLtext inspection doesnotcalibratepublishedheuristics."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-drizzle-alignment-fixture-v1.zip"
+}

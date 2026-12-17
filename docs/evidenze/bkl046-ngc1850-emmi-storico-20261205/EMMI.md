@@ -1,0 +1,9 @@
+# BKL-046 · NGC 1850 · Spettroscopia storica NTT/EMMI
+
+Lettura di 42 header originali nel cono ESO di 15 arcmin. I 36 DIMD hanno fenditura da 1,00 o 1,10 arcsec. Dei sei RILD, tre hanno grism #3 e fenditura nominale di 1 arcsec, tre usano maschere MOS2 o MOS3 con grism #5. L'ampiezza spettrale effettiva di un'apertura MOS dipende dalla posizione dello slitlet. [Manuale storico EMMI](https://www.eso.org/sci/libraries/historicaldocuments/Users_Manuals/Users_Manual_1993_A1b.pdf#page=119)
+
+I grezzi etichettano RA e Dec come puntamento apparente del telescopio all'inizio. Per la posa lunga di fenditura con il centro apparente più vicino alla sorgente 617, la separazione scende da 31,69 arcsec trattando le coordinate come FK5 J2000 a 14,06 arcsec con la proiezione apparente in data. È una misura centro-sorgente, senza astrometria della fenditura e senza adeguamento per moto proprio o rifrazione atmosferica. Le aperture DIMD e RILD possono avere orientazioni nominali diverse. [Descrizione ESO delle ottiche](https://www.ls.eso.org/lasilla/sciops/ntt/emmi/emmiOpticalComponentsDetails.htm)
+
+La query MJD ha identificato sei calibrazioni contigue ai tre MOS. Tre illuminazioni hanno ruota del grism in posizione 9 e nessun identificativo del grism nell'header. Una posa He con grism #5 è associata temporalmente a MOS3. Questi sono candidati per la ricostruzione delle maschere e della dispersione. Il primo download FITS della serie è scaduto senza trasferire byte. La proiezione degli slitlet su Gaia richiede ancora gli originali bidimensionali e una registrazione astrometrica delle immagini di acquisizione. [Acquisizione EMMI MOS](https://www.ls.eso.org/lasilla/sciops/ntt/emmi/emmiMOS.html)
+
+Due repliche della proiezione hanno prodotto lo stesso rapporto. Gli header riletti sono archiviati su H:. Nessuno spettro è stato estratto.

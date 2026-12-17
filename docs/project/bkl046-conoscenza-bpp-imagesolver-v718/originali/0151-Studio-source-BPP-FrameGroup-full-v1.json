@@ -1,0 +1,33 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL2538LINE_SOURCE_READ_SELECTED_NATIVE_TESTS_REQUIRED",
+  "source": {
+    "relativePath": "src/scripts/BatchPreprocessing/BPP-FrameGroup.js",
+    "sha256": "6cffb0393606608e8eac19dbb026d3acd25752b28810feac413d990d4ed509f6",
+    "lineCount": 2538
+  },
+  "reviewedLines": [
+    1,
+    2538
+  ],
+  "findings": [
+    "Il costruttore filtra keyword per modo e inizializza proprietà mediante helper;lo stato hasMaster dei light al costruttore non è l’invariante successiva di append/remove.",
+    "Le impostazioni drizzle si sincronizzano sui canali associati. Disponibilità viene esclusa per alcuni gruppi virtuali e per frame CFA associati a SuperPixel. I setter mostrano controlli locali limitati;la validità completa dipende dai chiamanti.",
+    "generateID concatena proprietà e keyword senza ordinamento canonico o escaping dei delimitatori. Per POST con registrazione attiva la geometria diventa un asterisco. Ipotesi di identità/collisione da provare.",
+    "rejectionIsGood usa fileItems.length,mentre bestRejectionMethod usa activeFrames().length. AUTO viene accettato prima dei controlli espliciti. Le affermazioni comparative del commento sono risultati del fornitore non riprodotti qui.",
+    "I filtri sono disabilitati per default. I confronti sono strettamente minore/maggiore;valori mancanti,NaN o soglie NaN vengono saltati. Assenza di descriptor o filtro restituisce true.",
+    "Le formule personalizzate sostituiscono alcune misure mancanti/non valide con zero,poi richiedono un risultato numerico finito. applyCustomFormula può restituire true pur saltando frame senza descriptor.",
+    "La configurazione dei filtri viene copiata campo per campo. Default PSFSignalWeight usa la misura normalizzata,non quella grezza.",
+    "I riferimenti esistenti sono verificati mediante File.exists;identità/contenuto e correttezza scientifica richiedono verifiche altrove. Stime di spazio non sono misure della memoria reale."
+  ],
+  "vendorAssertionsNotValidated": [
+    "Il commento riporta confronto18.5x di campioni buoni respinti e andamento delle soglie GESD/linearfit su un dataset183x61Mpx;non è evidenza locale riprodotta.",
+    "Le descrizioni di maggiore risoluzione e LUT con errore trascurabile restano dichiarazioni del fornitore,non ammissione scientifica della combinazione testata."
+  ],
+  "limitations": [
+    "Lettura completa non equivale a verifica di tutti i metodi,default,GUI,FileItem/ActiveFrame,misure o effetti fisici.",
+    "Nuove ipotesi devono essere provate nel runtime e collegate a dati reali o a modelli fisici dichiarati.",
+    "Nessun file di immagini elaborato da questa lettura."
+  ],
+  "activatedInPortal": false
+}

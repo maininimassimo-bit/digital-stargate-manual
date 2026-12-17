@@ -1,0 +1,5 @@
+# BKL-046 — Originali LocalNormalization e consolidatore v1.146
+
+Due rapporti della capsula storica sono ripristinati con gli stessi byte. Il primo rileva la copertura di 61 parametri serializzabili di LocalNormalization su 33 configurazioni. Conserva le priorità residue e lo scope dell'audit. Il secondo documenta soltanto il parsing AST del consolidatore v1142, senza eseguirlo. [Impronte](impronte.json)
+
+I riferimenti assoluti in questi originali portano all'albero storico del progetto sul volume F:. La verifica ha esaminato anche i percorsi nelle liste serializzate del rapporto LocalNormalization. I riferimenti identificano parametri e immagini usati all'epoca. Le immagini e i file di configurazione puntati dai rapporti restano nella custodia originale. L'audit non aggiunge una prova nativa o scientifica.

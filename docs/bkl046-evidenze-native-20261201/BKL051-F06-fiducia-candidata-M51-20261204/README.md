@@ -1,0 +1,7 @@
+# BKL-051 F06 M51 · Verifica della fiducia per la candidata corrente
+
+Il verificatore lega la candidata corretta per ingresso sigillato e FD4 al materiale CAL-SERIES-04. Conserva la verifica dell’impronta attestata da una fonte indipendente e delle quattro chiavi pubbliche Ed25519 assegnate ad ARB, RQ, Owner e supervisore. La prova accetta chiavi di laboratorio e rifiuta i soggetti M51 superati e il precedente archivio, anche con una nuova impronta della dichiarazione di prova.
+
+Il collaudo ha completato 22 casi sui byte della candidata attuale. Due prove di ricongelamento hanno conservato inalterato il ledger di replica e mostrato che cambiare il trust cambia il soggetto. Il controllo Node rifiuta il soggetto precedente, il bootstrap precedente e il trust alternativo. Le due serie di rapporti coincidono. Le chiavi private di prova rimangono in memoria e non sono usate per firmare documenti di produzione.
+
+Per una verifica operativa occorrono il trust pubblico, la dichiarazione che lega i quattro ruoli alle chiavi e la relativa impronta ottenuta dal canale autenticato. La CLI verifica questi file e registra soltanto l’idoneità a un nuovo congelamento. Le impronte dei due wrapper d’ingresso sono nel rapporto del pacchetto loader e vanno provisionate separatamente con il descrittore. Seguono le revisioni sul soggetto operativo, il grant e l’ammissione R4.

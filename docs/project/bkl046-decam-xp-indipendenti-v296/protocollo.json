@@ -1,0 +1,8 @@
+{
+  "schema": "BKL046_DECAM_XP_EXTERNAL_FIELDS_V1",
+  "pairSha256": "6fbe70add204ae59227ff40582a84be48b3d583bed6be35339dcbeba5e7e2853",
+  "photometry": "Use the frozen independent Gaia source coordinates, measured at the epoch and CCD of each visit with the existing DECam aperture R5 and primary background estimator. Reject nonfinite or flagged samples and saturated aperture pixels.",
+  "selection": "All frozen pair members with Gaia XP continuous coefficients and valid apertures in all three visits. No color or residual rejection. Track reasons for each visit and require at least five complete sources per field.",
+  "estimator": "Use the frozen GaiaXPy/DES DR1 reference-atmosphere synthesis and its instrument-only sensitivity. Primary residual per visit is the observed minus synthetic magnitude corrected by the median across all other complete sources in the same visit, pooling detectors. Also report per-CCD residuals if at least five complete sources share that CCD.",
+  "limits": "Independent fields for qualitative transfer. Deliberate color and isolation selection. Pooled detector response, no absolute zero point or detector-specific calibration."
+}

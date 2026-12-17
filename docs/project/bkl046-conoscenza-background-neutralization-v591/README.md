@@ -1,0 +1,7 @@
+# BKL-046 · Risultati storici BackgroundNeutralization v591
+
+Sono ripristinati i byte originali di 12 rapporti del file di conoscenza v1.146 (ordinali 305–316, base zero). La verifica rilegge 40 esiti storici di PixInsight build 1706, ripercorre la catena dei protocolli e delle ricevute e ricalcola dai rapporti la compatibilità con le ipotesi sulle soglie. Il controllo riguarda i JSON archiviati. Le matrici di pixel e l'esecuzione nativa non sono state ripetute.
+
+Nel test con riferimento grigio di valore 0,25, le soglie che racchiudono strettamente 0,25 danno un fondo additivo stimato di 0,25. Quando il valore coincide con la soglia superiore o inferiore, la stima riportata è zero. Questo distingue il caso artificiale di uguaglianza superiore dall'ipotesi di soglia superiore inclusiva. L'appartenenza dei singoli pixel al campione resta da verificare direttamente. In quattro casi con zero campioni eleggibili secondo le soglie documentate, il processo ha restituito successo. Due modalità hanno comunque modificato i pixel.
+
+La compatibilità con la mediana riguarda sei casi di variazione della frazione alta. La media aritmetica è incompatibile in cinque di quei casi. Le evidenze sono circoscritte alla build e ai dati sintetici documentati. Restano aperti la verifica nativa su build 1719, l'effetto con altri campioni e la validazione scientifica. I rapporti originali trasferiti byte per byte e verificati nella sequenza salgono a 43 su 708.

@@ -1,0 +1,56 @@
+{
+  "schema": "BKL046_MARS_V12_RECOVERY_REVIEW_REQUEST_V1",
+  "host": "DSG-SHARED",
+  "operation": "BKL046_MARS_UI_QUALIFICATION_DSG_SHARED_1719_001",
+  "reservation": "fe07f35f-ab77-430a-87b7-a529f2187768",
+  "window": {
+    "pid": 12004,
+    "creationFiletime": "134407791390663560",
+    "hwnd": 66816,
+    "session": 2
+  },
+  "originalRecordSha256": {
+    "active.json": "dd924326222921e870ff0d2dfeb41d82f353358127f3f5000ea76c7ed24107a9",
+    "fe07f35f-ab77-430a-87b7-a529f2187768-acquired.json": "dd924326222921e870ff0d2dfeb41d82f353358127f3f5000ea76c7ed24107a9",
+    "fe07f35f-ab77-430a-87b7-a529f2187768-original.json": "628532c6a7483fdfb55b38693c9e7f45abee9bf153ff23a75f9068f45f143ad4"
+  },
+  "evidence": {
+    "liveReadback": {
+      "artifact": "BKL046-MARS-v12-riscontro-prova-20261203/riscontro.json",
+      "sha256": "7e1e1ddb0055e99556a5dd051b4d892345ac61b48b0e949b9639f3dd33fddc49"
+    },
+    "currentReadOnlyInspection": {
+      "artifact": "BKL046-MARS-v12-ispezione-recupero-20261203/riscontro.json",
+      "sha256": "8b44edf636907b0b59be52c1ed690a2e02bf9952f9795bac29356123a0fffa39"
+    },
+    "readOnlyInspector": {
+      "artifact": "BKL046-MARS-v12-ispezione-recupero-20261203/ispeziona.ps1",
+      "sha256": "617217dda3eb2356483ef5dd77a5b9259e953983d3cca375a1c57fb0ff6a635c"
+    },
+    "candidateClosePrimitive": {
+      "artifact": "BKL046-MARS-v12-chiusura-testimone-20261203/chiusura-naturale.ps1",
+      "sha256": "bf3bfbca11dd3678e87c86970e0b08fde9f9c5225b47d7056ed99c7a8605d9fa"
+    },
+    "closeFixtureReport": {
+      "artifact": "BKL046-MARS-v12-chiusura-testimone-20261203/riscontro.json",
+      "sha256": "0271213f390131d22f8f356f8bc2b4390eef787a3ed70d5ff23e04364cee73b0"
+    },
+    "reconciliationReplica": {
+      "artifact": "BKL046-MARS-v12-riconciliazione-replica-20261203/verifica.py",
+      "sha256": "cd38d63018c26956a8ce41fb5523fe98d6b0973bb1d56468f0ed9d6043a51691"
+    },
+    "reconciliationReplicaReport": {
+      "artifact": "BKL046-MARS-v12-riconciliazione-replica-20261203/riscontro.json",
+      "sha256": "5efb220664d9675ef721b10264fbf5d71c7ebc7cb980689d4bbc73fe9403ac2e"
+    }
+  },
+  "requestedActions": [
+    "REVIEW_SINGLE_ORDINARY_CLOSE",
+    "REVIEW_ADMINISTRATIVE_RECONCILIATION_AFTER_VERIFIED_EXIT"
+  ],
+  "prerequisiteForReconciliation": "Fresh same-handle zero exit, PixInsight absent, original records pinned under exclusive lock",
+  "approvalsPresent": false,
+  "authorizedByThisSubject": false,
+  "pixInsightInputSent": false,
+  "canonicalRegistryWritten": false
+}

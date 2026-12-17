@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-13",
+  "status": "NATIVE_LOCAL_CATALOG_TO_LOADSTARS_INTEGRATION",
+  "verification": {
+    "file": "Verifica-CSG-catalog-state-native-v1.json",
+    "sha256": "1def55d17ba7f6ebdf9b8bacbd4bbe2fdf10780b4f9a06c35d5d9cb88542646f"
+  },
+  "findings": [
+    "Native loadStars ignores false from reused CustomCatalog.Load and returns OLD_SOURCE from previous valid file after changing to header-only input.",
+    "Fresh catalog with header-only input has objectsnull and loadStars throws Catalog error; behavior depends on prior state.",
+    "Missing magnitude passes native local load and loadStars, remaining undefined in returned star. Rendering consequences not exercised."
+  ],
+  "scope": "Native exact CustomCatalog.Load and CatalogStarGenerator.loadStars; engineconstructor bypassed. Native Position calculations, controlled boundary predicate and constant pixeltransform(32,32); no full WCS or rendering validation.",
+  "failedProbe": "Initialv1 omitted AstronomicalCatalogs include; all4cases threw before tested method. Preserved with logs and source; correctedv2 uses explicit include and completes4cases.",
+  "remaining": [
+    "Fullrender impact, actual WCS and imagefootprint, caller state lifecycle and realisticcatalog evidence."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-CSG-catalog-state-native-v1.zip"
+}

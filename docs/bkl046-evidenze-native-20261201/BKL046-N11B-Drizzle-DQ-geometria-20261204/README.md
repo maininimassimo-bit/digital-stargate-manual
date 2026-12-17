@@ -1,0 +1,9 @@
+# Valutazione DQ con la geometria misurata
+
+Il valutatore ricava verso della matrice, origine e fase dai campioni del testimone frazionario. Applica la stessa geometria ai controlli con maschera XDRZ del testimone Orion. Le coppie di ricevute sono legate dalle impronte del protocollo, dal digest della cattura geometrica e dalle due impronte esterne passate al valutatore. Una corrispondenza numerica da sola non attesta la provenienza delle catture.
+
+Alle scale 1 e 2 i controlli senza rifiuto e con il bit riservato devono entrambi riprodurre il modello privo di maschera. Per il bit attivo sono confrontati il rifiuto alle coordinate del rivelatore, il rifiuto alle coordinate di riferimento e la maschera ignorata. Il risultato è utilizzabile per il modello scientifico N11B solo se entrambe le scale identificano le coordinate del rivelatore e il verso coincide con quello usato per preparare gli XDRZ.
+
+La griglia di campionamento DQ include entrambe le posizioni candidate anche alle traslazioni estreme. A scala 2 comprende gli indici x da 20 a 44 e y da 19 a 45. A scala 1 usa 8–24 su entrambi gli assi. Il collaudo ha verificato la separazione dei tre modelli su tutte le 245 geometrie ammesse e ha respinto otto catture o abbinamenti incoerenti. Due esecuzioni hanno prodotto il rapporto identico.
+
+Eseguire valuta.py con self-test, percorso del runtime NumPy e nuovo percorso del rapporto JSON. La modalità assess richiede inoltre i due file di cattura e le rispettive impronte attestate dal supervisore. La prova effettiva deve acquisire entrambe le ricevute sotto la stessa ammissione R4.

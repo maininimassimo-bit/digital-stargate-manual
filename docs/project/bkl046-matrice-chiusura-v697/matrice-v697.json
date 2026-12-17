@@ -1,0 +1,593 @@
+{
+  "schema": "BKL046-closure-evidence-overlay-v697",
+  "prior": {
+    "path": "docs/project/bkl046-riconciliazione-evidenze-v514/matrice-v514.json",
+    "archive": "BKL046-riconciliazione-evidenze-v514/matrice-v514.json",
+    "bytes": 36529,
+    "gitBlob": "48970e65efb9f0714795e7711fab38a906ec28d2",
+    "sha256": "58a1543c6d17c6c56340ba5e3219e666e1818f0ec7c08c2895475ce0f9d6861d"
+  },
+  "head": "fb9ffecf1d39a0d3cbe0eb3260351106c1ebdfcc",
+  "families": [
+    {
+      "family": "CFA_DITHER_DRIZZLE",
+      "status": "OPEN",
+      "axes": [
+        "CFA_DITHER_DRIZZLE/1",
+        "CFA_DITHER_DRIZZLE/2",
+        "CFA_DITHER_DRIZZLE/3",
+        "CFA_DITHER_DRIZZLE/4"
+      ],
+      "evidence": [
+        {
+          "path": "docs/project/bkl046-drizzle-pesi-contrasto-v654/README.md",
+          "archive": "BKL046-Drizzle-pesi-contrasto-v654/README.md",
+          "bytes": 1679,
+          "gitBlob": "dd78a5cbb745c37b5e0bbef4a0a6fec45e8d0f5b",
+          "sha256": "0d4ae1f88346f5d75c0836490147ba11aa6ce837253f4224601319b9cee6ada2"
+        },
+        {
+          "path": "docs/project/bkl046-conoscenza-drizzle-prove-v696/README.md",
+          "archive": "BKL046-conoscenza-Drizzle-prove-v696/README.md",
+          "bytes": 1623,
+          "gitBlob": "3be73b405c88c384911e83a2b4934840c6f8ad5c",
+          "sha256": "f4143d72287b61c4ef569218ba0d65cf222093c7098bda08237430b7882180d7"
+        }
+      ],
+      "offline": "Congelare una coorte fisica dither e misurare separatamente il termine di registrazione.",
+      "nextVerification": "Su campi indipendenti, separare geometria, pesi e rigetto stimati, e conservazione fotometrica. Confrontare a scala comune i casi discriminanti nella build 1719."
+    },
+    {
+      "family": "DIFFUSE_BACKGROUND",
+      "status": "OPEN",
+      "axes": [
+        "DIFFUSE_BACKGROUND/1",
+        "DIFFUSE_BACKGROUND/2",
+        "DIFFUSE_BACKGROUND/3"
+      ],
+      "evidence": [
+        {
+          "path": "docs/project/bkl046-bn-rilettura-nativa-v627/README.md",
+          "archive": "BKL046-BN-rilettura-nativa-v627/README.md",
+          "bytes": 944,
+          "gitBlob": "3d6187e287b61d3a83f6f2b66c0fe5458c3aec08",
+          "sha256": "8a82613e1c72b47f0ffbec6058629b362a027f0d32e994d05bde47f87018fa0f"
+        },
+        {
+          "path": "docs/project/bkl046-dbe-rilettura-nativa-v628/README.md",
+          "archive": "BKL046-DBE-rilettura-nativa-v628/README.md",
+          "bytes": 926,
+          "gitBlob": "5591e026c936054141afd3d9f09cf6c4720b668d",
+          "sha256": "b2e8415e1df28938cf0a1b77c790c87a5cc3c42cb6f06f726b25288d9fb897bf"
+        },
+        {
+          "path": "docs/project/bkl046-ln-precisione-consumatore-v653/README.md",
+          "archive": "BKL046-LN-precisione-consumatore-v653/README.md",
+          "bytes": 1479,
+          "gitBlob": "77983a166e4be9bc6b3bb73eea4e48d5a5652b7d",
+          "sha256": "826586cd2f70e8f5ef3f6545e96584549fc309e3a4150caf898fd57990132192"
+        }
+      ],
+      "offline": "Congelare campi riservati, maschere ed endpoint di flusso.",
+      "nextVerification": "Verificare il modello su campi estesi indipendenti con fondo e sorgente diffusa distinti. Replicare i rami nativi BN/DBE pertinenti nella build 1719."
+    },
+    {
+      "family": "FILTER_COLOR",
+      "status": "OPEN",
+      "axes": [
+        "FILTER_COLOR/1",
+        "FILTER_COLOR/2",
+        "FILTER_COLOR/3",
+        "FILTER_COLOR/4"
+      ],
+      "evidence": [
+        {
+          "path": "docs/project/bkl046-spcc-ngc1850-muse-cromatico-v693/README.md",
+          "archive": "BKL046-SPCC-NGC1850-MUSE-cromatico-v693/README.md",
+          "bytes": 2663,
+          "gitBlob": "15c9d10bba45807b523b49d60d976b8732a8395e",
+          "sha256": "83720c541e0ad1728b5b0c445dc3c039c9d8e0ad771c4278fe401bb09f947852"
+        },
+        {
+          "path": "docs/project/bkl046-conoscenza-spcc-ngc1850-v694/README.md",
+          "archive": "BKL046-conoscenza-SPCC-NGC1850-v694/README.md",
+          "bytes": 4432,
+          "gitBlob": "83fe5a662735d51aa8a9dbfa8a91c4b659756a8e",
+          "sha256": "28a9d2898dedd47efc5b252406746ee2c64a6d93d6ee1a2a65e0e1d18e83a01d"
+        }
+      ],
+      "offline": "Recuperare lo spettro 617 o un riferimento equivalente verificato, e calcolare l’incertezza cromatica con dipendenze esplicite.",
+      "nextVerification": "Separare risposta effettiva, covarianza del riferimento e dipendenza temporale. Confrontare rapporti su osservazioni indipendenti con SPCC nativo."
+    },
+    {
+      "family": "NOISE_FLUX",
+      "status": "OPEN",
+      "axes": [
+        "NOISE_FLUX/1",
+        "NOISE_FLUX/2",
+        "NOISE_FLUX/3"
+      ],
+      "evidence": [
+        {
+          "path": "docs/project/bkl046-conoscenza-covarianza-master-v583/README.md",
+          "archive": "BKL046-conoscenza-covarianza-master-v583/README.md",
+          "bytes": 1361,
+          "gitBlob": "319663c83065ba5a441cc5d261062ed5f5311092",
+          "sha256": "4d7120ffc3df5221add86ee16557bb0013c3cd14109e1a0a9e2a1e655955db45"
+        },
+        {
+          "path": "docs/project/bkl046-ln-precisione-consumatore-v653/README.md",
+          "archive": "BKL046-LN-precisione-consumatore-v653/README.md",
+          "bytes": 1479,
+          "gitBlob": "77983a166e4be9bc6b3bb73eea4e48d5a5652b7d",
+          "sha256": "826586cd2f70e8f5ef3f6545e96584549fc309e3a4150caf898fd57990132192"
+        }
+      ],
+      "offline": "Costruire il confronto con un riferimento fisico e uno stimatore disponibile senza verità sintetica.",
+      "nextVerification": "Con visite disgiunte verificare la copertura degli intervalli di flusso, includendo covarianza da acquisizione, registrazione e fondo."
+    },
+    {
+      "family": "PSF_PIXEL",
+      "status": "OPEN",
+      "axes": [
+        "PSF_PIXEL/1",
+        "PSF_PIXEL/2",
+        "PSF_PIXEL/3",
+        "PSF_PIXEL/4"
+      ],
+      "evidence": [
+        {
+          "path": "docs/project/bkl046-spcc-ngc1850-muse-psf-v685/README.md",
+          "archive": "BKL046-SPCC-NGC1850-MUSE-PSF-v685/README.md",
+          "bytes": 2247,
+          "gitBlob": "979f061c0ad54dd8f56bb56b2ddd7869ef392d56",
+          "sha256": "0c8e93393bac61d9c3667cdb5f9c229d5197f436e7262ae50cfd1ed83ae55f25"
+        },
+        {
+          "path": "docs/project/bkl046-spcc-ngc1850-muse-vicine-hst-v692/README.md",
+          "archive": "BKL046-SPCC-NGC1850-MUSE-vicine-HST-v692/README.md",
+          "bytes": 2043,
+          "gitBlob": "37c533a45214c20a601d37b38c0216d0bbe40e72",
+          "sha256": "b474f17afe55f35e213386b0bef1ed57ee2e9b0c48eb41269cc0b9c837f0187f"
+        }
+      ],
+      "offline": "Assegnare esposizioni distinte a calibrazione e verifica e selezionare un riferimento indipendente dal fit.",
+      "nextVerification": "Verificare profilo spaziale e cromatico, fase subpixel e morfologia, mantenendo contatori di sorgenti mancate, errori di posizione e incertezza fotometrica."
+    },
+    {
+      "family": "SATURATION_BLEND",
+      "status": "OPEN",
+      "axes": [
+        "SATURATION_BLEND/1",
+        "SATURATION_BLEND/2",
+        "SATURATION_BLEND/3",
+        "SATURATION_BLEND/4"
+      ],
+      "evidence": [
+        {
+          "path": "docs/project/bkl046-ln-rgb-saturazione-v650/README.md",
+          "archive": "BKL046-LN-RGB-saturazione-v650/README.md",
+          "bytes": 1631,
+          "gitBlob": "08ba27965755345128c29315800b95938cd288c7",
+          "sha256": "53b6986c8bf07bff74c8326423ee1f61e3762bbb51608cdbfc3badd95c00f8a7"
+        },
+        {
+          "path": "docs/project/bkl046-spcc-ngc1850-hst-vicine-v691/README.md",
+          "archive": "BKL046-SPCC-NGC1850-HST-vicine-v691/README.md",
+          "bytes": 2554,
+          "gitBlob": "718648a217a99dafc6fda9de30d6b7de9aaedd35",
+          "sha256": "bd45a7eda6aa42da9fcf05d13d39f0725659556056068120a2375c8d905f1640"
+        },
+        {
+          "path": "docs/project/bkl046-spcc-ngc1850-muse-vicine-hst-v692/README.md",
+          "archive": "BKL046-SPCC-NGC1850-MUSE-vicine-HST-v692/README.md",
+          "bytes": 2043,
+          "gitBlob": "37c533a45214c20a601d37b38c0216d0bbe40e72",
+          "sha256": "b474f17afe55f35e213386b0bef1ed57ee2e9b0c48eb41269cc0b9c837f0187f"
+        }
+      ],
+      "offline": "Definire esiti attesi da pose corte, maschere per canale e soglie congelate con controlli negativi.",
+      "nextVerification": "Con pose corte e lunghe e flag fisici, misurare recuperi, mancati recuperi e falsi sdoppiamenti su sorgenti tenute fuori dal fit."
+    },
+    {
+      "family": "VERSION_BACKEND",
+      "status": "OPEN",
+      "axes": [
+        "VERSION_BACKEND/1",
+        "VERSION_BACKEND/2",
+        "VERSION_BACKEND/3"
+      ],
+      "evidence": [
+        {
+          "path": "docs/project/bkl046-bn-rilettura-nativa-v627/README.md",
+          "archive": "BKL046-BN-rilettura-nativa-v627/README.md",
+          "bytes": 944,
+          "gitBlob": "3d6187e287b61d3a83f6f2b66c0fe5458c3aec08",
+          "sha256": "8a82613e1c72b47f0ffbec6058629b362a027f0d32e994d05bde47f87018fa0f"
+        },
+        {
+          "path": "docs/project/bkl046-dbe-rilettura-nativa-v628/README.md",
+          "archive": "BKL046-DBE-rilettura-nativa-v628/README.md",
+          "bytes": 926,
+          "gitBlob": "5591e026c936054141afd3d9f09cf6c4720b668d",
+          "sha256": "b2e8415e1df28938cf0a1b77c790c87a5cc3c42cb6f06f726b25288d9fb897bf"
+        },
+        {
+          "path": "docs/project/bkl046-bn-caricamento-provider-v647/README.md",
+          "archive": "BKL046-BN-caricamento-provider-v647/README.md",
+          "bytes": 1102,
+          "gitBlob": "550ee506b08273857321ef276650f3c16ec72bd9",
+          "sha256": "cb708fea7c670d12748c156fc1c1ba7a4bc28d9dc50d48315747bd14d658e5b8"
+        }
+      ],
+      "offline": "Verificare impronte, input e testimoni, e la loro idoneità per il piano adottato.",
+      "nextVerification": "Verificare bootstrap MARS, poi riconciliazione e ammissione canonica R4. Confrontare build con output nativi e originale grafico osservabili, custodia, uscita e lettura dei file immutabili."
+    }
+  ],
+  "openAxes": [
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "CFA_DITHER_DRIZZLE/1",
+      "inheritedNextAction": "Four-pattern native contracts and later scoped VNG reference/color evidence exist. Continue original scientific method comparisons, controls and uncertainty beyond this finite synthetic scope; do not repeat completed banks or infer universal photometric admission.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "CFA_DITHER_DRIZZLE/2",
+      "inheritedNextAction": "Actual registration uncertainty and applicable native matched-scale effects remain to reconcile. Bounded support and coherent stress already exist; do not repeat them merely to create labels.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "CFA_DITHER_DRIZZLE/3",
+      "inheritedNextAction": "H126: genuine complete independent stream34 review75322cd7 is APPROVED_COMPLETE_IMPLEMENTATION_NOT_EXECUTION, no blockers; STREAM-COMPLETE-01 resolved. Normalized review48312124 and actual incoming-origin/peer bytes installed; exact isolated read-only Scope checks34 sources,8 inputs, installed/runtime/registry/publisher/common approvals without Host/custodian/gate/native creation. Preserve rejected32 and historical unapproved34 snapshots with current correction links. Proceed only when fresh real8GiB physical/12GiB commit reserves, sole common gate admission and all ownership/input/UI/archive controls pass under the exact approved one-shot operatorV3/EntryV2/HostV2. No automatic retry, reserve relaxation or foreign-process stop. Current memory observation may block admission and is not a reservation or continuous bound. Native File/hash/close, original-native sampling, private-engine lifetime and failed File retention remain distinct actual-witness requirements; hash success alone cannot close them.456 scientific cases remain, all25 axes/final knowledge/full remote archive reconstruction open.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "CFA_DITHER_DRIZZLE/4",
+      "inheritedNextAction": "CompletedVariable15finite native controls do not cover all patterns, registration geometries or noise/weight domains. Review existing comparable-scale science before any new campaign.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "DIFFUSE_BACKGROUND/1",
+      "inheritedNextAction": "Preserve17nativecontrols and all false/undefined/over5percent outcomes. Use four evidenceboundprecautions, not universal degree/mask choice: absenceofgradient does not protectdiffusesignal; flux andL2 can disagree; nativeYnormalization andX-M differ; causalmodelresponse requiresactualbaseline. Complete original acceptedmembership, stochastic/physical/morphology/uncertainty domain without tuning on these alreadyseenprofiles.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "DIFFUSE_BACKGROUND/2",
+      "inheritedNextAction": "Preserve completed constant16andspatial16mono identitySquare controls and all80weightedgroups without repeats. Distinguish supplied normalization/masks from their real-data estimation; retain fixed support, original raw-versus-corrected controls, boundary semantics, deterministic rounding and aperture failures. Next reconcile CFA/Variable15/nonidentity/spatial-model uncertainty and empirical noise in original domains. No full workflow or physical calibration admission.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "DIFFUSE_BACKGROUND/3",
+      "inheritedNextAction": "Preserve17nativecontrols and all false/undefined/over5percent outcomes. Use four evidenceboundprecautions, not universal degree/mask choice: absenceofgradient does not protectdiffusesignal; flux andL2 can disagree; nativeYnormalization andX-M differ; causalmodelresponse requiresactualbaseline. Complete original acceptedmembership, stochastic/physical/morphology/uncertainty domain without tuning on these alreadyseenprofiles.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "FILTER_COLOR/1",
+      "inheritedNextAction": "Use existing observed nominal comparisons, retaining mismatches and support restrictions; verify original mapping/domain controls and reference-role independence before admission.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "FILTER_COLOR/2",
+      "inheritedNextAction": "Measured effective filter/QE bounds and applicable compiled/native comparisons remain distinct from nominal scenarios; observed spectra do not supply hardware response calibration.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "FILTER_COLOR/3",
+      "inheritedNextAction": "Use existing256field paired aperture PSF drift results and later real comparisons. Complete original profile/background/registration/response controls and uncertainty without treating oracle correction as operational recovery.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "FILTER_COLOR/4",
+      "inheritedNextAction": "Reconcile actual source identity, covariance/systematics, shared visits/calibration and spectral conventions in existing cohorts; do not declare all observed-reference evidence absent or independent.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "NOISE_FLUX/1",
+      "inheritedNextAction": "La campagna sintetica24 è riconciliata. Verificare separatamente applicabilità alla risposta fisica delle camere e ai processi nativi nel dominio finale, con riferimenti e incertezza.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "NOISE_FLUX/2",
+      "inheritedNextAction": "Usare i risultati completi degli strati sintetici di esposizione variabile entro il loro modello; completare la calibrazione locale e l’incertezza delle acquisizioni fisiche.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "NOISE_FLUX/3",
+      "inheritedNextAction": "H126: genuine complete independent stream34 review75322cd7 is APPROVED_COMPLETE_IMPLEMENTATION_NOT_EXECUTION, no blockers; STREAM-COMPLETE-01 resolved. Normalized review48312124 and actual incoming-origin/peer bytes installed; exact isolated read-only Scope checks34 sources,8 inputs, installed/runtime/registry/publisher/common approvals without Host/custodian/gate/native creation. Preserve rejected32 and historical unapproved34 snapshots with current correction links. Proceed only when fresh real8GiB physical/12GiB commit reserves, sole common gate admission and all ownership/input/UI/archive controls pass under the exact approved one-shot operatorV3/EntryV2/HostV2. No automatic retry, reserve relaxation or foreign-process stop. Current memory observation may block admission and is not a reservation or continuous bound. Native File/hash/close, original-native sampling, private-engine lifetime and failed File retention remain distinct actual-witness requirements; hash success alone cannot close them.456 scientific cases remain, all25 axes/final knowledge/full remote archive reconstruction open.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "PSF_PIXEL/1",
+      "inheritedNextAction": "Use completed full native Gaussian model-volume recount and retained configuration-specific failures; do not rerun. Continue original sampling/profile/spatial-chromatic measures, applicable controls and reference uncertainty without inferring aperture or physical validity from stored model volume.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "PSF_PIXEL/2",
+      "inheritedNextAction": "Use all24existing noiseless crossed structural scenes,96nativefit slots and768independently integer-adjudicated saved aperture endpoints plus explicit six-measure scope. Do not rerun or count variants as independent. Resolve original heldout sampling/orientation/domain uncertainty, operational reference widths, blind/missed-source and aperture/profile scope before admission.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "PSF_PIXEL/3",
+      "inheritedNextAction": "Use completed full native Gaussian model-volume recount and retained configuration-specific failures; do not rerun. Continue original sampling/profile/spatial-chromatic measures, applicable controls and reference uncertainty without inferring aperture or physical validity from stored model volume.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "PSF_PIXEL/4",
+      "inheritedNextAction": "H124: use exact common-center certificates and independent saved-source verification as a necessary finite-candidate compatibility diagnostic only. Common bias remains:23/35/21 defined compatible sets are not all accurate under their synthetic truth reference. Do not use geometric compatibility as scientific admission or operational measured-reference evidence. No new independent cases. Use existing80heldoutpoint+extendedtargets with8separatecalibrationfields and coarsepointingprior; retain13of64jointwithin outcomes and allcontrols/failures. Resolve full originalmorphology/misses/prior/uncertainty domain before scientificadmission. Exact finite-start supplement:13 passing overlap fits remain jointly within5percent at every recorded near start for fixed PSF; of8 point-only controls the single model has8 selected/all-near passes, while complex model has6 selected but3 all-near joint passes. Preserve counterexamples0080/0081/0084 and distinguish finite-start ambiguity from confidence coverage, global optimality, hidden-truth operational model choice and physical-domain validity. H114 current qualification: Combining all three saved PSF widths with recorded converged near starts reduces overlap stable joint passes from13 nominal to12 and point-only complex controls from3 nominal-all-near to2. Field0073 is an interaction counterexample: nominal-all-near and all-width-selected each pass, while their conjunction fails. This qualifies, without changing, the prior fixed-PSF result. H115 necessary truth-free flux diagnostic flags22/80 combined finite candidate sets; nonempty reference intervals do not imply accuracy or replace H114 joint flux/position truth checks. Preserve0073 false-negative and common-bias counterexample.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "SATURATION_BLEND/1",
+      "inheritedNextAction": "Keep acquired clipping/charge and detector/calibrator assumptions explicit. Full near-limit intended-domain response and applicable recovery uncertainty remain open.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "SATURATION_BLEND/2",
+      "inheritedNextAction": "H124: use exact common-center certificates and independent saved-source verification as a necessary finite-candidate compatibility diagnostic only. Common bias remains:23/35/21 defined compatible sets are not all accurate under their synthetic truth reference. Do not use geometric compatibility as scientific admission or operational measured-reference evidence. No new independent cases. Use existing heldout point+extended and close-pair evidence, retaining misses and priors. Resolve morphology/model-class, false structure, full original controls and uncertainty rather than declaring overlap evidence absent. Exact finite-start supplement:13 passing overlap fits remain jointly within5percent at every recorded near start for fixed PSF; of8 point-only controls the single model has8 selected/all-near passes, while complex model has6 selected but3 all-near joint passes. Preserve counterexamples0080/0081/0084 and distinguish finite-start ambiguity from confidence coverage, global optimality, hidden-truth operational model choice and physical-domain validity. H114 current qualification: Combining all three saved PSF widths with recorded converged near starts reduces overlap stable joint passes from13 nominal to12 and point-only complex controls from3 nominal-all-near to2. Field0073 is an interaction counterexample: nominal-all-near and all-width-selected each pass, while their conjunction fails. This qualifies, without changing, the prior fixed-PSF result. H115 necessary truth-free flux diagnostic flags22/80 combined finite candidate sets; nonempty reference intervals do not imply accuracy or replace H114 joint flux/position truth checks. Preserve0073 false-negative and common-bias counterexample.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "SATURATION_BLEND/3",
+      "inheritedNextAction": "Use existing RGB channel clipping lineage controls; values below1 in normalized products do not prove unsaturated acquisition. Physical response and applicable recovery remain separately scoped.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "SATURATION_BLEND/4",
+      "inheritedNextAction": "Use384paired flux comparisons and boundary decomposition without repeating fields. Adaptive masks, ringing, false/merged structures and representative independent-domain uncertainty remain open.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "VERSION_BACKEND/1",
+      "inheritedNextAction": "H126: genuine complete independent stream34 review75322cd7 is APPROVED_COMPLETE_IMPLEMENTATION_NOT_EXECUTION, no blockers; STREAM-COMPLETE-01 resolved. Normalized review48312124 and actual incoming-origin/peer bytes installed; exact isolated read-only Scope checks34 sources,8 inputs, installed/runtime/registry/publisher/common approvals without Host/custodian/gate/native creation. Preserve rejected32 and historical unapproved34 snapshots with current correction links. Proceed only when fresh real8GiB physical/12GiB commit reserves, sole common gate admission and all ownership/input/UI/archive controls pass under the exact approved one-shot operatorV3/EntryV2/HostV2. No automatic retry, reserve relaxation or foreign-process stop. Current memory observation may block admission and is not a reservation or continuous bound. Native File/hash/close, original-native sampling, private-engine lifetime and failed File retention remain distinct actual-witness requirements; hash success alone cannot close them.456 scientific cases remain, all25 axes/final knowledge/full remote archive reconstruction open.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "VERSION_BACKEND/2",
+      "inheritedNextAction": "H126: genuine complete independent stream34 review75322cd7 is APPROVED_COMPLETE_IMPLEMENTATION_NOT_EXECUTION, no blockers; STREAM-COMPLETE-01 resolved. Normalized review48312124 and actual incoming-origin/peer bytes installed; exact isolated read-only Scope checks34 sources,8 inputs, installed/runtime/registry/publisher/common approvals without Host/custodian/gate/native creation. Preserve rejected32 and historical unapproved34 snapshots with current correction links. Proceed only when fresh real8GiB physical/12GiB commit reserves, sole common gate admission and all ownership/input/UI/archive controls pass under the exact approved one-shot operatorV3/EntryV2/HostV2. No automatic retry, reserve relaxation or foreign-process stop. Current memory observation may block admission and is not a reservation or continuous bound. Native File/hash/close, original-native sampling, private-engine lifetime and failed File retention remain distinct actual-witness requirements; hash success alone cannot close them.456 scientific cases remain, all25 axes/final knowledge/full remote archive reconstruction open.",
+      "open": true
+    },
+    {
+      "closureCriterion": "Frozen domain,controls and endpoints;appropriate independent cases and uncertainty;reproducible native measurements with all failures retained;explicit scientific limits.",
+      "id": "VERSION_BACKEND/3",
+      "inheritedNextAction": "H126: genuine complete independent stream34 review75322cd7 is APPROVED_COMPLETE_IMPLEMENTATION_NOT_EXECUTION, no blockers; STREAM-COMPLETE-01 resolved. Normalized review48312124 and actual incoming-origin/peer bytes installed; exact isolated read-only Scope checks34 sources,8 inputs, installed/runtime/registry/publisher/common approvals without Host/custodian/gate/native creation. Preserve rejected32 and historical unapproved34 snapshots with current correction links. Proceed only when fresh real8GiB physical/12GiB commit reserves, sole common gate admission and all ownership/input/UI/archive controls pass under the exact approved one-shot operatorV3/EntryV2/HostV2. No automatic retry, reserve relaxation or foreign-process stop. Current memory observation may block admission and is not a reservation or continuous bound. Native File/hash/close, original-native sampling, private-engine lifetime and failed File retention remain distinct actual-witness requirements; hash success alone cannot close them.456 scientific cases remain, all25 axes/final knowledge/full remote archive reconstruction open. Independent IA confirmation population,estimands,blinded labels,configuration,multiplicity,budget and stopping still require a frozen protocol.",
+      "open": true
+    }
+  ],
+  "openOwnerCriteria": [
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_01",
+      "nextVerification": {
+        "evidenceNeeded": "Verificare la copertura del dominio riaperto sui requisiti autorevoli, includendo i casi privi di risultati.",
+        "responsibility": "studio",
+        "stage": "coperturaSemantica"
+      },
+      "remaining": "Completare le aree prive di risultati semantici e verificare la copertura del dominio riaperto.",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_02",
+      "nextVerification": {
+        "evidenceNeeded": "Collegare prerequisiti, parametri, maschere e decisioni dei workflow alle prove comportamentali per processo.",
+        "responsibility": "studio",
+        "stage": "coperturaSemantica"
+      },
+      "remaining": "Verificare per processo ingressi, parametri, ordine, diramazioni, maschere e decisioni con riferimenti comportamentali.",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_03",
+      "nextVerification": {
+        "evidenceNeeded": "Verificare evidenze e limiti a livello di criterio, senza trasferire le misure Roman ad altri domini.",
+        "responsibility": "studio",
+        "stage": "validazioneScientifica"
+      },
+      "remaining": "Agganciare a tutti i criteri sia l'evidenza pertinente sia i limiti. Sette famiglie e 25 assi restano aperti.",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_04",
+      "nextVerification": {
+        "evidenceNeeded": "Completare verifiche di versione, equivalenza dei domini e prove native con ricevute ammesse.",
+        "responsibility": "studio e revisori indipendenti",
+        "stage": "validazioneScientifica"
+      },
+      "remaining": "Verificare i vincoli di versione e il dominio di applicazione per tutte le famiglie, comprese le prove native richieste.",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_05",
+      "nextVerification": {
+        "evidenceNeeded": "Riconciliare successi, rifiuti e correzioni per criterio. Conservare anche i 1.920 confronti fuori gamma.",
+        "responsibility": "studio",
+        "stage": "validazioneScientifica"
+      },
+      "remaining": "Consolidare esiti positivi, negativi e correzioni per criterio. Le verifiche parziali restano tali.",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_06",
+      "nextVerification": {
+        "evidenceNeeded": "Verificare dipendenze e impronte a partire dalla destinazione effettiva approvata.",
+        "responsibility": "verifica VM dopo decisione di distribuzione",
+        "stage": "riletturaGitHub"
+      },
+      "remaining": "Verificare la risoluzione delle dipendenze e delle impronte anche dalla destinazione di consegna.",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_07",
+      "nextVerification": {
+        "evidenceNeeded": "Accettare il file finale dopo il riscontro integrale dei criteri applicabili.",
+        "responsibility": "studio e Owner",
+        "stage": "baselineFinale"
+      },
+      "remaining": "Costruire la baseline finale soltanto quando supera i criteri. L'indice rimane intermedio.",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_08",
+      "nextVerification": {
+        "evidenceNeeded": "Rileggere la logica utilizzabile nella conoscenza consolidata e valutarla sull’intero dominio.",
+        "responsibility": "studio",
+        "stage": "coperturaSemantica"
+      },
+      "remaining": "Verificare che la conoscenza consolidata contenga la logica utilizzabile oltre ai riferimenti.",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_09",
+      "nextVerification": {
+        "evidenceNeeded": "Conservare le decisioni aperte fino alle rispettive evidenze di accettazione.",
+        "responsibility": "studio e Owner",
+        "stage": "baselineFinale"
+      },
+      "remaining": "Accettare la baseline finale solo a valle del riscontro dei criteri ancora aperti.",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_CONSOLIDATED_KNOWLEDGE_FILE_10",
+      "nextVerification": {
+        "evidenceNeeded": "Verificare storico e vincoli operativi nel file finale e nella copia di destinazione.",
+        "responsibility": "verifica VM dopo decisione di distribuzione",
+        "stage": "riletturaGitHub"
+      },
+      "remaining": "Verificare i vincoli e la conservazione su tutta la baseline finale e sullo storico consegnato.",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_01",
+      "nextVerification": {
+        "evidenceNeeded": "Ricostruire il file finale e tutte le versioni storiche a partire dagli asset effettivi.",
+        "responsibility": "verifica VM dopo decisione di distribuzione",
+        "stage": "riletturaGitHub"
+      },
+      "remaining": "Trasferire la baseline finale e verificare il recupero delle versioni storiche dalla destinazione autorizzata.",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_02",
+      "nextVerification": {
+        "evidenceNeeded": "Verificare copertura di documenti, protocolli, script e logica per byte e dipendenze sulla destinazione.",
+        "responsibility": "verifica VM dopo decisione di distribuzione",
+        "stage": "riletturaGitHub"
+      },
+      "remaining": "Rileggere da GitHub i contenuti effettivi della documentazione, dei protocolli e degli script con la loro logica.",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_03",
+      "nextVerification": {
+        "evidenceNeeded": "Verificare disponibilità remota di tutti gli esiti originali, inclusi rifiuti e correzioni.",
+        "responsibility": "verifica VM dopo decisione di distribuzione",
+        "stage": "riletturaGitHub"
+      },
+      "remaining": "Dimostrare disponibilità remota degli esiti originali, compresi rifiuti, fallimenti e correzioni.",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_04",
+      "nextVerification": {
+        "evidenceNeeded": "Riconciliare l’insieme effettivo degli artefatti consegnati e le dipendenze.",
+        "responsibility": "verifica VM dopo decisione di distribuzione",
+        "stage": "riletturaGitHub"
+      },
+      "remaining": "Completare il riscontro degli artefatti e delle dipendenze per la consegna effettiva.",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_05",
+      "nextVerification": {
+        "evidenceNeeded": "Verificare ID, dimensione, impronta e legami di ruolo, versione e dipendenze degli oggetti consegnati.",
+        "responsibility": "verifica VM dopo decisione di distribuzione",
+        "stage": "riletturaGitHub"
+      },
+      "remaining": "Verificare oggetto remoto, dimensione, SHA-256, versione, ruolo e dipendenze per gli artefatti consegnati.",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_06",
+      "nextVerification": {
+        "evidenceNeeded": "Identificare destinazione privata e perimetro approvato per il corpus, poi verificare la presenza dei byte remoti.",
+        "responsibility": "Owner per decisione, VM per verifica",
+        "stage": "decisioneDistribuzione"
+      },
+      "remaining": "Ottenere una decisione sulla destinazione e sul perimetro dei contenuti misti. Verificare i byte remoti.",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_07",
+      "nextVerification": {
+        "evidenceNeeded": "Riscaricare gli 81 asset dell’inventario intermedio autorizzato e ricostruire le parti usando gli stessi byte.",
+        "responsibility": "verifica VM dopo decisione di distribuzione",
+        "stage": "riletturaGitHub"
+      },
+      "remaining": "Riscaricare da remoto e verificare dimensioni e impronte, inclusa la ricostruzione degli archivi divisi.",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_08",
+      "nextVerification": {
+        "evidenceNeeded": "Riprodurre dalla destinazione effettiva i percorsi richiesti dai protocolli e recuperare lo storico.",
+        "responsibility": "verifica VM dopo decisione di distribuzione",
+        "stage": "riletturaGitHub"
+      },
+      "remaining": "Riprodurre da una copia nuova i protocolli richiesti e recuperare storico e dipendenze.",
+      "status": "NOT_YET_SATISFIED"
+    },
+    {
+      "id": "OWNER_FINAL_COMPLETE_GITHUB_TRANSFER_09",
+      "nextVerification": {
+        "evidenceNeeded": "Verificare la catena requisito, protocollo, prova, esito e decisione nell’intera baseline consegnata.",
+        "responsibility": "studio e verifica VM",
+        "stage": "coperturaSemantica"
+      },
+      "remaining": "Verificare il collegamento requisito, protocollo, prova, esito e decisione nell'intera baseline.",
+      "status": "NOT_YET_SATISFIED"
+    }
+  ],
+  "lastObservedBootstrap": {
+    "path": "docs/project/bkl046-mars-consenso-annullato-v508/riscontro.json",
+    "archive": "BKL046-MARS-consenso-annullato-v508/riscontro.json",
+    "bytes": 883,
+    "gitBlob": "a9aa6d4c4ca4e6e0f466c2127a16e40d74ca8061",
+    "sha256": "54236c6ad45f324da5ad11210d8d4d96c349b96238e6a96cdade02a254113d4b"
+  },
+  "scopeCounts": {
+    "criteria": 14521,
+    "ownerCriteriaOpen": 19,
+    "requirements": 4920,
+    "scientificAxesOpen": 25,
+    "scientificClosures": 0,
+    "scientificFamiliesOpen": 7
+  },
+  "historicalGitDelivery": {
+    "exact": 237,
+    "pending": 471,
+    "total": 708
+  },
+  "criteriaPromoted": 0,
+  "scientificClosures": 0
+}

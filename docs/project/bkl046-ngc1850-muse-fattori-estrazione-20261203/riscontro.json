@@ -1,0 +1,4655 @@
+{
+  "schema": "BKL046_NGC1850_MUSE_PAIRED_EXTRACTION_FACTORS_RESULT_V1",
+  "protocolSha256": "4f30a0e32299e4f05e7f394b2430ab2eb09e13293f231e63db662e3f367f5415",
+  "maxRelativeCountDrift": {
+    "new": 0.0,
+    "reference": 3.0326114952572425e-09
+  },
+  "reference": "ivo://eso.org/ID?ADP.2021-02-13T07:56:11.639",
+  "commonModels": [
+    "0.8/2.5/1",
+    "0.8/2.5/2",
+    "0.8/3.5/1",
+    "0.8/3.5/2",
+    "1.05/2.5/1",
+    "1.05/2.5/2",
+    "1.05/3.5/1",
+    "1.05/3.5/2",
+    "1.25/2.5/1",
+    "1.25/2.5/2",
+    "1.25/3.5/1",
+    "1.25/3.5/2"
+  ],
+  "rows": [
+    {
+      "product": "ivo://eso.org/ID?ADP.2021-01-20T02:40:44.824",
+      "midUtc": "2020-12-07T05:09:37.091",
+      "relativePairByModel": {
+        "0.8/2.5/1": -0.05599027920051858,
+        "0.8/2.5/2": -0.04825383650951064,
+        "0.8/3.5/1": -0.04743579898474182,
+        "0.8/3.5/2": -0.026543487228145146,
+        "1.05/2.5/1": -0.06320263100654432,
+        "1.05/2.5/2": -0.022560774015141668,
+        "1.05/3.5/1": -0.055150820703607106,
+        "1.05/3.5/2": -0.01433682762781752,
+        "1.25/2.5/1": -0.07072877314049875,
+        "1.25/2.5/2": -0.060743067171652565,
+        "1.25/3.5/1": -0.06600627145412419,
+        "1.25/3.5/2": -0.054595412786376245
+      },
+      "excluded": [],
+      "conditionalFactors": {
+        "radiusArcsec": [
+          {
+            "fromModel": "0.8/2.5/1",
+            "toModel": "1.05/2.5/1",
+            "logEffect": -0.00766945977399322
+          },
+          {
+            "fromModel": "0.8/2.5/2",
+            "toModel": "1.05/2.5/2",
+            "logEffect": 0.026637752772234992
+          },
+          {
+            "fromModel": "0.8/3.5/1",
+            "toModel": "1.05/3.5/1",
+            "logEffect": -0.008132191241720335
+          },
+          {
+            "fromModel": "0.8/3.5/2",
+            "toModel": "1.05/3.5/2",
+            "logEffect": 0.012461533265821745
+          },
+          {
+            "fromModel": "1.05/2.5/1",
+            "toModel": "1.25/2.5/1",
+            "logEffect": -0.008066351857218088
+          },
+          {
+            "fromModel": "1.05/2.5/2",
+            "toModel": "1.25/2.5/2",
+            "logEffect": -0.039847051355760894
+          },
+          {
+            "fromModel": "1.05/3.5/1",
+            "toModel": "1.25/3.5/1",
+            "logEffect": -0.011555592541047967
+          },
+          {
+            "fromModel": "1.05/3.5/2",
+            "toModel": "1.25/3.5/2",
+            "logEffect": -0.04170171558252999
+          }
+        ],
+        "moffatBeta": [
+          {
+            "fromModel": "0.8/2.5/1",
+            "toModel": "0.8/3.5/1",
+            "logEffect": 0.0090210438205311
+          },
+          {
+            "fromModel": "0.8/2.5/2",
+            "toModel": "0.8/3.5/2",
+            "logEffect": 0.022554788555612534
+          },
+          {
+            "fromModel": "1.05/2.5/1",
+            "toModel": "1.05/3.5/1",
+            "logEffect": 0.008558312352803986
+          },
+          {
+            "fromModel": "1.05/2.5/2",
+            "toModel": "1.05/3.5/2",
+            "logEffect": 0.008378569049199288
+          },
+          {
+            "fromModel": "1.25/2.5/1",
+            "toModel": "1.25/3.5/1",
+            "logEffect": 0.005069071668974107
+          },
+          {
+            "fromModel": "1.25/2.5/2",
+            "toModel": "1.25/3.5/2",
+            "logEffect": 0.00652390482243019
+          }
+        ],
+        "backgroundDegree": [
+          {
+            "fromModel": "0.8/2.5/1",
+            "toModel": "0.8/2.5/2",
+            "logEffect": 0.008161900699394847
+          },
+          {
+            "fromModel": "0.8/3.5/1",
+            "toModel": "0.8/3.5/2",
+            "logEffect": 0.02169564543447628
+          },
+          {
+            "fromModel": "1.05/2.5/1",
+            "toModel": "1.05/2.5/2",
+            "logEffect": 0.04246911324562306
+          },
+          {
+            "fromModel": "1.05/3.5/1",
+            "toModel": "1.05/3.5/2",
+            "logEffect": 0.04228936994201836
+          },
+          {
+            "fromModel": "1.25/2.5/1",
+            "toModel": "1.25/2.5/2",
+            "logEffect": 0.010688413747080253
+          },
+          {
+            "fromModel": "1.25/3.5/1",
+            "toModel": "1.25/3.5/2",
+            "logEffect": 0.012143246900536336
+          }
+        ]
+      },
+      "interactions": {
+        "radiusArcsec/moffatBeta": [
+          {
+            "lowerModel": "0.8/2.5/1",
+            "upperModel": "1.05/3.5/1",
+            "logInteraction": -0.00046273146772711493
+          },
+          {
+            "lowerModel": "0.8/2.5/2",
+            "upperModel": "1.05/3.5/2",
+            "logInteraction": -0.014176219506413248
+          },
+          {
+            "lowerModel": "1.05/2.5/1",
+            "upperModel": "1.25/3.5/1",
+            "logInteraction": -0.0034892406838298792
+          },
+          {
+            "lowerModel": "1.05/2.5/2",
+            "upperModel": "1.25/3.5/2",
+            "logInteraction": -0.0018546642267690955
+          }
+        ],
+        "radiusArcsec/backgroundDegree": [
+          {
+            "lowerModel": "0.8/2.5/1",
+            "upperModel": "1.05/2.5/2",
+            "logInteraction": 0.03430721254622822
+          },
+          {
+            "lowerModel": "0.8/3.5/1",
+            "upperModel": "1.05/3.5/2",
+            "logInteraction": 0.02059372450754208
+          },
+          {
+            "lowerModel": "1.05/2.5/1",
+            "upperModel": "1.25/2.5/2",
+            "logInteraction": -0.03178069949854281
+          },
+          {
+            "lowerModel": "1.05/3.5/1",
+            "upperModel": "1.25/3.5/2",
+            "logInteraction": -0.030146123041482023
+          }
+        ],
+        "moffatBeta/backgroundDegree": [
+          {
+            "lowerModel": "0.8/2.5/1",
+            "upperModel": "0.8/3.5/2",
+            "logInteraction": 0.01353374473508144
+          },
+          {
+            "lowerModel": "1.05/2.5/1",
+            "upperModel": "1.05/3.5/2",
+            "logInteraction": -0.00017974330360469304
+          },
+          {
+            "lowerModel": "1.25/2.5/1",
+            "upperModel": "1.25/3.5/2",
+            "logInteraction": 0.0014548331534560838
+          }
+        ]
+      }
+    },
+    {
+      "product": "ivo://eso.org/ID?ADP.2021-01-27T03:20:39.398",
+      "midUtc": "2020-12-18T06:20:16.255",
+      "relativePairByModel": {
+        "0.8/2.5/1": 0.12456432283514118,
+        "0.8/2.5/2": 0.04038631933576586,
+        "0.8/3.5/1": 0.12702609787774935,
+        "0.8/3.5/2": 0.07539045710871073,
+        "1.05/2.5/1": -0.028097296554811524,
+        "1.05/2.5/2": 0.06153082119150177,
+        "1.05/3.5/1": -0.020455723069171317,
+        "1.05/3.5/2": 0.06876311158642356,
+        "1.25/2.5/1": -0.04515387279828598,
+        "1.25/2.5/2": -0.017030920492514756,
+        "1.25/3.5/1": -0.03709962881685991,
+        "1.25/3.5/2": -0.007993178262152177
+      },
+      "excluded": [],
+      "conditionalFactors": {
+        "radiusArcsec": [
+          {
+            "fromModel": "0.8/2.5/1",
+            "toModel": "1.05/2.5/1",
+            "logEffect": -0.14589527092574772
+          },
+          {
+            "fromModel": "0.8/2.5/2",
+            "toModel": "1.05/2.5/2",
+            "logEffect": 0.02011993216888873
+          },
+          {
+            "fromModel": "0.8/3.5/1",
+            "toModel": "1.05/3.5/1",
+            "logEffect": -0.1402502307496411
+          },
+          {
+            "fromModel": "0.8/3.5/2",
+            "toModel": "1.05/3.5/2",
+            "logEffect": -0.006181802203154188
+          },
+          {
+            "fromModel": "1.05/2.5/1",
+            "toModel": "1.25/2.5/1",
+            "logEffect": -0.017705495963961877
+          },
+          {
+            "fromModel": "1.05/2.5/2",
+            "toModel": "1.25/2.5/2",
+            "logEffect": -0.0768896518085713
+          },
+          {
+            "fromModel": "1.05/3.5/1",
+            "toModel": "1.25/3.5/1",
+            "logEffect": -0.017137490236885412
+          },
+          {
+            "fromModel": "1.05/3.5/2",
+            "toModel": "1.25/3.5/2",
+            "logEffect": -0.07452730431366565
+          }
+        ],
+        "moffatBeta": [
+          {
+            "fromModel": "0.8/2.5/1",
+            "toModel": "0.8/3.5/1",
+            "logEffect": 0.002186699677621917
+          },
+          {
+            "fromModel": "0.8/2.5/2",
+            "toModel": "0.8/3.5/2",
+            "logEffect": 0.03309170646923705
+          },
+          {
+            "fromModel": "1.05/2.5/1",
+            "toModel": "1.05/3.5/1",
+            "logEffect": 0.00783173985372853
+          },
+          {
+            "fromModel": "1.05/2.5/2",
+            "toModel": "1.05/3.5/2",
+            "logEffect": 0.006789972097194133
+          },
+          {
+            "fromModel": "1.25/2.5/1",
+            "toModel": "1.25/3.5/1",
+            "logEffect": 0.008399745580804995
+          },
+          {
+            "fromModel": "1.25/2.5/2",
+            "toModel": "1.25/3.5/2",
+            "logEffect": 0.00915231959209978
+          }
+        ],
+        "backgroundDegree": [
+          {
+            "fromModel": "0.8/2.5/1",
+            "toModel": "0.8/2.5/2",
+            "logEffect": -0.07780358697901447
+          },
+          {
+            "fromModel": "0.8/3.5/1",
+            "toModel": "0.8/3.5/2",
+            "logEffect": -0.04689858018739934
+          },
+          {
+            "fromModel": "1.05/2.5/1",
+            "toModel": "1.05/2.5/2",
+            "logEffect": 0.08821161611562196
+          },
+          {
+            "fromModel": "1.05/3.5/1",
+            "toModel": "1.05/3.5/2",
+            "logEffect": 0.08716984835908756
+          },
+          {
+            "fromModel": "1.25/2.5/1",
+            "toModel": "1.25/2.5/2",
+            "logEffect": 0.029027460271012547
+          },
+          {
+            "fromModel": "1.25/3.5/1",
+            "toModel": "1.25/3.5/2",
+            "logEffect": 0.029780034282307334
+          }
+        ]
+      },
+      "interactions": {
+        "radiusArcsec/moffatBeta": [
+          {
+            "lowerModel": "0.8/2.5/1",
+            "upperModel": "1.05/3.5/1",
+            "logInteraction": 0.0056450401761066055
+          },
+          {
+            "lowerModel": "0.8/2.5/2",
+            "upperModel": "1.05/3.5/2",
+            "logInteraction": -0.026301734372042918
+          },
+          {
+            "lowerModel": "1.05/2.5/1",
+            "upperModel": "1.25/3.5/1",
+            "logInteraction": 0.0005680057270764649
+          },
+          {
+            "lowerModel": "1.05/2.5/2",
+            "upperModel": "1.25/3.5/2",
+            "logInteraction": 0.002362347494905645
+          }
+        ],
+        "radiusArcsec/backgroundDegree": [
+          {
+            "lowerModel": "0.8/2.5/1",
+            "upperModel": "1.05/2.5/2",
+            "logInteraction": 0.16601520309463644
+          },
+          {
+            "lowerModel": "0.8/3.5/1",
+            "upperModel": "1.05/3.5/2",
+            "logInteraction": 0.1340684285464869
+          },
+          {
+            "lowerModel": "1.05/2.5/1",
+            "upperModel": "1.25/2.5/2",
+            "logInteraction": -0.05918415584460941
+          },
+          {
+            "lowerModel": "1.05/3.5/1",
+            "upperModel": "1.25/3.5/2",
+            "logInteraction": -0.05738981407678023
+          }
+        ],
+        "moffatBeta/backgroundDegree": [
+          {
+            "lowerModel": "0.8/2.5/1",
+            "upperModel": "0.8/3.5/2",
+            "logInteraction": 0.030905006791615133
+          },
+          {
+            "lowerModel": "1.05/2.5/1",
+            "upperModel": "1.05/3.5/2",
+            "logInteraction": -0.0010417677565344036
+          },
+          {
+            "lowerModel": "1.25/2.5/1",
+            "upperModel": "1.25/3.5/2",
+            "logInteraction": 0.0007525740112947835
+          }
+        ]
+      }
+    },
+    {
+      "product": "ivo://eso.org/ID?ADP.2021-01-27T21:34:07.898",
+      "midUtc": "2020-12-20T03:50:36.676",
+      "relativePairByModel": {
+        "0.8/2.5/1": 0.1673841606707918,
+        "0.8/2.5/2": 0.010158334652925928,
+        "0.8/3.5/1": 0.1624523106346001,
+        "0.8/3.5/2": 0.01709384789005064,
+        "1.05/2.5/1": 0.02642365838479566,
+        "1.05/2.5/2": 0.07014423602323916,
+        "1.05/3.5/1": 0.028187779379023722,
+        "1.05/3.5/2": 0.0728647332660788,
+        "1.25/2.5/1": 0.009277238183883043,
+        "1.25/2.5/2": 0.00898611156756357,
+        "1.25/3.5/1": 0.012071072099401283,
+        "1.25/3.5/2": 0.012514409014351635
+      },
+      "excluded": [],
+      "conditionalFactors": {
+        "radiusArcsec": [
+          {
+            "fromModel": "0.8/2.5/1",
+            "toModel": "1.05/2.5/1",
+            "logEffect": -0.12868490173417735
+          },
+          {
+            "fromModel": "0.8/2.5/2",
+            "toModel": "1.05/2.5/2",
+            "logEffect": 0.05768635386122348
+          },
+          {
+            "fromModel": "0.8/3.5/1",
+            "toModel": "1.05/3.5/1",
+            "logEffect": -0.12273401941049841
+          },
+          {
+            "fromModel": "0.8/3.5/2",
+            "toModel": "1.05/3.5/2",
+            "logEffect": 0.053382999690554614
+          },
+          {
+            "fromModel": "1.05/2.5/1",
+            "toModel": "1.25/2.5/1",
+            "logEffect": -0.016846114995300608
+          },
+          {
+            "fromModel": "1.05/2.5/2",
+            "toModel": "1.25/2.5/2",
+            "logEffect": -0.058847462685560695
+          },
+          {
+            "fromModel": "1.05/3.5/1",
+            "toModel": "1.25/3.5/1",
+            "logEffect": -0.01579901737084058
+          },
+          {
+            "fromModel": "1.05/3.5/2",
+            "toModel": "1.25/3.5/2",
+            "logEffect": -0.05789564062153051
+          }
+        ],
+        "moffatBeta": [
+          {
+            "fromModel": "0.8/2.5/1",
+            "toModel": "0.8/3.5/1",
+            "logEffect": -0.004233651128213972
+          },
+          {
+            "fromModel": "0.8/2.5/2",
+            "toModel": "0.8/3.5/2",
+            "logEffect": 0.0068423064039534725
+          },
+          {
+            "fromModel": "1.05/2.5/1",
+            "toModel": "1.05/3.5/1",
+            "logEffect": 0.0017172311954649667
+          },
+          {
+            "fromModel": "1.05/2.5/2",
+            "toModel": "1.05/3.5/2",
+            "logEffect": 0.002538952233284611
+          },
+          {
+            "fromModel": "1.25/2.5/1",
+            "toModel": "1.25/3.5/1",
+            "logEffect": 0.002764328819924996
+          },
+          {
+            "fromModel": "1.25/2.5/2",
+            "toModel": "1.25/3.5/2",
+            "logEffect": 0.0034907742973147894
+          }
+        ],
+        "backgroundDegree": [
+          {
+            "fromModel": "0.8/2.5/1",
+            "toModel": "0.8/2.5/2",
+            "logEffect": -0.14465840010649242
+          },
+          {
+            "fromModel": "0.8/3.5/1",
+            "toModel": "0.8/3.5/2",
+            "logEffect": -0.133582442574325
+          },
+          {
+            "fromModel": "1.05/2.5/1",
+            "toModel": "1.05/2.5/2",
+            "logEffect": 0.04171285548890839
+          },
+          {
+            "fromModel": "1.05/3.5/1",
+            "toModel": "1.05/3.5/2",
+            "logEffect": 0.042534576526728034
+          },
+          {
+            "fromModel": "1.25/2.5/1",
+            "toModel": "1.25/2.5/2",
+            "logEffect": -0.0002884922013516953
+          },
+          {
+            "fromModel": "1.25/3.5/1",
+            "toModel": "1.25/3.5/2",
+            "logEffect": 0.00043795327603809824
+          }
+        ]
+      },
+      "interactions": {
+        "radiusArcsec/moffatBeta": [
+          {
+            "lowerModel": "0.8/2.5/1",
+            "upperModel": "1.05/3.5/1",
+            "logInteraction": 0.0059508823236789354
+          },
+          {
+            "lowerModel": "0.8/2.5/2",
+            "upperModel": "1.05/3.5/2",
+            "logInteraction": -0.0043033541706688615
+          },
+          {
+            "lowerModel": "1.05/2.5/1",
+            "upperModel": "1.25/3.5/1",
+            "logInteraction": 0.0010470976244600291
+          },
+          {
+            "lowerModel": "1.05/2.5/2",
+            "upperModel": "1.25/3.5/2",
+            "logInteraction": 0.000951822064030175
+          }
+        ],
+        "radiusArcsec/backgroundDegree": [
+          {
+            "lowerModel": "0.8/2.5/1",
+            "upperModel": "1.05/2.5/2",
+            "logInteraction": 0.18637125559540083
+          },
+          {
+            "lowerModel": "0.8/3.5/1",
+            "upperModel": "1.05/3.5/2",
+            "logInteraction": 0.176117019101053
+          },
+          {
+            "lowerModel": "1.05/2.5/1",
+            "upperModel": "1.25/2.5/2",
+            "logInteraction": -0.042001347690260094
+          },
+          {
+            "lowerModel": "1.05/3.5/1",
+            "upperModel": "1.25/3.5/2",
+            "logInteraction": -0.042096623250689934
+          }
+        ],
+        "moffatBeta/backgroundDegree": [
+          {
+            "lowerModel": "0.8/2.5/1",
+            "upperModel": "0.8/3.5/2",
+            "logInteraction": 0.011075957532167419
+          },
+          {
+            "lowerModel": "1.05/2.5/1",
+            "upperModel": "1.05/3.5/2",
+            "logInteraction": 0.0008217210378196442
+          },
+          {
+            "lowerModel": "1.25/2.5/1",
+            "upperModel": "1.25/3.5/2",
+            "logInteraction": 0.0007264454773897935
+          }
+        ]
+      }
+    }
+  ],
+  "fittedModels": {
+    "ivo://eso.org/ID?ADP.2021-01-20T02:40:44.824": {
+      "4661271076597871488": {
+        "0.8/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.876512421487393,
+            "F673N": 7.96711829380738
+          },
+          "filters": {
+            "F502N": {
+              "counts": 151698666.78906816,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.11729884931511272,
+                0.06218301849700938
+              ],
+              "fwhmArcsec": 0.688778620928826,
+              "rmsRelativeToContinuum": 0.030025773978475785,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 17089895.173452456,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.13440077420696317,
+                0.0767684986821229
+              ],
+              "fwhmArcsec": 0.5952720954120594,
+              "rmsRelativeToContinuum": 0.04119806763454614,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 136157216.4756635,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.13810502165760574,
+                0.07773923960202571
+              ],
+              "fwhmArcsec": 0.5923023382985957,
+              "rmsRelativeToContinuum": 0.03972993614903917,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.545680018329904,
+            "F673N": 8.515792858014771
+          },
+          "filters": {
+            "F502N": {
+              "counts": 123952183.93408155,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.11950005894083215,
+                0.06281713652038429
+              ],
+              "fwhmArcsec": 0.6431336175572027,
+              "rmsRelativeToContinuum": 0.02917070468442669,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 14504660.093545808,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.14028832198108682,
+                0.0752225690272296
+              ],
+              "fwhmArcsec": 0.5620989413882187,
+              "rmsRelativeToContinuum": 0.03818220401314837,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 123518680.83254924,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.14311117093084783,
+                0.07680697230838086
+              ],
+              "fwhmArcsec": 0.5711315760838733,
+              "rmsRelativeToContinuum": 0.03639436114245666,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.745984378247892,
+            "F673N": 7.96416205620297
+          },
+          "filters": {
+            "F502N": {
+              "counts": 126841819.51543473,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.1163561540521063,
+                0.06126838587331438
+              ],
+              "fwhmArcsec": 0.6839119170515199,
+              "rmsRelativeToContinuum": 0.030682965128675854,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 14502863.717765447,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.13298060635025913,
+                0.07721587839845397
+              ],
+              "fwhmArcsec": 0.5952616440764058,
+              "rmsRelativeToContinuum": 0.04228598976157253,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 115503156.92731032,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.13705736282664174,
+                0.07775107257557322
+              ],
+              "fwhmArcsec": 0.5918057819925197,
+              "rmsRelativeToContinuum": 0.04064462529708854,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.312543105691672,
+            "F673N": 8.478488363908854
+          },
+          "filters": {
+            "F502N": {
+              "counts": 96818737.78658588,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.11956278189891519,
+                0.06264655824766054
+              ],
+              "fwhmArcsec": 0.624308020413653,
+              "rmsRelativeToContinuum": 0.02922319101622577,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 11647306.552948065,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.14004090518134335,
+                0.07571705290434903
+              ],
+              "fwhmArcsec": 0.551296500835581,
+              "rmsRelativeToContinuum": 0.038533539792117204,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 98751553.08004951,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.1431936976103667,
+                0.07713777624252284
+              ],
+              "fwhmArcsec": 0.5587638239909203,
+              "rmsRelativeToContinuum": 0.03664778879645832,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.886624986178663,
+            "F673N": 7.965497642954194
+          },
+          "filters": {
+            "F502N": {
+              "counts": 156051168.15466875,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.11851620695297317,
+                0.05665728043277964
+              ],
+              "fwhmArcsec": 0.6978564063733572,
+              "rmsRelativeToContinuum": 0.026474284324860275,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 17560228.81548108,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.1350875398373027,
+                0.07568819855765348
+              ],
+              "fwhmArcsec": 0.6019190153742489,
+              "rmsRelativeToContinuum": 0.037558869236178495,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 139875961.23945087,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.13852980713882015,
+                0.07765928939957867
+              ],
+              "fwhmArcsec": 0.5994078472819218,
+              "rmsRelativeToContinuum": 0.03517858163261786,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.925962798112353,
+            "F673N": 8.131018518578143
+          },
+          "filters": {
+            "F502N": {
+              "counts": 140250171.053926,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.11932932174288917,
+                0.057172327395741594
+              ],
+              "fwhmArcsec": 0.6689840987812053,
+              "rmsRelativeToContinuum": 0.02586316796212008,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 15712609.858018437,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.1374845754388433,
+                0.07480078610531742
+              ],
+              "fwhmArcsec": 0.5774847413019537,
+              "rmsRelativeToContinuum": 0.03615756813442895,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 127759521.7307414,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.14050971668358347,
+                0.07709676486895041
+              ],
+              "fwhmArcsec": 0.5772594768699515,
+              "rmsRelativeToContinuum": 0.033671824721462205,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.780962506731472,
+            "F673N": 7.967242887064251
+          },
+          "filters": {
+            "F502N": {
+              "counts": 134643985.26006463,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.11783357820767278,
+                0.05580864161887022
+              ],
+              "fwhmArcsec": 0.7030677912779965,
+              "rmsRelativeToContinuum": 0.027496823250669836,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 15333624.890989657,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.1339956212306503,
+                0.0764939069088638
+              ],
+              "fwhmArcsec": 0.61026233096802,
+              "rmsRelativeToContinuum": 0.039110525494473275,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 122166713.8456487,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.13786007448096996,
+                0.07800533840480414
+              ],
+              "fwhmArcsec": 0.6072028379060737,
+              "rmsRelativeToContinuum": 0.03665039749915722,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.703964879984692,
+            "F673N": 8.120961989050787
+          },
+          "filters": {
+            "F502N": {
+              "counts": 112953634.14537323,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.11949239221737835,
+                0.05712573396533924
+              ],
+              "fwhmArcsec": 0.6561670636603025,
+              "rmsRelativeToContinuum": 0.025971690815115106,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 12977262.167626288,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.13735261069750604,
+                0.07558801002575577
+              ],
+              "fwhmArcsec": 0.5721659880538921,
+              "rmsRelativeToContinuum": 0.036598167307461994,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 105387852.7852399,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.14075356342507142,
+                0.07761425863743579
+              ],
+              "fwhmArcsec": 0.5712797414406888,
+              "rmsRelativeToContinuum": 0.034018098553127984,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.891275771250935,
+            "F673N": 7.962432661421477
+          },
+          "filters": {
+            "F502N": {
+              "counts": 156983245.1685399,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.11826873389699676,
+                0.05405057934164814
+              ],
+              "fwhmArcsec": 0.69980679804764,
+              "rmsRelativeToContinuum": 0.02930702007190154,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 17655874.05084541,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.13447818500283268,
+                0.07554237144608922
+              ],
+              "fwhmArcsec": 0.603342895569917,
+              "rmsRelativeToContinuum": 0.038255231502009435,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 140583708.20839542,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.1379822630425178,
+                0.07697096123722151
+              ],
+              "fwhmArcsec": 0.6004114506261858,
+              "rmsRelativeToContinuum": 0.03596699858938146,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.890624863041843,
+            "F673N": 8.02276238787099
+          },
+          "filters": {
+            "F502N": {
+              "counts": 147887775.90639997,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.11875045439305076,
+                0.05485112836661326
+              ],
+              "fwhmArcsec": 0.6822774828571117,
+              "rmsRelativeToContinuum": 0.0288689439434467,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 16634126.192993093,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.13557042455253365,
+                0.07530409442400814
+              ],
+              "fwhmArcsec": 0.5895254582871851,
+              "rmsRelativeToContinuum": 0.03779618714045664,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 133451641.97624466,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.13891587422924123,
+                0.07700000171422622
+              ],
+              "fwhmArcsec": 0.5868498981208279,
+              "rmsRelativeToContinuum": 0.03550778457137961,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.810576763552788,
+            "F673N": 7.964042683545492
+          },
+          "filters": {
+            "F502N": {
+              "counts": 138230438.73942152,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.11758089586860417,
+                0.05316302999343251
+              ],
+              "fwhmArcsec": 0.7126109319477628,
+              "rmsRelativeToContinuum": 0.030686217579368878,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 15689147.538132485,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.13343043375116626,
+                0.07676677307278151
+              ],
+              "fwhmArcsec": 0.6173669462362757,
+              "rmsRelativeToContinuum": 0.04011946849757292,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 124949040.66212979,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.1373859814532207,
+                0.07764131848913834
+              ],
+              "fwhmArcsec": 0.6136415169219149,
+              "rmsRelativeToContinuum": 0.03770387861838243,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.723182197992228,
+            "F673N": 8.026492876220718
+          },
+          "filters": {
+            "F502N": {
+              "counts": 122554765.86261337,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.1189563213529404,
+                0.054774774066877516
+              ],
+              "fwhmArcsec": 0.6766275588143899,
+              "rmsRelativeToContinuum": 0.029118975276919257,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 14049318.595090356,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.13545453633220678,
+                0.07639860506078011
+              ],
+              "fwhmArcsec": 0.5894880451827714,
+              "rmsRelativeToContinuum": 0.03846303619564002,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 112766755.619248,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.13920526187898088,
+                0.0776938866393743
+              ],
+              "fwhmArcsec": 0.5863468115702319,
+              "rmsRelativeToContinuum": 0.03605130578823645,
+              "parameterAtBound": false
+            }
+          }
+        }
+      },
+      "4661271072268077952": {
+        "0.8/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.339141819605507,
+            "F673N": 7.4545613743411385
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1043897916.7686396,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.07313423949569635,
+                0.03368866522735648
+              ],
+              "fwhmArcsec": 0.6954752596943063,
+              "rmsRelativeToContinuum": 0.04662937378148025,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 111776642.53659815,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.08505396923233727,
+                0.0631520515040802
+              ],
+              "fwhmArcsec": 0.5977123941620498,
+              "rmsRelativeToContinuum": 0.028824153110953092,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 833245842.0068612,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.08855644953151579,
+                0.06509197465194998
+              ],
+              "fwhmArcsec": 0.5871836643076566,
+              "rmsRelativeToContinuum": 0.03453827669038117,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.872439268318587,
+            "F673N": 7.232478830694251
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1084796591.7542536,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.07238895979701462,
+                0.03228614652252193
+              ],
+              "fwhmArcsec": 0.7058993289917788,
+              "rmsRelativeToContinuum": 0.04578998433237699,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 109881313.24701574,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.08455267874892546,
+                0.06470117219182059
+              ],
+              "fwhmArcsec": 0.5944057954187341,
+              "rmsRelativeToContinuum": 0.028181644435774155,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 794714271.9479251,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.08842175049711073,
+                0.06742348016176705
+              ],
+              "fwhmArcsec": 0.5743973804216119,
+              "rmsRelativeToContinuum": 0.03396015838656131,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.236981709236579,
+            "F673N": 7.480011508507379
+          },
+          "filters": {
+            "F502N": {
+              "counts": 873319396.6920831,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.07270676178349135,
+                0.033603164871697525
+              ],
+              "fwhmArcsec": 0.6905986796774247,
+              "rmsRelativeToContinuum": 0.046690645909362574,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 94545970.12125744,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.0841079682312856,
+                0.06210945887686677
+              ],
+              "fwhmArcsec": 0.5955323275192388,
+              "rmsRelativeToContinuum": 0.029246464034518686,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 707204944.5900004,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.08775879118232159,
+                0.06372346668264411
+              ],
+              "fwhmArcsec": 0.586096434566416,
+              "rmsRelativeToContinuum": 0.03514617460988659,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.67306950770217,
+            "F673N": 7.281579203176203
+          },
+          "filters": {
+            "F502N": {
+              "counts": 834047685.6269274,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.07252556771150084,
+                0.03255308542486374
+              ],
+              "fwhmArcsec": 0.6823928166723711,
+              "rmsRelativeToContinuum": 0.045888724781021586,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 86223683.69862513,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.08452482756573323,
+                0.06464591504080502
+              ],
+              "fwhmArcsec": 0.5770850392845142,
+              "rmsRelativeToContinuum": 0.028244254573231903,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 627844582.0411518,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.08842778753987532,
+                0.06730550197332462
+              ],
+              "fwhmArcsec": 0.5586710264501773,
+              "rmsRelativeToContinuum": 0.03395930784408934,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.110260731994856,
+            "F673N": 7.38643309253993
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1044980008.6974618,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.07223453855307006,
+                0.03353737615769025
+              ],
+              "fwhmArcsec": 0.6940350983258977,
+              "rmsRelativeToContinuum": 0.03438182712001308,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 114703633.5664396,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.08522119941029026,
+                0.06179260747775106
+              ],
+              "fwhmArcsec": 0.6026634793105476,
+              "rmsRelativeToContinuum": 0.025303338595795387,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 847250714.8097234,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.08861374259617484,
+                0.06315245737577518
+              ],
+              "fwhmArcsec": 0.5917269511813207,
+              "rmsRelativeToContinuum": 0.030895430843176863,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.629875751332031,
+            "F673N": 7.40033507119313
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1043292301.76593,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.07162611502820611,
+                0.032958214789380796
+              ],
+              "fwhmArcsec": 0.6976621267261266,
+              "rmsRelativeToContinuum": 0.034162858937723056,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 108339123.85854188,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.08525940520217275,
+                0.06311669817805762
+              ],
+              "fwhmArcsec": 0.5910185167392014,
+              "rmsRelativeToContinuum": 0.024506065815280875,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 801745817.8727038,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.08856822569518373,
+                0.06490823540427869
+              ],
+              "fwhmArcsec": 0.5774656320247514,
+              "rmsRelativeToContinuum": 0.03009878853729071,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.037214414253741,
+            "F673N": 7.411992710349508
+          },
+          "filters": {
+            "F502N": {
+              "counts": 903850396.2277522,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.07192213345388716,
+                0.03351256802404565
+              ],
+              "fwhmArcsec": 0.6995032775726242,
+              "rmsRelativeToContinuum": 0.03454421735079296,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 100014269.30871251,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.08418554095056636,
+                0.06114249112503218
+              ],
+              "fwhmArcsec": 0.6081972466758789,
+              "rmsRelativeToContinuum": 0.026417400390643705,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 741305035.0471096,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.08789703667048268,
+                0.06211108408217235
+              ],
+              "fwhmArcsec": 0.5985412855170038,
+              "rmsRelativeToContinuum": 0.03205790080001464,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.405226076121222,
+            "F673N": 7.443611262634475
+          },
+          "filters": {
+            "F502N": {
+              "counts": 834438416.4315109,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.07193409507003863,
+                0.03331694817341967
+              ],
+              "fwhmArcsec": 0.6827911199311638,
+              "rmsRelativeToContinuum": 0.034199292927919386,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 88720718.63855067,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.08521898604829808,
+                0.06307718654978797
+              ],
+              "fwhmArcsec": 0.5819436269350271,
+              "rmsRelativeToContinuum": 0.024554683372116373,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 660402540.4869401,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.08864946851512763,
+                0.06475610072467712
+              ],
+              "fwhmArcsec": 0.5698590712653667,
+              "rmsRelativeToContinuum": 0.0301622181939565,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.068845054493194,
+            "F673N": 7.395450377660607
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1062118222.306733,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.0730529427231442,
+                0.03389883185508318
+              ],
+              "fwhmArcsec": 0.6976035459538306,
+              "rmsRelativeToContinuum": 0.0317012081841274,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 117117253.18104343,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.08654394903282986,
+                0.060899413363623346
+              ],
+              "fwhmArcsec": 0.608650189261363,
+              "rmsRelativeToContinuum": 0.022394493571920096,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 866134834.2683206,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.09003242217695087,
+                0.06207164492329641
+              ],
+              "fwhmArcsec": 0.598633588045323,
+              "rmsRelativeToContinuum": 0.02845833958830703,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.180187918001248,
+            "F673N": 7.384577117689444
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1029235609.0603218,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.07316194693373596,
+                0.03384578941647175
+              ],
+              "fwhmArcsec": 0.6920828947585499,
+              "rmsRelativeToContinuum": 0.031673590249937135,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 112114873.70995033,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.08643106137847231,
+                0.0618763191145729
+              ],
+              "fwhmArcsec": 0.5967170810833766,
+              "rmsRelativeToContinuum": 0.021666774963168916,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 827920930.951141,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.0896609054355887,
+                0.06349537836021558
+              ],
+              "fwhmArcsec": 0.5846621005234226,
+              "rmsRelativeToContinuum": 0.027624599468383238,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.001170901662272,
+            "F673N": 7.417574893838674
+          },
+          "filters": {
+            "F502N": {
+              "counts": 939065021.19317,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.07280099658754735,
+                0.03406575051257857
+              ],
+              "fwhmArcsec": 0.7102183923586404,
+              "rmsRelativeToContinuum": 0.03220309876796932,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 104326984.9503413,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.08583168869050611,
+                0.06047767762783966
+              ],
+              "fwhmArcsec": 0.6201106409926785,
+              "rmsRelativeToContinuum": 0.024202486466871388,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 773853224.3175368,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.089678368576785,
+                0.0611531991249245
+              ],
+              "fwhmArcsec": 0.6108480961014009,
+              "rmsRelativeToContinuum": 0.03035026743484614,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.014820565915825,
+            "F673N": 7.4227320715172125
+          },
+          "filters": {
+            "F502N": {
+              "counts": 849490913.0921558,
+              "responseCoverage": 0.9998139626960794,
+              "centroidArcsec": [
+                0.0735404167252026,
+                0.03420434290954494
+              ],
+              "fwhmArcsec": 0.6847909625287288,
+              "rmsRelativeToContinuum": 0.031706710981714334,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 94232703.45546308,
+              "responseCoverage": 0.9998298300941448,
+              "centroidArcsec": [
+                0.08637226401133277,
+                0.06183133237494451
+              ],
+              "fwhmArcsec": 0.5931630069467921,
+              "rmsRelativeToContinuum": 0.02201947135443164,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 699464110.1246367,
+              "responseCoverage": 0.9996863819925864,
+              "centroidArcsec": [
+                0.08979158172030123,
+                0.06324897217179272
+              ],
+              "fwhmArcsec": 0.5825690835871163,
+              "rmsRelativeToContinuum": 0.028013908896014062,
+              "parameterAtBound": false
+            }
+          }
+        }
+      }
+    },
+    "ivo://eso.org/ID?ADP.2021-01-27T03:20:39.398": {
+      "4661271076597871488": {
+        "0.8/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 7.882955148888294,
+            "F673N": 7.746641880697445
+          },
+          "filters": {
+            "F502N": {
+              "counts": 173386957.40339932,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.07983720806391448,
+                0.029932863363618202
+              ],
+              "fwhmArcsec": 0.8571901948534815,
+              "rmsRelativeToContinuum": 0.0293026358365332,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 21995172.385047946,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.12317904103622491,
+                0.06955601723181112
+              ],
+              "fwhmArcsec": 0.8087176393137845,
+              "rmsRelativeToContinuum": 0.03360687343613404,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 170388723.57117233,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.11977162970665083,
+                0.06867798611608468
+              ],
+              "fwhmArcsec": 0.7964265455787123,
+              "rmsRelativeToContinuum": 0.03315286131507108,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 7.561800241560149,
+            "F673N": 6.673078717892038
+          },
+          "filters": {
+            "F502N": {
+              "counts": 225613067.8497995,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.07717006311291975,
+                0.03270011041354909
+              ],
+              "fwhmArcsec": 0.9224958019924796,
+              "rmsRelativeToContinuum": 0.02804154218055055,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 29835893.655298553,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.13215291764902,
+                0.07192079641491705
+              ],
+              "fwhmArcsec": 0.8844993001544461,
+              "rmsRelativeToContinuum": 0.028834128171400915,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 199097266.98046285,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.12782385640815147,
+                0.07277404785946436
+              ],
+              "fwhmArcsec": 0.8352084885798878,
+              "rmsRelativeToContinuum": 0.03039520413069211,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 7.810135222319626,
+            "F673N": 7.775338073818353
+          },
+          "filters": {
+            "F502N": {
+              "counts": 139519118.07377946,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.07885263047529077,
+                0.0297505450402589
+              ],
+              "fwhmArcsec": 0.8371858843282343,
+              "rmsRelativeToContinuum": 0.029107457662124345,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 17863854.351082798,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.12189051454239605,
+                0.06879900225757772
+              ],
+              "fwhmArcsec": 0.7927652107044263,
+              "rmsRelativeToContinuum": 0.03342786280685329,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 138897506.88111973,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.11853836983187653,
+                0.06801635546147428
+              ],
+              "fwhmArcsec": 0.7817467269548353,
+              "rmsRelativeToContinuum": 0.033113253733431144,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 7.377442163060699,
+            "F673N": 6.7165125370893906
+          },
+          "filters": {
+            "F502N": {
+              "counts": 161547309.934359,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.07720673340875527,
+                0.03277140922882314
+              ],
+              "fwhmArcsec": 0.8730354695922758,
+              "rmsRelativeToContinuum": 0.028011691305771583,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 21897468.846755072,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.1320084334636005,
+                0.07185987962322826
+              ],
+              "fwhmArcsec": 0.8425360612771545,
+              "rmsRelativeToContinuum": 0.0288680926523573,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 147074624.0397548,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.1276833928326237,
+                0.07276230824589154
+              ],
+              "fwhmArcsec": 0.7967446104781637,
+              "rmsRelativeToContinuum": 0.030394762062447372,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.572608580557137,
+            "F673N": 7.8286587290516865
+          },
+          "filters": {
+            "F502N": {
+              "counts": 182076041.4027223,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.08850325666505103,
+                0.02665194177690568
+              ],
+              "fwhmArcsec": 0.8713026505963248,
+              "rmsRelativeToContinuum": 0.025989493365572776,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 21239280.866698466,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.11953682279288586,
+                0.06931554810316422
+              ],
+              "fwhmArcsec": 0.7954892333241673,
+              "rmsRelativeToContinuum": 0.02709881681748761,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 166275081.55585942,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.11948453744180465,
+                0.06644207002331473
+              ],
+              "fwhmArcsec": 0.7874824842930234,
+              "rmsRelativeToContinuum": 0.026548451670078046,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.569470728883708,
+            "F673N": 7.962415807044583
+          },
+          "filters": {
+            "F502N": {
+              "counts": 190072480.16090325,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.08750176528519697,
+                0.02757450196044521
+              ],
+              "fwhmArcsec": 0.8844095526050433,
+              "rmsRelativeToContinuum": 0.025624742602919696,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 22180188.97249478,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.12121382591390795,
+                0.06887083597786028
+              ],
+              "fwhmArcsec": 0.8095707330172883,
+              "rmsRelativeToContinuum": 0.02618558494967351,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 176607887.2778284,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.12118402190360762,
+                0.06666976844559853
+              ],
+              "fwhmArcsec": 0.8049494020954494,
+              "rmsRelativeToContinuum": 0.025666586038949588,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.48043651647644,
+            "F673N": 7.855996388439425
+          },
+          "filters": {
+            "F502N": {
+              "counts": 151735628.0882365,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.08754215205545218,
+                0.026578448482576435
+              ],
+              "fwhmArcsec": 0.862935299437139,
+              "rmsRelativeToContinuum": 0.025951245468548136,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 17892431.33810777,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.1182424293603497,
+                0.068728971791655
+              ],
+              "fwhmArcsec": 0.7915945159188065,
+              "rmsRelativeToContinuum": 0.02693993733149866,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 140562875.972575,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.11826357395610076,
+                0.06590340220981977
+              ],
+              "fwhmArcsec": 0.7846104967622466,
+              "rmsRelativeToContinuum": 0.026464965579793966,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.385908647197232,
+            "F673N": 7.981302415241163
+          },
+          "filters": {
+            "F502N": {
+              "counts": 144212793.6256138,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.08756841786362374,
+                0.027675814775120225
+              ],
+              "fwhmArcsec": 0.8503660420871304,
+              "rmsRelativeToContinuum": 0.02561796394183016,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 17197038.47165246,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.12123140488002679,
+                0.06887240219272639
+              ],
+              "fwhmArcsec": 0.7834282868087421,
+              "rmsRelativeToContinuum": 0.026097834842974267,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 137254764.68879497,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.12123830513681148,
+                0.06673662640003294
+              ],
+              "fwhmArcsec": 0.7793782641608812,
+              "rmsRelativeToContinuum": 0.025653820499046513,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.59831506940682,
+            "F673N": 7.811048604953119
+          },
+          "filters": {
+            "F502N": {
+              "counts": 178159179.4742961,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.08949375807351026,
+                0.02470208437808911
+              ],
+              "fwhmArcsec": 0.8634391468789279,
+              "rmsRelativeToContinuum": 0.024860264877184523,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 20720243.214649603,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.11842427752513635,
+                0.06813114005375591
+              ],
+              "fwhmArcsec": 0.7864860644927892,
+              "rmsRelativeToContinuum": 0.028126424563357184,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 161846826.85607812,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.11926105971478215,
+                0.06422147580062434
+              ],
+              "fwhmArcsec": 0.7771764177058657,
+              "rmsRelativeToContinuum": 0.029622218139546783,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.870919657536245,
+            "F673N": 7.96700227554812
+          },
+          "filters": {
+            "F502N": {
+              "counts": 191676582.24563277,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.0879349382850379,
+                0.025535286413853876
+              ],
+              "fwhmArcsec": 0.8852790133180507,
+              "rmsRelativeToContinuum": 0.023916776966507878,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 21607295.48292041,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.11809173898652983,
+                0.06833840182269502
+              ],
+              "fwhmArcsec": 0.8010078813621129,
+              "rmsRelativeToContinuum": 0.027727029738332933,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 172145372.28086752,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.11877564503169107,
+                0.06446714847630855
+              ],
+              "fwhmArcsec": 0.7964552050025355,
+              "rmsRelativeToContinuum": 0.02897668631757914,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.516974311832456,
+            "F673N": 7.844629422368521
+          },
+          "filters": {
+            "F502N": {
+              "counts": 152185983.1043923,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.08865060010060376,
+                0.02458772507831911
+              ],
+              "fwhmArcsec": 0.8641969576484624,
+              "rmsRelativeToContinuum": 0.02468215828194358,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 17868550.207197815,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.11724637203102325,
+                0.06759285200293477
+              ],
+              "fwhmArcsec": 0.7908478854908104,
+              "rmsRelativeToContinuum": 0.0278491441811347,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 140172154.6904531,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.11815325865293091,
+                0.06364449822003092
+              ],
+              "fwhmArcsec": 0.782868164194321,
+              "rmsRelativeToContinuum": 0.029353387925770517,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.68636766930293,
+            "F673N": 7.989071236960909
+          },
+          "filters": {
+            "F502N": {
+              "counts": 150167291.59908822,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.08804882651981466,
+                0.025700960994345184
+              ],
+              "fwhmArcsec": 0.8596499202534704,
+              "rmsRelativeToContinuum": 0.023931093964662534,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 17287696.91959619,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.11817144917437969,
+                0.06846208710806716
+              ],
+              "fwhmArcsec": 0.7831525543695197,
+              "rmsRelativeToContinuum": 0.027592254451054832,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 138112642.21364364,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.11889335046918521,
+                0.06465078948968199
+              ],
+              "fwhmArcsec": 0.7794351483235319,
+              "rmsRelativeToContinuum": 0.028920411365930605,
+              "parameterAtBound": false
+            }
+          }
+        }
+      },
+      "4661271072268077952": {
+        "0.8/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 10.014756332643149,
+            "F673N": 7.347053459179364
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1316481898.4731512,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.05758137530683215,
+                0.021554232871736446
+              ],
+              "fwhmArcsec": 0.8920753554607298,
+              "rmsRelativeToContinuum": 0.024894707174521195,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 131454211.63988501,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.06326561139257826,
+                0.049502669001048855
+              ],
+              "fwhmArcsec": 0.7860750884430788,
+              "rmsRelativeToContinuum": 0.02905824298330656,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 965801120.3525133,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.062488723606554684,
+                0.05833120443513845
+              ],
+              "fwhmArcsec": 0.7673665510649468,
+              "rmsRelativeToContinuum": 0.034803843706498624,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 16.706413815789215,
+            "F673N": 9.915052606494845
+          },
+          "filters": {
+            "F502N": {
+              "counts": 3179843007.806531,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.05814541597060906,
+                0.022978010765622017
+              ],
+              "fwhmArcsec": 1.1090136885467545,
+              "rmsRelativeToContinuum": 0.021695135719343013,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 190336660.0916628,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.06204998552451326,
+                0.04997029808186958
+              ],
+              "fwhmArcsec": 0.8695369828329841,
+              "rmsRelativeToContinuum": 0.026343670218274422,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 1887197997.7533643,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.06149859197605035,
+                0.05909339495541469
+              ],
+              "fwhmArcsec": 0.9297610730098166,
+              "rmsRelativeToContinuum": 0.028046566277927676,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.834489149939657,
+            "F673N": 7.358911972793665
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1053132717.0018029,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.05728826041052403,
+                0.021426093716905244
+              ],
+              "fwhmArcsec": 0.8690195967023617,
+              "rmsRelativeToContinuum": 0.024567851222919258,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 107085655.48707375,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.06264724791298837,
+                0.04913761544517922
+              ],
+              "fwhmArcsec": 0.7709758912537132,
+              "rmsRelativeToContinuum": 0.028822232569220237,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 788033912.2782847,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.06193762099663206,
+                0.05788345300634843
+              ],
+              "fwhmArcsec": 0.7529197653484481,
+              "rmsRelativeToContinuum": 0.034283214122817866,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 16.082047764039636,
+            "F673N": 9.781523258736383
+          },
+          "filters": {
+            "F502N": {
+              "counts": 2207903148.2626023,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.058144832626692636,
+                0.02297679367808993
+              ],
+              "fwhmArcsec": 1.0419709113962334,
+              "rmsRelativeToContinuum": 0.021724239991720063,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 137289926.05031294,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.06205317968838367,
+                0.05001967907849994
+              ],
+              "fwhmArcsec": 0.824361655052627,
+              "rmsRelativeToContinuum": 0.02633161341356597,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 1342904604.851334,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.06156237427603177,
+                0.059133445971977165
+              ],
+              "fwhmArcsec": 0.8783435030009348,
+              "rmsRelativeToContinuum": 0.028007808529864602,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.255934814318264,
+            "F673N": 7.369625656511843
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1239563022.7328746,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.05480838250010567,
+                0.021109044373010914
+              ],
+              "fwhmArcsec": 0.8723310460618088,
+              "rmsRelativeToContinuum": 0.021071724964023084,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 133920889.4184691,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.06669418744544615,
+                0.04456639881056047
+              ],
+              "fwhmArcsec": 0.790429020522462,
+              "rmsRelativeToContinuum": 0.030928910679939595,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 986946822.6012353,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.06849306116969696,
+                0.050098053717437675
+              ],
+              "fwhmArcsec": 0.7762120114659086,
+              "rmsRelativeToContinuum": 0.03975862258795751,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 10.196160855336808,
+            "F673N": 7.3591136520647105
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1412022391.382955,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.054431883499637235,
+                0.02070507732505206
+              ],
+              "fwhmArcsec": 0.9090955421970173,
+              "rmsRelativeToContinuum": 0.020237435629962015,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 138485691.95962453,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.06460114470039417,
+                0.04722788332046752
+              ],
+              "fwhmArcsec": 0.7978447360164276,
+              "rmsRelativeToContinuum": 0.028656637966379066,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 1019131946.315701,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.0656612271194219,
+                0.05412447175587091
+              ],
+              "fwhmArcsec": 0.7811849082293473,
+              "rmsRelativeToContinuum": 0.035336572482717175,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.14816972608285,
+            "F673N": 7.389076495416611
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1038853997.67803,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.054264426318185136,
+                0.020837400320893887
+              ],
+              "fwhmArcsec": 0.8650656449011644,
+              "rmsRelativeToContinuum": 0.02066926335040476,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 113558671.16414514,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.06577756677390936,
+                0.04434794206217423
+              ],
+              "fwhmArcsec": 0.7877662526664054,
+              "rmsRelativeToContinuum": 0.03102457717646581,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 839093707.949729,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.06776392361981123,
+                0.04975043914020532
+              ],
+              "fwhmArcsec": 0.7744357566184187,
+              "rmsRelativeToContinuum": 0.03985794329283171,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.909419192941485,
+            "F673N": 7.37807408928132
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1065582096.964571,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.05454191661947013,
+                0.02077497759548118
+              ],
+              "fwhmArcsec": 0.8722515099115095,
+              "rmsRelativeToContinuum": 0.02013193204797379,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 107532245.45426326,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.06463796801812836,
+                0.04743398711482992
+              ],
+              "fwhmArcsec": 0.7720939752718257,
+              "rmsRelativeToContinuum": 0.028593776269248986,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 793380873.9483387,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.06577051607369475,
+                0.05433923983036484
+              ],
+              "fwhmArcsec": 0.7563044000682697,
+              "rmsRelativeToContinuum": 0.03515853931106862,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.20334526712567,
+            "F673N": 7.40937802756194
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1222154729.5633345,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.055369113609860715,
+                0.02147942463441153
+              ],
+              "fwhmArcsec": 0.866289905273458,
+              "rmsRelativeToContinuum": 0.018319198509313715,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 132794619.1401586,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.06784256593357846,
+                0.042336366386762164
+              ],
+              "fwhmArcsec": 0.7880364161120736,
+              "rmsRelativeToContinuum": 0.027743585678364314,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 983925533.2355473,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.07047886687669051,
+                0.04724073984081347
+              ],
+              "fwhmArcsec": 0.7766024069637691,
+              "rmsRelativeToContinuum": 0.03592284465602136,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.553005273946502,
+            "F673N": 7.307911515147056
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1329581914.1678083,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.0551490087691258,
+                0.021426668294454124
+              ],
+              "fwhmArcsec": 0.8935465740234743,
+              "rmsRelativeToContinuum": 0.017671392904427673,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 139179438.93466902,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.06504134809970397,
+                0.044721774337849955
+              ],
+              "fwhmArcsec": 0.7994406469177459,
+              "rmsRelativeToContinuum": 0.026027851290789397,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 1017111024.4623743,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.06690412846420768,
+                0.05064357785420088
+              ],
+              "fwhmArcsec": 0.7829144045141241,
+              "rmsRelativeToContinuum": 0.03280731965647104,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.123247771556619,
+            "F673N": 7.430753653251176
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1049214616.1824716,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.05498220899904124,
+                0.021323249120935226
+              ],
+              "fwhmArcsec": 0.8675969922415094,
+              "rmsRelativeToContinuum": 0.017888246331619787,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 115004507.43578276,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.06699580398631887,
+                0.04243699346866997
+              ],
+              "fwhmArcsec": 0.7921513449050778,
+              "rmsRelativeToContinuum": 0.0278625510999093,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 854570163.7687948,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.06987648361346487,
+                0.04717808750172551
+              ],
+              "fwhmArcsec": 0.7815905636889692,
+              "rmsRelativeToContinuum": 0.036182344305589004,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.352455439124803,
+            "F673N": 7.335717476557657
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1038469895.8052957,
+              "responseCoverage": 0.9998139540610065,
+              "centroidArcsec": [
+                0.05524515752136398,
+                0.02145422340807862
+              ],
+              "fwhmArcsec": 0.8660949084907534,
+              "rmsRelativeToContinuum": 0.01754002108339088,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 111037139.13043514,
+              "responseCoverage": 0.99982983008896,
+              "centroidArcsec": [
+                0.06507337989559986,
+                0.044921797861232265
+              ],
+              "fwhmArcsec": 0.780262036815709,
+              "rmsRelativeToContinuum": 0.02602315853153734,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 814537082.0660971,
+              "responseCoverage": 0.9996863777717894,
+              "centroidArcsec": [
+                0.06703480169449974,
+                0.05083110816330169
+              ],
+              "fwhmArcsec": 0.7647972438944474,
+              "rmsRelativeToContinuum": 0.03273653152269125,
+              "parameterAtBound": false
+            }
+          }
+        }
+      }
+    },
+    "ivo://eso.org/ID?ADP.2021-01-27T21:34:07.898": {
+      "4661271076597871488": {
+        "0.8/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.071103675088656,
+            "F673N": 8.173441933802243
+          },
+          "filters": {
+            "F502N": {
+              "counts": 142141771.6904564,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.07365176444344677,
+                -0.06862108428188621
+              ],
+              "fwhmArcsec": 0.7341841348630436,
+              "rmsRelativeToContinuum": 0.026008667903476224,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 17611193.88531396,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.110866174998953,
+                -0.04871375059823573
+              ],
+              "fwhmArcsec": 0.6576069913974738,
+              "rmsRelativeToContinuum": 0.03194948454421062,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 143944070.6065468,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.11828241332936014,
+                -0.03882804794274432
+              ],
+              "fwhmArcsec": 0.6565012745014409,
+              "rmsRelativeToContinuum": 0.026320362404526072,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.140731063853183,
+            "F673N": 8.364206614295767
+          },
+          "filters": {
+            "F502N": {
+              "counts": 141069822.7878292,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.07620564571348729,
+                -0.06786114318806866
+              ],
+              "fwhmArcsec": 0.73188160308935,
+              "rmsRelativeToContinuum": 0.025075712829251695,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 17328888.730179697,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.11352677273647152,
+                -0.04921618567045367
+              ],
+              "fwhmArcsec": 0.655998510356938,
+              "rmsRelativeToContinuum": 0.03061586094864304,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 144942405.7353644,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.12170208523001146,
+                -0.03907992110435088
+              ],
+              "fwhmArcsec": 0.6569984379166106,
+              "rmsRelativeToContinuum": 0.024071189529452832,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 7.9551774470018115,
+            "F673N": 8.160867039289206
+          },
+          "filters": {
+            "F502N": {
+              "counts": 117345203.62616909,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.07291514915833973,
+                -0.06810781833414986
+              ],
+              "fwhmArcsec": 0.7242412114379705,
+              "rmsRelativeToContinuum": 0.026267548274031074,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 14750796.49799575,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.10926863613076226,
+                -0.048102455654153664
+              ],
+              "fwhmArcsec": 0.6530368676609591,
+              "rmsRelativeToContinuum": 0.03221196697663971,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 120379288.94375616,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.11669577802174022,
+                -0.03832668315516891
+              ],
+              "fwhmArcsec": 0.6512403426222123,
+              "rmsRelativeToContinuum": 0.026520861105472106,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 7.9537477214759384,
+            "F673N": 8.38027508399143
+          },
+          "filters": {
+            "F502N": {
+              "counts": 106443322.16370079,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.07617236783756033,
+                -0.06785958116547633
+              ],
+              "fwhmArcsec": 0.7025859098628466,
+              "rmsRelativeToContinuum": 0.02520105240268068,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 13382788.327104323,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.11330409349534412,
+                -0.04919704077188959
+              ],
+              "fwhmArcsec": 0.6339614131774461,
+              "rmsRelativeToContinuum": 0.030604831592495402,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 112151447.57196371,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.12150787422887589,
+                -0.039010288347866275
+              ],
+              "fwhmArcsec": 0.6353876741894535,
+              "rmsRelativeToContinuum": 0.024079496698011828,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.570497717600555,
+            "F673N": 8.003260415064556
+          },
+          "filters": {
+            "F502N": {
+              "counts": 152891232.4843588,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.0792076021963946,
+                -0.07366455143615222
+              ],
+              "fwhmArcsec": 0.7561747054835818,
+              "rmsRelativeToContinuum": 0.024387967775054094,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 17839247.79191973,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.11096040067183914,
+                -0.04879650051308205
+              ],
+              "fwhmArcsec": 0.6580060465236,
+              "rmsRelativeToContinuum": 0.02792990515388566,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 142772145.68759897,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.11708830161776752,
+                -0.04052870068187243
+              ],
+              "fwhmArcsec": 0.6533798104807661,
+              "rmsRelativeToContinuum": 0.02454448407626199,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.635702076923847,
+            "F673N": 8.17333981180838
+          },
+          "filters": {
+            "F502N": {
+              "counts": 149177079.1453545,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.08000861033585724,
+                -0.07383184698813901
+              ],
+              "fwhmArcsec": 0.7477671454824827,
+              "rmsRelativeToContinuum": 0.024258296090613647,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 17274458.73150054,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.11208199017106033,
+                -0.0491951864233384
+              ],
+              "fwhmArcsec": 0.6521307900908382,
+              "rmsRelativeToContinuum": 0.027602519170994717,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 141190021.27761427,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.11850905144304147,
+                -0.04083243528652466
+              ],
+              "fwhmArcsec": 0.6497322920857224,
+              "rmsRelativeToContinuum": 0.02398482582907968,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.440812085236919,
+            "F673N": 7.992741446357081
+          },
+          "filters": {
+            "F502N": {
+              "counts": 130147628.24650633,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.07873053358855536,
+                -0.07324743890805493
+              ],
+              "fwhmArcsec": 0.7558938195672606,
+              "rmsRelativeToContinuum": 0.025009817093750702,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 15418851.51952809,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.1096339322139602,
+                -0.0481650359602364
+              ],
+              "fwhmArcsec": 0.6631332410314159,
+              "rmsRelativeToContinuum": 0.02854211847205982,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 123238893.59535801,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.11570410038221304,
+                -0.0400744617114887
+              ],
+              "fwhmArcsec": 0.6573919224291548,
+              "rmsRelativeToContinuum": 0.0249702629892232,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.423086080294299,
+            "F673N": 8.172410308036246
+          },
+          "filters": {
+            "F502N": {
+              "counts": 117297359.96240741,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.08008320398892242,
+                -0.07396293493749714
+              ],
+              "fwhmArcsec": 0.7271729350024521,
+              "rmsRelativeToContinuum": 0.024528312794551078,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 13925698.82870164,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.11192788617806482,
+                -0.049159599860534385
+              ],
+              "fwhmArcsec": 0.6394907317249034,
+              "rmsRelativeToContinuum": 0.02764659251260989,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 113806524.65428956,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.11837782502577689,
+                -0.04076318912760701
+              ],
+              "fwhmArcsec": 0.6368278408713225,
+              "rmsRelativeToContinuum": 0.023970111046524113,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.600096300941281,
+            "F673N": 8.003984479021373
+          },
+          "filters": {
+            "F502N": {
+              "counts": 155130146.54628137,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.08272610989741981,
+                -0.07703707268658609
+              ],
+              "fwhmArcsec": 0.7613732521186944,
+              "rmsRelativeToContinuum": 0.024269673738852783,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 18038187.14556747,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.11140556516050444,
+                -0.049131277204999386
+              ],
+              "fwhmArcsec": 0.6600817847614887,
+              "rmsRelativeToContinuum": 0.02658296094006561,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 144377369.94280487,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.11790839259682813,
+                -0.04175921518372273
+              ],
+              "fwhmArcsec": 0.655903132638626,
+              "rmsRelativeToContinuum": 0.025383718193211988,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.917690618187795,
+            "F673N": 8.074390677255709
+          },
+          "filters": {
+            "F502N": {
+              "counts": 157358935.69049668,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.08234841657557851,
+                -0.07730874362916117
+              ],
+              "fwhmArcsec": 0.7639107096568781,
+              "rmsRelativeToContinuum": 0.02419317335569999,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 17645704.748890955,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.11143873615288873,
+                -0.04936521019552241
+              ],
+              "fwhmArcsec": 0.6557175851131002,
+              "rmsRelativeToContinuum": 0.026497395737227827,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 142478313.9180519,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.11822440509295834,
+                -0.041962518558445405
+              ],
+              "fwhmArcsec": 0.6520029574998607,
+              "rmsRelativeToContinuum": 0.025278836097161108,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.478020279643061,
+            "F673N": 7.995361178490365
+          },
+          "filters": {
+            "F502N": {
+              "counts": 134938741.44929427,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.08239690086991663,
+                -0.0768790904664907
+              ],
+              "fwhmArcsec": 0.7688095899319813,
+              "rmsRelativeToContinuum": 0.024960573098890815,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 15916303.216837246,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.11025820700313853,
+                -0.04867097723597989
+              ],
+              "fwhmArcsec": 0.6719342009882455,
+              "rmsRelativeToContinuum": 0.027557918849507437,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 127256592.84498182,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.11669540654306716,
+                -0.04152274700251914
+              ],
+              "fwhmArcsec": 0.6663104061043688,
+              "rmsRelativeToContinuum": 0.02627722768623225,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.702168521242527,
+            "F673N": 8.070360750394395
+          },
+          "filters": {
+            "F502N": {
+              "counts": 127239295.10962665,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.08252910176696064,
+                -0.07751508102187497
+              ],
+              "fwhmArcsec": 0.7500546560696418,
+              "rmsRelativeToContinuum": 0.024627301949665413,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 14621561.832436103,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.11133249637303619,
+                -0.049324962884792024
+              ],
+              "fwhmArcsec": 0.6498897254603794,
+              "rmsRelativeToContinuum": 0.026705099686602774,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 118001278.72195706,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.11807866144822679,
+                -0.04192231714896655
+              ],
+              "fwhmArcsec": 0.6455543565084727,
+              "rmsRelativeToContinuum": 0.02543171355647844,
+              "parameterAtBound": false
+            }
+          }
+        }
+      },
+      "4661271072268077952": {
+        "0.8/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 10.113180961439074,
+            "F673N": 7.365101358586229
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1164248690.2838624,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.061890410589631795,
+                -0.08126732190986617
+              ],
+              "fwhmArcsec": 0.7930723691284634,
+              "rmsRelativeToContinuum": 0.054393026778459926,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 115121908.20307375,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.06720417897647216,
+                -0.06268332774618308
+              ],
+              "fwhmArcsec": 0.665877638434248,
+              "rmsRelativeToContinuum": 0.03973068029704815,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 847884522.5094976,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.06922459210714996,
+                -0.06042541577995691
+              ],
+              "fwhmArcsec": 0.6513612502601981,
+              "rmsRelativeToContinuum": 0.037374225935390915,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 10.147105402842124,
+            "F673N": 7.221367353090794
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1369360911.7755632,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.06736751669293753,
+                -0.07751437238013513
+              ],
+              "fwhmArcsec": 0.836490053228981,
+              "rmsRelativeToContinuum": 0.04986456402829299,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 134950890.66405243,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.0691568978354619,
+                -0.06047338024860761
+              ],
+              "fwhmArcsec": 0.7006118815561526,
+              "rmsRelativeToContinuum": 0.037069712728029364,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 974529956.1119134,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.07107410706127187,
+                -0.05915907588954801
+              ],
+              "fwhmArcsec": 0.6799559314838217,
+              "rmsRelativeToContinuum": 0.035131538861140656,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.886141021011156,
+            "F673N": 7.390488303060025
+          },
+          "filters": {
+            "F502N": {
+              "counts": 947707102.0450656,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.06163603243925429,
+                -0.08042837250438564
+              ],
+              "fwhmArcsec": 0.7778675160360683,
+              "rmsRelativeToContinuum": 0.05421541644278751,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 95862187.28125466,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.06679500831750082,
+                -0.06173662245475429
+              ],
+              "fwhmArcsec": 0.659297389899592,
+              "rmsRelativeToContinuum": 0.0397415781742213,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 708468373.807862,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.06906734634065917,
+                -0.059701411445427635
+              ],
+              "fwhmArcsec": 0.6458057566861736,
+              "rmsRelativeToContinuum": 0.037459243907862656,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.760837594381101,
+            "F673N": 7.264501679889353
+          },
+          "filters": {
+            "F502N": {
+              "counts": 999591073.3347644,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.0673214770612912,
+                -0.07760548864281068
+              ],
+              "fwhmArcsec": 0.7952942393470487,
+              "rmsRelativeToContinuum": 0.049800265908202364,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 102408329.57923472,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.06913761579403606,
+                -0.06047372055916201
+              ],
+              "fwhmArcsec": 0.6738956534162135,
+              "rmsRelativeToContinuum": 0.03712972090793472,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 743945482.2630131,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.07113554393357491,
+                -0.05920680741142217
+              ],
+              "fwhmArcsec": 0.6553146923432132,
+              "rmsRelativeToContinuum": 0.03524032365389338,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.573782065694592,
+            "F673N": 7.380594621817562
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1078293182.0769436,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.06337301156019928,
+                -0.07675412197760424
+              ],
+              "fwhmArcsec": 0.7690128070767279,
+              "rmsRelativeToContinuum": 0.04418492516544477,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 112629802.37880647,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.0683168902730921,
+                -0.05897239378027164
+              ],
+              "fwhmArcsec": 0.6556824584293873,
+              "rmsRelativeToContinuum": 0.03616305918126555,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 831274913.693394,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.070476681049271,
+                -0.05670446403295393
+              ],
+              "fwhmArcsec": 0.6439310439530352,
+              "rmsRelativeToContinuum": 0.03421935462537898,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 10.047582777136197,
+            "F673N": 7.327431495042092
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1170262642.3576696,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.06493822250727324,
+                -0.07631542738709629
+              ],
+              "fwhmArcsec": 0.7934966992217445,
+              "rmsRelativeToContinuum": 0.04246648643914701,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 116472057.83869368,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.06880573741699023,
+                -0.058761433744928995
+              ],
+              "fwhmArcsec": 0.6673091630183899,
+              "rmsRelativeToContinuum": 0.03540347686359739,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 853441024.8996081,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.07107405347618014,
+                -0.056777683823508514
+              ],
+              "fwhmArcsec": 0.6526796650470903,
+              "rmsRelativeToContinuum": 0.0334842719042984,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.417114681221253,
+            "F673N": 7.407197203356528
+          },
+          "filters": {
+            "F502N": {
+              "counts": 921325230.3833673,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.06279112075139268,
+                -0.07650903247759931
+              ],
+              "fwhmArcsec": 0.7696344667839946,
+              "rmsRelativeToContinuum": 0.04379348806947746,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 97835192.79218183,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.06785293274468895,
+                -0.0582754318489241
+              ],
+              "fwhmArcsec": 0.6614420700517338,
+              "rmsRelativeToContinuum": 0.03625410287750612,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 724684566.440096,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.07051122104662336,
+                -0.056257855112083595
+              ],
+              "fwhmArcsec": 0.6501978926943486,
+              "rmsRelativeToContinuum": 0.03451847755772821,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.73770624360414,
+            "F673N": 7.36280419177657
+          },
+          "filters": {
+            "F502N": {
+              "counts": 912244398.7683551,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.06508287532399798,
+                -0.07661478499033775
+              ],
+              "fwhmArcsec": 0.7691027505146194,
+              "rmsRelativeToContinuum": 0.04231558880419518,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 93681651.09391442,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.06896138351680578,
+                -0.05875794032588465
+              ],
+              "fwhmArcsec": 0.6538522379724933,
+              "rmsRelativeToContinuum": 0.03540307318200687,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 689759653.3668232,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.07142756682733002,
+                -0.05687986106094615
+              ],
+              "fwhmArcsec": 0.6403780060672069,
+              "rmsRelativeToContinuum": 0.03356767316697811,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.52867823675901,
+            "F673N": 7.435300927065839
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1081743867.1481702,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.06437370690595841,
+                -0.0766780365519799
+              ],
+              "fwhmArcsec": 0.7694405232395248,
+              "rmsRelativeToContinuum": 0.03811922462522567,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 113525070.34764811,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.06946502644327741,
+                -0.05865172073638037
+              ],
+              "fwhmArcsec": 0.6570054804306464,
+              "rmsRelativeToContinuum": 0.03602600038814149,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 844093060.8010826,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.07211677355488048,
+                -0.05622751601717061
+              ],
+              "fwhmArcsec": 0.6477564560485954,
+              "rmsRelativeToContinuum": 0.034483856070328445,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.746298506638185,
+            "F673N": 7.322825785350715
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1108906108.402229,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.06504664948895407,
+                -0.076547993109179
+              ],
+              "fwhmArcsec": 0.7786264051310563,
+              "rmsRelativeToContinuum": 0.03729685359703503,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 113777154.23419006,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.06967278454994102,
+                -0.05861892483837575
+              ],
+              "fwhmArcsec": 0.6603823939430536,
+              "rmsRelativeToContinuum": 0.03573522719737019,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 833170278.8099523,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.07231675701325936,
+                -0.05635860304914633
+              ],
+              "fwhmArcsec": 0.6463998446879572,
+              "rmsRelativeToContinuum": 0.034203521307160555,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.403021557638239,
+            "F673N": 7.460667911622296
+          },
+          "filters": {
+            "F502N": {
+              "counts": 945056520.1034746,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.06404284669576715,
+                -0.07665737313177594
+              ],
+              "fwhmArcsec": 0.7777958238847025,
+              "rmsRelativeToContinuum": 0.03786700555977156,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 100505620.91243838,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.0693417624333582,
+                -0.05799064857449385
+              ],
+              "fwhmArcsec": 0.6687781968022446,
+              "rmsRelativeToContinuum": 0.036496194240300046,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 749839060.8791038,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.07262000963126475,
+                -0.05583947875137823
+              ],
+              "fwhmArcsec": 0.6597531600381337,
+              "rmsRelativeToContinuum": 0.0354374640615288,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.497400912630246,
+            "F673N": 7.359402228919775
+          },
+          "filters": {
+            "F502N": {
+              "counts": 894127664.819853,
+              "responseCoverage": 0.9998139559801805,
+              "centroidArcsec": [
+                0.06519812823446877,
+                -0.07694042092668116
+              ],
+              "fwhmArcsec": 0.7630858540340608,
+              "rmsRelativeToContinuum": 0.03708970764451693,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 94144458.3676346,
+              "responseCoverage": 0.9998298300901115,
+              "centroidArcsec": [
+                0.06983513960060106,
+                -0.05855680768299593
+              ],
+              "fwhmArcsec": 0.6537136099679617,
+              "rmsRelativeToContinuum": 0.035749959295569955,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 692846936.751215,
+              "responseCoverage": 0.9996863787097955,
+              "centroidArcsec": [
+                0.07278296232802316,
+                -0.05645010254322754
+              ],
+              "fwhmArcsec": 0.6405349914506427,
+              "rmsRelativeToContinuum": 0.034335621228790685,
+              "parameterAtBound": false
+            }
+          }
+        }
+      }
+    },
+    "ivo://eso.org/ID?ADP.2021-02-13T07:56:11.639": {
+      "4661271072268077952": {
+        "0.8/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.872596408171809,
+            "F673N": 7.033419367284238
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1009460307.5450423,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.08351312027292161,
+                0.06234045393448282
+              ],
+              "fwhmArcsec": 0.6042767554290868,
+              "rmsRelativeToContinuum": 0.03189291857316682,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 113772819.26351485,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.08332410953312697,
+                0.07499805391813019
+              ],
+              "fwhmArcsec": 0.5353788793208886,
+              "rmsRelativeToContinuum": 0.029895589586261893,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 800211950.4785346,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.08939582223515555,
+                0.07144166907165728
+              ],
+              "fwhmArcsec": 0.5177350414092855,
+              "rmsRelativeToContinuum": 0.03399820504760289,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.937654824558521,
+            "F673N": 6.787518195003718
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1087871395.9568543,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.08320011670052509,
+                0.06309909626380777
+              ],
+              "fwhmArcsec": 0.6257668587652965,
+              "rmsRelativeToContinuum": 0.03129508180581208,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 109469629.92399797,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.08542365076789414,
+                0.07615695795500933
+              ],
+              "fwhmArcsec": 0.5258792200406105,
+              "rmsRelativeToContinuum": 0.028796293765375083,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 743027104.9094596,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.09197253423813288,
+                0.07293726042142043
+              ],
+              "fwhmArcsec": 0.5011530114605866,
+              "rmsRelativeToContinuum": 0.03275066338204022,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.731470023371712,
+            "F673N": 7.065916453770994
+          },
+          "filters": {
+            "F502N": {
+              "counts": 854027713.6472099,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.08241428849587144,
+                0.06226939322198096
+              ],
+              "fwhmArcsec": 0.6014175921666581,
+              "rmsRelativeToContinuum": 0.03137165178234074,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 97810301.2850317,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.08236509379814667,
+                0.07427308300341838
+              ],
+              "fwhmArcsec": 0.5369400671911542,
+              "rmsRelativeToContinuum": 0.030754376435874493,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 691119417.1982037,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.08857233026622101,
+                0.07024229654307193
+              ],
+              "fwhmArcsec": 0.5212032627934629,
+              "rmsRelativeToContinuum": 0.03523314899009838,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.55907693105567,
+            "F673N": 6.873493261517462
+          },
+          "filters": {
+            "F502N": {
+              "counts": 839754506.1740428,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.08317054674443215,
+                0.06333655023064316
+              ],
+              "fwhmArcsec": 0.6039937725044159,
+              "rmsRelativeToContinuum": 0.031014949968922262,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 87848911.79668574,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.08538421724653052,
+                0.07620599349212158
+              ],
+              "fwhmArcsec": 0.5141288879607566,
+              "rmsRelativeToContinuum": 0.028998515044803823,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 603828903.2661613,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.0918963262334642,
+                0.07265656239266881
+              ],
+              "fwhmArcsec": 0.4927283916910954,
+              "rmsRelativeToContinuum": 0.03320768175551893,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.06828230021859,
+            "F673N": 7.135089523583772
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1023643449.0290267,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.08412964596829882,
+                0.06208539985272723
+              ],
+              "fwhmArcsec": 0.60564232975013,
+              "rmsRelativeToContinuum": 0.026472320984437626,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 112881736.04877211,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.0828349188532514,
+                0.07329364558612204
+              ],
+              "fwhmArcsec": 0.5335150634747484,
+              "rmsRelativeToContinuum": 0.025528260832578243,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 805421292.2855425,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.08777698403574172,
+                0.06982592116718736
+              ],
+              "fwhmArcsec": 0.5182197633581903,
+              "rmsRelativeToContinuum": 0.030755702386263517,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.101462884427436,
+            "F673N": 6.884005894660656
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1012386198.2688456,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.08439516258522647,
+                0.06229597949969433
+              ],
+              "fwhmArcsec": 0.607759579710065,
+              "rmsRelativeToContinuum": 0.026297746902902455,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 111233349.09171954,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.08334134753413543,
+                0.07347938703948552
+              ],
+              "fwhmArcsec": 0.5300289054220029,
+              "rmsRelativeToContinuum": 0.02533189501671395,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 765731030.8302438,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.08872854120969698,
+                0.07052547911899862
+              ],
+              "fwhmArcsec": 0.5075162430736178,
+              "rmsRelativeToContinuum": 0.03027388026494003,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.932361690514625,
+            "F673N": 7.159347308366183
+          },
+          "filters": {
+            "F502N": {
+              "counts": 897302538.2712226,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.08350432934591272,
+                0.06223350550150213
+              ],
+              "fwhmArcsec": 0.612298337982,
+              "rmsRelativeToContinuum": 0.026450524353071884,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 100455240.09894025,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.0820711374031566,
+                0.07268957928851398
+              ],
+              "fwhmArcsec": 0.5430333788044004,
+              "rmsRelativeToContinuum": 0.026635818409664575,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 719193952.8136265,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.0872474341303274,
+                0.06856045839781437
+              ],
+              "fwhmArcsec": 0.5297518842981341,
+              "rmsRelativeToContinuum": 0.03240669101474287,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.86113465920859,
+            "F673N": 6.945097016632997
+          },
+          "filters": {
+            "F502N": {
+              "counts": 825569701.1740805,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.08452045619161082,
+                0.06276842375029203
+              ],
+              "fwhmArcsec": 0.5971345751555319,
+              "rmsRelativeToContinuum": 0.025979104243658718,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 93167492.98196696,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.08337803778117224,
+                0.07355971379040593
+              ],
+              "fwhmArcsec": 0.5257236546227658,
+              "rmsRelativeToContinuum": 0.02560168618934807,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 647057277.5562344,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.08882961933572195,
+                0.07012273649268735
+              ],
+              "fwhmArcsec": 0.5057372809889836,
+              "rmsRelativeToContinuum": 0.030729198129564445,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.136599197979812,
+            "F673N": 7.154870836769895
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1038991711.3441896,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.08451925117822746,
+                0.06173230517524817
+              ],
+              "fwhmArcsec": 0.6083209158081067,
+              "rmsRelativeToContinuum": 0.028024709957896677,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 113717553.85460275,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.0824904249545498,
+                0.07226545943422813
+              ],
+              "fwhmArcsec": 0.5345885385800987,
+              "rmsRelativeToContinuum": 0.029994603978689544,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 813634409.7031072,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.08703003368176364,
+                0.06858432825065637
+              ],
+              "fwhmArcsec": 0.5199074098495978,
+              "rmsRelativeToContinuum": 0.033099767687226264,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.009015297464503,
+            "F673N": 7.004302540045654
+          },
+          "filters": {
+            "F502N": {
+              "counts": 1000403640.8795079,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.08479291213988194,
+                0.0619336070114044
+              ],
+              "fwhmArcsec": 0.6025469160765781,
+              "rmsRelativeToContinuum": 0.027917437942528087,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 111044726.62634522,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.08280617385977428,
+                0.07248035705820567
+              ],
+              "fwhmArcsec": 0.5301919216658332,
+              "rmsRelativeToContinuum": 0.02979349478094551,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 777790860.767585,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.08755811177838853,
+                0.06929232782716245
+              ],
+              "fwhmArcsec": 0.5100930899344784,
+              "rmsRelativeToContinuum": 0.032635257277391784,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.02211126069671,
+            "F673N": 7.174726985218976
+          },
+          "filters": {
+            "F502N": {
+              "counts": 930571100.8467842,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.0841945660920415,
+                0.06200949896063327
+              ],
+              "fwhmArcsec": 0.6212665482519004,
+              "rmsRelativeToContinuum": 0.028751052016709588,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 103143385.61758363,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.08189234922727737,
+                0.07175414374362962
+              ],
+              "fwhmArcsec": 0.5494777788802115,
+              "rmsRelativeToContinuum": 0.03201129045013237,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 740025632.1373241,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.08674430762297022,
+                0.0672203093024013
+              ],
+              "fwhmArcsec": 0.5372800398064681,
+              "rmsRelativeToContinuum": 0.03558775823746064,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.820546685911165,
+            "F673N": 7.050437115268196
+          },
+          "filters": {
+            "F502N": {
+              "counts": 843352199.7546566,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.08498856192178549,
+                0.06256539571581275
+              ],
+              "fwhmArcsec": 0.5993171630379263,
+              "rmsRelativeToContinuum": 0.027580547274891197,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 95612236.94918159,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.08279481026348141,
+                0.0725266843000319
+              ],
+              "fwhmArcsec": 0.5314907921516545,
+              "rmsRelativeToContinuum": 0.030235583584429526,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 674108064.060327,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.08769559513658941,
+                0.06862347076828978
+              ],
+              "fwhmArcsec": 0.5138154450370722,
+              "rmsRelativeToContinuum": 0.033324088128204615,
+              "parameterAtBound": false
+            }
+          }
+        }
+      },
+      "4661271076597871488": {
+        "0.8/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.60031627806347,
+            "F673N": 8.120775760282427
+          },
+          "filters": {
+            "F502N": {
+              "counts": 152044308.03129297,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.06782742224099428,
+                0.031582181166475556
+              ],
+              "fwhmArcsec": 0.6215730981493782,
+              "rmsRelativeToContinuum": 0.032624070262151764,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 17678920.532156143,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.09317031007204926,
+                0.06698980482637282
+              ],
+              "fwhmArcsec": 0.5532775801330655,
+              "rmsRelativeToContinuum": 0.02779799458774198,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 143566549.32549292,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.09736157823324208,
+                0.07172454710983672
+              ],
+              "fwhmArcsec": 0.5628387850211609,
+              "rmsRelativeToContinuum": 0.03443499215672831,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 9.14506862619297,
+            "F673N": 8.927064945106315
+          },
+          "filters": {
+            "F502N": {
+              "counts": 146111982.7541118,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.06836403246174248,
+                0.0321705662686308
+              ],
+              "fwhmArcsec": 0.6128658965407094,
+              "rmsRelativeToContinuum": 0.03252080648402924,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 15977133.54885312,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.09416342201196752,
+                0.0693052504812319
+              ],
+              "fwhmArcsec": 0.5329939996775535,
+              "rmsRelativeToContinuum": 0.027049018716324532,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 142628908.82724872,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.09870541008505992,
+                0.07220023206060927
+              ],
+              "fwhmArcsec": 0.5619860745128828,
+              "rmsRelativeToContinuum": 0.03389070017645956,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.483645287118268,
+            "F673N": 8.104544019154726
+          },
+          "filters": {
+            "F502N": {
+              "counts": 127824494.60447563,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.06759987019159379,
+                0.030543775542244765
+              ],
+              "fwhmArcsec": 0.6176173046805953,
+              "rmsRelativeToContinuum": 0.03280029092123142,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 15067166.327494483,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.09282438513427901,
+                0.06560763991286474
+              ],
+              "fwhmArcsec": 0.5535194672446296,
+              "rmsRelativeToContinuum": 0.02910891163842612,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 122112512.74510491,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.09704446891173303,
+                0.07050068587200531
+              ],
+              "fwhmArcsec": 0.5618784947960871,
+              "rmsRelativeToContinuum": 0.03464706520748389,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "0.8/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.846555755889487,
+            "F673N": 8.854060132655304
+          },
+          "filters": {
+            "F502N": {
+              "counts": 112483933.43415391,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.0686046498830515,
+                0.03218330649260704
+              ],
+              "fwhmArcsec": 0.5915131206468772,
+              "rmsRelativeToContinuum": 0.03242057596085635,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 12714997.399894204,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.09427730467632695,
+                0.06914074578790667
+              ],
+              "fwhmArcsec": 0.5198798011853998,
+              "rmsRelativeToContinuum": 0.027409573757041537,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 112579351.56521912,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.09886359439669518,
+                0.07209737754243933
+              ],
+              "fwhmArcsec": 0.5462940439849274,
+              "rmsRelativeToContinuum": 0.0338143871265084,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.594277544328834,
+            "F673N": 7.980134399616951
+          },
+          "filters": {
+            "F502N": {
+              "counts": 151974359.74721432,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.06861982425979746,
+                0.029116911701725798
+              ],
+              "fwhmArcsec": 0.6213620933539077,
+              "rmsRelativeToContinuum": 0.026633590628207412,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 17683203.615817446,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.09376276934324289,
+                0.06153301634549278
+              ],
+              "fwhmArcsec": 0.5520535740344972,
+              "rmsRelativeToContinuum": 0.02706438136507886,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 141114341.47001565,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.09854984128237386,
+                0.06557966443072293
+              ],
+              "fwhmArcsec": 0.5579303462195097,
+              "rmsRelativeToContinuum": 0.03175533626329971,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.919575924815527,
+            "F673N": 8.181701887054745
+          },
+          "filters": {
+            "F502N": {
+              "counts": 149880555.95699474,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.06877942805953598,
+                0.029293818459192662
+              ],
+              "fwhmArcsec": 0.6180650791914983,
+              "rmsRelativeToContinuum": 0.026588562834764108,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 16803551.785461653,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.09394003533575532,
+                0.062358251930108646
+              ],
+              "fwhmArcsec": 0.541917779284871,
+              "rmsRelativeToContinuum": 0.026769155141699155,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 137481651.35233372,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.0989211447607314,
+                0.06596519577522023
+              ],
+              "fwhmArcsec": 0.5530955200209664,
+              "rmsRelativeToContinuum": 0.0316228865381172,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.50812974377036,
+            "F673N": 7.984436692869252
+          },
+          "filters": {
+            "F502N": {
+              "counts": 132555862.02204345,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.06862198719160452,
+                0.028318228685070237
+              ],
+              "fwhmArcsec": 0.6274562321715736,
+              "rmsRelativeToContinuum": 0.02710540998194607,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 15579906.044463022,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.09366204993178072,
+                0.06032873994843581
+              ],
+              "fwhmArcsec": 0.5609919068437385,
+              "rmsRelativeToContinuum": 0.02862020391517409,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 124396773.49286601,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.09841784806531607,
+                0.06475939877512821
+              ],
+              "fwhmArcsec": 0.5658489510711977,
+              "rmsRelativeToContinuum": 0.032197646098957936,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.05/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.714558676943758,
+            "F673N": 8.16924180907044
+          },
+          "filters": {
+            "F502N": {
+              "counts": 121386635.34598055,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.06910421099055199,
+                0.029139872148699945
+              ],
+              "fwhmArcsec": 0.6066086121669795,
+              "rmsRelativeToContinuum": 0.026545260478503054,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 13929177.580401752,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.09425055721159795,
+                0.062210803221925896
+              ],
+              "fwhmArcsec": 0.536426607239392,
+              "rmsRelativeToContinuum": 0.02709991066370947,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 113790819.85578462,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.09928595307424581,
+                0.06594905476902214
+              ],
+              "fwhmArcsec": 0.5465545861600967,
+              "rmsRelativeToContinuum": 0.03137032370359136,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/2.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.61059181052115,
+            "F673N": 7.968503766714348
+          },
+          "filters": {
+            "F502N": {
+              "counts": 152715742.49974445,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.06907432309714322,
+                0.028100300393296168
+              ],
+              "fwhmArcsec": 0.6218287409099373,
+              "rmsRelativeToContinuum": 0.02626744964068896,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 17735800.96006217,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.09442539587914094,
+                0.06011891940038984
+              ],
+              "fwhmArcsec": 0.5525438295954176,
+              "rmsRelativeToContinuum": 0.029908992207039894,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 141327796.75595134,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.09994451479289013,
+                0.06394292297274826
+              ],
+              "fwhmArcsec": 0.5571232336787436,
+              "rmsRelativeToContinuum": 0.035229201662375156,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/2.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.67530697741925,
+            "F673N": 8.055742937636563
+          },
+          "filters": {
+            "F502N": {
+              "counts": 149972532.2015141,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.06905569225955081,
+                0.028278694380479853
+              ],
+              "fwhmArcsec": 0.6184060605750749,
+              "rmsRelativeToContinuum": 0.02619224194597832,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 17287288.22990057,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.0944035626852387,
+                0.06053576446529465
+              ],
+              "fwhmArcsec": 0.5467363286234067,
+              "rmsRelativeToContinuum": 0.029706101778203334,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 139261950.06890917,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.09992078968072814,
+                0.06426289084184142
+              ],
+              "fwhmArcsec": 0.5551239256502838,
+              "rmsRelativeToContinuum": 0.03507580376554796,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/3.5/1": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.543499329034734,
+            "F673N": 7.979126272638803
+          },
+          "filters": {
+            "F502N": {
+              "counts": 135769035.02498376,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.06930100992282372,
+                0.027384764528583776
+              ],
+              "fwhmArcsec": 0.6335136326553007,
+              "rmsRelativeToContinuum": 0.02700814451425434,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 15891501.8069444,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.09450451704113752,
+                0.058928529160506095
+              ],
+              "fwhmArcsec": 0.5662700436256519,
+              "rmsRelativeToContinuum": 0.03176942531493545,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 126800299.57947707,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.09997731927825401,
+                0.06335125254738153
+              ],
+              "fwhmArcsec": 0.5697135843700303,
+              "rmsRelativeToContinuum": 0.035872393606143416,
+              "parameterAtBound": false
+            }
+          }
+        },
+        "1.25/3.5/2": {
+          "eligible": true,
+          "ratios": {
+            "F502N": 8.529181023125158,
+            "F673N": 8.058502598673625
+          },
+          "filters": {
+            "F502N": {
+              "counts": 124980422.0047215,
+              "responseCoverage": 0.9998138954523653,
+              "centroidArcsec": [
+                0.06943255469958863,
+                0.02798463057578247
+              ],
+              "fwhmArcsec": 0.6131476001243485,
+              "rmsRelativeToContinuum": 0.026191360340596798,
+              "parameterAtBound": false
+            },
+            "F656N": {
+              "counts": 14653273.469734345,
+              "responseCoverage": 0.9998298300540435,
+              "centroidArcsec": [
+                0.09478481578824689,
+                0.060190186958483376
+              ],
+              "fwhmArcsec": 0.5461576326838118,
+              "rmsRelativeToContinuum": 0.030273543505275606,
+              "parameterAtBound": false
+            },
+            "F673N": {
+              "counts": 118083442.3349295,
+              "responseCoverage": 0.9996863491484393,
+              "centroidArcsec": [
+                0.10037082819912795,
+                0.06414635092780034
+              ],
+              "fwhmArcsec": 0.5538202433887698,
+              "rmsRelativeToContinuum": 0.03496506006891372,
+              "parameterAtBound": false
+            }
+          }
+        }
+      }
+    }
+  },
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

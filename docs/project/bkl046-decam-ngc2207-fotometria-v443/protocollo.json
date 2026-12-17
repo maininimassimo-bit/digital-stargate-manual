@@ -1,0 +1,17 @@
+{
+  "schema": "BKL046_DECAM_NGC2207_COMMON_STARS_V1",
+  "fitsResult": "a1e1f01b10d2c678a67b8179b019442f8899ca3884d207c077685f096cad4bfb",
+  "v438Plan": "81c53ef7731997052adb228f79d682907518f4dd9f1f73cd7ad76da666b5ec80",
+  "v438Result": "a5d7530b5b216300840b49e2d035e711a6b8bd36c9d466967067c55a67944880",
+  "bandEvaluator": "b4720d5e5c4d2d798533f451e8e1d22b58fee18731c93f42e6827be9f6a136d0",
+  "ccds": [
+    "N4",
+    "N12",
+    "S4",
+    "S12"
+  ],
+  "selection": "One catalogue request per CCD on the intersection of all six frozen boxes. Exclude duplicate Gaia or SkyMapper IDs and prior cohorts. Use the existing fixed aperture, saturation, DQ and true WCS tests. For the primary analysis require matched g and r on all six nights for each star.",
+  "nightly": "Fit the existing median g offset on three other CCDs of each night and score the fourth. Primary g-only criterion is strict lower g and g-r RMS with exact r unchanged. Require three common stars on every CCD. Report each night and the both-band comparator without selecting on outcome.",
+  "temporal": "For each held CCD, aggregate squared deviations of each star from its own mean residual over the same nights, with and without nightly g-only corrections, then take square root. Evaluate all six nights and each programme separately, with the same common stars and exact r equality. Do not equate catalogue RMS reduction with improved temporal precision.",
+  "limits": "Two programmes from one field, six fixed nights, same stars and reference scale, no absolute calibration or native PixInsight claim."
+}

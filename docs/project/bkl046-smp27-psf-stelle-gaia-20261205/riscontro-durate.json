@@ -1,0 +1,241 @@
+{
+  "schema": "BKL046_SMP27_PSF_DISJOINT_EXPOSURE_DURATION_V1",
+  "pinnedPlanSha256": "7687809c4b7e9330326429595b8df2d638f35ba08c963d86b8a0ad794acfa10d",
+  "sourcePsfSha256": "21986d5b45a5851aee19bcd6c0e3a0b91f992e06bf2b053375025d6bd5bdf84f",
+  "inputs": {
+    "30": {
+      "file": "SMP27-LMC_c35_T16.N662.t030.dr01.fits",
+      "sha256": "850a1a2341f4d6dad54e2e959454fe25f75c10a13ca70a46596cc47201e57ec0",
+      "bytes": 224640,
+      "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c35_T16.N662.t030.dr01.fits&extn=0&POS=76.978750000,-66.962805556&SIZE=0.017,0.017",
+      "kind": "N662.t030",
+      "centerWithinEightPixelMargin": true,
+      "shape": [
+        228,
+        228
+      ],
+      "nominalExposureSeconds": 30.0,
+      "ccdInputLines": 8,
+      "combination": "MEDIAN",
+      "resampling": "LANCZOS3",
+      "kred": "c3165e39948c77dfaaf4bdd00d273bd1286d3265"
+    },
+    "800": {
+      "file": "SMP27-LMC_c35_T16.N662.t800.dr01.fits",
+      "sha256": "29d1566bbc8a0e6173054380669a9afad325889aff3ce6a0c821fa721d2d372d",
+      "bytes": 224640,
+      "url": "https://datalab.noirlab.edu/svc/cutout?col=demcels_dr1&siaRef=LMC_c35_T16.N662.t800.dr01.fits&extn=0&POS=76.978750000,-66.962805556&SIZE=0.017,0.017",
+      "kind": "N662.t800",
+      "centerWithinEightPixelMargin": true,
+      "shape": [
+        228,
+        228
+      ],
+      "nominalExposureSeconds": 800.0,
+      "ccdInputLines": 13,
+      "combination": "MEDIAN",
+      "resampling": "LANCZOS3",
+      "kred": "c3165e39948c77dfaaf4bdd00d273bd1286d3265"
+    }
+  },
+  "results": [
+    {
+      "gaiaId": "4661903016574190336",
+      "fits": {
+        "30": {
+          "8": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              0.07386517290282546,
+              -0.02864140189631525
+            ],
+            "widthMinorArcsec": 0.8666428517947317,
+            "widthMajorArcsec": 0.9685166170810547,
+            "widthCircularizedArcsec": 0.9161648339887923,
+            "axisAngleImageDegrees": 42.02144124080139,
+            "peakToResidualMAD": 51.74289683438869,
+            "stampMaximumFractionOfStackHeaderSaturation": 0.010203796207842866
+          },
+          "11": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              0.07351294439913916,
+              -0.028245802059416247
+            ],
+            "widthMinorArcsec": 0.880777162979867,
+            "widthMajorArcsec": 0.9839149767863745,
+            "widthCircularizedArcsec": 0.9309188159379445,
+            "axisAngleImageDegrees": 42.26733397570268,
+            "peakToResidualMAD": 66.35530240050447,
+            "stampMaximumFractionOfStackHeaderSaturation": 0.010203796207842866
+          }
+        },
+        "800": {
+          "8": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              -0.051129341543469764,
+              0.03302978801208552
+            ],
+            "widthMinorArcsec": 0.9736410883015473,
+            "widthMajorArcsec": 1.065448590726225,
+            "widthCircularizedArcsec": 1.0185109353384634,
+            "axisAngleImageDegrees": 42.09717052169273,
+            "peakToResidualMAD": 79.0159547668345,
+            "stampMaximumFractionOfStackHeaderSaturation": 0.008911710037145719
+          },
+          "11": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              -0.050151220531394265,
+              0.03367100559125181
+            ],
+            "widthMinorArcsec": 0.9878603896312436,
+            "widthMajorArcsec": 1.0808367554641478,
+            "widthCircularizedArcsec": 1.0333033525449251,
+            "axisAngleImageDegrees": 42.08727486668672,
+            "peakToResidualMAD": 140.1164333552052,
+            "stampMaximumFractionOfStackHeaderSaturation": 0.008911710037145719
+          }
+        }
+      },
+      "delta800Minus30Arcsec": {
+        "8": 0.10234610134967104,
+        "11": 0.10238453660698066
+      }
+    },
+    {
+      "gaiaId": "4661903123981965184",
+      "fits": {
+        "30": {
+          "8": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              0.025431540398009017,
+              -0.011433370367907541
+            ],
+            "widthMinorArcsec": 0.9895115888217585,
+            "widthMajorArcsec": 1.074408379905275,
+            "widthCircularizedArcsec": 1.0310865836793146,
+            "axisAngleImageDegrees": 41.21032403366397,
+            "peakToResidualMAD": 25.492669017443816,
+            "stampMaximumFractionOfStackHeaderSaturation": 0.005421017674426256
+          },
+          "11": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              0.027428572170515104,
+              -0.008557472724892655
+            ],
+            "widthMinorArcsec": 1.0099737905116268,
+            "widthMajorArcsec": 1.0974406984897098,
+            "widthCircularizedArcsec": 1.052799288618386,
+            "axisAngleImageDegrees": 40.655740084507286,
+            "peakToResidualMAD": 30.194249330713856,
+            "stampMaximumFractionOfStackHeaderSaturation": 0.005421017674426256
+          }
+        },
+        "800": {
+          "8": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              -0.04301248884345026,
+              0.04851215366672826
+            ],
+            "widthMinorArcsec": 0.9669611399181817,
+            "widthMajorArcsec": 1.0839649112220946,
+            "widthCircularizedArcsec": 1.0237929215357113,
+            "axisAngleImageDegrees": 36.580198106782056,
+            "peakToResidualMAD": 72.79592431217291,
+            "stampMaximumFractionOfStackHeaderSaturation": 0.005463705164310455
+          },
+          "11": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              -0.040563509223438377,
+              0.04946836731375326
+            ],
+            "widthMinorArcsec": 0.981390575148578,
+            "widthMajorArcsec": 1.1005645612496366,
+            "widthCircularizedArcsec": 1.0392707480502485,
+            "axisAngleImageDegrees": 36.14526117540883,
+            "peakToResidualMAD": 101.71021848051339,
+            "stampMaximumFractionOfStackHeaderSaturation": 0.005463705164310455
+          }
+        }
+      },
+      "delta800Minus30Arcsec": {
+        "8": -0.0072936621436032745,
+        "11": -0.013528540568137348
+      }
+    },
+    {
+      "gaiaId": "4661903227057400064",
+      "fits": {
+        "30": {
+          "8": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              0.011121677980047467,
+              0.017614211179326596
+            ],
+            "widthMinorArcsec": 0.9651588674316867,
+            "widthMajorArcsec": 1.0545752583355485,
+            "widthCircularizedArcsec": 1.0088769310260872,
+            "axisAngleImageDegrees": 36.48060630741682,
+            "peakToResidualMAD": 77.49406798729338,
+            "stampMaximumFractionOfStackHeaderSaturation": 0.021389553705905968
+          },
+          "11": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              0.011293477977420476,
+              0.01846316458567619
+            ],
+            "widthMinorArcsec": 0.9781840708807795,
+            "widthMajorArcsec": 1.0685181842961062,
+            "widthCircularizedArcsec": 1.0223538855625796,
+            "axisAngleImageDegrees": 36.5774519761467,
+            "peakToResidualMAD": 99.23661239614013,
+            "stampMaximumFractionOfStackHeaderSaturation": 0.021389553705905968
+          }
+        },
+        "800": {
+          "8": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              -0.05414690143273929,
+              0.03543160405956338
+            ],
+            "widthMinorArcsec": 0.9741191708413717,
+            "widthMajorArcsec": 1.076078712955337,
+            "widthCircularizedArcsec": 1.023830505320145,
+            "axisAngleImageDegrees": 42.99781549580579,
+            "peakToResidualMAD": 144.5866885814948,
+            "stampMaximumFractionOfStackHeaderSaturation": 0.02229145808244457
+          },
+          "11": {
+            "result": "MEASURED",
+            "centerOffsetPixels": [
+              -0.053602897692536594,
+              0.035569797403724866
+            ],
+            "widthMinorArcsec": 0.9824043801617782,
+            "widthMajorArcsec": 1.08502417431257,
+            "widthCircularizedArcsec": 1.0324400715906399,
+            "axisAngleImageDegrees": 42.983913178930905,
+            "peakToResidualMAD": 175.4569618078256,
+            "stampMaximumFractionOfStackHeaderSaturation": 0.02229145808244457
+          }
+        }
+      },
+      "delta800Minus30Arcsec": {
+        "8": 0.014953574294057859,
+        "11": 0.010086186028060329
+      }
+    }
+  ],
+  "rawExposureIdentitiesVerified": false,
+  "causalEffectOfDurationEstablished": false,
+  "scientificClosure": false
+}

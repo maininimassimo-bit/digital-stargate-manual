@@ -1,0 +1,70 @@
+{
+  "schema": "BKL046_API_PROBE_R4_NODE_WINDOWS_REPLICA_V4",
+  "cases": [
+    {
+      "name": "success",
+      "sameNodeChild": true,
+      "sameWindowsFiletime": true,
+      "realReplicaRelease": true,
+      "responseFromPinnedParentProtocol": false
+    },
+    {
+      "name": "wrongStamp",
+      "alteredWindowsFiletimeRejected": true,
+      "reservationRetained": true
+    },
+    {
+      "name": "guardianMissing",
+      "sameFailedChild": true,
+      "firstErrorPreserved": true,
+      "asynchronousSpawnErrorRecorded": true,
+      "closeRecorded": true,
+      "reservationRetained": false
+    },
+    {
+      "name": "parentMissing",
+      "sameFailedChild": true,
+      "firstErrorPreserved": true,
+      "asynchronousSpawnErrorRecorded": true,
+      "closeRecorded": true,
+      "reservationRetained": true
+    },
+    {
+      "name": "parentNonzero",
+      "parentExitObserved": 37,
+      "releaseBlocked": true,
+      "reservationRetained": true
+    },
+    {
+      "name": "wireSuccess",
+      "sameNodeChild": true,
+      "sameWindowsFiletime": true,
+      "realReplicaRelease": true,
+      "responseFromPinnedParentProtocol": true
+    },
+    {
+      "name": "wireEarlyExit",
+      "formalEarlyExitRejected": true,
+      "reservationRetained": true
+    },
+    {
+      "name": "wholeSuccess",
+      "authenticatedUiPipeExercised": true,
+      "sourceLockReleaseVerified": true,
+      "realReplicaRelease": true
+    },
+    {
+      "name": "wholeNonzero",
+      "authenticatedUiPipeExercised": true,
+      "witnessExit37Rejected": true,
+      "realSourceLockRetainedBeforeFixtureExit": true,
+      "reservationRetained": true
+    }
+  ],
+  "seedSha256": "bd0715ce2bcef834b5e8dcdde8beafe2078c3c77e69f9fffad9d0b8d4bb5764b",
+  "scienceAndUiProvidersRepresentedByFixture": true,
+  "historicalClientBinding": "BKL-051",
+  "canonicalAdmission": false,
+  "pixInsightStarted": false,
+  "scientificClosures": 0
+}

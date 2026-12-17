@@ -1,0 +1,32 @@
+{
+  "schema": "BKL046_MARS_FITS_CHECKSUM_CANDIDATE_OFFLINE_V1",
+  "originalSha256": "0472464fe66211c5b4285fe34223979010b88660c6c77fd0f0925fcd8e123391",
+  "inputWithoutChecksumsSha256": "8ed4ca68bab89c2246c53e7987b53c10b3ee1b40fd5907d8f0f5a76b12ab988c",
+  "outputSha256": "c579beea71ba9f683eb0824e210659d549f3c1c699acf4e221c4f2e063ddef93",
+  "dataBlocksSha256": "abcf275b9d2d7a90a6f0e4d233c6d61715433cac669221e415fd14d8776f1105",
+  "originalUnchanged": true,
+  "dataBlocksByteIdentical": true,
+  "repeatByteIdentical": true,
+  "independentReadback": {
+    "shape": [
+      11,
+      17
+    ],
+    "negative": 175,
+    "aboveOne": 3,
+    "minimum": -137.125,
+    "maximum": 413.75,
+    "maxAstrometricErrorArcsec": 0.0,
+    "sha256": "c579beea71ba9f683eb0824e210659d549f3c1c699acf4e221c4f2e063ddef93"
+  },
+  "rejections": {
+    "wrongInputDigest": "MARS_CHECKSUM_INPUT_PIN",
+    "originalWithChecksums": "MARS_CHECKSUM_PREEXISTING_CARD",
+    "singleExistingCard": "MARS_CHECKSUM_PREEXISTING_CARD",
+    "unsealedProduct": "MARS_FORMAT_CHECKSUM_MISSING",
+    "wcsAlterationEvenWhenSealed": "MARS_FORMAT_WCS_DRIFT"
+  },
+  "nativeAdmissionRequested": false,
+  "installed": false,
+  "scientificClosures": 0
+}

@@ -1,0 +1,28 @@
+{
+  "status": "FROZEN_NUMERICAL_CHECKS_BEFORE_RANDOM_GENERATION",
+  "studentDegreesFreedom": 7,
+  "studentTargetCDF": 0.975,
+  "quadratureOrders": [
+    64,
+    128,
+    256
+  ],
+  "bisectionIterations": 70,
+  "independentSimpsonIntervals": 8192,
+  "quantileAgreementTolerance": 1e-10,
+  "cdfSimpsonAgreementTolerance": 1e-10,
+  "normalWilsonQuantile": 0.975,
+  "sources": [
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm",
+      "scope": "Student t mean interval;normal observations required for exact applicability"
+    },
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+      "scope": "Wilson interval for binomial proportions"
+    }
+  ],
+  "coverageBoundsScope": "Per-regime nominal95percent bounds;not simultaneous multiple-comparison limits",
+  "newIndependentNoiseFields": 0,
+  "completeStudy": false
+}

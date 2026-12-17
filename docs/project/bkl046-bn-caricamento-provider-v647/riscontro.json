@@ -1,0 +1,76 @@
+{
+  "schema": "BKL046-BN-provider-load-order-v647",
+  "scenarios": [
+    {
+      "mode": "success",
+      "refused": false,
+      "providerLoads": 1,
+      "peerQueries": 1
+    },
+    {
+      "mode": "provider-pin-wrong",
+      "refused": true,
+      "providerLoads": 0,
+      "peerQueries": 0
+    },
+    {
+      "mode": "descriptor-pin-wrong",
+      "refused": true,
+      "providerLoads": 0,
+      "peerQueries": 0
+    },
+    {
+      "mode": "review-bytes-changed",
+      "refused": true,
+      "providerLoads": 0,
+      "peerQueries": 0
+    },
+    {
+      "mode": "invalid-review-signature",
+      "refused": true,
+      "providerLoads": 0,
+      "peerQueries": 0
+    },
+    {
+      "mode": "missing-trust",
+      "refused": true,
+      "providerLoads": 0,
+      "peerQueries": 0
+    },
+    {
+      "mode": "other-operator",
+      "refused": true,
+      "providerLoads": 1,
+      "peerQueries": 0
+    }
+  ],
+  "canonicalStateSha256BeforeAfter": "8928901db1f608b24d46a610f5707625073d586c0977b2129ccfc5321fe64a5a",
+  "canonicalPreflight": {
+    "host": "DSG-SHARED",
+    "session": 2,
+    "r4FilesVerified": 6,
+    "freeBytes": 3892011835392,
+    "outputRootExists": true,
+    "hostLockBusy": false,
+    "activeReservation": {
+      "milestone": "BKL-046",
+      "operation": "BKL046_MARS_UI_QUALIFICATION_DSG_SHARED_1719_001",
+      "reservation": "4cbfc473-7bd6-4314-a58c-92728127a9e8"
+    },
+    "componentPinsVerified": 11,
+    "reasons": [
+      "R4_RESERVATION_RETAINED",
+      "BN_INSTALLED_DEPLOYMENT_ANCHOR_ABSENT"
+    ],
+    "anchorPresent": false,
+    "deploymentVerified": false,
+    "canAttemptDeploymentValidation": false,
+    "canRequestAdmission": false,
+    "admissionRequested": false,
+    "pixInsightStarted": false
+  },
+  "fixtureKeys": true,
+  "installRegistryWritten": false,
+  "admissionRequested": false,
+  "pixInsightStarted": false
+}

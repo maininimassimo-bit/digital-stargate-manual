@@ -1,0 +1,11 @@
+# BKL-046 MARS v12 · Preflight del pacchetto delegato
+
+La prenotazione corrente è fe07f35f-ab77-430a-87b7-a529f2187768. Il preflight fissa l'impronta del manifesto e del soggetto già archiviati. Esegue il verificatore fissato sulle ricevute ARB e RQ e sul mandato APPLY, con la chiave e l'impronta del trust passate dal canale di attestazione. Restituisce la scadenza verificata e l'impronta dei byte che costituirebbero l'ancora. Non scrive l'ancora e non sostituisce la custodia amministrativa e i due blocchi previsti dall'ingresso canonico.
+
+L'attestazione OWNER presente nella PR #659 lega il trust 5a2fda295c373c1fb66cc8f09327def53f73a4ad1b6996be2ee5f9ca5c4632bb a MARS v334, prenotazione 4cbfc473-7bd6-4314-a58c-92728127a9e8. L'integrità dei byte archiviati è confermata. Lo schema BKL046_RECOVERY_TRUST_V1 di quel pacchetto viene respinto dal verificatore della transizione v12. La presa d'atto dell'Owner resta valida entro il suo perimetro storico. [Attestazione OWNER nella PR #659](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/659#issuecomment-7375961241)
+
+Due esecuzioni hanno confrontato il soggetto e il manifesto esatti con un pacchetto di test firmato con tre chiavi effimere. Hanno respinto otto alterazioni, fra cui il trust storico, il mandato scaduto, l'RQ scollegato da ARB e il mandato che tenta di avviare il servizio. I rapporti di test hanno SHA-256 682ac07660aa72cd1d8e163c54cacae7abdceea7fd9aa713cb05588281e86389. Il controllo della riga di comando ha respinto anche gli argomenti mancanti e la cartella assente.
+
+La cartella di consegna contiene cinque file: trust.json, subject.json, arb.json, rq.json e apply.json. Il programma accetta gli argomenti nell'ordine cartella, impronta trust attestata esternamente, percorso del manifesto canonico, percorso del verificatore fissato. Usa il Node installato e fissato dal coordinatore. L'impronta ricevuta esternamente deve essere autenticata prima dell'uso. Il riscontro del programma attesta le firme dei byte forniti, non l'identità di chi ha trasmesso l'impronta.
+
+Per rendere operativo il recupero servono gli atti della catena delegata per il soggetto v12. Il registro R4, l'ancora e il servizio Windows non sono stati modificati durante il collaudo.

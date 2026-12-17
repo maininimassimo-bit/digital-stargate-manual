@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL_SOURCE_READ_CONTROLLED_METHOD_TESTS",
+  "source": {
+    "path": "include/pjsr/astrometry/SearchCoordinatesDialog.js",
+    "sha256": "ed4fd119828941ff8dad1c819d0f8103196b8ad7c801936d4794fca5603e19dc"
+  },
+  "verification": {
+    "file": "Verifica-SearchCoordinatesDialog-v1.json",
+    "sha256": "d2cc320ba74911e60b50d489b0a9bed274f07f079074d6b9f87c7fd51384be3e"
+  },
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "findings": [
+    "Editing identifier clears display and tree but retains old selected object; GetResult returns it without a search and deletes its names property.",
+    "Parser splits coordinates on single spaces and accepts NaN or out-of-domain coordinates. Missing header before coordinate record throws.",
+    "Search returns null on download failure; GetResult accesses length without null guard. A thrown download leaves console.abortEnabled true; read errors propagate.",
+    "Identifier is concatenated without encoding; GetResult forwards untrimmed input.",
+    "OK stores page index as object type; controlled manual-only page index zero produces type zero, although constructor uses type one for manual objects."
+  ],
+  "sourceOnly": [
+    "TreeBox uses outer parent while selection handler accesses tab fields through parent; native parent/event behavior remains untested.",
+    "SelectImageWithCoordsDialog enables OK by total windows, selects metadata by non-null RA/Dec only; full WCS validity is not established.",
+    "No explicit temporary response file cleanup in Search."
+  ],
+  "limits": [
+    "Local adversarial fixtures do not establish which response forms live servers emit.",
+    "Exact methods run under Node VM with local service/file/UI doubles; constructors and native GUI events not executed.",
+    "No network requests, no astrometric accuracy claim, no installed script changes."
+  ],
+  "archive": "Prove-SearchCoordinatesDialog-v1.zip"
+}

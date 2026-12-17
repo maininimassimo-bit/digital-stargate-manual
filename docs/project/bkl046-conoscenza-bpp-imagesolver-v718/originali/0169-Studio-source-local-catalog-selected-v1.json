@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-13",
+  "status": "SELECTED_LOCAL_CATALOG_AND_REFERENCE_PLACE_SOURCE_READ_POSITIVE_NATIVE_PROTOCOL_PENDING",
+  "source": {
+    "relativePath": "include/pjsr/astrometry/AstronomicalCatalogs.js",
+    "sha256": "cbc26a79f26a63bda25b2eca10ec07d490959750cd225492c971f6d1ccf665ce",
+    "lineCount": 4860,
+    "fullFileRead": false
+  },
+  "reviewedLines": [
+    [
+      186,
+      273
+    ],
+    [
+      962,
+      1190
+    ],
+    [
+      4752,
+      4860
+    ]
+  ],
+  "findings": [
+    "CustomCatalog extends LocalFileCatalog withcompatibility mode andlocal path;catalog validation canopen a dialog unless non_interactive istrue.",
+    "LocalFileCatalog supports comma CSV andcompatibility tabs,quoted fields,required alpha/delta,optional id/magnitude;Name,RA,DEC synonyms supported in compatibility mode.",
+    "Load requires nonzero observationTime,builds native Position(time,UTC),maps coordinates byreferenceSystem viaastrometric/proper/apparent placement theninside-image boundary/magnitude filtering.",
+    "CSVfile isnot a simple raw point-map source:time/reference-system/native StarPosition semantics mustbe verified beforeground-truth image generation.",
+    "Optional topocentric observer requires truthy obsLongitude andobsLatitude;zero-boundary behavior remains a testhypothesis,not demonstrated scientific defect."
+  ],
+  "limitations": [
+    "Only recorded source sections read;Catalog/PersistentObject/native astrometry semantics andallloader branches notverified.",
+    "No actual localcatalog import,network/download,positive solver solution orscientific accuracy measured inthis source study."
+  ],
+  "knowledgeConsolidationPending": true,
+  "activatedInPortal": false
+}

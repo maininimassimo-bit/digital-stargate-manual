@@ -1,0 +1,720 @@
+{
+  "schema": "BKL051_F06_EQUAL_DURATION_LAG_DOSE_ORDER_AUDIT_V1",
+  "sourceProposalSha256": "52c4e12ef61bfd0cf7a2ddc421893462f84859dfeb3960d7333c0b0c76481f6b",
+  "historicalReportSha256": "5dc06829061ec3e1040638bd6c9827b02b9d7890a77087bc50b027ecd418e9e1",
+  "pairTimeCoordinates": [
+    -5,
+    -3,
+    -1,
+    1,
+    3,
+    5
+  ],
+  "scope": "Two sessions and pair-level response at one exposure duration. Two mean band contrasts shared across sessions.",
+  "withinSessionCovarianceModel": "Independent offset and linear or quadratic drift by session, ordinal pair midpoint.",
+  "estimatedUnitPairNoiseVarianceIsIllustrative": true,
+  "actualPairMidpointsMeasured": false,
+  "dosePhysicallyMeasured": false,
+  "frozenRosterChanged": false,
+  "admissionRequested": false,
+  "scientificClosure": false,
+  "existingSequenceBothSessions": [
+    "low",
+    "middle",
+    "high",
+    "high",
+    "middle",
+    "low"
+  ],
+  "identicalIllustrativePairResponsesFromDoseOnlyOrDriftOnly": [
+    0,
+    -16,
+    -24,
+    -24,
+    -16,
+    0
+  ],
+  "minimaxSecondSessionOrderUnderUnitPairNoise": [
+    "middle",
+    "low",
+    "high",
+    "high",
+    "low",
+    "middle"
+  ],
+  "linearOnlyCompleteReference": {
+    "middleMinusLow": {
+      "weights": [
+        "-1/4",
+        "1/4",
+        "0",
+        "0",
+        "1/4",
+        "-1/4",
+        "-1/4",
+        "1/4",
+        "0",
+        "0",
+        "1/4",
+        "-1/4"
+      ],
+      "varianceUnitPairNoise": "1/2"
+    },
+    "highMinusMiddle": {
+      "weights": [
+        "0",
+        "-1/4",
+        "1/4",
+        "1/4",
+        "-1/4",
+        "0",
+        "0",
+        "-1/4",
+        "1/4",
+        "1/4",
+        "-1/4",
+        "0"
+      ],
+      "varianceUnitPairNoise": "1/2"
+    }
+  },
+  "quadraticDriftCompleteUnderExistingOrder": {
+    "middleMinusLow": null,
+    "highMinusMiddle": null
+  },
+  "equalSpacingWithinSessionSimpleMeanLinearLeakage": [
+    0,
+    0
+  ],
+  "equalSpacingWithinSessionSimpleMeanQuadraticLeakage": [
+    "-16",
+    "-8"
+  ],
+  "secondSessionOrderAudit": [
+    {
+      "secondSessionOrder": [
+        "low",
+        "middle",
+        "high",
+        "high",
+        "middle",
+        "low"
+      ],
+      "complete": {
+        "middleMinusLow": null,
+        "highMinusMiddle": null
+      },
+      "betweenSessionQuadraticConfoundingDeterminant": 0
+    },
+    {
+      "secondSessionOrder": [
+        "low",
+        "high",
+        "middle",
+        "middle",
+        "high",
+        "low"
+      ],
+      "complete": {
+        "middleMinusLow": {
+          "weights": [
+            "-3/10",
+            "9/10",
+            "-3/5",
+            "-3/5",
+            "9/10",
+            "-3/10",
+            "-1/5",
+            "3/5",
+            "-2/5",
+            "-2/5",
+            "3/5",
+            "-1/5"
+          ],
+          "varianceUnitPairNoise": "91/25"
+        },
+        "highMinusMiddle": {
+          "weights": [
+            "1/10",
+            "-3/10",
+            "1/5",
+            "1/5",
+            "-3/10",
+            "1/10",
+            "-1/10",
+            "3/10",
+            "-1/5",
+            "-1/5",
+            "3/10",
+            "-1/10"
+          ],
+          "varianceUnitPairNoise": "14/25"
+        }
+      },
+      "varianceFactorsVersusOnlyLinearDrift": {
+        "middleMinusLow": "182/25",
+        "highMinusMiddle": "28/25"
+      },
+      "oneFlatPairMissing": {
+        "caseCount": 12,
+        "contrastsLostByCase": [],
+        "worstFiniteVarianceFactorVersusComplete": "1081/676"
+      },
+      "twoFlatPairsMissing": {
+        "caseCount": 66,
+        "contrastsLostByCase": [
+          {
+            "omittedPairOrdinalsZeroBased": [
+              0,
+              5
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              1,
+              4
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              2,
+              3
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              6,
+              11
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              7,
+              10
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              8,
+              9
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          }
+        ],
+        "worstFiniteVarianceFactorVersusComplete": "1018/91"
+      },
+      "betweenSessionQuadraticConfoundingDeterminant": -320
+    },
+    {
+      "secondSessionOrder": [
+        "middle",
+        "low",
+        "high",
+        "high",
+        "low",
+        "middle"
+      ],
+      "complete": {
+        "middleMinusLow": {
+          "weights": [
+            "-1/8",
+            "3/8",
+            "-1/4",
+            "-1/4",
+            "3/8",
+            "-1/8",
+            "1/8",
+            "-3/8",
+            "1/4",
+            "1/4",
+            "-3/8",
+            "1/8"
+          ],
+          "varianceUnitPairNoise": "7/8"
+        },
+        "highMinusMiddle": {
+          "weights": [
+            "3/16",
+            "-9/16",
+            "3/8",
+            "3/8",
+            "-9/16",
+            "3/16",
+            "1/16",
+            "-3/16",
+            "1/8",
+            "1/8",
+            "-3/16",
+            "1/16"
+          ],
+          "varianceUnitPairNoise": "35/32"
+        }
+      },
+      "varianceFactorsVersusOnlyLinearDrift": {
+        "middleMinusLow": "7/4",
+        "highMinusMiddle": "35/16"
+      },
+      "oneFlatPairMissing": {
+        "caseCount": 12,
+        "contrastsLostByCase": [],
+        "worstFiniteVarianceFactorVersusComplete": "185/104"
+      },
+      "twoFlatPairsMissing": {
+        "caseCount": 66,
+        "contrastsLostByCase": [
+          {
+            "omittedPairOrdinalsZeroBased": [
+              0,
+              5
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              1,
+              4
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              2,
+              3
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              6,
+              11
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              7,
+              10
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              8,
+              9
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          }
+        ],
+        "worstFiniteVarianceFactorVersusComplete": "997/70"
+      },
+      "betweenSessionQuadraticConfoundingDeterminant": 512
+    },
+    {
+      "secondSessionOrder": [
+        "middle",
+        "high",
+        "low",
+        "low",
+        "high",
+        "middle"
+      ],
+      "complete": {
+        "middleMinusLow": {
+          "weights": [
+            "-3/14",
+            "9/14",
+            "-3/7",
+            "-3/7",
+            "9/14",
+            "-3/14",
+            "-1/7",
+            "3/7",
+            "-2/7",
+            "-2/7",
+            "3/7",
+            "-1/7"
+          ],
+          "varianceUnitPairNoise": "13/7"
+        },
+        "highMinusMiddle": {
+          "weights": [
+            "1/7",
+            "-3/7",
+            "2/7",
+            "2/7",
+            "-3/7",
+            "1/7",
+            "-1/14",
+            "3/14",
+            "-1/7",
+            "-1/7",
+            "3/14",
+            "-1/14"
+          ],
+          "varianceUnitPairNoise": "5/7"
+        }
+      },
+      "varianceFactorsVersusOnlyLinearDrift": {
+        "middleMinusLow": "26/7",
+        "highMinusMiddle": "10/7"
+      },
+      "oneFlatPairMissing": {
+        "caseCount": 12,
+        "contrastsLostByCase": [],
+        "worstFiniteVarianceFactorVersusComplete": "22/13"
+      },
+      "twoFlatPairsMissing": {
+        "caseCount": 66,
+        "contrastsLostByCase": [
+          {
+            "omittedPairOrdinalsZeroBased": [
+              0,
+              5
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              1,
+              4
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              2,
+              3
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              6,
+              11
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              7,
+              10
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              8,
+              9
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          }
+        ],
+        "worstFiniteVarianceFactorVersusComplete": "447/35"
+      },
+      "betweenSessionQuadraticConfoundingDeterminant": 448
+    },
+    {
+      "secondSessionOrder": [
+        "high",
+        "low",
+        "middle",
+        "middle",
+        "low",
+        "high"
+      ],
+      "complete": {
+        "middleMinusLow": {
+          "weights": [
+            "-1/14",
+            "3/14",
+            "-1/7",
+            "-1/7",
+            "3/14",
+            "-1/14",
+            "1/7",
+            "-3/7",
+            "2/7",
+            "2/7",
+            "-3/7",
+            "1/7"
+          ],
+          "varianceUnitPairNoise": "5/7"
+        },
+        "highMinusMiddle": {
+          "weights": [
+            "3/14",
+            "-9/14",
+            "3/7",
+            "3/7",
+            "-9/14",
+            "3/14",
+            "1/14",
+            "-3/14",
+            "1/7",
+            "1/7",
+            "-3/14",
+            "1/14"
+          ],
+          "varianceUnitPairNoise": "10/7"
+        }
+      },
+      "varianceFactorsVersusOnlyLinearDrift": {
+        "middleMinusLow": "10/7",
+        "highMinusMiddle": "20/7"
+      },
+      "oneFlatPairMissing": {
+        "caseCount": 12,
+        "contrastsLostByCase": [],
+        "worstFiniteVarianceFactorVersusComplete": "185/104"
+      },
+      "twoFlatPairsMissing": {
+        "caseCount": 66,
+        "contrastsLostByCase": [
+          {
+            "omittedPairOrdinalsZeroBased": [
+              0,
+              5
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              1,
+              4
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              2,
+              3
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              6,
+              11
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              7,
+              10
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              8,
+              9
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          }
+        ],
+        "worstFiniteVarianceFactorVersusComplete": "997/70"
+      },
+      "betweenSessionQuadraticConfoundingDeterminant": -448
+    },
+    {
+      "secondSessionOrder": [
+        "high",
+        "middle",
+        "low",
+        "low",
+        "middle",
+        "high"
+      ],
+      "complete": {
+        "middleMinusLow": {
+          "weights": [
+            "1/6",
+            "-1/2",
+            "1/3",
+            "1/3",
+            "-1/2",
+            "1/6",
+            "-1/3",
+            "1",
+            "-2/3",
+            "-2/3",
+            "1",
+            "-1/3"
+          ],
+          "varianceUnitPairNoise": "35/9"
+        },
+        "highMinusMiddle": {
+          "weights": [
+            "1/3",
+            "-1",
+            "2/3",
+            "2/3",
+            "-1",
+            "1/3",
+            "-1/6",
+            "1/2",
+            "-1/3",
+            "-1/3",
+            "1/2",
+            "-1/6"
+          ],
+          "varianceUnitPairNoise": "35/9"
+        }
+      },
+      "varianceFactorsVersusOnlyLinearDrift": {
+        "middleMinusLow": "70/9",
+        "highMinusMiddle": "70/9"
+      },
+      "oneFlatPairMissing": {
+        "caseCount": 12,
+        "contrastsLostByCase": [],
+        "worstFiniteVarianceFactorVersusComplete": "22/13"
+      },
+      "twoFlatPairsMissing": {
+        "caseCount": 66,
+        "contrastsLostByCase": [
+          {
+            "omittedPairOrdinalsZeroBased": [
+              0,
+              5
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              1,
+              4
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              2,
+              3
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              6,
+              11
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              7,
+              10
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          },
+          {
+            "omittedPairOrdinalsZeroBased": [
+              8,
+              9
+            ],
+            "lostContrasts": [
+              "middleMinusLow",
+              "highMinusMiddle"
+            ]
+          }
+        ],
+        "worstFiniteVarianceFactorVersusComplete": "447/35"
+      },
+      "betweenSessionQuadraticConfoundingDeterminant": -192
+    }
+  ]
+}

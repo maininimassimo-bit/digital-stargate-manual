@@ -1,0 +1,7 @@
+# BKL-046 MARS · Selezione del modello fotometrico su settori separati
+
+La prova stima la deformazione affine sui settori alterni del campo e misura l'errore fotometrico sulle sorgenti dei settori di validazione. Le finestre di stima e validazione hanno supporto di pixel disgiunto. La regola sperimentale deriva il limite da un precedente controllo con traslazione zero. Usa un limite come soglia inferiore, due come soglia superiore e lascia inconclusi i casi intermedi. Non usa l'errore fotometrico osservato per decidere il modello.
+
+Sono state provate nove ampiezze con due kernel su Orion e M20 e con nuovi fondi obliqui. La regola ha selezionato il modello semplice 12 volte, quello con curvatura 20 volte e lasciato quattro esiti inconclusi. In sette dei 32 casi con scelta, l'altro modello aveva un P95 migliore nella partizione di validazione. L'eccesso massimo è 0,051 punti percentuali. In Orion, con la stessa deformazione di circa 0,0088 pixel, la curvatura migliora nettamente il risultato bilineare e lo peggiora con il kernel cubico.
+
+La rilevazione di una deformazione giustifica il controllo di registrazione, ma da sola non qualifica una scelta fotometrica. La proposta per revisione conserva entrambi i risultati e la loro divergenza per settore, prima di applicare tolleranze scientifiche. Le due repliche hanno prodotto gli stessi byte. Nessuna esecuzione PixInsight, richiesta R4 o chiusura scientifica.

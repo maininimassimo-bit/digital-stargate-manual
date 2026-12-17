@@ -1,0 +1,13 @@
+{
+  "schema": "BKL046_DECAM_S12_ARCHIVED_FLAT_EDGE_TRANSFER_V1",
+  "axis": "DIFFUSE_BACKGROUND/2",
+  "priorProtocolSha256": "9f7e5d602b7b13806217a369d19221f2d03ba1d7d7ef467a42a07c430bbc74d9",
+  "priorReaderSha256": "faee47dd494e4a5f5ab5b186eac83e57ed88cedb120e42cd9fde21550bd60af9",
+  "cropYX": [4, 4084, 4, 2036],
+  "blockSize": 16,
+  "checkerboardSize": 256,
+  "coverage": 0.8,
+  "edgeBands": [0, 64, 128, 256],
+  "reference": "Fit the median target-to-reference ratio exclusively in the center (block-center distance >=256 pixels) on one checkerboard half. Compare the scaled reference flat with a constant on the same held blocks. Keep both fit halves, and use the same eligible edge blocks in both; splits and pair directions are repeated measurements.",
+  "limits": "Use the same three integrity-verified 2023 S12 r maps as v480. They reuse named upstream calibration sets. This estimates relative spatial transfer, including detector edges. No science-frame application, independent absolute calibration, or native execution."
+}

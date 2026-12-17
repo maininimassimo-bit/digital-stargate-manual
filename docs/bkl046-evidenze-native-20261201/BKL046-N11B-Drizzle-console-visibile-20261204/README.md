@@ -1,0 +1,7 @@
+# BKL-046 N11B · Disponibilità della console PixInsight
+
+La verifica passiva ha interrogato soltanto la finestra originale del processo PixInsight già aperto per MARS v12. Dopo la verifica di PID, HWND, FILETIME, sessione e record R4, due letture per sonda hanno dato lo stesso esito. Nell’albero UI Automation risultavano 102 discendenti, zero provider TextPattern e zero corrispondenze con i selettori attesi della console. L’osservazione riguarda lo stato della finestra in quel momento. Nessun testo è stato letto e nessun input è stato inviato.
+
+La nuova candidata PJSR mostra la console solo dopo aver verificato il ticket, i record R4 e gli asset. Controlla di nuovo R4 subito dopo la visualizzazione, prima di ogni integrazione. Due repliche hanno completato 16 integrazioni simulate e respinto 11 casi. Una modifica del registro durante la visualizzazione non produce integrazioni o marker finale.
+
+La stampa dei marker è distinta dalla lettura UI Automation. La prossima prova ammessa deve verificare che la console esponga i due marker nella finestra originale dopo la visualizzazione. La verifica passiva non modifica la prenotazione MARS e questa candidata non è stata eseguita in PixInsight.

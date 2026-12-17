@@ -1,0 +1,7 @@
+# BKL-051 F06 M51 · Effetto della scadenza sul ciclo operativo
+
+Il collaudo estrae e verifica i 24 moduli dei due pacchetti congelati e confronta i soggetti. Il gate della console è l’unico modulo del launcher modificato. La sequenza usa il codice effettivo di lifecycle, operator-session e operator-sequence, con orologio, trasporto, autorità e interazione grafica controllati dalla fixture.
+
+Nel pacchetto precedente, un’accettazione dopo il termine e prima del callback del timer attraversa la sequenza di chiusura e rilascio simulata. Nella candidata corretta, una risposta tempestiva percorre la sequenza una volta sola. Quattro casi si fermano dopo RETAIN, senza richieste di autorizzazione alla chiusura o al rilascio, output di chiusura grafica, rilascio dei file o nuovo tentativo. Si tratta di risposta tardiva con timer ritardato, timer già intervenuto, identità grafica cambiata e risposta tempestiva negativa.
+
+Due esecuzioni hanno prodotto rapporti byte per byte identici. Le fixture misurano il comportamento del codice attraverso il percorso ordinario. La custodia e l’uscita del processo nativo restano da qualificare con le evidenze e le ammissioni operative. Entrambi gli archivi sono identificati per SHA-256 nel rapporto e la candidata rimane sul K fisico.

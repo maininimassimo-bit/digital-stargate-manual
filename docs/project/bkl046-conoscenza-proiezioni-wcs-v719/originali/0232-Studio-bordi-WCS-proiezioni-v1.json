@@ -1,0 +1,520 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_NATIVE_PROJECTION_BOUNDARIES_WCS_AND_NONFINITE_OUTCOMES",
+  "sourceSha256": "a995f094abcd800f38276747c7da7fd3f00ba2dcdd8838844e58539d38e0bc31",
+  "protocolSha256": "84fd8045afb228a873414eee466a22cd9443357d038d8f56ce340e9b6e265a91",
+  "nativeCases": 27,
+  "sourceContractChecks": 24,
+  "checks": [
+    {
+      "name": "TAN_analytic_domain_0",
+      "passed": true
+    },
+    {
+      "name": "TAN_analytic_domain_1",
+      "passed": true
+    },
+    {
+      "name": "TAN_analytic_domain_2",
+      "passed": true
+    },
+    {
+      "name": "TAN_analytic_domain_3",
+      "passed": true
+    },
+    {
+      "name": "TAN_analytic_domain_4",
+      "passed": true
+    },
+    {
+      "name": "TAN_analytic_domain_5",
+      "passed": true
+    },
+    {
+      "name": "TAN_analytic_domain_6",
+      "passed": true
+    },
+    {
+      "name": "SIN_inside_finite",
+      "passed": true
+    },
+    {
+      "name": "SIN_limb_null",
+      "passed": true
+    },
+    {
+      "name": "SIN_outside_null",
+      "passed": true
+    },
+    {
+      "name": "ZEA_inside_finite",
+      "passed": true
+    },
+    {
+      "name": "ZEA_radius_limit_finite",
+      "passed": true
+    },
+    {
+      "name": "ZEA_outside_null",
+      "passed": true
+    },
+    {
+      "name": "WCS_positive_clamp",
+      "passed": true
+    },
+    {
+      "name": "WCS_negative_clamp",
+      "passed": true
+    },
+    {
+      "name": "WCS_positive_reject",
+      "passed": true
+    },
+    {
+      "name": "WCS_negative_reject",
+      "passed": true
+    },
+    {
+      "name": "CAR_antimeridian_rejected",
+      "passed": true
+    },
+    {
+      "name": "CAR_localwrap_accepted",
+      "passed": true
+    },
+    {
+      "name": "MER_antimeridian_rejected",
+      "passed": true
+    },
+    {
+      "name": "MER_localwrap_accepted",
+      "passed": true
+    },
+    {
+      "name": "AIT_antimeridian_rejected",
+      "passed": true
+    },
+    {
+      "name": "AIT_localwrap_accepted",
+      "passed": true
+    },
+    {
+      "name": "explicit_origin_overrides",
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "caseID": "TAN_0",
+      "status": "OBSERVED",
+      "data": {
+        "angle": 89,
+        "plane": {
+          "x": 3282.4730099089224,
+          "y": 0,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        }
+      }
+    },
+    {
+      "caseID": "TAN_1",
+      "status": "OBSERVED",
+      "data": {
+        "angle": 89.999,
+        "plane": {
+          "x": 3282806.3496754505,
+          "y": 0,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        }
+      }
+    },
+    {
+      "caseID": "TAN_2",
+      "status": "OBSERVED",
+      "data": {
+        "angle": 89.999427,
+        "plane": {
+          "x": 5729155.933465902,
+          "y": 0,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        }
+      }
+    },
+    {
+      "caseID": "TAN_3",
+      "status": "OBSERVED",
+      "data": {
+        "angle": 89.9999,
+        "plane": null
+      }
+    },
+    {
+      "caseID": "TAN_4",
+      "status": "OBSERVED",
+      "data": {
+        "angle": 90,
+        "plane": null
+      }
+    },
+    {
+      "caseID": "TAN_5",
+      "status": "OBSERVED",
+      "data": {
+        "angle": 91,
+        "plane": null
+      }
+    },
+    {
+      "caseID": "TAN_6",
+      "status": "OBSERVED",
+      "data": {
+        "angle": 180,
+        "plane": null
+      }
+    },
+    {
+      "caseID": "SIN_0",
+      "status": "OBSERVED",
+      "data": {
+        "radiusRadians": 0.999999,
+        "back": {
+          "x": 0,
+          "y": 89.91897152479187,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        }
+      }
+    },
+    {
+      "caseID": "SIN_1",
+      "status": "OBSERVED",
+      "data": {
+        "radiusRadians": 1,
+        "back": null
+      }
+    },
+    {
+      "caseID": "SIN_2",
+      "status": "OBSERVED",
+      "data": {
+        "radiusRadians": 1.000001,
+        "back": null
+      }
+    },
+    {
+      "caseID": "MER_0",
+      "status": "OBSERVED",
+      "data": {
+        "latitude": -90,
+        "plane": {
+          "x": 0,
+          "y": null,
+          "finite": false,
+          "xNonfinite": null,
+          "yNonfinite": "-Infinity"
+        }
+      }
+    },
+    {
+      "caseID": "MER_1",
+      "status": "OBSERVED",
+      "data": {
+        "latitude": 90,
+        "plane": {
+          "x": 0,
+          "y": 2138.957801263633,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        }
+      }
+    },
+    {
+      "caseID": "ZEA_0",
+      "status": "OBSERVED",
+      "data": {
+        "radiusScale": 0.999999,
+        "back": {
+          "x": 180,
+          "y": 0.16205695041534796,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        }
+      }
+    },
+    {
+      "caseID": "ZEA_1",
+      "status": "OBSERVED",
+      "data": {
+        "radiusScale": 1,
+        "back": {
+          "x": 180,
+          "y": 0,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        }
+      }
+    },
+    {
+      "caseID": "ZEA_2",
+      "status": "OBSERVED",
+      "data": {
+        "radiusScale": 1.000001,
+        "back": null
+      }
+    },
+    {
+      "caseID": "WCS_0",
+      "status": "OBSERVED",
+      "data": {
+        "inputTheta": 90,
+        "effectiveTheta": 90,
+        "centerPlane": {
+          "x": 0,
+          "y": -3.508354649267438e-15,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        }
+      }
+    },
+    {
+      "caseID": "WCS_1",
+      "status": "OBSERVED",
+      "data": {
+        "inputTheta": 90.000005,
+        "effectiveTheta": 90,
+        "centerPlane": {
+          "x": 0,
+          "y": -3.508354649267438e-15,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        }
+      }
+    },
+    {
+      "caseID": "WCS_2",
+      "status": "EXCEPTION",
+      "error": "Error: ProjectionBase.InitFromWCS(): Invalid WCS coordinates: theta0 > 90"
+    },
+    {
+      "caseID": "WCS_3",
+      "status": "OBSERVED",
+      "data": {
+        "inputTheta": -90.000005,
+        "effectiveTheta": -90,
+        "centerPlane": null
+      }
+    },
+    {
+      "caseID": "WCS_4",
+      "status": "EXCEPTION",
+      "error": "Error: ProjectionBase.InitFromWCS(): Invalid WCS coordinates: theta0 > 90"
+    },
+    {
+      "caseID": "line_CAR_antimeridian",
+      "status": "OBSERVED",
+      "data": {
+        "accepted": false,
+        "firstPlane": {
+          "x": 179.9,
+          "y": 0,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        },
+        "secondPlane": {
+          "x": -179.9,
+          "y": 0,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        },
+        "sphericalDistanceDegrees": 0.19999999999998863
+      }
+    },
+    {
+      "caseID": "line_CAR_local_wrap",
+      "status": "OBSERVED",
+      "data": {
+        "accepted": true,
+        "firstPlane": {
+          "x": -0.10000000000002274,
+          "y": 0,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        },
+        "secondPlane": {
+          "x": 0.1,
+          "y": 0,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        },
+        "sphericalDistanceDegrees": 0.2000000000000525
+      }
+    },
+    {
+      "caseID": "line_MER_antimeridian",
+      "status": "OBSERVED",
+      "data": {
+        "accepted": false,
+        "firstPlane": {
+          "x": 179.9,
+          "y": -6.3611093629270335e-15,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        },
+        "secondPlane": {
+          "x": -179.9,
+          "y": -6.3611093629270335e-15,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        },
+        "sphericalDistanceDegrees": 0.19999999999998863
+      }
+    },
+    {
+      "caseID": "line_MER_local_wrap",
+      "status": "OBSERVED",
+      "data": {
+        "accepted": true,
+        "firstPlane": {
+          "x": -0.10000000000002274,
+          "y": -6.3611093629270335e-15,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        },
+        "secondPlane": {
+          "x": 0.1,
+          "y": -6.3611093629270335e-15,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        },
+        "sphericalDistanceDegrees": 0.2000000000000525
+      }
+    },
+    {
+      "caseID": "line_AIT_antimeridian",
+      "status": "OBSERVED",
+      "data": {
+        "accepted": false,
+        "firstPlane": {
+          "x": 161.98621080572752,
+          "y": 0,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        },
+        "secondPlane": {
+          "x": -161.98621080572752,
+          "y": 0,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        },
+        "sphericalDistanceDegrees": 0.19999999999998863
+      }
+    },
+    {
+      "caseID": "line_AIT_local_wrap",
+      "status": "OBSERVED",
+      "data": {
+        "accepted": true,
+        "firstPlane": {
+          "x": -0.09999999682692465,
+          "y": 0,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        },
+        "secondPlane": {
+          "x": 0.09999999682690192,
+          "y": 0,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        },
+        "sphericalDistanceDegrees": 0.2000000000000525
+      }
+    },
+    {
+      "caseID": "explicit_origin",
+      "status": "OBSERVED",
+      "data": {
+        "plane": {
+          "x": 0,
+          "y": 0,
+          "finite": true,
+          "xNonfinite": null,
+          "yNonfinite": null
+        },
+        "wcs": {
+          "radesys": null,
+          "objctra": null,
+          "objctdec": null,
+          "startTime": null,
+          "endTime": null,
+          "longobs": null,
+          "latobs": null,
+          "altobs": null,
+          "focallen": null,
+          "xpixsz": null,
+          "ctype1": "'RA---TAN'",
+          "ctype2": "'DEC--TAN'",
+          "crval1": 10,
+          "crval2": 20,
+          "crpix1": null,
+          "crpix2": null,
+          "pv1_1": null,
+          "pv1_2": null,
+          "lonpole": null,
+          "latpole": null,
+          "cd1_1": null,
+          "cd1_2": null,
+          "cd2_1": null,
+          "cd2_2": null,
+          "cdelt1": null,
+          "cdelt2": null,
+          "crota1": null,
+          "crota2": null,
+          "observationTime": null
+        }
+      }
+    }
+  ],
+  "findings": [
+    "TANdomain den<1e-5 cutoff observedatselectednearhorizon angles;finiteplane growsmillionsdegrees beforecutoff,not boundedprecision/physicalcoverage.",
+    "SINlimb/outside inverse returnsnull;ZEA exactradiallimit finite/outside null;domain openness differsbyprojection.",
+    "Mercator southpole returnsnon-nullPoint withy=-Infinity;northpole largefinitey~2138.96degrees fromfinitefloatingtan ratherthan mathematicalinfinity. Sourceadapter mustcheckfinite values/domain beyondnull.",
+    "WCS theta0 overshoot5e-6degree clamps\u00b190;2e-5degree throws. NegativeclampedSINcenter projectsnull;constructoracceptance notvalidmappingadmission.",
+    "CAR/MER/AIT allrejectantimeridian planejump despite~0.2degree sphericalseparation,acceptlocalRAwrap pair.",
+    "ExplicitoriginMode1 overridesgivenreferencecenter;originprobe mapszero."
+  ],
+  "limitations": [
+    "Finite fixed boundaryprobes andcustomWCS only;notallsky/physicalaccuracy orscientifictolerance.",
+    "Nonfiniteinputs neverpassed to normalizationloop;outputs explicitlycaptured.",
+    "No image,preferences,persistence/camera/catalog orindependentnoise fields.",
+    "Finite/sourcecontract checks not independentprojectionaccuracy,uncertainty orcaller/rendering effect verification.",
+    "No pixelimage/operator,catalogpersistence ormodeltraining;allsky/formats/generalWCS configuration incomplete."
+  ],
+  "newIndependentNoiseFields": 0,
+  "activatedInPortal": false,
+  "modelWeightsUpdated": false,
+  "completeStudy": false
+}

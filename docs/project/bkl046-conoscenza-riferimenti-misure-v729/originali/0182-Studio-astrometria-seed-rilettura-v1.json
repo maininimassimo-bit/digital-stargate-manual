@@ -1,0 +1,430 @@
+{
+  "schemaVersion": "DSG_ASTROMETRY_SEED_REREAD_V1",
+  "status": "SCOPED_ANALYSIS_COMPLETED_CANONICAL_KNOWLEDGE_RECONCILIATION_PENDING",
+  "protocolSha256": "95e283f63392f4482f4b47434e248b38f8957d54abd86b8a1a9f44f8bf804bb4",
+  "results": [
+    {
+      "caseID": "reread_linear",
+      "maxDifferenceArcsec": 1.3638896230878423e-07,
+      "thresholdArcsec": 1e-06,
+      "admittedWithinFrozenScope": true,
+      "meanPixelsExactlyPreserved": true,
+      "metadataChanges": {
+        "savedExtracted": {
+          "ra": 173.0999992435964,
+          "dec": 20.000000217980695,
+          "resolution": 0.00027777777509844446,
+          "observationTime": 2460676.500694439
+        },
+        "beforeSaveSolver": {
+          "ra": 173.0999994463267,
+          "dec": 20.00000040850617,
+          "resolution": 0.00027777777509844446
+        }
+      },
+      "note": "Scalar metadata and grid-equivalence are distinct; observationTime serialization also changes slightly."
+    },
+    {
+      "caseID": "reread_distortion",
+      "maxDifferenceArcsec": 8.904350525731796e-11,
+      "thresholdArcsec": 1e-06,
+      "admittedWithinFrozenScope": true,
+      "meanPixelsExactlyPreserved": true,
+      "metadataChanges": {
+        "savedExtracted": {
+          "ra": 173.09999924359636,
+          "dec": 20.000000217980702,
+          "resolution": 0.00027777777509844446,
+          "observationTime": 2460676.500694439
+        },
+        "beforeSaveSolver": {
+          "ra": 173.0999994463267,
+          "dec": 20.00000040850617,
+          "resolution": 0.00027777777509844446
+        }
+      },
+      "note": "Scalar metadata and grid-equivalence are distinct; observationTime serialization also changes slightly."
+    },
+    {
+      "caseID": "small_fov_offset_linear",
+      "maxRawGridResidualArcsec": 0.0026806578344853735,
+      "rmsRawGridResidualArcsec": 0.0026764409290016386,
+      "validMatches": 30,
+      "internalRMSPixels": 1.977580451880316e-07,
+      "seed": {
+        "id": "small_fov_offset",
+        "east": 60,
+        "north": 30,
+        "scale": 0.9
+      },
+      "admittedWithinFrozenScope": true
+    },
+    {
+      "caseID": "small_fov_offset_distortion",
+      "maxRawGridResidualArcsec": 0.002680657831120134,
+      "rmsRawGridResidualArcsec": 0.0026764409269308316,
+      "validMatches": 30,
+      "internalRMSPixels": 1.9775961874893876e-07,
+      "seed": {
+        "id": "small_fov_offset",
+        "east": 60,
+        "north": 30,
+        "scale": 0.9
+      },
+      "admittedWithinFrozenScope": true
+    },
+    {
+      "caseID": "large_fov_offset_linear",
+      "maxRawGridResidualArcsec": 0.0026806578344853735,
+      "rmsRawGridResidualArcsec": 0.002676440926305333,
+      "validMatches": 30,
+      "internalRMSPixels": 1.9775801947680123e-07,
+      "seed": {
+        "id": "large_fov_offset",
+        "east": -60,
+        "north": -30,
+        "scale": 1.1
+      },
+      "admittedWithinFrozenScope": true
+    },
+    {
+      "caseID": "large_fov_offset_distortion",
+      "maxRawGridResidualArcsec": 0.0026806578344853735,
+      "rmsRawGridResidualArcsec": 0.002676440926305255,
+      "validMatches": 30,
+      "internalRMSPixels": 1.9775802425203852e-07,
+      "seed": {
+        "id": "large_fov_offset",
+        "east": -60,
+        "north": -30,
+        "scale": 1.1
+      },
+      "admittedWithinFrozenScope": true
+    }
+  ],
+  "allScopedCriteriaPassed": true,
+  "newIndependentNoiseFields": 0,
+  "logicalInputDesigns": 1,
+  "fullStudyComplete": false,
+  "modelWeightsUpdated": false,
+  "portalActivated": false,
+  "limitations": [
+    "Same noiseless ideal field; no independent sensor realizations or blind solution.",
+    "Four seeded attempts do not establish a convergence basin or robustness on observations.",
+    "Raw TAN versus native catalog placement retains the declared physical-model mismatch.",
+    "Grid equivalence is measured separately from scalar metadata and is not general persistence validation.",
+    "Knowledge registry remains v1.106 until pinned publication and reconciliation."
+  ],
+  "artifacts": [
+    {
+      "file": "analyze_astrometry_seed_reread_v1.py",
+      "bytes": 4629,
+      "sha256": "901099535036dcd33f412772867c95339fd63e6c210659a8bdbb229443d486e2"
+    },
+    {
+      "file": "astrometry-positive-pilot-inputs-v1/catalog.csv",
+      "bytes": 2413,
+      "sha256": "97fce6bc8942efff00058386f90bbee13e91c4bc21fbf22551e98f3dd6906205"
+    },
+    {
+      "file": "astrometry-positive-pilot-inputs-v1/ideal-field.fits",
+      "bytes": 1054080,
+      "sha256": "dc41e01859acf027626068310234b8441bf2c0c28cda525324ffb1ea8e43e2cb"
+    },
+    {
+      "file": "astrometry-positive-pilot-inputs-v1/pixels.json",
+      "bytes": 5773327,
+      "sha256": "a5af06030b1f7f15e9e49ce3c420a6b944dcdd98720c7678f686fa7cdbe1ee84"
+    },
+    {
+      "file": "astrometry-positive-pilot-inputs-v1/sample-transmission.json",
+      "bytes": 514,
+      "sha256": "1b9322d12438008c23fd25178cd07a5dbb5ec0686a02d3c32cb591125ca6630f"
+    },
+    {
+      "file": "astrometry-positive-pilot-inputs-v1/truth.json",
+      "bytes": 17337,
+      "sha256": "06c7e822bb34be048d8e4252c96bf3f3074a08e8a30144b26b61269c73ff358a"
+    },
+    {
+      "file": "astrometry-seed-reread-protocol-v1/Protocollo-astrometria-seed-rilettura-v1.json",
+      "bytes": 1670,
+      "sha256": "95e283f63392f4482f4b47434e248b38f8957d54abd86b8a1a9f44f8bf804bb4"
+    },
+    {
+      "file": "astrometry_seed_variants_native_v1.js",
+      "bytes": 4112,
+      "sha256": "eb8ed7a41265049527422d5a174602cf9989d4b388542eb76d6c8826e332d527"
+    },
+    {
+      "file": "astrometry_solution_reread_native_v1.js",
+      "bytes": 1237,
+      "sha256": "600b23201f9e15c818d48632f065852549be14291ea6a36d5952ef7cede835cd"
+    },
+    {
+      "file": "pi-astrometry-positive-pilot-20261013-v3/receipt.json",
+      "bytes": 24587,
+      "sha256": "4549b2ef5bdb6c99d483acf1eea45bc2ec6108fe03eb310d83678dd329d1b8c2"
+    },
+    {
+      "file": "pi-astrometry-positive-pilot-20261013-v3/solved-distortion.xisf",
+      "bytes": 1372416,
+      "sha256": "313b0381b40ce4d23bfba3a41f655e6502e017ed09443af8b3a4c232a4dd397c"
+    },
+    {
+      "file": "pi-astrometry-positive-pilot-20261013-v3/solved-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "00e935510cee4fc0e2991d54f133eb6fb5870a8d0a6ad4a681512f4dfaec1bb8"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/launch.json",
+      "bytes": 2836,
+      "sha256": "0e7fab4523d64e0f5c183e2efb95fa8eb469646972cc1504621c2e964530ea59"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/probe.js",
+      "bytes": 1364,
+      "sha256": "fdc1c6589cde0142ca161f0e2ce5a52276ff64bf929e4a542c0ec1d8d45b3dd8"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/receipt.json",
+      "bytes": 22061,
+      "sha256": "3fd1fa8328bb3ed2fa2bdd166a80d86800bae7007b414fbf6b83f06f263b1c9b"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/sources/include/pjsr/astrometry/AstrometricMetadata.js",
+      "bytes": 84885,
+      "sha256": "f17828e28adae24179a942a33c3b539aee9e3143f4f921e6ac1ee62287324c06"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/sources/include/pjsr/astrometry/AstronomicalCatalogs.js",
+      "bytes": 166146,
+      "sha256": "cbc26a79f26a63bda25b2eca10ec07d490959750cd225492c971f6d1ccf665ce"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/sources/include/pjsr/astrometry/CatalogDownloaderDialog.js",
+      "bytes": 17871,
+      "sha256": "7ee745a1a1a4ab67d8ada9b4917b2e5255838ba3a4292f72f291e240c20036a3"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/sources/include/pjsr/astrometry/DMath.js",
+      "bytes": 5466,
+      "sha256": "a6a52f98e26ac58738dde0550762cc06ff3e6a5a7b5dc616831b0e183658642f"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/sources/include/pjsr/astrometry/ProjectionConfigurationDialog.js",
+      "bytes": 4942,
+      "sha256": "f06dd93b0e367d5b624e86bd1e130d1984321cb73fe3783f9f74eeebc078b353"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/sources/include/pjsr/astrometry/Projections.js",
+      "bytes": 24159,
+      "sha256": "a995f094abcd800f38276747c7da7fd3f00ba2dcdd8838844e58539d38e0bc31"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/sources/include/pjsr/astrometry/SearchCoordinatesDialog.js",
+      "bytes": 22266,
+      "sha256": "ed4fd119828941ff8dad1c819d0f8103196b8ad7c801936d4794fca5603e19dc"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/sources/include/pjsr/astrometry/UtilityControls.js",
+      "bytes": 16429,
+      "sha256": "0fba71e154c1cae3204859887fc4b4db5b86ab8f5cfb397f4019851ad201bbd8"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/sources/include/pjsr/astrometry/VizierMirrorDialog.js",
+      "bytes": 6113,
+      "sha256": "3a795b5de5e175287fa8f9ec1bae7219447e12c455ffd5260fe2c410a677ad39"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/sources/include/pjsr/controls/DateTimeEditor.js",
+      "bytes": 9537,
+      "sha256": "9202d412cfc433874a80df16264be5f7a126561d41f8737b1fe6afcf3b49f864"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/sources/include/pjsr/controls/GeodeticCoordinatesEditor.js",
+      "bytes": 11901,
+      "sha256": "b7cbd6ecb4a2c9bd6d3cd49ef1f5b3f3a553ac8beffa1d46248720c19cfd2279"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/sources/include/pjsr/controls/SimpleColorDialog.js",
+      "bytes": 7666,
+      "sha256": "5cf83ca22b66c7474bafe3c67d523619b1ae4fc205a0916925b4d1dbfc7c2e69"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/sources/include/pjsr/utility/PersistentObject.js",
+      "bytes": 8838,
+      "sha256": "23fbb88a7b7a700f1ec31e6f0a2e055b5acee02c086642edffb37910a3a60203"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/sources/src/scripts/ImageSolver/ImageSolver.js",
+      "bytes": 7152,
+      "sha256": "50c587378c8c204974f0791072d39eb0c7e453ce3f742f79fcb82383c84a27c7"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/sources/src/scripts/ImageSolver/ImageSolverDialog.js",
+      "bytes": 104746,
+      "sha256": "c6fecff6cdb48e85c43b5f1cf04728328cb8ed4cd23ec1f7b4f0c48869015d25"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/sources/src/scripts/ImageSolver/ImageSolverEngine.js",
+      "bytes": 70381,
+      "sha256": "9ec0c2e0a25f7a04dcaddd347eff58b9fc711d3df5d6b012406ccba9e283b7e0"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/stderr.log",
+      "bytes": 534,
+      "sha256": "a02fa8bcf6ace05fc9b7653c96d22b86e0ec1f9de388ad8dbcd7006f75a1970e"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "pi-astrometry-reread-20261013-v1/terminal.json",
+      "bytes": 38,
+      "sha256": "c4a2acdc83b0ab2d7eb74f70be3cafa2e2f0b82a34b2d4e0a869faf60c11f973"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/large_fov_offset-distortion.xisf",
+      "bytes": 1372416,
+      "sha256": "795bc8552c2a9ee935438ae44a498781323cd7c3b9b92544edbe87429413ba1f"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/large_fov_offset-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "6ae316dc480883626ebaa091c769ef4704c36cc8752acfb8e1874900971fef2a"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/launch.json",
+      "bytes": 2836,
+      "sha256": "05cb1136a0c650a82cc906d93ac2ec924af449d6820aaa18da159bcf5a7cf44f"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/probe.js",
+      "bytes": 4246,
+      "sha256": "f20a273fcc50d0c140806fc725c4ca36a134d4d13a23b92faf69e77dca5bd853"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/receipt.json",
+      "bytes": 49505,
+      "sha256": "342e770a8b38dd2af01921d6528ba0486d3629cfabafb0c6bc022b3b4589898a"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/small_fov_offset-distortion.xisf",
+      "bytes": 1372416,
+      "sha256": "f6306811bb8e2b2cb564725f1944ae7529a3f90e05e155996e1496d0e78f08ac"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/small_fov_offset-linear.xisf",
+      "bytes": 1216768,
+      "sha256": "f6e1d225f9613a8ad1dd525723658c2aa5353c5ff1f73a383d3b2623106ad5bc"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/sources/include/pjsr/astrometry/AstrometricMetadata.js",
+      "bytes": 84885,
+      "sha256": "f17828e28adae24179a942a33c3b539aee9e3143f4f921e6ac1ee62287324c06"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/sources/include/pjsr/astrometry/AstronomicalCatalogs.js",
+      "bytes": 166146,
+      "sha256": "cbc26a79f26a63bda25b2eca10ec07d490959750cd225492c971f6d1ccf665ce"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/sources/include/pjsr/astrometry/CatalogDownloaderDialog.js",
+      "bytes": 17871,
+      "sha256": "7ee745a1a1a4ab67d8ada9b4917b2e5255838ba3a4292f72f291e240c20036a3"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/sources/include/pjsr/astrometry/DMath.js",
+      "bytes": 5466,
+      "sha256": "a6a52f98e26ac58738dde0550762cc06ff3e6a5a7b5dc616831b0e183658642f"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/sources/include/pjsr/astrometry/ProjectionConfigurationDialog.js",
+      "bytes": 4942,
+      "sha256": "f06dd93b0e367d5b624e86bd1e130d1984321cb73fe3783f9f74eeebc078b353"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/sources/include/pjsr/astrometry/Projections.js",
+      "bytes": 24159,
+      "sha256": "a995f094abcd800f38276747c7da7fd3f00ba2dcdd8838844e58539d38e0bc31"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/sources/include/pjsr/astrometry/SearchCoordinatesDialog.js",
+      "bytes": 22266,
+      "sha256": "ed4fd119828941ff8dad1c819d0f8103196b8ad7c801936d4794fca5603e19dc"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/sources/include/pjsr/astrometry/UtilityControls.js",
+      "bytes": 16429,
+      "sha256": "0fba71e154c1cae3204859887fc4b4db5b86ab8f5cfb397f4019851ad201bbd8"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/sources/include/pjsr/astrometry/VizierMirrorDialog.js",
+      "bytes": 6113,
+      "sha256": "3a795b5de5e175287fa8f9ec1bae7219447e12c455ffd5260fe2c410a677ad39"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/sources/include/pjsr/controls/DateTimeEditor.js",
+      "bytes": 9537,
+      "sha256": "9202d412cfc433874a80df16264be5f7a126561d41f8737b1fe6afcf3b49f864"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/sources/include/pjsr/controls/GeodeticCoordinatesEditor.js",
+      "bytes": 11901,
+      "sha256": "b7cbd6ecb4a2c9bd6d3cd49ef1f5b3f3a553ac8beffa1d46248720c19cfd2279"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/sources/include/pjsr/controls/SimpleColorDialog.js",
+      "bytes": 7666,
+      "sha256": "5cf83ca22b66c7474bafe3c67d523619b1ae4fc205a0916925b4d1dbfc7c2e69"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/sources/include/pjsr/utility/PersistentObject.js",
+      "bytes": 8838,
+      "sha256": "23fbb88a7b7a700f1ec31e6f0a2e055b5acee02c086642edffb37910a3a60203"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/sources/src/scripts/ImageSolver/ImageSolver.js",
+      "bytes": 7152,
+      "sha256": "50c587378c8c204974f0791072d39eb0c7e453ce3f742f79fcb82383c84a27c7"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/sources/src/scripts/ImageSolver/ImageSolverDialog.js",
+      "bytes": 104746,
+      "sha256": "c6fecff6cdb48e85c43b5f1cf04728328cb8ed4cd23ec1f7b4f0c48869015d25"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/sources/src/scripts/ImageSolver/ImageSolverEngine.js",
+      "bytes": 70381,
+      "sha256": "9ec0c2e0a25f7a04dcaddd347eff58b9fc711d3df5d6b012406ccba9e283b7e0"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/stars-reference.csv",
+      "bytes": 1110,
+      "sha256": "7bce3ed29e81670e8648f69abc0fa0b622d59d58a273351ec6062f5f0162607b"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/stars-target.csv",
+      "bytes": 839,
+      "sha256": "79ea8958f4ae793d49e246f629fdcfe067d471778d20e1edcbbe3ff5efb1d8e8"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/stderr.log",
+      "bytes": 534,
+      "sha256": "ab5520030d82e0780c1a2f321039386868676c2723a39fa18751ab802df9221c"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "pi-astrometry-seed-variants-20261013-v1/terminal.json",
+      "bytes": 38,
+      "sha256": "c4a2acdc83b0ab2d7eb74f70be3cafa2e2f0b82a34b2d4e0a869faf60c11f973"
+    }
+  ]
+}

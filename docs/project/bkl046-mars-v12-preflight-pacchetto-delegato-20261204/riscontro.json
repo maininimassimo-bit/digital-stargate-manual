@@ -1,0 +1,52 @@
+{
+  "schema": "BKL046_MARS_V12_TRANSITION_STAGING_PREFLIGHT_TEST_V1",
+  "exactManifestSha256": "e2b486fd16151d047a1431b0850fa20e719db76305ad37b14c7066d6e090c383",
+  "exactSubjectSha256": "b11dd36f2d582f1c4b68d01c6c6292f4cff3774774462ac3bac84b24be9b8532",
+  "historicalOwnerAttestation": {
+    "olderReservation": "4cbfc473-7bd6-4314-a58c-92728127a9e8",
+    "trustSha256": "5a2fda295c373c1fb66cc8f09327def53f73a4ad1b6996be2ee5f9ca5c4632bb",
+    "trustSchema": "BKL046_RECOVERY_TRUST_V1",
+    "currentTransitionTrustRejected": true
+  },
+  "stageRejected": [
+    {
+      "name": "previous-owner-attested-v334-trust",
+      "error": "MARS_TRANSITION_TRUST_SCOPE"
+    },
+    {
+      "name": "candidate-trust-under-stale-pin",
+      "error": "MARS_TRANSITION_TRUST_PIN"
+    },
+    {
+      "name": "altered-manifest",
+      "error": "MARS_PREFLIGHT_MANIFEST_PIN"
+    },
+    {
+      "name": "other-reservation",
+      "error": "MARS_PREFLIGHT_SUBJECT_PIN"
+    },
+    {
+      "name": "rq-not-bound-to-arb",
+      "error": "MARS_TRANSITION_SIGNATURE_SCOPE"
+    },
+    {
+      "name": "grant-expired",
+      "error": "MARS_TRANSITION_GRANT_TIME"
+    },
+    {
+      "name": "grant-starts-service",
+      "error": "MARS_TRANSITION_SIGNATURE_SCOPE"
+    },
+    {
+      "name": "grant-wrong-key",
+      "error": "MARS_TRANSITION_SIGNATURE_INVALID"
+    }
+  ],
+  "fixturePacketVerified": true,
+  "fixtureKeysGeneratedInMemoryOnly": true,
+  "authorizesDeployment": false,
+  "productionKeysUsed": false,
+  "productionAnchorInstalled": false,
+  "r4Changed": false,
+  "pixInsightStarted": false
+}

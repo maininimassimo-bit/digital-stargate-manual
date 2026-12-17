@@ -1,0 +1,20 @@
+{
+  "schema": "BKL046_DECAM_R_ONLY_DIAGNOSTIC_PROTOCOL_V1",
+  "fields": {
+    "NGC1365": {
+      "folder": "BKL046-DECam-DES-indipendente-v454",
+      "code": "f93dddab98d689124dcf126187d4a597960967cd4f4e106814d6dc85a1851972",
+      "result": "3ac3c3bd29f7250c6ba1928b4fa43d5c9e8ef98c69d8e42ce4bae72e0b870ab2",
+      "catalog": "DES DR2"
+    },
+    "NGC2207": {
+      "folder": "BKL046-DECam-NGC2207-DELVE-v455",
+      "code": "e071b8c09aab6e65dd8c90a53b673cc7b8accc02002094ef978b04c5f6934571",
+      "result": "20d8a79e5a90fea7c59e356d402cd0bdbfac515ce4df42c113bc7a46675cc28d",
+      "catalog": "DELVE DR2"
+    }
+  },
+  "method": "Subtract only the r offset from the same three donor CCDs, based on fixed v451 synthetic transformation. Do not select or refit parameters using DES or DELVE. Check all five DR4 figure variants from both prior protocols. The raw g RMS must match exactly.",
+  "decision": "Exploratory post-hoc method comparison. Evaluate strict improvement for both r and g-r versus raw with g preserved, and all metric deltas versus both-band. Freeze the method and outcome separately before any prospective replication.",
+  "limits": "Repeated stars within field and different reference catalogues between fields. DES and DELVE exposures postdate-separated from targets, shared DECam, and potential target PS1-to-DELVE calibration link. No automatic decision rule or scientific closure."
+}

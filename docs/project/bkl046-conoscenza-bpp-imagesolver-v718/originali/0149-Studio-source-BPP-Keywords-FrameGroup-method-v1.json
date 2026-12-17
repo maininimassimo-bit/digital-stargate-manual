@@ -1,0 +1,40 @@
+{
+  "date": "2026-10-13",
+  "status": "KEYWORDS_FULL_SOURCE_AND_FRAMEGROUP_SELECTED_METHOD_READ_NATIVE_TESTS_PENDING",
+  "sources": [
+    {
+      "file": "BPP-Keywords.js",
+      "sha256": "d5c2b060dacee8e26033a99493e06701a5e30525b391bce35358b877dc9d5d9c",
+      "reviewedLines": [
+        1,
+        234
+      ]
+    },
+    {
+      "file": "BPP-FrameGroup.js",
+      "sha256": "6cffb0393606608e8eac19dbb026d3acd25752b28810feac413d990d4ed509f6",
+      "reviewedLines": [
+        1230,
+        1311
+      ],
+      "completeFileRead": false,
+      "nativeMethodTargetLines": [
+        1249,
+        1282
+      ]
+    }
+  ],
+  "findings": [
+    "Keywords.add controlla nome vuoto e duplicati esatti,ma non impone una cardinalità massima della lista.",
+    "Keywords.replace evita collisioni,ma non ripete il controllo di nome vuoto presente in add.",
+    "Filtri di modo usano maschere di bit;il filtraggio restituisce un oggetto vuoto quando groupingKeywordsEnabled è falso.",
+    "FrameGroup.keywordsMatchCount conta le chiavi del ricevente,senza un tetto di9.",
+    "La presenza nel confronto è controllata mediante truthiness del valore,non mediante presenza della proprietà. Valori vuoti richiedono una verifica del dominio ammesso."
+  ],
+  "limitations": [
+    "Nessuna nuova prova nativa svolta da questa lettura.",
+    "FrameGroup intero,GUI,estrazione dei keyword da file e domini delle mappe di valori restano da verificare.",
+    "La lista software non limitata non dimostra il limite effettivo della GUI."
+  ],
+  "activatedInPortal": false
+}

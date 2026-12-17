@@ -1,0 +1,10 @@
+{
+  "schema": "BKL046_DECAM_FOURTH_FIELD_PLAN_V1",
+  "rCatalogueSha256": "6e2dd9ba371ea7aa7657d0cda1d49254c411b958cbcc28a4dd3d69bcfee982c8",
+  "searchCodeSha256": "0bb699052d4cdf2f0236ea56dd81f4f203717f691dfc9fb2ed3ceadd682fac26",
+  "endpoint": "https://astroarchive.noirlab.edu/api/adv_search/find/?rectype=file&limit=250",
+  "fields": ["M104", "NGC300", "NGC55", "NGC5128"],
+  "method": "Reuse v403 search for all archived public r anchors across the listed fields. Require exact r SCI/DQ positive controls. Record all g candidates, then limit selection to same exposure time and separations at most 600 s. Use at most one pair per UT filename date per field, ranked by separation and then exposure identity. Rank fields by number of retained dates then closest pair and field name. All ranks are fixed before examining any pixels.",
+  "releaseCutoff": "2026-12-01",
+  "scope": "Select a field for a prospective check of g-only rate transfer and report metadata only. Visits on one UT date do not provide night-level replication."
+}

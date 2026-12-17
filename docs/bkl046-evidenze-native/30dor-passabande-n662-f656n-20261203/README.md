@@ -1,0 +1,5 @@
+# BKL-046 · Risposta relativa N662/F656N a Hα e [N II]
+
+Il diagnostico interpola le curve N662 di KRED e F656N UVIS2 distribuita da SVO, conservando URL e SHA-256. Usa una griglia di velocità e rapporti di riga ipotetici. Per la riga [N II] 6583, che cade fuori dalla tabella UVIS2, assume risposta nulla solo nel modello e registra l’assenza di supporto tabulato. Tratta le convenzioni aria e vuoto come due ipotesi distinte da risolvere prima della fotometria.
+
+Con [N II] 6583/Hα pari a 0,3 e 250 km/s, la differenza relativa dopo normalizzazione al caso Hα puro è circa +29% nell’ipotesi aria e +20% nell’ipotesi vuoto. Nel secondo modello varia da +26% a −22% passando da 200 a 350 km/s. Questi risultati dipendono da ipotesi e non sono una misura della velocità, della composizione locale o delle ali fuori banda. Prima di fissare un trasferimento serve spettroscopia locale e un controllo del sistema di lunghezze d’onda. [Passabanda WFC3](https://www.stsci.edu/hst/instrumentation/wfc3/performance/throughputs) · [Procedura DeMCELS](https://arxiv.org/html/2409.04846v1) · [Confronto fra tessere](../30dor-demcels-confronto-tessere-20261203/README.md)

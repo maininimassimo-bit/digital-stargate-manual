@@ -1,0 +1,40 @@
+{
+  "status": "VERIFIED_CALCULATE_ONLY_PROPERTIES_WITHOUT_APPLIED_PIXEL_TRANSFORMATION",
+  "sourceReport": {
+    "path": "F:\\Codex\\Produzione\\2026-10-13\\Digital-StarGate-PixInsight\\work\\Studio-SPCC-fondo-MAD-zero-v1.json",
+    "sha256": "4cf508f7cc4c6ca6f685a974a73fe968d8012f1b961b65b1e798dce30f014eab"
+  },
+  "calculateOnly": {
+    "nativeReturn": true,
+    "applyCalibration": false,
+    "pixelsExactlyEqualParent": true,
+    "beforeCalibrationPropertyKeys": [],
+    "afterCalibrationPropertyKeys": [
+      "PCL:SPCC:WhiteBalanceFactors",
+      "PCL:Signature:ColorCalibration"
+    ],
+    "reportedProcessSignature": "process=SpectrophotometricColorCalibration,version=1.9.7,timestamp=2026-10-14T11:12:10.587Z",
+    "newAppliedCalibrationEstablished": false
+  },
+  "applicationVersion": "PixInsight1.9.5build1706",
+  "reportedProcessSignatureVersion": "1.9.7",
+  "versionQualification": "Process signature version is distinct fromapplicationversion; native-reportedtext doesnot independentlybind theloadedmodulebinary ortrainedmodelversion.",
+  "checkpointInterpretation": "applyCalibration=false yieldscomputedcalibrationdata whileimage pixels inheritparentstate. A ColorCalibration signature/property isnot proofthat thisexecution applieda correction. An unchangedimage withapply=true isnot automaticallyinvalid:identitycorrections canbevalid.",
+  "backgroundCase": {
+    "nativeTrue": true,
+    "enabled": true,
+    "referenceVectorPrinted": [
+      0,
+      0,
+      0
+    ],
+    "outputEqualsBNDisabledBaseline": true,
+    "outputBackgroundMedianChannelSpan": 0.007272572256624699,
+    "scientificNeutralityEstablished": false
+  },
+  "nativeAttemptsAddedByThisReport": 0,
+  "newIndependentNoiseImages": 0,
+  "platformRuleImplemented": false,
+  "scientificAdmission": false,
+  "completeStudy": false
+}

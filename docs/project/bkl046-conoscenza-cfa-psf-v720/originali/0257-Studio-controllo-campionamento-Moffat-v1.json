@@ -1,0 +1,4432 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_PAIRED_NATIVE_CONTROLS_WITH_RETAINED_COMPUTATIONAL_FAILURES",
+  "build": 1706,
+  "nativeCases": 72,
+  "dependentProfilePairs": 36,
+  "nativeFitCalls": 216,
+  "returnedFits": 178,
+  "emptyFitCalls": 38,
+  "nativeEnumValues": {
+    "Auto": 999,
+    "Default": 0,
+    "Gaussian": 0,
+    "Invalid": -1,
+    "Lorentzian": 8,
+    "Moffat": 1,
+    "Moffat15": 7,
+    "Moffat25": 6,
+    "Moffat4": 5,
+    "Moffat6": 4,
+    "Moffat8": 3,
+    "MoffatA": 2,
+    "VariableShape": 9
+  },
+  "enumDocumentAgreement": true,
+  "pointControls": [
+    {
+      "caseID": "moffat_00_point",
+      "pairID": "moffat_00",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.5364946555786159,
+        0.5364946555786159
+      ],
+      "modelParameters": {
+        "id": "moffat_00",
+        "alpha": 0.35,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.3499999999999999,
+        "sy": 0.3499999999999999,
+        "fwhmX": 0.5364946555786158,
+        "fwhmY": 0.5364946555786158,
+        "A": 0.012992240252399622,
+        "B": 0.0001,
+        "flux": 0.01731254074745836,
+        "signalCount": 9,
+        "signal": 0.015586375459744981,
+        "mad": 3.719713672570801e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_01_point",
+      "pairID": "moffat_01",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.5364946555786159,
+        0.32189679334716953
+      ],
+      "modelParameters": {
+        "id": "moffat_01",
+        "alpha": 0.35,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 135,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.3499999999999999,
+        "sy": 0.21,
+        "fwhmX": 0.5364946555786158,
+        "fwhmY": 0.32189679334716953,
+        "A": 0.02165373375399937,
+        "B": 0.0001,
+        "flux": 0.025080819558828855,
+        "signalCount": 9,
+        "signal": 0.02369327089783577,
+        "mad": 3.263091152758542e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_02_point",
+      "pairID": "moffat_02",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.5364946555786159,
+        0.5364946555786159
+      ],
+      "modelParameters": {
+        "id": "moffat_02",
+        "alpha": 0.35,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 0,
+        "x": 12.75,
+        "y": 13,
+        "sx": 0.3500000000000001,
+        "sy": 0.35000000000000003,
+        "fwhmX": 0.536494655578616,
+        "fwhmY": 0.536494655578616,
+        "A": 0.012992240252399619,
+        "B": 0.0001,
+        "flux": 0.007730963810849234,
+        "signalCount": 8,
+        "signal": 0.0058225116555805905,
+        "mad": 3.638813836726427e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_03_point",
+      "pairID": "moffat_03",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.5364946555786159,
+        0.32189679334716953
+      ],
+      "modelParameters": {
+        "id": "moffat_03",
+        "alpha": 0.35,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 135,
+        "x": 12.75,
+        "y": 13,
+        "sx": 0.35,
+        "sy": 0.21000000000000002,
+        "fwhmX": 0.5364946555786159,
+        "fwhmY": 0.3218967933471696,
+        "A": 0.021653733753999368,
+        "B": 0.0001,
+        "flux": 0.007054169555408914,
+        "signalCount": 6,
+        "signal": 0.005269490570201696,
+        "mad": 3.627014697763379e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_04_point",
+      "pairID": "moffat_04",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.3956752156487921,
+        0.3956752156487921
+      ],
+      "modelParameters": {
+        "id": "moffat_04",
+        "alpha": 0.35,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.35,
+        "sy": 0.3499999999999999,
+        "fwhmX": 0.3956752156487921,
+        "fwhmY": 0.395675215648792,
+        "A": 0.03897672075719887,
+        "B": 0.0001,
+        "flux": 0.039788976110583164,
+        "signalCount": 9,
+        "signal": 0.03971487804732664,
+        "mad": 3.640796570532102e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 3.3306690738754696e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_05_point",
+      "pairID": "moffat_05",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.3956752156487921,
+        0.23740512938927524
+      ],
+      "modelParameters": {
+        "id": "moffat_05",
+        "alpha": 0.35,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 135,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.3500000000000001,
+        "sy": 0.21,
+        "fwhmX": 0.3956752156487922,
+        "fwhmY": 0.23740512938927524,
+        "A": 0.06496120126199811,
+        "B": 0.0001,
+        "flux": 0.06535160020043748,
+        "signalCount": 5,
+        "signal": 0.06519905727977081,
+        "mad": 3.262720811602616e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_06_point",
+      "pairID": "moffat_06",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.3956752156487921,
+        0.3956752156487921
+      ],
+      "modelParameters": {
+        "id": "moffat_06",
+        "alpha": 0.35,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 0,
+        "x": 12.75,
+        "y": 13,
+        "sx": 0.35000000000000003,
+        "sy": 0.35,
+        "fwhmX": 0.39567521564879216,
+        "fwhmY": 0.3956752156487921,
+        "A": 0.038976720757198866,
+        "B": 0.0001,
+        "flux": 0.003989380051908441,
+        "signalCount": 6,
+        "signal": 0.003843537997413321,
+        "mad": 3.648997163385543e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_07_point",
+      "pairID": "moffat_07",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.3956752156487921,
+        0.23740512938927524
+      ],
+      "modelParameters": {
+        "id": "moffat_07",
+        "alpha": 0.35,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 135,
+        "x": 12.75,
+        "y": 13,
+        "sx": 0.3500000000000001,
+        "sy": 0.21000000000000005,
+        "fwhmX": 0.3956752156487922,
+        "fwhmY": 0.23740512938927533,
+        "A": 0.06496120126199807,
+        "B": 0.0001,
+        "flux": 0.002943020536186156,
+        "signalCount": 6,
+        "signal": 0.002862896109629619,
+        "mad": 3.5448873740711274e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 4.440892098500626e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_08_point",
+      "pairID": "moffat_08",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.28565578830525573,
+        0.28565578830525573
+      ],
+      "modelParameters": {
+        "id": "moffat_08",
+        "alpha": 0.35,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 4.500000000000022,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.35000000000000214,
+        "sy": 0.35000000000000214,
+        "fwhmX": 0.2856557883052568,
+        "fwhmY": 0.2856557883052568,
+        "A": 0.09094568176679735,
+        "B": 0.0001,
+        "flux": 0.09096378936185287,
+        "signalCount": 5,
+        "signal": 0.09096272750836996,
+        "mad": 3.703592985062805e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 3.774758283725532e-15,
+      "betaRelativeDifference": 4.884981308350689e-15,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_09_point",
+      "pairID": "moffat_09",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.28565578830525573,
+        0.17139347298315344
+      ],
+      "modelParameters": {
+        "id": "moffat_09",
+        "alpha": 0.35,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 4.500000000000873,
+        "theta": 135,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.350000000000103,
+        "sy": 0.21000000000006047,
+        "fwhmX": 0.28565578830530997,
+        "fwhmY": 0.17139347298318489,
+        "A": 0.1515761362779956,
+        "B": 0.0001,
+        "flux": 0.15157903592201635,
+        "signalCount": 5,
+        "signal": 0.151578194873466,
+        "mad": 3.489098342026447e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 1.8984813721090177e-13,
+      "betaRelativeDifference": 1.9406698470447736e-13,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_10_point",
+      "pairID": "moffat_10",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 0,
+      "underlyingFWHM": [
+        0.28565578830525573,
+        0.28565578830525573
+      ],
+      "modelParameters": {
+        "id": "moffat_10",
+        "alpha": 0.35,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "frozenComputationalControlPass": false
+    },
+    {
+      "caseID": "moffat_11_point",
+      "pairID": "moffat_11",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 0,
+      "underlyingFWHM": [
+        0.28565578830525573,
+        0.17139347298315344
+      ],
+      "modelParameters": {
+        "id": "moffat_11",
+        "alpha": 0.35,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "frozenComputationalControlPass": false
+    },
+    {
+      "caseID": "moffat_12_point",
+      "pairID": "moffat_12",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.2262734984654078,
+        1.2262734984654078
+      ],
+      "modelParameters": {
+        "id": "moffat_12",
+        "alpha": 0.8,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.8000000000000002,
+        "sy": 0.8,
+        "fwhmX": 1.226273498465408,
+        "fwhmY": 1.2262734984654078,
+        "A": 0.0024867959858108635,
+        "B": 0.00010000000000000006,
+        "flux": 0.009723158943557854,
+        "signalCount": 21,
+        "signal": 0.007369091211377325,
+        "mad": 5.480520253491402e-20
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_13_point",
+      "pairID": "moffat_13",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.2262734984654078,
+        0.7357640990792447
+      ],
+      "modelParameters": {
+        "id": "moffat_13",
+        "alpha": 0.8,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 135,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.8,
+        "sy": 0.48000000000000004,
+        "fwhmX": 1.2262734984654078,
+        "fwhmY": 0.7357640990792447,
+        "A": 0.004144659976351443,
+        "B": 0.0001,
+        "flux": 0.010513648496235255,
+        "signalCount": 15,
+        "signal": 0.00803953666053278,
+        "mad": 3.670891924512165e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.0,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_14_point",
+      "pairID": "moffat_14",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.2262734984654078,
+        1.2262734984654078
+      ],
+      "modelParameters": {
+        "id": "moffat_14",
+        "alpha": 0.8,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 0,
+        "x": 12.75,
+        "y": 13,
+        "sx": 0.7999999999999997,
+        "sy": 0.7999999999999996,
+        "fwhmX": 1.2262734984654073,
+        "fwhmY": 1.2262734984654071,
+        "A": 0.002486795985810865,
+        "B": 0.0001,
+        "flux": 0.009293711106325804,
+        "signalCount": 20,
+        "signal": 0.006840613472591099,
+        "mad": 4.2117339096312595e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 5.551115123125783e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_15_point",
+      "pairID": "moffat_15",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.2262734984654078,
+        0.7357640990792447
+      ],
+      "modelParameters": {
+        "id": "moffat_15",
+        "alpha": 0.8,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 135,
+        "x": 12.75,
+        "y": 13,
+        "sx": 0.8000000000000005,
+        "sy": 0.48000000000000015,
+        "fwhmX": 1.2262734984654085,
+        "fwhmY": 0.7357640990792449,
+        "A": 0.004144659976351439,
+        "B": 0.0001,
+        "flux": 0.009232338191852523,
+        "signalCount": 16,
+        "signal": 0.006919493397824539,
+        "mad": 3.602636438613564e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 4.440892098500626e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_16_point",
+      "pairID": "moffat_16",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.9044004929115248,
+        0.9044004929115248
+      ],
+      "modelParameters": {
+        "id": "moffat_16",
+        "alpha": 0.8,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.8,
+        "sy": 0.7999999999999999,
+        "fwhmX": 0.9044004929115248,
+        "fwhmY": 0.9044004929115247,
+        "A": 0.007460387957432594,
+        "B": 0.0001,
+        "flux": 0.01187776733509886,
+        "signalCount": 9,
+        "signal": 0.011162862309374428,
+        "mad": 3.45572267351395e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 1.1102230246251565e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_17_point",
+      "pairID": "moffat_17",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.9044004929115248,
+        0.5426402957469149
+      ],
+      "modelParameters": {
+        "id": "moffat_17",
+        "alpha": 0.8,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 135,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.8000000000000002,
+        "sy": 0.48,
+        "fwhmX": 0.904400492911525,
+        "fwhmY": 0.5426402957469149,
+        "A": 0.012433979929054323,
+        "B": 0.0001,
+        "flux": 0.01524992882039953,
+        "signalCount": 9,
+        "signal": 0.014841341639356556,
+        "mad": 3.4411032627994676e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_18_point",
+      "pairID": "moffat_18",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.9044004929115248,
+        0.9044004929115248
+      ],
+      "modelParameters": {
+        "id": "moffat_18",
+        "alpha": 0.8,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 0,
+        "x": 12.75,
+        "y": 13,
+        "sx": 0.8,
+        "sy": 0.7999999999999999,
+        "fwhmX": 0.9044004929115248,
+        "fwhmY": 0.9044004929115247,
+        "A": 0.007460387957432595,
+        "B": 0.0001,
+        "flux": 0.009213130415754894,
+        "signalCount": 14,
+        "signal": 0.008785177342599274,
+        "mad": 3.464565419139572e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 1.1102230246251565e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_19_point",
+      "pairID": "moffat_19",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.9044004929115248,
+        0.5426402957469149
+      ],
+      "modelParameters": {
+        "id": "moffat_19",
+        "alpha": 0.8,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 135,
+        "x": 12.75,
+        "y": 13,
+        "sx": 0.8000000000000003,
+        "sy": 0.4800000000000002,
+        "fwhmX": 0.9044004929115251,
+        "fwhmY": 0.5426402957469151,
+        "A": 0.012433979929054312,
+        "B": 0.0001,
+        "flux": 0.008447690236938176,
+        "signalCount": 10,
+        "signal": 0.007931276161997023,
+        "mad": 3.520270502482783e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 4.440892098500626e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_20_point",
+      "pairID": "moffat_20",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.652927516126299,
+        0.652927516126299
+      ],
+      "modelParameters": {
+        "id": "moffat_20",
+        "alpha": 0.8,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 4.499999999999997,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.7999999999999997,
+        "sy": 0.7999999999999997,
+        "fwhmX": 0.6529275161262991,
+        "fwhmY": 0.6529275161262991,
+        "A": 0.01740757190067605,
+        "B": 0.0001,
+        "flux": 0.01855359878978061,
+        "signalCount": 9,
+        "signal": 0.01853479565025245,
+        "mad": 3.0221471690698726e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 5.551115123125783e-16,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_21_point",
+      "pairID": "moffat_21",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.652927516126299,
+        0.39175650967577935
+      ],
+      "modelParameters": {
+        "id": "moffat_21",
+        "alpha": 0.8,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 4.500000000000009,
+        "theta": 135,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.8000000000000015,
+        "sy": 0.48000000000000087,
+        "fwhmX": 0.6529275161262996,
+        "fwhmY": 0.3917565096757798,
+        "A": 0.029012619834460088,
+        "B": 0.0001,
+        "flux": 0.029358356419402043,
+        "signalCount": 9,
+        "signal": 0.02935290090188519,
+        "mad": 3.538238422048633e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 1.1102230246251565e-15,
+      "betaRelativeDifference": 1.9984014443252818e-15,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_22_point",
+      "pairID": "moffat_22",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.652927516126299,
+        0.652927516126299
+      ],
+      "modelParameters": {
+        "id": "moffat_22",
+        "alpha": 0.8,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 4.500000000000001,
+        "theta": 0,
+        "x": 12.75,
+        "y": 13,
+        "sx": 0.8000000000000002,
+        "sy": 0.8,
+        "fwhmX": 0.6529275161262991,
+        "fwhmY": 0.652927516126299,
+        "A": 0.01740757190067605,
+        "B": 0.0001,
+        "flux": 0.006845286693596502,
+        "signalCount": 8,
+        "signal": 0.006806159810311474,
+        "mad": 3.370966809610687e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 2.220446049250313e-16,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_23_point",
+      "pairID": "moffat_23",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 0,
+      "underlyingFWHM": [
+        0.652927516126299,
+        0.39175650967577935
+      ],
+      "modelParameters": {
+        "id": "moffat_23",
+        "alpha": 0.8,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "frozenComputationalControlPass": false
+    },
+    {
+      "caseID": "moffat_24_point",
+      "pairID": "moffat_24",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        2.4525469969308156,
+        2.4525469969308156
+      ],
+      "modelParameters": {
+        "id": "moffat_24",
+        "alpha": 1.6,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 1.6,
+        "sy": 1.6,
+        "fwhmX": 2.4525469969308156,
+        "fwhmY": 2.4525469969308156,
+        "A": 0.0006216989964527161,
+        "B": 0.0001,
+        "flux": 0.008857869149247263,
+        "signalCount": 49,
+        "signal": 0.006243420789769702,
+        "mad": 4.425289566622281e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.0,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_25_point",
+      "pairID": "moffat_25",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        2.4525469969308156,
+        1.4715281981584893
+      ],
+      "modelParameters": {
+        "id": "moffat_25",
+        "alpha": 1.6,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 135,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 1.6,
+        "sy": 0.9599999999999999,
+        "fwhmX": 2.4525469969308156,
+        "fwhmY": 1.4715281981584891,
+        "A": 0.0010361649940878604,
+        "B": 0.0001,
+        "flux": 0.0090968790860122,
+        "signalCount": 33,
+        "signal": 0.006231644984059875,
+        "mad": 4.056457304756752e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 1.1102230246251565e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_26_point",
+      "pairID": "moffat_26",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        2.4525469969308156,
+        2.4525469969308156
+      ],
+      "modelParameters": {
+        "id": "moffat_26",
+        "alpha": 1.6,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 0,
+        "x": 12.75,
+        "y": 13,
+        "sx": 1.5999999999999999,
+        "sy": 1.5999999999999996,
+        "fwhmX": 2.452546996930815,
+        "fwhmY": 2.452546996930815,
+        "A": 0.0006216989964527162,
+        "B": 0.0001,
+        "flux": 0.008853870804809132,
+        "signalCount": 52,
+        "signal": 0.006341683008802157,
+        "mad": 4.0997232866185745e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_27_point",
+      "pairID": "moffat_27",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        2.4525469969308156,
+        1.4715281981584893
+      ],
+      "modelParameters": {
+        "id": "moffat_27",
+        "alpha": 1.6,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 135.00000000000003,
+        "x": 12.75,
+        "y": 13,
+        "sx": 1.6,
+        "sy": 0.96,
+        "fwhmX": 2.4525469969308156,
+        "fwhmY": 1.4715281981584893,
+        "A": 0.0010361649940878606,
+        "B": 0.0001,
+        "flux": 0.009076808699992034,
+        "signalCount": 38,
+        "signal": 0.006468205883166241,
+        "mad": 4.7032661863574794e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.0,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_28_point",
+      "pairID": "moffat_28",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.8088009858230496,
+        1.8088009858230496
+      ],
+      "modelParameters": {
+        "id": "moffat_28",
+        "alpha": 1.6,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 1.6000000000000003,
+        "sy": 1.6000000000000003,
+        "fwhmX": 1.80880098582305,
+        "fwhmY": 1.80880098582305,
+        "A": 0.0018650969893581483,
+        "B": 0.0001,
+        "flux": 0.010004087292260256,
+        "signalCount": 25,
+        "signal": 0.008819510268227047,
+        "mad": 3.2136361226947597e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_29_point",
+      "pairID": "moffat_29",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.8088009858230496,
+        1.0852805914938297
+      ],
+      "modelParameters": {
+        "id": "moffat_29",
+        "alpha": 1.6,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 135,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 1.6000000000000003,
+        "sy": 0.9600000000000002,
+        "fwhmX": 1.80880098582305,
+        "fwhmY": 1.08528059149383,
+        "A": 0.0031084949822635806,
+        "B": 0.0001,
+        "flux": 0.010123228360589747,
+        "signalCount": 21,
+        "signal": 0.009212649826138418,
+        "mad": 3.662570634546845e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_30_point",
+      "pairID": "moffat_30",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.8088009858230496,
+        1.8088009858230496
+      ],
+      "modelParameters": {
+        "id": "moffat_30",
+        "alpha": 1.6,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 0,
+        "x": 12.75,
+        "y": 13,
+        "sx": 1.5999999999999999,
+        "sy": 1.5999999999999999,
+        "fwhmX": 1.8088009858230494,
+        "fwhmY": 1.8088009858230494,
+        "A": 0.0018650969893581483,
+        "B": 0.0001,
+        "flux": 0.009975030537540041,
+        "signalCount": 28,
+        "signal": 0.008944123807969086,
+        "mad": 3.793609044990624e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 1.1102230246251565e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_31_point",
+      "pairID": "moffat_31",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.8088009858230496,
+        1.0852805914938297
+      ],
+      "modelParameters": {
+        "id": "moffat_31",
+        "alpha": 1.6,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 135.00000000000003,
+        "x": 12.75,
+        "y": 13,
+        "sx": 1.6000000000000003,
+        "sy": 0.9600000000000001,
+        "fwhmX": 1.80880098582305,
+        "fwhmY": 1.08528059149383,
+        "A": 0.00310849498226358,
+        "B": 0.0001,
+        "flux": 0.009945224563025434,
+        "signalCount": 20,
+        "signal": 0.00892202369621572,
+        "mad": 3.620653935845254e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_32_point",
+      "pairID": "moffat_32",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.305855032252598,
+        1.305855032252598
+      ],
+      "modelParameters": {
+        "id": "moffat_32",
+        "alpha": 1.6,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 4.499999999999997,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 1.5999999999999994,
+        "sy": 1.5999999999999992,
+        "fwhmX": 1.3058550322525981,
+        "fwhmY": 1.305855032252598,
+        "A": 0.004351892975169013,
+        "B": 0.0001,
+        "flux": 0.010213052796348944,
+        "signalCount": 21,
+        "signal": 0.010113326715217877,
+        "mad": 3.754605451528749e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 5.551115123125783e-16,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_33_point",
+      "pairID": "moffat_33",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.305855032252598,
+        0.7835130193515587
+      ],
+      "modelParameters": {
+        "id": "moffat_33",
+        "alpha": 1.6,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 1.9949906952913743,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.642765777552154,
+        "sy": 0.6426953680103573,
+        "fwhmX": 0.8285894445066659,
+        "fwhmY": 0.8284986795574997,
+        "A": 0.007253998357082891,
+        "B": 9.853913217102742e-05,
+        "flux": 0.011721569991210448,
+        "signalCount": 9,
+        "signal": 0.010839525985128207,
+        "mad": 1.3957417211697355e-06
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.36548129459871936,
+      "betaRelativeDifference": 0.5566687343796946,
+      "frozenComputationalControlPass": false
+    },
+    {
+      "caseID": "moffat_34_point",
+      "pairID": "moffat_34",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.305855032252598,
+        1.305855032252598
+      ],
+      "modelParameters": {
+        "id": "moffat_34",
+        "alpha": 1.6,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 4.499999999999999,
+        "theta": 0,
+        "x": 12.75,
+        "y": 13,
+        "sx": 1.5999999999999999,
+        "sy": 1.5999999999999999,
+        "fwhmX": 1.3058550322525977,
+        "fwhmY": 1.3058550322525977,
+        "A": 0.004351892975169012,
+        "B": 0.0001,
+        "flux": 0.009897353344474499,
+        "signalCount": 18,
+        "signal": 0.009736353692217614,
+        "mad": 3.4894337164379735e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 2.220446049250313e-16,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_35_point",
+      "pairID": "moffat_35",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 0,
+      "underlyingFWHM": [
+        1.305855032252598,
+        0.7835130193515587
+      ],
+      "modelParameters": {
+        "id": "moffat_35",
+        "alpha": 1.6,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "frozenComputationalControlPass": false
+    }
+  ],
+  "passedPointControls": 31,
+  "failedPointControls": 5,
+  "missingMatchedPointFits": 4,
+  "validButFailedPointControls": 1,
+  "diagnostics": [
+    {
+      "caseID": "moffat_00_point",
+      "pairID": "moffat_00",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.5364946555786159,
+        0.5364946555786159
+      ],
+      "modelParameters": {
+        "id": "moffat_00",
+        "alpha": 0.35,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.3499999999999999,
+        "sy": 0.3499999999999999,
+        "fwhmX": 0.5364946555786158,
+        "fwhmY": 0.5364946555786158,
+        "A": 0.012992240252399622,
+        "B": 0.0001,
+        "flux": 0.01731254074745836,
+        "signalCount": 9,
+        "signal": 0.015586375459744981,
+        "mad": 3.719713672570801e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_00_integrated",
+      "pairID": "moffat_00",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.5364946555786159,
+        0.5364946555786159
+      ],
+      "modelParameters": {
+        "id": "moffat_00",
+        "alpha": 0.35,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 0,
+        "x": 12.499999980490097,
+        "y": 12.499999984341587,
+        "sx": 0.5714146460125399,
+        "sy": 0.571414633436831,
+        "fwhmX": 0.8758882963002123,
+        "fwhmY": 0.875888277023639,
+        "A": 0.004687347804116811,
+        "B": 9.86685959109552e-05,
+        "flux": 0.010580121294443192,
+        "signalCount": 13,
+        "signal": 0.008252473923673353,
+        "mad": 1.0750836359032502e-06
+      },
+      "centerDifferencePixels": 2.5016439016531967e-08,
+      "widthRelativeDifference": 0.6326132743215425,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_01_point",
+      "pairID": "moffat_01",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.5364946555786159,
+        0.32189679334716953
+      ],
+      "modelParameters": {
+        "id": "moffat_01",
+        "alpha": 0.35,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 135,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.3499999999999999,
+        "sy": 0.21,
+        "fwhmX": 0.5364946555786158,
+        "fwhmY": 0.32189679334716953,
+        "A": 0.02165373375399937,
+        "B": 0.0001,
+        "flux": 0.025080819558828855,
+        "signalCount": 9,
+        "signal": 0.02369327089783577,
+        "mad": 3.263091152758542e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_01_integrated",
+      "pairID": "moffat_01",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.5364946555786159,
+        0.32189679334716953
+      ],
+      "modelParameters": {
+        "id": "moffat_01",
+        "alpha": 0.35,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 135.00000067556076,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.6053137650733704,
+        "sy": 0.4252729570146732,
+        "fwhmX": 0.9278502854572374,
+        "fwhmY": 0.6518761960013904,
+        "A": 0.005525689329023622,
+        "B": 9.875323081441227e-05,
+        "flux": 0.01057760361487974,
+        "signalCount": 11,
+        "signal": 0.008456757840810902,
+        "mad": 9.58116073464729e-07
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 1.0251093191174916,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_02_point",
+      "pairID": "moffat_02",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.5364946555786159,
+        0.5364946555786159
+      ],
+      "modelParameters": {
+        "id": "moffat_02",
+        "alpha": 0.35,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 0,
+        "x": 12.75,
+        "y": 13,
+        "sx": 0.3500000000000001,
+        "sy": 0.35000000000000003,
+        "fwhmX": 0.536494655578616,
+        "fwhmY": 0.536494655578616,
+        "A": 0.012992240252399619,
+        "B": 0.0001,
+        "flux": 0.007730963810849234,
+        "signalCount": 8,
+        "signal": 0.0058225116555805905,
+        "mad": 3.638813836726427e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_02_integrated",
+      "pairID": "moffat_02",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.5364946555786159,
+        0.5364946555786159
+      ],
+      "modelParameters": {
+        "id": "moffat_02",
+        "alpha": 0.35,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 0,
+        "x": 12.789367634948261,
+        "y": 12.999999996490503,
+        "sx": 0.23960914065423242,
+        "sy": 0.23027960712945056,
+        "fwhmX": 0.36728292396794443,
+        "fwhmY": 0.3529822243248387,
+        "A": 0.04914326783677199,
+        "B": 9.970357854862396e-05,
+        "flux": 0.009932942117164893,
+        "signalCount": 6,
+        "signal": 0.007396350964896411,
+        "mad": 2.3461414781905454e-07
+      },
+      "centerDifferencePixels": 0.039367634948261614,
+      "widthRelativeDifference": 0.34205826534442696,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_03_point",
+      "pairID": "moffat_03",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.5364946555786159,
+        0.32189679334716953
+      ],
+      "modelParameters": {
+        "id": "moffat_03",
+        "alpha": 0.35,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 135,
+        "x": 12.75,
+        "y": 13,
+        "sx": 0.35,
+        "sy": 0.21000000000000002,
+        "fwhmX": 0.5364946555786159,
+        "fwhmY": 0.3218967933471696,
+        "A": 0.021653733753999368,
+        "B": 0.0001,
+        "flux": 0.007054169555408914,
+        "signalCount": 6,
+        "signal": 0.005269490570201696,
+        "mad": 3.627014697763379e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_03_integrated",
+      "pairID": "moffat_03",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 0,
+      "underlyingFWHM": [
+        0.5364946555786159,
+        0.32189679334716953
+      ],
+      "modelParameters": {
+        "id": "moffat_03",
+        "alpha": 0.35,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      }
+    },
+    {
+      "caseID": "moffat_04_point",
+      "pairID": "moffat_04",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.3956752156487921,
+        0.3956752156487921
+      ],
+      "modelParameters": {
+        "id": "moffat_04",
+        "alpha": 0.35,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.35,
+        "sy": 0.3499999999999999,
+        "fwhmX": 0.3956752156487921,
+        "fwhmY": 0.395675215648792,
+        "A": 0.03897672075719887,
+        "B": 0.0001,
+        "flux": 0.039788976110583164,
+        "signalCount": 9,
+        "signal": 0.03971487804732664,
+        "mad": 3.640796570532102e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 3.3306690738754696e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_04_integrated",
+      "pairID": "moffat_04",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.3956752156487921,
+        0.3956752156487921
+      ],
+      "modelParameters": {
+        "id": "moffat_04",
+        "alpha": 0.35,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.5963320468280465,
+        "sy": 0.5963320468280465,
+        "fwhmX": 0.6741537463627797,
+        "fwhmY": 0.6741537463627797,
+        "A": 0.008475181396829415,
+        "B": 9.959281662324763e-05,
+        "flux": 0.010179290391542315,
+        "signalCount": 9,
+        "signal": 0.009914667327623295,
+        "mad": 3.7980648527368743e-07
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.7038058480801328,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_05_point",
+      "pairID": "moffat_05",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.3956752156487921,
+        0.23740512938927524
+      ],
+      "modelParameters": {
+        "id": "moffat_05",
+        "alpha": 0.35,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 135,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.3500000000000001,
+        "sy": 0.21,
+        "fwhmX": 0.3956752156487922,
+        "fwhmY": 0.23740512938927524,
+        "A": 0.06496120126199811,
+        "B": 0.0001,
+        "flux": 0.06535160020043748,
+        "signalCount": 5,
+        "signal": 0.06519905727977081,
+        "mad": 3.262720811602616e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_05_integrated",
+      "pairID": "moffat_05",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.3956752156487921,
+        0.23740512938927524
+      ],
+      "modelParameters": {
+        "id": "moffat_05",
+        "alpha": 0.35,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 135.00000000736014,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.6003913476948245,
+        "sy": 0.45201015103061704,
+        "fwhmX": 0.6787427884937675,
+        "fwhmY": 0.5109977542413785,
+        "A": 0.009060475137677557,
+        "B": 9.977237252262719e-05,
+        "flux": 0.010100236253952375,
+        "signalCount": 9,
+        "signal": 0.009953743084868445,
+        "mad": 2.1293446846986034e-07
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 1.1524292906219857,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_06_point",
+      "pairID": "moffat_06",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.3956752156487921,
+        0.3956752156487921
+      ],
+      "modelParameters": {
+        "id": "moffat_06",
+        "alpha": 0.35,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 0,
+        "x": 12.75,
+        "y": 13,
+        "sx": 0.35000000000000003,
+        "sy": 0.35,
+        "fwhmX": 0.39567521564879216,
+        "fwhmY": 0.3956752156487921,
+        "A": 0.038976720757198866,
+        "B": 0.0001,
+        "flux": 0.003989380051908441,
+        "signalCount": 6,
+        "signal": 0.003843537997413321,
+        "mad": 3.648997163385543e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_06_integrated",
+      "pairID": "moffat_06",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 0,
+      "underlyingFWHM": [
+        0.3956752156487921,
+        0.3956752156487921
+      ],
+      "modelParameters": {
+        "id": "moffat_06",
+        "alpha": 0.35,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      }
+    },
+    {
+      "caseID": "moffat_07_point",
+      "pairID": "moffat_07",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.3956752156487921,
+        0.23740512938927524
+      ],
+      "modelParameters": {
+        "id": "moffat_07",
+        "alpha": 0.35,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 135,
+        "x": 12.75,
+        "y": 13,
+        "sx": 0.3500000000000001,
+        "sy": 0.21000000000000005,
+        "fwhmX": 0.3956752156487922,
+        "fwhmY": 0.23740512938927533,
+        "A": 0.06496120126199807,
+        "B": 0.0001,
+        "flux": 0.002943020536186156,
+        "signalCount": 6,
+        "signal": 0.002862896109629619,
+        "mad": 3.5448873740711274e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 4.440892098500626e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_07_integrated",
+      "pairID": "moffat_07",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 0,
+      "underlyingFWHM": [
+        0.3956752156487921,
+        0.23740512938927524
+      ],
+      "modelParameters": {
+        "id": "moffat_07",
+        "alpha": 0.35,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      }
+    },
+    {
+      "caseID": "moffat_08_point",
+      "pairID": "moffat_08",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.28565578830525573,
+        0.28565578830525573
+      ],
+      "modelParameters": {
+        "id": "moffat_08",
+        "alpha": 0.35,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 4.500000000000022,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.35000000000000214,
+        "sy": 0.35000000000000214,
+        "fwhmX": 0.2856557883052568,
+        "fwhmY": 0.2856557883052568,
+        "A": 0.09094568176679735,
+        "B": 0.0001,
+        "flux": 0.09096378936185287,
+        "signalCount": 5,
+        "signal": 0.09096272750836996,
+        "mad": 3.703592985062805e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 3.774758283725532e-15,
+      "betaRelativeDifference": 4.884981308350689e-15,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_08_integrated",
+      "pairID": "moffat_08",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.28565578830525573,
+        0.28565578830525573
+      ],
+      "modelParameters": {
+        "id": "moffat_08",
+        "alpha": 0.35,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 7.008092428128938,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.8875050971073055,
+        "sy": 0.8875050971073054,
+        "fwhmX": 0.5723225154143918,
+        "fwhmY": 0.5723225154143917,
+        "A": 0.009867788023145953,
+        "B": 9.99999756532418e-05,
+        "flux": 0.010000015216647349,
+        "signalCount": 9,
+        "signal": 0.009999818891828879,
+        "mad": 2.562265412159625e-11
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 1.0035390103938662,
+      "betaRelativeDifference": 0.5573538729175418
+    },
+    {
+      "caseID": "moffat_09_point",
+      "pairID": "moffat_09",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.28565578830525573,
+        0.17139347298315344
+      ],
+      "modelParameters": {
+        "id": "moffat_09",
+        "alpha": 0.35,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 4.500000000000873,
+        "theta": 135,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.350000000000103,
+        "sy": 0.21000000000006047,
+        "fwhmX": 0.28565578830530997,
+        "fwhmY": 0.17139347298318489,
+        "A": 0.1515761362779956,
+        "B": 0.0001,
+        "flux": 0.15157903592201635,
+        "signalCount": 5,
+        "signal": 0.151578194873466,
+        "mad": 3.489098342026447e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 1.8984813721090177e-13,
+      "betaRelativeDifference": 1.9406698470447736e-13,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_09_integrated",
+      "pairID": "moffat_09",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.28565578830525573,
+        0.17139347298315344
+      ],
+      "modelParameters": {
+        "id": "moffat_09",
+        "alpha": 0.35,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 9.00786590752046,
+        "theta": 135,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 1.13253921027194,
+        "sy": 0.8164038578771463,
+        "fwhmX": 0.6406092865883894,
+        "fwhmY": 0.4617905395408855,
+        "A": 0.009953636899007473,
+        "B": 0.00010000005568392919,
+        "flux": 0.009999997779976507,
+        "signalCount": 9,
+        "signal": 0.009999952159820108,
+        "mad": 5.54424776302138e-11
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 1.6943297869124554,
+      "betaRelativeDifference": 1.0017479794489912
+    },
+    {
+      "caseID": "moffat_10_point",
+      "pairID": "moffat_10",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 0,
+      "underlyingFWHM": [
+        0.28565578830525573,
+        0.28565578830525573
+      ],
+      "modelParameters": {
+        "id": "moffat_10",
+        "alpha": 0.35,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "frozenComputationalControlPass": false
+    },
+    {
+      "caseID": "moffat_10_integrated",
+      "pairID": "moffat_10",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 0,
+      "underlyingFWHM": [
+        0.28565578830525573,
+        0.28565578830525573
+      ],
+      "modelParameters": {
+        "id": "moffat_10",
+        "alpha": 0.35,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      }
+    },
+    {
+      "caseID": "moffat_11_point",
+      "pairID": "moffat_11",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 0,
+      "underlyingFWHM": [
+        0.28565578830525573,
+        0.17139347298315344
+      ],
+      "modelParameters": {
+        "id": "moffat_11",
+        "alpha": 0.35,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "frozenComputationalControlPass": false
+    },
+    {
+      "caseID": "moffat_11_integrated",
+      "pairID": "moffat_11",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 0,
+      "underlyingFWHM": [
+        0.28565578830525573,
+        0.17139347298315344
+      ],
+      "modelParameters": {
+        "id": "moffat_11",
+        "alpha": 0.35,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      }
+    },
+    {
+      "caseID": "moffat_12_point",
+      "pairID": "moffat_12",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.2262734984654078,
+        1.2262734984654078
+      ],
+      "modelParameters": {
+        "id": "moffat_12",
+        "alpha": 0.8,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.8000000000000002,
+        "sy": 0.8,
+        "fwhmX": 1.226273498465408,
+        "fwhmY": 1.2262734984654078,
+        "A": 0.0024867959858108635,
+        "B": 0.00010000000000000006,
+        "flux": 0.009723158943557854,
+        "signalCount": 21,
+        "signal": 0.007369091211377325,
+        "mad": 5.480520253491402e-20
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_12_integrated",
+      "pairID": "moffat_12",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.2262734984654078,
+        1.2262734984654078
+      ],
+      "modelParameters": {
+        "id": "moffat_12",
+        "alpha": 0.8,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.9714735718489755,
+        "sy": 0.9714735718489755,
+        "fwhmX": 1.489115369522411,
+        "fwhmY": 1.489115369522411,
+        "A": 0.00182684338837942,
+        "B": 9.878824566017438e-05,
+        "flux": 0.010182124815323147,
+        "signalCount": 25,
+        "signal": 0.007264651648506711,
+        "mad": 1.0147650216127937e-06
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.21434196481121925,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_13_point",
+      "pairID": "moffat_13",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.2262734984654078,
+        0.7357640990792447
+      ],
+      "modelParameters": {
+        "id": "moffat_13",
+        "alpha": 0.8,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 135,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.8,
+        "sy": 0.48000000000000004,
+        "fwhmX": 1.2262734984654078,
+        "fwhmY": 0.7357640990792447,
+        "A": 0.004144659976351443,
+        "B": 0.0001,
+        "flux": 0.010513648496235255,
+        "signalCount": 15,
+        "signal": 0.00803953666053278,
+        "mad": 3.670891924512165e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.0,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_13_integrated",
+      "pairID": "moffat_13",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.2262734984654078,
+        0.7357640990792447
+      ],
+      "modelParameters": {
+        "id": "moffat_13",
+        "alpha": 0.8,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 134.9999999065061,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 1.0145302745447984,
+        "sy": 0.6776321671086132,
+        "fwhmX": 1.5551144863314006,
+        "fwhmY": 1.0387029602912186,
+        "A": 0.0025309941612070967,
+        "B": 9.843068796426037e-05,
+        "flux": 0.010520379505680633,
+        "signalCount": 21,
+        "signal": 0.007579874362727859,
+        "mad": 1.3461258703771765e-06
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.4117336814762773,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_14_point",
+      "pairID": "moffat_14",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.2262734984654078,
+        1.2262734984654078
+      ],
+      "modelParameters": {
+        "id": "moffat_14",
+        "alpha": 0.8,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 0,
+        "x": 12.75,
+        "y": 13,
+        "sx": 0.7999999999999997,
+        "sy": 0.7999999999999996,
+        "fwhmX": 1.2262734984654073,
+        "fwhmY": 1.2262734984654071,
+        "A": 0.002486795985810865,
+        "B": 0.0001,
+        "flux": 0.009293711106325804,
+        "signalCount": 20,
+        "signal": 0.006840613472591099,
+        "mad": 4.2117339096312595e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 5.551115123125783e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_14_integrated",
+      "pairID": "moffat_14",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.2262734984654078,
+        1.2262734984654078
+      ],
+      "modelParameters": {
+        "id": "moffat_14",
+        "alpha": 0.8,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 2.5817438528343752e-05,
+        "x": 12.770568297512067,
+        "y": 12.999999855621768,
+        "sx": 0.887941963479435,
+        "sy": 0.869051760100962,
+        "fwhmX": 1.3610746224877126,
+        "fwhmY": 1.3321189277581587,
+        "A": 0.0021661583935373456,
+        "B": 9.949137942057497e-05,
+        "flux": 0.009741951257359058,
+        "signalCount": 22,
+        "signal": 0.007062584434911111,
+        "mad": 4.296151441700822e-07
+      },
+      "centerDifferencePixels": 0.020568297512574073,
+      "widthRelativeDifference": 0.10992745434929363,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_15_point",
+      "pairID": "moffat_15",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.2262734984654078,
+        0.7357640990792447
+      ],
+      "modelParameters": {
+        "id": "moffat_15",
+        "alpha": 0.8,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 135,
+        "x": 12.75,
+        "y": 13,
+        "sx": 0.8000000000000005,
+        "sy": 0.48000000000000015,
+        "fwhmX": 1.2262734984654085,
+        "fwhmY": 0.7357640990792449,
+        "A": 0.004144659976351439,
+        "B": 0.0001,
+        "flux": 0.009232338191852523,
+        "signalCount": 16,
+        "signal": 0.006919493397824539,
+        "mad": 3.602636438613564e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 4.440892098500626e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_15_integrated",
+      "pairID": "moffat_15",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.2262734984654078,
+        0.7357640990792447
+      ],
+      "modelParameters": {
+        "id": "moffat_15",
+        "alpha": 0.8,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 136.67756545504358,
+        "x": 12.761143616359119,
+        "y": 13.03007210363301,
+        "sx": 0.8396037564529711,
+        "sy": 0.5871528698566275,
+        "fwhmX": 1.2869797946878538,
+        "fwhmY": 0.9000125048163636,
+        "A": 0.003478219275208178,
+        "B": 9.93179975951749e-05,
+        "flux": 0.009965281775832004,
+        "signalCount": 18,
+        "signal": 0.007366758340030361,
+        "mad": 6.358725965812046e-07
+      },
+      "centerDifferencePixels": 0.03207041631275986,
+      "widthRelativeDifference": 0.22323514553464063,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_16_point",
+      "pairID": "moffat_16",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.9044004929115248,
+        0.9044004929115248
+      ],
+      "modelParameters": {
+        "id": "moffat_16",
+        "alpha": 0.8,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.8,
+        "sy": 0.7999999999999999,
+        "fwhmX": 0.9044004929115248,
+        "fwhmY": 0.9044004929115247,
+        "A": 0.007460387957432594,
+        "B": 0.0001,
+        "flux": 0.01187776733509886,
+        "signalCount": 9,
+        "signal": 0.011162862309374428,
+        "mad": 3.45572267351395e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 1.1102230246251565e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_16_integrated",
+      "pairID": "moffat_16",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.9044004929115248,
+        0.9044004929115248
+      ],
+      "modelParameters": {
+        "id": "moffat_16",
+        "alpha": 0.8,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 1.0321829861834617,
+        "sy": 1.0321829861834617,
+        "fwhmX": 1.1668835018490156,
+        "fwhmY": 1.1668835018490156,
+        "A": 0.0044998805786587515,
+        "B": 9.913323846981367e-05,
+        "flux": 0.010539769530735288,
+        "signalCount": 21,
+        "signal": 0.00975161750990274,
+        "mad": 8.082503894544827e-07
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.29022873272932737,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_17_point",
+      "pairID": "moffat_17",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.9044004929115248,
+        0.5426402957469149
+      ],
+      "modelParameters": {
+        "id": "moffat_17",
+        "alpha": 0.8,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 135,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.8000000000000002,
+        "sy": 0.48,
+        "fwhmX": 0.904400492911525,
+        "fwhmY": 0.5426402957469149,
+        "A": 0.012433979929054323,
+        "B": 0.0001,
+        "flux": 0.01524992882039953,
+        "signalCount": 9,
+        "signal": 0.014841341639356556,
+        "mad": 3.4411032627994676e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_17_integrated",
+      "pairID": "moffat_17",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.9044004929115248,
+        0.5426402957469149
+      ],
+      "modelParameters": {
+        "id": "moffat_17",
+        "alpha": 0.8,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 134.99999999571,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 1.0519275520542628,
+        "sy": 0.7466990824135235,
+        "fwhmX": 1.1892047457313613,
+        "fwhmY": 0.8441437727392174,
+        "A": 0.005741844806865523,
+        "B": 9.921767815315532e-05,
+        "flux": 0.010487910150309232,
+        "signalCount": 11,
+        "signal": 0.009584187422411147,
+        "mad": 7.362430167908159e-07
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.5556230883615072,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_18_point",
+      "pairID": "moffat_18",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.9044004929115248,
+        0.9044004929115248
+      ],
+      "modelParameters": {
+        "id": "moffat_18",
+        "alpha": 0.8,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 0,
+        "x": 12.75,
+        "y": 13,
+        "sx": 0.8,
+        "sy": 0.7999999999999999,
+        "fwhmX": 0.9044004929115248,
+        "fwhmY": 0.9044004929115247,
+        "A": 0.007460387957432595,
+        "B": 0.0001,
+        "flux": 0.009213130415754894,
+        "signalCount": 14,
+        "signal": 0.008785177342599274,
+        "mad": 3.464565419139572e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 1.1102230246251565e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_18_integrated",
+      "pairID": "moffat_18",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.9044004929115248,
+        0.9044004929115248
+      ],
+      "modelParameters": {
+        "id": "moffat_18",
+        "alpha": 0.8,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 1.8662344629097204e-07,
+        "x": 12.778943699331403,
+        "y": 12.999999999771333,
+        "sx": 0.9100830625315793,
+        "sy": 0.8740971304526415,
+        "fwhmX": 1.028849462929988,
+        "fwhmY": 0.988167344542398,
+        "A": 0.006491055838169228,
+        "B": 9.971681193185277e-05,
+        "flux": 0.010175023547246606,
+        "signalCount": 14,
+        "signal": 0.009526019141875617,
+        "mad": 2.60837975283004e-07
+      },
+      "centerDifferencePixels": 0.028943699331403394,
+      "widthRelativeDifference": 0.13760382816447425,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_19_point",
+      "pairID": "moffat_19",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.9044004929115248,
+        0.5426402957469149
+      ],
+      "modelParameters": {
+        "id": "moffat_19",
+        "alpha": 0.8,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 135,
+        "x": 12.75,
+        "y": 13,
+        "sx": 0.8000000000000003,
+        "sy": 0.4800000000000002,
+        "fwhmX": 0.9044004929115251,
+        "fwhmY": 0.5426402957469151,
+        "A": 0.012433979929054312,
+        "B": 0.0001,
+        "flux": 0.008447690236938176,
+        "signalCount": 10,
+        "signal": 0.007931276161997023,
+        "mad": 3.520270502482783e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 4.440892098500626e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_19_integrated",
+      "pairID": "moffat_19",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.9044004929115248,
+        0.5426402957469149
+      ],
+      "modelParameters": {
+        "id": "moffat_19",
+        "alpha": 0.8,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 139.8047580972893,
+        "x": 12.771185525045869,
+        "y": 13.030709493972317,
+        "sx": 0.8093272654690193,
+        "sy": 0.6137074113797711,
+        "fwhmX": 0.914944972271147,
+        "fwhmY": 0.6937966066941512,
+        "A": 0.011382656077918035,
+        "B": 9.9704374966969e-05,
+        "flux": 0.010183718156015894,
+        "signalCount": 12,
+        "signal": 0.009591888583314096,
+        "mad": 2.8237230547373547e-07
+      },
+      "centerDifferencePixels": 0.03730816923282254,
+      "widthRelativeDifference": 0.2785571070411901,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_20_point",
+      "pairID": "moffat_20",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.652927516126299,
+        0.652927516126299
+      ],
+      "modelParameters": {
+        "id": "moffat_20",
+        "alpha": 0.8,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 4.499999999999997,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.7999999999999997,
+        "sy": 0.7999999999999997,
+        "fwhmX": 0.6529275161262991,
+        "fwhmY": 0.6529275161262991,
+        "A": 0.01740757190067605,
+        "B": 0.0001,
+        "flux": 0.01855359878978061,
+        "signalCount": 9,
+        "signal": 0.01853479565025245,
+        "mad": 3.0221471690698726e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 5.551115123125783e-16,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_20_integrated",
+      "pairID": "moffat_20",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.652927516126299,
+        0.652927516126299
+      ],
+      "modelParameters": {
+        "id": "moffat_20",
+        "alpha": 0.8,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 8.116222578941601,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 1.6221563067845826,
+        "sy": 1.6221563067845826,
+        "fwhmX": 0.9687169903772632,
+        "fwhmY": 0.9687169903772632,
+        "A": 0.00747503946934703,
+        "B": 0.00010000852196154633,
+        "flux": 0.009999439080206016,
+        "signalCount": 9,
+        "signal": 0.009968286974712616,
+        "mad": 8.373144029393191e-09
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.4836516557373569,
+      "betaRelativeDifference": 0.803605017542578
+    },
+    {
+      "caseID": "moffat_21_point",
+      "pairID": "moffat_21",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.652927516126299,
+        0.39175650967577935
+      ],
+      "modelParameters": {
+        "id": "moffat_21",
+        "alpha": 0.8,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 4.500000000000009,
+        "theta": 135,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.8000000000000015,
+        "sy": 0.48000000000000087,
+        "fwhmX": 0.6529275161262996,
+        "fwhmY": 0.3917565096757798,
+        "A": 0.029012619834460088,
+        "B": 0.0001,
+        "flux": 0.029358356419402043,
+        "signalCount": 9,
+        "signal": 0.02935290090188519,
+        "mad": 3.538238422048633e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 1.1102230246251565e-15,
+      "betaRelativeDifference": 1.9984014443252818e-15,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_21_integrated",
+      "pairID": "moffat_21",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 0,
+      "underlyingFWHM": [
+        0.652927516126299,
+        0.39175650967577935
+      ],
+      "modelParameters": {
+        "id": "moffat_21",
+        "alpha": 0.8,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "caseID": "moffat_22_point",
+      "pairID": "moffat_22",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.652927516126299,
+        0.652927516126299
+      ],
+      "modelParameters": {
+        "id": "moffat_22",
+        "alpha": 0.8,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 4.500000000000001,
+        "theta": 0,
+        "x": 12.75,
+        "y": 13,
+        "sx": 0.8000000000000002,
+        "sy": 0.8,
+        "fwhmX": 0.6529275161262991,
+        "fwhmY": 0.652927516126299,
+        "A": 0.01740757190067605,
+        "B": 0.0001,
+        "flux": 0.006845286693596502,
+        "signalCount": 8,
+        "signal": 0.006806159810311474,
+        "mad": 3.370966809610687e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 2.220446049250313e-16,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_22_integrated",
+      "pairID": "moffat_22",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        0.652927516126299,
+        0.652927516126299
+      ],
+      "modelParameters": {
+        "id": "moffat_22",
+        "alpha": 0.8,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 7.912795986715984,
+        "theta": 5.131335033766703e-14,
+        "x": 12.771047012903427,
+        "y": 13,
+        "sx": 1.5162179885372613,
+        "sy": 1.4883341944277515,
+        "fwhmX": 0.9175287274397151,
+        "fwhmY": 0.9006550441574245,
+        "A": 0.010985317461742462,
+        "B": 0.00010001155016092608,
+        "flux": 0.009999292969714982,
+        "signalCount": 12,
+        "signal": 0.00997942087587504,
+        "mad": 1.1451990867459743e-08
+      },
+      "centerDifferencePixels": 0.02104701290342703,
+      "widthRelativeDifference": 0.4052535768185226,
+      "betaRelativeDifference": 0.7583991081591075
+    },
+    {
+      "caseID": "moffat_23_point",
+      "pairID": "moffat_23",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 0,
+      "underlyingFWHM": [
+        0.652927516126299,
+        0.39175650967577935
+      ],
+      "modelParameters": {
+        "id": "moffat_23",
+        "alpha": 0.8,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "frozenComputationalControlPass": false
+    },
+    {
+      "caseID": "moffat_23_integrated",
+      "pairID": "moffat_23",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 0,
+      "underlyingFWHM": [
+        0.652927516126299,
+        0.39175650967577935
+      ],
+      "modelParameters": {
+        "id": "moffat_23",
+        "alpha": 0.8,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      }
+    },
+    {
+      "caseID": "moffat_24_point",
+      "pairID": "moffat_24",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        2.4525469969308156,
+        2.4525469969308156
+      ],
+      "modelParameters": {
+        "id": "moffat_24",
+        "alpha": 1.6,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 1.6,
+        "sy": 1.6,
+        "fwhmX": 2.4525469969308156,
+        "fwhmY": 2.4525469969308156,
+        "A": 0.0006216989964527161,
+        "B": 0.0001,
+        "flux": 0.008857869149247263,
+        "signalCount": 49,
+        "signal": 0.006243420789769702,
+        "mad": 4.425289566622281e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.0,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_24_integrated",
+      "pairID": "moffat_24",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        2.4525469969308156,
+        2.4525469969308156
+      ],
+      "modelParameters": {
+        "id": "moffat_24",
+        "alpha": 1.6,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 1.6873484786246724,
+        "sy": 1.6873484786246722,
+        "fwhmX": 2.5864384025167,
+        "fwhmY": 2.5864384025167,
+        "A": 0.0005765818490087411,
+        "B": 9.965300085394588e-05,
+        "flux": 0.009072254517265956,
+        "signalCount": 57,
+        "signal": 0.006478032027569094,
+        "mad": 2.6552251328080304e-07
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.054592799140420256,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_25_point",
+      "pairID": "moffat_25",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        2.4525469969308156,
+        1.4715281981584893
+      ],
+      "modelParameters": {
+        "id": "moffat_25",
+        "alpha": 1.6,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 135,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 1.6,
+        "sy": 0.9599999999999999,
+        "fwhmX": 2.4525469969308156,
+        "fwhmY": 1.4715281981584891,
+        "A": 0.0010361649940878604,
+        "B": 0.0001,
+        "flux": 0.0090968790860122,
+        "signalCount": 33,
+        "signal": 0.006231644984059875,
+        "mad": 4.056457304756752e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 1.1102230246251565e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_25_integrated",
+      "pairID": "moffat_25",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        2.4525469969308156,
+        1.4715281981584893
+      ],
+      "modelParameters": {
+        "id": "moffat_25",
+        "alpha": 1.6,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 134.99999996416065,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 1.7253004044046003,
+        "sy": 1.0850315918144604,
+        "fwhmX": 2.644612703516265,
+        "fwhmY": 1.6631818575497608,
+        "A": 0.000898370287506095,
+        "B": 9.931534748082738e-05,
+        "flux": 0.009510133106735612,
+        "signalCount": 43,
+        "signal": 0.006571374972380394,
+        "mad": 5.804158268270069e-07
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.13024124147339622,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_26_point",
+      "pairID": "moffat_26",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        2.4525469969308156,
+        2.4525469969308156
+      ],
+      "modelParameters": {
+        "id": "moffat_26",
+        "alpha": 1.6,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 0,
+        "x": 12.75,
+        "y": 13,
+        "sx": 1.5999999999999999,
+        "sy": 1.5999999999999996,
+        "fwhmX": 2.452546996930815,
+        "fwhmY": 2.452546996930815,
+        "A": 0.0006216989964527162,
+        "B": 0.0001,
+        "flux": 0.008853870804809132,
+        "signalCount": 52,
+        "signal": 0.006341683008802157,
+        "mad": 4.0997232866185745e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_26_integrated",
+      "pairID": "moffat_26",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        2.4525469969308156,
+        2.4525469969308156
+      ],
+      "modelParameters": {
+        "id": "moffat_26",
+        "alpha": 1.6,
+        "beta": 1.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 0,
+        "x": 12.752189127944007,
+        "y": 12.99999751264888,
+        "sx": 1.6791424964531154,
+        "sy": 1.676177904659071,
+        "fwhmX": 2.5738599294343754,
+        "fwhmY": 2.5693156789958698,
+        "A": 0.000580439224620757,
+        "B": 9.971472798454474e-05,
+        "flux": 0.009032282151495407,
+        "signalCount": 56,
+        "signal": 0.0064566787061597795,
+        "mad": 2.3492460367851615e-07
+      },
+      "centerDifferencePixels": 0.002189129357106987,
+      "widthRelativeDifference": 0.04946406028319705,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_27_point",
+      "pairID": "moffat_27",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        2.4525469969308156,
+        1.4715281981584893
+      ],
+      "modelParameters": {
+        "id": "moffat_27",
+        "alpha": 1.6,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 135.00000000000003,
+        "x": 12.75,
+        "y": 13,
+        "sx": 1.6,
+        "sy": 0.96,
+        "fwhmX": 2.4525469969308156,
+        "fwhmY": 1.4715281981584893,
+        "A": 0.0010361649940878606,
+        "B": 0.0001,
+        "flux": 0.009076808699992034,
+        "signalCount": 38,
+        "signal": 0.006468205883166241,
+        "mad": 4.7032661863574794e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.0,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_27_integrated",
+      "pairID": "moffat_27",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat15",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        2.4525469969308156,
+        1.4715281981584893
+      ],
+      "modelParameters": {
+        "id": "moffat_27",
+        "alpha": 1.6,
+        "beta": 1.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat15",
+        "beta": 1.5,
+        "theta": 135.22140973249037,
+        "x": 12.752408843294955,
+        "y": 13.006765530725065,
+        "sx": 1.686601783419836,
+        "sy": 1.0665038919945993,
+        "fwhmX": 2.5852938368402976,
+        "fwhmY": 1.6347818234539884,
+        "A": 0.0009213079757256061,
+        "B": 9.951868104463419e-05,
+        "flux": 0.009382010411647115,
+        "signalCount": 40,
+        "signal": 0.006568713672486427,
+        "mad": 3.815533983181306e-07
+      },
+      "centerDifferencePixels": 0.0071815689101652255,
+      "widthRelativeDifference": 0.11094155416104101,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_28_point",
+      "pairID": "moffat_28",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.8088009858230496,
+        1.8088009858230496
+      ],
+      "modelParameters": {
+        "id": "moffat_28",
+        "alpha": 1.6,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 1.6000000000000003,
+        "sy": 1.6000000000000003,
+        "fwhmX": 1.80880098582305,
+        "fwhmY": 1.80880098582305,
+        "A": 0.0018650969893581483,
+        "B": 0.0001,
+        "flux": 0.010004087292260256,
+        "signalCount": 25,
+        "signal": 0.008819510268227047,
+        "mad": 3.2136361226947597e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_28_integrated",
+      "pairID": "moffat_28",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.8088009858230496,
+        1.8088009858230496
+      ],
+      "modelParameters": {
+        "id": "moffat_28",
+        "alpha": 1.6,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 1.7423725405872097,
+        "sy": 1.7423725405872097,
+        "fwhmX": 1.9697532306782228,
+        "fwhmY": 1.9697532306782228,
+        "A": 0.0016222629640296334,
+        "B": 9.949014274637681e-05,
+        "flux": 0.010303253257083953,
+        "signalCount": 29,
+        "signal": 0.008942726047816986,
+        "mad": 5.29360707166346e-07
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.08898283786700611,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_29_point",
+      "pairID": "moffat_29",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.8088009858230496,
+        1.0852805914938297
+      ],
+      "modelParameters": {
+        "id": "moffat_29",
+        "alpha": 1.6,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 135,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 1.6000000000000003,
+        "sy": 0.9600000000000002,
+        "fwhmX": 1.80880098582305,
+        "fwhmY": 1.08528059149383,
+        "A": 0.0031084949822635806,
+        "B": 0.0001,
+        "flux": 0.010123228360589747,
+        "signalCount": 21,
+        "signal": 0.009212649826138418,
+        "mad": 3.662570634546845e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_29_integrated",
+      "pairID": "moffat_29",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.8088009858230496,
+        1.0852805914938297
+      ],
+      "modelParameters": {
+        "id": "moffat_29",
+        "alpha": 1.6,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 134.99999999870533,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 1.7830206663233552,
+        "sy": 1.1636483656740089,
+        "fwhmX": 2.0157059618678472,
+        "fwhmY": 1.3155051943640799,
+        "A": 0.0024128159220269687,
+        "B": 9.916468224041511e-05,
+        "flux": 0.01051383434190535,
+        "signalCount": 23,
+        "signal": 0.00909304986082866,
+        "mad": 7.963693264517412e-07
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.21213371424375937,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_30_point",
+      "pairID": "moffat_30",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.8088009858230496,
+        1.8088009858230496
+      ],
+      "modelParameters": {
+        "id": "moffat_30",
+        "alpha": 1.6,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 0,
+        "x": 12.75,
+        "y": 13,
+        "sx": 1.5999999999999999,
+        "sy": 1.5999999999999999,
+        "fwhmX": 1.8088009858230494,
+        "fwhmY": 1.8088009858230494,
+        "A": 0.0018650969893581483,
+        "B": 0.0001,
+        "flux": 0.009975030537540041,
+        "signalCount": 28,
+        "signal": 0.008944123807969086,
+        "mad": 3.793609044990624e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 1.1102230246251565e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_30_integrated",
+      "pairID": "moffat_30",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.8088009858230496,
+        1.8088009858230496
+      ],
+      "modelParameters": {
+        "id": "moffat_30",
+        "alpha": 1.6,
+        "beta": 2.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 179.99999155471525,
+        "x": 12.755519841777703,
+        "y": 12.999999969635446,
+        "sx": 1.7206637908086937,
+        "sy": 1.708804005964683,
+        "fwhmX": 1.9452114756779941,
+        "fwhmY": 1.9318039816045594,
+        "A": 0.0016591195001318553,
+        "B": 9.966754861439964e-05,
+        "flux": 0.010192277749808134,
+        "signalCount": 30,
+        "signal": 0.009004009933228552,
+        "mad": 3.5555048364019606e-07
+      },
+      "centerDifferencePixels": 0.005519841777786667,
+      "widthRelativeDifference": 0.0754148692554335,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_31_point",
+      "pairID": "moffat_31",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.8088009858230496,
+        1.0852805914938297
+      ],
+      "modelParameters": {
+        "id": "moffat_31",
+        "alpha": 1.6,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 135.00000000000003,
+        "x": 12.75,
+        "y": 13,
+        "sx": 1.6000000000000003,
+        "sy": 0.9600000000000001,
+        "fwhmX": 1.80880098582305,
+        "fwhmY": 1.08528059149383,
+        "A": 0.00310849498226358,
+        "B": 0.0001,
+        "flux": 0.009945224563025434,
+        "signalCount": 20,
+        "signal": 0.00892202369621572,
+        "mad": 3.620653935845254e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 0.0,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_31_integrated",
+      "pairID": "moffat_31",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat25",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.8088009858230496,
+        1.0852805914938297
+      ],
+      "modelParameters": {
+        "id": "moffat_31",
+        "alpha": 1.6,
+        "beta": 2.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat25",
+        "beta": 2.5,
+        "theta": 135.76706288046447,
+        "x": 12.755296393162196,
+        "y": 13.011963889349996,
+        "sx": 1.7003073075704027,
+        "sy": 1.1285632660207654,
+        "fwhmX": 1.9221984588346748,
+        "fwhmY": 1.2758414675887757,
+        "A": 0.002569032766770013,
+        "B": 9.952699555889553e-05,
+        "flux": 0.01028733797759685,
+        "signalCount": 22,
+        "signal": 0.00902703294896765,
+        "mad": 4.385709012724612e-07
+      },
+      "centerDifferencePixels": 0.013083823176254773,
+      "widthRelativeDifference": 0.1755867354382974,
+      "betaRelativeDifference": 0.0
+    },
+    {
+      "caseID": "moffat_32_point",
+      "pairID": "moffat_32",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.305855032252598,
+        1.305855032252598
+      ],
+      "modelParameters": {
+        "id": "moffat_32",
+        "alpha": 1.6,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 4.499999999999997,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 1.5999999999999994,
+        "sy": 1.5999999999999992,
+        "fwhmX": 1.3058550322525981,
+        "fwhmY": 1.305855032252598,
+        "A": 0.004351892975169013,
+        "B": 0.0001,
+        "flux": 0.010213052796348944,
+        "signalCount": 21,
+        "signal": 0.010113326715217877,
+        "mad": 3.754605451528749e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 5.551115123125783e-16,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_32_integrated",
+      "pairID": "moffat_32",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.305855032252598,
+        1.305855032252598
+      ],
+      "modelParameters": {
+        "id": "moffat_32",
+        "alpha": 1.6,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 6.55443337503676,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 2.2933171132658505,
+        "sy": 2.29331711326585,
+        "fwhmX": 1.5318715894522466,
+        "fwhmY": 1.531871589452246,
+        "A": 0.0033359241432542423,
+        "B": 0.00010008085774603229,
+        "flux": 0.009991025889958406,
+        "signalCount": 21,
+        "signal": 0.009876759515345026,
+        "mad": 1.0327646252928656e-07
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.17307936303601057,
+      "betaRelativeDifference": 0.45654075000816885
+    },
+    {
+      "caseID": "moffat_33_point",
+      "pairID": "moffat_33",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.305855032252598,
+        0.7835130193515587
+      ],
+      "modelParameters": {
+        "id": "moffat_33",
+        "alpha": 1.6,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 1.9949906952913743,
+        "theta": 0,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 0.642765777552154,
+        "sy": 0.6426953680103573,
+        "fwhmX": 0.8285894445066659,
+        "fwhmY": 0.8284986795574997,
+        "A": 0.007253998357082891,
+        "B": 9.853913217102742e-05,
+        "flux": 0.011721569991210448,
+        "signalCount": 9,
+        "signal": 0.010839525985128207,
+        "mad": 1.3957417211697355e-06
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.36548129459871936,
+      "betaRelativeDifference": 0.5566687343796946,
+      "frozenComputationalControlPass": false
+    },
+    {
+      "caseID": "moffat_33_integrated",
+      "pairID": "moffat_33",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.305855032252598,
+        0.7835130193515587
+      ],
+      "modelParameters": {
+        "id": "moffat_33",
+        "alpha": 1.6,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0,
+          0
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 8.518734485525103,
+        "theta": 134.9999999983982,
+        "x": 12.5,
+        "y": 12.5,
+        "sx": 2.723852470837779,
+        "sy": 1.85972171910746,
+        "fwhmX": 1.5861089572875624,
+        "fwhmY": 1.0829225548442853,
+        "A": 0.004644425518112427,
+        "B": 0.0001000892721055055,
+        "flux": 0.00999342716479416,
+        "signalCount": 17,
+        "signal": 0.009843485970550379,
+        "mad": 8.754717909897228e-08
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 0.382137281829114,
+      "betaRelativeDifference": 0.8930521078944673
+    },
+    {
+      "caseID": "moffat_34_point",
+      "pairID": "moffat_34",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.305855032252598,
+        1.305855032252598
+      ],
+      "modelParameters": {
+        "id": "moffat_34",
+        "alpha": 1.6,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 4.499999999999999,
+        "theta": 0,
+        "x": 12.75,
+        "y": 13,
+        "sx": 1.5999999999999999,
+        "sy": 1.5999999999999999,
+        "fwhmX": 1.3058550322525977,
+        "fwhmY": 1.3058550322525977,
+        "A": 0.004351892975169012,
+        "B": 0.0001,
+        "flux": 0.009897353344474499,
+        "signalCount": 18,
+        "signal": 0.009736353692217614,
+        "mad": 3.4894337164379735e-21
+      },
+      "centerDifferencePixels": 0.0,
+      "widthRelativeDifference": 2.220446049250313e-16,
+      "betaRelativeDifference": 2.220446049250313e-16,
+      "frozenComputationalControlPass": true
+    },
+    {
+      "caseID": "moffat_34_integrated",
+      "pairID": "moffat_34",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 1,
+      "underlyingFWHM": [
+        1.305855032252598,
+        1.305855032252598
+      ],
+      "modelParameters": {
+        "id": "moffat_34",
+        "alpha": 1.6,
+        "beta": 4.5,
+        "axisRatio": 1,
+        "angleDegrees": 0,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "fit": {
+        "isValid": true,
+        "functionName": "Moffat",
+        "beta": 6.208338472935885,
+        "theta": 1.0296025543368187e-10,
+        "x": 12.754429619791376,
+        "y": 12.999999999999924,
+        "sx": 2.205230544722776,
+        "sy": 2.1927960448202093,
+        "fwhmX": 1.5158066454921606,
+        "fwhmY": 1.5072595583720465,
+        "A": 0.003426001677205358,
+        "B": 0.00010006201289109897,
+        "flux": 0.009992720332629691,
+        "signalCount": 18,
+        "signal": 0.009799612498722559,
+        "mad": 7.339630415879867e-08
+      },
+      "centerDifferencePixels": 0.004429619791375572,
+      "widthRelativeDifference": 0.16077712154418577,
+      "betaRelativeDifference": 0.3796307717635299
+    },
+    {
+      "caseID": "moffat_35_point",
+      "pairID": "moffat_35",
+      "sampling": "point_density_at_pixel_centers",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 0,
+      "underlyingFWHM": [
+        1.305855032252598,
+        0.7835130193515587
+      ],
+      "modelParameters": {
+        "id": "moffat_35",
+        "alpha": 1.6,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      },
+      "frozenComputationalControlPass": false
+    },
+    {
+      "caseID": "moffat_35_integrated",
+      "pairID": "moffat_35",
+      "sampling": "area_integrated_Gauss64",
+      "matchingMode": "Moffat",
+      "matchedFitCount": 0,
+      "underlyingFWHM": [
+        1.305855032252598,
+        0.7835130193515587
+      ],
+      "modelParameters": {
+        "id": "moffat_35",
+        "alpha": 1.6,
+        "beta": 4.5,
+        "axisRatio": 0.6,
+        "angleDegrees": 45,
+        "phase": [
+          0.25,
+          0.5
+        ]
+      }
+    }
+  ],
+  "technicalContractChecks": 506,
+  "pixelImmutabilityCases": 72,
+  "limits": [
+    "Point density samples are a mathematical modelcontrol,not an integrateddetectorimage or a photon-conserving image.",
+    "Same36profiles with2dependentvariants;zero independentnoise fields.",
+    "Finitefield andsampling may affectidentifiability evenfor matchingmodel;failedfrozen computationalchecks retained.",
+    "No noise/uncertainty/generalPSF restoration orworkflowadmission.",
+    "Pointcontrol criteria are computational development checks,not operational uncertainties or camera/celestial scientificadmission.",
+    "Detector support/start changes and nonlinear optimizer behavior notisolated;no internalcause inferred.",
+    "Nativeflux/signal definitions notidentified withinfiniteplane photonflux,especiallyforpointdensitycontrols."
+  ],
+  "protocolSha256": "ac3aec36dafdd5ed10b4e7a4848162b7c5878a6ddd406482c2c5a47b90f735ff",
+  "sourceReadingReportSha256": "e08f8c21a6ad8f007dee23c1a9a2459f9961b225f2ffc080afa538aa2097500b",
+  "newIndependentNoiseFields": 0,
+  "activatedInPortal": false,
+  "modelTrainingPerformed": false,
+  "completeStudy": false,
+  "canonicalIntegration": "PENDING_NEXT_INCREMENT"
+}

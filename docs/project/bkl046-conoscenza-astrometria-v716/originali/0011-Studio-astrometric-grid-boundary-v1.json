@@ -1,0 +1,76 @@
+{
+  "date": "2026-10-13",
+  "status": "SCOPED_CAUSAL_MODEL_SUPPORTED_BY_INDEPENDENT_NUMERICS_AND_NATIVE_MAPPING",
+  "qualifies": [
+    "Studio-native-AstrometricSpline-v1.json",
+    "Studio-script-AlignByCoordinates-v1.json"
+  ],
+  "installedBuild": 1706,
+  "activatedInPortal": false,
+  "completeStudy": false,
+  "sources": [
+    {
+      "path": "include/pcl/WorldTransformation.h",
+      "sha256": "9e5f3168dc6260661b6517f5f9a6770f94d307aca8df836917ada8e863374a82",
+      "coverage": "SELECTED direct/inverse grid dispatch and grid initialization, lines495-643"
+    },
+    {
+      "path": "include/pcl/GridInterpolation.h",
+      "sha256": "6f1c3394297e7a5468356fef843b14a508a28f13e815380657caaa3801281177",
+      "coverage": "SELECTED PointGridInterpolation description/type,lines557-592 and1119-1138"
+    },
+    {
+      "path": "include/pcl/BicubicInterpolation.h",
+      "sha256": "0b4a04f0f8a551032a69383f525082d09414bd5faed3857ec49193b9a39ec3cd",
+      "coverage": "SELECTED BicubicBSplineInterpolation and coefficient definition,lines631-739"
+    },
+    {
+      "path": "src/pcl/AstrometricReprojection.cpp",
+      "sha256": "ebad9ec6268d82339004342b29e6403af9f2679cf3ccc32c0f522a4d50089de6",
+      "coverage": "FULL_SOURCE_READ"
+    },
+    {
+      "path": "src/pcl/AstrometricMetadata.cpp",
+      "sha256": "a14e8589043f34072b356e986674c0df366a18489cb6a160546897fe68385bd9",
+      "coverage": "SELECTED EnsureSplineGridInterpolationsInitialized,lines349-363"
+    },
+    {
+      "path": "src/pcl/WorldTransformation.cpp",
+      "sha256": "08ad7ef7a55b27f6efe81d2cf648fc33e71ccdac32096ec98912e4317134bf1e",
+      "coverage": "SELECTED standard model restoration/generation and grid fingerprint; not full source review"
+    }
+  ],
+  "gridEvidence": {
+    "analysis": "Analisi-griglia-astrometrica-v1.json",
+    "sha256": "0d996d073e27d603e028eb33d0f0c0932fc05381268dd571d2db311e3452ac63",
+    "samples": 192,
+    "storedGridDeltaPixels": 8,
+    "maxIndependentPredictionErrorDegrees": 3.287918728500816e-14,
+    "finding": "Stored interior grid nodes match script spline values; tensor-product cubic B-spline weights[1/6,4/6,1/6] reproduce native core values at192 grid-node queries in3savedfiles. This explains the measured core/script discrepancy within those cases without attributing it to changed model parameters."
+  },
+  "boundaryEvidence": {
+    "run": "pi-align-boundary-20261013-v1",
+    "receiptSha256": "b5aae254296024a154a5520b9694ebc0707c23412e4f5b2e0953324de4c380b2",
+    "zeroPixelsPerChannel": 58,
+    "predictedExcludedPixels": 58,
+    "falsePositiveCount": 0,
+    "falseNegativeCount": 0,
+    "minimumInterpolationCoordinates": [
+      -2.3209878463603673e-11,
+      -8.37374614093278e-12
+    ],
+    "finding": "Mapping native target centers through sky to source and subtracting.5 yields tiny negative coordinates on exactly the58 output-null positions. Strict domain comparisons in installed PCL source agree with the observed exclusion. Positive analytic input is nonzero everywhere."
+  },
+  "scientificImplications": [
+    "Distinguish the fitted spline from its cached grid approximation; independent held-out checks must exercise the actual consumer.",
+    "Coordinate round-trip residual near machine precision can still change a strict coverage decision at a border. Preserve coverage separately from measured zero signal.",
+    "No tolerance, offset, crop or native-code fix is automatically approved by this analysis; any mitigation must preserve coordinate convention and be validated."
+  ],
+  "limitations": [
+    "Grid verification restricted to interior integer-grid locations in3synthetic files. General off-node, edge, adaptive-grid and inverse behavior not proved.",
+    "One64x64 positive RGBA identity scene for boundary match; rotations/scales/distortion and alternative kernels remain untested.",
+    "Installed PCL source was inspected and hashed, not compiled; complete binary/source equivalence is not established.",
+    "Other source sections and full scientific workflow validation remain incomplete."
+  ],
+  "archive": "Prove-astrometric-grid-boundary-v1.zip"
+}

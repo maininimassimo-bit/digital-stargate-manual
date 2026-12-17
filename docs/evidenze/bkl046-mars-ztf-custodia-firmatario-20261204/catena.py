@@ -1,0 +1,270 @@
+from base64 import b64encode
+import ctypes
+from ctypes import wintypes
+from hashlib import sha256
+from io import BytesIO
+import json
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+from time import monotonic
+from uuid import uuid4
+
+STORE, NODE, DEPS, CUSTODY, WINDOWS, HERE = map(Path, sys.argv[1:])
+sys.path.insert(0,str(DEPS))
+from astropy.io import fits
+import numpy as np
+
+OPERATION="BKL046_MARS_ZTF_ORION_M20_PAIR_SPFC_MGC"
+RECEIPT_SHA="41ec073f4050587a5e672f06771329ab8434ff9e9b368f9bbb6b0a00c0ebbe4e"
+PINS={
+    "xisf": ("BKL046-MARS-ZTF-XISF-custodia-20261204/verifica.py","4b947a5414c60eb3dd84121a82da392146531fd4162696f73b952a0ec9206cad"),
+    "orion": ("BKL046-MARS-ZTF-ricevuta-Orion-20261204/padre.py","dde119690be6b314fb39e14835834387a3c56a87d665be71af86697f89dcd102"),
+    "consent": ("BKL046-MARS-ZTF-consenso-M20-20261204/consenso.py","e71e95ee975cb99bbb1eb3f9dc8ccdfea05e6331bf2f07c59657993f5f8bf032"),
+    "m20": ("BKL046-MARS-ZTF-riscontro-terminale-M20-20261204/verifica.py","09cd6504a8cf95da87d07015c5ce1e82cf1aebE8f06d9d22068752cc356b265c".lower()),
+    "pipe": ("BKL046-MARS-DECam-attesta-mailbox-20261203/pipe_locale.py","5e05286da8fc0c27782b04a3c18153adadbee86e0f273ee30dd28a0598e06a2d"),
+    "client": ("BKL046-MARS-ZTF-consenso-M20-20261204/client.cjs","c51bfc3f17af7dedb6aaf0467d061c4070134940387293f6a2f635f138d96539"),
+    "receipt": ("BKL046-MARS-ZTF-ricevuta-Orion-20261204/ricevuta.js","8f47e982e66a806c92daaf4e8a9032000655ce210780c0587eda34a86f9d5219"),
+    "continuation": ("BKL046-MARS-ZTF-consenso-M20-20261204/continua.js","dcc599209944db16ace4dfb363e2965edf7cdcda642dc7af55a523c18b888f25"),
+}
+
+
+def sha(raw):
+    return sha256(raw).hexdigest()
+
+
+def read(path,pin):
+    raw=path.read_bytes()
+    if sha(raw)!=pin:
+        raise ValueError(f"Pin differs: {path.name}")
+    return raw
+
+
+def import_pinned(name,args):
+    source,pin=PINS[name]
+    return compile_source(read(STORE/source,pin),name,args)
+
+
+def compile_source(raw,name,args):
+    value={"__name__":"archived_"+name}
+    backup=sys.argv
+    try:
+        sys.argv=[backup[0],*(str(arg) for arg in args)]
+        exec(compile(raw,"pinned-"+name,"exec"),value)
+    finally:
+        sys.argv=backup
+    return value
+
+
+def input_files():
+    folder=STORE/"BKL046-MARS-ZTF-ingressi-codificati-20261204"
+    receipt=json.loads(read(folder/"riscontro.json",RECEIPT_SHA))
+    return {field:read(folder/meta["output"]["name"],meta["output"]["sha256"])
+            for field,meta in receipt["fields"].items()}
+
+
+def generate_xisf(parser,source,bad):
+    parse,ns=parser["product_parser"]()
+    with fits.open(BytesIO(source),memmap=False) as stack:
+        header, base=stack[0].header.copy(),stack[0].data.astype(np.float32)
+    model=np.broadcast_to((np.arange(base.shape[1],dtype=np.float32)%113-56)/131072,base.shape)
+    keep=base!=0
+    values=model[keep]
+    middle=values.size//2
+    median=np.partition(values,middle)[middle]
+    corrected=np.zeros(base.shape,dtype=np.float32)
+    corrected[keep]=(base[keep].astype(np.float64)-values.astype(np.float64)+float(median)).astype(np.float32)
+    if bad:
+        y,x=np.argwhere(keep)[0]
+        corrected[y,x]=np.nextafter(corrected[y,x],np.float32(1))
+    return parse,{name:parser["fixture_data"](header,img.astype("<f4",copy=False).tobytes(),ns)
+                  for name,img in (("calibratedImage",base),("model",model),("treatedImage",corrected))}
+
+
+def run(mode, clients, deps, inputs):
+    orion,continuation,m20,parser,api,safe,cust,LocalPipe=deps
+    parse,images=generate_xisf(parser,inputs["Orion"],mode=="badXisf")
+    diagnostic=b"SIMULATED native diagnostic: explicit no atlas coverage"
+    console=b"M20 fixture\r\n"+diagnostic+b"\r\n"
+    captures={**images,"before":inputs["M20"],"after":inputs["M20"],"console":console}
+    roles={"baseline":"calibratedImage","model":"model","treatment":"treatedImage"}
+    address=r"\\.\pipe\BKL046-MARS-PIPE-"+uuid4().hex
+    get_peer=ctypes.WinDLL("kernel32",use_last_error=True).GetNamedPipeClientProcessId
+    get_peer.argtypes=(wintypes.HANDLE,ctypes.POINTER(wintypes.ULONG))
+    get_peer.restype=wintypes.BOOL
+    with tempfile.TemporaryDirectory(prefix="ZTF-chain-",dir=HERE) as temporary, LocalPipe(address) as listener:
+        root=Path(temporary)/str(uuid4())
+        root.mkdir()
+        get_session=ctypes.WinDLL("kernel32",use_last_error=True).ProcessIdToSessionId
+        get_session.argtypes=(wintypes.DWORD,ctypes.POINTER(wintypes.DWORD))
+        get_session.restype=wintypes.BOOL
+        current_session=wintypes.DWORD()
+        import os
+        if not get_session(os.getpid(),ctypes.byref(current_session)) or current_session.value==0:
+            raise ValueError("Interactive fixture session required")
+        scope=dict(operation=OPERATION,reservation=root.name,request="integrated-test",session=current_session.value)
+        binding={**scope,"field":"Orion","invocation":"orion-fixture","nonce":uuid4().hex,
+                 "descriptorSha256":sha(b"integrated fixture descriptor")}
+        pins={}
+        for name,raw in captures.items():
+            field="Orion" if name in images else "M20"
+            n=1 if field=="Orion" else 2
+            leaf=root/f"stage-{n}-{cust['ARTIFACTS'][name][0]}"
+            with leaf.open("xb") as file:
+                file.write(raw)
+            pins[name]=(leaf,len(raw),sha(raw),cust["identity"](leaf))
+        declared={role:dict(byteLength=pins[name][1],sha256=pins[name][2]) for role,name in roles.items()}
+        terminal_pins={name:dict(byteLength=pins[name][1],sha256=pins[name][2]) for name in ("before","after","console")}
+        packed=b64encode(orion["wire"](dict(binding=binding,invocation="m20-fixture",artifacts=declared,
+                                           terminalPins=terminal_pins))).decode("ascii")
+        listener.begin_accept()
+        proc=subprocess.Popen([str(NODE),str(clients/"client.cjs"),address,packed,mode],
+                              stdout=subprocess.PIPE,stderr=subprocess.PIPE,creationflags=subprocess.CREATE_NO_WINDOW)
+        keeper=None
+        accepted=False
+        sent=False
+        terminal=None
+        result={}
+        bound_reader=None
+        verification=[]
+        try:
+            filetime,session=m20["windows_identity"](proc)
+            if session!=scope["session"]:
+                raise ValueError("Witness session differs from parent fixture")
+            connection=listener.accept(5)
+            def same_peer(active):
+                peer=wintypes.ULONG()
+                return (active==binding and get_peer(connection.fileno(),ctypes.byref(peer)) and peer.value==proc.pid
+                        and proc.poll() is None and m20["windows_identity"](proc)==(filetime,session))
+            keeper=cust["HeldArtifacts"](root,scope=scope,invocations={"Orion":"orion-fixture","M20":"m20-fixture"},
+                safe_path=safe,api=api,assert_live=lambda _:same_peer(binding),attested_identity=lambda s,n,b,p:pins[n][3])
+
+            def get(slot,name):
+                leaf,size,pin,identity=pins[name]
+                return keeper.read(slot,name,size,pin),identity
+
+            def check(active,wanted):
+                if not same_peer(active) or wanted!=declared:
+                    raise ValueError("Integration request differs")
+                slot={**scope,"field":"Orion","invocation":"orion-fixture"}
+                values={name:get(slot,name)[0] for name in images}
+                proof=parser["verify_orion_product"](slot,parse=parse,source=inputs["Orion"],
+                    baseline=values["calibratedImage"],model=values["model"],treatment=values["treatedImage"],
+                    allowed_wcs_arcsec=1e-6)
+                verification.append(proof)
+                return proof
+
+            starts=[]
+            class Transport:
+                def __getattr__(self, attr):
+                    return getattr(connection,attr)
+                def send_bytes(self, data):
+                    packet=data[4:]
+                    if json.loads(packet)["schema"]=="BKL046_ZTF_M20_CONTINUATION_START_V1":
+                        starts.append(packet)
+                    connection.send_bytes(data)
+
+            publish=orion["OrionPublication"](Transport(),binding=binding,verify_peer=same_peer,
+                                               verify_held=check,deadline=monotonic()+15)
+            proceed=continuation["M20Continuation"](publish,"m20-fixture",lambda _:publish.accepted and same_peer(binding))
+            try:
+                accepted=publish.accept(declared)
+                sent=proceed.send(declared)
+                expected_m20={**scope,"field":"M20","invocation":"m20-fixture","pid":proc.pid,
+                              "processCreationFiletime":filetime,"atlasSha256":m20["ATLAS"],"channel":"R",
+                              "stage":"POST_SPFC_BEFORE_MGC","inputSha256":sha(inputs["M20"]),
+                              "continuationStartSha256":sha(starts[0])}
+                def acquire(active,name,claim):
+                    if active!=expected_m20 or claim!=terminal_pins[name]:
+                        raise ValueError("M20_TERMINAL_ARTIFACT_NOT_DECLARED")
+                    data,identity=get(expected_m20,name)
+                    return {"bytes":data,"identity":identity}
+                reviews=dict(classification="EXPLICIT_NO_ATLAS_COVERAGE",consoleSha256=sha(console),
+                             excerptSha256=sha(diagnostic),offset=console.index(diagnostic),length=len(diagnostic))
+                def review_console(active, window, observed):
+                    if active!=expected_m20 or window!={"startOrdinal":8,"endOrdinal":9} or observed!=console:
+                        raise ValueError("M20_TERMINAL_FIXTURE_DIAGNOSTIC")
+                    return None if mode=="noReview" else reviews
+                def review_attested(active,window,proof,excerpt):
+                    return (same_peer(binding) and active==expected_m20 and
+                           window=={"startOrdinal":8,"endOrdinal":9} and proof==reviews and excerpt==diagnostic)
+                exchange=terminal_exchange["TerminalExchange"](publish,expected=expected_m20,start_frame=starts[0],
+                    live=lambda active:sent and active==expected_m20 and same_peer(binding),acquire=acquire,
+                    review_console=review_console,verify_diagnostic=review_attested,verify_terminal=m20["verify_terminal"])
+                terminal=exchange.run()
+                if terminal=="NO_COVERAGE_EVIDENCE_READY_FOR_REVIEW":
+                    if exchange.transcript is None or not same_peer(binding):
+                        raise ValueError("M20_READER_MISSING_PARENT_ATTESTATION")
+                    close_scope={**scope,"nonce":binding["nonce"],"descriptorSha256":binding["descriptorSha256"],
+                                 "bindingSha256":sha(orion["wire"](scope)),"slot":1}
+                    configuration=dict(closeScope=close_scope,invocation="m20-fixture",
+                        originalProcess=dict(pid=proc.pid,session=session,creationFiletime=str(filetime)))
+                    packet=orion["wire"](dict(packet=exchange.transcript.decode("ascii"),configuration=configuration))
+                    child=subprocess.run([str(NODE),str(FIXTURE_FILES/"prova-lettore.cjs")],
+                        input=packet,capture_output=True,timeout=5,creationflags=subprocess.CREATE_NO_WINDOW)
+                    if child.returncode or not same_peer(binding):
+                        raise ValueError("M20_READER_UNVERIFIED:"+child.stderr.decode("utf-8","replace"))
+                    bound_reader=json.loads(child.stdout)
+            except (ValueError,TimeoutError) as exc:
+                terminal=str(exc)
+            expected_result={"ok":"NO_COVERAGE_EVIDENCE_READY_FOR_REVIEW","badXisf":"ZTF_XISF_TREATMENT_PIXELS",
+                             "foreignTerminal":"M20_TERMINAL_CLAIM_SCOPE",
+                             "lostTerminalRead":"ZTF_ORION_RECEIPT_TIMEOUT",
+                             "noReview":"INCONCLUSIVE_MISSING_DIAGNOSTIC"}[mode]
+            if (accepted,sent,terminal)!=(mode!="badXisf",mode!="badXisf",expected_result):
+                raise ValueError(f"Wrong integrated result: {mode} {accepted} {sent} {terminal}")
+            if keeper:
+                try:
+                    keeper.release_original(lambda _:proc.poll()==0)
+                except ValueError as exc:
+                    if str(exc)!="DECAM_ARTIFACT_EXIT_UNPROVEN":
+                        raise
+                else:
+                    raise RuntimeError("Released before original exit")
+            result=dict(orionVerified=accepted,m20GrantSent=sent,terminal=terminal,
+                        orionPixels=verification[0]["pixels"] if verification else 0,reader=bound_reader)
+        finally:
+            listener.close()
+            try:
+                _,err=proc.communicate(timeout=5)
+            except subprocess.TimeoutExpired:
+                proc.kill()
+                proc.communicate(timeout=5)
+                raise
+            if proc.returncode:
+                raise RuntimeError(f"Test client exit {proc.returncode}: {err.decode(errors='replace')}")
+            if keeper:
+                keeper.release_original(lambda candidate: candidate==scope and proc.poll()==0)
+        return result
+
+
+def main():
+    orion=import_pinned("orion",(STORE,NODE,HERE))
+    continuation=import_pinned("consent",(STORE,NODE,HERE))
+    m20=import_pinned("m20",(STORE,CUSTODY,WINDOWS,HERE))
+    parser=import_pinned("xisf",(STORE,DEPS,CUSTODY,WINDOWS,HERE))
+    win=compile_source(read(WINDOWS,m20["WINDOWS_PIN"]),"win",())
+    safe,api=win["load_windows_io"](Path("O:/BKL051-F06-bootstrap-compose-v1/package"))
+    legacy=b"BKL046_MARS_DECAM_REFERENCE_DIAGNOSTIC_001"
+    cust=compile_source(read(CUSTODY,m20["CUSTODY_PIN"]).replace(legacy,OPERATION.encode("ascii")),"cust",())
+    cust["ARTIFACTS"]={**cust["ARTIFACTS"],"treatedImage":("treated.xisf",80*1024**2),
+                      "before":("before.fits",80*1024**2),"after":("after.fits",80*1024**2)}
+    pipe=import_pinned("pipe",())
+    with tempfile.TemporaryDirectory(prefix="ZTF-client-",dir=HERE) as private:
+        clients=Path(private)
+        for key in ("receipt","continuation"):
+            rel,pin=PINS[key]
+            (clients/Path(rel).name).write_bytes(read(STORE/rel,pin))
+        for name,pin in TERMINAL_CLIENT_PINS.items():
+            (clients/name).write_bytes(read(FIXTURE_FILES/name,pin))
+        deps=(orion,continuation,m20,parser,api,safe,cust,pipe["LocalPipe"])
+        inputs=input_files()
+        results={mode:run(mode,clients,deps,inputs) for mode in ("ok","badXisf","foreignTerminal","noReview","lostTerminalRead")}
+    return dict(schema="BKL046_MARS_ZTF_CHAIN_CUSTODY_FIXTURE_V1",cases=results,realKernelPeer=True,
+                actualOrionFullHeldReadback=True,realWitnessExitAndCustody=True,modelAndDiagnosticSimulated=True,
+                nativeExecutions=0,admissionRequested=False,scientificClosures=0)
+
+
+if __name__=="__main__":
+    print(json.dumps(main(),indent=2,sort_keys=True))

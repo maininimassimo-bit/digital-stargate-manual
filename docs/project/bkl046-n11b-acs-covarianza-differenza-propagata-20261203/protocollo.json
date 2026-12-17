@@ -1,0 +1,32 @@
+{
+  "schema": "BKL046_N11B_EXPOSURE_PAIRED_ERR_COVARIANCE_PROPAGATION_V1",
+  "fields": [
+    "4662155977299073920",
+    "4662155977262805504"
+  ],
+  "filters": [
+    "f660n"
+  ],
+  "configuration": {
+    "scaleArcsec": 0.05,
+    "phasePixels": 0.5,
+    "pixfrac": [
+      0.7,
+      1
+    ],
+    "alignment": [
+      "gaia",
+      "centered"
+    ]
+  },
+  "scope": "Four F660N rotation-free drizzle configurations that showed weight-dependent sign changes for the target, plus same geometries for the source with complete DQ coverage.",
+  "draws": 0,
+  "seed": 4662155977,
+  "design": "Replay the exact impulse response, baseline independent ERR and fixed aperture ratio. Assign empirical residual correlations from paired-rate differences for each visit and CCD to both exposures in that pair, for two clipping levels. Compare with the previously propagated correlations from individual frames.",
+  "limits": "Sensitivity model. Pair differences do not identify per-exposure covariance or any noise correlated between exposures. Interprets pair lags as a shared stationary short-range correlation model with independent exposures. Two clipping cuts are scenarios, not confidence bounds.",
+  "priorProgramSha256": "2af84f11577f5340045dc514ce81c4bd41771b6f76fdab8c06046a8b8ba22727",
+  "correlationsSha256": "494febd34d069f9685ccf3d4238ea13f01c7e10e5f67fb4cf026f0ceb7b0f192",
+  "propagationProgramSha256": "14550bde1ebd2d19adf6dda38833a9c98b2699056164458080650e59e2baea5b",
+  "propagationReportSha256": "5c1d8198eb299ff9a3fd85be309a95a34d38f7d2e7ef493d17f2335cd0d7cbe9",
+  "pairedCovarianceSha256": "62b93e0f6dcc4fb005b7587426f0b3584db2658fed1e223b1622b39b91a8ac29"
+}

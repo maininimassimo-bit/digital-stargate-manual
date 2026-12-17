@@ -1,0 +1,3 @@
+# BKL046-MARS-ingresso-v490
+
+Il piano fissa la nuova identita, il boot 24, le evidenze e le impronte del wrapper, del punto di ingresso e del modulo operativo. Il punto di ingresso richiede due ricevute relative a questo piano, trascritte dai responsi ARB e RQ distinti, e le impronte attese fornite dal chiamante. Il collaudo usa ricevute sintetiche in una directory temporanea. La cartella non contiene approvazioni operative.

@@ -1,0 +1,375 @@
+{
+  "date": "2026-10-13",
+  "status": "POSTHOC_METRIC_CONFLICT_DIAGNOSTIC_NOT_VALIDATED_SELECTOR",
+  "findings": [
+    "On both reused source fields and both whole/central64 regions,minimum pixel SD and unscaled MAD tie at deviation2 and5. Ties are explicit,not ranked by arbitrary input order.",
+    "Central direct residual flux fractions at those settings are0.004298 and0.020038;at0.8 they are0.044045 and0.072812. Lower dispersion coincides with smaller diffuse response in these selected fields.",
+    "Raw untreated image has larger dispersion because it includes gradient and source. Pixel dispersion is not an isolated noise measurement.",
+    "Truth-residual RMSE compares X-knownBackground for untreated against X-nativeModel for treated. This is an oracle diagnostic with unequal background information,not a fair operational ranking or evidence to universally prefer untreated.",
+    "Sixteen arithmetic/finiteness/offset-invariance checks and exact extracted archive replay pass. No new native calls or independent fields."
+  ],
+  "limitations": [
+    "Posthoc reuse of two source fields,one noise/morphology regime;no calibrated uncertainty or independent confirmation.",
+    "Known-background subtraction and true diffuse flux are unavailable on arbitrary observed masters.",
+    "No training,workflow admission or universal metric threshold. Source/control paired response is documented separately in the parent study."
+  ],
+  "metrics": [
+    {
+      "replicate": 0,
+      "candidate": "0.8",
+      "region": "whole",
+      "pixelSD": 0.0068516495673784554,
+      "unscaledMAD": 0.0036725639991913167,
+      "truthResidualRMSE": 0.010791837821526472,
+      "truthResidualFluxFraction": -0.22238686826856757
+    },
+    {
+      "replicate": 0,
+      "candidate": "0.8",
+      "region": "central64",
+      "pixelSD": 0.005023402486942972,
+      "unscaledMAD": 0.0034065122672687076,
+      "truthResidualRMSE": 0.014620980069364239,
+      "truthResidualFluxFraction": 0.044044632320503034
+    },
+    {
+      "replicate": 0,
+      "candidate": "untreated",
+      "region": "whole",
+      "pixelSD": 0.0125998001166119,
+      "unscaledMAD": 0.009229475608895768,
+      "truthResidualRMSE": 0.004839521984420496,
+      "truthResidualFluxFraction": 1.0046981250814602
+    },
+    {
+      "replicate": 0,
+      "candidate": "untreated",
+      "region": "central64",
+      "pixelSD": 0.007788869093471019,
+      "unscaledMAD": 0.005312431707827414,
+      "truthResidualRMSE": 0.004961249832200177,
+      "truthResidualFluxFraction": 0.9996050948442874
+    },
+    {
+      "replicate": 0,
+      "candidate": "2",
+      "region": "whole",
+      "pixelSD": 0.004912485092567039,
+      "unscaledMAD": 0.0033094527087213776,
+      "truthResidualRMSE": 0.009642793258933238,
+      "truthResidualFluxFraction": -0.006705081773838401
+    },
+    {
+      "replicate": 0,
+      "candidate": "2",
+      "region": "central64",
+      "pixelSD": 0.004996950061413664,
+      "unscaledMAD": 0.003380599939748166,
+      "truthResidualRMSE": 0.01509751341899945,
+      "truthResidualFluxFraction": 0.004298060811041507
+    },
+    {
+      "replicate": 0,
+      "candidate": "5",
+      "region": "whole",
+      "pixelSD": 0.004912485092567039,
+      "unscaledMAD": 0.0033094527087213776,
+      "truthResidualRMSE": 0.009642793258933238,
+      "truthResidualFluxFraction": -0.006705081773838401
+    },
+    {
+      "replicate": 0,
+      "candidate": "5",
+      "region": "central64",
+      "pixelSD": 0.004996950061413664,
+      "unscaledMAD": 0.003380599939748166,
+      "truthResidualRMSE": 0.01509751341899945,
+      "truthResidualFluxFraction": 0.004298060811041507
+    },
+    {
+      "replicate": 7,
+      "candidate": "0.8",
+      "region": "whole",
+      "pixelSD": 0.005048655940849563,
+      "unscaledMAD": 0.00337464890863777,
+      "truthResidualRMSE": 0.009159148985317157,
+      "truthResidualFluxFraction": 0.07839878717379202
+    },
+    {
+      "replicate": 7,
+      "candidate": "0.8",
+      "region": "central64",
+      "pixelSD": 0.004960189636076693,
+      "unscaledMAD": 0.0034347888346980826,
+      "truthResidualRMSE": 0.014132929568579495,
+      "truthResidualFluxFraction": 0.07281226308981571
+    },
+    {
+      "replicate": 7,
+      "candidate": "untreated",
+      "region": "whole",
+      "pixelSD": 0.012633734722439881,
+      "unscaledMAD": 0.009248737703606652,
+      "truthResidualRMSE": 0.004852071669859114,
+      "truthResidualFluxFraction": 1.010074557719144
+    },
+    {
+      "replicate": 7,
+      "candidate": "untreated",
+      "region": "central64",
+      "pixelSD": 0.0077459067147570195,
+      "unscaledMAD": 0.005428128387266334,
+      "truthResidualRMSE": 0.004864274118390863,
+      "truthResidualFluxFraction": 1.0031519523914993
+    },
+    {
+      "replicate": 7,
+      "candidate": "2",
+      "region": "whole",
+      "pixelSD": 0.004908300822487345,
+      "unscaledMAD": 0.0032844628804203913,
+      "truthResidualRMSE": 0.009507159469156186,
+      "truthResidualFluxFraction": 0.01234963965671172
+    },
+    {
+      "replicate": 7,
+      "candidate": "2",
+      "region": "central64",
+      "pixelSD": 0.00492120290524066,
+      "unscaledMAD": 0.0033141270236251436,
+      "truthResidualRMSE": 0.014830467448452594,
+      "truthResidualFluxFraction": 0.02003767459119945
+    },
+    {
+      "replicate": 7,
+      "candidate": "5",
+      "region": "whole",
+      "pixelSD": 0.004908300822487345,
+      "unscaledMAD": 0.0032844628804203913,
+      "truthResidualRMSE": 0.009507159469156186,
+      "truthResidualFluxFraction": 0.01234963965671172
+    },
+    {
+      "replicate": 7,
+      "candidate": "5",
+      "region": "central64",
+      "pixelSD": 0.00492120290524066,
+      "unscaledMAD": 0.0033141270236251436,
+      "truthResidualRMSE": 0.014830467448452594,
+      "truthResidualFluxFraction": 0.02003767459119945
+    }
+  ],
+  "rankings": [
+    {
+      "replicate": 0,
+      "region": "whole",
+      "metric": "pixelSD",
+      "ascendingTieGroups": [
+        [
+          "2",
+          "5"
+        ],
+        [
+          "0.8"
+        ],
+        [
+          "untreated"
+        ]
+      ]
+    },
+    {
+      "replicate": 0,
+      "region": "whole",
+      "metric": "unscaledMAD",
+      "ascendingTieGroups": [
+        [
+          "2",
+          "5"
+        ],
+        [
+          "0.8"
+        ],
+        [
+          "untreated"
+        ]
+      ]
+    },
+    {
+      "replicate": 0,
+      "region": "whole",
+      "metric": "truthResidualRMSE",
+      "ascendingTieGroups": [
+        [
+          "untreated"
+        ],
+        [
+          "2",
+          "5"
+        ],
+        [
+          "0.8"
+        ]
+      ]
+    },
+    {
+      "replicate": 0,
+      "region": "central64",
+      "metric": "pixelSD",
+      "ascendingTieGroups": [
+        [
+          "2",
+          "5"
+        ],
+        [
+          "0.8"
+        ],
+        [
+          "untreated"
+        ]
+      ]
+    },
+    {
+      "replicate": 0,
+      "region": "central64",
+      "metric": "unscaledMAD",
+      "ascendingTieGroups": [
+        [
+          "2",
+          "5"
+        ],
+        [
+          "0.8"
+        ],
+        [
+          "untreated"
+        ]
+      ]
+    },
+    {
+      "replicate": 0,
+      "region": "central64",
+      "metric": "truthResidualRMSE",
+      "ascendingTieGroups": [
+        [
+          "untreated"
+        ],
+        [
+          "0.8"
+        ],
+        [
+          "2",
+          "5"
+        ]
+      ]
+    },
+    {
+      "replicate": 7,
+      "region": "whole",
+      "metric": "pixelSD",
+      "ascendingTieGroups": [
+        [
+          "2",
+          "5"
+        ],
+        [
+          "0.8"
+        ],
+        [
+          "untreated"
+        ]
+      ]
+    },
+    {
+      "replicate": 7,
+      "region": "whole",
+      "metric": "unscaledMAD",
+      "ascendingTieGroups": [
+        [
+          "2",
+          "5"
+        ],
+        [
+          "0.8"
+        ],
+        [
+          "untreated"
+        ]
+      ]
+    },
+    {
+      "replicate": 7,
+      "region": "whole",
+      "metric": "truthResidualRMSE",
+      "ascendingTieGroups": [
+        [
+          "untreated"
+        ],
+        [
+          "0.8"
+        ],
+        [
+          "2",
+          "5"
+        ]
+      ]
+    },
+    {
+      "replicate": 7,
+      "region": "central64",
+      "metric": "pixelSD",
+      "ascendingTieGroups": [
+        [
+          "2",
+          "5"
+        ],
+        [
+          "0.8"
+        ],
+        [
+          "untreated"
+        ]
+      ]
+    },
+    {
+      "replicate": 7,
+      "region": "central64",
+      "metric": "unscaledMAD",
+      "ascendingTieGroups": [
+        [
+          "2",
+          "5"
+        ],
+        [
+          "0.8"
+        ],
+        [
+          "untreated"
+        ]
+      ]
+    },
+    {
+      "replicate": 7,
+      "region": "central64",
+      "metric": "truthResidualRMSE",
+      "ascendingTieGroups": [
+        [
+          "untreated"
+        ],
+        [
+          "0.8"
+        ],
+        [
+          "2",
+          "5"
+        ]
+      ]
+    }
+  ],
+  "verification": {
+    "file": "Verifica-ABE-selection-v1.json",
+    "sha256": "05e3174505e1bbaec12126b8072132cda2807f303ee60d7d274e203d309a090a"
+  },
+  "archive": "Prove-ABE-selection-v1.zip",
+  "completeStudy": false,
+  "activatedInPortal": false
+}

@@ -1,0 +1,47 @@
+{
+  "admissionRequested": false,
+  "counterRefusals": [
+    {
+      "case": "recorder rollover between exposures",
+      "error": "F06_TRIGGER_BRIDGE_RAW_EDGE_ORDER"
+    },
+    {
+      "case": "counter reset in anchor sequence",
+      "error": "F06_CLOCK_ANCHOR_ORDER"
+    },
+    {
+      "case": "forward discontinuity in host anchor",
+      "error": "F06_CLOCK_ANCHOR_INCONSISTENT"
+    }
+  ],
+  "fixtureHarnessSha256": "8aad21023e83977e1fbc8189f9556030f11b45b499d1749812afef8646b27100",
+  "frameTreatment": {
+    "firstAfterReconnect": 4,
+    "reconnectFollowingEnvelope": 16,
+    "remain": 268
+  },
+  "positiveOffsetsAndFrames": {
+    "18446462598732840960": 288,
+    "9007199254741009": 288
+  },
+  "productionQualified": false,
+  "schema": "BKL051_F06_MONOTONIC_COUNTER_LAB_V1",
+  "scientificClosures": 0,
+  "syntheticFixture": true,
+  "validatedClockSummary": [
+    {
+      "checkedFrames": 144,
+      "checkedPriorToFirstGaps": 24,
+      "maxEdgeIntervalWidthMs": 0.171400468,
+      "maxGapIntervalWidthMs": 0.337800908,
+      "session": 1
+    },
+    {
+      "checkedFrames": 144,
+      "checkedPriorToFirstGaps": 24,
+      "maxEdgeIntervalWidthMs": 0.16940046,
+      "maxGapIntervalWidthMs": 0.337800908,
+      "session": 2
+    }
+  ]
+}

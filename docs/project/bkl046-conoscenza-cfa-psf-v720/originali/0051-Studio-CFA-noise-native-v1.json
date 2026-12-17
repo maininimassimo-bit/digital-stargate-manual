@@ -1,0 +1,145 @@
+{
+  "date": "2026-10-13",
+  "status": "DEVELOPMENT_CFA_POISSON_READ_COVARIANCE",
+  "verification": {
+    "file": "Verifica-CFA-noise-native-v1.json",
+    "sha256": "2f18512d5a9d4107b8c1be6c744edd597b746c8fab2b602ecdd108e783379dfc"
+  },
+  "design": "512 independent16x16 RGGB CFArealizations, channel expectations80/100/120electrons, readnoise3electrons; independentpixelPoisson+read beforedemosaic. Onepackedmosaic reused for3methods, no additionalnative statisticalrealizations.",
+  "measurementDomain": "Fixedphysical8x8inputpixel aperture[4,12)^2; SuperPixel4x4aperture sum*4, othermethod8x8sum. Values converted from /1000 storagebacktoelectron scale. Constantchannelintensityfixture; no isolatedstarfluxclaim.",
+  "findings": [
+    "Bilinear andSuperPixel outputs match independentlinearweight matrices withinFloat32rounding ondeclaredtileinteriors. Analytic aperturemean/variance andfourthcumulant samplinguncertainty verifiedagainst512retainedrealizations.",
+    "Bilinear analytic aperturevariance/diagonal-onlyvariance=5.840277777777778 forR/B and2.85625forG; overlappinginterpolationweights createcovariance. SuperPixel disjointoutputblocks haveanalyticallyzero interblockcovariance inthisindependentinputmodel.",
+    "VNGempirical fluxmean/variance anddiagonalvariance retained descriptively; nolineartruth orcalibrateduncertainty asserted.",
+    "All3nativeproducts finite,saved,reopenedexactly; sameinputdraws preserved."
+  ],
+  "metrics": [
+    {
+      "method": "SuperPixel",
+      "channel": "R",
+      "expectedFluxElectrons": 5120,
+      "meanFluxElectrons": 5131.143943290226,
+      "empiricalVariance": 21822.865527828035,
+      "empiricalDiagonalOnlyVariance": 22691.839339724116,
+      "empiricalVarianceToDiagonalRatio": 0.9617054484263484,
+      "analyticVariance": 22784.0,
+      "analyticDiagonalOnlyVariance": 22784.0,
+      "analyticVarianceToDiagonalRatio": 1.0,
+      "meanDevelopmentZ": 1.6705477272794624,
+      "varianceDevelopmentZ": -0.6741883499622497,
+      "pixelReferenceMaxError": 7.449836374462393e-06
+    },
+    {
+      "method": "SuperPixel",
+      "channel": "G",
+      "expectedFluxElectrons": 6400,
+      "meanFluxElectrons": 6393.8108966103755,
+      "empiricalVariance": 13372.360627529366,
+      "empiricalDiagonalOnlyVariance": 13865.94222896215,
+      "empiricalVarianceToDiagonalRatio": 0.9644033132922025,
+      "analyticVariance": 13952.0,
+      "analyticDiagonalOnlyVariance": 13952.0,
+      "analyticVarianceToDiagonalRatio": 1.0,
+      "meanDevelopmentZ": -1.1856171817067354,
+      "varianceDevelopmentZ": -0.6640310116649961,
+      "pixelReferenceMaxError": 7.449836374462393e-06
+    },
+    {
+      "method": "SuperPixel",
+      "channel": "B",
+      "expectedFluxElectrons": 7680,
+      "meanFluxElectrons": 7687.801654799841,
+      "empiricalVariance": 32161.6377011867,
+      "empiricalDiagonalOnlyVariance": 32739.45415072678,
+      "empiricalVarianceToDiagonalRatio": 0.9823510664875501,
+      "analyticVariance": 33024.0,
+      "analyticDiagonalOnlyVariance": 33024.0,
+      "analyticVarianceToDiagonalRatio": 1.0,
+      "meanDevelopmentZ": 0.9714196246051565,
+      "varianceDevelopmentZ": -0.4173560426323213,
+      "pixelReferenceMaxError": 7.449836374462393e-06
+    },
+    {
+      "method": "Bilinear",
+      "channel": "R",
+      "expectedFluxElectrons": 5120,
+      "meanFluxElectrons": 5131.374112825142,
+      "empiricalVariance": 17964.526220963384,
+      "empiricalDiagonalOnlyVariance": 3194.631928006441,
+      "empiricalVarianceToDiagonalRatio": 5.623347736392862,
+      "analyticVariance": 18712.25,
+      "analyticDiagonalOnlyVariance": 3204.0,
+      "analyticVarianceToDiagonalRatio": 5.840277777777778,
+      "meanDevelopmentZ": 1.881436247538392,
+      "varianceDevelopmentZ": -0.6386174353359524,
+      "pixelReferenceMaxError": 7.4497385469385335e-06
+    },
+    {
+      "method": "Bilinear",
+      "channel": "G",
+      "expectedFluxElectrons": 6400,
+      "meanFluxElectrons": 6394.119398639305,
+      "empiricalVariance": 11555.903505305818,
+      "empiricalDiagonalOnlyVariance": 4360.513766013357,
+      "empiricalVarianceToDiagonalRatio": 2.6501243030981,
+      "analyticVariance": 12453.25,
+      "analyticDiagonalOnlyVariance": 4360.0,
+      "analyticVarianceToDiagonalRatio": 2.85625,
+      "meanDevelopmentZ": -1.1923818787632428,
+      "varianceDevelopmentZ": -1.1517128670432197,
+      "pixelReferenceMaxError": 7.4497385469385335e-06
+    },
+    {
+      "method": "Bilinear",
+      "channel": "B",
+      "expectedFluxElectrons": 7680,
+      "meanFluxElectrons": 7685.929621162359,
+      "empiricalVariance": 26231.934728279404,
+      "empiricalDiagonalOnlyVariance": 4587.3126997592735,
+      "empiricalVarianceToDiagonalRatio": 5.718366382491424,
+      "analyticVariance": 27122.25,
+      "analyticDiagonalOnlyVariance": 4644.0,
+      "analyticVarianceToDiagonalRatio": 5.840277777777778,
+      "meanDevelopmentZ": 0.8147025407402141,
+      "varianceDevelopmentZ": -0.5246427519497031,
+      "pixelReferenceMaxError": 7.4497385469385335e-06
+    },
+    {
+      "method": "VNG",
+      "channel": "R",
+      "expectedFluxElectrons": 5120,
+      "meanFluxElectrons": 5133.6382467416115,
+      "empiricalVariance": 17920.916872951515,
+      "empiricalDiagonalOnlyVariance": 5171.671525117805,
+      "empiricalVarianceToDiagonalRatio": 3.4652078705913745
+    },
+    {
+      "method": "VNG",
+      "channel": "G",
+      "expectedFluxElectrons": 6400,
+      "meanFluxElectrons": 6394.997149385745,
+      "empiricalVariance": 11350.84819313789,
+      "empiricalDiagonalOnlyVariance": 4877.529584647127,
+      "empiricalVarianceToDiagonalRatio": 2.3271715724424635
+    },
+    {
+      "method": "VNG",
+      "channel": "B",
+      "expectedFluxElectrons": 7680,
+      "meanFluxElectrons": 7688.10280294565,
+      "empiricalVariance": 25310.2708480052,
+      "empiricalDiagonalOnlyVariance": 6149.965292413029,
+      "empiricalVarianceToDiagonalRatio": 4.115514420744697
+    }
+  ],
+  "limits": [
+    "Developmentseed only;6SEmomentchecks are diagnosticchecks, not runtimeacceptancegates.",
+    "OneRGGBconstantchannelregime; no detectorPSF,flatuncertainty,ADC,nonlinearity,saturationorcorrelatedreadnoise.",
+    "VNGtileoutputindependence notestablished; packedtileboundaries excluded fromaperture butfullnative dependencystructure unreviewed.",
+    "No calibratedintervalcoverage,heldoutverification oruniversalmethodranking.",
+    "Areascaling compares constantintensityestimands; doesnotestablishfluxpreservation forstructuredsources."
+  ],
+  "completeStudy": false,
+  "activatedInPortal": false,
+  "archive": "Prove-CFA-noise-native-v1.zip"
+}

@@ -1,0 +1,7 @@
+# BKL-046 · G191B2B · Verifica post-uscita e rilascio
+
+Il congelatore rilegge binding, sigillo e inventario e produce uno ZIP deterministico con tre membri. Il firmatario controlla marker unico, osservazione della stessa finestra, identità del processo, uscita zero, ordine degli eventi, prenotazione trattenuta e tutti e quattro i risultati numerici prima di firmare. Il verificatore del rilascio ricontrolla firma, archivio e record correnti. Dopo la richiesta rilegge la ricevuta e la scomparsa dello stato attivo. La richiesta è a tentativo unico.
+
+Il caso valido ottiene una sola ricevuta in replica. Marker duplicato, PID diverso, tasso alterato con sigilli ricalcolati, archivio alterato, firma falsa e record originale diverso producono zero richieste. Una risposta persa e una ricevuta assente dopo la richiesta lasciano l'esito incerto senza secondo invio.
+
+Per rigenerare, passare a genera.py il congelatore CAL-9560 v785, il verificatore CAL-9560 di rilascio, la fixture G191B2B e una cartella vuota. Eseguire poi collauda.cjs con lo staging, una nuova uscita, il percorso Python e collaudo.json del valutatore della fixture. Due esecuzioni hanno dato gli stessi riscontri. La firma usa una chiave effimera e i record del custode sono emulati. Nessun rilascio canonico, nessuna ammissione R4 e nessun avvio PixInsight. [Integrazione del bridge](../g191b2b-integrazione-pjsr-20261203/README.md)

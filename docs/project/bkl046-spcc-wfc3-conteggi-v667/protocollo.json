@@ -1,0 +1,43 @@
+{
+  "schema": "BKL046-SPCC-WFC3-aperture-feasibility-v667",
+  "fitsReceiptSha256": "df0fa293abbd1f63c9d1f3c1b3854f02ec129620350e900764a107be8c9702c9",
+  "gaia": {
+    "omegacen": {
+      "center": [
+        201.684,
+        -47.467
+      ],
+      "radiusArcmin": 3.54,
+      "catalogSha256": "77de0173373ada7caf9688aa03dd20f0f7c7b2b3e0161d5c6a8caff97d2f8965",
+      "proposal": 17693
+    },
+    "ngc1850": {
+      "center": [
+        77.15527,
+        -68.75704
+      ],
+      "radiusArcmin": 2.4,
+      "catalogSha256": "83d15dbde6f4db54b5a32072503022eac270dd9856606e9d0ac4b4e2ea6cc3a8",
+      "proposal": 11923
+    }
+  },
+  "catalog": "CDS VizieR I/355/gaiadr3 ASU list of all available cone sources; cap 20000; XPcont required for candidates",
+  "filters": [
+    "F502N",
+    "F656N",
+    "F673N"
+  ],
+  "detectorChip": 2,
+  "astrometry": "Full SCI WCS from HDUList; propagate Gaia DR3 2016 position with linear catalog proper motion to exposure midpoint; no recenter fit",
+  "quality": "Gaia solved 31 or 95, finite motions, RUWE at most 1.4; require at least 0.6 arcsec from nearest other catalog source at 2016",
+  "aperturePixels": 3,
+  "largerAperturePixels": 5,
+  "annulusPixels": [
+    6,
+    9
+  ],
+  "maxPeakOffsetPixels": 1.5,
+  "minimumDiagonalSnr": 10,
+  "data": "Zero DQ and finite SCI and positive finite ERR in both apertures and sky annulus; report saturation bit 256",
+  "photometry": "Integer pixel-center inclusion, common median sky, electron rate and diagonal ERR proxy. No CTE or aperture correction; no fitting or calibration closure."
+}

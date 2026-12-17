@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-13",
+  "status": "SELECTED_EPHEMERIS_RESOURCE_PATH_DOCUMENTATION_READ",
+  "source": {
+    "relativePath": "doc/pjsr/objects/EphemerisFile/EphemerisFile.html",
+    "sha256": "644627e36fea25796f0b862b11674300c94798ab3610bea6b42f36ca2d8e8750",
+    "fullFileRead": false
+  },
+  "reviewedSections": [
+    "fundamentalEphemerides",
+    "fundamentalEphemeridesFilePath",
+    "deltaATDataFilePath",
+    "deltaTDataFilePath"
+  ],
+  "findings": [
+    "Documented static readonly paths identify active fundamental ephemeris anddeltaAT(TAI-UTC)/deltaT(TT-UT1) databases.",
+    "Native unit/placement observations require actual resource hashes;path labels alone do not prove DE440 numerical accuracy ordatabase provenance."
+  ],
+  "limitations": [
+    "Only selected property sections read;not fullEphemerisFile orindependent ephemeris validation."
+  ],
+  "activatedInPortal": false
+}

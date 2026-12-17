@@ -1,0 +1,159 @@
+{
+  "schema": "BKL046-SPCC-WFC3-aperture-feasibility-v667",
+  "planSha256": "b93bfa5587f8d1db3f3b2685d803d9b4f3d8c84d75d67073b97dcefc6b10bbc4",
+  "detectorChip": 2,
+  "fields": [
+    {
+      "field": "ngc1850",
+      "proposal": 11923,
+      "catalogSources": 6859,
+      "xpListed": 539,
+      "xpQuality": 388,
+      "xpQualityAndGaiaIsolated": 388,
+      "xpQualityIsolatedInCommonFootprint": 10,
+      "measuredInAllThree": 3,
+      "exposures": [
+        {
+          "dataset": "ibch01tvq",
+          "filter": "F502N",
+          "exposureSec": 22.0,
+          "status": {
+            "DQ": 5,
+            "measured": 5,
+            "outside": 378
+          },
+          "coreWithSaturation": 0
+        },
+        {
+          "dataset": "ibch01ttq",
+          "filter": "F656N",
+          "exposureSec": 155.0,
+          "status": {
+            "DQ": 6,
+            "measured": 4,
+            "outside": 378
+          },
+          "coreWithSaturation": 0
+        },
+        {
+          "dataset": "ibch01u9q",
+          "filter": "F673N",
+          "exposureSec": 21.0,
+          "status": {
+            "DQ": 5,
+            "measured": 5,
+            "outside": 378
+          },
+          "coreWithSaturation": 0
+        }
+      ],
+      "measurements": {
+        "4661271072268077952": {
+          "F656N": {
+            "rateElectronsPerSecond": 52.748056325604836,
+            "largeApertureElectronsPerSecond": 56.82907636088709,
+            "diagonalSnr": 88.5881118774414,
+            "peakOffsetPixels": 0.5950950146054047
+          },
+          "F502N": {
+            "rateElectronsPerSecond": 517.8972389914773,
+            "largeApertureElectronsPerSecond": 554.0716885653409,
+            "diagonalSnr": 103.36957550048828,
+            "peakOffsetPixels": 0.17184644936967874
+          },
+          "F673N": {
+            "rateElectronsPerSecond": 416.53055245535717,
+            "largeApertureElectronsPerSecond": 453.05394345238096,
+            "diagonalSnr": 89.5604019165039,
+            "peakOffsetPixels": 0.2305889307100692
+          }
+        },
+        "4661271076597871488": {
+          "F656N": {
+            "rateElectronsPerSecond": 7.961651020665323,
+            "largeApertureElectronsPerSecond": 8.669398153981854,
+            "diagonalSnr": 31.49520492553711,
+            "peakOffsetPixels": 0.7694386050022481
+          },
+          "F502N": {
+            "rateElectronsPerSecond": 70.55609130859375,
+            "largeApertureElectronsPerSecond": 75.73003040660511,
+            "diagonalSnr": 35.932437896728516,
+            "peakOffsetPixels": 0.3394717319922777
+          },
+          "F673N": {
+            "rateElectronsPerSecond": 64.17253185453869,
+            "largeApertureElectronsPerSecond": 66.43760463169643,
+            "diagonalSnr": 32.45813751220703,
+            "peakOffsetPixels": 0.2534253310144882
+          }
+        },
+        "4661271076629345152": {
+          "F656N": {
+            "rateElectronsPerSecond": 311.3930695564516,
+            "largeApertureElectronsPerSecond": 335.9952872983871,
+            "diagonalSnr": 217.60626220703125,
+            "peakOffsetPixels": 0.23030479446302626
+          },
+          "F502N": {
+            "rateElectronsPerSecond": 2676.0942826704545,
+            "largeApertureElectronsPerSecond": 2854.615056818182,
+            "diagonalSnr": 234.07359313964844,
+            "peakOffsetPixels": 0.44797333620013985
+          },
+          "F673N": {
+            "rateElectronsPerSecond": 2267.4445684523807,
+            "largeApertureElectronsPerSecond": 2453.0472470238096,
+            "diagonalSnr": 209.83705139160156,
+            "peakOffsetPixels": 0.5975857528269684
+          }
+        }
+      }
+    },
+    {
+      "field": "omegacen",
+      "proposal": 17693,
+      "catalogSources": 10670,
+      "xpListed": 708,
+      "xpQuality": 256,
+      "xpQualityAndGaiaIsolated": 256,
+      "xpQualityIsolatedInCommonFootprint": 20,
+      "measuredInAllThree": 0,
+      "exposures": [
+        {
+          "dataset": "ifi403n8q",
+          "filter": "F502N",
+          "exposureSec": 350.0,
+          "status": {
+            "DQ": 25,
+            "outside": 231
+          },
+          "coreWithSaturation": 25
+        },
+        {
+          "dataset": "ifi403n5q",
+          "filter": "F656N",
+          "exposureSec": 350.0,
+          "status": {
+            "DQ": 25,
+            "outside": 231
+          },
+          "coreWithSaturation": 24
+        },
+        {
+          "dataset": "ifi405agq",
+          "filter": "F673N",
+          "exposureSec": 350.0,
+          "status": {
+            "DQ": 22,
+            "outside": 234
+          },
+          "coreWithSaturation": 22
+        }
+      ],
+      "measurements": {}
+    }
+  ],
+  "independentPhotometricCalibrationValidated": false,
+  "scientificClosures": 0
+}

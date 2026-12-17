@@ -1,0 +1,12 @@
+{
+  "schema": "BKL046_DECAM_WCS_EXTENDED_CALIBRATION_V1",
+  "v392": "a91b0c60b1cb9d7e951a30613103be25aaf607c9d4b52a547a5f1ccc15426704",
+  "v399": "57a03ae7e46d9c7ded98620bbf966fe93102779217682d361a13e6fe6c3fb812",
+  "gaiaV1": "a525061d5c1edbc364d70d5e74e5a4baacbdfc77a4554202095042b4f5793e29",
+  "v325Code": "841ca22b9089f15b90ff74c48131f96e81363bdd13e990740c327a0dd992dd5f",
+  "v325Plan": "7a84f28504dfece7e64fcbc84c6aab64904a64d7b62342b10f68241f298b560b",
+  "v327": "1fd2ea9673603f6bad6778b801ee5e41a0ead11fa354ecae003792a622bbd7c4",
+  "endpoint": "https://api.skymapper.nci.org.au/public/tap/sync/",
+  "method": "Take the intersection of RA/Dec bounding boxes of paired SCI detector WCS footprints. Query up to 160 sources ordered by g magnitude and object_id, with 15.8<g,r<22, DR4 g/r PSF quality cuts as in v392, nearest Gaia distance in [0,1] arcsec, positive Gaia ID, and nearest SMSS source distance at least eight arcsec. Then require exact WCS interior in all chips of a field and repeat the pinned v325 DQ, saturation and aperture tests for every band. Exclude every prior Gaia-v1 strict source and every v399 queried source as well as v392 Gaia and SkyMapper object identities. Retain all remaining new sources passing every visit without fitting or clipping residuals.",
+  "criterion": "At least three new valid sources per field. Compute per-exposure median calibration in each band and evaluate only on the fixed v392 held-out stars. Report raw and adjusted metrics. The fit is specific to these exposures and SkyMapper, and does not establish a transferable or causal correction."
+}

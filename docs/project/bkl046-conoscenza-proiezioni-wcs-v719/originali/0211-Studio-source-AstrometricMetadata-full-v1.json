@@ -1,0 +1,85 @@
+{
+  "date": "2026-10-13",
+  "status": "FULL2228LINE_SOURCE_TEXT_READ_NOT_FULL_DEPENDENCY_NATIVE_OR_SCIENTIFIC_VALIDATION",
+  "source": {
+    "relativePath": "include/pjsr/astrometry/AstrometricMetadata.js",
+    "sha256": "f17828e28adae24179a942a33c3b539aee9e3143f4f921e6ac1ee62287324c06",
+    "lineCount": 2228,
+    "fullFileRead": true
+  },
+  "reviewedLines": [
+    [
+      1,
+      855
+    ],
+    [
+      856,
+      1035
+    ],
+    [
+      1036,
+      1260
+    ],
+    [
+      1261,
+      1460
+    ],
+    [
+      1461,
+      1663
+    ],
+    [
+      1664,
+      1715
+    ],
+    [
+      1716,
+      1975
+    ],
+    [
+      1976,
+      2228
+    ]
+  ],
+  "priorReadEvidence": [
+    {
+      "file": "Studio-source-AstrometricMetadata-WCS-selected-v1.json",
+      "sha256": "16056938b98b3279e8070d43c687a655669011fb7c2c4a918f074727aea99da2"
+    },
+    {
+      "file": "Studio-source-positive-pilot-dependencies-v1.json",
+      "sha256": "5ca69f202d1442e8214b9f08020e43ae68e65dd37833c09b0052b61035d91e7c"
+    }
+  ],
+  "newPartialReadReports": [
+    {
+      "file": "Studio-source-AstrometricMetadata-856-1035-v4.json",
+      "sha256": "8a4d3db09e964f2dc0f49c6e3cc1640879c15abc1693bf8cbdb414e4e49fe4de"
+    },
+    {
+      "file": "Studio-source-AstrometricMetadata-1036-1260-v5.json",
+      "sha256": "f08df3c4b4d24c75135c923d0b5ede2f18cfa794950a2f41aef72ffaeafb3f01"
+    }
+  ],
+  "findings": [
+    "Fullsource includesWCSKeyword extraction,metadata geometry,time/units,keyword/property writes,controlpointformats,coordinate/boundary conversion,reference-system normalization,polynomial anddense/DDM/recursive splinewrappers.",
+    "SaveProperties cleanup repeatsAstrometricSolution prefix/deletesamelegacy name;PCL generation/legacyprops retention andcoreeffect requireownednative tests.",
+    "Nativeproperties focalmeters versusFITSmillimeters;bothpixel axes fromsinglexpixsz;rounding andunknownhint retention requireadmissiblecamera domains.",
+    "Convert_I_RD aliases suppliedPoint anddividesitscoordinates whennotunscaled;scaledrepeatedcalls canmutatecaller input. BulkRD conversion filtersunprojectable points;sourceidentity correspondence needsreview.",
+    "Standardcontrol matrices requireNx2,samerows andatleast3;projectionfilter canreducesupport beforehomography/spline. Legacyweights gate uses cI.length != (weights.length >>1),whileweightvalues copiedoneperpoint;intendedformat/nativebehavior unresolved.",
+    "ReferNPolyn.FromLinearMatrix normalizesm22 anddropsperspective;IsAffineMatrix/AffineMatrix explicitlydistinguishaffine fromprojective. Sourcecomment accuracyexamples not independentlyvalidated.",
+    "ReferSpline dense/DDM andrecursive engines passnullweights into native splines;recursive simplifier unionsbidirectional outliers,retainsfilteredset onlyif>=5points,else restoresoriginalset/rejected0. Numerical/scientific effect unvalidated.",
+    "insideImageBoundaries usesrawRA differenceafterreturn-normalization;RAwrap edge behavior,apparentinverse accuracycomment andexotic/case-variant reference labeling requirecontrollednative/domain tests."
+  ],
+  "limitations": [
+    "Fulltext reading doesnotprovecomplete numericalreview ornative/physical accuracy,parameter coverage,format/persistence compatibility.",
+    "DMath,Projections,surface-spline/core source andastronomicalcatalog closures stillpartial.",
+    "Existingpositive/negative astrometry campaigns retained separately;no newnative casesorindependentnoise fields inthisreading.",
+    "Allhypotheses aboutpossiblebugs oraccuracy limits remainunproven unlesslinkedtoexplicitnative evidence."
+  ],
+  "newNativeCases": 0,
+  "newIndependentNoiseFields": 0,
+  "modelWeightsUpdated": false,
+  "activatedInPortal": false,
+  "completeStudy": false
+}

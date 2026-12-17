@@ -1,0 +1,9 @@
+# BKL-046 · NGC 1850, ricerca di spettroscopia indipendente
+
+Gaia EDR3 4661271076597871488, Kamann 617, è alla posizione ICRS 77,168554053°, −68,765457977°. Il cono di 60″ nella tabella spettroscopica di Song contiene 60 righe NGC 1850. In 23 righe compare M2FS. Nessuna riga cade entro 1″. La sorgente spettroscopica più vicina è RV40 a 6,15″ ed è attribuita a Fi93. La sorgente M2FS più vicina è N1850-1-b079 a 8,35″. L'ordine misurato copre 5130–5192 Å. Anche la configurazione larga 4058–5524 Å esclude Hα. [Song et al., §2.3](https://academic.oup.com/mnras/article/504/3/4160/6232165) · [Tabella VizieR](https://vizier.cfa.harvard.edu/cgi-bin/VizieR-3?-source=J%2FMNRAS%2F504%2F4160)
+
+Tre registrazioni della figura indicano un margine esterno di circa 15,31–15,39″ rispetto al contorno WAGGS disegnato. Il campo supplementare WiFeS 2018 n. 1 rimane a circa 0,52–0,60″ all'interno del bordo nominale. Servono i dati e il WCS del campo per misurare la copertura effettiva. La prima release WAGGS descrive spettri a luce integrata. [Dalgleish, figura 4.1](https://researchonline.ljmu.ac.uk/13378/1/2020dalgleishphd.pdf#page=100) · [Usher et al., prima release WAGGS](https://academic.oup.com/mnras/article-pdf/468/4/3828/13944185/stx713.pdf#page=20)
+
+Il prodotto MUSE estratto per l'ID 617 ha restituito HTTP 404 in questa verifica. Un esito HTTP descrive la disponibilità osservata del collegamento. Il confronto dello stesso bersaglio con uno spettro indipendente in banda resta aperto. [Catalogo Kamann](https://vizier.cfa.harvard.edu/viz-bin/VizieR-3?-source=J%2FMNRAS%2F518%2F1505)
+
+Le due esecuzioni del confronto geometrico hanno prodotto JSON identici. Le risposte originali e i dati fotometrici della registrazione sono conservati sullo storage di progetto.

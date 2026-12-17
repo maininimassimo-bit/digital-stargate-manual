@@ -1,0 +1,34 @@
+{
+  "cases": [
+    {
+      "mode": "valid",
+      "receiptAccepted": true,
+      "acknowledged": true,
+      "brokerCalls": 1
+    },
+    {
+      "mode": "wrongServerPid",
+      "receiptAccepted": false,
+      "acknowledged": false,
+      "brokerCalls": 0
+    },
+    {
+      "mode": "serverIdentityDrift",
+      "receiptAccepted": false,
+      "acknowledged": false,
+      "brokerCalls": 1
+    },
+    {
+      "mode": "alteredReceipt",
+      "receiptAccepted": false,
+      "acknowledged": false,
+      "brokerCalls": 1
+    }
+  ],
+  "actualKernelPipe": true,
+  "actualEd25519": true,
+  "fixtureBrokerProcess": true,
+  "serviceRegistered": false,
+  "canonicalUnchanged": true,
+  "pixInsightStarted": false
+}

@@ -1,0 +1,7 @@
+# BKL-046 · Riscontro dei prerequisiti MARS e R4 v712
+
+Su DSG-Shared, al boot 24, la funzione di verifica v507 ha accettato il bundle e le due ricevute vincolate al suo SHA-256. Il servizio DSGMarsPjsrIssuer è arrestato e ad avvio manuale. Nel token ordinario, OpenServiceW apre un handle per interrogare lo stato e restituisce 5 alla richiesta del diritto SERVICE_START. La verifica non ha invocato l'avvio. Il riscontro osservato è distinto dall'annullamento dell'elevazione già registrato. [Esito precedente v508](../bkl046-mars-consenso-annullato-v508/riscontro.json)
+
+Con host.lock aperto in esclusiva e in sola lettura, active e acquired hanno lo stesso SHA-256 previsto dal piano. L'originale è presente, il PID registrato è assente e non è stata trovata una ricevuta di rilascio. L'accesso ordinario non ha consentito di enumerare la directory protetta delle uscite del bootstrap. L'assenza osservata dei nomi marker e terminale non sostituisce la verifica elevata di v507.
+
+Il bootstrap indica una directory protetta su C:, che aveva circa 97,6 GiB liberi al controllo. O: aveva circa 267 MiB liberi e resta un vincolo distinto per nuove elaborazioni. Prima dell'ammissione nativa servono l'esito del bootstrap osservato e la riconciliazione verificata di R4. Il piano di bootstrap lega l'impronta di active e la riconciliazione anticipata cambierebbe quell'ingresso. Nessuna chiamata di start, nessuna ammissione e nessun processo PixInsight osservato. [Riscontro](riscontro.json)
