@@ -1,3 +1,7 @@
+---
+description: Prepara un piano di elaborazione PixInsight indicando oggetto, cartelle dei master e risultato desiderato. Consulta le opzioni di assistenza IA.
+---
+
 <link rel="stylesheet" href="../styles/scientific-photo-upload.css">
 
 <div class="dsg-photo-upload" data-piai-science>

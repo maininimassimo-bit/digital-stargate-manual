@@ -1,4 +1,5 @@
 ---
+description: Interroga le proiezioni pubblicate di Digital StarGate e verifica le fonti citate nelle risposte della chat in sola lettura. Richiede accesso Google.
 title: Chat AI read-only
 ---
 

@@ -1,3 +1,7 @@
+---
+description: Esplora una sessione del catalogo Digital StarGate con i suoi metadati, le condizioni meteo e i collegamenti a fotografie e flussi di elaborazione.
+---
+
 <link rel="stylesheet" href="../styles/scientific-session-detail.css">
 <link rel="stylesheet" href="../styles/scientific-session-detail-routing.css">
 

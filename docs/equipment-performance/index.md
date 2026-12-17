@@ -1,3 +1,7 @@
+---
+description: Esamina le statistiche storiche della strumentazione e i valori FWHM nelle unità di origine, con i limiti di interpretazione delle misure.
+---
+
 <link rel="stylesheet" href="../styles/equipment-performance.css">
 <script src="../javascripts/equipment-performance.js" defer></script>
 
