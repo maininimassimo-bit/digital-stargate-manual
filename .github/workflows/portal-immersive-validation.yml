@@ -13,6 +13,8 @@ on:
       - '.github/scripts/test-bkl050-search-cache.cjs'
       - '.github/scripts/test-bkl050-roadmap-reads.cjs'
       - '.github/scripts/test-bkl050-drawer.cjs'
+      - '.github/scripts/test-bkl050-skip.cjs'
+      - '.github/scripts/test-bkl050-skip.py'
       - '.github/scripts/test-bkl050-security-policy.cjs'
       - '.github/workflows/portal-immersive-validation.yml'
   workflow_dispatch:
@@ -90,6 +92,8 @@ jobs:
           node .github/scripts/test-immersive-planner-refresh.cjs
           node .github/scripts/test-immersive-compact-layout.cjs
           node .github/scripts/test-bkl050-reflow.cjs
+          python .github/scripts/test-bkl050-skip.py site
+          node .github/scripts/test-bkl050-skip.cjs
           node .github/scripts/test-bkl050-drawer.cjs
           node .github/scripts/test-immersive-quality-trend.cjs
           node .github/scripts/test-immersive-sky-trend.cjs

@@ -310,7 +310,7 @@
       window.DSGEnterpriseSearch = api;
       root.classList.remove('is-loading'); root.classList.add('is-ready');
       await render({ persist: false, remember: false });
-      queryInput.focus({ preventScroll: true });
+      // Async results must not move keyboard focus away from the user’s current control.
       events?.emit('search-center-ready', { ...service.getStatus(), apiVersion: api.version });
     } catch (error) { handleError(error); }
   };

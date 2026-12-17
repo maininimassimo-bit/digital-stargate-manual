@@ -961,3 +961,5 @@ Q7, 17 dicembre. Estendere la generazione da H1 e H2 al manuale, ai report, alle
 Q7, 17 dicembre. Usare testi editoriali per i 102 documenti di architettura e progetto privi di sezioni sufficienti o idonee. Il file hooks/archive_descriptions.json conserva le associazioni per percorso fuori dalle fonti storiche. I metadati espliciti del documento restano prioritari.
 
 Q7, 17 dicembre. Aggiungere i metadati della dashboard storica e della mappa LTE solo alle copie in memoria durante la build. Conservare i generatori originali e la pagina S4. Nessuna modifica alle direttive di indicizzazione, agli accessi o ai canonical.
+
+Q5, 17 dicembre. Mantenere i collegamenti di salto di Material e integrare le pagine prive di indice con una destinazione dopo la navigazione di sezione. La disponibilità asincrona dei risultati non deve spostare il focus. Mantenere la scorciatoia della ricerca nativa e il logo mobile.
