@@ -2,6 +2,19 @@
 
 **DSG-OPS-LTE-20261217, aggiornamento v1.1 | 17 dicembre 2026, Europe/Rome**
 
+## Fase B1 — Verifiche del 17 dicembre 2026
+
+**Stato parziale.** Il piano B01, B02, B03 e B07 è autorizzato. Recuperare sempre lo stato corrente prima di ripetere una scrittura interrotta. B04, B05 e B06 restano esclusi.
+
+| Intervento | Evidenza e limiti |
+| --- | --- |
+| B01 | Alle 20:37 WAN cablata, RMS connesso, SIM1 pronta e OpenVPN connesso. Tentativo di portare a 2 s il timeout ICMP della WAN primaria. Il proxy ha perso la sessione al salvataggio. Rilettura necessaria prima della modifica LTE. |
+| B02 | Conservare LCP finché il controllo ICMP del gestore SIM non risulta vincolato al percorso mobile con Starlink operativo. Una risposta ICMP generica non dimostra tale vincolo. |
+| B03 | Confermata la copertura tariffaria per 10 SMS nazionali su entrambe le SIM. Obiettivo di 10 al mese su ciascuna. Le due copie del pacchetto A contengono lo stesso file eventi. La prova in memoria conserva una regola per ogni gruppo di sezioni RMS SIM complete identiche, riducendo le sezioni da 810 a 221. Le 43 senza azione e le due SMS restano identiche. Una seconda esecuzione non cambia il risultato. Nessuna cancellazione sul dispositivo in questa prova. |
+| B07 | Copie preventive e successive alla dismissione DDNS cifrate con AES-256-GCM su disco diverso dal sistema. Chiave su un terzo disco con accesso ristretto. Decifratura indipendente da DPAPI, SHA-256, gzip e lettura tar verificati per entrambe. I dischi sono nello stesso PC. Restano da qualificare recupero fuori sede e ripristino su hardware isolato. |
+
+Il controllo HTTPS ha rilevato la pagina Allsky e immagini JPEG aggiornate durante la perdita del collegamento WebUI. RMS indicava il dispositivo online su rete cablata. I controlli a campione non escludono brevi interruzioni.
+
 ## Pacchetto A — Verifica operativa del 17 dicembre 2026, dalle 20:02
 
 La verifica integra il rilievo delle 19:20. Sono state confrontate la WebUI legacy, le informazioni RMS, la configurazione esportata e le risposte DNS pubbliche. Il PDF v1.1 documenta lo stato precedente. Le proposte B richiedono approvazione.
