@@ -2,6 +2,60 @@
 
 **DSG-OPS-LTE-20261217, aggiornamento v1.1 | 17 dicembre 2026, Europe/Rome**
 
+## Pacchetto A — Verifica operativa del 17 dicembre 2026, dalle 20:02
+
+La verifica integra il rilievo delle 19:20. Sono state confrontate la WebUI legacy, le informazioni RMS, la configurazione esportata e le risposte DNS pubbliche. Il PDF v1.1 documenta lo stato precedente. Le proposte B richiedono approvazione.
+
+### Backup e continuità
+
+- **A01 · Copia preventiva.** Esportazione della configurazione alle 20:02, 609.778 byte, 192 file regolari, 87 file sotto la cartella di configurazione. Verificati integrità gzip, lettura dell’archivio e confronto SHA-256 dopo cifratura e decifratura con Windows DPAPI. La copia locale è vincolata al profilo Windows. La prova di ripristino su hardware compatibile resta da eseguire. L’archivio contiene segreti e resta fuori dal repository.
+- **A08 · RMS.** Pianificazione giornaliera attiva per il dispositivo. Cinque copie periodiche visibili dal 13 al 17 dicembre inclusi. Il controllo riguarda elenco e date. Non è stato eseguito un ripristino da RMS.
+- **A07 · Recupero automatico.** Ping Reboot e Periodic Reboot disattivati. Wget Reboot attivo verso un singolo host esterno, azione Reboot, intervallo 5 minuti, timeout 5 secondi, 15 tentativi. Verificare in ambiente controllato la condizione effettiva di intervento e l’interazione con i timer LTE prima di introdurre ulteriori riavvii.
+
+### DNS e connettività
+
+**A02 · DDNS.** Il client restituisce N/A. Il nome configurato restituisce NXDOMAIN dal resolver locale, da Google Public DNS e da Cloudflare. Risolvono il dominio superiore e il servizio di rilevamento dell’IP. Il router utilizza HTTPS per gli aggiornamenti, HTTP per rilevare l’IP pubblico, controllo ogni 10 minuti e aggiornamento forzato ogni 72 ore. Il precedente log indica tentativi ogni 60 secondi in errore. Nell’archivio il nome compare solo nel file DDNS. Eventuali dipendenze esterne e la titolarità presso il provider non sono verificabili dal backup. [Gestione host DynDNS.it](https://blog.dyndns.it/info/come-configurare-il-ddns/).
+
+Il client resta invariato. Il ripristino del record richiede accesso al pannello del provider e verifica del suo utilizzo. Disattivare il client solo se il nome è dismesso.
+
+**A09 · VPN.** La WebUI indica OpenVPN connesso e server OpenVPN disabilitato. Sono presenti configurazioni client per RMS e Allsky e un server L2TP abilitato. Il dato aggregato non certifica ogni tunnel. Prima di intervenire verificare separatamente raggiungibilità Allsky, dipendenze del server L2TP, percorsi VPN e accesso alternativo RMS. Non sono state interrotte sessioni per simulare guasti.
+
+### Notifiche e SIM
+
+**A03 · Correlazione degli eventi.** Il messaggio delle 19:37:20 corrisponde a un evento di Messaged. Dal campione delle 19:21:50 si osservano ripetizioni ogni 30 secondi senza corrispondenti riconnessioni LTE. Le due notifiche e-mail legacy di cambio SIM sono state rimosse su RMS prima del backup. Sono rimasti gli avvisi online/offline. Alle 19:58:44 l’ultimo evento SIM nel log risaliva alle 19:51:20. Il dato non garantisce che l’anomalia non si ripresenti.
+
+| Regole nel file eventi | Numero | Riscontro |
+| --- | ---: | --- |
+| Invio RMS | 765 | 705 con evento SIM e abilitazione esplicita, 31 senza evento e 29 senza abilitazione esplicita |
+| Azione assente | 43 | 29 verso SIM2, 14 verso SIM1, corrispondenti ai conteggi NA della WebUI |
+| Invio SMS | 2 | Una per direzione, entrambe abilitate |
+
+Le 765 sezioni RMS presentano 13 combinazioni distinte delle opzioni analizzate. Il conteggio delle sezioni non misura gli invii e non identifica da solo la causa. Evitare rimozioni massive. [Registro eventi legacy](https://wiki.teltonika-networks.com/view/RUT955_Events_Log_%28legacy_WebUI%29).
+
+**A04 · SMS.** SIM1 ha un limite di due SMS al mese dal giorno 1, con un invio già conteggiato nel rilievo. SIM2 ha il limite disattivato. La commutazione per esaurimento SMS è esclusa su entrambe le SIM. Il limite di invio è distinto dal volume dati.
+
+### Accessi e rete locale
+
+**A05 · Firewall.** Input e forward predefiniti su Reject, output su Accept. Tre inoltri attivi su sette. Due inoltri WAN hanno gli stessi criteri di ingresso TCP verso destinazioni LAN diverse. Il terzo dipende dalla VPN. Verificare precedenza, contatori e servizio effettivo prima di rimuovere una regola. Fra le eccezioni in ingresso figurano ICMP e servizi VPN. Nessuna prova di raggiungibilità pubblica o scansione esterna. Il file utente non contiene direttive attive, sono presenti altri include.
+
+**A06 · Wi-Fi.** Entrambi gli access point sono associati alla LAN, con cifratura WPA/WPA2 mista e isolamento client disattivato. La configurazione non dimostra segregazione Guest. La verifica da un dispositivo ospite resta da eseguire. [Opzioni Wi-Fi legacy](https://wiki.teltonika-networks.com/view/RUT955_Wireless_%28legacy_WebUI%29).
+
+**GPS.** Ricevitore attivo, nessun fix anche dopo riavvio del servizio, prova GPS singolo e sincronizzazione UTC. Il modem risponde 516 e il servizio indica zero satelliti usati. Ripristinate le opzioni delle tre costellazioni. Prossimo controllo in sede con antenna compatibile e cavo corto di riferimento.
+
+### Pacchetto B — Proposte da approvare
+
+| ID | Modifica proposta | Verifica e ritorno allo stato iniziale |
+| --- | --- | --- |
+| B01 | Provare timeout WAN di 2 s mantenendo intervalli 10/5 s e soglie 3/3. Aggiungere una seconda destinazione solo se supportata con logica verificata. | Verificare entrambi i percorsi. Ripristinare timeout 1 s e destinazione originaria. |
+| B02 | Provare ICMP solo dopo aver dimostrato che il controllo esce su LTE con WAN cablata attiva. | Verificare ogni SIM in manutenzione. Tornare a LCP echo se il percorso è ambiguo. |
+| B03 | Verificare rigenerazione delle regole con RMS, poi bonifica selettiva su copia. Mantenere i due SMS e valutare un limite mensile di 10 su SIM1, previa verifica tariffaria. | Confrontare prima e dopo, ripristinare file eventi e limite 2 se necessario. |
+| B04 | Verificare prima i due inoltri sovrapposti, le eccezioni VPN e i client HTTP. Abilitare redirect HTTPS solo con accesso alternativo provato. | Testare RMS, VPN e Allsky dopo ciascuna modifica. Ripristinare la singola regola precedente. |
+| B05 | Verificare compatibilità WPA2-AES e separare Guest in una rete dedicata con solo accesso Internet. | Operatore locale, prova DHCP, DNS e isolamento. Ripristinare rete e cifratura precedenti in caso di incompatibilità. |
+| B06 | Collaudare prima il watchdog Wget esistente. Privilegiare il recupero del modem e limitare i riavvii completi a guasti confermati di tutte le linee. | Evitare watchdog concorrenti. Ripristinare il solo profilo Wget iniziale. |
+| B07 | Conservare RMS giornaliero e qualificare una copia cifrata indipendente con prova di recupero su apparato compatibile. | Verificare hash e ripristino senza sovrascrivere l’apparato in esercizio. |
+
+**A10 · Pubblicazione.** Il capitolo 5 e l’indice LTE rimandano a questa verifica. Le evidenze pubbliche omettono credenziali, indirizzi di gestione, destinatari e file di configurazione.
+
 ## Aggiornamento del 17 dicembre 2026 — Rientro su Iliad
 
 **Salvataggio verificato il 17 dicembre alle 19:20 (ora locale).** Dopo un nuovo accesso, la pagina SIM Management ha confermato i valori nella tabella. SIM1 Iliad era primaria, attiva e registrata in LTE. La commutazione automatica era abilitata. La WAN cablata era attiva con failover abilitato e RMS risultava connesso.
