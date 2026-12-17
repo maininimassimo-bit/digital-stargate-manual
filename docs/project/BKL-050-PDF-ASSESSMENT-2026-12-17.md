@@ -17,3 +17,30 @@ Su build completa delle 27 alternative HTML: un H1 e tabella con intestazioni pr
 Chromium 159.0.8154.58 con Playwright 1.62.1, due documenti derivati da HTML sintetico con pagina italiana, titolo, heading e tabella con scope. Nessuna risorsa esterna. Il controllo senza tagged non presenta /Lang, /StructTreeRoot o MarkInfo; il candidato con tagged presenta it-IT, struttura marcata, H1/H2/P/Table/TR, quattro TH e due TD, due scope Column e due Row. Il contenuto campionato è presente in entrambi. [Evidenza](evidence/BKL-050-TAGGED-PDF-PROBE-2026-12-17.json). [API Playwright PDF](https://playwright.dev/docs/api/class-page#page-pdf), [validazione veraPDF](https://docs.verapdf.org/validation/). Riproduzione `node .github/scripts/probe-bkl050-tagged-pdf.cjs <directory-esistente>` con Chromium disponibile; usare la scansione pypdf esistente sul risultato. Le prove sono circoscritte alla struttura, non attestano PDF/UA, non modificano il generatore produttivo o gli originali storici. Restano verifica con validatore specifico, ordine di lettura, font, metadati, equivalenza scientifica e scelta tecnica governata prima di una migrazione della pipeline.
 
 Retest browser su indice report e alternativa HTML di una sessione, Chrome 390/1440 CSS px, temi chiaro/scuro: 8/8 senza violazioni axe, overflow o errori JS; otto risultati color-contrast incomplete per verifica manuale. L'indice espone 27 intestazioni di riga e il report campionato 29. [Evidenza](evidence/BKL-050-REPORT-HTML-AXE-2026-12-17.json). Build Pages strict PASS, test HTML e metadata/logo PASS.
+
+## Estensione del campione dopo lo studio LTE e prova PDF/UA-1
+
+Sulla build di PR #679 i 27 report e i tre PDF dello studio LTE falliscono tutti il profilo automatico PDF/UA-1. veraPDF CLI 1.30.4 ha elaborato 30 file su 30 senza errori di esecuzione. Le regole comuni fallite comprendono struttura, lingua e metadati. I 27 report falliscono anche 7.21.4.1 test 1, relativo all'incorporamento dei font. Due documenti LTE hanno ulteriori rilievi sulle annotazioni. [Risultati per file, hash e regole](evidence/BKL-050-VERAPDF-2026-12-17.json). La precedente comparazione KPI riguarda solo i report di sessione. Resta da controllare separatamente la disponibilità di alternative accessibili per grafici e mappe LTE.
+
+| Controllo sintetico | Verifiche fallite |
+| --- | ---: |
+| Chromium senza tag | 31 |
+| Chromium con tag | 1 |
+| Copia con tag, XMP, identificativo del profilo e titolo visualizzato | 0 su 789 |
+
+Il secondo campione falliva la regola 7.1 test 8 per il flusso di metadati mancante. Il terzo conserva il testo estratto. Identificativo PDF/UA riservato al campione di laboratorio. Nessuna certificazione o modifica dei file pubblicati. Prima di adottare il metodo occorrono verifica semantica, ordine di lettura, uso con tecnologie assistive ed equivalenza completa sui report rappresentativi.
+
+### Riproduzione locale
+
+Usare un percorso di lavoro vuoto esterno al repository, build in site, Playwright con Chrome, pypdf 7.2.0 e [veraPDF CLI](https://docs.verapdf.org/cli/validation/) 1.30.4. Nel test è stato usato Temurin 21.0.13.1 e verificata la firma del pacchetto ufficiale. Conservare XML e fixture fuori dall'area pubblica. Rigenerare le evidenze dalla stessa build senza cambiare i file fra scansione e riepilogo.
+
+~~~sh
+node .github/scripts/probe-bkl050-tagged-pdf.cjs "$WORK"
+python .github/scripts/probe-bkl050-ua.py "$WORK/bkl050-tagged-probe-true.pdf" "$WORK/fixture.pdf"
+verapdf -f ua1 --format xml -r site > "$WORK/portal.xml"
+verapdf -f ua1 --format xml "$WORK/bkl050-tagged-probe-true.pdf" "$WORK/bkl050-tagged-probe-false.pdf" > "$WORK/probe.xml"
+verapdf -f ua1 --format xml "$WORK/fixture.pdf" > "$WORK/fixture.xml"
+python .github/scripts/audit-bkl050-verapdf.py site "$WORK/portal.xml" "$WORK/probe.xml" "$WORK/fixture.xml" "$WORK/ua.json"
+~~~
+
+Confronto GET pubblico su 30/30 file HTTP 200 con SHA-256 corrispondente alla build il 17 dicembre. [Controllo strutturale](evidence/BKL-050-PDF-STRUCTURE-EXTENDED-2026-12-17.json) su 81 pagine con testo estraibile. Nessun file ha lingua o struttura dichiarate. Manca anche il titolo in Profili-DEM-Fresnel.pdf. Lo studio LTE ha una pagina HTML con sintesi, tabelle e dati scaricabili, la cui equivalenza completa resta da provare.

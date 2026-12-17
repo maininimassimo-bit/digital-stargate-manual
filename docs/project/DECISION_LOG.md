@@ -15,6 +15,8 @@ Q5: preservare byte storici e migliorare semantica HTML nel build hook; generato
 
 Q2: policy documento CSP base-uri e object-src none, referrer esplicito, gate HTML/browser; header HTTP effettivi e framing restano distinti. Correzione del tipo `array<object>` come codice Markdown senza modificare il modello. Q5: screening EAA da confermare al gate finale.
 
+Q5: limitare il profilo PDF/UA alla fixture di laboratorio. Nessuna riscrittura dei report o modifica alla pipeline produttiva. Q4: conservare le misure sintetiche separate dai dati di campo.
+
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 
 C8 2 s e Skywatcher Copy 1 s, dai precedenti 3 s; esposizioni e altre impostazioni invariate. Backup preventivo privato su J: con CRC PASS e readback completo PASS: due profili conformi ai preparati, altri 15 file byte-identici. TEST attivo preservato; nessun caricamento dei profili o azionamento. **Collaudo sul cielo da effettuare**, senza precisione o risparmio temporale misurati. [Stato, backup e rollback della sola riduzione](../operations/nina-autofocus-platesolver-2026-12-08.md#aggiornamento-autorizzato-dellassestamento-8-dicembre-2026).

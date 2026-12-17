@@ -15,6 +15,8 @@ Q5-PDF-01 rimane parzialmente aperto: equivalenza KPI e note campionate e semant
 
 Q2: mitigazione CSP meta parziale verificata in build, header HTTP/framing e continuita reale restano aperti; cronologia deploy distinta dai campioni disponibilita. Q5: screening EAA preliminare, qualificazione Owner/legale ancora da completare.
 
+Q5-PDF-01 Major preesistente esteso a 30 file. Richiesti font incorporati, struttura, lingua, metadati, equivalenza e collaudo assistivo prima della chiusura. Verificare anche i tre PDF LTE.
+
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 
 C8 2 s e Skywatcher Copy 1 s, dai precedenti 3 s; esposizioni e altre impostazioni invariate. Backup preventivo privato su J: con CRC PASS e readback completo PASS: due profili conformi ai preparati, altri 15 file byte-identici. TEST attivo preservato; nessun caricamento dei profili o azionamento. **Collaudo sul cielo da effettuare**, senza precisione o risparmio temporale misurati. [Stato, backup e rollback della sola riduzione](../operations/nina-autofocus-platesolver-2026-12-08.md#aggiornamento-autorizzato-dellassestamento-8-dicembre-2026).

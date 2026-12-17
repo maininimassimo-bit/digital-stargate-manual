@@ -41,3 +41,18 @@ Confronto home mobile: totale rete 13.751.205 -> 11.555.492 byte (-15,97%) e due
 ## Verifica delle risorse pubblicate dopo PR #675
 
 GET in sola lettura con richiesta gzip: search index 2.276.991 byte compressi, catalogo sessioni 121.535 byte compressi, home 33.817 byte compressi, logo web 48.732 byte PNG. Tutte le risposte HTTP 200, cache-control max-age=600 ed ETag presente. [Evidenza](evidence/BKL-050-PRODUCTION-TRANSFER-2026-12-17.json). Il server Lighthouse locale non applicava gzip, quindi i byte della singola prova sintetica non rappresentano il traffico effettivo in produzione. L'indice rimane la risorsa dominante nel campione pubblico; valutare ottimizzazione compatibile con copertura ricerca prima di intervenire sul tema o sulla pipeline dell'indice.
+
+## Reattività locale delle interazioni
+
+Chrome 159.0.8154.58, build locale di PR #679 con mkdocs.yml, rete esterna bloccata e nessun rallentamento artificiale. Per ogni pagina sessione nuova, preferenza iniziale chiara e pausa di un secondo dopo il caricamento. A 390 px apertura del menu Material. A 1440 px cambio tema e digitazione di roadmap con 100 ms tra i tasti nel campo di ricerca aperto. Tutte le 12 verifiche funzionali superate (apertura, tema scuro, presenza di risultati con query compilata).
+
+| Massimo Event Timing osservato, ms | Menu | Tema | Digitazione |
+| --- | ---: | ---: | ---: |
+| Home | 24 | 48 | 192 |
+| Roadmap | 40 | 112 | 64 |
+| Stato | 48 | 72 | 56 |
+| Analytics | 32 | 48 | 24 |
+
+[Evidenza](evidence/BKL-050-INTERACTIONS-2026-12-17.json). Eseguire `node .github/scripts/audit-bkl050-interactions.cjs site risultati.json` con Playwright e DSG_BROWSER_CHANNEL=chrome. Finestra di osservazione fino a 800 ms dopo la verifica, eventi con interactionId e soglia richiesta di 16 ms. Il massimo per azione non misura il tempo fino al completamento della ricerca. Nessun percentile di campo, prova fisica o giudizio finale INP. Ripetere sulla build integrata.
+
+[Retest sulla build strict con mkdocs.pages.yml](evidence/BKL-050-INTERACTIONS-PAGES-2026-12-17.json). Altre 12 verifiche funzionali superate. Massimi osservati di 24 ms per il menu, 152 ms per il tema e 216 ms per la digitazione. In entrambe le sessioni la ricerca in home ha registrato il massimo. Ripetere su più sessioni isolando caricamento indice e lavoro sul thread principale prima di attribuire cause o considerare regressioni.
