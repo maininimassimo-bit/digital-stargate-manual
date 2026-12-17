@@ -25,6 +25,8 @@ PR #684 integrata e verificata (14/14 workflow push). Q5, correzione della navig
 
 PR #686 integrata e verificata (15/15 workflow push). Q4, ricerca federata con campi normalizzati riutilizzabili, token compatti e rivalidazione HTTP dell’indice documentale. Risultati e filtri invariati nel confronto locale. Prestazioni sul campo ancora da verificare.
 
+PR #688 integrata e verificata (14/14 workflow push). Q4, lettura iniziale della roadmap condivisa fra pagina e navigazione. In Chrome locale le richieste iniziali scendono da due a una su home, centro documentazione e roadmap. Il backlog resta a una. Refresh manuale con dati nuovi verificato. Q10 aperto.
+
 ## Campo ultima osservazione senza Aladin — 30 ottobre2026
 
 Ritaglio DSS2 da coordinate J2000 della projection,con endpointsecondario,boundedtimeout e statoesplicito. Immaginearchivio distinta da ripresadellasessione;missingcoordinates/failure non inventano centro. Dataset e no-opimmutati. [Contratto,limiti,test e rollback](HANDOVER_2026-10-30-LATEST-SKY-FALLBACK.md). RilascioattestatonellaPR.
