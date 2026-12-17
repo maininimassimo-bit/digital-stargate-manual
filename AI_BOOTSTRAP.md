@@ -15,7 +15,7 @@ PR #676 pubblicata e verificata 20/20 post-merge. Quinto candidato Q5: 27 coppie
 
 PR #677 integrata, post-merge 19/19 PASS. Sesto candidato: policy HTML parziale CSP e referrer, copertura 1048 pagine, test browser 4/4; disponibilita campionata e screening EAA. [Handover](docs/project/HANDOVER_2026-12-17-BKL050.md).
 
-PR #679 integrata con 13/13 workflow PR. Q4 interazioni sintetiche 12/12. Q5 veraPDF UA-1 su 30 PDF pubblici, nessuno conforme al profilo automatico. Solo la copia sintetica corretta supera il profilo. Q10 attende le altre milestone e l'Owner.
+PR #679 integrata con 13/13 workflow PR. Q4 interazioni sintetiche 12/12. Q5 veraPDF UA-1 su 31 PDF dopo PR #680, nessuno conforme al profilo automatico. Solo la copia sintetica corretta supera il profilo. Q10 attende le altre milestone e l'Owner.
 
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 

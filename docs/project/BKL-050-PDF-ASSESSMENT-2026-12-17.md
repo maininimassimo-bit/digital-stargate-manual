@@ -44,3 +44,9 @@ python .github/scripts/audit-bkl050-verapdf.py site "$WORK/portal.xml" "$WORK/pr
 ~~~
 
 Confronto GET pubblico su 30/30 file HTTP 200 con SHA-256 corrispondente alla build il 17 dicembre. [Controllo strutturale](evidence/BKL-050-PDF-STRUCTURE-EXTENDED-2026-12-17.json) su 81 pagine con testo estraibile. Nessun file ha lingua o struttura dichiarate. Manca anche il titolo in Profili-DEM-Fresnel.pdf. Lo studio LTE ha una pagina HTML con sintesi, tabelle e dati scaricabili, la cui equivalenza completa resta da provare.
+
+## Inventario aggiornato dopo PR #680
+
+Il merge da31f9227 aggiunge l'audit router e sostituisce il PDF dei profili. Le rilevazioni precedenti restano riferite alla versione della PR #679. Nuova scansione dei file in docs con gli stessi strumenti e controlli sintetici. Tutti i 31 PDF (27 report e 4 documenti LTE, 88 pagine) falliscono il profilo automatico PDF/UA-1. Mancano lingua e struttura su tutti, e il titolo per i profili. L'audit router ha anche una versione Markdown. Restano da verificare equivalenza, ordine di lettura e accessibilità delle alternative.
+
+[Struttura dopo PR #680](evidence/BKL-050-PDF-STRUCTURE-PR680-2026-12-17.json) e [regole veraPDF e SHA-256 dopo PR #680](evidence/BKL-050-VERAPDF-PR680-2026-12-17.json).

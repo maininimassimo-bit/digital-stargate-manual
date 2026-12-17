@@ -15,7 +15,7 @@ Q5-PDF-01 rimane parzialmente aperto: equivalenza KPI e note campionate e semant
 
 Q2: mitigazione CSP meta parziale verificata in build, header HTTP/framing e continuita reale restano aperti; cronologia deploy distinta dai campioni disponibilita. Q5: screening EAA preliminare, qualificazione Owner/legale ancora da completare.
 
-Q5-PDF-01 Major preesistente esteso a 30 file. Richiesti font incorporati, struttura, lingua, metadati, equivalenza e collaudo assistivo prima della chiusura. Verificare anche i tre PDF LTE.
+Q5-PDF-01 Major preesistente esteso a 31 file. Richiesti font incorporati, struttura, lingua, metadati, equivalenza e collaudo assistivo prima della chiusura. Verificare anche i quattro PDF LTE.
 
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 

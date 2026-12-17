@@ -28,4 +28,4 @@ La milestone rimane In Progress in fase preparatoria. Q10 attende le altre miles
 
 ## Reattività e documenti
 
-PR #679 integrata con 13/13 workflow PR. Q4 interazioni sintetiche 12/12. Q5 veraPDF UA-1 su 30 PDF pubblici, nessuno conforme al profilo automatico. Solo la copia sintetica corretta supera il profilo. Q10 attende le altre milestone e l'Owner.
+PR #679 integrata con 13/13 workflow PR. Q4 interazioni sintetiche 12/12. Q5 veraPDF UA-1 su 31 PDF dopo PR #680, nessuno conforme al profilo automatico. Solo la copia sintetica corretta supera il profilo. Q10 attende le altre milestone e l'Owner.

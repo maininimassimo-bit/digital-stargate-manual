@@ -15,7 +15,7 @@ PR #676 integrata e verificata 20/20 post-merge. Quinto candidato Q5: [equivalen
 
 PR #677 integrata con 19/19 controlli. Sesto candidato: [Q2 policy e disponibilita](BKL-050-SECURITY-ASSESSMENT-2026-12-17.md) e [screening EAA](BKL-050-EAA-SCOPE-2026-12-17.md). Nessuna acceptance finale.
 
-PR #679 integrata con 13/13 workflow PR. Q4 interazioni sintetiche 12/12. Q5 veraPDF UA-1 su 30 PDF pubblici, nessuno conforme al profilo automatico. Solo la copia sintetica corretta supera il profilo. Q10 attende le altre milestone e l'Owner.
+PR #679 integrata con 13/13 workflow PR. Q4 interazioni sintetiche 12/12. Q5 veraPDF UA-1 su 31 PDF dopo PR #680, nessuno conforme al profilo automatico. Solo la copia sintetica corretta supera il profilo. Q10 attende le altre milestone e l'Owner.
 
 ## Campo ultima osservazione senza Aladin — 30 ottobre2026
 
