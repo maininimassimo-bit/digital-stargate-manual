@@ -29,6 +29,8 @@ PR #688 integrata e verificata (14/14 workflow push). Q4, lettura iniziale della
 
 PR #691 integrata e verificata (15/15 workflow push). Q7 e Q8, otto descrizioni specifiche nelle sezioni Osservatorio e Scienza e Analytics. Controllo esteso da 16 a 25 pagine includendo Scientific Intelligence. Restano aperte la revisione del resto del sito e la verifica di indicizzazione. Q10 aperto.
 
+PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.
+
 ## Campo ultima osservazione senza Aladin — 30 ottobre2026
 
 Ritaglio DSS2 da coordinate J2000 della projection,con endpointsecondario,boundedtimeout e statoesplicito. Immaginearchivio distinta da ripresadellasessione;missingcoordinates/failure non inventano centro. Dataset e no-opimmutati. [Contratto,limiti,test e rollback](HANDOVER_2026-10-30-LATEST-SKY-FALLBACK.md). RilascioattestatonellaPR.

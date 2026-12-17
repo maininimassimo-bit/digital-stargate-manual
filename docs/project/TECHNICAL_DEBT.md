@@ -434,3 +434,7 @@ PR540 è MERGED sul commit `93be5531da5243c79c3f3f03f9762095700a6f45`, ma il gat
 ### BKL-050 Q7 — metadati delle sezioni scientifiche
 
 PR #691 integrata e verificata (15/15 workflow push). Q7 e Q8, otto descrizioni specifiche nelle sezioni Osservatorio e Scienza e Analytics. Controllo esteso da 16 a 25 pagine includendo Scientific Intelligence. Restano aperte la revisione del resto del sito e la verifica di indicizzazione. Q10 aperto.
+
+### BKL-050 Q7 — documenti tecnici
+
+PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti. Restano da rivedere anche le altre sezioni del sito. La presenza dei metadati non dimostra efficacia nei risultati di ricerca.

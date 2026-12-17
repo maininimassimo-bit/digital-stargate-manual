@@ -953,3 +953,5 @@ PR540 è MERGED sul commit `93be5531da5243c79c3f3f03f9762095700a6f45`, ma il gat
 Q4, 17 dicembre. Condividere una sola lettura iniziale no-store per URL fra pagina e navigazione. Rimuovere la voce al consumo, in caso di errore o dopo 12 secondi. Mantenere separati i refresh della home.
 
 Q7, 17 dicembre. Usare descrizioni editoriali per le pagine scientifiche della navigazione principale. Controllare anche la presenza di un solo meta description e il mancato uso della descrizione generica configurata in mkdocs.yml.
+
+Q7, 17 dicembre. Per architettura e progetto, generare durante la build le descrizioni mancanti da un solo H1 e da due o tre H2 visibili. Dare precedenza ai metadati editoriali. Escludere contenuti dei paragrafi, tabelle e dati runtime. Conservare il fallback in assenza di titoli idonei.
