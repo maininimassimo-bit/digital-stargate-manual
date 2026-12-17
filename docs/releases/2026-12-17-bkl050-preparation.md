@@ -33,3 +33,7 @@ PR #679 integrata con 13/13 workflow PR. Q4 interazioni sintetiche 12/12. Q5 ver
 ## Ottavo incremento preparatorio
 
 PR #681 integrata e verificata (14/14 workflow push). Q5, prova locale sui 27 report HTML. Dopo la correzione della struttura e dei metadati, 27 copie su 27 superano veraPDF UA-1. I 31 PDF pubblicati restano invariati. Q5-PDF-01 aperto, nessuna accettazione finale. [Metodo e limiti](../project/BKL-050-PDF-ASSESSMENT-2026-12-17.md).
+
+## Nono incremento preparatorio
+
+PR #683 integrata e verificata (14/14 workflow push). Q3, 186/207 file RAW identici ai manifest, 21 discrepanze storiche riproducibili con CRLF. Q5, testo in ordine logico verificato su 27 copie e resa identica su 54 pagine prima e dopo la correzione dei tag. Nessuna riscrittura dei dati o dei PDF pubblicati. [Analisi RAW](../project/BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md) e [controllo PDF](../project/BKL-050-PDF-ASSESSMENT-2026-12-17.md). Q10 resta subordinato alle dipendenze e all’accettazione Owner.

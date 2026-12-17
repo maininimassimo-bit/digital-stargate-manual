@@ -19,6 +19,8 @@ PR #679 integrata con 13/13 workflow PR. Q4 interazioni sintetiche 12/12. Q5 ver
 
 PR #681 integrata e verificata (14/14 workflow push). Q5, prova locale sui 27 report HTML. Dopo la correzione della struttura e dei metadati, 27 copie su 27 superano veraPDF UA-1. I 31 PDF pubblicati restano invariati. Q5-PDF-01 aperto, nessuna accettazione finale.
 
+PR #683 integrata e verificata (14/14 workflow push). Q3, 186/207 file RAW identici ai manifest, 21 discrepanze storiche riproducibili con CRLF. Q5, testo in ordine logico verificato su 27 copie e resa identica su 54 pagine prima e dopo la correzione dei tag. Nessuna riscrittura dei dati o dei PDF pubblicati.
+
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 
 C8 2 s e Skywatcher Copy 1 s, dai precedenti 3 s; esposizioni e altre impostazioni invariate. Backup preventivo privato su J: con CRC PASS e readback completo PASS: due profili conformi ai preparati, altri 15 file byte-identici. TEST attivo preservato; nessun caricamento dei profili o azionamento. **Collaudo sul cielo da effettuare**, senza precisione o risparmio temporale misurati. [Stato, backup e rollback della sola riduzione](docs/operations/nina-autofocus-platesolver-2026-12-08.md#aggiornamento-autorizzato-dellassestamento-8-dicembre-2026).
