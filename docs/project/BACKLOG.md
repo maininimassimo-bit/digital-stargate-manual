@@ -29,6 +29,8 @@ PR #688 integrata e verificata (14/14 workflow push). Q4, lettura iniziale della
 
 PR #691 integrata e verificata (15/15 workflow push). Q7 e Q8, otto descrizioni specifiche nelle sezioni Osservatorio e Scienza e Analytics. Controllo esteso da 16 a 25 pagine includendo Scientific Intelligence. Restano aperte la revisione del resto del sito e la verifica di indicizzazione. Q10 aperto.
 
+PR #695 integrata e verificata (18/18 workflow push). Q7 e Q8, descrizioni per manuale, report e guide, con testi editoriali per pagine dinamiche e storiche. Verifica della reperibilità delle due pagine di collaudo PixInsight registrata nel report SEO. Indicizzazione effettiva e Q10 aperti.
+
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.
 
 ## Campo ultima osservazione senza Aladin — 30 ottobre2026

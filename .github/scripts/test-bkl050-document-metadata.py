@@ -6,7 +6,7 @@ from pathlib import Path
 from types import SimpleNamespace as Obj
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from hooks.document_metadata import description, on_page_content
+from hooks.document_metadata import EDITORIAL, description, on_page_content
 
 
 def fixtures():
@@ -15,6 +15,7 @@ def fixtures():
 
     headings = toc('Registro delle prove', '1. Primo caso', '2. Secondo caso')
     assert description(headings) == 'Registro delle prove. Il documento include «Primo caso» e «Secondo caso».'
+    assert description(toc('Registro delle prove', '2.1 Primo caso', '2.2 Secondo caso'), chapter=True) == description(headings)
     assert not description(headings * 2)
     assert not description(toc('Un titolo lungo', 'Un solo tema'))
     assert not description(toc('Un titolo lungo', 'Primo tema', 'a' * 180))
@@ -22,7 +23,8 @@ def fixtures():
                   'deadbeefcafebabe', 'user@example.test', 'titolo&quot;incerto'):
         assert not description(toc('Documento di prova', 'Sezione valida', value)), value
     for path, meta in [('project/test.md', {'description': 'Scelta editoriale'}),
-                       ('architecture/test.md', {'description': ''}), ('operations/test.md', {})]:
+                       ('architecture/test.md', {'description': ''}), ('unlisted/test.md', {}),
+                       ('analytics/dashboard.md', {'description': 'Scelta editoriale'})]:
         page = Obj(file=Obj(src_uri=path), toc=headings, meta=meta.copy())
         assert on_page_content('untouched', page=page) == 'untouched' and page.meta == meta
 
@@ -37,7 +39,8 @@ def headings(body, level):
 def check(site):
     seen = {}
     counts = {}
-    for folder in ('architecture', 'project'):
+    for folder in ('architecture', 'project', 'chapters', 'developer', 'operations',
+                   'releases', 'session-reports', 'ui'):
         count = 0
         for path in sorted((site / folder).rglob('*.html')):
             body = path.read_text(encoding='utf-8')
@@ -57,6 +60,17 @@ def check(site):
                 assert any(section.endswith(name) for section in sections), (path, name)
             count += 1
         counts[folder] = count
+    assert all(counts.values()), counts
+    for source, expected in EDITORIAL.items():
+        page = Path(source).with_suffix('')
+        if page.name == 'index':
+            page = page.parent
+        target = site / page / 'index.html'
+        tags = re.findall(r'<meta name="description" content="([^"]*)"', target.read_text(encoding='utf-8'))
+        assert len(tags) == 1 and html.unescape(tags[0]) == expected, source
+        assert expected not in seen and len(expected) <= 170, source
+        seen[expected] = target
+    print('Editorial descriptions verified:', len(EDITORIAL))
     print('Descriptions verified against rendered headings:', counts)
     for sample in ('architecture/reviews/ARB-012-C04-Closure-Readiness-Re-Review/index.html',
                    'project/BKL-050-SEO-ASSESSMENT-2026-12-17/index.html'):

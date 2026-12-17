@@ -57,3 +57,7 @@ PR #691 integrata e verificata (15/15 workflow push). Q7 e Q8, otto descrizioni 
 ## Quattordicesimo incremento preparatorio
 
 PR #694 integrata e verificata (22/22 workflow push). Q7 e Q8, descrizioni generate dai titoli e dalle sezioni di 797 documenti su 900 nella build locale. Restano 102 descrizioni generiche nei due gruppi e una descrizione editoriale. Indicizzazione e Q10 aperti.
+
+## Quindicesimo incremento preparatorio
+
+PR #695 integrata e verificata (18/18 workflow push). Q7 e Q8, descrizioni per manuale, report e guide, con testi editoriali per pagine dinamiche e storiche. Verifica della reperibilità delle due pagine di collaudo PixInsight registrata nel report SEO. Indicizzazione effettiva e Q10 aperti.

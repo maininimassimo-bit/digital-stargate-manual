@@ -955,3 +955,5 @@ Q4, 17 dicembre. Condividere una sola lettura iniziale no-store per URL fra pagi
 Q7, 17 dicembre. Usare descrizioni editoriali per le pagine scientifiche della navigazione principale. Controllare anche la presenza di un solo meta description e il mancato uso della descrizione generica configurata in mkdocs.yml.
 
 Q7, 17 dicembre. Per architettura e progetto, generare durante la build le descrizioni mancanti da un solo H1 e da due o tre H2 visibili. Dare precedenza ai metadati editoriali. Escludere contenuti dei paragrafi, tabelle e dati runtime. Conservare il fallback in assenza di titoli idonei.
+
+Q7, 17 dicembre. Estendere la generazione da H1 e H2 al manuale, ai report, alle guide e alle note di rilascio. Per le pagine generate o ritirate usare testi editoriali per percorso, subordinati al front matter. Nessuna modifica alle regole di indicizzazione dei collaudi.
