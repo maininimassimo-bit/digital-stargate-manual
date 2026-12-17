@@ -15,7 +15,13 @@
   };
 
   const emit = (type, detail = {}) => window.DSG?.events?.emit(`search-${type}`, { version: VERSION, ...detail });
-  const decodeHtml = (value) => { const node = document.createElement('textarea'); node.innerHTML = String(value || ''); return node.value; };
+  const decodeHtml = (value) => {
+    const text = String(value || '');
+    if (!/[&<\r\u0000]/.test(text)) return text;
+    const node = document.createElement('textarea');
+    node.innerHTML = text;
+    return node.value;
+  };
   const stripHtml = (value) => decodeHtml(String(value || '').replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
   const normalizeText = (value) => stripHtml(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const tokenize = (value) => normalizeText(value).split(/[^a-z0-9]+/).filter((token) => token.length > 1);
@@ -60,9 +66,19 @@
     return { section: 'Documentazione', priority: 50 };
   };
 
-  const scoreText = (queryTokens, fields) => {
+  // Entries belong to a single index load. Reloading replaces the keys, not just their IDs.
+  const normalizedFields = new WeakMap();
+  const scoreText = (queryTokens, entry) => {
     if (!queryTokens.length) return { score: 0, matchedTerms: [] };
-    const normalized = fields.map((field) => normalizeText(field));
+    let normalized = normalizedFields.get(entry);
+    if (!normalized) {
+      // Documentation tokens are already normalized ASCII, separated by one space.
+      const keywords = typeof entry.keywords === 'string'
+        ? entry.keywords
+        : normalizeText(entry.keywords.join(' '));
+      normalized = [normalizeText(entry.title), normalizeText(entry.section), keywords, normalizeText(entry.text)];
+      normalizedFields.set(entry, normalized);
+    }
     let score = 0;
     const matchedTerms = [];
 
@@ -85,7 +101,7 @@
     const classification = classifyDocument(doc.location, title);
     return Object.freeze({ id: `doc:${doc.location}`, type: 'documentation', title: title || doc.location, text,
       location: new URL(doc.location, SITE_ROOT).href, section: classification.section,
-      priority: classification.priority, keywords: tokenize(`${title} ${text} ${classification.section}`), metadata: Object.freeze({}) });
+      priority: classification.priority, keywords: tokenize(`${title} ${text} ${classification.section}`).join(' '), metadata: Object.freeze({}) });
   };
 
   const mapScientificDocument = (document) => {
@@ -105,13 +121,13 @@
         normalizeText(metadata.filter), normalizeText(metadata.qualityState), metadata.year]), metadata });
   };
 
-  const loadJson = async (url, label) => {
-    const response = await fetch(url, { cache: 'no-store' });
+  const loadJson = async (url, label, cache = 'no-store') => {
+    const response = await fetch(url, { cache });
     if (!response.ok) throw new Error(`${label} request failed: ${response.status}`);
     return response.json();
   };
 
-  const loadMkDocsIndex = async () => (await loadJson(MKDOCS_INDEX_URL, 'Search index')).docs?.map(mapDocument) || [];
+  const loadMkDocsIndex = async (force) => (await loadJson(MKDOCS_INDEX_URL, 'Search index', force ? 'no-store' : 'no-cache')).docs?.map(mapDocument) || [];
   const loadScientificIndex = async () => {
     const payload = await loadJson(SCIENTIFIC_INDEX_URL, 'Scientific observation index');
     if (!Array.isArray(payload.searchDocuments)) throw new Error('Scientific observation index does not contain searchDocuments');
@@ -126,7 +142,7 @@
     if (state.loading && !options.force) return state.loading;
     state.metrics.loads += 1;
     emit('load-start');
-    state.loading = Promise.all([loadMkDocsIndex(), loadScientificIndex()]).then(([documents, scientific]) => {
+    state.loading = Promise.all([loadMkDocsIndex(options.force), loadScientificIndex()]).then(([documents, scientific]) => {
       state.documents = documents; state.scientific = scientific; state.loaded = true;
       state.metrics.documentCount = documents.length; state.metrics.scientificCount = scientific.length;
       emit('load-ready', getStatus()); return getStatus();
@@ -166,7 +182,7 @@
     const limit = Number.isFinite(options.limit) ? options.limit : DEFAULT_LIMIT;
 
     const ranked = [...state.documents, ...state.scientific].filter((entry) => matchesFilters(entry, filters)).map((entry) => {
-      const textScore = scoreText(queryTokens, [entry.title, entry.section, entry.keywords.join(' '), entry.text]);
+      const textScore = scoreText(queryTokens, entry);
       const authorityScore = queryTokens.length ? Math.round(entry.priority / 4) : entry.priority;
       const qualityScore = entry.type === 'scientific-session' ? Math.round(Number(entry.metadata?.rankingSignals?.qualityWeight || 0) * 10) : 0;
       return { ...entry, score: textScore.score + authorityScore + qualityScore,
@@ -174,7 +190,13 @@
           matchedTerms: Object.freeze(textScore.matchedTerms), structuredFilters: Object.freeze({ ...filters }) }) };
     }).filter((entry) => queryTokens.length === 0 || entry.scoreExplanation.text > 0);
 
-    const results = sortResults(ranked, sort).slice(0, limit);
+    // Keep mutable result keywords independent from the indexed entries.
+    const results = sortResults(ranked, sort).slice(0, limit).map(entry => ({
+      ...entry,
+      keywords: typeof entry.keywords === 'string'
+        ? (entry.keywords ? entry.keywords.split(' ') : [])
+        : [...entry.keywords]
+    }));
     emit('query-complete', { query, parsed, resultCount: results.length, filters, sort, limit });
     return results;
   };
