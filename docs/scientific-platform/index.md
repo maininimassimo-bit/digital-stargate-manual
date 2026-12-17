@@ -1,3 +1,7 @@
+---
+description: "Piattaforma scientifica Digital StarGate: dati osservativi versionati, strumenti di analisi, cataloghi, qualità scientifica e collegamenti alle evidenze."
+---
+
 <link rel="stylesheet" href="../styles/scientific-platform-center.css">
 <script src="../javascripts/scientific-platform-status.js" defer></script>
 

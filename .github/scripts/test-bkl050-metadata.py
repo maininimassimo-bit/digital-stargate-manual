@@ -42,7 +42,11 @@ def main():
     parser.add_argument('--site', type=Path, default=Path('site'))
     args = parser.parse_args()
     descriptions = {}
-    for name in ('index.html', 'status/index.html', 'analytics/index.html', 'roadmap/index.html'):
+    for name in ('index.html', 'status/index.html', 'analytics/index.html', 'roadmap/index.html',
+                 'mission-control/index.html', 'observation-planner/index.html', 'operations/index.html',
+                 'portal-map/index.html', 'scientific-image-gallery/index.html', 'scientific-platform/index.html',
+                 'scientific-session-catalog/index.html', 'session-comparison/index.html', 'session-reports/index.html',
+                 'allsky/index.html', 'documentation/index.html', 'architecture/index.html'):
         page = module.Page()
         page.feed((args.site / name).read_text(encoding='utf-8'))
         assert page.description.strip(), f'Missing description: {name}'
@@ -50,7 +54,7 @@ def main():
     assert len(set(descriptions.values())) == len(descriptions), 'Priority descriptions must be distinct'
     for name, description in descriptions.items():
         print(f'{name}: {description}')
-    print('PASS: four distinct priority-page descriptions')
+    print(f'PASS: {len(descriptions)} distinct priority-page descriptions')
     verify_web_logo(args.site, descriptions)
 
 

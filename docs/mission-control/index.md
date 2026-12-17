@@ -1,3 +1,7 @@
+---
+description: "Centro di controllo della piattaforma scientifica Digital StarGate: patrimonio osservativo, proiezioni versionate, catalogo sessioni e servizi documentali."
+---
+
 <link rel="stylesheet" href="../styles/mission-control.css">
 
 <div class="dsg-mission-control" data-mission-control data-session-catalog="../data/scientific-session-catalog.json">

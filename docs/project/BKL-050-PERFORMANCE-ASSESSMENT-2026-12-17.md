@@ -37,3 +37,7 @@ Confronto home mobile: totale rete 13.751.205 -> 11.555.492 byte (-15,97%) e due
 | analytics/ | desktop | 0.65 -> 0.45 | 3.61 -> 6.68 | 688 -> 1137 |
 
 [Evidenza retest](evidence/BKL-050-LIGHTHOUSE-RETEST-2026-12-17.json). CLS 0 in tutti i casi; nessun errore runtime Lighthouse. Alcuni tempi migliorano e altri peggiorano; singole prove con variabilita non permettono di attribuire le variazioni di latenza al logo. Risparmio byte verificato; ripetere misure seriali e ottimizzare lavoro main thread prima di acceptance Q4.
+
+## Verifica delle risorse pubblicate dopo PR #675
+
+GET in sola lettura con richiesta gzip: search index 2.276.991 byte compressi, catalogo sessioni 121.535 byte compressi, home 33.817 byte compressi, logo web 48.732 byte PNG. Tutte le risposte HTTP 200, cache-control max-age=600 ed ETag presente. [Evidenza](evidence/BKL-050-PRODUCTION-TRANSFER-2026-12-17.json). Il server Lighthouse locale non applicava gzip, quindi i byte della singola prova sintetica non rappresentano il traffico effettivo in produzione. L'indice rimane la risorsa dominante nel campione pubblico; valutare ottimizzazione compatibile con copertura ricerca prima di intervenire sul tema o sulla pipeline dell'indice.

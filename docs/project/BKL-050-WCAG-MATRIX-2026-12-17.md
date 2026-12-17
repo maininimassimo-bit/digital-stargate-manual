@@ -1,0 +1,63 @@
+# BKL-050 Q5 — matrice dei criteri WCAG 2.2 A/AA
+
+Riferimento normativo: [WCAG 2.2, W3C Recommendation](https://www.w3.org/TR/2024/REC-WCAG22-20241212/). Stato della preparazione al 17 dicembre 2026. La matrice mappa individualmente i 55 criteri A/AA, con descrizioni operative sintetiche. Tutti restano aperti a livello portale fino a verifica completa di applicabilità, pagine, stati e percorsi. Evidenze campionate nel [protocollo](BKL-050-WCAG-PROTOCOL-2026-12-17.md) e nel [report PDF](BKL-050-PDF-ASSESSMENT-2026-12-17.md).
+
+| Criterio | Livello | Prova e ambito | Stato preparatorio |
+|---|---|---|---|
+| 1.1.1 | A | Alternative testuali in immagini, grafici, canvas e documenti | Parziale: presenza alt, semantica da verificare |
+| 1.2.1 | A | Alternative per audio/video preregistrati senza traccia corrispondente | Inventario e applicabilità da verificare |
+| 1.2.2 | A | Sottotitoli video preregistrati | Inventario e applicabilità da verificare |
+| 1.2.3 | A | Alternativa o descrizione audio dei video preregistrati | Inventario e applicabilità da verificare |
+| 1.2.4 | AA | Sottotitoli di media sincroni in diretta | Inventario e applicabilità da verificare |
+| 1.2.5 | AA | Descrizione audio dei video preregistrati | Inventario e applicabilità da verificare |
+| 1.3.1 | A | Relazioni semantiche di heading, tabelle, moduli e grafici | Parziale: axe e struttura PDF mancante |
+| 1.3.2 | A | Ordine significativo in DOM e PDF | Manuale e screen reader aperti |
+| 1.3.3 | A | Istruzioni comprensibili senza riferimenti sensoriali esclusivi | Manuale aperto |
+| 1.3.4 | AA | Uso portrait e landscape | Parziale: profili tablet e iPad emulati |
+| 1.3.5 | AA | Identificazione dello scopo dei campi dati personali | Form e applicabilità da verificare |
+| 1.4.1 | A | Stato e significato indipendenti dal colore | Manuale su stato, grafici e planner |
+| 1.4.2 | A | Controllo dell'audio automatico | Inventario e applicabilità aperti |
+| 1.4.3 | AA | Contrasto testo/sfondo nei temi e stati | Parziale: correzioni axe, gradienti incompleti |
+| 1.4.4 | AA | Ridimensionamento del testo al 200% | Da verificare |
+| 1.4.5 | AA | Testo sostituibile rispetto a immagini di testo | Manuale immagini, grafici e brand |
+| 1.4.10 | AA | Reflow a 320 CSS px | Parziale: 8 casi iniziali PASS, matrice estesa |
+| 1.4.11 | AA | Contrasto elementi non testuali e stati | Manuale aperto |
+| 1.4.12 | AA | Spaziatura testo personalizzata | Parziale: overflow 8/16, retest 16/16 senza overflow; verifica manuale aperta |
+| 1.4.13 | AA | Contenuto su hover/focus gestibile | Da verificare |
+| 2.1.1 | A | Operabilità completa con tastiera | Parziale: ciclo tema e focus PASS |
+| 2.1.2 | A | Nessuna trappola tastiera | Percorsi e dialoghi aperti |
+| 2.1.4 | A | Scorciatoie carattere singolo gestibili | Inventario scorciatoie e prova |
+| 2.2.1 | A | Limiti temporali regolabili quando applicabili | Timer/sessioni da qualificare |
+| 2.2.2 | A | Pausa o arresto contenuti animati e autoaggiornati | Manuale live, animazioni, refresh |
+| 2.3.1 | A | Assenza di lampeggi a rischio | Inventario animazioni/media |
+| 2.4.1 | A | Salto dei blocchi ripetitivi | Test tastiera e screen reader |
+| 2.4.2 | A | Titoli di pagina descrittivi | Parziale: presenza titoli su crawl |
+| 2.4.3 | A | Ordine del focus coerente | Percorsi completi aperti |
+| 2.4.4 | A | Scopo dei link dal testo o contesto | Parziale: axe link-in-text-block, manuale aperto |
+| 2.4.5 | AA | Più modalità per trovare pagine | Menu, ricerca, mappa: task da verificare |
+| 2.4.6 | AA | Heading e label descrittivi | Parziale: axe, manuale aperto |
+| 2.4.7 | AA | Focus visibile | Parziale: pulsante tema verificato |
+| 2.4.11 | AA | Focus non occultato da contenuto autore | Header, drawer, dialoghi: manuale aperto |
+| 2.5.1 | A | Alternativa a gesti complessi | Canvas, mappe e gallery da verificare |
+| 2.5.2 | A | Annullabilità delle azioni puntatore | Controlli interattivi e touch da verificare |
+| 2.5.3 | A | Nome accessibile coerente con label visibile | Parziale: correzione tema e retest axe |
+| 2.5.4 | A | Alternativa a movimento dispositivo | Inventario e applicabilità aperti |
+| 2.5.7 | AA | Alternativa a trascinamento | Mappe e controlli da verificare |
+| 2.5.8 | AA | Dimensione e separazione target | Touch/viewport e eccezioni da verificare |
+| 3.1.1 | A | Lingua principale dichiarata correttamente | Parziale: HTML presente, PDF legacy senza lingua |
+| 3.1.2 | AA | Lingua delle parti di contenuto | Manuale aperto |
+| 3.2.1 | A | Focus senza cambi inattesi | Task tastiera da verificare |
+| 3.2.2 | A | Input/modifiche prevedibili | Moduli e filtri da verificare |
+| 3.2.3 | AA | Navigazione coerente tra pagine | Multi-browser parziale, task aperti |
+| 3.2.4 | AA | Identificazione coerente di funzioni | Controlli ripetuti e nomi da verificare |
+| 3.2.6 | A | Aiuto localizzato coerentemente | Inventario e verifica manuale |
+| 3.3.1 | A | Identificazione degli errori input | Moduli e gateway sintetici da verificare |
+| 3.3.2 | A | Etichette e istruzioni di compilazione | Axe parziale, manuale aperto |
+| 3.3.3 | AA | Suggerimenti per correggere input | Form e assenza dati da verificare |
+| 3.3.4 | AA | Prevenzione errori con effetti rilevanti | Verificare applicabilità nei flussi autorizzati |
+| 3.3.7 | A | Evitare reinserimento ripetuto quando applicabile | Percorsi autenticati e form da qualificare |
+| 3.3.8 | AA | Autenticazione accessibile senza test cognitivo non assistito | Provider e percorsi autorizzati da qualificare |
+| 4.1.2 | A | Nome, ruolo e valore esposti | Parziale: gruppi ARIA e tema corretti |
+| 4.1.3 | AA | Messaggi di stato comunicati senza spostare focus | Test DOM parziali, screen reader aperto |
+
+Il criterio 4.1.1 delle versioni precedenti è rimosso da WCAG 2.2; eventuali obblighi derivanti da altre versioni o EAA richiedono valutazione separata. Nessun N/A globale dedotto da assenza di violazioni automatiche. A ogni retest registrare URL, browser/AT, viewport, tema, stato, procedura, esito ed evidenza. La conformità può essere dichiarata solo coprendo i criteri applicabili e i requisiti di conformità W3C sul portale integrato.
