@@ -1,0 +1,48 @@
+"""Associate session-report table labels with their values in rendered HTML."""
+import re
+
+KPI_TABLE = re.compile(
+    r'(<table>\s*<thead>\s*<tr>\s*)<th>KPI</th>(\s*)'
+    r'<th style="text-align: right;">Valore</th>'
+    r'(\s*</tr>\s*</thead>\s*<tbody>)(.*?)(</tbody>\s*</table>)',
+    re.DOTALL,
+)
+ROW_LABEL = re.compile(r'(<tr>\s*)<td>(.*?)</td>', re.DOTALL)
+INDEX_TABLE = re.compile(
+    r'(<table>\s*<thead>\s*<tr>\s*<th>Sessione</th>.*?</thead>\s*<tbody>)'
+    r'(.*?)(</tbody>\s*</table>)',
+    re.DOTALL,
+)
+INDEX_ROW = re.compile(r'<tr>\s*<td><code>(\d{4}-\d{2}-\d{2}_\d{4}-\d{2}-\d{2})</code></td>.*?</tr>', re.DOTALL)
+
+
+def add_kpi_headers(match):
+    body = ROW_LABEL.sub(r'\1<th scope="row">\2</th>', match.group(4))
+    return (
+        match.group(1) + '<th scope="col">KPI</th>' + match.group(2)
+        + '<th scope="col" style="text-align: right;">Valore</th>'
+        + match.group(3) + body + match.group(5)
+    )
+
+
+def add_index_row(match):
+    session = match.group(1)
+    row = match.group(0).replace(
+        f'<td><code>{session}</code></td>', f'<th scope="row"><code>{session}</code></th>', 1
+    )
+    row = re.sub(r'<a href="([^"]+)">Apri</a>', rf'<a href="\1" aria-label="Apri report HTML sessione {session}">Apri</a>', row, count=1)
+    return re.sub(r'<a href="([^"]+)">PDF</a>', rf'<a href="\1" aria-label="PDF sessione {session}">PDF</a>', row, count=1)
+
+
+def add_index_headers(match):
+    header = match.group(1).replace('<th>', '<th scope="col">')
+    return header + INDEX_ROW.sub(add_index_row, match.group(2)) + match.group(3)
+
+
+def on_page_content(html, *, page, **kwargs):
+    source = page.file.src_uri
+    if source == 'session-reports/index.md':
+        return INDEX_TABLE.sub(add_index_headers, html, count=1)
+    if source.startswith('session-reports/') and source.endswith('/report-sessione.md'):
+        return KPI_TABLE.sub(add_kpi_headers, html, count=1)
+    return html
