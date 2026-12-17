@@ -2,7 +2,7 @@
 
 **Osservatorio Manciano (GR) • 17 dicembre 2026 • Relazione tecnica v1.1**
 
-**[Audit v1.3 · Fasi B2-A, B1 e pacchetto A](Audit-router-2026-12-17.md)** — Backup, DDNS, notifiche, accessi, VPN e continuità operativa.
+**[Audit v1.4 · HTTPS, L2TP e fasi B2-A, B1 e pacchetto A](Audit-router-2026-12-17.md)** — Backup, DDNS, notifiche, accessi, VPN e continuità operativa.
 
 Alle 19:20 sono stati verificati il controllo ogni 60 secondi e il rientro su SIM1 dopo 30 minuti con incremento di 30 minuti. Vedi l’[aggiornamento operativo](Audit-router-2026-12-17.md). Il PDF v1.1 conserva il rilievo delle 18:20.
 
