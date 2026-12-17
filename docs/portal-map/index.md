@@ -1,3 +1,7 @@
+---
+description: "Mappa di navigazione del portale Digital StarGate: accesso a servizi, sessioni scientifiche, procedure operative e documentazione."
+---
+
 # Mappa del portale
 
 Scegli un ambito per trovare strumenti, sessioni, procedure e documentazione. I gruppi sono espandibili e funzionano anche senza JavaScript. Per cercare una parola in tutti i contenuti usa la ricerca del portale.

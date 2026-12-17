@@ -1,3 +1,7 @@
+---
+description: "Catalogo delle sessioni scientifiche Digital StarGate: ricerca e filtri, metriche osservative, documentazione e provenienza versionata."
+---
+
 <link rel="stylesheet" href="../styles/scientific-session-explorer.css">
 
 <div class="dsg-session-explorer" data-session-catalog="../data/scientific-session-catalog.json">

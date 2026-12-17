@@ -1,3 +1,7 @@
+---
+description: "Archivio dei report delle sessioni osservative Digital StarGate, con cronologia scientifica, report consultabili e documenti scaricabili."
+---
+
 # Report delle sessioni
 
 Indice della cronologia scientifica versionata. Questo elenco non rappresenta telemetria realtime dell’osservatorio.

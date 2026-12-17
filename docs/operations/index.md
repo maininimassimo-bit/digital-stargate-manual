@@ -1,3 +1,7 @@
+---
+description: "Operations Center Digital StarGate: procedure, stato osservato, documentazione operativa e indicatori governati dell'osservatorio."
+---
+
 <link rel="stylesheet" href="../styles/operations-center.css">
 <link rel="stylesheet" href="../styles/operations-dashboard.css">
 

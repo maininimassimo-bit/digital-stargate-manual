@@ -1,3 +1,7 @@
+---
+description: "Galleria delle immagini astronomiche Digital StarGate, con sessioni di origine, riprese storiche e workflow di elaborazione disponibili."
+---
+
 <link rel="stylesheet" href="../styles/bkl-034-image-gallery.css">
 
 <div class="dsg-image-gallery" data-session-photo-gallery>

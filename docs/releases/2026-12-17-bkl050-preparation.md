@@ -13,3 +13,7 @@ La milestone rimane In Progress in fase preparatoria. Q10 attende le altre miles
 ## Terzo incremento candidato
 
 [PR #674](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/674) integrata sul commit `2eafaaa3fd4841d780cfe5ad6545bfd65d6ff1cc`, CI 15/15 e ARB/RQ. Il terzo candidato estende [sicurezza](../project/BKL-050-SECURITY-ASSESSMENT-2026-12-17.md), [performance](../project/BKL-050-PERFORMANCE-ASSESSMENT-2026-12-17.md) e [WCAG](../project/BKL-050-WCAG-PROTOCOL-2026-12-17.md). Riduzione documentata dei byte del logo web e correzione dei gruppi ARIA; tempi di caricamento e verifica manuale restano da approfondire. PR #673: 17/17 post-merge e verifica pubblica completata.
+
+## Quarto incremento candidato
+
+[PR #675](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/675) integrata e verificata sul portale, CI e post-merge 18/18. Il quarto candidato estende [Q3 dati](../project/BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md), [Q5 matrice](../project/BKL-050-WCAG-MATRIX-2026-12-17.md), [Q6 compatibilità](../project/BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md) e [Q7 SEO](../project/BKL-050-SEO-ASSESSMENT-2026-12-17.md). Correzione del reflow in presenza di spaziatura personalizzata e nove nuove descrizioni SEO. Gate del candidato da completare.

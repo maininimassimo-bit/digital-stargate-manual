@@ -1,3 +1,7 @@
+---
+description: "Planner osservativo Digital StarGate: previsioni meteo del sito, geometria notturna, ranking e idoneità advisory dei setup astronomici."
+---
+
 <link rel="stylesheet" href="../styles/observation-planner.css">
 <link rel="stylesheet" href="../styles/planner-weather-sky.css">
 <script type="module" src="../javascripts/observation-planner.js"></script>

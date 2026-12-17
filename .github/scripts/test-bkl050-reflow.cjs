@@ -13,6 +13,13 @@ const base = process.env.DSG_TEST_BASE_URL || 'http://127.0.0.1:8766/';
         await page.waitForSelector('.dsg-enterprise-nav', { state: 'attached' });
         await page.waitForFunction(() => document.documentElement.scrollWidth <= innerWidth + 1);
         assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${route || '/'} ${colorScheme} reflow`);
+        await page.addStyleTag({ content: '* { line-height: 1.5 !important; letter-spacing: .12em !important; word-spacing: .16em !important; } p { margin-bottom: 2em !important; }' });
+        for (const width of [320, 390]) {
+          await page.setViewportSize({ width, height: 900 });
+          await page.waitForFunction(() => document.documentElement.scrollWidth <= innerWidth + 1);
+          assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${route || '/'} ${colorScheme} text spacing at ${width}px`);
+        }
+        await page.setViewportSize({ width: 320, height: 900 });
       }
       await page.close();
     }

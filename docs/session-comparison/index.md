@@ -1,3 +1,7 @@
+---
+description: "Confronto delle sessioni astronomiche Digital StarGate attraverso metriche e proiezioni scientifiche governate, con contesto e qualità dei dati."
+---
+
 <link rel="stylesheet" href="../styles/session-comparison.css">
 <script type="module" src="../javascripts/session-comparison.js"></script>
 

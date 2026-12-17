@@ -9,6 +9,8 @@ PR #673 integrata con 22/22 controlli. Q5: [assessment PDF e correzione candidat
 
 PR #674 integrata con 15/15 controlli. Nuovo incremento: [Q2 sicurezza](BKL-050-SECURITY-ASSESSMENT-2026-12-17.md), [Q4 performance](BKL-050-PERFORMANCE-ASSESSMENT-2026-12-17.md), [Q5 estensione WCAG](BKL-050-WCAG-PROTOCOL-2026-12-17.md). Q10 resta subordinato alle altre milestone.
 
+PR #675 integrata e verificata. Quarto candidato: [Q3 dati dinamici](BKL-050-DYNAMIC-DATA-ASSESSMENT-2026-12-17.md), [Q5 matrice WCAG](BKL-050-WCAG-MATRIX-2026-12-17.md), [Q6 compatibilita e UX](BKL-050-COMPATIBILITY-ASSESSMENT-2026-12-17.md), [Q7 SEO](BKL-050-SEO-ASSESSMENT-2026-12-17.md). Q10 resta aperto.
+
 ## Campo ultima osservazione senza Aladin — 30 ottobre2026
 
 Ritaglio DSS2 da coordinate J2000 della projection,con endpointsecondario,boundedtimeout e statoesplicito. Immaginearchivio distinta da ripresadellasessione;missingcoordinates/failure non inventano centro. Dataset e no-opimmutati. [Contratto,limiti,test e rollback](HANDOVER_2026-10-30-LATEST-SKY-FALLBACK.md). RilascioattestatonellaPR.

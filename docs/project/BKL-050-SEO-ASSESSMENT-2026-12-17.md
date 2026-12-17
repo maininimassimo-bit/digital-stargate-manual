@@ -1,0 +1,20 @@
+# BKL-050 Q7 — indicizzazione e integrità dei collegamenti
+
+Baseline successiva al secondo incremento: 1041 HTML e 1038 sitemap URL univoci; 0 titoli mancanti, 589 titoli oltre 60 caratteri come indicatore, 1021 pagine con descrizioni duplicate, 2 senza descrizione, 3 senza canonical. Nessuna immagine priva dell'attributo alt, nessuna pagina priva di lang. L'audit tiene distinta la semantica dei contenuti dalla presenza degli attributi.
+
+## Metadati prioritari
+
+Il primo incremento introduce descrizioni specifiche per Status, Analytics e Roadmap. Il quarto candidato aggiunge nove descrizioni a Mission Control, Observation Planner, Operations Center, Portal Map, Scientific Image Gallery, Scientific Platform, Scientific Session Catalog, Session Comparison e Session Reports. Il test permanente `test-bkl050-metadata.py` ora verifica 16 pagine, comprese home, AllSky, Documentation Center e Architecture Center, che avevano già descrizioni distinte. Build Pages strict e test metadata PASS nella prova locale. Revisionare progressivamente altre pagine e non dedurre ranking o indicizzazione dalla sola presenza di metadata.
+
+## Canonical, sitemap e robots
+
+- 404.html: pagina di errore esclusa dal sitemap; non richiede canonical verso una pagina valida.
+- analytics/dashboard.html: HTML legacy generato da `dsg-analytics/dashboard/build_dashboard.py` del 22/07/2026, escluso dal sitemap e superato dalla dashboard dinamica autorevole; l'alias `dashboard-integrated/` esplicita la transizione. Trattare come artefatto storico, verificare politica di indicizzazione legacy senza cambiare dati storici o assegnare canonical improprio a contenuti diversi.
+- scientific-transients-lab/index.html: pagina di collaudo operativo S4 BKL-051, esclusa dal sitemap; la policy di indicizzazione e qualsiasi modifica vanno coordinate con la milestone attiva. Non sono state eseguite interazioni con la pagina.
+- robots.txt: risposta 404 sia all'origine github.io sia nel percorso del progetto, quindi nessuna direttiva robots osservata. L'origine è condivisa; verificare la governance prima di pubblicare una policy origin-wide. Non è stato osservato un blocco all'indicizzazione tramite robots.
+
+## Link esterni prioritari
+
+Estrazione degli anchor assoluti HTTP(S) dalle 16 pagine prioritarie e deduplicazione per URL senza frammento. Richieste HEAD, 7/7 HTTP 200: AllSky e sezioni pubbliche, app AllSky Pocket e documentazione Material. Nessun API, form o stream multimediale invocato. [Evidenza](evidence/BKL-050-EXTERNAL-LINKS-2026-12-17.json). Un HEAD 200 prova raggiungibilità campionata, non qualità del contenuto o disponibilità storica. Crawl locale degli anchor/asset con `verify-published-site.py` e inventario HTML con `audit-bkl050-static.py`; risultati finali da registrare dopo esecuzione.
+
+La verifica finale deve ripetersi sulla baseline integrata, includendo link esterni sull'intero sito, metadata residui e visibilità degli URL nei motori di ricerca quando siano disponibili strumenti e autorizzazioni pertinenti.
