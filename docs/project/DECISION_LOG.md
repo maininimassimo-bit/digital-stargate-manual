@@ -13,6 +13,8 @@ Q5: estendere lo shrink del titolo al breakpoint del vero header mobile per text
 
 Q5: preservare byte storici e migliorare semantica HTML nel build hook; generatore indice mantiene metadata. Prototipo Chromium tagged sintetico con struttura e scope verificati; migrazione del generatore richiede validazione e compatibilita.
 
+Q2: policy documento CSP base-uri e object-src none, referrer esplicito, gate HTML/browser; header HTTP effettivi e framing restano distinti. Correzione del tipo array<object> come codice Markdown senza modificare il modello. Q5: screening EAA da confermare al gate finale.
+
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 
 C8 2 s e Skywatcher Copy 1 s, dai precedenti 3 s; esposizioni e altre impostazioni invariate. Backup preventivo privato su J: con CRC PASS e readback completo PASS: due profili conformi ai preparati, altri 15 file byte-identici. TEST attivo preservato; nessun caricamento dei profili o azionamento. **Collaudo sul cielo da effettuare**, senza precisione o risparmio temporale misurati. [Stato, backup e rollback della sola riduzione](../operations/nina-autofocus-platesolver-2026-12-08.md#aggiornamento-autorizzato-dellassestamento-8-dicembre-2026).

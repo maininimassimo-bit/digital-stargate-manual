@@ -1,5 +1,7 @@
 {% extends "base.html" %}
 {% block extrahead %}
+<meta http-equiv="Content-Security-Policy" content="base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 {{ super() }}
 {% if page and page.file.src_uri == 'index.md' %}
 <meta name="google-site-verification" content="EZzC9QHiEhEOYf65I7XshI_fzqH1OjNyOwhTJRwiRIc" />

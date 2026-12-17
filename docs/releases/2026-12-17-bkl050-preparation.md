@@ -21,3 +21,7 @@ La milestone rimane In Progress in fase preparatoria. Q10 attende le altre miles
 ## Quinto incremento candidato
 
 [PR #676](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/676) integrata e verificata, CI 21/21, post-merge 20/20 e portale pubblicato. Il quinto candidato estende [Q5 PDF e alternative HTML](../project/BKL-050-PDF-ASSESSMENT-2026-12-17.md): confronto 27 coppie, tabelle con intestazioni esplicite, link descrittivi, gate di regressione e prova sintetica tagged PDF. Gate del nuovo candidato da completare.
+
+## Sesto incremento candidato
+
+[PR #677](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/677) integrata sul merge `e8b361f06701fd6490dc32d38b157c530a3adc3b`, CI 19/19 e ARB/RQ. Il sesto candidato aggiunge [mitigazioni Q2](../project/BKL-050-SECURITY-ASSESSMENT-2026-12-17.md), test pubblicazione e browser, campioni disponibilità e [screening EAA](../project/BKL-050-EAA-SCOPE-2026-12-17.md). La policy è parziale a livello documento, non modifica gli header HTTP o il runtime. Gate del candidato da completare.

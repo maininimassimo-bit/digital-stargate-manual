@@ -147,7 +147,7 @@ Gli identificatori:
 | `rightAscensionDeg` | decimal | no | 0 <= x < 360 |
 | `declinationDeg` | decimal | no | -90 <= x <= 90 |
 | `constellation` | string | no | codice o nome governato |
-| `catalogReferences` | array<object> | no | namespace + value |
+| `catalogReferences` | `array<object>` | no | namespace + value |
 | `recordVersion` | integer | sì | >= 1 |
 | `sourceDigest` | digest | sì | |
 
