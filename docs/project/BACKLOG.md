@@ -21,6 +21,8 @@ PR #681 integrata e verificata (14/14 workflow push). Q5, prova locale sui 27 re
 
 PR #683 integrata e verificata (14/14 workflow push). Q3, 186/207 file RAW identici ai manifest, 21 discrepanze storiche riproducibili con CRLF. Q5, testo in ordine logico verificato su 27 copie e resa identica su 54 pagine prima e dopo la correzione dei tag. Nessuna riscrittura dei dati o dei PDF pubblicati.
 
+PR #684 integrata e verificata (14/14 workflow push). Q5, correzione della navigazione da tastiera in Esplora. Q3, ricalcolo isolato delle tre sessioni di luglio. Nessuna differenza nelle metriche tra varianti RAW a parità di orologio. Q3-RAW-01 rimane aperto per la conservazione byte per byte.
+
 ## Campo ultima osservazione senza Aladin — 30 ottobre2026
 
 Ritaglio DSS2 da coordinate J2000 della projection,con endpointsecondario,boundedtimeout e statoesplicito. Immaginearchivio distinta da ripresadellasessione;missingcoordinates/failure non inventano centro. Dataset e no-opimmutati. [Contratto,limiti,test e rollback](HANDOVER_2026-10-30-LATEST-SKY-FALLBACK.md). RilascioattestatonellaPR.

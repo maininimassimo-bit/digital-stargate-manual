@@ -24,20 +24,20 @@ Riferimento normativo: [WCAG 2.2, W3C Recommendation](https://www.w3.org/TR/2024
 | 1.4.11 | AA | Contrasto elementi non testuali e stati | Manuale aperto |
 | 1.4.12 | AA | Spaziatura testo personalizzata | Parziale: overflow 8/16, retest 16/16 senza overflow; verifica manuale aperta |
 | 1.4.13 | AA | Contenuto su hover/focus gestibile | Da verificare |
-| 2.1.1 | A | Operabilità completa con tastiera | Parziale: ciclo tema e focus PASS |
-| 2.1.2 | A | Nessuna trappola tastiera | Percorsi e dialoghi aperti |
+| 2.1.1 | A | Operabilità completa con tastiera | Parziale: tema ed Esplora, test tastiera PASS |
+| 2.1.2 | A | Nessuna trappola tastiera | Esplora: Escape e chiusura PASS, altri percorsi aperti |
 | 2.1.4 | A | Scorciatoie carattere singolo gestibili | Inventario scorciatoie e prova |
 | 2.2.1 | A | Limiti temporali regolabili quando applicabili | Timer/sessioni da qualificare |
 | 2.2.2 | A | Pausa o arresto contenuti animati e autoaggiornati | Manuale live, animazioni, refresh |
 | 2.3.1 | A | Assenza di lampeggi a rischio | Inventario animazioni/media |
 | 2.4.1 | A | Salto dei blocchi ripetitivi | Test tastiera e screen reader |
 | 2.4.2 | A | Titoli di pagina descrittivi | Parziale: presenza titoli su crawl |
-| 2.4.3 | A | Ordine del focus coerente | Percorsi completi aperti |
+| 2.4.3 | A | Ordine del focus coerente | Esplora: ciclo completo PASS, altri percorsi aperti |
 | 2.4.4 | A | Scopo dei link dal testo o contesto | Parziale: axe link-in-text-block, manuale aperto |
 | 2.4.5 | AA | Più modalità per trovare pagine | Menu, ricerca, mappa: task da verificare |
 | 2.4.6 | AA | Heading e label descrittivi | Parziale: axe, manuale aperto |
 | 2.4.7 | AA | Focus visibile | Parziale: pulsante tema verificato |
-| 2.4.11 | AA | Focus non occultato da contenuto autore | Header, drawer, dialoghi: manuale aperto |
+| 2.4.11 | AA | Focus non occultato da contenuto autore | Esplora: centro dei controlli raggiungibile, verifica manuale aperta |
 | 2.5.1 | A | Alternativa a gesti complessi | Canvas, mappe e gallery da verificare |
 | 2.5.2 | A | Annullabilità delle azioni puntatore | Controlli interattivi e touch da verificare |
 | 2.5.3 | A | Nome accessibile coerente con label visibile | Parziale: correzione tema e retest axe |
