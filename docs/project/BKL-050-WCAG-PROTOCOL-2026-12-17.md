@@ -58,3 +58,13 @@ Rimossi i due main interni senza modificare i contenuti o la regione di aggiorna
 [Evidenze prima e dopo](evidence/BKL-050-LANDMARKS-2026-12-18.json). Eseguire `node .github/scripts/test-bkl050-landmarks.cjs` con Playwright, axe-core e DSG_TEST_BASE_URL su loopback. DSG_AX_OUTPUT indica il file JSON facoltativo. Il conteggio delle aree principali usa CDP, i nomi e le navigazioni laterali sono verificati con Playwright. I controlli axe includono quattro regole sulle aree e due sui nomi dei collegamenti e pulsanti. Dopo la prima CI si aggiunge il controllo label-content-name-mismatch. Verifiche manuali di annuncio, orientamento e ordine di lettura ancora necessarie.
 
 La CI 50180400149 ha rilevato una regressione nel candidato a 1.440 px. Il testo del marchio su due righe non aveva uno spazio fra i nodi HTML e il nome accessibile non coincideva. Riproduzione su Status nei due temi, aggiunta del separatore e nuova scansione locale su home, status, roadmap e analytics a 390 e 1.440 px. Zero violazioni automatiche in 16 casi, con 32 occorrenze di regole incomplete da esaminare manualmente. Il confronto delle sei regole comuni resta distinto dal controllo aggiunto.
+
+## Q5-COLOR-02 — 18 dicembre 2026
+
+Chrome locale, axe 4.14.1, due temi e larghezze 390 e 1440 px, home, Stato, Analytics e roadmap. Le regole aria-prohibited-attr e link-in-text-block passano da 16 risultati incompleti complessivi a zero. Il test di navigazione esteso ha rilevato anche i filtri della documentazione, ora corretti.
+
+Per il contrasto, 72 occorrenze sotto soglia su 2.234 campionate prima, 20 su 2.238 dopo. Le 20 sono tutte nella roadmap. Ripetendo le misure dopo lo scorrimento, il punto centrale di ogni riga ricade sul testo e il minimo campionato è 5,008:1. Le coordinate della cattura integrale possono includere sovrapposizioni o spostamenti. Nessuna conclusione di conformità sui gradienti, sui 244 casi esclusi o sugli stati non misurati.
+
+Per riprodurre, servire la build Pages in locale e impostare DSG_TEST_BASE_URL, DSG_BROWSER_CHANNEL=chrome e DSG_AX_DIR su una directory vuota esterna. Con Playwright e axe-core eseguire node .github/scripts/audit-bkl050-backgrounds.cjs, poi python .github/scripts/audit-bkl050-backgrounds.py DIR REPORT.json con Pillow. Impostare DSG_AX_REPORT sul report e DSG_AX_SPOT su una seconda directory vuota. Eseguire node .github/scripts/audit-bkl050-roadmap-contrast.cjs e ripetere lo script Python sulla seconda directory con un secondo report e opzione --spot. Conservare le catture fuori dal repository.
+
+[Misure aggregate](evidence/BKL-050-CONTRAST-2026-12-18.json)

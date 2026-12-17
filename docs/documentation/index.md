@@ -51,7 +51,7 @@ description: Catalogo visuale e Search Center della documentazione Digital StarG
         <input class="dsg-search-center__query" type="search" data-search-query placeholder="Cerca target, sessione, architettura, procedura o componente…" autocomplete="off">
       </label>
 
-      <div class="dsg-search-center__filters" aria-label="Filtri di ricerca">
+      <div class="dsg-search-center__filters" role="group" aria-label="Filtri di ricerca">
         <label>Tipo
           <select data-search-type>
             <option value="">Tutti i tipi</option>

@@ -27,7 +27,7 @@ hide:
     <p class="dsg-pocket-install">Gestione attuale: <strong>Massimo Mainini</strong> · Presentazione aggiornata al <time datetime="2026-11-16">16 novembre 2026</time>. <a href="./chapters/01-introduzione/#11-scopo">Configurazione corrente e riferimenti tecnici</a>.</p>
     <p class="dsg-pocket-install">Live, meteo e archivio sul telefono, senza login. <a href="./operations/allsky-pocket-pwa/#installazione-e-prova-su-android">Come installarla su Android</a>.</p>
   </div>
-  <div class="dsg-hero__trust" aria-label="Garanzie del portale">
+  <div class="dsg-hero__trust" role="group" aria-label="Garanzie del portale">
     <span><strong>Read-only first</strong> Nessun comando agli apparati</span>
     <span><strong>Repository governed</strong> Fonti e proiezioni versionate</span>
     <span><strong>Auto-updated</strong> Refresh dopo ogni sessione importata</span>

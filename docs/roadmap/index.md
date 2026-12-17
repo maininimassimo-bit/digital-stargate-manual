@@ -27,7 +27,7 @@ description: "Roadmap Digital StarGate: programma architetturale, milestone, sta
     <p>Caricamento del package corrente…</p>
   </section>
 
-  <div class="dsg-roadmap-legend" aria-label="Legenda">
+  <div class="dsg-roadmap-legend" role="group" aria-label="Legenda">
     <span><i class="is-completed"></i> Completato</span>
     <span><i class="is-active"></i> In corso</span>
     <span><i class="is-planned"></i> Pianificato</span>

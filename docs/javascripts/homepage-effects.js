@@ -36,7 +36,7 @@
       <p data-latest-sky-note role="status">Caricamento dell’ultima sessione importata.</p>
       <button type="button" class="md-button" data-latest-sky-refresh>Aggiorna vista astronomica</button>
       <div class="dsg-showcase__layout">
-        <div class="dsg-showcase__media" aria-label="Mappa dinamica dell'ultima osservazione astronomica"></div>
+        <div class="dsg-showcase__media" role="group" aria-label="Mappa dinamica dell'ultima osservazione astronomica"></div>
         <aside class="dsg-showcase__content" aria-label="Coordinate dell'ultima osservazione">
           <span class="dsg-section-kicker">SCIENTIFIC SNAPSHOT</span>
           <h2>Ultima osservazione</h2>
