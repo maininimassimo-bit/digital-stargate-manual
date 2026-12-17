@@ -11,6 +11,8 @@ PR #673 pubblicata e verificata, 17/17 workflow post-merge; PR #674 integrata, 1
 
 PR #675 pubblicata e verificata post-merge 18/18. Quarto incremento candidato: Q3 matrice sorgenti e 43 test, Q5 matrice 55 criteri e text spacing, Q6 132 casi multi-browser e 16 task, Q7 16 descrizioni prioritarie e 7 link esterni. [Handover](docs/project/HANDOVER_2026-12-17-BKL050.md).
 
+PR #676 pubblicata e verificata 20/20 post-merge. Quinto candidato Q5: 27 coppie PDF/HTML, 594/594 KPI e 30/30 motivazioni coincidenti; tabelle con scope e link nominati, prova sintetica PDF tagged. [Dossier](docs/project/BKL-050-PDF-ASSESSMENT-2026-12-17.md).
+
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 
 C8 2 s e Skywatcher Copy 1 s, dai precedenti 3 s; esposizioni e altre impostazioni invariate. Backup preventivo privato su J: con CRC PASS e readback completo PASS: due profili conformi ai preparati, altri 15 file byte-identici. TEST attivo preservato; nessun caricamento dei profili o azionamento. **Collaudo sul cielo da effettuare**, senza precisione o risparmio temporale misurati. [Stato, backup e rollback della sola riduzione](docs/operations/nina-autofocus-platesolver-2026-12-08.md#aggiornamento-autorizzato-dellassestamento-8-dicembre-2026).
