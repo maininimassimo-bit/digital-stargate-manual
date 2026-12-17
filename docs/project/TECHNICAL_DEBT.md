@@ -21,6 +21,8 @@ Q5-PDF-01 resta Major. Verificare con tecnologie assistive i 27 candidati e conf
 
 Q3-RAW-01 Major preesistente per il collaudo di integrità. Tre sessioni di luglio hanno sette file ciascuna con byte diversi dai manifest. Ricostruzione CRLF riproducibile, integrità esatta non attestabile. Prima di Q10 occorrono risoluzione governata o eccezione esplicita e ripetizione del controllo. Q5-PDF-01 rimane aperto.
 
+Q5-NAV-01 Major, uscita del focus dal pannello modale e occultamento da intestazione fissa. Correzione e retest automatico locale superato. Confermare in produzione e con lettore di schermo. Q3-RAW-01 resta aperto anche dopo il ricalcolo delle tre sessioni.
+
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 
 C8 2 s e Skywatcher Copy 1 s, dai precedenti 3 s; esposizioni e altre impostazioni invariate. Backup preventivo privato su J: con CRC PASS e readback completo PASS: due profili conformi ai preparati, altri 15 file byte-identici. TEST attivo preservato; nessun caricamento dei profili o azionamento. **Collaudo sul cielo da effettuare**, senza precisione o risparmio temporale misurati. [Stato, backup e rollback della sola riduzione](../operations/nina-autofocus-platesolver-2026-12-08.md#aggiornamento-autorizzato-dellassestamento-8-dicembre-2026).

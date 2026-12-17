@@ -28,3 +28,13 @@ Sul candidato successivo a PR #673: 32 combinazioni di AllSky, Mission Control, 
 ## Q5 — text spacing e reflow a 320/390 CSS px
 
 Prova sintetica Chrome con line-height 1.5, letter-spacing .12em, word-spacing .16em e margine inferiore paragrafi 2em. Prima della correzione: 8/16 casi con overflow (tutte le quattro pagine prioritarie a 390px, entrambi i temi), scrollWidth 415. Diagnostica: il titolo Material non consentiva al pulsante ricerca e alle icone di rimanere entro la viewport perché la regola di shrink del titolo era limitata a 24rem. Estensione della regola al breakpoint del vero header mobile, 62rem. Retest su artefatto locale con solo CSS candidato sostituito: 16/16 senza overflow/errori. Regressione permanente in `test-bkl050-reflow.cjs` a 320 e 390 CSS px, PASS locale anche per focus e gruppi. La CI ripeterà su build completa. [Baseline](evidence/BKL-050-TEXT-SPACING-BASELINE-2026-12-17.json), [retest](evidence/BKL-050-TEXT-SPACING-RETEST-2026-12-17.json). Non copre perdita di contenuto, leggibilità o funzionalità di ogni elemento; prova manuale ancora necessaria.
+
+## Q5-NAV-01 — navigazione da tastiera in Esplora
+
+Prima della modifica, Chrome a 1440 × 900 CSS px su home, status, roadmap e analytics nei due temi. Il focus iniziale e il ritorno con Escape funzionavano. In 8/8 prove mancava il passaggio dall'ultimo al primo elemento con Tab e dal primo all'ultimo con Maiusc+Tab. Durante lo sviluppo il controllo dell'intero percorso ha individuato anche quattro link coperti dall'intestazione fissa in risalita e link saltati in WebKit. [Baseline](evidence/BKL-050-DRAWER-BASELINE-2026-12-17.json).
+
+La finestra modale nativa isola il resto della pagina. Tab e Maiusc+Tab scorrono i controlli disponibili, il pannello mantiene il focus sotto l'intestazione e la chiusura ripristina lo scorrimento. Escape, pulsante di chiusura e clic sullo sfondo riportano a Esplora. Verificati anche passaggio alla ricerca e riduzione a 390 px con ritorno al logo mobile.
+
+Retest su build locale con JS e CSS candidati, Chrome, Firefox e WebKit, quattro pagine e due temi, 24/24 combinazioni superate. Sulla home controllati tutti i 25 elementi avanti e indietro per ciascun browser e tema. Il test verifica focus attivo e raggiungibilità del centro del controllo tramite elementFromPoint a fine animazione. Non sostituisce la verifica del contrasto dell'indicatore o dell'annuncio con tecnologie assistive.
+
+Ripetizione con Playwright e sito locale in DSG_TEST_BASE_URL, `node .github/scripts/test-bkl050-drawer.cjs`. DSG_ENGINE seleziona chromium, firefox o webkit. Per Chrome usare DSG_BROWSER_CHANNEL=chrome. La CI esegue Chromium. Verificare nuovamente dopo ogni modifica alla navigazione.

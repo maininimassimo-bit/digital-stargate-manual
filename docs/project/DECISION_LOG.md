@@ -21,6 +21,8 @@ Q5, 17 dicembre. Sperimentazione solo su copie locali derivate da HTML. La mappa
 
 Q3, 17 dicembre. Il confronto esatto usa i blob Git e i manifest della stessa revisione. Ricostruire CRLF in memoria serve solo a diagnosticare la discrepanza. Preservare file e manifest storici. Ogni eventuale ripristino delle evidenze richiede una decisione separata e una verifica di provenienza.
 
+Q5, 17 dicembre. Il pannello Esplora usa dialog modale nativo con ritorno al comando di apertura. Verificare sempre scorrimento e ciclo completo in entrambi i sensi. Q3, il confronto di ricalcolo isola il solo campo generated_at tra le due prove. Nessuna autorizzazione a sostituire i RAW.
+
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 
 C8 2 s e Skywatcher Copy 1 s, dai precedenti 3 s; esposizioni e altre impostazioni invariate. Backup preventivo privato su J: con CRC PASS e readback completo PASS: due profili conformi ai preparati, altri 15 file byte-identici. TEST attivo preservato; nessun caricamento dei profili o azionamento. **Collaudo sul cielo da effettuare**, senza precisione o risparmio temporale misurati. [Stato, backup e rollback della sola riduzione](../operations/nina-autofocus-platesolver-2026-12-08.md#aggiornamento-autorizzato-dellassestamento-8-dicembre-2026).
