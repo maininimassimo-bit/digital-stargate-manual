@@ -151,6 +151,20 @@ Il 14 dicembre entrambe le uscite sono passate dal 100% a zero dopo una lacuna n
 
 Il servizio ricava i valori dall'ultima applicazione confermata nel registro privato persistente. Una richiesta rimasta senza conferma invalida il riferimento. Conservare il registro durante la manutenzione. La pagina confronta le letture con la memoria e segnala in ambra eventuali differenze o memoria assente. Con Auto-Dew attivo confronta solo la modalità.
 
-All'avvio di dsg-pegasus o dopo il comando di riavvio dalla pagina (attesa di 12 secondi), il primo campione valido consente un solo tentativo. Occorrono Auto-Dew spento sia in memoria sia sul dispositivo, entrambe le uscite a zero e almeno un valore salvato positivo riproducibile esattamente. Prima di scrivere viene ricontrollata la versione dello stato. Un reset autonomo della sola Powerbox con servizio sempre attivo richiede verifica manuale. Per lasciare le fasce spente applicare esplicitamente zero su entrambi i canali dalla pagina.
+## Watchdog anticondensa Pegasus - 17 dicembre 2026
 
-Verificati il riavvio del solo servizio Pegasus, i valori nella pagina e la continuità del processo Allsky. Le condizioni di recupero sono state simulate senza spegnere la Powerbox. Per annullare la modifica ripristinare insieme control.py e pegasus.php dal backup privato precedente all'intervento e riavviare solo dsg-pegasus. Conservare storico e registro correnti.
+Il servizio controlla le uscite circa ogni minuto anche a pagina chiusa. Il controllo continuo sostituisce il recupero singolo all'avvio e copre anche il riavvio autonomo della Powerbox. Il segnale osservato riguarda le uscite azzerate, senza identificare la causa.
+
+1. Servono tre campioni programmati consecutivi con entrambi i PWM a zero, Auto-Dew disattivato sia sul dispositivo sia in memoria e almeno un valore manuale salvato positivo. Errori di lettura interrompono la sequenza.
+2. Prima di scrivere il servizio ricontrolla lo stato e la memoria. Ripristina solo i PWM richiesti e verifica la risposta e la successiva lettura, comprese le uscite 12 V e DSLR che restano escluse dai comandi.
+3. Ogni nuovo tentativo richiede tre nuovi campioni. Dopo tre tentativi senza conferma il blocco persiste nel registro anche al riavvio. Verificare cablaggio, alimentazione e telemetria, quindi applicare e confermare dalla pagina i valori desiderati per sbloccare. Se un solo canale rimane a zero e l'altro risulta attivo, verificare manualmente.
+
+**Per mantenere entrambe le fasce spente applicare zero su A e B dalla pagina Pegasus.** Un azzeramento esterno con memoria positiva potrebbe essere annullato dal watchdog.
+
+Il pannello mostra stato, ora del controllo, tentativi e ripristini verificati con data dell'ultimo recupero. Le ultime regolazioni riportano tentativi ed esiti. Controllare anche la freschezza della telemetria.
+
+### Collaudo e ripristino
+
+Backup preventivo privato verificato su Raspberry e J:. Simulati recupero al terzo campione, Auto-Dew, azzeramento intenzionale, uscita parzialmente attiva, blocco e sblocco. Sul dispositivo sono stati verificati entrambi i PWM al 100% e il pannello attivo senza spegnere le fasce o riavviare fisicamente la Powerbox. Il processo di acquisizione Allsky ha mantenuto lo stesso avvio.
+
+Per tornare alla versione precedente ripristinare insieme control.py, history.py e pegasus.php dal backup immediatamente precedente al watchdog. Conservare il database e il registro correnti. Verificare la sintassi e riavviare solo dsg-pegasus tenendo conto del precedente recupero singolo all'avvio.
