@@ -1,6 +1,20 @@
 # Audit operativo del router RUT955 e prova Dual SIM
 
-**DSG-OPS-LTE-20261217, aggiornamento v1.3 | 17 dicembre 2026, Europe/Rome**
+**DSG-OPS-LTE-20261217, aggiornamento v1.4 | 17 dicembre 2026, Europe/Rome**
+
+## Rinnovo HTTPS e revisione L2TP del 17 dicembre 2026
+
+**Stato alle 23:37 CET.** Il certificato locale della WebUI è stato sostituito con un certificato server autofirmato RSA 2048/SHA-256 e una nuova chiave. Scade il 17 dicembre 2027 alle 22:35:45 UTC. Programmare il prossimo rinnovo entro novembre 2027. Restano invariati il redirect HTTP e il certificato pubblico Allsky. La fiducia sui client non è automatica. Confrontare l’impronta SHA-256 con la copia pubblica custodita dall’amministratore prima di accettare il certificato.
+
+Il primo tentativo ha superato il tempo di risposta RMS. La rilettura ha confermato il cambio, ma la verifica indipendente ha rilevato un’estensione duplicata. Il certificato è stato riemesso con profilo esplicito e la stessa nuova chiave. Usare solo il backup finale per recuperare lo stato aggiornato.
+
+| Controllo | Esito |
+| --- | --- |
+| Prima emissione | Alle 23:31 e 23:32 RMS ha eseguito i controlli, Starlink ha risposto a 2 sonde su 2 per campione e i processi OpenVPN sono rimasti invariati. Pagina e immagine Allsky hanno risposto HTTP 200. |
+| Emissione definitiva | Alle 23:35:49 e 23:36:39 RMS operativo, WAN cablata con 2 risposte su 2 per campione, stessi processi OpenVPN e traffico crescente sul tunnel. Alle 23:37:33 pagina e JPEG Allsky con HTTP 200 e immagine delle 23:37:22. Nessuna interruzione rilevata nei campioni. |
+| WebUI | Verifica locale con fiducia esplicita nel certificato finale, controllo dell’indirizzo IP e risposta HTTP 200 su TLS. Verificate firma, estensioni, impronta e corrispondenza della chiave nella copia finale. Nessuna prova da un browser sulla LAN. |
+| L2TP | Servizio mantenuto su indicazione del responsabile. Nessuna sessione PPP o traffico in ingresso rilevato nel campione iniziale. Il campione non dimostra inutilizzo. Nessun test di accesso esterno. Configurazione e firewall invariati. |
+| Backup | Copie RMS delle 23:26 e 23:36, con archivi locali cifrati verificati. Su 192 percorsi distinti differiscono soltanto certificato, chiave e database delle metriche. Per il ripristino recuperare insieme certificato e chiave della stessa versione, riavviare solo la WebUI e ripetere i controlli. La coppia precedente al rinnovo contiene un certificato scaduto. |
 
 ## Fase B2-A — 17 dicembre 2026
 
