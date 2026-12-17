@@ -1,7 +1,7 @@
 # Capitolo 5 – Infrastruttura di rete e accesso remoto
 
 **Codice documento:** DSG-TM-001-05  
-**Revisione:** 0.5 — audit Dual SIM del 17/12/2026
+**Revisione:** 0.6 — audit di rete e Dual SIM del 17/12/2026
 **Classificazione:** Engineering Documentation
 
 ## 5.1 Scopo
@@ -316,3 +316,7 @@ La raccomandazione preliminare prevede un pannello Poynting XPOL-2-5G V3-01 e pu
 Il [verbale di audit operativo v1.1](../operations/lte-manciano-2026-12-17/Audit-router-2026-12-17.md) documenta la commutazione manuale su SIM2 ho. (B1, eNodeB 67444, ECI 17265707), connessione dati e registrazione verificate, e il ritorno manuale alla SIM1 Iliad (B20, eNodeB 320080). L’Owner ha autorizzato l’abilitazione del SIM switching automatico. La configurazione è stata salvata e riletta: SIM1 primaria e attiva, switching automatico ON, WAN Wired con failover Mobile, RMS connesso. Il collaudo dell’intervento automatico con un guasto reale resta da effettuare.
 
 Alle 19:20 una nuova sessione ha confermato il controllo ogni 60 secondi e il rientro automatico da ho. a Iliad dopo 30 minuti, con un incremento di 30 minuti per ogni tentativo fallito. Lo [stato della verifica](../operations/lte-manciano-2026-12-17/Audit-router-2026-12-17.md) è riportato separatamente dal collaudo su guasto. Le altre ottimizzazioni restano da approvare. Il codice RUT955H7VXXX, revisione 1105, modem EC25 identifica il disegno legacy della famiglia 7V: Teltonika esclude il supporto firmware 7.x e B28 per questa variante. La versione 06.09.5 è quella indicata per il legacy. Non procedere con upgrade 7.x. Nessun altro parametro è stato modificato.
+
+## 5.22 Verifica di rete del 17 dicembre 2026
+
+Il [Pacchetto A](../operations/lte-manciano-2026-12-17/Audit-router-2026-12-17.md) documenta la copia preventiva verificata, i backup RMS giornalieri, le regole di notifica, il DDNS e le dipendenze VPN. Due inoltri WAN condividono lo stesso criterio di ingresso. La rete Guest usa la LAN e il watchdog Wget è già attivo. Gli interventi del Pacchetto B sono proposte in attesa di approvazione.
