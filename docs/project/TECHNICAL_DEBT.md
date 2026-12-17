@@ -17,6 +17,8 @@ Q2: mitigazione CSP meta parziale verificata in build, header HTTP/framing e con
 
 Q5-PDF-01 Major preesistente esteso a 31 file. Richiesti font incorporati, struttura, lingua, metadati, equivalenza e collaudo assistivo prima della chiusura. Verificare anche i quattro PDF LTE.
 
+Q5-PDF-01 resta Major. Verificare con tecnologie assistive i 27 candidati e confrontarli integralmente con i PDF storici. Restano separati i quattro allegati LTE. Nessun identificativo di conformità aggiunto agli originali.
+
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 
 C8 2 s e Skywatcher Copy 1 s, dai precedenti 3 s; esposizioni e altre impostazioni invariate. Backup preventivo privato su J: con CRC PASS e readback completo PASS: due profili conformi ai preparati, altri 15 file byte-identici. TEST attivo preservato; nessun caricamento dei profili o azionamento. **Collaudo sul cielo da effettuare**, senza precisione o risparmio temporale misurati. [Stato, backup e rollback della sola riduzione](../operations/nina-autofocus-platesolver-2026-12-08.md#aggiornamento-autorizzato-dellassestamento-8-dicembre-2026).
