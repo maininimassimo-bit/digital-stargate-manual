@@ -1,0 +1,585 @@
+{
+  "schema": "BKL046_WFC3_HELD_OUT_VISIT_MULTI_ENDPOINT_AUDIT_V1",
+  "sourceArchives": {
+    "BKL046-WFC3-PSF-trasferimento-cromatico-v1.zip": "eebd3e6b30cd8d01eb9f88ccecdc8b9706e1619a06abfe267fbb19f51587120a",
+    "BKL046-WFC3-ali-errore-spaziale-v1.zip": "e66f19a691d8abd6985dccb4e1eda77e8e12e3bbfeb64bc4d72b832ea83e7b6e"
+  },
+  "inputExposures": 44,
+  "inputPixels": 11604,
+  "evaluatedCells": 6,
+  "unsupportedCells": 3,
+  "reference": "circular",
+  "metrics": [
+    "pixelL2",
+    "absIntegrated"
+  ],
+  "tieTolerance": 1e-12,
+  "cellsWithAggregateFeasibleCandidates": [
+    "GD153/F438W",
+    "GD153/F814W",
+    "GRW70/F438W",
+    "GRW70/F814W"
+  ],
+  "cellsWithAllVisitFeasibleCandidates": [
+    "GD153/F438W",
+    "GD153/F814W",
+    "GRW70/F438W"
+  ],
+  "heldDataUsedForRetrospectiveAuditOnly": true,
+  "newTrainingOrSelectionRule": false,
+  "newlyMeasuredImages": false,
+  "nativePixInsightRun": false,
+  "scientificClosures": 0,
+  "cases": [
+    {
+      "target": "GD153",
+      "chip": 1,
+      "band": "F438W",
+      "heldVisits": [
+        "iaah11",
+        "iaah12",
+        "iaah13",
+        "iaah14"
+      ],
+      "scope": "EVALUATED",
+      "candidates": {
+        "elliptic": {
+          "aggregate": {
+            "pixelL2": 1.0,
+            "absIntegrated": 1.0
+          },
+          "visits": {
+            "iaah11": {
+              "pixelL2": 1.0,
+              "absIntegrated": 1.0
+            },
+            "iaah12": {
+              "pixelL2": 0.8759434362999461,
+              "absIntegrated": 0.884778697570174
+            },
+            "iaah13": {
+              "pixelL2": 1.0278821532359526,
+              "absIntegrated": 1.0589116588962268
+            },
+            "iaah14": {
+              "pixelL2": 1.0,
+              "absIntegrated": 1.0
+            }
+          },
+          "aggregateBothBetter": false,
+          "allVisitsBothBetter": false
+        },
+        "standard": {
+          "aggregate": {
+            "pixelL2": 0.5030510114486965,
+            "absIntegrated": 0.24289987569950042
+          },
+          "visits": {
+            "iaah11": {
+              "pixelL2": 0.49966754713452016,
+              "absIntegrated": 0.2522351435704167
+            },
+            "iaah12": {
+              "pixelL2": 0.5986405233398027,
+              "absIntegrated": 0.2919442255761007
+            },
+            "iaah13": {
+              "pixelL2": 0.46644950545181973,
+              "absIntegrated": 0.16747728255057126
+            },
+            "iaah14": {
+              "pixelL2": 0.5065014217248203,
+              "absIntegrated": 0.23341428652494023
+            }
+          },
+          "aggregateBothBetter": true,
+          "allVisitsBothBetter": true
+        },
+        "focus": {
+          "aggregate": {
+            "pixelL2": 0.34336935795973994,
+            "absIntegrated": 0.19981673887055762
+          },
+          "visits": {
+            "iaah11": {
+              "pixelL2": 0.34290647422505455,
+              "absIntegrated": 0.2513635206922105
+            },
+            "iaah12": {
+              "pixelL2": 0.3518561991475007,
+              "absIntegrated": 0.20859921174743923
+            },
+            "iaah13": {
+              "pixelL2": 0.3350371801167336,
+              "absIntegrated": 0.18050302530327633
+            },
+            "iaah14": {
+              "pixelL2": 0.3331697639568318,
+              "absIntegrated": 0.19448867874220824
+            }
+          },
+          "aggregateBothBetter": true,
+          "allVisitsBothBetter": true
+        }
+      },
+      "aggregateFeasibleModels": [
+        "standard",
+        "focus"
+      ],
+      "allVisitFeasibleModels": [
+        "standard",
+        "focus"
+      ]
+    },
+    {
+      "target": "GD153",
+      "chip": 1,
+      "band": "F606W",
+      "heldVisits": [
+        "iaah11",
+        "iaah12",
+        "iaah13",
+        "iaah14"
+      ],
+      "scope": "EVALUATED",
+      "candidates": {
+        "elliptic": {
+          "aggregate": {
+            "pixelL2": 1.028837568195858,
+            "absIntegrated": 1.1808472668565362
+          },
+          "visits": {
+            "iaah11": {
+              "pixelL2": 1.0,
+              "absIntegrated": 1.0
+            },
+            "iaah12": {
+              "pixelL2": 1.172646512658344,
+              "absIntegrated": 1.2627958725499078
+            },
+            "iaah13": {
+              "pixelL2": 0.8540968740504362,
+              "absIntegrated": 8.121490938673595
+            },
+            "iaah14": {
+              "pixelL2": 0.956011219157794,
+              "absIntegrated": 0.6861663193967189
+            }
+          },
+          "aggregateBothBetter": false,
+          "allVisitsBothBetter": false
+        },
+        "standard": {
+          "aggregate": {
+            "pixelL2": 0.6794597760050419,
+            "absIntegrated": 1.896567468513981
+          },
+          "visits": {
+            "iaah11": {
+              "pixelL2": 0.6582969102752515,
+              "absIntegrated": 8.849888084767016
+            },
+            "iaah12": {
+              "pixelL2": 0.8892764509174363,
+              "absIntegrated": 1.2640909935812896
+            },
+            "iaah13": {
+              "pixelL2": 0.6495477995051672,
+              "absIntegrated": 11.072979123947654
+            },
+            "iaah14": {
+              "pixelL2": 0.6195281789150859,
+              "absIntegrated": 1.004615091382508
+            }
+          },
+          "aggregateBothBetter": false,
+          "allVisitsBothBetter": false
+        },
+        "focus": {
+          "aggregate": {
+            "pixelL2": 0.5835717541182596,
+            "absIntegrated": 1.6928362761829594
+          },
+          "visits": {
+            "iaah11": {
+              "pixelL2": 0.6232604105064933,
+              "absIntegrated": 8.083600528580307
+            },
+            "iaah12": {
+              "pixelL2": 0.5665008966050501,
+              "absIntegrated": 0.9341805758581024
+            },
+            "iaah13": {
+              "pixelL2": 0.707565575425847,
+              "absIntegrated": 9.522697419678414
+            },
+            "iaah14": {
+              "pixelL2": 0.4653627527086421,
+              "absIntegrated": 1.1264932349503807
+            }
+          },
+          "aggregateBothBetter": false,
+          "allVisitsBothBetter": false
+        }
+      },
+      "aggregateFeasibleModels": [],
+      "allVisitFeasibleModels": []
+    },
+    {
+      "target": "GD153",
+      "chip": 1,
+      "band": "F814W",
+      "heldVisits": [
+        "iaah11",
+        "iaah12",
+        "iaah13",
+        "iaah14"
+      ],
+      "scope": "EVALUATED",
+      "candidates": {
+        "elliptic": {
+          "aggregate": {
+            "pixelL2": 0.976315596857682,
+            "absIntegrated": 0.8475820050409988
+          },
+          "visits": {
+            "iaah11": {
+              "pixelL2": 1.1014018722487706,
+              "absIntegrated": 1.6723783547641544
+            },
+            "iaah12": {
+              "pixelL2": 0.9403406721099491,
+              "absIntegrated": 0.6644298638934849
+            },
+            "iaah13": {
+              "pixelL2": 0.9130118904904226,
+              "absIntegrated": 0.5126894452646095
+            },
+            "iaah14": {
+              "pixelL2": 0.9469920713924163,
+              "absIntegrated": 1.5120925448933986
+            }
+          },
+          "aggregateBothBetter": true,
+          "allVisitsBothBetter": false
+        },
+        "standard": {
+          "aggregate": {
+            "pixelL2": 0.9294555938109446,
+            "absIntegrated": 0.4601164304180928
+          },
+          "visits": {
+            "iaah11": {
+              "pixelL2": 0.9270208701846113,
+              "absIntegrated": 0.3752788803613795
+            },
+            "iaah12": {
+              "pixelL2": 0.9882627361719923,
+              "absIntegrated": 0.5969147598100119
+            },
+            "iaah13": {
+              "pixelL2": 0.9443033004323595,
+              "absIntegrated": 0.31876835632310585
+            },
+            "iaah14": {
+              "pixelL2": 0.7288092078882933,
+              "absIntegrated": 0.7198229968401225
+            }
+          },
+          "aggregateBothBetter": true,
+          "allVisitsBothBetter": true
+        },
+        "focus": {
+          "aggregate": {
+            "pixelL2": 0.7220763128496582,
+            "absIntegrated": 0.6193096868223837
+          },
+          "visits": {
+            "iaah11": {
+              "pixelL2": 0.8291756787250336,
+              "absIntegrated": 0.9338534514944625
+            },
+            "iaah12": {
+              "pixelL2": 0.6421066007843182,
+              "absIntegrated": 0.5794278793984392
+            },
+            "iaah13": {
+              "pixelL2": 0.5961128067767262,
+              "absIntegrated": 0.305864925443779
+            },
+            "iaah14": {
+              "pixelL2": 0.7770003205889674,
+              "absIntegrated": 1.0158525498064368
+            }
+          },
+          "aggregateBothBetter": true,
+          "allVisitsBothBetter": false
+        }
+      },
+      "aggregateFeasibleModels": [
+        "elliptic",
+        "standard",
+        "focus"
+      ],
+      "allVisitFeasibleModels": [
+        "standard"
+      ]
+    },
+    {
+      "target": "GRW70",
+      "chip": 1,
+      "band": "F438W",
+      "heldVisits": [
+        "ibbsc5",
+        "ibbsy1"
+      ],
+      "scope": "EVALUATED",
+      "candidates": {
+        "elliptic": {
+          "aggregate": {
+            "pixelL2": 1.0,
+            "absIntegrated": 1.0
+          },
+          "visits": {
+            "ibbsc5": {
+              "pixelL2": 1.0,
+              "absIntegrated": 1.0
+            },
+            "ibbsy1": {
+              "pixelL2": 1.0,
+              "absIntegrated": 1.0
+            }
+          },
+          "aggregateBothBetter": false,
+          "allVisitsBothBetter": false
+        },
+        "standard": {
+          "aggregate": {
+            "pixelL2": 0.4417814590107075,
+            "absIntegrated": 0.1868309829650916
+          },
+          "visits": {
+            "ibbsc5": {
+              "pixelL2": 0.325996926398714,
+              "absIntegrated": 0.1370686868371587
+            },
+            "ibbsy1": {
+              "pixelL2": 0.5449392473673333,
+              "absIntegrated": 0.23387722643021544
+            }
+          },
+          "aggregateBothBetter": true,
+          "allVisitsBothBetter": true
+        },
+        "focus": {
+          "aggregate": {
+            "pixelL2": 0.4043407648725378,
+            "absIntegrated": 0.22075480081662346
+          },
+          "visits": {
+            "ibbsc5": {
+              "pixelL2": 0.41633950129561886,
+              "absIntegrated": 0.25982433919801656
+            },
+            "ibbsy1": {
+              "pixelL2": 0.3936505363544764,
+              "absIntegrated": 0.18381769867737432
+            }
+          },
+          "aggregateBothBetter": true,
+          "allVisitsBothBetter": true
+        }
+      },
+      "aggregateFeasibleModels": [
+        "standard",
+        "focus"
+      ],
+      "allVisitFeasibleModels": [
+        "standard",
+        "focus"
+      ]
+    },
+    {
+      "target": "GRW70",
+      "chip": 1,
+      "band": "F606W",
+      "heldVisits": [
+        "ibbsc5",
+        "ibbsy1"
+      ],
+      "scope": "EVALUATED",
+      "candidates": {
+        "elliptic": {
+          "aggregate": {
+            "pixelL2": 1.0,
+            "absIntegrated": 1.0
+          },
+          "visits": {
+            "ibbsc5": {
+              "pixelL2": 1.0,
+              "absIntegrated": 1.0
+            },
+            "ibbsy1": {
+              "pixelL2": 1.0,
+              "absIntegrated": 1.0
+            }
+          },
+          "aggregateBothBetter": false,
+          "allVisitsBothBetter": false
+        },
+        "standard": {
+          "aggregate": {
+            "pixelL2": 0.7929094080417064,
+            "absIntegrated": 4.914632842328781
+          },
+          "visits": {
+            "ibbsc5": {
+              "pixelL2": 0.7136260372260017,
+              "absIntegrated": 3.0011017354458747
+            },
+            "ibbsy1": {
+              "pixelL2": 0.8605832520368881,
+              "absIntegrated": 12.666635911284462
+            }
+          },
+          "aggregateBothBetter": false,
+          "allVisitsBothBetter": false
+        },
+        "focus": {
+          "aggregate": {
+            "pixelL2": 0.7116310615814576,
+            "absIntegrated": 7.69150431947543
+          },
+          "visits": {
+            "ibbsc5": {
+              "pixelL2": 0.9198470593249989,
+              "absIntegrated": 6.174434285408436
+            },
+            "ibbsy1": {
+              "pixelL2": 0.5339042973984401,
+              "absIntegrated": 13.837383797267305
+            }
+          },
+          "aggregateBothBetter": false,
+          "allVisitsBothBetter": false
+        }
+      },
+      "aggregateFeasibleModels": [],
+      "allVisitFeasibleModels": []
+    },
+    {
+      "target": "GRW70",
+      "chip": 1,
+      "band": "F814W",
+      "heldVisits": [
+        "ibbsc5",
+        "ibbsy1"
+      ],
+      "scope": "EVALUATED",
+      "candidates": {
+        "elliptic": {
+          "aggregate": {
+            "pixelL2": 0.9130437050456751,
+            "absIntegrated": 0.6199262505613288
+          },
+          "visits": {
+            "ibbsc5": {
+              "pixelL2": 1.0,
+              "absIntegrated": 1.0
+            },
+            "ibbsy1": {
+              "pixelL2": 0.8550399350871103,
+              "absIntegrated": 0.6101171333361917
+            }
+          },
+          "aggregateBothBetter": true,
+          "allVisitsBothBetter": false
+        },
+        "standard": {
+          "aggregate": {
+            "pixelL2": 0.8041819819073132,
+            "absIntegrated": 0.33248547534278117
+          },
+          "visits": {
+            "ibbsc5": {
+              "pixelL2": 0.6664911324338993,
+              "absIntegrated": 6.762610061240946
+            },
+            "ibbsy1": {
+              "pixelL2": 0.8960279875639523,
+              "absIntegrated": 0.16653387797920552
+            }
+          },
+          "aggregateBothBetter": true,
+          "allVisitsBothBetter": false
+        },
+        "focus": {
+          "aggregate": {
+            "pixelL2": 0.7687382286129986,
+            "absIntegrated": 0.7051498196700737
+          },
+          "visits": {
+            "ibbsc5": {
+              "pixelL2": 0.8965121808371767,
+              "absIntegrated": 21.185275418020325
+            },
+            "ibbsy1": {
+              "pixelL2": 0.6835072406160878,
+              "absIntegrated": 0.1765893677145158
+            }
+          },
+          "aggregateBothBetter": true,
+          "allVisitsBothBetter": false
+        }
+      },
+      "aggregateFeasibleModels": [
+        "elliptic",
+        "standard",
+        "focus"
+      ],
+      "allVisitFeasibleModels": []
+    },
+    {
+      "target": "GRW70",
+      "chip": 2,
+      "band": "F438W",
+      "heldVisits": [
+        "ibbsb0",
+        "ibbsc0",
+        "ibbsd5",
+        "ibbse1",
+        "ibbsj5",
+        "ibbsz1"
+      ],
+      "scope": "UNSUPPORTED"
+    },
+    {
+      "target": "GRW70",
+      "chip": 2,
+      "band": "F606W",
+      "heldVisits": [
+        "ibbsb0",
+        "ibbsc0",
+        "ibbsd5",
+        "ibbse1",
+        "ibbsj5",
+        "ibbsz1"
+      ],
+      "scope": "UNSUPPORTED"
+    },
+    {
+      "target": "GRW70",
+      "chip": 2,
+      "band": "F814W",
+      "heldVisits": [
+        "ibbsb0",
+        "ibbsc0",
+        "ibbsd5",
+        "ibbse1",
+        "ibbsj5",
+        "ibbsz1"
+      ],
+      "scope": "UNSUPPORTED"
+    }
+  ]
+}

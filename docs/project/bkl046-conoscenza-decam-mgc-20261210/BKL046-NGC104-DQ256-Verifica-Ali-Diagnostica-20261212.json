@@ -1,0 +1,203 @@
+{
+  "schema": "BKL046_NGC104_FLC_DQ256_WING_TRANSFER_V1",
+  "protocolSha256": "5da895819ba353daa2f829843f1ff6d9f12e44b3a452c081f1cb80a0ccc9137c",
+  "source": "4689641598997168000",
+  "shortReferenceAndWithheldSwap": true,
+  "inputs": [
+    {
+      "file": "jfdp02vfq_flc.fits",
+      "mode": "flc",
+      "role": "long",
+      "exptime": 150,
+      "sha256": "d794469f916caaa93bf7d2932ff6d0bf304e2a010a9be085751fff01ef3f73f5",
+      "slot": 0
+    },
+    {
+      "file": "jfdp02vdq_flc.fits",
+      "mode": "flc",
+      "role": "long",
+      "exptime": 150,
+      "sha256": "6c3f5dd67e58a93f21cc5895b9bb8a3c2a93bf05b3f7d804612d79a5326f2df1",
+      "slot": 1
+    },
+    {
+      "file": "jfdp02vwq_flc.fits",
+      "mode": "flc",
+      "role": "short",
+      "exptime": 40,
+      "sha256": "c695c491c20a853118f0297dc1ea1f9ef43dad1274d9133218448c4ac7874540",
+      "slot": 2
+    },
+    {
+      "file": "jfdp02w3q_flc.fits",
+      "mode": "flc",
+      "role": "short",
+      "exptime": 40,
+      "sha256": "664adff65eb9b24877452735d213b3a257d70fbfb0fb0023510a5a70796f867b",
+      "slot": 3
+    }
+  ],
+  "independentField": true,
+  "summary": {
+    "sourceCount": 1,
+    "compared": 0,
+    "conditions": 8,
+    "withinFivePercent": 0
+  },
+  "results": [
+    {
+      "target": "jfdp02vfq_flc.fits",
+      "reference": "jfdp02vwq_flc.fits",
+      "withheld": "jfdp02w3q_flc.fits",
+      "annulus": [
+        16,
+        22
+      ],
+      "minimumSupport": 0.9659635831927742,
+      "support": {
+        "targetWing": 0.9659635831927742,
+        "referenceWing": 0.9686891045106917,
+        "referenceDisk": 0.9847784553942469,
+        "withheldDisk": 0.9839183874351879
+      },
+      "bothShortCoresComplete": true,
+      "minimumSkySamples": 686,
+      "status": "INSUFFICIENT_SUPPORT"
+    },
+    {
+      "target": "jfdp02vfq_flc.fits",
+      "reference": "jfdp02vwq_flc.fits",
+      "withheld": "jfdp02w3q_flc.fits",
+      "annulus": [
+        20,
+        28
+      ],
+      "minimumSupport": 0.9659635831927742,
+      "support": {
+        "targetWing": 0.9659635831927742,
+        "referenceWing": 0.9686891045106917,
+        "referenceDisk": 0.9847784553942469,
+        "withheldDisk": 0.9839183874351879
+      },
+      "bothShortCoresComplete": true,
+      "minimumSkySamples": 1157,
+      "status": "INSUFFICIENT_SUPPORT"
+    },
+    {
+      "target": "jfdp02vfq_flc.fits",
+      "reference": "jfdp02w3q_flc.fits",
+      "withheld": "jfdp02vwq_flc.fits",
+      "annulus": [
+        16,
+        22
+      ],
+      "minimumSupport": 0.9659635831927742,
+      "support": {
+        "targetWing": 0.9659635831927742,
+        "referenceWing": 0.968271237174229,
+        "referenceDisk": 0.9839183874351879,
+        "withheldDisk": 0.9847784553942469
+      },
+      "bothShortCoresComplete": true,
+      "minimumSkySamples": 686,
+      "status": "INSUFFICIENT_SUPPORT"
+    },
+    {
+      "target": "jfdp02vfq_flc.fits",
+      "reference": "jfdp02w3q_flc.fits",
+      "withheld": "jfdp02vwq_flc.fits",
+      "annulus": [
+        20,
+        28
+      ],
+      "minimumSupport": 0.9659635831927742,
+      "support": {
+        "targetWing": 0.9659635831927742,
+        "referenceWing": 0.968271237174229,
+        "referenceDisk": 0.9839183874351879,
+        "withheldDisk": 0.9847784553942469
+      },
+      "bothShortCoresComplete": true,
+      "minimumSkySamples": 1157,
+      "status": "INSUFFICIENT_SUPPORT"
+    },
+    {
+      "target": "jfdp02vdq_flc.fits",
+      "reference": "jfdp02vwq_flc.fits",
+      "withheld": "jfdp02w3q_flc.fits",
+      "annulus": [
+        16,
+        22
+      ],
+      "minimumSupport": 0.9408368328493015,
+      "support": {
+        "targetWing": 0.9408368328493015,
+        "referenceWing": 0.942438381320538,
+        "referenceDisk": 0.9847784553942469,
+        "withheldDisk": 0.9839183874351879
+      },
+      "bothShortCoresComplete": true,
+      "minimumSkySamples": 686,
+      "status": "INSUFFICIENT_SUPPORT"
+    },
+    {
+      "target": "jfdp02vdq_flc.fits",
+      "reference": "jfdp02vwq_flc.fits",
+      "withheld": "jfdp02w3q_flc.fits",
+      "annulus": [
+        20,
+        28
+      ],
+      "minimumSupport": 0.9408368328493015,
+      "support": {
+        "targetWing": 0.9408368328493015,
+        "referenceWing": 0.942438381320538,
+        "referenceDisk": 0.9847784553942469,
+        "withheldDisk": 0.9839183874351879
+      },
+      "bothShortCoresComplete": true,
+      "minimumSkySamples": 1157,
+      "status": "INSUFFICIENT_SUPPORT"
+    },
+    {
+      "target": "jfdp02vdq_flc.fits",
+      "reference": "jfdp02w3q_flc.fits",
+      "withheld": "jfdp02vwq_flc.fits",
+      "annulus": [
+        16,
+        22
+      ],
+      "minimumSupport": 0.9408368328493015,
+      "support": {
+        "targetWing": 0.9408368328493015,
+        "referenceWing": 0.9424829829181597,
+        "referenceDisk": 0.9839183874351879,
+        "withheldDisk": 0.9847784553942469
+      },
+      "bothShortCoresComplete": true,
+      "minimumSkySamples": 686,
+      "status": "INSUFFICIENT_SUPPORT"
+    },
+    {
+      "target": "jfdp02vdq_flc.fits",
+      "reference": "jfdp02w3q_flc.fits",
+      "withheld": "jfdp02vwq_flc.fits",
+      "annulus": [
+        20,
+        28
+      ],
+      "minimumSupport": 0.9408368328493015,
+      "support": {
+        "targetWing": 0.9408368328493015,
+        "referenceWing": 0.9424829829181597,
+        "referenceDisk": 0.9839183874351879,
+        "withheldDisk": 0.9847784553942469
+      },
+      "bothShortCoresComplete": true,
+      "minimumSkySamples": 1157,
+      "status": "INSUFFICIENT_SUPPORT"
+    }
+  ],
+  "nativePixInsightRun": false,
+  "scientificClosures": 0
+}

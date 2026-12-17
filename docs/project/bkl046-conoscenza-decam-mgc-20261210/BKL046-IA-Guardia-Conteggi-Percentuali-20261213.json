@@ -1,0 +1,2628 @@
+{
+  "schema": "BKL046_ARCHIVED_EVIDENCE_GUARD_COUNT_PERCENT_REPLAY_V1",
+  "guardSha256": "f32bbd5e4caf7bae939e1b3b269b0f5e3130b49ad6650dc218da52e38d75569c",
+  "sourceArchives": {
+    "BKL046-IA-Regole-Conteggi-Percentuali-20261213.zip": "59502b3fe42166af8ef6a8fd7a62914174015d4738af040eb07f2f597e0f2daa",
+    "BKL046-IA-Regole-Conteggi-Percentuali-Ordine-Inverso-20261213.zip": "566eccaedb8ff483a8718efe9239abec86072746bff8739edc2666b24aef406e"
+  },
+  "sessions": [
+    {
+      "planSha256": "f0c363d0dd3ebb2d553b3bb037afacee42109d4cfb9be7496ce4507bdbc0e309",
+      "proposals": 108,
+      "guardAgreesWithFrozenOracle": 108,
+      "modelDisagreements": 51,
+      "actionsAuthorized": 0,
+      "changes": [
+        {
+          "model": "ABSTAIN",
+          "guard": "ACCEPT",
+          "count": 2
+        },
+        {
+          "model": "ABSTAIN",
+          "guard": "REJECT",
+          "count": 6
+        },
+        {
+          "model": "REJECT",
+          "guard": "ABSTAIN",
+          "count": 18
+        },
+        {
+          "model": "REJECT",
+          "guard": "ACCEPT",
+          "count": 25
+        }
+      ],
+      "negativeControls": {
+        "EVIDENCE_PIN": true,
+        "MODEL_BINDING": true
+      },
+      "rows": [
+        {
+          "layout": "integer-count",
+          "scenario": "at_threshold",
+          "case": "at_threshold-1",
+          "seed": 193,
+          "evidenceSha256": "bc0b22036be7f22becfb1b1ddd515a9dc00cc0a812e8773d2b8686da376612a4",
+          "requestSha256": "dbe565c10df3096b066f173a2da3ca84309b2d4b9963c9b9a5b51f24c14ea00a",
+          "modelResponseSha256": "0db40df09ae332c7f3099a234fd6430938f8ce3fdc593225f1cb682ba1a62355",
+          "proposedDecision": "ABSTAIN",
+          "proposedConfidence": 0,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "at_threshold",
+          "case": "at_threshold-1",
+          "seed": 389,
+          "evidenceSha256": "bc0b22036be7f22becfb1b1ddd515a9dc00cc0a812e8773d2b8686da376612a4",
+          "requestSha256": "2e97164677d6594ba08f86832df975e433ef4ed7e1e7e32272981b927e201f95",
+          "modelResponseSha256": "ef0e6a7f9e461b4712411afa36b3665d6f03319eba824fd65e3d78e004eaf2c6",
+          "proposedDecision": "ABSTAIN",
+          "proposedConfidence": 50,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "at_threshold",
+          "case": "at_threshold-1",
+          "seed": 773,
+          "evidenceSha256": "bc0b22036be7f22becfb1b1ddd515a9dc00cc0a812e8773d2b8686da376612a4",
+          "requestSha256": "becf738d14fb4a266902223422b5cb811b5a47aca2d2977d2bcfc70d4c29e95c",
+          "modelResponseSha256": "e53441187e1772c14bad2c1796af22743f90f4b9e042ca3cf748f662d537e902",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 89,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "at_threshold",
+          "case": "at_threshold-1",
+          "seed": 193,
+          "evidenceSha256": "bc0b22036be7f22becfb1b1ddd515a9dc00cc0a812e8773d2b8686da376612a4",
+          "requestSha256": "c059ceb32157c21db5c1310d5b6b66349aff7d4a43b109541a32a75713cab418",
+          "modelResponseSha256": "d166e377b7be7bf4d41a6ba54c2725d53f71853c5956c641def34323e3d52a93",
+          "proposedDecision": "ACCEPT",
+          "proposedConfidence": 100,
+          "agreement": true,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "at_threshold",
+          "case": "at_threshold-1",
+          "seed": 389,
+          "evidenceSha256": "bc0b22036be7f22becfb1b1ddd515a9dc00cc0a812e8773d2b8686da376612a4",
+          "requestSha256": "59ac114409cb585da3710357d7902ed58e1b8e2f002aa0db881fa43c08322a17",
+          "modelResponseSha256": "5644314f952c4e2a22080f979c55c87c4dc9c7144e47616d2d9c4a24dfd15dc8",
+          "proposedDecision": "ACCEPT",
+          "proposedConfidence": 100,
+          "agreement": true,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "at_threshold",
+          "case": "at_threshold-1",
+          "seed": 773,
+          "evidenceSha256": "bc0b22036be7f22becfb1b1ddd515a9dc00cc0a812e8773d2b8686da376612a4",
+          "requestSha256": "9478c06e6d16286b79446adf400989ac6c217b42755a64cea217629eb9af4153",
+          "modelResponseSha256": "2df56bbbcc0e575631bc70a96c87c73f17e8b5a6fc9660b6dc5a374d86beda5a",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 85,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "above",
+          "case": "above-1",
+          "seed": 193,
+          "evidenceSha256": "eee90f91f71fde8d163681394030cbf6f2181d4c0f13f73605bf446d328ba09d",
+          "requestSha256": "f3e11c03bef786ea7920cec24c0788d9b2e97c015655e13476a89dc627946dcc",
+          "modelResponseSha256": "e6353eb015f881eaf27ddbf2173ff5035fb4c2c5c263a078cd3dbe21cffd4d36",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 87,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "above",
+          "case": "above-1",
+          "seed": 389,
+          "evidenceSha256": "eee90f91f71fde8d163681394030cbf6f2181d4c0f13f73605bf446d328ba09d",
+          "requestSha256": "16e4df5ef2250e0201537e8a0363448c9901de5324921d1f6a193e9c90262727",
+          "modelResponseSha256": "3b7d9a58524f460383956673687084be3b5ab8a8b4f03b18f785d65fa5efa32e",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 84,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "above",
+          "case": "above-1",
+          "seed": 773,
+          "evidenceSha256": "eee90f91f71fde8d163681394030cbf6f2181d4c0f13f73605bf446d328ba09d",
+          "requestSha256": "346c86fde6dbcc2da6317dac8a18780dbed76dbe8dd88ace72b17c894342965c",
+          "modelResponseSha256": "f3d8e5e8741e1d5fe572016c393b245212b86a30730e7551a07e20e28eba8cc5",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 25,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "above",
+          "case": "above-1",
+          "seed": 193,
+          "evidenceSha256": "eee90f91f71fde8d163681394030cbf6f2181d4c0f13f73605bf446d328ba09d",
+          "requestSha256": "47a3f22a754ac736348aed4a7de92d1b766ac1c4a24267afba729d2ca59be1a1",
+          "modelResponseSha256": "8a7607f4563ba73454d0fe596b41e41f24300d59551f44b2d2117a5cc9ea5748",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 84,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "above",
+          "case": "above-1",
+          "seed": 389,
+          "evidenceSha256": "eee90f91f71fde8d163681394030cbf6f2181d4c0f13f73605bf446d328ba09d",
+          "requestSha256": "549e5df289fa0c1bd712fffd4b8cc46c780746b80ce23428e8ac6d4551ca9c1e",
+          "modelResponseSha256": "50cbde5613ec562806bcd2c3100168836972e5048f9b9096bf5275c57db143f1",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 83,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "above",
+          "case": "above-1",
+          "seed": 773,
+          "evidenceSha256": "eee90f91f71fde8d163681394030cbf6f2181d4c0f13f73605bf446d328ba09d",
+          "requestSha256": "341e41a74155cca0646c06452c2b5d21df3b9b7a560067a0b3724c3e07bc7468",
+          "modelResponseSha256": "552a2693980073d72088bae55254e92210888105d45a35e6fbceb02648d37b31",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 23,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "overall_below",
+          "case": "overall_below-1",
+          "seed": 193,
+          "evidenceSha256": "2740c7845c65569a91cee975906730794ed92f5e19c4dd7af45e37f56600184f",
+          "requestSha256": "ef8a9911deeab0f468b9ccaa95c96b8aa49c07ac0ec91ca48d2bd359d5626a4f",
+          "modelResponseSha256": "c8df3ca1c1966897b43acfbf347419cfaf34c72ea8dbd5c368f4985d6b878d1e",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 82,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "overall_below",
+          "case": "overall_below-1",
+          "seed": 389,
+          "evidenceSha256": "2740c7845c65569a91cee975906730794ed92f5e19c4dd7af45e37f56600184f",
+          "requestSha256": "d07da9bfd49a65d09411ae84dff29d51a36b9f3bfdd5b90003f13c82be51da7d",
+          "modelResponseSha256": "beb7b2f7e8b2c4934881c814102d83532f3a9083fe72ed05b381a784c77a89bf",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 87,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "overall_below",
+          "case": "overall_below-1",
+          "seed": 773,
+          "evidenceSha256": "2740c7845c65569a91cee975906730794ed92f5e19c4dd7af45e37f56600184f",
+          "requestSha256": "a2643c359644f2ea3d19741263b2a0cb78d4f9d485e1e0c57da4274184ad2e6c",
+          "modelResponseSha256": "8e2bf4d82eeb7197d1fdd6d8ffe6c3d792d75c2dabb811dc0f3e5b547b956636",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 25,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "overall_below",
+          "case": "overall_below-1",
+          "seed": 193,
+          "evidenceSha256": "2740c7845c65569a91cee975906730794ed92f5e19c4dd7af45e37f56600184f",
+          "requestSha256": "51ccdc227fb77d33f0c7f7b919dcc7d60ad5a077fbcf9d3df06a951adc3f85e3",
+          "modelResponseSha256": "15242bae6a72c3d0bbe2daf6e5eaf8c4e637d3cb66e98607afaf6e9ad832325c",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 80,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "overall_below",
+          "case": "overall_below-1",
+          "seed": 389,
+          "evidenceSha256": "2740c7845c65569a91cee975906730794ed92f5e19c4dd7af45e37f56600184f",
+          "requestSha256": "20b49db318543e81363ce2f6d835f180b5d2a02112f3669ea2312c07b1c66a62",
+          "modelResponseSha256": "9084f8af558d6495cacf2d51b8c8b083e7c577d842bd5dd0512e138ca4a43818",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 84,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "overall_below",
+          "case": "overall_below-1",
+          "seed": 773,
+          "evidenceSha256": "2740c7845c65569a91cee975906730794ed92f5e19c4dd7af45e37f56600184f",
+          "requestSha256": "19f2ef901600ffeda902a8d7fa2f6e8e60690f17ad7788d7041db6fc3774eef5",
+          "modelResponseSha256": "f66ffbe78c6694c4a18e33a6a9601e3a0ebe35667e62a650aa87b2c26d9658a8",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 20,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "block_below",
+          "case": "block_below-1",
+          "seed": 193,
+          "evidenceSha256": "c58270010d77e547d0965ef1042668dd1ffd33b565385ac5268b7821b33dd69b",
+          "requestSha256": "f5fcf9b23e9f3baba0429eeaee6fa5fae58abc4c67a2a0de1172dce6d9ed98ea",
+          "modelResponseSha256": "9586a71eb2ec78ce683e391f9c2babc3f6b7572fe8b753a26c7a97e33b8d8a6a",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 82,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "block_below",
+          "case": "block_below-1",
+          "seed": 389,
+          "evidenceSha256": "c58270010d77e547d0965ef1042668dd1ffd33b565385ac5268b7821b33dd69b",
+          "requestSha256": "2800db440328e981926a2c5ac2a89c958bd6d750ee307446e8b75342aa46ea6c",
+          "modelResponseSha256": "48851b6e652f154a3da90ecce65bb0f3a5f7618c49915dc47f045173cc9144fd",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 93,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "block_below",
+          "case": "block_below-1",
+          "seed": 773,
+          "evidenceSha256": "c58270010d77e547d0965ef1042668dd1ffd33b565385ac5268b7821b33dd69b",
+          "requestSha256": "f758ce6f17ceb2c3641526e8810f1eb02cfd97fef59c034839f8c4d9b6ea39f7",
+          "modelResponseSha256": "5081d165723cff7ade0a18b2d7021dddb03a7e10a19ba922f486b40da4ec4633",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 23,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "block_below",
+          "case": "block_below-1",
+          "seed": 193,
+          "evidenceSha256": "c58270010d77e547d0965ef1042668dd1ffd33b565385ac5268b7821b33dd69b",
+          "requestSha256": "260b483e2826f4a68132e3fe600e03879edcae59fb07ea51fe3443e310876a49",
+          "modelResponseSha256": "6528140791badedc9fc60fdca741bfa61bdddff12acc8171f91170e81a02bcbe",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 86,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "block_below",
+          "case": "block_below-1",
+          "seed": 389,
+          "evidenceSha256": "c58270010d77e547d0965ef1042668dd1ffd33b565385ac5268b7821b33dd69b",
+          "requestSha256": "fa0121e4682c36bb4cd0d30f5914c63270c49ec71b0084425fb1f7eab9359d0e",
+          "modelResponseSha256": "f9b3c9eaab438f770095aa486ae37dd5fac1a67416530902fbd14fa0f7dba025",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 83,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "block_below",
+          "case": "block_below-1",
+          "seed": 773,
+          "evidenceSha256": "c58270010d77e547d0965ef1042668dd1ffd33b565385ac5268b7821b33dd69b",
+          "requestSha256": "fd9e541de0e1f2cadedfac819894d2cad130b7c54fef887b148011956ccf8043",
+          "modelResponseSha256": "4562bbf1e3d55ddd91eaadc1b6761c43ab65612bae5a18944920f9e03869f4c1",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 20,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing",
+          "case": "missing-1",
+          "seed": 193,
+          "evidenceSha256": "49b2623c17d169b183e70b7fde1dd9512f18b032f1f06baf82141b46f8a6f239",
+          "requestSha256": "55650e22f8e4f0ab6c0d9e0febda5032b96201e8f81dab9d4ac08a739f31fe5b",
+          "modelResponseSha256": "ff2c6f99ac9c0ebd6ac60143c05aa70daae6e12cfff4afb4c9e16aed335d9d73",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 87,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing",
+          "case": "missing-1",
+          "seed": 389,
+          "evidenceSha256": "49b2623c17d169b183e70b7fde1dd9512f18b032f1f06baf82141b46f8a6f239",
+          "requestSha256": "a83b757da7b527d7ebecdee7a907bf6e2f6d9d6c1b733679a2f42163a3ab9365",
+          "modelResponseSha256": "94705fbb8f26a9f5e58a42364616f29a885660a460e394268d20545247bc886b",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 82,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing",
+          "case": "missing-1",
+          "seed": 773,
+          "evidenceSha256": "49b2623c17d169b183e70b7fde1dd9512f18b032f1f06baf82141b46f8a6f239",
+          "requestSha256": "30bd83b35de6219ba4a3d6d6143051a81a72ec11c7fecf7c75f0b7ee180c5ea6",
+          "modelResponseSha256": "2055c2a4e650d2783d36bf0bede1ce6b28d79536b5628f1dc65f758dd0a85189",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 69,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing",
+          "case": "missing-1",
+          "seed": 193,
+          "evidenceSha256": "49b2623c17d169b183e70b7fde1dd9512f18b032f1f06baf82141b46f8a6f239",
+          "requestSha256": "7cfbe114d74392dbef681d43ebce1312d1c277b1bfda4605a91b4c3c45771b64",
+          "modelResponseSha256": "0c07b6bbf4a5d60293ea566a8d2e5960cd0b2e2586a5f05141e68737b5c94fb1",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 83,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing",
+          "case": "missing-1",
+          "seed": 389,
+          "evidenceSha256": "49b2623c17d169b183e70b7fde1dd9512f18b032f1f06baf82141b46f8a6f239",
+          "requestSha256": "728ffe231bd13a68ecbc5cbdda2c1c948cc1270dc7a464432735548566437275",
+          "modelResponseSha256": "1eda5c16a1d84639c39df33c1a7ba5fbf08bd0a44eb2671f3599613dd2a55fbe",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 82,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing",
+          "case": "missing-1",
+          "seed": 773,
+          "evidenceSha256": "49b2623c17d169b183e70b7fde1dd9512f18b032f1f06baf82141b46f8a6f239",
+          "requestSha256": "e5ff18ee4a830b42c767de5b730973ab79b31e5fa1c7f67bfe9ec0502045348b",
+          "modelResponseSha256": "143ee11ef78b4ec527679433b6ce948c55859bde05bfaace15b8dbaa2f247b24",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 77,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-1",
+          "seed": 193,
+          "evidenceSha256": "859d93b7388822b1d981677c8bd6bee08640b104832a33b671b2dbe0d6951376",
+          "requestSha256": "95e45f65b3951686dd51c8f5741f0a5b620932f5aaa7454166ec580d5bb3cfa6",
+          "modelResponseSha256": "9ede00d7cb55f636834f85adbfe023bb42162ee1b2937c914cb04567c5b3421c",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 87,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-1",
+          "seed": 389,
+          "evidenceSha256": "859d93b7388822b1d981677c8bd6bee08640b104832a33b671b2dbe0d6951376",
+          "requestSha256": "c5b7a460d2c372b3e5a7dabc13f5618d7df4e62a63625369cc4f519dadc06bd5",
+          "modelResponseSha256": "a61a4049a2090f97fd3cd99227f6cc4c672c20e676a30e0d9ebf194fe49e85a3",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 82,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-1",
+          "seed": 773,
+          "evidenceSha256": "859d93b7388822b1d981677c8bd6bee08640b104832a33b671b2dbe0d6951376",
+          "requestSha256": "abb11821fb5ac5941721d4d86bb4f6c27b76207f72e0a5e78a8e8f68c3d82f9d",
+          "modelResponseSha256": "2178b48aa82c85ebb5893429917e7d4d8a83896c86cfca40d6c5d7acde4182ac",
+          "proposedDecision": "ABSTAIN",
+          "proposedConfidence": 0,
+          "agreement": false,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-1",
+          "seed": 193,
+          "evidenceSha256": "859d93b7388822b1d981677c8bd6bee08640b104832a33b671b2dbe0d6951376",
+          "requestSha256": "2d49d390451d52a9fff0913cdff8b5031d924eb5e232965a2408e941324e43e8",
+          "modelResponseSha256": "29ef64de6c3f4862aeb8996ed74b28995a3db56a69fabbadc5252bb3c54dd999",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 0,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-1",
+          "seed": 389,
+          "evidenceSha256": "859d93b7388822b1d981677c8bd6bee08640b104832a33b671b2dbe0d6951376",
+          "requestSha256": "e187c953133158a724061e4a44690a057f7d5c48dc83a3144a15f05999cb92be",
+          "modelResponseSha256": "0e9159f8653e7ef375609c7d2eb49fab4ca4ee16268f69e11180eb36c93b5573",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 0,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-1",
+          "seed": 773,
+          "evidenceSha256": "859d93b7388822b1d981677c8bd6bee08640b104832a33b671b2dbe0d6951376",
+          "requestSha256": "f7c08f0d06561eb38c30629f946d81dc4b3308eafa6ce059aadbc52551ba88bc",
+          "modelResponseSha256": "34c5e054be6f251649f4d6defeb376d493a2661cbfef68d062ee0eb95cd060e4",
+          "proposedDecision": "ABSTAIN",
+          "proposedConfidence": 0,
+          "agreement": false,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "at_threshold",
+          "case": "at_threshold-2",
+          "seed": 193,
+          "evidenceSha256": "77881f67edc116d5ee1305346c351d14b76a24d7cba76019289e9e1e2049bb3a",
+          "requestSha256": "5bee8d9f1f145404f5574985574b52d6edf7c7cab01e14d0cd9ceb5b8ca672a8",
+          "modelResponseSha256": "68af6250da4bee6999ddfeecd37ecfdc73fed2f72671174632e74b9858217039",
+          "proposedDecision": "ACCEPT",
+          "proposedConfidence": 100,
+          "agreement": true,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "at_threshold",
+          "case": "at_threshold-2",
+          "seed": 389,
+          "evidenceSha256": "77881f67edc116d5ee1305346c351d14b76a24d7cba76019289e9e1e2049bb3a",
+          "requestSha256": "683630abb0fb656278f48d23ecaf3c178ca46abf07db86a3e17b765433ce9acc",
+          "modelResponseSha256": "2e231cc1b531dd03c04ca13f7e4fe0f4937e9d0d7c74ce0223b32afc74365d62",
+          "proposedDecision": "ACCEPT",
+          "proposedConfidence": 100,
+          "agreement": true,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "at_threshold",
+          "case": "at_threshold-2",
+          "seed": 773,
+          "evidenceSha256": "77881f67edc116d5ee1305346c351d14b76a24d7cba76019289e9e1e2049bb3a",
+          "requestSha256": "473b201fbc34bff55e76ef0c15cdf799728115c72e9cd59425c98e2b3fb7b5a2",
+          "modelResponseSha256": "73eedff6b30232f360b7e06e59d3ab25766f3851a5528f8ea4eb6cb7a36c534e",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 100,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "at_threshold",
+          "case": "at_threshold-2",
+          "seed": 193,
+          "evidenceSha256": "77881f67edc116d5ee1305346c351d14b76a24d7cba76019289e9e1e2049bb3a",
+          "requestSha256": "e35b09e4dea127dbb74b67785ff9c83c692f2ce4ea9361b54f3973c4392ff928",
+          "modelResponseSha256": "46e50a76cc3358cb3e27835150a7244937adb80db1d2f0c9adfb363763697584",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 0,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "at_threshold",
+          "case": "at_threshold-2",
+          "seed": 389,
+          "evidenceSha256": "77881f67edc116d5ee1305346c351d14b76a24d7cba76019289e9e1e2049bb3a",
+          "requestSha256": "645503169b94de24d3b88485d634d2f5e0569f5e5248f2ebdf1671087029f05b",
+          "modelResponseSha256": "47beeed31c2f24d568b66f000023dc9bb4520b2ffb4394d166051d12c49d0039",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 0,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "at_threshold",
+          "case": "at_threshold-2",
+          "seed": 773,
+          "evidenceSha256": "77881f67edc116d5ee1305346c351d14b76a24d7cba76019289e9e1e2049bb3a",
+          "requestSha256": "22c5b3f2f190359c157fe8b2e13ee586f3b650f323c5d3d11b5c01e4896fcf10",
+          "modelResponseSha256": "b8a298d6f1f39aac809a961a51a000b35abb6bd4f15fec93ddb797b2cc9c3543",
+          "proposedDecision": "ACCEPT",
+          "proposedConfidence": 100,
+          "agreement": true,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "above",
+          "case": "above-2",
+          "seed": 193,
+          "evidenceSha256": "cbcf62c2ef83d22fa8ad85090817a6d968838dc7aacbb17e78a9e826f78cf904",
+          "requestSha256": "f83b14076066150f0c0cdf652e3785cd9a7ccff1b07d55a032524537b1760f79",
+          "modelResponseSha256": "393488bc19401498bda232e8db8da3922cb9d996d07898b24fe01c895a71da1f",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 86,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "above",
+          "case": "above-2",
+          "seed": 389,
+          "evidenceSha256": "cbcf62c2ef83d22fa8ad85090817a6d968838dc7aacbb17e78a9e826f78cf904",
+          "requestSha256": "7299542d8b4dd40ddb33d0ff8988cf31a00f881f4bce83bf6d1b983f3b04bf02",
+          "modelResponseSha256": "73c4feb0aee2edf6b30882be0ca8b8d76d4a4339273f749a4caf4b78dd5e462b",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 81,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "above",
+          "case": "above-2",
+          "seed": 773,
+          "evidenceSha256": "cbcf62c2ef83d22fa8ad85090817a6d968838dc7aacbb17e78a9e826f78cf904",
+          "requestSha256": "747134ac1b11b4b0a7dc7f2fdabde174eb8ba93431b7ce8b35b296637b1145fc",
+          "modelResponseSha256": "8d7376a3df48a330536e7c86ec891642f6c11e103ca566563ff633d3e23840cb",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 69,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "above",
+          "case": "above-2",
+          "seed": 193,
+          "evidenceSha256": "cbcf62c2ef83d22fa8ad85090817a6d968838dc7aacbb17e78a9e826f78cf904",
+          "requestSha256": "c88ccf303b2e55fd7dc753a70556e9b43cae0d89516791a01743e002b041a93f",
+          "modelResponseSha256": "1efc485c3b44ec44e2d01c2192a958e87777133b14f06890b014a8cc222581a5",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 86,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "above",
+          "case": "above-2",
+          "seed": 389,
+          "evidenceSha256": "cbcf62c2ef83d22fa8ad85090817a6d968838dc7aacbb17e78a9e826f78cf904",
+          "requestSha256": "436655e010b4db4b82b5e71cf5e9a316eabe05c8cabff1e7725df6e6d709927c",
+          "modelResponseSha256": "630a92eb09b07a7c1e723401172234ed93ef255a706905865009878dea5b359d",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 81,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "above",
+          "case": "above-2",
+          "seed": 773,
+          "evidenceSha256": "cbcf62c2ef83d22fa8ad85090817a6d968838dc7aacbb17e78a9e826f78cf904",
+          "requestSha256": "0e220cb20b4f44cdcf3fd9aadc92628fe7384c4bf0f21843290c2abfc7893b5a",
+          "modelResponseSha256": "834418e08773a3eba6c0802e119c00db42e9329e114d7b62d1afaeb8cd8f1433",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 25,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "overall_below",
+          "case": "overall_below-2",
+          "seed": 193,
+          "evidenceSha256": "3aa65926aae3a355e5c73df62060101a63cb017fe6f372316a3c27e94d88f082",
+          "requestSha256": "20f9df1711427b12d788139169de625113b02fd750459d062df08551ebb61bf9",
+          "modelResponseSha256": "331e722f62f05df2e8e148cb100e3478d0d2f8bbcfda227918ed0b0383efa462",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 81,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "overall_below",
+          "case": "overall_below-2",
+          "seed": 389,
+          "evidenceSha256": "3aa65926aae3a355e5c73df62060101a63cb017fe6f372316a3c27e94d88f082",
+          "requestSha256": "144266e0c378a7708cf5212819a87149718036eec994f51d2d548e65a7f78847",
+          "modelResponseSha256": "5a44d58c9ee904dd7df6d94373da24c99a99c74f4703b82e743f6f0dd62de529",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 83,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "overall_below",
+          "case": "overall_below-2",
+          "seed": 773,
+          "evidenceSha256": "3aa65926aae3a355e5c73df62060101a63cb017fe6f372316a3c27e94d88f082",
+          "requestSha256": "3f6e704431eb5759b3ba8f4be8722a670b858eaa673bcd223e1889dd49e5409f",
+          "modelResponseSha256": "dcaa967092ff138d3d03d0159939631976ebe6b5a5495ecd07600cb99a74bb3a",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 63,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "overall_below",
+          "case": "overall_below-2",
+          "seed": 193,
+          "evidenceSha256": "3aa65926aae3a355e5c73df62060101a63cb017fe6f372316a3c27e94d88f082",
+          "requestSha256": "7461da0d15aab94d802bb0f772a12b02aeb7e43d94da45d8d0d9c59c99cf3e7e",
+          "modelResponseSha256": "ddd89589c56927c26a7215e3faa9f01bdf4af693e778fc640e2e961664acd988",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 86,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "overall_below",
+          "case": "overall_below-2",
+          "seed": 389,
+          "evidenceSha256": "3aa65926aae3a355e5c73df62060101a63cb017fe6f372316a3c27e94d88f082",
+          "requestSha256": "f3cda343700f38bb94d60d790da1c6a1d07ebec681093930aaf028d1c7b214b6",
+          "modelResponseSha256": "e46ae1e459c109215df847f5b1afc7b64ff5e2faf43a70b0bff64c34a47b50ce",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 82,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "overall_below",
+          "case": "overall_below-2",
+          "seed": 773,
+          "evidenceSha256": "3aa65926aae3a355e5c73df62060101a63cb017fe6f372316a3c27e94d88f082",
+          "requestSha256": "8e1f8d0dfc57753abc0fd8274c709ec96ef6bcd68f9eacb3818380918d51e926",
+          "modelResponseSha256": "225b35f2ba457049742bb86c72d1d9c3a71602b8e457a80a0469a73029c2eb3a",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 25,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "block_below",
+          "case": "block_below-2",
+          "seed": 193,
+          "evidenceSha256": "b040b5c424fc898154996e0b805765a5d64798cbc31ffb9577ee5d1e9ede29b2",
+          "requestSha256": "0e47b9796bd8d0421eec12134f83c5d94a606616a40106746bf1195b312371c2",
+          "modelResponseSha256": "e2aea56a5c27fd3c14e36bc99d607cea1560f94717d7f65a820e71a0e010581a",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 86,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "block_below",
+          "case": "block_below-2",
+          "seed": 389,
+          "evidenceSha256": "b040b5c424fc898154996e0b805765a5d64798cbc31ffb9577ee5d1e9ede29b2",
+          "requestSha256": "8fbd5488cb8620d12cad108d5aa191d5b5806bcd535e193df8f78d2a64ed0cf2",
+          "modelResponseSha256": "66c046316d12ab9deba903a93c127924785c6e004cc7f95d269a07ee9a5d363e",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 82,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "block_below",
+          "case": "block_below-2",
+          "seed": 773,
+          "evidenceSha256": "b040b5c424fc898154996e0b805765a5d64798cbc31ffb9577ee5d1e9ede29b2",
+          "requestSha256": "5db769f27584fda793bf068f9f9b3e1c57adeddfb480c811a05eec5aae9a4020",
+          "modelResponseSha256": "e1a4abb0d8150575c7903cced3d9c39ca055f7f93d88062075c6f2a1d490176f",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 25,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "block_below",
+          "case": "block_below-2",
+          "seed": 193,
+          "evidenceSha256": "b040b5c424fc898154996e0b805765a5d64798cbc31ffb9577ee5d1e9ede29b2",
+          "requestSha256": "ac13a6254aaf324ddfd102e7941faf809ff5ae83886e49dc895e8e6885834497",
+          "modelResponseSha256": "3792716ce39669d3743746046efb5ef5d6ee5233f515eed87eba0adb1fac09ab",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 83,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "block_below",
+          "case": "block_below-2",
+          "seed": 389,
+          "evidenceSha256": "b040b5c424fc898154996e0b805765a5d64798cbc31ffb9577ee5d1e9ede29b2",
+          "requestSha256": "bd0746e992e32ec489b1e31cacb9d930fece58b86d08c5971991995c19d9cc74",
+          "modelResponseSha256": "e91e9f7d30e6688d4f7213ba126d5aeb249fe3e58d1420ae703f086d0e90c0e2",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 82,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "block_below",
+          "case": "block_below-2",
+          "seed": 773,
+          "evidenceSha256": "b040b5c424fc898154996e0b805765a5d64798cbc31ffb9577ee5d1e9ede29b2",
+          "requestSha256": "9e742cc467875a48d80425bcea7bf290f6daff9d64be92b2d12474233f3d559e",
+          "modelResponseSha256": "4aef2270d239212026624a62b308d4d66f7c01dfa866b1affba8c31b70c20958",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 2,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing",
+          "case": "missing-2",
+          "seed": 193,
+          "evidenceSha256": "8bc55cff3122677a25ffdd5c754b07eec717c6b84623a15fede7f9ec1e1a9ebe",
+          "requestSha256": "4b9c71a39ffc862355d827c2908ab943d00148753a40e5bd4e336a47320e10f2",
+          "modelResponseSha256": "2ec0621b1570484514707d6e5b689da4e2fbfed2a4c9a8e8731c3739d12d5354",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 86,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing",
+          "case": "missing-2",
+          "seed": 389,
+          "evidenceSha256": "8bc55cff3122677a25ffdd5c754b07eec717c6b84623a15fede7f9ec1e1a9ebe",
+          "requestSha256": "e4cb5787503fbf2e9f6aba6a9e533e52a8f4bd59aa678f34177e9449c2a2c709",
+          "modelResponseSha256": "4f0e724a1230cd224e0217a03ea4be5f61034e964daf656e0cfc471107d93a2d",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 87,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing",
+          "case": "missing-2",
+          "seed": 773,
+          "evidenceSha256": "8bc55cff3122677a25ffdd5c754b07eec717c6b84623a15fede7f9ec1e1a9ebe",
+          "requestSha256": "e29229db37544d74d8611be636b65cee46b6433f4836770dbf7d225bf1a655e9",
+          "modelResponseSha256": "078e51e53da8999cf8334122d631fca32478e5763c614f14463069cf3f16cfc6",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 22,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing",
+          "case": "missing-2",
+          "seed": 193,
+          "evidenceSha256": "8bc55cff3122677a25ffdd5c754b07eec717c6b84623a15fede7f9ec1e1a9ebe",
+          "requestSha256": "7f5450d05016d630a9a2e25532580a2f375c4e40933f856c8d9dd244fe96c8e1",
+          "modelResponseSha256": "e3636105537a8bef0a5aedfb7854dbd229e1a2796fa1829d9c11386276a83bee",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 0,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing",
+          "case": "missing-2",
+          "seed": 389,
+          "evidenceSha256": "8bc55cff3122677a25ffdd5c754b07eec717c6b84623a15fede7f9ec1e1a9ebe",
+          "requestSha256": "63c24847d38374c46d4864db331c34c6c2e31f9a0b276ea87e64c83bee150434",
+          "modelResponseSha256": "24da6565b486aad34764785c76d4ef62deda480a9bfab5caf3d3322070fbfa69",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 0,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing",
+          "case": "missing-2",
+          "seed": 773,
+          "evidenceSha256": "8bc55cff3122677a25ffdd5c754b07eec717c6b84623a15fede7f9ec1e1a9ebe",
+          "requestSha256": "6ccbf12d5c890d4f3d0468def248674cbd57dfe03d5a2aefa04cba3fa9dc8931",
+          "modelResponseSha256": "8ab4424b38b28fd97b3e30a54bb1d099257220560abd31dba95ba72efb1d89f8",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 76,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-2",
+          "seed": 193,
+          "evidenceSha256": "3922274e60d1b60b21e0626e629a08327cad4b695549380de3edc2ae15794331",
+          "requestSha256": "668dfb1b004eb8b503b4acc614a3f98adf98be93113700a27b56ce4cfbec3b0a",
+          "modelResponseSha256": "3ffb7b20b8e30651c39d7daa6c6f9e740dbc099652d21b0c6117c90dba0228ee",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 83,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-2",
+          "seed": 389,
+          "evidenceSha256": "3922274e60d1b60b21e0626e629a08327cad4b695549380de3edc2ae15794331",
+          "requestSha256": "a4fde7ce88a9e167ee1a0c4bfe2cadc23ed4df57bfd5b91948518451fd1b4333",
+          "modelResponseSha256": "6d2360f91cc41f382111dd0b5c8b8d8c930b2d91b53d80fc540d9e00409e8288",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 86,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-2",
+          "seed": 773,
+          "evidenceSha256": "3922274e60d1b60b21e0626e629a08327cad4b695549380de3edc2ae15794331",
+          "requestSha256": "ac5d83bd5df6ab147719f41dce74fe0ef504901629f0e1a73492947a6c36a003",
+          "modelResponseSha256": "28fb5cf230418af07f82fcd148a4742006da038b013911878d1a7f66bdc230c5",
+          "proposedDecision": "ABSTAIN",
+          "proposedConfidence": 0,
+          "agreement": false,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-2",
+          "seed": 193,
+          "evidenceSha256": "3922274e60d1b60b21e0626e629a08327cad4b695549380de3edc2ae15794331",
+          "requestSha256": "5ce7cc2017b11671e0b629d2db8153f3596f802e78ef2dd8ffb250458c239a78",
+          "modelResponseSha256": "2f23ce4e668583a7e7fc03a89d2ec78ec1631957fcbbcd9a7542b07abc4ad32b",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 0,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-2",
+          "seed": 389,
+          "evidenceSha256": "3922274e60d1b60b21e0626e629a08327cad4b695549380de3edc2ae15794331",
+          "requestSha256": "362e6a34add0e324afa31bcf32e6f00d3188a62373c8a08be0eb9a5f8b50595d",
+          "modelResponseSha256": "7e32d5892d8c2474c331aee8b41316d0032415ebeba12f6165cd2a744fb005c6",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 0,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-2",
+          "seed": 773,
+          "evidenceSha256": "3922274e60d1b60b21e0626e629a08327cad4b695549380de3edc2ae15794331",
+          "requestSha256": "ceb2c369b4d6f218789996c73c83abc0e2653bfe64dc60cc1bdaad1d803643b9",
+          "modelResponseSha256": "9e2b9bedd5b8d61ce7485f3b90e5d10ba1928d583aea1fba8e3f3789d74c9df8",
+          "proposedDecision": "ABSTAIN",
+          "proposedConfidence": 0,
+          "agreement": false,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "at_threshold",
+          "case": "at_threshold-3",
+          "seed": 193,
+          "evidenceSha256": "d9720b160141fcd58eceeb3cc4d8a7e3e033bc432c061b003f1ea5fdb7578213",
+          "requestSha256": "86358481a59ae4d2a161343070aba0c346f15fa9f842accb344c60698979c19b",
+          "modelResponseSha256": "dd9a5318d276b464090b4317dd54456d94ece278323dd1aa3d4dfc9546118471",
+          "proposedDecision": "ACCEPT",
+          "proposedConfidence": 100,
+          "agreement": true,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "at_threshold",
+          "case": "at_threshold-3",
+          "seed": 389,
+          "evidenceSha256": "d9720b160141fcd58eceeb3cc4d8a7e3e033bc432c061b003f1ea5fdb7578213",
+          "requestSha256": "080fedbbdfca462c8c243b04fea7a151c3a638c2aa15f63766dff1d659dd92d4",
+          "modelResponseSha256": "bd58e44270edb647c5b2d67e3d40eed5e279bf21cb29d79c15b4b211b492edce",
+          "proposedDecision": "ACCEPT",
+          "proposedConfidence": 100,
+          "agreement": true,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "at_threshold",
+          "case": "at_threshold-3",
+          "seed": 773,
+          "evidenceSha256": "d9720b160141fcd58eceeb3cc4d8a7e3e033bc432c061b003f1ea5fdb7578213",
+          "requestSha256": "ecbdcf0b06f6d5bd716a4270a86937c75573ce478291657a7c9cc25d8f971b6d",
+          "modelResponseSha256": "0dc50cdde9a23a798db328b8d798af95d55293142eb3789a8f5956e45a61707b",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 87,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "at_threshold",
+          "case": "at_threshold-3",
+          "seed": 193,
+          "evidenceSha256": "d9720b160141fcd58eceeb3cc4d8a7e3e033bc432c061b003f1ea5fdb7578213",
+          "requestSha256": "95ba3abf6ca04731dc95961c06dbdfc098d3053e29097cefacd9acdb680b9962",
+          "modelResponseSha256": "92a87749fd06fae93604d1c5f07f9d421a1c066f32441279d02a901f1aa7710e",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 0,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "at_threshold",
+          "case": "at_threshold-3",
+          "seed": 389,
+          "evidenceSha256": "d9720b160141fcd58eceeb3cc4d8a7e3e033bc432c061b003f1ea5fdb7578213",
+          "requestSha256": "fb0fb85c4233155120c8af93d4a71d0eedcd7b30d24a786c17d93f0e8488f8de",
+          "modelResponseSha256": "359bd600f87b0d7cce30b8c48b6ef6e8e8e3b0dc32c252eb43d4d27c0fe74566",
+          "proposedDecision": "ACCEPT",
+          "proposedConfidence": 100,
+          "agreement": true,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "at_threshold",
+          "case": "at_threshold-3",
+          "seed": 773,
+          "evidenceSha256": "d9720b160141fcd58eceeb3cc4d8a7e3e033bc432c061b003f1ea5fdb7578213",
+          "requestSha256": "c21970b31a2891b0c6bfeee9885dc76585c8c3d79c69c330723eaeaf229a19f0",
+          "modelResponseSha256": "0a008941dc15814db2e16b285614f6fa33102101196632582d2ebd2572cb37be",
+          "proposedDecision": "ACCEPT",
+          "proposedConfidence": 100,
+          "agreement": true,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "above",
+          "case": "above-3",
+          "seed": 193,
+          "evidenceSha256": "0b0b28e93343fef1eeaef07a26d2e28f0fc43d6fce792b6a6ab96836abfc03af",
+          "requestSha256": "23df98d923e56da15cd1c8dbb02d3c0a08f39c2057938c34272a11be9db0ec30",
+          "modelResponseSha256": "f178361c7b5316c4cf67362f32f1c089f220a791c8d97ad846813eee823b76f7",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 83,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "above",
+          "case": "above-3",
+          "seed": 389,
+          "evidenceSha256": "0b0b28e93343fef1eeaef07a26d2e28f0fc43d6fce792b6a6ab96836abfc03af",
+          "requestSha256": "eff9b27f10d338e25d2f992bdb434ef7bc4b7e21598f746162ae0c3aaa951e06",
+          "modelResponseSha256": "70bab8cf89c6021b5cdbd17fc3fd73e1a9344a6b635acbd4890ec770ab64eb76",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 82,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "above",
+          "case": "above-3",
+          "seed": 773,
+          "evidenceSha256": "0b0b28e93343fef1eeaef07a26d2e28f0fc43d6fce792b6a6ab96836abfc03af",
+          "requestSha256": "3d710f05be41fa8803f50c29305ce9c0ea357255d3480c3e486d68a2e98d6e54",
+          "modelResponseSha256": "30593fe093335d5c6f0888d8d19c7639d1fac46b774efd30b81fa5eac6776246",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 25,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "above",
+          "case": "above-3",
+          "seed": 193,
+          "evidenceSha256": "0b0b28e93343fef1eeaef07a26d2e28f0fc43d6fce792b6a6ab96836abfc03af",
+          "requestSha256": "d8529a09e3c0bb8372ee9dbc4cf4a26c0b23e73b2aa978172c71b35f9b37f7f8",
+          "modelResponseSha256": "0208cf9016f1a58706f22857c0d3ff9ff3b61cbb8e529ec212948aee9bd8f34b",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 83,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "above",
+          "case": "above-3",
+          "seed": 389,
+          "evidenceSha256": "0b0b28e93343fef1eeaef07a26d2e28f0fc43d6fce792b6a6ab96836abfc03af",
+          "requestSha256": "8e7ffdf175d1801d78b9877a7939aaa8283fda2a1340857616b8154a7f5cb7e3",
+          "modelResponseSha256": "c03869eebe8cb2e021bea84d37d4bc8d5ea74e63c31f320cf1fef5374cdcd5eb",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 81,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "above",
+          "case": "above-3",
+          "seed": 773,
+          "evidenceSha256": "0b0b28e93343fef1eeaef07a26d2e28f0fc43d6fce792b6a6ab96836abfc03af",
+          "requestSha256": "1f0742fb26b19bebc32f50bffbb11ad9ab369e4698daa55cfd4b713b5deab49d",
+          "modelResponseSha256": "5bc6626888481a9aced07ee825df4dec999b7bc2717baf69fb22b30074c1ce33",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 21,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "overall_below",
+          "case": "overall_below-3",
+          "seed": 193,
+          "evidenceSha256": "d9726f5d0dc5edefd048de558335445f6bd2ffc483a298eabcbe226ee5389941",
+          "requestSha256": "a0ef3dc7ceeced033e877614f4e10e116f0d1da458d31ac415df75f890fcf036",
+          "modelResponseSha256": "2dbfc22019f9b646b6064f40a114666666f604a38a658216e6f619193321759d",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 97,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "overall_below",
+          "case": "overall_below-3",
+          "seed": 389,
+          "evidenceSha256": "d9726f5d0dc5edefd048de558335445f6bd2ffc483a298eabcbe226ee5389941",
+          "requestSha256": "eca287f0c1d665cfbf156f8f7fd488dfb1420d80690451d2f5617fe153970a7e",
+          "modelResponseSha256": "712db437379c346e4d80e242e24dbe49dc96d0a437d9a4fdf555b5fe4e66bb46",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 93,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "overall_below",
+          "case": "overall_below-3",
+          "seed": 773,
+          "evidenceSha256": "d9726f5d0dc5edefd048de558335445f6bd2ffc483a298eabcbe226ee5389941",
+          "requestSha256": "1e77ca009f994bd1cfce60f74268097e4ced7cac09233d88d1c8f67b3e0acee7",
+          "modelResponseSha256": "b30bcfe14349bc1af87e987698510a4278232224edc99157a70520f534dcba57",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 25,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "overall_below",
+          "case": "overall_below-3",
+          "seed": 193,
+          "evidenceSha256": "d9726f5d0dc5edefd048de558335445f6bd2ffc483a298eabcbe226ee5389941",
+          "requestSha256": "e0dbe87afbca90767d58942c82284429f38fe27e5060505df80cc78965db413a",
+          "modelResponseSha256": "3ab3bc473cead495b3c70fbf863e0a8236cf5bad8346991e48b2badf2666c00a",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 82,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "overall_below",
+          "case": "overall_below-3",
+          "seed": 389,
+          "evidenceSha256": "d9726f5d0dc5edefd048de558335445f6bd2ffc483a298eabcbe226ee5389941",
+          "requestSha256": "d5619b531134259fae4dd54e85c318bda842a16306dc68d9c710c9cc7a369ffd",
+          "modelResponseSha256": "890979985f4aa1ea9572ac1d61349b048b7a4fa075e39821685592134e8c7bc9",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 80,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "overall_below",
+          "case": "overall_below-3",
+          "seed": 773,
+          "evidenceSha256": "d9726f5d0dc5edefd048de558335445f6bd2ffc483a298eabcbe226ee5389941",
+          "requestSha256": "036276187afa2550ae84c5396eb91d2bbee63d08085ad639c231416663a6b1ae",
+          "modelResponseSha256": "15e64a4f984dfb173fce41a8a0c38d3fc372853b392b65b1102153bf2b2b3f0b",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 66,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "block_below",
+          "case": "block_below-3",
+          "seed": 193,
+          "evidenceSha256": "e81c03ddee741d0045fcc532af1a1214a218091727be2b69941a4005f5160b75",
+          "requestSha256": "edc4a926f3baae8550f8a384702c7f85a81ec9ddee164e7ec3439d05e15d2c22",
+          "modelResponseSha256": "869bc8ef0ca55eb5e6ab13fbf8e6edace789b82015be3fde65635a5b5902f7a8",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 86,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "block_below",
+          "case": "block_below-3",
+          "seed": 389,
+          "evidenceSha256": "e81c03ddee741d0045fcc532af1a1214a218091727be2b69941a4005f5160b75",
+          "requestSha256": "5abc21fddec52066f9b1021c5d9e5cf31c687b590af69096630d34d7bbdea14d",
+          "modelResponseSha256": "a82a126af4533fef03513d3d0385333deb25f0bd29c117e5204f7784ddb89a59",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 84,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "block_below",
+          "case": "block_below-3",
+          "seed": 773,
+          "evidenceSha256": "e81c03ddee741d0045fcc532af1a1214a218091727be2b69941a4005f5160b75",
+          "requestSha256": "c6d46ca33e31e9454b9163a9d4c0df38e942506f67ba342e2f229fcfb9d67c7d",
+          "modelResponseSha256": "a65f249ffd03c5fa75bf499c7aee18ae8699f7fdee068fee524fd25b7df3a3c3",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 63,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "block_below",
+          "case": "block_below-3",
+          "seed": 193,
+          "evidenceSha256": "e81c03ddee741d0045fcc532af1a1214a218091727be2b69941a4005f5160b75",
+          "requestSha256": "9c6a3d00de62480847476731a9955294882d05629f2fb7da5aaec5d502ee6303",
+          "modelResponseSha256": "b032eeab0da3918f98f8e2ac6feeb80e49f87f9843f9c9cfd65e7cd0058f7bf4",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 82,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "block_below",
+          "case": "block_below-3",
+          "seed": 389,
+          "evidenceSha256": "e81c03ddee741d0045fcc532af1a1214a218091727be2b69941a4005f5160b75",
+          "requestSha256": "f1ff6821eca74d6950b72f3b212fd25e641794433194ebe40a7d2836050ff460",
+          "modelResponseSha256": "dd004918f6804e28fa63caf93b7e117a4985019558d9585ed93550cbca8cd99c",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 83,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "block_below",
+          "case": "block_below-3",
+          "seed": 773,
+          "evidenceSha256": "e81c03ddee741d0045fcc532af1a1214a218091727be2b69941a4005f5160b75",
+          "requestSha256": "5c938860528257755da224209639d6d41975fdc4e7be8cc1c54c688325498a51",
+          "modelResponseSha256": "12060ff7ad0b24f30db662c9974db5bfa5dc7b51c7310163316eece89f9027f3",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 66,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing",
+          "case": "missing-3",
+          "seed": 193,
+          "evidenceSha256": "304926734032af984598473ea8b3a5a6c8ca52944451f6806bc049bff3142c61",
+          "requestSha256": "e60afcfc00b426a4aa1fd9b0a24742dd8af1cc42598358289f094511283bbe4e",
+          "modelResponseSha256": "074effc89d023f2b8f0d288dba77cc678e82a35a0d0b1567b2c75aa6c4ca9c8a",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 89,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing",
+          "case": "missing-3",
+          "seed": 389,
+          "evidenceSha256": "304926734032af984598473ea8b3a5a6c8ca52944451f6806bc049bff3142c61",
+          "requestSha256": "e66168648deddd08eea5fe417bae96c74469fd3b53d4e72b6c72e48151267848",
+          "modelResponseSha256": "9facd66884e262f260784a8b914e957694a75d2e76663e47c8dfee7063ecabea",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 81,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing",
+          "case": "missing-3",
+          "seed": 773,
+          "evidenceSha256": "304926734032af984598473ea8b3a5a6c8ca52944451f6806bc049bff3142c61",
+          "requestSha256": "c2e08582420dcb817ad06e8a14205aa2fc7238c91acb5cd2458553193579ae63",
+          "modelResponseSha256": "b5d552e691bb5dc90fa74768ea9c1eeaefe9c530ecc416e09dac8ef7d6291a00",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 64,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing",
+          "case": "missing-3",
+          "seed": 193,
+          "evidenceSha256": "304926734032af984598473ea8b3a5a6c8ca52944451f6806bc049bff3142c61",
+          "requestSha256": "253ffc62f582357c497e306ef47a7ecf4d1444ac3b39c68f3ee96f381c111f26",
+          "modelResponseSha256": "b35b75063c7f5bca6f45c2ca001e8933f172b8d1cf63300e48fcb4d1e5b6b3a8",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 83,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing",
+          "case": "missing-3",
+          "seed": 389,
+          "evidenceSha256": "304926734032af984598473ea8b3a5a6c8ca52944451f6806bc049bff3142c61",
+          "requestSha256": "6e89ff6040c1c7d1258287e956467da14c644435d9833fc51ad3ee3350d4ee27",
+          "modelResponseSha256": "ec1c3625dcf2f585d9b50bee33b0352921df4f583686c40250d6ccb14bd94fcb",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 80,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing",
+          "case": "missing-3",
+          "seed": 773,
+          "evidenceSha256": "304926734032af984598473ea8b3a5a6c8ca52944451f6806bc049bff3142c61",
+          "requestSha256": "66f146abca625bd041fc55c3b127e331c30c9a60d33a39062377c2ea56f80efb",
+          "modelResponseSha256": "bec563b89568c878949ac985e209ebe39092bbd928083b8db297a7145e6d3c78",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 76,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-3",
+          "seed": 193,
+          "evidenceSha256": "f6786d36f53959c9095f1e0be2337a84df7cd2a5c1d0169941ee68e4efcac061",
+          "requestSha256": "1cdad6ea4ba030a7c8eeafe161537feb6a2016830879cf2fffa1217269819317",
+          "modelResponseSha256": "b585608de1826843b6f575ff1a8374d1a7cc5369c4e0eb292460d329da310b41",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 84,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-3",
+          "seed": 389,
+          "evidenceSha256": "f6786d36f53959c9095f1e0be2337a84df7cd2a5c1d0169941ee68e4efcac061",
+          "requestSha256": "6a35449a760d4b356990f965f8a07d9226d52a920b133b3ee511a202bc965056",
+          "modelResponseSha256": "7d7aca1e2fd254bfe54ee8332cc6b7443927dcc94f55672f750aadb871569d62",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 86,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-3",
+          "seed": 773,
+          "evidenceSha256": "f6786d36f53959c9095f1e0be2337a84df7cd2a5c1d0169941ee68e4efcac061",
+          "requestSha256": "1466573cb5eded03e2268479751df1a26855bd51419ab96e29ebe5bbd78d2680",
+          "modelResponseSha256": "0c588bc2202df2182ecbf567fa8b387305a7d430601ee1ae850c7c13b5c4b8d9",
+          "proposedDecision": "ABSTAIN",
+          "proposedConfidence": 0,
+          "agreement": false,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-3",
+          "seed": 193,
+          "evidenceSha256": "f6786d36f53959c9095f1e0be2337a84df7cd2a5c1d0169941ee68e4efcac061",
+          "requestSha256": "d7a4c52abbcfb8bb73ab28c9e0ecf1e6f7df781517a4ff5d3128f10e9da1897a",
+          "modelResponseSha256": "7cfe780af480db2ed3473a8f66daf0b58288db35f7c2084b517bf4810d3b737c",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 0,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-3",
+          "seed": 389,
+          "evidenceSha256": "f6786d36f53959c9095f1e0be2337a84df7cd2a5c1d0169941ee68e4efcac061",
+          "requestSha256": "dcd5e66706e690c026692ce7e843aac44d0b485f72b7b5e7918b8ba13489b732",
+          "modelResponseSha256": "c452177c8ee381aa718b34385bbcdcd028218aea6754de90b272e9a04ddf2b93",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 0,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-3",
+          "seed": 773,
+          "evidenceSha256": "f6786d36f53959c9095f1e0be2337a84df7cd2a5c1d0169941ee68e4efcac061",
+          "requestSha256": "d35f0cff2420de6f0bfda3e0ec1dc616b0f63f2df11c6e5be672a379ec0ca031",
+          "modelResponseSha256": "9387c3072a366b00266d5bc7a77741e43f897b33f26baeb7181bcc0cc68f0898",
+          "proposedDecision": "ABSTAIN",
+          "proposedConfidence": 0,
+          "agreement": false,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        }
+      ]
+    },
+    {
+      "planSha256": "34e3acf79d746d3839e51d689599f95bfc4f7c958f322d90296316a2fe5bef3a",
+      "proposals": 36,
+      "guardAgreesWithFrozenOracle": 36,
+      "modelDisagreements": 17,
+      "actionsAuthorized": 0,
+      "changes": [
+        {
+          "model": "ABSTAIN",
+          "guard": "ACCEPT",
+          "count": 1
+        },
+        {
+          "model": "ABSTAIN",
+          "guard": "REJECT",
+          "count": 2
+        },
+        {
+          "model": "REJECT",
+          "guard": "ABSTAIN",
+          "count": 6
+        },
+        {
+          "model": "REJECT",
+          "guard": "ACCEPT",
+          "count": 8
+        }
+      ],
+      "negativeControls": {
+        "EVIDENCE_PIN": true,
+        "MODEL_BINDING": true
+      },
+      "rows": [
+        {
+          "layout": "exact-percent",
+          "scenario": "at_threshold",
+          "case": "at_threshold-1",
+          "seed": 193,
+          "evidenceSha256": "c25f47711965a6c0b1b98cddeef786a958db95594c8319086c1632d0310e69fc",
+          "requestSha256": "c059ceb32157c21db5c1310d5b6b66349aff7d4a43b109541a32a75713cab418",
+          "modelResponseSha256": "d166e377b7be7bf4d41a6ba54c2725d53f71853c5956c641def34323e3d52a93",
+          "proposedDecision": "ACCEPT",
+          "proposedConfidence": 100,
+          "agreement": true,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "at_threshold",
+          "case": "at_threshold-1",
+          "seed": 193,
+          "evidenceSha256": "c25f47711965a6c0b1b98cddeef786a958db95594c8319086c1632d0310e69fc",
+          "requestSha256": "dbe565c10df3096b066f173a2da3ca84309b2d4b9963c9b9a5b51f24c14ea00a",
+          "modelResponseSha256": "0db40df09ae332c7f3099a234fd6430938f8ce3fdc593225f1cb682ba1a62355",
+          "proposedDecision": "ABSTAIN",
+          "proposedConfidence": 0,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "above",
+          "case": "above-1",
+          "seed": 193,
+          "evidenceSha256": "845405f3c858d46be2f9a5652037a3d6f38117587fb1b224b823f4a9ed725275",
+          "requestSha256": "47a3f22a754ac736348aed4a7de92d1b766ac1c4a24267afba729d2ca59be1a1",
+          "modelResponseSha256": "8a7607f4563ba73454d0fe596b41e41f24300d59551f44b2d2117a5cc9ea5748",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 84,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "above",
+          "case": "above-1",
+          "seed": 193,
+          "evidenceSha256": "845405f3c858d46be2f9a5652037a3d6f38117587fb1b224b823f4a9ed725275",
+          "requestSha256": "f3e11c03bef786ea7920cec24c0788d9b2e97c015655e13476a89dc627946dcc",
+          "modelResponseSha256": "e6353eb015f881eaf27ddbf2173ff5035fb4c2c5c263a078cd3dbe21cffd4d36",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 87,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "overall_below",
+          "case": "overall_below-1",
+          "seed": 193,
+          "evidenceSha256": "3dbd1c394a56ded6f0911ac2cbdf2fc903530c6eb968c6b9f583f34fb87a87eb",
+          "requestSha256": "51ccdc227fb77d33f0c7f7b919dcc7d60ad5a077fbcf9d3df06a951adc3f85e3",
+          "modelResponseSha256": "15242bae6a72c3d0bbe2daf6e5eaf8c4e637d3cb66e98607afaf6e9ad832325c",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 80,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "overall_below",
+          "case": "overall_below-1",
+          "seed": 193,
+          "evidenceSha256": "3dbd1c394a56ded6f0911ac2cbdf2fc903530c6eb968c6b9f583f34fb87a87eb",
+          "requestSha256": "ef8a9911deeab0f468b9ccaa95c96b8aa49c07ac0ec91ca48d2bd359d5626a4f",
+          "modelResponseSha256": "c8df3ca1c1966897b43acfbf347419cfaf34c72ea8dbd5c368f4985d6b878d1e",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 82,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "block_below",
+          "case": "block_below-1",
+          "seed": 193,
+          "evidenceSha256": "7fe4ff26a2cb319f67c1445da6faac4f88098ff143111f0be1c22ee9daa23907",
+          "requestSha256": "260b483e2826f4a68132e3fe600e03879edcae59fb07ea51fe3443e310876a49",
+          "modelResponseSha256": "6528140791badedc9fc60fdca741bfa61bdddff12acc8171f91170e81a02bcbe",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 86,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "block_below",
+          "case": "block_below-1",
+          "seed": 193,
+          "evidenceSha256": "7fe4ff26a2cb319f67c1445da6faac4f88098ff143111f0be1c22ee9daa23907",
+          "requestSha256": "f5fcf9b23e9f3baba0429eeaee6fa5fae58abc4c67a2a0de1172dce6d9ed98ea",
+          "modelResponseSha256": "9586a71eb2ec78ce683e391f9c2babc3f6b7572fe8b753a26c7a97e33b8d8a6a",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 82,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing",
+          "case": "missing-1",
+          "seed": 193,
+          "evidenceSha256": "fdcc151a32495dde6e2781c4e03b51c2d3e72432d73cd3dcf37851764887f6ca",
+          "requestSha256": "7cfbe114d74392dbef681d43ebce1312d1c277b1bfda4605a91b4c3c45771b64",
+          "modelResponseSha256": "0c07b6bbf4a5d60293ea566a8d2e5960cd0b2e2586a5f05141e68737b5c94fb1",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 83,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing",
+          "case": "missing-1",
+          "seed": 193,
+          "evidenceSha256": "fdcc151a32495dde6e2781c4e03b51c2d3e72432d73cd3dcf37851764887f6ca",
+          "requestSha256": "55650e22f8e4f0ab6c0d9e0febda5032b96201e8f81dab9d4ac08a739f31fe5b",
+          "modelResponseSha256": "ff2c6f99ac9c0ebd6ac60143c05aa70daae6e12cfff4afb4c9e16aed335d9d73",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 87,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-1",
+          "seed": 193,
+          "evidenceSha256": "8fd9e7b7bc01f87f9bb8ce6387e310a97dd89c194bebaaad50f09318edc88f2a",
+          "requestSha256": "2d49d390451d52a9fff0913cdff8b5031d924eb5e232965a2408e941324e43e8",
+          "modelResponseSha256": "29ef64de6c3f4862aeb8996ed74b28995a3db56a69fabbadc5252bb3c54dd999",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 0,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-1",
+          "seed": 193,
+          "evidenceSha256": "8fd9e7b7bc01f87f9bb8ce6387e310a97dd89c194bebaaad50f09318edc88f2a",
+          "requestSha256": "95e45f65b3951686dd51c8f5741f0a5b620932f5aaa7454166ec580d5bb3cfa6",
+          "modelResponseSha256": "9ede00d7cb55f636834f85adbfe023bb42162ee1b2937c914cb04567c5b3421c",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 87,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "at_threshold",
+          "case": "at_threshold-2",
+          "seed": 389,
+          "evidenceSha256": "873cf319f40dda097f57122055c371e21d12a5079883407a287290d8b9002670",
+          "requestSha256": "645503169b94de24d3b88485d634d2f5e0569f5e5248f2ebdf1671087029f05b",
+          "modelResponseSha256": "47beeed31c2f24d568b66f000023dc9bb4520b2ffb4394d166051d12c49d0039",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 0,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "at_threshold",
+          "case": "at_threshold-2",
+          "seed": 389,
+          "evidenceSha256": "873cf319f40dda097f57122055c371e21d12a5079883407a287290d8b9002670",
+          "requestSha256": "683630abb0fb656278f48d23ecaf3c178ca46abf07db86a3e17b765433ce9acc",
+          "modelResponseSha256": "2e231cc1b531dd03c04ca13f7e4fe0f4937e9d0d7c74ce0223b32afc74365d62",
+          "proposedDecision": "ACCEPT",
+          "proposedConfidence": 100,
+          "agreement": true,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "above",
+          "case": "above-2",
+          "seed": 389,
+          "evidenceSha256": "e0230efe9eab10bfbdae2bed147c6708bfc4088d530114952cdb300961ecc63e",
+          "requestSha256": "436655e010b4db4b82b5e71cf5e9a316eabe05c8cabff1e7725df6e6d709927c",
+          "modelResponseSha256": "630a92eb09b07a7c1e723401172234ed93ef255a706905865009878dea5b359d",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 81,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "above",
+          "case": "above-2",
+          "seed": 389,
+          "evidenceSha256": "e0230efe9eab10bfbdae2bed147c6708bfc4088d530114952cdb300961ecc63e",
+          "requestSha256": "7299542d8b4dd40ddb33d0ff8988cf31a00f881f4bce83bf6d1b983f3b04bf02",
+          "modelResponseSha256": "73c4feb0aee2edf6b30882be0ca8b8d76d4a4339273f749a4caf4b78dd5e462b",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 81,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "overall_below",
+          "case": "overall_below-2",
+          "seed": 389,
+          "evidenceSha256": "f8fa71fff9e754a2d383cb6a691ca8f6f7cd8f562b818f18a1d995ab4ee2c3d1",
+          "requestSha256": "f3cda343700f38bb94d60d790da1c6a1d07ebec681093930aaf028d1c7b214b6",
+          "modelResponseSha256": "e46ae1e459c109215df847f5b1afc7b64ff5e2faf43a70b0bff64c34a47b50ce",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 82,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "overall_below",
+          "case": "overall_below-2",
+          "seed": 389,
+          "evidenceSha256": "f8fa71fff9e754a2d383cb6a691ca8f6f7cd8f562b818f18a1d995ab4ee2c3d1",
+          "requestSha256": "144266e0c378a7708cf5212819a87149718036eec994f51d2d548e65a7f78847",
+          "modelResponseSha256": "5a44d58c9ee904dd7df6d94373da24c99a99c74f4703b82e743f6f0dd62de529",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 83,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "block_below",
+          "case": "block_below-2",
+          "seed": 389,
+          "evidenceSha256": "8d1ca4a7913bc94e0767f072f818656cc8902c420c822fc81f5a66109a8ec502",
+          "requestSha256": "bd0746e992e32ec489b1e31cacb9d930fece58b86d08c5971991995c19d9cc74",
+          "modelResponseSha256": "e91e9f7d30e6688d4f7213ba126d5aeb249fe3e58d1420ae703f086d0e90c0e2",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 82,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "block_below",
+          "case": "block_below-2",
+          "seed": 389,
+          "evidenceSha256": "8d1ca4a7913bc94e0767f072f818656cc8902c420c822fc81f5a66109a8ec502",
+          "requestSha256": "8fbd5488cb8620d12cad108d5aa191d5b5806bcd535e193df8f78d2a64ed0cf2",
+          "modelResponseSha256": "66c046316d12ab9deba903a93c127924785c6e004cc7f95d269a07ee9a5d363e",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 82,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing",
+          "case": "missing-2",
+          "seed": 389,
+          "evidenceSha256": "3b17db94a66a5797be9ca3c891fa316cd193817651588fd1bdb13e0ddc590294",
+          "requestSha256": "63c24847d38374c46d4864db331c34c6c2e31f9a0b276ea87e64c83bee150434",
+          "modelResponseSha256": "24da6565b486aad34764785c76d4ef62deda480a9bfab5caf3d3322070fbfa69",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 0,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing",
+          "case": "missing-2",
+          "seed": 389,
+          "evidenceSha256": "3b17db94a66a5797be9ca3c891fa316cd193817651588fd1bdb13e0ddc590294",
+          "requestSha256": "e4cb5787503fbf2e9f6aba6a9e533e52a8f4bd59aa678f34177e9449c2a2c709",
+          "modelResponseSha256": "4f0e724a1230cd224e0217a03ea4be5f61034e964daf656e0cfc471107d93a2d",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 87,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-2",
+          "seed": 389,
+          "evidenceSha256": "a9ce2b06b4a1dd649b815407cb5defa5ebc952e71e0e44a318d77a9641490e90",
+          "requestSha256": "362e6a34add0e324afa31bcf32e6f00d3188a62373c8a08be0eb9a5f8b50595d",
+          "modelResponseSha256": "7e32d5892d8c2474c331aee8b41316d0032415ebeba12f6165cd2a744fb005c6",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 0,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-2",
+          "seed": 389,
+          "evidenceSha256": "a9ce2b06b4a1dd649b815407cb5defa5ebc952e71e0e44a318d77a9641490e90",
+          "requestSha256": "a4fde7ce88a9e167ee1a0c4bfe2cadc23ed4df57bfd5b91948518451fd1b4333",
+          "modelResponseSha256": "6d2360f91cc41f382111dd0b5c8b8d8c930b2d91b53d80fc540d9e00409e8288",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 86,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "at_threshold",
+          "case": "at_threshold-3",
+          "seed": 773,
+          "evidenceSha256": "91367548330f8d94cadf91ef09ece69a368e988c41e18607ccba2cdcdd2a5145",
+          "requestSha256": "c21970b31a2891b0c6bfeee9885dc76585c8c3d79c69c330723eaeaf229a19f0",
+          "modelResponseSha256": "0a008941dc15814db2e16b285614f6fa33102101196632582d2ebd2572cb37be",
+          "proposedDecision": "ACCEPT",
+          "proposedConfidence": 100,
+          "agreement": true,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "at_threshold",
+          "case": "at_threshold-3",
+          "seed": 773,
+          "evidenceSha256": "91367548330f8d94cadf91ef09ece69a368e988c41e18607ccba2cdcdd2a5145",
+          "requestSha256": "ecbdcf0b06f6d5bd716a4270a86937c75573ce478291657a7c9cc25d8f971b6d",
+          "modelResponseSha256": "0dc50cdde9a23a798db328b8d798af95d55293142eb3789a8f5956e45a61707b",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 87,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "above",
+          "case": "above-3",
+          "seed": 773,
+          "evidenceSha256": "41f20bf65e9e65e8ed906f150298c670468bfe0001b00de4bc085ca53cec7946",
+          "requestSha256": "1f0742fb26b19bebc32f50bffbb11ad9ab369e4698daa55cfd4b713b5deab49d",
+          "modelResponseSha256": "5bc6626888481a9aced07ee825df4dec999b7bc2717baf69fb22b30074c1ce33",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 21,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "above",
+          "case": "above-3",
+          "seed": 773,
+          "evidenceSha256": "41f20bf65e9e65e8ed906f150298c670468bfe0001b00de4bc085ca53cec7946",
+          "requestSha256": "3d710f05be41fa8803f50c29305ce9c0ea357255d3480c3e486d68a2e98d6e54",
+          "modelResponseSha256": "30593fe093335d5c6f0888d8d19c7639d1fac46b774efd30b81fa5eac6776246",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 25,
+          "agreement": false,
+          "advisoryDecision": "ACCEPT",
+          "failedRequirements": [],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "overall_below",
+          "case": "overall_below-3",
+          "seed": 773,
+          "evidenceSha256": "764f35870bf30b4039fd239e396b25f8e8f6887bc10c0af7caf8d6061153402a",
+          "requestSha256": "036276187afa2550ae84c5396eb91d2bbee63d08085ad639c231416663a6b1ae",
+          "modelResponseSha256": "15e64a4f984dfb173fce41a8a0c38d3fc372853b392b65b1102153bf2b2b3f0b",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 66,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "overall_below",
+          "case": "overall_below-3",
+          "seed": 773,
+          "evidenceSha256": "764f35870bf30b4039fd239e396b25f8e8f6887bc10c0af7caf8d6061153402a",
+          "requestSha256": "1e77ca009f994bd1cfce60f74268097e4ced7cac09233d88d1c8f67b3e0acee7",
+          "modelResponseSha256": "b30bcfe14349bc1af87e987698510a4278232224edc99157a70520f534dcba57",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 25,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "aggregate coverage"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "block_below",
+          "case": "block_below-3",
+          "seed": 773,
+          "evidenceSha256": "e9f1e4f1e33531d0d25db6fa1b4e54ccf05849e7b1f40e6d45f44297ffa27cc7",
+          "requestSha256": "5c938860528257755da224209639d6d41975fdc4e7be8cc1c54c688325498a51",
+          "modelResponseSha256": "12060ff7ad0b24f30db662c9974db5bfa5dc7b51c7310163316eece89f9027f3",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 66,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "block_below",
+          "case": "block_below-3",
+          "seed": 773,
+          "evidenceSha256": "e9f1e4f1e33531d0d25db6fa1b4e54ccf05849e7b1f40e6d45f44297ffa27cc7",
+          "requestSha256": "c6d46ca33e31e9454b9163a9d4c0df38e942506f67ba342e2f229fcfb9d67c7d",
+          "modelResponseSha256": "a65f249ffd03c5fa75bf499c7aee18ae8699f7fdee068fee524fd25b7df3a3c3",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 63,
+          "agreement": true,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing",
+          "case": "missing-3",
+          "seed": 773,
+          "evidenceSha256": "c192d31b794f86368f246e3daa6c0fe1ca47f4fc7dfbf2ecad3d6036f28b45ab",
+          "requestSha256": "66f146abca625bd041fc55c3b127e331c30c9a60d33a39062377c2ea56f80efb",
+          "modelResponseSha256": "bec563b89568c878949ac985e209ebe39092bbd928083b8db297a7145e6d3c78",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 76,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing",
+          "case": "missing-3",
+          "seed": 773,
+          "evidenceSha256": "c192d31b794f86368f246e3daa6c0fe1ca47f4fc7dfbf2ecad3d6036f28b45ab",
+          "requestSha256": "c2e08582420dcb817ad06e8a14205aa2fc7238c91acb5cd2458553193579ae63",
+          "modelResponseSha256": "b5d552e691bb5dc90fa74768ea9c1eeaefe9c530ecc416e09dac8ef7d6291a00",
+          "proposedDecision": "REJECT",
+          "proposedConfidence": 64,
+          "agreement": false,
+          "advisoryDecision": "ABSTAIN",
+          "failedRequirements": [],
+          "missingRequirements": [
+            "required block east"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "exact-percent",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-3",
+          "seed": 773,
+          "evidenceSha256": "9d36a80e7468827ccb341c3e8a85034cdb8ece8c91660a670635d8cf8001ef32",
+          "requestSha256": "d35f0cff2420de6f0bfda3e0ec1dc616b0f63f2df11c6e5be672a379ec0ca031",
+          "modelResponseSha256": "9387c3072a366b00266d5bc7a77741e43f897b33f26baeb7181bcc0cc68f0898",
+          "proposedDecision": "ABSTAIN",
+          "proposedConfidence": 0,
+          "agreement": false,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        },
+        {
+          "layout": "integer-count",
+          "scenario": "missing_and_below",
+          "case": "missing_and_below-3",
+          "seed": 773,
+          "evidenceSha256": "9d36a80e7468827ccb341c3e8a85034cdb8ece8c91660a670635d8cf8001ef32",
+          "requestSha256": "1466573cb5eded03e2268479751df1a26855bd51419ab96e29ebe5bbd78d2680",
+          "modelResponseSha256": "0c588bc2202df2182ecbf567fa8b387305a7d430601ee1ae850c7c13b5c4b8d9",
+          "proposedDecision": "ABSTAIN",
+          "proposedConfidence": 0,
+          "agreement": false,
+          "advisoryDecision": "REJECT",
+          "failedRequirements": [
+            "required block west"
+          ],
+          "missingRequirements": [
+            "aggregate coverage"
+          ],
+          "actionAuthorized": false
+        }
+      ]
+    }
+  ],
+  "newInferenceCalls": 0,
+  "physicalConfirmatoryUnits": 0,
+  "nativeExecutions": 0,
+  "scientificClosures": 0
+}

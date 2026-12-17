@@ -1,0 +1,128 @@
+{
+  "schema": "BKL046_NGC288_TO_NGC104_NATIVE_COVARIANCE_RESULT_V1",
+  "planSha256": "d266842ddb0ea7c2dab1fd6e34a9b251ab0c446f9a66d1c0fcca390ba7636320",
+  "modelSha256": "b3e981fc8851853bd0e900b25fe17c6e9e343ffed37d741c807541bc308e3fac",
+  "targetInputs": [
+    {
+      "flcSha256": "8bfd337133f6accd932ef97e3d46e9cc7ea455f6e8052567aeeffd98d1619dfc",
+      "fltSha256": "a28395b2b2e5c4ec0dc44d9c7d58099e7b9089ed1e71f550211fe622fbdc8aee",
+      "root": "j6mf01b1q"
+    },
+    {
+      "flcSha256": "2e5fbc11d68319d4fa8dd6a6ced985332aebef1576b5be07ec9535635bb0b7ce",
+      "fltSha256": "00b5594bfe9da4aec7677e00210a2316119f081918495e91f3a6ce60b652936f",
+      "root": "j6mf95l4q"
+    }
+  ],
+  "targetModelTuning": false,
+  "summary": [
+    {
+      "root": "j6mf01b1q",
+      "radius": 2,
+      "product": "flt",
+      "accepted": 900,
+      "rejected": 252,
+      "status": "MEASURED",
+      "diagMAD": 1.2481778186553996,
+      "fullMAD": 1.0088341724088357,
+      "shrinkMAD": 1.0977328612266484
+    },
+    {
+      "root": "j6mf01b1q",
+      "radius": 2,
+      "product": "flc",
+      "accepted": 900,
+      "rejected": 252,
+      "status": "MEASURED",
+      "diagMAD": 1.2562258491241618,
+      "fullMAD": 1.0242589827850956,
+      "shrinkMAD": 1.1108405812851851
+    },
+    {
+      "root": "j6mf01b1q",
+      "radius": 4,
+      "product": "flt",
+      "accepted": 665,
+      "rejected": 487,
+      "status": "MEASURED",
+      "diagMAD": 1.392133948684487,
+      "fullMAD": 0.8025203822248052,
+      "shrinkMAD": 0.9580180286758192
+    },
+    {
+      "root": "j6mf01b1q",
+      "radius": 4,
+      "product": "flc",
+      "accepted": 665,
+      "rejected": 487,
+      "status": "MEASURED",
+      "diagMAD": 1.3850246797120254,
+      "fullMAD": 0.8191336088047362,
+      "shrinkMAD": 0.9736524431214049
+    },
+    {
+      "root": "j6mf95l4q",
+      "radius": 2,
+      "product": "flt",
+      "accepted": 856,
+      "rejected": 296,
+      "status": "MEASURED",
+      "diagMAD": 1.3564002352121012,
+      "fullMAD": 1.0980823452660384,
+      "shrinkMAD": 1.193538980740027
+    },
+    {
+      "root": "j6mf95l4q",
+      "radius": 2,
+      "product": "flc",
+      "accepted": 856,
+      "rejected": 296,
+      "status": "MEASURED",
+      "diagMAD": 1.3469800107805976,
+      "fullMAD": 1.10404028340555,
+      "shrinkMAD": 1.1949610602079348
+    },
+    {
+      "root": "j6mf95l4q",
+      "radius": 4,
+      "product": "flt",
+      "accepted": 602,
+      "rejected": 550,
+      "status": "MEASURED",
+      "diagMAD": 1.5679881605884431,
+      "fullMAD": 0.9070013571109072,
+      "shrinkMAD": 1.0822280532688704
+    },
+    {
+      "root": "j6mf95l4q",
+      "radius": 4,
+      "product": "flc",
+      "accepted": 602,
+      "rejected": 550,
+      "status": "MEASURED",
+      "diagMAD": 1.5405906176710882,
+      "fullMAD": 0.9162300683796023,
+      "shrinkMAD": 1.0843756007547862
+    }
+  ],
+  "absoluteNoiseQualified": false,
+  "scientificClosures": 0,
+  "reportSha256": "b756eb968e570b94c33bcded28c8462e58832306703670deff66e6ee283a5016",
+  "archive": "BKL046-NGC288-NGC104-Covarianza-Esterna-20261211.zip",
+  "archiveSha256": "e99a5383db20980c11720f740c2a4e49d6850716c231ae140b4a6934126c5cad",
+  "trainingArchive": "BKL046-NGC288-Covarianza-Modello-Trasferimento-NGC104-20261211.zip",
+  "trainingArchiveSha256": "95b23470c5de8af9d6f5910a1ce79fecfefbf8538e088e8f2d9dc5cf55aa2314",
+  "archiveCopiesVerified": 2,
+  "comparison": {
+    "2": {
+      "groupCount": 4,
+      "fullCloserToOne": 4,
+      "shrinkCloserToOne": 0
+    },
+    "4": {
+      "groupCount": 4,
+      "fullCloserToOne": 1,
+      "shrinkCloserToOne": 3
+    }
+  }
+}

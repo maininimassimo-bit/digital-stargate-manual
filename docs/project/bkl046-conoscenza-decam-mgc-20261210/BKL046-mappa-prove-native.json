@@ -1,0 +1,305 @@
+{
+  "archiveSha256": "25c8059959ae253f09b30392602d553959938eec2267e8e963466a388ec628b5",
+  "reportSha256": "652e1b97e38a86127bd8f3e452a04b96087c7a6196d9c49eadfc622b03f99dfe",
+  "traceability": {
+    "schema": "BKL046_NATIVE_CLOSURE_TRACEABILITY_V1",
+    "reopeningCommit": "7e87a62e29b6abb2919d39f89ccf0c21a2bcf323",
+    "reopeningBlob": "3a7e6e308c48c15511b92a5e67c36c29d7cacc99",
+    "reopeningSha256": "0a2e49f21f4f5c602f6e286395d6b000f882458a1b3bf101f27463f0bf8b64f4",
+    "sourceFiles": {
+      "ledger": {
+        "file": "BKL046-Rendiconto-Requisiti-20261211/riscontro-integrato-conoscenza-input-fisso.json",
+        "sha256": "77292f445046d8d2a073581374c9569e787db4d18e4a6387ac8c26fb3ed51595"
+      },
+      "marsFilaments": {
+        "file": "BKL046-MARS-DECam-Piano-Filamenti-20261210/riscontro.json",
+        "sha256": "ae0c579634fb5af99e7dabb3a11f6c0f409c5f2cb7e15b80a3b88b53507dfdb8"
+      },
+      "marsPilot": {
+        "file": "BKL046-MARS-MGC-Piano-Pilota-20261210/piano.json",
+        "sha256": "a0329ebc8943be7c36f0248bb45d84f569885245339631deaa0872a2e18d241e"
+      },
+      "marsR14": {
+        "file": "BKL046-MARS-MGC-Ingresso-Composto-R14-20261211/riscontro.json",
+        "sha256": "198afe44704f33173d52360b5e4ec8038bb91351064d25f14845073c7b42d681"
+      },
+      "commonR18": {
+        "file": "BKL046-051-R18-Composto-R2-Revisione-20261211/fascicolo/soggetto-review.json",
+        "sha256": "e9aceb4a888cff4ba65bf8ebf786fa73c268f8eb602263e2861bfce14c989670"
+      },
+      "drizzleProvider": {
+        "file": "BKL046-Drizzle-Provider-Flusso-Completo-20261210/riscontro.json",
+        "sha256": "74c91d7946f03bbfd4bcee0febb1942f7545414eddfb52b80dde763ad1f46146"
+      }
+    },
+    "entryPoints": {
+      "MARS_PILOT": {
+        "sources": [
+          "marsPilot",
+          "marsR14",
+          "commonR18"
+        ],
+        "scope": "One Orion DECam r invocation; native MGC output identity and pixel equation.",
+        "stage": "REPLICA_EVIDENCE_AND_PINNED_PLAN",
+        "nextCheck": "Qualify the restricted service and obtain operational review/admission on the exact subject."
+      },
+      "MARS_FILAMENTS": {
+        "sources": [
+          "marsFilaments",
+          "marsPilot",
+          "marsR14"
+        ],
+        "scope": "Original, gradient and filament injection arms; current plan does not cover every diffuse axis.",
+        "stage": "SYNTHETIC_INGRESS_AND_SEPARATE_CANDIDATE",
+        "nextCheck": "Finish pilot; bind and review the exact differential plan and add uncovered controls."
+      },
+      "DRIZZLE": {
+        "sources": [
+          "drizzleProvider",
+          "commonR18"
+        ],
+        "scope": "Qt/provider test double and signed console; scientific input and resulting native products remain open.",
+        "stage": "WITNESS_ONLY",
+        "nextCheck": "Review the operational inspector bridge and freeze the four-pattern matched-scale native input."
+      },
+      "PSF": {
+        "sources": [],
+        "stage": "SCIENTIFIC_PLAN_REQUIRED",
+        "nextCheck": "Freeze one matched native point-source series with truth and a cross-band extension."
+      },
+      "NOISE": {
+        "sources": [],
+        "stage": "SCIENTIFIC_PLAN_REQUIRED",
+        "nextCheck": "Freeze real detector regimes and matched native apertures with covariance readback."
+      },
+      "COLOR": {
+        "sources": [],
+        "stage": "SCIENTIFIC_PLAN_REQUIRED",
+        "nextCheck": "Freeze passband/QE and spectrum comparisons with per-band PSF and background controls."
+      },
+      "SATURATION": {
+        "sources": [],
+        "stage": "SCIENTIFIC_PLAN_REQUIRED",
+        "nextCheck": "Freeze an exposure series with core DQ truth and controls across color, blend and recomposition."
+      },
+      "IA": {
+        "sources": [],
+        "stage": "CONFIRMATORY_DESIGN_REQUIRED",
+        "nextCheck": "Freeze eligible full knowledge, observed holdouts and independent gates for the three model/backend comparisons."
+      }
+    },
+    "axes": [
+      {
+        "family": "PSF_PIXEL",
+        "axis": "Well sampled through undersampled Gaussian and Moffat profiles",
+        "entryPoint": "PSF",
+        "openValidation": "Compare native fits with integrated profiles across width, including biased and refused centroids.",
+        "priorEvidenceCount": 2,
+        "closed": false
+      },
+      {
+        "family": "PSF_PIXEL",
+        "axis": "Ellipticity, orientation and subpixel phase",
+        "entryPoint": "PSF",
+        "openValidation": "Control ellipticity and orientation independently while shifting the same profile across pixel phase.",
+        "priorEvidenceCount": 4,
+        "closed": false
+      },
+      {
+        "family": "PSF_PIXEL",
+        "axis": "Spatially variable PSF and chromatic widths",
+        "entryPoint": "PSF",
+        "openValidation": "Measure held-out stars across positions and bands with dispersion by independent scene.",
+        "priorEvidenceCount": 1,
+        "closed": false
+      },
+      {
+        "family": "PSF_PIXEL",
+        "axis": "Isolated versus confused point sources",
+        "entryPoint": "PSF",
+        "openValidation": "Match isolated controls and crowded sources on the same exposure and retain identity failures.",
+        "priorEvidenceCount": 2,
+        "closed": false
+      },
+      {
+        "family": "NOISE_FLUX",
+        "axis": "Poisson-dominated, read-noise-dominated and mixed regimes",
+        "entryPoint": "NOISE",
+        "openValidation": "Use exposure/dark/flat controls that distinguish constituent noise before native photometry.",
+        "priorEvidenceCount": 1,
+        "closed": false
+      },
+      {
+        "family": "NOISE_FLUX",
+        "axis": "Spatially varying exposure/noise",
+        "entryPoint": "NOISE",
+        "openValidation": "Keep coverage and variance maps aligned to the native product and report performance by region.",
+        "priorEvidenceCount": 1,
+        "closed": false
+      },
+      {
+        "family": "NOISE_FLUX",
+        "axis": "Independent and resampled correlated noise",
+        "entryPoint": "NOISE",
+        "openValidation": "Pair unresampled and resampled data, measure aperture covariance and use exposure-level units.",
+        "priorEvidenceCount": 3,
+        "closed": false
+      },
+      {
+        "family": "DIFFUSE_BACKGROUND",
+        "axis": "Analytic low-contrast filaments and broad diffuse components",
+        "entryPoint": "MARS_FILAMENTS",
+        "openValidation": "Extend the three-arm MGC candidate with the broad component and measure both signed flux and detection.",
+        "priorEvidenceCount": 1,
+        "closed": false
+      },
+      {
+        "family": "DIFFUSE_BACKGROUND",
+        "axis": "Additive gradients and multiplicative sensitivity variation separately",
+        "entryPoint": "MARS_FILAMENTS",
+        "openValidation": "Use separate known additive and multiplicative arms with common calibration and blank controls.",
+        "priorEvidenceCount": 2,
+        "closed": false
+      },
+      {
+        "family": "DIFFUSE_BACKGROUND",
+        "axis": "Contaminated background samples and field edges",
+        "entryPoint": "MARS_FILAMENTS",
+        "openValidation": "Use controlled contamination and clipped edge support with native model and corrected-image readback.",
+        "priorEvidenceCount": 1,
+        "closed": false
+      },
+      {
+        "family": "CFA_DITHER_DRIZZLE",
+        "axis": "Four Bayer patterns",
+        "entryPoint": "DRIZZLE",
+        "openValidation": "Run all four CFA patterns on the same scene with complete and selectively missing phases.",
+        "priorEvidenceCount": 1,
+        "closed": false
+      },
+      {
+        "family": "CFA_DITHER_DRIZZLE",
+        "axis": "Subpixel dither diversity versus repeated identical offsets",
+        "entryPoint": "DRIZZLE",
+        "openValidation": "Compare distinct phases with repeated identical offsets at the same angular output scale.",
+        "priorEvidenceCount": 1,
+        "closed": false
+      },
+      {
+        "family": "CFA_DITHER_DRIZZLE",
+        "axis": "Coverage holes and varying weights",
+        "entryPoint": "DRIZZLE",
+        "openValidation": "Verify per-color support and weight maps, then measure flux only with explicit coverage denominators.",
+        "priorEvidenceCount": 2,
+        "closed": false
+      },
+      {
+        "family": "CFA_DITHER_DRIZZLE",
+        "axis": "Debayer/registration/drizzle alternatives at matched angular scale",
+        "entryPoint": "DRIZZLE",
+        "openValidation": "Compare the three processing routes with the same crop, reference scale and astrometric control.",
+        "priorEvidenceCount": 4,
+        "closed": false
+      },
+      {
+        "family": "FILTER_COLOR",
+        "axis": "Broadband response and narrowband channel mappings",
+        "entryPoint": "COLOR",
+        "openValidation": "Verify passband identities and compare calibrated broadband and narrowband controls independently.",
+        "priorEvidenceCount": 2,
+        "closed": false
+      },
+      {
+        "family": "FILTER_COLOR",
+        "axis": "Nominal versus perturbed filter/QE curves",
+        "entryPoint": "COLOR",
+        "openValidation": "Apply the frozen curve perturbations to the same spectra with one throughput normalization.",
+        "priorEvidenceCount": 1,
+        "closed": false
+      },
+      {
+        "family": "FILTER_COLOR",
+        "axis": "PSF mismatch between bands",
+        "entryPoint": "COLOR",
+        "openValidation": "Use band-matched and equal-kernel controls, including misspecified transfer kernels on held-out stars.",
+        "priorEvidenceCount": 2,
+        "closed": false
+      },
+      {
+        "family": "FILTER_COLOR",
+        "axis": "Background and stellar spectral variation",
+        "entryPoint": "COLOR",
+        "openValidation": "Keep backgrounds and stellar populations explicit and report sensitivity across independent data.",
+        "priorEvidenceCount": 1,
+        "closed": false
+      },
+      {
+        "family": "SATURATION_BLEND",
+        "axis": "Unsaturated, detector-saturated and near-limit cores",
+        "entryPoint": "SATURATION",
+        "openValidation": "Compare native short/long matched sources across independent saturation levels and trail lengths.",
+        "priorEvidenceCount": 4,
+        "closed": false
+      },
+      {
+        "family": "SATURATION_BLEND",
+        "axis": "Close pairs and extended-plus-point overlap",
+        "entryPoint": "SATURATION",
+        "openValidation": "Include real blends, isolated null controls and injected known profiles with detection and flux endpoints.",
+        "priorEvidenceCount": 2,
+        "closed": false
+      },
+      {
+        "family": "SATURATION_BLEND",
+        "axis": "Channel-dependent saturation",
+        "entryPoint": "SATURATION",
+        "openValidation": "Establish the physical per-phase limit using an exposure series before fitting flux or color.",
+        "priorEvidenceCount": 1,
+        "closed": false
+      },
+      {
+        "family": "SATURATION_BLEND",
+        "axis": "Mask transition and recomposition cases",
+        "entryPoint": "SATURATION",
+        "openValidation": "Track native masks through the transition and verify the reconstructed image with rejected cases retained.",
+        "priorEvidenceCount": 2,
+        "closed": false
+      },
+      {
+        "family": "VERSION_BACKEND",
+        "axis": "Knowledge versions on one exact input",
+        "entryPoint": "IA",
+        "openValidation": "Compare full eligible knowledge versions using identical input and retrieval, with independent held-out evidence.",
+        "priorEvidenceCount": 1,
+        "closed": false
+      },
+      {
+        "family": "VERSION_BACKEND",
+        "axis": "Model or adapter changes as separate experiments",
+        "entryPoint": "IA",
+        "openValidation": "Hold knowledge and input fixed while varying model or adapter independently, with rejection paths included.",
+        "priorEvidenceCount": 1,
+        "closed": false
+      },
+      {
+        "family": "VERSION_BACKEND",
+        "axis": "Repeated stochastic decision outcomes",
+        "entryPoint": "IA",
+        "openValidation": "Repeat the fixed cases across seeds and presentations, with paired uncertainty grouped by independent unit.",
+        "priorEvidenceCount": 1,
+        "closed": false
+      }
+    ],
+    "scientificClosures": 0,
+    "familiesOpen": 7,
+    "nextPilot": "MARS_PILOT",
+    "prerequisiteOrder": [
+      "R18 operational attestation and reviews",
+      "canonical binding and restricted-service preflight",
+      "R4 admission",
+      "native pilot acquisition and acceptance"
+    ],
+    "ownerAcceptancePending": true,
+    "priorityWhenR4IsAvailable": "BKL-051 when ready"
+  }
+}

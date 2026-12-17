@@ -1,0 +1,63 @@
+{
+  "schema": "BKL051_R4_MIXED_GENERATION_REHEARSAL_V1",
+  "authoritySha256": "0b1daae579f0b1d48b8fd190feec298a3d9cd79cda0528593f3be39453ac16f3",
+  "baselineDescriptorSha256": "ca15a1a0b92d40ec50d1831ff9cda516316e5b857691c429612cebc925f45dd8",
+  "installedCurrentSha256": "995bbf38b581eca9ea9f01b939b09f361518aa57829b82cac6f37a33d908f3d3",
+  "replicaCurrentSha256": "5a5424dd7f0ec827208178944eae2c39f358d2bc7e4d7b7acaba471413f188ff",
+  "prospectivePinChanges": [
+    {
+      "path": "K:/DigitalStarGate/pixinsight-coordination-20261114-r1/CURRENT.json",
+      "sha256": "5a5424dd7f0ec827208178944eae2c39f358d2bc7e4d7b7acaba471413f188ff",
+      "byteLength": 780
+    },
+    {
+      "path": "K:/DigitalStarGate/pixinsight-coordination-20261114-r1/MANIFEST-R4.json",
+      "sha256": "fe9257afa0407a91418e68da4dd042c0e88e195290efdcd960ab2c9771cf2efa",
+      "byteLength": 1218
+    },
+    {
+      "path": "K:/DigitalStarGate/pixinsight-coordination-20261114-r1/coordinator.py",
+      "sha256": "86dc6fa01a47b4bcb8e90a74563057ba6c4a8de7da7752d734b389e228f39bce",
+      "byteLength": 45071
+    }
+  ],
+  "results": [
+    {
+      "scenario": "baseline-policy-rejects-CURRENT.json",
+      "passed": true
+    },
+    {
+      "scenario": "baseline-policy-rejects-MANIFEST-R4.json",
+      "passed": true
+    },
+    {
+      "scenario": "baseline-policy-rejects-coordinator.py",
+      "passed": true
+    },
+    {
+      "scenario": "baseline-policy-rejects-complete-transition",
+      "passed": true
+    },
+    {
+      "scenario": "updated-policy-rejects-baseline-descriptor",
+      "passed": true
+    },
+    {
+      "scenario": "updated-pins-do-not-authorize-replica-current",
+      "passed": true
+    },
+    {
+      "scenario": "installed-generation-remains-readable",
+      "passed": true
+    }
+  ],
+  "spawnCount": 0,
+  "productionDescriptorIssued": false,
+  "canonicalAdmissionRequested": false,
+  "pixInsightStarted": false,
+  "physicalEvidence": {
+    "archive": "BKL051-R4-Generazioni-Miste-Replica-20261212.zip",
+    "sha256": "32fa3e3dd8f0409819aeaffd2725b3d51d7b45aeb5c235658f8df8674508e3a2",
+    "sourceReportSha256": "a9278f8a578d48504ff522424651d796048361646c0f1c9b59e2535400d80c31"
+  }
+}

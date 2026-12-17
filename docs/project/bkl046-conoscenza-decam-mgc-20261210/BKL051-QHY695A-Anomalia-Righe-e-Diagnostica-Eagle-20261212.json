@@ -1,0 +1,101 @@
+{
+  "schema": "DSG_BKL051_QHY695A_ROW_ANOMALY_AND_EAGLE_DIAGNOSTIC_V1",
+  "evidence": {
+    "regions": {
+      "archiveSha256": "1b406a927c43a1d127fae7703be6f77877d48a1f8f29c510b5ff58cb56ffdce7",
+      "reportSha256": "77493836f605be3abf6816d8e70cb2b6cce220511c47b0a9979d04bcf3c65915",
+      "reviewsSha256": "567ab3500bd9f04ec24f9cf59527a291b94612b702fa061cad15dcfaf8405d65"
+    },
+    "crossedPairs": {
+      "archiveSha256": "e8aa946b2286dbf9f7d99886c3154a610908a6f36e7b86c381826a92a761b1cf",
+      "reportSha256": "e605e59cb2dbc09b43436b498f900ecbcdcabc9dd8d8797d76f8f07171852222",
+      "reviewsSha256": "6ab06f39675c56afd7882c21ece59e1c51ceaece2b651f38be0cc3cecf1a3e54"
+    },
+    "eagleFixture": {
+      "archiveSha256": "4336cf942eb7e395867c0a334ad5943b895121d9146d8f461fd28f47f87c9844",
+      "reportSha256": "fb20466736644277742509cc5d609249cbac333629fa490485078dc86a4c866d",
+      "reviewsSha256": "07c4d942fb0623b29789e99d85be2200cdcdd2bb787cb305b6e306f46a56926f"
+    }
+  },
+  "decodedFirstRowBand": [
+    0,
+    540
+  ],
+  "worstFullHorizontal": {
+    "pair": "CAL-SERIES-00-PAIR-00",
+    "pixels": 5944320,
+    "observed": 0.9681864624462215,
+    "predictions": [
+      1.0,
+      0.9475434648088816,
+      0.7710528908366655
+    ],
+    "errors": [
+      0.03181353755377847,
+      -0.0206429976373399,
+      -0.19713357160955602
+    ]
+  },
+  "sequence0Comparisons": 9,
+  "otherComparisons": 36,
+  "rangeOrder": [
+    "includesSequence0",
+    "excludesSequence0"
+  ],
+  "varianceRatioRanges": {
+    "topQuarter": [
+      [
+        0.9368677958140359,
+        0.9977953907721073
+      ],
+      [
+        0.7556625575152633,
+        0.7635943699915528
+      ]
+    ],
+    "otherThreeQuarters": [
+      [
+        0.7814941008918157,
+        0.7918318326683444
+      ],
+      [
+        0.7711016589289525,
+        0.7776638063521306
+      ]
+    ],
+    "topQuarterRowMedianSubtracted": [
+      [
+        0.757302906786031,
+        0.7607587877667938
+      ],
+      [
+        0.7476607378475022,
+        0.756638356163872
+      ]
+    ]
+  },
+  "syntheticEagleDiagnostic": {
+    "syntheticFits": true,
+    "metrics": {
+      "topQuarter": 5.523382077644249,
+      "otherThreeQuarters": 1.0016395635081798,
+      "topQuarterRowMedianSubtracted": 1.0020261347924084,
+      "full": 3.1954593832161127
+    },
+    "repeatIdentical": true,
+    "rejected": [
+      "pilotPin",
+      "cameraPin",
+      "alteredFits"
+    ],
+    "actualEagleFits": false
+  },
+  "physicalSensorOrientationEstablished": false,
+  "causalMechanismEstablished": false,
+  "scienceTransferQualified": false,
+  "gainQualified": false,
+  "scientificClosures": 0,
+  "productionChanged": false,
+  "admissionRequested": false,
+  "pixInsightStarted": false
+}

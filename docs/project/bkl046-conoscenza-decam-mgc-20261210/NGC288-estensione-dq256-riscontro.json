@@ -1,0 +1,51 @@
+{
+  "schema": "BKL046_NGC288_DQ256_CORE_EXTENT_V1",
+  "referenceArchiveSha256": "bc0d82b749c917316dda7fe1984f7b48945d4e0e7cedfe35e784c16acb7be970",
+  "manifestSha256": {
+    "BKL046-NGC288-Drizzle-FLT-20261211": "2e54f774e2d599e80129b53e5a995b9e0397058461a1f87c10038142682f795c",
+    "BKL046-NGC288-Drizzle-FLT-Replica-20261211": "df00cb5cb3d58776c46b88ce2de142499df9a59af31fef40dac7dcc01f46b37f"
+  },
+  "cutoutHalfWidthPixels": 60,
+  "coreSeedRadiusPixels": 3,
+  "summary": {
+    "cases": 400,
+    "fullCutouts": 354,
+    "coreSeeded": 186,
+    "coreSeededUniqueSources": 48,
+    "disk14FlaggedWithoutCore": 0,
+    "connected": {
+      "maxRadius": 2.4547256410623444,
+      "boundaryFlaggedCases": 0,
+      "outside10": {
+        "cases": 0,
+        "uniqueSources": 0
+      },
+      "outside14": {
+        "cases": 0,
+        "uniqueSources": 0
+      }
+    },
+    "verticalBridge": {
+      "maxRadius": 2.4547256410623444,
+      "boundaryFlaggedCases": 0,
+      "outside10": {
+        "cases": 0,
+        "uniqueSources": 0
+      },
+      "outside14": {
+        "cases": 0,
+        "uniqueSources": 0
+      }
+    }
+  },
+  "limits": [
+    "Only pixels with original DQ bit 256 set are counted.",
+    "Vertical bridging tests grouping sensitivity; nearby sources may connect.",
+    "Repeated source measurements are not independent; report counts and distinct sources.",
+    "No flux restoration, contamination attribution, native PixInsight run or scientific closure."
+  ],
+  "archive": "BKL046-NGC288-Estensione-DQ256-20261211.zip",
+  "archiveSha256": "8ecebc5843f4fba15f966b606cffaac9e915fd96eabdcf7014d6d071e5430dd4",
+  "reportSha256": "34ea96494bf912f9e39bebb3aef0e82ccfa701f0a72152283ebd6066d019ecc9",
+  "scientificClosures": 0
+}

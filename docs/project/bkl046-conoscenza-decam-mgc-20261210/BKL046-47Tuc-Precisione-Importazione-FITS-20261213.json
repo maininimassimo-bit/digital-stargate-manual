@@ -1,0 +1,50 @@
+{
+  "schema": "BKL046_47TUC_FROZEN_WITNESS_SAMPLE_PRECISION_REPLAY_V1",
+  "recipeSha256": "9c09efe9b191cb892a5425e5e6b3caccae1d85cb35011a24bf6b8ea516f6f506",
+  "fitsSha256": "429c25627ef9c46780fef5543bce629ed14658d2a093b19327ceed303937787b",
+  "kernelSha256": "18746bd31a01fa157461fdc0b94fa0961108be8f0b348a766414c5d4dab70cb5",
+  "simulatedRounding": "binary64 to binary32 before rate reconstruction",
+  "toleranceElectronsPerSecond": 1e-06,
+  "evaluatedRecipes": 30,
+  "exactMaxErrorElectronsPerSecond": 2.2382300812751055e-07,
+  "roundedMaxErrorElectronsPerSecond": 118.66214557879994,
+  "roundedRejectedRecipes": 30,
+  "grouped": {
+    "12385/fixedWithDQ256": {
+      "evaluated": 4,
+      "rejected": 4,
+      "maxError": 3.326609922984062
+    },
+    "12385/trail": {
+      "evaluated": 4,
+      "rejected": 4,
+      "maxError": 3.326609922984062
+    },
+    "12385/wings": {
+      "evaluated": 4,
+      "rejected": 4,
+      "maxError": 118.66214557879994
+    },
+    "12730/fixedWithDQ256": {
+      "evaluated": 6,
+      "rejected": 6,
+      "maxError": 3.189184786383521
+    },
+    "12730/trail": {
+      "evaluated": 6,
+      "rejected": 6,
+      "maxError": 3.189184786383521
+    },
+    "12730/wings": {
+      "evaluated": 6,
+      "rejected": 6,
+      "maxError": 79.45943781434653
+    }
+  },
+  "originalKernelRejected": true,
+  "nativeExecutions": 0,
+  "scientificClosures": 0,
+  "packageSourcePins": {
+    "misura_precisione_importazione_47tuc.cjs": "fff24385c941a04f4b525c0d5bb5dcd233c11744b1a4d5d59c59c8b2f1082aa5"
+  }
+}

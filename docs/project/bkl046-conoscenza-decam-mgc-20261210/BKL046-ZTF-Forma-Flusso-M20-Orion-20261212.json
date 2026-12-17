@@ -1,0 +1,353 @@
+{
+  "schema": "BKL046_ZTF_MULTI_ENDPOINT_CROSS_FIELD_AUDIT_V1",
+  "sources": {
+    "M20": [
+      "BKL046-MARS-ZTF-M20-Copertura-Filtro-1800-20261209.zip",
+      "5536e85163be5bc8962f4d69df2d3c2ad4a06e4ddb3ed174e281424023de7787",
+      "26ec6c5390014fc6f880d97b70b4432da1de569b360bed7542c935b0afa3fc75"
+    ],
+    "Orion": [
+      "BKL046-MARS-ZTF-Orion-Trasferimento-Aperture-20261209.zip",
+      "62d893b9bbf987acd4663baf9f9898ea6ccc63166c286d7d95d229647e358bd6",
+      "884d11b2010b5d54a5998183e363de338f545682b0f2c25b116100057948348d"
+    ]
+  },
+  "endpoints": [
+    "absoluteMomentArcsec2",
+    "relativeFluxErrorRadius3",
+    "relativeFluxErrorRadius7"
+  ],
+  "results": [
+    {
+      "field": "M20",
+      "pair": [
+        "20180619292442",
+        "20180622292558"
+      ],
+      "trainingPartition": 0,
+      "heldStars": 4,
+      "trainingStars": 8,
+      "evaluated": false
+    },
+    {
+      "field": "M20",
+      "pair": [
+        "20180619292442",
+        "20180622292558"
+      ],
+      "trainingPartition": 1,
+      "heldStars": 8,
+      "trainingStars": 4,
+      "evaluated": false
+    },
+    {
+      "field": "M20",
+      "pair": [
+        "20180708267083",
+        "20180709251007"
+      ],
+      "trainingPartition": 0,
+      "heldStars": 5,
+      "evaluated": true,
+      "p90": {
+        "header": {
+          "absoluteMomentArcsec2": 1.175012051714789,
+          "relativeFluxErrorRadius3": 0.03396296522262461,
+          "relativeFluxErrorRadius7": 0.00600049415737054
+        },
+        "trainingMoments": {
+          "absoluteMomentArcsec2": 0.2595568311578017,
+          "relativeFluxErrorRadius3": 0.04013714959555359,
+          "relativeFluxErrorRadius7": 0.007729469813851653
+        },
+        "unconvolved": {
+          "absoluteMomentArcsec2": 1.2933077317578154,
+          "relativeFluxErrorRadius3": 0.03306024787375141,
+          "relativeFluxErrorRadius7": 0.008006772841022114
+        }
+      },
+      "ratiosVsUnconvolved": {
+        "header": {
+          "absoluteMomentArcsec2": 0.9085324574049802,
+          "relativeFluxErrorRadius3": 1.0273052202246167,
+          "relativeFluxErrorRadius7": 0.749427300675679
+        },
+        "trainingMoments": {
+          "absoluteMomentArcsec2": 0.20069224422328458,
+          "relativeFluxErrorRadius3": 1.2140607580689367,
+          "relativeFluxErrorRadius7": 0.9653664425510214
+        },
+        "unconvolved": {
+          "absoluteMomentArcsec2": 1.0,
+          "relativeFluxErrorRadius3": 1.0,
+          "relativeFluxErrorRadius7": 1.0
+        }
+      },
+      "strictlyImprovesAll": [],
+      "strictlyImprovesShape": [
+        "header",
+        "trainingMoments"
+      ],
+      "trainingStars": 16
+    },
+    {
+      "field": "M20",
+      "pair": [
+        "20180708267083",
+        "20180709251007"
+      ],
+      "trainingPartition": 1,
+      "heldStars": 16,
+      "evaluated": true,
+      "p90": {
+        "header": {
+          "absoluteMomentArcsec2": 1.1413632056900018,
+          "relativeFluxErrorRadius3": 0.03271376675610416,
+          "relativeFluxErrorRadius7": 0.012072937733285105
+        },
+        "trainingMoments": {
+          "absoluteMomentArcsec2": 0.29665485598329555,
+          "relativeFluxErrorRadius3": 0.03586144591052709,
+          "relativeFluxErrorRadius7": 0.009826037864525405
+        },
+        "unconvolved": {
+          "absoluteMomentArcsec2": 1.2496871665966889,
+          "relativeFluxErrorRadius3": 0.031811251364820436,
+          "relativeFluxErrorRadius7": 0.012254897614717764
+        }
+      },
+      "ratiosVsUnconvolved": {
+        "header": {
+          "absoluteMomentArcsec2": 0.913319137939386,
+          "relativeFluxErrorRadius3": 1.0283709490372892,
+          "relativeFluxErrorRadius7": 0.985152068409439
+        },
+        "trainingMoments": {
+          "absoluteMomentArcsec2": 0.2373832939256188,
+          "relativeFluxErrorRadius3": 1.127319560593762,
+          "relativeFluxErrorRadius7": 0.8018049740966118
+        },
+        "unconvolved": {
+          "absoluteMomentArcsec2": 1.0,
+          "relativeFluxErrorRadius3": 1.0,
+          "relativeFluxErrorRadius7": 1.0
+        }
+      },
+      "strictlyImprovesAll": [],
+      "strictlyImprovesShape": [
+        "header",
+        "trainingMoments"
+      ],
+      "trainingStars": 5
+    },
+    {
+      "field": "Orion",
+      "pair": [
+        "20180904517975",
+        "20181125305405"
+      ],
+      "trainingPartition": 0,
+      "heldStars": 57,
+      "evaluated": true,
+      "p90": {
+        "unconvolved": {
+          "absoluteMomentArcsec2": 0.6729571871551417,
+          "relativeFluxErrorRadius3": 0.030257423356998433,
+          "relativeFluxErrorRadius7": 0.01400282335963081
+        },
+        "header": {
+          "absoluteMomentArcsec2": 0.7149230911790844,
+          "relativeFluxErrorRadius3": 0.029987604847185607,
+          "relativeFluxErrorRadius7": 0.014109322320231587
+        },
+        "trainingMoments": {
+          "absoluteMomentArcsec2": 0.1541627068867731,
+          "relativeFluxErrorRadius3": 0.0351419622205356,
+          "relativeFluxErrorRadius7": 0.012876024535578741
+        }
+      },
+      "ratiosVsUnconvolved": {
+        "unconvolved": {
+          "absoluteMomentArcsec2": 1.0,
+          "relativeFluxErrorRadius3": 1.0,
+          "relativeFluxErrorRadius7": 1.0
+        },
+        "header": {
+          "absoluteMomentArcsec2": 1.0623604366294819,
+          "relativeFluxErrorRadius3": 0.9910825681807298,
+          "relativeFluxErrorRadius7": 1.0076055348172002
+        },
+        "trainingMoments": {
+          "absoluteMomentArcsec2": 0.22908248820178342,
+          "relativeFluxErrorRadius3": 1.1614327434925946,
+          "relativeFluxErrorRadius7": 0.9195305978578181
+        }
+      },
+      "strictlyImprovesAll": [],
+      "strictlyImprovesShape": [
+        "trainingMoments"
+      ]
+    },
+    {
+      "field": "Orion",
+      "pair": [
+        "20181228317211",
+        "20190107228704"
+      ],
+      "trainingPartition": 0,
+      "heldStars": 57,
+      "evaluated": true,
+      "p90": {
+        "unconvolved": {
+          "absoluteMomentArcsec2": 0.10506651198260479,
+          "relativeFluxErrorRadius3": 0.031014755321366747,
+          "relativeFluxErrorRadius7": 0.020011266473132647
+        },
+        "header": {
+          "absoluteMomentArcsec2": 0.18676516694582312,
+          "relativeFluxErrorRadius3": 0.03081102614460298,
+          "relativeFluxErrorRadius7": 0.01966399000527905
+        },
+        "trainingMoments": {
+          "absoluteMomentArcsec2": 0.09812301132836322,
+          "relativeFluxErrorRadius3": 0.03124589981888115,
+          "relativeFluxErrorRadius7": 0.019693355578993807
+        }
+      },
+      "ratiosVsUnconvolved": {
+        "unconvolved": {
+          "absoluteMomentArcsec2": 1.0,
+          "relativeFluxErrorRadius3": 1.0,
+          "relativeFluxErrorRadius7": 1.0
+        },
+        "header": {
+          "absoluteMomentArcsec2": 1.777589865900799,
+          "relativeFluxErrorRadius3": 0.9934312176687264,
+          "relativeFluxErrorRadius7": 0.9826459525527855
+        },
+        "trainingMoments": {
+          "absoluteMomentArcsec2": 0.9339132848020009,
+          "relativeFluxErrorRadius3": 1.0074527267785718,
+          "relativeFluxErrorRadius7": 0.9841134045880768
+        }
+      },
+      "strictlyImprovesAll": [],
+      "strictlyImprovesShape": [
+        "trainingMoments"
+      ]
+    },
+    {
+      "field": "Orion",
+      "pair": [
+        "20180904517975",
+        "20181125305405"
+      ],
+      "trainingPartition": 1,
+      "heldStars": 47,
+      "evaluated": true,
+      "p90": {
+        "unconvolved": {
+          "absoluteMomentArcsec2": 0.7212835186139264,
+          "relativeFluxErrorRadius3": 0.031019979054374747,
+          "relativeFluxErrorRadius7": 0.019001429301740334
+        },
+        "header": {
+          "absoluteMomentArcsec2": 0.7697457200504264,
+          "relativeFluxErrorRadius3": 0.030649884403685122,
+          "relativeFluxErrorRadius7": 0.01883511260341479
+        },
+        "trainingMoments": {
+          "absoluteMomentArcsec2": 0.19911061184156525,
+          "relativeFluxErrorRadius3": 0.03497302851657557,
+          "relativeFluxErrorRadius7": 0.018932974389986066
+        }
+      },
+      "ratiosVsUnconvolved": {
+        "unconvolved": {
+          "absoluteMomentArcsec2": 1.0,
+          "relativeFluxErrorRadius3": 1.0,
+          "relativeFluxErrorRadius7": 1.0
+        },
+        "header": {
+          "absoluteMomentArcsec2": 1.0671888379338388,
+          "relativeFluxErrorRadius3": 0.988069152140919,
+          "relativeFluxErrorRadius7": 0.9912471480074233
+        },
+        "trainingMoments": {
+          "absoluteMomentArcsec2": 0.276050411111835,
+          "relativeFluxErrorRadius3": 1.127435594178563,
+          "relativeFluxErrorRadius7": 0.9963973809197607
+        }
+      },
+      "strictlyImprovesAll": [],
+      "strictlyImprovesShape": [
+        "trainingMoments"
+      ]
+    },
+    {
+      "field": "Orion",
+      "pair": [
+        "20181228317211",
+        "20190107228704"
+      ],
+      "trainingPartition": 1,
+      "heldStars": 47,
+      "evaluated": true,
+      "p90": {
+        "unconvolved": {
+          "absoluteMomentArcsec2": 0.12957637979319905,
+          "relativeFluxErrorRadius3": 0.03260722112438001,
+          "relativeFluxErrorRadius7": 0.011233413359912611
+        },
+        "header": {
+          "absoluteMomentArcsec2": 0.21339507151559686,
+          "relativeFluxErrorRadius3": 0.03287054333274488,
+          "relativeFluxErrorRadius7": 0.010675710787338043
+        },
+        "trainingMoments": {
+          "absoluteMomentArcsec2": 0.12170780071941882,
+          "relativeFluxErrorRadius3": 0.03261299690975215,
+          "relativeFluxErrorRadius7": 0.011236742162067445
+        }
+      },
+      "ratiosVsUnconvolved": {
+        "unconvolved": {
+          "absoluteMomentArcsec2": 1.0,
+          "relativeFluxErrorRadius3": 1.0,
+          "relativeFluxErrorRadius7": 1.0
+        },
+        "header": {
+          "absoluteMomentArcsec2": 1.646867059074891,
+          "relativeFluxErrorRadius3": 1.0080755795582956,
+          "relativeFluxErrorRadius7": 0.9503532403993272
+        },
+        "trainingMoments": {
+          "absoluteMomentArcsec2": 0.9392745878042101,
+          "relativeFluxErrorRadius3": 1.0001771320944555,
+          "relativeFluxErrorRadius7": 1.0002963304249726
+        }
+      },
+      "strictlyImprovesAll": [],
+      "strictlyImprovesShape": [
+        "trainingMoments"
+      ]
+    }
+  ],
+  "counts": {
+    "M20": {
+      "supported": 2,
+      "withJointImprovement": 0
+    },
+    "Orion": {
+      "supported": 4,
+      "withJointImprovement": 0
+    }
+  },
+  "relativeFluxScaleFittedSeparatelyByRadius": true,
+  "pooledFields": false,
+  "independentRepeatedFolds": false,
+  "retainedFrozenSupport": true,
+  "absoluteFluxValidation": false,
+  "newNativeExecutions": 0,
+  "scientificClosures": 0
+}

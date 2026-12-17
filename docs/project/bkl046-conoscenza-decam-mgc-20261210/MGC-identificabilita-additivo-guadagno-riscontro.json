@@ -1,0 +1,898 @@
+{
+  "schema": "BKL046_DECam_COLLINEAR_ADDITIVE_GAIN_KNOWLEDGE_V1",
+  "reportSha256": "1baaa0198465388832f5d6341fa8bf4f24ce25ed2e0e31dc06315ee34fc2262a",
+  "archiveSha256": "bfebafb91695d08d9bd3cdf2ba6d65e85ea7b107f3279239428d1321e6e87b0d",
+  "exactCollinearity": [
+    {
+      "residualTemplateExposure": "728257",
+      "geometry": {
+        "observedGridValues": 402,
+        "outsideSampleHull": 5,
+        "transferredRmsAdu": 100
+      },
+      "spatialCorrelation": 1.0,
+      "targetCorrelation": 1.0,
+      "levelDesign": "oneLevelRepeated",
+      "levels": [
+        1.0,
+        1.0
+      ],
+      "rank": 1,
+      "condition": null,
+      "identifiable": false,
+      "equivalentAmplitudesAdu": [
+        [
+          100,
+          100
+        ],
+        [
+          140,
+          60
+        ]
+      ]
+    },
+    {
+      "residualTemplateExposure": "728257",
+      "geometry": {
+        "observedGridValues": 402,
+        "outsideSampleHull": 5,
+        "transferredRmsAdu": 100
+      },
+      "spatialCorrelation": 1.0,
+      "targetCorrelation": 1.0,
+      "levelDesign": "narrowPair",
+      "levels": [
+        0.99,
+        1.01
+      ],
+      "rank": 2,
+      "condition": 200.005000125,
+      "identifiable": true,
+      "conditions": {
+        "noise10-offset0.0": {
+          "noiseAdu": 10.0,
+          "illuminationScaleOffset": 0.0,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            0.4018216615490928,
+            -0.36208406265495796
+          ],
+          "p95AbsoluteErrorsAdu": [
+            85.01747576024678,
+            85.1851851362599
+          ],
+          "analyticCoefficientSigmaAdu": [
+            44.19638347761047,
+            44.19417382415921
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            45.74857451177107,
+            45.744515706358044
+          ]
+        },
+        "noise10-offset0.005": {
+          "noiseAdu": 10.0,
+          "illuminationScaleOffset": 0.005,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            0.9018195048874986,
+            -0.36204409999254494
+          ],
+          "p95AbsoluteErrorsAdu": [
+            85.51751648796136,
+            85.18515466575231
+          ],
+          "analyticCoefficientSigmaAdu": [
+            44.19638347761047,
+            44.19417382415921
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            45.74857157124858,
+            45.74451277400962
+          ]
+        },
+        "noise30-offset0.0": {
+          "noiseAdu": 30.0,
+          "illuminationScaleOffset": 0.0,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            -2.9805309045977992,
+            3.027266382990547
+          ],
+          "p95AbsoluteErrorsAdu": [
+            260.8795606289738,
+            261.6434016871303
+          ],
+          "analyticCoefficientSigmaAdu": [
+            132.5891504328314,
+            132.58252147247762
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            130.70249334086722,
+            130.7622077975796
+          ]
+        },
+        "noise30-offset0.005": {
+          "noiseAdu": 30.0,
+          "illuminationScaleOffset": 0.005,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            -2.480554779864633,
+            3.0272899790347765
+          ],
+          "p95AbsoluteErrorsAdu": [
+            261.32956299770854,
+            261.6433544431689
+          ],
+          "analyticCoefficientSigmaAdu": [
+            132.5891504328314,
+            132.58252147247762
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            130.70249501174277,
+            130.76220942876603
+          ]
+        }
+      }
+    },
+    {
+      "residualTemplateExposure": "728257",
+      "geometry": {
+        "observedGridValues": 402,
+        "outsideSampleHull": 5,
+        "transferredRmsAdu": 100
+      },
+      "spatialCorrelation": 1.0,
+      "targetCorrelation": 1.0,
+      "levelDesign": "mediumPair",
+      "levels": [
+        0.9,
+        1.1
+      ],
+      "rank": 2,
+      "condition": 20.050124999218756,
+      "identifiable": true,
+      "conditions": {
+        "noise10-offset0.0": {
+          "noiseAdu": 10.0,
+          "illuminationScaleOffset": 0.0,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            0.23026119149486135,
+            -0.32858005869653084
+          ],
+          "p95AbsoluteErrorsAdu": [
+            8.243353410491157,
+            8.372481438746489
+          ],
+          "analyticCoefficientSigmaAdu": [
+            4.441459501109966,
+            4.41941738241592
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            4.301213077688287,
+            4.26662750315923
+          ]
+        },
+        "noise10-offset0.005": {
+          "noiseAdu": 10.0,
+          "illuminationScaleOffset": 0.005,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            0.7302603137299286,
+            -0.3285734721359006
+          ],
+          "p95AbsoluteErrorsAdu": [
+            8.269223860623542,
+            8.372485676894508
+          ],
+          "analyticCoefficientSigmaAdu": [
+            4.441459501109966,
+            4.41941738241592
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            4.301212616623241,
+            4.266627092521048
+          ]
+        },
+        "noise30-offset0.0": {
+          "noiseAdu": 30.0,
+          "illuminationScaleOffset": 0.0,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            -0.539199835797092,
+            0.4227331078106715
+          ],
+          "p95AbsoluteErrorsAdu": [
+            25.088661406746617,
+            25.806027584363513
+          ],
+          "analyticCoefficientSigmaAdu": [
+            13.324378503329898,
+            13.258252147247761
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            13.209381797584786,
+            13.166144431768616
+          ]
+        },
+        "noise30-offset0.005": {
+          "noiseAdu": 30.0,
+          "illuminationScaleOffset": 0.005,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            -0.039195716616461596,
+            0.4227318718673416
+          ],
+          "p95AbsoluteErrorsAdu": [
+            25.187219757871535,
+            25.80603038833112
+          ],
+          "analyticCoefficientSigmaAdu": [
+            13.324378503329898,
+            13.258252147247761
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            13.209381976036694,
+            13.166144627154232
+          ]
+        }
+      }
+    },
+    {
+      "residualTemplateExposure": "728257",
+      "geometry": {
+        "observedGridValues": 402,
+        "outsideSampleHull": 5,
+        "transferredRmsAdu": 100
+      },
+      "spatialCorrelation": 1.0,
+      "targetCorrelation": 1.0,
+      "levelDesign": "widePair",
+      "levels": [
+        0.75,
+        1.25
+      ],
+      "rank": 2,
+      "condition": 8.12695264839553,
+      "identifiable": true,
+      "conditions": {
+        "noise10-offset0.0": {
+          "noiseAdu": 10.0,
+          "illuminationScaleOffset": 0.0,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            0.04481573590906862,
+            -0.1037432129093645
+          ],
+          "p95AbsoluteErrorsAdu": [
+            3.4637574694847046,
+            3.408875439523235
+          ],
+          "analyticCoefficientSigmaAdu": [
+            1.822172467139156,
+            1.767766952966368
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            1.85257228704413,
+            1.7860498928216728
+          ]
+        },
+        "noise10-offset0.005": {
+          "noiseAdu": 10.0,
+          "illuminationScaleOffset": 0.005,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            0.5448138420915569,
+            -0.10374464822362484
+          ],
+          "p95AbsoluteErrorsAdu": [
+            3.606545976451659,
+            3.4088769808856387
+          ],
+          "analyticCoefficientSigmaAdu": [
+            1.822172467139156,
+            1.767766952966368
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            1.852572444545403,
+            1.786050024653116
+          ]
+        },
+        "noise30-offset0.0": {
+          "noiseAdu": 30.0,
+          "illuminationScaleOffset": 0.0,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            -0.20707263729705971,
+            0.22184195395371376
+          ],
+          "p95AbsoluteErrorsAdu": [
+            10.428523174256583,
+            10.00958774104137
+          ],
+          "analyticCoefficientSigmaAdu": [
+            5.466517401417468,
+            5.303300858899104
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            5.351545952640639,
+            5.218679189350253
+          ]
+        },
+        "noise30-offset0.005": {
+          "noiseAdu": 30.0,
+          "illuminationScaleOffset": 0.005,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            0.2929283705226027,
+            0.2218410183730981
+          ],
+          "p95AbsoluteErrorsAdu": [
+            10.519161416011912,
+            10.009586258893481
+          ],
+          "analyticCoefficientSigmaAdu": [
+            5.466517401417468,
+            5.303300858899104
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            5.351546064984643,
+            5.218679300149466
+          ]
+        }
+      }
+    },
+    {
+      "residualTemplateExposure": "728257",
+      "geometry": {
+        "observedGridValues": 402,
+        "outsideSampleHull": 5,
+        "transferredRmsAdu": 100
+      },
+      "spatialCorrelation": 1.0,
+      "targetCorrelation": 1.0,
+      "levelDesign": "darkAndFlat",
+      "levels": [
+        0.0,
+        1.0
+      ],
+      "rank": 2,
+      "condition": 2.6180339887498953,
+      "identifiable": true,
+      "conditions": {
+        "noise10-offset0.0": {
+          "noiseAdu": 10.0,
+          "illuminationScaleOffset": 0.0,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            -0.030706016785345014,
+            -0.01937154547207598
+          ],
+          "p95AbsoluteErrorsAdu": [
+            1.261965800092738,
+            1.81683358824596
+          ],
+          "analyticCoefficientSigmaAdu": [
+            0.6250000000000001,
+            0.8838834764831848
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            0.6312464889212416,
+            0.9195541052491271
+          ]
+        },
+        "noise10-offset0.005": {
+          "noiseAdu": 10.0,
+          "illuminationScaleOffset": 0.005,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            0.4692937376404842,
+            -0.01937132184666268
+          ],
+          "p95AbsoluteErrorsAdu": [
+            1.600121609170891,
+            1.8168335066854844
+          ],
+          "analyticCoefficientSigmaAdu": [
+            0.6250000000000001,
+            0.8838834764831848
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            0.6312464926425254,
+            0.9195540907123334
+          ]
+        },
+        "noise30-offset0.0": {
+          "noiseAdu": 30.0,
+          "illuminationScaleOffset": 0.0,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            0.1070738559028186,
+            -0.11249267545935027
+          ],
+          "p95AbsoluteErrorsAdu": [
+            3.231567386655269,
+            5.033542564207498
+          ],
+          "analyticCoefficientSigmaAdu": [
+            1.8750000000000004,
+            2.651650429449554
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            1.7329689746466173,
+            2.553800070325271
+          ]
+        },
+        "noise30-offset0.005": {
+          "noiseAdu": 30.0,
+          "illuminationScaleOffset": 0.005,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            0.6070741346090713,
+            -0.1124925654214124
+          ],
+          "p95AbsoluteErrorsAdu": [
+            3.440241540580472,
+            5.033542090504438
+          ],
+          "analyticCoefficientSigmaAdu": [
+            1.8750000000000004,
+            2.651650429449554
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            1.732968998229094,
+            2.553800080283675
+          ]
+        }
+      }
+    },
+    {
+      "residualTemplateExposure": "819787",
+      "geometry": {
+        "observedGridValues": 402,
+        "outsideSampleHull": 5,
+        "transferredRmsAdu": 100
+      },
+      "spatialCorrelation": 1.0000000000000002,
+      "targetCorrelation": 1.0,
+      "levelDesign": "oneLevelRepeated",
+      "levels": [
+        1.0,
+        1.0
+      ],
+      "rank": 1,
+      "condition": null,
+      "identifiable": false,
+      "equivalentAmplitudesAdu": [
+        [
+          100,
+          100
+        ],
+        [
+          140,
+          60
+        ]
+      ]
+    },
+    {
+      "residualTemplateExposure": "819787",
+      "geometry": {
+        "observedGridValues": 402,
+        "outsideSampleHull": 5,
+        "transferredRmsAdu": 100
+      },
+      "spatialCorrelation": 1.0000000000000002,
+      "targetCorrelation": 1.0,
+      "levelDesign": "narrowPair",
+      "levels": [
+        0.99,
+        1.01
+      ],
+      "rank": 2,
+      "condition": 200.00500012500015,
+      "identifiable": true,
+      "conditions": {
+        "noise10-offset0.0": {
+          "noiseAdu": 10.0,
+          "illuminationScaleOffset": 0.0,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            -2.420143367090759,
+            2.4197446392411166
+          ],
+          "p95AbsoluteErrorsAdu": [
+            77.75124095121376,
+            77.4013464097313
+          ],
+          "analyticCoefficientSigmaAdu": [
+            44.1963834776105,
+            44.194173824159236
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            41.21301086610644,
+            41.235042633824925
+          ]
+        },
+        "noise10-offset0.005": {
+          "noiseAdu": 10.0,
+          "illuminationScaleOffset": 0.005,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            -1.9201609638084847,
+            2.4197199898617328
+          ],
+          "p95AbsoluteErrorsAdu": [
+            77.80309669362161,
+            77.40130961357205
+          ],
+          "analyticCoefficientSigmaAdu": [
+            44.1963834776105,
+            44.194173824159236
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            41.21301126412951,
+            41.235043015818924
+          ]
+        },
+        "noise30-offset0.0": {
+          "noiseAdu": 30.0,
+          "illuminationScaleOffset": 0.0,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            0.6046954130831637,
+            -0.5557380102811749
+          ],
+          "p95AbsoluteErrorsAdu": [
+            291.2233340915898,
+            289.9961815063115
+          ],
+          "analyticCoefficientSigmaAdu": [
+            132.5891504328315,
+            132.5825214724777
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            141.11668588255347,
+            141.1915214248155
+          ]
+        },
+        "noise30-offset0.005": {
+          "noiseAdu": 30.0,
+          "illuminationScaleOffset": 0.005,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            1.1047318417647602,
+            -0.5557547460441583
+          ],
+          "p95AbsoluteErrorsAdu": [
+            291.72329701261424,
+            289.9961443000567
+          ],
+          "analyticCoefficientSigmaAdu": [
+            132.5891504328315,
+            132.5825214724777
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            141.11668217031544,
+            141.19151762080298
+          ]
+        }
+      }
+    },
+    {
+      "residualTemplateExposure": "819787",
+      "geometry": {
+        "observedGridValues": 402,
+        "outsideSampleHull": 5,
+        "transferredRmsAdu": 100
+      },
+      "spatialCorrelation": 1.0000000000000002,
+      "targetCorrelation": 1.0,
+      "levelDesign": "mediumPair",
+      "levels": [
+        0.9,
+        1.1
+      ],
+      "rank": 2,
+      "condition": 20.050124999218756,
+      "identifiable": true,
+      "conditions": {
+        "noise10-offset0.0": {
+          "noiseAdu": 10.0,
+          "illuminationScaleOffset": 0.0,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            -0.7053075360415448,
+            0.6526582496458957
+          ],
+          "p95AbsoluteErrorsAdu": [
+            8.89300445486773,
+            8.731994689995044
+          ],
+          "analyticCoefficientSigmaAdu": [
+            4.441459501109966,
+            4.419417382415919
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            4.5407028454417615,
+            4.542396388239195
+          ]
+        },
+        "noise10-offset0.005": {
+          "noiseAdu": 10.0,
+          "illuminationScaleOffset": 0.005,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            -0.20530729114580026,
+            0.6526587780545015
+          ],
+          "p95AbsoluteErrorsAdu": [
+            8.780414357294944,
+            8.731999848023602
+          ],
+          "analyticCoefficientSigmaAdu": [
+            4.441459501109966,
+            4.419417382415919
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            4.540702816868129,
+            4.542396419535011
+          ]
+        },
+        "noise30-offset0.0": {
+          "noiseAdu": 30.0,
+          "illuminationScaleOffset": 0.0,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            -0.86527478745748,
+            0.790213627728491
+          ],
+          "p95AbsoluteErrorsAdu": [
+            23.800367082190238,
+            23.890778083223783
+          ],
+          "analyticCoefficientSigmaAdu": [
+            13.324378503329896,
+            13.258252147247756
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            12.406602060961294,
+            12.327751121551817
+          ]
+        },
+        "noise30-offset0.005": {
+          "noiseAdu": 30.0,
+          "illuminationScaleOffset": 0.005,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            -0.36527427177264826,
+            0.7902158676292572
+          ],
+          "p95AbsoluteErrorsAdu": [
+            23.300357866094267,
+            23.890783419255715
+          ],
+          "analyticCoefficientSigmaAdu": [
+            13.324378503329896,
+            13.258252147247756
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            12.406601843127211,
+            12.327750895006018
+          ]
+        }
+      }
+    },
+    {
+      "residualTemplateExposure": "819787",
+      "geometry": {
+        "observedGridValues": 402,
+        "outsideSampleHull": 5,
+        "transferredRmsAdu": 100
+      },
+      "spatialCorrelation": 1.0000000000000002,
+      "targetCorrelation": 1.0,
+      "levelDesign": "widePair",
+      "levels": [
+        0.75,
+        1.25
+      ],
+      "rank": 2,
+      "condition": 8.126952648395534,
+      "identifiable": true,
+      "conditions": {
+        "noise10-offset0.0": {
+          "noiseAdu": 10.0,
+          "illuminationScaleOffset": 0.0,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            0.16726648502458374,
+            0.0011042356224066907
+          ],
+          "p95AbsoluteErrorsAdu": [
+            3.819575593126281,
+            3.5555133161648893
+          ],
+          "analyticCoefficientSigmaAdu": [
+            1.822172467139157,
+            1.7677669529663693
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            1.9184820598029306,
+            1.8622038669024308
+          ]
+        },
+        "noise10-offset0.005": {
+          "noiseAdu": 10.0,
+          "illuminationScaleOffset": 0.005,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            0.667264610478874,
+            0.0011045435572754059
+          ],
+          "p95AbsoluteErrorsAdu": [
+            3.8820033940190806,
+            3.5555144381763637
+          ],
+          "analyticCoefficientSigmaAdu": [
+            1.822172467139157,
+            1.7677669529663693
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            1.9184820973854508,
+            1.8622038333630773
+          ]
+        },
+        "noise30-offset0.0": {
+          "noiseAdu": 30.0,
+          "illuminationScaleOffset": 0.0,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            -0.37343277000197617,
+            0.11405520489556409
+          ],
+          "p95AbsoluteErrorsAdu": [
+            10.299322962623753,
+            10.110231009867677
+          ],
+          "analyticCoefficientSigmaAdu": [
+            5.466517401417471,
+            5.3033008588991075
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            5.333590049521199,
+            5.175488914907462
+          ]
+        },
+        "noise30-offset0.005": {
+          "noiseAdu": 30.0,
+          "illuminationScaleOffset": 0.005,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            0.12656720509248487,
+            0.11405496398720061
+          ],
+          "p95AbsoluteErrorsAdu": [
+            10.180202842170067,
+            10.110232268107419
+          ],
+          "analyticCoefficientSigmaAdu": [
+            5.466517401417471,
+            5.3033008588991075
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            5.333590079458618,
+            5.175488945113668
+          ]
+        }
+      }
+    },
+    {
+      "residualTemplateExposure": "819787",
+      "geometry": {
+        "observedGridValues": 402,
+        "outsideSampleHull": 5,
+        "transferredRmsAdu": 100
+      },
+      "spatialCorrelation": 1.0000000000000002,
+      "targetCorrelation": 1.0,
+      "levelDesign": "darkAndFlat",
+      "levels": [
+        0.0,
+        1.0
+      ],
+      "rank": 2,
+      "condition": 2.6180339887498953,
+      "identifiable": true,
+      "conditions": {
+        "noise10-offset0.0": {
+          "noiseAdu": 10.0,
+          "illuminationScaleOffset": 0.0,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            0.020541811170858182,
+            -0.06627809589870992
+          ],
+          "p95AbsoluteErrorsAdu": [
+            1.191586574805201,
+            1.7076000851009736
+          ],
+          "analyticCoefficientSigmaAdu": [
+            0.625,
+            0.8838834764831844
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            0.6109703430857902,
+            0.8654016473312147
+          ]
+        },
+        "noise10-offset0.005": {
+          "noiseAdu": 10.0,
+          "illuminationScaleOffset": 0.005,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            0.5205418404310649,
+            -0.06627793868785403
+          ],
+          "p95AbsoluteErrorsAdu": [
+            1.6002604673444487,
+            1.7076013054800758
+          ],
+          "analyticCoefficientSigmaAdu": [
+            0.625,
+            0.8838834764831844
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            0.6109703359808145,
+            0.8654016765687735
+          ]
+        },
+        "noise30-offset0.0": {
+          "noiseAdu": 30.0,
+          "illuminationScaleOffset": 0.0,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            -0.0983799204455238,
+            0.06098286577412182
+          ],
+          "p95AbsoluteErrorsAdu": [
+            3.963171133427724,
+            5.135186219856182
+          ],
+          "analyticCoefficientSigmaAdu": [
+            1.875,
+            2.6516504294495533
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            1.9530678906535723,
+            2.7252574486604293
+          ]
+        },
+        "noise30-offset0.005": {
+          "noiseAdu": 30.0,
+          "illuminationScaleOffset": 0.005,
+          "monteCarloTrials": 400,
+          "medianErrorsAdu": [
+            0.40162018501165164,
+            0.06098281505934722
+          ],
+          "p95AbsoluteErrorsAdu": [
+            3.9720137880035464,
+            5.13518702072148
+          ],
+          "analyticCoefficientSigmaAdu": [
+            1.875,
+            2.6516504294495533
+          ],
+          "empiricalCoefficientSigmaAdu": [
+            1.953067904331113,
+            2.7252574546762216
+          ]
+        }
+      }
+    }
+  ],
+  "nativeExecutions": 0,
+  "gainCalibrated": false,
+  "scientificClosures": 0
+}
