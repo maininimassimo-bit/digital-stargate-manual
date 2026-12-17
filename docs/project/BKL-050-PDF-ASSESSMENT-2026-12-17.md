@@ -50,3 +50,22 @@ Confronto GET pubblico su 30/30 file HTTP 200 con SHA-256 corrispondente alla bu
 Il merge da31f9227 aggiunge l'audit router e sostituisce il PDF dei profili. Le rilevazioni precedenti restano riferite alla versione della PR #679. Nuova scansione dei file in docs con gli stessi strumenti e controlli sintetici. Tutti i 31 PDF (27 report e 4 documenti LTE, 88 pagine) falliscono il profilo automatico PDF/UA-1. Mancano lingua e struttura su tutti, e il titolo per i profili. L'audit router ha anche una versione Markdown. Restano da verificare equivalenza, ordine di lettura e accessibilità delle alternative.
 
 [Struttura dopo PR #680](evidence/BKL-050-PDF-STRUCTURE-PR680-2026-12-17.json) e [regole veraPDF e SHA-256 dopo PR #680](evidence/BKL-050-VERAPDF-PR680-2026-12-17.json).
+
+## Q5 — conversione sperimentale dei report HTML
+
+Baseline 8e5a57219. I 27 report Markdown coincidono con la build e con gli articoli online per 2.197 elementi ordinati, comprese 387 voci di elenco. Confrontati titoli, paragrafi, celle e voci dopo rimozione della sintassi Markdown, navigazione e link permanenti. Non si presume equivalenza integrale con i PDF storici.
+
+Le copie locali da HTML con tag (Chrome, Playwright) fallivano tutte veraPDF 1.30.4 UA-1. In ognuna le regole 7.2 test 20, 7.1 test 5 e 7.1 test 8 segnalavano figli di LI fuori dal corpo della voce, Strong privo di mappatura e flusso XMP mancante. Il prototipo conserva Lbl, raggruppa il contenuto in LBody aggiornando i riferimenti ai genitori, mappa Strong su Span e imposta titolo, metadati e identificativo sperimentale PDF/UA-1. La mappatura non garantisce che l'enfasi sia percepita.
+
+Dopo il trattamento 27/27 copie superano il profilo automatico, con 54 pagine, 387 LBody e 31 intestazioni per tabella. Testo estratto, flussi di contenuto pagina e riquadri MediaBox e CropBox coincidono tra le due varianti. Il confronto con il testo HTML ignora spazi, punti elenco e spazi a larghezza zero. [Risultati per sessione](evidence/BKL-050-SESSION-UA-LAB-2026-12-17.json). Restano prove di lettura assistita, verifica visiva e confronto con gli originali. Nessuna certificazione o pubblicazione delle copie, nessuna modifica al generatore. I quattro PDF LTE sono esclusi da questo prototipo.
+
+### Riproduzione
+
+Usare una directory vuota fuori dal repository, percorsi assoluti REPO e SITE per checkout e build Pages, Playwright 1.62.1, DSG_BROWSER_CHANNEL=chrome, pypdf 7.2.0 e veraPDF CLI. Conservare file, log e XML solo localmente. La prima verifica deve rilevare gli errori descritti. Confrontare poi il riepilogo di entrambe le esecuzioni e verificare che nessun job sia fallito.
+
+~~~sh
+node "$REPO/.github/scripts/probe-bkl050-session-html.cjs" "$SITE"
+verapdf -f ua1 --format xml -r session-ua-local > before.xml
+python "$REPO/.github/scripts/probe-bkl050-session-structure.py"
+verapdf -f ua1 --format xml -r session-ua-lab > after.xml
+~~~
