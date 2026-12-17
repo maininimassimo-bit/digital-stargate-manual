@@ -158,7 +158,7 @@
 
     document.querySelectorAll(CONTROL_SELECTOR).forEach((control) => {
       control.textContent = `${current.icon} ${current.text}`;
-      control.setAttribute('aria-label', current.next);
+      control.setAttribute('aria-label', `${current.text} · ${current.next}`);
       control.setAttribute('title', `${current.text} · ${current.next}`);
       control.setAttribute('aria-pressed', String(currentState.resolvedTheme === 'dark'));
       control.dataset.dsgThemeCurrent = currentState.resolvedTheme;

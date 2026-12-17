@@ -1,3 +1,7 @@
+---
+description: "Roadmap Digital StarGate: programma architetturale, milestone, stato dei pacchetti e decisioni, dalla fonte canonica del progetto."
+---
+
 <link rel="stylesheet" href="../styles/roadmap.css">
 
 <div class="dsg-roadmap-app" data-roadmap-source="../data/roadmap.json">

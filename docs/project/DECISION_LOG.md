@@ -1,5 +1,10 @@
 # Decision Log
 
+## BKL-050 — decisione Owner, 17 dicembre 2026
+
+Il mandato autorizza esplicitamente l’avvio anticipato di assessment, audit, test, preparazione e correzioni indipendenti. Gate finale invariato, Authority NONE. [Piano operativo Q1–Q10](BKL-050-OPERATIVE-PLAN-2026-12-17.md).
+
+
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 
 C8 2 s e Skywatcher Copy 1 s, dai precedenti 3 s; esposizioni e altre impostazioni invariate. Backup preventivo privato su J: con CRC PASS e readback completo PASS: due profili conformi ai preparati, altri 15 file byte-identici. TEST attivo preservato; nessun caricamento dei profili o azionamento. **Collaudo sul cielo da effettuare**, senza precisione o risparmio temporale misurati. [Stato, backup e rollback della sola riduzione](../operations/nina-autofocus-platesolver-2026-12-08.md#aggiornamento-autorizzato-dellassestamento-8-dicembre-2026).
