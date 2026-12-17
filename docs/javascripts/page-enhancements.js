@@ -28,6 +28,11 @@
     const toggle = searchToggle();
     const open = Boolean(toggle?.checked);
     document.body.classList.toggle('dsg-search-open', open);
+    const input = document.querySelector('.md-header__inner .md-search__input');
+    if (input) {
+      if (!open && window.matchMedia('(min-width: 62.01rem)').matches) input.tabIndex = -1;
+      else input.removeAttribute('tabindex');
+    }
     document.querySelector('[data-dsg-search]')?.setAttribute('aria-expanded', String(open));
 
     if (!open && searchReturnFocus instanceof HTMLElement) {
@@ -155,13 +160,14 @@
     let navigation = header.querySelector('.dsg-enterprise-nav');
     if (!navigation) {
       const nativeLogo = document.querySelector('.md-header__button.md-logo');
+      if (nativeLogo) nativeLogo.tabIndex = 0;
       const logoSource = nativeLogo?.querySelector('img')?.src || href('assets/images/dsg-brand-mark-web.png');
 
       navigation = document.createElement('nav');
       navigation.className = 'dsg-enterprise-nav';
       navigation.setAttribute('aria-label', 'Navigazione principale');
       navigation.innerHTML = `
-        <a class="dsg-enterprise-nav__brand" href="${href()}">
+        <a class="dsg-enterprise-nav__brand" tabindex="0" href="${href()}">
           <img src="${logoSource}" alt="" width="44" height="44">
           <div><strong>DIGITAL STARGATE</strong><small>MANCIANO OBSERVATORY</small></div>
         </a>
@@ -234,6 +240,7 @@
             event.clientY < rect.top || event.clientY > rect.bottom) setDrawer(false);
       });
       window.matchMedia('(max-width: 62rem)').addEventListener('change', (event) => {
+        syncSearchState();
         if (event.matches && drawer?.open) {
           setDrawer(false);
           header.querySelector('.md-header__button.md-logo')?.focus();

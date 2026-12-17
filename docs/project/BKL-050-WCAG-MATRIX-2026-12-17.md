@@ -30,9 +30,9 @@ Riferimento normativo: [WCAG 2.2, W3C Recommendation](https://www.w3.org/TR/2024
 | 2.2.1 | A | Limiti temporali regolabili quando applicabili | Timer/sessioni da qualificare |
 | 2.2.2 | A | Pausa o arresto contenuti animati e autoaggiornati | Manuale live, animazioni, refresh |
 | 2.3.1 | A | Assenza di lampeggi a rischio | Inventario animazioni/media |
-| 2.4.1 | A | Salto dei blocchi ripetitivi | Test tastiera e screen reader |
+| 2.4.1 | A | Salto dei blocchi ripetitivi | Parziale Q5-NAV-02, salto su sei percorsi, screen reader aperto |
 | 2.4.2 | A | Titoli di pagina descrittivi | Parziale: presenza titoli su crawl |
-| 2.4.3 | A | Ordine del focus coerente | Esplora: ciclo completo PASS, altri percorsi aperti |
+| 2.4.3 | A | Ordine del focus coerente | Esplora e salto iniziale verificati, rimossa acquisizione automatica del focus nella ricerca, altri percorsi aperti |
 | 2.4.4 | A | Scopo dei link dal testo o contesto | Parziale: axe link-in-text-block, manuale aperto |
 | 2.4.5 | AA | Più modalità per trovare pagine | Menu, ricerca, mappa: task da verificare |
 | 2.4.6 | AA | Heading e label descrittivi | Parziale: axe, manuale aperto |

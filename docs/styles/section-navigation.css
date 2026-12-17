@@ -15,3 +15,13 @@
 
 .md-typeset .dsg-section-nav summary::after,.md-typeset .dsg-portal-directory summary::after {display:inline; content:'＋'; position:static; background:none; mask:none; transform:none; margin-left:.5rem;}
 .md-typeset .dsg-section-nav details[open] > summary::after,.md-typeset .dsg-portal-directory details[open] > summary::after {content:'−';}
+
+#dsg-main-content { scroll-margin-top: 6rem; }
+#dsg-main-content:focus-visible {
+  outline: 3px solid var(--md-typeset-a-color);
+  outline-offset: -3px;
+}
+
+@media (max-width: 62rem) {
+  .md-content h1[id] { scroll-margin-top: 5rem; }
+}

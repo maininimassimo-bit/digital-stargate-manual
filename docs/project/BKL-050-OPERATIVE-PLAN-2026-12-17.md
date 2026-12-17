@@ -70,3 +70,7 @@ PR #698 integrata e verificata (14/14 workflow push). Q7 e Q8, descrizioni edito
 ## Diciassettesimo incremento preparatorio
 
 PR #699 integrata e verificata (14/14 workflow push). Q7 e Q8, descrizioni specifiche per pagina di errore, collaudi P4 e P6, dashboard storica e mappa LTE. Build locale con 1.051 descrizioni distinte su 1.052 HTML. Pagina S4 preservata, indicizzazione e Q10 aperti.
+
+## Diciottesimo incremento preparatorio
+
+PR #700 integrata e verificata (14/14 workflow push). Q5, Q6 e Q8, collegamento di salto per le pagine senza indice, correzione del focus nascosto e della ricerca che sottraeva il focus. Verifiche con lettori di schermo e dispositivi fisici aperte. Q10 aperto.
