@@ -9,3 +9,7 @@
 [Assessment PDF](../project/BKL-050-PDF-ASSESSMENT-2026-12-17.md): inventario di 27 documenti storici e 54 pagine, lingua del catalogo PDF dichiarata per le future generazioni, test sintetico riutilizzabile. Restano aperti struttura, ordine di lettura e accessibilità manuale dei documenti. Gate di rilascio del candidato da completare.
 
 La milestone rimane In Progress in fase preparatoria. Q10 attende le altre milestone e l'accettazione finale Owner.
+
+## Terzo incremento candidato
+
+[PR #674](https://github.com/maininimassimo-bit/digital-stargate-manual/pull/674) integrata sul commit `2eafaaa3fd4841d780cfe5ad6545bfd65d6ff1cc`, CI 15/15 e ARB/RQ. Il terzo candidato estende [sicurezza](../project/BKL-050-SECURITY-ASSESSMENT-2026-12-17.md), [performance](../project/BKL-050-PERFORMANCE-ASSESSMENT-2026-12-17.md) e [WCAG](../project/BKL-050-WCAG-PROTOCOL-2026-12-17.md). Riduzione documentata dei byte del logo web e correzione dei gruppi ARIA; tempi di caricamento e verifica manuale restano da approfondire. PR #673: 17/17 post-merge e verifica pubblica completata.

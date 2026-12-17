@@ -11,7 +11,7 @@
   {% if allsky_live %}<div class="dsg-allsky-preview"><img data-dsg-allsky-image alt="Ripresa corrente del cielo dall’Allsky Digital Stargate" referrerpolicy="no-referrer" hidden></div>{% endif %}
   {% if dome_sync %}<div class="dsg-dome-camera" data-dsg-camera-panel hidden><img data-dsg-camera-image alt="Ripresa live della TVCC interna alla cupola Digital StarGate" referrerpolicy="no-referrer" hidden><p data-dsg-camera-note>Collegamento alla TVCC interna…</p></div>{% endif %}
   <div class="dsg-scene__toolbar">
-    <div class="dsg-scene__views" aria-label="Solo visualizzazione, nessun comando agli apparati" hidden>
+    <div class="dsg-scene__views" role="group" aria-label="Solo visualizzazione, nessun comando agli apparati" hidden>
       {% if dome_sync %}<button type="button" data-dsg-follow-dome aria-pressed="true">Segui badge</button>{% endif %}
       {% if allsky_live %}<a class="dsg-allsky-link" aria-label="Allsky · apri il sito completo in una nuova scheda" href="https://digitalstargate.freeddns.it:23232/allsky/" target="_blank" rel="noopener noreferrer">Allsky</a>{% else %}
       <button type="button" data-dsg-scene-view="section" aria-pressed="true">{{ 'Interno' if dome_sync else 'Strumenti' if scene_kind == 'observatory' else 'Orbita' }}</button>
@@ -23,7 +23,7 @@
   </div>
   <p class="dsg-scene__status" role="status">Vista statica · informazioni e navigazione sempre disponibili</p>
   {% if dome_sync %}
-  <div class="dsg-indoor" data-dsg-indoor aria-label="Temperatura e umidità all’interno della cupola">
+  <div class="dsg-indoor" data-dsg-indoor role="group" aria-label="Temperatura e umidità all’interno della cupola">
     <strong>Interno cupola · Pegasus</strong>
     <div class="dsg-indoor__values"><span>Temperatura ambiente <b data-dsg-indoor-temperature>—</b></span><span>Umidità <b data-dsg-indoor-humidity>—</b></span></div>
     <small data-dsg-indoor-note>Dati non disponibili o non aggiornati</small>

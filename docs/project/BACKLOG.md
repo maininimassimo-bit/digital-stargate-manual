@@ -7,6 +7,8 @@ Owner autorizza assessment, audit, test e correzioni indipendenti mentre le mile
 
 PR #673 integrata con 22/22 controlli. Q5: [assessment PDF e correzione candidata della lingua](BKL-050-PDF-ASSESSMENT-2026-12-17.md); struttura e test manuali residui.
 
+PR #674 integrata con 15/15 controlli. Nuovo incremento: [Q2 sicurezza](BKL-050-SECURITY-ASSESSMENT-2026-12-17.md), [Q4 performance](BKL-050-PERFORMANCE-ASSESSMENT-2026-12-17.md), [Q5 estensione WCAG](BKL-050-WCAG-PROTOCOL-2026-12-17.md). Q10 resta subordinato alle altre milestone.
+
 ## Campo ultima osservazione senza Aladin — 30 ottobre2026
 
 Ritaglio DSS2 da coordinate J2000 della projection,con endpointsecondario,boundedtimeout e statoesplicito. Immaginearchivio distinta da ripresadellasessione;missingcoordinates/failure non inventano centro. Dataset e no-opimmutati. [Contratto,limiti,test e rollback](HANDOVER_2026-10-30-LATEST-SKY-FALLBACK.md). RilascioattestatonellaPR.

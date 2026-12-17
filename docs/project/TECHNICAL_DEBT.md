@@ -7,6 +7,8 @@ Campione HTTP conferma quattro header mancanti e robots.txt di progetto assente.
 
 Q5-PDF-01 Major: 27 PDF storici senza lingua e struttura; la correzione candidata riguarda il generatore futuro. Struttura, ordine di lettura, alternative HTML e verifiche manuali restano aperti. [Evidenza](BKL-050-PDF-ASSESSMENT-2026-12-17.md).
 
+Q4: LCP e TBT elevati nel campione Lighthouse; indice ricerca e proiezioni dominano i byte. Q5: 36 risultati incomplete su matrice estesa dopo correzione ARIA, da verificare manualmente. Q2: header mancanti e copertura runtime/JS residui. [Performance](BKL-050-PERFORMANCE-ASSESSMENT-2026-12-17.md), [Sicurezza](BKL-050-SECURITY-ASSESSMENT-2026-12-17.md).
+
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 
 C8 2 s e Skywatcher Copy 1 s, dai precedenti 3 s; esposizioni e altre impostazioni invariate. Backup preventivo privato su J: con CRC PASS e readback completo PASS: due profili conformi ai preparati, altri 15 file byte-identici. TEST attivo preservato; nessun caricamento dei profili o azionamento. **Collaudo sul cielo da effettuare**, senza precisione o risparmio temporale misurati. [Stato, backup e rollback della sola riduzione](../operations/nina-autofocus-platesolver-2026-12-08.md#aggiornamento-autorizzato-dellassestamento-8-dicembre-2026).

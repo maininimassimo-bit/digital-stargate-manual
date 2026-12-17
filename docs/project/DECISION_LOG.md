@@ -7,6 +7,8 @@ Il mandato autorizza esplicitamente l’avvio anticipato di assessment, audit, t
 
 Decisione tecnica Q5: dichiarare it-IT nei PDF futuri e verificare con test sintetico; conservare gli originali storici. La struttura semantica richiede una soluzione separata. [Dossier PDF](BKL-050-PDF-ASSESSMENT-2026-12-17.md).
 
+Q4: derivato web del logo originale, misure Lighthouse prima/dopo; preservare ricerca completa fino a verifica di una strategia compatibile. Q5: ruoli group per etichette di contenitori, senza modifiche operative.
+
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 
 C8 2 s e Skywatcher Copy 1 s, dai precedenti 3 s; esposizioni e altre impostazioni invariate. Backup preventivo privato su J: con CRC PASS e readback completo PASS: due profili conformi ai preparati, altri 15 file byte-identici. TEST attivo preservato; nessun caricamento dei profili o azionamento. **Collaudo sul cielo da effettuare**, senza precisione o risparmio temporale misurati. [Stato, backup e rollback della sola riduzione](../operations/nina-autofocus-platesolver-2026-12-08.md#aggiornamento-autorizzato-dellassestamento-8-dicembre-2026).
