@@ -17,6 +17,8 @@ Q2: policy documento CSP base-uri e object-src none, referrer esplicito, gate HT
 
 Q5: limitare il profilo PDF/UA alla fixture di laboratorio. Nessuna riscrittura dei report o modifica alla pipeline produttiva. Q4: conservare le misure sintetiche separate dai dati di campo.
 
+Q5, 17 dicembre. Sperimentazione solo su copie locali derivate da HTML. La mappatura Strong → Span e la struttura LBody sono specifiche della versione testata di Chromium. Prima di ogni adozione verificare enfasi, lettura, semantica e fedeltà dei contenuti.
+
 ## N.I.N.A. — assestamento aggiornato, 8 dicembre 2026
 
 C8 2 s e Skywatcher Copy 1 s, dai precedenti 3 s; esposizioni e altre impostazioni invariate. Backup preventivo privato su J: con CRC PASS e readback completo PASS: due profili conformi ai preparati, altri 15 file byte-identici. TEST attivo preservato; nessun caricamento dei profili o azionamento. **Collaudo sul cielo da effettuare**, senza precisione o risparmio temporale misurati. [Stato, backup e rollback della sola riduzione](../operations/nina-autofocus-platesolver-2026-12-08.md#aggiornamento-autorizzato-dellassestamento-8-dicembre-2026).

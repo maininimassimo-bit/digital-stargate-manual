@@ -17,6 +17,8 @@ PR #677 integrata con 19/19 controlli. Sesto candidato: [Q2 policy e disponibili
 
 PR #679 integrata con 13/13 workflow PR. Q4 interazioni sintetiche 12/12. Q5 veraPDF UA-1 su 31 PDF dopo PR #680, nessuno conforme al profilo automatico. Solo la copia sintetica corretta supera il profilo. Q10 attende le altre milestone e l'Owner.
 
+PR #681 integrata e verificata (14/14 workflow push). Q5, prova locale sui 27 report HTML. Dopo la correzione della struttura e dei metadati, 27 copie su 27 superano veraPDF UA-1. I 31 PDF pubblicati restano invariati. Q5-PDF-01 aperto, nessuna accettazione finale.
+
 ## Campo ultima osservazione senza Aladin — 30 ottobre2026
 
 Ritaglio DSS2 da coordinate J2000 della projection,con endpointsecondario,boundedtimeout e statoesplicito. Immaginearchivio distinta da ripresadellasessione;missingcoordinates/failure non inventano centro. Dataset e no-opimmutati. [Contratto,limiti,test e rollback](HANDOVER_2026-10-30-LATEST-SKY-FALLBACK.md). RilascioattestatonellaPR.
