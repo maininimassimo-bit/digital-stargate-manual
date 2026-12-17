@@ -324,3 +324,7 @@ Il [Pacchetto A](../operations/lte-manciano-2026-12-17/Audit-router-2026-12-17.m
 ## 5.23 Monitor WAN e SIM dopo la fase B1 — 17 dicembre 2026
 
 Il [verbale B1](../operations/lte-manciano-2026-12-17/Audit-router-2026-12-17.md) aggiorna i parametri storici. Timeout WAN e LTE a 2 s, verifica ICMP delle SIM vincolata al modem, 10 SMS al mese per SIM e 221 sezioni eventi residue. Confermati i timer 60 s e 30/30 minuti. Il percorso ICMP è stato misurato con SIM1 attiva. Il collaudo del passaggio reale a SIM2 resta aperto. B04, B05 e B06 restano da approvare.
+
+## 5.24 Studio WANplex del 18 dicembre 2026
+
+Il RUT955 resta operativo in failover. Lo [studio W01–W10](../operations/lte-manciano-2026-12-17/WANplex.md) propone un confronto a banco tra failover e bonding su hardware compatibile. Nessuna migrazione eseguita.
