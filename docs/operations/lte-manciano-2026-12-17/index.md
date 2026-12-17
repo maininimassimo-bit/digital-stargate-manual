@@ -2,6 +2,8 @@
 
 **Osservatorio Manciano (GR) • 17 dicembre 2026 • Relazione tecnica v1.1**
 
+Per lo stato dei timer di commutazione e rientro consultare l’[aggiornamento operativo](Audit-router-2026-12-17.md). Il PDF v1.1 conserva il rilievo delle 18:20.
+
 
 | Campo | Valore |
 |---|---|
